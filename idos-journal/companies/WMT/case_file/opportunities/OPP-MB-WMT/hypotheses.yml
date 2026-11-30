@@ -1,168 +1,206 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: La participación de e‑commerce se mantiene por debajo del 8.0% en el
-      reporte de resultados del Q4 2027.
+  - condition: El diferencial entre el crecimiento de ventas de comercio electrónico
+      y el crecimiento de ventas netas totales es inferior a 5 puntos porcentuales.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Walmart anuncia una reducción de inversión en su plataforma digital
-      antes de junio de 2027.
+  - condition: Walmart deja de divulgar datos suficientes para calcular ambos crecimientos
+      en periodos comparables.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La participación de e‑commerce se mantiene por debajo del 8.0% en el reporte de
-    resultados del Q4 2027.
-  - Walmart anuncia una reducción de inversión en su plataforma digital antes de junio
-    de 2027.
-  horizon: corto
+  - El diferencial entre el crecimiento de ventas de comercio electrónico y el crecimiento
+    de ventas netas totales es inferior a 5 puntos porcentuales.
+  - Walmart deja de divulgar datos suficientes para calcular ambos crecimientos en
+    periodos comparables.
+  horizon: medio
   id: H1-OPP-MB-WMT
   opportunity_id: OPP-MB-WMT
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-31'
-    expected: 9.5
+    deadline: '2027-11-30'
+    expected: 5.0
     met: null
-    metric: participación e‑commerce sobre ingresos totales
-    prediction: La proporción de ingresos provenientes de e‑commerce alcanzará 9.5%
-      del total de ventas consolidadas.
-    unit: porcentaje
-  priority: critical
+    metric: Diferencial de crecimiento entre ventas de comercio electrónico y ventas
+      netas totales
+    prediction: En los doce meses terminados el 2027-11-30, el crecimiento porcentual
+      de las ventas globales de comercio electrónico superará en al menos 5 puntos
+      porcentuales el crecimiento de las ventas netas totales, comparando ambos con
+      los doce meses anteriores y usando cifras reportadas por Walmart.
+    unit: puntos porcentuales o más
+  priority: important
   probability: 0.5
-  rationale: La compañía ha invertido $12 bn en infraestructura digital y logística,
-    y ha lanzado la plataforma omnicanal 'Walmart One', lo que históricamente ha impulsado
-    el crecimiento del canal online en un 1.2‑puntos porcentuales anuales en los últimos
-    tres años.
-  review_trigger: Si el reporte de resultados del Q2 2027 muestra una participación
-    de e‑commerce ≤7.5%, se reconsiderará la hipótesis.
+  rationale: La amplitud de su surtido, la recogida y entrega desde tiendas y el crecimiento
+    de fuentes de ingresos digitales, como publicidad y marketplace, pueden elevar
+    las ventas en línea sin requerir una expansión proporcional de la infraestructura.
+    La hipótesis exige verificar el diferencial en los datos publicados, no asumir
+    que el crecimiento digital mejora por sí solo la rentabilidad.
+  review_trigger: Dejar de creerla si dos informes trimestrales consecutivos publicados
+    antes del 2027-11-30 muestran que el crecimiento del comercio electrónico no supera
+    el crecimiento de las ventas netas totales.
   secondary_hypotheses: []
-  statement: Walmart incrementará la participación de sus ventas de e‑commerce en
-    el total de ingresos a 9.5% para finales de 2027.
+  statement: Walmart aumentará sus ventas de comercio electrónico más rápido que sus
+    ventas totales, manteniendo el crecimiento digital como motor de escala y monetización.
   status: ACTIVE
   ticker: WMT
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El flujo de caja libre reportado para FY2027 es negativo en el informe
-      anual.
+  - condition: La mejora del margen operativo frente al periodo base es inferior a
+      0,20 puntos porcentuales.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Walmart anuncia un aumento inesperado de gastos de capital superior
-      al 15% del flujo de caja operativo en 2027.
+  - condition: El margen operativo de los doce meses terminados el 2027-11-30 es igual
+      o inferior al del periodo base.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El flujo de caja libre reportado para FY2027 es negativo en el informe anual.
-  - Walmart anuncia un aumento inesperado de gastos de capital superior al 15% del
-    flujo de caja operativo en 2027.
+  - La mejora del margen operativo frente al periodo base es inferior a 0,20 puntos
+    porcentuales.
+  - El margen operativo de los doce meses terminados el 2027-11-30 es igual o inferior
+    al del periodo base.
   horizon: medio
   id: H2-OPP-MB-WMT
   opportunity_id: OPP-MB-WMT
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-09-30'
-    expected: 0.0
+    deadline: '2027-11-30'
+    expected: 0.2
     met: null
-    metric: flujo de caja libre
-    prediction: El flujo de caja libre reportado para FY2027 será al menos 0 USD.
-    unit: USD
-  priority: important
+    metric: Variación del margen operativo consolidado frente al periodo base de doce
+      meses
+    prediction: El margen operativo consolidado de los doce meses terminados el 2027-11-30
+      será al menos 0,20 puntos porcentuales superior al margen de los doce meses
+      terminados en la fecha del último informe financiero disponible al 2026-11-30.
+      Se calculará como ingreso operativo dividido por ventas netas, usando cifras
+      reportadas y periodos comparables.
+    unit: puntos porcentuales o más
+  priority: critical
   probability: 0.5
-  rationale: La mejora en márgenes operativos y la optimización del capital de trabajo,
-    junto con la reducción de costos de suministro tras renegociar contratos con proveedores,
-    deberían revertir la generación de efectivo negativa observada en 2025‑2026.
-  review_trigger: Si el informe anual de FY2027 publicado el 30‑09‑2027 muestra flujo
-    de caja libre negativo, la hipótesis se descartará.
+  rationale: Un mayor peso de actividades de mayor margen, incluida la publicidad,
+    junto con eficiencias en cumplimiento, automatización y productividad de tiendas,
+    podría compensar costes operativos y presión competitiva sobre precios. La expansión
+    de ventas digitales de H1 sería favorable solo si su escala y monetización contribuyen
+    a la rentabilidad consolidada.
+  review_trigger: Dejar de creerla si dos informes trimestrales consecutivos publicados
+    antes del 2027-11-30 muestran un margen operativo inferior al del periodo comparable
+    del año anterior.
   secondary_hypotheses:
   - H1-OPP-MB-WMT
-  statement: Walmart generará flujo de caja libre positivo (≥0) en su ejercicio fiscal
-    2027.
+  statement: Walmart revertirá parcialmente la compresión de márgenes y elevará su
+    margen operativo consolidado.
   status: ACTIVE
   ticker: WMT
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El P/E se mantiene por encima de 23x al 30‑jun‑2028.
+  - condition: El flujo de caja libre del ejercicio fiscal 2028 aumenta menos del
+      10% frente al ejercicio fiscal 2027.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Walmart anuncia una guía de EPS superior al consenso del 15% para FY2028.
+  - condition: El flujo de caja libre del ejercicio fiscal 2028 es igual o inferior
+      al del ejercicio fiscal 2027.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La compañía modifica su definición de flujo de caja libre de forma
+      que impida una comparación homogénea y no proporciona cifras recalculadas.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El P/E se mantiene por encima de 23x al 30‑jun‑2028.
-  - Walmart anuncia una guía de EPS superior al consenso del 15% para FY2028.
+  - El flujo de caja libre del ejercicio fiscal 2028 aumenta menos del 10% frente
+    al ejercicio fiscal 2027.
+  - El flujo de caja libre del ejercicio fiscal 2028 es igual o inferior al del ejercicio
+    fiscal 2027.
+  - La compañía modifica su definición de flujo de caja libre de forma que impida
+    una comparación homogénea y no proporciona cifras recalculadas.
   horizon: largo
   id: H3-OPP-MB-WMT
   opportunity_id: OPP-MB-WMT
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-06-30'
-    expected: 20.0
+    deadline: '2028-02-20'
+    expected: 10.0
     met: null
-    metric: ratio P/E
-    prediction: El P/E reportado en Bloomberg al cierre del día 2028‑06‑30 será ≤20.
-    unit: veces
-  priority: important
+    metric: Crecimiento del flujo de caja libre del ejercicio fiscal 2028 frente al
+      ejercicio fiscal 2027
+    prediction: El flujo de caja libre del ejercicio fiscal 2028 de Walmart será al
+      menos un 10% superior al del ejercicio fiscal 2027, según las cifras anuales
+      reportadas por la compañía. La comparación se hará usando la definición de flujo
+      de caja libre de Walmart en ambos ejercicios.
+    unit: porcentaje o más
+  priority: critical
   probability: 0.5
-  rationale: El mercado está descontando la presión de costos y la generación de efectivo
-    negativa; si Walmart logra revertir estas tendencias (ver H2) y estabilizar su
-    crecimiento de e‑commerce (ver H1), los analistas ajustarán a la baja las expectativas
-    de crecimiento, reduciendo el P/E.
-  review_trigger: Si el P/E al 30‑jun‑2028 supera 23, la hipótesis se invalidará.
+  rationale: 'Una mejora de la rentabilidad y una gestión disciplinada del capital
+    circulante pueden traducir el crecimiento de ventas en más efectivo disponible.
+    La conversión no está garantizada: inversiones, necesidades de inventario y otros
+    movimientos de capital circulante podrían neutralizar la mejora del ingreso operativo.'
+  review_trigger: Dejar de creerla si una actualización anual publicada antes del
+    2028-02-20 indica que el flujo de caja libre del ejercicio fiscal 2028 será inferior
+    al del ejercicio fiscal 2027, o si la cifra anual reportada confirma un crecimiento
+    inferior al 10%.
   secondary_hypotheses:
   - H2-OPP-MB-WMT
-  statement: El múltiplo precio‑beneficio (P/E) de Walmart se comprimirá a 20x antes
-    del 30‑jun‑2028, reflejando una valoración más conservadora.
+  statement: Walmart mejorará su generación anual de flujo de caja libre, reduciendo
+    el riesgo de que el crecimiento y la inversión absorban el beneficio de una eventual
+    recuperación operativa.
   status: ACTIVE
   ticker: WMT
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El margen operativo del Q1 2028 es inferior al 2.5%.
+  - condition: El rendimiento total de Walmart supera al del S&P 500 por menos de
+      5 puntos porcentuales.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Walmart anuncia un aumento de costos logísticos superior al 10% del
-      margen operativo en 2027.
+  - condition: El rendimiento total de Walmart es inferior o igual al del S&P 500.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen operativo del Q1 2028 es inferior al 2.5%.
-  - Walmart anuncia un aumento de costos logísticos superior al 10% del margen operativo
-    en 2027.
+  - El rendimiento total de Walmart supera al del S&P 500 por menos de 5 puntos porcentuales.
+  - El rendimiento total de Walmart es inferior o igual al del S&P 500.
   horizon: medio
   id: H4-OPP-MB-WMT
   opportunity_id: OPP-MB-WMT
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-04-30'
-    expected: 3.0
+    deadline: '2027-11-30'
+    expected: 5.0
     met: null
-    metric: margen operativo
-    prediction: El margen operativo reportado en el Q1 2028 será de 3.0% o superior.
-    unit: porcentaje
-  priority: critical
+    metric: Rendimiento total relativo de Walmart frente al S&P 500
+    prediction: Entre el cierre del 2026-11-30 y el cierre del 2027-11-30, el rendimiento
+      total de Walmart, incluidos dividendos reinvertidos, superará en al menos 5
+      puntos porcentuales el rendimiento total del S&P 500 en el mismo periodo.
+    unit: puntos porcentuales o más
+  priority: important
   probability: 0.5
-  rationale: La automatización de centros de distribución y la expansión de la oferta
-    de marcas propias de mayor rentabilidad están generando ahorros de costos y mejores
-    precios de venta, lo que históricamente ha elevado el margen operativo en 0.4‑puntos
-    porcentuales anuales.
-  review_trigger: Si el reporte del Q1 2028 muestra margen operativo ≤2.5%, la hipótesis
-    será descartada.
+  rationale: Si los inversores subestiman la capacidad de Walmart para mejorar márgenes
+    y generación de efectivo, la confirmación de esos resultados podría impulsar una
+    revisión favorable de expectativas y valoración. La tesis también depende de que
+    el mercado no descuente ya plenamente esa mejora y de que las condiciones generales
+    no provoquen una caída relativa de la acción.
+  review_trigger: Dejar de creerla si, en cualquier cierre mensual anterior al 2027-11-30
+    una vez transcurridos seis meses desde la fecha de corte, Walmart acumula un rendimiento
+    total al menos 10 puntos porcentuales inferior al del S&P 500 y los resultados
+    publicados tampoco muestran mejora del margen operativo.
   secondary_hypotheses:
-  - H1-OPP-MB-WMT
-  statement: Walmart mejorará su margen operativo a 3.0% para el cierre del trimestre
-    Q1 2028.
+  - H2-OPP-MB-WMT
+  - H3-OPP-MB-WMT
+  statement: La acción de Walmart superará el rendimiento total del S&P 500 en el
+    periodo de doce meses posterior a la fecha de corte.
   status: ACTIVE
   ticker: WMT
   version: 1
