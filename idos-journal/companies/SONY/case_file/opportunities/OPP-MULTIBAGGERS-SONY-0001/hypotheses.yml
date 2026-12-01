@@ -1,0 +1,192 @@
+hypotheses:
+- confidence: 0.0
+  falsification:
+  - condition: Los ingresos del segmento Music del ejercicio fiscal 2028 aumentan
+      menos del 5% frente al ejercicio fiscal 2027.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: Los ingresos disminuyen frente al ejercicio fiscal 2027.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - Los ingresos del segmento Music del ejercicio fiscal 2028 aumentan menos del 5%
+    frente al ejercicio fiscal 2027.
+  - Los ingresos disminuyen frente al ejercicio fiscal 2027.
+  horizon: medio
+  id: H1-OPP-MULTIBAGGERS-SONY-0001
+  opportunity_id: OPP-MULTIBAGGERS-SONY-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-06-30'
+    expected: 5.0
+    met: null
+    metric: Crecimiento interanual de ingresos del segmento Music
+    prediction: En el ejercicio fiscal que termina el 31 de marzo de 2028, los ingresos
+      del segmento Music, en yenes y según la definición segmentaria vigente, serán
+      al menos un 5% superiores a los del ejercicio fiscal terminado el 31 de marzo
+      de 2027.
+    unit: porcentaje mínimo
+  priority: important
+  probability: 0.5
+  rationale: La música grabada y la edición musical pueden beneficiarse de ingresos
+    de streaming, licencias y explotación de catálogos con una larga vida comercial.
+    El mecanismo es plausible, pero no se debe inferir su impacto en el grupo sin
+    comparar ingresos segmentarios y tipos de cambio.
+  review_trigger: Dejar de creerla si los resultados acumulados de los tres primeros
+    trimestres del ejercicio fiscal 2028 muestran ingresos de Music inferiores a los
+    del mismo periodo del ejercicio fiscal 2027 y Sony no atribuye la diferencia principalmente
+    a efectos cambiarios o cambios de perímetro que permitan una comparación homogénea.
+  secondary_hypotheses: []
+  statement: La actividad de música de Sony seguirá creciendo y aportará una fuente
+    de ingresos recurrentes, aunque su contribución al crecimiento del grupo deberá
+    comprobarse con los resultados segmentarios.
+  status: ACTIVE
+  ticker: SONY
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La mejora del margen operativo consolidado es inferior a 0,3 puntos
+      porcentuales.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El margen operativo consolidado del ejercicio fiscal 2028 es igual
+      o inferior al del ejercicio fiscal 2027.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La mejora del margen operativo consolidado es inferior a 0,3 puntos porcentuales.
+  - El margen operativo consolidado del ejercicio fiscal 2028 es igual o inferior
+    al del ejercicio fiscal 2027.
+  horizon: medio
+  id: H2-OPP-MULTIBAGGERS-SONY-0001
+  opportunity_id: OPP-MULTIBAGGERS-SONY-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-06-30'
+    expected: 0.3
+    met: null
+    metric: Variación del margen operativo consolidado
+    prediction: El margen operativo consolidado del ejercicio fiscal terminado el
+      31 de marzo de 2028 superará en al menos 0,3 puntos porcentuales el margen del
+      ejercicio fiscal terminado el 31 de marzo de 2027, usando en ambos casos la
+      misma definición contable y perímetro.
+    unit: puntos porcentuales como mínimo
+  priority: critical
+  probability: 0.5
+  rationale: La combinación de negocios de entretenimiento, videojuegos, música y
+    tecnología podría permitir que el crecimiento de actividades rentables y el control
+    de costes mejoren el margen consolidado. La hipótesis pone a prueba esa posibilidad
+    sin asumir de antemano qué segmento será responsable.
+  review_trigger: Dejar de creerla si la guía anual de Sony para el ejercicio fiscal
+    2028 prevé un margen operativo igual o inferior al del ejercicio fiscal 2027,
+    salvo que la guía identifique partidas excepcionales cuantificadas que distorsionen
+    la comparación.
+  secondary_hypotheses:
+  - H1-OPP-MULTIBAGGERS-SONY-0001
+  statement: Sony elevará su rentabilidad operativa consolidada en el ejercicio fiscal
+    2028 frente al ejercicio fiscal 2027.
+  status: ACTIVE
+  ticker: SONY
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El crecimiento interanual del promedio de usuarios activos mensuales
+      es inferior al 3%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: Sony no publica una métrica comparable para ambos trimestres y no ofrece
+      datos suficientes para calcularla.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El crecimiento interanual del promedio de usuarios activos mensuales es inferior
+    al 3%.
+  - Sony no publica una métrica comparable para ambos trimestres y no ofrece datos
+    suficientes para calcularla.
+  horizon: medio
+  id: H3-OPP-MULTIBAGGERS-SONY-0001
+  opportunity_id: OPP-MULTIBAGGERS-SONY-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-05-31'
+    expected: 3.0
+    met: null
+    metric: Crecimiento interanual del promedio de usuarios activos mensuales de PlayStation
+      Network
+    prediction: El promedio de usuarios activos mensuales de PlayStation Network durante
+      el trimestre enero-marzo de 2028 será al menos un 3% superior al promedio del
+      trimestre enero-marzo de 2027, según la métrica publicada por Sony y manteniendo
+      una definición comparable.
+    unit: porcentaje mínimo
+  priority: important
+  probability: 0.5
+  rationale: Una base amplia y activa puede sostener ventas de juegos, contenido adicional
+    y suscripciones. Sin embargo, el número de usuarios por sí solo no demuestra crecimiento
+    de ingresos ni rentabilidad; por eso la predicción se limita a una métrica observable
+    de actividad.
+  review_trigger: Dejar de creerla si un resultado trimestral publicado antes del
+    objetivo muestra una caída interanual de usuarios activos mensuales y Sony confirma
+    que no se trata de un cambio de definición o de perímetro.
+  secondary_hypotheses: []
+  statement: El negocio de videojuegos y servicios de red conservará o ampliará su
+    escala de usuarios activos, respaldando la posibilidad de monetizar la base instalada.
+  status: ACTIVE
+  ticker: SONY
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El rendimiento total de Sony supera al del TOPIX en más de 5 puntos
+      porcentuales durante el periodo definido.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: No se pueden obtener precios ajustados por dividendos o una serie comparable
+      del TOPIX para calcular el rendimiento relativo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El rendimiento total de Sony supera al del TOPIX en más de 5 puntos porcentuales
+    durante el periodo definido.
+  - No se pueden obtener precios ajustados por dividendos o una serie comparable del
+    TOPIX para calcular el rendimiento relativo.
+  horizon: medio
+  id: H4-OPP-MULTIBAGGERS-SONY-0001
+  opportunity_id: OPP-MULTIBAGGERS-SONY-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-01'
+    expected: 5.0
+    met: null
+    metric: Rendimiento total de Sony menos rendimiento total del TOPIX
+    prediction: Entre el 1 de diciembre de 2026 y el 1 de diciembre de 2027, el rendimiento
+      total de la acción de Sony, incluidos dividendos y expresado en yenes, no superará
+      al rendimiento total del TOPIX en más de 5 puntos porcentuales.
+    unit: puntos porcentuales como máximo
+  priority: informational
+  probability: 0.5
+  rationale: Sin estimaciones desglosadas ni una valoración defendible, no hay base
+    suficiente para afirmar que el mercado esté subestimando el crecimiento o la rentabilidad
+    de Sony. La hipótesis contrasta una expectativa prudente de rendimiento relativo;
+    el precio puede verse afectado por factores ajenos a los fundamentales.
+  review_trigger: Dejar de creerla si, antes del 1 de diciembre de 2027, el rendimiento
+    total acumulado de Sony supera al del TOPIX en más de 5 puntos porcentuales y
+    la diferencia se mantiene al cierre de la fecha objetivo.
+  secondary_hypotheses:
+  - H2-OPP-MULTIBAGGERS-SONY-0001
+  statement: La acción de Sony no superará de forma significativa al mercado japonés
+    durante los próximos doce meses, lo que será coherente con una tesis de valoración
+    aún no validada, pero no demostrará por sí solo que la acción esté sobrevalorada.
+  status: ACTIVE
+  ticker: SONY
+  version: 1

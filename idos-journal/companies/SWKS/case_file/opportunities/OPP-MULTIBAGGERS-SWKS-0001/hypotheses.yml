@@ -1,0 +1,141 @@
+hypotheses:
+- confidence: 0.0
+  falsification:
+  - condition: Los ingresos del trimestre más reciente reportado con fecha de cierre
+      igual o anterior a 2027-06-30 crecen menos del 5% interanual.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: Los ingresos de ese trimestre disminuyen interanualmente.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - Los ingresos del trimestre más reciente reportado con fecha de cierre igual o
+    anterior a 2027-06-30 crecen menos del 5% interanual.
+  - Los ingresos de ese trimestre disminuyen interanualmente.
+  horizon: medio
+  id: H1-OPP-MULTIBAGGERS-SWKS-0001
+  opportunity_id: OPP-MULTIBAGGERS-SWKS-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-06-30'
+    expected: 5.0
+    met: null
+    metric: Variación interanual de los ingresos trimestrales
+    prediction: En el trimestre más reciente reportado con fecha de cierre igual o
+      anterior a 2027-06-30, los ingresos serán al menos un 5% superiores a los del
+      mismo trimestre del año anterior, comparados sobre bases contables equivalentes.
+    unit: porcentaje mínimo
+  priority: critical
+  probability: 0.5
+  rationale: Una recuperación de la demanda de los productos de la compañía podría
+    traducirse en crecimiento de ingresos. Sin embargo, la información aportada no
+    identifica mercados finales, productos o cartera de pedidos que permitan respaldar
+    esa recuperación; esta hipótesis debe tratarse como una posibilidad por comprobar,
+    no como una conclusión.
+  review_trigger: Dejar de creerla si el reporte financiero disponible al 2027-06-30
+    muestra crecimiento interanual inferior al 5% en el trimestre más reciente con
+    cierre reportado igual o anterior a esa fecha.
+  secondary_hypotheses: []
+  statement: Skyworks recuperará crecimiento interanual de ingresos, señal de que
+    la demanda de sus soluciones analógicas y de conectividad inalámbrica está dejando
+    atrás el descenso reciente.
+  status: ACTIVE
+  ticker: SWKS
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El margen de FCF de los últimos doce meses es inferior al 12% en la
+      información financiera disponible al 2027-09-30.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El FCF de los últimos doce meses es cero o negativo en esa información.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El margen de FCF de los últimos doce meses es inferior al 12% en la información
+    financiera disponible al 2027-09-30.
+  - El FCF de los últimos doce meses es cero o negativo en esa información.
+  horizon: medio
+  id: H2-OPP-MULTIBAGGERS-SWKS-0001
+  opportunity_id: OPP-MULTIBAGGERS-SWKS-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-09-30'
+    expected: 12.0
+    met: null
+    metric: Margen de FCF de los últimos doce meses
+    prediction: En la información financiera publicada hasta 2027-09-30, el flujo
+      de caja libre de los últimos doce meses —flujo de caja operativo menos inversiones
+      en propiedades y equipo— será al menos el 12% de los ingresos de los mismos
+      doce meses.
+    unit: porcentaje mínimo de ingresos
+  priority: critical
+  probability: 0.5
+  rationale: La recuperación de ingresos podría elevar la generación de caja si se
+    mantiene el control de costes y de la inversión de capital. El contexto señala
+    un descenso reciente del FCF, pero no aporta cifras, desglose de inversiones ni
+    evidencia suficiente para concluir que esa mejora ocurrirá.
+  review_trigger: Dejar de creerla si los estados financieros publicados hasta el
+    2027-09-30 muestran un margen de FCF de los últimos doce meses inferior al 12%.
+  secondary_hypotheses:
+  - H1-OPP-MULTIBAGGERS-SWKS-0001
+  statement: Skyworks mejorará su generación de caja y alcanzará un margen de flujo
+    de caja libre positivo de al menos el 12% en los últimos doce meses.
+  status: ACTIVE
+  ticker: SWKS
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El rendimiento total de SWKS menos el rendimiento total del SOX entre
+      las fechas indicadas es inferior a 10 puntos porcentuales.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: SWKS registra un rendimiento total igual o inferior al del SOX en ese
+      periodo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El rendimiento total de SWKS menos el rendimiento total del SOX entre las fechas
+    indicadas es inferior a 10 puntos porcentuales.
+  - SWKS registra un rendimiento total igual o inferior al del SOX en ese periodo.
+  horizon: medio
+  id: H3-OPP-MULTIBAGGERS-SWKS-0001
+  opportunity_id: OPP-MULTIBAGGERS-SWKS-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-01'
+    expected: 10.0
+    met: null
+    metric: Rendimiento total de SWKS menos rendimiento total del SOX
+    prediction: Entre el cierre del mercado del 2026-12-01 y el del 2027-12-01, el
+      rendimiento total de SWKS, incluidos dividendos, superará en al menos 10 puntos
+      porcentuales el rendimiento total del índice SOX durante el mismo periodo.
+    unit: puntos porcentuales mínimos en doce meses
+  priority: important
+  probability: 0.5
+  rationale: Si los inversores perciben una recuperación operativa y financiera, la
+    acción podría obtener un rendimiento superior al de sus pares sectoriales. El
+    contexto no proporciona valoración, precio de referencia ni evidencia que permita
+    afirmar que la acción está infravalorada; por ello, esta predicción mide rendimiento
+    relativo y no presupone una valoración concreta.
+  review_trigger: Dejar de creerla al cierre del 2027-12-01 si la diferencia de rendimiento
+    total entre SWKS y SOX desde el cierre del 2026-12-01 es inferior a 10 puntos
+    porcentuales.
+  secondary_hypotheses:
+  - H1-OPP-MULTIBAGGERS-SWKS-0001
+  - H2-OPP-MULTIBAGGERS-SWKS-0001
+  statement: La acción de Skyworks superará al índice PHLX Semiconductor Sector (SOX)
+    durante los doce meses posteriores al 2026-12-01, en línea con una eventual mejora
+    de las expectativas sobre crecimiento y caja.
+  status: ACTIVE
+  ticker: SWKS
+  version: 1

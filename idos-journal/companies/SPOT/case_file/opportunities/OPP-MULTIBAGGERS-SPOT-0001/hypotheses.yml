@@ -1,0 +1,143 @@
+hypotheses:
+- confidence: 0.0
+  falsification:
+  - condition: El crecimiento interanual de ingresos del tercer trimestre de 2027
+      es inferior al 10%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La compañía no publica ingresos comparables para ambos trimestres que
+      permitan verificar el crecimiento.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El crecimiento interanual de ingresos del tercer trimestre de 2027 es inferior
+    al 10%.
+  - La compañía no publica ingresos comparables para ambos trimestres que permitan
+    verificar el crecimiento.
+  horizon: medio
+  id: H1-OPP-MULTIBAGGERS-SPOT-0001
+  opportunity_id: OPP-MULTIBAGGERS-SPOT-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-11-15'
+    expected: 10.0
+    met: null
+    metric: crecimiento interanual de ingresos en el tercer trimestre
+    prediction: Los ingresos del tercer trimestre de 2027 serán al menos un 10% superiores
+      a los del tercer trimestre de 2026, medidos en euros y sobre una base comparable.
+    unit: porcentaje mínimo
+  priority: important
+  probability: 0.5
+  rationale: La evidencia aportada indica expansión de ingresos, pero no permite determinar
+    su ritmo, composición ni sostenibilidad. La hipótesis supone que la demanda de
+    suscripciones y la monetización publicitaria seguirán sosteniendo el crecimiento.
+  review_trigger: Dejar de creerla si los resultados publicados del tercer trimestre
+    de 2027 muestran crecimiento interanual inferior al 10%, o si antes de esa fecha
+    la compañía revisa a la baja sus perspectivas de ingresos de forma que haga improbable
+    alcanzar ese umbral.
+  secondary_hypotheses: []
+  statement: Spotify mantendrá el crecimiento de su negocio de suscripción y publicidad,
+    reflejado en un aumento interanual de los ingresos en el tercer trimestre de 2027.
+  status: ACTIVE
+  ticker: SPOT
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El FCF acumulado de los cuatro trimestres terminados el 30 de septiembre
+      de 2027 es cero o negativo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El margen bruto del tercer trimestre de 2027 aumenta menos de 0,5 puntos
+      porcentuales interanuales o disminuye.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El FCF acumulado de los cuatro trimestres terminados el 30 de septiembre de 2027
+    es cero o negativo.
+  - El margen bruto del tercer trimestre de 2027 aumenta menos de 0,5 puntos porcentuales
+    interanuales o disminuye.
+  horizon: medio
+  id: H2-OPP-MULTIBAGGERS-SPOT-0001
+  opportunity_id: OPP-MULTIBAGGERS-SPOT-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-11-15'
+    expected: 0.5
+    met: null
+    metric: FCF de los últimos cuatro trimestres y cambio interanual del margen bruto
+    prediction: El FCF acumulado de los cuatro trimestres terminados el 30 de septiembre
+      de 2027 será superior a cero y el margen bruto del tercer trimestre de 2027
+      será al menos 0,5 puntos porcentuales mayor que el del tercer trimestre de 2026.
+    unit: FCF superior a 0 euros y margen bruto +0,5 puntos porcentuales como mínimo
+  priority: critical
+  probability: 0.5
+  rationale: La evidencia suministrada señala mejora del margen bruto y FCF positivo.
+    Si el crecimiento de ingresos no exige aumentos desproporcionados de costes de
+    contenido, marketing y personal, la generación de caja puede mantenerse. Los datos
+    disponibles no bastan para confirmar esa relación ni su continuidad.
+  review_trigger: Dejar de creerla al publicarse los resultados del tercer trimestre
+    de 2027 si falla cualquiera de los dos umbrales; también si un cambio contable
+    material impide comparar el margen bruto o el FCF con los periodos anteriores.
+  secondary_hypotheses:
+  - H1-OPP-MULTIBAGGERS-SPOT-0001
+  statement: Spotify conservará la mejora de rentabilidad operativa observada en los
+    datos aportados y generará flujo de caja libre positivo en los doce meses terminados
+    el tercer trimestre de 2027.
+  status: ACTIVE
+  ticker: SPOT
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La rentabilidad total de SPOT menos la rentabilidad total de XLC es
+      inferior a 5 puntos porcentuales al cierre del 1 de diciembre de 2027.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: No se dispone de datos de precios ajustados comparables para calcular
+      ambas rentabilidades.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La rentabilidad total de SPOT menos la rentabilidad total de XLC es inferior a
+    5 puntos porcentuales al cierre del 1 de diciembre de 2027.
+  - No se dispone de datos de precios ajustados comparables para calcular ambas rentabilidades.
+  horizon: medio
+  id: H3-OPP-MULTIBAGGERS-SPOT-0001
+  opportunity_id: OPP-MULTIBAGGERS-SPOT-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-01'
+    expected: 5.0
+    met: null
+    metric: rentabilidad total relativa de SPOT frente a XLC
+    prediction: Entre el cierre del 1 de diciembre de 2026 y el cierre del 1 de diciembre
+      de 2027, la rentabilidad total de SPOT superará la rentabilidad total de XLC
+      por al menos 5 puntos porcentuales, usando precios ajustados por distribuciones
+      y en dólares estadounidenses.
+    unit: puntos porcentuales de exceso de rentabilidad
+  priority: informational
+  probability: 0.5
+  rationale: La expansión de ingresos, la mejora del margen bruto y el FCF positivo
+    podrían respaldar el desempeño de la acción si se mantienen. Sin previsiones operativas,
+    múltiplos comparables ni un modelo de valoración, no puede afirmarse que la acción
+    esté infravalorada; esta hipótesis evalúa únicamente un resultado relativo futuro.
+  review_trigger: Dejar de creerla al cierre del 1 de diciembre de 2027 si SPOT no
+    supera a XLC por al menos 5 puntos porcentuales; revisar antes si la tesis de
+    crecimiento y rentabilidad queda invalidada por los criterios de H1 o H2.
+  secondary_hypotheses:
+  - H1-OPP-MULTIBAGGERS-SPOT-0001
+  - H2-OPP-MULTIBAGGERS-SPOT-0001
+  statement: La acción de Spotify obtendrá una rentabilidad total superior a la del
+    ETF Communication Services Select Sector SPDR (XLC) durante los doce meses posteriores
+    a la fecha de corte.
+  status: ACTIVE
+  ticker: SPOT
+  version: 1

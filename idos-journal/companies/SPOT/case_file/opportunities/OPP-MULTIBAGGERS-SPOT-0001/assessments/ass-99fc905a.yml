@@ -1,0 +1,31 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación requerida'
+- 'Market error: No validado; el precio objetivo medio informado está cerca de la
+  cotización, pero esa comparación no demuestra valor intrínseco.'
+- 'Thesis: Spotify opera servicios de streaming de audio por suscripción y con publicidad.
+  La evidencia financiera aportada muestra expansión de ingresos, mejora del margen
+  bruto y FCF positivo; la tesis depende'
+generated_at: '2026-12-01T18:34:27.658138-03:00'
+id: ass-99fc905a
+recommendation: REVIEW
+risks:
+- evidencia: El paquete aporta acciones en circulación actuales, pero no una serie
+    histórica compatible.
+  riesgo: La falta de historial de acciones diluidas impide medir dilución y crecimiento
+    del número de acciones.
+- evidencia: StockAnalysis informa FCF de 21 en FY 2022, 674 en FY 2023, 2,284 en
+    FY 2024 y 2,872 en FY 2025; importes reportados por la fuente.
+  riesgo: El crecimiento del FCF fue muy desigual entre ejercicios.
+- evidencia: El paquete describe el modelo de negocio, pero deja sin completar moat_description,
+    geography y products.
+  riesgo: No se aportan datos sobre competencia, derechos de contenido, retención,
+    precios, publicidad ni costos de licencias.
+- evidencia: StockAnalysis informa interest_coverage_ratio de 0 para TTM terminado
+    el 2026-09-30, mientras también informa EBIT positivo; el paquete no aporta el
+    gasto por intereses.
+  riesgo: La cobertura de intereses informada requiere validación.
+score: 68.56
+status: COMPLETED
+version: '3.0'

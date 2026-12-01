@@ -1,0 +1,538 @@
+calidad_evidencia:
+  hechos_verificados: []
+  inferencias_llm:
+  - La mejora histórica de ingresos, margen bruto y FCF puede respaldar una hipótesis
+    de crecimiento, pero no prueba su sostenibilidad ni un moat.
+  - Los extremos de escenarios se usan exclusivamente como anclas observadas del rango
+    de objetivos de analistas.
+  - StockAnalysis informa ingresos de 17,186 y margen bruto de 31.98% para FY 2025.
+  - StockAnalysis informa FCF de 3,195 y EBIT de 3,110 para TTM terminado el 2026-09-30.
+  - El paquete informa cotización de USD 628.594970703125 al 2026-12-01 y rango de
+    objetivos de analistas de USD 446.15 a USD 739.55.
+  preguntas_abiertas:
+  - ¿Cómo evolucionan usuarios, retención, precios, publicidad, costos de contenido
+    y compromisos con titulares de derechos?
+  - ¿Qué historial comparable de acciones diluidas y gasto por intereses permitiría
+    validar los ratios faltantes o dudosos?
+  - ¿Qué previsiones operativas y múltiplos permitirían contrastar el consenso con
+    una valoración fundamental?
+catalizadores_previos: &id001 []
+clasificacion_oportunidad:
+  categoria: Investigación requerida
+  justificacion: El paquete asigna perfil multibaggers y research_priority de 68.56,
+    pero no aporta evidencia suficiente para validar todas las métricas ni establecer
+    una valoración intrínseca.
+comparativa_catalizadores: []
+dominio_business_quality:
+  analisis: El modelo combina suscripciones Premium y publicidad, con acceso a un
+    catálogo de audio y ofertas disponibles en mercados selectos. Los datos aportados
+    muestran mejora histórica de márgenes y FCF, pero no bastan para determinar ventaja
+    competitiva, retornos incrementales sobre capital, poder de fijación de precios
+    o calidad de la asignación de capital.
+  rating: Evidencia parcial; calidad no plenamente evaluable
+dominio_catalizadores:
+- catalizador: Continuación de la expansión de ingresos.
+  evidencia: StockAnalysis informa ingresos de 11,727 en FY 2022 y 17,186 en FY 2025.
+- catalizador: Mejora de margen bruto.
+  evidencia: StockAnalysis informa margen bruto de 24.95% en FY 2022 y 31.98% en FY
+    2025.
+- catalizador: Generación de FCF y posición de caja neta reportadas.
+  evidencia: StockAnalysis informa FCF TTM de 3,195 y caja neta de 6,631, ambos al
+    2026-09-30; importes según la fuente.
+dominio_esg_supply_chain: {}
+dominio_financial_health: {}
+dominio_growth: {}
+dominio_management: {}
+dominio_riesgos:
+- evidencia: El paquete aporta acciones en circulación actuales, pero no una serie
+    histórica compatible.
+  riesgo: La falta de historial de acciones diluidas impide medir dilución y crecimiento
+    del número de acciones.
+- evidencia: StockAnalysis informa FCF de 21 en FY 2022, 674 en FY 2023, 2,284 en
+    FY 2024 y 2,872 en FY 2025; importes reportados por la fuente.
+  riesgo: El crecimiento del FCF fue muy desigual entre ejercicios.
+- evidencia: El paquete describe el modelo de negocio, pero deja sin completar moat_description,
+    geography y products.
+  riesgo: No se aportan datos sobre competencia, derechos de contenido, retención,
+    precios, publicidad ni costos de licencias.
+- evidencia: StockAnalysis informa interest_coverage_ratio de 0 para TTM terminado
+    el 2026-09-30, mientras también informa EBIT positivo; el paquete no aporta el
+    gasto por intereses.
+  riesgo: La cobertura de intereses informada requiere validación.
+error_mercado:
+  catalizador_cambio: Una variación sostenida del crecimiento de ingresos, del margen
+    bruto o del flujo de caja libre podría cambiar la lectura, pero el paquete no
+    aporta catalizadores corporativos fechados.
+  conclusion_error_valoracion: No validado; el precio objetivo medio informado está
+    cerca de la cotización, pero esa comparación no demuestra valor intrínseco.
+  consenso_actual: La cotización observada es USD 628.59 y el consenso de precio objetivo
+    es USD 631.63 al 2026-12-01.
+  hipotesis_contraria: 'Los datos suministrados no permiten establecer que el mercado
+    esté equivocándose: no incluyen previsiones operativas, múltiplos comparables
+    ni un modelo de valoración.'
+  razonamiento: StockAnalysis y Yahoo Finance informan objetivos medios de USD 633.24
+    y USD 630.0133; la media consignada en el paquete es USD 631.63. Son referencias
+    de consenso, no una valoración propia.
+generated_at: '2026-12-01T18:33:01.497858-03:00'
+integridad_tesis: {}
+opinion_valoracion: ''
+opp_id: OPP-MULTIBAGGERS-SPOT-0001
+prompt_inputs:
+  business_model: Spotify Technology S.A., together with its subsidiaries, provides
+    audio streaming subscription services worldwide. It operates in two segments,
+    Premium and Ad-Supported. The Premium segment offers online and offline streaming
+    access to its catalog of music and podcasts, including video, lossless music,
+    and audiobooks in select markets through subscription offerings primarily sold
+    directly to end users and partners. The Ad-Supported segment provides limited
+    on-demand online access to its catalog of music and online and offline access
+    to its catalog of podcasts on computers, tablets, mobile devices, and other smart
+    devices. The company also offers sales, distribution and marketing, contract research
+    and development, and customer and other support services. Spotify Technology S.A.
+    was incorporated in 2006 and is headquartered in Stockholm, Sweden.
+  ceo_tenure: 0
+  debt_to_equity: 0.05
+  fcf_adjusted: null
+  insider_ownership: 0
+  name: Spotify Technology S.A.
+  operating_margin: 14.58
+  pe_ratio: 39.09
+  products: ''
+  revenue: 21360000000.0
+  revenue_growth: 11.32
+  roic: 103.09
+  sector: Communication Services
+  ticker: SPOT
+ratios_investigados:
+- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
+    a sus inputs de evidencia.
+  metric: revenue_cagr_3y_pct
+  period_end: '2025-12-31'
+  sources:
+  - name: StockAnalysis
+    url: https://stockanalysis.com/stocks/spot/financials/
+  status: unavailable
+  unit: percent
+  value: null
+- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
+    a sus inputs de evidencia.
+  metric: fcf_growth_pct
+  period_end: '2025-12-31'
+  sources:
+  - name: StockAnalysis
+    url: https://stockanalysis.com/stocks/spot/financials/
+  status: unavailable
+  unit: percent
+  value: null
+- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
+    a sus inputs de evidencia.
+  metric: fcf_conversion_pct
+  period_end: '2026-09-30'
+  sources:
+  - name: StockAnalysis
+    url: https://stockanalysis.com/stocks/spot/financials/
+  status: unavailable
+  unit: percent
+  value: null
+- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
+    a sus inputs de evidencia.
+  metric: net_debt_ebitda
+  period_end: '2026-09-30'
+  sources:
+  - name: StockAnalysis
+    url: https://stockanalysis.com/stocks/SPOT/statistics/
+  status: unavailable
+  unit: x
+  value: null
+- formula: (diluted_shares_t / diluted_shares_t-1) - 1
+  inputs:
+    shares_outstanding: 205530000
+  limitations: Falta un dato histórico de acciones diluidas o acciones en circulación
+    para el período comparable; una observación actual no permite calcular dilución
+    interanual.
+  metric: dilution_yoy_pct
+  period_end: '2026-09-30'
+  sources:
+  - name: StockAnalysis
+    url: https://stockanalysis.com/stocks/SPOT/statistics/
+  status: unavailable
+  unit: percent
+  value: null
+- limitations: El modelo de Research omitió este ratio; no se infiere un valor y queda
+    pendiente de evidencia verificable.
+  metric: share_count_cagr_3y_pct
+  status: unavailable
+  unit: percent
+  value: null
+- limitations: El modelo de Research omitió este ratio; no se infiere un valor y queda
+    pendiente de evidencia verificable.
+  metric: current_ratio
+  status: unavailable
+  unit: x
+  value: null
+- limitations: El modelo de Research omitió este ratio; no se infiere un valor y queda
+    pendiente de evidencia verificable.
+  metric: interest_coverage
+  status: unavailable
+  unit: x
+  value: null
+- limitations: El modelo de Research omitió este ratio; no se infiere un valor y queda
+    pendiente de evidencia verificable.
+  metric: fcf_runway_months
+  status: unavailable
+  unit: months
+  value: null
+- limitations: El modelo de Research omitió este ratio; no se infiere un valor y queda
+    pendiente de evidencia verificable.
+  metric: gross_margin_pct
+  status: unavailable
+  unit: percent
+  value: null
+research_input_snapshot:
+  analysis_as_of_date: '2026-12-01'
+  business_model: Spotify Technology S.A., together with its subsidiaries, provides
+    audio streaming subscription services worldwide. It operates in two segments,
+    Premium and Ad-Supported. The Premium segment offers online and offline streaming
+    access to its catalog of music and podcasts, including video, lossless music,
+    and audiobooks in select markets through subscription offerings primarily sold
+    directly to end users and partners. The Ad-Supported segment provides limited
+    on-demand online access to its catalog of music and online and offline access
+    to its catalog of podcasts on computers, tablets, mobile devices, and other smart
+    devices. The company also offers sales, distribution and marketing, contract research
+    and development, and customer and other support services. Spotify Technology S.A.
+    was incorporated in 2006 and is headquartered in Stockholm, Sweden.
+  capital_allocation: N/A
+  ceo_tenure: 0
+  current_price: 628.594970703125
+  current_price_as_of_date: '2026-12-01'
+  current_price_source: yfinance
+  debt_maturity_profile: N/A
+  debt_to_equity: 0.05
+  excess_return_roic_wacc: null
+  existing_wiki: ''
+  fcf_adjusted: null
+  financial_data_evidence: '{"conflicts": [], "currency": null, "field_sources": {"analyst_consensus":
+    ["stockanalysis.com"], "beta_5y": ["stockanalysis.com"], "capex_history": ["stockanalysis.com"],
+    "cash_and_investments_history": ["stockanalysis.com"], "current_ratio": ["stockanalysis.com"],
+    "debt_ebitda": ["stockanalysis.com"], "debt_equity_ratio": ["stockanalysis.com"],
+    "ebit": ["stockanalysis.com"], "ebitda": ["stockanalysis.com"], "ebitda_margin_pct":
+    ["stockanalysis.com"], "enterprise_value": ["stockanalysis.com"], "eps_growth_forecast_3y_pct":
+    ["stockanalysis.com"], "eps_history": ["stockanalysis.com"], "ev_ebit": ["stockanalysis.com"],
+    "ev_ebitda": ["stockanalysis.com"], "ev_fcf": ["stockanalysis.com"], "ev_sales":
+    ["stockanalysis.com"], "fcf": ["stockanalysis.com"], "fcf_growth_history": ["stockanalysis.com"],
+    "fcf_history": ["stockanalysis.com"], "fcf_margin_history": ["stockanalysis.com"],
+    "fcf_margin_pct": ["stockanalysis.com"], "fcf_per_share": ["stockanalysis.com"],
+    "fcf_yield_pct": ["stockanalysis.com"], "financial_data_as_of_date": ["stockanalysis.com"],
+    "financial_data_observed_at": ["stockanalysis.com"], "financial_history": ["stockanalysis.com"],
+    "financial_metric_metadata": ["stockanalysis.com"], "financial_period_type": ["stockanalysis.com"],
+    "financials_data_updated_date": ["stockanalysis.com"], "forward_pe": ["stockanalysis.com"],
+    "forward_ps": ["stockanalysis.com"], "gross_margin_history": ["stockanalysis.com"],
+    "gross_margin_pct": ["stockanalysis.com"], "gross_profit_history": ["stockanalysis.com"],
+    "ma_200d": ["stockanalysis.com"], "ma_50d": ["stockanalysis.com"], "market_cap":
+    ["stockanalysis.com"], "net_cash_history": ["stockanalysis.com"], "net_income_history":
+    ["stockanalysis.com"], "operating_cash_flow_history": ["stockanalysis.com"], "operating_income_history":
+    ["stockanalysis.com"], "operating_margin_history": ["stockanalysis.com"], "operating_margin_pct":
+    ["stockanalysis.com"], "p_fcf_ratio": ["stockanalysis.com"], "payout_ratio_pct":
+    ["stockanalysis.com"], "pb_ratio": ["stockanalysis.com"], "pe_ratio_ttm": ["stockanalysis.com"],
+    "peg_ratio": ["stockanalysis.com"], "period_end_date": ["stockanalysis.com"],
+    "pretax_margin_pct": ["stockanalysis.com"], "price_target_avg": ["stockanalysis.com"],
+    "provider_data_updated_date": ["stockanalysis.com"], "ps_ratio_ttm": ["stockanalysis.com"],
+    "quick_ratio": ["stockanalysis.com"], "revenue_growth_forecast_3y_pct": ["stockanalysis.com"],
+    "revenue_growth_history": ["stockanalysis.com"], "revenue_growth_pct": ["stockanalysis.com"],
+    "revenue_history": ["stockanalysis.com"], "revenue_ttm": ["stockanalysis.com"],
+    "roa_pct": ["stockanalysis.com"], "roe_pct": ["stockanalysis.com"], "roic_pct":
+    ["stockanalysis.com"], "shares_outstanding": ["stockanalysis.com"], "short_pct_of_float":
+    ["stockanalysis.com"], "short_ratio": ["stockanalysis.com"], "total_debt_history":
+    ["stockanalysis.com"], "volume_avg": ["stockanalysis.com"]}, "observations": {},
+    "observed_at": "2026-12-01T21:32:34.957460+00:00", "period_end": "2026-09-30",
+    "sources_used": ["stockanalysis.com"]}'
+  geography: ''
+  insider_ownership: 0
+  interest_coverage_ratio: N/D (sin dato verificado)
+  moat_description: ''
+  name: Spotify Technology S.A.
+  operating_margin: 14.58
+  prior_catalysts: *id001
+  products: ''
+  quote_currency: USD
+  recent_events: 'Spotify Technology S.A., together with its subsidiaries, provides
+    audio streaming subscription services worldwide. It operates in two segments,
+    Premium and Ad-Supported. The Premium segment offers online and offline streaming
+    access to its catalog of music and podcasts, including video, lossless music,
+    and audiobooks in select markets through subscription offerings primarily sold
+    directly to end users and partners. The Ad-Supported segment provides limited
+    on-demand online access to its catalog '
+  revenue: 21360000000.0
+  revenue_growth: 11.32
+  roic: 103.09
+  scenario_financial_evidence:
+    source_observations:
+      cash_and_investments_history:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/spot/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+      current_ratio:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/SPOT/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      ebit:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/SPOT/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      ebitda:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/SPOT/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      fcf:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/SPOT/statistics
+        sources:
+        - stockanalysis.com
+        unit: provider_financial_currency
+      fcf_growth_history:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/spot/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+      fcf_history:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/spot/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+      gross_margin_history:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/spot/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+      gross_margin_pct:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/SPOT/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      gross_profit_history:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/spot/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+      interest_coverage_ratio:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/SPOT/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      net_cash_history:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/spot/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+      net_income_history:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/spot/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+      revenue_history:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/spot/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+      revenue_ttm:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/SPOT/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      shares_outstanding:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/SPOT/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      total_debt_history:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/spot/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+    validated_metric_observations: {}
+  scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
+    739.55, "low": 446.15, "mean": 631.63, "median": 631.63, "observed_at": "2026-12-01T18:32:38.202834-03:00",
+    "sources": [{"as_of_date": "2026-12-01", "name": "stockanalysis", "observed_at":
+    "2026-12-01T18:32:38.202834-03:00", "observed_date": "2026-12-01", "target_price":
+    633.24, "url": "https://stockanalysis.com/stocks/spot/forecast/"}, {"as_of_date":
+    "2026-12-01", "name": "yfinance", "observed_at": "2026-12-01T18:32:38.202834-03:00",
+    "observed_date": "2026-12-01", "target_price": 630.0133, "url": "https://finance.yahoo.com/quote/SPOT/"}]},
+    "current_quote": {"as_of_date": "2026-12-01", "currency": "USD", "price": 628.594970703125,
+    "sources": [{"as_of_date": "2026-12-01", "name": "yfinance", "url": "https://finance.yahoo.com/quote/SPOT/"}]}}'
+  sector: Communication Services
+  ticker: SPOT
+research_trigger:
+  discovery_snapshot_hash: ce1b9090ad1099fd27d6c9bcc14a9eb9da5205d0e61773be6ffa3c1a305e822e
+  event_evidence: null
+  input_snapshot_ref:
+    path: research_input_snapshot
+    sha256: ebd4077679b3062636b6db4453fdacda8b69e2d4d0de87f4fd9b03aee2c997b3
+  strategy_id: MULTIBAGGERS
+  strategy_version: '1.5'
+  trigger_type: monthly
+  triggered_at: '2026-12-01T18:33:01.497858-03:00'
+resumen_ejecutivo: ''
+risk_flags:
+- assessment_note: El umbral se presenta como observación para Assessment, no como
+    decisión de inversión.
+  metric: current_ratio
+  observation: 2.13x al 2026-09-30, informado por StockAnalysis.
+  source:
+    name: StockAnalysis
+    url: https://stockanalysis.com/stocks/SPOT/statistics/
+  threshold: below 0.5
+- assessment_note: No se puede evaluar el umbral con la evidencia aportada.
+  metric: dilution_yoy_pct
+  observation: No disponible; falta una serie comparable de acciones.
+  threshold: above 10%
+- assessment_note: No interpretar la cifra como cobertura validada.
+  metric: interest_coverage
+  observation: 0x al 2026-09-30 según StockAnalysis; requiere validación porque falta
+    el gasto por intereses y se informa EBIT positivo.
+  source:
+    name: StockAnalysis
+    url: https://stockanalysis.com/stocks/SPOT/statistics/
+  threshold: below 2.0x
+- assessment_note: El paquete no aporta FCF negativo que permita calcular runway.
+  metric: negative_fcf_runway_months
+  observation: No aplica al FCF TTM positivo reportado de 3,195 al 2026-09-30.
+  threshold: below 12 months
+- assessment_note: Observación informativa; validar unidades antes de su uso.
+  metric: net_debt_ebitda
+  observation: -2.11x calculado con caja neta de 6,631 y EBITDA de 3,140, ambos al
+    2026-09-30; compatibilidad de unidades no explicitada.
+  threshold: above 4.0x
+- assessment_note: No se puede evaluar el umbral con la evidencia aportada.
+  metric: share_count_cagr_3y_pct
+  observation: No disponible; falta historial de acciones para una comparación de
+    tres años.
+  threshold: above 5%
+scenario_analysis:
+  as_of_date: '2026-12-01'
+  currency: USD
+  horizon_date: '2027-12-01'
+  scenarios:
+  - falsifiers:
+    - Mejora sostenida del margen bruto y del FCF en períodos posteriores.
+    id: BEAR
+    key_assumptions:
+    - La mejora de margen bruto observada hasta FY 2025 no continúa.
+    - El crecimiento de FCF se desacelera o revierte respecto de los importes históricos
+      reportados.
+    rationale: Ancla en el extremo bajo del rango de objetivos de analistas informado
+      por el paquete, no valoración intrínseca propia. Representa el resultado adverso
+      dentro de ese rango si la mejora histórica de margen bruto y FCF no se sostiene.
+    sources:
+    - as_of_date: '2026-12-01'
+      name: stockanalysis
+      url: https://stockanalysis.com/stocks/spot/forecast/
+    - as_of_date: '2026-12-01'
+      name: StockAnalysis
+      url: https://stockanalysis.com/stocks/spot/financials/
+    target_price: 446.15
+  - falsifiers:
+    - Contracción de ingresos o deterioro persistente de margen bruto y FCF.
+    id: BULL
+    key_assumptions:
+    - Los ingresos continúan creciendo desde los niveles reportados.
+    - La mejora histórica del margen bruto y el FCF positivo se sostienen.
+    rationale: Ancla en el extremo alto del rango de objetivos de analistas informado
+      por el paquete, no valoración intrínseca propia. Representa el resultado favorable
+      dentro de ese rango si continúan la expansión de ingresos y la mejora de margen
+      y FCF observadas.
+    sources:
+    - as_of_date: '2026-12-01'
+      name: stockanalysis
+      url: https://stockanalysis.com/stocks/spot/forecast/
+    - as_of_date: '2026-12-01'
+      name: StockAnalysis
+      url: https://stockanalysis.com/stocks/spot/financials/
+    target_price: 739.55
+  schema_version: bear_bull_v2
+scenario_validation:
+  errors: []
+  status: valid_pending_decision_board
+score_general: 68.56
+strategy_context: {}
+target_consensus:
+  calculado_at: '2026-12-01T18:32:38.202834-03:00'
+  fuentes:
+    stockanalysis: 633.24
+    yfinance: 630.0133
+  mediana: 631.63
+  n_fuentes: 2
+  promedio: 631.63
+  source_references:
+  - as_of_date: '2026-12-01'
+    name: stockanalysis
+    observed_at: '2026-12-01T18:32:38.202834-03:00'
+    observed_date: '2026-12-01'
+    target_price: 633.24
+    url: https://stockanalysis.com/stocks/spot/forecast/
+  - as_of_date: '2026-12-01'
+    name: yfinance
+    observed_at: '2026-12-01T18:32:38.202834-03:00'
+    observed_date: '2026-12-01'
+    target_price: 630.0133
+    url: https://finance.yahoo.com/quote/SPOT/
+  target_high: 739.55
+  target_low: 446.15
+tesis_inversion: Spotify opera servicios de streaming de audio por suscripción y con
+  publicidad. La evidencia financiera aportada muestra expansión de ingresos, mejora
+  del margen bruto y FCF positivo; la tesis depende de que esas tendencias sean sostenibles,
+  algo que los datos disponibles no permiten confirmar por sí solos.
+ticker: SPOT
+version: '3.0'

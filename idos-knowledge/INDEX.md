@@ -7,7 +7,7 @@ aliases:
 
 # IDOS Company Index
 
-Total: 170 companies tracked
+Total: 174 companies tracked
 
 ## Basic Materials
 - 📄 [[AEM|Agnico Eagle Mines Limited]]
@@ -34,6 +34,7 @@ Total: 170 companies tracked
 - 📄 [[JOYY|JOYY Inc.]]
 - 📄 [[PSO|Pearson plc]]
 - 📄 [[ROKU|Roku, Inc.]]
+- 📄 [[SPOT|Spotify Technology S.A.]]
 - 📄 [[TEO|Telecom Argentina S.A.]]
 - 📄 [[VOD|Vodafone Group Public Limited Company]]
 - 📄 [[VZ|Verizon Communications Inc.]]
@@ -135,6 +136,7 @@ Total: 170 companies tracked
 - 📄 [[MRK|Merck & Co., Inc.]]
 - 📄 [[NVS|Novartis AG]]
 - 📄 [[PFE|Pfizer Inc.]]
+- 📄 [[PHG|Koninklijke Philips N.V.]]
 - 📄 [[TMO|Thermo Fisher Scientific Inc.]]
 - 📄 [[UNH|UnitedHealth Group Incorporated]]
 - 📄 [[VRTX|Vertex Pharmaceuticals Incorporated]]
@@ -192,6 +194,8 @@ Total: 170 companies tracked
 - 📄 [[NVDA|NVIDIA Corporation]]
 - 📄 [[PANW|Palo Alto Networks, Inc.]]
 - 📄 [[SNOW|Snowflake Inc.]]
+- 📄 [[SONY|Sony Group Corporation]]
+- 📄 [[SWKS|Skyworks Solutions, Inc.]]
 - 📄 [[TSM|Taiwan Semiconductor Manufacturing Company Limited]]
 - 📄 [[TWLO|Twilio Inc.]]
 - 📄 [[TXN|Texas Instruments Incorporated]]
