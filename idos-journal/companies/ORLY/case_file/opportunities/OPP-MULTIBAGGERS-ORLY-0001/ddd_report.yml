@@ -1,0 +1,520 @@
+calidad_evidencia:
+  hechos_verificados: []
+  inferencias_llm:
+  - Ingresos crecientes y margen bruto estable son compatibles con continuidad operativa,
+    pero no prueban moat ni retornos atractivos sobre capital.
+  - La diferencia entre FCF FY 2025 y FCF TTM impide tratar la recuperación TTM como
+    una tendencia anual ya consolidada.
+  - StockAnalysis reporta ingresos TTM de USD 18,988 millones y margen bruto de 51.58%
+    al 2026-09-30.
+  - StockAnalysis reporta FCF TTM de USD 2,102 millones y deuda neta de USD 10,032
+    millones al 2026-09-30.
+  - YFinance reporta momentum de precio a 12 meses de -8.1045% y drawdown de 8.2224%
+    al 2026-12-01.
+  preguntas_abiertas:
+  - ¿Cuál es el mercado direccionable, su penetración y la posición competitiva de
+    ORLY?
+  - ¿Qué retornos obtiene ORLY sobre el capital incremental y cómo se reinvierte el
+    flujo de caja?
+  - ¿Cómo se distribuye la deuda por vencimiento y cuál es el gasto por intereses
+    verificable?
+  - ¿Qué expectativas operativas están incorporadas en el precio y en los objetivos
+    de analistas?
+catalizadores_previos: &id001 []
+clasificacion_oportunidad:
+  categoria: Investigación requerida; evidencia financiera parcial
+  justificacion: El paquete aporta métricas financieras y de mercado, pero no incluye
+    descripción del negocio, mercado direccionable, penetración, retornos sobre capital
+    ni datos de acciones históricas suficientes para evaluar toda la tesis.
+comparativa_catalizadores: []
+dominio_business_quality:
+  analisis: Los datos muestran margen bruto estable, ingresos crecientes y FCF positivo.
+    No hay evidencia suficiente en el paquete para juzgar el modelo de negocio, mercado
+    direccionable o penetración, moat, erosión competitiva, reinversión, retornos
+    sobre capital ni calidad del management y su asignación de capital.
+  rating: Incompleto
+dominio_catalizadores:
+- catalizador: Crecimiento de ingresos
+  evidencia: Ingresos reportados de USD 18,988 millones TTM al 2026-09-30, frente
+    a USD 17,782 millones en FY 2025.
+  hito: Verificar si el crecimiento continúa en próximos períodos comparables.
+- catalizador: Margen bruto
+  evidencia: Margen bruto reportado de 51.58% TTM al 2026-09-30 y 51.59% en FY 2025.
+  hito: Comprobar su evolución con datos financieros posteriores.
+- catalizador: Flujo de caja libre
+  evidencia: FCF reportado de USD 2,102 millones TTM al 2026-09-30.
+  hito: Contrastar su conversión y crecimiento con períodos anuales comparables.
+dominio_esg_supply_chain: {}
+dominio_financial_health: {}
+dominio_growth: {}
+dominio_management: {}
+dominio_riesgos:
+- evidencia: La deuda neta equivale aproximadamente a 2.35x EBITDA con datos al 2026-09-30;
+    el historial reportado muestra deuda neta creciente entre FY 2022 y el período
+    actual.
+  implicacion: La capacidad de servicio y la asignación futura de capital no pueden
+    evaluarse plenamente con la información suministrada.
+  riesgo: Apalancamiento
+- evidencia: El FCF reportado para FY 2025 cayó 21.37% frente al período anterior,
+    mientras el FCF TTM al 2026-09-30 creció 34.53% según la serie del proveedor.
+  implicacion: La variación entre períodos aconseja distinguir tendencia TTM de desempeño
+    anual.
+  riesgo: Conversión de resultados en caja
+- evidencia: El current ratio reportado al 2026-09-30 es 0.77x.
+  implicacion: El paquete no detalla vencimientos ni composición de activos y pasivos
+    corrientes.
+  riesgo: Liquidez corriente
+- evidencia: El proveedor reporta interest coverage de 0x al 2026-09-30.
+  implicacion: 'El valor requiere verificación: no se proporciona gasto por intereses
+    y no debe interpretarse como una medida validada de capacidad de pago.'
+  riesgo: Cobertura de intereses
+error_mercado:
+  catalizador_cambio: La evidencia financiera posterior al 2026-09-30 sobre ingresos,
+    márgenes y flujo de caja podría cambiar la lectura; el paquete no identifica fechas
+    de próximos eventos.
+  conclusion_error_valoracion: 'No se valida un error de valoración: faltan expectativas
+    operativas comparables y un método de valoración con inputs fechados.'
+  consenso_actual: El consenso de precio objetivo reportado es USD 106.41, con rango
+    USD 91–122; la cotización reportada es USD 93.035 al 2026-12-01. Son referencias
+    observadas, no valoraciones intrínsecas.
+  hipotesis_contraria: La cotización y el consenso pueden no reflejar una desaceleración
+    o deterioro del flujo de caja libre; el paquete no aporta estimaciones de crecimiento,
+    expectativas incorporadas ni valoración fundamental para comprobarlo.
+  razonamiento: El precio cayó 8.1045% en los 12 meses hasta 2026-12-01, mientras
+    el consenso medio reportado supera la cotización; ni ese movimiento ni el consenso
+    demuestran infravaloración.
+generated_at: '2026-12-01T18:20:28.978756-03:00'
+integridad_tesis: {}
+opinion_valoracion: ''
+opp_id: OPP-MULTIBAGGERS-ORLY-0001
+prompt_inputs:
+  business_model: ''
+  ceo_tenure: 0
+  debt_to_equity: 0
+  fcf_adjusted: null
+  insider_ownership: 0
+  name: ORLY
+  operating_margin: 19.57
+  pe_ratio: 28.5
+  products: ''
+  revenue: 18990000000.0
+  revenue_growth: 8.73
+  roic: 36.38
+  sector: ''
+  ticker: ORLY
+ratios_investigados:
+- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
+    a sus inputs de evidencia.
+  metric: revenue_cagr_3y_pct
+  period_end: '2025-12-31'
+  sources:
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/orly/financials/
+  status: unavailable
+  unit: percent
+  value: null
+- formula: FCF growth reportado por el proveedor; no se recalcula
+  inputs:
+    fcf_growth_history:
+      FY 2025: -21.37
+  limitations: Se reporta el crecimiento publicado para FY 2025; el paquete no especifica
+    en ese campo el período base usado por el proveedor.
+  metric: fcf_growth_pct
+  period_end: '2025-12-31'
+  sources:
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/orly/financials/
+  status: reported
+  unit: percent
+  value: -21.37
+- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
+    a sus inputs de evidencia.
+  metric: fcf_conversion_pct
+  period_end: '2026-09-30'
+  sources:
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/ORLY/statistics/
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/orly/financials/
+  status: unavailable
+  unit: percent
+  value: null
+- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
+    a sus inputs de evidencia.
+  metric: net_debt_ebitda
+  period_end: '2026-09-30'
+  sources:
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/orly/financials/
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/ORLY/statistics/
+  status: unavailable
+  unit: x
+  value: null
+- formula: (diluted_shares_t / diluted_shares_t-1) - 1
+  inputs:
+    shares_outstanding: 802050000
+  limitations: Sólo se proporciona shares outstanding para un período; falta el dato
+    comparable del período anterior o una serie histórica de acciones diluidas.
+  metric: dilution_yoy_pct
+  period_end: '2026-09-30'
+  sources:
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/ORLY/statistics/
+  status: unavailable
+  unit: percent
+  value: null
+- limitations: El modelo de Research omitió este ratio; no se infiere un valor y queda
+    pendiente de evidencia verificable.
+  metric: share_count_cagr_3y_pct
+  status: unavailable
+  unit: percent
+  value: null
+- limitations: El modelo de Research omitió este ratio; no se infiere un valor y queda
+    pendiente de evidencia verificable.
+  metric: current_ratio
+  status: unavailable
+  unit: x
+  value: null
+- limitations: El modelo de Research omitió este ratio; no se infiere un valor y queda
+    pendiente de evidencia verificable.
+  metric: interest_coverage
+  status: unavailable
+  unit: x
+  value: null
+- limitations: El modelo de Research omitió este ratio; no se infiere un valor y queda
+    pendiente de evidencia verificable.
+  metric: fcf_runway_months
+  status: unavailable
+  unit: months
+  value: null
+- limitations: El modelo de Research omitió este ratio; no se infiere un valor y queda
+    pendiente de evidencia verificable.
+  metric: gross_margin_pct
+  status: unavailable
+  unit: percent
+  value: null
+research_input_snapshot:
+  analysis_as_of_date: '2026-12-01'
+  business_model: ''
+  capital_allocation: N/A
+  ceo_tenure: 0
+  current_price: 93.03500366210938
+  current_price_as_of_date: '2026-12-01'
+  current_price_source: yfinance
+  debt_maturity_profile: N/A
+  debt_to_equity: 0
+  excess_return_roic_wacc: null
+  existing_wiki: ''
+  fcf_adjusted: null
+  financial_data_evidence: '{"conflicts": [], "currency": null, "field_sources": {"analyst_consensus":
+    ["stockanalysis.com"], "beta_5y": ["stockanalysis.com"], "capex_history": ["stockanalysis.com"],
+    "cash_and_investments_history": ["stockanalysis.com"], "current_ratio": ["stockanalysis.com"],
+    "debt_ebitda": ["stockanalysis.com"], "debt_equity_ratio": ["stockanalysis.com"],
+    "ebit": ["stockanalysis.com"], "ebitda": ["stockanalysis.com"], "ebitda_margin_pct":
+    ["stockanalysis.com"], "enterprise_value": ["stockanalysis.com"], "eps_growth_forecast_3y_pct":
+    ["stockanalysis.com"], "eps_history": ["stockanalysis.com"], "ev_ebit": ["stockanalysis.com"],
+    "ev_ebitda": ["stockanalysis.com"], "ev_fcf": ["stockanalysis.com"], "ev_sales":
+    ["stockanalysis.com"], "fcf": ["stockanalysis.com"], "fcf_growth_history": ["stockanalysis.com"],
+    "fcf_history": ["stockanalysis.com"], "fcf_margin_history": ["stockanalysis.com"],
+    "fcf_margin_pct": ["stockanalysis.com"], "fcf_per_share": ["stockanalysis.com"],
+    "fcf_yield_pct": ["stockanalysis.com"], "financial_data_as_of_date": ["stockanalysis.com"],
+    "financial_data_observed_at": ["stockanalysis.com"], "financial_history": ["stockanalysis.com"],
+    "financial_metric_metadata": ["stockanalysis.com"], "financial_period_type": ["stockanalysis.com"],
+    "financials_data_updated_date": ["stockanalysis.com"], "forward_pe": ["stockanalysis.com"],
+    "forward_ps": ["stockanalysis.com"], "gross_margin_history": ["stockanalysis.com"],
+    "gross_margin_pct": ["stockanalysis.com"], "gross_profit_history": ["stockanalysis.com"],
+    "ma_200d": ["stockanalysis.com"], "ma_50d": ["stockanalysis.com"], "market_cap":
+    ["stockanalysis.com"], "net_cash_history": ["stockanalysis.com"], "net_income_history":
+    ["stockanalysis.com"], "operating_cash_flow_history": ["stockanalysis.com"], "operating_income_history":
+    ["stockanalysis.com"], "operating_margin_history": ["stockanalysis.com"], "operating_margin_pct":
+    ["stockanalysis.com"], "p_fcf_ratio": ["stockanalysis.com"], "payout_ratio_pct":
+    ["stockanalysis.com"], "pb_ratio": ["stockanalysis.com"], "pe_ratio_ttm": ["stockanalysis.com"],
+    "peg_ratio": ["stockanalysis.com"], "period_end_date": ["stockanalysis.com"],
+    "pretax_margin_pct": ["stockanalysis.com"], "price_target_avg": ["stockanalysis.com"],
+    "provider_data_updated_date": ["stockanalysis.com"], "ps_ratio_ttm": ["stockanalysis.com"],
+    "quick_ratio": ["stockanalysis.com"], "revenue_growth_forecast_3y_pct": ["stockanalysis.com"],
+    "revenue_growth_history": ["stockanalysis.com"], "revenue_growth_pct": ["stockanalysis.com"],
+    "revenue_history": ["stockanalysis.com"], "revenue_ttm": ["stockanalysis.com"],
+    "roa_pct": ["stockanalysis.com"], "roe_pct": ["stockanalysis.com"], "roic_pct":
+    ["stockanalysis.com"], "shares_outstanding": ["stockanalysis.com"], "short_pct_of_float":
+    ["stockanalysis.com"], "short_ratio": ["stockanalysis.com"], "total_debt_history":
+    ["stockanalysis.com"], "volume_avg": ["stockanalysis.com"]}, "observations": {},
+    "observed_at": "2026-12-01T21:20:01.170514+00:00", "period_end": "2026-09-30",
+    "sources_used": ["stockanalysis.com"]}'
+  geography: ''
+  insider_ownership: 0
+  interest_coverage_ratio: N/D (sin dato verificado)
+  moat_description: ''
+  name: ORLY
+  operating_margin: 19.57
+  prior_catalysts: *id001
+  products: ''
+  quote_currency: USD
+  recent_events: ''
+  revenue: 18990000000.0
+  revenue_growth: 8.73
+  roic: 36.38
+  scenario_financial_evidence:
+    source_observations:
+      cash_and_investments_history:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/orly/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+      current_ratio:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/ORLY/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      ebit:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/ORLY/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      ebitda:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/ORLY/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      fcf:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/ORLY/statistics
+        sources:
+        - stockanalysis.com
+        unit: provider_financial_currency
+      fcf_growth_history:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/orly/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+      fcf_history:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/orly/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+      gross_margin_history:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/orly/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+      gross_margin_pct:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/ORLY/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      gross_profit_history:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/orly/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+      interest_coverage_ratio:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/ORLY/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      net_cash_history:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/orly/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+      net_income_history:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/orly/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+      revenue_history:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/orly/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+      revenue_ttm:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/ORLY/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      shares_outstanding:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/ORLY/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      total_debt_history:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/orly/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+    validated_metric_observations: {}
+  scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
+    122.0, "low": 91.0, "mean": 106.41, "median": 106.41, "observed_at": "2026-12-01T18:20:04.437213-03:00",
+    "sources": [{"as_of_date": "2026-12-01", "name": "stockanalysis", "observed_at":
+    "2026-12-01T18:20:04.437213-03:00", "observed_date": "2026-12-01", "target_price":
+    106.41, "url": "https://stockanalysis.com/stocks/orly/forecast/"}, {"as_of_date":
+    "2026-12-01", "name": "yfinance", "observed_at": "2026-12-01T18:20:04.437213-03:00",
+    "observed_date": "2026-12-01", "target_price": 106.40741, "url": "https://finance.yahoo.com/quote/ORLY/"}]},
+    "current_quote": {"as_of_date": "2026-12-01", "currency": "USD", "price": 93.03500366210938,
+    "sources": [{"as_of_date": "2026-12-01", "name": "yfinance", "url": "https://finance.yahoo.com/quote/ORLY/"}]}}'
+  sector: ''
+  ticker: ORLY
+research_trigger:
+  discovery_snapshot_hash: f3fa157bfd36b3404d82d9598d63f6fce5e6ee49193be9277e5a991f8f619975
+  event_evidence: null
+  input_snapshot_ref:
+    path: research_input_snapshot
+    sha256: 1862823dd177a45ea97ced7e038d3355c43bbeb4af5275b8a5f7ca5ebdb4b584
+  strategy_id: MULTIBAGGERS
+  strategy_version: '1.5'
+  trigger_type: monthly
+  triggered_at: '2026-12-01T18:20:28.978756-03:00'
+resumen_ejecutivo: ''
+risk_flags:
+- metric: current_ratio
+  observation: 0.77x al 2026-09-30; no cruza el umbral configurado.
+  source: https://stockanalysis.com/stocks/ORLY/statistics/
+  threshold: below 0.5x
+- metric: dilution_yoy_pct
+  observation: No disponible; faltan acciones comparables de dos períodos.
+  source: https://stockanalysis.com/stocks/ORLY/statistics/
+  threshold: above 10%
+- metric: interest_coverage
+  observation: El proveedor reporta 0x al 2026-09-30; requiere verificación por falta
+    de EBIT e interés verificables en escala compatible.
+  source: https://stockanalysis.com/stocks/ORLY/statistics/
+  threshold: below 2.0x
+- metric: negative_fcf_runway_months
+  observation: No aplica al FCF TTM reportado como positivo; no se estima runway.
+  source: https://stockanalysis.com/stocks/ORLY/statistics/
+  threshold: below 12 months
+- metric: net_debt_ebitda
+  observation: 'No validable: las escalas/unidades de los inputs no son verificablemente
+    compatibles.'
+  source: https://stockanalysis.com/stocks/orly/financials/
+  threshold: above 4.0x
+- metric: share_count_cagr_3y_pct
+  observation: No es uno de los ratios solicitados para esta revisión y el paquete
+    no aporta una serie histórica de acciones suficiente.
+  source: https://stockanalysis.com/stocks/ORLY/statistics/
+  threshold: above 5%
+scenario_analysis:
+  as_of_date: '2026-12-01'
+  currency: USD
+  horizon_date: '2027-12-01'
+  scenarios:
+  - falsifiers:
+    - Evidencia posterior de deterioro operativo material podría hacer que el extremo
+      bajo no represente el peor resultado plausible.
+    id: BEAR
+    key_assumptions:
+    - El precio objetivo bajo reportado es comparable en USD.
+    - Los datos financieros disponibles no bastan para derivar una valoración independiente.
+    rationale: Ancla en el extremo inferior del rango de consenso observado, no en
+      una valoración intrínseca propia. Es el peor extremo observado; un deterioro
+      de ingresos, márgenes o FCF sería consistente con ese resultado, pero no hay
+      evidencia del paquete que cuantifique tal deterioro.
+    sources:
+    - as_of_date: '2026-12-01'
+      name: stockanalysis
+      url: https://stockanalysis.com/stocks/orly/forecast/
+    target_price: 91
+  - falsifiers:
+    - Una reversión sostenida de ingresos, margen bruto o FCF refutaría la compatibilidad
+      de este resultado favorable con la evidencia operativa.
+    id: BULL
+    key_assumptions:
+    - El precio objetivo alto reportado es comparable en USD.
+    - La continuidad de las tendencias financieras observadas es una condición, no
+      una previsión validada.
+    rationale: Ancla en el extremo superior del rango de consenso observado, no en
+      una valoración intrínseca propia. Es el mejor extremo observado; ingresos crecientes,
+      margen bruto estable y FCF TTM positivo son compatibles con un resultado favorable,
+      pero no demuestran que se alcance.
+    sources:
+    - as_of_date: '2026-12-01'
+      name: stockanalysis
+      url: https://stockanalysis.com/stocks/orly/forecast/
+    target_price: 122
+  schema_version: bear_bull_v2
+scenario_validation:
+  errors: []
+  status: valid_pending_decision_board
+score_general: 58
+strategy_context: {}
+target_consensus:
+  calculado_at: '2026-12-01T18:20:04.437213-03:00'
+  fuentes:
+    stockanalysis: 106.41
+    yfinance: 106.40741
+  mediana: 106.41
+  n_fuentes: 2
+  promedio: 106.41
+  source_references:
+  - as_of_date: '2026-12-01'
+    name: stockanalysis
+    observed_at: '2026-12-01T18:20:04.437213-03:00'
+    observed_date: '2026-12-01'
+    target_price: 106.41
+    url: https://stockanalysis.com/stocks/orly/forecast/
+  - as_of_date: '2026-12-01'
+    name: yfinance
+    observed_at: '2026-12-01T18:20:04.437213-03:00'
+    observed_date: '2026-12-01'
+    target_price: 106.40741
+    url: https://finance.yahoo.com/quote/ORLY/
+  target_high: 122.0
+  target_low: 91.0
+tesis_inversion: La evidencia disponible muestra crecimiento de ingresos y margen
+  bruto estable, junto con flujo de caja libre positivo en el TTM terminado el 2026-09-30.
+  No permite validar mercado direccionable, penetración, ventaja competitiva, reinversión
+  productiva ni retornos sobre capital; la tesis de crecimiento de largo plazo permanece
+  incompleta.
+ticker: ORLY
+version: '3.0'

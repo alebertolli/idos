@@ -1,0 +1,137 @@
+assessments:
+  BusinessAssessmentEngine:
+    confidence: MEDIUM
+    dependencies: []
+    engine: BusinessAssessmentEngine
+    evidence_ids: []
+    findings:
+    - detail: 'Exceptional ROIC: 36.38%'
+      type: POSITIVE
+    generated_at: '2026-12-01T18:21:58.408011-03:00'
+    id: BusinessAssessmentEngine-20261201182158
+    recommendation: NEUTRAL
+    risks: []
+    score: 64
+    status: COMPLETED
+    version: '1.0'
+  PortfolioAssessmentEngine:
+    confidence: LOW
+    dependencies: []
+    engine: PortfolioAssessmentEngine
+    evidence_ids: []
+    findings:
+    - detail: Private family portfolio source is not connected; portfolio fit is not
+        assessed
+      type: PENDING
+    generated_at: '2026-12-01T18:21:58.408062-03:00'
+    id: PortfolioAssessmentEngine-20261201182158
+    recommendation: NOT_ASSESSED
+    risks:
+    - detail: Do not infer capacity, diversification, or position count from missing
+        or paper data
+      type: DATA_UNAVAILABLE
+    score: 50
+    status: COMPLETED
+    version: '1.1'
+  RecoveryAssessmentEngine:
+    confidence: MEDIUM
+    dependencies: []
+    engine: RecoveryAssessmentEngine
+    evidence_ids: []
+    findings:
+    - dimension: business_momentum
+      level: MEDIUM
+      score: 60
+      type: DIMENSION
+    - dimension: valuation_gap
+      level: MEDIUM
+      score: 50
+      type: DIMENSION
+    - dimension: market_expectations
+      level: MEDIUM
+      score: 50
+      type: DIMENSION
+    - dimension: catalysts
+      level: MEDIUM
+      score: 45
+      type: DIMENSION
+    - dimension: technical_confirmation
+      level: MEDIUM
+      score: 50
+      type: DIMENSION
+    - dimension: risk_compression
+      level: MEDIUM
+      score: 60
+      type: DIMENSION
+    generated_at: '2026-12-01T18:21:58.408047-03:00'
+    id: RecoveryAssessmentEngine-20261201182158
+    recommendation: MODERATE
+    risks: []
+    score: 52
+    status: COMPLETED
+    version: '1.0'
+  RiskAssessmentEngine:
+    confidence: MEDIUM
+    dependencies: []
+    engine: RiskAssessmentEngine
+    evidence_ids: []
+    findings:
+    - detail: Low leverage
+      type: POSITIVE
+    generated_at: '2026-12-01T18:21:58.408057-03:00'
+    id: RiskAssessmentEngine-20261201182158
+    recommendation: LOW_RISK
+    risks:
+    - detail: 'Current ratio below 1: 0.8x'
+      type: LIQUIDITY
+    score: 70
+    status: COMPLETED
+    version: '1.0'
+  ValuationAssessmentEngine:
+    confidence: MEDIUM
+    dependencies: []
+    engine: ValuationAssessmentEngine
+    evidence_ids: []
+    findings: []
+    generated_at: '2026-12-01T18:21:58.408024-03:00'
+    id: ValuationAssessmentEngine-20261201182158
+    recommendation: FAIR
+    risks: []
+    score: 50
+    status: COMPLETED
+    version: '1.1'
+conviction_score: 58
+created_at: '2026-12-01T18:21:58.408130-03:00'
+financial_data_quality:
+  as_of_basis: period_end_date
+  as_of_date: '2026-09-30'
+  as_of_date_source: stockanalysis.com
+  conflicting_core_metrics: []
+  core_metric_coverage: 5/5
+  missing_core_metrics: []
+  missing_provenance: []
+  source: stockanalysis.com
+  status: good
+  unreconciled_core_metrics: []
+generated_at: '2026-12-01T18:21:58.408234-03:00'
+opportunity_id: OPP-MULTIBAGGERS-ORLY-0001
+reasoning: 'Rules blocked: RULE-001, RULE-005'
+recommendation: BLOCKED
+rules_details:
+  RULE-001: 'Business quality: 64/70'
+  RULE-003: 'Rerating: 52/50'
+  RULE-004: 'Risk: 70/50'
+  RULE-005: 'Conviction: 58/65'
+  RULE-008: B/R 17.8:1 ✅ (Bull +31.7% / Bear -1.8%)
+  RULE-010: Fuente y fecha de corte verificadas; cobertura 5/5
+rules_failed:
+- RULE-001
+- RULE-005
+rules_passed:
+- RULE-003
+- RULE-004
+- RULE-008
+- RULE-010
+scenario_hash: b23b533f91edf2bc7488300a27ee19c3433c223880da5f4655709944c3172f8b
+status: BLOCKED
+type: opportunity:transitioned
