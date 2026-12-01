@@ -1,6 +1,6 @@
 # IDOS DDD Research Digest
 
-_Generado: 2026-11-30 22:15 AR _
+_Generado: 2026-12-01 15:45 AR _
 
 ## Resumen
 
