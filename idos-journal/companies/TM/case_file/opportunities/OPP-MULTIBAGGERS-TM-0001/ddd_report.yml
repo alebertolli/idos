@@ -1,0 +1,516 @@
+calidad_evidencia:
+  hechos_verificados: []
+  inferencias_llm:
+  - Interpretación de riesgo de deuda basada en net cash negativo
+  - Suposición de unidades consistentes entre deuda y EBITDA
+  - Precio actual 213.93 USD (yfinance, 2026-12-01)
+  - Cobertura de intereses 0 (stockanalysis, 2026-09-30)
+  - FCF -808,617 (stockanalysis, 2026-09-30)
+  - Net income 4,311,118 (stockanalysis, 2026-09-30)
+  preguntas_abiertas:
+  - ¿Cuál es la composición exacta de la deuda (corto vs largo plazo)?
+  - ¿Datos de dilución de acciones disponibles?
+catalizadores_previos: &id001 []
+clasificacion_oportunidad:
+  categoria: Neutral
+  justificacion: 'Evidencia mixta: margen bruto estable, pero flujo de caja libre
+    negativo y cobertura de intereses nula.'
+comparativa_catalizadores: []
+dominio_business_quality:
+  analisis: Modelo de negocio diversificado y margen bruto estable, pero la generación
+    de efectivo es insuficiente y la deuda neta es alta.
+  rating: Adecuado
+dominio_catalizadores:
+- catalizador: Recuperación de ventas en mercados emergentes
+  impacto: Positivo
+- catalizador: Innovación en vehículos eléctricos
+  impacto: Positivo
+- catalizador: Reducción de costos operativos
+  impacto: Positivo
+- catalizador: Mejora de la generación de flujo de caja libre
+  impacto: Positivo
+dominio_esg_supply_chain: {}
+dominio_financial_health: {}
+dominio_growth: {}
+dominio_management: {}
+dominio_riesgos:
+- impacto: Alto
+  riesgo: Cobertura de intereses insuficiente
+- impacto: Alto
+  riesgo: Flujo de caja libre negativo
+- impacto: Medio
+  riesgo: Deuda neta elevada
+- impacto: Desconocido
+  riesgo: Dilución potencial de acciones
+error_mercado:
+  catalizador_cambio: Mejora de la generación de flujo de caja libre y reducción de
+    deuda.
+  conclusion_error_valoracion: Posible sesgo a la baja en la valoración del mercado.
+  consenso_actual:
+    currency: USD
+    high: 253.0
+    low: 230.0
+    mean: 238.08
+  hipotesis_contraria: El precio actual (213.93 USD) sugiere subvaloración respecto
+    al rango bajo del consenso.
+  razonamiento: El precio está por debajo del extremo inferior del consenso, indicando
+    que el mercado podría estar descontando riesgos no materializados.
+generated_at: '2026-12-01T18:43:31.838919-03:00'
+integridad_tesis: {}
+opinion_valoracion: ''
+opp_id: OPP-MULTIBAGGERS-TM-0001
+prompt_inputs:
+  business_model: Toyota Motor Corporation designs, manufactures, assembles, and sells
+    passenger vehicles, minivans and commercial vehicles, and related parts and accessories
+    in Japan, North America, Europe, Asia, Central and South America, Oceania, Africa,
+    the Middle East, and internationally. The company operates through Automotive,
+    Financial Services, and All Other segments. The company offers subcompact and
+    compact cars; mini-vehicles; mid-size, luxury, sports, and specialty cars; recreational
+    and sport-utility vehicles; pickup trucks; minivans; trucks; and buses. It also
+    develops and sells battery and hybrid electric vehicles and batteries. In addition,
+    the company provides financial services, such as retail financing and leasing,
+    wholesale financing, insurance, and credit cards. Further, it operates GAZOO.com,
+    a web portal for automobile information, as well as engages in telecommunications
+    and other businesses. It offers vehicles under the Toyota and Lexus brand names.
+    It has strategic manufacturing alliance with Joby Aviation, Inc. to establish
+    a joint venture to realize air mobility. Toyota Motor Corporation was founded
+    in 1933 and is headquartered in Toyota, Japan.
+  ceo_tenure: 0
+  debt_to_equity: 0.0113
+  fcf_adjusted: null
+  insider_ownership: 0
+  name: Toyota Motor Corporation
+  operating_margin: 7.46
+  pe_ratio: 9.99
+  products: ''
+  revenue: 337360000000.0
+  revenue_growth: 7.35
+  roic: 4.86
+  sector: Consumer Cyclical
+  ticker: TM
+ratios_investigados:
+- formula: (revenue_t / revenue_t-3)^(1/3) - 1
+  inputs:
+    revenue_history: FY 2023 no disponible
+  limitations: Falta el dato de ingresos de FY 2023 para calcular el CAGR de 3 años.
+  metric: revenue_cagr_3y_pct
+  period_end: '2026-09-30'
+  sources: []
+  status: unavailable
+  unit: percent
+  value: null
+- formula: (FCF_t / FCF_t-1) - 1
+  inputs:
+    fcf_history: No hay dos periodos consecutivos con FCF positivo
+  limitations: Los valores de FCF son negativos en la mayoría de los periodos, impidiendo
+    cálculo.
+  metric: fcf_growth_pct
+  period_end: '2026-09-30'
+  sources: []
+  status: unavailable
+  unit: percent
+  value: null
+- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
+    a sus inputs de evidencia.
+  metric: fcf_conversion_pct
+  period_end: '2026-09-30'
+  sources:
+  - as_of_date: '2026-12-01'
+    name: stockanalysis
+    url: https://stockanalysis.com/stocks/tm/financials/
+  - as_of_date: '2026-12-01'
+    name: stockanalysis
+    url: https://stockanalysis.com/stocks/tm/financials/
+  status: unavailable
+  unit: percent
+  value: null
+- formula: (total_debt - cash_and_equivalents) / EBITDA
+  inputs:
+    cash_and_investments_history: 14226496.0
+    ebitda: 37890000000.0
+    total_debt_history: 43199819.0
+  limitations: Unidades de deuda/cash (millones) y EBITDA (dólares) no son comparables.
+  metric: net_debt_ebitda
+  period_end: '2026-09-30'
+  sources: []
+  status: unavailable
+  unit: x
+  value: null
+- formula: (diluted_shares_t / diluted_shares_t-1) - 1
+  inputs:
+    diluted_shares_history: No disponible
+  limitations: Falta información de acciones diluidas históricas.
+  metric: dilution_yoy_pct
+  period_end: '2026-09-30'
+  sources: []
+  status: unavailable
+  unit: percent
+  value: null
+- limitations: El modelo de Research omitió este ratio; no se infiere un valor y queda
+    pendiente de evidencia verificable.
+  metric: share_count_cagr_3y_pct
+  status: unavailable
+  unit: percent
+  value: null
+- limitations: El modelo de Research omitió este ratio; no se infiere un valor y queda
+    pendiente de evidencia verificable.
+  metric: current_ratio
+  status: unavailable
+  unit: x
+  value: null
+- limitations: El modelo de Research omitió este ratio; no se infiere un valor y queda
+    pendiente de evidencia verificable.
+  metric: interest_coverage
+  status: unavailable
+  unit: x
+  value: null
+- limitations: El modelo de Research omitió este ratio; no se infiere un valor y queda
+    pendiente de evidencia verificable.
+  metric: fcf_runway_months
+  status: unavailable
+  unit: months
+  value: null
+- limitations: El modelo de Research omitió este ratio; no se infiere un valor y queda
+    pendiente de evidencia verificable.
+  metric: gross_margin_pct
+  status: unavailable
+  unit: percent
+  value: null
+research_input_snapshot:
+  analysis_as_of_date: '2026-12-01'
+  business_model: Toyota Motor Corporation designs, manufactures, assembles, and sells
+    passenger vehicles, minivans and commercial vehicles, and related parts and accessories
+    in Japan, North America, Europe, Asia, Central and South America, Oceania, Africa,
+    the Middle East, and internationally. The company operates through Automotive,
+    Financial Services, and All Other segments. The company offers subcompact and
+    compact cars; mini-vehicles; mid-size, luxury, sports, and specialty cars; recreational
+    and sport-utility vehicles; pickup trucks; minivans; trucks; and buses. It also
+    develops and sells battery and hybrid electric vehicles and batteries. In addition,
+    the company provides financial services, such as retail financing and leasing,
+    wholesale financing, insurance, and credit cards. Further, it operates GAZOO.com,
+    a web portal for automobile information, as well as engages in telecommunications
+    and other businesses. It offers vehicles under the Toyota and Lexus brand names.
+    It has strategic manufacturing alliance with Joby Aviation, Inc. to establish
+    a joint venture to realize air mobility. Toyota Motor Corporation was founded
+    in 1933 and is headquartered in Toyota, Japan.
+  capital_allocation: N/A
+  ceo_tenure: 0
+  current_price: 213.92999267578125
+  current_price_as_of_date: '2026-12-01'
+  current_price_source: yfinance
+  debt_maturity_profile: N/A
+  debt_to_equity: 0.0113
+  excess_return_roic_wacc: null
+  existing_wiki: ''
+  fcf_adjusted: null
+  financial_data_evidence: '{"conflicts": [], "currency": null, "field_sources": {"analyst_consensus":
+    ["stockanalysis.com"], "beta_5y": ["stockanalysis.com"], "capex_history": ["stockanalysis.com"],
+    "cash_and_investments_history": ["stockanalysis.com"], "current_ratio": ["stockanalysis.com"],
+    "debt_ebitda": ["stockanalysis.com"], "debt_equity_ratio": ["stockanalysis.com"],
+    "ebit": ["stockanalysis.com"], "ebitda": ["stockanalysis.com"], "ebitda_margin_pct":
+    ["stockanalysis.com"], "enterprise_value": ["stockanalysis.com"], "eps_growth_forecast_3y_pct":
+    ["stockanalysis.com"], "eps_history": ["stockanalysis.com"], "ev_ebit": ["stockanalysis.com"],
+    "ev_ebitda": ["stockanalysis.com"], "ev_fcf": ["stockanalysis.com"], "ev_sales":
+    ["stockanalysis.com"], "fcf": ["stockanalysis.com"], "fcf_growth_history": ["stockanalysis.com"],
+    "fcf_history": ["stockanalysis.com"], "fcf_margin_history": ["stockanalysis.com"],
+    "fcf_margin_pct": ["stockanalysis.com"], "fcf_per_share": ["stockanalysis.com"],
+    "fcf_yield_pct": ["stockanalysis.com"], "financial_data_as_of_date": ["stockanalysis.com"],
+    "financial_data_observed_at": ["stockanalysis.com"], "financial_history": ["stockanalysis.com"],
+    "financial_metric_metadata": ["stockanalysis.com"], "financial_period_type": ["stockanalysis.com"],
+    "financials_data_updated_date": ["stockanalysis.com"], "forward_pe": ["stockanalysis.com"],
+    "forward_ps": ["stockanalysis.com"], "gross_margin_history": ["stockanalysis.com"],
+    "gross_margin_pct": ["stockanalysis.com"], "gross_profit_history": ["stockanalysis.com"],
+    "ma_200d": ["stockanalysis.com"], "ma_50d": ["stockanalysis.com"], "market_cap":
+    ["stockanalysis.com"], "net_cash_history": ["stockanalysis.com"], "net_income_history":
+    ["stockanalysis.com"], "operating_cash_flow_history": ["stockanalysis.com"], "operating_income_history":
+    ["stockanalysis.com"], "operating_margin_history": ["stockanalysis.com"], "operating_margin_pct":
+    ["stockanalysis.com"], "p_fcf_ratio": ["stockanalysis.com"], "payout_ratio_pct":
+    ["stockanalysis.com"], "pb_ratio": ["stockanalysis.com"], "pe_ratio_ttm": ["stockanalysis.com"],
+    "peg_ratio": ["stockanalysis.com"], "period_end_date": ["stockanalysis.com"],
+    "pretax_margin_pct": ["stockanalysis.com"], "price_target_avg": ["stockanalysis.com"],
+    "provider_data_updated_date": ["stockanalysis.com"], "ps_ratio_ttm": ["stockanalysis.com"],
+    "quick_ratio": ["stockanalysis.com"], "revenue_growth_forecast_3y_pct": ["stockanalysis.com"],
+    "revenue_growth_history": ["stockanalysis.com"], "revenue_growth_pct": ["stockanalysis.com"],
+    "revenue_history": ["stockanalysis.com"], "revenue_ttm": ["stockanalysis.com"],
+    "roa_pct": ["stockanalysis.com"], "roe_pct": ["stockanalysis.com"], "roic_pct":
+    ["stockanalysis.com"], "shares_outstanding": ["stockanalysis.com"], "short_pct_of_float":
+    ["stockanalysis.com"], "short_ratio": ["stockanalysis.com"], "total_debt_history":
+    ["stockanalysis.com"], "volume_avg": ["stockanalysis.com"]}, "observations": {},
+    "observed_at": "2026-12-01T21:43:17.194513+00:00", "period_end": "2026-09-30",
+    "sources_used": ["stockanalysis.com"]}'
+  geography: ''
+  insider_ownership: 0
+  interest_coverage_ratio: N/D (sin dato verificado)
+  moat_description: ''
+  name: Toyota Motor Corporation
+  operating_margin: 7.46
+  prior_catalysts: *id001
+  products: ''
+  quote_currency: USD
+  recent_events: Toyota Motor Corporation designs, manufactures, assembles, and sells
+    passenger vehicles, minivans and commercial vehicles, and related parts and accessories
+    in Japan, North America, Europe, Asia, Central and South America, Oceania, Africa,
+    the Middle East, and internationally. The company operates through Automotive,
+    Financial Services, and All Other segments. The company offers subcompact and
+    compact cars; mini-vehicles; mid-size, luxury, sports, and specialty cars; recreational
+    and sport-utili
+  revenue: 337360000000.0
+  revenue_growth: 7.35
+  roic: 4.86
+  scenario_financial_evidence:
+    source_observations:
+      cash_and_investments_history:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/tm/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+      current_ratio:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/TM/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      ebit:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/TM/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      ebitda:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/TM/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      fcf:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/TM/statistics
+        sources:
+        - stockanalysis.com
+        unit: provider_financial_currency
+      fcf_growth_history:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/tm/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+      fcf_history:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/tm/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+      gross_margin_history:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/tm/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+      gross_margin_pct:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/TM/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      gross_profit_history:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/tm/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+      interest_coverage_ratio:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/TM/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      net_cash_history:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/tm/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+      net_income_history:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/tm/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+      revenue_history:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/tm/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+      revenue_ttm:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/TM/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      shares_outstanding:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/TM/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      total_debt_history:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/tm/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+    validated_metric_observations: {}
+  scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
+    253.0, "low": 230.0, "mean": 238.08, "median": 238.08, "observed_at": "2026-12-01T18:43:21.440534-03:00",
+    "sources": [{"as_of_date": "2026-12-01", "name": "stockanalysis", "observed_at":
+    "2026-12-01T18:43:21.440534-03:00", "observed_date": "2026-12-01", "target_price":
+    238.08, "url": "https://stockanalysis.com/stocks/tm/forecast/"}, {"as_of_date":
+    "2026-12-01", "name": "yfinance", "observed_at": "2026-12-01T18:43:21.440534-03:00",
+    "observed_date": "2026-12-01", "target_price": 238.07802, "url": "https://finance.yahoo.com/quote/TM/"}]},
+    "current_quote": {"as_of_date": "2026-12-01", "currency": "USD", "price": 213.92999267578125,
+    "sources": [{"as_of_date": "2026-12-01", "name": "yfinance", "url": "https://finance.yahoo.com/quote/TM/"}]}}'
+  sector: Consumer Cyclical
+  ticker: TM
+research_trigger:
+  discovery_snapshot_hash: cd0e31ad5a9d3171030c44eb42abfbcabcda916c5e8f6b3dffe43f55156e401e
+  event_evidence: null
+  input_snapshot_ref:
+    path: research_input_snapshot
+    sha256: 5e5dab516ac4d13b37beca535df28b66456e6f32d5a9f5e3f0067bc0c3503ae3
+  strategy_id: MULTIBAGGERS
+  strategy_version: '1.5'
+  trigger_type: monthly
+  triggered_at: '2026-12-01T18:43:31.838919-03:00'
+resumen_ejecutivo: ''
+risk_flags:
+- actual: 0
+  observation: Valor 0 está por debajo del umbral de 2.0
+  risk: Cobertura de intereses
+  source:
+    as_of_date: '2026-12-01'
+    name: stockanalysis
+    url: https://stockanalysis.com/stocks/TM/statistics/
+  threshold: 2.0
+scenario_analysis:
+  as_of_date: '2026-12-01'
+  currency: USD
+  horizon_date: '2027-12-01'
+  scenarios:
+  - falsifiers:
+    - Mejora inesperada del flujo de caja libre
+    - Reducción significativa de deuda
+    id: BEAR
+    key_assumptions:
+    - Flujo de caja libre sigue negativo
+    - Cobertura de intereses no mejora
+    - Demanda de vehículos se debilita
+    rationale: Precio actual por debajo del rango bajo del consenso indica riesgo
+      de caída adicional si persisten los problemas de liquidez.
+    sources:
+    - as_of_date: '2026-12-01'
+      name: yfinance
+      url: https://finance.yahoo.com/quote/TM/
+    - as_of_date: '2026-12-01'
+      name: stockanalysis
+      url: https://stockanalysis.com/stocks/tm/forecast/
+    target_price: 213.93
+  - falsifiers:
+    - Deterioro de márgenes
+    - Aumento de la deuda neta
+    id: BASE
+    key_assumptions:
+    - FCF se vuelve positivo en FY 2027
+    - Cobertura de intereses alcanza al menos 2x
+    - Crecimiento de ingresos moderado
+    rationale: Precio medio del consenso refleja expectativas de mercado si la empresa
+      estabiliza su flujo de caja y mejora la cobertura de intereses.
+    sources:
+    - as_of_date: '2026-12-01'
+      name: stockanalysis
+      url: https://stockanalysis.com/stocks/tm/forecast/
+    target_price: 238.08
+  - falsifiers:
+    - Recesión global prolongada
+    - Problemas regulatorios en mercados clave
+    id: BULL
+    key_assumptions:
+    - FCF positivo y creciente
+    - Cobertura de intereses supera 2x
+    - Crecimiento de ingresos superior al 5% anual
+    rationale: Alcanzar el extremo alto del consenso supone una recuperación robusta
+      de ventas y generación de efectivo.
+    sources:
+    - as_of_date: '2026-12-01'
+      name: stockanalysis
+      url: https://stockanalysis.com/stocks/tm/forecast/
+    target_price: 253.0
+  schema_version: bear_bull_v2
+scenario_validation:
+  errors: []
+  status: valid_pending_decision_board
+score_general: 66.99
+strategy_context: {}
+target_consensus:
+  calculado_at: '2026-12-01T18:43:21.440534-03:00'
+  fuentes:
+    stockanalysis: 238.08
+    yfinance: 238.07802
+  mediana: 238.08
+  n_fuentes: 2
+  promedio: 238.08
+  source_references:
+  - as_of_date: '2026-12-01'
+    name: stockanalysis
+    observed_at: '2026-12-01T18:43:21.440534-03:00'
+    observed_date: '2026-12-01'
+    target_price: 238.08
+    url: https://stockanalysis.com/stocks/tm/forecast/
+  - as_of_date: '2026-12-01'
+    name: yfinance
+    observed_at: '2026-12-01T18:43:21.440534-03:00'
+    observed_date: '2026-12-01'
+    target_price: 238.07802
+    url: https://finance.yahoo.com/quote/TM/
+  target_high: 253.0
+  target_low: 230.0
+tesis_inversion: Toyota muestra solidez operativa pero enfrenta desafíos de liquidez
+  y generación de efectivo, lo que limita su atractivo hasta que mejore su flujo de
+  caja libre y cobertura de intereses.
+ticker: TM
+version: '3.0'

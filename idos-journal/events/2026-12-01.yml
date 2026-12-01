@@ -344,3 +344,84 @@ events:
   event_type: research:completed
   source: research_worker
   timestamp: '2026-12-01T18:36:24.233007'
+- data:
+    metrics:
+    - fcf_conversion_pct
+    opp_id: OPP-MULTIBAGGERS-TM-0001
+    ticker: TM
+  event_type: research:ratio_calculation_discarded
+  source: research_worker
+  timestamp: '2026-12-01T18:43:31.805331'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MULTIBAGGERS-TM-0001
+    ticker: TM
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2026-12-01T18:43:31.830276'
+- data:
+    classification: Neutral
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 4
+    input_snapshot_sha256: 5e5dab516ac4d13b37beca535df28b66456e6f32d5a9f5e3f0067bc0c3503ae3
+    opp_id: OPP-MULTIBAGGERS-TM-0001
+    score: 66.99
+    strategy_version: '1.5'
+    ticker: TM
+  event_type: research:completed
+  source: research_worker
+  timestamp: '2026-12-01T18:44:50.698865'
+- data:
+    classification: systematic_momentum
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 1
+    input_snapshot_sha256: bb0ff761b424e179388567e485a5f0884a83261532f16cd8d46c15cf5ea2cf72
+    opp_id: OPP-MOMENTUM-ETF-XLE-0001
+    score: 45
+    strategy_version: '1.0'
+    ticker: XLE
+  event_type: research:completed
+  source: research_worker
+  timestamp: '2026-12-01T18:44:51.062905'
+- data:
+    metrics:
+    - fcf_growth_pct
+    - fcf_conversion_pct
+    - net_debt_ebitda
+    opp_id: OPP-MULTIBAGGERS-XYZ-0001
+    ticker: XYZ
+  event_type: research:ratio_calculation_discarded
+  source: research_worker
+  timestamp: '2026-12-01T18:45:18.858310'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MULTIBAGGERS-XYZ-0001
+    ticker: XYZ
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2026-12-01T18:45:18.883723'
+- data:
+    classification: Investigación requerida
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 3
+    input_snapshot_sha256: ff4b61abfba28141dbc93cf1072285df86b8bb58547f35fc9710f32e51c6314e
+    opp_id: OPP-MULTIBAGGERS-XYZ-0001
+    score: 65.68
+    strategy_version: '1.5'
+    ticker: XYZ
+  event_type: research:completed
+  source: research_worker
+  timestamp: '2026-12-01T18:46:41.806475'

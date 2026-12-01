@@ -7,7 +7,7 @@ aliases:
 
 # IDOS Company Index
 
-Total: 174 companies tracked
+Total: 177 companies tracked
 
 ## Basic Materials
 - 📄 [[AEM|Agnico Eagle Mines Limited]]
@@ -57,6 +57,7 @@ Total: 174 companies tracked
 - 📄 [[ROST|Ross Stores, Inc.]]
 - 📄 [[SBUX|Starbucks Corporation]]
 - 📄 [[TJX|The TJX Companies, Inc.]]
+- 📄 [[TM|Toyota Motor Corporation]]
 - 📄 [[URBN|Urban Outfitters, Inc.]]
 
 ## Consumer Defensive
@@ -164,6 +165,7 @@ Total: 174 companies tracked
 
 ## Other
 - 📄 [[PG|The Procter & Gamble Company]]
+- ⏳ [[XLE|State Street Energy Select Sector SPDR ETF]]
 - ⏳ [[XLF|State Street Financial Select Sector SPDR ETF]]
 
 ## Real Estate
@@ -200,6 +202,7 @@ Total: 174 companies tracked
 - 📄 [[TWLO|Twilio Inc.]]
 - 📄 [[TXN|Texas Instruments Incorporated]]
 - 📄 [[VRSN|VeriSign, Inc.]]
+- 📄 [[XYZ|Block, Inc.]]
 
 ## Utilities
 - 📄 [[CEG|Constellation Energy Corporation]]

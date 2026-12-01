@@ -1,0 +1,147 @@
+hypotheses:
+- confidence: 0.0
+  falsification:
+  - condition: El crecimiento interanual del beneficio bruto combinado del ejercicio
+      fiscal 2027 es inferior al 8%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La empresa no divulga datos que permitan calcular de forma consistente
+      el beneficio bruto combinado de ambos segmentos.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El crecimiento interanual del beneficio bruto combinado del ejercicio fiscal 2027
+    es inferior al 8%.
+  - La empresa no divulga datos que permitan calcular de forma consistente el beneficio
+    bruto combinado de ambos segmentos.
+  horizon: medio
+  id: H1-OPP-MULTIBAGGERS-XYZ-0001
+  opportunity_id: OPP-MULTIBAGGERS-XYZ-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-03-31'
+    expected: 8.0
+    met: null
+    metric: Crecimiento interanual del beneficio bruto combinado de Square y Cash
+      App en el ejercicio fiscal 2027
+    prediction: El beneficio bruto combinado de Square y Cash App para el ejercicio
+      fiscal terminado el 2027-12-31 será al menos un 8% superior al del ejercicio
+      fiscal 2026, calculado con cifras reportadas y sin cambios de perímetro no comparables.
+    unit: porcentaje mínimo
+  priority: important
+  probability: 0.5
+  rationale: Block opera dos ecosistemas de pagos y servicios financieros. Si la actividad
+    de comercios y consumidores continúa generando demanda, el beneficio bruto combinado
+    puede crecer; sin embargo, la información disponible no permite verificar tendencias
+    comparables recientes, por lo que esta hipótesis requiere confirmación en resultados
+    segmentarios.
+  review_trigger: Dejar de creerla si los resultados anuales de 2027 muestran crecimiento
+    del beneficio bruto combinado inferior al 8%, o si antes de su publicación dos
+    trimestres consecutivos registran una caída interanual de esa métrica.
+  secondary_hypotheses: []
+  statement: Square y Cash App sostendrán un crecimiento conjunto de beneficio bruto
+    durante el ejercicio fiscal 2027, señal de que la mejora financiera no depende
+    únicamente de recortes de costes.
+  status: ACTIVE
+  ticker: XYZ
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El FCF TTM al 2027-12-31 es igual o inferior a cero según la definición
+      indicada.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La empresa deja de divulgar los componentes necesarios para calcular
+      esa métrica de forma comparable.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El FCF TTM al 2027-12-31 es igual o inferior a cero según la definición indicada.
+  - La empresa deja de divulgar los componentes necesarios para calcular esa métrica
+    de forma comparable.
+  horizon: medio
+  id: H2-OPP-MULTIBAGGERS-XYZ-0001
+  opportunity_id: OPP-MULTIBAGGERS-XYZ-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-02-28'
+    expected: 0.0
+    met: null
+    metric: FCF TTM al 2027-12-31
+    prediction: El flujo de caja libre acumulado de los cuatro trimestres que terminen
+      el 2027-12-31 será superior a cero. Para esta prueba, FCF se define como flujo
+      de caja operativo menos compras de propiedad y equipo.
+    unit: USD; estrictamente superior a cero
+  priority: critical
+  probability: 0.5
+  rationale: El contexto indica FCF TTM positivo y mejora del margen bruto. Si esas
+    señales persisten y la inversión operativa no absorbe todo el efectivo generado,
+    Block debería conservar FCF positivo; el resultado depende también de capital
+    de trabajo, inversión y partidas de conciliación.
+  review_trigger: Dejar de creerla si cualquier publicación trimestral revela FCF
+    TTM igual o inferior a cero, o si se anuncian inversiones o necesidades de capital
+    que hagan probable un FCF TTM negativo al cierre de 2027.
+  secondary_hypotheses:
+  - H1-OPP-MULTIBAGGERS-XYZ-0001
+  statement: Block mantendrá generación positiva de flujo de caja libre durante los
+    próximos doce meses, aunque la mejora observada hasta el corte de investigación
+    todavía no demuestra por sí sola una tendencia estructural.
+  status: ACTIVE
+  ticker: XYZ
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El rendimiento total de XYZ menos el del Nasdaq-100 es inferior a 5
+      puntos porcentuales en el intervalo definido.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: XYZ obtiene un rendimiento total negativo en el intervalo, aunque el
+      Nasdaq-100 tenga un rendimiento todavía menor.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El rendimiento total de XYZ menos el del Nasdaq-100 es inferior a 5 puntos porcentuales
+    en el intervalo definido.
+  - XYZ obtiene un rendimiento total negativo en el intervalo, aunque el Nasdaq-100
+    tenga un rendimiento todavía menor.
+  horizon: medio
+  id: H3-OPP-MULTIBAGGERS-XYZ-0001
+  opportunity_id: OPP-MULTIBAGGERS-XYZ-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-01'
+    expected: 5.0
+    met: null
+    metric: Rendimiento total de XYZ menos rendimiento total del Nasdaq-100
+    prediction: Entre el cierre del 2026-12-01 y el cierre del 2027-12-01, el rendimiento
+      total de XYZ, incluidos dividendos y ajustado por splits, superará en al menos
+      5 puntos porcentuales el rendimiento total del Nasdaq-100 en el mismo intervalo.
+    unit: puntos porcentuales como mínimo
+  priority: informational
+  probability: 0.5
+  rationale: La mejora del margen bruto y el FCF TTM positivo pueden favorecer una
+    revisión de expectativas si se mantienen. No obstante, el contexto no aporta datos
+    de valoración, expectativas incorporadas en el precio ni retornos históricos comparables;
+    por ello, la predicción es relativa y no presupone un precio objetivo absoluto.
+  review_trigger: Dejar de creerla si, al cierre de cualquier trimestre posterior
+    al 2026-12-01, el rendimiento relativo acumulado de XYZ frente al Nasdaq-100 es
+    inferior a -15 puntos porcentuales, o si al 2027-12-01 no alcanza la ventaja mínima
+    de 5 puntos.
+  secondary_hypotheses:
+  - H1-OPP-MULTIBAGGERS-XYZ-0001
+  - H2-OPP-MULTIBAGGERS-XYZ-0001
+  statement: La acción de Block superará al Nasdaq-100 durante los próximos doce meses,
+    si la continuidad del crecimiento operativo y del FCF reduce la incertidumbre
+    sobre la calidad de sus resultados.
+  status: ACTIVE
+  ticker: XYZ
+  version: 1
