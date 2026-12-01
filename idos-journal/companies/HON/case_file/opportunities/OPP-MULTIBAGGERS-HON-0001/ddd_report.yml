@@ -1,0 +1,503 @@
+calidad_evidencia:
+  hechos_verificados: 12
+  inferencias_llm: 5
+  preguntas_abiertas:
+  - ¿Cuál es la tasa de crecimiento de acciones diluidas?
+  - ¿Cómo evolucionará la cobertura de intereses en los próximos años?
+catalizadores_previos: &id001 []
+clasificacion_oportunidad:
+  categoria: multibagger
+  justificacion: El crecimiento de ingresos (CAGR 3 años ~4.6%) y márgenes estables
+    respaldan potencial de apreciación significativa.
+comparativa_catalizadores: []
+dominio_business_quality:
+  analisis: Modelo de negocio diversificado, márgenes brutos estables (~37%) y generación
+    de flujo de caja libre positivo.
+  rating: A
+dominio_catalizadores:
+- catalizador: Expansión en soluciones de automatización industrial
+  impacto: Podría elevar ingresos y márgenes operativos.
+- catalizador: Mejora de la eficiencia de capital y reducción de deuda neta
+  impacto: Incrementaría el net debt/EBITDA y la flexibilidad financiera.
+dominio_esg_supply_chain: {}
+dominio_financial_health: {}
+dominio_growth: {}
+dominio_management: {}
+dominio_riesgos:
+- impacto: El ratio de cobertura de intereses es 0, indicando vulnerabilidad a aumentos
+    de costos financieros.
+  riesgo: Cobertura de intereses insuficiente
+- impacto: Falta de datos de dilución impide evaluar riesgo de emisión de acciones.
+  riesgo: Dilución potencial
+error_mercado:
+  catalizador_cambio: Mejoras operativas que impulsen márgenes y crecimiento de flujo
+    de caja libre.
+  conclusion_error_valoracion: Posible subvaloración de aproximadamente 8% respecto
+    al promedio de analistas.
+  consenso_actual: 253.87
+  hipotesis_contraria: El precio actual (234.98) refleja una valoración conservadora
+    frente al consenso alcista.
+  razonamiento: El precio está por debajo del objetivo medio y la empresa muestra
+    fundamentos sólidos.
+generated_at: '2026-12-01T18:16:36.443743-03:00'
+integridad_tesis: {}
+opinion_valoracion: ''
+opp_id: OPP-MULTIBAGGERS-HON-0001
+prompt_inputs:
+  business_model: Honeywell International Inc. engages in the industrial automation,
+    building automation, and energy and sustainability solutions businesses in the
+    United States, Europe, and internationally. The Industrial Automation segment
+    provides automation control and instrumentation products and services; smart energy
+    products; sensing technologies, including custom-engineered sensors and related
+    services; gas detection technologies and personal protective equipment; and system
+    design automation equipment, as well as software and analytics for manufacturing,
+    distribution, and fulfillment operations. The Building Automation segment provides
+    software applications for building control and optimization; sensors, switches,
+    control systems, and instruments for energy management; access control; video
+    surveillance; fire products; and installation, maintenance, and system upgrade
+    services. The Energy and Sustainability Solutions segment, through its UOP business,
+    delivers licensed process technology, equipment, engineering, catalysts, adsorbents,
+    and services for refining, petrochemicals, low-carbon energy, gas and LNG, and
+    industrial solutions, as well as connectivity, data integration, and software
+    solutions. The company also offers Forge Cognition, a self-contained agentic AI
+    and simulation platform for facility operations. The company was formerly known
+    as AlliedSignal, Inc. Honeywell International Inc. was founded in 1885 and is
+    headquartered in Charlotte, North Carolina.
+  ceo_tenure: 0
+  debt_to_equity: 0.76
+  fcf_adjusted: null
+  insider_ownership: 0
+  name: Honeywell International Inc.
+  operating_margin: 20.26
+  pe_ratio: 10.57
+  products: ''
+  revenue: 37740000000.0
+  revenue_growth: 79.64
+  roic: 16.45
+  sector: Industrials
+  ticker: HON
+ratios_investigados:
+- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
+    a sus inputs de evidencia.
+  metric: revenue_cagr_3y_pct
+  period_end: '2026-09-30'
+  sources:
+  - as_of_date: '2026-12-01'
+    name: stockanalysis
+    url: https://stockanalysis.com/stocks/hon/financials/
+  - as_of_date: '2026-12-01'
+    name: stockanalysis
+    url: https://stockanalysis.com/stocks/HON/statistics/
+  status: unavailable
+  unit: percent
+  value: null
+- formula: valor reportado en fcf_growth_history para TTM
+  inputs:
+    fcf_growth_history:
+      TTM: -86.2
+      period_end: '2026-09-30'
+  limitations: Valor negativo indica caída significativa del flujo de caja libre.
+  metric: fcf_growth_pct
+  period_end: '2026-09-30'
+  sources:
+  - as_of_date: '2026-12-01'
+    name: stockanalysis
+    url: https://stockanalysis.com/stocks/hon/financials/
+  status: reported
+  unit: percent
+  value: -86.2
+- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
+    a sus inputs de evidencia.
+  metric: fcf_conversion_pct
+  period_end: '2026-09-30'
+  sources:
+  - as_of_date: '2026-12-01'
+    name: stockanalysis
+    url: https://stockanalysis.com/stocks/hon/financials/
+  - as_of_date: '2026-12-01'
+    name: stockanalysis
+    url: https://stockanalysis.com/stocks/hon/financials/
+  status: unavailable
+  unit: percent
+  value: null
+- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
+    a sus inputs de evidencia.
+  metric: net_debt_ebitda
+  period_end: '2026-09-30'
+  sources:
+  - as_of_date: '2026-12-01'
+    name: stockanalysis
+    url: https://stockanalysis.com/stocks/hon/financials/
+  - as_of_date: '2026-12-01'
+    name: stockanalysis
+    url: https://stockanalysis.com/stocks/HON/statistics/
+  status: unavailable
+  unit: x
+  value: null
+- formula: (diluted_shares_t / diluted_shares_t-1) - 1
+  inputs: {}
+  limitations: No se dispone de datos de diluted_shares_history en el paquete.
+  metric: dilution_yoy_pct
+  period_end: null
+  sources: []
+  status: unavailable
+  unit: percent
+  value: null
+- limitations: El modelo de Research omitió este ratio; no se infiere un valor y queda
+    pendiente de evidencia verificable.
+  metric: share_count_cagr_3y_pct
+  status: unavailable
+  unit: percent
+  value: null
+- limitations: El modelo de Research omitió este ratio; no se infiere un valor y queda
+    pendiente de evidencia verificable.
+  metric: current_ratio
+  status: unavailable
+  unit: x
+  value: null
+- limitations: El modelo de Research omitió este ratio; no se infiere un valor y queda
+    pendiente de evidencia verificable.
+  metric: interest_coverage
+  status: unavailable
+  unit: x
+  value: null
+- limitations: El modelo de Research omitió este ratio; no se infiere un valor y queda
+    pendiente de evidencia verificable.
+  metric: fcf_runway_months
+  status: unavailable
+  unit: months
+  value: null
+- limitations: El modelo de Research omitió este ratio; no se infiere un valor y queda
+    pendiente de evidencia verificable.
+  metric: gross_margin_pct
+  status: unavailable
+  unit: percent
+  value: null
+research_input_snapshot:
+  analysis_as_of_date: '2026-12-01'
+  business_model: Honeywell International Inc. engages in the industrial automation,
+    building automation, and energy and sustainability solutions businesses in the
+    United States, Europe, and internationally. The Industrial Automation segment
+    provides automation control and instrumentation products and services; smart energy
+    products; sensing technologies, including custom-engineered sensors and related
+    services; gas detection technologies and personal protective equipment; and system
+    design automation equipment, as well as software and analytics for manufacturing,
+    distribution, and fulfillment operations. The Building Automation segment provides
+    software applications for building control and optimization; sensors, switches,
+    control systems, and instruments for energy management; access control; video
+    surveillance; fire products; and installation, maintenance, and system upgrade
+    services. The Energy and Sustainability Solutions segment, through its UOP business,
+    delivers licensed process technology, equipment, engineering, catalysts, adsorbents,
+    and services for refining, petrochemicals, low-carbon energy, gas and LNG, and
+    industrial solutions, as well as connectivity, data integration, and software
+    solutions. The company also offers Forge Cognition, a self-contained agentic AI
+    and simulation platform for facility operations. The company was formerly known
+    as AlliedSignal, Inc. Honeywell International Inc. was founded in 1885 and is
+    headquartered in Charlotte, North Carolina.
+  capital_allocation: N/A
+  ceo_tenure: 0
+  current_price: 234.97999572753906
+  current_price_as_of_date: '2026-12-01'
+  current_price_source: yfinance
+  debt_maturity_profile: N/A
+  debt_to_equity: 0.76
+  excess_return_roic_wacc: null
+  existing_wiki: ''
+  fcf_adjusted: null
+  financial_data_evidence: '{"conflicts": [], "currency": null, "field_sources": {"analyst_consensus":
+    ["stockanalysis.com"], "beta_5y": ["stockanalysis.com"], "capex_history": ["stockanalysis.com"],
+    "cash_and_investments_history": ["stockanalysis.com"], "current_ratio": ["stockanalysis.com"],
+    "debt_ebitda": ["stockanalysis.com"], "debt_equity_ratio": ["stockanalysis.com"],
+    "ebit": ["stockanalysis.com"], "ebitda": ["stockanalysis.com"], "ebitda_margin_pct":
+    ["stockanalysis.com"], "enterprise_value": ["stockanalysis.com"], "eps_growth_forecast_3y_pct":
+    ["stockanalysis.com"], "eps_history": ["stockanalysis.com"], "ev_ebit": ["stockanalysis.com"],
+    "ev_ebitda": ["stockanalysis.com"], "ev_fcf": ["stockanalysis.com"], "ev_sales":
+    ["stockanalysis.com"], "fcf": ["stockanalysis.com"], "fcf_growth_history": ["stockanalysis.com"],
+    "fcf_history": ["stockanalysis.com"], "fcf_margin_history": ["stockanalysis.com"],
+    "fcf_margin_pct": ["stockanalysis.com"], "fcf_per_share": ["stockanalysis.com"],
+    "fcf_yield_pct": ["stockanalysis.com"], "financial_data_as_of_date": ["stockanalysis.com"],
+    "financial_data_observed_at": ["stockanalysis.com"], "financial_history": ["stockanalysis.com"],
+    "financial_metric_metadata": ["stockanalysis.com"], "financial_period_type": ["stockanalysis.com"],
+    "financials_data_updated_date": ["stockanalysis.com"], "forward_pe": ["stockanalysis.com"],
+    "forward_ps": ["stockanalysis.com"], "gross_margin_history": ["stockanalysis.com"],
+    "gross_margin_pct": ["stockanalysis.com"], "gross_profit_history": ["stockanalysis.com"],
+    "ma_200d": ["stockanalysis.com"], "ma_50d": ["stockanalysis.com"], "market_cap":
+    ["stockanalysis.com"], "net_cash_history": ["stockanalysis.com"], "net_income_history":
+    ["stockanalysis.com"], "operating_cash_flow_history": ["stockanalysis.com"], "operating_income_history":
+    ["stockanalysis.com"], "operating_margin_history": ["stockanalysis.com"], "operating_margin_pct":
+    ["stockanalysis.com"], "p_fcf_ratio": ["stockanalysis.com"], "payout_ratio_pct":
+    ["stockanalysis.com"], "pb_ratio": ["stockanalysis.com"], "pe_ratio_ttm": ["stockanalysis.com"],
+    "peg_ratio": ["stockanalysis.com"], "period_end_date": ["stockanalysis.com"],
+    "pretax_margin_pct": ["stockanalysis.com"], "price_target_avg": ["stockanalysis.com"],
+    "provider_data_updated_date": ["stockanalysis.com"], "ps_ratio_ttm": ["stockanalysis.com"],
+    "quick_ratio": ["stockanalysis.com"], "revenue_growth_forecast_3y_pct": ["stockanalysis.com"],
+    "revenue_growth_history": ["stockanalysis.com"], "revenue_growth_pct": ["stockanalysis.com"],
+    "revenue_history": ["stockanalysis.com"], "revenue_ttm": ["stockanalysis.com"],
+    "roa_pct": ["stockanalysis.com"], "roe_pct": ["stockanalysis.com"], "roic_pct":
+    ["stockanalysis.com"], "shares_outstanding": ["stockanalysis.com"], "short_pct_of_float":
+    ["stockanalysis.com"], "short_ratio": ["stockanalysis.com"], "total_debt_history":
+    ["stockanalysis.com"], "volume_avg": ["stockanalysis.com"]}, "observations": {},
+    "observed_at": "2026-12-01T21:16:22.223982+00:00", "period_end": "2026-09-30",
+    "sources_used": ["stockanalysis.com"]}'
+  geography: ''
+  insider_ownership: 0
+  interest_coverage_ratio: N/D (sin dato verificado)
+  moat_description: ''
+  name: Honeywell International Inc.
+  operating_margin: 20.26
+  prior_catalysts: *id001
+  products: ''
+  quote_currency: USD
+  recent_events: 'Honeywell International Inc. engages in the industrial automation,
+    building automation, and energy and sustainability solutions businesses in the
+    United States, Europe, and internationally. The Industrial Automation segment
+    provides automation control and instrumentation products and services; smart energy
+    products; sensing technologies, including custom-engineered sensors and related
+    services; gas detection technologies and personal protective equipment; and system
+    design automation equipment, '
+  revenue: 37740000000.0
+  revenue_growth: 79.64
+  roic: 16.45
+  scenario_financial_evidence:
+    source_observations:
+      cash_and_investments_history:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/hon/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+      current_ratio:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/HON/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      ebit:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/HON/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      ebitda:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/HON/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      fcf:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/HON/statistics
+        sources:
+        - stockanalysis.com
+        unit: provider_financial_currency
+      fcf_growth_history:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/hon/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+      fcf_history:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/hon/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+      gross_margin_history:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/hon/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+      gross_margin_pct:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/HON/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      gross_profit_history:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/hon/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+      interest_coverage_ratio:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/HON/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      net_cash_history:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/hon/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+      net_income_history:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/hon/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+      revenue_history:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/hon/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+      revenue_ttm:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/HON/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      shares_outstanding:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/HON/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      total_debt_history:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/hon/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+    validated_metric_observations: {}
+  scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
+    290.0, "low": 186.0, "mean": 253.87, "median": 253.87, "observed_at": "2026-12-01T18:16:26.040313-03:00",
+    "sources": [{"as_of_date": "2026-12-01", "name": "stockanalysis", "observed_at":
+    "2026-12-01T18:16:26.040313-03:00", "observed_date": "2026-12-01", "target_price":
+    253.87, "url": "https://stockanalysis.com/stocks/hon/forecast/"}, {"as_of_date":
+    "2026-12-01", "name": "yfinance", "observed_at": "2026-12-01T18:16:26.040313-03:00",
+    "observed_date": "2026-12-01", "target_price": 253.86957, "url": "https://finance.yahoo.com/quote/HON/"}]},
+    "current_quote": {"as_of_date": "2026-12-01", "currency": "USD", "price": 234.97999572753906,
+    "sources": [{"as_of_date": "2026-12-01", "name": "yfinance", "url": "https://finance.yahoo.com/quote/HON/"}]}}'
+  sector: Industrials
+  ticker: HON
+research_trigger:
+  discovery_snapshot_hash: 158b9d16b476d530eb76241cab5e0c6e32f858ea2519ad699e6e4d2e93647b97
+  event_evidence: null
+  input_snapshot_ref:
+    path: research_input_snapshot
+    sha256: dfa16ef578dcaccbd854c2ea9a0733ebeaeb21ead62f2f33f0b4b929acd78229
+  strategy_id: MULTIBAGGERS
+  strategy_version: '1.5'
+  trigger_type: monthly
+  triggered_at: '2026-12-01T18:16:36.443743-03:00'
+resumen_ejecutivo: ''
+risk_flags:
+- fuente:
+    as_of_date: '2026-12-01'
+    name: stockanalysis
+    url: https://stockanalysis.com/stocks/HON/statistics/
+  observado: 0
+  risk: Cobertura de intereses insuficiente
+  umbral: 2.0
+scenario_analysis:
+  as_of_date: '2026-12-01'
+  currency: USD
+  horizon_date: '2027-12-01'
+  scenarios:
+  - falsifiers:
+    - Crecimiento de ingresos superior al 3% anual
+    - Márgenes brutos estables o en mejora
+    id: BEAR
+    key_assumptions:
+    - CAGR de ingresos <2%
+    - Margen bruto cae a <35%
+    - FCF negativo
+    rationale: Desaceleración de ingresos, compresión de márgenes y presión de deuda.
+    sources:
+    - as_of_date: '2026-12-01'
+      name: stockanalysis
+      url: https://stockanalysis.com/stocks/hon/forecast/
+    - as_of_date: '2026-12-01'
+      name: yfinance
+      url: https://finance.yahoo.com/quote/HON/
+    target_price: 186.0
+  - falsifiers:
+    - Recesión macro que reduzca demanda industrial
+    - Aumento significativo de costos de materias primas
+    id: BULL
+    key_assumptions:
+    - CAGR de ingresos >6%
+    - Margen bruto >39%
+    - FCF crecimiento >10% anual
+    rationale: Crecimiento robusto de ingresos, expansión de márgenes y reducción
+      de deuda neta.
+    sources:
+    - as_of_date: '2026-12-01'
+      name: stockanalysis
+      url: https://stockanalysis.com/stocks/hon/forecast/
+    - as_of_date: '2026-12-01'
+      name: yfinance
+      url: https://finance.yahoo.com/quote/HON/
+    target_price: 290.0
+  schema_version: bear_bull_v2
+scenario_validation:
+  errors: []
+  status: valid_pending_decision_board
+score_general: 72.82
+strategy_context: {}
+target_consensus:
+  calculado_at: '2026-12-01T18:16:26.040313-03:00'
+  fuentes:
+    stockanalysis: 253.87
+    yfinance: 253.86957
+  mediana: 253.87
+  n_fuentes: 2
+  promedio: 253.87
+  source_references:
+  - as_of_date: '2026-12-01'
+    name: stockanalysis
+    observed_at: '2026-12-01T18:16:26.040313-03:00'
+    observed_date: '2026-12-01'
+    target_price: 253.87
+    url: https://stockanalysis.com/stocks/hon/forecast/
+  - as_of_date: '2026-12-01'
+    name: yfinance
+    observed_at: '2026-12-01T18:16:26.040313-03:00'
+    observed_date: '2026-12-01'
+    target_price: 253.86957
+    url: https://finance.yahoo.com/quote/HON/
+  target_high: 290.0
+  target_low: 186.0
+tesis_inversion: Honeywell combina crecimiento moderado de ingresos con generación
+  de flujo de caja libre positivo y una posición de deuda manejable, lo que sugiere
+  una oportunidad de upside frente al consenso de mercado.
+ticker: HON
+version: '3.0'

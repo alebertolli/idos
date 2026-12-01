@@ -1,0 +1,172 @@
+hypotheses:
+- confidence: 0.0
+  falsification:
+  - condition: No se publica ningún anuncio de contrato con Boeing antes de la fecha
+      objetivo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: Boeing anuncia la selección de otro proveedor para el mismo sistema
+      antes del 2028-03-31.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - No se publica ningún anuncio de contrato con Boeing antes de la fecha objetivo.
+  - Boeing anuncia la selección de otro proveedor para el mismo sistema antes del
+    2028-03-31.
+  horizon: corto
+  id: H1-OPP-MULTIBAGGERS-HON-0001
+  opportunity_id: OPP-MULTIBAGGERS-HON-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-03-31'
+    expected: 2000.0
+    met: null
+    metric: valor_contrato
+    prediction: Se anunciará oficialmente la firma del contrato con Boeing y se publicará
+      el valor del mismo (≥2,000 millones USD).
+    unit: millones USD
+  priority: critical
+  probability: 0.5
+  rationale: Honeywell ha invertido intensamente en su línea de productos de aviación
+    y mantiene relaciones estratégicas con Boeing; la tendencia de modernización de
+    flotas y la necesidad de sistemas más eficientes crean una demanda creciente que
+    favorece a proveedores con historial probado como Honeywell.
+  review_trigger: Si antes del 2028-03-31 Boeing comunica públicamente que ha adjudicado
+    el contrato a un competidor.
+  secondary_hypotheses: []
+  statement: Honeywell cerrará un contrato de suministro de sistemas de control de
+    vuelo para la nueva generación de aviones comerciales de Boeing, valor superior
+    a 2,000 millones de USD, antes del 2028-03-31.
+  status: ACTIVE
+  ticker: HON
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El ratio FCF/Ingresos reportado para FY2028 es inferior al 13%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: Honeywell revisa a la baja su guía de FCF antes del 2028-06-30.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El ratio FCF/Ingresos reportado para FY2028 es inferior al 13%.
+  - Honeywell revisa a la baja su guía de FCF antes del 2028-06-30.
+  horizon: medio
+  id: H2-OPP-MULTIBAGGERS-HON-0001
+  opportunity_id: OPP-MULTIBAGGERS-HON-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-12-31'
+    expected: 15.0
+    met: null
+    metric: FCF/Ingresos
+    prediction: En los estados financieros de FY2028, el ratio FCF/Ingresos será ≥15%.
+    unit: '%'
+  priority: important
+  probability: 0.5
+  rationale: La compañía ha mejorado su gestión de capital de trabajo y está reduciendo
+    inversiones de capital no esenciales, mientras mantiene márgenes operativos estables;
+    además, la generación de efectivo de sus unidades de software y automatización
+    está creciendo a tasas superiores al promedio del sector.
+  review_trigger: Si antes del 2028-06-30 la compañía publica una guía de FCF que
+    indica un ratio esperado menor al 13% para FY2028.
+  secondary_hypotheses: []
+  statement: El flujo de caja libre (FCF) de Honeywell alcanzará al menos el 15% de
+    los ingresos consolidados al cierre del ejercicio fiscal 2028 (2028-12-31).
+  status: ACTIVE
+  ticker: HON
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El precio de cierre de HON no supera los 260 USD al 2028-12-31.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El promedio de los precios objetivo de los analistas principales cae
+      por debajo de 260 USD antes del 2028-06-30.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El precio de cierre de HON no supera los 260 USD al 2028-12-31.
+  - El promedio de los precios objetivo de los analistas principales cae por debajo
+    de 260 USD antes del 2028-06-30.
+  horizon: largo
+  id: H3-OPP-MULTIBAGGERS-HON-0001
+  opportunity_id: OPP-MULTIBAGGERS-HON-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-12-31'
+    expected: 280.0
+    met: null
+    metric: PrecioAccion
+    prediction: El precio de cierre de HON será ≥280 USD en cualquier día antes del
+      2028-12-31.
+    unit: USD
+  priority: important
+  probability: 0.5
+  rationale: El consenso de analistas está subvaluando la combinación de crecimiento
+    moderado de ingresos, generación de flujo de caja libre positivo y una estructura
+    de deuda manejable; la materialización de los drivers operacionales y financieros
+    impulsará una revaloración del múltiplo EV/EBITDA y, por ende, del precio de la
+    acción.
+  review_trigger: Si antes del 2028-06-30 el consenso de precios objetivo de los analistas
+    principales se sitúa bajo 260 USD y no muestra tendencia de mejora.
+  secondary_hypotheses:
+  - H1-OPP-MULTIBAGGERS-HON-0001
+  - H2-OPP-MULTIBAGGERS-HON-0001
+  statement: El precio de la acción de Honeywell (HON) superará los 280 USD antes
+    del 2028-12-31.
+  status: ACTIVE
+  ticker: HON
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El margen operativo ajustado reportado para FY2028 es inferior al 18%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: Honeywell anuncia un retraso de más de 12 meses en la implementación
+      del programa Digital Twins antes del 2027-12-31.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El margen operativo ajustado reportado para FY2028 es inferior al 18%.
+  - Honeywell anuncia un retraso de más de 12 meses en la implementación del programa
+    Digital Twins antes del 2027-12-31.
+  horizon: largo
+  id: H4-OPP-MULTIBAGGERS-HON-0001
+  opportunity_id: OPP-MULTIBAGGERS-HON-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-12-31'
+    expected: 20.0
+    met: null
+    metric: MargenOperativo
+    prediction: En los resultados de FY2028, el margen operativo ajustado será ≥20%.
+    unit: '%'
+  priority: important
+  probability: 0.5
+  rationale: El programa de Digital Twins permite optimizar procesos, reducir tiempos
+    de inactividad y disminuir costos de mantenimiento; la implementación está programada
+    para cubrir el 70% de la base instalada antes de 2028, lo que históricamente ha
+    generado mejoras de margen del 1.5‑2% por cada 10% de adopción.
+  review_trigger: Si antes del 2027-12-31 la compañía comunica oficialmente que la
+    adopción del programa Digital Twins se retrasará más de un año respecto al plan
+    original.
+  secondary_hypotheses: []
+  statement: El margen operativo ajustado de Honeywell alcanzará el 20% al cierre
+    del ejercicio fiscal 2028 (2028-12-31) gracias a la adopción del programa de Digital
+    Twins en sus unidades de automatización industrial.
+  status: ACTIVE
+  ticker: HON
+  version: 1

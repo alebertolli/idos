@@ -1,0 +1,35 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación requerida; evidencia financiera parcial'
+- 'Market error: No se valida un error de valoración: faltan expectativas operativas
+  comparables y un método de valoración con inputs fechados.'
+- 'Thesis: La evidencia disponible muestra crecimiento de ingresos y margen bruto
+  estable, junto con flujo de caja libre positivo en el TTM terminado el 2026-09-30.
+  No permite validar mercado direccionable, pene'
+generated_at: '2026-12-01T18:21:56.250103-03:00'
+id: ass-13d730e0
+recommendation: REVIEW
+risks:
+- evidencia: La deuda neta equivale aproximadamente a 2.35x EBITDA con datos al 2026-09-30;
+    el historial reportado muestra deuda neta creciente entre FY 2022 y el período
+    actual.
+  implicacion: La capacidad de servicio y la asignación futura de capital no pueden
+    evaluarse plenamente con la información suministrada.
+  riesgo: Apalancamiento
+- evidencia: El FCF reportado para FY 2025 cayó 21.37% frente al período anterior,
+    mientras el FCF TTM al 2026-09-30 creció 34.53% según la serie del proveedor.
+  implicacion: La variación entre períodos aconseja distinguir tendencia TTM de desempeño
+    anual.
+  riesgo: Conversión de resultados en caja
+- evidencia: El current ratio reportado al 2026-09-30 es 0.77x.
+  implicacion: El paquete no detalla vencimientos ni composición de activos y pasivos
+    corrientes.
+  riesgo: Liquidez corriente
+- evidencia: El proveedor reporta interest coverage de 0x al 2026-09-30.
+  implicacion: 'El valor requiere verificación: no se proporciona gasto por intereses
+    y no debe interpretarse como una medida validada de capacidad de pago.'
+  riesgo: Cobertura de intereses
+score: 58
+status: COMPLETED
+version: '3.0'

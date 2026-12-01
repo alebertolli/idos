@@ -7,7 +7,7 @@ aliases:
 
 # IDOS Company Index
 
-Total: 168 companies tracked
+Total: 170 companies tracked
 
 ## Basic Materials
 - 📄 [[AEM|Agnico Eagle Mines Limited]]
@@ -64,6 +64,7 @@ Total: 168 companies tracked
 - 📄 [[COST|Costco Wholesale Corporation]]
 - 📄 [[DEO|Diageo plc]]
 - 📄 [[FMX|Fomento Económico Mexicano, S.A.B. de C.V.]]
+- 📄 [[KMB|Kimberly-Clark Corporation]]
 - 📄 [[KO|The Coca-Cola Company]]
 - 📄 [[MDLZ|Mondelez International, Inc.]]
 - 📄 [[MO|Altria Group, Inc.]]
@@ -148,6 +149,7 @@ Total: 168 companies tracked
 - 📄 [[EFX|Equifax Inc.]]
 - 📄 [[FDX|FedEx Corporation]]
 - 📄 [[GE|GE Aerospace]]
+- 📄 [[HON|Honeywell International Inc.]]
 - 📄 [[JCI|Johnson Controls International plc]]
 - 📄 [[LMT|Lockheed Martin Corporation]]
 - 📄 [[MMM|3M Company]]
