@@ -7,7 +7,7 @@ aliases:
 
 # IDOS Company Index
 
-Total: 165 companies tracked
+Total: 166 companies tracked
 
 ## Basic Materials
 - 📄 [[AEM|Agnico Eagle Mines Limited]]
@@ -40,6 +40,7 @@ Total: 165 companies tracked
 
 ## Consumer Cyclical
 - 📄 [[ABNB|Airbnb, Inc.]]
+- 📄 [[AMZN|Amazon.com, Inc.]]
 - 📄 [[ANF|Abercrombie & Fitch Co.]]
 - 📄 [[AVY|Avery Dennison Corporation]]
 - 📄 [[BKNG|Booking Holdings Inc.]]

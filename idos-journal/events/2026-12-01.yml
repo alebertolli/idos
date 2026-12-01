@@ -1,0 +1,43 @@
+events:
+- data:
+    metrics:
+    - fcf_conversion_pct
+    - net_debt_ebitda
+    opp_id: OPP-MULTIBAGGERS-AMZN-0001
+    ticker: AMZN
+  event_type: research:ratio_calculation_discarded
+  source: research_worker
+  timestamp: '2026-12-01T17:57:16.388017'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MULTIBAGGERS-AMZN-0001
+    ticker: AMZN
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2026-12-01T17:57:16.389688'
+- data:
+    classification: Potential Multibagger
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 4
+    input_snapshot_sha256: d40e64b62415a1ce6ca9a24d413c3f14f51f289441b824e3a28a80fa571e2f5c
+    opp_id: OPP-MULTIBAGGERS-AMZN-0001
+    score: 65.11
+    strategy_version: '1.5'
+    ticker: AMZN
+  event_type: research:completed
+  source: research_worker
+  timestamp: '2026-12-01T17:58:50.393858'
+- data:
+    from: 70
+    opp_id: OPP-20261022-001
+    ticker: ASML
+    to: 100
+  event_type: conviction:recalibrated
+  source: monthly_reassessment_worker
+  timestamp: '2026-12-01T17:58:52.183168'
