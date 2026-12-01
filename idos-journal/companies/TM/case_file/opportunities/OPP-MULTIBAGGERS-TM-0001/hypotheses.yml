@@ -1,0 +1,169 @@
+hypotheses:
+- confidence: 0.0
+  falsification:
+  - condition: El FCF reportado en el trimestre que cierra el 30‑09‑2027 sigue siendo
+      negativo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El FCF acumulado del año fiscal 2027 permanece por debajo de -1.0 mil
+      millones USD.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El FCF reportado en el trimestre que cierra el 30‑09‑2027 sigue siendo negativo.
+  - El FCF acumulado del año fiscal 2027 permanece por debajo de -1.0 mil millones
+    USD.
+  horizon: corto
+  id: H1-OPP-MULTIBAGGERS-TM-0001
+  opportunity_id: OPP-MULTIBAGGERS-TM-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-09-30'
+    expected: 0.0
+    met: null
+    metric: Flujo de Caja Libre
+    prediction: El FCF reportado en el informe trimestral de resultados será mayor
+      a 0 USD.
+    unit: USD
+  priority: critical
+  probability: 0.5
+  rationale: La compañía ha anunciado una reestructuración de capital que incluye
+    la venta de activos no estratégicos y la reducción de inventarios, lo que debería
+    mejorar la generación de efectivo. Además, los márgenes operativos han mostrado
+    una ligera mejora en los últimos trimestres.
+  review_trigger: Si al cierre del trimestre Q3 FY2027 (30‑09‑2027) el FCF sigue siendo
+    negativo, abandonaremos la hipótesis.
+  secondary_hypotheses: []
+  statement: Toyota generará flujo de caja libre (FCF) positivo a partir del tercer
+    trimestre fiscal 2027.
+  status: ACTIVE
+  ticker: TM
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La razón de cobertura de intereses reportada al 30‑06‑2028 es ≤ 8.0.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El ratio disminuye respecto al trimestre anterior y se mantiene bajo
+      7.5 durante dos trimestres consecutivos.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La razón de cobertura de intereses reportada al 30‑06‑2028 es ≤ 8.0.
+  - El ratio disminuye respecto al trimestre anterior y se mantiene bajo 7.5 durante
+    dos trimestres consecutivos.
+  horizon: medio
+  id: H2-OPP-MULTIBAGGERS-TM-0001
+  opportunity_id: OPP-MULTIBAGGERS-TM-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-06-30'
+    expected: 8.0
+    met: null
+    metric: Cobertura de Intereses (EBIT/Intereses)
+    prediction: La razón de cobertura de intereses reportada en los estados financieros
+      será mayor a 8.0.
+    unit: veces
+  priority: important
+  probability: 0.5
+  rationale: La mejora esperada del FCF y la reducción de deuda neta mediante la emisión
+    de bonos a largo plazo disminuirán el gasto por intereses, mientras que el EBIT
+    se mantiene estable o crece ligeramente por la recuperación de ventas en Asia.
+  review_trigger: Si al cierre del semestre fiscal que termina el 30‑06‑2028 la razón
+    de cobertura es ≤ 8.0, la hipótesis se descartará.
+  secondary_hypotheses:
+  - H1-OPP-MULTIBAGGERS-TM-0001
+  statement: La razón de cobertura de intereses (EBIT/Intereses) de Toyota superará
+    8x antes del 30‑jun‑2028.
+  status: ACTIVE
+  ticker: TM
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El precio de cierre del 31‑12‑2028 es < 230 USD.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El precio promedio mensual de los últimos 6 meses antes del 31‑12‑2028
+      se mantiene por debajo de 225 USD.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El precio de cierre del 31‑12‑2028 es < 230 USD.
+  - El precio promedio mensual de los últimos 6 meses antes del 31‑12‑2028 se mantiene
+    por debajo de 225 USD.
+  horizon: largo
+  id: H3-OPP-MULTIBAGGERS-TM-0001
+  opportunity_id: OPP-MULTIBAGGERS-TM-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-12-31'
+    expected: 230.0
+    met: null
+    metric: Precio de Acción
+    prediction: El precio de cierre de la acción en la bolsa NYSE será ≥ 230 USD.
+    unit: USD
+  priority: important
+  probability: 0.5
+  rationale: La mejora en liquidez y la percepción de menor riesgo financiero, combinada
+    con la expectativa de crecimiento en el segmento de vehículos eléctricos, impulsarán
+    la valoración de mercado. Además, el consenso de analistas muestra una brecha
+    de valoración respecto al precio actual.
+  review_trigger: Si al cierre del 31‑12‑2028 el precio de la acción sigue bajo 230
+    USD, la hipótesis se considerará refutada.
+  secondary_hypotheses:
+  - H2-OPP-MULTIBAGGERS-TM-0001
+  statement: El precio de la acción de Toyota superará los 230 USD antes del 31‑dic‑2028.
+  status: ACTIVE
+  ticker: TM
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El porcentaje de ventas de EV al 31‑12‑2028 es < 15%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El crecimiento interanual de ventas de EV es ≤ 10% durante los dos
+      últimos años.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El porcentaje de ventas de EV al 31‑12‑2028 es < 15%.
+  - El crecimiento interanual de ventas de EV es ≤ 10% durante los dos últimos años.
+  horizon: largo
+  id: H4-OPP-MULTIBAGGERS-TM-0001
+  opportunity_id: OPP-MULTIBAGGERS-TM-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-12-31'
+    expected: 15.0
+    met: null
+    metric: Participación de EV en Ventas Totales
+    prediction: El porcentaje de ventas de EV sobre el total de unidades vendidas
+      será ≥ 15%.
+    unit: porcentaje
+  priority: informational
+  probability: 0.5
+  rationale: Toyota ha acelerado su hoja de ruta de electrificación, lanzando nuevos
+    modelos EV en Norteamérica, Europa y Asia, y ha incrementado la capacidad de producción
+    en sus plantas dedicadas a baterías. La demanda global de EV está creciendo a
+    una tasa anual compuesta superior al 30%.
+  review_trigger: Si al cierre del año 2028 el share de EV es inferior al 15%, la
+    hipótesis será descartada.
+  secondary_hypotheses:
+  - H1-OPP-MULTIBAGGERS-TM-0001
+  statement: Las ventas de vehículos eléctricos (EV) de Toyota representarán al menos
+    el 15% del total de unidades vendidas a nivel global antes del 31‑dic‑2028.
+  status: ACTIVE
+  ticker: TM
+  version: 1
