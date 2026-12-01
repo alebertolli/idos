@@ -1,0 +1,33 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Growth'
+- 'Market error: Existe riesgo de que los precios objetivo alcancen los extremos solo
+  con supuestos de crecimiento no respaldados.'
+- 'Thesis: Posicionarse en GE Aerospace aprovechando la recuperación de la aviación
+  comercial y la expansión defensiva, mientras se vigila la cobertura de intereses
+  y la generación de efectivo.'
+generated_at: '2026-12-01T18:07:41.010699-03:00'
+id: ass-0b15e5c4
+recommendation: REVIEW
+risks:
+- descripcion: Cobertura de intereses cero (0 < 2.0)
+  fuente:
+    as_of_date: '2026-12-01'
+    name: stockanalysis
+    url: https://stockanalysis.com/stocks/GE/statistics/
+- descripcion: Deuda neta alta respecto a EBITDA (0.93x < 4.0 umbral)
+  fuente:
+    as_of_date: '2026-12-01'
+    name: stockanalysis
+    url: https://stockanalysis.com/stocks/GE/statistics/
+- descripcion: Volatilidad 90‑días del 32.3%
+  fuente:
+    as_of_date: '2026-12-01'
+    name: yfinance
+    url: https://finance.yahoo.com/quote/GE/history/
+- descripcion: Datos de dilución de acciones no disponibles
+  fuente: null
+score: 69
+status: COMPLETED
+version: '3.0'
