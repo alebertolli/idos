@@ -7,7 +7,7 @@ aliases:
 
 # IDOS Company Index
 
-Total: 166 companies tracked
+Total: 168 companies tracked
 
 ## Basic Materials
 - 📄 [[AEM|Agnico Eagle Mines Limited]]
@@ -49,6 +49,7 @@ Total: 166 companies tracked
 - 📄 [[EBAY|eBay Inc.]]
 - 📄 [[ETSY|Etsy, Inc.]]
 - 📄 [[GM|General Motors Company]]
+- 📄 [[HD|The Home Depot, Inc.]]
 - 📄 [[HMC|Honda Motor Co., Ltd.]]
 - 📄 [[HOG|Harley-Davidson, Inc.]]
 - 📄 [[RACE|Ferrari N.V.]]
@@ -146,6 +147,7 @@ Total: 166 companies tracked
 - 📄 [[DE|Deere & Company]]
 - 📄 [[EFX|Equifax Inc.]]
 - 📄 [[FDX|FedEx Corporation]]
+- 📄 [[GE|GE Aerospace]]
 - 📄 [[JCI|Johnson Controls International plc]]
 - 📄 [[LMT|Lockheed Martin Corporation]]
 - 📄 [[MMM|3M Company]]

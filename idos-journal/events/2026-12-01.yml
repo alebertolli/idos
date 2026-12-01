@@ -41,3 +41,71 @@ events:
   event_type: conviction:recalibrated
   source: monthly_reassessment_worker
   timestamp: '2026-12-01T17:58:52.183168'
+- data:
+    metrics:
+    - revenue_cagr_3y_pct
+    - fcf_conversion_pct
+    - net_debt_ebitda
+    opp_id: OPP-MULTIBAGGERS-GE-0001
+    ticker: GE
+  event_type: research:ratio_calculation_discarded
+  source: research_worker
+  timestamp: '2026-12-01T18:06:16.216036'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MULTIBAGGERS-GE-0001
+    ticker: GE
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2026-12-01T18:06:16.220748'
+- data:
+    classification: Growth
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 4
+    input_snapshot_sha256: c93f9c2e5f6d705c19348424d7055055b1409d3790508b58df4d69630fb9a9bc
+    opp_id: OPP-MULTIBAGGERS-GE-0001
+    score: 69
+    strategy_version: '1.5'
+    ticker: GE
+  event_type: research:completed
+  source: research_worker
+  timestamp: '2026-12-01T18:07:41.048891'
+- data:
+    metrics:
+    - fcf_conversion_pct
+    opp_id: OPP-MULTIBAGGERS-HD-0001
+    ticker: HD
+  event_type: research:ratio_calculation_discarded
+  source: research_worker
+  timestamp: '2026-12-01T18:08:07.896958'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MULTIBAGGERS-HD-0001
+    ticker: HD
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2026-12-01T18:08:07.902235'
+- data:
+    classification: Investigación requerida
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 3
+    input_snapshot_sha256: 23a03b6f551ed37beb7548998dc1fbae67a40c41c9e237724329484716f78de5
+    opp_id: OPP-MULTIBAGGERS-HD-0001
+    score: 66.48
+    strategy_version: '1.5'
+    ticker: HD
+  event_type: research:completed
+  source: research_worker
+  timestamp: '2026-12-01T18:09:34.289429'

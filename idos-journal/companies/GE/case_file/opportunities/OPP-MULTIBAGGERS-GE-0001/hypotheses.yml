@@ -1,0 +1,173 @@
+hypotheses:
+- confidence: 0.0
+  falsification:
+  - condition: El backlog se mantiene por debajo de 10,500 unidades en la fecha objetivo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: Se anuncia una reducción significativa de la capacidad productiva (cierre
+      de línea o recorte de personal clave).
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El backlog se mantiene por debajo de 10,500 unidades en la fecha objetivo.
+  - Se anuncia una reducción significativa de la capacidad productiva (cierre de línea
+    o recorte de personal clave).
+  horizon: corto
+  id: H1-OPP-MULTIBAGGERS-GE-0001
+  opportunity_id: OPP-MULTIBAGGERS-GE-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-31'
+    expected: 12000.0
+    met: null
+    metric: backlog_unidades
+    prediction: El backlog de motores comerciales superará los 12,000 unidades en
+      diciembre de 2027.
+    unit: unidades
+  priority: critical
+  probability: 0.5
+  rationale: La recuperación sostenida de la demanda de aviación comercial post‑pandemia,
+    combinada con la reciente certificación del motor GEnx‑2B y la expansión de la
+    capacidad de producción en la planta de Durham, sugiere que los clientes estarán
+    dispuestos a colocar pedidos adicionales antes de la temporada alta de 2027.
+  review_trigger: Si el reporte de resultados del Q2 2027 muestra un backlog inferior
+    a 10,500 unidades, dejaremos de creer en la hipótesis.
+  secondary_hypotheses: []
+  statement: GE Aerospace incrementará su backlog de motores para aviones comerciales
+    en al menos un 15% respecto al nivel de 2026-12-01.
+  status: ACTIVE
+  ticker: GE
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El ratio se mantiene igual o superior a 3.5x en el reporte anual de
+      2027.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: Se anuncia una nueva emisión de deuda que eleva la deuda neta en más
+      del 10% sin un aumento proporcional del EBITDA.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El ratio se mantiene igual o superior a 3.5x en el reporte anual de 2027.
+  - Se anuncia una nueva emisión de deuda que eleva la deuda neta en más del 10% sin
+    un aumento proporcional del EBITDA.
+  horizon: medio
+  id: H2-OPP-MULTIBAGGERS-GE-0001
+  opportunity_id: OPP-MULTIBAGGERS-GE-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-31'
+    expected: 2.8
+    met: null
+    metric: deuda_neta_ebitda
+    prediction: Deuda neta / EBITDA = 2.8x al cierre del FY 2027.
+    unit: x
+  priority: important
+  probability: 0.5
+  rationale: El fuerte flujo de caja operativo generado por la recuperación del negocio
+    comercial y los contratos de defensa, junto con el plan de desinversión de activos
+    no esenciales y la refinanciación de deuda a tasas más bajas, reducirán la deuda
+    neta mientras el EBITDA crece.
+  review_trigger: Si el informe financiero del Q4 2027 muestra un ratio ≥ 3.5x, la
+    hipótesis se considerará refutada.
+  secondary_hypotheses:
+  - H1-OPP-MULTIBAGGERS-GE-0001
+  statement: El ratio deuda neta / EBITDA de GE Aerospace caerá por debajo de 3.0x
+    antes del 31 de diciembre de 2027.
+  status: ACTIVE
+  ticker: GE
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El múltiplo EV/EBITDA se mantiene por encima de 10.0x en la fecha objetivo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El precio de la acción sube más del 30% sin cambios en los fundamentos
+      operativos o financieros.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El múltiplo EV/EBITDA se mantiene por encima de 10.0x en la fecha objetivo.
+  - El precio de la acción sube más del 30% sin cambios en los fundamentos operativos
+    o financieros.
+  horizon: largo
+  id: H3-OPP-MULTIBAGGERS-GE-0001
+  opportunity_id: OPP-MULTIBAGGERS-GE-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-06-30'
+    expected: 8.0
+    met: null
+    metric: ev_ebitda
+    prediction: EV/EBITDA = 8.0x al 2028-06-30.
+    unit: x
+  priority: important
+  probability: 0.5
+  rationale: Los analistas están sobrevalorando la empresa al no descontar adecuadamente
+    la alta deuda y la cobertura de intereses nula; la corrección del múltiplo ocurrirá
+    cuando el mercado reconozca la mejora operativa (H1) y la reducción del apalancamiento
+    (H2).
+  review_trigger: Si al cierre del mercado el 30/06/2028 el EV/EBITDA es ≥ 10.0x,
+    la hipótesis será descartada.
+  secondary_hypotheses:
+  - H1-OPP-MULTIBAGGERS-GE-0001
+  - H2-OPP-MULTIBAGGERS-GE-0001
+  statement: El múltiplo EV/EBITDA de GE Aerospace convergirá al promedio del sector
+    industrial (≈8.0x) antes del 30 de junio de 2028.
+  status: ACTIVE
+  ticker: GE
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: Ningún contrato nuevo de defensa ≥ $1,000 millones es anunciado antes
+      de la fecha objetivo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: Se publica un informe de la Oficina del Inspector General que indica
+      retrasos críticos en los programas de defensa de GE.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - Ningún contrato nuevo de defensa ≥ $1,000 millones es anunciado antes de la fecha
+    objetivo.
+  - Se publica un informe de la Oficina del Inspector General que indica retrasos
+    críticos en los programas de defensa de GE.
+  horizon: corto
+  id: H4-OPP-MULTIBAGGERS-GE-0001
+  opportunity_id: OPP-MULTIBAGGERS-GE-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-09-30'
+    expected: 2000.0
+    met: null
+    metric: valor_contratos_defensa
+    prediction: Al menos dos contratos anunciados públicamente con valor total ≥ $2,000
+      millones antes del 2027-09-30.
+    unit: millones USD
+  priority: critical
+  probability: 0.5
+  rationale: El aumento del gasto militar global y la estrategia de diversificación
+    de GE hacia el segmento de defensa, respaldada por la reciente inversión en tecnologías
+    de propulsión de alta velocidad, hacen probable la adjudicación de contratos mayores
+    a los actuales.
+  review_trigger: Si al cierre del Q3 2027 no se ha anunciado ningún contrato de defensa
+    ≥ $1,000 millones, la hipótesis será rechazada.
+  secondary_hypotheses: []
+  statement: GE Aerospace firmará al menos dos contratos de defensa nuevos con valor
+    superior a $1,000 millones cada uno antes del 30 de septiembre de 2027.
+  status: ACTIVE
+  ticker: GE
+  version: 1

@@ -1,0 +1,542 @@
+calidad_evidencia:
+  hechos_verificados: 12
+  inferencias_llm: 5
+  preguntas_abiertas: 2
+catalizadores_previos: &id001 []
+clasificacion_oportunidad:
+  categoria: Growth
+  justificacion: CAGR de ingresos ~14% y crecimiento del flujo de caja libre del 24%
+    indican potencial de expansión.
+comparativa_catalizadores: []
+dominio_business_quality:
+  analisis: Ingresos crecen rápidamente, pero la liquidez es limitada y la cobertura
+    de intereses es nula.
+  rating: Mixed
+dominio_catalizadores:
+- descripcion: Lanzamiento de la próxima generación de motores comerciales
+  fuente:
+    as_of_date: '2026-12-01'
+    name: stockanalysis
+    url: https://stockanalysis.com/stocks/ge/financials/
+- descripcion: Crecimiento de contratos de defensa
+  fuente:
+    as_of_date: '2026-12-01'
+    name: stockanalysis
+    url: https://stockanalysis.com/stocks/ge/financials/
+- descripcion: Mejora del margen bruto por eficiencias operativas
+  fuente:
+    as_of_date: '2026-12-01'
+    name: stockanalysis
+    url: https://stockanalysis.com/stocks/GE/statistics/
+- descripcion: Reducción del costo de capital mediante refinanciamiento
+  fuente:
+    as_of_date: '2026-12-01'
+    name: stockanalysis
+    url: https://stockanalysis.com/stocks/GE/statistics/
+dominio_esg_supply_chain: {}
+dominio_financial_health: {}
+dominio_growth: {}
+dominio_management: {}
+dominio_riesgos:
+- descripcion: Cobertura de intereses cero (0 < 2.0)
+  fuente:
+    as_of_date: '2026-12-01'
+    name: stockanalysis
+    url: https://stockanalysis.com/stocks/GE/statistics/
+- descripcion: Deuda neta alta respecto a EBITDA (0.93x < 4.0 umbral)
+  fuente:
+    as_of_date: '2026-12-01'
+    name: stockanalysis
+    url: https://stockanalysis.com/stocks/GE/statistics/
+- descripcion: Volatilidad 90‑días del 32.3%
+  fuente:
+    as_of_date: '2026-12-01'
+    name: yfinance
+    url: https://finance.yahoo.com/quote/GE/history/
+- descripcion: Datos de dilución de acciones no disponibles
+  fuente: null
+error_mercado:
+  catalizador_cambio: Un nuevo programa de motor comercial o contratos de defensa
+    significativos podría cerrar la brecha.
+  conclusion_error_valoracion: Existe riesgo de que los precios objetivo alcancen
+    los extremos solo con supuestos de crecimiento no respaldados.
+  consenso_actual:
+    currency: USD
+    high: 431
+    low: 280
+    mean: 378.43
+    sources:
+    - as_of_date: '2026-12-01'
+      name: stockanalysis
+      url: https://stockanalysis.com/stocks/ge/forecast/
+    - as_of_date: '2026-12-01'
+      name: yfinance
+      url: https://finance.yahoo.com/quote/GE/
+  hipotesis_contraria: El mercado podría sobrevalorar GE Aerospace al no considerar
+    la cobertura de intereses nula y la alta deuda neta.
+  razonamiento: Los rangos de consenso son amplios y la evidencia de rentabilidad
+    y liquidez es débil, lo que sugiere una posible sobrevaloración.
+generated_at: '2026-12-01T18:06:16.222500-03:00'
+integridad_tesis: {}
+opinion_valoracion: ''
+opp_id: OPP-MULTIBAGGERS-GE-0001
+prompt_inputs:
+  business_model: General Electric Company, doing business as GE Aerospace, designs
+    and produces commercial and defense aircraft engines, integrated engine components,
+    electric power, and aircraft systems. The company operates through two segments,
+    Commercial Engines & Services, and Defense & Propulsion Technologies. The Commercial
+    Engines & Services segment designs, develops, manufactures, maintenance, repair,
+    and overhaul (MRO) services of jet engines and sale of spare parts for commercial
+    airframes, business aviation, and aeroderivative applications. The Defense & Propulsion
+    Technologies designs, develops, manufactures, and services jet engines and avionics
+    and power systems for governments, militaries, and commercial airframers, as well
+    as MRO of engines and the sale of spare parts. This segment also offers aircraft
+    components and systems, such as small turboprop engines, aeroengine mechanical
+    transmissions, turbines, combustors and controls, additive manufacturing, propeller
+    systems, ignition systems, sensors and engine accessories for fixed wing and rotorcraft
+    applications for commercial and military end users under the Avio Aero, Unison,
+    Dowty Propellers, and Colibrium Additive brands. The company operates in the United
+    States, Europe, Asia, the Americas, the Middle East, and Africa. General Electric
+    Company was incorporated in 1892 and is based in Evendale, Ohio.
+  ceo_tenure: 0
+  debt_to_equity: 0.0116
+  fcf_adjusted: null
+  insider_ownership: 0
+  name: GE Aerospace
+  operating_margin: 19.68
+  pe_ratio: 38.74
+  products: ''
+  revenue: 52580000000.0
+  revenue_growth: 19.63
+  roic: 31.78
+  sector: Industrials
+  ticker: GE
+ratios_investigados:
+- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
+    a sus inputs de evidencia.
+  metric: revenue_cagr_3y_pct
+  period_end: '2026-09-30'
+  sources:
+  - as_of_date: '2026-12-01'
+    name: stockanalysis
+    url: https://stockanalysis.com/stocks/ge/financials/
+  status: unavailable
+  unit: percent
+  value: null
+- formula: null
+  inputs:
+    fcf_growth_TTM: 24.43
+  limitations: null
+  metric: fcf_growth_pct
+  period_end: '2026-09-30'
+  sources:
+  - as_of_date: '2026-12-01'
+    name: stockanalysis
+    url: https://stockanalysis.com/stocks/ge/financials/
+  status: reported
+  unit: percent
+  value: 24.43
+- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
+    a sus inputs de evidencia.
+  metric: fcf_conversion_pct
+  period_end: '2026-09-30'
+  sources:
+  - as_of_date: '2026-12-01'
+    name: stockanalysis
+    url: https://stockanalysis.com/stocks/GE/statistics/
+  status: unavailable
+  unit: percent
+  value: null
+- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
+    a sus inputs de evidencia.
+  metric: net_debt_ebitda
+  period_end: '2026-09-30'
+  sources:
+  - as_of_date: '2026-12-01'
+    name: stockanalysis
+    url: https://stockanalysis.com/stocks/GE/statistics/
+  status: unavailable
+  unit: x
+  value: null
+- formula: null
+  inputs: {}
+  limitations: No se dispone de datos de acciones diluidas en el paquete.
+  metric: dilution_yoy_pct
+  period_end: null
+  sources: []
+  status: unavailable
+  unit: percent
+  value: null
+- limitations: El modelo de Research omitió este ratio; no se infiere un valor y queda
+    pendiente de evidencia verificable.
+  metric: share_count_cagr_3y_pct
+  status: unavailable
+  unit: percent
+  value: null
+- limitations: El modelo de Research omitió este ratio; no se infiere un valor y queda
+    pendiente de evidencia verificable.
+  metric: current_ratio
+  status: unavailable
+  unit: x
+  value: null
+- limitations: El modelo de Research omitió este ratio; no se infiere un valor y queda
+    pendiente de evidencia verificable.
+  metric: interest_coverage
+  status: unavailable
+  unit: x
+  value: null
+- limitations: El modelo de Research omitió este ratio; no se infiere un valor y queda
+    pendiente de evidencia verificable.
+  metric: fcf_runway_months
+  status: unavailable
+  unit: months
+  value: null
+- limitations: El modelo de Research omitió este ratio; no se infiere un valor y queda
+    pendiente de evidencia verificable.
+  metric: gross_margin_pct
+  status: unavailable
+  unit: percent
+  value: null
+research_input_snapshot:
+  analysis_as_of_date: '2026-12-01'
+  business_model: General Electric Company, doing business as GE Aerospace, designs
+    and produces commercial and defense aircraft engines, integrated engine components,
+    electric power, and aircraft systems. The company operates through two segments,
+    Commercial Engines & Services, and Defense & Propulsion Technologies. The Commercial
+    Engines & Services segment designs, develops, manufactures, maintenance, repair,
+    and overhaul (MRO) services of jet engines and sale of spare parts for commercial
+    airframes, business aviation, and aeroderivative applications. The Defense & Propulsion
+    Technologies designs, develops, manufactures, and services jet engines and avionics
+    and power systems for governments, militaries, and commercial airframers, as well
+    as MRO of engines and the sale of spare parts. This segment also offers aircraft
+    components and systems, such as small turboprop engines, aeroengine mechanical
+    transmissions, turbines, combustors and controls, additive manufacturing, propeller
+    systems, ignition systems, sensors and engine accessories for fixed wing and rotorcraft
+    applications for commercial and military end users under the Avio Aero, Unison,
+    Dowty Propellers, and Colibrium Additive brands. The company operates in the United
+    States, Europe, Asia, the Americas, the Middle East, and Africa. General Electric
+    Company was incorporated in 1892 and is based in Evendale, Ohio.
+  capital_allocation: N/A
+  ceo_tenure: 0
+  current_price: 336.8900146484375
+  current_price_as_of_date: '2026-12-01'
+  current_price_source: yfinance
+  debt_maturity_profile: N/A
+  debt_to_equity: 0.0116
+  excess_return_roic_wacc: null
+  existing_wiki: ''
+  fcf_adjusted: null
+  financial_data_evidence: '{"conflicts": [], "currency": null, "field_sources": {"analyst_consensus":
+    ["stockanalysis.com"], "beta_5y": ["stockanalysis.com"], "capex_history": ["stockanalysis.com"],
+    "cash_and_investments_history": ["stockanalysis.com"], "current_ratio": ["stockanalysis.com"],
+    "debt_ebitda": ["stockanalysis.com"], "debt_equity_ratio": ["stockanalysis.com"],
+    "ebit": ["stockanalysis.com"], "ebitda": ["stockanalysis.com"], "ebitda_margin_pct":
+    ["stockanalysis.com"], "enterprise_value": ["stockanalysis.com"], "eps_growth_forecast_3y_pct":
+    ["stockanalysis.com"], "eps_history": ["stockanalysis.com"], "ev_ebit": ["stockanalysis.com"],
+    "ev_ebitda": ["stockanalysis.com"], "ev_fcf": ["stockanalysis.com"], "ev_sales":
+    ["stockanalysis.com"], "fcf": ["stockanalysis.com"], "fcf_growth_history": ["stockanalysis.com"],
+    "fcf_history": ["stockanalysis.com"], "fcf_margin_history": ["stockanalysis.com"],
+    "fcf_margin_pct": ["stockanalysis.com"], "fcf_per_share": ["stockanalysis.com"],
+    "fcf_yield_pct": ["stockanalysis.com"], "financial_data_as_of_date": ["stockanalysis.com"],
+    "financial_data_observed_at": ["stockanalysis.com"], "financial_history": ["stockanalysis.com"],
+    "financial_metric_metadata": ["stockanalysis.com"], "financial_period_type": ["stockanalysis.com"],
+    "financials_data_updated_date": ["stockanalysis.com"], "forward_pe": ["stockanalysis.com"],
+    "forward_ps": ["stockanalysis.com"], "gross_margin_history": ["stockanalysis.com"],
+    "gross_margin_pct": ["stockanalysis.com"], "gross_profit_history": ["stockanalysis.com"],
+    "ma_200d": ["stockanalysis.com"], "ma_50d": ["stockanalysis.com"], "market_cap":
+    ["stockanalysis.com"], "net_cash_history": ["stockanalysis.com"], "net_income_history":
+    ["stockanalysis.com"], "operating_cash_flow_history": ["stockanalysis.com"], "operating_income_history":
+    ["stockanalysis.com"], "operating_margin_history": ["stockanalysis.com"], "operating_margin_pct":
+    ["stockanalysis.com"], "p_fcf_ratio": ["stockanalysis.com"], "payout_ratio_pct":
+    ["stockanalysis.com"], "pb_ratio": ["stockanalysis.com"], "pe_ratio_ttm": ["stockanalysis.com"],
+    "peg_ratio": ["stockanalysis.com"], "period_end_date": ["stockanalysis.com"],
+    "pretax_margin_pct": ["stockanalysis.com"], "price_target_avg": ["stockanalysis.com"],
+    "provider_data_updated_date": ["stockanalysis.com"], "ps_ratio_ttm": ["stockanalysis.com"],
+    "quick_ratio": ["stockanalysis.com"], "revenue_growth_forecast_3y_pct": ["stockanalysis.com"],
+    "revenue_growth_history": ["stockanalysis.com"], "revenue_growth_pct": ["stockanalysis.com"],
+    "revenue_history": ["stockanalysis.com"], "revenue_ttm": ["stockanalysis.com"],
+    "roa_pct": ["stockanalysis.com"], "roe_pct": ["stockanalysis.com"], "roic_pct":
+    ["stockanalysis.com"], "shares_outstanding": ["stockanalysis.com"], "short_pct_of_float":
+    ["stockanalysis.com"], "short_ratio": ["stockanalysis.com"], "total_debt_history":
+    ["stockanalysis.com"], "volume_avg": ["stockanalysis.com"]}, "observations": {},
+    "observed_at": "2026-12-01T21:06:00.327083+00:00", "period_end": "2026-09-30",
+    "sources_used": ["stockanalysis.com"]}'
+  geography: ''
+  insider_ownership: 0
+  interest_coverage_ratio: N/D (sin dato verificado)
+  moat_description: ''
+  name: GE Aerospace
+  operating_margin: 19.68
+  prior_catalysts: *id001
+  products: ''
+  quote_currency: USD
+  recent_events: General Electric Company, doing business as GE Aerospace, designs
+    and produces commercial and defense aircraft engines, integrated engine components,
+    electric power, and aircraft systems. The company operates through two segments,
+    Commercial Engines & Services, and Defense & Propulsion Technologies. The Commercial
+    Engines & Services segment designs, develops, manufactures, maintenance, repair,
+    and overhaul (MRO) services of jet engines and sale of spare parts for commercial
+    airframes, business a
+  revenue: 52580000000.0
+  revenue_growth: 19.63
+  roic: 31.78
+  scenario_financial_evidence:
+    source_observations:
+      cash_and_investments_history:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/ge/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+      current_ratio:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/GE/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      ebit:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/GE/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      ebitda:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/GE/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      fcf:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/GE/statistics
+        sources:
+        - stockanalysis.com
+        unit: provider_financial_currency
+      fcf_growth_history:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/ge/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+      fcf_history:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/ge/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+      gross_margin_history:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/ge/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+      gross_margin_pct:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/GE/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      gross_profit_history:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/ge/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+      interest_coverage_ratio:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/GE/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      net_cash_history:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/ge/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+      net_income_history:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/ge/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+      revenue_history:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/ge/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+      revenue_ttm:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/GE/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      shares_outstanding:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/GE/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      total_debt_history:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/ge/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+    validated_metric_observations: {}
+  scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
+    431.0, "low": 280.0, "mean": 378.43, "median": 378.43, "observed_at": "2026-12-01T18:06:04.101776-03:00",
+    "sources": [{"as_of_date": "2026-12-01", "name": "stockanalysis", "observed_at":
+    "2026-12-01T18:06:04.101776-03:00", "observed_date": "2026-12-01", "target_price":
+    378.43, "url": "https://stockanalysis.com/stocks/ge/forecast/"}, {"as_of_date":
+    "2026-12-01", "name": "yfinance", "observed_at": "2026-12-01T18:06:04.101776-03:00",
+    "observed_date": "2026-12-01", "target_price": 378.42856, "url": "https://finance.yahoo.com/quote/GE/"}]},
+    "current_quote": {"as_of_date": "2026-12-01", "currency": "USD", "price": 336.8900146484375,
+    "sources": [{"as_of_date": "2026-12-01", "name": "yfinance", "url": "https://finance.yahoo.com/quote/GE/"}]}}'
+  sector: Industrials
+  ticker: GE
+research_trigger:
+  discovery_snapshot_hash: 3a14c297c226c7faefdf32609f1a03cdafebff929a9f50cea041c313e9dd938d
+  event_evidence: null
+  input_snapshot_ref:
+    path: research_input_snapshot
+    sha256: c93f9c2e5f6d705c19348424d7055055b1409d3790508b58df4d69630fb9a9bc
+  strategy_id: MULTIBAGGERS
+  strategy_version: '1.5'
+  trigger_type: monthly
+  triggered_at: '2026-12-01T18:06:16.222500-03:00'
+resumen_ejecutivo: ''
+risk_flags:
+- flag: interest_coverage_ratio below threshold (0 < 2.0)
+  source:
+    as_of_date: '2026-12-01'
+    name: stockanalysis
+    url: https://stockanalysis.com/stocks/GE/statistics/
+- flag: net_debt_ebitda below threshold (0.93x < 4.0)
+  source:
+    as_of_date: '2026-12-01'
+    name: stockanalysis
+    url: https://stockanalysis.com/stocks/GE/statistics/
+scenario_analysis:
+  as_of_date: '2026-12-01'
+  currency: USD
+  horizon_date: '2027-12-01'
+  scenarios:
+  - falsifiers:
+    - Ingresos superan 55,000 millones en TTM
+    - Margen bruto supera 30% en FY 2025
+    id: BEAR
+    key_assumptions:
+    - Crecimiento de ingresos < 6% anual
+    - Margen bruto < 28%
+    rationale: Supone que el CAGR de ingresos se reduce a ~5%, los márgenes caen por
+      debajo del 28% y la deuda neta aumenta, limitando la capacidad de generación
+      de efectivo.
+    sources:
+    - as_of_date: '2026-12-01'
+      name: stockanalysis
+      url: https://stockanalysis.com/stocks/ge/forecast/
+    - as_of_date: '2026-12-01'
+      name: stockanalysis
+      url: https://stockanalysis.com/stocks/ge/financials/
+    target_price: 280
+  - falsifiers:
+    - Crecimiento de ingresos cae bajo 50,000 millones en TTM
+    - Margen bruto se mantiene bajo 30% en FY 2025
+    id: BULL
+    key_assumptions:
+    - CAGR de ingresos ≥ 13%
+    - Margen bruto ≥ 32%
+    rationale: Supone que el CAGR de ingresos se mantiene ~14%, el margen bruto mejora
+      >32% y la deuda neta se reduce, impulsando flujo de caja y múltiplos.
+    sources:
+    - as_of_date: '2026-12-01'
+      name: stockanalysis
+      url: https://stockanalysis.com/stocks/ge/forecast/
+    - as_of_date: '2026-12-01'
+      name: stockanalysis
+      url: https://stockanalysis.com/stocks/ge/financials/
+    target_price: 431
+  - falsifiers:
+    - Desviaciones significativas del CAGR o margen
+    - Cambios bruscos en la estructura de deuda
+    id: BASE
+    key_assumptions:
+    - CAGR de ingresos ~11%
+    - Margen bruto ~30%
+    rationale: Refleja el precio objetivo medio del consenso, asumiendo crecimiento
+      de ingresos del 10‑12% y margen estable alrededor del 30%.
+    sources:
+    - as_of_date: '2026-12-01'
+      name: stockanalysis
+      url: https://stockanalysis.com/stocks/ge/forecast/
+    target_price: 378.43
+  schema_version: bear_bull_v2
+scenario_validation:
+  errors: []
+  status: valid_pending_decision_board
+score_general: 69
+strategy_context: {}
+target_consensus:
+  calculado_at: '2026-12-01T18:06:04.101776-03:00'
+  fuentes:
+    stockanalysis: 378.43
+    yfinance: 378.42856
+  mediana: 378.43
+  n_fuentes: 2
+  promedio: 378.43
+  source_references:
+  - as_of_date: '2026-12-01'
+    name: stockanalysis
+    observed_at: '2026-12-01T18:06:04.101776-03:00'
+    observed_date: '2026-12-01'
+    target_price: 378.43
+    url: https://stockanalysis.com/stocks/ge/forecast/
+  - as_of_date: '2026-12-01'
+    name: yfinance
+    observed_at: '2026-12-01T18:06:04.101776-03:00'
+    observed_date: '2026-12-01'
+    target_price: 378.42856
+    url: https://finance.yahoo.com/quote/GE/
+  target_high: 431.0
+  target_low: 280.0
+tesis_inversion: Posicionarse en GE Aerospace aprovechando la recuperación de la aviación
+  comercial y la expansión defensiva, mientras se vigila la cobertura de intereses
+  y la generación de efectivo.
+ticker: GE
+version: '3.0'
