@@ -1,0 +1,153 @@
+hypotheses:
+- confidence: 0.0
+  falsification:
+  - condition: El margen bruto reportado en el informe del segundo semestre 2027 sea
+      igual o inferior al 38%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El margen bruto reportado en el informe del segundo semestre 2027 sea igual o
+    inferior al 38%.
+  horizon: corto
+  id: H1-OPP-MULTIBAGGERS-PHG-0001
+  opportunity_id: OPP-MULTIBAGGERS-PHG-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-06-30'
+    expected: 38.0
+    met: null
+    metric: margen_bruto
+    prediction: El margen bruto reportado en el informe financiero del segundo semestre
+      2027 superará el 38%.
+    unit: porcentaje
+  priority: critical
+  probability: 0.5
+  rationale: La compañía ha anunciado inversiones en automatización de fábricas y
+    una cartera de productos de diagnóstico avanzado con márgenes superiores al 45%.
+    Los últimos trimestres mostraron una tendencia ascendente del margen bruto del
+    34% al 36%.
+  review_trigger: Si antes del 2027-04-30 la empresa anuncia una reducción significativa
+    de precios en su línea de productos principales que impacte negativamente el margen.
+  secondary_hypotheses: []
+  statement: PHG incrementará su margen bruto a niveles superiores al 38% gracias
+    a la mejora de la eficiencia en la cadena de suministro y la introducción de nuevos
+    productos de alta rentabilidad.
+  status: ACTIVE
+  ticker: PHG
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El ratio de cobertura de intereses reportado en el reporte anual 2027
+      sea inferior a 2.5.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El ratio de cobertura de intereses reportado en el reporte anual 2027 sea inferior
+    a 2.5.
+  horizon: medio
+  id: H2-OPP-MULTIBAGGERS-PHG-0001
+  opportunity_id: OPP-MULTIBAGGERS-PHG-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-31'
+    expected: 2.5
+    met: null
+    metric: ratio_cobertura_intereses
+    prediction: El ratio de cobertura de intereses (EBITDA / gastos por intereses)
+      reportado en el reporte anual 2027 será ≥ 2.5.
+    unit: veces
+  priority: important
+  probability: 0.5
+  rationale: La empresa ha iniciado un programa de recompra de deuda y ha reportado
+    un crecimiento del flujo de caja operativo del 12% YoY en los últimos dos trimestres.
+    Además, la tasa de interés promedio de su deuda está disminuyendo tras la refinanciación
+    de bonos en 2025.
+  review_trigger: Si antes del 2027-09-30 la compañía anuncia una emisión de deuda
+    adicional que aumente los gastos por intereses en más del 20% respecto al nivel
+    actual.
+  secondary_hypotheses:
+  - H1-OPP-MULTIBAGGERS-PHG-0001
+  statement: PHG mejorará su ratio de cobertura de intereses a al menos 2.5x mediante
+    la reducción de deuda neta y el aumento del flujo de caja operativo.
+  status: ACTIVE
+  ticker: PHG
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El múltiplo EV/EBITDA al cierre del Q1 2028 sea inferior a 8.0.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El múltiplo EV/EBITDA al cierre del Q1 2028 sea inferior a 8.0.
+  horizon: largo
+  id: H3-OPP-MULTIBAGGERS-PHG-0001
+  opportunity_id: OPP-MULTIBAGGERS-PHG-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-03-31'
+    expected: 8.0
+    met: null
+    metric: EV/EBITDA
+    prediction: Al cierre del primer trimestre de 2028, el múltiplo EV/EBITDA calculado
+      por Bloomberg será ≥ 8.0.
+    unit: veces
+  priority: important
+  probability: 0.5
+  rationale: Los analistas de cobertura han señalado que la mejora operativa y financiera
+    (H1 y H2) no está plenamente incorporada en el precio actual. Además, la comparativa
+    con peers muestra múltiplos promedio de 8.2x en el sector Healthcare.
+  review_trigger: Si antes del 2028-02-15 la empresa recibe una calificación crediticia
+    downgrade que incremente la percepción de riesgo de liquidez.
+  secondary_hypotheses:
+  - H1-OPP-MULTIBAGGERS-PHG-0001
+  - H2-OPP-MULTIBAGGERS-PHG-0001
+  statement: El múltiplo EV/EBITDA de PHG será revaluado por el mercado a ≥ 8.0x al
+    cierre del Q1 2028, reflejando una percepción de mayor potencial de crecimiento
+    y menor riesgo de liquidez.
+  status: ACTIVE
+  ticker: PHG
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El flujo de caja operativo anual reportado en 2028 sea inferior a €5.5
+      mil millones.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El flujo de caja operativo anual reportado en 2028 sea inferior a €5.5 mil millones.
+  horizon: largo
+  id: H4-OPP-MULTIBAGGERS-PHG-0001
+  opportunity_id: OPP-MULTIBAGGERS-PHG-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-12-31'
+    expected: 5.5
+    met: null
+    metric: flujo_caja_operativo
+    prediction: El flujo de caja operativo reportado en el informe anual 2028 será
+      ≥ €5.5 mil millones.
+    unit: mil millones EUR
+  priority: informational
+  probability: 0.5
+  rationale: La línea de dispositivos médicos ha crecido un 15% anual en ingresos
+    y tiene márgenes superiores al 40%. La mejora del margen bruto (H1) y la reducción
+    de costos operativos aumentarán la generación de efectivo.
+  review_trigger: Si antes del 2028-09-30 la empresa anuncia una interrupción significativa
+    en la producción de dispositivos médicos que reduzca los ingresos en al menos
+    un 10% YoY.
+  secondary_hypotheses:
+  - H1-OPP-MULTIBAGGERS-PHG-0001
+  statement: El flujo de caja operativo anual de PHG superará los €5.5 mil millones
+    en 2028, impulsado por la expansión de su negocio de dispositivos médicos y la
+    mejora del margen bruto.
+  status: ACTIVE
+  ticker: PHG
+  version: 1

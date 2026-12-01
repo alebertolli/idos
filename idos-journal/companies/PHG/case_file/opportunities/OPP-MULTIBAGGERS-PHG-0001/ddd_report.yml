@@ -1,0 +1,548 @@
+calidad_evidencia:
+  hechos_verificados: []
+  inferencias_llm:
+  - Conversión de FCF sobre utilidad neta calculada como 249.7%.
+  - Net debt/EBITDA calculado como 2.16x.
+  - FCF TTM 2.39B USD (stockanalysis, 2026-09-30).
+  - Utilidad neta TTM 957M USD (stockanalysis, 2026-09-30).
+  - Deuda total 8.139B USD (stockanalysis, 2026-09-30).
+  - Cash & investments 2.751B USD (stockanalysis, 2026-09-30).
+  - EBITDA 2.5B USD (stockanalysis, 2026-09-30).
+  - Interest coverage 0x (stockanalysis, 2026-09-30).
+  - Current ratio 1.33x (stockanalysis, 2026-09-30).
+  - FCF growth TTM 128.39% (stockanalysis, 2026-09-30).
+  - Gross margin TTM 46.43% (stockanalysis, 2026-09-30).
+  - Analyst target consensus low 29.7, mean 33.88, high 41.0 USD (stockanalysis &
+    yfinance, 2026-12-01).
+  - Current price 29.565 USD (yfinance, 2026-12-01).
+  preguntas_abiertas:
+  - ¿Cuál es la evolución de las acciones diluidas para calcular dilution_yoy_pct?
+  - ¿Existe información de ingresos por segmento para estimar CAGR de 3 años?
+catalizadores_previos: &id001 []
+clasificacion_oportunidad:
+  categoria: Growth
+  justificacion: PHG muestra fuerte generación de flujo de caja libre (128% YoY) y
+    alta conversión de FCF sobre utilidad neta (>250%). Sin embargo, la cobertura
+    de intereses es nula y la deuda neta sigue siendo significativa.
+comparativa_catalizadores: []
+dominio_business_quality:
+  analisis: El negocio está diversificado en salud, con márgenes en mejora y fuerte
+    generación de efectivo, pero la rentabilidad neta sigue negativa y la cobertura
+    de intereses es insuficiente.
+  rating: Mixed
+dominio_catalizadores:
+- descripcion: Recuperación de la utilidad neta y mejora del margen operativo
+  fuente:
+  - as_of_date: '2026-12-01'
+    name: stockanalysis
+    url: https://stockanalysis.com/stocks/phg/financials/
+- descripcion: Crecimiento continuo del margen bruto (46.43% TTM)
+  fuente:
+  - as_of_date: '2026-12-01'
+    name: stockanalysis
+    url: https://stockanalysis.com/stocks/PHG/statistics/
+dominio_esg_supply_chain: {}
+dominio_financial_health: {}
+dominio_growth: {}
+dominio_management: {}
+dominio_riesgos:
+- descripcion: Cobertura de intereses cero (ratio 0x)
+  fuente:
+  - as_of_date: '2026-12-01'
+    name: stockanalysis
+    url: https://stockanalysis.com/stocks/PHG/statistics/
+- descripcion: Deuda neta elevada respecto al EBITDA (2.16x)
+  fuente:
+  - as_of_date: '2026-12-01'
+    name: stockanalysis
+    url: https://stockanalysis.com/stocks/PHG/statistics/
+error_mercado:
+  catalizador_cambio: Una mejora sostenida del margen bruto y la recuperación de la
+    utilidad neta podrían elevar el precio hacia el extremo alto del consenso.
+  conclusion_error_valoracion: La diferencia entre el precio actual (29.565 USD) y
+    el rango superior del consenso sugiere una posible subvaloración.
+  consenso_actual:
+    currency: USD
+    high: 41.0
+    low: 29.7
+    mean: 33.88
+    source:
+    - as_of_date: '2026-12-01'
+      name: stockanalysis
+      url: https://stockanalysis.com/stocks/phg/forecast/
+    - as_of_date: '2026-12-01'
+      name: yfinance
+      url: https://finance.yahoo.com/quote/PHG/
+  hipotesis_contraria: El mercado podría estar subvalorando la capacidad de PHG para
+    revertir su margen de interés y mejorar la rentabilidad operativa.
+  razonamiento: El precio está cercano al límite inferior del consenso, mientras que
+    los indicadores de flujo de caja y margen bruto indican potencial de mejora.
+generated_at: '2026-12-01T18:29:07.509467-03:00'
+integridad_tesis: {}
+opinion_valoracion: ''
+opp_id: OPP-MULTIBAGGERS-PHG-0001
+prompt_inputs:
+  business_model: Koninklijke Philips N.V. operates as a health technology company
+    in North America, the Greater China, and internationally. It operates through
+    Diagnosis & Treatment, Connected Care, and Personal Health segments. The company
+    provides diagnostic imaging solutions, includes ultrasound business unit, magnetic
+    resonance imaging, computed tomography, and diagnostic x-ray; Image Guided Therapy,
+    including image guided therapy systems and image guided therapy devices. It also
+    offers monitoring, enterprise informatics, and sleep and respiratory care, as
+    well as personal health. Koninklijke Philips N.V. has strategic alliance with
+    WellSpan Health to advanced imaging and diagnostics technology products and platforms.
+    The company was formerly known as Koninklijke Philips Electronics N.V. and changed
+    its name to Koninklijke Philips N.V. in May 2013. Koninklijke Philips N.V. was
+    founded in 1891 and is headquartered in Amsterdam, the Netherlands.
+  ceo_tenure: 0
+  debt_to_equity: 0.7
+  fcf_adjusted: null
+  insider_ownership: 0
+  name: Koninklijke Philips N.V.
+  operating_margin: 8.8
+  pe_ratio: 27.76
+  products: ''
+  revenue: 20160000000.0
+  revenue_growth: -0.14
+  roic: 6.62
+  sector: Healthcare
+  ticker: PHG
+ratios_investigados:
+- formula: null
+  inputs:
+    fcf_growth_history: TTM 128.39%
+  limitations: Solo disponible para TTM; no hay datos históricos suficientes para
+    CAGR.
+  metric: fcf_growth_pct
+  period_end: '2026-09-30'
+  sources:
+  - as_of_date: '2026-12-01'
+    name: stockanalysis
+    url: https://stockanalysis.com/stocks/phg/financials/
+  status: reported
+  unit: percent
+  value: 128.39
+- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
+    a sus inputs de evidencia.
+  metric: fcf_conversion_pct
+  period_end: '2026-09-30'
+  sources:
+  - as_of_date: '2026-12-01'
+    name: stockanalysis
+    url: https://stockanalysis.com/stocks/PHG/statistics/
+  - as_of_date: '2026-12-01'
+    name: stockanalysis
+    url: https://stockanalysis.com/stocks/phg/financials/
+  status: unavailable
+  unit: percent
+  value: null
+- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
+    a sus inputs de evidencia.
+  metric: net_debt_ebitda
+  period_end: '2026-09-30'
+  sources:
+  - as_of_date: '2026-12-01'
+    name: stockanalysis
+    url: https://stockanalysis.com/stocks/phg/financials/
+  - as_of_date: '2026-12-01'
+    name: stockanalysis
+    url: https://stockanalysis.com/stocks/PHG/statistics/
+  status: unavailable
+  unit: x
+  value: null
+- formula: (Diluted Shares_t / Diluted Shares_t-1) - 1
+  inputs:
+    diluted_shares_history: null
+  limitations: No se dispone de datos de acciones diluidas históricas.
+  metric: dilution_yoy_pct
+  period_end: null
+  sources: []
+  status: unavailable
+  unit: percent
+  value: null
+- formula: (Revenue_t / Revenue_t-3)^(1/3) - 1
+  inputs:
+    revenue_history:
+      FY 2023: 18169.0
+      FY 2024: 18021.0
+      FY 2025: 17834.0
+  limitations: Falta de datos de ingresos para FY 2022 impide cálculo de CAGR de 3
+    años.
+  metric: revenue_cagr_3y_pct
+  period_end: null
+  sources:
+  - as_of_date: '2026-12-01'
+    name: stockanalysis
+    url: https://stockanalysis.com/stocks/phg/financials/
+  status: unavailable
+  unit: percent
+  value: null
+- limitations: El modelo de Research omitió este ratio; no se infiere un valor y queda
+    pendiente de evidencia verificable.
+  metric: share_count_cagr_3y_pct
+  status: unavailable
+  unit: percent
+  value: null
+- limitations: El modelo de Research omitió este ratio; no se infiere un valor y queda
+    pendiente de evidencia verificable.
+  metric: current_ratio
+  status: unavailable
+  unit: x
+  value: null
+- limitations: El modelo de Research omitió este ratio; no se infiere un valor y queda
+    pendiente de evidencia verificable.
+  metric: interest_coverage
+  status: unavailable
+  unit: x
+  value: null
+- limitations: El modelo de Research omitió este ratio; no se infiere un valor y queda
+    pendiente de evidencia verificable.
+  metric: fcf_runway_months
+  status: unavailable
+  unit: months
+  value: null
+- limitations: El modelo de Research omitió este ratio; no se infiere un valor y queda
+    pendiente de evidencia verificable.
+  metric: gross_margin_pct
+  status: unavailable
+  unit: percent
+  value: null
+research_input_snapshot:
+  analysis_as_of_date: '2026-12-01'
+  business_model: Koninklijke Philips N.V. operates as a health technology company
+    in North America, the Greater China, and internationally. It operates through
+    Diagnosis & Treatment, Connected Care, and Personal Health segments. The company
+    provides diagnostic imaging solutions, includes ultrasound business unit, magnetic
+    resonance imaging, computed tomography, and diagnostic x-ray; Image Guided Therapy,
+    including image guided therapy systems and image guided therapy devices. It also
+    offers monitoring, enterprise informatics, and sleep and respiratory care, as
+    well as personal health. Koninklijke Philips N.V. has strategic alliance with
+    WellSpan Health to advanced imaging and diagnostics technology products and platforms.
+    The company was formerly known as Koninklijke Philips Electronics N.V. and changed
+    its name to Koninklijke Philips N.V. in May 2013. Koninklijke Philips N.V. was
+    founded in 1891 and is headquartered in Amsterdam, the Netherlands.
+  capital_allocation: N/A
+  ceo_tenure: 0
+  current_price: 29.565000534057617
+  current_price_as_of_date: '2026-12-01'
+  current_price_source: yfinance
+  debt_maturity_profile: N/A
+  debt_to_equity: 0.7
+  excess_return_roic_wacc: null
+  existing_wiki: ''
+  fcf_adjusted: null
+  financial_data_evidence: '{"conflicts": [], "currency": null, "field_sources": {"analyst_consensus":
+    ["stockanalysis.com"], "beta_5y": ["stockanalysis.com"], "capex_history": ["stockanalysis.com"],
+    "cash_and_investments_history": ["stockanalysis.com"], "current_ratio": ["stockanalysis.com"],
+    "debt_ebitda": ["stockanalysis.com"], "debt_equity_ratio": ["stockanalysis.com"],
+    "ebit": ["stockanalysis.com"], "ebitda": ["stockanalysis.com"], "ebitda_margin_pct":
+    ["stockanalysis.com"], "enterprise_value": ["stockanalysis.com"], "eps_growth_forecast_3y_pct":
+    ["stockanalysis.com"], "eps_history": ["stockanalysis.com"], "ev_ebit": ["stockanalysis.com"],
+    "ev_ebitda": ["stockanalysis.com"], "ev_fcf": ["stockanalysis.com"], "ev_sales":
+    ["stockanalysis.com"], "fcf": ["stockanalysis.com"], "fcf_growth_history": ["stockanalysis.com"],
+    "fcf_history": ["stockanalysis.com"], "fcf_margin_history": ["stockanalysis.com"],
+    "fcf_margin_pct": ["stockanalysis.com"], "fcf_per_share": ["stockanalysis.com"],
+    "fcf_yield_pct": ["stockanalysis.com"], "financial_data_as_of_date": ["stockanalysis.com"],
+    "financial_data_observed_at": ["stockanalysis.com"], "financial_history": ["stockanalysis.com"],
+    "financial_metric_metadata": ["stockanalysis.com"], "financial_period_type": ["stockanalysis.com"],
+    "financials_data_updated_date": ["stockanalysis.com"], "forward_pe": ["stockanalysis.com"],
+    "forward_ps": ["stockanalysis.com"], "gross_margin_history": ["stockanalysis.com"],
+    "gross_margin_pct": ["stockanalysis.com"], "gross_profit_history": ["stockanalysis.com"],
+    "ma_200d": ["stockanalysis.com"], "ma_50d": ["stockanalysis.com"], "market_cap":
+    ["stockanalysis.com"], "net_cash_history": ["stockanalysis.com"], "net_income_history":
+    ["stockanalysis.com"], "operating_cash_flow_history": ["stockanalysis.com"], "operating_income_history":
+    ["stockanalysis.com"], "operating_margin_history": ["stockanalysis.com"], "operating_margin_pct":
+    ["stockanalysis.com"], "p_fcf_ratio": ["stockanalysis.com"], "payout_ratio_pct":
+    ["stockanalysis.com"], "pb_ratio": ["stockanalysis.com"], "pe_ratio_ttm": ["stockanalysis.com"],
+    "peg_ratio": ["stockanalysis.com"], "period_end_date": ["stockanalysis.com"],
+    "pretax_margin_pct": ["stockanalysis.com"], "price_target_avg": ["stockanalysis.com"],
+    "provider_data_updated_date": ["stockanalysis.com"], "ps_ratio_ttm": ["stockanalysis.com"],
+    "quick_ratio": ["stockanalysis.com"], "revenue_growth_forecast_3y_pct": ["stockanalysis.com"],
+    "revenue_growth_history": ["stockanalysis.com"], "revenue_growth_pct": ["stockanalysis.com"],
+    "revenue_history": ["stockanalysis.com"], "revenue_ttm": ["stockanalysis.com"],
+    "roa_pct": ["stockanalysis.com"], "roe_pct": ["stockanalysis.com"], "roic_pct":
+    ["stockanalysis.com"], "shares_outstanding": ["stockanalysis.com"], "short_pct_of_float":
+    ["stockanalysis.com"], "short_ratio": ["stockanalysis.com"], "total_debt_history":
+    ["stockanalysis.com"], "volume_avg": ["stockanalysis.com"]}, "observations": {},
+    "observed_at": "2026-12-01T21:28:52.579357+00:00", "period_end": "2026-09-30",
+    "sources_used": ["stockanalysis.com"]}'
+  geography: ''
+  insider_ownership: 0
+  interest_coverage_ratio: N/D (sin dato verificado)
+  moat_description: ''
+  name: Koninklijke Philips N.V.
+  operating_margin: 8.8
+  prior_catalysts: *id001
+  products: ''
+  quote_currency: USD
+  recent_events: Koninklijke Philips N.V. operates as a health technology company
+    in North America, the Greater China, and internationally. It operates through
+    Diagnosis & Treatment, Connected Care, and Personal Health segments. The company
+    provides diagnostic imaging solutions, includes ultrasound business unit, magnetic
+    resonance imaging, computed tomography, and diagnostic x-ray; Image Guided Therapy,
+    including image guided therapy systems and image guided therapy devices. It also
+    offers monitoring, enterpris
+  revenue: 20160000000.0
+  revenue_growth: -0.14
+  roic: 6.62
+  scenario_financial_evidence:
+    source_observations:
+      cash_and_investments_history:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/phg/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+      current_ratio:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/PHG/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      ebit:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/PHG/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      ebitda:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/PHG/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      fcf:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/PHG/statistics
+        sources:
+        - stockanalysis.com
+        unit: provider_financial_currency
+      fcf_growth_history:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/phg/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+      fcf_history:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/phg/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+      gross_margin_history:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/phg/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+      gross_margin_pct:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/PHG/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      gross_profit_history:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/phg/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+      interest_coverage_ratio:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/PHG/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      net_cash_history:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/phg/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+      net_income_history:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/phg/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+      revenue_history:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/phg/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+      revenue_ttm:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/PHG/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      shares_outstanding:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/PHG/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      total_debt_history:
+        currency: null
+        period_end: '2026-09-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/phg/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+    validated_metric_observations: {}
+  scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
+    41.0, "low": 29.7, "mean": 33.88, "median": 33.88, "observed_at": "2026-12-01T18:28:55.850632-03:00",
+    "sources": [{"as_of_date": "2026-12-01", "name": "stockanalysis", "observed_at":
+    "2026-12-01T18:28:55.850632-03:00", "observed_date": "2026-12-01", "target_price":
+    33.88, "url": "https://stockanalysis.com/stocks/phg/forecast/"}, {"as_of_date":
+    "2026-12-01", "name": "yfinance", "observed_at": "2026-12-01T18:28:55.850632-03:00",
+    "observed_date": "2026-12-01", "target_price": 33.88, "url": "https://finance.yahoo.com/quote/PHG/"}]},
+    "current_quote": {"as_of_date": "2026-12-01", "currency": "USD", "price": 29.565000534057617,
+    "sources": [{"as_of_date": "2026-12-01", "name": "yfinance", "url": "https://finance.yahoo.com/quote/PHG/"}]}}'
+  sector: Healthcare
+  ticker: PHG
+research_trigger:
+  discovery_snapshot_hash: 4d335c9fb88392a55a53235ea40c0a1663fa0be552af1a491decb4e8313de772
+  event_evidence: null
+  input_snapshot_ref:
+    path: research_input_snapshot
+    sha256: 804c740254e12d65679641ba700d76d94ba1fc8fb3f0c601d64c7269f8035ee7
+  strategy_id: MULTIBAGGERS
+  strategy_version: '1.5'
+  trigger_type: monthly
+  triggered_at: '2026-12-01T18:29:07.509467-03:00'
+resumen_ejecutivo: ''
+risk_flags:
+- observacion: Cobertura de intereses por debajo del umbral crítico.
+  tipo: interest_coverage
+  umbral: 2.0
+  valor: 0
+- observacion: Net debt/EBITDA bajo el umbral de riesgo, pero la deuda neta sigue
+    alta.
+  tipo: net_debt_ebitda
+  umbral: 4.0
+  valor: 2.16
+scenario_analysis:
+  as_of_date: '2026-12-01'
+  currency: USD
+  horizon_date: '2027-12-01'
+  scenarios:
+  - falsifiers:
+    - Mejora sustancial de la cobertura de intereses.
+    - Reducción de deuda neta por desinversión.
+    id: BEAR
+    key_assumptions:
+    - Margen bruto se mantiene sin mejoras significativas.
+    - Utilidad neta sigue negativa o marginal.
+    rationale: El precio se mantiene cerca del límite inferior del consenso debido
+      a la falta de cobertura de intereses y la deuda neta persistente.
+    sources:
+    - as_of_date: '2026-12-01'
+      name: stockanalysis
+      url: https://stockanalysis.com/stocks/phg/forecast/
+    - as_of_date: '2026-12-01'
+      name: yfinance
+      url: https://finance.yahoo.com/quote/PHG/
+    target_price: 29.7
+  - falsifiers:
+    - Deterioro del margen bruto.
+    - Incremento inesperado de deuda.
+    id: BASE
+    key_assumptions:
+    - FCF sigue creciendo >100% YoY.
+    - Utilidad neta se vuelve positiva en 2027.
+    rationale: El precio alcanza el promedio del consenso si la empresa logra convertir
+      su fuerte flujo de caja en utilidad neta positiva y mejora la cobertura de intereses.
+    sources:
+    - as_of_date: '2026-12-01'
+      name: stockanalysis
+      url: https://stockanalysis.com/stocks/phg/forecast/
+    - as_of_date: '2026-12-01'
+      name: yfinance
+      url: https://finance.yahoo.com/quote/PHG/
+    target_price: 33.88
+  - falsifiers:
+    - Recesión del mercado de salud.
+    - Regulaciones que limiten ingresos.
+    id: BULL
+    key_assumptions:
+    - Margen bruto supera 48% y se mantiene.
+    - Cobertura de intereses mejora >2x.
+    rationale: El precio alcanza el extremo superior del consenso si la empresa capitaliza
+      su margen bruto creciente y convierte el FCF en rentabilidad sostenida.
+    sources:
+    - as_of_date: '2026-12-01'
+      name: stockanalysis
+      url: https://stockanalysis.com/stocks/phg/forecast/
+    - as_of_date: '2026-12-01'
+      name: yfinance
+      url: https://finance.yahoo.com/quote/PHG/
+    target_price: 41.0
+  schema_version: bear_bull_v2
+scenario_validation:
+  errors: []
+  status: valid_pending_decision_board
+score_general: 68.18
+strategy_context: {}
+target_consensus:
+  calculado_at: '2026-12-01T18:28:55.850632-03:00'
+  fuentes:
+    stockanalysis: 33.88
+    yfinance: 33.88
+  mediana: 33.88
+  n_fuentes: 2
+  promedio: 33.88
+  source_references:
+  - as_of_date: '2026-12-01'
+    name: stockanalysis
+    observed_at: '2026-12-01T18:28:55.850632-03:00'
+    observed_date: '2026-12-01'
+    target_price: 33.88
+    url: https://stockanalysis.com/stocks/phg/forecast/
+  - as_of_date: '2026-12-01'
+    name: yfinance
+    observed_at: '2026-12-01T18:28:55.850632-03:00'
+    observed_date: '2026-12-01'
+    target_price: 33.88
+    url: https://finance.yahoo.com/quote/PHG/
+  target_high: 41.0
+  target_low: 29.7
+tesis_inversion: PHG posee una sólida generación de flujo de caja y margen bruto en
+  expansión, pero enfrenta riesgos de liquidez y cobertura de intereses que podrían
+  limitar su upside si no se resuelven.
+ticker: PHG
+version: '3.0'

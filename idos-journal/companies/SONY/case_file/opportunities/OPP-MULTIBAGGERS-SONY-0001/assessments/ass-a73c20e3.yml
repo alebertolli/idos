@@ -1,0 +1,28 @@
+confidence: LOW
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación requerida; evidencia financiera incompleta para validar
+  una tesis multibagger.'
+- 'Market error: No se valida un error de valoración con la evidencia disponible.'
+- 'Thesis: Sony combina actividades de videojuegos y redes, música, películas, tecnología
+  y servicios de entretenimiento, y soluciones de imagen y sensores. La amplitud de
+  negocios puede ofrecer varias fuentes d'
+generated_at: '2026-12-01T18:32:33.552190-03:00'
+id: ass-a73c20e3
+recommendation: REVIEW
+risks:
+- evidencia: StockAnalysis, estados financieros; períodos mostrados incluyen TTM al
+    2026-09-30 y ejercicios con fechas duplicadas.
+  riesgo: La serie de ingresos reportada presenta períodos duplicados y puntos omitidos,
+    lo que impide evaluar con confianza el crecimiento plurianual.
+- evidencia: StockAnalysis, período TTM terminado el 2026-09-30.
+  riesgo: El ingreso neto TTM es negativo mientras el FCF TTM reportado es positivo;
+    la conversión de FCF a ingreso neto no es significativa según la definición del
+    paquete.
+- evidencia: Yfinance, períodos 2025-12-01/2026-12-01 y ventana de volatilidad de
+    90 días reportada al 2026-12-01.
+  riesgo: La volatilidad histórica a 90 días fue 27.9345% y el momentum de precio
+    a 12 meses fue -6.0111%.
+score: 42
+status: COMPLETED
+version: '3.0'
