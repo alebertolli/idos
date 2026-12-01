@@ -363,6 +363,7 @@ discovery_evidence:
       value: 0
     version: positive_fundamentals_v1
   reason: All configured filters passed; Research required
+discovery_last_evaluated_at: '2026-12-01T17:46:30.195202-03:00'
 entry_policy: VALUATION_ZONE
 exit_reason: ''
 id: OPP-20261023-001
@@ -382,11 +383,13 @@ latest_discovery_evidence:
       - yfinance
       beta_5y:
       - stockanalysis.com
+      capex_history:
+      - stockanalysis.com
+      cash_and_investments_history:
+      - stockanalysis.com
       current_ratio:
       - stockanalysis.com
       data_provenance:
-      - stockanalysis.com
-      data_quality_warnings:
       - stockanalysis.com
       debt_ebitda:
       - stockanalysis.com
@@ -402,6 +405,8 @@ latest_discovery_evidence:
       - stockanalysis.com
       eps_growth_forecast_3y_pct:
       - stockanalysis.com
+      eps_history:
+      - stockanalysis.com
       ev_ebit:
       - stockanalysis.com
       ev_ebitda:
@@ -414,6 +419,12 @@ latest_discovery_evidence:
       - yfinance
       fcf:
       - stockanalysis.com
+      fcf_growth_history:
+      - stockanalysis.com
+      fcf_history:
+      - stockanalysis.com
+      fcf_margin_history:
+      - stockanalysis.com
       fcf_margin_pct:
       - stockanalysis.com
       fcf_per_share:
@@ -422,19 +433,31 @@ latest_discovery_evidence:
       - stockanalysis.com
       financial_currency:
       - yfinance
+      financial_data_as_of_date:
+      - stockanalysis.com
       financial_data_observed_at:
       - stockanalysis.com
       - yfinance
+      financial_history:
+      - stockanalysis.com
       financial_metric_metadata:
       - stockanalysis.com
       - yfinance
       financial_period_end_timestamp:
       - yfinance
+      financial_period_type:
+      - stockanalysis.com
+      financials_data_updated_date:
+      - stockanalysis.com
       forward_pe:
       - stockanalysis.com
       forward_ps:
       - stockanalysis.com
+      gross_margin_history:
+      - stockanalysis.com
       gross_margin_pct:
+      - stockanalysis.com
+      gross_profit_history:
       - stockanalysis.com
       levered_fcf:
       - yfinance
@@ -455,6 +478,16 @@ latest_discovery_evidence:
       - yfinance
       market_data_normalization:
       - yfinance
+      net_cash_history:
+      - stockanalysis.com
+      net_income_history:
+      - stockanalysis.com
+      operating_cash_flow_history:
+      - stockanalysis.com
+      operating_income_history:
+      - stockanalysis.com
+      operating_margin_history:
+      - stockanalysis.com
       operating_margin_pct:
       - stockanalysis.com
       p_fcf_ratio:
@@ -466,6 +499,8 @@ latest_discovery_evidence:
       pe_ratio_ttm:
       - stockanalysis.com
       peg_ratio:
+      - stockanalysis.com
+      period_end_date:
       - stockanalysis.com
       pretax_margin_pct:
       - stockanalysis.com
@@ -487,8 +522,12 @@ latest_discovery_evidence:
       - yfinance
       revenue_growth_forecast_3y_pct:
       - stockanalysis.com
+      revenue_growth_history:
+      - stockanalysis.com
       revenue_growth_pct:
-      - yfinance
+      - stockanalysis.com
+      revenue_history:
+      - stockanalysis.com
       revenue_ttm:
       - stockanalysis.com
       roa_pct:
@@ -513,6 +552,8 @@ latest_discovery_evidence:
       ticker:
       - stockanalysis.com
       - yfinance
+      total_debt_history:
+      - stockanalysis.com
       url:
       - stockanalysis.com
       volume_avg:
@@ -523,28 +564,28 @@ latest_discovery_evidence:
     sources_used:
     - stockanalysis.com
     - yfinance
-  eligibility_status: PENDING_DATA
-  evaluated_at: '2026-11-01T07:18:47.559018-03:00'
+  eligibility_status: PASSED
+  evaluated_at: '2026-12-01T17:46:30.195202-03:00'
   filter_results:
-    fcf: null
+    fcf: 100
     investability: 100
-    operating_margin_pct: null
-    revenue_growth_pct: null
+    operating_margin_pct: 100
+    revenue_growth_pct: 100
   financial_observations:
     fcf:
       currency: null
       non_comparable_reason: null
       non_comparable_values: {}
-      observed_at: '2026-11-01T10:17:24.497802+00:00'
-      period_end_date: null
-      period_status: PERIOD_UNSPECIFIED
+      observed_at: '2026-12-01T20:45:05.066168+00:00'
+      period_end_date: '2026-07-31'
+      period_status: SINGLE_SOURCE
       period_type: TTM
       provider_period_end_timestamp: null
       selected_source: stockanalysis.com
       source_metadata:
         stockanalysis.com:
           currency: null
-          period_end_date: null
+          period_end_date: '2026-07-31'
           period_type: TTM
           source_url: https://stockanalysis.com/stocks/CRM/statistics/
           unit: provider_financial_currency
@@ -555,17 +596,17 @@ latest_discovery_evidence:
       currency: null
       non_comparable_reason: missing_period_unit_or_cutoff
       non_comparable_values:
-        yfinance: 21.375
-      observed_at: '2026-11-01T10:17:24.497802+00:00'
-      period_end_date: null
-      period_status: PERIOD_UNSPECIFIED
+        yfinance: 21.519
+      observed_at: '2026-12-01T20:45:05.066168+00:00'
+      period_end_date: '2026-07-31'
+      period_status: SINGLE_SOURCE
       period_type: TTM
       provider_period_end_timestamp: null
       selected_source: stockanalysis.com
       source_metadata:
         stockanalysis.com:
           currency: null
-          period_end_date: null
+          period_end_date: '2026-07-31'
           period_type: TTM
           source_url: https://stockanalysis.com/stocks/CRM/statistics/
           unit: percentage_points
@@ -579,15 +620,22 @@ latest_discovery_evidence:
         stockanalysis.com: 21.52
     revenue_growth_pct:
       currency: null
-      non_comparable_reason: null
-      non_comparable_values: {}
-      observed_at: '2026-11-01T10:17:25.172940+00:00'
+      non_comparable_reason: missing_period_unit_or_cutoff
+      non_comparable_values:
+        yfinance: 10.8
+      observed_at: '2026-12-01T20:45:05.066168+00:00'
       period_end_date: '2026-07-31'
-      period_status: PERIOD_UNSPECIFIED
-      period_type: PROVIDER_REPORTED_UNSPECIFIED
-      provider_period_end_timestamp: 1785456000
-      selected_source: yfinance
+      period_status: SINGLE_SOURCE
+      period_type: TTM
+      provider_period_end_timestamp: null
+      selected_source: stockanalysis.com
       source_metadata:
+        stockanalysis.com:
+          currency: null
+          period_end_date: '2026-07-31'
+          period_type: TTM
+          source_url: https://stockanalysis.com/stocks/crm/financials/
+          unit: percentage_points
         yfinance:
           currency: null
           period_end_date: '2026-07-31'
@@ -595,19 +643,19 @@ latest_discovery_evidence:
           unit: percentage_points
       unit: percentage_points
       values:
-        yfinance: 10.8
+        stockanalysis.com: 11.23
   liquidity_provenance:
-    as_of: '2026-10-30'
+    as_of: '2026-12-01'
     basis: UNDERLYING_USD_PROXY
     coverage: 1.0
     currency: USD
     expected_observations: 20
-    first_price_date: '2026-10-05'
+    first_price_date: '2026-11-03'
     fx_observations: []
     fx_reference: null
     fx_side: null
     fx_source: null
-    last_price_date: '2026-10-30'
+    last_price_date: '2026-12-01'
     minimum_coverage: null
     missing_market_dates: []
     price_source: yfinance
@@ -615,29 +663,29 @@ latest_discovery_evidence:
     source: yfinance
     valid_observations: 20
     valid_price_dates:
-    - '2026-10-05'
-    - '2026-10-06'
-    - '2026-10-07'
-    - '2026-10-08'
-    - '2026-10-09'
-    - '2026-10-12'
-    - '2026-10-13'
-    - '2026-10-14'
-    - '2026-10-15'
-    - '2026-10-16'
-    - '2026-10-19'
-    - '2026-10-20'
-    - '2026-10-21'
-    - '2026-10-22'
-    - '2026-10-23'
-    - '2026-10-26'
-    - '2026-10-27'
-    - '2026-10-28'
-    - '2026-10-29'
-    - '2026-10-30'
+    - '2026-11-03'
+    - '2026-11-04'
+    - '2026-11-05'
+    - '2026-11-06'
+    - '2026-11-09'
+    - '2026-11-10'
+    - '2026-11-11'
+    - '2026-11-12'
+    - '2026-11-13'
+    - '2026-11-16'
+    - '2026-11-17'
+    - '2026-11-18'
+    - '2026-11-19'
+    - '2026-11-20'
+    - '2026-11-23'
+    - '2026-11-24'
+    - '2026-11-25'
+    - '2026-11-27'
+    - '2026-11-30'
+    - '2026-12-01'
     window_sessions: 20
   market_cap_provenance:
-    as_of: '2026-10-30'
+    as_of: '2026-12-01'
     basis: USD_PROVIDER_METRIC
     currency: USD
     source: yfinance
@@ -649,18 +697,15 @@ latest_discovery_evidence:
     size_metric: market_cap_usd
     status: complete
   market_quote:
-    as_of_date: '2026-10-30'
+    as_of_date: '2026-12-01'
     currency: USD
-    price: 229.1699981689453
+    price: 194.7899932861328
     source: yfinance
   metrics:
     fcf: 15150000000.0
     operating_margin_pct: 21.52
-    revenue_growth_pct: 10.8
-  missing_metrics:
-  - operating_margin_pct
-  - fcf
-  - revenue_growth_pct
+    revenue_growth_pct: 11.23
+  missing_metrics: []
   policy:
     filters:
     - label: Margen operativo
@@ -679,8 +724,7 @@ latest_discovery_evidence:
       unit: percentage_points
       value: 0
     version: positive_fundamentals_v1
-  reason: 'Datos pendientes: Margen operativo, Flujo de caja libre, Crecimiento de
-    ingresos'
+  reason: All configured filters passed; Research required
 next_thesis_review_at: '2026-12-20T12:28:19.784348-03:00'
 origin: automated
 research_profile: strategic

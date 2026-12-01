@@ -2,84 +2,84 @@ ticker: BMY
 strategy_id: MULTIBAGGERS
 strategy_version: '1.5'
 passed: true
-discovery_score: 78.6
-research_priority: 78.6
+discovery_score: 75.03
+research_priority: 75.03
 discovery_type: RESEARCH_REQUIRED
 component_scores:
-  market_confirmation: 78.6
+  market_confirmation: 75.03
 metrics_snapshot:
   price_momentum_12m_pct:
-    value: 35.6197
+    value: 25.4778
     unit: percent
     currency: null
-    period: price_momentum_12m_pct:2025-10-31/2026-10-30
+    period: price_momentum_12m_pct:2025-12-01/2026-12-01
     source:
     - yfinance
     source_values:
-      yfinance: 35.61970904301028
+      yfinance: 25.477833878700086
     source_evidence:
     - source_id: yfinance
       status: observed
-      value: 35.61970904301028
+      value: 25.477833878700086
       unit: percent
       currency: null
-      period: price_momentum_12m_pct:2025-10-31/2026-10-30
-      reported_at: '2026-10-30T00:00:00+00:00'
-      observed_at: '2026-11-01T10:19:57.870757+00:00'
+      period: price_momentum_12m_pct:2025-12-01/2026-12-01
+      reported_at: '2026-12-01T00:00:00+00:00'
+      observed_at: '2026-12-01T20:47:34.700961+00:00'
       source_url: https://finance.yahoo.com/quote/BMY/history/
     coverage: 1
     status: observed
     reason_code: null
     deviation_pct: 0.0
-    as_of: '2026-10-30T00:00:00+00:00'
+    as_of: '2026-12-01T00:00:00+00:00'
   drawdown_pct:
-    value: 8.2391
+    value: 9.3699
     unit: percent
     currency: null
-    period: drawdown_pct:2025-10-31/2026-10-30
+    period: drawdown_pct:2025-12-01/2026-12-01
     source:
     - yfinance
     source_values:
-      yfinance: 8.239091052105776
+      yfinance: 9.36994800492835
     source_evidence:
     - source_id: yfinance
       status: observed
-      value: 8.239091052105776
+      value: 9.36994800492835
       unit: percent
       currency: null
-      period: drawdown_pct:2025-10-31/2026-10-30
-      reported_at: '2026-10-30T00:00:00+00:00'
-      observed_at: '2026-11-01T10:19:57.870757+00:00'
+      period: drawdown_pct:2025-12-01/2026-12-01
+      reported_at: '2026-12-01T00:00:00+00:00'
+      observed_at: '2026-12-01T20:47:34.700961+00:00'
       source_url: https://finance.yahoo.com/quote/BMY/history/
     coverage: 1
     status: observed
     reason_code: null
     deviation_pct: 0.0
-    as_of: '2026-10-30T00:00:00+00:00'
+    as_of: '2026-12-01T00:00:00+00:00'
   volatility_90d_pct:
-    value: 28.8781
+    value: 27.813
     unit: percent
     currency: null
-    period: volatility_90d_pct:2025-10-31/2026-10-30
+    period: volatility_90d_pct:2025-12-01/2026-12-01
     source:
     - yfinance
     source_values:
-      yfinance: 28.878112884408623
+      yfinance: 27.813043260663218
     source_evidence:
     - source_id: yfinance
       status: observed
-      value: 28.878112884408623
+      value: 27.813043260663218
       unit: percent
       currency: null
-      period: volatility_90d_pct:2025-10-31/2026-10-30
-      reported_at: '2026-10-30T00:00:00+00:00'
-      observed_at: '2026-11-01T10:19:57.870757+00:00'
+      period: volatility_90d_pct:2025-12-01/2026-12-01
+      reported_at: '2026-12-01T00:00:00+00:00'
+      observed_at: '2026-12-01T20:47:34.700961+00:00'
       source_url: https://finance.yahoo.com/quote/BMY/history/
     coverage: 1
     status: observed
     reason_code: null
     deviation_pct: 0.0
-    as_of: '2026-10-30T00:00:00+00:00'
+    as_of: '2026-12-01T00:00:00+00:00'
 red_flags: []
 data_quality:
   critical_metric_count: 3
@@ -91,14 +91,14 @@ data_quality:
   coverage_factor: 1.0
   freshness_factor: 1.0
 reason_codes: []
-as_of: '2026-11-01T10:19:57.870757+00:00'
-snapshot_hash: 4d47aed9b301cb37ee7d17cc71efbeff61f9678d5621ad0f6383dd4e9321b8d1
+as_of: '2026-12-01T20:47:34.700961+00:00'
+snapshot_hash: 0d8e5894bf72b445ac8a70830f5735b7f1d98cff121c51fdcbc64467efe22a01
 global_market_eligibility:
   passed: true
   asset_type: us_equity
-  size_metric_usd: 127714484224.0
+  size_metric_usd: 126140538880.0
   market_cap_min_usd: 2000000000.0
-  avg_dollar_volume_usd: 754302003.3914566
+  avg_dollar_volume_usd: 652833222.8971469
   avg_dollar_volume_min_usd: 100000.0
   liquidity_basis: UNDERLYING_USD_PROXY
   reason_codes: []
@@ -111,7 +111,7 @@ global_market_eligibility:
     fx_conversion_used: false
   size_provenance:
     source: yfinance
-    as_of: '2026-10-30'
+    as_of: '2026-12-01'
     currency: USD
     basis: USD_PROVIDER_METRIC
   liquidity_provenance:
@@ -124,39 +124,39 @@ global_market_eligibility:
     valid_observations: 20
     coverage: 1.0
     minimum_coverage: null
-    first_price_date: '2026-10-05'
-    last_price_date: '2026-10-30'
-    as_of: '2026-10-30'
+    first_price_date: '2026-11-03'
+    last_price_date: '2026-12-01'
+    as_of: '2026-12-01'
     price_source: yfinance
     fx_source: null
     fx_observations: []
     valid_price_dates:
-    - '2026-10-05'
-    - '2026-10-06'
-    - '2026-10-07'
-    - '2026-10-08'
-    - '2026-10-09'
-    - '2026-10-12'
-    - '2026-10-13'
-    - '2026-10-14'
-    - '2026-10-15'
-    - '2026-10-16'
-    - '2026-10-19'
-    - '2026-10-20'
-    - '2026-10-21'
-    - '2026-10-22'
-    - '2026-10-23'
-    - '2026-10-26'
-    - '2026-10-27'
-    - '2026-10-28'
-    - '2026-10-29'
-    - '2026-10-30'
+    - '2026-11-03'
+    - '2026-11-04'
+    - '2026-11-05'
+    - '2026-11-06'
+    - '2026-11-09'
+    - '2026-11-10'
+    - '2026-11-11'
+    - '2026-11-12'
+    - '2026-11-13'
+    - '2026-11-16'
+    - '2026-11-17'
+    - '2026-11-18'
+    - '2026-11-19'
+    - '2026-11-20'
+    - '2026-11-23'
+    - '2026-11-24'
+    - '2026-11-25'
+    - '2026-11-27'
+    - '2026-11-30'
+    - '2026-12-01'
     missing_market_dates: []
     basis: UNDERLYING_USD_PROXY
     source: yfinance
 market_quote:
-  price: 62.47999954223633
-  as_of_date: '2026-10-30'
+  price: 61.709999084472656
+  as_of_date: '2026-12-01'
   currency: USD
   source: yfinance
   url: https://finance.yahoo.com/quote/BMY/history/

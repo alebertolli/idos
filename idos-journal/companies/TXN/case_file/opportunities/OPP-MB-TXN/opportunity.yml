@@ -1,7 +1,8 @@
 approved_for_buylist: false
-buylist_revoked_at: '2026-11-27T11:53:03-03:00'
-buylist_revocation_reason: analyst_consensus_is_not_intrinsic_value
+automatic_buylist_decision_id: AUTO-ffdd77e3ec6406c7
 automatic_buylist_revocation_id: AUTO-REVOKE-VALUATION-ffdd77e3ec64
+buylist_revocation_reason: analyst_consensus_is_not_intrinsic_value
+buylist_revoked_at: '2026-11-27T11:53:03-03:00'
 conviction:
   confidence: LOW
   overall: 66
@@ -174,15 +175,17 @@ discovery_evidence:
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   ticker: TXN
+discovery_score: 73.67
+discovery_type: RESEARCH_REQUIRED
 entry_policy: MANUAL_REVIEW
 exit_reason: ''
 id: OPP-MB-TXN
 last_research_at: '2026-11-26T13:14:29.435416-03:00'
 last_thesis_assessment_at: ''
 latest_discovery_evidence:
-  as_of: '2026-11-01T10:26:34.216118+00:00'
+  as_of: '2026-12-01T20:54:50.814670+00:00'
   component_scores:
-    market_confirmation: 79.46
+    market_confirmation: 73.67
   data_quality:
     coverage_factor: 1.0
     critical_conflicts: []
@@ -192,25 +195,25 @@ latest_discovery_evidence:
     critical_source_failures: 0
     critical_stale: 0
     freshness_factor: 1.0
-  discovery_score: 79.46
+  discovery_score: 73.67
   discovery_type: RESEARCH_REQUIRED
   global_market_eligibility:
     asset_type: us_equity
     avg_dollar_volume_min_usd: 100000.0
-    avg_dollar_volume_usd: 2076671586.5382385
+    avg_dollar_volume_usd: 2626710185.562433
     liquidity_basis: UNDERLYING_USD_PROXY
     liquidity_provenance:
-      as_of: '2026-10-30'
+      as_of: '2026-12-01'
       basis: UNDERLYING_USD_PROXY
       coverage: 1.0
       currency: USD
       expected_observations: 20
-      first_price_date: '2026-10-05'
+      first_price_date: '2026-11-03'
       fx_observations: []
       fx_reference: null
       fx_side: null
       fx_source: null
-      last_price_date: '2026-10-30'
+      last_price_date: '2026-12-01'
       minimum_coverage: null
       missing_market_dates: []
       price_source: yfinance
@@ -218,26 +221,26 @@ latest_discovery_evidence:
       source: yfinance
       valid_observations: 20
       valid_price_dates:
-      - '2026-10-05'
-      - '2026-10-06'
-      - '2026-10-07'
-      - '2026-10-08'
-      - '2026-10-09'
-      - '2026-10-12'
-      - '2026-10-13'
-      - '2026-10-14'
-      - '2026-10-15'
-      - '2026-10-16'
-      - '2026-10-19'
-      - '2026-10-20'
-      - '2026-10-21'
-      - '2026-10-22'
-      - '2026-10-23'
-      - '2026-10-26'
-      - '2026-10-27'
-      - '2026-10-28'
-      - '2026-10-29'
-      - '2026-10-30'
+      - '2026-11-03'
+      - '2026-11-04'
+      - '2026-11-05'
+      - '2026-11-06'
+      - '2026-11-09'
+      - '2026-11-10'
+      - '2026-11-11'
+      - '2026-11-12'
+      - '2026-11-13'
+      - '2026-11-16'
+      - '2026-11-17'
+      - '2026-11-18'
+      - '2026-11-19'
+      - '2026-11-20'
+      - '2026-11-23'
+      - '2026-11-24'
+      - '2026-11-25'
+      - '2026-11-27'
+      - '2026-11-30'
+      - '2026-12-01'
       window_sessions: 20
     market_cap_min_usd: 2000000000.0
     normalization:
@@ -249,104 +252,109 @@ latest_discovery_evidence:
       status: complete
     passed: true
     reason_codes: []
-    size_metric_usd: 275042271232.0
+    size_metric_usd: 269745012736.0
     size_provenance:
-      as_of: '2026-10-30'
+      as_of: '2026-12-01'
       basis: USD_PROVIDER_METRIC
       currency: USD
       source: yfinance
   market_quote:
-    as_of_date: '2026-10-30'
+    as_of_date: '2026-12-01'
     currency: USD
-    price: 300.8399963378906
+    price: 295.18499755859375
     source: yfinance
     url: https://finance.yahoo.com/quote/TXN/history/
   metrics_snapshot:
     drawdown_pct:
-      as_of: '2026-10-30T00:00:00+00:00'
+      as_of: '2026-12-01T00:00:00+00:00'
       coverage: 1
       currency: null
       deviation_pct: 0.0
-      period: drawdown_pct:2025-10-31/2026-10-30
+      period: drawdown_pct:2025-12-01/2026-12-01
       reason_code: null
       source:
       - yfinance
       source_evidence:
       - currency: null
-        observed_at: '2026-11-01T10:26:34.216118+00:00'
-        period: drawdown_pct:2025-10-31/2026-10-30
-        reported_at: '2026-10-30T00:00:00+00:00'
+        observed_at: '2026-12-01T20:54:50.814670+00:00'
+        period: drawdown_pct:2025-12-01/2026-12-01
+        reported_at: '2026-12-01T00:00:00+00:00'
         source_id: yfinance
         source_url: https://finance.yahoo.com/quote/TXN/history/
         status: observed
         unit: percent
-        value: 9.461900372248696
+        value: 11.163777945401382
       source_values:
-        yfinance: 9.461900372248696
+        yfinance: 11.163777945401382
       status: observed
       unit: percent
-      value: 9.4619
+      value: 11.1638
     price_momentum_12m_pct:
-      as_of: '2026-10-30T00:00:00+00:00'
+      as_of: '2026-12-01T00:00:00+00:00'
       coverage: 1
       currency: null
       deviation_pct: 0.0
-      period: price_momentum_12m_pct:2025-10-31/2026-10-30
+      period: price_momentum_12m_pct:2025-12-01/2026-12-01
       reason_code: null
       source:
       - yfinance
       source_evidence:
       - currency: null
-        observed_at: '2026-11-01T10:26:34.216118+00:00'
-        period: price_momentum_12m_pct:2025-10-31/2026-10-30
-        reported_at: '2026-10-30T00:00:00+00:00'
+        observed_at: '2026-12-01T20:54:50.814670+00:00'
+        period: price_momentum_12m_pct:2025-12-01/2026-12-01
+        reported_at: '2026-12-01T00:00:00+00:00'
         source_id: yfinance
         source_url: https://finance.yahoo.com/quote/TXN/history/
         status: observed
         unit: percent
-        value: 86.32477630886449
+        value: 75.53817265116191
       source_values:
-        yfinance: 86.32477630886449
+        yfinance: 75.53817265116191
       status: observed
       unit: percent
-      value: 86.3248
+      value: 75.5382
     volatility_90d_pct:
-      as_of: '2026-10-30T00:00:00+00:00'
+      as_of: '2026-12-01T00:00:00+00:00'
       coverage: 1
       currency: null
       deviation_pct: 0.0
-      period: volatility_90d_pct:2025-10-31/2026-10-30
+      period: volatility_90d_pct:2025-12-01/2026-12-01
       reason_code: null
       source:
       - yfinance
       source_evidence:
       - currency: null
-        observed_at: '2026-11-01T10:26:34.216118+00:00'
-        period: volatility_90d_pct:2025-10-31/2026-10-30
-        reported_at: '2026-10-30T00:00:00+00:00'
+        observed_at: '2026-12-01T20:54:50.814670+00:00'
+        period: volatility_90d_pct:2025-12-01/2026-12-01
+        reported_at: '2026-12-01T00:00:00+00:00'
         source_id: yfinance
         source_url: https://finance.yahoo.com/quote/TXN/history/
         status: observed
         unit: percent
-        value: 36.688800902709104
+        value: 48.304293358986165
       source_values:
-        yfinance: 36.688800902709104
+        yfinance: 48.304293358986165
       status: observed
       unit: percent
-      value: 36.6888
+      value: 48.3043
   passed: true
   reason_codes: []
   red_flags: []
-  research_priority: 79.46
-  snapshot_hash: 7d1f53fa95c48b4af0a86e68a871b29792ae79dfd3e40451b7771881a0b376c4
+  research_priority: 73.67
+  snapshot_hash: 9537743013444564578f467fe71d547097453181f7ece38050fba8bf296052d9
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   ticker: TXN
 next_thesis_review_at: '2026-12-26T13:14:27.364695-03:00'
 origin: multibaggers_discovery
+position_limit_pct: 1.0
+research_priority: 73.67
 research_profile: multibaggers
+risk_limits:
+  max_position_pct: 1.0
 signal: {}
 sleeve: ALPHA_ASYMMETRY
+snapshot_hash: 9537743013444564578f467fe71d547097453181f7ece38050fba8bf296052d9
 status: UNDER_DEEP_DD
 strategy_id: MULTIBAGGERS
 strategy_version: '1.5'
@@ -355,4 +363,3 @@ thesis_invalidated_reason: ''
 thesis_type: STRATEGIC
 ticker: TXN
 updated_at: '2026-11-26T13:14:29.550342-03:00'
-automatic_buylist_decision_id: AUTO-ffdd77e3ec6406c7

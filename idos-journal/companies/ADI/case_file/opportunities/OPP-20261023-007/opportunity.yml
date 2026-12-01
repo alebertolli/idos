@@ -363,6 +363,7 @@ discovery_evidence:
       value: 0
     version: positive_fundamentals_v1
   reason: All configured filters passed; Research required
+discovery_last_evaluated_at: '2026-12-01T17:46:28.413967-03:00'
 entry_policy: VALUATION_ZONE
 exit_reason: ''
 id: OPP-20261023-007
@@ -564,7 +565,7 @@ latest_discovery_evidence:
     - stockanalysis.com
     - yfinance
   eligibility_status: PASSED
-  evaluated_at: '2026-11-01T07:18:48.320988-03:00'
+  evaluated_at: '2026-12-01T17:46:28.413967-03:00'
   filter_results:
     fcf: 100
     investability: 100
@@ -575,8 +576,8 @@ latest_discovery_evidence:
       currency: null
       non_comparable_reason: null
       non_comparable_values: {}
-      observed_at: '2026-11-01T10:16:46.422616+00:00'
-      period_end_date: '2026-08-01'
+      observed_at: '2026-12-01T20:44:28.394979+00:00'
+      period_end_date: '2026-10-31'
       period_status: SINGLE_SOURCE
       period_type: TTM
       provider_period_end_timestamp: null
@@ -584,20 +585,20 @@ latest_discovery_evidence:
       source_metadata:
         stockanalysis.com:
           currency: null
-          period_end_date: '2026-08-01'
+          period_end_date: '2026-10-31'
           period_type: TTM
           source_url: https://stockanalysis.com/stocks/ADI/statistics/
           unit: provider_financial_currency
       unit: provider_financial_currency
       values:
-        stockanalysis.com: 4940000000.0
+        stockanalysis.com: 5450000000.0
     operating_margin_pct:
       currency: null
       non_comparable_reason: missing_period_unit_or_cutoff
       non_comparable_values:
-        yfinance: 39.503
-      observed_at: '2026-11-01T10:16:46.422616+00:00'
-      period_end_date: '2026-08-01'
+        yfinance: 38.714
+      observed_at: '2026-12-01T20:44:28.394979+00:00'
+      period_end_date: '2026-10-31'
       period_status: SINGLE_SOURCE
       period_type: TTM
       provider_period_end_timestamp: null
@@ -605,25 +606,25 @@ latest_discovery_evidence:
       source_metadata:
         stockanalysis.com:
           currency: null
-          period_end_date: '2026-08-01'
+          period_end_date: '2026-10-31'
           period_type: TTM
           source_url: https://stockanalysis.com/stocks/ADI/statistics/
           unit: percentage_points
         yfinance:
           currency: null
-          period_end_date: '2026-08-01'
+          period_end_date: '2026-10-31'
           period_type: PROVIDER_REPORTED_UNSPECIFIED
           unit: percentage_points
       unit: percentage_points
       values:
-        stockanalysis.com: 35.67
+        stockanalysis.com: 38.71
     revenue_growth_pct:
       currency: null
       non_comparable_reason: missing_period_unit_or_cutoff
       non_comparable_values:
-        yfinance: 39.6
-      observed_at: '2026-11-01T10:16:46.422616+00:00'
-      period_end_date: '2026-08-01'
+        yfinance: 42.199999999999996
+      observed_at: '2026-12-01T20:44:28.394979+00:00'
+      period_end_date: '2026-10-31'
       period_status: SINGLE_SOURCE
       period_type: TTM
       provider_period_end_timestamp: null
@@ -631,30 +632,30 @@ latest_discovery_evidence:
       source_metadata:
         stockanalysis.com:
           currency: null
-          period_end_date: '2026-08-01'
+          period_end_date: '2026-10-31'
           period_type: TTM
           source_url: https://stockanalysis.com/stocks/adi/financials/
           unit: percentage_points
         yfinance:
           currency: null
-          period_end_date: '2026-08-01'
+          period_end_date: '2026-10-31'
           period_type: PROVIDER_REPORTED_UNSPECIFIED
           unit: percentage_points
       unit: percentage_points
       values:
-        stockanalysis.com: 33.65
+        stockanalysis.com: 37.74
   liquidity_provenance:
-    as_of: '2026-10-30'
+    as_of: '2026-12-01'
     basis: UNDERLYING_USD_PROXY
     coverage: 1.0
     currency: USD
     expected_observations: 20
-    first_price_date: '2026-10-05'
+    first_price_date: '2026-11-03'
     fx_observations: []
     fx_reference: null
     fx_side: null
     fx_source: null
-    last_price_date: '2026-10-30'
+    last_price_date: '2026-12-01'
     minimum_coverage: null
     missing_market_dates: []
     price_source: yfinance
@@ -662,29 +663,29 @@ latest_discovery_evidence:
     source: yfinance
     valid_observations: 20
     valid_price_dates:
-    - '2026-10-05'
-    - '2026-10-06'
-    - '2026-10-07'
-    - '2026-10-08'
-    - '2026-10-09'
-    - '2026-10-12'
-    - '2026-10-13'
-    - '2026-10-14'
-    - '2026-10-15'
-    - '2026-10-16'
-    - '2026-10-19'
-    - '2026-10-20'
-    - '2026-10-21'
-    - '2026-10-22'
-    - '2026-10-23'
-    - '2026-10-26'
-    - '2026-10-27'
-    - '2026-10-28'
-    - '2026-10-29'
-    - '2026-10-30'
+    - '2026-11-03'
+    - '2026-11-04'
+    - '2026-11-05'
+    - '2026-11-06'
+    - '2026-11-09'
+    - '2026-11-10'
+    - '2026-11-11'
+    - '2026-11-12'
+    - '2026-11-13'
+    - '2026-11-16'
+    - '2026-11-17'
+    - '2026-11-18'
+    - '2026-11-19'
+    - '2026-11-20'
+    - '2026-11-23'
+    - '2026-11-24'
+    - '2026-11-25'
+    - '2026-11-27'
+    - '2026-11-30'
+    - '2026-12-01'
     window_sessions: 20
   market_cap_provenance:
-    as_of: '2026-10-30'
+    as_of: '2026-12-01'
     basis: USD_PROVIDER_METRIC
     currency: USD
     source: yfinance
@@ -696,14 +697,14 @@ latest_discovery_evidence:
     size_metric: market_cap_usd
     status: complete
   market_quote:
-    as_of_date: '2026-10-30'
+    as_of_date: '2026-12-01'
     currency: USD
-    price: 417.1099853515625
+    price: 369.31500244140625
     source: yfinance
   metrics:
-    fcf: 4940000000.0
-    operating_margin_pct: 35.67
-    revenue_growth_pct: 33.65
+    fcf: 5450000000.0
+    operating_margin_pct: 38.71
+    revenue_growth_pct: 37.74
   missing_metrics: []
   policy:
     filters:
