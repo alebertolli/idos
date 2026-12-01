@@ -2,84 +2,84 @@ ticker: MMM
 strategy_id: MULTIBAGGERS
 strategy_version: '1.5'
 passed: true
-discovery_score: 71.48
-research_priority: 71.48
+discovery_score: 74.73
+research_priority: 74.73
 discovery_type: RESEARCH_REQUIRED
 component_scores:
-  market_confirmation: 71.48
+  market_confirmation: 74.73
 metrics_snapshot:
   price_momentum_12m_pct:
-    value: 4.7087
+    value: 12.0043
     unit: percent
     currency: null
-    period: price_momentum_12m_pct:2025-10-31/2026-10-30
+    period: price_momentum_12m_pct:2025-12-01/2026-12-01
     source:
     - yfinance
     source_values:
-      yfinance: 4.708706509243621
+      yfinance: 12.004347788339253
     source_evidence:
     - source_id: yfinance
       status: observed
-      value: 4.708706509243621
+      value: 12.004347788339253
       unit: percent
       currency: null
-      period: price_momentum_12m_pct:2025-10-31/2026-10-30
-      reported_at: '2026-10-30T00:00:00+00:00'
-      observed_at: '2026-11-01T10:23:28.667990+00:00'
+      period: price_momentum_12m_pct:2025-12-01/2026-12-01
+      reported_at: '2026-12-01T00:00:00+00:00'
+      observed_at: '2026-12-01T20:51:21.721909+00:00'
       source_url: https://finance.yahoo.com/quote/MMM/history/
     coverage: 1
     status: observed
     reason_code: null
     deviation_pct: 0.0
-    as_of: '2026-10-30T00:00:00+00:00'
+    as_of: '2026-12-01T00:00:00+00:00'
   drawdown_pct:
-    value: 5.1366
+    value: 1.5494
     unit: percent
     currency: null
-    period: drawdown_pct:2025-10-31/2026-10-30
+    period: drawdown_pct:2025-12-01/2026-12-01
     source:
     - yfinance
     source_values:
-      yfinance: 5.136577703835354
+      yfinance: 1.549363068474476
     source_evidence:
     - source_id: yfinance
       status: observed
-      value: 5.136577703835354
+      value: 1.549363068474476
       unit: percent
       currency: null
-      period: drawdown_pct:2025-10-31/2026-10-30
-      reported_at: '2026-10-30T00:00:00+00:00'
-      observed_at: '2026-11-01T10:23:28.667990+00:00'
+      period: drawdown_pct:2025-12-01/2026-12-01
+      reported_at: '2026-12-01T00:00:00+00:00'
+      observed_at: '2026-12-01T20:51:21.721909+00:00'
       source_url: https://finance.yahoo.com/quote/MMM/history/
     coverage: 1
     status: observed
     reason_code: null
     deviation_pct: 0.0
-    as_of: '2026-10-30T00:00:00+00:00'
+    as_of: '2026-12-01T00:00:00+00:00'
   volatility_90d_pct:
-    value: 25.3573
+    value: 28.1749
     unit: percent
     currency: null
-    period: volatility_90d_pct:2025-10-31/2026-10-30
+    period: volatility_90d_pct:2025-12-01/2026-12-01
     source:
     - yfinance
     source_values:
-      yfinance: 25.357309037249294
+      yfinance: 28.174883669332633
     source_evidence:
     - source_id: yfinance
       status: observed
-      value: 25.357309037249294
+      value: 28.174883669332633
       unit: percent
       currency: null
-      period: volatility_90d_pct:2025-10-31/2026-10-30
-      reported_at: '2026-10-30T00:00:00+00:00'
-      observed_at: '2026-11-01T10:23:28.667990+00:00'
+      period: volatility_90d_pct:2025-12-01/2026-12-01
+      reported_at: '2026-12-01T00:00:00+00:00'
+      observed_at: '2026-12-01T20:51:21.721909+00:00'
       source_url: https://finance.yahoo.com/quote/MMM/history/
     coverage: 1
     status: observed
     reason_code: null
     deviation_pct: 0.0
-    as_of: '2026-10-30T00:00:00+00:00'
+    as_of: '2026-12-01T00:00:00+00:00'
 red_flags: []
 data_quality:
   critical_metric_count: 3
@@ -91,14 +91,14 @@ data_quality:
   coverage_factor: 1.0
   freshness_factor: 1.0
 reason_codes: []
-as_of: '2026-11-01T10:23:28.667990+00:00'
-snapshot_hash: 0997ae32dd20b7bbb4850f068a0bacfdafb8ddba0743592f3459b486e3274d37
+as_of: '2026-12-01T20:51:21.721909+00:00'
+snapshot_hash: 25f1c49589b71dd106ee67a353cc08afe1cea856bd720e1126b376d999bc7672
 global_market_eligibility:
   passed: true
   asset_type: us_equity
-  size_metric_usd: 89911050240.0
+  size_metric_usd: 98666930176.0
   market_cap_min_usd: 2000000000.0
-  avg_dollar_volume_usd: 576466663.6353302
+  avg_dollar_volume_usd: 705534092.1524445
   avg_dollar_volume_min_usd: 100000.0
   liquidity_basis: UNDERLYING_USD_PROXY
   reason_codes: []
@@ -111,7 +111,7 @@ global_market_eligibility:
     fx_conversion_used: false
   size_provenance:
     source: yfinance
-    as_of: '2026-10-30'
+    as_of: '2026-12-01'
     currency: USD
     basis: USD_PROVIDER_METRIC
   liquidity_provenance:
@@ -124,39 +124,39 @@ global_market_eligibility:
     valid_observations: 20
     coverage: 1.0
     minimum_coverage: null
-    first_price_date: '2026-10-05'
-    last_price_date: '2026-10-30'
-    as_of: '2026-10-30'
+    first_price_date: '2026-11-03'
+    last_price_date: '2026-12-01'
+    as_of: '2026-12-01'
     price_source: yfinance
     fx_source: null
     fx_observations: []
     valid_price_dates:
-    - '2026-10-05'
-    - '2026-10-06'
-    - '2026-10-07'
-    - '2026-10-08'
-    - '2026-10-09'
-    - '2026-10-12'
-    - '2026-10-13'
-    - '2026-10-14'
-    - '2026-10-15'
-    - '2026-10-16'
-    - '2026-10-19'
-    - '2026-10-20'
-    - '2026-10-21'
-    - '2026-10-22'
-    - '2026-10-23'
-    - '2026-10-26'
-    - '2026-10-27'
-    - '2026-10-28'
-    - '2026-10-29'
-    - '2026-10-30'
+    - '2026-11-03'
+    - '2026-11-04'
+    - '2026-11-05'
+    - '2026-11-06'
+    - '2026-11-09'
+    - '2026-11-10'
+    - '2026-11-11'
+    - '2026-11-12'
+    - '2026-11-13'
+    - '2026-11-16'
+    - '2026-11-17'
+    - '2026-11-18'
+    - '2026-11-19'
+    - '2026-11-20'
+    - '2026-11-23'
+    - '2026-11-24'
+    - '2026-11-25'
+    - '2026-11-27'
+    - '2026-11-30'
+    - '2026-12-01'
     missing_market_dates: []
     basis: UNDERLYING_USD_PROXY
     source: yfinance
 market_quote:
-  price: 174.33999633789062
-  as_of_date: '2026-10-30'
+  price: 190.94500732421875
+  as_of_date: '2026-12-01'
   currency: USD
   source: yfinance
   url: https://finance.yahoo.com/quote/MMM/history/

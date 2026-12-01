@@ -170,6 +170,8 @@ discovery_evidence:
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   ticker: XOM
+discovery_score: 78.12
+discovery_type: RESEARCH_REQUIRED
 entry_policy: MANUAL_REVIEW
 exit_reason: ''
 id: OPP-MB-XOM
@@ -177,9 +179,9 @@ intrinsic_value: 0.0
 last_research_at: '2026-11-21T23:55:52.909134-03:00'
 last_thesis_assessment_at: ''
 latest_discovery_evidence:
-  as_of: '2026-11-01T10:27:49.943450+00:00'
+  as_of: '2026-12-01T20:55:47.423721+00:00'
   component_scores:
-    market_confirmation: 90.06
+    market_confirmation: 78.12
   data_quality:
     coverage_factor: 1.0
     critical_conflicts: []
@@ -189,25 +191,25 @@ latest_discovery_evidence:
     critical_source_failures: 0
     critical_stale: 0
     freshness_factor: 1.0
-  discovery_score: 90.06
+  discovery_score: 78.12
   discovery_type: RESEARCH_REQUIRED
   global_market_eligibility:
     asset_type: us_equity
     avg_dollar_volume_min_usd: 100000.0
-    avg_dollar_volume_usd: 2125569962.6044464
+    avg_dollar_volume_usd: 2499081705.5874023
     liquidity_basis: UNDERLYING_USD_PROXY
     liquidity_provenance:
-      as_of: '2026-10-30'
+      as_of: '2026-12-01'
       basis: UNDERLYING_USD_PROXY
       coverage: 1.0
       currency: USD
       expected_observations: 20
-      first_price_date: '2026-10-05'
+      first_price_date: '2026-11-03'
       fx_observations: []
       fx_reference: null
       fx_side: null
       fx_source: null
-      last_price_date: '2026-10-30'
+      last_price_date: '2026-12-01'
       minimum_coverage: null
       missing_market_dates: []
       price_source: yfinance
@@ -215,26 +217,26 @@ latest_discovery_evidence:
       source: yfinance
       valid_observations: 20
       valid_price_dates:
-      - '2026-10-05'
-      - '2026-10-06'
-      - '2026-10-07'
-      - '2026-10-08'
-      - '2026-10-09'
-      - '2026-10-12'
-      - '2026-10-13'
-      - '2026-10-14'
-      - '2026-10-15'
-      - '2026-10-16'
-      - '2026-10-19'
-      - '2026-10-20'
-      - '2026-10-21'
-      - '2026-10-22'
-      - '2026-10-23'
-      - '2026-10-26'
-      - '2026-10-27'
-      - '2026-10-28'
-      - '2026-10-29'
-      - '2026-10-30'
+      - '2026-11-03'
+      - '2026-11-04'
+      - '2026-11-05'
+      - '2026-11-06'
+      - '2026-11-09'
+      - '2026-11-10'
+      - '2026-11-11'
+      - '2026-11-12'
+      - '2026-11-13'
+      - '2026-11-16'
+      - '2026-11-17'
+      - '2026-11-18'
+      - '2026-11-19'
+      - '2026-11-20'
+      - '2026-11-23'
+      - '2026-11-24'
+      - '2026-11-25'
+      - '2026-11-27'
+      - '2026-11-30'
+      - '2026-12-01'
       window_sessions: 20
     market_cap_min_usd: 2000000000.0
     normalization:
@@ -246,104 +248,109 @@ latest_discovery_evidence:
       status: complete
     passed: true
     reason_codes: []
-    size_metric_usd: 763792785408.0
+    size_metric_usd: 661649883136.0
     size_provenance:
-      as_of: '2026-10-30'
+      as_of: '2026-12-01'
       basis: USD_PROVIDER_METRIC
       currency: USD
       source: yfinance
   market_quote:
-    as_of_date: '2026-10-30'
+    as_of_date: '2026-12-01'
     currency: USD
-    price: 187.25
+    price: 162.1999969482422
     source: yfinance
     url: https://finance.yahoo.com/quote/XOM/history/
   metrics_snapshot:
     drawdown_pct:
-      as_of: '2026-10-30T00:00:00+00:00'
+      as_of: '2026-12-01T00:00:00+00:00'
       coverage: 1
       currency: null
       deviation_pct: 0.0
-      period: drawdown_pct:2025-10-31/2026-10-30
+      period: drawdown_pct:2025-12-01/2026-12-01
       reason_code: null
       source:
       - yfinance
       source_evidence:
       - currency: null
-        observed_at: '2026-11-01T10:27:49.943450+00:00'
-        period: drawdown_pct:2025-10-31/2026-10-30
-        reported_at: '2026-10-30T00:00:00+00:00'
+        observed_at: '2026-12-01T20:55:47.423721+00:00'
+        period: drawdown_pct:2025-12-01/2026-12-01
+        reported_at: '2026-12-01T00:00:00+00:00'
         source_id: yfinance
         source_url: https://finance.yahoo.com/quote/XOM/history/
         status: observed
         unit: percent
-        value: 0.0
+        value: 13.377838745932078
       source_values:
-        yfinance: 0.0
+        yfinance: 13.377838745932078
       status: observed
       unit: percent
-      value: 0.0
+      value: 13.3778
     price_momentum_12m_pct:
-      as_of: '2026-10-30T00:00:00+00:00'
+      as_of: '2026-12-01T00:00:00+00:00'
       coverage: 1
       currency: null
       deviation_pct: 0.0
-      period: price_momentum_12m_pct:2025-10-31/2026-10-30
+      period: price_momentum_12m_pct:2025-12-01/2026-12-01
       reason_code: null
       source:
       - yfinance
       source_evidence:
       - currency: null
-        observed_at: '2026-11-01T10:27:49.943450+00:00'
-        period: price_momentum_12m_pct:2025-10-31/2026-10-30
-        reported_at: '2026-10-30T00:00:00+00:00'
+        observed_at: '2026-12-01T20:55:47.423721+00:00'
+        period: price_momentum_12m_pct:2025-12-01/2026-12-01
+        reported_at: '2026-12-01T00:00:00+00:00'
         source_id: yfinance
         source_url: https://finance.yahoo.com/quote/XOM/history/
         status: observed
         unit: percent
-        value: 63.7373198676344
+        value: 39.07228051785685
       source_values:
-        yfinance: 63.7373198676344
+        yfinance: 39.07228051785685
       status: observed
       unit: percent
-      value: 63.7373
+      value: 39.0723
     volatility_90d_pct:
-      as_of: '2026-10-30T00:00:00+00:00'
+      as_of: '2026-12-01T00:00:00+00:00'
       coverage: 1
       currency: null
       deviation_pct: 0.0
-      period: volatility_90d_pct:2025-10-31/2026-10-30
+      period: volatility_90d_pct:2025-12-01/2026-12-01
       reason_code: null
       source:
       - yfinance
       source_evidence:
       - currency: null
-        observed_at: '2026-11-01T10:27:49.943450+00:00'
-        period: volatility_90d_pct:2025-10-31/2026-10-30
-        reported_at: '2026-10-30T00:00:00+00:00'
+        observed_at: '2026-12-01T20:55:47.423721+00:00'
+        period: volatility_90d_pct:2025-12-01/2026-12-01
+        reported_at: '2026-12-01T00:00:00+00:00'
         source_id: yfinance
         source_url: https://finance.yahoo.com/quote/XOM/history/
         status: observed
         unit: percent
-        value: 23.85227693846053
+        value: 25.91868288431998
       source_values:
-        yfinance: 23.85227693846053
+        yfinance: 25.91868288431998
       status: observed
       unit: percent
-      value: 23.8523
+      value: 25.9187
   passed: true
   reason_codes: []
   red_flags: []
-  research_priority: 90.06
-  snapshot_hash: 08cd71f6837f4f15b7d6915572aff2de1a8bbb32e0ead81a49355a2a10015173
+  research_priority: 78.12
+  snapshot_hash: 041a65dd02282d7434f8f1f03894d5842b086c5a66191c24c6203227e5026600
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   ticker: XOM
 next_thesis_review_at: '2026-12-21T23:55:52.909134-03:00'
 origin: multibaggers_discovery
+position_limit_pct: 1.0
+research_priority: 78.12
 research_profile: multibaggers
+risk_limits:
+  max_position_pct: 1.0
 signal: {}
 sleeve: ALPHA_ASYMMETRY
+snapshot_hash: 041a65dd02282d7434f8f1f03894d5842b086c5a66191c24c6203227e5026600
 status: UNDER_RESEARCH
 strategy_id: MULTIBAGGERS
 strategy_version: '1.5'

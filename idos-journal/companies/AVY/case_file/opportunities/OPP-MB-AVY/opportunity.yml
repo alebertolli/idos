@@ -171,6 +171,8 @@ discovery_evidence:
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   ticker: AVY
+discovery_score: 73.55
+discovery_type: RESEARCH_REQUIRED
 entry_policy: MANUAL_REVIEW
 exit_reason: ''
 id: OPP-MB-AVY
@@ -178,9 +180,9 @@ intrinsic_value: 203.3
 last_research_at: '2026-11-19T19:26:02.090573-03:00'
 last_thesis_assessment_at: ''
 latest_discovery_evidence:
-  as_of: '2026-11-01T10:19:39.247073+00:00'
+  as_of: '2026-12-01T20:47:19.951363+00:00'
   component_scores:
-    market_confirmation: 70.37
+    market_confirmation: 73.55
   data_quality:
     coverage_factor: 1.0
     critical_conflicts: []
@@ -190,25 +192,25 @@ latest_discovery_evidence:
     critical_source_failures: 0
     critical_stale: 0
     freshness_factor: 1.0
-  discovery_score: 70.37
+  discovery_score: 73.55
   discovery_type: RESEARCH_REQUIRED
   global_market_eligibility:
     asset_type: us_equity
     avg_dollar_volume_min_usd: 100000.0
-    avg_dollar_volume_usd: 115309442.32673645
+    avg_dollar_volume_usd: 105730152.51561432
     liquidity_basis: UNDERLYING_USD_PROXY
     liquidity_provenance:
-      as_of: '2026-10-30'
+      as_of: '2026-12-01'
       basis: UNDERLYING_USD_PROXY
       coverage: 1.0
       currency: USD
       expected_observations: 20
-      first_price_date: '2026-10-05'
+      first_price_date: '2026-11-03'
       fx_observations: []
       fx_reference: null
       fx_side: null
       fx_source: null
-      last_price_date: '2026-10-30'
+      last_price_date: '2026-12-01'
       minimum_coverage: null
       missing_market_dates: []
       price_source: yfinance
@@ -216,26 +218,26 @@ latest_discovery_evidence:
       source: yfinance
       valid_observations: 20
       valid_price_dates:
-      - '2026-10-05'
-      - '2026-10-06'
-      - '2026-10-07'
-      - '2026-10-08'
-      - '2026-10-09'
-      - '2026-10-12'
-      - '2026-10-13'
-      - '2026-10-14'
-      - '2026-10-15'
-      - '2026-10-16'
-      - '2026-10-19'
-      - '2026-10-20'
-      - '2026-10-21'
-      - '2026-10-22'
-      - '2026-10-23'
-      - '2026-10-26'
-      - '2026-10-27'
-      - '2026-10-28'
-      - '2026-10-29'
-      - '2026-10-30'
+      - '2026-11-03'
+      - '2026-11-04'
+      - '2026-11-05'
+      - '2026-11-06'
+      - '2026-11-09'
+      - '2026-11-10'
+      - '2026-11-11'
+      - '2026-11-12'
+      - '2026-11-13'
+      - '2026-11-16'
+      - '2026-11-17'
+      - '2026-11-18'
+      - '2026-11-19'
+      - '2026-11-20'
+      - '2026-11-23'
+      - '2026-11-24'
+      - '2026-11-25'
+      - '2026-11-27'
+      - '2026-11-30'
+      - '2026-12-01'
       window_sessions: 20
     market_cap_min_usd: 2000000000.0
     normalization:
@@ -247,104 +249,109 @@ latest_discovery_evidence:
       status: complete
     passed: true
     reason_codes: []
-    size_metric_usd: 13826162688.0
+    size_metric_usd: 14122149888.0
     size_provenance:
-      as_of: '2026-10-30'
+      as_of: '2026-12-01'
       basis: USD_PROVIDER_METRIC
       currency: USD
       source: yfinance
   market_quote:
-    as_of_date: '2026-10-30'
+    as_of_date: '2026-12-01'
     currency: USD
-    price: 182.22000122070312
+    price: 187.02000427246094
     source: yfinance
     url: https://finance.yahoo.com/quote/AVY/history/
   metrics_snapshot:
     drawdown_pct:
-      as_of: '2026-10-30T00:00:00+00:00'
+      as_of: '2026-12-01T00:00:00+00:00'
       coverage: 1
       currency: null
       deviation_pct: 0.0
-      period: drawdown_pct:2025-10-31/2026-10-30
+      period: drawdown_pct:2025-12-01/2026-12-01
       reason_code: null
       source:
       - yfinance
       source_evidence:
       - currency: null
-        observed_at: '2026-11-01T10:19:39.247073+00:00'
-        period: drawdown_pct:2025-10-31/2026-10-30
-        reported_at: '2026-10-30T00:00:00+00:00'
+        observed_at: '2026-12-01T20:47:19.951363+00:00'
+        period: drawdown_pct:2025-12-01/2026-12-01
+        reported_at: '2026-12-01T00:00:00+00:00'
         source_id: yfinance
         source_url: https://finance.yahoo.com/quote/AVY/history/
         status: observed
         unit: percent
-        value: 7.713343106068176
+        value: 5.282346334254579
       source_values:
-        yfinance: 7.713343106068176
+        yfinance: 5.282346334254579
       status: observed
       unit: percent
-      value: 7.7133
+      value: 5.2823
     price_momentum_12m_pct:
-      as_of: '2026-10-30T00:00:00+00:00'
+      as_of: '2026-12-01T00:00:00+00:00'
       coverage: 1
       currency: null
       deviation_pct: 0.0
-      period: price_momentum_12m_pct:2025-10-31/2026-10-30
+      period: price_momentum_12m_pct:2025-12-01/2026-12-01
       reason_code: null
       source:
       - yfinance
       source_evidence:
       - currency: null
-        observed_at: '2026-11-01T10:19:39.247073+00:00'
-        period: price_momentum_12m_pct:2025-10-31/2026-10-30
-        reported_at: '2026-10-30T00:00:00+00:00'
+        observed_at: '2026-12-01T20:47:19.951363+00:00'
+        period: price_momentum_12m_pct:2025-12-01/2026-12-01
+        reported_at: '2026-12-01T00:00:00+00:00'
         source_id: yfinance
         source_url: https://finance.yahoo.com/quote/AVY/history/
         status: observed
         unit: percent
-        value: 4.191206962453986
+        value: 8.398542627766382
       source_values:
-        yfinance: 4.191206962453986
+        yfinance: 8.398542627766382
       status: observed
       unit: percent
-      value: 4.1912
+      value: 8.3985
     volatility_90d_pct:
-      as_of: '2026-10-30T00:00:00+00:00'
+      as_of: '2026-12-01T00:00:00+00:00'
       coverage: 1
       currency: null
       deviation_pct: 0.0
-      period: volatility_90d_pct:2025-10-31/2026-10-30
+      period: volatility_90d_pct:2025-12-01/2026-12-01
       reason_code: null
       source:
       - yfinance
       source_evidence:
       - currency: null
-        observed_at: '2026-11-01T10:19:39.247073+00:00'
-        period: volatility_90d_pct:2025-10-31/2026-10-30
-        reported_at: '2026-10-30T00:00:00+00:00'
+        observed_at: '2026-12-01T20:47:19.951363+00:00'
+        period: volatility_90d_pct:2025-12-01/2026-12-01
+        reported_at: '2026-12-01T00:00:00+00:00'
         source_id: yfinance
         source_url: https://finance.yahoo.com/quote/AVY/history/
         status: observed
         unit: percent
-        value: 24.170765259369993
+        value: 23.161143550307024
       source_values:
-        yfinance: 24.170765259369993
+        yfinance: 23.161143550307024
       status: observed
       unit: percent
-      value: 24.1708
+      value: 23.1611
   passed: true
   reason_codes: []
   red_flags: []
-  research_priority: 70.37
-  snapshot_hash: 2173d152e5c36e9342a8fe8ab48c798fc920bd6c5f517e56caacdb09931341c7
+  research_priority: 73.55
+  snapshot_hash: 4d51332cb400dc0d991d559d7aafd40548d0b0d0ff8c0d0e3941ba787077573d
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   ticker: AVY
 next_thesis_review_at: '2026-12-19T19:26:00.304619-03:00'
 origin: multibaggers_discovery
+position_limit_pct: 1.0
+research_priority: 73.55
 research_profile: multibaggers
+risk_limits:
+  max_position_pct: 1.0
 signal: {}
 sleeve: ALPHA_ASYMMETRY
+snapshot_hash: 4d51332cb400dc0d991d559d7aafd40548d0b0d0ff8c0d0e3941ba787077573d
 status: UNDER_RESEARCH
 strategy_id: MULTIBAGGERS
 strategy_version: '1.5'

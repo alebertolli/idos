@@ -3,85 +3,85 @@ strategy_id: MULTIBAGGERS
 strategy_version: '1.5'
 discovery_profile: multibaggers
 research_profile: multibaggers
-as_of: '2026-11-01T10:19:14.730056+00:00'
+as_of: '2026-12-01T20:46:52.917001+00:00'
 config_hash: fc759a2d3695b9436cb4d35eb89366d9fff9ddd56b32ce26fd7d0a5897213ecd
 metrics_snapshot:
   price_momentum_12m_pct:
-    value: 8.0581
+    value: 10.7234
     unit: percent
     currency: null
-    period: price_momentum_12m_pct:2025-10-31/2026-10-30
+    period: price_momentum_12m_pct:2025-12-01/2026-12-01
     source:
     - yfinance
     source_values:
-      yfinance: 8.058125755372725
+      yfinance: 10.723353486762743
     source_evidence:
     - source_id: yfinance
       status: observed
-      value: 8.058125755372725
+      value: 10.723353486762743
       unit: percent
       currency: null
-      period: price_momentum_12m_pct:2025-10-31/2026-10-30
-      reported_at: '2026-10-30T00:00:00+00:00'
-      observed_at: '2026-11-01T10:19:14.730056+00:00'
+      period: price_momentum_12m_pct:2025-12-01/2026-12-01
+      reported_at: '2026-12-01T00:00:00+00:00'
+      observed_at: '2026-12-01T20:46:52.917001+00:00'
       source_url: https://finance.yahoo.com/quote/AEG/history/
     coverage: 1
     status: observed
     reason_code: null
     deviation_pct: 0.0
-    as_of: '2026-10-30T00:00:00+00:00'
+    as_of: '2026-12-01T00:00:00+00:00'
   drawdown_pct:
-    value: 14.1658
+    value: 8.447
     unit: percent
     currency: null
-    period: drawdown_pct:2025-10-31/2026-10-30
+    period: drawdown_pct:2025-12-01/2026-12-01
     source:
     - yfinance
     source_values:
-      yfinance: 14.165786627724463
+      yfinance: 8.44700287573343
     source_evidence:
     - source_id: yfinance
       status: observed
-      value: 14.165786627724463
+      value: 8.44700287573343
       unit: percent
       currency: null
-      period: drawdown_pct:2025-10-31/2026-10-30
-      reported_at: '2026-10-30T00:00:00+00:00'
-      observed_at: '2026-11-01T10:19:14.730056+00:00'
+      period: drawdown_pct:2025-12-01/2026-12-01
+      reported_at: '2026-12-01T00:00:00+00:00'
+      observed_at: '2026-12-01T20:46:52.917001+00:00'
       source_url: https://finance.yahoo.com/quote/AEG/history/
     coverage: 1
     status: observed
     reason_code: null
     deviation_pct: 0.0
-    as_of: '2026-10-30T00:00:00+00:00'
+    as_of: '2026-12-01T00:00:00+00:00'
   volatility_90d_pct:
-    value: 17.4956
+    value: 20.5792
     unit: percent
     currency: null
-    period: volatility_90d_pct:2025-10-31/2026-10-30
+    period: volatility_90d_pct:2025-12-01/2026-12-01
     source:
     - yfinance
     source_values:
-      yfinance: 17.495578084879718
+      yfinance: 20.579152666984815
     source_evidence:
     - source_id: yfinance
       status: observed
-      value: 17.495578084879718
+      value: 20.579152666984815
       unit: percent
       currency: null
-      period: volatility_90d_pct:2025-10-31/2026-10-30
-      reported_at: '2026-10-30T00:00:00+00:00'
-      observed_at: '2026-11-01T10:19:14.730056+00:00'
+      period: volatility_90d_pct:2025-12-01/2026-12-01
+      reported_at: '2026-12-01T00:00:00+00:00'
+      observed_at: '2026-12-01T20:46:52.917001+00:00'
       source_url: https://finance.yahoo.com/quote/AEG/history/
     coverage: 1
     status: observed
     reason_code: null
     deviation_pct: 0.0
-    as_of: '2026-10-30T00:00:00+00:00'
+    as_of: '2026-12-01T00:00:00+00:00'
 component_scores:
-  market_confirmation: 70.86
-discovery_score: 70.86
-research_priority: 70.86
+  market_confirmation: 73.64
+discovery_score: 73.64
+research_priority: 73.64
 discovery_type: RESEARCH_REQUIRED
 reason_codes: []
 red_flags: []
@@ -210,9 +210,9 @@ research_requirements:
     share_count_cagr_3y_above_pct: 5
   scenario_schema_version: bear_bull_v2
 historical_windows:
-  price_momentum_12m_pct: price_momentum_12m_pct:2025-10-31/2026-10-30
-  drawdown_pct: drawdown_pct:2025-10-31/2026-10-30
-  volatility_90d_pct: volatility_90d_pct:2025-10-31/2026-10-30
+  price_momentum_12m_pct: price_momentum_12m_pct:2025-12-01/2026-12-01
+  drawdown_pct: drawdown_pct:2025-12-01/2026-12-01
+  volatility_90d_pct: volatility_90d_pct:2025-12-01/2026-12-01
 initial_hypotheses:
 - Assess whether evidence for economic_transition supports durable reinvestment and
   growth.
@@ -235,4 +235,4 @@ constraints:
 - Cite each material claim to a source.
 - Separate verified facts, inference, and unknowns.
 - Research cannot approve an investment or set a position size.
-snapshot_hash: acaad24086a36acbd90b762c79430f8505e504ac31dc230ea3974edc36ed15be
+snapshot_hash: 98c510dbc6148e2fc9a3e9450cd81ccb66f1ac0c669f7375c9ea4ab0d2734f55

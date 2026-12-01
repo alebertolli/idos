@@ -170,6 +170,8 @@ discovery_evidence:
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   ticker: CVX
+discovery_score: 81.24
+discovery_type: RESEARCH_REQUIRED
 entry_policy: MANUAL_REVIEW
 exit_reason: ''
 id: OPP-MB-CVX
@@ -177,9 +179,9 @@ intrinsic_value: 0.0
 last_research_at: '2026-11-22T08:15:02.883812-03:00'
 last_thesis_assessment_at: ''
 latest_discovery_evidence:
-  as_of: '2026-11-01T10:20:40.679966+00:00'
+  as_of: '2026-12-01T20:48:11.892363+00:00'
   component_scores:
-    market_confirmation: 90.15
+    market_confirmation: 81.24
   data_quality:
     coverage_factor: 1.0
     critical_conflicts: []
@@ -189,25 +191,25 @@ latest_discovery_evidence:
     critical_source_failures: 0
     critical_stale: 0
     freshness_factor: 1.0
-  discovery_score: 90.15
+  discovery_score: 81.24
   discovery_type: RESEARCH_REQUIRED
   global_market_eligibility:
     asset_type: us_equity
     avg_dollar_volume_min_usd: 100000.0
-    avg_dollar_volume_usd: 1662763444.459381
+    avg_dollar_volume_usd: 1831805628.4851792
     liquidity_basis: UNDERLYING_USD_PROXY
     liquidity_provenance:
-      as_of: '2026-10-30'
+      as_of: '2026-12-01'
       basis: UNDERLYING_USD_PROXY
       coverage: 1.0
       currency: USD
       expected_observations: 20
-      first_price_date: '2026-10-05'
+      first_price_date: '2026-11-03'
       fx_observations: []
       fx_reference: null
       fx_side: null
       fx_source: null
-      last_price_date: '2026-10-30'
+      last_price_date: '2026-12-01'
       minimum_coverage: null
       missing_market_dates: []
       price_source: yfinance
@@ -215,26 +217,26 @@ latest_discovery_evidence:
       source: yfinance
       valid_observations: 20
       valid_price_dates:
-      - '2026-10-05'
-      - '2026-10-06'
-      - '2026-10-07'
-      - '2026-10-08'
-      - '2026-10-09'
-      - '2026-10-12'
-      - '2026-10-13'
-      - '2026-10-14'
-      - '2026-10-15'
-      - '2026-10-16'
-      - '2026-10-19'
-      - '2026-10-20'
-      - '2026-10-21'
-      - '2026-10-22'
-      - '2026-10-23'
-      - '2026-10-26'
-      - '2026-10-27'
-      - '2026-10-28'
-      - '2026-10-29'
-      - '2026-10-30'
+      - '2026-11-03'
+      - '2026-11-04'
+      - '2026-11-05'
+      - '2026-11-06'
+      - '2026-11-09'
+      - '2026-11-10'
+      - '2026-11-11'
+      - '2026-11-12'
+      - '2026-11-13'
+      - '2026-11-16'
+      - '2026-11-17'
+      - '2026-11-18'
+      - '2026-11-19'
+      - '2026-11-20'
+      - '2026-11-23'
+      - '2026-11-24'
+      - '2026-11-25'
+      - '2026-11-27'
+      - '2026-11-30'
+      - '2026-12-01'
       window_sessions: 20
     market_cap_min_usd: 2000000000.0
     normalization:
@@ -246,104 +248,109 @@ latest_discovery_evidence:
       status: complete
     passed: true
     reason_codes: []
-    size_metric_usd: 459499536384.0
+    size_metric_usd: 417187758080.0
     size_provenance:
-      as_of: '2026-10-30'
+      as_of: '2026-12-01'
       basis: USD_PROVIDER_METRIC
       currency: USD
       source: yfinance
   market_quote:
-    as_of_date: '2026-10-30'
+    as_of_date: '2026-12-01'
     currency: USD
-    price: 235.52000427246094
+    price: 213.7899932861328
     source: yfinance
     url: https://finance.yahoo.com/quote/CVX/history/
   metrics_snapshot:
     drawdown_pct:
-      as_of: '2026-10-30T00:00:00+00:00'
+      as_of: '2026-12-01T00:00:00+00:00'
       coverage: 1
       currency: null
       deviation_pct: 0.0
-      period: drawdown_pct:2025-10-31/2026-10-30
+      period: drawdown_pct:2025-12-01/2026-12-01
       reason_code: null
       source:
       - yfinance
       source_evidence:
       - currency: null
-        observed_at: '2026-11-01T10:20:40.679966+00:00'
-        period: drawdown_pct:2025-10-31/2026-10-30
-        reported_at: '2026-10-30T00:00:00+00:00'
+        observed_at: '2026-12-01T20:48:11.892363+00:00'
+        period: drawdown_pct:2025-12-01/2026-12-01
+        reported_at: '2026-12-01T00:00:00+00:00'
         source_id: yfinance
         source_url: https://finance.yahoo.com/quote/CVX/history/
         status: observed
         unit: percent
-        value: 0.0
+        value: 9.226397160382945
       source_values:
-        yfinance: 0.0
+        yfinance: 9.226397160382945
       status: observed
       unit: percent
-      value: 0.0
+      value: 9.2264
     price_momentum_12m_pct:
-      as_of: '2026-10-30T00:00:00+00:00'
+      as_of: '2026-12-01T00:00:00+00:00'
       coverage: 1
       currency: null
       deviation_pct: 0.0
-      period: price_momentum_12m_pct:2025-10-31/2026-10-30
+      period: price_momentum_12m_pct:2025-12-01/2026-12-01
       reason_code: null
       source:
       - yfinance
       source_evidence:
       - currency: null
-        observed_at: '2026-11-01T10:20:40.679966+00:00'
-        period: price_momentum_12m_pct:2025-10-31/2026-10-30
-        reported_at: '2026-10-30T00:00:00+00:00'
+        observed_at: '2026-12-01T20:48:11.892363+00:00'
+        period: price_momentum_12m_pct:2025-12-01/2026-12-01
+        reported_at: '2026-12-01T00:00:00+00:00'
         source_id: yfinance
         source_url: https://finance.yahoo.com/quote/CVX/history/
         status: observed
         unit: percent
-        value: 49.32792445448282
+        value: 40.15340415356381
       source_values:
-        yfinance: 49.32792445448282
+        yfinance: 40.15340415356381
       status: observed
       unit: percent
-      value: 49.3279
+      value: 40.1534
     volatility_90d_pct:
-      as_of: '2026-10-30T00:00:00+00:00'
+      as_of: '2026-12-01T00:00:00+00:00'
       coverage: 1
       currency: null
       deviation_pct: 0.0
-      period: volatility_90d_pct:2025-10-31/2026-10-30
+      period: volatility_90d_pct:2025-12-01/2026-12-01
       reason_code: null
       source:
       - yfinance
       source_evidence:
       - currency: null
-        observed_at: '2026-11-01T10:20:40.679966+00:00'
-        period: volatility_90d_pct:2025-10-31/2026-10-30
-        reported_at: '2026-10-30T00:00:00+00:00'
+        observed_at: '2026-12-01T20:48:11.892363+00:00'
+        period: volatility_90d_pct:2025-12-01/2026-12-01
+        reported_at: '2026-12-01T00:00:00+00:00'
         source_id: yfinance
         source_url: https://finance.yahoo.com/quote/CVX/history/
         status: observed
         unit: percent
-        value: 23.09307542662554
+        value: 24.82824833506749
       source_values:
-        yfinance: 23.09307542662554
+        yfinance: 24.82824833506749
       status: observed
       unit: percent
-      value: 23.0931
+      value: 24.8282
   passed: true
   reason_codes: []
   red_flags: []
-  research_priority: 90.15
-  snapshot_hash: 6160a4e324e3f0304e256966fc721fcf46913bd66933f1d441948e7477311f5c
+  research_priority: 81.24
+  snapshot_hash: 78eabbdfaa11cd5283f2cfa3954a49cbe04bd056855b2f4e992f8d843dc48d59
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   ticker: CVX
 next_thesis_review_at: '2026-12-22T08:15:02.883812-03:00'
 origin: multibaggers_discovery
+position_limit_pct: 1.0
+research_priority: 81.24
 research_profile: multibaggers
+risk_limits:
+  max_position_pct: 1.0
 signal: {}
 sleeve: ALPHA_ASYMMETRY
+snapshot_hash: 78eabbdfaa11cd5283f2cfa3954a49cbe04bd056855b2f4e992f8d843dc48d59
 status: UNDER_RESEARCH
 strategy_id: MULTIBAGGERS
 strategy_version: '1.5'

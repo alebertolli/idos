@@ -171,6 +171,8 @@ discovery_evidence:
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   ticker: AIG
+discovery_score: 73.22
+discovery_type: RESEARCH_REQUIRED
 entry_policy: MANUAL_REVIEW
 exit_reason: ''
 id: OPP-MB-AIG
@@ -178,9 +180,9 @@ intrinsic_value: 88.9
 last_research_at: '2026-11-19T18:09:35.869380-03:00'
 last_thesis_assessment_at: ''
 latest_discovery_evidence:
-  as_of: '2026-11-01T10:19:18.309637+00:00'
+  as_of: '2026-12-01T20:46:57.089228+00:00'
   component_scores:
-    market_confirmation: 73.02
+    market_confirmation: 73.22
   data_quality:
     coverage_factor: 1.0
     critical_conflicts: []
@@ -190,25 +192,25 @@ latest_discovery_evidence:
     critical_source_failures: 0
     critical_stale: 0
     freshness_factor: 1.0
-  discovery_score: 73.02
+  discovery_score: 73.22
   discovery_type: RESEARCH_REQUIRED
   global_market_eligibility:
     asset_type: us_equity
     avg_dollar_volume_min_usd: 100000.0
-    avg_dollar_volume_usd: 328204011.6234207
+    avg_dollar_volume_usd: 289264748.9321903
     liquidity_basis: UNDERLYING_USD_PROXY
     liquidity_provenance:
-      as_of: '2026-10-30'
+      as_of: '2026-12-01'
       basis: UNDERLYING_USD_PROXY
       coverage: 1.0
       currency: USD
       expected_observations: 20
-      first_price_date: '2026-10-05'
+      first_price_date: '2026-11-03'
       fx_observations: []
       fx_reference: null
       fx_side: null
       fx_source: null
-      last_price_date: '2026-10-30'
+      last_price_date: '2026-12-01'
       minimum_coverage: null
       missing_market_dates: []
       price_source: yfinance
@@ -216,26 +218,26 @@ latest_discovery_evidence:
       source: yfinance
       valid_observations: 20
       valid_price_dates:
-      - '2026-10-05'
-      - '2026-10-06'
-      - '2026-10-07'
-      - '2026-10-08'
-      - '2026-10-09'
-      - '2026-10-12'
-      - '2026-10-13'
-      - '2026-10-14'
-      - '2026-10-15'
-      - '2026-10-16'
-      - '2026-10-19'
-      - '2026-10-20'
-      - '2026-10-21'
-      - '2026-10-22'
-      - '2026-10-23'
-      - '2026-10-26'
-      - '2026-10-27'
-      - '2026-10-28'
-      - '2026-10-29'
-      - '2026-10-30'
+      - '2026-11-03'
+      - '2026-11-04'
+      - '2026-11-05'
+      - '2026-11-06'
+      - '2026-11-09'
+      - '2026-11-10'
+      - '2026-11-11'
+      - '2026-11-12'
+      - '2026-11-13'
+      - '2026-11-16'
+      - '2026-11-17'
+      - '2026-11-18'
+      - '2026-11-19'
+      - '2026-11-20'
+      - '2026-11-23'
+      - '2026-11-24'
+      - '2026-11-25'
+      - '2026-11-27'
+      - '2026-11-30'
+      - '2026-12-01'
       window_sessions: 20
     market_cap_min_usd: 2000000000.0
     normalization:
@@ -247,104 +249,109 @@ latest_discovery_evidence:
       status: complete
     passed: true
     reason_codes: []
-    size_metric_usd: 42824953856.0
+    size_metric_usd: 41915781120.0
     size_provenance:
-      as_of: '2026-10-30'
+      as_of: '2026-12-01'
       basis: USD_PROVIDER_METRIC
       currency: USD
       source: yfinance
   market_quote:
-    as_of_date: '2026-10-30'
+    as_of_date: '2026-12-01'
     currency: USD
-    price: 81.9000015258789
+    price: 80.8499984741211
     source: yfinance
     url: https://finance.yahoo.com/quote/AIG/history/
   metrics_snapshot:
     drawdown_pct:
-      as_of: '2026-10-30T00:00:00+00:00'
+      as_of: '2026-12-01T00:00:00+00:00'
       coverage: 1
       currency: null
       deviation_pct: 0.0
-      period: drawdown_pct:2025-10-31/2026-10-30
+      period: drawdown_pct:2025-12-01/2026-12-01
       reason_code: null
       source:
       - yfinance
       source_evidence:
       - currency: null
-        observed_at: '2026-11-01T10:19:18.309637+00:00'
-        period: drawdown_pct:2025-10-31/2026-10-30
-        reported_at: '2026-10-30T00:00:00+00:00'
+        observed_at: '2026-12-01T20:46:57.089228+00:00'
+        period: drawdown_pct:2025-12-01/2026-12-01
+        reported_at: '2026-12-01T00:00:00+00:00'
         source_id: yfinance
         source_url: https://finance.yahoo.com/quote/AIG/history/
         status: observed
         unit: percent
-        value: 5.416324067863991
+        value: 6.628938799547893
       source_values:
-        yfinance: 5.416324067863991
+        yfinance: 6.628938799547893
       status: observed
       unit: percent
-      value: 5.4163
+      value: 6.6289
     price_momentum_12m_pct:
-      as_of: '2026-10-30T00:00:00+00:00'
+      as_of: '2026-12-01T00:00:00+00:00'
       coverage: 1
       currency: null
       deviation_pct: 0.0
-      period: price_momentum_12m_pct:2025-10-31/2026-10-30
+      period: price_momentum_12m_pct:2025-12-01/2026-12-01
       reason_code: null
       source:
       - yfinance
       source_evidence:
       - currency: null
-        observed_at: '2026-11-01T10:19:18.309637+00:00'
-        period: price_momentum_12m_pct:2025-10-31/2026-10-30
-        reported_at: '2026-10-30T00:00:00+00:00'
+        observed_at: '2026-12-01T20:46:57.089228+00:00'
+        period: price_momentum_12m_pct:2025-12-01/2026-12-01
+        reported_at: '2026-12-01T00:00:00+00:00'
         source_id: yfinance
         source_url: https://finance.yahoo.com/quote/AIG/history/
         status: observed
         unit: percent
-        value: 3.7234073904446108
+        value: 5.534522686319643
       source_values:
-        yfinance: 3.7234073904446108
+        yfinance: 5.534522686319643
       status: observed
       unit: percent
-      value: 3.7234
+      value: 5.5345
     volatility_90d_pct:
-      as_of: '2026-10-30T00:00:00+00:00'
+      as_of: '2026-12-01T00:00:00+00:00'
       coverage: 1
       currency: null
       deviation_pct: 0.0
-      period: volatility_90d_pct:2025-10-31/2026-10-30
+      period: volatility_90d_pct:2025-12-01/2026-12-01
       reason_code: null
       source:
       - yfinance
       source_evidence:
       - currency: null
-        observed_at: '2026-11-01T10:19:18.309637+00:00'
-        period: volatility_90d_pct:2025-10-31/2026-10-30
-        reported_at: '2026-10-30T00:00:00+00:00'
+        observed_at: '2026-12-01T20:46:57.089228+00:00'
+        period: volatility_90d_pct:2025-12-01/2026-12-01
+        reported_at: '2026-12-01T00:00:00+00:00'
         source_id: yfinance
         source_url: https://finance.yahoo.com/quote/AIG/history/
         status: observed
         unit: percent
-        value: 20.51027854489296
+        value: 19.86093865195662
       source_values:
-        yfinance: 20.51027854489296
+        yfinance: 19.86093865195662
       status: observed
       unit: percent
-      value: 20.5103
+      value: 19.8609
   passed: true
   reason_codes: []
   red_flags: []
-  research_priority: 73.02
-  snapshot_hash: f647fe03586c524f58b0e1fb229973f272a36a66c9f75211189f916fa03af536
+  research_priority: 73.22
+  snapshot_hash: 6fd36cb77f7b28ed4b52f3855da023033b2c39a5dd083677a961e2b8820642cf
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   ticker: AIG
 next_thesis_review_at: '2026-12-19T18:07:15.514173-03:00'
 origin: multibaggers_discovery
+position_limit_pct: 1.0
+research_priority: 73.22
 research_profile: multibaggers
+risk_limits:
+  max_position_pct: 1.0
 signal: {}
 sleeve: ALPHA_ASYMMETRY
+snapshot_hash: 6fd36cb77f7b28ed4b52f3855da023033b2c39a5dd083677a961e2b8820642cf
 status: UNDER_RESEARCH
 strategy_id: MULTIBAGGERS
 strategy_version: '1.5'

@@ -2,84 +2,84 @@ ticker: SBUX
 strategy_id: MULTIBAGGERS
 strategy_version: '1.5'
 passed: true
-discovery_score: 80.91
-research_priority: 80.91
+discovery_score: 82.23
+research_priority: 82.23
 discovery_type: RESEARCH_REQUIRED
 component_scores:
-  market_confirmation: 80.91
+  market_confirmation: 82.23
 metrics_snapshot:
   price_momentum_12m_pct:
-    value: 28.1934
+    value: 29.0661
     unit: percent
     currency: null
-    period: price_momentum_12m_pct:2025-10-31/2026-10-30
+    period: price_momentum_12m_pct:2025-12-01/2026-12-01
     source:
     - yfinance
     source_values:
-      yfinance: 28.193390191676393
+      yfinance: 29.06606007696424
     source_evidence:
     - source_id: yfinance
       status: observed
-      value: 28.193390191676393
+      value: 29.06606007696424
       unit: percent
       currency: null
-      period: price_momentum_12m_pct:2025-10-31/2026-10-30
-      reported_at: '2026-10-30T00:00:00+00:00'
-      observed_at: '2026-11-01T10:25:27.164672+00:00'
+      period: price_momentum_12m_pct:2025-12-01/2026-12-01
+      reported_at: '2026-12-01T00:00:00+00:00'
+      observed_at: '2026-12-01T20:53:29.498208+00:00'
       source_url: https://finance.yahoo.com/quote/SBUX/history/
     coverage: 1
     status: observed
     reason_code: null
     deviation_pct: 0.0
-    as_of: '2026-10-30T00:00:00+00:00'
+    as_of: '2026-12-01T00:00:00+00:00'
   drawdown_pct:
-    value: 4.4956
+    value: 0.3274
     unit: percent
     currency: null
-    period: drawdown_pct:2025-10-31/2026-10-30
+    period: drawdown_pct:2025-12-01/2026-12-01
     source:
     - yfinance
     source_values:
-      yfinance: 4.495628508168407
+      yfinance: 0.3274221194576558
     source_evidence:
     - source_id: yfinance
       status: observed
-      value: 4.495628508168407
+      value: 0.3274221194576558
       unit: percent
       currency: null
-      period: drawdown_pct:2025-10-31/2026-10-30
-      reported_at: '2026-10-30T00:00:00+00:00'
-      observed_at: '2026-11-01T10:25:27.164672+00:00'
+      period: drawdown_pct:2025-12-01/2026-12-01
+      reported_at: '2026-12-01T00:00:00+00:00'
+      observed_at: '2026-12-01T20:53:29.498208+00:00'
       source_url: https://finance.yahoo.com/quote/SBUX/history/
     coverage: 1
     status: observed
     reason_code: null
     deviation_pct: 0.0
-    as_of: '2026-10-30T00:00:00+00:00'
+    as_of: '2026-12-01T00:00:00+00:00'
   volatility_90d_pct:
-    value: 22.3795
+    value: 25.4687
     unit: percent
     currency: null
-    period: volatility_90d_pct:2025-10-31/2026-10-30
+    period: volatility_90d_pct:2025-12-01/2026-12-01
     source:
     - yfinance
     source_values:
-      yfinance: 22.379524425236674
+      yfinance: 25.468715070743254
     source_evidence:
     - source_id: yfinance
       status: observed
-      value: 22.379524425236674
+      value: 25.468715070743254
       unit: percent
       currency: null
-      period: volatility_90d_pct:2025-10-31/2026-10-30
-      reported_at: '2026-10-30T00:00:00+00:00'
-      observed_at: '2026-11-01T10:25:27.164672+00:00'
+      period: volatility_90d_pct:2025-12-01/2026-12-01
+      reported_at: '2026-12-01T00:00:00+00:00'
+      observed_at: '2026-12-01T20:53:29.498208+00:00'
       source_url: https://finance.yahoo.com/quote/SBUX/history/
     coverage: 1
     status: observed
     reason_code: null
     deviation_pct: 0.0
-    as_of: '2026-10-30T00:00:00+00:00'
+    as_of: '2026-12-01T00:00:00+00:00'
 red_flags: []
 data_quality:
   critical_metric_count: 3
@@ -91,14 +91,14 @@ data_quality:
   coverage_factor: 1.0
   freshness_factor: 1.0
 reason_codes: []
-as_of: '2026-11-01T10:25:27.164672+00:00'
-snapshot_hash: c842d1062f432e2ed6c38794f01d1cf7bc730913243dc9b12c4349162a585ea8
+as_of: '2026-12-01T20:53:29.498208+00:00'
+snapshot_hash: e19f89a5bc30a15360f653b85a56b86b8f485641723cd531c61633bcf5450a6f
 global_market_eligibility:
   passed: true
   asset_type: us_equity
-  size_metric_usd: 118194159616.0
+  size_metric_usd: 124943548416.0
   market_cap_min_usd: 2000000000.0
-  avg_dollar_volume_usd: 978858524.2782593
+  avg_dollar_volume_usd: 851555250.3382797
   avg_dollar_volume_min_usd: 100000.0
   liquidity_basis: UNDERLYING_USD_PROXY
   reason_codes: []
@@ -111,7 +111,7 @@ global_market_eligibility:
     fx_conversion_used: false
   size_provenance:
     source: yfinance
-    as_of: '2026-10-30'
+    as_of: '2026-12-01'
     currency: USD
     basis: USD_PROVIDER_METRIC
   liquidity_provenance:
@@ -124,39 +124,39 @@ global_market_eligibility:
     valid_observations: 20
     coverage: 1.0
     minimum_coverage: null
-    first_price_date: '2026-10-05'
-    last_price_date: '2026-10-30'
-    as_of: '2026-10-30'
+    first_price_date: '2026-11-03'
+    last_price_date: '2026-12-01'
+    as_of: '2026-12-01'
     price_source: yfinance
     fx_source: null
     fx_observations: []
     valid_price_dates:
-    - '2026-10-05'
-    - '2026-10-06'
-    - '2026-10-07'
-    - '2026-10-08'
-    - '2026-10-09'
-    - '2026-10-12'
-    - '2026-10-13'
-    - '2026-10-14'
-    - '2026-10-15'
-    - '2026-10-16'
-    - '2026-10-19'
-    - '2026-10-20'
-    - '2026-10-21'
-    - '2026-10-22'
-    - '2026-10-23'
-    - '2026-10-26'
-    - '2026-10-27'
-    - '2026-10-28'
-    - '2026-10-29'
-    - '2026-10-30'
+    - '2026-11-03'
+    - '2026-11-04'
+    - '2026-11-05'
+    - '2026-11-06'
+    - '2026-11-09'
+    - '2026-11-10'
+    - '2026-11-11'
+    - '2026-11-12'
+    - '2026-11-13'
+    - '2026-11-16'
+    - '2026-11-17'
+    - '2026-11-18'
+    - '2026-11-19'
+    - '2026-11-20'
+    - '2026-11-23'
+    - '2026-11-24'
+    - '2026-11-25'
+    - '2026-11-27'
+    - '2026-11-30'
+    - '2026-12-01'
     missing_market_dates: []
     basis: UNDERLYING_USD_PROXY
     source: yfinance
 market_quote:
-  price: 103.66999816894531
-  as_of_date: '2026-10-30'
+  price: 109.58999633789062
+  as_of_date: '2026-12-01'
   currency: USD
   source: yfinance
   url: https://finance.yahoo.com/quote/SBUX/history/
