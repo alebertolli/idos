@@ -1,144 +1,199 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Los ingresos TTM comparables publicados hasta la fecha objetivo crecen
-      menos de 3% interanual.
+  - condition: El crecimiento interanual del saldo de crédito en reales es inferior
+      al 8% en el informe del tercer trimestre de 2027.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La comparación homogénea arroja crecimiento negativo, aunque otra fuente
-      muestre crecimiento positivo con una base distinta.
+  - condition: La morosidad de más de 90 días supera en más de 0,30 puntos porcentuales
+      el nivel del tercer trimestre de 2026.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Los ingresos TTM comparables publicados hasta la fecha objetivo crecen menos de
-    3% interanual.
-  - La comparación homogénea arroja crecimiento negativo, aunque otra fuente muestre
-    crecimiento positivo con una base distinta.
+  - El crecimiento interanual del saldo de crédito en reales es inferior al 8% en
+    el informe del tercer trimestre de 2027.
+  - La morosidad de más de 90 días supera en más de 0,30 puntos porcentuales el nivel
+    del tercer trimestre de 2026.
   horizon: medio
   id: H1-OPP-20261023-030
   opportunity_id: OPP-20261023-030
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-06-30'
-    expected: 3.0
+    deadline: '2027-10-31'
+    expected: 8.0
     met: null
-    metric: Crecimiento interanual de ingresos TTM comparable
-    prediction: En los estados financieros disponibles hasta el 2027-06-30, los ingresos
-      TTM, calculados con la misma definición y base de comparación que el período
-      precedente, crecerán al menos 3% interanual.
-    unit: '%'
-  priority: important
+    metric: Crecimiento interanual del crédito y variación de morosidad de más de
+      90 días
+    prediction: En el informe correspondiente al tercer trimestre de 2027, el saldo
+      de crédito crecerá al menos un 8% interanual en reales y la tasa de morosidad
+      de más de 90 días no superará en más de 0,30 puntos porcentuales la registrada
+      en el tercer trimestre de 2026.
+    unit: '% de crecimiento mínimo; morosidad con aumento máximo de 0,30 puntos porcentuales'
+  priority: critical
   probability: 0.5
-  rationale: La observación de crecimiento de ingresos TTM de 4,78% y la cifra de
-    -14,6% proceden de fuentes no comparables; ninguna debe prevalecer por intuición.
-    Si el crecimiento operativo subyacente es positivo, debería poder verificarse
-    en estados financieros comparables publicados por la compañía.
-  review_trigger: Dejar de creerla si la última publicación financiera disponible
-    hasta 2027-06-30 muestra crecimiento interanual comparable inferior a 3%.
+  rationale: Una cartera distribuida entre banca minorista, empresas y otros segmentos
+    puede amortiguar la debilidad de un grupo de clientes específico. La marca y la
+    red comercial también pueden respaldar la captación y retención de clientes. Esta
+    hipótesis se comprobará con crecimiento de cartera y morosidad publicados por
+    el banco, no con supuestos sobre la composición futura del crédito.
+  review_trigger: Dejar de creerla si un informe trimestral publicado antes del 2027-10-31
+    muestra simultáneamente crecimiento interanual del crédito inferior al 8% y un
+    aumento de la morosidad de más de 90 días superior a 0,30 puntos porcentuales
+    frente al tercer trimestre de 2026.
   secondary_hypotheses: []
-  statement: El crecimiento del negocio de BSBR se mantendrá positivo cuando los ingresos
-    se comparen con una definición, moneda, período y corte homogéneos.
+  statement: La diversificación de negocios permitirá que Santander Brasil mantenga
+    un crecimiento rentable de su cartera de crédito sin deterioro material de la
+    calidad de los activos.
   status: ACTIVE
   ticker: BSBR
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La razón de préstamos vencidos por más de 90 días aumenta más de 0,30
-      puntos porcentuales respecto del último dato comparable previo al corte.
+  - condition: El margen financiero neto del tercer trimestre de 2027 aumenta menos
+      de 0,20 puntos porcentuales frente al tercer trimestre de 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía deja de publicar una métrica conciliable y no es posible
-      verificar la predicción con datos equivalentes.
+  - condition: El banco deja de divulgar una métrica comparable y no es posible verificar
+      el aumento con los datos publicados.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La razón de préstamos vencidos por más de 90 días aumenta más de 0,30 puntos porcentuales
-    respecto del último dato comparable previo al corte.
-  - La compañía deja de publicar una métrica conciliable y no es posible verificar
-    la predicción con datos equivalentes.
+  - El margen financiero neto del tercer trimestre de 2027 aumenta menos de 0,20 puntos
+    porcentuales frente al tercer trimestre de 2026.
+  - El banco deja de divulgar una métrica comparable y no es posible verificar el
+    aumento con los datos publicados.
   horizon: medio
   id: H2-OPP-20261023-030
   opportunity_id: OPP-20261023-030
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-06-30'
-    expected: 0.3
+    deadline: '2027-10-31'
+    expected: 0.2
     met: null
-    metric: Aumento máximo de la razón de préstamos vencidos por más de 90 días respecto
-      de la referencia comparable
-    prediction: En la publicación financiera disponible hasta el 2027-06-30, la razón
-      de préstamos vencidos por más de 90 días no superará en más de 0,30 puntos porcentuales
-      el último nivel comparable divulgado antes del 2026-11-20.
-    unit: puntos porcentuales
+    metric: Variación interanual del margen financiero neto
+    prediction: El margen financiero neto reportado para el tercer trimestre de 2027
+      será al menos 0,20 puntos porcentuales superior al del tercer trimestre de 2026,
+      comparando la misma definición divulgada por el banco.
+    unit: puntos porcentuales, mínimo
   priority: critical
   probability: 0.5
-  rationale: La exposición al ciclo crediticio brasileño puede afectar pérdidas, provisiones
-    y rentabilidad. La tesis requiere comprobar la calidad de activos con datos de
-    períodos homogéneos y no inferirla a partir de objetivos de analistas o de cifras
-    agregadas no comparables.
-  review_trigger: Dejar de creerla si un informe trimestral publicado hasta 2027-06-30
-    confirma un aumento superior a 0,30 puntos porcentuales frente al último dato
-    comparable previo al corte.
-  secondary_hypotheses:
-  - H1-OPP-20261023-030
-  statement: La calidad de activos no sufrirá un deterioro material en los próximos
-    informes, de modo que la proporción de préstamos vencidos por más de 90 días se
-    mantendrá próxima a su nivel más reciente anterior al corte.
+  rationale: Si el costo de los depósitos y otros pasivos baja antes o más rápido
+    que el rendimiento de los activos, el diferencial financiero puede ampliarse.
+    El efecto dependerá del calendario de repricing de activos y pasivos, de la composición
+    de la cartera y de la trayectoria efectiva de la Selic; por eso se verificará
+    directamente en los resultados, sin presuponer que los recortes ocurrirán.
+  review_trigger: Dejar de creerla si los resultados del tercer trimestre de 2027
+    muestran un aumento interanual del margen inferior a 0,20 puntos porcentuales;
+    si para entonces no existe una métrica comparable, suspender la hipótesis hasta
+    disponer de una reconciliación verificable.
+  secondary_hypotheses: []
+  statement: La estabilización de la inflación y una eventual reducción de la tasa
+    Selic permitirán que Santander Brasil mejore su margen financiero neto, siempre
+    que el costo de fondeo se ajuste con suficiente rapidez.
   status: ACTIVE
   ticker: BSBR
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total de BSBR menos el rendimiento total del Ibovespa
-      es inferior a 5 puntos porcentuales en la fecha objetivo.
+  - condition: El ROE del ejercicio terminado el 2027-12-31 es inferior al 15%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La acción supera al índice únicamente en precio, pero no al incluir
-      dividendos conforme a una metodología consistente.
+  - condition: El costo de riesgo del ejercicio terminado el 2027-12-31 supera en
+      más de 0,20 puntos porcentuales el nivel del ejercicio terminado el 2026-12-31.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total de BSBR menos el rendimiento total del Ibovespa es inferior
-    a 5 puntos porcentuales en la fecha objetivo.
-  - La acción supera al índice únicamente en precio, pero no al incluir dividendos
-    conforme a una metodología consistente.
-  horizon: largo
+  - El ROE del ejercicio terminado el 2027-12-31 es inferior al 15%.
+  - El costo de riesgo del ejercicio terminado el 2027-12-31 supera en más de 0,20
+    puntos porcentuales el nivel del ejercicio terminado el 2026-12-31.
+  horizon: medio
   id: H3-OPP-20261023-030
   opportunity_id: OPP-20261023-030
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-20'
-    expected: 5.0
+    deadline: '2028-03-31'
+    expected: 15.0
     met: null
-    metric: Rendimiento total relativo de BSBR frente al Ibovespa
-    prediction: Entre el 2026-11-20 y el 2027-11-20, el rendimiento total de BSBR,
-      incluidos dividendos, superará en al menos 5 puntos porcentuales el rendimiento
-      total del Ibovespa.
-    unit: puntos porcentuales
+    metric: ROE anual y variación del costo de riesgo
+    prediction: En el ejercicio terminado el 2027-12-31, la rentabilidad sobre el
+      patrimonio (ROE) divulgada por Santander Brasil será de al menos el 15% y el
+      costo de riesgo no excederá en más de 0,20 puntos porcentuales el nivel reportado
+      para el ejercicio terminado el 2026-12-31.
+    unit: '% de ROE mínimo; aumento máximo del costo de riesgo de 0,20 puntos porcentuales'
   priority: important
   probability: 0.5
-  rationale: Las referencias de objetivos de analistas por encima de la cotización
-    observada podrían respaldar una revalorización, pero no prueban infravaloración.
-    La predicción es una prueba directa y falsable del desempeño relativo de mercado,
-    y reconoce que el ciclo crediticio y la ejecución pueden impedir esa revalorización.
-  review_trigger: Dejar de creerla el 2027-11-20 si el rendimiento total relativo
-    acumulado es inferior a 5 puntos porcentuales; revisar antes si se publican resultados
-    que incumplan H1 o H2.
+  rationale: Una mejora o estabilidad de la calidad crediticia reduciría la presión
+    de las provisiones sobre los resultados. Si los ingresos operativos y la eficiencia
+    compensan el costo de riesgo, el banco podrá mantener una rentabilidad robusta
+    incluso sin una expansión extraordinaria del crédito. La hipótesis se evaluará
+    mediante métricas publicadas por el banco.
+  review_trigger: Dejar de creerla cuando se publiquen los resultados anuales de 2027
+    si se incumple cualquiera de los dos umbrales; también reconsiderarla antes si
+    dos trimestres consecutivos muestran deterioro simultáneo del costo de riesgo
+    y del ROE interanual.
   secondary_hypotheses:
   - H1-OPP-20261023-030
   - H2-OPP-20261023-030
-  statement: BSBR obtendrá un rendimiento total superior al del Ibovespa durante los
-    12 meses posteriores al corte, si los resultados publicados no confirman un deterioro
-    material del negocio o de la calidad de activos.
+  statement: La contención del costo de riesgo permitirá sostener una rentabilidad
+    sobre el capital elevada pese a que las provisiones puedan seguir siendo relevantes.
+  status: ACTIVE
+  ticker: BSBR
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El precio de cierre en USD el 2027-12-02 es inferior a 5,54 USD.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La acción alcanza 5,54 USD antes de la fecha objetivo, pero el precio
+      de cierre del 2027-12-02 queda por debajo de ese nivel.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El precio de cierre en USD el 2027-12-02 es inferior a 5,54 USD.
+  - La acción alcanza 5,54 USD antes de la fecha objetivo, pero el precio de cierre
+    del 2027-12-02 queda por debajo de ese nivel.
+  horizon: medio
+  id: H4-OPP-20261023-030
+  opportunity_id: OPP-20261023-030
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-02'
+    expected: 5.54
+    met: null
+    metric: Precio de cierre de BSBR y apreciación frente al precio de referencia
+    prediction: Para el 2027-12-02, el precio de cierre de BSBR en USD será de al
+      menos 5,54 USD, equivalente a una apreciación mínima del 12% respecto al precio
+      de referencia de 4,95 USD, sin incluir dividendos.
+    unit: USD por ADR; mínimo 12% de apreciación sin dividendos
+  priority: critical
+  probability: 0.5
+  rationale: Si el crédito sigue creciendo sin un deterioro excesivo de la morosidad,
+    el margen financiero mejora y la rentabilidad se sostiene, el mercado podría reducir
+    el descuento aplicado a la acción por temor a provisiones y tasas. La revalorización
+    es una predicción de mercado y no se considerará confirmada por una mera mejora
+    de resultados si la cotización no alcanza el umbral.
+  review_trigger: Dejar de creerla si el precio de cierre en USD permanece por debajo
+    de 4,70 USD durante 20 sesiones bursátiles consecutivas antes del 2027-12-02;
+    en todo caso, la prueba final será el cierre del 2027-12-02.
+  secondary_hypotheses:
+  - H1-OPP-20261023-030
+  - H2-OPP-20261023-030
+  - H3-OPP-20261023-030
+  statement: La cotización de BSBR reflejará una menor prima por riesgo crediticio
+    y de tasas si los resultados confirman resiliencia operativa y financiera, generando
+    una revalorización frente al precio de referencia de 4,95 USD.
   status: ACTIVE
   ticker: BSBR
   version: 1

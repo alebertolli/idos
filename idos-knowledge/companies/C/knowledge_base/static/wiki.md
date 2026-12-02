@@ -1,128 +1,128 @@
 ## 1. Visión General de la Compañía
 
-Citigroup Inc. (ticker: **C**) es una holding financiera diversificada que opera en el sector de servicios financieros. Su actividad conecta depósitos, financiación mayorista y capital con productos financieros y capacidades tecnológicas para atender principalmente a corporaciones multinacionales, empresas e instituciones financieras.
+Citigroup Inc. (ticker: **C**) es una holding financiera diversificada. Su modelo comprende servicios financieros para consumidores, empresas, gobiernos e instituciones, con actividades descritas en cinco segmentos. Entre los productos y servicios mencionados están la gestión de efectivo, la financiación del comercio y del capital de trabajo, la custodia y los servicios de valores. Sus clientes incluyen corporaciones multinacionales, empresas e instituciones financieras. [AOIF, pasos 1 y 3; DDD, tesis de inversión]
 
-El resumen disponible describe una franquicia con cinco segmentos, entre ellos servicios de tesorería y comercio. También identifica actividades de mercados, banca, tarjetas y gestión patrimonial. La información proporcionada no detalla la distribución geográfica de ingresos ni la contribución de cada segmento.
+La cadena de valor incluye captar y gestionar depósitos y financiación, evaluar riesgos y asignar capital, y ofrecer crédito, pagos y otros servicios financieros. El paquete de investigación no detalla la distribución geográfica de los ingresos ni ofrece un desglose verificable de resultados por segmento. [AOIF, paso 1]
 
-**Estado de la evidencia:** la descripción del negocio está disponible, pero faltan estados financieros y desgloses por segmento verificables para evaluar su composición y evolución.  
-**Fuentes:** síntesis AOIF y DDD; datos financieros referidos a períodos terminados el 30 de septiembre de 2026 y fuentes citadas en la sección 3.
-
-Compañías del mismo sector incluidas en la wiki: [[AEG]], [[AIG]], [[AXP]], [[BSBR]] y [[BX]].
+C opera en una industria madura, competitiva y altamente regulada. Entre las compañías relacionadas del sector figuran [[JPM]], [[HSBC]], [[ING]], [[IBN]], [[ITUB]], [[AIG]], [[AXP]] y [[LYG]].
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-### Actividades y fuentes de ingresos
+**Drivers de ingresos.** Las actividades descritas apuntan a ingresos vinculados a servicios bancarios y de tesorería, provisión de crédito, gestión de efectivo, financiación del comercio y servicios de custodia y valores. El material disponible no cuantifica la contribución de cada actividad ni sus márgenes. [AOIF, paso 1]
 
-La cadena de valor descrita comprende obtener depósitos, financiación mayorista y capital; desarrollar productos financieros y capacidades tecnológicas; y distribuirlos a clientes institucionales y empresariales. Entre los productos identificados están:
+**Ventajas y moat.** El análisis AOIF identifica posibles ventajas derivadas de escala, marca, relaciones institucionales, red global e infraestructura regulatoria, pero califica el moat como **estrecho**. La amplitud del modelo y la presencia de estas capacidades no demuestran por sí solas una ventaja competitiva duradera, crecimiento rentable o retornos superiores. [AOIF, paso 3; DDD, inferencias]
 
-- Gestión de tesorería, pagos, financiación de comercio y capital de trabajo.
-- Custodia y servicios de valores.
-- Servicios de mercados, banca, tarjetas y gestión patrimonial, según el resumen de la franquicia.
-
-La amplitud de negocios podría diversificar las fuentes de actividad, pero los datos disponibles no permiten cuantificar esa diversificación ni sus efectos sobre la rentabilidad.
-
-### Posición competitiva y moat
-
-AOIF caracteriza a Citigroup como un **líder** competitivo y señala como posibles ventajas su escala global, las relaciones de larga duración con clientes corporativos e institucionales y su red internacional de pagos y servicios. El mismo análisis califica la amplitud del moat como **estrecha**. Estas evaluaciones son apreciaciones del análisis suministrado, no mediciones independientes de cuota de mercado o retornos.
-
-La industria se describe como madura, intensamente regulada y competitiva. La actividad y los resultados pueden verse afectados por los tipos de interés, las condiciones económicas y la competencia de otras entidades financieras, incluidas [[AIG]], [[AXP]], [[BSBR]] y [[BX]]. El material no ofrece comparaciones cuantitativas con estos pares.
+**Competencia.** La empresa compite con bancos globales y regionales, firmas especializadas y proveedores de servicios financieros. AOIF caracteriza su posición como la de un **retador** dentro de una industria madura e intensamente competitiva. Entre los pares pertinentes incluidos en la wiki están [[JPM]], [[HSBC]], [[ING]], [[IBN]] e [[ITUB]].
 
 ## 3. Perfil Financiero
 
-| Métrica | Dato disponible | Interpretación y limitaciones |
+Los datos cuantitativos disponibles proceden de StockAnalysis, según el paquete de investigación. No se aportaron los estados financieros primarios que permitan verificarlos o reconciliar sus definiciones.
+
+| Métrica | Valor reportado | Período / observación |
 |---|---:|---|
-| Ingresos, FY 2025 | USD 75.716 millones | Dato reportado en los estados financieros citados por StockAnalysis. |
-| Ingresos, TTM terminado el 30-09-2026 | USD 83.299 millones | Superior a FY 2025, pero compara un año fiscal con un período móvil de doce meses; no demuestra por sí solo crecimiento orgánico o sostenible. |
-| Beneficio neto | No especificado en el paquete | No es posible analizar márgenes, normalización de beneficios ni tendencia. |
-| ROE, ROIC y retornos ajustados por riesgo | No disponibles | No se proporcionan datos suficientes para estimarlos de forma verificable. |
-| FCF y conversión de caja | No disponibles de forma comparable | El análisis señala que el flujo de caja libre convencional y el EBITDA no son métricas directamente adecuadas para evaluar una entidad bancaria. |
-| Deuda neta / EBITDA | No evaluable | EBITDA reportado como n/a; no debe interpretarse como un riesgo cuantificado. |
-| Dilución interanual | No evaluable | Falta una serie comparable de acciones diluidas o en circulación. |
+| Ingresos | USD 83.299 | TTM terminado el 2026-09-30 |
+| Utilidad neta | USD 17.859 | TTM terminado el 2026-09-30 |
+| EBIT | No disponible (n/a) | TTM terminado el 2026-09-30 |
+| EBITDA | No disponible (n/a) | TTM terminado el 2026-09-30 |
+| FCF | USD -1.724 | TTM terminado el 2026-09-30 |
+| FCF | USD -74.152 | FY 2025 |
+| PER | 11,68 | Dato incluido en AOIF; fecha y base no especificadas |
+| Current ratio | 0 | TTM terminado el 2026-09-30; interpretación limitada para un banco |
 
-**Lectura de tendencia:** DDD informa un aumento de ingresos entre FY 2025 y TTM al 30 de septiembre de 2026. AOIF indica que no dispone de una serie histórica fechada suficiente para determinar la tendencia de ingresos; por tanto, la conclusión sobre crecimiento debe mantenerse limitada a esos dos datos reportados.
+**Tendencia y conversión de efectivo.** AOIF califica la calidad de tendencia como estable, pero señala que no se aportaron estados financieros, períodos comparativos ni datos de flujo de caja para sustentar un análisis detallado. El FCF reportado es negativo en TTM y FY 2025; no se debe interpretar automáticamente como una medida comparable de generación económica para un banco. La investigación no define la metodología de FCF utilizada por el proveedor. [AOIF, paso 2; DDD, catalizadores y riesgos]
 
-No se proporcionan cifras suficientes para evaluar capital regulatorio, calidad de activos, liquidez, apalancamiento apropiado para un banco ni distribución de capital.
+**Ratios no calculados.** No se dispone de un CAGR de ingresos a tres años respaldado por referencias explícitas a sus inputs. Tampoco se calcula crecimiento del FCF: los valores disponibles son negativos y corresponden a períodos no comparables (TTM frente a FY). [DDD, ratios investigados]
 
-**Fuentes:** StockAnalysis, estados financieros, períodos indicados; resumen financiero y campos suministrados con fecha de referencia 30-09-2026. Los cálculos de CAGR de ingresos a tres años y crecimiento de FCF se marcaron como no disponibles por falta de inputs comparables o verificables.
+**Capital y balance.** No se aportaron datos verificables de capital regulatorio, capital tangible, apalancamiento, liquidez bancaria, provisiones o calidad de activos. El current ratio reportado por el proveedor tiene limitaciones de interpretación para una entidad financiera y no basta para evaluar su liquidez. [DDD, preguntas abiertas y risk flags]
 
 ## 4. Management y Gobierno Corporativo
 
-AOIF califica la calidad del management como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **débil**. No se incluyen nombres, métricas de compensación, propiedad accionaria de insiders, composición del consejo, historial de votaciones ni datos que permitan verificar esas evaluaciones.
+La evaluación AOIF califica la calidad del management como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **débil**. El paquete no aporta métricas, metodología ni datos subyacentes suficientes para evaluar de forma independiente esas conclusiones. [AOIF, paso 4]
 
-El análisis destaca la transformación organizativa y operativa, la ejecución de prioridades estratégicas, los controles internos y la remediación como factores relevantes para el seguimiento. Sin evidencia detallada de avances o resultados, no es posible emitir una valoración independiente sobre la ejecución del equipo directivo o la supervisión del consejo.
+No se proporcionan nombres de ejecutivos, datos de participación accionaria de insiders, estructura de incentivos, composición del board, independencia de sus miembros ni historial de asignación de capital. Estos aspectos quedan pendientes de verificación en documentación corporativa primaria.
 
 ## 5. Tesis de Inversión
 
-### Caso alcista — hipótesis a investigar
+**Caso alcista — hipótesis que debe comprobarse.**
 
-- **Franquicia diversificada:** Citigroup ofrece actividades institucionales, de mercados, banca, tarjetas y gestión patrimonial, además de servicios de tesorería, pagos y custodia. En principio, la variedad podría reducir la dependencia de una sola fuente de ingresos; el efecto no está cuantificado en el material.
-- **Relaciones y escala:** la escala global, las relaciones de larga duración con clientes y la red de pagos y servicios son posibles fuentes de ventaja competitiva, según AOIF. Su impacto económico y su sostenibilidad no están demostrados con métricas de cuota, retención o retorno.
-- **Crecimiento observado de ingresos:** StockAnalysis reporta ingresos de USD 75.716 millones en FY 2025 y USD 83.299 millones en TTM terminado el 30-09-2026. Es una señal de crecimiento entre los períodos indicados, pero no permite inferir crecimiento orgánico ni rentabilidad incremental.
-- **Referencias de analistas:** al 20-11-2026, el consenso reportado por StockAnalysis era de USD 150,60, dentro de un rango de USD 127–170. Es una referencia de mercado, no una estimación de valor intrínseco validada por los datos disponibles.
+- Citigroup cuenta con una oferta diversificada de servicios financieros y atiende a corporaciones, empresas e instituciones. Esta amplitud podría ofrecer múltiples fuentes de ingresos, aunque no se aportan datos que demuestren su contribución relativa o estabilidad. [AOIF, paso 1]
+- El proveedor StockAnalysis reporta ingresos TTM de USD 83.299 y utilidad neta TTM de USD 17.859, ambos para el período terminado el 2026-09-30. La continuidad de esos resultados debe contrastarse con futuros períodos y con estados financieros primarios. [DDD, catalizadores; StockAnalysis, según DDD]
+- La escala, las relaciones institucionales, la red global y la infraestructura regulatoria podrían apoyar la posición competitiva de la compañía. AOIF, sin embargo, evalúa el moat como estrecho; no hay evidencia suficiente para concluir que esos atributos generen retornos superiores sostenibles. [AOIF, paso 3]
+- El precio observado de USD 119,17 está por debajo del rango de objetivos de analistas citado en el paquete. Esa diferencia puede justificar investigación adicional, pero no demuestra que exista una infravaloración. [DDD, consenso y análisis de error de mercado]
 
-**Conclusión provisional:** la franquicia y el crecimiento reportado justifican investigación adicional, pero el paquete no permite validar una tesis de crecimiento compuesto de alta rentabilidad ni una oportunidad multibagger.
+**Estado de la tesis:** investigación requerida. El score general incluido en DDD es 58 y la prioridad de investigación indicada es 67,11; son clasificaciones del paquete y no constituyen evidencia de valor intrínseco ni una decisión de inversión.
 
 ## 6. Riesgos y Contra-Tesis
 
-- **Riesgo de crédito:** un deterioro económico, impagos de consumidores o empresas y concentraciones de exposición podrían afectar pérdidas crediticias y rentabilidad. AOIF califica el impacto como alto y la probabilidad como media.
-- **Regulación y capital:** exigencias de capital, cambios regulatorios, controles, sanciones y costes de cumplimiento pueden limitar retornos o distribución de capital. AOIF califica el impacto y la probabilidad como altos.
-- **Retornos no demostrados:** no hay datos de ROE, ROIC, retornos ajustados por riesgo o rentabilidad por segmento. El crecimiento de ingresos podría no traducirse en retornos atractivos.
-- **Calidad de activos, capital y liquidez:** el paquete no aporta métricas suficientes para evaluar resiliencia ante pérdidas o restricciones regulatorias.
-- **Transformación y controles:** la ejecución de cambios organizativos, operativos y de remediación es relevante, pero no se proporcionan hitos verificables.
-- **Lectura limitada de la cotización:** un consenso de analistas por encima de la cotización reportada no demuestra por sí mismo que exista un error de valoración; faltan fundamentos detallados y una metodología de valoración reproducible.
+| Riesgo | Evidencia o fundamento disponible |
+|---|---|
+| Riesgo de crédito | AOIF identifica posibles pérdidas ante recesión, deterioro de balances de clientes o mayor morosidad en tarjetas y préstamos; impacto alto y probabilidad media en esa evaluación. |
+| Riesgo regulatorio y de controles | Cambios regulatorios, deficiencias de controles o incumplimientos podrían elevar costos, limitar operaciones o generar sanciones; AOIF los evalúa como de impacto alto y probabilidad media. |
+| Visibilidad limitada de eficiencia | StockAnalysis reporta EBIT y EBITDA como n/a para el TTM terminado el 2026-09-30. El paquete no permite evaluar estas métricas ni sustituirlas por medidas bancarias comparables. |
+| FCF negativo | Se reporta FCF de USD -1.724 en TTM al 2026-09-30 y de USD -74.152 en FY 2025. Su interpretación es incierta sin conocer la definición del proveedor y su adecuación para un banco. |
+| Moat limitado y competencia | AOIF califica el moat como estrecho y la industria como madura, intensamente regulada y competitiva. |
+| Datos incompletos de capital y activos | No hay información verificable sobre capital regulatorio, rentabilidad sobre capital, calidad de activos, costos ni provisiones. |
 
-**Falsadores de la tesis:**
+**Contra-tesis.** Los resultados TTM reportados podrían no representar una tendencia sostenible; la diversificación no garantiza rentabilidad; y la diferencia entre la cotización y los objetivos de analistas no demuestra un error de valoración. No hay en el paquete una estimación independiente de beneficios normalizados o valor intrínseco que permita concluir que el mercado está equivocado. [DDD, inferencias y error de mercado]
 
-1. Estados financieros verificables que muestren que el crecimiento de ingresos no se traduce en rentabilidad o retornos sobre capital.
-2. Evidencia de deterioro material en calidad de activos, capital o liquidez que contradiga la resiliencia esperada de la franquicia.
-3. Datos por segmento que revelen rentabilidad persistentemente baja o deterioro de la economía de las actividades principales.
-4. Evidencia de que los costes de cumplimiento, la regulación o la ejecución operativa reducen de forma material los retornos disponibles para los accionistas.
+**Falsadores de la tesis.**
+
+- Ingresos o utilidad neta de períodos posteriores que contradigan la continuidad de la tendencia observada.
+- Información financiera comparable que muestre que el FCF reportado es una medida inadecuada para evaluar la generación económica de la entidad.
+- Evidencia primaria de deterioro crediticio, mayores provisiones, presión de costos o insuficiencia de capital que debilite la rentabilidad esperada. Este último punto es una agenda de seguimiento, no un hecho confirmado en el paquete.
 
 ## 7. Catalizadores y Timeline
 
-| Fecha / horizonte | Evento o referencia | Impacto potencial | Evidencia y limitación |
+| Hito | Fecha esperada | Impacto potencial | Estado de evidencia |
 |---|---|---|---|
-| 30-09-2026 | Cierre del período TTM para los ingresos reportados de USD 83.299 millones | Permite evaluar crecimiento al compararlo con otros períodos comparables y con los resultados por segmento. | StockAnalysis, estados financieros. La comparación disponible con FY 2025 no basta para identificar crecimiento orgánico o sostenible. |
-| 20-11-2026 | Consenso de analistas: USD 150,60; rango USD 127–170 | Referencia observada que puede cambiar con resultados y expectativas. | StockAnalysis. No constituye un catalizador operativo ni una valoración independiente validada. |
-| 20-11-2027 | Horizonte de los escenarios bajista y alcista proporcionados | Rango de referencia de USD 127–170, usando los extremos observados del rango de analistas. | Escenarios DDD basados en anclas de consenso; no incorporan un modelo fundamental verificable. |
-| Fecha no especificada | Actualización financiera verificable sobre ingresos y rentabilidad por segmento, capital regulatorio, calidad de activos y liquidez | Podría permitir validar o refutar la tesis de crecimiento y resiliencia. | Catalizador de información; no se aporta una fecha de publicación concreta. |
-| Fecha no especificada | Avances comprobables en transformación operativa, controles internos, remediación y cumplimiento | Podrían reducir incertidumbre de ejecución y de riesgo regulatorio. | AOIF señala estos temas para seguimiento, pero no proporciona hitos fechados. |
+| Próximos resultados financieros posteriores al TTM terminado el 2026-09-30 | Sin fecha especificada | Permitirían contrastar la continuidad de ingresos y utilidad neta y evaluar resultados por segmento. | Catalizador de validación identificado en DDD; no se aporta calendario corporativo. |
+| Publicación de información comparable sobre FCF | Sin fecha especificada | Aclararía la definición del FCF del proveedor, su comparabilidad y su evolución. | DDD señala FCF negativo en TTM y FY 2025; interpretación pendiente. |
+| Actualización de calidad crediticia y provisiones | Sin fecha especificada | Ayudaría a evaluar pérdidas crediticias, morosidad y resiliencia del balance. | Punto de monitoreo propuesto por AOIF; no se aporta un evento fechado. |
+
+El paquete no identifica catalizadores corporativos fechados. Los hitos anteriores son temas de seguimiento, no anuncios confirmados.
 
 ## 8. Marco de Valoración
 
-**Valor intrínseco:** no estimable de forma verificable con la información disponible. El paquete no ofrece una cotización fechada completa junto con beneficios normalizados, retornos sobre capital, capital regulatorio y supuestos suficientes para construir una valoración fundamental.
+**Estado de valoración.** AOIF informa un PER de 11,68 y califica el margen de seguridad como **insuficiente**. No proporciona fecha ni base de cálculo para el PER y declara que el valor intrínseco no es estimable con la información disponible: faltan precio y fecha de referencia, beneficios normalizados y capital tangible. [AOIF, paso 6]
 
-Para un banco diversificado, la investigación debería priorizar métodos basados en beneficios y patrimonio —por ejemplo, valoración relativa sobre beneficios y valor contable tangible, o un modelo de exceso de retornos—, acompañados de análisis de escenarios de crédito, capital y rentabilidad. El FCF convencional y EV/EBITDA no son métricas centrales apropiadas sin ajustes y justificación específicos para una entidad bancaria.
+**Referencias de mercado incluidas en DDD.**
 
-| Elemento | Estado |
-|---|---|
-| Precio y fecha de cotización comparables | No disponibles de forma completa en los inputs resumidos. |
-| Beneficios normalizados y coste de capital | No proporcionados. |
-| ROE sostenible y valor contable tangible | No proporcionados. |
-| Capital regulatorio y distribución de capital | No proporcionados. |
-| Valor intrínseco y margen de seguridad | No estimables; AOIF califica el margen de seguridad como insuficiente. |
-| Escenario bajista | USD 127 al 20-11-2027, ancla baja del rango de objetivos de analistas observado al 20-11-2026. |
-| Escenario alcista | USD 170 al 20-11-2027, ancla alta del mismo rango observado. |
+| Referencia | Valor | Interpretación |
+|---|---:|---|
+| Cotización observada | USD 119,17 | Precio citado en DDD; corresponde a la fecha consignada en el paquete, pero no se precisa aquí una fecha distinta. |
+| Consenso de analistas | USD 150,57 | Referencia de consenso; no equivale a valor intrínseco. |
+| Rango de objetivos de analistas | USD 127–170 | Extremos usados como anclas de escenarios, no como valoración propia. |
 
-Los valores de escenario son referencias derivadas de objetivos de analistas, no resultados calculados mediante una valoración fundamental propia. No se valida un error de valoración con los datos suministrados.
+DDD establece escenarios para el horizonte del 2027-12-02, con fecha de análisis 2026-12-02:
+
+| Escenario | Precio objetivo | Base declarada |
+|---|---:|---|
+| Bear | USD 127 | Extremo inferior observado del rango de objetivos de analistas; no es una estimación intrínseca independiente. |
+| Bull | USD 170 | Extremo superior observado del rango de objetivos de analistas; no es una estimación intrínseca independiente. |
+
+**Metodología apropiada para investigación posterior.** Para una entidad bancaria, la valoración debería apoyarse en medidas bancarias comparables, como rentabilidad sobre capital y capital tangible, junto con supuestos explícitos sobre beneficios normalizados, pérdidas crediticias, costos y capital regulatorio. El paquete no aporta esos inputs, por lo que no permite calcular un valor intrínseco ni realizar una sensibilidad fundamentada.
+
+La distancia entre la cotización y los objetivos de analistas no basta para concluir que la acción está infravalorada. Las anclas bear y bull de DDD son referencias de mercado, no escenarios construidos desde estimaciones independientes de resultados.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cuáles son el ROE, los retornos sobre capital y la rentabilidad ajustada por riesgo de cada segmento?
-2. ¿Qué segmentos explican el aumento de ingresos entre FY 2025 y TTM al 30-09-2026, y cuánto corresponde a crecimiento orgánico, cambios de actividad u otros factores?
-3. ¿Cómo han evolucionado los márgenes, los gastos operativos y la eficiencia por segmento en períodos fiscales comparables?
-4. ¿Cuál es la calidad de los activos, la exposición por tipo de cliente y sector, y la sensibilidad de las pérdidas crediticias a distintos escenarios económicos?
-5. ¿Qué necesidades de capital regulatorio, liquidez y cumplimiento condicionan la reinversión, la recompra de acciones o los dividendos?
-6. ¿Qué evidencia verificable existe sobre la ejecución de la transformación operativa, la remediación y la mejora de controles?
-7. ¿Cómo se calculan y sostienen las evaluaciones de management, alineamiento de insiders y asignación de capital?
-8. ¿Cuál es la composición del consejo, qué experiencia relevante aporta y cómo supervisa riesgos y prioridades estratégicas?
-9. ¿Qué precio de cotización fechado, beneficios normalizados, valor contable tangible y supuestos de retorno permitirían estimar un valor intrínseco y un margen de seguridad?
-10. ¿Qué resultados comparables de [[AEG]], [[AIG]], [[AXP]], [[BSBR]] y [[BX]] permitirían situar a Citigroup frente a entidades con riesgos y modelos de negocio relacionados?
+1. ¿Qué muestran los reportes primarios sobre rentabilidad sobre capital, capital regulatorio, capital tangible, calidad de activos, provisiones, costos y asignación de capital?
+2. ¿Cómo se distribuyen ingresos y resultados entre los cinco segmentos, y qué segmentos explican la tendencia reciente?
+3. ¿Cuál es la definición de FCF utilizada por StockAnalysis para Citigroup? ¿Qué medidas comparables reflejan mejor la generación económica de un banco?
+4. ¿Cómo evolucionan morosidad, pérdidas netas y exposiciones a sectores o clientes vulnerables?
+5. ¿Los ingresos y la utilidad neta reportados para el TTM terminado el 2026-09-30 se mantienen en períodos posteriores?
+6. ¿Qué explicación tienen los valores de EBIT, EBITDA y current ratio reportados por el proveedor, y son métricas útiles para este caso?
+7. ¿Cuál es la serie comparable de acciones diluidas? Sin ella no puede evaluarse la dilución interanual frente al umbral de 10 % incluido en DDD.
+8. ¿Cuál es el precio y la fecha exactos de referencia del PER de 11,68, y cuál es la base de beneficios utilizada?
+9. ¿Qué evidencia respalda las valoraciones de management, alineamiento de insiders y asignación de capital de AOIF?
+10. ¿Cuáles son la composición e independencia del board y los incentivos de la dirección?
+11. ¿Qué estimaciones de beneficios normalizados y capital tangible permitirían construir una valoración propia y análisis de sensibilidad?
 
-**Estado general de investigación:** pendiente de evidencia financiera, regulatoria y de gobierno corporativo más completa. La información disponible no basta para validar una tesis de inversión ni para concluir que la cotización esté fundamentalmente infravalorada o sobrevalorada.
+**Conclusión:** la información disponible sirve para estructurar la investigación, pero no es suficiente para determinar el valor intrínseco, validar una ventaja competitiva duradera ni emitir una conclusión de compra.
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[AEG|Aegon Ltd.]], [[AIG|American International Group, Inc.]], [[AXP|American Express Company]], [[BSBR|Banco Santander (Brasil) S.A.]], [[BX|Blackstone Inc.]]
+- **Same Sector**: [[AEG|Aegon Ltd.]], [[AIG|American International Group, Inc.]], [[AXP|American Express Company]], [[BSBR|Banco Santander (Brasil) S.A.]], [[BX|Blackstone Inc.]], [[HSBC|HSBC Holdings plc]], [[IBN|ICICI Bank Limited]], [[ING|ING Groep N.V.]], [[ITUB|Itaú Unibanco Holding S.A.]], [[JPM|JPMorgan Chase & Co.]], [[KB|KB Financial Group Inc.]], [[LYG|Lloyds Banking Group plc]], [[MA|Mastercard Incorporated]], [[MFG|Mizuho Financial Group, Inc.]], [[MUFG|Mitsubishi UFJ Financial Group, Inc.]], [[NMR|Nomura Holdings, Inc.]], [[SAN|Banco Santander, S.A.]], [[SPGI|S&P Global Inc.]], [[USB|U.S. Bancorp]], [[V|Visa Inc.]], [[XP|XP Inc.]]
+- **Same Industry**: [[HSBC|HSBC Holdings plc]], [[ING|ING Groep N.V.]], [[JPM|JPMorgan Chase & Co.]], [[MUFG|Mitsubishi UFJ Financial Group, Inc.]], [[SAN|Banco Santander, S.A.]]

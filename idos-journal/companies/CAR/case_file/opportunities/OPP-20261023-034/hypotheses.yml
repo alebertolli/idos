@@ -1,172 +1,200 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: En cualquiera de esos dos trimestres, los ingresos por día de alquiler
-      en Norteamérica crecen menos del 3% interanual.
+  - condition: Utilización inferior a 70% en el segundo trimestre de 2027.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía no publica datos comparables suficientes para evaluar la
-      predicción antes de la fecha objetivo.
+  - condition: Ingresos por día de alquiler con una caída interanual superior a 3%
+      en el segundo trimestre de 2027.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El avance de ingresos por día se explica por un cambio de definición
-      contable que impide una comparación homogénea.
+  - condition: La compañía no publica datos suficientes para verificar ambas métricas
+      antes de la fecha objetivo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - En cualquiera de esos dos trimestres, los ingresos por día de alquiler en Norteamérica
-    crecen menos del 3% interanual.
-  - La compañía no publica datos comparables suficientes para evaluar la predicción
-    antes de la fecha objetivo.
-  - El avance de ingresos por día se explica por un cambio de definición contable
-    que impide una comparación homogénea.
+  - Utilización inferior a 70% en el segundo trimestre de 2027.
+  - Ingresos por día de alquiler con una caída interanual superior a 3% en el segundo
+    trimestre de 2027.
+  - La compañía no publica datos suficientes para verificar ambas métricas antes de
+    la fecha objetivo.
   horizon: medio
   id: H1-OPP-20261023-034
   opportunity_id: OPP-20261023-034
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-08-31'
-    expected: 3.0
+    deadline: '2027-08-15'
+    expected: 70.0
     met: null
-    metric: Crecimiento interanual de ingresos por día de alquiler en Norteamérica
-      en cada uno de dos trimestres consecutivos
-    prediction: En cada uno de los dos trimestres consecutivos más recientes publicados
-      hasta 2027-08-31, los ingresos por día de alquiler en Norteamérica, según la
-      definición de la compañía, serán al menos un 3% superiores a los del mismo trimestre
-      del año anterior. La comparación se considerará no verificable si la compañía
-      deja de publicar una métrica comparable.
+    metric: Utilización de flota en el segundo trimestre de 2027
+    prediction: En el segundo trimestre de 2027, la utilización publicada será de
+      al menos 70% y los ingresos por día de alquiler no caerán más de 3% interanual.
+      La predicción se evaluará con las métricas reportadas para el trimestre, no
+      con datos de períodos anteriores.
     unit: porcentaje mínimo
   priority: critical
   probability: 0.5
-  rationale: Una mayor demanda frente a la capacidad disponible puede aumentar los
-    ingresos por día; una gestión disciplinada de la flota puede evitar que ese avance
-    dependa de incorporar vehículos en exceso. El contexto plantea estos mecanismos
-    como hipótesis, pero no aporta datos recientes que los confirmen.
-  review_trigger: Dejar de creerla si un informe trimestral publicado antes del 2027-08-31
-    muestra crecimiento interanual inferior al 3% en ingresos por día en Norteamérica,
-    o si la compañía deja de divulgar una métrica comparable.
+  rationale: La utilización y la disciplina de precios son mecanismos centrales para
+    convertir la flota en ingresos; la tesis plantea que la gestión de tamaño y composición
+    de la flota podría estar mejorando, pero la evidencia suministrada no confirma
+    esa mejora.
+  review_trigger: Dejar de creerla cuando se publiquen los resultados del segundo
+    trimestre de 2027 si la utilización queda por debajo de 70% o los ingresos por
+    día de alquiler caen más de 3% interanual.
   secondary_hypotheses: []
-  statement: La mejora de precios y utilización permitirá que Avis Budget eleve sus
-    ingresos por día de alquiler en Norteamérica de forma sostenida, no solo por efectos
-    de mezcla o estacionalidad.
+  statement: Avis logrará sostener la utilización de su flota durante la temporada
+    alta de 2027 sin depender de una expansión que deteriore materialmente los precios
+    de alquiler.
   status: ACTIVE
   ticker: CAR
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: En cualquiera de los dos trimestres comparables, el margen de EBITDA
-      ajustado mejora menos de 2 puntos porcentuales interanuales.
+  - condition: La depreciación neta mensual por vehículo cae menos de 5% interanual
+      o aumenta en el segundo trimestre de 2027.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El EBITDA ajustado cae interanualmente en ambos trimestres, aunque
-      aumenten los ingresos.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Cambios en la definición de EBITDA ajustado impiden una comparación
-      consistente y la compañía no facilita una conciliación suficiente.
+  - condition: La mejora se explica por cambios de definición o clasificación que
+      impiden una comparación comparable con el segundo trimestre de 2026.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - En cualquiera de los dos trimestres comparables, el margen de EBITDA ajustado
-    mejora menos de 2 puntos porcentuales interanuales.
-  - El EBITDA ajustado cae interanualmente en ambos trimestres, aunque aumenten los
-    ingresos.
-  - Cambios en la definición de EBITDA ajustado impiden una comparación consistente
-    y la compañía no facilita una conciliación suficiente.
-  horizon: largo
+  - La depreciación neta mensual por vehículo cae menos de 5% interanual o aumenta
+    en el segundo trimestre de 2027.
+  - La mejora se explica por cambios de definición o clasificación que impiden una
+    comparación comparable con el segundo trimestre de 2026.
+  horizon: medio
   id: H2-OPP-20261023-034
   opportunity_id: OPP-20261023-034
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-20'
-    expected: 2.0
+    deadline: '2027-08-15'
+    expected: 5.0
     met: null
-    metric: Mejora interanual del margen de EBITDA ajustado consolidado en cada uno
-      de dos trimestres consecutivos
-    prediction: El margen de EBITDA ajustado consolidado será al menos 2 puntos porcentuales
-      superior interanualmente en dos trimestres consecutivos publicados hasta 2027-11-20.
-      El margen se calculará como EBITDA ajustado dividido por ingresos, usando cifras
-      y definiciones divulgadas por la compañía para ambos periodos.
-    unit: puntos porcentuales
+    metric: Reducción interanual de depreciación neta mensual por vehículo
+    prediction: La depreciación neta mensual por vehículo reportada para el segundo
+      trimestre de 2027 será al menos 5% inferior a la del segundo trimestre de 2026.
+    unit: porcentaje mínimo
   priority: critical
   probability: 0.5
-  rationale: Una combinación favorable de tarifas, utilización y disciplina en la
-    adquisición y venta de vehículos podría aumentar el beneficio por unidad de ingresos.
-    Sin embargo, el contexto advierte que los costos de renovación y los valores residuales
-    pueden contrarrestar ese efecto; no hay datos suficientes para determinar el punto
-    de partida financiero.
-  review_trigger: Dejar de creerla ante la publicación de dos trimestres consecutivos
-    comparables en los que la expansión del margen sea inferior a 2 puntos porcentuales
-    interanuales, o ante la falta de datos conciliables al 2027-11-20.
+  rationale: La depreciación de los vehículos y su valor de reventa afectan directamente
+    la economía de la flota. La tesis identifica la estabilidad del valor residual
+    como condición clave, pero no aporta evidencia que confirme una estabilización.
+  review_trigger: Dejar de creerla al publicarse los resultados del segundo trimestre
+    de 2027 si la métrica comparable no mejora al menos 5% interanual.
   secondary_hypotheses:
   - H1-OPP-20261023-034
-  statement: La mejora operacional se traducirá en una expansión de la rentabilidad
-    ajustada, y no quedará absorbida por depreciación de vehículos, costos de flota
-    u otros gastos.
+  statement: Una mejora de la gestión de flota reducirá la depreciación por vehículo
+    de Avis, limitando la sensibilidad de sus resultados a los valores residuales.
   status: ACTIVE
   ticker: CAR
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total de CAR supera al del S&P 500 por menos de 10 puntos
-      porcentuales durante el periodo.
+  - condition: La razón EBITDA ajustado/gasto por intereses para 2027 es inferior
+      a 1,5 veces.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: CAR obtiene un rendimiento total inferior o igual al del S&P 500.
+  - condition: El EBITDA ajustado anual es negativo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: No es posible calcular rendimientos totales comparables por falta de
-      datos de precio ajustado.
+  - condition: La compañía no divulga datos que permitan calcular la razón de forma
+      consistente.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total de CAR supera al del S&P 500 por menos de 10 puntos porcentuales
-    durante el periodo.
-  - CAR obtiene un rendimiento total inferior o igual al del S&P 500.
-  - No es posible calcular rendimientos totales comparables por falta de datos de
-    precio ajustado.
+  - La razón EBITDA ajustado/gasto por intereses para 2027 es inferior a 1,5 veces.
+  - El EBITDA ajustado anual es negativo.
+  - La compañía no divulga datos que permitan calcular la razón de forma consistente.
   horizon: largo
   id: H3-OPP-20261023-034
   opportunity_id: OPP-20261023-034
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-20'
-    expected: 10.0
+    deadline: '2028-03-31'
+    expected: 1.5
     met: null
-    metric: Rendimiento total de CAR menos rendimiento total del S&P 500
-    prediction: Entre el cierre del 2026-11-20 y el cierre del 2027-11-20, el rendimiento
-      total de CAR, incluidos dividendos si los hubiera, superará en al menos 10 puntos
-      porcentuales el rendimiento total del S&P 500. Se usarán precios ajustados y
-      la misma fuente de datos para ambas series.
-    unit: puntos porcentuales
-  priority: important
+    metric: EBITDA ajustado dividido por gasto por intereses en 2027
+    prediction: Para el ejercicio terminado el 31 de diciembre de 2027, el EBITDA
+      ajustado anual dividido por el gasto por intereses anual será de al menos 1,5
+      veces, usando las definiciones comparables divulgadas por la compañía.
+    unit: veces mínimo
+  priority: critical
   probability: 0.5
-  rationale: Una mejora persistente de ingresos por día y márgenes puede reducir la
-    percepción de riesgo sobre la generación de beneficios. El contexto disponible
-    no permite verificar múltiplos, deuda ni valor intrínseco; por ello, la hipótesis
-    se limita a una predicción de rendimiento relativo y no afirma que exista infravaloración.
-  review_trigger: Dejar de creerla el 2027-11-20 si la ventaja de rendimiento total
-    de CAR frente al S&P 500 es inferior a 10 puntos porcentuales. Si H1 o H2 se falsifican
-    antes de esa fecha, reducir la convicción, pero evaluar la predicción de mercado
-    en su fecha objetivo.
+  rationale: La capacidad de financiar la flota y atender la deuda es una condición
+    explícita de la tesis. Una mejora de utilización, precios y depreciación debería
+    reflejarse en una mayor capacidad de cubrir el costo financiero.
+  review_trigger: Dejar de creerla al publicarse los resultados anuales de 2027 si
+    la cobertura es inferior a 1,5 veces o el EBITDA ajustado es negativo.
   secondary_hypotheses:
   - H1-OPP-20261023-034
   - H2-OPP-20261023-034
-  statement: Si la mejora operacional y de rentabilidad se confirma, el mercado reconocerá
-    una mejora en las expectativas de CAR y la acción superará al mercado, aunque
-    esto no demuestra por sí solo que esté infravalorada.
+  statement: Avis generará suficiente rentabilidad operativa para cubrir sus gastos
+    por intereses en el ejercicio 2027, aunque la recuperación no necesariamente justifique
+    por sí sola la cotización observada.
+  status: ACTIVE
+  ticker: CAR
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El precio de cierre del 30 de junio de 2027 es igual o superior a USD
+      141,50.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La acción cierra por encima de USD 136 en esa fecha y, antes de entonces,
+      la compañía publica resultados que muestran mejora interanual tanto en utilización
+      como en depreciación neta por vehículo; en ese caso, la hipótesis de corrección
+      por falta de confirmación operativa queda debilitada.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El precio de cierre del 30 de junio de 2027 es igual o superior a USD 141,50.
+  - La acción cierra por encima de USD 136 en esa fecha y, antes de entonces, la compañía
+    publica resultados que muestran mejora interanual tanto en utilización como en
+    depreciación neta por vehículo; en ese caso, la hipótesis de corrección por falta
+    de confirmación operativa queda debilitada.
+  horizon: medio
+  id: H4-OPP-20261023-034
+  opportunity_id: OPP-20261023-034
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-06-30'
+    expected: 136.0
+    met: null
+    metric: Precio de cierre de CAR
+    prediction: Al cierre del 30 de junio de 2027, el precio de la acción será inferior
+      a USD 136 por acción. Se usará el precio de cierre sin ajustar por dividendos
+      y se comparará con la referencia de USD 141,50 indicada para la fecha de corte.
+    unit: USD por acción, inferior a
+  priority: important
+  probability: 0.5
+  rationale: El precio de USD 141,50 informado para la fecha de corte supera el máximo
+    de USD 136 del rango de objetivos observado. Esa diferencia no constituye una
+    valoración independiente, pero hace verificable la hipótesis de que el mercado
+    descuenta una recuperación que aún debe confirmarse.
+  review_trigger: Dejar de creerla si el cierre del 30 de junio de 2027 es igual o
+    superior a USD 141,50; revisar antes si los resultados publicados verifican simultáneamente
+    una mejora interanual de utilización y depreciación por vehículo.
+  secondary_hypotheses:
+  - H1-OPP-20261023-034
+  - H2-OPP-20261023-034
+  statement: La cotización de CAR corregirá parte de la prima implícita frente al
+    rango de objetivos observado en la fecha de corte, salvo que nuevos resultados
+    demuestren una recuperación operativa suficientemente sólida.
   status: ACTIVE
   ticker: CAR
   version: 1

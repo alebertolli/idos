@@ -1,150 +1,147 @@
 ## 1. Visión General de la Compañía
 
-**Cardinal Health, Inc. (CAH)** es una compañía del sector sanitario que distribuye productos farmacéuticos y médicos y presta servicios a clientes del sistema de salud. Su cadena de valor incluye abastecimiento de productos de fabricantes, gestión de compras, almacenamiento y transporte de inventario, y soluciones para clientes.
+**Cardinal Health, Inc. (CAH)** es una compañía del sector sanitario dedicada a la distribución de productos farmacéuticos y médicos y a la prestación de servicios relacionados. Conecta a fabricantes con proveedores de atención sanitaria mediante actividades de abastecimiento, gestión de inventarios, almacenamiento y distribución. El material disponible identifica como clientes a hospitales, sistemas de salud, farmacias y centros de salud comunitarios.
 
-Los segmentos geográficos, la distribución de ingresos por región y el detalle de las operaciones internacionales no están especificados en la información disponible.
+La información proporcionada no especifica la distribución geográfica de los ingresos ni permite describir con precisión la exposición por país o región. La compañía opera en una cadena de suministro sanitaria esencial, pero sus actividades de distribución son de gran volumen y bajo margen.
 
-**Base de evidencia:** síntesis de los inputs de investigación DDD y AOIF, fechados o referidos al análisis del 21 de noviembre de 2026. El paquete no incluye enlaces ni URLs verificables; por ello, los datos numéricos y las evaluaciones siguientes deben considerarse **reportados por los inputs, pero pendientes de validación con fuentes primarias**.
+Compañías relacionadas del sector: [[ABBV]], [[ABT]], [[AMGN]], [[AZN]], [[BIIB]], [[BMY]], [[CVS]], [[DHR]], [[GILD]], [[GSK]], [[JNJ]], [[LLY]] y [[MDT]].
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-### Modelo de negocio
+### Modelo y fuentes de ingresos
 
-Cardinal Health genera ingresos principalmente mediante la distribución de productos y la prestación de servicios para el sector sanitario. Los productos y servicios descritos incluyen:
+El modelo de negocio incluye la compra y el abastecimiento de productos de fabricantes, la gestión de inventarios, el almacenamiento y la distribución a proveedores de atención sanitaria. Entre los productos y servicios descritos se encuentran:
 
 - Distribución de medicamentos de marca, genéricos, especializados y de venta libre.
-- Servicios para fabricantes farmacéuticos y proveedores de atención sanitaria.
-- Abastecimiento y distribución para hospitales, sistemas de salud y farmacias.
+- Servicios para fabricantes farmacéuticos y proveedores de salud, incluidos servicios de farmacia y soluciones para el sector médico.
 
-### Drivers de ingresos
-
-La información disponible identifica las actividades comerciales, pero no desglosa los ingresos por segmento, producto, cliente o geografía. Por tanto, no permite determinar qué actividad explica el crecimiento ni medir su contribución a la rentabilidad.
+Los ingresos pueden depender de volúmenes distribuidos, precios, mezcla de productos y servicios, así como de adquisiciones. La evidencia disponible no desglosa cuánto aporta cada factor ni el crecimiento por segmento.
 
 ### Posición competitiva y moat
 
-AOIF caracteriza a Cardinal Health como un **líder** y califica su moat como **estrecho**. La posible ventaja competitiva se atribuye a la escala de distribución, las relaciones con proveedores y clientes, la infraestructura logística y la integración en procesos de compra y suministro. Estas conclusiones son evaluaciones del análisis suministrado, no hechos respaldados aquí con datos comparativos de cuota o retornos sobre capital.
+El análisis de investigación califica la posición competitiva como de **liderazgo** y el moat como **estrecho**. Las ventajas potenciales señaladas son la escala logística, la infraestructura de distribución y las relaciones con fabricantes y proveedores. La distribución sanitaria es esencial, pero la competencia, los costes logísticos y el poder de negociación de clientes y fabricantes limitan la capacidad de sostener márgenes elevados.
 
-La industria descrita depende de escala, fiabilidad logística, cumplimiento normativo y gestión de inventarios. También está expuesta a la presión competitiva y a condiciones comerciales que pueden afectar una actividad de margen reducido. No hay información suficiente para comparar directamente a CAH con otras compañías ni para confirmar cuotas de mercado. Entre las compañías del sector incluidas en la wiki se encuentran [[CVS]], [[ABT]], [[DHR]] y [[MDT]]; su inclusión como compañías relacionadas **no implica que sean competidores directos en todas las líneas de negocio**.
+La información disponible no proporciona datos comparativos por competidor ni permite cuantificar la ventaja de escala frente a otras compañías. [[CVS]] es una compañía relacionada en el sector sanitario, pero el material no establece una comparación competitiva directa.
 
 ## 3. Perfil Financiero
 
-Las métricas siguientes proceden del input DDD. No se proporcionaron URLs ni estados financieros para verificarlas de forma independiente.
-
-| Métrica | Dato reportado | Fecha o período | Observaciones |
+| Métrica | Valor reportado | Fecha o alcance | Observaciones |
 |---|---:|---|---|
-| Flujo de caja libre (FCF) | USD 4.901 millones | TTM al 30-09-2026 | No se aporta desglose ni conciliación con estados financieros. |
-| Margen bruto | 3,9% | TTM al 30-09-2026 | El input también reporta 3,84% para FY 2026. |
-| Margen bruto | 3,84% | FY 2026 | Reportado como superior al 3,67% de FY 2025; no se explica la variación. |
-| Margen bruto | 3,67% | FY 2025 | Base de comparación indicada en DDD. |
-| Current ratio | 0,88 | 30-09-2026 | El paquete señala que no está por debajo del umbral configurado de 0,5. |
+| Ingresos | USD 254.248 millones | FY 2026 | Frente a USD 222.578 millones en FY 2025, según el paquete DDD. |
+| Crecimiento de ingresos | 10,01% | Periodo no especificado en el resumen AOIF | No se proporciona la serie ni el cálculo para reconciliar esta cifra con el crecimiento interanual de ingresos fiscales. |
+| Margen operativo | 1,33% | Periodo no especificado en el resumen AOIF | Consistente con un perfil de distribución de margen reducido, aunque falta detalle por segmento. |
+| ROIC | 19,36% | Periodo no especificado en el resumen AOIF | No se aportan metodología, serie histórica ni datos de reinversión para evaluar su sostenibilidad. |
+| Flujo de caja libre (FCF) | USD 4.901 millones | TTM al 2026-09-30 | Cifra reportada en DDD; no se aportan componentes ni conciliación con estados financieros. |
+| Margen bruto | 3,9% | TTM; fecha asociada al paquete DDD | La evidencia lo menciona como parte del análisis, sin aportar una serie histórica. |
+| Deuda total | USD 8.815 millones | Al 2026-09-30 | Cifra reportada en DDD. |
+| EBITDA | USD 4.390 millones | Al 2026-09-30 | Cifra reportada en DDD. |
+| Current ratio | 0,88x | Al 2026-09-30 | Superior al umbral de alerta configurado de 0,5x; por sí solo no determina la liquidez global. |
+| Crecimiento de FCF | No disponible | — | No se pudo validar una tasa comparable con las fuentes incluidas. |
+| Dilución de acciones | No disponible | — | No se proporcionó una serie validable de acciones diluidas. |
 
-**Limitaciones y datos no disponibles**
-
-- El crecimiento de ingresos a tres años no pudo calcularse con fuentes verificables.
-- El crecimiento del FCF no pudo calcularse con una serie comparable validada.
-- No se aportan ingresos por segmento, beneficio operativo, beneficio neto, deuda, vencimientos, ROIC ni rentabilidad incremental de la reinversión.
-- La conversión de beneficios en FCF no puede evaluarse con la información disponible.
-- La dilución interanual no es evaluable porque falta una serie comparable de acciones.
+El paquete DDD informa crecimiento de ingresos y FCF, pero no demuestra que el crecimiento de ingresos haya causado un aumento del FCF. Tampoco permite evaluar la conversión de beneficios en caja a lo largo del tiempo, las necesidades de capital de trabajo o la rentabilidad incremental del capital. Los indicadores de AOIF carecen de una fecha de referencia explícita en el resumen suministrado.
 
 ## 4. Management y Gobierno Corporativo
 
-El análisis AOIF califica la calidad del management como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **débil**. Son valoraciones cualitativas del input, sin evidencia detallada sobre remuneración, tenencia accionaria, transacciones de insiders o resultados de decisiones de capital.
+La información disponible es insuficiente para evaluar de forma concluyente la calidad del liderazgo o el gobierno corporativo.
 
-No se proporcionaron nombres de ejecutivos, composición del consejo, independencia de sus miembros, estructura de comités ni métricas de incentivos. Por tanto, no es posible realizar una evaluación independiente de liderazgo o gobierno corporativo.
+- **Calidad de la dirección:** calificada como “regular” en AOIF, pero sin evidencia específica sobre ejecución, trayectoria o cumplimiento de objetivos.
+- **Asignación de capital:** calificada como “neutral”; no se aportan datos de adquisiciones, recompras, dividendos, inversiones o retornos asociados.
+- **Alineamiento de insiders:** calificado como “débil” en AOIF. No se proporcionan datos de propiedad accionaria, compras o ventas de insiders.
+- **Board:** no se incluye información sobre composición, independencia, competencias o estructura de comités.
+- **Incentivos:** no se aporta información sobre remuneración, métricas de desempeño ni vínculo entre compensación y creación de valor.
+
+Estas calificaciones deben tratarse como evaluaciones preliminares, no como conclusiones verificadas.
 
 ## 5. Tesis de Inversión
 
-### Caso potencialmente alcista
+La tesis a investigar es si Cardinal Health puede sostener el crecimiento de ingresos y convertirlo en FCF, manteniendo una rentabilidad adecuada sobre el capital invertido.
 
-- Cardinal Health opera una red de distribución y servicios integrados para clientes sanitarios. La escala, las relaciones con fabricantes y clientes y la infraestructura logística **podrían** contribuir a sostener su posición competitiva, aunque el alcance y la durabilidad de esa ventaja no están cuantificados.
-- DDD reporta FCF de USD 4.901 millones TTM al 30 de septiembre de 2026. Si el dato se verifica y resulta sostenible, la generación de caja sería un aspecto favorable para analizar.
-- El margen bruto reportado aumentó de 3,67% en FY 2025 a 3,84% en FY 2026. El input también reporta 3,9% TTM al 30 de septiembre de 2026. La causa, comparabilidad y sostenibilidad de la mejora no están establecidas.
+**Elementos que podrían respaldar el caso alcista:**
 
-### Estado de la tesis
+1. **Crecimiento de ingresos reportado.** Los ingresos FY 2026 fueron USD 254.248 millones, frente a USD 222.578 millones en FY 2025. El dato muestra expansión de ventas, pero la información disponible no identifica su composición entre volumen, precios, mezcla de productos o adquisiciones. [Paquete DDD, FY 2025–FY 2026]
+2. **FCF reportado.** El FCF TTM fue USD 4.901 millones al 2026-09-30. La continuidad de esta generación de caja sería relevante para evaluar la capacidad de financiar operaciones, inversiones y obligaciones. [Paquete DDD, TTM al 2026-09-30]
+3. **Posición en una cadena de suministro esencial.** La escala logística, la infraestructura de distribución y las relaciones con fabricantes y proveedores se describen como ventajas potenciales. [Análisis AOIF, sin fecha especificada en el material]
+4. **ROIC reportado de 19,36%.** Podría ser favorable si se confirma con una metodología consistente y si el crecimiento futuro no exige reinversiones que reduzcan el retorno incremental. [Análisis AOIF, periodo no especificado]
 
-La oportunidad se clasifica como **investigación fundamental requerida; oportunidad no validada**. La escala del negocio y los datos reportados de FCF y margen bruto justifican continuar la investigación, pero no bastan para concluir que existe una ventaja competitiva duradera o una valoración atractiva.
-
-**Evidencia:** inputs de investigación DDD y AOIF, con datos financieros referidos al 30 de septiembre de 2026 y al FY 2025–2026; no se incluyeron fuentes primarias enlazadas.
+La evidencia no basta para concluir que la compañía tenga una oportunidad atractiva a la valoración actual. El paquete DDD clasifica la oportunidad como investigación requerida y considera inconclusa la calidad del negocio para fines de valoración.
 
 ## 6. Riesgos y Contra-Tesis
 
-### Riesgos principales
+### Caso bajista y riesgos principales
 
-1. **Márgenes reducidos y presión competitiva.** AOIF identifica presión sobre precios y exposición a costos logísticos y condiciones comerciales. Un margen bruto reducido puede hacer relevante cualquier cambio en la economía unitaria, aunque el paquete no cuantifica esa sensibilidad.
-2. **Responsabilidad legal.** AOIF señala como riesgo litigios o acuerdos relacionados con la distribución de opioides; lo califica de impacto alto y probabilidad media. No se proporcionan importes, estado de litigios ni calendario.
-3. **Liquidez corriente.** DDD reporta un current ratio de 0,88 al 30 de septiembre de 2026. El dato queda por encima del umbral de 0,5 usado en el análisis, pero no permite por sí solo evaluar necesidades de liquidez, vencimientos o acceso a financiación.
-4. **Sostenibilidad del FCF.** El FCF TTM reportado carece de serie comparable y de conciliación verificable; podría no representar la capacidad de generación de caja de largo plazo.
-5. **Riesgo de valoración.** Sin estados financieros detallados y supuestos operativos, no se puede calcular un valor intrínseco ni un margen de seguridad.
+- **Presión sobre márgenes.** AOIF identifica como riesgo de alto impacto y alta probabilidad la competencia, el poder de negociación de clientes y fabricantes y la naturaleza de bajo margen de la distribución.
+- **Riesgo operativo y de suministro.** Interrupciones de suministro, errores logísticos o fallos de entrega podrían afectar la continuidad del servicio. AOIF lo califica como de alto impacto y probabilidad media.
+- **Liquidez corriente ajustada.** El current ratio reportado fue 0,88x al 2026-09-30. Está por encima del umbral de 0,5x indicado en DDD, pero requiere análisis junto con vencimientos, capital de trabajo y acceso a financiación.
+- **Deuda y cobertura de intereses.** La deuda total reportada fue USD 8.815 millones y el EBITDA USD 4.390 millones al 2026-09-30. El material menciona preocupación por la cobertura de intereses, pero no proporciona el ratio ni los gastos financieros necesarios para evaluarla.
+- **Calidad del crecimiento y del FCF.** No se conoce qué parte del crecimiento depende de adquisiciones, precios o volúmenes, ni si el FCF es sostenible y comparable entre periodos.
+- **Rentabilidad de la reinversión.** Sin información sobre retornos incrementales, necesidades de capital y adquisiciones, no se puede determinar si el crecimiento crea valor.
+- **Dilución.** La variación interanual de acciones diluidas no está disponible.
 
-### Contra-tesis
+### Falsadores y señales de deterioro
 
-La escala y el FCF reportado no garantizan retornos atractivos si la competencia, los costos, las condiciones comerciales o los riesgos legales presionan la rentabilidad. El paquete no permite determinar si el aumento del margen bruto refleja una mejora estructural o un efecto temporal.
-
-### Falsadores y señales de revisión
-
-- Resultados posteriores comparables que contradigan la sostenibilidad del FCF TTM reportado.
-- Evidencia de deterioro persistente del margen bruto frente a los períodos reportados.
-- Datos segmentados que muestren retornos sobre capital débiles o una rentabilidad incremental insuficiente.
-- Información verificable que cambie materialmente la evaluación de obligaciones legales o liquidez.
+- Resultados comparables que muestren que el FCF TTM reportado no se sostiene.
+- Datos de retornos sobre capital o necesidades de reinversión que contradigan la hipótesis de crecimiento rentable.
+- Deterioro persistente del margen operativo o de la conversión de beneficios en caja.
+- Evidencia de que el crecimiento de ingresos dependa de factores no sostenibles, como adquisiciones sin retornos adecuados.
 
 ## 7. Catalizadores y Timeline
 
-| Catalizador | Fecha o ventana | Impacto potencial | Qué verificar |
+| Evento o catalizador | Fecha esperada | Qué observar | Impacto potencial |
 |---|---|---|---|
-| Próxima actualización de resultados y generación de caja | Próximo período de reporte; fecha no proporcionada | Confirmar o refutar la sostenibilidad del FCF reportado | FCF comparable, conciliación con estados financieros y evolución de capital de trabajo. |
-| Evolución del margen bruto | Próximos resultados comparables; fecha no proporcionada | Aclarar si continúa la mejora reportada o se revierte | Margen por segmento, composición de productos y explicación de cambios en precios y costos. |
-| Actualización de guía y perspectivas operativas | Fecha no proporcionada | Podría cambiar la lectura de crecimiento, rentabilidad y caja | Guía cuantificada, supuestos y consistencia con resultados realizados. |
-| Información sobre litigios relacionados con opioides | Sin fecha específica en los inputs | Podría afectar costos, pasivos y riesgo percibido | Estado de casos, acuerdos, pagos e impactos financieros divulgados. |
+| Próxima publicación de resultados comparables | No especificada en el material | FCF, márgenes, crecimiento por segmento, capital de trabajo y deuda. | Permitirá comprobar la continuidad de la generación de caja y la calidad del crecimiento. |
+| Evolución del FCF | Próximos periodos de reporte; fecha exacta no disponible | Comparación del FCF con el TTM de USD 4.901 millones al 2026-09-30. | Confirmación podría respaldar la tesis; deterioro sería un falsador. |
+| Evolución del crecimiento de ingresos | Próximos periodos de reporte; fecha exacta no disponible | Separación entre volumen, precios, mezcla y adquisiciones. | Ayudará a evaluar la sostenibilidad del crecimiento reportado. |
+| Desapalancamiento y cobertura de intereses | Sin fecha específica | Deuda, EBITDA, gasto por intereses y vencimientos. | Mejoras reducirían preocupaciones financieras; deterioros elevarían el riesgo. |
 
-DDD señala que resultados comparables y una actualización verificable de guía y generación de caja podrían cambiar la lectura de la compañía. No se aportan fechas concretas para estos eventos.
+Los catalizadores son condiciones a verificar mediante resultados futuros, no eventos con fechas confirmadas en la información suministrada.
 
 ## 8. Marco de Valoración
 
-### Estado de la valoración
+La información disponible no permite estimar con rigor un valor intrínseco. El paquete DDD concluye que no puede validarse un error de valoración porque no aporta un método de valoración propio. Además, faltan una serie verificable de FCF, supuestos de reinversión y retornos sobre capital.
 
-No se dispone de una estimación de valor intrínseco respaldada. AOIF indica que no puede estimarse el valor intrínseco con la información proporcionada y califica el margen de seguridad como **insuficiente**. DDD concluye que el error de valoración no está validado.
+### Referencias disponibles
 
-### Referencias de mercado reportadas
-
-| Referencia | Valor | Fecha |
+| Indicador | Valor reportado | Limitaciones |
 |---|---:|---|
-| Cotización reportada | USD 275,29 | 20-11-2026 |
-| Precio objetivo de consenso observado | USD 300,80 | Fecha del análisis: 21-11-2026 |
-| Rango de objetivos observado | USD 260–330 | Fecha del análisis: 21-11-2026 |
-| Escenario bajista | USD 260 | Horizonte indicado: 21-11-2027 |
-| Escenario alcista | USD 330 | Horizonte indicado: 21-11-2027 |
+| Precio de la acción | USD 265,27 | Cotización al 2026-12-01, según DDD. |
+| Variación del precio a 12 meses | +28,51% | Dato atribuido a yfinance en DDD; no implica que la acción esté infravalorada. |
+| Precio objetivo de consenso | USD 300,80 | Ancla observada, no valor intrínseco ni garantía. |
+| Rango de objetivos de analistas | USD 260–330 | Extremos usados como referencias de escenarios en DDD. |
+| PER | 34,35x | Reportado por AOIF; fecha y base de cálculo no especificadas. |
+| EV/EBITDA | 14,78x | Reportado por AOIF; fecha y base de cálculo no especificadas. |
+| FCF yield | 0% | Reportado por AOIF, pero sin metodología, precio de referencia ni periodo verificable; no debe interpretarse como una estimación validada. |
 
-Los escenarios de USD 260 y USD 330 se anclan en los extremos del rango de objetivos de analistas reportado; **no son valoraciones intrínsecas independientes**. El paquete no incluye metodología del consenso, estimaciones operativas detalladas ni valoración por múltiplos o flujo de caja.
+### Escenarios de referencia
 
-### Metodología para investigación posterior
+Para el horizonte 2027-12-02, DDD utiliza los extremos del rango de objetivos de analistas como anclas, no como resultados fundamentales calculados:
 
-Una valoración fundamentada requeriría, como mínimo:
+| Escenario | Precio objetivo | Interpretación |
+|---|---:|---|
+| Bajista | USD 260 | Extremo bajo del rango de objetivos disponible. |
+| Alcista | USD 330 | Extremo alto del rango de objetivos disponible. |
 
-- Proyecciones comparables de ingresos, márgenes, impuestos, capital de trabajo y gastos de capital.
-- FCF normalizado y conciliado con los estados financieros.
-- Deuda neta, costo de capital y supuestos de crecimiento terminal para un modelo de flujo de caja descontado.
-- Comparables pertinentes y múltiplos coherentes con la estructura de negocio y la rentabilidad.
-- Sensibilidades de margen, crecimiento, capital de trabajo y costo de capital.
-
-Hasta contar con esos datos, el rango de objetivos y la cotización son referencias observadas, no prueba de infravaloración o sobrevaloración.
+Estas cifras no constituyen una valoración propia. No se proporcionan probabilidades, supuestos de beneficios o caja, ni sensibilidades a crecimiento, márgenes, coste de capital o múltiplos. El consenso de USD 300,80 también debe tratarse únicamente como referencia observada.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cuáles son los ingresos, márgenes operativos y FCF por segmento, y cómo evolucionan en períodos comparables?
-2. ¿Cuál es el ROIC de la compañía y cuál es la rentabilidad incremental de la reinversión por segmento?
-3. ¿Qué cuota de mercado, tamaño de mercado direccionable y evolución de penetración sustentan el crecimiento?
-4. ¿Qué explica el aumento del margen bruto reportado entre FY 2025, FY 2026 y TTM al 30 de septiembre de 2026?
-5. ¿El FCF TTM de USD 4.901 millones es recurrente y cómo se concilia con el flujo de caja operativo y las necesidades de capital de trabajo?
-6. ¿Cuál es la estructura de deuda, el calendario de vencimientos y la disponibilidad de liquidez?
-7. ¿Cuál es la exposición cuantificada a litigios y acuerdos relacionados con la distribución de opioides?
-8. ¿Cómo se alinean los incentivos de la dirección con la rentabilidad a largo plazo, y cuál es la tenencia accionaria de insiders?
-9. ¿Qué fechas y supuestos respaldan el consenso de precio objetivo de USD 260–330?
-10. ¿Cuál es la serie comparable de acciones en circulación y la dilución interanual?
+1. ¿Qué impulsa el crecimiento por segmento y cuánto depende de adquisiciones, precios, volúmenes o cambios en la mezcla de productos?
+2. ¿Cómo han evolucionado los márgenes, los ingresos y el FCF en periodos comparables y bajo una metodología consistente?
+3. ¿Qué proporción del FCF depende de cambios en capital de trabajo y cuánto corresponde a generación recurrente?
+4. ¿Cuál es el retorno sobre capital por segmento y qué nivel de reinversión requiere el crecimiento?
+5. ¿El ROIC reportado de 19,36% es sostenible y comparable con el coste de capital? ¿Cómo se calculó?
+6. ¿Cuál es la cobertura de intereses, el calendario de vencimientos y la sensibilidad de la deuda a cambios en EBITDA o tipos de interés?
+7. ¿Qué exposición geográfica tiene la compañía y cómo se distribuyen ingresos, beneficios y activos entre regiones?
+8. ¿Cuál es la evolución de acciones diluidas, la propiedad de insiders y la remuneración del equipo directivo?
+9. ¿Qué rendimiento han generado las adquisiciones y otras decisiones de asignación de capital?
+10. ¿Qué metodología y supuestos respaldan las cifras de PER, EV/EBITDA y FCF yield reportadas por AOIF?
+11. ¿Qué datos comparables permiten evaluar la posición de Cardinal Health frente a otros distribuidores y compañías sanitarias, incluidas [[CVS]] y otras empresas del sector?
+12. ¿Puede sostenerse el FCF TTM de USD 4.901 millones en resultados posteriores al 2026-09-30?
 
-**Agenda prioritaria:** obtener estados financieros y presentaciones verificables; reconstruir series comparables de ingresos, márgenes y FCF; analizar resultados por segmento y retornos sobre capital; y verificar precio, deuda y supuestos antes de emitir una conclusión de valoración o decisión de inversión.
+**Estado de la investigación:** pendiente de evidencia adicional para confirmar la sostenibilidad del crecimiento, la calidad del FCF, la rentabilidad de la reinversión y la valoración.
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[ABBV|AbbVie Inc.]], [[ABT|Abbott Laboratories]], [[AMGN|Amgen Inc.]], [[AZN|AstraZeneca PLC]], [[BIIB|Biogen Inc.]], [[BMY|Bristol-Myers Squibb Company]], [[CVS|CVS Health Corporation]], [[DHR|Danaher Corporation]], [[GILD|Gilead Sciences, Inc.]], [[GSK|GSK plc]], [[JNJ|Johnson & Johnson]], [[LLY|Eli Lilly and Company]], [[MDT|Medtronic plc]], [[MRK|Merck & Co., Inc.]], [[NVS|Novartis AG]], [[TMO|Thermo Fisher Scientific Inc.]], [[UNH|UnitedHealth Group Incorporated]], [[VRTX|Vertex Pharmaceuticals Incorporated]]
+- **Same Sector**: [[ABBV|AbbVie Inc.]], [[ABT|Abbott Laboratories]], [[AMGN|Amgen Inc.]], [[AZN|AstraZeneca PLC]], [[BIIB|Biogen Inc.]], [[BMY|Bristol-Myers Squibb Company]], [[CVS|CVS Health Corporation]], [[DHR|Danaher Corporation]], [[GILD|Gilead Sciences, Inc.]], [[GSK|GSK plc]], [[JNJ|Johnson & Johnson]], [[LLY|Eli Lilly and Company]], [[MDT|Medtronic plc]], [[MRK|Merck & Co., Inc.]], [[NVS|Novartis AG]], [[PFE|Pfizer Inc.]], [[PHG|Koninklijke Philips N.V.]], [[TMO|Thermo Fisher Scientific Inc.]], [[UNH|UnitedHealth Group Incorporated]], [[VRTX|Vertex Pharmaceuticals Incorporated]]

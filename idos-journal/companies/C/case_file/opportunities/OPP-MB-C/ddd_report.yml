@@ -1,77 +1,110 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - La amplitud de segmentos podría diversificar las fuentes de negocio, pero el paquete
-    no permite medir el efecto ni su calidad económica.
-  - El crecimiento de ingresos entre FY 2025 y TTM 2026 no demuestra por sí solo crecimiento
-    orgánico o sostenible.
-  - 'Ingresos: USD 83.299 millones TTM terminado el 2026-09-30; fuente StockAnalysis,
-    estados financieros.'
-  - 'Beneficio neto: USD 17.859 millones TTM terminado el 2026-09-30; fuente StockAnalysis,
-    estados financieros.'
-  - La cotización reportada fue USD 122,64 al 2026-10-30; fuente Yahoo Finance.
+  - La amplitud del modelo de negocio no demuestra por sí sola una ventaja competitiva,
+    crecimiento rentable ni retornos atractivos sobre capital.
+  - La diferencia entre cotización y objetivos de analistas no basta para concluir
+    que exista un error de valoración.
+  - 'Ingresos TTM reportados de 83,299 y utilidad neta TTM de 17,859, con período
+    terminado el 2026-09-30; fuente: https://stockanalysis.com/stocks/c/financials/.'
+  - 'FCF TTM reportado de -1,724, con período terminado el 2026-09-30; fuente: https://stockanalysis.com/stocks/c/financials/.'
+  - 'Cotización de USD 119.17 al 2026-12-01 y rango de objetivos de analistas de USD
+    127–170 observado el 2026-12-02; fuentes: https://finance.yahoo.com/quote/C/ y
+    https://stockanalysis.com/stocks/c/forecast/.'
   preguntas_abiertas:
-  - ¿Cuáles son los retornos sobre capital y la rentabilidad ajustada por riesgo por
-    segmento?
-  - ¿Qué necesidades de capital regulatorio, calidad de activos y distribución de
-    capital condicionan la reinversión?
-  - ¿Qué datos sustentan los objetivos de analistas y cómo se comparan con las expectativas
-    incorporadas en el precio?
-catalizadores_previos: &id001 []
+  - ¿Qué muestran los reportes primarios sobre retornos sobre capital, capital regulatorio,
+    calidad de activos, costos y asignación de capital?
+  - ¿Cómo se define el FCF del proveedor para esta entidad y qué medida comparable
+    refleja mejor su generación económica?
+  - ¿Cuáles son la cuota, penetración y posición competitiva de cada segmento, y cómo
+    han evolucionado?
+  - ¿Qué evolución muestran las acciones diluidas y las expectativas de resultados
+    en períodos comparables?
+catalizadores_previos: &id001
+- descripcion: ''
+  generated_at: '2026-11-20T11:19:05.207593-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-C
+  probabilidad_anterior: null
+- descripcion: ''
+  generated_at: '2026-11-20T11:19:05.207593-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-C
+  probabilidad_anterior: null
 clasificacion_oportunidad:
-  categoria: Investigación requerida; evidencia insuficiente para validar una tesis
-    de crecimiento tipo multibagger.
-  justificacion: El paquete documenta crecimiento de ingresos, beneficio neto y una
-    cotización, pero no permite validar retornos sobre capital, ventaja competitiva
-    ni una trayectoria de reinversión.
+  categoria: Investigación requerida
+  justificacion: El paquete asigna a C el perfil MULTIBAGGERS y una prioridad de investigación
+    de 67.11; esa clasificación no demuestra por sí sola una oportunidad de inversión.
 comparativa_catalizadores: []
 dominio_business_quality:
-  analisis: El resumen describe una franquicia diversificada con cinco segmentos,
-    incluidos servicios de tesorería y comercio para clientes institucionales. No
-    hay evidencia suficiente en el paquete sobre retornos sobre capital, calidad de
-    activos, ventaja competitiva, penetración de mercado ni eficacia de la asignación
-    de capital; tampoco se aportan datos para evaluar management.
+  analisis: El modelo descrito abarca servicios financieros para consumidores, empresas,
+    gobiernos e instituciones y cinco segmentos. Sin datos de cuota, costos, retornos
+    sobre capital, retención o ventaja frente a competidores, no se puede confirmar
+    ni cuantificar una ventaja competitiva; tampoco se puede evaluar adecuadamente
+    la calidad de reinversión o gestión.
   rating: No concluyente
 dominio_catalizadores:
-- catalizador: El consenso de analistas reporta un rango objetivo de USD 127–170 al
-    2026-11-20; es una referencia observada, no un catalizador operativo validado.
-  fuente: StockAnalysis, 2026-11-20.
-- catalizador: Los ingresos reportados aumentaron de USD 75.716 millones en FY 2025
-    a USD 83.299 millones TTM terminado el 2026-09-30; el paquete no desglosa los
-    motores del cambio.
-  fuente: StockAnalysis, estados financieros, períodos indicados.
+- base_evidencia: StockAnalysis informa ingresos TTM de 83,299 y utilidad neta TTM
+    de 17,859, ambos con cierre 2026-09-30.
+  catalizador: Validación de crecimiento de ingresos y rentabilidad en próximos períodos
+    reportados.
+  hito: Contrastar ingresos y utilidad neta posteriores al período TTM terminado el
+    2026-09-30 con la serie histórica disponible.
+- base_evidencia: El FCF reportado es negativo para TTM terminado el 2026-09-30 y
+    para FY 2025.
+  catalizador: Mayor claridad sobre conversión de efectivo y significado del FCF reportado.
+  hito: Verificar definición, comparabilidad y evolución del FCF en reportes financieros
+    posteriores.
+- base_evidencia: El paquete proporciona cotización del 2026-12-01 y consenso de objetivos
+    observado el 2026-12-02.
+  catalizador: Evolución de expectativas de mercado.
+  hito: Comparar futuras cotizaciones y objetivos de analistas con las referencias
+    observadas en diciembre de 2026.
 dominio_esg_supply_chain: {}
 dominio_financial_health: {}
 dominio_growth: {}
 dominio_management: {}
 dominio_riesgos:
-- fuente: Resumen financiero; campos financieros suministrados al 2026-09-30.
-  riesgo: La evidencia del paquete no permite estimar retornos sobre capital ni evaluar
-    la rentabilidad por segmento.
-- fuente: StockAnalysis, estados financieros e indicadores, período TTM terminado
+- evidencia: StockAnalysis reporta EBIT y EBITDA como n/a para el período TTM terminado
     el 2026-09-30.
-  riesgo: Las medidas de FCF y los datos contables agregados no bastan para evaluar
-    generación de caja económica en una entidad bancaria.
-- fuente: Paquete de investigación y resumen financiero suministrados.
-  riesgo: No se aportan datos verificables sobre cuota de mercado, penetración, ventajas
-    competitivas o erosión competitiva.
-- fuente: StockAnalysis, estadísticas financieras, período TTM terminado el 2026-09-30.
-  riesgo: Las series de deuda y caja no permiten derivar apalancamiento sobre EBITDA
-    porque EBITDA está reportado como n/a.
+  riesgo: 'Visibilidad limitada sobre retornos y eficiencia: el paquete no aporta
+    datos verificables de EBIT ni EBITDA y no permite calcular deuda neta/EBITDA.'
+- evidencia: StockAnalysis reporta FCF de -1,724 para TTM terminado el 2026-09-30
+    y -74,152 para FY 2025.
+  riesgo: FCF reportado negativo en TTM y ejercicios recientes; su interpretación
+    para una entidad bancaria requiere cautela y no equivale por sí sola a una medida
+    de solvencia.
+- evidencia: El resumen describe segmentos y servicios, pero no incluye métricas de
+    mercado o competencia.
+  riesgo: La evidencia no contiene cuotas de mercado, penetración, datos de clientes
+    ni medidas de diferenciación; no permite verificar el mercado direccionable o
+    la durabilidad del moat.
+- evidencia: Sólo se proporciona una observación de acciones en circulación y no se
+    suministran series de acciones diluidas ni medidas verificables de retornos sobre
+    capital.
+  riesgo: Los datos disponibles no bastan para evaluar asignación de capital, dilución
+    o retornos sobre capital de forma completa.
 error_mercado:
-  catalizador_cambio: Una actualización financiera verificable que permita evaluar
-    crecimiento por segmento, rentabilidad, capital regulatorio y retorno sobre capital
-    podría cambiar la evaluación.
-  conclusion_error_valoracion: No se valida un error de valoración; el consenso está
-    por encima de la cotización reportada, pero la diferencia no establece valor intrínseco.
-  consenso_actual: 'El consenso de analistas reportado es USD 150,60, con rango USD
-    127–170 al 2026-11-20; la cotización reportada fue USD 122,64 al 2026-10-30. Fuentes:
-    StockAnalysis y Yahoo Finance.'
-  hipotesis_contraria: La evidencia disponible no demuestra que el mercado esté subestimando
-    o sobrestimando de forma fundamental los beneficios futuros de Citigroup.
-  razonamiento: El paquete aporta objetivos de analistas, no sus fundamentos detallados
-    ni un método de valoración con inputs suficientes para contrastar el precio.
-generated_at: '2026-11-20T11:19:05.207593-03:00'
+  catalizador_cambio: La evidencia del paquete no identifica catalizadores corporativos
+    fechados; los próximos resultados o cambios de expectativas podrían ser relevantes,
+    pero son cuestiones por verificar.
+  conclusion_error_valoracion: No validado. El precio está por debajo del rango de
+    objetivos de analistas proporcionado, pero esa diferencia no prueba infravaloración
+    ni establece valor intrínseco.
+  consenso_actual: 'El consenso de analistas reportado es USD 150.57, con rango USD
+    127–170; la cotización observada fue USD 119.17 al 2026-12-01. Fuentes: StockAnalysis,
+    https://stockanalysis.com/stocks/c/forecast/; yfinance, https://finance.yahoo.com/quote/C/.'
+  hipotesis_contraria: 'La evidencia entregada no permite afirmar que el mercado esté
+    equivocado: no incluye estimaciones de beneficios, valoración fundamental ni expectativas
+    de consenso sobre resultados operativos.'
+  razonamiento: El precio observado y los objetivos son referencias de mercado, no
+    una estimación independiente de valor. La rentabilidad, el crecimiento y los retornos
+    sobre capital futuros no quedan establecidos por la información disponible.
+generated_at: '2026-12-02T07:55:26.365236-03:00'
 integridad_tesis: {}
 opinion_valoracion: ''
 opp_id: OPP-MB-C
@@ -106,7 +139,7 @@ prompt_inputs:
   insider_ownership: 0
   name: Citigroup Inc.
   operating_margin: 31.99
-  pe_ratio: 11.3
+  pe_ratio: 11.68
   products: ''
   revenue: 83300000000.0
   revenue_growth: 11.11
@@ -127,14 +160,10 @@ ratios_investigados:
 - formula: (FCF_t / FCF_t-1) - 1; requiere FCF comparable y positivo en ambos períodos
   inputs:
     fcf_history:
-    - period: TTM
-      period_end: '2026-09-30'
-      value: -1724
-    - period: FY 2025
-      period_end: '2025-12-31'
-      value: -74152
-  limitations: No se cumplen los requisitos de FCF positivo en ambos períodos; además,
-    TTM y año fiscal no son períodos comparables.
+      FY_2025: -74152
+      TTM_2026-09-30: -1724
+  limitations: 'No se puede calcular según la definición configurada: ambos FCF son
+    negativos y TTM y FY no son períodos comparables.'
   metric: fcf_growth_pct
   period_end: '2026-09-30'
   sources:
@@ -155,15 +184,13 @@ ratios_investigados:
   value: null
 - formula: (total_debt - cash_and_equivalents) / EBITDA
   inputs:
-    cash_and_investments_history:
-      Current: 1172846
-      period_end: '2026-09-30'
-    ebitda: n/a
+    net_cash_history:
+      Current_2026-09-30: 283943
     total_debt_history:
-      Current: 888903
-      period_end: '2026-09-30'
-  limitations: EBITDA está reportado como n/a; no puede calcularse el denominador
-    ni el ratio.
+      Current_2026-09-30: 888903
+  limitations: EBITDA figura como n/a para TTM terminado el 2026-09-30; por tanto
+    falta un denominador verificable para el ratio. La fuente reporta además net cash,
+    pero no proporciona EBITDA utilizable.
   metric: net_debt_ebitda
   period_end: '2026-09-30'
   sources:
@@ -177,9 +204,9 @@ ratios_investigados:
 - formula: (diluted_shares_t / diluted_shares_t-1) - 1
   inputs:
     shares_outstanding: 1660000000
-  limitations: El paquete aporta una observación de acciones en circulación, pero
-    no una serie comparable del período anterior ni acciones diluidas para calcular
-    variación interanual.
+  limitations: Sólo hay una observación de acciones en circulación para TTM terminado
+    el 2026-09-30; faltan acciones diluidas o una observación comparable del período
+    anterior.
   metric: dilution_yoy_pct
   period_end: '2026-09-30'
   sources:
@@ -219,7 +246,7 @@ ratios_investigados:
   unit: percent
   value: null
 research_input_snapshot:
-  analysis_as_of_date: '2026-11-20'
+  analysis_as_of_date: '2026-12-02'
   business_model: 'Citigroup Inc., a diversified financial service holding company,
     provides various financial products and services to consumers, corporations, governments,
     and institutions. It operates through five segments: Services, Markets, Banking,
@@ -246,13 +273,185 @@ research_input_snapshot:
     Inc. was founded in 1812 and is headquartered in New York, New York.'
   capital_allocation: N/A
   ceo_tenure: 0
-  current_price: 122.63999938964844
-  current_price_as_of_date: '2026-10-30'
+  current_price: 119.16999816894531
+  current_price_as_of_date: '2026-12-01'
   current_price_source: yfinance
   debt_maturity_profile: N/A
   debt_to_equity: 0.042
   excess_return_roic_wacc: null
-  existing_wiki: ''
+  existing_wiki: "## 1. Visión General de la Compañía\n\nCitigroup Inc. (ticker: **C**)\
+    \ es una holding financiera diversificada que opera en el sector de servicios\
+    \ financieros. Su actividad conecta depósitos, financiación mayorista y capital\
+    \ con productos financieros y capacidades tecnológicas para atender principalmente\
+    \ a corporaciones multinacionales, empresas e instituciones financieras.\n\nEl\
+    \ resumen disponible describe una franquicia con cinco segmentos, entre ellos\
+    \ servicios de tesorería y comercio. También identifica actividades de mercados,\
+    \ banca, tarjetas y gestión patrimonial. La información proporcionada no detalla\
+    \ la distribución geográfica de ingresos ni la contribución de cada segmento.\n\
+    \n**Estado de la evidencia:** la descripción del negocio está disponible, pero\
+    \ faltan estados financieros y desgloses por segmento verificables para evaluar\
+    \ su composición y evolución.  \n**Fuentes:** síntesis AOIF y DDD; datos financieros\
+    \ referidos a períodos terminados el 30 de septiembre de 2026 y fuentes citadas\
+    \ en la sección 3.\n\nCompañías del mismo sector incluidas en la wiki: [[AEG]],\
+    \ [[AIG]], [[AXP]], [[BSBR]] y [[BX]].\n\n## 2. Modelo de Negocio y Posición Competitiva\n\
+    \n### Actividades y fuentes de ingresos\n\nLa cadena de valor descrita comprende\
+    \ obtener depósitos, financiación mayorista y capital; desarrollar productos financieros\
+    \ y capacidades tecnológicas; y distribuirlos a clientes institucionales y empresariales.\
+    \ Entre los productos identificados están:\n\n- Gestión de tesorería, pagos, financiación\
+    \ de comercio y capital de trabajo.\n- Custodia y servicios de valores.\n- Servicios\
+    \ de mercados, banca, tarjetas y gestión patrimonial, según el resumen de la franquicia.\n\
+    \nLa amplitud de negocios podría diversificar las fuentes de actividad, pero los\
+    \ datos disponibles no permiten cuantificar esa diversificación ni sus efectos\
+    \ sobre la rentabilidad.\n\n### Posición competitiva y moat\n\nAOIF caracteriza\
+    \ a Citigroup como un **líder** competitivo y señala como posibles ventajas su\
+    \ escala global, las relaciones de larga duración con clientes corporativos e\
+    \ institucionales y su red internacional de pagos y servicios. El mismo análisis\
+    \ califica la amplitud del moat como **estrecha**. Estas evaluaciones son apreciaciones\
+    \ del análisis suministrado, no mediciones independientes de cuota de mercado\
+    \ o retornos.\n\nLa industria se describe como madura, intensamente regulada y\
+    \ competitiva. La actividad y los resultados pueden verse afectados por los tipos\
+    \ de interés, las condiciones económicas y la competencia de otras entidades financieras,\
+    \ incluidas [[AIG]], [[AXP]], [[BSBR]] y [[BX]]. El material no ofrece comparaciones\
+    \ cuantitativas con estos pares.\n\n## 3. Perfil Financiero\n\n| Métrica | Dato\
+    \ disponible | Interpretación y limitaciones |\n|---|---:|---|\n| Ingresos, FY\
+    \ 2025 | USD 75.716 millones | Dato reportado en los estados financieros citados\
+    \ por StockAnalysis. |\n| Ingresos, TTM terminado el 30-09-2026 | USD 83.299 millones\
+    \ | Superior a FY 2025, pero compara un año fiscal con un período móvil de doce\
+    \ meses; no demuestra por sí solo crecimiento orgánico o sostenible. |\n| Beneficio\
+    \ neto | No especificado en el paquete | No es posible analizar márgenes, normalización\
+    \ de beneficios ni tendencia. |\n| ROE, ROIC y retornos ajustados por riesgo |\
+    \ No disponibles | No se proporcionan datos suficientes para estimarlos de forma\
+    \ verificable. |\n| FCF y conversión de caja | No disponibles de forma comparable\
+    \ | El análisis señala que el flujo de caja libre convencional y el EBITDA no\
+    \ son métricas directamente adecuadas para evaluar una entidad bancaria. |\n|\
+    \ Deuda neta / EBITDA | No evaluable | EBITDA reportado como n/a; no debe interpretarse\
+    \ como un riesgo cuantificado. |\n| Dilución interanual | No evaluable | Falta\
+    \ una serie comparable de acciones diluidas o en circulación. |\n\n**Lectura de\
+    \ tendencia:** DDD informa un aumento de ingresos entre FY 2025 y TTM al 30 de\
+    \ septiembre de 2026. AOIF indica que no dispone de una serie histórica fechada\
+    \ suficiente para determinar la tendencia de ingresos; por tanto, la conclusión\
+    \ sobre crecimiento debe mantenerse limitada a esos dos datos reportados.\n\n\
+    No se proporcionan cifras suficientes para evaluar capital regulatorio, calidad\
+    \ de activos, liquidez, apalancamiento apropiado para un banco ni distribución\
+    \ de capital.\n\n**Fuentes:** StockAnalysis, estados financieros, períodos indicados;\
+    \ resumen financiero y campos suministrados con fecha de referencia 30-09-2026.\
+    \ Los cálculos de CAGR de ingresos a tres años y crecimiento de FCF se marcaron\
+    \ como no disponibles por falta de inputs comparables o verificables.\n\n## 4.\
+    \ Management y Gobierno Corporativo\n\nAOIF califica la calidad del management\
+    \ como **regular**, la asignación de capital como **neutral** y el alineamiento\
+    \ de insiders como **débil**. No se incluyen nombres, métricas de compensación,\
+    \ propiedad accionaria de insiders, composición del consejo, historial de votaciones\
+    \ ni datos que permitan verificar esas evaluaciones.\n\nEl análisis destaca la\
+    \ transformación organizativa y operativa, la ejecución de prioridades estratégicas,\
+    \ los controles internos y la remediación como factores relevantes para el seguimiento.\
+    \ Sin evidencia detallada de avances o resultados, no es posible emitir una valoración\
+    \ independiente sobre la ejecución del equipo directivo o la supervisión del consejo.\n\
+    \n## 5. Tesis de Inversión\n\n### Caso alcista — hipótesis a investigar\n\n- **Franquicia\
+    \ diversificada:** Citigroup ofrece actividades institucionales, de mercados,\
+    \ banca, tarjetas y gestión patrimonial, además de servicios de tesorería, pagos\
+    \ y custodia. En principio, la variedad podría reducir la dependencia de una sola\
+    \ fuente de ingresos; el efecto no está cuantificado en el material.\n- **Relaciones\
+    \ y escala:** la escala global, las relaciones de larga duración con clientes\
+    \ y la red de pagos y servicios son posibles fuentes de ventaja competitiva, según\
+    \ AOIF. Su impacto económico y su sostenibilidad no están demostrados con métricas\
+    \ de cuota, retención o retorno.\n- **Crecimiento observado de ingresos:** StockAnalysis\
+    \ reporta ingresos de USD 75.716 millones en FY 2025 y USD 83.299 millones en\
+    \ TTM terminado el 30-09-2026. Es una señal de crecimiento entre los períodos\
+    \ indicados, pero no permite inferir crecimiento orgánico ni rentabilidad incremental.\n\
+    - **Referencias de analistas:** al 20-11-2026, el consenso reportado por StockAnalysis\
+    \ era de USD 150,60, dentro de un rango de USD 127–170. Es una referencia de mercado,\
+    \ no una estimación de valor intrínseco validada por los datos disponibles.\n\n\
+    **Conclusión provisional:** la franquicia y el crecimiento reportado justifican\
+    \ investigación adicional, pero el paquete no permite validar una tesis de crecimiento\
+    \ compuesto de alta rentabilidad ni una oportunidad multibagger.\n\n## 6. Riesgos\
+    \ y Contra-Tesis\n\n- **Riesgo de crédito:** un deterioro económico, impagos de\
+    \ consumidores o empresas y concentraciones de exposición podrían afectar pérdidas\
+    \ crediticias y rentabilidad. AOIF califica el impacto como alto y la probabilidad\
+    \ como media.\n- **Regulación y capital:** exigencias de capital, cambios regulatorios,\
+    \ controles, sanciones y costes de cumplimiento pueden limitar retornos o distribución\
+    \ de capital. AOIF califica el impacto y la probabilidad como altos.\n- **Retornos\
+    \ no demostrados:** no hay datos de ROE, ROIC, retornos ajustados por riesgo o\
+    \ rentabilidad por segmento. El crecimiento de ingresos podría no traducirse en\
+    \ retornos atractivos.\n- **Calidad de activos, capital y liquidez:** el paquete\
+    \ no aporta métricas suficientes para evaluar resiliencia ante pérdidas o restricciones\
+    \ regulatorias.\n- **Transformación y controles:** la ejecución de cambios organizativos,\
+    \ operativos y de remediación es relevante, pero no se proporcionan hitos verificables.\n\
+    - **Lectura limitada de la cotización:** un consenso de analistas por encima de\
+    \ la cotización reportada no demuestra por sí mismo que exista un error de valoración;\
+    \ faltan fundamentos detallados y una metodología de valoración reproducible.\n\
+    \n**Falsadores de la tesis:**\n\n1. Estados financieros verificables que muestren\
+    \ que el crecimiento de ingresos no se traduce en rentabilidad o retornos sobre\
+    \ capital.\n2. Evidencia de deterioro material en calidad de activos, capital\
+    \ o liquidez que contradiga la resiliencia esperada de la franquicia.\n3. Datos\
+    \ por segmento que revelen rentabilidad persistentemente baja o deterioro de la\
+    \ economía de las actividades principales.\n4. Evidencia de que los costes de\
+    \ cumplimiento, la regulación o la ejecución operativa reducen de forma material\
+    \ los retornos disponibles para los accionistas.\n\n## 7. Catalizadores y Timeline\n\
+    \n| Fecha / horizonte | Evento o referencia | Impacto potencial | Evidencia y\
+    \ limitación |\n|---|---|---|---|\n| 30-09-2026 | Cierre del período TTM para\
+    \ los ingresos reportados de USD 83.299 millones | Permite evaluar crecimiento\
+    \ al compararlo con otros períodos comparables y con los resultados por segmento.\
+    \ | StockAnalysis, estados financieros. La comparación disponible con FY 2025\
+    \ no basta para identificar crecimiento orgánico o sostenible. |\n| 20-11-2026\
+    \ | Consenso de analistas: USD 150,60; rango USD 127–170 | Referencia observada\
+    \ que puede cambiar con resultados y expectativas. | StockAnalysis. No constituye\
+    \ un catalizador operativo ni una valoración independiente validada. |\n| 20-11-2027\
+    \ | Horizonte de los escenarios bajista y alcista proporcionados | Rango de referencia\
+    \ de USD 127–170, usando los extremos observados del rango de analistas. | Escenarios\
+    \ DDD basados en anclas de consenso; no incorporan un modelo fundamental verificable.\
+    \ |\n| Fecha no especificada | Actualización financiera verificable sobre ingresos\
+    \ y rentabilidad por segmento, capital regulatorio, calidad de activos y liquidez\
+    \ | Podría permitir validar o refutar la tesis de crecimiento y resiliencia. |\
+    \ Catalizador de información; no se aporta una fecha de publicación concreta.\
+    \ |\n| Fecha no especificada | Avances comprobables en transformación operativa,\
+    \ controles internos, remediación y cumplimiento | Podrían reducir incertidumbre\
+    \ de ejecución y de riesgo regulatorio. | AOIF señala estos temas para seguimiento,\
+    \ pero no proporciona hitos fechados. |\n\n## 8. Marco de Valoración\n\n**Valor\
+    \ intrínseco:** no estimable de forma verificable con la información disponible.\
+    \ El paquete no ofrece una cotización fechada completa junto con beneficios normalizados,\
+    \ retornos sobre capital, capital regulatorio y supuestos suficientes para construir\
+    \ una valoración fundamental.\n\nPara un banco diversificado, la investigación\
+    \ debería priorizar métodos basados en beneficios y patrimonio —por ejemplo, valoración\
+    \ relativa sobre beneficios y valor contable tangible, o un modelo de exceso de\
+    \ retornos—, acompañados de análisis de escenarios de crédito, capital y rentabilidad.\
+    \ El FCF convencional y EV/EBITDA no son métricas centrales apropiadas sin ajustes\
+    \ y justificación específicos para una entidad bancaria.\n\n| Elemento | Estado\
+    \ |\n|---|---|\n| Precio y fecha de cotización comparables | No disponibles de\
+    \ forma completa en los inputs resumidos. |\n| Beneficios normalizados y coste\
+    \ de capital | No proporcionados. |\n| ROE sostenible y valor contable tangible\
+    \ | No proporcionados. |\n| Capital regulatorio y distribución de capital | No\
+    \ proporcionados. |\n| Valor intrínseco y margen de seguridad | No estimables;\
+    \ AOIF califica el margen de seguridad como insuficiente. |\n| Escenario bajista\
+    \ | USD 127 al 20-11-2027, ancla baja del rango de objetivos de analistas observado\
+    \ al 20-11-2026. |\n| Escenario alcista | USD 170 al 20-11-2027, ancla alta del\
+    \ mismo rango observado. |\n\nLos valores de escenario son referencias derivadas\
+    \ de objetivos de analistas, no resultados calculados mediante una valoración\
+    \ fundamental propia. No se valida un error de valoración con los datos suministrados.\n\
+    \n## 9. Preguntas Abiertas y Agenda de Investigación\n\n1. ¿Cuáles son el ROE,\
+    \ los retornos sobre capital y la rentabilidad ajustada por riesgo de cada segmento?\n\
+    2. ¿Qué segmentos explican el aumento de ingresos entre FY 2025 y TTM al 30-09-2026,\
+    \ y cuánto corresponde a crecimiento orgánico, cambios de actividad u otros factores?\n\
+    3. ¿Cómo han evolucionado los márgenes, los gastos operativos y la eficiencia\
+    \ por segmento en períodos fiscales comparables?\n4. ¿Cuál es la calidad de los\
+    \ activos, la exposición por tipo de cliente y sector, y la sensibilidad de las\
+    \ pérdidas crediticias a distintos escenarios económicos?\n5. ¿Qué necesidades\
+    \ de capital regulatorio, liquidez y cumplimiento condicionan la reinversión,\
+    \ la recompra de acciones o los dividendos?\n6. ¿Qué evidencia verificable existe\
+    \ sobre la ejecución de la transformación operativa, la remediación y la mejora\
+    \ de controles?\n7. ¿Cómo se calculan y sostienen las evaluaciones de management,\
+    \ alineamiento de insiders y asignación de capital?\n8. ¿Cuál es la composición\
+    \ del consejo, qué experiencia relevante aporta y cómo supervisa riesgos y prioridades\
+    \ estratégicas?\n9. ¿Qué precio de cotización fechado, beneficios normalizados,\
+    \ valor contable tangible y supuestos de retorno permitirían estimar un valor\
+    \ intrínseco y un margen de seguridad?\n10. ¿Qué resultados comparables de [[AEG]],\
+    \ [[AIG]], [[AXP]], [[BSBR]] y [[BX]] permitirían situar a Citigroup frente a\
+    \ entidades con riesgos y modelos de negocio relacionados?\n\n**Estado general\
+    \ de investigación:** pendiente de evidencia financiera, regulatoria y de gobierno\
+    \ corporativo más completa. La información disponible no basta para validar una\
+    \ tesis de inversión ni para concluir que la cotización esté fundamentalmente\
+    \ infravalorada o sobrevalorada.\n\n---\n\n## Related Companies\n\n- **Same Sector**:\
+    \ [[AEG|Aegon Ltd.]], [[AIG|American International Group, Inc.]], [[AXP|American\
+    \ Express Company]], [[BSBR|Banco Santander (Brasil) S.A.]], [[BX|Blackstone Inc.]]"
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": null, "field_sources": {"analyst_consensus":
     ["stockanalysis.com"], "beta_5y": ["stockanalysis.com"], "capex_history": ["stockanalysis.com"],
@@ -285,7 +484,7 @@ research_input_snapshot:
     ["stockanalysis.com"], "shares_outstanding": ["stockanalysis.com"], "short_pct_of_float":
     ["stockanalysis.com"], "short_ratio": ["stockanalysis.com"], "total_debt_history":
     ["stockanalysis.com"], "volume_avg": ["stockanalysis.com"]}, "observations": {},
-    "observed_at": "2026-11-20T14:18:35.530216+00:00", "period_end": "2026-09-30",
+    "observed_at": "2026-12-02T10:54:58.675111+00:00", "period_end": "2026-09-30",
     "sources_used": ["stockanalysis.com"]}'
   geography: ''
   insider_ownership: 0
@@ -430,77 +629,91 @@ research_input_snapshot:
         unit: null
     validated_metric_observations: {}
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    170.0, "low": 127.0, "mean": 150.6, "median": 150.6, "observed_at": "2026-11-20T11:18:38.465474-03:00",
-    "sources": [{"as_of_date": "2026-11-20", "name": "stockanalysis", "observed_at":
-    "2026-11-20T11:18:38.465474-03:00", "observed_date": "2026-11-20", "target_price":
-    150.6, "url": "https://stockanalysis.com/stocks/c/forecast/"}, {"as_of_date":
-    "2026-11-20", "name": "yfinance", "observed_at": "2026-11-20T11:18:38.465474-03:00",
-    "observed_date": "2026-11-20", "target_price": 150.59525, "url": "https://finance.yahoo.com/quote/C/"}]},
-    "current_quote": {"as_of_date": "2026-10-30", "currency": "USD", "price": 122.63999938964844,
-    "sources": [{"as_of_date": "2026-10-30", "name": "yfinance", "url": "https://finance.yahoo.com/quote/C/"}]}}'
+    170.0, "low": 127.0, "mean": 150.57, "median": 150.57, "observed_at": "2026-12-02T07:55:01.667981-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T07:55:01.667981-03:00", "observed_date": "2026-12-02", "target_price":
+    150.57, "url": "https://stockanalysis.com/stocks/c/forecast/"}]}, "current_quote":
+    {"as_of_date": "2026-12-01", "currency": "USD", "price": 119.16999816894531, "sources":
+    [{"as_of_date": "2026-12-01", "name": "yfinance", "url": "https://finance.yahoo.com/quote/C/"}]}}'
   sector: Financial Services
   ticker: C
 research_trigger:
-  discovery_snapshot_hash: 9a57d8e1099fd3122de2d0638c60b92eb3538c9b70668d591785af0c05be85b1
+  discovery_snapshot_hash: 592825320b1eadc7a2d213d22b46bcdc4ca3dcebe87919dc1d23b5d9dbb9e492
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: 908428e0e6becf708b4fd1e50bb3b6c05120ed1ab8ec22e377ef7d0f0595e6cf
+    sha256: 38107beda3cc571482797a00854e88f3496cc13b65ea7373cf38c6e0d66f85e4
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   trigger_type: monthly
-  triggered_at: '2026-11-20T11:19:05.207593-03:00'
+  triggered_at: '2026-12-02T07:55:26.365236-03:00'
 resumen_ejecutivo: ''
 risk_flags:
-- assessment_note: Umbral configurado para revisión; no constituye decisión de inversión.
-  metric: net_debt_ebitda
-  observation: 'No evaluable: EBITDA reportado como n/a.'
-  threshold: net_debt_ebitda > 4.0x
-- assessment_note: Umbral configurado para revisión; no constituye decisión de inversión.
+- assessment_note: Observación para Assessment, no decisión de compra.
+  metric: current_ratio
+  observation: El proveedor reporta 0 para TTM terminado el 2026-09-30; métrica con
+    limitaciones de interpretación para una entidad financiera.
+  threshold: below 0.5
+- assessment_note: No se puede determinar si se supera el umbral.
   metric: dilution_yoy_pct
-  observation: 'No evaluable: falta serie de acciones diluidas o en circulación comparable.'
-  threshold: dilution_yoy_pct > 10%
-- assessment_note: Umbral configurado para revisión; no constituye decisión de inversión.
+  observation: 'No evaluable: falta serie de acciones diluidas comparable.'
+  threshold: above 10 percent
+- assessment_note: Observación para Assessment, no decisión de compra.
+  metric: interest_coverage
+  observation: El proveedor reporta 0 para TTM terminado el 2026-09-30; EBIT figura
+    n/a y no se valida el ratio.
+  threshold: below 2.0x
+- assessment_note: No se puede determinar si se supera el umbral.
+  metric: negative_fcf_runway_months
+  observation: 'No evaluable: no se suministran flujo de caja libre mensual ni una
+    base verificable para estimar runway.'
+  threshold: below 12 months
+- assessment_note: No se puede determinar si se supera el umbral.
+  metric: net_debt_ebitda
+  observation: 'No evaluable: EBITDA reportado como n/a para TTM terminado el 2026-09-30.'
+  threshold: above 4.0x
+- assessment_note: No se puede determinar si se supera el umbral.
   metric: share_count_cagr_3y_pct
-  observation: 'No evaluable: faltan observaciones históricas de acciones para calcular
-    CAGR.'
-  threshold: share_count_cagr_3y_pct > 5%
+  observation: 'No evaluable: falta una serie histórica de acciones comparable.'
+  threshold: above 5 percent
 scenario_analysis:
-  as_of_date: '2026-11-20'
+  as_of_date: '2026-12-02'
   currency: USD
-  horizon_date: '2027-11-20'
+  horizon_date: '2027-12-02'
   scenarios:
   - falsifiers:
-    - Un método de valoración verificable con inputs financieros fechados que sustente
-      un resultado inferior o superior al ancla.
+    - Un cambio verificable del rango de objetivos publicado invalidaría esta ancla
+      como referencia observada.
+    - Datos de valoración fundamental completos podrían justificar usar un método
+      distinto.
     id: BEAR
     key_assumptions:
-    - El extremo bajo del rango de analistas es una ancla comparable en USD, no una
-      valoración intrínseca propia.
-    - No se dispone de evidencia suficiente para justificar una desviación de esa
-      ancla mediante un método de valoración.
-    rationale: Ancla baja del rango de objetivos de analistas observado al 2026-11-20.
-      Se usa como resultado de escenario de menor referencia de mercado; la evidencia
-      no permite atribuirlo a un supuesto operativo específico.
+    - Se usa el extremo bajo del rango de analistas reportado como resultado de escenario.
+    - No se infiere que el precio objetivo vaya a alcanzarse ni que represente un
+      valor fundamental.
+    rationale: Ancla baja observada del rango de objetivos de analistas, no valoración
+      intrínseca propia. Representa el extremo inferior de las expectativas publicadas;
+      la evidencia no permite atribuirlo a un deterioro operativo específico.
     sources:
-    - as_of_date: '2026-11-20'
+    - as_of_date: '2026-12-02'
       name: StockAnalysis
       url: https://stockanalysis.com/stocks/c/forecast/
     target_price: 127
   - falsifiers:
-    - Un método de valoración verificable con inputs financieros fechados que sustente
-      un resultado inferior o superior al ancla.
+    - Un cambio verificable del rango de objetivos publicado invalidaría esta ancla
+      como referencia observada.
+    - Datos de valoración fundamental completos podrían justificar usar un método
+      distinto.
     id: BULL
     key_assumptions:
-    - El extremo alto del rango de analistas es una ancla comparable en USD, no una
-      valoración intrínseca propia.
-    - No se dispone de evidencia suficiente para justificar una desviación de esa
-      ancla mediante un método de valoración.
-    rationale: Ancla alta del rango de objetivos de analistas observado al 2026-11-20.
-      Se usa como resultado de escenario de mayor referencia de mercado; la evidencia
-      no permite atribuirlo a un supuesto operativo específico.
+    - Se usa el extremo alto del rango de analistas reportado como resultado de escenario.
+    - No se infiere que el precio objetivo vaya a alcanzarse ni que represente un
+      valor fundamental.
+    rationale: Ancla alta observada del rango de objetivos de analistas, no valoración
+      intrínseca propia. Representa el extremo superior de las expectativas publicadas;
+      el paquete no aporta supuestos operativos que permitan demostrar cómo se alcanzaría.
     sources:
-    - as_of_date: '2026-11-20'
+    - as_of_date: '2026-12-02'
       name: StockAnalysis
       url: https://stockanalysis.com/stocks/c/forecast/
     target_price: 170
@@ -508,35 +721,30 @@ scenario_analysis:
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 43
+score_general: 58
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-11-20T11:18:38.465474-03:00'
+  calculado_at: '2026-12-02T07:55:01.667981-03:00'
   fuentes:
-    stockanalysis: 150.6
-    yfinance: 150.59525
-  mediana: 150.6
-  n_fuentes: 2
-  promedio: 150.6
+    stockanalysis: 150.57
+  mediana: 150.57
+  n_fuentes: 1
+  promedio: 150.57
   source_references:
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-11-20T11:18:38.465474-03:00'
-    observed_date: '2026-11-20'
-    target_price: 150.6
+    observed_at: '2026-12-02T07:55:01.667981-03:00'
+    observed_date: '2026-12-02'
+    target_price: 150.57
     url: https://stockanalysis.com/stocks/c/forecast/
-  - as_of_date: '2026-11-20'
-    name: yfinance
-    observed_at: '2026-11-20T11:18:38.465474-03:00'
-    observed_date: '2026-11-20'
-    target_price: 150.59525
-    url: https://finance.yahoo.com/quote/C/
   target_high: 170.0
   target_low: 127.0
 tesis_inversion: Citigroup es una entidad financiera diversificada con cinco segmentos
-  descritos en el resumen financiero. Los ingresos TTM reportados al 2026-09-30 superan
-  los de FY 2025, pero la evidencia suministrada no basta para determinar si el crecimiento
-  es sostenible, si produce retornos atractivos sobre capital o si puede financiar
-  reinversión y distribuciones sin comprometer resiliencia.
+  descritos en el resumen; sus ingresos TTM reportados y su ingreso neto TTM son observaciones
+  verificables, pero el paquete no demuestra que exista un mecanismo de crecimiento
+  escalable, retornos sobre capital atractivos o una ventaja competitiva durable.
+  La tesis positiva requeriría validar crecimiento rentable y ejecución; la tesis
+  negativa se apoya en que la evidencia disponible no basta para confirmar esos elementos,
+  no en una afirmación de deterioro futuro.
 ticker: C
 version: '3.0'

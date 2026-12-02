@@ -1,150 +1,6 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento interanual de pasajeros en el primer semestre de 2027
-      es inferior al 5%.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La empresa no publica una cifra comparable de pasajeros para ambos
-      períodos antes de la fecha objetivo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El crecimiento interanual de pasajeros en el primer semestre de 2027 es inferior
-    al 5%.
-  - La empresa no publica una cifra comparable de pasajeros para ambos períodos antes
-    de la fecha objetivo.
-  horizon: corto
-  id: H1-OPP-MB-CAAP
-  opportunity_id: OPP-MB-CAAP
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-09-30'
-    expected: 5.0
-    met: null
-    metric: Crecimiento interanual de pasajeros en el primer semestre
-    prediction: El número total de pasajeros reportado por CAAP para el primer semestre
-      de 2027 será al menos un 5% superior al reportado para el primer semestre de
-      2026.
-    unit: '%'
-  priority: critical
-  probability: 0.5
-  rationale: Una cartera diversificada de aeropuertos puede beneficiarse de la recuperación
-    y expansión de la demanda de viajes. Un aumento sostenido de pasajeros elevaría
-    el uso de las concesiones y respaldaría la tesis de resiliencia operativa, aunque
-    no garantiza por sí solo mayores márgenes.
-  review_trigger: Dejar de creerla si el informe de tráfico del segundo trimestre
-    de 2027 muestra crecimiento interanual inferior al 5% para el primer semestre.
-  secondary_hypotheses: []
-  statement: El crecimiento de la actividad de las concesiones permitirá que CAAP
-    registre más pasajeros durante el primer semestre de 2027 que en el mismo período
-    de 2026.
-  status: ACTIVE
-  ticker: CAAP
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: La diferencia entre el flujo de efectivo de actividades operativas
-      y las adquisiciones de propiedad, planta y equipo del ejercicio 2027 es igual
-      o inferior a cero.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La información publicada no permite calcular esa diferencia con partidas
-      comparables.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - La diferencia entre el flujo de efectivo de actividades operativas y las adquisiciones
-    de propiedad, planta y equipo del ejercicio 2027 es igual o inferior a cero.
-  - La información publicada no permite calcular esa diferencia con partidas comparables.
-  horizon: medio
-  id: H2-OPP-MB-CAAP
-  opportunity_id: OPP-MB-CAAP
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-04-30'
-    expected: 0.0
-    met: null
-    metric: Flujo de caja libre del ejercicio 2027
-    prediction: Para el ejercicio terminado el 2027-12-31, el flujo de caja libre,
-      definido como flujo de efectivo de actividades operativas menos adquisiciones
-      de propiedad, planta y equipo, será mayor que cero.
-    unit: USD, estrictamente mayor que 0
-  priority: critical
-  probability: 0.5
-  rationale: La tesis sostiene que el flujo de caja libre está creciendo y que los
-    márgenes operativos son estables. Si los ingresos de concesión y la disciplina
-    de inversión compensan los costos operativos y el gasto de capital, la generación
-    de efectivo debería ser positiva; el endeudamiento elevado hace especialmente
-    importante verificarlo.
-  review_trigger: Dejar de creerla cuando los estados financieros auditados del ejercicio
-    2027 muestren flujo de caja libre igual o inferior a cero; la fecha límite de
-    evaluación es 2028-04-30.
-  secondary_hypotheses:
-  - H1-OPP-MB-CAAP
-  statement: CAAP generará flujo de caja libre positivo en el ejercicio 2027, lo que
-    respaldaría que el crecimiento operativo se convierte en efectivo disponible después
-    de inversiones.
-  status: ACTIVE
-  ticker: CAAP
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: La reducción de deuda neta/EBITDA respecto de la última cifra comparable
-      divulgada antes del 2026-11-20 es inferior a 0,2 veces.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La empresa no divulga datos suficientes para calcular deuda neta y
-      EBITDA con definiciones comparables.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - La reducción de deuda neta/EBITDA respecto de la última cifra comparable divulgada
-    antes del 2026-11-20 es inferior a 0,2 veces.
-  - La empresa no divulga datos suficientes para calcular deuda neta y EBITDA con
-    definiciones comparables.
-  horizon: medio
-  id: H3-OPP-MB-CAAP
-  opportunity_id: OPP-MB-CAAP
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-04-30'
-    expected: 0.2
-    met: null
-    metric: Reducción de deuda neta/EBITDA frente a la última cifra comparable divulgada
-      antes del 2026-11-20
-    prediction: La razón deuda neta/EBITDA reportada para el cierre de 2027 será al
-      menos 0,2 veces menor que la última razón comparable divulgada por CAAP a la
-      fecha de corte de 2026-11-20.
-    unit: veces, como mínimo
-  priority: important
-  probability: 0.5
-  rationale: Si CAAP convierte el flujo de caja operativo en efectivo y mantiene bajo
-    control la inversión, podrá destinar recursos a reducir deuda o limitar su crecimiento
-    frente al EBITDA. La predicción evalúa el apalancamiento relativo, no presupone
-    un nivel absoluto de deuda que no está especificado en el contexto.
-  review_trigger: Dejar de creerla si los resultados anuales de 2027 muestran una
-    reducción inferior a 0,2 veces o un aumento de la razón respecto de la cifra de
-    referencia; evaluar a más tardar el 2028-04-30.
-  secondary_hypotheses:
-  - H2-OPP-MB-CAAP
-  statement: La reducción de deuda neta en relación con la capacidad de generación
-    de EBITDA será verificable al cierre de 2027, aunque la deuda elevada siga siendo
-    un riesgo.
-  status: ACTIVE
-  ticker: CAAP
-  version: 1
-- confidence: 0.0
-  falsification:
   - condition: El precio de cierre del 2027-11-20 es inferior a 27,46 USD.
     metric: ''
     threshold: 0.0
@@ -190,6 +46,157 @@ hypotheses:
   - H3-OPP-MB-CAAP
   statement: El mercado revalorizará las acciones de CAAP al alza si los resultados
     y la reducción de riesgos financieros respaldan el valor de sus concesiones.
+  status: ACTIVE
+  ticker: CAAP
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El crecimiento interanual del tráfico agregado comparable en 2027 es
+      inferior al 5%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La compañía no publica datos suficientes para calcular una comparación
+      comparable entre 2027 y 2026 antes de la fecha objetivo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El crecimiento interanual del tráfico agregado comparable en 2027 es inferior
+    al 5%.
+  - La compañía no publica datos suficientes para calcular una comparación comparable
+    entre 2027 y 2026 antes de la fecha objetivo.
+  horizon: medio
+  id: H1-OPP-MB-CAAP
+  opportunity_id: OPP-MB-CAAP
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-04-30'
+    expected: 5.0
+    met: null
+    metric: Crecimiento interanual del tráfico agregado comparable de pasajeros en
+      2027
+    prediction: En el ejercicio 2027, el tráfico agregado de pasajeros reportado por
+      CAAP aumentará al menos un 5% frente a 2026, comparando los mismos aeropuertos
+      y la misma definición de tráfico cuando la compañía publique la información
+      anual.
+    unit: porcentaje mínimo
+  priority: important
+  probability: 0.5
+  rationale: CAAP opera una cartera de 52 aeropuertos en varias regiones, lo que puede
+    diversificar la exposición a mercados individuales. Sin embargo, el contexto no
+    aporta cifras de tráfico ni proyecciones; por ello, esta hipótesis plantea un
+    umbral verificable, no una extrapolación de datos no suministrados.
+  review_trigger: Dejar de creerla si la publicación anual de 2027 muestra crecimiento
+    comparable inferior al 5%, o si antes del 2028-04-30 CAAP informa una caída interanual
+    del tráfico agregado durante dos trimestres consecutivos.
+  secondary_hypotheses: []
+  statement: El tráfico agregado de pasajeros de los aeropuertos operados por CAAP
+    crecerá durante 2027, señal de que la demanda de viajes sostendrá el negocio concesionado.
+  status: ACTIVE
+  ticker: CAAP
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El FCF de 2027 es igual o inferior a cero.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La deuda neta al cierre de 2027 no disminuye al menos un 5% frente
+      al cierre de 2026.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La comparación depende de cambios de definición o perímetro que impiden
+      verificar una reducción comparable.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El FCF de 2027 es igual o inferior a cero.
+  - La deuda neta al cierre de 2027 no disminuye al menos un 5% frente al cierre de
+    2026.
+  - La comparación depende de cambios de definición o perímetro que impiden verificar
+    una reducción comparable.
+  horizon: medio
+  id: H2-OPP-MB-CAAP
+  opportunity_id: OPP-MB-CAAP
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-04-30'
+    expected: 5.0
+    met: null
+    metric: Reducción de deuda neta al cierre de 2027 frente al cierre de 2026
+    prediction: Para el ejercicio 2027, CAAP reportará FCF positivo y deuda neta al
+      cierre al menos un 5% inferior a la del cierre de 2026, usando en ambos periodos
+      la misma definición de deuda neta y de FCF.
+    unit: porcentaje mínimo; además, FCF anual mayor que cero
+  priority: critical
+  probability: 0.5
+  rationale: La evidencia suministrada indica FCF positivo y una reducción histórica
+    de deuda neta, pero no establece su magnitud ni sostenibilidad. La hipótesis exige
+    que ambas tendencias se mantengan en el siguiente ejercicio y se comprueben con
+    cifras reportadas y definiciones consistentes.
+  review_trigger: Dejar de creerla si los estados financieros anuales de 2027 muestran
+    FCF no positivo o una reducción de deuda neta inferior al 5%; también si, antes
+    de esa publicación, CAAP comunica una revisión que haga probable el incumplimiento
+    de cualquiera de esos umbrales.
+  secondary_hypotheses:
+  - H1-OPP-MB-CAAP
+  statement: CAAP mantendrá generación positiva de flujo de caja libre y reducirá
+    su deuda neta durante 2027, prolongando el desempeño financiero histórico descrito
+    en el contexto.
+  status: ACTIVE
+  ticker: CAAP
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La rentabilidad total de CAAP menos la de SPY durante el periodo es
+      inferior a 5 puntos porcentuales.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: No es posible calcular rentabilidad total comparable para ambos activos
+      por falta de datos de precios o dividendos.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La rentabilidad total de CAAP menos la de SPY durante el periodo es inferior a
+    5 puntos porcentuales.
+  - No es posible calcular rentabilidad total comparable para ambos activos por falta
+    de datos de precios o dividendos.
+  horizon: medio
+  id: H3-OPP-MB-CAAP
+  opportunity_id: OPP-MB-CAAP
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-02'
+    expected: 5.0
+    met: null
+    metric: Rentabilidad total de CAAP menos rentabilidad total de SPY
+    prediction: Entre el 2026-12-02 y el 2027-12-02, la rentabilidad total de CAAP,
+      incluidos dividendos y en dólares, superará en al menos 5 puntos porcentuales
+      la rentabilidad total del ETF SPDR S&P 500 (SPY), también incluidos dividendos.
+    unit: puntos porcentuales mínimos
+  priority: informational
+  probability: 0.5
+  rationale: El contexto señala una dispersión entre cotización y objetivos de analistas,
+    pero no aporta precios, estimaciones, tráfico futuro, márgenes ni un método de
+    valoración que permita concluir que existe un error de precio. Por eso, esta hipótesis
+    se limita a una prueba de desempeño de mercado frente a un referente observable.
+  review_trigger: Dejar de creerla al cierre del 2027-12-02 si CAAP no supera a SPY
+    por al menos 5 puntos porcentuales; revisar antes si se suspende la cotización
+    o se produce un evento que impida calcular una rentabilidad comparable.
+  secondary_hypotheses:
+  - H1-OPP-MB-CAAP
+  - H2-OPP-MB-CAAP
+  statement: La acción de CAAP ofrecerá una rentabilidad total superior a la del mercado
+    bursátil estadounidense durante los 12 meses siguientes al corte, aunque esa diferencia
+    por sí sola no demostraría una infravaloración.
   status: ACTIVE
   ticker: CAAP
   version: 1

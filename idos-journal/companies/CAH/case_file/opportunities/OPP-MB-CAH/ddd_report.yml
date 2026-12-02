@@ -1,113 +1,114 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - La escala de ingresos y el FCF positivo son compatibles con un negocio de distribución
-    de gran volumen, pero no demuestran por sí solos una ventaja competitiva durable.
-  - El margen bruto estrecho puede hacer que variaciones pequeñas en economía unitaria
-    sean relevantes; el paquete no permite cuantificar esa sensibilidad.
+  - La combinación de crecimiento de ingresos y FCF puede ser relevante para la tesis,
+    pero la evidencia no demuestra causalidad, durabilidad ni retorno incremental
+    sobre capital.
+  - El rango de objetivos de analistas sirve como ancla observada para escenarios,
+    no como valor intrínseco ni garantía.
+  - 'Precio USD 265,27 al 2026-12-01, fuente yfinance: https://finance.yahoo.com/quote/CAH/.'
+  - 'Ingresos USD 257.752 millones, FCF USD 4.901 millones y margen bruto 3,9% TTM
+    al 2026-09-30, fuente stockanalysis.com: https://stockanalysis.com/stocks/CAH/statistics/.'
+  - 'Objetivos de analistas: bajo USD 260, medio USD 300,80 y alto USD 330 al 2026-12-02,
+    fuente stockanalysis: https://stockanalysis.com/stocks/cah/forecast/.'
   preguntas_abiertas:
-  - ¿Cuáles son los retornos sobre capital y la rentabilidad incremental de la reinversión
-    por segmento?
-  - ¿Qué cuota, tamaño de mercado direccionable y evolución de penetración respaldan
-    el crecimiento?
-  - ¿Qué evidencia existe sobre moat, erosión competitiva, management y asignación
-    de capital?
-  - ¿Cuál es el gasto por intereses y qué datos verificables respaldan las métricas
-    de deuda y dilución?
+  - ¿Qué impulsa el crecimiento por segmento y cuánto depende de adquisiciones, precios
+    o volúmenes?
+  - ¿Cuál es el retorno sobre capital y qué reinversión requiere el crecimiento?
+  - ¿Cuál es la cobertura de intereses calculada con EBIT e interés reportado, y cuál
+    es la evolución de acciones diluidas?
+  - ¿Qué evidencia cuantifica el mercado direccionable, la penetración, la ventaja
+    competitiva y su posible erosión?
 catalizadores_previos: &id001
-- descripcion: Resultados futuros que documenten mejora sostenida del margen operativo
-    y conversión de ingresos en caja, no explicada principalmente por efectos puntuales.
-  generated_at: '2026-11-20T11:31:43.780809-03:00'
+- descripcion: Resultados de varios períodos que confirmen mejora sostenida del margen
+    operativo y conversión de ingresos en caja, sin dependencia principal de efectos
+    puntuales.
+  generated_at: '2026-12-02T08:00:45.850210-03:00'
   horizonte: medio
   impacto: medio
   nivel_confianza: bajo
   opp_id: OPP-20261023-033
   probabilidad_anterior: 40
-- descripcion: Actualización verificable de la guía corporativa o del desempeño por
-    segmento que aclare si el crecimiento reciente es orgánico y sostenible.
-  generated_at: '2026-11-20T11:31:43.780809-03:00'
+- descripcion: Actualización verificable de guía o desempeño por segmento que aclare
+    la contribución orgánica y sostenibilidad del crecimiento reciente.
+  generated_at: '2026-12-02T08:00:45.850210-03:00'
   horizonte: corto
   impacto: medio
   nivel_confianza: bajo
   opp_id: OPP-20261023-033
   probabilidad_anterior: 50
 - descripcion: ''
-  generated_at: '2026-11-20T11:33:39.306116-03:00'
+  generated_at: '2026-11-21T14:42:20.142152-03:00'
   horizonte: ''
   impacto: ''
   nivel_confianza: ''
   opp_id: OPP-MB-CAH
   probabilidad_anterior: null
 - descripcion: ''
-  generated_at: '2026-11-20T11:33:39.306116-03:00'
+  generated_at: '2026-11-21T14:42:20.142152-03:00'
   horizonte: ''
   impacto: ''
   nivel_confianza: ''
   opp_id: OPP-MB-CAH
   probabilidad_anterior: null
 clasificacion_oportunidad:
-  categoria: Investigación fundamental requerida; oportunidad no validada
-  justificacion: El paquete muestra crecimiento reciente del flujo de caja libre y
-    margen bruto, pero no proporciona URLs verificables en trusted_source_urls para
-    validar los ratios solicitados ni evidencia suficiente sobre retornos sobre capital,
-    mercado direccionable o ventaja competitiva.
+  categoria: Investigación requerida; evidencia incompleta para valorar la oportunidad
+  justificacion: El paquete muestra un avance del precio a 12 meses, pero no aporta
+    evidencia suficiente sobre retornos sobre capital, reinversión, dilución ni expectativas
+    operativas para sustentar una tesis de compounder.
 comparativa_catalizadores: []
 dominio_business_quality:
-  analisis: El modelo descrito combina distribución farmacéutica, soluciones especializadas
-    y productos médicos. La escala de ingresos y el FCF son hechos reportados, pero
-    el paquete no documenta cuota de mercado, poder de fijación de precios, switching
-    costs, retornos sobre capital, reinversión ni desempeño de management y asignación
-    de capital.
-  rating: Mixto; evidencia insuficiente
+  analisis: El resumen describe distribución y servicios de productos farmacéuticos
+    y médicos para diversos clientes, pero no aporta datos verificables sobre cuota,
+    diferenciación, poder de negociación o mercado direccionable. Los ingresos y el
+    FCF reportados son relevantes, pero faltan datos validados sobre retorno incremental
+    del capital, necesidades de reinversión y erosión competitiva.
+  rating: Inconcluso
 dominio_catalizadores:
-- analisis: El FCF reportado fue USD 4.901 millones TTM al 2026-09-30; los próximos
-    datos comparables permitirían comprobar si el nivel se sostiene.
-  catalizador: Evolución de la generación de caja
-  sources:
-  - name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/CAH/statistics/
-- analisis: El margen bruto reportado aumentó de 3,67% en FY 2025 a 3,84% en FY 2026;
-    no se aportan explicaciones por segmento ni guía futura.
-  catalizador: Evolución de margen bruto
-  sources:
-  - name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/CAH/statistics/
+- catalizador: Confirmación de conversión a caja
+  observacion: El FCF TTM reportado fue USD 4.901 millones al 2026-09-30; resultados
+    futuros comparables permitirían evaluar si se sostiene.
+- catalizador: Evolución del crecimiento
+  observacion: Los ingresos FY 2026 reportados fueron USD 254.248 millones frente
+    a USD 222.578 millones en FY 2025; el paquete no aporta desglose que explique
+    los impulsores.
+- catalizador: Evolución del balance
+  observacion: El net cash reportado fue negativo USD 3.551 millones al 2026-09-30,
+    frente a negativo USD 5.142 millones al cierre de FY 2026.
 dominio_esg_supply_chain: {}
 dominio_financial_health: {}
 dominio_growth: {}
 dominio_management: {}
 dominio_riesgos:
-- analisis: El margen bruto reportado fue 3,9% TTM al 2026-09-30; el paquete no cuantifica
-    sensibilidad a costes, precios o competencia.
-  riesgo: Margen bruto estrecho
-  sources:
-  - name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/CAH/statistics/
-- analisis: El current ratio reportado fue 0,88 al 2026-09-30; no alcanza el umbral
-    configurado de 0,5, aunque tampoco aporta por sí solo una evaluación completa
-    de liquidez.
-  riesgo: Liquidez corriente
-  sources:
-  - name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/CAH/statistics/
-- analisis: No se proporcionan datos suficientes y verificables para calcular los
-    ratios de la lista requerida conforme a las reglas de fuentes del encargo.
-  riesgo: Evidencia limitada para evaluar retornos y apalancamiento
-  sources: []
+- observacion: Current ratio reportado de 0,88x al 2026-09-30; está por encima del
+    umbral configurado de 0,5x, sin que ello por sí solo determine solvencia.
+  riesgo: Liquidez corriente ajustada
+- observacion: La deuda total reportada fue USD 8.815 millones y el EBITDA USD 4.390
+    millones al 2026-09-30. La cobertura de intereses reportada como cero requiere
+    aclaración y no permite una interpretación fiable.
+  riesgo: Deuda y cobertura de intereses
+- observacion: El margen bruto reportado fue 3,9% TTM al 2026-09-30; la evidencia
+    suministrada no permite atribuir tendencias ni evaluar retornos sobre capital.
+  riesgo: Márgenes reducidos
+- observacion: No hay serie de acciones diluidas con URL verificable para calcular
+    dilución; tampoco hay fuentes admitidas para validar los ratios solicitados.
+  riesgo: Dilución y retorno del FCF
 error_mercado:
-  catalizador_cambio: Una actualización verificable de resultados, guía y generación
-    de caja podría cambiar la lectura; no se aportan en este paquete fechas ni hitos
-    corporativos futuros confirmados.
-  conclusion_error_valoracion: No validado con la evidencia disponible.
-  consenso_actual: El consenso observado de precio objetivo es USD 300,8; rango USD
-    260–330, frente a cotización USD 275,29 al 2026-11-20.
-  hipotesis_contraria: El paquete no permite establecer una hipótesis contraria respaldada
-    sobre infravaloración o sobrevaloración intrínseca; los objetivos de analistas
-    son referencias observadas, no valoraciones propias.
-  razonamiento: La cotización y el rango de objetivos están en USD, pero no se incluyen
-    estimaciones operativas detalladas ni un método de valoración con inputs fechados
-    que permita concluir que el mercado está equivocado.
-generated_at: '2026-11-21T14:42:20.142152-03:00'
+  catalizador_cambio: La publicación de resultados que permita comprobar continuidad
+    del FCF, evolución de márgenes y desapalancamiento podría cambiar la evaluación;
+    el paquete no aporta calendario ni guía.
+  conclusion_error_valoracion: 'No puede validarse un error de valoración: el paquete
+    proporciona cotización y objetivos de analistas, pero no un método de valoración
+    con inputs suficientes.'
+  consenso_actual: La cotización fue USD 265,27 al 2026-12-01; el consenso de precio
+    objetivo reportado fue USD 300,80, con rango USD 260–330, al 2026-12-02.
+  hipotesis_contraria: El crecimiento de ingresos y el FCF reportados podrían respaldar
+    una visión más favorable, pero la evidencia disponible no establece su sostenibilidad
+    ni el retorno incremental sobre capital.
+  razonamiento: El precio subió 28,51% en los 12 meses terminados el 2026-12-01, según
+    yfinance. El margen bruto TTM reportado fue 3,9% al 2026-09-30; por sí solo no
+    permite concluir sobre la rentabilidad económica del negocio.
+generated_at: '2026-12-02T08:02:30.969952-03:00'
 integridad_tesis: {}
 opinion_valoracion: ''
 opp_id: OPP-MB-CAH
@@ -141,19 +142,19 @@ prompt_inputs:
   insider_ownership: 0
   name: Cardinal Health, Inc.
   operating_margin: 1.33
-  pe_ratio: 35.7
+  pe_ratio: 34.35
   products: ''
   revenue: 257750000000.0
   revenue_growth: 10.01
-  roic: 20.5
+  roic: 19.36
   sector: Healthcare
   ticker: CAH
 ratios_investigados:
 - formula: (revenue_t / revenue_t-3)^(1/3) - 1
   inputs:
     revenue_history: null
-  limitations: Aunque hay observaciones históricas de ingresos, trusted_source_urls
-    está vacío; no se puede citar una URL autorizada exactamente como exige el encargo.
+  limitations: Hay valores históricos reportados, pero trusted_source_urls está vacío;
+    las instrucciones exigen una URL copiada de ese campo para citar el ratio.
   metric: revenue_cagr_3y_pct
   period_end: null
   sources: []
@@ -162,40 +163,39 @@ ratios_investigados:
   value: null
 - formula: (FCF_t / FCF_t-1) - 1; requiere FCF comparable y positivo en ambos períodos
   inputs:
-    fcf: null
+    fcf_growth_history: null
     fcf_history: null
-    free_cash_flow: null
-  limitations: Se dispone de datos reportados de FCF, pero no de una URL incluida
-    en trusted_source_urls para citar y validar el ratio bajo las reglas indicadas.
+  limitations: La evidencia incluye FCF histórico y tasas reportadas, pero no hay
+    URL disponible en trusted_source_urls que pueda citarse para validar el ratio.
   metric: fcf_growth_pct
   period_end: null
   sources: []
   status: unavailable
   unit: percent
   value: null
-- formula: FCF / net_income * 100
+- formula: FCF / net_income * 100; no significativo si net_income <= 0
   inputs:
     fcf_history: null
     free_cash_flow: null
     net_income_history: null
     net_income_ttm: null
-  limitations: Los datos de FCF y beneficio neto tienen períodos reportados, pero
-    falta una URL autorizada en trusted_source_urls para respaldar el cálculo.
+  limitations: Aunque se reportan FCF y utilidad neta TTM, no existe URL permitida
+    en trusted_source_urls para respaldar el cálculo.
   metric: fcf_conversion_pct
   period_end: null
   sources: []
   status: unavailable
   unit: percent
   value: null
-- formula: (total_debt - cash_and_equivalents) / EBITDA; equivalent to -net_cash/EBITDA
-    when net_cash = cash - debt
+- formula: (total_debt - cash_and_equivalents) / EBITDA; equivalente a -net_cash/EBITDA
+    cuando net_cash = cash - debt
   inputs:
     net_cash_history: null
     net_debt: null
     total_debt: null
     total_debt_history: null
-  limitations: El paquete contiene deuda, caja neta y EBITDA reportados, pero no una
-    URL autorizada en trusted_source_urls para citar el ratio calculado.
+  limitations: Hay deuda y net cash reportados, pero trusted_source_urls está vacío
+    y no puede verificarse el ratio con una URL admitida.
   metric: net_debt_ebitda
   period_end: null
   sources: []
@@ -208,9 +208,8 @@ ratios_investigados:
     diluted_shares_history: null
     shares_outstanding: null
     shares_outstanding_history: null
-  limitations: Sólo se aporta un dato puntual de acciones en circulación; falta una
-    serie comparable de acciones diluidas o en circulación y una URL autorizada en
-    trusted_source_urls.
+  limitations: No se suministra una serie histórica de acciones diluidas y no hay
+    URL de trusted_source_urls para validar el dato de acciones en circulación.
   metric: dilution_yoy_pct
   period_end: null
   sources: []
@@ -248,7 +247,7 @@ ratios_investigados:
   unit: percent
   value: null
 research_input_snapshot:
-  analysis_as_of_date: '2026-11-21'
+  analysis_as_of_date: '2026-12-02'
   business_model: 'Cardinal Health, Inc. operates as a healthcare services and products
     company in the United States and internationally. It operates in two segments:
     Pharmaceutical and Specialty Solutions, and Global Medical Products and Distribution.
@@ -274,8 +273,8 @@ research_input_snapshot:
     was incorporated in 1979 and is headquartered in Dublin, Ohio.'
   capital_allocation: N/A
   ceo_tenure: 0
-  current_price: 275.2900085449219
-  current_price_as_of_date: '2026-11-20'
+  current_price: 265.2699890136719
+  current_price_as_of_date: '2026-12-01'
   current_price_source: yfinance
   debt_maturity_profile: N/A
   debt_to_equity: 0
@@ -284,375 +283,288 @@ research_input_snapshot:
 
 
     **Cardinal Health, Inc. (CAH)** es una compañía del sector sanitario que distribuye
-    productos farmacéuticos y médicos y presta servicios relacionados. Conecta fabricantes
-    con farmacias, hospitales y otros proveedores de atención sanitaria mediante operaciones
-    de compra, almacenamiento y distribución.
+    medicamentos y productos médicos, y presta servicios asociados a fabricantes farmacéuticos
+    y proveedores de salud. Su actividad conecta fabricantes con hospitales, sistemas
+    de salud, farmacias y centros comunitarios. La información disponible no especifica
+    la distribución geográfica de sus operaciones.
 
 
-    - **Productos y servicios descritos:** medicamentos de marca, genéricos, especializados
-    y de venta libre; productos médicos; y servicios para fabricantes farmacéuticos
-    y proveedores de medicamentos especializados.
-
-    - **Clientes identificados:** farmacias comunitarias y cadenas de farmacias, hospitales
-    y sistemas de salud.
-
-    - **Geografía:** los datos suministrados no detallan la distribución geográfica
-    de ingresos ni las operaciones por país.
-
-    - **Contexto sectorial:** comparte exposición amplia al sector sanitario con compañías
-    como [[ABBV]], [[ABT]], [[AMGN]], [[AZN]], [[BIIB]] y [[BMY]], aunque estas no
-    necesariamente tienen el mismo modelo de distribución.
+    El modelo combina distribución a gran escala —incluidos medicamentos de marca,
+    genéricos, especializados y productos de venta libre— con servicios de compras,
+    almacenamiento, preparación y logística. También ofrece servicios a fabricantes
+    farmacéuticos y proveedores de salud relacionados con productos especializados.
+    (AOIF, análisis del negocio; fecha no indicada en el material recibido).
 
 
-    Las cifras y evaluaciones de esta entrada proceden de los paquetes de investigación
-    DDD y AOIF proporcionados. Se indican las limitaciones cuando la información no
-    permite una verificación o conclusión firme.
+    Por su posición en la cadena sanitaria, CAH comparte exposición sectorial con
+    compañías como [[CVS]], [[ABT]], [[JNJ]] y [[MDT]], aunque sus actividades no
+    son equivalentes: CAH se centra en distribución y servicios, mientras que estas
+    compañías tienen modelos de negocio distintos.
 
 
     ## 2. Modelo de Negocio y Posición Competitiva
 
 
-    ### Modelo y drivers de ingresos
+    ### Fuentes de ingresos y actividad
 
 
-    La empresa adquiere productos de fabricantes farmacéuticos y médicos, los almacena
-    y distribuye a clientes sanitarios mediante una red logística de gran escala.
-    También ofrece servicios especializados y productos propios, según la descripción
-    del negocio proporcionada.
+    Los ingresos provienen principalmente de la distribución de productos farmacéuticos
+    y médicos y de servicios asociados. El crecimiento de ingresos TTM reportado es
+    **10,01%** a 30 de septiembre de 2026, pero los datos disponibles no separan cuánto
+    corresponde a crecimiento orgánico, adquisiciones, precio, volumen o mezcla. (DDD,
+    datos estructurados con fecha 2026-09-30; AOIF, fecha no indicada).
 
 
-    Los posibles drivers de ingresos incluyen el volumen distribuido, los precios,
-    la mezcla de productos y servicios, la actividad de los clientes y las adquisiciones.
-    Sin embargo, la investigación disponible no desglosa cuánto contribuye cada factor
-    al crecimiento observado. Tampoco permite separar crecimiento orgánico de cambios
-    atribuibles a adquisiciones, precios o capital de trabajo.
+    ### Posición competitiva y moat
 
 
-    ### Ventajas competitivas y dinámica
+    AOIF caracteriza a CAH como un **líder** con un moat **estrecho**. Las ventajas
+    potenciales señaladas son escala, cobertura de distribución, relaciones con clientes,
+    capacidad logística y sistemas integrados. Estas capacidades podrían contribuir
+    a la continuidad del servicio y a costes de cambio, pero la evidencia recibida
+    no cuantifica esos efectos ni demuestra su duración.
 
 
-    AOIF caracteriza la posición competitiva como **líder**, con un **moat estrecho**
-    basado en escala, densidad de distribución, relaciones de largo plazo, infraestructura
-    logística e integración con los procesos de los clientes. Estas ventajas son compatibles
-    con las exigencias operativas y regulatorias de la distribución sanitaria, pero
-    el material disponible no aporta evidencia cuantitativa suficiente para medir
-    la durabilidad del moat o los retornos incrementales del capital.
-
-
-    La distribución sanitaria se describe como una actividad de gran volumen y baja
-    rentabilidad unitaria. La escala puede respaldar eficiencia y disponibilidad de
-    producto, pero la competencia en precios y los márgenes reducidos limitan la capacidad
-    de absorber aumentos de costos o cambios desfavorables en la mezcla.
+    La industria tiene demanda sanitaria y farmacéutica estructural, pero la distribución
+    es intensiva en volumen y sensible a precios y costes. La competencia, las renegociaciones
+    contractuales y el poder de negociación de grandes clientes pueden limitar la
+    rentabilidad. Entre las compañías relacionadas por exposición al sector sanitario
+    figura [[CVS]]; el material recibido no aporta una comparación cuantitativa directa
+    entre ellas.
 
 
     ## 3. Perfil Financiero
 
 
-    Las cifras siguientes son las reportadas en los paquetes de investigación; no
-    todas están respaldadas allí por fuentes primarias o enlaces verificables. Los
-    períodos y metodologías deben confirmarse antes de usarlas en una valoración.
+    Las métricas siguientes son las reportadas en los inputs de investigación. No
+    se proporcionan estados financieros ni series históricas completas para verificarlas
+    de forma independiente.
 
 
-    | Métrica | Dato reportado | Período / fecha | Observación |
+    | Métrica | Valor reportado | Fecha o limitación |
 
-    |---|---:|---|---|
+    |---|---:|---|
 
-    | Ingresos | USD 222.578 mil millones | FY 2025 | Dato del paquete DDD; fuente
-    específica no proporcionada |
-
-    | Ingresos | USD 254.248 mil millones | FY 2026 | Dato del paquete DDD; no se
-    desglosa crecimiento orgánico, adquisiciones, precios o volumen |
-
-    | Crecimiento de ingresos | 10,01% | Período y metodología no especificados en
-    AOIF | Requiere validar el período comparable |
-
-    | Margen operativo | 1,33% | Período no especificado en AOIF | Consistente con
-    una actividad de distribución de bajo margen; metodología pendiente de confirmación
+    | Crecimiento de ingresos TTM | 10,01% | Al 2026-09-30; desglose orgánico no disponible
     |
 
-    | Margen bruto | 3,9% | TTM al 2026-09-30 | Reportado por DDD; fuente no incluida
+    | Margen operativo TTM | 1,33% | Al 2026-09-30 |
+
+    | Flujo de caja libre (FCF) TTM | USD 4.900 millones | Al 2026-09-30, según DDD
     |
 
-    | ROIC | 20,5% | Período y metodología no especificados en AOIF | Debe validarse,
-    junto con su cálculo y comparabilidad |
+    | Conversión de beneficio en FCF | No determinada | AOIF indica que faltan datos
+    de flujo de caja operativo y FCF para calcularla |
 
-    | FCF | Positivo, sin serie verificable en el material | Sin período detallado
-    | DDD advierte variabilidad anual; no hay datos suficientes para extrapolar |
+    | ROIC | 19,36% | AOIF; fecha y metodología no especificadas |
 
-    | Crecimiento interanual del FCF | 10,08% | TTM al 2026-09-30 | Dato pendiente
-    de confirmar con períodos comparables y estados verificables |
+    | EV/EBITDA | 14,78x | AOIF; fecha y metodología no especificadas |
 
-    | FCF yield | 0 | Fecha no especificada en AOIF | AOIF indica que podría reflejar
-    FCF nulo o una limitación de los datos; no permite una interpretación definitiva
-    |
+    | PER | 34,35x | AOIF; fecha y metodología no especificadas |
 
-    | PER | 35,34 | Fecha no especificada en AOIF | Múltiplo reportado; requiere validar
-    precio y beneficios usados |
-
-    | EV/EBITDA | 15,47 | Fecha no especificada en AOIF | Múltiplo reportado; metodología
-    y componentes no detallados |
-
-    | Current ratio | 0,88 | 2026-09-30 | Stock Analysis, [estadísticas de CAH](https://stockanalysis.com/stocks/CAH/statistics/);
-    no cruza el umbral de riesgo de 0,5 definido en DDD |
-
-    | Cobertura de intereses | 0 | 2026-09-30 | DDD señala que no se dispone del gasto
-    por intereses para verificar EBIT dividido por gasto por intereses |
+    | FCF yield | 0% | AOIF; no se proporciona fecha ni metodología |
 
 
-    El perfil sugiere gran escala y márgenes operativos estrechos. Aunque DDD reporta
-    FCF positivo, no se proporcionan cifras verificables de flujo de caja operativo,
-    gastos de capital y FCF que permitan calcular la conversión de beneficios a caja.
-    Tampoco se incluye información suficiente sobre deuda neta, vencimientos, acciones
-    diluidas o estructura de capital.
+    El margen operativo reportado es reducido y, por tanto, puede ser sensible a variaciones
+    relativamente pequeñas en precios, costes o mezcla. DDD califica la salud financiera
+    como **adecuada** y el crecimiento como **moderado**; AOIF describe la tendencia
+    financiera como **estable**. La coexistencia de ingresos crecientes y márgenes
+    bajos hace importante comprobar si ese crecimiento se convierte en beneficios
+    y caja.
+
+
+    No se aportan datos suficientes sobre deuda, vencimientos, liquidez, recompras,
+    dividendos o evolución del capital circulante para describir la estructura de
+    capital.
 
 
     ## 4. Management y Gobierno Corporativo
 
 
-    AOIF califica la calidad de la gestión como **buena**, la asignación de capital
-    como **neutral** y el alineamiento de insiders como **débil**. Estas calificaciones
-    son evaluaciones del paquete, no conclusiones respaldadas por datos detallados
-    sobre la gestión.
+    La evaluación disponible califica la calidad de la gestión como **regular**, la
+    asignación de capital como **neutral** y el alineamiento de insiders como **débil**.
+    Sin embargo, no se incluyen datos primarios sobre transacciones de insiders, propiedad
+    accionarial, remuneración, incentivos, composición del consejo, historial de adquisiciones
+    o decisiones de asignación de capital. (AOIF, fecha no indicada; DDD, evaluación
+    cualitativa sin evidencia primaria adjunta).
 
 
-    La investigación disponible no incluye:
-
-
-    - Nombres, trayectoria ni evaluación individual de los principales ejecutivos.
-
-    - Estructura, independencia, experiencia o comités del consejo de administración.
-
-    - Compras o ventas de insiders, participación accionaria de la dirección o historial
-    compatible de acciones para medir dilución.
-
-    - Objetivos de compensación, métricas de incentivos o evaluación de adquisiciones
-    y retornos de capital.
-
-
-    Por tanto, las valoraciones de calidad de liderazgo y alineamiento deben tratarse
-    como provisionales.
+    Por ello, estas calificaciones deben tratarse como señales preliminares y no como
+    conclusiones verificadas sobre la conducta o desempeño del equipo directivo.
 
 
     ## 5. Tesis de Inversión
 
 
-    ### Caso alcista
+    La tesis favorable para CAH se basa en su papel dentro de una infraestructura
+    sanitaria esencial y en la escala de su red de distribución. La empresa conecta
+    fabricantes con hospitales, sistemas de salud, farmacias y centros comunitarios,
+    y combina distribución con servicios de compra, almacenamiento, preparación y
+    logística. Esa integración podría respaldar relaciones recurrentes y ventajas
+    operativas, aunque el material disponible no cuantifica los costes de cambio ni
+    prueba que sean duraderos. (AOIF, análisis del negocio; DDD, análisis de calidad
+    del negocio).
 
 
-    - **Escala y función operativa:** CAH conecta fabricantes con farmacias, hospitales
-    y sistemas de salud mediante una red de distribución y servicios. La escala, la
-    densidad logística y la integración con los procesos de los clientes pueden favorecer
-    continuidad operativa y relaciones duraderas.
-
-    - **Demanda sanitaria subyacente:** la distribución de medicamentos y productos
-    médicos atiende necesidades de farmacias y proveedores de atención sanitaria.
-    La investigación describe esta demanda como un soporte sectorial, aunque no cuantifica
-    su efecto sobre el crecimiento de CAH.
-
-    - **Ingresos reportados en aumento:** DDD presenta ingresos de USD 222.578 mil
-    millones en FY 2025 y USD 254.248 mil millones en FY 2026. La cifra es una observación
-    del paquete, pero su composición y comparabilidad no están demostradas.
-
-    - **FCF reportado como positivo:** DDD informa FCF positivo y un crecimiento interanual
-    de 10,08% para TTM al 2026-09-30. La propia investigación advierte variabilidad
-    anual y falta de verificación suficiente, por lo que no constituye por sí sola
-    evidencia de una tendencia sostenible.
-
-    - **Posición competitiva:** AOIF describe a la compañía como líder con un moat
-    estrecho asociado a escala, relaciones e infraestructura. La tesis depende de
-    que esas ventajas se traduzcan en retornos y generación de caja sostenibles.
+    Los datos suministrados también muestran crecimiento de ingresos TTM de **10,01%**
+    y FCF TTM de **USD 4.900 millones** a 30 de septiembre de 2026. Si el crecimiento
+    se mantiene y se traduce de forma consistente en caja, podría fortalecer la tesis.
+    No obstante, la contribución orgánica del crecimiento y su conversión en caja
+    todavía no están aclaradas. (DDD, datos estructurados al 2026-09-30).
 
 
-    ### Estado de la tesis
-
-
-    La información disponible justifica **investigación adicional**, pero no valida
-    por sí sola una ventaja competitiva duradera, la calidad de la conversión a caja
-    ni una oportunidad de valoración. El DDD asigna un score general de 52 y describe
-    la categoría como investigación requerida; AOIF deja la recomendación pendiente
-    de decisión del board.
+    **Hipótesis de inversión:** la escala y la posición de CAH en una cadena sanitaria
+    crítica podrían sostener la actividad y cierta resiliencia operativa, mientras
+    que los resultados futuros podrían demostrar una mejora sostenible de márgenes
+    y conversión de caja. Esta hipótesis no está confirmada por evidencia longitudinal
+    en los inputs recibidos.
 
 
     ## 6. Riesgos y Contra-Tesis
 
 
-    - **Presión sobre precios y márgenes:** AOIF identifica como riesgo de probabilidad
-    alta e impacto alto la competencia sobre precios y márgenes en distribución farmacéutica
-    y médica. Con un margen bruto reportado de 3,9% TTM al 2026-09-30 y un margen
-    operativo reportado de 1,33%, variaciones relativamente pequeñas de costos, precios
-    o mezcla podrían afectar la rentabilidad.
-
-    - **Riesgos legales y regulatorios:** AOIF señala litigios, acuerdos y obligaciones
-    relacionados con la distribución de opioides u otros asuntos legales como riesgo
-    de impacto alto y probabilidad media.
-
-    - **Calidad y sostenibilidad del crecimiento:** el paquete no separa crecimiento
-    orgánico de adquisiciones, precios, volumen o capital de trabajo. Si el crecimiento
-    reportado no se sostiene en períodos comparables, la tesis de expansión podría
-    debilitarse.
-
-    - **Volatilidad del FCF:** DDD indica que la variabilidad anual del flujo de caja
-    libre reduce la confianza en extrapolaciones simples. Sin una serie verificable
-    de flujo operativo y capex, la capacidad de financiar inversiones, deuda o retornos
-    al accionista no puede evaluarse adecuadamente.
-
-    - **Liquidez y cobertura de intereses:** el current ratio reportado de 0,88 merece
-    seguimiento, aunque no cruza el umbral de 0,5 configurado en DDD. La cobertura
-    de intereses reportada como cero no es verificable porque falta el gasto por intereses.
-
-    - **Riesgo de valoración:** AOIF considera insuficiente el margen de seguridad
-    y no estima valor intrínseco con rigor. Los múltiplos reportados requieren contrastarse
-    con beneficios normalizados, crecimiento y generación de caja.
+    ### Caso bajista
 
 
-    ### Falsadores de la tesis
+    El principal argumento contrario es que CAH opera en una actividad de gran volumen
+    y bajo margen, expuesta a competencia, renegociación de contratos y poder de negociación
+    de clientes grandes. Con un margen operativo TTM reportado de **1,33%**, la presión
+    en precios o el aumento de costes podría tener un efecto relevante sobre la rentabilidad.
+    (AOIF y DDD; métrica al 2026-09-30).
 
 
-    1. Una fuente financiera verificable no confirma los valores o períodos reportados,
-    o presenta datos materialmente distintos.
+    Otros riesgos identificados son:
 
-    2. La mejora de ingresos o FCF no se sostiene en períodos comparables y no puede
-    explicarse con evidencia suficiente.
 
-    3. La validación por segmento muestra retornos sobre capital o necesidades de
-    reinversión desfavorables frente a lo supuesto en la tesis.
+    - **Crecimiento sin mejora proporcional de beneficios o caja:** la mezcla, el
+    capital circulante o los costes podrían impedir que el crecimiento de ingresos
+    se traduzca en mayor generación económica.
 
-    4. La presión competitiva o los costos reducen de forma persistente márgenes y
-    generación de caja, sin compensación demostrable por escala o servicios.
+    - **Riesgo regulatorio y de litigios:** posibles cambios regulatorios, responsabilidades
+    o litigios relacionados con la distribución farmacéutica y de productos sanitarios.
+
+    - **Riesgo operativo y de cadena de suministro:** continuidad logística, seguridad
+    y trazabilidad de productos, y gestión de interrupciones.
+
+    - **Incertidumbre sobre la sostenibilidad del crecimiento:** no se ha desglosado
+    la contribución de precio, volumen, adquisiciones y crecimiento orgánico.
+
+    - **Incertidumbre sobre gobierno corporativo:** no se suministran datos primarios
+    para validar la asignación de capital o el alineamiento de la dirección.
+
+
+    ### Triggers de falsación o deterioro de la tesis
+
+
+    La tesis se debilitaría si los resultados de varios períodos mostrasen deterioro
+    persistente del margen operativo, menor conversión de ingresos en caja, debilidad
+    sostenida en segmentos clave o evidencia de que el crecimiento depende de factores
+    no recurrentes sin progreso orgánico. La evidencia recibida no demuestra actualmente
+    un deterioro irreversible del moat ni una destrucción de capital, pero tampoco
+    basta para descartarlos. (DDD, integridad de tesis y catalizadores; AOIF, puntos
+    de monitoreo).
 
 
     ## 7. Catalizadores y Timeline
 
 
-    | Fecha / período | Evento o dato | Impacto potencial | Estado de la evidencia
-    |
-
-    |---|---|---|---|
-
-    | FY 2025 | Ingresos reportados de USD 222.578 mil millones | Referencia para
-    evaluar el crecimiento posterior | Dato del paquete DDD; fuente específica no
-    proporcionada |
-
-    | FY 2026 | Ingresos reportados de USD 254.248 mil millones | Si se confirma y
-    desglosa, podría ayudar a determinar si el crecimiento es orgánico y sostenible
-    | DDD no aporta desglose por precio, volumen, adquisiciones o capital de trabajo
-    |
-
-    | TTM al 2026-09-30 | Crecimiento de FCF reportado de 10,08% | Podría respaldar
-    la tesis de mejora de caja si se valida con períodos comparables | Dato pendiente
-    de confirmar |
-
-    | 2026-11-19 | Cotización reportada de USD 273,55499 | Punto de referencia de
-    mercado, no estimación de valor intrínseco | DDD; enlace de cotización no proporcionado
-    |
-
-    | 2026-11-20 | Consenso de precio objetivo reportado de USD 300,8; rango USD 260–330
-    | Podría influir en expectativas de mercado, pero no demuestra infravaloración
-    | DDD; no se incluyen supuestos de analistas ni metodología |
+    Las probabilidades siguientes son estimaciones de DDD, no probabilidades observadas
+    en el mercado. Los inputs no proporcionan fechas concretas de publicación de resultados.
 
 
-    No se aportan eventos corporativos futuros con fecha específica, como resultados,
-    vencimientos, decisiones regulatorias o cambios estratégicos. La diferencia entre
-    la cotización reportada y el consenso no permite identificar por sí sola un catalizador
-    ni un error de valoración.
+    | Catalizador | Horizonte indicado | Probabilidad | Impacto potencial | Evidencia
+    necesaria |
+
+    |---|---|---:|---|---|
+
+    | Resultados de varios períodos que confirmen mejora sostenida del margen operativo
+    y conversión de ingresos en caja | Medio plazo | 40% | Medio | Márgenes y generación
+    de caja recurrentes, no explicados únicamente por factores temporales |
+
+    | Actualización verificable de la guía corporativa o del desempeño por segmento
+    que aclare la contribución orgánica y la sostenibilidad del crecimiento | Corto
+    plazo | 50% | Medio | Guía y resultados segmentarios comparables |
+
+
+    Ambos catalizadores permanecen **vigentes** en la evaluación de DDD. El material
+    recibido no aporta actualizaciones primarias que permitan confirmar su cumplimiento
+    o descartarlos. (DDD, estado de catalizadores al 2026-12-02).
 
 
     ## 8. Marco de Valoración
 
 
-    ### Enfoques apropiados
+    La investigación clasifica la oportunidad como **quality at fair price** y la
+    opinión de valoración como **justo**, aunque la conclusión debe considerarse provisional
+    por la falta de una valoración independiente con supuestos completos. DDD sitúa
+    la conclusión sobre posible error de valoración como **incierta**.
 
 
-    Para una distribuidora de gran volumen y bajo margen, la valoración debería contrastar
-    más de un método:
+    La cotización observada por DDD fue **USD 265,27 al 2026-12-01**. El análisis
+    de escenarios, fechado el 2026-12-02 y con horizonte al 2027-12-02, utiliza los
+    extremos del rango de objetivos observado como referencias, no como valoraciones
+    independientes ni precios garantizados:
 
 
-    1. **Flujo de caja descontado:** utilizar flujos normalizados y reconciliados
-    con estados financieros, separando capital de trabajo, capex y elementos no recurrentes.
+    | Escenario | Precio de referencia | Interpretación |
 
-    2. **Múltiplos relativos:** comparar PER y EV/EBITDA con compañías de distribución
-    y servicios sanitarios que tengan modelos y riesgos comparables. Los datos disponibles
-    no identifican un conjunto de comparables válido.
+    |---|---:|---|
 
-    3. **Análisis por segmento:** estimar crecimiento, márgenes, ROIC y reinversión
-    por segmento, dado que la rentabilidad agregada podría ocultar diferencias importantes.
+    | Bajista | USD 260 | Ancla basada en el extremo inferior del rango de objetivos
+    observado |
 
-
-    ### Datos y supuestos que faltan
+    | Alcista | USD 330 | Ancla basada en el extremo superior del rango de objetivos
+    observado |
 
 
-    No es posible estimar un valor intrínseco con rigor con la información suministrada.
-    Faltan, entre otros, el precio y número de acciones diluidas correspondientes
-    a la fecha de valoración, deuda neta, series verificables de FCF, beneficios normalizados
-    y supuestos de crecimiento, márgenes, reinversión y tasa de descuento.
+    AOIF reporta **EV/EBITDA de 14,78x**, **PER de 34,35x** y **FCF yield de 0%**,
+    pero no proporciona fecha, metodología ni datos suficientes para reconciliar esas
+    métricas con el FCF TTM de USD 4.900 millones informado por DDD. AOIF considera
+    **insuficiente** el margen de seguridad y señala que no puede estimar rigurosamente
+    el valor intrínseco con los datos suministrados.
 
 
-    AOIF reporta PER de 35,34, EV/EBITDA de 15,47 y FCF yield de 0, pero no especifica
-    fechas ni metodologías suficientes para interpretar esos múltiplos. DDD informa
-    un consenso de precio objetivo de USD 300,8, con rango de USD 260–330 al 2026-11-20,
-    frente a una cotización reportada de USD 273,55499 al 2026-11-19. Estas cifras
-    son observaciones de mercado y no sustituyen una valoración independiente.
-
-
-    ### Sensibilidad a analizar
-
-
-    Una vez verificada la base financiera, conviene medir la sensibilidad del valor
-    a:
-
-
-    - Crecimiento orgánico frente a adquisiciones y cambios de precios o volumen.
-
-    - Estabilidad o erosión de márgenes brutos y operativos.
-
-    - Capital de trabajo y conversión de beneficios en FCF.
-
-    - ROIC, capex y necesidades de reinversión por segmento.
-
-    - Coste de financiación, deuda neta y tasa de descuento.
+    Para una valoración más robusta convendría contrastar múltiplos y flujo de caja
+    normalizado con una estimación de beneficios y caja por segmento, crecimiento
+    orgánico, necesidades de capital circulante y evolución de márgenes. La sensibilidad
+    debería centrarse especialmente en el margen operativo y en la conversión de ingresos
+    en caja, dada la baja rentabilidad operativa reportada.
 
 
     ## 9. Preguntas Abiertas y Agenda de Investigación
 
 
-    1. ¿Qué fuentes primarias confirman los ingresos, márgenes, ROIC, FCF y múltiplos
-    reportados, y a qué períodos corresponden?
+    1. ¿Qué proporción del crecimiento de ingresos es orgánica y cuánto corresponde
+    a precio, volumen, adquisiciones y mezcla?
 
-    2. ¿Cuánto del crecimiento de ingresos y FCF proviene de crecimiento orgánico,
-    adquisiciones, precios, volumen y capital de trabajo?
+    2. ¿Cómo evolucionan ingresos, márgenes y caja por segmento, y qué actividades
+    explican las variaciones?
 
-    3. ¿Cuáles son el ROIC, los márgenes y las necesidades de reinversión por segmento?
+    3. ¿El margen operativo mejora o se debilita de forma sostenida? ¿Qué factores
+    operativos o contractuales explican esa evolución?
 
-    4. ¿Cómo se reconcilian el FCF positivo descrito por DDD y el FCF yield de cero
-    reportado por AOIF?
+    4. ¿Cuál es la conversión histórica de beneficio en flujo de caja operativo y
+    FCF? ¿Cómo influyen el capital circulante y las necesidades de inversión?
 
-    5. ¿Cuál es la serie histórica de flujo de caja operativo, capex y FCF, y qué
-    explica su variabilidad anual?
+    5. ¿Qué evidencia cuantitativa respalda la existencia de costes de cambio, economías
+    de escala o ventajas logísticas duraderas?
 
-    6. ¿Cuál es la deuda neta, el calendario de vencimientos, el gasto por intereses
-    y la cobertura calculada con datos verificables?
+    6. ¿Cuál es la exposición concreta a litigios, cambios regulatorios y responsabilidades
+    relacionadas con la distribución?
 
-    7. ¿Qué factores explican el current ratio de 0,88 y cómo evoluciona la liquidez?
+    7. ¿Qué datos primarios permiten evaluar la asignación de capital, los incentivos,
+    la propiedad de insiders y la composición del consejo?
 
-    8. ¿Qué evidencia cuantitativa respalda las calificaciones de liderazgo competitivo,
-    moat estrecho y calidad de management?
+    8. ¿Cuál es la deuda neta, el calendario de vencimientos y la política de dividendos,
+    recompras e inversión?
 
-    9. ¿Cuál es la estructura actual de incentivos, participación de insiders, dilución
-    y composición del consejo?
-
-    10. ¿Qué litigios, acuerdos u obligaciones regulatorias están vigentes y qué posibles
-    efectos financieros tienen?
-
-    11. ¿Qué hipótesis de beneficios y valoración sustentan el consenso de precio
-    objetivo de USD 300,8 y su rango de USD 260–330?
-
-    12. ¿Qué pares de distribución sanitaria son adecuados para comparar múltiplos
-    y rentabilidad, en lugar de usar sin ajustes compañías farmacéuticas como [[ABBV]],
-    [[AMGN]] o [[BMY]]?
+    9. ¿Qué supuestos, fechas y metodologías sustentan las métricas de valoración
+    reportadas por AOIF y cómo se reconcilian con los datos de DDD?
 
 
-    **Fuentes de esta entrada:** paquetes de investigación DDD y AOIF suministrados;
-    referencia de current ratio de Stock Analysis, [estadísticas de CAH](https://stockanalysis.com/stocks/CAH/statistics/).
+    **Fuentes de esta entrada:** inputs de investigación DDD (incluye métricas financieras
+    al 2026-09-30, cotización al 2026-12-01 y evaluación al 2026-12-02) y AOIF (fecha
+    no especificada en el material recibido). No se añadieron datos externos.
 
 
     ---
@@ -663,7 +575,12 @@ research_input_snapshot:
 
     - **Same Sector**: [[ABBV|AbbVie Inc.]], [[ABT|Abbott Laboratories]], [[AMGN|Amgen
     Inc.]], [[AZN|AstraZeneca PLC]], [[BIIB|Biogen Inc.]], [[BMY|Bristol-Myers Squibb
-    Company]]'
+    Company]], [[CVS|CVS Health Corporation]], [[DHR|Danaher Corporation]], [[GILD|Gilead
+    Sciences, Inc.]], [[GSK|GSK plc]], [[JNJ|Johnson & Johnson]], [[LLY|Eli Lilly
+    and Company]], [[MDT|Medtronic plc]], [[MRK|Merck & Co., Inc.]], [[NVS|Novartis
+    AG]], [[PFE|Pfizer Inc.]], [[PHG|Koninklijke Philips N.V.]], [[TMO|Thermo Fisher
+    Scientific Inc.]], [[UNH|UnitedHealth Group Incorporated]], [[VRTX|Vertex Pharmaceuticals
+    Incorporated]]'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": "USD", "field_sources":
     {"analyst_consensus": ["stockanalysis.com"], "asset_type": ["yfinance"], "avg_dollar_volume_usd":
@@ -709,14 +626,14 @@ research_input_snapshot:
     "total_debt_history": ["stockanalysis.com"], "url": ["stockanalysis.com"], "volume_avg":
     ["stockanalysis.com"], "volume_history": ["yfinance"]}, "observations": {"fcf":
     {"currency": null, "non_comparable_reason": null, "non_comparable_values": {},
-    "observed_at": "2026-11-20T18:55:44.112375+00:00", "period_end_date": "2026-09-30",
+    "observed_at": "2026-12-02T08:22:59.059098+00:00", "period_end_date": "2026-09-30",
     "period_status": "SINGLE_SOURCE", "period_type": "TTM", "provider_period_end_timestamp":
     null, "selected_source": "stockanalysis.com", "source_metadata": {"stockanalysis.com":
     {"currency": null, "period_end_date": "2026-09-30", "period_type": "TTM", "source_url":
     "https://stockanalysis.com/stocks/CAH/statistics/", "unit": "provider_financial_currency"}},
     "unit": "provider_financial_currency", "values": {"stockanalysis.com": 4900000000.0}},
     "operating_margin_pct": {"currency": null, "non_comparable_reason": "missing_period_unit_or_cutoff",
-    "non_comparable_values": {"yfinance": 1.3259999}, "observed_at": "2026-11-20T18:55:44.112375+00:00",
+    "non_comparable_values": {"yfinance": 1.3259999}, "observed_at": "2026-12-02T08:22:59.059098+00:00",
     "period_end_date": "2026-09-30", "period_status": "SINGLE_SOURCE", "period_type":
     "TTM", "provider_period_end_timestamp": null, "selected_source": "stockanalysis.com",
     "source_metadata": {"stockanalysis.com": {"currency": null, "period_end_date":
@@ -725,14 +642,14 @@ research_input_snapshot:
     "2026-09-30", "period_type": "PROVIDER_REPORTED_UNSPECIFIED", "unit": "percentage_points"}},
     "unit": "percentage_points", "values": {"stockanalysis.com": 1.33}}, "revenue_growth_pct":
     {"currency": null, "non_comparable_reason": "missing_period_unit_or_cutoff", "non_comparable_values":
-    {"yfinance": 5.5}, "observed_at": "2026-11-20T18:55:44.112375+00:00", "period_end_date":
+    {"yfinance": 5.5}, "observed_at": "2026-12-02T08:22:59.059098+00:00", "period_end_date":
     "2026-09-30", "period_status": "SINGLE_SOURCE", "period_type": "TTM", "provider_period_end_timestamp":
     null, "selected_source": "stockanalysis.com", "source_metadata": {"stockanalysis.com":
     {"currency": null, "period_end_date": "2026-09-30", "period_type": "TTM", "source_url":
     "https://stockanalysis.com/stocks/cah/financials/", "unit": "percentage_points"},
     "yfinance": {"currency": null, "period_end_date": "2026-09-30", "period_type":
     "PROVIDER_REPORTED_UNSPECIFIED", "unit": "percentage_points"}}, "unit": "percentage_points",
-    "values": {"stockanalysis.com": 10.01}}}, "observed_at": "2026-11-20T18:55:44.112375+00:00",
+    "values": {"stockanalysis.com": 10.01}}}, "observed_at": "2026-12-02T08:22:59.059098+00:00",
     "period_end": "2026-09-30", "sources_used": ["stockanalysis.com", "yfinance"]}'
   geography: ''
   insider_ownership: 0
@@ -752,7 +669,7 @@ research_input_snapshot:
     and ov'
   revenue: 257750000000.0
   revenue_growth: 10.01
-  roic: 20.5
+  roic: 19.36
   scenario_financial_evidence:
     source_observations:
       cash_and_investments_history:
@@ -893,93 +810,92 @@ research_input_snapshot:
         unit: null
     validated_metric_observations: {}
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    330.0, "low": 260.0, "mean": 300.8, "median": 300.8, "observed_at": "2026-11-21T14:41:54.809868-03:00",
-    "sources": [{"as_of_date": "2026-11-21", "name": "stockanalysis", "observed_at":
-    "2026-11-21T14:41:54.809868-03:00", "observed_date": "2026-11-21", "target_price":
+    330.0, "low": 260.0, "mean": 300.8, "median": 300.8, "observed_at": "2026-12-02T08:00:16.894550-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T08:00:16.894550-03:00", "observed_date": "2026-12-02", "target_price":
     300.8, "url": "https://stockanalysis.com/stocks/cah/forecast/"}, {"as_of_date":
-    "2026-11-21", "name": "yfinance", "observed_at": "2026-11-21T14:41:54.809868-03:00",
-    "observed_date": "2026-11-21", "target_price": 300.8, "url": "https://finance.yahoo.com/quote/CAH/"}]},
-    "current_quote": {"as_of_date": "2026-11-20", "currency": "USD", "price": 275.2900085449219,
-    "sources": [{"as_of_date": "2026-11-20", "name": "yfinance", "url": "https://finance.yahoo.com/quote/CAH/"}]}}'
+    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T08:00:16.894550-03:00",
+    "observed_date": "2026-12-02", "target_price": 300.8, "url": "https://finance.yahoo.com/quote/CAH/"}]},
+    "current_quote": {"as_of_date": "2026-12-01", "currency": "USD", "price": 265.2699890136719,
+    "sources": [{"as_of_date": "2026-12-01", "name": "yfinance", "url": "https://finance.yahoo.com/quote/CAH/"}]}}'
   sector: Healthcare
   ticker: CAH
 research_trigger:
-  discovery_snapshot_hash: 9f915a266e66aa5d374a064a8160b9e8bf0743216f9335f548b9dbbc82a749e6
+  discovery_snapshot_hash: 582e9352f7f438793f486f009b8e35b69e519b93d8bc0269b3f14e84c6904c18
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: 020f141769b9cdf9d412af899634a507a11074af06132c32ec684903bc42c0bd
+    sha256: d39f6a3efbc39a8eb75f2274de36b1aab30be0ca85a3bd5b7e04993ff605b48a
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   trigger_type: monthly
-  triggered_at: '2026-11-21T14:42:20.142152-03:00'
+  triggered_at: '2026-12-02T08:02:30.969952-03:00'
 resumen_ejecutivo: ''
 risk_flags:
 - metric: current_ratio
-  observation: 0.88 al 2026-09-30; el paquete no indica que cruce el umbral.
-  sources:
-  - name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/CAH/statistics/
-  threshold: below 0.5
+  observation: 0,88x al 2026-09-30; por encima del umbral configurado.
+  status: observed
+  threshold: below 0.5x
 - metric: dilution_yoy_pct
-  observation: 'No evaluable: falta serie comparable de acciones.'
-  sources: []
+  observation: No disponible; no hay serie validable de acciones diluidas.
+  status: unavailable
   threshold: above 10%
 - metric: interest_coverage
-  observation: 'No evaluable: el valor reportado como 0 no permite validar una cobertura
-    calculada compatible con EBIT dividido por gasto por intereses; falta el dato
-    de gasto por intereses.'
-  sources: []
+  observation: El valor reportado es 0 al 2026-09-30; requiere aclaración y no se
+    sustituye EBIT por EBITDA.
+  status: reported_unverified
   threshold: below 2.0x
 - metric: negative_fcf_runway_months
-  observation: No aplica según el FCF positivo reportado para TTM terminado el 2026-09-30.
-  sources:
-  - name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/CAH/statistics/
+  observation: 'No aplicable a los datos suministrados: el FCF TTM reportado es positivo
+    al 2026-09-30.'
+  status: not_applicable
   threshold: below 12 months
 - metric: net_debt_ebitda
-  observation: No evaluable como ratio validado bajo la restricción de URL autorizada.
-  sources: []
+  observation: No disponible como ratio validado; se reportan net cash negativo USD
+    3.551 millones y EBITDA USD 4.390 millones al 2026-09-30, pero falta URL admitida.
+  status: unavailable
   threshold: above 4.0x
 - metric: share_count_cagr_3y_pct
-  observation: 'No evaluable: falta historia comparable de acciones.'
-  sources: []
+  observation: No disponible; falta serie histórica verificable de acciones.
+  status: unavailable
   threshold: above 5%
 scenario_analysis:
-  as_of_date: '2026-11-21'
+  as_of_date: '2026-12-02'
   currency: USD
-  horizon_date: '2027-11-21'
+  horizon_date: '2027-12-02'
   scenarios:
   - falsifiers:
-    - Evidencia posterior verificable que muestre desempeño operativo que invalide
-      el uso del extremo bajo como ancla.
+    - Un método de valoración con inputs fechados que justifique otro nivel.
+    - Evidencia nueva que invalide la comparabilidad del rango de objetivos.
     id: BEAR
     key_assumptions:
-    - El objetivo bajo observado de USD 260 se usa como ancla de escenario.
-    - No se asume una caída específica de ingresos o FCF, porque no hay guía futura
-      respaldada en el paquete.
-    rationale: Ancla en el extremo bajo del rango de objetivos de analistas observado,
-      no valoración intrínseca propia. Es el resultado adverso dentro del rango publicado;
-      el paquete no permite atribuirlo a una previsión operativa concreta.
+    - El precio objetivo bajo de analistas continúa siendo un ancla comparable para
+      el horizonte.
+    - No se dispone de evidencia suficiente para justificar una desviación cuantitativa
+      de ese ancla.
+    rationale: 'Ancla observada: extremo bajo del rango de objetivos de analistas.
+      Es el resultado adverso dentro del rango disponible; los márgenes brutos reducidos
+      y la falta de evidencia sobre sostenibilidad del FCF son riesgos, no una valoración
+      intrínseca ni una predicción.'
     sources:
-    - as_of_date: '2026-11-21'
+    - as_of_date: '2026-12-02'
       name: stockanalysis
       url: https://stockanalysis.com/stocks/cah/forecast/
     target_price: 260
   - falsifiers:
-    - Evidencia posterior verificable que muestre desempeño operativo que invalide
-      el uso del extremo alto como ancla.
+    - Un método de valoración con inputs fechados que justifique otro nivel.
+    - Evidencia nueva que invalide la comparabilidad del rango de objetivos.
     id: BULL
     key_assumptions:
-    - El objetivo alto observado de USD 330 se usa como ancla de escenario.
-    - No se presupone aceleración de crecimiento, expansión de margen o retorno sobre
-      capital sin evidencia fechada.
-    rationale: Ancla en el extremo alto del rango de objetivos de analistas observado,
-      no valoración intrínseca propia. Es el resultado favorable dentro del rango
-      publicado; los datos disponibles no explican qué supuestos operativos sostienen
-      ese objetivo.
+    - El precio objetivo alto de analistas continúa siendo un ancla comparable para
+      el horizonte.
+    - No se dispone de evidencia suficiente para justificar una desviación cuantitativa
+      de ese ancla.
+    rationale: 'Ancla observada: extremo alto del rango de objetivos de analistas.
+      Es el mejor resultado dentro del rango disponible; los ingresos y el FCF reportados
+      aportan contexto favorable, pero no prueban que el extremo se alcance.'
     sources:
-    - as_of_date: '2026-11-21'
+    - as_of_date: '2026-12-02'
       name: stockanalysis
       url: https://stockanalysis.com/stocks/cah/forecast/
     target_price: 330
@@ -987,10 +903,10 @@ scenario_analysis:
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 46
+score_general: 56
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-11-21T14:41:54.809868-03:00'
+  calculado_at: '2026-12-02T08:00:16.894550-03:00'
   fuentes:
     stockanalysis: 300.8
     yfinance: 300.8
@@ -998,26 +914,24 @@ target_consensus:
   n_fuentes: 2
   promedio: 300.8
   source_references:
-  - as_of_date: '2026-11-21'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-11-21T14:41:54.809868-03:00'
-    observed_date: '2026-11-21'
+    observed_at: '2026-12-02T08:00:16.894550-03:00'
+    observed_date: '2026-12-02'
     target_price: 300.8
     url: https://stockanalysis.com/stocks/cah/forecast/
-  - as_of_date: '2026-11-21'
+  - as_of_date: '2026-12-02'
     name: yfinance
-    observed_at: '2026-11-21T14:41:54.809868-03:00'
-    observed_date: '2026-11-21'
+    observed_at: '2026-12-02T08:00:16.894550-03:00'
+    observed_date: '2026-12-02'
     target_price: 300.8
     url: https://finance.yahoo.com/quote/CAH/
   target_high: 330.0
   target_low: 260.0
-tesis_inversion: Cardinal Health distribuye productos farmacéuticos y médicos y presta
-  soluciones a clientes sanitarios. Los datos aportados muestran ingresos TTM de USD
-  257.752 millones, FCF TTM de USD 4.901 millones y margen bruto TTM de 3,9% al 2026-09-30;
-  la escala y la conversión de caja son evidencia favorable, pero no bastan para demostrar
-  crecimiento sostenible, reinversión rentable, retornos sobre capital o un moat.
-  La dependencia de márgenes brutos estrechos y la falta de datos de mercado direccionable,
-  cuota, ROIC y asignación de capital limitan la conclusión.
+tesis_inversion: La tesis a investigar es si Cardinal Health puede sostener el crecimiento
+  de ingresos y convertirlo en FCF mientras mejora la calidad de sus retornos y mantiene
+  el balance bajo control. La evidencia disponible muestra ingresos TTM de USD 257.752
+  millones y FCF TTM de USD 4.901 millones al 2026-09-30, pero no permite validar
+  la rentabilidad sobre capital, la reinversión ni la durabilidad de esos resultados.
 ticker: CAH
 version: '3.0'

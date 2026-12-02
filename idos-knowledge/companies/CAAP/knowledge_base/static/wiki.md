@@ -1,147 +1,126 @@
 ## 1. Visión General de la Compañía
 
-Corporación América Airports S.A. (CAAP) desarrolla, opera y administra aeropuertos mediante concesiones otorgadas por autoridades. Su actividad incluye servicios aeroportuarios y tarifas relacionadas con pasajeros, aeronaves y carga, además de actividades comerciales y otros servicios dentro de los aeropuertos.
+Corporación América Airports S.A. (CAAP) opera concesiones aeroportuarias mediante subsidiarias. El paquete de investigación describe una cartera de 52 aeropuertos en América Latina, Europa y Eurasia; no especifica la distribución por país ni la contribución de cada aeropuerto a los resultados.
 
-CAAP opera una cartera reportada de 52 aeropuertos. La empresa tiene presencia internacional; los materiales disponibles mencionan oportunidades de concesiones en Europa y Eurasia, pero no proporcionan un desglose geográfico completo de la cartera ni de los ingresos.
+La compañía obtiene y mantiene concesiones y derechos de explotación, financia y desarrolla infraestructura y presta servicios aeroportuarios. Su actividad combina servicios aeronáuticos —relacionados con pasajeros, aterrizajes y otros servicios— e ingresos comerciales no aeronáuticos, como locales, estacionamientos y otros servicios.
 
-El modelo depende de los términos de cada concesión, la actividad de aerolíneas y pasajeros, y la coordinación con autoridades, proveedores, arrendatarios y operadores de carga. Es un negocio intensivo en capital y regulado, con exposición a condiciones macroeconómicas y decisiones de las autoridades concedentes.
-
-**Contexto sectorial:** comparte exposición a concesiones aeroportuarias, tráfico aéreo y regulación con [[ASR]]. La lista existente identifica [[ASR]] dos veces; no se dispone de evidencia adicional para validar otros comparables.
+El negocio pertenece al sector de infraestructura aeroportuaria. Está sujeto a regulación y depende de los términos y plazos de las concesiones, del tráfico aéreo y de la capacidad para invertir y mantener los activos.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
 ### Fuentes de ingresos y drivers
 
-| Fuente o driver | Relación con el negocio |
-|---|---|
-| Tarifas y servicios aeroportuarios | Vinculados a pasajeros, aeronaves y carga. |
-| Actividades comerciales | Ingresos provenientes de servicios y concesiones dentro de los aeropuertos. |
-| Tráfico de pasajeros y carga | Afecta el volumen de servicios aeroportuarios y la actividad comercial. |
-| Concesiones | Permiten operar activos aeroportuarios bajo contratos y marcos regulatorios específicos. |
-| Desarrollo de infraestructura | Puede requerir inversión de capital y cumplir obligaciones asociadas a las concesiones. |
+- **Ingresos aeronáuticos:** tarifas y servicios vinculados a pasajeros, aerolíneas, aterrizajes y carga.
+- **Ingresos no aeronáuticos:** concesiones comerciales, estacionamientos y servicios a pasajeros.
+- **Drivers por verificar:** tráfico por aeropuerto, tarifas, capacidad, mezcla de pasajeros y carga, actividad comercial, términos de concesión e inversiones requeridas.
 
-### Ventajas y límites competitivos
+Las aerolíneas y los operadores de carga son clientes del ecosistema aeroportuario; los pasajeros impulsan tanto la actividad aeronáutica como parte de la comercial.
 
-Las concesiones pueden ofrecer barreras de entrada locales debido a la escala de la infraestructura, la ubicación y los derechos contractuales. La evaluación disponible califica el moat como **estrecho**: la protección efectiva varía según el contrato y puede estar limitada por regulación tarifaria, obligaciones de inversión, renovaciones o decisiones de las autoridades.
+### Moat y competencia
 
-La empresa es descrita como líder en su posición competitiva, pero los materiales no incluyen participación de mercado, comparaciones de costos ni datos por aeropuerto que permitan verificar ese posicionamiento de forma independiente.
+La evaluación de AOIF describe un **moat estrecho** y una posición competitiva de **líder**, pero no aporta comparaciones por aeropuerto ni evidencia cuantitativa que permita validar esas etiquetas. La hipótesis de ventaja competitiva se basa en la escasez de ubicaciones aeroportuarias, las necesidades de capital y las concesiones de larga duración. Su alcance depende de los derechos concedidos, la regulación y las obligaciones de inversión.
 
-La demanda es cíclica: depende del tráfico aéreo, la actividad económica y la capacidad de las aerolíneas. La exclusividad local de una concesión no elimina la exposición a competencia por futuras concesiones ni a cambios en sus condiciones.
+La competencia puede ser limitada dentro de un área aeroportuaria determinada, aunque CAAP está expuesta a competencia entre aeropuertos, destinos y medios de transporte. Entre las compañías vinculadas al sector aeroportuario figura [[ASR]]. La actividad de CAAP también comparte exposición al tráfico aéreo con aerolíneas como [[DAL]], aunque operan modelos de negocio distintos.
 
 ## 3. Perfil Financiero
 
-Las métricas siguientes proceden de los datos de investigación proporcionados. No se incluyen estados financieros detallados ni una fecha verificable de cierre para todas las cifras; deben tratarse como indicadores reportados, no como una serie financiera reconciliada.
+| Métrica | Valor reportado | Fecha o limitación |
+|---|---:|---|
+| FCF TTM | USD 452,73 millones | Al 30-09-2026, según el paquete de investigación; la fuente citada es StockAnalysis, pero no se proporciona URL. |
+| Deuda neta / caja neta | USD -261,86 millones | Al 30-09-2026, campo `net_cash_history` de StockAnalysis; el valor negativo representa caja neta según esa serie. |
+| Current ratio | 1,38x | Al 30-09-2026, StockAnalysis; no cruza el umbral configurado de 0,5x. |
+| FCF yield | 0 | Sin fecha, metodología ni precio de referencia disponibles; no debe interpretarse como una medición validada. |
+| PER | 12,07x | AOIF; sin fecha ni precio de referencia especificados. |
+| EV/EBITDA | 5,35x | AOIF; sin fecha ni metodología especificadas. |
+| Crecimiento de ingresos | 21,05% | AOIF; no se indica periodo ni definición. |
+| Margen operativo | 22,96% | AOIF; no se indica periodo ni definición. |
+| ROIC | 19,29% | AOIF; no se indica periodo ni definición. |
 
-| Métrica | Valor reportado | Periodo / fuente | Observaciones |
-|---|---:|---|---|
-| Crecimiento de ingresos | 16,65 % | Periodo no especificado en AOIF | No se proporciona desglose ni periodo de comparación. |
-| Margen operativo | 23,06 % | Periodo no especificado en AOIF | Indicador reportado; sin conciliación con estados financieros. |
-| ROIC | 18,24 % | Periodo no especificado en AOIF | No se aportan metodología ni componentes del cálculo. |
-| Crecimiento de FCF | 27,82 % | TTM; Stock Analysis, consultado según DDD con periodo de referencia 2026-09-30 | Métrica reportada; los inputs no se detallan. [Stock Analysis](https://stockanalysis.com/stocks/CAAP/statistics/) |
-| FCF yield | 0 | Periodo no especificado en AOIF | No está claro si indica FCF nulo o negativo, o falta de datos. |
-| FCF / conversión de FCF | No disponible | DDD, periodo de referencia 2026-09-30 | Se descartó el cálculo por falta de referencias explícitas a los inputs. |
-| CAGR de ingresos a 3 años | No disponible | DDD, periodo de referencia 2026-09-30 | Falta información de ingresos para FY 2022. |
-| EV/EBITDA | 5,39 | AOIF; fecha no especificada | Referencia relativa; no es una valoración intrínseca. |
-| P/E | 12,21 | AOIF; fecha no especificada | Referencia relativa; no se aportan precio y fecha verificables. |
-| Cobertura de intereses | 0 | DDD, periodo de referencia 2026-09-30 | Señalada como inferior al umbral de 2,0; la metodología no está documentada en los materiales. |
+La serie de FCF, la deuda neta y la caja neta deben interpretarse con cautela: el paquete no incluye estados financieros ni enlaces que permitan contrastar los datos. El FCF positivo y la posición de caja neta reportada son compatibles con generación de caja y desapalancamiento, pero no bastan para establecer su sostenibilidad o sus causas.
 
-### Estructura de capital y liquidez
-
-DDD señala que la deuda total supera los **USD 1.000 millones** y caracteriza la deuda neta/EBITDA como baja, pero no proporciona cifras ni fecha de medición para reconciliar ambas observaciones. La cobertura de intereses reportada como cero es un riesgo destacado que requiere verificación con estados financieros y resultados operativos.
-
-La evaluación de DDD describe una generación de FCF creciente, pero AOIF indica que no hay cifras de flujo operativo, capex y FCF para comprobar la conversión. Por ello, el crecimiento de FCF reportado no basta para concluir que el flujo sea sostenible o disponible para reducir deuda.
+No se pudo calcular de forma comparable el crecimiento de ingresos a tres años ni el crecimiento del FCF: faltan series homogéneas y enlaces a fuentes verificables. Tampoco se proporcionó historia comparable de acciones diluidas, por lo que la dilución interanual no es evaluable.
 
 ## 4. Management y Gobierno Corporativo
 
-La evaluación AOIF califica la calidad del management como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **moderado**. No se proporcionan nombres de ejecutivos, historial de decisiones de capital, porcentaje de propiedad interna, composición del directorio ni información sobre independencia, comités o remuneración.
+La evaluación AOIF califica la calidad del management como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **moderado**. Son valoraciones del paquete de investigación, no conclusiones respaldadas por datos detallados.
 
-Estas calificaciones son evaluaciones de investigación y no pueden verificarse con la información disponible. La revisión de gobierno corporativo queda pendiente de fuentes primarias.
+No se aportan resultados históricos frente a objetivos, composición del consejo, remuneración, compras o ventas de insiders, participación accionaria del equipo directivo ni política de dividendos. Por tanto, no es posible evaluar de manera independiente el gobierno corporativo ni determinar cómo se asigna el capital entre inversiones, deuda y distribuciones.
 
 ## 5. Tesis de Inversión
 
-### Caso alcista
+**Caso alcista — hipótesis pendiente de validación**
 
-- **Cartera de concesiones:** la operación de 52 aeropuertos proporciona exposición diversificada a tráfico de pasajeros, carga y actividad comercial. La diversificación por aeropuerto podría reducir la dependencia de un único activo, aunque no se dispone de un desglose de ingresos para cuantificarla.
-- **Recuperación del tráfico:** un aumento sostenido de pasajeros y carga podría elevar el uso de servicios aeroportuarios y la actividad comercial. Este es un catalizador planteado por la investigación, no una previsión confirmada.
-- **Expansión mediante nuevas concesiones:** adjudicaciones en Europa y Eurasia podrían ampliar la cartera y los ingresos; su efecto dependería de los términos contractuales, las inversiones requeridas y la financiación.
-- **Indicadores operativos reportados:** AOIF recoge crecimiento de ingresos de 16,65 %, margen operativo de 23,06 % y ROIC de 18,24 %, aunque faltan periodo, metodología y datos subyacentes para validarlos.
-- **Posible mejora financiera:** una reestructuración de deuda podría reducir los gastos financieros y mejorar la cobertura de intereses. No se aportan detalles de una operación anunciada ni de sus términos.
+- CAAP opera una cartera internacional de concesiones aeroportuarias. La escasez de ubicaciones, la intensidad de capital y la duración de algunas concesiones podrían crear barreras de entrada locales.
+- El modelo combina ingresos aeronáuticos con fuentes comerciales no aeronáuticas, lo que podría permitir monetizar el tráfico más allá de las tarifas aeroportuarias.
+- El paquete reporta FCF TTM de USD 452,73 millones y caja neta de USD 261,86 millones al 30-09-2026, según la serie atribuida a StockAnalysis. Si se confirman y mantienen, serían indicios favorables para financiar inversiones o reducir obligaciones.
+- AOIF aporta un margen operativo de 22,96% y un ROIC de 19,29%, pero no especifica periodos ni definiciones; estas cifras requieren verificación antes de incorporarlas a una tesis cuantitativa.
+- El consenso de precio objetivo reportado fue USD 31,57, frente a una cotización de USD 23,54 al 01-12-2026. La diferencia es una observación de mercado y no demuestra por sí misma infravaloración.
 
-DDD clasifica la oportunidad como **Growth** y asigna un score general de **68**. Son valoraciones del análisis, no hechos financieros auditados. La hipótesis de que el mercado subestima el valor de las concesiones tampoco está confirmada: DDD compara un precio de USD 22,88 con un consenso de USD 32,40, pero no aporta fecha, fuente de precios o composición del consenso.
+La tesis requiere comprobar el crecimiento del tráfico y los ingresos por aeropuerto, la rentabilidad incremental de las inversiones y la conversión de beneficios en flujo de caja.
 
 ## 6. Riesgos y Contra-Tesis
 
-### Caso bajista
+**Caso bajista — hipótesis pendiente de validación**
 
-La expansión y la recuperación del tráfico podrían no compensar los riesgos financieros y regulatorios. La cobertura de intereses reportada como cero, la deuda total superior a USD 1.000 millones y la falta de datos para evaluar la conversión de FCF cuestionan la capacidad de financiar inversiones y obligaciones de concesión sin deteriorar el balance.
+- **Concesiones y regulación:** cambios tarifarios, obligaciones de inversión, renegociaciones o decisiones de las autoridades concedentes pueden reducir la rentabilidad o alterar los derechos de explotación.
+- **Sensibilidad macroeconómica:** recesiones, crisis sanitarias, conflictos, restricciones de viaje o reducciones de capacidad aérea pueden debilitar el tráfico.
+- **Intensidad de capital:** las necesidades de mantenimiento, expansión y cumplimiento de obligaciones de concesión podrían limitar el FCF disponible.
+- **Calidad de la evidencia financiera:** las cifras facilitadas carecen en varios casos de periodos, definiciones o enlaces verificables; existe riesgo de construir conclusiones sobre métricas no comparables.
+- **Cobertura de intereses:** el valor reportado de interest coverage es 0, pero no se aportan gastos por intereses ni una definición suficiente para validar la métrica. No permite concluir que la cobertura sea efectivamente nula.
+- **Dilución:** no hay historia comparable de acciones diluidas para evaluar cambios en la participación económica de los accionistas.
+- **Concentración y vencimiento de concesiones:** el paquete no permite evaluar la dependencia de países, aeropuertos o concesiones concretos ni los vencimientos asociados.
 
-### Riesgos principales
+**Falsadores de la tesis**
 
-| Riesgo | Impacto potencial | Evidencia o límite |
-|---|---|---|
-| Cobertura de intereses insuficiente | Alto | DDD reporta ratio de 0 y lo marca por debajo del umbral de 2,0; faltan metodología y reconciliación financiera. |
-| Deuda y financiación | Alto | DDD señala deuda total superior a USD 1.000 millones; AOIF identifica apalancamiento y costo de financiación como riesgos. |
-| Riesgo regulatorio y contractual | Alto | Autoridades pueden modificar tarifas, exigir inversiones, cambiar condiciones o revocar concesiones. |
-| Menor tráfico aéreo | Alto | Una recesión, una caída del turismo o interrupciones operativas podrían reducir ingresos aeroportuarios y comerciales. |
-| Intensidad de capital | No cuantificado | Las inversiones de infraestructura pueden presionar el FCF; no se proporcionan cifras de capex. |
-| Calidad de la información financiera | Relevante para la tesis | Faltan datos para verificar el FCF, su conversión y varias métricas de valoración. |
-
-### Falsadores de la tesis
-
-DDD identifica como falsadores explícitos:
-
-- Deterioro continuado del tráfico de pasajeros.
-- Revocación de concesiones por autoridades locales.
-
-Además, la tesis alcista perdería sustento si la expansión de concesiones no se materializa, si el tráfico permanece estancado o si la deuda y la cobertura de intereses no mejoran pese a una recuperación operativa.
+- Datos comparables que muestren deterioro persistente del FCF o incapacidad para reducir la deuda neta.
+- Información de concesiones, competencia o regulación que contradiga la sostenibilidad económica del modelo.
+- Evidencia de que el tráfico, las tarifas o los ingresos comerciales no sostienen los retornos de las inversiones requeridas.
 
 ## 7. Catalizadores y Timeline
 
-No se proporcionan fechas confirmadas de eventos corporativos. Los horizontes indicados abajo son cualitativos; no deben interpretarse como calendarios de anuncio.
+| Catalizador o hito | Fecha esperada | Impacto potencial |
+|---|---|---|
+| Actualización de tráfico, ingresos y márgenes por aeropuerto | Sin fecha proporcionada | Permitiría evaluar la evolución de la demanda, la monetización del tráfico y las diferencias entre activos. |
+| Próxima actualización de FCF y deuda neta | Sin fecha proporcionada | Permitiría comprobar si la caja operativa financia reinversión y desapalancamiento. |
+| Actualización de términos, obligaciones y vencimientos de concesiones | Sin fecha proporcionada | Ayudaría a estimar la duración económica de los activos y el riesgo regulatorio. |
+| Nuevos resultados operativos y financieros | Sin fecha proporcionada | Podrían aportar datos para contrastar la calidad del crecimiento y las cifras financieras del paquete. |
 
-| Catalizador | Fecha esperada | Impacto potencial | Estado de evidencia |
-|---|---|---|---|
-| Recuperación del tráfico de pasajeros y carga | Sin fecha especificada; evolución a monitorear | Positivo si aumenta el volumen de tarifas y actividad comercial; negativo si el tráfico se estanca. | Catalizador planteado por DDD; no se aporta pronóstico verificable. |
-| Nuevas concesiones en Europa y Eurasia | Sin fecha especificada | Podría ampliar ingresos y margen operativo; el resultado depende de adjudicación, términos e inversión. | Oportunidad mencionada por DDD; no se identifican procesos o adjudicaciones concretas. |
-| Reestructuración de deuda | Sin fecha especificada | Potencial reducción de gastos financieros y mejora de cobertura de intereses. | Hipótesis de catalizador; no se aportan anuncios ni términos. |
-| Renovaciones, revisiones o decisiones sobre concesiones vigentes | Según cada contrato; fechas no disponibles | Puede preservar o deteriorar derechos de operación y economía de los activos. | Riesgo estructural; faltan fechas y condiciones por aeropuerto. |
+El paquete no identifica un catalizador corporativo fechado ni incluye previsiones futuras. Los hitos anteriores son necesidades de seguimiento, no eventos confirmados con calendario.
 
 ## 8. Marco de Valoración
 
-Los datos disponibles no permiten calcular con rigor un valor intrínseco. AOIF califica el margen de seguridad como **insuficiente** y señala que faltan precio y fecha de cotización verificables, cifras financieras desglosadas, deuda neta, capex, flujo de caja y supuestos de valoración.
+No hay base suficiente para calcular un valor intrínseco riguroso: faltan estados financieros fechados, supuestos verificables de crecimiento, inversión, deuda, concesiones y acciones diluidas. Los múltiplos indicados por AOIF —PER de 12,07x y EV/EBITDA de 5,35x— no incluyen fecha, precio de referencia ni definiciones, por lo que no permiten evaluar de forma fiable el margen de seguridad.
 
-### Referencias proporcionadas
+**Anclas de mercado reportadas**
 
-- AOIF reporta **EV/EBITDA de 5,39**, **P/E de 12,21** y **FCF yield de 0**. No se especifican la fecha de referencia ni los inputs.
-- DDD presenta **USD 22,88** como precio actual y **USD 32,40** como consenso, sin fecha o fuente verificable para esos valores en los materiales recibidos.
-- Los precios objetivo de escenarios —USD 27,40 para el escenario bajista y USD 36,00 para el alcista— corresponden a un horizonte del **20 de noviembre de 2027**, desde una fecha de análisis del **20 de noviembre de 2026**. Son resultados de escenarios, no estimaciones validadas con fuentes financieras detalladas.
+| Referencia | Valor | Fecha / alcance |
+|---|---:|---|
+| Cotización observada | USD 23,54 | 01-12-2026 |
+| Precio objetivo de consenso | USD 31,57 | Fecha de referencia no especificada en el paquete |
+| Escenario bajista | USD 26 | Horizonte 02-12-2027; ancla inferior del rango de objetivos de analistas, no valoración intrínseca propia |
+| Escenario alcista | USD 36 | Horizonte 02-12-2027; ancla superior del rango de objetivos de analistas, no valoración intrínseca propia |
 
-### Supuestos de escenarios reportados
+La dispersión entre la cotización y los objetivos de analistas no demuestra por sí sola un error de valoración. El paquete no aporta suficientes datos para vincular esos objetivos con supuestos operativos o financieros comprobables.
 
-| Escenario | Supuestos principales | Precio objetivo reportado | Condiciones que lo invalidarían, según DDD |
-|---|---|---:|---|
-| Bajista | Crecimiento de ingresos inferior al 3 % anual; margen bruto estable en 30 %; deuda neta sin reducción. | USD 27,40 | Mejora inesperada de cobertura de intereses o reducción significativa de deuda. |
-| Alcista | Crecimiento de ingresos superior al 8 % anual; margen bruto de 35 %; reestructuración de deuda que reduzca la carga financiera. | USD 36,00 | Deterioro regulatorio o estancamiento del tráfico aéreo. |
-
-Los materiales no aportan probabilidades para los escenarios; por tanto, no corresponde calcular un valor esperado. Para una valoración más sólida serían necesarios flujos de caja por aeropuerto o segmento, capex de mantenimiento y expansión, términos de concesión, vencimientos de deuda, tasas de financiación y una serie histórica coherente de tráfico e ingresos.
+Un marco apropiado requeriría valorar los flujos de caja de las concesiones con supuestos explícitos sobre tráfico, tarifas, ingresos comerciales, capex, impuestos, duración y condiciones de cada concesión, coste de capital y valor terminal. También convendría contrastar los resultados con múltiplos de operadores aeroportuarios comparables, incluidos los de [[ASR]], ajustando por geografía, regulación, estructura de concesiones y perfil financiero.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cuál es el desglose actualizado de los 52 aeropuertos por país, segmento y contribución a ingresos, EBITDA y FCF?
-2. ¿Cuáles son las condiciones, fechas de vencimiento, obligaciones de inversión, mecanismos tarifarios y posibilidades de renovación de cada concesión?
-3. ¿Cuál es la deuda bruta y neta, su calendario de vencimientos, moneda, costo y estructura de tasas?
-4. ¿Cómo se calcula la cobertura de intereses reportada como cero y a qué periodo corresponde?
-5. ¿Cuál fue el flujo de caja operativo, el capex de mantenimiento y expansión, y el FCF efectivo? ¿El FCF yield reportado como cero representa un valor real o falta de datos?
-6. ¿Qué periodos y definiciones sustentan el crecimiento de ingresos de 16,65 %, el margen operativo de 23,06 %, el ROIC de 18,24 % y el crecimiento de FCF de 27,82 %?
-7. ¿Qué procesos concretos de nuevas concesiones en Europa y Eurasia están en curso, y cuáles son sus requisitos de capital y rentabilidad?
-8. ¿Existe una reestructuración de deuda anunciada o negociaciones verificables? ¿Cuáles serían sus costos, condiciones y efecto esperado en intereses?
-9. ¿Cuáles son la propiedad de insiders, la composición del directorio, la independencia de sus miembros y las políticas de remuneración?
-10. ¿A qué fecha y fuente corresponden el precio de USD 22,88 y el consenso de USD 32,40? ¿Qué metodología y supuestos respaldan los precios objetivo de los escenarios?
-11. ¿Puede completarse el CAGR de ingresos de tres años con datos de FY 2022 y ejercicios posteriores? DDD indica que no pudo calcularse con la información disponible.
+1. ¿Qué tráfico, tarifas, capacidad, inversiones y términos de concesión explican el crecimiento y los retornos por aeropuerto?
+2. ¿Cuál es la historia comparable de acciones diluidas y cómo se asigna el capital entre capex, deuda y distribuciones?
+3. ¿Qué parte del FCF TTM reportado corresponde a partidas recurrentes y cómo se reconcilia con los estados financieros?
+4. ¿Qué definiciones y periodos respaldan los valores de crecimiento de ingresos, margen operativo, ROIC, PER y EV/EBITDA?
+5. ¿Cuáles son los vencimientos, requisitos de inversión y mecanismos de revisión tarifaria de las principales concesiones?
+6. ¿Cuál es la exposición de ingresos y FCF por país, aeropuerto, moneda y tipo de tráfico?
+7. ¿Cuál es el gasto por intereses y cuál sería una cobertura de intereses calculada con una definición consistente?
+8. ¿Qué concentración existe en aerolíneas, rutas, pasajeros internacionales o ingresos comerciales?
+9. ¿Qué resultados históricos ha obtenido el management frente a objetivos y qué incentivos alinean su remuneración con los accionistas?
+
+**Estado de la investigación:** pendiente de decisión. La evidencia disponible permite priorizar CAAP para investigación, pero no validar un error de valoración ni estimar con rigor su valor intrínseco.
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[ASR|Grupo Aeroportuario del Sureste, S. A. B. de C. V.]]
+- **Same Sector**: [[ASR|Grupo Aeroportuario del Sureste, S. A. B. de C. V.]], [[CAR|Avis Budget Group, Inc.]], [[CAT|Caterpillar Inc.]], [[DAL|Delta Air Lines, Inc.]], [[DE|Deere & Company]], [[EFX|Equifax Inc.]], [[FDX|FedEx Corporation]], [[GE|GE Aerospace]], [[HON|Honeywell International Inc.]], [[JCI|Johnson Controls International plc]], [[LMT|Lockheed Martin Corporation]], [[MMM|3M Company]], [[PAM|Pampa Energía S.A.]], [[PBI|Pitney Bowes Inc.]], [[RTX|RTX Corporation]], [[SIEGY|Siemens Aktiengesellschaft]], [[SNA|Snap-on Incorporated]], [[UNP|Union Pacific Corporation]]
 - **Same Industry**: [[ASR|Grupo Aeroportuario del Sureste, S. A. B. de C. V.]]
