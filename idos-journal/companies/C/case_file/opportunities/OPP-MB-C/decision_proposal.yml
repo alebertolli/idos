@@ -7,8 +7,8 @@ assessments:
     findings:
     - detail: 'Excellent margins: 31.99%'
       type: POSITIVE
-    generated_at: '2026-11-20T11:22:40.783685-03:00'
-    id: BusinessAssessmentEngine-20261120112240
+    generated_at: '2026-12-02T08:08:04.813266-03:00'
+    id: BusinessAssessmentEngine-20261202080804
     recommendation: NEUTRAL
     risks: []
     score: 62
@@ -23,8 +23,8 @@ assessments:
     - detail: Private family portfolio source is not connected; portfolio fit is not
         assessed
       type: PENDING
-    generated_at: '2026-11-20T11:22:40.783745-03:00'
-    id: PortfolioAssessmentEngine-20261120112240
+    generated_at: '2026-12-02T08:08:04.813301-03:00'
+    id: PortfolioAssessmentEngine-20261202080804
     recommendation: NOT_ASSESSED
     risks:
     - detail: Do not infer capacity, diversification, or position count from missing
@@ -45,7 +45,7 @@ assessments:
       type: DIMENSION
     - dimension: valuation_gap
       level: MEDIUM
-      score: 60
+      score: 50
       type: DIMENSION
     - dimension: market_expectations
       level: MEDIUM
@@ -53,7 +53,7 @@ assessments:
       type: DIMENSION
     - dimension: catalysts
       level: MEDIUM
-      score: 40
+      score: 45
       type: DIMENSION
     - dimension: technical_confirmation
       level: MEDIUM
@@ -63,11 +63,11 @@ assessments:
       level: MEDIUM
       score: 60
       type: DIMENSION
-    generated_at: '2026-11-20T11:22:40.783730-03:00'
-    id: RecoveryAssessmentEngine-20261120112240
+    generated_at: '2026-12-02T08:08:04.813292-03:00'
+    id: RecoveryAssessmentEngine-20261202080804
     recommendation: MODERATE
     risks: []
-    score: 51
+    score: 50
     status: COMPLETED
     version: '1.0'
   RiskAssessmentEngine:
@@ -78,8 +78,8 @@ assessments:
     findings:
     - detail: Low leverage
       type: POSITIVE
-    generated_at: '2026-11-20T11:22:40.783740-03:00'
-    id: RiskAssessmentEngine-20261120112240
+    generated_at: '2026-12-02T08:08:04.813298-03:00'
+    id: RiskAssessmentEngine-20261202080804
     recommendation: LOW_RISK
     risks:
     - detail: 'Current ratio below 1: 0.0x'
@@ -92,20 +92,18 @@ assessments:
     dependencies: []
     engine: ValuationAssessmentEngine
     evidence_ids: []
-    findings:
-    - detail: 'Price target upside: 30.6%'
-      type: POSITIVE
-    generated_at: '2026-11-20T11:22:40.783701-03:00'
-    id: ValuationAssessmentEngine-20261120112240
+    findings: []
+    generated_at: '2026-12-02T08:08:04.813276-03:00'
+    id: ValuationAssessmentEngine-20261202080804
     recommendation: FAIR
     risks:
     - detail: Negative free cash flow yield
       type: FCF
-    score: 60
+    score: 40
     status: COMPLETED
     version: '1.1'
-conviction_score: 59
-created_at: '2026-11-20T11:22:40.783822-03:00'
+conviction_score: 54
+created_at: '2026-12-02T08:08:04.813339-03:00'
 financial_data_quality:
   as_of_basis: period_end_date
   as_of_date: '2026-09-30'
@@ -117,15 +115,15 @@ financial_data_quality:
   source: stockanalysis.com
   status: good
   unreconciled_core_metrics: []
-generated_at: '2026-11-20T11:22:40.783959-03:00'
+generated_at: '2026-12-02T08:08:04.813406-03:00'
 opportunity_id: OPP-MB-C
 reasoning: 'Rules blocked: RULE-001, RULE-005, RULE-008'
 recommendation: BLOCKED
 rules_details:
   RULE-001: 'Business quality: 62/70'
-  RULE-003: 'Rerating: 51/50'
+  RULE-003: 'Rerating: 50/50'
   RULE-004: 'Risk: 70/50'
-  RULE-005: 'Conviction: 59/65'
+  RULE-005: 'Conviction: 54/65'
   RULE-008: 'Asimetría provisional; autorización bloqueada: Bear debe mostrar downside
     y Bull upside frente al precio actual'
   RULE-010: Fuente y fecha de corte verificadas; cobertura 5/5

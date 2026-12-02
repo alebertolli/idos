@@ -1,0 +1,29 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación requerida'
+- 'Market error: No validado con la evidencia disponible.'
+- 'Thesis: CAAP opera concesiones aeroportuarias y el paquete describe 52 aeropuertos
+  en América Latina, Europa y Eurasia. La evidencia financiera suministrada muestra
+  FCF positivo y una reducción de la deuda ne'
+generated_at: '2026-12-02T08:00:13.651791-03:00'
+id: ass-dfffe6d9
+recommendation: REVIEW
+risks:
+- evidencia: StockAnalysis, campo net_cash_history, Current al 2026-09-30.
+  riesgo: 'La deuda neta reportada continúa siendo negativa en caja neta: USD -261.86
+    millones al 2026-09-30.'
+- evidencia: El valor reportado de interest_coverage_ratio es 0, pero no se suministra
+    gasto por intereses y la métrica no valida la definición requerida.
+  riesgo: La evidencia no permite verificar costos de intereses ni calcular cobertura
+    de intereses compatible con EBIT dividido por gasto por intereses.
+- evidencia: No incluidos en el paquete financiero suministrado.
+  riesgo: 'La calidad de crecimiento y reinversión no está demostrada: faltan datos
+    de tráfico, capacidad, tarifas, capex y retornos sobre capital.'
+- evidencia: Sólo se aporta shares_outstanding actual, sin historia de acciones diluidas
+    ni datos de gobierno corporativo.
+  riesgo: No hay datos suficientes para evaluar dilución o concentración de control
+    y sus implicaciones para accionistas.
+score: 55
+status: COMPLETED
+version: '3.0'

@@ -1,158 +1,194 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Los ingresos TTM reportados al 2027-09-30 son inferiores a los del
-      2026-09-30.
+  - condition: Los ingresos aumentan en dos segmentos o menos frente a sus comparables
+      de 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El crecimiento es inferior al 3% con una definición contable comparable.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La empresa deja de reportar información suficiente para construir una
-      comparación TTM consistente.
+  - condition: Citigroup no publica información que permita comparar los ingresos
+      de los cinco segmentos, ni ofrece una conciliación suficiente.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Los ingresos TTM reportados al 2027-09-30 son inferiores a los del 2026-09-30.
-  - El crecimiento es inferior al 3% con una definición contable comparable.
-  - La empresa deja de reportar información suficiente para construir una comparación
-    TTM consistente.
+  - Los ingresos aumentan en dos segmentos o menos frente a sus comparables de 2026.
+  - Citigroup no publica información que permita comparar los ingresos de los cinco
+    segmentos, ni ofrece una conciliación suficiente.
   horizon: medio
   id: H1-OPP-MB-C
   opportunity_id: OPP-MB-C
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-15'
+    deadline: '2028-02-15'
     expected: 3.0
     met: null
-    metric: Variación de ingresos TTM reportados
-    prediction: Los ingresos TTM reportados al 2027-09-30 serán al menos un 3% superiores
-      a los ingresos TTM reportados al 2026-09-30, comparados con la misma definición
-      contable y moneda de reporte.
-    unit: porcentaje mínimo frente al 2026-09-30
+    metric: Número de segmentos con crecimiento interanual de ingresos
+    prediction: En los resultados anuales de 2027, los ingresos de al menos tres de
+      los cinco segmentos serán superiores a los de sus períodos comparables de 2026,
+      usando las definiciones de segmentos vigentes en cada período o una conciliación
+      publicada por Citigroup.
+    unit: segmentos de cinco, como mínimo
   priority: important
   probability: 0.5
-  rationale: Los ingresos TTM al 2026-09-30 superan los de FY 2025, pero esos períodos
-    no son directamente comparables y no se proporcionó un desglose que permita atribuir
-    el aumento a crecimiento orgánico, precios, volúmenes o factores temporales. La
-    diversificación de negocios podría sostener los ingresos, pero esta hipótesis
-    requiere confirmación con resultados posteriores.
-  review_trigger: Dejar de creerla si los ingresos TTM publicados para el 2027-06-30
-    no superan en al menos un 1% el nivel TTM del 2026-09-30, salvo que una reclasificación
-    contable impida la comparación.
+  rationale: La entidad está diversificada en cinco segmentos, pero la información
+    disponible no demuestra que esa diversificación se traduzca en crecimiento. La
+    hipótesis se confirmaría si los ingresos aumentan en al menos tres segmentos frente
+    a sus períodos comparables; no presupone de antemano cuál será el motor.
+  review_trigger: Dejar de creerla cuando la publicación anual de resultados de 2027
+    muestre crecimiento en dos segmentos o menos, o cuando venza el 2028-02-15 sin
+    datos comparables suficientes.
   secondary_hypotheses: []
-  statement: Citigroup mantendrá crecimiento de ingresos durante los próximos cuatro
-    trimestres, aunque la evidencia disponible no permite concluir que el crecimiento
-    reciente sea sostenible.
+  statement: Citigroup logrará crecimiento de ingresos en la mayoría de sus cinco
+    segmentos reportados durante el próximo año, señal de que la actividad de negocio
+    se está expandiendo de forma amplia y no depende de un único segmento.
   status: ACTIVE
   ticker: C
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El ROTCE del ejercicio fiscal 2027 es inferior al 10%.
+  - condition: El ingreso neto TTM publicado a más tardar el 2028-01-31 es inferior
+      al 110% del ingreso neto TTM de referencia.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La empresa no publica datos suficientes para calcular el ROTCE con
-      una metodología comparable.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El resultado depende de partidas extraordinarias que, excluidas de
-      forma consistente, dejan el ROTCE por debajo del 10%.
+  - condition: La comparación no puede conciliarse por cambios contables o de presentación
+      y Citigroup no proporciona una serie comparable.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El ROTCE del ejercicio fiscal 2027 es inferior al 10%.
-  - La empresa no publica datos suficientes para calcular el ROTCE con una metodología
-    comparable.
-  - El resultado depende de partidas extraordinarias que, excluidas de forma consistente,
-    dejan el ROTCE por debajo del 10%.
+  - El ingreso neto TTM publicado a más tardar el 2028-01-31 es inferior al 110% del
+    ingreso neto TTM de referencia.
+  - La comparación no puede conciliarse por cambios contables o de presentación y
+    Citigroup no proporciona una serie comparable.
   horizon: medio
   id: H2-OPP-MB-C
   opportunity_id: OPP-MB-C
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-02-15'
+    deadline: '2028-01-31'
     expected: 10.0
     met: null
-    metric: ROTCE del ejercicio fiscal 2027
-    prediction: El ROTCE reportado para el ejercicio fiscal 2027 será igual o superior
-      al 10%.
+    metric: Cambio del ingreso neto TTM frente a la referencia disponible al 2026-12-02
+    prediction: El ingreso neto de los cuatro trimestres más recientes publicados
+      a más tardar el 2027-12-31 será al menos un 10% superior al ingreso neto TTM
+      de referencia disponible al 2026-12-02, calculado con la misma definición contable.
     unit: porcentaje mínimo
   priority: critical
   probability: 0.5
-  rationale: La información suministrada no demuestra que el crecimiento de ingresos
-    genere retornos atractivos sobre capital. La conversión de ingresos en rentabilidad
-    depende de gastos, pérdidas crediticias, composición de negocios y capital empleado;
-    por ello, el ROTCE es una prueba directa de la calidad económica del crecimiento.
-  review_trigger: Dejar de creerla si el ROTCE de los primeros nueve meses de 2027,
-    calculado con la metodología divulgada por la empresa, es inferior al 9% y la
-    compañía no eleva su previsión para el cierre del ejercicio.
+  rationale: El ingreso neto TTM es una observación verificable, pero el paquete no
+    demuestra un mecanismo de crecimiento rentable. Esta hipótesis pone a prueba si
+    la actividad de la entidad puede traducirse en una mejora material del resultado,
+    sin atribuirla de antemano a un segmento o a una causa no documentada.
+  review_trigger: Dejar de creerla si dos publicaciones trimestrales consecutivas
+    muestran un ingreso neto TTM inferior al 110% de la referencia o, en todo caso,
+    si el umbral no se alcanza para el 2028-01-31.
   secondary_hypotheses:
   - H1-OPP-MB-C
-  statement: Citigroup elevará su rentabilidad sobre el capital tangible, pero el
-    crecimiento de ingresos por sí solo no bastará si los costos o las necesidades
-    de capital aumentan.
+  statement: Citigroup aumentará su ingreso neto TTM en al menos un 10% respecto del
+    ingreso neto TTM reportado y verificable más reciente disponible al 2026-12-02.
   status: ACTIVE
   ticker: C
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La relación precio/valor contable tangible aumenta menos de 0,10 veces
-      respecto al 2026-11-20.
+  - condition: La RoTCE de los cuatro trimestres más recientes queda menos de 1,00
+      punto porcentual por encima de la referencia.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La relación disminuye frente al nivel del 2026-11-20.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Un cambio en la definición de valor contable tangible impide una comparación
-      consistente.
+  - condition: La mejora depende de un cambio de definición o de presentación y no
+      puede reconstruirse con una metodología comparable.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La relación precio/valor contable tangible aumenta menos de 0,10 veces respecto
-    al 2026-11-20.
-  - La relación disminuye frente al nivel del 2026-11-20.
-  - Un cambio en la definición de valor contable tangible impide una comparación consistente.
+  - La RoTCE de los cuatro trimestres más recientes queda menos de 1,00 punto porcentual
+    por encima de la referencia.
+  - La mejora depende de un cambio de definición o de presentación y no puede reconstruirse
+    con una metodología comparable.
   horizon: medio
   id: H3-OPP-MB-C
   opportunity_id: OPP-MB-C
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-19'
-    expected: 0.1
+    deadline: '2028-01-31'
+    expected: 1.0
     met: null
-    metric: Cambio en la relación precio/valor contable tangible
-    prediction: La relación entre precio de cierre de la acción y valor contable tangible
-      por acción al 2027-11-19 será al menos 0,10 veces superior a la misma relación
-      calculada al 2026-11-20.
-    unit: veces por encima del nivel del 2026-11-20
-  priority: informational
+    metric: Cambio de la RoTCE frente a la referencia disponible al 2026-12-02
+    prediction: La rentabilidad sobre el capital tangible (RoTCE), calculada con la
+      definición publicada por Citigroup, para los cuatro trimestres más recientes
+      divulgados a más tardar el 2027-12-31 superará en al menos 1,00 punto porcentual
+      la referencia más reciente disponible al 2026-12-02.
+    unit: punto porcentual mínimo
+  priority: critical
   probability: 0.5
-  rationale: La evidencia disponible no establece si la valoración de mercado refleja
-    correctamente los beneficios futuros. Una mejora verificable de rentabilidad podría
-    reducir la incertidumbre sobre la capacidad de generar retornos sobre capital
-    y favorecer una revaloración, aunque las condiciones generales del mercado también
-    pueden contrarrestarla.
-  review_trigger: Dejar de creerla si, al 2027-05-20, la relación precio/valor contable
-    tangible está al menos 0,05 veces por debajo del nivel del 2026-11-20 y no hay
-    una mejora observable en el ROTCE reportado.
+  rationale: La tesis positiva requiere validar retornos sobre capital atractivos,
+    pero la información entregada no permite afirmar que ya lo sean ni que vayan a
+    mejorar. Un aumento medible de la rentabilidad sobre capital tangible sería evidencia
+    de mejor conversión del capital en resultados; el umbral se evalúa frente al dato
+    reportado, no frente a una cifra asumida.
+  review_trigger: Dejar de creerla si una publicación de resultados muestra una caída
+    de la RoTCE de al menos 1,00 punto porcentual frente a la referencia y la siguiente
+    no revierte esa caída, o si el umbral no se alcanza para el 2028-01-31.
   secondary_hypotheses:
   - H2-OPP-MB-C
-  statement: Si Citigroup demuestra crecimiento de ingresos y mejora de rentabilidad,
-    su valoración relativa al valor contable tangible aumentará; esta hipótesis no
-    presupone que el mercado esté actualmente subestimando sus beneficios.
+  statement: La rentabilidad sobre el capital tangible de Citigroup mejorará al menos
+    100 puntos básicos frente a su valor de referencia verificable al 2026-12-02.
+  status: ACTIVE
+  ticker: C
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El múltiplo al cierre del 2027-12-31 es inferior al nivel de referencia
+      más 0,10 veces.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La comparación utiliza valores contables tangibles no comparables y
+      no existe una conciliación que permita reconstruir la serie.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El múltiplo al cierre del 2027-12-31 es inferior al nivel de referencia más 0,10
+    veces.
+  - La comparación utiliza valores contables tangibles no comparables y no existe
+    una conciliación que permita reconstruir la serie.
+  horizon: medio
+  id: H4-OPP-MB-C
+  opportunity_id: OPP-MB-C
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-31'
+    expected: 0.1
+    met: null
+    metric: Variación del múltiplo precio/valor contable tangible frente al 2026-12-02
+    prediction: El múltiplo precio/valor contable tangible, calculado con precio de
+      cierre y valor contable tangible por acción publicados, será al menos 0,10 veces
+      superior al nivel de referencia del 2026-12-02 en la fecha de cierre del 2027-12-31.
+    unit: veces, como mínimo
+  priority: informational
+  probability: 0.5
+  rationale: El paquete no incluye valoración fundamental ni expectativas de consenso,
+    por lo que no permite afirmar que el mercado esté equivocado. Si los datos posteriores
+    confirman crecimiento de ingresos y una mejora de rentabilidad, una expansión
+    del múltiplo sería un resultado de mercado comprobable; si no, la hipótesis quedará
+    refutada sin atribuir al mercado una expectativa específica.
+  review_trigger: Dejar de creerla si el múltiplo permanece por debajo del umbral
+    durante 20 sesiones bursátiles consecutivas al cierre del 2027-12-31, o si los
+    datos no permiten una comparación reproducible.
+  secondary_hypotheses:
+  - H1-OPP-MB-C
+  - H3-OPP-MB-C
+  statement: El múltiplo precio/valor contable tangible de Citigroup aumentará frente
+    al nivel observable al 2026-12-02, pero este resultado se tratará como una hipótesis
+    de mercado, no como evidencia previa de infravaloración.
   status: ACTIVE
   ticker: C
   version: 1

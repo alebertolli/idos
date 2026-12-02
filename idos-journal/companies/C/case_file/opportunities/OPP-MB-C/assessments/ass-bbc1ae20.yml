@@ -1,0 +1,36 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación requerida'
+- 'Market error: No validado. El precio está por debajo del rango de objetivos de
+  analistas proporcionado, pero esa diferencia no prueba infravaloración ni establece
+  valor intrínseco.'
+- 'Thesis: Citigroup es una entidad financiera diversificada con cinco segmentos descritos
+  en el resumen; sus ingresos TTM reportados y su ingreso neto TTM son observaciones
+  verificables, pero el paquete no demu'
+generated_at: '2026-12-02T07:56:46.362797-03:00'
+id: ass-bbc1ae20
+recommendation: REVIEW
+risks:
+- evidencia: StockAnalysis reporta EBIT y EBITDA como n/a para el período TTM terminado
+    el 2026-09-30.
+  riesgo: 'Visibilidad limitada sobre retornos y eficiencia: el paquete no aporta
+    datos verificables de EBIT ni EBITDA y no permite calcular deuda neta/EBITDA.'
+- evidencia: StockAnalysis reporta FCF de -1,724 para TTM terminado el 2026-09-30
+    y -74,152 para FY 2025.
+  riesgo: FCF reportado negativo en TTM y ejercicios recientes; su interpretación
+    para una entidad bancaria requiere cautela y no equivale por sí sola a una medida
+    de solvencia.
+- evidencia: El resumen describe segmentos y servicios, pero no incluye métricas de
+    mercado o competencia.
+  riesgo: La evidencia no contiene cuotas de mercado, penetración, datos de clientes
+    ni medidas de diferenciación; no permite verificar el mercado direccionable o
+    la durabilidad del moat.
+- evidencia: Sólo se proporciona una observación de acciones en circulación y no se
+    suministran series de acciones diluidas ni medidas verificables de retornos sobre
+    capital.
+  riesgo: Los datos disponibles no bastan para evaluar asignación de capital, dilución
+    o retornos sobre capital de forma completa.
+score: 58
+status: COMPLETED
+version: '3.0'

@@ -1,127 +1,159 @@
 ## 1. Visión General de la Compañía
 
-Avis Budget Group, Inc. (CAR) es un operador de alquiler de automóviles y camiones, car sharing y servicios de movilidad. Su modelo exige adquirir o financiar vehículos, distribuirlos entre ubicaciones y canales de reserva, y gestionar mantenimiento, disponibilidad y venta de unidades al final de su ciclo de uso.
+Avis Budget Group, Inc. (NYSE: CAR) opera una plataforma de alquiler de automóviles y camiones y servicios relacionados con movilidad. Su actividad incluye adquirir o financiar vehículos, distribuirlos entre ubicaciones y canales digitales, gestionar reservas y utilización, y alquilar la flota a clientes.
 
-La compañía atiende principalmente a viajeros de ocio, viajeros de negocios y clientes corporativos. Su actividad está expuesta a los ciclos de viajes y a la economía, así como a la competencia por clientes y flota. La información disponible describe una presencia en diversas regiones, pero no especifica países, distribución de ingresos ni cifras por segmento.
+- **Productos identificados:** alquiler de automóviles y alquiler de camiones.
+- **Clientes:** viajeros de ocio y clientes comerciales o corporativos.
+- **Geografía:** se describe una presencia internacional y operaciones en varias regiones; no se aportan detalles geográficos por región.
+- **Sector y perfil:** alquiler de vehículos, intensivo en capital y expuesto al ciclo económico, los viajes y la estacionalidad.
+- **Clasificación de la oportunidad:** cíclica. La evidencia disponible no demuestra crecimiento compuesto durable ni una ventaja competitiva amplia.
 
-Compañías del mismo sector indicadas en la wiki: [[ASR]] y [[CAAP]]. Las compañías pueden compartir exposición a la demanda de viajes, aunque no se aportan datos comparativos sobre sus modelos o resultados.
+**Fuentes de investigación:** análisis DDD y AOIF proporcionados; las métricas financieras de AOIF no incluyen período, fuente ni fecha de corte salvo indicación expresa.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-### Drivers de ingresos y rentabilidad
+### Fuentes de ingresos y drivers
 
-Los principales factores que pueden influir en los resultados son:
+Los ingresos dependen principalmente del alquiler de vehículos. Los factores que pueden influir en la actividad y la rentabilidad incluyen:
 
+- Utilización de la flota y volumen de alquileres.
+- Tarifas y precios por día.
+- Mezcla de clientes, canales y ubicaciones.
+- Costes de adquisición, financiación, mantenimiento y renovación de vehículos.
+- Valor residual de los vehículos al venderlos.
 - Demanda de viajes y actividad económica.
-- Tarifas de alquiler y mezcla de clientes.
-- Utilización de la flota.
-- Costos de adquisición, financiación y mantenimiento de vehículos.
-- Precio de venta y valor residual de los vehículos al retirarlos de la flota.
-- Eficiencia en la asignación de vehículos entre ubicaciones y canales.
 
-La gestión de flota es central: una utilización o unos precios más altos pueden mejorar la rentabilidad, mientras que una flota excesiva, una demanda débil o valores residuales inferiores a los esperados pueden reducir márgenes y caja.
+Estos factores se desprenden de la descripción del modelo y de los riesgos identificados en DDD y AOIF; no se aportan series cuantitativas para medir su evolución.
 
 ### Moat y competencia
 
-La investigación caracteriza la posición competitiva como de liderazgo y el moat como estrecho. La escala, el reconocimiento de marca, la presencia internacional, las relaciones comerciales y la capacidad de gestionar una flota pueden aportar ventajas operativas. Sin embargo, no hay evidencia suficiente para concluir que estas ventajas constituyan un moat durable o que protejan a la compañía de la competencia en precios y de los ciclos de la industria.
+AOIF caracteriza la posición competitiva como **líder**, pero el moat como **estrecho**. La escala, el reconocimiento de marca, la presencia en aeropuertos y otros puntos de alquiler, y los sistemas de reservas pueden respaldar la posición comercial. Sin embargo, la industria se describe como competitiva, cíclica y sensible al precio.
 
-La industria se describe como cíclica y competitiva. La posible escala o notoriedad de marca, por sí solas, no demuestran una ventaja sostenible.
+No se aportan comparaciones de cuota de mercado, precios, utilización o rentabilidad frente a competidores. Las compañías del listado sectorial existente que pueden servir como referencias de contexto de transporte y viajes incluyen [[ASR]], [[CAAP]] y [[DAL]]; la información disponible no establece que sean competidores directos de CAR.
 
 ## 3. Perfil Financiero
 
-Las métricas siguientes proceden de los inputs de investigación. No se proporcionaron documentos primarios ni definiciones detalladas para reconciliarlas; deben tratarse como cifras reportadas por dichos inputs, no como una revisión de estados financieros.
+Las cifras de AOIF se presentan sin período, fecha de corte ni fuente especificados. Deben tratarse como referencias pendientes de verificación. La cifra de FCF de DDD sí indica TTM y fecha de corte.
 
-| Métrica | Valor reportado | Fecha / contexto | Observación |
+| Métrica | Valor informado | Período / fecha | Observación |
 |---|---:|---|---|
-| Crecimiento de ingresos | −0,6% | Periodo no especificado | La investigación lo caracteriza como ligeramente negativo. |
-| Margen operativo | 11,54% | Periodo no especificado | No se proporciona serie histórica ni definición del periodo. |
-| ROIC | 4,69% | Periodo no especificado | No se aportan metodología ni comparativos. |
-| EV/EBITDA | 21,36× | Fecha de referencia no especificada | No se incluyen componentes, periodo del EBITDA ni metodología. |
-| Flujo de caja libre (FCF) | 173 millones | TTM terminado el 2026-06-30 | La moneda figura como `provider_financial_currency`; no se proporciona definición ni reconciliación. |
+| Crecimiento de ingresos | -0,6% | No especificado | AOIF califica la tendencia financiera como deteriorándose. |
+| Margen operativo | 11,54% | No especificado | Métrica de referencia; requiere validar período y base de cálculo. |
+| ROIC | 4,68% | No especificado | Métrica de referencia; no se aporta serie histórica. |
+| EV/EBITDA | 21,68x | No especificado | AOIF; no se especifican precio, EBITDA ni fecha de cálculo. |
+| PER | 0 | No especificado | Valor reportado por AOIF, sin contexto suficiente para interpretarlo. |
+| FCF yield | 0% | No especificado | AOIF; no se proporciona metodología ni denominador. |
+| FCF TTM | USD 329 millones | TTM al 30-09-2026 | DDD; no se proporciona desglose de flujo operativo, inversión ni reconciliación. |
 
-La tendencia financiera se calificó como deteriorándose, en función de métricas proporcionadas de crecimiento de ingresos, margen operativo y ROIC. No se aportaron cifras de flujo de caja operativo que permitan evaluar la conversión a FCF, ni una conciliación entre caja corporativa y flujos vinculados a financiación, compra o rotación de vehículos.
+**Tendencia:** AOIF califica la tendencia financiera como deteriorándose. DDD señala crecimiento de ingresos TTM, pero el valor numérico está incompleto en el material recibido. No es posible reconciliar esta referencia con el -0,6% de AOIF sin conocer períodos y definiciones.
 
-**Estructura de capital:** la deuda corporativa, la deuda asociada a vehículos, vencimientos, costo de financiación y liquidez no están detallados en los inputs. Por ello, no es posible evaluar aquí el apalancamiento total ni distinguir con precisión las obligaciones corporativas de las relacionadas con la flota.
+**Estructura de capital y liquidez:** no se aportan cifras de deuda corporativa, financiación de flota, vencimientos, tasas, covenants ni fuentes de liquidez. Por ello, no puede evaluarse de forma suficiente el apalancamiento ni el riesgo de refinanciación. La flota financiada o adquirida constituye un elemento central del modelo, pero no se especifican su tamaño ni su estructura de financiación.
 
 ## 4. Management y Gobierno Corporativo
 
-La evaluación disponible califica la calidad del management como regular, la alineación de insiders como débil y la asignación de capital como neutral. Estas apreciaciones son preliminares: los inputs no incluyen documentación primaria sobre el equipo directivo, compensación e incentivos, propiedad accionaria, transacciones de insiders, recompras, adquisiciones o decisiones de endeudamiento.
+La información disponible no permite una evaluación detallada del liderazgo ni del gobierno corporativo.
 
-Tampoco se aportan datos sobre la composición, independencia, experiencia o comités del board. No hay base suficiente para emitir una conclusión más específica sobre gobierno corporativo.
+- **Calidad de gestión:** AOIF la califica como regular; DDD indica que faltan datos primarios para evaluar decisiones de asignación de capital.
+- **Asignación de capital:** AOIF la califica como neutral, pero no aporta ejemplos de decisiones recientes.
+- **Alineamiento de insiders:** AOIF lo califica como débil; no se incluyen datos de propiedad, transacciones de insiders ni remuneración que permitan verificar esa valoración.
+- **Consejo de administración:** no se aportan composición, independencia, experiencia ni estructura de comités.
+
+Las calificaciones anteriores son evaluaciones de los análisis proporcionados, no hechos confirmados con documentación corporativa.
 
 ## 5. Tesis de Inversión
 
-**Tesis potencial — exposición cíclica a una eventual recuperación operativa.** Avis Budget podría beneficiarse de una mejora en la demanda de viajes, las tarifas y la utilización de la flota. Dada la relevancia de estos factores para la economía del alquiler de vehículos, una recuperación sostenida podría impulsar la rentabilidad y el flujo de caja.
+### Caso alcista
 
-Elementos que respaldan la tesis, con las limitaciones de evidencia señaladas:
+La tesis alcista depende de que CAR convierta su escala, marcas, red de ubicaciones y canales de reserva en una operación rentable a través del ciclo.
 
-- El modelo opera a escala y cuenta con marcas reconocidas y presencia en diversas regiones, según la descripción de negocio proporcionada. Esto puede apoyar la gestión de flota y el acceso a clientes, pero no prueba por sí solo un moat durable.
-- La investigación identifica como catalizador una mejora sostenida de utilización y precios que impulse la rentabilidad a través del ciclo. La probabilidad indicada fue **35%**, con impacto potencial **alto** y horizonte **medio**; la confianza de esa estimación es baja.
-- Una secuencia de resultados que muestre estabilización o mejora de ingresos, márgenes y flujo de caja podría respaldar una reevaluación del negocio. La probabilidad indicada fue **45%**, con impacto **medio** y horizonte **corto**; la confianza también es baja.
+1. **Estabilización operativa:** resultados trimestrales que acrediten estabilización o mejora de ingresos, margen operativo y flujo de caja podrían reducir la incertidumbre sobre la tendencia del negocio. DDD asigna a este catalizador una probabilidad del 40%, con confianza baja.
+2. **Mejora de utilización y precios:** una recuperación sostenida de utilización y tarifas podría aumentar la rentabilidad de la flota. DDD asigna a este catalizador una probabilidad del 30%, con confianza baja.
+3. **Gestión de flota:** una administración eficaz del tamaño y composición de la flota podría moderar los efectos de cambios en la demanda, los costes y los valores residuales. Esta es una hipótesis contraria a la lectura bajista planteada por DDD, no un resultado demostrado.
+4. **Flujo de caja:** DDD informa FCF TTM de USD 329 millones al 30-09-2026. La cifra requiere conciliación con los componentes de caja y con la inversión necesaria para mantener y financiar la flota.
 
-La investigación clasifica la oportunidad como **cíclica** y la opinión de valoración como **justa**. No hay evidencia suficiente para sostener una tesis de *deep value* ni para confirmar que el mercado infravalore los activos o la capacidad normalizada de generar caja.
+**Síntesis:** CAR puede ofrecer exposición a una recuperación de viajes y alquileres, pero la evidencia proporcionada no demuestra que esa recuperación ya esté ocurriendo ni que el negocio tenga un moat amplio o un crecimiento durable.
 
 ## 6. Riesgos y Contra-Tesis
 
-### Caso bajista y riesgos clave
+### Caso bajista y riesgos principales
 
-| Riesgo | Impacto indicado | Probabilidad indicada | Implicación |
-|---|---|---|---|
-| Menor demanda de viajes o debilidad económica | Alto | Media | Puede reducir tarifas y utilización, presionando ingresos y rentabilidad. |
-| Caída de valores residuales o desajuste entre flota y demanda | Alto | Media | Puede generar pérdidas en la venta de vehículos y elevar el costo económico de renovar la flota. |
-| Costos elevados de adquisición, financiación o mantenimiento | No cuantificado | No especificada | Pueden reducir márgenes y caja; falta información para medir la exposición. |
-| Presión competitiva sobre precios | No cuantificado | No especificada | Puede limitar la capacidad de trasladar costos o sostener tarifas. |
-| Apalancamiento y obligaciones de flota | No cuantificado | No especificada | No se dispone de datos suficientes sobre deuda, vencimientos ni liquidez. |
+| Riesgo | Evaluación informada | Posible efecto |
+|---|---|---|
+| Caída de viajes o actividad económica | Impacto alto; probabilidad alta en DDD. AOIF lo clasifica como impacto alto y probabilidad media. | Menor demanda, utilización y tarifas; presión sobre rentabilidad y caja. |
+| Deterioro de valores residuales | Impacto alto; probabilidad media en DDD y AOIF. | Menores ingresos por disposición de vehículos y pérdidas relacionadas con la flota. |
+| Aumento de costes de flota | Riesgo identificado en AOIF y DDD. | Mayor coste de adquisición, financiación, mantenimiento y renovación. |
+| Competencia y sensibilidad al precio | Industria descrita como competitiva y sensible al precio. | Presión sobre tarifas y márgenes. |
+| Financiación y liquidez | No evaluable con los datos aportados. | La falta de información sobre deuda, vencimientos y covenants impide medir el riesgo financiero. |
 
-La contra-tesis es que la combinación de demanda cíclica, presión sobre tarifas y utilización, y riesgo de valores residuales produzca resultados débiles incluso si la compañía mantiene escala y marcas reconocidas.
+### Contra-tesis de valoración
+
+DDD observa una cotización de **USD 141,50 al 30-11-2026**, por encima del rango de objetivos de analistas observado al 02-12-2026. El extremo superior del rango informado es USD 136. DDD califica la valoración como **sobrevalorada**, pero también clasifica como **incierta** la hipótesis de que exista un error de valoración: la diferencia frente a los objetivos no prueba por sí sola que la cotización sea incorrecta.
 
 ### Triggers de falsación de la tesis alcista
 
-La tesis de recuperación perdería sustento si varios periodos muestran deterioro persistente de ingresos, tarifas, utilización, margen operativo o flujo de caja; si se observan pérdidas relevantes por venta de vehículos; o si la mejora operativa no se traduce en caja disponible después de considerar los flujos y obligaciones relacionados con la flota.
+La tesis de recuperación se debilitaría si los datos futuros verificables mostraran:
 
-La investigación no reporta evidencia que demuestre una vulneración de las categorías revisadas de integridad de tesis. Esto no equivale a confirmar que no existan problemas: refleja la falta de evidencia suficiente en los inputs.
+- Deterioro persistente de ingresos, márgenes o flujo de caja.
+- Ausencia de mejora en utilización y precios de alquiler.
+- Caída de valores residuales o aumento de costes de flota que contrarresten la demanda.
+- Restricciones de liquidez o condiciones de financiación desfavorables, si se confirmaran.
+
+No se aportan umbrales cuantitativos para determinar cuándo considerarían cumplidos estos triggers.
 
 ## 7. Catalizadores y Timeline
 
-| Catalizador | Horizonte esperado | Probabilidad indicada | Impacto indicado | Condición de seguimiento |
-|---|---|---:|---|---|
-| Resultados trimestrales que acrediten estabilización o mejora de ingresos, margen operativo y flujo de caja, junto con disciplina de flota | Corto plazo; sin fecha concreta | 45% | Medio | Confirmar la tendencia en varios periodos y aclarar la definición y composición del FCF. |
-| Mejora sostenida de utilización y precios de alquiler, con efecto en la rentabilidad a través del ciclo | Medio plazo; sin fecha concreta | 35% | Alto | Seguir tarifas, utilización, costos de flota y resultados de ventas de vehículos. |
+No se proporcionan fechas concretas para próximas publicaciones de resultados ni para eventos corporativos. El horizonte se limita a las categorías temporales indicadas en DDD.
 
-Las probabilidades son estimaciones de la investigación y tienen nivel de confianza bajo. No se aportaron fechas específicas de publicación de resultados ni otros eventos corporativos calendarizados.
+| Catalizador | Horizonte indicado | Probabilidad informada | Impacto | Estado y limitaciones |
+|---|---|---:|---|---|
+| Publicación de resultados que permita comprobar estabilización o mejora de ingresos, rentabilidad y flujo de caja | Corto | 40% | Medio | Vigente; confianza baja. No se aportó una serie trimestral para evaluar cumplimiento. |
+| Mejora sostenida y verificable de utilización y precios de alquiler | Medio | 30% | Alto | Vigente; confianza baja. No hay observaciones de utilización o precios en la evidencia recibida. |
+
+Las probabilidades son estimaciones de DDD, no probabilidades derivadas de datos observables incluidos en el material.
 
 ## 8. Marco de Valoración
 
-La investigación clasifica la valoración como **justa** y el margen de seguridad como **insuficiente**. El valor intrínseco no pudo determinarse con los datos disponibles; faltan, entre otros elementos, un precio de referencia coherente con el periodo analizado, beneficio por acción y FCF normalizado.
+### Referencias disponibles
 
-El análisis suministrado reporta un múltiplo EV/EBITDA de **21,36×**, pero no incluye la fecha de referencia, la definición del EBITDA, la deuda utilizada en el cálculo ni comparables. Por tanto, el múltiplo no permite concluir por sí solo si la acción está cara o barata.
+- DDD registra una cotización de **USD 141,50 al 30-11-2026**.
+- DDD indica que la cotización supera el rango de objetivos de analistas observado al 02-12-2026; el material recibido permite identificar un objetivo inferior de **USD 85** y uno superior de **USD 136**.
+- Los escenarios DDD para el horizonte **02-12-2027** usan esos extremos como anclas:
+  - **BEAR:** USD 85.
+  - **BULL:** USD 136.
+- DDD aclara que estos escenarios son anclas basadas en el rango observado y **no una valoración independiente**.
+- AOIF informa EV/EBITDA de 21,68x, PER de 0 y FCF yield de 0%, pero sin período ni metodología suficientes para interpretarlos.
 
-Como referencia contextual —no como valoración independiente—, el análisis DDD proporcionó para el horizonte del **2027-11-20** escenarios basados en límites observados de objetivos de analistas:
+### Metodología apropiada y limitaciones
 
-| Escenario | Precio objetivo indicado | Interpretación y limitación |
-|---|---:|---|
-| Bajista | USD 85 | Anclado en el límite inferior observado del rango de objetivos; no es una valoración independiente. |
-| Alcista | USD 136 | Anclado en el límite superior observado; requiere una mejora operativa que no está demostrada. |
+Para un negocio cíclico e intensivo en activos, la valoración debería contrastar resultados normalizados a través del ciclo con la inversión y financiación necesarias para la flota. Un análisis robusto requeriría, como mínimo, datos comparables de utilización, tarifas, costes por vehículo, valores residuales, flujo de caja, deuda corporativa y financiación de flota.
 
-El mismo input indicó una cotización observada de **USD 121,53** al **2026-11-19** y señaló que esta se encontraba por encima de la media y mediana de objetivos reportados y por debajo del máximo del rango. La conclusión sobre un posible error de valoración fue **incierta**. No se proporciona la serie completa de objetivos necesaria para evaluar la distribución o verificar independientemente esa comparación.
+La información proporcionada no permite estimar un valor intrínseco independiente ni calcular un margen de seguridad cuantitativo. AOIF califica el margen de seguridad como insuficiente, pero también indica que faltan datos para calcularlo con rigor.
 
-Para una valoración más robusta sería apropiado normalizar beneficios y flujo de caja a través del ciclo, separar obligaciones corporativas de financiación de vehículos, y evaluar sensibilidad a tarifas, utilización, costos de flota y valores residuales. Sin esos datos, no puede calcularse un rango de valor intrínseco fiable.
+### Sensibilidad cualitativa
+
+- **Escenario favorable:** mejora sostenida de utilización y precios, acompañada de control de costes de flota y generación de caja.
+- **Escenario adverso:** debilidad de viajes y tarifas, menor utilización o deterioro de valores residuales y condiciones de financiación.
+- **Variables clave:** tarifas, utilización, costes de adquisición y mantenimiento, valores residuales y coste/disponibilidad de financiación.
+
+Los objetivos de USD 85 y USD 136 no deben interpretarse como valores intrínsecos ni como previsiones propias independientes.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Qué muestran los informes regulatorios y estados financieros más recientes sobre deuda corporativa, deuda vinculada a vehículos, liquidez, vencimientos y costo de financiación?
-2. ¿Cuál es la definición, composición, moneda y reconciliación del FCF reportado para el TTM terminado el 2026-06-30? ¿Cómo se compara con el flujo de caja operativo?
-3. ¿Qué parte de los flujos de caja y las obligaciones corresponde a la operación corporativa y qué parte a adquisición, financiación, mantenimiento y rotación de vehículos?
-4. ¿Cómo han evolucionado, por periodo y segmento, ingresos, tarifas, utilización, margen operativo, ROIC y resultados de venta de vehículos?
-5. ¿Qué datos respaldan el crecimiento de ingresos de −0,6%, el margen operativo de 11,54%, el ROIC de 4,69% y el EV/EBITDA de 21,36×? ¿A qué periodos y definiciones corresponden?
-6. ¿Cuál es la exposición por región, tipo de cliente, canal y segmento de negocio?
-7. ¿Qué incentivos, tenencia accionaria y antecedentes de asignación de capital tiene el equipo directivo? ¿Cómo está compuesto el board y qué controles de gobierno existen?
-8. ¿Qué información cuantitativa permite valorar sensibilidad a valores residuales, costos de adquisición, mantenimiento y renovación de la flota?
-9. ¿Cuál es la distribución completa de objetivos de analistas mencionada en la investigación, su fecha de actualización y su metodología?
-10. ¿Cómo se compara la exposición cíclica y la estructura de flota de CAR con las de [[ASR]] y [[CAAP]]? No se aportaron datos comparativos para responderlo.
+1. ¿Cuál es la deuda corporativa y de financiación de flota, incluidos vencimientos, tasas, covenants y fuentes de liquidez?
+2. ¿Cómo evolucionan utilización, tarifas, ingresos por día, costes por vehículo y valores residuales por región y segmento?
+3. ¿Qué período, fuente y metodología corresponden al crecimiento de ingresos de -0,6%, al margen operativo de 11,54%, al ROIC de 4,68% y al EV/EBITDA de 21,68x?
+4. ¿Cómo se reconcilia el FCF TTM de USD 329 millones al 30-09-2026 con el FCF yield de 0% informado por AOIF?
+5. ¿Cuál es la evolución comparable de ingresos, márgenes, flujo de caja y flota en los últimos trimestres?
+6. ¿Qué proporción de ingresos y rentabilidad corresponde a alquiler de automóviles, camiones y otros servicios?
+7. ¿Qué datos respaldan las calificaciones de liderazgo competitivo y moat estrecho?
+8. ¿Cuáles son la propiedad de insiders, la estructura de remuneración y las decisiones recientes de asignación de capital?
+9. ¿Qué prácticas y métricas utiliza la compañía para gestionar emisiones de la flota, seguridad vial, mantenimiento y condiciones laborales de proveedores? DDD identifica estas áreas como pertinentes, pero no aporta resultados.
+10. ¿Qué objetivos de analistas componen el rango citado al 02-12-2026 y qué supuestos justifican sus diferencias?
+
+**Estado de la tesis:** activa en DDD; integridad de tesis sin flags reportados. La recomendación final de AOIF figura como pendiente de decisión. La evidencia disponible no basta para confirmar una mejora operativa ni para establecer una valoración intrínseca independiente.
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[ASR|Grupo Aeroportuario del Sureste, S. A. B. de C. V.]], [[CAAP|Corporación América Airports S.A.]]
+- **Same Sector**: [[ASR|Grupo Aeroportuario del Sureste, S. A. B. de C. V.]], [[CAAP|Corporación América Airports S.A.]], [[CAT|Caterpillar Inc.]], [[DAL|Delta Air Lines, Inc.]], [[DE|Deere & Company]], [[EFX|Equifax Inc.]], [[FDX|FedEx Corporation]], [[GE|GE Aerospace]], [[HON|Honeywell International Inc.]], [[JCI|Johnson Controls International plc]], [[LMT|Lockheed Martin Corporation]], [[MMM|3M Company]], [[PAM|Pampa Energía S.A.]], [[PBI|Pitney Bowes Inc.]], [[RTX|RTX Corporation]], [[SIEGY|Siemens Aktiengesellschaft]], [[SNA|Snap-on Incorporated]], [[UNP|Union Pacific Corporation]]

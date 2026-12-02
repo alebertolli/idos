@@ -1,154 +1,141 @@
 ## 1. Visión General de la Compañía
 
-**Caterpillar Inc. (CAT)** fabrica equipos para construcción y minería, motores diésel y de gas natural para uso fuera de carretera, turbinas de gas industriales y locomotoras diésel-eléctricas. También ofrece servicios asociados y productos financieros. [Wiki existente]
+**Caterpillar Inc. (CAT)** es un fabricante global de maquinaria, motores y sistemas para construcción, minería, energía, transporte y otros usos industriales. Su actividad abarca el diseño e ingeniería, el abastecimiento de componentes y materiales, y la fabricación y ensamblaje de equipos.
 
-La compañía opera en maquinaria pesada e industrias relacionadas. Su modelo combina la venta de equipos con una red de distribuidores y servicios posventa, incluidos mantenimiento y soluciones digitales. Los materiales de investigación describen una presencia global, pero no aportan un desglose geográfico de ingresos o activos. [AOIF, 2026-11-20]
+Entre sus líneas de productos se incluyen maquinaria para construcción, movimiento de tierras, carreteras y silvicultura, además de equipos y soluciones para minería, como camiones, palas, perforadoras y tecnología de gestión de flotas. Sus clientes incluyen contratistas, empresas de infraestructura, compañías mineras y operadores de canteras. La investigación disponible describe un modelo apoyado también en distribuidores, servicio y posventa, aunque no aporta un desglose cuantitativo de ingresos por producto, región o tipo de servicio. [AOIF, análisis del negocio; DDD, resumen ejecutivo, 2026-12-02]
 
-Compañías identificadas en la wiki como pertenecientes a la misma industria o sector: [[ASR]], [[CAAP]] y [[CAR]]. Los materiales disponibles no establecen que sean competidores directos de Caterpillar.
+CAT opera en industrias intensivas en capital y sensibles al ciclo económico. Entre las compañías relacionadas de la lista sectorial de la wiki están [[DE]], [[GE]] y [[HON]]; su inclusión aquí indica relación sectorial amplia, no necesariamente competencia directa en todas las líneas de producto.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
 ### Drivers de ingresos
 
-- Venta de maquinaria para construcción e infraestructura.
-- Venta de equipos para operadores mineros.
-- Venta de motores y otros productos industriales.
-- Servicios posventa, mantenimiento y soluciones digitales o de gestión de flotas.
-- Actividades financieras asociadas al negocio. [Wiki existente; AOIF, 2026-11-20]
+Los principales factores que pueden influir en la demanda son:
 
-La cadena de valor descrita en la investigación abarca diseño e ingeniería, fabricación, logística y distribución, venta mediante distribuidores y servicios posventa. El detalle completo de la cadena y la contribución de cada actividad a los ingresos no están disponibles. [AOIF, 2026-11-20]
+- La actividad de construcción e infraestructura y las decisiones de inversión de contratistas.
+- La inversión de capital y la actividad de producción en minería.
+- La demanda de equipos, motores y soluciones industriales en los mercados atendidos.
+- La utilización de equipos instalados y la demanda de repuestos, mantenimiento y otros servicios posventa.
+
+La exposición a construcción, minería y energía hace que el negocio sea cíclico. La red de distribuidores y los servicios posventa podrían amortiguar parcialmente esa ciclicidad, pero la información disponible no cuantifica su contribución ni demuestra cuánto estabilizan los resultados. [DDD, resumen ejecutivo y análisis de calidad del negocio; AOIF, análisis del negocio]
 
 ### Moat y posición competitiva
 
-La investigación califica la amplitud del moat como **amplia** y la posición competitiva como **líder**. Entre las ventajas atribuidas a Caterpillar figuran:
+La evaluación de AOIF describe una posición de liderazgo y un moat amplio, apoyado en la marca, la escala global, la red de distribuidores y servicio, y la disponibilidad de productos y soporte. La evaluación DDD también identifica la cartera de equipos, la red de distribuidores y la posventa como atributos relevantes, aunque señala que la evidencia aportada no es suficiente para verificar de forma independiente la persistencia de esas ventajas.
 
-- Escala global y marca reconocida.
-- Red de distribuidores y servicios posventa.
-- I+D en maquinaria pesada y servicios digitales.
-- Barreras de entrada asociadas a las necesidades de capital y conocimiento técnico del sector. [AOIF, 2026-11-20]
-
-DDD también describe la diversificación entre equipos, motores y servicios como una fuente de resiliencia y ventaja competitiva. Esa interpretación es una evaluación analítica, no una conclusión respaldada aquí por datos segmentados. [DDD, 2026-11-20]
+**Lectura:** la ventaja competitiva es plausible, pero la solidez y duración del moat requieren evidencia adicional sobre retención de clientes, rentabilidad por segmento, cuota de mercado y rendimiento de la posventa a través del ciclo. [AOIF, evaluación competitiva; DDD, análisis de calidad del negocio, 2026-12-02]
 
 ### Dinámica competitiva
 
-La industria es cíclica y sensible al gasto en construcción e infraestructura y a los precios de los commodities. También enfrenta inversión elevada y presión regulatoria creciente sobre las emisiones. [AOIF, 2026-11-20] La información disponible no incluye cuotas de mercado, comparación cuantitativa con competidores ni datos de precios.
+La industria exige capital y está expuesta al gasto de clientes y a las condiciones económicas de construcción y minería. [[DE]] es una compañía relacionada del sector de maquinaria; la información disponible no ofrece una comparación directa de productos, cuotas, precios o márgenes frente a CAT.
 
 ## 3. Perfil Financiero
 
-Las métricas siguientes proceden de los análisis DDD y AOIF. Los datos se presentan como cifras reportadas por esos materiales; no se proporcionan estados financieros, enlaces a fuentes primarias ni una metodología uniforme para reconciliarlos.
+Las cifras siguientes se presentan como observaciones suministradas por la investigación. No se incluyen estados financieros ni reconciliaciones que permitan verificar sus definiciones.
 
-| Métrica | Valor reportado | Fuente / observación |
-|---|---:|---|
-| Crecimiento de ingresos TTM | 20,26 % | DDD y AOIF; periodo TTM, sin fecha de cierre especificada |
-| Margen operativo | 19,13 % en DDD; 18,76 % en AOIF | Cifras discrepantes entre análisis |
-| Flujo de caja libre TTM | 9,62 mil millones USD | DDD; no se especifica el periodo exacto |
-| Conversión de FCF | 0,45 | AOIF; definición no especificada |
-| ROIC | 19,17 % | AOIF; metodología no especificada |
-| FCF yield | 4,5 % | AOIF; precio y cálculo de referencia no detallados |
-| PER | 21,64 | AOIF; fecha de cálculo no detallada |
-| EV/EBITDA | 17,32 | AOIF; fecha de cálculo no detallada |
-| Precio de referencia | 541 USD | DDD; fecha exacta de cotización no indicada |
-| Objetivo medio de analistas | 807 USD | DDD; número de analistas y fecha de consenso no indicados |
-| Valor intrínseco estimado | 350 USD | AOIF; método y supuestos no proporcionados |
+| Métrica | Valor observado | Fecha / alcance | Comentario |
+|---|---:|---|---|
+| Crecimiento de ingresos | 20,26% | TTM al 2026-09-30 | Señal de crecimiento reciente; no se aporta serie histórica ni desglose. |
+| Margen operativo | 18,76% | TTM al 2026-09-30 | No se informa la evolución por segmento ni a lo largo del ciclo. |
+| ROIC | 19,68% | Alcance temporal no especificado | AOIF lo toma de los datos proporcionados; falta la definición y serie histórica. |
+| Flujo de caja libre (FCF) | USD 9.620 millones | TTM al 2026-09-30 | Observación reportada por DDD; no se aporta conciliación con flujo operativo y capex. |
+| PER | 23,17 | Fecha de referencia no especificada | Métrica suministrada por AOIF; no se detalla la base de beneficios. |
+| EV/EBITDA | 18,16 | Fecha de referencia no especificada | Métrica suministrada por AOIF; faltan definición y componentes del cálculo. |
+| Rentabilidad del FCF | 0% | Fecha de referencia no especificada | Dato de AOIF que no se reconcilia con el FCF TTM positivo reportado por DDD. |
 
-DDD caracteriza la salud financiera como fuerte y AOIF reporta una tendencia de calidad en mejora. No se ofrece un desglose histórico que permita verificar la persistencia del crecimiento, los márgenes o la generación de caja. [DDD; AOIF, 2026-11-20]
+**Tendencia y calidad:** AOIF califica la tendencia financiera como estable, pero el material aportado no contiene una serie temporal para comprobarlo. El crecimiento TTM es positivo; no basta por sí solo para determinar si es sostenible o atribuible a volúmenes, precios, mezcla o adquisiciones. La discrepancia entre FCF TTM de USD 9.620 millones y FCF yield de 0% debe resolverse antes de utilizar este último en una valoración. [DDD, observación TTM al 2026-09-30; AOIF, análisis financiero y valoración, fecha de referencia no especificada]
 
-**Estructura de capital:** los materiales no informan deuda neta, efectivo, vencimientos, ratio deuda/EBITDA ni cobertura de intereses. La solidez de la generación de caja no permite, por sí sola, concluir cuál es la posición de apalancamiento.
+**Estructura de capital:** no se aportan cifras de deuda bruta o neta, calendario de vencimientos, liquidez disponible ni cobertura de intereses. Por tanto, no es posible evaluar de forma suficiente el apalancamiento o la flexibilidad financiera.
 
 ## 4. Management y Gobierno Corporativo
 
-DDD y AOIF describen favorablemente la gestión de capital, citando dividendos crecientes y recompras de acciones; AOIF también califica la asignación de capital como creadora de valor. DDD señala una estrategia de transición hacia combustibles más limpios. Estas apreciaciones no vienen acompañadas de series de dividendos, importes de recompras, retornos de adquisiciones ni métricas de remuneración. [DDD; AOIF, 2026-11-20]
+AOIF califica la calidad de la gestión como buena, la asignación de capital como creadora de valor y el alineamiento de insiders como moderado. Sin embargo, el propio análisis indica que la evaluación es cualitativa y no aporta datos específicos sobre resultados frente a objetivos, remuneración, tenencia accionaria o historial de decisiones.
 
-AOIF califica el alineamiento de insiders como fuerte. Sin datos sobre propiedad accionaria, transacciones o incentivos, esa valoración debe considerarse una conclusión del análisis y no un hecho verificado. [AOIF, 2026-11-20]
+DDD señala que no hay información primaria aportada sobre compensación, compras o ventas de insiders, retorno sobre capital atribuible a decisiones gerenciales, recompras o adquisiciones. Tampoco se proporcionan composición del consejo, independencia de sus miembros, comités ni estructura de incentivos.
 
-**Información no disponible:** nombres y trayectoria del equipo directivo, composición e independencia del consejo, comités, remuneración, participación accionaria individual y resultados de votaciones de accionistas.
+**Conclusión:** las calificaciones de AOIF son evaluaciones, no hechos suficientemente documentados en el material recibido. La evaluación del gobierno corporativo debe considerarse provisional. [AOIF, evaluación de management; DDD, evaluación de management, 2026-12-02]
 
 ## 5. Tesis de Inversión
 
 ### Caso alcista
 
-La tesis favorable se basa en la combinación de liderazgo en maquinaria pesada, una red de distribuidores y servicios posventa, márgenes operativos reportados cercanos al 19 % y FCF TTM de 9,62 mil millones USD. La investigación también recoge crecimiento de ingresos TTM de 20,26 % y ROIC de 19,17 %, aunque las fechas de referencia y metodologías no están documentadas. [DDD; AOIF, 2026-11-20]
+- **Franquicia industrial y posición competitiva:** la marca, la escala y la red de distribuidores y servicio podrían apoyar la disponibilidad de equipos y la relación con clientes. AOIF caracteriza a CAT como líder con moat amplio, aunque la información disponible no aporta métricas comparativas para confirmarlo. [AOIF, análisis competitivo]
+- **Posible soporte de la posventa:** repuestos, mantenimiento y servicios asociados a la base instalada podrían aportar ingresos además de la venta de equipos. DDD identifica esta posibilidad, pero no cuantifica su importancia ni su estabilidad. [DDD, resumen ejecutivo, 2026-12-02]
+- **Actividad financiera reciente:** el crecimiento de ingresos TTM de 20,26%, el margen operativo de 18,76% y el FCF TTM reportado de USD 9.620 millones muestran actividad y generación de caja en el periodo observado. No permiten, por sí solos, extrapolar resultados futuros. [DDD, observaciones al 2026-09-30]
+- **Catalizadores potenciales:** un aumento del gasto de infraestructura en Estados Unidos o una recuperación de la inversión minera podrían impulsar pedidos si se convierten en demanda efectiva de equipos. Ambos catalizadores tienen baja confianza según DDD y carecen de corroboración primaria en los datos aportados. [DDD, catalizadores, 2026-12-02]
 
-Los servicios digitales, el mantenimiento y la gestión de flotas podrían complementar la venta de equipos y aportar ingresos asociados a la base instalada. La investigación plantea esta oportunidad, pero no cuantifica los ingresos recurrentes, su crecimiento ni sus márgenes. [AOIF, 2026-11-20]
-
-Los posibles impulsos de demanda identificados son el gasto en infraestructura pública en EE. UU. y una recuperación de la actividad minera vinculada a los precios de commodities. DDD asigna probabilidades estimadas de 55 % y 45 %, respectivamente; son estimaciones del análisis, no probabilidades verificadas externamente. [DDD, 2026-11-20]
-
-La clasificación de DDD es **“compounder castigado”** y su opinión de valoración es **“infravalorado”**. La tesis atribuye la brecha entre precio y consenso a una posible sobreponderación del riesgo cíclico por parte del mercado. Es una hipótesis de valoración, no un hecho confirmado. [DDD, 2026-11-20]
+La tesis combina una franquicia industrial con exposición cíclica significativa. DDD mantiene la tesis activa y no reporta evidencia verificable de pérdida del moat o de destrucción de capital por la gestión, pero la ausencia de señales de falsación no constituye prueba de que la tesis esté confirmada. [DDD, integridad de tesis, 2026-12-02]
 
 ## 6. Riesgos y Contra-Tesis
 
 ### Caso bajista y riesgos principales
 
-- **Ciclo económico y demanda:** una desaceleración global puede reducir la compra de equipos de construcción y minería. AOIF califica este riesgo como de impacto y probabilidad altos; DDD lo clasifica como de impacto alto y probabilidad media. [DDD; AOIF, 2026-11-20]
-- **Commodities y actividad minera:** una caída de los precios de commodities o de la inversión minera puede debilitar la demanda de equipos. [DDD, 2026-11-20]
-- **Emisiones y transición energética:** la dependencia de motores diésel expone a la compañía a cambios regulatorios y a inversiones de transición. La investigación menciona motores de gas natural y soluciones eléctricas, pero no cuantifica su adopción o coste. [DDD; AOIF, 2026-11-20]
-- **Materias primas y márgenes:** el escenario bajista de DDD contempla mayores costes de materias primas y una compresión del margen operativo al 16 %. Es un supuesto de escenario, no una previsión confirmada. [DDD, 2026-11-20]
-- **Apalancamiento y gasto de capital:** la deuda neta, el servicio de deuda y el CAPEX no están detallados, por lo que no se puede evaluar plenamente la capacidad financiera ante un ciclo adverso.
-
-### Hipótesis contraria
-
-El mercado podría estar descontando un escenario cíclico adverso que no se materialice, pero la interpretación opuesta también es plausible: los múltiplos podrían reflejar riesgos de demanda, márgenes o valoración que la investigación no cuantifica suficientemente. El precio de 541 USD frente a un valor intrínseco estimado de 350 USD en AOIF muestra que las conclusiones de valoración disponibles no son uniformes. [DDD; AOIF, 2026-11-20]
+- **Reversión del ciclo:** una contracción en construcción, minería o inversión de capital podría reducir pedidos, utilización de equipos y ventas. DDD clasifica este riesgo como de impacto alto y probabilidad media. [DDD, riesgos, 2026-12-02]
+- **Debilidad en materias primas:** una caída de precios de materias primas podría deteriorar la economía de proyectos mineros y reducir la demanda de equipos. [DDD, riesgos, 2026-12-02]
+- **Volatilidad de costes y suministros:** AOIF identifica variaciones en precios de materias primas, costes de insumos y disponibilidad de componentes como factores que podrían afectar demanda y márgenes. [AOIF, evaluación de riesgos]
+- **Moat y posventa no cuantificados:** si la red de distribuidores o los servicios posventa no amortiguan el ciclo como se supone, la volatilidad de resultados podría ser mayor que la sugerida por la tesis.
+- **Riesgo financiero no evaluado:** sin deuda, vencimientos, liquidez y cobertura de intereses no puede determinarse la exposición a financiación o refinanciación.
+- **Riesgo de valoración:** los datos disponibles no establecen un valor intrínseco independiente. AOIF califica el margen de seguridad como insuficiente y DDD considera incierto si existe un error de valoración del mercado. [AOIF, análisis de valoración; DDD, evaluación de valoración, 2026-12-02]
 
 ### Triggers de falsación
 
-La tesis alcista perdería respaldo si se observa una desaceleración persistente de ingresos o FCF, compresión de márgenes, deterioro de pedidos, caída sostenida de actividad minera o costes elevados de adaptación regulatoria. Los materiales no especifican umbrales cuantitativos para estos triggers.
+La tesis se debilitaría si los informes de CAT mostraran, de forma sostenida:
 
-DDD señala como falsificadores de su escenario alcista la persistencia de restricciones regulatorias a motores diésel y una caída de la demanda de equipos por recesión global. [DDD, 2026-11-20]
+1. Caída de pedidos, ventas o cartera de pedidos en los segmentos de construcción y minería.
+2. Deterioro persistente de márgenes o retorno sobre capital durante el ciclo.
+3. Reducción de la contribución o menor resiliencia de distribuidores y posventa.
+4. Deterioro de liquidez o aumento del riesgo financiero una vez conocidos deuda y vencimientos.
+5. Evidencia de pérdida de posición competitiva o de asignación de capital destructiva.
+
+Estos son criterios de seguimiento; la investigación recibida no afirma que ya se hayan producido.
 
 ## 7. Catalizadores y Timeline
 
-Las fechas concretas no están especificadas. El horizonte se describe como **medio plazo**; por tanto, no se debe interpretar como un calendario de eventos con fecha confirmada.
+| Catalizador | Horizonte señalado | Probabilidad indicada | Impacto potencial | Estado de evidencia |
+|---|---|---:|---|---|
+| Mayor gasto en infraestructura pública de Estados Unidos que se traduzca en pedidos de maquinaria | Medio plazo | 55% | Alto | Catalizador vigente según DDD, pero no se aportó evidencia primaria nueva que confirme aprobación, ejecución o impacto en pedidos. |
+| Recuperación de la demanda minera ligada a cobre y litio | Medio plazo | 45% | Alto | Catalizador vigente según DDD, pero no se aportaron datos verificables de precios, inversión minera o pedidos. |
+| Mejora sostenida de pedidos, ventas y perspectivas en construcción y minería | Medio plazo | 45% | Alto | Catalizador identificado como posible cambio en la percepción de mercado; requiere confirmación en resultados y perspectivas de la compañía. |
 
-| Catalizador | Horizonte esperado | Impacto estimado | Probabilidad indicada | Estado de la evidencia |
-|---|---|---|---:|---|
-| Aumento del gasto de infraestructura pública en EE. UU. | Medio plazo | Alto | 55 % | Catalizador identificado por DDD; no se aporta calendario ni medida de gasto |
-| Recuperación de la demanda minera asociada a cobre, litio y otros commodities | Medio plazo | Alto | 45 % | Hipótesis de DDD; depende de precios y actividad minera |
-| Expansión de servicios digitales y gestión de flotas | Sin fecha especificada | Potencialmente favorable | No indicada | Oportunidad descrita por AOIF; no se cuantifican resultados |
-| Transición hacia motores de gas natural y soluciones eléctricas | Sin fecha especificada | Puede mitigar exposición regulatoria | No indicada | Dirección estratégica descrita por DDD; inversión y adopción no cuantificadas |
-
-DDD sitúa el horizonte de sus escenarios al **31 de diciembre de 2027**, con fecha de análisis **20 de noviembre de 2026**. Ese horizonte pertenece al ejercicio de escenarios y no constituye una fecha confirmada para los catalizadores. [DDD; AOIF, 2026-11-20]
+Las probabilidades son estimaciones de DDD, no probabilidades derivadas de una metodología documentada. No se especifican fechas de eventos concretos, hitos corporativos ni calendario de publicación; por ello, el timeline debe interpretarse como horizonte cualitativo y no como agenda de fechas confirmadas. [DDD, catalizadores y análisis de valoración, 2026-12-02]
 
 ## 8. Marco de Valoración
 
-### Métodos pertinentes
+### Datos disponibles
 
-Para una compañía industrial cíclica, conviene contrastar la valoración mediante beneficios normalizados y flujo de caja a lo largo del ciclo, además de métricas relativas como PER y EV/EBITDA. La evaluación debería separar el rendimiento de la venta de equipos del de servicios y actividades financieras, siempre que se disponga de datos segmentados.
+- Cotización observada: **USD 590,01 al 2026-12-01**. [DDD, evaluación de valoración, 2026-12-02]
+- Consenso de precio objetivo: DDD indica que la cotización se encontraba por encima del objetivo bajo observado y por debajo de la media y mediana del consenso. No aporta en el material recibido los valores de media o mediana.
+- Escenarios a 12 meses, con fecha de referencia 2026-12-02 y horizonte 2027-12-02: **USD 575 en el escenario bajista** y **USD 1.027 en el alcista**. Ambos usan límites observados del consenso como anclas, no una valoración independiente ni un pronóstico fundamentado. [DDD, análisis de escenarios, 2026-12-02]
+- Múltiplos reportados por AOIF: **PER 23,17** y **EV/EBITDA 18,16**. AOIF califica el margen de seguridad como insuficiente y no determina un valor intrínseco. [AOIF, análisis de valoración]
 
-### Referencias disponibles y limitaciones
+### Método apropiado y supuestos
 
-| Referencia | Valor | Limitación |
-|---|---:|---|
-| Precio de referencia en DDD | 541 USD | Fecha de cotización no especificada |
-| Consenso medio de analistas en DDD | 807 USD | Fecha, cobertura y dispersión del consenso no especificadas |
-| Valor intrínseco en AOIF | 350 USD | Método y supuestos no descritos |
-| Escenario bajista DDD/AOIF | 575 USD | Supone demanda débil y margen operativo de 16 %; algunos supuestos no están completos |
-| Escenario alcista DDD/AOIF | 1.027 USD | Supone recuperación de construcción y minería y margen operativo de 21 % |
+La valoración debería considerar resultados normalizados a través del ciclo, en lugar de extrapolar automáticamente un único periodo TTM. Un enfoque por múltiplos puede contrastarse con una estimación de flujo de caja normalizado, separando supuestos sobre volúmenes, precios, márgenes, inversión de capital y negocio posventa. La información recibida no permite completar ese análisis: faltan series históricas, desgloses por segmento, flujo operativo, capex y datos de deuda.
 
-La mención de un descuento aproximado del 33 % frente al consenso procede de DDD y compara 541 USD con 807 USD. No es equivalente a un margen de seguridad frente al valor intrínseco de AOIF, que estima 350 USD. Por ello, las conclusiones de “infravalorado” no quedan reconciliadas con las cifras disponibles. [DDD; AOIF, 2026-11-20]
+El FCF yield informado por AOIF como 0% no es coherente, sin explicación adicional, con el FCF TTM positivo reportado por DDD. Hasta reconciliar definiciones, fechas y denominadores, no debe usarse como insumo de valoración.
 
-### Sensibilidad y supuestos a contrastar
+### Sensibilidad e interpretación
 
-La sensibilidad principal identificada en los escenarios es el margen operativo: 16 % en el caso bajista y 21 % en el alcista. También son determinantes la demanda de construcción y minería, los precios de commodities, los costes de materias primas y el desarrollo de servicios. [DDD, 2026-11-20]
-
-No hay información suficiente para reconstruir los precios objetivo, evaluar las tasas de descuento o valorar el efecto de deuda neta. Tampoco se proporcionan escenarios intermedios ni sensibilidad a ventas, márgenes, CAPEX o valor terminal. Los objetivos de 575 y 1.027 USD deben tratarse como salidas de escenario sin fuentes primarias consignadas: el campo de fuentes de DDD está vacío. [DDD, 2026-11-20]
+La valoración sería especialmente sensible a la trayectoria de construcción y minería, la evolución de pedidos y cartera, los márgenes durante una desaceleración y la persistencia de ingresos de posventa. Los escenarios de USD 575 y USD 1.027 deben tratarse como referencias de consenso observadas, no como estimaciones propias de valor razonable. **Conclusión de valoración en DDD: incierta; opinión de valoración: justo.** [DDD, análisis de valoración, 2026-12-02; AOIF, análisis de valoración]
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cuál es la deuda neta actual y cuál es la ratio deuda neta/EBITDA? ¿Cómo se distribuyen los vencimientos y cuál es el coste medio de la deuda?
-2. ¿Qué porcentaje del CAPEX se destina a electrificación, motores de gas natural y otras tecnologías de menores emisiones?
-3. ¿Cuál es la contribución de equipos, servicios posventa, productos digitales y actividades financieras a ingresos, margen y FCF?
-4. ¿Qué parte del crecimiento TTM de ingresos corresponde a volumen, precios, adquisiciones, divisas y cambios de mezcla?
-5. ¿Qué explican las diferencias entre los márgenes operativos de 19,13 % y 18,76 % reportados por DDD y AOIF?
-6. ¿A qué fecha corresponden el precio de 541 USD, el consenso de 807 USD y los múltiplos de valoración de AOIF?
-7. ¿Qué método y supuestos producen el valor intrínseco de 350 USD y los objetivos de escenario de 575 y 1.027 USD?
-8. ¿Cuál es la cartera de pedidos, su conversión histórica a ventas y su sensibilidad a cancelaciones o cambios de demanda?
-9. ¿Qué evidencia cuantitativa respalda el crecimiento de servicios digitales y qué retorno obtiene la compañía sobre esas inversiones?
-10. ¿Qué datos sustentan la evaluación de alineamiento de insiders, dividendos crecientes, recompras y asignación de capital?
-11. ¿Qué regulaciones de emisiones afectan a los productos principales y cuál sería el coste de cumplimiento o transición por segmento?
-12. ¿Qué competidores directos y datos comparativos de cuota de mercado, márgenes y posventa deben incorporarse? Los enlaces sectoriales disponibles en la wiki —[[ASR]], [[CAAP]] y [[CAR]]— no establecen por sí solos que sean comparables directos.
+1. ¿Qué muestran los comunicados e informes primarios más recientes de CAT sobre pedidos, cartera, ventas, márgenes y perspectivas por segmento y región?
+2. ¿Cuál es la deuda bruta y neta, el calendario de vencimientos, la liquidez disponible y la cobertura de intereses?
+3. ¿Cómo se reconcilian el FCF TTM de USD 9.620 millones y el FCF yield de 0% reportado por fuentes de investigación distintas?
+4. ¿Qué proporción de ingresos y beneficios corresponde a equipos, repuestos, mantenimiento y otros servicios posventa? ¿Cómo varía esa contribución durante el ciclo?
+5. ¿Qué parte del crecimiento TTM de ingresos de 20,26% se explica por volumen, precios, mezcla, adquisiciones o divisas?
+6. ¿Cómo han evolucionado históricamente el margen operativo y el ROIC a través de periodos de expansión y contracción?
+7. ¿Qué evidencia comparativa respalda la evaluación de moat amplio y liderazgo, incluyendo cuotas, disponibilidad de producto y resultados de servicio frente a competidores relevantes como [[DE]]?
+8. ¿Los catalizadores de infraestructura estadounidense y recuperación minera están reflejándose en pedidos o inversión de clientes? ¿Qué evidencia primaria confirmaría esa transmisión?
+9. ¿Cuáles son la compensación ejecutiva, los objetivos de desempeño, la tenencia accionaria de insiders, las transacciones recientes y la composición del consejo?
+10. ¿Qué exposición tiene la cadena de suministro a costes de insumos, disponibilidad de componentes, regulación y emisiones de los equipos?
+11. ¿Cuáles son los valores exactos y la metodología del consenso de precios objetivo, además de los objetivos bajo, medio, mediano y alto mencionados en DDD?
+12. ¿Qué supuestos y datos permitirían construir una estimación independiente de valor intrínseco y escenarios normalizados?
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[ASR|Grupo Aeroportuario del Sureste, S. A. B. de C. V.]], [[CAAP|Corporación América Airports S.A.]], [[CAR|Avis Budget Group, Inc.]]
+- **Same Sector**: [[ASR|Grupo Aeroportuario del Sureste, S. A. B. de C. V.]], [[CAAP|Corporación América Airports S.A.]], [[CAR|Avis Budget Group, Inc.]], [[DAL|Delta Air Lines, Inc.]], [[DE|Deere & Company]], [[EFX|Equifax Inc.]], [[FDX|FedEx Corporation]], [[GE|GE Aerospace]], [[HON|Honeywell International Inc.]], [[JCI|Johnson Controls International plc]], [[LMT|Lockheed Martin Corporation]], [[MMM|3M Company]], [[PAM|Pampa Energía S.A.]], [[PBI|Pitney Bowes Inc.]], [[RTX|RTX Corporation]], [[SIEGY|Siemens Aktiengesellschaft]], [[SNA|Snap-on Incorporated]], [[UNP|Union Pacific Corporation]]
+- **Same Industry**: [[DE|Deere & Company]]
