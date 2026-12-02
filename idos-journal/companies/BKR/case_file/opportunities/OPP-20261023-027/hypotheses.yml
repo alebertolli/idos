@@ -1,126 +1,6 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Margen EBIT Q2 2027 < 12.5%
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Reporte de costos operativos que aumente en >5% YoY sin compensación
-      de ingresos
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - Margen EBIT Q2 2027 < 12.5%
-  - Reporte de costos operativos que aumente en >5% YoY sin compensación de ingresos
-  horizon: corto
-  id: H1-OPP-20261023-027
-  opportunity_id: OPP-20261023-027
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-06-30'
-    expected: 13.0
-    met: null
-    metric: Margen EBIT
-    prediction: El margen EBIT reportado en el informe financiero del Q2 2027 será
-      ≥ 13.0%.
-    unit: porcentaje
-  priority: critical
-  probability: 0.5
-  rationale: El programa de eficiencia anunciado en Q4 2026 incluye reducción de costos
-    indirectos, optimización de la cadena de suministro y digitalización de procesos,
-    respaldado por iniciativas previas que incrementaron márgenes en 1.5 puntos porcentuales
-    en 2024.
-  review_trigger: Si el reporte financiero del Q2 2027 muestra margen EBIT ≤ 12.5%,
-    la hipótesis se descarta.
-  secondary_hypotheses: []
-  statement: Baker Hughes implementará su programa de eficiencia operativa y logrará
-    elevar el margen EBIT a 13% en el trimestre Q2 2027.
-  status: ACTIVE
-  ticker: BKR
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: FCF FY 2027 < 3.2 B USD
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Incremento de CAPEX > $1.0 B USD sin aumento proporcional de ingresos
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - FCF FY 2027 < 3.2 B USD
-  - Incremento de CAPEX > $1.0 B USD sin aumento proporcional de ingresos
-  horizon: medio
-  id: H2-OPP-20261023-027
-  opportunity_id: OPP-20261023-027
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-12-31'
-    expected: 3.5
-    met: null
-    metric: Flujo de caja libre
-    prediction: FCF reportado para FY 2027 será ≥ 3.5 B USD.
-    unit: billones USD
-  priority: important
-  probability: 0.5
-  rationale: La combinación de precios del crudo superiores a $75/barril, mayor participación
-    en servicios de transición energética y la mejora operativa del H1 impulsarán
-    generación de efectivo superior al histórico de $3.23 B USD TTM.
-  review_trigger: Si el reporte anual 2027 muestra FCF ≤ 3.2 B USD, la hipótesis se
-    invalida.
-  secondary_hypotheses:
-  - H1-OPP-20261023-027
-  statement: El flujo de caja libre (FCF) de Baker Hughes alcanzará $3.5 B USD en
-    el año fiscal 2027.
-  status: ACTIVE
-  ticker: BKR
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: Precio de cierre < $52 USD en la fecha objetivo
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: EV/EBITDA del último trimestre < 6.5x
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - Precio de cierre < $52 USD en la fecha objetivo
-  - EV/EBITDA del último trimestre < 6.5x
-  horizon: medio
-  id: H3-OPP-20261023-027
-  opportunity_id: OPP-20261023-027
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-09-30'
-    expected: 55.0
-    met: null
-    metric: Precio de acción
-    prediction: Precio de cierre de BKR el 2027-09-29 ≥ $55 USD.
-    unit: USD
-  priority: critical
-  probability: 0.5
-  rationale: El cierre de la brecha de valoración derivada del descuento excesivo,
-    impulsado por la mejora de márgenes (H1) y el aumento del FCF (H2), alineará los
-    múltiplos de BKR con el promedio del sector energético (7.0x vs 6.0x actual).
-  review_trigger: Si el precio de cierre el 2027-09-29 es ≤ $52 USD, la hipótesis
-    se descarta.
-  secondary_hypotheses:
-  - H1-OPP-20261023-027
-  - H2-OPP-20261023-027
-  statement: El precio de la acción de BKR superará los $55 USD antes del 30 de septiembre
-    de 2027, reflejando una revaluación a múltiplos de EV/EBITDA de 7.0x.
-  status: ACTIVE
-  ticker: BKR
-  version: 1
-- confidence: 0.0
-  falsification:
   - condition: WTI promedio mensual < $75 USD/barril en cualquiera de los tres meses
     metric: ''
     threshold: 0.0
@@ -156,6 +36,150 @@ hypotheses:
   statement: El precio promedio del WTI superará los $80 USD/barril durante al menos
     tres meses consecutivos antes del 30 de abril de 2027, impulsando los ingresos
     de BKR en un 12% YoY en el Q1 2027.
+  status: ACTIVE
+  ticker: BKR
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: Los ingresos comparables de IET para 2027 crecen menos del 5% frente
+      a 2026.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La compañía comunica una reducción de la cartera de pedidos de IET
+      superior al 10% interanual al cierre de 2027.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - Los ingresos comparables de IET para 2027 crecen menos del 5% frente a 2026.
+  - La compañía comunica una reducción de la cartera de pedidos de IET superior al
+    10% interanual al cierre de 2027.
+  horizon: medio
+  id: H1-OPP-20261023-027
+  opportunity_id: OPP-20261023-027
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-03-31'
+    expected: 5.0
+    met: null
+    metric: Crecimiento interanual comparable de ingresos de IET en 2027
+    prediction: En los resultados del ejercicio 2027, los ingresos anuales de IET
+      serán al menos un 5% superiores a los del ejercicio 2026, calculados sobre bases
+      comparables y según la presentación de la compañía.
+    unit: '%'
+  priority: important
+  probability: 0.5
+  rationale: La tesis atribuye valor a la exposición de BKR a tecnologías energéticas
+    y servicios. Si la inversión de clientes en estas soluciones persiste, debería
+    reflejarse en ingresos del segmento; no obstante, el contexto disponible no aporta
+    cartera de pedidos ni estimaciones operativas que confirmen esa demanda.
+  review_trigger: Dejar de creerla si los resultados anuales de 2027 muestran crecimiento
+    comparable de IET inferior al 5%, o si antes de esa fecha la compañía informa
+    de una contracción superior al 10% en la cartera de pedidos del segmento.
+  secondary_hypotheses: []
+  statement: La demanda por tecnologías y servicios energéticos permitirá que el segmento
+    Industrial & Energy Technology (IET) de Baker Hughes mantenga crecimiento de ingresos
+    durante 2027.
+  status: ACTIVE
+  ticker: BKR
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El flujo de caja libre reportado para 2027 es inferior a 1.000 millones
+      de dólares.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La compañía revisa su definición de flujo de caja libre de forma que
+      impida una comparación razonable con periodos anteriores y no proporciona una
+      conciliación suficiente.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El flujo de caja libre reportado para 2027 es inferior a 1.000 millones de dólares.
+  - La compañía revisa su definición de flujo de caja libre de forma que impida una
+    comparación razonable con periodos anteriores y no proporciona una conciliación
+    suficiente.
+  horizon: medio
+  id: H2-OPP-20261023-027
+  opportunity_id: OPP-20261023-027
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-03-31'
+    expected: 1000.0
+    met: null
+    metric: Flujo de caja libre del ejercicio 2027
+    prediction: BKR reportará flujo de caja libre acumulado de al menos 1.000 millones
+      de dólares para el ejercicio 2027, usando la definición de flujo de caja libre
+      de la compañía y conciliándola con sus estados financieros.
+    unit: millones de dólares
+  priority: critical
+  probability: 0.5
+  rationale: La generación de caja observada forma parte de la tesis, pero la información
+    disponible no permite evaluar su sostenibilidad a través del ciclo, las necesidades
+    de inversión ni las obligaciones financieras. La hipótesis se somete a prueba
+    con caja libre reportada y no presupone que los niveles actuales sean recurrentes.
+  review_trigger: Dejar de creerla cuando los resultados anuales de 2027 indiquen
+    flujo de caja libre inferior a 1.000 millones de dólares; también reevaluarla
+    antes si dos trimestres consecutivos muestran flujo de caja libre negativo.
+  secondary_hypotheses: []
+  statement: BKR sostendrá una generación de caja libre positiva durante 2027 pese
+    a posibles condiciones menos favorables del ciclo energético.
+  status: ACTIVE
+  ticker: BKR
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El rendimiento total de BKR menos el rendimiento total de XLE durante
+      el periodo es inferior a 5 puntos porcentuales.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El rendimiento relativo de BKR es negativo y coincide con incumplimientos
+      de los umbrales operativos o de caja de H1 o H2.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El rendimiento total de BKR menos el rendimiento total de XLE durante el periodo
+    es inferior a 5 puntos porcentuales.
+  - El rendimiento relativo de BKR es negativo y coincide con incumplimientos de los
+    umbrales operativos o de caja de H1 o H2.
+  horizon: medio
+  id: H3-OPP-20261023-027
+  opportunity_id: OPP-20261023-027
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-02'
+    expected: 5.0
+    met: null
+    metric: Rendimiento total de BKR menos rendimiento total de XLE
+    prediction: Entre el cierre del 2 de diciembre de 2026 y el cierre del 2 de diciembre
+      de 2027, el rendimiento total de BKR, incluidos dividendos reinvertidos, superará
+      en al menos 5 puntos porcentuales al rendimiento total del Energy Select Sector
+      SPDR Fund (XLE), en dólares.
+    unit: puntos porcentuales
+  priority: important
+  probability: 0.5
+  rationale: La tesis contempla que el mercado pueda estar descontando en exceso los
+    riesgos sobre la caja y la demanda de tecnologías energéticas. Un desempeño operativo
+    y financiero verificable podría reducir esa percepción y favorecer el rendimiento
+    relativo; no hay, sin embargo, evidencia suficiente para afirmar que la valoración
+    actual sea injustificadamente baja.
+  review_trigger: Dejar de creerla si, al cierre del 2 de diciembre de 2027, la diferencia
+    de rendimiento total entre BKR y XLE es inferior a 5 puntos porcentuales, o antes
+    si BKR incumple los criterios de falsación de H1 o H2.
+  secondary_hypotheses:
+  - H1-OPP-20261023-027
+  - H2-OPP-20261023-027
+  statement: Si la generación de caja y la actividad operativa cumplen las hipótesis
+    planteadas, la acción de BKR tendrá un rendimiento total superior al de un índice
+    amplio del sector energético durante los próximos doce meses.
   status: ACTIVE
   ticker: BKR
   version: 1

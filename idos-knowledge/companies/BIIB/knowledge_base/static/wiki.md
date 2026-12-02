@@ -1,155 +1,137 @@
 ## 1. Visión General de la Compañía
 
-Biogen Inc. (BIIB) es una compañía biofarmacéutica que descubre, desarrolla, fabrica y comercializa medicamentos innovadores y biosimilares. Su cadena de valor comprende la selección de activos, investigación preclínica, ensayos clínicos, obtención de autorizaciones regulatorias y comercialización. Su enfoque incluye neurología y enfermedades raras, además de productos biosimilares.
+Biogen Inc. (BIIB) es una compañía biofarmacéutica que descubre, desarrolla, fabrica y comercializa medicamentos, principalmente para enfermedades neurológicas y raras. Su cadena de valor incluye investigación y desarrollo clínico, gestión regulatoria, fabricación y distribución internacional. Atiende a pacientes y a instituciones sanitarias, como hospitales, clínicas y centros especializados.
 
-Los productos enumerados en la información recibida incluyen:
+Su cartera descrita en la investigación incluye tratamientos para esclerosis múltiple —TECFIDERA, VUMERITY, AVONEX, PLEGRIDY, TYSABRI y OCREVUS— y para enfermedades neuromusculares y raras, entre ellos SPINRAZA, SKYCLARYS y QALSODY. También se identifican biosimilares como BENEPALI.
 
-- **Esclerosis múltiple:** TECFIDERA, VUMERITY, AVONEX, PLEGRIDY, TYSABRI y OCREVUS.
-- **Enfermedades neurológicas y raras:** SPINRAZA, SKYCLARYS y QALSODY.
-- La investigación también identifica a LEQEMBI como producto relevante para vigilar, sin aportar cifras de ventas ni detalles comerciales.
+La evidencia proporcionada no detalla el desglose geográfico de los ingresos ni la contribución de cada producto. Biogen opera en una industria de alta inversión en I+D, ciclos de desarrollo largos y riesgo clínico y regulatorio.
 
-Sus clientes y usuarios finales incluyen pacientes y cuidadores, hospitales, clínicas y centros de infusión. La información disponible no permite describir su distribución de ingresos por producto o región.
-
-Biogen compite en el sector biofarmacéutico junto con compañías como [[AMGN]], [[GILD]], [[ABBV]], [[BMY]], [[LLY]] y [[AZN]]. La comparación no implica que tengan carteras o exposiciones terapéuticas idénticas.
-
-**Base de evidencia:** descripción del negocio y productos proporcionada en el análisis AOIF; no se incluyeron enlaces a fuentes primarias.
+**Evidencia disponible:** análisis del negocio AOIF; fecha de referencia de los datos de investigación: 2026-12-02.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
 ### Drivers de ingresos
 
-Los ingresos dependen del desempeño comercial de los medicamentos aprobados y de la capacidad de desarrollar activos que amplíen o renueven la cartera. En particular, la tesis requiere evaluar:
+- Venta de medicamentos especializados para enfermedades neurológicas y raras.
+- Evolución de productos maduros, incluidos los de esclerosis múltiple, y su capacidad para compensar la erosión por pérdida de exclusividad o competencia.
+- Desarrollo y comercialización de nuevos productos y biosimilares.
+- Expansión potencial de mercados direccionables mediante nuevas indicaciones o autorizaciones regulatorias.
 
-- Ventas, crecimiento y contribución económica de cada producto.
-- Evolución de la cartera madura frente a productos nuevos.
-- Adopción, acceso, reembolso, seguridad y contribución económica de LEQEMBI.
-- Avances clínicos y regulatorios de los activos en desarrollo.
+La investigación caracteriza a Biogen como un **líder** competitivo, con un **moat estrecho**. Las ventajas señaladas incluyen propiedad intelectual, experiencia en el desarrollo de medicamentos especializados, relaciones con médicos y centros clínicos, escala comercial y barreras regulatorias. Estas ventajas coexisten con la posibilidad de sustitución por genéricos, biosimilares y terapias competidoras.
 
-Los datos recibidos no incluyen desglose de ventas, tasas de adopción ni aportes al flujo de caja por producto o región. Por ello, no es posible verificar qué productos impulsan actualmente el crecimiento ni si los lanzamientos compensan la erosión de productos maduros.
+La dinámica de la industria implica inversión elevada en I+D, plazos prolongados de desarrollo, riesgo de fracaso clínico, presión sobre precios y escrutinio regulatorio. Entre las compañías relacionadas del sector se encuentran [[AMGN]], [[GILD]], [[VRTX]], [[ABBV]], [[LLY]] y [[NVS]].
 
-### Moat y competencia
-
-El análisis AOIF caracteriza la ventaja competitiva como **estrecha**, apoyada en conocimientos especializados en neurología, experiencia clínica y regulatoria, propiedad intelectual y capacidades de desarrollo y fabricación. También describe a Biogen como líder, aunque no aporta métricas comparativas que permitan comprobar esa posición.
-
-La industria exige inversión elevada y prolongada en investigación y desarrollo, y está expuesta a fracasos clínicos, decisiones regulatorias y cambios en el estándar de tratamiento. La ventaja puede reducirse por expiraciones de exclusividad, competencia de medicamentos, genéricos o biosimilares, presión de precios y cambios en reembolsos. Estos riesgos también son relevantes para otras biofarmacéuticas, incluidas [[AMGN]], [[GILD]] y [[ABBV]].
+**Fuente:** análisis de negocio y competencia AOIF; sin enlace externo incluido en los materiales.
 
 ## 3. Perfil Financiero
 
-Las métricas recibidas no incluyen fechas y fuentes homogéneas para todos los indicadores. Deben tratarse como datos aportados, no como cifras independientemente verificadas.
+| Métrica | Valor informado | Interpretación y limitaciones |
+|---|---:|---|
+| Crecimiento de ingresos | 2,3% | Dato AOIF; no se especifican periodo ni fuente. |
+| Margen operativo | 23,5% | Dato facilitado en AOIF; periodo y fuente no especificados. |
+| ROIC | 8,17% | Dato facilitado en AOIF; periodo y fuente no especificados. |
+| Crecimiento del FCF | −10,14% | Reportado por DDD, con referencia a historial de crecimiento del FCF; no se aportan aquí la serie ni los importes subyacentes. |
+| FCF yield | 0% | Métrica proporcionada en AOIF; no verificada independientemente. |
+| Deuda y cobertura de intereses | Cobertura informada: 0 | DDD señala que está por debajo del umbral de 2,0. No se proporcionan deuda total ni cálculo detallado. |
+| Dilución interanual | No disponible | DDD indica que no puede evaluarse el umbral del 10%. |
+| CAGR de ingresos a 3 años | No disponible | Se descartó su cálculo por falta de referencias explícitas a los inputs de evidencia. |
 
-| Métrica | Valor aportado | Fecha / periodo | Observación |
-|---|---:|---|---|
-| Flujo de caja libre (FCF) TTM | Aproximadamente USD 2,07 mil millones | 2026-09-30 | Observación seleccionada en DDD; no se incluyó enlace ni metodología. |
-| Crecimiento de ingresos | 2,3% | No especificado | AOIF no aporta periodo ni fuente. |
-| Margen operativo | 23,5% | No especificado | AOIF no aporta periodo ni fuente. |
-| ROIC | 8,17% | No especificado | AOIF no aporta periodo ni fuente. |
-| P/E | 109,41 | No especificado | Periodo, precio de referencia y fuente no especificados. |
-| EV/EBITDA | 13,41 | No especificado | Periodo y fuente no especificados. |
-| FCF yield | 0 | No especificado | AOIF advierte que el dato requiere validación; no es coherente por sí solo con la observación de FCF positivo sin conocer precio, periodo y cálculo. |
+DDD describe la generación de flujo de caja como un punto fuerte del negocio, pero también señala deterioro del FCF y una cobertura de intereses informada de cero. AOIF, por su parte, indica que no hay cifras de flujo de caja operativo, inversiones ni FCF que permitan verificar la conversión a caja. Por tanto, la calidad y tendencia del flujo de caja requieren confirmación con estados financieros y series históricas.
 
-**Lectura financiera:** AOIF describe rentabilidad operativa positiva y crecimiento moderado, pero indica que la evidencia no basta para concluir una tendencia financiera completa. La conversión de beneficios a caja no puede evaluarse sin una serie comparable de flujo de caja operativo, inversión de capital y FCF. Tampoco se proporcionaron datos de deuda, efectivo, vencimientos, recompras o estructura de capital.
+**Fuente externa incluida en DDD:** [StockAnalysis — estadísticas de BIIB](https://stockanalysis.com/stocks/BIIB/statistics/), fecha de referencia indicada: 2026-12-02. Las métricas comunicadas no se verifican de manera independiente en esta entrada.
 
 ## 4. Management y Gobierno Corporativo
 
-La información disponible no permite evaluar de forma verificable la calidad del equipo directivo, la composición del consejo, la remuneración ejecutiva ni la propiedad accionaria de insiders.
+La información disponible no permite evaluar de forma concluyente la calidad del equipo directivo, su ejecución, la composición del consejo, la remuneración o la propiedad accionaria de insiders.
 
-AOIF califica la calidad del management como **regular**, el alineamiento de insiders como **débil** y la asignación de capital como **neutral**. La fundamentación indica que faltan resultados verificables sobre ejecución, incentivos y decisiones de capital. DDD también señala que no se aportaron datos sobre remuneración, propiedad accionaria, recompras, adquisiciones o retornos de inversión.
+AOIF califica el alineamiento de insiders como **débil**, la asignación de capital como **neutral** y la calidad del management como **regular**, pero advierte que no dispone de métricas de ejecución, tenencia de insiders ni un historial detallado de decisiones de capital. Estas valoraciones deben tratarse como preliminares, no como conclusiones respaldadas por datos detallados.
 
-Estas calificaciones son preliminares y no equivalen a una conclusión respaldada por documentos corporativos. Para evaluarlas se necesitan, entre otros datos, informes de remuneración, participación accionaria de directivos, composición e independencia del consejo y resultados de adquisiciones e inversiones en I+D.
+**Agenda de verificación:** composición e independencia del consejo, incentivos de largo plazo, propiedad de insiders, historial de adquisiciones y desinversiones, y rendimiento de la inversión en I+D.
 
 ## 5. Tesis de Inversión
 
-**Clasificación provisional:** *compounder castigado*. Esta clasificación es una hipótesis de trabajo: la evidencia recibida no permite confirmar que Biogen sea un turnaround, una oportunidad deep value o una value trap.
-
 ### Caso alcista
 
-- Biogen dispone de una cartera comercial y de capacidades de desarrollo y fabricación en neurología y enfermedades raras.
-- La especialización, la experiencia clínica y regulatoria y la propiedad intelectual pueden ofrecer una ventaja competitiva, aunque AOIF la califica como estrecha.
-- El FCF TTM observado se sitúa en aproximadamente USD 2,07 mil millones al 2026-09-30. Si se confirma con una fuente y una metodología comparables, sería evidencia de generación de caja relevante.
-- La hipótesis central es que el crecimiento de productos nuevos y activos de la cartera pueda compensar gradualmente la erosión de productos maduros.
-- El análisis DDD considera que el mercado podría penalizar en exceso la incertidumbre de esa transición y subestimar el valor de la cartera. Esta interpretación no está verificada por datos segmentados o estimaciones independientes.
+- Biogen cuenta con una cartera de medicamentos especializados en neurología y enfermedades raras, además de capacidades de investigación, desarrollo, fabricación y comercialización.
+- La investigación describe una posición competitiva de liderazgo, sustentada en propiedad intelectual, experiencia técnica, relaciones clínicas y barreras regulatorias; la amplitud del moat, sin embargo, se califica como estrecha.
+- Nuevos productos, biosimilares o posibles ampliaciones de mercado podrían contribuir a compensar la erosión de terapias maduras.
+- DDD informa un precio de referencia de **255,59 USD** y un objetivo medio de analistas de **269,45 USD**, con un rango de **175–350 USD**. El dato sugiere una posible diferencia frente al consenso, pero no constituye por sí solo evidencia de infravaloración ni una estimación independiente de valor intrínseco.
+- El puntaje general interno es **83** y la clasificación de oportunidad es “multibagger”; son evaluaciones del marco interno de investigación, no hechos financieros verificados.
 
-### Calidad de la evidencia
+**Tesis resumida:** Biogen podría sostener o recuperar crecimiento si su cartera y el desarrollo de nuevos productos compensan la pérdida de exclusividad de terapias maduras. La tesis depende de ejecución clínica y comercial, y de que el flujo de caja pueda estabilizarse.
 
-La tesis carece de respaldo suficiente para confirmar crecimiento por producto, rentabilidad económica de los lanzamientos o valor de los activos clínicos. Por tanto, la posibilidad de una transición exitosa debe tratarse como hipótesis, no como hecho confirmado.
+**Fuentes:** DDD y AOIF; objetivos y cotización atribuidos en DDD a StockAnalysis y Yahoo Finance, con referencia al 2026-12-02. [StockAnalysis — estadísticas de BIIB](https://stockanalysis.com/stocks/BIIB/statistics/).
 
 ## 6. Riesgos y Contra-Tesis
 
-### Caso bajista
+- **Pérdida de exclusividad:** la erosión de ventas y la sustitución por genéricos, biosimilares o terapias competidoras pueden afectar productos maduros. AOIF califica este riesgo como de impacto alto y probabilidad alta.
+- **Riesgo clínico y de desarrollo:** ensayos desfavorables o retrasos pueden reducir el valor de los activos en desarrollo. AOIF lo clasifica como de impacto alto y probabilidad media.
+- **Riesgo financiero:** DDD informa una cobertura de intereses de cero, por debajo del umbral de 2,0. Sin el cálculo y sus componentes, la métrica debe verificarse antes de inferir la capacidad real de servicio de deuda.
+- **Deterioro del FCF:** DDD reporta crecimiento del FCF de −10,14%; AOIF señala que no se aportaron cifras suficientes para verificar la tendencia o la conversión a caja.
+- **Dilución:** los datos interanuales no están disponibles; no se puede evaluar si la dilución supera el umbral interno del 10%.
+- **Riesgo de ejecución comercial y regulatoria:** las expectativas relacionadas con SKYCLARYS y BENEPALI podrían no materializarse o retrasarse.
+- **Valoración:** el objetivo medio de analistas está por encima del precio de referencia, pero el rango amplio de 175–350 USD refleja incertidumbre. AOIF considera insuficiente el margen de seguridad y no puede estimar valor intrínseco con los datos aportados.
 
-La cartera madura podría erosionarse más rápido de lo que los productos nuevos y los activos en desarrollo pueden reemplazarla. En ese escenario, la generación de caja y la capacidad de financiar investigación o retornos a accionistas podrían deteriorarse. La información disponible no permite cuantificar esa sensibilidad.
+### Triggers de falsación o revisión de la tesis
 
-### Riesgos clave
+- Resultados clínicos desfavorables, retrasos regulatorios o falta de progreso comercial de los activos mencionados.
+- Caída persistente de ingresos sin compensación suficiente de productos nuevos.
+- Continuación del deterioro del FCF o incapacidad de convertir beneficios en caja.
+- Erosión acelerada de cuota frente a competidores o sustitutos.
+- Confirmación de presión relevante por deuda, costes financieros o dilución.
 
-| Riesgo | Impacto indicado | Probabilidad indicada | Implicación |
-|---|---|---|---|
-| Erosión de productos maduros por competencia, biosimilares, pérdida de exclusividad o cambios en el estándar terapéutico | Alto | Alta en AOIF | Caída potencial de ingresos y márgenes. DDD también identifica presión de precios y reembolsos como riesgos. |
-| Resultados clínicos adversos, problemas de seguridad o retrasos de desarrollo | Alto | Media en AOIF; media en DDD | Menor valor de activos de la cartera y posible pérdida de oportunidades futuras. |
-| Incertidumbre sobre la compensación entre productos nuevos y maduros | Alto | No cuantificada de forma verificable | La tesis de renovación puede no materializarse. |
-| Riesgos ambientales, laborales, de cumplimiento y de cadena de suministro | No cuantificado | No cuantificada | DDD señala ausencia de auditorías e indicadores suficientes para evaluar estas exposiciones. |
-
-### Triggers de falsación
-
-La tesis de reemplazo gradual de productos maduros quedaría debilitada si se observa evidencia verificable de que:
-
-- Los productos nuevos no compensan la caída de productos maduros.
-- La contribución económica de lanzamientos o activos clave resulta insuficiente o se deteriora.
-- Los programas clínicos o regulatorios relevantes sufren resultados adversos, retrasos o problemas de seguridad.
-- El FCF se reduce de manera sostenida y la caída no se explica por factores temporales.
-
-No se proporcionaron umbrales cuantitativos para estos triggers; deben definirse una vez obtenidas series financieras y comerciales comparables.
+DDD enumera como “falsadores” los resultados positivos de ensayos para SKYCLARYS y el éxito del lanzamiento de BENEPALI. Esa etiqueta parece contradecir su uso habitual como eventos que invalidarían una tesis: en esta entrada se tratan como **hitos cuya consecución favorecería la tesis**, no como falsadores bajistas.
 
 ## 7. Catalizadores y Timeline
 
-Los catalizadores identificados carecen de fechas concretas, comunicados primarios o evidencia de estado actual. Las probabilidades siguientes son estimaciones del análisis recibido, no probabilidades calibradas independientemente.
+| Catalizador | Fecha esperada | Impacto potencial | Estado de la evidencia |
+|---|---|---|---|
+| Desarrollo y posible autorización de SKYCLARYS para ataxia de Friedreich | No especificada | Una autorización o ampliación efectiva del mercado direccionable podría apoyar el crecimiento. | DDD lo presenta como catalizador, pero no aporta calendario ni evidencia regulatoria concreta. La investigación también alude a resultados de ensayos; el estado exacto debe verificarse. |
+| Lanzamiento de BENEPALI, biosimilar de ENBREL | No especificada | Podría añadir ingresos en biosimilares si el lanzamiento tiene éxito. | Catalizador señalado por DDD; no se aporta fecha ni información de ventas. |
+| Evolución de ingresos de productos existentes | Seguimiento continuo | Determinará si los productos nuevos compensan la erosión de terapias maduras. | Punto de monitoreo de AOIF; sin calendario de eventos específico. |
+| Evolución del FCF, deuda y coste financiero | Seguimiento continuo | Confirmaría o refutaría la preocupación sobre la cobertura de intereses y la conversión a caja. | Métricas incompletas en los inputs. |
 
-| Evento o catalizador | Horizonte / fecha esperada | Impacto potencial | Probabilidad aportada | Estado de evidencia |
-|---|---|---|---:|---|
-| Confirmación financiera de que los productos de crecimiento compensan la erosión de productos maduros | Medio plazo; fecha no especificada | Alto | 35% | Requiere resultados desglosados por producto; no se aportan. |
-| Avances clínicos o regulatorios de activos de la cartera | Medio plazo; fecha no especificada | Alto | 30% | No se identifican hitos con fecha o documentación primaria. |
-| Aprobación de SKYCLARYS para la ataxia de Friedreich | Fecha no especificada | Potencialmente relevante | 30% | DDD lo registra como catalizador vigente, pero advierte que no recibió comunicado FDA ni otra fuente primaria para verificar el evento. |
-| Resultados positivos de fase 3 de QALSODY en ALS | Fecha no especificada | Potencialmente relevante | 25% | DDD conserva esta probabilidad, pero no aporta resultados clínicos primarios, fecha del hito ni estado actualizado. |
-
-Los porcentajes de los dos primeros catalizadores corresponden a estimaciones DDD; los de SKYCLARYS y QALSODY aparecen en una comparativa de catalizadores. No deben interpretarse como probabilidades independientes ni como confirmación de que los eventos estén pendientes.
+DDD plantea escenarios de valoración a un año, con horizonte **2027-12-02**. No se proporcionan fechas específicas para decisiones regulatorias, resultados clínicos o hitos comerciales; no debe asumirse un calendario más preciso.
 
 ## 8. Marco de Valoración
 
-La opinión de valoración aportada es **justa**, con margen de seguridad **insuficiente** y conclusión sobre el error de valoración **incierta**. El análisis DDD observa una cotización de USD 255,59 al 2026-12-01 y un rango de objetivos de analistas al 2026-12-02 con mínimo de USD 175 y máximo de USD 350. La información suministrada no incluye el objetivo medio ni los enlaces o metodología de ese consenso.
+La valoración debe combinar métodos de flujo de caja y múltiplos, con especial cuidado por la incertidumbre de los flujos futuros de una biofarmacéutica:
 
-Se aportan escenarios a doce meses, hasta el 2027-12-02:
+1. **DCF normalizado:** requiere estimaciones verificables de ingresos por producto, márgenes, impuestos, inversión en I+D, capex, capital de trabajo y FCF normalizado. La información actual no permite construir una estimación independiente robusta.
+2. **Escenarios bear/base/bull:** modelar por separado la erosión de productos maduros, la ejecución de activos nuevos, los resultados clínicos y la evolución del FCF.
+3. **Múltiplos comparables:** pueden ofrecer una referencia frente a compañías del sector, como [[AMGN]], [[GILD]] y [[VRTX]], siempre que los datos sean comparables y estén actualizados.
+4. **Valoración por activos o productos:** puede ser útil para separar la cartera comercial de los activos clínicos, pero requiere probabilidades de éxito, cronogramas y supuestos de mercado que no se incluyen en los inputs.
 
-| Escenario | Precio objetivo usado como ancla | Interpretación y limitaciones |
+### Datos de valoración proporcionados
+
+| Elemento | Valor | Limitación |
 |---|---:|---|
-| Bajista | USD 175 | Límite bajo del rango observado de objetivos de analistas; no es una valoración independiente. |
-| Alcista | USD 350 | Límite alto del rango observado de objetivos de analistas; no es una valoración independiente. |
+| Precio de referencia | 255,59 USD | Dato de DDD; fecha de referencia 2026-12-02. |
+| Objetivo medio de analistas | 269,45 USD | DDD lo atribuye a StockAnalysis y Yahoo Finance. |
+| Rango de objetivos | 175–350 USD | Consenso citado en DDD; dispersión significativa. |
+| Escenario bear | 175 USD | Supone estancamiento del CAGR de ingresos y deterioro del FCF; escenario interno, no precio objetivo validado. |
+| Escenario bull | 350 USD | Supone mejora del CAGR de ingresos por encima del 5% y FCF positivo; escenario interno, no precio objetivo validado. |
+| PER | 109,41 | Proporcionado por AOIF, sin verificación independiente ni fecha de cálculo detallada. |
+| EV/EBITDA | 13,41 | Proporcionado por AOIF, sin verificación independiente ni periodo detallado. |
+| Margen de seguridad | Insuficiente | Conclusión de AOIF; no se muestra un cálculo reproducible. |
 
-### Enfoque recomendado
-
-Para una biofarmacéutica con riesgo de patente y de desarrollo, conviene combinar:
-
-1. **Valoración de negocio comercial**, con escenarios de ingresos, márgenes, impuestos, inversión y flujo de caja por producto o franquicia.
-2. **Valoración de activos en desarrollo**, con escenarios probabilísticos por etapa clínica y regulatoria, evitando tratar estimaciones de catalizadores como hechos.
-3. **Análisis de sensibilidad** a erosión de productos maduros, adopción de productos nuevos, precios y reembolsos, expiraciones de exclusividad, éxito clínico y tasa de descuento.
-4. **Verificación de múltiplos y caja**, reconciliando P/E, EV/EBITDA y FCF yield con fecha, precio, deuda, efectivo y periodo financiero consistentes.
-
-No es posible estimar un valor intrínseco independiente con la información recibida. El rango de USD 175–350 es una referencia de consenso aportada, no un rango objetivo propio.
+Los supuestos del escenario bull —crecimiento de ingresos superior al 5% y FCF positivo— y del escenario bear —ingresos estancados y FCF en deterioro— deben tratarse como hipótesis. La diferencia entre ambos objetivos no sustituye un análisis de sensibilidad con datos financieros desglosados. AOIF indica que faltan precio y datos de acciones diluidas, deuda neta, FCF normalizado y supuestos explícitos para estimar valor intrínseco.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cuáles son los ingresos, crecimiento, márgenes y contribución al flujo de caja por producto y región?
-2. ¿Qué productos enfrentan expiraciones de patentes o exclusividad, entrada de genéricos o biosimilares, o mayor presión de precios y reembolsos?
-3. ¿La observación de FCF TTM de aproximadamente USD 2,07 mil millones al 2026-09-30 se confirma en una fuente primaria? ¿Cuál es su cálculo y evolución histórica?
-4. ¿Cuál es la serie de flujo de caja operativo, inversión de capital y conversión de beneficios a FCF?
-5. ¿Qué proporción del crecimiento procede de productos nuevos, y cuál es su rentabilidad después de costes comerciales y de desarrollo?
-6. ¿Cuál es el estado verificable, calendario y evidencia clínica o regulatoria de SKYCLARYS, QALSODY, LEQEMBI y otros activos relevantes?
-7. ¿Qué productos o programas están expuestos a eventos de exclusividad y cómo se compara esa exposición con las expectativas del mercado?
-8. ¿Cuáles son la deuda, el efectivo, los vencimientos y las necesidades de financiación previstas?
-9. ¿Qué muestran los documentos corporativos sobre remuneración, propiedad accionaria de insiders, composición del consejo y asignación de capital?
-10. ¿Existen auditorías o indicadores verificables sobre cumplimiento, impacto ambiental, condiciones laborales y concentración de la cadena de suministro?
-11. ¿Cuáles son la fuente, fecha, periodo y metodología de las métricas de crecimiento, margen operativo, ROIC, P/E, EV/EBITDA y FCF yield?
-12. ¿Qué supuestos explican el rango de objetivos de analistas observado y cómo se compara con una valoración basada en flujos de caja y escenarios por activo?
+- ¿Cuál es el estado clínico y regulatorio verificable de SKYCLARYS para la indicación mencionada, y qué hitos y fechas oficiales existen?
+- ¿Qué significa concretamente “lanzamiento de BENEPALI” en este contexto: territorio, calendario, estatus comercial y contribución esperada?
+- ¿Cómo se distribuyen ingresos y márgenes por producto, franquicia y región?
+- ¿Cuál ha sido la evolución histórica del FCF en importes absolutos y cuáles son sus principales factores?
+- ¿Cuál es la deuda bruta y neta, el gasto por intereses y el cálculo que sustenta la cobertura de intereses reportada como cero?
+- ¿Qué nivel de dilución hubo en los últimos años y cómo evolucionan las acciones diluidas?
+- ¿Qué productos afrontan pérdida de exclusividad y en qué plazos?
+- ¿Qué evidencia respalda las métricas AOIF de crecimiento de ingresos, margen operativo, ROIC, PER y EV/EBITDA, y a qué periodos corresponden?
+- ¿Qué indicadores justifican la evaluación del management y del alineamiento de insiders?
+- ¿Qué supuestos, metodología y fecha de corte sostienen los objetivos de analistas de 175–350 USD?
+- ¿Qué resultados de ensayos, autorizaciones, lanzamientos y tendencias de ventas deben incorporarse a una valoración actualizada?
 
-**Estado de la tesis:** activa, pero provisional. DDD no identifica flags de vulneración de la tesis; esto refleja falta de evidencia confirmatoria, no prueba de que los riesgos estén resueltos. La recomendación de AOIF permanece pendiente de decisión del comité.
+**Fuentes disponibles en los inputs:** análisis DDD y AOIF; [StockAnalysis — estadísticas de BIIB](https://stockanalysis.com/stocks/BIIB/statistics/), citado por DDD con fecha 2026-12-02. No se incluyeron enlaces o documentos fuente para los datos AOIF ni para los escenarios internos.
 
 ---
 

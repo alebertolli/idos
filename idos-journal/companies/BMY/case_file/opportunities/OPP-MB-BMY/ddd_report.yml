@@ -1,114 +1,135 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - El FCF positivo ofrece capacidad de autofinanciación, pero la caída reportada
-    requiere explicación y no prueba por sí sola deterioro permanente.
-  - La cartera en varias áreas terapéuticas podría diversificar fuentes de ingresos,
-    pero no se puede validar su efecto sin ventas por producto.
-  - 'El paquete reporta ingresos TTM de USD 50.033 millones y FCF de USD 9.286 millones
-    al 2026-09-30; fuente: https://stockanalysis.com/stocks/BMY/statistics/.'
-  - 'El margen bruto reportado fue 70,5% TTM al 2026-09-30 y 78,04% en FY 2022; fuente:
-    https://stockanalysis.com/stocks/BMY/statistics/.'
-  - 'La cotización fue USD 58,54 al 2026-11-19; fuente: https://finance.yahoo.com/quote/BMY/.'
-  - 'El rango de objetivos observado fue USD 40–80 al 2026-11-20; fuentes: https://stockanalysis.com/stocks/bmy/forecast/
-    y https://finance.yahoo.com/quote/BMY/.'
+  - La combinación de menor FCF TTM y margen bruto inferior a los períodos históricos
+    eleva la necesidad de verificar causas y sostenibilidad.
+  - Los extremos de analistas sirven como anclas observadas de escenarios, pero no
+    validan valor intrínseco.
+  - La cotización reportada fue USD 61.67 al 2026-12-01, según yfinance.
+  - El consenso de objetivos reportado el 2026-12-02 fue USD 65.38 de media y mediana,
+    con rango USD 40–80.
+  - El paquete financiero reporta ingresos TTM de USD 50.033 mil millones, FCF de
+    USD 9.286 mil millones y margen bruto de 70.5%, todos para el período terminado
+    el 2026-09-30.
   preguntas_abiertas:
-  - ¿Qué productos explican el cambio de ventas, margen bruto y FCF, y qué parte corresponde
-    a factores no recurrentes?
-  - ¿Cuáles son el crecimiento, penetración, duración de exclusividad y competencia
-    de cada activo relevante?
-  - ¿Cuáles son los retornos sobre capital y la rentabilidad incremental de la reinversión?
-  - ¿Qué plan de asignación de capital, vencimientos de deuda y dilución de acciones
-    espera la dirección?
+  - ¿Qué impulsa el descenso del FCF y del margen bruto, y cuánto es transitorio?
+  - ¿Cuál es el estado del pipeline, la expiración de patentes, la competencia y el
+    mercado direccionable por producto?
+  - ¿Qué retornos sobre capital obtiene BMY y cómo asigna capital entre I+D, adquisiciones,
+    deuda y accionistas?
 catalizadores_previos: &id001
-- descripcion: Resultados corporativos que demuestren que el crecimiento de productos
-    recientes compensa la erosión de productos maduros; catalizador condicional, sin
-    fecha o evidencia primaria específica en la entrada.
-  generated_at: '2026-11-20T10:53:36.099031-03:00'
+- descripcion: Resultados futuros que evidencien que el crecimiento de productos recientes
+    compensa la erosión de productos maduros, con desglose comparable por producto.
+  generated_at: '2026-12-02T07:37:39.830863-03:00'
   horizonte: medio
   impacto: alto
   nivel_confianza: bajo
   opp_id: OPP-20261023-028
   probabilidad_anterior: 40
-- descripcion: Actualizaciones clínicas o regulatorias favorables de la cartera de
-    desarrollo que amplíen oportunidades comerciales; no se recibieron hitos concretos
-    verificables.
-  generated_at: '2026-11-20T10:53:36.099031-03:00'
+- descripcion: Actualizaciones clínicas o regulatorias favorables que amplíen oportunidades
+    comerciales de la cartera. No se aportó un hito específico verificable.
+  generated_at: '2026-12-02T07:37:39.830863-03:00'
   horizonte: medio
   impacto: alto
   nivel_confianza: bajo
   opp_id: OPP-20261023-028
   probabilidad_anterior: 35
-- descripcion: Persistencia de generación de caja que permita sostener inversión en
-    innovación y retornos de capital; la observación disponible de FCF es una cifra
-    TTM de fuente única.
-  generated_at: '2026-11-20T10:53:36.099031-03:00'
+- descripcion: Persistencia de generación de caja que permita financiar inversión
+    en innovación y retornos de capital. La evidencia disponible es una observación
+    TTM de FCF de fuente única.
+  generated_at: '2026-12-02T07:37:39.830863-03:00'
   horizonte: corto
   impacto: medio
   nivel_confianza: medio
   opp_id: OPP-20261023-028
   probabilidad_anterior: 60
+- descripcion: ''
+  generated_at: '2026-11-20T10:55:34.547809-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-BMY
+  probabilidad_anterior: null
+- descripcion: ''
+  generated_at: '2026-11-20T10:55:34.547809-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-BMY
+  probabilidad_anterior: null
+- descripcion: ''
+  generated_at: '2026-11-20T10:55:34.547809-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-BMY
+  probabilidad_anterior: null
 clasificacion_oportunidad:
-  categoria: Investigación requerida; evidencia fundamental incompleta
-  justificacion: El paquete muestra crecimiento de precio a 12 meses, pero eso no
-    valida por sí solo crecimiento sostenible, retornos sobre capital ni ventaja competitiva.
-    Los datos financieros aportados sugieren flujo de caja libre positivo, junto con
-    una contracción reciente del FCF y deuda neta, pero las URLs disponibles no cumplen
-    el requisito de URL confiable para validar los ratios.
+  categoria: Investigación requerida
+  justificacion: El paquete clasifica BMY como RESEARCH_REQUIRED dentro del perfil
+    multibaggers y registra un discovery_score de 75.03. La evidencia financiera muestra
+    escala y flujo de caja libre positivo, pero también contracción reciente del FCF
+    y descenso del margen bruto; no basta para validar una tesis de crecimiento multibagger.
 comparativa_catalizadores: []
 dominio_business_quality:
-  analisis: BMY desarrolla, fabrica y comercializa productos biopharma en varias áreas
-    terapéuticas, según el resumen financiero. La evidencia contiene ingresos y FCF
-    positivos, pero también menor margen bruto reportado y descenso de FCF; no permite
-    valorar retornos sobre capital, eficacia de reinversión, moat, penetración de
-    mercado ni calidad de asignación de capital.
-  rating: Mixto; confianza limitada
+  analisis: La escala de ingresos reportada fue USD 50.033 mil millones TTM al 2026-09-30
+    y el margen bruto 70.5% en ese período. Sin embargo, el margen bruto descendió
+    respecto de FY 2022 y el FCF TTM cayó frente a FY 2025; no hay datos suficientes
+    sobre retornos sobre capital, reinversión, ventajas competitivas, patentes, management
+    o asignación de capital.
+  rating: Mixto; evidencia insuficiente para validar calidad compuesta
 dominio_catalizadores:
-- analisis: El resumen identifica productos en oncología, hematología, inmunología,
-    cardiovascular y neurociencia, pero no ofrece previsiones ni datos de ventas por
-    activo.
-  catalizador: Evolución de ventas y márgenes de la cartera
-- analisis: Una mejora confirmada en períodos comparables aclararía si la caída TTM
-    es transitoria o persistente; el paquete no identifica sus causas.
-  catalizador: Recuperación o estabilización del FCF
-- analisis: La deuda reportada bajó de USD 47.187 millones en FY 2025 a USD 44.810
-    millones al 2026-09-30; no se aportan metas de gestión ni calendario.
-  catalizador: Reducción de deuda
+- catalizador: La continuidad de ventas y expansión de productos existentes podría
+    apoyar el crecimiento, pero el paquete no aporta ventas por producto ni proyecciones
+    para validar esa posibilidad.
+  evidencia: El resumen financiero describe una cartera en varias áreas terapéuticas;
+    descripción del modelo de negocio al 2026-12-02.
+- catalizador: La mejora del FCF sería relevante para evaluar reinversión y flexibilidad
+    financiera; no se incluyen objetivos corporativos ni hitos futuros fechados.
+  evidencia: FCF TTM de USD 9.286 mil millones al 2026-09-30 y serie histórica disponible
+    en stockanalysis.com.
+- catalizador: Los objetivos de analistas observados ofrecen un rango de expectativas
+    de mercado, pero no constituyen catalizadores operativos.
+  evidencia: Consenso reportado el 2026-12-02 por stockanalysis y yfinance.
 dominio_esg_supply_chain: {}
 dominio_financial_health: {}
 dominio_growth: {}
 dominio_management: {}
 dominio_riesgos:
-- analisis: FCF reportado de USD 9.286 millones TTM al 2026-09-30 frente a USD 12.845
-    millones en FY 2025; los períodos no son directamente comparables como años completos.
-  riesgo: Contracción de generación de caja
-- analisis: La evidencia reporta deuda total de USD 44.810 millones y caja e inversiones
-    de USD 12.959 millones al 2026-09-30; faltan datos verificables de cobertura y
-    calendario de vencimientos.
-  riesgo: Apalancamiento y coste financiero
-- analisis: El margen bruto reportado disminuye desde FY 2022 hasta TTM al 2026-09-30;
-    no se aporta desglose causal por producto o geografía.
-  riesgo: Erosión de márgenes
-- analisis: El paquete enumera productos e indicaciones, pero no aporta contribución
-    por producto, exposición a expiraciones, competencia ni penetración.
-  riesgo: Riesgo de concentración de cartera y propiedad intelectual
+- fuente: stockanalysis.com, https://stockanalysis.com/stocks/BMY/statistics/, período
+    TTM terminado el 2026-09-30 y FY 2025 terminado el 2025-12-31.
+  riesgo: El FCF reportado para TTM al 2026-09-30 fue USD 9.286 mil millones, frente
+    a USD 12.845 mil millones en FY 2025; la serie del proveedor también reporta crecimiento
+    TTM de FCF de -39.31%.
+- fuente: stockanalysis.com, https://stockanalysis.com/stocks/BMY/statistics/, períodos
+    FY 2022 y TTM terminado el 2026-09-30.
+  riesgo: El margen bruto informado descendió de 78.04% en FY 2022 a 70.5% en TTM
+    terminado el 2026-09-30; el paquete no desglosa causas ni mezcla de productos.
+- fuente: stockanalysis.com, https://stockanalysis.com/stocks/BMY/statistics/, período
+    terminado el 2026-09-30.
+  riesgo: La deuda total reportada fue USD 44.810 mil millones y el efectivo e inversiones
+    USD 12.959 mil millones al 2026-09-30; son cifras de una sola fuente en el paquete.
+- fuente: Limitación del Research Intake Package y del resumen financiero, observados
+    al 2026-12-02.
+  riesgo: No hay evidencia incluida sobre expiraciones de patentes, competencia por
+    producto, resultados de ensayos, regulación, retornos sobre capital o compensación
+    y decisiones del management.
 error_mercado:
-  catalizador_cambio: Resultados financieros futuros que aclaren la evolución de ingresos,
-    márgenes y FCF podrían cambiar la lectura, pero el paquete no aporta fechas ni
-    hitos corporativos concretos.
-  conclusion_error_valoracion: No validado; el rango de analistas y la cotización
-    permiten anclas observadas para escenarios, no demostrar un error de valoración.
-  consenso_actual: El consenso de precio objetivo observado es USD 65,25, con rango
-    USD 40–80, frente a cotización de USD 58,54 al 2026-11-19. Son referencias de
-    mercado, no estimaciones de valor intrínseco.
-  hipotesis_contraria: 'La evidencia disponible no permite concluir que el mercado
-    subestime o sobrestime el negocio: faltan datos verificables sobre penetración,
-    crecimiento por producto, retornos sobre capital y vencimientos de patentes.'
-  razonamiento: La cotización registró momentum positivo a 12 meses en el paquete
-    de mercado, mientras el FCF TTM reportado cayó frente al ejercicio previo en la
-    evidencia financiera. Sin una explicación por producto o una valoración con inputs
-    suficientes, no se puede atribuir el movimiento a expectativas incorrectas.
-generated_at: '2026-11-20T10:55:34.547809-03:00'
+  catalizador_cambio: Una trayectoria financiera verificable de crecimiento de ingresos
+    y recuperación del FCF podría modificar la evaluación; el paquete no identifica
+    catalizadores corporativos fechados.
+  conclusion_error_valoracion: 'No validado: el rango de analistas es evidencia de
+    expectativas observadas, no una estimación intrínseca ni prueba de error de valoración.'
+  consenso_actual: El consenso de analistas reportado el 2026-12-02 presenta objetivo
+    medio y mediano de USD 65.38, con rango de USD 40 a USD 80; la cotización observada
+    fue USD 61.67 al 2026-12-01.
+  hipotesis_contraria: El paquete no aporta previsiones de ingresos, datos de mercado
+    direccionable, penetración ni una valoración independiente; por ello no permite
+    concluir que el mercado esté equivocado.
+  razonamiento: El precio está entre los extremos del rango de objetivos reportado,
+    pero falta evidencia para traducir la evolución financiera observada en una valoración
+    propia.
+generated_at: '2026-12-02T07:39:19.851355-03:00'
 integridad_tesis: {}
 opinion_valoracion: ''
 opp_id: OPP-MB-BMY
@@ -144,79 +165,78 @@ prompt_inputs:
   insider_ownership: 0
   name: Bristol-Myers Squibb Company
   operating_margin: 32.36
-  pe_ratio: 12.96
+  pe_ratio: 13.67
   products: ''
   revenue: 50030000000.0
   revenue_growth: 4.16
-  roic: 23.6
+  roic: 24.29
   sector: Healthcare
   ticker: BMY
 ratios_investigados:
 - formula: (revenue_t / revenue_t-3)^(1/3) - 1
   inputs:
-    revenue_history: null
-  limitations: No hay URL HTTPS en trusted_source_urls. Además, la serie disponible
-    combina TTM al 2026-09-30 con ejercicios fiscales y no presenta un período t-3
-    compatible con ese TTM.
+    revenue_history: La evidencia incluye una serie histórica de ingresos, pero no
+      hay URL en trusted_source_urls que permita citar el ratio según las reglas del
+      encargo.
+  limitations: El paquete contiene observaciones financieras de ingresos, pero trusted_source_urls
+    está vacío; no se puede citar el ratio con una URL permitida.
   metric: revenue_cagr_3y_pct
-  period_end: null
+  period_end: '2026-09-30'
   sources: []
   status: unavailable
   unit: percent
   value: null
-- formula: (FCF_t / FCF_t-1) - 1; FCF comparable y positivo en ambos períodos
+- formula: (FCF_t / FCF_t-1) - 1; requiere FCF comparable y positivo en ambos períodos
   inputs:
-    fcf_growth_history: null
-    fcf_history: null
-  limitations: La serie incluye una observación TTM y ejercicios fiscales, y no hay
-    URL HTTPS disponible en trusted_source_urls que valide el dato requerido.
+    fcf_growth_history: Serie reportada de crecimiento de FCF, no citable mediante
+      una URL de trusted_source_urls.
+  limitations: Aunque se informa crecimiento TTM de -39.31%, no hay URL disponible
+    en trusted_source_urls para respaldar la fila.
   metric: fcf_growth_pct
-  period_end: null
+  period_end: '2026-09-30'
   sources: []
   status: unavailable
   unit: percent
   value: null
-- formula: FCF / net_income * 100; no significativo si net_income <= 0
+- formula: FCF / net_income * 100; informar no significativo si net_income <= 0
   inputs:
-    fcf: null
-    fcf_history: null
-    free_cash_flow: null
-    net_income_history: null
-    net_income_ttm: null
-  limitations: Aunque se aportan valores TTM de FCF e ingreso neto al 2026-09-30,
-    ninguna URL está incluida en trusted_source_urls; no se puede citar el ratio con
-    una fuente permitida.
+    fcf_history: Valor reportado para TTM terminado el 2026-09-30, sin URL permitida
+      para cita.
+    net_income_history: Valor reportado para TTM terminado el 2026-09-30, sin URL
+      permitida para cita.
+  limitations: El FCF y el ingreso neto tienen período compatible, pero trusted_source_urls
+    está vacío y no permite citar el ratio.
   metric: fcf_conversion_pct
-  period_end: null
+  period_end: '2026-09-30'
   sources: []
   status: unavailable
   unit: percent
   value: null
-- formula: (total_debt - cash_and_equivalents) / EBITDA
+- formula: (total_debt - cash_and_equivalents) / EBITDA; equivalente a -net_cash/EBITDA
+    cuando la fuente reporta net_cash = cash - debt
   inputs:
-    net_cash_history: null
-    net_debt: null
-    total_debt: null
-    total_debt_history: null
-  limitations: Se aportan deuda, net cash y EBITDA al 2026-09-30, pero no existe URL
-    en trusted_source_urls que respalde esos inputs para el cálculo.
+    cash_and_investments_history: Efectivo e inversiones reportados al 2026-09-30,
+      sin URL permitida para cita.
+    ebitda: EBITDA reportado para TTM terminado el 2026-09-30, sin URL permitida para
+      cita.
+    total_debt_history: Deuda total reportada al 2026-09-30, sin URL permitida para
+      cita.
+  limitations: Los inputs reportados corresponden al período indicado, pero no hay
+    URL en trusted_source_urls que permita citar el cálculo.
   metric: net_debt_ebitda
-  period_end: null
+  period_end: '2026-09-30'
   sources: []
   status: unavailable
   unit: x
   value: null
 - formula: (diluted_shares_t / diluted_shares_t-1) - 1
   inputs:
-    diluted_shares: null
-    diluted_shares_history: null
-    shares_outstanding: null
-    shares_outstanding_history: null
-  limitations: El paquete solo contiene acciones en circulación para un período; falta
-    la serie comparable de acciones diluidas o acciones en circulación y no hay URL
-    autorizada para citar el ratio.
+    shares_outstanding: Sólo se proporciona un valor actual de acciones en circulación;
+      no se proporciona serie comparable interanual.
+  limitations: Falta el número de acciones diluidas o acciones en circulación del
+    período comparable anterior y no hay URL permitida para cita.
   metric: dilution_yoy_pct
-  period_end: null
+  period_end: '2026-09-30'
   sources: []
   status: unavailable
   unit: percent
@@ -252,7 +272,7 @@ ratios_investigados:
   unit: percent
   value: null
 research_input_snapshot:
-  analysis_as_of_date: '2026-11-20'
+  analysis_as_of_date: '2026-12-02'
   business_model: Bristol-Myers Squibb Company discovers, develops, licenses, manufactures,
     markets, distributes, and sells biopharmaceutical products worldwide. The company
     offers products for oncology, hematology, immunology, cardiovascular, and neuroscience
@@ -280,8 +300,8 @@ research_input_snapshot:
     Jersey.
   capital_allocation: N/A
   ceo_tenure: 0
-  current_price: 58.540000915527344
-  current_price_as_of_date: '2026-11-19'
+  current_price: 61.66999816894531
+  current_price_as_of_date: '2026-12-01'
   current_price_source: yfinance
   debt_maturity_profile: N/A
   debt_to_equity: 0.0191
@@ -289,29 +309,29 @@ research_input_snapshot:
   existing_wiki: '## 1. Visión General de la Compañía
 
 
-    **Bristol-Myers Squibb Company (BMY)** es una empresa biofarmacéutica integrada
-    que descubre, desarrolla, licencia, fabrica y comercializa medicamentos de marca.
-    Opera en el sector farmacéutico, con actividad en oncología, hematología e inmunología,
-    entre otras áreas.
+    **Bristol-Myers Squibb Company (BMY)** es una compañía biofarmacéutica integrada
+    que descubre, desarrolla, licencia, fabrica, comercializa y distribuye medicamentos.
+    Su cadena de valor abarca desde la investigación y el desarrollo preclínico y
+    clínico hasta las aprobaciones regulatorias y la comercialización.
 
 
-    Su cadena de valor comprende investigación y desarrollo propios y mediante colaboraciones,
-    ensayos clínicos, obtención de autorizaciones regulatorias, fabricación y comercialización.
-    Sus clientes y canales incluyen mayoristas, distribuidores farmacéuticos, farmacias
-    especializadas y minoristas. La información disponible describe actividad comercial
-    global, pero no aporta un desglose geográfico de ingresos.
+    La información disponible describe productos en oncología y hematología, inmunología
+    y otras áreas terapéuticas. Entre los productos mencionados se encuentran Opdivo,
+    Opdivo Qvantig, Yervoy, Reblozyl, Breyanzi, Opdualag, Abecma, Krazati, Augtyro,
+    Revlimid, Orencia y Sotyktu. El material aportado no especifica el desglose de
+    ventas por producto, la distribución geográfica de los ingresos ni la exposición
+    por mercado.
 
 
-    La cartera mencionada incluye Opdivo, Opdivo Qvantig, Yervoy, Reblozyl, Breyanzi,
-    Opdualag, Abecma, Krazati, Augtyro y Revlimid en oncología y hematología, y Orencia,
-    Zeposia y Sotyktu en inmunología. La lista no incluye datos de ventas ni contribución
-    por producto.
+    La compañía vende a través de mayoristas, distribuidores, farmacias especializadas
+    y farmacias minoristas. La tesis depende, en parte, de que sus productos recientes
+    y su cartera de desarrollo compensen la erosión de productos maduros.
 
 
-    **Clasificación provisional:** *compounder castigado*. Esta etiqueta refleja una
-    hipótesis de inversión, no una conclusión respaldada por una valoración intrínseca
-    completa. La integridad de la tesis figura como activa, aunque la evidencia suministrada
-    no permite determinar si la cotización descuenta en exceso los riesgos del negocio.
+    **Cadena de evidencia:** AOIF, análisis del negocio y datos financieros con fecha
+    de observación indicada para los ingresos: 2026-09-30. DDD, cotización observada
+    al 2026-12-01 y consenso de precio objetivo observado al 2026-12-02. No se aportaron
+    enlaces a documentos primarios.
 
 
     ## 2. Modelo de Negocio y Posición Competitiva
@@ -320,348 +340,281 @@ research_input_snapshot:
     ### Drivers de ingresos
 
 
-    Los ingresos dependen de la comercialización de medicamentos de marca protegidos
-    por patentes o exclusividades, de la demanda de sus áreas terapéuticas y de la
-    capacidad de desarrollar, aprobar y lanzar nuevos productos. La cartera de desarrollo
-    también puede contribuir al crecimiento si sus activos obtienen resultados clínicos
-    y regulatorios favorables.
+    - Volumen, precio y expansión geográfica de los medicamentos comercializados.
+
+    - Lanzamientos y crecimiento de productos recientes.
+
+    - Resultados clínicos, aprobaciones regulatorias y ampliaciones de indicación
+    que puedan ampliar las oportunidades comerciales.
 
 
-    La información disponible no cuantifica los ingresos por producto, área terapéutica
-    o región, ni permite comparar las ventas de productos nuevos con la erosión de
-    los maduros.
+    ### Posición competitiva y moat
 
 
-    ### Moat y posición competitiva
+    El análisis AOIF describe ventajas potenciales asociadas a propiedad intelectual,
+    evidencia clínica, escala de investigación y desarrollo y capacidades regulatorias.
+    También clasifica la amplitud del moat como amplia y la posición competitiva como
+    líder. Estas valoraciones son conclusiones del análisis aportado; no se incluyeron
+    datos comparativos que permitan verificarlas de forma independiente.
 
 
-    Las ventajas competitivas potenciales identificadas son:
+    La biofarmacéutica combina largos plazos y costes elevados de desarrollo con retornos
+    potencialmente altos cuando un medicamento obtiene aprobación y adopción comercial.
+    La diversificación de productos y áreas terapéuticas puede contribuir a la escala
+    y a reducir la dependencia de un solo producto, pero no prueba por sí misma la
+    durabilidad de la ventaja competitiva.
 
 
-    - Patentes y exclusividades regulatorias.
-
-    - Evidencia clínica y experiencia en áreas terapéuticas especializadas.
-
-    - Marcas, escala comercial y relaciones con distribuidores y otros canales.
-
-    - Capacidad de investigación, desarrollo, fabricación y comercialización.
-
-
-    La evaluación suministrada describe un **moat estrecho** y una posición competitiva
-    de **liderazgo**. Estas valoraciones no vienen acompañadas de métricas comparativas
-    de cuota de mercado, rentabilidad por producto o resultados clínicos frente a
-    competidores. La protección por propiedad intelectual es temporal y puede dar
-    paso a erosión competitiva tras la pérdida de exclusividad.
-
-
-    Entre las compañías del mismo sector incluidas en la wiki están [[ABBV]], [[ABT]],
-    [[AMGN]], [[AZN]] y [[BIIB]]. Los materiales disponibles no presentan una comparación
-    directa entre estas empresas y BMY.
-
-
-    ### Dinámica de la industria
-
-
-    La industria requiere inversión significativa en investigación y desarrollo y
-    está sujeta a regulación y ciclos de desarrollo prolongados. Los ensayos pueden
-    fallar, las aprobaciones pueden retrasarse y los productos comerciales pueden
-    perder exclusividad. Por ello, la continuidad del crecimiento depende, entre otros
-    factores, de que la cartera de nuevos productos sustituya ingresos de medicamentos
-    maduros.
+    En el sector hay compañías relacionadas como [[ABBV]], [[AMGN]], [[AZN]], [[BIIB]],
+    [[GILD]], [[GSK]], [[JNJ]] y [[LLY]]. La información disponible no ofrece una
+    comparación cuantitativa de cuota de mercado, crecimiento, márgenes o productividad
+    de I+D frente a estas empresas.
 
 
     ## 3. Perfil Financiero
 
 
-    Las cifras siguientes proceden de las observaciones suministradas. No se proporcionaron
-    estados financieros, definiciones completas de las métricas ni metodología de
-    cálculo; deben tratarse como datos reportados y no como una reconstrucción contable
-    independiente.
-
-
-    | Métrica | Valor reportado | Fecha o período | Observación |
+    | Métrica | Valor reportado | Fecha / contexto | Observación |
 
     |---|---:|---|---|
 
-    | Crecimiento de ingresos TTM | 4,16% | TTM al 2026-09-30 | Observación de fuente
-    no identificada en el material |
+    | Crecimiento de ingresos TTM | 4,16% | Al 2026-09-30, según AOIF | Observación
+    aislada; no establece una tendencia de largo plazo. |
 
-    | Margen operativo | 32,36% | No especificado | No se aporta definición ni serie
-    histórica |
+    | Margen operativo | 32,36% | AOIF | No se aportó desglose ni conciliación de
+    la métrica. |
 
-    | ROIC | 23,6% | No especificado | No se aporta metodología de cálculo |
+    | ROIC | 24,29% | AOIF | No se proporcionó serie histórica ni metodología de cálculo.
+    |
 
-    | P/E | 12,96 | Fecha de referencia no especificada | No se especifica si es trailing
-    o forward |
+    | FCF TTM | 9.290 millones | Moneda del proveedor; DDD | No se aportaron los componentes
+    ni el periodo exacto adicional para validar su sostenibilidad. |
 
-    | EV/EBITDA | 8,3 | Fecha de referencia no especificada | Sin datos para validar
-    numerador o EBITDA |
+    | FCF yield | 0 | AOIF | Dato suministrado sin base suficiente para interpretarlo
+    como rendimiento económico confirmado. |
 
-    | FCF TTM | 9.290 millones | Período de referencia no especificado | Moneda informada
-    por el proveedor; no se aporta reconciliación |
+    | PER | 13,67 | AOIF | No se detallan fecha de referencia ni base de beneficios.
+    |
 
-    | Precio observado | USD 58,54 | 2026-11-19 | Cotización reportada |
-
-    | Objetivos de analistas | Rango observado de USD 40–80; media de USD 65,25 |
-    2026-11-20 | Consenso reportado; no constituye valoración independiente |
-
-
-    La tendencia de ingresos fue descrita como estable y el perfil de crecimiento
-    como moderado. El análisis de salud financiera calificó la situación como adecuada.
-    Sin datos de deuda, efectivo, vencimientos, cobertura de intereses, flujo de caja
-    operativo y capex, no es posible evaluar de manera independiente el apalancamiento,
-    la liquidez o la conversión de beneficios a caja.
+    | EV/EBITDA | 8,66 | AOIF | No se detallan fecha de referencia ni metodología.
+    |
 
 
-    Se reportó un FCF TTM de 9.290 millones, pero el material no ofrece los componentes
-    necesarios para comprobarlo. Tampoco permite establecer si ese flujo es normalizado
-    o representativo de períodos futuros.
+    AOIF caracteriza la tendencia financiera como estable y señala crecimiento de
+    ingresos positivo, junto con márgenes y ROIC elevados. Sin una serie temporal,
+    datos de flujo de caja operativo y capex, o una conciliación de las métricas,
+    no es posible evaluar la conversión de beneficios en caja ni la sostenibilidad
+    de esos resultados.
+
+
+    El DDD clasifica la salud financiera como adecuada y señala un FCF TTM de 9.290
+    millones. No se proporcionaron datos de deuda, vencimientos, liquidez, coste de
+    financiación o estructura de capital. Por tanto, no se puede evaluar aquí el apalancamiento
+    ni la flexibilidad financiera.
 
 
     ## 4. Management y Gobierno Corporativo
 
 
-    La evaluación disponible califica la calidad del management como **regular**,
-    la asignación de capital como **neutral** y el alineamiento de insiders como **débil**.
-    No se proporcionan datos verificables que expliquen estas calificaciones ni información
-    específica sobre:
+    La información disponible no incluye datos primarios sobre la trayectoria del
+    equipo directivo, compensación, propiedad accionaria de insiders, composición
+    del consejo, independencia de sus miembros ni historial detallado de asignación
+    de capital.
 
 
-    - Dirección ejecutiva y trayectoria de sus integrantes.
-
-    - Remuneración e indicadores utilizados en los incentivos.
-
-    - Participación accionaria, compras o ventas de insiders.
-
-    - Composición, independencia, comités o experiencia del board.
-
-    - Decisiones recientes de asignación de capital y su rendimiento.
+    AOIF califica la calidad del management como buena, el alineamiento de insiders
+    como débil y la asignación de capital como neutral. DDD señala que no hay evidencia
+    suficiente sobre compensación, retornos sobre el capital o historial de adquisiciones.
+    Estas valoraciones deben considerarse provisionales, pues no están acompañadas
+    de métricas ni documentos verificables.
 
 
-    Por tanto, estas calificaciones deben considerarse evaluaciones de la fuente,
-    no hechos corroborados en los materiales disponibles.
+    Para valorar el gobierno corporativo sería necesario revisar la remuneración vinculada
+    a resultados, las decisiones de inversión y adquisición, los retornos obtenidos
+    y la evolución de la participación de insiders.
 
 
     ## 5. Tesis de Inversión
 
 
-    La tesis potencial es que el mercado podría estar penalizando en exceso la erosión
-    esperada de productos maduros y subestimando la capacidad de los productos recientes
-    y de la cartera de desarrollo para sostener los ingresos.
+    La tesis es que la escala biofarmacéutica, la cartera comercial y la inversión
+    en innovación de BMY podrían permitir reemplazar gradualmente los ingresos de
+    productos maduros que afronten competencia o pérdida de exclusividad.
 
 
-    **Elementos favorables observados:**
+    **Elementos favorables reportados:**
 
 
-    - BMY combina investigación, desarrollo, fabricación y comercialización de medicamentos
-    especializados.
+    - AOIF presenta una cartera con productos en varias áreas terapéuticas y califica
+    como amplias las ventajas competitivas asociadas a propiedad intelectual, evidencia
+    clínica, I+D y capacidades regulatorias.
 
-    - La evaluación suministrada identifica una cartera amplia, una posición competitiva
-    de liderazgo y un moat estrecho basado, entre otros factores, en propiedad intelectual,
-    evidencia clínica y escala comercial.
+    - Las métricas suministradas por AOIF muestran crecimiento de ingresos TTM de
+    4,16%, margen operativo de 32,36% y ROIC de 24,29%. Son observaciones puntuales
+    y no demuestran por sí solas la persistencia de esos niveles.
 
-    - Las métricas reportadas incluyen un crecimiento de ingresos TTM de 4,16%, un
-    margen operativo de 32,36%, un ROIC de 23,6% y un FCF TTM de 9.290 millones. No
-    se proporcionan series históricas ni cálculos independientes para verificar su
-    sostenibilidad.
+    - DDD reporta FCF TTM de 9.290 millones, aunque advierte que esa cifra, sin más
+    contexto, no establece la sostenibilidad del flujo.
 
-    - La clasificación de oportunidad propuesta es *compounder castigado*, con la
-    salvedad de que es provisional y no está sustentada por un análisis intrínseco
-    completo.
-
-
-    **Evidencia de mercado disponible:** al 2026-11-19 se reportó una cotización de
-    USD 58,54; al 2026-11-20, un objetivo medio de USD 65,25 y un rango de USD 40–80.
-    La diferencia entre cotización y objetivo medio no prueba que exista infravaloración:
-    el consenso no sustituye una valoración propia y el rango incluye escenarios por
-    debajo y por encima de la cotización.
+    - La cotización observada fue de USD 61,67 al 2026-12-01. El consenso de precio
+    objetivo observado al 2026-12-02 fue de USD 65,38. DDD caracteriza la valoración
+    como justa y concluye que no está claro si el mercado está descontando en exceso
+    la erosión de productos maduros.
 
 
-    **Condición central de la tesis:** que el crecimiento y la contribución de productos
-    recientes, junto con los avances de la cartera en desarrollo, compensen la caída
-    de ventas de los productos que pierdan exclusividad.
+    **Síntesis:** el expediente considera a BMY una oportunidad potencial de calidad
+    a precio razonable, pero la evidencia disponible no basta para confirmar la durabilidad
+    del moat, la sustitución de ingresos afectados por exclusividad ni el valor intrínseco.
+    La tesis permanece activa en el análisis DDD, sin señales de quiebre identificadas
+    con la información aportada.
 
 
     ## 6. Riesgos y Contra-Tesis
 
 
-    ### Riesgos clave
+    ### Caso bajista y riesgos principales
 
 
-    | Riesgo | Impacto reportado | Probabilidad reportada | Implicación |
+    - **Pérdida de exclusividad y erosión de productos maduros:** riesgo de impacto
+    alto. AOIF lo clasifica como de probabilidad alta; DDD lo considera de probabilidad
+    media. No se aportaron fechas de expiración ni estimaciones cuantificadas de impacto.
 
-    |---|---|---|---|
+    - **Riesgo clínico y regulatorio:** ensayos desfavorables, retrasos, falta de
+    aprobación o ausencia de ampliaciones de indicación podrían reducir el potencial
+    de la cartera. AOIF clasifica el impacto como alto y la probabilidad como media;
+    DDD mantiene un catalizador de noticias clínicas o regulatorias con confianza
+    baja.
 
-    | Pérdida de exclusividad de productos maduros y reemplazo insuficiente de sus
-    ingresos | Alto | Alta | Erosión de ventas y beneficios si los nuevos productos
-    no compensan la caída |
+    - **Crecimiento insuficiente de productos recientes:** si estos no compensan las
+    caídas de productos maduros, podrían deteriorarse los ingresos y los resultados.
 
-    | Resultados clínicos desfavorables o retrasos en ensayos y aprobaciones | Alto
-    | Media | Reducción o demora del potencial comercial de la cartera |
+    - **Incertidumbre financiera:** el FCF reportado no viene acompañado de datos
+    de flujo operativo, capex o deuda que permitan valorar su calidad, conversión
+    o sostenibilidad.
 
-    | Riesgos de fabricación, calidad, cumplimiento y continuidad de suministro |
-    No cuantificado | No cuantificada | Posibles interrupciones operativas o regulatorias
-    propias de la fabricación biofarmacéutica |
-
-
-    La principal contra-tesis es que la erosión de productos establecidos sea mayor
-    o más rápida que el crecimiento de los nuevos productos y que la cartera clínica
-    no genere suficientes activos comercialmente viables. El material no permite estimar
-    la exposición de ingresos a cada vencimiento de patente o exclusividad.
+    - **Riesgos de fabricación, cadena de suministro y ESG:** no se aportaron datos
+    específicos sobre emisiones, auditorías de proveedores, calidad de fabricación
+    o controversias. El análisis DDD asigna una clasificación de riesgo ESG y cadena
+    de suministro de “medio riesgo”, sin evidencia detallada que la sustente.
 
 
     ### Triggers de falsación
 
 
-    La hipótesis de recuperación o infravaloración se debilitaría si se observa evidencia
-    de que:
-
-
-    - Los productos recientes no compensan la caída de los productos maduros.
-
-    - El crecimiento de ingresos se deteriora de forma persistente respecto a la tendencia
-    reportada.
-
-    - La cartera de desarrollo sufre resultados clínicos adversos, retrasos regulatorios
-    o aprobaciones que no alcanzan el potencial comercial esperado.
-
-    - Los riesgos de fabricación, calidad o suministro afectan materialmente la disponibilidad
-    de productos.
-
-
-    No se especifican umbrales cuantitativos para evaluar estos triggers.
+    La tesis de reemplazo gradual perdería respaldo si los resultados desglosados
+    mostrasen que la caída de productos maduros supera persistentemente el crecimiento
+    de los productos recientes. También se debilitaría ante resultados clínicos o
+    regulatorios adversos relevantes, o si los flujos de caja normalizados resultasen
+    sustancialmente inferiores a lo que sugiere el dato TTM reportado. No se aportaron
+    umbrales cuantitativos para estos triggers.
 
 
     ## 7. Catalizadores y Timeline
 
 
-    Los catalizadores descritos son generales; no se suministraron fechas concretas
-    de anuncios corporativos, ensayos, decisiones regulatorias ni vencimientos de
-    patentes.
-
-
-    | Catalizador | Horizonte reportado | Probabilidad reportada | Impacto reportado
-    | Evidencia o condición |
+    | Catalizador | Horizonte indicado | Probabilidad aportada | Impacto potencial
+    | Limitación de evidencia |
 
     |---|---|---:|---|---|
 
-    | Resultados corporativos que demuestren que los productos recientes compensan
-    la erosión de los maduros | Medio | 40% | Alto | Evaluación de confianza baja;
-    faltan métricas por producto y período |
+    | Resultados que muestren que el crecimiento de productos recientes compensa la
+    erosión de productos maduros | Medio plazo | 40% | Alto | Catalizador vigente;
+    no se aportaron resultados desglosados que confirmen su cumplimiento. |
 
-    | Actualizaciones clínicas o regulatorias favorables de la cartera | Medio | 35%
-    | Alto | Evaluación de confianza baja; no se identifican activos, hitos ni fechas
-    |
-
-
-    El análisis de escenarios usa como fecha de referencia el 2026-11-20 y un horizonte
-    al 2027-11-20. Sus precios objetivo son referencias ancladas en el rango de objetivos
-    observado, no valoraciones independientes:
+    | Actualizaciones clínicas o regulatorias favorables que amplíen las oportunidades
+    comerciales | Medio plazo | 35% | Alto | Catalizador vigente; no se identificaron
+    hitos concretos ni fechas verificables. |
 
 
-    | Escenario | Precio objetivo | Interpretación reportada |
-
-    |---|---:|---|
-
-    | Bajista | USD 40 | Anclado al límite bajo del rango observado; no es valoración
-    independiente |
-
-    | Alcista | USD 80 | Anclado al límite alto del rango observado; requiere mejora
-    de percepción y ejecución |
+    Las probabilidades proceden del análisis DDD y se mantuvieron sin cambios respecto
+    a la observación anterior; el propio análisis señala que no recibió evidencia
+    primaria nueva para revisarlas. No hay en los materiales una fecha específica
+    para publicaciones de resultados, decisiones regulatorias o hitos clínicos. Por
+    ello, no corresponde asignar fechas más precisas.
 
 
     ## 8. Marco de Valoración
 
 
-    La valoración se reporta como **justa**, pero la conclusión es provisional: la
-    información disponible no permite calcular un valor intrínseco con rigor. La evaluación
-    del error de valoración también figura como **incierta**.
+    El valor intrínseco no puede estimarse de forma robusta con los datos disponibles.
+    AOIF indica que faltan un precio de referencia verificable, FCF normalizado y
+    otros elementos necesarios para la valoración. El FCF yield de cero se conserva
+    como dato suministrado, pero no se interpreta como rendimiento económico confirmado.
 
 
-    ### Métricas disponibles
+    ### Datos de mercado y escenarios aportados
 
 
-    - P/E reportado: 12,96.
+    | Elemento | Valor | Fecha / interpretación |
 
-    - EV/EBITDA reportado: 8,3.
+    |---|---:|---|
 
-    - Cotización observada: USD 58,54 al 2026-11-19.
+    | Cotización observada | USD 61,67 | 2026-12-01 |
 
-    - Objetivo medio reportado: USD 65,25 al 2026-11-20.
+    | Consenso de precio objetivo | USD 65,38 | Observado al 2026-12-02 |
 
-    - Rango de objetivos reportado: USD 40–80.
+    | Caso bajista | USD 40 | Ancla en el límite inferior del rango de objetivos observado;
+    no es una valoración independiente. |
 
+    | Caso alcista | USD 80 | Ancla en el límite superior del rango de objetivos observado;
+    no es una valoración independiente. |
 
-    AOIF señala que el margen de seguridad es **insuficiente** y que no puede estimarse
-    el valor intrínseco con rigor debido a la falta de precio y fecha de referencia
-    para una valoración comparable, flujo de caja libre normalizado y otros supuestos.
-    No se debe interpretar la diferencia entre cotización y objetivo medio como margen
-    de seguridad.
-
-
-    ### Metodología apropiada para una valoración futura
+    | Fecha de horizonte de escenarios | 2027-12-02 | Escenario a un año, según DDD.
+    |
 
 
-    Una valoración propia debería combinar:
+    El consenso y los escenarios son referencias aportadas por DDD, no estimaciones
+    intrínsecas verificadas. La conclusión de DDD sobre si existe un error de valoración
+    es **incierta**. AOIF califica el margen de seguridad como insuficiente.
 
 
-    1. Un modelo de flujo de caja descontado con supuestos explícitos sobre ventas,
-    márgenes, inversión y conversión a caja.
-
-    2. Escenarios de ingresos por producto que incorporen fechas de expiración de
-    patentes y exclusividades, erosión posterior y crecimiento de productos recientes.
-
-    3. Un análisis de sensibilidad a la duración de la exclusividad, la velocidad
-    de erosión, la probabilidad de éxito clínico y regulatorio y la tasa de descuento.
-
-    4. Una comparación por múltiplos con compañías farmacéuticas pertinentes, incluida,
-    cuando los datos estén disponibles, la comparación con [[ABBV]], [[ABT]], [[AMGN]],
-    [[AZN]] y [[BIIB]].
-
-
-    Los escenarios de USD 40 y USD 80 no sustituyen este análisis: son límites tomados
-    del rango de objetivos observado.
+    Para un análisis más sólido, convendría utilizar una valoración por flujo de caja
+    descontado con FCF normalizado y escenarios de erosión y reemplazo de ventas,
+    complementada por múltiplos comparables. Los supuestos críticos serían la duración
+    de los ingresos protegidos, la tasa de sustitución de productos maduros, el crecimiento
+    de productos recientes, los márgenes, el coste de capital y la reinversión necesaria.
+    Los datos aportados no permiten cuantificar de forma fiable esos supuestos ni
+    realizar una sensibilidad propia.
 
 
     ## 9. Preguntas Abiertas y Agenda de Investigación
 
 
-    1. ¿Cuáles son los ingresos, márgenes y concentración de ventas por producto,
-    área terapéutica y región?
+    1. ¿Cuál es el desglose reciente de ingresos, crecimiento y margen por producto
+    y área terapéutica, presentado en documentos de la compañía?
 
-    2. ¿Qué productos enfrentan vencimientos de patentes o exclusividades, en qué
-    fechas y con qué impacto esperado en ingresos y beneficios?
+    2. ¿Qué productos afrontan expiraciones de patentes o exclusividad, cuándo ocurren
+    y qué impacto cuantificado espera la compañía?
 
-    3. ¿Qué ventas y contribución económica aportan los productos recientes frente
-    a los productos maduros?
+    3. ¿Qué productos recientes están creciendo y en qué medida compensan la erosión
+    de los productos maduros?
 
-    4. ¿Qué activos componen la cartera de desarrollo, cuáles son sus hitos clínicos
-    y regulatorios, y qué probabilidades de éxito se utilizan?
+    4. ¿Cuáles son los próximos hitos clínicos, regulatorios y de lanzamiento, y qué
+    fechas o probabilidades publica la compañía?
 
-    5. ¿Cómo se calcula el FCF TTM de 9.290 millones y qué cifras de flujo operativo
-    y capex lo sustentan?
+    5. ¿Cómo se concilia el FCF TTM de 9.290 millones con el flujo de caja operativo,
+    el capex y los elementos no recurrentes?
 
-    6. ¿Cuál es la estructura de capital, incluida deuda, efectivo, vencimientos y
-    cobertura de intereses?
+    6. ¿Cuál es la deuda neta, el calendario de vencimientos y la cobertura de intereses?
 
-    7. ¿Cuáles son las definiciones, fechas y metodologías de las cifras de margen
-    operativo, ROIC, P/E y EV/EBITDA?
+    7. ¿Qué metodología y periodo sustentan las cifras de margen operativo, ROIC,
+    PER y EV/EBITDA reportadas?
 
-    8. ¿Quién integra la dirección ejecutiva y el board, y qué evidencia respalda
-    las evaluaciones de alineamiento, calidad del management y asignación de capital?
+    8. ¿Qué evidencia cuantitativa respalda la evaluación del moat y la posición competitiva
+    frente a pares como [[ABBV]], [[AMGN]], [[AZN]], [[GILD]], [[GSK]], [[JNJ]] y
+    [[LLY]]?
 
-    9. ¿Qué métricas de fabricación, calidad, cumplimiento regulatorio y continuidad
-    de suministro permiten cuantificar los riesgos operativos?
+    9. ¿Cómo se vincula la remuneración ejecutiva con el retorno sobre el capital,
+    el crecimiento rentable y la reposición de productos?
 
-    10. ¿Cómo se construyeron los objetivos de analistas y qué horizonte, supuestos
-    y cobertura de analistas respaldan el rango reportado?
+    10. ¿Qué datos existen sobre calidad de fabricación, capacidad productiva, cadena
+    de suministro, emisiones y controversias ESG?
 
 
-    **Base de evidencia:** síntesis de los inputs DDD y AOIF suministrados. DDD informa
-    observaciones de mercado al 2026-11-19 y 2026-11-20, y crecimiento TTM al 2026-09-30;
-    AOIF proporciona las métricas financieras y evaluaciones operativas sin fechas
-    o metodologías completas para varias de ellas. No se aportaron enlaces ni citas
-    a documentos primarios.
+    **Estado de investigación:** faltan fuentes primarias, desglose por producto,
+    calendario de exclusividades y evidencia detallada sobre pipeline, deuda y gobierno
+    corporativo. Las conclusiones de oportunidad y valoración deben tratarse como
+    provisionales hasta resolver esas lagunas.
 
 
     ---
@@ -671,10 +624,18 @@ research_input_snapshot:
 
 
     - **Same Sector**: [[ABBV|AbbVie Inc.]], [[ABT|Abbott Laboratories]], [[AMGN|Amgen
-    Inc.]], [[AZN|AstraZeneca PLC]], [[BIIB|Biogen Inc.]]
+    Inc.]], [[AZN|AstraZeneca PLC]], [[BIIB|Biogen Inc.]], [[CAH|Cardinal Health,
+    Inc.]], [[CVS|CVS Health Corporation]], [[DHR|Danaher Corporation]], [[GILD|Gilead
+    Sciences, Inc.]], [[GSK|GSK plc]], [[JNJ|Johnson & Johnson]], [[LLY|Eli Lilly
+    and Company]], [[MDT|Medtronic plc]], [[MRK|Merck & Co., Inc.]], [[NVS|Novartis
+    AG]], [[PFE|Pfizer Inc.]], [[PHG|Koninklijke Philips N.V.]], [[TMO|Thermo Fisher
+    Scientific Inc.]], [[UNH|UnitedHealth Group Incorporated]], [[VRTX|Vertex Pharmaceuticals
+    Incorporated]]
 
     - **Same Industry**: [[ABBV|AbbVie Inc.]], [[AMGN|Amgen Inc.]], [[AZN|AstraZeneca
-    PLC]], [[BIIB|Biogen Inc.]]'
+    PLC]], [[BIIB|Biogen Inc.]], [[GILD|Gilead Sciences, Inc.]], [[GSK|GSK plc]],
+    [[JNJ|Johnson & Johnson]], [[LLY|Eli Lilly and Company]], [[MRK|Merck & Co., Inc.]],
+    [[NVS|Novartis AG]], [[PFE|Pfizer Inc.]]'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": "USD", "field_sources":
     {"analyst_consensus": ["stockanalysis.com"], "asset_type": ["yfinance"], "avg_dollar_volume_usd":
@@ -720,14 +681,14 @@ research_input_snapshot:
     "total_debt_history": ["stockanalysis.com"], "url": ["stockanalysis.com"], "volume_avg":
     ["stockanalysis.com"], "volume_history": ["yfinance"]}, "observations": {"fcf":
     {"currency": null, "non_comparable_reason": null, "non_comparable_values": {},
-    "observed_at": "2026-11-19T19:15:54.927308+00:00", "period_end_date": "2026-09-30",
+    "observed_at": "2026-12-02T08:22:50.381298+00:00", "period_end_date": "2026-09-30",
     "period_status": "SINGLE_SOURCE", "period_type": "TTM", "provider_period_end_timestamp":
     null, "selected_source": "stockanalysis.com", "source_metadata": {"stockanalysis.com":
     {"currency": null, "period_end_date": "2026-09-30", "period_type": "TTM", "source_url":
     "https://stockanalysis.com/stocks/BMY/statistics/", "unit": "provider_financial_currency"}},
     "unit": "provider_financial_currency", "values": {"stockanalysis.com": 9290000000.0}},
     "operating_margin_pct": {"currency": null, "non_comparable_reason": "missing_period_unit_or_cutoff",
-    "non_comparable_values": {"yfinance": 32.365}, "observed_at": "2026-11-19T19:15:54.927308+00:00",
+    "non_comparable_values": {"yfinance": 32.365}, "observed_at": "2026-12-02T08:22:50.381298+00:00",
     "period_end_date": "2026-09-30", "period_status": "SINGLE_SOURCE", "period_type":
     "TTM", "provider_period_end_timestamp": null, "selected_source": "stockanalysis.com",
     "source_metadata": {"stockanalysis.com": {"currency": null, "period_end_date":
@@ -736,14 +697,14 @@ research_input_snapshot:
     "2026-09-30", "period_type": "PROVIDER_REPORTED_UNSPECIFIED", "unit": "percentage_points"}},
     "unit": "percentage_points", "values": {"stockanalysis.com": 32.36}}, "revenue_growth_pct":
     {"currency": null, "non_comparable_reason": "missing_period_unit_or_cutoff", "non_comparable_values":
-    {"yfinance": 6.9}, "observed_at": "2026-11-19T19:15:54.927308+00:00", "period_end_date":
+    {"yfinance": 6.9}, "observed_at": "2026-12-02T08:22:50.381298+00:00", "period_end_date":
     "2026-09-30", "period_status": "SINGLE_SOURCE", "period_type": "TTM", "provider_period_end_timestamp":
     null, "selected_source": "stockanalysis.com", "source_metadata": {"stockanalysis.com":
     {"currency": null, "period_end_date": "2026-09-30", "period_type": "TTM", "source_url":
     "https://stockanalysis.com/stocks/bmy/financials/", "unit": "percentage_points"},
     "yfinance": {"currency": null, "period_end_date": "2026-09-30", "period_type":
     "PROVIDER_REPORTED_UNSPECIFIED", "unit": "percentage_points"}}, "unit": "percentage_points",
-    "values": {"stockanalysis.com": 4.16}}}, "observed_at": "2026-11-19T19:15:54.927308+00:00",
+    "values": {"stockanalysis.com": 4.16}}}, "observed_at": "2026-12-02T08:22:50.381298+00:00",
     "period_end": "2026-09-30", "sources_used": ["stockanalysis.com", "yfinance"]}'
   geography: ''
   insider_ownership: 0
@@ -763,7 +724,7 @@ research_input_snapshot:
     metastatic mel
   revenue: 50030000000.0
   revenue_growth: 4.16
-  roic: 23.6
+  roic: 24.29
   scenario_financial_evidence:
     source_observations:
       cash_and_investments_history:
@@ -904,130 +865,140 @@ research_input_snapshot:
         unit: null
     validated_metric_observations: {}
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    80.0, "low": 40.0, "mean": 65.25, "median": 65.25, "observed_at": "2026-11-20T10:53:01.013844-03:00",
-    "sources": [{"as_of_date": "2026-11-20", "name": "stockanalysis", "observed_at":
-    "2026-11-20T10:53:01.013844-03:00", "observed_date": "2026-11-20", "target_price":
-    65.25, "url": "https://stockanalysis.com/stocks/bmy/forecast/"}, {"as_of_date":
-    "2026-11-20", "name": "yfinance", "observed_at": "2026-11-20T10:53:01.013844-03:00",
-    "observed_date": "2026-11-20", "target_price": 65.25, "url": "https://finance.yahoo.com/quote/BMY/"}]},
-    "current_quote": {"as_of_date": "2026-11-19", "currency": "USD", "price": 58.540000915527344,
-    "sources": [{"as_of_date": "2026-11-19", "name": "yfinance", "url": "https://finance.yahoo.com/quote/BMY/"}]}}'
+    80.0, "low": 40.0, "mean": 65.38, "median": 65.38, "observed_at": "2026-12-02T07:37:09.078151-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T07:37:09.078151-03:00", "observed_date": "2026-12-02", "target_price":
+    65.38, "url": "https://stockanalysis.com/stocks/bmy/forecast/"}, {"as_of_date":
+    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T07:37:09.078151-03:00",
+    "observed_date": "2026-12-02", "target_price": 65.375, "url": "https://finance.yahoo.com/quote/BMY/"}]},
+    "current_quote": {"as_of_date": "2026-12-01", "currency": "USD", "price": 61.66999816894531,
+    "sources": [{"as_of_date": "2026-12-01", "name": "yfinance", "url": "https://finance.yahoo.com/quote/BMY/"}]}}'
   sector: Healthcare
   ticker: BMY
 research_trigger:
-  discovery_snapshot_hash: 4d47aed9b301cb37ee7d17cc71efbeff61f9678d5621ad0f6383dd4e9321b8d1
+  discovery_snapshot_hash: 0d8e5894bf72b445ac8a70830f5735b7f1d98cff121c51fdcbc64467efe22a01
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: f2c5b8262be178059260fcf2ee3dc73f3770a44b7513f524588b6981e3a5099a
+    sha256: 9d3baf5df8e2dc53a80166c81adf6a694f05abf0453e3746d25336bb875b366c
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   trigger_type: monthly
-  triggered_at: '2026-11-20T10:55:34.547809-03:00'
+  triggered_at: '2026-12-02T07:39:19.851355-03:00'
 resumen_ejecutivo: ''
 risk_flags:
-- assessment_observation: El paquete reporta 1,59x al 2026-09-30; URL fuente incluida
-    en evidencia, pero no aparece en trusted_source_urls.
-  metric: current_ratio
-  threshold_observation: 'Umbral configurado: below 0.5x'
-- assessment_observation: 'No evaluable: falta serie comparable de acciones diluidas
-    o acciones en circulación.'
-  metric: dilution_yoy_pct
-  threshold_observation: 'Umbral configurado: above 10%'
-- assessment_observation: El valor reportado en el paquete es 0 al 2026-09-30; requiere
-    validar definición y dato fuente antes de interpretarlo.
-  metric: interest_coverage
-  threshold_observation: 'Umbral configurado: below 2.0x'
-- assessment_observation: 'No aplica a los datos aportados: el FCF TTM reportado es
-    positivo al 2026-09-30.'
-  metric: negative_fcf_runway_months
-  threshold_observation: 'Umbral configurado: below 12 meses'
-- assessment_observation: No calculado para Assessment por ausencia de URL permitida
-    y validable en trusted_source_urls.
-  metric: net_debt_ebitda
-  threshold_observation: 'Umbral configurado: above 4.0x'
-- assessment_observation: 'No evaluable: falta historia comparable de acciones.'
-  metric: share_count_cagr_3y_pct
-  threshold_observation: 'Umbral configurado: above 5%'
+- metric: current_ratio
+  observation: 1.59 al 2026-09-30; no cruza el umbral configurado.
+  source: stockanalysis.com, https://stockanalysis.com/stocks/BMY/statistics/, período
+    terminado el 2026-09-30.
+  threshold: below 0.5
+- metric: dilution_yoy_pct
+  observation: 'No evaluable: falta serie de acciones comparable interanual.'
+  source: Research Intake Package, evidencia financiera observada al 2026-12-02.
+  threshold: above 10%
+- metric: interest_coverage
+  observation: El campo reporta 0 para TTM terminado el 2026-09-30, pero no se aporta
+    EBIT ni gasto por intereses desglosado que permita validar la cobertura; no interpretar
+    el cero como cobertura confirmada.
+  source: stockanalysis.com, https://stockanalysis.com/stocks/BMY/statistics/, período
+    TTM terminado el 2026-09-30.
+  threshold: below 2.0x
+- metric: negative_fcf_runway_months
+  observation: 'No aplica a los datos proporcionados: el FCF TTM reportado es positivo.'
+  source: stockanalysis.com, https://stockanalysis.com/stocks/BMY/statistics/, período
+    TTM terminado el 2026-09-30.
+  threshold: below 12 months
+- metric: net_debt_ebitda
+  observation: No evaluable en esta revisión por falta de URL permitida en trusted_source_urls
+    para citar el cálculo.
+  source: Research Intake Package, trusted_source_urls vacío al 2026-12-02.
+  threshold: above 4.0x
+- metric: share_count_cagr_3y_pct
+  observation: 'No evaluable: falta serie histórica de acciones para comparar períodos.'
+  source: Research Intake Package, evidencia financiera observada al 2026-12-02.
+  threshold: above 5%
 scenario_analysis:
-  as_of_date: '2026-11-20'
+  as_of_date: '2026-12-02'
   currency: USD
-  horizon_date: '2027-11-20'
+  horizon_date: '2027-12-02'
   scenarios:
   - falsifiers:
-    - Recuperación sostenida del FCF en períodos comparables.
-    - Evidencia de crecimiento de productos que compense la erosión de márgenes.
+    - Recuperación sostenida del FCF y del margen bruto frente a los datos TTM disponibles.
     id: BEAR
     key_assumptions:
-    - El FCF no recupera el nivel de FY 2025 en períodos comparables.
-    - La presión de margen bruto observada continúa y no se demuestra compensación
-      mediante crecimiento de cartera.
-    rationale: Ancla inferior del rango de objetivos de analistas observado, no valoración
-      intrínseca propia. Es el resultado adverso plausible si persisten la contracción
-      del FCF y la presión sobre margen bruto reportadas, sin evidencia aportada de
-      compensación por productos nuevos.
+    - El objetivo bajo de USD 40 reportado es una ancla de mercado comparable en USD.
+    - La debilidad reciente del FCF y la tendencia descendente del margen bruto no
+      se revierten durante el horizonte; esta es una hipótesis de escenario, no una
+      previsión del paquete.
+    rationale: Ancla en el extremo bajo del rango de objetivos de analistas observado,
+      no valoración intrínseca. Representa el caso adverso de que persistan la contracción
+      reciente del FCF y el descenso del margen bruto, sin que la información disponible
+      permita cuantificar un precio inferior defendible.
     sources:
-    - as_of_date: '2026-11-20'
+    - as_of_date: '2026-12-02'
       name: stockanalysis
       url: https://stockanalysis.com/stocks/bmy/forecast/
     - as_of_date: '2026-09-30'
-      name: Stockanalysis statistics, datos financieros reportados en el paquete
+      name: stockanalysis.com
       url: https://stockanalysis.com/stocks/BMY/statistics/
-    target_price: 40
+    target_price: 40.0
   - falsifiers:
-    - Nueva caída persistente del FCF en períodos comparables.
-    - Deterioro adicional del margen bruto sin evidencia de compensación en ingresos.
+    - Persistencia o agravamiento de la contracción del FCF y del descenso del margen
+      bruto.
     id: BULL
     key_assumptions:
-    - Los ingresos y el FCF se mantienen o mejoran en períodos comparables.
-    - La contracción de margen bruto no se convierte en una tendencia persistente.
-    rationale: Ancla superior del rango de objetivos de analistas observado, no valoración
-      intrínseca propia. Sería consistente con que los ingresos TTM reportados y el
-      FCF positivo se sostengan y con que la caída reciente de FCF y margen no continúe;
-      el paquete no confirma esos supuestos.
+    - El objetivo alto de USD 80 reportado es una ancla de mercado comparable en USD.
+    - La evolución futura mejora respecto de la contracción reciente del FCF y del
+      margen bruto; no se dispone de guía corporativa que respalde o cuantifique esta
+      hipótesis.
+    rationale: Ancla en el extremo alto del rango de objetivos de analistas observado,
+      no valoración intrínseca. Representa el caso favorable de que los ingresos y
+      la cartera descrita sostengan el negocio y que el FCF y los márgenes mejoren;
+      el paquete no proporciona datos para validar esos resultados.
     sources:
-    - as_of_date: '2026-11-20'
+    - as_of_date: '2026-12-02'
       name: stockanalysis
       url: https://stockanalysis.com/stocks/bmy/forecast/
     - as_of_date: '2026-09-30'
-      name: Stockanalysis statistics, datos financieros reportados en el paquete
+      name: stockanalysis.com
       url: https://stockanalysis.com/stocks/BMY/statistics/
-    target_price: 80
+    target_price: 80.0
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 48
+score_general: 60
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-11-20T10:53:01.013844-03:00'
+  calculado_at: '2026-12-02T07:37:09.078151-03:00'
   fuentes:
-    stockanalysis: 65.25
-    yfinance: 65.25
-  mediana: 65.25
+    stockanalysis: 65.38
+    yfinance: 65.375
+  mediana: 65.38
   n_fuentes: 2
-  promedio: 65.25
+  promedio: 65.38
   source_references:
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-11-20T10:53:01.013844-03:00'
-    observed_date: '2026-11-20'
-    target_price: 65.25
+    observed_at: '2026-12-02T07:37:09.078151-03:00'
+    observed_date: '2026-12-02'
+    target_price: 65.38
     url: https://stockanalysis.com/stocks/bmy/forecast/
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: yfinance
-    observed_at: '2026-11-20T10:53:01.013844-03:00'
-    observed_date: '2026-11-20'
-    target_price: 65.25
+    observed_at: '2026-12-02T07:37:09.078151-03:00'
+    observed_date: '2026-12-02'
+    target_price: 65.375
     url: https://finance.yahoo.com/quote/BMY/
   target_high: 80.0
   target_low: 40.0
-tesis_inversion: La tesis a investigar es si la cartera biopharma de BMY puede sostener
-  ingresos y generación de caja mientras reinvierte en productos y compensa la erosión
-  de productos existentes. La evidencia entregada confirma ingresos TTM de USD 50.033
-  millones y FCF TTM de USD 9.286 millones al 2026-09-30, pero no permite atribuir
-  crecimiento, reinversión o retornos sobre capital a productos concretos. La tendencia
-  de margen bruto reportada —78,04% en FY 2022 y 70,5% TTM— y la caída del FCF TTM
-  requieren explicación; no son por sí solas prueba de deterioro estructural.
+tesis_inversion: BMY es una compañía biofarmacéutica con productos en oncología, hematología,
+  inmunología, cardiovascular y neurociencia, según la descripción del modelo de negocio
+  del resumen financiero (2026-12-02). La tesis potencial dependería de que sus productos
+  sostengan o amplíen ingresos y de que la reinversión genere crecimiento rentable;
+  el paquete no aporta datos de pipeline, retornos sobre capital, mercado direccionable,
+  penetración ni asignación de capital suficientes para confirmar ese mecanismo. La
+  caída del FCF TTM y del margen bruto frente a los períodos históricos disponibles
+  son señales que requieren explicación.
 ticker: BMY
 version: '3.0'

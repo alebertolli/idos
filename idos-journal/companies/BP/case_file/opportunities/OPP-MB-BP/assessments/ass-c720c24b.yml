@@ -1,0 +1,30 @@
+confidence: LOW
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación requerida; evidencia fundamental incompleta'
+- 'Market error: No se valida un error de valoración: el rango de analistas es amplio
+  y no se proporcionan estimaciones de negocio ni metodología de valoración.'
+- 'Thesis: BP es una compañía energética integrada con FCF positivo reportado para
+  TTM al 2026-09-30, pero la evidencia suministrada no permite establecer que ese
+  nivel sea sostenible ni cuantificar retornos sob'
+generated_at: '2026-12-02T07:44:17.852801-03:00'
+id: ass-c720c24b
+recommendation: REVIEW
+risks:
+- detalle: El FCF reportado fue USD 28.863 millones en FY 2022, USD 17.754 millones
+    en FY 2023, USD 12.000 millones en FY 2024, USD 11.272 millones en FY 2025 y USD
+    23.393 millones TTM al 2026-09-30.
+  fuente: 'Stock Analysis, estadísticas financieras: https://stockanalysis.com/stocks/BP/statistics/'
+  riesgo: Variabilidad de resultados y flujo de caja
+- detalle: El paquete no incluye serie verificable de acciones diluidas ni datos suficientes
+    para validar los ratios solicitados mediante las URL autorizadas.
+  fuente: 'Research Intake Package: trusted_source_urls vacío.'
+  riesgo: Calidad limitada de la evidencia de capital
+- detalle: Se reporta deuda total de USD 69.616 millones al 2026-09-30, pero no se
+    puede validar el ratio deuda neta/EBITDA ni la cobertura de intereses con fuentes
+    autorizadas para ratios.
+  fuente: 'Stock Analysis, estadísticas financieras: https://stockanalysis.com/stocks/BP/statistics/'
+  riesgo: Apalancamiento y cobertura no concluyentes
+score: 38
+status: COMPLETED
+version: '3.0'

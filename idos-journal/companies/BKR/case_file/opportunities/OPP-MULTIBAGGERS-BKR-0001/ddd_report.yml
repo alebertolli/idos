@@ -1,90 +1,119 @@
 calidad_evidencia:
-  hechos_verificados: 12
-  inferencias_llm: 5
+  hechos_verificados: []
+  inferencias_llm:
+  - Los datos agregados sugieren FCF positivo en el período TTM reportado, pero no
+    bastan para evaluar la sostenibilidad o calidad de conversión.
+  - La información disponible no sustenta identificar una ventaja competitiva defendible
+    ni una expectativa de mercado incorrecta.
+  - 'El resumen financiero reporta ingresos TTM de USD 28.740 millones, FCF TTM de
+    USD 3.230 millones y utilidad neta TTM de USD 2.898 millones, con período terminado
+    el 2026-09-30; fuente indicada: stockanalysis.com, https://stockanalysis.com/stocks/BKR/statistics/.'
+  - 'El Research Intake Package reporta momentum de precio a 12 meses de 20,2146%,
+    drawdown de 19,5924% y volatilidad de 90 días de 31,2102%, con período 2025-10-27/2026-10-26;
+    fuente: yfinance, https://finance.yahoo.com/quote/BKR/history/.'
+  - El resumen financiero reporta precio de USD 49,52 al 2026-12-01 y consenso de
+    objetivos de USD 51–85 al 2026-12-02.
   preguntas_abiertas:
-  - ¿Cuál es la tasa de crecimiento de acciones diluidas?
-  - ¿Cómo evolucionará la deuda neta a medio plazo?
+  - ¿Cuáles son el retorno sobre capital, la reinversión y el crecimiento orgánico
+    por segmento, con series fechadas y fuentes verificables?
+  - ¿Qué expectativas de ingresos, márgenes y FCF están incorporadas en el precio
+    y cómo se comparan con evidencia operativa?
+  - ¿Cuál es la serie de acciones diluidas comparable y el detalle de deuda, efectivo
+    y gasto por intereses?
 catalizadores_previos: &id001
-- descripcion: Recuperación sostenida del precio del crudo >80 USD/barril
-  generated_at: '2026-11-20T10:49:47.586587-03:00'
+- descripcion: Recuperación sostenida del precio del crudo por encima de USD 80/barril,
+    condición histórica planteada; no hay una observación de precio del crudo en la
+    evidencia actual.
+  generated_at: '2026-12-02T07:34:14.894758-03:00'
   horizonte: medio
   impacto: alto
-  nivel_confianza: medio
+  nivel_confianza: bajo
   opp_id: OPP-20261023-027
   probabilidad_anterior: 45
-- descripcion: Ejecución exitosa de plan de reducción de costos y mejora operativa
-  generated_at: '2026-11-20T10:49:47.586587-03:00'
+- descripcion: Ejecución exitosa de un plan de reducción de costes y mejora operativa;
+    no se aportan datos actuales del plan ni de hitos alcanzados.
+  generated_at: '2026-12-02T07:34:14.894758-03:00'
   horizonte: corto
   impacto: medio
-  nivel_confianza: alto
+  nivel_confianza: bajo
   opp_id: OPP-20261023-027
   probabilidad_anterior: 55
-- descripcion: Expansión significativa en servicios de energía renovable
-  generated_at: '2026-11-20T10:49:47.586587-03:00'
+- descripcion: Expansión significativa en servicios de energía renovable; oportunidad
+    histórica sin evidencia actual de escala, pedidos o contribución financiera.
+  generated_at: '2026-12-02T07:34:14.894758-03:00'
   horizonte: largo
   impacto: medio
   nivel_confianza: bajo
   opp_id: OPP-20261023-027
   probabilidad_anterior: 30
+- descripcion: Mejora sostenida de resultados y generación de caja que derive en revisiones
+    favorables de expectativas; catalizador condicional sin guía ni estimaciones operativas
+    aportadas.
+  generated_at: '2026-12-02T07:34:14.894758-03:00'
+  horizonte: medio
+  impacto: medio
+  nivel_confianza: bajo
+  opp_id: OPP-20261023-027
+  probabilidad_anterior: 40
 - descripcion: ''
-  generated_at: '2026-11-21T14:38:16.046114-03:00'
+  generated_at: '2026-11-22T08:01:23.939608-03:00'
   horizonte: ''
-  impacto: ''
+  impacto: Alto
   nivel_confianza: ''
   opp_id: OPP-MULTIBAGGERS-BKR-0001
   probabilidad_anterior: null
 - descripcion: ''
-  generated_at: '2026-11-21T14:38:16.046114-03:00'
+  generated_at: '2026-11-22T08:01:23.939608-03:00'
   horizonte: ''
-  impacto: ''
-  nivel_confianza: ''
-  opp_id: OPP-MULTIBAGGERS-BKR-0001
-  probabilidad_anterior: null
-- descripcion: ''
-  generated_at: '2026-11-21T14:38:16.046114-03:00'
-  horizonte: ''
-  impacto: ''
+  impacto: Moderado
   nivel_confianza: ''
   opp_id: OPP-MULTIBAGGERS-BKR-0001
   probabilidad_anterior: null
 clasificacion_oportunidad:
-  categoria: Neutral
-  justificacion: 'Evidencia mixta: crecimiento de ingresos sólido pero cobertura de
-    intereses insuficiente y alta deuda neta.'
+  categoria: Investigación fundamental requerida; evidencia insuficiente para validar
+    una oportunidad de multibagger.
+  justificacion: El paquete contiene métricas financieras y evidencia de mercado,
+    pero no aporta URLs verificables en trusted_source_urls ni datos suficientes para
+    validar los ratios requeridos y una valoración propia.
 comparativa_catalizadores: []
 dominio_business_quality:
-  analisis: Crecimiento de ingresos (CAGR 4.1%) y margen bruto estable (23.7%) contrastan
-    con cobertura de intereses nula y deuda neta elevada.
-  rating: Mixed
+  analisis: El negocio abarca tecnologías y servicios para mercados energéticos e
+    industriales. El margen bruto reportado se mantuvo en torno a 23% en FY 2022–FY
+    2025 y TTM terminado el 2026-09-30, pero sin URL verificable en trusted_source_urls;
+    no se pueden evaluar moat, retornos sobre capital, reinversión ni penetración
+    de mercado.
+  rating: No concluyente
 dominio_catalizadores:
-- catalizador: Recuperación de precios del petróleo
-  impacto: Alto
-- catalizador: Innovaciones en servicios de energía renovable
-  impacto: Moderado
+- catalizador: El paquete no identifica catalizadores corporativos fechados que puedan
+    verificarse.
+  evidencia: Research Intake Package y resumen financiero aportados, consultados al
+    2026-12-02.
 dominio_esg_supply_chain: {}
 dominio_financial_health: {}
 dominio_growth: {}
 dominio_management: {}
 dominio_riesgos:
-- impacto: Bajo
-  riesgo: Cobertura de intereses insuficiente
-- impacto: Moderado
-  riesgo: Alta deuda neta relativa al EBITDA
+- evidencia: Descripción del modelo de negocio incluida en el resumen financiero;
+    sin período específico.
+  riesgo: La exposición a actividades de servicios y equipos petroleros puede vincular
+    los resultados a condiciones del sector; el paquete no cuantifica esa sensibilidad.
+- evidencia: No hay URL incluida en trusted_source_urls y faltan series de acciones
+    adecuadas para el cálculo.
+  riesgo: La información presentada no permite validar el endeudamiento relativo a
+    EBITDA ni la evolución de la dilución.
 error_mercado:
-  catalizador_cambio: Una recuperación sostenida del precio del crudo podría elevar
-    los múltiplos y justificar el rango alto.
-  conclusion_error_valoracion: Posible sesgo alcista en el consenso medio debido a
-    expectativas de recuperación energética.
-  consenso_actual:
-    currency: USD
-    high: 85.0
-    low: 51.0
-    mean: 69.75
-  hipotesis_contraria: El mercado subestima la presión de deuda y la debilidad de
-    cobertura de intereses.
-  razonamiento: Los analistas asumen mejora de márgenes sin considerar la actual cobertura
-    de intereses de 0x.
-generated_at: '2026-11-22T08:01:23.939608-03:00'
+  catalizador_cambio: No se proporcionan catalizadores fechados o hitos corporativos
+    verificables.
+  conclusion_error_valoracion: No validado.
+  consenso_actual: El precio observado fue USD 49,52 al 2026-12-01; el consenso de
+    precio objetivo reportado fue USD 69,29 al 2026-12-02.
+  hipotesis_contraria: El paquete no documenta una discrepancia entre expectativas
+    del mercado y resultados fundamentales; no permite afirmar que exista un error
+    de valoración.
+  razonamiento: El precio y el consenso son observaciones de mercado, no una valoración
+    intrínseca. Faltan expectativas operativas detalladas, método de valoración y
+    evidencia de penetración de mercado.
+generated_at: '2026-12-02T07:35:48.963556-03:00'
 integridad_tesis: {}
 opinion_valoracion: ''
 opp_id: OPP-MULTIBAGGERS-BKR-0001
@@ -120,60 +149,73 @@ prompt_inputs:
   insider_ownership: 0
   name: Baker Hughes Company
   operating_margin: 12.2
-  pe_ratio: 15.94
+  pe_ratio: 17.02
   products: ''
   revenue: 28740000000.0
   revenue_growth: 3.71
-  roic: 12.12
+  roic: 11.59
   sector: Energy
   ticker: BKR
 ratios_investigados:
-- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
-    a sus inputs de evidencia.
-  metric: revenue_cagr_3y_pct
-  period_end: '2026-09-30'
-  sources:
-  - name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/BKR/statistics/
-  status: unavailable
-  unit: percent
-  value: null
-- formula: FCF_TTM growth YoY
+- formula: (revenue_t / revenue_t-3)^(1/3) - 1
   inputs:
-    fcf_growth_history: TTM 54.52%
-  limitations: null
-  metric: fcf_growth_pct
-  period_end: '2026-09-30'
-  sources:
-  - name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/BKR/statistics/
-  status: reported
-  unit: percent
-  value: 54.52
-- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
-    a sus inputs de evidencia.
-  metric: fcf_conversion_pct
-  period_end: '2026-09-30'
-  sources:
-  - name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/BKR/statistics/
+    revenue_history: null
+  limitations: Aunque hay ingresos FY 2023–FY 2025 y TTM al 2026-09-30, no se dispone
+    de una pareja de períodos comparables separados exactamente por tres años con
+    URL copiada de trusted_source_urls; ese campo está vacío.
+  metric: revenue_cagr_3y_pct
+  period_end: null
+  sources: []
   status: unavailable
   unit: percent
   value: null
-- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
-    a sus inputs de evidencia.
+- formula: (FCF_t / FCF_t-1) - 1; requiere FCF comparable y positivo en ambos períodos
+  inputs:
+    fcf_history: null
+  limitations: Hay historia de FCF y porcentajes reportados, pero no una URL verificable
+    en trusted_source_urls que respalde el ratio; no se puede citar la fuente conforme
+    a las instrucciones.
+  metric: fcf_growth_pct
+  period_end: null
+  sources: []
+  status: unavailable
+  unit: percent
+  value: null
+- formula: FCF / net_income * 100; no significativo si net_income <= 0
+  inputs:
+    fcf_history: null
+    net_income_history: null
+  limitations: FCF y utilidad neta TTM están reportados para 2026-09-30, pero no hay
+    URL copiada de trusted_source_urls para respaldar el cálculo.
+  metric: fcf_conversion_pct
+  period_end: null
+  sources: []
+  status: unavailable
+  unit: percent
+  value: null
+- formula: (total_debt - cash_and_equivalents) / EBITDA; equivalente a -net_cash /
+    EBITDA cuando net_cash = cash - debt
+  inputs:
+    ebitda: null
+    net_cash_history: null
+    total_debt_history: null
+  limitations: La deuda, el net cash y EBITDA están reportados, pero no hay URL copiada
+    de trusted_source_urls que respalde el cálculo; por ello no se valida la comparabilidad
+    de los importes.
   metric: net_debt_ebitda
-  period_end: '2026-09-30'
-  sources:
-  - name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/BKR/statistics/
+  period_end: null
+  sources: []
   status: unavailable
   unit: x
   value: null
-- formula: (Diluted_Shares_T / Diluted_Shares_T-1) - 1
+- formula: (diluted_shares_t / diluted_shares_t-1) - 1
   inputs:
-    dilution_yoy_pct: null
-  limitations: No se dispone de datos de acciones diluidas históricas en el paquete.
+    diluted_shares: null
+    diluted_shares_history: null
+    shares_outstanding: null
+    shares_outstanding_history: null
+  limitations: Sólo se aporta una observación de acciones en circulación, sin serie
+    interanual de acciones diluidas ni URL verificable en trusted_source_urls.
   metric: dilution_yoy_pct
   period_end: null
   sources: []
@@ -211,7 +253,7 @@ ratios_investigados:
   unit: percent
   value: null
 research_input_snapshot:
-  analysis_as_of_date: '2026-11-22'
+  analysis_as_of_date: '2026-12-02'
   business_model: Baker Hughes Company provides a portfolio of technologies and services
     to energy and industrial value chain. Its Oilfield Services & Equipment segment
     designs and manufactures exploration, appraisal, development, production, rejuvenation,
@@ -239,8 +281,8 @@ research_input_snapshot:
     and is based in Houston, Texas.
   capital_allocation: N/A
   ceo_tenure: 0
-  current_price: 45.47999954223633
-  current_price_as_of_date: '2026-11-20'
+  current_price: 49.52000045776367
+  current_price_as_of_date: '2026-12-01'
   current_price_source: yfinance
   debt_maturity_profile: N/A
   debt_to_equity: 0.89
@@ -248,322 +290,353 @@ research_input_snapshot:
   existing_wiki: '## 1. Visión General de la Compañía
 
 
-    Baker Hughes Company (BKR) es un proveedor global de tecnologías, equipos y servicios
-    para operaciones de energía e industria. Su actividad incluye soluciones para
-    exploración, perforación, completación, producción e intervención de pozos, además
-    de tecnologías industriales. El negocio combina la venta e integración de equipos
-    con servicios prestados durante la operación de los activos de los clientes. [AOIF,
-    evaluación del negocio; fecha de referencia del análisis: 2026-11-21]
+    Baker Hughes Company (BKR) es un proveedor de tecnologías, equipos y servicios
+    para la industria energética y otros sectores industriales. Participa en varias
+    etapas de la cadena de valor: diseña y fabrica equipos y tecnologías, y también
+    ofrece software y servicios.
 
 
-    Entre sus clientes figuran compañías de petróleo y gas, incluidas compañías nacionales,
-    independientes y estatales. El material de investigación no ofrece un desglose
-    geográfico ni cifras de ingresos por región o segmento. [AOIF, evaluación del
-    negocio]
+    Su oferta para petróleo y gas incluye soluciones para perforación, completación,
+    intervención, producción y abandono de pozos; sistemas de levantamiento artificial;
+    fluidos de perforación y completación; productos químicos, y servicios de cable.
+    Entre sus clientes se encuentran compañías petroleras independientes, empresas
+    nacionales o estatales y contratistas de ingeniería, procura y construcción.
 
 
-    BKR participa en una cadena de valor compartida con empresas como [[HAL]] y [[SLB]],
-    proveedoras de servicios y equipos petroleros. Sus resultados también pueden verse
-    influidos por las decisiones de inversión de productores como [[BP]], [[COP]],
-    [[CVX]], [[E]], [[EQNR]], [[OXY]], [[PBR]], [[SHEL]] y [[TTE]].
+    La información disponible la describe como una compañía de presencia global, pero
+    no aporta desglose geográfico de ingresos ni exposición por región. Su actividad
+    combina servicios y equipos petroleros con tecnología industrial y turbomaquinaria;
+    los detalles de ingresos por segmento tampoco están disponibles en los datos suministrados.
 
 
     ## 2. Modelo de Negocio y Posición Competitiva
 
 
-    **Actividades y productos descritos en la investigación:**
+    **Drivers de ingresos identificados**
 
 
-    - Equipos y servicios para exploración, perforación, completación, producción,
-    intervención y abandono de pozos.
+    - Gasto de capital, actividad de perforación y utilización de equipos de los clientes
+    petroleros.
 
-    - Brocas, fluidos, sistemas de levantamiento artificial, químicos y servicios
-    de medición y wireline.
+    - Venta y prestación de servicios para pozos, incluidos productos y soluciones
+    de producción y posventa.
 
-    - Integración de tecnologías y equipos en proyectos y operaciones de clientes,
-    con servicios asociados durante la vida operativa de los activos. [AOIF, evaluación
-    del negocio]
+    - Demanda de tecnologías y equipos energéticos e industriales.
 
-
-    **Drivers de ingresos identificados:**
+    - Contratos y proyectos de compañías petroleras, empresas nacionales o estatales
+    y contratistas de ingeniería, procura y construcción.
 
 
-    - Actividad de perforación y completación, y utilización de equipos.
-
-    - Inversión de clientes de petróleo y gas, incluidas compañías nacionales e independientes.
-    [AOIF, evaluación del negocio]
-
-
-    El análisis AOIF describe a BKR como un **líder competitivo**, con un **moat estrecho**.
-    La amplitud tecnológica, la experiencia operativa, la base instalada y la necesidad
-    de fiabilidad y soporte en activos pueden favorecer la retención de clientes.
-    Sin embargo, la evaluación también caracteriza la industria como competitiva y
-    cíclica, con presión potencial sobre precios y márgenes.
+    La exposición a la inversión de clientes implica sensibilidad potencial al ciclo
+    energético. Esa relación es una inferencia derivada del perfil de negocio, no
+    una medida cuantificada de sensibilidad.
 
 
-    La exposición a la actividad de inversión de clientes vincula a BKR con ciclos
-    compartidos por [[HAL]] y [[SLB]]. La investigación disponible no incluye cuotas
-    de mercado, comparaciones de costes ni datos segmentados que permitan medir la
-    ventaja competitiva frente a esos pares.
+    **Posición competitiva y moat**
+
+
+    La evaluación AOIF califica a BKR como líder competitivo y su moat como estrecho.
+    Como posibles fuentes de ventaja señala la amplitud de productos, la presencia
+    global, la experiencia técnica, las relaciones con operadores y la base instalada.
+    No se aportan datos para medir la duración, rentabilidad o cuota de mercado asociadas
+    a esas ventajas.
+
+
+    La dinámica del sector de servicios petroleros se describe como cíclica y ligada
+    al gasto de capital y a la utilización de equipos de los clientes. Entre las compañías
+    relacionadas del sector están [[HAL]] y [[SLB]]. También son relevantes, por su
+    exposición a la industria energética, [[BP]], [[COP]], [[CVX]], [[E]], [[EQNR]],
+    [[OXY]], [[PBR]], [[PSX]], [[SHEL]], [[TS]], [[TTE]] y [[UGP]].
 
 
     ## 3. Perfil Financiero
 
 
-    Las cifras siguientes proceden de los análisis suministrados. No se aportaron
-    estados financieros completos ni URLs verificables para todos los indicadores,
-    por lo que no deben interpretarse como una serie homogénea sin reconciliación.
+    Las cifras siguientes proceden de las observaciones y métricas incluidas en los
+    inputs. No se aportan enlaces a las fuentes originales ni series históricas suficientes
+    para confirmar tendencias.
 
 
-    | Métrica | Dato reportado | Fecha o período | Fuente y limitación |
+    | Métrica | Valor informado | Fecha o período | Observación |
 
     |---|---:|---|---|
 
-    | Ingresos: crecimiento | 3,71% | Período no especificado en el input | AOIF;
-    no se proporciona período de comparación |
+    | Crecimiento de ingresos TTM | 3,71% | Período terminado el 2026-09-30 | Observación
+    puntual; no permite establecer por sí sola una tendencia duradera. |
 
-    | Margen operativo | 12,2% | Período no especificado en el input | AOIF |
+    | Margen operativo | 12,2% | Sin fecha especificada | Métrica informada por AOIF;
+    falta el período de referencia. |
 
-    | ROIC | 12,12% | Período no especificado en el input | AOIF |
+    | ROIC | 11,59% | Sin fecha especificada | Métrica informada por AOIF; no se proporcionan
+    cálculo ni serie histórica. |
 
-    | Margen bruto TTM | 23,7% | TTM al 2026-09-30 | DDD; no se incluye aquí una URL
-    admitida para validar el dato |
+    | FCF TTM | USD 3.230 millones | TTM al 2026-09-30 | Dato atribuido a StockAnalysis
+    en DDD. |
 
-    | Flujo de caja libre (FCF) TTM | USD 3.228 millones | TTM al 2026-09-30 | DDD;
-    comparabilidad con períodos FY no confirmada |
+    | PER | 17,02 | Sin fecha especificada | No se informa el precio de referencia
+    ni si usa beneficios históricos o estimados. |
 
-    | Current ratio | 1,24 | 2026-09-30 | DDD cita [Stock Analysis](https://stockanalysis.com/stocks/BKR/statistics/);
-    el indicador supera el umbral de alerta configurado de 0,5 |
+    | EV/EBITDA | 12,36 | Sin fecha especificada | No se informa el período de EBITDA
+    empleado. |
 
-    | Deuda total | USD 18.264 millones | 2026-09-30 | DDD; requiere reconciliación
-    con la serie histórica |
-
-    | Deuda total | USD 6.702 millones | 2025-12-31 | DDD; el paquete no explica el
-    cambio frente a 2026-09-30 |
-
-    | PER | 15,94 | Período y fecha de referencia no especificados | AOIF; no se aportan
-    supuestos ni fuente verificable |
-
-    | EV/EBITDA | 11,8 | Período y fecha de referencia no especificados | AOIF |
-
-    | FCF yield | 0% | Período y metodología no especificados | AOIF; dato que debe
-    verificarse, dada la cifra de FCF TTM reportada por DDD |
+    | FCF yield | 0% en AOIF | Sin fecha especificada | No concuerda necesariamente
+    con el FCF absoluto informado; faltan precio, capitalización y metodología para
+    reconciliarlo. |
 
 
-    **Lectura y limitaciones:** DDD describe el FCF como positivo y el margen bruto
-    TTM como 23,7% al 2026-09-30. AOIF califica la tendencia financiera aportada como
-    estable, pero señala que no dispone de cifras de FCF ni de conversión de beneficios
-    en caja para su evaluación. Por tanto, la generación de caja observada en un período
-    no demuestra por sí sola que sea persistente.
+    La evaluación AOIF califica la tendencia financiera como estable, pero la evidencia
+    suministrada es insuficiente para verificar esa conclusión con una serie temporal.
+    Tampoco se aportan cifras de flujo de caja operativo y capex para calcular la
+    conversión a FCF.
 
 
-    La diferencia reportada entre deuda total al 2025-12-31 y al 2026-09-30 es material
-    y no está explicada en los inputs. No se debe inferir su causa ni su impacto económico
-    hasta reconciliar definiciones, perímetros y períodos. Tampoco hay datos comparables
-    suficientes para calcular de forma verificable el crecimiento de ingresos a tres
-    años o el crecimiento del FCF.
+    **Estructura de capital:** no se proporcionan deuda bruta o neta, efectivo, vencimientos,
+    liquidez disponible ni cobertura de intereses. Por ello, no es posible valorar
+    con estos datos el apalancamiento ni el margen financiero de seguridad.
 
 
     ## 4. Management y Gobierno Corporativo
 
 
-    AOIF califica la calidad del management como **buena**, la asignación de capital
-    como **neutral** y el alineamiento de insiders como **débil**. No se aportan detalles
-    que permitan respaldar estas valoraciones con un historial de ejecución, datos
-    de remuneración, propiedad de insiders, recompras o decisiones de dividendos.
+    La evaluación AOIF califica la calidad del management como buena, la asignación
+    de capital como neutral y el alineamiento de insiders como débil. En cambio, DDD
+    considera regular la evaluación de management porque no dispone de información
+    verificable suficiente sobre asignación de capital, remuneración, propiedad accionarial
+    o cumplimiento de objetivos.
 
 
-    La investigación no incluye información sobre composición del board, independencia
-    de sus miembros, comités, sucesión ejecutiva ni derechos de los accionistas. Estas
-    áreas requieren verificación antes de formular una conclusión más firme sobre
-    gobierno corporativo.
+    Estas valoraciones no están acompañadas por datos sobre directivos, transacciones
+    de insiders, objetivos de remuneración o resultados concretos de asignación de
+    capital. La información disponible no permite evaluar de forma independiente el
+    liderazgo, los incentivos ni el gobierno corporativo.
+
+
+    Tampoco se aportan composición, independencia, experiencia o comités del consejo
+    de administración. Estas cuestiones permanecen abiertas y no deben interpretarse
+    como evidencia de deficiencias.
 
 
     ## 5. Tesis de Inversión
 
 
-    **Caso alcista, sujeto a verificación:**
+    **Caso alcista, condicionado**
 
 
-    - BKR combina equipos, tecnologías y servicios para operaciones energéticas; la
-    amplitud de su oferta y su base instalada podrían respaldar relaciones duraderas
-    con clientes. [AOIF, evaluación del negocio]
+    - BKR combina servicios y equipos para yacimientos petroleros con tecnología industrial
+    y turbomaquinaria, lo que podría ofrecer exposición a más de una fuente de demanda
+    energética e industrial. La información disponible no cuantifica la diversificación
+    por segmento.
 
-    - Los indicadores facilitados por AOIF —ROIC de 12,12% y margen operativo de 12,2%—
-    son compatibles con una operación rentable en el período al que correspondan,
-    aunque este no está especificado.
+    - Se informa un FCF TTM de USD 3.230 millones al 2026-09-30 y un margen operativo
+    de 12,2% (sin período especificado). Son señales potencialmente favorables, pero
+    no bastan para establecer la sostenibilidad de la generación de caja o de los
+    márgenes.
 
-    - DDD reporta FCF TTM de USD 3.228 millones al 2026-09-30 y margen bruto TTM de
-    23,7%. Si las cifras son comparables y sostenibles, constituirían evidencia favorable
-    de generación de caja y rentabilidad bruta; los inputs no prueban su persistencia.
+    - La amplitud de productos, la base instalada, la experiencia técnica y las relaciones
+    con operadores podrían apoyar su posición competitiva, según la evaluación AOIF.
+    El moat se califica como estrecho, no como una ventaja amplia o demostrablemente
+    duradera.
 
-    - La investigación recoge un consenso observado de analistas de USD 69,75, frente
-    a una cotización de USD 45,48 al 2026-11-20. Esta diferencia es una referencia
-    de mercado, no una demostración de infravaloración: no se facilitan los supuestos,
-    la distribución temporal ni la metodología de las estimaciones. [DDD, datos al
-    2026-11-20]
+    - La cotización observada fue USD 49,52 al 2026-12-01, frente a un consenso de
+    precio objetivo registrado de USD 69,2 al 2026-12-02. La diferencia sugiere potencial
+    aparente, pero los objetivos de analistas no constituyen una valoración independiente
+    ni garantizan convergencia.
+
+    - La tesis depende, entre otros factores, de que la demanda de clientes se mantenga
+    y de que la compañía sostenga resultados y generación de caja a través del ciclo.
 
 
-    La tesis depende de confirmar la calidad y comparabilidad de los datos financieros,
-    la evolución del FCF, la estructura de deuda y la contribución de cada segmento.
+    **Clasificación de oportunidad:** principalmente cíclica. La evidencia aportada
+    no es suficiente para clasificar BKR como compounder o como negocio de calidad
+    a precio justo.
 
 
     ## 6. Riesgos y Contra-Tesis
 
 
-    **Riesgos identificados:**
+    **Caso bajista**
 
 
-    - **Ciclicidad y exposición energética:** una caída o postergación de la inversión
-    de clientes en exploración, producción y servicios petroleros podría reducir la
-    actividad. AOIF califica el impacto potencial como alto y la probabilidad como
+    - **Caída del gasto de clientes:** una disminución de precios energéticos, actividad
+    o presupuestos podría reducir la inversión de los clientes y afectar la demanda
+    de equipos y servicios. DDD califica este riesgo como de impacto alto y probabilidad
     media.
 
-    - **Competencia:** la presión sobre precios puede afectar márgenes y retención
-    de clientes. AOIF estima impacto y probabilidad medios.
+    - **Presión sobre precios y márgenes:** competencia, costes o una mezcla de negocio
+    menos favorable podrían comprimir márgenes y deteriorar la generación de caja.
+    El riesgo se califica como de impacto medio y probabilidad media.
 
-    - **Deuda y calidad de los datos de balance:** DDD reporta deuda total de USD
-    6.702 millones al 2025-12-31 y USD 18.264 millones al 2026-09-30, sin reconciliación
-    en el material recibido.
+    - **Ciclicidad:** la exposición a servicios petroleros vincula parte del negocio
+    al gasto de capital y a la utilización de equipos de los clientes.
 
-    - **Dependencia de la inversión de clientes:** el paquete no desglosa ingresos
-    ni exposición geográfica o por tipo de actividad, por lo que no permite medir
-    concentración o sensibilidad a los ciclos.
+    - **Riesgos de transición y regulación:** por su perfil energético, existe exposición
+    potencial a riesgos de transición energética y regulación ambiental. La evaluación
+    DDD la clasifica como de riesgo medio, sin aportar escenarios cuantificados.
 
-    - **Calidad de la evidencia:** varias métricas no tienen período, fuente verificable
-    o definición explícita; además, el FCF yield de 0% reportado por AOIF no está
-    reconciliado con el FCF TTM positivo comunicado por DDD.
+    - **Solidez financiera no verificada:** la falta de datos sobre deuda, vencimientos,
+    liquidez y cobertura de intereses impide descartar vulnerabilidades de balance.
 
-
-    **Contra-tesis:** la cotización podría reflejar riesgos de negocio o de balance
-    que el paquete no permite evaluar suficientemente. El consenso observado no sustituye
-    una valoración independiente ni acredita que el precio de mercado sea incorrecto.
+    - **Valoración incierta:** el consenso de analistas y los múltiplos reportados
+    no permiten concluir que exista margen de seguridad sin conocer sus bases, supuestos
+    y comparabilidad.
 
 
-    **Falsadores y pruebas necesarias:**
+    **Triggers de falsación o revisión de la tesis**
 
 
-    - Una verificación que demuestre que el FCF TTM no es comparable con los datos
-    FY reduciría la relevancia de utilizarlo como evidencia de tendencia.
+    - Descenso persistente de ingresos, márgenes, pedidos o generación de caja.
 
-    - Una reconciliación de deuda que contradiga las cifras o los períodos reportados
-    invalidaría las inferencias basadas en esa serie.
+    - Reducción relevante del gasto de capital o de la utilización de equipos de los
+    clientes.
 
-    - Evidencia de deterioro sostenido en FCF, márgenes o retornos sobre capital debilitaría
-    la tesis de calidad y generación de caja.
+    - Deterioro de la posición competitiva, pérdida de contratos o presión sostenida
+    sobre precios y márgenes.
 
-    - Una caída o aplazamiento significativo de la inversión de clientes presionaría
-    la actividad, en línea con el riesgo macro señalado por AOIF.
+    - Datos de deuda y vencimientos que revelen menor flexibilidad financiera de la
+    que sugiere la generación de FCF informada.
+
+    - Incapacidad de convertir crecimiento o resultados operativos en caja de forma
+    sostenida.
+
+
+    Estos triggers son criterios de seguimiento; los inputs no indican que ya se hayan
+    producido.
 
 
     ## 7. Catalizadores y Timeline
 
 
-    El material no identifica catalizadores corporativos fechados ni publica una agenda
-    de eventos con fecha esperada. No se asignan fechas futuras no sustentadas por
-    los inputs.
+    Las probabilidades son estimaciones heredadas de DDD y tienen **baja confianza**:
+    se mantuvieron respecto de la estimación anterior por falta de observaciones actuales
+    o de evidencia verificable sobre avances. No son pronósticos confirmados.
 
 
-    | Catalizador de seguimiento | Fecha disponible | Relevancia potencial |
+    | Catalizador | Horizonte indicado | Probabilidad registrada | Impacto potencial
+    | Estado y limitaciones |
 
-    |---|---|---|
+    |---|---|---:|---|---|
 
-    | Evolución del FCF | Dato TTM disponible al 2026-09-30; próxima fecha no indicada
-    | Permitiría evaluar si la generación de caja reportada es recurrente y comparable
-    con períodos FY |
+    | Recuperación sostenida del precio del crudo por encima de USD 80/barril | Medio
+    | 45% | Alto | Condición histórica planteada; no se aporta una observación actual
+    del precio del crudo ni evidencia de cumplimiento. Podría favorecer la inversión
+    de clientes, pero ese efecto no está cuantificado. |
 
-    | Evolución de ingresos y márgenes | Referencia TTM al 2026-09-30; próxima fecha
-    no indicada | Ayudaría a medir el efecto de actividad, precios y mezcla de negocio
+    | Ejecución de un plan de reducción de costes y mejora operativa | Corto | 55%
+    | Medio | No se aportan datos actuales del plan, hitos ni resultados verificables.
     |
 
-    | Reconciliación de deuda total | Cambio reportado entre 2025-12-31 y 2026-09-30
-    | Necesaria para comprender la evolución del balance y la estructura de capital
+    | Mejora sostenida de resultados y generación de caja, acompañada por revisiones
+    al alza de expectativas | Medio | 40% | Medio | Catalizador de valoración descrito
+    en DDD; depende de resultados y revisiones que no están documentados en los inputs.
     |
 
-    | Datos por segmento y exposición geográfica | Sin fecha indicada | Permitirían
-    evaluar concentración, crecimiento y sensibilidad a distintos mercados |
 
-
-    Los resultados futuros y las comunicaciones corporativas podrían aportar evidencia
-    sobre estos temas, pero los inputs no especifican fechas de publicación.
+    No se proporcionan fechas de publicación de resultados, hitos corporativos o calendario
+    de contratos. Por tanto, los horizontes indicados no deben interpretarse como
+    fechas concretas.
 
 
     ## 8. Marco de Valoración
 
 
-    La valoración intrínseca **no es estimable con rigor** a partir de la información
-    suministrada. Faltan una fecha y precio de referencia comunes para todas las métricas,
-    FCF comparable, deuda neta reconciliada, necesidades de reinversión, crecimiento
-    por segmento y supuestos explícitos de proyección.
+    La valoración debe considerar la ciclicidad del negocio y separar, en la medida
+    que haya datos, la actividad de servicios, equipos y posventa. Para un negocio
+    expuesto a ciclos de inversión, conviene contrastar múltiplos con beneficios y
+    flujos de caja normalizados a través del ciclo, en lugar de extrapolar una observación
+    TTM aislada.
 
 
-    **Métricas disponibles, con limitaciones:**
+    **Referencias disponibles**
 
 
-    - AOIF informa PER de 15,94 y EV/EBITDA de 11,8, pero no especifica período, fecha
-    de referencia ni fuente.
+    - Precio observado: USD 49,52 al 2026-12-01.
 
-    - AOIF informa FCF yield de 0%; la metodología y la compatibilidad con el FCF
-    TTM de USD 3.228 millones reportado por DDD no están explicadas.
+    - Consenso de precio objetivo registrado: USD 69,2 al 2026-12-02.
 
-    - DDD registra consenso observado de USD 69,75, rango de USD 51–85, y cotización
-    de USD 45,48 al 2026-11-20. El rango de consenso no equivale a un valor intrínseco.
+    - PER informado: 17,02; EV/EBITDA: 12,36. No se especifican fecha de referencia,
+    período de beneficios o EBITDA ni metodología.
 
-
-    El análisis de escenarios de DDD, fechado el 2026-11-21, utiliza USD 51 como escenario
-    bajista y USD 85 como escenario alcista. Ambos valores se describen como anclas
-    del extremo bajo y alto del consenso, respectivamente; **no son objetivos de valoración
-    independiente** ni escenarios basados en proyecciones financieras desarrolladas.
+    - DDD califica la valoración como “justa”, pero concluye que el error de valoración
+    es incierto. AOIF señala que el margen de seguridad es insuficiente y que no puede
+    estimar un valor intrínseco fiable con la información aportada.
 
 
-    Para una valoración futura, sería necesario reconciliar el balance y modelar ingresos,
-    márgenes, impuestos, inversión, capital circulante y FCF por segmento. La sensibilidad
-    debería contemplar, como mínimo, distintos niveles de actividad de clientes, márgenes,
-    reinversión y coste de capital. Los inputs actuales no permiten asignar valores
-    fiables a esos supuestos ni calcular un margen de seguridad.
+    **Escenarios indicativos al 2027-12-02**
+
+
+    | Escenario | Precio objetivo de referencia | Interpretación |
+
+    |---|---:|---|
+
+    | Bajista | USD 51 | Anclado al extremo bajo del rango de objetivos de analistas
+    observado; no es una valoración independiente. |
+
+    | Alcista | USD 85 | Anclado al extremo alto del rango observado; requiere resultados
+    y expectativas que justifiquen ese nivel. |
+
+
+    Los escenarios fueron registrados al 2026-12-02 y su horizonte es el 2027-12-02.
+    No constituyen una distribución probabilística ni especifican supuestos de beneficios,
+    múltiplos o flujo de caja. En consecuencia, no deben interpretarse como estimaciones
+    intrínsecas verificadas.
+
+
+    **Sensibilidades que deben modelarse cuando haya datos**
+
+
+    - Precio y actividad energética, y su efecto en el gasto de capital y la utilización
+    de equipos de los clientes.
+
+    - Crecimiento de ingresos por segmento, márgenes y mezcla entre servicios, equipos
+    y tecnología industrial.
+
+    - Beneficios y FCF normalizados a través del ciclo.
+
+    - Deuda neta, coste financiero y vencimientos.
+
+    - Múltiplos aplicados a beneficios y EBITDA normalizados, y tasa de descuento
+    para un análisis de flujos de caja.
 
 
     ## 9. Preguntas Abiertas y Agenda de Investigación
 
 
-    1. ¿Qué explica el aumento reportado de deuda total desde USD 6.702 millones al
-    2025-12-31 hasta USD 18.264 millones al 2026-09-30? ¿Son comparables ambas cifras
-    en definición y perímetro?
+    1. ¿Cuáles son la deuda bruta y neta, el calendario de vencimientos, la liquidez
+    disponible y la cobertura de intereses?
 
-    2. ¿Cuál es la serie comparable de ingresos, márgenes, ROIC y FCF por año y por
-    segmento?
+    2. ¿Qué período, precio y definiciones sustentan el PER 17,02, el EV/EBITDA 12,36
+    y el FCF yield de 0%? ¿Cómo se reconcilia este último con el FCF TTM informado
+    de USD 3.230 millones?
 
-    3. ¿El FCF TTM al 2026-09-30 es comparable con el historial FY 2022–2025? ¿Qué
-    partidas explican su evolución y qué parte es recurrente?
+    3. ¿Cuál es la evolución histórica y normalizada del flujo de caja operativo,
+    el capex y el FCF? ¿Qué parte del FCF TTM corresponde a condiciones cíclicas?
 
-    4. ¿Cómo se reconcilia el FCF yield de 0% de AOIF con el FCF TTM positivo reportado
-    por DDD?
-
-    5. ¿Qué retornos obtiene BKR sobre el capital incremental y cuáles son sus necesidades
-    de reinversión y capital circulante?
-
-    6. ¿Qué proporción de ingresos y beneficios procede de cada segmento, región y
+    4. ¿Cómo se distribuyen ingresos, márgenes y pedidos por segmento, geografía y
     tipo de cliente?
 
-    7. ¿Cuál es la sensibilidad del negocio a la actividad de perforación, los presupuestos
-    de productores y los cambios en los precios de energía?
+    5. ¿Qué proporción de ingresos depende de actividad de servicios, venta de equipos,
+    posventa y contratos de mayor duración?
 
-    8. ¿Qué historial de ejecución, remuneración y asignación de capital sustenta
-    las valoraciones de AOIF sobre management, insiders y calidad del liderazgo?
+    6. ¿Qué evidencia reciente existe sobre el plan de reducción de costes y mejora
+    operativa, incluidos objetivos, hitos y ahorros realizados?
 
-    9. ¿Cuál es la composición del board, su independencia y la estructura de supervisión?
+    7. ¿Qué exposición tiene BKR a cambios en el precio del crudo, la actividad de
+    perforación y la inversión de clientes?
 
-    10. ¿Qué supuestos sustentan el consenso observado de USD 69,75 y su rango de
-    USD 51–85? ¿Cómo se comparan con escenarios propios basados en FCF y balance?
+    8. ¿Qué datos respaldan la posición de liderazgo, el moat estrecho y la persistencia
+    de sus ventajas competitivas frente a [[HAL]] y [[SLB]]?
 
-    11. ¿Hay datos comparables de acciones diluidas o en circulación que permitan
-    evaluar la dilución? DDD indica que no pudo evaluarla con los períodos disponibles.
+    9. ¿Qué historial y composición tienen la remuneración ejecutiva, la propiedad
+    de insiders, la asignación de capital y el consejo de administración?
 
+    10. ¿Qué múltiplos actuales, beneficios normalizados y expectativas de crecimiento
+    incorpora el precio de mercado?
 
-    **Estado general de la investigación:** investigación requerida. El paquete respalda
-    una descripción del negocio y aporta indicadores financieros puntuales, pero no
-    permite confirmar la persistencia del FCF, explicar la variación de deuda ni estimar
-    con rigor el valor intrínseco.
+    11. ¿Cuál es el fundamento y el rango completo del consenso de precio objetivo
+    de USD 69,2, y qué supuestos sostienen sus extremos de USD 51 y USD 85?
+
+    12. ¿Qué riesgos regulatorios y de transición energética son materiales para los
+    segmentos de BKR y cómo podrían afectar a la demanda o a los activos de la compañía?
 
 
     ---
@@ -626,14 +699,14 @@ research_input_snapshot:
     "total_debt_history": ["stockanalysis.com"], "url": ["stockanalysis.com"], "volume_avg":
     ["stockanalysis.com"], "volume_history": ["yfinance"]}, "observations": {"fcf":
     {"currency": null, "non_comparable_reason": null, "non_comparable_values": {},
-    "observed_at": "2026-11-20T18:55:32.753001+00:00", "period_end_date": "2026-09-30",
+    "observed_at": "2026-12-02T08:22:48.808357+00:00", "period_end_date": "2026-09-30",
     "period_status": "SINGLE_SOURCE", "period_type": "TTM", "provider_period_end_timestamp":
     null, "selected_source": "stockanalysis.com", "source_metadata": {"stockanalysis.com":
     {"currency": null, "period_end_date": "2026-09-30", "period_type": "TTM", "source_url":
     "https://stockanalysis.com/stocks/BKR/statistics/", "unit": "provider_financial_currency"}},
     "unit": "provider_financial_currency", "values": {"stockanalysis.com": 3230000000.0}},
     "operating_margin_pct": {"currency": null, "non_comparable_reason": "missing_period_unit_or_cutoff",
-    "non_comparable_values": {"yfinance": 12.196}, "observed_at": "2026-11-20T18:55:32.753001+00:00",
+    "non_comparable_values": {"yfinance": 12.196}, "observed_at": "2026-12-02T08:22:48.808357+00:00",
     "period_end_date": "2026-09-30", "period_status": "SINGLE_SOURCE", "period_type":
     "TTM", "provider_period_end_timestamp": null, "selected_source": "stockanalysis.com",
     "source_metadata": {"stockanalysis.com": {"currency": null, "period_end_date":
@@ -642,7 +715,7 @@ research_input_snapshot:
     "2026-09-30", "period_type": "PROVIDER_REPORTED_UNSPECIFIED", "unit": "percentage_points"}},
     "unit": "percentage_points", "values": {"stockanalysis.com": 12.2}}, "revenue_growth_pct":
     {"currency": null, "non_comparable_reason": "missing_period_unit_or_cutoff", "non_comparable_values":
-    {"yfinance": 14.499999999999998}, "observed_at": "2026-11-20T18:55:32.753001+00:00",
+    {"yfinance": 14.499999999999998}, "observed_at": "2026-12-02T08:22:48.808357+00:00",
     "period_end_date": "2026-09-30", "period_status": "SINGLE_SOURCE", "period_type":
     "TTM", "provider_period_end_timestamp": null, "selected_source": "stockanalysis.com",
     "source_metadata": {"stockanalysis.com": {"currency": null, "period_end_date":
@@ -650,7 +723,7 @@ research_input_snapshot:
     "unit": "percentage_points"}, "yfinance": {"currency": null, "period_end_date":
     "2026-09-30", "period_type": "PROVIDER_REPORTED_UNSPECIFIED", "unit": "percentage_points"}},
     "unit": "percentage_points", "values": {"stockanalysis.com": 3.71}}}, "observed_at":
-    "2026-11-20T18:55:32.753001+00:00", "period_end": "2026-09-30", "sources_used":
+    "2026-12-02T08:22:48.808357+00:00", "period_end": "2026-09-30", "sources_used":
     ["stockanalysis.com", "yfinance"]}'
   geography: ''
   insider_ownership: 0
@@ -670,7 +743,7 @@ research_input_snapshot:
     and wirelin
   revenue: 28740000000.0
   revenue_growth: 3.71
-  roic: 12.12
+  roic: 11.59
   scenario_financial_evidence:
     source_observations:
       cash_and_investments_history:
@@ -811,14 +884,14 @@ research_input_snapshot:
         unit: null
     validated_metric_observations: {}
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    85.0, "low": 51.0, "mean": 69.75, "median": 69.75, "observed_at": "2026-11-22T08:01:14.118773-03:00",
-    "sources": [{"as_of_date": "2026-11-22", "name": "stockanalysis", "observed_at":
-    "2026-11-22T08:01:14.118773-03:00", "observed_date": "2026-11-22", "target_price":
-    69.75, "url": "https://stockanalysis.com/stocks/bkr/forecast/"}, {"as_of_date":
-    "2026-11-22", "name": "yfinance", "observed_at": "2026-11-22T08:01:14.118773-03:00",
-    "observed_date": "2026-11-22", "target_price": 69.75, "url": "https://finance.yahoo.com/quote/BKR/"}]},
-    "current_quote": {"as_of_date": "2026-11-20", "currency": "USD", "price": 45.47999954223633,
-    "sources": [{"as_of_date": "2026-11-20", "name": "yfinance", "url": "https://finance.yahoo.com/quote/BKR/"}]}}'
+    85.0, "low": 51.0, "mean": 69.29, "median": 69.29, "observed_at": "2026-12-02T07:33:46.286504-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T07:33:46.286504-03:00", "observed_date": "2026-12-02", "target_price":
+    69.29, "url": "https://stockanalysis.com/stocks/bkr/forecast/"}, {"as_of_date":
+    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T07:33:46.286504-03:00",
+    "observed_date": "2026-12-02", "target_price": 69.29167, "url": "https://finance.yahoo.com/quote/BKR/"}]},
+    "current_quote": {"as_of_date": "2026-12-01", "currency": "USD", "price": 49.52000045776367,
+    "sources": [{"as_of_date": "2026-12-01", "name": "yfinance", "url": "https://finance.yahoo.com/quote/BKR/"}]}}'
   sector: Energy
   ticker: BKR
 research_trigger:
@@ -826,110 +899,108 @@ research_trigger:
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: 296b5ab8ae693d98c3b5027f034a4c0481066ead13ec00f1bdc9e8de273926cb
+    sha256: 32258a907106722c808b79c93fbadf67c9d04bbfa2c0ba3498fcebf6d9a0824d
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   trigger_type: monthly
-  triggered_at: '2026-11-22T08:01:23.939608-03:00'
+  triggered_at: '2026-12-02T07:35:48.963556-03:00'
 resumen_ejecutivo: ''
 risk_flags:
-- fuente:
-    name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/BKR/statistics/
-  observado: 0
-  risk: Cobertura de intereses
-  status: below_threshold
-  umbral: 2.0
+- metric: current_ratio
+  observation: El resumen financiero reporta 1.24 al 2026-09-30, por encima del umbral;
+    URL verificable en trusted_source_urls no disponible.
+  threshold: below 0.5
+- metric: dilution_yoy_pct
+  observation: 'No evaluable: falta historia interanual de acciones diluidas.'
+  threshold: above 10%
+- metric: interest_coverage
+  observation: El resumen financiero reporta 0 al 2026-09-30; no se puede validar
+    su significado ni la fuente mediante trusted_source_urls.
+  threshold: below 2.0x
+- metric: negative_fcf_runway_months
+  observation: 'No se activa el cálculo con la evidencia aportada: el FCF TTM reportado
+    es positivo al 2026-09-30.'
+  threshold: below 12 months
+- metric: net_debt_ebitda
+  observation: 'No evaluable: no hay URL verificable en trusted_source_urls para respaldar
+    el ratio.'
+  threshold: above 4.0x
+- metric: share_count_cagr_3y_pct
+  observation: 'No evaluable: falta historia de acciones comparable de tres años.'
+  threshold: above 5%
 scenario_analysis:
-  as_of_date: '2026-11-22'
+  as_of_date: '2026-12-02'
   currency: USD
-  horizon_date: '2027-11-22'
+  horizon_date: '2027-12-02'
   scenarios:
   - falsifiers:
-    - Incremento sostenido del precio del crudo
-    - Mejora de margen bruto > 24%
+    - Una revisión documentada del rango de objetivos de analistas que invalide el
+      ancla observada.
     id: BEAR
     key_assumptions:
-    - Precio del crudo < $70/bbl
-    - Margen bruto no supera 22%
-    - Deuda neta aumenta 10% YoY
-    rationale: Supone precios de crudo débiles, márgenes comprimidos y deterioro de
-      la cobertura de intereses.
+    - Se usa el objetivo bajo observado de analistas como resultado de escenario,
+      no como precio garantizado.
+    - No se dispone de evidencia suficiente para cuantificar deterioro de ingresos,
+      márgenes o flujo de caja.
+    rationale: Ancla observada en el extremo bajo del rango de objetivos de analistas;
+      no es una valoración intrínseca propia. El paquete no aporta supuestos operativos
+      cuantificados para justificar una desviación de esa ancla.
     sources:
-    - as_of_date: '2026-11-22'
+    - as_of_date: '2026-12-02'
       name: stockanalysis
       url: https://stockanalysis.com/stocks/bkr/forecast/
-    - as_of_date: '2026-11-22'
-      name: yfinance
-      url: https://finance.yahoo.com/quote/BKR/
     target_price: 51.0
   - falsifiers:
-    - Caída del precio del crudo < $60/bbl
-    - Deterioro del margen bruto < 22%
-    id: BASE
-    key_assumptions:
-    - Precio del crudo alrededor de $80/bbl
-    - Margen bruto mantiene 23.5%
-    - EBIT mejora 5% YoY
-    rationale: Refleja el consenso medio de analistas, asumiendo recuperación moderada
-      del mercado energético.
-    sources:
-    - as_of_date: '2026-11-22'
-      name: stockanalysis
-      url: https://stockanalysis.com/stocks/bkr/forecast/
-    - as_of_date: '2026-11-22'
-      name: yfinance
-      url: https://finance.yahoo.com/quote/BKR/
-    target_price: 69.75
-  - falsifiers:
-    - Mantenimiento de precios del crudo < $70/bbl
-    - Aumento de deuda neta
+    - Una revisión documentada del rango de objetivos de analistas que invalide el
+      ancla observada.
     id: BULL
     key_assumptions:
-    - Precio del crudo > $90/bbl
-    - Margen bruto supera 25%
-    - Reducción de deuda neta 15% YoY
-    rationale: Supone precios de crudo altos, expansión de servicios y mejora significativa
-      de la cobertura de intereses.
+    - Se usa el objetivo alto observado de analistas como resultado de escenario,
+      no como precio garantizado.
+    - No se dispone de evidencia suficiente para validar crecimiento, expansión de
+      márgenes o retornos incrementales que respalden ese extremo.
+    rationale: Ancla observada en el extremo alto del rango de objetivos de analistas;
+      no es una valoración intrínseca propia. El paquete no aporta supuestos operativos
+      cuantificados para justificar una desviación de esa ancla.
     sources:
-    - as_of_date: '2026-11-22'
+    - as_of_date: '2026-12-02'
       name: stockanalysis
       url: https://stockanalysis.com/stocks/bkr/forecast/
-    - as_of_date: '2026-11-22'
-      name: yfinance
-      url: https://finance.yahoo.com/quote/BKR/
     target_price: 85.0
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 66
+score_general: 35
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-11-22T08:01:14.118773-03:00'
+  calculado_at: '2026-12-02T07:33:46.286504-03:00'
   fuentes:
-    stockanalysis: 69.75
-    yfinance: 69.75
-  mediana: 69.75
+    stockanalysis: 69.29
+    yfinance: 69.29167
+  mediana: 69.29
   n_fuentes: 2
-  promedio: 69.75
+  promedio: 69.29
   source_references:
-  - as_of_date: '2026-11-22'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-11-22T08:01:14.118773-03:00'
-    observed_date: '2026-11-22'
-    target_price: 69.75
+    observed_at: '2026-12-02T07:33:46.286504-03:00'
+    observed_date: '2026-12-02'
+    target_price: 69.29
     url: https://stockanalysis.com/stocks/bkr/forecast/
-  - as_of_date: '2026-11-22'
+  - as_of_date: '2026-12-02'
     name: yfinance
-    observed_at: '2026-11-22T08:01:14.118773-03:00'
-    observed_date: '2026-11-22'
-    target_price: 69.75
+    observed_at: '2026-12-02T07:33:46.286504-03:00'
+    observed_date: '2026-12-02'
+    target_price: 69.29167
     url: https://finance.yahoo.com/quote/BKR/
   target_high: 85.0
   target_low: 51.0
-tesis_inversion: Baker Hughes muestra crecimiento de ingresos y flujo de caja libre,
-  pero enfrenta riesgos de liquidez y cobertura de intereses que podrían limitar su
-  desempeño.
+tesis_inversion: Baker Hughes ofrece tecnologías y servicios para la cadena energética
+  e industrial, con actividades en servicios y equipos para yacimientos petroleros.
+  La evidencia disponible muestra FCF TTM positivo y márgenes brutos reportados, pero
+  no permite verificar retornos sobre capital, crecimiento orgánico, reinversión,
+  ventaja competitiva o asignación de capital con suficiente detalle para sostener
+  una tesis de multibagger.
 ticker: BKR
 version: '3.0'

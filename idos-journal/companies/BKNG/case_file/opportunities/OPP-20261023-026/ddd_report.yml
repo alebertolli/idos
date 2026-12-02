@@ -1,171 +1,231 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - La compañía podría beneficiarse de escala, marcas reconocidas y una plataforma
-    de oferta amplia; estos elementos se infieren de la descripción suministrada y
-    no están respaldados aquí por métricas operativas primarias.
-  - La generación de caja y el margen operativo reportados podrían apoyar la resiliencia
-    del modelo, pero una observación de fuente única no permite confirmar tendencia
-    ni calidad económica completa.
-  - La distancia entre cotización y consenso objetivo no demuestra infravaloración
-    y puede reflejar diferencias de supuestos, riesgo o metodología.
-  - La presión competitiva, regulatoria y cíclica son riesgos plausibles para una
-    plataforma internacional de reservas, no eventos materiales confirmados.
+  - La generación de caja y el margen operativo reportados son señales favorables
+    de rentabilidad, pero no bastan para probar resiliencia futura.
+  - La escala, las marcas y la amplitud de oferta podrían contribuir a un moat; faltan
+    métricas para validar su tamaño y durabilidad.
+  - La distancia entre la cotización y el objetivo medio observado no demuestra infravaloración,
+    dado que los objetivos no son una valoración independiente.
+  - La clasificación principal como compounder es una interpretación del modelo de
+    negocio descrito en el contexto, no una verificación independiente de su historial
+    de composición de valor.
+  - StockAnalysis reporta FCF TTM de USD 9.24 mil millones, período terminado el 2026-09-30;
+    unidad indicada como moneda financiera del proveedor y moneda del conjunto financiero
+    USD.
+  - StockAnalysis reporta margen operativo TTM de 32.85%, período terminado el 2026-09-30.
+  - StockAnalysis reporta crecimiento de ingresos TTM de 8.02%, período terminado
+    el 2026-09-30. El registro indica que el valor de yfinance de -1.3% no es comparable
+    por falta de especificación comparable de período.
+  - La cotización proporcionada por yfinance fue USD 150.77999877929688 al 2026-12-01.
+  - El consenso de objetivos proporcionado fue USD 215.06, con mínimo USD 150 y máximo
+    USD 267, observado el 2026-12-02.
   preguntas_abiertas:
-  - ¿Qué muestran los estados financieros y reportes regulatorios primarios más recientes
-    sobre ingresos, márgenes, flujo de caja, deuda, liquidez y vencimientos?
-  - ¿Cuál es la valoración actual por métricas comparables y cuáles son las hipótesis
-    detrás del consenso de analistas y su rango?
-  - ¿Cómo evolucionan cuota de mercado, tráfico directo, reservas, noches, comisiones,
-    costes de adquisición y retención por región y marca?
-  - ¿Qué exposición económica y contractual existe frente a buscadores, plataformas
-    de distribución, proveedores de alojamiento y procesadores de pago?
-  - ¿Qué evidencia reciente existe sobre regulación, litigios, privacidad, ciberseguridad
-    y cumplimiento en los mercados principales?
-  - ¿Cómo se asigna el capital entre inversión, recompras, dividendos y adquisiciones,
-    y qué alineación e incentivos tiene la dirección?
-  - ¿Son comparables, en base de acciones y metodología, la cotización observada y
-    los objetivos de analistas proporcionados?
-catalizadores_previos: &id001 []
+  - ¿Qué dicen los estados financieros y presentaciones primarios más recientes sobre
+    ingresos, reservas, flujo de caja, caja, deuda, vencimientos y recompras?
+  - ¿Cuál es la explicación de la discrepancia entre las observaciones de crecimiento
+    de ingresos de StockAnalysis y yfinance, una vez cotejados períodos y definiciones
+    comparables?
+  - ¿Cómo evolucionan el tráfico directo, el gasto en marketing, el coste de adquisición
+    y la contribución por reserva?
+  - ¿Qué evidencia primaria respalda la participación de mercado, la retención de
+    alojamientos y la durabilidad del moat?
+  - ¿Qué supuestos de beneficios y múltiplos incorporan la cotización y los objetivos
+    de analistas observados?
+  - ¿Cuál es el historial verificable de asignación de capital, remuneración y alineación
+    de la dirección?
+  - ¿Qué exposición concreta existe a cambios regulatorios, incidentes de privacidad,
+    ciberseguridad y concentración de proveedores?
+catalizadores_previos: &id001
+- descripcion: Confirmación en resultados futuros de crecimiento de ingresos y generación
+    de caja, y de que se sostienen los márgenes operativos.
+  generated_at: '2026-11-20T10:41:01.088607-03:00'
+  horizonte: medio
+  impacto: medio
+  nivel_confianza: bajo
+  opp_id: OPP-20261023-026
+  probabilidad_anterior: 50
+- descripcion: Evidencia de mayor eficiencia de adquisición de clientes o de expansión
+    de reservas directas sin deterioro de la economía por reserva.
+  generated_at: '2026-11-20T10:41:01.088607-03:00'
+  horizonte: medio
+  impacto: medio
+  nivel_confianza: bajo
+  opp_id: OPP-20261023-026
+  probabilidad_anterior: 40
+- descripcion: Revisión del consenso de analistas tras nueva información operativa
+    o financiera; los objetivos actuales son referencias observadas, no un catalizador
+    garantizado.
+  generated_at: '2026-11-20T10:41:01.088607-03:00'
+  horizonte: corto
+  impacto: medio
+  nivel_confianza: bajo
+  opp_id: OPP-20261023-026
+  probabilidad_anterior: 35
 clasificacion_oportunidad:
   categoria: compounder
   categorias_descartadas: 'Compounder castigado: no hay evidencia suficiente de que
-    el negocio esté temporalmente fuera de favor ni de una valoración independiente
-    que demuestre descuento. Quality at Fair Price: no se pueden verificar los múltiplos
-    necesarios para juzgar si el precio es razonable. Cíclica: los viajes son sensibles
-    al ciclo, pero la información disponible no demuestra que la oportunidad esté
-    dominada por el ciclo. Turnaround, deep value, special situation y distressed:
-    no hay evidencia aportada de deterioro operativo, activos ocultos, reestructuración
-    o problemas de solvencia. Hype y value trap: no hay evidencia suficiente para
-    sostener esas caracterizaciones.'
-  justificacion: 'La descripción proporcionada corresponde a una plataforma global
-    de reservas y servicios de viaje. La oportunidad parece depender principalmente
-    de la durabilidad de la marca, el tráfico y la escala de la plataforma, no de
-    una recuperación empresarial ni de activos infravalorados. Esta clasificación
-    es provisional: la evidencia entregada no permite verificar de forma independiente
-    la posición competitiva ni calcular múltiplos actuales. El precio está por debajo
-    del consenso objetivo reportado, pero esa diferencia por sí sola no prueba infravaloración.'
-comparativa_catalizadores: []
+    la cotización refleje una penalización temporal ni de que el negocio esté fuera
+    de favor. Quality at Fair Price: no puede establecerse un valor razonable independiente
+    con las métricas disponibles. Cíclica: la demanda de viajes puede ser sensible
+    al ciclo, pero los datos aportados no permiten concluir que esa sea la característica
+    dominante. Turnaround, Deep Value, Special Situation, Distressed, Hype y Value
+    Trap: no hay evidencia específica suficiente para sostener esas categorías.'
+  justificacion: La información de contexto describe una plataforma global de viajes
+    con varias marcas y una oferta amplia. La evidencia financiera disponible incluye
+    flujo de caja libre TTM reportado de USD 9.24 mil millones y margen operativo
+    TTM de 32.85%, ambos al 2026-09-30 según StockAnalysis. Esto es compatible con
+    un negocio de escala y generación de caja, pero el expediente no aporta suficiente
+    evidencia primaria sobre moat, evolución histórica comparable o valoración para
+    afirmar que la acción esté barata.
+comparativa_catalizadores:
+- delta_pct: 0
+  descripcion: Confirmación en resultados futuros de crecimiento de ingresos y generación
+    de caja, y de que se sostienen los márgenes operativos.
+  estado: vigente
+  nota_comparacion: No hay resultados primarios posteriores ni evidencia suficiente
+    de cumplimiento. La observación disponible de FCF y margen es favorable, pero
+    es de un período concreto y no demuestra confirmación futura.
+  probabilidad_actual: 50
+  probabilidad_anterior: 50
+- delta_pct: 0
+  descripcion: Evidencia de mayor eficiencia de adquisición de clientes o de expansión
+    de reservas directas sin deterioro de la economía por reserva.
+  estado: vigente
+  nota_comparacion: No se proporcionan métricas de adquisición, reservas directas
+    o economía por reserva para evaluar avance o cumplimiento.
+  probabilidad_actual: 40
+  probabilidad_anterior: 40
+- delta_pct: 0
+  descripcion: Revisión del consenso de analistas tras nueva información operativa
+    o financiera; los objetivos actuales son referencias observadas, no un catalizador
+    garantizado.
+  estado: vigente
+  nota_comparacion: Se aporta un consenso observado el 2026-12-02, pero no una serie
+    histórica comparable ni evidencia que atribuya un cambio a nueva información operativa.
+    No puede confirmarse una revisión.
+  probabilidad_actual: 35
+  probabilidad_anterior: 35
 dominio_business_quality:
-  analisis: La descripción suministrada indica una plataforma de reservas de alojamiento
-    y otros servicios de viaje con marcas y presencia internacional. La escala, el
-    reconocimiento de marca, la variedad de oferta y los efectos de red pueden constituir
-    ventajas competitivas, pero aquí son inferencias sobre el modelo, no hechos verificados
-    mediante evidencia primaria. No se aportan cuotas de mercado, datos de tráfico,
-    costes de adquisición, retención, dependencia de canales ni indicadores de poder
-    de fijación de precios. La durabilidad del moat queda por validar.
+  analisis: El contexto de solo lectura identifica una plataforma global con Booking.com,
+    Priceline y Agoda, y servicios de viaje complementarios. La escala, la agregación
+    de oferta y la conveniencia de búsqueda podrían apoyar efectos de red y reconocimiento
+    de marca; son inferencias, no hechos verificados en la evidencia de esta solicitud.
+    No se aportan datos actuales de participación de mercado, tráfico directo, coste
+    de adquisición, retención ni dependencia de canales que permitan medir la durabilidad
+    del moat.
   rating: buena
 dominio_catalizadores:
-- descripcion: Confirmación en resultados futuros de crecimiento de ingresos y generación
-    de caja, y de que se sostienen los márgenes operativos.
+- descripcion: Resultados futuros que confirmen crecimiento de ingresos, generación
+    de caja y sostenibilidad de márgenes.
   horizonte: medio
   impacto: medio
   nivel_confianza: bajo
   probabilidad_pct: 50
-- descripcion: Evidencia de mayor eficiencia de adquisición de clientes o de expansión
+- descripcion: Evidencia de mayor eficiencia en adquisición de clientes o expansión
     de reservas directas sin deterioro de la economía por reserva.
   horizonte: medio
   impacto: medio
   nivel_confianza: bajo
   probabilidad_pct: 40
 - descripcion: Revisión del consenso de analistas tras nueva información operativa
-    o financiera; los objetivos actuales son referencias observadas, no un catalizador
-    garantizado.
+    o financiera; los objetivos observados no constituyen un catalizador garantizado.
   horizonte: corto
   impacto: medio
   nivel_confianza: bajo
   probabilidad_pct: 35
 dominio_esg_supply_chain:
-  analisis: La información proporcionada no incluye evaluación ESG ni datos de proveedores.
-    Como inferencias a investigar, la plataforma depende de proveedores de alojamiento
-    y transporte, disponibilidad de inventario, infraestructura tecnológica, pagos
-    y canales digitales de adquisición de clientes. También pueden ser materiales
-    las prácticas de privacidad, ciberseguridad, protección al consumidor, accesibilidad
-    y el impacto ambiental asociado a viajes. No se han verificado incidencias específicas.
+  analisis: No se aportan datos ESG, auditorías de proveedores ni métricas de incidentes.
+    Como inferencias generales del modelo, la plataforma puede estar expuesta a riesgos
+    de protección de datos y ciberseguridad, cumplimiento de normas de consumo y alojamiento,
+    y dependencia de alojamientos y otros proveedores externos. Deben verificarse
+    por país, marca y categoría; no se presentan como eventos ocurridos.
   rating: medio_riesgo
 dominio_financial_health:
-  analisis: La observación financiera suministrada reporta FCF TTM de 9.540.000.000
-    en la unidad provider_financial_currency, con periodo terminado el 2026-06-30
-    y fuente stockanalysis.com. También reporta margen operativo TTM de 34,85% para
-    ese periodo y fuente. Son observaciones de fuente única en el expediente. No se
-    proporcionan valores verificables de deuda, liquidez, vencimientos, cobertura
-    de intereses ni evolución histórica suficiente para calificar el balance como
-    fuerte. No se denomina ajustado al FCF.
-  rating: adecuada
+  analisis: 'StockAnalysis reporta FCF TTM de USD 9.24 mil millones al 2026-09-30
+    y margen operativo TTM de 32.85% en la misma fecha. Son señales favorables de
+    generación de caja y rentabilidad operativa, pero no bastan para evaluar balance,
+    liquidez o deuda: las observaciones proporcionadas no incluyen valores seleccionados
+    de deuda, efectivo, vencimientos ni cobertura. El FCF se describe como reportado;
+    no hay base para llamarlo ajustado. La cifra de crecimiento de ingresos de StockAnalysis
+    (+8.02%) y la de yfinance (-1.3%) no son comparables según los metadatos suministrados.'
+  rating: fuerte
 dominio_growth:
-  analisis: La observación de stockanalysis.com reporta crecimiento de ingresos de
-    12,85% para TTM terminado el 2026-06-30; el dato de yfinance de 8,1% figura como
-    no comparable por falta de periodo, unidad o corte coincidente. No deben combinarse
-    como si fueran una medición común. La observación disponible no establece por
-    sí sola crecimiento futuro ni su composición. Expansión de oferta, venta cruzada
-    y canales directos son posibles impulsores inferidos, sujetos a comprobación.
+  analisis: La amplitud de servicios y la presencia internacional descritas en el
+    contexto ofrecen posibles vías de crecimiento, pero no se aportan métricas por
+    producto o región, reservas, noches reservadas, precios, mezcla de canales ni
+    guía corporativa. StockAnalysis reporta crecimiento de ingresos TTM de 8.02% al
+    2026-09-30, mientras que el valor de yfinance (-1.3%) se marca como no comparable
+    por diferencia de especificación del período. La evidencia no permite confirmar
+    una trayectoria de crecimiento sostenible.
   rating: moderado
 dominio_management:
-  analisis: No se aportan datos verificables sobre asignación de capital, remuneración,
-    compras de acciones, adquisiciones, gobierno corporativo ni desempeño frente a
-    objetivos previos. La calificación refleja insuficiencia de evidencia para evaluar
-    la gestión, no una conclusión de mala calidad.
+  analisis: No se proporcionan datos verificables sobre remuneración, participación
+    accionaria, recompras, adquisiciones, decisiones de inversión o desempeño de la
+    dirección. Por ello no es posible asignar una calificación firme de alineación
+    o track record. La calificación refleja insuficiencia de evidencia en el expediente,
+    no una conclusión de mala gestión.
   rating: regular
 dominio_riesgos:
 - impacto: alto
   probabilidad: media
-  riesgo: Competencia por tráfico, inventario y clientes, con potencial aumento de
-    costes de adquisición o presión sobre comisiones.
+  riesgo: Competencia de otras plataformas, venta directa de proveedores y cambios
+    en los costes de adquisición de clientes.
 - impacto: alto
   probabilidad: media
-  riesgo: Cambios regulatorios en intermediación, privacidad, protección al consumidor,
-    fiscalidad o competencia.
+  riesgo: Debilitamiento de la demanda de viajes por ciclo económico, disrupciones
+    o cambios en preferencias.
+- impacto: medio
+  probabilidad: media
+  riesgo: Discrepancia o deterioro en los indicadores de crecimiento y falta de comparabilidad
+    entre fuentes.
 - impacto: alto
   probabilidad: media
-  riesgo: Contracción económica, shocks geopolíticos, sanitarios o climáticos que
-    reduzcan la demanda de viajes.
-- impacto: alto
-  probabilidad: media
-  riesgo: Interrupción tecnológica, ciberataque o uso indebido de datos que afecte
-    operaciones y confianza.
+  riesgo: Cambios regulatorios en intermediación, alojamiento, protección del consumidor
+    o privacidad en distintas jurisdicciones.
 - impacto: alto
   probabilidad: baja
-  riesgo: Deterioro estructural del moat si proveedores o clientes desplazan la intermediación
-    hacia canales alternativos.
-- impacto: medio
-  probabilidad: alta
-  riesgo: Lectura errónea de la diferencia entre cotización y consenso objetivo por
-    falta de comparabilidad de supuestos o datos.
+  riesgo: Ciberataque, interrupción tecnológica o exposición de datos de clientes.
+- impacto: alto
+  probabilidad: baja
+  riesgo: Información insuficiente sobre deuda, liquidez y vencimientos impide descartar
+    riesgos financieros relevantes.
 error_mercado:
   catalizador_cambio:
-    descripcion: Una secuencia de resultados reportados que confirme crecimiento de
-      ingresos y generación de caja, junto con evidencia de que la economía de adquisición
-      de clientes y la posición competitiva se mantienen, podría reducir la incertidumbre
-      sobre la durabilidad del modelo. No se ha aportado un evento corporativo concreto
-      ni una fecha de publicación verificable.
+    descripcion: Próximos resultados que confirmen crecimiento de ingresos y generación
+      de caja, y permitan comprobar si se sostienen los márgenes operativos; el expediente
+      no incluye una fecha de publicación ni resultados posteriores que confirmen
+      ese escenario.
     horizonte: medio
     impacto: medio
     probabilidad_pct: 50
   conclusion_error_valoracion: INCIERTO
-  consenso_actual: La cotización de $148,19 al 2026-11-19 está por debajo del consenso
-    objetivo reportado de $215,53, cuyo rango observado es $150-$267 al 2026-11-20.
-    Son referencias de proveedores, no una valoración independiente ni una garantía
-    de precio. La evidencia financiera suministrada no incluye múltiplos actuales
-    comparables; por tanto, no se puede determinar qué crecimiento, márgenes o riesgo
-    está descontando el precio.
-  hipotesis_contraria: El mercado podría estar subestimando la persistencia de la
-    escala, la marca y el tráfico de la plataforma, así como su capacidad de convertir
-    reservas en caja. En sentido contrario, el consenso objetivo podría sobreestimar
-    la estabilidad del crecimiento o infravalorar competencia, costes de adquisición
-    de tráfico, regulación y sensibilidad de los viajes a la economía. Con la evidencia
-    disponible no puede establecerse cuál de esas variables está exagerada.
-  razonamiento: La diferencia entre cotización y objetivo consensuado es una señal
-    para investigar, no prueba de error de mercado. Faltan múltiplos, datos financieros
-    comparables más amplios, supuestos de los analistas y verificación primaria de
-    los riesgos y catalizadores. El pensamiento de segundo nivel exige considerar
-    tanto que el mercado esté descontando riesgos reales como que el consenso sea
-    demasiado optimista.
-generated_at: '2026-11-20T10:41:01.088607-03:00'
+  consenso_actual: El precio observado fue USD 150.78 al 2026-12-01. El consenso de
+    objetivos de analistas observado el 2026-12-02 fue USD 215.06, con rango de USD
+    150 a USD 267. El consenso está por encima de la cotización, pero esos objetivos
+    son referencias observadas, no una valoración independiente ni garantía de rendimiento.
+    No se proporcionan múltiplos actuales suficientes para determinar qué escenario
+    de beneficios está implícito en el precio.
+  hipotesis_contraria: 'La discrepancia entre cotización y consenso podría representar
+    una oportunidad si la generación de caja y los márgenes se sostienen y el crecimiento
+    continúa. También podría ser una falsa señal: el expediente no permite verificar
+    por qué cotización y objetivos difieren, ni si las estimaciones incorporan costes
+    de adquisición, competencia, ciclo de viajes o cambios en el comportamiento de
+    reserva. La observación de crecimiento de ingresos de StockAnalysis (+8.02% TTM)
+    no es comparable con el -1.3% reportado por yfinance, cuyo período está especificado
+    de forma distinta; no corresponde resolver esa discrepancia por intuición.'
+  razonamiento: La cotización está por debajo del objetivo medio observado y cerca
+    del extremo bajo del rango, pero los objetivos de analistas no prueban infravaloración.
+    La evidencia financiera es limitada y contiene una discrepancia no comparable
+    en crecimiento de ingresos. Sin información verificable sobre expectativas incorporadas,
+    múltiplos y evolución operativa suficiente, no puede afirmarse que exista un error
+    de valoración aprovechable.
+generated_at: '2026-12-02T07:32:20.337931-03:00'
 integridad_tesis:
   flags: []
-  reason: No se aportó evidencia que demuestre la vulneración de alguna de las nueve
-    categorías de integridad. La ausencia de esa evidencia no equivale a una verificación
-    positiva de que no existan riesgos.
+  reason: No hay evidencia aportada que demuestre la vulneración de alguna de las
+    nueve categorías de integridad. La falta de datos sobre ciertos riesgos no equivale
+    a evidencia de que se hayan materializado.
   thesis_active: true
 opinion_valoracion: justo
 opp_id: OPP-20261023-026
@@ -193,16 +253,16 @@ prompt_inputs:
   insider_ownership: 0
   name: Booking Holdings Inc.
   operating_margin: 32.85
-  pe_ratio: 16.11
+  pe_ratio: 16.41
   products: ''
   revenue: 28130000000.0
   revenue_growth: 8.02
-  roic: 81.95
+  roic: 67.1
   sector: Consumer Cyclical
   ticker: BKNG
 ratios_investigados: []
 research_input_snapshot:
-  analysis_as_of_date: '2026-11-20'
+  analysis_as_of_date: '2026-12-02'
   business_model: Booking Holdings Inc., together with its subsidiaries, provides
     online and traditional travel and restaurant reservations and related services
     in the United States, the Netherlands, the United Kingdom, and internationally.
@@ -222,13 +282,408 @@ research_input_snapshot:
     in Norwalk, Connecticut.
   capital_allocation: N/A
   ceo_tenure: 0
-  current_price: 148.19000244140625
-  current_price_as_of_date: '2026-11-19'
+  current_price: 150.77999877929688
+  current_price_as_of_date: '2026-12-01'
   current_price_source: yfinance
   debt_maturity_profile: N/A
   debt_to_equity: 0
   excess_return_roic_wacc: null
-  existing_wiki: ''
+  existing_wiki: '## 1. Visión General de la Compañía
+
+
+    Booking Holdings Inc. ([[BKNG]]) opera una plataforma global de viajes que conecta
+    a viajeros con alojamientos y otros servicios turísticos. Sus actividades incluyen
+    reservas de alojamiento, vuelos, alquiler de vehículos, paquetes vacacionales,
+    cruceros, transporte terrestre, actividades y restaurantes. Entre las marcas mencionadas
+    en la información de investigación figuran Booking.com, Priceline y Agoda.
+
+
+    El modelo atiende tanto a viajeros de ocio y de negocios como a hoteles, alojamientos
+    alternativos y otros proveedores de viajes. La plataforma atrae demanda mediante
+    marcas, aplicaciones, sitios web, marketing y metabúsqueda; facilita la comparación
+    y reserva, y obtiene ingresos principalmente por la intermediación de servicios
+    de viaje. La información proporcionada describe una operación global, pero no
+    incluye un desglose geográfico verificable.
+
+
+    La evaluación disponible clasifica provisionalmente a BKNG como un posible *compounder*
+    y califica su calidad de negocio como buena. Estas conclusiones son preliminares:
+    la evidencia suministrada no incluye los reportes primarios necesarios para validar
+    plenamente la trayectoria financiera, las ventajas competitivas o la valoración.
+
+
+    ## 2. Modelo de Negocio y Posición Competitiva
+
+
+    ### Fuentes de ingresos y drivers
+
+
+    Los ingresos dependen de la actividad de reservas en sus plataformas y de la amplitud
+    de servicios disponibles. Los principales drivers a investigar son:
+
+
+    - El volumen y valor de las reservas.
+
+    - La capacidad de atraer y retener viajeros a través de sus marcas, aplicaciones
+    y sitios web.
+
+    - La amplitud y disponibilidad de alojamientos y otros servicios.
+
+    - La conversión de visitas en reservas y la proporción de reservas directas.
+
+    - Los costes de adquisición de clientes y las comisiones o condiciones comerciales
+    acordadas con proveedores.
+
+
+    La información describe una presencia en alojamiento y varios servicios complementarios,
+    pero no proporciona el peso de cada categoría ni la economía unitaria por canal.
+
+
+    ### Moat y competencia
+
+
+    La investigación identifica como posibles ventajas la escala global, el reconocimiento
+    de marca, la amplitud de oferta, el tráfico, los datos y las relaciones con proveedores.
+    AOIF caracteriza el moat como amplio y la posición competitiva como líder; sin
+    embargo, estos juicios no vienen acompañados de métricas comparativas ni de evidencia
+    primaria suficiente para confirmarlos.
+
+
+    La industria presenta competencia intensa entre agencias de viajes en línea, buscadores,
+    plataformas y canales directos de los proveedores. Entre las compañías relacionadas
+    indicadas para esta entrada están [[ABNB]] y [[ANF]]. La competencia puede afectar
+    el tráfico, los costes de adquisición, la disponibilidad de inventario y las comisiones.
+
+
+    **Hechos descritos por la investigación:** BKNG opera una plataforma de reservas
+    de viajes con varias marcas y categorías de servicios.
+
+
+    **Inferencias por validar:** la escala, la marca y la amplitud de oferta podrían
+    reforzar la captación de demanda y la resiliencia del negocio. La ventaja competitiva
+    no puede cuantificarse con la información disponible.
+
+
+    ## 3. Perfil Financiero
+
+
+    Los datos proceden de proveedores o contextos resumidos en la investigación y
+    no incluyen, en todos los casos, fecha, definición, moneda o fuente primaria.
+    Deben tratarse como observaciones pendientes de reconciliación, no como una serie
+    financiera validada.
+
+
+    | Métrica | Dato reportado | Periodo / fecha | Observaciones |
+
+    |---|---:|---|---|
+
+    | Crecimiento de ingresos | 12,85% | TTM terminado el 2026-06-30 | Atribuido a
+    stockanalysis.com en DDD; falta validar contra reportes de la compañía. |
+
+    | Crecimiento de ingresos | 8,02% | No especificado | AOIF no indica periodo,
+    fuente ni comparabilidad. |
+
+    | Margen operativo | 32,85% | No especificado | AOIF; falta periodo y definición.
+    |
+
+    | ROIC | 81,95% | No especificado | AOIF; falta método de cálculo y periodo. |
+
+    | Flujo de caja libre (FCF) | 9.540.000.000 | TTM; fecha de observación no especificada
+    | DDD indica una unidad monetaria del proveedor, pero no identifica aquí la moneda
+    de forma verificable. |
+
+    | FCF yield | 0 | No especificado | Dato de AOIF sin definición ni precio de referencia;
+    no es interpretable sin validación. |
+
+    | PER | 16,11 | Fecha y fuente no especificadas | AOIF advierte que los múltiplos
+    no bastan para concluir si la acción está barata o cara. |
+
+    | EV/EBITDA | 11,73 | Fecha y fuente no especificadas | AOIF; requiere validar
+    periodo y metodología. |
+
+
+    AOIF califica la tendencia financiera como estable y la salud financiera como
+    adecuada en DDD. No se aportan cifras verificables de deuda, caja, vencimientos,
+    flujo de caja operativo ni conversión de beneficios a caja. Por tanto, la estructura
+    de capital y la calidad de la conversión a FCF quedan sin determinar.
+
+
+    ## 4. Management y Gobierno Corporativo
+
+
+    La evidencia disponible no incluye información verificable sobre la composición
+    del equipo directivo o del consejo, la remuneración, el ownership de insiders,
+    las operaciones de insiders, las adquisiciones o las decisiones de asignación
+    de capital.
+
+
+    AOIF califica la calidad del management como buena, el alineamiento de insiders
+    como moderado y la asignación de capital como creadora de valor. No obstante,
+    su comentario se apoya principalmente en que la escala y rentabilidad reportadas
+    serían compatibles con una gestión eficaz; no aporta datos específicos que demuestren
+    esas valoraciones. DDD califica la evaluación de management como regular debido
+    a la falta de evidencia sobre estos aspectos.
+
+
+    **Conclusión:** la evaluación de management es inconclusa. Antes de atribuir valor
+    a la calidad de la gestión o al alineamiento con accionistas, se deben revisar
+    documentación corporativa, remuneración, ownership e historial de asignación de
+    capital.
+
+
+    ## 5. Tesis de Inversión
+
+
+    ### Caso alcista
+
+
+    La tesis provisional es que BKNG podría ser un negocio de calidad, con potencial
+    de capitalización compuesta, apoyado por una plataforma global de reservas, marcas
+    reconocidas y una oferta amplia de servicios de viaje. Si la escala y el tráfico
+    reducen el coste efectivo de adquisición, y la empresa sostiene la conversión
+    de reservas en caja, podría mantener una rentabilidad atractiva.
+
+
+    La información financiera resumida ofrece indicios favorables —un margen operativo
+    reportado de 32,85% y un FCF TTM reportado de 9.540.000.000—, pero sus periodos,
+    unidades y fuentes requieren validación. AOIF también reporta ROIC de 81,95%,
+    sin especificar periodo ni metodología. Estas cifras no deben considerarse confirmadas
+    hasta reconciliarlas con estados financieros y reportes regulatorios primarios.
+
+
+    ### Evidencia y grado de confianza
+
+
+    - **Confirmado en los inputs como descripción del negocio:** plataforma de viajes
+    con reservas de alojamiento y otros servicios; presencia de marcas como Booking.com,
+    Priceline y Agoda.
+
+    - **Reportado, pero pendiente de verificación primaria:** crecimiento TTM de ingresos
+    de 12,85% al 2026-06-30 y FCF TTM de 9.540.000.000.
+
+    - **Inferencia:** escala, marca y amplitud de oferta podrían constituir ventajas
+    competitivas y apoyar la generación de caja.
+
+    - **Límite de la tesis:** no se aportan series históricas comparables, datos de
+    costes de adquisición, reservas directas, rentabilidad por segmento ni conciliación
+    de flujo de caja.
+
+
+    La clasificación como *compounder* es provisional; no equivale a una conclusión
+    sobre la rentabilidad futura de la acción ni sobre su valoración.
+
+
+    ## 6. Riesgos y Contra-Tesis
+
+
+    ### Riesgos principales
+
+
+    | Riesgo | Impacto / probabilidad reportados | Posible efecto |
+
+    |---|---|---|
+
+    | Competencia por tráfico, reservas, inventario y clientes de agencias, buscadores,
+    plataformas y canales directos | Impacto alto; probabilidad media en DDD y alta
+    en AOIF | Mayor gasto de adquisición, presión sobre comisiones o pérdida de reservas.
+    |
+
+    | Debilidad macroeconómica o menor gasto discrecional | Impacto alto; probabilidad
+    media en AOIF | Menor demanda de viajes y reducción de reservas. |
+
+    | Cambios regulatorios en intermediación, privacidad, protección al consumidor,
+    fiscalidad o competencia | Impacto alto; probabilidad media en DDD | Costes de
+    cumplimiento, restricciones comerciales o cambios en la economía de la plataforma.
+    |
+
+    | Presión sobre márgenes y generación de caja | No cuantificada | La persistencia
+    de márgenes y FCF no está demostrada con series comparables. |
+
+    | Dependencia de canales de adquisición y metabúsqueda | Por investigar | Cambios
+    en tráfico, visibilidad o costes pueden reducir la rentabilidad de las reservas.
+    |
+
+
+    Los riesgos de competencia y gasto discrecional también son relevantes para otras
+    compañías de viajes y alojamiento, incluidas [[ABNB]] y [[ANF]], aunque la exposición
+    concreta de cada negocio puede diferir.
+
+
+    ### Contra-tesis
+
+
+    La escala y el reconocimiento de marca podrían no traducirse en poder de fijación
+    de precios o menores costes de adquisición si los proveedores desarrollan sus
+    canales directos o si rivales compran tráfico de manera más eficiente. La competencia
+    también podría presionar comisiones y márgenes. Además, un entorno macroeconómico
+    desfavorable podría reducir los viajes y la demanda discrecional.
+
+
+    ### Triggers de falsación
+
+
+    La tesis se debilitaría si los resultados futuros mostraran, de forma sostenida:
+
+
+    - Desaceleración de ingresos o reservas sin una explicación temporal verificable.
+
+    - Deterioro de márgenes o de la generación de FCF.
+
+    - Aumento de costes de adquisición o menor eficacia de los canales propios.
+
+    - Pérdida de oferta, tráfico o relevancia competitiva frente a rivales y canales
+    directos.
+
+    - Deterioro de la rentabilidad acompañado de una asignación de capital que no
+    compense esa caída.
+
+
+    No se proporcionan umbrales cuantitativos para estos triggers; deben fijarse tras
+    construir una serie financiera histórica comparable.
+
+
+    ## 7. Catalizadores y Timeline
+
+
+    No se suministraron fechas concretas de eventos corporativos futuros. Los catalizadores
+    siguientes son condiciones a observar, no eventos calendarizados.
+
+
+    | Catalizador | Horizonte indicado | Impacto / probabilidad reportados | Evidencia
+    necesaria |
+
+    |---|---|---|---|
+
+    | Confirmación de crecimiento de ingresos y generación de caja, con márgenes estables
+    o crecientes | Medio plazo | Impacto medio; probabilidad 50%; confianza baja en
+    DDD | Resultados periódicos y conciliación con reportes primarios. |
+
+    | Mejora de la eficiencia de adquisición o expansión de reservas directas sin
+    deteriorar la economía unitaria | Medio plazo | Impacto medio; probabilidad 40%;
+    confianza baja en DDD | Evolución de canales, gasto de marketing, conversión y
+    rentabilidad por reserva. |
+
+
+    La información de investigación no especifica fechas de publicación de resultados
+    ni otros hitos con calendario verificable. El seguimiento debe actualizarse con
+    las fechas comunicadas por la compañía cuando estén disponibles.
+
+
+    ## 8. Marco de Valoración
+
+
+    La valoración actual es **incierta**. DDD la califica como justa, pero advierte
+    que la comparación con objetivos de analistas no demuestra por sí sola que exista
+    un error de mercado. AOIF considera insuficiente el margen de seguridad y señala
+    que los múltiplos carecen de fecha y fuente verificables.
+
+
+    DDD reporta una cotización de **USD 148,19 al 2026-11-19** y un objetivo consensuado
+    de **USD 215,53**, con un rango observado de **USD 150 a USD 267**. Estos valores
+    son referencias de consenso reportadas, no una valoración independiente. La diferencia
+    entre precio y objetivo no prueba infravaloración.
+
+
+    ### Metodología apropiada
+
+
+    Una valoración rigurosa debería triangular:
+
+
+    1. **DCF basado en FCF normalizado**, con crecimiento de reservas e ingresos,
+    margen operativo, conversión de beneficios a caja, reinversión y coste de capital
+    explícitos.
+
+    2. **Múltiplos comparables** de PER y EV/EBITDA, comprobando periodo, ajustes,
+    deuda neta y comparabilidad de los pares.
+
+    3. **Análisis de sensibilidad** sobre crecimiento, márgenes, costes de adquisición,
+    generación de FCF y múltiplo terminal.
+
+
+    No es posible estimar un valor intrínseco fiable con los datos entregados: faltan
+    series históricas reconciliadas, deuda neta, flujo de caja operativo, supuestos
+    de reinversión y definición consistente del FCF.
+
+
+    ### Escenarios comunicados
+
+
+    DDD presenta los siguientes anclajes para el horizonte del **2027-11-20**, a partir
+    de un análisis fechado **2026-11-20**:
+
+
+    | Escenario | Precio objetivo | Interpretación indicada |
+
+    |---|---:|---|
+
+    | Bajista | USD 150 | Límite bajo del rango de objetivos reportado; no es una
+    valoración independiente. |
+
+    | Alcista | USD 267 | Límite alto del rango de objetivos reportado; no es una
+    valoración independiente. |
+
+
+    Estos escenarios no incorporan un escenario central fundamentado ni supuestos
+    operativos detallados. No deben interpretarse como pronósticos propios.
+
+
+    ## 9. Preguntas Abiertas y Agenda de Investigación
+
+
+    1. ¿Qué muestran los estados financieros y reportes regulatorios primarios más
+    recientes sobre ingresos, márgenes, reservas, flujo de caja operativo, FCF, deuda
+    y caja?
+
+    2. ¿Cómo se reconcilian el crecimiento TTM de ingresos de 12,85% atribuido a stockanalysis.com
+    y el crecimiento de 8,02% reportado por AOIF? ¿Corresponden a periodos y definiciones
+    comparables?
+
+    3. ¿En qué moneda y con qué definición está expresado el FCF TTM de 9.540.000.000?
+    ¿Cómo se compara con el flujo de caja operativo y el beneficio neto?
+
+    4. ¿Cuál es la evolución histórica del gasto de marketing, los costes de adquisición,
+    la proporción de reservas directas y la economía unitaria por canal?
+
+    5. ¿Qué parte de los ingresos y beneficios procede de alojamiento frente a vuelos,
+    alquiler de vehículos, actividades y otros servicios?
+
+    6. ¿Qué evidencia cuantitativa respalda la clasificación de moat amplio y posición
+    de liderazgo de AOIF? ¿Cómo se compara BKNG con [[ABNB]] y otros competidores
+    en tráfico, oferta, costes de adquisición y retención?
+
+    7. ¿Qué muestran los datos sobre deuda neta, vencimientos, liquidez y asignación
+    de capital?
+
+    8. ¿Cuáles son las políticas de remuneración, el ownership de insiders y el historial
+    de recompras, adquisiciones y otras decisiones de capital?
+
+    9. ¿Qué exposición concreta tiene la compañía a cambios regulatorios, privacidad,
+    fiscalidad y reglas de competencia en sus principales mercados?
+
+    10. ¿Cuál es la valoración actual con métricas comparables verificadas y qué supuestos
+    sostienen el consenso de analistas?
+
+    11. ¿Qué escenarios operativos justifican una valoración propia bajista, central
+    y alcista, en lugar de usar solamente los extremos del consenso?
+
+
+    **Agenda prioritaria:** validar las métricas financieras con fuentes primarias;
+    construir una serie histórica comparable; investigar la rentabilidad por canal
+    y la adquisición de clientes; y solo entonces estimar el valor intrínseco y el
+    margen de seguridad.
+
+
+    ---
+
+
+    ## Related Companies
+
+
+    - **Same Sector**: [[ABNB|Airbnb, Inc.]], [[ANF|Abercrombie & Fitch Co.]], [[AVY|Avery
+    Dennison Corporation]]
+
+    - **Same Industry**: [[ABNB|Airbnb, Inc.]]'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": "USD", "field_sources":
     {"analyst_consensus": ["stockanalysis.com"], "asset_type": ["yfinance"], "avg_dollar_volume_usd":
@@ -274,30 +729,30 @@ research_input_snapshot:
     "total_debt_history": ["stockanalysis.com"], "url": ["stockanalysis.com"], "volume_avg":
     ["stockanalysis.com"], "volume_history": ["yfinance"]}, "observations": {"fcf":
     {"currency": null, "non_comparable_reason": null, "non_comparable_values": {},
-    "observed_at": "2026-11-01T10:17:09.525495+00:00", "period_end_date": "2026-06-30",
+    "observed_at": "2026-12-01T20:44:49.812294+00:00", "period_end_date": "2026-09-30",
     "period_status": "SINGLE_SOURCE", "period_type": "TTM", "provider_period_end_timestamp":
     null, "selected_source": "stockanalysis.com", "source_metadata": {"stockanalysis.com":
-    {"currency": null, "period_end_date": "2026-06-30", "period_type": "TTM", "source_url":
+    {"currency": null, "period_end_date": "2026-09-30", "period_type": "TTM", "source_url":
     "https://stockanalysis.com/stocks/BKNG/statistics/", "unit": "provider_financial_currency"}},
-    "unit": "provider_financial_currency", "values": {"stockanalysis.com": 9540000000.0}},
+    "unit": "provider_financial_currency", "values": {"stockanalysis.com": 9240000000.0}},
     "operating_margin_pct": {"currency": null, "non_comparable_reason": "missing_period_unit_or_cutoff",
-    "non_comparable_values": {"yfinance": 34.412}, "observed_at": "2026-11-01T10:17:09.525495+00:00",
-    "period_end_date": "2026-06-30", "period_status": "SINGLE_SOURCE", "period_type":
+    "non_comparable_values": {"yfinance": 32.845002}, "observed_at": "2026-12-01T20:44:49.812294+00:00",
+    "period_end_date": "2026-09-30", "period_status": "SINGLE_SOURCE", "period_type":
     "TTM", "provider_period_end_timestamp": null, "selected_source": "stockanalysis.com",
     "source_metadata": {"stockanalysis.com": {"currency": null, "period_end_date":
-    "2026-06-30", "period_type": "TTM", "source_url": "https://stockanalysis.com/stocks/BKNG/statistics/",
+    "2026-09-30", "period_type": "TTM", "source_url": "https://stockanalysis.com/stocks/BKNG/statistics/",
     "unit": "percentage_points"}, "yfinance": {"currency": null, "period_end_date":
-    "2026-06-30", "period_type": "PROVIDER_REPORTED_UNSPECIFIED", "unit": "percentage_points"}},
-    "unit": "percentage_points", "values": {"stockanalysis.com": 34.85}}, "revenue_growth_pct":
+    "2026-09-30", "period_type": "PROVIDER_REPORTED_UNSPECIFIED", "unit": "percentage_points"}},
+    "unit": "percentage_points", "values": {"stockanalysis.com": 32.85}}, "revenue_growth_pct":
     {"currency": null, "non_comparable_reason": "missing_period_unit_or_cutoff", "non_comparable_values":
-    {"yfinance": 8.1}, "observed_at": "2026-11-01T10:17:09.525495+00:00", "period_end_date":
-    "2026-06-30", "period_status": "SINGLE_SOURCE", "period_type": "TTM", "provider_period_end_timestamp":
+    {"yfinance": -1.3}, "observed_at": "2026-12-01T20:44:49.812294+00:00", "period_end_date":
+    "2026-09-30", "period_status": "SINGLE_SOURCE", "period_type": "TTM", "provider_period_end_timestamp":
     null, "selected_source": "stockanalysis.com", "source_metadata": {"stockanalysis.com":
-    {"currency": null, "period_end_date": "2026-06-30", "period_type": "TTM", "source_url":
+    {"currency": null, "period_end_date": "2026-09-30", "period_type": "TTM", "source_url":
     "https://stockanalysis.com/stocks/bkng/financials/", "unit": "percentage_points"},
-    "yfinance": {"currency": null, "period_end_date": "2026-06-30", "period_type":
+    "yfinance": {"currency": null, "period_end_date": "2026-09-30", "period_type":
     "PROVIDER_REPORTED_UNSPECIFIED", "unit": "percentage_points"}}, "unit": "percentage_points",
-    "values": {"stockanalysis.com": 12.85}}}, "observed_at": "2026-11-19T19:15:51.631470+00:00",
+    "values": {"stockanalysis.com": 8.02}}}, "observed_at": "2026-12-02T08:22:47.243489+00:00",
     "period_end": "2026-09-30", "sources_used": ["stockanalysis.com", "yfinance"]}'
   geography: ''
   insider_ownership: 0
@@ -317,16 +772,16 @@ research_input_snapshot:
     cruises, activity, and affiliate '
   revenue: 28130000000.0
   revenue_growth: 8.02
-  roic: 81.95
+  roic: 67.1
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    267.0, "low": 150.0, "mean": 215.53, "median": 215.53, "observed_at": "2026-11-20T10:40:28.209260-03:00",
-    "sources": [{"as_of_date": "2026-11-20", "name": "stockanalysis", "observed_at":
-    "2026-11-20T10:40:28.209260-03:00", "observed_date": "2026-11-20", "target_price":
-    215.53, "url": "https://stockanalysis.com/stocks/bkng/forecast/"}, {"as_of_date":
-    "2026-11-20", "name": "yfinance", "observed_at": "2026-11-20T10:40:28.209260-03:00",
-    "observed_date": "2026-11-20", "target_price": 215.5294, "url": "https://finance.yahoo.com/quote/BKNG/"}]},
-    "current_quote": {"as_of_date": "2026-11-19", "currency": "USD", "price": 148.19000244140625,
-    "sources": [{"as_of_date": "2026-11-19", "name": "yfinance", "url": "https://finance.yahoo.com/quote/BKNG/"}]}}'
+    267.0, "low": 150.0, "mean": 215.06, "median": 215.06, "observed_at": "2026-12-02T07:31:54.199278-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T07:31:54.199278-03:00", "observed_date": "2026-12-02", "target_price":
+    215.06, "url": "https://stockanalysis.com/stocks/bkng/forecast/"}, {"as_of_date":
+    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T07:31:54.199278-03:00",
+    "observed_date": "2026-12-02", "target_price": 215.05882, "url": "https://finance.yahoo.com/quote/BKNG/"}]},
+    "current_quote": {"as_of_date": "2026-12-01", "currency": "USD", "price": 150.77999877929688,
+    "sources": [{"as_of_date": "2026-12-01", "name": "yfinance", "url": "https://finance.yahoo.com/quote/BKNG/"}]}}'
   sector: Consumer Cyclical
   ticker: BKNG
 research_trigger:
@@ -334,107 +789,108 @@ research_trigger:
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: 9944220dbf020cea7f6853c8848f4b26da76b497007d610238c1b71a94cd882c
+    sha256: b4f75541b1f03b82b2124747f2dd0f302149c749db3fc9bbede957d70330d31b
   strategy_id: COMPOUNDER
   strategy_version: positive_fundamentals_v1
   trigger_type: monthly
-  triggered_at: '2026-11-20T10:41:01.088607-03:00'
-resumen_ejecutivo: 'BKNG se clasifica provisionalmente como compounder por el modelo
-  descrito, pero la conclusión sobre valoración es incierta. La evidencia financiera
-  estructurada aporta FCF TTM de 9.540 millones en la unidad reportada por el proveedor
-  y margen operativo TTM de 34,85%, ambos al 2026-06-30 según stockanalysis.com; son
-  observaciones de fuente única y no sustituyen una revisión de estados financieros
-  primarios. La cotización y el consenso objetivo sugieren una brecha, pero no hay
-  base para afirmar que sea una oportunidad de valor. Riesgos centrales por investigar:
-  competencia por demanda y tráfico, regulación, sensibilidad de los viajes y sostenibilidad
-  de la generación de caja.'
+  triggered_at: '2026-12-02T07:32:20.337931-03:00'
+resumen_ejecutivo: 'BKNG parece corresponder a un negocio de plataforma de viajes
+  de escala, y los datos disponibles muestran generación de caja y un margen operativo
+  significativo. Sin embargo, el expediente aportado no permite comprobar por fuentes
+  primarias la durabilidad del moat, la calidad de la asignación de capital ni la
+  valoración independiente. El precio observado de USD 150.78 está por debajo del
+  consenso observado de USD 215.06, pero ese diferencial no basta para concluir que
+  la acción esté infravalorada. Juicio general: negocio potencialmente sólido, oportunidad
+  de inversión incierta y dependiente de validar resultados, competencia, adquisición
+  de clientes y valoración.'
 risk_flags: []
 scenario_analysis:
-  as_of_date: '2026-11-20'
+  as_of_date: '2026-12-02'
   currency: USD
-  horizon_date: '2027-11-20'
+  horizon_date: '2027-12-02'
   scenarios:
   - falsifiers:
-    - Una revisión verificable del rango de objetivos que invalide el límite bajo
-      observado.
-    - Resultados posteriores que muestren deterioro operativo material o, en sentido
-      contrario, una mejora sostenida que haga insuficiente esta ancla.
+    - Resultados primarios posteriores muestran crecimiento comparable y sostenido
+      junto con generación de caja y márgenes robustos.
+    - La cotización y una valoración independiente sustentada superan de forma sostenida
+      el ancla bajista.
     id: BEAR
     key_assumptions:
-    - El proveedor mantiene vigente el límite bajo reportado de USD 150 como referencia
-      relevante para el horizonte.
-    - El crecimiento y los márgenes no justifican convergencia hacia la media o el
-      extremo alto del consenso.
-    - No se dispone de evidencia suficiente para atribuir a este escenario una caída
-      específica de ingresos, márgenes o múltiplos.
-    rationale: Se utiliza el límite bajo del rango de objetivos reportado como ancla
-      observada, no como valoración propia. Representa el caso débil dentro de las
-      referencias disponibles. La evidencia aportada no permite construir una valoración
-      fundamental independiente ni justificar un objetivo inferior al rango.
+    - La valoración continúa sometida a cautela y no se materializa una revalorización
+      hacia el objetivo medio observado.
+    - La evidencia financiera del período terminado el 2026-09-30 no se traduce en
+      una aceleración verificable o en mejora de expectativas.
+    rationale: Se utiliza el mínimo del rango de objetivos observado como ancla bajista,
+      no como valoración independiente. Representa un resultado en el que las dudas
+      sobre crecimiento, márgenes o economía de adquisición impiden que la cotización
+      converja al consenso medio.
     sources:
-    - as_of_date: '2026-11-20'
-      name: Stock Analysis
+    - as_of_date: '2026-12-02'
+      name: StockAnalysis, consenso de objetivos de analistas
       url: https://stockanalysis.com/stocks/bkng/forecast/
+    - as_of_date: '2026-12-01'
+      name: yfinance, cotización de BKNG
+      url: https://finance.yahoo.com/quote/BKNG/
     target_price: 150
   - falsifiers:
-    - Una revisión verificable del rango de objetivos que invalide el límite alto
-      observado.
-    - Evidencia posterior de deterioro persistente de crecimiento, márgenes, generación
-      de caja o posición competitiva.
+    - Resultados comparables muestran contracción o deterioro persistente de la generación
+      de caja o de los márgenes.
+    - Aumentan de forma material los costes de adquisición, la presión competitiva
+      o los riesgos regulatorios y ello limita las expectativas de beneficios.
     id: BULL
     key_assumptions:
-    - El proveedor mantiene vigente el límite alto reportado de USD 267 como referencia
-      relevante para el horizonte.
-    - El mercado adopta una lectura favorable de la durabilidad del crecimiento y
-      la generación de caja.
-    - No se ha cuantificado la expansión de beneficios ni de múltiplos necesaria para
-      alcanzar ese nivel.
-    rationale: Se utiliza el límite alto del rango de objetivos reportado como ancla
-      observada, no como valoración independiente ni precio garantizado. Representa
-      el extremo favorable de las referencias disponibles. El expediente no aporta
-      supuestos de analistas ni evidencia primaria suficiente para confirmar que ese
-      nivel sea alcanzable.
+    - Los indicadores financieros favorables disponibles se sostienen y los resultados
+      posteriores reducen la incertidumbre sobre crecimiento y márgenes.
+    - El mercado adopta una valoración más favorable dentro del rango de objetivos
+      observado.
+    rationale: Se utiliza el máximo del rango de objetivos observado como ancla alcista.
+      Alcanzarlo requeriría que el mercado respaldara una lectura favorable del crecimiento,
+      la generación de caja y la sostenibilidad de márgenes; el expediente no aporta
+      una valoración independiente que justifique superar ese máximo.
     sources:
-    - as_of_date: '2026-11-20'
-      name: Stock Analysis
+    - as_of_date: '2026-12-02'
+      name: StockAnalysis, consenso de objetivos de analistas
       url: https://stockanalysis.com/stocks/bkng/forecast/
+    - as_of_date: '2026-12-01'
+      name: yfinance, cotización de BKNG
+      url: https://finance.yahoo.com/quote/BKNG/
     target_price: 267
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 57
+score_general: 62
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-11-20T10:40:28.209260-03:00'
+  calculado_at: '2026-12-02T07:31:54.199278-03:00'
   fuentes:
-    stockanalysis: 215.53
-    yfinance: 215.5294
-  mediana: 215.53
+    stockanalysis: 215.06
+    yfinance: 215.05882
+  mediana: 215.06
   n_fuentes: 2
-  promedio: 215.53
+  promedio: 215.06
   source_references:
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-11-20T10:40:28.209260-03:00'
-    observed_date: '2026-11-20'
-    target_price: 215.53
+    observed_at: '2026-12-02T07:31:54.199278-03:00'
+    observed_date: '2026-12-02'
+    target_price: 215.06
     url: https://stockanalysis.com/stocks/bkng/forecast/
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: yfinance
-    observed_at: '2026-11-20T10:40:28.209260-03:00'
-    observed_date: '2026-11-20'
-    target_price: 215.5294
+    observed_at: '2026-12-02T07:31:54.199278-03:00'
+    observed_date: '2026-12-02'
+    target_price: 215.05882
     url: https://finance.yahoo.com/quote/BKNG/
   target_high: 267.0
   target_low: 150.0
-tesis_inversion: La tesis provisional es que BKNG podría ser un negocio de calidad
-  con ventajas derivadas de escala y marca, pero el expediente no basta para concluir
-  que el mercado comete un error de valoración. El FCF y el margen operativo reportados
-  son señales favorables, aunque proceden de observaciones limitadas y no permiten
-  evaluar por sí solos deuda, reinversión, conversión de caja o valoración. La tesis
-  requiere validar moat, adquisición de clientes, competencia, regulación, calidad
-  del balance y supuestos del consenso antes de atribuir valor a la brecha entre precio
-  y objetivos.
+tesis_inversion: La tesis favorable es que una plataforma global de viajes puede convertir
+  escala, marcas y amplitud de oferta en reservas y generación de caja resilientes.
+  La evidencia financiera disponible es alentadora, pero no valida por sí sola la
+  durabilidad del moat ni el crecimiento futuro. El precio observado está cerca del
+  objetivo bajo y por debajo del consenso medio, aunque estos últimos no son valoración
+  independiente. Por tanto, la posición debe tratarse como una tesis de calidad potencial
+  con valoración no demostrada; la decisión depende de verificar resultados comparables,
+  economía de adquisición, deuda y múltiplos.
 ticker: BKNG
 version: '3.0'

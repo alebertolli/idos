@@ -1,148 +1,139 @@
 # BP p.l.c. (BP)
 
 > [!info] Alcance y calidad de la evidencia
-> Esta entrada sintetiza los outputs de DDD y AOIF proporcionados. No se facilitaron enlaces a las fuentes primarias ni citas verificables más allá de las atribuciones expresas del paquete. Las métricas de períodos, definiciones y comparabilidad no siempre están especificadas; por tanto, se identifican como datos reportados, no como cifras independientemente validadas. Se separan los datos reportados de las inferencias y de las cuestiones pendientes.
+> Esta entrada sintetiza los outputs de DDD y AOIF. No se aportaron informes corporativos ni enlaces verificables para varias métricas; por ello, los datos cuantitativos se presentan como **reportados por los inputs**, no como verificación independiente. La fuente citada para algunas estadísticas financieras es [Stock Analysis](https://stockanalysis.com/stocks/BP/statistics/). Las conclusiones sobre valoración y persistencia de resultados son provisionales.
 
 ## 1. Visión General de la Compañía
 
-BP es una compañía energética integrada con operaciones mundiales en petróleo y gas, comercialización y trading, refino, productos para clientes y actividades de gas y bajas emisiones. Su cadena de valor comprende exploración y producción, transporte y almacenamiento, trading, refino y venta a clientes minoristas e industriales.
+BP es una compañía energética integrada. Sus actividades abarcan exploración y producción de petróleo y gas, actividades midstream, trading y comercialización, refinación, distribución y negocios vinculados a clientes y productos. Los productos identificados en los inputs incluyen petróleo crudo, gas natural y combustibles refinados.
 
-- **Productos y actividades descritos:** petróleo crudo, gas natural, gas, comercialización y trading.
-- **Clientes mencionados:** consumidores minoristas de combustibles y productos de conveniencia; empresas y clientes industriales B2B.
-- **Sector:** energía integrada, expuesta a precios de materias primas, márgenes de refino y cambios en la demanda y tecnología.
-- **Compañías relacionadas:** [[SHEL]], [[TTE]], [[CVX]], [[E]], [[EQNR]], [[COP]] y [[PBR]]. En servicios y equipos energéticos, [[BKR]], [[HAL]] y [[SLB]] también pertenecen al contexto sectorial compartido.
+La integración expone a BP a varios eslabones de la cadena energética, pero también la hace sensible a los ciclos de materias primas, a la operación de activos intensivos en capital y a cambios regulatorios. Los inputs describen una escala global, pero no proporcionan un desglose geográfico de operaciones o ingresos.
 
-**Calidad de la conclusión:** el modelo integrado y la escala global describen el negocio, pero por sí solos no permiten establecer su calidad económica de largo plazo. La evaluación de calidad de negocio de DDD es **no concluyente**.
+Entre las compañías relacionadas del sector figuran [[SHEL]], [[CVX]], [[TTE]], [[E]], [[EQNR]] y [[PBR]]. En servicios petroleros y equipos, pueden ser relevantes [[SLB]], [[HAL]] y [[BKR]]; en refinación, [[PSX]].
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-### Drivers de ingresos y caja
+### Fuentes de ingresos y cadena de valor
 
-El modelo integra actividades con perfiles distintos: producción de petróleo y gas, comercialización y trading, refino y venta de productos. Esa combinación puede diversificar las fuentes de ingresos, pero los resultados y el flujo de caja siguen expuestos a los precios de petróleo y gas y a los márgenes de refino.
+| Actividad | Descripción según los inputs |
+|---|---|
+| Exploración y producción | Producción y comercialización de petróleo y gas. |
+| Midstream | Transporte y actividades intermedias; no se aportan cifras de contribución. |
+| Trading y comercialización | Actividades de trading y venta de productos energéticos. |
+| Refinación y distribución | Procesamiento y distribución de combustibles y otros productos. |
+| Clientes y productos | Exposición a consumidores, conductores, aerolíneas y operadores aeroportuarios. |
 
-AOIF clasifica a BP como **líder** y describe un **moat estrecho**, atribuido a la integración global, escala operativa, relaciones comerciales, infraestructura y marcas como Castrol. Estas apreciaciones son conclusiones del análisis aportado; no se acompañan de datos comparativos para validarlas frente a pares como [[SHEL]], [[CVX]] o [[TTE]].
+### Ventajas competitivas y dinámica
 
-### Dinámica competitiva
+AOIF caracteriza la posición competitiva de BP como **líder**, con un moat **estrecho**. Las fuentes potenciales de ventaja señaladas son la escala global, la integración vertical, las capacidades de trading, las marcas y la infraestructura de distribución. Esta valoración es cualitativa y no viene acompañada de métricas comparativas frente a pares como [[SHEL]], [[CVX]] o [[TTE]].
 
-La industria combina demanda energética persistente con elevada volatilidad de precios, intensidad de capital y riesgos asociados a cambios en demanda y tecnología. La integración puede aportar flexibilidad entre negocios, pero no elimina la exposición a ciclos de materias primas ni la necesidad de inversión.
+La industria es intensiva en capital y está expuesta a ciclos de precios, riesgos geopolíticos y cambios regulatorios. La integración puede diversificar las fuentes de ingresos, pero los inputs no permiten cuantificar cuánto reduce la volatilidad del conjunto ni la rentabilidad de cada segmento.
 
 ## 3. Perfil Financiero
 
-Las cifras siguientes son las reportadas por los inputs. No se proporcionan estados financieros adjuntos ni URL de fuente para comprobar definiciones, períodos o bases de cálculo.
+Las cifras siguientes proceden de los inputs de investigación. Salvo donde se indica una fuente, no se aportó evidencia que permita reconciliarlas con estados financieros primarios. Las cifras de FCF se atribuyen a [Stock Analysis](https://stockanalysis.com/stocks/BP/statistics/).
 
-| Métrica | Valor reportado | Período / fecha | Fuente o limitación |
+| Métrica | Valor reportado | Periodo / fecha | Observaciones |
 |---|---:|---|---|
-| Flujo de caja libre (FCF) | USD 23.393 millones | TTM al 2026-09-30 | StockAnalysis, según DDD |
-| FCF | USD 11.272 millones | FY 2025 | StockAnalysis, según DDD |
-| Deuda total | USD 69.616 millones | Al 2026-09-30 | StockAnalysis, según DDD |
-| Net cash | USD -26.563 millones | Al 2026-09-30 | StockAnalysis, según DDD |
-| Margen bruto | 29,56% | TTM al 2026-09-30 | Métrica reportada por DDD |
-| Margen bruto | 27,38% | FY 2025 | Métrica reportada por DDD |
-| Crecimiento de ingresos | 26,41% | Período no especificado | AOIF; período, cálculo y fuente no validados |
-| Margen operativo | 13,41% | Período no especificado | AOIF; fuente y definición no especificadas |
-| ROIC | 13,69% | Período no especificado | AOIF; fuente y definición no especificadas |
-| PER | 12,8x | Fecha y base no especificadas | AOIF |
-| EV/EBITDA | 3,29x | Fecha y base no especificadas | AOIF |
-| FCF yield | 0 | Fecha, definición y unidades no especificadas | AOIF; no interpretable sin validación |
+| Flujo de caja libre (FCF) | USD 28.863 millones | FY 2022 | Reportado en la fuente citada. |
+| FCF | USD 17.754 millones | FY 2023 | Descenso frente a FY 2022. |
+| FCF | USD 12.000 millones | FY 2024 | Descenso frente a FY 2023. |
+| FCF | No especificado en el input | FY 2025 | DDD describe la serie anual como irregular, pero no aporta el valor. |
+| FCF TTM | USD 23.393 millones | TTM al 30-09-2026 | Debe verificarse su composición y persistencia. |
+| Margen bruto | 29,56% | TTM al 30-09-2026 | No hay desglose por segmento ni atribución de sus impulsores. |
+| Current ratio | 1,29 | Al 30-09-2026 | Reportado por Stock Analysis; supera el umbral de alerta de 0,5 usado en DDD. |
+| Crecimiento de ingresos | 26,41% | Periodo no especificado | Dato de AOIF sin fuente, definición o periodo verificables. |
+| Margen operativo | 13,41% | Periodo no especificado | Dato de AOIF; falta referencia temporal y fuente. |
+| ROIC | 13,35% | Periodo no especificado | Dato de AOIF; falta referencia temporal, método y fuente. |
+| PER | 13,25 | Periodo no especificado | Dato de AOIF; no se aportan precio y fecha de referencia. |
+| EV/EBITDA | 3,35 | Periodo no especificado | Dato de AOIF; no se aportan fecha ni componentes del cálculo. |
+| FCF yield | 0 | Periodo no especificado | Dato de AOIF sin definición o soporte; no debe interpretarse como estimación validada. |
 
-### Tendencias y estructura de capital
+DDD informa que el FCF anual reportado descendió de USD 28.863 millones en FY 2022 a USD 12.000 millones en FY 2024 y que el FCF TTM posterior fue mayor. Esta secuencia sugiere variabilidad, pero no basta para determinar si la mejora TTM es recurrente. No se aportan cifras suficientes de flujo operativo, inversiones, deuda o necesidades de reinversión para calcular conversión de beneficios a caja o evaluar la estructura de capital.
 
-DDD observa que el FCF TTM al 30 de septiembre de 2026 supera el valor reportado para FY 2025, pero esos períodos no son directamente comparables. La serie citada también incluye USD 28.000 millones en otro período, sin que el input aporte detalle suficiente para construir una serie homogénea. La variabilidad histórica limita la confianza en extrapolar el último dato TTM.
-
-El net cash negativo y la deuda total reportada señalan un nivel material de endeudamiento bruto. No se dispone aquí de una serie comparable de vencimientos, liquidez, intereses o deuda neta que permita evaluar con mayor precisión la estructura de capital.
-
-**Ratios no disponibles para validación:** DDD no pudo calcular el CAGR de ingresos a tres años ni el crecimiento del FCF con la evidencia disponible y señala que no había URL de fuente en `trusted_source_urls`.
+DDD considera que el cálculo de crecimiento del FCF y del CAGR de ingresos a tres años no está disponible por falta de inputs y fuentes validadas. Tampoco hay una serie comparable de acciones diluidas para evaluar dilución. La clasificación de tendencia financiera de AOIF como “estable” debe tomarse con cautela frente a la variabilidad del FCF indicada por DDD.
 
 ## 4. Management y Gobierno Corporativo
 
-AOIF califica la calidad del management como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **débil**. El paquete no incluye información verificable sobre personas, remuneración, propiedad accionaria, cambios de liderazgo ni composición o independencia del board.
+AOIF califica la calidad del management como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **moderado**. No se proporcionan nombres de ejecutivos, cifras de participación accionaria, transacciones de insiders ni evidencia concreta que permita contrastar esas evaluaciones.
 
-La evaluación de asignación de capital debe considerarse provisional: DDD identifica como pregunta abierta cómo se distribuyen los retornos del capital incremental entre inversión, reducción de deuda y retornos a accionistas.
+Los inputs tampoco incluyen composición del consejo, independencia de sus miembros, comités, estructura de remuneración o métricas de incentivos. Por tanto, no es posible emitir una evaluación independiente sobre liderazgo, gobierno corporativo o alineación con accionistas.
 
 ## 5. Tesis de Inversión
 
-### Caso alcista — hipótesis, no conclusión validada
+La tesis de inversión permanece **en investigación**, no validada:
 
-- **Generación de caja potencialmente sólida:** el FCF TTM reportado al 30 de septiembre de 2026 fue superior al dato citado para FY 2025. Si la mejora se mantiene en períodos comparables, podría respaldar inversión, reducción de deuda o retornos a accionistas. La comparación disponible no demuestra todavía una tendencia sostenible.
-- **Margen bruto reciente mayor:** el margen bruto reportado fue 29,56% TTM al 30 de septiembre de 2026, frente a 27,38% en FY 2025. La persistencia de esa diferencia requiere confirmación.
-- **Integración y escala:** la presencia en varias etapas de la cadena energética podría aportar flexibilidad operativa y comercial. AOIF describe escala e integración global, pero la evidencia aportada no cuantifica su contribución a los retornos.
-- **Referencia de mercado:** la cotización observada fue USD 43,195 el 20 de noviembre de 2026, frente a un consenso de precio objetivo reportado de USD 55,89. El rango de objetivos observado fue USD 43–76. Estas cifras son referencias de consenso, no una estimación propia de valor intrínseco.
-- **Momentum:** DDD reporta un momentum de precio de 43,44% a 12 meses hasta el 30 de octubre de 2026. No basta para establecer que la acción esté infravalorada.
+- **Integración y escala.** La presencia descrita en producción, trading, refinación, distribución y productos para clientes podría diversificar la exposición dentro de la cadena energética. AOIF identifica escala, integración vertical, trading, marcas e infraestructura como fuentes potenciales de ventaja.
+- **Generación de caja que merece seguimiento.** Stock Analysis reporta un FCF TTM de USD 23.393 millones al 30-09-2026, superior a las cifras anuales reportadas para FY 2023 y FY 2024. La tesis alcista requiere comprobar que este nivel se sostiene a través del ciclo y no depende principalmente de factores transitorios.
+- **Posición competitiva.** AOIF describe a BP como líder con un moat estrecho, pero no proporciona comparaciones cuantitativas con pares como [[SHEL]], [[CVX]] o [[TTE]].
+- **Valoración potencialmente favorable, aún no demostrada.** El objetivo medio de analistas reportado es USD 55,27, por encima de la cotización de USD 44,41 al 01-12-2026. Sin embargo, el rango de objetivos es amplio y el paquete no contiene estimaciones normalizadas de beneficios, caja o valor intrínseco.
 
-**Clasificación actual:** investigación requerida. El score general reportado por DDD es 48; no se proporciona una metodología que permita interpretarlo como probabilidad o recomendación. AOIF deja la recomendación pendiente de decisión del board.
+El DDD asigna un **score general de 38**; no se especifica la escala ni la metodología necesaria para interpretar ese resultado.
 
 ## 6. Riesgos y Contra-Tesis
 
-### Caso bajista
+### Riesgos principales
 
-- **FCF volátil:** el FCF reportado varía de forma pronunciada entre períodos. Un dato TTM elevado no demuestra que la generación de caja sea sostenible ni que pueda extrapolarse.
-- **Endeudamiento:** la deuda total reportada es de USD 69.616 millones y el net cash de USD -26.563 millones al 30 de septiembre de 2026.
-- **Exposición macroeconómica:** AOIF identifica como riesgo de impacto alto y probabilidad alta la volatilidad de los precios del petróleo y el gas y de los márgenes de refino. Esto puede afectar beneficios y caja.
-- **Intensidad de capital y riesgo de retorno:** la necesidad de inversión es alta; el rendimiento de proyectos o activos podría deteriorarse con cambios de demanda o tecnología. AOIF califica este riesgo de impacto alto y probabilidad media.
-- **Incertidumbre de valoración:** los múltiplos suministrados por AOIF carecen de fecha, definiciones y cifras normalizadas que permitan una valoración rigurosa.
-- **Incertidumbre sobre el error de mercado:** DDD no concluye que exista un error de valoración. El mercado podría estar descontando riesgos que no quedan resueltos por el momentum o por el consenso de analistas.
+| Riesgo | Evaluación en los inputs | Evidencia o limitación |
+|---|---|---|
+| Precios y volatilidad de petróleo y gas | Impacto alto; probabilidad alta según AOIF | Una caída o volatilidad de precios puede afectar márgenes, beneficios y caja. Riesgo compartido por pares como [[COP]], [[CVX]], [[OXY]] y [[TTE]]. |
+| Variabilidad de resultados y FCF | Señalado por DDD | FCF reportado de USD 28.863 millones en FY 2022, USD 17.754 millones en FY 2023 y USD 12.000 millones en FY 2024; se desconoce qué parte de la mejora TTM es recurrente. Fuente indicada: [Stock Analysis](https://stockanalysis.com/stocks/BP/statistics/). |
+| Operaciones y proyectos | Impacto alto; probabilidad media según AOIF | Interrupciones, accidentes, fallos de proyectos y sobrecostes en activos intensivos en capital. Riesgo comparable al de otras compañías del sector, incluidas [[E]] y [[SHEL]]. |
+| Reinversión y retornos por segmento | No cuantificado | Faltan retornos sobre capital y necesidades de inversión segmentadas. |
+| Calidad de datos sobre capital | No evaluable | No hay una serie validada de acciones diluidas; no se puede confirmar la evolución de la dilución. |
+| Riesgo de valoración | No se valida un error de valoración | La cotización próxima al objetivo bajo de analistas no demuestra infravaloración; tampoco hay una valoración intrínseca verificable. |
 
-### Triggers de falsación de la tesis alcista
+### Contra-tesis
 
-1. El FCF no se sostiene en períodos financieros futuros comparables.
-2. El margen bruto retrocede respecto del 29,56% TTM reportado al 30 de septiembre de 2026.
+La cotización podría no reflejar una mejora duradera de la generación de caja. El FCF anual reportado fue irregular y el ingreso neto habría variado sustancialmente, aunque los inputs no aportan una serie completa de ingresos netos. Si el FCF TTM no se sostiene, o si la reinversión necesaria consume una parte considerable de la caja, la lectura favorable basada en el dato TTM perdería fuerza.
 
-### Indicadores no validados
+### Falsadores indicados
 
-DDD señala umbrales configurados de *current ratio* inferior a 0,5x y dilución interanual superior al 10%, pero no aporta observaciones verificadas que permitan concluir que BP incumple esos umbrales.
+- Un FCF futuro que no confirme la mejora frente a FY 2025.
+- Información financiera verificable que contradiga los valores reportados por la fuente disponible.
 
 ## 7. Catalizadores y Timeline
 
-No se identifica en los inputs un catalizador corporativo fechado y verificable —como un evento operativo, decisión de capital o publicación corporativa concreta—. Por ello, no es posible asignar fechas esperadas ni estimar impactos específicos.
+Los inputs no identifican anuncios corporativos fechados ni eventos concretos con fecha esperada. Los siguientes son **puntos de seguimiento**, no catalizadores confirmados:
 
-| Catalizador de seguimiento | Fecha esperada | Impacto potencial | Evidencia disponible |
-|---|---|---|---|
-| Confirmación de la sostenibilidad del FCF | Sin fecha especificada; revisar en futuros períodos financieros comparables | Alto para validar la capacidad de financiar inversión, deuda y retornos | FCF TTM reportado al 2026-09-30 frente a FY 2025; comparabilidad pendiente |
-| Evolución del margen bruto | Sin fecha especificada; revisar en futuras publicaciones comparables | Potencialmente relevante para beneficios y caja | 29,56% TTM al 2026-09-30 frente a 27,38% FY 2025 |
-| Evolución de deuda y asignación de capital | Sin fecha especificada | Relevante para evaluar balance y retornos del capital incremental | Deuda total y net cash reportados; faltan datos sobre asignación y series comparables |
-
-El DDD plantea como horizonte de escenarios el 20 de noviembre de 2027, pero esa fecha es el horizonte del análisis, no un catalizador corporativo.
+| Punto de seguimiento | Fecha disponible | Impacto potencial |
+|---|---|---|
+| Confirmación de la generación de FCF TTM | Dato de referencia al 30-09-2026; sin fecha futura de publicación en los inputs | Una confirmación de generación de caja sostenible respaldaría la tesis; una reversión la debilitaría. Fuente: [Stock Analysis](https://stockanalysis.com/stocks/BP/statistics/). |
+| Evolución del margen bruto | Dato de referencia TTM al 30-09-2026; sin fecha futura de publicación en los inputs | El margen bruto reportado de 29,56% requiere seguimiento; no hay datos segmentados para atribuir sus variaciones. Fuente: [Stock Analysis](https://stockanalysis.com/stocks/BP/statistics/). |
+| Revisión de objetivos de analistas | Cotización y objetivos observados al 01-12-2026 | El objetivo medio reportado es USD 55,27, con rango USD 43,00–72,95; no constituye por sí mismo un catalizador operativo ni una estimación de valor intrínseco. |
+| Evaluación de escenarios de precio | Horizonte del 02-12-2027, establecido en el análisis | Los niveles de USD 43,00 y USD 72,95 son anclas tomadas del rango de objetivos observado, no valores razonables derivados de un modelo fundamental. |
 
 ## 8. Marco de Valoración
 
-No puede establecerse un valor intrínseco con rigor a partir de los datos disponibles. AOIF indica expresamente que faltan un precio y fecha de referencia consistentes, cifras normalizadas de caja y deuda, y otros insumos para valorar adecuadamente.
+No hay base suficiente en los inputs para estimar un valor intrínseco. La cotización reportada fue **USD 44,41 al 01-12-2026**; la fecha de análisis del escenario es **02-12-2026**.
 
-### Metodología apropiada para investigación posterior
+### Referencias disponibles
 
-- Normalizar el FCF a través de períodos comparables, incorporando inversión y exposición al ciclo de materias primas.
-- Contrastar una valoración por flujo de caja con métricas de múltiplos como EV/EBITDA, usando definiciones, fecha y datos financieros validados.
-- Analizar sensibilidad a precios de petróleo y gas, márgenes de refino, inversión y deuda.
-- Evitar extrapolar automáticamente el FCF TTM, dada la variabilidad descrita.
-
-AOIF reporta PER de 12,8x y EV/EBITDA de 3,29x, pero no facilita fecha, período ni definiciones suficientes para tratarlos como múltiplos actuales confirmados.
-
-### Escenarios disponibles
-
-DDD presenta los extremos del consenso de analistas como anclas observadas, no como valoraciones intrínsecas propias:
-
-| Escenario | Precio objetivo | Interpretación |
+| Referencia | Valor | Interpretación y limitación |
 |---|---:|---|
-| Bear | USD 43 | Extremo inferior observado del rango de objetivos |
-| Bull | USD 76 | Extremo superior observado del rango de objetivos |
+| Objetivo bajo de analistas | USD 43,00 | Extremo bajo del rango observado; no es una valoración intrínseca. |
+| Objetivo medio de analistas | USD 55,27 | Consenso reportado; no se aportan supuestos de analistas. |
+| Objetivo alto de analistas | USD 72,95 | Extremo alto del rango observado; no es una valoración intrínseca. |
+| PER | 13,25 | Dato de AOIF sin fecha, fuente o base de beneficios verificables. |
+| EV/EBITDA | 3,35 | Dato de AOIF sin fecha, fuente o componentes verificables. |
+| FCF yield | 0 | Dato de AOIF no validado; no debe usarse como rendimiento confirmado. |
 
-La cotización reportada fue USD 43,195 el 20 de noviembre de 2026 y el consenso USD 55,89, con rango de USD 43–76. El paquete no aporta una metodología que conecte esos objetivos con beneficios o flujos de caja. Por tanto, no se puede concluir que exista margen de seguridad ni un error de valoración.
+DDD considera que el rango de objetivos es amplio y que la proximidad de la cotización al objetivo bajo no basta para establecer infravaloración. Los escenarios bajista y alcista utilizan USD 43,00 y USD 72,95, respectivamente, como extremos observados de objetivos de analistas; **no representan una valoración propia**.
+
+Para una valoración fundamental se requeriría normalizar beneficios y FCF a través del ciclo, estimar inversiones y capital circulante, proyectar caja por segmento y aclarar deuda y acciones diluidas. Una sensibilidad apropiada debería mostrar cómo cambia el valor ante distintos supuestos de precios de petróleo y gas, márgenes de refinación y trading, niveles de producción, costes de capital e inversión. Los inputs no permiten cuantificar esas sensibilidades ni determinar un margen de seguridad; AOIF califica el margen de seguridad como **insuficiente**.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Se mantiene el FCF reciente en períodos comparables? ¿Cuáles son sus impulsores operativos y de capital de trabajo?
-2. ¿Qué proporción de la caja se destina a inversión, reducción de deuda y retornos a accionistas?
-3. ¿Qué retornos obtiene BP sobre el capital incremental y cómo evolucionan por actividad o proyecto?
-4. ¿Son comparables el FCF TTM al 30 de septiembre de 2026 y el de FY 2025? ¿Cuál es la serie histórica con definiciones consistentes?
-5. ¿Se sostiene el margen bruto reportado de 29,56% TTM o revierte hacia niveles anteriores?
-6. ¿Cuál es el período y la metodología detrás del crecimiento de ingresos, margen operativo y ROIC reportados por AOIF?
-7. ¿Qué datos y fechas sustentan los múltiplos PER, EV/EBITDA y FCF yield de AOIF?
-8. ¿Cómo se distribuyen los vencimientos, costes e instrumentos de deuda, y cuál es la trayectoria de deuda neta?
-9. ¿Qué composición, independencia y experiencia tiene el board, y qué incentivos vinculan a la dirección con accionistas?
-10. ¿Qué participación accionaria tienen los insiders y cuál es la base de la calificación de alineamiento débil?
-11. ¿Cómo se compara la rentabilidad ajustada por ciclo y el retorno sobre capital de BP con [[SHEL]], [[CVX]], [[TTE]] y [[E]]?
-12. ¿Qué catalizadores corporativos fechados podrían modificar materialmente la generación de caja, la deuda o la asignación de capital?
-
-**Prioridad de investigación:** obtener cifras y fuentes verificables para una serie comparable de FCF, deuda, inversión y retornos sobre capital; después, actualizar la valoración y contrastar la tesis con pares integrados como [[SHEL]], [[CVX]] y [[TTE]].
+1. ¿Qué parte del FCF TTM de USD 23.393 millones al 30-09-2026 es recurrente y qué parte depende de factores transitorios?
+2. ¿Cuáles son los retornos sobre capital y las necesidades de reinversión por segmento?
+3. ¿Cómo se reconcilian el FCF TTM y la serie anual reportada para FY 2022–FY 2025?
+4. ¿Cuáles son las series verificables de ingresos, beneficios, flujo operativo, inversiones y deuda, con periodos y definiciones consistentes?
+5. ¿Qué explican el crecimiento de ingresos de 26,41%, el margen operativo de 13,41% y el ROIC de 13,35% citados por AOIF? ¿A qué periodos y metodologías corresponden?
+6. ¿Cuál es la evolución de acciones diluidas y qué parte de la rentabilidad por acción depende de cambios en el número de acciones?
+7. ¿Cuál es la composición del consejo, la participación de insiders y la estructura de incentivos del equipo directivo?
+8. ¿Qué comparaciones cuantitativas respaldan la clasificación de BP como líder con moat estrecho frente a [[SHEL]], [[CVX]], [[TTE]] y otros pares?
+9. ¿Qué supuestos sustentan los objetivos de analistas de USD 43,00–72,95 y los múltiplos PER y EV/EBITDA informados por AOIF?
+10. ¿Qué eventos corporativos fechados podrían alterar la producción, la inversión, la deuda o la asignación de capital?
 
 ---
 
