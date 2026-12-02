@@ -1,70 +1,79 @@
 # IDOS DDD Research Digest
 
-_Generado: 2026-12-02 07:04 AR _
+_Generado: 2026-12-02 07:23 AR _
 
 ## Resumen
 
-- 🟢 **Oportunidades procesadas:** 6
-- ✅ **Assessment completados:** 6
+- 🟢 **Oportunidades procesadas:** 7
+- ✅ **Assessment completados:** 7
 - 🔖 **Approved:** 0
 - 🔴 **Errores:** 0
-- 📊 **Total encontradas:** 6
+- 📊 **Total encontradas:** 7
 
 ### STEP 2 - Research (DDD + AOIF + Hypothesis)
 
-- ✅ **ANF** (OPP-MB-ANF): score=66.67, class=?
-- ✅ **ARM** (OPP-20261023-016): score=59, class=?
-- ✅ **ASR** (OPP-20261023-017): score=59, class=?
-- ✅ **AVY** (OPP-20261023-020): score=62, class=?
-- ✅ **AVY** (OPP-MB-AVY): score=48, class=?
-- ✅ **AXP** (OPP-20261023-019): score=57, class=?
+- ✅ **AZN** (OPP-20261023-021): score=78, class=?
+- ✅ **AZN** (OPP-MULTIBAGGERS-AZN-0001): score=48, class=?
+- ✅ **B** (OPP-20261023-022): score=55, class=?
+- ✅ **BB** (OPP-20261023-023): score=54, class=?
+- ✅ **BHP** (OPP-20261023-024): score=55, class=?
+- ✅ **BHP** (OPP-MB-BHP): score=66.92, class=?
+- ✅ **BIIB** (OPP-20261023-025): score=56, class=?
 
 ### STEP 3-7 - Assessment Pipeline
 
-- ⚠️ **ANF**
-  - Opp: [OPP-MB-ANF]
-  - Conviction: 59/100 | Rec: BLOCKED
-  - Scores: Business: 60 | Valuation: 60 | Recovery: 54 | Risk: 70 | Portfolio: 50
+- ⚠️ **AZN**
+  - Opp: [OPP-20261023-021]
+  - Conviction: 58/100 | Rec: BLOCKED
+  - Scores: Business: 63 | Valuation: 50 | Recovery: 56 | Risk: 70 | Portfolio: 50
   - Rules BLOCKED:
-    - 🚫 RULE-001: Business quality: 60/70
-    - 🚫 RULE-005: Conviction: 59/65
-    - 🚫 RULE-008: B/R 1.1:1 ❌ (Bull +15.0% / Bear -13.8%)
-- ⚠️ **ARM**
-  - Opp: [OPP-20261023-016]
-  - Conviction: 60/100 | Rec: BLOCKED
-  - Scores: Business: 62 | Valuation: 50 | Recovery: 58 | Risk: 80 | Portfolio: 50
+    - 🚫 RULE-001: Business quality: 63/70
+    - 🚫 RULE-005: Conviction: 58/65
+    - 🚫 RULE-008: B/R 2.5:1 ❌ (Bull +32.3% / Bear -12.9%)
+- ⚠️ **AZN**
+  - Opp: [OPP-MULTIBAGGERS-AZN-0001]
+  - Conviction: 57/100 | Rec: BLOCKED
+  - Scores: Business: 63 | Valuation: 50 | Recovery: 50 | Risk: 70 | Portfolio: 50
   - Rules BLOCKED:
-    - 🚫 RULE-001: Business quality: 62/70
-    - 🚫 RULE-005: Conviction: 60/65
-- ⚠️ **ASR**
-  - Opp: [OPP-20261023-017]
-  - Conviction: 63/100 | Rec: BLOCKED
-  - Scores: Business: 67 | Valuation: 60 | Recovery: 56 | Risk: 80 | Portfolio: 50
-  - Rules BLOCKED:
-    - 🚫 RULE-001: Business quality: 67/70
-    - 🚫 RULE-005: Conviction: 63/65
-- ⚠️ **AVY**
-  - Opp: [OPP-20261023-020]
-  - Conviction: 60/100 | Rec: BLOCKED
-  - Scores: Business: 55 | Valuation: 60 | Recovery: 56 | Risk: 80 | Portfolio: 50
-  - Rules BLOCKED:
-    - 🚫 RULE-001: Business quality: 55/70
-    - 🚫 RULE-005: Conviction: 60/65
-- ⚠️ **AVY**
-  - Opp: [OPP-MB-AVY]
-  - Conviction: 59/100 | Rec: BLOCKED
-  - Scores: Business: 55 | Valuation: 60 | Recovery: 54 | Risk: 80 | Portfolio: 50
-  - Rules BLOCKED:
-    - 🚫 RULE-001: Business quality: 55/70
-    - 🚫 RULE-005: Conviction: 59/65
-- ⚠️ **AXP**
-  - Opp: [OPP-20261023-019]
-  - Conviction: 61/100 | Rec: BLOCKED
-  - Scores: Business: 58 | Valuation: 60 | Recovery: 58 | Risk: 80 | Portfolio: 50
+    - 🚫 RULE-001: Business quality: 63/70
+    - 🚫 RULE-005: Conviction: 57/65
+    - 🚫 RULE-008: B/R 2.5:1 ❌ (Bull +32.3% / Bear -12.9%)
+- ⚠️ **B**
+  - Opp: [OPP-20261023-022]
+  - Conviction: 67/100 | Rec: WAIT
+  - Scores: Business: 76 | Valuation: 60 | Recovery: 59 | Risk: 80 | Portfolio: 50
+- ⚠️ **BB**
+  - Opp: [OPP-20261023-023]
+  - Conviction: 58/100 | Rec: BLOCKED
+  - Scores: Business: 58 | Valuation: 50 | Recovery: 56 | Risk: 80 | Portfolio: 50
   - Rules BLOCKED:
     - 🚫 RULE-001: Business quality: 58/70
-    - 🚫 RULE-005: Conviction: 61/65
-    - 🚫 RULE-008: Asimetría provisional; autorización bloqueada: Bear debe mostrar downside y Bull upside frente al precio actual
+    - 🚫 RULE-005: Conviction: 58/65
+    - 🚫 RULE-008: B/R 0.9:1 ❌ (Bull +29.5% / Bear -34.3%)
+- ⚠️ **BHP**
+  - Opp: [OPP-20261023-024]
+  - Conviction: 64/100 | Rec: BLOCKED
+  - Scores: Business: 68 | Valuation: 60 | Recovery: 64 | Risk: 70 | Portfolio: 50
+  - Rules BLOCKED:
+    - 🚫 RULE-001: Business quality: 68/70
+    - 🚫 RULE-005: Conviction: 64/65
+    - 🚫 RULE-008: B/R 2.5:1 ❌ (Bull +23.1% / Bear -9.4%)
+- ⚠️ **BHP**
+  - Opp: [OPP-MB-BHP]
+  - Conviction: 62/100 | Rec: BLOCKED
+  - Scores: Business: 68 | Valuation: 60 | Recovery: 54 | Risk: 70 | Portfolio: 50
+  - Rules BLOCKED:
+    - 🚫 RULE-001: Business quality: 68/70
+    - 🚫 RULE-005: Conviction: 62/65
+    - 🚫 RULE-008: B/R 2.5:1 ❌ (Bull +23.1% / Bear -9.4%)
+- ⚠️ **BIIB**
+  - Opp: [OPP-20261023-025]
+  - Conviction: 58/100 | Rec: BLOCKED
+  - Scores: Business: 54 | Valuation: 60 | Recovery: 58 | Risk: 70 | Portfolio: 50
+  - Rules BLOCKED:
+    - 🚫 RULE-001: Business quality: 54/70
+    - 🚫 RULE-005: Conviction: 58/65
+    - 🚫 RULE-008: B/R 1.2:1 ❌ (Bull +36.9% / Bear -31.5%)
 
 ---
 

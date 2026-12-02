@@ -1,69 +1,132 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - La oportunidad se clasifica principalmente como cíclica por la exposición económica
-    inherente a commodities; la entrada no incluye datos operativos por producto que
-    permitan cuantificar esa sensibilidad.
-  - 'La cotización inferior al consenso no prueba infravaloración: los objetivos son
-    referencias de analistas y no una valoración independiente.'
-  - Los activos de escala, diversificación y posibles ventajas de costo podrían sostener
-    una ventaja competitiva, pero su magnitud y duración no se verifican con la evidencia
-    recibida.
-  - La generación de caja reportada es una señal financiera favorable, pero no basta
-    para determinar solvencia, calidad del FCF o resiliencia de ciclo.
-  - Las probabilidades asignadas a catalizadores son estimaciones analíticas no calibradas
-    y no deben interpretarse como pronósticos estadísticos.
-  - 'La observación fcf seleccionada de stockanalysis.com reporta 11,520,000,000,
-    unidad provider_financial_currency, período TTM terminado el 2026-06-30; URL:
-    https://stockanalysis.com/stocks/BHP/statistics/.'
-  - 'La observación operating_margin_pct seleccionada de stockanalysis.com reporta
-    42.1 percentage_points, período TTM terminado el 2026-06-30; URL: https://stockanalysis.com/stocks/BHP/statistics/.'
-  - 'La cotización aportada por yfinance es USD 68.95500183105469, con fecha 2026-11-19;
-    URL: https://finance.yahoo.com/quote/BHP/.'
-  - 'El consenso aportado tiene moneda USD, mínimo 67, media y mediana 79.36 y máximo
-    96, observado el 2026-11-20; fuentes: https://stockanalysis.com/stocks/bhp/forecast/
-    y https://finance.yahoo.com/quote/BHP/.'
+  - La clasificación como compañía cíclica se deriva del modelo de negocio minero
+    descrito y de la exposición económica general a commodities; la evidencia recibida
+    no cuantifica sensibilidades.
+  - Stock Analysis reporta FCF TTM de USD 11.520 millones, margen operativo TTM de
+    42,1% y crecimiento de ingresos TTM de 8,84%, con período terminado el 2026-06-30.
+    Se tratan como observaciones de proveedor, no como cifras verificadas con estados
+    financieros primarios.
+  - La cotización observada al 2026-12-01 es USD 73,94; el consenso observado al 2026-12-02
+    es USD 76,58, con rango de USD 67 a USD 91. Comparar esos datos no establece valor
+    intrínseco.
+  - Los riesgos sectoriales y la valoración provisional expresados en el análisis
+    son inferencias que requieren diligencia documental y operativa.
   preguntas_abiertas:
-  - ¿Cuál es la deuda neta, calendario de vencimientos, liquidez disponible y cobertura
-    de intereses, usando los estados financieros primarios más recientes?
-  - ¿Cuáles son los costos unitarios, volúmenes, reservas, vida útil y sensibilidad
-    de valor por activo y commodity?
-  - ¿Qué supuestos de precios, producción, costos y tipo de cambio explican los objetivos
-    de analistas y el consenso?
-  - ¿Qué proyectos están aprobados o en construcción, con qué capex, cronograma, producción
-    esperada y retornos?
-  - ¿Cómo se compara el FCF reportado con el histórico y qué partidas de capital de
-    trabajo, inversión y desinversiones lo afectan?
-  - ¿Qué riesgos materiales de seguridad, ambientales, agua, cierre, litigios, permisos
-    y comunidades afectan los activos?
-  - ¿Cuál es el historial reciente de asignación de capital, adquisiciones, recompras,
-    dividendos y remuneración ejecutiva?
-catalizadores_previos: &id001 []
+  - ¿Qué muestran los estados financieros auditados y el informe anual más recientes
+    sobre deuda, liquidez, capex, dividendos y flujo de caja por segmento?
+  - ¿Cuáles son las sensibilidades de EBITDA y FCF a precios de mineral de hierro,
+    cobre, carbón, tipos de cambio, energía y costos laborales?
+  - ¿Qué activos explican la mayor parte de producción, reservas, margen y valor;
+    cuáles son sus costos en la curva global?
+  - ¿Qué proyectos de cobre y potasa están aprobados, en qué etapa, con qué capex,
+    calendario, riesgos y retornos esperados?
+  - ¿Qué datos verificables existen sobre gestión, remuneración, disciplina de capital
+    y desempeño de inversiones anteriores?
+  - ¿Qué obligaciones, litigios, incidentes, permisos, riesgos de relaves, agua, emisiones
+    y relaciones comunitarias son materiales por activo?
+  - ¿Qué supuestos de precio, beneficios y período sustentan los objetivos de analistas
+    y sus fechas de publicación?
+catalizadores_previos: &id001
+- descripcion: Resultados y guía que confirmen resiliencia de caja y costos en condiciones
+    de mercado menos favorables.
+  generated_at: '2026-11-20T08:00:46.577562-03:00'
+  horizonte: medio
+  impacto: medio
+  nivel_confianza: bajo
+  opp_id: OPP-20261023-024
+  probabilidad_anterior: 50
+- descripcion: Ejecución de proyectos de crecimiento con producción y retornos demostrables,
+    especialmente en cobre o potasa.
+  generated_at: '2026-11-20T08:00:46.577562-03:00'
+  horizonte: largo
+  impacto: alto
+  nivel_confianza: bajo
+  opp_id: OPP-20261023-024
+  probabilidad_anterior: 40
+- descripcion: Recuperación de precios del cobre y del hierro.
+  generated_at: '2026-11-21T14:36:04.983592-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-BHP
+  probabilidad_anterior: null
+- descripcion: Expansión de la división de cobre y potasio.
+  generated_at: '2026-11-21T14:36:04.983592-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-BHP
+  probabilidad_anterior: null
+- descripcion: Mejora en la eficiencia operativa que mantenga márgenes altos.
+  generated_at: '2026-11-21T14:36:04.983592-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-BHP
+  probabilidad_anterior: null
 clasificacion_oportunidad:
   categoria: ciclica
-  categorias_descartadas: 'Deep value no queda demostrada: faltan valoración relativa
-    completa, balance verificable y análisis de activos. Quality at fair price y compounder
-    no son la categoría principal porque la evidencia aportada no permite concluir
-    que la calidad y durabilidad del negocio compensen el ciclo a la cotización actual.
-    Compounder castigado requeriría evidencia de calidad excepcional temporalmente
-    descontada; no está establecida. Turnaround, special situation, distressed, hype
-    y value trap tampoco están sustentadas por los datos suministrados.'
-  justificacion: BHP es una minera diversificada cuyos ingresos y generación de caja
-    dependen materialmente de precios de commodities, volúmenes, costos y ciclos de
-    inversión globales. La observación financiera disponible muestra FCF TTM de USD
-    11.52 mil millones y margen operativo TTM de 42.1%, pero esos datos no eliminan
-    la exposición cíclica ni bastan para determinar un valor intrínseco. La clasificación
-    describe principalmente la naturaleza económica del negocio, no una recomendación
-    de compra.
-comparativa_catalizadores: []
+  categorias_descartadas: 'Deep Value se descarta porque los datos entregados no permiten
+    demostrar descuento sobre activos o múltiplos intrínsecos; Quality at Fair Price
+    y Compounder se descartan porque faltan pruebas primarias suficientes para valorar
+    la durabilidad del moat y la estabilidad de retornos a través del ciclo. Compounder
+    castigado no queda demostrado: no hay evidencia de que la cotización actual refleje
+    una dislocación temporal. Turnaround, Special Situation, Distressed, Hype y Value
+    Trap tampoco se acreditan con la información aportada.'
+  justificacion: BHP es una minera diversificada, pero la generación de valor y la
+    caja dependen de manera importante de precios de commodities, costos, volúmenes
+    y ejecución de proyectos. La diversificación entre minerales puede amortiguar
+    ciclos individuales, pero no elimina la exposición al ciclo de recursos naturales.
+    La evidencia disponible aquí no basta para sostener una valoración independiente
+    del negocio.
+comparativa_catalizadores:
+- delta_pct: 0
+  descripcion: Resultados y guía que confirmen resiliencia de caja y costos en condiciones
+    de mercado menos favorables.
+  estado: vigente
+  nota_comparacion: No se aportó evidencia nueva para verificar cumplimiento, fracaso
+    o cambio de probabilidad; se mantiene la estimación anterior.
+  probabilidad_actual: 50
+  probabilidad_anterior: 50
+- delta_pct: 0
+  descripcion: Ejecución de proyectos de crecimiento con producción y retornos demostrables,
+    especialmente en cobre o potasa.
+  estado: vigente
+  nota_comparacion: No se aportó evidencia nueva de producción, retornos ni hitos
+    de proyectos; se mantiene la estimación anterior.
+  probabilidad_actual: 40
+  probabilidad_anterior: 40
+- delta_pct: null
+  descripcion: Recuperación de precios del cobre y del hierro.
+  estado: vigente
+  nota_comparacion: La probabilidad anterior no fue informada y no se proporcionaron
+    series de precios que permitan confirmar recuperación.
+  probabilidad_actual: 50
+  probabilidad_anterior: null
+- delta_pct: null
+  descripcion: Expansión de la división de cobre y potasa.
+  estado: vigente
+  nota_comparacion: La probabilidad anterior no fue informada y no se proporcionaron
+    datos nuevos que verifiquen expansión o contribución económica.
+  probabilidad_actual: 40
+  probabilidad_anterior: null
+- delta_pct: null
+  descripcion: Mejora en la eficiencia operativa que mantenga márgenes altos.
+  estado: vigente
+  nota_comparacion: La probabilidad anterior no fue informada; el margen reportado
+    no demuestra por sí solo una mejora de eficiencia.
+  probabilidad_actual: 40
+  probabilidad_anterior: null
 dominio_business_quality:
-  analisis: La escala, la diversificación de commodities y la operación de activos
-    mineros pueden ofrecer ventajas de costo, capacidades técnicas y acceso a mercados;
-    son inferencias generales sobre el modelo, no conclusiones verificadas con evidencia
-    operativa de esta entrada. La diversificación no elimina la exposición común al
-    ciclo de materias primas, riesgos de ejecución ni concentración de activos. No
-    se dispone aquí de costos por activo, reservas, participación de mercado, vida
-    de mina o retorno sobre capital para comprobar la fortaleza y duración del moat.
+  analisis: La escala, cartera de activos y diversificación por commodities son atributos
+    potencialmente favorables para competir y amortiguar shocks específicos. Sin embargo,
+    las materias primas son mayormente productos sujetos a precios de mercado, por
+    lo que la diferenciación y el poder de fijación de precios son limitados. La durabilidad
+    del moat depende de calidad de activos, costos relativos, infraestructura, permisos
+    y disciplina de capital; no se aportaron datos primarios suficientes para verificarlos.
+    La calificación es una inferencia, no una conclusión basada en revisión de activos.
   rating: buena
 dominio_catalizadores:
 - descripcion: Resultados y guía que confirmen resiliencia de caja y costos en condiciones
@@ -78,96 +141,107 @@ dominio_catalizadores:
   impacto: alto
   nivel_confianza: bajo
   probabilidad_pct: 40
+- descripcion: Recuperación de precios del cobre y del hierro que eleve ingresos y
+    caja.
+  horizonte: medio
+  impacto: alto
+  nivel_confianza: bajo
+  probabilidad_pct: 50
+- descripcion: Expansión de la división de cobre y potasa con aportación verificable
+    de producción y retornos.
+  horizonte: largo
+  impacto: alto
+  nivel_confianza: bajo
+  probabilidad_pct: 40
+- descripcion: Mejora de eficiencia operativa que sostenga márgenes a través del ciclo.
+  horizonte: medio
+  impacto: medio
+  nivel_confianza: bajo
+  probabilidad_pct: 40
 dominio_esg_supply_chain:
-  analisis: La actividad minera suele estar expuesta a riesgos ambientales, agua,
-    emisiones, seguridad laboral, relaciones comunitarias, permisos y continuidad
-    logística. La huella y el riesgo específico de BHP por activo, jurisdicción y
-    proveedor no están documentados en la evidencia recibida. Se requiere revisar
-    divulgaciones primarias, incidentes, obligaciones de cierre, compromisos de emisiones
-    y dependencias de energía, agua, transporte y equipos.
-  rating: medio_riesgo
+  analisis: La minería suele estar expuesta a riesgos materiales de permisos, uso
+    de agua y energía, emisiones, relaves, seguridad, comunidades, derechos indígenas,
+    rehabilitación y litigios. Estos son riesgos sectoriales a investigar, no incidentes
+    específicos verificados de BHP en la evidencia recibida. La exposición concreta
+    por activo, proveedor, jurisdicción y obligación ambiental requiere revisión de
+    informes corporativos, regulatorios y de terceros.
+  rating: alto_riesgo
 dominio_financial_health:
-  analisis: 'La observación seleccionada de stockanalysis.com reporta FCF TTM de 11,520,000,000
-    en moneda financiera del proveedor para el período terminado el 2026-06-30; la
-    entrada general identifica USD como moneda. También reporta margen operativo TTM
-    de 42.1 puntos porcentuales para ese período. Son señales de generación de caja
-    y rentabilidad, pero no bastan para juzgar solvencia: no se aportan en las observaciones
-    seleccionadas deuda neta, vencimientos, liquidez, cobertura de intereses ni historial
-    comparable. El FCF reportado no se caracteriza como ajustado.'
+  analisis: La observación de Stock Analysis reporta FCF TTM de USD 11.520 millones
+    al período terminado el 2026-06-30. También reporta margen operativo TTM de 42,1%
+    y crecimiento de ingresos TTM de 8,84% para el mismo período. Son datos de proveedor
+    y de fuente única en las observaciones seleccionadas; no se debe interpretar el
+    FCF como ajustado ni inferir solvencia, deuda neta o cobertura sin datos de balance
+    y definiciones comparables. No hay evidencia suficiente para calificar el balance
+    como fuerte.
   rating: adecuada
 dominio_growth:
-  analisis: La exposición a cobre y el desarrollo de potasa podrían ofrecer crecimiento
-    estructural, mientras que los volúmenes y precios de mineral de hierro y carbón
-    metalúrgico pueden ser más cíclicos. Son consideraciones de negocio a investigar,
-    no hechos nuevos verificados en los datos aportados. No hay calendario de proyectos,
-    inversión comprometida, producción esperada ni retorno incremental que permita
-    cuantificar visibilidad o crecimiento.
+  analisis: El crecimiento potencial podría provenir de cobre, potasa, expansiones
+    orgánicas y mejoras operativas; estos elementos aparecen como oportunidades históricas,
+    no como proyectos cuya ejecución o retorno hayan sido verificados en esta entrada.
+    La observación disponible reporta crecimiento de ingresos TTM de 8,84% al período
+    terminado el 2026-06-30, pero no permite atribuirlo a volúmenes, precios o adquisiciones
+    ni extrapolarlo.
   rating: moderado
 dominio_management:
-  analisis: La información entregada no permite valorar de forma sustentada la asignación
-    de capital, remuneración, alineación accionarial, historial de adquisiciones o
-    cumplimiento de compromisos. La calificación refleja insuficiencia de evidencia
-    para atribuir una valoración alta o baja al equipo directivo, no una afirmación
-    de mal desempeño.
+  analisis: No se aportan informes de remuneración, decisiones de asignación de capital,
+    historial de adquisiciones, retornos sobre capital por proyecto ni evaluación
+    primaria de objetivos de gestión. Por tanto, no es posible acreditar ni refutar
+    la calidad de la dirección. La calificación refleja insuficiencia de evidencia,
+    no una afirmación de desempeño deficiente.
   rating: regular
 dominio_riesgos:
 - impacto: alto
   probabilidad: alta
-  riesgo: Caída de precios de commodities que reduzca márgenes, caja y valor económico
-    de reservas.
+  riesgo: Caída de precios de commodities o deterioro de la demanda, con presión sobre
+    ingresos, márgenes y caja.
 - impacto: alto
   probabilidad: media
-  riesgo: Retrasos, sobrecostos o menor productividad en proyectos y operaciones mineras.
-- impacto: alto
-  probabilidad: media
-  riesgo: Interrupciones por permisos, seguridad, agua, infraestructura, clima o relaciones
-    comunitarias.
+  riesgo: Sobrecostos, demoras o menor producción/retorno en proyectos de crecimiento.
 - impacto: medio
   probabilidad: media
-  riesgo: Cambios regulatorios, fiscales o ambientales que eleven costos o limiten
-    producción.
+  riesgo: Aumento de costos operativos, laborales, energéticos o de insumos que deteriore
+    la posición de costos.
 - impacto: alto
   probabilidad: media
-  riesgo: Asignación de capital deficiente en adquisiciones o proyectos de larga duración.
-- impacto: medio
-  probabilidad: alta
-  riesgo: Valoración dependiente de referencias de analistas no verificadas como estimaciones
-    independientes.
+  riesgo: Permisos, regulación ambiental, obligaciones de cierre, seguridad, relaves
+    o conflicto con comunidades que interrumpan operaciones o eleven pasivos.
+- impacto: alto
+  probabilidad: media
+  riesgo: Concentración de valor económico en activos, jurisdicciones o minerales
+    específicos pese a la diversificación corporativa.
 error_mercado:
   catalizador_cambio:
-    descripcion: Resultados y guía operativa que permitan observar si la generación
-      de caja y los márgenes se sostienen a través de condiciones menos favorables
-      de precios, junto con avances verificables de proyectos de crecimiento. No se
-      aportó un calendario ni evidencia primaria de eventos específicos.
+    descripcion: Resultados y guía corporativa que demuestren resiliencia de caja
+      y costos ante condiciones menos favorables, acompañados de evidencia de producción
+      y retornos de proyectos de cobre o potasa. No se ha verificado aquí una fecha
+      concreta ni un evento corporativo próximo.
     horizonte: medio
     impacto: medio
     probabilidad_pct: 50
   conclusion_error_valoracion: INCIERTO
-  consenso_actual: La cotización observada es USD 68.955 al 2026-11-19. El consenso
-    de objetivos observado al 2026-11-20 es USD 79.36, con rango USD 67-96. Esto indica
-    una referencia media superior a la cotización, pero los objetivos de analistas
-    no son una valoración independiente ni garantizan convergencia. No se proporcionan
-    múltiplos actuales suficientes para identificar con rigor qué escenario implícito
-    reflejan.
-  hipotesis_contraria: 'El mercado podría estar descontando una normalización o debilidad
-    de commodities y la sensibilidad de beneficios a esa normalización. En sentido
-    contrario, podría estar infravalorando la capacidad de activos de bajo costo y
-    la opcionalidad de crecimiento de cobre y potasa. Ambas son hipótesis, no hechos
-    verificados en la evidencia recibida. El segundo nivel es que el consenso puede
-    ser razonable si los márgenes actuales dependen de precios cíclicos elevados:
-    una empresa excelente no necesariamente es una inversión atractiva a cualquier
-    precio.'
-  razonamiento: El precio está por debajo de la media y mediana del consenso aportado,
-    pero dentro del rango observado. Sin datos suficientes sobre múltiplos, balance,
-    valor de activos, supuestos de precios de commodities y estimaciones operativas,
-    la diferencia no prueba un error de mercado explotable. La evidencia disponible
-    tampoco permite confirmar que el precio descuente un escenario excesivamente pesimista.
-generated_at: '2026-11-20T08:00:46.577562-03:00'
+  consenso_actual: La cotización observada es USD 73,94 al 2026-12-01. El consenso
+    de objetivos reportado al 2026-12-02 es USD 76,58, con rango USD 67-91. El precio
+    está por debajo del promedio del consenso, pero dentro del rango. No se proporcionan
+    múltiplos actuales completos ni precios de commodities, por lo que no es posible
+    inferir con rigor qué escenario operativo descuentan los múltiplos.
+  hipotesis_contraria: Una posible discrepancia sería que el mercado extrapole demasiado
+    la debilidad cíclica o, en sentido opuesto, que el consenso subestime la persistencia
+    de precios y costos desfavorables. También podría infravalorar el valor de una
+    cartera diversificada y de proyectos de crecimiento, o sobrevalorar su capacidad
+    para compensar la volatilidad de commodities. Son hipótesis, no hechos verificados
+    en este expediente.
+  razonamiento: La cotización está dentro del rango de objetivos observado y cerca
+    del consenso, lo cual no demuestra por sí mismo un error de precio. La referencia
+    de consenso no es una valoración independiente y no se dispone de múltiplos, estados
+    financieros primarios ni supuestos del mercado para identificar con confianza
+    una asimetría. La conclusión es incierta, no una señal de descuento confirmado.
+generated_at: '2026-12-02T07:18:34.246795-03:00'
 integridad_tesis:
   flags: []
-  reason: No se aportó evidencia que demuestre la vulneración de alguna de las categorías
-    de integridad. La falta de información verificable sobre ciertos riesgos no equivale
-    a evidencia de que la tesis esté rota.
+  reason: No se recibió evidencia verificable que active alguna de las nueve categorías
+    de ruptura de tesis. La ausencia de evidencia no equivale a demostrar que esos
+    riesgos no existan.
   thesis_active: true
 opinion_valoracion: justo
 opp_id: OPP-20261023-024
@@ -188,16 +262,16 @@ prompt_inputs:
   insider_ownership: 0
   name: BHP Group Limited
   operating_margin: 42.1
-  pe_ratio: 18.5
+  pe_ratio: 20.0
   products: ''
   revenue: 58760000000.0
   revenue_growth: 8.84
-  roic: 21.72
+  roic: 21.77
   sector: Basic Materials
   ticker: BHP
 ratios_investigados: []
 research_input_snapshot:
-  analysis_as_of_date: '2026-11-20'
+  analysis_as_of_date: '2026-12-02'
   business_model: 'BHP Group Limited operates as a resources company in Australia,
     Europe, China, Japan, India, South Korea, rest of Asia, North America, and South
     America. The company operates through three segments: Copper, Iron Ore, and Coal.
@@ -210,13 +284,437 @@ research_input_snapshot:
     in Melbourne, Australia.'
   capital_allocation: N/A
   ceo_tenure: 0
-  current_price: 68.95500183105469
-  current_price_as_of_date: '2026-11-19'
+  current_price: 73.94000244140625
+  current_price_as_of_date: '2026-12-01'
   current_price_source: yfinance
   debt_maturity_profile: N/A
   debt_to_equity: 0.5
   excess_return_roic_wacc: null
-  existing_wiki: ''
+  existing_wiki: '# BHP Group Limited (BHP)
+
+
+    > **Estado de la evidencia:** Esta entrada resume los datos proporcionados por
+    los análisis DDD y AOIF. No se aportaron informes corporativos, estados financieros
+    ni fuentes primarias que permitan verificar de forma independiente la mayoría
+    de las métricas. Se distinguen los datos reportados, las inferencias analíticas
+    y los aspectos pendientes de investigación. La única fuente enlazada para métricas
+    financieras es [Stock Analysis: estadísticas de BHP](https://stockanalysis.com/stocks/BHP/statistics/).
+
+
+    ## 1. Visión General de la Compañía
+
+
+    BHP es una compañía minera diversificada que explora y desarrolla yacimientos,
+    extrae y procesa materias primas, y comercializa su producción. Los productos
+    identificados en el análisis son cobre y mineral de hierro. Entre sus clientes
+    se encuentran fabricantes de acero, empresas siderúrgicas, fundiciones y compañías
+    de procesamiento de metales.
+
+
+    La cadena de valor descrita incluye exploración y evaluación de yacimientos, desarrollo
+    de proyectos e infraestructura, extracción, procesamiento y, en ciertos casos,
+    fundición y refinación. La actividad requiere capital e infraestructura y está
+    expuesta a los ciclos de demanda industrial y a los precios de las materias primas.
+    El análisis señala que China y otros mercados asiáticos son relevantes para la
+    demanda de acero y minerales, pero no aporta un desglose geográfico de ingresos
+    o producción.
+
+
+    **Alcance de la información:** No se suministraron datos verificables sobre la
+    distribución de ingresos por producto o país, la producción por activo, ni la
+    contribución de cada división.
+
+
+    ## 2. Modelo de Negocio y Posición Competitiva
+
+
+    ### Drivers de ingresos
+
+
+    Los ingresos dependen principalmente de:
+
+
+    - Los precios de venta del cobre, el mineral de hierro y otros commodities.
+
+    - Los volúmenes producidos y vendidos.
+
+    - La demanda industrial, incluida la demanda de acero en China y otros mercados
+    asiáticos.
+
+    - Los costos operativos y la disponibilidad de infraestructura y capacidad productiva.
+
+
+    El análisis identifica la expansión de las divisiones de cobre y potasio como
+    posible catalizador, aunque no incluye cronogramas, inversión prevista ni volúmenes
+    incrementales.
+
+
+    ### Ventajas competitivas
+
+
+    AOIF caracteriza la posición competitiva de BHP como líder y su moat como amplio.
+    La justificación propuesta —que debe considerarse una evaluación analítica, no
+    una ventaja cuantificada con datos comparativos— incluye:
+
+
+    - Yacimientos de larga vida.
+
+    - Escala y experiencia operativa.
+
+    - Infraestructura integrada.
+
+    - Acceso a mercados globales.
+
+    - Barreras de entrada asociadas con la intensidad de capital y los largos plazos
+    de desarrollo minero.
+
+
+    Estas características podrían sostener costos competitivos y resiliencia operativa,
+    pero no se proporcionaron datos de costos unitarios, reservas, vida de minas o
+    comparación con pares para confirmarlo. Entre las compañías relacionadas del sector
+    están [[FCX]], [[SCCO]], [[NEM]] y [[AEM]]; la información disponible no contiene
+    una comparación directa de su posición competitiva con BHP.
+
+
+    ### Dinámica de la industria
+
+
+    La minería es intensiva en capital, cíclica y sensible a la demanda industrial.
+    Los proyectos requieren largos plazos, mientras que los ingresos pueden variar
+    significativamente con los precios de los commodities. La transición energética
+    se menciona como contexto favorable para la relevancia del cobre, pero no se aportan
+    estimaciones de demanda ni de exposición específica de BHP a ese crecimiento.
+
+
+    ## 3. Perfil Financiero
+
+
+    Las cifras siguientes son las reportadas por los análisis suministrados. Salvo
+    donde se indica una fuente, no se aportaron referencias verificables a estados
+    financieros ni detalles suficientes para establecer definiciones, períodos comparables
+    o cálculos independientes.
+
+
+    | Métrica | Valor reportado | Período / observación | Evidencia y limitaciones
+    |
+
+    |---|---:|---|---|
+
+    | Crecimiento de ingresos | 8,84% | Período no especificado | AOIF lo reporta;
+    no se proporcionó desglose ni referencia verificable. |
+
+    | CAGR de ingresos a 3 años | No disponible | Solicitado con fecha de cierre 2026-06-30
+    | DDD indica que no se calculó por falta de referencias explícitas a los inputs.
+    [Stock Analysis](https://stockanalysis.com/stocks/BHP/statistics/). |
+
+    | Margen operativo | 42,1% | Período no especificado | AOIF; sin fuente primaria
+    o definición del período. |
+
+    | Margen bruto | Superior al 85% | DDD lo describe como elevado; 86% se usa como
+    supuesto del escenario base | El 86% es una hipótesis de escenario, no una cifra
+    confirmada para un período concreto. |
+
+    | Crecimiento de FCF | 16,43% | TTM; fecha de referencia indicada: 2026-06-30
+    | Reportado, sin desglose anual. [Stock Analysis](https://stockanalysis.com/stocks/BHP/statistics/).
+    |
+
+    | FCF yield | 0 | Período no especificado | AOIF; no se aportó método de cálculo
+    ni explicación del valor. |
+
+    | ROIC | 21,72% | Período no especificado | AOIF; sin fuente verificable ni definición.
+    |
+
+    | P/E | 18,46 | Fecha de referencia no especificada | AOIF; no se aportó precio
+    de referencia ni período de beneficios. |
+
+    | EV/EBITDA | 6,33 | Fecha de referencia no especificada | AOIF; sin componentes
+    ni fuente verificable. |
+
+    | Cobertura de intereses | 0x | Fecha de referencia no especificada | DDD la identifica
+    como inferior al umbral de 2,0x. [Stock Analysis](https://stockanalysis.com/stocks/BHP/statistics/).
+    |
+
+    | Deuda neta | Tendencia creciente | Sin cifras ni período | Afirmación cualitativa
+    de DDD; no se aportó saldo ni relación con EBITDA. |
+
+
+    **Lectura financiera:** AOIF describe la tendencia financiera como estable y señala
+    márgenes y retornos sólidos. DDD, por su parte, destaca generación de FCF, pero
+    también cobertura de intereses insuficiente y deuda neta creciente. Esta tensión
+    no puede resolverse con los datos disponibles. La afirmación de “posición de liquidez
+    robusta” aparece en la tesis de DDD, pero no está respaldada por métricas de liquidez
+    en los inputs.
+
+
+    ## 4. Management y Gobierno Corporativo
+
+
+    AOIF evalúa la calidad del management como buena, la asignación de capital como
+    creadora de valor y el alineamiento de insiders como moderado. Estas son valoraciones
+    cualitativas del análisis, no conclusiones verificadas mediante datos sobre resultados
+    de proyectos, remuneración o transacciones de insiders.
+
+
+    No se suministraron nombres o trayectorias del equipo directivo, estructura de
+    incentivos, participación accionaria de insiders, composición e independencia
+    del consejo, comités, ni historial de gobierno corporativo. Por tanto, no es posible
+    evaluar esos aspectos de forma independiente.
+
+
+    ## 5. Tesis de Inversión
+
+
+    ### Caso alcista
+
+
+    La tesis favorable combina escala minera, activos de larga vida, exposición al
+    cobre y al mineral de hierro, márgenes reportados como elevados y generación positiva
+    de flujo de caja libre.
+
+
+    Elementos que podrían respaldarla:
+
+
+    1. **Generación de efectivo:** DDD reporta crecimiento del FCF de 16,43% TTM.
+    La cifra es reportada, no desglosada por año y atribuida a [Stock Analysis](https://stockanalysis.com/stocks/BHP/statistics/).
+
+    2. **Márgenes y retornos:** AOIF reporta margen operativo de 42,1% y ROIC de 21,72%,
+    aunque sin período ni fuente primaria verificable.
+
+    3. **Escala y activos:** AOIF atribuye la posición competitiva de BHP a yacimientos
+    de larga vida, escala, experiencia operativa e infraestructura integrada.
+
+    4. **Potencial de recuperación de commodities:** DDD plantea que una recuperación
+    sostenida del cobre y el hierro podría favorecer ingresos y márgenes.
+
+    5. **Expansión:** el desarrollo de las divisiones de cobre y potasio se identifica
+    como catalizador potencial, sin datos de cronograma o impacto cuantitativo.
+
+
+    ### Valoración de mercado reportada
+
+
+    A fecha de análisis **2026-11-21**, DDD indica un precio actual de **USD 68,16**
+    y un precio objetivo medio de consenso de **USD 79,36**. El rango citado va de
+    **USD 67** a **USD 96**. El análisis advierte que la posible subvaloración se
+    infiere de los objetivos de analistas y no de un modelo de valoración interno
+    verificable. El objetivo bajo está cerca del precio actual, mientras que el alto
+    refleja expectativas más optimistas sobre los precios de las materias primas.
+
+
+    ## 6. Riesgos y Contra-Tesis
+
+
+    ### Riesgos principales
+
+
+    | Riesgo | Evaluación reportada | Implicación posible |
+
+    |---|---|---|
+
+    | Caída de los precios del cobre, hierro u otros commodities | Impacto alto; probabilidad
+    alta según AOIF | Menores ingresos y márgenes; sensibilidad significativa del
+    FCF. |
+
+    | Desaceleración de China u otros mercados asiáticos | Impacto alto; probabilidad
+    media según AOIF | Menor demanda de acero y materias primas. |
+
+    | Cobertura de intereses insuficiente | 0x frente a umbral de 2,0x en DDD | Señal
+    de riesgo financiero que requiere verificación del cálculo y de sus inputs. |
+
+    | Deuda neta creciente | Afirmación cualitativa de DDD | Podría reducir flexibilidad
+    financiera, en especial durante una caída de precios. |
+
+    | Regulaciones ambientales restrictivas | Falsador identificado por DDD | Podrían
+    afectar permisos, costos, calendario o viabilidad de proyectos. |
+
+    | Intensidad de capital y riesgos operativos | Inferencia coherente con el modelo
+    minero descrito por AOIF | Retrasos o costos superiores podrían deteriorar retornos;
+    no se aportan datos específicos de BHP. |
+
+
+    ### Contra-tesis
+
+
+    La exposición a commodities puede limitar la capacidad de sostener márgenes y
+    flujo de caja a través del ciclo. La aparente oportunidad de valoración depende
+    de que los precios y la operación se mantengan favorables; el rango de objetivos
+    reportado es amplio y no sustituye una valoración independiente. La cobertura
+    de intereses de 0x y la deuda neta creciente, si se confirman bajo definiciones
+    comparables, contrarrestarían la lectura positiva basada en márgenes y FCF.
+
+
+    ### Triggers de falsación
+
+
+    DDD identifica como falsadores:
+
+
+    - Una caída prolongada de los precios del cobre.
+
+    - Regulaciones ambientales restrictivas.
+
+
+    En el escenario bajista, se añaden como condiciones que invalidarían ese escenario
+    una recuperación del cobre por encima de **USD 9.000 por tonelada** o un aumento
+    de **10% en la producción de cobre**. Son umbrales del análisis, no hechos observados.
+
+
+    ## 7. Catalizadores y Timeline
+
+
+    No se proporcionaron fechas confirmadas para anuncios corporativos, puesta en
+    marcha de proyectos o cambios de capacidad. El horizonte explícito del análisis
+    de escenarios va del **2026-11-21 al 2027-11-21**.
+
+
+    | Fecha / horizonte | Catalizador o evento a seguir | Impacto potencial |
+
+    |---|---|---|
+
+    | Sin fecha especificada | Recuperación sostenida de los precios del cobre y el
+    hierro | Podría elevar ingresos, márgenes y FCF; también reducir la brecha frente
+    al objetivo de consenso reportado. |
+
+    | Sin fecha especificada | Expansión de las divisiones de cobre y potasio | Podría
+    aumentar capacidad o diversificar la contribución de productos; faltan calendario
+    y cifras de producción. |
+
+    | 2026-11-21 a 2027-11-21 | Evolución de los precios de commodities y desempeño
+    frente a los escenarios | Determinaría si el caso se acerca al escenario bajista
+    o base. |
+
+    | Continuo | Demanda de acero en China y otros mercados asiáticos | Indicador
+    de demanda para mineral de hierro y otros insumos. |
+
+    | Continuo | Márgenes, FCF, deuda neta y cobertura de intereses | Permitiría comprobar
+    la resiliencia financiera y resolver la discrepancia entre la generación de efectivo
+    reportada y los indicadores de riesgo financiero. |
+
+
+    ## 8. Marco de Valoración
+
+
+    La minería es cíclica; por ello, una valoración útil debería combinar métricas
+    relativas con una estimación de flujos normalizados a través del ciclo. Los datos
+    disponibles no permiten construir una valoración intrínseca robusta.
+
+
+    ### Datos disponibles
+
+
+    - P/E reportado: **18,46**.
+
+    - EV/EBITDA reportado: **6,33**.
+
+    - FCF yield reportado: **0**, sin definición ni método de cálculo.
+
+    - Precio actual y objetivos de analistas reportados por DDD a 2026-11-21: **USD
+    68,16**, objetivo medio **USD 79,36**, rango **USD 67–96**.
+
+    - AOIF califica el margen de seguridad como **insuficiente** y afirma que no puede
+    estimar un valor intrínseco robusto con los datos suministrados.
+
+
+    ### Escenarios disponibles
+
+
+    | Escenario | Supuestos principales | Objetivo reportado | Limitaciones |
+
+    |---|---|---:|---|
+
+    | Bajista | Cobre cae 30% y hierro cae 20%; los precios reducen ingresos y márgenes
+    | USD 67 | No se aportan modelo financiero, probabilidades ni fuentes para los
+    supuestos. |
+
+    | Base | Cobre y hierro se mantienen alrededor de niveles actuales; margen bruto
+    cercano al 86% | USD 79,36 | El objetivo se describe como basado en consenso;
+    no se aportan cálculo ni fuentes de los supuestos. |
+
+
+    No se suministró un escenario alcista estructurado. El objetivo alto de USD 96
+    citado por DDD no viene acompañado de supuestos o metodología.
+
+
+    ### Sensibilidades que conviene modelar
+
+
+    Una investigación posterior debería estimar cómo cambian EBITDA, FCF, deuda neta
+    y valor por acción ante variaciones en:
+
+
+    - Precios del cobre y del mineral de hierro.
+
+    - Volúmenes producidos y costos unitarios.
+
+    - Inversión de capital y calendario de expansión.
+
+    - Tipo de cambio, impuestos y costos de cierre, si se obtienen datos verificables.
+
+    - Deuda neta, costo de financiación y cobertura de intereses.
+
+
+    ## 9. Preguntas Abiertas y Agenda de Investigación
+
+
+    1. **Estados financieros:** ¿Cuáles son los valores y períodos exactos detrás
+    del crecimiento de ingresos, margen operativo, margen bruto, ROIC y crecimiento
+    del FCF?
+
+    2. **Cobertura de intereses:** ¿Cómo se obtuvo el valor de 0x y qué período, definición
+    de intereses y medida de EBIT utiliza? ¿Es consistente con las demás métricas
+    financieras?
+
+    3. **Liquidez y deuda:** ¿Cuál es la caja, deuda bruta, deuda neta y deuda neta/EBITDA?
+    ¿Qué evidencia respalda la afirmación de liquidez robusta y la tendencia creciente
+    de deuda neta?
+
+    4. **FCF:** ¿Cuál es el FCF absoluto, su conversión desde beneficios y su evolución
+    anual? ¿Por qué se reporta un FCF yield de 0?
+
+    5. **Crecimiento:** ¿Cuál es el crecimiento de ingresos comparable a tres años?
+    DDD indica que el CAGR solicitado no está disponible por falta de referencias
+    explícitas a sus inputs.
+
+    6. **Segmentos y geografía:** ¿Qué proporción de ingresos, producción y beneficios
+    corresponde a cobre, hierro, potasio y otras actividades? ¿Cuál es la exposición
+    efectiva a China y otros mercados asiáticos?
+
+    7. **Activos y costos:** ¿Cuáles son los costos unitarios, vida de minas, reservas,
+    necesidades de mantenimiento y desempeño frente a competidores como [[FCX]], [[SCCO]],
+    [[NEM]] y [[AEM]]?
+
+    8. **Expansión:** ¿Qué proyectos de cobre y potasio están contemplados, con qué
+    inversión, calendario, capacidad incremental y retornos esperados?
+
+    9. **Management y gobierno:** ¿Quiénes integran el equipo directivo y el consejo?
+    ¿Qué incentivos, participación accionaria de insiders e indicadores de asignación
+    de capital sustentan la evaluación cualitativa de AOIF?
+
+    10. **Valoración:** ¿Qué precio y fecha sustentan el P/E y EV/EBITDA reportados?
+    ¿Cómo se construyeron los objetivos de USD 67 y USD 79,36, y qué supuestos sustentan
+    el objetivo alto de USD 96?
+
+    11. **Regulación y ambiente:** ¿Qué regulaciones concretas podrían afectar las
+    operaciones o proyectos y en qué jurisdicciones?
+
+    12. **Cadena de evidencia:** Obtener referencias primarias y fechas para verificar
+    las métricas financieras, los precios objetivo, los riesgos y los supuestos de
+    escenarios.
+
+
+    ---
+
+
+    ## Related Companies
+
+
+    - **Same Sector**: [[AEM|Agnico Eagle Mines Limited]], [[B|Barrick Mining Corporation]],
+    [[CDE|Coeur Mining, Inc.]], [[CX|CEMEX, S.A.B. de C.V.]], [[DD|DuPont de Nemours,
+    Inc.]], [[DOW|Dow Inc.]], [[ECL|Ecolab Inc.]], [[FCX|Freeport-McMoRan Inc.]],
+    [[GGB|Gerdau S.A.]], [[HL|Hecla Mining Company]], [[IFF|International Flavors
+    & Fragrances Inc.]], [[NEM|Newmont Corporation]], [[NUE|Nucor Corporation]], [[SCCO|Southern
+    Copper Corporation]], [[TX|Ternium S.A.]]'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": "USD", "field_sources":
     {"analyst_consensus": ["stockanalysis.com"], "asset_type": ["yfinance"], "avg_dollar_volume_usd":
@@ -262,14 +760,14 @@ research_input_snapshot:
     "total_debt_history": ["stockanalysis.com"], "url": ["stockanalysis.com"], "volume_avg":
     ["stockanalysis.com"], "volume_history": ["yfinance"]}, "observations": {"fcf":
     {"currency": null, "non_comparable_reason": null, "non_comparable_values": {},
-    "observed_at": "2026-11-01T10:17:07.466614+00:00", "period_end_date": "2026-06-30",
+    "observed_at": "2026-12-01T20:44:47.438102+00:00", "period_end_date": "2026-06-30",
     "period_status": "SINGLE_SOURCE", "period_type": "TTM", "provider_period_end_timestamp":
     null, "selected_source": "stockanalysis.com", "source_metadata": {"stockanalysis.com":
     {"currency": null, "period_end_date": "2026-06-30", "period_type": "TTM", "source_url":
     "https://stockanalysis.com/stocks/BHP/statistics/", "unit": "provider_financial_currency"}},
     "unit": "provider_financial_currency", "values": {"stockanalysis.com": 11520000000.0}},
     "operating_margin_pct": {"currency": null, "non_comparable_reason": "missing_period_unit_or_cutoff",
-    "non_comparable_values": {"yfinance": 43.34}, "observed_at": "2026-11-01T10:17:07.466614+00:00",
+    "non_comparable_values": {"yfinance": 42.099997}, "observed_at": "2026-12-01T20:44:47.438102+00:00",
     "period_end_date": "2026-06-30", "period_status": "SINGLE_SOURCE", "period_type":
     "TTM", "provider_period_end_timestamp": null, "selected_source": "stockanalysis.com",
     "source_metadata": {"stockanalysis.com": {"currency": null, "period_end_date":
@@ -278,14 +776,14 @@ research_input_snapshot:
     "2026-06-30", "period_type": "PROVIDER_REPORTED_UNSPECIFIED", "unit": "percentage_points"}},
     "unit": "percentage_points", "values": {"stockanalysis.com": 42.1}}, "revenue_growth_pct":
     {"currency": null, "non_comparable_reason": "missing_period_unit_or_cutoff", "non_comparable_values":
-    {"yfinance": 18.3}, "observed_at": "2026-11-01T10:17:07.466614+00:00", "period_end_date":
+    {"yfinance": 18.3}, "observed_at": "2026-12-01T20:44:47.438102+00:00", "period_end_date":
     "2026-06-30", "period_status": "SINGLE_SOURCE", "period_type": "TTM", "provider_period_end_timestamp":
     null, "selected_source": "stockanalysis.com", "source_metadata": {"stockanalysis.com":
     {"currency": null, "period_end_date": "2026-06-30", "period_type": "TTM", "source_url":
     "https://stockanalysis.com/stocks/bhp/financials/", "unit": "percentage_points"},
     "yfinance": {"currency": null, "period_end_date": "2026-06-30", "period_type":
     "PROVIDER_REPORTED_UNSPECIFIED", "unit": "percentage_points"}}, "unit": "percentage_points",
-    "values": {"stockanalysis.com": 8.84}}}, "observed_at": "2026-11-19T19:15:48.424667+00:00",
+    "values": {"stockanalysis.com": 8.84}}}, "observed_at": "2026-12-02T08:22:44.098875+00:00",
     "period_end": "2026-06-30", "sources_used": ["stockanalysis.com", "yfinance"]}'
   geography: ''
   insider_ownership: 0
@@ -305,16 +803,16 @@ research_input_snapshot:
     businesses; potash, nickel,'
   revenue: 58760000000.0
   revenue_growth: 8.84
-  roic: 21.72
+  roic: 21.77
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    96.0, "low": 67.0, "mean": 79.36, "median": 79.36, "observed_at": "2026-11-20T08:00:13.208005-03:00",
-    "sources": [{"as_of_date": "2026-11-20", "name": "stockanalysis", "observed_at":
-    "2026-11-20T08:00:13.208005-03:00", "observed_date": "2026-11-20", "target_price":
-    79.36, "url": "https://stockanalysis.com/stocks/bhp/forecast/"}, {"as_of_date":
-    "2026-11-20", "name": "yfinance", "observed_at": "2026-11-20T08:00:13.208005-03:00",
-    "observed_date": "2026-11-20", "target_price": 79.35714, "url": "https://finance.yahoo.com/quote/BHP/"}]},
-    "current_quote": {"as_of_date": "2026-11-19", "currency": "USD", "price": 68.95500183105469,
-    "sources": [{"as_of_date": "2026-11-19", "name": "yfinance", "url": "https://finance.yahoo.com/quote/BHP/"}]}}'
+    91.0, "low": 67.0, "mean": 76.58, "median": 76.58, "observed_at": "2026-12-02T07:18:05.453554-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T07:18:05.453554-03:00", "observed_date": "2026-12-02", "target_price":
+    76.58, "url": "https://stockanalysis.com/stocks/bhp/forecast/"}, {"as_of_date":
+    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T07:18:05.453554-03:00",
+    "observed_date": "2026-12-02", "target_price": 76.58333, "url": "https://finance.yahoo.com/quote/BHP/"}]},
+    "current_quote": {"as_of_date": "2026-12-01", "currency": "USD", "price": 73.94000244140625,
+    "sources": [{"as_of_date": "2026-12-01", "name": "yfinance", "url": "https://finance.yahoo.com/quote/BHP/"}]}}'
   sector: Basic Materials
   ticker: BHP
 research_trigger:
@@ -322,114 +820,102 @@ research_trigger:
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: 7d80c2c3b0c8999c7c41350577786304777428e752934f9d04240bd45d80500d
+    sha256: a22bff980eb6fb8e8e1e430bd83c7518f1565500e1b23f1648cb75b8b86f41cf
   strategy_id: COMPOUNDER
   strategy_version: positive_fundamentals_v1
   trigger_type: monthly
-  triggered_at: '2026-11-20T08:00:46.577562-03:00'
-resumen_ejecutivo: 'BHP presenta exposición a negocios de recursos naturales y, por
-  tanto, sensibilidad cíclica. La evidencia financiera disponible reporta FCF TTM
-  de USD 11.52 mil millones y margen operativo TTM de 42.1%, pero no ofrece una serie
-  histórica suficiente ni información completa de deuda, liquidez o valoración. La
-  cotización de USD 68.955 queda por debajo del objetivo medio observado de USD 79.36,
-  aunque dicho consenso es solo una referencia. La oportunidad es incierta: el descuento
-  aparente puede reflejar riesgo de ciclo y no necesariamente una ineficiencia. Se
-  requiere diligencia primaria sobre activos, costos, balance, asignación de capital,
-  proyectos y riesgos operativos.'
+  triggered_at: '2026-12-02T07:18:34.246795-03:00'
+resumen_ejecutivo: 'BHP se clasifica como una oportunidad cíclica. La compañía puede
+  ofrecer exposición diversificada a recursos, pero el valor depende de ciclos de
+  commodities y de ejecución operativa y de capital. La evidencia financiera disponible
+  es limitada: se reportan FCF TTM de USD 11.520 millones, margen operativo TTM de
+  42,1% y crecimiento de ingresos TTM de 8,84%, con fecha de período 2026-06-30 y
+  fuente Stock Analysis; no hay corroboración primaria en el expediente. La cotización
+  de USD 73,94 está dentro del rango de objetivos observado de USD 67-91 y por debajo
+  del consenso de USD 76,58. No puede afirmarse que exista un error de mercado aprovechable
+  sin diligencia adicional.'
 risk_flags: []
 scenario_analysis:
-  as_of_date: '2026-11-20'
+  as_of_date: '2026-12-02'
   currency: USD
-  horizon_date: '2027-11-20'
+  horizon_date: '2027-12-02'
   scenarios:
   - falsifiers:
-    - Una actualización verificable del consenso que retire o sustituya el límite
-      bajo de USD 67.
-    - Resultados operativos y financieros primarios que sustenten una valoración fuera
-      del rango observado.
+    - Revisión verificable al alza del rango de objetivos por mejoras operativas y
+      financieras sustentadas.
+    - Resultados y guía que demuestren resiliencia sostenida de caja y costos en condiciones
+      desfavorables.
     id: BEAR
     key_assumptions:
-    - El objetivo bajo de USD 67 continúa siendo una referencia pertinente al horizonte
-      indicado.
-    - La cotización y los objetivos están expresados en USD y son comparables en la
-      forma en que los presenta la evidencia suministrada.
-    - No se interpreta la diferencia entre la cotización del 2026-11-19 y el objetivo
-      observado del 2026-11-20 como retorno garantizado.
-    rationale: Ancla bajista correspondiente al mínimo observado del rango de objetivos
-      de analistas. No es una valoración independiente ni una previsión propia; refleja
-      únicamente el límite bajo del consenso disponible. El nivel queda cerca de la
-      cotización aportada, por lo que ilustra que el rango observado no implica necesariamente
-      una revalorización.
+    - La cotización converge al límite inferior del rango de objetivos observado.
+    - El mercado mantiene cautela sobre el ciclo de commodities o sobre la ejecución
+      de crecimiento.
+    rationale: Ancla conservadora en el objetivo bajo observado de analistas. No es
+      una valoración independiente ni una predicción; representa un caso de presión
+      sobre la acción dentro del rango disponible.
     sources:
-    - as_of_date: '2026-11-20'
-      name: stockanalysis
+    - as_of_date: '2026-12-02'
+      name: Stock Analysis, consenso de objetivos
       url: https://stockanalysis.com/stocks/bhp/forecast/
-    - as_of_date: '2026-11-19'
-      name: yfinance
+    - as_of_date: '2026-12-01'
+      name: yfinance, cotización
       url: https://finance.yahoo.com/quote/BHP/
     target_price: 67
   - falsifiers:
-    - Una actualización verificable del consenso que retire o sustituya el límite
-      alto de USD 96.
-    - Resultados, guía o datos primarios que contradigan los supuestos de negocio
-      subyacentes al extremo alto del consenso.
+    - Revisiones verificables a la baja de objetivos o perspectivas de beneficios.
+    - Deterioro observable de producción, costos, caja o cronogramas de proyectos.
     id: BULL
     key_assumptions:
-    - El objetivo alto observado de USD 96 continúa siendo una referencia pertinente
-      al horizonte indicado.
-    - La cotización y los objetivos están expresados en USD y son comparables en la
-      forma en que los presenta la evidencia suministrada.
-    - La referencia alcista no se presenta como resultado esperado ni lleva asociada
-      una probabilidad.
-    rationale: Ancla alcista correspondiente al máximo observado del rango de objetivos
-      de analistas. Es un límite de referencia del consenso, no una estimación independiente
-      ni una garantía. El caso requiere que el mercado acepte el extremo alto del
-      rango, pero la evidencia disponible no detalla los supuestos operativos que
-      lo fundamentan.
+    - La cotización converge al límite superior del rango de objetivos observado.
+    - La percepción del mercado mejora ante expectativas favorables de commodities
+      o evidencia de ejecución, sin asignar probabilidades.
+    rationale: Ancla favorable en el objetivo alto observado de analistas. No constituye
+      una valoración independiente ni implica que ese precio sea alcanzable; usa el
+      límite superior reportado sin extrapolar fuera del rango.
     sources:
-    - as_of_date: '2026-11-20'
-      name: stockanalysis
+    - as_of_date: '2026-12-02'
+      name: Stock Analysis, consenso de objetivos
       url: https://stockanalysis.com/stocks/bhp/forecast/
-    - as_of_date: '2026-11-19'
-      name: yfinance
+    - as_of_date: '2026-12-01'
+      name: yfinance, cotización
       url: https://finance.yahoo.com/quote/BHP/
-    target_price: 96
+    target_price: 91
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 57
+score_general: 55
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-11-20T08:00:13.208005-03:00'
+  calculado_at: '2026-12-02T07:18:05.453554-03:00'
   fuentes:
-    stockanalysis: 79.36
-    yfinance: 79.35714
-  mediana: 79.36
+    stockanalysis: 76.58
+    yfinance: 76.58333
+  mediana: 76.58
   n_fuentes: 2
-  promedio: 79.36
+  promedio: 76.58
   source_references:
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-11-20T08:00:13.208005-03:00'
-    observed_date: '2026-11-20'
-    target_price: 79.36
+    observed_at: '2026-12-02T07:18:05.453554-03:00'
+    observed_date: '2026-12-02'
+    target_price: 76.58
     url: https://stockanalysis.com/stocks/bhp/forecast/
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: yfinance
-    observed_at: '2026-11-20T08:00:13.208005-03:00'
-    observed_date: '2026-11-20'
-    target_price: 79.35714
+    observed_at: '2026-12-02T07:18:05.453554-03:00'
+    observed_date: '2026-12-02'
+    target_price: 76.58333
     url: https://finance.yahoo.com/quote/BHP/
-  target_high: 96.0
+  target_high: 91.0
   target_low: 67.0
-tesis_inversion: La tesis potencial es exposición a activos mineros de escala y generación
-  de caja, con opcionalidad en commodities vinculados a electrificación y fertilizantes.
-  La contrapartida es que el valor depende de precios cíclicos, ejecución, costos
-  y disciplina de capital. La cotización está por debajo del consenso observado, pero
-  la diferencia no constituye por sí sola un margen de seguridad demostrable. Con
-  la evidencia actual, la valoración se considera indeterminada y se clasifica como
-  justa de manera prudencial, no como estimación de valor intrínseco. La tesis requiere
-  validar costos por activo, reservas, balance y proyectos mediante fuentes primarias.
+tesis_inversion: La tesis potencial es exposición a una cartera minera de escala con
+  capacidad de generar caja en escenarios favorables de commodities, compensada por
+  volatilidad cíclica, riesgos de ejecución y obligaciones operativas y ESG. La cotización
+  observada se ubica dentro del rango de objetivos de analistas; esos objetivos no
+  prueban valor intrínseco ni una oportunidad. La valoración se considera provisionalmente
+  justa frente a la evidencia limitada, con convicción baja. El caso requiere verificar
+  estados financieros, deuda, costos por activo, reservas, retornos de proyectos y
+  sensibilidad a precios.
 ticker: BHP
 version: '3.0'

@@ -1,106 +1,119 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - La combinación de crecimiento de ingresos y descenso del FCF TTM frente a FY 2025
-    justifica investigar la conversión del crecimiento en caja, pero no determina
-    su causa.
-  - La cotización fue USD 176.05 al 2026-11-20, según yfinance.
-  - Ingresos, FCF, margen bruto, deuda y net cash tienen observaciones financieras
-    con período terminado el 2026-09-30 y URL de stockanalysis.
-  - El consenso de analistas reportó objetivos entre USD 158 y USD 240 al 2026-11-21.
+  - El crecimiento financiero reportado es favorable como observación histórica, pero
+    no basta para establecer crecimiento futuro, moat o retornos incrementales sobre
+    capital.
+  - El descenso comparativo publicado de FCF es una señal que requiere explicación
+    y seguimiento; no demuestra por sí solo deterioro estructural.
+  - 'El paquete reporta ingresos de USD 62.384 millones, FCF de USD 10.210 millones
+    y beneficio neto de USD 11.030 millones para TTM terminado el 2026-09-30; fuente:
+    https://stockanalysis.com/stocks/AZN/statistics/.'
+  - 'El precio fue USD 181.46 al 2026-12-01 según la cotización citada por yfinance:
+    https://finance.yahoo.com/quote/AZN/.'
+  - 'Los objetivos de analistas reportados al 2026-12-02 abarcan USD 158–240; fuente:
+    https://stockanalysis.com/stocks/azn/forecast/.'
   preguntas_abiertas:
-  - ¿Qué productos, mercados y lanzamientos explican el crecimiento y cuál es su penetración
-    frente al mercado direccionable?
-  - ¿Cuál es el retorno sobre capital y qué reinversión se requiere para sostener
-    el crecimiento?
-  - ¿Qué evidencia de pipeline, patentes, competencia y asignación de capital permite
-    evaluar la durabilidad de la ventaja?
+  - ¿Qué explican el descenso del FCF TTM y la diferencia entre los períodos comparados?
+  - ¿Qué productos, mercados, expiraciones de exclusividad y hitos de pipeline determinan
+    el crecimiento y su riesgo de erosión?
+  - ¿Cuáles son los retornos sobre capital, la reinversión, la dilución y la política
+    de asignación de capital en períodos comparables?
 catalizadores_previos: &id001
-- descripcion: Confirmación en resultados futuros de crecimiento de ingresos y márgenes,
-    acompañada de conversión en caja. No se proporcionan fechas de publicación ni
-    una guía corporativa verificable.
-  generated_at: '2026-11-19T23:05:21.093772-03:00'
-  horizonte: medio
-  impacto: medio
-  nivel_confianza: bajo
-  opp_id: OPP-20261023-021
-  probabilidad_anterior: 50
-- descripcion: Actualizaciones clínicas o regulatorias favorables en activos de la
-    cartera que se confirmen mediante fuentes primarias. No se identifican activos,
-    fechas o eventos concretos verificables en la información recibida.
-  generated_at: '2026-11-19T23:05:21.093772-03:00'
+- descripcion: Aprobación FDA/EMA de nueva indicación oncológica para Tagrisso
+  generated_at: '2026-12-02T07:11:22.571216-03:00'
   horizonte: medio
   impacto: alto
   nivel_confianza: bajo
   opp_id: OPP-20261023-021
-  probabilidad_anterior: 45
-- descripcion: Revisión de expectativas del mercado si la ejecución resulta significativamente
-    mejor o peor que la sugerida por el consenso observado de analistas.
-  generated_at: '2026-11-19T23:05:21.093772-03:00'
-  horizonte: corto
+  probabilidad_anterior: 30
+- descripcion: Resultados positivos de fase III para Imfinzi en cáncer de pulmón
+  generated_at: '2026-12-02T07:11:22.571216-03:00'
+  horizonte: medio
+  impacto: alto
+  nivel_confianza: bajo
+  opp_id: OPP-20261023-021
+  probabilidad_anterior: 25
+- descripcion: Adquisición estratégica de una biotech con pipeline complementario
+  generated_at: '2026-12-02T07:11:22.571216-03:00'
+  horizonte: largo
   impacto: medio
   nivel_confianza: bajo
   opp_id: OPP-20261023-021
-  probabilidad_anterior: 40
+  probabilidad_anterior: 15
+- descripcion: ''
+  generated_at: '2026-11-21T14:27:40.240105-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MULTIBAGGERS-AZN-0001
+  probabilidad_anterior: null
+- descripcion: ''
+  generated_at: '2026-11-21T14:27:40.240105-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MULTIBAGGERS-AZN-0001
+  probabilidad_anterior: null
+- descripcion: ''
+  generated_at: '2026-11-21T14:27:40.240105-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MULTIBAGGERS-AZN-0001
+  probabilidad_anterior: null
 clasificacion_oportunidad:
   categoria: Investigación requerida
-  justificacion: El paquete asigna a AZN el perfil MULTIBAGGERS y una puntuación de
-    descubrimiento de 67.77; esa puntuación no es una probabilidad de retorno ni una
-    recomendación.
+  justificacion: El paquete identifica AZN como RESEARCH_REQUIRED y aporta evidencia
+    financiera y de mercado, pero no ofrece fuentes verificables mediante trusted_source_urls
+    ni datos suficientes para validar todos los ratios solicitados.
 comparativa_catalizadores: []
 dominio_business_quality:
-  analisis: El modelo descrito es el descubrimiento, desarrollo, fabricación y comercialización
-    de medicamentos de prescripción. Los datos reportados muestran margen bruto alto
-    y crecimiento de ingresos, pero el paquete no permite validar retornos sobre capital,
-    reinversión, moat, erosión competitiva ni calidad de la asignación de capital.
-  rating: No determinado
+  analisis: El margen bruto reportado fue 81.78% en TTM al 2026-09-30 y los ingresos
+    TTM reportados crecieron frente a FY 2023, aunque los períodos no son anuales
+    comparables. No hay datos suficientes sobre retornos sobre capital, reinversión,
+    penetración de mercado, moat, gestión o asignación de capital.
+  rating: Evidencia insuficiente para una calificación concluyente
 dominio_catalizadores:
-- catalizador: Seguimiento del crecimiento de ingresos.
-  evidencia: Los ingresos reportados aumentaron de USD 45.811 millones en FY 2023
-    a USD 58.739 millones en FY 2025; el TTM al 2026-09-30 fue USD 62.384 millones.
-  fuente: https://stockanalysis.com/stocks/AZN/statistics/
-- catalizador: Seguimiento del margen bruto.
-  evidencia: El margen bruto reportado fue 81.78% en TTM terminado el 2026-09-30,
-    frente a 81.71% en FY 2025.
-  fuente: https://stockanalysis.com/stocks/AZN/statistics/
-- catalizador: Revisión del rango de objetivos de analistas.
-  evidencia: El rango observado el 2026-11-21 fue USD 158–240, con media y mediana
-    de USD 209.91.
-  fuente: https://stockanalysis.com/stocks/azn/forecast/
+- catalizador: Los ingresos reportados fueron USD 62.384 millones en TTM al 2026-09-30
+    frente a USD 45.811 millones en FY 2023.
+  hito: Comprobar si el crecimiento continúa en períodos comparables; el paquete no
+    aporta previsiones ni fechas de publicación futuras.
+- catalizador: El resumen describe una cartera de medicamentos comercializados y actividades
+    de descubrimiento, desarrollo, manufactura y comercialización.
+  hito: La evidencia no identifica hitos clínicos o regulatorios fechados para esa
+    cartera.
 dominio_esg_supply_chain: {}
 dominio_financial_health: {}
 dominio_growth: {}
 dominio_management: {}
 dominio_riesgos:
-- evidencia: FCF de USD 10.210 millones en TTM terminado el 2026-09-30, frente a USD
-    11.765 millones en FY 2025.
-  fuente: https://stockanalysis.com/stocks/AZN/statistics/
-  riesgo: El FCF TTM reportado fue inferior al FCF del FY 2025.
-- evidencia: 'Net cash de -USD 26.159 millones y deuda total de USD 34.325 millones
-    al 2026-09-30; FY 2025: -USD 23.984 millones y USD 29.703 millones, respectivamente.'
-  fuente: https://stockanalysis.com/stocks/AZN/statistics/
-  riesgo: El saldo de net cash reportado es negativo y la deuda total aumentó frente
-    al FY 2025.
-- evidencia: No se suministran datos clínicos, comerciales por producto, de patentes
-    ni de mercado.
-  fuente: Research Intake Package y resumen financiero suministrados; sin URL verificable
-    para esos datos.
-  riesgo: El paquete no permite evaluar la concentración de productos, los riesgos
-    de patentes, la competencia ni la ejecución del pipeline.
+- implicacion: La conversión de crecimiento contable en caja podría ser menos favorable;
+    no se dispone de explicación de los factores del descenso.
+  riesgo: El FCF TTM reportado es USD 10.210 millones al 2026-09-30 y su crecimiento
+    comparativo publicado es -19.34%; la fuente disponible es única.
+- implicacion: El paquete no permite completar una evaluación validada de apalancamiento
+    mediante los ratios solicitados.
+  riesgo: La deuda total reportada fue USD 34.325 millones y el efectivo e inversiones
+    USD 8.166 millones al 2026-09-30.
+- implicacion: No se puede cuantificar la erosión de productos ni la probabilidad
+    de reposición del portafolio.
+  riesgo: La evidencia no incluye datos de expiraciones de patentes, competencia,
+    ensayos clínicos ni regulación.
 error_mercado:
-  catalizador_cambio: El paquete no identifica catalizadores corporativos fechados;
-    la evolución futura de ingresos, margen bruto y FCF permitiría reevaluar la hipótesis.
-  conclusion_error_valoracion: 'No puede validarse que exista un error de valoración:
-    el consenso y la cotización son referencias observadas, no una estimación intrínseca.'
-  consenso_actual: El consenso de analistas reportado es USD 209.91, con rango de
-    USD 158 a USD 240; la cotización observada fue USD 176.05 el 2026-11-20.
-  hipotesis_contraria: La evidencia financiera disponible muestra crecimiento de ingresos
-    y margen bruto elevado, pero también FCF TTM inferior al FY 2025; podría haber
-    una brecha entre la continuidad del crecimiento y la generación de caja.
-  razonamiento: Los datos suministrados no incluyen expectativas financieras detalladas
-    ni un método de valoración con inputs fechados. La divergencia entre el precio
-    observado y los objetivos de analistas no prueba por sí sola una desalineación.
-generated_at: '2026-11-21T14:27:40.240105-03:00'
+  catalizador_cambio: La evidencia disponible no identifica fechas de eventos clínicos,
+    regulatorios o comerciales que permitan validar un catalizador concreto.
+  conclusion_error_valoracion: No se puede determinar si existe error de valoración
+    con la evidencia disponible.
+  consenso_actual: El precio observado fue USD 181.46 al 2026-12-01; el consenso de
+    precio objetivo reportado fue USD 209.34 al 2026-12-02.
+  hipotesis_contraria: Las cifras financieras muestran crecimiento de ingresos y beneficio
+    neto frente a FY 2023, pero el FCF TTM cayó 19.34% frente al período comparativo
+    reportado.
+  razonamiento: El consenso observado y los datos financieros aportan referencias,
+    pero no hay valoración intrínseca sustentada ni evidencia suficiente sobre expectativas
+    operativas implícitas.
+generated_at: '2026-12-02T07:13:04.560912-03:00'
 integridad_tesis: {}
 opinion_valoracion: ''
 opp_id: OPP-MULTIBAGGERS-AZN-0001
@@ -136,45 +149,28 @@ prompt_inputs:
   insider_ownership: 0
   name: AstraZeneca PLC
   operating_margin: 25.8
-  pe_ratio: 25.38
+  pe_ratio: 26.22
   products: ''
   revenue: 62380000000.0
   revenue_growth: 7.32
-  roic: 17.15
+  roic: 18.0
   sector: Healthcare
   ticker: AZN
 ratios_investigados:
 - formula: (revenue_t / revenue_t-3)^(1/3) - 1
-  inputs:
-    revenue_history:
-    - period: FY 2022
-      period_end: '2022-12-31'
-      value: 44351
-    - period: FY 2025
-      period_end: '2025-12-31'
-      value: 58739
-  limitations: No hay URL en trusted_source_urls que pueda citarse para respaldar
-    el cálculo; por la regla de fuentes verificables no se reporta el valor derivado.
+  inputs: {}
+  limitations: No existe una URL de trusted_source_urls que respalde los inputs; además,
+    el valor TTM al 2026-09-30 no es comparable con FY 2023 para un CAGR de tres años.
   metric: revenue_cagr_3y_pct
-  period_end: '2025-12-31'
+  period_end: '2026-09-30'
   sources: []
   status: unavailable
   unit: percent
   value: null
 - formula: (FCF_t / FCF_t-1) - 1
-  inputs:
-    fcf_history:
-    - period: FY 2024
-      period_end: '2024-12-31'
-      value: 9937
-    - period: FY 2025
-      period_end: '2025-12-31'
-      value: 11765
-    - period: TTM
-      period_end: '2026-09-30'
-      value: 10210
-  limitations: La serie incluye FY y TTM, que no son períodos comparables para calcular
-    crecimiento; además, trusted_source_urls está vacío.
+  inputs: {}
+  limitations: El campo fcf_growth_history reporta -19.34% para TTM, pero no hay URL
+    en trusted_source_urls para validar la cifra ni sus períodos comparables.
   metric: fcf_growth_pct
   period_end: '2026-09-30'
   sources: []
@@ -182,37 +178,20 @@ ratios_investigados:
   unit: percent
   value: null
 - formula: FCF / net_income * 100
-  inputs:
-    fcf_history:
-    - period: TTM
-      period_end: '2026-09-30'
-      value: 10210
-    net_income_history:
-    - period: TTM
-      period_end: '2026-09-30'
-      value: 11030
-  limitations: Los períodos son coincidentes, pero no hay URL en trusted_source_urls
-    que respalde el ratio calculado.
+  inputs: {}
+  limitations: Aunque se reportan FCF y beneficio neto TTM en USD para el mismo período,
+    falta una URL de trusted_source_urls que respalde los inputs.
   metric: fcf_conversion_pct
   period_end: '2026-09-30'
   sources: []
   status: unavailable
   unit: percent
   value: null
-- formula: (total_debt - cash_and_equivalents) / EBITDA; alternativamente -net_cash
-    / EBITDA si net_cash = cash - debt
-  inputs:
-    ebitda:
-      period_end: '2026-09-30'
-      period_type: TTM
-      value: 21280000000
-    net_cash_history:
-    - period: Current
-      period_end: '2026-09-30'
-      value: -26159
-  limitations: No hay URL permitida en trusted_source_urls; además, la definición
-    alternativa requiere validar que el net cash reportado equivale a efectivo menos
-    deuda en el mismo alcance.
+- formula: (total_debt - cash_and_equivalents) / EBITDA
+  inputs: {}
+  limitations: La fuente reporta efectivo e inversiones, no necesariamente cash_and_equivalents
+    según la definición solicitada; tampoco hay URL de trusted_source_urls que valide
+    deuda, efectivo y EBITDA.
   metric: net_debt_ebitda
   period_end: '2026-09-30'
   sources: []
@@ -220,13 +199,10 @@ ratios_investigados:
   unit: x
   value: null
 - formula: (diluted_shares_t / diluted_shares_t-1) - 1
-  inputs:
-    shares_outstanding:
-      period_end: '2026-09-30'
-      value: 1550000000
-  limitations: Falta el número de acciones diluidas u ordinarias del período comparable
-    anterior; el paquete solo aporta acciones en circulación para el período actual.
-    También falta una URL permitida en trusted_source_urls.
+  inputs: {}
+  limitations: No se proporcionan acciones diluidas para dos períodos comparables
+    ni una URL de trusted_source_urls que respalde el dato de acciones en circulación
+    disponible.
   metric: dilution_yoy_pct
   period_end: '2026-09-30'
   sources: []
@@ -264,7 +240,7 @@ ratios_investigados:
   unit: percent
   value: null
 research_input_snapshot:
-  analysis_as_of_date: '2026-11-21'
+  analysis_as_of_date: '2026-12-02'
   business_model: AstraZeneca PLC, a biopharmaceutical company, focuses on the discovery,
     development, manufacture, and commercialization of prescription medicines. The
     company offers Imjudo, Datroway, Iressa, Tagrisso, Imfinzi, Lynparza, Calquence,
@@ -292,8 +268,8 @@ research_input_snapshot:
     the United Kingdom.
   capital_allocation: N/A
   ceo_tenure: 0
-  current_price: 176.0500030517578
-  current_price_as_of_date: '2026-11-20'
+  current_price: 181.4600067138672
+  current_price_as_of_date: '2026-12-01'
   current_price_source: yfinance
   debt_maturity_profile: N/A
   debt_to_equity: 0.66
@@ -302,400 +278,302 @@ research_input_snapshot:
 
 
     AstraZeneca PLC (AZN) es una compañía biofarmacéutica integrada que descubre,
-    desarrolla, fabrica y comercializa medicamentos de prescripción. Opera en el sector
-    farmacéutico y biotecnológico, donde los resultados clínicos, la regulación y
-    la protección de la propiedad intelectual son determinantes para el éxito comercial.
+    desarrolla, fabrica y comercializa medicamentos de prescripción. Opera en una
+    industria intensiva en investigación y desarrollo, sujeta a regulación y con ciclos
+    prolongados de desarrollo clínico.
 
 
-    Su cartera incluye productos en oncología; cardiovascular, renal y metabolismo;
-    y otras áreas terapéuticas. Entre los medicamentos mencionados en la información
-    disponible figuran Tagrisso, Imfinzi, Lynparza, Calquence, Enhertu, Farxiga/Forxiga,
-    Brilinta/Brilique, Crestor y Lokelma. Los clientes y usuarios institucionales
-    incluyen médicos de atención primaria y especialistas, hospitales, sistemas sanitarios
-    y otros proveedores de salud.
+    Su cadena de valor comprende el descubrimiento de fármacos, el desarrollo preclínico
+    y clínico, la obtención de autorizaciones regulatorias, la fabricación y la comercialización.
+    Entre sus principales áreas terapéuticas se encuentran oncología y cardiovascular,
+    renal y metabolismo. Su cartera incluye Tagrisso, Imfinzi, Lynparza, Calquence,
+    Enhertu, Datroway, Imjudo, Truqap, Farxiga/Forxiga, Brilinta/Brilique y Lokelma.
+    Sus clientes y usuarios del sistema incluyen médicos, hospitales, clínicas y sistemas
+    de salud. [AOIF, sin fecha indicada]
 
 
-    La cadena de valor abarca investigación y descubrimiento —incluidas colaboraciones
-    tecnológicas y científicas—, desarrollo preclínico y clínico, fabricación y comercialización.
-    La información suministrada no desglosa ingresos por geografía ni describe la
-    distribución regional de operaciones.
-
-
-    **Contexto de inversión:** los análisis aportados clasifican AZN como *compounder*,
-    pero reconocen que la evidencia financiera y de valoración disponible es incompleta
-    y que la decisión final de inversión está pendiente de validación.
-
-
-    **Compañías relacionadas:** [[ABBV]], [[ABT]] y [[AMGN]] pertenecen al mismo sector
-    según la wiki existente. La información aportada no establece comparaciones cuantitativas
-    directas entre estas compañías y AZN.
+    La información disponible describe una actividad de alcance global y un portafolio
+    diversificado, pero no proporciona un desglose geográfico de ingresos o activos.
+    Se la clasifica provisionalmente como *compounder*, aunque esa clasificación no
+    constituye por sí misma una conclusión de valoración. [DDD, sin fecha indicada]
 
 
     ## 2. Modelo de Negocio y Posición Competitiva
 
 
-    ### Drivers de ingresos
+    Los ingresos dependen de la comercialización de medicamentos existentes, la expansión
+    de indicaciones y mercados, y la introducción de productos derivados de la cartera
+    de investigación y desarrollo. La investigación clínica y la aprobación regulatoria
+    son factores importantes para el crecimiento futuro.
 
 
-    - Crecimiento del volumen y adopción de medicamentos nuevos y de productos de
-    la cartera en crecimiento.
-
-    - Resultados clínicos favorables, aprobaciones regulatorias y ampliaciones de
-    indicación.
-
-    - Capacidad de desarrollar y comercializar nuevas terapias y de sostener la adopción
-    de productos existentes.
+    El análisis disponible atribuye a AZN ventajas potenciales asociadas con su escala
+    global, experiencia regulatoria y comercial, cartera diversificada y capacidad
+    de investigación. También señala una posición competitiva de liderazgo y una presencia
+    destacada en oncología. Estas evaluaciones son cualitativas: no se aportan datos
+    de cuota de mercado, rentabilidad por producto ni series comparables para verificar
+    su magnitud. [AOIF, sin fecha indicada]
 
 
-    ### Ventajas competitivas y dinámica del sector
+    La industria presenta ciclos largos de desarrollo y elevada incertidumbre clínica.
+    Las patentes y otras exclusividades pueden proteger temporalmente la actividad
+    de determinados productos, mientras que su expiración expone a la empresa a genéricos,
+    biosimilares o terapias alternativas. La inferencia de que las patentes y el liderazgo
+    oncológico constituyen un *moat* debe considerarse una hipótesis, no un hecho
+    cuantificado. [DDD; AOIF, sin fecha indicada]
 
 
-    La evaluación AOIF considera que AZN tiene un moat potencialmente amplio y una
-    posición competitiva de liderazgo. Las fuentes posibles de ventaja descritas son
-    la propiedad intelectual, la evidencia clínica, las capacidades regulatorias y
-    la escala comercial. Estas características son ventajas potenciales: los datos
-    suministrados no cuantifican su duración ni su contribución económica por producto.
-
-
-    La industria combina altos costes y largos plazos de desarrollo con incertidumbre
-    clínica y regulación. La cartera diversificada y las capacidades integradas pueden
-    respaldar la competitividad, pero el éxito depende de resultados clínicos, aprobaciones
-    y adopción comercial. La pérdida de exclusividad, la entrada de genéricos o biosimilares
-    y la sustitución clínica pueden erosionar las ventas de productos relevantes.
-
-
-    **Relación con pares:** [[ABBV]], [[ABT]] y [[AMGN]] son referencias sectoriales
-    pertinentes para una comparación futura de carteras, crecimiento, rentabilidad,
-    vencimientos de exclusividad y valoración. No se proporcionan métricas comparables
-    en los datos disponibles.
+    Entre las compañías del mismo sector que pueden servir como referencias generales
+    se encuentran [[ABBV]], [[AMGN]], [[BMY]], [[GILD]], [[GSK]], [[JNJ]] y [[LLY]].
+    Los materiales disponibles no incluyen una comparación de productos, cuotas de
+    mercado o múltiplos con estas compañías.
 
 
     ## 3. Perfil Financiero
 
 
-    Las métricas proceden de fuentes y observaciones descritas de manera incompleta.
-    No deben interpretarse como una serie financiera homogénea ni como cifras confirmadas
-    mediante fuentes primarias. El análisis DDD señala una observación de Stock Analysis
-    con crecimiento de ingresos TTM al 30 de septiembre de 2026 y FCF TTM; el resto
-    de los indicadores carece de fechas y definiciones detalladas en el material aportado.
+    Los datos numéricos disponibles se presentan sin una fuente financiera detallada
+    ni un periodo de referencia verificable. AOIF advierte que no se proporcionaron
+    estados financieros ni series suficientes para evaluar tendencias, conversión
+    de flujo de caja o retorno sobre el capital. Por tanto, las cifras de DDD deben
+    tratarse como indicativas y no como una serie financiera confirmada.
 
 
-    | Métrica | Valor aportado | Fecha o definición disponible | Observaciones |
+    | Métrica | Dato disponible | Alcance y limitación |
 
-    |---|---:|---|---|
+    |---|---:|---|
 
-    | Crecimiento de ingresos TTM | 7,32% | Al 30-09-2026; observación atribuida a
-    Stock Analysis | Fuente única según DDD; requiere validación. |
+    | Flujo de caja libre (FCF) TTM | 10,21 mil millones USD | Reportado por DDD;
+    no se especifican fuente ni fecha de corte. |
 
-    | Margen operativo | 25,8% | Periodo no especificado | AOIF no aporta definición
-    ni serie temporal. |
+    | Margen operativo | 25,8 % | Reportado por DDD; falta periodo y conciliación
+    con estados financieros. |
 
-    | ROIC | 17,15% | Periodo no especificado | AOIF no aporta definición ni serie
-    temporal. |
+    | Crecimiento de ingresos | 7,3 % | Reportado por DDD; no se indica base de comparación
+    ni periodo. |
 
-    | FCF TTM | 10.210 millones | Moneda financiera del proveedor; periodo TTM, según
-    DDD | La moneda y la fecha de la observación deben confirmarse. |
+    | Tendencia de calidad financiera | Estable | Clasificación cualitativa de AOIF,
+    sin series financieras que la sustenten cuantitativamente. |
 
-    | PER | 25,57 | Fecha y base no especificadas | Métrica suministrada por AOIF;
-    no basta por sí sola para estimar valor intrínseco. |
-
-    | EV/EBITDA | 14,29 | Fecha y base no especificadas | Requiere verificar periodo,
-    ajustes y fuente. |
-
-    | FCF yield | 0 | Definición y fecha no especificadas | No queda claro si representa
-    un dato reportado, una ausencia de dato o un cálculo. |
+    | Conversión de FCF, ROIC y deuda neta | No disponibles | AOIF señala que faltan
+    estados financieros y métricas comparables. |
 
 
-    **Tendencias y calidad de conversión:** AOIF describe los indicadores disponibles
-    como compatibles con crecimiento de ingresos y rentabilidad operativa, pero no
-    aporta periodos comparables. La conversión a FCF no es cuantificable con rigor
-    porque falta una serie comparable de flujo de caja operativo y flujo de caja libre.
-    DDD también advierte que la evidencia financiera es limitada.
-
-
-    **Estructura de capital:** no se proporcionan cifras de deuda, caja, vencimientos,
-    apalancamiento ni necesidades de financiación. Por tanto, no es posible caracterizar
-    la estructura de capital ni evaluar la liquidez con la información disponible.
+    DDD caracteriza la salud financiera como fuerte y señala un margen operativo sólido
+    y generación de FCF. Sin embargo, AOIF indica que no hay información suficiente
+    para verificar conversión de caja, evolución de ingresos y EBIT, capital invertido
+    o estructura de capital. No se dispone de datos para evaluar deuda, vencimientos,
+    liquidez o necesidades futuras de financiación. [DDD; AOIF, sin fecha indicada]
 
 
     ## 4. Management y Gobierno Corporativo
 
 
-    La evaluación disponible califica la calidad del management como buena, pero no
-    aporta información verificable suficiente para evaluar su desempeño histórico
-    en detalle.
+    La evaluación de DDD describe al equipo directivo como disciplinado en la asignación
+    de capital, con reinversión en I+D y adquisiciones estratégicas. AOIF califica
+    la calidad del management como buena, pero considera neutral la asignación de
+    capital y débil el alineamiento de insiders. Esta última evaluación es provisional:
+    los materiales no contienen datos sobre propiedad accionaria de directivos, remuneración,
+    desempeño frente a objetivos ni transacciones de insiders. [DDD; AOIF, sin fecha
+    indicada]
 
 
-    - **Asignación de capital:** AOIF la califica como neutral. Se mencionan acuerdos
-    estratégicos, pero faltan datos sobre su ejecución, adquisiciones, retornos de
-    inversión y decisiones recientes de capital.
-
-    - **Alineamiento de insiders:** AOIF lo califica como débil. No se suministran
-    cifras de propiedad accionaria de insiders, transacciones ni remuneración.
-
-    - **Board y gobierno corporativo:** no se aportan datos sobre composición, independencia,
-    comités, diversidad, permanencia o supervisión del consejo.
-
-    - **Conclusión:** la evaluación es provisional. No hay base suficiente para formular
-    un juicio independiente sobre incentivos, gobierno o ejecución del liderazgo.
+    No se proporcionó información sobre la composición del consejo, independencia
+    de sus miembros, comités, sucesión ejecutiva o estructura de incentivos. La valoración
+    del gobierno corporativo permanece, por tanto, incompleta.
 
 
     ## 5. Tesis de Inversión
 
 
-    ### Caso alcista
+    **Caso alcista — hipótesis sujeta a verificación:** AZN podría combinar escala,
+    una cartera diversificada y capacidad de investigación para sostener el crecimiento
+    mediante la comercialización de productos actuales y nuevas indicaciones. DDD
+    destaca la presencia de medicamentos oncológicos como Tagrisso, Imfinzi y Lynparza,
+    y atribuye a la empresa una posición sólida en oncología. AOIF identifica como
+    ventajas potenciales la experiencia regulatoria y comercial y la amplitud de la
+    cartera. [DDD; AOIF, sin fecha indicada]
 
 
-    La tesis favorable es que una biofarmacéutica global con una cartera amplia, capacidades
-    integradas y actividad de investigación y desarrollo puede sostener el crecimiento
-    y la rentabilidad mediante la adopción de medicamentos nuevos y existentes, resultados
-    clínicos favorables y ampliaciones de indicación.
+    La generación de FCF de 10,21 mil millones USD y el margen operativo de 25,8 %
+    reportados por DDD respaldarían la capacidad de financiar investigación y desarrollo
+    si se verifican con estados financieros y fechas comparables. La expectativa de
+    que futuros resultados confirmen crecimiento de ingresos y márgenes tiene una
+    probabilidad de 55 % en DDD, frente al 50 % anterior; se trata de una estimación
+    del análisis, no de una guía oficial de la empresa. [DDD, sin fecha indicada]
 
 
-    Elementos de respaldo en los inputs:
-
-
-    - AOIF describe una cartera distribuida entre oncología y cardiovascular, renal
-    y metabolismo, entre otras áreas, y una cadena de valor integrada.
-
-    - AOIF identifica como drivers la adopción de medicamentos, los resultados clínicos,
-    las aprobaciones y las ampliaciones de indicación.
-
-    - Las métricas suministradas incluyen crecimiento de ingresos TTM de 7,32%, margen
-    operativo de 25,8% y ROIC de 17,15%. La falta de periodos comparables y validación
-    limita la fuerza de esta evidencia.
-
-    - DDD reporta un FCF TTM de 10.210 millones, aunque la moneda, la fecha exacta
-    y la comparabilidad requieren confirmación.
-
-
-    La hipótesis de *compounder* de largo plazo es plausible, pero no queda demostrada
-    por los datos aportados: hacen falta series históricas comparables, análisis de
-    productos y evidencia de conversión de beneficios en caja.
-
-
-    ### Precio y consenso observados
-
-
-    Al 19-11-2026, DDD registra una cotización suministrada de **USD 174,87** y un
-    consenso observado de analistas de **USD 209,91**. El consenso y los precios objetivo
-    son referencias de analistas, no una valoración intrínseca ni garantía de rendimiento.
-    DDD considera **incierto** si existe un error de valoración.
-
-
-    **Hipótesis no confirmada:** el mercado podría estar infravalorando la duración
-    de la cartera innovadora y su capacidad de generar crecimiento rentable. La hipótesis
-    contraria es que el descuento refleje riesgos de exclusividad, ejecución clínica
-    o expectativas de crecimiento y márgenes que no se materialicen.
+    La tesis de *compounder* también depende de que los activos clínicos se traduzcan
+    en aprobaciones, lanzamientos y ventas sostenibles, y de que el crecimiento compense
+    la pérdida de exclusividad de productos maduros. DDD plantea mantener una posición
+    larga, pero AOIF no considera que pueda establecerse un valor intrínseco riguroso
+    con la información disponible. Estas conclusiones no equivalen a una recomendación
+    de inversión validada.
 
 
     ## 6. Riesgos y Contra-Tesis
 
 
-    ### Riesgos principales
+    - **Riesgo clínico y regulatorio:** ensayos fallidos, resultados inferiores a
+    lo esperado o demoras pueden reducir el valor de los candidatos y retrasar ingresos.
+    AOIF lo califica de alto impacto y probabilidad media; DDD identifica riesgo regulatorio
+    alto y probabilidad media. [DDD; AOIF, sin fecha indicada]
+
+    - **Pérdida de exclusividad y competencia:** genéricos, biosimilares o terapias
+    alternativas pueden presionar ventas tras la expiración de patentes. AOIF califica
+    este riesgo de alto impacto y probabilidad alta; DDD menciona competencia genérica
+    en productos con patente expirada. [DDD; AOIF, sin fecha indicada]
+
+    - **Ejecución y productividad de I+D:** la tesis depende de que el pipeline produzca
+    resultados clínicos y comerciales suficientes. El volumen de candidatos y su contribución
+    económica no se detallan en los materiales disponibles.
+
+    - **Riesgo de valoración:** DDD considera que el precio está por debajo del objetivo
+    medio de analistas, pero AOIF concluye que el margen de seguridad es insuficiente
+    y que el valor intrínseco no puede estimarse con rigor. La aparente subvaloración
+    no está confirmada.
+
+    - **Concentración de expectativas en aprobaciones:** la hipótesis de cambio de
+    valoración depende parcialmente de aprobaciones de nuevas indicaciones oncológicas.
+    DDD contempla también la posibilidad de que el consenso sobreestime la capacidad
+    de aprobación y lanzamiento.
 
 
-    | Riesgo | Impacto | Probabilidad indicada | Mecanismo |
+    **Triggers de falsación de la tesis:**
 
-    |---|---|---|---|
+    1. Resultados clínicos negativos o retrasos relevantes en activos que sustentan
+    la expectativa de crecimiento.
 
-    | Pérdida de exclusividad, genéricos o biosimilares y sustitución clínica | Alto
-    | Media en DDD; alta en AOIF | Puede reducir ingresos de productos relevantes
-    al terminar la protección o perder competitividad. |
+    2. Deterioro persistente de ingresos, márgenes o FCF frente a periodos comparables,
+    una vez obtenidas métricas verificables.
 
-    | Resultados clínicos desfavorables, retrasos o fallos de desarrollo | Alto |
-    Media | Pueden afectar candidatos, indicaciones y expectativas de ingresos futuros.
-    |
+    3. Pérdida de exclusividad con una erosión de ventas que no sea compensada por
+    nuevos productos o indicaciones.
 
-    | Resultados regulatorios o comerciales inferiores a lo esperado | Alto potencial
-    | No cuantificada de forma sólida | Puede reducir el valor esperado de los activos
-    de la cartera y la adopción. |
+    4. Falta de conversión de los candidatos en aprobaciones, lanzamientos y ventas
+    sostenibles.
 
-    | Conversión insuficiente de beneficios en caja | No cuantificado | No cuantificada
-    | La ausencia de series de FCF comparables impide evaluar la sostenibilidad de
-    la generación de caja. |
-
-    | Incertidumbre financiera y de valoración | Medio | No cuantificada | Las métricas
-    tienen fechas, definiciones y fuentes incompletas; el consenso no equivale a valor
-    intrínseco. |
-
-
-    ### Contra-tesis
-
-
-    La tesis podría debilitarse si los productos principales pierden exclusividad
-    antes de que nuevos medicamentos o indicaciones compensen la erosión, si activos
-    relevantes fracasan en clínica o regulación, o si el crecimiento de ingresos no
-    se traduce en generación de caja. También podría resultar errónea la hipótesis
-    de infravaloración si el consenso observado incorpora expectativas demasiado optimistas.
-
-
-    ### Triggers de falsación y seguimiento
-
-
-    - Caída persistente de ingresos o márgenes en periodos comparables.
-
-    - Deterioro de la conversión de beneficios en flujo de caja libre.
-
-    - Pérdida de exclusividad con impacto material no compensado por lanzamientos
-    o crecimiento de otros productos.
-
-    - Fallos, retrasos o decisiones regulatorias desfavorables en activos relevantes.
-
-    - Evidencia de que las métricas financieras suministradas no son comparables o
-    no se reproducen en información verificable.
-
-
-    DDD indica que no se ha identificado evidencia que demuestre la vulneración de
-    una categoría de invalidación de la tesis. Esto no descarta riesgos: señala que
-    la información disponible es insuficiente para probar que la tesis haya sido invalidada.
+    5. Evidencia financiera que invalide la descripción de márgenes sólidos o generación
+    de caja robusta.
 
 
     ## 7. Catalizadores y Timeline
 
 
-    Los horizontes son los indicados por DDD; no se aportan fechas específicas de
-    eventos ni nombres de activos asociados a hitos clínicos o regulatorios concretos.
+    Las fechas concretas de eventos clínicos o regulatorios no están disponibles.
+    Los horizontes indicados a continuación son los consignados en DDD, no calendarios
+    confirmados por AZN.
 
 
-    | Catalizador | Horizonte esperado | Probabilidad aportada | Impacto potencial
-    | Evidencia / condición de confirmación |
+    | Catalizador | Horizonte esperado | Impacto potencial | Probabilidad indicada
+    | Estado y observaciones |
 
-    |---|---|---:|---|---|
+    |---|---|---|---:|---|
 
-    | Resultados futuros que confirmen crecimiento de ingresos y márgenes, junto con
-    conversión en caja | Medio plazo | 50% | Medio | Debe verificarse en resultados
-    financieros comparables; DDD señala confianza baja. |
+    | Confirmación del crecimiento de ingresos y márgenes en resultados futuros |
+    Próximos resultados; fecha no especificada | Relevante para validar la calidad
+    financiera | 55 % | Vigente; DDD elevó la estimación desde 50 %. No equivale a
+    una guía oficial. |
 
     | Actualizaciones clínicas o regulatorias favorables de activos de la cartera
-    | Medio plazo | 45% | Alto | Requiere confirmación mediante fuentes primarias;
-    DDD señala confianza baja. |
+    | Sin fecha concreta | Potencialmente alto | 40 % | Vigente; DDD redujo la estimación
+    desde 45 % por falta de fechas específicas. |
 
-    | Secuencia de resultados y actualizaciones corporativas que confirme crecimiento
-    rentable y generación de caja | Medio plazo | 50% | Medio | Catalizador propuesto
-    por DDD para reducir la incertidumbre de valoración. |
+    | Aprobación FDA/EMA de una nueva indicación oncológica para Tagrisso | Medio
+    plazo | Alto | 30 % | Catalizador de baja confianza según DDD; fecha no indicada.
+    |
+
+    | Resultados positivos de fase III para Imfinzi en cáncer de pulmón | Medio plazo
+    | Alto | 25 % | Catalizador de baja confianza según DDD; fecha no indicada. |
+
+    | Aprobación de una indicación oncológica de fase III para Tagrisso o Imfinzi
+    | Medio plazo | Alto | 30 % | DDD la identifica como posible catalizador de cambio
+    de valoración; no especifica calendario. |
 
 
-    **Ventana de escenarios aportada:** fecha de referencia 19-11-2026 y horizonte
-    19-11-2027. No se suministra un calendario de publicaciones de resultados, decisiones
-    regulatorias o hitos clínicos específicos.
+    El escenario bajista y el alcista de DDD tienen como horizonte el 2 de diciembre
+    de 2027, con fecha de referencia del 2 de diciembre de 2026. Los precios objetivo
+    consignados son 158 USD para el escenario bajista y 240 USD para el alcista; no
+    se proporcionan supuestos cuantitativos suficientes para reproducirlos. [DDD,
+    2026-12-02]
 
 
     ## 8. Marco de Valoración
 
 
-    ### Evidencia de valoración disponible
+    No se puede estimar un valor intrínseco con rigor a partir de los materiales disponibles:
+    faltan precio y fecha de referencia verificables, estados financieros completos,
+    deuda neta, series históricas, estimaciones de flujo de caja y supuestos por producto.
+    AOIF califica el margen de seguridad como insuficiente, lo que significa que no
+    puede comprobarse, no que se haya probado una sobrevaloración. [AOIF, sin fecha
+    indicada]
 
 
-    | Referencia | Valor | Interpretación y limitaciones |
-
-    |---|---:|---|
-
-    | Cotización suministrada | USD 174,87 al 19-11-2026 | Observación aportada por
-    DDD; no incluye fuente detallada en el material recibido. |
-
-    | Consenso observado de analistas | USD 209,91 al 19-11-2026 | Referencia de analistas,
-    no valor intrínseco. |
-
-    | Rango de escenarios DDD | USD 158–240 al 19-11-2027 | Anclas derivadas de los
-    extremos del rango de objetivos de analistas; no son una valoración independiente.
-    |
-
-    | PER | 25,57 | Fecha y definición no especificadas. |
-
-    | EV/EBITDA | 14,29 | Fecha y definición no especificadas. |
-
-    | FCF yield | 0 | Interpretación no aclarada. |
+    Para una valoración posterior, sería apropiado contrastar métodos complementarios:
 
 
-    DDD califica la valoración como **justa** y el margen de seguridad como **insuficiente**,
-    pero AOIF concluye que el valor intrínseco no puede determinarse con rigor a partir
-    de los datos aportados. Estas conclusiones reflejan limitaciones de información;
-    no constituyen una estimación independiente del valor razonable.
+    - **Flujo de caja descontado:** utilizar FCF normalizado, crecimiento por área
+    terapéutica, márgenes, reinversión, deuda neta y una tasa de descuento documentada.
+
+    - **Valoración por segmentos o productos:** reflejar la madurez, exclusividad,
+    competencia y riesgo clínico/regulatorio de cada cartera.
+
+    - **Comparables:** contrastar múltiplos con compañías biofarmacéuticas pertinentes,
+    por ejemplo [[ABBV]], [[AMGN]], [[BMY]], [[GILD]], [[GSK]], [[JNJ]] y [[LLY]],
+    ajustando por crecimiento, exposición a patentes y perfil de pipeline.
 
 
-    ### Metodología apropiada para una valoración futura
+    DDD recoge un objetivo medio de analistas de 209,34 USD y un rango de 158 a 240
+    USD, sin incluir referencias verificables de analistas, fecha del consenso ni
+    precio de mercado empleado. Por ello, no puede inferirse de forma sólida que AZN
+    esté infravalorada por cotizar por debajo del objetivo medio. [DDD, sin fecha
+    indicada]
 
 
-    - **Flujo de caja descontado:** requiere previsiones por producto o área terapéutica,
-    márgenes, impuestos, inversión, capital de trabajo y una estimación explícita
-    del riesgo de patentes y desarrollo.
-
-    - **Valoración por segmentos o activos:** puede ayudar a separar productos comercializados
-    de activos en desarrollo, siempre que se disponga de ingresos, exclusividad, probabilidad
-    de éxito clínico y costes.
-
-    - **Múltiplos comparables:** PER y EV/EBITDA deberían contrastarse con pares como
-    [[ABBV]], [[ABT]] y [[AMGN]], usando periodos y definiciones homogéneos. Los datos
-    proporcionados no permiten esa comparación.
-
-
-    ### Sensibilidades que deben modelarse
-
-
-    1. Crecimiento y erosión de ingresos por producto, incluidos cambios por pérdida
-    de exclusividad.
-
-    2. Márgenes y reinversión necesaria para sostener la cartera y el desarrollo.
-
-    3. Conversión de beneficio operativo en FCF.
-
-    4. Probabilidad de éxito y calendario de activos clínicos y regulatorios.
-
-    5. Supuestos de descuento y valor terminal.
-
-
-    La amplitud del rango USD 158–240 refleja objetivos observados de analistas, no
-    el resultado de una sensibilidad fundamental independiente. Con la información
-    disponible no se puede calcular un margen de seguridad fiable.
+    La sensibilidad debería modelar al menos: crecimiento de ingresos, márgenes, conversión
+    de FCF, duración de la exclusividad, probabilidad y calendario de aprobaciones,
+    competencia posterior a la pérdida de exclusividad, coste de capital y valor terminal.
+    Los escenarios de 158 y 240 USD deben tratarse como resultados indicativos no
+    auditables, no como una valoración independiente.
 
 
     ## 9. Preguntas Abiertas y Agenda de Investigación
 
 
-    1. ¿Cómo se distribuyen ingresos, beneficios y flujo de caja por producto, área
-    terapéutica y geografía? ¿Qué grado de concentración existe?
+    1. ¿Cuáles son las fechas previstas de presentación de NDA y de decisiones regulatorias
+    para los principales candidatos en fase III?
 
-    2. ¿Qué medicamentos afrontan vencimientos de patentes o exclusividad, y cuál
-    es la sensibilidad cuantificada de ingresos y márgenes?
+    2. ¿Cuál es la guía oficial de ingresos y margen para FY 2027? DDD la identifica
+    como una pregunta abierta; no se proporciona una respuesta.
 
-    3. ¿Qué fechas, etapas y probabilidades de éxito corresponden a los principales
-    activos clínicos y regulatorios?
+    3. ¿Qué estados financieros respaldan el FCF TTM de 10,21 mil millones USD, el
+    margen operativo de 25,8 % y el crecimiento de ingresos de 7,3 %? ¿Cuál es el
+    periodo exacto de cada dato?
 
-    4. ¿Qué series comparables de ingresos, margen operativo, ROIC, flujo de caja
-    operativo y FCF confirman o contradicen las métricas aportadas?
+    4. ¿Cómo evolucionan ingresos, EBIT, FCF, deuda neta, capital invertido, ROIC
+    y conversión de caja en una serie de varios años?
 
-    5. ¿Cuál es la moneda, la fecha exacta y la definición del FCF TTM de 10.210 millones
-    reportado por Stock Analysis?
+    5. ¿Qué productos generan la mayor parte de ingresos y beneficios, y cuál es su
+    exposición por geografía e indicación?
 
-    6. ¿Cómo se financia la compañía y cuáles son sus niveles de deuda, caja, vencimientos
-    y compromisos?
+    6. ¿Qué fechas de expiración de exclusividad y qué riesgos de sustitución afectan
+    a los principales productos?
 
-    7. ¿Qué historial verificable tiene el management en asignación de capital, adquisiciones,
-    colaboraciones y retornos de inversión?
+    7. ¿Qué evidencia clínica y regulatoria respalda las probabilidades asignadas
+    a Tagrisso, Imfinzi y otros activos?
 
-    8. ¿Cuál es la propiedad accionaria de insiders y cómo se relaciona la remuneración
-    con resultados de largo plazo?
+    8. ¿Cuál es la propiedad accionaria de directivos e insiders, y cómo se vincula
+    la remuneración con resultados operativos y creación de valor a largo plazo?
 
-    9. ¿Cómo está compuesto el board y qué mecanismos de supervisión, independencia
-    y gestión de riesgos mantiene?
+    9. ¿Cuál es la composición del consejo y qué mecanismos de supervisión existen
+    para riesgos clínicos, regulatorios y de asignación de capital?
 
-    10. ¿Qué evidencia concreta respalda la evaluación de moat amplio y liderazgo,
-    y cómo se compara con [[ABBV]], [[ABT]] y [[AMGN]]?
+    10. ¿Cuál es el precio de mercado y la fecha de referencia detrás del objetivo
+    medio de 209,34 USD y de los escenarios de 158–240 USD?
 
-    11. ¿Qué riesgos de fabricación, proveedores, abastecimiento y ESG son relevantes?
-    Los inputs no ofrecen evidencia específica para evaluarlos.
-
-    12. ¿Qué fuente y metodología sustentan la cotización, el consenso y los extremos
-    de los escenarios de analistas observados al 19-11-2026?
-
-    13. ¿Qué resultados corporativos o clínicos futuros permitirían confirmar o invalidar
-    la hipótesis de crecimiento rentable y generación de caja?
-
-
-    **Estado de la tesis:** activa, pero con evidencia incompleta. La clasificación
-    de *compounder* y la valoración requieren confirmación mediante fuentes primarias,
-    series financieras comparables y análisis por producto.
+    11. ¿Qué datos concretos sustentan las evaluaciones de moat, liderazgo oncológico,
+    riesgo ESG y fortaleza financiera? AOIF señala que su evaluación es provisional
+    y que faltan datos financieros y operativos para corroborar varias de estas valoraciones.
 
 
     ---
@@ -705,9 +583,18 @@ research_input_snapshot:
 
 
     - **Same Sector**: [[ABBV|AbbVie Inc.]], [[ABT|Abbott Laboratories]], [[AMGN|Amgen
-    Inc.]]
+    Inc.]], [[BIIB|Biogen Inc.]], [[BMY|Bristol-Myers Squibb Company]], [[CAH|Cardinal
+    Health, Inc.]], [[CVS|CVS Health Corporation]], [[DHR|Danaher Corporation]], [[GILD|Gilead
+    Sciences, Inc.]], [[GSK|GSK plc]], [[JNJ|Johnson & Johnson]], [[LLY|Eli Lilly
+    and Company]], [[MDT|Medtronic plc]], [[MRK|Merck & Co., Inc.]], [[NVS|Novartis
+    AG]], [[PFE|Pfizer Inc.]], [[PHG|Koninklijke Philips N.V.]], [[TMO|Thermo Fisher
+    Scientific Inc.]], [[UNH|UnitedHealth Group Incorporated]], [[VRTX|Vertex Pharmaceuticals
+    Incorporated]]
 
-    - **Same Industry**: [[ABBV|AbbVie Inc.]], [[AMGN|Amgen Inc.]]'
+    - **Same Industry**: [[ABBV|AbbVie Inc.]], [[AMGN|Amgen Inc.]], [[BIIB|Biogen
+    Inc.]], [[BMY|Bristol-Myers Squibb Company]], [[GILD|Gilead Sciences, Inc.]],
+    [[GSK|GSK plc]], [[JNJ|Johnson & Johnson]], [[LLY|Eli Lilly and Company]], [[MRK|Merck
+    & Co., Inc.]], [[NVS|Novartis AG]], [[PFE|Pfizer Inc.]]'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": "USD", "field_sources":
     {"analyst_consensus": ["stockanalysis.com"], "asset_type": ["yfinance"], "avg_dollar_volume_usd":
@@ -753,14 +640,14 @@ research_input_snapshot:
     "total_debt_history": ["stockanalysis.com"], "url": ["stockanalysis.com"], "volume_avg":
     ["stockanalysis.com"], "volume_history": ["yfinance"]}, "observations": {"fcf":
     {"currency": null, "non_comparable_reason": null, "non_comparable_values": {},
-    "observed_at": "2026-11-20T18:55:22.202796+00:00", "period_end_date": "2026-09-30",
+    "observed_at": "2026-12-02T08:22:38.572422+00:00", "period_end_date": "2026-09-30",
     "period_status": "SINGLE_SOURCE", "period_type": "TTM", "provider_period_end_timestamp":
     null, "selected_source": "stockanalysis.com", "source_metadata": {"stockanalysis.com":
     {"currency": null, "period_end_date": "2026-09-30", "period_type": "TTM", "source_url":
     "https://stockanalysis.com/stocks/AZN/statistics/", "unit": "provider_financial_currency"}},
     "unit": "provider_financial_currency", "values": {"stockanalysis.com": 10210000000.0}},
     "operating_margin_pct": {"currency": null, "non_comparable_reason": "missing_period_unit_or_cutoff",
-    "non_comparable_values": {"yfinance": 25.802999999999997}, "observed_at": "2026-11-20T18:55:22.202796+00:00",
+    "non_comparable_values": {"yfinance": 25.802999999999997}, "observed_at": "2026-12-02T08:22:38.572422+00:00",
     "period_end_date": "2026-09-30", "period_status": "SINGLE_SOURCE", "period_type":
     "TTM", "provider_period_end_timestamp": null, "selected_source": "stockanalysis.com",
     "source_metadata": {"stockanalysis.com": {"currency": null, "period_end_date":
@@ -769,14 +656,14 @@ research_input_snapshot:
     "2026-09-30", "period_type": "PROVIDER_REPORTED_UNSPECIFIED", "unit": "percentage_points"}},
     "unit": "percentage_points", "values": {"stockanalysis.com": 25.8}}, "revenue_growth_pct":
     {"currency": null, "non_comparable_reason": "missing_period_unit_or_cutoff", "non_comparable_values":
-    {"yfinance": 6.7}, "observed_at": "2026-11-20T18:55:22.202796+00:00", "period_end_date":
+    {"yfinance": 6.7}, "observed_at": "2026-12-02T08:22:38.572422+00:00", "period_end_date":
     "2026-09-30", "period_status": "SINGLE_SOURCE", "period_type": "TTM", "provider_period_end_timestamp":
     null, "selected_source": "stockanalysis.com", "source_metadata": {"stockanalysis.com":
     {"currency": null, "period_end_date": "2026-09-30", "period_type": "TTM", "source_url":
     "https://stockanalysis.com/stocks/azn/financials/", "unit": "percentage_points"},
     "yfinance": {"currency": null, "period_end_date": "2026-09-30", "period_type":
     "PROVIDER_REPORTED_UNSPECIFIED", "unit": "percentage_points"}}, "unit": "percentage_points",
-    "values": {"stockanalysis.com": 7.32}}}, "observed_at": "2026-11-20T18:55:22.202796+00:00",
+    "values": {"stockanalysis.com": 7.32}}}, "observed_at": "2026-12-02T08:22:38.572422+00:00",
     "period_end": "2026-09-30", "sources_used": ["stockanalysis.com", "yfinance"]}'
   geography: ''
   insider_ownership: 0
@@ -796,7 +683,7 @@ research_input_snapshot:
     Komboglyze,
   revenue: 62380000000.0
   revenue_growth: 7.32
-  roic: 17.15
+  roic: 18.0
   scenario_financial_evidence:
     source_observations:
       cash_and_investments_history:
@@ -937,14 +824,14 @@ research_input_snapshot:
         unit: null
     validated_metric_observations: {}
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    240.0, "low": 158.0, "mean": 209.91, "median": 209.91, "observed_at": "2026-11-21T14:27:14.980408-03:00",
-    "sources": [{"as_of_date": "2026-11-21", "name": "stockanalysis", "observed_at":
-    "2026-11-21T14:27:14.980408-03:00", "observed_date": "2026-11-21", "target_price":
-    209.91, "url": "https://stockanalysis.com/stocks/azn/forecast/"}, {"as_of_date":
-    "2026-11-21", "name": "yfinance", "observed_at": "2026-11-21T14:27:14.980408-03:00",
-    "observed_date": "2026-11-21", "target_price": 209.90833, "url": "https://finance.yahoo.com/quote/AZN/"}]},
-    "current_quote": {"as_of_date": "2026-11-20", "currency": "USD", "price": 176.0500030517578,
-    "sources": [{"as_of_date": "2026-11-20", "name": "yfinance", "url": "https://finance.yahoo.com/quote/AZN/"}]}}'
+    240.0, "low": 158.0, "mean": 209.34, "median": 209.34, "observed_at": "2026-12-02T07:11:12.163845-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T07:11:12.163845-03:00", "observed_date": "2026-12-02", "target_price":
+    209.34, "url": "https://stockanalysis.com/stocks/azn/forecast/"}, {"as_of_date":
+    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T07:11:12.163845-03:00",
+    "observed_date": "2026-12-02", "target_price": 209.33833, "url": "https://finance.yahoo.com/quote/AZN/"}]},
+    "current_quote": {"as_of_date": "2026-12-01", "currency": "USD", "price": 181.4600067138672,
+    "sources": [{"as_of_date": "2026-12-01", "name": "yfinance", "url": "https://finance.yahoo.com/quote/AZN/"}]}}'
   sector: Healthcare
   ticker: AZN
 research_trigger:
@@ -952,115 +839,122 @@ research_trigger:
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: 90a28e367bd80b0318de50dbf4182bee2fbdf09e15902135f72a811a27f71976
+    sha256: ae036915c8e75bd8702003c04521965faf4ffde2d65bb8719d32dcbdb16f9b5a
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   trigger_type: monthly
-  triggered_at: '2026-11-21T14:27:40.240105-03:00'
+  triggered_at: '2026-12-02T07:13:04.560912-03:00'
 resumen_ejecutivo: ''
 risk_flags:
-- metric: current_ratio
-  observation: 1.01 al 2026-09-30; no está por debajo del umbral.
-  source: https://stockanalysis.com/stocks/AZN/statistics/
+- assessment_note: Observación para Assessment, no decisión de compra.
+  metric: current_ratio
+  observation: 'El resumen reporta 1.01 al 2026-09-30; no cruza el umbral configurado.
+    Fuente indicada: https://stockanalysis.com/stocks/AZN/statistics/.'
   threshold: below 0.5
-- metric: dilution_yoy_pct
-  observation: 'No evaluable: falta una serie comparable de acciones diluidas o en
-    circulación.'
+- assessment_note: No inferir cruce o ausencia de cruce del umbral.
+  metric: net_debt_ebitda
+  observation: No validado; los inputs no tienen respaldo en trusted_source_urls y
+    la medida de efectivo reportada se denomina cash and investments.
+  threshold: above 4.0
+- assessment_note: No tratar el cero reportado como cobertura validada.
+  metric: interest_coverage
+  observation: El paquete reporta interest_coverage_ratio = 0 al 2026-09-30, pero
+    no aporta interés expense ni una URL de trusted_source_urls para validar el dato.
+  threshold: below 2.0
+- assessment_note: No inferir cruce o ausencia de cruce del umbral.
+  metric: dilution_yoy_pct
+  observation: 'No disponible: faltan acciones diluidas en dos períodos comparables
+    y URL verificable.'
   threshold: above 10%
-- metric: interest_coverage
-  observation: La fuente reporta 0 al 2026-09-30, pero no se aporta gasto por intereses
-    para verificar el cálculo EBIT / gasto por intereses; observación no validada.
-  source: https://stockanalysis.com/stocks/AZN/statistics/
-  threshold: below 2.0x
-- metric: negative_fcf_runway_months
-  observation: 'No aplicable a los datos reportados: el FCF TTM al 2026-09-30 es positivo,
-    USD 10.210 millones.'
-  source: https://stockanalysis.com/stocks/AZN/statistics/
-  threshold: below 12 months
-- metric: net_debt_ebitda
-  observation: 'No validado: el net cash reportado es -USD 26.159 millones y EBITDA
-    TTM USD 21.280 millones, pero falta una URL permitida en trusted_source_urls y
-    validación de alcance.'
-  threshold: above 4.0x
-- metric: share_count_cagr_3y_pct
-  observation: 'No evaluable: faltan datos comparables de acciones para el período
-    de hace tres años.'
+- assessment_note: Observación para Assessment, no decisión de compra.
+  metric: share_count_cagr_3y_pct
+  observation: 'No disponible: faltan observaciones históricas compatibles de acciones
+    y URL verificable.'
   threshold: above 5%
+- assessment_note: El umbral se refiere a runway cuando el FCF es negativo.
+  metric: negative_fcf_runway_months
+  observation: 'No aplica a los datos reportados: el FCF TTM es positivo al 2026-09-30.'
+  threshold: below 12 months
 scenario_analysis:
-  as_of_date: '2026-11-21'
+  as_of_date: '2026-12-02'
   currency: USD
-  horizon_date: '2027-11-21'
+  horizon_date: '2027-12-02'
   scenarios:
   - falsifiers:
-    - El FCF posterior supera de forma sostenida el nivel reportado para FY 2025.
+    - Evidencia financiera posterior que muestre recuperación sostenida del FCF en
+      períodos comparables.
     id: BEAR
     key_assumptions:
-    - El FCF TTM de USD 10.210 millones no recupera el nivel de USD 11.765 millones
-      reportado para FY 2025.
-    - El extremo bajo del rango de analistas sigue siendo una referencia pertinente
-      al horizonte.
-    rationale: Ancla en el extremo bajo del rango de analistas observado, no valoración
-      intrínseca. Es consistente con un resultado adverso en que la caída del FCF
-      TTM frente al FY 2025 persiste.
+    - Se utiliza el extremo bajo del rango de objetivos de analistas como ancla observada,
+      no como valoración intrínseca.
+    - El paquete no permite cuantificar el impacto futuro del FCF ni de la cartera
+      de productos.
+    rationale: 'Ancla observada: extremo bajo del consenso de analistas al 2026-12-02.
+      Es un resultado adverso plausible si el descenso de FCF TTM persiste y el crecimiento
+      de ingresos no se traduce en mayor generación de caja; esos supuestos no son
+      una previsión publicada.'
     sources:
-    - as_of_date: '2026-11-21'
-      name: stockanalysis, consenso de analistas
+    - as_of_date: '2026-12-02'
+      name: stockanalysis
       url: https://stockanalysis.com/stocks/azn/forecast/
     - as_of_date: '2026-09-30'
-      name: stockanalysis, estadísticas financieras
+      name: Stockanalysis financial statistics
       url: https://stockanalysis.com/stocks/AZN/statistics/
     target_price: 158
   - falsifiers:
-    - Los ingresos se contraen o el margen bruto cae materialmente respecto del nivel
-      reportado.
+    - Contracción persistente de ingresos o deterioro de FCF en períodos comparables.
     id: BULL
     key_assumptions:
-    - El crecimiento de ingresos observado hasta el TTM terminado el 2026-09-30 continúa.
-    - El margen bruto se mantiene cerca del 81.78% reportado para ese período.
-    rationale: Ancla en el extremo alto del rango de analistas observado, no valoración
-      intrínseca. Es consistente con un resultado favorable en que continúa el crecimiento
-      de ingresos y se sostiene el margen bruto reportado.
+    - Se utiliza el extremo alto del rango de objetivos de analistas como ancla observada,
+      no como valoración intrínseca.
+    - La continuidad del crecimiento financiero es un supuesto de escenario, no una
+      guía empresarial incluida en la evidencia.
+    rationale: 'Ancla observada: extremo alto del consenso de analistas al 2026-12-02.
+      Un resultado favorable sería compatible con continuidad del crecimiento de ingresos
+      y beneficio neto reportados, pero el paquete no demuestra que ese crecimiento
+      vaya a persistir ni que mejore el FCF.'
     sources:
-    - as_of_date: '2026-11-21'
-      name: stockanalysis, consenso de analistas
+    - as_of_date: '2026-12-02'
+      name: stockanalysis
       url: https://stockanalysis.com/stocks/azn/forecast/
     - as_of_date: '2026-09-30'
-      name: stockanalysis, estadísticas financieras
+      name: Stockanalysis financial statistics
       url: https://stockanalysis.com/stocks/AZN/statistics/
     target_price: 240
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 55
+score_general: 48
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-11-21T14:27:14.980408-03:00'
+  calculado_at: '2026-12-02T07:11:12.163845-03:00'
   fuentes:
-    stockanalysis: 209.91
-    yfinance: 209.90833
-  mediana: 209.91
+    stockanalysis: 209.34
+    yfinance: 209.33833
+  mediana: 209.34
   n_fuentes: 2
-  promedio: 209.91
+  promedio: 209.34
   source_references:
-  - as_of_date: '2026-11-21'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-11-21T14:27:14.980408-03:00'
-    observed_date: '2026-11-21'
-    target_price: 209.91
+    observed_at: '2026-12-02T07:11:12.163845-03:00'
+    observed_date: '2026-12-02'
+    target_price: 209.34
     url: https://stockanalysis.com/stocks/azn/forecast/
-  - as_of_date: '2026-11-21'
+  - as_of_date: '2026-12-02'
     name: yfinance
-    observed_at: '2026-11-21T14:27:14.980408-03:00'
-    observed_date: '2026-11-21'
-    target_price: 209.90833
+    observed_at: '2026-12-02T07:11:12.163845-03:00'
+    observed_date: '2026-12-02'
+    target_price: 209.33833
     url: https://finance.yahoo.com/quote/AZN/
   target_high: 240.0
   target_low: 158.0
-tesis_inversion: La tesis a investigar es si el crecimiento de ingresos y la estabilidad
-  del margen bruto pueden sostener la generación de caja pese a la caída del FCF TTM
-  frente al FY 2025. El paquete no aporta evidencia suficiente sobre pipeline, mercado
-  direccionable, penetración, retornos sobre capital, ventaja competitiva o asignación
-  de capital para validar esa tesis.
+tesis_inversion: AstraZeneca desarrolla y comercializa medicamentos de prescripción.
+  La evidencia financiera disponible muestra crecimiento de ingresos y beneficio neto
+  entre FY 2023 y TTM al 2026-09-30, junto con margen bruto TTM de 81.78%; el FCF
+  TTM reportado disminuyó frente al período comparativo. Sin evidencia sobre pipeline,
+  cuotas de mercado, vencimientos, retornos incrementales sobre capital o asignación
+  de capital, no puede validarse la durabilidad del crecimiento ni la ventaja competitiva.
 ticker: AZN
 version: '3.0'
