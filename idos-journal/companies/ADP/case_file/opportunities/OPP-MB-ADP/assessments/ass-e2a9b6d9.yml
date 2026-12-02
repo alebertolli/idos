@@ -1,0 +1,34 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación requerida; calidad operativa y valoración insuficientemente
+  verificadas'
+- 'Market error: No se valida un error de valoración: el precio actual supera el objetivo
+  medio informado, pero no hay método de valoración con inputs suficientes para estimar
+  valor intrínseco.'
+- 'Thesis: ADP ofrece servicios de nómina y gestión de capital humano mediante Employer
+  Services y PEO, con plataformas cloud descritas en el resumen financiero. Las series
+  financieras aportadas muestran expansi'
+generated_at: '2026-12-02T06:13:05.290582-03:00'
+id: ass-e2a9b6d9
+recommendation: REVIEW
+risks:
+- evidencia: El paquete financiero incluye observaciones y URLs de origen, pero ninguna
+    URL aparece en trusted_source_urls.
+  riesgo: 'La cobertura de fuentes verificables es limitada: trusted_source_urls está
+    vacío, lo que impide validar ratios con las reglas de citación solicitadas.'
+- evidencia: El resumen describe productos y segmentos, pero deja geografía, productos
+    adicionales y moat sin datos.
+  riesgo: No se aporta evidencia sobre tamaño del mercado, penetración, retención,
+    competencia o erosión de la ventaja competitiva.
+- evidencia: Observación TTM al 2026-09-30; no debe interpretarse como cobertura económica
+    verificada.
+  riesgo: La razón de cobertura de intereses figura como 0 en la fuente financiera,
+    pero el paquete no explica su significado ni aporta el gasto por intereses.
+- evidencia: Cotización de USD 312.42 al 2026-12-01; objetivos bajo/medio/alto de
+    USD 250/USD 304.94/USD 365 al 2026-12-02.
+  riesgo: El precio objetivo medio informado es inferior a la cotización observada,
+    aunque el rango de objetivos es amplio.
+score: 57
+status: COMPLETED
+version: '3.0'

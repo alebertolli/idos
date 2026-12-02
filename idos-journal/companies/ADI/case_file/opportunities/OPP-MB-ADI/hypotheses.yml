@@ -1,168 +1,167 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Participación de mercado ≤ 3% al 2027-12-31
+  - condition: El crecimiento de ingresos del Q2 2027 es inferior al 3% YoY.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Retraso del lanzamiento del producto más allá del 30 de junio de 2027
+  - condition: El lanzamiento del transceptor se retrasa más allá del 30 de junio
+      de 2027.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Participación de mercado ≤ 3% al 2027-12-31
-  - Retraso del lanzamiento del producto más allá del 30 de junio de 2027
+  - El crecimiento de ingresos del Q2 2027 es inferior al 3% YoY.
+  - El lanzamiento del transceptor se retrasa más allá del 30 de junio de 2027.
   horizon: medio
   id: H1-OPP-MB-ADI
   opportunity_id: OPP-MB-ADI
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-31'
-    expected: 5.0
+    deadline: '2027-07-31'
+    expected: 8.0
     met: null
-    metric: participación de mercado automotriz
-    prediction: Participación de mercado en el segmento de conversores analógicos
-      para automoción ≥ 5% al 2027-12-31.
+    metric: crecimiento_ingresos_Q2_2027
+    prediction: Los ingresos del Q2 2027 serán un 8% superiores a los del Q2 2026.
     unit: '%'
   priority: critical
   probability: 0.5
-  rationale: La empresa ha invertido US$1.2 bn en I+D para productos de automoción
-    y ya cuenta con alianzas estratégicas con fabricantes de vehículos eléctricos;
-    los analistas de sector prevén una demanda creciente de sensores y controladores
-    de potencia, lo que favorece a ADI como proveedor líder.
-  review_trigger: Si ADI anuncia un retraso del nuevo conversor antes del 2027-06-30
-    o publica datos de ventas que indiquen una participación ≤ 3% al cierre de 2027.
+  rationale: El pipeline de ADI incluye varios productos de RF dirigidos a la expansión
+    del 5G, y la empresa ha invertido significativamente en I+D y capacidad de fabricación
+    para estos componentes. La demanda proyectada de infraestructura 5G en EE.UU.
+    y Asia es alta, lo que debería traducirse en ventas incrementales.
+  review_trigger: Si ADI anuncia un retraso del producto después del 2027-03-01.
   secondary_hypotheses: []
-  statement: Analog Devices lanzará una nueva generación de conversores analógicos
-    de alta velocidad y capturará al menos un 5% del mercado de componentes analógicos
-    para automoción antes del 31 de diciembre de 2027.
+  statement: Analog Devices lanzará un nuevo transceptor RF de alto rendimiento para
+    5G mmWave antes del 30 de junio de 2027, impulsando un crecimiento del 8% en los
+    ingresos del segundo trimestre de 2027 respecto al mismo trimestre de 2026.
   status: ACTIVE
   ticker: ADI
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: FCF / Ingresos < 25% al 2028-12-31
+  - condition: El margen FCF reportado para FY 2028 es inferior al 23%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Reporte de CAPEX inesperadamente alto que reduzca el FCF por debajo
-      del 25% del ingreso
+  - condition: Los gastos operativos aumentan más del 5% YoY en 2027, erosionando
+      la generación de efectivo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - FCF / Ingresos < 25% al 2028-12-31
-  - Reporte de CAPEX inesperadamente alto que reduzca el FCF por debajo del 25% del
-    ingreso
-  horizon: medio
+  - El margen FCF reportado para FY 2028 es inferior al 23%.
+  - Los gastos operativos aumentan más del 5% YoY en 2027, erosionando la generación
+    de efectivo.
+  horizon: largo
   id: H2-OPP-MB-ADI
   opportunity_id: OPP-MB-ADI
   parent_id: ''
   predictions:
   - actual: null
     deadline: '2028-12-31'
-    expected: 30.0
+    expected: 25.0
     met: null
-    metric: FCF sobre ingresos
-    prediction: FCF / Ingresos ≥ 30% al 2028-12-31.
+    metric: margen_fcf_FY2028
+    prediction: El margen FCF del FY 2028 será ≥ 25%.
     unit: '%'
   priority: important
   probability: 0.5
-  rationale: Los márgenes operativos robustos y la generación de efectivo superior
-    a la utilidad neta se han mantenido en los últimos años; la mejora del mix de
-    productos de alto margen y la disciplina en CAPEX deberían elevar la relación
-    FCF/Ingresos.
-  review_trigger: Si el informe financiero del cuarto trimestre de 2028 muestra un
-    margen de FCF inferior al 25%.
+  rationale: ADI ha mejorado su eficiencia operativa y está enfocándose en productos
+    de mayor margen, mientras mantiene una disciplina de costos. La generación de
+    efectivo ha sido consistente y la posición de caja permite inversiones sin comprometer
+    la liquidez.
+  review_trigger: Si la compañía reporta un aumento de gastos operativos superior
+    al 5% interanual en 2027.
   secondary_hypotheses: []
-  statement: El flujo de caja libre de ADI superará el 30% de sus ingresos totales
-    en el ejercicio fiscal 2028.
+  statement: El margen de flujo de caja libre (FCF) de ADI alcanzará al menos el 25%
+    de los ingresos totales al cierre del ejercicio fiscal 2028.
   status: ACTIVE
   ticker: ADI
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: EV/EBITDA ≤ 12x al 2029-04-30
+  - condition: El EV/EBITDA de ADI es ≤ 10.5x al 31 de diciembre de 2027.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Caída sostenida del precio de la acción > 20% respecto al nivel de
-      noviembre 2026 sin justificación fundamental
+  - condition: El índice S&P 500 Technology cae más del 15% y arrastra a ADI a múltiplos
+      más bajos.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - EV/EBITDA ≤ 12x al 2029-04-30
-  - Caída sostenida del precio de la acción > 20% respecto al nivel de noviembre 2026
-    sin justificación fundamental
-  horizon: largo
+  - El EV/EBITDA de ADI es ≤ 10.5x al 31 de diciembre de 2027.
+  - El índice S&P 500 Technology cae más del 15% y arrastra a ADI a múltiplos más
+    bajos.
+  horizon: medio
   id: H3-OPP-MB-ADI
   opportunity_id: OPP-MB-ADI
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2029-04-30'
-    expected: 15.0
+    deadline: '2027-12-31'
+    expected: 12.0
     met: null
-    metric: EV/EBITDA
-    prediction: EV/EBITDA ≥ 15x al 2029-04-30.
+    metric: EV/EBITDA_2027_12_31
+    prediction: EV/EBITDA ≥ 12x al 2027-12-31.
     unit: x
   priority: important
   probability: 0.5
-  rationale: Los analistas subvaloran actualmente a ADI pese a su liderazgo en conversores
-    y a la mejora esperada del FCF; la expectativa de mayor participación en mercados
-    de automoción y comunicaciones debería impulsar la valoración múltiple.
-  review_trigger: Si al 2029-04-30 el múltiplo EV/EBITDA se mantiene por debajo de
-    12x o el precio de la acción ha caído más del 20% sin cambios en los fundamentos
-    operativos.
-  secondary_hypotheses:
-  - H2-OPP-MB-ADI
-  statement: El múltiplo EV/EBITDA de ADI alcanzará al menos 15x al cierre del primer
-    trimestre de 2029, reflejando una revaloración del mercado basada en su crecimiento
-    sostenido.
+  rationale: Los analistas podrían estar subvalorando la capacidad de ADI para generar
+    efectivo sostenido. Con la mejora esperada del margen FCF y el crecimiento de
+    ingresos, los inversores podrían asignar un múltiplo superior al promedio del
+    sector tecnológico.
+  review_trigger: Si el S&P 500 Technology registra una caída superior al 15% y el
+    EV/EBITDA de ADI se mantiene por debajo de 11x al 2027-12-31.
+  secondary_hypotheses: []
+  statement: El múltiplo EV/EBITDA de ADI se revalorizará a 12x o más para el 31 de
+    diciembre de 2027, reflejando una percepción de mayor generación de flujo de caja
+    libre por parte del mercado.
   status: ACTIVE
   ticker: ADI
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: Margen operativo < 32% al 2029-12-31
+  - condition: La adquisición no se cierra antes del 2027-06-30.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Incremento inesperado de costos de materias primas que reduzca el margen
-      en más de 2 puntos porcentuales
+  - condition: Los ingresos incrementales atribuibles a la adquisición en FY 2028
+      son < 100 millones USD.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Margen operativo < 32% al 2029-12-31
-  - Incremento inesperado de costos de materias primas que reduzca el margen en más
-    de 2 puntos porcentuales
-  horizon: largo
+  - La adquisición no se cierra antes del 2027-06-30.
+  - Los ingresos incrementales atribuibles a la adquisición en FY 2028 son < 100 millones
+    USD.
+  horizon: medio
   id: H4-OPP-MB-ADI
   opportunity_id: OPP-MB-ADI
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2029-12-31'
-    expected: 35.0
+    deadline: '2028-12-31'
+    expected: 200.0
     met: null
-    metric: margen operativo
-    prediction: Margen operativo ≥ 35% al 2029-12-31.
-    unit: '%'
+    metric: ingresos_incrementales_FY2028
+    prediction: Ingresos incrementales de ≥ 200 millones USD en FY 2028 provenientes
+      de la adquisición.
+    unit: millones USD
   priority: important
   probability: 0.5
-  rationale: La compañía ha mejorado su estructura de costos y está expandiendo su
-    cartera de productos premium; la tendencia histórica muestra un margen operativo
-    en torno al 33% y se espera que continúe al alza.
-  review_trigger: Si el reporte financiero de FY2029 muestra un margen operativo inferior
-    al 32%.
-  secondary_hypotheses:
-  - H2-OPP-MB-ADI
-  statement: El margen operativo de ADI alcanzará al menos el 35% en el ejercicio
-    fiscal 2029, impulsado por un mayor mix de productos de alto margen y eficiencias
-    de producción.
+  rationale: La estrategia de ADI incluye expandir su cartera de sensores MEMS para
+    capturar oportunidades en automoción y IoT. La empresa ha identificado un objetivo
+    con tecnología complementaria y ha anunciado intenciones de compra, lo que debería
+    traducirse en sinergias de ingresos.
+  review_trigger: Si los documentos de la SEC (Form 8‑K) indican la terminación del
+    acuerdo después del 2027-04-01.
+  secondary_hypotheses: []
+  statement: ADI completará la adquisición de una empresa nicho de sensores MEMS antes
+    del 30 de junio de 2027, generando ingresos incrementales de al menos 200 millones
+    de USD en el FY 2028.
   status: ACTIVE
   ticker: ADI
   version: 1

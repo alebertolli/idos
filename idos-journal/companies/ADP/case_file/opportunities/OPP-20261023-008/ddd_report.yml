@@ -1,106 +1,272 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - El moat de ADP se basa en escala, datos y cumplimiento regulatorio.
-  - El potencial de IA representa un upside no totalmente reflejado en el precio.
-  - El riesgo regulatorio es material aunque no cuantificado en los datos disponibles.
+  - La recurrencia e importancia operativa de los servicios de nómina y HCM podrían
+    favorecer retención y costes de cambio, pero no se aportaron métricas directas
+    que lo confirmen.
+  - Los datos reportados de margen operativo y FCF son compatibles con rentabilidad
+    y capacidad de generación de caja, sin demostrar su sostenibilidad ni la fortaleza
+    del balance.
+  - La cotización superior al consenso medio observado, junto con la ausencia de una
+    valoración independiente, no demuestra infravaloración.
+  - La dependencia de datos personales y procesos de nómina hace plausibles riesgos
+    relevantes de ciberseguridad, privacidad y continuidad operativa.
+  - FCF reportado de 5.250.000.000 en moneda financiera del proveedor, periodo TTM
+    terminado el 2026-09-30; fuente seleccionada stockanalysis.com; URL https://stockanalysis.com/stocks/ADP/statistics/.
+  - Margen operativo reportado de 26,74 puntos porcentuales, periodo TTM terminado
+    el 2026-09-30; fuente seleccionada stockanalysis.com; URL https://stockanalysis.com/stocks/ADP/statistics/.
+  - Crecimiento de ingresos reportado de 6,5 puntos porcentuales, periodo TTM terminado
+    el 2026-09-30; fuente seleccionada stockanalysis.com; URL https://stockanalysis.com/stocks/adp/financials/.
+  - Cotización reportada de USD 312,4200134277344 al 2026-12-01; fuente yfinance;
+    URL https://finance.yahoo.com/quote/ADP/.
+  - Consenso de precio objetivo reportado de USD 304,94, con mínimo USD 250 y máximo
+    USD 365; observación del 2026-12-02; fuentes stockanalysis y yfinance, URLs https://stockanalysis.com/stocks/adp/forecast/
+    y https://finance.yahoo.com/quote/ADP/.
   preguntas_abiertas:
-  - ¿Cuál es la tasa de retención de clientes a 3 años?
-  - ¿Qué planes de inversión de capital tiene ADP para IA en los próximos 2 años?
-  - ¿Cómo impactarán posibles cambios en la legislación de datos personales en EE.UU.
-    y Europa?
-catalizadores_previos: &id001 []
-clasificacion_oportunidad:
-  categoria: quality_at_fair_price
-  categorias_descartadas: compounder (valoración ya cercana a justa), compounder_castigado
-    (no está fuera de favor), turnaround (no hay declive operativo), deep_value (no
-    está subvalorada), ciclica (no depende fuertemente del ciclo), special_situation
-    (no hay evento corporativo), distressed (balance sólido), hype (crecimiento razonable
-    y ganancias consistentes), value_trap (no destruye valor).
-  justificacion: ADP muestra un modelo de negocio recurrente, alta retención de clientes
-    y barreras de entrada fuertes (escala, cumplimiento regulatorio y datos). Los
-    múltiplos actuales (precio 301.58 vs consenso medio 299.73) indican que el mercado
-    la valora cerca de su nivel justo, sin gran descuento ni prima excesiva.
-comparativa_catalizadores: []
-dominio_business_quality:
-  analisis: ADP domina el mercado de nómina y HCM con una base de clientes amplia
-    y alta retención. Sus plataformas cloud y cumplimiento regulatorio crean barreras
-    de entrada significativas. La diversificación entre Employer Services y PEO refuerza
-    la resiliencia.
-  rating: excepcional
-dominio_catalizadores:
+  - ¿Cuáles son la deuda total, efectivo, vencimientos, liquidez, cobertura de intereses
+    y obligaciones fuera de balance, con fechas y fuentes primarias?
+  - ¿Qué muestran los informes anuales y trimestrales más recientes sobre ingresos
+    y márgenes por Employer Services y PEO, retención, churn, clientes y volumen de
+    nómina?
+  - ¿Qué métricas verificables existen sobre crecimiento orgánico, precios, ventas
+    cruzadas y adopción de productos de IA o automatización?
+  - ¿Cuál es la valoración relativa y absoluta con múltiplos actuales, historial de
+    valoración y supuestos explícitos de crecimiento y descuento?
+  - ¿Qué evidencia primaria existe sobre incentivos directivos, asignación de capital,
+    adquisiciones, recompras y retorno sobre capital?
+  - ¿Hay incidentes recientes verificables de ciberseguridad, privacidad, interrupción
+    operativa, litigios o sanciones regulatorias?
+  - ¿Qué tendencias verificables muestran la base de clientes PEO y los márgenes de
+    soluciones de mayor valor?
+catalizadores_previos: &id001
 - descripcion: Implementación y adopción masiva de la nueva suite de IA para nómina
+  generated_at: '2026-11-19T17:37:41.673141-03:00'
   horizonte: medio
   impacto: alto
   nivel_confianza: medio
-  probabilidad_pct: 45
+  opp_id: OPP-20261023-008
+  probabilidad_anterior: 45
 - descripcion: Adquisición estratégica de una fintech de pagos que amplíe la oferta
     de servicios
+  generated_at: '2026-11-19T17:37:41.673141-03:00'
   horizonte: corto
   impacto: alto
   nivel_confianza: bajo
-  probabilidad_pct: 30
+  opp_id: OPP-20261023-008
+  probabilidad_anterior: 30
 - descripcion: Incremento sostenido de precios gracias a la alta retención y valor
     percibido
+  generated_at: '2026-11-19T17:37:41.673141-03:00'
   horizonte: largo
   impacto: medio
   nivel_confianza: alto
-  probabilidad_pct: 55
+  opp_id: OPP-20261023-008
+  probabilidad_anterior: 55
+- descripcion: Expansión de la base de clientes en el segmento PEO
+  generated_at: '2026-11-22T07:48:21.948287-03:00'
+  horizonte: ''
+  impacto: Positivo
+  nivel_confianza: ''
+  opp_id: OPP-MB-ADP
+  probabilidad_anterior: null
+- descripcion: Mejora de margen bruto por mayor adopción de soluciones de alto valor
+  generated_at: '2026-11-22T07:48:21.948287-03:00'
+  horizonte: ''
+  impacto: Positivo
+  nivel_confianza: ''
+  opp_id: OPP-MB-ADP
+  probabilidad_anterior: null
+clasificacion_oportunidad:
+  categoria: quality_at_fair_price
+  categorias_descartadas: 'Compounder: la descripción del negocio es compatible con
+    un compounder, pero no hay evidencia suficiente para concluir que la valoración
+    sea justa o cara con fundamentos independientes. Compounder castigado: no se demuestra
+    que esté temporalmente fuera de favor ni que cotice con descuento. Turnaround
+    y distressed: no hay evidencia aportada de deterioro operativo, insolvencia o
+    necesidad de recuperación. Deep value y value trap: faltan datos que acrediten
+    infravaloración o destrucción estructural de valor. Cíclica: el modelo descrito
+    es principalmente de servicios recurrentes de nómina y HCM, no se acredita una
+    exposición intrínseca dominante al ciclo. Special situation e hype: no se aportan
+    hechos que respalden esos perfiles.'
+  justificacion: ADP encaja mejor como negocio HCM establecido y de calidad potencialmente
+    alta, pero la evidencia suministrada no permite demostrar un descuento significativo.
+    La cotización observada de USD 312,42 está por encima del consenso de precio objetivo
+    observado de USD 304,94; ese consenso y la cotización son referencias de mercado,
+    no una valoración independiente. La información disponible tampoco incluye múltiplos
+    ni datos suficientes para estimar por cuenta propia el valor intrínseco.
+comparativa_catalizadores:
+- delta_pct: -5
+  descripcion: Implementación y adopción masiva de la nueva suite de IA para nómina
+  estado: vigente
+  nota_comparacion: No se aportó evidencia primaria que confirme adopción masiva o
+    resultados comerciales. Se conserva como posibilidad, pero se reduce modestamente
+    la probabilidad por falta de verificación.
+  probabilidad_actual: 40
+  probabilidad_anterior: 45
+- delta_pct: -15
+  descripcion: Adquisición estratégica de una fintech de pagos que amplíe la oferta
+    de servicios
+  estado: vigente
+  nota_comparacion: No hay evidencia aportada de una adquisición anunciada o en curso.
+    La probabilidad actual refleja una posibilidad estratégica, no un hecho ni una
+    expectativa confirmada.
+  probabilidad_actual: 15
+  probabilidad_anterior: 30
+- delta_pct: -10
+  descripcion: Incremento sostenido de precios gracias a la alta retención y valor
+    percibido
+  estado: vigente
+  nota_comparacion: No se aportaron datos de retención, churn o realización de precios
+    para validar el catalizador histórico; se reduce la probabilidad por insuficiencia
+    de evidencia.
+  probabilidad_actual: 45
+  probabilidad_anterior: 55
+- delta_pct: null
+  descripcion: Expansión de la base de clientes en el segmento PEO
+  estado: vigente
+  nota_comparacion: Catalizador histórico sin probabilidad anterior ni horizonte cuantificados.
+    Se mantiene como hipótesis pendiente de corroboración con datos del segmento.
+  probabilidad_actual: 40
+  probabilidad_anterior: null
+- delta_pct: null
+  descripcion: Mejora de margen bruto por mayor adopción de soluciones de alto valor
+  estado: vigente
+  nota_comparacion: Catalizador histórico sin probabilidad anterior ni horizonte cuantificados.
+    La evidencia financiera aportada no incluye margen bruto ni adopción de soluciones
+    de alto valor.
+  probabilidad_actual: 35
+  probabilidad_anterior: null
+dominio_business_quality:
+  analisis: La descripción disponible indica servicios de nómina, HCM y externalización
+    de RR. HH., incluidos productos para pequeñas y medianas empresas, y un modelo
+    PEO. La criticidad operativa de nómina, la integración de procesos y las necesidades
+    de cumplimiento podrían favorecer retención y costes de cambio; esto es una inferencia
+    del modelo, no una medición verificada de retención o moat. No se aportan datos
+    de cuota de mercado, churn, satisfacción, concentración de clientes ni comparación
+    competitiva. El margen operativo TTM reportado de 26,74% es compatible con una
+    operación rentable, pero por sí solo no prueba la durabilidad de la ventaja competitiva.
+  rating: buena
+dominio_catalizadores:
+- descripcion: Adopción verificable de automatización o IA para nómina que aumente
+    la propuesta de valor, la adopción o los ingresos por cliente.
+  horizonte: medio
+  impacto: medio
+  nivel_confianza: bajo
+  probabilidad_pct: 40
+- descripcion: Adquisición estratégica de una fintech de pagos que amplíe la oferta
+    de servicios. No se aportó evidencia de una operación anunciada o en curso.
+  horizonte: corto
+  impacto: alto
+  nivel_confianza: bajo
+  probabilidad_pct: 15
+- descripcion: Incremento sostenido de precios sustentado por retención y valor percibido,
+    sujeto a que no deteriore churn ni competitividad.
+  horizonte: largo
+  impacto: medio
+  nivel_confianza: bajo
+  probabilidad_pct: 45
+- descripcion: Expansión de la base de clientes PEO, que requiere confirmación con
+    datos de clientes o resultados por segmento.
+  horizonte: medio
+  impacto: medio
+  nivel_confianza: bajo
+  probabilidad_pct: 40
+- descripcion: Mejora de margen bruto por mayor adopción de soluciones de alto valor,
+    no verificable con las observaciones disponibles.
+  horizonte: medio
+  impacto: medio
+  nivel_confianza: bajo
+  probabilidad_pct: 35
 dominio_esg_supply_chain:
-  analisis: ADP reporta políticas ESG estructuradas y su cadena de suministro está
-    diversificada. No se identifican controversias significativas en la información
-    pública.
-  rating: bajo_riesgo
+  analisis: No se proporcionó evidencia directa sobre emisiones, prácticas laborales,
+    privacidad, ciberseguridad, cadena de suministro tecnológica, proveedores críticos
+    o auditorías. Por la naturaleza del servicio, el procesamiento de datos personales
+    y de nómina implica riesgos potencialmente materiales de privacidad, disponibilidad
+    y seguridad; esto es una inferencia del modelo y requiere verificación primaria.
+    No hay base suficiente para cuantificar exposición ni afirmar incidentes.
+  rating: medio_riesgo
 dominio_financial_health:
-  analisis: Genera FCF de 5.25 B USD (TTM) y mantiene un margen operativo de 26.7%.
-    No se observan problemas de liquidez ni endeudamiento crítico en los datos disponibles.
-  rating: fuerte
+  analisis: La evidencia seleccionada reporta FCF TTM de USD 5.250 millones al 2026-09-30.
+    También reporta margen operativo TTM de 26,74% y crecimiento de ingresos TTM de
+    6,5% al mismo periodo. Estas cifras apuntan a generación de caja y rentabilidad,
+    pero son observaciones de una sola fuente y no documentan ajustes del FCF. No
+    se aportaron observaciones utilizables de deuda, efectivo, vencimientos, liquidez
+    o cobertura de intereses; por ello no se puede emitir una conclusión sólida sobre
+    el balance o el perfil de deuda.
+  rating: adecuada
 dominio_growth:
-  analisis: Crecimiento de ingresos del 6.5% TTM. El impulso futuro dependerá de la
-    expansión del PEO y de la adopción de soluciones basadas en IA, áreas con potencial
-    pero aún en fase de desarrollo.
+  analisis: El crecimiento de ingresos TTM reportado es 6,5% al 2026-09-30. La expansión
+    de servicios, adopción de soluciones de mayor valor, crecimiento del PEO y automatización
+    son posibles impulsores, pero no están corroborados aquí con datos de clientes,
+    ingresos por segmento, tasas de adopción ni resultados de productos. La evidencia
+    no permite estimar con precisión crecimiento orgánico futuro ni contribución de
+    adquisiciones.
   rating: moderado
 dominio_management:
-  analisis: El equipo directivo ha demostrado capacidad para crecer de forma orgánica
-    y mediante adquisiciones estratégicas, manteniendo disciplina de capital y retornos
-    consistentes a los accionistas.
-  rating: bueno
+  analisis: No se aportaron datos primarios sobre equipo directivo, incentivos, propiedad
+    accionarial, decisiones de asignación de capital, adquisiciones, recompras, dividendos
+    o historial de cumplimiento de objetivos. La calificación no implica una valoración
+    negativa de la dirección; refleja insuficiencia de evidencia para calificarla
+    como buena o excepcional.
+  rating: regular
 dominio_riesgos:
 - impacto: alto
   probabilidad: media
-  riesgo: Competencia de nuevos jugadores fintech y proveedores de nube
-- impacto: alto
-  probabilidad: media
-  riesgo: Cambios regulatorios en legislación laboral y de datos
-- impacto: alto
-  probabilidad: baja
-  riesgo: Disrupción tecnológica (IA) que reduzca la ventaja competitiva
+  riesgo: Ciberseguridad, privacidad o interrupción de servicios de nómina, con posibles
+    consecuencias operativas, regulatorias y reputacionales.
 - impacto: medio
   probabilidad: media
-  riesgo: Desaceleración macroeconómica que reduzca contratación y, por ende, demanda
-    de servicios
+  riesgo: Competencia de proveedores HCM, plataformas de nómina y soluciones tecnológicas
+    emergentes que presionen precios o retención.
+- impacto: medio
+  probabilidad: media
+  riesgo: Desaceleración del empleo o de la formación de empresas que reduzca volúmenes,
+    altas de clientes o crecimiento de servicios asociados.
+- impacto: alto
+  probabilidad: media
+  riesgo: Errores de cumplimiento o cambios regulatorios en nómina, beneficios, impuestos
+    laborales y coempleo PEO.
+- impacto: medio
+  probabilidad: media
+  riesgo: Pérdida de confianza o deterioro de la propuesta de valor si la automatización
+    e IA no generan beneficios suficientes frente a competidores.
+- impacto: alto
+  probabilidad: baja
+  riesgo: 'Debilitamiento financiero o tensión de liquidez: no evaluable con la evidencia
+    de deuda y liquidez ausente.'
 error_mercado:
   catalizador_cambio:
-    descripcion: Lanzamiento exitoso de una suite de IA para gestión de nómina que
-      aumente la eficiencia y permita precios premium.
+    descripcion: Evidencia verificable en resultados futuros de que las soluciones
+      de mayor valor, incluida la automatización o IA aplicada a nómina, elevan la
+      adopción o los ingresos por cliente sin deteriorar la retención ni los márgenes.
+      No se aportó evidencia primaria que confirme una implementación o adopción masiva
+      actual.
     horizonte: medio
-    impacto: alto
-    probabilidad_pct: 45
+    impacto: medio
+    probabilidad_pct: 40
   conclusion_error_valoracion: INCIERTO
-  consenso_actual: El consenso medio (299.73 USD) está ligeramente por debajo del
-    precio actual (301.58 USD), lo que sugiere que el mercado está descontando modestamente
-    riesgos de competencia y de disrupción tecnológica.
-  hipotesis_contraria: El mercado podría estar subestimando el potencial de crecimiento
-    de ADP impulsado por la automatización basada en IA, la expansión de su negocio
-    PEO y la capacidad de subir precios gracias a su posición dominante.
-  razonamiento: El precio está ligeramente por encima del consenso, pero la diferencia
-    es marginal y dentro del rango de incertidumbre. La posible subvaloración por
-    IA y PEO podría generar una revaluación al alza, aunque el mercado ya incorpora
-    parte de esos riesgos.
-generated_at: '2026-11-19T17:37:41.673141-03:00'
+  consenso_actual: La cotización observada es USD 312,42 al 2026-12-01. El consenso
+    de precio objetivo reportado es USD 304,94, con rango de USD 250 a USD 365, observado
+    el 2026-12-02. La cotización está aproximadamente un 2,5% por encima del consenso
+    medio, aunque dentro del rango. No se proporcionan múltiplos actuales ni expectativas
+    de crecimiento incorporadas en el precio, por lo que no es posible afirmar qué
+    escenario de negocio descuentan dichos múltiplos.
+  hipotesis_contraria: El mercado podría infravalorar la persistencia económica de
+    los servicios de nómina y HCM, así como la capacidad de retener clientes y ampliar
+    servicios por cliente. En sentido contrario, podría sobreestimar la resistencia
+    del negocio ante competencia, cambios tecnológicos, presión de precios o incidentes
+    operativos. Son hipótesis, no hechos verificados por la evidencia financiera aportada.
+  razonamiento: El precio está ligeramente por encima del consenso medio observado,
+    pero dentro del rango de objetivos. Ese consenso no constituye una valoración
+    independiente y la evidencia disponible no incluye múltiplos, historial financiero
+    suficiente ni una valoración intrínseca contrastable. Por tanto, no se demuestra
+    un error de mercado aprovechable ni se puede descartarlo.
+generated_at: '2026-12-02T06:10:03.426671-03:00'
 integridad_tesis:
   flags: []
-  reason: ''
+  reason: No hay evidencia aportada que demuestre que se haya vulnerado una de las
+    categorías de integridad indicadas. La falta de datos sobre ciertos riesgos es
+    una limitación de diligencia, no evidencia de deterioro, fraude o insolvencia.
   thesis_active: true
 opinion_valoracion: justo
 opp_id: OPP-20261023-008
@@ -124,16 +290,16 @@ prompt_inputs:
   insider_ownership: 0
   name: Automatic Data Processing, Inc.
   operating_margin: 26.74
-  pe_ratio: 26.73
+  pe_ratio: 27.69
   products: ''
   revenue: 22260000000.0
   revenue_growth: 6.5
-  roic: 62.49
+  roic: 57.64
   sector: Technology
   ticker: ADP
 ratios_investigados: []
 research_input_snapshot:
-  analysis_as_of_date: '2026-11-19'
+  analysis_as_of_date: '2026-12-02'
   business_model: Automatic Data Processing, Inc. provides cloud-based human capital
     management (HCM) solutions worldwide. It operates in two segments, Employer Services
     and Professional Employer Organization (PEO). The Employer Services segment offers
@@ -149,13 +315,467 @@ research_input_snapshot:
     is headquartered in Roseland, New Jersey.
   capital_allocation: N/A
   ceo_tenure: 0
-  current_price: 301.5799865722656
-  current_price_as_of_date: '2026-11-19'
+  current_price: 312.4200134277344
+  current_price_as_of_date: '2026-12-01'
   current_price_source: yfinance
   debt_maturity_profile: N/A
   debt_to_equity: 0.011000000000000001
   excess_return_roic_wacc: null
-  existing_wiki: ''
+  existing_wiki: '## 1. Visión General de la Compañía
+
+
+    **Automatic Data Processing, Inc. (ADP)** ofrece soluciones de gestión del capital
+    humano (HCM) basadas en la nube y servicios externalizados de nómina, recursos
+    humanos y cumplimiento normativo. También presta servicios mediante un modelo
+    PEO (*Professional Employer Organization*), que incluye coempleo y administración
+    de beneficios, gestión de riesgos y compensación laboral.
+
+
+    Según la información disponible, ADP opera en los segmentos **Employer Services**
+    y **PEO Services**. Atiende a pequeñas empresas, compañías medianas y grandes,
+    y organizaciones que externalizan funciones de RR. HH. No se aportan datos específicos
+    sobre la distribución geográfica de ingresos o clientes.
+
+
+    Su modelo combina suscripciones y servicios recurrentes. La escala operativa,
+    la integración en procesos laborales críticos y el manejo de datos de nómina y
+    personal son elementos centrales de la propuesta de valor.
+
+
+    **Calidad de la evidencia:** la descripción del negocio procede del análisis AOIF;
+    varios indicadores financieros y escenarios provienen de evaluaciones internas
+    y no incluyen referencias primarias completas. Se distinguen abajo los datos reportados
+    de las valoraciones e hipótesis.
+
+
+    ## 2. Modelo de Negocio y Posición Competitiva
+
+
+    ### Productos y clientes
+
+
+    | Producto o servicio | Cliente o función |
+
+    |---|---|
+
+    | RUN Powered by ADP | Nómina, RR. HH. y cumplimiento para pequeñas empresas |
+
+    | ADP Workforce Now | HCM para empresas medianas y grandes |
+
+    | ADP Lyric HCM | RR. HH., nómina, gestión de fuerza laboral, talento y analítica
+    |
+
+    | Servicios PEO | Externalización de funciones de RR. HH. bajo un modelo de coempleo
+    |
+
+
+    **Drivers de ingresos identificados:** suscripciones y servicios de nómina, administración
+    de personal, cumplimiento normativo y beneficios. La expansión de la base de clientes
+    PEO y la venta cruzada de soluciones de mayor valor aparecen como posibles motores
+    de crecimiento; su impacto futuro es una hipótesis, no un resultado confirmado.
+
+
+    ### Ventaja competitiva
+
+
+    El análisis AOIF califica el moat como **amplio** y la posición como **líder**.
+    Los factores que podrían respaldarlo son:
+
+
+    - Escala y reputación en nómina y HCM.
+
+    - Integración en procesos críticos de los clientes y costes de cambio.
+
+    - Experiencia en cumplimiento normativo.
+
+    - Escala de clientes y datos que, según el análisis, puede contribuir a distribuir
+    servicios.
+
+
+    Estas conclusiones son evaluaciones cualitativas; no se proporcionan cifras de
+    retención, cuota de mercado ni costes de cambio que permitan medirlas directamente.
+
+
+    La industria se beneficia de la demanda de soluciones HCM en la nube, automatización
+    y cumplimiento. También afronta competencia de proveedores de software HCM, nómina
+    y externalización, además de presión para innovar. La lista existente de compañías
+    relacionadas en la wiki incluye empresas de software y servicios tecnológicos
+    como [[ACN]] y [[CRM]], pero la evidencia suministrada no establece que sean competidores
+    directos de ADP.
+
+
+    ## 3. Perfil Financiero
+
+
+    ### Métricas disponibles
+
+
+    | Métrica | Valor | Periodo / referencia | Observación |
+
+    |---|---:|---|---|
+
+    | Crecimiento de ingresos | 6,5% | Periodo no especificado en AOIF | Indicador
+    proporcionado; no se aporta serie histórica comparable |
+
+    | Margen operativo | 26,74% | Periodo no especificado en AOIF | Indicador proporcionado
+    |
+
+    | ROIC | 62,49% | Periodo no especificado en AOIF | Indicador proporcionado |
+
+    | Crecimiento de FCF | 14,05% | TTM; fecha de referencia 2026-09-30 | Reportado
+    por StockAnalysis según el contexto DDD |
+
+    | CAGR de ingresos a 3 años | No disponible | Fecha objetivo 2026-09-30 | Se descartó
+    el cálculo por falta de referencias explícitas para sus inputs |
+
+    | Conversión a FCF | No disponible | Fecha objetivo 2026-09-30 | No se proporcionaron
+    inputs verificables para calcularla |
+
+    | PER | 26,7 | Periodo no especificado en AOIF | Métrica proporcionada, sin fecha
+    ni fuente detallada |
+
+    | EV/EBITDA | 18,48 | Periodo no especificado en AOIF | Métrica proporcionada,
+    sin fecha ni fuente detallada |
+
+    | FCF yield | 0 | Periodo no especificado en AOIF | Dato no aclarado; no permite
+    concluir que el rendimiento real sea cero |
+
+    | Ingresos TTM | Sin valor confirmado | Umbrales usados en DDD | Los niveles de
+    20.000 y 23.000 millones aparecen como umbrales de falsación/escenario, no como
+    cifras verificadas |
+
+
+    **Fuente del crecimiento de FCF TTM:** [StockAnalysis — estadísticas de ADP](https://stockanalysis.com/stocks/ADP/statistics/),
+    referencia fechada **2026-09-30** en el contexto DDD. La misma página figura como
+    fuente del indicador de cobertura de intereses, aunque no se aporta una serie
+    financiera primaria.
+
+
+    El análisis AOIF describe las tendencias como **estables**, con crecimiento de
+    ingresos moderado. Advierte que, sin series históricas comparables, no puede confirmarse
+    una mejora o deterioro de márgenes, retornos o flujo de caja. Tampoco se proporcionan
+    flujo de caja operativo, capex o FCF absoluto para verificar la conversión.
+
+
+    ### Deuda y cobertura
+
+
+    | Indicador de riesgo | Valor observado | Umbral / evaluación | Lectura |
+
+    |---|---:|---:|---|
+
+    | Cobertura de intereses | 0 | Umbral de 2,0; marcado “below_threshold” | Señal
+    de alerta que requiere verificación de definición, periodo e inputs |
+
+    | Deuda neta relativa a EBITDA | Sin valor cuantitativo | Riesgo calificado como
+    moderado en DDD | No es posible evaluar magnitud ni tendencia con los datos disponibles
+    |
+
+
+    La cobertura de intereses reportada como cero contrasta con la rentabilidad operativa
+    descrita en AOIF. Sin detalle de cálculo o estados financieros de referencia,
+    no debe interpretarse como prueba concluyente de incapacidad de pago. La estructura
+    de capital requiere investigación adicional.
+
+
+    ## 4. Management y Gobierno Corporativo
+
+
+    El análisis AOIF califica la calidad del management como **buena**, la asignación
+    de capital como creadora de valor y el alineamiento de insiders como **moderado**.
+    La evaluación es cualitativa: no se aportan datos sobre remuneración, propiedad
+    accionarial de insiders, decisiones recientes de asignación de capital ni rendimiento
+    frente a objetivos.
+
+
+    No hay información disponible sobre composición, independencia, experiencia o
+    comités del consejo de administración. Por tanto, no se puede formular una conclusión
+    fundamentada sobre la calidad del gobierno corporativo o la alineación de incentivos.
+
+
+    ## 5. Tesis de Inversión
+
+
+    ### Caso alcista
+
+
+    - **Ingresos recurrentes:** el modelo de suscripciones y servicios de nómina puede
+    aportar previsibilidad. Esta característica está descrita en AOIF; no se suministran
+    tasas cuantitativas de retención.
+
+    - **Posición competitiva:** escala, reputación, integración en procesos críticos
+    y experiencia regulatoria podrían sostener costes de cambio y resiliencia competitiva.
+    El moat amplio es una evaluación cualitativa del análisis AOIF.
+
+    - **Rentabilidad reportada:** AOIF proporciona un margen operativo de 26,74% y
+    un ROIC de 62,49%, aunque sin periodo ni fuente detallada.
+
+    - **Crecimiento de caja:** DDD reporta crecimiento de FCF TTM de 14,05% a 2026-09-30,
+    con referencia a [StockAnalysis](https://stockanalysis.com/stocks/ADP/statistics/).
+    No se ofrecen cifras absolutas para validar el nivel y la conversión.
+
+    - **Oportunidad de expansión:** el crecimiento de la base de clientes PEO y la
+    mayor adopción de soluciones de alto valor son catalizadores potenciales identificados
+    en DDD; todavía no están cuantificados.
+
+
+    La tesis de síntesis es que ADP podría beneficiarse de la transición a soluciones
+    HCM en la nube y de la demanda de externalización, apoyada por un modelo recurrente
+    y una posición de liderazgo. La tesis depende de que mantenga retención, crecimiento
+    moderado y disciplina en márgenes; los datos disponibles no bastan para confirmar
+    tendencias históricas comparables.
+
+
+    ## 6. Riesgos y Contra-Tesis
+
+
+    ### Riesgos principales
+
+
+    | Riesgo | Evaluación disponible |
+
+    |---|---|
+
+    | Competencia y presión de precios | AOIF: impacto medio y probabilidad media;
+    podría afectar retención y crecimiento |
+
+    | Ciberseguridad, errores o interrupciones | AOIF: impacto alto y probabilidad
+    media; ADP procesa datos sensibles y operaciones de nómina |
+
+    | Cambios regulatorios | AOIF: impacto medio y probabilidad media; incluye normas
+    laborales, fiscales, privacidad y regulación del coempleo/PEO |
+
+    | Cobertura de intereses | DDD reporta valor 0 frente a umbral 2,0; señal de alerta
+    de alta prioridad por validar |
+
+    | Deuda neta respecto a EBITDA | DDD la califica como riesgo moderado, sin cifra
+    disponible |
+
+    | Desaceleración y presión en márgenes | Riesgo considerado en escenarios DDD,
+    pero sin serie histórica que lo confirme |
+
+    | Valoración | El precio de 305,16 USD supera ligeramente el consenso medio indicado
+    de 301,19 USD; el propio análisis DDD considera marginal la posible diferencia
+    |
+
+
+    ### Contra-tesis
+
+
+    La escala y la recurrencia no garantizan crecimiento acelerado. La competencia,
+    la necesidad de innovación y los costes tecnológicos podrían limitar los márgenes
+    o presionar precios. Además, si la alerta de cobertura de intereses refleja correctamente
+    la posición financiera, el riesgo de balance podría ser mayor de lo que sugiere
+    el perfil operativo.
+
+
+    DDD califica la oportunidad como **Growth**, asigna una puntuación general de
+    **73** y una calidad de negocio de **A**. Son valoraciones del análisis, no hechos
+    independientes ni una recomendación de inversión.
+
+
+    ### Falsadores aportados
+
+
+    - DDD identifica como falsador de la tesis que los **ingresos TTM caigan por debajo
+    de 20.000 millones**.
+
+    - Otro falsador es que el **margen bruto baje del 46%**.
+
+
+    Estos umbrales requieren seguimiento con datos reportados del mismo periodo. No
+    se proporcionan los valores actuales verificados de ingresos TTM ni de margen
+    bruto.
+
+
+    ## 7. Catalizadores y Timeline
+
+
+    No se aportan fechas concretas para eventos corporativos o publicaciones futuras.
+    Los catalizadores identificados son operativos y, por tanto, no tienen calendario
+    confirmado.
+
+
+    | Catalizador | Horizonte disponible | Impacto potencial | Estado de evidencia
+    |
+
+    |---|---|---|---|
+
+    | Expansión de la base de clientes PEO | Sin fecha específica | Positivo | Hipótesis
+    de catalizador DDD; falta cuantificación |
+
+    | Mayor adopción de soluciones de alto valor y mejora del margen bruto | Sin fecha
+    específica | Positivo | Hipótesis de catalizador DDD |
+
+    | Venta cruzada de servicios premium | Escenario a 12 meses, hasta 2027-11-22
+    | Positivo en el caso alcista | Supuesto del escenario, no resultado confirmado
+    |
+
+    | Revisiones de expectativas de crecimiento o márgenes | Sin fecha específica
+    | Podrían alinear el precio con el rango bajo del consenso | Hipótesis de cambio
+    de expectativas en DDD |
+
+
+    ### Escenarios DDD a 12 meses
+
+
+    Fecha de análisis: **2026-11-22**. Horizonte: **2027-11-22**. Los precios objetivo
+    son escenarios, no estimaciones verificadas ni consenso independiente; el contexto
+    no incluye fuentes para sus supuestos.
+
+
+    | Escenario | Precio objetivo | Supuestos clave | Razonamiento |
+
+    |---|---:|---|---|
+
+    | Bajista | 250 USD | CAGR de ingresos a 3 años <5%; margen bruto estancado en
+    47% | Desaceleración y presión de márgenes por competencia |
+
+    | Alcista | 345 USD | CAGR de ingresos a 3 años >9%; margen bruto >49% | Crecimiento
+    y expansión de margen mediante venta cruzada |
+
+
+    Los falsadores listados para estos escenarios no son plenamente coherentes entre
+    sí y requieren aclaración: el escenario bajista considera falsadores ingresos
+    TTM >23.000 millones y margen bruto >48%; el alcista considera falsadores crecimiento
+    de ingresos TTM <21.000 millones y margen bruto <48%.
+
+
+    ## 8. Marco de Valoración
+
+
+    No es posible estimar un valor intrínseco fundamentado con la información proporcionada.
+    AOIF indica que faltan precio de referencia, FCF normalizado, supuestos de crecimiento
+    y tasa de descuento. El FCF yield informado como 0 no debe usarse como rendimiento
+    real sin aclarar su fuente y metodología.
+
+
+    ### Referencias disponibles
+
+
+    | Dato | Valor | Limitación |
+
+    |---|---:|---|
+
+    | PER | 26,7 | Sin fecha ni fuente detallada |
+
+    | EV/EBITDA | 18,48 | Sin fecha ni fuente detallada |
+
+    | FCF yield | 0 | Dato ambiguo y sin explicación |
+
+    | Consenso bajo | 250 USD | Sin fuente o fecha individual en el contexto |
+
+    | Consenso medio | 301,19 USD | Sin fuente o fecha individual en el contexto |
+
+    | Consenso alto | 345 USD | Sin fuente o fecha individual en el contexto |
+
+    | Precio indicado | 305,16 USD | Referencia incluida en DDD; no se especifica
+    fuente |
+
+    | Precio de escenario bajista / alcista | 250 / 345 USD | Escenarios DDD a 2027-11-22;
+    fuentes nulas en el contexto |
+
+
+    DDD señala que la cotización está dentro del rango de consenso de 250–345 USD
+    y ligeramente por encima del promedio de 301,19 USD. Su conclusión es que el posible
+    error de valoración sería limitado y que podría existir una sobrevaloración ligera,
+    pero la diferencia es marginal. El análisis AOIF considera insuficiente el margen
+    de seguridad.
+
+
+    ### Enfoque y sensibilidad
+
+
+    Para una evaluación posterior sería apropiado contrastar:
+
+
+    1. Un modelo de flujo de caja descontado con FCF normalizado, crecimiento, margen,
+    inversión y tasa de descuento explícitos.
+
+    2. Múltiplos comparables, una vez verificados periodo, definición y comparabilidad
+    de PER y EV/EBITDA.
+
+    3. Sensibilidad a crecimiento de ingresos, margen bruto, conversión a FCF y coste
+    de capital.
+
+
+    Los escenarios DDD muestran sensibilidad a crecimiento y margen bruto, pero no
+    especifican metodología de valoración ni tasas de descuento. Por ello, sus precios
+    objetivo deben tratarse como referencias de escenario, no como valores intrínsecos
+    calculados de forma reproducible.
+
+
+    ## 9. Preguntas Abiertas y Agenda de Investigación
+
+
+    1. ¿Cuál es la evolución histórica, en periodos comparables, de ingresos, retención,
+    margen bruto, margen operativo y ROIC?
+
+    2. ¿Cuáles son los ingresos TTM actuales y el margen bruto reportado frente a
+    los falsadores de 20.000 millones y 46%?
+
+    3. ¿Qué explica el valor de cobertura de intereses igual a cero? Verificar definición,
+    periodo, deuda e intereses con estados financieros.
+
+    4. ¿Cuál es la deuda bruta y neta, su calendario de vencimientos y la deuda neta/EBITDA?
+
+    5. ¿Cuáles son el flujo de caja operativo, el capex y el FCF absoluto? ¿Cómo se
+    calcula el crecimiento TTM de 14,05%?
+
+    6. ¿Qué significa el FCF yield de 0 informado por AOIF y a qué periodo corresponde?
+
+    7. ¿Cómo evolucionan la retención, las altas de clientes y el crecimiento del
+    segmento PEO?
+
+    8. ¿Qué proporción del crecimiento procede de precios, nuevos clientes, venta
+    cruzada o adquisiciones?
+
+    9. ¿Qué incidentes operativos o de ciberseguridad podrían afectar nómina, datos
+    sensibles o continuidad del servicio?
+
+    10. ¿Cómo afectan los cambios regulatorios laborales, fiscales, de privacidad
+    y de coempleo a costes y responsabilidad?
+
+    11. ¿Cuál es la composición del consejo, la propiedad de insiders y la estructura
+    de remuneración ejecutiva?
+
+    12. ¿Qué fuente respalda el consenso de analistas de 250–345 USD y el precio de
+    305,16 USD? ¿A qué fecha corresponden?
+
+    13. ¿Qué metodología produce los escenarios de 250 y 345 USD? Aclarar además las
+    condiciones de falsación que aparecen invertidas o ambiguas.
+
+    14. ¿Cuál es la exposición geográfica de los ingresos y cómo se distribuye entre
+    Employer Services y PEO Services?
+
+    15. ¿Qué comparables son realmente competidores directos de ADP? La información
+    disponible menciona categorías de competencia, pero no identifica compañías concretas.
+
+
+    [[ACN]] y [[CRM]] figuran en la wiki existente como compañías relacionadas del
+    entorno tecnológico; la evidencia disponible no permite concluir que sean comparables
+    directos de ADP.
+
+
+    ---
+
+
+    ## Related Companies
+
+
+    - **Same Sector**: [[AAPL|Apple Inc.]], [[ACN|Accenture plc]], [[ADBE|Adobe Inc.]],
+    [[ADI|Analog Devices, Inc.]], [[ALAB|Astera Labs, Inc.]], [[AMAT|Applied Materials,
+    Inc.]], [[AMD|Advanced Micro Devices, Inc.]], [[ARM|Arm Holdings plc]], [[ASML|ASML
+    Holding N.V.]], [[AVGO|Broadcom Inc.]], [[BB|BlackBerry Limited]], [[CLS|Celestica
+    Inc.]], [[CRM|Salesforce, Inc.]], [[CRWD|CrowdStrike Holdings, Inc.]], [[CSCO|Cisco
+    Systems, Inc.]], [[DOCU|DocuSign, Inc.]], [[GRMN|Garmin Ltd.]], [[HPQ|HP Inc.]],
+    [[MSFT|Microsoft Corporation]], [[MSI|Motorola Solutions, Inc.]], [[NVDA|NVIDIA
+    Corporation]], [[PANW|Palo Alto Networks, Inc.]], [[SNOW|Snowflake Inc.]], [[TSM|Taiwan
+    Semiconductor Manufacturing Company Limited]], [[TWLO|Twilio Inc.]], [[TXN|Texas
+    Instruments Incorporated]], [[VRSN|VeriSign, Inc.]]
+
+    - **Same Industry**: [[ADBE|Adobe Inc.]], [[CRM|Salesforce, Inc.]], [[DOCU|DocuSign,
+    Inc.]], [[SNOW|Snowflake Inc.]]'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": "USD", "field_sources":
     {"analyst_consensus": ["stockanalysis.com"], "asset_type": ["yfinance"], "avg_dollar_volume_usd":
@@ -201,14 +821,14 @@ research_input_snapshot:
     "total_debt_history": ["stockanalysis.com"], "url": ["stockanalysis.com"], "volume_avg":
     ["stockanalysis.com"], "volume_history": ["yfinance"]}, "observations": {"fcf":
     {"currency": null, "non_comparable_reason": null, "non_comparable_values": {},
-    "observed_at": "2026-11-01T10:16:47.174395+00:00", "period_end_date": "2026-09-30",
+    "observed_at": "2026-12-01T20:44:28.785079+00:00", "period_end_date": "2026-09-30",
     "period_status": "SINGLE_SOURCE", "period_type": "TTM", "provider_period_end_timestamp":
     null, "selected_source": "stockanalysis.com", "source_metadata": {"stockanalysis.com":
     {"currency": null, "period_end_date": "2026-09-30", "period_type": "TTM", "source_url":
     "https://stockanalysis.com/stocks/ADP/statistics/", "unit": "provider_financial_currency"}},
     "unit": "provider_financial_currency", "values": {"stockanalysis.com": 5250000000.0}},
     "operating_margin_pct": {"currency": null, "non_comparable_reason": "missing_period_unit_or_cutoff",
-    "non_comparable_values": {"yfinance": 26.732}, "observed_at": "2026-11-01T10:16:47.174395+00:00",
+    "non_comparable_values": {"yfinance": 26.740000000000002}, "observed_at": "2026-12-01T20:44:28.785079+00:00",
     "period_end_date": "2026-09-30", "period_status": "SINGLE_SOURCE", "period_type":
     "TTM", "provider_period_end_timestamp": null, "selected_source": "stockanalysis.com",
     "source_metadata": {"stockanalysis.com": {"currency": null, "period_end_date":
@@ -217,14 +837,14 @@ research_input_snapshot:
     "2026-09-30", "period_type": "PROVIDER_REPORTED_UNSPECIFIED", "unit": "percentage_points"}},
     "unit": "percentage_points", "values": {"stockanalysis.com": 26.74}}, "revenue_growth_pct":
     {"currency": null, "non_comparable_reason": "missing_period_unit_or_cutoff", "non_comparable_values":
-    {"yfinance": 6.1}, "observed_at": "2026-11-01T10:16:47.174395+00:00", "period_end_date":
+    {"yfinance": 6.1}, "observed_at": "2026-12-01T20:44:28.785079+00:00", "period_end_date":
     "2026-09-30", "period_status": "SINGLE_SOURCE", "period_type": "TTM", "provider_period_end_timestamp":
     null, "selected_source": "stockanalysis.com", "source_metadata": {"stockanalysis.com":
     {"currency": null, "period_end_date": "2026-09-30", "period_type": "TTM", "source_url":
     "https://stockanalysis.com/stocks/adp/financials/", "unit": "percentage_points"},
     "yfinance": {"currency": null, "period_end_date": "2026-09-30", "period_type":
     "PROVIDER_REPORTED_UNSPECIFIED", "unit": "percentage_points"}}, "unit": "percentage_points",
-    "values": {"stockanalysis.com": 6.5}}}, "observed_at": "2026-11-19T19:15:24.233970+00:00",
+    "values": {"stockanalysis.com": 6.5}}}, "observed_at": "2026-12-02T08:22:18.862538+00:00",
     "period_end": "2026-09-30", "sources_used": ["stockanalysis.com", "yfinance"]}'
   geography: ''
   insider_ownership: 0
@@ -244,16 +864,16 @@ research_input_snapshot:
     mid-sized and la
   revenue: 22260000000.0
   revenue_growth: 6.5
-  roic: 62.49
+  roic: 57.64
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    345.0, "low": 250.0, "mean": 299.73, "median": 299.73, "observed_at": "2026-11-19T17:37:33.138690-03:00",
-    "sources": [{"as_of_date": "2026-11-19", "name": "stockanalysis", "observed_at":
-    "2026-11-19T17:37:33.138690-03:00", "observed_date": "2026-11-19", "target_price":
-    301.19, "url": "https://stockanalysis.com/stocks/adp/forecast/"}, {"as_of_date":
-    "2026-11-19", "name": "yfinance", "observed_at": "2026-11-19T17:37:33.138690-03:00",
-    "observed_date": "2026-11-19", "target_price": 298.26666, "url": "https://finance.yahoo.com/quote/ADP/"}]},
-    "current_quote": {"as_of_date": "2026-11-19", "currency": "USD", "price": 301.5799865722656,
-    "sources": [{"name": "yfinance", "url": "https://finance.yahoo.com/quote/ADP/"}]}}'
+    365.0, "low": 250.0, "mean": 304.94, "median": 304.94, "observed_at": "2026-12-02T06:09:33.420796-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T06:09:33.420796-03:00", "observed_date": "2026-12-02", "target_price":
+    304.94, "url": "https://stockanalysis.com/stocks/adp/forecast/"}, {"as_of_date":
+    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T06:09:33.420796-03:00",
+    "observed_date": "2026-12-02", "target_price": 304.9412, "url": "https://finance.yahoo.com/quote/ADP/"}]},
+    "current_quote": {"as_of_date": "2026-12-01", "currency": "USD", "price": 312.4200134277344,
+    "sources": [{"as_of_date": "2026-12-01", "name": "yfinance", "url": "https://finance.yahoo.com/quote/ADP/"}]}}'
   sector: Technology
   ticker: ADP
 research_trigger:
@@ -261,92 +881,112 @@ research_trigger:
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: 188625ba1046472d4c9fdf328e1481e081febb3cec4baaafaa7fc3d591874ada
+    sha256: b6d876ee819995ce17de47268f5837a006802d551b7ee6d379d6e35fc2bfb115
   strategy_id: COMPOUNDER
   strategy_version: positive_fundamentals_v1
   trigger_type: monthly
-  triggered_at: '2026-11-19T17:37:41.673141-03:00'
-resumen_ejecutivo: ADP es una empresa de tecnología de capital humano con ingresos
-  recurrentes, márgenes operativos sólidos (≈27%) y flujo de caja libre robusto (≈5.3 B
-  USD TTM). Posee un moat basado en escala, datos y cumplimiento regulatorio. El precio
-  actual está cerca del consenso, indicando valoración justa. El principal upside
-  proviene de la adopción de IA y expansión del segmento PEO; el downside está ligado
-  a competencia y riesgos regulatorios.
+  triggered_at: '2026-12-02T06:10:03.426671-03:00'
+resumen_ejecutivo: La información descriptiva presenta a ADP como proveedor de servicios
+  de nómina, HCM y PEO con segmentos Employer Services y PEO. Los datos financieros
+  explícitos disponibles muestran FCF TTM reportado de USD 5.250 millones, margen
+  operativo TTM de 26,74% y crecimiento de ingresos TTM de 6,5%, todos al periodo
+  terminado el 2026-09-30 y procedentes de una sola fuente seleccionada. Son señales
+  compatibles con un negocio rentable y de crecimiento moderado, pero no bastan para
+  verificar la calidad del moat, la fortaleza del balance o la sostenibilidad del
+  crecimiento. La cotización observada excede modestamente el consenso medio de objetivos;
+  sin valoración fundamental independiente, la postura es de calidad a precio aparentemente
+  razonable, con error de valoración incierto.
 risk_flags: []
 scenario_analysis:
-  as_of_date: '2026-11-19'
+  as_of_date: '2026-12-02'
   currency: USD
-  horizon_date: '2028-11-19'
+  horizon_date: '2027-12-02'
   scenarios:
   - falsifiers:
-    - Reportes de crecimiento de ingresos >5% anual
-    - Anuncios de adquisiciones estratégicas
+    - La fuente de consenso revisa su rango o deja de reportar USD 250 como límite
+      inferior.
+    - Evidencia financiera futura demuestra aceleración de crecimiento o mejora estructural
+      de rentabilidad que haga inapropiada esta ancla.
     id: BEAR
     key_assumptions:
-    - Crecimiento de ingresos < 4% anual
-    - Margen operativo cae a 24%
-    - Sin adquisiciones significativas
-    rationale: Supone que la adopción de IA se retrasa, la competencia intensifica
-      precios y el crecimiento de ingresos se reduce al 3% anual, manteniendo márgenes
-      operativos alrededor del 24%.
+    - El mercado converge hacia el límite inferior del rango de objetivos observado.
+    - No se materializa un catalizador de crecimiento suficientemente fuerte para
+      sostener una referencia superior.
+    - La referencia de USD 250 sigue siendo comparable en moneda y representa el mínimo
+      del rango informado al 2026-12-02.
+    rationale: Se usa el límite inferior del rango observado de objetivos de analistas
+      como ancla del caso Bear, no como valoración independiente ni como garantía
+      de precio. El escenario representa una evolución más débil de expectativas,
+      sin que la evidencia disponible permita atribuirle una causa específica.
     sources:
-    - as_of_date: '2026-11-19'
+    - as_of_date: '2026-12-02'
       name: stockanalysis
-      url: https://stockanalysis.com/stocks/adp/forecast
-    - as_of_date: '2026-11-19'
+      url: https://stockanalysis.com/stocks/adp/forecast/
+    - as_of_date: '2026-12-01'
       name: yfinance
       url: https://finance.yahoo.com/quote/ADP/
-    target_price: 260
+    target_price: 250
   - falsifiers:
-    - Fallos en la implementación de IA
-    - Regulaciones que limiten aumentos de precios
+    - La fuente de consenso revisa su rango o deja de reportar USD 365 como límite
+      superior.
+    - Una caída material y verificable de crecimiento, márgenes, retención o continuidad
+      operativa invalida la referencia superior.
     id: BULL
     key_assumptions:
-    - Crecimiento de ingresos >= 8% anual
-    - Margen operativo mejora a 28%
-    - Incremento de precios del 3% anual
-    rationale: Supone que la suite de IA se lanza con alta adopción, impulsando un
-      crecimiento de ingresos del 9% anual y mejorando el margen operativo a 28%,
-      con capacidad de subir precios.
+    - El mercado converge hacia el límite superior del rango de objetivos observado.
+    - La tesis de resiliencia de nómina y HCM se mantiene y no aparece deterioro que
+      invalide la referencia superior.
+    - La referencia de USD 365 sigue siendo comparable en moneda y representa el máximo
+      del rango informado al 2026-12-02.
+    rationale: Se usa el límite superior del rango observado de objetivos de analistas
+      como ancla del caso Bull. No se trata de una valoración independiente, y no
+      hay evidencia aportada que demuestre que ADP alcanzará ese precio. La referencia
+      está limitada al rango observado para evitar extrapolar más allá de la evidencia
+      disponible.
     sources:
-    - as_of_date: '2026-11-19'
+    - as_of_date: '2026-12-02'
       name: stockanalysis
-      url: https://stockanalysis.com/stocks/adp/forecast
-    - as_of_date: '2026-11-19'
+      url: https://stockanalysis.com/stocks/adp/forecast/
+    - as_of_date: '2026-12-01'
       name: yfinance
       url: https://finance.yahoo.com/quote/ADP/
-    target_price: 330
+    target_price: 365
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 78
+score_general: 65
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-11-19T17:37:33.138690-03:00'
+  calculado_at: '2026-12-02T06:09:33.420796-03:00'
   fuentes:
-    stockanalysis: 301.19
-    yfinance: 298.26666
-  mediana: 299.73
+    stockanalysis: 304.94
+    yfinance: 304.9412
+  mediana: 304.94
   n_fuentes: 2
-  promedio: 299.73
+  promedio: 304.94
   source_references:
-  - as_of_date: '2026-11-19'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-11-19T17:37:33.138690-03:00'
-    observed_date: '2026-11-19'
-    target_price: 301.19
+    observed_at: '2026-12-02T06:09:33.420796-03:00'
+    observed_date: '2026-12-02'
+    target_price: 304.94
     url: https://stockanalysis.com/stocks/adp/forecast/
-  - as_of_date: '2026-11-19'
+  - as_of_date: '2026-12-02'
     name: yfinance
-    observed_at: '2026-11-19T17:37:33.138690-03:00'
-    observed_date: '2026-11-19'
-    target_price: 298.26666
+    observed_at: '2026-12-02T06:09:33.420796-03:00'
+    observed_date: '2026-12-02'
+    target_price: 304.9412
     url: https://finance.yahoo.com/quote/ADP/
-  target_high: 345.0
+  target_high: 365.0
   target_low: 250.0
-tesis_inversion: Mantener posición en ADP por su negocio recurrente, moat sólido y
-  generación de caja libre robusta, con upside potencial ligado a IA y expansión del
-  PEO; monitorizar riesgos regulatorios y de competencia.
+tesis_inversion: ADP puede ofrecer características de negocio resiliente por la naturaleza
+  recurrente y operativamente importante de nómina y HCM, con crecimiento moderado
+  y generación de caja reportada. Sin embargo, los datos proporcionados no verifican
+  por sí solos retención, moat, balance ni asignación de capital. La cotización observada
+  está por encima del consenso medio, aunque dentro del rango reportado. La tesis
+  es compatible con calidad a precio razonable, pero el margen de seguridad y el valor
+  intrínseco no quedan demostrados; la conclusión depende de validar resultados por
+  segmento, retención, balance y valoración.
 ticker: ADP
 version: '3.0'
