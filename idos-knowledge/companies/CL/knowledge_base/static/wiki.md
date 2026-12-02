@@ -1,148 +1,139 @@
 # Colgate-Palmolive Company (CL)
 
-> **Nota de evidencia:** Esta entrada se basa exclusivamente en los materiales DDD y AOIF proporcionados. Las fechas y métricas se reproducen tal como aparecen en esos materiales; algunas no incluyen período de referencia o detalle suficiente para verificarlas o reconciliarlas. Se distingue entre datos reportados, interpretaciones y asuntos pendientes. No se añaden datos externos.
+> **Nota de evidencia:** Esta entrada se basa exclusivamente en los materiales DDD y AOIF proporcionados. Se distingue entre cifras observadas en esos materiales, interpretaciones y datos que aún necesitan verificación. No se han añadido fuentes externas.
 
 ## 1. Visión General de la Compañía
 
-Colgate-Palmolive es una compañía global de productos de consumo que desarrolla, fabrica y comercializa productos de higiene oral, cuidado personal y del hogar, además de nutrición para mascotas. El paquete describe un negocio orientado a consumidores y hogares, con ventas a través de minoristas tradicionales y comercio electrónico.
+Colgate-Palmolive es descrita como fabricante y comercializadora internacional de productos de consumo de uso frecuente. Su cartera incluye cuidado oral, cuidado personal y productos para el hogar; los materiales mencionan pasta dental, cepillos dentales, enjuague bucal, jabones, geles de ducha, champús, acondicionadores y desodorantes. Sus clientes incluyen consumidores y minoristas tradicionales y de comercio electrónico. [AOIF, sin fecha indicada]
 
-La cadena de valor comprende investigación y desarrollo de fórmulas y marcas, abastecimiento de ingredientes y envases, fabricación propia y de terceros, marketing y distribución. Los materiales identifican los segmentos **Oral**, **Personal and Home Care** y **Pet Nutrition**, pero no aportan un desglose verificable de ingresos, geografías ni contribución por segmento.
+El modelo comprende desarrollo de marcas y productos, investigación y formulación, abastecimiento de ingredientes y materiales de empaque, fabricación y distribución. [AOIF, sin fecha indicada]
 
-Las categorías se caracterizan en AOIF como maduras, competitivas y de demanda relativamente recurrente, con exposición limitada al ciclo económico. Entre las empresas incluidas en la lista de compañías del mismo sector o grupo comparativo de la wiki figuran [[MDLZ]], [[KO]], [[DEO]], [[COST]] y [[WMT]]. La información disponible no permite afirmar que todas sean competidores directos en cada categoría.
+Las categorías de compra recurrente pueden aportar estabilidad a la demanda, pero esa resiliencia es una **hipótesis**, no una conclusión demostrada por los datos disponibles. [DDD, 2026-12-02]
+
+**Compañías relacionadas:** [[KMB]], [[KO]], [[MDLZ]], [[COST]], [[WMT]] y [[TGT]] aparecen en la lista de empresas del mismo sector o industria proporcionada. La información disponible no establece comparabilidad directa ni competencia específica entre cada una.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-### Fuentes de ingresos y drivers
+### Fuentes potenciales de ingresos
 
-La compañía obtiene ingresos de productos de higiene oral, cuidado personal y del hogar, y nutrición para mascotas. Los materiales describen como drivers relevantes la evolución de ventas orgánicas, volúmenes, precios, mezcla, divisas, participación de mercado y desempeño por segmento y región. No proporcionan un desglose cuantitativo de estos factores.
+- Venta de productos de cuidado oral, personal y del hogar.
+- Desarrollo y comercialización de marcas propias.
+- Distribución a minoristas tradicionales y canales de comercio electrónico. [AOIF, sin fecha indicada]
 
-### Ventajas competitivas reportadas
+### Ventaja competitiva
 
-AOIF caracteriza el moat como amplio y la posición competitiva como líder. Atribuye posibles ventajas a:
+AOIF caracteriza como **potencial** la fortaleza de las marcas, su reconocimiento y la presencia en categorías de compra recurrente. También califica la amplitud del moat como «amplia» y la posición competitiva como «líder». Sin embargo, no aporta datos de cuotas de mercado, precios relativos, retención de consumidores ni desempeño por categoría que permitan verificar esas valoraciones. [AOIF, sin fecha indicada]
 
-- Reconocimiento y confianza en las marcas.
-- Distribución global y escala de marketing y fabricación.
-- Relaciones con profesionales dentales y veterinarios.
-- Recurrrencia de la demanda en categorías de consumo.
-
-Estas valoraciones son conclusiones del análisis AOIF; el paquete no incluye datos específicos de cuota de mercado, penetración, retención o resultados por geografía que permitan comprobarlas de forma independiente.
+La recurrencia de compra podría favorecer la estabilidad de ingresos y la capacidad de trasladar precios, pero el expediente no incluye evidencia suficiente para medir ese efecto. [DDD, 2026-12-02]
 
 ### Dinámica competitiva
 
-La empresa enfrenta competencia de marcas globales, marcas privadas y empresas emergentes o digitales. Entre los riesgos competitivos identificados están la pérdida de cuota y la presión sobre precios. El entorno también está expuesto a variaciones en materias primas, envases, energía y transporte, cuya inflación podría no trasladarse íntegramente a los precios.
-
-La competencia de marcas y productos de consumo es un tema compartido con compañías de la lista sectorial, como [[MDLZ]], [[KO]] y [[DEO]], aunque el paquete no detalla comparaciones de desempeño entre ellas.
+Las categorías descritas compiten con marcas globales, marcas de distribuidor y competidores locales. Los riesgos identificados incluyen pérdida de cuota y presión sobre precios. [AOIF, sin fecha indicada]
 
 ## 3. Perfil Financiero
 
-### Métricas reportadas
+Las cifras siguientes proceden de los materiales de investigación y no se han validado de forma independiente. Los períodos y bases de cálculo no están completos para todas las métricas.
 
-| Métrica | Valor reportado | Período o fecha indicada | Fuente en el paquete | Observaciones |
-|---|---:|---|---|---|
-| Crecimiento de ingresos | 5,91% | No especificado | AOIF | No se indica fórmula, horizonte ni si es crecimiento orgánico. |
-| Margen operativo | 20,66% | No especificado | AOIF | Sin serie histórica en el material. |
-| ROIC | 46,98% | No especificado | AOIF | Sin definición de cálculo ni componentes. |
-| Margen bruto | 60,64% | TTM al 2026-09-30 | DDD, Stock Analysis | DDD lo compara con 60,11% en FY 2025. |
-| Flujo de caja libre (FCF) | USD 3.789 millones | TTM al 2026-09-30 | DDD, Stock Analysis | Observación de una sola fuente; no se desglosan los impulsores. |
-| Current ratio | 0,96x | 2026-09-30 | DDD, Stock Analysis | No está por debajo del umbral de 0,5 indicado en DDD. |
-| Cobertura de intereses | 0 | TTM al 2026-09-30 | DDD, Stock Analysis | DDD señala que no hay datos suficientes para reconciliar la observación; no debe interpretarse sin verificación. |
-| P/E | 38,55x | Período no especificado | AOIF | No se aportan precio de referencia, fecha ni base de beneficios. |
-| EV/EBITDA | 16,49x | Período no especificado | AOIF | No se aportan fecha ni componentes del cálculo. |
-| FCF yield | 0 | Período no especificado | AOIF | No se explica la metodología; no es posible reconciliarlo con el FCF TTM reportado por DDD. |
+| Métrica | Valor comunicado | Período / referencia | Fuente y observaciones |
+|---|---:|---|---|
+| Crecimiento de ingresos | 5,91% | TTM al 2026-09-30 | DDD atribuye el dato a Stock Analysis; se describe como crecimiento de ingresos, no necesariamente orgánico. |
+| Flujo de caja libre (FCF) | USD 3.790 millones | TTM terminado el 2026-09-30 | DDD; no se proporcionan aquí el flujo operativo ni el capex que permitan reconstruirlo. |
+| Margen operativo | 20,66% | Período no especificado | AOIF; requiere validación de período, fuente y comparabilidad. |
+| ROIC | 43,15% | Período no especificado | AOIF; requiere validación de metodología y período. |
+| PER | 37,92 | Fecha y base no especificadas | AOIF; el expediente no permite confirmar si es histórico o prospectivo. |
+| EV/EBITDA | 16,53 | Fecha y base no especificadas | AOIF; requiere validar componentes y período. |
+| Rentabilidad del FCF | 0% reportado | Fecha y metodología no especificadas | AOIF; no se aporta cálculo ni precio de referencia. |
+| Cotización | USD 97,12 | 2026-12-01 | DDD. |
+| Precio objetivo de consenso | USD 101,9 | 2026-12-02 | DDD; no se identifica la fuente ni el número de analistas. |
 
-**Fuentes con URL disponibles en el paquete:** DDD atribuye las observaciones de mercado y ratios a [Stock Analysis — estadísticas de CL](https://stockanalysis.com/stocks/CL/statistics/) y la cotización/consenso a [Stock Analysis — CL](https://stockanalysis.com/stocks/cl/). AOIF no incluye URLs para sus métricas.
-
-### Tendencia, caja y estructura de capital
-
-AOIF califica la tendencia financiera como estable, pero no aporta una serie temporal para ingresos, márgenes, deuda, capital invertido o FCF. DDD no pudo calcular el CAGR de ingresos a tres años ni el crecimiento comparable del FCF por falta de fuentes admisibles en el conjunto de investigación y de períodos comparables.
-
-No se proporcionan datos suficientes sobre deuda neta, vencimientos, capex, acciones diluidas o evolución de la participación accionaria. Por ello, no puede evaluarse de forma completa la estructura de capital ni la conversión de beneficios en caja.
+El expediente no aporta deuda neta, calendario de vencimientos, liquidez disponible ni cobertura de intereses. Por tanto, no es posible evaluar con precisión la estructura de capital o la holgura financiera. DDD califica la salud financiera como «adecuada», pero esa conclusión no puede corroborarse con los datos de deuda disponibles. [DDD, 2026-12-02]
 
 ## 4. Management y Gobierno Corporativo
 
-AOIF evalúa la calidad del management como **buena**, la asignación de capital como **neutral** y el alineamiento de insiders como **moderado**. El paquete no identifica directivos, operaciones de insiders, remuneración, objetivos de incentivos, composición del consejo ni métricas de independencia.
+La información disponible no incluye métricas verificables sobre ejecución del equipo directivo, remuneración, propiedad accionaria de insiders, decisiones de asignación de capital ni composición del consejo. [DDD, 2026-12-02; AOIF, sin fecha indicada]
 
-Estas calificaciones deben tratarse como conclusiones del análisis AOIF, no como una evaluación verificable con la información incluida. Hace falta revisar divulgaciones corporativas para valorar la asignación de capital, los incentivos y el gobierno corporativo con mayor precisión.
+AOIF caracteriza el alineamiento de insiders como «débil», la asignación de capital como «neutral» y la calidad del management como «buena». Estas calificaciones no vienen acompañadas de datos que permitan comprobarlas; deben tratarse como evaluaciones preliminares, no como hechos confirmados. [AOIF, sin fecha indicada]
 
 ## 5. Tesis de Inversión
 
-### Caso alcista
+### Caso favorable
 
-- **Demanda potencialmente resiliente:** AOIF describe categorías maduras y de compra recurrente, lo que podría aportar estabilidad relativa frente a negocios más cíclicos.
-- **Marcas y escala:** el análisis AOIF identifica reconocimiento de marca, distribución global y escala de marketing y fabricación como fuentes de ventaja competitiva.
-- **Rentabilidad reportada:** AOIF aporta un ROIC de 46,98% y un margen operativo de 20,66%. Son indicadores favorables si se confirman con definiciones, períodos y series comparables.
-- **Señales operativas por seguir:** DDD reporta un margen bruto TTM de 60,64% al 2026-09-30, frente a 60,11% en FY 2025, y FCF TTM de USD 3.789 millones. Estos datos pueden servir como puntos de seguimiento, pero no identifican por sí solos las causas del cambio en margen ni la sostenibilidad de la generación de caja.
+- La compañía opera en categorías de consumo frecuente, lo que **podría** dar recurrencia a la demanda. No se presentan series de volúmenes ni evidencia que cuantifique su resiliencia. [DDD, 2026-12-02]
+- La cartera de marcas y su presencia internacional podrían sustentar reconocimiento y distribución. La documentación describe ese mecanismo, pero no aporta medidas independientes de fortaleza de marca o cuota. [AOIF, sin fecha indicada]
+- Los materiales reportan crecimiento de ingresos TTM de 5,91% y FCF TTM de USD 3.790 millones, ambos con período terminado el 2026-09-30. Son observaciones atribuidas por DDD a Stock Analysis y requieren validación con información primaria. [DDD, 2026-12-02]
+- AOIF comunica margen operativo de 20,66% y ROIC de 43,15%; si se confirmaran con bases comparables, serían indicativos de rentabilidad operativa y retorno sobre el capital elevados. El período y la metodología no están especificados. [AOIF, sin fecha indicada]
+- La tesis favorable depende de que las categorías principales mantengan crecimiento orgánico y estabilidad de márgenes, y de que pueda verificarse la contribución de nutrición para mascotas. [DDD, 2026-12-02]
 
-### Límites de la tesis
-
-La evidencia no demuestra una oportunidad de crecimiento tipo *multibagger*, no cuantifica retornos incrementales sobre capital y no permite separar el crecimiento entre precios, volúmenes, mezcla, divisas o adquisiciones. La cotización y el consenso son referencias de mercado, no estimaciones de valor intrínseco.
-
-DDD reporta un precio objetivo de consenso de **USD 101,70** al 2026-11-22 y una cotización de **USD 99,19** al 2026-11-20. La diferencia entre ambas cifras no constituye por sí sola evidencia de infravaloración.
-
-**Estado de la tesis:** investigación fundamental incompleta; no se valida un error de valoración con la evidencia disponible.
+La oportunidad fue clasificada como **«quality at fair price»** y la valoración como «justa» en DDD. Estas son conclusiones analíticas, no hechos financieros. [DDD, 2026-12-02]
 
 ## 6. Riesgos y Contra-Tesis
 
-### Riesgos principales
+### Caso bajista y riesgos principales
 
-| Riesgo | Evaluación incluida en AOIF | Posible consecuencia |
+| Riesgo | Impacto / probabilidad indicados | Fundamento disponible |
 |---|---|---|
-| Pérdida de cuota o presión sobre precios | Impacto medio; probabilidad media | Menor crecimiento, deterioro de márgenes o debilitamiento de la posición competitiva. |
-| Inflación de insumos, envases, energía o transporte | Impacto medio; probabilidad media | Compresión de márgenes si no puede trasladarse el aumento de costos a precios. |
-| Evidencia financiera incompleta | Señalado por DDD | Impide evaluar con confianza el crecimiento, la rentabilidad y la capacidad de servicio de deuda. |
-| Dependencia de observaciones de una sola fuente | Señalado por DDD para algunas métricas | Reduce la posibilidad de verificar cifras y explicar sus movimientos. |
+| Pérdida de cuota o presión sobre precios | Alto / media | Competencia de marcas globales, marcas de distribuidor y competidores locales; no se aportan cuotas ni datos recientes por categoría. [AOIF, sin fecha indicada] |
+| Aumento de costes de materias primas, empaque, fabricación o logística | Medio / media | Podría reducir márgenes si no se traslada plenamente a precios. [AOIF, sin fecha indicada] |
+| Crecimiento o estabilidad de márgenes inferiores a lo esperado | Riesgo relevante para la tesis | El catalizador depende de que resultados futuros confirmen crecimiento orgánico y márgenes estables; faltan datos recientes de volúmenes, precios, mix y márgenes por segmento. [DDD, 2026-12-02] |
+| Valoración exigente | No se especifica una probabilidad | AOIF señala un PER de 37,92 y un margen de seguridad «insuficiente», aunque faltan fecha, base y datos necesarios para estimar valor intrínseco. [AOIF, sin fecha indicada] |
+| Riesgos ESG y de cadena de suministro | Evaluación incompleta | El expediente no incluye métricas de emisiones, empaques, agua, seguridad de producto, cumplimiento laboral ni trazabilidad. [DDD, 2026-12-02] |
 
-### Contra-tesis y falsadores
+### Hipótesis contraria
 
-- Una serie verificable que mostrara deterioro persistente de márgenes brutos o generación de caja debilitaría la hipótesis de resiliencia operativa.
-- Evidencia de pérdida sostenida de participación, menor penetración o erosión de marca refutaría la hipótesis de una ventaja competitiva duradera.
-- Si el crecimiento reportado dependiera principalmente de subidas de precios, mientras caen volúmenes o cuota, la calidad y sostenibilidad del crecimiento requerirían una reevaluación.
-- Una cobertura de intereses realmente débil podría elevar la preocupación financiera, pero la observación de 0 reportada por DDD no puede interpretarse sin reconciliar EBIT e intereses.
+El mercado podría estar asignando valor principalmente a la estabilidad y recurrencia de las categorías, sin que exista una mejora material de crecimiento o márgenes. DDD considera incierto que el precio refleje un error de valoración: el precio objetivo de consenso comunicado supera solo moderadamente la cotización y no constituye una estimación independiente de valor intrínseco. [DDD, 2026-12-02]
+
+### Triggers de falsación o revisión de la tesis
+
+La tesis favorable debería revisarse si resultados futuros muestran deterioro persistente de crecimiento orgánico, volúmenes o márgenes, pérdida de cuota, o incapacidad para trasladar costes. También sería necesario reevaluarla si los datos primarios contradicen las métricas financieras comunicadas o revelan una posición financiera más débil de la supuesta. Estos triggers son criterios de seguimiento; los materiales no informan que ya se hayan producido.
 
 ## 7. Catalizadores y Timeline
 
-No se identifican eventos corporativos fechados, lanzamientos, cambios regulatorios, adquisiciones ni otros catalizadores con fecha esperada en los materiales.
+| Catalizador | Horizonte comunicado | Probabilidad estimada | Impacto / confianza | Evidencia y condiciones |
+|---|---|---:|---|---|
+| Resultados que confirmen crecimiento orgánico y estabilidad de márgenes en las principales categorías | Medio | 45% | Impacto medio; confianza baja | DDD mantiene la probabilidad anterior porque no dispone de evidencia primaria nueva para verificar cumplimiento o revisión. No se proporciona fecha de publicación. [DDD, 2026-12-02] |
+| Mejora verificable de la contribución y crecimiento de nutrición para mascotas | Medio | 35% | Impacto medio; confianza baja | No hay datos segmentados ni evidencia nueva que confirmen una mejora. No se proporciona fecha concreta. [DDD, 2026-12-02] |
 
-| Elemento de seguimiento | Fecha disponible | Posible relevancia |
-|---|---|---|
-| Margen bruto TTM de 60,64% frente a 60,11% en FY 2025 | TTM al 2026-09-30; comparación con FY 2025 | Puede ayudar a seguir el desempeño operativo. El paquete no explica si el cambio se debe a precios, volúmenes, mezcla, insumos u otros factores. |
-| FCF de USD 3.789 millones | TTM al 2026-09-30 | Punto de referencia para analizar la generación de caja; faltan datos sobre capex y componentes. |
-| Cotización de USD 99,19 | 2026-11-20 | Referencia de mercado, no catalizador corporativo ni valor intrínseco. |
-| Consenso de precio objetivo de USD 101,70 | 2026-11-22 | Referencia de mercado; no permite inferir por sí sola expectativas operativas verificadas. |
-
-El seguimiento debería centrarse en ventas orgánicas, volúmenes, precios y cuotas por segmento y región, además de la evolución de márgenes y la capacidad de compensar la inflación de costos.
+Las probabilidades son estimaciones del análisis DDD y no deben interpretarse como frecuencias observadas. El expediente no incluye un calendario corporativo de eventos.
 
 ## 8. Marco de Valoración
 
-AOIF reporta P/E de 38,55x y EV/EBITDA de 16,49x, pero no especifica fecha, base de resultados ni supuestos. También reporta FCF yield de 0, sin metodología; esta cifra no puede reconciliarse con el FCF TTM informado por DDD.
+### Datos y referencias disponibles
 
-AOIF concluye que el valor intrínseco no es estimable rigurosamente con la información disponible y que el margen de seguridad es insuficiente. Faltan, entre otros elementos, un precio de referencia consistente, FCF normalizado, deuda neta y supuestos explícitos de crecimiento y tasa de descuento.
+- Cotización comunicada: USD 97,12 al 2026-12-01. [DDD, 2026-12-02]
+- Precio objetivo medio comunicado: USD 101,9 al 2026-12-02. La diferencia frente a la cotización es limitada y el consenso no equivale a valor intrínseco. [DDD, 2026-12-02]
+- AOIF informa PER de 37,92 y EV/EBITDA de 16,53, sin especificar fecha ni base de cálculo; también reporta rentabilidad del FCF de 0%, sin explicar la metodología. [AOIF, sin fecha indicada]
 
-### Enfoque apropiado para una evaluación posterior
+### Metodología apropiada y limitaciones
 
-- **Valoración por flujo de caja descontado:** requiere FCF normalizado, inversión necesaria, supuestos de crecimiento por segmento, margen sostenible, tasa de descuento y valor terminal.
-- **Múltiplos comparables:** requiere normalizar beneficios y flujo de caja, fechar las métricas y utilizar comparables pertinentes. La lista sectorial de la wiki incluye [[MDLZ]], [[KO]], [[DEO]] y [[KHC]] no aparece en la lista proporcionada; por tanto, no debe tratarse como comparable sin investigación adicional.
-- **Análisis de sensibilidad:** debería mostrar cómo cambia el valor estimado ante variaciones en crecimiento de ventas, márgenes, conversión de FCF, reinversión y tasa de descuento.
+Para una compañía de consumo con marcas y categorías recurrentes, el análisis podría combinar múltiplos comparables y valoración de flujos de caja. Sin embargo, el expediente no contiene una serie financiera histórica, proyecciones verificables, deuda neta ni parámetros suficientes para construir una estimación responsable de valor intrínseco. AOIF también señala que no puede estimarlo con la información disponible. [AOIF, sin fecha indicada]
 
-No hay base suficiente para fijar una valoración intrínseca o una sensibilidad numérica. La cotización y el consenso reportados son datos de mercado, no sustitutos de ese análisis.
+DDD presenta escenarios a 12 meses, con fecha de análisis 2026-12-02 y horizonte 2027-12-02:
+
+| Escenario | Precio objetivo | Interpretación proporcionada |
+|---|---:|---|
+| Bajista | USD 88 | Anclado en el límite bajo del rango de objetivos observado; representa un resultado en el que las expectativas no se cumplen. |
+| Alcista | USD 112 | Anclado en el límite alto del rango observado; requiere confirmación de crecimiento y márgenes. |
+
+Estos escenarios no incluyen probabilidades, valoración fundamental detallada ni supuestos financieros explícitos. Deben tratarse como referencias de sensibilidad basadas en objetivos observados, no como una valoración independiente. [DDD, 2026-12-02]
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Qué proporción del crecimiento reciente procede de volúmenes, precios, mezcla, divisas o adquisiciones?
-2. ¿Cómo evolucionan ventas, participación, penetración y rentabilidad por segmento y geografía?
-3. ¿Qué evidencia cuantitativa respalda la ventaja de marca, la recurrencia y las relaciones con profesionales dentales y veterinarios?
-4. ¿Cómo se comparan los márgenes y la cuota de CL con los de competidores y marcas privadas en cada categoría?
-5. ¿Cuál es la conversión de ingresos y beneficios en flujo de caja operativo y FCF, y qué nivel de capex se requiere?
-6. ¿Cuáles son la deuda neta, los vencimientos y la cobertura de intereses calculada con EBIT e intereses reconciliables?
-7. ¿Cómo han evolucionado las acciones diluidas y la participación de insiders? DDD no pudo evaluar la dilución interanual por falta de una serie comparable.
-8. ¿Qué metodología y períodos sustentan el ROIC de 46,98%, el margen operativo de 20,66%, el P/E de 38,55x y el EV/EBITDA de 16,49x reportados por AOIF?
-9. ¿Cuál es el FCF normalizado y qué supuestos permitirían estimar el valor intrínseco y el margen de seguridad?
-10. ¿Qué divulgaciones permiten evaluar remuneración, incentivos, independencia y composición del consejo?
+1. ¿Qué muestran los informes corporativos primarios más recientes sobre ventas orgánicas, volúmenes, precios, mix y márgenes?
+2. ¿Cómo evolucionan esos indicadores por segmento, categoría y región?
+3. ¿Cuál es la deuda neta, el calendario de vencimientos, la liquidez disponible y la cobertura de intereses?
+4. ¿Cómo se calcula y qué período cubre el FCF TTM de USD 3.790 millones? ¿Qué flujo operativo y capex lo sustentan?
+5. ¿Cuál es la fuente, período y metodología del crecimiento de ingresos de 5,91%, el margen operativo de 20,66% y el ROIC de 43,15%?
+6. ¿Qué fecha y base corresponden a los múltiplos de PER y EV/EBITDA, y cómo se calculó la rentabilidad del FCF reportada como 0%?
+7. ¿Qué evidencia primaria existe sobre cuotas de mercado, precios relativos, fortaleza de marca y desempeño frente a marcas de distribuidor y competidores locales?
+8. ¿Qué contribución actual tiene nutrición para mascotas y qué trayectoria de crecimiento muestran sus resultados segmentados?
+9. ¿Qué datos permiten evaluar la ejecución del management, la remuneración, la propiedad de insiders, la asignación de capital y la composición del consejo?
+10. ¿Qué métricas están disponibles sobre emisiones, empaques, consumo de agua, seguridad de producto, cumplimiento laboral y trazabilidad de la cadena de suministro?
 
-**Agenda prioritaria:** obtener series financieras comparables y documentación corporativa verificable; desglosar crecimiento y márgenes por segmento y región; reconciliar FCF, deuda y cobertura de intereses; y solo entonces construir escenarios operativos y de valoración.
+Hasta resolver estas preguntas, la calidad competitiva, la salud financiera, la valoración y la tesis de crecimiento deben considerarse evaluaciones preliminares, con varias métricas pendientes de validación.
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[ABEV|Ambev S.A.]], [[COST|Costco Wholesale Corporation]], [[DEO|Diageo plc]], [[FMX|Fomento Económico Mexicano, S.A.B. de C.V.]], [[KO|The Coca-Cola Company]], [[MDLZ|Mondelez International, Inc.]], [[MO|Altria Group, Inc.]], [[PM|Philip Morris International Inc.]], [[SYY|Sysco Corporation]], [[TGT|Target Corporation]], [[WMT|Walmart Inc.]]
+- **Same Sector**: [[ABEV|Ambev S.A.]], [[COST|Costco Wholesale Corporation]], [[DEO|Diageo plc]], [[FMX|Fomento Económico Mexicano, S.A.B. de C.V.]], [[KMB|Kimberly-Clark Corporation]], [[KO|The Coca-Cola Company]], [[MDLZ|Mondelez International, Inc.]], [[MO|Altria Group, Inc.]], [[PM|Philip Morris International Inc.]], [[SYY|Sysco Corporation]], [[TGT|Target Corporation]], [[WMT|Walmart Inc.]]
+- **Same Industry**: [[KMB|Kimberly-Clark Corporation]]

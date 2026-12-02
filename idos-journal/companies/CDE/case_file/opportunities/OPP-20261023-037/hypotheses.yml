@@ -1,21 +1,21 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: La producción atribuible de GEO de 2027 resulta inferior al 90% de
-      la producción atribuible reportada para 2026.
+  - condition: La producción atribuible de oro equivalente de 2027 es igual o inferior
+      a la de 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La empresa reduce su guía de producción anual de 2027 en más de un
-      10% respecto de la guía inicial por causas operativas.
+  - condition: La compañía informa una interrupción o reducción de producción que
+      impide alcanzar el crecimiento mínimo del 5%.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La producción atribuible de GEO de 2027 resulta inferior al 90% de la producción
-    atribuible reportada para 2026.
-  - La empresa reduce su guía de producción anual de 2027 en más de un 10% respecto
-    de la guía inicial por causas operativas.
+  - La producción atribuible de oro equivalente de 2027 es igual o inferior a la de
+    2026.
+  - La compañía informa una interrupción o reducción de producción que impide alcanzar
+    el crecimiento mínimo del 5%.
   horizon: medio
   id: H1-OPP-20261023-037
   opportunity_id: OPP-20261023-037
@@ -23,41 +23,44 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-03-31'
-    expected: 90.0
+    expected: 5.0
     met: null
-    metric: Producción atribuible anual de GEO en 2027 respecto de 2026
-    prediction: En el ejercicio 2027, la producción atribuible anual de GEO será al
-      menos el 90% de la producción atribuible reportada para 2026.
-    unit: '% mínimo'
-  priority: critical
+    metric: Variación interanual de la producción atribuible de oro equivalente
+    prediction: La producción atribuible de oro equivalente reportada para el año
+      calendario 2027 será al menos un 5% superior a la de 2026, comparando ambas
+      cifras en la misma unidad y según la metodología de la compañía.
+    unit: porcentaje mínimo
+  priority: important
   probability: 0.5
-  rationale: La continuidad de la producción en las minas existentes permitiría sostener
-    los ingresos y absorber costos fijos. Sin datos suficientes para juzgar reservas,
-    ley del mineral o capacidad por activo, esta hipótesis es condicional y debe verificarse
-    con resultados y guías publicados por la empresa.
-  review_trigger: Dejar de creerla si la empresa reduce en más de un 10% su guía de
-    producción de 2027 por problemas de operación, mineral o disponibilidad de equipos,
-    o cuando se publiquen los resultados anuales de 2027 que incumplan el umbral.
+  rationale: Una mayor continuidad operativa, utilización de planta o recuperación
+    metalúrgica podría elevar los volúmenes producidos. La información disponible
+    al 2026-12-02 no permite confirmar que esos factores estén mejorando; esta hipótesis
+    se plantea como una predicción a contrastar con los resultados anuales.
+  review_trigger: Dejar de creerla si, en la publicación de resultados anuales de
+    2027 o antes, la producción acumulada divulgada indica que el aumento interanual
+    del 5% ya no es alcanzable.
   secondary_hypotheses: []
-  statement: Durante 2027, Coeur Mining mantendrá una producción atribuible de plata
-    equivalente (GEO) sin una contracción material frente a 2026, siempre que no se
-    produzcan interrupciones operativas relevantes.
+  statement: Coeur Mining aumentará su producción atribuible de oro equivalente en
+    2027 frente a 2026, reflejando una mejora operativa neta en sus minas.
   status: ACTIVE
   ticker: CDE
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La caja libre es negativa en dos o más trimestres de 2027.
+  - condition: El AISC promedio por onza equivalente de 2027 disminuye menos del 5%
+      frente a 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La caja libre acumulada de los cuatro trimestres de 2027 es negativa.
+  - condition: La compañía no publica datos comparables para calcular la variación
+      interanual.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La caja libre es negativa en dos o más trimestres de 2027.
-  - La caja libre acumulada de los cuatro trimestres de 2027 es negativa.
+  - El AISC promedio por onza equivalente de 2027 disminuye menos del 5% frente a
+    2026.
+  - La compañía no publica datos comparables para calcular la variación interanual.
   horizon: medio
   id: H2-OPP-20261023-037
   opportunity_id: OPP-20261023-037
@@ -65,76 +68,127 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-03-31'
-    expected: 3.0
+    expected: -5.0
     met: null
-    metric: Trimestres con caja libre positiva durante 2027
-    prediction: La caja libre, definida consistentemente como flujo de caja operativo
-      menos inversión de capital, será positiva en al menos tres de los cuatro trimestres
-      de 2027.
-    unit: trimestres de 4
-  priority: critical
+    metric: Variación interanual del AISC promedio por onza equivalente
+    prediction: El costo sostenido (AISC) anual promedio por onza equivalente reportado
+      para 2027 será al menos un 5% inferior al de 2026, sobre una base comparable
+      y usando la definición divulgada por la compañía.
+    unit: porcentaje máximo
+  priority: important
   probability: 0.5
-  rationale: La caja libre TTM elevada señalada en el contexto podría reflejar tanto
-    mejores precios de metales como cambios operativos o de inversión. La prueba relevante
-    es si la empresa conserva caja libre positiva en periodos futuros y no solo en
-    una ventana histórica; no se dispone de evidencia suficiente para atribuir el
-    resultado reciente a una mejora estructural.
-  review_trigger: Dejar de creerla en cuanto dos trimestres de 2027 reporten caja
-    libre negativa, o al publicarse el informe anual de 2027 si la caja libre acumulada
-    es negativa.
+  rationale: Una mejora de productividad, menores costos unitarios o una mezcla más
+    favorable de metales podrían reducir el costo por unidad. En sentido contrario,
+    inflación de insumos, menor ley, interrupciones o cambios de mezcla podrían neutralizar
+    esos beneficios; la evidencia disponible no permite determinar cuál efecto prevalecerá.
+  review_trigger: Dejar de creerla si la guía o los resultados acumulados de 2027
+    muestran que el AISC comparable no puede quedar al menos un 5% por debajo del
+    promedio de 2026.
   secondary_hypotheses:
   - H1-OPP-20261023-037
-  statement: La generación de caja libre de Coeur Mining seguirá siendo positiva durante
-    2027, pero su persistencia dependerá de que los costos y la inversión no absorban
-    el beneficio de precios realizados favorables.
+  statement: El costo sostenido de producción por onza equivalente de Coeur Mining
+    disminuirá en 2027 frente a 2026, aun considerando cambios en la mezcla de producción.
   status: ACTIVE
   ticker: CDE
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total de CDE es igual o inferior al de GDX en el periodo
-      definido.
+  - condition: El flujo de caja libre calculado para 2027 es igual o inferior a USD
+      0.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La diferencia de rendimiento total entre CDE y GDX es inferior a 5
-      puntos porcentuales.
+  - condition: La generación de caja operativa positiva depende de una reducción de
+      capex no prevista o de partidas no recurrentes que impiden sostener la conclusión.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total de CDE es igual o inferior al de GDX en el periodo definido.
-  - La diferencia de rendimiento total entre CDE y GDX es inferior a 5 puntos porcentuales.
+  - El flujo de caja libre calculado para 2027 es igual o inferior a USD 0.
+  - La generación de caja operativa positiva depende de una reducción de capex no
+    prevista o de partidas no recurrentes que impiden sostener la conclusión.
   horizon: medio
   id: H3-OPP-20261023-037
   opportunity_id: OPP-20261023-037
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-20'
-    expected: 5.0
+    deadline: '2028-03-31'
+    expected: 0.0
     met: null
-    metric: Rendimiento total de CDE menos rendimiento total de GDX
-    prediction: Desde el cierre del 20 de noviembre de 2026 hasta el cierre del 20
-      de noviembre de 2027, el rendimiento total de CDE superará en al menos 5 puntos
-      porcentuales el rendimiento total de GDX, usando precios ajustados por distribuciones.
-    unit: puntos porcentuales mínimo
-  priority: important
+    metric: Flujo de caja libre acumulado de 2027
+    prediction: El flujo de caja libre acumulado de 2027 será superior a USD 0, calculado
+      como flujo de caja de operaciones menos inversiones de capital, utilizando las
+      cifras reportadas por Coeur Mining.
+    unit: USD, superior a
+  priority: critical
   probability: 0.5
-  rationale: La cotización podría beneficiarse si el mercado observa que los resultados
-    de caja son repetibles y no solo un efecto de precios o de comparación. Sin datos
-    suficientes para estimar valor razonable, balance o múltiplos comparables, el
-    rendimiento relativo es una prueba observable de mercado, no una afirmación de
-    infravaloración.
-  review_trigger: Dejar de creerla el 2027-11-20 si la diferencia de rendimiento total
-    frente a GDX es inferior a 5 puntos porcentuales; reconsiderarla antes si se materializan
-    las condiciones de falsación de H1 o H2.
+  rationale: Precios realizados favorables y control de costos pueden sostener el
+    flujo de caja operativo, mientras que inversiones, capital de trabajo y necesidades
+    de financiación pueden reducirlo. La tesis de generación de caja no queda demostrada
+    por la brecha entre la cotización y los objetivos de analistas; requiere cifras
+    de caja y capex divulgadas por la empresa.
+  review_trigger: Dejar de creerla si los resultados anuales de 2027 muestran flujo
+    de caja libre no positivo, o si la compañía informa antes de esa fecha una necesidad
+    de financiación que hace improbable cubrir el capex con caja operativa.
   secondary_hypotheses:
   - H1-OPP-20261023-037
   - H2-OPP-20261023-037
-  statement: Si Coeur Mining sostiene la producción y la caja libre, su acción tendrá
-    un rendimiento total superior al de un referente de mineras de oro y plata durante
-    los siguientes doce meses; si no lo consigue, la tesis de rerating pierde respaldo.
+  statement: Coeur Mining generará flujo de caja libre positivo en 2027 después de
+    inversiones de capital, lo que indicaría que la generación de caja operativa cubre
+    el programa de inversión del año.
+  status: ACTIVE
+  ticker: CDE
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El precio de cierre de CDE el 2027-12-02 es inferior a USD 15,85.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La acción alcanza USD 15,85 únicamente por un cambio corporativo que
+      altere sustancialmente el perímetro de comparación, por lo que la variación
+      no refleja una revaloración del negocio comparable.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El precio de cierre de CDE el 2027-12-02 es inferior a USD 15,85.
+  - La acción alcanza USD 15,85 únicamente por un cambio corporativo que altere sustancialmente
+    el perímetro de comparación, por lo que la variación no refleja una revaloración
+    del negocio comparable.
+  horizon: medio
+  id: H4-OPP-20261023-037
+  opportunity_id: OPP-20261023-037
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-02'
+    expected: 15.85
+    met: null
+    metric: Precio de cierre de CDE
+    prediction: El precio de cierre de CDE el 2027-12-02 será igual o superior a USD
+      15,85, equivalente a un aumento mínimo del 20% respecto de USD 13,21; la predicción
+      excluye dividendos.
+    unit: USD por acción, mínimo
+  priority: important
+  probability: 0.5
+  rationale: La cotización indicada es inferior a los objetivos de analistas observados,
+    pero esa diferencia no demuestra infravaloración porque se desconocen aquí sus
+    fechas, supuestos y dispersión. Una mejora verificable de producción, costos o
+    caja podría respaldar una revaloración; el deterioro operativo, costos mayores
+    o menores precios realizados podrían mantener o ampliar el descuento.
+  review_trigger: Dejar de creerla antes del 2027-12-02 si la compañía reduce de forma
+    material su guía de producción o eleva su guía de costos de modo que la mejora
+    operativa y financiera prevista deje de ser plausible; en todo caso, evaluar definitivamente
+    en la fecha objetivo.
+  secondary_hypotheses:
+  - H1-OPP-20261023-037
+  - H2-OPP-20261023-037
+  - H3-OPP-20261023-037
+  statement: La cotización de CDE subirá al menos un 20% desde USD 13,21 hasta el
+    2027-12-02, si el mercado reduce el descuento asociado a riesgos operativos y
+    de caja.
   status: ACTIVE
   ticker: CDE
   version: 1

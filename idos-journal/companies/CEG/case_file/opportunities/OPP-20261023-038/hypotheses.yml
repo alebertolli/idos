@@ -1,147 +1,224 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El factor de capacidad nuclear agregado de los cuatro trimestres terminados
-      el 2027-09-30 es igual o inferior al 92%.
+  - condition: La capacidad total cubierta por contratos nuevos o ampliados de cinco
+      años o más es inferior a 1.000 MW.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El factor de capacidad queda por debajo del 90% durante dos trimestres
-      consecutivos dentro del periodo de evaluación.
+  - condition: Los acuerdos anunciados son memorandos, opciones u otros compromisos
+      no vinculantes que no se convierten en contratos ejecutados.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La compañía no divulga condiciones que permitan evaluar la duración,
+      el volumen y la rentabilidad económica de los acuerdos.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El factor de capacidad nuclear agregado de los cuatro trimestres terminados el
-    2027-09-30 es igual o inferior al 92%.
-  - El factor de capacidad queda por debajo del 90% durante dos trimestres consecutivos
-    dentro del periodo de evaluación.
+  - La capacidad total cubierta por contratos nuevos o ampliados de cinco años o más
+    es inferior a 1.000 MW.
+  - Los acuerdos anunciados son memorandos, opciones u otros compromisos no vinculantes
+    que no se convierten en contratos ejecutados.
+  - La compañía no divulga condiciones que permitan evaluar la duración, el volumen
+    y la rentabilidad económica de los acuerdos.
   horizon: medio
   id: H1-OPP-20261023-038
   opportunity_id: OPP-20261023-038
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-09-30'
-    expected: 92.0
+    deadline: '2028-12-31'
+    expected: 1000.0
     met: null
-    metric: Factor de capacidad nuclear agregado en los 12 meses terminados el 2027-09-30
-    prediction: El factor de capacidad nuclear agregado de los cuatro trimestres terminados
-      el 2027-09-30 será superior al 92%.
-    unit: porcentaje, superior a
+    metric: Capacidad agregada bajo contratos nuevos o ampliados con duración mínima
+      de cinco años
+    prediction: A más tardar el 2028-12-31, CEG habrá comunicado contratos nuevos
+      o ampliaciones de contratos que cubran en conjunto al menos 1.000 MW de suministro
+      por cinco años o más, y habrá divulgado información suficiente para evaluar
+      sus condiciones económicas.
+    unit: MW
   priority: critical
   probability: 0.5
-  rationale: La disponibilidad de las centrales nucleares sostiene la generación y
-    los márgenes de la compañía. Una operación estable permitiría capturar el valor
-    de los contratos de venta de energía y limitaría la necesidad de compensar indisponibilidades
-    con generación más costosa o compras de electricidad. La predicción es verificable
-    mediante los datos operativos que publique la compañía.
-  review_trigger: Dejar de creerla si la compañía informa un factor de capacidad inferior
-    al 90% durante dos trimestres consecutivos, o si comunica antes del 2027-09-30
-    una indisponibilidad prolongada que haga improbable superar el umbral anual.
-  secondary_hypotheses: []
-  statement: La flota nuclear de Constellation mantendrá una operación fiable y registrará
-    un factor de capacidad superior al 92% durante los 12 meses terminados el 2027-09-30.
+  rationale: La escasez de generación firme podría aumentar el valor de la generación
+    nuclear de larga vida y motivar a clientes con necesidades estables de electricidad
+    a contratar suministro. La tesis requiere comprobar que esa demanda se materializa
+    en acuerdos ejecutados y no solo en anuncios o negociaciones.
+  review_trigger: Dejar de creerla si al 2028-12-31 no se han divulgado al menos 1.000
+    MW de contratos ejecutados de cinco años o más, o si los acuerdos no permiten
+    determinar que generan retornos económicamente adecuados.
+  secondary_hypotheses:
+  - H2-OPP-20261023-038
+  statement: CEG convertirá parte de la demanda de energía firme en nuevos contratos
+    de suministro de largo plazo con clientes, sin depender exclusivamente de ventas
+    expuestas a precios de mercado.
   status: ACTIVE
   ticker: CEG
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El EBITDA ajustado del ejercicio fiscal 2027 crece menos del 8% frente
-      al ejercicio fiscal 2026.
+  - condition: El flujo de caja operativo menos las adiciones a propiedad, planta
+      y equipo es igual o inferior a cero en los doce meses terminados en la fecha
+      objetivo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El EBITDA ajustado del ejercicio fiscal 2027 es inferior al del ejercicio
-      fiscal 2026.
+  - condition: La métrica resulta positiva, pero inferior a 1.000 millones de USD.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La compañía solo logra el resultado mediante partidas extraordinarias
+      o cambios de capital circulante que no se sostienen en periodos posteriores.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El EBITDA ajustado del ejercicio fiscal 2027 crece menos del 8% frente al ejercicio
-    fiscal 2026.
-  - El EBITDA ajustado del ejercicio fiscal 2027 es inferior al del ejercicio fiscal
-    2026.
+  - El flujo de caja operativo menos las adiciones a propiedad, planta y equipo es
+    igual o inferior a cero en los doce meses terminados en la fecha objetivo.
+  - La métrica resulta positiva, pero inferior a 1.000 millones de USD.
+  - La compañía solo logra el resultado mediante partidas extraordinarias o cambios
+    de capital circulante que no se sostienen en periodos posteriores.
   horizon: medio
   id: H2-OPP-20261023-038
   opportunity_id: OPP-20261023-038
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-04-30'
-    expected: 8.0
+    deadline: '2028-12-31'
+    expected: 1000.0
     met: null
-    metric: Crecimiento interanual del EBITDA ajustado en el ejercicio fiscal 2027
-    prediction: El EBITDA ajustado reportado para el ejercicio fiscal 2027 será al
-      menos un 8% superior al EBITDA ajustado reportado para el ejercicio fiscal 2026.
-    unit: porcentaje, mínimo
+    metric: Flujo de caja operativo menos adiciones a propiedad, planta y equipo,
+      en los doce meses terminados en la fecha objetivo
+    prediction: Para los doce meses terminados el 2028-12-31, el flujo de caja operativo
+      acumulado menos las adiciones a propiedad, planta y equipo reportadas por CEG
+      será positivo y alcanzará al menos 1.000 millones de USD.
+    unit: millones de USD
   priority: critical
   probability: 0.5
-  rationale: La hipótesis de crecimiento depende de que los precios y contratos de
-    energía, la producción disponible y la gestión de costos compensen los riesgos
-    de volatilidad de mercado, combustible, operación y regulación. Comparar el EBITDA
-    ajustado de dos ejercicios completos permite comprobar si el crecimiento se traduce
-    en una mejora financiera efectiva, sin asumir que el crecimiento reciente continuará
-    al mismo ritmo.
-  review_trigger: Dejar de creerla si la compañía reduce su previsión de EBITDA ajustado
-    para 2027 en más de un 10% respecto de su previsión inicial para ese ejercicio,
-    o si comunica un evento regulatorio u operativo que haga inviable el crecimiento
-    mínimo del 8%.
+  rationale: La sostenibilidad de la tesis requiere que la cartera de generación convierta
+    sus ingresos en caja después de financiar el mantenimiento y las inversiones.
+    Una medición basada en flujo operativo menos capex permite contrastar esa conversión
+    con información reportada, aunque no sustituye un análisis de deuda, capital circulante
+    y necesidades futuras de inversión.
+  review_trigger: Dejar de creerla si los informes de los doce meses terminados el
+    2028-12-31 muestran flujo de caja libre, definido aquí como flujo de caja operativo
+    menos adiciones a propiedad, planta y equipo, inferior a 1.000 millones de USD.
   secondary_hypotheses:
   - H1-OPP-20261023-038
-  statement: El EBITDA ajustado de Constellation crecerá al menos un 8% en el ejercicio
-    fiscal 2027 frente al ejercicio fiscal 2026.
+  statement: CEG mantendrá generación de caja operativa suficiente para cubrir sus
+    inversiones de capital y conservar un flujo de caja libre positivo, sin que el
+    resultado dependa únicamente de precios excepcionalmente favorables.
   status: ACTIVE
   ticker: CEG
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de CEG menos la rentabilidad total de XLU es
-      inferior a 8 puntos porcentuales al 2027-11-20.
+  - condition: La disponibilidad promedio de la flota nuclear reportada para el año
+      calendario es inferior a 90%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La rentabilidad total de CEG es inferior a la de XLU durante el periodo
-      de medición.
+  - condition: La compañía no publica una métrica de disponibilidad comparable que
+      permita verificar el umbral.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La disponibilidad agregada supera el umbral, pero una unidad presenta
+      indisponibilidad prolongada que afecta materialmente la producción o los resultados.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de CEG menos la rentabilidad total de XLU es inferior a
-    8 puntos porcentuales al 2027-11-20.
-  - La rentabilidad total de CEG es inferior a la de XLU durante el periodo de medición.
-  horizon: medio
+  - La disponibilidad promedio de la flota nuclear reportada para el año calendario
+    es inferior a 90%.
+  - La compañía no publica una métrica de disponibilidad comparable que permita verificar
+    el umbral.
+  - La disponibilidad agregada supera el umbral, pero una unidad presenta indisponibilidad
+    prolongada que afecta materialmente la producción o los resultados.
+  horizon: corto
   id: H3-OPP-20261023-038
   opportunity_id: OPP-20261023-038
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-20'
-    expected: 8.0
+    deadline: '2027-12-31'
+    expected: 90.0
     met: null
-    metric: Rentabilidad total acumulada de CEG menos rentabilidad total acumulada
-      de XLU
-    prediction: La rentabilidad total de CEG, incluidos dividendos, superará la de
-      XLU en al menos 8 puntos porcentuales durante el periodo definido.
-    unit: puntos porcentuales, mínimo
+    metric: Disponibilidad promedio de la flota nuclear durante el año calendario
+    prediction: Para el año calendario terminado el 2027-12-31, la compañía reportará
+      una disponibilidad promedio de la flota nuclear de al menos 90%.
+    unit: '%'
   priority: important
   probability: 0.5
-  rationale: Si el mercado no está incorporando plenamente la generación de caja y
-    el crecimiento de Constellation, la materialización de resultados operativos y
-    financieros debería favorecer una revaloración relativa frente a una referencia
-    diversificada del sector de utilities. La comparación de rentabilidad total incorpora
-    dividendos y permite evaluar la tesis de mercado sin depender de un precio objetivo
-    de consenso.
-  review_trigger: Dejar de creerla si, al cierre del 2027-05-20, CEG acumula una rentabilidad
-    total al menos 10 puntos porcentuales inferior a XLU y no existe una mejora observable
-    en la previsión de EBITDA ajustado o en los resultados operativos que justifique
-    mantener la tesis de recuperación relativa.
+  rationale: La tesis atribuye valor a activos nucleares de larga vida y a la generación
+    firme. Ese valor se reduce si paradas forzadas o indisponibilidad persistente
+    impiden producir y vender energía. La disponibilidad reportada es un indicador
+    operativo observable, aunque debe interpretarse junto con paradas programadas
+    y no programadas.
+  review_trigger: Dejar de creerla si el dato anual publicado para 2027 es inferior
+    a 90%, o si una indisponibilidad prolongada de una unidad reduce materialmente
+    la generación y no existe una recuperación documentada.
+  secondary_hypotheses:
+  - H2-OPP-20261023-038
+  statement: La disponibilidad de la flota nuclear de CEG se mantendrá en un nivel
+    compatible con la captura del valor económico de sus activos de generación.
+  status: ACTIVE
+  ticker: CEG
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El rendimiento total acumulado de CEG menos el rendimiento total acumulado
+      de XLU es inferior a 10 puntos porcentuales en la fecha objetivo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: CEG obtiene un rendimiento total inferior al de XLU durante el periodo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La comparación no puede reproducirse con precios y dividendos verificables
+      desde la fecha de corte.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El rendimiento total acumulado de CEG menos el rendimiento total acumulado de
+    XLU es inferior a 10 puntos porcentuales en la fecha objetivo.
+  - CEG obtiene un rendimiento total inferior al de XLU durante el periodo.
+  - La comparación no puede reproducirse con precios y dividendos verificables desde
+    la fecha de corte.
+  horizon: medio
+  id: H4-OPP-20261023-038
+  opportunity_id: OPP-20261023-038
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-12-31'
+    expected: 10.0
+    met: null
+    metric: Exceso de rendimiento total de CEG frente a XLU, con dividendos reinvertidos
+    prediction: Entre el 2026-12-02 y el 2028-12-31, el rendimiento total de CEG,
+      incluidos dividendos, superará en al menos 10 puntos porcentuales al del ETF
+      Utilities Select Sector SPDR (XLU), medido en USD y con dividendos reinvertidos.
+    unit: puntos porcentuales
+  priority: important
+  probability: 0.5
+  rationale: 'El precio observado de 253,43 USD y el consenso observado de 337,86
+    USD no prueban por sí solos una infravaloración. La hipótesis de mercado es condicional:
+    una evidencia verificable de contratos, caja y ejecución podría reducir la incertidumbre
+    que limita la valoración; sin esa evidencia, la diferencia frente al consenso
+    no constituye una señal suficiente.'
+  review_trigger: Dejar de creerla si, al 2028-12-31, el rendimiento total acumulado
+    de CEG no supera al de XLU en al menos 10 puntos porcentuales, o si H1 y H2 se
+    falsan antes de esa fecha.
   secondary_hypotheses:
   - H1-OPP-20261023-038
   - H2-OPP-20261023-038
-  statement: Entre el 2026-11-20 y el 2027-11-20, la rentabilidad total de CEG superará
-    en al menos 8 puntos porcentuales la rentabilidad total del ETF Utilities Select
-    Sector SPDR (XLU).
+  - H3-OPP-20261023-038
+  statement: Si CEG demuestra que convierte la demanda de energía firme en contratos
+    rentables y mantiene una generación de caja positiva, su rentabilidad bursátil
+    total superará a la de un índice amplio de utilities.
   status: ACTIVE
   ticker: CEG
   version: 1

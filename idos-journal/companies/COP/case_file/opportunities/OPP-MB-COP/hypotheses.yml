@@ -1,207 +1,192 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: La producción media anual de 2027 crece menos de 3% frente a 2026,
-      según cifras reportadas comparables.
+  - condition: La producción diaria promedio de los cuatro trimestres terminados el
+      2027-09-30 es igual o inferior a la del período comparable terminado el 2026-09-30.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía no publica datos suficientes para calcular la variación
-      de producción con un perímetro comparable antes de la fecha objetivo.
+  - condition: COP informa una reducción de producción atribuible a declinación de
+      activos, interrupciones o desinversiones que impide alcanzar el crecimiento
+      mínimo del 1,0%.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La producción media anual de 2027 crece menos de 3% frente a 2026, según cifras
-    reportadas comparables.
-  - La compañía no publica datos suficientes para calcular la variación de producción
-    con un perímetro comparable antes de la fecha objetivo.
+  - La producción diaria promedio de los cuatro trimestres terminados el 2027-09-30
+    es igual o inferior a la del período comparable terminado el 2026-09-30.
+  - COP informa una reducción de producción atribuible a declinación de activos, interrupciones
+    o desinversiones que impide alcanzar el crecimiento mínimo del 1,0%.
   horizon: medio
   id: H1-OPP-MB-COP
   opportunity_id: OPP-MB-COP
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 3.0
+    deadline: '2027-09-30'
+    expected: 1.0
     met: null
-    metric: Variación interanual de la producción media anual comparable
-    prediction: En los resultados del ejercicio 2027, la producción media anual reportada
-      será al menos 3% superior a la del ejercicio 2026, medida en millones de barriles
-      equivalentes de petróleo por día y usando la misma definición de perímetro en
-      ambos ejercicios.
-    unit: '%'
+    metric: Cambio porcentual interanual de la producción diaria promedio en los últimos
+      cuatro trimestres
+    prediction: La producción total diaria promedio de los cuatro trimestres terminados
+      el 2027-09-30 será al menos 1,0% superior a la de los cuatro trimestres terminados
+      el 2026-09-30, según datos comparables publicados por COP.
+    unit: porcentaje mínimo
   priority: important
   probability: 0.5
-  rationale: La hipótesis es que la puesta en marcha y el desarrollo de activos de
-    producción, incluido el potencial asociado a LNG, compensarán los descensos naturales
-    de los yacimientos maduros. El contexto disponible no confirma que esto vaya a
-    ocurrir; la comparación debe hacerse con cifras reportadas y conciliando adquisiciones
-    o desinversiones.
-  review_trigger: Dejar de creerla si la guía corporativa revisada para 2027 implica
-    crecimiento inferior a 3% frente a 2026, o si los resultados anuales publicados
-    antes del 2028-03-31 muestran ese resultado.
+  rationale: COP opera activos de exploración y producción en cinco segmentos geográficos,
+    lo que puede sostener el volumen agregado. Sin embargo, no se dispone de producción
+    base, inversión, reservas ni retornos sobre capital; por ello, la hipótesis se
+    limita a un crecimiento modesto y verificable, sin atribuirle una ventaja competitiva.
+  review_trigger: Dejar de creerla si el informe de resultados del segundo trimestre
+    de 2027 muestra que la producción acumulada comparable está por debajo del nivel
+    del período equivalente de 2026 y COP no presenta una causa transitoria con fecha
+    de normalización verificable.
   secondary_hypotheses: []
-  statement: ConocoPhillips aumentará su producción media anual en el ejercicio 2027
-    frente a la producción media reportada para 2026.
+  statement: La producción de COP crecerá moderadamente durante los próximos doce
+    meses, pero el contexto disponible no permite concluir que ese crecimiento proceda
+    de reinversión rentable.
   status: ACTIVE
   ticker: COP
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El FCF calculado con la definición anterior es inferior a 4.000 millones
-      de dólares en 2027.
+  - condition: El FCF acumulado de los cuatro trimestres terminados el 2027-09-30
+      es inferior a USD 8.000 millones.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El FCF de 2027 es negativo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La compañía no publica datos que permitan separar flujo operativo,
-      inversiones de capital y desinversiones.
+  - condition: La compañía informa que cambios de capital de trabajo o de definición
+      contable explican una parte material del FCF y no ofrece una conciliación comparable
+      con el período base.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El FCF calculado con la definición anterior es inferior a 4.000 millones de dólares
-    en 2027.
-  - El FCF de 2027 es negativo.
-  - La compañía no publica datos que permitan separar flujo operativo, inversiones
-    de capital y desinversiones.
+  - El FCF acumulado de los cuatro trimestres terminados el 2027-09-30 es inferior
+    a USD 8.000 millones.
+  - La compañía informa que cambios de capital de trabajo o de definición contable
+    explican una parte material del FCF y no ofrece una conciliación comparable con
+    el período base.
   horizon: medio
   id: H2-OPP-MB-COP
   opportunity_id: OPP-MB-COP
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 4.0
+    deadline: '2027-09-30'
+    expected: 8000.0
     met: null
-    metric: Flujo de caja libre del ejercicio 2027
-    prediction: El flujo de caja libre de 2027 —flujo de caja operativo menos inversiones
-      de capital, usando las cifras reportadas por la compañía y sin sumar desinversiones—
-      será de al menos 4.000 millones de dólares.
-    unit: miles de millones de USD
+    metric: FCF acumulado en los últimos cuatro trimestres
+    prediction: El FCF acumulado de los cuatro trimestres terminados el 2027-09-30
+      será de al menos USD 8.000 millones, calculado con la misma definición utilizada
+      por la compañía.
+    unit: USD millones, mínimo
   priority: critical
   probability: 0.5
-  rationale: La evidencia aportada indica FCF TTM positivo, pero no permite establecer
-    su persistencia ni sensibilidad a precios, producción y gasto de capital. La hipótesis
-    es que la producción y la disciplina de inversión sostendrán la conversión de
-    ingresos operativos en caja; debe comprobarse con cifras del ejercicio completo.
-  review_trigger: Dejar de creerla si la guía de flujo operativo e inversiones de
-    capital para 2027 implica FCF inferior a 4.000 millones de dólares, o si los resultados
-    anuales publicados antes del 2028-03-31 confirman un valor inferior.
-  secondary_hypotheses:
-  - H1-OPP-MB-COP
-  statement: ConocoPhillips mantendrá generación positiva de flujo de caja libre en
-    el ejercicio 2027, con un nivel suficiente para cubrir una parte sustancial de
-    sus distribuciones a accionistas.
+  rationale: El FCF TTM informado es de USD 11.114 millones y el margen bruto TTM
+    es de 49,01%. Estas cifras muestran generación de caja y margen recientes, pero
+    la exposición a precios de petróleo, gas y LNG hace prudente prever una reducción
+    parcial y no extrapolar el nivel actual como permanente.
+  review_trigger: Dejar de creerla si un informe trimestral publicado antes del 2027-09-30
+    muestra que el FCF de los últimos cuatro trimestres cayó por debajo de USD 8.000
+    millones y la guía de COP no anticipa su recuperación antes de la fecha objetivo.
+  secondary_hypotheses: []
+  statement: COP conservará una generación anual de flujo de caja libre sustancial,
+    aunque por debajo de su nivel TTM reportado al 2026-09-30.
   status: ACTIVE
   ticker: COP
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El cociente entre dividendos ordinarios más recompras y FCF es inferior
-      a 50% en 2027.
+  - condition: El margen bruto TTM al 2027-09-30 es inferior al 40,0%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El FCF de 2027 es cero o negativo, por lo que la hipótesis de cobertura
-      con FCF no se cumple.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Las recompras o dividendos reportados no pueden distinguirse de otras
-      distribuciones o movimientos de capital.
+  - condition: COP deja de publicar datos suficientes para reconstruir una métrica
+      comparable y no proporciona una conciliación verificable.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El cociente entre dividendos ordinarios más recompras y FCF es inferior a 50%
-    en 2027.
-  - El FCF de 2027 es cero o negativo, por lo que la hipótesis de cobertura con FCF
-    no se cumple.
-  - Las recompras o dividendos reportados no pueden distinguirse de otras distribuciones
-    o movimientos de capital.
+  - El margen bruto TTM al 2027-09-30 es inferior al 40,0%.
+  - COP deja de publicar datos suficientes para reconstruir una métrica comparable
+    y no proporciona una conciliación verificable.
   horizon: medio
   id: H3-OPP-MB-COP
   opportunity_id: OPP-MB-COP
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 50.0
+    deadline: '2027-09-30'
+    expected: 40.0
     met: null
-    metric: Dividendos ordinarios más recompras como proporción del FCF
-    prediction: La suma de dividendos ordinarios y recompras de acciones pagados durante
-      2027, dividida por el FCF de 2027 calculado como flujo de caja operativo menos
-      inversiones de capital, será al menos 50%, siempre que el denominador sea positivo.
-    unit: '%'
+    metric: Margen bruto TTM
+    prediction: El margen bruto TTM reportado al 2027-09-30 será igual o superior
+      al 40,0%, aplicando una definición contable comparable con la utilizada al 2026-09-30.
+    unit: porcentaje mínimo
   priority: important
   probability: 0.5
-  rationale: Si la compañía mantiene FCF positivo, las distribuciones a accionistas
-    podrían seguir siendo un componente relevante de la asignación de capital. La
-    evidencia disponible no valida la política futura ni su prioridad frente a inversión,
-    deuda o adquisiciones, por lo que esta hipótesis se prueba con desembolsos efectivamente
-    realizados.
-  review_trigger: Dejar de creerla si una actualización formal de asignación de capital
-    reduce las distribuciones previstas por debajo del umbral, o cuando las cifras
-    anuales de 2027 muestren un cociente inferior a 50%.
-  secondary_hypotheses:
-  - H2-OPP-MB-COP
-  statement: ConocoPhillips destinará al menos la mitad de su FCF de 2027 a dividendos
-    y recompras de acciones.
+  rationale: El margen reciente constituye una base elevada, pero el negocio depende
+    de precios realizados, mezcla de productos, costos operativos y transporte. La
+    ausencia de datos sobre esos factores impide sostener que el margen actual sea
+    estructural; el umbral del 40% permite una compresión apreciable sin asumir su
+    desaparición.
+  review_trigger: Dejar de creerla si un informe trimestral muestra un margen bruto
+    TTM inferior al 40,0% o si la guía de costos y precios de COP implica que ese
+    umbral no podrá recuperarse antes del 2027-09-30.
+  secondary_hypotheses: []
+  statement: El margen bruto de COP se mantendrá por encima del 40% durante los próximos
+    doce meses, aunque podría comprimirse respecto del 49,01% TTM reportado al 2026-09-30.
   status: ACTIVE
   ticker: COP
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total de COP menos el rendimiento total de XLE es inferior
-      a 5 puntos porcentuales en el período indicado.
+  - condition: El retorno total de COP supera el retorno total de XLE en más de 0,0
+      puntos porcentuales entre las fechas de medición.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: No es posible calcular rendimientos totales comparables, ajustados
-      por dividendos y usando la misma moneda y fechas de cierre.
+  - condition: Los precios de cierre, dividendos o ajustes corporativos usados para
+      calcular cualquiera de los retornos no son comparables o verificables.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total de COP menos el rendimiento total de XLE es inferior a 5
-    puntos porcentuales en el período indicado.
-  - No es posible calcular rendimientos totales comparables, ajustados por dividendos
-    y usando la misma moneda y fechas de cierre.
+  - El retorno total de COP supera el retorno total de XLE en más de 0,0 puntos porcentuales
+    entre las fechas de medición.
+  - Los precios de cierre, dividendos o ajustes corporativos usados para calcular
+    cualquiera de los retornos no son comparables o verificables.
   horizon: medio
   id: H4-OPP-MB-COP
   opportunity_id: OPP-MB-COP
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-20'
-    expected: 5.0
+    deadline: '2027-12-01'
+    expected: 0.0
     met: null
-    metric: Rendimiento total relativo de COP frente a XLE
-    prediction: Entre el cierre del 2026-11-20 y el cierre del 2027-11-20, el rendimiento
-      total de COP, incluidos dividendos, superará el rendimiento total de XLE en
-      al menos 5 puntos porcentuales.
-    unit: puntos porcentuales
+    metric: Retorno total de COP menos retorno total de XLE
+    prediction: Entre el cierre del 2026-12-01 y el cierre del 2027-12-01, el retorno
+      total de COP, incluidos dividendos, será como máximo igual al retorno total
+      de XLE durante el mismo período.
+    unit: puntos porcentuales, máximo
   priority: informational
   probability: 0.5
-  rationale: La hipótesis de mercado es que la exposición de COP a exploración y producción
-    podría beneficiarse más que una cesta energética diversificada si la generación
-    de caja y la producción cumplen las expectativas de H1 y H2. No se dispone de
-    evidencia suficiente para afirmar que la valoración actual esté subestimada; por
-    ello, esta predicción mide rendimiento relativo observable y no presupone un múltiplo
-    justo.
-  review_trigger: Dejar de creerla si, al cierre del 2027-05-20, COP acumula un rendimiento
-    total inferior al de XLE en 5 puntos porcentuales o más y no existe una revisión
-    verificable de los datos de precios o dividendos que explique la diferencia.
+  rationale: La subida reciente es un dato de mercado, no evidencia de crecimiento
+    fundamental ni de una ventaja duradera. El material disponible tampoco incluye
+    expectativas de producción, precios realizados o valoración propia que justifiquen
+    una continuación del alza. La comparación con XLE permite contrastar el desempeño
+    de COP con el sector sin inferir un valor intrínseco no sustentado.
+  review_trigger: Dejar de creerla si COP supera a XLE en retorno total acumulado
+    en más de 5 puntos porcentuales antes del 2027-06-01 y los informes de COP muestran
+    mejoras simultáneas en producción y FCF frente a períodos comparables.
   secondary_hypotheses:
   - H1-OPP-MB-COP
   - H2-OPP-MB-COP
-  statement: La acción de ConocoPhillips superará el rendimiento total del ETF XLE
-    durante los 12 meses posteriores a la fecha de corte.
+  statement: Tras la subida de 55,4066% de los doce meses terminados el 2026-12-01,
+    COP no superará al ETF XLE en retorno total durante los doce meses siguientes.
   status: ACTIVE
   ticker: COP
   version: 1

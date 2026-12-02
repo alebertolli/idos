@@ -1,184 +1,213 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento orgánico acumulado en esos cuatro trimestres es inferior
+  - condition: El crecimiento orgánico acumulado de los cuatro trimestres es inferior
       al 3%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Dos trimestres consecutivos reportan crecimiento orgánico negativo.
+  - condition: El volumen orgánico es negativo en tres o más de los cuatro trimestres.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La empresa comunica pérdida de cuota en categorías principales durante
+      dos trimestres consecutivos.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El crecimiento orgánico acumulado en esos cuatro trimestres es inferior al 3%.
-  - Dos trimestres consecutivos reportan crecimiento orgánico negativo.
+  - El crecimiento orgánico acumulado de los cuatro trimestres es inferior al 3%.
+  - El volumen orgánico es negativo en tres o más de los cuatro trimestres.
+  - La empresa comunica pérdida de cuota en categorías principales durante dos trimestres
+    consecutivos.
   horizon: medio
   id: H1-OPP-20261023-039
   opportunity_id: OPP-20261023-039
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-20'
+    deadline: '2027-12-02'
     expected: 3.0
     met: null
-    metric: Crecimiento acumulado de ventas orgánicas en cuatro trimestres
-    prediction: En los cuatro trimestres consecutivos más recientes reportados al
-      2027-11-20, las ventas orgánicas acumuladas crecerán al menos un 3% frente a
-      los mismos trimestres del año anterior, según la definición de la empresa.
-    unit: porcentaje mínimo interanual
+    metric: Crecimiento orgánico de ventas acumulado en cuatro trimestres
+    prediction: En los cuatro trimestres consecutivos que terminen el 2027-12-02,
+      el crecimiento orgánico de ventas acumulado será de al menos 3% y el crecimiento
+      orgánico de volumen no será negativo en más de dos de esos cuatro trimestres.
+    unit: porcentaje mínimo
   priority: critical
   probability: 0.5
-  rationale: La compra recurrente de productos de higiene y cuidado personal podría
-    sostener la demanda, mientras que las marcas y la diversidad de categorías podrían
-    amortiguar debilidades en segmentos concretos. El contexto suministrado plantea
-    estos mecanismos como hipótesis, pero no aporta resultados recientes que los verifiquen.
-  review_trigger: Dejar de creerla si, al publicarse los resultados de dos trimestres
-    consecutivos posteriores al 2026-11-20, ambos muestran ventas orgánicas negativas.
+  rationale: La tesis favorable se apoya en la recurrencia de las categorías de cuidado
+    personal, cuidado del hogar y cuidado bucal. Sin embargo, la información disponible
+    no permite confirmar tendencias recientes de cuota o volumen; por ello, la resiliencia
+    debe verificarse en resultados publicados.
+  review_trigger: Dejar de creerla si, antes del 2027-12-02, se publican dos trimestres
+    consecutivos con volumen orgánico negativo y pérdida de cuota en categorías principales.
   secondary_hypotheses: []
-  statement: El crecimiento orgánico de Colgate-Palmolive se mantendrá positivo y
-    alcanzará al menos un 3% acumulado en los cuatro trimestres consecutivos más recientes
-    reportados.
+  statement: Las categorías de compra recurrente de Colgate-Palmolive mantendrán un
+    crecimiento orgánico positivo, respaldado por demanda resiliente y capacidad para
+    trasladar precios sin depender de aumentos continuos de precio.
   status: ACTIVE
   ticker: CL
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El margen operativo ajustado acumulado cae más de 0,5 puntos porcentuales
-      interanuales.
+  - condition: El crecimiento orgánico de ventas de Hill's es inferior al 4%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La empresa comunica que costes, descuentos o mezcla desfavorable redujeron
-      el margen y no identifica medidas compensatorias suficientes.
+  - condition: El margen operativo de Hill's cae más de 50 puntos básicos frente al
+      ejercicio fiscal anterior.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La empresa atribuye una reducción del margen de Hill's a presión competitiva
+      o a costes persistentes, sin una recuperación cuantificada para el siguiente
+      ejercicio.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen operativo ajustado acumulado cae más de 0,5 puntos porcentuales interanuales.
-  - La empresa comunica que costes, descuentos o mezcla desfavorable redujeron el
-    margen y no identifica medidas compensatorias suficientes.
+  - El crecimiento orgánico de ventas de Hill's es inferior al 4%.
+  - El margen operativo de Hill's cae más de 50 puntos básicos frente al ejercicio
+    fiscal anterior.
+  - La empresa atribuye una reducción del margen de Hill's a presión competitiva o
+    a costes persistentes, sin una recuperación cuantificada para el siguiente ejercicio.
   horizon: medio
   id: H2-OPP-20261023-039
   opportunity_id: OPP-20261023-039
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-20'
-    expected: -0.5
+    deadline: '2027-12-02'
+    expected: 4.0
     met: null
-    metric: Variación interanual del margen operativo ajustado en cuatro trimestres
-    prediction: Al 2027-11-20, el margen operativo ajustado acumulado de los cuatro
-      trimestres consecutivos más recientes reportados no será más de 0,5 puntos porcentuales
-      inferior al del periodo comparable de cuatro trimestres anterior.
-    unit: puntos porcentuales como caída máxima
-  priority: critical
+    metric: Crecimiento orgánico anual de ventas de Hill's
+    prediction: En el ejercicio fiscal que concluya antes del 2027-12-02, Hill's registrará
+      crecimiento de ventas orgánicas de al menos 4% y su margen operativo no caerá
+      más de 50 puntos básicos frente al ejercicio fiscal inmediatamente anterior.
+    unit: porcentaje mínimo
+  priority: important
   probability: 0.5
-  rationale: La capacidad de fijación de precios, las marcas y las eficiencias operativas
-    podrían compensar parte de la inflación de insumos. No hay en el contexto datos
-    de costes, precios ni márgenes que demuestren que esa compensación esté ocurriendo.
-  review_trigger: Dejar de creerla si un periodo acumulado de cuatro trimestres reportado
-    antes del 2027-11-20 muestra una caída superior a 0,5 puntos porcentuales.
+  rationale: La nutrición para mascotas es un posible motor de crecimiento, pero la
+    tesis depende de que las ventas adicionales no se consigan mediante descuentos,
+    costes de insumos o inversión comercial que reduzcan los márgenes. La información
+    disponible no basta para confirmar la evolución reciente de ventas y margen de
+    esta actividad.
+  review_trigger: Dejar de creerla si los resultados anuales disponibles antes del
+    2027-12-02 muestran simultáneamente crecimiento orgánico inferior al 4% y una
+    caída del margen operativo superior a 50 puntos básicos.
   secondary_hypotheses:
   - H1-OPP-20261023-039
-  statement: La empresa protegerá su margen operativo ajustado durante los próximos
-    cuatro trimestres, pese a posibles presiones de costes y competencia.
+  statement: Hill's Pet Nutrition aportará crecimiento sin deteriorar su rentabilidad
+    operativa.
   status: ACTIVE
   ticker: CL
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La razón entre flujo de caja libre y beneficio neto atribuible es inferior
-      a 0,90.
+  - condition: El flujo de caja libre de los doce meses terminados en la fecha objetivo
+      es negativo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La conversión aparente depende de una reducción no recurrente de capital
-      circulante o de aplazar inversiones que la empresa considere necesarias.
+  - condition: La conversión de beneficio neto en flujo de caja libre es inferior
+      al 80%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La empresa atribuye la caída de caja a necesidades de capital circulante
+      persistentes o a inversiones que no generan retornos observables.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La razón entre flujo de caja libre y beneficio neto atribuible es inferior a 0,90.
-  - La conversión aparente depende de una reducción no recurrente de capital circulante
-    o de aplazar inversiones que la empresa considere necesarias.
+  - El flujo de caja libre de los doce meses terminados en la fecha objetivo es negativo.
+  - La conversión de beneficio neto en flujo de caja libre es inferior al 80%.
+  - La empresa atribuye la caída de caja a necesidades de capital circulante persistentes
+    o a inversiones que no generan retornos observables.
   horizon: medio
   id: H3-OPP-20261023-039
   opportunity_id: OPP-20261023-039
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-20'
-    expected: 0.9
+    deadline: '2027-12-02'
+    expected: 80.0
     met: null
-    metric: Flujo de caja libre / beneficio neto atribuible a accionistas ordinarios
-    prediction: Para los doce meses terminados en el 2027-11-20, o el periodo de doce
-      meses más próximo con estados publicados, el flujo de caja libre será al menos
-      el 90% del beneficio neto atribuible a accionistas ordinarios.
-    unit: razón mínima
+    metric: FCF como porcentaje del beneficio neto atribuible en doce meses
+    prediction: En los doce meses terminados el 2027-12-02, el flujo de caja libre
+      será positivo y equivaldrá al menos al 80% del beneficio neto atribuible del
+      mismo periodo.
+    unit: porcentaje mínimo
   priority: important
   probability: 0.5
-  rationale: Un negocio de compra recurrente podría generar flujos relativamente estables,
-    pero la caja reportada por sí sola no demuestra su recurrencia ni su conversión.
-    La hipótesis debe contrastarse con flujo operativo, inversiones y beneficio neto
-    reportados.
-  review_trigger: Dejar de creerla si los estados publicados para un periodo de doce
-    meses terminado después del 2026-11-20 muestran una conversión inferior a 0,90
-    y la empresa no identifica una causa temporal verificable.
+  rationale: El expediente identifica FCF TTM, pero no aporta una evaluación suficiente
+    de deuda, liquidez y vencimientos. Una conversión sostenida del beneficio en caja
+    sería una señal financiera favorable y verificable, sin sustituir el análisis
+    del balance.
+  review_trigger: Dejar de creerla si un periodo móvil de doce meses publicado antes
+    del 2027-12-02 presenta FCF negativo o una conversión inferior al 80%.
   secondary_hypotheses:
   - H1-OPP-20261023-039
-  - H2-OPP-20261023-039
-  statement: La generación de caja cubrirá razonablemente el beneficio neto durante
-    los próximos doce meses, respaldando la calidad financiera del negocio.
+  statement: La generación de caja seguirá respaldando la calidad financiera del negocio,
+    aunque la información disponible no permita concluir que el balance esté integralmente
+    saneado.
   status: ACTIVE
   ticker: CL
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de CL menos la de XLP es inferior a 3 puntos
-      porcentuales.
+  - condition: La rentabilidad total de CL menos la del índice de referencia es inferior
+      a 5 puntos porcentuales en la fecha objetivo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La acción de CL obtiene una rentabilidad total inferior a la de XLP
-      durante el periodo.
+  - condition: CL queda por detrás del índice en rentabilidad total.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La empresa registra deterioro persistente de crecimiento o margen durante
+      el periodo, aunque la acción supere al índice.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de CL menos la de XLP es inferior a 3 puntos porcentuales.
-  - La acción de CL obtiene una rentabilidad total inferior a la de XLP durante el
-    periodo.
-  horizon: medio
+  - La rentabilidad total de CL menos la del índice de referencia es inferior a 5
+    puntos porcentuales en la fecha objetivo.
+  - CL queda por detrás del índice en rentabilidad total.
+  - La empresa registra deterioro persistente de crecimiento o margen durante el periodo,
+    aunque la acción supere al índice.
+  horizon: largo
   id: H4-OPP-20261023-039
   opportunity_id: OPP-20261023-039
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-20'
-    expected: 3.0
+    deadline: '2028-12-02'
+    expected: 5.0
     met: null
-    metric: Rentabilidad total de CL menos rentabilidad total de XLP
-    prediction: Entre el cierre del 2026-11-20 y el cierre del 2027-11-20, la rentabilidad
-      total de CL, incluidos dividendos, superará la rentabilidad total de XLP en
-      al menos 3 puntos porcentuales.
+    metric: Rentabilidad total acumulada de CL menos la del S&P 500 Consumer Staples
+    prediction: Desde el 2026-12-02 hasta el 2028-12-02, la rentabilidad total de
+      CL, incluidos dividendos, superará en al menos 5 puntos porcentuales la del
+      índice S&P 500 Consumer Staples, con dividendos reinvertidos.
     unit: puntos porcentuales mínimos
-  priority: important
+  priority: informational
   probability: 0.5
-  rationale: Una posible interpretación es que el mercado subestime la resiliencia
-    de las categorías de consumo habitual y el valor de las marcas. La tesis también
-    admite que la valoración podría ser exigente y que la competencia o el menor crecimiento
-    justifiquen el descuento; por ello, la hipótesis se limita a una predicción relativa
-    de mercado, no a afirmar que CL esté infravalorada.
-  review_trigger: Abandonar la hipótesis al cierre del 2027-11-20 si la rentabilidad
-    total relativa acumulada de CL frente a XLP es inferior a 3 puntos porcentuales.
+  rationale: El expediente sugiere que la cotización parece razonable frente al consenso
+    observado, pero no ofrece múltiplos suficientes para demostrar un descuento. La
+    prueba de mercado se centra, por tanto, en el resultado relativo de la acción
+    y no en una afirmación no verificable de infravaloración.
+  review_trigger: Dejar de creerla antes del 2028-12-02 si se producen dos trimestres
+    consecutivos de contracción de ventas orgánicas junto con caída interanual del
+    margen operativo; evaluar el resultado de mercado en la fecha objetivo.
   secondary_hypotheses:
   - H1-OPP-20261023-039
   - H2-OPP-20261023-039
   - H3-OPP-20261023-039
-  statement: En los doce meses posteriores a la fecha de corte, la acción de CL ofrecerá
-    una rentabilidad total superior a la del ETF Consumer Staples Select Sector SPDR
-    (XLP), aunque esta comparación no demostraría por sí sola infravaloración.
+  statement: Si Colgate-Palmolive confirma crecimiento y resiliencia operativa, su
+    acción obtendrá una rentabilidad total superior a la de un índice de referencia
+    de consumo defensivo; esta hipótesis no presupone que la acción esté infravalorada
+    hoy.
   status: ACTIVE
   ticker: CL
   version: 1

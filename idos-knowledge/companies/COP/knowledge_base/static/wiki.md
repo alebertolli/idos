@@ -1,112 +1,115 @@
 ## 1. Visión General de la Compañía
 
-ConocoPhillips ([[COP]]) es una compañía global de exploración y producción de hidrocarburos. Su cadena de valor comprende la adquisición y evaluación de derechos y prospectos, exploración, desarrollo de yacimientos, extracción y procesamiento, transporte y comercialización. La información disponible describe exposición a petróleo crudo, gas, LNG y líquidos de gas; también menciona bitumen y producción de arenas petrolíferas.
+ConocoPhillips ([[COP]]) es una compañía internacional de exploración y producción (E&P) de hidrocarburos. Sus actividades abarcan la exploración, evaluación y desarrollo de recursos, así como la producción, transporte y comercialización de petróleo crudo, bitumen, gas natural, gas natural licuado (LNG) y líquidos de gas natural. La información disponible menciona operaciones en varias regiones, pero no aporta el detalle geográfico ni la contribución de cada área a los resultados. [DDD, análisis al 2026-12-02; AOIF, pasos 1 y 3]
 
-La empresa vende a compradores y comercializadores de crudo, así como a empresas de servicios públicos y compradores industriales de gas. Opera en una industria cíclica e intensiva en capital, cuyos resultados dependen, entre otros factores, de los precios de las materias primas y del desempeño de sus activos. En el material de investigación no se especifican países, cuencas ni el peso de cada región o producto.
+Su modelo de ingresos depende principalmente de la producción y venta de hidrocarburos. Por tanto, los resultados pueden variar con los precios internacionales, los diferenciales regionales, los costos de operación y el desempeño de los activos. Es un negocio intensivo en capital y expuesto a ciclos de materias primas. [AOIF, pasos 1, 3 y 5; DDD, análisis al 2026-12-02]
 
-Compañías relacionadas del sector: [[BKR]], [[BP]], [[E]] y [[TS]].
+Entre las compañías relacionadas del sector figuran [[BP]], [[CVX]], [[E]], [[EQNR]], [[OXY]], [[PBR]], [[SHEL]] y [[TTE]]. También son relevantes empresas de servicios y equipos como [[BKR]], [[HAL]] y [[SLB]], aunque su modelo de negocio no es idéntico al de un productor E&P.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-**Drivers de ingresos y caja:** producción y volúmenes vendidos, precios realizados de petróleo, gas y LNG, costes de producción, inversión necesaria para desarrollar los activos y desempeño de proyectos. La información disponible no cuantifica la sensibilidad de ingresos o flujo de caja ante cambios en los precios.
+**Drivers de ingresos y resultados.** Los resultados dependen de los volúmenes producidos, los precios realizados, la mezcla de productos, los diferenciales regionales y los costos. La cadena de valor descrita incluye la evaluación de prospectos, adquisición de derechos y reservas, desarrollo de campos y producción. El paquete no cuantifica la contribución de cada etapa o segmento. [AOIF, paso 1; DDD, preguntas abiertas]
 
-**Posición competitiva:** el análisis aportado la caracteriza como líder y señala posibles ventajas por escala, experiencia operativa, diversificación de activos y acceso a recursos. También califica su amplitud de moat como **estrecha**. Estas evaluaciones son conclusiones del análisis recibido, no hechos corroborados aquí con datos operativos o comparaciones entre competidores.
+**Posición competitiva.** AOIF clasifica a COP como líder y atribuye posibles ventajas a su escala, experiencia técnica, inventario de recursos, acceso a cuencas y capacidad operativa. También caracteriza su moat como estrecho: estas fortalezas pueden apoyar la competitividad, pero no eliminan la exposición a precios de mercado, declive de campos ni necesidades de inversión. Son evaluaciones del análisis proporcionado, no métricas independientes verificadas. [AOIF, paso 3]
 
-La industria compite globalmente por recursos, inversión y mercados. La escala y la cartera de activos podrían contribuir a la posición de COP, pero no hay evidencia suficiente para determinar si esas características se traducen en una ventaja duradera o en retornos superiores a lo largo del ciclo.
+**Dinámica competitiva e industrial.** La industria es intensiva en capital y cíclica. COP comparte exposición a precios y condiciones operativas con productores como [[CVX]], [[OXY]], [[BP]], [[SHEL]] y [[TTE]]. El material no incluye comparaciones cuantitativas de costos, producción, reservas o retornos frente a esos pares.
 
 ## 3. Perfil Financiero
 
-Las métricas siguientes proceden del material de investigación. No todas incluyen período, base de cálculo o fuente verificable; por ello deben considerarse indicativas y no comparables sin validación adicional.
-
-| Métrica | Dato reportado | Período / fecha | Limitaciones |
+| Métrica | Dato reportado | Período / observación | Lectura y limitaciones |
 |---|---:|---|---|
-| Cotización | USD 134,27 | 19-nov-2026 | Dato consignado en DDD; no se incluye una fuente verificable específica para esta cifra. |
-| FCF | USD 11.114 millones | TTM al 30-sep-2026 | Reportado en DDD; falta una URL admisible y una serie comparable. |
-| Crecimiento de FCF TTM | 56,8 % | Reportado al 30-sep-2026 | No validable con fuentes incluidas ni con el período comparativo necesario. |
-| Margen bruto TTM | 49,01 % | TTM; fecha exacta no precisada en el extracto | Señal descriptiva; no establece persistencia ni calidad económica. |
-| Current ratio | 1,52 | 30-sep-2026 | Atribuido a Stock Analysis en DDD; URL no disponible entre las fuentes admisibles. |
-| Crecimiento de ingresos | 12,54 % | Período no especificado | AOIF no identifica período, base de cálculo ni serie histórica. |
-| Margen operativo | 25,88 % | Período no especificado | AOIF no identifica período ni fuente. |
-| ROIC | 14,56 % | Período no especificado | AOIF no identifica período, fórmula ni fuente. |
-| PER | 14,13× | Fecha y base no especificadas | Múltiplo reportado en AOIF; no permite una comparación fiable sin contexto. |
-| EV/EBITDA | 5,77× | Fecha y base no especificadas | Múltiplo reportado en AOIF; sensible a la etapa del ciclo y a la definición de EBITDA. |
-| FCF yield | 0 % en AOIF | Fecha y método no especificados | Inconsistente con el FCF positivo consignado en DDD; requiere reconciliación. |
-| CAGR de ingresos a 3 años | No disponible | — | No hay serie fechada y comparable ni URL admisible. |
-| Crecimiento comparable de FCF | No disponible | — | El crecimiento de FCF TTM reportado no cuenta con respaldo verificable suficiente. |
-| Dilución interanual | No validable | — | Falta una serie comparable del número de acciones. |
+| Crecimiento de ingresos | 12,54% | Período no especificado en el input AOIF | No se proporciona serie, fórmula aplicada ni URL para validar el cálculo. |
+| Margen operativo | 25,88% | Período no especificado en el input AOIF | Dato reportado por AOIF; requiere confirmación con estados financieros. |
+| ROIC | 14,46% | Período no especificado en el input AOIF | No se aportan componentes ni metodología. |
+| Margen bruto TTM | 49,01% | TTM; evidencia financiera descrita por DDD hasta 2026-09-30 | Dato reportado, sin URL de fuente verificable en el paquete. |
+| Flujo de caja libre | Positivo | TTM hasta 2026-09-30, según DDD | Señala generación de caja en ese período; no basta para inferir crecimiento sostenible. |
+| Current ratio | 1,52x | 2026-09-30 | No está por debajo del umbral de 0,5 indicado en el análisis. Fuente indicada: [StockAnalysis](https://stockanalysis.com/stocks/COP/statistics/). |
+| PER | 14,8x | Período y fecha no especificados por AOIF | Dato reportado sin soporte detallado en el paquete. |
+| EV/EBITDA | 6,0x | Período y fecha no especificados por AOIF | Dato reportado sin soporte detallado en el paquete. |
+| Yield de FCF | 0 | Período y método no especificados por AOIF | No se aclara si es cero observado, no disponible o un valor por defecto; no debe interpretarse como medida validada. |
 
-No se aporta una serie verificable de producción, inversión, deuda, caja, retornos sobre capital o número de acciones. Por tanto, no es posible establecer tendencias robustas de crecimiento, conversión a caja, apalancamiento o dilución. La diferencia entre el FCF TTM positivo reportado y el FCF yield de 0 % consignado en AOIF queda sin explicar.
+**Tendencia y calidad financiera.** AOIF califica la tendencia como estable, pero no presenta la serie que sustenta esa evaluación. DDD informa FCF TTM positivo, mientras que AOIF señala que no dispone de cifras de flujo operativo, capex y FCF suficientes para calcular o verificar la conversión de caja. Los inputs tampoco ofrecen cifras de deuda, vencimientos, producción, reservas o capex. Por ello, no se puede evaluar de forma completa el apalancamiento, la reinversión ni los retornos por segmento. [DDD, datos financieros hasta 2026-09-30 y preguntas abiertas; AOIF, paso 2]
+
+DDD no pudo calcular el CAGR de ingresos a tres años ni el crecimiento comparable del FCF: faltaban fuentes verificables y series consistentes. La dilución interanual tampoco está disponible, por falta de una serie comparable de acciones. [DDD, ratios investigados y risk flags, análisis al 2026-12-02]
 
 ## 4. Management y Gobierno Corporativo
 
-La evaluación de AOIF califica la calidad del management como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **débil**. El propio análisis advierte que no aporta historial de decisiones de capital, métricas de incentivos, remuneración ni participación accionaria de insiders que permitan sustentar esas calificaciones.
+AOIF califica la calidad del management como buena, la asignación de capital como creadora de valor y el alineamiento de insiders como moderado. El paquete no incluye nombres, historial de ejecución, remuneración, tenencia accionaria cuantificada, composición del consejo ni información sobre independencia de sus miembros. Estas valoraciones deben tratarse como juicios del análisis recibido, no como hechos verificados. [AOIF, paso 4]
 
-No hay información sobre integrantes del consejo, composición, independencia, comités, sucesión o derechos de accionistas. La evaluación del liderazgo y del gobierno corporativo es, por tanto, incompleta y no puede tratarse como una conclusión verificada.
+**Investigación pendiente:** revisar las divulgaciones corporativas sobre incentivos, propiedad de insiders, composición y comités del consejo, así como la trayectoria de asignación de capital y retornos de inversiones.
 
 ## 5. Tesis de Inversión
 
-**Caso alcista provisional:** COP opera una cartera diversificada de activos de exploración y producción y tiene exposición a petróleo, gas, LNG y líquidos de gas. El material recibido reporta FCF TTM positivo de USD 11.114 millones al 30-sep-2026 y un crecimiento de FCF TTM de 56,8 %. Si esos datos se confirman y son sostenibles a través del ciclo, podrían indicar una capacidad relevante de generación de caja.
+**Caso alcista condicionado:**
 
-La escala, experiencia operativa y diversificación de activos se plantean como posibles fuentes de ventaja competitiva. AOIF también reporta crecimiento de ingresos de 12,54 %, margen operativo de 25,88 % y ROIC de 14,56 %, pero sin período, metodología ni fuentes verificables. Estos datos no bastan para confirmar crecimiento sostenible, retornos incrementales o la persistencia de una ventaja.
+- COP opera en varios productos y regiones, lo que sugiere diversidad de activos. Sin embargo, la información disponible no demuestra que esa amplitud reduzca efectivamente la volatilidad de resultados. [DDD, análisis de calidad del negocio]
+- AOIF atribuye a la compañía escala, experiencia técnica, acceso a cuencas e inventario de recursos, elementos que podrían respaldar su posición competitiva si se traducen en producción rentable y retornos adecuados. [AOIF, paso 3]
+- DDD reporta FCF TTM positivo hasta el 2026-09-30 y un margen bruto TTM de 49,01%. Estos datos respaldan la existencia de generación de caja y margen en el período señalado, pero no prueban su persistencia ni crecimiento. [DDD, análisis financiero; calidad de evidencia incompleta]
+- El análisis AOIF reporta crecimiento de ingresos de 12,54%, margen operativo de 25,88% y ROIC de 14,46%. La falta de fechas, metodología y fuentes verificables limita su uso como fundamento concluyente. [AOIF, paso 2]
 
-**Conclusión de inversión:** la evidencia disponible no valida una ventaja competitiva duradera ni un error de valoración del mercado. DDD clasifica la oportunidad como **investigación requerida; evidencia fundamental incompleta**, y AOIF deja la recomendación pendiente de decisión del comité.
+**Síntesis.** La tesis depende de que COP sostenga volúmenes, costos y generación de caja a lo largo del ciclo de hidrocarburos, y de que la reinversión obtenga retornos atractivos. La evidencia recibida no basta para confirmar esas condiciones ni para establecer valor intrínseco.
 
 ## 6. Riesgos y Contra-Tesis
 
-- **Precios de materias primas:** caídas en petróleo, gas o LNG pueden reducir ingresos, márgenes y flujo de caja. AOIF caracteriza este riesgo macroeconómico como de impacto y probabilidad altos.
-- **Riesgo operativo y de proyectos:** deterioro operativo, retrasos o sobrecostes en exploración, desarrollo, LNG o arenas petrolíferas pueden afectar producción y retornos. AOIF lo califica de impacto alto y probabilidad media.
-- **Ciclicidad e intensidad de capital:** la necesidad de invertir para desarrollar activos puede reducir la caja disponible, especialmente cuando los precios o la productividad de los activos son desfavorables.
-- **Sostenibilidad no demostrada:** el FCF TTM y el margen bruto reportados son observaciones puntuales y no prueban una tendencia persistente. No se aporta una serie comparable de producción, inversión o retornos sobre capital.
-- **Asignación de capital, deuda y acciones:** faltan datos históricos verificables para evaluar la evolución de deuda, caja, recompras, dividendos, inversiones y dilución.
-- **Valoración incierta:** los múltiplos reportados no tienen fecha ni base claramente especificadas, y no existe un cálculo defendible de valor intrínseco.
+| Riesgo | Relevancia | Evidencia o limitación |
+|---|---|---|
+| Caída de precios del petróleo o gas | Alta | AOIF la identifica como riesgo de impacto alto y probabilidad media; reduciría ingresos, márgenes y caja. |
+| Menor producción o costos superiores | Alta | Posibles causas incluyen problemas operativos, declive de campos y retrasos de proyectos. No se aportan métricas operativas para medir la exposición. [AOIF, paso 5] |
+| Requerimientos de inversión y retornos inciertos | Alta | No se proporcionan capex, reservas, vida útil de activos ni retornos por segmento. [DDD, preguntas abiertas] |
+| Exposición cíclica a hidrocarburos | Alta | La actividad descrita cubre exploración, producción, transporte y comercialización, pero el paquete no cuantifica sensibilidades. [DDD, riesgos; AOIF, paso 3] |
+| Dilución | Indeterminada | No hay serie comparable de acciones; no puede determinarse si se supera el umbral de 10% interanual. [DDD, risk flags] |
+| Liquidez corriente | Sin alerta bajo el umbral indicado | Current ratio reportado de 1,52x al 2026-09-30 frente a un umbral de alerta inferior a 0,5; no sustituye un análisis de deuda y vencimientos. [DDD; fuente indicada: StockAnalysis] |
 
-**Contra-tesis:** la información disponible tampoco permite determinar si el mercado subestima o sobreestima el negocio. El desempeño reciente del precio no es evidencia suficiente para establecer un error de valoración.
+**Contra-tesis.** Una caída de precios, un deterioro de producción o un aumento de costos y necesidades de inversión podrían debilitar la generación de caja. Además, la amplitud geográfica y de productos no prueba por sí sola una reducción de volatilidad, y el FCF de un período no establece una tendencia sostenible.
 
-**Triggers de falsación o revisión:**
-1. Datos comparables y verificables que contradigan la generación de FCF o los márgenes descritos provisionalmente.
-2. Evidencia de deterioro persistente de producción, márgenes o retornos sobre capital.
-3. Series de producción, inversión y flujo de caja que muestren que la generación reportada depende de condiciones de precios no sostenibles.
-4. Datos que revelen un deterioro relevante en deuda, caja o número de acciones.
+**Falsadores de la tesis favorable:**
+
+- Datos verificables posteriores que contradigan el FCF TTM positivo reportado hasta el 2026-09-30.
+- Evidencia de deterioro material de producción, costos, reservas o necesidades de inversión.
+- Resultados que muestren que la generación de caja o los retornos sobre capital no sostienen las premisas del caso alcista. [DDD, falsadores; AOIF, agenda de monitoreo]
 
 ## 7. Catalizadores y Timeline
 
-| Catalizador | Fecha esperada | Impacto potencial | Estado |
+| Fecha esperada | Evento | Impacto potencial | Estado de la evidencia |
 |---|---|---|---|
-| Publicación de resultados con datos comparables de producción, FCF, inversión y retornos sobre capital | No especificada | Podría confirmar o debilitar la tesis de generación de caja y calidad del negocio. | Requiere una publicación fechada y fuente verificable. |
-| Mayor transparencia sobre asignación de capital y evolución de deuda, caja y acciones | No especificada | Permitiría evaluar retornos al accionista, apalancamiento y posible dilución. | No se aporta calendario de hitos. |
-| Evolución de precios realizados de petróleo, gas y LNG | Continua; sin fechas concretas | Afectaría ingresos, márgenes y flujo de caja; también es un riesgo compartido por productores como [[BP]] y [[E]]. | No se incluyen escenarios cuantificados de sensibilidad. |
+| Fecha no indicada; próximo reporte financiero | Publicación de nuevos resultados | Podría aclarar caja, inversión, balance, producción y costos. | DDD lo identifica como evento de seguimiento, no como catalizador corporativo fechado. |
+| Seguimiento continuo | Actualización de precios, precios realizados y diferenciales regionales | Puede modificar ingresos, márgenes y generación de caja. | Variables relevantes identificadas por AOIF; no se aportan escenarios cuantificados. |
+| Observaciones ya reportadas: cotización al 2026-12-01 y consenso al 2026-12-02 | Seguimiento de cotización y objetivos de analistas | Referencias de mercado, no catalizadores ni evidencia de valor intrínseco. | DDD informa cotización de USD 140,00 y una media y un rango de objetivos; no incluye en el extracto la media numérica. |
 
-El paquete de investigación cita un momentum de precio a 12 meses de 73,3401 % hasta el 30-oct-2026, con referencia a [Yahoo Finance — historial de COP](https://finance.yahoo.com/quote/COP/history/). Es un dato de mercado, no un catalizador operativo ni evidencia de valor intrínseco.
+No se identifica en los inputs un evento corporativo específico con fecha confirmada. Las fechas de futuros resultados no están disponibles.
 
 ## 8. Marco de Valoración
 
-No puede estimarse de forma responsable un valor intrínseco con la información disponible: faltan flujos de caja comparables y normalizados, inversión, producción, supuestos de precios, costes de capital y una valoración con método explícito.
+La valoración de una E&P como COP debería contrastar escenarios de precios realizados, volúmenes, costos, capex, reservas y generación de caja. Los métodos posibles incluyen flujos de caja descontados bajo escenarios de materias primas y métricas comparables como EV/EBITDA, siempre que los datos financieros y operativos sean consistentes.
 
-En una compañía de exploración y producción cíclica sería apropiado contrastar:
+El paquete no permite estimar responsablemente un valor intrínseco: faltan fechas y cifras financieras completas, capex, producción, reservas, costos unitarios, deuda detallada y supuestos verificables. AOIF califica el margen de seguridad como insuficiente y declara que el valor intrínseco no es estimable con los datos disponibles. [AOIF, paso 6]
 
-- **Flujo de caja descontado normalizado por ciclo**, con escenarios explícitos de precios, producción, costes, inversión y abandono de activos.
-- **Múltiplos de empresas comparables y del propio ciclo**, utilizando métricas con fecha y definiciones consistentes.
-- **Valoración por activos o áreas de operación**, si se dispone de datos verificables sobre reservas, costes, inversión y vida productiva.
+DDD reporta una cotización de **USD 140,00 al 2026-12-01** y objetivos de analistas al **2026-12-02**. Su análisis señala un escenario bajista de **USD 122** y uno alcista de **USD 185**, anclados a extremos del rango de objetivos disponibles, con horizonte al **2027-12-02**. Son referencias observadas, no estimaciones independientes de valor intrínseco; DDD concluye que la diferencia frente al consenso no valida por sí sola un error de valoración. La media del consenso no aparece con cifra en el extracto recibido. [DDD, escenario y análisis de error de valoración]
 
-DDD registra un consenso de precio objetivo de USD 153, con rango observado de USD 122 a USD 185, referido al 20-nov-2026. Estos valores son anclas de analistas, no una valoración independiente ni una prueba de valor razonable. El escenario de DDD al 19-nov-2027 usa USD 122 como caso bajista y USD 185 como caso alcista; el propio material aclara que corresponden a extremos publicados y no a una estimación intrínseca. AOIF señala un margen de seguridad insuficiente y no estima valor intrínseco.
+| Escenario de referencia | Precio objetivo | Interpretación |
+|---|---:|---|
+| Bajista | USD 122 | Extremo bajo de las anclas de objetivos de analistas reportadas. |
+| Alcista | USD 185 | Extremo alto de las anclas de objetivos de analistas reportadas. |
+
+La sensibilidad relevante debe centrarse en los precios de petróleo y gas, precios realizados, producción, costos operativos y capex. El paquete no contiene valores suficientes para cuantificar el efecto de esos supuestos sobre el valor por acción.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Qué muestran las fuentes primarias sobre producción por producto y región, volúmenes vendidos, precios realizados y costes unitarios?
-2. ¿Cómo evolucionan producción, reservas y reposición de recursos en una serie comparable?
-3. ¿Cuál es la inversión de mantenimiento frente a la inversión de crecimiento y cómo se convierte en flujo de caja libre?
-4. ¿Se sostiene el FCF TTM de USD 11.114 millones a precios normalizados? ¿Cómo se reconcilia con el FCF yield de 0 % reportado por AOIF?
-5. ¿Cuál es la evolución histórica de deuda, caja, vencimientos, dividendos, recompras y número de acciones?
-6. ¿Qué metodología y períodos respaldan el crecimiento de ingresos, margen operativo, ROIC y múltiplos indicados por AOIF?
-7. ¿Qué sensibilidad tienen el FCF y el valor de los activos ante cambios en petróleo, gas y LNG?
-8. ¿Qué evidencia comparativa sustenta la clasificación de COP como líder y su moat estrecho?
-9. ¿Qué historial de asignación de capital, remuneración, incentivos e insider ownership permite evaluar al management?
-10. ¿Qué fuentes verificables y comparables confirman las cifras financieras y el consenso de analistas citados?
+1. ¿Qué crecimiento de producción, precios realizados y costos sostienen los resultados reportados y las expectativas de analistas?
+2. ¿Cuáles son el capex, las reservas, la vida útil de los activos y los retornos sobre capital por segmento?
+3. ¿Qué evolución han tenido el flujo operativo, el FCF y su conversión durante varios períodos comparables?
+4. ¿Cuál es la deuda neta, su calendario de vencimientos y la sensibilidad del balance a distintos precios de hidrocarburos?
+5. ¿Qué peso tienen las regiones y productos en ingresos, producción y flujo de caja, y cuánto mitigan —si lo hacen— la volatilidad?
+6. ¿Cómo se calculan y a qué períodos corresponden las métricas de crecimiento de ingresos, margen operativo, ROIC, PER y EV/EBITDA reportadas por AOIF?
+7. ¿Cuál es la serie comparable de acciones en circulación y la dilución interanual?
+8. ¿Qué remuneración, tenencia accionaria y estructura de supervisión tiene el equipo directivo y el consejo?
+9. ¿Cuándo se publicarán los próximos resultados financieros y qué datos actualizados aportarán sobre producción, costos, capex y balance?
 
-Hasta responder estas preguntas, la clasificación de COP se mantiene como **investigación requerida**, sin conclusión validada sobre ventaja competitiva, sostenibilidad de retornos o error de valoración.
+**Estado general de la investigación:** incompleta. DDD clasifica la oportunidad como “Research requerido”; su puntuación general es 55, pero el paquete no define la metodología de esa puntuación. AOIF deja la recomendación pendiente de decisión del comité. Ambas evaluaciones deben entenderse como outputs analíticos, no como una decisión de inversión.
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[BKR|Baker Hughes Company]], [[BP|BP p.l.c.]], [[E|Eni S.p.A.]], [[TS|Tenaris S.A.]]
+- **Same Sector**: [[BKR|Baker Hughes Company]], [[BP|BP p.l.c.]], [[CVX|Chevron Corporation]], [[E|Eni S.p.A.]], [[EQNR|Equinor ASA]], [[HAL|Halliburton Company]], [[OXY|Occidental Petroleum Corporation]], [[PBR|Petróleo Brasileiro S.A. - Petrobras]], [[PSX|Phillips 66]], [[SHEL|Shell plc]], [[SLB|SLB N.V.]], [[TS|Tenaris S.A.]], [[TTE|TotalEnergies SE]], [[UGP|Ultrapar Participações S.A.]], [[VIST|Vista Energy, S.A.B. de C.V.]], [[XOM|ExxonMobil Holdings Corporation]], [[YPF|YPF Sociedad Anónima]]
+- **Same Industry**: [[OXY|Occidental Petroleum Corporation]], [[VIST|Vista Energy, S.A.B. de C.V.]]

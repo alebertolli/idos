@@ -1,17 +1,21 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: La producción media diaria de 2027 resulta inferior a la de 2026.
+  - condition: La producción media diaria de 2027 queda más de 5% por debajo o por
+      encima de la cifra comparable de 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La producción media diaria de 2027 crece menos del 2% respecto de 2026.
+  - condition: COP no divulga datos suficientes para comparar los dos períodos con
+      una definición consistente.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La producción media diaria de 2027 resulta inferior a la de 2026.
-  - La producción media diaria de 2027 crece menos del 2% respecto de 2026.
+  - La producción media diaria de 2027 queda más de 5% por debajo o por encima de
+    la cifra comparable de 2026.
+  - COP no divulga datos suficientes para comparar los dos períodos con una definición
+    consistente.
   horizon: medio
   id: H1-OPP-20261023-041
   opportunity_id: OPP-20261023-041
@@ -19,43 +23,46 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-03-31'
-    expected: 2.0
+    expected: 5.0
     met: null
-    metric: Crecimiento interanual de la producción media diaria
-    prediction: La producción media diaria de 2027 será al menos un 2% superior a
-      la producción media diaria reportada para 2026.
-    unit: '%'
+    metric: Variación porcentual de la producción media diaria de hidrocarburos de
+      2027 frente a 2026
+    prediction: La producción media diaria de hidrocarburos de 2027, medida con la
+      misma definición que la cifra anual de 2026 divulgada por la empresa, quedará
+      dentro de un rango de ±5% respecto de ese nivel de 2026.
+    unit: porcentaje máximo de variación absoluta
   priority: important
   probability: 0.5
-  rationale: La expansión de proyectos puede elevar los volúmenes y compensar los
-    descensos naturales de los activos maduros. La hipótesis se centra en producción
-    reportada por la compañía, no en anuncios de capacidad, para que el resultado
-    sea verificable.
-  review_trigger: Dejar de creerla si la guía oficial para 2027, una vez publicada,
-    prevé producción media inferior a la de 2026, o si los resultados de los tres
-    primeros trimestres de 2027 muestran una caída interanual acumulada.
+  rationale: La tesis atribuye a la cartera global de producción la capacidad de amortiguar
+    la declinación de activos individuales. Sin datos operativos ni evidencia primaria
+    en la entrada, esto es una hipótesis que debe comprobarse, no una conclusión.
+  review_trigger: Dejar de creerla si los resultados anuales de 2027 muestran una
+    variación superior a ±5% frente a 2026, o si una revisión material de la guía
+    anual de producción antes del 2027-12-31 anticipa ese desvío.
   secondary_hypotheses: []
-  statement: La producción de ConocoPhillips crecerá en 2027 frente a 2026, apoyada
-    por la puesta en marcha y el aumento de producción de sus proyectos.
+  statement: COP mantendrá una producción anual relativamente estable en 2027, lo
+    que indicaría que su cartera de activos puede sostener el volumen pese a la declinación
+    natural de los yacimientos.
   status: ACTIVE
   ticker: COP
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: Las distribuciones de 2027 representan menos del 30% del flujo de caja
-      operativo menos el gasto de capital cuando este último saldo es positivo.
+  - condition: El flujo de caja de las operaciones de 2027 dividido por el gasto de
+      capital es inferior a 1,0.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El flujo de caja operativo menos el gasto de capital es nulo o negativo
-      en 2027.
+  - condition: La compañía no divulga partidas suficientes para calcular el cociente
+      de forma reproducible.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Las distribuciones de 2027 representan menos del 30% del flujo de caja operativo
-    menos el gasto de capital cuando este último saldo es positivo.
-  - El flujo de caja operativo menos el gasto de capital es nulo o negativo en 2027.
+  - El flujo de caja de las operaciones de 2027 dividido por el gasto de capital es
+    inferior a 1,0.
+  - La compañía no divulga partidas suficientes para calcular el cociente de forma
+    reproducible.
   horizon: medio
   id: H2-OPP-20261023-041
   opportunity_id: OPP-20261023-041
@@ -63,118 +70,123 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-03-31'
-    expected: 40.0
+    expected: 1.0
     met: null
-    metric: Distribuciones a accionistas como proporción del flujo de caja operativo
-      menos el gasto de capital
-    prediction: En el ejercicio 2027, dividendos pagados más recompras de acciones
-      serán al menos el 40% del flujo de caja operativo menos el gasto de capital,
-      siempre que esa diferencia sea positiva.
-    unit: '%'
-  priority: important
+    metric: Flujo de caja de las operaciones dividido por gasto de capital en 2027
+    prediction: En el ejercicio 2027, el flujo de caja de las operaciones dividido
+      por el gasto de capital será igual o superior a 1,0, usando las definiciones
+      reportadas por COP y excluyendo ajustes que la compañía no incluya en esas partidas.
+    unit: veces
+  priority: critical
   probability: 0.5
-  rationale: Una generación sólida de efectivo y una política de retornos de capital
-    pueden sostener dividendos y recompras. Medir las distribuciones como proporción
-    del efectivo disponible permite comprobar si ese retorno persiste sin asumir un
-    precio concreto del petróleo.
-  review_trigger: Dejar de creerla si la compañía reduce formalmente su política de
-    retorno de capital o si, en dos trimestres consecutivos de 2027, las distribuciones
-    acumuladas anualizadas quedan por debajo del 30% del flujo de caja operativo menos
-    el gasto de capital.
+  rationale: La tesis plantea que la generación de caja y la disciplina de capital
+    son centrales para el caso de inversión. La prueba debe considerar los flujos
+    reportados y no inferir rentabilidad únicamente de la producción o de los precios
+    de los hidrocarburos.
+  review_trigger: Dejar de creerla si los resultados anuales de 2027 informan un cociente
+    inferior a 1,0 o si una actualización oficial de la guía antes del 2027-12-31
+    indica que la inversión prevista excederá el flujo de caja operativo esperado.
   secondary_hypotheses:
   - H1-OPP-20261023-041
-  statement: ConocoPhillips mantendrá una distribución significativa de efectivo a
-    accionistas en 2027, siempre que genere flujo de caja operativo superior al gasto
-    de capital.
+  statement: COP conservará una cobertura de inversión con caja operativa positiva
+    en 2027, reflejando capacidad de financiar su inversión de capital sin que esta
+    supere la caja generada por las operaciones.
   status: ACTIVE
   ticker: COP
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total de COP no supera al de XLE en el periodo indicado.
+  - condition: El gasto de capital de 2027 supera en más de 10% el de 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La rentabilidad relativa de COP frente a XLE es inferior a 8 puntos
-      porcentuales.
+  - condition: Los resultados anuales no permiten comparar los gastos de capital con
+      definiciones consistentes.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total de COP no supera al de XLE en el periodo indicado.
-  - La rentabilidad relativa de COP frente a XLE es inferior a 8 puntos porcentuales.
+  - El gasto de capital de 2027 supera en más de 10% el de 2026.
+  - Los resultados anuales no permiten comparar los gastos de capital con definiciones
+    consistentes.
   horizon: medio
   id: H3-OPP-20261023-041
   opportunity_id: OPP-20261023-041
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-19'
-    expected: 8.0
+    deadline: '2028-03-31'
+    expected: 10.0
     met: null
-    metric: Rendimiento total relativo de COP frente a XLE
-    prediction: Desde el cierre del 20 de noviembre de 2026 hasta el cierre del 19
-      de noviembre de 2027, el rendimiento total de COP, incluidos dividendos, superará
-      al rendimiento total de XLE en al menos 8 puntos porcentuales.
-    unit: puntos porcentuales
-  priority: critical
+    metric: Aumento máximo del gasto de capital de 2027 frente a 2026
+    prediction: El gasto de capital de 2027, en dólares nominales y según la definición
+      reportada por COP, no superará en más de 10% el gasto de capital de 2026.
+    unit: porcentaje
+  priority: important
   probability: 0.5
-  rationale: Si el crecimiento operativo y la generación de efectivo se sostienen,
-    los inversores podrían asignar una valoración mayor a COP. Comparar el rendimiento
-    total con un índice sectorial permite evaluar la tesis de revalorización sin depender
-    de un precio objetivo de consenso que puede cambiar.
-  review_trigger: Dejar de creerla si, al cierre del 31 de mayo de 2027, COP acumula
-    un rendimiento total inferior al de XLE en 10 puntos porcentuales o más desde
-    el cierre del 20 de noviembre de 2026.
+  rationale: La tesis positiva requiere que la conversión de reservas y proyectos
+    en caja rentable no dependa de una expansión desproporcionada de la inversión.
+    La entrada no proporciona cifras de inversión, por lo que la predicción debe contrastarse
+    con los desembolsos efectivamente reportados.
+  review_trigger: Dejar de creerla si COP informa que el gasto de capital de 2027
+    excedió en más de 10% el de 2026, o si antes del 2027-12-31 revisa su guía anual
+    hasta un nivel superior a ese umbral.
   secondary_hypotheses:
-  - H1-OPP-20261023-041
   - H2-OPP-20261023-041
-  statement: La acción de COP reducirá parte de la brecha de valoración frente al
-    mercado y ofrecerá un rendimiento total superior al del ETF Energy Select Sector
-    SPDR (XLE) durante los próximos doce meses.
+  statement: COP mantendrá disciplina de capital en 2027 y no aumentará materialmente
+    sus desembolsos de capital respecto de 2026.
   status: ACTIVE
   ticker: COP
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El gasto de capital de 2027 es igual o inferior al de 2026.
+  - condition: El rendimiento total de COP menos el rendimiento total de XLE es inferior
+      a 5 puntos porcentuales al cierre del 2027-12-02.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El gasto de capital de 2027 aumenta menos del 15% frente a 2026.
+  - condition: No es posible calcular rendimientos comparables ajustados por distribuciones
+      y acciones corporativas para ambas inversiones.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El gasto de capital de 2027 es igual o inferior al de 2026.
-  - El gasto de capital de 2027 aumenta menos del 15% frente a 2026.
+  - El rendimiento total de COP menos el rendimiento total de XLE es inferior a 5
+    puntos porcentuales al cierre del 2027-12-02.
+  - No es posible calcular rendimientos comparables ajustados por distribuciones y
+    acciones corporativas para ambas inversiones.
   horizon: medio
   id: H4-OPP-20261023-041
   opportunity_id: OPP-20261023-041
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 15.0
+    deadline: '2027-12-02'
+    expected: 5.0
     met: null
-    metric: Aumento interanual del gasto de capital, excluidas adquisiciones
-    prediction: El gasto de capital reportado para 2027, excluyendo adquisiciones
-      de empresas, superará en al menos un 15% el gasto de capital reportado para
-      2026.
-    unit: '%'
+    metric: Rendimiento total de COP menos rendimiento total de XLE
+    prediction: Desde el cierre del 2026-12-02 hasta el cierre del 2027-12-02, el
+      rendimiento total de COP, incluidos dividendos, superará en al menos 5 puntos
+      porcentuales el rendimiento total de XLE en el mismo intervalo.
+    unit: puntos porcentuales
   priority: informational
   probability: 0.5
-  rationale: La declinación de activos existentes, nuevos proyectos y mayores exigencias
-    regulatorias o de transición energética podrían requerir inversión adicional.
-    Un aumento pronunciado del gasto de capital sería observable en los desembolsos
-    reportados y pondría a prueba la expectativa de fuerte flujo de caja.
-  review_trigger: Dejar de creerla si la guía oficial para 2027 fija gasto de capital
-    inferior al 115% del gasto de capital reportado para 2026 y se mantiene sin cambios
-    materiales durante el año.
+  rationale: Si el mercado subestima la resistencia de la caja y la disciplina de
+    capital de COP, esa percepción podría reflejarse en un rendimiento relativo favorable.
+    La tesis también reconoce que la cotización frente al objetivo medio de analistas
+    no basta para probar infravaloración; por tanto, el rendimiento relativo es un
+    indicador observable, no una medida concluyente de valor intrínseco.
+  review_trigger: Dejar de creerla si, al cierre del 2027-12-02, COP no supera a XLE
+    por al menos 5 puntos porcentuales en rendimiento total; una brecha negativa sostenida
+    frente a XLE durante el período sería una señal anticipada, pero no sustituye
+    el criterio final.
   secondary_hypotheses:
+  - H1-OPP-20261023-041
   - H2-OPP-20261023-041
-  statement: El gasto de capital de ConocoPhillips aumentará en 2027 respecto de 2026
-    lo suficiente para presionar la generación de efectivo y limitar la tesis alcista.
+  - H3-OPP-20261023-041
+  statement: A lo largo de los próximos doce meses, COP ofrecerá un rendimiento total
+    superior al del ETF Energy Select Sector SPDR (XLE), aunque esta prueba de mercado
+    no determinará por sí sola si la acción está infravalorada.
   status: ACTIVE
   ticker: COP
   version: 1
