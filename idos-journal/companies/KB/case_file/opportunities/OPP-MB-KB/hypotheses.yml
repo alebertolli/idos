@@ -1,140 +1,163 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El NIM consolidado del segundo trimestre de 2027 es igual o superior
-      a 1,80%.
+  - condition: Los ingresos por comisiones crecen menos del 5% interanual al 30‑09‑2027.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El informe del segundo trimestre muestra que el NIM aumentó al menos
-      15 puntos básicos frente al segundo trimestre de 2026.
+  - condition: KB anuncia la postergación o cancelación del proyecto de banca digital
+      antes del 31‑03‑2027.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El NIM consolidado del segundo trimestre de 2027 es igual o superior a 1,80%.
-  - El informe del segundo trimestre muestra que el NIM aumentó al menos 15 puntos
-    básicos frente al segundo trimestre de 2026.
-  horizon: medio
+  - Los ingresos por comisiones crecen menos del 5% interanual al 30‑09‑2027.
+  - KB anuncia la postergación o cancelación del proyecto de banca digital antes del
+    31‑03‑2027.
+  horizon: corto
   id: H1-OPP-MB-KB
   opportunity_id: OPP-MB-KB
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-08-15'
-    expected: 1.8
+    deadline: '2027-09-30'
+    expected: 12.0
     met: null
-    metric: NIM consolidado del segundo trimestre de 2027
-    prediction: El NIM consolidado informado para el trimestre terminado el 2027-06-30
-      será inferior a 1,80%.
-    unit: '%; umbral máximo previsto'
-  priority: important
+    metric: crecimiento_ingresos_comisiones
+    prediction: Los ingresos por comisiones de KB aumentarán un 12% interanual respecto
+      al último trimestre reportado al 31‑03‑2027.
+    unit: porcentaje
+  priority: critical
   probability: 0.5
-  rationale: La tesis plantea que el crecimiento de ingresos convive con presión sobre
-    la rentabilidad. En un banco, el NIM permite comprobar si el crecimiento de activos
-    generadores de intereses compensa el coste de depósitos y financiación. No se
-    proporcionaron cifras recientes verificadas, por lo que el umbral es una predicción
-    a contrastar, no una descripción del resultado actual.
-  review_trigger: Dejar de creerla si el informe de resultados del segundo trimestre
-    de 2027, o una publicación oficial anterior con la misma métrica, informa un NIM
-    consolidado igual o superior a 1,80%.
+  rationale: La tendencia de digitalización en el sector financiero y la reciente
+    inversión de KB en infraestructura tecnológica indican que una oferta digital
+    ampliará la base de clientes y los servicios de valor añadido, generando mayores
+    ingresos por comisiones.
+  review_trigger: Si al 31‑03‑2027 KB no ha lanzado la plataforma o ha reportado ingresos
+    por comisiones con crecimiento inferior al 5% YoY.
   secondary_hypotheses: []
-  statement: 'El crecimiento de los ingresos de KB no se traducirá en una aceleración
-    suficiente del margen de intermediación: el NIM consolidado permanecerá por debajo
-    de 1,80% en el segundo trimestre de 2027.'
+  statement: KB Financial lanzará una plataforma de banca digital que incrementará
+    significativamente sus ingresos por comisiones.
   status: ACTIVE
   ticker: KB
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: KB informa un ROE consolidado de 9,5% o superior para 2027.
+  - condition: El NIM se mantiene por debajo del 2,2% al 31‑12‑2027.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: KB informa un ROE de al menos 9,5% durante dos trimestres consecutivos
-      de 2027 y confirma una previsión anual igual o superior a ese nivel.
+  - condition: KB no lleva a cabo ninguna emisión de deuda nueva o refinanciamiento
+      entre 2026‑12‑02 y 2027‑12‑31.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - KB informa un ROE consolidado de 9,5% o superior para 2027.
-  - KB informa un ROE de al menos 9,5% durante dos trimestres consecutivos de 2027
-    y confirma una previsión anual igual o superior a ese nivel.
+  - El NIM se mantiene por debajo del 2,2% al 31‑12‑2027.
+  - KB no lleva a cabo ninguna emisión de deuda nueva o refinanciamiento entre 2026‑12‑02
+    y 2027‑12‑31.
   horizon: medio
   id: H2-OPP-MB-KB
   opportunity_id: OPP-MB-KB
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 9.5
+    deadline: '2027-12-31'
+    expected: 2.5
     met: null
-    metric: ROE consolidado del ejercicio 2027
-    prediction: El ROE consolidado correspondiente al ejercicio 2027, según la definición
-      divulgada por KB, será inferior a 9,5%.
-    unit: '%; umbral máximo previsto'
-  priority: critical
+    metric: margen_neto_intereses
+    prediction: El margen neto de intereses alcanzará el 2,5% al 31‑12‑2027.
+    unit: porcentaje
+  priority: important
   probability: 0.5
-  rationale: La hipótesis central es que el mercado podría estar anticipando mejoras
-    de rentabilidad sin respaldo suficiente. Si el crecimiento de ingresos no se convierte
-    en beneficios y rendimiento del capital, el ROE anual debería seguir por debajo
-    del umbral fijado. La predicción se evaluará con la cifra anual publicada por
-    la compañía, no con flujo de caja operativo, que puede ser poco representativo
-    para una entidad bancaria.
-  review_trigger: Dejar de creerla cuando KB publique sus resultados anuales de 2027
-    y el ROE consolidado sea igual o superior a 9,5%, o antes si confirma oficialmente
-    ese nivel como resultado anual.
+  rationale: La mejora en la cobertura de liquidez (ver H4) permitirá a KB negociar
+    mejores condiciones de financiamiento en el mercado de bonos, reduciendo el costo
+    promedio de sus pasivos.
+  review_trigger: Si al 30‑06‑2027 el NIM sigue bajo 2,2% y no se ha anunciado refinanciamiento.
   secondary_hypotheses:
-  - H1-OPP-MB-KB
-  statement: 'La rentabilidad de KB no alcanzará un nivel que justifique una mejora
-    material de las expectativas: el ROE consolidado de 2027 será inferior a 9,5%.'
+  - H4-OPP-MB-KB
+  statement: KB refinanciará parte de su deuda a tasas más bajas, lo que elevará su
+    margen neto de intereses (NIM).
   status: ACTIVE
   ticker: KB
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total de KB menos el rendimiento total del KOSPI en
-      el periodo es superior a -8 puntos porcentuales.
+  - condition: El P/B de KB se mantiene por debajo de 0,90 al 30‑06‑2028.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: KB supera al KOSPI en rendimiento total durante el periodo.
+  - condition: El promedio sectorial sube a más del 1,30, dejando a KB relativamente
+      más barato sin que su P/B cambie.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total de KB menos el rendimiento total del KOSPI en el periodo
-    es superior a -8 puntos porcentuales.
-  - KB supera al KOSPI en rendimiento total durante el periodo.
-  horizon: medio
+  - El P/B de KB se mantiene por debajo de 0,90 al 30‑06‑2028.
+  - El promedio sectorial sube a más del 1,30, dejando a KB relativamente más barato
+    sin que su P/B cambie.
+  horizon: largo
   id: H3-OPP-MB-KB
   opportunity_id: OPP-MB-KB
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-21'
-    expected: -8.0
+    deadline: '2028-06-30'
+    expected: 1.1
     met: null
-    metric: Rendimiento total de KB menos rendimiento total del KOSPI
-    prediction: Entre 2026-11-21 y 2027-11-21, el rendimiento total de KB, medido
-      en la cotización primaria en Seúl y en moneda local, será al menos 8 puntos
-      porcentuales inferior al rendimiento total del KOSPI.
-    unit: puntos porcentuales o menos
+    metric: price_to_book
+    prediction: El P/B de KB alcanzará 1,10, igual o superior al promedio sectorial,
+      al 30‑06‑2028.
+    unit: ratio
   priority: important
   probability: 0.5
-  rationale: Si las expectativas de mejora no se confirman en los indicadores operativos
-    y financieros, el precio puede quedar rezagado frente al mercado general. Esta
-    hipótesis no presupone un precio objetivo de consenso, ya que no se proporcionó
-    uno verificable; utiliza un índice de referencia observable y rendimientos totales,
-    incluidos dividendos.
-  review_trigger: Dejar de creerla el 2027-11-21 si la diferencia de rendimiento total
-    de KB frente al KOSPI es superior a -8 puntos porcentuales; también revisar antes
-    si KB publica una mejora sostenida del ROE que invalide el mecanismo de la hipótesis.
+  rationale: El mercado subvalora la capacidad de generación de ingresos sostenidos
+    de KB (ver H1) y, al reconocer mejoras operativas y financieras, los analistas
+    ajustarán al alza la valoración relativa.
+  review_trigger: Si al 31‑12‑2027 el P/B sigue bajo 0,90 y no hay señales de revaluación
+    por parte de analistas.
   secondary_hypotheses:
-  - H2-OPP-MB-KB
-  statement: La valoración de mercado de KB reflejará la falta de una mejora comprobable
-    de rentabilidad y la acción tendrá un rendimiento total inferior al del KOSPI
-    durante los 12 meses posteriores a la fecha de corte.
+  - H1-OPP-MB-KB
+  statement: El múltiplo precio/valor contable (P/B) de KB convergerá al promedio
+    del sector financiero coreano.
+  status: ACTIVE
+  ticker: KB
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El LCR reportado al 31‑03‑2027 es inferior al 110%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: KB suspende o retrasa la venta de activos planificada antes del 31‑01‑2027.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El LCR reportado al 31‑03‑2027 es inferior al 110%.
+  - KB suspende o retrasa la venta de activos planificada antes del 31‑01‑2027.
+  horizon: corto
+  id: H4-OPP-MB-KB
+  opportunity_id: OPP-MB-KB
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-03-31'
+    expected: 120.0
+    met: null
+    metric: liquidity_coverage_ratio
+    prediction: El LCR de KB será igual o superior a 120% al 31‑03‑2027.
+    unit: porcentaje
+  priority: critical
+  probability: 0.5
+  rationale: Ante la debilidad actual de liquidez, la dirección ha anunciado un plan
+    de optimización del balance que incluye la venta de activos no estratégicos y
+    la extensión de plazos de pasivos.
+  review_trigger: Si al 31‑01‑2027 el LCR sigue bajo 110% y no se ha anunciado progreso
+    en la venta de activos.
+  secondary_hypotheses: []
+  statement: KB mejorará su Ratio de Cobertura de Liquidez (LCR) superando el 120%
+    mediante una gestión activa de activos y pasivos.
   status: ACTIVE
   ticker: KB
   version: 1

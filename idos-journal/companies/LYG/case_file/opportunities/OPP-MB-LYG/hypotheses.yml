@@ -1,137 +1,6 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Los ingresos netos por intereses de 2027 son inferiores a los de 2026.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El crecimiento interanual de los ingresos netos por intereses es inferior
-      al 3%.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - Los ingresos netos por intereses de 2027 son inferiores a los de 2026.
-  - El crecimiento interanual de los ingresos netos por intereses es inferior al 3%.
-  horizon: medio
-  id: H1-OPP-MB-LYG
-  opportunity_id: OPP-MB-LYG
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-03-31'
-    expected: 3.0
-    met: null
-    metric: Crecimiento interanual de los ingresos netos por intereses
-    prediction: Los ingresos netos por intereses del ejercicio 2027 serán al menos
-      un 3% superiores a los del ejercicio 2026, según los resultados anuales publicados
-      antes de la fecha objetivo.
-    unit: '%'
-  priority: important
-  probability: 0.5
-  rationale: Una evolución favorable del volumen de préstamos y depósitos, junto con
-    la gestión del margen entre los rendimientos de activos y el coste de financiación,
-    podría sostener los ingresos netos por intereses. La información proporcionada
-    no permite confirmar que esos factores estén evolucionando favorablemente; esta
-    hipótesis plantea un umbral que deberá comprobarse con resultados publicados.
-  review_trigger: Dejar de creerla si los resultados anuales de 2027 publicados antes
-    del 2028-03-31 muestran un crecimiento inferior al 3% frente a 2026.
-  secondary_hypotheses: []
-  statement: Lloyds aumentará sus ingresos netos por intereses en el ejercicio 2027
-    frente al ejercicio 2026, señal de que podrá sostener el impulso de su negocio
-    bancario principal.
-  status: ACTIVE
-  ticker: LYG
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: La RoTE subyacente de 2027 es inferior al 13%.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La cifra no puede reconciliarse con los resultados publicados o una
-      revisión de la definición la vuelve incomparable con el objetivo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - La RoTE subyacente de 2027 es inferior al 13%.
-  - La cifra no puede reconciliarse con los resultados publicados o una revisión de
-    la definición la vuelve incomparable con el objetivo.
-  horizon: medio
-  id: H2-OPP-MB-LYG
-  opportunity_id: OPP-MB-LYG
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-03-31'
-    expected: 13.0
-    met: null
-    metric: RoTE subyacente del ejercicio 2027
-    prediction: La RoTE subyacente del ejercicio 2027, calculada según la definición
-      publicada por Lloyds, será igual o superior al 13%.
-    unit: '%'
-  priority: important
-  probability: 0.5
-  rationale: Si los ingresos del negocio principal se sostienen y las pérdidas crediticias
-    y los costes no absorben una proporción excesiva de ellos, el grupo podría conservar
-    una rentabilidad elevada sobre su capital tangible. El contexto no proporciona
-    datos para verificar la rentabilidad actual ni su sostenibilidad; por tanto, el
-    umbral es una predicción a contrastar, no un hecho establecido.
-  review_trigger: Dejar de creerla cuando los resultados anuales de 2027 publicados
-    antes del 2028-03-31 muestren una RoTE subyacente inferior al 13%.
-  secondary_hypotheses:
-  - H1-OPP-MB-LYG
-  statement: Lloyds mantendrá una rentabilidad sobre el capital tangible (RoTE) de
-    al menos el 13% en el ejercicio 2027.
-  status: ACTIVE
-  ticker: LYG
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El ratio CET1 al cierre de 2027 es inferior al 13%.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La entidad no publica datos suficientes para verificar el ratio o su
-      perímetro regulatorio.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El ratio CET1 al cierre de 2027 es inferior al 13%.
-  - La entidad no publica datos suficientes para verificar el ratio o su perímetro
-    regulatorio.
-  horizon: medio
-  id: H3-OPP-MB-LYG
-  opportunity_id: OPP-MB-LYG
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-03-31'
-    expected: 13.0
-    met: null
-    metric: Ratio CET1 al cierre del ejercicio 2027
-    prediction: El ratio CET1 comunicado al cierre del ejercicio 2027 será igual o
-      superior al 13%, usando la definición regulatoria reportada por Lloyds.
-    unit: '%'
-  priority: important
-  probability: 0.5
-  rationale: La retención de beneficios y la gestión de activos ponderados por riesgo
-    pueden apoyar el capital, mientras que distribuciones, pérdidas crediticias o
-    cambios regulatorios pueden reducirlo. Con los datos aportados no se puede determinar
-    el nivel actual del colchón ni su trayectoria; esta hipótesis fija un nivel verificable
-    para evaluar la resiliencia financiera.
-  review_trigger: Dejar de creerla si los resultados anuales de 2027 publicados antes
-    del 2028-03-31 informan un ratio CET1 inferior al 13%.
-  secondary_hypotheses: []
-  statement: Lloyds conservará un colchón de capital CET1 de al menos el 13% al cierre
-    del ejercicio 2027.
-  status: ACTIVE
-  ticker: LYG
-  version: 1
-- confidence: 0.0
-  falsification:
   - condition: La rentabilidad total de LYG menos la del FTSE 350 Banks es inferior
       a 5 puntos porcentuales en el periodo definido.
     metric: ''
@@ -176,6 +45,149 @@ hypotheses:
   - H3-OPP-MB-LYG
   statement: La rentabilidad total para el accionista de LYG superará a la del índice
     FTSE 350 Banks durante el periodo de doce meses posterior al corte de investigación.
+  status: ACTIVE
+  ticker: LYG
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: Los ingresos netos por intereses de 2027 crecen menos de un 3% respecto
+      de 2026.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La compañía informa una caída interanual de los ingresos netos por
+      intereses en 2027.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - Los ingresos netos por intereses de 2027 crecen menos de un 3% respecto de 2026.
+  - La compañía informa una caída interanual de los ingresos netos por intereses en
+    2027.
+  horizon: medio
+  id: H1-OPP-MB-LYG
+  opportunity_id: OPP-MB-LYG
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-03-31'
+    expected: 3.0
+    met: null
+    metric: Variación interanual de los ingresos netos por intereses
+    prediction: En los resultados del ejercicio 2027, los ingresos netos por intereses
+      serán al menos un 3% superiores a los del ejercicio 2026, medidos en libras
+      esterlinas y sobre una base comparable.
+    unit: '% mínimo en 2027 frente a 2026'
+  priority: important
+  probability: 0.5
+  rationale: La banca minorista y comercial del Reino Unido expone a Lloyds a la evolución
+    de los tipos, la competencia por depósitos y la demanda de crédito. El material
+    disponible no aporta datos de márgenes ni estimaciones de analistas; por ello,
+    esta hipótesis plantea una prueba futura y no da por demostrada la mejora.
+  review_trigger: Dejar de creerla si los resultados oficiales de 2027 muestran un
+    crecimiento interanual inferior al 3%, o si antes de esa fecha Lloyds comunica
+    que espera una caída anual de los ingresos netos por intereses.
+  secondary_hypotheses: []
+  statement: Los ingresos netos por intereses de Lloyds crecerán en el ejercicio 2027
+    frente a 2026, apoyados por la capacidad del grupo para sostener el margen entre
+    el rendimiento de sus activos y el coste de sus depósitos.
+  status: ACTIVE
+  ticker: LYG
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La RoTE de 2027 es inferior al 13%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La RoTE cae por debajo del 11,5%, lo que indicaría una desviación material
+      frente a la hipótesis.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La RoTE de 2027 es inferior al 13%.
+  - La RoTE cae por debajo del 11,5%, lo que indicaría una desviación material frente
+    a la hipótesis.
+  horizon: medio
+  id: H2-OPP-MB-LYG
+  opportunity_id: OPP-MB-LYG
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-03-31'
+    expected: 13.0
+    met: null
+    metric: Rentabilidad sobre el capital tangible (RoTE)
+    prediction: La RoTE reportada para el ejercicio 2027 será igual o superior al
+      13%, usando la definición publicada por Lloyds y señalando cualquier cambio
+      metodológico frente a 2026.
+    unit: '% mínimo para el ejercicio 2027'
+  priority: critical
+  probability: 0.5
+  rationale: El grupo combina banca minorista y comercial con seguros, pensiones e
+    inversiones, pero la evidencia aportada solo confirma la existencia de ingresos
+    y beneficio neto reportados; no permite establecer la calidad, sostenibilidad
+    o reinversión de esos beneficios. La RoTE futura permite someter esa cuestión
+    a una prueba cuantitativa.
+  review_trigger: Dejar de creerla cuando Lloyds publique una RoTE de 2027 inferior
+    al 13%, o antes si revisa públicamente a menos del 13% su expectativa para ese
+    ejercicio.
+  secondary_hypotheses:
+  - H1-OPP-MB-LYG
+  statement: Lloyds mantendrá una rentabilidad sobre el capital tangible (RoTE) de
+    al menos el 13% en el ejercicio 2027, señal de que podrá convertir su actividad
+    bancaria y de seguros en retornos elevados sobre el capital.
+  status: ACTIVE
+  ticker: LYG
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La rentabilidad total de LYG supera la del FTSE 100 por menos de 8
+      puntos porcentuales.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: LYG obtiene una rentabilidad total igual o inferior a la del FTSE 100
+      durante el periodo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La rentabilidad total de LYG supera la del FTSE 100 por menos de 8 puntos porcentuales.
+  - LYG obtiene una rentabilidad total igual o inferior a la del FTSE 100 durante
+    el periodo.
+  horizon: medio
+  id: H3-OPP-MB-LYG
+  opportunity_id: OPP-MB-LYG
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-02'
+    expected: 8.0
+    met: null
+    metric: Rentabilidad total de LYG menos rentabilidad total del FTSE 100
+    prediction: Entre el 2026-12-02 y el 2027-12-02, la rentabilidad total de LYG,
+      incluidos dividendos y convertida a dólares estadounidenses, superará en al
+      menos 8 puntos porcentuales la rentabilidad total del FTSE 100 en dólares estadounidenses.
+    unit: puntos porcentuales en doce meses
+  priority: important
+  probability: 0.5
+  rationale: El rango de objetivos mencionado sugiere una posible visión favorable
+    frente a la cotización observada, pero no se aportan objetivos concretos, estimaciones
+    de beneficios, múltiplos ni supuestos que permitan validar esa señal. Por tanto,
+    la hipótesis se limita a una predicción relativa de rentabilidad total, verificable
+    contra un índice de referencia.
+  review_trigger: Dejar de creerla el 2027-12-02 si la rentabilidad total relativa
+    acumulada es inferior a 8 puntos porcentuales; no interpretar una subida absoluta
+    como confirmación si LYG no supera al índice por ese margen.
+  secondary_hypotheses:
+  - H1-OPP-MB-LYG
+  - H2-OPP-MB-LYG
+  statement: La acción de Lloyds superará al mercado bursátil británico durante los
+    doce meses posteriores a la fecha de corte, aunque la información disponible no
+    demuestra que exista una ventaja competitiva duradera ni explica la diferencia
+    entre la cotización y los objetivos de analistas.
   status: ACTIVE
   ticker: LYG
   version: 1

@@ -1,143 +1,134 @@
 ## 1. Visión General de la Compañía
 
-**The Coca-Cola Company (KO)** es una compañía global de bebidas no alcohólicas. Desarrolla marcas, fórmulas y concentrados, y coordina la fabricación y distribución de productos mediante una red de embotelladores y otros socios. Su cartera descrita en los datos disponibles incluye bebidas carbonatadas y sabores, agua y bebidas deportivas.
+**The Coca-Cola Company (KO)** es una compañía global de bebidas no alcohólicas. Desarrolla marcas y productos, comercializa concentrados y jarabes, y coordina marketing y estrategia comercial. Su modelo depende de una red de embotelladores, distribuidores y otros socios para fabricar, distribuir y poner los productos a disposición de los clientes. [AOIF, paso 1; DDD, análisis de calidad del negocio]
 
-Sus clientes y canales incluyen embotelladores, operadores de distribución, restaurantes y comercios que sirven bebidas de fuente. El modelo combina la comercialización de marcas y concentrados o siropes con la participación de socios en la fabricación y distribución. Los datos disponibles no detallan los países, la distribución geográfica de los ingresos ni el peso de cada producto o canal.
+Las categorías mencionadas en la información disponible incluyen bebidas gaseosas y sabores, agua y agua enriquecida. Los clientes y canales identificados incluyen embotelladores, operadores de embotellado, distribuidores y mayoristas. No se aportan datos geográficos desglosados ni composición de ingresos por categoría. [AOIF, paso 1]
 
-En el grupo de compañías identificadas como relacionadas por sector figuran [[ABEV]], [[CL]], [[DEO]], [[FMX]] y [[MDLZ]]. [[COST]], [[SYY]], [[TGT]] y [[WMT]] pueden ser relevantes como participantes o canales del entorno comercial, aunque la información disponible no especifica relaciones concretas con KO.
+Compañías de bebidas y consumo relacionadas: [[ABEV]], [[DEO]], [[FMX]], [[MDLZ]] y [[MO]]. Otras compañías de consumo y distribución presentes en la lista sectorial de la wiki incluyen [[CL]], [[KMB]], [[COST]], [[SYY]], [[TGT]] y [[WMT]].
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
 ### Drivers de ingresos
 
-Los ingresos pueden depender de la evolución de volúmenes, precios, mezcla de productos y canales, así como de los efectos de divisas. La investigación recomienda seguir estos componentes, pero no proporciona desglose cuantitativo entre ellos ni previsiones de mercado.
+La información disponible identifica como posibles impulsores de crecimiento el precio, la mezcla de productos, la expansión internacional y la innovación. Sin embargo, no ofrece un desglose verificable del crecimiento orgánico por volumen, precio y mezcla, ni datos por categoría o región. [AOIF, pasos 2 y 3; DDD, preguntas abiertas]
 
-### Moat y posición competitiva
+### Ventajas competitivas
 
-La evaluación AOIF describe ventajas asociadas con el reconocimiento y alcance de las marcas, la escala global, la distribución y las relaciones con una amplia red de embotelladores. Clasifica la amplitud del moat como **amplia** y la posición competitiva como **líder**. Estas son valoraciones analíticas del paquete recibido; no se acompañan de fuentes verificables ni de medidas comparativas frente a competidores como [[ABEV]], [[FMX]] o [[DEO]].
+El análisis AOIF atribuye a KO un moat amplio basado en:
 
-La estructura con socios puede ampliar el alcance comercial de KO, pero también crea dependencia de terceros para producir, distribuir y ejecutar en los mercados. La industria se describe como madura y competitiva, con demanda relativamente recurrente y competencia entre marcas globales, regionales y marcas alternativas.
+- Marcas globales reconocidas.
+- Escala de marketing.
+- Amplia distribución.
+- Relaciones con embotelladores y canales de venta.
+
+AOIF clasifica a KO como líder competitivo y describe la industria como madura y competitiva. Estas evaluaciones son cualitativas; el material no incluye métricas comparativas que permitan verificarlas frente a pares. [AOIF, paso 3]
+
+La dependencia de socios de embotellado y distribución también puede ser una vulnerabilidad operativa. Entre las compañías relacionadas por sector figuran [[ABEV]] y [[FMX]].
 
 ## 3. Perfil Financiero
 
-Las métricas financieras suministradas no comparten necesariamente una definición o período de referencia. Deben tratarse como datos reportados por la investigación, no como cifras verificadas de manera independiente.
+Las cifras siguientes se reproducen tal como aparecen en los inputs. No se incluyen referencias documentales o enlaces a fuentes primarias; algunas métricas se presentan sin definición, fecha o reconciliación suficiente.
 
-| Métrica | Dato reportado | Período o referencia | Observaciones |
+| Métrica | Valor reportado | Período / fecha | Observación |
 |---|---:|---|---|
-| Ingresos | 43.004 | FY 2022 | Unidad no especificada en el paquete |
-| Ingresos | 47.941 | FY 2025 | Unidad no especificada en el paquete |
-| Margen bruto | 58,14% | FY 2022 | Dato reportado |
-| Margen bruto | 61,63% | FY 2025 | Dato reportado |
-| Crecimiento de ingresos | 7,12% | Período no especificado | AOIF; no se indica metodología |
-| Margen operativo | 32,17% | Período no especificado | AOIF |
-| ROIC | 20,62% | Período no especificado | AOIF |
-| EV/EBITDA | 25,4x | Referencia no especificada | AOIF |
-| PER | 28,61x | Referencia no especificada | AOIF |
-| Current ratio | 1,38x | 2026-10-02 | Por encima del umbral de alerta indicado en DDD (<0,5x) |
-| FCF | No cuantificado de forma comparable | Ejercicios/TTM no detallados | Se reporta variabilidad histórica; AOIF no dispone de datos para calcular conversión de FCF |
+| Crecimiento de ingresos | 7,12% | Período no especificado en el input AOIF | No se identifica si es crecimiento orgánico ni su desglose por volumen, precio y mezcla. |
+| Margen operativo | 32,17% | Período no especificado en el input AOIF | Métrica aportada; requiere verificar definición y período. |
+| ROIC | 20,71% | Período no especificado en el input AOIF | Métrica aportada; no se detallan metodología ni capital reinvertido. |
+| Margen bruto | 58,14% | FY 2022 | Dato reportado en DDD. |
+| Margen bruto | 61,63% | FY 2025 | Dato reportado en DDD. |
+| Margen bruto | 62,32% | TTM al 2026-10-02 | Dato reportado en DDD. |
+| Flujo de caja libre (FCF) | USD 4.741 millones | FY 2024 | Dato reportado en DDD. |
+| Flujo de caja libre (FCF) | USD 5.296 millones | FY 2025 | Dato reportado en DDD. |
+| Crecimiento de FCF | 11,71% | FY 2025 | Valor reportado por la fuente; no reconstruido independientemente. |
+| Flujo de caja libre (FCF) | USD 14.282 millones | TTM al 2026-10-02 | Debe reconciliarse con los valores por año fiscal antes de inferir una tasa sostenible. |
+| Ingreso neto | USD 14.629 millones | TTM al 2026-10-02 | Dato reportado en DDD. |
+| Current ratio | 1,38x | 2026-10-02 | Observación de umbral en DDD, no una conclusión de riesgo o solvencia. |
+| Cobertura de intereses | 0x | TTM al 2026-10-02 | Dato señalado como pendiente de verificación; el mismo input reporta EBIT TTM de USD 16.430 millones. |
 
-DDD observa un aumento de ingresos entre FY 2022 y FY 2025 y una expansión del margen bruto durante ese período. La investigación advierte que esto es compatible con mejoras de escala o mezcla, pero no permite establecer la causa. No se calcularon CAGR de ingresos ni crecimiento de FCF: las métricas quedaron como **no disponibles** por falta de referencias explícitas a los datos de entrada.
+**Lectura financiera:** los márgenes reportados y el FCF positivo son compatibles con una operación rentable y capacidad de generación de caja, pero no bastan para establecer su sostenibilidad. La diferencia entre el FCF TTM y las cifras de FY 2024 y FY 2025 requiere reconciliar períodos, definiciones y componentes. AOIF indica que no recibió cifras suficientes de flujo operativo, inversión de capital y FCF para calcular la conversión de caja por separado. [DDD, datos al 2026-10-02; AOIF, paso 2]
 
-No se proporcionan datos suficientes para evaluar deuda, vencimientos, recompras, dividendos o estructura de capital. Tampoco se aporta un historial comparable de acciones diluidas; por ello, la dilución interanual no es evaluable. AOIF indica que el dato de FCF yield igual a cero no debe interpretarse como una medición válida de conversión o rentabilidad del flujo de caja.
+No hay información suficiente en los inputs para describir con rigor la estructura de capital, el endeudamiento neto, vencimientos o evolución de dividendos y recompras.
 
 ## 4. Management y Gobierno Corporativo
 
-La evaluación AOIF califica provisionalmente la calidad del management como **buena** y la asignación de capital como **creadora de valor**. Sin embargo, el paquete no incluye evidencia detallada sobre decisiones de capital, resultados de reinversión, incentivos ejecutivos, propiedad de insiders ni composición o independencia del consejo.
+AOIF califica preliminarmente la calidad del management como **buena**, la asignación de capital como **creadora de valor** y el alineamiento de insiders como **débil**. Estas calificaciones son cualitativas y no vienen acompañadas de datos sobre incentivos, propiedad accionaria de insiders, adquisiciones, dividendos u otras decisiones de capital. [AOIF, paso 4]
 
-El alineamiento de insiders se califica como **débil** en AOIF, pero no se proporcionan datos de tenencia accionaria que permitan cuantificar o contrastar esa conclusión. La evaluación de management y gobierno corporativo debe considerarse provisional.
+No se proporcionan nombres de directivos, composición del board, independencia de sus miembros ni políticas de compensación. Por tanto, no es posible evaluar de forma fundamentada la calidad del gobierno corporativo ni atribuir resultados a decisiones específicas de la dirección.
 
 ## 5. Tesis de Inversión
 
-La tesis a evaluar es si KO puede sostener un crecimiento moderado de ingresos, acompañado de márgenes elevados y generación de caja, gracias a la fortaleza de sus marcas, su escala y su sistema de embotelladores.
+**Tesis favorable, todavía por validar:** KO combina marcas globales, escala comercial y una red de embotelladores con métricas reportadas de rentabilidad elevadas. El aumento del margen bruto reportado —de 58,14% en FY 2022 a 61,63% en FY 2025 y 62,32% TTM al 2026-10-02— y el FCF TTM reportado de USD 14.282 millones ofrecen motivos para investigar la durabilidad de la generación de caja. [DDD, datos al 2026-10-02; AOIF, pasos 1–3]
 
-**Elementos favorables reportados:**
+Si los márgenes y la caja se sostienen, podrían respaldar la financiación de operaciones y la asignación de capital. No obstante, los datos disponibles no demuestran por sí solos crecimiento sostenible, retornos sobre capital reinvertido ni una oportunidad de multibagger. [DDD, calidad de evidencia y preguntas abiertas]
 
-- Los ingresos aumentaron de 43.004 en FY 2022 a 47.941 en FY 2025; la unidad no está especificada en el paquete.
-- El margen bruto reportado se expandió de 58,14% a 61,63% entre FY 2022 y FY 2025.
-- AOIF reporta ROIC de 20,62% y margen operativo de 32,17%, aunque no especifica los períodos ni aporta referencias primarias.
-- AOIF atribuye a KO ventajas de marca, escala y distribución, y clasifica su moat como amplio.
-
-Estos datos respaldan la continuidad de la investigación sobre la calidad del negocio, pero no bastan para concluir que el crecimiento sea sostenible, que la expansión de márgenes provenga de una ventaja estructural o que la acción esté infravalorada.
-
-**Valoración de mercado reportada:** la cotización observada fue de **USD 94,08 al 2026-10-30**. El consenso de analistas reportado al **2026-11-21** fue de **USD 99,64**, con un rango de objetivos de **USD 88 a USD 112**. Estas cifras no constituyen por sí mismas una estimación de valor intrínseco. DDD concluye que no se valida un error de valoración con la información disponible.
+La calidad de la evidencia se considera parcial para una tesis de multibagger: no se aportan datos suficientes sobre crecimiento orgánico, mercado direccionable, penetración, reinversión y retornos incrementales sobre el capital. [DDD, clasificación de oportunidad]
 
 ## 6. Riesgos y Contra-Tesis
 
-### Riesgos identificados
+- **Preferencias de consumo:** el desplazamiento hacia bebidas con menos azúcar o alternativas percibidas como más saludables podría afectar la demanda. AOIF clasifica este riesgo como de impacto y probabilidad medios. [AOIF, paso 5]
+- **Dependencia de socios:** embotelladores, distribuidores y otros socios participan en la fabricación y disponibilidad de los productos. La dependencia puede limitar el control sobre la ejecución y la distribución. [AOIF, paso 5]
+- **Sostenibilidad de márgenes:** la tendencia del margen bruto reportado no identifica sus causas ni demuestra que continúe.
+- **Calidad de los datos de caja:** el FCF TTM reportado difiere sustancialmente de los importes por año fiscal citados; debe verificarse la comparabilidad antes de extrapolarlo. [DDD]
+- **Crecimiento insuficientemente explicado:** falta el desglose de crecimiento por volumen, precio y mezcla, además de datos por región y categoría.
+- **Riesgo de valoración:** los múltiplos aportados —PER 27,72x y EV/EBITDA 24,66x— fueron descritos como exigentes para una empresa madura, pero no hay base suficiente para determinar el valor intrínseco. [AOIF, paso 6]
+- **Calidad de datos de cobertura de intereses:** el valor reportado de 0x requiere verificación, dado que el input también reporta EBIT TTM de USD 16.430 millones. [DDD]
 
-- **Cambios en preferencias de consumidores:** una mayor preferencia por opciones con menos azúcar u otras alternativas podría requerir reformulación y adaptación de la oferta. AOIF clasifica este riesgo como de impacto medio y probabilidad media.
-- **Dependencia de embotelladores y socios:** la producción, distribución y ejecución dependen de terceros. AOIF clasifica este riesgo como de impacto alto y probabilidad media.
-- **Sostenibilidad del FCF:** DDD señala variabilidad material del FCF histórico reportado. Sin períodos homogéneos ni datos detallados, no se puede concluir que el dato TTM sea sostenible.
-- **Evidencia incompleta sobre reinversión y ventajas competitivas:** no se aportan retornos incrementales sobre capital, asignación detallada de caja ni evidencia comparativa del moat.
-- **Valoración no demostrada:** los múltiplos reportados por AOIF no bastan para estimar valor intrínseco. El rango de objetivos de analistas tampoco valida un margen de seguridad.
+**Triggers de falsación de la tesis favorable:**
 
-### Contra-tesis
-
-La expansión del margen bruto y el crecimiento del FCF reportado podrían sostener resultados superiores a los implícitos en el precio. En sentido contrario, la tesis perdería respaldo si los ingresos dejan de crecer o si los márgenes se contraen de forma persistente. El rendimiento histórico de la acción y su drawdown, mencionados en el análisis DDD sin cifras en el paquete, no son evidencia suficiente de infravaloración.
-
-### Triggers de falsación
-
-- Ingresos posteriores que no sostengan la tendencia observada entre FY 2022 y FY 2025.
-- Contracción persistente del margen bruto frente al 61,63% reportado para FY 2025.
-- Datos comparables que muestren que la generación de FCF no se sostiene en ejercicios consecutivos.
+1. Los resultados posteriores no sostienen los márgenes brutos observados en el TTM al 2026-10-02.
+2. Una reconciliación de períodos comparables demuestra que el FCF TTM reportado no representa la generación de caja.
+3. El crecimiento orgánico, una vez desglosado por volumen, precio y mezcla, resulta débil o insuficiente para sostener la tesis.
+4. La investigación sobre capital reinvertido no confirma retornos atractivos.
 
 ## 7. Catalizadores y Timeline
 
-El paquete no identifica eventos fechados, anuncios corporativos próximos ni fechas confirmadas de publicación de resultados. Los siguientes puntos son hitos de seguimiento, no catalizadores confirmados:
+No se aportan fechas específicas para eventos corporativos futuros. Los siguientes puntos son **eventos a monitorear**, no catalizadores confirmados con calendario conocido:
 
-| Hito | Fecha esperada | Impacto potencial |
+| Evento a monitorear | Fecha esperada | Impacto potencial |
 |---|---|---|
-| Próximos períodos financieros disponibles | No especificada | Permitirían comprobar si continúan el crecimiento de ingresos y la expansión del margen bruto. |
-| Comparación de FCF entre períodos homogéneos | Cuando se disponga de datos comparables | Ayudaría a evaluar la sostenibilidad de la generación de caja y la variabilidad histórica. |
-| Seguimiento de ingresos orgánicos, volúmenes, precios, mezcla y divisas | Revisión periódica; sin fecha concreta | Permitiría identificar las fuentes del crecimiento o de una posible desaceleración. |
-| Evolución de márgenes y ROIC | Revisión periódica; sin fecha concreta | Permitiría contrastar la rentabilidad reportada y la continuidad de la tendencia. |
+| Próxima actualización financiera que permita verificar márgenes y FCF | No especificada en los inputs | Podría confirmar o debilitar la hipótesis de rentabilidad y generación de caja; requiere reconciliar períodos comparables. |
+| Desglose de ingresos orgánicos por volumen, precio, mezcla, categoría y región | No especificada | Permitiría evaluar los motores de crecimiento y la exposición a cambios en preferencias. |
+| Información sobre ROIC y retornos del capital reinvertido | No especificada | Ayudaría a validar la capacidad de crear valor mediante reinversión y asignación de capital. |
+| Actualización de expectativas de analistas | No especificada | Puede modificar las expectativas de mercado, pero no determina por sí sola el valor intrínseco. |
 
-No se han especificado fechas de publicación, objetivos operativos ni otros eventos que permitan estimar el momento o la magnitud de estos posibles catalizadores.
+DDD reporta un consenso de analistas de USD 99,84, con rango de USD 88–112, al 2026-12-02, y una cotización observada de USD 94,00. Esas cifras son referencias observadas, no catalizadores ni una valoración propia. DDD también reporta una subida del precio de 30,67% en los 12 meses terminados el 2026-12-01.
 
 ## 8. Marco de Valoración
 
-### Metodología apropiada
+Con la información disponible no es posible estimar un valor intrínseco. AOIF señala que faltan un precio y una fecha de referencia verificables, así como proyecciones de flujos de caja y supuestos suficientes. El margen de seguridad fue calificado como **insuficiente**. [AOIF, paso 6]
 
-Una valoración futura podría combinar:
+Para una valoración posterior, sería pertinente contrastar:
 
-1. **Flujo de caja descontado (DCF):** requiere previsiones de ingresos, márgenes, impuestos, capital de trabajo, inversión, conversión a FCF y tasa de descuento.
-2. **Valoración relativa:** comparación de PER y EV/EBITDA con compañías de bebidas y negocios relacionados, como [[ABEV]], [[FMX]] y [[DEO]]. La comparación requiere períodos, definiciones y estructuras de capital homogéneos.
-3. **Análisis de retornos sobre capital y reinversión:** necesario para evaluar cuánto crecimiento puede financiarse y qué retornos incrementales produce.
+- **Flujos de caja descontados:** una vez reconciliado el FCF y definidos crecimiento, conversión de caja, inversión, capital de trabajo y tasa de descuento.
+- **Múltiplos comparables:** solo tras verificar métricas, períodos y comparabilidad con empresas del sector como [[ABEV]] y [[FMX]].
+- **Escenarios de crecimiento y márgenes:** basados en datos orgánicos desglosados, no en extrapolar automáticamente los márgenes o el FCF TTM reportados.
 
-### Datos de valoración disponibles y límites
+DDD presenta USD 88 y USD 112 como extremos bajo y alto del rango de objetivos de analistas al 2026-12-02, con horizonte al 2027-12-02. Son **anclas de consenso**, no escenarios de valoración intrínseca. El análisis disponible concluye que no se valida un error de valoración. [DDD, escenario de consenso]
 
-| Indicador | Dato reportado | Limitación |
+| Referencia observada | Precio | Interpretación |
 |---|---:|---|
-| PER | 28,61x | Período y fecha de referencia no especificados |
-| EV/EBITDA | 25,4x | Período y componentes del cálculo no especificados |
-| FCF yield | 0 | AOIF indica que no hay datos suficientes para calcular conversión; no debe tratarse como un yield validado |
-| Cotización observada | USD 94,08 | 2026-10-30 |
-| Consenso de analistas | USD 99,64 | Reportado al 2026-11-21 |
-| Rango de objetivos de analistas | USD 88–112 | 2026-11-21; no equivale a valor intrínseco |
+| Extremo bajo del rango de analistas | USD 88 | Ancla adversa observada; no es valor intrínseco. |
+| Cotización reportada | USD 94,00 | Observación al 2026-12-02 según DDD. |
+| Extremo alto del rango de analistas | USD 112 | Ancla favorable observada; no es valor intrínseco. |
+| Consenso reportado | USD 99,84 | Referencia de analistas, no estimación propia. |
 
-AOIF considera insuficiente el margen de seguridad y señala que no es posible determinar el valor intrínseco con la información disponible. No se dispone de base suficiente para realizar una sensibilidad fiable de crecimiento, márgenes o tasa de descuento.
-
-Como referencia de escenarios a 12 meses, DDD reporta objetivos de **USD 88** para el escenario bajista y **USD 112** para el alcista, con fecha de análisis **2026-11-21** y horizonte **2027-11-21**. Los escenarios se anclan en los extremos del rango de objetivos de analistas; no constituyen una valoración independiente ni incorporan una estimación verificable de probabilidades.
+La sensibilidad debería centrarse, como mínimo, en el crecimiento orgánico, la evolución de márgenes, la conversión de FCF y el costo de capital. Los inputs no ofrecen valores suficientes para cuantificarla.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-- ¿Qué crecimiento de ingresos, precios, volúmenes y márgenes espera el mercado, y cuánto está incorporado en la cotización?
-- ¿Qué parte del crecimiento reciente proviene de precio, volumen, mezcla, adquisiciones o divisas?
-- ¿Cuáles son los retornos incrementales sobre capital y el destino de la reinversión y del flujo de caja?
-- ¿Cómo se comparan los ingresos, márgenes y FCF de períodos homogéneos, incluyendo el dato TTM?
-- ¿Cuál es la conversión de flujo de caja operativo a FCF y qué nivel de inversión requiere el negocio?
-- ¿Cómo evolucionan el ROIC y los márgenes con definiciones y fechas comparables?
-- ¿Qué proporción de la producción y distribución depende de los embotelladores, y cómo se distribuyen los riesgos y responsabilidades entre las partes?
-- ¿Qué evidencia cuantitativa respalda la ventaja competitiva frente a otros participantes del sector, como [[ABEV]], [[FMX]] y [[DEO]]?
-- ¿Qué datos sustentan la calificación de asignación de capital como creadora de valor y la evaluación de alineamiento débil de insiders?
-- ¿Cuáles son los datos actualizados de deuda, vencimientos, dividendos, recompras, acciones diluidas y composición del consejo?
-- ¿Qué hipótesis y variables utilizan los analistas para justificar el consenso y el rango de objetivos reportados?
-- ¿Puede construirse una valoración intrínseca con previsiones y una serie fiable de FCF antes de concluir si existe margen de seguridad?
-
-**Estado de la investigación:** oportunidad de empresa madura con crecimiento por validar. La puntuación general DDD es **61**; la evidencia sobre calidad del negocio es parcial y la decisión de inversión permanece pendiente.
+1. ¿Cuál es el crecimiento orgánico desglosado entre volumen, precio y mezcla, por categoría y región?
+2. ¿Qué evidencia existe sobre el mercado direccionable, la penetración y las oportunidades de expansión?
+3. ¿Son comparables los datos de FCF de FY 2024, FY 2025 y TTM al 2026-10-02? ¿Cómo se reconcilian sus definiciones y períodos?
+4. ¿Cuáles son el flujo de caja operativo, las inversiones de capital y la conversión de ingresos o beneficios en FCF?
+5. ¿Qué retornos obtiene KO sobre el capital reinvertido y cómo evolucionan frente al ROIC reportado de 20,71%?
+6. ¿Qué factores explican el aumento del margen bruto y qué evidencia permite evaluar su sostenibilidad?
+7. ¿Cuál es la causa del valor de cobertura de intereses de 0x reportado, y cómo se reconcilia con el EBIT TTM indicado?
+8. ¿Cómo se estructura el capital y cuáles son las prioridades verificables de asignación de capital?
+9. ¿Qué datos respaldan las evaluaciones de alineamiento de insiders, incentivos, propiedad y calidad del management?
+10. ¿Qué supuestos y métricas verificables permiten estimar un valor intrínseco y un margen de seguridad?
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[ABEV|Ambev S.A.]], [[CL|Colgate-Palmolive Company]], [[COST|Costco Wholesale Corporation]], [[DEO|Diageo plc]], [[FMX|Fomento Económico Mexicano, S.A.B. de C.V.]], [[MDLZ|Mondelez International, Inc.]], [[MO|Altria Group, Inc.]], [[PM|Philip Morris International Inc.]], [[SYY|Sysco Corporation]], [[TGT|Target Corporation]], [[WMT|Walmart Inc.]]
+- **Same Sector**: [[ABEV|Ambev S.A.]], [[CL|Colgate-Palmolive Company]], [[COST|Costco Wholesale Corporation]], [[DEO|Diageo plc]], [[FMX|Fomento Económico Mexicano, S.A.B. de C.V.]], [[KMB|Kimberly-Clark Corporation]], [[MDLZ|Mondelez International, Inc.]], [[MO|Altria Group, Inc.]], [[PM|Philip Morris International Inc.]], [[SYY|Sysco Corporation]], [[TGT|Target Corporation]], [[WMT|Walmart Inc.]]

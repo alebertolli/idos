@@ -1,80 +1,89 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - La combinación de menor ingreso FY2022–FY2025 y volatilidad del FCF eleva la exigencia
-    de demostrar recuperación para sostener la hipótesis de crecimiento.
-  - Los extremos de consenso se usan únicamente como anclas observadas para escenarios,
-    no como estimaciones propias de valor intrínseco.
-  - Ingresos FY2022 20.175 y FY2025 16.447; FCF FY2023 2.776 y FY2025 1.639, reportados
-    por stockanalysis.com en la URL financiera del paquete.
-  - FCF TTM 1.944, ingresos TTM 16.566 y margen bruto TTM 37,3% al 2026-09-30, reportados
-    por stockanalysis.com.
-  - Cotización USD 107,80 y rango de objetivos de analistas USD 90–162 al 2026-12-01,
-    según las fuentes del resumen financiero.
+  - La variabilidad histórica del FCF aconseja no tratar el dato TTM como tendencia
+    asegurada.
+  - Las anclas de consenso no constituyen una valoración intrínseca.
+  - Precio de USD 107.80 al 2026-12-01 según yfinance.
+  - Ingresos TTM de USD 16,566 millones y FCF TTM de USD 1,944 millones al 2026-09-30
+    según Stock Analysis.
+  - Consenso de objetivos de USD 118.12, rango USD 90–162, observado al 2026-12-02.
   preguntas_abiertas:
-  - ¿Qué explican los cambios de ingresos por volumen, precio, mezcla, adquisiciones
-    o divisas?
-  - ¿Cuáles son el mercado direccionable, la penetración, la cuota y los retornos
-    sobre capital por segmento?
-  - ¿Cuál es el gasto por intereses verificable y cómo debe interpretarse el interest
-    coverage reportado como cero?
-catalizadores_previos: &id001 []
+  - ¿Cuál es la evolución orgánica de volumen, precio y mezcla por segmento?
+  - ¿Qué retornos obtiene la empresa sobre el capital reinvertido y cómo asigna capital?
+  - ¿Cuáles son el mercado direccionable, la penetración y la evidencia de ventaja
+    competitiva?
+catalizadores_previos: &id001
+- descripcion: ''
+  generated_at: '2026-12-01T18:18:29.635883-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MULTIBAGGERS-KMB-0001
+  probabilidad_anterior: null
+- descripcion: ''
+  generated_at: '2026-12-01T18:18:29.635883-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MULTIBAGGERS-KMB-0001
+  probabilidad_anterior: null
 clasificacion_oportunidad:
-  categoria: Investigación requerida; perfil multibaggers
-  justificacion: El paquete asigna discovery_type RESEARCH_REQUIRED y research_profile
-    multibaggers. La evidencia describe un negocio de productos de consumo con generación
-    positiva de FCF, pero no demuestra por sí sola un mecanismo de crecimiento de
-    alta escala.
+  categoria: Research requerido; calidad de evidencia financiera parcial
+  justificacion: El paquete ofrece datos financieros hasta 2026-09-30 y anclas de
+    consenso, pero no permite validar todos los ratios solicitados ni establecer una
+    valoración intrínseca.
 comparativa_catalizadores: []
 dominio_business_quality:
-  analisis: El resumen identifica productos de cuidado personal y papel tisú, pero
-    no aporta datos para medir mercado direccionable, penetración, cuota, pricing
-    o retorno incremental del capital. El margen bruto reportado fue 37,3% TTM al
-    2026-09-30, mientras que el FCF y los ingresos muestran variación y descenso en
-    varios períodos.
-  rating: Calidad operativa mixta; evidencia insuficiente sobre moat y retornos sobre
-    capital
+  analisis: La compañía tiene operaciones en productos de cuidado personal y papel,
+    pero la evidencia proporcionada no permite juzgar durabilidad de ventaja competitiva,
+    retornos sobre capital ni efectividad de reinversión. El margen bruto TTM reportado
+    fue 37.3% al 2026-09-30.
+  rating: No concluyente
 dominio_catalizadores:
-- catalizador: Reversión de la tendencia de ventas
-  observacion: El ingreso TTM reportado a 2026-09-30 fue 16.566, frente a 16.447 en
-    FY2025; los períodos no son directamente comparables como tasas de crecimiento
-    anual.
-- catalizador: Mejora del FCF
-  observacion: El FCF TTM reportado a 2026-09-30 fue 1.944 y el proveedor reportó
-    crecimiento TTM de 16,27%; la trayectoria anual previa incluye descensos en FY2024
-    y FY2025.
+- catalizador: Una mejora sostenida de ingresos y FCF sería relevante para evaluar
+    la tesis, pero el paquete no aporta guía corporativa ni hitos fechados.
+  fuente: https://stockanalysis.com/stocks/kmb/financials/
+  periodo: Datos financieros hasta 2026-09-30
+- catalizador: El seguimiento de márgenes permitiría evaluar si se sostiene la rentabilidad
+    bruta; el margen bruto TTM reportado fue 37.3%.
+  fuente: https://stockanalysis.com/stocks/kmb/financials/
+  periodo: TTM terminado 2026-09-30
 dominio_esg_supply_chain: {}
 dominio_financial_health: {}
 dominio_growth: {}
 dominio_management: {}
 dominio_riesgos:
-- observacion: Los ingresos reportados descendieron de 20.175 en FY2022 a 16.447 en
-    FY2025; fuente stockanalysis.com, período FY2022–FY2025.
-  riesgo: Contracción de ingresos
-- observacion: El FCF reportado fue 2.776 en FY2023, 2.513 en FY2024 y 1.639 en FY2025;
-    fuente stockanalysis.com, períodos FY2023–FY2025.
-  riesgo: Variabilidad del FCF
-- observacion: El current ratio reportado es 0,89 al 2026-09-30; el interest coverage
-    reportado como 0 requiere verificación por posible problema de dato o definición.
-  riesgo: Liquidez y cobertura
+- fuente: https://stockanalysis.com/stocks/kmb/financials/
+  periodo: FY 2022 y FY 2025
+  riesgo: Los ingresos reportados bajaron de 20,175 millones en FY 2022 a 16,447 millones
+    en FY 2025; la comparación no identifica por sí sola las causas.
+- fuente: https://stockanalysis.com/stocks/kmb/financials/
+  periodo: FY 2023, FY 2025 y TTM terminado 2026-09-30
+  riesgo: El FCF reportado varió entre 2,776 millones en FY 2023, 1,639 millones en
+    FY 2025 y 1,944 millones TTM al 2026-09-30.
+- fuente: https://stockanalysis.com/stocks/KMB/statistics/
+  periodo: TTM terminado 2026-09-30
+  riesgo: La razón corriente reportada fue 0.89x al 2026-09-30; no se infiere de este
+    dato una decisión de liquidez.
+- fuente: Research Intake Package y resumen financiero
+  periodo: Corte de análisis 2026-12-02
+  riesgo: No hay evidencia suministrada sobre penetración, precios, competencia, retornos
+    sobre capital o erosión de marca.
 error_mercado:
-  catalizador_cambio: Una reversión observable del descenso de ingresos junto con
-    FCF sostenido o creciente cambiaría la evidencia operativa; el paquete no aporta
-    calendario ni catalizadores corporativos específicos.
-  conclusion_error_valoracion: 'No se valida un error de valoración: el rango de objetivos
-    de analistas ofrece anclas observadas, pero no hay valoración intrínseca ni evidencia
-    suficiente sobre expectativas implícitas.'
-  consenso_actual: El consenso observado de precio objetivo es USD 118,12, con rango
-    USD 90–162, frente a cotización de USD 107,80; datos del 2026-12-01. La cotización
-    mostró momentum de 12 meses de -0,6818% al 2026-12-01.
-  hipotesis_contraria: La cotización podría no reflejar una recuperación operativa
-    si el FCF se mantiene por debajo de los niveles FY2023–FY2024 y los ingresos continúan
-    retrocediendo; estas tendencias están documentadas en las series FY2022–FY2025.
-  razonamiento: Los ingresos bajaron de 20.175 en FY2022 a 16.447 en FY2025 y el FCF
-    de 2.776 en FY2023 a 1.639 en FY2025; cifras reportadas por stockanalysis.com
-    en USD según la unidad reportada por el proveedor. El FCF TTM a 2026-09-30 fue
-    1.944, por lo que el dato TTM reciente no elimina la volatilidad histórica.
-generated_at: '2026-12-01T18:18:29.635883-03:00'
+  catalizador_cambio: La confirmación o refutación de la recuperación del flujo de
+    caja libre y de la estabilización de ingresos podría modificar la lectura de la
+    tesis; el paquete no documenta catalizadores fechados.
+  conclusion_error_valoracion: 'No se valida un error de valoración: las cifras de
+    consenso son referencias observadas, no estimaciones intrínsecas.'
+  consenso_actual: Consenso de precio objetivo de USD 118.12, con rango observado
+    de USD 90 a USD 162 al 2026-12-02; cotización observada de USD 107.80 al 2026-12-01.
+  hipotesis_contraria: La evidencia financiera disponible no demuestra por sí sola
+    que el mercado esté subestimando el crecimiento o la rentabilidad futura de KMB.
+  razonamiento: El FCF TTM reportado supera FY 2025, mientras que los ingresos TTM
+    son inferiores a FY 2023; los períodos no bastan para establecer una trayectoria
+    estructural.
+generated_at: '2026-12-02T10:47:49.395064-03:00'
 integridad_tesis: {}
 opinion_valoracion: ''
 opp_id: OPP-MULTIBAGGERS-KMB-0001
@@ -112,31 +121,31 @@ prompt_inputs:
   sector: Consumer Defensive
   ticker: KMB
 ratios_investigados:
-- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
-    a sus inputs de evidencia.
+- formula: (revenue_t / revenue_t-3)^(1/3) - 1
+  inputs:
+    revenue_history: null
+  limitations: 'No se valida una pareja comparable para el extremo actual y el de
+    tres años antes: el dato actual es TTM terminado 2026-09-30 y la serie disponible
+    solo contiene ejercicios fiscales anuales, incluido FY 2023.'
   metric: revenue_cagr_3y_pct
-  period_end: '2025-12-31'
-  sources:
-  - name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/kmb/financials/
+  period_end: null
+  sources: []
   status: unavailable
   unit: percent
   value: null
-- formula: Crecimiento TTM reportado por el proveedor; no recalculado sin FCF comparable
-    del período anterior.
+- formula: (FCF_t / FCF_t-1) - 1; requiere FCF comparable y positivo en ambos períodos
   inputs:
-    fcf_growth_history:
-      TTM: 16.27
-  limitations: El paquete no identifica el período comparativo subyacente del porcentaje
-    TTM; se conserva como cifra reportada, no como cálculo validado.
+    fcf_growth_history: null
+    fcf_history: null
+  limitations: La serie incluye TTM terminado 2026-09-30 y ejercicios fiscales; no
+    se valida comparabilidad de períodos para el cálculo solicitado. El porcentaje
+    reportado por el proveedor no resuelve esa incompatibilidad.
   metric: fcf_growth_pct
-  period_end: '2026-09-30'
-  sources:
-  - name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/kmb/financials/
-  status: reported
+  period_end: null
+  sources: []
+  status: unavailable
   unit: percent
-  value: 16.27
+  value: null
 - limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
     a sus inputs de evidencia.
   metric: fcf_conversion_pct
@@ -147,27 +156,26 @@ ratios_investigados:
   status: unavailable
   unit: percent
   value: null
-- formula: (total_debt - cash_and_equivalents) / EBITDA
-  inputs:
-    net_cash_history:
-      Current: -4639
-  limitations: El ratio exige deuda neta o deuda total y efectivo junto con EBITDA;
-    la definición de inputs configurados para este ratio no incluye EBITDA y ninguna
-    URL confiable del paquete respalda una fila calculada del ratio.
+- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
+    a sus inputs de evidencia.
   metric: net_debt_ebitda
   period_end: '2026-09-30'
-  sources: []
+  sources:
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/KMB/statistics/
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/kmb/financials/
   status: unavailable
   unit: x
   value: null
 - formula: (diluted_shares_t / diluted_shares_t-1) - 1
   inputs:
-    shares_outstanding: 613680000
-  limitations: Falta una serie de acciones diluidas o acciones en circulación con
-    dos períodos comparables; el dato puntual no permite calcular dilución interanual
-    con URL confiable que respalde el ratio.
+    shares_outstanding: 613680000.0
+    shares_outstanding_history: null
+  limitations: Solo se proporciona shares_outstanding actual al 2026-09-30; falta
+    una observación comparable del período anterior o historial de acciones diluidas.
   metric: dilution_yoy_pct
-  period_end: '2026-09-30'
+  period_end: null
   sources: []
   status: unavailable
   unit: percent
@@ -203,7 +211,7 @@ ratios_investigados:
   unit: percent
   value: null
 research_input_snapshot:
-  analysis_as_of_date: '2026-12-01'
+  analysis_as_of_date: '2026-12-02'
   business_model: Kimberly-Clark Corporation, together with its subsidiaries, manufactures
     and markets personal care products in the United States. It operates in two segments,
     North America and International Personal Care. The North America segment offers
@@ -231,7 +239,344 @@ research_input_snapshot:
   debt_maturity_profile: N/A
   debt_to_equity: 0.0212
   excess_return_roic_wacc: null
-  existing_wiki: ''
+  existing_wiki: '## 1. Visión General de la Compañía
+
+
+    Kimberly-Clark Corporation ([[KMB]]) fabrica y comercializa productos de higiene,
+    cuidado personal y tissue para uso doméstico y profesional. Su modelo convierte
+    insumos como fibras, pulpa, materiales absorbentes, productos químicos y embalajes
+    en bienes de consumo recurrente.
+
+
+    Entre las categorías identificadas figuran pañales y productos de entrenamiento
+    y cuidado infantil, toallitas para bebé, productos de cuidado femenino y adulto,
+    y productos tissue de uso doméstico. Atiende a consumidores y hogares; también
+    vende productos para uso profesional. La información disponible no detalla la
+    distribución geográfica de ventas ni el desglose de ingresos por región o segmento.
+
+
+    Las categorías son esenciales y de compra recurrente, aunque maduras y sujetas
+    a competencia de precios, marcas propias y volatilidad de costos. Entre compañías
+    relacionadas por exposición a productos de consumo y canales minoristas se encuentran
+    [[CL]], [[COST]], [[TGT]] y [[WMT]]; no todas son competidores directos de KMB.
+
+
+    ## 2. Modelo de Negocio y Posición Competitiva
+
+
+    **Drivers de ingresos y caja.** La compañía obtiene ingresos de la venta de productos
+    de higiene, cuidado personal y tissue. El desempeño puede depender del volumen,
+    precios, mezcla de productos, adquisiciones y divisas, pero los materiales disponibles
+    no permiten atribuir a estos factores los cambios observados en ingresos. El costo
+    de pulpa, fibras, energía, materiales absorbentes, transporte y embalajes puede
+    influir en los márgenes y la generación de caja.
+
+
+    **Ventajas competitivas identificadas.** El análisis AOIF destaca marcas reconocidas,
+    escala de distribución, relaciones con minoristas y presencia en categorías de
+    compra recurrente. Califica la posición competitiva como líder y el moat como
+    estrecho. Esa evaluación es cualitativa: no se aportan datos de cuota de mercado,
+    poder de fijación de precios, retornos sobre capital por segmento ni evolución
+    de la cuota.
+
+
+    **Dinámica competitiva.** La demanda puede ser relativamente resiliente por el
+    carácter esencial de las categorías, pero la competencia de precios y las marcas
+    propias podrían limitar el crecimiento o la capacidad de trasladar costos. [[CL]]
+    es una referencia relacionada en productos de consumo; [[COST]], [[TGT]] y [[WMT]]
+    son relevantes como canales minoristas y en el contexto de marcas propias, aunque
+    la información disponible no cuantifica su efecto específico sobre KMB.
+
+
+    ## 3. Perfil Financiero
+
+
+    Las cifras siguientes provienen de los contextos de investigación suministrados.
+    Los períodos no siempre son comparables y algunas métricas no incluyen período,
+    definición o método de cálculo.
+
+
+    | Métrica | Valor observado | Período / limitación |
+
+    |---|---:|---|
+
+    | Ingresos | USD 20.175 mil millones | FY2022; cifra reportada por stockanalysis.com
+    en el paquete DDD |
+
+    | Ingresos | USD 16.447 mil millones | FY2025; cifra reportada por stockanalysis.com
+    en el paquete DDD |
+
+    | Ingresos | USD 16.566 mil millones | TTM al 2026-09-30; no directamente comparable
+    con FY2025 |
+
+    | FCF | USD 2.776 mil millones | FY2023; cifra reportada por stockanalysis.com
+    en el paquete DDD |
+
+    | FCF | USD 2.513 mil millones | FY2024; cifra reportada por stockanalysis.com
+    en el paquete DDD |
+
+    | FCF | USD 1.639 mil millones | FY2025; cifra reportada por stockanalysis.com
+    en el paquete DDD |
+
+    | FCF | USD 1.944 mil millones | TTM al 2026-09-30; el proveedor reportó crecimiento
+    TTM de 16,27%, sin identificar el período comparativo subyacente |
+
+    | Margen operativo | 17,34% | Dato suministrado por AOIF; período y método no
+    especificados |
+
+    | ROIC | 27,24% | Dato suministrado por AOIF; período y método no especificados
+    |
+
+    | Crecimiento de ingresos | 0,58% | Dato suministrado por AOIF; período y método
+    no especificados |
+
+    | EV/EBITDA | 19,85 | Dato suministrado por AOIF; fecha y definición no especificadas
+    |
+
+    | PER | 10,86 | Dato suministrado por AOIF; fecha y definición no especificadas
+    |
+
+    | FCF yield | 0 | Dato suministrado por AOIF; definición y período no especificados,
+    por lo que no debe interpretarse como una medición verificada |
+
+    | Current ratio | 0,89 | Al 2026-09-30; fuente indicada: [Stock Analysis](https://stockanalysis.com/stocks/KMB/statistics/).
+    No cruza el umbral de alerta configurado de menos de 0,5 |
+
+
+    La serie reportada muestra una caída de ingresos entre FY2022 y FY2025 y un descenso
+    del FCF entre FY2023 y FY2025. El FCF TTM al 2026-09-30 fue mayor que el de FY2025,
+    pero la diferencia de períodos impide concluir que constituya una recuperación
+    anual comparable. No se dispone de series suficientes de flujo operativo, inversiones
+    y utilidad neta para evaluar de manera independiente la conversión de beneficios
+    en caja.
+
+
+    No se aportan datos suficientes para describir vencimientos de deuda, apalancamiento,
+    liquidez total, recompras, dividendos o dilución de acciones. La dilución interanual
+    no pudo evaluarse por falta de una serie comparable.
+
+
+    ## 4. Management y Gobierno Corporativo
+
+
+    El análisis AOIF califica la calidad del management como regular, la asignación
+    de capital como neutral y el alineamiento de insiders como débil. Sin embargo,
+    el paquete no incluye datos actuales sobre el desempeño del equipo directivo,
+    remuneración, propiedad accionaria de insiders ni composición del board. Estas
+    calificaciones deben tratarse como evaluaciones preliminares, no como conclusiones
+    respaldadas por métricas detalladas.
+
+
+    **Pendiente de verificación:** historial de ejecución frente a objetivos operativos,
+    incentivos de largo plazo, participación accionaria de directivos, independencia
+    y experiencia del board, y criterios de asignación de capital.
+
+
+    ## 5. Tesis de Inversión
+
+
+    La tesis a investigar es si las marcas, la escala de distribución y la presencia
+    en categorías esenciales de compra recurrente permiten estabilizar las ventas
+    y sostener una generación de FCF adecuada.
+
+
+    **Elementos que podrían respaldar el caso alcista:**
+
+
+    - La cartera opera en categorías de demanda relativamente resiliente y recurrente,
+    según la caracterización de la industria en AOIF.
+
+    - El análisis AOIF identifica marcas reconocidas, escala de distribución y relaciones
+    con minoristas como ventajas competitivas, aunque califica el moat de estrecho.
+
+    - El FCF TTM reportado al 2026-09-30 fue de USD 1.944 mil millones y el proveedor
+    indicó un crecimiento TTM de 16,27%. La comparación subyacente no está especificada,
+    por lo que es una señal a verificar, no evidencia concluyente de una tendencia
+    sostenida.
+
+    - Los ingresos TTM reportados al 2026-09-30 fueron de USD 16.566 mil millones
+    frente a USD 16.447 mil millones en FY2025. Estos períodos no son directamente
+    comparables; se requiere una serie homogénea para determinar si hay estabilización.
+
+
+    La tesis ganaría respaldo si publicaciones posteriores mostraran ingresos comparables
+    estabilizados o crecientes y FCF sostenido, junto con evidencia de que los márgenes
+    resisten la presión de costos y marcas propias.
+
+
+    ## 6. Riesgos y Contra-Tesis
+
+
+    **Caso bajista.** La caída reportada de ingresos entre FY2022 y FY2025, junto
+    con la disminución del FCF entre FY2023 y FY2025, plantea dudas sobre la capacidad
+    de recuperación. Si la presión de precios, los costos de insumos o una pérdida
+    de volumen persisten, la resiliencia de las categorías podría no traducirse en
+    crecimiento ni en FCF sostenible.
+
+
+    | Riesgo | Evidencia disponible | Implicación potencial |
+
+    |---|---|---|
+
+    | Contracción de ingresos | USD 20.175 mil millones en FY2022 frente a USD 16.447
+    mil millones en FY2025; fuente indicada: stockanalysis.com, paquete DDD | Menor
+    escala de ventas; las causas por volumen, precio, mezcla, adquisiciones o divisas
+    no están identificadas |
+
+    | Variabilidad del FCF | USD 2.776 mil millones en FY2023, USD 2.513 mil millones
+    en FY2024 y USD 1.639 mil millones en FY2025; fuente indicada: stockanalysis.com,
+    paquete DDD | Menor visibilidad sobre la caja disponible y la sostenibilidad de
+    la recuperación TTM |
+
+    | Marcas propias y competencia de precios | Riesgo de negocio identificado por
+    AOIF; impacto medio y probabilidad alta, según esa evaluación | Presión sobre
+    crecimiento, mezcla y capacidad de trasladar costos |
+
+    | Volatilidad de insumos y logística | Pulpa, fibras, energía, materiales absorbentes,
+    transporte y embalajes; AOIF lo clasifica con impacto alto y probabilidad media
+    | Compresión de márgenes si los costos no pueden trasladarse |
+
+    | Liquidez corriente | Current ratio de 0,89 al 2026-09-30, según Stock Analysis
+    | Indicador a seguir; no equivale por sí solo a una conclusión sobre solvencia
+    |
+
+    | Moat no demostrado cuantitativamente | No hay datos de cuota, poder de precios
+    ni retornos por segmento | Las ventajas cualitativas podrían no traducirse en
+    retornos duraderos |
+
+
+    **Falsadores de la tesis de recuperación:**
+
+
+    - Los ingresos comparables continúan disminuyendo sin estabilización.
+
+    - El FCF TTM positivo no se mantiene o vuelve a caer en períodos comparables.
+
+    - La mejora aparente depende de diferencias de período y no se confirma en resultados
+    anuales homogéneos.
+
+
+    El paquete DDD no valida un error de valoración: los objetivos de analistas son
+    referencias observadas, no una valoración intrínseca propia.
+
+
+    ## 7. Catalizadores y Timeline
+
+
+    | Evento o señal | Fecha / horizonte | Impacto potencial |
+
+    |---|---|---|
+
+    | Próximas publicaciones financieras | Fecha no especificada | Confirmar si los
+    ingresos se estabilizan frente a la trayectoria de FY2022–FY2025 |
+
+    | Seguimiento del FCF en períodos comparables | Próximos períodos reportados;
+    fecha no especificada | Determinar si el FCF TTM de USD 1.944 mil millones al
+    2026-09-30 se sostiene y cómo se compara con FY2025 |
+
+    | Evolución de precios, volumen y mezcla | Sin fecha definida | Aclarar las causas
+    de los cambios de ingresos y la capacidad de trasladar costos |
+
+    | Evolución de costos de insumos y transporte | Sin fecha definida | Medir presión
+    o alivio potencial sobre márgenes y FCF |
+
+
+    No se proporcionan fechas concretas de anuncios corporativos, lanzamientos, reestructuraciones
+    u otros eventos. Por ello, los catalizadores identificables son principalmente
+    indicadores operativos sujetos a confirmación en publicaciones futuras.
+
+
+    ## 8. Marco de Valoración
+
+
+    Con la información disponible no es posible estimar de forma responsable un valor
+    intrínseco: faltan una fecha y un precio de referencia verificables para los múltiplos
+    suministrados, definiciones consistentes de las métricas, proyecciones financieras
+    y datos suficientes para modelar flujos de caja.
+
+
+    **Metodología apropiada para una investigación posterior:**
+
+
+    - Valorar la generación de caja mediante un DCF con escenarios de ingresos, márgenes,
+    impuestos, inversión y capital de trabajo; los supuestos deben basarse en series
+    comparables.
+
+    - Contrastar el resultado con múltiplos de compañías de bienes de consumo y productos
+    relacionados, verificando que las métricas compartan fecha, definición y base
+    contable.
+
+    - Evaluar por separado la sensibilidad a volumen, precios, mezcla, costos de insumos,
+    divisas y reinversión.
+
+
+    El AOIF suministra EV/EBITDA de 19,85, PER de 10,86 y FCF yield de 0, pero no
+    especifica fecha ni definición. No deben tratarse como entradas verificadas para
+    calcular valor intrínseco.
+
+
+    Como anclas de mercado, el paquete DDD reporta una cotización de USD 107,80 y
+    un consenso de precio objetivo de USD 118,12, con rango de USD 90–162; la fecha
+    de esos datos no está indicada en el extracto. Los escenarios DDD al 2026-12-01,
+    con horizonte al 2027-12-01, usan USD 90 como ancla bajista y USD 162 como ancla
+    alcista. Son extremos observados del consenso, no objetivos propios ni una valoración
+    intrínseca.
+
+
+    ## 9. Preguntas Abiertas y Agenda de Investigación
+
+
+    1. ¿Qué factores explican la variación de ingresos: volumen, precio, mezcla, adquisiciones
+    o divisas?
+
+    2. ¿Cuáles son el mercado direccionable, la penetración y la cuota de KMB por
+    segmento y región?
+
+    3. ¿Cómo han evolucionado el margen bruto, el margen operativo y los retornos
+    sobre capital por segmento en períodos comparables?
+
+    4. ¿Qué parte del FCF corresponde a cambios de capital de trabajo, inversión y
+    elementos extraordinarios?
+
+    5. ¿El crecimiento TTM de FCF reportado de 16,27% compara períodos homogéneos
+    y es sostenible?
+
+    6. ¿Qué exposición tiene KMB a costos de pulpa, fibras, energía, materiales absorbentes,
+    transporte y embalajes, y con qué rapidez puede trasladarlos a precios?
+
+    7. ¿Qué evidencia cuantitativa respalda la calificación de líder y el moat estrecho,
+    en particular frente a marcas propias y otros fabricantes?
+
+    8. ¿Cuáles son la deuda, los vencimientos, la cobertura de intereses y las necesidades
+    de refinanciación?
+
+    9. ¿Qué muestran los datos actuales sobre incentivos, propiedad de insiders, independencia
+    del board y asignación de capital?
+
+    10. ¿A qué fecha corresponden los múltiplos, el precio de USD 107,80 y el consenso
+    de analistas citados, y cuál es la definición exacta de cada métrica?
+
+
+    **Fuentes incluidas en los materiales de investigación:** cifras de ingresos y
+    FCF atribuidas a stockanalysis.com en el paquete DDD; [estadísticas de KMB en
+    Stock Analysis](https://stockanalysis.com/stocks/KMB/statistics/) para el current
+    ratio al 2026-09-30. Las demás métricas y evaluaciones se reproducen como datos
+    o análisis suministrados por DDD y AOIF, con las limitaciones señaladas.
+
+
+    ---
+
+
+    ## Related Companies
+
+
+    - **Same Sector**: [[ABEV|Ambev S.A.]], [[CL|Colgate-Palmolive Company]], [[COST|Costco
+    Wholesale Corporation]], [[DEO|Diageo plc]], [[FMX|Fomento Económico Mexicano,
+    S.A.B. de C.V.]], [[KO|The Coca-Cola Company]], [[MDLZ|Mondelez International,
+    Inc.]], [[MO|Altria Group, Inc.]], [[PM|Philip Morris International Inc.]], [[SYY|Sysco
+    Corporation]], [[TGT|Target Corporation]], [[WMT|Walmart Inc.]]
+
+    - **Same Industry**: [[CL|Colgate-Palmolive Company]]'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": null, "field_sources": {"analyst_consensus":
     ["stockanalysis.com"], "beta_5y": ["stockanalysis.com"], "capex_history": ["stockanalysis.com"],
@@ -266,7 +611,7 @@ research_input_snapshot:
     ["stockanalysis.com"], "shares_outstanding": ["stockanalysis.com"], "short_pct_of_float":
     ["stockanalysis.com"], "short_ratio": ["stockanalysis.com"], "total_debt_history":
     ["stockanalysis.com"], "volume_avg": ["stockanalysis.com"]}, "observations": {},
-    "observed_at": "2026-12-01T21:18:03.200422+00:00", "period_end": "2026-09-30",
+    "observed_at": "2026-12-02T13:47:26.323750+00:00", "period_end": "2026-09-30",
     "sources_used": ["stockanalysis.com"]}'
   geography: ''
   insider_ownership: 0
@@ -427,12 +772,12 @@ research_input_snapshot:
         unit: null
     validated_metric_observations: {}
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    162.0, "low": 90.0, "mean": 118.12, "median": 118.12, "observed_at": "2026-12-01T18:18:06.512911-03:00",
-    "sources": [{"as_of_date": "2026-12-01", "name": "stockanalysis", "observed_at":
-    "2026-12-01T18:18:06.512911-03:00", "observed_date": "2026-12-01", "target_price":
+    162.0, "low": 90.0, "mean": 118.12, "median": 118.12, "observed_at": "2026-12-02T10:47:29.481355-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T10:47:29.481355-03:00", "observed_date": "2026-12-02", "target_price":
     118.12, "url": "https://stockanalysis.com/stocks/kmb/forecast/"}, {"as_of_date":
-    "2026-12-01", "name": "yfinance", "observed_at": "2026-12-01T18:18:06.512911-03:00",
-    "observed_date": "2026-12-01", "target_price": 118.11765, "url": "https://finance.yahoo.com/quote/KMB/"}]},
+    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T10:47:29.481355-03:00",
+    "observed_date": "2026-12-02", "target_price": 118.11765, "url": "https://finance.yahoo.com/quote/KMB/"}]},
     "current_quote": {"as_of_date": "2026-12-01", "currency": "USD", "price": 107.80000305175781,
     "sources": [{"as_of_date": "2026-12-01", "name": "yfinance", "url": "https://finance.yahoo.com/quote/KMB/"}]}}'
   sector: Consumer Defensive
@@ -442,92 +787,90 @@ research_trigger:
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: 59049b4bf40502bab3780276c20a3931d9d01e6b402ac8d321141792e832eb08
+    sha256: d4483d71d9e91436a931a4b8304437cddb42449e36477ed13f618c9673606c14
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   trigger_type: monthly
-  triggered_at: '2026-12-01T18:18:29.635883-03:00'
+  triggered_at: '2026-12-02T10:47:49.395064-03:00'
 resumen_ejecutivo: ''
 risk_flags:
 - metric: current_ratio
-  observation: 0.89 al 2026-09-30; no cruza el umbral configurado.
-  source:
-    name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/KMB/statistics/
-  threshold: below 0.5
+  observation: 0.89x al 2026-09-30; por encima del umbral configurado.
+  source: https://stockanalysis.com/stocks/KMB/statistics/
+  threshold: below 0.5x
 - metric: dilution_yoy_pct
-  observation: 'No evaluable: falta serie comparable de acciones.'
-  threshold: above 10 percent
+  observation: 'No evaluable: no se proporciona historial comparable de acciones diluidas.'
+  source: Research Intake Package
+  threshold: above 10%
 - metric: interest_coverage
-  observation: El proveedor reporta 0 al 2026-09-30; requiere validar dato y definición
-    antes de interpretarlo como cobertura económica.
-  source:
-    name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/KMB/statistics/
+  observation: 'No evaluable: el campo reportado es 0 y no se proporciona evidencia
+    para determinar si representa una razón válida o dato faltante.'
+  source: https://stockanalysis.com/stocks/KMB/statistics/
   threshold: below 2.0x
 - metric: negative_fcf_runway_months
-  observation: 'No aplica al dato TTM disponible: FCF reportado positivo de 1.944
-    al 2026-09-30.'
+  observation: 'No aplicable con la evidencia disponible: FCF TTM reportado es positivo;
+    no se calcula runway.'
+  source: https://stockanalysis.com/stocks/KMB/statistics/
   threshold: below 12 months
 - metric: net_debt_ebitda
-  observation: No evaluable bajo los inputs permitidos para el ratio.
+  observation: Cálculo condicionado de 1.31x al 2026-09-30; revisar la compatibilidad
+    de unidades indicada en el ratio.
+  source: https://stockanalysis.com/stocks/KMB/statistics/
   threshold: above 4.0x
 - metric: share_count_cagr_3y_pct
-  observation: 'No evaluable: falta serie de acciones para períodos separados por
-    tres años.'
-  threshold: above 5 percent
+  observation: 'No evaluable: no se proporciona historial de acciones para el período
+    de tres años.'
+  source: Research Intake Package
+  threshold: above 5%
 scenario_analysis:
-  as_of_date: '2026-12-01'
+  as_of_date: '2026-12-02'
   currency: USD
-  horizon_date: '2027-12-01'
+  horizon_date: '2027-12-02'
   scenarios:
   - falsifiers:
-    - Crecimiento sostenido de ingresos reportado en períodos financieros posteriores.
-    - FCF comparable que supere de forma sostenida el nivel FY2025.
+    - Una trayectoria posterior de crecimiento de ingresos y FCF sostenida contradice
+      este caso.
     id: BEAR
     key_assumptions:
-    - Los ingresos no revierten la tendencia descendente observada entre FY2022 y
-      FY2025.
-    - La recuperación del FCF TTM no se convierte en una mejora sostenida.
-    rationale: Ancla del extremo bajo del consenso observado, no valoración intrínseca
-      propia. Representa el resultado adverso plausible si persiste la contracción
-      de ingresos y el FCF no recupera los niveles FY2023–FY2024.
+    - Los ingresos continúan bajo presión, consistente con la diferencia observada
+      entre FY 2022 y FY 2025.
+    - El FCF TTM de 1,944 millones no se interpreta como una tendencia garantizada.
+    rationale: Ancla baja del rango de objetivos de analistas observado, no valoración
+      intrínseca. Es el resultado desfavorable de la misma tesis si persiste la debilidad
+      de ingresos y no se sostiene la recuperación del FCF.
     sources:
-    - as_of_date: '2026-12-01'
-      name: stockanalysis.com, consenso de analistas
+    - as_of_date: '2026-12-02'
+      name: stockanalysis
       url: https://stockanalysis.com/stocks/kmb/forecast/
     - as_of_date: '2026-09-30'
-      name: stockanalysis.com, estados financieros
+      name: stockanalysis.com
       url: https://stockanalysis.com/stocks/kmb/financials/
     target_price: 90
   - falsifiers:
-    - Descenso posterior del FCF en períodos comparables.
-    - Continuación de la contracción de ingresos sin evidencia de estabilización.
+    - La caída persistente de ingresos o FCF contradice este caso.
     id: BULL
     key_assumptions:
-    - La mejora de FCF TTM reportada al 2026-09-30 persiste en períodos comparables
-      posteriores.
-    - Los ingresos dejan de retroceder frente a la trayectoria FY2022–FY2025.
-    rationale: Ancla del extremo alto del consenso observado, no valoración intrínseca
-      propia. Representa el mejor resultado plausible dentro del rango observado si
-      la mejora de FCF TTM se sostiene y la tendencia de ingresos se estabiliza o
-      revierte.
+    - El FCF TTM reportado de 1,944 millones al 2026-09-30 se mantiene o mejora.
+    - Los ingresos dejan de mostrar la debilidad observada entre FY 2022 y FY 2025.
+    rationale: Ancla alta del rango de objetivos de analistas observado, no valoración
+      intrínseca. Es el resultado favorable si se sostiene el FCF TTM y se estabilizan
+      los ingresos; la evidencia disponible no confirma esas condiciones futuras.
     sources:
-    - as_of_date: '2026-12-01'
-      name: stockanalysis.com, consenso de analistas
+    - as_of_date: '2026-12-02'
+      name: stockanalysis
       url: https://stockanalysis.com/stocks/kmb/forecast/
     - as_of_date: '2026-09-30'
-      name: stockanalysis.com, estados financieros
+      name: stockanalysis.com
       url: https://stockanalysis.com/stocks/kmb/financials/
     target_price: 162
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 68.16
+score_general: 55
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-12-01T18:18:06.512911-03:00'
+  calculado_at: '2026-12-02T10:47:29.481355-03:00'
   fuentes:
     stockanalysis: 118.12
     yfinance: 118.11765
@@ -535,24 +878,25 @@ target_consensus:
   n_fuentes: 2
   promedio: 118.12
   source_references:
-  - as_of_date: '2026-12-01'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-12-01T18:18:06.512911-03:00'
-    observed_date: '2026-12-01'
+    observed_at: '2026-12-02T10:47:29.481355-03:00'
+    observed_date: '2026-12-02'
     target_price: 118.12
     url: https://stockanalysis.com/stocks/kmb/forecast/
-  - as_of_date: '2026-12-01'
+  - as_of_date: '2026-12-02'
     name: yfinance
-    observed_at: '2026-12-01T18:18:06.512911-03:00'
-    observed_date: '2026-12-01'
+    observed_at: '2026-12-02T10:47:29.481355-03:00'
+    observed_date: '2026-12-02'
     target_price: 118.11765
     url: https://finance.yahoo.com/quote/KMB/
   target_high: 162.0
   target_low: 90.0
-tesis_inversion: La tesis a investigar es si la escala de Kimberly-Clark, sus marcas
-  y la generación de caja pueden sostener una recuperación de ingresos y FCF pese
-  al retroceso observado en los ingresos FY2022–FY2025. El paquete no cuantifica mercado
-  direccionable, penetración, retornos sobre capital, reinversión, moat ni desempeño
-  por producto; por ello no permite validar un caso multibagger.
+tesis_inversion: KMB comercializa productos de cuidado personal y productos de papel
+  en Norteamérica e internacionalmente. La tesis de crecimiento dependería de sostener
+  ingresos y márgenes y convertirlos en FCF; los datos disponibles muestran FCF TTM
+  de USD 1.944 millones y margen bruto TTM de 37.3% al 2026-09-30, pero no permiten
+  validar mercado direccionable, penetración, reinversión, retornos sobre capital,
+  ventaja competitiva o asignación de capital.
 ticker: KMB
 version: '3.0'

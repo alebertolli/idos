@@ -1,151 +1,141 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Los ingresos TTM reportados para el periodo terminado el 30 de septiembre
-      de 2027 son iguales o inferiores a USD 100.000 millones.
+  - condition: El crecimiento de ingresos de 2027 a tipos de cambio constantes es
+      inferior al 15%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La empresa informa una caída interanual de ingresos TTM en cualquiera
-      de los dos trimestres que terminan el 30 de junio y el 30 de septiembre de 2027.
+  - condition: La empresa no publica ingresos comparables de 2026 y 2027 que permitan
+      verificar el crecimiento.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Los ingresos TTM reportados para el periodo terminado el 30 de septiembre de 2027
-    son iguales o inferiores a USD 100.000 millones.
-  - La empresa informa una caída interanual de ingresos TTM en cualquiera de los dos
-    trimestres que terminan el 30 de junio y el 30 de septiembre de 2027.
+  - El crecimiento de ingresos de 2027 a tipos de cambio constantes es inferior al
+    15%.
+  - La empresa no publica ingresos comparables de 2026 y 2027 que permitan verificar
+    el crecimiento.
   horizon: medio
   id: H1-OPP-MB-LLY
   opportunity_id: OPP-MB-LLY
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-15'
-    expected: 100000.0
+    deadline: '2028-02-15'
+    expected: 15.0
     met: null
-    metric: Ingresos TTM
-    prediction: Los ingresos TTM reportados para los doce meses terminados el 30 de
-      septiembre de 2027 serán superiores a USD 100.000 millones, según los resultados
-      publicados por la empresa.
-    unit: USD millones; superior al umbral
+    metric: Crecimiento interanual de ingresos del ejercicio fiscal 2027 a tipos de
+      cambio constantes
+    prediction: Los ingresos del ejercicio fiscal 2027, a tipos de cambio constantes,
+      serán al menos un 15% superiores a los del ejercicio fiscal 2026.
+    unit: porcentaje mínimo
   priority: critical
   probability: 0.5
-  rationale: La base disponible muestra ingresos TTM de USD 86.462 millones al 30
-    de septiembre de 2026. La hipótesis es que la demanda de productos cardiometabólicos
-    y la reinversión en el negocio sostendrán suficiente crecimiento para superar
-    USD 100.000 millones; la información aportada no permite confirmar por separado
-    la contribución de esos productos, por lo que esa relación causal debe verificarse
-    con datos posteriores.
-  review_trigger: Dejar de creerla si los resultados del periodo terminado el 30 de
-    junio de 2027 muestran ingresos TTM inferiores a USD 93.000 millones o una caída
-    interanual, salvo que la empresa documente que el resultado se debe a un efecto
-    contable o extraordinario no recurrente.
+  rationale: La evidencia disponible describe expansión reciente de ingresos y un
+    margen bruto elevado, compatibles con capacidad de crecimiento. Sin embargo, no
+    aporta datos para estimar mercado direccionable, penetración ni duración de la
+    ventaja competitiva; por ello, esta hipótesis evalúa el crecimiento observado,
+    no su causa específica.
+  review_trigger: Dejar de creerla cuando la publicación de resultados del ejercicio
+    fiscal 2027 muestre un crecimiento de ingresos inferior al 15% a tipos de cambio
+    constantes, o el 2028-02-15 si para entonces no hay información verificable.
   secondary_hypotheses: []
-  statement: El crecimiento de los productos cardiometabólicos permitirá que Eli Lilly
-    mantenga la expansión de sus ingresos y supere los USD 100.000 millones de ingresos
-    en los doce meses terminados el 30 de septiembre de 2027.
+  statement: Eli Lilly mantendrá un crecimiento operativo de ingresos de dos dígitos
+    durante 2027, señal de que la expansión del negocio puede continuar.
   status: ACTIVE
   ticker: LLY
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El margen de FCF TTM reportado para los doce meses terminados el 30
-      de septiembre de 2027 es inferior a 20%.
+  - condition: El margen de flujo de caja libre de 2027 es inferior al 15% de los
+      ingresos.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El FCF TTM cae por debajo de USD 19.661 millones en ese periodo, sin
-      que la empresa identifique un desembolso extraordinario claramente no recurrente.
+  - condition: El flujo de caja libre de 2027 es negativo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen de FCF TTM reportado para los doce meses terminados el 30 de septiembre
-    de 2027 es inferior a 20%.
-  - El FCF TTM cae por debajo de USD 19.661 millones en ese periodo, sin que la empresa
-    identifique un desembolso extraordinario claramente no recurrente.
+  - El margen de flujo de caja libre de 2027 es inferior al 15% de los ingresos.
+  - El flujo de caja libre de 2027 es negativo.
   horizon: medio
   id: H2-OPP-MB-LLY
   opportunity_id: OPP-MB-LLY
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-15'
-    expected: 20.0
+    deadline: '2028-02-15'
+    expected: 15.0
     met: null
-    metric: Margen de FCF TTM
-    prediction: El FCF TTM dividido por los ingresos TTM será igual o superior a 20%
-      para los doce meses terminados el 30 de septiembre de 2027.
-    unit: porcentaje; mínimo
+    metric: Flujo de caja libre como porcentaje de los ingresos del ejercicio fiscal
+      2027
+    prediction: En el ejercicio fiscal 2027, el flujo de caja libre —flujo de efectivo
+      de operaciones menos inversiones de capital— será al menos el 15% de los ingresos.
+    unit: porcentaje mínimo
   priority: critical
   probability: 0.5
-  rationale: El FCF TTM disponible es de USD 19.661 millones frente a ingresos TTM
-    de USD 86.462 millones al 30 de septiembre de 2026, equivalente a un margen aproximado
-    de 22,7%. La hipótesis plantea que el crecimiento y la reinversión podrán coexistir
-    con una conversión de caja relativamente estable; el dato disponible no permite
-    determinar el retorno incremental sobre el capital ni el efecto futuro del gasto
-    de inversión.
-  review_trigger: Dejar de creerla si dos publicaciones trimestrales consecutivas
-    muestran un margen de FCF TTM inferior a 20% y la empresa no atribuye la caída
-    a factores temporales cuantificados y reversibles.
+  rationale: La tesis disponible señala expansión reciente del flujo de caja libre
+    y margen bruto elevado, pero no cuantifica la conversión de caja, el gasto de
+    capital ni el efecto de la deuda. La hipótesis pone a prueba si la expansión del
+    negocio se convierte en caja después de inversiones.
+  review_trigger: Dejar de creerla cuando los resultados del ejercicio fiscal 2027
+    indiquen un margen de flujo de caja libre inferior al 15%, o flujo de caja libre
+    negativo; verificar a más tardar el 2028-02-15.
   secondary_hypotheses:
   - H1-OPP-MB-LLY
-  statement: 'La expansión del negocio no se traducirá en una erosión material de
-    la generación de caja: Eli Lilly mantendrá un margen de FCF TTM de al menos 20%
-    al 30 de septiembre de 2027.'
+  statement: La expansión de ingresos se traducirá en una generación de caja libre
+    material en 2027, pese a las necesidades de inversión y financiación.
   status: ACTIVE
   ticker: LLY
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total acumulada de LLY es igual o inferior a la del
-      índice S&P 500 Health Care durante el periodo definido.
+  - condition: La rentabilidad total de LLY menos la de XLV es inferior a 5 puntos
+      porcentuales durante el período definido.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: LLY supera al índice, pero por menos de 5 puntos porcentuales al cierre
-      del 20 de mayo de 2028.
+  - condition: No es posible verificar precios ajustados por dividendos para ambas
+      inversiones en las fechas de inicio y término.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total acumulada de LLY es igual o inferior a la del índice S&P
-    500 Health Care durante el periodo definido.
-  - LLY supera al índice, pero por menos de 5 puntos porcentuales al cierre del 20
-    de mayo de 2028.
-  horizon: largo
+  - La rentabilidad total de LLY menos la de XLV es inferior a 5 puntos porcentuales
+    durante el período definido.
+  - No es posible verificar precios ajustados por dividendos para ambas inversiones
+    en las fechas de inicio y término.
+  horizon: medio
   id: H3-OPP-MB-LLY
   opportunity_id: OPP-MB-LLY
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-05-20'
+    deadline: '2027-12-02'
     expected: 5.0
     met: null
-    metric: Rentabilidad total de LLY menos rentabilidad total del índice S&P 500
-      Health Care
-    prediction: Entre el cierre del 20 de noviembre de 2026 y el cierre del 20 de
-      mayo de 2028, la rentabilidad total de LLY, incluidos dividendos, superará en
-      al menos 5 puntos porcentuales la del índice S&P 500 Health Care.
-    unit: puntos porcentuales; mínimo
+    metric: Rentabilidad total relativa de LLY frente a XLV
+    prediction: La rentabilidad total de LLY entre 2026-12-02 y 2027-12-02 superará
+      en al menos 5 puntos porcentuales la del ETF Health Care Select Sector SPDR
+      (XLV), incluyendo dividendos y usando la misma convención de reinversión.
+    unit: puntos porcentuales mínimos
   priority: important
   probability: 0.5
-  rationale: 'La tesis plantea que el mercado podría no estar descontando plenamente
-    la duración del crecimiento, pero los datos disponibles no permiten determinar
-    si la valoración ya incorpora ese escenario. Esta hipótesis convierte esa posibilidad
-    en una prueba relativa de mercado: la acción debe superar un referente sectorial
-    en un plazo definido, sin asumir que la valoración actual está barata.'
-  review_trigger: Dejar de creerla si, al cierre del 20 de noviembre de 2027, LLY
-    acumula una rentabilidad total inferior a la del índice por 10 puntos porcentuales
-    o más y los informes publicados entretanto muestran que no se cumplen H1 o H2.
+  rationale: La expansión financiera y el elevado margen bruto ofrecen una base para
+    una expectativa de crecimiento, pero no se dispone de precio, valoración, expectativas
+    implícitas ni comparación con competidores. Por tanto, la hipótesis es una prueba
+    de rendimiento relativo, no una afirmación de que la acción esté infravalorada.
+  review_trigger: Dejar de creerla el 2027-12-02 si la rentabilidad total relativa
+    de LLY frente a XLV es inferior a 5 puntos porcentuales.
   secondary_hypotheses:
   - H1-OPP-MB-LLY
   - H2-OPP-MB-LLY
-  statement: Si el crecimiento de ingresos y la generación de caja se sostienen, la
-    acción de Eli Lilly obtendrá una rentabilidad total superior a la del índice S&P
-    500 Health Care durante los 18 meses posteriores a la fecha de corte.
+  statement: Desde la fecha de corte hasta el 2 de diciembre de 2027, las acciones
+    de LLY superarán la rentabilidad total del sector sanitario estadounidense, aunque
+    la evidencia disponible no permite determinar cuánto crecimiento descuenta la
+    cotización.
   status: ACTIVE
   ticker: LLY
   version: 1

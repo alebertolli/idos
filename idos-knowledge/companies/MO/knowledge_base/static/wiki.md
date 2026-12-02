@@ -1,141 +1,145 @@
 ## 1. Visión General de la Compañía
 
-**Altria Group, Inc. (MO)** es una compañía estadounidense que fabrica y comercializa productos de tabaco y nicotina. Sus productos incluyen cigarrillos —principalmente bajo la marca Marlboro—, cigarros grandes y tabaco para pipa Black & Mild, así como productos de nicotina sin humo. La información disponible describe una actividad centrada en Estados Unidos y una venta principalmente a través de distribuidores, cadenas y grandes organizaciones minoristas.
+**Altria Group, Inc. (MO)** fabrica y comercializa productos de tabaco y nicotina en Estados Unidos. Su cartera identificada incluye cigarrillos **Marlboro**, puros grandes y tabaco para pipa **Black & Mild**, productos de tabaco oral **Copenhagen** y **Skoal**, y las marcas **on!** y **NJOY ACE**. El material disponible no desglosa los ingresos por producto, marca o canal. [AOIF, fecha de corte no especificada en el contexto; DDD, datos financieros al 30-09-2026]
 
-El negocio combina marcas reconocidas y una red de distribución consolidada con exposición a una industria madura, sujeta a regulación e impuestos y a cambios en los hábitos de consumo. Las fuentes aportadas no detallan suficientemente el peso de cada categoría ni las operaciones de productos sin humo para evaluar su contribución relativa.
+La compañía vende a distribuidores, grandes organizaciones minoristas y cadenas de tiendas. Su cadena de valor incluye abastecimiento y procesamiento de materias primas, fabricación bajo marcas propias, distribución y cumplimiento regulatorio. El foco geográfico descrito en los análisis es Estados Unidos.
 
-**Nota de evidencia:** los datos financieros y de mercado incluidos abajo son los reportados en los contextos proporcionados. Algunas fechas son posteriores a la fecha actual de esta entrada; deben tratarse como datos prospectivos o sujetos a verificación, no como resultados históricos ya confirmados.
+MO opera en una industria madura, expuesta a la disminución del consumo de cigarrillos, los cambios de regulación y los impuestos. La evolución de productos orales y otras alternativas es relevante para evaluar la transición del negocio, pero la información disponible no demuestra que estas categorías ya compensen la presión sobre los productos combustibles.
+
+Entre las compañías relacionadas figura [[PM]], que opera en la industria del tabaco y la nicotina. Otras compañías de consumo de la lista de pares —como [[KO]], [[CL]] y [[KMB]]— pueden servir como referencias generales de marcas y distribución, pero no son equivalentes directos del negocio de MO.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-### Drivers de ingresos
+### Fuentes de ingresos y drivers
 
-- Volumen de unidades vendidas y evolución de la base de consumidores.
-- Precios, mezcla de productos y capacidad para trasladar costos.
-- Evolución de las categorías combustibles y sin humo.
+Los ingresos provienen de la venta de productos de tabaco y nicotina. Los principales factores que deben analizarse son:
 
-### Posición competitiva y moat
+- Volúmenes vendidos de productos combustibles y orales.
+- Precios y mezcla de productos.
+- Evolución de las marcas y canales de distribución.
+- Adopción y rentabilidad de productos alternativos, incluidos on! y NJOY ACE.
 
-El análisis aportado caracteriza a Altria como líder en su mercado y señala como fuentes de ventaja sus marcas reconocidas, escala de distribución, presencia en puntos de venta y hábitos de consumo establecidos. Estas características pueden favorecer la fidelidad y la disponibilidad de producto. Sin embargo, la evidencia recibida no cuantifica participación de mercado, retención de clientes ni retornos incrementales sobre capital; por ello, la amplitud y durabilidad económica del moat no quedan verificadas de forma independiente.
+El paquete de investigación no aporta series comparables de volúmenes, ventas o márgenes por producto y canal; por tanto, no permite atribuir el desempeño financiero a una categoría concreta.
 
-La industria del tabaco combustible es madura y afronta presión estructural por regulación, impuestos, cambios en preferencias y descenso del consumo de cigarrillos. No se aportan datos suficientes para medir el ritmo de sustitución entre categorías ni la capacidad de los productos sin humo para compensar la contracción del negocio combustible.
+### Moat y posición competitiva
 
-Las compañías proporcionadas como relacionadas por sector son [[ABEV]], [[CL]], [[COST]], [[DEO]], [[FMX]], [[KO]] y [[MDLZ]]. La información recibida no establece que todas sean competidores directos de Altria; la lista puede servir como universo de compañías de consumo para comparación, no como conjunto de pares homogéneos.
+AOIF califica la amplitud del moat como amplia y la posición competitiva como líder. Atribuye esa posición al reconocimiento de marcas —en particular Marlboro—, la escala de distribución, la presencia minorista y la fidelidad de clientes. Estas son evaluaciones del análisis AOIF; el material suministrado no incluye datos de cuotas de mercado o retención que permitan verificarlas de manera independiente.
+
+La fortaleza de marca y distribución puede respaldar precios y alcance comercial. Sin embargo, no elimina la exposición estructural de los productos combustibles a la caída de volúmenes, a la regulación, a los impuestos y a los cambios de consumo. La sostenibilidad del moat dependerá, entre otros factores, de la capacidad para mantener la rentabilidad del negocio tradicional y desarrollar alternativas.
 
 ## 3. Perfil Financiero
 
-| Métrica | Dato reportado | Período / fecha | Lectura y limitaciones |
-|---|---:|---|---|
-| Ingresos | USD 20.688 millones | FY2022 | Dato reportado en el análisis DDD. |
-| Ingresos | USD 20.139 millones | FY2025 | La comparación FY2022–FY2025 muestra ingresos casi estables; no demuestra crecimiento rápido. Fuente: [StockAnalysis, financieros de MO](https://stockanalysis.com/stocks/mo/financials/). |
-| Crecimiento de ingresos | 2,32% | Período no especificado en el input AOIF | No se aporta definición ni período de medición; no debe confundirse con una tasa de crecimiento anual compuesta de FY2022 a FY2025. |
-| Margen operativo | 61,24% | Período no especificado en el input AOIF | Indicador proporcionado por AOIF; faltan fecha y metodología. |
-| ROIC | 37,38% | Período no especificado en el input AOIF | Indicador proporcionado por AOIF; faltan fecha, metodología y serie histórica para evaluar persistencia. |
-| Margen bruto | 72,43% | TTM al 2026-09-30 | Fecha futura respecto a la fecha actual; requiere verificación. Fuente: [StockAnalysis, financieros de MO](https://stockanalysis.com/stocks/mo/financials/). |
-| Flujo de caja libre (FCF) | USD 9.071 millones | TTM al 2026-09-30 | Fecha futura respecto a la fecha actual; requiere verificación. La cifra no acredita por sí sola retornos atractivos sobre capital. Fuente: [StockAnalysis, financieros de MO](https://stockanalysis.com/stocks/mo/financials/). |
-| Current ratio | 0,58x | Al 2026-09-30 | No cruza el umbral de alerta configurado de 0,5x; la fecha requiere verificación. Fuente: [StockAnalysis, estadísticas de MO](https://stockanalysis.com/stocks/MO/statistics/). |
-| Deuda neta / EBITDA | 1,661x | Datos reportados al 2026-09-30 | No cruza el umbral configurado de 4,0x; la fecha requiere verificación. |
-| PER | 15,49x | Sin fecha indicada | Dato AOIF; precio de referencia y metodología no especificados. |
-| EV/EBITDA | 11,32x | Sin fecha indicada | Dato AOIF; precio de referencia y metodología no especificados. |
-| FCF yield | 0 | Sin fecha indicada | El propio análisis AOIF advierte que el dato no puede validarse ni interpretarse como rendimiento económico. |
+Las cifras siguientes son las reportadas en los análisis de entrada. No se proporcionan estados financieros ni referencias de fuente primaria para reconciliarlas; los períodos indicados deben conservarse al comparar o actualizar las métricas.
 
-**Lectura financiera:** la información apunta a márgenes elevados y a generación de caja positiva, pero no ofrece una serie comparable de FCF, conversión de beneficios en caja ni reinversión por línea de producto. El análisis DDD no pudo calcular crecimiento de ingresos compuesto a tres años ni crecimiento del FCF porque no se identificaron referencias explícitas para los inputs. No deben inferirse retornos futuros a partir de un único dato de caja.
+| Métrica | Valor reportado | Período / fecha | Contexto y limitaciones |
+|---|---:|---|---|
+| Margen bruto TTM | 72,43% | 30-09-2026 | DDD; métrica de rentabilidad reportada |
+| Flujo de caja libre (FCF) TTM | USD 9.071 millones | 30-09-2026 | DDD; no se aporta desglose ni conciliación |
+| Crecimiento de ingresos | 2,32% | Sin período especificado | AOIF; base de cálculo no indicada |
+| Margen operativo | 61,24% | Sin período especificado | AOIF; base de cálculo no indicada |
+| ROIC | 36,59% | Sin período especificado | AOIF; metodología y período no indicados |
+| PER | 15,63x | Sin fecha especificada | AOIF |
+| EV/EBITDA | 11,44x | Sin fecha especificada | AOIF |
+| Rentabilidad de FCF | 0% | Sin fecha especificada | AOIF; el análisis indica que no contaba con cifras para calcular la conversión del FCF |
+| Razón corriente | 0,58x | 30-09-2026 | DDD; supera el umbral de alerta configurado de 0,5x |
+| Cobertura de intereses | 0x | 30-09-2026 | DDD; dato bajo el umbral de 2x, pero requiere validación: no se proporciona el gasto por intereses |
+
+AOIF describe la tendencia financiera como estable, pero señala que no cuenta con cifras de FCF ni de conversión suficientes para calcular esa conversión. DDD informa un FCF TTM de USD 9.071 millones, aunque advierte que la caja y el FCF reportados son compatibles con generación actual de caja y **no prueban crecimiento de la renta**. No se debe interpretar la falta de cálculo de AOIF como evidencia de que el FCF sea cero.
+
+Los cálculos de crecimiento de ingresos a tres años y de crecimiento del FCF figuran como no disponibles: el análisis DDD los descartó porque no identificó referencias explícitas para los datos de entrada. Tampoco hay información suficiente sobre deuda, vencimientos, efectivo, gasto por intereses, dividendos, recompras o reinversión para caracterizar la estructura de capital y la asignación de caja con rigor.
 
 ## 4. Management y Gobierno Corporativo
 
-La evaluación AOIF califica la calidad de la dirección como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **moderado**. El análisis señala que la compañía mantiene una política de retornos al accionista y ha buscado ampliar su presencia en categorías sin humo.
+AOIF evalúa la calidad del management como buena, la asignación de capital como neutral y el alineamiento de insiders como moderado. El paquete no identifica directivos, remuneraciones, tenencia accionaria de insiders, composición del board, independencia de sus miembros ni historial detallado de decisiones de capital. Estas evaluaciones deben considerarse como juicios del análisis AOIF y no como hechos verificados con documentación corporativa en el material disponible.
 
-No se proporcionaron datos concretos sobre:
-
-- composición, independencia, experiencia o renovación del board;
-- participaciones de insiders y evolución de su propiedad;
-- estructura de remuneración e incentivos ejecutivos;
-- desempeño de inversiones o adquisiciones por categoría;
-- asignación entre dividendos, recompras, inversión operativa y reducción de deuda.
-
-Por tanto, no es posible evaluar con rigor la alineación económica de la dirección ni la efectividad de la supervisión del board.
+Para una evaluación de gobierno corporativo se requiere revisar, entre otros elementos, la remuneración vinculada a resultados, la evolución de la propiedad de insiders, las prioridades entre dividendos, deuda e inversión y la supervisión de riesgos regulatorios y de producto.
 
 ## 5. Tesis de Inversión
 
-### Caso alcista
+La tesis por investigar es si la generación de caja del negocio combustible puede sostener retornos a los accionistas y financiar una transición rentable hacia productos orales y otras alternativas.
 
-- **Marcas y distribución:** las marcas reconocidas, la escala comercial y la presencia en puntos de venta pueden respaldar la posición competitiva y la capacidad de fijación de precios.
-- **Rentabilidad observada en los indicadores aportados:** AOIF reporta un margen operativo de 61,24% y ROIC de 37,38%, aunque no especifica período ni metodología.
-- **Generación de caja:** DDD reporta FCF de USD 9.071 millones TTM al 2026-09-30. Es una señal potencialmente favorable, pero corresponde a una fecha futura respecto a la fecha actual y debe verificarse.
-- **Defensa de márgenes:** el margen bruto reportado de 72,43% TTM al 2026-09-30 podría ser relevante para evaluar precios y costos, sujeto a verificación temporal.
-- **Balance:** la deuda neta/EBITDA de 1,661x reportada y el current ratio de 0,58x no cruzan los umbrales de alerta definidos en el paquete; las fechas y los datos subyacentes requieren comprobación.
+### Elementos favorables observados
 
-En conjunto, la posible tesis alcista depende de que Altria mantenga su capacidad de generar caja y sostenga márgenes mientras gestiona la transición entre categorías. La evidencia recibida **no corrobora un perfil de crecimiento multibagger** ni permite concluir que la valoración sea atractiva.
+- El análisis AOIF describe marcas reconocidas, escala de distribución, presencia minorista y fidelidad de clientes como fuentes de ventaja competitiva.
+- El margen bruto TTM reportado fue 72,43% y el FCF TTM fue USD 9.071 millones al 30-09-2026. Son cifras de generación y rentabilidad reportadas, pero no demuestran por sí mismas crecimiento ni durabilidad.
+- AOIF reporta un margen operativo de 61,24% y un ROIC de 36,59%; el período y la metodología no están especificados en el material recibido.
+- La existencia de productos orales y alternativos —incluidos on! y NJOY ACE— ofrece una posible vía de desarrollo, pero la información disponible no permite confirmar su crecimiento, cuota o rentabilidad.
+
+El precio observado fue de **USD 75,80 al 01-12-2026**. DDD reporta que la cotización aumentó **28,17% en los 12 meses terminados en esa fecha**, según yfinance. Ese rendimiento describe momentum pasado y no valida una infravaloración ni un valor intrínseco.
 
 ## 6. Riesgos y Contra-Tesis
 
-### Riesgos clave
+### Caso bajista y riesgos principales
 
-1. **Descenso secular de cigarrillos:** la caída de volúmenes en el principal negocio combustible puede limitar o revertir el efecto de precios y mezcla.
-2. **Regulación, impuestos y litigios:** el análisis AOIF identifica como riesgos de probabilidad e impacto altos el endurecimiento regulatorio, las restricciones de comercialización, los cambios tributarios y los litigios relacionados con productos.
-3. **Crecimiento orgánico no demostrado:** los ingresos reportados fueron USD 20.688 millones en FY2022 y USD 20.139 millones en FY2025. Esta trayectoria no evidencia crecimiento rápido. Fuente: [StockAnalysis, financieros de MO](https://stockanalysis.com/stocks/mo/financials/).
-4. **Sustitución entre categorías:** el paquete no cuantifica volúmenes, participación, penetración ni tamaño de mercado por categoría; no permite determinar si las categorías sin humo compensan la contracción de las combustibles.
-5. **Erosión de márgenes o caja:** la fortaleza de la generación de FCF depende de que sea sostenible y comparable en períodos posteriores, algo que no queda demostrado con las cifras disponibles.
-6. **Riesgo de liquidez:** el current ratio reportado es 0,58x, relativamente ajustado, aunque no cruza el umbral de alerta configurado. La cifra requiere confirmación por fecha y fuente.
+- **Descenso de productos combustibles:** AOIF identifica una presión estructural sobre los volúmenes de cigarrillos. Una caída prolongada podría reducir la generación de caja, incluso si los precios o la mezcla compensan parte del impacto.
+- **Regulación, impuestos y litigios:** AOIF considera altos tanto el impacto como la probabilidad de restricciones regulatorias, impuestos, litigios o cambios en las reglas de comercialización de tabaco y nicotina.
+- **Transición no demostrada:** DDD señala que el paquete no contiene ventas, cuotas, penetración ni economía unitaria de productos orales y NJOY ACE. No está demostrado que estas categorías puedan compensar el deterioro de productos combustibles.
+- **Deterioro de la caja:** una caída sostenida del FCF en períodos comparables, sin explicación verificable, debilitaría la tesis de retornos sostenibles.
+- **Liquidez y cobertura:** la razón corriente reportada fue 0,58x. La cobertura de intereses reportada fue 0x, pero el dato requiere validación porque no se incluye el gasto por intereses.
+- **Riesgo de valoración:** el consenso de precio objetivo reportado es inferior a la cotización observada y el rango es amplio; no hay información suficiente para determinar si el precio refleja adecuadamente los riesgos.
 
 ### Falsadores de la tesis
 
-- Ingresos o FCF comparables muestran deterioro persistente frente a los períodos reportados.
-- Información corporativa posterior evidencia erosión sostenida de márgenes o de la capacidad de generar caja.
-- Datos por categoría muestran contracción persistente de volúmenes o pérdida de participación que los precios y la mezcla no compensan.
-- La transición hacia productos sin humo no produce una contribución económica suficiente para contrarrestar el deterioro del negocio combustible.
+1. Caída sostenida del FCF en períodos comparables que no pueda explicarse con datos verificables.
+2. Evidencia de que los productos orales no generan crecimiento rentable o no compensan el deterioro de productos combustibles.
+3. Deterioro persistente de volúmenes, márgenes o mezcla sin una respuesta compensatoria en precios o nuevos productos.
 
 ## 7. Catalizadores y Timeline
 
-| Evento o catalizador | Fecha esperada | Impacto potencial | Estado de la evidencia |
+| Catalizador o hito | Fecha esperada | Qué observar | Impacto potencial |
 |---|---|---|---|
-| Sostener la generación de FCF | Sin fecha específica; seguimiento en próximos reportes comparables | Una evolución estable reforzaría la hipótesis de resiliencia financiera; un deterioro persistente la debilitaría. | DDD propone vigilar el FCF, pero no identifica un evento corporativo fechado. El dato TTM al 2026-09-30 requiere verificación. Fuente: [StockAnalysis, financieros de MO](https://stockanalysis.com/stocks/mo/financials/). |
-| Defender márgenes | Sin fecha específica; seguimiento en próximos reportes comparables | La estabilidad de márgenes sería consistente con capacidad de precios; la erosión sostenida sería un falsador. | DDD reporta margen bruto de 72,43% TTM al 2026-09-30, fecha futura respecto a la actual y pendiente de verificar. Misma fuente. |
-| Evolución de volúmenes, precios y participación por categoría | Sin fecha específica | Permitiría valorar la compensación entre el descenso de combustibles y el desarrollo de productos sin humo. | Pregunta abierta; no hay cifras desglosadas en los inputs. |
-| Cambios regulatorios, fiscales o de comercialización | Sin fecha específica | Podrían afectar volúmenes, costos, disponibilidad y economía de las categorías. | Riesgo identificado por AOIF; no se aporta calendario de eventos. |
+| Nuevos datos de ventas, volúmenes y márgenes por marca | En próximos reportes; fecha no especificada | Resultados comparables de productos combustibles y orales, incluidos on! y NJOY ACE | Permitirían verificar si la transición agrega crecimiento y rentabilidad |
+| Evolución del FCF frente al beneficio neto | En próximos períodos reportados; fecha no especificada | FCF y beneficio neto en períodos comparables, además del uso de caja | Ayudaría a evaluar conversión de ganancias, capacidad de distribución y sostenibilidad de retornos |
+| Actualización de volúmenes, precios y mezcla del negocio combustible | En próximos reportes; fecha no especificada | Tendencias por producto y canal | Podría confirmar o agravar el riesgo de descenso estructural |
+| Cambios en regulación, fiscalidad o litigios | No especificada | Nuevas restricciones o cambios en las reglas de comercialización | Podrían afectar volúmenes, costos y condiciones de venta |
 
-DDD indica que la evidencia disponible no identifica un catalizador corporativo fechado que permita sustentar un cambio de expectativas.
+Estos son hitos de investigación y seguimiento, no anuncios corporativos con fechas confirmadas. DDD plantea como catalizador que los datos futuros de ventas, flujo de caja y adopción de productos orales modifiquen la lectura de la compañía.
 
 ## 8. Marco de Valoración
 
-No se puede establecer un valor intrínseco defendible con los datos recibidos. AOIF califica el margen de seguridad como **insuficiente** y señala que faltan un precio de referencia, una serie de FCF y datos de deuda para estimar el valor intrínseco con rigor.
+No hay base suficiente en el material disponible para concluir que MO esté infravalorada o sobrevalorada. DDD considera no validada la conclusión de error de valoración: el rango de analistas no sustituye un método de valoración ni aporta los supuestos necesarios para estimar valor intrínseco.
 
-### Enfoques apropiados para una investigación posterior
+### Anclas disponibles
 
-- **DCF sobre FCF normalizado:** requiere FCF histórico comparable, desglose de inversión, impuestos, capital de trabajo y supuestos explícitos sobre volúmenes, precios y mezcla.
-- **Valoración por segmentos:** permitiría modelar por separado productos combustibles y sin humo, siempre que se obtengan ingresos, márgenes, volúmenes y reinversión por categoría.
-- **Múltiplos comparables:** PER y EV/EBITDA pueden servir como referencias, pero los valores aportados (15,49x y 11,32x) carecen de fecha, precio de referencia y metodología especificadas.
-- **Rendimiento de caja y retornos al accionista:** el FCF yield informado como cero no es validable según AOIF y no debe usarse como rendimiento económico.
+- Cotización observada: **USD 75,80 al 01-12-2026**.
+- Consenso de precio objetivo reportado: **USD 73,57 al 01-12-2026**.
+- Escenario de referencia bajista: **USD 59 al 02-12-2027**, anclado al extremo inferior del rango de objetivos de analistas.
+- Escenario de referencia alcista: **USD 85 al 02-12-2027**, anclado al extremo superior del rango.
+- AOIF reporta un PER de 15,63x y EV/EBITDA de 11,44x, sin fecha especificada.
+- AOIF no pudo determinar valor intrínseco por falta de una estimación de FCF normalizado, crecimiento de largo plazo y datos de deuda.
 
-### Referencias de escenarios aportadas
+Los valores de USD 59 y USD 85 son anclas derivadas del rango de objetivos de analistas, no precios objetivo calculados mediante una valoración independiente. La media del consenso reportada queda por debajo de la cotización observada, pero el paquete no permite concluir que exista un error de valoración.
 
-Los precios objetivo siguientes son anclas del rango de objetivos de analistas, no valoraciones intrínsecas propias. El horizonte indicado es el 2027-11-20 y las cifras requieren verificación temporal.
+### Metodología apropiada para una valoración posterior
 
-| Escenario | Precio objetivo | Interpretación |
-|---|---:|---|
-| Bajista | USD 59 | Ancla baja observada del rango de objetivos de analistas; no constituye una valoración independiente. |
-| Alcista | USD 85 | Ancla alta observada del rango de objetivos de analistas; no constituye una valoración independiente. |
+Una evaluación más completa debería usar un modelo de flujos de caja descontados con FCF normalizado, complementado por múltiplos comparables y escenarios separados para productos combustibles y orales. Los supuestos críticos serían:
 
-DDD informa un precio observado de USD 78,03 al 2026-10-30 y un consenso de precio objetivo de USD 73,45 al 2026-11-20. Ambas fechas son posteriores a la fecha actual de esta entrada y requieren verificación antes de emplearse en una decisión de inversión. El momentum de precio a 12 meses indicado fue 38,4001% hasta el 2026-10-30; el análisis no lo considera evidencia suficiente de crecimiento fundamental ni de un error de valoración.
+- Evolución de volúmenes, precios y mezcla en productos combustibles.
+- Crecimiento, margen y economía unitaria de productos orales y alternativos.
+- Impuestos, costos regulatorios y necesidades de inversión.
+- Deuda neta, gasto por intereses y costo de capital.
+- Proporción del FCF destinada a dividendos, recompras, reinversión o reducción de deuda.
+
+Sin esos datos no es posible construir una sensibilidad cuantitativa fiable.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cómo evolucionan los volúmenes, precios, mezcla y participación de mercado en cada categoría?
-2. ¿Cuál es la penetración, el tamaño de mercado y la economía unitaria de los productos sin humo?
-3. ¿En qué medida el crecimiento de precios compensa la caída de volúmenes en cigarrillos?
-4. ¿Cuál es la evolución del FCF en períodos comparables y qué proporción de los beneficios se convierte en caja?
-5. ¿Qué retornos incrementales sobre capital y necesidades de reinversión tiene cada línea de producto?
-6. ¿Qué supuestos y períodos corresponden a las métricas AOIF de crecimiento de ingresos, margen operativo, ROIC, PER y EV/EBITDA?
-7. ¿Cuál es la composición de la deuda, el calendario de vencimientos y la política de asignación de capital?
-8. ¿Qué inversiones, adquisiciones o iniciativas de transición hacia categorías sin humo se han realizado y cuáles son sus resultados?
-9. ¿Cuáles son las políticas, propuestas o litigios regulatorios con calendario identificable y qué exposición económica tendría cada uno?
-10. ¿Qué información verificable existe sobre incentivos ejecutivos, propiedad de insiders y composición del board?
-11. ¿Qué datos financieros corresponden realmente a fechas posteriores a la fecha actual y deben excluirse o verificarse antes de actualizar la tesis?
+1. ¿Cómo evolucionan ingresos, volúmenes, precios y márgenes por producto y canal?
+2. ¿Qué parte del desempeño financiero procede de productos combustibles frente a productos orales y otras alternativas?
+3. ¿Qué ventas, cuota, penetración y economía unitaria tienen on! y NJOY ACE?
+4. ¿Cuál es el ROIC con período y metodología verificables, y qué proporción del FCF se reinvierte, distribuye o destina a reducir deuda?
+5. ¿Cómo se concilian el FCF TTM de USD 9.071 millones reportado por DDD y la ausencia de cifras suficientes para calcular conversión señalada por AOIF?
+6. ¿Cuál es el gasto por intereses y cómo debe interpretarse la cobertura reportada de 0x?
+7. ¿Qué deuda, vencimientos y otros compromisos financieros forman parte de la estructura de capital?
+8. ¿Qué evidencia respalda la evaluación de calidad del management, asignación de capital y alineamiento de insiders?
+9. ¿Cuáles son los supuestos detrás del consenso de precio objetivo y de su rango?
+10. ¿Qué reportes próximos permitirán confirmar o refutar que los productos orales compensan el descenso del negocio combustible?
 
-**Conclusión provisional:** la evidencia aportada apunta a un negocio maduro con marcas y distribución sólidas e indicadores de rentabilidad elevados, pero no demuestra crecimiento orgánico rápido ni valida un error de valoración. La investigación debe priorizar datos por categoría, series comparables de FCF y métricas verificables de reinversión y retornos sobre capital.
+**Estado general:** research requerido. La investigación identifica rentabilidad y generación de caja reportadas, además de marcas y distribución como posibles ventajas. No valida todavía la durabilidad de esas ventajas, el crecimiento rentable de productos alternativos ni un valor intrínseco para MO.
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[ABEV|Ambev S.A.]], [[CL|Colgate-Palmolive Company]], [[COST|Costco Wholesale Corporation]], [[DEO|Diageo plc]], [[FMX|Fomento Económico Mexicano, S.A.B. de C.V.]], [[KO|The Coca-Cola Company]], [[MDLZ|Mondelez International, Inc.]]
+- **Same Sector**: [[ABEV|Ambev S.A.]], [[CL|Colgate-Palmolive Company]], [[COST|Costco Wholesale Corporation]], [[DEO|Diageo plc]], [[FMX|Fomento Económico Mexicano, S.A.B. de C.V.]], [[KMB|Kimberly-Clark Corporation]], [[KO|The Coca-Cola Company]], [[MDLZ|Mondelez International, Inc.]], [[PM|Philip Morris International Inc.]], [[SYY|Sysco Corporation]], [[TGT|Target Corporation]], [[WMT|Walmart Inc.]]
+- **Same Industry**: [[PM|Philip Morris International Inc.]]

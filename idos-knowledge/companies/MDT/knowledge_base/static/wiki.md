@@ -1,119 +1,126 @@
 ## 1. Visión General de la Compañía
 
-Medtronic plc ([[MDT]]) es una compañía global de tecnología médica que diseña, fabrica y comercializa dispositivos, implantes, consumibles y soluciones para diagnóstico y tratamiento. Sus clientes incluyen hospitales y sistemas de salud, médicos, cirujanos y otros profesionales clínicos. Su cadena de valor comprende investigación y desarrollo, diseño, ensayos y validación clínica, fabricación, control de calidad y cumplimiento regulatorio.
+Medtronic plc ([[MDT]]) es una compañía global de tecnología médica que diseña, fabrica y comercializa dispositivos médicos, implantes, terapias y soluciones de monitorización. Su cadena de valor comprende investigación y desarrollo, diseño y validación clínica, fabricación y comercialización.
 
-La cartera incluye dispositivos de ritmo cardíaco, desfibriladores, productos de ablación y monitorización cardíaca, además de válvulas cardíacas, endoprótesis, productos de intervención vascular y sistemas ECMO. La información disponible describe una operación de varios segmentos, pero no aporta una desagregación verificable por segmento o geografía.
+La cartera incluye dispositivos cardiovasculares, como marcapasos, desfibriladores, productos de ablación, válvulas, stents y sistemas; y productos de neurociencia, como dispositivos para columna, neuromodulación e infusión de fármacos. La información disponible también identifica los segmentos Cardiovascular y Neuroscience, pero no aporta una descripción completa de la composición y el desempeño de todos los segmentos.
 
-Pertenece al sector de dispositivos y tecnología médica. Comparte dinámicas sectoriales —como innovación, regulación y demanda de atención sanitaria— con compañías relacionadas como [[ABT]], [[JNJ]] y [[DHR]], entre otras.
+Sus clientes incluyen hospitales, sistemas de salud, médicos, cirujanos y otros profesionales clínicos. El negocio opera en una industria regulada, de alta exigencia clínica y con innovación continua; la demanda está vinculada, entre otros factores, a enfermedades crónicas y a la adopción de terapias médicas.
+
+Entre las compañías del mismo sector que pueden servir como referencias de contexto figuran [[ABT]], [[JNJ]], [[DHR]] y [[CAH]]. Las fuentes aportadas no contienen una comparación directa de desempeño con estas compañías.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-Medtronic genera ingresos mediante la comercialización de dispositivos y terapias para sistemas de salud y profesionales clínicos. Los principales factores que pueden impulsar los ingresos incluyen la adopción de productos, la innovación, la expansión de indicaciones y la demanda asociada al envejecimiento poblacional y a enfermedades crónicas. La evidencia disponible no permite cuantificar la contribución de estos factores ni el crecimiento orgánico por producto, segmento o región.
+### Drivers de ingresos
 
-El análisis de investigación caracteriza la posición competitiva como líder y el moat como amplio, atribuyéndolos a escala global, cartera diversificada, propiedad intelectual, experiencia clínica y relaciones con profesionales y sistemas de salud. Estas son evaluaciones cualitativas; los datos proporcionados no incluyen métricas que permitan verificar la fortaleza, duración o rendimiento económico de esas ventajas.
+Los ingresos dependen de la comercialización y adopción de dispositivos, implantes y terapias en hospitales y otros entornos clínicos. Entre los factores que podrían influir en el desempeño están el volumen de procedimientos, la adopción de nuevas tecnologías, el precio, la mezcla de productos y la evolución de cada segmento. El paquete no desglosa cuánto aporta cada factor ni ofrece crecimiento por segmento.
 
-La competencia y la innovación pueden reducir la participación de mercado o acelerar la obsolescencia de productos. Entre las compañías del sector con dinámicas comparables se encuentran [[ABT]], [[JNJ]] y [[DHR]].
+La investigación, el desarrollo, la validación de dispositivos y la evidencia clínica son componentes relevantes del modelo. La escala de fabricación y las relaciones con hospitales y profesionales pueden ser ventajas potenciales, pero los materiales disponibles no cuantifican su efecto sobre cuota de mercado, precios o retornos.
+
+### Moat y dinámica competitiva
+
+El análisis AOIF clasifica la amplitud del moat como **amplia** y la posición competitiva como **líder**. Señala como posibles fuentes de ventaja la escala, las relaciones con hospitales y profesionales, la evidencia clínica y las autorizaciones regulatorias. Estas valoraciones son conclusiones del análisis aportado; no vienen acompañadas de datos de cuota, retención de clientes o rentabilidad por producto que permitan verificarlas de forma independiente.
+
+La industria exige innovación continua y compite mediante tecnología, desempeño clínico, seguridad y acceso a clientes institucionales. Entre las referencias sectoriales para futuras comparaciones figuran [[ABT]], [[JNJ]], [[DHR]], [[BMY]] y [[GILD]]; no se proporcionan datos comparativos suficientes para establecer ventajas relativas frente a ellas.
 
 ## 3. Perfil Financiero
 
-Las cifras siguientes se reproducen según las series y periodos indicados en los inputs. No se proporcionaron definiciones completas, unidades de todos los campos ni conciliaciones entre fuentes; por ello, las métricas no deben tratarse como una serie homogénea sin validación adicional.
+Las métricas disponibles corresponden a fechas y definiciones distintas. Deben verificarse antes de compararlas o incorporarlas a un modelo.
 
-| Métrica | Valor reportado | Periodo / referencia | Fuente y limitaciones |
+| Métrica | Valor reportado | Fecha / periodo | Fuente o limitación |
 |---|---:|---|---|
-| Crecimiento de ingresos | 9,77% | Periodo no especificado en el resumen de AOIF | AOIF; falta definición del periodo y de la metodología. |
-| Margen operativo | 20,05% | Periodo no especificado en el resumen de AOIF | AOIF; no se aporta desglose por segmento. |
-| ROIC | 8,57% | Periodo no especificado en el resumen de AOIF | AOIF; no se detallan cálculo ni inputs. |
-| Margen bruto | 65,27% | TTM al 2026-07-31 | [Stock Analysis, financials](https://stockanalysis.com/stocks/mdt/financials/). |
-| Flujo de caja libre (FCF) | 5.426 | FY 2026 | [Stock Analysis, financials](https://stockanalysis.com/stocks/mdt/financials/); unidades según la serie de la fuente. |
-| Flujo de caja libre (FCF) | 5.185 | FY 2025 | [Stock Analysis, financials](https://stockanalysis.com/stocks/mdt/financials/); unidades según la serie de la fuente. |
-| Flujo de caja libre (FCF) | 6.132 | TTM al 2026-07-31 | [Stock Analysis, financials](https://stockanalysis.com/stocks/mdt/financials/); unidades según la serie de la fuente. |
-| Net cash reportado | -19.171 | Current al 2026-07-31 | [Stock Analysis, financials](https://stockanalysis.com/stocks/mdt/financials/); la convención y las unidades deben confirmarse. |
-| Current ratio | 2,07x | TTM al 2026-07-31 | [Stock Analysis, statistics](https://stockanalysis.com/stocks/MDT/statistics/); no cruza el umbral de alerta configurado de menos de 0,5x. |
+| Ingresos TTM | 37.945 | TTM al 2026-10-30 | [StockAnalysis](https://stockanalysis.com/stocks/mdt/financials/) |
+| Flujo de caja libre (FCF) TTM | 7.006 | TTM al 2026-10-30 | [StockAnalysis](https://stockanalysis.com/stocks/mdt/financials/) |
+| Margen bruto | 65,06% | TTM al 2026-10-30 | [StockAnalysis](https://stockanalysis.com/stocks/mdt/financials/) |
+| Margen bruto | 65,98% | FY 2023 | [StockAnalysis](https://stockanalysis.com/stocks/mdt/financials/) |
+| Crecimiento de ingresos | 9,17% | Periodo no especificado en el input AOIF | Comparabilidad y definición pendientes |
+| Margen operativo | 20,05% | Periodo no especificado en el input AOIF | Comparabilidad pendiente |
+| ROIC | 8,76% | Periodo no especificado en el input AOIF | Comparabilidad y metodología pendientes |
+| Current ratio | 2,07 | Al 2026-10-30 | Observación reportada; el umbral de alerta indicado era inferior a 0,5 |
+| Efectivo neto reportado | -19.171 | Al 2026-10-30 | [StockAnalysis](https://stockanalysis.com/stocks/mdt/financials/); el paquete no detalla los componentes |
+| PER | 17,93 | Sin fecha de referencia verificable en el input AOIF | No usar como múltiplo actual sin validar |
+| EV/EBITDA | 12,52 | Sin fecha de referencia verificable en el input AOIF | No usar como múltiplo actual sin validar |
+| FCF yield | 0 | Sin fecha de referencia verificable | No se aportan inputs verificables para interpretarlo |
 
-La serie disponible muestra un FCF FY 2026 superior al de FY 2025, pero no basta para establecer una tendencia duradera ni para evaluar la conversión de beneficios a caja. La variación del FCF entre FY 2023 y FY 2026 fue señalada como un área de atención; no se proporcionaron todos los valores ni los factores que la explican.
+El paquete informa ingresos de FY 2024 de 32.364 y de 37.945 en TTM al 2026-10-30, pero no permite calcular un CAGR comparable de tres años: falta un punto fechado de FY 2023 en la serie utilizada y el periodo TTM no equivale a un ejercicio fiscal completo. Tampoco se pudo calcular el crecimiento del FCF con referencias de evidencia verificables.
 
-El análisis AOIF reporta PER de 24,98x, EV/EBITDA de 13,7x y FCF yield de 0. No se incluye fecha, metodología o detalle suficiente para reconciliar estas cifras con otras observaciones financieras. La dilución interanual no está disponible por falta de acciones comparables de un periodo anterior. Tampoco se pudo calcular el CAGR de ingresos a tres años: falta una fila de ingresos FY 2023 en la serie disponible.
+El margen bruto reportado bajó de 65,98% en FY 2023 a 65,06% TTM al 2026-10-30. Esto apunta a una disminución en los periodos disponibles, aunque no basta para determinar su causa ni su persistencia.
+
+El efectivo neto negativo reportado sugiere una posición de deuda neta según la métrica de la fuente, pero no se proporcionan los componentes ni los datos necesarios para reconstruir el cálculo o evaluar vencimientos y coste financiero. La historia de acciones disponible es insuficiente para evaluar dilución interanual.
 
 ## 4. Management y Gobierno Corporativo
 
-La evaluación AOIF califica la calidad del management como buena, la asignación de capital como neutral y el alineamiento de insiders como débil. Son valoraciones cualitativas; no se proporcionaron datos de remuneración, compras o ventas de insiders, tenencia accionarial ni decisiones concretas de asignación de capital que permitan verificarlas.
+La evaluación AOIF califica la calidad del management como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **débil**. El paquete no aporta nombres, historial de ejecución, remuneración, propiedad accionaria de directivos ni composición del consejo.
 
-No hay información disponible sobre la composición, independencia, experiencia o comités del board. Por tanto, no es posible hacer una evaluación fundamentada de la estructura de gobierno corporativo.
+Por tanto, estas calificaciones deben tratarse como evaluaciones preliminares, no como conclusiones verificadas. Para evaluar gobierno corporativo sería necesario revisar la composición e independencia del board, los incentivos de largo plazo, la propiedad de insiders y el historial de decisiones de asignación de capital.
 
 ## 5. Tesis de Inversión
 
-**Tesis preliminar, pendiente de validación:** Medtronic podría beneficiarse de una cartera diversificada de dispositivos y terapias, escala global, experiencia clínica y relaciones con profesionales y sistemas de salud. La investigación describe la compañía como líder de su industria y atribuye un moat amplio a esos factores, aunque no aporta métricas para cuantificar su impacto económico.
+La hipótesis alcista es que la escala, la cartera diversificada de dispositivos y terapias y las relaciones con hospitales y profesionales podrían favorecer una posición competitiva duradera en una industria regulada. El análisis AOIF identifica posibles ventajas derivadas de la evidencia clínica, las autorizaciones y la amplitud de la oferta, aunque no presenta métricas de cuota o retornos por segmento para validarlas.
 
-El FCF reportado aumentó de 5.185 en FY 2025 a 5.426 en FY 2026, según la serie de [Stock Analysis](https://stockanalysis.com/stocks/mdt/financials/). Además, la fuente reporta un margen bruto TTM de 65,27% al 2026-07-31. Estas cifras son señales financieras descriptivas, no evidencia suficiente por sí sola de crecimiento sostenible, calidad del negocio o atractivo de la acción.
+La capacidad de generación de caja merece seguimiento: Medtronic reportó ingresos TTM de 37.945 y FCF TTM de 7.006 al 2026-10-30 ([StockAnalysis](https://stockanalysis.com/stocks/mdt/financials/)). Estos datos muestran generación de FCF en el periodo reportado, pero por sí solos no permiten concluir cuál será su crecimiento futuro ni cómo se asignará el efectivo. El destino de la caja —reinversión, reducción de deuda, adquisiciones u otras distribuciones— no queda identificado en el paquete.
 
-La investigación AOIF reporta un margen operativo de 20,05% y ROIC de 8,57%, aunque no especifica periodos ni metodología. Su validación y evolución en varios ejercicios serían necesarias para evaluar rentabilidad y reinversión.
-
-La tesis podría fortalecerse si los próximos resultados confirman crecimiento orgánico, márgenes sostenibles y conversión consistente de beneficios en FCF. La evidencia disponible no permite concluir que la acción esté infravalorada.
+Una tesis favorable requeriría confirmar que los ingresos y el FCF se sostienen o crecen, que los márgenes no sufren una erosión persistente y que los productos mantienen aceptación clínica y competitiva. No se valida un error de valoración con la evidencia disponible.
 
 ## 6. Riesgos y Contra-Tesis
 
-- **Regulación, seguridad y responsabilidad de producto:** fallos, retiradas, litigios o resultados clínicos adversos podrían afectar la confianza y generar costes. AOIF califica el impacto como alto y la probabilidad como media.
-- **Competencia y obsolescencia:** la innovación de competidores podría reducir la participación de mercado o acelerar el reemplazo de productos. AOIF califica el impacto como alto y la probabilidad como media. El riesgo es comparable, aunque no necesariamente idéntico, al de otras compañías de tecnología médica como [[ABT]] y [[JNJ]].
-- **Deuda y estructura de capital:** la fuente reporta net cash de -19.171 al 2026-07-31. La convención, las unidades y la relación con EBITDA no están validadas en los inputs; por ello, no se puede establecer una medida fiable de apalancamiento neto.
-- **Sostenibilidad del FCF:** el FCF depende del desempeño operativo y de la conversión de ingresos en caja. La variación anual señalada y la falta de información sobre necesidades de reinversión limitan la confianza en su trayectoria.
-- **Calidad de la evidencia financiera:** faltan definiciones comparables y desglose por segmento para varias métricas, así como datos suficientes para calcular el crecimiento de ingresos a tres años y la conversión de FCF.
+| Riesgo o contra-tesis | Evidencia disponible | Qué observar |
+|---|---|---|
+| Fallos de dispositivos, retiradas o resultados clínicos adversos | AOIF lo clasifica como riesgo de impacto alto y probabilidad media | Retiradas, eventos de seguridad, cambios en adopción clínica o consecuencias regulatorias |
+| Competencia tecnológica y pérdida de cuota | AOIF identifica riesgo de impacto alto y probabilidad media; no aporta series de cuota | Desempeño por producto, adopción, resultados clínicos y evolución competitiva |
+| Erosión de márgenes | Margen bruto de 65,98% en FY 2023 frente a 65,06% TTM al 2026-10-30 | Confirmar si la tendencia continúa y distinguir efectos de mezcla, costes u otros factores |
+| Posición de deuda neta | Efectivo neto reportado de -19.171 al 2026-10-30 | Verificar deuda, efectivo, vencimientos, coste financiero y generación de caja |
+| Crecimiento y calidad del crecimiento no demostrados | No hay desglose suficiente de ingresos por segmento, volumen, precio o adquisiciones | Conciliar crecimiento orgánico, adquisiciones y cambios de mezcla |
+| Dilución no evaluable | Falta una historia comparable de acciones | Revisar acciones en circulación y remuneración basada en acciones |
+| Expectativas de mercado no equivalen a valor intrínseco | Consenso y rango de analistas son referencias observadas, no una valoración propia | Contrastar expectativas con resultados y supuestos operativos verificables |
 
-**Falsadores de la tesis:**
-1. Contracción persistente de ingresos en periodos futuros comparables debilitaría la hipótesis de crecimiento.
-2. Deterioro sostenido de los márgenes reportados debilitaría la hipótesis de calidad y resiliencia del negocio.
-3. Una evolución del FCF incompatible con crecimiento operativo o conversión estable requeriría revisar la tesis de caja.
-4. Evidencia de pérdida sostenida de competitividad o de problemas regulatorios y de producto obligaría a revisar la evaluación cualitativa del moat.
+**Falsadores de la tesis:** ingresos o FCF posteriores que contradigan la continuidad del crecimiento y la autofinanciación; evidencia de deterioro competitivo o pérdida de cuota; o una erosión persistente de márgenes. El paquete no ofrece series suficientes para medir cuota, penetración o el desempeño de competidores como [[ABT]] y [[JNJ]].
 
 ## 7. Catalizadores y Timeline
 
-| Catalizador / evento | Fecha esperada | Impacto potencial | Evidencia o condición de seguimiento |
-|---|---|---|---|
-| Próximos resultados financieros comparables | No especificada | Permitirían evaluar crecimiento orgánico, conversión de caja y evolución de márgenes. | La fecha no está incluida en los inputs. Revisar ingresos, FCF y márgenes por periodo y segmento. |
-| Continuidad del crecimiento del FCF | Periodos futuros; sin fecha concreta | Un crecimiento sostenido podría respaldar la calidad de caja; una reversión persistente debilitaría esa lectura. | FCF reportado: 5.185 en FY 2025 y 5.426 en FY 2026; [Stock Analysis](https://stockanalysis.com/stocks/mdt/financials/). |
-| Evolución de márgenes | Periodos futuros; sin fecha concreta | La estabilidad o el deterioro ayudarían a evaluar rentabilidad y presiones competitivas. | Margen bruto reportado de 65,27% TTM al 2026-07-31; faltan datos por segmento. |
-| Consenso de precio objetivo | Observación recopilada al 2026-11-20 | Sirve como referencia de expectativas de mercado, no como valoración intrínseca ni catalizador operativo. | Rango de escenarios observado: USD 92–121. |
+| Fecha / horizonte | Catalizador o referencia | Impacto potencial y limitaciones |
+|---|---|---|
+| 2026-10-30, dato observado | Ingresos TTM de 37.945 y FCF TTM de 7.006 | Sirve como base para evaluar resultados posteriores; no establece por sí mismo una tendencia |
+| 2026-10-30, dato observado | Margen bruto TTM de 65,06% | Permite vigilar si continúa la disminución frente al 65,98% de FY 2023 |
+| 2026-12-02, referencia observada | Consenso de precio objetivo de USD 108; rango de USD 95–121 | Anclas de expectativas de analistas, no estimaciones propias de valor intrínseco |
+| 2027-12-02, horizonte de escenario | Extremos de USD 95 (bajista) y USD 121 (alcista) | Escenarios basados en los extremos del rango observado de objetivos; no son valoraciones intrínsecas ni pronósticos validados |
+
+La evolución de ingresos, FCF, márgenes y cuota competitiva constituye un área de seguimiento, pero los inputs no identifican fechas concretas para próximos anuncios de resultados, lanzamientos, decisiones regulatorias o eventos clínicos.
 
 ## 8. Marco de Valoración
 
-La información disponible no permite estimar de forma robusta el valor intrínseco. El análisis AOIF señala margen de seguridad insuficiente y que faltan, entre otros elementos, precio y número de acciones en una referencia adecuada. Los múltiplos reportados —PER de 24,98x y EV/EBITDA de 13,7x— carecen de fecha y detalle metodológico suficiente para servir como conclusión de valoración. El FCF yield reportado como 0 tampoco viene acompañado de inputs que permitan interpretarlo.
+El valor intrínseco **no es estimable con rigor** a partir del material disponible. El análisis AOIF señala que faltan precio y fecha de referencia verificables, un FCF utilizable y supuestos de crecimiento y coste de capital. Además, el crecimiento histórico de ingresos no pudo calcularse sobre una ventana comparable.
 
-Un marco de valoración adecuado requeriría:
+Para una valoración fundamental, serían necesarios:
 
-- Proyectar ingresos por segmento, producto y región, distinguiendo crecimiento orgánico de otros efectos.
-- Estimar márgenes operativos, impuestos, inversión de capital y necesidades de capital de trabajo.
-- Evaluar conversión de beneficios a FCF y reinversión requerida.
-- Validar deuda, caja, número de acciones y dilución con cifras comparables.
-- Contrastar un DCF con múltiplos de compañías comparables, considerando diferencias de crecimiento, márgenes, riesgo y composición de cartera.
+- Una serie fechada y comparable de ingresos, márgenes, FCF, deuda, efectivo y acciones diluidas.
+- Proyecciones de crecimiento por segmento y separación entre crecimiento orgánico, volumen, precio y adquisiciones.
+- Supuestos explícitos de márgenes, inversión, conversión de beneficios en caja y asignación de capital.
+- Tasas de descuento y supuestos terminales coherentes con el riesgo del negocio y su estructura de capital.
 
-Los escenarios disponibles son **anclas del consenso de analistas**, no estimaciones de valor intrínseco:
+El paquete incluye PER de 17,93 y EV/EBITDA de 12,52 en el análisis AOIF, pero no proporciona fecha ni inputs suficientes para verificar esos múltiplos. No deben interpretarse como múltiplos actuales sin validación.
 
-| Escenario | Precio objetivo | Interpretación |
-|---|---:|---|
-| Bajista | USD 92 | Extremo bajo del consenso observado al 2026-11-20; representa un resultado adverso, no un valor razonable calculado. |
-| Alcista | USD 121 | Extremo alto del consenso observado al 2026-11-20; representa un resultado favorable, no un valor razonable calculado. |
+Como referencias de mercado, al 2026-12-02 se reportó un consenso de USD 108 y un rango de USD 95–121 ([StockAnalysis](https://stockanalysis.com/stocks/mdt/forecast/)). Para el horizonte al 2027-12-02, los escenarios suministrados usan USD 95 como caso bajista y USD 121 como caso alcista. Son anclas observadas de analistas, no estimaciones independientes de valor intrínseco ni evidencia de que el mercado esté equivocado.
 
-La cotización observada fue USD 96,54 al 2026-10-30. Como cotización y consenso corresponden a fechas distintas, no deben compararse como si fueran una estimación simultánea de rentabilidad. Los extremos del consenso, por sí solos, no demuestran infravaloración ni sobrevaloración.
+El score general reportado es 69,75/100, con una clasificación de **investigación fundamental requerida**. No constituye una decisión de inversión ni subsana las limitaciones de datos.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-- ¿Cuál es el crecimiento orgánico de ingresos por segmento, producto y geografía?
-- ¿Cuál es el mercado direccionable y la penetración actual de cada producto o terapia relevante?
-- ¿Qué productos o segmentos explican el crecimiento reciente y cuáles enfrentan presión competitiva?
-- ¿Cómo han evolucionado ingresos, márgenes operativos y FCF durante varios periodos comparables?
-- ¿Cuál es la conversión de beneficios a FCF y qué inversión de capital y capital de trabajo requiere el negocio?
-- ¿Cuáles son los retornos sobre capital y las necesidades de reinversión por segmento? ¿Cómo se reconcilia el ROIC reportado de 8,57% con los resultados por segmento?
-- ¿Qué explican la variación anual del FCF y el nivel de FCF TTM reportado?
-- ¿Cuáles son las unidades y la convención del net cash reportado como -19.171? ¿Cuál es el apalancamiento neto respecto de EBITDA?
-- ¿Qué fecha y metodología corresponden al PER, EV/EBITDA y FCF yield informados por AOIF?
-- ¿Cuál es la estructura de remuneración de ejecutivos, la tenencia accionarial de insiders y la composición del board?
-- ¿Qué resultados clínicos, aprobaciones, lanzamientos, retiradas o actualizaciones regulatorias están previstos, y en qué fechas?
-- ¿Cómo se comparan el crecimiento, los márgenes y los retornos de Medtronic con compañías relacionadas como [[ABT]], [[JNJ]] y [[DHR]]?
+1. ¿Cuál es el crecimiento orgánico por segmento y qué parte procede de volumen, precio o adquisiciones?
+2. ¿Qué ingresos, márgenes y flujos de caja aporta cada segmento y cómo han evolucionado en periodos comparables?
+3. ¿Qué mercados direccionables y niveles de penetración corresponden a las terapias principales?
+4. ¿Qué productos explican la evolución de los márgenes y qué factores causaron la disminución reportada del margen bruto?
+5. ¿Cómo se calculan el efectivo neto, el PER, el EV/EBITDA, el ROIC y el margen operativo, y a qué fechas y definiciones corresponden?
+6. ¿Cuál es la historia comparable de FCF, conversión de beneficios en caja y acciones diluidas?
+7. ¿Cómo se asigna el FCF entre I+D, inversiones, reducción de deuda, adquisiciones y distribuciones a accionistas?
+8. ¿Qué datos de cuota, adopción, resultados clínicos y retención permitirían validar la posición competitiva y el moat frente a [[ABT]], [[JNJ]] y otros pares?
+9. ¿Qué composición, independencia e incentivos tiene el board, y cómo se vincula la remuneración ejecutiva con resultados de largo plazo?
+10. ¿Qué expectativas operativas sustentan el consenso de analistas de USD 108 y qué cambios explicarían un aumento o una reducción de esas expectativas?
 
-Hasta resolver estas preguntas, la clasificación de la oportunidad es **investigación fundamental pendiente de validación**. No es posible validar un error de valoración con la evidencia proporcionada.
+La principal prioridad de investigación es verificar fechas, definiciones y comparabilidad de las métricas financieras, y construir una serie por segmento que permita evaluar crecimiento, márgenes, generación de caja y posición competitiva.
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[ABBV|AbbVie Inc.]], [[ABT|Abbott Laboratories]], [[AMGN|Amgen Inc.]], [[AZN|AstraZeneca PLC]], [[BIIB|Biogen Inc.]], [[BMY|Bristol-Myers Squibb Company]], [[CAH|Cardinal Health, Inc.]], [[CVS|CVS Health Corporation]], [[DHR|Danaher Corporation]], [[GILD|Gilead Sciences, Inc.]], [[GSK|GSK plc]], [[JNJ|Johnson & Johnson]], [[LLY|Eli Lilly and Company]]
-- **Same Industry**: [[ABT|Abbott Laboratories]]
+- **Same Sector**: [[ABBV|AbbVie Inc.]], [[ABT|Abbott Laboratories]], [[AMGN|Amgen Inc.]], [[AZN|AstraZeneca PLC]], [[BIIB|Biogen Inc.]], [[BMY|Bristol-Myers Squibb Company]], [[CAH|Cardinal Health, Inc.]], [[CVS|CVS Health Corporation]], [[DHR|Danaher Corporation]], [[GILD|Gilead Sciences, Inc.]], [[GSK|GSK plc]], [[JNJ|Johnson & Johnson]], [[LLY|Eli Lilly and Company]], [[MRK|Merck & Co., Inc.]], [[NVS|Novartis AG]], [[PFE|Pfizer Inc.]], [[PHG|Koninklijke Philips N.V.]], [[TMO|Thermo Fisher Scientific Inc.]], [[UNH|UnitedHealth Group Incorporated]], [[VRTX|Vertex Pharmaceuticals Incorporated]]
+- **Same Industry**: [[ABT|Abbott Laboratories]], [[PHG|Koninklijke Philips N.V.]]

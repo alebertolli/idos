@@ -1,80 +1,94 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - El FCF positivo y el margen bruto reportado son señales financieras descriptivas,
-    pero no validan por sí solos una ventaja competitiva durable.
-  - Los objetivos de analistas sirven aquí solo como anclas observadas de escenarios,
-    no como valor intrínseco.
-  - 'FCF reportado: 6,132 para TTM al 2026-07-31; fuente: https://stockanalysis.com/stocks/mdt/financials/.'
-  - 'Margen bruto reportado: 65.27% para TTM al 2026-07-31; fuente: https://stockanalysis.com/stocks/MDT/statistics/.'
-  - 'Cotización observada: USD 96.54 al 2026-10-30; fuente: https://finance.yahoo.com/quote/MDT/.'
-  - 'Rango de objetivos de analistas: USD 92–121 al 2026-11-20; fuente: https://stockanalysis.com/stocks/mdt/forecast/.'
+  - La generación de FCF podría apoyar la reinversión o la asignación de capital,
+    pero el paquete no identifica el destino ni los retornos de esa caja.
+  - Los objetivos de analistas pueden usarse como anclas de escenario, pero no prueban
+    valor intrínseco ni error de mercado.
+  - 'El precio observado fue USD 96.54 al 2026-10-30; fuente: yfinance, https://finance.yahoo.com/quote/MDT/.'
+  - 'Ingresos TTM reportados de 37,945, FCF TTM de 7,006 y margen bruto TTM de 65.06%
+    al 2026-10-30; fuente: stockanalysis.com, https://stockanalysis.com/stocks/mdt/financials/.'
+  - El resumen describe operaciones en los segmentos Cardiovascular, Neuroscience
+    y Medical Surgical; resumen financiero de contexto al 2026-12-02.
   preguntas_abiertas:
-  - ¿Cuál es el crecimiento orgánico, el mercado direccionable y la penetración por
-    producto o segmento?
-  - ¿Cuáles son los retornos sobre capital y las necesidades de reinversión por segmento?
-  - ¿Qué inversiones, adquisiciones, recompras o dividendos determinan la asignación
-    de capital y la evolución de acciones diluidas?
-  - ¿Cuáles son EBIT e intereses comparables, y qué unidades y períodos concilian
-    deuda, caja y EBITDA?
-catalizadores_previos: &id001 []
+  - ¿Cuál es el crecimiento orgánico y por segmento, y qué parte proviene de volumen,
+    precio o adquisiciones?
+  - ¿Qué mercado direccionable y penetración corresponden a las terapias principales?
+  - ¿Qué retornos sobre capital produce la reinversión y cómo asigna capital management?
+  - ¿Cuál es la serie histórica de acciones diluidas y el gasto por intereses verificable?
+catalizadores_previos: &id001
+- descripcion: ''
+  generated_at: '2026-11-20T16:45:43.144167-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-MDT
+  probabilidad_anterior: null
+- descripcion: ''
+  generated_at: '2026-11-20T16:45:43.144167-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-MDT
+  probabilidad_anterior: null
 clasificacion_oportunidad:
-  categoria: Investigación fundamental pendiente de validación
-  justificacion: La evidencia proporcionada muestra crecimiento reciente del flujo
-    de caja libre y métricas de mercado, pero no permite validar varios ratios clave
-    ni cuantificar el mercado direccionable, la penetración o los retornos sobre capital.
+  categoria: Investigación fundamental requerida
+  justificacion: El paquete muestra confirmación de mercado de 69.75/100 y datos financieros
+    parciales, pero no aporta evidencia suficiente para validar varias métricas clave
+    de crecimiento, apalancamiento y dilución.
 comparativa_catalizadores: []
 dominio_business_quality:
-  analisis: El resumen describe un negocio de dispositivos y terapias con tres segmentos,
-    pero no aporta datos verificables sobre mercado direccionable, penetración, crecimiento
-    por producto, retornos sobre capital, reinversión o asignación de capital. El
-    margen bruto reportado para TTM al 2026-07-31 fue 65.27%, pero esa métrica por
-    sí sola no valida la calidad o durabilidad del negocio.
-  rating: Inconcluso
+  analisis: La compañía tiene una cartera de terapias basadas en dispositivos y margen
+    bruto TTM reportado de 65.06% al 2026-10-30. Sin datos de cuota, precios, retención,
+    retornos sobre capital, innovación por producto o desempeño de management, no
+    se puede concluir la fortaleza o durabilidad de una ventaja competitiva ni evaluar
+    la asignación de capital.
+  rating: Parcialmente evaluable
 dominio_catalizadores:
-- catalizador: Crecimiento adicional del FCF.
-  evidencia: El FCF reportado para FY 2026 fue 5,426 frente a 5,185 para FY 2025,
-    bajo la serie de la fuente.
-  fuente: https://stockanalysis.com/stocks/mdt/financials/
-- catalizador: Evaluación de la continuidad de los márgenes.
-  evidencia: El margen bruto reportado fue 65.27% para TTM al 2026-07-31; falta evidencia
-    de márgenes por segmento y de sus impulsores.
-  fuente: https://stockanalysis.com/stocks/mdt/financials/
+- catalizador: La evolución de ingresos y FCF puede aportar evidencia sobre la capacidad
+    de crecimiento y autofinanciación.
+  evidencia: Ingresos TTM de 37,945 y FCF TTM de 7,006 al 2026-10-30; https://stockanalysis.com/stocks/mdt/financials/.
+- catalizador: Los objetivos de analistas observados ofrecen referencias de mercado
+    para revisar cambios de expectativas, no una valoración fundamental validada.
+  evidencia: Consenso USD 108 y rango USD 95–121 al 2026-12-02; https://stockanalysis.com/stocks/mdt/forecast/.
+- catalizador: La evidencia futura sobre crecimiento por segmento, inversión y retornos
+    incrementales ayudaría a validar o refutar el mecanismo de crecimiento.
+  evidencia: El paquete describe tres segmentos, pero no aporta series por segmento
+    ni retornos sobre capital.
 dominio_esg_supply_chain: {}
 dominio_financial_health: {}
 dominio_growth: {}
 dominio_management: {}
 dominio_riesgos:
-- evidencia: La fuente reporta net cash de -19,171 para Current al 2026-07-31; no
-    se puede validar net debt/EBITDA con unidades y campos compatibles.
-  fuente: https://stockanalysis.com/stocks/mdt/financials/
-  riesgo: Deuda neta significativa en la serie reportada.
-- evidencia: El FCF reportado fue 6,132 para TTM al 2026-07-31; la serie anual muestra
-    variación entre FY 2023 y FY 2026.
-  fuente: https://stockanalysis.com/stocks/mdt/financials/
-  riesgo: El FCF depende de que se sostengan los resultados operativos y la conversión
-    de ingresos en caja.
-- evidencia: Se reporta una observación de acciones en circulación, pero no una serie
-    histórica comparable.
-  fuente: https://stockanalysis.com/stocks/MDT/statistics/
-  riesgo: No se puede determinar la dilución ni el cambio del número de acciones con
-    la información proporcionada.
+- evidencia: 'net_cash_history: -19,171 al 2026-10-30; stockanalysis.com, https://stockanalysis.com/stocks/mdt/financials/.'
+  riesgo: El efectivo neto reportado es negativo y el paquete no proporciona los inputs
+    verificables suficientes para calcular net_debt_ebitda según la definición configurada.
+- evidencia: 'Margen bruto: 65.98% en FY 2023 y 65.06% TTM al 2026-10-30; stockanalysis.com,
+    https://stockanalysis.com/stocks/mdt/financials/.'
+  riesgo: La trayectoria de margen bruto reportada muestra una disminución gradual
+    en los períodos incluidos.
+- evidencia: El paquete contiene acciones en circulación actuales, pero no una serie
+    histórica fechada de acciones diluidas o acciones en circulación.
+  riesgo: No se puede evaluar la dilución ni el cambio de acciones en tres años con
+    la evidencia disponible.
+- riesgo: El paquete no incluye evidencia suficiente para medir mercado direccionable,
+    penetración, cuota, ventaja competitiva o su erosión.
 error_mercado:
-  catalizador_cambio: Resultados financieros posteriores que permitan evaluar crecimiento
-    orgánico, conversión de caja y evolución de márgenes; no se proporcionaron fechas
-    ni hitos corporativos específicos.
-  conclusion_error_valoracion: No es posible validar un error de valoración con la
-    evidencia disponible.
+  catalizador_cambio: La comparación de resultados financieros futuros con las hipótesis
+    de crecimiento y generación de caja del mercado podría modificar la lectura; el
+    paquete no identifica fechas de eventos concretos.
+  conclusion_error_valoracion: No se valida un error de valoración con la evidencia
+    disponible.
   consenso_actual: La cotización observada fue USD 96.54 al 2026-10-30; el consenso
-    de precio objetivo recopilado al 2026-11-20 tiene media y mediana de USD 106.96
-    y rango de USD 92 a USD 121.
-  hipotesis_contraria: 'Los extremos del consenso no demuestran por sí solos infravaloración
-    ni sobrevaloración: la evidencia entregada no incluye estimaciones de crecimiento
-    futuro, valoración intrínseca ni expectativas detalladas del mercado.'
-  razonamiento: El precio objetivo consensuado y la cotización son observaciones de
-    mercado en fechas distintas; no constituyen un método de valoración propio ni
-    una previsión garantizada.
-generated_at: '2026-11-20T16:45:43.144167-03:00'
+    de precio objetivo observado al 2026-12-02 fue USD 108, con rango de USD 95 a
+    USD 121.
+  hipotesis_contraria: 'El paquete no demuestra que el consenso esté equivocado: faltan
+    expectativas de crecimiento, penetración, retornos sobre capital y valoración
+    intrínseca con inputs fechados.'
+  razonamiento: Los objetivos de analistas son anclas observadas, no estimaciones
+    propias de valor intrínseco. El momentum de precio a 12 meses fue 6.4388% al 2026-10-30
+    y no establece por sí solo una brecha entre precio y fundamentales.
+generated_at: '2026-12-02T11:00:52.929606-03:00'
 integridad_tesis: {}
 opinion_valoracion: ''
 opp_id: OPP-MB-MDT
@@ -111,22 +125,21 @@ prompt_inputs:
   insider_ownership: 0
   name: Medtronic plc
   operating_margin: 20.05
-  pe_ratio: 24.98
+  pe_ratio: 17.93
   products: ''
-  revenue: 37540000000.0
-  revenue_growth: 9.77
-  roic: 8.57
+  revenue: 37950000000.0
+  revenue_growth: 9.17
+  roic: 8.76
   sector: Healthcare
   ticker: MDT
 ratios_investigados:
 - formula: (revenue_t / revenue_t-3)^(1/3) - 1
   inputs:
-    revenue_history: La serie disponible incluye FY 2024, FY 2025 y FY 2026, pero
-      no una fila FY 2023.
-  limitations: Falta un ingreso FY 2023 fechado para calcular el CAGR de tres años
-    conforme a la fórmula requerida.
+    revenue_history: 'FY 2024: 32,364; TTM al 2026-10-30: 37,945'
+  limitations: Falta un punto de ingresos fechados para FY 2023 en revenue_history;
+    no se puede formar una ventana comparable de tres años.
   metric: revenue_cagr_3y_pct
-  period_end: null
+  period_end: '2026-10-30'
   sources:
   - name: stockanalysis.com
     url: https://stockanalysis.com/stocks/mdt/financials/
@@ -146,7 +159,7 @@ ratios_investigados:
 - limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
     a sus inputs de evidencia.
   metric: fcf_conversion_pct
-  period_end: '2026-07-31'
+  period_end: '2026-10-30'
   sources:
   - name: stockanalysis.com
     url: https://stockanalysis.com/stocks/mdt/financials/
@@ -155,14 +168,14 @@ ratios_investigados:
   value: null
 - formula: (total_debt - cash_and_equivalents) / EBITDA
   inputs:
-    cash_and_investments_history: Disponible para Current al 2026-07-31, pero no se
-      proporciona EBITDA con unidad conciliable.
-    total_debt_history: Disponible para Current al 2026-07-31, pero el ratio_input_fields
-      no proporciona un campo EBITDA.
-  limitations: Falta un input de EBITDA permitido y verificable en una unidad compatible;
-    no se deriva el ratio con valores de escala no conciliada.
+    cash_and_investments_history: 'Current al 2026-10-30: 8,982'
+    ebitda: 'TTM al 2026-10-30: 10,630,000,000'
+    total_debt_history: 'Current al 2026-10-30: 28,153'
+  limitations: La deuda y el efectivo están reportados como source_reported_amount
+    sin moneda o escala explícita, mientras EBITDA está reportado en provider_financial_currency;
+    no se valida compatibilidad de unidades.
   metric: net_debt_ebitda
-  period_end: '2026-07-31'
+  period_end: '2026-10-30'
   sources:
   - name: stockanalysis.com
     url: https://stockanalysis.com/stocks/mdt/financials/
@@ -172,17 +185,13 @@ ratios_investigados:
   unit: x
   value: null
 - formula: (diluted_shares_t / diluted_shares_t-1) - 1
-  inputs:
-    shares_outstanding: Una observación al 2026-07-31, sin observación del período
-      comparable anterior.
-    shares_outstanding_history: No está disponible en la evidencia proporcionada.
-  limitations: Falta el número de acciones del período anterior comparable; una observación
-    aislada no permite calcular dilución interanual.
+  inputs: {}
+  limitations: Falta una serie fechada de acciones diluidas o acciones en circulación
+    para dos períodos comparables; no hay fuente verificable en las URLs confiables
+    para ese cálculo.
   metric: dilution_yoy_pct
-  period_end: '2026-07-31'
-  sources:
-  - name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/MDT/statistics/
+  period_end: '2026-10-30'
+  sources: []
   status: unavailable
   unit: percent
   value: null
@@ -217,7 +226,7 @@ ratios_investigados:
   unit: percent
   value: null
 research_input_snapshot:
-  analysis_as_of_date: '2026-11-20'
+  analysis_as_of_date: '2026-12-02'
   business_model: 'Medtronic plc develops, manufactures, and sells device-based medical
     therapies to healthcare systems, physicians, clinicians, and patients in the United
     States, Ireland, and internationally. It operates through three segments: The
@@ -252,7 +261,325 @@ research_input_snapshot:
   debt_maturity_profile: N/A
   debt_to_equity: 0.55
   excess_return_roic_wacc: null
-  existing_wiki: ''
+  existing_wiki: '## 1. Visión General de la Compañía
+
+
+    Medtronic plc ([[MDT]]) es una compañía global de tecnología médica que diseña,
+    fabrica y comercializa dispositivos, implantes, consumibles y soluciones para
+    diagnóstico y tratamiento. Sus clientes incluyen hospitales y sistemas de salud,
+    médicos, cirujanos y otros profesionales clínicos. Su cadena de valor comprende
+    investigación y desarrollo, diseño, ensayos y validación clínica, fabricación,
+    control de calidad y cumplimiento regulatorio.
+
+
+    La cartera incluye dispositivos de ritmo cardíaco, desfibriladores, productos
+    de ablación y monitorización cardíaca, además de válvulas cardíacas, endoprótesis,
+    productos de intervención vascular y sistemas ECMO. La información disponible
+    describe una operación de varios segmentos, pero no aporta una desagregación verificable
+    por segmento o geografía.
+
+
+    Pertenece al sector de dispositivos y tecnología médica. Comparte dinámicas sectoriales
+    —como innovación, regulación y demanda de atención sanitaria— con compañías relacionadas
+    como [[ABT]], [[JNJ]] y [[DHR]], entre otras.
+
+
+    ## 2. Modelo de Negocio y Posición Competitiva
+
+
+    Medtronic genera ingresos mediante la comercialización de dispositivos y terapias
+    para sistemas de salud y profesionales clínicos. Los principales factores que
+    pueden impulsar los ingresos incluyen la adopción de productos, la innovación,
+    la expansión de indicaciones y la demanda asociada al envejecimiento poblacional
+    y a enfermedades crónicas. La evidencia disponible no permite cuantificar la contribución
+    de estos factores ni el crecimiento orgánico por producto, segmento o región.
+
+
+    El análisis de investigación caracteriza la posición competitiva como líder y
+    el moat como amplio, atribuyéndolos a escala global, cartera diversificada, propiedad
+    intelectual, experiencia clínica y relaciones con profesionales y sistemas de
+    salud. Estas son evaluaciones cualitativas; los datos proporcionados no incluyen
+    métricas que permitan verificar la fortaleza, duración o rendimiento económico
+    de esas ventajas.
+
+
+    La competencia y la innovación pueden reducir la participación de mercado o acelerar
+    la obsolescencia de productos. Entre las compañías del sector con dinámicas comparables
+    se encuentran [[ABT]], [[JNJ]] y [[DHR]].
+
+
+    ## 3. Perfil Financiero
+
+
+    Las cifras siguientes se reproducen según las series y periodos indicados en los
+    inputs. No se proporcionaron definiciones completas, unidades de todos los campos
+    ni conciliaciones entre fuentes; por ello, las métricas no deben tratarse como
+    una serie homogénea sin validación adicional.
+
+
+    | Métrica | Valor reportado | Periodo / referencia | Fuente y limitaciones |
+
+    |---|---:|---|---|
+
+    | Crecimiento de ingresos | 9,77% | Periodo no especificado en el resumen de AOIF
+    | AOIF; falta definición del periodo y de la metodología. |
+
+    | Margen operativo | 20,05% | Periodo no especificado en el resumen de AOIF |
+    AOIF; no se aporta desglose por segmento. |
+
+    | ROIC | 8,57% | Periodo no especificado en el resumen de AOIF | AOIF; no se detallan
+    cálculo ni inputs. |
+
+    | Margen bruto | 65,27% | TTM al 2026-07-31 | [Stock Analysis, financials](https://stockanalysis.com/stocks/mdt/financials/).
+    |
+
+    | Flujo de caja libre (FCF) | 5.426 | FY 2026 | [Stock Analysis, financials](https://stockanalysis.com/stocks/mdt/financials/);
+    unidades según la serie de la fuente. |
+
+    | Flujo de caja libre (FCF) | 5.185 | FY 2025 | [Stock Analysis, financials](https://stockanalysis.com/stocks/mdt/financials/);
+    unidades según la serie de la fuente. |
+
+    | Flujo de caja libre (FCF) | 6.132 | TTM al 2026-07-31 | [Stock Analysis, financials](https://stockanalysis.com/stocks/mdt/financials/);
+    unidades según la serie de la fuente. |
+
+    | Net cash reportado | -19.171 | Current al 2026-07-31 | [Stock Analysis, financials](https://stockanalysis.com/stocks/mdt/financials/);
+    la convención y las unidades deben confirmarse. |
+
+    | Current ratio | 2,07x | TTM al 2026-07-31 | [Stock Analysis, statistics](https://stockanalysis.com/stocks/MDT/statistics/);
+    no cruza el umbral de alerta configurado de menos de 0,5x. |
+
+
+    La serie disponible muestra un FCF FY 2026 superior al de FY 2025, pero no basta
+    para establecer una tendencia duradera ni para evaluar la conversión de beneficios
+    a caja. La variación del FCF entre FY 2023 y FY 2026 fue señalada como un área
+    de atención; no se proporcionaron todos los valores ni los factores que la explican.
+
+
+    El análisis AOIF reporta PER de 24,98x, EV/EBITDA de 13,7x y FCF yield de 0. No
+    se incluye fecha, metodología o detalle suficiente para reconciliar estas cifras
+    con otras observaciones financieras. La dilución interanual no está disponible
+    por falta de acciones comparables de un periodo anterior. Tampoco se pudo calcular
+    el CAGR de ingresos a tres años: falta una fila de ingresos FY 2023 en la serie
+    disponible.
+
+
+    ## 4. Management y Gobierno Corporativo
+
+
+    La evaluación AOIF califica la calidad del management como buena, la asignación
+    de capital como neutral y el alineamiento de insiders como débil. Son valoraciones
+    cualitativas; no se proporcionaron datos de remuneración, compras o ventas de
+    insiders, tenencia accionarial ni decisiones concretas de asignación de capital
+    que permitan verificarlas.
+
+
+    No hay información disponible sobre la composición, independencia, experiencia
+    o comités del board. Por tanto, no es posible hacer una evaluación fundamentada
+    de la estructura de gobierno corporativo.
+
+
+    ## 5. Tesis de Inversión
+
+
+    **Tesis preliminar, pendiente de validación:** Medtronic podría beneficiarse de
+    una cartera diversificada de dispositivos y terapias, escala global, experiencia
+    clínica y relaciones con profesionales y sistemas de salud. La investigación describe
+    la compañía como líder de su industria y atribuye un moat amplio a esos factores,
+    aunque no aporta métricas para cuantificar su impacto económico.
+
+
+    El FCF reportado aumentó de 5.185 en FY 2025 a 5.426 en FY 2026, según la serie
+    de [Stock Analysis](https://stockanalysis.com/stocks/mdt/financials/). Además,
+    la fuente reporta un margen bruto TTM de 65,27% al 2026-07-31. Estas cifras son
+    señales financieras descriptivas, no evidencia suficiente por sí sola de crecimiento
+    sostenible, calidad del negocio o atractivo de la acción.
+
+
+    La investigación AOIF reporta un margen operativo de 20,05% y ROIC de 8,57%, aunque
+    no especifica periodos ni metodología. Su validación y evolución en varios ejercicios
+    serían necesarias para evaluar rentabilidad y reinversión.
+
+
+    La tesis podría fortalecerse si los próximos resultados confirman crecimiento
+    orgánico, márgenes sostenibles y conversión consistente de beneficios en FCF.
+    La evidencia disponible no permite concluir que la acción esté infravalorada.
+
+
+    ## 6. Riesgos y Contra-Tesis
+
+
+    - **Regulación, seguridad y responsabilidad de producto:** fallos, retiradas,
+    litigios o resultados clínicos adversos podrían afectar la confianza y generar
+    costes. AOIF califica el impacto como alto y la probabilidad como media.
+
+    - **Competencia y obsolescencia:** la innovación de competidores podría reducir
+    la participación de mercado o acelerar el reemplazo de productos. AOIF califica
+    el impacto como alto y la probabilidad como media. El riesgo es comparable, aunque
+    no necesariamente idéntico, al de otras compañías de tecnología médica como [[ABT]]
+    y [[JNJ]].
+
+    - **Deuda y estructura de capital:** la fuente reporta net cash de -19.171 al
+    2026-07-31. La convención, las unidades y la relación con EBITDA no están validadas
+    en los inputs; por ello, no se puede establecer una medida fiable de apalancamiento
+    neto.
+
+    - **Sostenibilidad del FCF:** el FCF depende del desempeño operativo y de la conversión
+    de ingresos en caja. La variación anual señalada y la falta de información sobre
+    necesidades de reinversión limitan la confianza en su trayectoria.
+
+    - **Calidad de la evidencia financiera:** faltan definiciones comparables y desglose
+    por segmento para varias métricas, así como datos suficientes para calcular el
+    crecimiento de ingresos a tres años y la conversión de FCF.
+
+
+    **Falsadores de la tesis:**
+
+    1. Contracción persistente de ingresos en periodos futuros comparables debilitaría
+    la hipótesis de crecimiento.
+
+    2. Deterioro sostenido de los márgenes reportados debilitaría la hipótesis de
+    calidad y resiliencia del negocio.
+
+    3. Una evolución del FCF incompatible con crecimiento operativo o conversión estable
+    requeriría revisar la tesis de caja.
+
+    4. Evidencia de pérdida sostenida de competitividad o de problemas regulatorios
+    y de producto obligaría a revisar la evaluación cualitativa del moat.
+
+
+    ## 7. Catalizadores y Timeline
+
+
+    | Catalizador / evento | Fecha esperada | Impacto potencial | Evidencia o condición
+    de seguimiento |
+
+    |---|---|---|---|
+
+    | Próximos resultados financieros comparables | No especificada | Permitirían
+    evaluar crecimiento orgánico, conversión de caja y evolución de márgenes. | La
+    fecha no está incluida en los inputs. Revisar ingresos, FCF y márgenes por periodo
+    y segmento. |
+
+    | Continuidad del crecimiento del FCF | Periodos futuros; sin fecha concreta |
+    Un crecimiento sostenido podría respaldar la calidad de caja; una reversión persistente
+    debilitaría esa lectura. | FCF reportado: 5.185 en FY 2025 y 5.426 en FY 2026;
+    [Stock Analysis](https://stockanalysis.com/stocks/mdt/financials/). |
+
+    | Evolución de márgenes | Periodos futuros; sin fecha concreta | La estabilidad
+    o el deterioro ayudarían a evaluar rentabilidad y presiones competitivas. | Margen
+    bruto reportado de 65,27% TTM al 2026-07-31; faltan datos por segmento. |
+
+    | Consenso de precio objetivo | Observación recopilada al 2026-11-20 | Sirve como
+    referencia de expectativas de mercado, no como valoración intrínseca ni catalizador
+    operativo. | Rango de escenarios observado: USD 92–121. |
+
+
+    ## 8. Marco de Valoración
+
+
+    La información disponible no permite estimar de forma robusta el valor intrínseco.
+    El análisis AOIF señala margen de seguridad insuficiente y que faltan, entre otros
+    elementos, precio y número de acciones en una referencia adecuada. Los múltiplos
+    reportados —PER de 24,98x y EV/EBITDA de 13,7x— carecen de fecha y detalle metodológico
+    suficiente para servir como conclusión de valoración. El FCF yield reportado como
+    0 tampoco viene acompañado de inputs que permitan interpretarlo.
+
+
+    Un marco de valoración adecuado requeriría:
+
+
+    - Proyectar ingresos por segmento, producto y región, distinguiendo crecimiento
+    orgánico de otros efectos.
+
+    - Estimar márgenes operativos, impuestos, inversión de capital y necesidades de
+    capital de trabajo.
+
+    - Evaluar conversión de beneficios a FCF y reinversión requerida.
+
+    - Validar deuda, caja, número de acciones y dilución con cifras comparables.
+
+    - Contrastar un DCF con múltiplos de compañías comparables, considerando diferencias
+    de crecimiento, márgenes, riesgo y composición de cartera.
+
+
+    Los escenarios disponibles son **anclas del consenso de analistas**, no estimaciones
+    de valor intrínseco:
+
+
+    | Escenario | Precio objetivo | Interpretación |
+
+    |---|---:|---|
+
+    | Bajista | USD 92 | Extremo bajo del consenso observado al 2026-11-20; representa
+    un resultado adverso, no un valor razonable calculado. |
+
+    | Alcista | USD 121 | Extremo alto del consenso observado al 2026-11-20; representa
+    un resultado favorable, no un valor razonable calculado. |
+
+
+    La cotización observada fue USD 96,54 al 2026-10-30. Como cotización y consenso
+    corresponden a fechas distintas, no deben compararse como si fueran una estimación
+    simultánea de rentabilidad. Los extremos del consenso, por sí solos, no demuestran
+    infravaloración ni sobrevaloración.
+
+
+    ## 9. Preguntas Abiertas y Agenda de Investigación
+
+
+    - ¿Cuál es el crecimiento orgánico de ingresos por segmento, producto y geografía?
+
+    - ¿Cuál es el mercado direccionable y la penetración actual de cada producto o
+    terapia relevante?
+
+    - ¿Qué productos o segmentos explican el crecimiento reciente y cuáles enfrentan
+    presión competitiva?
+
+    - ¿Cómo han evolucionado ingresos, márgenes operativos y FCF durante varios periodos
+    comparables?
+
+    - ¿Cuál es la conversión de beneficios a FCF y qué inversión de capital y capital
+    de trabajo requiere el negocio?
+
+    - ¿Cuáles son los retornos sobre capital y las necesidades de reinversión por
+    segmento? ¿Cómo se reconcilia el ROIC reportado de 8,57% con los resultados por
+    segmento?
+
+    - ¿Qué explican la variación anual del FCF y el nivel de FCF TTM reportado?
+
+    - ¿Cuáles son las unidades y la convención del net cash reportado como -19.171?
+    ¿Cuál es el apalancamiento neto respecto de EBITDA?
+
+    - ¿Qué fecha y metodología corresponden al PER, EV/EBITDA y FCF yield informados
+    por AOIF?
+
+    - ¿Cuál es la estructura de remuneración de ejecutivos, la tenencia accionarial
+    de insiders y la composición del board?
+
+    - ¿Qué resultados clínicos, aprobaciones, lanzamientos, retiradas o actualizaciones
+    regulatorias están previstos, y en qué fechas?
+
+    - ¿Cómo se comparan el crecimiento, los márgenes y los retornos de Medtronic con
+    compañías relacionadas como [[ABT]], [[JNJ]] y [[DHR]]?
+
+
+    Hasta resolver estas preguntas, la clasificación de la oportunidad es **investigación
+    fundamental pendiente de validación**. No es posible validar un error de valoración
+    con la evidencia proporcionada.
+
+
+    ---
+
+
+    ## Related Companies
+
+
+    - **Same Sector**: [[ABBV|AbbVie Inc.]], [[ABT|Abbott Laboratories]], [[AMGN|Amgen
+    Inc.]], [[AZN|AstraZeneca PLC]], [[BIIB|Biogen Inc.]], [[BMY|Bristol-Myers Squibb
+    Company]], [[CAH|Cardinal Health, Inc.]], [[CVS|CVS Health Corporation]], [[DHR|Danaher
+    Corporation]], [[GILD|Gilead Sciences, Inc.]], [[GSK|GSK plc]], [[JNJ|Johnson
+    & Johnson]], [[LLY|Eli Lilly and Company]]
+
+    - **Same Industry**: [[ABT|Abbott Laboratories]]'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": null, "field_sources": {"analyst_consensus":
     ["stockanalysis.com"], "beta_5y": ["stockanalysis.com"], "capex_history": ["stockanalysis.com"],
@@ -287,7 +614,7 @@ research_input_snapshot:
     ["stockanalysis.com"], "shares_outstanding": ["stockanalysis.com"], "short_pct_of_float":
     ["stockanalysis.com"], "short_ratio": ["stockanalysis.com"], "total_debt_history":
     ["stockanalysis.com"], "volume_avg": ["stockanalysis.com"]}, "observations": {},
-    "observed_at": "2026-11-20T19:45:07.402725+00:00", "period_end": "2026-07-31",
+    "observed_at": "2026-12-02T14:00:21.718914+00:00", "period_end": "2026-10-30",
     "sources_used": ["stockanalysis.com"]}'
   geography: ''
   insider_ownership: 0
@@ -305,14 +632,14 @@ research_input_snapshot:
     The Cardiovascular Portfolio segment offers implantable cardiac pacemakers, cardioverter
     defibrillators, and cardiac resynchronization therapy devices; cardiac ablation
     products; insertab'
-  revenue: 37540000000.0
-  revenue_growth: 9.77
-  roic: 8.57
+  revenue: 37950000000.0
+  revenue_growth: 9.17
+  roic: 8.76
   scenario_financial_evidence:
     source_observations:
       cash_and_investments_history:
         currency: null
-        period_end: '2026-07-31'
+        period_end: '2026-10-30'
         period_type: TTM
         source_url: https://stockanalysis.com/stocks/mdt/financials
         sources:
@@ -320,7 +647,7 @@ research_input_snapshot:
         unit: null
       current_ratio:
         currency: null
-        period_end: '2026-07-31'
+        period_end: '2026-10-30'
         period_type: TTM
         source_url: https://stockanalysis.com/stocks/MDT/statistics
         sources:
@@ -328,7 +655,7 @@ research_input_snapshot:
         unit: null
       ebit:
         currency: null
-        period_end: '2026-07-31'
+        period_end: '2026-10-30'
         period_type: TTM
         source_url: https://stockanalysis.com/stocks/MDT/statistics
         sources:
@@ -336,7 +663,7 @@ research_input_snapshot:
         unit: null
       ebitda:
         currency: null
-        period_end: '2026-07-31'
+        period_end: '2026-10-30'
         period_type: TTM
         source_url: https://stockanalysis.com/stocks/MDT/statistics
         sources:
@@ -344,7 +671,7 @@ research_input_snapshot:
         unit: null
       fcf:
         currency: null
-        period_end: '2026-07-31'
+        period_end: '2026-10-30'
         period_type: TTM
         source_url: https://stockanalysis.com/stocks/MDT/statistics
         sources:
@@ -352,7 +679,7 @@ research_input_snapshot:
         unit: provider_financial_currency
       fcf_growth_history:
         currency: null
-        period_end: '2026-07-31'
+        period_end: '2026-10-30'
         period_type: TTM
         source_url: https://stockanalysis.com/stocks/mdt/financials
         sources:
@@ -360,7 +687,7 @@ research_input_snapshot:
         unit: null
       fcf_history:
         currency: null
-        period_end: '2026-07-31'
+        period_end: '2026-10-30'
         period_type: TTM
         source_url: https://stockanalysis.com/stocks/mdt/financials
         sources:
@@ -368,7 +695,7 @@ research_input_snapshot:
         unit: null
       gross_margin_history:
         currency: null
-        period_end: '2026-07-31'
+        period_end: '2026-10-30'
         period_type: TTM
         source_url: https://stockanalysis.com/stocks/mdt/financials
         sources:
@@ -376,7 +703,7 @@ research_input_snapshot:
         unit: null
       gross_margin_pct:
         currency: null
-        period_end: '2026-07-31'
+        period_end: '2026-10-30'
         period_type: TTM
         source_url: https://stockanalysis.com/stocks/MDT/statistics
         sources:
@@ -384,7 +711,7 @@ research_input_snapshot:
         unit: null
       gross_profit_history:
         currency: null
-        period_end: '2026-07-31'
+        period_end: '2026-10-30'
         period_type: TTM
         source_url: https://stockanalysis.com/stocks/mdt/financials
         sources:
@@ -392,7 +719,7 @@ research_input_snapshot:
         unit: null
       interest_coverage_ratio:
         currency: null
-        period_end: '2026-07-31'
+        period_end: '2026-10-30'
         period_type: TTM
         source_url: https://stockanalysis.com/stocks/MDT/statistics
         sources:
@@ -400,7 +727,7 @@ research_input_snapshot:
         unit: null
       net_cash_history:
         currency: null
-        period_end: '2026-07-31'
+        period_end: '2026-10-30'
         period_type: TTM
         source_url: https://stockanalysis.com/stocks/mdt/financials
         sources:
@@ -408,7 +735,7 @@ research_input_snapshot:
         unit: null
       net_income_history:
         currency: null
-        period_end: '2026-07-31'
+        period_end: '2026-10-30'
         period_type: TTM
         source_url: https://stockanalysis.com/stocks/mdt/financials
         sources:
@@ -416,7 +743,7 @@ research_input_snapshot:
         unit: null
       revenue_history:
         currency: null
-        period_end: '2026-07-31'
+        period_end: '2026-10-30'
         period_type: TTM
         source_url: https://stockanalysis.com/stocks/mdt/financials
         sources:
@@ -424,7 +751,7 @@ research_input_snapshot:
         unit: null
       revenue_ttm:
         currency: null
-        period_end: '2026-07-31'
+        period_end: '2026-10-30'
         period_type: TTM
         source_url: https://stockanalysis.com/stocks/MDT/statistics
         sources:
@@ -432,7 +759,7 @@ research_input_snapshot:
         unit: null
       shares_outstanding:
         currency: null
-        period_end: '2026-07-31'
+        period_end: '2026-10-30'
         period_type: TTM
         source_url: https://stockanalysis.com/stocks/MDT/statistics
         sources:
@@ -440,7 +767,7 @@ research_input_snapshot:
         unit: null
       total_debt_history:
         currency: null
-        period_end: '2026-07-31'
+        period_end: '2026-10-30'
         period_type: TTM
         source_url: https://stockanalysis.com/stocks/mdt/financials
         sources:
@@ -448,12 +775,12 @@ research_input_snapshot:
         unit: null
     validated_metric_observations: {}
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    121.0, "low": 92.0, "mean": 106.96, "median": 106.96, "observed_at": "2026-11-20T16:45:10.388143-03:00",
-    "sources": [{"as_of_date": "2026-11-20", "name": "stockanalysis", "observed_at":
-    "2026-11-20T16:45:10.388143-03:00", "observed_date": "2026-11-20", "target_price":
-    106.96, "url": "https://stockanalysis.com/stocks/mdt/forecast/"}, {"as_of_date":
-    "2026-11-20", "name": "yfinance", "observed_at": "2026-11-20T16:45:10.388143-03:00",
-    "observed_date": "2026-11-20", "target_price": 106.96154, "url": "https://finance.yahoo.com/quote/MDT/"}]},
+    121.0, "low": 95.0, "mean": 108.0, "median": 108.0, "observed_at": "2026-12-02T11:00:24.996709-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T11:00:24.996709-03:00", "observed_date": "2026-12-02", "target_price":
+    108.0, "url": "https://stockanalysis.com/stocks/mdt/forecast/"}, {"as_of_date":
+    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T11:00:24.996709-03:00",
+    "observed_date": "2026-12-02", "target_price": 108.0, "url": "https://finance.yahoo.com/quote/MDT/"}]},
     "current_quote": {"as_of_date": "2026-10-30", "currency": "USD", "price": 96.54000091552734,
     "sources": [{"as_of_date": "2026-10-30", "name": "yfinance", "url": "https://finance.yahoo.com/quote/MDT/"}]}}'
   sector: Healthcare
@@ -463,80 +790,100 @@ research_trigger:
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: b1313b41c6eaa3ba85e6b2487ceb4b9187b0e06f38ff7fcde2d1b213c5d20612
+    sha256: 1fa623944cfc4d98da47f4c2a7b381c67b052492f899a85df0f3bd1fd380ce73
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   trigger_type: monthly
-  triggered_at: '2026-11-20T16:45:43.144167-03:00'
+  triggered_at: '2026-12-02T11:00:52.929606-03:00'
 resumen_ejecutivo: ''
 risk_flags:
-- metric: current_ratio
-  observation: 2.07x para TTM al 2026-07-31; no cruza el umbral configurado.
-  source: https://stockanalysis.com/stocks/MDT/statistics/
-  threshold: below 0.5x
-- metric: dilution_yoy_pct
-  observation: No disponible; faltan acciones de un período comparable anterior.
-  source: https://stockanalysis.com/stocks/MDT/statistics/
-  threshold: above 10%
-- metric: interest_coverage
-  observation: La fuente reporta 0 para TTM al 2026-07-31, pero no hay inputs EBIT
-    e interés verificables que permitan validar ese ratio.
-  source: https://stockanalysis.com/stocks/MDT/statistics/
+- assessment_note: Observación por encima del umbral configurado; no constituye una
+    decisión de inversión.
+  metric: current_ratio
+  observation: 2.07
+  period_end: '2026-10-30'
+  sources:
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/MDT/statistics/
+  status: reported
+  threshold: below 0.5
+- assessment_note: 'No evaluable: falta historia comparable de acciones.'
+  metric: dilution_yoy_pct
+  observation: null
+  period_end: '2026-10-30'
+  status: unavailable
+  threshold: above 10 percent
+- assessment_note: El paquete reporta interest_coverage_ratio como 0, pero falta el
+    gasto por intereses para validar EBIT / interest_expense; no se interpreta ese
+    cero como cobertura calculada.
+  metric: interest_coverage
+  observation: null
+  period_end: '2026-10-30'
+  status: unavailable
   threshold: below 2.0x
-- metric: negative_fcf_runway_months
-  observation: 'No aplica a la observación disponible: FCF reportado positivo para
-    TTM al 2026-07-31.'
-  source: https://stockanalysis.com/stocks/MDT/statistics/
-  threshold: below 12 months
-- metric: net_debt_ebitda
-  observation: No disponible con inputs y unidades compatibles.
-  source: https://stockanalysis.com/stocks/mdt/financials/
+- assessment_note: No evaluable por incompatibilidad no resuelta de unidad/moneda
+    entre deuda, efectivo y EBITDA.
+  metric: net_debt_ebitda
+  observation: null
+  period_end: '2026-10-30'
+  status: unavailable
   threshold: above 4.0x
-- metric: share_count_cagr_3y_pct
-  observation: No disponible; falta una serie histórica de acciones de tres años.
-  source: https://stockanalysis.com/stocks/MDT/statistics/
-  threshold: above 5%
+- assessment_note: 'No evaluable: falta una serie histórica fechada de acciones.'
+  metric: share_count_cagr_3y_pct
+  observation: null
+  period_end: '2026-10-30'
+  status: unavailable
+  threshold: above 5 percent
+- assessment_note: El FCF TTM reportado es positivo, por lo que el umbral de runway
+    para FCF negativo no aplica.
+  metric: negative_fcf_runway_months
+  observation: null
+  period_end: '2026-10-30'
+  status: not_applicable
+  threshold: below 12 months
 scenario_analysis:
-  as_of_date: '2026-11-20'
+  as_of_date: '2026-12-02'
   currency: USD
-  horizon_date: '2027-11-20'
+  horizon_date: '2027-12-02'
   scenarios:
   - falsifiers:
-    - Resultados futuros que muestren crecimiento y generación de caja sostenidos
-      podrían contradecir la lectura adversa.
+    - Evidencia financiera posterior que muestre mejora sostenida del crecimiento
+      y del margen bruto.
+    - Un método de valoración con inputs fechados que justifique una ancla distinta.
     id: BEAR
     key_assumptions:
-    - El extremo bajo del consenso es una referencia de mercado, no un pronóstico
-      propio.
-    - La evidencia disponible no permite cuantificar deterioros de ingresos, márgenes
-      o valoración.
-    rationale: Ancla en el extremo bajo del consenso observado al 2026-11-20, no valoración
-      intrínseca. Representa un resultado adverso plausible si el crecimiento y la
-      generación de caja no sostienen las expectativas reflejadas en los objetivos
-      de analistas.
+    - El extremo bajo de consenso observado se usa como ancla de escenario.
+    - No se dispone de evidencia para cuantificar crecimiento por segmento, penetración
+      o retornos incrementales.
+    rationale: Ancla observada del extremo bajo del rango de objetivos de analistas,
+      no una valoración intrínseca propia. Se interpreta como un resultado desfavorable
+      plausible si el crecimiento y la generación de caja no compensan el descenso
+      observado del margen bruto.
     sources:
-    - as_of_date: '2026-11-20'
+    - as_of_date: '2026-12-02'
       name: stockanalysis
       url: https://stockanalysis.com/stocks/mdt/forecast/
-    target_price: 92
+    - as_of_date: '2026-10-30'
+      name: stockanalysis.com
+      url: https://stockanalysis.com/stocks/mdt/financials/
+    target_price: 95
   - falsifiers:
-    - Una caída sostenida del FCF o de los márgenes reportados debilitaría esta lectura
-      favorable.
+    - Deterioro posterior de ingresos, FCF o margen bruto.
+    - Un método de valoración con inputs fechados que justifique una ancla distinta.
     id: BULL
     key_assumptions:
-    - El extremo alto del consenso es una referencia de mercado, no un pronóstico
-      propio.
-    - El FCF reportado para FY 2026 supera al de FY 2025; no se dispone de evidencia
-      suficiente para extrapolar esa variación.
-    rationale: Ancla en el extremo alto del consenso observado al 2026-11-20, no valoración
-      intrínseca. Representa un resultado favorable plausible si se sostienen el crecimiento
-      reciente del FCF y los márgenes reportados; la evidencia no demuestra que ese
-      resultado vaya a ocurrir.
+    - El extremo alto de consenso observado se usa como ancla de escenario.
+    - La generación de FCF TTM reportada se mantiene, sin que el paquete permita inferir
+      una tasa futura.
+    rationale: Ancla observada del extremo alto del rango de objetivos de analistas,
+      no una valoración intrínseca propia. Representa el resultado favorable plausible
+      dentro del rango observado, condicionado a que la generación de caja y el crecimiento
+      reportados se sostengan; el paquete no permite cuantificar esa condición.
     sources:
-    - as_of_date: '2026-11-20'
+    - as_of_date: '2026-12-02'
       name: stockanalysis
       url: https://stockanalysis.com/stocks/mdt/forecast/
-    - as_of_date: '2026-07-31'
+    - as_of_date: '2026-10-30'
       name: stockanalysis.com
       url: https://stockanalysis.com/stocks/mdt/financials/
     target_price: 121
@@ -544,35 +891,38 @@ scenario_analysis:
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 58
+score_general: 69.75
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-11-20T16:45:10.388143-03:00'
+  calculado_at: '2026-12-02T11:00:24.996709-03:00'
   fuentes:
-    stockanalysis: 106.96
-    yfinance: 106.96154
-  mediana: 106.96
+    stockanalysis: 108.0
+    yfinance: 108.0
+  mediana: 108.0
   n_fuentes: 2
-  promedio: 106.96
+  promedio: 108.0
   source_references:
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-11-20T16:45:10.388143-03:00'
-    observed_date: '2026-11-20'
-    target_price: 106.96
+    observed_at: '2026-12-02T11:00:24.996709-03:00'
+    observed_date: '2026-12-02'
+    target_price: 108.0
     url: https://stockanalysis.com/stocks/mdt/forecast/
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: yfinance
-    observed_at: '2026-11-20T16:45:10.388143-03:00'
-    observed_date: '2026-11-20'
-    target_price: 106.96154
+    observed_at: '2026-12-02T11:00:24.996709-03:00'
+    observed_date: '2026-12-02'
+    target_price: 108.0
     url: https://finance.yahoo.com/quote/MDT/
   target_high: 121.0
-  target_low: 92.0
-tesis_inversion: Medtronic vende terapias y dispositivos médicos a sistemas de salud,
-  profesionales y pacientes, según el resumen financiero proporcionado. La evidencia
-  financiera muestra FCF positivo y margen bruto relativamente estable en los períodos
-  reportados, pero no basta para establecer la magnitud del crecimiento sostenible,
-  la reinversión necesaria, los retornos sobre capital o una ventaja competitiva durable.
+  target_low: 95.0
+tesis_inversion: Medtronic desarrolla, fabrica y vende terapias basadas en dispositivos
+  médicos y opera en Cardiovascular, Neuroscience y Medical Surgical, según el resumen
+  financiero de contexto al 2026-12-02. La evidencia muestra ingresos TTM de 37,945
+  y FCF TTM de 7,006 al 2026-10-30, junto con margen bruto TTM de 65.06%; no basta
+  para establecer el crecimiento orgánico, la reinversión incremental, los retornos
+  sobre capital ni la penetración de mercado. La tesis requiere validar si la escala
+  y la generación de caja sostienen crecimiento rentable sin erosión competitiva o
+  financiera.
 ticker: MDT
 version: '3.0'
