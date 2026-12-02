@@ -1,71 +1,114 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - CAGR de ingresos calculado a 7.04% usando datos TTM y FY2023
-  - FCF conversion estimado en 127.3% basado en FCF y utilidad neta
-  - Precio actual 208.79 USD (yfinance, 2026-10-30)
-  - Revenue TTM 43,138 millones (stockanalysis, 2026-09-30)
-  - FCF TTM 13,600 millones (stockanalysis, 2026-09-30)
-  - Interest coverage ratio 0 (stockanalysis, 2026-09-30)
+  - Las anclas de analistas permiten construir escenarios relativos, pero no constituyen
+    una valoración intrínseca.
+  - Los datos financieros disponibles son insuficientes para atribuir el crecimiento
+    a productos, reinversión o ventajas competitivas.
+  - Ingresos TTM de 43.138 millones y FCF TTM de 13.595 millones al 2026-09-30, según
+    StockAnalysis.
+  - Margen bruto TTM de 67,7% y current ratio de 1,02 al 2026-09-30, según StockAnalysis.
+  - Cotización de USD 180,45 al 2026-12-01 y rango de objetivos de analistas USD 175–240
+    observado al 2026-12-02.
   preguntas_abiertas:
-  - ¿Cuál es la evolución histórica de diluted shares para estimar dilution_yoy_pct?
-  - ¿Cómo impactarán futuras regulaciones específicas en la línea de productos sin
-    combustión?
-catalizadores_previos: &id001 []
+  - ¿Cuál es el crecimiento, penetración, cuota y rentabilidad por categoría y geografía?
+  - ¿Qué inversiones sostienen el crecimiento y qué retornos incrementales generan?
+  - ¿Cuál es el gasto por intereses verificable y cómo evoluciona la deuda junto con
+    EBITDA?
+  - ¿Qué expectativas de resultados están incorporadas en la cotización y en los objetivos
+    de analistas?
+catalizadores_previos: &id001
+- descripcion: Crecimiento de la cuota de mercado de productos sin combustión impulsa
+    ingresos y márgenes.
+  generated_at: '2026-11-20T18:25:16.601803-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-PM
+  probabilidad_anterior: null
+- descripcion: Permite mayor retorno de capital a accionistas y capacidad de inversión.
+  generated_at: '2026-11-20T18:25:16.601803-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-PM
+  probabilidad_anterior: null
+- descripcion: Podrían acelerar la adopción de tecnologías de reducción de daño.
+  generated_at: '2026-11-20T18:25:16.601803-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-PM
+  probabilidad_anterior: null
 clasificacion_oportunidad:
-  categoria: Multibagger
-  justificacion: Alta rentabilidad de FCF y crecimiento de ingresos sostenido respaldan
-    potencial de apreciación superior al promedio del sector.
+  categoria: Investigación requerida
+  justificacion: El paquete clasifica PM como RESEARCH_REQUIRED dentro del perfil
+    multibaggers; la evidencia disponible permite revisar tendencias financieras y
+    anclas de consenso, pero no sustenta una valoración intrínseca completa.
 comparativa_catalizadores: []
 dominio_business_quality:
-  analisis: Margen bruto estable alrededor del 68%, generación de efectivo consistente
-    y balance con liquidez suficiente pese a deuda neta moderada.
-  rating: A-
+  analisis: El resumen describe un negocio de tabaco con cigarrillos y productos sin
+    humo IQOS, VEEV y ZYN. Los datos disponibles muestran margen bruto TTM de 67,7%
+    al 2026-09-30 y crecimiento de ingresos en los períodos reportados; faltan datos
+    para evaluar ventaja competitiva, penetración, reinversión, ROIC y retornos incrementales.
+  rating: Evidencia parcial
 dominio_catalizadores:
-- catalizador: Expansión de IQOS y ZYN
-  descripcion: Crecimiento de la cuota de mercado de productos sin combustión impulsa
-    ingresos y márgenes.
-- catalizador: Generación de FCF superior al 120% de la utilidad neta
-  descripcion: Permite mayor retorno de capital a accionistas y capacidad de inversión.
-- catalizador: Posibles acuerdos de licencia o alianzas estratégicas
-  descripcion: Podrían acelerar la adopción de tecnologías de reducción de daño.
+- catalizador: 'Validar si el crecimiento reciente de ingresos continúa: ingresos
+    TTM reportados de 43.138 millones al 2026-09-30 frente a 40.648 millones en FY
+    2025.'
+  hito: Seguimiento de ingresos reportados en próximos períodos; el paquete no aporta
+    una fecha de publicación futura.
+  sources:
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/pm/financials/
+- catalizador: 'Comprobar la sostenibilidad del FCF: FCF TTM de 13.595 millones al
+    2026-09-30, frente a 10.664 millones en FY 2025; los períodos no son directamente
+    comparables en duración.'
+  hito: Comparar períodos anuales futuros equivalentes; no se proporciona una fecha
+    de hito.
+  sources:
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/pm/financials/
 dominio_esg_supply_chain: {}
 dominio_financial_health: {}
 dominio_growth: {}
 dominio_management: {}
 dominio_riesgos:
-- descripcion: Interest coverage ratio reportado es 0, indicando que los intereses
-    no están cubiertos por EBIT.
-  riesgo: Cobertura de intereses insuficiente
-- descripcion: Falta de historial de acciones diluidas impide evaluar la presión sobre
-    el EPS.
-  riesgo: Incógnita de dilución accionarial
-- descripcion: Posibles restricciones legales pueden afectar tanto a productos tradicionales
-    como a los de humo sin combustión.
-  riesgo: Regulación del tabaco
+- evidencia: StockAnalysis, período terminado 2026-09-30.
+  riesgo: 'Apalancamiento: la deuda total reportada supera el efectivo e inversiones
+    al 2026-09-30, aunque no se dispone de EBITDA compatible dentro de los campos
+    permitidos para calcular deuda neta/EBITDA.'
+  sources:
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/pm/financials/
+- evidencia: StockAnalysis, TTM al 2026-09-30.
+  riesgo: La cobertura de intereses reportada como 0 al 2026-09-30 requiere verificación;
+    el paquete no proporciona el gasto por intereses para recalcularla.
+  sources:
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/PM/statistics/
+- evidencia: No se proporcionan datos segmentarios, de mercado direccionable o de
+    inversión y retornos incrementales.
+  riesgo: El paquete no permite evaluar penetración, crecimiento por categoría, exposición
+    regulatoria, erosión competitiva ni retornos sobre el capital invertido.
+  sources: []
 error_mercado:
-  catalizador_cambio: Una normativa restrictiva en mercados clave (EE.UU., UE) que
-    limite la venta de productos de tabaco tradicional y reduzca la demanda de IQOS.
-  conclusion_error_valoracion: El rango de consenso podría estar sesgado al alza al
-    no reflejar plenamente los riesgos regulatorios emergentes.
-  consenso_actual:
-    currency: USD
-    high: 240.0
-    low: 175.0
-    mean: 212.69
-    source:
-    - as_of_date: '2026-11-20'
-      name: stockanalysis
-      url: https://stockanalysis.com/stocks/pm/forecast/
-    - as_of_date: '2026-11-20'
-      name: yfinance
-      url: https://finance.yahoo.com/quote/PM/
-  hipotesis_contraria: El mercado subestima riesgos regulatorios y la posible desaceleración
-    de la adopción de productos sin combustión.
-  razonamiento: El precio actual (208.79 USD) está cercano al promedio del consenso,
-    pero la exposición a regulaciones y la falta de datos de dilución generan incertidumbre
-    no capturada en los múltiplos.
-generated_at: '2026-11-20T18:25:16.601803-03:00'
+  catalizador_cambio: El paquete no identifica catalizadores corporativos fechados;
+    la evolución futura de ingresos, margen bruto y FCF sería relevante para validar
+    o refutar la tesis.
+  conclusion_error_valoracion: 'No puede establecerse un error de valoración con la
+    evidencia disponible: el consenso es una referencia de mercado, no una valoración
+    intrínseca.'
+  consenso_actual: La cotización observada fue USD 180,45 al 2026-12-01; el consenso
+    de precio objetivo observado fue USD 212,69, con rango USD 175–240 al 2026-12-02.
+  hipotesis_contraria: La mejora de ingresos y FCF observada podría no traducirse
+    en crecimiento duradero si se debilitan los productos sin humo o las ventajas
+    comerciales; el paquete no aporta datos para comprobar penetración, retención
+    ni cuota.
+  razonamiento: Las anclas de escenario proceden del rango de objetivos de analistas,
+    no de un modelo propio. Las métricas operativas proporcionadas describen resultados
+    históricos y TTM, pero no contienen expectativas de mercado detalladas.
+generated_at: '2026-12-02T11:59:22.191113-03:00'
 integridad_tesis: {}
 opinion_valoracion: ''
 opp_id: OPP-MB-PM
@@ -81,67 +124,79 @@ prompt_inputs:
   insider_ownership: 0
   name: Philip Morris International Inc.
   operating_margin: 41.87
-  pe_ratio: 26.96
+  pe_ratio: 26.24
   products: ''
   revenue: 43140000000.0
   revenue_growth: 7.87
-  roic: 33.63
+  roic: 34.2
   sector: Consumer Defensive
   ticker: PM
 ratios_investigados:
 - limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
     a sus inputs de evidencia.
   metric: revenue_cagr_3y_pct
-  period_end: '2026-09-30'
+  period_end: '2025-12-31'
   sources:
-  - as_of_date: '2026-11-20'
-    name: stockanalysis
+  - name: stockanalysis.com
     url: https://stockanalysis.com/stocks/pm/financials/
   status: unavailable
   unit: percent
   value: null
-- formula: FCF growth YoY según historial
+- formula: (FCF_t / FCF_t-1) - 1
   inputs:
-    fcf_growth_history_TTM: 34.3
-  limitations: null
+    fcf_growth_history:
+      FY_2025: -1.01
+    fcf_history:
+      FY_2024: 10773
+      FY_2025: 10664
+  limitations: Porcentaje FY 2025 reportado por la fuente; los FCF FY 2025 y FY 2024
+    son positivos y comparables en período.
   metric: fcf_growth_pct
-  period_end: '2026-09-30'
+  period_end: '2025-12-31'
   sources:
-  - as_of_date: '2026-11-20'
-    name: stockanalysis
+  - name: stockanalysis.com
     url: https://stockanalysis.com/stocks/pm/financials/
   status: reported
   unit: percent
-  value: 34.3
+  value: -1.01
 - limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
     a sus inputs de evidencia.
   metric: fcf_conversion_pct
   period_end: '2026-09-30'
   sources:
-  - as_of_date: '2026-11-20'
-    name: stockanalysis
-    url: https://stockanalysis.com/stocks/PM/statistics/
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/pm/financials/
   status: unavailable
   unit: percent
   value: null
-- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
-    a sus inputs de evidencia.
+- formula: (total_debt - cash_and_equivalents) / EBITDA
+  inputs:
+    net_cash_history:
+      Current_2026-09-30: -41038
+    total_debt_history:
+      Current_2026-09-30: 47731
+  limitations: 'No se puede validar la fórmula requerida con los campos permitidos:
+    falta un input de EBITDA respaldado por la URL financiera autorizada para este
+    ratio; la cifra net_cash no sustituye el denominador.'
   metric: net_debt_ebitda
   period_end: '2026-09-30'
   sources:
-  - as_of_date: '2026-11-20'
-    name: stockanalysis
-    url: https://stockanalysis.com/stocks/PM/statistics/
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/pm/financials/
   status: unavailable
   unit: x
   value: null
 - formula: (diluted_shares_t / diluted_shares_t-1) - 1
   inputs:
+    diluted_shares: null
     diluted_shares_history: null
-  limitations: No se dispone de historial de diluted shares ni de shares outstanding
-    histórico.
+    shares_outstanding: null
+    shares_outstanding_history: null
+  limitations: Faltan recuentos de acciones de dos períodos comparables con fuente
+    y URL HTTPS verificables en trusted_source_urls; el dato puntual de acciones no
+    permite calcular variación interanual.
   metric: dilution_yoy_pct
-  period_end: null
+  period_end: '2026-09-30'
   sources: []
   status: unavailable
   unit: percent
@@ -177,7 +232,7 @@ ratios_investigados:
   unit: percent
   value: null
 research_input_snapshot:
-  analysis_as_of_date: '2026-11-20'
+  analysis_as_of_date: '2026-12-02'
   business_model: Philip Morris International Inc. operates as a tobacco company.
     The company offers cigarettes and smoke-free products, including heat-not-burn,
     e-vapor, and oral nicotine products under the IQOS, VEEV, and ZYN brands; and
@@ -185,13 +240,352 @@ research_input_snapshot:
     The company was incorporated in 1987 and is headquartered in Stamford, Connecticut.
   capital_allocation: N/A
   ceo_tenure: 0
-  current_price: 208.7899932861328
-  current_price_as_of_date: '2026-10-30'
+  current_price: 180.4499969482422
+  current_price_as_of_date: '2026-12-01'
   current_price_source: yfinance
   debt_maturity_profile: N/A
   debt_to_equity: 0
   excess_return_roic_wacc: null
-  existing_wiki: ''
+  existing_wiki: '## 1. Visión General de la Compañía
+
+
+    Philip Morris International Inc. (PM) es una empresa global de tabaco y nicotina.
+    Su modelo combina la venta de cigarrillos con una transición hacia productos sin
+    combustión, incluidos productos de tabaco calentado como IQOS. La información
+    disponible también identifica VEEV y ZYN como productos relevantes para el seguimiento
+    de la transición, aunque no aporta cifras de ventas por marca.
+
+
+    La cadena de valor comprende abastecimiento de tabaco, nicotina y otros insumos;
+    desarrollo de productos y marcas; fabricación; cumplimiento regulatorio y control
+    de calidad; y comercialización dirigida a consumidores adultos. La empresa opera
+    en una industria madura y altamente regulada, expuesta a impuestos especiales,
+    restricciones de comercialización y cambios en las preferencias de los consumidores.
+
+
+    La cobertura geográfica se describe como global. Los datos de investigación señalan
+    a EE. UU. y la UE como jurisdicciones relevantes para el riesgo regulatorio, pero
+    no ofrecen un desglose de ingresos por país o región.
+
+
+    ## 2. Modelo de Negocio y Posición Competitiva
+
+
+    **Fuentes de ingresos y productos identificados**
+
+    - Cigarrillos.
+
+    - Productos de tabaco calentado, incluidos IQOS.
+
+    - La investigación también señala IQOS, VEEV y ZYN como productos cuya adopción
+    y rentabilidad deben monitorearse.
+
+
+    **Drivers de ingresos**
+
+    - Volúmenes y precios de cigarrillos y productos de nicotina.
+
+    - Adopción, cuota de mercado y rentabilidad de productos sin combustión.
+
+    - Expansión de IQOS y otros productos a nuevos mercados.
+
+    - Cambios regulatorios, fiscales y de preferencias del consumidor.
+
+
+    La evaluación de investigación caracteriza la posición competitiva como líder
+    y el moat como amplio. Los factores citados son marcas globales consolidadas,
+    capacidad de fijación de precios, escala de distribución y barreras regulatorias.
+    La transición tecnológica hacia productos sin combustión también puede crear oportunidades,
+    pero podría debilitar la posición si la adopción es lenta o si la competencia
+    reduce el crecimiento y la rentabilidad.
+
+
+    La compañía comparte riesgos sectoriales con [[MO]] y otras empresas vinculadas
+    al consumo masivo y a productos regulados, como [[DEO]], [[KO]] y [[CL]]. Estos
+    enlaces identifican compañías relacionadas, no implican que tengan modelos de
+    negocio idénticos.
+
+
+    ## 3. Perfil Financiero
+
+
+    Las cifras siguientes proceden de los outputs de investigación y no se acompañan,
+    en todos los casos, de referencias explícitas a los datos de origen. Deben tratarse
+    como métricas suministradas o estimaciones, no como cifras verificadas independientemente.
+
+
+    | Métrica | Valor informado | Periodo o estado | Observación |
+
+    |---|---:|---|---|
+
+    | Crecimiento de ingresos | 7,87% | Periodo no especificado en AOIF | Dato suministrado;
+    no se detalla la fórmula. |
+
+    | CAGR de ingresos | 7,04% | Estimación DDD con datos TTM y FY2023 | Inferencia
+    del análisis; no es directamente comparable sin aclarar periodos. |
+
+    | CAGR de ingresos a 3 años | No disponible | Periodo terminado el 2026-09-30
+    | Se descartó el cálculo por falta de referencias explícitas a los inputs. |
+
+    | Margen operativo | 41,87% | Periodo no especificado en AOIF | Dato suministrado.
+    |
+
+    | Margen bruto | Alrededor de 68% | Periodo no especificado en DDD | Descrito
+    como estable; sin serie histórica adjunta. |
+
+    | ROIC | 33,63% | Periodo no especificado en AOIF | Dato suministrado. |
+
+    | Crecimiento de FCF interanual | 34,3% | TTM, periodo terminado el 2026-09-30
+    | Reportado en DDD; fuente indicada: [Stock Analysis](https://stockanalysis.com/stocks/pm/financials/),
+    consulta al 2026-11-20. |
+
+    | Conversión de FCF sobre utilidad neta | 127,3% | Estimación DDD | Inferencia
+    basada en FCF y utilidad neta; faltan cifras de base en el input. |
+
+    | FCF yield | 0 | No especificado | AOIF indica que no permite una valoración
+    basada en flujo de caja; requiere validar la métrica y sus datos de origen. |
+
+    | Deuda y liquidez | Deuda neta moderada; liquidez suficiente | Evaluación cualitativa
+    DDD | No se proporcionan importes ni vencimientos. |
+
+    | Cobertura de intereses | 0 | Valor reportado en DDD | Señal de alerta frente
+    al umbral de 2,0 utilizado en el análisis; validar cálculo e inputs antes de concluir
+    que los intereses no están cubiertos. |
+
+    | Acciones diluidas | No disponible | — | No se puede calcular la dilución interanual
+    ni evaluar su efecto sobre el EPS. |
+
+
+    La investigación describe una tendencia financiera estable, elevada rentabilidad
+    y generación de efectivo consistente. Sin embargo, los datos disponibles no permiten
+    reconciliar con precisión el crecimiento de ingresos, calcular una conversión
+    de FCF independiente ni evaluar la estructura de vencimientos de la deuda.
+
+
+    ## 4. Management y Gobierno Corporativo
+
+
+    La evaluación AOIF califica la calidad del management como **buena** y la asignación
+    de capital como **creadora de valor**. También clasifica el alineamiento de insiders
+    como **débil**. Estos son juicios suministrados por la investigación; no se incluyen
+    datos sobre compensación, participación accionarial, transacciones de insiders
+    ni resultados de decisiones de capital que permitan verificarlos.
+
+
+    No hay información en los inputs sobre la composición del board, independencia
+    de sus miembros, comités, antigüedad o mecanismos de sucesión. Por tanto, no es
+    posible hacer una evaluación específica del gobierno corporativo.
+
+
+    ## 5. Tesis de Inversión
+
+
+    **Caso alcista — hipótesis de inversión**
+
+
+    PM podría combinar la rentabilidad de su negocio establecido con crecimiento adicional
+    si continúa la transición hacia productos sin combustión. La evaluación competitiva
+    destaca marcas globales, escala de distribución y capacidad de fijación de precios
+    como defensas competitivas. Los datos suministrados incluyen un ROIC de 33,63%,
+    un margen operativo de 41,87% y un crecimiento de FCF interanual reportado de
+    34,3%.
+
+
+    La expansión de IQOS y el crecimiento de productos como ZYN son catalizadores
+    potenciales: una mayor adopción y cuota de mercado podrían sostener ingresos y
+    márgenes. Una generación de FCF robusta también podría respaldar inversión y retornos
+    de capital, aunque los inputs no aportan cifras completas para validar la sostenibilidad
+    de esos usos.
+
+
+    **Grado de certeza:** el ROIC y el margen operativo son cifras suministradas sin
+    periodo ni referencias explícitas a los datos de origen; el crecimiento de FCF
+    de 34,3% se atribuye a [Stock Analysis](https://stockanalysis.com/stocks/pm/financials/)
+    con fecha de consulta 2026-11-20. La conversión de FCF de 127,3% es una inferencia,
+    no un hecho verificado.
+
+
+    Compañías relacionadas para comparar riesgos de consumo, marcas y exposición regulatoria
+    incluyen [[MO]] y [[DEO]]; no se dispone aquí de datos comparativos para concluir
+    sobre valoración o desempeño relativo.
+
+
+    ## 6. Riesgos y Contra-Tesis
+
+
+    **Caso bajista — hipótesis de inversión**
+
+
+    El mercado podría sobreestimar la persistencia del crecimiento y subestimar el
+    efecto de regulaciones más restrictivas, impuestos, litigios o limitaciones a
+    la comercialización y uso de productos de tabaco y nicotina. Una adopción más
+    lenta de productos sin combustión, o una competencia que reduzca su crecimiento
+    y rentabilidad, podría presionar ingresos y márgenes. La investigación clasifica
+    el riesgo regulatorio como de impacto alto y probabilidad alta, y el riesgo de
+    adopción lenta como de impacto alto y probabilidad media.
+
+
+    También hay incertidumbres financieras que limitan la confianza en la tesis: el
+    valor informado de cobertura de intereses es 0 y falta el historial de acciones
+    diluidas. Ambos datos requieren validación antes de usarse como conclusiones definitivas.
+
+
+    **Falsadores y señales de alerta identificados**
+
+    - Regulación restrictiva en EE. UU. o la UE.
+
+    - Disrupción de la cadena de suministro de materias primas.
+
+    - Desaceleración significativa de la demanda o de la adopción de productos sin
+    combustión.
+
+    - Falta de mejora en la cobertura de intereses, una vez validado el cálculo.
+
+
+    La tesis también quedaría debilitada si la expansión de IQOS no se tradujera en
+    mayor cuota de mercado o rentabilidad.
+
+
+    ## 7. Catalizadores y Timeline
+
+
+    Los inputs no especifican fechas de anuncio, lanzamiento o materialización de
+    los catalizadores. Por ello, el calendario es condicional y no una previsión de
+    eventos fechados.
+
+
+    | Catalizador o evento | Fecha esperada | Impacto potencial | Estado de evidencia
+    |
+
+    |---|---|---|---|
+
+    | Expansión de IQOS y crecimiento de productos sin combustión | Sin fecha especificada;
+    seguimiento continuo | Positivo si aumenta la adopción, la cuota de mercado y
+    la rentabilidad | Catalizador propuesto en DDD; no se aportan hitos concretos.
+    |
+
+    | Evolución de ZYN y VEEV | Sin fecha especificada; seguimiento continuo | Positivo
+    si el crecimiento de estas categorías contribuye a ingresos y márgenes | Productos
+    señalados en AOIF para monitoreo; sin datos de desempeño. |
+
+    | Generación y conversión de FCF | Próximos resultados financieros; fecha no proporcionada
+    | Positivo si se sostiene el crecimiento de FCF y se confirma su conversión |
+    FCF growth de 34,3% reportado para TTM; conversión de 127,3% estimada. |
+
+    | Cambios regulatorios en EE. UU. o la UE | Sin fecha especificada; evento contingente
+    | Negativo si restringen ventas, comercialización o demanda | Riesgo destacado
+    en DDD y AOIF. |
+
+
+    El análisis de escenarios usa un horizonte hasta el **2027-11-20**, con fecha
+    de elaboración **2026-11-20**. Estas fechas corresponden al marco del escenario,
+    no a fechas esperadas de eventos corporativos.
+
+
+    ## 8. Marco de Valoración
+
+
+    La valoración disponible debe tratarse como orientativa. AOIF informa un PER de
+    **26,96** y un EV/EBITDA de **16,46**, pero los inputs no identifican sus fechas,
+    bases de cálculo ni fuentes primarias. AOIF también informa un FCF yield de **0**
+    y señala que el valor intrínseco no puede estimarse con rigor a partir de los
+    datos disponibles.
+
+
+    DDD presenta un consenso de precios en USD de **175** a **240**, con media de
+    **212,69**, consultado el **2026-11-20**. El input indica un precio actual de
+    **208,79 USD**, cercano a la media; esa proximidad no confirma que la acción esté
+    correctamente valorada.
+
+
+    | Escenario | Precio objetivo | Horizonte | Supuestos principales |
+
+    |---|---:|---|---|
+
+    | Bajista | 175 USD | 2027-11-20 | Crecimiento de ingresos a 3 años cae a 2%;
+    el crecimiento de FCF se reduce a 5%; mayor presión regulatoria y menor adopción.
+    |
+
+    | Alcista | 240 USD | 2027-11-20 | CAGR de ingresos a 3 años se mantiene en 7%
+    o más; crecimiento de FCF se mantiene por encima de 30%; expansión acelerada y
+    estabilidad regulatoria. |
+
+
+    **Sensibilidad y límites**
+
+    - El escenario alcista depende de que continúen el crecimiento de productos sin
+    combustión y la expansión del FCF.
+
+    - El escenario bajista depende de una mayor presión regulatoria y de una desaceleración
+    de la adopción.
+
+    - No se proporcionan probabilidades para los escenarios; no corresponde calcular
+    un precio esperado ponderado.
+
+    - Los objetivos coinciden con los extremos del rango de consenso informado, no
+    con una valoración intrínseca independiente.
+
+    - La inconsistencia entre el FCF yield informado como cero y las afirmaciones
+    de generación robusta de FCF requiere reconciliación antes de emplear un modelo
+    basado en flujo de caja.
+
+
+    Fuentes del rango de consenso indicadas en DDD, consulta al 2026-11-20: [Stock
+    Analysis](https://stockanalysis.com/stocks/pm/forecast/) y [Yahoo Finance](https://finance.yahoo.com/quote/PM/).
+
+
+    ## 9. Preguntas Abiertas y Agenda de Investigación
+
+
+    1. ¿Cuál es la evolución histórica de acciones diluidas y cuál ha sido la dilución
+    interanual?
+
+    2. ¿Qué datos y fórmula sustentan la cobertura de intereses reportada como 0?
+    ¿Es un valor real o un problema de cálculo o disponibilidad?
+
+    3. ¿Cómo se reconcilian el FCF yield de 0, el crecimiento de FCF de 34,3% y la
+    conversión de FCF estimada en 127,3%?
+
+    4. ¿Qué periodos y definiciones sustentan los crecimientos de ingresos de 7,04%
+    y 7,87%? ¿Son comparables?
+
+    5. ¿Cuáles son los volúmenes, ingresos, márgenes y cuotas de mercado por producto,
+    categoría y geografía para IQOS, VEEV, ZYN y cigarrillos?
+
+    6. ¿Qué regulaciones específicas están propuestas o en vigor en EE. UU., la UE
+    y otros mercados clave, y cómo afectarían a cada categoría?
+
+    7. ¿Qué calendario de inversiones, lanzamientos o expansiones de IQOS está previsto
+    y qué indicadores confirmarían su éxito?
+
+    8. ¿Cuáles son los niveles, vencimientos y costos de la deuda, así como la cobertura
+    de liquidez bajo distintos escenarios?
+
+    9. ¿Qué evidencia sustenta las evaluaciones de asignación de capital, alineamiento
+    de insiders y calidad del management? ¿Cómo está compuesto el board?
+
+    10. ¿Qué datos de origen y fecha sustentan el PER, EV/EBITDA y precio actual utilizados
+    en la valoración?
+
+
+    **Fuentes disponibles en los inputs:** [Stock Analysis — financieros](https://stockanalysis.com/stocks/pm/financials/),
+    [Stock Analysis — previsión](https://stockanalysis.com/stocks/pm/forecast/) y
+    [Yahoo Finance — PM](https://finance.yahoo.com/quote/PM/), todas con fecha de
+    consulta indicada del **2026-11-20**.
+
+
+    ---
+
+
+    ## Related Companies
+
+
+    - **Same Sector**: [[ABEV|Ambev S.A.]], [[CL|Colgate-Palmolive Company]], [[COST|Costco
+    Wholesale Corporation]], [[DEO|Diageo plc]], [[FMX|Fomento Económico Mexicano,
+    S.A.B. de C.V.]], [[KO|The Coca-Cola Company]], [[MDLZ|Mondelez International,
+    Inc.]], [[MO|Altria Group, Inc.]]
+
+    - **Same Industry**: [[MO|Altria Group, Inc.]]'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": null, "field_sources": {"analyst_consensus":
     ["stockanalysis.com"], "beta_5y": ["stockanalysis.com"], "capex_history": ["stockanalysis.com"],
@@ -226,7 +620,7 @@ research_input_snapshot:
     ["stockanalysis.com"], "shares_outstanding": ["stockanalysis.com"], "short_pct_of_float":
     ["stockanalysis.com"], "short_ratio": ["stockanalysis.com"], "total_debt_history":
     ["stockanalysis.com"], "volume_avg": ["stockanalysis.com"]}, "observations": {},
-    "observed_at": "2026-11-20T21:25:01.009918+00:00", "period_end": "2026-09-30",
+    "observed_at": "2026-12-02T14:58:54.852436+00:00", "period_end": "2026-09-30",
     "sources_used": ["stockanalysis.com"]}'
   geography: ''
   insider_ownership: 0
@@ -244,7 +638,7 @@ research_input_snapshot:
     company was incorporated in 1987 and is headquartered in Stamford, Connecticut.
   revenue: 43140000000.0
   revenue_growth: 7.87
-  roic: 33.63
+  roic: 34.2
   scenario_financial_evidence:
     source_observations:
       cash_and_investments_history:
@@ -385,86 +779,105 @@ research_input_snapshot:
         unit: null
     validated_metric_observations: {}
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    240.0, "low": 175.0, "mean": 212.69, "median": 212.69, "observed_at": "2026-11-20T18:25:04.721907-03:00",
-    "sources": [{"as_of_date": "2026-11-20", "name": "stockanalysis", "observed_at":
-    "2026-11-20T18:25:04.721907-03:00", "observed_date": "2026-11-20", "target_price":
+    240.0, "low": 175.0, "mean": 212.69, "median": 212.69, "observed_at": "2026-12-02T11:58:57.975717-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T11:58:57.975717-03:00", "observed_date": "2026-12-02", "target_price":
     212.69, "url": "https://stockanalysis.com/stocks/pm/forecast/"}, {"as_of_date":
-    "2026-11-20", "name": "yfinance", "observed_at": "2026-11-20T18:25:04.721907-03:00",
-    "observed_date": "2026-11-20", "target_price": 212.6875, "url": "https://finance.yahoo.com/quote/PM/"}]},
-    "current_quote": {"as_of_date": "2026-10-30", "currency": "USD", "price": 208.7899932861328,
-    "sources": [{"as_of_date": "2026-10-30", "name": "yfinance", "url": "https://finance.yahoo.com/quote/PM/"}]}}'
+    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T11:58:57.975717-03:00",
+    "observed_date": "2026-12-02", "target_price": 212.6875, "url": "https://finance.yahoo.com/quote/PM/"}]},
+    "current_quote": {"as_of_date": "2026-12-01", "currency": "USD", "price": 180.4499969482422,
+    "sources": [{"as_of_date": "2026-12-01", "name": "yfinance", "url": "https://finance.yahoo.com/quote/PM/"}]}}'
   sector: Consumer Defensive
   ticker: PM
 research_trigger:
-  discovery_snapshot_hash: 54a8ebcdd19ba2bbf4214fe1d4908bc2e5bc6666cdd95ee0f1a2000dd62cee90
+  discovery_snapshot_hash: 401777da008146c957cc661849dcfdf03e3e477cd682c0ad4901110e6821f2e1
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: 00b94ece514cb4c63995e62938f0babd044f43c3659ae11ed793be8c285cc7da
+    sha256: 4801de5dc451a303e31194eeeb55bd4b843524ab848d8b3ecc04e748a4026070
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   trigger_type: monthly
-  triggered_at: '2026-11-20T18:25:16.601803-03:00'
+  triggered_at: '2026-12-02T11:59:22.191113-03:00'
 resumen_ejecutivo: ''
 risk_flags:
-- detail: Interest coverage ratio reportado es 0, inferior al umbral de 2.0.
-  observed_value: 0
-  risk: interest_coverage_below_threshold
-  threshold: 2.0
-- detail: Falta información de diluted shares para calcular dilución YoY.
-  risk: dilution_yoy_missing
-- detail: No se cuenta con series históricas de acciones para calcular CAGR de share
-    count.
-  risk: share_count_cagr_missing
+- metric: current_ratio
+  observation: 1.02 al 2026-09-30; no cruza el umbral.
+  source:
+    name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/PM/statistics/
+  threshold: below 0.5
+- metric: dilution_yoy_pct
+  observation: No disponible; faltan recuentos de acciones comparables.
+  threshold: above 10 percent
+- metric: interest_coverage
+  observation: La cobertura reportada es 0 al 2026-09-30 y estaría por debajo del
+    umbral; el paquete no aporta gasto por intereses para validarla independientemente.
+  source:
+    name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/PM/statistics/
+  threshold: below 2.0x
+- metric: negative_fcf_runway_months
+  observation: No aplica al FCF TTM reportado como positivo al 2026-09-30.
+  threshold: below 12 months
+- metric: net_debt_ebitda
+  observation: No disponible bajo los campos y URL autorizados para el cálculo.
+  threshold: above 4.0x
+- metric: share_count_cagr_3y_pct
+  observation: No disponible; no se proporcionan recuentos históricos verificables.
+  threshold: above 5 percent
 scenario_analysis:
-  as_of_date: '2026-11-20'
+  as_of_date: '2026-12-02'
   currency: USD
-  horizon_date: '2027-11-20'
+  horizon_date: '2027-12-02'
   scenarios:
   - falsifiers:
-    - Lanzamiento exitoso de IQOS en nuevos mercados
-    - Mejora de la cobertura de intereses
+    - Una valoración independiente basada en datos financieros y supuestos defendibles
+      que justifique una ancla inferior o superior.
+    - Evidencia operativa futura que confirme o refute la continuidad del crecimiento
+      y del FCF.
     id: BEAR
     key_assumptions:
-    - Crecimiento de ingresos CAGR 3y cae a 2%
-    - FCF conversion se mantiene pero FCF growth se reduce a 5%
-    - Interest coverage sigue insuficiente
-    rationale: Supone mayor presión regulatoria y desaceleración de la adopción de
-      productos sin combustión, reduciendo ingresos y márgenes.
+    - Se usa el mínimo del rango observado de analistas como ancla, no como valor
+      intrínseco propio.
+    - El paquete no permite cuantificar el impacto de una posible erosión de productos,
+      regulación o menor crecimiento.
+    rationale: 'Ancla observada: extremo inferior del rango de objetivos de analistas
+      al 2026-12-02. Es el resultado bajista relativo dentro de las anclas disponibles;
+      el paquete no aporta supuestos de negocio cuantificados que justifiquen una
+      valoración intrínseca diferente.'
     sources:
-    - as_of_date: '2026-11-20'
+    - as_of_date: '2026-12-02'
       name: stockanalysis
       url: https://stockanalysis.com/stocks/pm/forecast/
-    - as_of_date: '2026-11-20'
-      name: yfinance
-      url: https://finance.yahoo.com/quote/PM/
-    target_price: 175.0
+    target_price: 175
   - falsifiers:
-    - Regulación restrictiva inesperada
-    - Caída significativa de la demanda de productos sin combustión
+    - Una valoración independiente basada en datos financieros y supuestos defendibles
+      que justifique una ancla inferior o superior.
+    - Evidencia operativa futura que contradiga la continuidad del crecimiento y del
+      FCF.
     id: BULL
     key_assumptions:
-    - CAGR de ingresos 3y mantiene 7%+
-    - FCF growth mantiene 30%+
-    - Net debt/EBITDA se reduce a <2x
-    rationale: Supone expansión acelerada de productos sin combustión, mejora de márgenes
-      y estabilidad regulatoria, impulsando ingresos y flujo de caja.
+    - Se usa el máximo del rango observado de analistas como ancla, no como valor
+      intrínseco propio.
+    - Los ingresos y el FCF recientes podrían ser relevantes para la tesis, pero el
+      paquete no demuestra su sostenibilidad ni su relación causal con productos específicos.
+    rationale: 'Ancla observada: extremo superior del rango de objetivos de analistas
+      al 2026-12-02. Es el resultado alcista relativo dentro de las anclas disponibles;
+      no representa una valoración intrínseca ni una garantía.'
     sources:
-    - as_of_date: '2026-11-20'
+    - as_of_date: '2026-12-02'
       name: stockanalysis
       url: https://stockanalysis.com/stocks/pm/forecast/
-    - as_of_date: '2026-11-20'
-      name: yfinance
-      url: https://finance.yahoo.com/quote/PM/
-    target_price: 240.0
+    target_price: 240
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 87.27
+score_general: 69.97
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-11-20T18:25:04.721907-03:00'
+  calculado_at: '2026-12-02T11:58:57.975717-03:00'
   fuentes:
     stockanalysis: 212.69
     yfinance: 212.6875
@@ -472,23 +885,25 @@ target_consensus:
   n_fuentes: 2
   promedio: 212.69
   source_references:
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-11-20T18:25:04.721907-03:00'
-    observed_date: '2026-11-20'
+    observed_at: '2026-12-02T11:58:57.975717-03:00'
+    observed_date: '2026-12-02'
     target_price: 212.69
     url: https://stockanalysis.com/stocks/pm/forecast/
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: yfinance
-    observed_at: '2026-11-20T18:25:04.721907-03:00'
-    observed_date: '2026-11-20'
+    observed_at: '2026-12-02T11:58:57.975717-03:00'
+    observed_date: '2026-12-02'
     target_price: 212.6875
     url: https://finance.yahoo.com/quote/PM/
   target_high: 240.0
   target_low: 175.0
-tesis_inversion: Philip Morris International combina generación de flujo de caja libre
-  robusta con una transición hacia productos sin combustión, lo que permite financiar
-  crecimiento y devolver capital, aunque la exposición regulatoria y la ausencia de
-  datos de dilución representan riesgos clave.
+tesis_inversion: La tesis a investigar es si el crecimiento de ingresos y FCF observado
+  puede mantenerse mediante los productos sin humo, preservando márgenes y retornos
+  de capital. El paquete describe las marcas IQOS, VEEV y ZYN, pero no aporta datos
+  de penetración, inversión, retornos incrementales, competencia, regulación ni asignación
+  de capital suficientes para confirmar el mecanismo de crecimiento o una ventaja
+  competitiva sostenible.
 ticker: PM
 version: '3.0'

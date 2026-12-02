@@ -1,200 +1,203 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: La producción media diaria del TTM terminado el 2027-09-30 es inferior
-      al 103% de la del TTM terminado el 2026-09-30.
+  - condition: La producción promedio del cuarto trimestre de 2027 es inferior al
+      105% de la producción promedio del trimestre de referencia.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía informa una caída interanual de al menos un 3% en la producción
-      media diaria durante dos trimestres consecutivos antes del 2027-09-30.
+  - condition: La empresa informa una reducción persistente de producción atribuible
+      a declive, retrasos de proyectos o interrupciones operativas que haga improbable
+      alcanzar el umbral antes de la fecha objetivo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La producción media diaria del TTM terminado el 2027-09-30 es inferior al 103%
-    de la del TTM terminado el 2026-09-30.
-  - La compañía informa una caída interanual de al menos un 3% en la producción media
-    diaria durante dos trimestres consecutivos antes del 2027-09-30.
+  - La producción promedio del cuarto trimestre de 2027 es inferior al 105% de la
+    producción promedio del trimestre de referencia.
+  - La empresa informa una reducción persistente de producción atribuible a declive,
+    retrasos de proyectos o interrupciones operativas que haga improbable alcanzar
+    el umbral antes de la fecha objetivo.
   horizon: medio
   id: H1-OPP-MB-PBR
   opportunity_id: OPP-MB-PBR
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-30'
-    expected: 3.0
+    deadline: '2027-12-31'
+    expected: 5.0
     met: null
-    metric: Cambio porcentual de la producción media diaria de petróleo y gas frente
-      al TTM terminado el 2026-09-30
-    prediction: La producción media diaria de petróleo y gas reportada para los cuatro
-      trimestres terminados el 2027-09-30 será al menos un 3% superior a la producción
-      media diaria del TTM terminado el 2026-09-30.
-    unit: porcentaje
-  priority: critical
+    metric: Cambio porcentual de la producción promedio trimestral de petróleo y gas
+      frente al trimestre de referencia
+    prediction: La producción promedio trimestral de petróleo y gas, expresada en
+      barriles equivalentes de petróleo por día y según la definición publicada por
+      Petrobras, será al menos 5% superior a la del último trimestre reportado antes
+      del 2026-12-02.
+    unit: '%'
+  priority: important
   probability: 0.5
-  rationale: La producción es un determinante directo del volumen de ventas y de la
-    generación de caja. El contexto confirma que existen datos de ingresos, beneficio
-    neto y flujo de caja libre para el TTM terminado el 2026-09-30, pero no aporta
-    una serie que permita validar crecimiento productivo. Por ello, la hipótesis se
-    contrasta contra la producción media diaria del TTM informado por la compañía.
-  review_trigger: Dejar de creerla si Petrobras informa dos trimestres consecutivos
-    de descenso interanual de al menos el 3% en producción media diaria, o si la cifra
-    del TTM terminado el 2027-09-30 no alcanza el umbral del 3%.
+  rationale: La actividad integrada de exploración y producción puede impulsar el
+    volumen si las nuevas capacidades y proyectos compensan el declive natural de
+    los campos existentes. La información disponible no confirma el calendario ni
+    la magnitud de esos aumentos, por lo que la hipótesis debe verificarse contra
+    los datos operativos trimestrales.
+  review_trigger: Dejar de creerla si, al publicarse los resultados operativos del
+    segundo trimestre de 2027, la producción promedio acumulada de los dos últimos
+    trimestres informados no supera en al menos 2% la del trimestre de referencia
+    y la empresa no mantiene una previsión operativa que permita alcanzar el objetivo.
   secondary_hypotheses: []
-  statement: La producción de petróleo y gas de Petrobras crecerá durante los próximos
-    doce meses, apoyando la capacidad operativa del negocio.
+  statement: La producción promedio de petróleo y gas de Petrobras aumentará al menos
+    un 5% frente al último trimestre con datos publicados a la fecha de corte, para
+    el cuarto trimestre de 2027.
   status: ACTIVE
   ticker: PBR
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El flujo de caja libre acumulado para los cuatro trimestres terminados
-      el 2027-09-30 es igual o inferior a cero.
+  - condition: El FCF acumulado de los cuatro trimestres terminados en la fecha objetivo
+      es igual o inferior a cero.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía reporta flujo de caja libre negativo en tres o más trimestres
-      consecutivos dentro del periodo evaluado.
+  - condition: Dos informes trimestrales consecutivos muestran FCF negativo y la empresa
+      atribuye el resultado a una reducción estructural de generación de caja, no
+      a una variación temporal del capital de trabajo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El flujo de caja libre acumulado para los cuatro trimestres terminados el 2027-09-30
-    es igual o inferior a cero.
-  - La compañía reporta flujo de caja libre negativo en tres o más trimestres consecutivos
-    dentro del periodo evaluado.
+  - El FCF acumulado de los cuatro trimestres terminados en la fecha objetivo es igual
+    o inferior a cero.
+  - Dos informes trimestrales consecutivos muestran FCF negativo y la empresa atribuye
+    el resultado a una reducción estructural de generación de caja, no a una variación
+    temporal del capital de trabajo.
   horizon: medio
   id: H2-OPP-MB-PBR
   opportunity_id: OPP-MB-PBR
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-30'
+    deadline: '2027-12-31'
     expected: 0.0
     met: null
-    metric: Flujo de caja libre acumulado en los cuatro trimestres terminados el 2027-09-30
-    prediction: El flujo de caja libre acumulado entre el 2026-10-01 y el 2027-09-30
-      será superior a cero, usando la definición y moneda de reporte de Petrobras
-      de forma consistente.
-    unit: USD, estrictamente superior a cero
+    metric: FCF acumulado en los cuatro trimestres terminados en la fecha objetivo
+    prediction: El flujo de caja libre acumulado en los cuatro trimestres terminados
+      el 2027-12-31 será mayor que cero, utilizando la definición de FCF publicada
+      por Petrobras y expresándolo en reales brasileños.
+    unit: BRL; estrictamente mayor que 0
   priority: critical
   probability: 0.5
-  rationale: El contexto confirma flujo de caja libre reportado para el TTM terminado
-    el 2026-09-30, pero no aporta su importe ni permite establecer una tendencia.
-    La hipótesis pone a prueba si la caja operativa puede cubrir inversión y otros
-    usos de efectivo durante un periodo futuro completo.
-  review_trigger: Dejar de creerla si el flujo de caja libre acumulado pasa a ser
-    negativo en la actualización de los cuatro trimestres más recientes, o, como máximo,
-    cuando se publiquen los resultados del trimestre terminado el 2027-09-30.
+  rationale: La compañía reportaba FCF TTM positivo a la fecha de corte, y su actividad
+    integrada puede generar caja a través de distintas etapas de la cadena energética.
+    La continuidad dependerá de precios, volúmenes, inversiones, costos y capital
+    de trabajo; la evidencia disponible no permite cuantificar la conversión de resultados
+    en caja.
+  review_trigger: Dejar de creerla si el FCF acumulado de los cuatro trimestres más
+    recientes pasa a ser negativo y permanece así en dos informes trimestrales consecutivos
+    antes del 2027-12-31.
   secondary_hypotheses:
   - H1-OPP-MB-PBR
-  statement: Petrobras mantendrá una generación de flujo de caja libre positiva durante
-    los doce meses siguientes al corte, pese a la exposición a precios cíclicos y
-    a sus necesidades de inversión.
+  statement: Petrobras mantendrá flujo de caja libre acumulado positivo durante los
+    cuatro trimestres que terminen en el cuarto trimestre de 2027.
   status: ACTIVE
   ticker: PBR
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La razón entre flujo de caja operativo y capex de los cuatro trimestres
-      terminados el 2027-09-30 es inferior a 1,0x.
+  - condition: La deuda neta reportada al cierre del cuarto trimestre de 2027 es superior
+      a cero.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Petrobras informa un aumento neto de deuda atribuible explícitamente
-      a financiar capex durante el periodo, junto con cobertura de capex inferior
-      a 1,0x.
+  - condition: La empresa cambia la definición o el perímetro de su métrica y, al
+      recalcular los periodos comparativos con una base consistente, deja de mostrar
+      caja neta.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La razón entre flujo de caja operativo y capex de los cuatro trimestres terminados
-    el 2027-09-30 es inferior a 1,0x.
-  - Petrobras informa un aumento neto de deuda atribuible explícitamente a financiar
-    capex durante el periodo, junto con cobertura de capex inferior a 1,0x.
+  - La deuda neta reportada al cierre del cuarto trimestre de 2027 es superior a cero.
+  - La empresa cambia la definición o el perímetro de su métrica y, al recalcular
+    los periodos comparativos con una base consistente, deja de mostrar caja neta.
   horizon: medio
   id: H3-OPP-MB-PBR
   opportunity_id: OPP-MB-PBR
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-30'
-    expected: 1.0
+    deadline: '2027-12-31'
+    expected: 0.0
     met: null
-    metric: Flujo de caja operativo acumulado dividido por capex acumulado
-    prediction: Entre el 2026-10-01 y el 2027-09-30, el flujo de caja operativo dividido
-      por el capex será al menos 1,0x, calculado con cifras acumuladas de los mismos
-      cuatro trimestres.
-    unit: veces, como mínimo
+    metric: Deuda neta reportada al cierre del periodo
+    prediction: La deuda neta reportada por Petrobras al 2027-12-31 será igual o inferior
+      a cero BRL, usando la definición y el perímetro publicados por la empresa.
+    unit: BRL; igual o inferior a 0
   priority: important
   probability: 0.5
-  rationale: La capacidad de sostener reinversión depende de que el flujo de caja
-    operativo sea suficiente frente a las inversiones. El contexto no permite validar
-    retornos sobre capital ni la financiación de la inversión; esta hipótesis mide
-    directamente esa cobertura y no presupone una asignación específica de dividendos
-    o recompras.
-  review_trigger: Dejar de creerla si la cobertura acumulada de capex cae por debajo
-    de 1,0x en dos actualizaciones trimestrales consecutivas, o si la medición definitiva
-    al 2027-09-30 queda por debajo de ese nivel.
+  rationale: La métrica de caja neta reportada era negativa para deuda neta en la
+    evidencia disponible, lo que constituye un punto de partida favorable. Sin datos
+    comparables de apalancamiento neto/EBITDA ni información suficiente sobre la evolución
+    de deuda, inversiones y distribuciones, su persistencia es incierta.
+  review_trigger: Dejar de creerla si un informe trimestral anterior al 2027-12-31
+    muestra deuda neta positiva y Petrobras no prevé volver a caja neta antes del
+    cierre de 2027.
   secondary_hypotheses:
-  - H1-OPP-MB-PBR
   - H2-OPP-MB-PBR
-  statement: La generación de caja operativa cubrirá la inversión de capital en los
-    doce meses siguientes al corte, permitiendo reinvertir sin depender de un aumento
-    neto de deuda para financiar el capex.
+  statement: Petrobras conservará una posición de caja neta, según su métrica corporativa
+    de deuda neta, al cierre del cuarto trimestre de 2027.
   status: ACTIVE
   ticker: PBR
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de PBR menos la rentabilidad total de la cesta
-      definida es inferior a 5 puntos porcentuales al 2027-11-21.
+  - condition: La rentabilidad total de PBR menos la rentabilidad total de EWZ es
+      inferior a 5 puntos porcentuales en la fecha objetivo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: PBR obtiene una rentabilidad total inferior a la de la cesta comparativa
-      al término del periodo.
+  - condition: La rentabilidad total de PBR es inferior a la de EWZ al cierre de cualquier
+      ventana de 12 meses concluida antes de la fecha objetivo y no recupera la diferencia
+      hasta el 2027-12-02.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de PBR menos la rentabilidad total de la cesta definida
-    es inferior a 5 puntos porcentuales al 2027-11-21.
-  - PBR obtiene una rentabilidad total inferior a la de la cesta comparativa al término
-    del periodo.
+  - La rentabilidad total de PBR menos la rentabilidad total de EWZ es inferior a
+    5 puntos porcentuales en la fecha objetivo.
+  - La rentabilidad total de PBR es inferior a la de EWZ al cierre de cualquier ventana
+    de 12 meses concluida antes de la fecha objetivo y no recupera la diferencia hasta
+    el 2027-12-02.
   horizon: medio
   id: H4-OPP-MB-PBR
   opportunity_id: OPP-MB-PBR
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-21'
+    deadline: '2027-12-02'
     expected: 5.0
     met: null
-    metric: Rentabilidad total de PBR menos rentabilidad total de la cesta equiponderada
-      de pares
-    prediction: La rentabilidad total de PBR, incluidos dividendos y medida en dólares
-      estadounidenses, superará en al menos 5 puntos porcentuales la rentabilidad
-      total de una cesta equiponderada de Exxon Mobil, Chevron, Shell, BP y TotalEnergies
-      entre el 2026-11-21 y el 2027-11-21.
+    metric: Exceso de rentabilidad total de PBR frente a EWZ en 12 meses
+    prediction: Entre el 2026-12-02 y el 2027-12-02, la rentabilidad total de PBR
+      en USD, ajustada por dividendos y acciones corporativas, excederá en al menos
+      5 puntos porcentuales la rentabilidad total de EWZ en USD durante el mismo intervalo.
     unit: puntos porcentuales
-  priority: important
+  priority: informational
   probability: 0.5
-  rationale: La distancia limitada entre el precio y el objetivo medio indicada en
-    el contexto no demuestra por sí sola infravaloración. Una comparación de rentabilidad
-    total contra pares permite contrastar si la generación de caja y la actividad
-    operativa se traducen en un resultado de mercado superior, sin inferir un precio
-    objetivo no disponible.
-  review_trigger: Dejar de creerla si, al cierre de cualquier trimestre, el rendimiento
-    relativo acumulado de PBR frente a la cesta es inferior a -10 puntos porcentuales
-    y la diferencia no se explica por un error de cotización o de tratamiento de dividendos;
-    la evaluación definitiva se realizará el 2027-11-21.
+  rationale: El momentum de 12 meses de PBR era elevado según el contexto, lo que
+    permite plantear una hipótesis contrastable de continuación relativa. Sin embargo,
+    la volatilidad también era elevada y no se proporcionan datos de valoración ni
+    un escenario implícito en el precio; por ello, la señal de momentum es una base
+    limitada y no demuestra que la acción esté barata.
+  review_trigger: Dejar de creerla si al 2027-06-02 la rentabilidad total de PBR desde
+    la fecha de corte está al menos 10 puntos porcentuales por debajo de la de EWZ
+    y no existe una reversión observable en los tres meses siguientes.
   secondary_hypotheses:
   - H1-OPP-MB-PBR
   - H2-OPP-MB-PBR
-  statement: La rentabilidad total para el accionista de PBR superará la de una cesta
-    comparable de petroleras integradas durante los doce meses siguientes al corte.
+  - H3-OPP-MB-PBR
+  statement: La rentabilidad total de la acción preferente ADR de Petrobras (PBR),
+    incluidos dividendos, superará en al menos 5 puntos porcentuales la rentabilidad
+    total de EWZ durante los 12 meses posteriores a la fecha de corte.
   status: ACTIVE
   ticker: PBR
   version: 1

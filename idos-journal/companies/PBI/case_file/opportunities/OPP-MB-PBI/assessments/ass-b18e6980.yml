@@ -1,0 +1,31 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Research requerido; calidad de evidencia fundamental incompleta'
+- 'Market error: No se puede validar un error de valoración con la evidencia disponible.
+  Los objetivos de analistas son anclas observadas, no una valoración intrínseca independiente.'
+- 'Thesis: La tesis a investigar es si la mejora reciente de caja y margen bruto de
+  Pitney Bowes puede sostenerse mientras estabiliza ingresos y gestiona su deuda.
+  La evidencia disponible no permite confirmar cr'
+generated_at: '2026-12-02T11:50:59.086013-03:00'
+id: ass-b18e6980
+recommendation: REVIEW
+risks:
+- detalle: Los ingresos reportados fueron USD 1.863 millones en TTM al 2026-09-30
+    frente a USD 2.483 millones en FY 2022; los períodos no son comparables como una
+    serie anual uniforme.
+  riesgo: Ingresos en contracción
+- detalle: El net cash reportado fue negativo por USD 1.724 millones al 2026-09-30
+    y la cobertura de intereses reportada figura como 0x; esta última cifra requiere
+    validación.
+  riesgo: Apalancamiento y cobertura
+- detalle: El FCF TTM al 2026-09-30 fue USD 504,62 millones, frente a USD 316,98 millones
+    en FY 2025; la evidencia entregada no explica sus impulsores ni su recurrencia.
+  riesgo: Sostenibilidad del FCF
+- detalle: No se proporcionan series de acciones diluidas ni insumos suficientes para
+    validar el crecimiento de acciones o deuda neta/EBITDA con la lista de inputs
+    permitidos.
+  riesgo: Datos incompletos para evaluar capital
+score: 64
+status: COMPLETED
+version: '3.0'

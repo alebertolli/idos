@@ -1,204 +1,200 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento interanual de ingresos de los últimos doce meses es
-      inferior al 8% en la fecha objetivo.
+  - condition: El TPV comparable de 2027 crece menos de 12% interanual.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Una reformulación de estados financieros reduce el crecimiento calculado
-      por debajo del 8%.
+  - condition: La empresa deja de divulgar TPV comparable y no es posible verificar
+      el crecimiento mediante información pública equivalente.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El crecimiento interanual de ingresos de los últimos doce meses es inferior al
-    8% en la fecha objetivo.
-  - Una reformulación de estados financieros reduce el crecimiento calculado por debajo
-    del 8%.
+  - El TPV comparable de 2027 crece menos de 12% interanual.
+  - La empresa deja de divulgar TPV comparable y no es posible verificar el crecimiento
+    mediante información pública equivalente.
   horizon: medio
   id: H1-OPP-MB-PAGS
   opportunity_id: OPP-MB-PAGS
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-20'
-    expected: 8.0
+    deadline: '2028-04-30'
+    expected: 12.0
     met: null
-    metric: Crecimiento interanual de ingresos de últimos doce meses
-    prediction: A 2027-11-20, los ingresos de los últimos doce meses serán al menos
-      un 8% superiores a los ingresos de los doce meses previos, medidos en reales
-      y con la misma definición contable.
-    unit: porcentaje mínimo
-  priority: important
+    metric: Crecimiento interanual del TPV de 2027
+    prediction: El TPV total reportado para el ejercicio 2027 en reales brasileños
+      será al menos 12% superior al del ejercicio 2026, medido de forma comparable
+      y sin efecto de conversión de moneda.
+    unit: '%'
+  priority: critical
   probability: 0.5
-  rationale: Los datos disponibles muestran crecimiento de ingresos entre FY 2022
-    y FY 2025, lo que respalda una hipótesis de continuidad, aunque no permite identificar
-    sus motores ni extrapolar la tasa histórica. La hipótesis se limita a un umbral
-    moderado y verificable.
-  review_trigger: Dejar de creerla si dos informes trimestrales consecutivos publicados
-    antes de 2027-11-20 muestran ingresos interanuales decrecientes, o si la compañía
-    comunica una contracción estructural de su actividad principal.
+  rationale: La oferta integrada de pagos y servicios financieros puede atraer y retener
+    comercios al simplificar cobros y acceso a servicios bancarios. El contexto señala
+    crecimiento de ingresos, pero no aporta datos suficientes para demostrar la penetración
+    del mercado ni la durabilidad de la tendencia; por ello, el crecimiento del volumen
+    de pagos debe verificarse directamente.
+  review_trigger: Dejar de creerla si el TPV comparable de 2027 crece menos de 12%
+    interanual, según los resultados anuales divulgados a más tardar el 2028-04-30.
   secondary_hypotheses: []
-  statement: PAGS mantendrá el crecimiento de ingresos durante los próximos doce meses,
-    sin depender únicamente de una comparación favorable con FY 2025.
+  statement: PagSeguro mantendrá crecimiento de actividad en pagos durante 2027, impulsado
+    por la adopción de sus soluciones entre comercios pequeños y medianos.
   status: ACTIVE
   ticker: PAGS
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El FCF acumulado de los últimos doce meses es igual o inferior a cero
-      en la fecha objetivo.
+  - condition: El FCF de los doce meses terminados el 2027-12-31 es negativo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El margen de FCF de últimos doce meses cae más de 2 puntos porcentuales
-      frente al valor calculado con datos comparables al corte.
+  - condition: El margen de FCF resulta inferior a 5%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La positividad del FCF depende de partidas no recurrentes o de una
-      reducción de inversión que la compañía no pueda sostener.
+  - condition: El FCF positivo depende principalmente de una variación favorable de
+      capital de trabajo que se revierte en los dos trimestres siguientes.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El FCF acumulado de los últimos doce meses es igual o inferior a cero en la fecha
-    objetivo.
-  - El margen de FCF de últimos doce meses cae más de 2 puntos porcentuales frente
-    al valor calculado con datos comparables al corte.
-  - La positividad del FCF depende de partidas no recurrentes o de una reducción de
-    inversión que la compañía no pueda sostener.
+  - El FCF de los doce meses terminados el 2027-12-31 es negativo.
+  - El margen de FCF resulta inferior a 5%.
+  - El FCF positivo depende principalmente de una variación favorable de capital de
+    trabajo que se revierte en los dos trimestres siguientes.
   horizon: medio
   id: H2-OPP-MB-PAGS
   opportunity_id: OPP-MB-PAGS
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-20'
-    expected: 0.0
+    deadline: '2028-04-30'
+    expected: 5.0
     met: null
-    metric: FCF de últimos doce meses y cambio del margen de FCF frente al corte
-    prediction: A 2027-11-20, el FCF acumulado de los últimos doce meses será positivo
-      y su margen sobre ingresos no estará más de 2 puntos porcentuales por debajo
-      del margen de FCF TTM observado al 2026-11-20.
-    unit: FCF positivo; caída del margen no superior a 2 puntos porcentuales
+    metric: Margen de FCF en los doce meses terminados el 2027-12-31
+    prediction: En los doce meses terminados el 2027-12-31, el FCF definido como flujo
+      de efectivo de operaciones menos compras de propiedad y equipo e intangibles
+      será positivo y su margen sobre ingresos será de al menos 5%; la misma definición
+      se aplicará a ambos periodos comparados.
+    unit: '% de ingresos'
   priority: critical
   probability: 0.5
-  rationale: El paquete reporta FCF TTM positivo y un margen bruto TTM de 51,75%,
-    señales compatibles con generación de caja, pero no aporta el valor del FCF, su
-    margen ni su composición. Por ello, la prueba compara el margen futuro con el
-    margen TTM observado al corte, en vez de asumir una cifra absoluta no disponible.
-  review_trigger: Dejar de creerla si el FCF de últimos doce meses se vuelve negativo
-    en dos informes trimestrales consecutivos o si la compañía atribuye la conversión
-    positiva a factores no recurrentes que desaparecen.
+  rationale: El contexto identifica señales de crecimiento del FCF, pero no establece
+    su calidad, composición ni comparabilidad. Una mejora sostenible requeriría generación
+    de caja operativa suficiente para cubrir inversiones recurrentes, y no solo movimientos
+    temporales de cobros, pagos o saldos de clientes.
+  review_trigger: Dejar de creerla si los estados financieros de 2027 muestran FCF
+    negativo, margen inferior a 5% o una generación de caja explicada principalmente
+    por una liberación transitoria de capital de trabajo.
   secondary_hypotheses:
   - H1-OPP-MB-PAGS
-  statement: PAGS conservará una conversión positiva de sus operaciones en flujo de
-    caja libre durante los próximos doce meses, sin deterioro material de su margen
-    de FCF.
+  statement: PagSeguro convertirá el crecimiento del negocio en flujo de caja libre
+    positivo y creciente, sin depender de una mejora transitoria de capital de trabajo.
   status: ACTIVE
   ticker: PAGS
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El margen bruto de últimos doce meses es inferior al 50% en la fecha
-      objetivo.
+  - condition: El margen bruto de 2027 aumenta menos de 0,5 puntos porcentuales frente
+      a 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía cambia la definición de margen bruto y, al recalcularla
-      con una base comparable, el resultado queda por debajo del 50%.
+  - condition: La mejora depende de una reclasificación contable que impide una comparación
+      homogénea.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El margen bruto cae frente a 2026 pese al crecimiento de ingresos.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen bruto de últimos doce meses es inferior al 50% en la fecha objetivo.
-  - La compañía cambia la definición de margen bruto y, al recalcularla con una base
-    comparable, el resultado queda por debajo del 50%.
+  - El margen bruto de 2027 aumenta menos de 0,5 puntos porcentuales frente a 2026.
+  - La mejora depende de una reclasificación contable que impide una comparación homogénea.
+  - El margen bruto cae frente a 2026 pese al crecimiento de ingresos.
   horizon: medio
   id: H3-OPP-MB-PAGS
   opportunity_id: OPP-MB-PAGS
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-20'
-    expected: 50.0
+    deadline: '2028-04-30'
+    expected: 0.5
     met: null
-    metric: Margen bruto de últimos doce meses
-    prediction: A 2027-11-20, el margen bruto de los últimos doce meses será igual
-      o superior al 50%, calculado de forma consistente con el 51,75% reportado al
-      corte.
-    unit: porcentaje mínimo
+    metric: Variación del margen bruto de 2027 frente a 2026
+    prediction: El margen bruto reportado para el ejercicio 2027 será al menos 0,5
+      puntos porcentuales superior al del ejercicio 2026, usando la misma definición
+      contable y comparativos publicados por la empresa.
+    unit: puntos porcentuales
   priority: important
   probability: 0.5
-  rationale: El margen bruto TTM informado es 51,75%. Ese dato ofrece una referencia
-    reciente, pero por sí solo no prueba estabilidad futura ni una ventaja competitiva.
-    La predicción contrasta directamente el margen reportado con un umbral cercano
-    al nivel actual.
-  review_trigger: Dejar de creerla si dos informes trimestrales consecutivos publicados
-    antes de la fecha objetivo muestran margen bruto TTM inferior al 50%, o si una
-    modificación de precios, mezcla de productos o costes produce una caída estructural
-    por debajo de ese umbral.
+  rationale: El contexto menciona una mejora del margen bruto, pero no demuestra que
+    sea duradera ni que refleje una ventaja competitiva. La escala, la venta cruzada
+    de servicios financieros y una mejor combinación de productos podrían elevar la
+    rentabilidad por ingreso; la competencia en pagos podría contrarrestar esos efectos.
+  review_trigger: Dejar de creerla si los resultados anuales de 2027 no muestran una
+    mejora comparable de al menos 0,5 puntos porcentuales frente a 2026, o si la comparación
+    queda invalidada por cambios contables no conciliados.
   secondary_hypotheses:
   - H1-OPP-MB-PAGS
-  statement: El margen bruto de PAGS se mantendrá por encima del 50% durante los próximos
-    doce meses, indicando que el crecimiento no exige una erosión marcada de la rentabilidad
-    bruta.
+  statement: La escala y la combinación de productos permitirán ampliar el margen
+    bruto de PagSeguro en 2027, en lugar de que el crecimiento se consiga mediante
+    una compresión persistente de precios.
   status: ACTIVE
   ticker: PAGS
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de PAGS menos la del Ibovespa es inferior a 5
-      puntos porcentuales en el periodo.
+  - condition: La rentabilidad total de PAGS menos la rentabilidad total del MSCI
+      Brazil es inferior a 10 puntos porcentuales.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: PAGS supera al índice únicamente por un efecto cambiario o una acción
-      corporativa no recurrente, mientras sus resultados no confirman crecimiento
-      de ingresos y FCF positivo.
+  - condition: Una suspensión prolongada de cotización o una operación corporativa
+      impide medir de forma comparable la rentabilidad en el periodo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de PAGS menos la del Ibovespa es inferior a 5 puntos porcentuales
-    en el periodo.
-  - PAGS supera al índice únicamente por un efecto cambiario o una acción corporativa
-    no recurrente, mientras sus resultados no confirman crecimiento de ingresos y
-    FCF positivo.
+  - La rentabilidad total de PAGS menos la rentabilidad total del MSCI Brazil es inferior
+    a 10 puntos porcentuales.
+  - Una suspensión prolongada de cotización o una operación corporativa impide medir
+    de forma comparable la rentabilidad en el periodo.
   horizon: medio
   id: H4-OPP-MB-PAGS
   opportunity_id: OPP-MB-PAGS
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-20'
-    expected: 5.0
+    deadline: '2027-12-02'
+    expected: 10.0
     met: null
-    metric: Rentabilidad total de PAGS menos rentabilidad total del Ibovespa
-    prediction: Entre 2026-11-20 y 2027-11-20, la rentabilidad total de PAGS, incluyendo
-      distribuciones y expresada en dólares estadounidenses, superará en al menos
-      5 puntos porcentuales la rentabilidad total del Ibovespa, convertida a dólares
-      con una fuente de tipo de cambio consistente.
-    unit: puntos porcentuales mínimos en dólares estadounidenses
+    metric: Rentabilidad total relativa de PAGS frente al MSCI Brazil
+    prediction: Entre el cierre del 2026-12-02 y el cierre del 2027-12-02, la rentabilidad
+      total de las acciones de PAGS, en dólares estadounidenses e incluyendo dividendos,
+      superará en al menos 10 puntos porcentuales la rentabilidad total del índice
+      MSCI Brazil en dólares durante el mismo intervalo.
+    unit: puntos porcentuales
   priority: informational
   probability: 0.5
-  rationale: 'El paquete no contiene precio de corte, valoración, estimaciones operativas
-    de analistas ni fundamentos suficientes para afirmar infravaloración. La hipótesis
-    comprobable es relativa: una mejora fundamental verificable debería acompañarse
-    de mejor desempeño bursátil que el índice brasileño, aunque el resultado también
-    depende de condiciones de mercado.'
-  review_trigger: Dejar de creerla si, antes de 2027-11-20, los resultados de últimos
-    doce meses incumplen simultáneamente H1 y H2 durante dos informes consecutivos;
-    evaluar definitivamente el desempeño relativo en la fecha objetivo.
+  rationale: El crecimiento de ingresos y FCF y una eventual expansión de márgenes
+    podrían reducir la percepción de riesgo sobre la sostenibilidad del negocio y
+    respaldar una mejor evolución bursátil. Sin embargo, el contexto no aporta una
+    valoración actual ni prueba retornos sobre el capital o una ventaja competitiva
+    durable; la predicción es una prueba de mercado, no una afirmación de infravaloración.
+  review_trigger: Dejar de creerla al cierre del 2027-12-02 si la rentabilidad total
+    de PAGS en dólares no supera al MSCI Brazil en al menos 10 puntos porcentuales;
+    revisar antes si se anuncia una operación corporativa que altere materialmente
+    la comparabilidad.
   secondary_hypotheses:
   - H1-OPP-MB-PAGS
   - H2-OPP-MB-PAGS
-  statement: Si PAGS sostiene el crecimiento de ingresos y el FCF positivo, su acción
-    ofrecerá una rentabilidad total superior a la del Ibovespa durante los próximos
-    doce meses; esta es una hipótesis de mercado, no una conclusión derivada de objetivos
-    de analistas.
+  - H3-OPP-MB-PAGS
+  statement: Si PagSeguro materializa crecimiento operativo y generación de caja,
+    sus acciones ofrecerán una rentabilidad total superior a la del mercado brasileño
+    durante los próximos doce meses.
   status: ACTIVE
   ticker: PAGS
   version: 1

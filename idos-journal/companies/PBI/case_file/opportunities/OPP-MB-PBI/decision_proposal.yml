@@ -7,8 +7,8 @@ assessments:
     findings:
     - detail: 'Strong ROIC: 18.67%'
       type: POSITIVE
-    generated_at: '2026-11-26T13:14:29.085968-03:00'
-    id: BusinessAssessmentEngine-20261126131429
+    generated_at: '2026-12-02T12:02:50.212184-03:00'
+    id: BusinessAssessmentEngine-20261202120250
     recommendation: NEUTRAL
     risks: []
     score: 59
@@ -23,8 +23,8 @@ assessments:
     - detail: Private family portfolio source is not connected; portfolio fit is not
         assessed
       type: PENDING
-    generated_at: '2026-11-26T13:14:29.086027-03:00'
-    id: PortfolioAssessmentEngine-20261126131429
+    generated_at: '2026-12-02T12:02:50.212240-03:00'
+    id: PortfolioAssessmentEngine-20261202120250
     recommendation: NOT_ASSESSED
     risks:
     - detail: Do not infer capacity, diversification, or position count from missing
@@ -44,8 +44,8 @@ assessments:
       score: 60
       type: DIMENSION
     - dimension: valuation_gap
-      level: HIGH
-      score: 70
+      level: MEDIUM
+      score: 60
       type: DIMENSION
     - dimension: market_expectations
       level: MEDIUM
@@ -53,7 +53,7 @@ assessments:
       type: DIMENSION
     - dimension: catalysts
       level: MEDIUM
-      score: 45
+      score: 40
       type: DIMENSION
     - dimension: technical_confirmation
       level: MEDIUM
@@ -63,11 +63,11 @@ assessments:
       level: MEDIUM
       score: 60
       type: DIMENSION
-    generated_at: '2026-11-26T13:14:29.086013-03:00'
-    id: RecoveryAssessmentEngine-20261126131429
+    generated_at: '2026-12-02T12:02:50.212224-03:00'
+    id: RecoveryAssessmentEngine-20261202120250
     recommendation: MODERATE
     risks: []
-    score: 56
+    score: 54
     status: COMPLETED
     version: '1.0'
   RiskAssessmentEngine:
@@ -78,8 +78,8 @@ assessments:
     findings:
     - detail: Low leverage
       type: POSITIVE
-    generated_at: '2026-11-26T13:14:29.086022-03:00'
-    id: RiskAssessmentEngine-20261126131429
+    generated_at: '2026-12-02T12:02:50.212234-03:00'
+    id: RiskAssessmentEngine-20261202120250
     recommendation: LOW_RISK
     risks:
     - detail: 'Current ratio below 1: 0.7x'
@@ -88,24 +88,22 @@ assessments:
     status: COMPLETED
     version: '1.0'
   ValuationAssessmentEngine:
-    confidence: HIGH
+    confidence: MEDIUM
     dependencies: []
     engine: ValuationAssessmentEngine
     evidence_ids: []
     findings:
-    - detail: 'Price target upside: 28.6%'
+    - detail: 'FCF Yield: 24.5%'
       type: POSITIVE
-    - detail: 'FCF Yield: 24.3%'
-      type: POSITIVE
-    generated_at: '2026-11-26T13:14:29.085984-03:00'
-    id: ValuationAssessmentEngine-20261126131429
-    recommendation: ATTRACTIVE
+    generated_at: '2026-12-02T12:02:50.212199-03:00'
+    id: ValuationAssessmentEngine-20261202120250
+    recommendation: FAIR
     risks: []
-    score: 75
+    score: 60
     status: COMPLETED
     version: '1.1'
-conviction_score: 63
-created_at: '2026-11-26T13:14:29.086104-03:00'
+conviction_score: 59
+created_at: '2026-12-02T12:02:50.212305-03:00'
 financial_data_quality:
   as_of_basis: period_end_date
   as_of_date: '2026-09-30'
@@ -117,15 +115,15 @@ financial_data_quality:
   source: stockanalysis.com
   status: good
   unreconciled_core_metrics: []
-generated_at: '2026-11-26T13:14:29.086210-03:00'
+generated_at: '2026-12-02T12:02:50.212424-03:00'
 opportunity_id: OPP-MB-PBI
 reasoning: 'Rules blocked: RULE-001, RULE-005, RULE-008'
 recommendation: BLOCKED
 rules_details:
   RULE-001: 'Business quality: 59/70'
-  RULE-003: 'Rerating: 56/50'
+  RULE-003: 'Rerating: 54/50'
   RULE-004: 'Risk: 70/50'
-  RULE-005: 'Conviction: 63/65'
+  RULE-005: 'Conviction: 59/65'
   RULE-008: 'Asimetría provisional; autorización bloqueada: Bear debe mostrar downside
     y Bull upside frente al precio actual'
   RULE-010: Fuente y fecha de corte verificadas; cobertura 5/5

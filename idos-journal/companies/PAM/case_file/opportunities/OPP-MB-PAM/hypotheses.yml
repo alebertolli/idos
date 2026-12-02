@@ -1,142 +1,191 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: La producción promedio diaria de hidrocarburos de 2027 es inferior
-      al 8% de crecimiento interanual.
+  - condition: La producción promedio de los doce meses terminados el 2027-12-31 crece
+      menos del 5% frente al período comparable.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía no informa datos suficientes para comparar 2027 con 2026
-      bajo una definición consistente.
+  - condition: La compañía reporta una caída interanual de la producción en dos trimestres
+      consecutivos antes de la fecha objetivo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La producción promedio diaria de hidrocarburos de 2027 es inferior al 8% de crecimiento
-    interanual.
-  - La compañía no informa datos suficientes para comparar 2027 con 2026 bajo una
-    definición consistente.
+  - La producción promedio de los doce meses terminados el 2027-12-31 crece menos
+    del 5% frente al período comparable.
+  - La compañía reporta una caída interanual de la producción en dos trimestres consecutivos
+    antes de la fecha objetivo.
   horizon: medio
   id: H1-OPP-MB-PAM
   opportunity_id: OPP-MB-PAM
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 8.0
+    deadline: '2027-12-31'
+    expected: 5.0
     met: null
-    metric: Crecimiento interanual de la producción promedio diaria de hidrocarburos
-    prediction: Para el ejercicio 2027, la producción promedio diaria anual de hidrocarburos
-      será al menos un 8% superior a la de 2026, usando la misma definición de producción
-      y perímetro que informe la compañía.
+    metric: Variación interanual de la producción promedio de petróleo y gas
+    prediction: La producción promedio de petróleo y gas reportada para los doce meses
+      terminados el 2027-12-31 será al menos un 5% superior a la del período comparable
+      terminado el 2026-12-31.
     unit: '%'
   priority: important
   probability: 0.5
-  rationale: La integración de actividades energéticas y la exposición al desarrollo
-    de gas y petróleo pueden permitir que inversiones y capacidad productiva se reflejen
-    en mayores volúmenes. El paquete disponible no cuantifica el crecimiento esperado,
-    por lo que esta hipótesis debe contrastarse con datos de producción divulgados
-    por la compañía.
-  review_trigger: Dejar de creerla si una actualización oficial posterior al 2026-11-21
-    indica que la producción de 2027 será inferior a la de 2026, o si el informe anual
-    de 2027 muestra un crecimiento menor al 8%.
+  rationale: La compañía combina exploración y producción de petróleo y gas con otros
+    negocios energéticos. Si la reinversión genera capacidad productiva adicional,
+    debería reflejarse en un aumento de la producción reportada; la información disponible,
+    sin embargo, no confirma todavía el rendimiento de ese capital.
+  review_trigger: Dejar de creerla si la producción interanual cae en dos informes
+    trimestrales consecutivos, o si al publicarse los resultados del cuarto trimestre
+    de 2027 el aumento acumulado no alcanza el 5%.
   secondary_hypotheses: []
-  statement: Pampa Energía aumentará su producción promedio anual de hidrocarburos
-    en 2027, señal de que el crecimiento de su negocio upstream se está traduciendo
-    en mayor escala operativa.
+  statement: La producción de hidrocarburos de Pampa Energía aumentará durante los
+    próximos doce meses, impulsada por la reinversión en exploración y producción.
   status: ACTIVE
   ticker: PAM
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El flujo de caja libre de 2027 es cero o negativo.
+  - condition: El FCF acumulado de los cuatro trimestres terminados el 2027-09-30
+      es igual o inferior a cero.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía no proporciona partidas suficientes para calcular de forma
-      consistente flujo operativo menos inversiones de capital.
+  - condition: El FCF TTM permanece negativo en dos informes trimestrales consecutivos
+      publicados antes de la fecha objetivo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El flujo de caja libre de 2027 es cero o negativo.
-  - La compañía no proporciona partidas suficientes para calcular de forma consistente
-    flujo operativo menos inversiones de capital.
+  - El FCF acumulado de los cuatro trimestres terminados el 2027-09-30 es igual o
+    inferior a cero.
+  - El FCF TTM permanece negativo en dos informes trimestrales consecutivos publicados
+    antes de la fecha objetivo.
   horizon: medio
   id: H2-OPP-MB-PAM
   opportunity_id: OPP-MB-PAM
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
+    deadline: '2027-09-30'
     expected: 0.0
     met: null
-    metric: Flujo de caja libre anual (flujo operativo menos inversiones de capital)
-    prediction: El flujo de caja libre de 2027 será positivo, calculado como flujo
-      de efectivo de las actividades operativas menos inversiones de capital, y con
-      la misma definición y perímetro en ambos componentes.
-    unit: USD, mayor que cero
+    metric: FCF acumulado de los cuatro trimestres terminados el 2027-09-30
+    prediction: El FCF acumulado de los cuatro trimestres terminados el 2027-09-30
+      será positivo, calculado como flujo de caja operativo menos inversiones de capital
+      y usando las cifras reportadas por la compañía.
+    unit: mayor que cero en la moneda de reporte
   priority: critical
   probability: 0.5
-  rationale: Una mayor escala de producción y la operación integrada podrían elevar
-    los flujos operativos y permitir absorber las inversiones de capital. Sin embargo,
-    el historial de FCF negativo señalado en el paquete hace que la conversión de
-    crecimiento en caja sea una hipótesis por demostrar, no una conclusión.
-  review_trigger: Dejar de creerla si la compañía comunica antes del cierre de 2027
-    una previsión que implique FCF anual negativo, o si sus estados financieros de
-    2027 muestran FCF no positivo.
+  rationale: La evidencia disponible muestra FCF TTM negativo. Para que la tesis de
+    inversión sea sostenible, la caja generada por las operaciones debe cubrir las
+    inversiones de capital; un aumento de ingresos por sí solo no demuestra esa conversión.
+  review_trigger: Dejar de creerla si el FCF TTM continúa negativo en dos informes
+    trimestrales consecutivos, o si el acumulado de cuatro trimestres es igual o inferior
+    a cero al 2027-09-30.
   secondary_hypotheses:
   - H1-OPP-MB-PAM
-  statement: Pampa Energía convertirá el crecimiento operativo y la reinversión en
-    generación de caja libre positiva durante 2027, revirtiendo la señal de FCF negativo
-    observada en el TTM y en los ejercicios FY 2023–FY 2025.
+  statement: Pampa Energía convertirá su crecimiento e inversiones en flujo de caja
+    libre (FCF) positivo en un período de cuatro trimestres.
   status: ACTIVE
   ticker: PAM
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La ventaja de rendimiento total de PAM frente a XLE es inferior a 10
-      puntos porcentuales al cierre del período.
+  - condition: La deuda financiera total al 2027-09-30 supera en más de un 5% la cifra
+      del 2026-09-30, en dólares estadounidenses y bajo una definición comparable.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: PAM obtiene un rendimiento total inferior al de XLE durante el período.
+  - condition: La compañía informa un aumento de deuda superior al 5% frente al 2026-09-30
+      en dos períodos de reporte consecutivos.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La ventaja de rendimiento total de PAM frente a XLE es inferior a 10 puntos porcentuales
-    al cierre del período.
-  - PAM obtiene un rendimiento total inferior al de XLE durante el período.
+  - La deuda financiera total al 2027-09-30 supera en más de un 5% la cifra del 2026-09-30,
+    en dólares estadounidenses y bajo una definición comparable.
+  - La compañía informa un aumento de deuda superior al 5% frente al 2026-09-30 en
+    dos períodos de reporte consecutivos.
   horizon: medio
   id: H3-OPP-MB-PAM
   opportunity_id: OPP-MB-PAM
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-21'
-    expected: 10.0
+    deadline: '2027-09-30'
+    expected: 5.0
     met: null
-    metric: Ventaja de rendimiento total de PAM frente a XLE
-    prediction: Entre el 2026-11-21 y el 2027-11-21, el rendimiento total de PAM en
-      dólares, incluidos dividendos y ajustado por eventos corporativos, superará
-      en al menos 10 puntos porcentuales el rendimiento total de XLE en dólares.
-    unit: puntos porcentuales en 12 meses
+    metric: Variación de deuda financiera total frente al 2026-09-30
+    prediction: La deuda financiera total reportada al 2027-09-30, expresada en dólares
+      estadounidenses y con la misma definición contable que la cifra del 2026-09-30,
+      no superará en más de un 5% el nivel del 2026-09-30.
+    unit: '% máximo de aumento'
   priority: important
   probability: 0.5
-  rationale: La diferencia entre cotización y objetivos de analistas podría reflejar
-    expectativas de mejora operativa, pero el paquete no aporta estimaciones detalladas
-    que permitan validar esa explicación. La hipótesis plantea una prueba de mercado
-    relativa y no presupone que los objetivos de analistas sean alcanzables.
-  review_trigger: Dejar de creerla si, al 2027-05-21, PAM acumula un rendimiento total
-    al menos 10 puntos porcentuales inferior al de XLE y no existe evidencia divulgada
-    de mejora en FCF o producción; la evaluación final se realizará el 2027-11-21.
+  rationale: La deuda reportada aumentó hasta el 2026-09-30, mientras que el FCF TTM
+    era negativo. Si la conversión de caja mejora, la compañía tendrá menos necesidad
+    de financiar sus inversiones mediante deuda. La comparación debe usar cifras expresadas
+    en dólares estadounidenses para reducir el efecto de la conversión cambiaria.
+  review_trigger: Dejar de creerla si un informe trimestral muestra que la deuda comparable
+    supera en más de un 5% el nivel del 2026-09-30 y el informe siguiente no revierte
+    ese aumento; el límite final se evalúa el 2027-09-30.
   secondary_hypotheses:
-  - H1-OPP-MB-PAM
   - H2-OPP-MB-PAM
-  statement: La acción de PAM tendrá un rendimiento total en dólares superior al del
-    ETF XLE durante los 12 meses posteriores a la fecha de corte, si el mercado empieza
-    a reconocer una mejora verificable en la generación de caja.
+  statement: El endeudamiento reportado dejará de crecer de forma material a medida
+    que la generación de caja cubra una mayor proporción de las inversiones.
+  status: ACTIVE
+  ticker: PAM
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El rendimiento total de PAM en dólares supera al del S&P Merval por
+      menos de 10 puntos porcentuales durante el período definido.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El rendimiento total de PAM en dólares es inferior al del S&P Merval
+      al 2027-12-02.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El rendimiento total de PAM en dólares supera al del S&P Merval por menos de 10
+    puntos porcentuales durante el período definido.
+  - El rendimiento total de PAM en dólares es inferior al del S&P Merval al 2027-12-02.
+  horizon: medio
+  id: H4-OPP-MB-PAM
+  opportunity_id: OPP-MB-PAM
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-02'
+    expected: 10.0
+    met: null
+    metric: Rendimiento total de PAM menos rendimiento total del S&P Merval, ambos
+      en dólares
+    prediction: Entre el cierre del 2026-12-02 y el cierre del 2027-12-02, el rendimiento
+      total de PAM, con dividendos reinvertidos y medido en dólares estadounidenses,
+      superará en al menos 10 puntos porcentuales el rendimiento total del S&P Merval
+      medido en la misma moneda.
+    unit: puntos porcentuales
+  priority: informational
+  probability: 0.5
+  rationale: 'Si los inversores observan una mejora verificable en la generación de
+    FCF y una estabilización de la deuda, podrían reconocer mayor valor a los activos
+    diversificados de Pampa Energía. Esta hipótesis de mercado es condicional: la
+    evidencia disponible no permite afirmar que exista una ventaja competitiva duradera
+    ni que la acción esté infravalorada.'
+  review_trigger: Dejar de creerla si al 2027-06-02 PAM acumula un rendimiento total
+    en dólares inferior al del S&P Merval por al menos 10 puntos porcentuales y no
+    hay una recuperación que reduzca esa brecha antes del 2027-12-02; la evaluación
+    final se realiza en esa fecha.
+  secondary_hypotheses:
+  - H2-OPP-MB-PAM
+  - H3-OPP-MB-PAM
+  statement: La acción de PAM tendrá un rendimiento total superior al del índice S&P
+    Merval durante los próximos doce meses.
   status: ACTIVE
   ticker: PAM
   version: 1
