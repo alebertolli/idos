@@ -1,149 +1,141 @@
 ## 1. Visión General de la Compañía
 
-Urban Outfitters, Inc. (URBN) es un minorista especializado multicanal de moda, hogar y estilo de vida. Diseña, desarrolla y comercializa productos propios, obtiene mercancía, administra inventario y distribuye a través de tiendas físicas y canales digitales. La información disponible describe operaciones en Estados Unidos y mercados internacionales, pero no aporta un desglose geográfico de ventas.
+Urban Outfitters, Inc. (URBN) es una empresa minorista de marcas de moda y estilo de vida. Opera actividades de **Retail**, **Wholesale** y **Subscription**, y vende a través de tiendas y canales digitales. Su oferta incluye moda, calzado, accesorios, belleza y bienestar, además de artículos para el hogar, decoración, jardinería y vida al aire libre.
 
-La empresa atiende distintos perfiles mediante marcas y conceptos diferenciados:
+La cartera incluye Urban Outfitters, dirigida principalmente a adultos jóvenes de aproximadamente 18 a 28 años, y Anthropologie, orientada principalmente a mujeres de aproximadamente 28 a 45 años. Nuuly complementa el negocio con una actividad de suscripción. La cadena de valor comprende diseño y desarrollo de producto, abastecimiento mediante proveedores, gestión de inventario y logística, y distribución a clientes.
 
-- **Urban Outfitters:** moda, calzado, accesorios, belleza y artículos para el hogar, orientados principalmente a adultos jóvenes de aproximadamente 18 a 28 años.
-- **Anthropologie:** moda, decoración, muebles, belleza, bienestar y regalos, asociados principalmente con mujeres de aproximadamente 28 a 45 años.
-- La investigación también identifica exposición a alquiler de ropa, pero no facilita datos sobre su escala o contribución a los resultados.
+URBN pertenece al sector de consumo cíclico. Está expuesta a cambios en las tendencias de moda, el gasto discrecional y las condiciones competitivas del comercio minorista. La información disponible no detalla la distribución geográfica de sus ingresos ni la presencia por país.
 
-URBN pertenece al sector de consumo discrecional y compite en una industria minorista sensible al ciclo económico, las tendencias y el ingreso disponible. Entre las compañías relacionadas de la lista sectorial se encuentran [[ANF]], [[DECK]], [[ROST]], [[ETSY]] y [[EBAY]]. La pertenencia a la misma lista sectorial no implica que todas sean competidores directos.
+Entre las compañías del mismo sector o con exposiciones potencialmente comparables figuran [[ANF]], [[DECK]], [[AMZN]], [[EBAY]] y [[ETSY]]. La comparabilidad entre sus modelos de negocio no se ha establecido con los datos disponibles.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
 ### Drivers de ingresos
 
-Los ingresos dependen principalmente de la venta de mercancía de moda y estilo de vida mediante sus marcas, canales y tiendas. La evolución de las ventas puede estar influida por:
+Los ingresos pueden depender de:
 
-- Atractivo de las marcas y acierto en las colecciones.
-- Ventas comparables, tráfico y conversión en tiendas y canales digitales.
-- Gestión de inventario, disponibilidad de producto y descuentos.
-- Desempeño relativo de las marcas, categorías y geografías.
-- Demanda discrecional de los consumidores.
+- Ventas comparables, tráfico, conversión y gasto por cliente en tiendas y canales digitales.
+- Desempeño de cada marca y de sus distintas categorías de producto.
+- Aperturas de tiendas, precios, promociones y cambios en el surtido.
+- Actividad de Wholesale y evolución de la suscripción Nuuly.
 
-La información entregada no incluye un desglose cuantitativo por marca, canal, categoría o geografía, ni identifica cuánto del crecimiento reciente corresponde a ventas comparables.
+No se dispone de una descomposición cuantitativa de ingresos por segmento ni de una atribución entre crecimiento comparable, aperturas, precios y adquisiciones.
 
 ### Moat y competencia
 
-La evaluación disponible caracteriza la ventaja competitiva como **estrecha**. Sus posibles fuentes son la diferenciación de las marcas, la curación de producto, la identidad de cada concepto y la relación directa con clientes. No hay evidencia suficiente para concluir que estas características generen retornos superiores persistentes o una ventaja difícil de replicar.
+La cartera de marcas, la identidad de diseño, la fidelidad de algunos clientes y la presencia omnicanal ofrecen diferenciación, pero el análisis disponible califica la amplitud del moat como **estrecha**. URBN se describe como un retador en una industria cíclica y competitiva, expuesta a cambios de tendencias, promociones y costes de producto y logística.
 
-URBN aparece como un **retador** en una industria competitiva. La moda y el estilo de vida están expuestos a cambios rápidos de preferencias, competencia por atención y gasto del consumidor, y presión promocional. [[ANF]] y [[DECK]] pueden servir como referencias para estudiar dinámicas de marcas de consumo y moda; [[ROST]] ofrece una referencia de otro formato minorista expuesto al gasto discrecional. La investigación disponible no presenta comparaciones operativas directas con estas compañías.
+La compañía compite por gasto discrecional con minoristas especializados y plataformas de comercio electrónico. [[ANF]] y [[DECK]] son referencias posibles dentro de moda y consumo, mientras que [[AMZN]], [[EBAY]] y [[ETSY]] representan exposiciones al comercio electrónico; esta lista no implica que sus ofertas o posicionamientos sean directamente equivalentes.
 
 ## 3. Perfil Financiero
 
-Los indicadores siguientes se reproducen tal como fueron entregados en la investigación. Salvo donde se indica una fuente y fecha, no se aportaron referencias que permitan verificarlos independientemente.
+Las métricas siguientes proceden del paquete de investigación proporcionado. Las cifras sin una fuente o definición temporal precisa deben tratarse como indicadores reportados, no como series plenamente reconciliadas.
 
-| Métrica | Valor reportado | Período / contexto | Observaciones |
+| Métrica | Valor reportado | Periodo / fecha | Observación |
 |---|---:|---|---|
-| Crecimiento de ingresos | 11,01% | Período no especificado en el dato AOIF | No se aportan base de cálculo ni desglose por segmento. |
-| Margen operativo | 9,74% | Período no especificado en el dato AOIF | Valor suministrado; no verificado de forma independiente. |
-| ROIC | 14,76% | Período no especificado en el dato AOIF | Valor suministrado; faltan inputs y metodología. |
-| PER | 13,35 | Período de referencia no especificado | No se aportan precio ni beneficio por acción utilizados. |
-| EV/EBITDA | 9,78 | Período de referencia no especificado | No se aportan componentes ni metodología. |
-| FCF yield | 0 | Período de referencia no especificado | Se entregó sin datos verificables de precio y FCF; no es interpretable por sí solo. |
-| Crecimiento del FCF | -1,63% | FY 2026, cierre 2026-01-31 | Tasa reportada por la fuente; no recalculada por falta de cifras base. |
-| Current ratio | 1,58 | 2026-07-31 | No cruza el umbral de alerta indicado de 0,5. |
+| Ingresos | USD 4.795 millones | FY 2023 | Dato reportado por DDD. |
+| Ingresos | USD 6.165 millones | FY 2026 | Dato reportado por DDD. |
+| Crecimiento de ingresos | 10,17% | Periodo no especificado en AOIF | No se aportan fórmula ni periodo de cálculo. |
+| Margen bruto | 29,9% | FY 2023 | Dato reportado por DDD. |
+| Margen bruto | 36,0% | FY 2026 | Dato reportado por DDD. |
+| Margen bruto | 36,1% | TTM al 2026-10-31 | Dato reportado por DDD. |
+| Margen operativo | 10,05% | Periodo no especificado en AOIF | La base temporal no está documentada. |
+| ROIC | 15,27% | Periodo no especificado en AOIF | La base temporal y el método no están documentados. |
+| FCF TTM | USD 325,11 millones | TTM al 2026-10-31 | Dato reportado por DDD. |
+| Crecimiento de FCF TTM | -19,26% | TTM al 2026-10-31 | La fuente no detalla el periodo comparativo ni las causas. |
+| Current ratio | 1,54 | Al 2026-10-31 | Por encima del umbral de riesgo configurado de 0,5; fuente: [Stock Analysis](https://stockanalysis.com/stocks/URBN/statistics/). |
+| P/E | 10,87 | Periodo no especificado en AOIF | No se aportó fecha de referencia verificable. |
+| EV/EBITDA | 7,97 | Periodo no especificado en AOIF | No se aportó fecha de referencia verificable. |
 
-La investigación describe crecimiento de ventas y expansión del margen bruto frente a períodos anteriores, y FCF positivo en FY 2025 y FY 2026. Sin embargo, no proporciona aquí los importes comparables necesarios para reconstruir esas tendencias. El FCF TTM reportado fue inferior al de FY 2026, por lo que la persistencia de la generación de caja requiere validación.
+DDD describe como estable la tendencia financiera en el análisis AOIF, pero no se incluyen series suficientes para validar esa valoración de forma independiente. Tampoco se puede calcular de manera defendible la conversión de beneficios a FCF con los datos disponibles.
 
-**Estructura de capital:** no se aportan datos suficientes sobre deuda, efectivo, vencimientos, acciones diluidas o evolución comparable del número de acciones. La dilución interanual no pudo evaluarse por falta de un recuento comparable. El current ratio de 1,58 corresponde al 2026-07-31 y procede de [Stock Analysis](https://stockanalysis.com/stocks/URBN/statistics/), según el paquete de investigación.
+No se aportan cifras suficientes para evaluar deuda neta, vencimientos, composición de capital o dilución. La variación interanual del número de acciones tampoco está disponible; por tanto, no es posible evaluar el riesgo de dilución.
 
 ## 4. Management y Gobierno Corporativo
 
-La evaluación AOIF califica la calidad del management como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **débil**. Son valoraciones preliminares: el material no incluye historial cuantificado de decisiones de capital, remuneración, participación accionaria de insiders ni evidencia suficiente para evaluar las causas de esas calificaciones.
+La evaluación disponible califica la calidad de management como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **débil**. Son valoraciones del análisis proporcionado y no se acompañan de datos desglosados sobre compensación, tenencia accionaria o decisiones concretas de asignación de capital.
 
-No se proporcionó información sobre composición, independencia, experiencia o estructura del consejo de administración. Por tanto, no es posible evaluar el gobierno corporativo ni confirmar el grado de alineamiento entre dirección y accionistas.
+No se aportan nombres ni trayectoria del equipo directivo, composición del board, independencia de sus miembros, estructura de comités o evolución del ownership de insiders. En consecuencia, no es posible hacer una evaluación más específica del gobierno corporativo.
 
 ## 5. Tesis de Inversión
 
-### Caso alcista
+**Tesis a investigar:** determinar si el crecimiento de ingresos y la mejora del margen bruto pueden sostenerse y traducirse en generación de caja duradera.
 
-- **Crecimiento reciente de ventas:** la investigación señala que las ventas reportadas de FY 2026 fueron superiores a las de FY 2025, y que las ventas TTM muestran crecimiento frente a cierres fiscales anteriores. No se facilitaron los importes, períodos exactos del TTM ni la descomposición de ese crecimiento.
-- **Mejora del margen bruto:** el margen bruto TTM reportado supera el de FY 2025. Si la mejora se sostiene, podría indicar una evolución favorable de la economía de producto; no se identifican sus causas ni se demuestra que sea estructural.
-- **Portafolio de marcas y canales:** varios conceptos dirigidos a perfiles distintos y la presencia de canales digitales y tiendas físicas pueden ofrecer más de una vía para captar demanda. La contribución económica de cada marca y canal no está cuantificada.
-- **Caja positiva en ejercicios fiscales recientes:** la investigación reporta FCF positivo en FY 2025 y FY 2026, aunque advierte que el FCF TTM fue inferior al de FY 2026.
+Evidencia favorable disponible:
 
-La hipótesis alcista es que el crecimiento de ventas y la mejora del margen bruto puedan persistir, apoyados por marcas diferenciadas y ejecución multicanal. Es una hipótesis pendiente de validación, no una ventaja competitiva demostrada. La información disponible tampoco valida un error de valoración: el precio observado está próximo al consenso medio de objetivos citado en el paquete, y no se suministró un análisis independiente de valor intrínseco.
+- Los ingresos reportados aumentaron de USD 4.795 millones en FY 2023 a USD 6.165 millones en FY 2026 (DDD).
+- El margen bruto reportado pasó de 29,9% en FY 2023 a 36,0% en FY 2026 y 36,1% TTM al 2026-10-31 (DDD).
+- AOIF reporta un margen operativo de 10,05% y un ROIC de 15,27%, aunque sin especificar periodo ni metodología.
+- La cartera de marcas y la combinación de tiendas, canales digitales y suscripción podrían diversificar las fuentes de ingresos; la contribución de cada actividad no está cuantificada.
+
+Estos datos justifican investigación adicional, pero no establecen por sí solos que el crecimiento sea orgánico, que la mejora de márgenes sea sostenible o que el retorno incremental sobre el capital sea atractivo. DDD clasifica la oportunidad como **investigación fundamental requerida**. Su score general de 66 es una salida del modelo de evaluación, no una estimación de valor intrínseco ni una recomendación.
 
 ## 6. Riesgos y Contra-Tesis
 
-### Caso bajista y riesgos principales
+### Riesgos principales
 
-| Riesgo | Impacto / probabilidad indicados | Mecanismo |
-|---|---|---|
-| Cambios de tendencias o menor atractivo de las marcas | Impacto alto; probabilidad media | Puede reducir ventas, exigir descuentos y deteriorar márgenes. |
-| Debilidad del consumo discrecional | Impacto alto; probabilidad media | Una desaceleración económica, inflación o presión sobre el ingreso disponible puede afectar la demanda. |
-| Variabilidad de la conversión a caja | No cuantificada | El FCF TTM reportado fue inferior al de FY 2026; no se explican los factores de la variación. |
-| Dependencia de la continuidad del margen bruto | No cuantificada | Una reversión o contracción sostenida pondría en duda la mejora operativa observada. |
-| Evidencia financiera incompleta | No cuantificada | Sin datos comparables por marca, canal y período es difícil separar crecimiento estructural de variaciones temporales. |
+- **Ciclo y demanda:** una desaceleración económica o presión sobre el poder adquisitivo puede reducir el gasto discrecional. AOIF evalúa este riesgo con impacto alto y probabilidad media.
+- **Tendencias, surtido e inventario:** un desacierto de producto puede reducir la demanda, aumentar los descuentos y dejar inventario obsoleto. AOIF lo evalúa con impacto alto y probabilidad media.
+- **Conversión de crecimiento a caja:** el FCF TTM reportado fue de USD 325,11 millones y su crecimiento TTM de -19,26%. No se dispone del detalle de capital de trabajo, inversiones ni periodo comparativo para explicar la caída.
+- **Presión competitiva y de costes:** promociones, cambios de tendencias y costes de producto y logística pueden afectar márgenes.
+- **Límite de los datos de liquidez y capital:** el current ratio reportado de 1,54 no cruza el umbral configurado de 0,5, pero no sustituye un análisis completo de liquidez y deuda. La dilución no puede evaluarse por falta de una serie comparable de acciones.
 
-URBN comparte exposición al gasto discrecional y a cambios en las preferencias de consumo con compañías como [[ANF]], [[DECK]] y [[ROST]], aunque sus modelos de negocio no son equivalentes.
+### Contra-tesis
 
-### Falsadores de la tesis
+El crecimiento de ingresos y la expansión del margen bruto podrían no ser persistentes o podrían no convertirse en caja. La caída del crecimiento de FCF TTM merece explicación; no basta, por sí sola, para determinar su causa o persistencia. Asimismo, el consenso de analistas observado se situaba por debajo del precio de referencia reportado, pero los datos disponibles no permiten juzgar si ese diferencial implica una valoración incorrecta.
 
-- Una caída de ventas comparables debilitaría la hipótesis de crecimiento sostenido.
-- Una contracción persistente del margen bruto refutaría la continuidad de la mejora observada.
-- La incapacidad de sostener FCF positivo o una nueva debilidad del FCF TTM aumentaría la preocupación sobre la conversión de resultados a caja.
-- Evidencia de que el crecimiento depende de descuentos o de factores no recurrentes debilitaría la interpretación favorable de las ventas y los márgenes.
+### Falsadores a vigilar
+
+- Ingresos comparables estancados o en descenso que contradigan la continuidad del crecimiento reportado.
+- Deterioro persistente del margen bruto frente a los niveles reportados para FY 2025, FY 2026 y TTM.
+- Evidencia de que el crecimiento depende de promociones, inventario acumulado u otros factores que debiliten la rentabilidad o la conversión a caja.
+
+Los dos primeros son los falsadores explícitos del paquete DDD; el tercero es una cuestión de seguimiento derivada de los riesgos de negocio identificados.
 
 ## 7. Catalizadores y Timeline
 
-No se aportaron fechas de publicación de resultados, guía futura ni eventos corporativos específicos. Los catalizadores identificados son variables operativas que deberán observarse en próximos informes, no eventos con fecha confirmada.
+No se identifican eventos corporativos fechados —como aperturas, lanzamientos o cambios estratégicos— en la información proporcionada. Los siguientes elementos son hitos de seguimiento, no anuncios confirmados:
 
-| Catalizador / indicador | Fecha esperada | Impacto potencial |
+| Hito de seguimiento | Fecha disponible | Impacto potencial |
 |---|---|---|
-| Continuidad del crecimiento de ventas | Sin fecha específica; revisar en próximos reportes corporativos | Confirmaría o debilitaría la capacidad de sostener el crecimiento observado. |
-| Evolución del margen bruto | Sin fecha específica; revisar en próximos reportes corporativos | Permitirá comprobar si la mejora frente a FY 2025 persiste y evaluar su calidad. |
-| Generación de FCF y conversión a caja | Sin fecha específica; revisar junto con próximos resultados | Aclarará si la diferencia entre FCF FY 2026 y FCF TTM es temporal o persistente. |
-| Desempeño por marca, canal y ventas comparables | Sin fecha específica; sujeto a divulgación de la empresa | Ayudará a distinguir crecimiento amplio de resultados concentrados en una marca, canal o período. |
-
-Como referencias de escenarios a horizonte de un año desde el 2026-11-20, el paquete proporciona **USD 75** para el escenario bajista y **USD 111** para el alcista, con horizonte al **2027-11-20**. Ambos valores se anclan a los extremos del rango de objetivos de analistas y no son objetivos de valoración independientes.
+| Resultados de ingresos y desempeño comparable | Sin fecha aportada | Confirmar si continúa el crecimiento y separar ventas comparables, aperturas, precios y desempeño por marca. |
+| Evolución del margen bruto y promociones | Sin fecha aportada | Evaluar la sostenibilidad de los márgenes reportados de 36,0% en FY 2026 y 36,1% TTM al 2026-10-31. |
+| Actualización del FCF y capital de trabajo | Sin fecha aportada | Determinar si la caída del crecimiento de FCF TTM fue temporal o persistente. |
+| Desempeño de Nuuly y de los segmentos Retail y Wholesale | Sin fecha aportada | Cuantificar su contribución a ingresos, márgenes y necesidades de reinversión. |
 
 ## 8. Marco de Valoración
 
-La valoración no puede determinarse de forma independiente con la información disponible. El precio observado de **USD 90,72** corresponde al **2026-10-30**; el consenso de precio objetivo registrado es **USD 92,14**, con un rango cuyo extremo bajo y alto se utilizan en los escenarios. La fuente del dato y los extremos exactos del rango no están detallados en el material suministrado.
+No hay una estimación defendible de valor intrínseco con la información disponible. AOIF informa P/E de 10,87 y EV/EBITDA de 7,97, pero no especifica fecha de referencia ni aporta un puente de supuestos que permita validar esos múltiplos. También concluye que el margen de seguridad es insuficiente; no se proporciona el cálculo.
 
-El paquete describe la cotización como próxima al consenso medio, pero no proporciona una metodología que permita concluir que URBN esté infravalorada o sobrevalorada. Los múltiplos PER de 13,35 y EV/EBITDA de 9,78 se reportan sin fecha, inputs ni verificación; el FCF yield de 0 tampoco puede interpretarse sin precio y flujo de caja comparables.
+DDD registra un precio observado de **USD 90,72 al 2026-10-30** y un objetivo medio y mediano de analistas observado de **USD 86,43**, con el periodo de estos últimos no especificado en el resumen. DDD señala que el consenso estaba por debajo del precio, pero no valida un error de valoración porque no aporta un método propio de valoración intrínseca.
 
-### Metodología adecuada para profundizar
+Como anclas de escenario a fecha del **2026-12-02**, con horizonte al **2027-12-02**, DDD utiliza extremos observados del rango de objetivos de analistas:
 
-- **DCF basado en FCF:** requeriría FCF normalizado, inversión en capital de trabajo, gastos de capital, tasa de descuento y valor terminal.
-- **Múltiplos de comparables:** comparar PER y EV/EBITDA con empresas apropiadas, ajustando por crecimiento, márgenes, mezcla de canales y perfil de riesgo. Las compañías de la lista sectorial, como [[ANF]], [[DECK]] y [[ROST]], no deben tratarse automáticamente como comparables directos.
-- **Escenarios operativos:** vincular ventas comparables, crecimiento por marca y canal, margen bruto y conversión a FCF con el valor resultante.
+| Escenario | Precio objetivo | Base indicada |
+|---|---:|---|
+| Bajista | USD 75 | Extremo bajo del rango de objetivos de analistas; no es una estimación fundamental independiente. |
+| Alcista | USD 106 | Extremo alto del rango de objetivos de analistas; no es una estimación fundamental independiente. |
 
-### Sensibilidad y supuestos clave
-
-La sensibilidad principal estaría en:
-
-1. Crecimiento de ventas y duración de ese crecimiento.
-2. Evolución del margen bruto y necesidad de descuentos.
-3. Conversión del beneficio operativo en FCF.
-4. Inversión requerida en inventario, tiendas y canales digitales.
-5. Supuestos de tasa de descuento y valor terminal.
-
-No se dispone de datos suficientes para cuantificar una tabla de sensibilidad. La evaluación AOIF clasifica el margen de seguridad como **insuficiente**, pero el cálculo de valor intrínseco se considera no determinable con los datos proporcionados.
+El paquete no facilita el precio de referencia correspondiente a la fecha de los escenarios ni supuestos de ingresos, márgenes, flujo de caja, tasa de descuento o múltiplo de salida. Por ello no se calcula potencial de retorno ni sensibilidad cuantitativa. Para construir una valoración sería necesario modelar, como mínimo, crecimiento comparable por marca y segmento, margen bruto, gastos operativos, capital de trabajo, inversión y conversión a FCF, y contrastar los resultados con múltiplos pertinentes.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Qué impulsó el crecimiento de ingresos por marca, canal, categoría y geografía?
-2. ¿Cuánto del crecimiento corresponde a ventas comparables, aperturas de tiendas, canales digitales u otros factores?
-3. ¿Qué explica la expansión del margen bruto: mezcla de producto, precios, descuentos, costes de mercancía u otros elementos?
-4. ¿La mejora del margen bruto es sostenible o depende de condiciones temporales?
-5. ¿Cuáles son los FCF comparables de FY 2025, FY 2026 y TTM, y qué explica la diferencia entre el último TTM y FY 2026?
-6. ¿Cuáles son los retornos sobre capital y la reinversión incremental por segmento o marca?
-7. ¿Qué peso tienen las tiendas físicas, el comercio digital y el alquiler de ropa en ventas y rentabilidad?
-8. ¿Cuáles son la deuda neta, los vencimientos, la liquidez y la evolución de las acciones diluidas?
-9. ¿Qué evidencia sustenta las evaluaciones de management, alineamiento de insiders y asignación de capital?
-10. ¿Cuál es la composición del consejo y qué mecanismos de remuneración vinculan a la dirección con resultados de largo plazo?
-11. ¿Qué precio, beneficio por acción, EBITDA y flujo de caja se emplearon para calcular los múltiplos reportados?
-12. ¿Qué supuestos y fuentes respaldan el consenso de precio objetivo y el rango de escenarios de USD 75 a USD 111?
+1. ¿Qué parte del crecimiento de ingresos proviene de cada segmento y de ventas comparables, aperturas, precios o adquisiciones?
+2. ¿Cómo evolucionan tráfico, conversión, ventas digitales y gasto por cliente en cada marca?
+3. ¿Qué explica la expansión del margen bruto, y qué evidencia respalda su sostenibilidad?
+4. ¿Qué causó el crecimiento negativo del FCF TTM reportado (-19,26%)? ¿Qué parte corresponde a capital de trabajo, inversión u otros factores?
+5. ¿Cuáles son los retornos sobre capital y las necesidades de reinversión por segmento, con series y definiciones comparables?
+6. ¿Cuál es la contribución económica de Nuuly frente a Retail y Wholesale, incluyendo márgenes, retención de clientes y necesidades de capital?
+7. ¿Qué nivel de inventario, descuentos y obsolescencia existe por marca y categoría?
+8. ¿Cuáles son la deuda neta, los vencimientos, las obligaciones relevantes y la evolución de las acciones en circulación?
+9. ¿Cómo se determinan la remuneración de ejecutivos y la asignación de capital, y qué evidencia cuantitativa existe sobre el alineamiento de insiders?
+10. ¿Cuál es la fecha y metodología de las métricas de valoración reportadas, y qué supuestos permiten calcular un valor intrínseco con margen de seguridad?
 
-**Agenda prioritaria:** verificar los indicadores financieros en informes corporativos; obtener datos comparables por marca y canal; reconstruir la conversión a FCF; y documentar las métricas de capital, deuda, acciones y gobierno corporativo antes de emitir una conclusión de valoración.
+**Fuentes y límites:** síntesis del paquete DDD y AOIF proporcionado. La única fuente externa enlazada en el material es [Stock Analysis: estadísticas de URBN](https://stockanalysis.com/stocks/URBN/statistics/), citado para el current ratio y la falta de serie comparable de acciones. No se han añadido datos externos.
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[ABNB|Airbnb, Inc.]], [[ANF|Abercrombie & Fitch Co.]], [[AVY|Avery Dennison Corporation]], [[BKNG|Booking Holdings Inc.]], [[CCL|Carnival Corporation Ltd.]], [[DECK|Deckers Outdoor Corporation]], [[EBAY|eBay Inc.]], [[ETSY|Etsy, Inc.]], [[GM|General Motors Company]], [[HMC|Honda Motor Co., Ltd.]], [[HOG|Harley-Davidson, Inc.]], [[RACE|Ferrari N.V.]], [[ROST|Ross Stores, Inc.]], [[SBUX|Starbucks Corporation]], [[TJX|The TJX Companies, Inc.]]
+- **Same Sector**: [[ABNB|Airbnb, Inc.]], [[AMZN|Amazon.com, Inc.]], [[ANF|Abercrombie & Fitch Co.]], [[AVY|Avery Dennison Corporation]], [[BKNG|Booking Holdings Inc.]], [[CCL|Carnival Corporation Ltd.]], [[DECK|Deckers Outdoor Corporation]], [[EBAY|eBay Inc.]], [[ETSY|Etsy, Inc.]], [[GM|General Motors Company]], [[HD|The Home Depot, Inc.]], [[HMC|Honda Motor Co., Ltd.]], [[HOG|Harley-Davidson, Inc.]], [[ORLY|O'Reilly Automotive, Inc.]], [[RACE|Ferrari N.V.]], [[ROST|Ross Stores, Inc.]], [[SBUX|Starbucks Corporation]], [[TJX|The TJX Companies, Inc.]], [[TM|Toyota Motor Corporation]]
 - **Same Industry**: [[ANF|Abercrombie & Fitch Co.]], [[ROST|Ross Stores, Inc.]], [[TJX|The TJX Companies, Inc.]]

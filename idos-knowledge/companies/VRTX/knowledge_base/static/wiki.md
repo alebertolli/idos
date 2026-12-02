@@ -1,125 +1,112 @@
 ## 1. Visión General de la Compañía
 
-Vertex Pharmaceuticals Incorporated ([[VRTX]]) es una compañía biofarmacéutica integrada que descubre, desarrolla y comercializa medicamentos innovadores. Su actividad comprende investigación y descubrimiento de moléculas, desarrollo preclínico y clínico, y fabricación propia o mediante socios.
+Vertex Pharmaceuticals Incorporated ([[VRTX]]) es una compañía biofarmacéutica integrada que descubre, desarrolla y comercializa medicamentos para enfermedades graves y especializadas. Su cadena de valor comprende investigación y descubrimiento, desarrollo preclínico y clínico, autorización regulatoria, fabricación y comercialización. (AOIF, paso 1; sin fecha ni enlaces de fuente proporcionados).
 
-La información disponible identifica operaciones en Estados Unidos y Europa. Las áreas terapéuticas mencionadas incluyen fibrosis quística (FQ), enfermedad de células falciformes, beta talasemia dependiente de transfusiones y dolor agudo. El resumen financiero destaca como productos comercializados para FQ TRIKAFTA/KAFTRIO y ALYFTREK.
-
-El modelo combina ingresos de medicamentos comercializados con inversión en investigación y desarrollo de programas clínicos. Los datos entregados no desglosan ingresos por producto o área terapéutica, por lo que no permiten cuantificar la concentración de ventas ni la contribución de cada programa.
+La fibrosis quística (FQ) es el área central descrita en la información disponible. La cartera citada incluye TRIKAFTA/KAFTRIO, ALYFTREK, SYMDEKO/SYMKEVI, ORKAMBI y KALYDECO. También se menciona CASGEVY para anemia de células falciformes (SCD) y beta talasemia dependiente de transfusiones (TDT), además de tratamientos asociados con dolor agudo. El paquete no aporta desglose de ventas por producto ni detalles geográficos. (AOIF, paso 1; DDD, dominio de catalizadores).
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-### Drivers de ingresos
+**Drivers de ingresos identificados:**
 
-- Demanda, precio y expansión geográfica de los moduladores CFTR para FQ.
-- Acceso y adopción de CASGEVY para anemia falciforme y beta talasemia dependiente de transfusiones.
-- Aprobación y comercialización de nuevos productos o indicaciones.
-- Evolución de la cobertura, elegibilidad de pacientes y penetración de los tratamientos.
+- Adopción y continuidad de los moduladores CFTR, especialmente TRIKAFTA/KAFTRIO.
+- Expansión de indicaciones y de la población elegible para tratamientos de FQ.
+- Desarrollo y comercialización de productos para enfermedades distintas de la FQ, incluida la cartera vinculada con SCD y TDT. El alcance de su contribución económica no está cuantificado. (AOIF, paso 1; DDD, dominio de catalizadores).
 
-Los clientes y usuarios finales incluyen personas con las enfermedades tratadas; la distribución puede involucrar farmacias especializadas, distribuidores, mayoristas y farmacias minoristas.
+La evaluación AOIF describe a Vertex como líder competitivo, con un moat amplio basado en especialización en FQ, conocimiento clínico acumulado, cartera de tratamientos y barreras de entrada. Estas son valoraciones cualitativas del análisis recibido; no se acompañan de datos comparativos sobre cuotas de mercado, patentes, precios o resultados clínicos. La industria depende de innovación, evidencia clínica, regulación y acceso al reembolso. (AOIF, paso 3).
 
-### Moat y competencia
-
-El análisis AOIF caracteriza la posición de Vertex como líder y su ventaja competitiva como amplia. Atribuye el moat a la diferenciación clínica de los tratamientos para FQ, al conocimiento especializado de la enfermedad y a la experiencia de la compañía. Estas valoraciones son conclusiones del análisis aportado; no vienen acompañadas de datos comparativos sobre cuota, precios, pacientes o resultados clínicos que permitan verificarlas independientemente.
-
-La biotecnología especializada puede generar retornos elevados, pero requiere inversión prolongada en I+D y está expuesta a competencia, cambios de exclusividad y riesgo de desarrollo. Entre las compañías del mismo sector incluidas en la wiki están [[ABBV]], [[AMGN]], [[AZN]], [[BIIB]], [[BMY]], [[GILD]], [[GSK]] y [[LLY]]. La información suministrada no establece que todas compitan directamente con Vertex en sus indicaciones.
+Como referencias del sector pueden consultarse [[ABBV]], [[AMGN]], [[AZN]], [[BIIB]], [[BMY]], [[GILD]], [[GSK]], [[JNJ]] y [[LLY]]. El material disponible no identifica a estas compañías como competidores directos de cada producto de [[VRTX]].
 
 ## 3. Perfil Financiero
 
-Las métricas se presentan tal como fueron reportadas en los materiales de investigación. No se proporcionaron fuentes ni períodos comparables para varias métricas AOIF; deben verificarse antes de usarlas en una valoración.
-
-| Métrica | Valor reportado | Período / referencia | Observaciones |
+| Métrica | Dato reportado | Período / referencia | Observaciones |
 |---|---:|---|---|
-| Ingresos | USD 12.952 millones | TTM al 2026-09-30 | No hay desglose por producto o área terapéutica. |
-| Flujo de caja libre (FCF) | USD 3.202 millones | TTM al 2026-09-30 | No se proporcionaron series de flujo operativo, capex ni método de cálculo. |
-| Variación de FCF | -4,04% | TTM al 2026-09-30 | Reportada por la fuente; el período comparativo no está especificado. |
-| Crecimiento de ingresos | 10,48% | Período no especificado | Dato AOIF; período y fuente requieren verificación. |
-| Margen operativo | 37,79% | Período no especificado | Dato AOIF; período y fuente requieren verificación. |
-| ROIC | 23,07% | Período no especificado | Dato AOIF; metodología y período requieren verificación. |
-| Current ratio | 2,34x | 2026-09-30 | La fuente indicada no lo considera inferior al umbral de 0,5x. |
-| Crecimiento de FCF a 3 años | No disponible | — | No se calculó por falta de referencias explícitas a los insumos. |
-| Dilución interanual | No disponible | — | No hay período comparable anterior. |
+| Ingresos | USD 8.931 millones | FY 2022 | Dato del resumen financiero DDD. |
+| Ingresos | USD 12.001 millones | FY 2025 | Dato del resumen financiero DDD. El aumento histórico no prueba crecimiento futuro. |
+| Crecimiento de ingresos | 10,48% | Período y metodología no especificados en AOIF | Debe verificarse contra los estados financieros y la serie utilizada. |
+| Margen operativo | 37,79% | Período y metodología no especificados en AOIF | Dato no acompañado de fuente primaria en el paquete. |
+| ROIC | 24,09% | Período y metodología no especificados en AOIF | Requiere verificar cálculo e inputs. |
+| FCF | Positivo | TTM al 2026-09-30 | El paquete no aporta el importe ni su conciliación. |
+| Current ratio | 2,34× | 2026-09-30 | No cruza el umbral de alerta configurado de 0,5×. Fuente: [Stock Analysis, estadísticas de VRTX](https://stockanalysis.com/stocks/VRTX/statistics/). |
+| PER | 33,42× | Referencia y fecha no especificadas en AOIF | Metodología y precio de referencia por verificar. |
+| EV/EBITDA | 25,18× | Referencia y fecha no especificadas en AOIF | Metodología y precio de referencia por verificar. |
+| Dilución interanual | No evaluable | Sin historial comparable de acciones diluidas | DDD señala que falta información para evaluar el indicador. |
 
-**Fuente indicada para current ratio:** [Stock Analysis — VRTX Statistics](https://stockanalysis.com/stocks/VRTX/statistics/) (observación reportada al 2026-09-30).
-
-La evidencia apunta a ingresos y FCF positivos en el TTM reportado, pero no basta para establecer la trayectoria, conversión de caja o sostenibilidad de los márgenes. Tampoco se proporcionaron datos suficientes sobre deuda, efectivo, acciones diluidas, inversión en I+D o asignación de capital para evaluar la estructura de capital de manera completa.
+DDD describe ingresos crecientes entre FY 2022 y FY 2025 y FCF positivo en TTM al 2026-09-30. Sin embargo, no se proporcionan series suficientes de flujo de caja operativo, inversión de capital, márgenes o acciones diluidas para comprobar tendencias, conversión de beneficios a caja o evolución de la estructura de capital. El cálculo de CAGR de ingresos a tres años y el de crecimiento de FCF fueron marcados como no disponibles por falta de referencias explícitas a sus inputs. (DDD, ratios investigados).
 
 ## 4. Management y Gobierno Corporativo
 
-El análisis AOIF califica la calidad del management como buena, la asignación de capital como creadora de valor y el alineamiento de insiders como moderado. La justificación aportada es la trayectoria de desarrollo y comercialización de tratamientos diferenciados, aunque se advierte que la evidencia sobre liderazgo y asignación de capital es limitada.
-
-No se suministraron datos verificables sobre remuneración, tenencia accionaria de insiders, transacciones, composición del consejo, independencia de sus miembros ni estructura de comités. Por ello, las calificaciones de management no bastan para evaluar en detalle los incentivos ni el gobierno corporativo.
+AOIF califica la calidad del management como buena y la asignación de capital como creadora de valor, señalando la trayectoria de desarrollo y comercialización de medicamentos como evidencia favorable de ejecución. El mismo análisis considera débil la alineación de insiders. No se proporcionan datos sobre nombres y trayectoria de directivos, remuneración, propiedad accionarial de insiders, composición del board ni métricas cuantitativas de asignación de capital. Por tanto, estas valoraciones son preliminares y no permiten una evaluación completa del gobierno corporativo. (AOIF, paso 4).
 
 ## 5. Tesis de Inversión
 
-**Caso alcista, sujeto a validación:**
+**Caso alcista a investigar:** [[VRTX]] podría sostener el crecimiento a partir de su negocio de FQ y ampliarlo mediante nuevos productos, indicaciones o mercados. La especialización y cartera de tratamientos podrían respaldar su posición competitiva; el desarrollo de productos para SCD y TDT ofrece una posible vía de diversificación. (DDD, tesis de inversión y dominios de catalizadores; AOIF, pasos 1 y 3).
 
-- Vertex cuenta con una franquicia de tratamientos para FQ que el análisis AOIF describe como líder y diferenciada. TRIKAFTA/KAFTRIO y ALYFTREK aparecen identificados como productos comercializados para esta enfermedad.
-- Los ingresos TTM reportados de USD 12.952 millones y el FCF TTM de USD 3.202 millones al 2026-09-30 muestran escala y generación de caja positiva en ese período.
-- La actividad en enfermedad de células falciformes, beta talasemia dependiente de transfusiones y dolor agudo podría ampliar las fuentes futuras de ingresos, pero el material no aporta resultados, hitos fechados ni datos comerciales suficientes para cuantificar ese potencial.
-- Los indicadores AOIF de margen operativo de 37,79% y ROIC de 23,07% serían compatibles con rentabilidad atractiva si se confirman su período, fuente y metodología.
+**Evidencia disponible y límites:**
 
-La tesis depende de la continuidad de la demanda de la franquicia de FQ, de la capacidad de sostener la diferenciación y de que los programas fuera de FQ se traduzcan en resultados clínicos, regulatorios y comerciales. La evidencia disponible no permite atribuir el crecimiento a productos concretos.
+- Los ingresos reportados aumentaron de USD 8.931 millones en FY 2022 a USD 12.001 millones en FY 2025. Esta trayectoria histórica no garantiza crecimiento futuro. (DDD, dominio de catalizadores).
+- Se reportó FCF positivo en TTM al 2026-09-30, pero no se aportó el importe ni una serie histórica para evaluar su sostenibilidad. (DDD, dominio de business quality).
+- AOIF reporta crecimiento de ingresos de 10,48%, margen operativo de 37,79% y ROIC de 24,09%; no especifica períodos, metodología ni referencias verificables para esas métricas.
+- El análisis cualitativo caracteriza el moat como amplio y la posición competitiva como líder, pero no ofrece datos de cuota de mercado o rentabilidad por producto. (AOIF, paso 3).
+
+La oportunidad fue clasificada como investigación prioritaria, con research_priority de 73,49 y discovery_type RESEARCH_REQUIRED. El score general informado por DDD es 64. Estas clasificaciones sirven como señales de priorización, no como estimaciones de valor intrínseco ni recomendaciones concluyentes. (DDD, clasificación de oportunidad y score general).
 
 ## 6. Riesgos y Contra-Tesis
 
-### Riesgos clave
+**Riesgos principales:**
 
-- **Concentración y exclusividad:** dependencia significativa de la franquicia de FQ y posible erosión por competencia o pérdida de exclusividad; el análisis AOIF clasifica este riesgo como de impacto alto y probabilidad media.
-- **Riesgo de I+D:** fracaso, retraso o resultados inferiores a lo esperado en ensayos y programas; clasificado por AOIF como de impacto alto y probabilidad media.
-- **Falta de datos comerciales granulares:** no se conocen ventas, pacientes elegibles, penetración, crecimiento o rentabilidad por producto y área terapéutica.
-- **Incertidumbre sobre caja y capital:** no hay series para evaluar la conversión de FCF ni datos suficientes sobre reinversión, adquisiciones y retornos incrementales.
-- **Dilución:** no evaluable con la información suministrada, por falta de un período comparable.
+- **Concentración y transición de cartera:** dependencia significativa de los productos de FQ; la saturación, la competencia o una transición desfavorable podrían limitar el crecimiento. No hay ventas desglosadas por producto para medir esta exposición. (DDD, dominio de riesgos; AOIF, paso 5).
+- **Ejecución de expansión:** la diversificación depende de resultados clínicos, autorizaciones, acceso, adopción y capacidad comercial. El paquete no incluye datos de pacientes elegibles, penetración, precio, resultados clínicos ni calendario regulatorio. (DDD, dominio de riesgos).
+- **Riesgo de cartera:** fracaso, retraso o resultados clínicos insuficientes en programas de desarrollo, incluidos los destinados a diversificar ingresos. AOIF considera este riesgo de impacto alto y probabilidad alta. (AOIF, paso 5).
+- **Crecimiento no sostenido:** el crecimiento histórico podría desacelerarse si la expansión fuera de FQ no compensa la madurez del negocio principal. Esta es una hipótesis contraria planteada en DDD, no un hecho confirmado. (DDD, error de mercado).
+- **Valoración:** los múltiplos reportados no bastan para establecer si la acción está infravalorada o sobrevalorada; faltan inputs verificables para estimar valor intrínseco. (AOIF, paso 6; DDD, error de mercado).
 
-### Contra-tesis y falsadores
+**Triggers de falsación señalados en DDD:**
 
-La tesis alcista perdería respaldo si los ingresos futuros o el FCF no sostienen la continuidad del crecimiento observado en los períodos reportados, o si se producen resultados clínicos, regulatorios o comerciales desfavorables en las áreas terapéuticas mencionadas. También la debilitarían señales de erosión de la franquicia de FQ, competencia creciente o pérdida de exclusividad.
+1. Ingresos futuros que dejen de crecer respecto de la tendencia observada entre FY 2022 y FY 2025.
+2. FCF persistentemente negativo o deterioro que contradiga el FCF positivo reportado para TTM al 2026-09-30.
 
 ## 7. Catalizadores y Timeline
 
-| Catalizador | Fecha esperada | Impacto potencial | Estado de evidencia |
+| Catalizador | Fecha esperada | Impacto potencial | Estado de la evidencia |
 |---|---|---|---|
-| Evolución comercial de ALYFTREK y TRIKAFTA/KAFTRIO | No indicada | Puede afectar ingresos, crecimiento y concentración de la franquicia de FQ. | Se identifican como productos comercializados; no hay ventas ni datos de adopción por producto. |
-| Acceso y adopción de CASGEVY | No indicada | Podría ampliar la actividad comercial en enfermedad de células falciformes y beta talasemia dependiente de transfusiones. | Driver de ingresos señalado por AOIF; no se aportan datos de adopción ni fechas. |
-| Hitos clínicos o regulatorios en las áreas mencionadas | No indicados | Resultados favorables o desfavorables podrían modificar las expectativas sobre la cartera. | No se proporcionan programas concretos con fechas, resultados o próximos hitos verificables. |
+| Evolución de ingresos y adopción de la cartera de FQ | Sin fecha especificada | Puede confirmar o debilitar la hipótesis de continuidad del crecimiento. | Hay datos históricos agregados, pero no desglose por producto, indicación o adopción. (DDD). |
+| Expansión de la cartera, incluida la relacionada con SCD y TDT | Sin fecha especificada | Podría diversificar ingresos si se materializa en resultados clínicos, autorización y adopción comercial. | No se proporcionan hitos clínicos o regulatorios fechados ni estimaciones de ventas. (DDD; AOIF). |
+| FCF y conversión de ingresos a caja | Seguimiento continuo; sin hito fechado | FCF sostenido respaldaría la calidad financiera; deterioro persistente sería un falsador. | Se informa FCF positivo en TTM al 2026-09-30, sin importe. (DDD). |
 
-No es posible construir un calendario de catalizadores con fechas fiables a partir del material disponible.
+La información disponible no identifica fechas concretas de hitos clínicos o regulatorios. Por ello, no es posible construir un calendario de catalizadores más específico sin agregar datos externos. (DDD, error de mercado).
 
 ## 8. Marco de Valoración
 
-La valoración suministrada es incompleta y debe tratarse como preliminar:
+La valoración fundamental requiere comprobar ingresos, márgenes, flujo de caja libre, necesidades de reinversión, duración del crecimiento, concentración por producto y riesgo de los programas de desarrollo. El paquete no contiene los datos necesarios para estimar un valor intrínseco fiable; AOIF declara que este no es cuantificable con la información disponible.
 
-| Indicador / referencia | Valor reportado | Limitación |
+| Referencia de valoración | Dato reportado | Limitación |
 |---|---:|---|
-| P/E | 33,12x | No se especifica fecha de referencia ni base de beneficios. |
-| EV/EBITDA | 25,27x | No se especifican fecha, EBITDA de referencia ni ajustes. |
-| FCF yield | 0% | El análisis no proporciona inputs ni metodología; requiere reconciliación con el FCF positivo reportado. |
-| Valor intrínseco | No estimable con rigor | Faltan precio y fecha de referencia, acciones diluidas, balance y flujos o supuestos de valoración. |
-| Precio objetivo medio de analistas | USD 595,36 | Reportado al 2026-11-20; el paquete indica que la cotización disponible corresponde a una fecha distinta. |
-| Rango de objetivos de analistas | USD 350–725 | No se aportan supuestos de los analistas; el rango por sí solo no demuestra infravaloración o sobrevaloración. |
+| PER | 33,42× | AOIF no especifica fecha, precio de referencia ni metodología. |
+| EV/EBITDA | 25,18× | AOIF no especifica fecha, precio de referencia ni metodología. |
+| Cotización observada | USD 519,82 | DDD, al 2026-12-01. |
+| Consenso de precio objetivo | Se informa una media superior a la cotización y un rango amplio | DDD indica fecha de reporte 2026-12-02, pero el input no incluye las cifras de media ni los extremos del rango. No sustituye una valoración fundamental. |
 
-El análisis AOIF califica el margen de seguridad como insuficiente. La conclusión del DDD es que no puede validarse un error de valoración con la información disponible.
+Como referencias de escenarios a un horizonte del 2027-12-02, DDD asigna USD 350 al escenario bajista y USD 725 al alcista. Son anclas vinculadas a los extremos del rango de objetivos de analistas reportado, no valores intrínsecos derivados de proyecciones financieras propias. No se proporcionó un escenario base. (DDD, scenario analysis, fecha de análisis 2026-12-02).
 
-Para valorar una biofarmacéutica con productos comercializados y cartera clínica, conviene combinar una valoración de flujos de caja para el negocio establecido con escenarios de valor ajustado por riesgo para programas clínicos, evitando asumir ingresos sin evidencia de probabilidad, calendario y mercado. La sensibilidad debería centrarse, como mínimo, en ventas y duración de la franquicia de FQ, penetración y precio, márgenes, inversión en I+D, éxito y calendario de programas clínicos, y tasa de descuento.
-
-Como referencias de escenarios, el DDD registra USD 350 como extremo bajo y USD 725 como extremo alto del rango de objetivos de analistas, con fecha de análisis 2026-11-20 y horizonte 2027-11-20. Son anclas observadas en el rango publicado, no estimaciones fundamentales independientes ni probabilidades de resultado.
+Un análisis de sensibilidad debería probar, como mínimo, distintos supuestos de crecimiento por producto, penetración y elegibilidad, márgenes, duración de la exclusividad comercial, inversión en I+D y conversión a FCF. Los inputs actuales no permiten cuantificar de forma sustentada esos escenarios ni el margen de seguridad.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cuáles son las ventas, crecimiento, pacientes elegibles, penetración y rentabilidad por producto, en especial para TRIKAFTA/KAFTRIO y ALYFTREK?
-2. ¿Qué proporción de los ingresos y del FCF depende de FQ, y cómo evolucionan la competencia y las condiciones de exclusividad?
-3. ¿Qué datos de adopción, acceso y ventas están disponibles para CASGEVY?
-4. ¿Cuáles son los programas activos en enfermedad de células falciformes, beta talasemia, dolor agudo y otras áreas, y cuáles son sus próximos hitos fechados?
-5. ¿Qué resultados clínicos y regulatorios verificables respaldan las expectativas para esos programas?
-6. ¿Cuáles son las series comparables de ingresos, margen operativo, ROIC, flujo de caja operativo, capex y FCF?
-7. ¿Cuál es la posición de efectivo y deuda, y cómo evolucionan las acciones diluidas?
-8. ¿Cómo se calcularon el P/E, EV/EBITDA y FCF yield reportados, y a qué fecha corresponden?
-9. ¿Qué supuestos explican el rango de objetivos de analistas de USD 350–725 y cómo se comparan con una valoración independiente?
-10. ¿Qué datos verificables respaldan las evaluaciones de management, alineamiento de insiders, asignación de capital y composición del consejo?
+1. ¿Cuál es el mercado direccionable y la penetración por producto e indicación, especialmente en FQ y en las áreas de expansión?
+2. ¿Qué proporción de los ingresos y del FCF corresponde a cada producto y mercado? ¿Cómo evoluciona la concentración de ventas?
+3. ¿Qué ventas, márgenes y retornos sobre capital corresponden a cada producto y a los programas de reinversión?
+4. ¿Cuáles son los períodos, fuentes y metodologías de las cifras AOIF de crecimiento de ingresos, margen operativo, ROIC, PER y EV/EBITDA?
+5. ¿Cuál es la serie histórica comparable de ingresos, márgenes, flujo de caja operativo, capex y FCF? ¿Qué explica la conversión de beneficios a caja?
+6. ¿Qué pacientes son elegibles para los tratamientos actuales y potenciales, y qué obstáculos de acceso, reembolso o adopción existen?
+7. ¿Cuáles son los hitos clínicos y regulatorios fechados de los programas de expansión, y qué probabilidades de éxito sustentan las expectativas?
+8. ¿Cómo se comparan los productos, resultados clínicos, precios y posiciones competitivas de [[VRTX]] con alternativas relevantes del sector, incluidas las de [[GILD]], [[AMGN]] y otras compañías relacionadas?
+9. ¿Cuál es la evolución de acciones diluidas, compensación basada en acciones, propiedad de insiders y composición del board?
+10. ¿Qué supuestos sustentan los objetivos de analistas y cómo se reconcilian con una valoración basada en FCF y riesgos por producto?
 
-**Fuentes y fechas disponibles:** materiales de investigación DDD y AOIF; métrica de current ratio atribuida a [Stock Analysis](https://stockanalysis.com/stocks/VRTX/statistics/); objetivos de analistas reportados al 2026-11-20. Las demás métricas y conclusiones no incluyen referencias bibliográficas detalladas en los materiales suministrados.
+**Fuentes disponibles en el paquete:** DDD, con datos y referencias citadas hasta 2026-12-02, incluida [Stock Analysis: estadísticas de VRTX](https://stockanalysis.com/stocks/VRTX/statistics/); y AOIF, con análisis cualitativo y métricas cuyo período, metodología o fuente no están especificados.
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[ABBV|AbbVie Inc.]], [[ABT|Abbott Laboratories]], [[AMGN|Amgen Inc.]], [[AZN|AstraZeneca PLC]], [[BIIB|Biogen Inc.]], [[BMY|Bristol-Myers Squibb Company]], [[CAH|Cardinal Health, Inc.]], [[CVS|CVS Health Corporation]], [[DHR|Danaher Corporation]], [[GILD|Gilead Sciences, Inc.]], [[GSK|GSK plc]], [[JNJ|Johnson & Johnson]], [[LLY|Eli Lilly and Company]], [[MDT|Medtronic plc]], [[MRK|Merck & Co., Inc.]], [[NVS|Novartis AG]], [[TMO|Thermo Fisher Scientific Inc.]], [[UNH|UnitedHealth Group Incorporated]]
+- **Same Sector**: [[ABBV|AbbVie Inc.]], [[ABT|Abbott Laboratories]], [[AMGN|Amgen Inc.]], [[AZN|AstraZeneca PLC]], [[BIIB|Biogen Inc.]], [[BMY|Bristol-Myers Squibb Company]], [[CAH|Cardinal Health, Inc.]], [[CVS|CVS Health Corporation]], [[DHR|Danaher Corporation]], [[GILD|Gilead Sciences, Inc.]], [[GSK|GSK plc]], [[JNJ|Johnson & Johnson]], [[LLY|Eli Lilly and Company]], [[MDT|Medtronic plc]], [[MRK|Merck & Co., Inc.]], [[NVS|Novartis AG]], [[PFE|Pfizer Inc.]], [[PHG|Koninklijke Philips N.V.]], [[TMO|Thermo Fisher Scientific Inc.]], [[UNH|UnitedHealth Group Incorporated]]

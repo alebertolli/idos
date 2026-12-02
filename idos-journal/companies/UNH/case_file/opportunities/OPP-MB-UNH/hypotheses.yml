@@ -1,155 +1,6 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Crecimiento de ingresos consolidados del ejercicio fiscal 2027 inferior
-      al 5% frente al ejercicio fiscal 2026.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La publicación de resultados atribuye la mayor parte del crecimiento
-      consolidado a un único segmento y muestra contracción en los demás segmentos
-      principales.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - Crecimiento de ingresos consolidados del ejercicio fiscal 2027 inferior al 5%
-    frente al ejercicio fiscal 2026.
-  - La publicación de resultados atribuye la mayor parte del crecimiento consolidado
-    a un único segmento y muestra contracción en los demás segmentos principales.
-  horizon: medio
-  id: H1-OPP-MB-UNH
-  opportunity_id: OPP-MB-UNH
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-03-31'
-    expected: 5.0
-    met: null
-    metric: Crecimiento interanual de ingresos consolidados del ejercicio fiscal 2027
-    prediction: Los ingresos consolidados del ejercicio fiscal 2027 crecerán al menos
-      un 5% frente al ejercicio fiscal 2026, según cifras reportadas y sobre una base
-      comparable. La predicción se considerará fallida si el crecimiento queda por
-      debajo del 5%.
-    unit: porcentaje mínimo
-  priority: important
-  probability: 0.5
-  rationale: La combinación de seguros y servicios de salud puede amortiguar la debilidad
-    de un segmento con actividad en otro. Sin embargo, la información disponible no
-    permite comprobar las contribuciones por segmento ni la demanda subyacente; la
-    hipótesis debe verificarse con los resultados publicados.
-  review_trigger: Dejar de creerla si los resultados de 2027 muestran crecimiento
-    consolidado inferior al 5%, o si la compañía revisa a la baja su perspectiva anual
-    de ingresos por deterioro persistente de varios segmentos.
-  secondary_hypotheses: []
-  statement: La diversificación de UnitedHealth sostendrá el crecimiento de ingresos
-    durante el ejercicio fiscal 2027, sin depender de una aceleración excepcional
-    de un único segmento.
-  status: ACTIVE
-  ticker: UNH
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: La razón entre flujo de caja libre y beneficio neto atribuible del
-      ejercicio fiscal 2027 es inferior al 90%.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El flujo de caja libre del ejercicio fiscal 2027 es negativo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - La razón entre flujo de caja libre y beneficio neto atribuible del ejercicio fiscal
-    2027 es inferior al 90%.
-  - El flujo de caja libre del ejercicio fiscal 2027 es negativo.
-  horizon: medio
-  id: H2-OPP-MB-UNH
-  opportunity_id: OPP-MB-UNH
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-03-31'
-    expected: 90.0
-    met: null
-    metric: Flujo de caja libre dividido por beneficio neto atribuible
-    prediction: En el ejercicio fiscal 2027, el flujo de caja libre —flujo de efectivo
-      operativo menos compras de propiedades y equipo— será al menos el 90% del beneficio
-      neto atribuible a UnitedHealth Group.
-    unit: porcentaje mínimo
-  priority: critical
-  probability: 0.5
-  rationale: Un modelo integrado de seguros y servicios puede generar efectivo recurrente
-    si cobra primas y servicios de manera oportuna y controla pagos, gastos e inversión.
-    El paquete disponible no aporta flujos de caja, inversión de capital ni una serie
-    de conversión; por ello, esta hipótesis requiere una prueba directa en los estados
-    financieros.
-  review_trigger: Dejar de creerla cuando la publicación de resultados del ejercicio
-    fiscal 2027 muestre una conversión inferior al 90%, o antes si una revisión de
-    perspectivas advierte de un deterioro sostenido de cobros, capital de trabajo
-    o necesidades de inversión.
-  secondary_hypotheses:
-  - H1-OPP-MB-UNH
-  statement: UnitedHealth conservará una conversión suficiente de beneficios en efectivo,
-    de modo que su generación de caja no dependa únicamente del crecimiento contable
-    de los ingresos.
-  status: ACTIVE
-  ticker: UNH
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: La rentabilidad total de UNH menos la rentabilidad total de XLV durante
-      el periodo es inferior a 5 puntos porcentuales.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: UNH registra rentabilidad total negativa durante el periodo, aunque
-      XLV también caiga.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - La rentabilidad total de UNH menos la rentabilidad total de XLV durante el periodo
-    es inferior a 5 puntos porcentuales.
-  - UNH registra rentabilidad total negativa durante el periodo, aunque XLV también
-    caiga.
-  horizon: medio
-  id: H3-OPP-MB-UNH
-  opportunity_id: OPP-MB-UNH
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-11-20'
-    expected: 5.0
-    met: null
-    metric: Rentabilidad total relativa de UNH frente a XLV
-    prediction: Entre el cierre del 2026-11-20 y el cierre del 2027-11-20, la rentabilidad
-      total de UNH, incluidos dividendos reinvertidos, superará en al menos 5 puntos
-      porcentuales la rentabilidad total del ETF XLV, usado como referencia del sector
-      sanitario.
-    unit: puntos porcentuales mínimos
-  priority: informational
-  probability: 0.5
-  rationale: La diversificación podría respaldar beneficios y caja a través de distintos
-    negocios, lo que sería favorable para la acción si el mercado reconoce esa resiliencia.
-    No obstante, los datos suministrados no permiten determinar expectativas incorporadas
-    en el precio ni una valoración razonable; por tanto, la predicción se formula
-    como comparación observable de rendimiento, no como afirmación de infravaloración.
-  review_trigger: Dejar de creerla al cierre del 2027-11-20 si la rentabilidad total
-    relativa de UNH es inferior a 5 puntos porcentuales; también revisar antes de
-    esa fecha si la compañía recorta materialmente sus perspectivas de beneficios
-    o caja.
-  secondary_hypotheses:
-  - H1-OPP-MB-UNH
-  - H2-OPP-MB-UNH
-  statement: Si el crecimiento operativo y la generación de caja se mantienen, la
-    rentabilidad total de la acción superará a la del sector sanitario en los siguientes
-    doce meses.
-  status: ACTIVE
-  ticker: UNH
-  version: 1
-- confidence: 0.0
-  falsification:
   - condition: Las compras de propiedades y equipo superan el 25% del flujo de efectivo
       operativo del ejercicio fiscal 2027.
     metric: ''
@@ -193,6 +44,144 @@ hypotheses:
   statement: La generación de caja de UnitedHealth financiará la inversión en el negocio
     sin que la inversión de capital absorba una proporción creciente del flujo de
     caja operativo.
+  status: ACTIVE
+  ticker: UNH
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: Ingresos TTM al 2027-09-30 inferiores a USD 472.563 millones.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: Crecimiento interanual de ingresos inferior a 5% en dos trimestres
+      consecutivos publicados antes de la fecha objetivo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - Ingresos TTM al 2027-09-30 inferiores a USD 472.563 millones.
+  - Crecimiento interanual de ingresos inferior a 5% en dos trimestres consecutivos
+    publicados antes de la fecha objetivo.
+  horizon: medio
+  id: H1-OPP-MB-UNH
+  opportunity_id: OPP-MB-UNH
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-09-30'
+    expected: 472563.0
+    met: null
+    metric: Ingresos consolidados TTM
+    prediction: Los ingresos TTM reportados al 2027-09-30 serán al menos USD 472.563
+      millones, equivalente a un crecimiento mínimo de 5% frente a los USD 450.060
+      millones reportados al 2026-09-30.
+    unit: USD millones
+  priority: important
+  probability: 0.5
+  rationale: La combinación de seguros médicos, servicios de salud, tecnología e intermediación
+    farmacéutica ofrece varias fuentes potenciales de crecimiento. Sin embargo, la
+    información disponible no demuestra que ese crecimiento sea estructural; esta
+    hipótesis lo somete a una prueba cuantitativa.
+  review_trigger: Dejar de creerla si dos informes trimestrales consecutivos publicados
+    antes del 2027-09-30 muestran crecimiento interanual inferior a 5%, o si los ingresos
+    TTM en la fecha objetivo no alcanzan USD 472.563 millones.
+  secondary_hypotheses: []
+  statement: UNH mantendrá crecimiento de ingresos consolidados de al menos 5% interanual
+    durante los próximos doce meses, apoyado por la escala conjunta de UnitedHealthcare
+    y Optum.
+  status: ACTIVE
+  ticker: UNH
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: FCF TTM inferior a USD 23.967 millones al 2027-09-30.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: FCF TTM interanual negativo en dos informes trimestrales consecutivos
+      publicados antes de la fecha objetivo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - FCF TTM inferior a USD 23.967 millones al 2027-09-30.
+  - FCF TTM interanual negativo en dos informes trimestrales consecutivos publicados
+    antes de la fecha objetivo.
+  horizon: medio
+  id: H2-OPP-MB-UNH
+  opportunity_id: OPP-MB-UNH
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-09-30'
+    expected: 23967.0
+    met: null
+    metric: FCF TTM
+    prediction: El FCF TTM al 2027-09-30 será de al menos USD 23.967 millones, un
+      aumento de 5% frente a USD 22.826 millones al 2026-09-30.
+    unit: USD millones
+  priority: critical
+  probability: 0.5
+  rationale: La generación de caja es una prueba directa de la capacidad de financiar
+    operaciones, inversiones y otras asignaciones de capital. El FCF TTM disponible
+    es USD 22.826 millones al 2026-09-30, pero por sí solo no permite establecer su
+    tendencia ni sostenibilidad.
+  review_trigger: Dejar de creerla si dos informes consecutivos muestran una caída
+    interanual del FCF TTM o si el FCF TTM al 2027-09-30 queda por debajo de USD 23.967
+    millones.
+  secondary_hypotheses:
+  - H1-OPP-MB-UNH
+  statement: UNH aumentará su generación de flujo de caja libre TTM al menos 5% en
+    los próximos doce meses, sin que el crecimiento de ingresos se traduzca en una
+    caída de la caja generada.
+  status: ACTIVE
+  ticker: UNH
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: Exceso de rentabilidad total de UNH frente a XLV inferior a 5 puntos
+      porcentuales al 2027-12-02.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: Rentabilidad total de UNH inferior a la de XLV durante el periodo de
+      medición.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - Exceso de rentabilidad total de UNH frente a XLV inferior a 5 puntos porcentuales
+    al 2027-12-02.
+  - Rentabilidad total de UNH inferior a la de XLV durante el periodo de medición.
+  horizon: medio
+  id: H3-OPP-MB-UNH
+  opportunity_id: OPP-MB-UNH
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-02'
+    expected: 5.0
+    met: null
+    metric: Exceso de rentabilidad total frente a XLV
+    prediction: La rentabilidad total de UNH entre el cierre del 2026-12-02 y el cierre
+      del 2027-12-02, incluidos dividendos, excederá la rentabilidad total de XLV
+      en al menos 5 puntos porcentuales.
+    unit: puntos porcentuales
+  priority: informational
+  probability: 0.5
+  rationale: Si el mercado está subestimando la capacidad de crecimiento y generación
+    de caja del grupo, una mejora de expectativas podría reflejarse en un rendimiento
+    relativo superior. La evidencia disponible no permite afirmar que exista actualmente
+    una infravaloración; la predicción es una prueba prospectiva de esa posible revisión.
+  review_trigger: Dejar de creerla si al 2027-12-02 el exceso de rentabilidad total
+    frente a XLV es inferior a 5 puntos porcentuales; considerar la hipótesis refutada
+    si UNH queda por debajo de XLV.
+  secondary_hypotheses:
+  - H1-OPP-MB-UNH
+  - H2-OPP-MB-UNH
+  statement: Desde la fecha de corte hasta el 2027-12-02, la rentabilidad total de
+    la acción de UNH superará en al menos 5 puntos porcentuales la rentabilidad total
+    del ETF Health Care Select Sector SPDR (XLV).
   status: ACTIVE
   ticker: UNH
   version: 1

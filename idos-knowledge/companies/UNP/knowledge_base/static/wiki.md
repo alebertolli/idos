@@ -1,160 +1,142 @@
 ## 1. Visión General de la Compañía
 
-Union Pacific Corporation (UNP) opera, a través de Union Pacific Railroad Company, una red ferroviaria de carga en Estados Unidos. Mantiene y opera vías, terminales, locomotoras y vagones, y coordina la recepción, clasificación, transporte y entrega de mercancías.
+Union Pacific Corporation (UNP) opera, a través de Union Pacific Railroad Company, una red ferroviaria de carga en Estados Unidos. Mantiene y opera vías, terminales, locomotoras y vagones, y coordina rutas y capacidad para transportar mercancías.
 
-La compañía presta servicios a distintas categorías de carga. La información disponible identifica, entre otros, el transporte de granos y productos derivados y de fertilizantes, con clientes como procesadores de granos, ganaderos y productores de alimento animal. El negocio está expuesto a la actividad agrícola, industrial, energética y comercial de Estados Unidos.
+La actividad descrita abarca productos agrícolas, industriales, energéticos y de consumo. Entre los productos y clientes mencionados en la investigación figuran granos, productos derivados, fertilizantes, procesadores de granos y productores agropecuarios y de alimentos para animales. La demanda está vinculada a la actividad industrial, agrícola, energética y comercial.
 
-La operación ferroviaria es intensiva en capital: requiere infraestructura, equipos y mantenimiento continuo. La industria se describe como madura, con volúmenes vinculados a la actividad económica y a la demanda de carga.
-
-**Alcance de la evidencia:** las métricas financieras y referencias de mercado de esta entrada provienen de los paquetes DDD y AOIF suministrados. Cuando estos no especifican fuente, período comparable o fecha de observación, se indica expresamente. No se incorporan datos externos.
+El ferrocarril es una industria madura e intensiva en capital. Entre las compañías relacionadas por exposición a transporte, industria o equipos se encuentran [[FDX]], [[CAT]], [[DE]] y [[GE]]; no se consideran necesariamente competidores directos de UNP.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-### Drivers de ingresos
+### Modelo de ingresos
 
-Los ingresos dependen de la actividad de carga ferroviaria. Para evaluar sus variaciones conviene separar:
-
-- Volúmenes transportados.
-- Precios y tarifas.
-- Mezcla de mercancías y servicios.
-- Cambios en costos y eficiencia operativa.
-
-Los materiales disponibles no desglosan el crecimiento entre estos factores ni presentan tendencias de ingresos por categoría de mercancía.
+UNP genera ingresos prestando servicios de transporte ferroviario de carga. La evidencia disponible no desglosa los ingresos por producto, cliente, volumen, precio ni corredor. Por ello, no permite atribuir el crecimiento reportado a cambios de volumen, tarifas o mezcla de carga.
 
 ### Ventajas competitivas
 
-El análisis AOIF califica el moat como amplio y la posición competitiva como líder. La justificación cualitativa es que la red ferroviaria, los derechos de paso y la elevada inversión necesaria para replicar la infraestructura representan barreras de entrada. La evidencia suministrada no incluye datos comparativos con competidores que permitan verificar cuantitativamente estas conclusiones.
+El análisis AOIF describe un moat potencialmente amplio, basado en:
 
-UNP puede compararse, según el aspecto analizado, con empresas de transporte y logística como [[FDX]] y con compañías vinculadas a infraestructura o actividad industrial como [[CAT]] y [[DE]]. No se aportan en los materiales cifras comparables ni afirmaciones sobre su participación de mercado relativa.
+- Una red ferroviaria extensa y difícil de replicar.
+- Derechos de vía difíciles de duplicar.
+- Elevados costos de entrada para construir infraestructura ferroviaria competidora.
+- Activos y capacidades operativas —vías, terminales, locomotoras y vagones— necesarios para prestar el servicio.
 
-### Dinámica competitiva e industrial
+AOIF clasifica a UNP como líder competitivo. Estas apreciaciones son cualitativas: el material recibido no incluye datos de cuota de mercado, mercado direccionable, penetración o comparaciones cuantitativas con competidores.
 
-La industria se caracteriza como madura e intensiva en capital. La demanda está vinculada a sectores agrícolas, industriales, energéticos y de consumo. Esta exposición aporta diversidad de fuentes de carga, pero también transmite a UNP la debilidad de esos sectores y de la actividad económica general.
+### Dinámica competitiva
+
+La demanda de transporte ferroviario puede verse afectada por la evolución de los sectores industriales, agrícolas, energéticos y comerciales. También es pertinente observar alternativas logísticas y operadores relacionados con el transporte, como [[FDX]], aunque la información disponible no permite comparar sus servicios con los de UNP.
 
 ## 3. Perfil Financiero
 
-Las cifras siguientes conservan el período y las unidades indicados en los materiales. Los valores absolutos de ingresos, FCF y deuda se presentan en USD millones según DDD.
+Las métricas disponibles proceden de periodos y fuentes distintos. No deben tratarse como una serie homogénea sin verificar sus fechas, definiciones y metodología.
 
-| Métrica | Valor reportado | Período / fecha | Observación |
+| Métrica | Dato reportado | Periodo / referencia | Fuente y limitaciones |
 |---|---:|---|---|
-| Ingresos | 26.363 millones | TTM al 2026-09-30 | DDD; no se aporta desglose de crecimiento |
-| Ingresos | 24.510 millones | FY 2025 | DDD |
-| Crecimiento de ingresos | 7,4% | Período no especificado en AOIF | Debe verificarse el período y la fuente antes de compararlo con las cifras DDD |
-| Margen bruto | 55,77% | TTM al 2026-09-30 | DDD |
-| Margen operativo | 40,75% | Período no especificado en AOIF | Período y metodología no indicados |
-| FCF | 6.694 millones | TTM al 2026-09-30 | DDD |
-| FCF | 5.499 millones | FY 2025 | DDD; no es una comparación homogénea con TTM |
-| Crecimiento del FCF | 11,33% | Reportado al 2026-09-30 | DDD conserva la cifra del proveedor; no se especifica el período comparativo |
-| CAGR de ingresos | Ligeramente negativo | FY 2022–FY 2025 | Cálculo descrito por DDD a partir de datos reportados; no se ofrece aquí el valor numérico |
-| ROIC | 16,61% | Período no especificado en AOIF | Requiere verificar período, fuente y metodología |
-| Current ratio | 1,16x | 2026-09-30 | No cruza el umbral configurado de 0,5x en DDD |
+| Crecimiento de ingresos | 7,4% | Periodo no especificado en el paquete AOIF | Métrica suministrada; falta fecha y metodología. |
+| Margen operativo | 40,75% | Periodo no especificado en el paquete AOIF | Métrica suministrada; falta fecha y metodología. |
+| ROIC | 16,61% | Periodo no especificado en el paquete AOIF | Métrica suministrada; falta fecha y metodología. |
+| FCF | USD 6.694 millones | TTM terminado el 30-09-2026 | [Stock Analysis](https://stockanalysis.com/stocks/unp/financials/). |
+| FCF | USD 5.499 millones | FY 2025 | [Stock Analysis](https://stockanalysis.com/stocks/unp/financials/). |
+| Crecimiento de FCF | 11,33% | Reportado al 30-09-2026; cálculo subyacente no detallado | [Stock Analysis](https://stockanalysis.com/stocks/unp/financials/). |
+| Current ratio | 1,16 | 30-09-2026 | [Stock Analysis](https://stockanalysis.com/stocks/UNP/statistics/); no cruza el umbral de riesgo configurado de 0,5. |
+| Deuda y EBITDA | Incluidos en el paquete, sin cifras aquí especificadas | Periodo no detallado | No es posible evaluar apalancamiento con los datos recibidos. |
+| FCF yield | 0 | Periodo y método no especificados | Dato AOIF no validado; no debe interpretarse como una medida comparable de rendimiento. |
 
-La diferencia entre el FCF TTM y el FCF de FY 2025 sugiere una generación reciente superior a la cifra fiscal anterior, pero la comparación mezcla períodos y por sí sola no demuestra una tendencia sostenida. Tampoco se proporciona una conversión de flujo operativo a FCF verificable con cifras de flujo de caja operativo y capex.
+La comparación entre el FCF TTM al 30-09-2026 y el FCF de FY 2025 combina periodos de distinta duración. No demuestra por sí sola una tendencia anual sostenible. El paquete tampoco aporta cifras de flujo de caja operativo y capex que permitan calcular o validar la conversión a FCF, ni separar inversión de mantenimiento y de crecimiento.
 
-### Deuda y capital
-
-| Métrica | Valor reportado | Fecha / período | Limitación |
-|---|---:|---|---|
-| Deuda total | 31.112 millones | 2026-09-30 | DDD; no se aporta deuda neta ni calendario de vencimientos |
-| Deuda neta / EBITDA | No disponible | — | DDD no calcula el ratio por incompatibilidad de escalas de los datos disponibles |
-| Dilución interanual | No disponible | — | Falta una observación comparable de acciones para el período anterior |
-
-El paquete AOIF también reporta P/E de 23,27x y EV/EBITDA de 15,46x, pero no especifica fecha de referencia ni metodología. Deben tratarse como cifras pendientes de validación, no como múltiplos actuales confirmados.
+El análisis AOIF reporta un PER de 23,7 y un EV/EBITDA de 15,65, pero no identifica fecha, precio de referencia ni metodología. Deben tratarse como datos pendientes de verificación, no como una valoración actual confirmada. La serie comparable de acciones necesaria para evaluar dilución tampoco está disponible.
 
 ## 4. Management y Gobierno Corporativo
 
-El análisis AOIF califica la calidad del management como buena y la asignación de capital como neutral. También describe el alineamiento de insiders como moderado. Los materiales no incluyen nombres de ejecutivos, historial de decisiones de capital, porcentaje de propiedad de insiders ni evidencia que permita comprobar esas calificaciones.
+AOIF califica la calidad del management como buena, la asignación de capital como neutral y el alineamiento de insiders como débil. Sin embargo, la información suministrada no incluye métricas recientes de desempeño del equipo directivo, compensación, compras de insiders, participación accionarial, composición del board ni resultados de iniciativas operativas.
 
-No se proporcionan datos sobre composición, independencia, experiencia o comités del board. Por tanto, no es posible realizar una evaluación verificable del gobierno corporativo con la información disponible.
+Estas calificaciones son, por tanto, preliminares y no se pueden validar con la evidencia recibida. La evaluación requiere datos fechados sobre incentivos, propiedad de insiders, decisiones de asignación de capital y resultados frente a objetivos.
 
 ## 5. Tesis de Inversión
 
-### Caso alcista sujeto a verificación
+La hipótesis alcista es que UNP podría beneficiarse de una infraestructura ferroviaria difícil de replicar, derechos de vía con elevadas barreras de entrada y una posición competitiva descrita como líder. Si se confirman, esas características podrían sostener una capacidad de generación de efectivo y una rentabilidad atractivas a lo largo del ciclo.
 
-- **Infraestructura difícil de replicar:** AOIF atribuye a la red ferroviaria, los derechos de paso y la inversión necesaria para duplicar la infraestructura un moat amplio y una posición líder.
-- **Rentabilidad y generación de caja observadas:** DDD reporta margen bruto de 55,77% y FCF TTM de USD 6.694 millones al 2026-09-30. AOIF reporta margen operativo de 40,75% y ROIC de 16,61%, aunque sin período ni fuente especificados.
-- **Mejora de FCF reportada:** el proveedor informa crecimiento de FCF de 11,33% al 2026-09-30. El período de comparación no está definido, por lo que la cifra requiere confirmación.
-- **Exposición a varias fuentes de carga:** el negocio atiende mercancías vinculadas a la agricultura y otros sectores. Esta diversidad podría amortiguar cambios sectoriales, pero los materiales no cuantifican su efecto.
+Hay indicios financieros compatibles con esa hipótesis, aunque incompletos:
 
-La tesis a contrastar es que la operación ferroviaria estadounidense de UNP puede sostener generación de caja y rentabilidad gracias a una infraestructura difícil de replicar. La evidencia disponible respalda la existencia de rentabilidad y FCF reportados, pero no determina el retorno de la reinversión ni la calidad competitiva mediante comparaciones cuantitativas.
+- AOIF reporta un margen operativo de 40,75% y un ROIC de 16,61%; faltan periodos y metodología para evaluar su persistencia.
+- Stock Analysis reporta FCF de USD 6.694 millones TTM al 30-09-2026 y crecimiento de FCF de 11,33% ([fuente](https://stockanalysis.com/stocks/unp/financials/)). La fuente no detalla aquí los impulsores operativos del cambio y el periodo TTM no es directamente comparable con FY 2025.
+- La actividad sirve a diversos sectores y categorías de carga, incluidos productos agrícolas, industriales, energéticos y de consumo. La amplitud de la actividad está descrita cualitativamente; no hay datos que permitan cuantificar la diversificación de ingresos o su efecto en los resultados.
+
+La tesis no queda validada hasta relacionar los resultados con volumen, precios, mezcla de carga, productividad, inversión y retornos sobre capital.
 
 ## 6. Riesgos y Contra-Tesis
 
 ### Riesgos principales
 
-- **Ciclicidad y volúmenes:** una recesión o debilidad agrícola, industrial, energética o de consumo puede reducir la carga transportada. AOIF evalúa este riesgo con impacto alto y probabilidad media.
-- **Interrupciones operativas y seguridad:** accidentes, descarrilamientos o fenómenos meteorológicos pueden afectar la continuidad, la seguridad y los costos. AOIF los identifica como riesgo de negocio de alto impacto y probabilidad media, aunque el material disponible no conserva la descripción completa.
-- **Endeudamiento:** DDD reporta deuda total de USD 31.112 millones al 2026-09-30. Sin deuda neta, EBITDA comparable y calendario de vencimientos, no puede determinarse adecuadamente la carga financiera.
-- **Crecimiento débil:** el CAGR de ingresos de FY 2022–FY 2025 se describe como ligeramente negativo. El dato TTM posterior no permite concluir que la tendencia haya cambiado de forma duradera.
-- **Intensidad de capital:** el mantenimiento de vías y equipos puede requerir desembolsos sustanciales. Los materiales no proporcionan capex ni una serie de flujo operativo para analizar esta exposición.
-- **Valoración no validada:** no se presenta una estimación verificable de valor intrínseco ni una valoración basada en flujos proyectados.
+- **Riesgo operativo y de seguridad:** descarrilamientos, accidentes, fallas operativas o incidentes con materiales peligrosos pueden causar daños humanos, ambientales y financieros. AOIF califica el impacto como alto y la probabilidad como media.
+- **Riesgo macroeconómico:** una recesión o debilidad de los sectores industrial, agrícola, energético y comercial podría reducir volúmenes y márgenes. AOIF califica el impacto como alto y la probabilidad como media.
+- **Intensidad de capital:** la red, las vías y los equipos requieren mantenimiento e inversión. No se proporcionan cifras de capex, retornos sobre nuevas inversiones ni necesidades de mantenimiento.
+- **Exposición cíclica y concentración de la carga:** faltan datos de ingresos por producto, cliente, sector y corredor para medir la sensibilidad de UNP a cambios de demanda.
+- **Riesgo de valoración:** los múltiplos recibidos carecen de fecha y metodología verificables. Los objetivos de analistas no constituyen una estimación independiente del valor intrínseco.
 
-### Contra-tesis y condiciones de falsación
+### Contra-tesis
 
-La evidencia disponible no demuestra que la mejora reportada de FCF sea estructural ni que las métricas de retorno de AOIF correspondan a períodos comparables con las series DDD. La tesis se debilitaría si:
+La evidencia disponible no demuestra que UNP esté infravalorada ni que la generación de FCF reciente sea sostenible. La subida de la cotización y un rango de objetivos de analistas no bastan para probar un error de valoración. También es posible que los márgenes y el FCF dependan de condiciones operativas o cíclicas que no están descritas en el paquete.
 
-1. Los ingresos y el FCF disminuyen persistentemente frente a los valores reportados al 2026-09-30.
-2. El margen bruto se deteriora de manera sostenida respecto del 55,77% TTM reportado al 2026-09-30.
-3. Se verifica que el crecimiento de los resultados depende de factores no recurrentes o que no se traduce en mejores rendimientos sobre el capital reinvertido.
-4. La deuda resulta más exigente de lo que sugieren las cifras disponibles una vez incorporados EBITDA, deuda neta y vencimientos comparables.
+### Triggers de falsación
 
-### Referencia de mercado no equivalente a valor intrínseco
-
-DDD informa un precio observado de USD 304,00 al 2026-10-30 y un consenso de precio objetivo de USD 329,96, con un rango cuyo extremo bajo es USD 245 y extremo alto USD 375. El consenso y sus extremos son anclas observadas de expectativas, no una valoración intrínseca validada ni evidencia de que exista un error de valoración.
+- Resultados posteriores que muestren deterioro persistente del FCF, los márgenes o los ingresos frente a la evidencia disponible.
+- Evidencia operativa de pérdida de competitividad o de necesidades de reinversión que reduzcan la capacidad de generar FCF.
+- Verificación de que la rentabilidad o la conversión de caja reportadas no se mantienen al incorporar capex, mantenimiento y otras necesidades de capital.
 
 ## 7. Catalizadores y Timeline
 
-| Catalizador o evento | Fecha esperada | Impacto potencial | Estado de evidencia |
+| Fecha o ventana | Evento o indicador | Impacto potencial | Estado de la evidencia |
 |---|---|---|---|
-| Publicación de resultados y actualización de ingresos | No especificada | Permitiría evaluar crecimiento, volúmenes, precios y mezcla de carga | DDD recomienda seguir los ingresos; no identifica un evento corporativo fechado |
-| Seguimiento de FCF | Próxima actualización de resultados; fecha no especificada | Confirmaría si el FCF TTM de USD 6.694 millones se mantiene o se revierte | DDD señala el FCF como variable de seguimiento; la comparación con FY 2025 mezcla períodos |
-| Verificación de retornos sobre capital y reinversión | Sin fecha | Ayudaría a determinar si los retornos financieros observados son sostenibles y reinvertibles | Pregunta abierta en DDD; AOIF reporta ROIC de 16,61% sin período ni fuente |
-| Evolución de volúmenes y mezcla de carga | Sin fecha | Podría explicar cambios en ingresos y rentabilidad | No se aportan previsiones ni desglose por mercancía |
+| Sin fecha especificada | Publicación de resultados operativos y financieros posteriores | Permitirá comprobar la evolución de ingresos, FCF, márgenes, volúmenes, precios y eficiencia. | Catalizador de seguimiento; el paquete no da una fecha de publicación. |
+| Sin fecha especificada | Actualización de inversión, capex y retornos sobre capital | Ayudará a evaluar la sostenibilidad del FCF y la rentabilidad de la reinversión. | No hay cifras de mantenimiento, crecimiento ni retornos de iniciativas operativas. |
+| 30-09-2026 (dato ya reportado) | FCF TTM de USD 6.694 millones y crecimiento reportado de 11,33% | Referencia para contrastar con periodos posteriores y con los impulsores operativos. | Dato observado por [Stock Analysis](https://stockanalysis.com/stocks/unp/financials/); no demuestra por sí solo una tendencia sostenible. |
+| 02-12-2026 (referencia de valoración) | Rango de objetivos de analistas de USD 245–375; consenso observado de USD 329,96 | Anclas de escenarios, no estimación independiente del valor intrínseco. | Datos del paquete DDD; la fuente primaria no está indicada. |
+| 01-12-2026 (periodo terminado) | Subida de la cotización de 31,116% en los 12 meses anteriores | Hace relevante contrastar expectativas y resultados, pero no demuestra sobrevaloración o infravaloración. | Yahoo Finance, historial de precios, según el paquete DDD; no se proporcionó enlace directo. |
 
-No se identifica en los materiales un catalizador corporativo fechado. El calendario debe actualizarse cuando se disponga de fechas confirmadas de reportes o eventos de la compañía.
+El escenario bajista de USD 245 y el alcista de USD 375, ambos con horizonte al 02-12-2027, son extremos observados del rango de objetivos de analistas. No son escenarios propios basados en proyecciones financieras.
 
 ## 8. Marco de Valoración
 
-### Metodología apropiada
+### Enfoques apropiados
 
-Para un negocio ferroviario intensivo en capital, una valoración debería incorporar:
+Para una compañía ferroviaria intensiva en capital, el análisis debería combinar:
 
-- Flujos de caja libres normalizados y proyecciones explícitas.
-- Necesidades de capex de mantenimiento y crecimiento.
-- Deuda neta y costo de financiación.
-- Volúmenes, precios y mezcla de carga.
-- Márgenes operativos y retorno incremental sobre el capital reinvertido.
+1. **Flujo de caja descontado:** requiere FCF normalizado, inversión de mantenimiento y crecimiento, crecimiento a largo plazo, coste de capital y valor terminal.
+2. **Múltiplos de comparación:** PER y EV/EBITDA pueden aportar referencias, pero deben compararse con datos homogéneos, fechados y con definiciones consistentes.
+3. **Análisis de rentabilidad sobre capital:** ROIC frente al coste de capital y evolución de la reinversión, para evaluar si el crecimiento crea valor.
+4. **Análisis operativo:** separar cambios de volumen, precios, mezcla de carga y eficiencia para conectar la actividad con ingresos y márgenes.
 
-Con la información disponible no es posible estimar un valor intrínseco de forma robusta: faltan previsiones operativas, una serie comparable de FCF, deuda neta y supuestos de descuento. AOIF también indica que el valor intrínseco no es estimable con los datos suministrados.
+### Referencias y límites disponibles
 
-### Referencias observadas y escenarios
+El paquete AOIF reporta PER de 23,7, EV/EBITDA de 15,65 y FCF yield de 0, sin fechas o métodos suficientes para validarlos. AOIF considera insuficiente el margen de seguridad y señala que no es posible estimar con rigor el valor intrínseco sin precio de referencia fechado, deuda neta y acciones en circulación.
 
-| Referencia | Valor | Interpretación |
-|---|---:|---|
-| Precio observado | USD 304,00 | Al 2026-10-30, según DDD |
-| Objetivo de consenso | USD 329,96 | Referencia de expectativas; no es valor intrínseco |
-| Escenario bajista | USD 245 | Extremo bajo del rango de objetivos de analistas |
-| Escenario alcista | USD 375 | Extremo alto del rango de objetivos de analistas |
+El consenso de objetivos de analistas observado al 02-12-2026 es USD 329,96, con un rango de USD 245–375. Ese rango puede servir como referencia de mercado, pero no demuestra por sí solo una discrepancia entre precio y valor.
 
-Los escenarios tienen horizonte al 2027-11-26 y fecha de análisis 2026-11-26. Se construyen como anclas a partir del rango de objetivos de analistas, no como escenarios financieros modelados con supuestos propios. DDD concluye que no se valida un error de valoración con la evidencia disponible.
+### Sensibilidad pendiente
+
+No es posible construir una sensibilidad cuantitativa defendible sin estimaciones de FCF normalizado y supuestos de crecimiento, márgenes, capex, coste de capital, deuda neta y acciones en circulación. La evaluación debe revisarse al obtener esos datos y reconciliar las métricas financieras con sus periodos de reporte.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Qué parte del crecimiento —si lo hay— proviene de volúmenes, precios, mezcla de carga o cambios de costos?
-2. ¿Cuál es el período y la fuente de las cifras AOIF de crecimiento de ingresos (7,4%), margen operativo (40,75%) y ROIC (16,61%)?
-3. ¿Cuál es el ROIC histórico y qué rendimiento obtiene UNP de la reinversión incremental?
-4. ¿Cómo evolucionan los ingresos y volúmenes por categoría de mercancía y segmento de clientes?
-5. ¿Cuáles son el flujo de caja operativo y el capex de mantenimiento y crecimiento, y cómo se reconcilian con el FCF reportado?
-6. ¿Cuál es la deuda neta, el EBITDA comparable y el calendario de vencimientos?
-7. ¿Cuál es la serie de acciones en circulación y la dilución interanual?
-8. ¿Qué evidencia sustenta la calificación de moat amplio, posición líder y calidad de management?
-9. ¿Qué porcentaje de propiedad corresponde a insiders y cómo se estructura la remuneración ejecutiva?
-10. ¿Cómo se componen el board, sus comités y la proporción de directores independientes?
-11. ¿Cuál es la fecha del próximo reporte de resultados y qué métricas operativas ofrecerá la compañía?
-12. ¿Los múltiplos P/E de 23,27x y EV/EBITDA de 15,46x corresponden a una fecha y definición comparables con el precio observado de DDD?
+- ¿Qué crecimiento de volumen, precios y eficiencia explica los resultados reportados?
+- ¿Cuál es el mercado direccionable, la cuota de UNP y su penetración por producto o corredor?
+- ¿Cómo evolucionan históricamente los ingresos, márgenes, ROIC, deuda, EBITDA, capex y FCF con fechas y definiciones comparables?
+- ¿Qué parte del capex corresponde a mantenimiento y cuál a crecimiento?
+- ¿Qué retornos obtienen las inversiones y las iniciativas operativas?
+- ¿Cómo se distribuyen ingresos y volúmenes entre sectores, productos, clientes y corredores?
+- ¿Qué métricas recientes permiten evaluar el desempeño del management, sus incentivos, la asignación de capital, la propiedad de insiders y la composición del board?
+- ¿Cuál es la metodología y el periodo de los múltiplos PER, EV/EBITDA y FCF yield suministrados?
+- ¿Cuál es la deuda neta y el número de acciones en circulación en una fecha verificable?
+- ¿Qué expectativas de volumen, precios, márgenes y FCF están incorporadas en el precio, y cómo se comparan con los resultados posteriores?
+- ¿Cómo afectan la seguridad operativa, los accidentes y los incidentes con materiales peligrosos a la inversión requerida y al riesgo financiero?
+- ¿Hay una serie comparable de acciones diluidas o en circulación para evaluar la dilución interanual?
+
+La prioridad de investigación es obtener estados financieros y métricas operativas fechados, verificar la metodología de los datos de valoración y construir una serie histórica comparable antes de emitir una conclusión firme sobre calidad, crecimiento o valor intrínseco.
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[ASR|Grupo Aeroportuario del Sureste, S. A. B. de C. V.]], [[CAAP|Corporación América Airports S.A.]], [[CAR|Avis Budget Group, Inc.]], [[CAT|Caterpillar Inc.]], [[DAL|Delta Air Lines, Inc.]], [[DE|Deere & Company]], [[EFX|Equifax Inc.]], [[FDX|FedEx Corporation]], [[JCI|Johnson Controls International plc]], [[LMT|Lockheed Martin Corporation]], [[MMM|3M Company]], [[PAM|Pampa Energía S.A.]], [[PBI|Pitney Bowes Inc.]], [[RTX|RTX Corporation]], [[SIEGY|Siemens Aktiengesellschaft]], [[SNA|Snap-on Incorporated]]
+- **Same Sector**: [[ASR|Grupo Aeroportuario del Sureste, S. A. B. de C. V.]], [[CAAP|Corporación América Airports S.A.]], [[CAR|Avis Budget Group, Inc.]], [[CAT|Caterpillar Inc.]], [[DAL|Delta Air Lines, Inc.]], [[DE|Deere & Company]], [[EFX|Equifax Inc.]], [[FDX|FedEx Corporation]], [[GE|GE Aerospace]], [[HON|Honeywell International Inc.]], [[JCI|Johnson Controls International plc]], [[LMT|Lockheed Martin Corporation]], [[MMM|3M Company]], [[PAM|Pampa Energía S.A.]], [[PBI|Pitney Bowes Inc.]], [[RTX|RTX Corporation]], [[SIEGY|Siemens Aktiengesellschaft]], [[SNA|Snap-on Incorporated]]

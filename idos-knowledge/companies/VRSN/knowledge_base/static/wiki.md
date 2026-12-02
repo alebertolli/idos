@@ -1,110 +1,112 @@
 ## 1. Visión General de la Compañía
 
-VeriSign, Inc. (VRSN) opera infraestructura crítica de Internet, principalmente servicios de registro central y resolución autoritativa de nombres de dominio. Administra los registros de .com y .net y ofrece servicios relacionados con otros dominios, incluidos servicios de directorio para .name y .cc. Su infraestructura mantiene registros y sistemas de resolución que permiten a los registradores distribuir registros y renovaciones a empresas, organizaciones y otros clientes.
+VeriSign, Inc. ([[VRSN]]) opera infraestructura de Internet y servicios de registro de nombres de dominio. Su actividad principal incluye los registros centrales y la resolución autoritativa de dominios, sobre todo para las extensiones .com y .net. También ofrece servicios de directorio y registro para .name y .cc.
 
-El negocio depende de la continuidad y seguridad de sus sistemas técnicos, así como de la demanda de creación y renovación de dominios. La información disponible describe una operación centrada en infraestructura de dominios; no aporta un desglose geográfico de ingresos o activos.
+Sus clientes y canales incluyen registradores de dominios, así como empresas y organizaciones que registran dominios directamente o a través de registradores. Los registradores conectan los servicios de VeriSign con los usuarios finales. La información disponible describe la relevancia de .com y .net, pero no detalla la distribución geográfica de ingresos, activos u operaciones.
+
+**Fuente:** análisis AOIF proporcionado; no se indicó fecha específica para sus métricas cualitativas.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-Los principales drivers de ingresos son el número de registros y renovaciones, la evolución de la demanda de dominios y las condiciones comerciales aplicables a los dominios principales. Los datos disponibles no desglosan el crecimiento entre volumen, renovaciones, precios ni penetración por dominio.
+Los ingresos dependen principalmente del volumen de dominios registrados y renovados, y de las condiciones de precio aplicables a los servicios de registro. La información disponible no cuantifica por separado altas, renovaciones, precios ni contribución de cada extensión.
 
-El análisis de investigación caracteriza a VeriSign como líder, con un moat amplio sustentado en escala, confianza, infraestructura técnica crítica, reconocimiento global de .com y .net y barreras contractuales y operativas. La estabilidad y seguridad del servicio son relevantes para registradores y usuarios. Estas valoraciones son conclusiones del análisis proporcionado; la evidencia disponible no cuantifica la duración del moat ni los retornos incrementales que genera.
+AOIF describe a VeriSign como líder en su actividad y caracteriza su ventaja competitiva como amplia. Los factores señalados son la escala y fiabilidad de .com y .net, los efectos de red y la integración en la infraestructura global de Internet. Estos elementos son una evaluación cualitativa del análisis; los datos aportados no incluyen medidas comparables de cuota de mercado, disponibilidad del servicio ni ventajas de coste.
 
-La dinámica competitiva depende de la actividad económica digital y de la creación y renovación de dominios. La información suministrada no identifica competidores específicos ni permite comparar cuotas de mercado. Por ello, no se atribuyen ventajas relativas frente a compañías del listado sectorial como [[CSCO]] o [[ACN]], cuyo negocio no se describe aquí como directamente comparable.
+La actividad se describe como esencial y madura. Su posición depende de la continuidad operativa y económica de los servicios, así como de las condiciones contractuales, regulatorias y competitivas que afectan precios, renovaciones y crecimiento. No se aportaron los términos de los contratos aplicables.
+
+No se proporcionó información suficiente para identificar competidores directos o establecer comparaciones verificables con otras compañías del universo de la wiki, como [[ACN]] o [[ADBE]].
 
 ## 3. Perfil Financiero
 
-| Métrica | Valor reportado | Periodo / fecha | Observaciones |
+| Métrica | Valor reportado | Período / fecha | Observaciones |
 |---|---:|---|---|
-| Ingresos | 1.425,0 | FY2022 | Unidad no especificada en el paquete |
-| Ingresos | 1.657,0 | FY2025 | Unidad no especificada en el paquete |
-| Crecimiento de ingresos | 6,46% | Periodo no especificado | Reportado por AOIF; no se aportan los componentes del cálculo |
-| Margen operativo | 68,06% | Periodo no especificado | Reportado por AOIF |
-| Margen bruto | 88,57% | TTM; fecha de referencia indicada como 2026-09 | Reportado por DDD |
-| Flujo de caja libre (FCF) | 1.020,0 | TTM; fecha de referencia indicada como 2026-09 | Reportado por DDD |
-| FCF | 1.024,0 | TTM terminado el 2026-09-30 | Reportado en catalizadores de DDD; el paquete ofrece dos cifras TTM próximas, sin conciliación |
-| Deuda total | 1.792,0 | 2026-09-30 | Unidad no especificada |
-| Efectivo e inversiones | 476,1 | 2026-09-30 | Unidad no especificada |
-| Current ratio | 0,42 | 2026-09-30 | Inferior al umbral de revisión de 0,5 |
-| PER | 33,04 | Periodo no especificado | Reportado por AOIF |
-| EV/EBITDA | 23,93 | Periodo no especificado | Reportado por AOIF |
+| Ingresos | USD 1.493 millones | FY 2023 | Dato del análisis DDD. |
+| Ingresos | USD 1.657 millones | FY 2025 | Dato del análisis DDD. |
+| Ingresos | USD 1.732 millones | TTM terminado el 30-09-2026 | Dato del análisis DDD. |
+| Margen bruto | 88,57% | TTM terminado el 30-09-2026 | Dato reportado por DDD. |
+| Flujo de caja libre (FCF) | USD 1.024 millones | TTM terminado el 30-09-2026 | Dato reportado por DDD. |
+| FCF | USD 1.068 millones | FY 2025 | No es directamente comparable con el TTM, porque los períodos se solapan y tienen distinta duración. |
+| Margen operativo | 68,06% | Período no especificado | Métrica del análisis AOIF; no se aportó la serie histórica o su período de referencia. |
+| Crecimiento de ingresos | 6,46% | Período no especificado | Métrica del análisis AOIF; no se aportó la base de cálculo. |
+| Razón corriente | 0,42x | 30-09-2026 | Por debajo del umbral de 0,5x configurado en el análisis. |
+| Deuda neta | Positiva, según DDD | Fecha no especificada en el resumen | No se aportan importe, vencimientos ni composición detallada. |
 
-Los ingresos reportados aumentaron de 1.425,0 en FY2022 a 1.657,0 en FY2025. No se validó el CAGR de ingresos a tres años ni el crecimiento de FCF: ambos ratios se marcaron como no disponibles por falta de referencias explícitas a sus inputs. El paquete tampoco proporciona una conciliación del FCF TTM, inversión de capital, capital de trabajo o conversión de beneficios a caja.
+**Fuentes:** DDD; razón corriente consultada en Stock Analysis, [VRSN Statistics](https://stockanalysis.com/stocks/VRSN/statistics/), con fecha de observación 30-09-2026. AOIF para margen operativo y crecimiento de ingresos, sin período especificado.
 
-La deuda total reportada excede el efectivo e inversiones; no se validó net debt/EBITDA. La liquidez corriente merece seguimiento por el current ratio de 0,42. No hay historial comparable de acciones para evaluar dilución.
+DDD concluye que los datos observados son consistentes con una alta generación de caja, pero no valida la durabilidad de esa generación ni los retornos sobre capital. El cálculo de CAGR de ingresos a tres años y la tasa comparable de crecimiento del FCF quedaron como no disponibles, debido a insuficiencias o falta de comparabilidad en los períodos proporcionados.
+
+No se aportaron cifras suficientes para evaluar la conversión de beneficios en caja mediante una serie comparable, ni para calcular rendimiento del FCF, deuda/EBITDA o cobertura de intereses.
 
 ## 4. Management y Gobierno Corporativo
 
-AOIF califica la calidad de management como buena, la asignación de capital como creadora de valor y el alineamiento de insiders como moderado. Son evaluaciones del análisis suministrado; no se incluyen datos de respaldo sobre remuneración, transacciones de insiders, propiedad accionaria, retornos de capital ni decisiones concretas de asignación.
+La información disponible no incluye datos verificables sobre el equipo directivo, la remuneración, la propiedad accionaria de insiders, el historial de asignación de capital ni la composición del consejo de administración.
 
-No se proporcionan nombres de ejecutivos, composición del board, independencia de directores, estructura de comités ni métricas de incentivos. Estos aspectos requieren investigación adicional antes de formar una conclusión independiente sobre gobierno corporativo.
+AOIF califica la calidad de la gestión como regular, la asignación de capital como neutral y el alineamiento de insiders como débil. El propio análisis indica que faltan datos para sustentar esas evaluaciones; por tanto, deben tratarse como apreciaciones preliminares, no como hechos confirmados.
 
 ## 5. Tesis de Inversión
 
-- VeriSign opera infraestructura esencial para el registro y la resolución de dominios, con una posición descrita como líder y respaldada por escala, confianza, experiencia operativa y barreras contractuales y técnicas (AOIF, análisis competitivo; fecha no especificada en el input).
-- El margen bruto TTM reportado de 88,57% y el FCF TTM de aproximadamente 1.020,0–1.024,0 sugieren alta capacidad de generación de caja observada. Estos datos, por sí solos, no demuestran retornos incrementales atractivos ni durabilidad futura (DDD, datos con referencia a 2026-09 y 2026-09-30).
-- Los ingresos reportados crecieron de 1.425,0 en FY2022 a 1.657,0 en FY2025. El paquete no atribuye ese avance a crecimiento de registros, renovaciones, precios u otros factores (DDD).
-- AOIF reporta un margen operativo de 68,06% y considera estable la tendencia financiera, pero no aporta el periodo exacto ni un desglose que permita comprobar la trayectoria.
-- La tesis depende de que .com y .net sigan siendo relevantes y de que la infraestructura mantenga continuidad, seguridad y capacidad de atender registros y renovaciones.
-
-**Evidencia y fuentes incluidas en los inputs:** DDD reporta los datos financieros y de mercado citados, con fechas de referencia hasta 2026-09-30 y cotización al 2026-10-30. AOIF aporta las evaluaciones del negocio, moat, management y múltiplos, sin fecha específica para varias métricas. No se suministraron enlaces directos a fuentes primarias; DDD incluye una referencia a [StockAnalysis — financieros de VRSN](https://stockanalysis.com/stocks/vrsn/financials/), pero advierte que los ratios de crecimiento investigados no pudieron validarse con referencias explícitas a sus inputs.
+- **Infraestructura central de Internet:** VeriSign presta servicios de registro y resolución autoritativa, con una posición destacada en .com y .net, según el análisis AOIF.
+- **Generación de caja observada:** DDD reporta un margen bruto de 88,57% y FCF de USD 1.024 millones para los doce meses terminados el 30-09-2026. Estas cifras muestran generación de caja en el período reportado, aunque no prueban que sea sostenible.
+- **Crecimiento observado de ingresos:** la serie proporcionada muestra USD 1.493 millones en FY 2023, USD 1.657 millones en FY 2025 y USD 1.732 millones TTM al 30-09-2026. Los períodos no bastan para establecer una tasa anual comparable de crecimiento de tres años.
+- **Ventajas estructurales potenciales:** escala, fiabilidad, efectos de red e integración en la infraestructura global podrían favorecer la posición competitiva. Esta es una evaluación cualitativa de AOIF y no se acompañó de métricas de cuota o durabilidad.
+- **Posible cambio en las expectativas:** resultados futuros sobre ingresos y FCF, o cambios verificables en las condiciones de los registros .com y .net, podrían modificar la evaluación. No se aportó una valoración intrínseca que permita concluir que la acción esté infravalorada.
 
 ## 6. Riesgos y Contra-Tesis
 
-- **Regulatorio y contractual:** cambios en acuerdos, precios permitidos o condiciones de operación de los dominios principales. AOIF califica el impacto como alto y la probabilidad como media.
-- **Continuidad operativa y ciberseguridad:** una interrupción, incidente de seguridad o fallo técnico podría afectar infraestructura crítica. AOIF califica el impacto como alto y la probabilidad como baja.
-- **Liquidez y deuda:** current ratio de 0,42 al 2026-09-30 y deuda total reportada de 1.792,0 frente a efectivo e inversiones de 476,1. No se validó la cobertura de deuda ni net debt/EBITDA.
-- **Riesgo de crecimiento y demanda:** la información disponible no aclara cómo evolucionan registros, renovaciones, precios, penetración por dominio y demanda direccionable.
-- **Calidad de la conversión de caja:** el paquete no desglosa inversión necesaria, capital de trabajo ni conversión del FCF en retornos para accionistas.
-- **Dilución:** no hay historial comparable de acciones; por tanto, no se puede evaluar la evolución de la participación por acción.
-
-**Contra-tesis:** la importancia de la infraestructura y el margen bruto alto no garantizan que los ingresos o el FCF sigan creciendo, que los márgenes sean sostenibles ni que la acción esté infravalorada. El análisis disponible no demuestra un error de valoración.
-
-**Triggers de falsación de la tesis:**
-- Ingresos o FCF futuros estancados o en retroceso frente a la tendencia reportada hasta 2026-09-30.
-- Deterioro sostenido del margen bruto o evidencia de que la generación de caja no se traduce en retornos para los accionistas.
-- Deterioro operativo, regulatorio o de seguridad que afecte la continuidad o las condiciones económicas de los registros principales.
+- **Concentración en .com y .net:** el resumen financiero describe una dependencia material de estos servicios, pero no cuantifica su contribución a ingresos o FCF. Una caída de registros o renovaciones podría afectar el desempeño; la sensibilidad no está disponible.
+- **Riesgo contractual y regulatorio:** cambios en contratos, políticas de precios, supervisión o decisiones regulatorias podrían afectar los servicios de registro. AOIF califica el impacto como alto y la probabilidad como media; no se aportan escenarios contractuales específicos.
+- **Riesgo operativo y de ciberseguridad:** una interrupción, incidente de seguridad o fallo de infraestructura podría afectar servicios esenciales. AOIF califica el impacto como alto y la probabilidad como baja; no se aportan datos sobre incidentes o controles.
+- **Liquidez corriente:** la razón corriente reportada de 0,42x al 30-09-2026 está por debajo del umbral de 0,5x. Es una señal para investigación, pero no se proporcionan vencimientos de deuda ni detalle de pasivos corrientes para evaluar su implicación.
+- **Deuda:** DDD señala deuda neta positiva, sin importe ni calendario de vencimientos.
+- **Riesgo de valoración:** AOIF reporta PER de 35,3x y EV/EBITDA de 25,49x, pero no especifica fecha ni los datos de mercado empleados. DDD afirma que no puede validar un error de valoración sin estimaciones futuras y una valoración intrínseca.
+- **Falsadores de la tesis:** ingresos comparables que se estanquen o disminuyan frente a la serie disponible, y deterioro persistente del FCF o del margen bruto respecto de los períodos reportados.
 
 ## 7. Catalizadores y Timeline
 
-| Fecha / horizonte | Evento o dato | Impacto potencial |
-|---|---|---|
-| 2026-09-30 (dato observado) | FCF TTM reportado de 1.024,0 y datos de deuda, efectivo y liquidez | Punto de partida para evaluar caja, apalancamiento y liquidez; el paquete no identifica un catalizador futuro fechado |
-| 2026-10-30 (dato observado) | Cotización reportada de USD 307,21 | Referencia histórica de mercado, no estimación de valor intrínseco |
-| 2026-11-22 (dato observado) | Consenso de precio objetivo de USD 339,60, con rango de USD 290–380 | Referencia de expectativas de analistas; no constituye valoración intrínseca propia |
-| 2027-11-22 (horizonte de escenarios) | Fecha de horizonte asociada a los escenarios bear/bull | Reevaluar frente a nueva información de negocio y objetivos de analistas; no se proporciona un evento corporativo concreto para esta fecha |
+| Catalizador o hito | Fecha esperada | Impacto potencial | Estado de evidencia |
+|---|---|---|---|
+| Próximos reportes de ingresos y FCF | Sin fecha proporcionada | Confirmar si continúan el crecimiento y la generación de caja observados. | DDD recomienda verificarlos; no incluye calendario ni guía. |
+| Evolución de altas y renovaciones de .com y .net | Seguimiento continuo; sin fecha específica | Aclarar los principales impulsores de ingresos y la sensibilidad al volumen de registros. | No se aportan series de registros. |
+| Cambios en precios, contratos o condiciones regulatorias de .com y .net | Sin fecha proporcionada | Podrían alterar ingresos, renovaciones o perspectivas de crecimiento. | No se aportan decisiones o eventos programados. |
 
-No se identifican catalizadores futuros fechados en los inputs. La evolución de ingresos, registros, renovaciones y FCF son variables para monitorear, no eventos con fecha anunciada.
+DDD reporta una cotización observada de USD 327,23 al 01-12-2026 y un consenso de precio objetivo de USD 339,60 al 02-12-2026; el resumen también menciona un rango público de objetivos de analistas, con extremos de USD 290 y USD 380. Estas cifras son referencias de mercado, no catalizadores ni estimaciones de valor intrínseco.
 
 ## 8. Marco de Valoración
 
-Los múltiplos reportados por AOIF son PER de 33,04 y EV/EBITDA de 23,93; el paquete no especifica su fecha exacta ni todos los inputs utilizados. AOIF concluye que el margen de seguridad es insuficiente y que no puede estimarse con rigor el valor intrínseco con la información disponible.
+La valoración apropiada requiere proyecciones de registros, renovaciones, precios y FCF, además de supuestos explícitos sobre márgenes, inversión, deuda y acciones. Un enfoque de flujo de caja descontado podría ser pertinente dada la generación de FCF reportada, pero no se puede construir con rigor a partir de los datos disponibles.
 
-Para una valoración más completa sería pertinente combinar:
+Como referencias de mercado, AOIF proporciona un PER de 35,3x y un EV/EBITDA de 25,49x; no especifica la fecha ni la metodología subyacente. DDD señala una cotización de USD 327,23 al 01-12-2026 y un consenso de USD 339,60 al 02-12-2026. Ninguno de estos datos permite por sí solo determinar el valor intrínseco.
 
-- **Valoración basada en flujos de caja:** proyectar registros, renovaciones, precios, márgenes, inversión de capital, capital de trabajo y conversión de FCF.
-- **Comprobación por múltiplos:** contextualizar PER y EV/EBITDA con su periodo, deuda neta, crecimiento y comparables apropiados.
-- **Análisis de sensibilidad:** variar crecimiento de registros e ingresos, márgenes, FCF normalizado y tasa de descuento; contrastar los resultados con los múltiplos observados.
+DDD presenta escenarios de USD 290 (bajista) y USD 380 (alcista), con horizonte al 02-12-2027. Son anclas derivadas del rango de objetivos de analistas, no una valoración propia ni un análisis independiente de sensibilidad.
 
-Al 2026-11-22, el precio objetivo de consenso reportado era USD 339,60, con rango de USD 290–380. Los escenarios bear (USD 290) y bull (USD 380) usan los extremos de ese rango como anclas comparables, no como precios garantizados ni estimaciones intrínsecas. No se aportan los supuestos de negocio que originan esos objetivos ni un método propio para validar su valor.
+**Sensibilidades relevantes por investigar:**
+
+- Crecimiento o contracción del volumen de dominios registrados y renovados.
+- Cambios de precio permitidos y efecto sobre renovaciones.
+- Persistencia del margen bruto y del margen operativo.
+- Evolución del FCF en períodos comparables.
+- Deuda, vencimientos, efectivo y número de acciones.
+- Tasa de descuento y crecimiento terminal en una eventual valoración por FCF.
+
+Con la información actual, el margen de seguridad y el valor intrínseco no son estimables con rigor.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cómo evolucionan los registros, renovaciones, precios y penetración de .com y .net, y qué parte del crecimiento proviene de cada factor?
-2. ¿Cuál es la tendencia de la demanda direccionable y cómo responde a cambios en la actividad económica digital?
-3. ¿Qué inversión de capital y necesidades de capital de trabajo requiere sostener la infraestructura, y cuál es la conversión de ingresos y beneficios a FCF?
-4. ¿Cuál es el ROIC y cómo ha evolucionado frente al crecimiento y a las distribuciones de capital?
-5. ¿Cómo se concilian las cifras de FCF TTM de 1.020,0 y 1.024,0 reportadas para fechas de referencia próximas?
-6. ¿Cuál es la composición, vencimiento y coste de la deuda, y qué nivel de cobertura ofrece el negocio?
-7. ¿Qué acuerdos y restricciones regulatorias determinan las condiciones económicas de .com y .net, y cuándo podrían revisarse?
-8. ¿Qué datos respaldan las evaluaciones de calidad de management, asignación de capital y alineamiento de insiders? ¿Cuál es la propiedad accionaria de insiders?
-9. ¿Cuál es la composición del board y qué mecanismos de supervisión e incentivos aplica?
-10. ¿Cómo se han distribuido históricamente las acciones y qué evolución ha tenido la dilución?
-11. ¿Qué supuestos explican los objetivos de analistas y cómo se comparan con una valoración independiente basada en FCF normalizado?
+1. ¿Cuál es el volumen, la evolución y la tasa de renovación de dominios .com y .net? ¿Qué proporción de ingresos y FCF representa cada servicio?
+2. ¿Cuál es el mercado direccionable, la penetración y la tendencia de registros por dominio?
+3. ¿Qué términos contractuales y regulatorios condicionan precios, renovaciones, duración y crecimiento?
+4. ¿Qué datos existen sobre competidores, cuota de mercado y posibles sustitutos?
+5. ¿Cómo se desglosan los ingresos por servicio, geografía y tipo de cliente?
+6. ¿Cuál es la serie anual comparable de ingresos, FCF, márgenes y retornos sobre capital?
+7. ¿Cuál es el importe de deuda bruta y neta, su vencimiento, composición y coste? ¿Cómo se explica la razón corriente de 0,42x?
+8. ¿Qué políticas de ciberseguridad, continuidad y recuperación respaldan la operación de la infraestructura crítica?
+9. ¿Quiénes integran el equipo directivo y el consejo? ¿Cuáles son la remuneración, la propiedad de insiders y el historial de asignación de capital?
+10. ¿Cuáles son los supuestos, la fecha y las fuentes de los múltiplos PER y EV/EBITDA reportados por AOIF?
+11. ¿Qué guía o estimaciones futuras permitirían validar la continuidad del crecimiento y contrastar los objetivos de analistas con una valoración fundamental?
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[AAPL|Apple Inc.]], [[ACN|Accenture plc]], [[ADBE|Adobe Inc.]], [[ADI|Analog Devices, Inc.]], [[ADP|Automatic Data Processing, Inc.]], [[ALAB|Astera Labs, Inc.]], [[AMAT|Applied Materials, Inc.]], [[AMD|Advanced Micro Devices, Inc.]], [[ARM|Arm Holdings plc]], [[ASML|ASML Holding N.V.]], [[AVGO|Broadcom Inc.]], [[BB|BlackBerry Limited]], [[CLS|Celestica Inc.]], [[CRM|Salesforce, Inc.]], [[CRWD|CrowdStrike Holdings, Inc.]], [[CSCO|Cisco Systems, Inc.]], [[DOCU|DocuSign, Inc.]], [[GRMN|Garmin Ltd.]], [[HPQ|HP Inc.]], [[MSFT|Microsoft Corporation]], [[MSI|Motorola Solutions, Inc.]], [[NVDA|NVIDIA Corporation]], [[PANW|Palo Alto Networks, Inc.]], [[SNOW|Snowflake Inc.]], [[TSM|Taiwan Semiconductor Manufacturing Company Limited]], [[TWLO|Twilio Inc.]], [[TXN|Texas Instruments Incorporated]]
-- **Same Industry**: [[BB|BlackBerry Limited]], [[CRWD|CrowdStrike Holdings, Inc.]], [[MSFT|Microsoft Corporation]], [[PANW|Palo Alto Networks, Inc.]], [[TWLO|Twilio Inc.]]
+- **Same Sector**: [[AAPL|Apple Inc.]], [[ACN|Accenture plc]], [[ADBE|Adobe Inc.]], [[ADI|Analog Devices, Inc.]], [[ADP|Automatic Data Processing, Inc.]], [[ALAB|Astera Labs, Inc.]], [[AMAT|Applied Materials, Inc.]], [[AMD|Advanced Micro Devices, Inc.]], [[ARM|Arm Holdings plc]], [[ASML|ASML Holding N.V.]], [[AVGO|Broadcom Inc.]], [[BB|BlackBerry Limited]], [[CLS|Celestica Inc.]], [[CRM|Salesforce, Inc.]], [[CRWD|CrowdStrike Holdings, Inc.]], [[CSCO|Cisco Systems, Inc.]], [[DOCU|DocuSign, Inc.]], [[GRMN|Garmin Ltd.]], [[HPQ|HP Inc.]], [[MSFT|Microsoft Corporation]], [[MSI|Motorola Solutions, Inc.]], [[NVDA|NVIDIA Corporation]], [[PAGS|PagSeguro Digital Ltd.]], [[PANW|Palo Alto Networks, Inc.]], [[SNOW|Snowflake Inc.]], [[SONY|Sony Group Corporation]], [[SWKS|Skyworks Solutions, Inc.]], [[TSM|Taiwan Semiconductor Manufacturing Company Limited]], [[TWLO|Twilio Inc.]], [[TXN|Texas Instruments Incorporated]], [[XYZ|Block, Inc.]]
+- **Same Industry**: [[BB|BlackBerry Limited]], [[CRWD|CrowdStrike Holdings, Inc.]], [[MSFT|Microsoft Corporation]], [[PAGS|PagSeguro Digital Ltd.]], [[PANW|Palo Alto Networks, Inc.]], [[TWLO|Twilio Inc.]], [[XYZ|Block, Inc.]]

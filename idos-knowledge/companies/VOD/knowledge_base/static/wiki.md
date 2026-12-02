@@ -1,144 +1,134 @@
 ## 1. Visión General de la Compañía
 
-Vodafone Group Public Limited Company ([[VOD]]) es un operador internacional de telecomunicaciones. Su negocio comprende servicios móviles y fijos para consumidores y empresas, además de conectividad y soluciones empresariales. La compañía adquiere espectro y despliega, mantiene o comparte redes móviles y fijas, integrando fibra, infraestructura y plataformas digitales.
+Vodafone Group Public Limited Company ([[VOD]]) es un operador internacional de telecomunicaciones. Su actividad descrita incluye servicios móviles y de telefonía fija, conectividad empresarial y soluciones digitales. Opera redes móviles y fijas: adquiere espectro y despliega, opera y mantiene infraestructura para ofrecer conectividad a consumidores y empresas.
 
-La información disponible describe una presencia internacional, pero no aporta un detalle verificable de países, geografía de ingresos ni composición de la cartera por mercado. Por tanto, no se presentan aquí cifras geográficas ni afirmaciones sobre la exposición relativa a mercados concretos.
+El material de investigación menciona varias regiones, pero no proporciona un desglose geográfico de ingresos, clientes o rentabilidad. Tampoco ofrece información suficiente para precisar la exposición por país o mercado.
 
-**Clasificación de la oportunidad:** investigación requerida. La evidencia aportada no basta para validar una tesis de crecimiento compuesto. El análisis señala una cartera amplia de servicios y algunas referencias positivas de flujo de caja, pero también rentabilidad neta negativa y deterioro de la tendencia financiera. La recomendación del análisis AOIF queda **pendiente de decisión del comité**.
+**Alcance de la evidencia:** esta entrada resume los datos incluidos en los análisis DDD y AOIF. Las cifras financieras y sus definiciones no están acompañadas de una fuente primaria o una unidad monetaria en el paquete, salvo cuando se indica expresamente. Por ello, deben verificarse antes de usarse en comparaciones o cálculos.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-### Fuentes de ingresos y propuesta de valor
+### Fuentes de ingresos y actividades
 
-| Área | Descripción disponible |
-|---|---|
-| Servicios móviles y fijos | Telefonía, datos y conectividad recurrente para consumidores y empresas. |
-| Soluciones empresariales | Conectividad y soluciones de telecomunicaciones para empresas privadas. |
-| IoT y servicios financieros | Oportunidades mencionadas en la tesis de investigación; no se aportan desgloses de ingresos, rentabilidad ni penetración. |
-| Infraestructura y redes | Despliegue, mantenimiento o compartición de redes móviles y fijas, así como integración de fibra e infraestructura. |
+- Servicios móviles y de telefonía fija para consumidores.
+- Conectividad y soluciones digitales para empresas.
+- El resumen de tesis incluido en DDD también menciona IoT y M-PESA; el material no desglosa su contribución financiera.
+- El modelo depende de adquirir y mantener espectro e infraestructura de red, y de monetizar servicios de conectividad.
 
 ### Posición competitiva y moat
 
-El análisis AOIF clasifica a Vodafone como **líder** y evalúa su moat como **estrecho**. Los factores que podrían sostener una ventaja son la escala de red, las licencias de espectro, la infraestructura, la base de clientes y los costes de cambio. Sin embargo, la evidencia no demuestra que estos factores se traduzcan en retornos sobre capital persistentemente superiores ni en poder de fijación de precios.
+AOIF califica a Vodafone como líder competitivo y describe un moat estrecho. Los posibles elementos de ventaja señalados son la escala de red, el acceso al espectro, la infraestructura, la marca y los costes de cambio. Estas características pueden apoyar la retención de clientes o la prestación de servicios, pero el material no cuantifica su efecto ni demuestra una ventaja sostenible.
 
-La industria se describe como madura y competitiva, con necesidades elevadas de inversión en redes y presión sobre precios. El crecimiento potencial dependería de la evolución por mercado y segmento, de la monetización de servicios empresariales e IoT y de la capacidad de sostener márgenes frente a la competencia.
-
-Como referencias de compañías en sectores o industrias relacionados figuran [[AMX]], [[TEO]], [[PSO]], [[GOOGL]], [[ROKU]], [[JOYY]] y [[EA]]. La lista aportada no permite establecer que todas sean competidores directos de Vodafone; no se infiere una relación competitiva específica sin evidencia adicional.
+La industria se describe como madura, intensiva en capital y con demanda estructural de conectividad y datos. Al mismo tiempo, existe presión competitiva sobre precios y sobre la monetización de las inversiones en red. Entre las compañías del sector incluidas en la wiki están [[VZ]], [[AMX]] y [[TEO]]; la información disponible no permite establecer comparaciones de escala, cuota o rentabilidad frente a ellas.
 
 ## 3. Perfil Financiero
 
-Las métricas siguientes se reproducen tal como aparecen en los inputs. No se especifican en todos los casos moneda, unidad o metodología; las cifras no deben compararse sin validar esos aspectos.
+| Métrica | Valor reportado | Período / fecha | Observaciones |
+|---|---:|---|---|
+| Ingresos | 36,717 | FY 2024 | Unidad y moneda no especificadas en el paquete |
+| Ingresos | 37,448 | FY 2025 | Unidad y moneda no especificadas en el paquete |
+| Ingresos | 40,461 | FY 2026 | Unidad y moneda no especificadas en el paquete |
+| Crecimiento de ingresos | 5.55% | Sin período detallado en AOIF | Definición y base de comparación no incluidas |
+| Margen operativo | 7.53% | Sin período detallado en AOIF | No se especifica definición ni fuente primaria |
+| ROIC | 3.36% | Sin período detallado en AOIF | No se especifican método de cálculo ni período |
+| FCF | 13,097 | FY 2023 | Unidad, moneda y definición no especificadas |
+| FCF | 9,420 | FY 2026 | La serie indica descenso frente a FY 2023 |
+| Crecimiento del FCF | 5.87% | TTM al 2026-09-30 | Valor reportado; denominador y comparabilidad no especificados |
+| Utilidad neta | -6,015 | TTM al 2026-09-30 | La serie también registra pérdidas en FY 2025, según DDD |
+| Current ratio | 1.04 | 2026-09-30 | No cruza el umbral configurado de 0.5 |
+| EV/EBITDA | 8.37 | Sin fecha ni fuente detalladas en AOIF | Métrica reportada por AOIF |
+| FCF yield | 0 | Sin fecha ni definición detalladas en AOIF | No se especifica si es un valor observado, redondeado o no disponible |
+| P/E | 0 | Sin fecha ni definición detalladas en AOIF | No interpretable sin aclarar el tratamiento de pérdidas |
 
-| Métrica | Observación | Interpretación y limitación |
-|---|---:|---|
-| Ingreso neto TTM | -6,015 al 2026-09-30 | Importe reportado; la moneda no está especificada en el paquete. Fuente: [Stock Analysis — Financials](https://stockanalysis.com/stocks/vod/financials/). |
-| FCF FY2023 | 13,097 | Importe reportado; moneda no especificada en el paquete. |
-| FCF FY2026 | 9,420 | Importe reportado; la comparación indica una caída frente a FY2023. Fuente para la serie: [Stock Analysis — Financials](https://stockanalysis.com/stocks/vod/financials/). |
-| Crecimiento de FCF TTM | 5.87% | Medida reportada para TTM; no se asume que su base de comparación sea equivalente a la serie anual FY. |
-| Crecimiento de ingresos | 5.55% | Cifra incluida en AOIF; el período y la metodología no se especifican en el material recibido. |
-| Margen operativo | 7.53% | Cifra incluida en AOIF; el período y la metodología no se especifican. |
-| ROIC | 3.4% | Cifra incluida en AOIF; el período y la metodología no se especifican. |
-| EV/EBITDA | 8.49 | Múltiplo incluido en AOIF; fecha, definición y componentes no se detallan. |
-| Current ratio | 1.04 al 2026-09-30 | No cruza el umbral de alerta configurado de 0.5. Fuente: [Stock Analysis — Statistics](https://stockanalysis.com/stocks/VOD/statistics/). |
-| Cobertura de intereses | 0 al 2026-09-30 | La fuente reporta cero; requiere validación de dato y metodología antes de interpretarlo. Umbral configurado: 2.0. Fuente: [Stock Analysis — Statistics](https://stockanalysis.com/stocks/VOD/statistics/). |
+**Lectura financiera:** la serie suministrada muestra ingresos crecientes entre FY 2024 y FY 2026, mientras que el FCF anual disminuye de 13,097 en FY 2023 a 9,420 en FY 2026. El crecimiento de FCF TTM de 5.87% al 2026-09-30 no resuelve la diferencia entre la métrica TTM y la tendencia anual: el paquete no proporciona bases de comparación ni una reconciliación. La utilidad neta negativa hace que la conversión de FCF sobre utilidad neta no sea significativa bajo la definición indicada en DDD.
 
-La evaluación AOIF califica la tendencia financiera como **deteriorando** y señala que la conversión de FCF no es cuantificable con los datos proporcionados. El análisis DDD advierte que el FCF TTM positivo junto con pérdidas netas TTM hace que la conversión de FCF a ingreso neto no sea significativa para evaluar la rentabilidad.
-
-No se aporta información suficiente para reconstruir deuda neta, vencimientos, acciones diluidas, inversión de capital o necesidades de financiación. Tampoco hay datos comparables completos para calcular el CAGR de ingresos a tres años: falta el ingreso de FY2023 requerido para comparar con FY2026.
+No se dispone de una serie comparable de deuda, vencimientos, intereses, capex, dividendos ni acciones diluidas. DDD señala que la dilución interanual no puede evaluarse por falta de historial comparable. El current ratio de 1.04 procede de [Stock Analysis](https://stockanalysis.com/stocks/VOD/statistics/) y está fechado el 2026-09-30.
 
 ## 4. Management y Gobierno Corporativo
 
-La evaluación AOIF califica la calidad de management como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **débil**. El paquete no incluye nombres, historial de gestión, remuneración, participaciones de insiders ni composición del consejo; por ello, estas valoraciones no pueden verificarse de forma independiente con la evidencia disponible.
+La evaluación AOIF califica la calidad del management como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **débil**. El material no presenta evidencia detallada que sustente esas evaluaciones: no incluye nombres o trayectoria de directivos, compras o ventas de insiders, estructura de incentivos, participación accionaria, composición del consejo ni métricas de asignación de capital.
 
-**Agenda de verificación:** contrastar las evaluaciones con informes corporativos y datos de remuneración, tenencia accionarial, composición y experiencia del consejo, y decisiones históricas de inversión, desinversión y retorno de capital.
+Por tanto, estas calificaciones deben tratarse como evaluaciones preliminares, no como hechos verificados. La agenda de investigación debería incluir la revisión de informes corporativos y registros de remuneración, propiedad accionaria y gobierno.
 
 ## 5. Tesis de Inversión
 
-La tesis a investigar es si la escala de Vodafone en conectividad móvil y fija, junto con sus servicios empresariales, IoT y posibles servicios financieros, puede sostener una recuperación de flujos de caja y mejorar la rentabilidad.
+**Caso alcista preliminar — hipótesis por validar**
 
-**Elementos que podrían respaldar el caso alcista:**
+- Vodafone combina conectividad móvil y fija, servicios empresariales y actividades digitales. Esa amplitud podría diversificar las fuentes de ingresos, aunque por sí sola no demuestra una ventaja competitiva.
+- La serie disponible registra ingresos de 36,717 en FY 2024, 37,448 en FY 2025 y 40,461 en FY 2026. Deben confirmarse la comparabilidad de períodos, unidades y continuidad de la tendencia.
+- AOIF identifica activos potencialmente relevantes —red, espectro, infraestructura y marca— y clasifica a Vodafone como líder, con moat estrecho. El paquete no incluye datos de cuota de mercado ni retornos por segmento para validar esa posición.
+- El FCF TTM registra un crecimiento reportado de 5.87% al 2026-09-30. Sería una señal favorable si la mejora es comparable y sostenible; ambas condiciones siguen pendientes de verificación.
+- La conectividad y los datos se describen como fuentes de demanda estructural en una industria madura. La tesis depende de que Vodafone pueda convertir esa demanda en retornos adecuados sobre una base de activos intensiva en capital.
 
-- **Escala e infraestructura:** redes, espectro y base de clientes pueden constituir activos de relevancia competitiva. AOIF caracteriza a la compañía como líder, aunque califica su moat como estrecho.
-- **Diversidad de servicios:** la oferta abarca consumidores, empresas y conectividad empresarial. Esto podría ofrecer distintas vías de crecimiento, pero la amplitud del portafolio por sí sola no prueba una ventaja ni un crecimiento rentable.
-- **Referencias de flujo de caja:** el paquete reporta FCF TTM positivo y un crecimiento de FCF TTM del 5.87%. La métrica debe considerarse junto con la caída de FCF entre FY2023 y FY2026 y con la pérdida neta TTM.
-- **Posible recuperación operativa:** una mejora sostenida del FCF y de la rentabilidad neta fortalecería la tesis; la evidencia actual no establece que esa reversión ya se haya producido.
-
-El precio observado fue **USD 15.88 al 2026-10-30**. El análisis DDD indica que los objetivos recopilados al 2026-11-20 tienen un promedio superior a esa cotización, pero no proporciona el objetivo medio ni un modelo de valor intrínseco verificable. Un precio objetivo de consenso no constituye por sí mismo una valoración independiente ni valida una infravaloración.
+Estas observaciones no establecen que la acción esté infravalorada. DDD concluye que no se valida un error de valoración con la evidencia disponible; el consenso de analistas y la cotización son observaciones de mercado, no una estimación de valor intrínseco.
 
 ## 6. Riesgos y Contra-Tesis
 
-### Caso bajista y riesgos principales
+### Caso bajista y riesgos
 
-| Riesgo | Evidencia disponible | Implicación |
-|---|---|---|
-| Rentabilidad contable débil | Ingreso neto TTM de -6,015 al 2026-09-30; moneda no especificada. | Puede reflejar una capacidad insuficiente para generar beneficios contables; la causa y recurrencia no están detalladas. |
-| Deterioro del FCF anual | FCF reportado de 13,097 en FY2023 frente a 9,420 en FY2026. | De continuar, podría restringir inversiones, reducción de deuda y remuneración al accionista. |
-| Presión competitiva | Industria descrita como madura, con competencia intensa y presión sobre precios. | Posible erosión de márgenes y retornos sobre capital. |
-| Inversión de red | El negocio requiere inversión elevada en redes. | El FCF puede depender de las necesidades de inversión y del mantenimiento de la infraestructura; no se aportan cifras de capex. |
-| Cobertura de intereses reportada en cero | Dato de Stock Analysis al 2026-09-30. | Señal que exige validación antes de concluir que existe una dificultad de cobertura de deuda. |
-| Moat limitado | AOIF clasifica el moat como estrecho. | La escala y los costes de cambio podrían no bastar para impedir presión sobre precios o retornos modestos. |
+- **Rentabilidad contable débil:** la utilidad neta reportada fue -6,015 para el TTM terminado el 2026-09-30; DDD también señala pérdidas en FY 2025.
+- **Descenso del FCF anual:** la serie disponible cae de 13,097 en FY 2023 a 9,420 en FY 2026. La mejora TTM reportada no elimina esa tendencia sin una reconciliación comparable.
+- **Intensidad de capital y retornos:** AOIF identifica como riesgo de alta probabilidad e impacto elevado la inversión de capital elevada y la posibilidad de retornos bajos frente al coste de financiar y mantener las redes. El ROIC reportado por AOIF es 3.36%, pero su período y método no están especificados.
+- **Competencia:** la presión sobre precios, la pérdida de clientes o la dificultad para monetizar inversiones de red podrían debilitar márgenes y retornos.
+- **Información financiera incompleta:** no se proporcionan deuda detallada, coste de financiación, capex, conciliación de FCF ni desglose geográfico o por línea de negocio.
+- **Riesgo de interpretación del TTM:** DDD señala que hay campos TTM cuyo FCF reportado requiere conciliación; no se debe equiparar automáticamente el crecimiento TTM con la serie anual.
+- **Valoración no validada:** AOIF marca el margen de seguridad como insuficiente y no puede estimar un valor intrínseco fiable con la información disponible.
 
-La hipótesis contraria al consenso es que los objetivos de analistas podrían no reflejar adecuadamente la presión sobre márgenes ni la caída del FCF en ejercicios recientes. El material no incluye supuestos de estimación suficientes para evaluar esa hipótesis.
+### Falsadores de la tesis
 
-### Triggers de falsación de la tesis de recuperación
+DDD identifica como condiciones que debilitarían la tesis:
 
-- Una serie financiera posterior y comparable confirma que la caída del FCF continúa.
-- La rentabilidad neta permanece negativa en períodos posteriores sin evidencia de reversión.
-- La evolución por segmento muestra presión persistente en ingresos o márgenes, una vez que haya datos comparables disponibles.
+1. Que los ingresos comparables se estanquen o retrocedan en períodos posteriores.
+2. Que el FCF vuelva a deteriorarse y no sostenga la mejora TTM reportada.
+
+También sería relevante comprobar si el ROIC y los márgenes pueden sostenerse frente a las necesidades de inversión y al entorno competitivo.
 
 ## 7. Catalizadores y Timeline
 
-El paquete no identifica catalizadores corporativos fechados ni una guía de la compañía. Los siguientes son hitos de seguimiento, no eventos con fecha anunciada:
+| Hito o catalizador | Fecha esperada | Impacto potencial | Estado de evidencia |
+|---|---|---|---|
+| Próxima actualización de resultados que aclare ingresos, FCF y comparabilidad entre cifras anuales y TTM | No especificada | Podría confirmar o debilitar las tendencias financieras observadas | DDD no identifica un evento corporativo fechado; propone verificar las próximas publicaciones |
+| Confirmación de continuidad del crecimiento de ingresos | Próxima publicación comparable; fecha no especificada | Favorable si se mantiene; desfavorable si los ingresos se estancan o retroceden | Ingresos reportados de FY 2024–FY 2026; comparabilidad pendiente |
+| Verificación de la mejora de FCF TTM | Próxima publicación con base reconciliable; fecha no especificada | Favorable si se sostiene y concilia con la serie anual | Crecimiento TTM reportado de 5.87% al 2026-09-30 |
+| Consenso de precio objetivo | Observación al 2026-12-02 | Referencia de mercado, no catalizador corporativo ni estimación intrínseca | Media y mediana de USD 16.26; rango reportado de USD 12.87–20.77 |
 
-| Hito de seguimiento | Fecha esperada | Impacto potencial |
-|---|---|---|
-| Publicación de períodos financieros sucesivos con FCF comparable | Sin fecha especificada en los inputs | Confirmar o refutar una recuperación sostenida; una nueva caída debilitaría la tesis. |
-| Evidencia de transición del ingreso neto TTM negativo a positivo | Sin fecha especificada | Una reversión mejoraría la evidencia de rentabilidad; persistencia de pérdidas sería negativa. |
-| Datos por mercado y segmento sobre ingresos, márgenes e inversión | Sin fecha especificada | Permitir evaluar qué negocios impulsan o erosionan el crecimiento y los retornos. |
-| Validación del dato de cobertura de intereses reportado en cero | Sin fecha especificada | Aclarar si representa un riesgo financiero efectivo o una cuestión de definición o calidad del dato. |
+No se identifican en el material eventos corporativos fechados, como fechas de resultados, decisiones regulatorias o hitos de despliegue de red.
 
 ## 8. Marco de Valoración
 
-**Valor intrínseco:** no estimable con rigor a partir del material disponible. AOIF señala que faltan, entre otros elementos, un precio de referencia completo para el modelo, acciones diluidas y deuda neta detallada.
+### Metodología apropiada
 
-Para una valoración posterior sería pertinente combinar un análisis de flujos de caja descontados con múltiplos comparables, siempre que se reconstruyan datos homogéneos. Los supuestos clave deberían incluir:
+Con la información disponible, no es posible estimar de forma fiable un valor intrínseco. Para un operador intensivo en capital como Vodafone, una valoración futura debería considerar, como mínimo, generación de FCF reconciliada, inversión de mantenimiento y expansión, deuda y coste de financiación, y retornos sobre el capital. También sería útil contrastar los resultados por geografía y línea de negocio.
 
-- evolución de ingresos, márgenes y FCF por mercado y segmento;
-- inversión de capital necesaria para mantener y ampliar las redes;
-- conversión de resultados operativos en efectivo;
-- deuda neta, vencimientos, coste de financiación y acciones diluidas;
-- tasa de descuento y crecimiento terminal;
-- comparabilidad de los múltiplos con otros operadores pertinentes.
+El P/E reportado por AOIF es 0 y la utilidad neta TTM es negativa, por lo que el múltiplo de beneficios no resulta interpretable sin aclarar las definiciones utilizadas. El FCF yield reportado como 0 tampoco puede utilizarse sin conocer su cálculo. El EV/EBITDA reportado de 8.37 carece en el paquete de fecha, fuente y detalles de cálculo; no debe tratarse como una valoración validada.
 
-El AOIF presenta un EV/EBITDA de **8.49**, pero sin fecha, metodología ni componentes suficientes para concluir si el múltiplo es atractivo. También califica el margen de seguridad como **insuficiente**.
+### Referencias de mercado y escenarios
 
-El análisis DDD incluye escenarios de precio a horizonte **2027-11-20**, con fecha de análisis **2026-11-20** y moneda USD:
+Al 2026-12-02, DDD reporta un consenso de precio objetivo con media y mediana de **USD 16.26** y un rango de **USD 12.87–20.77**. Estos valores no constituyen una estimación propia de valor intrínseco.
 
-| Escenario | Precio objetivo | Base descrita |
-|---|---:|---|
-| Bajista | USD 12.90 | Extremo bajo de los objetivos recopilados; resultado adverso plausible si persisten presiones. |
-| Alcista | USD 20.82 | Extremo alto de los objetivos recopilados; resultado favorable plausible dentro del rango observado. |
+| Escenario | Ancla reportada | Precio objetivo | Interpretación |
+|---|---|---:|---|
+| Bajista | Extremo bajo del rango de objetivos de analistas | USD 12.87 | Referencia observada; DDD la asocia con un resultado adverso si persisten las presiones sobre resultados |
+| Alcista | Extremo alto del rango de objetivos de analistas | USD 20.77 | Referencia observada; representa el extremo alto del rango, no una proyección financiera desarrollada |
 
-Estos escenarios son **anclas basadas en objetivos recopilados**, no una valoración intrínseca ni una estimación construida con supuestos financieros explícitos. El rango no valida por sí mismo un error de valoración. El análisis DDD reporta un precio observado de USD 15.88 al 2026-10-30; la comparación temporal y la metodología de los objetivos deben verificarse antes de extraer conclusiones.
+La diferencia entre esos extremos no sustituye un análisis de sensibilidad basado en supuestos explícitos. Para construirlo se necesitan, entre otros datos, una base de FCF reconciliada, evolución de márgenes y capex, deuda neta, coste de capital y escenarios operativos por mercado.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cuál es la trayectoria de retornos sobre capital, reinversión y crecimiento por segmento y mercado?
-2. ¿Qué ingresos, márgenes, inversión y flujo de caja corresponden a los negocios de conectividad, soluciones empresariales, IoT y servicios financieros?
-3. ¿Qué mercado direccionable y nivel de penetración corresponden a cada negocio y geografía?
-4. ¿El FCF FY2023 y FY2026 está medido con definiciones y períodos comparables? ¿Qué explica su descenso?
-5. ¿Qué factores explican la pérdida neta TTM de -6,015 y qué parte es recurrente?
-6. ¿Cuál es la conversión de EBITDA y beneficio operativo a FCF una vez incorporados impuestos, capital de trabajo y capex?
-7. ¿Cuál es la deuda neta, su calendario de vencimientos y el coste de financiación? ¿Cómo se calcula la cobertura de intereses reportada en cero?
-8. ¿Qué precio objetivo medio y supuestos subyacentes componen el consenso citado al 2026-11-20?
-9. ¿Qué evidencia sustenta las evaluaciones de liderazgo, alineamiento de insiders, asignación de capital y calidad del consejo?
-10. ¿Cómo se comparan la intensidad de capital, márgenes y valoración de Vodafone con operadores realmente comparables, entre ellos potencialmente [[AMX]] y [[TEO]]? La lista sectorial aportada también incluye [[PSO]], [[GOOGL]], [[ROKU]], [[JOYY]] y [[EA]], pero no establece su comparabilidad directa.
-
-**Conclusión provisional:** la combinación de escala e infraestructura con servicios diversos justifica continuar la investigación, pero la evidencia disponible no confirma una recuperación duradera de FCF ni una mejora de rentabilidad. La tesis depende de validar los resultados financieros comparables, la rentabilidad por segmento y la estructura de capital.
+1. **FCF:** ¿Cuál es el FCF comparable y reconciliado, y cómo se explica la diferencia entre los campos TTM reportados y la serie anual?
+2. **Ingresos:** ¿Las cifras de FY 2024–FY 2026 corresponden a períodos y definiciones comparables? ¿Cuál es su moneda y unidad?
+3. **Rentabilidad:** ¿Cuáles son los márgenes y el ROIC por período, geografía y línea de negocio? ¿Cómo se comparan con el coste de capital?
+4. **Capital e inversión:** ¿Cuáles son el capex de mantenimiento y expansión, la deuda, sus vencimientos y costes, y la sostenibilidad de dividendos u otras distribuciones?
+5. **Mercado y competencia:** ¿Cuál es el mercado direccionable, la penetración y la cuota de Vodafone por geografía y servicio? ¿Cómo se compara con [[VZ]], [[AMX]] y [[TEO]]?
+6. **Clientes y monetización:** ¿Cómo evolucionan clientes, abandono, ingreso medio por usuario y monetización de servicios empresariales, IoT y M-PESA?
+7. **Management y gobierno:** ¿Qué evidencia sustenta las evaluaciones de calidad, alineamiento de insiders y asignación de capital? ¿Cómo se vincula la remuneración con retornos y generación de caja?
+8. **Valoración:** ¿Cuál es el precio de referencia usado por AOIF y cómo se calcularía un valor intrínseco con supuestos verificables?
+9. **Consenso:** ¿Qué fecha exacta y metodología respaldan el consenso de USD 16.26 y el rango de USD 12.87–20.77?
+10. **Riesgo de dilución:** ¿Cómo ha evolucionado el número de acciones diluidas con una serie comparable? DDD indica que no pudo evaluar la dilución interanual.
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[AMX|América Móvil, S.A.B. de C.V.]], [[EA|Electronic Arts Inc]], [[GOOGL|Alphabet Inc.]], [[JOYY|JOYY Inc.]], [[PSO|Pearson plc]], [[ROKU|Roku, Inc.]], [[TEO|Telecom Argentina S.A.]]
-- **Same Industry**: [[AMX|América Móvil, S.A.B. de C.V.]], [[TEO|Telecom Argentina S.A.]]
+- **Same Sector**: [[AMX|América Móvil, S.A.B. de C.V.]], [[EA|Electronic Arts Inc]], [[GOOGL|Alphabet Inc.]], [[JOYY|JOYY Inc.]], [[PSO|Pearson plc]], [[ROKU|Roku, Inc.]], [[SPOT|Spotify Technology S.A.]], [[TEO|Telecom Argentina S.A.]], [[VZ|Verizon Communications Inc.]]
+- **Same Industry**: [[AMX|América Móvil, S.A.B. de C.V.]], [[TEO|Telecom Argentina S.A.]], [[VZ|Verizon Communications Inc.]]

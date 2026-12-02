@@ -1,82 +1,102 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - El crecimiento observado de ingresos y beneficio neto es compatible con una mejora
-    histórica, pero no permite inferir su persistencia ni sus impulsores.
-  - Los objetivos de analistas por encima de la cotización son una diferencia observada,
-    no evidencia suficiente de infravaloración.
-  - 'Ingresos reportados de USD 27.886 millones y beneficio neto de USD 7.999 millones
-    para TTM terminado el 2026-09-30; fuente: Stock Analysis, https://stockanalysis.com/stocks/usb/financials/.'
-  - 'FCF reportado de 12.938 millones para TTM terminado el 2026-09-30; fuente: Stock
-    Analysis, https://stockanalysis.com/stocks/usb/financials/.'
-  - 'Cotización observada de USD 59,45 al 2026-10-30; fuente: yfinance, https://finance.yahoo.com/quote/USB/.'
-  - 'Rango de objetivos de analistas de USD 65–75 al 2026-11-20; fuente: stockanalysis,
-    https://stockanalysis.com/stocks/usb/forecast/.'
+  - El crecimiento de ingresos y beneficio neto TTM frente a FY2025 es favorable en
+    los períodos comparados, pero no demuestra una tendencia sostenible.
+  - La diferencia entre cotización y objetivos de analistas no valida por sí sola
+    una infravaloración.
+  - Al 2026-09-30, StockAnalysis reporta ingresos TTM de 27.886 millones y beneficio
+    neto TTM de 7.999 millones; las fuentes disponibles son https://stockanalysis.com/stocks/usb/financials/
+    y https://stockanalysis.com/stocks/USB/statistics/.
+  - 'Al 2026-09-30, StockAnalysis reporta FCF TTM de 12.938 millones; la definición
+    y comparabilidad de FCF para un banco no se validan con el paquete: https://stockanalysis.com/stocks/usb/financials/.'
+  - 'YFinance reporta cotización de USD 58,25 al 2026-12-01: https://finance.yahoo.com/quote/USB/.'
+  - 'StockAnalysis reporta rango de objetivos de analistas USD 65–75 y media USD 68,8
+    al 2026-12-02: https://stockanalysis.com/stocks/usb/forecast/.'
   preguntas_abiertas:
-  - ¿Cómo evolucionan el capital regulatorio, la calidad de activos, la morosidad
-    y las pérdidas crediticias?
-  - ¿Qué retornos sobre capital y oportunidades de reinversión sostienen el crecimiento?
-  - ¿Cuál es la evolución de acciones diluidas y qué definiciones explican los valores
-    cero de current ratio e interest coverage?
-catalizadores_previos: &id001 []
+  - ¿Qué muestran los resultados posteriores al 2026-09-30 sobre crédito, depósitos,
+    capital regulatorio, rentabilidad y coste de financiación?
+  - ¿Cuál es la definición de FCF utilizada por la fuente y es comparable y económicamente
+    informativa para el banco?
+  - ¿Cuáles son el mercado direccionable, la penetración, la ventaja competitiva y
+    su evolución?
+  - ¿Qué evidencia existe sobre management, reinversión, retornos sobre capital y
+    asignación de capital?
+catalizadores_previos: &id001
+- descripcion: ''
+  generated_at: '2026-11-20T20:35:26.593281-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-USB
+  probabilidad_anterior: null
+- descripcion: ''
+  generated_at: '2026-11-20T20:35:26.593281-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-USB
+  probabilidad_anterior: null
 clasificacion_oportunidad:
-  categoria: Investigación requerida
-  justificacion: El paquete señala un perfil de descubrimiento «multibaggers», pero
-    la evidencia disponible no basta para verificar una tesis de crecimiento de ese
-    tipo. La cobertura de mercado es completa en las tres métricas de precio incluidas;
-    varias métricas financieras necesarias no son comparables o no están disponibles.
+  categoria: Investigación requerida; institución financiera establecida
+  justificacion: El paquete muestra confirmación de mercado positiva, pero no aporta
+    evidencia suficiente para validar crecimiento estructural, retornos sobre capital
+    ni una valoración intrínseca.
 comparativa_catalizadores: []
 dominio_business_quality:
-  analisis: El resumen identifica varias líneas de servicios financieros, pero no
-    aporta datos suficientes para medir cuota de mercado, penetración, ventaja competitiva,
-    erosión, retornos sobre capital o eficacia de la reinversión. El aumento observado
-    de ingresos y beneficio neto no demuestra por sí solo calidad o durabilidad del
-    negocio.
-  rating: Indeterminado
+  analisis: El resumen describe una holding de servicios financieros con banca de
+    consumo y empresas, pagos, banca institucional y gestión patrimonial. No incluye
+    evidencia para medir moat, eficiencia de reinversión, retornos sobre capital,
+    penetración de mercado ni calidad del management; no es posible calificarlos sin
+    extrapolar.
+  rating: No concluyente
 dominio_catalizadores:
-- catalizador: El paquete reporta ingresos TTM de USD 27.886 millones al 2026-09-30
-    y beneficio neto TTM de USD 7.999 millones al mismo período.
-  hito: Contrastar su evolución con períodos comparables y con los próximos resultados
-    financieros; el paquete no proporciona una fecha de publicación futura.
-- catalizador: El consenso observado al 2026-11-20 presenta objetivos entre USD 65
-    y USD 75, frente a una cotización de USD 59,45 observada al 2026-10-30.
-  hito: Seguir cambios fechados en cotización y objetivos; estos datos no establecen
-    por sí mismos un catalizador fundamental.
+- catalizador: 'Verificar si continúa el avance de ingresos: TTM al 2026-09-30 fue
+    27.886 millones frente a 26.354 millones en FY2025.'
+  fuente: StockAnalysis, estados financieros; TTM al 2026-09-30 y FY2025.
+- catalizador: 'Verificar si continúa el avance del beneficio neto: TTM al 2026-09-30
+    fue 7.999 millones frente a 7.194 millones en FY2025.'
+  fuente: StockAnalysis, estados financieros; TTM al 2026-09-30 y FY2025.
+- catalizador: La publicación de información posterior al 2026-09-30 sobre capital,
+    crédito, depósitos y rentabilidad permitiría evaluar la calidad del crecimiento;
+    no se proporciona una fecha de publicación futura.
+  fuente: La ausencia de esos indicadores corresponde al paquete disponible al 2026-12-02.
 dominio_esg_supply_chain: {}
 dominio_financial_health: {}
 dominio_growth: {}
 dominio_management: {}
 dominio_riesgos:
-- impacto: Estas métricas no deben interpretarse como señales económicas sin validar
-    su definición y aplicabilidad al modelo bancario.
-  riesgo: 'La evidencia no permite evaluar adecuadamente la solvencia bancaria mediante
-    los ratios corporativos genéricos solicitados: los valores reportados de current
-    ratio e interest coverage son cero, y EBITDA no está disponible.'
-- impacto: La generación de caja no debe extrapolarse como una medida estable de crecimiento
-    o capacidad de reinversión.
-  riesgo: El flujo de caja libre reportado presenta variabilidad entre ejercicios,
-    y el paquete no aporta los flujos comparables necesarios para validar el crecimiento
-    interanual.
-- impacto: Quedan sin evaluar la dilución y riesgos centrales de balance para una
-    entidad bancaria.
-  riesgo: No se incluyen datos de acciones diluidas históricos ni métricas de capital
-    regulatorio, calidad de activos, morosidad o pérdidas crediticias.
+- fuente: StockAnalysis, estados financieros; FY2022–TTM al 2026-09-30.
+  riesgo: 'La serie de FCF disponible es irregular: el FCF reportado varía entre años
+    y la métrica no necesariamente describe de forma comparable la generación de caja
+    de un banco.'
+- fuente: StockAnalysis, estados financieros; Current al 2026-09-30.
+  riesgo: La deuda neta reportada es negativa en los períodos disponibles; sin EBITDA
+    válido ni métricas bancarias de capital y liquidez, no se puede interpretar mediante
+    un múltiplo convencional deuda/EBITDA.
+- fuente: No disponibles en el paquete de evidencia financiera.
+  riesgo: No hay datos suministrados sobre retornos sobre capital, calidad de activos,
+    pérdidas crediticias, capital regulatorio ni concentración de depósitos.
+- fuente: No disponibles en el paquete de evidencia financiera.
+  riesgo: Los datos entregados no permiten medir mercado direccionable, penetración,
+    cuota de mercado, moat ni erosión competitiva.
 error_mercado:
-  catalizador_cambio: Una actualización verificable de resultados y de las expectativas
-    de analistas podría aclarar si la diferencia entre cotización y consenso refleja
-    cambios fundamentales; el paquete no documenta un catalizador específico.
-  conclusion_error_valoracion: No establecido con la evidencia disponible.
-  consenso_actual: La cotización observada fue USD 59,45 al 2026-10-30; el consenso
-    de precio objetivo observado al 2026-11-20 tiene media y mediana de USD 68,80,
-    con rango USD 65–75.
-  hipotesis_contraria: 'La evidencia no permite concluir que exista un error de valoración:
-    el paquete no incluye una valoración fundamental propia ni estimaciones operativas
-    que expliquen la diferencia entre cotización y objetivos.'
-  razonamiento: El precio objetivo medio observado supera la cotización observada,
-    pero la diferencia entre ambos datos no demuestra por sí sola infravaloración.
-    No hay un método de valoración ni supuestos financieros fechados que permitan
-    validar esa interpretación.
-generated_at: '2026-11-20T20:35:26.593281-03:00'
+  catalizador_cambio: La evidencia de resultados financieros posteriores al 2026-09-30
+    permitiría comprobar si continúan el crecimiento de ingresos y beneficio neto
+    y si la generación de caja se mantiene.
+  conclusion_error_valoracion: 'Hay una diferencia entre cotización y consenso observado,
+    pero el paquete no permite concluir que sea un error de valoración: faltan estimaciones
+    detalladas, valoración intrínseca e información de capital bancario.'
+  consenso_actual: El consenso de analistas reportado el 2026-12-02 es USD 68,8, con
+    rango de USD 65 a USD 75; la cotización observada al 2026-12-01 fue USD 58,25.
+  hipotesis_contraria: La mejora de ingresos y beneficio neto TTM podría estar sobreponderada
+    si el FCF, muy variable entre períodos, no representa generación sostenible de
+    caja.
+  razonamiento: La cotización y los objetivos de analistas son observaciones de mercado,
+    no una valoración propia. Los datos financieros disponibles muestran crecimiento
+    TTM frente a FY2025, pero no establecen su persistencia ni explican las expectativas
+    ya incorporadas.
+generated_at: '2026-12-02T13:17:32.814605-03:00'
 integridad_tesis: {}
 opinion_valoracion: ''
 opp_id: OPP-MB-USB
@@ -107,7 +127,7 @@ prompt_inputs:
   insider_ownership: 0
   name: U.S. Bancorp
   operating_margin: 39.27
-  pe_ratio: 10.89
+  pe_ratio: 11.31
   products: ''
   revenue: 27890000000.0
   revenue_growth: 7.2
@@ -115,69 +135,71 @@ prompt_inputs:
   sector: Financial Services
   ticker: USB
 ratios_investigados:
-- formula: (revenue_t / revenue_t-3)^(1/3) - 1
-  inputs:
-    revenue_history: 'TTM al 2026-09-30: 27886.0; FY 2023: 25738.0'
-  limitations: El valor actual es TTM terminado el 2026-09-30 y el dato de referencia
-    es FY 2023 terminado el 2023-12-31; no son períodos comparables de tres años.
+- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
+    a sus inputs de evidencia.
   metric: revenue_cagr_3y_pct
-  period_end: '2026-09-30'
+  period_end: '2025-12-31'
   sources:
-  - name: stockanalysis.com
+  - name: StockAnalysis
     url: https://stockanalysis.com/stocks/usb/financials/
   status: unavailable
   unit: percent
   value: null
-- formula: (FCF_t / FCF_t-1) - 1; requiere FCF comparable y positivo en ambos períodos
+- formula: Tasa de crecimiento FCF reportada por la fuente; no recalculada.
   inputs:
-    fcf_growth_history: 'TTM al 2026-09-30: 31.51%'
-    fcf_history: 'TTM al 2026-09-30: 12938.0; FY 2025: 7970.0'
-  limitations: La serie entrega TTM y FY 2025, que no son períodos comparables; el
-    valor de crecimiento reportado no viene acompañado de los dos FCF comparables
-    que exige la definición.
+    fcf_growth_history:
+      TTM: 31.51
+  limitations: La fuente no aporta en el paquete los valores comparativos que permitan
+    recalcular la tasa; la comparabilidad económica del FCF para un banco no está
+    validada.
   metric: fcf_growth_pct
   period_end: '2026-09-30'
   sources:
-  - name: stockanalysis.com
+  - name: StockAnalysis
     url: https://stockanalysis.com/stocks/usb/financials/
-  status: unavailable
+  status: reported
   unit: percent
-  value: null
+  value: 31.51
 - limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
     a sus inputs de evidencia.
   metric: fcf_conversion_pct
   period_end: '2026-09-30'
   sources:
-  - name: stockanalysis.com
+  - name: StockAnalysis
     url: https://stockanalysis.com/stocks/usb/financials/
   status: unavailable
   unit: percent
   value: null
 - formula: (total_debt - cash_and_equivalents) / EBITDA
   inputs:
-    cash_and_investments_history: 'Current al 2026-09-30: 55006.0'
-    ebitda: n/a, período TTM terminado el 2026-09-30
-    total_debt_history: 'Current al 2026-09-30: 78713.0'
-  limitations: EBITDA está reportado como n/a; falta el denominador requerido. La
-    métrica puede no ser apropiada para evaluar el apalancamiento de un banco.
+    cash_and_investments_history:
+      Current: 55006.0
+    ebitda: null
+    total_debt_history:
+      Current: 78713.0
+  limitations: EBITDA figura como n/a al 2026-09-30; además, la fuente presenta efectivo
+    e inversiones, no un campo explícito cash_and_equivalents para el cálculo definido.
   metric: net_debt_ebitda
   period_end: '2026-09-30'
   sources:
-  - name: stockanalysis.com
+  - name: StockAnalysis
+    url: https://stockanalysis.com/stocks/usb/financials/
+  - name: StockAnalysis
     url: https://stockanalysis.com/stocks/USB/statistics/
   status: unavailable
   unit: x
   value: null
 - formula: (diluted_shares_t / diluted_shares_t-1) - 1
   inputs:
-    shares_outstanding: 1560000000.0 al 2026-09-30
-  limitations: Falta una serie de acciones diluidas o acciones en circulación para
-    dos períodos comparables; una observación puntual no permite calcular dilución
-    interanual.
+    diluted_shares_history: null
+    shares_outstanding: 1560000000.0
+    shares_outstanding_history: null
+  limitations: Solo se proporciona shares_outstanding puntual al 2026-09-30; faltan
+    cifras comparables del período anterior o una serie histórica de acciones diluidas.
   metric: dilution_yoy_pct
   period_end: '2026-09-30'
   sources:
-  - name: stockanalysis.com
+  - name: StockAnalysis
     url: https://stockanalysis.com/stocks/USB/statistics/
   status: unavailable
   unit: percent
@@ -213,7 +235,7 @@ ratios_investigados:
   unit: percent
   value: null
 research_input_snapshot:
-  analysis_as_of_date: '2026-11-20'
+  analysis_as_of_date: '2026-12-02'
   business_model: U.S. Bancorp, a financial services holding company, provides various
     financial services to individuals, businesses, institutional organizations, governmental
     entities, and other financial institutions in the United States. The company operates
@@ -236,13 +258,394 @@ research_input_snapshot:
     in Minneapolis, Minnesota.
   capital_allocation: N/A
   ceo_tenure: 0
-  current_price: 59.45000076293945
-  current_price_as_of_date: '2026-10-30'
+  current_price: 58.25
+  current_price_as_of_date: '2026-12-01'
   current_price_source: yfinance
   debt_maturity_profile: N/A
   debt_to_equity: 0.0118
   excess_return_roic_wacc: null
-  existing_wiki: ''
+  existing_wiki: '## 1. Visión General de la Compañía
+
+
+    U.S. Bancorp (USB) es un holding de servicios financieros. Su actividad incluye
+    banca de consumo, pagos y banca comercial. El modelo combina intermediación financiera
+    —captar depósitos y financiación y asignar capital mediante préstamos— con ingresos
+    por comisiones y otros servicios financieros.
+
+
+    Los clientes identificados incluyen consumidores, hogares y pequeñas y medianas
+    empresas. La información disponible no especifica la distribución geográfica de
+    las operaciones; por ello, no se describe aquí su alcance territorial.
+
+
+    USB opera en una industria madura, intensamente regulada y competitiva. Entre
+    las compañías del mismo sector incluidas en la wiki figuran [[JPM]], [[C]], [[HSBC]],
+    [[ING]], [[IBN]] y [[ITUB]].
+
+
+    **Estado de la evaluación:** investigación requerida. La información suministrada
+    no basta para establecer una valoración intrínseca ni para verificar plenamente
+    la calidad del negocio, la solvencia o la calidad de activos.
+
+
+    ## 2. Modelo de Negocio y Posición Competitiva
+
+
+    ### Actividades y fuentes de ingresos
+
+
+    La cadena de valor descrita comprende captación de depósitos y acceso a financiación,
+    evaluación de crédito, asignación de capital y originación y administración de
+    préstamos. Los productos mencionados incluyen:
+
+
+    - Cuentas corrientes, de ahorro y depósitos a plazo.
+
+    - Préstamos tradicionales y tarjetas de crédito.
+
+    - Financiación de arrendamientos.
+
+    - Servicios de pagos y banca comercial.
+
+
+    Una fuente principal de ingresos es el margen entre intereses cobrados por préstamos
+    e intereses pagados por depósitos y otras formas de financiación. También se identifican
+    ingresos por comisiones, aunque no se dispone de un desglose cuantitativo de sus
+    componentes.
+
+
+    ### Posición competitiva y moat
+
+
+    La evaluación suministrada clasifica a USB como líder, con un moat estrecho. Las
+    ventajas potenciales descritas son escala, marca, red de distribución y relaciones
+    con depositantes y empresas. No se aportan datos de cuota de mercado, retención
+    de depósitos, rentabilidad por segmento ni comparación con competidores que permitan
+    verificar esas ventajas de forma independiente.
+
+
+    La competencia y rentabilidad dependen, entre otros factores, de las tasas de
+    interés, el costo y la estabilidad de los depósitos y la calidad de la asignación
+    de crédito. Los riesgos macrofinancieros y de financiación también son pertinentes
+    para bancos comparables como [[JPM]], [[C]] y [[ING]].
+
+
+    ## 3. Perfil Financiero
+
+
+    Las cifras siguientes proceden del paquete de investigación y deben interpretarse
+    con sus limitaciones. En particular, la fuente y metodología de algunas métricas
+    no están especificadas, y los datos TTM y de ejercicios fiscales no siempre corresponden
+    a períodos comparables.
+
+
+    | Métrica | Valor reportado | Período / fecha | Nota |
+
+    |---|---:|---|---|
+
+    | Ingresos | USD 27.886 millones | TTM terminado el 2026-09-30 | Reportado en
+    DDD; no se incluye una serie comparable completa. |
+
+    | Beneficio neto | USD 7.999 millones | TTM terminado el 2026-09-30 | Reportado
+    en DDD. |
+
+    | Ingresos | USD 25.738 millones | FY 2023 | La comparación con TTM a septiembre
+    de 2026 no permite calcular directamente un CAGR de períodos homogéneos. |
+
+    | Crecimiento de ingresos | 7,2% | Período no especificado | AOIF no proporciona
+    fuente ni metodología; no se trata como una tasa verificada. |
+
+    | Margen operativo | 39,27% | Período no especificado | AOIF; definición y adecuación
+    al análisis bancario no especificadas. |
+
+    | ROIC | 12,69% | Período no especificado | AOIF; metodología y comparabilidad
+    no especificadas. |
+
+    | PER | 10,89 | Fecha y metodología no especificadas | Dato de AOIF; no basta
+    por sí solo para estimar valor intrínseco. |
+
+    | Flujo de caja libre (FCF) | USD 12.938 millones | TTM terminado el 2026-09-30
+    | DDD advierte que la métrica y su aplicación a un banco requieren validación.
+    |
+
+    | FCF | USD 7.970 millones | FY 2025 | No es directamente comparable con el dato
+    TTM anterior. |
+
+    | Ratio corriente | 0 | TTM terminado el 2026-09-30 | Métrica corporativa genérica;
+    no debe interpretarse como señal económica bancaria sin validar su aplicabilidad.
+    |
+
+    | Acciones diluidas | No disponible | — | No hay una serie comparable para medir
+    dilución interanual. |
+
+
+    **Tendencia y calidad de evidencia:** el paquete describe crecimiento de ingresos
+    y beneficio neto, pero no incluye una serie homogénea suficiente para comprobar
+    la tendencia ni atribuir sus causas. DDD marca como no disponibles tanto el CAGR
+    de ingresos a tres años como el crecimiento de FCF comparable, debido a diferencias
+    de períodos y falta de datos verificables.
+
+
+    **Capital y liquidez:** no se incluyen ratios de capital regulatorio, composición
+    de financiación, liquidez ni vencimientos. El ratio corriente de cero no constituye
+    por sí solo una medida adecuada de solvencia bancaria.
+
+
+    ## 4. Management y Gobierno Corporativo
+
+
+    La evaluación AOIF califica la calidad del management como regular, la asignación
+    de capital como neutral y el alineamiento de insiders como débil. La información
+    suministrada no incluye historial de resultados frente a objetivos, decisiones
+    detalladas de capital, estructura de remuneración ni evidencia que permita auditar
+    esas calificaciones.
+
+
+    No se proporcionan datos sobre insider ownership, composición del board, independencia
+    de sus miembros, comités, sucesión ejecutiva ni remuneración. Estos aspectos permanecen
+    sin verificar y no deben inferirse de las calificaciones cualitativas disponibles.
+
+
+    ## 5. Tesis de Inversión
+
+
+    ### Caso alcista —hipótesis por validar—
+
+
+    - **Negocio diversificado:** la combinación descrita de banca de consumo, banca
+    comercial, pagos, préstamos y comisiones podría diversificar las fuentes de ingresos.
+    El paquete no cuantifica la contribución ni la estabilidad de cada línea.
+
+    - **Escala y relaciones con clientes:** la escala, marca, distribución y relaciones
+    con depositantes y empresas son ventajas potenciales identificadas por AOIF. No
+    hay métricas comparativas que confirmen su magnitud o durabilidad.
+
+    - **Crecimiento reportado:** DDD informa ingresos TTM de USD 27.886 millones y
+    beneficio neto TTM de USD 7.999 millones a 2026-09-30, además de ingresos de USD
+    25.738 millones en FY 2023. Esto es compatible con una mejora histórica, pero
+    la comparación no es homogénea y no demuestra por sí sola una tendencia sostenida.
+
+    - **Expectativas de mercado:** al 2026-11-20, el rango observado de objetivos
+    de analistas era USD 65–75, con media superior a la cotización observada de USD
+    59,45 al 2026-10-30. Esta diferencia es una observación de expectativas, no evidencia
+    suficiente de infravaloración.
+
+
+    La tesis alcista necesitaría confirmación mediante resultados comparables, estabilidad
+    de depósitos, control del costo de financiación, calidad de activos y capital
+    regulatorio adecuados, y retornos sobre capital sostenibles.
+
+
+    ## 6. Riesgos y Contra-Tesis
+
+
+    ### Riesgos principales
+
+
+    - **Calidad crediticia:** un deterioro en préstamos de consumo, comerciales, inmobiliarios
+    u otros segmentos podría elevar la morosidad, los castigos y las provisiones.
+
+    - **Margen neto de intereses:** cambios en tasas, competencia por depósitos o
+    descalces entre activos y pasivos podrían presionar la rentabilidad.
+
+    - **Capital y solvencia:** no se aportan datos de capital regulatorio, por lo
+    que no es posible evaluar la capacidad de absorción de pérdidas.
+
+    - **Coste y estabilidad de la financiación:** la dependencia de depósitos y otras
+    fuentes de financiación requiere evaluación de composición, sensibilidad a tasas
+    y retención.
+
+    - **Interpretación de métricas:** los ratios corporativos genéricos y el FCF no
+    deben extrapolarse como medidas estables de solvencia, crecimiento o capacidad
+    de reinversión de un banco.
+
+    - **Gestión y gobierno:** las calificaciones cualitativas de management no están
+    acompañadas de evidencia sobre incentivos, ejecución o alineamiento de largo plazo.
+
+
+    ### Contra-tesis
+
+
+    Los datos disponibles no demuestran que el crecimiento reportado sea sostenible
+    ni que las expectativas de analistas estén justificadas por los fundamentales.
+    Tampoco permiten concluir que USB esté infravalorado: no se incluye una valoración
+    fundamental independiente, información suficiente de capital regulatorio ni una
+    evaluación de la calidad de activos.
+
+
+    ### Triggers de falsación de la tesis alcista
+
+
+    - Resultados comparables que contradigan la continuidad del crecimiento de ingresos
+    y beneficio neto descrito entre FY 2023 y TTM a septiembre de 2026.
+
+    - Evidencia verificable de deterioro material de la calidad de activos o del capital
+    regulatorio.
+
+    - Debilitamiento sostenido del margen neto de intereses por presión sobre depósitos,
+    financiación o rendimiento de activos.
+
+    - Aumento material de morosidad, castigos o provisiones respecto de la evolución
+    de la cartera, una vez obtenida una serie comparable.
+
+
+    ## 7. Catalizadores y Timeline
+
+
+    | Fecha / ventana | Evento o elemento a observar | Impacto potencial | Calidad
+    de evidencia |
+
+    |---|---|---|---|
+
+    | Próximos resultados financieros; fecha no proporcionada | Contrastar ingresos,
+    beneficio neto y métricas crediticias con períodos comparables. | Podría confirmar
+    o debilitar la hipótesis de continuidad del crecimiento. | No hay fecha concreta
+    ni resultados futuros disponibles. |
+
+    | Seguimiento continuo | Evolución del margen neto de intereses, costo de depósitos
+    y composición de la financiación. | Aclararía la sensibilidad de la rentabilidad
+    a tasas y competencia por depósitos. | Área de monitoreo identificada por AOIF;
+    sin datos actuales detallados. |
+
+    | Seguimiento continuo | Morosidad, castigos, provisiones y concentraciones de
+    crédito por cartera. | Podría revelar deterioro o resiliencia de la calidad de
+    activos. | Área de monitoreo identificada por AOIF; no se aportan series. |
+
+    | Observación al 2026-11-20 | Objetivos de analistas entre USD 65 y USD 75. |
+    Cambios posteriores podrían reflejar revisiones de expectativas; no constituyen
+    un catalizador fundamental por sí solos. | Cotización comparativa reportada de
+    USD 59,45 al 2026-10-30, en una fecha distinta. |
+
+
+    La diferencia entre la fecha de la cotización y la de los objetivos debe tenerse
+    en cuenta. El paquete no identifica eventos corporativos futuros con fecha confirmada.
+
+
+    ## 8. Marco de Valoración
+
+
+    **Valor intrínseco:** no estimable con rigor a partir de la información disponible.
+    AOIF informa un PER de 10,89, pero no especifica fecha, metodología ni base de
+    beneficios; DDD señala que la evidencia no permite establecer un error de valoración.
+
+
+    ### Metodología apropiada
+
+
+    Para una entidad bancaria, la evaluación debería priorizar métricas compatibles
+    con el modelo financiero, por ejemplo:
+
+
+    - Valoración relativa mediante precio/beneficio y precio/valor contable, interpretados
+    junto con la calidad de activos y los retornos sobre capital.
+
+    - Análisis de rentabilidad sostenible y capital regulatorio, incluyendo la capacidad
+    de generar retornos por encima del costo de capital.
+
+    - Escenarios sobre margen neto de intereses, pérdidas crediticias, costo de financiación
+    y crecimiento de préstamos y depósitos.
+
+
+    Las métricas EV/EBITDA, FCF yield y ratio corriente no deben usarse de forma mecánica
+    para inferir valor o solvencia bancaria; el paquete no valida su aplicabilidad
+    en este caso.
+
+
+    ### Escenarios disponibles
+
+
+    A 2026-11-20 se proporcionan los siguientes anclajes de escenarios para el horizonte
+    2027-11-20:
+
+
+    | Escenario | Precio objetivo | Interpretación |
+
+    |---|---:|---|
+
+    | Bajista | USD 65 | Extremo bajo del rango de objetivos de analistas observado;
+    no es una valoración intrínseca propia. |
+
+    | Alcista | USD 75 | Extremo alto del rango de objetivos de analistas observado;
+    no es una valoración intrínseca propia. |
+
+
+    No se proporciona un escenario base ni supuestos financieros que permitan reconstruir
+    estos objetivos. Por tanto, el rango no debe interpretarse como análisis fundamental
+    independiente.
+
+
+    ### Sensibilidad pendiente
+
+
+    La sensibilidad debería modelar, como mínimo, cambios en tasas, costo de depósitos,
+    margen neto de intereses, pérdidas crediticias, crecimiento de activos y capital.
+    Faltan los datos de entrada necesarios para cuantificarla.
+
+
+    ## 9. Preguntas Abiertas y Agenda de Investigación
+
+
+    1. ¿Cómo evolucionan el capital regulatorio, la liquidez y la composición de financiación?
+
+    2. ¿Cuál es la trayectoria de morosidad, castigos, provisiones y pérdidas por
+    cartera?
+
+    3. ¿Qué proporción de los ingresos y beneficios proviene de margen de intereses
+    frente a comisiones y pagos?
+
+    4. ¿Cómo evolucionan el margen neto de intereses y el costo de depósitos en períodos
+    comparables?
+
+    5. ¿Qué retornos sobre capital ha generado USB y qué oportunidades de reinversión
+    sostienen el crecimiento?
+
+    6. ¿Son comparables y verificables las cifras de ingresos y beneficio neto entre
+    FY 2023 y TTM terminado el 2026-09-30?
+
+    7. ¿Qué definición y metodología respaldan las métricas AOIF de crecimiento de
+    ingresos, margen operativo, ROIC y PER?
+
+    8. ¿Qué medidas de flujo de caja son apropiadas para evaluar a USB, y qué datos
+    comparables las respaldan?
+
+    9. ¿Cómo se comparan cuota de mercado, coste de financiación, calidad de activos
+    y rentabilidad con [[JPM]], [[C]], [[HSBC]], [[ING]], [[IBN]] y [[ITUB]]?
+
+    10. ¿Qué evidencia respalda las evaluaciones de calidad del management, asignación
+    de capital y alineamiento de insiders? ¿Cuál es la composición del board y la
+    estructura de incentivos?
+
+    11. ¿Cuál es la cotización correspondiente a la fecha de los objetivos de analistas
+    y cómo evolucionó posteriormente el consenso?
+
+    12. ¿Qué supuestos financieros justifican los objetivos de USD 65 y USD 75 y existe
+    una valoración independiente?
+
+
+    **Fuentes y límites:** síntesis del material de investigación DDD y AOIF proporcionado,
+    con las fechas indicadas en cada dato. El paquete no incluye enlaces directos
+    a fuentes primarias para la mayoría de las cifras ni citas verificables adicionales;
+    no se han añadido datos externos.
+
+
+    ---
+
+
+    ## Related Companies
+
+
+    - **Same Sector**: [[AEG|Aegon Ltd.]], [[AIG|American International Group, Inc.]],
+    [[AXP|American Express Company]], [[BSBR|Banco Santander (Brasil) S.A.]], [[BX|Blackstone
+    Inc.]], [[C|Citigroup Inc.]], [[HSBC|HSBC Holdings plc]], [[IBN|ICICI Bank Limited]],
+    [[ING|ING Groep N.V.]], [[ITUB|Itaú Unibanco Holding S.A.]], [[JPM|JPMorgan Chase
+    & Co.]], [[KB|KB Financial Group Inc.]], [[LYG|Lloyds Banking Group plc]], [[MA|Mastercard
+    Incorporated]], [[MFG|Mizuho Financial Group, Inc.]], [[MUFG|Mitsubishi UFJ Financial
+    Group, Inc.]], [[NMR|Nomura Holdings, Inc.]], [[SAN|Banco Santander, S.A.]], [[SPGI|S&P
+    Global Inc.]]
+
+    - **Same Industry**: [[BSBR|Banco Santander (Brasil) S.A.]], [[IBN|ICICI Bank
+    Limited]], [[ITUB|Itaú Unibanco Holding S.A.]], [[KB|KB Financial Group Inc.]],
+    [[LYG|Lloyds Banking Group plc]], [[MFG|Mizuho Financial Group, Inc.]]'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": null, "field_sources": {"analyst_consensus":
     ["stockanalysis.com"], "beta_5y": ["stockanalysis.com"], "cash_and_investments_history":
@@ -274,7 +677,7 @@ research_input_snapshot:
     ["stockanalysis.com"], "shares_outstanding": ["stockanalysis.com"], "short_pct_of_float":
     ["stockanalysis.com"], "short_ratio": ["stockanalysis.com"], "total_debt_history":
     ["stockanalysis.com"], "volume_avg": ["stockanalysis.com"]}, "observations": {},
-    "observed_at": "2026-11-20T23:34:54.432971+00:00", "period_end": "2026-09-30",
+    "observed_at": "2026-12-02T16:17:05.074295+00:00", "period_end": "2026-09-30",
     "sources_used": ["stockanalysis.com"]}'
   geography: ''
   insider_ownership: 0
@@ -419,105 +822,113 @@ research_input_snapshot:
         unit: null
     validated_metric_observations: {}
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    75.0, "low": 65.0, "mean": 68.8, "median": 68.8, "observed_at": "2026-11-20T20:34:57.555899-03:00",
-    "sources": [{"as_of_date": "2026-11-20", "name": "stockanalysis", "observed_at":
-    "2026-11-20T20:34:57.555899-03:00", "observed_date": "2026-11-20", "target_price":
+    75.0, "low": 65.0, "mean": 68.8, "median": 68.8, "observed_at": "2026-12-02T13:17:08.012298-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T13:17:08.012298-03:00", "observed_date": "2026-12-02", "target_price":
     68.8, "url": "https://stockanalysis.com/stocks/usb/forecast/"}, {"as_of_date":
-    "2026-11-20", "name": "yfinance", "observed_at": "2026-11-20T20:34:57.555899-03:00",
-    "observed_date": "2026-11-20", "target_price": 68.79545, "url": "https://finance.yahoo.com/quote/USB/"}]},
-    "current_quote": {"as_of_date": "2026-10-30", "currency": "USD", "price": 59.45000076293945,
-    "sources": [{"as_of_date": "2026-10-30", "name": "yfinance", "url": "https://finance.yahoo.com/quote/USB/"}]}}'
+    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T13:17:08.012298-03:00",
+    "observed_date": "2026-12-02", "target_price": 68.79545, "url": "https://finance.yahoo.com/quote/USB/"}]},
+    "current_quote": {"as_of_date": "2026-12-01", "currency": "USD", "price": 58.25,
+    "sources": [{"as_of_date": "2026-12-01", "name": "yfinance", "url": "https://finance.yahoo.com/quote/USB/"}]}}'
   sector: Financial Services
   ticker: USB
 research_trigger:
-  discovery_snapshot_hash: d005c7c2995784111216ecdfc7b5fbcd71ad412e30e6f4c16fa1aca92f44f71a
+  discovery_snapshot_hash: 1c2e53946508d5a28cf3fe74f977c630f04594a73399e81a86fe145db9be74ef
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: 171ce5f75502780edecf29dcfab13d8837bbdbe208eedbdc66826a945443c9bd
+    sha256: a32c9a15bcc7496daefa5dcd345ec2d5c3f71130edfcafa7066bea9ef9bd0c31
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   trigger_type: monthly
-  triggered_at: '2026-11-20T20:35:26.593281-03:00'
+  triggered_at: '2026-12-02T13:17:32.814605-03:00'
 resumen_ejecutivo: ''
 risk_flags:
-- assessment_note: 'Revisar definición y aplicabilidad al modelo bancario antes de
-    interpretarlo; fuente: https://stockanalysis.com/stocks/USB/statistics/.'
-  metric: current_ratio
-  observation: La fuente reporta 0 para TTM terminado el 2026-09-30.
+- metric: current_ratio
+  observation: La fuente reporta 0 al 2026-09-30, pero no se proporcionan activos
+    corrientes y pasivos corrientes para validar el cálculo; no se interpreta como
+    señal comparable para un banco.
+  source:
+    name: StockAnalysis
+    url: https://stockanalysis.com/stocks/USB/statistics/
   threshold: below 0.5
-- assessment_note: No se puede determinar si cruza el umbral configurado.
-  metric: dilution_yoy_pct
-  observation: 'No disponible: falta una serie comparable de acciones diluidas.'
+- metric: dilution_yoy_pct
+  observation: 'No evaluable: falta una serie comparable de acciones diluidas o acciones
+    en circulación.'
   threshold: above 10%
-- assessment_note: 'Revisar definición y aplicabilidad al modelo bancario antes de
-    interpretarlo; fuente: https://stockanalysis.com/stocks/USB/statistics/.'
-  metric: interest_coverage
-  observation: La fuente reporta 0 para TTM terminado el 2026-09-30.
+- metric: interest_coverage
+  observation: 'No evaluable: EBIT e interest expense no están disponibles; la fuente
+    informa interest coverage 0 al 2026-09-30, sin inputs para validarlo.'
+  source:
+    name: StockAnalysis
+    url: https://stockanalysis.com/stocks/USB/statistics/
   threshold: below 2.0x
-- assessment_note: 'El paquete no proporciona flujo mensual negativo para calcular
-    runway; fuente: https://stockanalysis.com/stocks/usb/financials/.'
-  metric: fcf_runway_months
-  observation: 'No aplica con los datos entregados: el FCF TTM reportado es positivo,
-    12938.0 al 2026-09-30.'
-  threshold: below 12 meses si FCF es negativo
-- assessment_note: 'No se puede determinar si cruza el umbral configurado; fuente:
-    https://stockanalysis.com/stocks/USB/statistics/.'
-  metric: net_debt_ebitda
-  observation: 'No disponible: EBITDA TTM reportado como n/a.'
+- metric: negative_fcf_runway_months
+  observation: 'No aplicable a los datos reportados: FCF TTM es positivo al 2026-09-30;
+    la métrica no es un indicador validado de runway bancario.'
+  threshold: below 12 months
+- metric: net_debt_ebitda
+  observation: 'No evaluable: EBITDA no está disponible al 2026-09-30 y el cálculo
+    configurado no se puede validar.'
   threshold: above 4.0x
-- assessment_note: El número puntual de acciones no permite calcular una tasa compuesta
-    de tres años.
-  metric: share_count_cagr_3y_pct
-  observation: 'No disponible: no hay serie histórica de acciones comparable.'
+- metric: share_count_cagr_3y_pct
+  observation: 'No evaluable: no se proporciona historial de acciones para tres años.'
   threshold: above 5%
 scenario_analysis:
-  as_of_date: '2026-11-20'
+  as_of_date: '2026-12-02'
   currency: USD
-  horizon_date: '2027-11-20'
+  horizon_date: '2027-12-02'
   scenarios:
   - falsifiers:
-    - Una actualización verificable del rango de consenso que deje de incluir USD
-      65.
+    - Resultados financieros posteriores que demuestren continuidad de crecimiento
+      y mejoren la evidencia sobre rentabilidad y capital.
     id: BEAR
     key_assumptions:
-    - Se usa el extremo bajo del rango de consenso observado como ancla de escenario,
-      no como pronóstico propio.
-    - No se dispone de supuestos verificables sobre crecimiento, márgenes, crédito
-      o capital que permitan explicar la ancla.
-    rationale: 'Ancla observada: extremo bajo del rango de objetivos de analistas
-      al 2026-11-20, no valoración intrínseca propia. El paquete no aporta supuestos
-      de negocio suficientes para atribuir ese extremo a un resultado operativo específico.'
+    - El objetivo de USD 65 es el extremo bajo reportado para USB al 2026-12-02.
+    - La evidencia financiera disponible no demuestra que el crecimiento TTM sea sostenible.
+    - El precio es un resultado de escenario anclado al consenso observado, no un
+      resultado garantizado.
+    rationale: Ancla inferior del rango de objetivos de analistas observado, no valoración
+      intrínseca. Es el extremo adverso de ese rango si la mejora de ingresos y beneficio
+      TTM no continúa o la generación de caja resulta volátil.
     sources:
-    - as_of_date: '2026-11-20'
-      name: stockanalysis
+    - as_of_date: '2026-12-02'
+      name: StockAnalysis, consenso de objetivos de analistas
       url: https://stockanalysis.com/stocks/usb/forecast/
-    target_price: 65
+    - as_of_date: '2026-09-30'
+      name: StockAnalysis, estados financieros
+      url: https://stockanalysis.com/stocks/usb/financials/
+    target_price: 65.0
   - falsifiers:
-    - Una actualización verificable del rango de consenso que deje de incluir USD
-      75.
+    - Una reversión del crecimiento de ingresos o beneficio neto, o evidencia de deterioro
+      de crédito, capital o rentabilidad.
     id: BULL
     key_assumptions:
-    - Se usa el extremo alto del rango de consenso observado como ancla de escenario,
-      no como pronóstico propio.
-    - No se dispone de supuestos verificables sobre crecimiento, márgenes, crédito
-      o capital que permitan explicar la ancla.
-    rationale: 'Ancla observada: extremo alto del rango de objetivos de analistas
-      al 2026-11-20, no valoración intrínseca propia. El paquete no aporta supuestos
-      de negocio suficientes para atribuir ese extremo a un resultado operativo específico.'
+    - El objetivo de USD 75 es el extremo alto reportado para USB al 2026-12-02.
+    - El avance TTM de ingresos y beneficio neto frente a FY2025 se mantiene, supuesto
+      aún no validado por períodos posteriores.
+    - El precio es un resultado de escenario anclado al consenso observado, no un
+      resultado garantizado.
+    rationale: Ancla superior del rango de objetivos de analistas observado, no valoración
+      intrínseca. Representa el extremo favorable del mismo rango si se sostiene el
+      crecimiento TTM de ingresos y beneficio neto; el paquete no permite afirmar
+      que ese resultado se materialice.
     sources:
-    - as_of_date: '2026-11-20'
-      name: stockanalysis
+    - as_of_date: '2026-12-02'
+      name: StockAnalysis, consenso de objetivos de analistas
       url: https://stockanalysis.com/stocks/usb/forecast/
-    target_price: 75
+    - as_of_date: '2026-09-30'
+      name: StockAnalysis, estados financieros
+      url: https://stockanalysis.com/stocks/usb/financials/
+    target_price: 75.0
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 56
+score_general: 58
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-11-20T20:34:57.555899-03:00'
+  calculado_at: '2026-12-02T13:17:08.012298-03:00'
   fuentes:
     stockanalysis: 68.8
     yfinance: 68.79545
@@ -525,27 +936,25 @@ target_consensus:
   n_fuentes: 2
   promedio: 68.8
   source_references:
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-11-20T20:34:57.555899-03:00'
-    observed_date: '2026-11-20'
+    observed_at: '2026-12-02T13:17:08.012298-03:00'
+    observed_date: '2026-12-02'
     target_price: 68.8
     url: https://stockanalysis.com/stocks/usb/forecast/
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: yfinance
-    observed_at: '2026-11-20T20:34:57.555899-03:00'
-    observed_date: '2026-11-20'
+    observed_at: '2026-12-02T13:17:08.012298-03:00'
+    observed_date: '2026-12-02'
     target_price: 68.79545
     url: https://finance.yahoo.com/quote/USB/
   target_high: 75.0
   target_low: 65.0
-tesis_inversion: U.S. Bancorp es un holding de servicios financieros con operaciones
-  descritas en banca de consumo, pagos, banca comercial e institucional, gestión patrimonial
-  y soporte corporativo. Los datos disponibles muestran crecimiento de ingresos y
-  beneficio neto entre FY 2023 y TTM al 2026-09-30, pero no bastan para evaluar la
-  persistencia del crecimiento, la reinversión, los retornos sobre capital, la penetración
-  del mercado direccionable ni la sostenibilidad de una ventaja competitiva. La tesis
-  queda pendiente de validar con información de negocio, capital regulatorio, calidad
-  de activos y asignación de capital.
+tesis_inversion: La tesis a investigar es si U.S. Bancorp puede sostener crecimiento
+  de ingresos y beneficio mediante sus negocios bancarios, de pagos y servicios financieros,
+  manteniendo retornos adecuados sobre el capital. La evidencia disponible confirma
+  mejora TTM frente a FY2025 en ingresos y beneficio neto, pero la volatilidad del
+  FCF y la falta de datos de retornos sobre capital, capital regulatorio, penetración
+  y asignación de capital impiden validar la tesis.
 ticker: USB
 version: '3.0'
