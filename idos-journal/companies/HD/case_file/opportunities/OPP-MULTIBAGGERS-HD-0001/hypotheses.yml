@@ -1,142 +1,187 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Las ventas comparables de HD en EE. UU. para el ejercicio fiscal 2027
-      crecen menos de 1,0%.
+  - condition: Los ingresos TTM reportados a la fecha objetivo son inferiores a USD
+      176.36 mil millones.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía informa una caída interanual de ventas comparables en EE.
-      UU. para el ejercicio fiscal 2027.
+  - condition: Las ventas comparables acumuladas de los últimos cuatro trimestres
+      son negativas.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Las ventas comparables de HD en EE. UU. para el ejercicio fiscal 2027 crecen menos
-    de 1,0%.
-  - La compañía informa una caída interanual de ventas comparables en EE. UU. para
-    el ejercicio fiscal 2027.
+  - Los ingresos TTM reportados a la fecha objetivo son inferiores a USD 176.36 mil
+    millones.
+  - Las ventas comparables acumuladas de los últimos cuatro trimestres son negativas.
   horizon: medio
   id: H1-OPP-MULTIBAGGERS-HD-0001
   opportunity_id: OPP-MULTIBAGGERS-HD-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-01'
-    expected: 1.0
+    deadline: '2027-12-02'
+    expected: 176.36
     met: null
-    metric: Crecimiento de ventas comparables en EE. UU. en el ejercicio fiscal 2027
-    prediction: Las ventas comparables de HD en EE. UU. para el ejercicio fiscal 2027
-      aumentarán al menos 1,0% frente al ejercicio fiscal anterior, según los resultados
-      anuales publicados por la compañía.
-    unit: '% interanual como mínimo'
+    metric: Ingresos TTM
+    prediction: Para el 2027-12-02, los ingresos TTM reportados habrán aumentado al
+      menos 3.0% frente a USD 171.22 mil millones, hasta al menos USD 176.36 mil millones.
+    unit: USD mil millones
   priority: important
   probability: 0.5
-  rationale: La actividad de mejoras para el hogar y los servicios de instalación
-    pueden sostener la demanda y el gasto por cliente. Sin embargo, la información
-    disponible no demuestra que esos factores vayan a acelerar el crecimiento; la
-    hipótesis se limita a un umbral verificable de crecimiento positivo.
-  review_trigger: Dejar de creerla si el informe anual o los resultados del cuarto
-    trimestre del ejercicio fiscal 2027 muestran crecimiento de ventas comparables
-    en EE. UU. inferior a 1,0%.
+  rationale: La compañía parte de ingresos TTM de USD 171.22 mil millones al 2026-11-01.
+    Una mejora de la actividad de reformas y reparaciones, junto con la disponibilidad
+    de productos y servicios en tienda y en línea, podría impulsar ventas; sin embargo,
+    la información disponible no permite confirmar el tamaño del mercado direccionable
+    ni la penetración de Home Depot.
+  review_trigger: Dejar de creerla si los ingresos TTM reportados en dos trimestres
+    consecutivos posteriores al 2026-12-02 quedan por debajo del nivel de los doce
+    meses anteriores, o si al 2027-12-02 no alcanzan USD 176.36 mil millones.
   secondary_hypotheses: []
-  statement: HD registrará crecimiento positivo de ventas comparables en EE. UU. durante
-    el ejercicio fiscal 2027.
+  statement: La escala de Home Depot y su oferta para clientes profesionales y particulares
+    permitirán una recuperación moderada de la demanda, con crecimiento de ingresos
+    superior al crecimiento nominal de bajo dígito.
   status: ACTIVE
   ticker: HD
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El margen bruto TTM para el período terminado el 2027-10-31 es inferior
-      a 32,9%.
+  - condition: El margen bruto TTM reportado a la fecha objetivo es inferior a 32.8%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El margen bruto TTM cae por debajo de 32,61% en dos publicaciones trimestrales
-      consecutivas antes de la fecha objetivo.
+  - condition: El margen bruto reportado disminuye en dos trimestres consecutivos
+      posteriores al 2026-12-02.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen bruto TTM para el período terminado el 2027-10-31 es inferior a 32,9%.
-  - El margen bruto TTM cae por debajo de 32,61% en dos publicaciones trimestrales
-    consecutivas antes de la fecha objetivo.
+  - El margen bruto TTM reportado a la fecha objetivo es inferior a 32.8%.
+  - El margen bruto reportado disminuye en dos trimestres consecutivos posteriores
+    al 2026-12-02.
   horizon: medio
   id: H2-OPP-MULTIBAGGERS-HD-0001
   opportunity_id: OPP-MULTIBAGGERS-HD-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-15'
-    expected: 32.9
+    deadline: '2027-12-02'
+    expected: 32.8
     met: null
     metric: Margen bruto TTM
-    prediction: El margen bruto TTM de HD será de al menos 32,9% para el período de
-      doce meses terminado el 2027-10-31, según datos financieros publicados posteriormente.
-    unit: '% mínimo'
+    prediction: Para el 2027-12-02, el margen bruto TTM será de al menos 32.8%, una
+      mejora mínima de 0.19 puntos porcentuales frente al dato de 2026-11-01.
+    unit: '%'
   priority: important
   probability: 0.5
-  rationale: Un margen bruto superior sería compatible con una mejora de la mezcla
-    de ventas, los costos de producto o la ejecución comercial. La evidencia disponible
-    también muestra un descenso respecto de FY 2023 y variabilidad financiera, por
-    lo que no permite asumir que la recuperación ocurrirá; la hipótesis exige una
-    mejora cuantificada.
-  review_trigger: Dejar de creerla si la publicación de resultados correspondiente
-    al período terminado el 2027-10-31 informa un margen bruto TTM inferior a 32,9%,
-    o si dos publicaciones trimestrales consecutivas muestran un margen TTM inferior
-    a 32,61%.
+  rationale: El margen bruto TTM fue 32.61% al 2026-11-01, por debajo del 33.32% reportado
+    para FY 2026. La escala de compras y distribución podría ayudar a contener costos,
+    aunque la mezcla de productos, los descuentos y los costos logísticos pueden contrarrestar
+    ese efecto.
+  review_trigger: Dejar de creerla si un informe trimestral posterior al 2026-12-02
+    muestra un margen bruto inferior a 32.3%, o si no se alcanza el umbral de 32.8%
+    al 2027-12-02.
   secondary_hypotheses:
   - H1-OPP-MULTIBAGGERS-HD-0001
-  statement: El margen bruto TTM de HD mejorará frente al 32,61% reportado al 2026-11-01.
+  statement: Home Depot estabilizará su margen bruto y evitará que la presión observada
+    en el TTM se convierta en una erosión sostenida.
   status: ACTIVE
   ticker: HD
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total de HD desde el 2026-12-01 hasta el 2028-12-01
-      es igual o superior al del S&P 500.
+  - condition: El FCF TTM reportado a la fecha objetivo es inferior a USD 14.5 mil
+      millones.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La diferencia entre el rendimiento total de HD y el del S&P 500 es
-      superior a -5 puntos porcentuales al cierre del período.
+  - condition: El FCF acumulado de los últimos cuatro trimestres cae por debajo de
+      USD 13.5 mil millones en cualquier informe antes de la fecha objetivo y no se
+      recupera en el siguiente.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total de HD desde el 2026-12-01 hasta el 2028-12-01 es igual o
-    superior al del S&P 500.
-  - La diferencia entre el rendimiento total de HD y el del S&P 500 es superior a
-    -5 puntos porcentuales al cierre del período.
-  horizon: largo
+  - El FCF TTM reportado a la fecha objetivo es inferior a USD 14.5 mil millones.
+  - El FCF acumulado de los últimos cuatro trimestres cae por debajo de USD 13.5 mil
+    millones en cualquier informe antes de la fecha objetivo y no se recupera en el
+    siguiente.
+  horizon: medio
   id: H3-OPP-MULTIBAGGERS-HD-0001
   opportunity_id: OPP-MULTIBAGGERS-HD-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-12-01'
-    expected: -5.0
+    deadline: '2027-12-02'
+    expected: 14.5
     met: null
-    metric: Rendimiento total de HD menos rendimiento total del S&P 500
-    prediction: Desde el cierre del 2026-12-01 hasta el cierre del 2028-12-01, el
-      rendimiento total de HD, incluidos dividendos reinvertidos, será al menos 5
-      puntos porcentuales inferior al rendimiento total del S&P 500.
-    unit: puntos porcentuales como máximo
-  priority: informational
+    metric: FCF TTM
+    prediction: Para el 2027-12-02, el FCF TTM será de al menos USD 14.5 mil millones.
+    unit: USD mil millones
+  priority: critical
   probability: 0.5
-  rationale: La información disponible acredita FCF TTM positivo, pero no demuestra
-    una ventaja competitiva sostenible, aceleración de beneficios ni que la valoración
-    de mercado sea atractiva. Por ello, la hipótesis plantea que, sin evidencia de
-    una mejora operativa y financiera suficiente, HD no superará al índice de referencia;
-    es una predicción de rendimiento, no una afirmación de sobrevaloración demostrada.
-  review_trigger: Dejar de creerla si, en cualquier cierre mensual desde el 2027-12-01,
-    HD supera al S&P 500 en rendimiento total acumulado desde el 2026-12-01 por al
-    menos 5 puntos porcentuales; evaluar definitivamente el 2028-12-01.
+  rationale: El FCF TTM fue de USD 15.11 mil millones al 2026-11-01. La escala del
+    negocio puede favorecer la conversión de resultados en caja, pero la evidencia
+    disponible no valida la reinversión incremental, el capital de trabajo futuro
+    ni los retornos sobre capital.
+  review_trigger: Dejar de creerla si el FCF TTM cae por debajo de USD 13.5 mil millones
+    en dos informes trimestrales consecutivos, o si es inferior a USD 14.5 mil millones
+    al 2027-12-02.
   secondary_hypotheses:
   - H1-OPP-MULTIBAGGERS-HD-0001
   - H2-OPP-MULTIBAGGERS-HD-0001
-  statement: HD obtendrá un rendimiento total inferior al del S&P 500 durante el período
-    de dos años que termina el 2028-12-01.
+  statement: Home Depot mantendrá una generación de flujo de caja libre cercana o
+    superior a su nivel TTM observado, incluso si la recuperación de ventas es moderada.
+  status: ACTIVE
+  ticker: HD
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La diferencia entre el rendimiento total de HD y el de XLY durante
+      el período es inferior a 5 puntos porcentuales.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: HD registra un rendimiento total inferior al de XLY durante el período.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La diferencia entre el rendimiento total de HD y el de XLY durante el período
+    es inferior a 5 puntos porcentuales.
+  - HD registra un rendimiento total inferior al de XLY durante el período.
+  horizon: medio
+  id: H4-OPP-MULTIBAGGERS-HD-0001
+  opportunity_id: OPP-MULTIBAGGERS-HD-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-02'
+    expected: 5.0
+    met: null
+    metric: Rendimiento total relativo de HD frente a XLY
+    prediction: Entre el 2026-12-02 y el 2027-12-02, el rendimiento total de HD, incluidos
+      dividendos, superará en al menos 5 puntos porcentuales el rendimiento total
+      de XLY, medido en dólares y con dividendos reinvertidos.
+    unit: puntos porcentuales
+  priority: informational
+  probability: 0.5
+  rationale: Una recuperación de ventas junto con márgenes estables y FCF elevado
+    podría mejorar la percepción del mercado sobre la resiliencia del negocio. No
+    se dispone aquí de valoración actual ni de evidencia suficiente para afirmar que
+    la cotización incorpore o no esa recuperación; por ello, la predicción se plantea
+    como rendimiento relativo observable, no como una conclusión sobre valor intrínseco.
+  review_trigger: Dejar de creerla si, en cualquier cierre mensual posterior al 2026-12-02,
+    HD acumula una desventaja de 10 puntos porcentuales o más frente a XLY y esa desventaja
+    persiste durante dos cierres mensuales consecutivos; evaluación final el 2027-12-02.
+  secondary_hypotheses:
+  - H1-OPP-MULTIBAGGERS-HD-0001
+  - H2-OPP-MULTIBAGGERS-HD-0001
+  - H3-OPP-MULTIBAGGERS-HD-0001
+  statement: La acción de Home Depot superará el rendimiento total del ETF de consumo
+    discrecional estadounidense durante los doce meses posteriores al corte, si la
+    mejora operativa y la generación de caja se sostienen.
   status: ACTIVE
   ticker: HD
   version: 1

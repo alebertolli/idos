@@ -1,147 +1,6 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El margen bruto TTM reportado a la fecha objetivo es inferior al valor
-      TTM reportado a la fecha de corte.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La comparación no puede realizarse con una definición contable consistente
-      y la empresa no proporciona una conciliación suficiente.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El margen bruto TTM reportado a la fecha objetivo es inferior al valor TTM reportado
-    a la fecha de corte.
-  - La comparación no puede realizarse con una definición contable consistente y la
-    empresa no proporciona una conciliación suficiente.
-  horizon: medio
-  id: H1-OPP-MB-GGB
-  opportunity_id: OPP-MB-GGB
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-11-20'
-    expected: 0.0
-    met: null
-    metric: Variación del margen bruto TTM frente al margen bruto TTM reportado a
-      2026-11-20
-    prediction: En la información financiera publicada hasta 2027-11-20, el margen
-      bruto de los últimos doce meses será igual o superior al margen bruto TTM reportado
-      a 2026-11-20, calculado con la misma definición contable.
-    unit: puntos porcentuales como mínimo
-  priority: important
-  probability: 0.5
-  rationale: La evidencia disponible indica que el margen bruto TTM mejoró frente
-    al FY 2025. Esa mejora ofrece una base para probar su persistencia, aunque no
-    se conocen sus causas ni el aporte de cada segmento y el acero está expuesto a
-    condiciones cíclicas.
-  review_trigger: Dejar de creerla si un informe financiero publicado antes o en 2027-11-20
-    muestra que el margen bruto TTM cayó por debajo de la base del 2026-11-20.
-  secondary_hypotheses: []
-  statement: Gerdau mantendrá durante los próximos doce meses un margen bruto TTM
-    no inferior al registrado en la fecha de corte.
-  status: ACTIVE
-  ticker: GGB
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El FCF TTM reportado o recalculado con una definición consistente es
-      negativo en la fecha objetivo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La empresa deja de divulgar los componentes necesarios para calcular
-      el FCF y no es posible verificar que sea no negativo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El FCF TTM reportado o recalculado con una definición consistente es negativo
-    en la fecha objetivo.
-  - La empresa deja de divulgar los componentes necesarios para calcular el FCF y
-    no es posible verificar que sea no negativo.
-  horizon: medio
-  id: H2-OPP-MB-GGB
-  opportunity_id: OPP-MB-GGB
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-11-20'
-    expected: 0.0
-    met: null
-    metric: FCF TTM
-    prediction: El FCF acumulado de los últimos doce meses, calculado con la misma
-      definición utilizada en la información financiera disponible a 2026-11-20, será
-      igual o superior a cero en la información publicada hasta 2027-11-20.
-    unit: USD millones o moneda de reporte, igual o superior a cero
-  priority: critical
-  probability: 0.5
-  rationale: El FCF TTM disponible a la fecha de corte es positivo. La hipótesis prueba
-    si esa generación de caja puede sostenerse pese a la ciclicidad del acero y a
-    posibles cambios en inversión, capital de trabajo y resultados operativos.
-  review_trigger: Dejar de creerla si un informe publicado antes o en 2027-11-20 muestra
-    FCF TTM negativo; si los datos necesarios no están disponibles a esa fecha, clasificar
-    la hipótesis como no verificable.
-  secondary_hypotheses:
-  - H1-OPP-MB-GGB
-  statement: Gerdau conservará una generación de flujo de caja libre (FCF) TTM no
-    negativa durante los próximos doce meses.
-  status: ACTIVE
-  ticker: GGB
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: La razón deuda neta/EBITDA ajustado supera 2,5 veces en el período
-      reportado a la fecha objetivo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Un cambio de definición impide comparar el indicador y Gerdau no publica
-      una conciliación que permita recalcularlo consistentemente.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - La razón deuda neta/EBITDA ajustado supera 2,5 veces en el período reportado a
-    la fecha objetivo.
-  - Un cambio de definición impide comparar el indicador y Gerdau no publica una conciliación
-    que permita recalcularlo consistentemente.
-  horizon: medio
-  id: H3-OPP-MB-GGB
-  opportunity_id: OPP-MB-GGB
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-11-20'
-    expected: 2.5
-    met: null
-    metric: Deuda neta/EBITDA ajustado
-    prediction: La razón deuda neta/EBITDA ajustado reportada para el período de doce
-      meses terminado a más tardar el 2027-11-20 será igual o inferior a 2,5 veces.
-      La deuda neta y el EBITDA se calcularán según las definiciones divulgadas por
-      Gerdau, usando una metodología consistente.
-    unit: veces como máximo
-  priority: important
-  probability: 0.5
-  rationale: La tesis requiere que la generación de caja y los márgenes se sostengan
-    sin deteriorar materialmente la flexibilidad financiera. El contexto no proporciona
-    una razón de apalancamiento ni un umbral de la empresa; por ello, 2,5 veces se
-    plantea como umbral explícito de esta hipótesis, no como dato observado ni guía
-    corporativa.
-  review_trigger: Dejar de creerla si un informe publicado antes o en 2027-11-20 muestra
-    deuda neta/EBITDA ajustado superior a 2,5 veces; revisar el umbral solo si la
-    empresa presenta una definición distinta con conciliación verificable.
-  secondary_hypotheses:
-  - H2-OPP-MB-GGB
-  statement: Gerdau mantendrá una carga de deuda compatible con una estructura financiera
-    manejable, medida por deuda neta sobre EBITDA ajustado.
-  status: ACTIVE
-  ticker: GGB
-  version: 1
-- confidence: 0.0
-  falsification:
   - condition: El rendimiento total de GGB menos el rendimiento total de SLX es inferior
       a 5 puntos porcentuales en el período definido.
     metric: ''
@@ -187,6 +46,145 @@ hypotheses:
   - H2-OPP-MB-GGB
   statement: El rendimiento total de la acción ADR de Gerdau superará al del índice
     NYSE Arca Steel Index (SLX) durante los doce meses posteriores a la fecha de corte.
+  status: ACTIVE
+  ticker: GGB
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El margen bruto TTM reportado al 2027-12-31 es inferior a 16,5%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El margen bruto TTM cae por debajo de 14,69% en dos publicaciones trimestrales
+      consecutivas antes de la fecha objetivo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El margen bruto TTM reportado al 2027-12-31 es inferior a 16,5%.
+  - El margen bruto TTM cae por debajo de 14,69% en dos publicaciones trimestrales
+    consecutivas antes de la fecha objetivo.
+  horizon: medio
+  id: H1-OPP-MB-GGB
+  opportunity_id: OPP-MB-GGB
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-31'
+    expected: 16.5
+    met: null
+    metric: Margen bruto TTM reportado
+    prediction: El margen bruto TTM reportado será igual o superior a 16,5% al 2027-12-31.
+    unit: '%'
+  priority: critical
+  probability: 0.5
+  rationale: El margen bruto reportado fue de 22,75% en FY2022 y de 14,69% al 2026-09-30.
+    Si la recuperación reciente indicada en el contexto refleja una mejora operativa
+    persistente y no solo fluctuaciones temporales, debería elevar el margen en los
+    próximos trimestres. La variabilidad histórica impide asumir que la mejora será
+    lineal o que alcanzará el nivel de 2022.
+  review_trigger: Dejar de creerla si el margen bruto TTM es inferior a 14,69% en
+    dos informes trimestrales consecutivos, o si el dato publicado para 2027-12-31
+    queda por debajo de 16,5%.
+  secondary_hypotheses: []
+  statement: Gerdau recuperará parcialmente su margen bruto TTM, aunque no volverá
+    en este horizonte al nivel de FY2022.
+  status: ACTIVE
+  ticker: GGB
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El FCF acumulado en los doce meses terminados el 2027-12-31 es inferior
+      a US$500 millones.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El FCF TTM es negativo en dos publicaciones trimestrales consecutivas
+      antes de la fecha objetivo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El FCF acumulado en los doce meses terminados el 2027-12-31 es inferior a US$500
+    millones.
+  - El FCF TTM es negativo en dos publicaciones trimestrales consecutivas antes de
+    la fecha objetivo.
+  horizon: medio
+  id: H2-OPP-MB-GGB
+  opportunity_id: OPP-MB-GGB
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-31'
+    expected: 500.0
+    met: null
+    metric: FCF TTM
+    prediction: El FCF acumulado en los doce meses terminados el 2027-12-31 será de
+      al menos US$500 millones, calculado como flujo de caja operativo menos inversiones
+      en propiedades, planta y equipo.
+    unit: millones de US$
+  priority: critical
+  probability: 0.5
+  rationale: El contexto señala una recuperación reciente del FCF, pero no aporta
+    cifras que permitan establecer su magnitud o persistencia. Una mejora sostenida
+    del margen puede favorecer la generación de caja; sin embargo, la inversión en
+    capital de trabajo y el gasto de capital podrían contrarrestarla. Por ello, la
+    hipótesis exige FCF positivo y no presupone una capacidad de reinversión superior.
+  review_trigger: Dejar de creerla si el FCF TTM es negativo en dos informes trimestrales
+    consecutivos, o si el FCF calculado para los doce meses terminados el 2027-12-31
+    es inferior a US$500 millones.
+  secondary_hypotheses:
+  - H1-OPP-MB-GGB
+  statement: Gerdau mantendrá una generación positiva de flujo de caja libre durante
+    los doce meses terminados el 2027-12-31.
+  status: ACTIVE
+  ticker: GGB
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La diferencia entre el rendimiento total de GGB y el de XME durante
+      el periodo es inferior a 8 puntos porcentuales.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: GGB obtiene un rendimiento total inferior al de XME durante el periodo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La diferencia entre el rendimiento total de GGB y el de XME durante el periodo
+    es inferior a 8 puntos porcentuales.
+  - GGB obtiene un rendimiento total inferior al de XME durante el periodo.
+  horizon: medio
+  id: H3-OPP-MB-GGB
+  opportunity_id: OPP-MB-GGB
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-02'
+    expected: 8.0
+    met: null
+    metric: Rendimiento total de GGB menos rendimiento total de XME
+    prediction: Entre el cierre del 2026-12-02 y el cierre del 2027-12-02, el rendimiento
+      total de GGB, con dividendos reinvertidos, superará en al menos 8 puntos porcentuales
+      el rendimiento total del ETF SPDR S&P Metals and Mining (XME).
+    unit: puntos porcentuales
+  priority: important
+  probability: 0.5
+  rationale: 'Si se sostienen la recuperación del margen bruto y la generación positiva
+    de FCF, el mercado podría reconocer una mejora en la capacidad de generación de
+    caja. Esta hipótesis es de desempeño relativo, no una estimación de valor intrínseco:
+    la cotización y el consenso disponibles son contexto y no prueban que la acción
+    esté infravalorada.'
+  review_trigger: Dejar de creerla si, al cierre del 2027-12-02, la diferencia de
+    rendimiento total entre GGB y XME es inferior a 8 puntos porcentuales; no esperar
+    esa fecha si GGB acumula un rendimiento total al menos 10 puntos porcentuales
+    inferior al de XME en una revisión trimestral.
+  secondary_hypotheses:
+  - H1-OPP-MB-GGB
+  - H2-OPP-MB-GGB
+  statement: La acción GGB tendrá un rendimiento total superior al de un referente
+    de productores de materiales en los doce meses posteriores a la fecha de corte.
   status: ACTIVE
   ticker: GGB
   version: 1

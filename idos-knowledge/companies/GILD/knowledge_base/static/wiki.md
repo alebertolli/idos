@@ -1,155 +1,176 @@
 # GILD — Gilead Sciences, Inc.
 
-> **Estado de investigación:** incompleto. La información disponible describe el negocio y aporta algunas métricas financieras, pero no permite validar de forma suficiente las tendencias, estimar valor intrínseco ni concluir que exista un error de valoración.  
-> **Fecha de corte de la investigación:** 2026-11-21.  
-> **Compañías relacionadas:** [[ABBV]], [[ABT]], [[AMGN]], [[AZN]], [[BIIB]], [[BMY]], [[GSK]], [[JNJ]], [[LLY]].
+> **Estado de investigación:** incompleto. La información disponible respalda una descripción general del negocio y aporta algunas métricas financieras, pero no permite validar de forma independiente las perspectivas de crecimiento, la valoración intrínseca ni varios aspectos de gobierno corporativo. Se distinguen los datos reportados en los inputs de las inferencias y preguntas pendientes.
 
 ## 1. Visión General de la Compañía
 
-Gilead Sciences es una compañía biofarmacéutica integrada que descubre, desarrolla, fabrica y comercializa medicamentos para necesidades médicas no cubiertas. Su cadena de valor comprende investigación y descubrimiento, desarrollo preclínico y clínico, fabricación y control de calidad, aprobación regulatoria y comercialización.
+Gilead Sciences es una compañía biofarmacéutica integrada que descubre, desarrolla y comercializa medicamentos, con foco en necesidades médicas no cubiertas. Su cadena de valor abarca investigación y descubrimiento, desarrollo preclínico y clínico, aprobación regulatoria, fabricación y comercialización.
 
-El portafolio descrito incluye:
+Los productos identificados en la información disponible incluyen:
 
 - **VIH:** Biktarvy, Descovy, Genvoya, Odefsey, Sunlenca, Symtuza y Yeztugo.
-- **Hepatitis y enfermedades hepáticas:** Epclusa, Livdelzi y Vemlidy.
-- **Oncología y terapias celulares:** se mencionan como áreas de actividad, sin detalle cuantitativo de productos o contribución a ingresos en la información disponible.
+- **Hepatitis C, colangitis biliar primaria y hepatitis B:** Epclusa, Livdelzi y Vemlidy.
 
-Sus clientes y usuarios incluyen pacientes, profesionales sanitarios, hospitales y centros especializados, entre ellos centros que administran terapias celulares. No se aportaron datos suficientes para describir la distribución geográfica de ingresos o ventas.
+Sus clientes y canales incluyen pacientes y profesionales sanitarios, así como hospitales, clínicas, centros de tratamiento y farmacias. La información proporcionada no especifica el desglose geográfico de ventas ni la contribución de cada producto o indicación.
+
+**Sector y contexto:** biofarmacéutico, intensivo en investigación y desarrollo, regulación y propiedad intelectual. Entre las compañías relacionadas del sector figuran [[ABBV]], [[AMGN]], [[AZN]], [[BIIB]], [[BMY]], [[GSK]], [[JNJ]] y [[LLY]].
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
 ### Drivers de ingresos
 
-Los principales factores de ingresos identificados son:
+Los ingresos dependen de la demanda, el precio y la participación de mercado de los medicamentos comercializados, así como de la capacidad de desarrollar y lanzar nuevos productos. Para evaluar estos factores por producto se requieren datos de ventas, penetración, cuota de mercado, duración de exclusividad y evolución por indicación y región; no están desglosados en los inputs.
 
-- Demanda, precio y mezcla de productos del portafolio, especialmente los tratamientos contra el VIH.
-- Adopción y expansión de indicaciones de productos oncológicos y terapias celulares.
-- Resultados clínicos, aprobaciones regulatorias, acceso al mercado y reembolso.
+La cartera de VIH es un eje visible del negocio según la lista de productos proporcionada. También se identifican productos para hepatitis y colangitis biliar primaria. La información disponible no cuantifica la dependencia de ingresos respecto de productos concretos.
 
-La contribución relativa de cada producto, segmento y mercado no está cuantificada en los materiales disponibles.
+### Moat y competencia
 
-### Ventajas competitivas y competencia
+El análisis AOIF caracteriza las ventajas competitivas potenciales como derivadas de:
 
-El análisis suministrado caracteriza la posición competitiva como líder y el moat como amplio. Las fuentes potenciales de ventaja mencionadas son propiedad intelectual, evidencia clínica, experiencia regulatoria, escala comercial y capacidades de fabricación. Esta caracterización debe considerarse provisional: no se acompañó de comparaciones cuantitativas frente a competidores ni de análisis de cuota de mercado.
+- Patentes y exclusividad de producto.
+- Evidencia clínica y diferenciación terapéutica.
+- Escala comercial y relaciones con sistemas sanitarios.
+- Experiencia en desarrollo y comercialización.
 
-La industria es intensiva en investigación, capital y regulación. La innovación clínica, la protección de patentes, el acceso al mercado y la competencia son factores relevantes para mantener la posición de los productos. Entre las compañías relacionadas del sector figuran [[ABBV]], [[AMGN]], [[AZN]], [[BMY]], [[GSK]], [[JNJ]] y [[LLY]].
+El mismo análisis califica la amplitud del moat como **amplia** y la posición competitiva como **líder**. Son valoraciones analíticas del input, no conclusiones verificadas aquí mediante datos de cuota, duración de patentes o comparaciones de eficacia. La industria compite mediante eficacia, seguridad, diferenciación clínica, propiedad intelectual y capacidad de innovación.
+
+Entre los comparables o compañías del sector que podrían ser relevantes para analizar competencia, I+D y riesgos de exclusividad están [[ABBV]], [[AMGN]], [[AZN]], [[BIIB]], [[BMY]], [[GSK]], [[JNJ]] y [[LLY]]. No se aportan comparaciones específicas de productos o cuotas entre estas compañías y Gilead.
 
 ## 3. Perfil Financiero
 
-| Métrica | Valor reportado | Período / fecha | Observación |
+### Métricas disponibles
+
+| Métrica | Valor reportado | Período / fecha | Fuente y limitaciones |
 |---|---:|---|---|
-| Margen bruto | 79,95% | TTM terminado el 2026-09-30 | Dato reportado por Stock Analysis; no demuestra por sí solo rentabilidad sostenible. |
-| Ingreso neto | Negativo | TTM terminado el 2026-09-30 | El material no aporta el importe. |
-| Efectivo e inversiones frente a deuda total | Deuda total superior | Período actual reportado al 2026-09-30 | No se aportan importes para evaluar magnitud o vencimientos. |
-| Ratio corriente | 1,38 | 2026-09-30 | El dato reportado no cruza el umbral de riesgo indicado en la fuente: inferior a 0,5. |
-| Crecimiento de ingresos | 6,54% | Período y metodología no especificados | Métrica proporcionada en AOIF; requiere verificación y contexto temporal. |
-| Margen operativo | 38,23% | Período y metodología no especificados | Métrica proporcionada en AOIF; no reconciliada con estados financieros fechados. |
-| ROIC | 36,82% | Período y metodología no especificados | Métrica proporcionada en AOIF; requiere validación de cálculo e inputs. |
-| EV/EBITDA | 15,33 | Fecha y metodología no especificadas | Referencia no suficiente para concluir si la acción está barata o cara. |
-| CAGR de ingresos a 3 años | No disponible | — | No se calculó: faltan referencias explícitas a los inputs de evidencia. |
-| Crecimiento de FCF | No disponible | — | No se calculó: falta un período TTM anterior comparable; TTM de septiembre de 2026 no es directamente comparable con FY 2025. |
-| Dilución interanual | No evaluable | — | Falta historial comparable de acciones diluidas. |
+| Ingresos | USD 30.988 millones | TTM al 30-sep-2026 | [StockAnalysis](https://stockanalysis.com/stocks/gild/financials/). No equivale a un ejercicio fiscal completo. |
+| Ingresos | USD 29.443 millones | FY 2025 | [StockAnalysis](https://stockanalysis.com/stocks/gild/financials/). |
+| Flujo de caja libre (FCF) | USD 13.780 millones | TTM al 30-sep-2026 | [StockAnalysis](https://stockanalysis.com/stocks/gild/financials/). |
+| FCF | USD 9.456 millones | FY 2025 | [StockAnalysis](https://stockanalysis.com/stocks/gild/financials/). |
+| Utilidad neta | Negativa | TTM al 30-sep-2026 | [StockAnalysis](https://stockanalysis.com/stocks/gild/financials/). El paquete no incluye el importe. |
+| Current ratio | 1,38x | 30-sep-2026 | [StockAnalysis](https://stockanalysis.com/stocks/GILD/statistics/). |
+| Cobertura de intereses | 0x | TTM al 30-sep-2026 | [StockAnalysis](https://stockanalysis.com/stocks/GILD/statistics/). El dato no viene acompañado de gasto por intereses ni explicación. |
+| Margen operativo | 38,23% | Período no especificado en el input | Métrica reportada por AOIF; faltan definición y referencia de origen. |
+| ROIC | 34,27% | Período no especificado en el input | Métrica reportada por AOIF; faltan definición y referencia de origen. |
+| Crecimiento de ingresos | 6,54% | Período no especificado en el input | Métrica reportada por AOIF; la base de comparación no está detallada. |
 
-**Lectura financiera:** el margen bruto reportado y la mención de flujo de caja libre positivo no bastan para caracterizar la generación de caja ni su conversión. El ingreso neto TTM negativo requiere contexto sobre partidas y períodos comparables. La deuda total superior al efectivo e inversiones merece seguimiento, pero los datos aportados no permiten evaluar vencimientos, costo de deuda o apalancamiento neto.
+Los valores TTM y FY 2025 corresponden a períodos distintos. Por ello, la diferencia entre ellos no debe interpretarse como crecimiento anual comparable. DDD considera no disponible el cálculo de CAGR de ingresos a tres años por falta de referencias explícitas a los inputs utilizados, y tampoco valida una tasa de crecimiento de FCF con períodos comparables.
 
-**Fuentes:** [Stock Analysis — estados financieros de GILD](https://stockanalysis.com/stocks/gild/financials/); [Stock Analysis — estadísticas de GILD](https://stockanalysis.com/stocks/GILD/statistics/). Las métricas de crecimiento, margen operativo, ROIC y EV/EBITDA provienen del resumen AOIF y no incluyen fecha, metodología ni fuente verificable.
+La utilidad neta TTM negativa impide interpretar el FCF/utilidad neta como una medida significativa para ese período, según DDD. AOIF también señala que no puede cuantificar la conversión de beneficio a FCF con la información disponible.
+
+### Estructura de capital y datos ausentes
+
+| Elemento | Estado |
+|---|---|
+| Current ratio | 1,38x reportado al 30-sep-2026. |
+| Deuda neta y vencimientos | No incluidos en los inputs. |
+| Variación interanual de acciones diluidas | No disponible; falta una serie de acciones para calcularla. |
+| Cobertura de intereses | 0x reportado, sin explicación suficiente para interpretarlo. |
+| ROIC y margen operativo | Reportados por AOIF, pero sin período, definiciones ni fuentes verificables en el material recibido. |
 
 ## 4. Management y Gobierno Corporativo
 
-La evaluación suministrada califica la calidad del equipo directivo como buena, la asignación de capital como neutral y el alineamiento de insiders como débil. Sin embargo, la justificación señala que no se aportaron métricas de desempeño directivo, información de remuneración ni datos de tenencia accionaria.
+El análisis AOIF califica la calidad del management como **regular**, la asignación de capital como **neutral** y la alineación de insiders como **débil**. El input no aporta criterios, series de remuneración ni evidencia detallada para comprobar esas evaluaciones.
 
-No hay información disponible sobre composición, independencia, experiencia o estructura de comités del consejo de administración. Por tanto, estas calificaciones no se consideran verificadas y no permiten una evaluación independiente del gobierno corporativo.
-
-**Agenda de verificación:** revisar desempeño operativo y financiero frente a objetivos, incentivos de largo plazo, participación accionaria de ejecutivos y directores, operaciones con partes relacionadas y composición del consejo.
+No se proporcionan nombres del equipo directivo, composición del consejo, estructura de incentivos, tenencia accionaria de insiders ni historial de decisiones de asignación de capital. Por tanto, no es posible emitir una conclusión independiente sobre liderazgo o gobierno corporativo.
 
 ## 5. Tesis de Inversión
 
-### Caso alcista — hipótesis por validar
+**Tesis pendiente de validación:** Gilead podría combinar una posición competitiva relevante en VIH con una cartera de medicamentos especializados y capacidades de desarrollo, lo que permitiría sostener una generación significativa de caja. Sin embargo, los inputs no bastan para confirmar la durabilidad del crecimiento ni la rentabilidad futura.
 
-- Gilead cuenta con una franquicia establecida en VIH y un portafolio que también incluye productos para hepatitis y enfermedades hepáticas.
-- La expansión de indicaciones y la adopción de productos de oncología y terapias celulares podrían aportar crecimiento adicional si se materializan clínica, regulatoria y comercialmente.
-- La experiencia en desarrollo, regulación, fabricación y comercialización podría favorecer la ejecución de programas y la llegada de productos al mercado.
-- AOIF reporta un margen operativo de 38,23% y un ROIC de 36,82%, pero ambos carecen de período, metodología y fuente en el material disponible; no deben usarse como evidencia concluyente hasta verificarlos.
+### Evidencia favorable disponible
 
-### Evidencia y límites
+- El análisis AOIF identifica productos comercializados en VIH y en hepatitis C, hepatitis B y colangitis biliar primaria.
+- AOIF caracteriza a Gilead como líder competitivo y atribuye posibles ventajas a la propiedad intelectual, la evidencia clínica, la escala comercial y la experiencia. Estas conclusiones requieren validación con datos de mercado y de producto.
+- StockAnalysis reporta ingresos TTM de USD 30.988 millones y FCF TTM de USD 13.780 millones al 30-sep-2026. Los períodos no son directamente comparables con los datos FY 2025. [StockAnalysis — estados financieros](https://stockanalysis.com/stocks/gild/financials/)
+- AOIF reporta margen operativo de 38,23% y ROIC de 34,27%, pero no especifica período, definición ni fuente primaria. Deben tratarse como indicadores pendientes de verificación.
 
-La descripción del portafolio y del modelo integrado respalda que Gilead tiene actividades en varias áreas terapéuticas. No obstante, la información no cuantifica crecimiento por producto, tamaño de mercado, penetración, duración comercial, retorno de la inversión en I+D o contribución de nuevos productos. Por ello, no permite confirmar que el portafolio vaya a crecer ni estimar el valor económico de su pipeline.
-
-La cotización observada fue de **USD 170,68 al 2026-10-30**. El paquete indica que el consenso de precio objetivo observado al 2026-11-21 fue USD 175, pero no proporciona la fuente completa ni su metodología. Cotización y consenso son referencias de mercado, no una estimación de valor intrínseco.
+La tesis de crecimiento rentable a medio plazo es una **hipótesis de investigación**, no una conclusión confirmada. Faltan proyecciones operativas, desglose de ingresos, datos de mercado y evidencia sobre la reinversión en I+D, desarrollo clínico, adquisiciones y capacidad productiva.
 
 ## 6. Riesgos y Contra-Tesis
 
 ### Riesgos principales
 
-| Riesgo | Evaluación reportada | Relevancia |
+| Riesgo | Evaluación incluida en AOIF | Consideración |
 |---|---|---|
-| Concentración en tratamientos contra el VIH | Impacto alto; probabilidad media | Una presión comercial, competitiva o de acceso en productos clave podría afectar materialmente ingresos y beneficios. |
-| Pérdida de exclusividad y competencia de genéricos | Impacto alto; probabilidad media | La expiración de patentes puede erosionar ventas y precios. No se aportó calendario de vencimientos. |
-| Riesgo clínico y regulatorio | Sin cuantificación | El éxito de programas de I+D y la aprobación de nuevas indicaciones no están garantizados. |
-| Ingreso neto TTM negativo | Reportado al 2026-09-30 | Sin desglose, no se puede determinar si responde a factores recurrentes o no recurrentes. |
-| Deuda superior a efectivo e inversiones | Reportado para el período actual al 2026-09-30 | Faltan importes, plazos y costo de financiación para estimar el riesgo financiero. |
-| Dependencia de crecimiento futuro no demostrado | Evidencia incompleta | No se aportan series comparables de ingresos, FCF ni resultados desglosados por producto. |
+| Pérdida de exclusividad y sustitución por genéricos, biosimilares o competidores | Impacto alto; probabilidad alta | Faltan fechas de expiración de patentes y exposición de ingresos por producto. |
+| Resultados clínicos desfavorables, retrasos o falta de aprobación | Impacto alto; probabilidad media | No se aporta un inventario de candidatos, hitos ni probabilidades de éxito. |
+| Debilidad de la utilidad neta TTM | Utilidad neta negativa reportada al 30-sep-2026 | El importe y los componentes que explican el resultado no están incluidos. [StockAnalysis](https://stockanalysis.com/stocks/gild/financials/) |
+| Cobertura de intereses reportada como 0x | Dato reportado al 30-sep-2026 | Requiere verificar cálculo, gastos financieros y contexto; no debe interpretarse sin esa información. [StockAnalysis](https://stockanalysis.com/stocks/GILD/statistics/) |
 
 ### Contra-tesis
 
-El portafolio existente y las ventajas competitivas descritas no bastan para demostrar crecimiento futuro, duración de las franquicias o retornos atractivos sobre investigación y desarrollo. El rango de objetivos de analistas y el avance de la cotización tampoco prueban que el mercado esté subestimando el crecimiento.
+La cartera comercial podría afrontar erosión por pérdida de exclusividad, competencia terapéutica o menor diferenciación. Además, el desarrollo de nuevos productos es incierto y exige inversión sostenida. Sin datos por producto, mercado y candidato clínico, no es posible establecer si los ingresos de los productos actuales pueden compensar eventuales caídas ni si los programas en desarrollo ofrecen una vía suficiente de reemplazo.
 
 ### Falsadores de la tesis
 
-- Información verificable que muestre deterioro persistente de ingresos, FCF o márgenes frente a períodos comparables.
-- Evidencia de pérdida de exclusividad, presión competitiva o fracaso clínico/regulatorio que afecte materialmente productos relevantes.
-- Datos que indiquen que el crecimiento de nuevos productos no compensa la erosión de productos establecidos.
+- Estados financieros comparables que muestren que el crecimiento de ingresos o FCF no se sostiene.
+- Datos de producto y mercado que contradigan la hipótesis de crecimiento sostenible o de ventaja competitiva.
+- Evidencia de que la pérdida de exclusividad o la competencia deteriora de forma material las ventas, márgenes o generación de caja.
+- Resultados clínicos, regulatorios o comerciales que reduzcan la capacidad de la cartera de desarrollo para compensar la erosión de productos existentes.
 
 ## 7. Catalizadores y Timeline
 
-No se proporcionaron fechas específicas para resultados, decisiones regulatorias, lecturas clínicas o vencimientos de patentes. El siguiente calendario es, por tanto, una agenda de seguimiento y no una predicción de eventos fechados.
+El material recibido no documenta catalizadores corporativos o regulatorios fechados con una fecha esperada de ocurrencia. Los datos financieros siguientes son observaciones ya reportadas, no eventos futuros confirmados.
 
-| Evento a monitorear | Fecha esperada | Impacto potencial | Evidencia / fuente |
-|---|---|---|---|
-| Próximas actualizaciones de resultados y guía financiera | Sin fecha aportada | Podrían aclarar ingresos, flujo de caja, rentabilidad y desempeño por producto. | [Stock Analysis — estados financieros](https://stockanalysis.com/stocks/gild/financials/) |
-| Datos clínicos o decisiones regulatorias de productos del portafolio | Sin fecha aportada | Podrían modificar las expectativas de crecimiento, riesgo y duración comercial. | No se aportó calendario ni fuente específica. |
-| Actualizaciones de ventas, adopción y expansión de indicaciones | Sin fecha aportada | Permitirían evaluar la contribución de VIH, enfermedades hepáticas, oncología y terapias celulares. | No se aportaron datos por producto. |
-| Información sobre patentes y competencia | Sin fecha aportada | Podría cambiar las expectativas de erosión de ventas y precios. | No se aportó calendario de exclusividades. |
+| Fecha | Evento / observación | Impacto potencial |
+|---|---|---|
+| 30-sep-2026 | Ingresos TTM de USD 30.988 millones y FCF TTM de USD 13.780 millones reportados por StockAnalysis. | Permiten actualizar la base financiera, pero requieren comparación con períodos equivalentes. [Fuente](https://stockanalysis.com/stocks/gild/financials/) |
+| 30-sep-2026 | Utilidad neta TTM negativa y cobertura de intereses de 0x reportadas. | Requieren análisis de componentes y metodología antes de extraer conclusiones sobre rentabilidad o solvencia. [Financieros](https://stockanalysis.com/stocks/gild/financials/) · [Estadísticas](https://stockanalysis.com/stocks/GILD/statistics/) |
+| Sin fecha proporcionada | Evolución de ventas, cuota de mercado y duración de exclusividad de los productos principales para VIH. | Podría confirmar o debilitar la tesis de durabilidad comercial. |
+| Sin fecha proporcionada | Avances clínicos y regulatorios de la cartera de oncología, terapias celulares y prevención del VIH. | Podrían modificar las perspectivas de crecimiento; el input no identifica hitos concretos. |
 
 ## 8. Marco de Valoración
 
-La valoración intrínseca **no puede estimarse con rigor** a partir de los datos disponibles. Faltan, entre otros elementos, estados financieros comparables y fechados, supuestos de crecimiento por producto, márgenes sostenibles, inversión de capital, flujo de caja libre normalizado, vencimientos de patentes y una evaluación cuantitativa del pipeline.
+### Enfoque apropiado
 
-### Metodología apropiada para investigación posterior
+Para una biofarmacéutica con productos comercializados y cartera clínica, un análisis de valoración debería combinar:
 
-- **DCF por escenarios:** apropiado si se obtienen previsiones sustentadas de ventas, márgenes, impuestos, inversión y FCF.
-- **Múltiplos comparables:** EV/EBITDA u otros múltiplos pueden servir como contraste, usando períodos y definiciones consistentes y compañías comparables. El EV/EBITDA de 15,33 reportado en AOIF no incluye fecha ni metodología y no es suficiente por sí solo.
-- **Análisis por producto o franquicia:** útil para separar productos maduros de oportunidades de crecimiento, incorporando expiración de patentes, competencia y riesgos clínicos.
+1. **Flujos de caja descontados**, con supuestos explícitos de ventas, márgenes, inversión y duración de exclusividad por producto.
+2. **Escenarios de cartera**, incorporando riesgos de desarrollo, aprobación y adopción comercial de candidatos clínicos.
+3. **Múltiplos comparables**, interpretados junto con crecimiento, rentabilidad, composición de cartera y riesgos de patentes.
 
-### Referencias de mercado y escenarios recibidos
+Los inputs no permiten estimar con rigor un valor intrínseco: AOIF señala la falta de precio y capitalización actuales, deuda neta, FCF comparable y proyecciones operativas suficientes.
 
-Al 2026-11-21, los escenarios suministrados usan anclas del rango de objetivos de analistas, no una valoración intrínseca propia:
+### Referencias de mercado y escenarios disponibles
 
-| Escenario | Precio objetivo | Interpretación indicada |
-|---|---:|---|
-| Bajista | USD 131 | Extremo adverso del rango observado de objetivos de analistas. |
-| Alcista | USD 200 | Extremo favorable del rango observado de objetivos de analistas. |
+- DDD registra una cotización observada de **USD 174,735 al 1-dic-2026** y un consenso medio de precio objetivo de **USD 175,92 al 2-dic-2026**. Son observaciones de mercado, no estimaciones de valor intrínseco.
+- El escenario bajista de DDD utiliza **USD 131** y el alcista **USD 200**, con horizonte al **2-dic-2027**. El propio input los ancla a los extremos del rango de consenso de analistas; no constituyen una valoración fundamental independiente.
+- DDD no valida un error de valoración y señala que faltan previsiones operativas y un método de valoración intrínseca.
+- AOIF reporta EV/EBITDA de **16,0x**, pero sin fuente, fecha de referencia o detalle de los componentes empleados. También reporta PER de 0 y FCF yield de 0; con la información disponible, estas cifras no permiten sostener una conclusión de valoración.
 
-La cotización observada de USD 170,68 corresponde al 2026-10-30. Las fechas de cotización y de referencia de escenarios no coinciden; tampoco se aportaron probabilidades ni supuestos financieros que permitan interpretar estas cifras como una valoración independiente. El margen de seguridad fue calificado como insuficiente en AOIF, pero la información suministrada no permite reproducir esa conclusión.
+### Sensibilidad y supuestos a investigar
+
+La valoración sería especialmente sensible a:
+
+- Crecimiento y duración de ventas de los productos principales.
+- Fechas de expiración de patentes y velocidad de erosión posterior.
+- Márgenes y gastos de I+D.
+- Probabilidad, calendario y tamaño comercial de los lanzamientos clínicos.
+- Conversión de beneficios en FCF y tasa de descuento.
+- Deuda neta, acciones diluidas y asignación de capital.
+
+No se aportan supuestos cuantificados para estas variables; por ello, no corresponde derivar un precio objetivo propio.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cuál es el crecimiento histórico y previsto por producto, franquicia, indicación y geografía?
-2. ¿Qué penetración y duración comercial tienen los productos principales, especialmente los tratamientos contra el VIH?
-3. ¿Cuál es el calendario de expiración de patentes, exclusividades regulatorias y posibles entradas de genéricos o biosimilares?
-4. ¿Qué activos clínicos y regulatorios componen el pipeline, cuáles son sus hitos y qué probabilidades de éxito justifican los supuestos de crecimiento?
-5. ¿Qué productos contribuyen a ingresos, margen bruto y flujo de caja, y cómo han cambiado esas contribuciones?
-6. ¿Cuál es el FCF normalizado y cómo se reconcilia con el ingreso neto, los gastos de capital y el flujo de caja operativo?
-7. ¿Cuál es el importe, costo, vencimiento y perfil de refinanciación de la deuda, y cómo se compara con efectivo e inversiones?
-8. ¿Qué base temporal y metodología sustentan las cifras de crecimiento de ingresos, margen operativo, ROIC y EV/EBITDA proporcionadas por AOIF?
-9. ¿Cuál es la remuneración ejecutiva, qué métricas condicionan los incentivos y cuál es la participación accionaria de insiders?
-10. ¿Cuál es la composición del consejo, su nivel de independencia y su experiencia relevante?
-11. ¿Cuál es la fuente, fecha, cobertura y metodología del consenso de precio objetivo citado al 2026-11-21?
-12. ¿Qué supuestos de crecimiento, márgenes, duración de patentes y descuento justificarían una valoración intrínseca y un margen de seguridad cuantificables?
+1. ¿Qué productos, indicaciones y regiones explican los ingresos actuales y su evolución?
+2. ¿Cuál es la cuota de mercado y la penetración de los productos de VIH y de otras áreas terapéuticas?
+3. ¿Qué porcentaje de ingresos y beneficios depende de cada producto y cuándo vence su exclusividad relevante?
+4. ¿Qué evidencia respalda las calificaciones de “líder” y “moat amplio” atribuidas por AOIF?
+5. ¿Cuál es la rentabilidad sobre capital invertido con definiciones, períodos y fuentes verificables?
+6. ¿Cómo se reconcilian la utilidad neta TTM negativa, el FCF TTM positivo y la cobertura de intereses reportada como 0x?
+7. ¿Cuál es la estructura de deuda, sus vencimientos y el nivel de deuda neta?
+8. ¿Qué proporción de recursos se reinvierte en I+D, desarrollo clínico, adquisiciones y capacidad productiva?
+9. ¿Qué candidatos clínicos y regulatorios tienen hitos fechados, y cuál es su relevancia económica potencial?
+10. ¿Cuál es la evolución de acciones diluidas y la política de remuneración e incentivos del management?
+11. ¿Qué datos justifican las evaluaciones AOIF de calidad del management, asignación de capital e incentivos de insiders?
+12. ¿Qué supuestos operativos sostienen el consenso de analistas y los escenarios de USD 131–200?
+
+**Agenda prioritaria:** obtener estados financieros comparables y reconciliados; desgloses de ventas por producto, región e indicación; calendario de exclusividad; información de deuda y acciones diluidas; y datos clínicos y regulatorios fechados.
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[ABBV|AbbVie Inc.]], [[ABT|Abbott Laboratories]], [[AMGN|Amgen Inc.]], [[AZN|AstraZeneca PLC]], [[BIIB|Biogen Inc.]], [[BMY|Bristol-Myers Squibb Company]], [[CAH|Cardinal Health, Inc.]], [[CVS|CVS Health Corporation]], [[DHR|Danaher Corporation]], [[GSK|GSK plc]], [[JNJ|Johnson & Johnson]], [[LLY|Eli Lilly and Company]], [[MDT|Medtronic plc]], [[MRK|Merck & Co., Inc.]], [[NVS|Novartis AG]], [[TMO|Thermo Fisher Scientific Inc.]], [[UNH|UnitedHealth Group Incorporated]], [[VRTX|Vertex Pharmaceuticals Incorporated]]
-- **Same Industry**: [[ABBV|AbbVie Inc.]], [[AMGN|Amgen Inc.]], [[AZN|AstraZeneca PLC]], [[BIIB|Biogen Inc.]], [[BMY|Bristol-Myers Squibb Company]], [[GSK|GSK plc]], [[JNJ|Johnson & Johnson]], [[LLY|Eli Lilly and Company]], [[MRK|Merck & Co., Inc.]], [[NVS|Novartis AG]]
+- **Same Sector**: [[ABBV|AbbVie Inc.]], [[ABT|Abbott Laboratories]], [[AMGN|Amgen Inc.]], [[AZN|AstraZeneca PLC]], [[BIIB|Biogen Inc.]], [[BMY|Bristol-Myers Squibb Company]], [[CAH|Cardinal Health, Inc.]], [[CVS|CVS Health Corporation]], [[DHR|Danaher Corporation]], [[GSK|GSK plc]], [[JNJ|Johnson & Johnson]], [[LLY|Eli Lilly and Company]], [[MDT|Medtronic plc]], [[MRK|Merck & Co., Inc.]], [[NVS|Novartis AG]], [[PFE|Pfizer Inc.]], [[PHG|Koninklijke Philips N.V.]], [[TMO|Thermo Fisher Scientific Inc.]], [[UNH|UnitedHealth Group Incorporated]], [[VRTX|Vertex Pharmaceuticals Incorporated]]
+- **Same Industry**: [[ABBV|AbbVie Inc.]], [[AMGN|Amgen Inc.]], [[AZN|AstraZeneca PLC]], [[BIIB|Biogen Inc.]], [[BMY|Bristol-Myers Squibb Company]], [[GSK|GSK plc]], [[JNJ|Johnson & Johnson]], [[LLY|Eli Lilly and Company]], [[MRK|Merck & Co., Inc.]], [[NVS|Novartis AG]], [[PFE|Pfizer Inc.]]

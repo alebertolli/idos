@@ -1,149 +1,118 @@
 ## 1. Visión General de la Compañía
 
-Gerdau S.A. ([[GGB]]) es un productor integrado de acero con operaciones en Brasil, Norteamérica y Sudamérica. Su cadena de valor comprende extracción de mineral de hierro en Brasil, abastecimiento de materias primas y energía, producción siderúrgica y procesamiento de productos de acero. Los productos mencionados en la investigación incluyen barras de refuerzo, barras y alambres, destinados, entre otros, a construcción, infraestructura y automoción.
+Gerdau S.A. ([[GGB]]) es un productor integrado de acero con operaciones en Brasil, Norteamérica y Sudamérica. Su cadena de valor incluye extracción de mineral de hierro en Brasil y transformación de materias primas en productos de acero. Entre los productos mencionados en la información disponible figuran barras de refuerzo y barras; entre los mercados de clientes se señalan agricultura y automoción. No se aportan datos desglosados de ingresos por producto, geografía o cliente.
 
-La compañía opera en una industria cíclica, sensible a la actividad económica, la construcción, la inversión industrial y los precios de los insumos. Por exposición a materias primas y minería, comparte algunos riesgos sectoriales con compañías como [[BHP]], [[FCX]] y [[AEM]]; la relación no implica que tengan modelos de negocio equivalentes.
-
-**Estado de la evaluación:** investigación requerida. Los datos disponibles permiten describir algunos indicadores financieros y riesgos, pero no bastan para determinar una valoración intrínseca ni para cerrar una tesis de inversión.
+La compañía opera en una industria intensiva en capital y cíclica, expuesta a los precios del acero y de sus insumos, así como a la demanda de construcción e industria. Entre las compañías vinculadas al sector o a riesgos industriales similares figuran [[NUE]], [[BHP]], [[FCX]], [[SCCO]], [[AEM]] y [[B]]; la información disponible no establece que todas sean competidores directos de Gerdau.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-### Drivers de ingresos
+**Drivers de ingresos y rentabilidad**
 
-Los principales drivers a investigar son:
+- Producción y venta de productos de acero en los mercados donde opera.
+- Desempeño condicionado por la demanda, los precios del acero, la utilización de capacidad y los costos de mineral de hierro, chatarra, energía y transporte.
+- La integración con minería de hierro en Brasil podría aportar una ventaja operativa, aunque no se proporcionan datos para cuantificar su contribución ni su efecto sobre los costos.
 
-- Volúmenes vendidos por región y tipo de producto.
-- Precios realizados y mezcla de productos.
-- Demanda de construcción, infraestructura y automoción.
-- Disponibilidad y costo de mineral de hierro, chatarra, energía y transporte.
-- Utilización de capacidad y costos de producción.
+**Posición competitiva y moat**
 
-Los ingresos reportados fueron 82.412 en FY 2022 y 69.859 en FY 2025. La fuente proporcionada no aclara aquí la unidad de esos importes ni permite atribuir el cambio a volumen, precio, mezcla o ciclo de mercado. El ingreso TTM al 2026-09-30 se reportó como 13.560 millones, pero no es directamente comparable con los importes FY sin confirmar unidades y períodos homogéneos. [Stock Analysis](https://stockanalysis.com/stocks/ggb/financials/)
+La evaluación AOIF describe a Gerdau como líder y asigna al moat una amplitud estrecha. La escala industrial, la presencia regional diversificada, la integración minera y la amplitud de productos se proponen como fuentes de ventaja. Estas valoraciones son cualitativas: no se acompañan de cuotas de mercado, utilización de capacidad, retornos por segmento ni comparaciones con competidores.
 
-### Posición competitiva y moat
-
-La evaluación AOIF caracteriza a Gerdau como líder, con un moat estrecho. Las posibles fuentes de ventaja identificadas son escala, presencia regional, integración con mineral de hierro en Brasil y amplitud de productos y mercados. Son hipótesis de ventaja competitiva: los inputs no aportan evidencia suficiente sobre costos relativos, cuotas de mercado, persistencia de retornos o desempeño por segmento para validarlas.
-
-La industria es cíclica y competitiva; la demanda y los márgenes pueden variar con la actividad económica y los precios de los productos e insumos. Estas exposiciones tienen paralelos en otras compañías de materiales y recursos, como [[BHP]], [[FCX]], [[AEM]] y [[CDE]], aunque la exposición concreta de cada empresa es distinta.
+La dinámica del sector es cíclica y sensible a los precios globales del acero, la demanda de los clientes y los costos de insumos. [[NUE]] es una referencia relacionada del sector siderúrgico; no se dispone aquí de una comparación financiera directa entre ambas compañías.
 
 ## 3. Perfil Financiero
 
-### Métricas reportadas
+Las cifras siguientes proceden de los materiales de investigación proporcionados. Cuando no se especifica el período, la unidad o la metodología, el dato no debe tratarse como una serie comparable ni como una cifra validada independientemente.
 
-| Métrica | Valor | Período o fecha | Observación |
+| Métrica | Dato reportado | Período / fecha | Observaciones |
 |---|---:|---|---|
-| Ingresos | 82.412 | FY 2022 | Unidad no especificada en el input. |
-| Ingresos | 69.859 | FY 2025 | Unidad no especificada en el input. |
-| Ingresos TTM | 13.560 millones | Al 2026-09-30 | Período distinto de los datos FY; no comparar sin normalizar. |
-| Margen bruto | 11,40% | FY 2025 | Reportado por Stock Analysis. |
-| Margen bruto | 14,69% | TTM al 2026-09-30 | Mejora frente a FY 2025; no demuestra por sí sola una tendencia sostenible. |
-| FCF | 4.085 | TTM al 2026-09-30 | Importe reportado; unidad no especificada en el input. |
-| Utilidad neta | 2.712 | TTM al 2026-09-30 | Importe reportado; unidad no especificada en el input. |
-| Crecimiento de FCF | 644,92% | Reportado al 2026-09-30 | No se entregan importes comparativos para verificar el cálculo. |
-| ROIC | 7,27% | Período no especificado | Dato AOIF; faltan metodología y desglose por segmento. |
-| Margen operativo | 11,26% | Período no especificado | Dato AOIF; no se especifica base temporal. |
-| Crecimiento de ingresos | 0,78% | Período no especificado | Dato AOIF; no se especifica período ni método. |
-| Deuda total | 15.480 | Al 2026-09-30 | Unidad y comparabilidad con EBITDA no aclaradas. |
-| Net cash | -9.437 | Al 2026-09-30 | Equivale a una posición neta de deuda según la etiqueta de la fuente; unidad no aclarada. |
-| Current ratio | 2,9 | Al 2026-09-30 | No activa el umbral de alerta indicado (<0,5). |
-| PER | 18,7 | Fecha no especificada | Dato AOIF; base de beneficios no especificada. |
-| EV/EBITDA | 4,53 | Fecha no especificada | Dato AOIF; comparabilidad y base temporal no especificadas. |
-| FCF yield | 0 | Fecha no especificada | Dato AOIF; definición y período no especificados. |
+| Margen bruto | 22,75% | FY2022 | Dato citado en el análisis de riesgos. |
+| Margen bruto | 11,4% | FY2025 | Referencia anual reportada. |
+| Margen bruto | 14,69% | TTM al 2026-09-30 | Superior al FY2025; su persistencia está por confirmar. |
+| Crecimiento del FCF | 644,92% | TTM al 2026-09-30 | Crecimiento reportado por el proveedor; el paquete no indica importes comparables ni fórmula subyacente. |
+| ROIC | 7,19 | Período no especificado | La unidad y el período de referencia no están detallados en el material AOIF. |
+| Margen operativo | 11,26 | Período no especificado | La unidad y el período de referencia no están detallados en el material AOIF. |
+| Crecimiento de ingresos | 0,78 | Período y unidad no especificados | No se proporciona una serie histórica comparable. |
+| Current ratio | 2,9x | Al 2026-09-30 | Superior al umbral de 0,5x utilizado en el análisis de riesgos. |
+| Cobertura de intereses | 0 | TTM al 2026-09-30 | Dato del proveedor que requiere verificación; no hay desglose de EBIT e intereses. |
+| PER | 19,11 | Período no especificado | Referencia suministrada por AOIF; falta contexto histórico y comparables. |
+| EV/EBITDA | 4,88 | Período no especificado | Referencia suministrada por AOIF; falta contexto histórico y comparables. |
+| FCF yield | 0 | Período no especificado | No se proporcionan los importes ni la metodología necesarios para interpretarlo. |
 
-**Fuente principal de métricas financieras:** [Stock Analysis: financieros de GGB](https://stockanalysis.com/stocks/ggb/financials/) y [estadísticas de GGB](https://stockanalysis.com/stocks/GGB/statistics/). Los datos de ROIC, margen operativo y múltiplos proceden del input AOIF y carecen de fecha y metodología detalladas.
+**Fuentes citadas:** [Stock Analysis — información financiera](https://stockanalysis.com/stocks/ggb/financials/) y [Stock Analysis — estadísticas](https://stockanalysis.com/stocks/GGB/statistics/). El material de investigación no incluye referencias explícitas para varias métricas AOIF ni los componentes necesarios para reconciliar las cifras.
 
-### Tendencias y estructura de capital
-
-El mayor margen bruto TTM frente a FY 2025 y el FCF TTM positivo son observaciones favorables, pero no confirman recuperación sostenida ni calidad de conversión de caja. La contribución de precios, volúmenes, mezcla, costos y capital de trabajo no está desglosada.
-
-La deuda total y el net cash reportados sugieren que la estructura de capital requiere análisis adicional. No es posible evaluar el apalancamiento con confianza sin unidades consistentes, deuda neta reconciliada y EBITDA comparable. La fuente también reporta un current ratio de 2,9 al 2026-09-30; el paquete no proporciona más información sobre vencimientos o liquidez disponible.
+La variabilidad del margen bruto —de 22,75% en FY2022 a 11,4% en FY2025, con 14,69% en TTM al 2026-09-30— es compatible con exposición al ciclo, pero no basta por sí sola para atribuir las variaciones a causas específicas. La conversión de beneficios en caja tampoco puede evaluarse con fiabilidad: faltan cifras de flujo operativo, capex e importes de FCF comparables.
 
 ## 4. Management y Gobierno Corporativo
 
-La evaluación AOIF califica la calidad del management como regular, la asignación de capital como neutral y el alineamiento de insiders como moderado. Sin embargo, los inputs no incluyen evidencia subyacente sobre ejecución, remuneración, compras o ventas de insiders, participación accionaria, composición del directorio o historial de decisiones de inversión.
+La evaluación AOIF califica la calidad del management como regular, la asignación de capital como neutral y el alineamiento de insiders como moderado. El propio análisis indica que no aporta datos específicos sobre desempeño del equipo directivo, remuneración, tenencia accionaria, recompras o dividendos.
 
-Por tanto, estas calificaciones deben tratarse como evaluaciones preliminares, no como conclusiones verificadas. No hay información suficiente para valorar la independencia del board, la estructura de incentivos ni el retorno de reinversiones y adquisiciones.
+No se proporcionan nombres de ejecutivos, composición del consejo, independencia de sus miembros, historial de decisiones de capital ni métricas de remuneración. Por tanto, estas valoraciones son preliminares y no permiten una conclusión detallada sobre gobierno corporativo.
 
 ## 5. Tesis de Inversión
 
-La tesis a investigar es si Gerdau puede sostener márgenes y generar caja a través del ciclo siderúrgico gracias a su escala, integración parcial de materias primas, presencia regional y variedad de productos.
+**Caso alcista sujeto a verificación**
 
-**Evidencia favorable disponible:**
+- La presencia en Brasil, Norteamérica y Sudamérica puede reducir la dependencia de un único mercado, aunque no se conocen los ingresos ni beneficios por región.
+- La integración con minería de hierro en Brasil y la escala industrial podrían contribuir a la posición competitiva. No hay datos de costos por tonelada, retornos por segmento o ventajas frente a competidores que permitan cuantificarlo.
+- El margen bruto TTM reportado de 14,69% al 2026-09-30 supera el 11,4% de FY2025. Si la mejora persiste y se traduce en generación de caja, podría ser favorable para los resultados.
+- El crecimiento de FCF TTM de 644,92% reportado para el 2026-09-30 podría indicar una mejora, pero no es una señal confirmada hasta reconciliar importes y períodos comparables.
+- La empresa podría beneficiarse de condiciones más favorables de demanda y precios del acero, aunque los materiales disponibles no aportan previsiones de mercado ni objetivos operativos.
 
-- El margen bruto reportado fue 14,69% TTM al 2026-09-30, frente a 11,40% en FY 2025. [Stock Analysis](https://stockanalysis.com/stocks/ggb/financials/)
-- El FCF TTM fue reportado como 4.085 y la utilidad neta TTM como 2.712 al 2026-09-30. La fuente disponible no aclara en el input las unidades de estos importes. [Stock Analysis](https://stockanalysis.com/stocks/ggb/financials/)
-- AOIF identifica escala, integración de mineral de hierro en Brasil, presencia regional y amplitud de productos como posibles ventajas competitivas. Esta evaluación no viene acompañada de métricas comparativas para comprobar su magnitud.
-
-**Interpretación:** las cifras justifican investigar la sostenibilidad de los márgenes y la generación de caja, pero no establecen por sí mismas una ventaja duradera, una recuperación estructural ni una oportunidad de compra. La clasificación disponible es **Investigación requerida**, no recomendación de inversión.
+**Estado de la tesis:** investigación pendiente. La información disponible no permite demostrar que la mejora reciente sea duradera ni que la acción esté infravalorada.
 
 ## 6. Riesgos y Contra-Tesis
 
-### Riesgos clave
+- **Ciclicidad:** un deterioro de la demanda o de los precios del acero puede reducir la utilización de capacidad y presionar los márgenes.
+- **Costos de insumos:** la volatilidad del mineral de hierro, la chatarra, la energía y el transporte puede afectar la rentabilidad.
+- **Durabilidad de la mejora financiera:** el margen bruto TTM de 14,69% podría revertirse; el crecimiento reportado del FCF podría no confirmarse con períodos comparables.
+- **Calidad de los datos:** la cobertura de intereses aparece como 0 al 2026-09-30, pero no se dispone del desglose de EBIT e intereses para determinar si refleja la situación económica de la empresa o una limitación de los datos del proveedor.
+- **Valoración no demostrada:** los múltiplos disponibles carecen de períodos, contexto histórico y comparables suficientes para concluir que existe un error de valoración.
+- **Riesgo de interpretación del crecimiento:** la variación de FCF reportada no se puede verificar con los datos aportados y no debe extrapolarse.
 
-- **Ciclicidad de la demanda y de los precios:** el negocio depende de condiciones de mercado del acero, construcción, infraestructura e industria. Los ingresos reportados descendieron de 82.412 en FY 2022 a 69.859 en FY 2025; los inputs no identifican las causas. [Stock Analysis](https://stockanalysis.com/stocks/ggb/financials/)
-- **Costos de insumos:** volatilidad o aumentos en mineral de hierro, chatarra, energía y transporte pueden comprimir márgenes.
-- **Sostenibilidad de márgenes y FCF:** la mejora de margen bruto TTM y el FCF positivo podrían no mantenerse a través del ciclo.
-- **Apalancamiento:** la deuda total de 15.480 y el net cash de -9.437 al 2026-09-30 no pueden evaluarse plenamente sin confirmar unidades, conciliación de caja y EBITDA comparable. [Stock Analysis](https://stockanalysis.com/stocks/ggb/financials/)
-- **Riesgo de asignación de capital:** no hay datos para medir ROIC por segmento ni retornos de reinversiones y adquisiciones.
-- **Dilución:** no evaluable; falta una serie comparable de acciones para calcular el cambio interanual. El input señala un umbral de alerta superior al 10%, pero no aporta una medición.
+**Falsadores a seguir**
 
-### Contra-tesis
+1. La mejora del margen bruto TTM frente a FY2025 se revierte en datos posteriores.
+2. El crecimiento del FCF TTM no se confirma al reconciliar importes y períodos comparables.
 
-Gerdau puede estar expuesta a un ciclo favorable temporal, y los márgenes o la caja observados podrían revertirse si caen la demanda o los precios del acero, suben los costos de insumos o aumenta el capital de trabajo. La reducción de ingresos entre FY 2022 y FY 2025 es compatible con distintas explicaciones, pero los datos disponibles no permiten distinguirlas. Tampoco se ha validado un error de valoración de mercado.
-
-### Falsadores de la tesis
-
-- Resultados posteriores que muestren deterioro sostenido de ingresos, margen bruto o FCF frente a las observaciones disponibles.
-- Datos comparables que indiquen que la mejora del margen bruto o del FCF TTM no es sostenible.
-- Evidencia de retornos persistentemente insuficientes sobre el capital frente al costo de capital, una vez disponibles datos homogéneos por segmento.
+La subida de 32,07% de la cotización en los 12 meses terminados el 2026-12-01, citada por el material como procedente de Yahoo Finance, no demuestra por sí sola una mejora duradera de beneficios.
 
 ## 7. Catalizadores y Timeline
 
-| Catalizador o hito | Fecha esperada | Evidencia e impacto potencial |
-|---|---|---|
-| Publicación de resultados financieros posteriores | No especificada en los inputs | Permitirá comprobar si se sostienen los márgenes y el FCF TTM observados. No se proporcionó fecha de publicación. |
-| Evolución de márgenes y conversión de resultados en caja | Seguimiento continuo; próximo período de reporte no especificado | El margen bruto TTM fue 14,69% y el FCF TTM 4.085 al 2026-09-30. Su persistencia sería favorable para la tesis; un deterioro la debilitaría. [Stock Analysis](https://stockanalysis.com/stocks/ggb/financials/) |
-| Precio de referencia de mercado | 2026-10-30 | Cotización de USD 4,66 en el input DDD; es una observación histórica, no un catalizador operativo ni una valoración intrínseca. |
-| Referencia de consenso de analistas | Observada el 2026-11-20 | Media y mediana de USD 5,48; rango de USD 5,30–5,84. Son referencias de analistas, no prueba de valor intrínseco. La ventana y fecha objetivo completa no están especificadas. |
-
-El input no identifica un catalizador operativo fechado. Los escenarios disponibles usan extremos del rango de objetivos de analistas como anclas, no como valoración propia: caso bajista de USD 5,30 y caso alcista de USD 5,84, ambos con horizonte indicado al 2027-11-20 en el análisis de escenarios fechado 2026-11-20.
+| Fecha / horizonte | Evento o indicador | Posible impacto | Estado de la evidencia |
+|---|---|---|---|
+| TTM al 2026-09-30 | Persistencia del margen bruto reportado de 14,69%, frente a 11,4% en FY2025 | Una mejora sostenida podría respaldar la rentabilidad; una reversión debilitaría la tesis | Dato de [Stock Analysis](https://stockanalysis.com/stocks/ggb/financials/); persistencia no confirmada. |
+| TTM al 2026-09-30 | Reconciliación del crecimiento de FCF reportado de 644,92% | Una mejora de caja confirmada sería favorable; la falta de comparabilidad podría invalidar la señal | El paquete no incluye importes ni períodos comparativos; [Stock Analysis](https://stockanalysis.com/stocks/ggb/financials/). |
+| 2026-12-02 | Consenso de precio objetivo: USD 5,74; rango observado de escenarios: USD 5,26–6,17 | Referencias de expectativas de analistas, no valoraciones intrínsecas | Los extremos se presentan como anclas observadas, no como estimaciones propias. |
+| 2027-12-02 | Horizonte del análisis de escenarios | Permite revisar la evolución de los supuestos y del consenso | No se proporcionan objetivos operativos ni escenarios financieros propios. |
+| Próximos resultados financieros, fecha no indicada | Verificar márgenes, FCF, resultados por segmento y cobertura de intereses | Puede confirmar o refutar la mejora reciente | No se incluye calendario de resultados ni previsiones de la compañía. |
 
 ## 8. Marco de Valoración
 
-El valor intrínseco no es determinable con la información disponible. El input AOIF señala que faltan, entre otros datos, flujos de caja normalizados, deuda neta conciliada y número de acciones. Además, los múltiplos proporcionados carecen de fecha y metodología detalladas.
+No es posible estimar un valor intrínseco fiable con los datos disponibles. AOIF indica expresamente que faltan, entre otros elementos, un precio y fecha de referencia consistentes, acciones diluidas, deuda y supuestos financieros suficientes. Tampoco se aporta un método de valoración propio validable.
 
-### Enfoque recomendado
+Los múltiplos suministrados —PER de 19,11 y EV/EBITDA de 4,88— pueden servir como referencias iniciales, pero no se especifican período, comparables ni contexto histórico. El FCF yield aparece como 0 y no se proporcionan los componentes para interpretarlo. En consecuencia, no puede establecerse un margen de seguridad; AOIF lo califica como insuficiente.
 
-- **Valoración por flujo de caja normalizado:** estimar flujos a través de un ciclo completo, separando precio, volumen, mezcla, costos, capital de trabajo e inversión de mantenimiento.
-- **Valoración por segmentos:** examinar por separado regiones y actividades relevantes, evitando extrapolar el TTM sin normalización.
-- **Múltiplos comparables:** utilizar EV/EBITDA, PER u otras métricas solo con períodos, unidades y definiciones homogéneos y considerando el carácter cíclico del sector.
-- **Balance y valor empresarial:** reconciliar deuda, efectivo, arrendamientos y acciones para calcular el valor por acción.
+La cotización observada fue de **USD 4,715 el 2026-12-01**. El consenso de precio objetivo observado el **2026-12-02** fue de **USD 5,74**. El análisis de escenarios incluye **USD 5,26** como ancla bajista y **USD 6,17** como ancla alcista, ambas tomadas de extremos observados del rango de objetivos de analistas. No son estimaciones de valor intrínseco de esta wiki ni predicciones propias.
 
-### Supuestos y sensibilidad por investigar
-
-Las variables más importantes son el precio y volumen del acero, la mezcla de productos, el costo de mineral de hierro, chatarra y energía, la utilización de capacidad, el capital de trabajo, el capex de mantenimiento y el costo de capital. Una sensibilidad adecuada debería mostrar cómo varía el valor bajo escenarios de márgenes bajos, normalizados y altos del ciclo, junto con distintos niveles de inversión y apalancamiento.
-
-La referencia de cotización de USD 4,66 al 2026-10-30 y el rango de consenso de USD 5,30–5,84 observado el 2026-11-20 no validan por sí solos infravaloración. El DDD concluye que no se ha demostrado un error de valoración.
+Para una valoración posterior se necesitarían, como mínimo, estados financieros comparables y fechados, proyecciones de ingresos y márgenes por segmento, capex, deuda, acciones diluidas y una base verificable para normalizar el FCF a través del ciclo.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Qué parte de los cambios de ingresos, margen y caja se explica por volúmenes, precios realizados, mezcla, costos y capital de trabajo?
-2. ¿Son comparables las unidades de los datos FY, TTM, deuda total y net cash? ¿Cómo se reconcilia la posición de caja y deuda?
-3. ¿Cuál es el EBITDA TTM comparable y cuál es el apalancamiento neto bajo una definición consistente?
-4. ¿Cómo evolucionan ROIC, margen operativo y FCF por segmento y región a través de un ciclo completo?
-5. ¿Qué retorno han generado las reinversiones y adquisiciones, y cómo se compara con el costo de capital?
-6. ¿Qué proporción de la mejora del margen bruto TTM es sostenible y cuánto depende de factores temporales?
-7. ¿Cómo se desglosan capacidad utilizada, volúmenes, precios realizados y mezcla por producto y región?
-8. ¿Qué exposición concreta tiene cada operación a mineral de hierro, chatarra, energía, transporte y riesgo de tipo de cambio?
-9. ¿Qué vencimientos de deuda, compromisos de inversión y necesidades de liquidez enfrenta la compañía?
-10. ¿Cómo se determinan la remuneración ejecutiva, el alineamiento de insiders y la supervisión del board?
-11. ¿Cuál es la serie comparable de acciones y cómo ha evolucionado la dilución?
-12. ¿Cuál es la fecha objetivo y metodología del consenso de analistas citado, y cómo se compara con una valoración independiente normalizada?
-
-**Agenda inmediata:** reconciliar unidades y períodos; obtener estados de flujo de caja, deuda y EBITDA comparables; y analizar márgenes, ROIC y capital empleado por segmento antes de actualizar la valoración o emitir una conclusión de inversión.
+1. ¿Cuál es el ROIC por segmento y cuál es el rendimiento incremental de la reinversión?
+2. ¿Qué capacidad, utilización, participación de mercado y mercado direccionable tiene cada segmento, y cómo evoluciona su penetración?
+3. ¿Qué proporción de ingresos, EBITDA y flujo de caja corresponde a Brasil, Norteamérica y Sudamérica?
+4. ¿Cómo se distribuyen los ingresos y márgenes entre productos y mercados de clientes?
+5. ¿Cuál es la evolución histórica comparable de ingresos, márgenes, ROIC y FCF, y qué explica sus variaciones?
+6. ¿Qué importes y períodos subyacen al crecimiento de FCF reportado de 644,92%, y puede reconciliarse con flujo operativo y capex?
+7. ¿Por qué la cobertura de intereses aparece como 0 al 2026-09-30? ¿Qué muestran el EBIT, los gastos financieros y la deuda en los estados financieros?
+8. ¿Qué parte del margen bruto depende de precios del acero, materias primas, tipo de cambio, mezcla de productos y utilización?
+9. ¿Cómo se compara la valoración con la propia historia de Gerdau y con compañías comparables como [[NUE]]?
+10. ¿Qué datos concretos respaldan las calificaciones de liderazgo, moat estrecho, calidad del management regular y alineamiento moderado de insiders?
+11. ¿Cuáles son las fechas de próximos resultados y qué objetivos operativos o financieros comunicará la compañía?
+12. ¿Se confirma posteriormente la mejora del margen bruto y del FCF? Estas comprobaciones son centrales para actualizar la tesis y revisar los falsadores.
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[AEM|Agnico Eagle Mines Limited]], [[B|Barrick Mining Corporation]], [[BHP|BHP Group Limited]], [[CDE|Coeur Mining, Inc.]], [[CX|CEMEX, S.A.B. de C.V.]], [[DD|DuPont de Nemours, Inc.]], [[DOW|Dow Inc.]], [[ECL|Ecolab Inc.]], [[FCX|Freeport-McMoRan Inc.]]
+- **Same Sector**: [[AEM|Agnico Eagle Mines Limited]], [[B|Barrick Mining Corporation]], [[BHP|BHP Group Limited]], [[CDE|Coeur Mining, Inc.]], [[CX|CEMEX, S.A.B. de C.V.]], [[DD|DuPont de Nemours, Inc.]], [[DOW|Dow Inc.]], [[ECL|Ecolab Inc.]], [[FCX|Freeport-McMoRan Inc.]], [[HL|Hecla Mining Company]], [[IFF|International Flavors & Fragrances Inc.]], [[NEM|Newmont Corporation]], [[NUE|Nucor Corporation]], [[SCCO|Southern Copper Corporation]], [[TX|Ternium S.A.]]
+- **Same Industry**: [[NUE|Nucor Corporation]], [[TX|Ternium S.A.]]

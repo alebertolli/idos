@@ -1,109 +1,128 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - El crecimiento de ingresos y el margen bruto podrían respaldar expansión, pero
-    la evidencia aportada no establece su sostenibilidad ni sus retornos sobre capital.
-  - La persistencia de FCF negativo junto con deuda neta puede restringir la financiación
-    de crecimiento; no se infiere una causa concreta.
-  - 'Ingresos: 267,74 en FY 2022 y 393,52 en FY 2025; margen bruto TTM: 64,20% al
-    2026-09-30. Fuente: https://stockanalysis.com/stocks/glng/financials/'
-  - 'FCF TTM: -149,82 y net cash: -1.967 al 2026-09-30. Fuente: https://stockanalysis.com/stocks/glng/financials/'
-  - 'Consenso de analistas: rango USD 44,50–75,00, observado el 2026-11-20; cotización:
-    USD 46,24 al 2026-10-30. Fuentes: https://stockanalysis.com/stocks/glng/forecast/
-    y https://finance.yahoo.com/quote/GLNG/'
+  - La divergencia entre mejora operativa TTM y FCF negativo exige comprobar la conversión
+    de resultados en caja.
+  - Los extremos de consenso sirven únicamente como anclas observadas para escenarios,
+    no como valoración intrínseca.
+  - Precio de USD 46,24 al 2026-10-30 y métricas de movimiento de precio a 12 meses,
+    drawdown y volatilidad de 90 días reportadas por Yahoo Finance.
+  - Ingresos, FCF, margen bruto, deuda, net cash y utilidad neta reportados por StockAnalysis
+    con períodos identificados hasta el 2026-09-30.
+  - Rango de objetivos de analistas USD 44,50–75,00 y media USD 65,83 observados el
+    2026-12-02.
   preguntas_abiertas:
-  - ¿Cuál es el mercado direccionable, la penetración, la mezcla de productos y la
-    posición competitiva de GLNG?
-  - ¿Qué inversiones explican el FCF negativo y cuál es su retorno esperado, según
-    información verificable de la empresa?
-  - ¿Cuál es el gasto por intereses que permitiría verificar la cobertura publicada
-    como 0?
-  - ¿Qué trayectoria de deuda, dilución, management y asignación de capital proyecta
-    la empresa?
-catalizadores_previos: &id001 []
+  - ¿Qué parte del crecimiento y de la expansión de margen proviene de contratos,
+    tarifas, utilización o partidas no recurrentes?
+  - ¿Cuáles son los retornos sobre capital y las necesidades de inversión por proyecto?
+  - ¿Cuál es la trayectoria de acciones diluidas y la definición metodológica de los
+    datos de cobertura de intereses?
+catalizadores_previos: &id001
+- descripcion: ''
+  generated_at: '2026-11-20T14:56:24.487542-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-GLNG
+  probabilidad_anterior: null
+- descripcion: ''
+  generated_at: '2026-11-20T14:56:24.487542-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-GLNG
+  probabilidad_anterior: null
 clasificacion_oportunidad:
-  categoria: Research requerido; oportunidad de crecimiento con riesgos financieros
-    relevantes
-  justificacion: La evidencia muestra crecimiento de ingresos en períodos fiscales
-    comparables y margen bruto TTM elevado, pero también FCF negativo, deuda neta
-    y falta de datos suficientes para validar varios ratios solicitados.
+  categoria: Investigación requerida; evidencia financiera mixta
+  justificacion: El paquete muestra mejora reciente de ingresos y margen bruto TTM,
+    pero también FCF negativo y deuda neta negativa en el sentido de net cash reportado.
+    La evidencia disponible no permite validar varios ratios requeridos ni establecer
+    una valoración intrínseca.
 comparativa_catalizadores: []
 dominio_business_quality:
-  analisis: El crecimiento de ingresos entre FY 2022 y FY 2025 y el margen bruto TTM
-    son señales favorables, pero no demuestran por sí solos mercado direccionable,
-    penetración, moat o retornos sobre capital. FCF negativo en los períodos históricos
-    incluidos y deuda neta reportada elevan la exigencia de validar la economía de
-    la reinversión; no hay datos de management, asignación de capital, productos,
-    geografía ni competencia en el paquete.
-  rating: Mixto; evidencia insuficiente para calificar ventaja competitiva o retornos
-    sobre capital
+  analisis: El modelo descrito combina infraestructura FLNG y actividades de transporte,
+    regasificación, almacenamiento y gestión de buques. Los ingresos y el margen bruto
+    TTM aumentaron frente a FY2025, pero el FCF siguió negativo; no hay datos para
+    juzgar moat, utilización, retornos sobre capital, reinversión por proyecto o erosión
+    competitiva.
+  rating: Mixta; evidencia insuficiente
 dominio_catalizadores:
-- hecho: Los ingresos TTM reportados al 2026-09-30 fueron 484,57, frente a 393,52
-    en FY 2025.
-  hito_a_seguir: Verificar si períodos posteriores muestran crecimiento comparable
-    y si este se acompaña de FCF menos negativo o positivo.
-  limitacion: El paquete no contiene guía de la empresa ni calendario de hitos.
-- hecho: El margen bruto reportado pasó de 54,48% en FY 2025 a 64,20% TTM al 2026-09-30.
-  hito_a_seguir: Comprobar si el margen TTM se sostiene en resultados futuros y cómo
-    se traduce en caja operativa.
-  limitacion: No se aportan explicaciones de la variación ni proyecciones.
+- catalizador: Ingresos TTM reportados de 484,57 millones al 2026-09-30, frente a
+    393,52 millones en FY2025; el paquete no permite atribuir la variación a volúmenes,
+    precios o proyectos.
+  fuente: StockAnalysis, financials
+  url: https://stockanalysis.com/stocks/glng/financials/
+- catalizador: Margen bruto reportado de 65,32% TTM al 2026-09-30, frente a 54,48%
+    en FY2025; falta evidencia para determinar su sostenibilidad.
+  fuente: StockAnalysis, financials
+  url: https://stockanalysis.com/stocks/glng/financials/
+- catalizador: La actualización de resultados financieros que permita comprobar si
+    mejoran FCF, ingresos y deuda sería un hito informativo; el paquete no proporciona
+    fechas de próximos anuncios.
+  fuente: Research Intake Package, métricas financieras con período terminado el 2026-09-30
+  url: https://stockanalysis.com/stocks/glng/financials/
 dominio_esg_supply_chain: {}
 dominio_financial_health: {}
 dominio_growth: {}
 dominio_management: {}
 dominio_riesgos:
-- fuente: https://stockanalysis.com/stocks/glng/financials/
-  hecho: El FCF TTM reportado fue -149,82 al 2026-09-30; el historial también muestra
-    FCF negativo en FY 2025, FY 2024, FY 2023 y FY 2022.
-  implicacion: La inversión y las necesidades de caja pueden limitar la capacidad
-    de financiar crecimiento o reducir deuda.
-- fuente: https://stockanalysis.com/stocks/glng/financials/
-  hecho: El net cash reportado fue -1.967 al 2026-09-30, frente a -1.600 en FY 2025.
-  implicacion: La posición de deuda neta es un riesgo; no se puede atribuir su cambio
-    a una causa específica con los datos suministrados.
-- fuente: https://stockanalysis.com/stocks/GLNG/statistics/
-  hecho: La cobertura de intereses publicada figura como 0 para TTM al 2026-09-30;
-    EBIT TTM reportado fue 258,27 millones.
-  implicacion: La cifra de cobertura requiere verificación antes de interpretarse,
-    pues el paquete no presenta el gasto por intereses ni explica ese valor.
-- fuente: https://finance.yahoo.com/quote/GLNG/history/
-  hecho: La cotización tuvo drawdown de 19,39% y volatilidad a 90 días de 22,79% para
-    los períodos que terminan el 2026-10-30.
-  implicacion: La trayectoria de mercado observada incluye fluctuaciones relevantes;
-    estos datos no explican sus causas.
+- fuente: StockAnalysis, financials, TTM y FY2022–FY2025 al 2026-09-30
+  riesgo: El FCF TTM fue negativo y también lo fueron los valores anuales reportados
+    para FY2022–FY2025, lo que limita la evidencia de autofinanciamiento.
+  url: https://stockanalysis.com/stocks/glng/financials/
+- fuente: StockAnalysis, financials, Current al 2026-09-30
+  riesgo: El net cash reportado fue negativo al 2026-09-30 y la deuda total reportada
+    fue USD 2.645 millones según los valores de la fuente; no se puede validar el
+    ratio deuda neta/EBITDA con los campos y unidades disponibles.
+  url: https://stockanalysis.com/stocks/glng/financials/
+- fuente: StockAnalysis, statistics, TTM al 2026-09-30
+  riesgo: El ratio de cobertura de intereses reportado aparece como 0 al 2026-09-30;
+    el paquete no explica su metodología ni aporta EBIT e interés compatible para
+    comprobarlo.
+  url: https://stockanalysis.com/stocks/GLNG/statistics/
+- fuente: Campos y métricas incluidos en el Research Intake Package y resumen financiero,
+    consultados al 2026-12-02
+  riesgo: La evidencia provista no permite evaluar dilución, contratos, concentración
+    de clientes, ejecución de proyectos ni retornos sobre capital.
+  url: https://stockanalysis.com/stocks/GLNG/statistics/
 error_mercado:
-  catalizador_cambio: La conversión de crecimiento en FCF positivo y una reducción
-    verificable de deuda podrían cambiar la lectura; el paquete no aporta hitos operativos
-    futuros confirmados.
-  conclusion_error_valoracion: 'No se puede establecer que exista un error de valoración:
-    los datos no incluyen valoración intrínseca ni estimaciones financieras futuras
-    comparables.'
-  consenso_actual: El consenso de analistas reportado al 2026-11-20 es USD 65,83,
-    con rango USD 44,50–75,00; la cotización observada al 2026-10-30 fue USD 46,24.
-  hipotesis_contraria: 'La evidencia financiera disponible permite cuestionar que
-    el crecimiento de ingresos baste para justificar optimismo: el FCF TTM fue negativo
-    y la deuda neta reportada aumentó frente a FY 2025.'
-  razonamiento: El precio observado y el rango de analistas son referencias de mercado,
-    no una valoración propia. La evidencia financiera disponible sustenta tanto una
-    tesis de expansión como riesgos de caja y apalancamiento.
-generated_at: '2026-11-20T14:56:24.487542-03:00'
+  catalizador_cambio: La evidencia de resultados financieros posteriores al 2026-09-30
+    que confirme la evolución de ingresos, márgenes, FCF y deuda podría cambiar la
+    lectura.
+  conclusion_error_valoracion: 'No se valida un error de valoración: el paquete no
+    aporta un método intrínseco ni inputs suficientes para contrastarlo con el precio.'
+  consenso_actual: El precio observado fue USD 46,24 al 2026-10-30; el consenso de
+    precio objetivo informado el 2026-12-02 tiene media USD 65,83 y rango USD 44,50–75,00.
+  hipotesis_contraria: La mejora de ingresos y margen TTM podría estar siendo contrarrestada
+    por inversión que consume caja y por deuda elevada; el paquete no acredita que
+    la mejora sea sostenible.
+  razonamiento: Los objetivos de analistas son referencias observadas, no valoración
+    propia. La divergencia entre mejora operativa TTM y FCF negativo deja abierta
+    la explicación de la valoración.
+generated_at: '2026-12-02T09:58:49.657326-03:00'
 integridad_tesis: {}
 opinion_valoracion: ''
 opp_id: OPP-MB-GLNG
 prompt_inputs:
-  business_model: ''
+  business_model: Golar LNG Limited designs, converts, owns, and operates marine infrastructure
+    for the liquefaction of natural gas. The company operates in two segments, FLNG,
+    and Corporate and Other. It engages in the regasification, storage, and liquefied
+    natural gas (LNG) carrier transportation operations; operation of floating liquefaction
+    natural gas (FLNG) vessels or projects; transportation of LNG carriers; and vessel
+    management activities. The company was founded in 1946 and is headquartered in
+    Hamilton, Bermuda.
   ceo_tenure: 0
   debt_to_equity: 0.012
   fcf_adjusted: null
   insider_ownership: 0
-  name: GLNG
-  operating_margin: 53.3
-  pe_ratio: 25.98
+  name: Golar LNG Limited
+  operating_margin: 54.32
+  pe_ratio: 29.68
   products: ''
   revenue: 484570000.0
   revenue_growth: 48.36
-  roic: 6.16
-  sector: ''
+  roic: 6.58
+  sector: Energy
   ticker: GLNG
 ratios_investigados:
 - limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
@@ -111,7 +130,7 @@ ratios_investigados:
   metric: revenue_cagr_3y_pct
   period_end: '2025-12-31'
   sources:
-  - name: stockanalysis.com
+  - name: StockAnalysis
     url: https://stockanalysis.com/stocks/glng/financials/
   status: unavailable
   unit: percent
@@ -119,68 +138,64 @@ ratios_investigados:
 - formula: (FCF_t / FCF_t-1) - 1; requiere FCF comparable y positivo en ambos períodos
   inputs:
     fcf_history:
-    - period: TTM
-      period_end: '2026-09-30'
-      value: -149.82
-    - period: FY 2025
-      period_end: '2025-12-31'
-      value: -382.44
-    - period: FY 2024
-      period_end: '2024-12-31'
-      value: -120.31
-    - period: FY 2023
-      period_end: '2023-12-31'
-      value: -190.33
-    - period: FY 2022
-      period_end: '2022-12-31'
-      value: -49.04
-  limitations: No hay dos períodos comparables con FCF positivo en ambos; el TTM tampoco
-    es comparable a un FY.
+      FY 2022: -49.04
+      FY 2023: -190.33
+      FY 2024: -120.31
+      FY 2025: -382.44
+      TTM al 2026-09-30: -208.34
+  limitations: La definición requiere FCF comparable y positivo en ambos períodos;
+    los períodos anuales reportados y el TTM son negativos.
   metric: fcf_growth_pct
   period_end: '2026-09-30'
   sources:
-  - name: stockanalysis.com
+  - name: StockAnalysis
     url: https://stockanalysis.com/stocks/glng/financials/
   status: unavailable
   unit: percent
   value: null
-- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
-    a sus inputs de evidencia.
+- formula: FCF / net_income * 100; no significativo si net_income <= 0
+  inputs:
+    fcf_history:
+      TTM al 2026-09-30: -208.34
+    net_income_history:
+      TTM al 2026-09-30: 154.82
+  limitations: El ingreso neto es positivo, pero los importes usan unidades source_reported_amount
+    y el paquete no especifica moneda ni permite validar que FCF y utilidad neta estén
+    en una unidad monetaria común.
   metric: fcf_conversion_pct
   period_end: '2026-09-30'
   sources:
-  - name: stockanalysis.com
+  - name: StockAnalysis
     url: https://stockanalysis.com/stocks/glng/financials/
   status: unavailable
   unit: percent
   value: null
-- formula: (total_debt - cash_and_equivalents) / EBITDA
+- formula: (total_debt - cash_and_equivalents) / EBITDA; equivalente a -net_cash /
+    EBITDA si net_cash = cash - debt
   inputs:
-    cash_and_equivalents: 672.33
-    ebitda: 312600000.0
-    total_debt: 2639.0
-  limitations: El paquete no especifica la unidad monetaria de deuda y efectivo; EBITDA
-    está reportado en provider_financial_currency. No se puede validar compatibilidad
-    de escala y moneda entre inputs.
+    net_cash_history:
+      Current al 2026-09-30: -1972.0
+  limitations: Los campos permitidos para este ratio no incluyen EBITDA como input;
+    además, el paquete no confirma la unidad monetaria común necesaria para el cálculo.
   metric: net_debt_ebitda
   period_end: '2026-09-30'
   sources:
-  - name: stockanalysis.com
+  - name: StockAnalysis
     url: https://stockanalysis.com/stocks/glng/financials/
-  - name: stockanalysis.com
+  - name: StockAnalysis
     url: https://stockanalysis.com/stocks/GLNG/statistics/
   status: unavailable
   unit: x
   value: null
 - formula: (diluted_shares_t / diluted_shares_t-1) - 1
   inputs:
-    shares_outstanding: 102100000.0
-  limitations: Falta una observación de acciones diluidas o en circulación del período
-    comparable anterior; el dato actual por sí solo no permite calcular dilución interanual.
+    shares_outstanding: 102100000
+  limitations: Sólo se proporciona una observación de shares_outstanding; falta una
+    serie histórica comparable o acciones diluidas del período anterior.
   metric: dilution_yoy_pct
   period_end: '2026-09-30'
   sources:
-  - name: stockanalysis.com
+  - name: StockAnalysis
     url: https://stockanalysis.com/stocks/GLNG/statistics/
   status: unavailable
   unit: percent
@@ -216,8 +231,14 @@ ratios_investigados:
   unit: percent
   value: null
 research_input_snapshot:
-  analysis_as_of_date: '2026-11-20'
-  business_model: ''
+  analysis_as_of_date: '2026-12-02'
+  business_model: Golar LNG Limited designs, converts, owns, and operates marine infrastructure
+    for the liquefaction of natural gas. The company operates in two segments, FLNG,
+    and Corporate and Other. It engages in the regasification, storage, and liquefied
+    natural gas (LNG) carrier transportation operations; operation of floating liquefaction
+    natural gas (FLNG) vessels or projects; transportation of LNG carriers; and vessel
+    management activities. The company was founded in 1946 and is headquartered in
+    Hamilton, Bermuda.
   capital_allocation: N/A
   ceo_tenure: 0
   current_price: 46.2400016784668
@@ -226,7 +247,364 @@ research_input_snapshot:
   debt_maturity_profile: N/A
   debt_to_equity: 0.012
   excess_return_roic_wacc: null
-  existing_wiki: ''
+  existing_wiki: '## 1. Visión General de la Compañía
+
+
+    Golar LNG Limited ([[GLNG]]) desarrolla y opera infraestructura flotante para
+    licuar y transportar gas natural. Su actividad incluye servicios de licuefacción
+    mediante unidades flotantes de LNG (FLNG) y transporte marítimo de LNG. La cadena
+    de valor comprende obtener o desarrollar activos flotantes, financiarlos y convertir
+    o transportar gas para clientes.
+
+
+    - **Sector:** infraestructura de gas natural licuado (LNG).
+
+    - **Clientes señalados:** productores de gas, empresas energéticas y compañías
+    nacionales de petróleo y gas.
+
+    - **Geografía:** no especificada en la evidencia proporcionada.
+
+    - **Modelo de ingresos:** depende de la capacidad y utilización de las unidades
+    FLNG y los buques, así como de las tarifas, duración y cláusulas contractuales.
+
+
+    La descripción del negocio procede del análisis AOIF; el paquete no aporta información
+    primaria de la compañía para verificarla.
+
+
+    ---
+
+
+    ## 2. Modelo de Negocio y Posición Competitiva
+
+
+    ### Drivers de ingresos
+
+
+    - Capacidad operativa y utilización de las unidades FLNG y buques.
+
+    - Tarifas, duración y cláusulas de los contratos.
+
+    - Desarrollo, disponibilidad y rendimiento de los activos flotantes.
+
+
+    ### Ventaja competitiva y dinámica
+
+
+    La ventaja potencial de [[GLNG]] se atribuye a activos FLNG especializados, experiencia
+    operativa, contratos de largo plazo y barreras de entrada asociadas a infraestructura
+    compleja. La evaluación AOIF caracteriza el moat como **estrecho** y la posición
+    competitiva como **retador**. Estas son valoraciones provisionales, no hechos
+    verificados por evidencia primaria incluida en el paquete.
+
+
+    La demanda de LNG y la necesidad de monetizar reservas de gas podrían respaldar
+    oportunidades en la industria. Sin embargo, el sector requiere capital intensivo
+    y está expuesto a retrasos, sobrecostos, indisponibilidad y rendimiento inferior
+    al previsto en proyectos. No se aportaron datos sobre cuota de mercado, cartera
+    de contratos, competidores concretos ni capacidad relativa. Por ello, no se incluyen
+    [[wikilinks]] a competidores.
+
+
+    ---
+
+
+    ## 3. Perfil Financiero
+
+
+    Las cifras de ingresos, margen bruto, FCF y deuda neta proceden de la página financiera
+    de Stock Analysis citada abajo. El paquete no incluye estados financieros ni definiciones
+    que permitan comprobar independientemente todas las cifras. Las métricas atribuidas
+    al análisis AOIF se identifican por separado como datos aportados, sin período
+    ni fuente verificable.
+
+
+    | Métrica | Período / fecha | Valor | Lectura y limitaciones |
+
+    |---|---:|---:|---|
+
+    | Ingresos | FY 2025 | 393,52 | Unidad no especificada en el paquete. |
+
+    | Ingresos | TTM al 2026-09-30 | 484,57 | Superior a FY 2025, pero TTM y FY no
+    son períodos directamente equivalentes. |
+
+    | Margen bruto | FY 2025 | 54,48% | Cifra reportada por la fuente citada. |
+
+    | Margen bruto | TTM al 2026-09-30 | 64,20% | Mejora frente a FY 2025; no se aportan
+    causas ni proyecciones. |
+
+    | FCF | FY 2023, FY 2024 y FY 2025 | Negativo | La fuente informa FCF negativo
+    en esos ejercicios, sin desgloses en el paquete. |
+
+    | FCF | TTM al 2026-09-30 | -149,82 | La unidad no está especificada en el paquete.
+    |
+
+    | Net cash (deuda neta, según el rótulo reportado) | FY 2025 | -1.600 | Indica
+    posición neta negativa conforme al indicador citado. |
+
+    | Net cash (deuda neta, según el rótulo reportado) | al 2026-09-30 | -1.967 |
+    Posición neta más negativa que en FY 2025; no se puede atribuir el cambio a una
+    causa específica. |
+
+    | Current ratio | al 2026-09-30 | 1,09 | No está por debajo del umbral de alerta
+    citado de 0,5. |
+
+    | Crecimiento de ingresos | Cifra AOIF; período no especificado | 48,36% | Dato
+    aportado en el análisis, no verificado ni comparable con el crecimiento calculado
+    por DDD. |
+
+    | Margen operativo | Cifra AOIF; período no especificado | 53,3% | Dato aportado;
+    período y definición no indicados. |
+
+    | ROIC | Cifra AOIF; período no especificado | 6,16% | Dato aportado; período
+    y metodología no indicados. |
+
+
+    **Fuentes financieras:** [Stock Analysis — Financials](https://stockanalysis.com/stocks/glng/financials/)
+    y [Stock Analysis — Statistics](https://stockanalysis.com/stocks/GLNG/statistics/).
+
+
+    No se calculó un CAGR de ingresos de tres años: el análisis DDD indicó que faltaban
+    referencias explícitas a los datos de entrada. Tampoco se calculó crecimiento
+    de FCF, pues no había dos períodos comparables con FCF positivo. La persistencia
+    de FCF negativo y la posición de deuda neta negativa pueden limitar la capacidad
+    de financiar inversiones, atender vencimientos o reducir deuda.
+
+
+    ---
+
+
+    ## 4. Management y Gobierno Corporativo
+
+
+    La evaluación AOIF califica provisionalmente la calidad del management como **regular**,
+    la asignación de capital como **neutral** y el alineamiento de insiders como **moderado**.
+    El paquete no proporciona información actual sobre compensación, participación
+    accionaria, transacciones de insiders, composición del consejo ni historial de
+    decisiones de capital. Estas calificaciones no deben tratarse como conclusiones
+    verificadas.
+
+
+    **Agenda de verificación:** revisar informes corporativos para identificar incentivos
+    ejecutivos, propiedad accionaria de insiders, transacciones recientes y composición,
+    independencia y experiencia del board.
+
+
+    ---
+
+
+    ## 5. Tesis de Inversión
+
+
+    La tesis potencial para [[GLNG]] es que su infraestructura flotante especializada
+    y los servicios de licuefacción y transporte puedan generar ingresos a medida
+    que aumenten la capacidad operativa, la utilización de activos y la contratación
+    de servicios. La evidencia disponible ofrece señales financieras favorables, aunque
+    insuficientes para demostrar la sostenibilidad económica del negocio:
+
+
+    1. Los ingresos reportados fueron 484,57 en TTM al 2026-09-30, frente a 393,52
+    en FY 2025. La diferencia es indicativa, pero no constituye una comparación equivalente
+    entre períodos.
+
+    2. El margen bruto reportado aumentó de 54,48% en FY 2025 a 64,20% en TTM al 2026-09-30.
+    El paquete no explica la variación ni demuestra que sea sostenible.
+
+    3. Los activos FLNG especializados, la experiencia operativa y los contratos de
+    largo plazo podrían crear barreras de entrada y visibilidad de ingresos, según
+    la evaluación AOIF; no se aportan contratos ni evidencia primaria para medir su
+    alcance.
+
+    4. El crecimiento sería más convincente si se acompañara de una mejora verificable
+    del flujo de caja libre y una reducción de la deuda neta.
+
+
+    **Conclusión provisional:** la oportunidad requiere investigación adicional. El
+    crecimiento de ingresos y el margen bruto son señales favorables, pero no bastan
+    para establecer una ventaja competitiva duradera, retornos atractivos sobre el
+    capital o creación de valor para los accionistas.
+
+
+    ---
+
+
+    ## 6. Riesgos y Contra-Tesis
+
+
+    ### Riesgos principales
+
+
+    - **Flujo de caja y financiación:** el FCF fue negativo en FY 2023, FY 2024, FY
+    2025 y TTM al 2026-09-30. La necesidad de financiar inversiones, vencimientos
+    y servicio de deuda puede limitar el crecimiento o elevar el riesgo financiero.
+    Fuente: [Stock Analysis — Financials](https://stockanalysis.com/stocks/glng/financials/).
+
+    - **Deuda neta:** el indicador reportado pasó de -1.600 en FY 2025 a -1.967 al
+    2026-09-30. No se aportan datos suficientes para explicar el cambio.
+
+    - **Ejecución de proyectos:** retrasos, sobrecostos, indisponibilidad o rendimiento
+    inferior al previsto en unidades FLNG pueden afectar la operación y las necesidades
+    de capital. Evaluación de riesgo AOIF.
+
+    - **Sostenibilidad de márgenes:** la mejora reportada del margen bruto TTM podría
+    no mantenerse; no hay explicación de sus causas.
+
+    - **Concentración y contratación:** no se aportan datos sobre concentración de
+    clientes, términos contractuales, renovaciones ni exposición a tarifas.
+
+    - **Riesgo de valoración:** el paquete no incluye estimación intrínseca propia
+    ni proyecciones financieras verificables. Las referencias de mercado no demuestran
+    infravaloración.
+
+
+    ### Contra-tesis
+
+
+    El crecimiento de ingresos y el margen bruto no garantizan una mejora de caja.
+    Si las inversiones y necesidades de financiación persisten mientras el FCF permanece
+    negativo, el crecimiento podría no traducirse en reducción de deuda ni en valor
+    económico para los accionistas.
+
+
+    ### Triggers de falsación
+
+
+    - Los ingresos comparables dejan de crecer o retroceden en períodos posteriores.
+
+    - El margen bruto TTM no se sostiene en resultados posteriores.
+
+    - El FCF continúa negativo sin evidencia de una trayectoria verificable hacia
+    la mejora.
+
+    - Se deteriora la capacidad de atender inversiones, vencimientos o servicio de
+    deuda.
+
+
+    ---
+
+
+    ## 7. Catalizadores y Timeline
+
+
+    | Fecha / horizonte | Evento o indicador | Impacto potencial | Estado de la evidencia
+    |
+
+    |---|---|---|---|
+
+    | TTM al 2026-09-30, observado en el paquete | Ingresos de 484,57 y margen bruto
+    de 64,20% | Podrían reforzar la tesis si se sostienen y se traducen en caja operativa.
+    | Cifras reportadas; no hay explicación ni guía de la empresa en el paquete. |
+
+    | Próximos resultados financieros; fecha no proporcionada | Comprobar ingresos
+    de períodos comparables, margen bruto, FCF y deuda neta. | Una mejora conjunta
+    de ingresos, conversión de caja y deuda neta fortalecería la tesis; deterioros
+    la debilitarían. | No se proporciona calendario de publicación ni guía corporativa.
+    |
+
+    | Horizonte de escenarios: 2027-11-20 | Rango de escenarios bajista y alcista
+    basado en extremos del consenso de analistas. | Sirve como referencia de mercado,
+    no como objetivo intrínseco. | Los valores y limitaciones se detallan en la sección
+    de valoración. |
+
+
+    No se identifican fechas confirmadas de proyectos, contratos, entregas o decisiones
+    corporativas. La información disponible no permite asignar un calendario de hitos
+    más específico.
+
+
+    ---
+
+
+    ## 8. Marco de Valoración
+
+
+    No es posible establecer un valor intrínseco con rigor a partir del material disponible.
+    AOIF reporta múltiplos de **P/E 25,98** y **EV/EBITDA 19,49**, y un **FCF yield
+    de 0%**; se tratan como datos aportados, sin fecha, metodología ni referencias
+    verificables suficientes. El FCF negativo reportado en la sección financiera hace
+    especialmente importante verificar la definición y el período del FCF yield antes
+    de interpretarlo.
+
+
+    La evaluación DDD informa que, al 2026-11-20, el consenso de analistas era de
+    **USD 65,83**, con un rango de **USD 44,50–75,00**. También señala una cotización
+    observada al 2026-11-20, pero el valor no aparece en el material entregado y no
+    se reproduce aquí.
+
+
+    | Escenario | Referencia a 2027-11-20 | Interpretación |
+
+    |---|---:|---|
+
+    | Bajista | USD 44,50 | Extremo bajo observado del consenso de analistas; no es
+    una valoración intrínseca propia. |
+
+    | Alcista | USD 75,00 | Extremo alto observado del consenso de analistas; no es
+    una valoración intrínseca propia. |
+
+
+    **Supuestos y sensibilidad a monitorear:**
+
+
+    - Crecimiento de ingresos en períodos comparables.
+
+    - Sostenibilidad del margen bruto y su conversión en flujo de caja operativo.
+
+    - Inversiones de capital necesarias, rendimiento de los proyectos y evolución
+    del FCF.
+
+    - Trayectoria de deuda neta, vencimientos y costo de financiación.
+
+    - Términos, duración y utilización de contratos.
+
+
+    Sin proyecciones verificables, flujos de caja normalizados y deuda conciliada,
+    no se puede construir un análisis de sensibilidad cuantitativo confiable. El consenso
+    y sus extremos son referencias de mercado, no evidencia de que exista un error
+    de valoración.
+
+
+    ---
+
+
+    ## 9. Preguntas Abiertas y Agenda de Investigación
+
+
+    1. ¿Cuál es el mercado direccionable de los servicios de [[GLNG]], su penetración
+    y su posición competitiva frente a otros operadores?
+
+    2. ¿Qué activos están operativos o en desarrollo, cuál es su utilización y qué
+    capacidad o calendario de proyectos puede verificarse?
+
+    3. ¿Qué contratos sustentan los ingresos: duración, tarifas, cláusulas, clientes
+    y condiciones de renovación?
+
+    4. ¿Qué inversiones explican el FCF negativo y cuál es su retorno esperado, según
+    información verificable de la empresa?
+
+    5. ¿Cómo se reconcilian los ingresos, el margen bruto, el FCF y la deuda neta
+    reportados con los estados financieros de la compañía?
+
+    6. ¿Qué explica la variación del margen bruto entre FY 2025 y TTM al 2026-09-30,
+    y es sostenible?
+
+    7. ¿Cuál es el calendario de vencimientos, el costo de financiación y la capacidad
+    de atender el servicio de deuda?
+
+    8. ¿Qué significan y a qué períodos corresponden el crecimiento de ingresos de
+    48,36%, el margen operativo de 53,3%, el ROIC de 6,16%, el P/E de 25,98, el EV/EBITDA
+    de 19,49 y el FCF yield de 0% reportados por AOIF?
+
+    9. ¿Cuáles son los incentivos, la participación accionaria de insiders y la composición
+    e independencia del board?
+
+    10. ¿Cuál es el calendario de publicación de resultados y qué guía o hitos corporativos
+    podrían evaluar la conversión del crecimiento en FCF positivo?
+
+
+    **Estado de la investigación:** la evaluación es preliminar. La evidencia aportada
+    no establece ventaja competitiva, retornos sobre capital sostenibles, valoración
+    intrínseca ni calendario confirmado de catalizadores.'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": null, "field_sources": {"analyst_consensus":
     ["stockanalysis.com"], "beta_5y": ["stockanalysis.com"], "capex_history": ["stockanalysis.com"],
@@ -261,21 +639,27 @@ research_input_snapshot:
     ["stockanalysis.com"], "shares_outstanding": ["stockanalysis.com"], "short_pct_of_float":
     ["stockanalysis.com"], "short_ratio": ["stockanalysis.com"], "total_debt_history":
     ["stockanalysis.com"], "volume_avg": ["stockanalysis.com"]}, "observations": {},
-    "observed_at": "2026-11-20T17:55:53.455910+00:00", "period_end": "2026-09-30",
+    "observed_at": "2026-12-02T12:58:21.862578+00:00", "period_end": "2026-09-30",
     "sources_used": ["stockanalysis.com"]}'
   geography: ''
   insider_ownership: 0
   interest_coverage_ratio: N/D (sin dato verificado)
   moat_description: ''
-  name: GLNG
-  operating_margin: 53.3
+  name: Golar LNG Limited
+  operating_margin: 54.32
   prior_catalysts: *id001
   products: ''
   quote_currency: USD
-  recent_events: ''
+  recent_events: Golar LNG Limited designs, converts, owns, and operates marine infrastructure
+    for the liquefaction of natural gas. The company operates in two segments, FLNG,
+    and Corporate and Other. It engages in the regasification, storage, and liquefied
+    natural gas (LNG) carrier transportation operations; operation of floating liquefaction
+    natural gas (FLNG) vessels or projects; transportation of LNG carriers; and vessel
+    management activities. The company was founded in 1946 and is headquartered in
+    Hamilton,
   revenue: 484570000.0
   revenue_growth: 48.36
-  roic: 6.16
+  roic: 6.58
   scenario_financial_evidence:
     source_observations:
       cash_and_investments_history:
@@ -416,103 +800,123 @@ research_input_snapshot:
         unit: null
     validated_metric_observations: {}
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    75.0, "low": 44.5, "mean": 65.83, "median": 65.83, "observed_at": "2026-11-20T14:55:56.460438-03:00",
-    "sources": [{"as_of_date": "2026-11-20", "name": "stockanalysis", "observed_at":
-    "2026-11-20T14:55:56.460438-03:00", "observed_date": "2026-11-20", "target_price":
+    75.0, "low": 44.5, "mean": 65.83, "median": 65.83, "observed_at": "2026-12-02T09:58:24.920163-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T09:58:24.920163-03:00", "observed_date": "2026-12-02", "target_price":
     65.83, "url": "https://stockanalysis.com/stocks/glng/forecast/"}, {"as_of_date":
-    "2026-11-20", "name": "yfinance", "observed_at": "2026-11-20T14:55:56.460438-03:00",
-    "observed_date": "2026-11-20", "target_price": 65.83333, "url": "https://finance.yahoo.com/quote/GLNG/"}]},
+    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T09:58:24.920163-03:00",
+    "observed_date": "2026-12-02", "target_price": 65.83333, "url": "https://finance.yahoo.com/quote/GLNG/"}]},
     "current_quote": {"as_of_date": "2026-10-30", "currency": "USD", "price": 46.2400016784668,
     "sources": [{"as_of_date": "2026-10-30", "name": "yfinance", "url": "https://finance.yahoo.com/quote/GLNG/"}]}}'
-  sector: ''
+  sector: Energy
   ticker: GLNG
 research_trigger:
   discovery_snapshot_hash: 622962ee53e1897a4d6d942bb82f4eb993997d5536ddfd06c37285efc31e47b0
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: 2dfbc99cbda8f21e79bee119894d9cb1a9c19424f6ce67814730a7101e61678d
+    sha256: a3aef59ce7b4585b2dd976dd3b76ed3871b9c93283bfb48a38b27c8389eb929b
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   trigger_type: monthly
-  triggered_at: '2026-11-20T14:56:24.487542-03:00'
+  triggered_at: '2026-12-02T09:58:49.657326-03:00'
 resumen_ejecutivo: ''
 risk_flags:
 - metric: current_ratio
-  observation: 1.09 al 2026-09-30; no está por debajo del umbral.
-  source: https://stockanalysis.com/stocks/GLNG/statistics/
+  observation: 1.09 al 2026-09-30; no cruza el umbral configurado.
+  source:
+    name: StockAnalysis
+    url: https://stockanalysis.com/stocks/GLNG/statistics/
   threshold: below 0.5
 - metric: dilution_yoy_pct
-  observation: 'No evaluable: falta un conteo comparable de acciones del período anterior.'
-  threshold: above 10%
+  observation: 'No evaluable: falta una observación comparable de acciones para el
+    período anterior.'
+  source:
+    name: StockAnalysis
+    url: https://stockanalysis.com/stocks/GLNG/statistics/
+  threshold: above 10 percent
 - metric: interest_coverage
-  observation: La fuente reporta 0 al 2026-09-30, por debajo del umbral; requiere
-    verificación porque no se aporta gasto por intereses.
-  source: https://stockanalysis.com/stocks/GLNG/statistics/
+  observation: 0 reportado al 2026-09-30; requiere verificación porque el paquete
+    no aporta componentes ni metodología compatibles.
+  source:
+    name: StockAnalysis
+    url: https://stockanalysis.com/stocks/GLNG/statistics/
   threshold: below 2.0x
 - metric: negative_fcf_runway_months
-  observation: 'No evaluable: el paquete no aporta FCF mensual ni una tasa mensual
-    de consumo comparable.'
+  observation: 'No evaluable: el FCF TTM es negativo, pero el paquete no aporta la
+    serie mensual de burn requerida ni caja y FCF en unidades compatibles verificadas.'
+  source:
+    name: StockAnalysis
+    url: https://stockanalysis.com/stocks/glng/financials/
   threshold: below 12 months
 - metric: net_debt_ebitda
-  observation: 'No evaluable: la compatibilidad de unidad monetaria entre deuda, efectivo
-    y EBITDA no está validada.'
+  observation: 'No evaluable: faltan inputs permitidos compatibles para calcular el
+    ratio.'
+  source:
+    name: StockAnalysis
+    url: https://stockanalysis.com/stocks/glng/financials/
   threshold: above 4.0x
 - metric: share_count_cagr_3y_pct
-  observation: 'No evaluable: falta historial de acciones para un período comparable
-    de tres años.'
-  threshold: above 5%
+  observation: 'No evaluable: el paquete sólo contiene shares_outstanding puntual,
+    no serie de tres años.'
+  source:
+    name: StockAnalysis
+    url: https://stockanalysis.com/stocks/GLNG/statistics/
+  threshold: above 5 percent
 scenario_analysis:
-  as_of_date: '2026-11-20'
+  as_of_date: '2026-12-02'
   currency: USD
-  horizon_date: '2027-11-20'
+  horizon_date: '2027-12-02'
   scenarios:
   - falsifiers:
-    - Resultados posteriores documentan FCF positivo sostenido.
-    - Evidencia verificable muestra reducción de deuda neta y crecimiento rentable.
+    - Mejora financiera posterior verificable que muestre FCF sostenidamente mejor
+      y reducción de deuda.
     id: BEAR
     key_assumptions:
-    - El FCF negativo observado no mejora de forma suficiente.
-    - La deuda neta y la falta de evidencia sobre retornos de reinversión limitan
-      la valoración.
-    rationale: Ancla en el extremo bajo observado del consenso de analistas, no valoración
-      intrínseca propia. Representa el resultado adverso plausible si la expansión
-      de ingresos no se convierte en caja y persisten FCF negativo y deuda neta.
+    - La presión de FCF observada persiste o la mejora operativa no se convierte en
+      caja.
+    - El ancla representa el extremo bajo del consenso observado, no una previsión
+      propia.
+    rationale: Ancla baja del rango de objetivos de analistas observado, no valoración
+      intrínseca. Es consistente con un resultado desfavorable plausible en el que
+      el FCF negativo y el endeudamiento reportado pesen más que la mejora operativa
+      reciente.
     sources:
-    - as_of_date: '2026-11-20'
-      name: stockanalysis
+    - as_of_date: '2026-12-02'
+      name: StockAnalysis, consenso de objetivos
       url: https://stockanalysis.com/stocks/glng/forecast/
     - as_of_date: '2026-09-30'
-      name: stockanalysis.com
+      name: StockAnalysis, financials
       url: https://stockanalysis.com/stocks/glng/financials/
     target_price: 44.5
   - falsifiers:
-    - Ingresos o margen bruto se deterioran en períodos posteriores.
-    - El FCF sigue negativo sin evidencia de mejora y la deuda neta aumenta.
+    - Deterioro de ingresos o márgenes, o persistencia de FCF negativo sin evidencia
+      de financiación sostenible.
     id: BULL
     key_assumptions:
-    - Se mantiene el crecimiento de ingresos observado entre FY 2022 y FY 2025.
-    - La mejora de margen bruto TTM se sostiene y se refleja en generación de caja.
-    rationale: Ancla en el extremo alto observado del consenso de analistas, no valoración
-      intrínseca propia. Representa el resultado favorable plausible si el crecimiento
-      de ingresos y el margen bruto observados se sostienen y la conversión a caja
-      mejora.
+    - La mejora de ingresos y margen TTM resulta sostenible.
+    - El ancla representa el extremo alto del consenso observado, no una previsión
+      propia.
+    rationale: Ancla alta del rango de objetivos de analistas observado, no valoración
+      intrínseca. Es consistente con un resultado favorable plausible si la mejora
+      de ingresos y margen TTM se sostiene y se traduce en mejor generación de caja;
+      el paquete no verifica esa conversión.
     sources:
-    - as_of_date: '2026-11-20'
-      name: stockanalysis
+    - as_of_date: '2026-12-02'
+      name: StockAnalysis, consenso de objetivos
       url: https://stockanalysis.com/stocks/glng/forecast/
     - as_of_date: '2026-09-30'
-      name: stockanalysis.com
+      name: StockAnalysis, financials
       url: https://stockanalysis.com/stocks/glng/financials/
     target_price: 75.0
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 67.28
+score_general: 53
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-11-20T14:55:56.460438-03:00'
+  calculado_at: '2026-12-02T09:58:24.920163-03:00'
   fuentes:
     stockanalysis: 65.83
     yfinance: 65.83333
@@ -520,24 +924,25 @@ target_consensus:
   n_fuentes: 2
   promedio: 65.83
   source_references:
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-11-20T14:55:56.460438-03:00'
-    observed_date: '2026-11-20'
+    observed_at: '2026-12-02T09:58:24.920163-03:00'
+    observed_date: '2026-12-02'
     target_price: 65.83
     url: https://stockanalysis.com/stocks/glng/forecast/
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: yfinance
-    observed_at: '2026-11-20T14:55:56.460438-03:00'
-    observed_date: '2026-11-20'
+    observed_at: '2026-12-02T09:58:24.920163-03:00'
+    observed_date: '2026-12-02'
     target_price: 65.83333
     url: https://finance.yahoo.com/quote/GLNG/
   target_high: 75.0
   target_low: 44.5
-tesis_inversion: La tesis común es que el crecimiento de ingresos y el margen bruto
-  puedan sostener una expansión económica del negocio, mientras la generación de FCF
-  y la deuda determinan si ese crecimiento crea valor para el accionista. La evidencia
-  disponible no permite validar retornos sobre capital, reinversión productiva ni
-  ventajas competitivas duraderas.
+tesis_inversion: Golar LNG opera infraestructura marítima para licuefacción de gas
+  natural, con segmentos FLNG y Corporate and Other. La tesis a investigar es si el
+  crecimiento de ingresos y la mejora reciente del margen bruto pueden convertirse
+  en generación de caja suficiente para respaldar la inversión y la deuda; el paquete
+  no contiene datos de capacidad, contratos, retornos sobre capital, mercado direccionable
+  ni penetración para demostrarlo.
 ticker: GLNG
 version: '3.0'

@@ -1,19 +1,20 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Los ingresos del FY 2027 crecen menos del 10% frente al FY 2026.
+  - condition: Los ingresos del segmento FLNG de 2027 crecen menos del 10% frente
+      a 2026 o disminuyen.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El margen EBITDA ajustado del FY 2027 mejora al menos 2 puntos porcentuales
-      frente al FY 2026.
+  - condition: El aumento comunicado depende principalmente de partidas no recurrentes
+      y los ingresos recurrentes del segmento no crecen.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Los ingresos del FY 2027 crecen menos del 10% frente al FY 2026.
-  - El margen EBITDA ajustado del FY 2027 mejora al menos 2 puntos porcentuales frente
-    al FY 2026.
+  - Los ingresos del segmento FLNG de 2027 crecen menos del 10% frente a 2026 o disminuyen.
+  - El aumento comunicado depende principalmente de partidas no recurrentes y los
+    ingresos recurrentes del segmento no crecen.
   horizon: medio
   id: H1-OPP-MB-GLNG
   opportunity_id: OPP-MB-GLNG
@@ -23,113 +24,165 @@ hypotheses:
     deadline: '2028-03-31'
     expected: 10.0
     met: null
-    metric: Crecimiento de ingresos FY 2027 frente a FY 2026
-    prediction: En el ejercicio fiscal 2027, los ingresos aumentarán al menos un 10%
-      frente al ejercicio fiscal 2026, mientras que el margen EBITDA ajustado mejorará
-      menos de 2 puntos porcentuales frente al FY 2026.
-    unit: '%'
+    metric: Crecimiento interanual de ingresos del segmento FLNG en 2027
+    prediction: Los ingresos del segmento FLNG en el ejercicio fiscal 2027 serán al
+      menos un 10% superiores a los del ejercicio fiscal 2026, según los estados financieros
+      anuales publicados hasta la fecha objetivo.
+    unit: porcentaje mínimo
   priority: important
   probability: 0.5
-  rationale: La operación de activos FLNG puede impulsar los ingresos, pero el crecimiento
-    por sí solo no demuestra una mejora de la rentabilidad económica. La evidencia
-    disponible señala FCF TTM negativo y no permite validar ventajas competitivas
-    duraderas ni reinversión productiva.
-  review_trigger: Dejar de creerla cuando se publiquen los resultados auditados del
-    FY 2027 si el crecimiento de ingresos alcanza el 10% o más y el margen EBITDA
-    ajustado mejora al menos 2 puntos porcentuales.
+  rationale: La tesis plantea que los ingresos y el margen bruto recientes han mejorado,
+    pero no aporta datos que demuestren que esa mejora sea sostenible. Si la utilización,
+    disponibilidad o contribución de los activos FLNG aumenta, debería observarse
+    en mayores ingresos segmentados durante el ejercicio.
+  review_trigger: Dejar de creerla si los resultados anuales de 2027 muestran un crecimiento
+    de ingresos FLNG inferior al 10% frente a 2026.
   secondary_hypotheses: []
-  statement: GLNG aumentará sus ingresos en el ejercicio fiscal 2027, pero ese crecimiento
-    no se traducirá en una expansión material del margen EBITDA.
+  statement: La actividad FLNG de Golar LNG crecerá en 2027, y el aumento de ingresos
+    del segmento reflejará una mejora operativa sostenida, no únicamente efectos contables
+    o extraordinarios.
   status: ACTIVE
   ticker: GLNG
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El FCF acumulado de los doce meses terminados en la fecha objetivo
-      es cero o positivo.
+  - condition: El flujo de caja operativo menos las compras de propiedades, planta
+      y equipo es igual o inferior a cero en 2027.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La deuda neta al cierre del período es menos de 100 millones de dólares
-      superior a la última cifra disponible al 2026-11-20.
+  - condition: La cifra solo resulta positiva al incluir ventas de activos u otros
+      cobros extraordinarios.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El FCF acumulado de los doce meses terminados en la fecha objetivo es cero o positivo.
-  - La deuda neta al cierre del período es menos de 100 millones de dólares superior
-    a la última cifra disponible al 2026-11-20.
+  - El flujo de caja operativo menos las compras de propiedades, planta y equipo es
+    igual o inferior a cero en 2027.
+  - La cifra solo resulta positiva al incluir ventas de activos u otros cobros extraordinarios.
   horizon: medio
   id: H2-OPP-MB-GLNG
   opportunity_id: OPP-MB-GLNG
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-20'
-    expected: 100.0
+    deadline: '2028-03-31'
+    expected: 0.0
     met: null
-    metric: Aumento de deuda neta frente a la última cifra disponible al 2026-11-20
-    prediction: Para el período de doce meses terminado el 2027-11-20, el FCF acumulado
-      será inferior a cero y la deuda neta reportada será al menos 100 millones de
-      dólares superior a la última deuda neta reportada disponible al 2026-11-20.
-    unit: millones de dólares
+    metric: Flujo de caja operativo menos compras de propiedades, planta y equipo
+      en 2027
+    prediction: En el ejercicio fiscal 2027, el flujo de caja operativo menos las
+      compras de propiedades, planta y equipo será superior a cero, excluyendo ingresos
+      por ventas de activos y otros cobros extraordinarios identificables.
+    unit: millones de USD, estrictamente superior a cero
   priority: critical
   probability: 0.5
-  rationale: El FCF TTM reportado es negativo y la deuda neta aumentó frente al FY
-    2025. Si el crecimiento operativo no se convierte en caja después de inversiones,
-    GLNG tendrá dificultades para reducir su apalancamiento con recursos internos.
-  review_trigger: Dejar de creerla si un informe trimestral publicado antes del 2027-11-20
-    muestra FCF positivo en los últimos doce meses y deuda neta inferior a la cifra
-    de referencia del 2026-11-20; en todo caso, reevaluar con los resultados del tercer
-    trimestre de 2027.
+  rationale: La preocupación central es que las inversiones puedan absorber la caja
+    generada por la mejora de ingresos y márgenes. Una generación de caja libre positiva,
+    calculada sin incluir ventas de activos, sería evidencia observable de que el
+    negocio puede financiar parte de su inversión con recursos propios.
+  review_trigger: Dejar de creerla cuando la información anual de 2027 confirme flujo
+    de caja libre negativo o positivo únicamente por cobros extraordinarios.
   secondary_hypotheses:
   - H1-OPP-MB-GLNG
-  statement: La generación de caja de GLNG seguirá siendo insuficiente para reducir
-    la deuda neta durante los próximos doce meses.
+  statement: El crecimiento del negocio se traducirá en generación de caja libre positiva
+    en 2027, después de cubrir las inversiones de capital.
   status: ACTIVE
   ticker: GLNG
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total de GLNG iguala o supera al del S&P 500 durante
-      el período.
+  - condition: La deuda neta al cierre de 2027 es igual o superior a la registrada
+      al cierre de 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: GLNG queda por debajo del S&P 500 por menos de 10 puntos porcentuales.
+  - condition: La reducción aparente se debe exclusivamente a una reclasificación
+      contable, a la venta de activos o a un cambio en la definición de deuda neta.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total de GLNG iguala o supera al del S&P 500 durante el período.
-  - GLNG queda por debajo del S&P 500 por menos de 10 puntos porcentuales.
+  - La deuda neta al cierre de 2027 es igual o superior a la registrada al cierre
+    de 2026.
+  - La reducción aparente se debe exclusivamente a una reclasificación contable, a
+    la venta de activos o a un cambio en la definición de deuda neta.
   horizon: medio
   id: H3-OPP-MB-GLNG
   opportunity_id: OPP-MB-GLNG
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-20'
-    expected: -10.0
+    deadline: '2028-03-31'
+    expected: 5.0
     met: null
-    metric: Rendimiento total relativo de GLNG frente al S&P 500
-    prediction: Entre el 2026-11-20 y el 2027-11-20, el rendimiento total de GLNG,
-      incluidos dividendos, quedará al menos 10 puntos porcentuales por debajo del
-      rendimiento total del S&P 500.
-    unit: puntos porcentuales
-  priority: important
+    metric: Reducción de deuda neta entre el cierre de 2026 y el cierre de 2027
+    prediction: La deuda neta al 31 de diciembre de 2027 será al menos un 5% inferior
+      a la deuda neta al 31 de diciembre de 2026, calculada como deuda financiera
+      total menos efectivo y equivalentes.
+    unit: porcentaje mínimo
+  priority: critical
   probability: 0.5
-  rationale: El crecimiento de ingresos no basta para justificar una revalorización
-    si no se acompaña de generación de caja y desapalancamiento. La evidencia disponible
-    indica FCF TTM negativo y deuda neta superior a la reportada para FY 2025, sin
-    información suficiente para confirmar retornos sobre capital sostenibles.
-  review_trigger: Dejar de creerla al cierre del 2027-11-20 si la diferencia de rendimiento
-    total frente al S&P 500 es superior a -10 puntos porcentuales.
+  rationale: La deuda elevada puede contrarrestar la mejora operativa si la inversión
+    y otros usos de caja requieren financiación adicional. Una reducción verificable
+    de deuda neta mostraría que la caja disponible alcanza para atender tanto las
+    necesidades del negocio como el desapalancamiento.
+  review_trigger: Dejar de creerla si los estados financieros de cierre de 2027 muestran
+    una reducción de deuda neta inferior al 5% frente al cierre de 2026, una vez aplicadas
+    definiciones comparables.
   secondary_hypotheses:
   - H2-OPP-MB-GLNG
-  statement: La acción de GLNG tendrá un rendimiento total inferior al del S&P 500
-    durante los doce meses siguientes al corte, porque el FCF negativo y el aumento
-    de deuda limitarán la valoración que el mercado esté dispuesto a asignarle.
+  statement: La generación de caja de 2027 permitirá reducir la deuda neta de Golar
+    LNG, en lugar de financiar el crecimiento principalmente con nuevo endeudamiento.
+  status: ACTIVE
+  ticker: GLNG
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La rentabilidad total de GLNG menos la de XLE es inferior a 10 puntos
+      porcentuales durante el periodo definido.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: GLNG registra una rentabilidad total negativa en el periodo, aunque
+      supere a XLE.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La rentabilidad total de GLNG menos la de XLE es inferior a 10 puntos porcentuales
+    durante el periodo definido.
+  - GLNG registra una rentabilidad total negativa en el periodo, aunque supere a XLE.
+  horizon: medio
+  id: H4-OPP-MB-GLNG
+  opportunity_id: OPP-MB-GLNG
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-02'
+    expected: 10.0
+    met: null
+    metric: Rentabilidad total de GLNG menos rentabilidad total de XLE a doce meses
+    prediction: Entre el 2 de diciembre de 2026 y el 2 de diciembre de 2027, la rentabilidad
+      total de GLNG, incluidos dividendos, superará en al menos 10 puntos porcentuales
+      la rentabilidad total de XLE, medida en dólares estadounidenses.
+    unit: puntos porcentuales mínimos
+  priority: important
+  probability: 0.5
+  rationale: El mercado podría reconocer una mejora en la calidad de la generación
+    de caja y una reducción del riesgo financiero si los resultados confirman las
+    hipótesis operativa y de desapalancamiento. La comparación con XLE permite evaluar
+    la predicción frente a un referente observable del sector, sin asumir un precio
+    objetivo absoluto.
+  review_trigger: Dejar de creerla al cierre del 2 de diciembre de 2027 si no se alcanza
+    la ventaja mínima de 10 puntos porcentuales, o si GLNG termina el periodo con
+    rentabilidad total negativa.
+  secondary_hypotheses:
+  - H1-OPP-MB-GLNG
+  - H3-OPP-MB-GLNG
+  statement: Si Golar demuestra crecimiento FLNG y desapalancamiento, su rentabilidad
+    total para el accionista superará la del ETF sectorial de energía XLE durante
+    los siguientes doce meses.
   status: ACTIVE
   ticker: GLNG
   version: 1

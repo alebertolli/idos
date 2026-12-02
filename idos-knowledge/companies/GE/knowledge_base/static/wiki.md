@@ -1,149 +1,149 @@
 ## 1. Visión General de la Compañía
 
-GE Aerospace diseña, desarrolla, fabrica y presta servicio a motores aeronáuticos, componentes y sistemas para la aviación comercial y de defensa. Su actividad abarca desde ingeniería y certificación hasta fabricación, integración y servicios posteriores a la venta. Los productos indicados incluyen motores para aeronaves comerciales y de negocios, aplicaciones aeroderivadas, y motores y sistemas de propulsión para defensa.
+GE Aerospace diseña, desarrolla, fabrica y presta servicio a motores aeronáuticos, componentes y sistemas relacionados. Atiende la aviación comercial y ejecutiva, así como aplicaciones de defensa y aeroderivadas. Su cadena de valor abarca ingeniería y certificación, fabricación y entrega, y servicios posteriores para la base instalada.
 
-El modelo combina la venta de motores y equipos originales con ingresos potencialmente recurrentes por mantenimiento, reparación y revisión (MRO), repuestos y servicio a la base instalada. Los clientes descritos incluyen aerolíneas, operadores comerciales y empresas de aviación de negocios. La información aportada no especifica la distribución geográfica de ingresos.
+El modelo combina ventas iniciales de motores y componentes con ingresos recurrentes de mantenimiento, reparación, revisión (MRO) y repuestos. Esta combinación vincula el desempeño del negocio con la actividad aérea, las necesidades de mantenimiento de las flotas y los contratos de defensa.
 
-**Contexto de la evidencia:** Los datos de AOIF y DDD se reciben con fecha de referencia 2026-12-01 cuando se indica; varias métricas financieras carecen de período, metodología o fuente explícitos. Por tanto, deben tratarse como datos aportados, no como cifras verificadas de forma independiente.
+La industria es de ciclo largo, intensiva en ingeniería y capital, y sujeta a estrictos requisitos de seguridad y certificación. GE Aerospace compite en el ecosistema aeroespacial junto con compañías como [[RTX]], [[LMT]] y [[HON]]. La lista de empresas del mismo sector o relacionadas en la wiki existente incluye también [[ASR]], [[CAAP]], [[CAR]], [[CAT]], [[DAL]], [[DE]], [[EFX]], [[FDX]], [[JCI]], [[MMM]], [[PAM]], [[PBI]], [[SIEGY]], [[SNA]] y [[UNP]]; no todas son competidores directos.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-### Fuentes de ingresos y drivers
+### Drivers de ingresos
 
-- Venta de motores, componentes y sistemas para aeronaves comerciales, de negocios y de defensa.
-- Servicios, mantenimiento y repuestos asociados a la base instalada. La recurrencia potencial es una característica del modelo descrito, pero los datos aportados no cuantifican su contribución a los ingresos.
-- Demanda de motores nuevos, vinculada en términos generales a la producción de aeronaves.
-- Posible crecimiento de contratos de defensa, señalado como catalizador en DDD.
+- Venta de motores y componentes para aviación comercial, ejecutiva y aplicaciones aeroderivadas.
+- Motores y sistemas de propulsión para defensa.
+- Mantenimiento, reparación, revisión y venta de repuestos asociados a la base instalada.
+- Demanda de nuevos motores, actividad de las flotas y contratos de defensa y modernización.
 
-### Moat y competencia
+### Moat y dinámica competitiva
 
-AOIF califica la amplitud del moat como **amplia** y la posición competitiva como **líder**. La justificación aportada incluye certificaciones y barreras regulatorias, conocimiento técnico, propiedad intelectual, relaciones con fabricantes de aeronaves y una base instalada que puede favorecer la demanda de servicios y repuestos. Se trata de una evaluación cualitativa; no se proporcionan datos comparativos que permitan medir la cuota de mercado o validar la amplitud de estas ventajas.
+El análisis aportado califica la amplitud del moat como amplia y la posición competitiva como líder. Las ventajas identificadas son:
 
-La industria se describe como intensiva en capital, tecnología y regulación, con largos ciclos de desarrollo y exigencias elevadas de seguridad. Estas características pueden favorecer a proveedores establecidos, aunque también elevan los costes de desarrollo y los riesgos de calidad y durabilidad.
+- Certificaciones y barreras de entrada asociadas a la seguridad y regulación.
+- Conocimiento técnico acumulado y escala industrial.
+- Relaciones de largo plazo con fabricantes y operadores.
+- Base instalada que permite monetizar servicios y repuestos durante el ciclo de vida de los motores.
 
-Entre las compañías de la misma industria o sectores relacionados en la lista proporcionada figuran [[RTX]] y [[LMT]], relevantes como referencias de exposición aeroespacial y de defensa. La lista también incluye compañías de transporte, manufactura e industria como [[CAT]], [[DE]] y [[SIEGY]]; su inclusión no implica que sean competidores directos en motores aeronáuticos.
+La demanda se beneficia de la actividad aérea y de las necesidades de renovación y mantenimiento de flotas, pero puede verse afectada por ciclos económicos, limitaciones de proveedores y problemas de calidad o fiabilidad. La evidencia disponible no cuantifica la cuota de mercado ni compara de forma directa a GE Aerospace con competidores específicos como [[RTX]] o [[HON]].
 
 ## 3. Perfil Financiero
 
-Las cifras de la tabla reflejan los datos suministrados. Salvo indicación expresa, no se especifican período, definición ni metodología comparables.
+Las métricas siguientes se reproducen tal como fueron aportadas. Salvo indicación expresa, no se especifican periodo, metodología o denominador suficientes para validarlas de forma independiente.
 
-| Métrica | Valor informado | Período / observación |
-|---|---:|---|
-| Crecimiento de ingresos | 19,63% | AOIF; período y fuente no especificados |
-| CAGR de ingresos a 3 años | No disponible | DDD indica que el cálculo se descartó por falta de referencias explícitas a sus inputs |
-| Margen operativo | 19,68% | AOIF; período y metodología no especificados |
-| ROIC | 31,78% | AOIF; período y metodología no especificados |
-| Crecimiento del FCF | 24,43% | TTM terminado el 2026-09-30; reportado por DDD |
-| FCF yield | 0 | AOIF; no se aclara si es un cálculo o falta de información |
-| P/E | 38,74x | AOIF; fecha y metodología no especificadas |
-| EV/EBITDA | 30,59x | AOIF; fecha y metodología no especificadas |
-| Deuda neta / EBITDA | 0,93x | DDD, con fuente Stock Analysis al 2026-12-01 |
-| Cobertura de intereses | 0 | DDD, con fuente Stock Analysis al 2026-12-01 |
+| Métrica | Valor reportado | Periodo / fuente | Observaciones |
+|---|---:|---|---|
+| Crecimiento de ingresos | 19,63% | Periodo no especificado; AOIF | La fuente advierte que faltan periodo, metodología y denominador para validar la cifra. |
+| CAGR de ingresos a 3 años | No disponible | Periodo indicado: 30-09-2026; [Stock Analysis](https://stockanalysis.com/stocks/ge/financials/) | El cálculo fue descartado por falta de referencias explícitas a los inputs de evidencia. |
+| Margen operativo | 19,68% | Periodo no especificado; AOIF | Cifra aportada sin metodología detallada. |
+| ROIC | 31,78% | Periodo no especificado; AOIF | Deben validarse periodo, definición y comparabilidad. |
+| Crecimiento de FCF | 24,43% | TTM, interanual; periodo indicado: 30-09-2026; [Stock Analysis](https://stockanalysis.com/stocks/ge/financials/) | Reportado; no se proporciona una serie temporal adicional. |
+| Conversión de FCF | No disponible | AOIF | No se aportan cifras de flujo de caja libre ni una serie para calcularla. |
+| FCF yield | 0 | Periodo no especificado; AOIF | Valor informado; metodología no especificada. |
+| P/E | 38,89 | Periodo no especificado; AOIF | No se incluye fecha de mercado ni metodología. |
+| EV/EBITDA | 30,91 | Periodo no especificado; AOIF | No se incluye fecha de mercado ni metodología. |
+| Precio actual usado en el análisis | USD 336,89 | Fecha no especificada; DDD | No debe interpretarse como cotización vigente. |
+| Cobertura de intereses | 0 | Periodo no especificado; DDD | Marcada como inferior al umbral de 2,0; el dato y su cálculo requieren validación. |
+| Volatilidad de precio | 32% | 90 días; DDD | Se reporta como factor de riesgo para inversores de corto plazo. |
+| Dilución interanual | No disponible | DDD | No evaluada por falta de datos. |
 
-AOIF describe la tendencia financiera como **mejorando**, pero advierte que faltan período, metodología y fuente para varias métricas. También señala que no hay datos suficientes para cuantificar la conversión de beneficios a flujo de caja libre. DDD registra un crecimiento del FCF del 24,43% para el TTM terminado el 2026-09-30, pero ese dato aislado no permite evaluar la conversión ni la sostenibilidad del flujo.
-
-La cobertura de intereses de cero aparece como señal de riesgo en DDD, aunque el input no explica su cálculo ni conciliación con otras métricas financieras. Debe verificarse antes de interpretarla como ausencia efectiva de capacidad para cubrir intereses. La razón deuda neta/EBITDA reportada es 0,93x; DDD la presenta como riesgo, aunque es inferior al umbral de 4,0 citado en el mismo análisis.
-
-**Fuentes financieras aportadas:**
-
-- Stock Analysis, estados financieros: https://stockanalysis.com/stocks/ge/financials/ (consultado según el input el 2026-12-01).
-- Stock Analysis, estadísticas: https://stockanalysis.com/stocks/GE/statistics/ (consultado según el input el 2026-12-01).
+El análisis de calidad empresarial califica la calidad como **Medium**: reconoce crecimiento de ingresos y márgenes, pero señala liquidez neta negativa y cobertura de intereses débil. La tendencia financiera figura como “mejorando” en AOIF, aunque su validación depende de confirmar las definiciones y periodos de las cifras.
 
 ## 4. Management y Gobierno Corporativo
 
-AOIF califica provisionalmente la calidad del management como **buena**, la asignación de capital como **creadora de valor** y el alineamiento de insiders como **moderado**. No se aportan datos específicos sobre la compensación ejecutiva, participación accionaria de insiders, historial detallado de decisiones de capital, objetivos de gestión ni composición del consejo de administración.
+La evaluación aportada califica la calidad del management como buena, la asignación de capital como creadora de valor y el alineamiento de insiders como moderado. La valoración favorable se atribuye a la disciplina operativa, el foco en el negocio aeroespacial y la simplificación de la estructura empresarial.
 
-Estas evaluaciones no permiten concluir de forma independiente cómo se alinean los incentivos con los accionistas ni valorar la supervisión del board. La calidad del liderazgo y el gobierno corporativo requieren investigación adicional con información primaria.
+No se proporcionan nombres, trayectoria individual de ejecutivos, estructura o composición del board, métricas de remuneración, participación accionaria de insiders ni detalles de los incentivos. Por tanto, estas valoraciones deben tratarse como conclusiones preliminares y no como una evaluación verificable de gobierno corporativo.
 
 ## 5. Tesis de Inversión
 
-### Caso alcista
+La tesis alcista es que GE Aerospace podría beneficiarse de la recuperación de la actividad aérea y de su posición en motores, mientras monetiza su base instalada mediante servicios y repuestos. Los contratos de defensa y la modernización de flotas podrían diversificar la demanda y aportar estabilidad frente a la aviación comercial.
 
-- **Posición competitiva:** AOIF describe a GE Aerospace como líder y atribuye su ventaja a certificaciones, capacidades técnicas, propiedad intelectual, relaciones con fabricantes y una amplia base instalada. Si estas ventajas se mantienen, podrían respaldar ventas de motores y servicios durante largos ciclos de vida.
-- **Potencial de ingresos recurrentes:** El modelo incluye MRO y repuestos para motores en servicio. AOIF señala que la base instalada puede favorecer ingresos de servicios, aunque no cuantifica su peso ni su crecimiento.
-- **Crecimiento y generación de efectivo:** AOIF informa crecimiento de ingresos del 19,63%; DDD reporta crecimiento del FCF del 24,43% en TTM al 2026-09-30. El CAGR de ingresos a tres años, sin embargo, no está disponible en DDD porque no se identificaron inputs explícitos para calcularlo.
-- **Catalizadores potenciales:** El lanzamiento de una próxima generación de motores comerciales y el crecimiento de contratos de defensa se plantean como catalizadores. Los inputs no proporcionan fechas confirmadas ni detalles de programas o contratos concretos.
-- **Escenario alcista suministrado:** Para el horizonte hasta el 2027-12-01, el escenario BULL plantea un precio objetivo de **USD 431**, bajo los supuestos de CAGR de ingresos de al menos 13% y margen bruto de al menos 32%, junto con reducción de deuda neta. Es un escenario condicionado, no una estimación independiente ni una proyección verificada.
+Evidencia y argumentos aportados:
 
-El score general de DDD es 69 y su clasificación de oportunidad es Growth. Son resultados del marco de análisis aportado y no deben interpretarse como una recomendación o valoración confirmada.
+- AOIF describe un modelo que combina ventas iniciales con ingresos posteriores de mantenimiento y repuestos.
+- El análisis competitivo atribuye a la empresa barreras de certificación, escala, conocimiento técnico y relaciones de largo plazo.
+- DDD reporta un crecimiento interanual del FCF TTM de 24,43%, con referencia a [Stock Analysis](https://stockanalysis.com/stocks/ge/financials/); el periodo indicado es el 30-09-2026.
+- AOIF aporta crecimiento de ingresos de 19,63%, margen operativo de 19,68% y ROIC de 31,78%, pero no especifica la metodología ni el periodo necesario para validarlos.
+- DDD identifica como catalizadores la recuperación de pedidos de motores comerciales y los contratos de defensa y modernización.
+
+La tesis depende de que el crecimiento se traduzca en márgenes y efectivo sostenibles, y de que la empresa mantenga la fiabilidad de sus productos y su capacidad de atender la demanda.
 
 ## 6. Riesgos y Contra-Tesis
 
 ### Caso bajista y riesgos clave
 
-- **Calidad y durabilidad de producto:** Defectos, problemas de durabilidad o interrupciones de servicio podrían generar costes de reparación, reclamaciones y daño reputacional. AOIF asigna impacto alto y probabilidad media.
-- **Dependencias operativas y comerciales:** Dependencia de fabricantes de aeronaves, clientes importantes y proveedores de componentes o materiales críticos. AOIF asigna impacto alto y probabilidad media.
-- **Rentabilidad, liquidez y cobertura:** DDD califica la calidad del negocio como mixta y señala liquidez limitada y cobertura de intereses de cero. La cifra de cobertura requiere validación; no se aportan datos suficientes para reconciliarla.
-- **Valoración exigente:** AOIF informa P/E de 38,74x y EV/EBITDA de 30,59x, junto con margen de seguridad insuficiente. Al no conocerse la fecha y metodología de los múltiplos, deben confirmarse antes de utilizarlos.
-- **Ejecución y márgenes:** Una desaceleración del crecimiento o un deterioro del margen bruto podría debilitar la generación de efectivo y las expectativas incorporadas en la valoración.
-- **Riesgo de sobrevaloración:** DDD plantea que el mercado podría infravalorar el riesgo financiero y que los objetivos de consenso más altos podrían depender de supuestos de crecimiento no respaldados. La evidencia disponible no permite determinar por sí sola el valor razonable.
+- **Calidad, fiabilidad o seguridad:** fallas en motores podrían ocasionar garantías, inspecciones, aeronaves inmovilizadas y daño reputacional. AOIF asigna a este riesgo impacto alto y probabilidad media.
+- **Proveedores y capacidad productiva:** limitaciones en la cadena de suministro o en la capacidad de producción podrían retrasar entregas y servicios. AOIF asigna impacto alto y probabilidad media.
+- **Financiamiento:** la cobertura de intereses reportada de 0, por debajo del umbral de 2,0 empleado en el análisis, podría limitar la capacidad de financiar inversiones sin aumentar deuda. El dato requiere validación.
+- **Demanda cíclica:** una recesión prolongada del tráfico aéreo podría frenar pedidos, utilización de flotas y servicios.
+- **Regulación y certificación:** problemas regulatorios o demoras en certificaciones de motores podrían afectar el calendario de entregas y la adopción.
+- **Valoración:** AOIF califica el margen de seguridad como insuficiente; los múltiplos reportados son elevados, aunque su fecha y metodología no están especificadas.
+- **Volatilidad:** DDD reporta una volatilidad de precio de 32% a 90 días, lo que aumenta la incertidumbre para inversores de corto plazo.
+- **Dilución:** no hay datos interanuales suficientes para evaluarla.
 
-### Escenarios aportados por DDD
+### Falsadores de la tesis alcista
 
-| Escenario | Precio objetivo | Supuestos principales | Falsificadores indicados |
-|---|---:|---|---|
-| BEAR | USD 280 | Crecimiento anual de ingresos inferior al 6%, margen bruto inferior al 28%, menor crecimiento y aumento de deuda neta | Ingresos TTM superiores a USD 55.000 millones; margen bruto superior al 30% en FY 2025 |
-| BULL | USD 431 | CAGR de ingresos de al menos 13%, margen bruto de al menos 32% y reducción de deuda neta | Crecimiento de ingresos inferior a USD 50.000 millones en TTM; margen bruto por debajo del 30% en FY 2025 |
-
-Los horizontes de estas condiciones no están completamente aclarados. Los falsificadores mencionan FY 2025, mientras que el análisis está fechado el 2026-12-01; su aplicabilidad y cronología deben verificarse.
-
-### Falsadores de la tesis
-
-DDD enumera como falsadores:
-
-- Persistencia de una cobertura de intereses de cero, una vez validada la métrica.
-- Deterioro del margen bruto.
+- Recesión prolongada del tráfico aéreo.
+- Problemas regulatorios en la certificación de motores.
+- Caída de la demanda de aviación comercial o aumento de costes de materias primas que erosione los márgenes.
+- Desaceleración del crecimiento y del FCF por debajo de los supuestos del escenario alcista.
 
 ## 7. Catalizadores y Timeline
 
-| Catalizador | Fecha esperada | Impacto potencial | Evidencia disponible |
-|---|---|---|---|
-| Próxima generación de motores comerciales | No especificada | Podría respaldar la demanda de motores y servicios si el programa avanza y se ejecuta satisfactoriamente | Señalado por DDD; sin calendario ni programa identificado |
-| Crecimiento de contratos de defensa | No especificada | Podría ampliar la actividad de defensa y sus ingresos | Señalado por DDD; no se identifican contratos concretos |
-| Evolución de ingresos, márgenes y deuda neta | Seguimiento hasta el horizonte de escenarios del 2027-12-01 | Determinaría si se cumplen los supuestos de los escenarios bajista y alcista | Escenarios DDD, fechados el 2026-12-01 |
-| Actualización de métricas financieras y cobertura de intereses | No especificada | Aclararía la capacidad de servicio de deuda y la generación de efectivo | Riesgo indicado por DDD; metodología pendiente de validar |
+No se aportan fechas específicas para los catalizadores comerciales o de defensa. El horizonte de escenarios informado va del **02-12-2026 al 02-12-2027**.
 
-Los dos catalizadores de DDD citan la página de estados financieros de Stock Analysis, no documentación específica de programas o contratos. Por ello, no se consideran fechas o hitos confirmados.
+| Catalizador o evento | Fecha esperada | Impacto potencial según la investigación |
+|---|---|---|
+| Aumento de pedidos de motores comerciales tras la pandemia | Sin fecha especificada | Podría impulsar ingresos y margen bruto. |
+| Contratos de defensa y modernización de flotas militares | Sin fecha especificada | Podrían diversificar fuentes de ingresos y mejorar la estabilidad. |
+| Crecimiento sostenido de la demanda de motores comerciales y defensa | Horizonte de evaluación: 02-12-2026 a 02-12-2027 | Elemento central de la hipótesis de revalorización; no se aporta calendario contractual. |
+| Seguimiento de fiabilidad, certificaciones y capacidad de suministro | Continuo; sin hitos fechados | La resolución favorable reduciría riesgos operativos; problemas podrían falsar la tesis. |
+
+Los escenarios DDD presentan precios objetivo a 12 meses de USD 280 en el escenario bajista y USD 431 en el alcista. Son resultados de escenarios, no eventos fechados ni objetivos validados de forma independiente.
 
 ## 8. Marco de Valoración
 
-AOIF informa múltiplos elevados y margen de seguridad insuficiente, pero no proporciona precio actual verificable, acciones diluidas, proyecciones propias ni un flujo de caja libre verificable para calcular un valor intrínseco independiente.
+AOIF indica que no es posible estimar rigurosamente el valor intrínseco con los datos disponibles: faltan precio de mercado con fecha, FCF normalizado, crecimiento de largo plazo, coste de capital y deuda neta. También califica el margen de seguridad como insuficiente.
 
-### Métodos apropiados para profundizar
+Para valorar el negocio, convendría priorizar un enfoque de flujo de caja descontado con escenarios, complementado por múltiplos comparables. La valoración debería distinguir, en la medida que existan datos, los ingresos iniciales por motores de los servicios y repuestos vinculados a la base instalada. Los múltiplos P/E de 38,89 y EV/EBITDA de 30,91 se reportan sin fecha ni metodología verificable; no bastan por sí solos para establecer valor razonable.
 
-1. **Flujo de caja descontado:** Estimar ingresos por equipos y servicios por separado, márgenes, impuestos, inversión, capital de trabajo y flujo de caja libre. Los supuestos deben reflejar ciclos largos de producto y la naturaleza recurrente —pero aún no cuantificada— de MRO y repuestos.
-2. **Valoración por múltiplos:** Contrastar P/E y EV/EBITDA con comparables pertinentes, especificando fecha, definición contable y período de las cifras. Los múltiplos suministrados por AOIF no incluyen esos detalles.
-3. **Escenarios de sensibilidad:** Evaluar, como mínimo, crecimiento de ingresos, margen bruto, conversión de FCF, deuda neta y tasa de descuento. Los escenarios de DDD pueden servir como puntos de referencia condicionados, no como valoración base.
+### Escenarios reportados por DDD
 
-### Referencias de escenarios
+| Escenario | Precio objetivo (USD) | Supuestos clave | Lectura |
+|---|---:|---|---|
+| Bajista | 280 | CAGR de ingresos a 3 años < 10%; crecimiento del FCF < 10% | Desaceleración del crecimiento y presión sobre márgenes. |
+| Alcista | 431 | CAGR de ingresos a 3 años > 15%; crecimiento del FCF > 30% | Repunte de la demanda y mejora de márgenes y generación de efectivo. |
 
-DDD informa un consenso de precio objetivo en USD con rango de **280 a 431** y media de **378,43**, con fecha 2026-12-01. El propio input advierte que los rangos son amplios y que los extremos pueden depender de supuestos de crecimiento.
+DDD también informa un consenso con mínimo de USD 280, media de USD 378,43 y máximo de USD 431. La fecha del consenso no está especificada en el input. El precio de USD 336,89 usado para la hipótesis de subvaloración tampoco tiene fecha especificada, por lo que la comparación no debe tratarse como una valoración actual.
 
-- Stock Analysis, previsiones: https://stockanalysis.com/stocks/ge/forecast/ (fecha indicada: 2026-12-01).
-- Yahoo Finance: https://finance.yahoo.com/quote/GE/ (fecha indicada: 2026-12-01).
+### Sensibilidades a vigilar
 
-No se dispone en los inputs del precio de mercado utilizado para contextualizar esos objetivos. Por ello, el consenso no permite calcular el potencial de revalorización desde un precio de entrada ni sustituye una estimación independiente.
+- Crecimiento de ingresos y del FCF frente a los umbrales de los escenarios.
+- Evolución de márgenes y costes de materias primas.
+- Coste de capital, deuda neta y cobertura de intereses.
+- Capacidad de convertir la expansión de servicios y repuestos en efectivo.
+- Persistencia del crecimiento de pedidos comerciales y de defensa.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Qué período, metodología y fuente corresponden al crecimiento de ingresos del 19,63%, al margen operativo del 19,68% y al ROIC del 31,78% reportados por AOIF?
-2. ¿Cuál es el CAGR de ingresos a tres años calculado con estados financieros comparables? DDD no pudo calcularlo por falta de referencias explícitas a los inputs.
-3. ¿Qué representa el FCF yield de cero: rendimiento calculado, FCF nulo o falta de información? ¿Cómo se concilia con el crecimiento del FCF del 24,43% reportado por DDD?
-4. ¿Cómo se calcula la cobertura de intereses de cero y con qué período, partidas y fuente? ¿Es compatible con las otras métricas financieras aportadas?
-5. ¿Cuál es la liquidez efectiva y la composición, vencimiento y coste de la deuda? Los inputs describen liquidez limitada, pero no ofrecen cifras para evaluarla.
-6. ¿Qué proporción de ingresos y beneficios procede de motores nuevos, servicios, repuestos, aviación comercial y defensa?
-7. ¿Qué programas de motores comerciales de próxima generación y contratos de defensa sustentan los catalizadores? ¿Tienen fechas, hitos o compromisos confirmados?
-8. ¿Cuáles son las tendencias verificadas de margen bruto, reclamaciones, costes de reparación y disponibilidad de motores?
-9. ¿Qué datos respaldan las evaluaciones de alineamiento de insiders, calidad del management, asignación de capital y supervisión del board?
-10. ¿Qué precio actual, número de acciones diluidas y supuestos justifican los objetivos de consenso y los precios objetivo de los escenarios?
-11. ¿Siguen siendo pertinentes los umbrales de ingresos y margen de los falsificadores, en particular los referidos a FY 2025, dado que el análisis está fechado en 2026?
-12. ¿Cómo se comparan la posición competitiva, la valoración y los riesgos de GE Aerospace con referentes aeroespaciales pertinentes como [[RTX]] y [[LMT]]?
+1. ¿A qué periodos y definiciones corresponden las cifras de crecimiento de ingresos, margen operativo y ROIC de AOIF?
+2. ¿Puede verificarse el CAGR de ingresos a tres años? DDD lo marcó como no disponible porque no identificó referencias explícitas a los inputs de evidencia.
+3. ¿Cuál es el FCF normalizado, su conversión desde beneficios y la evolución histórica comparable?
+4. ¿Cómo se calculó la cobertura de intereses reportada como 0? ¿Qué cifras de deuda, intereses y liquidez neta respaldan la descripción de la estructura de capital?
+5. ¿Cuál es la dilución interanual y cómo han cambiado las acciones en circulación?
+6. ¿Qué proporción de ingresos y margen corresponde a motores, servicios, repuestos, aviación comercial y defensa?
+7. ¿Qué evidencias cuantificables respaldan las valoraciones de liderazgo, moat amplio y asignación de capital creadora de valor?
+8. ¿Cuál es la fecha y base de cálculo de los múltiplos, del precio de USD 336,89 y del consenso de valoración?
+9. ¿Qué contratos, entregas, certificaciones o hitos concretos permitirían fechar los catalizadores?
+10. ¿Qué información del equipo directivo, remuneración, propiedad de insiders y composición del board sustenta la evaluación de management?
+11. ¿Cómo están evolucionando los riesgos de calidad, fiabilidad, certificación, proveedores y capacidad productiva?
+12. ¿Qué supuestos de deuda neta, coste de capital y crecimiento de largo plazo deberían emplearse para una valoración intrínseca reproducible?
 
-**Prioridad de investigación:** validar primero las cifras financieras y la cobertura de intereses; después, desglosar ingresos y FCF entre equipos y servicios, y documentar los programas y contratos que sustentarían los catalizadores.
+**Estado de decisión:** AOIF marca la recomendación como **PENDIENTE_DECISION_BOARD**. La agenda prioritaria es validar las métricas financieras, la estructura de capital y los supuestos de valoración antes de convertir los escenarios en una conclusión de inversión.
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[ASR|Grupo Aeroportuario del Sureste, S. A. B. de C. V.]], [[CAAP|Corporación América Airports S.A.]], [[CAR|Avis Budget Group, Inc.]], [[CAT|Caterpillar Inc.]], [[DAL|Delta Air Lines, Inc.]], [[DE|Deere & Company]], [[EFX|Equifax Inc.]], [[FDX|FedEx Corporation]], [[JCI|Johnson Controls International plc]], [[LMT|Lockheed Martin Corporation]], [[MMM|3M Company]], [[PAM|Pampa Energía S.A.]], [[PBI|Pitney Bowes Inc.]], [[RTX|RTX Corporation]], [[SIEGY|Siemens Aktiengesellschaft]], [[SNA|Snap-on Incorporated]], [[UNP|Union Pacific Corporation]]
+- **Same Sector**: [[ASR|Grupo Aeroportuario del Sureste, S. A. B. de C. V.]], [[CAAP|Corporación América Airports S.A.]], [[CAR|Avis Budget Group, Inc.]], [[CAT|Caterpillar Inc.]], [[DAL|Delta Air Lines, Inc.]], [[DE|Deere & Company]], [[EFX|Equifax Inc.]], [[FDX|FedEx Corporation]], [[HON|Honeywell International Inc.]], [[JCI|Johnson Controls International plc]], [[LMT|Lockheed Martin Corporation]], [[MMM|3M Company]], [[PAM|Pampa Energía S.A.]], [[PBI|Pitney Bowes Inc.]], [[RTX|RTX Corporation]], [[SIEGY|Siemens Aktiengesellschaft]], [[SNA|Snap-on Incorporated]], [[UNP|Union Pacific Corporation]]
 - **Same Industry**: [[LMT|Lockheed Martin Corporation]], [[RTX|RTX Corporation]]

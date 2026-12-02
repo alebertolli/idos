@@ -1,74 +1,97 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - Los datos disponibles no bastan para confirmar que el crecimiento pueda convertirse
-    en retornos sostenibles sobre el capital.
-  - Las anclas de consenso son resultados observados de analistas, no estimaciones
-    independientes de valor intrínseco.
-  - La empresa opera en vacunas, medicamentos especializados y medicamentos generales;
-    descripción del resumen financiero, sin período indicado.
-  - 'Ingresos FY 2025 reportados de 32.667 y FY 2023 de 30.328; período FY y fecha
-    de cierre 2025-12-31 y 2023-12-31, respectivamente. Fuente: StockAnalysis.'
-  - 'Margen bruto TTM reportado de 73,76% al 2026-09-30. Fuente: StockAnalysis.'
-  - 'Cotización USD 51,085 al 2026-10-26 y rango de objetivos de analistas USD 49–70
-    observado al 2026-11-20. Fuentes: yfinance y StockAnalysis.'
+  - Las tendencias reportadas de ingresos, margen y caja podrían respaldar reinversión,
+    pero no prueban retornos sobre capital ni una ventaja competitiva sostenible.
+  - El rango de objetivos de analistas ofrece anclas observadas para escenarios, no
+    estimaciones propias de valor intrínseco.
+  - StockAnalysis reporta ingresos de 33.543 millones, margen bruto de 73,76% y beneficio
+    neto de 4.351 millones para TTM terminado el 2026-09-30.
+  - La cotización de USD 51,085 corresponde al 2026-10-26; el rango de objetivos de
+    analistas USD 49–70 corresponde al 2026-12-02.
+  - Yfinance reporta momentum de precio a 12 meses de 16,6324% y drawdown de 16,5005%
+    para el período 2025-10-27 a 2026-10-26.
   preguntas_abiertas:
-  - ¿Qué productos, áreas terapéuticas y geografías explican los ingresos y el crecimiento
-    reciente?
-  - ¿Qué pipeline, hitos regulatorios y expiraciones de exclusividad afectan el crecimiento
-    futuro?
-  - ¿Cuáles son los retornos sobre capital, la inversión requerida y la evolución
-    de acciones diluidas?
-  - ¿Cómo se concilian las cifras TTM de FCF y cuáles son sus monedas y unidades?
-catalizadores_previos: &id001 []
+  - ¿Cuál es el crecimiento y la rentabilidad por producto, geografía y segmento en
+    períodos comparables?
+  - ¿Qué tamaño tienen los mercados direccionables y cuál es la penetración de los
+    productos relevantes?
+  - ¿Qué datos verificables hay sobre pipeline, patentes, expiraciones, management
+    y asignación de capital?
+  - '¿Cuál FCF TTM es consistente: 7.422 millones en la serie financiera o 9.660 millones
+    en la estadística, y cuál es su moneda reportada?'
+catalizadores_previos: &id001
+- descripcion: ''
+  generated_at: '2026-11-20T15:17:54.067718-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-GSK
+  probabilidad_anterior: null
+- descripcion: ''
+  generated_at: '2026-11-20T15:17:54.067718-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-GSK
+  probabilidad_anterior: null
 clasificacion_oportunidad:
-  categoria: Investigación requerida; evidencia insuficiente para validar una tesis
-    de multibagger
-  justificacion: El paquete aporta métricas de mercado y algunos datos financieros,
-    pero no evidencia suficiente sobre cartera de productos, mercado direccionable,
-    penetración, pipeline o retornos sobre capital.
+  categoria: Investigación requerida; evidencia fundamental incompleta
+  justificacion: El paquete muestra señales de mercado positivas y métricas operativas
+    recientes, pero no ofrece evidencia suficiente para validar retornos sobre capital,
+    penetración de mercado, ventaja competitiva o asignación de capital.
 comparativa_catalizadores: []
 dominio_business_quality:
-  analisis: El margen bruto reportado se mantuvo entre 67,92% en FY 2022 y 73,76%
-    TTM al 2026-09-30. Sin datos de retornos sobre capital, inversión por área, composición
-    de ingresos y productos, no puede juzgarse la calidad económica ni su durabilidad.
-  rating: Inconcluso
+  analisis: El modelo descrito combina investigación, desarrollo y fabricación de
+    vacunas y medicamentos especializados y generales, con operaciones comerciales
+    y de I+D. El margen bruto reportado es elevado, pero el paquete no permite evaluar
+    retornos sobre capital, eficacia de reinversión, ventaja competitiva, calidad
+    del pipeline ni resultados de la dirección.
+  rating: No concluyente
 dominio_catalizadores:
-- catalizador: Ejecución comercial y de I+D
-  observacion: El modelo incluye operaciones comerciales e I+D, pero el paquete no
-    identifica hitos concretos ni fechas para evaluarlos.
-- catalizador: Evolución del FCF
-  observacion: La serie financiera reporta FCF de 7.422 TTM al 2026-09-30; su divergencia
-    con otra cifra TTM del paquete requiere conciliación.
+- catalizador: Ejecución comercial
+  observacion: Los ingresos reportados en TTM a 2026-09-30 fueron 33.543 millones;
+    hacen falta series comparables y desglose por producto para atribuir impulso o
+    penetración.
+- catalizador: Rentabilidad bruta
+  observacion: El margen bruto reportado fue 73,76% en TTM a 2026-09-30, frente a
+    72,61% en FY 2025.
+- catalizador: Conversión de caja y balance
+  observacion: La evolución del FCF y de la deuda neta puede aportar evidencia sobre
+    capacidad de financiar reinversión, pero las cifras de FCF disponibles presentan
+    una discrepancia.
 dominio_esg_supply_chain: {}
 dominio_financial_health: {}
 dominio_growth: {}
 dominio_management: {}
 dominio_riesgos:
-- observacion: La deuda total reportada fue 23.802 al 2026-09-30 y el efectivo e inversiones
-    2.962; ambas cifras son importes reportados por StockAnalysis y sus unidades no
-    están especificadas en el paquete.
+- observacion: A 2026-09-30, StockAnalysis reporta deuda neta negativa de caja por
+    20.840 millones en su serie, mientras la razón corriente reportada es 0,86x; las
+    unidades monetarias de la serie no están especificadas en el paquete.
   riesgo: Apalancamiento y liquidez
-- observacion: Las cifras de FCF TTM difieren entre la estadística reportada y la
-    serie financiera; no se pueden reconciliar con la evidencia disponible.
-  riesgo: Calidad y comparabilidad de datos
-- observacion: No se incluyen datos de ventas por producto, expiraciones, pipeline
-    clínico, patentes ni penetración de mercado.
-  riesgo: Riesgo de crecimiento y cartera
+- observacion: El ingreso neto TTM reportado a 2026-09-30 fue 4.351 millones y el
+    FCF de la serie histórica fue 7.422 millones; la discrepancia con el FCF TTM de
+    9.660 millones reportado en otra observación requiere reconciliación.
+  riesgo: Beneficio y caja
+- observacion: El paquete no cuantifica patentes, competencia, precios, acceso, resultados
+    clínicos ni exposición regulatoria por producto; su impacto permanece sin validar.
+  riesgo: Erosión competitiva y regulación
 error_mercado:
-  catalizador_cambio: La información disponible no identifica hitos clínicos, regulatorios
-    o comerciales fechados que permitan concretar un cambio de expectativas.
-  conclusion_error_valoracion: 'No validado: el consenso observado no demuestra por
-    sí mismo un error de valoración.'
-  consenso_actual: 'La cotización observada fue USD 51,085 al 2026-10-26; el consenso
-    de precio objetivo reportado fue USD 59,12 al 2026-11-20, con rango USD 49–70.
-    Fuentes: yfinance y StockAnalysis.'
-  hipotesis_contraria: No puede establecerse con la evidencia disponible si el mercado
-    subestima o sobreestima el crecimiento sostenible, la reinversión o la erosión
-    competitiva de GSK.
-  razonamiento: El rango de analistas permite anclas observadas, pero el paquete no
-    aporta estimaciones de negocio ni un método de valoración propio verificable.
-generated_at: '2026-11-20T15:17:54.067718-03:00'
+  catalizador_cambio: La evidencia disponible no identifica catalizadores corporativos
+    fechados; confirmar crecimiento, conversión de caja y trayectoria de deuda sería
+    necesario para actualizar la tesis.
+  conclusion_error_valoracion: No se puede validar un error de valoración con la evidencia
+    disponible; los objetivos de analistas son anclas observadas, no una valoración
+    intrínseca.
+  consenso_actual: La cotización observada fue USD 51,085 al 2026-10-26; el consenso
+    de precio objetivo fue USD 57,52, con rango USD 49–70, observado el 2026-12-02.
+  hipotesis_contraria: El avance de ingresos y margen bruto reportados podría no traducirse
+    en crecimiento duradero de beneficios o caja; la deuda neta reportada aumentó
+    en el período más reciente.
+  razonamiento: El precio avanzó 16,63% en 12 meses hasta 2026-10-26, mientras la
+    evidencia financiera muestra ingresos TTM superiores a FY 2025, pero los períodos
+    no son directamente comparables como crecimiento anual.
+generated_at: '2026-12-02T10:04:19.634025-03:00'
 integridad_tesis: {}
 opinion_valoracion: ''
 opp_id: OPP-MB-GSK
@@ -100,11 +123,11 @@ prompt_inputs:
   insider_ownership: 0
   name: GSK plc
   operating_margin: 30.54
-  pe_ratio: 17.31
+  pe_ratio: 17.85
   products: ''
   revenue: 44530000000.0
   revenue_growth: 4.28
-  roic: 25.65
+  roic: 26.45
   sector: Healthcare
   ticker: GSK
 ratios_investigados:
@@ -118,14 +141,14 @@ ratios_investigados:
   status: unavailable
   unit: percent
   value: null
-- formula: Valor TTM reportado por la fuente; no recalculado
+- formula: FCF growth reportado por la fuente; fórmula de cálculo no detallada en
+    el paquete
   inputs:
     fcf_growth_history:
-      period: TTM
-      period_end: '2026-09-30'
-      value: 14.66
-  limitations: La fuente reporta el crecimiento TTM, pero el paquete no aporta el
-    FCF del TTM comparable previo para verificarlo de forma independiente.
+      TTM: 14.66
+  limitations: Se reporta el crecimiento TTM publicado por el proveedor; el paquete
+    no proporciona el FCF comparable del período precedente ni la definición de su
+    cálculo.
   metric: fcf_growth_pct
   period_end: '2026-09-30'
   sources:
@@ -146,42 +169,26 @@ ratios_investigados:
   value: null
 - formula: (total_debt - cash_and_equivalents) / EBITDA
   inputs:
-    cash_and_investments_history:
-      period: Current
-      period_end: '2026-09-30'
-      value: 2962.0
-    ebitda:
-      period_end: '2026-09-30'
-      period_type: TTM
-      value: 15260000000.0
-    total_debt_history:
-      period: Current
-      period_end: '2026-09-30'
-      value: 23802.0
-  limitations: No puede validarse la compatibilidad de unidades y escala entre los
-    importes de deuda y efectivo de la serie financiera y el EBITDA de estadísticas.
+    net_cash_history:
+      Current: -20840.0
+  limitations: Falta un input de EBITDA autorizado por configured_ratio_inputs para
+    este ratio; no se deriva EBITDA desde otros campos ni se combina con una URL no
+    autorizada para respaldar la fila.
   metric: net_debt_ebitda
   period_end: '2026-09-30'
   sources:
   - name: StockAnalysis
     url: https://stockanalysis.com/stocks/gsk/financials/
-  - name: StockAnalysis
-    url: https://stockanalysis.com/stocks/GSK/statistics/
   status: unavailable
   unit: x
   value: null
 - formula: (diluted_shares_t / diluted_shares_t-1) - 1
-  inputs:
-    shares_outstanding:
-      period_end: '2026-09-30'
-      value: 4010000000.0
-  limitations: Falta una serie histórica comparable de acciones diluidas o acciones
-    en circulación que incluya el período previo.
+  inputs: {}
+  limitations: No hay historial de acciones diluidas o acciones en circulación para
+    dos períodos comparables, ni una URL del paquete que respalde ese cálculo.
   metric: dilution_yoy_pct
   period_end: '2026-09-30'
-  sources:
-  - name: StockAnalysis
-    url: https://stockanalysis.com/stocks/GSK/statistics/
+  sources: []
   status: unavailable
   unit: percent
   value: null
@@ -216,7 +223,7 @@ ratios_investigados:
   unit: percent
   value: null
 research_input_snapshot:
-  analysis_as_of_date: '2026-11-20'
+  analysis_as_of_date: '2026-12-02'
   business_model: GSK plc, together with its subsidiaries, engages in the research,
     development, and manufacture of vaccines, specialty medicines, and general medicines
     to prevent and treat disease in the United Kingdom, the United States, and internationally.
@@ -246,7 +253,359 @@ research_input_snapshot:
   debt_maturity_profile: N/A
   debt_to_equity: 0.013000000000000001
   excess_return_roic_wacc: null
-  existing_wiki: ''
+  existing_wiki: '## 1. Visión General de la Compañía
+
+
+    **GSK plc (GSK)** es una compañía biofarmacéutica integrada que investiga, desarrolla,
+    fabrica y comercializa vacunas y medicamentos. Su cadena de valor comprende investigación
+    interna y colaborativa, desarrollo preclínico y clínico, autorizaciones regulatorias,
+    fabricación y comercialización. (AOIF, paso 1; fecha no especificada en el material)
+
+
+    Su cartera incluye vacunas para enfermedades infecciosas —entre ellas herpes zóster,
+    RSV, meningitis, hepatitis, gripe y VPH— y medicamentos especializados en oncología,
+    enfermedades respiratorias e inmunología, inflamación y VIH. Los principales clientes
+    o canales descritos son sistemas nacionales de salud y organismos públicos de
+    compra, hospitales, clínicas y profesionales sanitarios. (AOIF, paso 1; fecha
+    no especificada)
+
+
+    La información proporcionada no detalla la distribución de ingresos por producto,
+    área terapéutica o geografía. Tampoco permite describir con precisión la presencia
+    geográfica o la exposición a mercados concretos.
+
+
+    ## 2. Modelo de Negocio y Posición Competitiva
+
+
+    ### Drivers de ingresos
+
+
+    Los impulsores identificados son:
+
+
+    - Volumen, precio y mezcla de vacunas y medicamentos.
+
+    - Adopción y penetración de productos recientes y de nuevas indicaciones. (AOIF,
+    paso 1)
+
+
+    La evaluación disponible caracteriza a GSK como un **líder** competitivo, pero
+    califica su amplitud de moat como **estrecha**. Las ventajas potenciales provendrían
+    de marcas y confianza clínica, propiedad intelectual, datos y experiencia regulatoria.
+    Estas ventajas no están cuantificadas ni verificadas de forma independiente en
+    el material recibido. (AOIF, paso 3)
+
+
+    ### Dinámica competitiva
+
+
+    La industria es intensiva en I+D y capital, está altamente regulada y depende
+    de resultados clínicos. La innovación puede generar oportunidades de crecimiento,
+    mientras que los fracasos o retrasos en desarrollo y la pérdida de exclusividad
+    pueden afectar los ingresos. (AOIF, paso 3 y paso 5)
+
+
+    Entre las compañías relacionadas del sector figuran [[ABBV]], [[ABT]], [[AMGN]],
+    [[AZN]], [[BIIB]], [[BMY]] y [[GILD]]. La información disponible no permite comparar
+    directamente sus productos, cuotas de mercado o resultados con los de GSK.
+
+
+    ## 3. Perfil Financiero
+
+
+    Las cifras siguientes se reproducen según los datos recibidos. Salvo indicación
+    expresa, no se especifican moneda, unidades, metodología o fuente primaria, por
+    lo que no deben tratarse como métricas plenamente comparables o verificadas.
+
+
+    | Métrica | Valor reportado | Periodo / fecha | Observaciones |
+
+    |---|---:|---|---|
+
+    | Crecimiento de ingresos | 4,28% | Periodo no especificado | AOIF; fuente, moneda
+    y metodología no especificadas |
+
+    | Margen operativo | 30,54% | Periodo no especificado | AOIF; no se especifica
+    metodología |
+
+    | ROIC | 25,65% | Periodo no especificado | AOIF; no se especifican definición
+    ni fuente |
+
+    | Margen bruto | 67,92% | FY 2022 | DDD |
+
+    | Margen bruto | 73,76% | TTM al 2026-09-30 | DDD |
+
+    | FCF | 7.422 | TTM al 2026-09-30 | DDD; unidades y moneda no especificadas |
+
+    | Crecimiento de FCF | 14,66% | TTM al 2026-09-30 | Reportado por la fuente; no
+    verificable con los datos comparables disponibles |
+
+    | Deuda total | 23.802 | Al 2026-09-30 | DDD; unidades y moneda no especificadas
+    |
+
+    | Efectivo e inversiones | 2.962 | Al 2026-09-30 | DDD; unidades y moneda no especificadas
+    |
+
+    | Current ratio | 0,86 | Al 2026-09-30 | DDD; superior al umbral configurado de
+    0,5 |
+
+    | PER | 17,31 | Fecha no especificada | AOIF; fuente y metodología no especificadas
+    |
+
+    | EV/EBITDA | 8,05 | Fecha no especificada | AOIF; fuente y metodología no especificadas
+    |
+
+    | FCF yield | 0 | Fecha no especificada | AOIF; dato sin contexto suficiente para
+    interpretarlo |
+
+
+    **Tendencia y calidad de los datos:** AOIF califica la tendencia financiera como
+    estable, pero advierte que los indicadores carecen de periodo, moneda, metodología
+    y fuente especificados. DDD señala una discrepancia entre cifras de FCF TTM dentro
+    del paquete, sin aportar información suficiente para reconciliarlas. Por ello,
+    el FCF y sus variaciones requieren validación antes de extraer conclusiones.
+
+
+    **Estructura de capital:** DDD reporta deuda total de 23.802 y efectivo e inversiones
+    de 2.962 al 2026-09-30. Dado que no se especifican unidades ni composición, no
+    se calcula aquí deuda neta ni cobertura. La evaluación de riesgo también identifica
+    apalancamiento y liquidez como aspectos a vigilar.
+
+
+    ## 4. Management y Gobierno Corporativo
+
+
+    La evaluación de AOIF califica la calidad de la gestión como **regular**, la asignación
+    de capital como **neutral** y el alineamiento de insiders como **débil**. Sin
+    embargo, el material no aporta datos de resultados de gestión frente a objetivos,
+    remuneración, historial de ejecución, compras o ventas de insiders, ni composición
+    del consejo. Estas valoraciones deben considerarse preliminares y no verificadas
+    con evidencia detallada. (AOIF, paso 4)
+
+
+    No hay información suficiente para evaluar la independencia, experiencia, diversidad
+    o estructura de comités del board. Tampoco se puede cuantificar la propiedad accionaria
+    de insiders.
+
+
+    ## 5. Tesis de Inversión
+
+
+    ### Caso alcista — hipótesis de trabajo
+
+
+    - GSK opera una plataforma biofarmacéutica integrada y diversificada entre vacunas
+    y medicamentos especializados, con actividad de I+D, fabricación y comercialización.
+    Esa combinación podría permitir capturar valor desde el desarrollo hasta la venta,
+    aunque el material no cuantifica su aportación económica. (AOIF, paso 1)
+
+    - La adopción y penetración de productos recientes, nuevas indicaciones, y la
+    mezcla de volumen y precio son posibles motores de ingresos identificados en el
+    análisis. (AOIF, paso 1)
+
+    - El paquete reporta un margen bruto de 73,76% TTM al 2026-09-30, frente a 67,92%
+    en FY 2022. La comparación sugiere una mejora en los valores reportados, pero
+    faltan datos metodológicos y comparables para confirmar su sostenibilidad. (DDD)
+
+    - AOIF reporta ROIC de 25,65% y margen operativo de 30,54%, pero, al no especificarse
+    periodo, fuente ni metodología, estas cifras son indicativas y no bastan para
+    confirmar retornos sostenibles sobre el capital. (AOIF, paso 2)
+
+    - El mercado ofrece anclas observadas de precio objetivo de analistas: DDD registra
+    una cotización de USD 51,085 al 2026-10-26 y un consenso de precio objetivo de
+    USD 59,12; la fecha del consenso aparece incompleta en el material. Estas referencias
+    describen opiniones de analistas y **no** constituyen por sí mismas una estimación
+    independiente de valor intrínseco. (DDD)
+
+
+    **Conclusión provisional:** la oportunidad requiere más investigación. La evidencia
+    disponible no valida una tesis de multibagger ni demuestra que el crecimiento
+    pueda traducirse en retornos sostenibles sobre el capital. (DDD)
+
+
+    ## 6. Riesgos y Contra-Tesis
+
+
+    ### Riesgos principales
+
+
+    - **Desarrollo clínico:** fracaso, retraso o resultados insuficientes en ensayos
+    y desarrollo de productos, con posibles efectos sobre crecimiento e ingresos.
+    AOIF lo califica de impacto alto y probabilidad media.
+
+    - **Pérdida de exclusividad:** vencimiento de protección, competencia de genéricos
+    o biosimilares y presión sobre precios de productos clave. AOIF lo califica de
+    impacto alto y probabilidad alta.
+
+    - **Apalancamiento y liquidez:** deuda total de 23.802 frente a efectivo e inversiones
+    de 2.962 al 2026-09-30, según DDD. La falta de unidades, composición y vencimientos
+    impide una evaluación completa.
+
+    - **Calidad y comparabilidad de datos:** cifras de FCF TTM discrepantes y métricas
+    de AOIF sin fecha, moneda, definición o fuente especificadas.
+
+    - **Riesgo competitivo y regulatorio:** industria intensiva en I+D, capital y
+    evidencia clínica, sujeta a autorizaciones regulatorias y a cambios en la dinámica
+    de productos y precios. (AOIF, paso 3)
+
+
+    ### Contra-tesis
+
+
+    La evidencia no permite determinar si el mercado subestima o sobreestima el crecimiento
+    sostenible, los retornos sobre el capital o el riesgo de expiraciones de exclusividad.
+    El consenso de analistas no prueba que exista un error de valoración. (DDD)
+
+
+    ### Triggers de falsación y seguimiento
+
+
+    - Datos comparables que muestren deterioro sostenido de ingresos, margen bruto
+    o FCF frente a las series reportadas. (DDD)
+
+    - Evidencia de que el pipeline o la cartera comercial no sostienen crecimiento
+    suficiente para compensar expiraciones o erosión competitiva. (DDD)
+
+    - Fracasos o retrasos clínicos relevantes, pérdida de exclusividad o presión de
+    precios en productos clave. (AOIF, paso 5)
+
+    - Confirmación de que las cifras de FCF, deuda y liquidez difieren materialmente
+    de las reportadas o no son comparables en el tiempo.
+
+
+    ## 7. Catalizadores y Timeline
+
+
+    | Catalizador | Fecha esperada | Impacto potencial | Estado de la evidencia |
+
+    |---|---|---|---|
+
+    | Ejecución comercial y de I+D | No especificada | Podría impulsar ingresos y
+    crecimiento si se traduce en adopción, lanzamientos o nuevas indicaciones | DDD
+    no identifica hitos concretos ni fechas |
+
+    | Evolución del FCF | Seguimiento desde TTM al 2026-09-30 | Puede aportar evidencia
+    sobre generación de caja y capacidad financiera | DDD reporta FCF TTM de 7.422,
+    pero señala discrepancias no reconciliadas |
+
+    | Hitos clínicos, regulatorios o comerciales | No especificada | Potencialmente
+    positivos o negativos según resultados y aprobación | No se proporcionan eventos
+    fechados |
+
+    | Expiraciones de exclusividad y respuesta competitiva | No especificada | Podrían
+    afectar ventas, precios y crecimiento | AOIF identifica el riesgo, pero no enumera
+    productos ni fechas |
+
+
+    DDD describe como catalizador general la ejecución comercial y de I+D, pero no
+    facilita un calendario verificable. Por tanto, no hay base para asignar fechas
+    o impactos cuantitativos a eventos específicos.
+
+
+    ## 8. Marco de Valoración
+
+
+    No se dispone de información suficiente para estimar de forma defendible el valor
+    intrínseco. AOIF clasifica el margen de seguridad como **insuficiente**, pero
+    advierte que los múltiplos proporcionados carecen de fecha, moneda, definición
+    y fuente; su valor intrínseco estimado figura como no estimable. (AOIF, paso 6)
+
+
+    ### Enfoque apropiado para una evaluación posterior
+
+
+    1. Validar estados financieros y reconciliar el FCF, incluyendo flujo de caja
+    operativo, capex y periodos TTM comparables.
+
+    2. Estimar ingresos, márgenes y flujos por productos o áreas terapéuticas, incorporando
+    adopción, precios, competencia y expiraciones de exclusividad.
+
+    3. Evaluar escenarios de I+D con probabilidades explícitas de éxito, retraso y
+    fracaso, sin confundir potencial del pipeline con ingresos ya demostrados.
+
+    4. Aplicar una valoración por flujos de caja descontados y contrastarla con múltiplos
+    comparables y referencias de compañías como [[AZN]], [[ABBV]], [[AMGN]] o [[GILD]],
+    una vez normalizadas las definiciones y periodos.
+
+
+    ### Anclas disponibles y límites
+
+
+    DDD registra una cotización de USD 51,085 al 2026-10-26 y un consenso de precio
+    objetivo de USD 59,12, con fecha incompleta. También proporciona escenarios relativos
+    basados en el rango de objetivos de analistas al 2026-11-20, con horizonte al
+    2027-11-20:
+
+
+    | Escenario relativo | Precio objetivo | Base descrita |
+
+    |---|---:|---|
+
+    | Bajista | USD 49 | Extremo bajo del rango de objetivos de analistas |
+
+    | Alcista | USD 70 | Extremo alto del rango de objetivos de analistas |
+
+
+    Estos escenarios son anclas observadas del rango de analistas, no valoraciones
+    fundamentales independientes. El material no proporciona probabilidad de escenarios
+    ni supuestos operativos para elaborar una sensibilidad financiera.
+
+
+    ## 9. Preguntas Abiertas y Agenda de Investigación
+
+
+    - ¿Qué productos, áreas terapéuticas y geografías explican los ingresos y el crecimiento
+    reciente? (DDD)
+
+    - ¿Qué productos recientes o nuevas indicaciones están impulsando la adopción,
+    el volumen, los precios y la mezcla de ventas?
+
+    - ¿Qué productos afrontan expiraciones de exclusividad, y en qué fechas? ¿Qué
+    exposición existe a genéricos o biosimilares? (DDD; AOIF)
+
+    - ¿Qué hitos clínicos y regulatorios del pipeline son relevantes, cuáles son sus
+    fechas y qué impacto económico potencial tendrían? (DDD)
+
+    - ¿Cuál es la tendencia comparable de ingresos, margen bruto, margen operativo,
+    ROIC y FCF, usando definiciones, moneda y periodos consistentes?
+
+    - ¿Por qué difieren las cifras de FCF TTM reportadas y cuáles son el flujo de
+    caja operativo, el capex y la conversión de beneficios a caja?
+
+    - ¿Cuál es la deuda neta, el calendario de vencimientos, el coste de financiación
+    y la liquidez disponible?
+
+    - ¿Cuál es la fuente y metodología de las métricas reportadas por AOIF —crecimiento
+    de ingresos, margen operativo, ROIC, PER, EV/EBITDA y FCF yield—?
+
+    - ¿Qué historial de ejecución tiene la dirección frente a sus objetivos, cómo
+    se estructura la remuneración y cuál es la propiedad de insiders?
+
+    - ¿Cuál es la composición del board, su independencia y la experiencia relevante
+    de sus miembros?
+
+    - ¿Qué supuestos operativos justifican los precios objetivo de analistas y cuál
+    es la fecha exacta del consenso reportado?
+
+    - ¿Qué evidencia permitiría confirmar o refutar que el crecimiento puede sostener
+    retornos adecuados sobre el capital?
+
+
+    ---
+
+
+    ## Related Companies
+
+
+    - **Same Sector**: [[ABBV|AbbVie Inc.]], [[ABT|Abbott Laboratories]], [[AMGN|Amgen
+    Inc.]], [[AZN|AstraZeneca PLC]], [[BIIB|Biogen Inc.]], [[BMY|Bristol-Myers Squibb
+    Company]], [[CAH|Cardinal Health, Inc.]], [[CVS|CVS Health Corporation]], [[DHR|Danaher
+    Corporation]], [[GILD|Gilead Sciences, Inc.]]
+
+    - **Same Industry**: [[ABBV|AbbVie Inc.]], [[AMGN|Amgen Inc.]], [[AZN|AstraZeneca
+    PLC]], [[BIIB|Biogen Inc.]], [[BMY|Bristol-Myers Squibb Company]], [[GILD|Gilead
+    Sciences, Inc.]]'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": null, "field_sources": {"analyst_consensus":
     ["stockanalysis.com"], "beta_5y": ["stockanalysis.com"], "capex_history": ["stockanalysis.com"],
@@ -281,7 +640,7 @@ research_input_snapshot:
     ["stockanalysis.com"], "shares_outstanding": ["stockanalysis.com"], "short_pct_of_float":
     ["stockanalysis.com"], "short_ratio": ["stockanalysis.com"], "total_debt_history":
     ["stockanalysis.com"], "volume_avg": ["stockanalysis.com"]}, "observations": {},
-    "observed_at": "2026-11-20T18:17:20.701882+00:00", "period_end": "2026-09-30",
+    "observed_at": "2026-12-02T13:03:53.123520+00:00", "period_end": "2026-09-30",
     "sources_used": ["stockanalysis.com"]}'
   geography: ''
   insider_ownership: 0
@@ -301,7 +660,7 @@ research_input_snapshot:
     lupus nephr
   revenue: 44530000000.0
   revenue_growth: 4.28
-  roic: 25.65
+  roic: 26.45
   scenario_financial_evidence:
     source_observations:
       cash_and_investments_history:
@@ -442,12 +801,12 @@ research_input_snapshot:
         unit: null
     validated_metric_observations: {}
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    70.0, "low": 49.0, "mean": 59.12, "median": 59.12, "observed_at": "2026-11-20T15:17:24.621644-03:00",
-    "sources": [{"as_of_date": "2026-11-20", "name": "stockanalysis", "observed_at":
-    "2026-11-20T15:17:24.621644-03:00", "observed_date": "2026-11-20", "target_price":
-    59.12, "url": "https://stockanalysis.com/stocks/gsk/forecast/"}, {"as_of_date":
-    "2026-11-20", "name": "yfinance", "observed_at": "2026-11-20T15:17:24.621644-03:00",
-    "observed_date": "2026-11-20", "target_price": 59.12444, "url": "https://finance.yahoo.com/quote/GSK/"}]},
+    70.0, "low": 49.0, "mean": 57.52, "median": 57.52, "observed_at": "2026-12-02T10:03:56.042318-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T10:03:56.042318-03:00", "observed_date": "2026-12-02", "target_price":
+    57.52, "url": "https://stockanalysis.com/stocks/gsk/forecast/"}, {"as_of_date":
+    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T10:03:56.042318-03:00",
+    "observed_date": "2026-12-02", "target_price": 57.52, "url": "https://finance.yahoo.com/quote/GSK/"}]},
     "current_quote": {"as_of_date": "2026-10-26", "currency": "USD", "price": 51.084999084472656,
     "sources": [{"as_of_date": "2026-10-26", "name": "yfinance", "url": "https://finance.yahoo.com/quote/GSK/"}]}}'
   sector: Healthcare
@@ -457,115 +816,120 @@ research_trigger:
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: f6de5b758f91fbccfda7fc690edf62955fecf720034c79b7aa9d1c4e01a3b246
+    sha256: 88c776d8e3a5fb4799eecdc871d6823bc066f19b8229e8fe557b9fb884fb9de3
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   trigger_type: monthly
-  triggered_at: '2026-11-20T15:17:54.067718-03:00'
+  triggered_at: '2026-12-02T10:04:19.634025-03:00'
 resumen_ejecutivo: ''
 risk_flags:
-- assessment_observation: No está por debajo del umbral configurado de 0,5; valor
-    reportado al 2026-09-30.
-  comparison: below
-  metric: current_ratio
-  observed_value: 0.86
-  threshold: 0.5
-- assessment_observation: 'No evaluable: falta el dato interanual comparable.'
-  comparison: above
-  metric: dilution_yoy_pct
-  observed_value: null
-  threshold: 10
-- assessment_observation: La fuente reporta 0 al 2026-09-30, pero no se aportan EBIT
-    ni gasto por intereses para validar el cálculo; revisar antes de Assessment.
-  comparison: below
-  metric: interest_coverage
-  observed_value: 0
-  threshold: 2.0
-- assessment_observation: No aplicable con FCF TTM reportado positivo; no se calcula
-    runway.
-  comparison: below
-  metric: negative_fcf_runway_months
-  observed_value: null
-  threshold: 12
-- assessment_observation: No evaluable por incompatibilidad verificable de unidades
-    y escala.
-  comparison: above
-  metric: net_debt_ebitda
-  observed_value: null
-  threshold: 4.0
-- assessment_observation: 'No evaluable: falta una serie histórica comparable de acciones.'
-  comparison: above
-  metric: share_count_cagr_3y_pct
-  observed_value: null
-  threshold: 5
+- metric: current_ratio
+  observation: 0.86x a 2026-09-30; por encima del umbral configurado.
+  source:
+    name: StockAnalysis
+    url: https://stockanalysis.com/stocks/GSK/statistics/
+  threshold: below 0.5x
+- metric: dilution_yoy_pct
+  observation: 'No evaluable: falta historial comparable de acciones diluidas o en
+    circulación.'
+  threshold: above 10%
+- metric: interest_coverage
+  observation: El proveedor reporta 0, pero el paquete no permite validar su definición
+    ni los inputs; requiere verificación antes de interpretarlo.
+  source:
+    name: StockAnalysis
+    url: https://stockanalysis.com/stocks/GSK/statistics/
+  threshold: below 2.0x
+- metric: negative_fcf_runway_months
+  observation: No aplicable según el FCF positivo reportado; la discrepancia entre
+    observaciones de FCF sigue pendiente.
+  threshold: below 12 months
+- metric: net_debt_ebitda
+  observation: No calculable con los inputs autorizados para esta razón y las URLs
+    verificables disponibles.
+  threshold: above 4.0x
+- metric: share_count_cagr_3y_pct
+  observation: 'No evaluable: falta historial de acciones comparable para tres años.'
+  threshold: above 5%
 scenario_analysis:
-  as_of_date: '2026-11-20'
+  as_of_date: '2026-12-02'
   currency: USD
-  horizon_date: '2027-11-20'
+  horizon_date: '2027-12-02'
   scenarios:
   - falsifiers:
-    - Un rango de consenso actualizado y verificable que ya no incluya USD 49 como
-      extremo bajo.
+    - Evidencia financiera comparable que confirme crecimiento sostenido de ingresos
+      y FCF junto con estabilización o reducción de deuda neta.
     id: BEAR
     key_assumptions:
-    - El consenso bajo observado es una ancla utilizable, pero el paquete no contiene
-      supuestos de negocio que expliquen su formación.
-    rationale: 'Ancla observada: extremo bajo del rango de objetivos de analistas.
-      Representa el resultado adverso relativo dentro del rango disponible; no es
-      una valoración intrínseca ni una previsión propia.'
+    - El objetivo bajo observado es una referencia de consenso, no una valoración
+      intrínseca.
+    - La evidencia del paquete no demuestra que los ingresos y la caja compensen el
+      aumento de deuda neta reportado.
+    rationale: Ancla del extremo bajo del rango de objetivos de analistas observado;
+      representa el peor resultado plausible entre las anclas disponibles si no se
+      sostienen el crecimiento operativo y la generación de caja frente al endeudamiento
+      reportado.
     sources:
-    - as_of_date: '2026-11-20'
-      name: StockAnalysis
+    - as_of_date: '2026-12-02'
+      name: StockAnalysis, consenso de objetivos
       url: https://stockanalysis.com/stocks/gsk/forecast/
+    - as_of_date: '2026-09-30'
+      name: StockAnalysis, estados financieros
+      url: https://stockanalysis.com/stocks/gsk/financials/
     target_price: 49.0
   - falsifiers:
-    - Un rango de consenso actualizado y verificable cuyo extremo alto sea inferior
-      a USD 70.
+    - Deterioro de ingresos o margen bruto en períodos comparables, o una caída sostenida
+      de FCF que impida respaldar reinversión.
     id: BULL
     key_assumptions:
-    - El consenso alto observado es una ancla utilizable, pero el paquete no contiene
-      supuestos de negocio que expliquen su formación.
-    rationale: 'Ancla observada: extremo alto del rango de objetivos de analistas.
-      Representa el resultado favorable relativo dentro del rango disponible; no es
-      una valoración intrínseca ni una previsión propia.'
+    - El objetivo alto observado es una referencia de consenso, no una valoración
+      intrínseca.
+    - El margen bruto TTM reportado y la mejora de FCF reportada se mantienen sin
+      deterioro material.
+    rationale: Ancla del extremo alto del rango de objetivos de analistas observado;
+      representa el mejor resultado plausible entre las anclas disponibles si se sostienen
+      el crecimiento de ingresos, el margen bruto y la generación de caja.
     sources:
-    - as_of_date: '2026-11-20'
-      name: StockAnalysis
+    - as_of_date: '2026-12-02'
+      name: StockAnalysis, consenso de objetivos
       url: https://stockanalysis.com/stocks/gsk/forecast/
+    - as_of_date: '2026-09-30'
+      name: StockAnalysis, estados financieros
+      url: https://stockanalysis.com/stocks/gsk/financials/
     target_price: 70.0
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 52
+score_general: 55
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-11-20T15:17:24.621644-03:00'
+  calculado_at: '2026-12-02T10:03:56.042318-03:00'
   fuentes:
-    stockanalysis: 59.12
-    yfinance: 59.12444
-  mediana: 59.12
+    stockanalysis: 57.52
+    yfinance: 57.52
+  mediana: 57.52
   n_fuentes: 2
-  promedio: 59.12
+  promedio: 57.52
   source_references:
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-11-20T15:17:24.621644-03:00'
-    observed_date: '2026-11-20'
-    target_price: 59.12
+    observed_at: '2026-12-02T10:03:56.042318-03:00'
+    observed_date: '2026-12-02'
+    target_price: 57.52
     url: https://stockanalysis.com/stocks/gsk/forecast/
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: yfinance
-    observed_at: '2026-11-20T15:17:24.621644-03:00'
-    observed_date: '2026-11-20'
-    target_price: 59.12444
+    observed_at: '2026-12-02T10:03:56.042318-03:00'
+    observed_date: '2026-12-02'
+    target_price: 57.52
     url: https://finance.yahoo.com/quote/GSK/
   target_high: 70.0
   target_low: 49.0
-tesis_inversion: GSK desarrolla, fabrica y comercializa vacunas y medicamentos especializados
-  y generales; los datos disponibles muestran margen bruto TTM de 73,76% y FCF positivo
-  reportado, pero no bastan para validar crecimiento multianual, reinversión rentable
-  ni una ventaja competitiva sostenible. La hipótesis de crecimiento depende de evidencia
-  no incluida sobre productos, pipeline, mercado y retornos sobre capital.
+tesis_inversion: La tesis a investigar es si el portafolio de vacunas y medicamentos
+  especializados y generales puede sostener crecimiento y reinversión rentable. El
+  paquete permite observar ingresos, margen bruto, FCF y deuda, pero no aporta datos
+  suficientes sobre mercado direccionable, penetración, retornos sobre capital, pipeline,
+  precios o asignación de capital para validar esa tesis.
 ticker: GSK
 version: '3.0'

@@ -1,139 +1,206 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Las entregas de EV en Norteamérica en 2027 crecen menos de un 10% frente
-      a 2026.
+  - condition: El margen EBIT ajustado de Norteamérica para el ejercicio 2027 es igual
+      o inferior al 8,0%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: GM informa de una caída interanual de las entregas de EV en dos trimestres
-      consecutivos de 2027.
+  - condition: GM no publica una cifra comparable y no proporciona datos suficientes
+      para calcularla con su información segmentaria.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Las entregas de EV en Norteamérica en 2027 crecen menos de un 10% frente a 2026.
-  - GM informa de una caída interanual de las entregas de EV en dos trimestres consecutivos
-    de 2027.
+  - El margen EBIT ajustado de Norteamérica para el ejercicio 2027 es igual o inferior
+    al 8,0%.
+  - GM no publica una cifra comparable y no proporciona datos suficientes para calcularla
+    con su información segmentaria.
   horizon: medio
   id: H1-OPP-MB-GM
   opportunity_id: OPP-MB-GM
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-02-15'
-    expected: 25.0
+    deadline: '2028-03-31'
+    expected: 8.0
     met: null
-    metric: Crecimiento interanual de las entregas de EV de GM en Norteamérica en
-      2027
-    prediction: En el ejercicio 2027, las entregas de EV de GM en Norteamérica serán
-      al menos un 25% superiores a las de 2026, según los datos anuales publicados
-      por la compañía.
-    unit: '%'
+    metric: Margen EBIT ajustado de GM North America en el ejercicio 2027
+    prediction: En los resultados del ejercicio 2027, GM reportará un margen EBIT
+      ajustado de Norteamérica superior al 8,0%, calculado como EBIT ajustado de GM
+      North America dividido por ingresos de ese segmento.
+    unit: porcentaje; superior al umbral
   priority: critical
   probability: 0.5
-  rationale: Una mayor utilización de la capacidad, la ampliación de la oferta y la
-    reducción de costes por unidad pueden impulsar el volumen. La hipótesis parte
-    de la oportunidad de crecimiento en EV indicada en la tesis, pero requiere comprobar
-    las entregas reportadas por GM, no asumir que la oportunidad ya se materializó.
-  review_trigger: Dejar de creerla si GM informa, antes del 2027-12-31, que las entregas
-    acumuladas de EV en Norteamérica están por debajo del nivel comparable de 2026.
+  rationale: La escala de GM y su negocio de vehículos de combustión interna pueden
+    amortiguar la variabilidad de la transición eléctrica. Sin embargo, la tesis es
+    vulnerable a descuentos para sostener volúmenes, costos de fabricación y cambios
+    en la demanda; por ello, la hipótesis se limita a un umbral verificable de margen
+    y no presupone crecimiento estructural.
+  review_trigger: Dejar de creerla si los resultados anuales de 2027 muestran un margen
+    igual o inferior al 8,0%, o si antes de esa fecha GM reduce su previsión pública
+    de rentabilidad de Norteamérica a un nivel incompatible con superar ese umbral.
   secondary_hypotheses: []
-  statement: GM aumentará sus entregas de vehículos eléctricos en Norteamérica durante
-    2027, señal de que la transición eléctrica está ganando escala.
+  statement: GM mantendrá una rentabilidad operativa resiliente en Norteamérica durante
+    2027, pese a la exposición al ciclo automotor y a riesgos de ejecución.
   status: ACTIVE
   ticker: GM
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El margen EBIT ajustado automotriz de 2027 es inferior al 6%.
+  - condition: El flujo de caja libre automotriz ajustado de 2027 es igual o inferior
+      a 4.000 millones de dólares.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: GM reduce su previsión anual de EBIT ajustado automotriz por presión
-      persistente de costes, precios o pérdidas de EV.
+  - condition: La cifra reportada depende de una reclasificación que incluya flujos
+      de GM Financial y GM no ofrece una conciliación que permita excluirlos.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: GM no publica la métrica ni datos suficientes para reconstruirla de
+      forma consistente.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen EBIT ajustado automotriz de 2027 es inferior al 6%.
-  - GM reduce su previsión anual de EBIT ajustado automotriz por presión persistente
-    de costes, precios o pérdidas de EV.
+  - El flujo de caja libre automotriz ajustado de 2027 es igual o inferior a 4.000
+    millones de dólares.
+  - La cifra reportada depende de una reclasificación que incluya flujos de GM Financial
+    y GM no ofrece una conciliación que permita excluirlos.
+  - GM no publica la métrica ni datos suficientes para reconstruirla de forma consistente.
   horizon: medio
   id: H2-OPP-MB-GM
   opportunity_id: OPP-MB-GM
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-02-15'
-    expected: 8.0
+    deadline: '2028-03-31'
+    expected: 4000.0
     met: null
-    metric: Margen EBIT ajustado automotriz de GM en 2027
-    prediction: El margen EBIT ajustado del segmento automotriz de GM será de al menos
-      el 8% en el ejercicio 2027, de acuerdo con la definición y conciliación que
-      utilice la compañía en sus resultados.
-    unit: '%'
+    metric: Flujo de caja libre automotriz ajustado del ejercicio 2027
+    prediction: GM reportará flujo de caja libre automotriz ajustado superior a 4.000
+      millones de dólares para el ejercicio 2027, conforme a la definición y conciliación
+      que publique la compañía.
+    unit: millones de dólares; superior al umbral
   priority: critical
   probability: 0.5
-  rationale: La actividad automotriz puede aportar recursos para inversión y servicio
-    de deuda si mantiene márgenes sólidos. La hipótesis es especialmente relevante
-    porque la tesis identifica deuda elevada y cobertura de intereses insuficiente
-    como riesgos; no presupone que los beneficios de la transición ya compensen esos
-    riesgos.
-  review_trigger: Dejar de creerla si GM comunica una previsión de margen EBIT ajustado
-    automotriz inferior al 6% para 2027, o si el resultado anual de 2027 queda por
-    debajo de ese umbral.
+  rationale: La generación de caja automotriz es central para la tesis, pero su historial
+    variable y la coexistencia de una financiera cautiva hacen necesario distinguir
+    el flujo de caja del negocio automotor del de financiación. La hipótesis prueba
+    la capacidad de convertir la actividad automotriz en caja, no la reducción de
+    la deuda consolidada.
+  review_trigger: Dejar de creerla cuando GM publique el resultado anual de 2027 si
+    la métrica no supera 4.000 millones de dólares, o si modifica su definición de
+    forma que impida compararla con el flujo automotriz.
   secondary_hypotheses:
   - H1-OPP-MB-GM
-  statement: GM preservará una rentabilidad operativa automotriz suficiente para financiar
-    la transición eléctrica sin depender de una mejora sustancial del apalancamiento.
+  statement: GM generará flujo de caja libre automotriz ajustado positivo y material
+    en el ejercicio 2027, sin depender de contabilizar como caja operativa los flujos
+    propios de GM Financial.
   status: ACTIVE
   ticker: GM
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La acción no alcanza un cierre de 100 USD durante el periodo que termina
-      el 2027-12-31.
+  - condition: La rentabilidad total de GM menos la rentabilidad total del S&P 500
+      durante el periodo es inferior a 5 puntos porcentuales.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La acción registra un cierre inferior a 75 USD antes de la fecha objetivo
-      y GM no revisa al alza sus previsiones operativas.
+  - condition: El precio ajustado por dividendos de GM o del índice no permite construir
+      una comparación verificable para el periodo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La acción no alcanza un cierre de 100 USD durante el periodo que termina el 2027-12-31.
-  - La acción registra un cierre inferior a 75 USD antes de la fecha objetivo y GM
-    no revisa al alza sus previsiones operativas.
+  - La rentabilidad total de GM menos la rentabilidad total del S&P 500 durante el
+    periodo es inferior a 5 puntos porcentuales.
+  - El precio ajustado por dividendos de GM o del índice no permite construir una
+    comparación verificable para el periodo.
   horizon: medio
   id: H3-OPP-MB-GM
   opportunity_id: OPP-MB-GM
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-31'
-    expected: 100.0
+    deadline: '2027-12-02'
+    expected: 5.0
     met: null
-    metric: Precio de cierre de la acción ordinaria de GM
-    prediction: El precio de cierre de la acción ordinaria de GM será de al menos
-      100 USD en una sesión de negociación no posterior al 2027-12-31.
-    unit: USD por acción
+    metric: Rentabilidad total de GM menos rentabilidad total del S&P 500
+    prediction: Entre el 2026-12-02 y el 2027-12-02, la rentabilidad total de GM,
+      incluidos dividendos, superará la del S&P 500 por al menos 5 puntos porcentuales.
+    unit: puntos porcentuales; mínimo
   priority: important
   probability: 0.5
-  rationale: Si GM combina crecimiento de entregas eléctricas con rentabilidad automotriz
-    resiliente, los resultados podrían respaldar una revaloración desde el precio
-    de referencia de 87,40 USD. La predicción depende de que la ejecución se traduzca
-    en resultados y de que las condiciones generales del mercado no contrarresten
-    esa mejora.
-  review_trigger: Dejar de creerla si la acción cierra por debajo de 75 USD y, en
-    el mismo periodo, GM mantiene o recorta sus previsiones de EBIT ajustado automotriz;
-    abandonar también al cierre del 2027-12-31 si no se ha alcanzado el objetivo.
+  rationale: Si la caja automotriz se mantiene y la rentabilidad operativa no se deteriora,
+    la percepción de riesgo cíclico y de ejecución podría mejorar. No hay evidencia
+    aportada que permita afirmar que el mercado esté sobrestimando o subestimando
+    esos riesgos; la hipótesis se formula, por tanto, como una predicción relativa
+    de desempeño que puede comprobarse directamente.
+  review_trigger: Dejar de creerla si, antes del 2027-12-02, GM queda rezagada frente
+    al S&P 500 en 15 puntos porcentuales o más en rentabilidad total desde la fecha
+    de corte; evaluar la predicción final el 2027-12-02.
   secondary_hypotheses:
   - H1-OPP-MB-GM
   - H2-OPP-MB-GM
-  statement: La cotización de GM superará los 100 USD por acción antes de finalizar
-    2027, al reducirse el descuento que refleja el mercado sobre su potencial de recuperación.
+  statement: La acción de GM obtendrá una rentabilidad total superior a la del S&P
+    500 durante los 12 meses siguientes al corte, aunque esta hipótesis no presupone
+    que la acción esté actualmente infravalorada.
+  status: ACTIVE
+  ticker: GM
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El flujo de caja libre automotriz ajustado de 2028 es igual o inferior
+      a 0 dólares.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: GM cambia la definición de la métrica y no ofrece una conciliación
+      que permita compararla con la de 2027.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: GM no publica información suficiente para determinar el flujo de caja
+      libre automotriz ajustado.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El flujo de caja libre automotriz ajustado de 2028 es igual o inferior a 0 dólares.
+  - GM cambia la definición de la métrica y no ofrece una conciliación que permita
+    compararla con la de 2027.
+  - GM no publica información suficiente para determinar el flujo de caja libre automotriz
+    ajustado.
+  horizon: largo
+  id: H4-OPP-MB-GM
+  opportunity_id: OPP-MB-GM
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2029-03-31'
+    expected: 0.0
+    met: null
+    metric: Flujo de caja libre automotriz ajustado del ejercicio 2028
+    prediction: GM reportará flujo de caja libre automotriz ajustado superior a 0
+      dólares para el ejercicio 2028, usando la misma definición o una conciliación
+      comparable a la del ejercicio 2027.
+    unit: millones de dólares; superior a 0
+  priority: important
+  probability: 0.5
+  rationale: La tesis requiere que la caja resista riesgos cíclicos y de ejecución,
+    pero la variabilidad histórica no permite asumir una trayectoria de crecimiento
+    duradera. Un umbral positivo en un segundo ejercicio permite poner a prueba la
+    persistencia de la generación de caja sin atribuir a la deuda consolidada un significado
+    uniforme, dado el peso de GM Financial.
+  review_trigger: Dejar de creerla si GM informa flujo de caja libre automotriz ajustado
+    igual o inferior a 0 dólares para 2028, o si una actualización formal de previsiones
+    anticipa ese resultado para el ejercicio.
+  secondary_hypotheses:
+  - H2-OPP-MB-GM
+  statement: GM conservará una generación de caja automotriz positiva en el ejercicio
+    2028, aunque no necesariamente creciente respecto de 2027.
   status: ACTIVE
   ticker: GM
   version: 1

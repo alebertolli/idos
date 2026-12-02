@@ -1,0 +1,27 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación requerida; evidencia fundamental incompleta'
+- 'Market error: No se puede validar un error de valoración con la evidencia disponible;
+  los objetivos de analistas son anclas observadas, no una valoración intrínseca.'
+- 'Thesis: La tesis a investigar es si el portafolio de vacunas y medicamentos especializados
+  y generales puede sostener crecimiento y reinversión rentable. El paquete permite
+  observar ingresos, margen bruto, FC'
+generated_at: '2026-12-02T10:05:40.897921-03:00'
+id: ass-ba630faa
+recommendation: REVIEW
+risks:
+- observacion: A 2026-09-30, StockAnalysis reporta deuda neta negativa de caja por
+    20.840 millones en su serie, mientras la razón corriente reportada es 0,86x; las
+    unidades monetarias de la serie no están especificadas en el paquete.
+  riesgo: Apalancamiento y liquidez
+- observacion: El ingreso neto TTM reportado a 2026-09-30 fue 4.351 millones y el
+    FCF de la serie histórica fue 7.422 millones; la discrepancia con el FCF TTM de
+    9.660 millones reportado en otra observación requiere reconciliación.
+  riesgo: Beneficio y caja
+- observacion: El paquete no cuantifica patentes, competencia, precios, acceso, resultados
+    clínicos ni exposición regulatoria por producto; su impacto permanece sin validar.
+  riesgo: Erosión competitiva y regulación
+score: 55
+status: COMPLETED
+version: '3.0'
