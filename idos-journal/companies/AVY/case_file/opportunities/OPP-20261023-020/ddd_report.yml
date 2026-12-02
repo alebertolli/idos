@@ -1,179 +1,229 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - La integración potencial de materiales y soluciones de identificación en procesos
-    de clientes podría contribuir a costes de cambio y relaciones duraderas; no se
-    aportan métricas que lo demuestren.
-  - La demanda de productos especializados podría ofrecer resiliencia relativa, aunque
-    la sensibilidad a ciclos económicos y costes de insumos no puede cuantificarse
-    con la evidencia disponible.
-  - El consenso de precio por encima de la cotización constituye una referencia de
-    mercado, no prueba independiente de valor intrínseco ni de error de valoración.
-  - Las probabilidades asignadas a catalizadores son estimaciones analíticas no calibradas
-    y no deben interpretarse como probabilidades de retorno.
+  - La cotización observada de USD 186,03 está dentro del rango observado de objetivos
+    de analistas de USD 182 a USD 230 y por debajo del consenso de USD 203,30; estas
+    referencias no constituyen una valoración independiente.
+  - El perfil de productos descrito en el contexto previo podría generar especialización,
+    relaciones comerciales y costos de cambio, pero el moat no está cuantificado en
+    la evidencia suministrada.
+  - La generación de FCF y el margen operativo reportados son compatibles con un negocio
+    rentable, pero no permiten inferir por sí solos la salud del balance ni la sostenibilidad
+    futura.
+  - La clasificación como quality at fair price es provisional y refleja el perfil
+    descrito y las referencias de precio, no una estimación de valor intrínseco.
+  - 'FCF TTM reportado: 1.040 millones en la moneda financiera del proveedor; campo
+    fcf; fuente stockanalysis.com; período terminado 2026-09-30; URL https://stockanalysis.com/stocks/AVY/statistics/.'
+  - 'Margen operativo TTM reportado: 12,76%; campo operating_margin_pct; fuente stockanalysis.com;
+    período terminado 2026-09-30; URL https://stockanalysis.com/stocks/AVY/statistics/.'
+  - 'Crecimiento de ingresos reportado: 6,77%; campo revenue_growth_pct; fuente stockanalysis.com;
+    período terminado 2026-09-30; URL https://stockanalysis.com/stocks/avy/financials/.'
   preguntas_abiertas:
-  - ¿Cuáles son los niveles y vencimientos de deuda, liquidez disponible, cobertura
-    de intereses y necesidades de refinanciación?
-  - ¿Qué muestran los informes trimestrales y anuales primarios sobre resultados por
-    segmento, crecimiento orgánico, volúmenes, precios y márgenes?
-  - ¿Qué evidencia primaria respalda la diferenciación técnica, cuota de mercado,
-    retención de clientes y costes de cambio?
-  - ¿Cuál ha sido el historial de asignación de capital, adquisiciones, recompras,
-    dividendos y retornos sobre capital?
-  - ¿Qué exposición tiene la compañía a proveedores concentrados, materias primas
-    críticas, energía y rutas logísticas?
-  - ¿Qué objetivos y resultados verificables existen en emisiones, residuos, circularidad,
-    seguridad y derechos laborales?
-  - ¿Qué múltiplos actuales y estimaciones de beneficios comparables respaldan el
-    precio, y cuál es el periodo exacto de esas métricas?
-catalizadores_previos: &id001 []
+  - ¿Cuáles son la deuda neta, los vencimientos, el costo de financiación, la liquidez
+    disponible y la cobertura de intereses?
+  - ¿Qué proporción del crecimiento de ingresos corresponde a volumen, precio, adquisiciones
+    y tipo de cambio, y cómo evoluciona por segmento?
+  - ¿Qué evidencia cuantitativa existe de clientes, ingresos, márgenes y retornos
+    de las soluciones de identificación digital?
+  - ¿Cómo se han comportado el margen bruto, el margen operativo, el FCF y el retorno
+    sobre capital durante un ciclo completo?
+  - ¿Cuál es la concentración de clientes y proveedores, y qué materias primas o rutas
+    logísticas son críticas?
+  - ¿Qué evidencia primaria reciente respalda la asignación de capital, la remuneración
+    y el historial de ejecución de la dirección?
+  - ¿Qué múltiplos actuales y estimaciones de beneficios respaldan las expectativas
+    incorporadas en la cotización?
+  - Los registros históricos contienen entradas OPP-MB-AVY vacías y duplicadas; no
+    puede determinarse a qué catalizadores se referían.
+catalizadores_previos: &id001
+- descripcion: Resultados financieros que confirmen crecimiento de ventas y estabilidad
+    o expansión del margen operativo.
+  generated_at: '2026-11-19T19:22:04.253031-03:00'
+  horizonte: medio
+  impacto: medio
+  nivel_confianza: bajo
+  opp_id: OPP-20261023-020
+  probabilidad_anterior: 40
+- descripcion: Mayor evidencia de adopción rentable de soluciones de identificación
+    digital y etiquetado inteligente.
+  generated_at: '2026-11-19T19:22:04.253031-03:00'
+  horizonte: largo
+  impacto: medio
+  nivel_confianza: bajo
+  opp_id: OPP-20261023-020
+  probabilidad_anterior: 30
+- descripcion: ''
+  generated_at: '2026-11-19T19:24:14.546458-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-AVY
+  probabilidad_anterior: null
+- descripcion: ''
+  generated_at: '2026-11-19T19:24:14.546458-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-AVY
+  probabilidad_anterior: null
+- descripcion: ''
+  generated_at: '2026-11-19T19:24:14.546458-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-AVY
+  probabilidad_anterior: null
 clasificacion_oportunidad:
   categoria: quality_at_fair_price
-  categorias_descartadas: 'Compounder y compounder_castigado: la evidencia aportada
-    no basta para verificar retornos sobre capital, reinversión, durabilidad del moat
-    ni un castigo temporal del mercado. Cíclica: la exposición a la actividad económica
-    puede ser relevante, pero no hay datos que demuestren que el ciclo sea el rasgo
-    dominante. Turnaround: no se aportan pruebas de declive operativo ni un plan de
-    recuperación. Deep value: no se incluyen múltiplos completos ni evidencia de activos
-    infravalorados. Special situation y distressed: no se identifican eventos corporativos
-    ni problemas de solvencia verificables. Hype y value trap: no hay evidencia suficiente
-    para sostener esas clasificaciones.'
-  justificacion: La información proporcionada describe un negocio establecido de materiales
-    adhesivos y soluciones de identificación digital, y el precio observado está por
-    debajo del consenso de analistas disponible. Sin embargo, los datos financieros
-    son escasos y no permiten demostrar un descuento significativo ni cuantificar
-    con rigor la calidad y durabilidad del moat. La clasificación refleja una oportunidad
-    de calidad potencial a precio razonable, no una conclusión de infravaloración
-    demostrada.
+  categorias_descartadas: 'Compounder: la calidad y la capacidad de reinversión a
+    largo plazo no quedan suficientemente verificadas con la evidencia disponible.
+    Compounder castigado: no hay evidencia verificable de que la cotización refleje
+    un castigo temporal ni de un desajuste entre precio y valor intrínseco. Cíclica:
+    puede tener sensibilidad a la actividad industrial y al consumo, pero no hay datos
+    aquí para clasificarla principalmente por ciclicidad. Deep Value: no se aportan
+    múltiplos completos ni evidencia de activos infravalorados. Turnaround, distressed
+    y value trap: no hay evidencia de deterioro estructural, insolvencia o destrucción
+    persistente de valor. Special situation e hype: no se identifica un evento corporativo
+    excepcional ni una valoración especulativa basada exclusivamente en crecimiento.'
+  justificacion: El contexto previo describe un negocio de materiales adhesivos e
+    identificación digital con productos especializados y una posición competitiva
+    potencialmente durable. Sin embargo, la evidencia financiera proporcionada es
+    limitada y no permite confirmar por sí sola la calidad, el crecimiento sostenido
+    ni la valoración intrínseca. La cotización de USD 186,03 está dentro del rango
+    de objetivos de analistas observado de USD 182 a USD 230 y por debajo del consenso
+    de USD 203,30; esto sugiere una oportunidad de calidad a precio razonable, pero
+    no demuestra un descuento de valoración independiente.
 comparativa_catalizadores:
-- delta_pct: 40
+- delta_pct: 0
   descripcion: Resultados financieros que confirmen crecimiento de ventas y estabilidad
     o expansión del margen operativo.
-  estado: nuevo
-  nota_comparacion: No se proporcionaron catalizadores históricos. Se incorpora como
-    hipótesis nueva; no se verificó calendario ni evidencia de cumplimiento.
+  estado: vigente
+  nota_comparacion: La evidencia proporcionada incluye crecimiento de ingresos y margen
+    operativo TTM reportados al 2026-09-30, pero no una serie comparable ni información
+    suficiente para confirmar estabilidad o expansión sostenida del margen. Se mantiene
+    vigente; no se marca cumplido.
   probabilidad_actual: 40
-  probabilidad_anterior: 0
-- delta_pct: 30
+  probabilidad_anterior: 40
+- delta_pct: 0
   descripcion: Mayor evidencia de adopción rentable de soluciones de identificación
     digital y etiquetado inteligente.
-  estado: nuevo
-  nota_comparacion: No se proporcionaron catalizadores históricos. Es una hipótesis
-    basada en el perfil de negocio suministrado, no un evento confirmado.
+  estado: vigente
+  nota_comparacion: No se aporta evidencia nueva cuantificable sobre adopción, ingresos,
+    margen o retornos de estas soluciones. Se mantiene vigente sin cambio de probabilidad.
   probabilidad_actual: 30
-  probabilidad_anterior: 0
+  probabilidad_anterior: 30
 dominio_business_quality:
-  analisis: El perfil suministrado describe materiales sensibles a presión, cintas
-    de desempeño y soluciones de identificación digital con presencia internacional.
-    La amplitud de aplicaciones y la posible integración en procesos de clientes podrían
-    favorecer relaciones duraderas y costes de cambio, pero esto es una inferencia,
-    no una verificación del moat. No se aportan cuotas de mercado, retención de clientes,
-    diferenciación técnica comparada ni datos de rentabilidad por segmento. Por ello,
-    la calidad parece potencialmente buena, pero la durabilidad de la ventaja competitiva
-    permanece sin validar.
+  analisis: El contexto de solo lectura presenta a Avery Dennison como empresa de
+    ciencia de materiales y soluciones de identificación digital, con materiales para
+    etiquetas sensibles a la presión, cintas de alto rendimiento y otros productos
+    adhesivos. Esta combinación sugiere especialización, relaciones comerciales y
+    costos de cambio potenciales, pero no se aportan datos directos sobre cuotas de
+    mercado, retención, poder de precios, concentración de clientes o rentabilidad
+    por segmento. La durabilidad del moat es, por tanto, una inferencia razonable
+    pero no verificada aquí.
   rating: buena
 dominio_catalizadores:
-- descripcion: Resultados financieros que confirmen crecimiento de ventas y estabilidad
+- descripcion: Resultados sucesivos que confirmen crecimiento de ventas y estabilidad
     o expansión del margen operativo.
   horizonte: medio
   impacto: medio
   nivel_confianza: bajo
   probabilidad_pct: 40
-- descripcion: Mayor evidencia de adopción rentable de soluciones de identificación
+- descripcion: Evidencia de adopción rentable y medible de soluciones de identificación
     digital y etiquetado inteligente.
   horizonte: largo
   impacto: medio
   nivel_confianza: bajo
   probabilidad_pct: 30
 dominio_esg_supply_chain:
-  analisis: No se aportan datos específicos de emisiones, gestión de residuos, uso
-    de materiales, auditorías laborales, trazabilidad o concentración de proveedores.
-    Por la naturaleza descrita del negocio, la exposición a materias primas, energía,
-    logística y requisitos ambientales podría afectar costes y continuidad operativa;
-    esto es una inferencia general, no un hecho verificado sobre AVY. Se requiere
-    investigación primaria de cadena de suministro y compromisos ESG.
+  analisis: Los materiales adhesivos, películas, papeles y componentes plásticos implican
+    exposición potencial a materias primas, energía, transporte, residuos y regulación
+    ambiental. También existen riesgos potenciales de continuidad de suministro y
+    trazabilidad. No se proporcionan datos verificables sobre proveedores críticos,
+    concentración, auditorías, métricas de emisiones, incidentes o objetivos ESG;
+    la evaluación es preliminar.
   rating: medio_riesgo
 dominio_financial_health:
-  analisis: La evidencia seleccionada informa FCF TTM de 1.040 millones en moneda
-    financiera del proveedor, con periodo terminado el 2026-09-30; el contexto de
-    la evidencia indica USD. También informa margen operativo TTM de 12,76% y crecimiento
-    de ingresos TTM de 6,77% en esa fecha. Son datos de fuente única en las observaciones
-    y no bastan para evaluar la salud integral del balance. No hay observaciones utilizables
-    de deuda, liquidez, vencimientos, cobertura de intereses o evolución histórica
-    de caja. El dato de flujo de caja libre no está documentado como ajustado.
+  analisis: La observación seleccionada de stockanalysis.com informa FCF TTM de 1.040
+    millones en la moneda financiera del proveedor, con período terminado el 2026-09-30,
+    y margen operativo TTM de 12,76% para el mismo período. Son señales compatibles
+    con generación de caja y rentabilidad operativa, pero no bastan para calificar
+    balance, liquidez, deuda, vencimientos, cobertura de intereses o conversión de
+    beneficios. No se interpreta el FCF como ajustado.
   rating: adecuada
 dominio_growth:
-  analisis: El crecimiento de ingresos TTM reportado es 6,77% para el periodo terminado
-    el 2026-09-30, según la observación seleccionada de stockanalysis.com. La observación
-    alternativa de yfinance se declara no comparable por falta de período, unidad
-    o corte equivalentes y no se usa para resolver la diferencia. No hay desglose
-    orgánico, por volumen/precio, segmentos, adquisiciones ni previsiones financieras
-    aportadas. La oportunidad de identificación digital y etiquetado es una hipótesis
-    de crecimiento que requiere validación.
+  analisis: El crecimiento potencial podría proceder de la demanda de etiquetas y
+    materiales especializados, aplicaciones industriales y soluciones de identificación
+    digital. La observación financiera reporta crecimiento de ingresos de 6,77% para
+    TTM terminado el 2026-09-30, aunque es una cifra de fuente única y no se proporcionan
+    detalles de crecimiento orgánico, precios, volumen, adquisiciones o contribución
+    por segmento. La evidencia de adopción rentable de soluciones digitales no está
+    disponible.
   rating: moderado
 dominio_management:
-  analisis: No se aportan datos verificables sobre dirección, incentivos, propiedad
-    accionarial, recompras, dividendos, adquisiciones, retornos sobre capital ni disciplina
-    de asignación. La calificación regular expresa falta de evidencia para una evaluación
-    positiva o negativa, no una acusación de mala gestión.
+  analisis: La evidencia proporcionada no incluye datos verificables sobre asignación
+    de capital, remuneración, propiedad accionaria, decisiones de adquisiciones, recompras,
+    dividendos o desempeño frente a objetivos históricos. No es posible sostener una
+    evaluación positiva o negativa del equipo directivo sin revisar informes anuales,
+    proxy statements y resultados de capital asignado.
   rating: regular
 dominio_riesgos:
 - impacto: medio
   probabilidad: media
-  riesgo: Presión competitiva y de precios en materiales de etiquetas y productos
-    adhesivos, con posible impacto sobre márgenes.
+  riesgo: Debilidad de la demanda industrial o de consumo que afecte volúmenes, mezcla
+    y utilización de capacidad.
 - impacto: medio
   probabilidad: media
-  riesgo: Exposición a demanda industrial y de consumo, costes de insumos, energía
-    y logística.
+  riesgo: Presión de costos de materias primas, energía o logística que no pueda trasladarse
+    a precios con rapidez.
 - impacto: medio
   probabilidad: media
-  riesgo: La tesis de crecimiento en identificación digital podría no materializarse
-    al ritmo esperado o no traducirse en rentabilidad.
+  riesgo: Adopción de identificación digital más lenta o menos rentable de lo esperado.
 - impacto: alto
   probabilidad: baja
-  riesgo: Riesgo de balance no evaluable por ausencia de datos utilizables de deuda,
-    liquidez y vencimientos.
+  riesgo: Disrupción de proveedores, restricciones comerciales o cambios regulatorios
+    sobre materiales y empaques.
 - impacto: medio
   probabilidad: media
-  riesgo: Insuficiencia de evidencia para confirmar moat, retención de clientes, concentración
-    de proveedores y exposición ESG.
+  riesgo: Valoración dependiente de expectativas de crecimiento y márgenes que no
+    se confirmen en resultados.
 error_mercado:
   catalizador_cambio:
-    descripcion: 'Publicación de resultados que muestre crecimiento sostenido de ventas
-      y mejora o estabilidad de márgenes, con evidencia de demanda en materiales de
-      etiquetas y soluciones de identificación. Es un catalizador condicional: no
-      se aportaron calendario corporativo ni datos segmentarios para verificarlo.'
+    descripcion: Resultados sucesivos que muestren crecimiento orgánico de ventas
+      y estabilidad o expansión del margen operativo, acompañados de evidencia cuantificable
+      de adopción rentable de soluciones de identificación digital.
     horizonte: medio
     impacto: medio
     probabilidad_pct: 40
   conclusion_error_valoracion: INCIERTO
-  consenso_actual: Al 2026-11-19, la cotización observada es USD 182,97. El consenso
-    suministrado tiene mínimo de USD 182, media y mediana de USD 203,30 y máximo de
-    USD 230. La media implica aproximadamente un 11,1% de diferencia frente a la cotización,
-    pero es una referencia de analistas, no una valoración independiente. No se proporcionan
-    múltiplos actuales completos en las observaciones financieras, por lo que no puede
-    determinarse con rigor qué escenario de beneficios descuenta el precio.
-  hipotesis_contraria: Una hipótesis contraria es que el mercado valore insuficientemente
-    la utilidad de materiales de etiquetado y soluciones digitales de identificación
-    para clientes que requieren consistencia, desempeño técnico e integración en procesos.
-    Esa resiliencia potencial podría sostener caja y crecimiento. La hipótesis alternativa
-    es que el consenso sobrestime la capacidad de crecimiento o de expansión de márgenes;
-    los datos disponibles no permiten resolverlo. Tampoco hay evidencia aportada que
-    confirme una brecha concreta entre expectativas implícitas y resultados futuros.
-  razonamiento: El precio está por debajo de la media del consenso, pero dentro del
-    rango observado y apenas por encima del límite bajo. La diferencia no prueba por
-    sí misma un error de valoración, y la evidencia no incluye múltiplos suficientes,
-    estimaciones de beneficios verificables ni una valoración independiente. La tesis
-    contraria es plausible, pero no está confirmada.
-generated_at: '2026-11-19T19:22:04.253031-03:00'
+  consenso_actual: El consenso de objetivos de analistas observado el 2026-12-02 es
+    USD 203,30, con un rango de USD 182 a USD 230. Frente al cierre observado de USD
+    186,03 el 2026-12-01, el consenso apunta a una referencia superior, pero no es
+    una valoración independiente ni una garantía de precio. No se proporcionan múltiplos
+    de mercado utilizables para inferir qué escenario operativo está descontado; por
+    ello no puede afirmarse qué expectativas implícitas reflejan los múltiplos.
+  hipotesis_contraria: El mercado podría estar infravalorando la resiliencia de una
+    cartera de materiales especializados, la integración en cadenas de suministro
+    de etiquetas y el potencial de soluciones de identificación digital. En sentido
+    contrario, podría estar descontando correctamente riesgos de demanda, presión
+    sobre márgenes, competencia, costos de insumos o una monetización lenta de la
+    identificación digital. La evidencia disponible no permite determinar cuál de
+    estas variables está exagerada o subestimada.
+  razonamiento: 'La diferencia entre la cotización y el consenso de analistas ofrece
+    una referencia favorable, pero no demuestra un error de mercado aprovechable:
+    los objetivos no son independientes de las expectativas de los analistas y falta
+    evidencia suficiente sobre múltiplos, valor intrínseco, trayectoria operativa
+    y calidad de la adopción digital. El pensamiento de segundo nivel exige considerar
+    que una aparente oportunidad puede reflejar riesgos de demanda o de ejecución
+    que el consenso no incorpora adecuadamente.'
+generated_at: '2026-12-02T06:59:04.999253-03:00'
 integridad_tesis:
   flags: []
-  reason: No hay evidencia aportada que demuestre deterioro estructural del moat,
-    destrucción de capital por la dirección, fin del crecimiento estructural, fraude,
-    insolvencia, riesgo regulatorio extremo, imposibilidad de mantener la posición,
-    riesgo de exclusión bursátil o problemas severos de mercado. La falta de datos
-    para evaluar esos riesgos no equivale a evidencia de que no existan.
+  reason: No se aporta evidencia de pérdida del moat, destrucción de capital, fin
+    del crecimiento estructural, fraude, insolvencia, riesgo regulatorio extremo,
+    posición inoperable, riesgo de exclusión bursátil o problemas severos de mercado.
+    La ausencia de evidencia en este expediente no equivale a confirmar que esos riesgos
+    no existan.
   thesis_active: true
 opinion_valoracion: justo
 opp_id: OPP-20261023-020
@@ -208,16 +258,16 @@ prompt_inputs:
   insider_ownership: 0
   name: Avery Dennison Corporation
   operating_margin: 12.76
-  pe_ratio: 19.87
+  pe_ratio: 20.14
   products: ''
   revenue: 9360000000.0
   revenue_growth: 6.77
-  roic: 15.25
+  roic: 15.67
   sector: Consumer Cyclical
   ticker: AVY
 ratios_investigados: []
 research_input_snapshot:
-  analysis_as_of_date: '2026-11-19'
+  analysis_as_of_date: '2026-12-02'
   business_model: Avery Dennison Corporation operates as a materials science and digital
     identification solutions company in the North America, Europe, the Middle East,
     North Africa, Asia, and Latin America. It offers pressure-sensitive label materials,
@@ -244,13 +294,373 @@ research_input_snapshot:
     in 1935 and is headquartered in Mentor, Ohio.
   capital_allocation: N/A
   ceo_tenure: 0
-  current_price: 182.97000122070312
-  current_price_as_of_date: '2026-11-19'
+  current_price: 186.02999877929688
+  current_price_as_of_date: '2026-12-01'
   current_price_source: yfinance
   debt_maturity_profile: N/A
   debt_to_equity: 0.0152
   excess_return_roic_wacc: null
-  existing_wiki: ''
+  existing_wiki: '## 1. Visión General de la Compañía
+
+
+    Avery Dennison Corporation (AVY) es una empresa de ciencia de materiales y soluciones
+    de identificación digital. Diseña, fabrica y convierte materiales adhesivos, películas
+    y tecnologías de identificación. Sus productos incluyen materiales para etiquetas
+    sensibles a la presión —papeles, películas plásticas y láminas metálicas—, cintas
+    de alto rendimiento y sujetadores mecánicos. [AOIF, sin fecha adicional en el
+    input]
+
+
+    La compañía participa en mercados vinculados a bienes de consumo, comercio minorista,
+    logística, automoción e impresión. Entre los segmentos de clientes identificados
+    están el cuidado del hogar y personal, y la vestimenta y el calzado. Los inputs
+    no detallan la distribución geográfica de ingresos ni de activos.
+
+
+    **Contexto de evidencia:** este resumen se basa en los inputs DDD y AOIF. No se
+    proporcionaron URLs admisibles para verificar de manera independiente las métricas
+    financieras citadas. El paquete DDD sitúa algunas observaciones financieras al
+    **30 de septiembre de 2026** y los datos de precio y escenarios al **19 de noviembre
+    de 2026**.
+
+
+    ## 2. Modelo de Negocio y Posición Competitiva
+
+
+    **Cadena de valor:** AVY desarrolla materiales, adhesivos, películas y tecnologías
+    de identificación; obtiene materias primas y convierte esos insumos en productos
+    para clientes de distintos mercados. [AOIF]
+
+
+    **Drivers de ingresos identificados**
+
+    - Demanda y volúmenes de etiquetas, materiales autoadhesivos, cintas y soluciones
+    de identificación.
+
+    - Actividad de los sectores atendidos, incluidos consumo, comercio minorista,
+    logística, automoción e impresión.
+
+    - Precios, mezcla de productos y capacidad de trasladar cambios en los costes
+    de materias primas, energía y transporte.
+
+    - Crecimiento de las soluciones de identificación digital. Los inputs no ofrecen
+    desglose de ingresos ni datos de penetración por producto o segmento.
+
+
+    **Posición competitiva y moat**
+
+    - AOIF describe a AVY como líder y atribuye posibles ventajas a escala, experiencia
+    técnica en adhesivos y materiales, y relaciones de largo plazo con clientes.
+
+    - La amplitud del moat se clasifica como **estrecha**. Se trata de una evaluación
+    cualitativa; los inputs no presentan métricas de retención, costes de cambio,
+    cuota de mercado ni rentabilidad por segmento que permitan comprobarla.
+
+    - La demanda puede verse favorecida por la actividad de industrias diversas, aunque
+    esa diversificación no elimina la exposición a ciclos económicos ni a cambios
+    en los costes de insumos. [AOIF]
+
+
+    No se aportan competidores directos identificados ni comparaciones cuantitativas
+    con pares. La lista existente de compañías relacionadas menciona [[ABNB]] y [[ANF]],
+    pero estos inputs no permiten verificar su relación competitiva o sectorial con
+    AVY.
+
+
+    ## 3. Perfil Financiero
+
+
+    | Métrica | Observación reportada | Fecha/base | Calidad y limitaciones |
+
+    |---|---:|---|---|
+
+    | Crecimiento de ingresos | 6,77% | Base no especificada | Valor incluido en AOIF;
+    no se indica período, fuente ni metodología. |
+
+    | Margen operativo | 12,76% | Base no especificada | Valor incluido en AOIF; no
+    se indica período, fuente ni metodología. |
+
+    | ROIC | 15,25% | Base no especificada | Valor incluido en AOIF; no se indica
+    período, fuente ni metodología. |
+
+    | Margen bruto | 27,23% en FY 2023; 28,83% TTM | TTM al 30-09-2026 | Serie reportada
+    en DDD; no se aporta URL admisible ni desglose de composición. |
+
+    | Crecimiento de FCF | -17,89% FY 2023; +30,19% FY 2024; -2,41% FY 2025; +51,68%
+    TTM | TTM al 30-09-2026 | Serie atribuida a stockanalysis.com en DDD, pero sin
+    URL admisible. La comparación TTM/FY no equivale necesariamente a períodos comparables.
+    |
+
+    | Current ratio | 1,16 | 30-09-2026 | Reportado por stockanalysis.com en DDD;
+    no cruza el umbral de alerta de 0,5 utilizado en ese análisis. |
+
+    | Posición de caja neta | -USD 3.301 millones | 30-09-2026 | DDD reporta “net
+    cash” negativo; sugiere deuda neta, pero no se valida aquí la cifra ni el ratio
+    deuda neta/EBITDA. |
+
+    | PER | 19,87 | Fecha y base no especificadas | Valor incluido en AOIF; no se
+    valida de forma independiente. |
+
+    | EV/EBITDA | 11,66 | Fecha y base no especificadas | Valor incluido en AOIF;
+    no se valida de forma independiente. |
+
+    | FCF yield | 0 | Fecha y metodología no especificadas | Valor incluido en AOIF;
+    no se explica si es dato calculado o ausencia de información. |
+
+    | Dilución interanual | No evaluable | Sin serie comparable | DDD indica que faltan
+    datos comparables de acciones y una fuente admisible. |
+
+
+    **Lectura financiera:** AOIF califica la tendencia como estable, pero los inputs
+    no ofrecen cifras suficientes para validar la conversión de beneficios en caja
+    ni para reconstruir la tendencia de ingresos. DDD señala generación positiva de
+    FCF y una mejora marcada en el dato TTM, pero la irregularidad de la serie y la
+    ausencia de fuentes verificables limitan la conclusión. La cifra reportada de
+    posición de caja neta negativa requiere comprobarse junto con vencimientos, deuda
+    bruta y capacidad de servicio.
+
+
+    **Ratios investigados, pero no validados:** el CAGR de ingresos a tres años y
+    el crecimiento de FCF comparable se marcaron como no disponibles en DDD porque
+    no había URLs en `trusted_source_urls`; no deben tratarse como métricas confirmadas.
+
+
+    ## 4. Management y Gobierno Corporativo
+
+
+    AOIF califica la calidad de la gestión como **buena**, la asignación de capital
+    como **neutral** y el alineamiento de insiders como **débil**. Sin embargo, el
+    propio input indica que no incluye datos concretos sobre resultados de gestión,
+    remuneración, propiedad de insiders, recompras o dividendos.
+
+
+    No se proporcionan información sobre composición, independencia, experiencia o
+    comités del consejo de administración. Tampoco hay datos suficientes para evaluar
+    incentivos, políticas de remuneración o compras y ventas de acciones por insiders.
+    Por tanto, las calificaciones cualitativas de AOIF deben considerarse preliminares
+    y pendientes de verificación.
+
+
+    ## 5. Tesis de Inversión
+
+
+    **Caso alcista a investigar:** AVY combina materiales adhesivos y soluciones de
+    identificación digital para atender clientes de varias industrias. Si sus capacidades
+    técnicas, escala y relaciones con clientes se traducen en crecimiento rentable
+    y resiliencia de márgenes, podría mantener una posición competitiva atractiva.
+    Esta posibilidad está descrita cualitativamente en AOIF, pero no se acompaña de
+    evidencia cuantitativa sobre cuota, crecimiento orgánico o retención.
+
+
+    Elementos que podrían respaldar la tesis, sujetos a verificación:
+
+
+    - **Mejora reciente de márgenes:** el margen bruto reportado subió de 27,23% en
+    FY 2023 a 28,83% TTM al 30-09-2026. La persistencia y las causas de la mejora
+    no están desglosadas. [DDD]
+
+    - **Mejora del FCF TTM reportada:** DDD recoge un crecimiento de FCF de 51,68%
+    TTM al 30-09-2026, tras variaciones irregulares en FY 2023–FY 2025. No se confirma
+    que la mejora sea recurrente ni que la comparación sea homogénea. [DDD]
+
+    - **Posibles ventajas competitivas:** escala, experiencia técnica y relaciones
+    de largo plazo con clientes son ventajas propuestas por AOIF, todavía no verificadas
+    con indicadores operativos. [AOIF]
+
+    - **Diversidad de mercados atendidos:** exposición a consumo, comercio minorista,
+    logística, automoción e impresión puede ofrecer distintas fuentes de demanda;
+    no se dispone de datos para cuantificar la contribución o correlación entre ellas.
+    [AOIF]
+
+
+    **Estado de la tesis:** investigación requerida; evidencia financiera parcial.
+    DDD asigna un score general de 48, que no constituye por sí solo una conclusión
+    de inversión. AOIF deja la recomendación pendiente de decisión del comité.
+
+
+    ## 6. Riesgos y Contra-Tesis
+
+
+    **Caso bajista:** la información disponible no demuestra que AVY esté infravalorada
+    ni que el reciente comportamiento del FCF sea sostenible. La dependencia de la
+    actividad económica y de insumos sensibles a precios puede limitar márgenes y
+    crecimiento. Una posición de deuda neta, si se confirma, elevaría la importancia
+    de la generación recurrente de caja.
+
+
+    | Riesgo | Evidencia o fundamento | Implicación |
+
+    |---|---|---|
+
+    | Ciclo económico y volúmenes | AOIF identifica posible debilidad en consumo,
+    comercio, automoción, construcción o logística. | Menor actividad podría reducir
+    demanda y volúmenes. |
+
+    | Materias primas, energía y transporte | AOIF señala volatilidad de precios y
+    disponibilidad, con riesgo de no trasladar los costes. | Presión sobre márgenes
+    y capital de trabajo. |
+
+    | Sostenibilidad del FCF | La serie reportada es irregular: -17,89% FY 2023, +30,19%
+    FY 2024, -2,41% FY 2025 y +51,68% TTM al 30-09-2026. | La mejora TTM podría no
+    ser recurrente o no ser comparable con los ejercicios FY. |
+
+    | Apalancamiento | DDD reporta posición de caja neta de -USD 3.301 millones al
+    30-09-2026, sin validar ratios de deuda. | Hace falta evaluar deuda neta, vencimientos,
+    intereses y cobertura. |
+
+    | Competencia y moat | El moat se califica como estrecho y las ventajas competitivas
+    propuestas no están cuantificadas. | El poder de fijación de precios y la retención
+    podrían ser menores de lo supuesto. |
+
+    | Evidencia incompleta | No hay fuentes URLs admisibles para validar varias cifras
+    ni datos de crecimiento por segmento. | Limita la confianza en el diagnóstico
+    y la valoración. |
+
+
+    **Triggers de falsación indicados en DDD**
+
+    - Caída persistente del FCF comparable y falta de confirmación de la mejora TTM
+    reportada al 30-09-2026.
+
+    - Deterioro sostenido del margen bruto frente al 28,83% TTM reportado al 30-09-2026.
+
+
+    ## 7. Catalizadores y Timeline
+
+
+    | Catalizador o hito | Fecha esperada | Impacto potencial | Estado |
+
+    |---|---|---|---|
+
+    | Nuevos resultados financieros comparables para comprobar la mejora del FCF |
+    No especificada en los inputs | Confirmar o refutar si la mejora TTM es sostenible
+    y si se convierte en caja recurrente. | Catalizador de verificación identificado
+    por DDD; sin fecha concreta. |
+
+    | Evolución de ingresos y margen bruto por segmento | Próximas publicaciones comparables;
+    fecha no especificada | Aclarar si el margen bruto de 28,83% TTM refleja mejoras
+    persistentes y qué segmentos contribuyen. | DDD solicita verificar persistencia
+    y composición; no se aporta desglose. |
+
+    | Evidencia de crecimiento orgánico y retorno de reinversión | Sin calendario
+    especificado | Podría fortalecer o debilitar la tesis de crecimiento rentable.
+    | Pendiente de investigación; DDD señala falta de crecimiento orgánico y retornos
+    sobre capital verificables. |
+
+
+    Los inputs no identifican fechas específicas de resultados, lanzamientos de productos,
+    contratos u otros eventos corporativos. No se asigna una fecha estimada sin evidencia.
+
+
+    ## 8. Marco de Valoración
+
+
+    No se dispone de información suficiente para estimar de forma independiente el
+    valor intrínseco: faltan, entre otros elementos, series verificables de ingresos
+    y FCF, estimaciones de crecimiento, datos por segmento y una base completa de
+    deuda neta y acciones diluidas. AOIF indica que su valor intrínseco no es estimable
+    con la información recibida y califica el margen de seguridad como insuficiente.
+
+
+    **Referencias de mercado reportadas por DDD al 19-11-2026**
+
+    - Precio observado: **USD 182,97**.
+
+    - Rango observado de objetivos de analistas utilizado como ancla de escenarios:
+    **USD 182–230**.
+
+    - Escenario bajista: **USD 182** al 19-11-2027.
+
+    - Escenario alcista: **USD 230** al 19-11-2027.
+
+
+    Estos objetivos son referencias observadas del consenso, no una valoración intrínseca
+    propia. El precio se encuentra próximo al extremo inferior del rango citado, pero
+    esa comparación no demuestra que exista un error de valoración. DDD no valida
+    una conclusión de infravaloración o sobrevaloración.
+
+
+    **Métodos apropiados para la investigación posterior**
+
+    - Flujo de caja descontado, una vez disponibles FCF normalizado, crecimiento orgánico,
+    inversión necesaria y coste de capital.
+
+    - Comparación de múltiplos —por ejemplo, EV/EBITDA— con pares pertinentes, tras
+    confirmar la metodología, fecha y base de los múltiplos.
+
+    - Escenarios que separen crecimiento de volumen, precios y mezcla, junto con márgenes,
+    conversión a caja, inversión y apalancamiento.
+
+
+    | Variable de sensibilidad | Pregunta a resolver |
+
+    |---|---|
+
+    | Crecimiento de ingresos | ¿Qué crecimiento orgánico es sostenible por segmento
+    y geografía? |
+
+    | Margen bruto y operativo | ¿Cuánto de la mejora reportada es estructural y cuánto
+    depende de mezcla, costes o elementos temporales? |
+
+    | Conversión a FCF | ¿Qué parte de la mejora TTM se mantiene al comparar períodos
+    homogéneos? |
+
+    | Deuda y coste de capital | ¿Cuál es la deuda neta verificable y cómo afecta
+    al valor del capital? |
+
+    | Acciones diluidas | ¿Cuál es la evolución de acciones y el efecto de compensación,
+    recompras o emisión? |
+
+
+    ## 9. Preguntas Abiertas y Agenda de Investigación
+
+
+    1. ¿Cuál es el crecimiento orgánico por segmento, producto y geografía, y cómo
+    se separa entre volúmenes, precios y mezcla?
+
+    2. ¿Qué tamaño y crecimiento tienen los mercados direccionables relevantes, y
+    qué penetración ha alcanzado AVY?
+
+    3. ¿Qué proporción de la mejora del margen bruto y del FCF TTM al 30-09-2026 es
+    recurrente?
+
+    4. ¿Puede reconstruirse una serie comparable de FCF por ejercicio y TTM, con conciliación
+    entre beneficio, capital de trabajo, capex y flujo operativo?
+
+    5. ¿Cuál es la deuda bruta y neta verificable, el calendario de vencimientos,
+    el coste de intereses y la cobertura del servicio de deuda?
+
+    6. ¿Cómo se calculan y a qué período corresponden el crecimiento de ingresos de
+    6,77%, el margen operativo de 12,76%, el ROIC de 15,25%, el PER de 19,87 y el
+    EV/EBITDA de 11,66 citados por AOIF?
+
+    7. ¿Qué retornos obtiene la reinversión y cómo se comparan con el coste de capital?
+
+    8. ¿Qué evidencias cuantitativas respaldan las ventajas atribuidas a escala, experiencia
+    técnica y relaciones de largo plazo?
+
+    9. ¿Cuál es la evolución de las acciones diluidas, la propiedad de insiders, la
+    remuneración ejecutiva y la asignación de capital?
+
+    10. ¿Quiénes son los competidores comparables apropiados y qué diferencias existen
+    en crecimiento, márgenes, retorno sobre capital y valoración?
+
+    11. ¿Qué fuentes primarias o URLs admisibles permiten verificar las cifras atribuidas
+    a stockanalysis.com y los demás datos del paquete?
+
+
+    **Fuentes disponibles en los inputs:** DDD y AOIF; no se proporcionaron URLs admisibles.
+    DDD atribuye parte de los datos a stockanalysis.com, pero la ausencia de enlace
+    impide citarlos como evidencia independiente.
+
+
+    ---
+
+
+    ## Related Companies
+
+
+    - **Same Sector**: [[ABNB|Airbnb, Inc.]], [[ANF|Abercrombie & Fitch Co.]]'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": "USD", "field_sources":
     {"analyst_consensus": ["stockanalysis.com"], "asset_type": ["yfinance"], "avg_dollar_volume_usd":
@@ -296,14 +706,14 @@ research_input_snapshot:
     "total_debt_history": ["stockanalysis.com"], "url": ["stockanalysis.com"], "volume_avg":
     ["stockanalysis.com"], "volume_history": ["yfinance"]}, "observations": {"fcf":
     {"currency": null, "non_comparable_reason": null, "non_comparable_values": {},
-    "observed_at": "2026-11-01T10:16:59.103719+00:00", "period_end_date": "2026-09-30",
+    "observed_at": "2026-12-01T20:44:39.433618+00:00", "period_end_date": "2026-09-30",
     "period_status": "SINGLE_SOURCE", "period_type": "TTM", "provider_period_end_timestamp":
     null, "selected_source": "stockanalysis.com", "source_metadata": {"stockanalysis.com":
     {"currency": null, "period_end_date": "2026-09-30", "period_type": "TTM", "source_url":
     "https://stockanalysis.com/stocks/AVY/statistics/", "unit": "provider_financial_currency"}},
     "unit": "provider_financial_currency", "values": {"stockanalysis.com": 1040000000.0}},
     "operating_margin_pct": {"currency": null, "non_comparable_reason": "missing_period_unit_or_cutoff",
-    "non_comparable_values": {"yfinance": 12.100001}, "observed_at": "2026-11-01T10:16:59.103719+00:00",
+    "non_comparable_values": {"yfinance": 12.762}, "observed_at": "2026-12-01T20:44:39.433618+00:00",
     "period_end_date": "2026-09-30", "period_status": "SINGLE_SOURCE", "period_type":
     "TTM", "provider_period_end_timestamp": null, "selected_source": "stockanalysis.com",
     "source_metadata": {"stockanalysis.com": {"currency": null, "period_end_date":
@@ -312,14 +722,14 @@ research_input_snapshot:
     "2026-09-30", "period_type": "PROVIDER_REPORTED_UNSPECIFIED", "unit": "percentage_points"}},
     "unit": "percentage_points", "values": {"stockanalysis.com": 12.76}}, "revenue_growth_pct":
     {"currency": null, "non_comparable_reason": "missing_period_unit_or_cutoff", "non_comparable_values":
-    {"yfinance": 5.2}, "observed_at": "2026-11-01T10:16:59.103719+00:00", "period_end_date":
+    {"yfinance": 5.2}, "observed_at": "2026-12-01T20:44:39.433618+00:00", "period_end_date":
     "2026-09-30", "period_status": "SINGLE_SOURCE", "period_type": "TTM", "provider_period_end_timestamp":
     null, "selected_source": "stockanalysis.com", "source_metadata": {"stockanalysis.com":
     {"currency": null, "period_end_date": "2026-09-30", "period_type": "TTM", "source_url":
     "https://stockanalysis.com/stocks/avy/financials/", "unit": "percentage_points"},
     "yfinance": {"currency": null, "period_end_date": "2026-09-30", "period_type":
     "PROVIDER_REPORTED_UNSPECIFIED", "unit": "percentage_points"}}, "unit": "percentage_points",
-    "values": {"stockanalysis.com": 6.77}}}, "observed_at": "2026-11-19T19:15:41.950828+00:00",
+    "values": {"stockanalysis.com": 6.77}}}, "observed_at": "2026-12-02T08:22:36.942215+00:00",
     "period_end": "2026-09-30", "sources_used": ["stockanalysis.com", "yfinance"]}'
   geography: ''
   insider_ownership: 0
@@ -339,16 +749,16 @@ research_input_snapshot:
     products und
   revenue: 9360000000.0
   revenue_growth: 6.77
-  roic: 15.25
+  roic: 15.67
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    230.0, "low": 182.0, "mean": 203.3, "median": 203.3, "observed_at": "2026-11-19T19:21:27.843736-03:00",
-    "sources": [{"as_of_date": "2026-11-19", "name": "stockanalysis", "observed_at":
-    "2026-11-19T19:21:27.843736-03:00", "observed_date": "2026-11-19", "target_price":
+    230.0, "low": 182.0, "mean": 203.3, "median": 203.3, "observed_at": "2026-12-02T06:58:39.065861-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T06:58:39.065861-03:00", "observed_date": "2026-12-02", "target_price":
     203.3, "url": "https://stockanalysis.com/stocks/avy/forecast/"}, {"as_of_date":
-    "2026-11-19", "name": "yfinance", "observed_at": "2026-11-19T19:21:27.843736-03:00",
-    "observed_date": "2026-11-19", "target_price": 203.3, "url": "https://finance.yahoo.com/quote/AVY/"}]},
-    "current_quote": {"as_of_date": "2026-11-19", "currency": "USD", "price": 182.97000122070312,
-    "sources": [{"as_of_date": "2026-11-19", "name": "yfinance", "url": "https://finance.yahoo.com/quote/AVY/"}]}}'
+    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T06:58:39.065861-03:00",
+    "observed_date": "2026-12-02", "target_price": 203.3, "url": "https://finance.yahoo.com/quote/AVY/"}]},
+    "current_quote": {"as_of_date": "2026-12-01", "currency": "USD", "price": 186.02999877929688,
+    "sources": [{"as_of_date": "2026-12-01", "name": "yfinance", "url": "https://finance.yahoo.com/quote/AVY/"}]}}'
   sector: Consumer Cyclical
   ticker: AVY
 research_trigger:
@@ -356,78 +766,75 @@ research_trigger:
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: 594e6538e80533e7b067d38a2b1a5e640f0617bed58e287dfeb7310ff57b4596
+    sha256: 612de30cca62541df0552c49696f25a0c0ff9b0eb235c09db821dcd6d172f2f0
   strategy_id: COMPOUNDER
   strategy_version: positive_fundamentals_v1
   trigger_type: monthly
-  triggered_at: '2026-11-19T19:22:04.253031-03:00'
-resumen_ejecutivo: AVY presenta una oportunidad potencial de calidad a precio razonable,
-  pero la convicción es limitada por la escasez de evidencia disponible. Las observaciones
-  financieras suministradas muestran FCF TTM de USD 1.040 millones al 2026-09-30,
-  margen operativo TTM de 12,76% y crecimiento de ingresos TTM de 6,77%, todos seleccionados
-  de una sola fuente en esta evidencia. No se debe interpretar el FCF como ajustado.
-  La cotización de USD 182,97 se encuentra cerca del extremo inferior del rango de
-  objetivos aportado. La tesis depende de que la compañía mantenga crecimiento rentable
-  y generación de caja; faltan datos de deuda, vencimientos, segmentos, asignación
-  de capital y múltiplos para respaldar una conclusión más firme.
+  triggered_at: '2026-12-02T06:59:04.999253-03:00'
+resumen_ejecutivo: AVY parece corresponder a una compañía de materiales especializados
+  e identificación digital, con atributos potenciales de calidad y barreras asociadas
+  a producto, escala y relaciones con clientes según el contexto previo. La información
+  financiera estructurada confirma un FCF TTM reportado de USD 1.040 millones y un
+  margen operativo TTM de 12,76% para el período terminado el 2026-09-30, pero es
+  de fuente única en las observaciones seleccionadas. El precio observado está dentro
+  del rango de objetivos de analistas. No hay base suficiente para concluir que exista
+  una infravaloración clara; la conclusión es incierta y depende de verificar crecimiento,
+  márgenes, balance, conversión de caja y economía de las soluciones digitales.
 risk_flags: []
 scenario_analysis:
-  as_of_date: '2026-11-19'
+  as_of_date: '2026-12-02'
   currency: USD
-  horizon_date: '2027-11-19'
+  horizon_date: '2027-12-02'
   scenarios:
   - falsifiers:
-    - Revisión del consenso o nueva evidencia financiera que haga que el límite inferior
-      observado deje de ser una referencia pertinente.
-    - Resultados primarios que demuestren una aceleración rentable y persistente superior
-      a la expectativa implícita en la referencia conservadora.
+    - Resultados sucesivos que muestren crecimiento orgánico y expansión sostenida
+      de márgenes.
+    - Divulgación verificable de adopción digital rentable que eleve la expectativa
+      de crecimiento.
     id: BEAR
     key_assumptions:
-    - El mercado mantiene una valoración próxima al límite inferior del rango de objetivos
-      observado.
-    - El crecimiento y la generación de caja no generan una revisión suficiente al
-      alza del consenso.
-    - La referencia del proveedor sigue siendo pertinente en el horizonte del escenario.
-    rationale: Ancla conservadora en el límite inferior del rango de objetivos observado.
-      No es una valoración independiente ni una predicción garantizada; representa
-      el caso de menor referencia disponible dentro del consenso aportado. No se extrapola
-      por debajo del rango porque la evidencia proporcionada no contiene una valoración
-      independiente que lo sustente.
+    - El crecimiento o los márgenes no mejoran de forma suficiente para cambiar las
+      expectativas del mercado.
+    - La adopción rentable de soluciones digitales permanece sin demostrar.
+    - El mercado asigna mayor peso a riesgos de demanda, costos o ejecución.
+    rationale: Se utiliza el límite bajo del rango de objetivos observado como ancla
+      de un caso bajista plausible, no como valoración independiente. La evidencia
+      disponible no permite justificar un objetivo inferior al rango observado ni
+      una estimación fundamental alternativa.
     sources:
-    - as_of_date: '2026-11-19'
-      name: Stock Analysis, consenso de objetivos
+    - as_of_date: '2026-12-02'
+      name: StockAnalysis, consenso de objetivos de analistas
       url: https://stockanalysis.com/stocks/avy/forecast/
-    target_price: 182.0
+    target_price: 182
   - falsifiers:
-    - Resultados que muestren desaceleración relevante de ingresos, deterioro de márgenes
-      o menor generación de caja.
-    - Revisiones del consenso que reduzcan el límite superior o evidencia primaria
-      que invalide sus supuestos.
+    - Contracción persistente de ventas o márgenes.
+    - Deterioro material de caja o aumento relevante de riesgos financieros.
+    - Evidencia de adopción digital débil o sin rentabilidad incremental.
     id: BULL
     key_assumptions:
-    - El mercado considera alcanzable el límite superior del rango de objetivos observado.
-    - El crecimiento de ingresos y la generación de caja se mantienen suficientemente
-      sólidos como para respaldar esa referencia.
-    - No aparece evidencia que invalide las estimaciones de los analistas incluidas
-      en el consenso.
-    rationale: Ancla en el límite superior del rango de objetivos observado. Es una
-      referencia de analistas, no una valoración independiente ni una garantía de
-      precio. El caso requiere que resultados y expectativas respalden una valoración
-      en el extremo superior; no hay evidencia primaria aportada que permita justificar
-      un objetivo superior.
+    - La demanda y la mezcla de productos permiten mantener o mejorar la rentabilidad
+      operativa.
+    - La generación de caja se sostiene y no depende de factores transitorios.
+    - Las soluciones de identificación digital consiguen adopción rentable y mejoran
+      las perspectivas percibidas por el mercado.
+    rationale: Se utiliza el límite alto del rango de objetivos observado como ancla
+      de un caso alcista plausible, no como valoración independiente. Apartarse de
+      la cotización actual requiere que el crecimiento y la rentabilidad se confirmen
+      y que la adopción digital aporte resultados económicos medibles; no se dispone
+      de evidencia para sostener un precio superior al rango observado.
     sources:
-    - as_of_date: '2026-11-19'
-      name: Stock Analysis, consenso de objetivos
+    - as_of_date: '2026-12-02'
+      name: StockAnalysis, consenso de objetivos de analistas
       url: https://stockanalysis.com/stocks/avy/forecast/
-    target_price: 230.0
+    target_price: 230
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 58
+score_general: 62
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-11-19T19:21:27.843736-03:00'
+  calculado_at: '2026-12-02T06:58:39.065861-03:00'
   fuentes:
     stockanalysis: 203.3
     yfinance: 203.3
@@ -435,27 +842,27 @@ target_consensus:
   n_fuentes: 2
   promedio: 203.3
   source_references:
-  - as_of_date: '2026-11-19'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-11-19T19:21:27.843736-03:00'
-    observed_date: '2026-11-19'
+    observed_at: '2026-12-02T06:58:39.065861-03:00'
+    observed_date: '2026-12-02'
     target_price: 203.3
     url: https://stockanalysis.com/stocks/avy/forecast/
-  - as_of_date: '2026-11-19'
+  - as_of_date: '2026-12-02'
     name: yfinance
-    observed_at: '2026-11-19T19:21:27.843736-03:00'
-    observed_date: '2026-11-19'
+    observed_at: '2026-12-02T06:58:39.065861-03:00'
+    observed_date: '2026-12-02'
     target_price: 203.3
     url: https://finance.yahoo.com/quote/AVY/
   target_high: 230.0
   target_low: 182.0
-tesis_inversion: La tesis es que AVY podría combinar materiales especializados con
-  soluciones de identificación integradas en operaciones de clientes, generando crecimiento
-  y caja relativamente resilientes. La cotización observada se sitúa por debajo de
-  la media del consenso aportado, aunque cerca del límite bajo de ese rango; esto
-  no establece por sí solo infravaloración. El caso de inversión requiere validar
-  que el crecimiento se convierte en beneficios y caja sostenibles, y que el balance
-  y la asignación de capital son prudentes. Con la evidencia actual, la valoración
-  parece razonable pero la asimetría no está demostrada.
+tesis_inversion: La tesis favorable es que AVY combina materiales especializados y
+  soluciones de identificación con oportunidades de crecimiento derivadas de mayor
+  digitalización y trazabilidad. La tesis contraria es que ese potencial puede tardar
+  en traducirse en beneficios incrementales, mientras la demanda y los costos presionan
+  los resultados. Con una cotización observada dentro del rango de objetivos de analistas
+  y sin valoración intrínseca independiente, la postura apropiada es neutral y condicionada
+  a verificar crecimiento orgánico, estabilidad de márgenes, balance y retornos sobre
+  capital.
 ticker: AVY
 version: '3.0'

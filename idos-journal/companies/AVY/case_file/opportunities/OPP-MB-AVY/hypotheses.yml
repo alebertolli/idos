@@ -1,19 +1,28 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El margen bruto TTM al 2027-12-31 es inferior a 28,0%.
+  - condition: El crecimiento orgánico del negocio es inferior al 5% interanual en
+      tres o más de los cuatro trimestres.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La empresa informa deterioro del margen atribuible a presión de precios
-      o pérdida de competitividad que no se compensa con menores costos o mejor mezcla.
+  - condition: El crecimiento orgánico acumulado del negocio no supera al de los ingresos
+      consolidados durante el periodo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La compañía deja de divulgar información suficiente para evaluar el
+      crecimiento de este negocio.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen bruto TTM al 2027-12-31 es inferior a 28,0%.
-  - La empresa informa deterioro del margen atribuible a presión de precios o pérdida
-    de competitividad que no se compensa con menores costos o mejor mezcla.
+  - El crecimiento orgánico del negocio es inferior al 5% interanual en tres o más
+    de los cuatro trimestres.
+  - El crecimiento orgánico acumulado del negocio no supera al de los ingresos consolidados
+    durante el periodo.
+  - La compañía deja de divulgar información suficiente para evaluar el crecimiento
+    de este negocio.
   horizon: medio
   id: H1-OPP-MB-AVY
   opportunity_id: OPP-MB-AVY
@@ -21,45 +30,53 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2027-12-31'
-    expected: 28.5
+    expected: 5.0
     met: null
-    metric: Margen bruto TTM
-    prediction: El margen bruto de los doce meses terminados el 2027-12-31 será igual
-      o superior a 28,5%.
-    unit: '%'
+    metric: Crecimiento orgánico interanual de ingresos del negocio de identificación
+      e información digital
+    prediction: En los cuatro trimestres que terminen el 2027-12-31, los ingresos
+      orgánicos del negocio de soluciones de identificación e información digital
+      crecerán al menos un 5% interanual en tres o más trimestres, y su crecimiento
+      acumulado superará al de los ingresos orgánicos consolidados.
+    unit: porcentaje mínimo en tres de cuatro trimestres
   priority: important
   probability: 0.5
-  rationale: El margen bruto TTM informado al 2026-09-30 fue de 28,83%. Ese dato ofrece
-    una referencia observable, aunque por sí solo no demuestra una ventaja competitiva
-    duradera. La hipótesis es que la gestión de precios, costos y mezcla de productos
-    evitará una erosión material.
-  review_trigger: Dejar de creerla si un informe financiero presentado antes del 2027-12-31
-    muestra un margen bruto TTM inferior a 28,0%, o si la empresa comunica una erosión
-    competitiva persistente que hace improbable recuperar ese nivel antes de la fecha
-    objetivo.
+  rationale: La digitalización de productos y cadenas de suministro puede aumentar
+    la demanda de soluciones de identificación. Sin embargo, la información disponible
+    no demuestra el tamaño del mercado, la penetración ni la cuota de Avery Dennison;
+    la hipótesis requiere comprobar crecimiento reportado y contribución efectiva
+    del negocio.
+  review_trigger: Dejar de creerla si los resultados publicados para el 2027-09-30
+    muestran crecimiento orgánico inferior al 5% en al menos dos de los tres trimestres
+    evaluables, o si la compañía confirma que el negocio no está creciendo más rápido
+    que el grupo.
   secondary_hypotheses: []
-  statement: AVY mantendrá la rentabilidad bruta de su negocio de materiales y soluciones
-    de identificación pese a la presión competitiva y de costos.
+  statement: El negocio de soluciones de identificación e información digital de Avery
+    Dennison crecerá más rápido que el conjunto de la compañía, impulsado por la adopción
+    de etiquetas inteligentes y soluciones de identificación.
   status: ACTIVE
   ticker: AVY
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El FCF del ejercicio 2027 es inferior a USD 900 millones.
+  - condition: El FCF del ejercicio fiscal 2027 es negativo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El FCF cae por debajo de USD 1.000 millones debido a un deterioro persistente
-      del flujo operativo, y no principalmente a una variación temporal identificada
-      del capital de trabajo.
+  - condition: El margen FCF sobre ventas es inferior al 5%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El margen bruto anual cae más de 1 punto porcentual respecto al ejercicio
+      fiscal 2026.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El FCF del ejercicio 2027 es inferior a USD 900 millones.
-  - El FCF cae por debajo de USD 1.000 millones debido a un deterioro persistente
-    del flujo operativo, y no principalmente a una variación temporal identificada
-    del capital de trabajo.
+  - El FCF del ejercicio fiscal 2027 es negativo.
+  - El margen FCF sobre ventas es inferior al 5%.
+  - El margen bruto anual cae más de 1 punto porcentual respecto al ejercicio fiscal
+    2026.
   horizon: medio
   id: H2-OPP-MB-AVY
   opportunity_id: OPP-MB-AVY
@@ -67,52 +84,53 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2027-12-31'
-    expected: 1000.0
+    expected: 5.0
     met: null
-    metric: Flujo de caja libre del ejercicio
-    prediction: El flujo de caja libre del ejercicio terminado el 2027-12-31 será
-      de al menos USD 1.000 millones, calculado como flujo de caja operativo menos
-      inversiones de capital.
-    unit: USD millones
+    metric: FCF como porcentaje de ventas netas en el ejercicio fiscal 2027
+    prediction: En el ejercicio fiscal terminado el 2027-12-31, el flujo de caja libre
+      será positivo y representará al menos el 5% de las ventas netas; además, el
+      margen bruto anual no caerá más de 1 punto porcentual frente al ejercicio fiscal
+      2026.
+    unit: porcentaje mínimo
   priority: critical
   probability: 0.5
-  rationale: El FCF TTM informado al 2026-09-30 fue de USD 1.038 millones. Mantener
-    un FCF anual en torno a USD 1.000 millones indicaría que el negocio puede financiar
-    sus necesidades de inversión y devolver o retener capital sin depender de una
-    mejora meramente contable de los resultados.
-  review_trigger: Dejar de creerla si los resultados anuales de 2027 muestran FCF
-    inferior a USD 900 millones, o si dos informes trimestrales consecutivos anteriores
-    a la fecha objetivo muestran una caída del flujo operativo que haga improbable
-    alcanzar el umbral anual.
-  secondary_hypotheses:
-  - H1-OPP-MB-AVY
-  statement: AVY sostendrá una conversión de resultados en flujo de caja libre cercana
-    al nivel reciente.
+  rationale: La evidencia suministrada indica FCF TTM positivo y margen bruto relativamente
+    estable entre FY 2022 y el TTM terminado el 2026-09-30. Esto respalda la posibilidad
+    de generación de caja, pero no demuestra su sostenibilidad; la hipótesis exige
+    verificar FCF, ventas y margen bruto en resultados futuros.
+  review_trigger: Dejar de creerla cuando se publiquen los resultados anuales de 2027
+    si se incumple cualquiera de los umbrales de FCF o margen bruto; una revisión
+    anual a la baja de la guía que haga probable ese incumplimiento también invalida
+    provisionalmente la hipótesis.
+  secondary_hypotheses: []
+  statement: Avery Dennison mantendrá una conversión de caja suficiente para financiar
+    inversiones y retornos a accionistas sin deteriorar materialmente su rentabilidad
+    bruta.
   status: ACTIVE
   ticker: AVY
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La razón deuda neta/EBITDA al 2028-12-31 supera 2,5 veces.
+  - condition: El ROIC calculado para 2028 es inferior al 12%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La razón al 2028-12-31 no es inferior a la calculada con la información
-      disponible al 2026-09-30.
+  - condition: El ROIC cae frente a 2027 y la compañía atribuye la caída a inversiones
+      o adquisiciones sin una mejora verificable de resultados.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El apalancamiento aumenta por recompras, adquisiciones o distribuciones
-      que no estén respaldadas por una mejora equivalente de la generación de caja.
+  - condition: La divulgación disponible no permite calcular ROIC de forma consistente
+      ni reconciliar sus componentes.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La razón deuda neta/EBITDA al 2028-12-31 supera 2,5 veces.
-  - La razón al 2028-12-31 no es inferior a la calculada con la información disponible
-    al 2026-09-30.
-  - El apalancamiento aumenta por recompras, adquisiciones o distribuciones que no
-    estén respaldadas por una mejora equivalente de la generación de caja.
+  - El ROIC calculado para 2028 es inferior al 12%.
+  - El ROIC cae frente a 2027 y la compañía atribuye la caída a inversiones o adquisiciones
+    sin una mejora verificable de resultados.
+  - La divulgación disponible no permite calcular ROIC de forma consistente ni reconciliar
+    sus componentes.
   horizon: largo
   id: H3-OPP-MB-AVY
   opportunity_id: OPP-MB-AVY
@@ -120,76 +138,82 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-12-31'
-    expected: 2.5
+    expected: 12.0
     met: null
-    metric: Deuda neta/EBITDA
-    prediction: La razón deuda neta/EBITDA, calculada con deuda neta al cierre y EBITDA
-      de los últimos doce meses, será igual o inferior a 2,5 veces al 2028-12-31 y
-      habrá disminuido frente al nivel calculado con información publicada al 2026-09-30.
-    unit: veces o menos
+    metric: ROIC del ejercicio fiscal 2028
+    prediction: Para el ejercicio fiscal terminado el 2028-12-31, el ROIC calculado
+      como NOPAT dividido por el capital invertido promedio será de al menos el 12%,
+      usando una metodología consistente y cifras de los informes anuales.
+    unit: porcentaje mínimo
   priority: important
   probability: 0.5
-  rationale: La tesis requiere que la generación de FCF compense la deuda y los riesgos
-    competitivos, pero la información disponible no incluye una medida verificable
-    del apalancamiento actual. La hipótesis se somete a prueba con una métrica estandarizada
-    de deuda neta sobre EBITDA y no presupone que AVY parta de un nivel específico.
-  review_trigger: Dejar de creerla si un informe financiero anterior al 2028-12-31
-    muestra que la razón deuda neta/EBITDA supera en más de 0,5 veces el nivel de
-    referencia calculado con datos al 2026-09-30, o si la empresa anuncia una operación
-    financiada con deuda que haga inalcanzable el umbral.
+  rationale: La información suministrada no permite validar los retornos sobre capital
+    ni la rentabilidad de la reinversión. Comprobar un ROIC sostenido ayudaría a distinguir
+    una ventaja económica durable de una empresa que simplemente genera FCF positivo.
+  review_trigger: Dejar de creerla si los resultados anuales de 2028 muestran ROIC
+    inferior al 12%; si al publicarse los resultados de 2027 el ROIC es inferior al
+    10% y además disminuye respecto de 2026, rebajar la hipótesis antes de su fecha
+    objetivo.
   secondary_hypotheses:
   - H2-OPP-MB-AVY
-  statement: AVY reducirá su apalancamiento financiero neto mediante generación de
-    caja y disciplina en la asignación de capital.
+  statement: Avery Dennison convertirá su generación de caja en retornos sobre el
+    capital invertido superiores a un umbral mínimo, señal de que la expansión y reinversión
+    del negocio crean valor.
   status: ACTIVE
   ticker: AVY
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total de AVY queda por debajo del del S&P 500 durante
-      el periodo.
+  - condition: La rentabilidad total de AVY menos la rentabilidad total del S&P 500
+      es inferior a 10 puntos porcentuales al 2028-12-02.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La ventaja de rendimiento total de AVY frente al S&P 500 es inferior
-      a 5 puntos porcentuales al 2028-11-19.
+  - condition: AVY registra rentabilidad total negativa en el periodo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La empresa incumple los umbrales clave de generación de caja de H2
+      y no hay evidencia de que el mercado esté revaluando favorablemente su trayectoria.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total de AVY queda por debajo del del S&P 500 durante el periodo.
-  - La ventaja de rendimiento total de AVY frente al S&P 500 es inferior a 5 puntos
-    porcentuales al 2028-11-19.
-  horizon: largo
+  - La rentabilidad total de AVY menos la rentabilidad total del S&P 500 es inferior
+    a 10 puntos porcentuales al 2028-12-02.
+  - AVY registra rentabilidad total negativa en el periodo.
+  - La empresa incumple los umbrales clave de generación de caja de H2 y no hay evidencia
+    de que el mercado esté revaluando favorablemente su trayectoria.
+  horizon: medio
   id: H4-OPP-MB-AVY
   opportunity_id: OPP-MB-AVY
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-11-19'
-    expected: 5.0
+    deadline: '2028-12-02'
+    expected: 10.0
     met: null
-    metric: Rendimiento total relativo de AVY frente al S&P 500
-    prediction: El rendimiento total de AVY, incluidos dividendos, superará en al
-      menos 5 puntos porcentuales el rendimiento total del S&P 500 entre el 2026-11-19
-      y el 2028-11-19.
-    unit: puntos porcentuales de exceso
+    metric: Rentabilidad total acumulada de AVY menos rentabilidad total del S&P 500
+    prediction: Entre el 2026-12-02 y el 2028-12-02, la rentabilidad total de AVY,
+      incluidos dividendos y ajustada por desdoblamientos, superará en al menos 10
+      puntos porcentuales la rentabilidad total del S&P 500.
+    unit: puntos porcentuales mínimos
   priority: informational
   probability: 0.5
-  rationale: Un FCF sostenido podría respaldar el valor para los accionistas y mejorar
-    la percepción de la calidad financiera del negocio. Sin embargo, no se dispone
-    de datos verificables sobre valoración, crecimiento esperado o retornos sobre
-    capital para concluir que la acción esté infravalorada; por ello, esta hipótesis
-    prueba el resultado relativo de mercado, no una valoración intrínseca.
-  review_trigger: Dejar de creerla si, al cierre de una revisión trimestral anterior
-    al 2028-11-19, AVY acumula una desventaja de al menos 15 puntos porcentuales frente
-    al S&P 500 y las divulgaciones muestran deterioro persistente del FCF o del margen
-    bruto.
+  rationale: Una trayectoria verificable de crecimiento y caja podría respaldar una
+    mejor percepción de la capacidad de reinversión y reducir el riesgo de que la
+    valoración dependa únicamente de expectativas no comprobadas. No se dispone de
+    datos de valoración actuales suficientes para afirmar que la acción esté infravalorada;
+    esta hipótesis prueba el resultado de mercado, no presupone un múltiplo objetivo.
+  review_trigger: Dejar de creerla en la fecha objetivo si la rentabilidad relativa
+    acumulada es inferior a 10 puntos porcentuales; retirar antes la tesis de revalorización
+    si los resultados anuales de 2027 confirman FCF negativo.
   secondary_hypotheses:
   - H1-OPP-MB-AVY
   - H2-OPP-MB-AVY
-  statement: La continuidad de la generación de caja de AVY se traducirá en un rendimiento
-    bursátil superior al del mercado amplio durante el horizonte de la hipótesis.
+  statement: Si Avery Dennison demuestra crecimiento orgánico y generación de caja
+    conforme a las hipótesis operacionales y financieras, su rentabilidad bursátil
+    total superará a la del S&P 500 durante los próximos dos años.
   status: ACTIVE
   ticker: AVY
   version: 1
