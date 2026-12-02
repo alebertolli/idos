@@ -1,139 +1,120 @@
-# ABBV — AbbVie Inc.
-
 ## 1. Visión General de la Compañía
 
-AbbVie Inc. es una compañía biofarmacéutica integrada que investiga, desarrolla, fabrica y comercializa medicamentos y terapias. Su cadena de valor comprende el descubrimiento y desarrollo clínico, la protección de propiedad intelectual, la aprobación regulatoria, la fabricación especializada y la comercialización.
+AbbVie Inc. es una compañía biofarmacéutica integrada que investiga, desarrolla, fabrica y comercializa medicamentos de marca y terapias especializadas. Su cadena de valor incluye I+D y ensayos clínicos, gestión de propiedad intelectual, fabricación y control de calidad, registros regulatorios y comercialización.
 
-Opera en el sector farmacéutico, una industria regulada e intensiva en investigación y desarrollo (I+D). Sus productos se dirigen a pacientes y profesionales sanitarios, y se distribuyen mediante hospitales, clínicas, consultorios y centros de infusión. La información disponible no detalla la distribución geográfica de los ingresos ni de las operaciones.
+La información disponible identifica productos en inmunología —Skyrizi y Rinvoq— y en oncología y hematología —Imbruvica, Venclexta, Elahere, Epkinly y Emrelis—. También describe pacientes con enfermedades crónicas, autoinmunes, oncológicas, neurológicas, oftalmológicas y gastrointestinales, así como profesionales sanitarios, hospitales, clínicas y centros de infusión entre sus clientes o usuarios relevantes.
 
-Entre sus productos mencionados en los datos de investigación figuran Skyrizi y Rinvoq en inmunología, así como Imbruvica, Venclexta, Elahere, Epkinly y Emrelis en oncología, hematología y otras áreas terapéuticas.
-
-**Clasificación provisional:** negocio de calidad a precio razonable. Esta clasificación refleja una evaluación cualitativa; no demuestra por sí sola que la acción esté infravalorada. La tesis se considera activa, pero la existencia de un error de valoración se clasifica como **incierta**.  
-**Fuentes:** inputs DDD y AOIF proporcionados; no incluyen enlaces ni referencias primarias verificables.
+La compañía opera en la industria biofarmacéutica, intensiva en investigación y desarrollo y sujeta a regulación. Los materiales disponibles no detallan la distribución geográfica de los ingresos ni la contribución de cada producto.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-### Drivers de ingresos
+**Drivers de ingresos identificados:** ventas de medicamentos comercializados y la capacidad de desarrollar, obtener aprobación y ampliar la adopción de nuevos productos. La investigación señala a Skyrizi y Rinvoq como productos cuyo desempeño merece seguimiento, pero no proporciona ingresos desglosados, crecimiento por producto, penetración ni tamaño de mercado direccionable.
 
-- Crecimiento de Skyrizi y Rinvoq y ampliación de sus indicaciones.
-- Adopción y desempeño comercial de productos en oncología, hematología y neurociencia.
-- Capacidad de que la cartera de crecimiento compense la erosión de medicamentos maduros.
-- Desarrollo y aprobación de nuevas terapias e indicaciones.
+**Ventajas competitivas descritas en el análisis AOIF:** propiedad intelectual y exclusividad regulatoria, datos clínicos, marcas, escala comercial y relaciones con profesionales sanitarios. AOIF califica el moat como «amplio» y la posición competitiva como «líder». Estas valoraciones son conclusiones del análisis aportado; los materiales no incluyen datos por producto suficientes para medir su sostenibilidad o cuantificar su impacto.
 
-### Moat y dinámica competitiva
-
-Las ventajas competitivas descritas en los inputs proceden de patentes y exclusividad regulatoria, evidencia clínica, marcas, escala comercial, relaciones con profesionales y centros sanitarios, y capacidades de desarrollo y fabricación. Estas fuentes de ventaja pueden sostener la posición de los productos mientras conservan exclusividad y aceptación clínica; no eliminan el riesgo de competencia, pérdida de patentes ni resultados clínicos desfavorables.
-
-La industria requiere inversión continua en I+D y depende de resultados de ensayos, decisiones regulatorias y acceso al mercado. La entrada de biosimilares o genéricos tras la pérdida de exclusividad puede erosionar las ventas. La evaluación AOIF caracteriza el moat como amplio y la posición competitiva como de liderazgo; estas son valoraciones cualitativas del análisis, no hechos verificados mediante fuentes primarias en el expediente.
-
-Como compañías del mismo sector para comparación y seguimiento: [[AMGN]], [[AZN]], [[BIIB]], [[BMY]], [[GILD]], [[GSK]], [[JNJ]] y [[LLY]]. También figuran en la lista sectorial existente [[ABT]], [[CAH]], [[CVS]], [[DHR]] y [[MDT]].
+**Dinámica competitiva:** el sector combina competencia de grandes farmacéuticas y biotecnológicas con presión de pagadores, vencimientos de exclusividad y posibles alternativas terapéuticas. Entre las compañías relacionadas del sector figuran [[AMGN]], [[AZN]], [[BIIB]], [[BMY]], [[GILD]], [[GSK]], [[JNJ]] y [[LLY]]. La lista de pares es contextual y no implica equivalencia directa entre sus carteras.
 
 ## 3. Perfil Financiero
 
-Las métricas siguientes proceden de los inputs de investigación. Las fechas, definiciones, proveedores y períodos no están uniformemente documentados; por ello, no deben interpretarse como cifras reconciliadas con estados financieros o reportes SEC.
+Las cifras de ventas, margen bruto, deuda, efectivo y flujo de caja libre siguientes proceden de Stock Analysis. Las comparaciones entre TTM y ejercicio fiscal no son períodos equivalentes.
 
-| Métrica | Valor informado | Período/fecha indicada | Observaciones |
+| Métrica | Valor reportado | Período / fecha | Observación |
 |---|---:|---|---|
-| Crecimiento de ingresos | 10,68% | No especificado en AOIF | No se aporta base de comparación ni fuente. |
-| Margen operativo | 36,63% en AOIF; 36,6% en DDD | AOIF: no especificado. DDD: TTM al 2026-09-30 | La cifra DDD se reporta como TTM, sin documentación adicional de metodología. |
-| ROIC | 19,62% | No especificado | Definición y período no indicados. |
-| FCF TTM | USD 18.870 millones | Al 2026-09-30 | Cifra reportada en DDD; no se aportan conciliación ni fuente primaria. |
-| FCF yield | 0% | No especificado | Dato de AOIF; definición no indicada y posiblemente no interpretable sin precio y FCF comparables. |
-| PER | 50,12 | No especificado | Fuente y base de beneficios no indicadas. |
-| EV/EBITDA | 18,37 | No especificado | Fuente, fecha y ajustes no indicados. |
+| Ventas | USD 66.014 millones | TTM al 2026-09-30 | La cifra supera las ventas FY 2025, pero la comparación mezcla períodos. |
+| Ventas | USD 61.160 millones | FY 2025 | Referencia anual fiscal. |
+| Margen bruto | 73,72% | TTM al 2026-09-30 | Frente a 71,62% en FY 2025; la comparación mezcla TTM y año fiscal. |
+| Margen bruto | 71,62% | FY 2025 | Referencia anual fiscal. |
+| Deuda total | USD 81.317 millones | Al 2026-09-30 | Stock Analysis. |
+| Efectivo e inversiones | USD 10.774 millones | Al 2026-09-30 | La diferencia entre deuda total y efectivo e inversiones no sustituye un cálculo completo de deuda neta. |
+| FCF | USD 18.872 millones | TTM al 2026-09-30 | No se aportan cifras comparables de conversión de FCF. |
+| FCF | USD 24.248 millones | FY 2022 | La comparación con TTM al 2026-09-30 mezcla períodos. |
+| Current ratio | 0,87x | Al 2026-09-30 | No cruza el umbral configurado de 0,5x. |
 
-La evaluación cualitativa de salud financiera fue **adecuada** en DDD y la tendencia financiera fue descrita como **estable** en AOIF. Sin datos conciliados de deuda, vencimientos, caja, gastos de capital y flujo de caja operativo, no es posible evaluar de forma suficiente la estructura de capital ni la conversión de beneficios en caja. AOIF señala que la conversión a FCF no puede cuantificarse con la información disponible.
+AOIF reporta crecimiento de ingresos de 10,68%, margen operativo de 36,63% y ROIC de 19,62%. El material disponible no especifica en esa salida el período, la metodología ni una fuente enlazada para esas métricas; conviene verificarlas antes de usarlas en una valoración.
+
+| Métrica de valoración reportada por AOIF | Valor | Limitación |
+|---|---:|---|
+| P/E | 49,04x | No se especifican fecha, base de beneficios ni metodología en la salida. |
+| EV/EBITDA | 18,02x | No se especifican fecha ni metodología en la salida. |
+| Valor intrínseco estimado | No estimable rigurosamente | Faltan, entre otros, FCF normalizado, deuda neta y proyecciones. |
+
+**Fuentes financieras:** [Stock Analysis — estadísticas de ABBV](https://stockanalysis.com/stocks/ABBV/statistics/). Los ratios de CAGR de ingresos a tres años y crecimiento de FCF se marcaron como no disponibles en el paquete por falta de fuentes autorizadas para respaldarlos.
 
 ## 4. Management y Gobierno Corporativo
 
-La información disponible no identifica integrantes del equipo directivo ni del consejo, su experiencia, composición, independencia o estructura de comités. Tampoco aporta datos verificables sobre remuneración, propiedad accionaria de insiders o transacciones de compra y venta.
+AOIF califica la calidad del management como **buena**, la asignación de capital como **creadora de valor** y el alineamiento de insiders como **moderado**. El material no proporciona nombres de ejecutivos, historial de decisiones de capital, métricas de compensación, porcentaje de propiedad insider ni composición del board.
 
-AOIF califica cualitativamente la calidad del management como buena, la alineación de insiders como moderada y la asignación de capital como creadora de valor. DDD califica la evaluación de management como regular y señala que no hay datos verificables en el expediente sobre remuneración, transacciones de insiders o retorno sobre capital. Estas valoraciones son preliminares y no están respaldadas aquí por métricas o fuentes primarias.
-
-**Conclusión:** no hay base suficiente para emitir una evaluación firme de gobierno corporativo o alineación económica de la dirección.
+Por tanto, estas calificaciones deben tratarse como evaluaciones del análisis aportado, no como conclusiones verificadas con evidencia de gobierno corporativo. La información disponible no permite valorar la independencia del board ni la alineación económica cuantitativa de sus integrantes.
 
 ## 5. Tesis de Inversión
 
-### Caso alcista
+**Caso alcista, condicionado a confirmación de datos:**
 
-- **Cartera y capacidades integradas:** el modelo combina I+D, desarrollo clínico, protección de propiedad intelectual, fabricación y comercialización. Esto puede facilitar el desarrollo y lanzamiento de tratamientos, aunque el expediente no cuantifica la contribución de cada actividad.
-- **Potencial de crecimiento de la cartera:** Skyrizi y Rinvoq, junto con nuevas indicaciones y otros productos, podrían compensar la erosión de medicamentos maduros. La posibilidad depende de ventas, adopción y resultados verificables por producto, que no se incluyen en los inputs.
-- **Capacidad de generación de caja reportada:** DDD informa FCF TTM de USD 18.870 millones y margen operativo TTM de 36,6% al 2026-09-30. Si se confirman con datos primarios y se mantienen, respaldarían la capacidad de financiar operaciones, I+D y otras asignaciones de capital.
-- **Ventajas competitivas potenciales:** patentes, exclusividad, evidencia clínica, marcas y escala comercial pueden proteger productos durante sus períodos de exclusividad. La durabilidad de estas ventajas debe evaluarse producto por producto.
-- **Perfil cualitativo:** AOIF describe la posición competitiva como líder y el moat como amplio, mientras que DDD califica la calidad del negocio como buena. Son juicios analíticos, no confirmaciones independientes.
+- AbbVie cuenta con un negocio biofarmacéutico integrado y productos comercializados en inmunología y oncología/hematología, entre ellos Skyrizi, Rinvoq, Imbruvica, Venclexta, Elahere, Epkinly y Emrelis.
+- AOIF identifica como fuentes potenciales de ventaja competitiva las patentes y exclusividad regulatoria, los datos clínicos, las marcas, la escala comercial y las relaciones con profesionales sanitarios.
+- Las ventas reportadas fueron USD 66.014 millones TTM al 2026-09-30, frente a USD 61.160 millones en FY 2025. La diferencia es indicativa, pero no permite establecer una tasa de crecimiento comparable porque se enfrentan períodos distintos.
+- El margen bruto reportado fue 73,72% TTM al 2026-09-30, frente a 71,62% en FY 2025; esta comparación también mezcla TTM y año fiscal.
+- AOIF reporta margen operativo de 36,63% y ROIC de 19,62%, aunque la salida no especifica período ni fuente verificable para esos valores.
 
-La hipótesis contraria a una valoración demasiado pesimista es que el mercado podría subestimar la capacidad de la cartera de crecimiento para sostener ingresos y caja durante la transición de productos maduros. Los datos aportados no permiten confirmar que esa subestimación exista.
+**Lectura de la oportunidad:** el paquete clasifica ABBV como «Investigación requerida». La evidencia disponible no basta para validar una tesis de crecimiento sostenible, cuantificar la contribución de cada producto ni concluir que la acción esté infravalorada.
 
 ## 6. Riesgos y Contra-Tesis
 
-### Caso bajista y riesgos principales
+**Riesgos señalados en el análisis:**
 
-| Riesgo | Impacto indicado | Probabilidad indicada | Relevancia |
-|---|---|---|---|
-| Pérdida de exclusividad y erosión de ventas de medicamentos maduros | Alto | Alta | Puede reducir ingresos y caja antes de que otros productos compensen la caída. |
-| Resultados clínicos desfavorables, retrasos regulatorios o rechazo de nuevas indicaciones | Alto | Media | Puede retrasar o impedir la contribución comercial esperada de la cartera y el pipeline. |
-| Crecimiento insuficiente de productos de reemplazo | Alto, según la evaluación general | No cuantificada de forma verificable | Si Skyrizi, Rinvoq y otros productos no compensan la erosión, la transición de cartera puede debilitar el crecimiento. |
-| Riesgos de acceso, precio, seguridad e integridad de ensayos | No cuantificado | No cuantificada | DDD los identifica como áreas ESG y operativas que requieren seguimiento. |
+- **Pérdida de exclusividad y competencia:** la expiración de patentes o exclusividad, la competencia de biosimilares y la aparición de alternativas pueden presionar las ventas. AOIF considera alto tanto el impacto como la probabilidad de este riesgo.
+- **Concentración de ingresos:** la dependencia de productos principales puede hacer que resultados comerciales adversos afecten materialmente el desempeño.
+- **Riesgo clínico y de desarrollo:** resultados adversos de ensayos, retrasos o dificultades para convertir la cartera en ventas relevantes. AOIF califica su impacto como alto y su probabilidad como media.
+- **Deuda y liquidez:** al 2026-09-30 se reportaron USD 81.317 millones de deuda total y USD 10.774 millones de efectivo e inversiones. El current ratio reportado fue 0,87x.
+- **Evolución del FCF:** el FCF reportado fue USD 18.872 millones TTM al 2026-09-30 frente a USD 24.248 millones en FY 2022. La comparación mezcla períodos y no demuestra por sí sola una tendencia comparable.
 
-Las probabilidades de la tabla reflejan las categorías de riesgo incluidas en DDD y AOIF; no se presentan como estimaciones estadísticas verificadas.
+**Contra-tesis:** las cifras aportadas no demuestran que las ventas futuras mantengan crecimiento ni que los márgenes y el FCF sean sostenibles. Tampoco permiten establecer si las expectativas de mercado son demasiado pesimistas o demasiado optimistas.
 
-### Triggers de falsación de la tesis
+**Triggers de falsación identificados:**
 
-La tesis se debilitaría si evidencia futura mostrara que:
-
-1. Las ventas y la contribución de los productos de crecimiento no compensan la erosión de los medicamentos maduros.
-2. La pérdida de exclusividad o la entrada de biosimilares/genéricos provoca una caída más rápida o más profunda de la esperada.
-3. Retrasos, rechazos regulatorios o resultados clínicos negativos deterioran de forma relevante el potencial del pipeline.
-4. La generación de caja reportada no se confirma con estados financieros reconciliables o resulta insuficiente para sostener las necesidades de inversión y capital.
+1. Ventas futuras por debajo de los períodos reportados de forma sostenida debilitarían la tesis de crecimiento.
+2. Una contracción sostenida del margen bruto frente al 73,72% TTM reportado al 2026-09-30 debilitaría la tesis de calidad.
+3. Deterioro comercial de productos clave, pérdida de exclusividad o incapacidad de la cartera en desarrollo para generar ventas relevantes debilitarían la tesis de crecimiento y diversificación.
 
 ## 7. Catalizadores y Timeline
 
-Las fechas concretas de decisiones regulatorias, ensayos o lanzamientos no están disponibles en los inputs. Por tanto, los horizontes son aproximados y no deben interpretarse como calendarios confirmados.
+| Catalizador / hito | Fecha disponible | Impacto potencial | Estado de evidencia |
+|---|---|---|---|
+| Evolución de ventas de Skyrizi y Rinvoq | Sin fecha específica | Podría respaldar o debilitar la tesis de crecimiento según su aportación y adopción comercial. | Se identifican como productos prioritarios para seguimiento, pero no se aportan cifras por producto. |
+| Avances de ensayos, aprobaciones y lanzamientos de la cartera | Sin fechas específicas | Éxitos clínicos o regulatorios podrían ampliar la oferta comercial; retrasos o resultados adversos podrían limitarla. | Riesgo y área de monitoreo identificados por AOIF; no se detallan eventos concretos ni calendarios. |
+| Ventas TTM y margen bruto reportados | Al 2026-09-30 | Su evolución en períodos comparables ayudaría a evaluar crecimiento y rentabilidad. | Datos reportados por Stock Analysis; comparación TTM/FY no equivalente. |
 
-| Catalizador | Horizonte indicado | Probabilidad informada | Impacto potencial | Estado y limitaciones |
-|---|---|---:|---|---|
-| Crecimiento sostenido de la cartera de productos de crecimiento que compense la erosión de productos maduros | Medio plazo | 55% en DDD | Alto | Hipótesis de cartera; confianza baja y sin datos por producto que la verifiquen. |
-| Aprobación o ampliación de indicación oncológica para Elahere | Medio plazo | 30% en DDD | Alto | Catalizador condicional. DDD indica que no dispone de evidencia primaria actual suficiente para confirmar una aprobación o desestimación. |
-| Aprobación FDA de una nueva indicación para Elahere | Sin fecha especificada | 30% en DDD | No se cuantifica en la entrada | Se mantiene como posibilidad pendiente de confirmación; no hay decisión verificada en el expediente. |
-| Resultados positivos de fase III para Epkinly en linfoma | Sin fecha especificada | 25% en DDD | No se cuantifica en la entrada | No se aportan resultados clínicos actuales verificables; no debe tratarse como resultado observado. |
-
-**Seguimiento de cartera:** ventas, cuotas, nuevas indicaciones y erosión competitiva de Skyrizi, Rinvoq y productos maduros. El expediente no proporciona fechas de expiración de patentes ni calendarios de entrada de biosimilares o genéricos.
+No se aportan fechas esperadas para decisiones regulatorias, resultados clínicos ni vencimientos de exclusividad. No corresponde asignarles un calendario específico con la información disponible.
 
 ## 8. Marco de Valoración
 
-La información disponible no permite estimar con rigor el valor intrínseco. AOIF señala que faltan un precio y fecha de mercado verificables, FCF normalizado y datos de valoración con metodología y fuente especificadas. También clasifica el margen de seguridad como insuficiente y el valor intrínseco como no estimable con rigor.
+No se dispone de información suficiente para estimar rigurosamente el valor intrínseco. AOIF reporta P/E de 49,04x y EV/EBITDA de 18,02x, pero la salida no especifica fecha ni metodología. Estos múltiplos pueden servir como referencias iniciales, no como conclusión de valoración.
 
-DDD incluye una cotización de USD 291,10 al 2026-11-30 y un consenso de objetivos observado al 2026-12-02, pero no proporciona en el input el valor medio ni el rango completo. También advierte que la diferencia entre cotización y consenso no basta para demostrar un error de valoración.
+La información de mercado aportada indica:
 
-### Escenarios de precio informados
-
-El análisis DDD, fechado 2026-12-02 y con horizonte al 2027-12-02, usa extremos observados de objetivos de analistas como anclas. No se presentan como valoraciones intrínsecas independientes.
-
-| Escenario | Precio objetivo informado | Interpretación |
+| Referencia | Valor | Fecha |
 |---|---:|---|
-| Bajista (Bear) | USD 237 | Ancla basada en el límite bajo observado del rango de objetivos de analistas. |
-| Alcista (Bull) | USD 350 | Ancla basada en el límite alto observado del rango de objetivos de analistas. |
+| Cotización observada | USD 284,83 | 2026-12-01 |
+| Consenso de precio objetivo | USD 317,15 | 2026-12-02 |
+| Escenario bajista | USD 237 | Horizonte 2027-12-02 |
+| Escenario alcista | USD 350 | Horizonte 2027-12-02 |
 
-**Metodología apropiada para una revisión posterior:** valoración por escenarios de flujo de caja descontado, complementada por múltiplos comparables y análisis de valor por producto o franquicia. Requeriría FCF normalizado, crecimiento y márgenes por producto, duración de exclusividad, erosión posterior a patentes, inversión en I+D, gastos de capital, deuda neta y una tasa de descuento explícita.
+Los escenarios bajista y alcista se basan en extremos del rango de objetivos de analistas; no son estimaciones independientes de valor intrínseco. El paquete señala que el rango de objetivos es amplio y que la valoración no está validada.
 
-**Sensibilidades críticas:** ritmo de crecimiento de Skyrizi, Rinvoq y demás productos de crecimiento; velocidad de erosión de medicamentos maduros; éxito y calendario del pipeline; márgenes; generación de FCF; y supuestos de descuento. Los inputs no permiten cuantificar una tabla de sensibilidad fiable.
-
-**Conclusión de valoración:** DDD clasifica la opinión como justa, mientras que AOIF considera insuficiente el margen de seguridad. En conjunto, la valoración es incierta y no hay base para afirmar una infravaloración demostrada.
+**Metodología apropiada para una investigación posterior:** valorar los flujos de caja normalizados y proyectados, considerando crecimiento por producto, márgenes, inversión en I+D, impuestos, deuda neta, vencimientos de exclusividad y riesgo de desarrollo. Complementar con múltiplos comparables y análisis de sensibilidad. Para construirlos faltan, como mínimo, FCF normalizado y comparable, deuda neta calculada con una definición consistente, proyecciones financieras, aportación por producto y supuestos de crecimiento y descuento.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cuáles son los ingresos, crecimiento y márgenes recientes por producto y segmento, y cómo se concilian con los reportes SEC?
-2. ¿Qué proporción de los ingresos y del FCF proviene de cada franquicia, y cuál es la tendencia en los últimos períodos?
-3. ¿Cuáles son las fechas de expiración de patentes y exclusividades, los litigios relevantes y los calendarios de entrada de biosimilares o genéricos?
-4. ¿Qué ventas, cuotas y tasas de crecimiento registran Skyrizi y Rinvoq, y qué nuevas indicaciones están aprobadas o pendientes?
-5. ¿Cuál es el estado actualizado de los ensayos y decisiones regulatorias de Elahere y Epkinly? ¿Qué fechas esperadas, criterios de valoración y riesgos clínicos están documentados?
-6. ¿Cómo se reconcilian el FCF TTM de USD 18.870 millones, el margen operativo de 36,6%, el crecimiento de ingresos de 10,68%, el ROIC de 19,62% y los múltiplos informados con estados financieros y definiciones consistentes?
-7. ¿Cuál es la deuda neta, el calendario de vencimientos, la liquidez disponible y la política de asignación de capital?
-8. ¿Qué datos verificables existen sobre remuneración ejecutiva, propiedad de insiders, independencia del consejo y retorno sobre el capital?
-9. ¿Cuál es el consenso de analistas completo, su fecha, rango y metodología, y cómo se compara con una valoración independiente por escenarios?
-10. ¿Qué medidas y tendencias presenta AbbVie sobre acceso y precio de medicamentos, seguridad del paciente, integridad de ensayos y riesgos de la cadena de suministro?
-
-**Estado de investigación:** los inputs disponibles permiten elaborar una tesis cualitativa, pero no una valoración fundamental completa. Las cifras financieras, el consenso y los catalizadores requieren verificación con fuentes primarias antes de emplearse como base de decisión.
+1. ¿Qué ventas, crecimiento, márgenes y penetración aporta cada producto, y cuál es el mercado direccionable correspondiente?
+2. ¿Cuáles son los vencimientos de patentes y exclusividad regulatoria, y qué productos o ingresos quedarían expuestos a biosimilares o alternativas?
+3. ¿Qué resultados clínicos, aprobaciones, lanzamientos y ampliaciones de indicación se esperan, y en qué fechas?
+4. ¿Cómo se reconcilian las cifras de ventas, margen operativo, ROIC, P/E y EV/EBITDA con períodos y definiciones verificables?
+5. ¿Cuál es el FCF comparable por ejercicio y su conversión desde beneficios? ¿Qué explica la diferencia entre FY 2022 y TTM al 2026-09-30?
+6. ¿Cuál es la deuda neta bajo una definición consistente y cómo se estructura su vencimiento?
+7. ¿Qué proporción de ingresos y beneficios depende de los productos principales?
+8. ¿Qué evidencia respalda las evaluaciones de calidad del management, asignación de capital, alineamiento insider y moat?
+9. ¿Cuál es el historial de acciones diluidas? El paquete no permite evaluar la dilución interanual.
+10. ¿Qué supuestos sobre crecimiento, márgenes, inversión en I+D y riesgo de exclusividad justificarían el consenso de analistas y los escenarios de USD 237–350?
 
 ---
 

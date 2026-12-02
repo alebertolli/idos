@@ -1,136 +1,6 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Los ingresos de inmunología reportados en el trimestre terminado el
-      31‑03‑2028 son inferiores a 7.0 mil millones USD.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El NDA de ABBV-XYZ es rechazado o su lanzamiento se retrasa más allá
-      del 31‑12‑2027.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - Los ingresos de inmunología reportados en el trimestre terminado el 31‑03‑2028
-    son inferiores a 7.0 mil millones USD.
-  - El NDA de ABBV-XYZ es rechazado o su lanzamiento se retrasa más allá del 31‑12‑2027.
-  horizon: medio
-  id: H1-OPP-MB-ABBV
-  opportunity_id: OPP-MB-ABBV
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-03-31'
-    expected: 8.0
-    met: null
-    metric: ingresos_inmunologia
-    prediction: Los ingresos de la división de inmunología superarán los 8.0 mil millones
-      USD al 31‑03‑2028.
-    unit: mil millones USD
-  priority: critical
-  probability: 0.5
-  rationale: El pipeline de inmunología de AbbVie incluye varios candidatos en fase
-    3 con datos de eficacia prometedores; la empresa ha invertido US$2 mil millones
-    en desarrollo y ha comunicado una fecha objetivo de presentación de NDA para Q3 2027.
-    Historias de éxito previas (ej. Skyrizi) indican que un lanzamiento exitoso puede
-    aportar >15 % de crecimiento a la división.
-  review_trigger: Si la FDA emite una decisión negativa sobre ABBV-XYZ antes del 2027-12-31.
-  secondary_hypotheses: []
-  statement: AbbVie lanzará su nuevo fármaco de inmunología ABBV-XYZ en el tercer
-    trimestre de 2027 y generará al menos 1.5 mil millones USD de ingresos anuales,
-    impulsando los ingresos totales de la división de inmunología a 8.0 mil millones
-    USD para el 31‑03‑2028.
-  status: ACTIVE
-  ticker: ABBV
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El ratio net debt/EBITDA reportado en el 10‑K de 2027 supera 3.0.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: AbbVie emite deuda adicional superior a 5 mil millones USD sin un aumento
-      proporcional del EBITDA antes del 30‑06‑2027.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El ratio net debt/EBITDA reportado en el 10‑K de 2027 supera 3.0.
-  - AbbVie emite deuda adicional superior a 5 mil millones USD sin un aumento proporcional
-    del EBITDA antes del 30‑06‑2027.
-  horizon: corto
-  id: H2-OPP-MB-ABBV
-  opportunity_id: OPP-MB-ABBV
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-12-31'
-    expected: 2.5
-    met: null
-    metric: net_debt_to_EBITDA
-    prediction: El ratio net debt/EBITDA será ≤ 2.5 al 31‑12‑2027.
-    unit: ratio
-  priority: important
-  probability: 0.5
-  rationale: AbbVie ha anunciado un plan de reducción de deuda que incluye la amortización
-    de US$3 mil millones en bonos y la generación de EBITDA libre creciente gracias
-    a la expansión de su pipeline y a la optimización de costos operativos.
-  review_trigger: Si la compañía anuncia una emisión de deuda superior a 5 mil millones
-    USD antes del 2027-06-30 que no esté acompañada de un incremento de EBITDA ≥10 %
-    YoY.
-  secondary_hypotheses: []
-  statement: El ratio net debt/EBITDA de AbbVie disminuirá a 2.5 o menos para el 31‑12‑2027,
-    reflejando una mejora en la cobertura de intereses y una gestión activa de la
-    deuda.
-  status: ACTIVE
-  ticker: ABBV
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El forward P/E reportado por Bloomberg/FactSet al 30‑06‑2028 es ≥ 18.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El precio de la acción supera los 350 USD sin un aumento proporcional
-      del EPS proyectado.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El forward P/E reportado por Bloomberg/FactSet al 30‑06‑2028 es ≥ 18.
-  - El precio de la acción supera los 350 USD sin un aumento proporcional del EPS
-    proyectado.
-  horizon: largo
-  id: H3-OPP-MB-ABBV
-  opportunity_id: OPP-MB-ABBV
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-06-30'
-    expected: 15.0
-    met: null
-    metric: forward_PE
-    prediction: El forward P/E de AbbVie será < 15 al 30‑06‑2028.
-    unit: ratio
-  priority: important
-  probability: 0.5
-  rationale: La combinación de mayor generación de flujo de caja libre, reducción
-    del ratio deuda/EBITDA y expectativas de crecimiento de ingresos por nuevos lanzamientos
-    debería presionar a la baja el precio objetivo de los analistas, mientras que
-    el EPS proyectado se mantiene estable o mejora.
-  review_trigger: Si AbbVie anuncia una recompra de acciones que eleva el EPS proyectado
-    y mantiene el forward P/E ≥ 18 después del 30‑06‑2028.
-  secondary_hypotheses:
-  - H2-OPP-MB-ABBV
-  statement: El múltiplo precio/ganancias forward (P/E) de AbbVie caerá por debajo
-    de 15x antes del 30‑06‑2028, indicando una valoración más atractiva respecto al
-    promedio del sector Healthcare (≈16x).
-  status: ACTIVE
-  ticker: ABBV
-  version: 1
-- confidence: 0.0
-  falsification:
   - condition: El cash conversion cycle reportado en el 10‑Q de Q3 2027 supera los
       55 días.
     metric: ''
@@ -167,6 +37,152 @@ hypotheses:
   statement: El ciclo de conversión de efectivo (cash conversion cycle) de AbbVie
     se reducirá a 45 días o menos para el 30‑09‑2027, reflejando una mayor eficiencia
     operativa en la gestión de inventarios y cuentas por cobrar.
+  status: ACTIVE
+  ticker: ABBV
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: Los ingresos totales reportados de FY 2027 crecen menos del 5% respecto
+      de FY 2026.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: Los ingresos de FY 2027 disminuyen interanualmente.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - Los ingresos totales reportados de FY 2027 crecen menos del 5% respecto de FY
+    2026.
+  - Los ingresos de FY 2027 disminuyen interanualmente.
+  horizon: medio
+  id: H1-OPP-MB-ABBV
+  opportunity_id: OPP-MB-ABBV
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-04-30'
+    expected: 5.0
+    met: null
+    metric: Crecimiento interanual de ingresos totales de FY 2027 frente a FY 2026
+    prediction: Los ingresos totales de FY 2027 superarán en al menos un 5% los ingresos
+      totales reportados para FY 2026, según los estados financieros anuales de la
+      compañía.
+    unit: porcentaje mínimo
+  priority: critical
+  probability: 0.5
+  rationale: La información aportada muestra ventas TTM superiores a FY 2025 y presencia
+    comercial en inmunología y oncología. Sin embargo, no identifica cuánto contribuye
+    cada producto ni permite validar la persistencia del crecimiento; la hipótesis
+    pone a prueba si esas franquicias pueden sostenerlo durante el siguiente ejercicio
+    completo.
+  review_trigger: Dejar de creerla si los resultados anuales de FY 2027 muestran crecimiento
+    de ingresos inferior al 5% frente a FY 2026, o si la compañía revisa a la baja
+    su previsión de ingresos para 2027 por deterioro de ventas de sus productos comercializados.
+  secondary_hypotheses: []
+  statement: El crecimiento de los productos comercializados de AbbVie se mantendrá
+    en 2027 y no dependerá únicamente de la comparación con FY 2025.
+  status: ACTIVE
+  ticker: ABBV
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El FCF de FY 2027 crece menos del 10% frente a FY 2026.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El FCF de FY 2027 es inferior al de FY 2026.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La compañía no publica una conciliación que permita comparar el FCF
+      de ambos ejercicios con una definición consistente.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El FCF de FY 2027 crece menos del 10% frente a FY 2026.
+  - El FCF de FY 2027 es inferior al de FY 2026.
+  - La compañía no publica una conciliación que permita comparar el FCF de ambos ejercicios
+    con una definición consistente.
+  horizon: medio
+  id: H2-OPP-MB-ABBV
+  opportunity_id: OPP-MB-ABBV
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-04-30'
+    expected: 10.0
+    met: null
+    metric: Crecimiento interanual del FCF de FY 2027 frente a FY 2026
+    prediction: El flujo de caja libre reportado para FY 2027 será al menos un 10%
+      superior al reportado para FY 2026.
+    unit: porcentaje mínimo
+  priority: critical
+  probability: 0.5
+  rationale: La evidencia aportada indica que el FCF TTM es inferior al de FY 2023
+    y que la deuda reportada supera el efectivo y las inversiones actuales. Si el
+    crecimiento comercial se traduce en caja y la inversión no absorbe el incremento,
+    el FCF debería recuperarse; los datos disponibles no permiten confirmar hoy ese
+    mecanismo.
+  review_trigger: Dejar de creerla al publicarse los resultados de FY 2027 si el FCF
+    no alcanza un crecimiento interanual del 10%, o antes si la compañía anuncia una
+    revisión material a la baja de su previsión de FCF para 2027.
+  secondary_hypotheses:
+  - H1-OPP-MB-ABBV
+  statement: La generación de caja de AbbVie mejorará en FY 2027 frente a FY 2026,
+    haciendo menos restrictiva la situación financiera descrita en la evidencia.
+  status: ACTIVE
+  ticker: ABBV
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El retorno total de ABBV queda menos de 5 puntos porcentuales por debajo
+      del S&P 500 durante el periodo definido.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El retorno total de ABBV iguala o supera el del S&P 500 durante el
+      periodo definido.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El retorno total de ABBV queda menos de 5 puntos porcentuales por debajo del S&P
+    500 durante el periodo definido.
+  - El retorno total de ABBV iguala o supera el del S&P 500 durante el periodo definido.
+  horizon: medio
+  id: H3-OPP-MB-ABBV
+  opportunity_id: OPP-MB-ABBV
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-02'
+    expected: -5.0
+    met: null
+    metric: Rendimiento relativo de retorno total de ABBV frente al S&P 500 a doce
+      meses
+    prediction: Entre el cierre del 2026-12-02 y el cierre del 2027-12-02, el retorno
+      total de ABBV, incluidos dividendos reinvertidos, quedará al menos 5 puntos
+      porcentuales por debajo del retorno total del S&P 500 en dólares estadounidenses.
+    unit: puntos porcentuales o menos
+  priority: important
+  probability: 0.5
+  rationale: La información aportada señala un rango amplio de objetivos y no incluye
+    estimaciones verificables de consenso para ingresos, beneficios o flujo de caja.
+    Además, el FCF TTM está por debajo del de FY 2023 y la deuda reportada supera
+    el efectivo y las inversiones actuales. Estos factores plantean un riesgo de que
+    la valoración no reciba apoyo suficiente; no demuestran por sí solos que ABBV
+    vaya a infrarendir.
+  review_trigger: Dejar de creerla si, en cualquier fecha de cierre mensual posterior
+    al 2026-12-02, ABBV acumula un retorno total que iguala o supera el del S&P 500;
+    evaluar formalmente la hipótesis el 2027-12-02.
+  secondary_hypotheses:
+  - H1-OPP-MB-ABBV
+  - H2-OPP-MB-ABBV
+  statement: Durante los siguientes doce meses, ABBV no superará al mercado amplio
+    en retorno total, porque la evidencia disponible no valida que el crecimiento
+    y la conversión en caja justifiquen una revaloración.
   status: ACTIVE
   ticker: ABBV
   version: 1
