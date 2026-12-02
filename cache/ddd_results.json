@@ -1,12 +1,30 @@
 {
-  "total": 1,
+  "total": 3,
   "processed": [
     {
-      "opp_id": "OPP-MB-WMT",
-      "ticker": "WMT",
-      "status": "ddd_failed",
-      "score": null,
-      "reason": "configured event trigger: quarterly_results (status=UNDER_RESEARCH)",
+      "opp_id": "OPP-MULTIBAGGERS-SONY-0001",
+      "ticker": "SONY",
+      "status": "completed",
+      "score": 58,
+      "reason": "new entry: SCREENED (score=0)",
+      "errors": []
+    },
+    {
+      "opp_id": "OPP-MOMENTUM-ETF-XLE-0001",
+      "ticker": "XLE",
+      "status": "quality_failed",
+      "score": 45,
+      "reason": "new entry: SCREENED (score=0)",
+      "errors": [
+        "Scenario validation status: invalid_pending_revision"
+      ]
+    },
+    {
+      "opp_id": "OPP-MB-ABBV",
+      "ticker": "ABBV",
+      "status": "completed",
+      "score": 63,
+      "reason": "FORCE re-research UNDER_RESEARCH (score=60)",
       "errors": []
     }
   ],
@@ -14,18 +32,20 @@
   "assessments": [],
   "errors": [
     {
-      "ticker": "WMT",
-      "opp_id": "OPP-MB-WMT",
-      "status": "ddd_failed",
-      "error": "Failed to parse JSON at line 48, column 28: Expecting value",
-      "errors": []
+      "ticker": "XLE",
+      "opp_id": "OPP-MOMENTUM-ETF-XLE-0001",
+      "status": "quality_failed",
+      "error": "Scenario validation status: invalid_pending_revision",
+      "errors": [
+        "Scenario validation status: invalid_pending_revision"
+      ]
     }
   ],
   "status": "failed",
-  "deferred_count": 189,
+  "deferred_count": 187,
   "quarantined_count": 15,
   "capacity_failure": null,
-  "event_type": "quarterly-results",
-  "force": true,
+  "event_type": "monthly",
+  "force": false,
   "stale_days_threshold": 30
 }

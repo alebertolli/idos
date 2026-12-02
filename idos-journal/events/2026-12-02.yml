@@ -84,3 +84,72 @@ events:
   event_type: research:failed
   source: research_worker
   timestamp: '2026-12-02T05:24:07.560014'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MULTIBAGGERS-SONY-0001
+    ticker: SONY
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2026-12-02T05:31:46.656816'
+- data:
+    classification: Investigación requerida
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 4
+    input_snapshot_sha256: 2220d7793ebb1331aad3592b25563ed10d07d1b896f4fe07ef5e5075a14d1128
+    opp_id: OPP-MULTIBAGGERS-SONY-0001
+    original_status: UNDER_RESEARCH
+    score: 58
+    strategy_version: '1.5'
+    ticker: SONY
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-02T05:32:49.167318'
+- data:
+    classification: systematic_momentum
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 1
+    input_snapshot_sha256: 48e449a0b8cabbd6b926a0383b98b1cb9112b37f62702f57153fc19c8f3444ee
+    opp_id: OPP-MOMENTUM-ETF-XLE-0001
+    original_status: UNDER_RESEARCH
+    score: 45
+    strategy_version: '1.0'
+    ticker: XLE
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-02T05:32:49.684949'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MB-ABBV
+    ticker: ABBV
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2026-12-02T05:33:16.341613'
+- data:
+    classification: Investigación requerida
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 3
+    input_snapshot_sha256: 9cdfaed2a637ce6b62dd84c60b5698d26c35bbdf235925e578ef00e3cd152fa5
+    opp_id: OPP-MB-ABBV
+    original_status: UNDER_RESEARCH
+    score: 63
+    strategy_version: '1.5'
+    ticker: ABBV
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-02T05:34:35.567418'

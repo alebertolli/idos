@@ -1,0 +1,32 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación requerida'
+- 'Market error: No validado. Los objetivos de analistas son referencias observadas,
+  no una estimación de valor intrínseco.'
+- 'Thesis: AbbVie presenta un negocio biofarmacéutico con productos comercializados
+  en inmunología y oncología, y crecimiento de ventas TTM frente a FY 2025 según la
+  fuente financiera aportada. La evidencia tamb'
+generated_at: '2026-12-02T05:34:35.431627-03:00'
+id: ass-484c4ff5
+recommendation: REVIEW
+risks:
+- fuente: stockanalysis.com, estadísticas, 2026-09-30
+  riesgo: La deuda total reportada fue USD 81.317 millones y el efectivo e inversiones
+    USD 10.774 millones al 2026-09-30; el paquete no permite validar aquí deuda neta/EBITDA
+    mediante una URL autorizada.
+  url: https://stockanalysis.com/stocks/ABBV/statistics/
+- fuente: stockanalysis.com, estadísticas, FY 2022 y TTM al 2026-09-30
+  riesgo: El FCF reportado pasó de USD 24.248 millones en FY 2022 a USD 18.872 millones
+    TTM al 2026-09-30; la comparación mezcla FY con TTM y no prueba una causa.
+  url: https://stockanalysis.com/stocks/ABBV/statistics/
+- fuente: Resumen financiero de contexto, 2026-12-02
+  riesgo: La cartera descrita incluye múltiples medicamentos, pero el paquete no aporta
+    ventas por producto, vencimientos de patentes, datos de mercado direccionable
+    ni penetración.
+- fuente: Paquete de investigación recibido, al 2026-12-02
+  riesgo: No se aportan datos sobre management, remuneración, adquisiciones, retorno
+    sobre capital invertido ni asignación de capital que permitan evaluar su calidad.
+score: 63
+status: COMPLETED
+version: '3.0'

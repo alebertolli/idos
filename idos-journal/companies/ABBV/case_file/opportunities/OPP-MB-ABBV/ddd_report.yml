@@ -1,102 +1,140 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - CAGR de ingresos calculado a 6.8% usando datos de 2023 y TTM
-  - FCF conversion estimado en 176.8% a partir de FCF e ingreso neto
-  - Revenue TTM 66,014 USD (stockanalysis, 2026-09-30)
-  - FCF 18,210 USD (stockanalysis, 2026-09-30)
-  - Net income TTM 10,302 USD (stockanalysis, 2026-09-30)
-  - EBITDA 31,710 USD (stockanalysis, 2026-09-30)
-  - Total debt 70,885 USD (stockanalysis, 2026-09-30)
-  - Cash & investments 6,569 USD (stockanalysis, 2026-09-30)
-  - Current ratio 0.81 (stockanalysis, 2026-09-30)
-  - Interest coverage 0x (stockanalysis, 2026-09-30)
-  - Gross margin 73.72% (stockanalysis, 2026-09-30)
-  - Analyst target consensus 237-350 USD (stockanalysis, 2026-11-05)
+  - El crecimiento de ventas TTM frente a FY 2025 es indicativo, pero la diferencia
+    de períodos impide tratarlo como una tasa interanual comparable.
+  - La lista de productos sugiere diversificación terapéutica, pero no basta para
+    demostrar ventaja competitiva o mercado direccionable.
+  - 'La fuente financiera reporta ventas de USD 66.014 millones, FCF de USD 18.872
+    millones y margen bruto de 73,72% TTM al 2026-09-30; fuente: https://stockanalysis.com/stocks/ABBV/statistics/.'
+  - 'La cotización fue USD 284.83 al 2026-12-01; fuente: https://finance.yahoo.com/quote/ABBV/.'
+  - 'El consenso observado fue USD 317.15, con rango USD 237–350, al 2026-12-02; fuente:
+    https://stockanalysis.com/stocks/abbv/forecast/.'
+  - 'El paquete registra momentum de precio a 12 meses de 26,3782% y volatilidad de
+    90 días de 22,4036% para el período que termina el 2026-12-01; fuente: https://finance.yahoo.com/quote/ABBV/history/.'
   preguntas_abiertas:
-  - ¿Cuál es la evolución histórica de diluted shares para estimar dilución?
-  - ¿Qué nivel de gasto de I+D se espera para los próximos años?
+  - ¿Qué ventas, crecimiento, márgenes y penetración aporta cada producto y cuál es
+    su mercado direccionable?
+  - ¿Cuáles son los vencimientos de exclusividad, riesgos regulatorios y presiones
+    competitivas relevantes?
+  - ¿Qué datos comparables de acciones diluidas, intereses, beneficio neto y FCF permiten
+    validar los ratios solicitados?
+  - ¿Qué evidencia sobre management, reinversión y retornos incrementales sobre capital
+    respalda la asignación de capital?
 catalizadores_previos: &id001
-- descripcion: Aprobación FDA de nueva indicación oncológica para Elahere
-  generated_at: '2026-11-05T10:56:53.719517-03:00'
+- descripcion: Crecimiento sostenido de la cartera de productos de crecimiento que
+    compense la erosión de medicamentos maduros, sujeto a confirmación en resultados
+    corporativos.
+  generated_at: '2026-12-02T03:20:41.710691-03:00'
   horizonte: medio
   impacto: alto
-  nivel_confianza: medio
+  nivel_confianza: bajo
+  opp_id: OPP-20261023-001
+  probabilidad_anterior: 55
+- descripcion: Aprobación o ampliación de indicación oncológica para Elahere. Catalizador
+    condicional; no se verifica aquí una decisión regulatoria ni una fecha.
+  generated_at: '2026-12-02T03:20:41.710691-03:00'
+  horizonte: medio
+  impacto: alto
+  nivel_confianza: bajo
   opp_id: OPP-20261023-001
   probabilidad_anterior: 30
-- descripcion: Resultados positivos de fase III para Epkinly en linfoma
-  generated_at: '2026-11-05T10:56:53.719517-03:00'
+- descripcion: Resultados positivos de fase III para Epkinly en linfoma. Catalizador
+    condicional; no se aportan resultados clínicos primarios actuales.
+  generated_at: '2026-12-02T03:20:41.710691-03:00'
   horizonte: medio
   impacto: alto
-  nivel_confianza: medio
+  nivel_confianza: bajo
   opp_id: OPP-20261023-001
   probabilidad_anterior: 25
-- descripcion: Acuerdo de adquisición de biotech con pipeline complementario
-  generated_at: '2026-11-05T10:56:53.719517-03:00'
+- descripcion: Adquisición de biotech con pipeline complementario. No se aporta evidencia
+    de una transacción anunciada; se trata de una posibilidad estratégica.
+  generated_at: '2026-12-02T03:20:41.710691-03:00'
   horizonte: corto
   impacto: medio
   nivel_confianza: bajo
   opp_id: OPP-20261023-001
   probabilidad_anterior: 20
+- descripcion: Aprobación y adopción de Elahere en indicaciones oncológicas
+  generated_at: '2026-11-05T11:25:41.648311-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-ABBV
+  probabilidad_anterior: null
+- descripcion: Expansión de Skyrizi a nuevas enfermedades autoinmunes
+  generated_at: '2026-11-05T11:25:41.648311-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-ABBV
+  probabilidad_anterior: null
 clasificacion_oportunidad:
-  categoria: Growth
-  justificacion: Crecimiento de ingresos del 6.8% CAGR a 3 años y margen bruto del
-    73.7% respaldan potencial de expansión; pipeline de inmunología y oncología añade
-    impulso.
+  categoria: Investigación requerida
+  justificacion: El paquete clasifica ABBV como RESEARCH_REQUIRED dentro del perfil
+    multibaggers. La evidencia financiera y de mercado aportada permite identificar
+    tendencias, pero no respalda una conclusión de valoración intrínseca.
 comparativa_catalizadores: []
 dominio_business_quality:
-  analisis: Ingresos crecientes, margen bruto superior al 70% y fuerte generación
-    de flujo de caja libre; sin embargo, la deuda neta y la cobertura de intereses
-    limitan la flexibilidad financiera.
-  rating: A-
+  analisis: El resumen caracteriza a AbbVie como una biofarmacéutica de investigación,
+    desarrollo, fabricación y comercialización, y enumera productos en varias áreas
+    terapéuticas. Las ventas y el margen bruto reportados muestran escala y margen
+    bruto elevado, pero sin datos de mercado, retornos sobre capital, vencimientos,
+    precios o resultados por producto no es posible validar moat, penetración, reinversión
+    ni erosión competitiva.
+  rating: Evidencia incompleta
 dominio_catalizadores:
-- descripcion: Aprobación y adopción de Elahere en indicaciones oncológicas
-  fuente:
-  - name: stockanalysis
-    url: https://stockanalysis.com/stocks/ABBV/forecast/
-- descripcion: Expansión de Skyrizi a nuevas enfermedades autoinmunes
-  fuente:
-  - name: stockanalysis
-    url: https://stockanalysis.com/stocks/ABBV/forecast/
+- catalizador: Las ventas TTM reportadas de USD 66.014 millones al 2026-09-30 superan
+    las ventas reportadas de USD 61.160 millones en FY 2025; los períodos no son directamente
+    equivalentes.
+  fuente: stockanalysis.com, estadísticas, TTM al 2026-09-30 y FY 2025
+  url: https://stockanalysis.com/stocks/ABBV/statistics/
+- catalizador: El margen bruto reportado fue 73,72% TTM al 2026-09-30, frente a 71,62%
+    en FY 2025; la comparación combina TTM y año fiscal.
+  fuente: stockanalysis.com, estadísticas, TTM al 2026-09-30 y FY 2025
+  url: https://stockanalysis.com/stocks/ABBV/statistics/
+- catalizador: El resumen identifica Skyrizi, Rinvoq, Imbruvica, Venclexta, Elahere,
+    Epkinly y Emrelis como productos ofrecidos; no incluye ventas, crecimiento ni
+    hitos específicos por producto.
+  fuente: Resumen financiero de contexto, 2026-12-02
 dominio_esg_supply_chain: {}
 dominio_financial_health: {}
 dominio_growth: {}
 dominio_management: {}
 dominio_riesgos:
-- descripcion: Cobertura de intereses insuficiente (ratio 0x)
-  fuente:
-  - name: stockanalysis
-    url: https://stockanalysis.com/stocks/ABBV/statistics/
-- descripcion: Elevado nivel de deuda neta frente a EBITDA (2.03x) cercano al umbral
-    de 4.0x
-  fuente:
-  - name: stockanalysis
-    url: https://stockanalysis.com/stocks/ABBV/statistics/
-- descripcion: Falta de datos de dilución de acciones históricas
-  fuente: []
+- fuente: stockanalysis.com, estadísticas, 2026-09-30
+  riesgo: La deuda total reportada fue USD 81.317 millones y el efectivo e inversiones
+    USD 10.774 millones al 2026-09-30; el paquete no permite validar aquí deuda neta/EBITDA
+    mediante una URL autorizada.
+  url: https://stockanalysis.com/stocks/ABBV/statistics/
+- fuente: stockanalysis.com, estadísticas, FY 2022 y TTM al 2026-09-30
+  riesgo: El FCF reportado pasó de USD 24.248 millones en FY 2022 a USD 18.872 millones
+    TTM al 2026-09-30; la comparación mezcla FY con TTM y no prueba una causa.
+  url: https://stockanalysis.com/stocks/ABBV/statistics/
+- fuente: Resumen financiero de contexto, 2026-12-02
+  riesgo: La cartera descrita incluye múltiples medicamentos, pero el paquete no aporta
+    ventas por producto, vencimientos de patentes, datos de mercado direccionable
+    ni penetración.
+- fuente: Paquete de investigación recibido, al 2026-12-02
+  riesgo: No se aportan datos sobre management, remuneración, adquisiciones, retorno
+    sobre capital invertido ni asignación de capital que permitan evaluar su calidad.
 error_mercado:
-  catalizador_cambio: Aprobación regulatoria de Elahere o expansión de Skyrizi en
-    nuevas indicaciones podría cerrar la brecha entre precio y consenso alto.
-  conclusion_error_valoracion: El consenso muestra un rango amplio que sugiere incertidumbre;
-    la valoración actual se sitúa entre los extremos, indicando posible error de mercado
-    moderado.
-  consenso_actual:
-    currency: USD
-    high: 350.0
-    low: 237.0
-    mean: 306.42
-    source:
-    - name: stockanalysis
-      url: https://stockanalysis.com/stocks/abbv/forecast/
-    - name: yfinance
-      url: https://finance.yahoo.com/quote/ABBV/
-  hipotesis_contraria: El precio actual (290.87 USD) podría estar sobrevalorado si
-    los lanzamientos de nuevos productos se retrasan y la competencia erosiona la
-    cuota de mercado.
-  razonamiento: El precio está por debajo del promedio del consenso pero por encima
-    del extremo bajo; la variabilidad refleja dudas sobre la sostenibilidad del crecimiento
-    de ingresos y márgenes.
-generated_at: '2026-11-05T11:25:41.648311-03:00'
+  catalizador_cambio: El desempeño futuro de los productos mencionados en el resumen
+    y la evolución de ingresos y flujo de caja podrían cambiar la lectura, pero el
+    paquete no incluye hitos corporativos fechados.
+  conclusion_error_valoracion: No validado. Los objetivos de analistas son referencias
+    observadas, no una estimación de valor intrínseco.
+  consenso_actual: La cotización observada fue USD 284.83 al 2026-12-01; el consenso
+    de precio objetivo fue USD 317.15 al 2026-12-02, con rango observado de USD 237
+    a USD 350.
+  hipotesis_contraria: 'La evidencia no permite demostrar que el mercado esté equivocado:
+    el rango de objetivos es amplio y no se aportan estimaciones de consenso de ingresos,
+    beneficios o flujo de caja.'
+  razonamiento: Las ventas TTM reportadas fueron USD 66.014 mil millones al 2026-09-30
+    y el FCF TTM USD 18.872 mil millones en esa misma fecha; el FCF reportado fue
+    inferior en FY 2024 y FY 2025 a FY 2023. Estos datos describen desempeño histórico,
+    pero no establecen expectativas implícitas ni justifican un múltiplo.
+generated_at: '2026-12-02T05:33:16.346029-03:00'
 integridad_tesis: {}
 opinion_valoracion: ''
 opp_id: OPP-MB-ABBV
@@ -128,61 +166,60 @@ prompt_inputs:
   fcf_adjusted: null
   insider_ownership: 0
   name: AbbVie Inc.
-  operating_margin: 36.46
-  pe_ratio: 50.03
+  operating_margin: 36.63
+  pe_ratio: 49.04
   products: ''
   revenue: 66010000000.00001
   revenue_growth: 10.68
-  roic: 17.29
+  roic: 19.62
   sector: Healthcare
   ticker: ABBV
 ratios_investigados:
-- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
-    a sus inputs de evidencia.
+- formula: (revenue_t / revenue_t-3)^(1/3) - 1
+  inputs: {}
+  limitations: Aunque hay historial de ingresos, trusted_source_urls está vacío; no
+    se puede citar una URL autorizada para el ratio.
   metric: revenue_cagr_3y_pct
-  period_end: '2026-09-30'
-  sources:
-  - name: stockanalysis
-    url: https://stockanalysis.com/stocks/ABBV/statistics/
+  period_end: null
+  sources: []
   status: unavailable
   unit: percent
   value: null
-- formula: Valor reportado en fcf_growth_history FY 2025
-  inputs:
-    fcf_growth_FY_2025: '-0.09'
-  limitations: Solo disponible para FY 2025; no hay series más recientes.
+- formula: (FCF_t / FCF_t-1) - 1; requiere FCF comparable y positivo en ambos períodos
+  inputs: {}
+  limitations: El paquete contiene FCF histórico, pero no incluye URL en trusted_source_urls
+    para respaldar la fila del ratio.
   metric: fcf_growth_pct
-  period_end: '2025-12-31'
-  sources:
-  - name: stockanalysis
-    url: https://stockanalysis.com/stocks/ABBV/statistics/
-  status: reported
-  unit: percent
-  value: -0.09
-- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
-    a sus inputs de evidencia.
-  metric: fcf_conversion_pct
-  period_end: '2026-09-30'
-  sources:
-  - name: stockanalysis
-    url: https://stockanalysis.com/stocks/ABBV/statistics/
+  period_end: null
+  sources: []
   status: unavailable
   unit: percent
   value: null
-- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
-    a sus inputs de evidencia.
+- formula: FCF / net_income * 100
+  inputs: {}
+  limitations: Hay FCF y beneficio neto TTM al 2026-09-30, pero no hay URL autorizada
+    en trusted_source_urls para citar el cálculo.
+  metric: fcf_conversion_pct
+  period_end: null
+  sources: []
+  status: unavailable
+  unit: percent
+  value: null
+- formula: (total_debt - cash_and_equivalents) / EBITDA
+  inputs: {}
+  limitations: Hay datos reportados de deuda, efectivo e inversiones y EBITDA, pero
+    trusted_source_urls está vacío; no se puede validar la fuente del ratio conforme
+    a las instrucciones.
   metric: net_debt_ebitda
-  period_end: '2026-09-30'
-  sources:
-  - name: stockanalysis
-    url: https://stockanalysis.com/stocks/ABBV/statistics/
+  period_end: null
+  sources: []
   status: unavailable
   unit: x
   value: null
-- formula: null
+- formula: (diluted_shares_t / diluted_shares_t-1) - 1
   inputs: {}
-  limitations: No se dispone de series históricas de diluted shares ni shares outstanding
-    para calcular la dilución año a año.
+  limitations: No se proporciona historial comparable de acciones diluidas y trusted_source_urls
+    está vacío.
   metric: dilution_yoy_pct
   period_end: null
   sources: []
@@ -220,7 +257,7 @@ ratios_investigados:
   unit: percent
   value: null
 research_input_snapshot:
-  analysis_as_of_date: '2026-11-05'
+  analysis_as_of_date: '2026-12-02'
   business_model: AbbVie Inc., a research-based biopharmaceutical company, engages
     in the research and development, manufacturing, commercializing, and sale of medicines
     and therapies worldwide. The company offers Skyrizi to treat autoimmune diseases;
@@ -245,8 +282,8 @@ research_input_snapshot:
     The company was incorporated in 2012 and is headquartered in North Chicago, Illinois.
   capital_allocation: N/A
   ceo_tenure: 0
-  current_price: 290.8699951171875
-  current_price_as_of_date: '2026-11-04'
+  current_price: 284.8299865722656
+  current_price_as_of_date: '2026-12-01'
   current_price_source: yfinance
   debt_maturity_profile: N/A
   debt_to_equity: 0
@@ -345,8 +382,6 @@ research_input_snapshot:
 
     - **Catalyst** (Impact: medium, Timeline: medium)
 
-    - **Catalyst** (Impact: medium, Timeline: medium)
-
 
     ---
 
@@ -354,9 +389,10 @@ research_input_snapshot:
     ## Investment Thesis
 
 
-    Mantener/añadir posición en AbbVie dado su fuerte flujo de caja, margen operativo
-    elevado y potenciales catalizadores de pipeline que pueden cerrar la brecha entre
-    precio actual y target medio.'
+    AbbVie combina un sólido flujo de caja libre con un margen bruto elevado y un
+    crecimiento de ingresos sostenido, mientras que su pipeline de inmunología y oncología
+    ofrece oportunidades de upside, aunque la alta deuda neta y la cobertura de intereses
+    limitada representan riesgos.'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": "USD", "field_sources":
     {"analyst_consensus": ["stockanalysis.com"], "asset_type": ["yfinance"], "avg_dollar_volume_usd":
@@ -378,47 +414,47 @@ research_input_snapshot:
     ["stockanalysis.com"], "financials_data_updated_date": ["stockanalysis.com"],
     "forward_pe": ["stockanalysis.com"], "forward_ps": ["stockanalysis.com"], "gross_margin_history":
     ["stockanalysis.com"], "gross_margin_pct": ["stockanalysis.com"], "gross_profit_history":
-    ["stockanalysis.com"], "liquidity_provenance": ["yfinance"], "ma_200d": ["stockanalysis.com"],
-    "ma_50d": ["stockanalysis.com"], "market_cap": ["stockanalysis.com", "yfinance"],
-    "market_cap_currency": ["yfinance"], "market_cap_provenance": ["yfinance"], "market_cap_usd":
-    ["yfinance"], "market_data_normalization": ["yfinance"], "net_cash_history": ["stockanalysis.com"],
-    "net_income_history": ["stockanalysis.com"], "operating_cash_flow_history": ["stockanalysis.com"],
-    "operating_income_history": ["stockanalysis.com"], "operating_margin_history":
-    ["stockanalysis.com"], "operating_margin_pct": ["stockanalysis.com"], "p_fcf_ratio":
-    ["stockanalysis.com"], "payout_ratio_pct": ["stockanalysis.com"], "pb_ratio":
-    ["stockanalysis.com"], "pe_ratio_ttm": ["stockanalysis.com"], "peg_ratio": ["stockanalysis.com"],
-    "period_end_date": ["stockanalysis.com"], "pretax_margin_pct": ["stockanalysis.com"],
-    "price_history": ["yfinance"], "price_history_basis": ["yfinance"], "price_history_dates":
-    ["yfinance"], "price_target_avg": ["stockanalysis.com"], "provider_data_updated_date":
-    ["stockanalysis.com"], "ps_ratio_ttm": ["stockanalysis.com"], "quick_ratio": ["stockanalysis.com"],
-    "quote_currency": ["yfinance"], "revenue_growth_forecast_3y_pct": ["stockanalysis.com"],
-    "revenue_growth_history": ["stockanalysis.com"], "revenue_growth_pct": ["stockanalysis.com"],
-    "revenue_history": ["stockanalysis.com"], "revenue_ttm": ["stockanalysis.com"],
-    "roa_pct": ["stockanalysis.com"], "roe_pct": ["stockanalysis.com"], "roic_pct":
-    ["stockanalysis.com"], "shares_outstanding": ["stockanalysis.com"], "short_pct_of_float":
-    ["stockanalysis.com"], "short_ratio": ["stockanalysis.com"], "size_metric_provenance":
-    ["yfinance"], "size_metric_usd": ["yfinance"], "source": ["stockanalysis.com",
-    "yfinance"], "ticker": ["stockanalysis.com", "yfinance"], "total_debt_history":
-    ["stockanalysis.com"], "url": ["stockanalysis.com"], "volume_avg": ["stockanalysis.com"],
-    "volume_history": ["yfinance"]}, "observations": {"fcf": {"currency": null, "non_comparable_reason":
-    null, "non_comparable_values": {}, "observed_at": "2026-11-04T18:20:45.617198+00:00",
+    ["stockanalysis.com"], "levered_fcf": ["yfinance"], "liquidity_provenance": ["yfinance"],
+    "ma_200d": ["stockanalysis.com"], "ma_50d": ["stockanalysis.com"], "market_cap":
+    ["stockanalysis.com", "yfinance"], "market_cap_currency": ["yfinance"], "market_cap_provenance":
+    ["yfinance"], "market_cap_usd": ["yfinance"], "market_data_normalization": ["yfinance"],
+    "net_cash_history": ["stockanalysis.com"], "net_income_history": ["stockanalysis.com"],
+    "operating_cash_flow_history": ["stockanalysis.com"], "operating_income_history":
+    ["stockanalysis.com"], "operating_margin_history": ["stockanalysis.com"], "operating_margin_pct":
+    ["stockanalysis.com"], "p_fcf_ratio": ["stockanalysis.com"], "payout_ratio_pct":
+    ["stockanalysis.com"], "pb_ratio": ["stockanalysis.com"], "pe_ratio_ttm": ["stockanalysis.com"],
+    "peg_ratio": ["stockanalysis.com"], "period_end_date": ["stockanalysis.com"],
+    "pretax_margin_pct": ["stockanalysis.com"], "price_history": ["yfinance"], "price_history_basis":
+    ["yfinance"], "price_history_dates": ["yfinance"], "price_target_avg": ["stockanalysis.com"],
+    "provider_data_updated_date": ["stockanalysis.com"], "ps_ratio_ttm": ["stockanalysis.com"],
+    "quick_ratio": ["stockanalysis.com"], "quote_currency": ["yfinance"], "revenue_growth_forecast_3y_pct":
+    ["stockanalysis.com"], "revenue_growth_history": ["stockanalysis.com"], "revenue_growth_pct":
+    ["stockanalysis.com"], "revenue_history": ["stockanalysis.com"], "revenue_ttm":
+    ["stockanalysis.com"], "roa_pct": ["stockanalysis.com"], "roe_pct": ["stockanalysis.com"],
+    "roic_pct": ["stockanalysis.com"], "shares_outstanding": ["stockanalysis.com"],
+    "short_pct_of_float": ["stockanalysis.com"], "short_ratio": ["stockanalysis.com"],
+    "size_metric_provenance": ["yfinance"], "size_metric_usd": ["yfinance"], "source":
+    ["stockanalysis.com", "yfinance"], "ticker": ["stockanalysis.com", "yfinance"],
+    "total_debt_history": ["stockanalysis.com"], "url": ["stockanalysis.com"], "volume_avg":
+    ["stockanalysis.com"], "volume_history": ["yfinance"]}, "observations": {"fcf":
+    {"currency": null, "non_comparable_reason": null, "non_comparable_values": {},
+    "observed_at": "2026-12-02T08:22:07.652520+00:00", "period_end_date": "2026-09-30",
+    "period_status": "SINGLE_SOURCE", "period_type": "TTM", "provider_period_end_timestamp":
+    null, "selected_source": "stockanalysis.com", "source_metadata": {"stockanalysis.com":
+    {"currency": null, "period_end_date": "2026-09-30", "period_type": "TTM", "source_url":
+    "https://stockanalysis.com/stocks/ABBV/statistics/", "unit": "provider_financial_currency"}},
+    "unit": "provider_financial_currency", "values": {"stockanalysis.com": 18870000000.0}},
+    "operating_margin_pct": {"currency": null, "non_comparable_reason": "missing_period_unit_or_cutoff",
+    "non_comparable_values": {"yfinance": 36.635}, "observed_at": "2026-12-02T08:22:07.652520+00:00",
     "period_end_date": "2026-09-30", "period_status": "SINGLE_SOURCE", "period_type":
     "TTM", "provider_period_end_timestamp": null, "selected_source": "stockanalysis.com",
     "source_metadata": {"stockanalysis.com": {"currency": null, "period_end_date":
     "2026-09-30", "period_type": "TTM", "source_url": "https://stockanalysis.com/stocks/ABBV/statistics/",
-    "unit": "provider_financial_currency"}}, "unit": "provider_financial_currency",
-    "values": {"stockanalysis.com": 18210000000.0}}, "operating_margin_pct": {"currency":
-    null, "non_comparable_reason": "missing_period_unit_or_cutoff", "non_comparable_values":
-    {"yfinance": 39.525002}, "observed_at": "2026-11-04T18:20:45.617198+00:00", "period_end_date":
-    "2026-09-30", "period_status": "SINGLE_SOURCE", "period_type": "TTM", "provider_period_end_timestamp":
-    null, "selected_source": "stockanalysis.com", "source_metadata": {"stockanalysis.com":
-    {"currency": null, "period_end_date": "2026-09-30", "period_type": "TTM", "source_url":
-    "https://stockanalysis.com/stocks/ABBV/statistics/", "unit": "percentage_points"},
-    "yfinance": {"currency": null, "period_end_date": "2026-09-30", "period_type":
-    "PROVIDER_REPORTED_UNSPECIFIED", "unit": "percentage_points"}}, "unit": "percentage_points",
-    "values": {"stockanalysis.com": 36.46}}, "revenue_growth_pct": {"currency": null,
-    "non_comparable_reason": "missing_period_unit_or_cutoff", "non_comparable_values":
-    {"yfinance": 10.299999999999999}, "observed_at": "2026-11-04T18:20:45.617198+00:00",
+    "unit": "percentage_points"}, "yfinance": {"currency": null, "period_end_date":
+    "2026-09-30", "period_type": "PROVIDER_REPORTED_UNSPECIFIED", "unit": "percentage_points"}},
+    "unit": "percentage_points", "values": {"stockanalysis.com": 36.63}}, "revenue_growth_pct":
+    {"currency": null, "non_comparable_reason": "missing_period_unit_or_cutoff", "non_comparable_values":
+    {"yfinance": 10.299999999999999}, "observed_at": "2026-12-02T08:22:07.652520+00:00",
     "period_end_date": "2026-09-30", "period_status": "SINGLE_SOURCE", "period_type":
     "TTM", "provider_period_end_timestamp": null, "selected_source": "stockanalysis.com",
     "source_metadata": {"stockanalysis.com": {"currency": null, "period_end_date":
@@ -426,14 +462,14 @@ research_input_snapshot:
     "unit": "percentage_points"}, "yfinance": {"currency": null, "period_end_date":
     "2026-09-30", "period_type": "PROVIDER_REPORTED_UNSPECIFIED", "unit": "percentage_points"}},
     "unit": "percentage_points", "values": {"stockanalysis.com": 10.68}}}, "observed_at":
-    "2026-11-04T18:20:45.617198+00:00", "period_end": "2026-09-30", "sources_used":
+    "2026-12-02T08:22:07.652520+00:00", "period_end": "2026-09-30", "sources_used":
     ["stockanalysis.com", "yfinance"]}'
   geography: ''
   insider_ownership: 0
   interest_coverage_ratio: N/D (sin dato verificado)
   moat_description: ''
   name: AbbVie Inc.
-  operating_margin: 36.46
+  operating_margin: 36.63
   prior_catalysts: *id001
   products: ''
   quote_currency: USD
@@ -446,7 +482,7 @@ research_input_snapshot:
     It also provides '
   revenue: 66010000000.00001
   revenue_growth: 10.68
-  roic: 17.29
+  roic: 19.62
   scenario_financial_evidence:
     source_observations:
       cash_and_investments_history:
@@ -587,99 +623,147 @@ research_input_snapshot:
         unit: null
     validated_metric_observations: {}
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    350.0, "low": 237.0, "mean": 306.42, "median": 306.42, "observed_at": "2026-11-05T11:24:31.079789-03:00",
-    "sources": [{"as_of_date": "2026-11-05", "name": "stockanalysis", "observed_at":
-    "2026-11-05T11:24:31.079789-03:00", "observed_date": "2026-11-05", "target_price":
-    306.42, "url": "https://stockanalysis.com/stocks/abbv/forecast/"}, {"as_of_date":
-    "2026-11-05", "name": "yfinance", "observed_at": "2026-11-05T11:24:31.079789-03:00",
-    "observed_date": "2026-11-05", "target_price": 306.42307, "url": "https://finance.yahoo.com/quote/ABBV/"}]},
-    "current_quote": {"as_of_date": "2026-11-04", "currency": "USD", "price": 290.8699951171875,
-    "sources": [{"name": "yfinance", "url": "https://finance.yahoo.com/quote/ABBV/"}]}}'
+    350.0, "low": 237.0, "mean": 317.15, "median": 317.15, "observed_at": "2026-12-02T05:32:52.915086-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T05:32:52.915086-03:00", "observed_date": "2026-12-02", "target_price":
+    317.15, "url": "https://stockanalysis.com/stocks/abbv/forecast/"}, {"as_of_date":
+    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T05:32:52.915086-03:00",
+    "observed_date": "2026-12-02", "target_price": 317.14816, "url": "https://finance.yahoo.com/quote/ABBV/"}]},
+    "current_quote": {"as_of_date": "2026-12-01", "currency": "USD", "price": 284.8299865722656,
+    "sources": [{"as_of_date": "2026-12-01", "name": "yfinance", "url": "https://finance.yahoo.com/quote/ABBV/"}]}}'
   sector: Healthcare
   ticker: ABBV
 research_trigger:
-  discovery_snapshot_hash: c46da527ef57163bd4678876e1d1b4d6cd25228b30ff831d40ae8c1b3c804f2f
+  discovery_snapshot_hash: 80cd544010e4c654fe81650ba2dca24aad10be69a2439c9a2d68dac423d1472b
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: c90237f3f623bf3ead0b546b14655f9d0945cfeb9a0219abfa9bc8e9e4b713a5
+    sha256: 9cdfaed2a637ce6b62dd84c60b5698d26c35bbdf235925e578ef00e3cd152fa5
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   trigger_type: monthly
-  triggered_at: '2026-11-05T11:25:41.648311-03:00'
+  triggered_at: '2026-12-02T05:33:16.346029-03:00'
 resumen_ejecutivo: ''
 risk_flags:
-- Interest coverage ratio 0x está por debajo del umbral de 2.0x.
-- Dilution yoy no disponible; no se puede evaluar contra el umbral del 10%.
-- Net debt/EBITDA 2.03x está por debajo del umbral de 4.0x (riesgo moderado).
-- Share count CAGR no disponible; no se puede comparar con el umbral del 5%.
+- configured_threshold: below 0.5x
+  metric: current_ratio
+  observation: 0.87x al 2026-09-30, reportado por stockanalysis; no cruza el umbral
+    configurado.
+  period_end: '2026-09-30'
+  source:
+    name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/ABBV/statistics/
+- configured_threshold: above 10%
+  metric: dilution_yoy_pct
+  observation: 'No evaluable: no hay historial comparable de acciones diluidas.'
+  period_end: null
+- configured_threshold: below 2.0x
+  metric: interest_coverage
+  observation: 'No evaluable: el campo de cobertura reportado como 0 carece de definición
+    verificable y no se aportan EBIT e intereses validados mediante URL autorizada.'
+  period_end: '2026-09-30'
+  source:
+    name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/ABBV/statistics/
+- configured_threshold: below 12 months, sólo si FCF es negativo
+  metric: negative_fcf_runway_months
+  observation: No aplica al FCF positivo reportado para TTM terminado el 2026-09-30.
+  period_end: '2026-09-30'
+  source:
+    name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/ABBV/statistics/
+- configured_threshold: above 4.0x
+  metric: net_debt_ebitda
+  observation: 'No evaluable conforme a los requisitos de citación: no hay URL en
+    trusted_source_urls para respaldar el cálculo.'
+  period_end: null
+- configured_threshold: above 5%
+  metric: share_count_cagr_3y_pct
+  observation: 'No evaluable: falta historial comparable de acciones y no hay URL
+    autorizada para el ratio.'
+  period_end: null
 scenario_analysis:
-  as_of_date: '2026-11-05'
+  as_of_date: '2026-12-02'
   currency: USD
-  horizon_date: '2027-11-05'
+  horizon_date: '2027-12-02'
   scenarios:
   - falsifiers:
-    - Lanzamiento exitoso de Elahere antes de 2027
-    - Mantenimiento del margen bruto > 72%
+    - Evidencia fechada de recuperación sostenida del FCF y crecimiento por producto
+      invalidaría esos supuestos adversos.
     id: BEAR
     key_assumptions:
-    - Revenue CAGR 3y = 3.0%
-    - FCF conversion cae a 120%
-    - Net debt/EBITDA aumenta a 3.5x
-    rationale: Crecimiento de ingresos por debajo del 3% CAGR, pérdida de cuota de
-      mercado de Skyrizi y retrasos regulatorios reducen márgenes.
+    - El FCF no recupera el nivel reportado en FY 2023.
+    - No se atribuye a los productos crecimiento futuro no documentado.
+    rationale: 'Ancla observada: extremo bajo del rango de objetivos de analistas.
+      Como resultado adverso condicional, es compatible con que la presión histórica
+      sobre el FCF frente a FY 2023 persista y que el crecimiento de productos no
+      compense esa presión; el paquete no acredita una previsión de analistas que
+      vincule esos supuestos con este precio.'
     sources:
-    - as_of_date: '2026-11-05'
-      name: stockanalysis
-      url: https://stockanalysis.com/stocks/abbv/forecast
+    - as_of_date: '2026-12-02'
+      name: stockanalysis, consenso de objetivos
+      url: https://stockanalysis.com/stocks/abbv/forecast/
+    - as_of_date: '2026-09-30'
+      name: stockanalysis, estadísticas financieras
+      url: https://stockanalysis.com/stocks/ABBV/statistics/
     target_price: 237.0
   - falsifiers:
-    - Rechazo regulatorio de Elahere
-    - Aumento significativo de costos de fabricación
+    - Una caída sostenida de ventas o margen bruto frente a los períodos reportados
+      invalidaría los supuestos favorables.
     id: BULL
     key_assumptions:
-    - Revenue CAGR 3y = 9.0%
-    - FCF conversion mejora a 190%
-    - Net debt/EBITDA disminuye a 1.5x
-    rationale: Ingresos crecen >8% CAGR, nuevos productos impulsan margen bruto >75%
-      y la deuda neta se reduce mediante generación de caja.
+    - Se sostienen el crecimiento de ventas y el margen bruto observado en los datos
+      disponibles.
+    - Los productos enumerados mantienen una contribución comercial relevante; no
+      hay datos por producto para validarlo.
+    rationale: 'Ancla observada: extremo alto del rango de objetivos de analistas.
+      Como resultado favorable condicional, es compatible con que el crecimiento de
+      ventas TTM y el margen bruto reportados se sostengan o mejoren; el paquete no
+      aporta previsiones por producto ni una valoración que demuestre que esos supuestos
+      producen este precio.'
     sources:
-    - as_of_date: '2026-11-05'
-      name: stockanalysis
-      url: https://stockanalysis.com/stocks/abbv/forecast
+    - as_of_date: '2026-12-02'
+      name: stockanalysis, consenso de objetivos
+      url: https://stockanalysis.com/stocks/abbv/forecast/
+    - as_of_date: '2026-09-30'
+      name: stockanalysis, estadísticas financieras
+      url: https://stockanalysis.com/stocks/ABBV/statistics/
     target_price: 350.0
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 78
+score_general: 63
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-11-05T11:24:31.079789-03:00'
+  calculado_at: '2026-12-02T05:32:52.915086-03:00'
   fuentes:
-    stockanalysis: 306.42
-    yfinance: 306.42307
-  mediana: 306.42
+    stockanalysis: 317.15
+    yfinance: 317.14816
+  mediana: 317.15
   n_fuentes: 2
-  promedio: 306.42
+  promedio: 317.15
   source_references:
-  - as_of_date: '2026-11-05'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-11-05T11:24:31.079789-03:00'
-    observed_date: '2026-11-05'
-    target_price: 306.42
+    observed_at: '2026-12-02T05:32:52.915086-03:00'
+    observed_date: '2026-12-02'
+    target_price: 317.15
     url: https://stockanalysis.com/stocks/abbv/forecast/
-  - as_of_date: '2026-11-05'
+  - as_of_date: '2026-12-02'
     name: yfinance
-    observed_at: '2026-11-05T11:24:31.079789-03:00'
-    observed_date: '2026-11-05'
-    target_price: 306.42307
+    observed_at: '2026-12-02T05:32:52.915086-03:00'
+    observed_date: '2026-12-02'
+    target_price: 317.14816
     url: https://finance.yahoo.com/quote/ABBV/
   target_high: 350.0
   target_low: 237.0
-tesis_inversion: AbbVie combina un sólido flujo de caja libre con un margen bruto
-  elevado y un crecimiento de ingresos sostenido, mientras que su pipeline de inmunología
-  y oncología ofrece oportunidades de upside, aunque la alta deuda neta y la cobertura
-  de intereses limitada representan riesgos.
+tesis_inversion: AbbVie presenta un negocio biofarmacéutico con productos comercializados
+  en inmunología y oncología, y crecimiento de ventas TTM frente a FY 2025 según la
+  fuente financiera aportada. La evidencia también muestra FCF TTM inferior al FY
+  2023, deuda reportada superior al efectivo e inversiones actuales y ausencia de
+  datos verificables en las URL autorizadas para calcular varios ratios requeridos;
+  por ello, el mecanismo de crecimiento, la reinversión y los retornos incrementales
+  sobre capital no quedan validados.
 ticker: ABBV
 version: '3.0'
