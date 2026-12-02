@@ -5,12 +5,12 @@ assessments:
     engine: BusinessAssessmentEngine
     evidence_ids: []
     findings:
-    - detail: 'Exceptional ROIC: 101.57%'
+    - detail: 'Exceptional ROIC: 93.29%'
       type: POSITIVE
-    - detail: 'Excellent margins: 33.17%'
+    - detail: 'Excellent margins: 33.01%'
       type: POSITIVE
-    generated_at: '2026-10-26T10:37:32.092359-03:00'
-    id: BusinessAssessmentEngine-20261026103732
+    generated_at: '2026-12-02T03:22:09.428374-03:00'
+    id: BusinessAssessmentEngine-20261202032209
     recommendation: FAVORABLE
     risks: []
     score: 72
@@ -25,8 +25,8 @@ assessments:
     - detail: Private family portfolio source is not connected; portfolio fit is not
         assessed
       type: PENDING
-    generated_at: '2026-10-26T10:37:32.092411-03:00'
-    id: PortfolioAssessmentEngine-20261026103732
+    generated_at: '2026-12-02T03:22:09.428444-03:00'
+    id: PortfolioAssessmentEngine-20261202032209
     recommendation: NOT_ASSESSED
     risks:
     - detail: Do not infer capacity, diversification, or position count from missing
@@ -42,12 +42,12 @@ assessments:
     evidence_ids: []
     findings:
     - dimension: business_momentum
-      level: MEDIUM
-      score: 60
+      level: HIGH
+      score: 70
       type: DIMENSION
     - dimension: valuation_gap
       level: MEDIUM
-      score: 60
+      score: 50
       type: DIMENSION
     - dimension: market_expectations
       level: MEDIUM
@@ -55,7 +55,7 @@ assessments:
       type: DIMENSION
     - dimension: catalysts
       level: MEDIUM
-      score: 40
+      score: 45
       type: DIMENSION
     - dimension: technical_confirmation
       level: MEDIUM
@@ -65,11 +65,11 @@ assessments:
       level: MEDIUM
       score: 50
       type: DIMENSION
-    generated_at: '2026-10-26T10:37:32.092400-03:00'
-    id: RecoveryAssessmentEngine-20261026103732
+    generated_at: '2026-12-02T03:22:09.428428-03:00'
+    id: RecoveryAssessmentEngine-20261202032209
     recommendation: MODERATE
     risks: []
-    score: 52
+    score: 54
     status: COMPLETED
     version: '1.0'
   RiskAssessmentEngine:
@@ -78,8 +78,8 @@ assessments:
     engine: RiskAssessmentEngine
     evidence_ids: []
     findings: []
-    generated_at: '2026-10-26T10:37:32.092407-03:00'
-    id: RiskAssessmentEngine-20261026103732
+    generated_at: '2026-12-02T03:22:09.428437-03:00'
+    id: RiskAssessmentEngine-20261202032209
     recommendation: LOW_RISK
     risks: []
     score: 70
@@ -91,20 +91,18 @@ assessments:
     engine: ValuationAssessmentEngine
     evidence_ids: []
     findings: []
-    generated_at: '2026-10-26T10:37:32.092375-03:00'
-    id: ValuationAssessmentEngine-20261026103732
+    generated_at: '2026-12-02T03:22:09.428394-03:00'
+    id: ValuationAssessmentEngine-20261202032209
     recommendation: FAIR
-    risks:
-    - detail: 'Price target below current: -4.4%'
-      type: VALUATION
-    score: 45
+    risks: []
+    score: 50
     status: COMPLETED
     version: '1.1'
-conviction_score: 59
-created_at: '2026-10-26T10:37:32.092480-03:00'
+conviction_score: 60
+created_at: '2026-12-02T03:22:09.428537-03:00'
 financial_data_quality:
   as_of_basis: period_end_date
-  as_of_date: '2026-06-27'
+  as_of_date: '2026-09-26'
   as_of_date_source: stockanalysis.com
   conflicting_core_metrics: []
   core_metric_coverage: 5/5
@@ -113,16 +111,16 @@ financial_data_quality:
   source: stockanalysis.com
   status: good
   unreconciled_core_metrics: []
-generated_at: '2026-10-26T10:37:32.092572-03:00'
+generated_at: '2026-12-02T03:22:09.428690-03:00'
 opportunity_id: OPP-MB-AAPL
 reasoning: 'Rules blocked: RULE-005, RULE-008'
 recommendation: BLOCKED
 rules_details:
   RULE-001: 'Business quality: 72/70'
-  RULE-003: 'Rerating: 52/50'
+  RULE-003: 'Rerating: 54/50'
   RULE-004: 'Risk: 70/50'
-  RULE-005: 'Conviction: 59/65'
-  RULE-008: B/R 0.6:1 ❌ (Bull +17.5% / Bear -30.3%)
+  RULE-005: 'Conviction: 60/65'
+  RULE-008: B/R 0.7:1 ❌ (Bull +21.0% / Bear -28.8%)
   RULE-010: Fuente y fecha de corte verificadas; cobertura 5/5
 rules_failed:
 - RULE-005
@@ -132,6 +130,6 @@ rules_passed:
 - RULE-003
 - RULE-004
 - RULE-010
-scenario_hash: 1371a5829f4f780bff2fe05ce412f447642b549bf98b408f746e1988fe91b85a
+scenario_hash: a43be48681fe7c4ee457e1b2e9d2edcbd9ad8654d906a35dca19abfe2dfae602
 status: BLOCKED
 type: opportunity:transitioned

@@ -1,0 +1,66 @@
+events:
+- data:
+    classification: quality_at_fair_price
+    ddd_empty: false
+    event_evidence: null
+    event_type: re-research-30d
+    hypotheses: 4
+    input_snapshot_sha256: cca319a7fb1b187adb983a7e551b5d62cfbec6325b7643018e60d139bcceae87
+    opp_id: OPP-20261023-002
+    original_status: UNDER_RESEARCH
+    score: 85
+    strategy_version: positive_fundamentals_v1
+    ticker: AAPL
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-02T03:18:25.241752'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MB-AAPL
+    ticker: AAPL
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2026-12-02T03:18:45.495214'
+- data:
+    classification: Investigación requerida
+    ddd_empty: false
+    event_evidence: null
+    event_type: re-research-30d
+    hypotheses: 4
+    input_snapshot_sha256: 1c4e2819659aec04cec2098d50d8def7ed849b874bb0b39c413ccf6ca7672355
+    opp_id: OPP-MB-AAPL
+    original_status: UNDER_RESEARCH
+    score: 60
+    strategy_version: '1.5'
+    ticker: AAPL
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-02T03:20:06.280810'
+- data:
+    classification: quality_at_fair_price
+    ddd_empty: false
+    event_evidence: null
+    event_type: re-research-30d
+    hypotheses: 4
+    input_snapshot_sha256: 938c74f37494af54999b7dbefcef6c83bda2dfb68cc165f4db1736e1071129eb
+    opp_id: OPP-20261023-001
+    original_status: UNDER_RESEARCH
+    score: 66
+    strategy_version: positive_fundamentals_v1
+    ticker: ABBV
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-02T03:22:07.995733'
+- data:
+    from: 70
+    opp_id: OPP-20261022-001
+    ticker: ASML
+    to: 100
+  event_type: conviction:recalibrated
+  source: monthly_reassessment_worker
+  timestamp: '2026-12-02T03:22:10.826088'

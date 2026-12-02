@@ -1,6 +1,6 @@
 # IDOS DDD Research Digest
 
-_Generado: 2026-12-01 18:21 AR _
+_Generado: 2026-12-02 03:22 AR _
 
 ## Resumen
 
@@ -12,34 +12,34 @@ _Generado: 2026-12-01 18:21 AR _
 
 ### STEP 2 - Research (DDD + AOIF + Hypothesis)
 
-- ✅ **HON** (OPP-MULTIBAGGERS-HON-0001): score=72.82, class=?
-- ✅ **KMB** (OPP-MULTIBAGGERS-KMB-0001): score=68.16, class=?
-- ✅ **ORLY** (OPP-MULTIBAGGERS-ORLY-0001): score=58, class=?
+- ✅ **AAPL** (OPP-20261023-002): score=85, class=?
+- ✅ **AAPL** (OPP-MB-AAPL): score=60, class=?
+- ✅ **ABBV** (OPP-20261023-001): score=66, class=?
 
 ### STEP 3-7 - Assessment Pipeline
 
-- ⚠️ **HON**
-  - Opp: [OPP-MULTIBAGGERS-HON-0001]
-  - Conviction: 57/100 | Rec: BLOCKED
-  - Scores: Business: 67 | Valuation: 50 | Recovery: 53 | Risk: 60 | Portfolio: 50
+- ⚠️ **AAPL**
+  - Opp: [OPP-20261023-002]
+  - Conviction: 61/100 | Rec: BLOCKED
+  - Scores: Business: 72 | Valuation: 50 | Recovery: 59 | Risk: 70 | Portfolio: 50
+  - Rules BLOCKED:
+    - 🚫 RULE-005: Conviction: 61/65
+    - 🚫 RULE-008: B/R 2.1:1 ❌ (Bull +31.0% / Bear -14.6%)
+- ⚠️ **AAPL**
+  - Opp: [OPP-MB-AAPL]
+  - Conviction: 60/100 | Rec: BLOCKED
+  - Scores: Business: 72 | Valuation: 50 | Recovery: 54 | Risk: 70 | Portfolio: 50
+  - Rules BLOCKED:
+    - 🚫 RULE-005: Conviction: 60/65
+    - 🚫 RULE-008: B/R 0.7:1 ❌ (Bull +21.0% / Bear -28.8%)
+- ⚠️ **ABBV**
+  - Opp: [OPP-20261023-001]
+  - Conviction: 60/100 | Rec: BLOCKED
+  - Scores: Business: 67 | Valuation: 50 | Recovery: 62 | Risk: 70 | Portfolio: 50
   - Rules BLOCKED:
     - 🚫 RULE-001: Business quality: 67/70
-    - 🚫 RULE-005: Conviction: 57/65
-    - 🚫 RULE-008: B/R 1.2:1 ❌ (Bull +24.0% / Bear -20.5%)
-- ⚠️ **KMB**
-  - Opp: [OPP-MULTIBAGGERS-KMB-0001]
-  - Conviction: 58/100 | Rec: BLOCKED
-  - Scores: Business: 64 | Valuation: 50 | Recovery: 52 | Risk: 70 | Portfolio: 50
-  - Rules BLOCKED:
-    - 🚫 RULE-001: Business quality: 64/70
-    - 🚫 RULE-005: Conviction: 58/65
-- ⚠️ **ORLY**
-  - Opp: [OPP-MULTIBAGGERS-ORLY-0001]
-  - Conviction: 58/100 | Rec: BLOCKED
-  - Scores: Business: 64 | Valuation: 50 | Recovery: 52 | Risk: 70 | Portfolio: 50
-  - Rules BLOCKED:
-    - 🚫 RULE-001: Business quality: 64/70
-    - 🚫 RULE-005: Conviction: 58/65
+    - 🚫 RULE-005: Conviction: 60/65
+    - 🚫 RULE-008: B/R 1.4:1 ❌ (Bull +22.9% / Bear -16.8%)
 
 ---
 

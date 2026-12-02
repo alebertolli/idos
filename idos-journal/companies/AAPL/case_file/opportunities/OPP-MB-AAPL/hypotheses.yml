@@ -1,18 +1,21 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Ventas totales del headset menores a 4 millones de unidades en el mismo
-      periodo.
+  - condition: Los ingresos acumulados de los últimos doce meses crecen menos del
+      3% interanual en la fecha objetivo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Retraso del lanzamiento del producto más allá del Q2 2027.
+  - condition: Los ingresos acumulados de los últimos doce meses disminuyen interanualmente
+      en dos trimestres reportados consecutivos antes de la fecha objetivo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Ventas totales del headset menores a 4 millones de unidades en el mismo periodo.
-  - Retraso del lanzamiento del producto más allá del Q2 2027.
+  - Los ingresos acumulados de los últimos doce meses crecen menos del 3% interanual
+    en la fecha objetivo.
+  - Los ingresos acumulados de los últimos doce meses disminuyen interanualmente en
+    dos trimestres reportados consecutivos antes de la fecha objetivo.
   horizon: medio
   id: H1-OPP-MB-AAPL
   opportunity_id: OPP-MB-AAPL
@@ -20,137 +23,161 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2027-12-31'
-    expected: 5.0
+    expected: 3.0
     met: null
-    metric: unidades vendidas
-    prediction: Las ventas acumuladas del headset superarán los 5 millones de unidades
-      dentro de los 12 meses posteriores a su lanzamiento.
-    unit: millones
+    metric: Crecimiento interanual de ingresos acumulados de los últimos doce meses
+    prediction: En los cuatro trimestres fiscales consecutivos reportados hasta el
+      2027-12-31, los ingresos acumulados de los últimos doce meses serán al menos
+      un 3% superiores a los de los doce meses comparables anteriores.
+    unit: porcentaje mínimo
   priority: critical
   probability: 0.5
-  rationale: Apple ha invertido fuertemente en AR/VR, cuenta con una cadena de suministro
-    preparada y ha anunciado una fecha de lanzamiento para Q4 2027; la tendencia de
-    adopción de dispositivos premium sugiere una rápida aceptación.
-  review_trigger: Si Apple anuncia la cancelación del headset antes del 2027-06-30.
+  rationale: El contexto disponible indica crecimiento reciente de ingresos, pero
+    no aporta datos suficientes para determinar su composición ni durabilidad. La
+    hipótesis plantea que esa tendencia continuará, sin asumir que un producto o mercado
+    específico será el motor.
+  review_trigger: Dejar de creerla si Apple reporta dos trimestres consecutivos de
+    descenso interanual de ingresos antes del 2027-12-31.
   secondary_hypotheses: []
-  statement: Apple lanzará un headset de realidad mixta que alcanzará al menos 5 millones
-    de unidades vendidas en su primer año comercial.
+  statement: Durante los próximos cuatro trimestres reportados, Apple mantendrá crecimiento
+    positivo de ingresos, impulsado por la demanda de dispositivos y servicios.
   status: ACTIVE
   ticker: AAPL
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: EPS diluido reportado inferior a 6.80 USD (consenso estimado).
+  - condition: El flujo de caja libre de los doce meses terminados el 2027-09-30 cae
+      frente al período comparable anterior.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Revisión a la baja de la guía de EPS antes del cierre del ejercicio.
+  - condition: El margen de flujo de caja libre cae más de 1 punto porcentual interanual,
+      aunque el flujo de caja libre absoluto aumente.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - EPS diluido reportado inferior a 6.80 USD (consenso estimado).
-  - Revisión a la baja de la guía de EPS antes del cierre del ejercicio.
+  - El flujo de caja libre de los doce meses terminados el 2027-09-30 cae frente al
+    período comparable anterior.
+  - El margen de flujo de caja libre cae más de 1 punto porcentual interanual, aunque
+    el flujo de caja libre absoluto aumente.
   horizon: medio
   id: H2-OPP-MB-AAPL
   opportunity_id: OPP-MB-AAPL
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-10-30'
-    expected: 7.5
+    deadline: '2027-09-30'
+    expected: 3.0
     met: null
-    metric: EPS
-    prediction: El EPS diluido reportado será igual o superior a 7.50 USD.
-    unit: USD
-  priority: important
+    metric: Crecimiento interanual del flujo de caja libre acumulado de doce meses
+    prediction: Para los doce meses terminados el 2027-09-30, el flujo de caja libre
+      será al menos un 3% mayor que en los doce meses comparables anteriores y su
+      margen sobre ingresos no habrá caído más de 1 punto porcentual.
+    unit: porcentaje mínimo
+  priority: critical
   probability: 0.5
-  rationale: El impulso de servicios y la posible contribución de AR/VR aumentarán
-    los márgenes operativos; además, Apple ha mejorado su eficiencia fiscal y de capital.
-  review_trigger: Si Apple reduce su guía de EPS en el reporte preliminar Q3 2027.
-  secondary_hypotheses: []
-  statement: El EPS diluido de Apple para el ejercicio fiscal 2027 superará en al
-    menos un 10 % al consenso de analistas.
+  rationale: El contexto señala crecimiento reciente del flujo de caja libre, pero
+    no permite evaluar márgenes, conversión de beneficios en caja ni necesidades de
+    inversión. La hipótesis es que el crecimiento de ingresos no se conseguirá a costa
+    de una menor generación relativa de caja.
+  review_trigger: Dejar de creerla si un informe financiero publicado antes del 2027-09-30
+    muestra una caída interanual del flujo de caja libre acumulado de doce meses.
+  secondary_hypotheses:
+  - H1-OPP-MB-AAPL
+  statement: El flujo de caja libre de Apple crecerá, como mínimo, en línea con sus
+    ingresos durante el horizonte de predicción.
   status: ACTIVE
   ticker: AAPL
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: P/S superior a 7.5 en la fecha objetivo.
+  - condition: Los ingresos de Servicios del ejercicio fiscal 2027 crecen menos del
+      5% interanual.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El market cap supera los 3.5 billones USD mientras las ventas anuales
-      son menores a 500 billones USD.
+  - condition: Apple deja de presentar datos segmentados comparables y no permite
+      verificar el crecimiento mediante sus informes financieros.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - P/S superior a 7.5 en la fecha objetivo.
-  - El market cap supera los 3.5 billones USD mientras las ventas anuales son menores
-    a 500 billones USD.
-  horizon: largo
+  - Los ingresos de Servicios del ejercicio fiscal 2027 crecen menos del 5% interanual.
+  - Apple deja de presentar datos segmentados comparables y no permite verificar el
+    crecimiento mediante sus informes financieros.
+  horizon: medio
   id: H3-OPP-MB-AAPL
   opportunity_id: OPP-MB-AAPL
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-06-30'
-    expected: 7.0
+    deadline: '2027-12-31'
+    expected: 5.0
     met: null
-    metric: P/S
-    prediction: El P/S será ≤ 7.0.
-    unit: ratio
+    metric: Crecimiento interanual de ingresos del segmento de Servicios
+    prediction: En el ejercicio fiscal terminado en 2027, los ingresos del segmento
+      de Servicios aumentarán al menos un 5% frente al ejercicio fiscal 2026.
+    unit: porcentaje mínimo
   priority: important
   probability: 0.5
-  rationale: El precio de la acción ha superado el promedio histórico del sector mientras
-    que el crecimiento de ventas se estabiliza; una mayor presión de tasas de interés
-    y la rotación de fondos hacia valoraciones más razonables impulsarán la corrección.
-  review_trigger: Si el precio de la acción se mantiene por encima de 210 USD durante
-    tres meses consecutivos después del 2028-04-01 sin cambios en ventas.
-  secondary_hypotheses: []
-  statement: El múltiplo precio/ventas (P/S) de Apple caerá por debajo de 7.0 para
-    mediados de 2028, reflejando una corrección de valoración tras la sobrevaloración
-    actual.
+  rationale: Apple ofrece servicios y soporte en la nube, lo que proporciona una fuente
+    de ingresos distinta de la venta de dispositivos. Sin datos aportados sobre su
+    crecimiento o peso, la hipótesis comprueba si ese segmento mantiene una expansión
+    material.
+  review_trigger: Dejar de creerla cuando Apple publique los resultados del ejercicio
+    fiscal 2027 si el crecimiento interanual de Servicios es inferior al 5%; si no
+    ofrece datos comparables, considerar la hipótesis no verificable.
+  secondary_hypotheses:
+  - H1-OPP-MB-AAPL
+  statement: Los servicios de Apple contribuirán a sostener el crecimiento de ingresos,
+    aunque no se presupone que compensen una eventual debilidad de dispositivos.
   status: ACTIVE
   ticker: AAPL
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: Crecimiento interanual de Servicios inferior al 8 %.
+  - condition: El rendimiento total de AAPL iguala o supera al del Nasdaq-100 durante
+      el período.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Churn de suscripciones superior al 5 % en el Q3 2027.
+  - condition: AAPL queda por debajo del Nasdaq-100 por menos de 5 puntos porcentuales
+      durante el período.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Crecimiento interanual de Servicios inferior al 8 %.
-  - Churn de suscripciones superior al 5 % en el Q3 2027.
+  - El rendimiento total de AAPL iguala o supera al del Nasdaq-100 durante el período.
+  - AAPL queda por debajo del Nasdaq-100 por menos de 5 puntos porcentuales durante
+    el período.
   horizon: medio
   id: H4-OPP-MB-AAPL
   opportunity_id: OPP-MB-AAPL
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-10-30'
-    expected: 12.0
+    deadline: '2027-12-02'
+    expected: -5.0
     met: null
-    metric: crecimiento interanual
-    prediction: Los ingresos por Servicios alcanzarán o superarán los 85 billones
-      USD.
-    unit: '%'
+    metric: Rendimiento total de AAPL menos rendimiento total del Nasdaq-100
+    prediction: Entre el cierre del 2026-12-02 y el cierre del 2027-12-02, el rendimiento
+      total de AAPL, incluidos dividendos, quedará al menos 5 puntos porcentuales
+      por debajo del rendimiento total del Nasdaq-100.
+    unit: puntos porcentuales como máximo
   priority: important
   probability: 0.5
-  rationale: Apple está expandiendo su ecosistema de suscripciones (Apple TV+, Fitness+,
-    iCloud) y ha lanzado nuevas funcionalidades de pago y contenido exclusivo, lo
-    que impulsa la retención y el ARPU.
-  review_trigger: Si Apple anuncia una reducción significativa de la base de suscriptores
-    en su reporte Q3 2027.
-  secondary_hypotheses: []
-  statement: Los ingresos por Servicios de Apple crecerán al menos un 12 % interanual
-    en el ejercicio fiscal 2027.
+  rationale: El contexto indica que el precio está por encima del objetivo medio reportado,
+    pero no aporta precios, objetivos, metodología ni magnitudes con las que determinar
+    si existe sobrevaloración. Por ello, se plantea una hipótesis relativa y verificable
+    de rendimiento, no una conclusión sobre el valor intrínseco.
+  review_trigger: Dejar de creerla el 2027-12-02 si AAPL no ha quedado al menos 5
+    puntos porcentuales por debajo del Nasdaq-100 en rendimiento total.
+  secondary_hypotheses:
+  - H1-OPP-MB-AAPL
+  - H2-OPP-MB-AAPL
+  statement: A doce meses, AAPL tendrá un rendimiento total inferior al del Nasdaq-100,
+    coherente con el riesgo de que las expectativas implícitas en el precio sean exigentes.
   status: ACTIVE
   ticker: AAPL
   version: 1
