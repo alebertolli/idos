@@ -1,73 +1,124 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento orgánico acumulado de Label Materials en esos cuatro
-      trimestres es inferior al 3%.
+  - condition: El crecimiento orgánico acumulado de ventas de los cuatro trimestres
+      comparables es inferior a 2,0%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El crecimiento reportado depende de adquisiciones o de divisas y las
-      ventas orgánicas comparables no alcanzan el umbral previsto.
+  - condition: Dos o más trimestres consecutivos registran contracción orgánica interanual.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El crecimiento orgánico acumulado de Label Materials en esos cuatro trimestres
-    es inferior al 3%.
-  - El crecimiento reportado depende de adquisiciones o de divisas y las ventas orgánicas
-    comparables no alcanzan el umbral previsto.
+  - El crecimiento orgánico acumulado de ventas de los cuatro trimestres comparables
+    es inferior a 2,0%.
+  - Dos o más trimestres consecutivos registran contracción orgánica interanual.
   horizon: medio
   id: H1-OPP-20261023-020
   opportunity_id: OPP-20261023-020
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-19'
-    expected: 3.0
+    deadline: '2027-12-02'
+    expected: 2.0
     met: null
-    metric: Crecimiento orgánico acumulado de ventas de Label Materials
-    prediction: En los cuatro trimestres que terminan el 2027-09-30, las ventas orgánicas
-      de Label Materials crecerán al menos un 3% interanual en conjunto, excluidos
-      los efectos de divisas y adquisiciones, según los resultados publicados hasta
-      el 2027-11-19.
-    unit: porcentaje interanual mínimo en cuatro trimestres
+    metric: Crecimiento orgánico acumulado de ventas en cuatro trimestres
+    prediction: En los cuatro trimestres consecutivos más recientes disponibles al
+      2027-12-02, el crecimiento orgánico acumulado de ventas será de al menos 2,0%
+      frente al período comparable, excluyendo efectos de divisas y adquisiciones
+      cuando la compañía los reporte.
+    unit: '% mínimo interanual'
   priority: critical
   probability: 0.5
-  rationale: La integración de etiquetas y soluciones de identificación en los procesos
-    de clientes puede favorecer continuidad de compra cuando se requieren consistencia
-    y desempeño técnico. Sin embargo, el contexto disponible no aporta cifras recientes
-    que demuestren que esa ventaja ya se traduce en crecimiento; la hipótesis debe
-    validarse con ventas orgánicas reportadas por la empresa.
-  review_trigger: Dejar de creerla si los resultados disponibles al 2027-11-19 muestran
-    crecimiento orgánico acumulado inferior al 3%, o antes si dos trimestres consecutivos
-    reportan contracción orgánica en Label Materials.
+  rationale: La integración de etiquetas y materiales en cadenas de suministro puede
+    sostener ventas recurrentes, incluso si la adopción de identificación digital
+    avanza gradualmente. Sin datos suficientes para confirmar una aceleración, la
+    hipótesis exige crecimiento moderado y verificable, no una expansión extraordinaria.
+  review_trigger: Dejar de creerla si los resultados publicados hasta el 2027-12-02
+    muestran crecimiento orgánico acumulado inferior a 2,0%, o antes si dos informes
+    trimestrales consecutivos confirman contracción orgánica.
   secondary_hypotheses: []
-  statement: La demanda de materiales especializados y soluciones de identificación
-    integradas permitirá a AVY mantener crecimiento orgánico en Label Materials durante
-    los próximos cuatro trimestres, sin depender principalmente de adquisiciones o
-    divisas.
+  statement: AVY mantendrá crecimiento orgánico positivo durante los próximos cuatro
+    trimestres, apoyada por la demanda recurrente de materiales especializados y soluciones
+    de identificación.
   status: ACTIVE
   ticker: AVY
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La conversión de flujo de caja libre a beneficio neto ajustado del
-      ejercicio fiscal 2027 es inferior al 80%.
+  - condition: El margen operativo ajustado acumulado de cuatro trimestres cae más
+      de 0,3 puntos porcentuales frente al período comparable anterior.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La empresa no publica datos suficientes para calcular ambas métricas
-      de forma comparable.
+  - condition: La compañía atribuye una caída persistente del margen a costos o precios
+      que no logra compensar mediante productividad, mezcla o ajustes de precio.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La conversión de flujo de caja libre a beneficio neto ajustado del ejercicio fiscal
-    2027 es inferior al 80%.
-  - La empresa no publica datos suficientes para calcular ambas métricas de forma
-    comparable.
+  - El margen operativo ajustado acumulado de cuatro trimestres cae más de 0,3 puntos
+    porcentuales frente al período comparable anterior.
+  - La compañía atribuye una caída persistente del margen a costos o precios que no
+    logra compensar mediante productividad, mezcla o ajustes de precio.
   horizon: medio
   id: H2-OPP-20261023-020
+  opportunity_id: OPP-20261023-020
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-02'
+    expected: 0.0
+    met: null
+    metric: Variación del margen operativo ajustado acumulado de cuatro trimestres
+    prediction: El margen operativo ajustado de los cuatro trimestres consecutivos
+      más recientes disponibles al 2027-12-02 será, como mínimo, igual al del período
+      comparable de cuatro trimestres anterior.
+    unit: puntos porcentuales o más frente al período comparable
+  priority: critical
+  probability: 0.5
+  rationale: La cartera de materiales especializados y la integración en procesos
+    de clientes podrían respaldar precios y mezcla de productos. La hipótesis es falsable
+    porque esos beneficios deben reflejarse en un margen operativo ajustado que no
+    se deteriore de forma material; no se presume que la compañía pueda compensar
+    cualquier presión de costos.
+  review_trigger: Dejar de creerla si la comparación acumulada a cuatro trimestres
+    publicada hasta el 2027-12-02 muestra una reducción superior a 0,3 puntos porcentuales,
+    o si dos trimestres consecutivos evidencian deterioro interanual del margen ajustado.
+  secondary_hypotheses:
+  - H1-OPP-20261023-020
+  statement: AVY protegerá sus márgenes operativos ajustados pese a la exposición
+    a costos de insumos, competencia y variaciones de demanda.
+  status: ACTIVE
+  ticker: AVY
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El flujo de caja libre del ejercicio fiscal 2027 representa menos del
+      80% del beneficio neto ajustado de ese ejercicio.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La deuda neta sobre EBITDA ajustado aumenta más de 0,25 veces frente
+      al cierre del ejercicio fiscal 2026.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La compañía financia retornos de capital mediante un aumento sustancial
+      de deuda mientras cae la generación de caja operativa.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El flujo de caja libre del ejercicio fiscal 2027 representa menos del 80% del
+    beneficio neto ajustado de ese ejercicio.
+  - La deuda neta sobre EBITDA ajustado aumenta más de 0,25 veces frente al cierre
+    del ejercicio fiscal 2026.
+  - La compañía financia retornos de capital mediante un aumento sustancial de deuda
+    mientras cae la generación de caja operativa.
+  horizon: medio
+  id: H3-OPP-20261023-020
   opportunity_id: OPP-20261023-020
   parent_id: ''
   predictions:
@@ -75,76 +126,85 @@ hypotheses:
     deadline: '2028-03-31'
     expected: 80.0
     met: null
-    metric: Flujo de caja libre dividido por beneficio neto ajustado
-    prediction: Para el ejercicio fiscal 2027, el flujo de caja libre será al menos
-      el 80% del beneficio neto ajustado; el resultado será verificable cuando AVY
-      publique sus resultados anuales, previsiblemente no más tarde del 2028-03-31.
-    unit: porcentaje mínimo en el ejercicio fiscal 2027
-  priority: critical
+    metric: Flujo de caja libre como proporción del beneficio neto ajustado
+    prediction: En el ejercicio fiscal que termine en 2027, el flujo de caja libre
+      será al menos el 80% del beneficio neto ajustado del mismo período y la deuda
+      neta sobre EBITDA ajustado no aumentará más de 0,25 veces frente al cierre del
+      ejercicio fiscal 2026.
+    unit: '% mínimo en el ejercicio fiscal 2027'
+  priority: important
   probability: 0.5
-  rationale: La tesis depende de que la integración operativa y la demanda resiliente
-    produzcan beneficios y caja, no solo ingresos. La información proporcionada no
-    incluye resultados de caja ni datos de balance que confirmen esa conversión, por
-    lo que la prueba debe basarse en flujo de caja libre y beneficio neto ajustado
-    reportados.
-  review_trigger: Dejar de creerla cuando se publiquen los resultados del ejercicio
-    fiscal 2027 si la conversión es inferior al 80%; si los resultados no están disponibles
-    el 2028-03-31, suspender la conclusión hasta su publicación.
+  rationale: La conversión de beneficios en flujo de caja libre permite financiar
+    inversión, dividendos y otras asignaciones de capital, y sirve como prueba financiera
+    de la calidad del crecimiento. La tesis no presupone una reducción concreta de
+    deuda, sino que exige conversión de caja y estabilidad del apalancamiento.
+  review_trigger: Dejar de creerla cuando se publiquen los resultados anuales del
+    ejercicio fiscal 2027 si no se cumplen ambos umbrales de conversión de caja y
+    apalancamiento, o antes si una actualización formal de la compañía anticipa que
+    no se alcanzarán.
   secondary_hypotheses:
   - H1-OPP-20261023-020
-  statement: El crecimiento del negocio de AVY se convertirá en caja libre con una
-    conversión suficiente para respaldar la deuda y una asignación de capital prudente.
+  - H2-OPP-20261023-020
+  statement: La generación de caja de AVY será suficiente para respaldar sus inversiones
+    y retornos de capital sin deteriorar materialmente el balance.
   status: ACTIVE
   ticker: AVY
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de AVY menos la del S&P 500 es inferior a 5 puntos
-      porcentuales en el periodo definido.
+  - condition: Si H1 y H2 se cumplen, AVY no supera al S&P 500 por al menos 5 puntos
+      porcentuales en rendimiento total durante el período.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La acción supera al índice únicamente por cambios de precio no ajustados
-      por dividendos y la rentabilidad total no alcanza el umbral.
+  - condition: AVY queda rezagada frente al S&P 500 en 5 puntos porcentuales o más,
+      aun cuando se cumplan las condiciones operativas.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La comparación no puede calcularse de forma consistente por cambios
+      metodológicos o falta de datos de precios y dividendos.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de AVY menos la del S&P 500 es inferior a 5 puntos porcentuales
-    en el periodo definido.
-  - La acción supera al índice únicamente por cambios de precio no ajustados por dividendos
-    y la rentabilidad total no alcanza el umbral.
+  - Si H1 y H2 se cumplen, AVY no supera al S&P 500 por al menos 5 puntos porcentuales
+    en rendimiento total durante el período.
+  - AVY queda rezagada frente al S&P 500 en 5 puntos porcentuales o más, aun cuando
+    se cumplan las condiciones operativas.
+  - La comparación no puede calcularse de forma consistente por cambios metodológicos
+    o falta de datos de precios y dividendos.
   horizon: medio
-  id: H3-OPP-20261023-020
+  id: H4-OPP-20261023-020
   opportunity_id: OPP-20261023-020
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-19'
+    deadline: '2027-12-02'
     expected: 5.0
     met: null
-    metric: Rentabilidad total de AVY menos rentabilidad total del S&P 500
-    prediction: Desde el cierre del 2026-11-19 hasta el cierre del 2027-11-19, la
-      rentabilidad total de AVY, incluidos dividendos, superará en al menos 5 puntos
-      porcentuales la rentabilidad total del S&P 500.
-    unit: puntos porcentuales mínimos entre 2026-11-19 y 2027-11-19
+    metric: Rendimiento total relativo de AVY frente al S&P 500
+    prediction: Entre el 2026-12-02 y el 2027-12-02, el rendimiento total de AVY,
+      incluidos dividendos, superará en al menos 5 puntos porcentuales el rendimiento
+      total del S&P 500, siempre que H1 y H2 se cumplan al cierre del período.
+    unit: puntos porcentuales o más
   priority: important
   probability: 0.5
-  rationale: La cotización indicada está por debajo de la media del consenso aportado,
-    pero cerca del extremo bajo de ese rango; esa diferencia no prueba que el mercado
-    esté infravalorando la empresa. La hipótesis de mercado es que resultados operativos
-    verificables reduzcan la incertidumbre y favorezcan una rentabilidad relativa
-    positiva, no que exista una brecha de valoración ya confirmada.
-  review_trigger: Dejar de creerla el 2027-11-19 si la rentabilidad total relativa
-    acumulada es inferior a 5 puntos porcentuales, o antes si se abandona explícitamente
-    la previsión por una revisión material de las perspectivas del negocio.
+  rationale: La cotización observada dentro del rango de objetivos de analistas y
+    la ausencia de una valoración intrínseca independiente no justifican asumir una
+    infravaloración. Una mejora relativa requiere que el mercado observe resultados
+    operativos verificables, mientras que la monetización lenta de la identificación
+    digital y las presiones de costos podrían limitar el rendimiento.
+  review_trigger: Dejar de creerla el 2027-12-02 si se cumplen H1 y H2 pero la ventaja
+    de rendimiento total frente al S&P 500 es inferior a 5 puntos porcentuales; retirarla
+    antes si la empresa reporta resultados que invalidan H1 o H2.
   secondary_hypotheses:
   - H1-OPP-20261023-020
   - H2-OPP-20261023-020
-  statement: Si AVY convierte la resiliencia operativa en crecimiento orgánico, la
-    acción ofrecerá una rentabilidad total superior a la del mercado amplio durante
-    los siguientes doce meses, aunque la evidencia disponible no demuestra actualmente
-    una infravaloración.
+  statement: La acción tendrá un desempeño relativo moderadamente favorable solo si
+    la ejecución operativa confirma crecimiento y estabilidad de márgenes; sin esa
+    confirmación, el potencial de digitalización no bastará para sostener una revalorización
+    relativa.
   status: ACTIVE
   ticker: AVY
   version: 1

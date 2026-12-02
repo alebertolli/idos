@@ -1,212 +1,174 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento interanual de las ventas netas acumuladas de los cuatro
-      trimestres es inferior a 4%.
+  - condition: Los ingresos acumulados de los cuatro trimestres reportados crecen
+      menos de 5% interanual.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El crecimiento interanual del inventario al cierre supera en más de
-      5 puntos porcentuales el crecimiento de ventas acumuladas.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La empresa informa una reducción de ventas atribuible a menor demanda
-      que no se compensa con crecimiento en otros canales o marcas.
+  - condition: El margen operativo acumulado de esos cuatro trimestres es inferior
+      a 10%.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El crecimiento interanual de las ventas netas acumuladas de los cuatro trimestres
-    es inferior a 4%.
-  - El crecimiento interanual del inventario al cierre supera en más de 5 puntos porcentuales
-    el crecimiento de ventas acumuladas.
-  - La empresa informa una reducción de ventas atribuible a menor demanda que no se
-    compensa con crecimiento en otros canales o marcas.
+  - Los ingresos acumulados de los cuatro trimestres reportados crecen menos de 5%
+    interanual.
+  - El margen operativo acumulado de esos cuatro trimestres es inferior a 10%.
   horizon: medio
   id: H1-OPP-MB-ANF
   opportunity_id: OPP-MB-ANF
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-21'
-    expected: 4.0
+    deadline: '2027-12-02'
+    expected: 5.0
     met: null
-    metric: Crecimiento interanual de ventas netas acumuladas en cuatro trimestres
-    prediction: En los cuatro trimestres consecutivos más recientes informados hasta
-      el 2027-11-21, las ventas netas acumuladas crecerán al menos 4% frente a los
-      mismos cuatro trimestres del año anterior, y el inventario al cierre no crecerá
-      más de 5 puntos porcentuales por encima de las ventas acumuladas comparables.
-    unit: porcentaje mínimo
-  priority: critical
+    metric: Crecimiento interanual de ingresos acumulados de los cuatro trimestres
+      más recientes
+    prediction: En los cuatro trimestres reportados más recientes disponibles al 2027-12-02,
+      los ingresos acumulados crecerán al menos 5% interanual y el margen operativo
+      acumulado será de al menos 10%.
+    unit: '%'
+  priority: important
   probability: 0.5
-  rationale: La combinación de marcas y canales ofrece varias vías para captar demanda
-    y distribuir productos. Sin embargo, la evidencia disponible no demuestra penetración
-    de mercado ni durabilidad de la demanda; por eso, la hipótesis exige crecimiento
-    interanual y disciplina de inventario observables.
-  review_trigger: Dejar de creerla si, en la fecha objetivo, se cumple cualquiera
-    de los dos primeros criterios de falsación, o antes si ANF comunica una reducción
-    estructural de su orientación de ventas por debilidad de demanda.
+  rationale: La tesis parte de un margen robusto. Si la demanda de sus marcas y la
+    disciplina de costos se mantienen, la empresa debería poder sostener crecimiento
+    de ingresos sin sacrificar la rentabilidad operativa.
+  review_trigger: Dejar de creerla si una presentación trimestral publicada antes
+    del 2027-12-02 muestra una caída interanual de ingresos y un margen operativo
+    inferior a 10% en los últimos doce meses.
   secondary_hypotheses: []
-  statement: La cartera de marcas y los canales físico y digital permitirán a ANF
-    sostener crecimiento de ventas sin depender de una expansión puntual de inventario.
+  statement: Abercrombie & Fitch mantendrá crecimiento de ventas y rentabilidad operativa
+    positiva durante los próximos cuatro trimestres reportados.
   status: ACTIVE
   ticker: ANF
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El FCF acumulado de los cuatro trimestres es cero o negativo.
+  - condition: La razón flujo de caja libre/ingreso neto acumulada es inferior a 1,10.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El margen de FCF acumulado es inferior a 4%.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El FCF positivo depende de una reducción de capital circulante que
-      la empresa identifique como no recurrente, y excluyéndola el margen resulta
-      inferior a 4%.
+  - condition: El flujo de caja libre acumulado es igual o inferior al ingreso neto
+      acumulado.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El FCF acumulado de los cuatro trimestres es cero o negativo.
-  - El margen de FCF acumulado es inferior a 4%.
-  - El FCF positivo depende de una reducción de capital circulante que la empresa
-    identifique como no recurrente, y excluyéndola el margen resulta inferior a 4%.
+  - La razón flujo de caja libre/ingreso neto acumulada es inferior a 1,10.
+  - El flujo de caja libre acumulado es igual o inferior al ingreso neto acumulado.
   horizon: medio
   id: H2-OPP-MB-ANF
   opportunity_id: OPP-MB-ANF
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-21'
-    expected: 4.0
+    deadline: '2027-12-02'
+    expected: 1.1
     met: null
-    metric: Margen de FCF sobre ventas netas, acumulado en cuatro trimestres
-    prediction: Para los cuatro trimestres consecutivos más recientes informados hasta
-      el 2027-11-21, el FCF acumulado será positivo y representará al menos 4% de
-      las ventas netas acumuladas del mismo periodo.
-    unit: porcentaje mínimo
+    metric: Razón de flujo de caja libre a ingreso neto en los últimos doce meses
+    prediction: Para los cuatro trimestres reportados más recientes disponibles al
+      2027-12-02, el flujo de caja libre acumulado será al menos 10% superior al ingreso
+      neto acumulado, es decir, una razón flujo de caja libre/ingreso neto de al menos
+      1,10.
+    unit: veces
   priority: critical
   probability: 0.5
-  rationale: El FCF positivo y el margen bruto TTM de 63,68% observados al 2026-08-01
-    son un punto de partida favorable, pero no prueban que la conversión de beneficios
-    en caja sea sostenible. La inversión operativa, el capital circulante y la exposición
-    cíclica pueden reducirla.
-  review_trigger: Dejar de creerla si el siguiente informe disponible tras el 2027-11-21
-    confirma FCF acumulado no positivo o margen de FCF inferior a 4%, o antes si ANF
-    retira su orientación de generación de caja por deterioro operativo.
+  rationale: La tesis señala que el flujo de caja libre es superior al ingreso. La
+    conversión de beneficios en caja, si persiste, ofrece respaldo financiero; sin
+    embargo, debe comprobarse frente a cambios en capital de trabajo y gasto de capital.
+  review_trigger: Dejar de creerla si un informe trimestral publicado antes del 2027-12-02
+    reduce la razón acumulada de los últimos doce meses por debajo de 1,00.
   secondary_hypotheses:
   - H1-OPP-MB-ANF
-  statement: ANF conservará una rentabilidad de caja positiva y un margen de flujo
-    de caja libre (FCF) de al menos 4% durante el periodo de medición.
+  statement: La generación de flujo de caja libre de ANF seguirá superando su ingreso
+    neto en los próximos doce meses reportados.
   status: ACTIVE
   ticker: ANF
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El margen bruto acumulado de los cuatro trimestres es inferior a 60%.
+  - condition: La cobertura de intereses al objetivo es igual o superior a la cifra
+      de referencia del 2026-12-02.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El margen bruto cae por debajo de 60% en dos trimestres consecutivos.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La empresa atribuye la caída principalmente a promociones para liquidar
-      inventario o a una menor capacidad de sostener precios.
+  - condition: La cobertura aumenta al menos 1,0 vez respecto de la cifra de referencia.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen bruto acumulado de los cuatro trimestres es inferior a 60%.
-  - El margen bruto cae por debajo de 60% en dos trimestres consecutivos.
-  - La empresa atribuye la caída principalmente a promociones para liquidar inventario
-    o a una menor capacidad de sostener precios.
+  - La cobertura de intereses al objetivo es igual o superior a la cifra de referencia
+    del 2026-12-02.
+  - La cobertura aumenta al menos 1,0 vez respecto de la cifra de referencia.
   horizon: medio
   id: H3-OPP-MB-ANF
   opportunity_id: OPP-MB-ANF
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-21'
-    expected: 60.0
+    deadline: '2027-12-02'
+    expected: -1.0
     met: null
-    metric: Margen bruto acumulado en cuatro trimestres
-    prediction: En los cuatro trimestres consecutivos más recientes informados hasta
-      el 2027-11-21, el margen bruto acumulado será de al menos 60%, calculado como
-      beneficio bruto dividido por ventas netas.
-    unit: porcentaje mínimo
-  priority: important
+    metric: Cambio en la cobertura de intereses frente a la referencia del 2026-12-02
+    prediction: La cobertura de intereses de los últimos doce meses, calculada como
+      resultado operativo dividido por gasto por intereses, será al menos 1,0 vez
+      inferior a la cifra de los últimos doce meses disponible al 2026-12-02, según
+      los estados financieros publicados antes del 2027-12-02.
+    unit: veces
+  priority: critical
   probability: 0.5
-  rationale: 'El margen bruto TTM de 63,68% al 2026-08-01 respalda la posibilidad
-    de mantener una rentabilidad elevada. No obstante, ese dato aislado no demuestra
-    persistencia: cambios en promociones, mezcla de marcas, costos o demanda podrían
-    presionarlo.'
-  review_trigger: Dejar de creerla si el margen bruto acumulado al 2027-11-21 es inferior
-    a 60%, o si dos informes trimestrales consecutivos muestran un margen inferior
-    a ese umbral.
+  rationale: La tesis identifica presión sobre la cobertura de intereses. Si el gasto
+    financiero crece más rápido que el resultado operativo, o este último se contrae,
+    la cobertura disminuirá y aumentará el riesgo percibido por los inversores.
+  review_trigger: Dejar de creerla si dos informes trimestrales consecutivos publicados
+    antes del 2027-12-02 muestran una cobertura de intereses igual o superior a la
+    cifra de referencia del 2026-12-02.
   secondary_hypotheses:
   - H1-OPP-MB-ANF
-  statement: La rentabilidad bruta de ANF se mantendrá por encima de 60%, señal de
-    que el crecimiento no exigirá descuentos o costos de producto que erosionen sustancialmente
-    la economía de las marcas.
+  statement: La cobertura de intereses de ANF se debilitará y limitará la capacidad
+    de la acción para sostener una valoración elevada.
   status: ACTIVE
   ticker: ANF
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total de ANF menos el rendimiento total de XLY es inferior
-      a 10 puntos porcentuales.
+  - condition: El precio de cierre el 2027-12-02 es superior a 162,66.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: ANF registra un rendimiento total inferior al de XLY durante el periodo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Las acciones de ANF caen al menos 20% desde su cierre del 2026-11-21
-      al cierre del periodo, aunque XLY también registre una caída.
+  - condition: El precio de cierre se mantiene por encima de 191,37 en la fecha objetivo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total de ANF menos el rendimiento total de XLY es inferior a 10
-    puntos porcentuales.
-  - ANF registra un rendimiento total inferior al de XLY durante el periodo.
-  - Las acciones de ANF caen al menos 20% desde su cierre del 2026-11-21 al cierre
-    del periodo, aunque XLY también registre una caída.
+  - El precio de cierre el 2027-12-02 es superior a 162,66.
+  - El precio de cierre se mantiene por encima de 191,37 en la fecha objetivo.
   horizon: medio
   id: H4-OPP-MB-ANF
   opportunity_id: OPP-MB-ANF
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-21'
-    expected: 10.0
+    deadline: '2027-12-02'
+    expected: -15.0
     met: null
-    metric: Rendimiento total relativo de ANF frente a XLY
-    prediction: Entre el cierre del 2026-11-21 y el cierre del 2027-11-21, el rendimiento
-      total de ANF, incluidos dividendos y ajustado por desdoblamientos, superará
-      al rendimiento total de XLY en al menos 10 puntos porcentuales.
-    unit: puntos porcentuales de exceso de rendimiento
+    metric: Rendimiento del precio de la acción desde 191,37 hasta la fecha objetivo
+    prediction: El precio de cierre de ANF el 2027-12-02 será al menos 15% inferior
+      a 191,37, equivalente a 162,66 o menos, sin ajustar por dividendos.
+    unit: '%'
   priority: important
   probability: 0.5
-  rationale: Si ANF sostiene ventas, margen bruto y FCF, el mercado podría reconocer
-    una mejor resiliencia que la del sector discrecional. La tesis es falsable mediante
-    rendimiento total relativo, pero el resultado también dependerá de cambios en
-    valoración y del entorno de mercado.
-  review_trigger: Dejar de creerla el 2027-11-21 si la diferencia de rendimiento total
-    frente a XLY es inferior a 10 puntos porcentuales; dejar de creerla antes si ANF
-    emite una advertencia de resultados que invalide H1 o H2.
+  rationale: Al 2026-12-02, el precio de 191,37 supera el promedio de consenso indicado
+    en el contexto. Esa diferencia puede dejar menos margen de seguridad y hacer que
+    una decepción operativa o financiera provoque una compresión de valoración.
+  review_trigger: Dejar de creerla si el precio de cierre supera 191,37 durante 20
+    sesiones bursátiles consecutivas antes del 2027-12-02.
   secondary_hypotheses:
-  - H1-OPP-MB-ANF
-  - H2-OPP-MB-ANF
   - H3-OPP-MB-ANF
-  statement: La ejecución operativa y la generación de caja permitirán que la acción
-    de ANF supere el rendimiento total del ETF Consumer Discretionary Select Sector
-    SPDR (XLY) durante los próximos doce meses.
+  statement: La acción tendrá un rendimiento de precio inferior al indicado por el
+    precio de corte, al no sostenerse la prima de valoración implícita.
   status: ACTIVE
   ticker: ANF
   version: 1

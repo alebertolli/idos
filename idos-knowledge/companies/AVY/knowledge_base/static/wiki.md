@@ -1,137 +1,148 @@
 ## 1. Visión General de la Compañía
 
-Avery Dennison Corporation (AVY) es una empresa de ciencia de materiales y soluciones de identificación digital. Diseña, fabrica y convierte materiales adhesivos, películas y tecnologías de identificación. Sus productos incluyen materiales para etiquetas sensibles a la presión —papeles, películas plásticas y láminas metálicas—, cintas de alto rendimiento y sujetadores mecánicos. [AOIF, sin fecha adicional en el input]
+Avery Dennison Corporation (NYSE: AVY) es una empresa de ciencia de materiales y soluciones de identificación. Desarrolla, fabrica y vende materiales adhesivos y productos de etiquetado, además de soluciones de identificación digital, incluidas tecnologías RFID. El negocio atiende aplicaciones en sectores como cuidado del hogar y cuidado personal, vestimenta y comercio minorista.
 
-La compañía participa en mercados vinculados a bienes de consumo, comercio minorista, logística, automoción e impresión. Entre los segmentos de clientes identificados están el cuidado del hogar y personal, y la vestimenta y el calzado. Los inputs no detallan la distribución geográfica de ingresos ni de activos.
+Su cadena de valor comprende la obtención de materias primas y componentes, el desarrollo de materiales y tecnologías, la fabricación y conversión de productos, y su venta a clientes empresariales. La información disponible no especifica el desglose geográfico de ingresos ni la exposición por región.
 
-**Contexto de evidencia:** este resumen se basa en los inputs DDD y AOIF. No se proporcionaron URLs admisibles para verificar de manera independiente las métricas financieras citadas. El paquete DDD sitúa algunas observaciones financieras al **30 de septiembre de 2026** y los datos de precio y escenarios al **19 de noviembre de 2026**.
+La demanda puede vincularse a actividades de consumo, comercio minorista, logística, industria y automoción. La lista de compañías relacionadas con la industria incluye empresas de comercio minorista y consumo como [[AMZN]], [[HD]] y [[ANF]]; esto no confirma relaciones comerciales directas ni que sean competidores de AVY.
+
+**Evaluación general:** investigación requerida. La información disponible describe el negocio y aporta algunos datos financieros, pero no permite validar con rigor una tesis de crecimiento excepcional o de infravaloración.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-**Cadena de valor:** AVY desarrolla materiales, adhesivos, películas y tecnologías de identificación; obtiene materias primas y convierte esos insumos en productos para clientes de distintos mercados. [AOIF]
+### Fuentes de ingresos y productos
 
-**Drivers de ingresos identificados**
-- Demanda y volúmenes de etiquetas, materiales autoadhesivos, cintas y soluciones de identificación.
-- Actividad de los sectores atendidos, incluidos consumo, comercio minorista, logística, automoción e impresión.
-- Precios, mezcla de productos y capacidad de trasladar cambios en los costes de materias primas, energía y transporte.
-- Crecimiento de las soluciones de identificación digital. Los inputs no ofrecen desglose de ingresos ni datos de penetración por producto o segmento.
+Los ingresos provienen de la fabricación y venta de:
 
-**Posición competitiva y moat**
-- AOIF describe a AVY como líder y atribuye posibles ventajas a escala, experiencia técnica en adhesivos y materiales, y relaciones de largo plazo con clientes.
-- La amplitud del moat se clasifica como **estrecha**. Se trata de una evaluación cualitativa; los inputs no presentan métricas de retención, costes de cambio, cuota de mercado ni rentabilidad por segmento que permitan comprobarla.
-- La demanda puede verse favorecida por la actividad de industrias diversas, aunque esa diversificación no elimina la exposición a ciclos económicos ni a cambios en los costes de insumos. [AOIF]
+- Materiales para etiquetas sensibles a la presión, incluidos papeles, películas plásticas y láminas metálicas.
+- Cintas de alto rendimiento, cierres mecánicos y otros productos adhesivos.
+- Soluciones de identificación digital, incluida RFID, según la descripción disponible.
 
-No se aportan competidores directos identificados ni comparaciones cuantitativas con pares. La lista existente de compañías relacionadas menciona [[ABNB]] y [[ANF]], pero estos inputs no permiten verificar su relación competitiva o sectorial con AVY.
+Los clientes y mercados de aplicación mencionados incluyen cuidado del hogar y cuidado personal, vestimenta y comercio minorista. No se proporcionan ingresos por producto, segmento, cliente ni región.
+
+### Posición competitiva y moat
+
+El análisis aportado califica la posición competitiva como **líder** y el moat como **estrecho**. Las ventajas potenciales se atribuyen a escala, experiencia técnica en materiales adhesivos y relaciones con marcas y minoristas. Son hipótesis cualitativas: no se proporcionan cuotas de mercado, datos de retención de clientes, ventajas de costos cuantificadas ni retornos sobre capital por segmento que permitan verificarlas.
+
+La industria se describe como diversa y competitiva, con demanda expuesta a consumo, comercio minorista, logística, industria y automoción. Entre las presiones potenciales figuran la competencia y los precios en materiales de etiquetado, películas y soluciones de identificación.
+
+La descripción de soluciones RFID e identificación digital podría representar una vía de crecimiento, pero los materiales disponibles no cuantifican adopción, crecimiento, contribución a ingresos ni rentabilidad de esas soluciones.
 
 ## 3. Perfil Financiero
 
-| Métrica | Observación reportada | Fecha/base | Calidad y limitaciones |
+Las cifras proceden de fuentes y conjuntos de datos distintos. Algunas carecen de período o metodología especificados, por lo que no deben combinarse como si fueran una serie financiera homogénea.
+
+| Métrica | Valor reportado | Período / fecha | Fuente y limitaciones |
 |---|---:|---|---|
-| Crecimiento de ingresos | 6,77% | Base no especificada | Valor incluido en AOIF; no se indica período, fuente ni metodología. |
-| Margen operativo | 12,76% | Base no especificada | Valor incluido en AOIF; no se indica período, fuente ni metodología. |
-| ROIC | 15,25% | Base no especificada | Valor incluido en AOIF; no se indica período, fuente ni metodología. |
-| Margen bruto | 27,23% en FY 2023; 28,83% TTM | TTM al 30-09-2026 | Serie reportada en DDD; no se aporta URL admisible ni desglose de composición. |
-| Crecimiento de FCF | -17,89% FY 2023; +30,19% FY 2024; -2,41% FY 2025; +51,68% TTM | TTM al 30-09-2026 | Serie atribuida a stockanalysis.com en DDD, pero sin URL admisible. La comparación TTM/FY no equivale necesariamente a períodos comparables. |
-| Current ratio | 1,16 | 30-09-2026 | Reportado por stockanalysis.com en DDD; no cruza el umbral de alerta de 0,5 utilizado en ese análisis. |
-| Posición de caja neta | -USD 3.301 millones | 30-09-2026 | DDD reporta “net cash” negativo; sugiere deuda neta, pero no se valida aquí la cifra ni el ratio deuda neta/EBITDA. |
-| PER | 19,87 | Fecha y base no especificadas | Valor incluido en AOIF; no se valida de forma independiente. |
-| EV/EBITDA | 11,66 | Fecha y base no especificadas | Valor incluido en AOIF; no se valida de forma independiente. |
-| FCF yield | 0 | Fecha y metodología no especificadas | Valor incluido en AOIF; no se explica si es dato calculado o ausencia de información. |
-| Dilución interanual | No evaluable | Sin serie comparable | DDD indica que faltan datos comparables de acciones y una fuente admisible. |
+| Crecimiento de ingresos | 6,77% | Período no especificado | AOIF; no se indica metodología ni serie de cálculo |
+| Margen operativo | 12,76% | Período no especificado | AOIF; dato suministrado, sin período identificable |
+| ROIC | 15,67% | Período no especificado | AOIF; no se especifican cálculo ni comparación con el costo de capital |
+| Margen bruto | 28,83% | TTM al 30-09-2026 | StockAnalysis, [estadísticas de AVY](https://stockanalysis.com/stocks/AVY/statistics/); el historial comparativo no está documentado aquí |
+| Flujo de caja libre (FCF) | USD 1.038 millones | TTM al 30-09-2026 | StockAnalysis, [estadísticas de AVY](https://stockanalysis.com/stocks/AVY/statistics/) |
+| FCF | USD 712,4 millones | FY 2025 | StockAnalysis; no directamente comparable con TTM sin normalizar períodos |
+| Deuda neta | USD 3.301 millones | 30-09-2026 | StockAnalysis, [estadísticas de AVY](https://stockanalysis.com/stocks/AVY/statistics/) |
+| Current ratio | 1,16 | 30-09-2026 | StockAnalysis, [estadísticas de AVY](https://stockanalysis.com/stocks/AVY/statistics/); superior al umbral de alerta citado de 0,5 |
+| Acciones diluidas | No disponible | — | No hay datos comparables para calcular dilución interanual |
 
-**Lectura financiera:** AOIF califica la tendencia como estable, pero los inputs no ofrecen cifras suficientes para validar la conversión de beneficios en caja ni para reconstruir la tendencia de ingresos. DDD señala generación positiva de FCF y una mejora marcada en el dato TTM, pero la irregularidad de la serie y la ausencia de fuentes verificables limitan la conclusión. La cifra reportada de posición de caja neta negativa requiere comprobarse junto con vencimientos, deuda bruta y capacidad de servicio.
+El FCF TTM positivo es compatible con capacidad de autofinanciación durante ese período, pero no demuestra por sí mismo la sostenibilidad del flujo ni que la reinversión genere retornos atractivos. La comparación entre FCF TTM y FCF de FY 2025 corresponde a períodos distintos.
 
-**Ratios investigados, pero no validados:** el CAGR de ingresos a tres años y el crecimiento de FCF comparable se marcaron como no disponibles en DDD porque no había URLs en `trusted_source_urls`; no deben tratarse como métricas confirmadas.
+El análisis disponible califica la tendencia financiera como **estable**, pero no se aportan series fechadas suficientes para verificarla. Tampoco se puede evaluar con rigor el apalancamiento relativo: la deuda neta se conoce, pero no se proporciona aquí una métrica comparable de EBITDA ni una trayectoria histórica.
 
 ## 4. Management y Gobierno Corporativo
 
-AOIF califica la calidad de la gestión como **buena**, la asignación de capital como **neutral** y el alineamiento de insiders como **débil**. Sin embargo, el propio input indica que no incluye datos concretos sobre resultados de gestión, remuneración, propiedad de insiders, recompras o dividendos.
+La evaluación disponible califica la calidad del management como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **débil**. Sin embargo, el material no incluye evidencia concreta sobre historial de ejecución, decisiones de inversión o adquisiciones, compensación, propiedad accionaria de insiders ni composición del consejo.
 
-No se proporcionan información sobre composición, independencia, experiencia o comités del consejo de administración. Tampoco hay datos suficientes para evaluar incentivos, políticas de remuneración o compras y ventas de acciones por insiders. Por tanto, las calificaciones cualitativas de AOIF deben considerarse preliminares y pendientes de verificación.
+Por tanto, esas calificaciones deben tratarse como evaluaciones preliminares, no como conclusiones verificadas. No hay datos suficientes para juzgar la calidad del gobierno corporativo o el grado de alineamiento económico entre dirección y accionistas.
 
 ## 5. Tesis de Inversión
 
-**Caso alcista a investigar:** AVY combina materiales adhesivos y soluciones de identificación digital para atender clientes de varias industrias. Si sus capacidades técnicas, escala y relaciones con clientes se traducen en crecimiento rentable y resiliencia de márgenes, podría mantener una posición competitiva atractiva. Esta posibilidad está descrita cualitativamente en AOIF, pero no se acompaña de evidencia cuantitativa sobre cuota, crecimiento orgánico o retención.
+### Caso alcista — hipótesis por verificar
 
-Elementos que podrían respaldar la tesis, sujetos a verificación:
+- **Flujo de caja positivo:** se reportó FCF de USD 1.038 millones en TTM al 30-09-2026. Esto es compatible con capacidad de autofinanciación en ese período, aunque no confirma su sostenibilidad ni la rentabilidad de la reinversión. Fuente: [StockAnalysis](https://stockanalysis.com/stocks/AVY/statistics/).
+- **Exposición a identificación digital:** el negocio incluye soluciones de identificación digital y RFID. Podrían constituir un vector de crecimiento si aumentan la adopción y la contribución económica; el paquete no aporta métricas para comprobarlo.
+- **Capacidades y escala potenciales:** experiencia técnica en materiales adhesivos, escala y relaciones con marcas y minoristas podrían contribuir a una posición competitiva defensible. La evidencia disponible no cuantifica la ventaja.
+- **Indicadores financieros suministrados:** AOIF reporta crecimiento de ingresos de 6,77%, margen operativo de 12,76% y ROIC de 15,67%. Como faltan períodos, fuentes detalladas y metodología, no es posible establecer su tendencia ni compararlos con el costo de capital.
 
-- **Mejora reciente de márgenes:** el margen bruto reportado subió de 27,23% en FY 2023 a 28,83% TTM al 30-09-2026. La persistencia y las causas de la mejora no están desglosadas. [DDD]
-- **Mejora del FCF TTM reportada:** DDD recoge un crecimiento de FCF de 51,68% TTM al 30-09-2026, tras variaciones irregulares en FY 2023–FY 2025. No se confirma que la mejora sea recurrente ni que la comparación sea homogénea. [DDD]
-- **Posibles ventajas competitivas:** escala, experiencia técnica y relaciones de largo plazo con clientes son ventajas propuestas por AOIF, todavía no verificadas con indicadores operativos. [AOIF]
-- **Diversidad de mercados atendidos:** exposición a consumo, comercio minorista, logística, automoción e impresión puede ofrecer distintas fuentes de demanda; no se dispone de datos para cuantificar la contribución o correlación entre ellas. [AOIF]
+### Estado de la tesis
 
-**Estado de la tesis:** investigación requerida; evidencia financiera parcial. DDD asigna un score general de 48, que no constituye por sí solo una conclusión de inversión. AOIF deja la recomendación pendiente de decisión del comité.
+La tesis no está validada como oportunidad multibagger. Faltan datos sobre tamaño y crecimiento de los mercados finales, penetración por producto, retornos sobre capital por segmento y capacidad de reinvertir a retornos atractivos. El análisis disponible clasifica la oportunidad como **investigación requerida; evidencia insuficiente para validar una tesis de multibagger**.
 
 ## 6. Riesgos y Contra-Tesis
 
-**Caso bajista:** la información disponible no demuestra que AVY esté infravalorada ni que el reciente comportamiento del FCF sea sostenible. La dependencia de la actividad económica y de insumos sensibles a precios puede limitar márgenes y crecimiento. Una posición de deuda neta, si se confirma, elevaría la importancia de la generación recurrente de caja.
+- **Demanda cíclica:** la debilidad de sectores sensibles al ciclo —incluidos comercio minorista, vestimenta y automoción— podría afectar la demanda.
+- **Competencia y presión de precios:** posibles presiones en materiales de etiquetado, películas y soluciones de identificación.
+- **Crecimiento no demostrado:** la presencia de RFID e identificación digital en la cartera no prueba que estos productos crezcan con rapidez o alcancen una contribución material.
+- **FCF no normalizado:** el FCF TTM de USD 1.038 millones no demuestra por sí solo que el flujo sea sostenible; además, su comparación con los USD 712,4 millones de FY 2025 no es entre períodos equivalentes.
+- **Apalancamiento insuficientemente contextualizado:** se reportó deuda neta de USD 3.301 millones al 30-09-2026, pero faltan referencias comparables para medir su carga relativa.
+- **Evidencia competitiva limitada:** el moat se califica como estrecho, pero no se presentan métricas que permitan establecer la durabilidad de esa ventaja.
+- **Riesgo de gobierno corporativo no evaluable:** no hay información suficiente sobre incentivos, propiedad de insiders o composición del consejo.
 
-| Riesgo | Evidencia o fundamento | Implicación |
-|---|---|---|
-| Ciclo económico y volúmenes | AOIF identifica posible debilidad en consumo, comercio, automoción, construcción o logística. | Menor actividad podría reducir demanda y volúmenes. |
-| Materias primas, energía y transporte | AOIF señala volatilidad de precios y disponibilidad, con riesgo de no trasladar los costes. | Presión sobre márgenes y capital de trabajo. |
-| Sostenibilidad del FCF | La serie reportada es irregular: -17,89% FY 2023, +30,19% FY 2024, -2,41% FY 2025 y +51,68% TTM al 30-09-2026. | La mejora TTM podría no ser recurrente o no ser comparable con los ejercicios FY. |
-| Apalancamiento | DDD reporta posición de caja neta de -USD 3.301 millones al 30-09-2026, sin validar ratios de deuda. | Hace falta evaluar deuda neta, vencimientos, intereses y cobertura. |
-| Competencia y moat | El moat se califica como estrecho y las ventajas competitivas propuestas no están cuantificadas. | El poder de fijación de precios y la retención podrían ser menores de lo supuesto. |
-| Evidencia incompleta | No hay fuentes URLs admisibles para validar varias cifras ni datos de crecimiento por segmento. | Limita la confianza en el diagnóstico y la valoración. |
+**Triggers de falsación o revisión de la tesis:**
 
-**Triggers de falsación indicados en DDD**
-- Caída persistente del FCF comparable y falta de confirmación de la mejora TTM reportada al 30-09-2026.
-- Deterioro sostenido del margen bruto frente al 28,83% TTM reportado al 30-09-2026.
+1. Datos comparables que muestren una contracción sostenida del margen bruto frente al 28,83% TTM reportado al 30-09-2026.
+2. Evidencia de que el FCF TTM reportado no es sostenible o no se convierte en retornos adecuados sobre la reinversión.
+3. Datos por segmento que muestren deterioro persistente de márgenes o retornos sobre capital.
+4. Evidencia de que las soluciones de identificación digital no logran crecimiento, adopción o rentabilidad suficientes para contribuir a la tesis de crecimiento.
 
 ## 7. Catalizadores y Timeline
 
-| Catalizador o hito | Fecha esperada | Impacto potencial | Estado |
+| Catalizador o evento | Fecha / horizonte | Impacto potencial | Estado de la evidencia |
 |---|---|---|---|
-| Nuevos resultados financieros comparables para comprobar la mejora del FCF | No especificada en los inputs | Confirmar o refutar si la mejora TTM es sostenible y si se convierte en caja recurrente. | Catalizador de verificación identificado por DDD; sin fecha concreta. |
-| Evolución de ingresos y margen bruto por segmento | Próximas publicaciones comparables; fecha no especificada | Aclarar si el margen bruto de 28,83% TTM refleja mejoras persistentes y qué segmentos contribuyen. | DDD solicita verificar persistencia y composición; no se aporta desglose. |
-| Evidencia de crecimiento orgánico y retorno de reinversión | Sin calendario especificado | Podría fortalecer o debilitar la tesis de crecimiento rentable. | Pendiente de investigación; DDD señala falta de crecimiento orgánico y retornos sobre capital verificables. |
+| Publicación de resultados que permita verificar crecimiento orgánico, márgenes, ROIC y FCF por período | Próximos reportes; fecha no especificada | Podría confirmar o debilitar la tesis de estabilidad y generación de caja | No se proporciona calendario de resultados |
+| Evidencia de adopción y crecimiento de soluciones de identificación digital y RFID | Sin fecha específica | Potencial fuente de crecimiento si se traduce en ingresos y retornos materiales | El negocio incluye estas soluciones, pero no se cuantifican adopción ni contribución |
+| Evolución de FCF y asignación de capital | Próximos períodos; sin fecha específica | Permitirá evaluar sostenibilidad, reinversión y retorno para accionistas | El FCF TTM reportado fue USD 1.038 millones al 30-09-2026; la comparación con FY 2025 requiere normalización |
+| Evolución de la cotización frente a referencias de analistas | Referencia al 01–02-12-2026 | Puede modificar las expectativas de mercado, pero no determina el valor intrínseco | No se valida un error de valoración |
 
-Los inputs no identifican fechas específicas de resultados, lanzamientos de productos, contratos u otros eventos corporativos. No se asigna una fecha estimada sin evidencia.
+El paquete no incluye fechas concretas de eventos corporativos futuros. Los catalizadores anteriores son líneas de seguimiento, no anuncios de eventos programados.
 
 ## 8. Marco de Valoración
 
-No se dispone de información suficiente para estimar de forma independiente el valor intrínseco: faltan, entre otros elementos, series verificables de ingresos y FCF, estimaciones de crecimiento, datos por segmento y una base completa de deuda neta y acciones diluidas. AOIF indica que su valor intrínseco no es estimable con la información recibida y califica el margen de seguridad como insuficiente.
+### Datos disponibles
 
-**Referencias de mercado reportadas por DDD al 19-11-2026**
-- Precio observado: **USD 182,97**.
-- Rango observado de objetivos de analistas utilizado como ancla de escenarios: **USD 182–230**.
-- Escenario bajista: **USD 182** al 19-11-2027.
-- Escenario alcista: **USD 230** al 19-11-2027.
+| Indicador | Valor reportado | Limitaciones |
+|---|---:|---|
+| Precio de cierre | USD 186,03 al 01-12-2026 | Observación puntual |
+| Objetivo medio y mediano de analistas | USD 203,30, con fecha de referencia 02-12-2026 | Referencia de consenso, no estimación de valor intrínseco |
+| Rango de escenarios suministrado | USD 182–230 | Anclado al rango de objetivos de analistas; no constituye valoración fundamental |
+| P/E | 20,14 | AOIF; faltan fecha, fuente verificable y definición del dato |
+| EV/EBITDA | 11,57 | AOIF; faltan fecha, fuente verificable y definición del dato |
+| FCF yield | 0% | AOIF; no se proporciona metodología ni base de cálculo |
+| Precio objetivo medio y mediano según DDD | USD 203,30 | No debe interpretarse como valor intrínseco |
 
-Estos objetivos son referencias observadas del consenso, no una valoración intrínseca propia. El precio se encuentra próximo al extremo inferior del rango citado, pero esa comparación no demuestra que exista un error de valoración. DDD no valida una conclusión de infravaloración o sobrevaloración.
+La variación del precio a 12 meses se reportó en 8,40% y la volatilidad a 90 días en 23,16%, ambas al 01-12-2026. Son observaciones de mercado, no evidencia de infravaloración o sobrevaloración.
 
-**Métodos apropiados para la investigación posterior**
-- Flujo de caja descontado, una vez disponibles FCF normalizado, crecimiento orgánico, inversión necesaria y coste de capital.
-- Comparación de múltiplos —por ejemplo, EV/EBITDA— con pares pertinentes, tras confirmar la metodología, fecha y base de los múltiplos.
-- Escenarios que separen crecimiento de volumen, precios y mezcla, junto con márgenes, conversión a caja, inversión y apalancamiento.
+### Enfoque apropiado
 
-| Variable de sensibilidad | Pregunta a resolver |
-|---|---|
-| Crecimiento de ingresos | ¿Qué crecimiento orgánico es sostenible por segmento y geografía? |
-| Margen bruto y operativo | ¿Cuánto de la mejora reportada es estructural y cuánto depende de mezcla, costes o elementos temporales? |
-| Conversión a FCF | ¿Qué parte de la mejora TTM se mantiene al comparar períodos homogéneos? |
-| Deuda y coste de capital | ¿Cuál es la deuda neta verificable y cómo afecta al valor del capital? |
-| Acciones diluidas | ¿Cuál es la evolución de acciones y el efecto de compensación, recompras o emisión? |
+Una valoración rigurosa podría combinar:
+
+- Flujo de caja descontado, con proyecciones explícitas de crecimiento orgánico, márgenes, inversión, capital de trabajo y conversión de FCF.
+- Comparación de múltiplos —como P/E y EV/EBITDA— con empresas comparables adecuadas y con el historial de AVY, utilizando cifras fechadas y consistentes.
+- Análisis por segmento, si se obtienen ingresos, márgenes y retornos sobre capital desglosados.
+
+No es posible estimar un valor intrínseco con rigor a partir de los datos disponibles: faltan una serie verificable de FCF, supuestos de crecimiento y reinversión, costo de capital, múltiplos comparables y una conciliación de deuda y efectivo. Los objetivos de analistas son referencias observadas, no estimaciones intrínsecas. Por ello, **no se valida un error de valoración**.
+
+### Sensibilidad pendiente
+
+La valoración debería probar escenarios de crecimiento, margen operativo, conversión de FCF y costo de capital. El paquete no aporta supuestos suficientes para cuantificar esa sensibilidad sin introducir datos externos.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cuál es el crecimiento orgánico por segmento, producto y geografía, y cómo se separa entre volúmenes, precios y mezcla?
-2. ¿Qué tamaño y crecimiento tienen los mercados direccionables relevantes, y qué penetración ha alcanzado AVY?
-3. ¿Qué proporción de la mejora del margen bruto y del FCF TTM al 30-09-2026 es recurrente?
-4. ¿Puede reconstruirse una serie comparable de FCF por ejercicio y TTM, con conciliación entre beneficio, capital de trabajo, capex y flujo operativo?
-5. ¿Cuál es la deuda bruta y neta verificable, el calendario de vencimientos, el coste de intereses y la cobertura del servicio de deuda?
-6. ¿Cómo se calculan y a qué período corresponden el crecimiento de ingresos de 6,77%, el margen operativo de 12,76%, el ROIC de 15,25%, el PER de 19,87 y el EV/EBITDA de 11,66 citados por AOIF?
-7. ¿Qué retornos obtiene la reinversión y cómo se comparan con el coste de capital?
-8. ¿Qué evidencias cuantitativas respaldan las ventajas atribuidas a escala, experiencia técnica y relaciones de largo plazo?
-9. ¿Cuál es la evolución de las acciones diluidas, la propiedad de insiders, la remuneración ejecutiva y la asignación de capital?
-10. ¿Quiénes son los competidores comparables apropiados y qué diferencias existen en crecimiento, márgenes, retorno sobre capital y valoración?
-11. ¿Qué fuentes primarias o URLs admisibles permiten verificar las cifras atribuidas a stockanalysis.com y los demás datos del paquete?
+1. ¿Cuál es el tamaño, crecimiento y penetración de AVY en cada mercado final y categoría de producto?
+2. ¿Qué proporción de ingresos y beneficios proviene de materiales adhesivos, cintas, RFID e identificación digital?
+3. ¿Cómo evolucionan los ingresos orgánicos, márgenes y FCF en períodos comparables y con fuentes verificables?
+4. ¿Qué retornos sobre capital obtiene cada segmento y cómo se comparan con su costo de capital?
+5. ¿Qué parte del FCF TTM es recurrente y cuánto se destina a inversión, adquisiciones, reducción de deuda o retorno al accionista?
+6. ¿Cómo se ha comportado históricamente el margen bruto frente al 28,83% reportado para TTM al 30-09-2026?
+7. ¿Cuál es la deuda neta relativa al EBITDA y cómo ha evolucionado el apalancamiento?
+8. ¿Cuál es la dilución interanual de acciones y qué estructura de incentivos recibe la dirección?
+9. ¿Qué evidencia respalda la calificación de posición competitiva líder y de moat estrecho?
+10. ¿Cuál es el calendario de resultados y qué métricas divulgará la compañía para evaluar RFID e identificación digital?
+11. ¿Qué períodos y metodologías corresponden al crecimiento de ingresos de 6,77%, al margen operativo de 12,76%, al ROIC de 15,67% y a los múltiplos reportados por AOIF?
 
-**Fuentes disponibles en los inputs:** DDD y AOIF; no se proporcionaron URLs admisibles. DDD atribuye parte de los datos a stockanalysis.com, pero la ausencia de enlace impide citarlos como evidencia independiente.
+**Estado de seguimiento:** recomendación pendiente de evaluación por el comité de decisión; la evidencia actual justifica investigación adicional, no una conclusión definitiva de inversión.
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[ABNB|Airbnb, Inc.]], [[ANF|Abercrombie & Fitch Co.]]
+- **Same Sector**: [[ABNB|Airbnb, Inc.]], [[AMZN|Amazon.com, Inc.]], [[ANF|Abercrombie & Fitch Co.]], [[BKNG|Booking Holdings Inc.]], [[CCL|Carnival Corporation Ltd.]], [[DECK|Deckers Outdoor Corporation]], [[EBAY|eBay Inc.]], [[ETSY|Etsy, Inc.]], [[GM|General Motors Company]], [[HD|The Home Depot, Inc.]], [[HMC|Honda Motor Co., Ltd.]], [[HOG|Harley-Davidson, Inc.]], [[RACE|Ferrari N.V.]], [[ROST|Ross Stores, Inc.]], [[SBUX|Starbucks Corporation]], [[TJX|The TJX Companies, Inc.]], [[TM|Toyota Motor Corporation]], [[URBN|Urban Outfitters, Inc.]]

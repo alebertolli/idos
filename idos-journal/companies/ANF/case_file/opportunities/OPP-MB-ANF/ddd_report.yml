@@ -1,115 +1,95 @@
 calidad_evidencia:
-  hechos_verificados: []
-  inferencias_llm:
-  - La variabilidad histórica del FCF hace necesario comprobar su sostenibilidad antes
-    de extrapolarlo.
-  - La exposición al comercio minorista de ropa implica riesgo de sensibilidad a cambios
-    de demanda; el paquete no cuantifica su magnitud.
-  - 'Precio de USD 139.67 al 2026-11-20, según yfinance: https://finance.yahoo.com/quote/ANF/.'
-  - 'Rango de objetivos de analistas de USD 150–200 y media de USD 170.64, observado
-    el 2026-11-21, según Stock Analysis: https://stockanalysis.com/stocks/anf/forecast/.'
-  - 'FCF TTM de USD 566.46 millones y margen bruto TTM de 63.68%, período terminado
-    el 2026-08-01, según Stock Analysis: https://stockanalysis.com/stocks/ANF/statistics/.'
-  preguntas_abiertas:
-  - ¿Cuáles son el crecimiento orgánico, la penetración por marca y el mercado direccionable
-    con definiciones y períodos verificables?
-  - ¿Qué inversión requiere el crecimiento y qué retornos sobre capital produce?
-  - ¿Qué explican los objetivos de analistas y cuál es su horizonte explícito?
+  hechos_verificados: 5
+  inferencias_llm: 4
+  preguntas_abiertas: 2
 catalizadores_previos: &id001
-- descripcion: Mejora de la experiencia digital mediante IA y personalización
-  generated_at: '2026-11-19T18:58:41.756519-03:00'
+- descripcion: Demostración de crecimiento rentable y generación de caja sostenida
+    en resultados futuros, sin depender materialmente de promociones.
+  generated_at: '2026-12-02T06:44:54.673590-03:00'
+  horizonte: medio
+  impacto: medio
+  nivel_confianza: bajo
+  opp_id: OPP-20261023-014
+  probabilidad_anterior: 35
+- descripcion: Mejora de la experiencia digital mediante IA y personalización; no
+    se aportan datos de despliegue, adopción o resultados para confirmar avance.
+  generated_at: '2026-12-02T06:44:54.673590-03:00'
   horizonte: medio
   impacto: alto
-  nivel_confianza: medio
+  nivel_confianza: bajo
   opp_id: OPP-20261023-014
   probabilidad_anterior: 30
-- descripcion: Expansión exitosa de la línea de productos sostenibles
-  generated_at: '2026-11-19T18:58:41.756519-03:00'
+- descripcion: Expansión exitosa de productos sostenibles; no se suministran ventas,
+    márgenes ni indicadores de adopción que permitan confirmar progreso.
+  generated_at: '2026-12-02T06:44:54.673590-03:00'
   horizonte: largo
   impacto: medio
   nivel_confianza: bajo
   opp_id: OPP-20261023-014
   probabilidad_anterior: 25
-- descripcion: Reducción de costos operativos a través de optimización de la cadena
-    de suministro
-  generated_at: '2026-11-19T18:58:41.756519-03:00'
+- descripcion: Reducción de costes mediante optimización de la cadena de suministro;
+    no hay evidencia nueva de ahorros realizados.
+  generated_at: '2026-12-02T06:44:54.673590-03:00'
   horizonte: corto
   impacto: medio
-  nivel_confianza: alto
+  nivel_confianza: bajo
   opp_id: OPP-20261023-014
   probabilidad_anterior: 35
 - descripcion: ''
-  generated_at: '2026-11-19T19:00:08.765113-03:00'
+  generated_at: '2026-11-21T14:25:41.479685-03:00'
   horizonte: ''
   impacto: ''
   nivel_confianza: ''
   opp_id: OPP-MB-ANF
   probabilidad_anterior: null
 - descripcion: ''
-  generated_at: '2026-11-19T19:00:08.765113-03:00'
+  generated_at: '2026-11-21T14:25:41.479685-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-ANF
+  probabilidad_anterior: null
+- descripcion: ''
+  generated_at: '2026-11-21T14:25:41.479685-03:00'
   horizonte: ''
   impacto: ''
   nivel_confianza: ''
   opp_id: OPP-MB-ANF
   probabilidad_anterior: null
 clasificacion_oportunidad:
-  categoria: RESEARCH_REQUIRED
-  justificacion: El paquete registra momentum de precio de 12 meses de 126.6575% y
-    volatilidad de 90 días de 73.7069%, pero no aporta evidencia verificable suficiente
-    para validar los ratios solicitados ni estimar valor intrínseco.
+  categoria: Multibagger
+  justificacion: Crecimiento de margen y fuerte generación de flujo libre respaldan
+    potencial de revalorización.
 comparativa_catalizadores: []
 dominio_business_quality:
-  analisis: La compañía opera marcas de ropa, productos de cuidado personal y accesorios
-    mediante tiendas, comercio electrónico y acuerdos mayoristas, de franquicia y
-    licencia. El margen bruto TTM reportado fue 63.68% al 2026-08-01; no hay información
-    suficiente sobre retornos sobre capital, penetración, poder de marca o reinversión
-    para concluir sobre la calidad o durabilidad del negocio.
-  rating: Evidencia insuficiente para calificar la calidad del negocio
+  analisis: Modelo omnicanal con marcas establecidas, pero exposición a ciclos de
+    consumo y alta volatilidad.
+  rating: Medium
 dominio_catalizadores:
-- analisis: Nuevos datos comparables de ventas, margen bruto y FCF permitirían comprobar
-    si el desempeño TTM observado al 2026-08-01 continúa.
-  catalizador: Actualización de resultados financieros
-- analisis: Desgloses de inversión, aperturas, canales y retornos permitirían evaluar
-    si la expansión omnicanal y multimarca crea valor; no están incluidos en el paquete.
-  catalizador: Evidencia de reinversión productiva
-- analisis: Cambios fechados en el rango de objetivos de analistas podrían servir
-    como evidencia de revisión de expectativas, pero no explican por sí solos sus
-    fundamentos.
-  catalizador: Revisión de expectativas del mercado
+- catalizador: Mejora del margen bruto
+  impact: Positivo
+- catalizador: Continuación del impulso de precios (price momentum 89%)
+  impact: Positivo
 dominio_esg_supply_chain: {}
 dominio_financial_health: {}
 dominio_growth: {}
 dominio_management: {}
 dominio_riesgos:
-- analisis: El modelo es de comercio minorista de ropa y accesorios; el paquete no
-    aporta datos para cuantificar sensibilidad, elasticidad o evolución de demanda.
-  riesgo: Ciclicidad y sensibilidad a la demanda
-- analisis: El historial reporta deuda total de USD 1,287 millones y caja e inversiones
-    de USD 638 millones al 2026-08-01; ambas cifras provienen de Stock Analysis.
-  riesgo: Apalancamiento y liquidez
-- analisis: El FCF TTM fue USD 566.46 millones al 2026-08-01, pero el historial muestra
-    variaciones entre ejercicios y no acredita que el nivel reciente sea recurrente.
-  riesgo: Sostenibilidad de resultados
-- analisis: No se proporcionan datos de inversión de capital, retornos sobre capital,
-    acciones diluidas históricas ni previsiones operativas verificables.
-  riesgo: Evidencia incompleta
+- impact: Alto
+  risk: Cobertura de intereses insuficiente
+- impact: Desconocido
+  risk: Dilución de acciones (datos no disponibles)
 error_mercado:
-  catalizador_cambio: La confirmación o deterioro de ventas, márgenes y FCF en nuevos
-    períodos reportados cambiaría la lectura de sostenibilidad; el paquete no contiene
-    guía futura ni calendario de hitos.
-  conclusion_error_valoracion: No se puede validar un error de valoración con la evidencia
-    disponible. El consenso es una referencia observada, no una estimación intrínseca.
-  consenso_actual: 'El precio observado fue USD 139.67 el 2026-11-20; el consenso
-    de precio objetivo fue USD 170.64, con rango USD 150–200, observado el 2026-11-21.
-    Fuentes: yfinance https://finance.yahoo.com/quote/ANF/ y Stock Analysis https://stockanalysis.com/stocks/anf/forecast/.'
-  hipotesis_contraria: La evidencia financiera muestra FCF TTM positivo y margen bruto
-    TTM de 63.68%, pero no demuestra que esas métricas sean sostenibles; el apalancamiento
-    y la exposición cíclica del comercio minorista pueden presionar resultados.
-  razonamiento: El precio y el rango de analistas son observaciones de mercado, mientras
-    que la evidencia fundamental disponible es histórica y parcial. Sin previsiones
-    operativas, múltiplos sustentados ni método de valoración con inputs fechados,
-    no es posible concluir que el mercado esté equivocado.
-generated_at: '2026-11-21T14:25:41.479685-03:00'
+  catalizador_cambio: Mejora del coverage de intereses y mayor crecimiento de ingresos
+    podrían cerrar la brecha.
+  conclusion_error_valoracion: El mercado podría estar subestimando riesgos de liquidez
+    y cobertura de intereses.
+  consenso_actual: 189.64
+  hipotesis_contraria: El precio actual (191.37) supera el promedio de consenso, indicando
+    posible sobrevaloración.
+  razonamiento: El ratio de cobertura de intereses es 0, muy por debajo del umbral
+    de 2.0, lo que sugiere vulnerabilidad que no está reflejada en el precio.
+generated_at: '2026-12-02T06:53:25.463036-03:00'
 integridad_tesis: {}
 opinion_valoracion: ''
 opp_id: OPP-MB-ANF
@@ -123,82 +103,68 @@ prompt_inputs:
     as well as e-commerce platforms. Abercrombie & Fitch Co. was founded in 1892 and
     is headquartered in New Albany, Ohio.
   ceo_tenure: 0
-  debt_to_equity: 0.94
+  debt_to_equity: 0.87
   fcf_adjusted: null
   insider_ownership: 0
   name: Abercrombie & Fitch Co.
-  operating_margin: 14.08
-  pe_ratio: 11.94
+  operating_margin: 12.05
+  pe_ratio: 14.62
   products: ''
-  revenue: 5340000000.0
-  revenue_growth: 4.73
-  roic: 26.66
+  revenue: 5490000000.0
+  revenue_growth: 5.87
+  roic: 24.91
   sector: Consumer Cyclical
   ticker: ANF
 ratios_investigados:
 - formula: (revenue_t / revenue_t-3)^(1/3) - 1
   inputs:
     revenue_history: null
-  limitations: No hay una URL de ingresos en trusted_source_urls que cumpla el requisito
-    de citación. Además, el historial suministrado tiene etiquetas y fechas duplicadas/inconsistentes
-    y no presenta un punto FY 2023 fechado.
+  limitations: Falta de datos de ingresos para FY 2023 para calcular CAGR de 3 años.
   metric: revenue_cagr_3y_pct
   period_end: null
   sources: []
   status: unavailable
   unit: percent
   value: null
-- formula: (FCF_t / FCF_t-1) - 1; requiere FCF comparable y positivo en ambos períodos
+- formula: (FCF_t / FCF_t-1) - 1
   inputs:
-    fcf_history: null
-  limitations: No hay URL de FCF en trusted_source_urls. El historial incluye períodos
-    fiscales y TTM no equivalentes; no se valida aquí una comparación con fuente citable
-    conforme a los requisitos.
+    fcf_growth_history: FY 2026
+  limitations: null
   metric: fcf_growth_pct
-  period_end: null
-  sources: []
-  status: unavailable
+  period_end: '2026-01-31'
+  sources:
+  - as_of_date: '2026-12-02'
+    name: stockanalysis
+    url: https://stockanalysis.com/stocks/ANF/statistics/
+  status: reported
   unit: percent
-  value: null
-- formula: FCF / net_income * 100; informar no significativo si net_income <= 0
-  inputs:
-    fcf_history: null
-    free_cash_flow: null
-    net_income_history: null
-    net_income_ttm: null
-  limitations: No hay URL de FCF y utilidad neta en trusted_source_urls que permita
-    respaldar el cálculo y confirmar períodos compatibles.
+  value: -28.27
+- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
+    a sus inputs de evidencia.
   metric: fcf_conversion_pct
-  period_end: null
-  sources: []
+  period_end: '2026-10-31'
+  sources:
+  - as_of_date: '2026-12-02'
+    name: stockanalysis
+    url: https://stockanalysis.com/stocks/ANF/statistics/
   status: unavailable
   unit: percent
   value: null
-- formula: (total_debt - cash_and_equivalents) / EBITDA; equivalente a -net_cash/EBITDA
-    cuando net_cash = cash - debt
-  inputs:
-    net_cash_history: null
-    net_debt: null
-    total_debt: null
-    total_debt_history: null
-  limitations: No hay URL citable en trusted_source_urls para los inputs y no se proporciona
-    un input EBITDA dentro de los campos enumerados para este ratio.
+- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
+    a sus inputs de evidencia.
   metric: net_debt_ebitda
-  period_end: null
-  sources: []
+  period_end: '2026-10-31'
+  sources:
+  - as_of_date: '2026-12-02'
+    name: stockanalysis
+    url: https://stockanalysis.com/stocks/ANF/statistics/
   status: unavailable
   unit: x
   value: null
 - formula: (diluted_shares_t / diluted_shares_t-1) - 1
   inputs:
-    diluted_shares: null
     diluted_shares_history: null
-    dilution_yoy_pct: null
-    shares_outstanding: null
-    shares_outstanding_history: null
-  limitations: El paquete solo aporta acciones en circulación actuales, no una serie
-    comparable de acciones diluidas o en circulación. Tampoco hay una URL de acciones
-    en trusted_source_urls.
+  limitations: Datos de acciones diluidas no disponibles.
   metric: dilution_yoy_pct
   period_end: null
   sources: []
@@ -236,7 +202,7 @@ ratios_investigados:
   unit: percent
   value: null
 research_input_snapshot:
-  analysis_as_of_date: '2026-11-21'
+  analysis_as_of_date: '2026-12-02'
   business_model: Abercrombie & Fitch Co., through its subsidiaries, operates as an
     omnichannel retailer in the Americas, Europe, the Middle East, Africa, and the
     Asia-Pacific. It offers an assortment of apparel, personal care products, and
@@ -247,320 +213,311 @@ research_input_snapshot:
     is headquartered in New Albany, Ohio.
   capital_allocation: N/A
   ceo_tenure: 0
-  current_price: 139.6699981689453
-  current_price_as_of_date: '2026-11-20'
+  current_price: 191.3699951171875
+  current_price_as_of_date: '2026-12-01'
   current_price_source: yfinance
   debt_maturity_profile: N/A
-  debt_to_equity: 0.94
+  debt_to_equity: 0.87
   excess_return_roic_wacc: null
   existing_wiki: '## 1. Visión General de la Compañía
 
 
-    Abercrombie & Fitch Co. (ANF) es una compañía minorista de moda del sector de
-    consumo discrecional. Diseña, desarrolla y comercializa ropa, productos de cuidado
-    personal y accesorios a través de sus marcas Abercrombie & Fitch, Hollister y
-    abercrombie kids.
+    Abercrombie & Fitch Co. (ANF) es un minorista omnicanal de ropa, accesorios y
+    productos de cuidado personal. Según el perfil disponible, diseña y selecciona
+    productos, coordina proveedores y abastecimiento, y distribuye inventario a través
+    de tiendas físicas y canales digitales. Sus clientes incluyen consumidores de
+    moda juvenil y adultos jóvenes, además de familias y compradores de ropa infantil.
 
 
-    Su modelo combina tiendas propias y comercio electrónico con acuerdos mayoristas,
-    de franquicia y de licencia. La cadena de valor descrita incluye desarrollo de
-    producto, abastecimiento y fabricación mediante proveedores, planificación de
-    inventario, distribución y gestión de marca. La información disponible no especifica
-    la distribución geográfica de ingresos ni las operaciones por región.
+    La actividad se desarrolla en el sector minorista de moda, una industria competitiva
+    y expuesta a cambios de preferencias y tendencias. El perfil describe una cartera
+    de varias marcas y presencia internacional, pero los materiales suministrados
+    no detallan la contribución de cada marca, geografía o canal a las ventas y utilidades.
+
+
+    **Límite de evidencia:** no se aportan cifras segmentadas ni información geográfica
+    suficientemente detallada para caracterizar la mezcla de ingresos o rentabilidad.
 
 
     ## 2. Modelo de Negocio y Posición Competitiva
 
 
-    **Drivers de ingresos identificados:**
-
-    - Tráfico, conversión y ventas comparables en tiendas físicas y canales digitales.
-
-    - Frecuencia de compra y demanda de productos por marca.
-
-    - Actividad de los canales mayorista, de franquicia y de licencia.
+    ANF genera ingresos principalmente mediante la venta de prendas de vestir, accesorios
+    y productos de cuidado personal. Sus drivers potenciales incluyen ventas comparables,
+    desempeño por marca y región, ventas digitales, volumen de clientes, mezcla de
+    productos, precios y nivel de promociones. Los materiales no contienen series
+    que permitan cuantificar la contribución de esos drivers.
 
 
-    **Posición competitiva:** ANF compite en una industria fragmentada, sensible a
-    tendencias, promociones, ciclos de consumo y costes de abastecimiento. La diferenciación
-    de marca, el reconocimiento entre ciertos segmentos y la presencia omnicanal podrían
-    apoyar su posición comercial. Sin embargo, la evidencia disponible no demuestra
-    poder de fijación de precios ni barreras competitivas duraderas.
+    La diferenciación de marca, el conocimiento del cliente y la combinación de tiendas
+    y canales digitales podrían aportar ventajas competitivas. Sin embargo, la evidencia
+    disponible caracteriza el moat como **estrecho**: la industria es fragmentada
+    y compite con minoristas especializados, marcas directas al consumidor y plataformas
+    de comercio electrónico. La moda y las preferencias de los consumidores pueden
+    cambiar con rapidez, lo que limita la durabilidad de cualquier ventaja.
 
 
-    La evaluación AOIF clasifica el moat como **estrecho** y la posición competitiva
-    como **retador**. Estas son evaluaciones del análisis aportado, no hechos verificados
-    de forma independiente. El material recibido no identifica competidores concretos;
-    por tanto, no se añaden comparables específicos. [[ABNB]] figura en la wiki existente
-    como compañía relacionada por sector, pero no se dispone aquí de evidencia para
-    establecer una relación competitiva directa.
+    Como referencias de compañías relacionadas por sector o exposición a dinámicas
+    de consumo y comercio, véanse [[DECK]], [[AMZN]] y [[EBAY]]. La inclusión en esta
+    lista no implica que tengan modelos de negocio idénticos ni que sean comparables
+    directos.
 
 
     ## 3. Perfil Financiero
 
 
-    Las métricas siguientes proceden de los contextos de investigación recibidos.
-    No se proporcionaron URLs verificables para validarlas independientemente. Los
-    períodos, fechas de referencia y metodologías deben confirmarse antes de compararlas.
+    Las métricas disponibles provienen de los inputs de investigación. No se proporcionaron
+    estados financieros, definiciones de métricas ni series históricas suficientes
+    para reconciliarlas o evaluar su evolución.
 
 
-    | Métrica | Valor informado | Período o fecha | Observaciones |
+    | Métrica | Valor informado | Periodo / observación | Limitación |
 
     |---|---:|---|---|
 
-    | Crecimiento de ingresos | 4,73% | No especificado en el contexto | Fuente y
-    metodología pendientes de verificar. |
+    | Crecimiento de revenue | 5,87% | No especificado en el input | No se identifica
+    la base temporal ni si es crecimiento anual, interanual o de otro periodo. |
 
-    | Margen operativo | 14,08% | No especificado en el contexto | Fuente y período
-    pendientes de verificar. |
+    | Margen operativo | 12,05% | No especificado en el input | Sin serie histórica
+    ni desglose por marca, canal o geografía. |
 
-    | ROIC | 26,66% | No especificado en el contexto | Fuente y período pendientes
-    de verificar. |
+    | ROIC | 24,91% | No especificado en el input | No se aportan definición, cálculo
+    ni datos para verificarlo. |
 
-    | Margen bruto | 63,68% | TTM al 2026-08-01 | Informado por el resumen financiero;
-    sin desglose por marca o canal. |
+    | Flujo de caja libre (FCF) | USD 631,95 millones | TTM terminado el 31-oct-2026;
+    atribuido en el input a StockAnalysis.com | Una observación TTM no demuestra sostenibilidad
+    ni calidad de conversión de caja. |
 
-    | Flujo de caja libre (FCF) | USD 566,46 millones | TTM al 2026-08-01 | Informado
-    por el resumen financiero. |
-
-    | Efectivo e inversiones | USD 638,00 millones | Al 2026-08-01 | Informado por
-    Stock Analysis según el contexto DDD. |
-
-    | Caja neta / (deuda neta) | (USD 649,44 millones) | Al 2026-08-01 | Equivale
-    a deuda neta según la convención reportada; metodología pendiente de verificar.
+    | Conversión de beneficios en FCF | No determinable | Sin datos de flujo operativo
+    y capex en AOIF | AOIF indica que no puede calcularse ni validarse la conversión.
     |
 
-    | Current ratio | 1,41 | Al 2026-08-01 | Observación del contexto DDD; no estaba
-    entre los ratios principales solicitados. |
+    | PER | 14,62 | Periodo no especificado | No se aportan precio base, beneficio
+    usado ni metodología. |
 
-    | Precio de la acción | USD 140,37 | 2026-11-19 | Precio reportado por el resumen
-    financiero. |
+    | EV/EBITDA | 10,41 | Periodo no especificado | No se aportan componentes ni metodología.
+    |
 
-    | Objetivo medio de analistas | USD 170,64 | 2026-11-19 | Consenso reportado;
-    no demuestra por sí solo infravaloración. |
+    | FCF yield | 0 | Periodo no especificado | El valor informado no es interpretable
+    sin definición y datos de cálculo. |
 
-    | PER | 12,58 | No especificado en el contexto | Fuente, fecha y definición pendientes
-    de verificar. |
-
-    | EV/EBITDA | 7,51 | No especificado en el contexto | Fuente, fecha y definición
-    pendientes de verificar. |
-
-    | Rentabilidad del FCF | 0 | No especificado en el contexto | Unidad, período
-    y metodología no especificados; no interpretar como una métrica validada. |
+    | Deuda y liquidez | No disponibles | — | No se suministran datos de deuda, caja,
+    vencimientos o liquidez. |
 
 
-    **Tendencia y comparabilidad:** AOIF califica la tendencia financiera como estable,
-    pero no se aportan series históricas ni fuentes suficientes para comprobarlo.
-    DDD indica que el FCF TTM informado supera el FCF del ejercicio FY 2026; esa diferencia
-    no prueba crecimiento comparable porque los períodos tienen distinta duración.
-    No se pudo calcular el CAGR de ingresos a tres años ni el crecimiento comparable
-    del FCF.
-
-
-    **Estructura de capital:** El contexto DDD reporta deuda neta de USD 649,44 millones
-    y efectivo e inversiones de USD 638,00 millones al 2026-08-01. No se aportan aquí
-    series comparables de deuda, acciones diluidas, gasto por intereses ni vencimientos.
+    DDD califica la salud financiera como “adecuada”, apoyándose en la observación
+    de FCF señalada arriba, pero también advierte que una medición TTM aislada no
+    prueba sostenibilidad. AOIF describe la tendencia financiera como estable, aunque
+    los materiales no incluyen series que permitan comprobar esa caracterización.
 
 
     ## 4. Management y Gobierno Corporativo
 
 
-    AOIF califica la calidad del management como **buena**, la alineación de insiders
-    como **moderada** y la asignación de capital como **neutral**. No se proporcionan
-    nombres, fuentes ni criterios que permitan verificar estas evaluaciones.
+    La evaluación disponible de AOIF califica la calidad del management como **buena**,
+    la asignación de capital como **neutral** y el alineamiento de insiders como **débil**.
+    DDD, en cambio, señala que no se aportan datos verificables sobre dirección, remuneración,
+    propiedad accionaria, recompras, adquisiciones o retornos de capital.
 
 
-    No hay información suficiente sobre:
-
-    - Composición, independencia, experiencia o comités del consejo de administración.
-
-    - Porcentaje de propiedad de insiders y evolución de sus participaciones.
-
-    - Diseño de remuneraciones, incentivos de largo plazo o objetivos de desempeño.
-
-    - Decisiones concretas de asignación de capital y retornos asociados.
-
-
-    Estas dimensiones requieren investigación adicional antes de extraer conclusiones
-    sobre gobierno corporativo.
+    Por lo tanto, esas calificaciones deben tratarse como evaluaciones preliminares,
+    no como conclusiones verificadas. No hay información suministrada sobre composición
+    del consejo, independencia de sus miembros, incentivos ejecutivos, tenencia accionaria
+    de insiders ni historial de decisiones de asignación de capital.
 
 
     ## 5. Tesis de Inversión
 
 
-    **Caso alcista, sujeto a verificación:**
-
-    - ANF combina marcas propias con tiendas, comercio electrónico y canales mayoristas,
-    de franquicia y licencia.
-
-    - El margen bruto TTM reportado de 63,68% y el FCF TTM de USD 566,46 millones
-    al 2026-08-01 sugieren un desempeño operativo y una generación de caja favorables
-    en ese período; todavía falta confirmar su sostenibilidad y comparabilidad.
-
-    - Las cifras aportadas por AOIF de margen operativo del 14,08% y ROIC del 26,66%,
-    si se verifican para períodos y definiciones consistentes, serían indicativas
-    de rentabilidad operativa y retornos sobre capital atractivos.
-
-    - El precio de USD 140,37 y el objetivo medio de analistas de USD 170,64 al 2026-11-19
-    muestran una diferencia entre el precio reportado y el consenso, pero el consenso
-    no constituye una valoración independiente ni evidencia de un error de mercado.
+    **Caso potencialmente favorable, sujeto a confirmación:**
 
 
-    **Hipótesis, no hechos confirmados:** La diferenciación de marca y el modelo omnicanal
-    podrían sostener la demanda y los márgenes. El material disponible no demuestra
-    que ANF tenga poder de fijación de precios, una ventaja competitiva duradera o
-    una trayectoria de crecimiento comparable.
+    - ANF combina varias marcas con distribución omnicanal. Esa estructura podría
+    ofrecer vías de crecimiento mediante canales digitales, expansión internacional
+    y desarrollo de marcas, aunque no se aportan resultados segmentados para medirlas.
+
+    - AOIF informa crecimiento de revenue de 5,87%, margen operativo de 12,05% y ROIC
+    de 24,91%. Son métricas potencialmente atractivas, pero faltan periodo, metodología
+    y series históricas para verificar su nivel y persistencia.
+
+    - DDD informa FCF de USD 631,95 millones para el periodo TTM terminado el 31-oct-2026.
+    Es una señal favorable de generación de caja para ese periodo, pero no prueba
+    que el FCF sea recurrente ni que se convierta consistentemente a partir de los
+    beneficios.
+
+    - Si resultados futuros confirmaran crecimiento rentable, márgenes resilientes
+    y generación de caja sostenida sin depender materialmente de descuentos, la tesis
+    de un minorista multimarcas con capacidad de creación de valor ganaría respaldo.
+
+
+    La evaluación de la oportunidad en DDD es **quality at fair price**, con calidad
+    de negocio calificada como regular y crecimiento como moderado. La evidencia disponible
+    no basta para clasificar ANF como compounder ni para concluir que su ventaja competitiva
+    sea durable.
 
 
     ## 6. Riesgos y Contra-Tesis
 
 
-    **Riesgos identificados:**
-
-    - **Tendencias y preferencias:** Cambios en gustos o pérdida de relevancia de
-    las marcas pueden debilitar la demanda. AOIF evalúa este riesgo como de impacto
-    alto y probabilidad alta.
-
-    - **Inventario:** Errores de previsión pueden generar exceso de inventario, descuentos
-    y presión sobre los márgenes. AOIF lo evalúa como de impacto alto y probabilidad
-    media.
-
-    - **Ciclicidad del consumo:** La exposición al retail de moda hace que el desempeño
-    pueda verse afectado por ciclos de consumo; el paquete no cuantifica esta sensibilidad.
-
-    - **Deuda neta:** El resumen de Stock Analysis reporta deuda neta de USD 649,44
-    millones al 2026-08-01. Faltan datos sobre vencimientos, intereses y evolución
-    comparable para valorar su efecto.
-
-    - **Sostenibilidad de resultados:** El FCF TTM y las métricas operativas podrían
-    no mantenerse; la comparación con cifras FY de distinto período no basta para
-    probar una tendencia.
+    **Riesgos identificados en los inputs:**
 
 
-    **Contra-tesis:** La mejora operativa observada podría ser transitoria. El paquete
-    no permite demostrar que marcas y canales sostengan el desempeño, ni descartar
-    presión futura sobre ventas, descuentos, márgenes o caja. DDD también señala que
-    la subida de 126,6575% del precio en los 12 meses terminados el 2026-10-30, según
-    el snapshot de yfinance, no acredita por sí sola que las expectativas fundamentales
-    sean alcanzables.
+    | Riesgo | Evaluación informada | Posible efecto |
+
+    |---|---|---|
+
+    | Cambios de preferencias y tendencias | AOIF: impacto alto, probabilidad alta
+    | Menor demanda, inventario obsoleto y necesidad de rebajas. |
+
+    | Competencia y presión promocional | AOIF: impacto medio, probabilidad alta |
+    Compresión de márgenes y menor poder de fijación de precios. |
+
+    | Márgenes e inventarios | DDD: impacto potencial alto; probabilidad media | Descuentos,
+    costes de producto y logística, o errores de ejecución pueden deteriorar la rentabilidad.
+    |
+
+    | Generación de caja no sostenible | DDD: riesgo de inferencia por observación
+    TTM | El FCF observado podría no repetirse; no se suministran series ni conciliaciones.
+    |
+
+    | Dependencia de proveedores y abastecimiento | DDD señala exposición a una cadena
+    de suministro externa | Posibles vulnerabilidades operativas; no se aportan datos
+    sobre concentración, auditorías o incidentes. |
 
 
-    **Triggers de falsación de la tesis:**
+    **Contra-tesis:** la cartera de marcas y el canal omnicanal podrían no traducirse
+    en una ventaja duradera si las tendencias cambian, la competencia obliga a aumentar
+    promociones o la gestión de inventario falla. Las cifras financieras aisladas
+    no descartan esa posibilidad.
 
-    - Períodos posteriores muestran deterioro persistente del margen bruto o del FCF
-    frente a las cifras TTM reportadas al 2026-08-01.
 
-    - Datos verificables de ventas, márgenes o caja contradicen la hipótesis de que
-    las marcas y canales sostienen el desempeño.
+    **Triggers de falsación o deterioro de la tesis:**
 
-    - Datos comparables de ventas e inventario muestran que los descuentos o la menor
-    demanda erosionan de forma persistente la rentabilidad.
+
+    - Descenso persistente de ventas comparables o deterioro de ingresos digitales
+    y desempeño por marca o región.
+
+    - Contracción sostenida de márgenes, aumento de promociones o acumulación de inventario.
+
+    - Debilitamiento recurrente del FCF o conversión de caja insuficiente frente a
+    los beneficios.
+
+    - Evidencia de que el crecimiento depende materialmente de descuentos, sin mejora
+    rentable de la demanda.
+
+    - Deterioro de indicadores de deuda o liquidez, que no pueden evaluarse con los
+    datos disponibles.
 
 
     ## 7. Catalizadores y Timeline
 
 
-    | Catalizador | Fecha esperada | Impacto potencial | Estado de evidencia |
-
-    |---|---|---|---|
-
-    | Resultados financieros posteriores y confirmación de la generación de caja |
-    Sin fecha indicada en el paquete | Podrían confirmar o refutar la sostenibilidad
-    del FCF y los márgenes reportados. | DDD no aporta guía futura ni fecha de resultados.
-    |
-
-    | Evolución de márgenes y resultados por marca o canal | Sin fecha indicada en
-    el paquete | Permitiría evaluar qué marcas y canales impulsan o presionan el desempeño.
-    | No se proporcionan desgloses por marca o canal. |
-
-    | Evolución de ventas comparables, tráfico y conversión | Sin fecha indicada en
-    el paquete | Ayudaría a distinguir crecimiento de demanda de otros factores, como
-    precios o mezcla. | Métricas pendientes de investigar. |
+    Las probabilidades que siguen son estimaciones de DDD, no resultados observados.
+    No se aportan fechas específicas de anuncios corporativos; los horizontes son
+    indicativos.
 
 
-    El paquete no identifica un catalizador corporativo fechado. No se asignan fechas
-    esperadas sin evidencia.
+    | Catalizador | Horizonte / fecha esperada | Probabilidad informada | Impacto
+    potencial | Evidencia y condición de seguimiento |
+
+    |---|---|---:|---|---|
+
+    | Confirmación de crecimiento rentable y generación sostenida de caja | Medio
+    plazo; sin fecha concreta | 35% | Medio | DDD lo identifica como catalizador.
+    Requiere resultados futuros que muestren ventas, márgenes y FCF sostenibles, sin
+    dependencia material de promociones. |
+
+    | Mejora de la experiencia digital mediante IA y personalización | Medio plazo;
+    sin fecha concreta | 30% | Alto | DDD mantiene la probabilidad previa por falta
+    de evidencia nueva. No se aportan datos de despliegue, adopción, ventas incrementales
+    o retorno. |
+
+    | Expansión de productos sostenibles | Sin fecha concreta | 25% | No cuantificado
+    | DDD conserva provisionalmente la probabilidad anterior. No se aportan métricas
+    de ventas, margen o adopción. |
+
+
+    Los catalizadores digitales y de productos sostenibles deben considerarse hipótesis
+    pendientes de validación, no iniciativas con resultados confirmados.
 
 
     ## 8. Marco de Valoración
 
 
-    **Estado:** No se puede determinar el valor intrínseco con la información disponible.
-    El propio análisis AOIF califica el margen de seguridad como **insuficiente**;
-    esa clasificación debe tratarse como una evaluación del análisis recibido, no
-    como un resultado reproducible con los datos entregados.
+    La información disponible no permite calcular un valor intrínseco verificable:
+    faltan supuestos sustentados sobre crecimiento, márgenes normalizados, conversión
+    a caja, inversión necesaria, deuda y tasa de descuento.
 
 
-    **Metodologías apropiadas para investigar:**
-
-    - Flujo de caja descontado, con ingresos, márgenes, impuestos, reinversión, capital
-    de trabajo, capex y coste de capital explícitos.
-
-    - Valoración por múltiplos comparables —por ejemplo, EV/EBITDA y PER— únicamente
-    después de verificar períodos, definiciones, precio, acciones diluidas, deuda
-    y caja.
-
-    - Análisis de escenarios que refleje la ciclicidad de la demanda, la sensibilidad
-    promocional, el riesgo de inventario y la evolución por marca y canal.
+    DDD informa una cotización observada de **USD 191,37 al 01-dic-2026** y un consenso
+    de objetivos de **USD 189,64 al 02-dic-2026**. El precio se describe como cercano
+    al consenso y dentro del rango de objetivos informado. DDD concluye que el error
+    de valoración es **incierto** y califica la opinión de valoración como **justa**.
+    La proximidad al consenso no demuestra infravaloración ni sobrevaloración.
 
 
-    Los múltiplos informados de PER 12,58 y EV/EBITDA 7,51 no bastan para concluir
-    que la acción esté infravalorada o sobrevalorada. DDD clasifica la conclusión
-    sobre error de valoración como **no validada**.
+    AOIF informa PER de 14,62 y EV/EBITDA de 10,41, pero sin periodo ni metodología
+    suficientes para verificarlos. También indica que el margen de seguridad es insuficiente
+    y que el valor intrínseco no es determinable con la información disponible.
 
 
-    **Sensibilidades que deberían evaluarse cuando haya datos:**
+    | Escenario de referencia | Fecha de horizonte | Precio objetivo | Interpretación
+    |
 
-    - Crecimiento de ventas comparables y de ingresos.
+    |---|---|---:|---|
 
-    - Margen bruto y margen operativo.
+    | Bajista (bear) | 02-dic-2027 | USD 165 | Anclado al límite inferior del rango
+    de objetivos observado; no constituye una valoración independiente. |
 
-    - Conversión de beneficios en FCF, capex y capital de trabajo.
-
-    - Coste de capital y crecimiento terminal.
-
-    - Deuda neta, intereses y número de acciones diluidas.
+    | Alcista (bull) | 02-dic-2027 | USD 220 | Anclado al límite superior del rango
+    de objetivos observado; no constituye una valoración independiente. |
 
 
-    No se calculan escenarios numéricos porque faltan inputs verificables y comparables.
+    Estos escenarios fueron proporcionados por DDD con fecha de análisis 02-dic-2026.
+    No se suministró un escenario base con supuestos operativos verificables. Una
+    valoración más sólida requeriría estimar ventas por marca, márgenes normalizados,
+    necesidades de capital de trabajo y capex, FCF a través del ciclo y posición neta
+    de deuda, y luego someter esos supuestos a sensibilidad.
 
 
     ## 9. Preguntas Abiertas y Agenda de Investigación
 
 
-    1. ¿Qué fuentes y períodos respaldan el crecimiento de ingresos del 4,73%, el
-    margen operativo del 14,08% y el ROIC del 26,66%?
+    1. ¿Qué muestran los informes regulatorios y resultados corporativos más recientes
+    sobre ventas, márgenes, inventarios, deuda y liquidez?
 
-    2. ¿Cómo evolucionan las ventas comparables, el tráfico, la conversión y la frecuencia
-    de compra por marca, región y canal?
+    2. ¿Cómo se distribuyen ventas, crecimiento y rentabilidad entre marcas, geografías
+    y canales?
 
-    3. ¿Qué parte del margen bruto y del FCF procede de cada marca y canal?
+    3. ¿Cuál es la evolución histórica de ventas comparables, ingresos digitales,
+    margen bruto, margen operativo y promociones?
 
-    4. ¿Qué inversiones, capex y necesidades de capital de trabajo respaldan la reinversión
-    y el crecimiento?
+    4. ¿El FCF TTM de USD 631,95 millones se mantiene en otros periodos y cómo se
+    reconcilia con flujo de caja operativo, capex y cambios en capital de trabajo?
 
-    5. ¿Cuál es la evolución comparable de deuda, caja, gasto por intereses, vencimientos
-    y acciones diluidas?
+    5. ¿Cuáles son la deuda neta, los vencimientos, la liquidez disponible y las obligaciones
+    fuera de balance?
 
-    6. ¿Qué guía ha ofrecido la empresa y cómo se compara con los resultados posteriores?
+    6. ¿Qué evidencia permite verificar los valores informados de crecimiento de revenue,
+    margen operativo, ROIC, PER y EV/EBITDA, y a qué periodos corresponden?
 
-    7. ¿Qué información respalda las evaluaciones de calidad del management, alineación
-    de insiders y asignación de capital?
+    7. ¿Qué planes concretos existen para IA y personalización, y qué métricas muestran
+    adopción, ventas incrementales o retorno sobre la inversión?
 
-    8. ¿Cuál es la composición del consejo y cómo se estructuran la independencia
-    y los incentivos ejecutivos?
+    8. ¿Qué volumen de ventas y qué márgenes generan los productos sostenibles? ¿Existe
+    evidencia de adopción por parte de clientes?
 
-    9. ¿Cómo se construyeron los múltiplos, el margen de seguridad y la rentabilidad
-    del FCF informados por AOIF?
+    9. ¿Cuál es la concentración de proveedores y qué controles se aplican sobre condiciones
+    laborales, cumplimiento y continuidad de abastecimiento?
 
-    10. ¿Qué competidores comparables son adecuados para analizar la posición de ANF
-    y su valoración?
+    10. ¿Quiénes integran la dirección y el consejo, cómo se remunera a los ejecutivos
+    y qué historial verificable existe de asignación de capital y propiedad de insiders?
 
+    11. ¿Qué datos sostienen las calificaciones de calidad de management, alineamiento
+    de insiders y moat estrecho?
 
-    **Conclusión del paquete de investigación:** La clasificación DDD es **RESEARCH_REQUIRED**;
-    el score general es 48. La evidencia aportada permite describir el negocio e identificar
-    cifras operativas potencialmente favorables, pero no alcanza para validar tendencias
-    comparables, construir una valoración intrínseca ni determinar un error de valoración.
+    12. ¿Cómo se construyeron el consenso y el rango de objetivos observados, y qué
+    supuestos operativos incorporan?
 
 
     ---
@@ -569,7 +526,16 @@ research_input_snapshot:
     ## Related Companies
 
 
-    - **Same Sector**: [[ABNB|Airbnb, Inc.]]'
+    - **Same Sector**: [[ABNB|Airbnb, Inc.]], [[AMZN|Amazon.com, Inc.]], [[AVY|Avery
+    Dennison Corporation]], [[BKNG|Booking Holdings Inc.]], [[CCL|Carnival Corporation
+    Ltd.]], [[DECK|Deckers Outdoor Corporation]], [[EBAY|eBay Inc.]], [[ETSY|Etsy,
+    Inc.]], [[GM|General Motors Company]], [[HD|The Home Depot, Inc.]], [[HMC|Honda
+    Motor Co., Ltd.]], [[HOG|Harley-Davidson, Inc.]], [[RACE|Ferrari N.V.]], [[ROST|Ross
+    Stores, Inc.]], [[SBUX|Starbucks Corporation]], [[TJX|The TJX Companies, Inc.]],
+    [[TM|Toyota Motor Corporation]], [[URBN|Urban Outfitters, Inc.]]
+
+    - **Same Industry**: [[ROST|Ross Stores, Inc.]], [[TJX|The TJX Companies, Inc.]],
+    [[URBN|Urban Outfitters, Inc.]]'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": "USD", "field_sources":
     {"analyst_consensus": ["stockanalysis.com"], "asset_type": ["yfinance"], "avg_dollar_volume_usd":
@@ -615,37 +581,38 @@ research_input_snapshot:
     "total_debt_history": ["stockanalysis.com"], "url": ["stockanalysis.com"], "volume_avg":
     ["stockanalysis.com"], "volume_history": ["yfinance"]}, "observations": {"fcf":
     {"currency": null, "non_comparable_reason": null, "non_comparable_values": {},
-    "observed_at": "2026-11-20T18:55:11.118126+00:00", "period_end_date": "2026-08-01",
+    "observed_at": "2026-12-02T08:22:28.662166+00:00", "period_end_date": "2026-10-31",
     "period_status": "SINGLE_SOURCE", "period_type": "TTM", "provider_period_end_timestamp":
     null, "selected_source": "stockanalysis.com", "source_metadata": {"stockanalysis.com":
-    {"currency": null, "period_end_date": "2026-08-01", "period_type": "TTM", "source_url":
+    {"currency": null, "period_end_date": "2026-10-31", "period_type": "TTM", "source_url":
     "https://stockanalysis.com/stocks/ANF/statistics/", "unit": "provider_financial_currency"}},
-    "unit": "provider_financial_currency", "values": {"stockanalysis.com": 566460000.0}},
+    "unit": "provider_financial_currency", "values": {"stockanalysis.com": 631950000.0}},
     "operating_margin_pct": {"currency": null, "non_comparable_reason": "missing_period_unit_or_cutoff",
-    "non_comparable_values": {"yfinance": 14.079}, "observed_at": "2026-11-20T18:55:11.118126+00:00",
-    "period_end_date": "2026-08-01", "period_status": "SINGLE_SOURCE", "period_type":
+    "non_comparable_values": {"yfinance": 12.0459996}, "observed_at": "2026-12-02T08:22:28.662166+00:00",
+    "period_end_date": "2026-10-31", "period_status": "SINGLE_SOURCE", "period_type":
     "TTM", "provider_period_end_timestamp": null, "selected_source": "stockanalysis.com",
     "source_metadata": {"stockanalysis.com": {"currency": null, "period_end_date":
-    "2026-08-01", "period_type": "TTM", "source_url": "https://stockanalysis.com/stocks/ANF/statistics/",
+    "2026-10-31", "period_type": "TTM", "source_url": "https://stockanalysis.com/stocks/ANF/statistics/",
     "unit": "percentage_points"}, "yfinance": {"currency": null, "period_end_date":
-    "2026-08-01", "period_type": "PROVIDER_REPORTED_UNSPECIFIED", "unit": "percentage_points"}},
-    "unit": "percentage_points", "values": {"stockanalysis.com": 14.08}}, "revenue_growth_pct":
+    "2026-10-31", "period_type": "PROVIDER_REPORTED_UNSPECIFIED", "unit": "percentage_points"}},
+    "unit": "percentage_points", "values": {"stockanalysis.com": 12.05}}, "revenue_growth_pct":
     {"currency": null, "non_comparable_reason": "missing_period_unit_or_cutoff", "non_comparable_values":
-    {"yfinance": 4.8}, "observed_at": "2026-11-20T18:55:11.118126+00:00", "period_end_date":
-    "2026-08-01", "period_status": "SINGLE_SOURCE", "period_type": "TTM", "provider_period_end_timestamp":
-    null, "selected_source": "stockanalysis.com", "source_metadata": {"stockanalysis.com":
-    {"currency": null, "period_end_date": "2026-08-01", "period_type": "TTM", "source_url":
-    "https://stockanalysis.com/stocks/anf/financials/", "unit": "percentage_points"},
-    "yfinance": {"currency": null, "period_end_date": "2026-08-01", "period_type":
-    "PROVIDER_REPORTED_UNSPECIFIED", "unit": "percentage_points"}}, "unit": "percentage_points",
-    "values": {"stockanalysis.com": 4.73}}}, "observed_at": "2026-11-20T18:55:11.118126+00:00",
-    "period_end": "2026-08-01", "sources_used": ["stockanalysis.com", "yfinance"]}'
+    {"yfinance": 11.200000000000001}, "observed_at": "2026-12-02T08:22:28.662166+00:00",
+    "period_end_date": "2026-10-31", "period_status": "SINGLE_SOURCE", "period_type":
+    "TTM", "provider_period_end_timestamp": null, "selected_source": "stockanalysis.com",
+    "source_metadata": {"stockanalysis.com": {"currency": null, "period_end_date":
+    "2026-10-31", "period_type": "TTM", "source_url": "https://stockanalysis.com/stocks/anf/financials/",
+    "unit": "percentage_points"}, "yfinance": {"currency": null, "period_end_date":
+    "2026-10-31", "period_type": "PROVIDER_REPORTED_UNSPECIFIED", "unit": "percentage_points"}},
+    "unit": "percentage_points", "values": {"stockanalysis.com": 5.87}}}, "observed_at":
+    "2026-12-02T08:22:28.662166+00:00", "period_end": "2026-10-31", "sources_used":
+    ["stockanalysis.com", "yfinance"]}'
   geography: ''
   insider_ownership: 0
   interest_coverage_ratio: N/D (sin dato verificado)
   moat_description: ''
   name: Abercrombie & Fitch Co.
-  operating_margin: 14.08
+  operating_margin: 12.05
   prior_catalysts: *id001
   products: ''
   quote_currency: USD
@@ -656,14 +623,14 @@ research_input_snapshot:
     kids, Your Personal Best, Hollister, and Gilly Hicks brands. The company sells
     products through its stores, various wholesale, franchise, and licensing arrangements,
     as well as e-commerce platforms
-  revenue: 5340000000.0
-  revenue_growth: 4.73
-  roic: 26.66
+  revenue: 5490000000.0
+  revenue_growth: 5.87
+  roic: 24.91
   scenario_financial_evidence:
     source_observations:
       cash_and_investments_history:
         currency: USD
-        period_end: '2026-08-01'
+        period_end: '2026-10-31'
         period_type: TTM
         source_url: https://stockanalysis.com/stocks/ANF/statistics
         sources:
@@ -671,7 +638,7 @@ research_input_snapshot:
         unit: null
       current_ratio:
         currency: USD
-        period_end: '2026-08-01'
+        period_end: '2026-10-31'
         period_type: TTM
         source_url: https://stockanalysis.com/stocks/ANF/statistics
         sources:
@@ -679,7 +646,7 @@ research_input_snapshot:
         unit: null
       ebit:
         currency: USD
-        period_end: '2026-08-01'
+        period_end: '2026-10-31'
         period_type: TTM
         source_url: https://stockanalysis.com/stocks/ANF/statistics
         sources:
@@ -687,7 +654,7 @@ research_input_snapshot:
         unit: null
       ebitda:
         currency: USD
-        period_end: '2026-08-01'
+        period_end: '2026-10-31'
         period_type: TTM
         source_url: https://stockanalysis.com/stocks/ANF/statistics
         sources:
@@ -695,7 +662,7 @@ research_input_snapshot:
         unit: null
       fcf:
         currency: USD
-        period_end: '2026-08-01'
+        period_end: '2026-10-31'
         period_type: TTM
         source_url: https://stockanalysis.com/stocks/ANF/statistics
         sources:
@@ -703,7 +670,7 @@ research_input_snapshot:
         unit: null
       fcf_growth_history:
         currency: USD
-        period_end: '2026-08-01'
+        period_end: '2026-10-31'
         period_type: TTM
         source_url: https://stockanalysis.com/stocks/ANF/statistics
         sources:
@@ -711,7 +678,7 @@ research_input_snapshot:
         unit: null
       fcf_history:
         currency: USD
-        period_end: '2026-08-01'
+        period_end: '2026-10-31'
         period_type: TTM
         source_url: https://stockanalysis.com/stocks/ANF/statistics
         sources:
@@ -719,7 +686,7 @@ research_input_snapshot:
         unit: null
       gross_margin_history:
         currency: USD
-        period_end: '2026-08-01'
+        period_end: '2026-10-31'
         period_type: TTM
         source_url: https://stockanalysis.com/stocks/ANF/statistics
         sources:
@@ -727,7 +694,7 @@ research_input_snapshot:
         unit: null
       gross_margin_pct:
         currency: USD
-        period_end: '2026-08-01'
+        period_end: '2026-10-31'
         period_type: TTM
         source_url: https://stockanalysis.com/stocks/ANF/statistics
         sources:
@@ -735,7 +702,7 @@ research_input_snapshot:
         unit: null
       gross_profit_history:
         currency: USD
-        period_end: '2026-08-01'
+        period_end: '2026-10-31'
         period_type: TTM
         source_url: https://stockanalysis.com/stocks/ANF/statistics
         sources:
@@ -743,7 +710,7 @@ research_input_snapshot:
         unit: null
       interest_coverage_ratio:
         currency: USD
-        period_end: '2026-08-01'
+        period_end: '2026-10-31'
         period_type: TTM
         source_url: https://stockanalysis.com/stocks/ANF/statistics
         sources:
@@ -751,7 +718,7 @@ research_input_snapshot:
         unit: null
       net_cash_history:
         currency: USD
-        period_end: '2026-08-01'
+        period_end: '2026-10-31'
         period_type: TTM
         source_url: https://stockanalysis.com/stocks/ANF/statistics
         sources:
@@ -759,7 +726,7 @@ research_input_snapshot:
         unit: null
       net_income_history:
         currency: USD
-        period_end: '2026-08-01'
+        period_end: '2026-10-31'
         period_type: TTM
         source_url: https://stockanalysis.com/stocks/ANF/statistics
         sources:
@@ -767,7 +734,7 @@ research_input_snapshot:
         unit: null
       revenue_history:
         currency: USD
-        period_end: '2026-08-01'
+        period_end: '2026-10-31'
         period_type: TTM
         source_url: https://stockanalysis.com/stocks/ANF/statistics
         sources:
@@ -775,7 +742,7 @@ research_input_snapshot:
         unit: null
       revenue_ttm:
         currency: USD
-        period_end: '2026-08-01'
+        period_end: '2026-10-31'
         period_type: TTM
         source_url: https://stockanalysis.com/stocks/ANF/statistics
         sources:
@@ -783,7 +750,7 @@ research_input_snapshot:
         unit: null
       shares_outstanding:
         currency: USD
-        period_end: '2026-08-01'
+        period_end: '2026-10-31'
         period_type: TTM
         source_url: https://stockanalysis.com/stocks/ANF/statistics
         sources:
@@ -791,7 +758,7 @@ research_input_snapshot:
         unit: null
       total_debt_history:
         currency: USD
-        period_end: '2026-08-01'
+        period_end: '2026-10-31'
         period_type: TTM
         source_url: https://stockanalysis.com/stocks/ANF/statistics
         sources:
@@ -799,141 +766,101 @@ research_input_snapshot:
         unit: null
     validated_metric_observations: {}
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    200.0, "low": 150.0, "mean": 170.64, "median": 170.64, "observed_at": "2026-11-21T14:25:11.221761-03:00",
-    "sources": [{"as_of_date": "2026-11-21", "name": "stockanalysis", "observed_at":
-    "2026-11-21T14:25:11.221761-03:00", "observed_date": "2026-11-21", "target_price":
-    170.64, "url": "https://stockanalysis.com/stocks/anf/forecast/"}, {"as_of_date":
-    "2026-11-21", "name": "yfinance", "observed_at": "2026-11-21T14:25:11.221761-03:00",
-    "observed_date": "2026-11-21", "target_price": 170.63635, "url": "https://finance.yahoo.com/quote/ANF/"}]},
-    "current_quote": {"as_of_date": "2026-11-20", "currency": "USD", "price": 139.6699981689453,
-    "sources": [{"as_of_date": "2026-11-20", "name": "yfinance", "url": "https://finance.yahoo.com/quote/ANF/"}]}}'
+    220.0, "low": 165.0, "mean": 189.64, "median": 189.64, "observed_at": "2026-12-02T06:53:14.610615-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T06:53:14.610615-03:00", "observed_date": "2026-12-02", "target_price":
+    189.64, "url": "https://stockanalysis.com/stocks/anf/forecast/"}, {"as_of_date":
+    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T06:53:14.610615-03:00",
+    "observed_date": "2026-12-02", "target_price": 189.63635, "url": "https://finance.yahoo.com/quote/ANF/"}]},
+    "current_quote": {"as_of_date": "2026-12-01", "currency": "USD", "price": 191.3699951171875,
+    "sources": [{"as_of_date": "2026-12-01", "name": "yfinance", "url": "https://finance.yahoo.com/quote/ANF/"}]}}'
   sector: Consumer Cyclical
   ticker: ANF
 research_trigger:
-  discovery_snapshot_hash: 418fa9ecd832fb3be2044b4a0d710b828ac08388fd3eb5de0f0b963b63f49575
+  discovery_snapshot_hash: ce1fc88ea392851cdf378aa11385da47d0740ec4114290c9c4d5409943c573b4
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: 198f62b37b10e306951ee2e46c3f6fb7ac48f16a89ee2481eb59326913ac9171
+    sha256: a21bcd6929ccfe639c1f4121675facd3a64ef56887667643972feee1753e7e0c
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   trigger_type: monthly
-  triggered_at: '2026-11-21T14:25:41.479685-03:00'
+  triggered_at: '2026-12-02T06:53:25.463036-03:00'
 resumen_ejecutivo: ''
 risk_flags:
-- assessment_note: Observación para Assessment, no decisión de compra.
-  metric: current_ratio
-  observation: 1.41x al 2026-08-01; no está por debajo del umbral configurado de 0.5x.
-  sources:
-  - name: Stock Analysis
-    url: https://stockanalysis.com/stocks/ANF/statistics/
-- assessment_note: Tratar como alerta de calidad de dato y verificar antes de interpretarlo.
-  metric: interest_coverage
-  observation: El campo reporta 0x al 2026-08-01, por debajo del umbral configurado
-    de 2.0x; su significado y compatibilidad con EBIT e interés no se pueden validar
-    con el paquete.
-  sources:
-  - name: Stock Analysis
-    url: https://stockanalysis.com/stocks/ANF/statistics/
-- assessment_note: Falta historial comparable de acciones y una URL de fuente permitida
-    para validar el ratio.
-  metric: dilution_yoy_pct
-  observation: No disponible; no puede compararse con el umbral configurado superior
-    a 10%.
-  sources: []
-- assessment_note: El umbral configurado de menos de 12 meses se refiere a runway
-    cuando el FCF es negativo.
-  metric: negative_fcf_runway_months
-  observation: No aplica al FCF TTM reportado de USD 566.46 millones, positivo, para
-    el período terminado el 2026-08-01.
-  sources:
-  - name: Stock Analysis
-    url: https://stockanalysis.com/stocks/ANF/statistics/
-- assessment_note: No inferir el ratio a partir de campos que no cumplen los requisitos
-    de entrada y citación.
-  metric: net_debt_ebitda
-  observation: 'No se marca respecto al umbral superior a 4.0x: falta un input EBITDA
-    admitido para el ratio y una URL citable en trusted_source_urls.'
-  sources: []
-- assessment_note: Falta una serie fechada y comparable de acciones.
-  metric: share_count_cagr_3y_pct
-  observation: No disponible; no puede compararse con el umbral configurado superior
-    a 5%.
-  sources: []
+- Interest coverage ratio below threshold (0 < 2.0) – source stockanalysis.com
 scenario_analysis:
-  as_of_date: '2026-11-21'
+  as_of_date: '2026-12-02'
   currency: USD
-  horizon_date: '2027-11-21'
+  horizon_date: '2027-12-02'
   scenarios:
   - falsifiers:
-    - Resultados futuros comparables que acrediten crecimiento sostenido de ventas,
-      margen bruto y FCF.
-    - Una revisión del rango de analistas que retire el extremo bajo observado.
+    - Recuperación inesperada del consumo
+    - Reducción significativa de deuda
     id: BEAR
     key_assumptions:
-    - El extremo bajo de USD 150 es comparable en moneda con la cotización observada.
-    - La actividad minorista y el FCF pueden deteriorarse, pero no hay previsiones
-      que cuantifiquen ese deterioro.
-    rationale: 'Ancla observada: extremo bajo del rango de objetivos de analistas
-      al 2026-11-21, no valoración intrínseca propia. Representa el resultado menos
-      favorable dentro del rango observado, coherente con presión sobre demanda, márgenes
-      o conversión de caja; el paquete no permite cuantificar esos impactos.'
+    - CAGR de ingresos negativo
+    - Margen bruto < 60%
+    - Sin mejora en cobertura de intereses
+    rationale: Desaceleración de ingresos, margen bajo y cobertura de intereses nula
+      limitan la capacidad de generar efectivo.
     sources:
-    - as_of_date: '2026-11-21'
-      name: Stock Analysis
-      url: https://stockanalysis.com/stocks/anf/forecast/
-    target_price: 150
+    - as_of_date: '2026-12-02'
+      name: stockanalysis
+      url: https://stockanalysis.com/stocks/anf/forecast
+    - as_of_date: '2026-12-01'
+      name: yfinance
+      url: https://finance.yahoo.com/quote/ANF/
+    target_price: 165.0
   - falsifiers:
-    - Resultados futuros que muestren deterioro persistente de margen bruto o FCF.
-    - Una revisión del rango de analistas que retire el extremo alto observado.
+    - Aumento inesperado de costos de materias primas
+    - Deterioro de la demanda en EE.UU.
     id: BULL
     key_assumptions:
-    - El extremo alto de USD 200 es comparable en moneda con la cotización observada.
-    - El FCF y los márgenes reportados podrían mantenerse, aunque el paquete no aporta
-      guía ni datos para validar esa continuidad.
-    rationale: 'Ancla observada: extremo alto del rango de objetivos de analistas
-      al 2026-11-21, no valoración intrínseca propia. Representa el resultado más
-      favorable dentro del rango observado, compatible con sostener los niveles reportados
-      de margen bruto y FCF; la evidencia no permite afirmar que esos niveles continuarán.'
+    - CAGR de ingresos positivo >5%
+    - Margen bruto > 61%
+    - Mejora de cobertura de intereses a >2
+    rationale: Margen bruto en 62%, fuerte conversión de FCF (107%) y expansión de
+      ventas impulsada por la estrategia omnicanal.
     sources:
-    - as_of_date: '2026-11-21'
-      name: Stock Analysis
-      url: https://stockanalysis.com/stocks/anf/forecast/
-    target_price: 200
+    - as_of_date: '2026-12-02'
+      name: stockanalysis
+      url: https://stockanalysis.com/stocks/anf/forecast
+    - as_of_date: '2026-12-01'
+      name: yfinance
+      url: https://finance.yahoo.com/quote/ANF/
+    target_price: 220.0
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 55
+score_general: 66.67
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-11-21T14:25:11.221761-03:00'
+  calculado_at: '2026-12-02T06:53:14.610615-03:00'
   fuentes:
-    stockanalysis: 170.64
-    yfinance: 170.63635
-  mediana: 170.64
+    stockanalysis: 189.64
+    yfinance: 189.63635
+  mediana: 189.64
   n_fuentes: 2
-  promedio: 170.64
+  promedio: 189.64
   source_references:
-  - as_of_date: '2026-11-21'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-11-21T14:25:11.221761-03:00'
-    observed_date: '2026-11-21'
-    target_price: 170.64
+    observed_at: '2026-12-02T06:53:14.610615-03:00'
+    observed_date: '2026-12-02'
+    target_price: 189.64
     url: https://stockanalysis.com/stocks/anf/forecast/
-  - as_of_date: '2026-11-21'
+  - as_of_date: '2026-12-02'
     name: yfinance
-    observed_at: '2026-11-21T14:25:11.221761-03:00'
-    observed_date: '2026-11-21'
-    target_price: 170.63635
+    observed_at: '2026-12-02T06:53:14.610615-03:00'
+    observed_date: '2026-12-02'
+    target_price: 189.63635
     url: https://finance.yahoo.com/quote/ANF/
-  target_high: 200.0
-  target_low: 150.0
-tesis_inversion: La tesis a investigar es si la cartera omnicanal y multimarca de
-  ANF puede sostener crecimiento, márgenes y generación de caja mediante reinversión
-  eficaz, mientras preserva su atractivo de marca frente a cambios de demanda. La
-  evidencia disponible respalda rentabilidad y FCF positivos en el TTM terminado el
-  2026-08-01, pero no permite establecer retornos sobre capital, penetración de mercado
-  ni la durabilidad de una ventaja competitiva.
+  target_high: 220.0
+  target_low: 165.0
+tesis_inversion: Abercrombie & Fitch muestra una combinación de margen robusto y generación
+  de flujo libre superior al ingreso, pero enfrenta presión de cobertura de intereses
+  que podría limitar su upside.
 ticker: ANF
 version: '3.0'

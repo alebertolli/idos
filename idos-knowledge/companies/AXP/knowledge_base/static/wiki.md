@@ -1,112 +1,123 @@
 ## 1. Visión General de la Compañía
 
-American Express Company (AXP) es una empresa integrada de pagos y servicios financieros. Su modelo combina la emisión de tarjetas y productos de financiación con una red propia para autorizar, procesar y liquidar pagos. Atiende a consumidores y pequeñas empresas.
+American Express Company (AXP) es una empresa de pagos y servicios financieros. Combina una red de pagos con la emisión de tarjetas y la prestación de servicios a titulares y comercios. Sus productos incluyen tarjetas de crédito y de cargo, préstamos y otros productos financieros, incluidos depósitos y financiación no vinculada a tarjetas.
 
-Opera en la industria de pagos, donde compite por titulares de tarjetas, gasto y aceptación comercial. El análisis disponible menciona operaciones en Estados Unidos, Europa, Oriente Medio y África; no aporta desglose geográfico de ingresos ni cifras por región. La expansión en Asia-Pacífico aparece como una posible oportunidad, no como un resultado confirmado. [Wiki existente; AOIF, análisis del negocio; DDD, catalizadores]
+El modelo descrito abarca la captación y gestión de titulares y comercios, además de la autorización y el procesamiento de transacciones. Sus segmentos de clientes mencionados son consumidores y pequeñas empresas. La información disponible no especifica el desglose geográfico de ingresos ni la distribución de operaciones por región.
 
-Compañías relacionadas en la wiki: [[AEG]] y [[AIG]]. Los materiales disponibles no las identifican como competidores directos de AXP.
+AXP participa en el sector de pagos y servicios financieros, junto con compañías como [[MA]] y diversas entidades financieras, entre ellas [[JPM]], [[C]], [[HSBC]] e [[ING]]. La naturaleza y el grado de competencia varían según el producto y la actividad.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-**Fuentes de ingresos y drivers.** AXP obtiene ingresos de su actividad de pagos y de productos financieros. Los principales drivers identificados son:
+AXP combina funciones que en otros modelos pueden estar distribuidas entre distintas compañías: emisión de tarjetas, relación directa con titulares, red de aceptación y servicios financieros. Según el análisis aportado, sus fuentes de ingresos incluyen comisiones y servicios asociados a tarjetas, así como ingresos vinculados a sus productos financieros. No se proporcionó un desglose cuantitativo por fuente.
 
-- Volumen y frecuencia del gasto con tarjetas.
-- Número de tarjetas y clientes activos.
-- Gasto por tarjeta.
-- Actividad de préstamos y financiación. [AOIF, paso 1]
+**Drivers de ingresos señalados o pendientes de verificar:**
 
-**Posición competitiva y moat.** El análisis describe ventajas potenciales derivadas de la marca, la relación con titulares y comercios, la red de aceptación y la integración entre emisión y procesamiento. Las recompensas y los servicios asociados pueden apoyar la retención y el uso de las tarjetas. AOIF califica la amplitud del moat como amplia y la posición competitiva como líder; DDD caracteriza la marca y la red como barreras de entrada. Estas son evaluaciones analíticas de los inputs, no hechos respaldados aquí por fuentes independientes. [AOIF, paso 3; DDD, business quality]
+- Gasto de titulares y volumen de transacciones.
+- Ingresos por descuentos, comisiones y cuotas.
+- Crecimiento de la base de titulares y aceptación por comercios.
+- Desempeño de préstamos y otros productos financieros.
+- Costes de recompensas y pérdidas crediticias, que pueden afectar la rentabilidad.
 
-**Dinámica competitiva.** La digitalización de pagos ofrece oportunidades, pero también aumenta la competencia por clientes, gasto y aceptación comercial. La innovación tecnológica y las carteras digitales pueden modificar las preferencias y la economía de la industria. [AOIF, paso 3]
+El análisis AOIF califica la amplitud del moat como amplia y la posición competitiva como líder. Atribuye posibles ventajas a la marca, la red de aceptación, la relación directa con titulares, los datos de transacciones y la integración de servicios. Estas son evaluaciones analíticas aportadas, no conclusiones verificadas con evidencia primaria en los materiales disponibles.
+
+La industria puede beneficiarse de la migración del efectivo a pagos digitales y del crecimiento del comercio electrónico. A la vez, compiten por titulares, comercios, recompensas y tarifas compañías como [[MA]] y entidades financieras como [[JPM]] y [[C]]. La presión competitiva y regulatoria puede limitar precios, aceptación o rentabilidad.
 
 ## 3. Perfil Financiero
 
-Las cifras siguientes proceden de los inputs de investigación. No se proporcionaron estados financieros, enlaces de fuente ni una serie histórica para verificarlas de forma independiente. El periodo se indica como TTM en DDD, pero no se especifica la fecha exacta de corte de esas métricas.
+Las métricas siguientes proceden de los inputs de investigación. No se incluyeron fuentes primarias, fórmulas, comparaciones históricas ni detalles suficientes para confirmar su definición y comparabilidad. Deben tratarse como observaciones no verificadas.
 
-| Métrica | Valor informado | Periodo / observación |
-|---|---:|---|
-| Crecimiento de ingresos | 11,58% | TTM, según DDD; AOIF también reporta 11,58%, sin serie histórica |
-| Margen operativo | 19,36% | Según DDD y AOIF; periodo exacto no especificado |
-| ROIC | 11,81% | AOIF; comparabilidad limitada para una entidad financiera |
-| FCF | 13.910 millones USD | TTM, según DDD; AOIF señala que no se proporcionan cifras de FCF |
-| PER | 17,64x | AOIF; fecha y precio de referencia no especificados |
+| Métrica | Valor informado | Período / referencia | Observación |
+|---|---:|---|---|
+| Crecimiento de ingresos | 11,58% | TTM al 2026-09-30, según DDD | Fuente única; no se proporcionó desglose ni serie histórica. |
+| Margen operativo | 19,36% | Período no especificado | AOIF; faltan definición y fuente primaria. |
+| ROIC | 11,87% | Período no especificado | AOIF; faltan método de cálculo y comparables. |
+| PER | 17,74 | Fecha de referencia no especificada | AOIF; no se aportó cálculo ni precio asociado. |
+| Flujo de caja libre | USD 13.910 millones | TTM al 2026-09-30, según DDD | Observación de una sola fuente; no se aportó conciliación. |
+| Conversión de beneficios a FCF | No disponible | — | AOIF indica que no hay datos para cuantificarla. |
+| EV/EBITDA y FCF yield | No disponibles | — | AOIF reporta 0 para ambos campos, valor que no permite concluir que sean ratios económicos iguales a cero. |
 
-**Interpretación y cautelas.** DDD interpreta el crecimiento, el margen y el FCF como señales de fortaleza operativa y generación de caja. AOIF advierte que no se aportan datos suficientes para evaluar tendencias ni conversión de caja; en una entidad financiera, el FCF requiere especial cautela porque los cambios en préstamos y depósitos afectan su interpretación. [DDD, salud financiera; AOIF, paso 2]
+**Tendencia y calidad financiera:** AOIF califica la tendencia como estable y el crecimiento como moderado. DDD también caracteriza la salud financiera como adecuada, pero advierte que las observaciones disponibles no bastan para evaluar sostenibilidad, valoración o calidad del crecimiento.
 
-No hay información suficiente en los inputs para describir la deuda, los depósitos, la liquidez, los vencimientos o la suficiencia de capital de AXP. DDD califica la salud financiera como fuerte y señala una relación deuda/EBITDA cómoda, pero no incluye el valor de esa relación ni datos que permitan verificarlo. [DDD, salud financiera]
+**Estructura de capital:** no se aportaron cifras verificables de deuda, liquidez, financiación, depósitos, capital regulatorio ni calendario de vencimientos. Por ello, no es posible resumir la solvencia ni la estructura de capital con rigor.
 
 ## 4. Management y Gobierno Corporativo
 
-La información sobre el equipo directivo y el gobierno corporativo es limitada. DDD atribuye al equipo directivo una asignación disciplinada de capital, mencionando recompras, dividendos crecientes e innovación de productos; sin embargo, no proporciona series de dividendos, datos de recompras ni evidencia concreta de resultados. AOIF califica la calidad de la gestión como buena y la asignación de capital como neutral, y señala que los datos disponibles no permiten verificar resultados de ejecución. [DDD, management; AOIF, paso 4]
+La evidencia disponible es insuficiente para evaluar el liderazgo, la composición del consejo de administración, la remuneración ejecutiva o el historial de asignación de capital.
 
-AOIF califica como débil la alineación de los insiders, pero no proporciona datos de propiedad accionaria ni transacciones. No se incluyen información sobre la composición, independencia, experiencia o comités del consejo de administración. Por tanto, las conclusiones sobre incentivos, insider ownership y supervisión del consejo requieren investigación adicional.
+AOIF califica la calidad del management como regular, la asignación de capital como neutral y el alineamiento de insiders como débil. No se aportaron datos primarios, porcentajes de propiedad, transacciones de insiders ni detalles de remuneración que permitan comprobar esas valoraciones. Tampoco hay información sobre recompras, adquisiciones o cumplimiento de objetivos.
 
 ## 5. Tesis de Inversión
 
-**Caso alcista.** La tesis es que AXP puede combinar una marca reconocida, relaciones con titulares y comercios, y un modelo integrado de pagos y financiación para sostener la actividad de su red. El crecimiento del gasto con tarjetas, el aumento de clientes activos y el gasto por tarjeta son los principales impulsores orgánicos identificados. [AOIF, pasos 1 y 3]
+**Caso alcista — hipótesis, no conclusión confirmada:** la combinación de emisión de tarjetas, servicios a titulares y comercios, y red de pagos podría reforzar la relación con clientes y la diferenciación competitiva. La marca, la aceptación y los datos de transacciones podrían contribuir a captar y retener titulares, mientras que el crecimiento de pagos digitales y comercio electrónico podría favorecer la actividad del sector.
 
-DDD reporta crecimiento de ingresos TTM de 11,58%, margen operativo de 19,36% y FCF TTM de 13.910 millones USD. Si se confirman y se mantienen, estas métricas respaldarían la resiliencia operativa; el FCF debe interpretarse con cautela por la naturaleza financiera del negocio. [DDD, salud financiera; AOIF, paso 2]
+El caso dependería de que AXP sostenga el crecimiento del gasto y de los ingresos sin deteriorar la calidad crediticia, los márgenes o la rentabilidad. La información aportada incluye un crecimiento de ingresos TTM de 11,58% al 2026-09-30, pero es una observación de fuente única y no demuestra por sí sola que el crecimiento sea sostenible.
 
-Las oportunidades de expansión internacional y de nuevos productos digitales podrían aportar crecimiento adicional, aunque los inputs no documentan resultados ni planes confirmados. DDD señala una posible plataforma de pagos digitales en Asia-Pacífico como catalizador de medio plazo. [DDD, catalizadores]
-
-**Valoración inicial de los inputs.** DDD califica la acción como «infravalorada» y clasifica la oportunidad como *quality at fair price*. AOIF, en cambio, considera insuficiente el margen de seguridad y no estima un valor intrínseco por falta de datos y supuestos. La tesis de infravaloración no queda, por tanto, corroborada por ambos análisis.
+**Contexto de valoración reportado:** DDD indica una cotización de USD 314,51 al 2026-12-01 y una media y mediana de objetivos de analistas de USD 363, sin detallar la muestra ni la fecha de esos objetivos. Esta diferencia es una referencia de mercado, no prueba de infravaloración. La clasificación aportada es *quality_at_fair_price* y la opinión de valoración, «justo»; ambas son evaluaciones de investigación y no una valoración independiente respaldada por un modelo financiero completo.
 
 ## 6. Riesgos y Contra-Tesis
 
-- **Morosidad y pérdidas crediticias:** un deterioro de las carteras de tarjetas y préstamos podría reducir la rentabilidad. DDD lo clasifica como riesgo de impacto alto y probabilidad media; AOIF también lo identifica como riesgo financiero de impacto alto y probabilidad media. [DDD, riesgos; AOIF, paso 5]
-- **Menor gasto de consumidores y empresas:** una recesión o desaceleración podría reducir el volumen de transacciones y presionar los ingresos. AOIF lo clasifica como riesgo macroeconómico de impacto alto y probabilidad media. [AOIF, paso 5]
-- **Regulación:** cambios regulatorios en Estados Unidos o Europa podrían afectar comisiones e ingresos. DDD lo clasifica como riesgo de impacto medio y probabilidad media; no especifica normas o propuestas concretas. [DDD, riesgos]
-- **Competencia y cambio tecnológico:** carteras digitales e innovación pueden intensificar la competencia por clientes, gasto y aceptación comercial. [AOIF, paso 3]
-- **Datos y ciberseguridad:** DDD identifica riesgos relacionados con la gestión de datos, ciberseguridad y huella de carbono, pero no aporta métricas de exposición ni evidencia detallada. [DDD, ESG y cadena de suministro]
-- **Ejecución del crecimiento:** el mercado podría estar descontando una continuidad del crecimiento reciente que no se materialice. La hipótesis contraria de DDD señala el riesgo de sobreestimar la capacidad para mantener el crecimiento de ingresos y el margen operativo. [DDD, error de valoración]
+1. **Riesgo crediticio y macroeconómico — impacto potencial alto; probabilidad evaluada como media.** Una recesión, el desempleo o la presión financiera podrían aumentar la morosidad, las pérdidas y las provisiones de titulares o empresas.
+2. **Presión regulatoria — impacto potencial alto; probabilidad evaluada como media.** Cambios en comisiones, prácticas de crédito, recompensas o protección de datos podrían afectar ingresos y costes.
+3. **Competencia — impacto y probabilidad evaluados como medios en DDD.** La competencia por titulares, comercios, recompensas y tarifas puede limitar crecimiento o rentabilidad, incluso frente a redes como [[MA]] y bancos como [[JPM]].
+4. **Riesgo de financiación y liquidez.** No hay datos suficientes para evaluar deuda, depósitos, financiación, vencimientos o capital regulatorio.
+5. **Riesgo de concentración de evidencia.** Las métricas financieras proporcionadas carecen de documentación primaria y de series históricas; podrían no ser comparables o sostenibles.
 
-**Falsación y señales de seguimiento.** En el escenario bajista de DDD, crecimiento de ingresos inferior al 5% y margen operativo por debajo del 15% forman parte de los supuestos negativos. En el escenario alcista, crecimiento inferior al 8% o margen por debajo del 17% invalidarían el conjunto de supuestos del escenario. El mismo análisis enumera como falsificadores del caso bajista ingresos TTM superiores al 9% y márgenes por encima del 18%; estos umbrales son hipótesis del modelo, no criterios validados externamente. [DDD, análisis de escenarios]
+**Contra-tesis:** el mercado podría estar valorando adecuadamente el negocio, mientras que la integración y la marca no se traducen necesariamente en crecimiento rentable. El crecimiento observado podría desacelerarse, la calidad crediticia podría empeorar o los costes de recompensas y regulación podrían presionar los márgenes.
+
+**Triggers de falsación que conviene vigilar:**
+
+- Debilitamiento persistente del gasto de titulares o de los ingresos asociados, confirmado en informes y resultados.
+- Deterioro de la calidad crediticia, con aumento de pérdidas o provisiones.
+- Caída de rentabilidad o de conversión de beneficios en flujo de caja libre.
+- Evidencia de pérdida de aceptación, cuota, titulares o capacidad de sostener tarifas.
+- Deterioro de liquidez, financiación o capital que contradiga la tesis de resiliencia.
+- Resultados que no confirmen crecimiento con rentabilidad y riesgo crediticio controlado.
+
+DDD indica que no se activó ninguna de las nueve señales de ruptura de tesis consideradas en su evaluación, pero aclara que la falta de evidencia no demuestra que la tesis siga siendo válida. La tesis está marcada como activa, con esa salvedad.
 
 ## 7. Catalizadores y Timeline
 
-| Catalizador | Horizonte informado | Probabilidad / impacto según DDD | Estado de la evidencia |
-|---|---|---|---|
-| Posible lanzamiento de una plataforma de pagos digitales en Asia-Pacífico | Medio plazo; sin fecha específica | 45% / impacto alto / confianza media | Catalizador hipotético; no se aporta anuncio corporativo ni calendario verificable |
-| Posible incremento de tarifas de intercambio tras renegociaciones con redes internacionales | Corto plazo; sin fecha específica | 30% / impacto medio / confianza alta | Hipótesis de DDD; no se identifican las redes ni las negociaciones |
-| Crecimiento de tarjetas premium y recuperación del gasto en viajes | Sin fecha específica | Sin probabilidad asignada | Impulsores descritos por DDD; sin métricas o calendario |
-| Expansión internacional y nuevos productos digitales | Medio plazo, sin calendario detallado | Sin probabilidad independiente; relacionado con el escenario alcista | Supuesto del escenario; requiere confirmación |
+Las fechas de publicación o ejecución no están documentadas; los horizontes y probabilidades son estimaciones de DDD, no eventos confirmados.
 
-Las probabilidades y los impactos son estimaciones del análisis DDD, no hechos confirmados. No se proporcionaron fechas concretas para resultados financieros, anuncios corporativos u otros eventos. [DDD, catalizadores y escenarios; AOIF, paso 7]
+| Catalizador | Horizonte indicado | Probabilidad aportada | Impacto / estado |
+|---|---|---:|---|
+| Resultados que confirmen crecimiento del gasto y los ingresos, con calidad crediticia y rentabilidad resistentes | Corto plazo; sin fecha específica | 45% | Impacto medio; confianza baja. Requiere verificación en informes y comunicados. |
+| Posible plataforma de pagos digitales en Asia-Pacífico | Medio plazo; sin fecha específica | 25% | Impacto potencial alto; confianza baja. DDD señala que no hay evidencia primaria sobre lanzamiento, alcance, calendario o cancelación. |
+| Posibles aumentos de tarifas de intercambio tras renegociaciones con redes internacionales | Sin fecha específica | 15% | No confirmado. DDD no recibió evidencia de renegociaciones ni de cambios tarifarios. |
+
+DDD redujo las probabilidades estimadas de la plataforma de pagos digitales en Asia-Pacífico de 45% a 25%, y de los posibles aumentos de tarifas de intercambio de 30% a 15%. Estos cambios reflejan la evaluación del input de investigación, no confirmación de que los eventos hayan ocurrido o estén en marcha.
 
 ## 8. Marco de Valoración
 
-**Limitaciones de los datos.** AOIF no estima un valor intrínseco con rigor por falta de precio y fecha de cotización, información financiera detallada y supuestos de crecimiento, coste de capital y pérdidas crediticias. También califica el margen de seguridad como insuficiente. [AOIF, paso 6]
+No es posible estimar un valor intrínseco fiable con la información aportada. AOIF califica el margen de seguridad como insuficiente y señala que faltan un precio de referencia fechado para su análisis, previsiones financieras, deuda neta y datos suficientes para valorar por flujos de caja.
 
-DDD informa un precio actual de 312,76 USD y un precio objetivo promedio de analistas de 364,79 USD, con un rango de 329–425 USD. No se incluyen fuentes, fecha de cotización ni metodología de esos objetivos, por lo que deben tratarse como datos reportados por DDD, no verificados. DDD concluye que hay potencial de infravaloración; AOIF no respalda esa conclusión con un valor intrínseco. [DDD, error de valoración; AOIF, paso 6]
+Para una evaluación futura, convendría emplear métodos complementarios:
 
-**Metodología apropiada.** La valoración debería considerar tanto la economía de la red de pagos como el riesgo de crédito y la estructura de balance. Para una entidad financiera, las métricas de caja libre y ROIC pueden ser menos comparables que en una empresa industrial. Conviene complementar múltiplos —incluido el PER reportado de 17,64x— con un análisis de rentabilidad sobre capital, pérdidas crediticias, coste de financiación y crecimiento de ingresos. [AOIF, pasos 2 y 6]
+- **Flujos de caja descontados:** basados en ingresos por fuente, márgenes, pérdidas crediticias, costes de recompensas, impuestos, inversión y necesidades de capital. Requiere una serie histórica conciliada y previsiones explícitas.
+- **Múltiplos comparables:** PER y métricas operativas o de caja, comparadas con pares pertinentes como [[MA]] y entidades financieras seleccionadas. La comparación debe controlar diferencias de modelo de negocio, riesgo crediticio y estructura de capital.
+- **Análisis de escenarios:** someter a sensibilidad el crecimiento del gasto, las comisiones, las pérdidas crediticias, los márgenes y el coste de financiación.
 
-**Sensibilidad de escenarios.** DDD presenta precios objetivo a 12 meses, con fecha de análisis 19 de noviembre de 2026 y horizonte al 19 de noviembre de 2027:
-
-| Escenario | Precio objetivo | Supuestos principales informados |
-|---|---:|---|
-| Bajista | 300 USD | Crecimiento de ingresos inferior al 5% TTM y margen operativo por debajo del 15%; aumento de morosidad y presión sobre múltiplos |
-| Alcista | 425 USD | Crecimiento de ingresos superior al 12% TTM, margen operativo superior al 20% y FCF por encima de 15.000 millones USD |
-
-Los escenarios no incluyen un escenario base ni fuentes para los supuestos. Deben entenderse como sensibilidades del análisis, no como previsiones verificadas. [DDD, análisis de escenarios]
+DDD presenta escenarios a 12 meses, del 2026-12-02 al 2027-12-02: **BEAR, USD 329**, y **BULL, USD 425**. Los valores se basan en los extremos bajo y alto observados del rango de objetivos de analistas, respectivamente; no son estimaciones de valor intrínseco ni sustituyen un modelo independiente. No se proporcionaron los supuestos financieros detallados de cada escenario.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cómo evolucionan la morosidad, los castigos y las pérdidas crediticias por producto y cohorte en los próximos 12–24 meses?
-2. ¿Qué tendencia muestran el gasto por tarjeta, el volumen de transacciones, las tarjetas activas y los clientes nuevos?
-3. ¿Qué proporción de ingresos y resultados procede de comisiones, financiación y otras actividades, y cómo cambia esa mezcla?
-4. ¿Qué datos de balance —capital, depósitos, financiación, deuda y liquidez— respaldan la evaluación de salud financiera de DDD?
-5. ¿Cuál es el FCF comparable y cómo debe interpretarse dadas las variaciones de préstamos y depósitos?
-6. ¿Qué cambios regulatorios específicos podrían afectar las comisiones en Estados Unidos o Europa, y cuál sería su exposición estimada?
-7. ¿Existe un anuncio verificable, calendario y presupuesto para la posible plataforma digital en Asia-Pacífico?
-8. ¿Hay evidencia de renegociaciones de tarifas de intercambio y qué efecto tendrían sobre ingresos y costes?
-9. ¿Qué muestran los datos de propiedad de insiders, remuneración ejecutiva, recompras, dividendos y composición del consejo?
-10. ¿Cuáles son la fecha, fuente y metodología de las métricas de valoración reportadas —precio, PER y objetivos de analistas— y cómo se reconcilian con la conclusión de margen de seguridad insuficiente de AOIF?
+- ¿Qué muestran los informes 10-K y 10-Q más recientes y los comunicados de resultados sobre gasto de titulares, ingresos por descuentos, comisiones, cuotas y desempeño por segmento?
+- ¿Qué parte del crecimiento de ingresos procede de volumen, precios, titulares nuevos u otros factores? ¿Cómo se compara con períodos anteriores?
+- ¿Cuál es la evolución de pérdidas crediticias, morosidad, provisiones y métricas de calidad de cartera por producto y grupo de clientes?
+- ¿Cuál es la deuda, liquidez, financiación, depósitos, capital regulatorio y calendario de vencimientos, con unidades y períodos claramente identificados?
+- ¿Cómo se concilian las cifras informadas de FCF, crecimiento de ingresos, margen operativo, ROIC y PER con los estados financieros publicados?
+- ¿Cuáles son los costes de recompensas, adquisición y retención de titulares, y cómo evolucionan frente a los ingresos asociados?
+- ¿Qué datos respaldan la evaluación de moat, liderazgo competitivo y amplitud de la red de aceptación?
+- ¿Hay evidencia primaria de una plataforma de pagos digitales en Asia-Pacífico o de renegociaciones y cambios en tarifas de intercambio?
+- ¿Qué historial documentado tienen la dirección y el consejo en asignación de capital, recompras, adquisiciones, remuneración e incentivos?
+- ¿Qué métricas ESG, litigios, prácticas laborales o riesgos de proveedores son relevantes? Los inputs indican que no se recibieron datos específicos.
+- ¿Qué muestra una valoración independiente bajo supuestos explícitos de crecimiento, márgenes, pérdidas crediticias y coste de capital?
 
-**Cadena de evidencia disponible:** AOIF no incluye enlaces ni fechas para las métricas financieras; DDD no aporta fuentes verificables para sus cifras o escenarios. La única fecha explícita de los inputs es el 19 de noviembre de 2026 para el análisis de escenarios, con horizonte al 19 de noviembre de 2027. Las conclusiones de esta entrada que se apoyan en esas cifras quedan sujetas a verificación.
+**Fuentes de esta entrada:** inputs de investigación DDD y AOIF. No se proporcionaron enlaces ni citas a documentos primarios; las cifras y evaluaciones señaladas requieren contraste con informes corporativos y resultados publicados.
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[AEG|Aegon Ltd.]], [[AIG|American International Group, Inc.]]
+- **Same Sector**: [[AEG|Aegon Ltd.]], [[AIG|American International Group, Inc.]], [[BSBR|Banco Santander (Brasil) S.A.]], [[BX|Blackstone Inc.]], [[C|Citigroup Inc.]], [[HSBC|HSBC Holdings plc]], [[IBN|ICICI Bank Limited]], [[ING|ING Groep N.V.]], [[ITUB|Itaú Unibanco Holding S.A.]], [[JPM|JPMorgan Chase & Co.]], [[KB|KB Financial Group Inc.]], [[LYG|Lloyds Banking Group plc]], [[MA|Mastercard Incorporated]], [[MFG|Mizuho Financial Group, Inc.]], [[MUFG|Mitsubishi UFJ Financial Group, Inc.]], [[NMR|Nomura Holdings, Inc.]], [[SAN|Banco Santander, S.A.]], [[SPGI|S&P Global Inc.]], [[USB|U.S. Bancorp]], [[V|Visa Inc.]], [[XP|XP Inc.]]
+- **Same Industry**: [[MA|Mastercard Incorporated]], [[V|Visa Inc.]]

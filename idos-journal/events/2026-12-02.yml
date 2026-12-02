@@ -599,3 +599,127 @@ events:
   event_type: research:force_reprocess
   source: research_worker
   timestamp: '2026-12-02T06:46:09.331769'
+- data:
+    metrics:
+    - fcf_conversion_pct
+    - net_debt_ebitda
+    opp_id: OPP-MB-ANF
+    ticker: ANF
+  event_type: research:ratio_calculation_discarded
+  source: research_worker
+  timestamp: '2026-12-02T06:53:25.381324'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MB-ANF
+    ticker: ANF
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2026-12-02T06:53:25.440961'
+- data:
+    classification: Multibagger
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 4
+    input_snapshot_sha256: a21bcd6929ccfe639c1f4121675facd3a64ef56887667643972feee1753e7e0c
+    opp_id: OPP-MB-ANF
+    original_status: UNDER_RESEARCH
+    score: 66.67
+    strategy_version: '1.5'
+    ticker: ANF
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-02T06:54:51.490824'
+- data:
+    classification: compounder
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 3
+    input_snapshot_sha256: 86cc72381c92747ee6e2cfa5b0f75d996c4ae5770da1d75cdcfce92554f18910
+    opp_id: OPP-20261023-016
+    original_status: UNDER_RESEARCH
+    score: 59
+    strategy_version: positive_fundamentals_v1
+    ticker: ARM
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-02T06:56:45.252961'
+- data:
+    classification: quality_at_fair_price
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 3
+    input_snapshot_sha256: 37c077d513a1e55452cb8f97ce33369b4709d2dcc72a956739363cae229dcf51
+    opp_id: OPP-20261023-017
+    original_status: UNDER_RESEARCH
+    score: 59
+    strategy_version: positive_fundamentals_v1
+    ticker: ASR
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-02T06:58:35.978889'
+- data:
+    classification: quality_at_fair_price
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 4
+    input_snapshot_sha256: 612de30cca62541df0552c49696f25a0c0ff9b0eb235c09db821dcd6d172f2f0
+    opp_id: OPP-20261023-020
+    original_status: UNDER_RESEARCH
+    score: 62
+    strategy_version: positive_fundamentals_v1
+    ticker: AVY
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-02T07:00:27.319859'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MB-AVY
+    ticker: AVY
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2026-12-02T07:00:51.164126'
+- data:
+    classification: Investigación requerida; evidencia insuficiente para validar una
+      tesis de multibagger.
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 4
+    input_snapshot_sha256: 83dd59c564faabc3367801e96abbd983061b0a0c70664190b92e8f219f60b348
+    opp_id: OPP-MB-AVY
+    original_status: UNDER_RESEARCH
+    score: 48
+    strategy_version: '1.5'
+    ticker: AVY
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-02T07:02:14.304867'
+- data:
+    classification: quality_at_fair_price
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 4
+    input_snapshot_sha256: 467ff7581dafe0c65311cb5feeab2568e1162115ecfbb8a76157e0690f22d99f
+    opp_id: OPP-20261023-019
+    original_status: UNDER_RESEARCH
+    score: 57
+    strategy_version: positive_fundamentals_v1
+    ticker: AXP
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-02T07:04:07.820149'
