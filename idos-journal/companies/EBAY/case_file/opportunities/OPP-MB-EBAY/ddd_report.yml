@@ -1,103 +1,120 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - El crecimiento TTM de FCF reportado no demuestra por sí solo que sea recurrente
-    ni que proceda de reinversión de alto rendimiento.
-  - La falta de datos de mercado y de retornos sobre capital impide validar una tesis
-    de crecimiento multibagger.
-  - 'Al 30-09-2026, la fuente reportó ingresos TTM de USD 12.394 millones, FCF TTM
-    de USD 2.412 millones y margen bruto TTM de 72,17%; fuente: https://stockanalysis.com/stocks/EBAY/statistics/.'
-  - 'Al 30-09-2026, la fuente reportó efectivo e inversiones de USD 1.975 millones,
-    deuda total de USD 7.076 millones y deuda neta de -USD 5.101 millones; fuente:
-    https://stockanalysis.com/stocks/EBAY/statistics/.'
-  - 'Al 30-10-2026, el momentum de precio a 12 meses fue 49,6003%, el drawdown reportado
-    1,0333% y la volatilidad a 90 días 30,3386%; fuente: https://finance.yahoo.com/quote/EBAY/history/.'
+  - El FCF positivo y el margen bruto reportados son indicios de generación de caja
+    y rentabilidad bruta, pero no prueban retornos elevados sobre capital ni una ventaja
+    competitiva duradera.
+  - La amplitud del rango de objetivos refleja dispersión de estimaciones, no evidencia
+    suficiente de un error de valoración.
+  - El resumen describe eBay como plataformas de marketplace y aplicaciones que conectan
+    compradores y vendedores; análisis_as_of_date 2026-12-02.
+  - La serie de StockAnalysis reporta ingresos TTM de USD 12.394 millones, FCF de
+    USD 2.412 millones y margen bruto de 72,17%, todos al 2026-09-30.
+  - El paquete reporta precio de USD 121,33 al 2026-10-30 y rango de objetivos de
+    analistas de USD 71–153 al 2026-12-02.
   preguntas_abiertas:
-  - ¿Qué cuota, tamaño direccionable y penetración tienen los mercados relevantes
-    de eBay?
-  - ¿Cuáles son los retornos sobre capital, necesidades de reinversión y tendencias
-    de acciones diluidas?
-  - ¿Qué factores explican la variación de efectivo, deuda neta y FCF en períodos
-    comparables?
+  - ¿Cuál es el crecimiento comparable de ingresos y FCF, y qué factores explican
+    sus cambios?
+  - ¿Qué mercado direccionable, penetración, cohortes de usuarios y métricas de vendedores
+    sustentan la oportunidad?
+  - ¿Cuáles son los retornos sobre capital, la reinversión y la asignación de capital
+    de la dirección?
 catalizadores_previos: &id001
-- descripcion: Implementación de IA para optimizar listados y precios, aumentando
-    la retención de vendedores
-  generated_at: '2026-11-20T14:09:18.482420-03:00'
+- descripcion: Validación del impacto de herramientas de IA en la creación de listados,
+    conversión y retención de vendedores; impacto todavía no verificado con evidencia
+    primaria en el expediente.
+  generated_at: '2026-12-02T09:32:18.358862-03:00'
   horizonte: medio
-  impacto: alto
-  nivel_confianza: medio
+  impacto: medio
+  nivel_confianza: bajo
   opp_id: OPP-COMPOUNDER-EBAY-0001
   probabilidad_anterior: 45
-- descripcion: Expansión de la plataforma en mercados emergentes de Asia y Latinoamérica
-  generated_at: '2026-11-20T14:09:18.482420-03:00'
+- descripcion: Expansión rentable de la plataforma en mercados emergentes de Asia
+    y Latinoamérica; no se aportan indicadores actuales de ejecución o rentabilidad.
+  generated_at: '2026-12-02T09:32:18.358862-03:00'
   horizonte: largo
   impacto: medio
   nivel_confianza: bajo
   opp_id: OPP-COMPOUNDER-EBAY-0001
-  probabilidad_anterior: 35
+  probabilidad_anterior: 30
 - descripcion: ''
-  generated_at: '2026-11-20T14:11:20.038987-03:00'
+  generated_at: '2026-11-21T15:30:19.143232-03:00'
   horizonte: ''
   impacto: ''
   nivel_confianza: ''
   opp_id: OPP-MB-EBAY
   probabilidad_anterior: null
 - descripcion: ''
-  generated_at: '2026-11-20T14:11:20.038987-03:00'
+  generated_at: '2026-11-21T15:30:19.143232-03:00'
   horizonte: ''
   impacto: ''
   nivel_confianza: ''
   opp_id: OPP-MB-EBAY
   probabilidad_anterior: null
 clasificacion_oportunidad:
-  categoria: Investigación requerida; evidencia financiera incompleta para validar
-    una tesis de multibagger.
-  justificacion: El paquete registra una señal de mercado positiva, pero no aporta
-    una serie verificable de retornos sobre capital, reinversión ni tamaño y penetración
-    del mercado.
+  categoria: Investigación fundamental pendiente
+  justificacion: El paquete aporta evidencia financiera y de mercado, pero no permite
+    validar los ratios solicitados con las reglas de fuentes indicadas ni determinar
+    una valoración intrínseca.
 comparativa_catalizadores: []
 dominio_business_quality:
-  analisis: eBay opera un marketplace y aplicaciones móviles en varios países, según
-    el resumen financiero. El margen bruto y FCF reportados son favorables como observaciones,
-    pero faltan evidencia sobre efectos de red, retención, retornos sobre capital,
-    reinversión y presión competitiva para concluir que exista una ventaja duradera.
-  rating: Incierta
+  analisis: El modelo descrito conecta compradores y vendedores mediante marketplace
+    y aplicaciones, con operación en Estados Unidos, Reino Unido, China, Alemania
+    e internacionalmente. Los datos reportados muestran margen bruto TTM de 72,17%
+    y FCF positivo al 2026-09-30, pero no permiten validar retornos sobre capital,
+    reinversión, ventajas competitivas o asignación de capital.
+  rating: Incompleto
 dominio_catalizadores:
-- catalizador: Comprobar en próximos informes si el crecimiento TTM de ingresos y
-    FCF se mantiene.
-  evidencia: La fuente reporta ingresos TTM de USD 12.394 millones y FCF TTM de USD
-    2.412 millones al 30-09-2026.
-- catalizador: Medir si los márgenes brutos se sostienen mientras la plataforma crece.
-  evidencia: El margen bruto TTM reportado al 30-09-2026 fue 72,17%.
+- catalizador: Ingresos TTM reportados de USD 12.394 millones al 2026-09-30 frente
+    a USD 11.100 millones en FY 2025.
+  hito: Contrastar períodos comparables y determinar cuánto crecimiento es orgánico.
+- catalizador: FCF TTM reportado de USD 2.412 millones al 2026-09-30 frente a USD
+    1.434 millones en FY 2025.
+  hito: Verificar generación de caja en períodos comparables y su relación con el
+    ingreso neto.
+- catalizador: La serie reportada de margen bruto fue 72,17% TTM al 2026-09-30 y se
+    situó entre 71,45% y 72,64% en FY 2022–2025.
+  hito: Observar si el margen se mantiene mientras cambian ingresos y costos.
+- dominio_business_quality
+- falsadores
+- calidad_evidencia
+- ratios_investigados
+- risk_flags
 dominio_esg_supply_chain: {}
 dominio_financial_health: {}
 dominio_growth: {}
 dominio_management: {}
 dominio_riesgos:
-- implicacion: No puede estimarse el espacio de crecimiento del marketplace.
-  riesgo: El paquete no incluye datos verificables de cuota de mercado, mercado direccionable
-    o penetración.
-- implicacion: La calidad y escalabilidad económica de la reinversión quedan sin validar.
-  riesgo: No se proporcionan ROIC, gasto de reinversión ni métricas de rendimiento
-    del capital.
-- implicacion: La evolución requiere seguimiento; no determina por sí sola capacidad
-    de pago ni riesgo financiero.
-  riesgo: La deuda neta reportada pasó a negativa en FY 2024 y se profundizó en el
-    período actual.
-- implicacion: La comparabilidad y sostenibilidad del aumento reciente de FCF requieren
-    confirmación.
-  riesgo: Las métricas de FCF disponibles provienen de una fuente única y no incluyen
-    conciliación.
+- implicacion: Requiere validación documental antes de usarla como señal de liquidez.
+  riesgo: La razón corriente reportada es 0,78 al 2026-09-30, por encima del umbral
+    configurado de 0,5, pero la fuente disponible no está en trusted_source_urls.
+- implicacion: No se puede evaluar el umbral deuda neta/EBITDA sin validar las fuentes
+    requeridas.
+  riesgo: La deuda total reportada supera el efectivo e inversiones en el período
+    actual; el net cash reportado fue negativo en USD 5.101 millones al 2026-09-30.
+- implicacion: Los períodos y la base de comparación deben examinarse antes de extrapolar
+    esa variación.
+  riesgo: 'El crecimiento del FCF informado varía entre períodos: 57,85% TTM y -26,69%
+    en FY 2025, según la serie disponible.'
+- implicacion: Quedan sin validar la durabilidad del crecimiento y la erosión potencial
+    de la ventaja competitiva.
+  riesgo: El paquete no contiene evidencia específica de penetración, competencia,
+    comportamiento de vendedores o retornos sobre capital.
 error_mercado:
-  catalizador_cambio: Resultados financieros futuros que permitan comprobar crecimiento
-    de ingresos y FCF; el paquete no identifica catalizadores corporativos fechados.
+  catalizador_cambio: La evidencia disponible no identifica catalizadores corporativos
+    fechados; el seguimiento de ingresos, FCF y márgenes podría ayudar a evaluar la
+    tesis.
   conclusion_error_valoracion: 'No se valida un error de valoración: faltan expectativas
-    de negocio comparables y un método de valoración con inputs defendibles.'
-  consenso_actual: El 30-10-2026 la cotización era USD 121,33; el 21-11-2026 el consenso
-    de precio objetivo era USD 127,11, con rango USD 71–153.
-  hipotesis_contraria: La cotización y el consenso no prueban que el mercado subestime
-    o sobrestime la capacidad de crecimiento y generación de caja de eBay.
-generated_at: '2026-11-21T15:30:19.143232-03:00'
+    operativas detalladas y un método de valoración con inputs suficientes.'
+  consenso_actual: El precio reportado fue USD 121,33 al 2026-10-30; el consenso de
+    precio objetivo reportado fue USD 127,11 al 2026-12-02.
+  hipotesis_contraria: Los objetivos de analistas abarcan USD 71–153; el paquete no
+    explica qué expectativas de negocio subyacen a esa dispersión.
+  razonamiento: El precio objetivo medio observado supera el precio reportado, pero
+    no demuestra infravaloración ni constituye una previsión propia. La evidencia
+    financiera muestra FCF positivo y crecimiento de ingresos entre los períodos informados,
+    sin permitir inferir por sí sola el valor intrínseco.
+generated_at: '2026-12-02T09:34:04.764938-03:00'
 integridad_tesis: {}
 opinion_valoracion: ''
 opp_id: OPP-MB-EBAY
@@ -123,29 +140,37 @@ prompt_inputs:
   ticker: EBAY
 ratios_investigados:
 - formula: (revenue_t / revenue_t-3)^(1/3) - 1
-  inputs: {}
-  limitations: Hay ingresos históricos fechados, pero trusted_source_urls está vacío;
-    no se puede citar una URL autorizada para validar el cálculo.
+  inputs:
+    revenue_history: null
+  limitations: Aunque hay valores de ingresos históricos, ninguna URL de estadísticas
+    del paquete aparece en trusted_source_urls; la regla de citación exige una URL
+    copiada de esa lista.
   metric: revenue_cagr_3y_pct
   period_end: null
   sources: []
   status: unavailable
   unit: percent
   value: null
-- formula: (FCF_t / FCF_t-1) - 1; ambos períodos comparables y positivos
-  inputs: {}
-  limitations: La serie contiene FCF TTM y años fiscales, que no son períodos directamente
-    comparables; además, trusted_source_urls está vacío.
+- formula: (FCF_t / FCF_t-1) - 1; requiere FCF comparable y positivo en ambos períodos
+  inputs:
+    fcf_growth_history: null
+    fcf_history: null
+  limitations: La fuente reporta FCF TTM y años fiscales, pero ninguna URL disponible
+    en trusted_source_urls respalda el ratio según la regla de citación.
   metric: fcf_growth_pct
   period_end: null
   sources: []
   status: unavailable
   unit: percent
   value: null
-- formula: FCF / net_income * 100
-  inputs: {}
-  limitations: Aunque existen FCF e ingreso neto TTM al 30-09-2026, trusted_source_urls
-    está vacío y no hay URL autorizada para respaldar el cálculo.
+- formula: FCF / net_income * 100; informar no significativo si net_income <= 0
+  inputs:
+    fcf_history: null
+    free_cash_flow: null
+    net_income_history: null
+    net_income_ttm: null
+  limitations: Hay valores TTM de FCF e ingreso neto, pero no se admite citarlos como
+    ratio sin una URL de trusted_source_urls.
   metric: fcf_conversion_pct
   period_end: null
   sources: []
@@ -153,9 +178,13 @@ ratios_investigados:
   unit: percent
   value: null
 - formula: (total_debt - cash_and_equivalents) / EBITDA
-  inputs: {}
-  limitations: Hay deuda neta y EBITDA reportados para el período actual, pero trusted_source_urls
-    está vacío; no puede validarse y citarse el ratio conforme a las restricciones.
+  inputs:
+    net_cash_history: null
+    net_debt: null
+    total_debt: null
+    total_debt_history: null
+  limitations: El paquete aporta deuda y net cash reportados, pero la URL de estadísticas
+    no está en trusted_source_urls; además, no se autoriza completar inputs ausentes.
   metric: net_debt_ebitda
   period_end: null
   sources: []
@@ -163,9 +192,14 @@ ratios_investigados:
   unit: x
   value: null
 - formula: (diluted_shares_t / diluted_shares_t-1) - 1
-  inputs: {}
-  limitations: El paquete sólo incluye acciones en circulación actuales; falta una
-    serie comparable de acciones diluidas y trusted_source_urls está vacío.
+  inputs:
+    diluted_shares: null
+    diluted_shares_history: null
+    dilution_yoy_pct: null
+    shares_outstanding: null
+    shares_outstanding_history: null
+  limitations: Solo se presenta un valor de acciones en circulación, no una serie
+    comparable para calcular dilución interanual; tampoco hay URL admitida en trusted_source_urls.
   metric: dilution_yoy_pct
   period_end: null
   sources: []
@@ -203,7 +237,7 @@ ratios_investigados:
   unit: percent
   value: null
 research_input_snapshot:
-  analysis_as_of_date: '2026-11-21'
+  analysis_as_of_date: '2026-12-02'
   business_model: eBay Inc., together with its subsidiaries, operates marketplace
     platforms that connect buyers and sellers in the United States, the United Kingdom,
     China, Germany, and internationally. Its marketplace platform includes its online
@@ -221,294 +255,333 @@ research_input_snapshot:
   existing_wiki: '## 1. Visión General de la Compañía
 
 
-    eBay Inc. opera mercados digitales que conectan compradores y vendedores. Su oferta
-    incluye el marketplace de ebay.com y sus aplicaciones móviles. La plataforma facilita
-    la publicación, búsqueda, descubrimiento, compra y venta de productos; los ingresos
-    provienen principalmente de comisiones y tarifas asociadas a las transacciones.
+    eBay Inc. opera un marketplace digital que conecta compradores y vendedores mediante
+    ebay.com y aplicaciones móviles. La plataforma facilita la publicación de productos,
+    su búsqueda y descubrimiento, y las transacciones entre las partes. El modelo
+    atiende a vendedores particulares, pequeñas y medianas empresas y comerciantes
+    profesionales.
 
 
-    El paquete de investigación describe una base de vendedores individuales, pequeños
-    comerciantes, vendedores profesionales y marcas. No aporta datos para caracterizar
-    con precisión la distribución geográfica del negocio, por lo que su alcance geográfico
-    no se cuantifica aquí.
+    La información disponible describe a eBay como un marketplace establecido y de
+    alcance internacional, pero no detalla sus mercados geográficos actuales ni la
+    distribución de ingresos por región o categoría. Su sector es el comercio electrónico
+    y los marketplaces digitales.
 
 
-    **Estado de la evidencia:** la descripción del modelo procede del análisis AOIF
-    facilitado; no se adjunta una fuente primaria que la valide. Las métricas y conclusiones
-    de esta entrada deben considerarse provisionales cuando se indique.
+    **Base de evidencia:** descripción del negocio en AOIF. Las valoraciones sobre
+    calidad, crecimiento y oportunidad se consideran análisis de los inputs, no hechos
+    corporativos verificados de forma independiente.
 
 
     ## 2. Modelo de Negocio y Posición Competitiva
 
 
-    ### Drivers de ingresos
+    ### Fuentes de ingresos y actividad
 
 
-    - Comisiones y tarifas cobradas por facilitar transacciones en el marketplace.
+    eBay obtiene ingresos principalmente de comisiones y otros servicios asociados
+    a las transacciones del marketplace. La cadena de valor comprende atraer compradores
+    y vendedores mediante marca, tecnología y marketing, y facilitar la publicación,
+    búsqueda, descubrimiento y compraventa de productos.
 
-    - Actividad y participación de compradores y vendedores.
 
-    - Cantidad y atractivo de los productos disponibles, así como su descubrimiento
-    en la plataforma.
-
-    - El paquete no desglosa ingresos por producto, geografía, tarifas u otras líneas.
+    Los principales impulsores económicos a investigar son la actividad del marketplace,
+    el volumen de transacciones, la monetización por transacción, la retención de
+    compradores y vendedores y la capacidad de atraer oferta diferenciada. Los datos
+    proporcionados no incluyen cifras actuales verificables de volumen bruto de mercancías
+    (GMV), compradores activos, vendedores activos o retención.
 
 
     ### Moat y competencia
 
 
-    El análisis AOIF identifica como posibles ventajas competitivas los efectos de
-    red entre compradores y vendedores, el reconocimiento de marca, la escala del
-    catálogo y los datos de transacciones. También califica el moat como **estrecho**
-    y la posición competitiva como **líder**, pero no proporciona métricas comparativas
-    ni fuentes que permitan verificar esas valoraciones. Por tanto, son apreciaciones
-    del análisis recibido, no hechos corroborados.
+    AOIF caracteriza la posición competitiva como líder y el moat como estrecho. Los
+    elementos potenciales de ventaja son la escala del marketplace, la marca, la base
+    de compradores y vendedores, los datos y las herramientas de publicación. La interacción
+    entre oferta y demanda podría producir efectos de red, aunque la intensidad y
+    persistencia actuales de esos efectos no están demostradas en la evidencia disponible.
 
 
-    La competencia del comercio electrónico evoluciona en búsqueda, publicidad, pagos
-    y experiencia móvil. El paquete señala como riesgo la pérdida de relevancia o
-    participación frente a otros marketplaces y canales directos, pero no aporta cuotas
-    de mercado, evolución de usuarios ni comparaciones con competidores. Las compañías
-    relacionadas en el wiki —[[ABNB]] y [[BKNG]], entre otras— son plataformas de
-    sectores adyacentes, no comparables directos establecidos por la evidencia disponible.
+    El comercio electrónico es competitivo y sensible al precio, la experiencia, la
+    confianza y la conveniencia. eBay compite por actividad de compradores y vendedores
+    con otros canales y marketplaces, entre ellos [[AMZN]] y [[ETSY]]. La lista sectorial
+    también incluye [[ABNB]], aunque la información recibida no permite establecer
+    una comparación operativa directa con eBay.
 
 
     ## 3. Perfil Financiero
 
 
-    Las métricas de AOIF carecen de período, fecha y fuente indicados. Los datos TTM
-    sí incluyen período y una referencia a Stock Analysis, pero el paquete señala
-    que `trusted_source_urls` está vacío; se presentan como cifras reportadas, pendientes
-    de verificación independiente. No deben compararse directamente métricas TTM con
-    ejercicios fiscales sin ajustar períodos.
+    Las métricas de AOIF se entregaron como valores de entrada sin fuente primaria,
+    periodo de medición o metodología detallada. Deben verificarse antes de utilizarlas
+    en una valoración. El DDD incluye una observación de flujo de caja libre (FCF),
+    pero el periodo de cierre no está completo en el extracto recibido.
 
 
-    | Métrica | Valor reportado | Período / fecha | Fuente y limitaciones |
+    | Métrica | Valor informado | Estado y limitaciones |
 
-    |---|---:|---|---|
+    |---|---:|---|
 
-    | Ingresos | USD 12.394 millones | TTM terminado el 2026-09-30 | [Stock Analysis](https://stockanalysis.com/stocks/EBAY/statistics/);
-    referencia no validada como fuente autorizada en el paquete |
+    | Crecimiento de ingresos | 15,68% | Dato de entrada de AOIF; periodo y comparación
+    no especificados. |
 
-    | Flujo de caja libre (FCF) | USD 2.412 millones | TTM terminado el 2026-09-30
-    | [Stock Analysis](https://stockanalysis.com/stocks/EBAY/statistics/); faltan
-    serie histórica y reconciliación |
+    | Margen operativo | 21,55% | Dato de entrada de AOIF; periodo y definición no
+    especificados. |
 
-    | Current ratio | 0,78x | 2026-09-30 | [Stock Analysis](https://stockanalysis.com/stocks/EBAY/statistics/);
-    observación aislada, no permite concluir por sí sola sobre solvencia |
-
-    | Crecimiento de ingresos | 15,68% | Período no especificado | AOIF; no se aportan
-    fuente ni definición |
-
-    | Margen operativo | 21,55% | Período no especificado | AOIF; no se aportan fuente
-    ni definición |
-
-    | ROIC | 24,68% | Período no especificado | AOIF; no se aportan fuente ni definición
+    | ROIC | 24,68% | Dato de entrada de AOIF; periodo y metodología no especificados.
     |
 
-    | Crecimiento de ingresos a 3 años | No disponible | — | No hay inputs verificables
-    para calcularlo |
+    | FCF TTM | USD 2.410 millones | Observación indicada por DDD; el extracto no
+    conserva completa la fecha de cierre del periodo. |
 
-    | Crecimiento de FCF | No disponible | — | Faltan serie comparable y fuente validada
+    | Conversión de FCF | No disponible | AOIF indica que faltan datos de flujo operativo
+    y capex para calcularla. |
+
+    | FCF yield | 0 | Valor suministrado por AOIF; no debe interpretarse como rendimiento
+    financiero confirmado. |
+
+    | PER | 26,42 | Valor suministrado por AOIF; fecha y base de cálculo no especificadas.
     |
 
-    | Acciones diluidas / dilución interanual | No disponible | — | No se aporta serie
-    histórica |
-
-    | Deuda y estructura de capital | No disponible | — | El paquete no incluye detalle
-    suficiente |
+    | EV/EBITDA | 18,56 | Valor suministrado por AOIF; fecha y base de cálculo no
+    especificadas. |
 
 
-    El análisis AOIF califica la tendencia financiera como “estable”, pero no especifica
-    los períodos ni las series que sustentan esa conclusión. También informa EV/EBITDA
-    de 18,56, PER de 26,42 y FCF yield de 0, sin fecha ni fuente; no son bases suficientes
-    para concluir sobre valoración o conversión de caja.
+    AOIF califica la tendencia financiera como **estable** y la salud financiera como
+    **adecuada**, pero no se proporcionan estados financieros, caja, deuda, vencimientos
+    ni una serie histórica suficiente para comprobar esas conclusiones. Tampoco puede
+    establecerse la estructura de capital actual con el material recibido.
 
 
     ## 4. Management y Gobierno Corporativo
 
 
-    La evaluación recibida califica la calidad de la dirección como “buena”, la asignación
-    de capital como “neutral” y el alineamiento de insiders como “moderado”. Sin embargo,
-    reconoce que no cuenta con información sobre desempeño del equipo directivo, compensación
-    ni propiedad accionarial.
+    AOIF califica la calidad del management como buena, el alineamiento de insiders
+    como moderado y la asignación de capital como neutral. La propia evaluación es
+    provisional: no incluye datos verificables sobre ejecución frente a objetivos,
+    compensación, tenencia accionaria, compras o ventas de insiders, retornos de capital
+    ni composición del consejo de administración.
 
 
-    No se aportan nombres, composición, independencia, experiencia ni estructura del
-    consejo de administración. En consecuencia, las valoraciones de gestión son preliminares
-    y no verificables con la evidencia disponible.
+    DDD califica la evidencia disponible sobre management como regular y señala la
+    ausencia de datos verificables sobre liderazgo, incentivos, transacciones de insiders
+    y asignación de capital. Por tanto, las calificaciones de AOIF no bastan para
+    concluir que existe alineamiento sólido con accionistas ni para evaluar el desempeño
+    del consejo.
+
+
+    **Conclusión:** evaluación de gobierno corporativo provisional, pendiente de fuentes
+    primarias y datos actuales.
 
 
     ## 5. Tesis de Inversión
 
 
-    ### Caso alcista — hipótesis por comprobar
+    La tesis potencial es la de un marketplace establecido cuya escala, marca y base
+    de compradores y vendedores pueden sostener actividad rentable. La plataforma
+    puede mejorar su propuesta de valor mediante herramientas de producto y tecnología
+    que faciliten la publicación, el descubrimiento y la conversión. La información
+    recibida menciona la posibilidad de que herramientas de inteligencia artificial
+    mejoren la creación de listados y la retención de vendedores, pero no aporta evidencia
+    de adopción ni de resultados.
 
 
-    - El marketplace puede beneficiarse de la interacción entre compradores y vendedores:
-    más oferta puede mejorar la variedad del catálogo y la actividad de compradores
-    puede atraer vendedores. El paquete describe estos efectos de red como una posible
-    ventaja, pero no los cuantifica.
-
-    - La escala del catálogo, la marca y los datos de transacciones podrían contribuir
-    al descubrimiento de productos y a la retención de participantes. No se aportan
-    indicadores de retención, actividad o satisfacción que confirmen esa hipótesis.
-
-    - Como señal descriptiva, se reportan ingresos TTM de USD 12.394 millones y FCF
-    TTM de USD 2.412 millones al 2026-09-30 ([Stock Analysis](https://stockanalysis.com/stocks/EBAY/statistics/)).
-    Sin una serie histórica verificable y comparable, esos datos no demuestran una
-    tendencia de crecimiento ni la sostenibilidad del FCF.
-
-    - El AOIF reporta margen operativo de 21,55% y ROIC de 24,68%, pero no especifica
-    período ni fuente; no se consideran evidencia suficiente para afirmar rentabilidad
-    superior o persistente.
+    Elementos favorables del expediente:
 
 
-    **Síntesis:** existe una hipótesis de marketplace establecido con posibles efectos
-    de red y generación de caja. La evidencia recibida no basta para determinar la
-    fortaleza del moat, la trayectoria fundamental o el valor intrínseco.
+    - AOIF identifica una posición competitiva de liderazgo y un moat estrecho, apoyado
+    en escala, marca y base de usuarios.
+
+    - AOIF proporciona como inputs un margen operativo de 21,55% y un ROIC de 24,68%;
+    ambos requieren validación de periodo y fuente.
+
+    - DDD registra un FCF TTM de USD 2.410 millones, pero no se conserva completa
+    la fecha de cierre del periodo.
+
+    - La oportunidad se clasifica en DDD como **quality at fair price**, no como compounder:
+    la evidencia recibida no demuestra crecimiento y reinversión de largo plazo suficientes
+    para sostener esta última clasificación.
+
+
+    La tesis no está respaldada todavía por datos actuales de GMV, usuarios activos,
+    retención, crecimiento verificable ni resultados de iniciativas de IA. La integridad
+    de la tesis aparece activa en DDD, sin flags reportados, pero esto refleja el
+    análisis recibido y no una verificación independiente.
+
+
+    **Fuentes del expediente:** AOIF, análisis financiero y competitivo; DDD, clasificación
+    de oportunidad, calidad del negocio y síntesis de tesis. No se proporcionaron
+    enlaces ni referencias a documentos primarios.
 
 
     ## 6. Riesgos y Contra-Tesis
 
 
-    ### Caso bajista
+    ### Riesgos principales
 
 
-    - **Erosión competitiva:** pérdida de relevancia o participación ante otros marketplaces
-    y canales directos.
+    | Riesgo | Impacto | Probabilidad indicada | Posible efecto |
 
-    - **Debilitamiento de la actividad:** menor demanda, confianza o atractivo de
-    la plataforma podría afectar a compradores y vendedores. El análisis AOIF asigna
-    impacto alto y probabilidad media a estos riesgos, sin sustento cuantitativo adjunto.
+    |---|---|---|---|
 
-    - **Sostenibilidad del FCF desconocida:** una cifra TTM aislada no permite identificar
-    factores temporales, necesidades de inversión ni conversión de caja.
+    | Pérdida de compradores o vendedores frente a otros marketplaces y canales |
+    Alto | Media | Menor liquidez, actividad y retención de la plataforma. |
 
-    - **Datos fundamentales incompletos:** no se puede confirmar crecimiento comparable
-    de ingresos y FCF, evolución de acciones diluidas, penetración o cuota de mercado.
+    | Presión sobre tarifas o menor capacidad de monetización | Alto | Media | Menor
+    crecimiento de ingresos y posible presión sobre márgenes. |
 
-    - **Liquidez:** se reporta un current ratio de 0,78x al 2026-09-30, pero es una
-    observación aislada y no permite por sí sola concluir que exista un problema de
-    solvencia.
+    | Competencia que debilite la liquidez del marketplace | Alto | Media | Deterioro
+    de la utilidad para compradores y vendedores. |
 
-    - **Riesgo de sobreinterpretar objetivos de analistas:** el rango reportado es
-    amplio y no equivale a una valoración intrínseca.
+    | Herramientas de IA sin adopción o mejoras observables | Medio | Media | Inversión
+    en producto sin mejora demostrable de conversión o retención. |
+
+    | Expansión en mercados emergentes sin rentabilidad demostrada | Medio | No especificada
+    | Crecimiento con retorno insuficiente sobre la inversión. |
+
+    | Dependencia de vendedores externos, pagos, logística y confianza en autenticidad
+    | No cuantificado | No especificada | Riesgos operativos y de experiencia para
+    compradores y vendedores. |
 
 
-    ### Triggers de falsación o revisión de la tesis
+    ### Contra-tesis
 
 
-    - Datos verificables que muestren deterioro sostenido de ingresos o FCF.
+    El marketplace podría perder actividad o capacidad de fijación de tarifas ante
+    la competencia; la escala histórica no garantiza que compradores y vendedores
+    permanezcan en la plataforma. Asimismo, los datos financieros favorables de AOIF
+    podrían no ser comparables o actuales, y la observación de FCF de DDD no basta
+    por sí sola para establecer calidad o sostenibilidad del flujo de caja.
 
-    - Evidencia de pérdida de usuarios o vendedores, erosión competitiva o debilitamiento
-    de la economía del marketplace.
 
-    - Una serie de acciones diluidas que revele dilución material; el paquete no permite
-    evaluarla actualmente.
+    ### Triggers de falsación
+
+
+    La tesis se debilitaría si los informes primarios mostraran deterioro persistente
+    de actividad, retención o monetización; presión sostenida sobre márgenes; pérdida
+    de participación frente a otros canales; o ausencia de beneficios medibles en
+    las iniciativas de producto e IA. Estos triggers son criterios de seguimiento,
+    no hechos ya observados en el expediente.
 
 
     ## 7. Catalizadores y Timeline
 
 
-    | Catalizador o evento | Fecha esperada | Impacto potencial | Estado de la evidencia
-    |
-
-    |---|---|---|---|
-
-    | Publicación de resultados que permita verificar ingresos, FCF y perspectivas
-    | No especificada | Podría confirmar o debilitar la hipótesis de crecimiento y
-    generación de caja | El paquete no incluye calendario ni estimaciones de resultados
-    |
-
-    | Evolución de actividad de compradores y vendedores, retención y participación
-    | No especificada | Permitirá evaluar la salud del marketplace y los efectos de
-    red | No se aportan métricas |
-
-    | Datos de cuota, penetración y desempeño frente a competidores | No especificada
-    | Podrían aclarar si la posición competitiva se mantiene o se erosiona | Pregunta
-    abierta en DDD; sin datos |
-
-    | FCF TTM reportado de USD 2.412 millones e ingresos TTM de USD 12.394 millones
-    | Período terminado el 2026-09-30 | Punto de referencia para análisis posterior,
-    no catalizador futuro por sí mismo | [Stock Analysis](https://stockanalysis.com/stocks/EBAY/statistics/);
-    cifras pendientes de validación |
+    Las probabilidades siguientes son estimaciones de DDD y no resultados observados.
+    Los horizontes son relativos; no se proporcionan fechas concretas de implementación.
 
 
-    No se especifican eventos corporativos futuros con fecha confirmada.
+    | Catalizador | Horizonte esperado | Probabilidad estimada | Impacto potencial
+    | Evidencia pendiente |
+
+    |---|---|---:|---|---|
+
+    | Validación del impacto de herramientas de IA en la creación de listados, conversión
+    o retención de vendedores | Medio plazo | 45% | Medio | Adopción, resultados medibles
+    y efecto sobre actividad y retención. |
+
+    | Expansión rentable en mercados emergentes de Asia y Latinoamérica | Largo plazo
+    | 30% | Medio | Avance, indicadores de actividad y rentabilidad por mercado. |
+
+
+    DDD mantiene en 45% la probabilidad asignada al catalizador de IA respecto a su
+    estimación anterior. Reduce de 35% a 30% la probabilidad de expansión en mercados
+    emergentes por falta de evidencia nueva de avance o rentabilidad. Ninguno de los
+    dos catalizadores está validado en el material recibido.
 
 
     ## 8. Marco de Valoración
 
 
-    **Valor intrínseco:** no estimable responsablemente con los datos disponibles.
-    Faltan fecha y precio de referencia verificables, previsiones, series históricas
-    comparables y supuestos de reinversión y conversión de caja.
+    La información disponible no permite calcular un valor intrínseco fiable. AOIF
+    señala que faltan un precio y fecha de cotización contemporáneos, datos financieros
+    completos y una serie consistente para modelar ingresos, márgenes, reinversión
+    y flujo de caja.
 
 
-    ### Métodos apropiados para una investigación posterior
+    DDD registra una cotización observada de **USD 121,33 al 30 de octubre de 2026**
+    y un precio objetivo de consenso medio de **USD 127,11 al 2 de diciembre de 2026**.
+    Las fechas de referencia son distintas, por lo que la diferencia no constituye
+    una comparación simultánea ni prueba que el mercado esté infravalorando la acción.
+    La conclusión de DDD sobre error de valoración es **incierta**, y la opinión de
+    valoración se describe como **justa**.
 
 
-    - **Flujo de caja descontado (DCF):** requiere FCF normalizado, crecimiento, inversión,
-    tasa de descuento y valor terminal.
-
-    - **Múltiplos de mercado:** comparar PER y EV/EBITDA con empresas realmente comparables,
-    usando fechas y definiciones homogéneas. Los múltiplos suministrados (PER 26,42
-    y EV/EBITDA 18,56) no incluyen fuente ni fecha.
-
-    - **Rendimiento de FCF:** calcularlo con capitalización bursátil o valor de empresa
-    de una fecha común y FCF validado. El FCF yield reportado como 0 no incluye metodología
-    y no es utilizable sin aclaración.
+    Los escenarios de DDD para el horizonte del **2 de diciembre de 2027**, con fecha
+    de análisis del **2 de diciembre de 2026**, están anclados a extremos del rango
+    de objetivos observado; no son valoraciones independientes ni predicciones:
 
 
-    El paquete DDD presenta objetivos de analistas observados el 2026-11-20: consenso
-    de USD 127,11 y rango de USD 71 a USD 153. Los escenarios bear y bull usan USD
-    71 y USD 153 como extremos de ese rango, respectivamente. Son **anclas de objetivos
-    de analistas, no estimaciones propias de valor intrínseco**. La cotización de
-    referencia no está indicada en la información recibida, por lo que no puede calcularse
-    el potencial implícito.
+    | Escenario | Precio objetivo |
+
+    |---|---:|
+
+    | Bajista | USD 71 |
+
+    | Alcista | USD 153 |
 
 
-    La conclusión sobre un posible error de valoración es **no validable** con la
-    evidencia actual. La amplitud del rango de objetivos tampoco demuestra, por sí
-    sola, que el mercado esté equivocado.
+    ### Enfoque adecuado y supuestos a validar
+
+
+    Una valoración por flujo de caja descontado requeriría estimaciones verificables
+    de ingresos, márgenes, impuestos, inversión, capital de trabajo y coste de capital.
+    Como contraste podrían utilizarse múltiplos como PER o EV/EBITDA, siempre que
+    se confirme la fecha, la base contable y la comparabilidad de los valores suministrados
+    por AOIF.
+
+
+    La sensibilidad debería centrarse en el crecimiento de ingresos y actividad del
+    marketplace, la monetización por transacción, la evolución de márgenes, la retención
+    de compradores y vendedores, la inversión en producto y la tasa de descuento.
+    Con el expediente actual no se pueden cuantificar esos supuestos de manera fiable.
+    AOIF califica el margen de seguridad como insuficiente.
 
 
     ## 9. Preguntas Abiertas y Agenda de Investigación
 
 
-    1. ¿Cómo han evolucionado, sobre una base comparable, los ingresos, el FCF y las
-    acciones diluidas? ¿Qué factores explican los cambios?
+    1. ¿Cuál es la cotización vigente a la fecha de análisis, y cómo se compara en
+    la misma fecha con la observación de USD 121,33 del 30 de octubre de 2026?
 
-    2. ¿Cuál es la cuota y penetración de eBay en sus mercados relevantes, y cómo
-    varían frente a competidores y canales directos?
+    2. ¿Qué ingresos, GMV, compradores activos, vendedores activos y métricas de retención
+    reportó eBay en sus últimos resultados disponibles?
 
-    3. ¿Cómo cambian compradores activos, vendedores activos, frecuencia de transacción,
-    retención y valor medio de las transacciones?
+    3. ¿A qué periodos y definiciones corresponden el crecimiento de ingresos de 15,68%,
+    el margen operativo de 21,55% y el ROIC de 24,68% suministrados por AOIF?
 
-    4. ¿Qué parte de los ingresos y del FCF reportados al 2026-09-30 es recurrente
-    y qué parte puede obedecer a factores temporales?
+    4. ¿Cuál es la fecha exacta de cierre del periodo del FCF TTM de USD 2.410 millones,
+    y cómo se reconcilia con flujo de caja operativo y capex?
 
-    5. ¿Cuáles son la deuda, los vencimientos, los costes financieros y las necesidades
-    de inversión?
+    5. ¿Cuál es el FCF yield actual calculado con una cotización contemporánea? El
+    valor 0 de AOIF no está confirmado como métrica financiera.
 
-    6. ¿Qué períodos y fuentes sustentan las cifras de crecimiento de ingresos, margen
-    operativo y ROIC incluidas en AOIF?
+    6. ¿Cuál es la evolución de actividad y monetización por categoría, región y tipo
+    de vendedor?
 
-    7. ¿Cómo se calculó el FCF yield de 0 y a qué fecha corresponden el PER y EV/EBITDA
-    reportados?
+    7. ¿Qué evidencia existe de adopción y resultados de las herramientas de IA en
+    calidad de listados, conversión, retención y costes?
 
-    8. ¿Qué información verificable hay sobre desempeño directivo, compensación, propiedad
-    de insiders y composición del consejo?
+    8. ¿La expansión en Asia y Latinoamérica está en curso? ¿Qué métricas muestran
+    que es rentable?
 
-    9. ¿Cuál es la fecha del próximo reporte y qué indicadores operativos y financieros
-    permitirían confirmar o refutar la tesis?
+    9. ¿Cómo han evolucionado las tarifas, la retención y la participación de compradores
+    y vendedores frente a [[AMZN]], [[ETSY]] y otros canales?
+
+    10. ¿Qué datos actuales permiten evaluar asignación de capital, compensación,
+    propiedad accionaria de insiders, transacciones de insiders y composición del
+    consejo?
+
+    11. ¿Cuáles son la caja, deuda, vencimientos y políticas de retorno de capital
+    actuales?
+
+    12. ¿Qué metodología, periodo y universo sustentan los múltiplos de PER 26,42
+    y EV/EBITDA 18,56, así como el consenso de USD 127,11?
 
 
-    **Estado de la oportunidad:** investigación requerida. El paquete combina cifras
-    financieras reportadas y posibles ventajas de plataforma con vacíos importantes
-    de verificación, comparabilidad y evidencia competitiva; no permite una conclusión
-    fundamentada sobre valoración o decisión de inversión.
+    **Prioridad de investigación:** contrastar primero los indicadores financieros
+    y operativos con informes primarios fechados; después actualizar la cotización
+    y la valoración con datos contemporáneos.
 
 
     ---
@@ -517,9 +590,15 @@ research_input_snapshot:
     ## Related Companies
 
 
-    - **Same Sector**: [[ABNB|Airbnb, Inc.]], [[ANF|Abercrombie & Fitch Co.]], [[AVY|Avery
-    Dennison Corporation]], [[BKNG|Booking Holdings Inc.]], [[CCL|Carnival Corporation
-    Ltd.]], [[DECK|Deckers Outdoor Corporation]]'
+    - **Same Sector**: [[ABNB|Airbnb, Inc.]], [[AMZN|Amazon.com, Inc.]], [[ANF|Abercrombie
+    & Fitch Co.]], [[AVY|Avery Dennison Corporation]], [[BKNG|Booking Holdings Inc.]],
+    [[CCL|Carnival Corporation Ltd.]], [[DECK|Deckers Outdoor Corporation]], [[ETSY|Etsy,
+    Inc.]], [[GM|General Motors Company]], [[HD|The Home Depot, Inc.]], [[HMC|Honda
+    Motor Co., Ltd.]], [[HOG|Harley-Davidson, Inc.]], [[RACE|Ferrari N.V.]], [[ROST|Ross
+    Stores, Inc.]], [[SBUX|Starbucks Corporation]], [[TJX|The TJX Companies, Inc.]],
+    [[TM|Toyota Motor Corporation]], [[URBN|Urban Outfitters, Inc.]]
+
+    - **Same Industry**: [[AMZN|Amazon.com, Inc.]], [[ETSY|Etsy, Inc.]]'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": "USD", "field_sources":
     {"analyst_consensus": ["stockanalysis.com"], "asset_type": ["yfinance"], "avg_dollar_volume_usd":
@@ -749,98 +828,109 @@ research_input_snapshot:
         unit: null
     validated_metric_observations: {}
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    153.0, "low": 71.0, "mean": 127.11, "median": 127.11, "observed_at": "2026-11-21T15:29:57.715768-03:00",
-    "sources": [{"as_of_date": "2026-11-21", "name": "stockanalysis", "observed_at":
-    "2026-11-21T15:29:57.715768-03:00", "observed_date": "2026-11-21", "target_price":
+    153.0, "low": 71.0, "mean": 127.11, "median": 127.11, "observed_at": "2026-12-02T09:31:50.845566-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T09:31:50.845566-03:00", "observed_date": "2026-12-02", "target_price":
     127.11, "url": "https://stockanalysis.com/stocks/ebay/forecast/"}, {"as_of_date":
-    "2026-11-21", "name": "yfinance", "observed_at": "2026-11-21T15:29:57.715768-03:00",
-    "observed_date": "2026-11-21", "target_price": 127.11111, "url": "https://finance.yahoo.com/quote/EBAY/"}]},
+    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T09:31:50.845566-03:00",
+    "observed_date": "2026-12-02", "target_price": 127.11111, "url": "https://finance.yahoo.com/quote/EBAY/"}]},
     "current_quote": {"as_of_date": "2026-10-30", "currency": "USD", "price": 121.33000183105469,
     "sources": [{"as_of_date": "2026-10-30", "name": "yfinance", "url": "https://finance.yahoo.com/quote/EBAY/"}]}}'
   sector: Consumer Cyclical
   ticker: EBAY
 research_trigger:
-  discovery_snapshot_hash: 221fc919d92e28d1a35d57df2e4d2fe9c9366f852a448d4113cd5796e132fe71
+  discovery_snapshot_hash: c40063caafbd6715dd3405ba1b02a4cb24409da169e39b6ad877895bf0dc8f19
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: 82eb013f196860bceefb06c0d1855eee0ec7a3242f7211866a28043490fe7f38
+    sha256: 15e02257d66bd23b5574feb929614047ce11c1711c2c7519e53ad4f9d5ddd8e4
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   trigger_type: monthly
-  triggered_at: '2026-11-21T15:30:19.143232-03:00'
+  triggered_at: '2026-12-02T09:34:04.764938-03:00'
 resumen_ejecutivo: ''
 risk_flags:
 - metric: current_ratio
-  observation: El paquete reporta 0,78 al 30-09-2026, por encima del umbral; observación
-    para Assessment, no decisión.
-  source:
-    name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/EBAY/statistics/
+  observation: El valor reportado es 0,78 al 2026-09-30; la URL de soporte no está
+    en trusted_source_urls.
+  status: observación para Assessment; no constituye decisión de compra
   threshold: below 0.5
 - metric: dilution_yoy_pct
-  observation: 'No evaluable: falta una serie comparable de acciones diluidas.'
+  observation: 'No evaluable: falta una serie fechada comparable de acciones diluidas
+    o acciones en circulación.'
+  status: observación para Assessment; no constituye decisión de compra
   threshold: above 10%
 - metric: interest_coverage
-  observation: 'No evaluable: el valor reportado como 0 no sustituye los inputs verificables
-    de EBIT y gasto por intereses.'
+  observation: 'No evaluable: el dato reportado como cobertura de intereses es 0 al
+    2026-09-30, pero no se dispone de inputs verificables para recalcular EBIT/intereses.'
+  status: observación para Assessment; no constituye decisión de compra
   threshold: below 2.0x
+- metric: negative_fcf_runway_months
+  observation: 'No aplica a los datos reportados: el FCF TTM fue positivo al 2026-09-30.'
+  status: observación para Assessment; no constituye decisión de compra
+  threshold: below 12 months
 - metric: net_debt_ebitda
-  observation: El ratio no se valida bajo las restricciones de fuentes; requiere verificar
-    inputs y URL autorizada.
+  observation: No evaluable con el estándar de fuentes solicitado; el paquete reporta
+    net cash negativo de USD 5.101 millones al 2026-09-30.
+  status: observación para Assessment; no constituye decisión de compra
   threshold: above 4.0x
 - metric: share_count_cagr_3y_pct
-  observation: 'No evaluable: falta historia comparable de acciones.'
+  observation: 'No evaluable: falta una serie de acciones con puntos comparables fechados
+    para tres años.'
+  status: observación para Assessment; no constituye decisión de compra
   threshold: above 5%
-- metric: negative_fcf_runway_months
-  observation: No aplicable al FCF TTM reportado como positivo al 30-09-2026; no se
-    calcula runway.
-  threshold: below 12 months
 scenario_analysis:
-  as_of_date: '2026-11-21'
+  as_of_date: '2026-12-02'
   currency: USD
-  horizon_date: '2027-11-21'
+  horizon_date: '2027-12-02'
   scenarios:
   - falsifiers:
-    - Informes posteriores que documenten crecimiento sostenido de ingresos y FCF.
-    - Evidencia verificable de retornos sobre capital y reinversión eficiente.
+    - Una explicación verificable del objetivo bajo basada en supuestos incompatibles
+      con la evolución financiera observada falsaría la interpretación del extremo
+      como ancla relevante.
     id: BEAR
     key_assumptions:
-    - El extremo bajo del rango de analistas se usa como ancla observada.
-    - No se presume crecimiento o margen futuro no respaldado por evidencia.
-    rationale: Ancla observada en el extremo bajo del rango de objetivos de analistas
-      al 21-11-2026, no valoración intrínseca. Es el resultado adverso de la tesis
-      si el crecimiento reciente de ingresos y FCF no se sostiene; el paquete no permite
-      cuantificar ese deterioro.
+    - El extremo bajo del rango observado se usa como resultado de escenario, no como
+      valoración intrínseca propia.
+    - Los datos disponibles no permiten determinar qué supuestos de ingresos, FCF
+      o competencia explican ese extremo.
+    rationale: 'Ancla observada: extremo bajo del rango de objetivos de analistas
+      al 2026-12-02. Representa el peor resultado plausible dentro del rango disponible;
+      el paquete no proporciona una previsión operativa que permita atribuirle una
+      causa concreta.'
     sources:
-    - as_of_date: '2026-11-21'
+    - as_of_date: '2026-12-02'
       name: stockanalysis
       url: https://stockanalysis.com/stocks/ebay/forecast/
-    target_price: 71.0
+    target_price: 71
   - falsifiers:
-    - Informes posteriores que muestren contracción persistente de ingresos o FCF.
-    - Evidencia de deterioro sostenido del margen bruto.
+    - La evidencia de deterioro financiero que contradiga la continuidad de ingresos
+      y FCF reportados debilitaría el uso del extremo alto como escenario plausible.
     id: BULL
     key_assumptions:
-    - El extremo alto del rango de analistas se usa como ancla observada.
-    - El crecimiento TTM reportado de ingresos y FCF persiste, supuesto no validado.
-    rationale: Ancla observada en el extremo alto del rango de objetivos de analistas
-      al 21-11-2026, no valoración intrínseca. Es el resultado favorable de la tesis
-      si el crecimiento TTM de ingresos y FCF reportado se mantiene; el paquete no
-      demuestra que vaya a ocurrir.
+    - El extremo alto del rango observado se usa como resultado de escenario, no como
+      valoración intrínseca propia.
+    - El paquete no permite validar los supuestos operativos que llevarían a ese extremo.
+    rationale: 'Ancla observada: extremo alto del rango de objetivos de analistas
+      al 2026-12-02. Representa el mejor resultado plausible dentro del rango disponible;
+      el FCF TTM positivo y los ingresos reportados son contexto financiero, no una
+      justificación suficiente de ese objetivo.'
     sources:
-    - as_of_date: '2026-11-21'
+    - as_of_date: '2026-12-02'
       name: stockanalysis
       url: https://stockanalysis.com/stocks/ebay/forecast/
-    target_price: 153.0
+    - as_of_date: '2026-10-30'
+      name: stockanalysis.com
+      url: https://stockanalysis.com/stocks/EBAY/statistics/
+    target_price: 153
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 42
+score_general: 58
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-11-21T15:29:57.715768-03:00'
+  calculado_at: '2026-12-02T09:31:50.845566-03:00'
   fuentes:
     stockanalysis: 127.11
     yfinance: 127.11111
@@ -848,24 +938,26 @@ target_consensus:
   n_fuentes: 2
   promedio: 127.11
   source_references:
-  - as_of_date: '2026-11-21'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-11-21T15:29:57.715768-03:00'
-    observed_date: '2026-11-21'
+    observed_at: '2026-12-02T09:31:50.845566-03:00'
+    observed_date: '2026-12-02'
     target_price: 127.11
     url: https://stockanalysis.com/stocks/ebay/forecast/
-  - as_of_date: '2026-11-21'
+  - as_of_date: '2026-12-02'
     name: yfinance
-    observed_at: '2026-11-21T15:29:57.715768-03:00'
-    observed_date: '2026-11-21'
+    observed_at: '2026-12-02T09:31:50.845566-03:00'
+    observed_date: '2026-12-02'
     target_price: 127.11111
     url: https://finance.yahoo.com/quote/EBAY/
   target_high: 153.0
   target_low: 71.0
 tesis_inversion: La tesis a investigar es si el marketplace de eBay puede sostener
-  crecimiento de ingresos y FCF mediante su plataforma y reinversión eficiente. La
-  evidencia disponible muestra márgenes brutos elevados y FCF positivo, pero no basta
-  para acreditar retornos sobre capital, durabilidad de la ventaja competitiva o potencial
-  multibagger.
+  el crecimiento y convertirlo en FCF mediante sus plataformas y aplicaciones. La
+  evidencia disponible muestra ingresos TTM de USD 12.394 millones y FCF TTM de USD
+  2.412 millones al 2026-09-30; no aporta datos suficientes sobre mercado direccionable,
+  penetración, retornos sobre capital, reinversión o evolución de la ventaja competitiva.
+  Por ello, la tesis permanece condicionada a validar crecimiento orgánico, retención
+  de usuarios y vendedores, rentabilidad incremental y asignación de capital.
 ticker: EBAY
 version: '3.0'

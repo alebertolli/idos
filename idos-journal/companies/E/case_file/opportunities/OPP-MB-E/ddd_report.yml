@@ -1,120 +1,129 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - La integración de actividades podría diversificar fuentes de ingresos, pero el
-    paquete no demuestra que constituya una ventaja competitiva.
-  - La trayectoria histórica de FCF sugiere variabilidad; no identifica sus causas.
-  - Yfinance reporta momentum de precio a 12 meses de 64.725% y volatilidad a 90 días
-    de 29.5233% para el período terminado el 2026-10-30.
-  - Stockanalysis reporta FCF TTM de EUR 5,990 millones, ingresos TTM de EUR 110,470
-    millones y margen bruto TTM de 21.94%, al 2026-09-30.
-  - El resumen financiero registra objetivos de analistas en USD y una cotización
-    en USD, con fechas de observación indicadas.
+  - La amplitud del negocio integrado puede diversificar actividades, pero no demuestra
+    por sí sola una ventaja competitiva ni retornos superiores.
+  - Las anclas de escenario reflejan extremos del consenso observado, no una valoración
+    fundamental independiente.
+  - El precio tuvo un momentum reportado de 44,6367% a 12 meses y un drawdown reportado
+    de 12,4678% durante 2025-12-01/2026-12-01; fuente yfinance, historial de E.
+  - El FCF reportado fue EUR 5.349 millones TTM al 2026-09-30; fuente stockanalysis.com,
+    estadísticas de E, observación de fuente única.
+  - El consenso incluido reportó un rango de USD 49,3–61,0 y media de USD 56,8 al
+    2026-12-02; stockanalysis y yfinance.
   preguntas_abiertas:
-  - ¿Cuáles son el ROIC, el coste de capital y los retornos incrementales de la reinversión
-    por segmento?
-  - ¿Qué capex, volúmenes, precios realizados y metas de producción respaldan la generación
-    de caja futura?
-  - ¿Qué explica el valor cero reportado para cobertura de intereses y cuál es la
-    serie de acciones diluidas?
-  - ¿Qué supuestos operativos y fecha de horizonte respaldan los objetivos de analistas?
+  - ¿Qué segmentos explican el FCF y los cambios de ingresos y deuda, y qué parte
+    es cíclica?
+  - ¿Cuáles son los retornos sobre capital de proyectos nuevos y el rendimiento de
+    la reinversión?
+  - ¿Qué datos comparables de acciones diluidas, EBIT y gasto por intereses respaldan
+    la evaluación de dilución y cobertura?
+  - ¿Qué factores explican la diferencia entre los valores TTM de ingresos reportados
+    en el historial y el campo revenue_ttm?
 catalizadores_previos: &id001
-- descripcion: Mejora de márgenes y flujo de caja libre, catalizador histórico descrito
-    de forma genérica y sin evidencia nueva que confirme su materialización.
-  generated_at: '2026-11-20T13:58:34.020692-03:00'
+- descripcion: Aumento sostenido del precio del crudo que mejore los márgenes de E&P
+  generated_at: '2026-12-02T09:26:48.592189-03:00'
+  horizonte: corto
+  impacto: alto
+  nivel_confianza: medio
+  opp_id: OPP-COMPOUNDER-E-0001
+  probabilidad_anterior: 45
+- descripcion: Firma de nuevos contratos de LNG de largo plazo
+  generated_at: '2026-12-02T09:26:48.592189-03:00'
   horizonte: medio
-  impacto: medio
+  impacto: alto
   nivel_confianza: bajo
   opp_id: OPP-COMPOUNDER-E-0001
   probabilidad_anterior: 40
-- descripcion: Incremento de ingresos en Global Gas & LNG; no se aportaron datos segmentados
-    o anuncios primarios que permitan verificar evolución o cumplimiento.
-  generated_at: '2026-11-20T13:58:34.020692-03:00'
-  horizonte: medio
-  impacto: medio
-  nivel_confianza: bajo
-  opp_id: OPP-COMPOUNDER-E-0001
-  probabilidad_anterior: 40
-- descripcion: Diversificación de fuentes y potencial de crecimiento a largo plazo;
-    la oportunidad depende de ejecución y retornos aún no documentados en la evidencia.
-  generated_at: '2026-11-20T13:58:34.020692-03:00'
+- descripcion: Despliegue acelerado de proyectos renovables en Europa
+  generated_at: '2026-12-02T09:26:48.592189-03:00'
   horizonte: largo
   impacto: medio
   nivel_confianza: bajo
   opp_id: OPP-COMPOUNDER-E-0001
   probabilidad_anterior: 35
-- descripcion: Recuperación de precios del petróleo que mejore márgenes y flujo de
-    caja.
-  generated_at: '2026-11-26T12:42:30.750913-03:00'
+- descripcion: ''
+  generated_at: '2026-11-27T01:01:03.716580-03:00'
   horizonte: ''
   impacto: ''
   nivel_confianza: ''
   opp_id: OPP-MB-E
   probabilidad_anterior: null
-- descripcion: Reducción de deuda mediante venta de activos no estratégicos.
-  generated_at: '2026-11-26T12:42:30.750913-03:00'
+- descripcion: ''
+  generated_at: '2026-11-27T01:01:03.716580-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-E
+  probabilidad_anterior: null
+- descripcion: ''
+  generated_at: '2026-11-27T01:01:03.716580-03:00'
   horizonte: ''
   impacto: ''
   nivel_confianza: ''
   opp_id: OPP-MB-E
   probabilidad_anterior: null
 clasificacion_oportunidad:
-  categoria: Investigación requerida; evidencia de mercado positiva, fundamentales
-    incompletos
-  justificacion: El intake registra momentum de precio a 12 meses de 64.725% y drawdown
-    de 2.0619% al 2026-10-30, pero faltan datos verificables de retornos sobre capital,
-    reinversión, dilución y varias métricas de crecimiento.
+  categoria: Investigación requerida; oportunidad no validada como multibagger
+  justificacion: El paquete documenta una empresa energética integrada y métricas
+    recientes de mercado y finanzas, pero no aporta evidencia verificable suficiente
+    sobre crecimiento estructural, retornos sobre capital o ventaja competitiva duradera.
 comparativa_catalizadores: []
 dominio_business_quality:
-  analisis: El carácter integrado y la diversificación geográfica y de actividades
-    constan en la descripción del negocio, pero no bastan para acreditar un moat.
-    No hay evidencia sobre coste de producción, cuota de mercado, retornos incrementales,
-    reinversión, penetración de mercado o erosión competitiva.
+  analisis: El modelo integrado abarca varias actividades energéticas y geografías
+    según el resumen financiero. El paquete no ofrece datos para medir ventajas de
+    costo, barreras de entrada, retornos sobre capital, resiliencia de márgenes ni
+    erosión competitiva.
   rating: No concluyente
 dominio_catalizadores:
-- catalizador: Continuidad del FCF positivo.
-  evidencia: FCF TTM reportado de EUR 5,990 millones al 2026-09-30; la serie histórica
-    muestra variaciones entre ejercicios.
-- catalizador: Mejora sostenida de márgenes.
-  evidencia: El margen bruto TTM reportado fue 21.94% al 2026-09-30, frente a 20.16%
-    en FY 2025; no se aportan causas ni guía futura.
-- catalizador: Actualización de expectativas de mercado.
-  evidencia: El rango de objetivos de analistas reportado al 2026-11-27 es USD 49.30–61.00;
-    el paquete no incluye revisiones históricas.
+- catalizador: Publicación de resultados comparables posteriores al 2026-09-30.
+  relevancia: Permitiría comprobar si el FCF TTM reportado se sostiene y entender
+    sus impulsores.
+- catalizador: Información segmentaria sobre producción, gas y GNL, refinación, química
+    y renovables.
+  relevancia: Ayudaría a separar crecimiento, reinversión y rentabilidad por actividad;
+    no se incluye en el paquete.
+- catalizador: Divulgación de inversiones y retornos sobre capital por proyecto o
+    segmento.
+  relevancia: Es necesaria para validar si la reinversión crea valor y respalda una
+    tesis de crecimiento.
 dominio_esg_supply_chain: {}
 dominio_financial_health: {}
 dominio_growth: {}
 dominio_management: {}
 dominio_riesgos:
-- evidencia: El modelo de negocio descrito incluye exploración, producción, comercialización
-    de crudo y gas, combustibles y productos químicos; el paquete no cuantifica sensibilidades.
-  riesgo: Exposición a ciclos de energía y a precios de materias primas.
-- evidencia: Stockanalysis reporta FCF de EUR 9,760 millones en FY 2022, EUR 6,380
-    millones en FY 2023, EUR 5,093 millones en FY 2024 y EUR 4,628 millones en FY
-    2025.
-  riesgo: FCF histórico volátil.
-- evidencia: Stockanalysis reporta deuda total de EUR 39,898 millones y efectivo e
-    inversiones de EUR 20,138 millones al 2026-09-30; la cobertura de intereses reportada
-    como cero no permite una interpretación fiable sin aclaración.
-  riesgo: Apalancamiento y liquidez requieren seguimiento.
-- evidencia: No se proporcionan datos verificables de capex, ROIC, dilución, reservas,
-    retornos por segmento ni objetivos de gestión.
-  riesgo: Evidencia insuficiente sobre asignación de capital y calidad del crecimiento.
+- base: Inferencia a partir del modelo de negocio descrito en el resumen financiero;
+    el paquete no cuantifica sensibilidad a precios ni coberturas.
+  riesgo: Exposición a la volatilidad de los mercados energéticos y a cambios en las
+    condiciones de negocio de una compañía integrada.
+- base: Stockanalysis, estadísticas financieras; EUR, fechas de período indicadas.
+    El paquete no permite atribuir la variación ni determinar su sostenibilidad.
+  riesgo: La deuda reportada aumentó de EUR 34.202 millones en FY 2025 a EUR 39.898
+    millones al 2026-09-30.
+- base: Stockanalysis, estadísticas financieras; períodos FY 2023–FY 2025 y TTM terminado
+    el 2026-09-30.
+  riesgo: Las tasas históricas de crecimiento del FCF reportadas fueron negativas
+    para FY 2025, FY 2024 y FY 2023; la observación TTM más reciente es positiva.
+- riesgo: Faltan datos comparables y fuentes incluidas en trusted_source_urls para
+    validar varios ratios exigidos y evaluar retornos sobre capital, dilución y cobertura
+    de intereses.
 error_mercado:
-  catalizador_cambio: Una actualización verificable de resultados, inversión, generación
-    de caja o deuda podría cambiar la lectura; el paquete no aporta calendario ni
-    previsiones de la compañía.
-  conclusion_error_valoracion: No se valida un error de valoración. Los precios objetivo
-    son referencias de consenso, no estimaciones intrínsecas independientes.
-  consenso_actual: El consenso de analistas reportado es USD 57.02, con rango USD
-    49.30–61.00 al 2026-11-27; la cotización reportada fue USD 60.785 al 2026-10-30.
-  hipotesis_contraria: La evidencia disponible no permite determinar si el mercado
-    subestima o sobreestima la capacidad de Eni para sostener flujo de caja y rentabilidad;
-    el negocio está expuesto a factores no cuantificados en el paquete.
-  razonamiento: El consenso y la cotización están en USD, pero el paquete no incluye
-    un método de valoración con inputs fechados ni evidencia suficiente para contrastar
-    las expectativas operativas.
-generated_at: '2026-11-27T01:01:03.716580-03:00'
+  catalizador_cambio: Resultados financieros futuros comparables, evidencia de reinversión
+    rentable y datos de producción, precios realizados y retornos por segmento podrían
+    cambiar la evaluación.
+  conclusion_error_valoracion: 'No validado: el paquete no contiene una valoración
+    intrínseca ni evidencia operativa suficiente para concluir que exista un error
+    de valoración.'
+  consenso_actual: El consenso de analistas incluido es USD 56,8, con rango USD 49,3–61,0
+    (2026-12-02); la cotización incluida es USD 60,785 (2026-10-30).
+  hipotesis_contraria: La cotización observada está por encima de la media del consenso,
+    pero el paquete no permite establecer si el mercado subestima o sobreestima la
+    capacidad de generar caja de Eni.
+  razonamiento: El impulso de precio a 12 meses reportado es 44,6367% (2025-12-01/2026-12-01;
+    yfinance), mientras que el consenso disponible tiene media USD 56,8. Las fechas
+    de la cotización y del consenso difieren, por lo que no se comparan como una señal
+    simultánea.
+generated_at: '2026-12-02T09:28:36.330792-03:00'
 integridad_tesis: {}
 opinion_valoracion: ''
 opp_id: OPP-MB-E
@@ -154,33 +163,36 @@ ratios_investigados:
 - formula: (revenue_t / revenue_t-3)^(1/3) - 1
   inputs:
     revenue_history: null
-  limitations: El paquete no proporciona trusted_source_urls; por tanto, no hay URL
-    autorizada para citar el ratio. Además, revenue_history contiene duplicados de
-    TTM y FY 2025 y no aporta una fila FY 2023 verificable.
+  limitations: No hay una fila FY 2023 fechada en revenue_history; los puntos TTM
+    duplicados y los períodos omitidos impiden seleccionar una serie comparable de
+    tres años. trusted_source_urls está vacío.
   metric: revenue_cagr_3y_pct
   period_end: null
   sources: []
   status: unavailable
   unit: percent
   value: null
-- formula: (FCF_t / FCF_t-1) - 1; requiere FCF comparable y positivo en ambos períodos
+- formula: (FCF_t / FCF_t-1) - 1
   inputs:
     fcf_growth_history: null
     fcf_history: null
-  limitations: Hay observaciones reportadas de FCF y crecimiento, pero no existe trusted_source_url
-    para respaldar el ratio con una fuente HTTPS autorizada.
+  limitations: Hay valores históricos reportados, pero no se puede citar una URL admitida
+    por trusted_source_urls; el dato reconciliado también figura como fuente única.
   metric: fcf_growth_pct
   period_end: null
   sources: []
   status: unavailable
   unit: percent
   value: null
-- formula: FCF / net_income * 100; informar no significativo si net_income <= 0
+- formula: FCF / net_income * 100
   inputs:
     fcf_history: null
+    free_cash_flow: null
     net_income_history: null
-  limitations: Aunque se reportan FCF y net income TTM al 2026-09-30, falta una trusted_source_url
-    que permita validar y citar los inputs del ratio.
+    net_income_ttm: null
+  limitations: No hay una URL admitida en trusted_source_urls para respaldar los inputs.
+    Además, los campos agregados FCF y net income tienen períodos/unidades de representación
+    que no acreditan comparabilidad por sí solos.
   metric: fcf_conversion_pct
   period_end: null
   sources: []
@@ -189,11 +201,13 @@ ratios_investigados:
   value: null
 - formula: (total_debt - cash_and_equivalents) / EBITDA
   inputs:
-    cash_and_investments_history: null
-    ebitda: null
+    net_cash_history: null
+    net_debt: null
+    total_debt: null
     total_debt_history: null
-  limitations: El paquete no aporta trusted_source_urls; además, no se proporcionó
-    una serie de EBITDA con período comparable junto a deuda y efectivo.
+  limitations: No hay una URL admitida en trusted_source_urls que respalde los inputs
+    enumerados; net_cash_history reporta deuda neta negativa como efectivo menos deuda,
+    pero no se puede validar y calcular el ratio con la fuente requerida.
   metric: net_debt_ebitda
   period_end: null
   sources: []
@@ -204,10 +218,11 @@ ratios_investigados:
   inputs:
     diluted_shares: null
     diluted_shares_history: null
+    dilution_yoy_pct: null
     shares_outstanding: null
     shares_outstanding_history: null
-  limitations: No se proporciona una serie de acciones diluidas o acciones en circulación
-    comparable entre períodos ni una trusted_source_url.
+  limitations: El paquete solo incluye shares_outstanding para un período, sin serie
+    anual comparable, y trusted_source_urls está vacío.
   metric: dilution_yoy_pct
   period_end: null
   sources: []
@@ -245,7 +260,7 @@ ratios_investigados:
   unit: percent
   value: null
 research_input_snapshot:
-  analysis_as_of_date: '2026-11-27'
+  analysis_as_of_date: '2026-12-02'
   business_model: Eni S.p.A. operates as an integrated energy company in Italy, Other
     European Union, Rest of Europe, the United States, Asia, Africa, and internationally.
     The company engages in exploration, development, extracting, manufacturing, trading,
@@ -275,330 +290,317 @@ research_input_snapshot:
   existing_wiki: '## 1. Visión General de la Compañía
 
 
-    Eni S.p.A. (ticker **E**) es una compañía energética integrada. Su cadena de valor
-    abarca la exploración y desarrollo de yacimientos, la producción de petróleo y
-    gas, el transporte y comercialización de gas y GNL, y actividades de refinación
-    y transformación química. Entre los productos mencionados figuran petróleo crudo,
-    condensados, gas natural, gas por tubería y GNL.
+    Eni S.p.A. (ticker indicado en el análisis: **E**) es una compañía energética
+    integrada. Opera en exploración y producción de petróleo y gas, comercialización
+    de gas y gas natural licuado (GNL), refinación, productos químicos, biocombustibles
+    y generación eléctrica; también desarrolla actividades vinculadas a renovables
+    y movilidad eléctrica. Su cadena de valor abarca desde el desarrollo de yacimientos
+    hasta el transporte, procesamiento y comercialización de hidrocarburos. [AOIF,
+    análisis con fecha de referencia 2026-12-02]
 
 
-    Sus clientes incluyen empresas energéticas, comercializadores, compradores mayoristas
-    y clientes industriales. La información disponible no detalla la distribución
-    geográfica de sus activos, ingresos o producción; por tanto, no permite evaluar
-    con precisión su exposición por país o región.
+    Sus clientes y contrapartes incluyen gobiernos, empresas estatales, socios de
+    proyectos energéticos y clientes industriales y comerciales. La información disponible
+    describe sus actividades y tipos de clientes, pero no ofrece un desglose geográfico
+    de ingresos, activos ni exposición por país. [AOIF, análisis con fecha de referencia
+    2026-12-02]
 
 
-    Eni opera en una industria intensiva en capital y cíclica. Sus resultados pueden
-    variar con los precios de las materias primas, los márgenes de conversión, los
-    costes de desarrollo y las decisiones de oferta. Comparables y compañías del sector
-    incluidos en esta base: [[BP]], [[CVX]], [[EQNR]], [[SHEL]], [[TTE]], [[XOM]],
-    [[COP]], [[OXY]] y [[PBR]], entre otros.
+    La compañía pertenece al sector energético, caracterizado por alta intensidad
+    de capital, ciclos de precios y exposición a factores geopolíticos y regulatorios.
+    Entre las compañías del mismo sector se encuentran [[BP]], [[SHEL]], [[TTE]],
+    [[EQNR]], [[XOM]], [[CVX]] y [[PBR]].
 
 
     ## 2. Modelo de Negocio y Posición Competitiva
 
 
-    **Fuentes de ingresos y cadena de valor:** la compañía participa en distintas
-    etapas de la cadena energética, desde la exploración y producción de hidrocarburos
-    hasta su transporte, comercialización y venta. También se describen actividades
-    de refinación y transformación química. Los datos disponibles no desglosan ingresos,
-    volúmenes ni rentabilidad por segmento.
+    **Fuentes de ingresos y actividades.** Los principales impulsores identificados
+    son la producción y comercialización de petróleo y gas; la venta de gas y GNL;
+    y las actividades de refinación, productos químicos, biocombustibles, generación
+    eléctrica y renovables. La integración vertical puede permitir capturar valor
+    en varias etapas de la cadena y amortiguar parcialmente la exposición a un segmento
+    concreto. [AOIF, análisis con fecha de referencia 2026-12-02]
 
 
-    **Ventajas competitivas señaladas en el análisis:** la integración operativa,
-    el acceso a activos y reservas, la experiencia técnica, las relaciones comerciales
-    y la infraestructura de transporte y distribución pueden aportar ventajas. El
-    análisis AOIF califica el moat como **estrecho** y la posición competitiva como
-    **líder**; son evaluaciones analíticas suministradas, no métricas verificadas
-    con datos comparativos.
+    **Ventajas competitivas.** El análisis atribuye a Eni escala, experiencia técnica,
+    acceso a activos e infraestructura de transporte y comercialización. Estos factores
+    podrían respaldar ventajas de coste y resiliencia, aunque AOIF califica la amplitud
+    del moat como **estrecha** y la posición competitiva como **líder**. Esas valoraciones
+    son evaluaciones analíticas, no hechos verificados con evidencia primaria en los
+    materiales disponibles. [AOIF, análisis con fecha de referencia 2026-12-02]
 
 
-    **Dinámica competitiva:** el desempeño es sensible a los ciclos de petróleo y
-    gas, a los márgenes de refinación y conversión, a los costes de capital y a las
-    condiciones de oferta. La transición energética también puede afectar la demanda,
-    la composición de los ingresos y las necesidades de inversión; el impacto específico
-    sobre Eni no está cuantificado en los inputs.
+    **Dinámica competitiva.** La rentabilidad depende, entre otros factores, del equilibrio
+    entre oferta y demanda, de los precios de hidrocarburos y de la evolución de los
+    márgenes de exploración y producción. La transición energética y las políticas
+    climáticas pueden modificar la demanda, elevar exigencias de inversión o aumentar
+    los costes regulatorios. [AOIF, análisis con fecha de referencia 2026-12-02]
+
+
+    Entre pares relevantes para comparar exposición integrada y transición energética
+    figuran [[BP]], [[SHEL]] y [[TTE]]; [[XOM]] y [[CVX]] son referencias adicionales
+    del sector de petróleo y gas. Los materiales no contienen una comparación cuantitativa
+    entre estas compañías.
 
 
     ## 3. Perfil Financiero
 
 
-    Las métricas siguientes proceden de los inputs de investigación. Cuando no se
-    especifican período, moneda, metodología o fuente, deben tratarse como **datos
-    suministrados no verificados**.
+    Las cifras siguientes proceden de los inputs de investigación y no están acompañadas
+    por estados financieros, periodo fiscal detallado ni enlaces a fuentes primarias.
+    Deben tratarse como **datos reportados por el análisis**, no como cifras verificadas
+    independientemente.
 
 
-    | Métrica | Valor suministrado | Período / observaciones |
+    | Métrica | Dato disponible | Observaciones |
 
     |---|---:|---|
 
-    | Crecimiento de ingresos | 20,29% | Período y fuente no especificados; tendencia
-    no verificable |
+    | Crecimiento de ingresos | 26,7% | DDD lo describe como crecimiento del último
+    trimestre, sin especificar el periodo comparable. [DDD, 2026-12-02] |
 
-    | Margen operativo | 8,46% | Período y fuente no especificados |
+    | Crecimiento de ingresos | 20,29% | AOIF informa esta cifra sin detallar periodo
+    ni base de comparación. No coincide con el 26,7% de DDD. [AOIF, 2026-12-02] |
 
-    | ROIC | 7,33% | Período y fuente no especificados |
+    | Margen operativo | 8,46% | Métrica informada por AOIF; periodo no especificado.
+    [AOIF, 2026-12-02] |
 
-    | PER | 10,93 | Fecha, moneda de cotización y base del beneficio no especificadas
-    |
+    | ROIC | 7,33% | Métrica informada por AOIF; método y periodo no especificados.
+    [AOIF, 2026-12-02] |
 
-    | EV/EBITDA | 6,79 | Fecha y período del EBITDA no especificados |
+    | FCF | 5.990 millones de EUR | DDD lo presenta como flujo de caja libre, pero
+    AOIF señala que no dispone de cifras de flujo operativo, capex ni FCF para evaluar
+    su conversión o tendencia. La cifra requiere reconciliación con estados financieros.
+    [DDD; AOIF, 2026-12-02] |
 
-    | FCF yield | 0 | Dato señalado como pendiente de validación; no debe interpretarse
-    como una medición confirmada |
+    | EV/EBITDA | 6,79x | Estimación indicada por AOIF; fecha y componentes de cálculo
+    no especificados. [AOIF, 2026-12-02] |
 
-    | Crecimiento del FCF | 20,53% | TTM; fuente: [Stock Analysis, estadísticas de
-    E](https://stockanalysis.com/stocks/E/statistics/), 2026-10-30 |
+    | PER | 10,93x | Estimación indicada por AOIF; periodo de beneficios no especificado.
+    [AOIF, 2026-12-02] |
 
-    | Deuda neta | 19.760 M EUR | Fuente indicada: [Stock Analysis, estadísticas de
-    E](https://stockanalysis.com/stocks/E/statistics/), 2026-10-30 |
+    | FCF yield | 0% | Valor informado por AOIF, sin metodología explicada. Contrasta
+    con el FCF de 5.990 millones de EUR citado por DDD y debe verificarse. [AOIF;
+    DDD, 2026-12-02] |
 
-    | Cobertura de intereses | 0x | Fuente indicada: [Stock Analysis, estadísticas
-    de E](https://stockanalysis.com/stocks/E/statistics/); señalada por debajo del
-    umbral de 2,0x |
+    | Deuda neta y cobertura | No disponible | No se aportan deuda neta, Debt/EBITDA
+    ni Debt/Equity. [DDD; AOIF, 2026-12-02] |
 
-    | CAGR de ingresos a 3 años | No disponible | Falta el dato de ingresos FY 2023;
-    cálculo no posible con los inputs |
-
-
-    El análisis AOIF describe la tendencia financiera como «estable», pero advierte
-    que no se proporcionan períodos, monedas ni fuentes para varias métricas. También
-    indica que faltan datos por período de flujo de caja operativo, inversión de capital
-    y FCF para verificar la conversión de caja. Por ello, el crecimiento del FCF comunicado
-    y el FCF yield de 0 no bastan para establecer la calidad o sostenibilidad de la
-    generación de caja.
+    | Capex y financiación | No disponible | No se aporta desglose de capex por segmento,
+    financiación ni cobertura con flujo operativo. [DDD; AOIF, 2026-12-02] |
 
 
-    La deuda neta y la cobertura de intereses requieren validación antes de extraer
-    conclusiones firmes sobre liquidez o solvencia. En particular, una cobertura de
-    intereses de 0x sería una señal de riesgo relevante si la definición y el dato
-    se confirmaran.
+    AOIF califica la tendencia financiera como **estable**, pero advierte que los
+    datos disponibles son una fotografía y no permiten verificar tendencias ni conversión
+    de caja. Por tanto, no hay base suficiente para concluir que el FCF sea sostenible
+    o para evaluar con rigor la estructura de capital. [AOIF, 2026-12-02]
 
 
     ## 4. Management y Gobierno Corporativo
 
 
-    El análisis AOIF califica la calidad del management como **buena**, la asignación
-    de capital como **neutral** y el alineamiento de insiders como **moderado**. Sin
-    embargo, los inputs no incluyen datos específicos sobre remuneración, participación
-    accionaria de directivos, propiedad de insiders, composición del consejo ni rendimiento
-    de inversiones recientes.
+    La información disponible es insuficiente para evaluar en detalle al equipo directivo
+    y el gobierno corporativo. AOIF califica la calidad del management como **regular**,
+    la asignación de capital como **neutral** y el alineamiento de insiders como **moderado**.
+    DDD señala que no dispone de información detallada sobre incentivos ni historial
+    de asignación de capital. [AOIF; DDD, 2026-12-02]
 
 
-    En consecuencia, estas valoraciones deben considerarse apreciaciones preliminares,
-    no conclusiones verificadas sobre gobierno corporativo. No hay información suficiente
-    para evaluar la independencia del consejo, la estructura de incentivos o la disciplina
-    de asignación de capital.
+    No se proporcionan nombres de directivos, composición del consejo, independencia
+    de sus miembros, remuneración, objetivos de incentivos, participación accionarial
+    de insiders ni historial cuantificado de recompras, dividendos, adquisiciones
+    o desinversiones. Estas ausencias impiden validar las calificaciones anteriores.
 
 
     ## 5. Tesis de Inversión
 
 
-    **Caso potencialmente favorable:**
+    **Caso alcista — hipótesis, no hecho confirmado**
 
 
-    - El modelo integrado cubre varias etapas de la cadena energética y puede ofrecer
-    exposición diversificada dentro del sector.
+    - **Integración y diversificación de actividades:** la presencia en exploración
+    y producción, gas y GNL, refinación y negocios de transición podría reducir parcialmente
+    la dependencia de una sola actividad. La magnitud de esa protección no está cuantificada.
+    [AOIF, 2026-12-02]
 
-    - El análisis AOIF describe a Eni como un competidor de escala y señala como posibles
-    ventajas sus activos, infraestructura, experiencia técnica y relaciones comerciales.
-    La amplitud del moat se califica como estrecha.
+    - **Generación de caja potencialmente sólida:** DDD cita un FCF de 5.990 millones
+    de EUR. Si se confirma y resulta sostenible a lo largo del ciclo, podría respaldar
+    inversiones, remuneración al accionista o reducción de deuda. La falta de conciliación
+    con los datos de AOIF hace necesario verificarlo. [DDD; AOIF, 2026-12-02]
 
-    - El input DDD reporta un crecimiento del FCF de **20,53% TTM**, con fuente atribuida
-    a [Stock Analysis, estadísticas de E](https://stockanalysis.com/stocks/E/statistics/),
-    con fecha de consulta 2026-10-30. El dato requiere contexto y validación adicional
-    sobre su cálculo y período de comparación.
+    - **Exposición al gas y al GNL:** un aumento de ingresos en Global Gas & LNG o
+    nuevos contratos de GNL de largo plazo podrían contribuir al crecimiento y a la
+    estabilidad de flujos, aunque no se aportan datos segmentados recientes que lo
+    confirmen. [DDD, 2026-12-02]
 
-    - Una recuperación de los precios del petróleo podría mejorar los márgenes y el
-    flujo de caja, según el análisis DDD. La exposición a precios de materias primas
-    también implica el riesgo opuesto.
+    - **Posible descuento por riesgo cíclico:** DDD plantea como hipótesis que el
+    mercado podría estar subestimando la capacidad de generación de caja y el potencial
+    de gas y GNL. La misma fuente califica como **incierta** la conclusión sobre el
+    error de valoración; por ello, no se considera una ineficiencia de mercado demostrada.
+    [DDD, 2026-12-02]
 
 
-    **Síntesis:** Eni presenta exposición integrada al negocio energético y algunos
-    indicadores suministrados de margen y crecimiento de caja, pero la tesis depende
-    de validar la generación de FCF y resolver la incertidumbre sobre endeudamiento
-    y cobertura de intereses. La oportunidad fue clasificada como **Neutral** en el
-    input DDD; el AOIF dejó la recomendación como **pendiente de decisión del comité**.
+    La clasificación de oportunidad de DDD es **compounder castigado**, con una tesis
+    activa y un score general de 68. Se trata de una clasificación analítica: los
+    materiales no demuestran que Eni reúna de manera sostenida las características
+    de un compounder ni que el supuesto descuento sea temporal. [DDD, 2026-12-02]
 
 
     ## 6. Riesgos y Contra-Tesis
 
 
-    **Riesgos principales identificados:**
+    **Caso bajista — hipótesis, no hecho confirmado**
 
 
-    - **Cobertura de intereses:** el dato suministrado es 0x, por debajo del umbral
-    de 2,0x usado en el análisis DDD. La cifra y su definición necesitan verificarse.
-    Fuente indicada: [Stock Analysis, estadísticas de E](https://stockanalysis.com/stocks/E/statistics/),
-    2026-10-30.
+    - **Ciclo de petróleo y gas:** una caída de precios puede reducir los márgenes
+    de exploración y producción y los flujos de caja. DDD y AOIF identifican la volatilidad
+    de hidrocarburos como riesgo central. [DDD; AOIF, 2026-12-02]
 
-    - **Deuda:** se reportan 19.760 M EUR de deuda neta. Sin datos comparables de
-    EBITDA, vencimientos, liquidez y coste de financiación, no es posible estimar
-    plenamente la capacidad de servicio de deuda. Fuente indicada: [Stock Analysis,
-    estadísticas de E](https://stockanalysis.com/stocks/E/statistics/), 2026-10-30.
+    - **Regulación y transición energética:** cambios en impuestos, restricciones
+    de emisiones o exigencias regulatorias pueden elevar costes y exigir inversión
+    adicional. La exposición a hidrocarburos también puede perjudicar la competitividad
+    de activos o proyectos a medida que cambia la demanda. [AOIF, 2026-12-02]
 
-    - **Ciclo de materias primas:** una caída o volatilidad de los precios del petróleo
-    y el gas puede afectar ingresos, márgenes, caja y valor de los activos.
+    - **Capex y balance no evaluables:** sin cifras de capex, deuda neta y cobertura,
+    no es posible valorar cuánto margen financiero tiene Eni para sostener inversiones,
+    dividendos o proyectos en un entorno adverso. [DDD; AOIF, 2026-12-02]
 
-    - **Riesgo geopolítico y operativo:** el AOIF señala posibles interrupciones de
-    producción o transporte y exposición a jurisdicciones políticamente inestables;
-    no aporta desglose geográfico para medir la exposición de Eni.
+    - **Moat limitado:** AOIF evalúa la amplitud del moat como estrecha. Si la integración
+    y la escala no se traducen en ventajas económicas persistentes, los resultados
+    podrían seguir siendo muy sensibles al ciclo. [AOIF, 2026-12-02]
 
-    - **Transición energética:** los efectos sobre demanda, inversión y flujos de
-    caja futuros no están cuantificados.
-
-    - **Calidad y comparabilidad de datos:** faltan períodos, fuentes o definiciones
-    para varias métricas financieras; tampoco se puede calcular el CAGR de ingresos
-    a tres años porque falta el dato FY 2023.
+    - **Valoración sin margen de seguridad demostrado:** AOIF califica el margen de
+    seguridad como insuficiente y señala que no puede estimar rigurosamente el valor
+    intrínseco con los datos disponibles. [AOIF, 2026-12-02]
 
 
-    **Contra-tesis de valoración:** el DDD señala que el precio indicado de **60,78
-    USD** supera la media del consenso suministrada de **57,02 USD**, lo que podría
-    sugerir sobrevaloración en relación con ese consenso. El mismo análisis plantea
-    que el mercado podría estar subestimando riesgos financieros. Ambos puntos dependen
-    de datos y estimaciones no documentados en detalle.
+    **Escenarios de DDD para el 2 de diciembre de 2027** — precios objetivo indicados
+    en USD; no se proporcionan fuentes externas ni metodología completa:
 
 
-    **Triggers de falsación del análisis DDD:**
+    | Escenario | Supuestos principales | Precio objetivo |
+
+    |---|---|---:|
+
+    | Bajista | Petróleo por debajo de 70 USD/barril durante 12 meses; margen operativo
+    inferior al 6%; mayor presión de costes regulatorios. | 49,3 USD |
+
+    | Alcista | Petróleo por encima de 85 USD/barril durante 12 meses; margen operativo
+    superior al 9%; contratos de GNL que impulsen ingresos. | 61,0 USD |
 
 
-    - Caída sostenida del precio del petróleo por debajo de **70 USD/bbl**.
-
-    - Aumento inesperado de la deuda neta superior al **30% interanual**.
-
-    - Para el escenario bajista, una recuperación del petróleo superior al 10% en
-    12 meses o una mejora de la cobertura de intereses por encima de 2x invalidaría
-    sus supuestos principales.
-
-    - Para el escenario base, una caída sostenida del petróleo superior al 15% o un
-    deterioro del margen bruto superior a 3 puntos porcentuales invalidaría sus supuestos.
-
-
-    Los dos últimos puntos son falsadores definidos por el análisis de escenarios
-    suministrado, no previsiones de que esos eventos vayan a ocurrir.
+    DDD presenta como posibles falsadores del escenario bajista un rebote del crudo
+    por encima de 80 USD y un contrato de GNL superior a diez años; para el alcista,
+    cita una caída del crudo por debajo de 70 USD o márgenes inferiores al 6%. Son
+    umbrales definidos por el análisis, no resultados ni eventos confirmados. [DDD,
+    2026-12-02]
 
 
     ## 7. Catalizadores y Timeline
 
 
-    | Catalizador | Fecha esperada | Impacto potencial | Base de evidencia |
+    | Horizonte indicado | Catalizador | Impacto potencial y estado de evidencia |
 
-    |---|---|---|---|
+    |---|---|---|
 
-    | Recuperación de los precios del petróleo | No especificada | Podría mejorar
-    márgenes y flujo de caja; también puede revertirse si los precios caen | DDD;
-    fuente indicada: [Stock Analysis, estadísticas de E](https://stockanalysis.com/stocks/E/statistics/),
-    2026-10-30 |
+    | Corto plazo | Aumento sostenido del precio del crudo y mejora de márgenes de
+    exploración y producción. | Impacto potencial alto; probabilidad estimada por
+    DDD: 45%, con confianza media. Es un supuesto de escenario, no una previsión verificada.
+    [DDD, 2026-12-02] |
 
-    | Reducción de deuda mediante venta de activos no estratégicos | No especificada
-    | Podría reducir el endeudamiento, aunque no se aportan activos identificados,
-    objetivos ni calendario | DDD; fuente indicada: [Stock Analysis, estadísticas
-    de E](https://stockanalysis.com/stocks/E/statistics/), 2026-10-30 |
+    | Medio plazo | Firma de nuevos contratos de GNL de largo plazo. | Impacto potencial
+    alto; probabilidad estimada: 40%, con confianza baja. DDD no aporta anuncios concretos
+    ni evidencia de contratos inminentes. [DDD, 2026-12-02] |
 
-    | Mejora de la cobertura de intereses | No especificada | Una cobertura superior
-    a 2x reduciría la preocupación señalada por el análisis, si la métrica actual
-    se confirma | DDD; objetivo analítico, sin calendario aportado |
+    | Sin fecha concreta | Mejora de márgenes y FCF. | Catalizador marcado como vigente,
+    con probabilidad de 40%; DDD no informa cambios respecto de su estimación anterior.
+    [DDD, 2026-12-02] |
 
-    | Evolución del petróleo y los márgenes durante los próximos 12 meses | Horizonte
-    del escenario: 2026-11-01 a 2027-11-01 | Determina la divergencia entre escenarios
-    bajista y base | Análisis de escenarios DDD, fechado 2026-11-01 |
+    | Sin fecha concreta | Incremento de ingresos en Global Gas & LNG. | Marcado como
+    vigente, con probabilidad de 40%; no hay datos segmentados recientes que confirmen
+    o refuten la evolución. [DDD, 2026-12-02] |
 
 
-    No se proporcionan fechas de anuncios corporativos, transacciones concretas ni
-    hitos operativos que permitan asignar un calendario más preciso.
+    El posible rebote del crudo y el crecimiento del GNL son catalizadores compartidos
+    con compañías integradas como [[BP]], [[SHEL]], [[TTE]], [[EQNR]], [[XOM]] y [[CVX]],
+    aunque los materiales no comparan su sensibilidad ni exposición específica.
 
 
     ## 8. Marco de Valoración
 
 
-    Los datos de valoración suministrados incluyen PER de **10,93**, EV/EBITDA de
-    **6,79** y FCF yield de **0**. El AOIF advierte que los múltiplos no están verificados
-    y que el FCF yield requiere validación. Sin período, precio comparable y definiciones
-    consistentes, no permiten concluir por sí solos que Eni cotice con descuento o
-    prima.
+    AOIF informa PER de **10,93x** y EV/EBITDA de **6,79x**, pero no detalla la fecha
+    exacta de referencia, el carácter histórico o prospectivo de los beneficios, ni
+    los componentes empleados. Informa también un FCF yield de 0%, cifra que requiere
+    reconciliación con el FCF de 5.990 millones de EUR citado por DDD. Sin esa conciliación,
+    los múltiplos no bastan para concluir que la acción esté barata o cara. [AOIF;
+    DDD, 2026-12-02]
 
 
-    El input DDD proporciona un consenso de precios en USD:
+    DDD cita un precio de **60,78 USD** y un precio objetivo medio de analistas de
+    **56,8 USD**, con un rango de **49,3–61,0 USD**. En ese mismo análisis, el precio
+    está por encima del objetivo medio y próximo al extremo superior del rango. La
+    divisa y la base de cotización de estas cifras no se explican; deben verificarse
+    antes de compararlas con métricas financieras expresadas en euros. [DDD, 2026-12-02]
 
 
-    | Referencia | Precio |
-
-    |---|---:|
-
-    | Bajo del consenso / objetivo del escenario bajista | 49,30 USD |
-
-    | Media del consenso / objetivo del escenario base | 57,02 USD |
-
-    | Alto del consenso | 61,00 USD |
-
-    | Precio citado en el input DDD | 60,78 USD |
+    El marco de escenarios de DDD ofrece objetivos de 49,3 USD en el caso bajista
+    y 61,0 USD en el alcista para el horizonte al 2 de diciembre de 2027. Los objetivos
+    dependen fuertemente de supuestos sobre precio del crudo y márgenes. No se aporta
+    una valoración por flujo de caja descontado ni una reconciliación con deuda, capex,
+    número de acciones o previsiones de flujos. [DDD; AOIF, 2026-12-02]
 
 
-    El escenario bajista supone una caída anual del petróleo del 20% y una reducción
-    de dos puntos porcentuales en los márgenes brutos. El escenario base supone precios
-    del petróleo estables y márgenes brutos alrededor del 22%. Las fuentes de los
-    objetivos de escenario aparecen como nulas en el input; por ello, los valores
-    deben considerarse referencias suministradas, no estimaciones independientes validadas.
-
-
-    **Metodología apropiada para una evaluación posterior:**
-
-
-    - Valorar la compañía con flujos de caja normalizados a través del ciclo de materias
-    primas, incorporando inversión de capital, deuda y escenarios de precios.
-
-    - Contrastar la valoración con múltiplos de empresas integradas del sector, como
-    [[BP]], [[SHEL]], [[TTE]], [[XOM]] y [[CVX]], usando datos homogéneos y fechados.
-
-    - Examinar la sensibilidad a precios del petróleo y el gas, márgenes, inversión,
-    deuda neta y cobertura de intereses.
-
-
-    El AOIF considera insuficiente el margen de seguridad y señala que no puede estimar
-    un valor intrínseco independiente fiable sin precio de mercado comparable, acciones
-    diluidas, deuda neta validada, flujos normalizados y supuestos explícitos de ciclo.
+    **Metodología apropiada para profundizar:** combinar una valoración por suma de
+    partes —dadas las actividades diversas— con escenarios de flujo de caja por segmento.
+    La valoración debería someterse a sensibilidad frente a precios de petróleo y
+    gas, márgenes de E&P, desempeño de Gas & LNG, capex, costes regulatorios y deuda
+    neta. Esta es una agenda metodológica; los datos disponibles no permiten calcular
+    un valor intrínseco fiable.
 
 
     ## 9. Preguntas Abiertas y Agenda de Investigación
 
 
-    1. **Deuda y liquidez:** ¿Cuál es el plan de reducción de deuda de Eni, qué activos
-    podrían venderse y qué calendario u objetivos existen?
+    1. ¿Cuál es la deuda neta más reciente y cuáles son los ratios de deuda neta/EBITDA,
+    deuda/capital y cobertura de intereses?
 
-    2. **Cobertura de intereses:** ¿Cómo se calcula el dato de 0x, a qué período corresponde
-    y es consistente con los estados financieros aplicables?
+    2. ¿Qué parte del capex se destina a cada segmento y cómo se financia? ¿Cómo se
+    compara con el flujo de caja operativo y el FCF?
 
-    3. **FCF:** ¿Cuál fue el flujo de caja operativo, la inversión de capital y el
-    FCF por período? ¿Cómo se define el crecimiento TTM de 20,53%?
+    3. ¿A qué periodos corresponden el crecimiento de ingresos de 26,7% y el de 20,29%,
+    y cuál es la base de comparación? ¿Cómo se reconcilian?
 
-    4. **FCF yield:** ¿Por qué figura como 0 y cuál es el cálculo correcto con precio,
-    capitalización y FCF comparables?
+    4. ¿Cuál es el FCF reportado en estados financieros y cómo se concilia la cifra
+    de 5.990 millones de EUR de DDD con el FCF yield de 0% de AOIF?
 
-    5. **Transición energética:** ¿Cómo podrían afectar los cambios de demanda, inversiones
-    y mezcla de productos a los flujos de caja futuros?
+    5. ¿Qué márgenes, ingresos, volúmenes y flujo de caja aporta Global Gas & LNG?
+    ¿Hay nuevos contratos de GNL anunciados y cuáles son sus términos?
 
-    6. **Segmentos y geografía:** ¿Qué proporción de ingresos, producción, EBITDA
-    y activos corresponde a cada segmento y jurisdicción?
+    6. ¿Cuál es la exposición de resultados a distintos precios del petróleo y el
+    gas, y qué coberturas financieras o contractuales existen?
 
-    7. **Métricas financieras:** ¿A qué períodos y monedas corresponden el crecimiento
-    de ingresos de 20,29%, el margen operativo de 8,46%, el ROIC de 7,33%, el PER
-    de 10,93 y el EV/EBITDA de 6,79?
+    7. ¿Qué activos, gastos e inversiones corresponden a renovables, biocombustibles
+    y movilidad eléctrica, y qué rentabilidad se espera de ellos?
 
-    8. **Valoración:** ¿Cuál es la fecha y metodología del precio de 60,78 USD y del
-    consenso de 49,30–61,00 USD? ¿Qué supuestos sustentan cada estimación?
+    8. ¿Qué periodos, fuentes y metodologías sustentan el PER, EV/EBITDA, FCF yield,
+    ROIC y margen operativo citados?
 
-    9. **Gobierno corporativo:** ¿Cuáles son la propiedad accionaria de directivos,
-    las políticas de remuneración, la composición e independencia del consejo y los
-    resultados de inversiones recientes?
+    9. ¿Cuál es la base de cotización y divisa del precio de 60,78 USD y de los objetivos
+    de analistas? ¿Cómo se comparan con el instrumento y mercado relevantes?
 
-    10. **Calendario de catalizadores:** ¿Existen anuncios o fechas confirmadas para
-    ventas de activos, reducción de deuda o mejoras operativas?
+    10. ¿Cómo se determina la remuneración ejecutiva, qué participación mantienen
+    los insiders y cuál es la composición e independencia del consejo?
+
+    11. ¿Qué historial cuantificado de asignación de capital —dividendos, recompras,
+    adquisiciones, desinversiones y capex— respalda la evaluación de management?
 
 
-    **Calidad de evidencia:** el input DDD informa 12 hechos verificados y 5 inferencias
-    del modelo, pero no identifica cuáles son cuáles de forma individual en el material
-    proporcionado. Las cifras que carecen de fuente, período o definición se mantienen,
-    por tanto, como datos por confirmar.
+    **Estado de la evidencia:** los inputs incluyen análisis fechados con referencia
+    al 2 de diciembre de 2026, pero no aportan enlaces a informes, estados financieros
+    ni anuncios primarios. Las cifras, probabilidades, ratings y escenarios de esta
+    entrada deben validarse con fuentes primarias antes de usarse como hechos confirmados.
 
 
     ---
@@ -848,88 +850,97 @@ research_input_snapshot:
         unit: null
     validated_metric_observations: {}
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    61.0, "low": 49.3, "mean": 57.02, "median": 57.02, "observed_at": "2026-11-27T01:00:40.032375-03:00",
-    "sources": [{"as_of_date": "2026-11-27", "name": "stockanalysis", "observed_at":
-    "2026-11-27T01:00:40.032375-03:00", "observed_date": "2026-11-27", "target_price":
-    57.02, "url": "https://stockanalysis.com/stocks/e/forecast/"}, {"as_of_date":
-    "2026-11-27", "name": "yfinance", "observed_at": "2026-11-27T01:00:40.032375-03:00",
-    "observed_date": "2026-11-27", "target_price": 57.016, "url": "https://finance.yahoo.com/quote/E/"}]},
+    61.0, "low": 49.3, "mean": 56.8, "median": 56.8, "observed_at": "2026-12-02T09:26:37.144379-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T09:26:37.144379-03:00", "observed_date": "2026-12-02", "target_price":
+    56.8, "url": "https://stockanalysis.com/stocks/e/forecast/"}, {"as_of_date": "2026-12-02",
+    "name": "yfinance", "observed_at": "2026-12-02T09:26:37.144379-03:00", "observed_date":
+    "2026-12-02", "target_price": 56.8, "url": "https://finance.yahoo.com/quote/E/"}]},
     "current_quote": {"as_of_date": "2026-10-30", "currency": "USD", "price": 60.78499984741211,
     "sources": [{"as_of_date": "2026-10-30", "name": "yfinance", "url": "https://finance.yahoo.com/quote/E/"}]}}'
   sector: Energy
   ticker: E
 research_trigger:
-  discovery_snapshot_hash: eb32c0c8b83bd7e4e521c3f980782c729325f4337ccf064bd27f34e57a0f99b1
+  discovery_snapshot_hash: 74a4590868184b2cbb9e4499a171ad2596d8ef6f3f0223a43ea55b1b252d809a
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: 4199307a2c96c17a860d2a30ab1fcd26fa1fe7db3e32b2d2b2849d918efd5e63
+    sha256: b2620bb21e510dbc9c0489d312064cb0737e1243ce5f9a6b43693c424a104048
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   trigger_type: monthly
-  triggered_at: '2026-11-27T01:01:03.716580-03:00'
+  triggered_at: '2026-12-02T09:28:36.330792-03:00'
 resumen_ejecutivo: ''
 risk_flags:
-- metric: current_ratio
-  observation: 1.21 al 2026-09-30, reportado por stockanalysis; supera el umbral de
-    observación.
+- assessment_note: Observación de riesgo configurada, no decisión de compra.
+  metric: current_ratio
+  observation: El valor reportado es 1,21 al 2026-09-30; no cruza el umbral.
   threshold: below 0.5
-- metric: dilution_yoy_pct
-  observation: No disponible; no puede evaluarse frente al umbral.
-  threshold: above 10%
-- metric: interest_coverage
-  observation: Stockanalysis reporta 0 al 2026-09-30; requiere aclaración de definición
-    y dato subyacente.
+- assessment_note: No se puede determinar si se cruza el umbral.
+  metric: dilution_yoy_pct
+  observation: No disponible; faltan acciones diluidas comparables y fuente admitida.
+  threshold: above 10 percent
+- assessment_note: Dato no validado; no interpretarlo como cobertura económica comprobada.
+  metric: interest_coverage
+  observation: El campo reportado es 0 al 2026-09-30, pero el paquete no aporta inputs
+    que permitan verificar la cobertura EBIT/gasto por intereses.
   threshold: below 2.0x
-- metric: negative_fcf_runway_months
-  observation: No aplica a la observación TTM de FCF positivo reportada al 2026-09-30;
-    no se calcula runway.
+- assessment_note: El umbral aplica solo si el FCF es negativo.
+  metric: negative_fcf_runway_months
+  observation: No evaluable porque el FCF TTM reportado es positivo y no hay burn
+    mensual negativo indicado.
   threshold: below 12 months
-- metric: net_debt_ebitda
-  observation: No disponible como ratio validado; inputs y URL autorizada insuficientes.
+- assessment_note: No se puede determinar si se cruza el umbral.
+  metric: net_debt_ebitda
+  observation: No disponible como ratio validado.
   threshold: above 4.0x
-- metric: share_count_cagr_3y_pct
-  observation: No disponible; falta una serie histórica de acciones comparable.
-  threshold: above 5%
+- assessment_note: No se puede determinar si se cruza el umbral.
+  metric: share_count_cagr_3y_pct
+  observation: No disponible; no se suministra una serie comparable de acciones para
+    tres años.
+  threshold: above 5 percent
 scenario_analysis:
-  as_of_date: '2026-11-27'
+  as_of_date: '2026-12-02'
   currency: USD
-  horizon_date: '2027-11-27'
+  horizon_date: '2027-12-02'
   scenarios:
   - falsifiers:
-    - Un rango de consenso actualizado fuera de esta ancla.
-    - Datos operativos verificables que permitan justificar una valoración distinta.
+    - Un método de valoración con inputs fechados que justifique un resultado inferior
+      o superior a esta ancla.
+    - Resultados operativos comparables que permitan sustituir la ancla por un escenario
+      de negocio defendible.
     id: BEAR
     key_assumptions:
-    - Se utiliza el objetivo bajo observado de analistas como ancla, no como valoración
-      intrínseca.
-    - La evidencia disponible no permite cuantificar cambios en precios de energía,
-      producción, inversión o deuda.
-    rationale: Ancla en el extremo bajo del rango de consenso observado al 2026-11-27.
-      Representa el resultado adverso plausible dentro de ese rango si la generación
-      de caja y los márgenes no se sostienen; el paquete no permite atribuir ese extremo
-      a una previsión operativa concreta.
+    - Se utiliza el extremo bajo observado del consenso como resultado de escenario,
+      no como pronóstico propio.
+    - No se dispone de evidencia para cuantificar producción, precios realizados,
+      márgenes ni inversión futura.
+    rationale: 'Ancla observada: extremo bajo del rango de consenso de analistas incluido,
+      no valoración intrínseca. Representa el resultado adverso entre las anclas disponibles;
+      el paquete no contiene supuestos operativos suficientes para asociarlo a un
+      deterioro específico de negocio.'
     sources:
-    - as_of_date: '2026-11-27'
+    - as_of_date: '2026-12-02'
       name: stockanalysis
       url: https://stockanalysis.com/stocks/e/forecast/
     target_price: 49.3
   - falsifiers:
-    - Un rango de consenso actualizado fuera de esta ancla.
-    - Datos operativos verificables que contradigan la continuidad de la generación
-      de caja.
+    - Un método de valoración con inputs fechados que justifique un resultado inferior
+      o superior a esta ancla.
+    - Resultados operativos comparables que permitan sustituir la ancla por un escenario
+      de negocio defendible.
     id: BULL
     key_assumptions:
-    - Se utiliza el objetivo alto observado de analistas como ancla, no como valoración
-      intrínseca.
-    - FCF TTM positivo y margen bruto TTM reportados no se consideran garantía de
-      continuidad.
-    rationale: Ancla en el extremo alto del rango de consenso observado al 2026-11-27.
-      Representa el mejor resultado plausible dentro de ese rango si se mantiene la
-      generación de caja reportada; el paquete no acredita qué supuestos operativos
-      respaldan el objetivo alto.
+    - Se utiliza el extremo alto observado del consenso como resultado de escenario,
+      no como pronóstico propio.
+    - No se presume crecimiento, mejora de márgenes ni expansión de múltiplos que
+      el paquete no documenta.
+    rationale: 'Ancla observada: extremo alto del rango de consenso de analistas incluido,
+      no valoración intrínseca. Es el mejor resultado representado por las anclas
+      disponibles; el paquete no aporta supuestos operativos que permitan justificar
+      un valor superior.'
     sources:
-    - as_of_date: '2026-11-27'
+    - as_of_date: '2026-12-02'
       name: stockanalysis
       url: https://stockanalysis.com/stocks/e/forecast/
     target_price: 61.0
@@ -937,36 +948,38 @@ scenario_analysis:
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 58
+score_general: 48
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-11-27T01:00:40.032375-03:00'
+  calculado_at: '2026-12-02T09:26:37.144379-03:00'
   fuentes:
-    stockanalysis: 57.02
-    yfinance: 57.016
-  mediana: 57.02
+    stockanalysis: 56.8
+    yfinance: 56.8
+  mediana: 56.8
   n_fuentes: 2
-  promedio: 57.02
+  promedio: 56.8
   source_references:
-  - as_of_date: '2026-11-27'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-11-27T01:00:40.032375-03:00'
-    observed_date: '2026-11-27'
-    target_price: 57.02
+    observed_at: '2026-12-02T09:26:37.144379-03:00'
+    observed_date: '2026-12-02'
+    target_price: 56.8
     url: https://stockanalysis.com/stocks/e/forecast/
-  - as_of_date: '2026-11-27'
+  - as_of_date: '2026-12-02'
     name: yfinance
-    observed_at: '2026-11-27T01:00:40.032375-03:00'
-    observed_date: '2026-11-27'
-    target_price: 57.016
+    observed_at: '2026-12-02T09:26:37.144379-03:00'
+    observed_date: '2026-12-02'
+    target_price: 56.8
     url: https://finance.yahoo.com/quote/E/
   target_high: 61.0
   target_low: 49.3
-tesis_inversion: Eni combina actividades de exploración y producción, gas y LNG, refinación
-  y química, y productos energéticos, incluidas fuentes renovables. La evidencia muestra
-  FCF positivo reportado para TTM al 2026-09-30 y crecimiento de FCF reportado en
-  ese TTM, pero también una trayectoria histórica irregular; sin datos de inversión,
-  retornos sobre capital, volúmenes, precios realizados o metas de gestión, no puede
-  validarse un mecanismo de crecimiento sostenible ni una ventaja competitiva duradera.
+tesis_inversion: Eni es una compañía integrada de energía con operaciones de exploración
+  y producción, gas y GNL, refinación, química y energías renovables, según el resumen
+  financiero. El FCF TTM reportado por una fuente del paquete y el saldo de caja e
+  inversiones ofrecen puntos de partida para analizar su capacidad financiera, pero
+  la evidencia disponible no valida crecimiento compuesto sostenible, reinversión
+  de alto retorno ni una ventaja competitiva difícil de erosionar. La tesis queda
+  condicionada a verificar resultados segmentarios, asignación de capital y retornos
+  sobre capital a través del ciclo.
 ticker: E
 version: '3.0'

@@ -1,85 +1,131 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - La falta de datos segmentados y comparables impide atribuir el crecimiento reportado
-    a reinversión productiva o medir retornos incrementales sobre capital.
-  - El rango de objetivos de analistas sirve como ancla de escenarios, pero no prueba
-    que exista un error de valoración.
-  - 'Ingresos TTM reportados de 894727 y margen bruto TTM de 40.49%, ambos al 2026-09-30;
-    fuente: stockanalysis.com, estados financieros.'
-  - 'FCF TTM reportado de 75762 y crecimiento FCF TTM reportado de 112.19% al 2026-09-30;
-    fuente: stockanalysis.com, estados financieros.'
-  - 'La cotización observada fue USD 126.10 al 2026-10-30; fuente: yfinance.'
+  - El desempeño histórico reportado no basta para establecer que el crecimiento sea
+    orgánico, persistente o rentable sobre el capital.
+  - Los extremos de consenso sirven como anclas observadas de escenarios, pero no
+    acreditan valor intrínseco.
+  - Cotización USD 126.345 al 2026-12-01 y momentum de precio a 12 meses de 31.213%
+    para el período 2025-12-01/2026-12-01, según yfinance.
+  - Ingresos reportados de 894,727, margen bruto de 40.49% y FCF reportado de 75,762
+    para TTM terminado el 2026-09-30, según stockanalysis.com; la escala y moneda
+    de los importes reportados no quedan explícitas en el paquete.
+  - 'Consenso de objetivos de analistas: media USD 137.73 y rango USD 106–158, observado
+    el 2026-12-02.'
   preguntas_abiertas:
-  - ¿Cuál es el crecimiento de ingresos comparable por segmento, volumen, precio y
-    geografía?
-  - ¿Qué retornos sobre capital obtiene la compañía y qué oportunidades de reinversión
-    existen?
-  - ¿Cuál es la deuda neta, el gasto por intereses y la cantidad de acciones en series
-    verificables y unidades compatibles?
-catalizadores_previos: &id001 []
+  - ¿Cuál es el crecimiento orgánico por segmento y país, y qué mercado direccionable
+    y penetración sustentan la expansión?
+  - ¿Qué retornos sobre capital obtiene FMX y cuánto reinvierte para sostener el crecimiento?
+  - ¿Cómo se reconcilian moneda y escala de las métricas financieras y cuál es el
+    gasto por intereses?
+  - ¿Qué evidencia respalda la ventaja competitiva, su durabilidad y la calidad de
+    la asignación de capital?
+catalizadores_previos: &id001
+- descripcion: ''
+  generated_at: '2026-11-20T14:43:15.563732-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-FMX
+  probabilidad_anterior: null
+- descripcion: ''
+  generated_at: '2026-11-20T14:43:15.563732-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-FMX
+  probabilidad_anterior: null
+- descripcion: ''
+  generated_at: '2026-11-20T14:43:15.563732-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-FMX
+  probabilidad_anterior: null
 clasificacion_oportunidad:
-  categoria: Research requerido; evidencia fundamental incompleta para validar una
-    tesis de crecimiento multibagger.
-  justificacion: El paquete muestra momentum de precio positivo y generación de FCF
-    reportada, pero no permite validar de forma consistente crecimiento orgánico,
-    retornos sobre capital, penetración, reinversión ni dilución.
+  categoria: Investigación requerida; evidencia insuficiente para validar una tesis
+    de crecimiento compuesto
+  justificacion: El paquete documenta crecimiento de ingresos y generación positiva
+    de FCF, pero no permite calcular de forma compatible los ratios requeridos de
+    crecimiento de FCF, conversión, apalancamiento o dilución.
 comparativa_catalizadores: []
 dominio_business_quality:
-  analisis: El modelo descrito incluye embotellado y distribución de bebidas Coca-Cola
-    y divisiones de proximidad, entre otras. El margen bruto TTM reportado es 40.49%
-    al 2026-09-30, pero el paquete no aporta retornos sobre capital, economía unitaria,
-    datos de cuota/penetración ni evidencia suficiente para evaluar erosión de ventaja
-    competitiva, reinversión o asignación de capital.
-  rating: No concluyente
+  analisis: El modelo incluye embotellado y distribución de bebidas de marca Coca-Cola
+    en varios países latinoamericanos, así como divisiones de proximidad, salud y
+    combustibles, según el resumen financiero (2026-12-02). Hay evidencia de margen
+    bruto cercano al 40% en los períodos reportados, pero faltan datos para evaluar
+    ventaja competitiva, retorno sobre capital, reinversión, erosión competitiva y
+    calidad de la gestión.
+  rating: Incompleto
 dominio_catalizadores:
-- catalizador: La publicación de períodos financieros comparables podría confirmar
-    si el crecimiento de ingresos y FCF continúa y si la mejora reciente de FCF es
-    sostenible.
-  hito: Comparar ingresos y FCF de períodos equivalentes con desglose por segmento
-    y explicaciones de capital de trabajo.
-- catalizador: La evolución de deuda, caja y gastos por intereses permitiría evaluar
-    si el apalancamiento observado se reduce y si la cobertura financiera es adecuada.
-  hito: Obtener cifras conciliadas y unidades explícitas de deuda, caja, EBITDA, EBIT
-    e intereses.
-- catalizador: El consenso observado ofrece un rango de USD 106–158 al 2026-11-20,
-    que puede servir como referencia externa para revisar expectativas.
-  hito: Contrastar cambios posteriores del consenso con resultados e información operativa,
-    sin tratar los objetivos como valor intrínseco.
+- catalizador: Confirmación de crecimiento operativo
+  detalle: La serie de ingresos reportados aumenta de FY 2023 a FY 2025 y el dato
+    TTM al 2026-09-30 es superior al FY 2025; hace falta una serie comparable y contexto
+    de crecimiento orgánico.
+  fuentes:
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/fmx/financials/
+- catalizador: Evolución de márgenes
+  detalle: El margen bruto reportado fue 40.49% TTM al 2026-09-30; datos futuros podrían
+    mostrar si se sostiene o se erosiona.
+  fuentes:
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/fmx/financials/
+- catalizador: Validación de generación de caja
+  detalle: La fuente reporta FCF positivo para TTM al 2026-09-30; una serie comparable
+    permitiría evaluar conversión y persistencia.
+  fuentes:
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/FMX/statistics/
 dominio_esg_supply_chain: {}
 dominio_financial_health: {}
 dominio_growth: {}
 dominio_management: {}
 dominio_riesgos:
-- fuente: stockanalysis.com, estados financieros, período terminado 2026-09-30.
-  riesgo: 'Apalancamiento: el proveedor reporta net_cash negativo de 135427 en el
-    período actual al 2026-09-30; no se calcula net_debt_ebitda por incompatibilidad
-    de escala/unidad entre los datos disponibles.'
-- fuente: stockanalysis.com, estadísticas, período TTM terminado 2026-09-30.
-  riesgo: La cobertura de intereses reportada como 0 al 2026-09-30 no permite concluir
-    capacidad de servicio de deuda; falta un gasto por intereses verificable y compatible.
-- fuente: stockanalysis.com, estados financieros, períodos indicados.
-  riesgo: 'La serie de FCF reporta crecimiento irregular: -65.61% en FY 2023, 93.78%
-    en FY 2024, 13.1% en FY 2025 y 112.19% TTM al 2026-09-30; la comparabilidad del
-    TTM requiere cautela.'
-- fuente: stockanalysis.com, estadísticas, período terminado 2026-09-30.
-  riesgo: No hay historia de acciones diluidas o acciones en circulación por período
-    para medir dilución; el número actual de acciones no basta para calcular su evolución.
+- evidencia: La serie de deuda neta está expresada como importe reportado y EBITDA
+    como valor en moneda financiera del proveedor; la cobertura de intereses aparece
+    como 0, sin importe de gasto por intereses disponible.
+  fuentes:
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/FMX/statistics/
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/fmx/financials/
+  riesgo: Deuda y cobertura financiera no quedan validadas con inputs compatibles.
+- evidencia: El proveedor reporta tasas históricas de crecimiento de FCF distintas
+    entre ejercicios; los importes disponibles no identifican una moneda y escala
+    compatibles entre las series.
+  fuentes:
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/fmx/financials/
+  riesgo: La serie de FCF presenta variabilidad y no permite una comparación TTM/FY
+    homogénea para el ratio requerido.
+- evidencia: Sólo se incluye un dato de acciones en circulación, sin serie histórica
+    comparable.
+  fuentes:
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/FMX/statistics/
+  riesgo: No hay historia de acciones suficiente para evaluar dilución interanual
+    o CAGR de acciones.
+- evidencia: No se pueden confirmar esos factores ni evaluar su evolución con el material
+    suministrado.
+  fuentes: []
+  riesgo: El resumen no aporta datos de mercado direccionable, penetración, participación,
+    retorno sobre capital ni asignación de capital.
 error_mercado:
-  catalizador_cambio: Resultados futuros que permitan comprobar crecimiento comparable
-    de ingresos y FCF, conversión de utilidades y evolución del apalancamiento.
-  conclusion_error_valoracion: No se valida un error de valoración con la evidencia
-    disponible; el rango de analistas es una referencia observada, no una valoración
-    intrínseca.
-  consenso_actual: El consenso de precio objetivo observado es USD 137.4, con rango
-    USD 106–158 al 2026-11-20; la cotización disponible es USD 126.10 al 2026-10-30.
-  hipotesis_contraria: La evidencia suministrada no demuestra que el consenso subestime
-    o sobrestime el crecimiento, la rentabilidad del capital o la resiliencia del
-    negocio.
-  razonamiento: La información financiera respalda ventas, margen bruto y FCF positivos,
-    pero faltan datos compatibles para varios ratios requeridos y no hay evidencia
-    sobre expectativas operativas o valoración intrínseca.
-generated_at: '2026-11-20T14:43:15.563732-03:00'
+  catalizador_cambio: Resultados financieros futuros comparables que confirmen o contradigan
+    la evolución de ingresos, márgenes y FCF podrían cambiar la lectura; el paquete
+    no identifica fechas de próximos hitos.
+  conclusion_error_valoracion: 'No validado: hay cotización y rango de consenso en
+    USD, pero no evidencia suficiente para establecer un error de valoración.'
+  consenso_actual: La cotización observada fue USD 126.345 al 2026-12-01; el consenso
+    de precio objetivo observado fue USD 137.73, con rango de USD 106–158, al 2026-12-02.
+  hipotesis_contraria: El rango de analistas no demuestra por sí solo una brecha entre
+    expectativas y valor intrínseco; el paquete no aporta estimaciones de crecimiento,
+    márgenes futuros ni una valoración fundamental independiente.
+  razonamiento: El consenso medio observado excede la cotización, pero esa diferencia
+    no constituye una estimación propia ni prueba de infravaloración. Las inconsistencias
+    de unidades y períodos impiden validar varias métricas clave.
+generated_at: '2026-12-02T09:44:44.435821-03:00'
 integridad_tesis: {}
 opinion_valoracion: ''
 opp_id: OPP-MB-FMX
@@ -109,19 +155,29 @@ prompt_inputs:
   insider_ownership: 0
   name: Fomento Económico Mexicano, S.A.B. de C.V.
   operating_margin: 9.48
-  pe_ratio: 23.14
+  pe_ratio: 23.54
   products: ''
   revenue: 49640000000.0
   revenue_growth: 7.85
-  roic: 13.42
+  roic: 13.05
   sector: Consumer Defensive
   ticker: FMX
 ratios_investigados:
 - formula: (revenue_t / revenue_t-3)^(1/3) - 1
   inputs:
-    revenue_history: null
-  limitations: Falta un ingreso fechado al 2023-09-30 comparable con TTM terminado
-    2026-09-30; FY 2023 no es un período equivalente.
+    revenue_history:
+    - period: FY 2023
+      period_end: '2023-12-31'
+      value: 702692.0
+    - period: FY 2025
+      period_end: '2025-12-31'
+      value: 840954.0
+    - period: TTM
+      period_end: '2026-09-30'
+      value: 894727.0
+  limitations: No hay observación de ingresos exactamente tres años antes del período
+    TTM terminado el 2026-09-30; FY 2023 y TTM no forman extremos separados por tres
+    años.
   metric: revenue_cagr_3y_pct
   period_end: '2026-09-30'
   sources:
@@ -130,28 +186,37 @@ ratios_investigados:
   status: unavailable
   unit: percent
   value: null
-- formula: Crecimiento de FCF reportado por la fuente; la definición compatible es
-    (FCF_t / FCF_t-1) - 1.
+- formula: (FCF_t / FCF_t-1) - 1
   inputs:
-    fcf_growth_history: 112.19
-  limitations: El valor es el crecimiento TTM reportado por el proveedor; el paquete
-    no aporta el FCF del TTM comparable previo para verificar independientemente el
-    cálculo.
+    fcf_history:
+    - period: TTM
+      period_end: '2026-09-30'
+      value: 75762.0
+    - period: FY 2025
+      period_end: '2025-12-31'
+      value: 32578.0
+  limitations: El período TTM y el FY no tienen duración comparable; además, la moneda
+    y escala de la serie de importes no están identificadas en el paquete.
   metric: fcf_growth_pct
   period_end: '2026-09-30'
   sources:
   - name: stockanalysis.com
     url: https://stockanalysis.com/stocks/fmx/financials/
-  status: reported
+  status: unavailable
   unit: percent
-  value: 112.19
+  value: null
 - formula: FCF / net_income * 100
   inputs:
-    fcf: null
-    net_income_ttm: null
-  limitations: Aunque hay valores TTM para FCF y utilidad neta, el paquete presenta
-    escalas/unidades incompatibles entre los campos y no permite validar una conversión
-    monetaria común.
+    fcf_history:
+    - period: TTM
+      period_end: '2026-09-30'
+      value: 75762.0
+    net_income_history:
+    - period: TTM
+      period_end: '2026-09-30'
+      value: 35712.0
+  limitations: Aunque ambos datos se identifican como TTM al 2026-09-30, el paquete
+    no establece que los importes tengan moneda y escala compatibles.
   metric: fcf_conversion_pct
   period_end: '2026-09-30'
   sources:
@@ -160,12 +225,17 @@ ratios_investigados:
   status: unavailable
   unit: percent
   value: null
-- formula: (total_debt - cash_and_equivalents) / EBITDA
+- formula: (total_debt - cash_and_equivalents) / EBITDA; también -net_cash / EBITDA
+    si net_cash = cash - debt
   inputs:
-    ebitda: null
-    net_cash_history: null
-  limitations: Net cash/deuda neta histórica y EBITDA están reportados en escalas/unidades
-    incompatibles; no puede calcularse un múltiplo verificable.
+    ebitda: 5630000000.0
+    net_cash_history:
+    - period: Current
+      period_end: '2026-09-30'
+      value: -135427.0
+  limitations: El net_cash está en importe reportado sin moneda o escala explícitas
+    y EBITDA está expresado como valor de moneda financiera del proveedor; no se puede
+    validar compatibilidad de unidades.
   metric: net_debt_ebitda
   period_end: '2026-09-30'
   sources:
@@ -178,11 +248,9 @@ ratios_investigados:
   value: null
 - formula: (diluted_shares_t / diluted_shares_t-1) - 1
   inputs:
-    diluted_shares_history: null
-    shares_outstanding: null
-    shares_outstanding_history: null
-  limitations: Sólo se proporciona un dato actual de acciones en circulación; falta
-    una serie histórica por período para calcular la dilución interanual.
+    shares_outstanding: 3390000000.0
+  limitations: Falta un dato comparable de acciones diluidas o acciones en circulación
+    del período anterior; sólo se proporciona una observación.
   metric: dilution_yoy_pct
   period_end: '2026-09-30'
   sources:
@@ -222,7 +290,7 @@ ratios_investigados:
   unit: percent
   value: null
 research_input_snapshot:
-  analysis_as_of_date: '2026-11-20'
+  analysis_as_of_date: '2026-12-02'
   business_model: "Fomento Económico Mexicano, S.A.B. de C.V., through its subsidiaries,\
     \ operates as a franchise bottler of Coca-Cola trademark beverages worldwide.\
     \ The company operates through Coca-Cola FEMSA, Proximity Americas Division, Proximity\
@@ -244,13 +312,352 @@ research_input_snapshot:
     \ S.A.B. de C.V. was founded in 1890 and is headquartered in Monterrey, Mexico."
   capital_allocation: N/A
   ceo_tenure: 0
-  current_price: 126.0999984741211
-  current_price_as_of_date: '2026-10-30'
+  current_price: 126.34500122070312
+  current_price_as_of_date: '2026-12-01'
   current_price_source: yfinance
   debt_maturity_profile: N/A
   debt_to_equity: 0.82
   excess_return_roic_wacc: null
-  existing_wiki: ''
+  existing_wiki: '## 1. Visión General de la Compañía
+
+
+    Fomento Económico Mexicano, S.A.B. de C.V. (FMX; FEMSA) es un grupo diversificado
+    de consumo y comercio minorista. Según la información aportada, sus principales
+    actividades incluyen el embotellado y distribución de bebidas de marcas Coca-Cola
+    mediante Coca-Cola FEMSA, y tiendas de proximidad como OXXO y otros formatos.
+
+
+    Su cadena de valor comprende abastecimiento de productos e insumos, manufactura
+    y embotellado, almacenamiento, distribución y operación de tiendas. Atiende principalmente
+    a consumidores minoristas y clientes de sus formatos de proximidad.
+
+
+    La wiki existente describe a la compañía como operadora, a través de subsidiarias,
+    de un negocio de embotellado bajo franquicia. La información disponible no detalla
+    de manera suficiente la distribución de ingresos, activos o rentabilidad por segmento
+    y geografía.
+
+
+    **Compañías relacionadas:** [[ABEV]], [[CL]], [[COST]] y [[DEO]] aparecen en la
+    wiki existente como compañías de la misma industria o sector. La comparabilidad
+    específica entre sus modelos y el de FMX no está establecida en los datos aportados.
+
+
+    ## 2. Modelo de Negocio y Posición Competitiva
+
+
+    ### Fuentes de ingresos y drivers
+
+
+    Los principales motores descritos son:
+
+
+    - **Bebidas:** embotellado, distribución y venta de bebidas de marcas Coca-Cola.
+
+    - **Proximidad y comercio minorista:** operación de tiendas OXXO y otros formatos,
+    con ingresos vinculados a la actividad minorista y a los productos y servicios
+    ofrecidos en ellas.
+
+
+    Los posibles drivers incluyen volumen, precio, mezcla de productos, cobertura
+    de distribución, desempeño de tiendas y evolución del consumo. Sin datos comparables
+    por segmento, volumen, precio y geografía, no es posible determinar qué factores
+    explican el crecimiento reportado.
+
+
+    ### Ventajas competitivas
+
+
+    El análisis AOIF caracteriza el moat como amplio y señala ventajas potenciales
+    derivadas de marcas reconocidas, escala de distribución, presencia geográfica,
+    densidad de tiendas y relaciones comerciales. También califica la posición competitiva
+    como líder. Estas son evaluaciones cualitativas del análisis suministrado; no
+    se aportan métricas comparativas que permitan verificarlas de forma independiente.
+
+
+    ### Dinámica competitiva
+
+
+    Bebidas y comercio minorista de conveniencia pueden beneficiarse de escala, ubicaciones
+    y frecuencia de compra. En sentido contrario, enfrentan presión competitiva y
+    cambios en las preferencias de los consumidores. La evidencia disponible no cuantifica
+    el efecto de estos factores ni la posición de FMX frente a competidores concretos.
+
+
+    ## 3. Perfil Financiero
+
+
+    Las métricas siguientes proceden de los análisis suministrados. Los paquetes no
+    incluyen una conciliación completa de períodos, definiciones y unidades para todas
+    ellas. Deben tratarse como datos reportados o evaluaciones de esos análisis, no
+    como una serie financiera reconstruida.
+
+
+    | Métrica | Valor reportado | Período / fecha | Observaciones |
+
+    |---|---:|---|---|
+
+    | Crecimiento de ingresos | 7,85% | No especificado en el dato AOIF | No se indica
+    período, base de comparación ni desglose por segmento. |
+
+    | Margen operativo | 9,48% | No especificado en el dato AOIF | No se aporta conciliación
+    con estados financieros. |
+
+    | ROIC | 13,42% | No especificado en el dato AOIF | No se detallan definición,
+    período ni componentes del capital invertido. |
+
+    | Crecimiento de FCF | 112,19% | TTM terminado el 2026-09-30, según StockAnalysis
+    citado en DDD | Crecimiento reportado por el proveedor. No se aporta el FCF del
+    TTM comparable anterior para verificarlo. |
+
+    | CAGR de ingresos a tres años | No disponible | Hasta el 2026-09-30 | Falta un
+    ingreso al 2023-09-30 comparable con el TTM terminado el 2026-09-30; el FY 2023
+    no es equivalente. |
+
+    | Current ratio | 1,15 | 2026-09-30 | StockAnalysis; no cruza el umbral de alerta
+    de 0,5 utilizado en DDD. |
+
+    | net_cash | -135.427 | 2026-09-30 | Cifra atribuida a StockAnalysis en DDD. No
+    se proporcionan unidades ni conciliación para calcular deuda neta. |
+
+    | Cobertura de intereses | 0 | TTM terminado el 2026-09-30 | Dato reportado por
+    el proveedor; sin desglose o conciliación no permite concluir que la cobertura
+    económica sea nula ni evaluar por sí solo la capacidad de pago. |
+
+    | PER | 23,14 | Fecha no especificada en AOIF | Múltiplo reportado por el análisis.
+    |
+
+    | EV/EBITDA | 9,08 | Fecha no especificada en AOIF | Múltiplo reportado por el
+    análisis. |
+
+    | FCF yield | 0 | Fecha no especificada en AOIF | El paquete no explica definición,
+    unidades ni cálculo. |
+
+
+    **Fuentes y límites:** la URL suministrada para las estadísticas de FMX es [StockAnalysis
+    — estadísticas de FMX](https://stockanalysis.com/stocks/FMX/statistics/). DDD
+    también atribuye cifras de estados financieros a StockAnalysis para el período
+    terminado el 2026-09-30, sin incluir en el paquete los valores originales completos
+    ni sus unidades. Por tanto, no es posible reconciliar de forma fiable caja, deuda,
+    EBITDA, EBIT e intereses ni concluir cuál es la estructura de capital.
+
+
+    El análisis AOIF califica la tendencia financiera como estable, pero señala que
+    no hay información suficiente para cuantificar la conversión de utilidades en
+    flujo de caja libre. La evaluación de la variabilidad del FCF y su capacidad para
+    financiar inversiones sigue siendo una cuestión abierta.
+
+
+    ## 4. Management y Gobierno Corporativo
+
+
+    El análisis AOIF califica la calidad del management como regular, la asignación
+    de capital como neutral y el alineamiento de insiders como moderado. No se incluyen
+    nombres, historial de decisiones, composición del consejo, políticas de remuneración,
+    participaciones de insiders ni métricas que sustenten esas evaluaciones.
+
+
+    Por ello, no hay base suficiente para evaluar de forma independiente la calidad
+    del liderazgo, la estructura de incentivos o el gobierno corporativo. La valoración
+    debe considerarse provisional.
+
+
+    ## 5. Tesis de Inversión
+
+
+    ### Caso alcista
+
+
+    - **Plataforma diversificada de consumo:** FMX combina un negocio de bebidas de
+    gran escala con una red de proximidad y actividades minoristas. La diversificación
+    podría ofrecer distintas fuentes de actividad, aunque no hay datos segmentados
+    suficientes para cuantificar su contribución.
+
+    - **Activos competitivos potenciales:** AOIF identifica marcas reconocidas, distribución,
+    densidad de tiendas y relaciones comerciales como fuentes de ventaja competitiva,
+    y califica a FMX como líder. La falta de métricas comparables limita la verificación
+    de esas afirmaciones.
+
+    - **Indicadores financieros reportados positivos:** AOIF reporta crecimiento de
+    ingresos de 7,85%, margen operativo de 9,48% y ROIC de 13,42%, sin especificar
+    períodos ni definiciones. DDD registra un crecimiento de FCF reportado por StockAnalysis
+    de 112,19% para el TTM terminado el 2026-09-30, pero no se aporta el período anterior
+    comparable para comprobarlo.
+
+    - **Momentum de precio y referencias de analistas:** DDD señala una referencia
+    de precio objetivo de analistas de USD 137,4, con rango de USD 106–158 al 2026-11-20.
+    Es una observación de consenso, no una estimación de valor intrínseco ni prueba
+    de infravaloración.
+
+
+    La tesis de crecimiento de largo plazo queda pendiente de validar: el paquete
+    no permite atribuir el crecimiento a reinversión productiva ni medir retornos
+    por segmento.
+
+
+    ## 6. Riesgos y Contra-Tesis
+
+
+    - **Evidencia financiera incompleta:** faltan períodos comparables y desglose
+    de ingresos por segmento, volumen, precio y geografía. No se puede validar la
+    persistencia del crecimiento ni su calidad.
+
+    - **Conversión de resultados en caja:** no hay información suficiente para medir
+    de manera fiable la conversión de utilidades en FCF ni el efecto del capital de
+    trabajo y la inversión de capital.
+
+    - **Apalancamiento y servicio de deuda:** StockAnalysis reporta net_cash negativo
+    de 135.427 al 2026-09-30, pero no se proporcionan unidades ni conciliación. La
+    cobertura de intereses reportada como 0 requiere aclaración antes de extraer conclusiones
+    sobre solvencia.
+
+    - **Competencia y preferencias:** los negocios de bebidas y conveniencia están
+    expuestos a presión competitiva y cambios en las preferencias del consumidor;
+    el impacto no está cuantificado.
+
+    - **Riesgo de inversión y liquidez:** AOIF identifica como riesgo la variabilidad
+    del flujo de caja libre y la dificultad potencial de sostener inversiones y crecimiento
+    con generación interna de caja.
+
+    - **Valoración no demostrada:** el rango de objetivos de analistas es una referencia
+    de mercado, no evidencia de error de valoración. Con los datos disponibles no
+    se valida que el consenso subestime o sobrestime los fundamentos.
+
+
+    ### Triggers de falsación
+
+
+    La tesis se debilitaría materialmente si:
+
+
+    1. La comparación de períodos equivalentes muestra contracción persistente de
+    ingresos o FCF.
+
+    2. Una conciliación de deuda, caja, EBITDA, EBIT e intereses confirma deterioro
+    material de la deuda neta o cobertura de intereses insuficiente.
+
+    3. La información por segmento revela deterioro sostenido de márgenes o retornos
+    que no se compensa con crecimiento o reinversión rentable.
+
+
+    ## 7. Catalizadores y Timeline
+
+
+    | Catalizador | Fecha esperada | Qué observar | Impacto potencial |
+
+    |---|---|---|---|
+
+    | Publicación de períodos financieros comparables | Próximos reportes; fecha no
+    especificada | Ingresos y FCF de períodos equivalentes, con desglose por segmento
+    y explicación de capital de trabajo. | Confirmaría o debilitaría la continuidad
+    del crecimiento y la conversión a caja. |
+
+    | Aclaración de deuda y capacidad de servicio | Próximos datos financieros conciliados;
+    fecha no especificada | Unidades y cifras comparables de deuda, caja, EBITDA,
+    EBIT e intereses. | Permitiría evaluar apalancamiento, liquidez y sostenibilidad
+    financiera. |
+
+    | Evolución del precio objetivo de analistas | Referencia disponible al 2026-11-20
+    | Revisión del consenso y del rango frente a nueva evidencia financiera. | Puede
+    modificar las expectativas de mercado, pero no constituye por sí sola una validación
+    de valor intrínseco. |
+
+
+    No se proporcionan fechas concretas para los próximos reportes ni otros eventos
+    corporativos específicos.
+
+
+    ## 8. Marco de Valoración
+
+
+    El análisis AOIF reporta PER de 23,14 y EV/EBITDA de 9,08, pero no especifica
+    fecha, definiciones ni conciliación de los datos subyacentes. También informa
+    FCF yield de 0, sin información suficiente para determinar cómo se calculó. AOIF
+    considera que el valor intrínseco no puede estimarse con rigor a partir de los
+    datos aportados y califica el margen de seguridad como insuficiente.
+
+
+    Un marco de valoración apropiado requeriría:
+
+
+    - Valorar por segmento, dada la combinación de bebidas y proximidad, usando datos
+    financieros consistentes.
+
+    - Contrastar múltiplos de beneficios y EV/EBITDA con crecimiento, márgenes, reinversión
+    y retornos sobre capital comparables.
+
+    - Estimar el valor mediante flujos de caja solo después de obtener una serie conciliada
+    de FCF, inversión de capital, capital de trabajo y deuda neta.
+
+
+    ### Escenarios observados
+
+
+    DDD ofrece referencias de objetivos de analistas a un horizonte del 2027-11-20,
+    con fecha de análisis 2026-11-20:
+
+
+    | Escenario | Precio objetivo | Interpretación |
+
+    |---|---:|---|
+
+    | Bajista | USD 106 | Extremo bajo del rango de analistas observado; no es una
+    valoración intrínseca. |
+
+    | Alcista | USD 158 | Extremo alto del rango de analistas observado; no es una
+    valoración intrínseca. |
+
+
+    El consenso observado es USD 137,4, con rango de USD 106–158 al 2026-11-20. La
+    cotización disponible no está incluida en los datos aportados, por lo que no puede
+    calcularse el retorno implícito desde el precio de mercado ni el margen de seguridad.
+    Los escenarios son anclas de mercado, no proyecciones fundamentales independientes.
+
+
+    ## 9. Preguntas Abiertas y Agenda de Investigación
+
+
+    1. ¿Cuál es el crecimiento comparable de ingresos por segmento, volumen, precio
+    y geografía?
+
+    2. ¿Qué períodos y definiciones respaldan las cifras AOIF de crecimiento de ingresos,
+    margen operativo y ROIC?
+
+    3. ¿Cuáles son los retornos sobre capital por segmento y qué oportunidades de
+    reinversión existen?
+
+    4. ¿Cuál es la serie comparable de FCF y qué parte de su variación procede de
+    capital de trabajo, inversión de capital u otros factores?
+
+    5. ¿Cuál es la deuda bruta, la caja, la deuda neta y la cobertura de intereses,
+    con unidades y conciliación consistentes?
+
+    6. ¿Qué explica la cifra de cobertura de intereses reportada como 0 para el TTM
+    terminado el 2026-09-30?
+
+    7. ¿Cómo se componen la remuneración ejecutiva, la participación de insiders y
+    el consejo de administración?
+
+    8. ¿Qué supuestos sustentan la evaluación cualitativa del moat y la posición de
+    liderazgo?
+
+    9. ¿Cuál era la cotización de FMX al 2026-11-20 y cómo se relaciona con el consenso
+    de objetivos de analistas?
+
+    10. ¿Qué evidencia financiera futura permitiría distinguir crecimiento sostenible
+    de cambios temporales en precios, mezcla o capital de trabajo?
+
+
+    ---
+
+
+    ## Related Companies
+
+
+    - **Same Sector**: [[ABEV|Ambev S.A.]], [[CL|Colgate-Palmolive Company]], [[COST|Costco
+    Wholesale Corporation]], [[DEO|Diageo plc]]
+
+    - **Same Industry**: [[ABEV|Ambev S.A.]]'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": null, "field_sources": {"analyst_consensus":
     ["stockanalysis.com"], "beta_5y": ["stockanalysis.com"], "capex_history": ["stockanalysis.com"],
@@ -285,7 +692,7 @@ research_input_snapshot:
     ["stockanalysis.com"], "shares_outstanding": ["stockanalysis.com"], "short_pct_of_float":
     ["stockanalysis.com"], "short_ratio": ["stockanalysis.com"], "total_debt_history":
     ["stockanalysis.com"], "volume_avg": ["stockanalysis.com"]}, "observations": {},
-    "observed_at": "2026-11-20T17:42:46.676190+00:00", "period_end": "2026-09-30",
+    "observed_at": "2026-12-02T12:44:14.704828+00:00", "period_end": "2026-09-30",
     "sources_used": ["stockanalysis.com"]}'
   geography: ''
   insider_ownership: 0
@@ -305,7 +712,7 @@ research_input_snapshot:
     also operates
   revenue: 49640000000.0
   revenue_growth: 7.85
-  roic: 13.42
+  roic: 13.05
   scenario_financial_evidence:
     source_observations:
       cash_and_investments_history:
@@ -446,136 +853,139 @@ research_input_snapshot:
         unit: null
     validated_metric_observations: {}
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    158.0, "low": 106.0, "mean": 137.4, "median": 137.4, "observed_at": "2026-11-20T14:42:49.712199-03:00",
-    "sources": [{"as_of_date": "2026-11-20", "name": "stockanalysis", "observed_at":
-    "2026-11-20T14:42:49.712199-03:00", "observed_date": "2026-11-20", "target_price":
-    137.4, "url": "https://stockanalysis.com/stocks/fmx/forecast/"}, {"as_of_date":
-    "2026-11-20", "name": "yfinance", "observed_at": "2026-11-20T14:42:49.712199-03:00",
-    "observed_date": "2026-11-20", "target_price": 137.4, "url": "https://finance.yahoo.com/quote/FMX/"}]},
-    "current_quote": {"as_of_date": "2026-10-30", "currency": "USD", "price": 126.0999984741211,
-    "sources": [{"as_of_date": "2026-10-30", "name": "yfinance", "url": "https://finance.yahoo.com/quote/FMX/"}]}}'
+    158.0, "low": 106.0, "mean": 137.73, "median": 137.73, "observed_at": "2026-12-02T09:44:18.134359-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T09:44:18.134359-03:00", "observed_date": "2026-12-02", "target_price":
+    137.73, "url": "https://stockanalysis.com/stocks/fmx/forecast/"}, {"as_of_date":
+    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T09:44:18.134359-03:00",
+    "observed_date": "2026-12-02", "target_price": 137.73334, "url": "https://finance.yahoo.com/quote/FMX/"}]},
+    "current_quote": {"as_of_date": "2026-12-01", "currency": "USD", "price": 126.34500122070312,
+    "sources": [{"as_of_date": "2026-12-01", "name": "yfinance", "url": "https://finance.yahoo.com/quote/FMX/"}]}}'
   sector: Consumer Defensive
   ticker: FMX
 research_trigger:
-  discovery_snapshot_hash: a4dd34bd107c211e53617b2ffcd8447bd2c78cba6f15226713c47488e7cd10d5
+  discovery_snapshot_hash: bbd5e2c73513cc8c95439671564eaf22dd724dd67b199d3f537e56f8d4994b43
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: b8f41d1451c07c41526abcfd9a79dbada0667fb24e685bffdb201fb0f7cbae7d
+    sha256: a6cb7dbc03a50e1085726966e7185e4301614619bcd89a89ae2c65715ed59efc
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   trigger_type: monthly
-  triggered_at: '2026-11-20T14:43:15.563732-03:00'
+  triggered_at: '2026-12-02T09:44:44.435821-03:00'
 resumen_ejecutivo: ''
 risk_flags:
 - metric: current_ratio
-  observation: 1.15 al 2026-09-30; no cruza el umbral.
-  source: https://stockanalysis.com/stocks/FMX/statistics/
-  threshold: below 0.5
+  observation: 1.15x al 2026-09-30; no cruza el umbral configurado.
+  source:
+    name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/FMX/statistics/
+  threshold: below 0.5x
 - metric: dilution_yoy_pct
-  observation: 'No evaluable: no hay serie histórica de acciones compatible.'
-  source: https://stockanalysis.com/stocks/FMX/statistics/
+  observation: 'No evaluable: no hay serie interanual comparable de acciones.'
+  source:
+    name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/FMX/statistics/
   threshold: above 10%
 - metric: interest_coverage
-  observation: La fuente reporta 0 al 2026-09-30, pero falta gasto por intereses verificable;
-    tratar como señal para revisión, no como ratio validado.
-  source: https://stockanalysis.com/stocks/FMX/statistics/
+  observation: El proveedor reporta 0x al 2026-09-30; no se dispone del gasto por
+    intereses para validar el dato.
+  source:
+    name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/FMX/statistics/
   threshold: below 2.0x
 - metric: negative_fcf_runway_months
-  observation: No aplicable al FCF TTM reportado como positivo al 2026-09-30.
-  source: https://stockanalysis.com/stocks/FMX/financials/
+  observation: No se activa con el dato FCF TTM positivo reportado al 2026-09-30;
+    no se calcula runway.
+  source:
+    name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/FMX/statistics/
   threshold: below 12 months
 - metric: net_debt_ebitda
-  observation: No evaluable por incompatibilidad de escala/unidad entre deuda neta
-    y EBITDA.
-  source: https://stockanalysis.com/stocks/fmx/financials/
+  observation: 'No evaluable: importes de net cash y EBITDA sin unidades compatibles
+    verificables.'
+  source:
+    name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/FMX/financials/
   threshold: above 4.0x
 - metric: share_count_cagr_3y_pct
-  observation: 'No evaluable: no hay historia de acciones por tres años; este ratio
-    no está entre los ratios configurados para revisión.'
-  source: https://stockanalysis.com/stocks/FMX/statistics/
+  observation: 'No evaluable: falta historia de acciones con puntos comparables a
+    tres años.'
+  source:
+    name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/FMX/statistics/
   threshold: above 5%
 scenario_analysis:
-  as_of_date: '2026-11-20'
+  as_of_date: '2026-12-02'
   currency: USD
-  horizon_date: '2027-11-20'
+  horizon_date: '2027-12-02'
   scenarios:
   - falsifiers:
-    - Períodos comparables muestran crecimiento sostenido de ingresos y FCF con mejora
-      verificable del apalancamiento.
+    - Un rango de consenso actualizado que deje de incluir esta ancla.
+    - Evidencia operativa futura que permita justificar un método de valoración distinto.
     id: BEAR
     key_assumptions:
-    - Se usa el extremo bajo del consenso observado, sin extrapolarlo como precio
-      garantizado.
-    - La variabilidad reportada del FCF persiste y no se demuestra mejora de los indicadores
-      de deuda.
-    rationale: 'Ancla observada: extremo bajo del rango de objetivos de analistas
-      al 2026-11-20, no valoración intrínseca. Representa el resultado adverso plausible
-      dentro del rango publicado si la volatilidad del FCF y el apalancamiento observado
-      pesan más que el crecimiento reciente.'
+    - El rango de objetivos observado es comparable en USD con la cotización.
+    - No se interpreta el objetivo como precio garantizado ni como pronóstico propio.
+    rationale: Ancla observada en el extremo bajo del rango de objetivos de analistas,
+      no valoración intrínseca propia. Representa el resultado adverso dentro del
+      rango publicado; la evidencia del paquete no permite atribuir ese extremo a
+      una causa operativa específica.
     sources:
-    - as_of_date: '2026-11-20'
+    - as_of_date: '2026-12-02'
       name: stockanalysis
       url: https://stockanalysis.com/stocks/fmx/forecast/
-    - as_of_date: '2026-09-30'
-      name: stockanalysis.com
-      url: https://stockanalysis.com/stocks/fmx/financials/
     target_price: 106
   - falsifiers:
-    - El FCF comparable se deteriora o el margen bruto cae de forma persistente frente
-      al nivel TTM reportado.
+    - Un rango de consenso actualizado que deje de incluir esta ancla.
+    - Evidencia operativa futura que permita justificar un método de valoración distinto.
     id: BULL
     key_assumptions:
-    - Se usa el extremo alto del consenso observado, sin extrapolarlo como precio
-      garantizado.
-    - El FCF positivo reportado y el margen bruto cercano a 40% se mantienen en períodos
-      comparables.
-    rationale: 'Ancla observada: extremo alto del rango de objetivos de analistas
-      al 2026-11-20, no valoración intrínseca. Representa el resultado favorable plausible
-      dentro del rango publicado si el crecimiento reciente de FCF se sostiene y el
-      negocio mantiene el margen bruto observado.'
+    - El rango de objetivos observado es comparable en USD con la cotización.
+    - No se interpreta el objetivo como precio garantizado ni como pronóstico propio.
+    rationale: Ancla observada en el extremo alto del rango de objetivos de analistas,
+      no valoración intrínseca propia. Representa el mejor resultado dentro del rango
+      publicado; el paquete no contiene supuestos de negocio suficientes para justificar
+      ese extremo de manera independiente.
     sources:
-    - as_of_date: '2026-11-20'
+    - as_of_date: '2026-12-02'
       name: stockanalysis
       url: https://stockanalysis.com/stocks/fmx/forecast/
-    - as_of_date: '2026-09-30'
-      name: stockanalysis.com
-      url: https://stockanalysis.com/stocks/fmx/financials/
     target_price: 158
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 62
+score_general: 55
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-11-20T14:42:49.712199-03:00'
+  calculado_at: '2026-12-02T09:44:18.134359-03:00'
   fuentes:
-    stockanalysis: 137.4
-    yfinance: 137.4
-  mediana: 137.4
+    stockanalysis: 137.73
+    yfinance: 137.73334
+  mediana: 137.73
   n_fuentes: 2
-  promedio: 137.4
+  promedio: 137.73
   source_references:
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-11-20T14:42:49.712199-03:00'
-    observed_date: '2026-11-20'
-    target_price: 137.4
+    observed_at: '2026-12-02T09:44:18.134359-03:00'
+    observed_date: '2026-12-02'
+    target_price: 137.73
     url: https://stockanalysis.com/stocks/fmx/forecast/
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: yfinance
-    observed_at: '2026-11-20T14:42:49.712199-03:00'
-    observed_date: '2026-11-20'
-    target_price: 137.4
+    observed_at: '2026-12-02T09:44:18.134359-03:00'
+    observed_date: '2026-12-02'
+    target_price: 137.73334
     url: https://finance.yahoo.com/quote/FMX/
   target_high: 158.0
   target_low: 106.0
-tesis_inversion: FMX combina embotellado de bebidas de marca Coca-Cola con divisiones
-  de proximidad y otros negocios; el paquete describe operaciones en varios países
-  de América Latina, pero no aporta desglose suficiente para evaluar el motor de crecimiento,
-  penetración o retornos incrementales de reinversión. La tesis requiere verificar
-  crecimiento comparable y sostenibilidad del FCF, frente a deuda neta reportada y
-  cobertura de intereses no interpretable.
+tesis_inversion: FMX opera un negocio diversificado que incluye embotellado y distribución
+  de bebidas Coca-Cola, además de divisiones de proximidad, salud y combustibles,
+  según el resumen financiero (2026-12-02). La evidencia disponible muestra ingresos
+  TTM de 894,727 y margen bruto TTM de 40.49% al 2026-09-30, pero no permite validar
+  reinversión, retornos sobre capital, penetración de mercado, moat o dilución; por
+  ello, la tesis de crecimiento de largo plazo permanece abierta.
 ticker: FMX
 version: '3.0'

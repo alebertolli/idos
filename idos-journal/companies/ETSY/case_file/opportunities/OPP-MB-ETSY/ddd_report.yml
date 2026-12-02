@@ -1,76 +1,86 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - El FCF TTM positivo es evidencia de generación de caja en el período, pero no
-    establece por sí solo su sostenibilidad.
-  - La falta de métricas operativas impide estimar penetración, economía unitaria
-    y retornos sobre capital.
-  - Ingresos TTM de USD 3,010 millones y FCF TTM de USD 592.49 millones al 2026-09-30,
-    según StockAnalysis financials.
-  - 'FCF histórico reportado: USD 678.03 millones en FY 2025 y USD 738.26 millones
-    en FY 2024, según StockAnalysis financials.'
-  - Cotización de USD 88.96 al 2026-10-30, según yfinance; consenso de objetivos con
-    rango USD 78–115 al 2026-11-20, según stockanalysis.
+  - La contracción reportada del FCF podría limitar la flexibilidad financiera si
+    persiste.
+  - Las anclas de consenso describen expectativas observadas, pero no validan valor
+    intrínseco.
+  - StockAnalysis reporta FCF de 592,49 para TTM terminado el 2026-09-30 y 678,03
+    para FY 2025; la fuente no especifica en el paquete la moneda ni la escala de
+    esos importes.
+  - StockAnalysis reporta margen bruto de 71,42% para TTM terminado el 2026-09-30.
+  - El resumen financiero registra cotización de USD 81,775 al 2026-12-01 y consenso
+    de USD 78–115 al 2026-12-02.
   preguntas_abiertas:
-  - ¿Cómo evolucionan compradores activos, vendedores, retención, volumen bruto de
-    mercancías y monetización por segmento?
-  - ¿Qué explica la variación del FCF y del ingreso neto en los períodos reportados?
-  - ¿Cuál es la guía empresarial y el horizonte temporal de los objetivos de analistas?
-catalizadores_previos: &id001 []
+  - ¿Cómo evolucionan compradores, vendedores, volumen de mercancía y monetización
+    por marketplace?
+  - ¿Cuáles son la penetración del mercado direccionable y los retornos sobre capital
+    con datos verificables?
+  - ¿Qué explican la composición y comparabilidad temporal de los ingresos netos reportados?
+catalizadores_previos: &id001
+- descripcion: ''
+  generated_at: '2026-11-20T14:37:18.845515-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-ETSY
+  probabilidad_anterior: null
+- descripcion: ''
+  generated_at: '2026-11-20T14:37:18.845515-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-ETSY
+  probabilidad_anterior: null
 clasificacion_oportunidad:
-  categoria: Research requerido
-  justificacion: La señal de mercado del paquete es 76.57, pero la evidencia fundamental
-    disponible no permite validar varios ratios clave ni construir una valoración
-    intrínseca.
+  categoria: Research requerido; evidencia insuficiente para una conclusión de valoración
+    intrínseca
+  justificacion: El paquete aporta datos financieros y anclas de consenso, pero faltan
+    datos verificables para varios ratios solicitados y para estimar mercado direccionable,
+    penetración y retornos sobre capital.
 comparativa_catalizadores: []
 dominio_business_quality:
-  analisis: El modelo de mercado de dos lados y el margen bruto TTM reportado de 71.42%
-    son elementos observables, pero no bastan para validar un moat, su durabilidad
-    o retornos sobre capital. Faltan métricas operativas de escala, retención, adquisición
-    y economía unitaria.
-  rating: No concluyente
+  analisis: El modelo conecta compradores y vendedores en Etsy y opera Depop; sus
+    fuentes de ingresos incluyen tarifas de transacción, publicidad, pagos y publicación.
+    El margen bruto TTM reportado fue 71,42%, pero el paquete no permite establecer
+    penetración de mercado, retornos sobre capital ni fortaleza o erosión del moat.
+  rating: Evidencia mixta e incompleta
 dominio_catalizadores:
-- catalizador: Una recuperación verificable del crecimiento de ingresos o FCF podría
-    mejorar la lectura del mecanismo de crecimiento; el paquete no aporta calendario
-    ni guía para ese evento.
-  estado: por observar
-- catalizador: La información futura sobre desempeño separado de Etsy y Depop ayudaría
-    a evaluar la contribución de cada segmento.
-  estado: por observar
+- catalizador: El paquete identifica Etsy y Depop como marketplaces, pero no aporta
+    hitos operativos futuros fechados.
+  seguimiento: Buscar evidencia reportada de evolución de actividad, monetización
+    y contribución de cada segmento.
+- catalizador: La serie reportada de margen bruto fue 71,42% TTM al 2026-09-30, frente
+    a 71,64% en FY 2025.
+  seguimiento: Su estabilidad futura sería relevante para evaluar la economía del
+    marketplace.
 dominio_esg_supply_chain: {}
 dominio_financial_health: {}
 dominio_growth: {}
 dominio_management: {}
 dominio_riesgos:
-- riesgo: La ausencia de datos sobre compradores, vendedores, volumen bruto de mercancías,
-    retención y penetración limita la evaluación del mercado direccionable y del mecanismo
-    de crecimiento.
-  tipo: evidencia insuficiente
-- riesgo: El FCF TTM reportado es inferior al del FY 2025 y el crecimiento de FCF
-    TTM reportado es negativo; se requiere entender los factores subyacentes.
-  tipo: fundamental
-- riesgo: La deuda total reportada supera el efectivo e inversiones reportados al
-    2026-09-30; la métrica deuda neta/EBITDA calculada no cruza el umbral configurado
-    de 4.0x.
-  tipo: balance
-- riesgo: No hay evidencia aportada para juzgar erosión competitiva, ejecución de
-    management ni asignación de capital más allá de los datos financieros incluidos.
-  tipo: evidencia insuficiente
+- implicacion: La persistencia de esa contracción debilitaría la capacidad de financiar
+    inversión y retornos de capital.
+  riesgo: El FCF reportado cayó 12,01% en TTM al 2026-09-30, según StockAnalysis.
+- implicacion: No se valida aquí una razón deuda neta/EBITDA comparable.
+  riesgo: La deuda total reportada fue 3.079,0 y el efectivo e inversiones 2.311,0
+    al 2026-09-30; la moneda y escala de los importes no están explícitas en el paquete.
+- implicacion: Las métricas describen variabilidad de precio, no el riesgo fundamental
+    del negocio.
+  riesgo: La volatilidad de 90 días observada al 2026-12-01 fue 48,8152%, y el retroceso
+    máximo anual reportado fue 15,0301%.
 error_mercado:
-  catalizador_cambio: La evolución futura de ingresos y flujo de caja libre podría
-    modificar la evaluación, pero el paquete no aporta guía empresarial ni fechas
-    de hitos.
-  conclusion_error_valoracion: No validable con la evidencia disponible; los objetivos
-    de analistas son referencias observadas, no una estimación intrínseca propia.
-  consenso_actual: La cotización era USD 88.96 al 2026-10-30; el consenso de precio
-    objetivo reportado el 2026-11-20 tenía media USD 98.48 y rango USD 78–115.
-  hipotesis_contraria: El rango de analistas no demuestra por sí mismo un error de
-    valoración; el material no incluye expectativas operativas detalladas que permitan
-    contrastarlo.
-  razonamiento: La evidencia permite comparar cotización y objetivos observados, pero
-    no aporta un método de valoración y supuestos suficientes para concluir que el
-    mercado está equivocado.
-generated_at: '2026-11-20T14:37:18.845515-03:00'
+  catalizador_cambio: El paquete no identifica un catalizador fechado; una mejora
+    verificable en crecimiento y FCF podría cambiar la lectura.
+  conclusion_error_valoracion: 'No se valida un error de valoración: el paquete contiene
+    anclas de consenso, pero no un método de valoración intrínseca con inputs suficientes.'
+  consenso_actual: El consenso de analistas observado el 2026-12-02 es USD 98,48,
+    con rango USD 78–115; la cotización observada el 2026-12-01 fue USD 81,775.
+  hipotesis_contraria: El extremo bajo del consenso sería más plausible si la generación
+    de FCF continúa debilitándose o la actividad del marketplace no se recupera.
+  razonamiento: La cotización está dentro del rango observado de analistas. Las anclas
+    no demuestran por sí solas que el mercado esté valorando mal Etsy.
+generated_at: '2026-12-02T09:39:26.175741-03:00'
 integridad_tesis: {}
 opinion_valoracion: ''
 opp_id: OPP-MB-ETSY
@@ -91,37 +101,37 @@ prompt_inputs:
   insider_ownership: 0
   name: Etsy, Inc.
   operating_margin: 15.13
-  pe_ratio: 7.6
+  pe_ratio: 7.89
   products: ''
   revenue: 3010000000.0
   revenue_growth: 10.76
-  roic: 30.78
+  roic: 22.31
   sector: Consumer Cyclical
   ticker: ETSY
 ratios_investigados:
 - formula: (revenue_t / revenue_t-3)^(1/3) - 1
   inputs:
-    revenue_history: Disponible con observaciones FY 2023 y TTM al 2026-09-30, pero
-      no se valida que sean períodos comparables separados exactamente por tres años.
-  limitations: La serie incluye FY 2023 y TTM al 2026-09-30, no un período t-3 de
-    cierre comparable; no se calcula el CAGR requerido.
+    revenue_history: null
+  limitations: 'La serie disponible no ofrece un par comparable de períodos con exactamente
+    tres años de diferencia: combina TTM terminado el 2026-09-30 con ejercicios fiscales;
+    no se deriva un CAGR con períodos incompatibles.'
   metric: revenue_cagr_3y_pct
-  period_end: '2026-09-30'
+  period_end: null
   sources:
-  - name: StockAnalysis financials
+  - name: StockAnalysis
     url: https://stockanalysis.com/stocks/etsy/financials/
   status: unavailable
   unit: percent
   value: null
 - formula: (FCF_t / FCF_t-1) - 1
   inputs:
-    fcf_growth_history: TTM reportado
-  limitations: Se usa el crecimiento TTM reportado por la fuente; el paquete no aporta
-    el valor de FCF del período TTM precedente para recalcularlo.
+    fcf_growth_history: -12.01
+  limitations: Se usa el crecimiento TTM reportado por la fuente; el paquete no detalla
+    el período comparativo subyacente ni la definición de FCF del proveedor.
   metric: fcf_growth_pct
   period_end: '2026-09-30'
   sources:
-  - name: StockAnalysis financials
+  - name: StockAnalysis
     url: https://stockanalysis.com/stocks/etsy/financials/
   status: reported
   unit: percent
@@ -131,33 +141,40 @@ ratios_investigados:
   metric: fcf_conversion_pct
   period_end: '2026-09-30'
   sources:
-  - name: StockAnalysis financials
+  - name: StockAnalysis
     url: https://stockanalysis.com/stocks/etsy/financials/
   status: unavailable
   unit: percent
   value: null
-- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
-    a sus inputs de evidencia.
+- formula: (total_debt - cash_and_equivalents) / EBITDA; equivalente a -net_cash /
+    EBITDA
+  inputs:
+    ebitda: 507850000
+    net_cash_history: -768.57
+  limitations: 'No se puede validar compatibilidad de moneda y escala: net cash figura
+    como importe reportado sin unidad explícita y EBITDA como importe en la ficha
+    de estadísticas. No se calcula el ratio.'
   metric: net_debt_ebitda
   period_end: '2026-09-30'
   sources:
-  - name: StockAnalysis financials
+  - name: StockAnalysis
     url: https://stockanalysis.com/stocks/etsy/financials/
-  - name: StockAnalysis statistics
+  - name: StockAnalysis
     url: https://stockanalysis.com/stocks/ETSY/statistics/
   status: unavailable
   unit: x
   value: null
 - formula: (diluted_shares_t / diluted_shares_t-1) - 1
   inputs:
-    shares_outstanding: 86210000, TTM
-  limitations: Falta una observación histórica comparable de acciones diluidas o en
-    circulación para el período anterior; un único dato no permite calcular dilución
-    interanual.
+    diluted_shares_history: null
+    shares_outstanding_history: null
+  limitations: El paquete proporciona acciones en circulación para un período, pero
+    no una serie histórica comparable de acciones diluidas o en circulación que permita
+    calcular el cambio interanual.
   metric: dilution_yoy_pct
   period_end: '2026-09-30'
   sources:
-  - name: StockAnalysis statistics
+  - name: StockAnalysis
     url: https://stockanalysis.com/stocks/ETSY/statistics/
   status: unavailable
   unit: percent
@@ -193,7 +210,7 @@ ratios_investigados:
   unit: percent
   value: null
 research_input_snapshot:
-  analysis_as_of_date: '2026-11-20'
+  analysis_as_of_date: '2026-12-02'
   business_model: Etsy, Inc., together with its subsidiaries, operates two-sided online
     marketplaces that connect buyers and sellers in the United States, the United
     Kingdom, and internationally. It operates through Etsy and Depop segments. The
@@ -206,13 +223,189 @@ research_input_snapshot:
     in Brooklyn, New York.
   capital_allocation: N/A
   ceo_tenure: 0
-  current_price: 88.95999908447266
-  current_price_as_of_date: '2026-10-30'
+  current_price: 81.7750015258789
+  current_price_as_of_date: '2026-12-01'
   current_price_source: yfinance
   debt_maturity_profile: N/A
   debt_to_equity: 0
   excess_return_roic_wacc: null
-  existing_wiki: ''
+  existing_wiki: "# ETSY — Etsy, Inc.\n\n## 1. Visión General de la Compañía\n\nEtsy,\
+    \ Inc. opera marketplaces en línea de dos lados que conectan compradores con vendedores\
+    \ independientes, artesanos y pequeños negocios. Sus plataformas mencionadas en\
+    \ la información disponible son el marketplace Etsy y el marketplace de moda de\
+    \ reventa Depop.\n\nLa propuesta para compradores se centra en productos distintivos,\
+    \ personalizados, hechos a mano o vintage. Etsy atrae participantes mediante su\
+    \ marca, búsqueda, recomendaciones y marketing; ofrece herramientas para publicar\
+    \ productos y facilita las transacciones. La monetización se describe principalmente\
+    \ como basada en la actividad del marketplace y sus transacciones, aunque los\
+    \ materiales disponibles no desglosan las fuentes de ingresos ni sus proporciones.\n\
+    \n**Sector:** comercio electrónico, marketplaces especializados y reventa de moda.\
+    \  \n**Geografía:** la información aportada no especifica la distribución geográfica\
+    \ de operaciones o ingresos.\n\nLa ficha de industria existente relaciona a Etsy\
+    \ con [[ABNB]], [[ANF]], [[AVY]], [[BKNG]], [[CCL]], [[DECK]] y [[EBAY]]. Esa\
+    \ lista refleja compañías agrupadas en la wiki, pero no demuestra que todas sean\
+    \ competidores directos.\n\n## 2. Modelo de Negocio y Posición Competitiva\n\n\
+    ### Drivers de ingresos\n\nLos principales mecanismos potenciales de generación\
+    \ de ingresos son la actividad de compradores y vendedores y la monetización de\
+    \ las transacciones. Para evaluarlos faltan series de compradores activos, vendedores,\
+    \ retención, frecuencia de compra, volumen bruto de mercancías (GMS), conversión\
+    \ y monetización por segmento.\n\n### Ventajas y moat\n\nLa evaluación disponible\
+    \ considera que la marca Etsy, la concentración de oferta diferenciada y los efectos\
+    \ de red entre compradores y vendedores pueden favorecer la posición competitiva.\
+    \ El moat se califica como **estrecho**, no como amplio. Esta lectura es una evaluación\
+    \ cualitativa: no se aportan datos que midan la retención, el costo de cambio,\
+    \ la liquidez del marketplace o la fortaleza de esos efectos de red.\n\nLa compañía\
+    \ se clasifica como líder en su análisis competitivo, pero no se proporcionan\
+    \ cuota de mercado ni métricas comparativas que permitan verificar esa clasificación.\n\
+    \n### Dinámica competitiva\n\nEtsy compite con plataformas generalistas y especializadas,\
+    \ así como con alternativas de reventa de moda. La competencia puede afectar el\
+    \ tráfico, las tarifas, la conversión y la diferenciación de la oferta. Entre\
+    \ las referencias de la wiki con posible solapamiento competitivo se encuentra\
+    \ [[EBAY]]; la información disponible no define con precisión el conjunto de competidores\
+    \ de Etsy y Depop.\n\n## 3. Perfil Financiero\n\nLas cifras siguientes proceden\
+    \ de los materiales de investigación aportados. Salvo donde se indica una fuente\
+    \ concreta, estos materiales no incluyen enlaces ni datos suficientes para verificar\
+    \ de forma independiente la métrica, el período exacto o su método de cálculo.\n\
+    \n| Métrica | Valor reportado | Período o fecha | Observaciones |\n|---|---:|---|---|\n\
+    | Crecimiento de ingresos | 10,76% | No especificado en el material | La fuente\
+    \ del dato y el período no están identificados. |\n| Margen operativo | 15,13%\
+    \ | No especificado en el material | No se aporta serie temporal. |\n| ROIC |\
+    \ 30,78% | No especificado en el material | No se detalla la metodología de cálculo.\
+    \ |\n| Margen bruto | 71,42% | TTM; fecha de referencia no precisada en ese dato\
+    \ | Indicador reportado; no basta por sí solo para evaluar rentabilidad o calidad\
+    \ de caja. |\n| Crecimiento de FCF | −12,01% | TTM al 2026-09-30, según DDD |\
+    \ La fuente informa el crecimiento TTM, pero no proporciona el FCF TTM anterior\
+    \ para recalcularlo. |\n| FCF TTM | Positivo; cifra no proporcionada | Referido\
+    \ en DDD | El paquete señala que es inferior al FCF del FY 2025, sin incluir importes\
+    \ comparables. |\n| Current ratio | 1,36× | 2026-09-30 | No inferior al umbral\
+    \ de 0,5× utilizado en el análisis. |\n| Cobertura de intereses | 0× reportado\
+    \ | 2026-09-30 | Por debajo del umbral de 2,0×; requiere verificación. |\n\nFuente\
+    \ concreta para los dos indicadores de liquidez y cobertura: [Stock Analysis —\
+    \ Etsy Statistics](https://stockanalysis.com/stocks/ETSY/statistics/). El material\
+    \ de investigación advierte que la cobertura de intereses reportada en 0× debe\
+    \ verificarse.\n\n**Tendencia y calidad de la evidencia:** una evaluación califica\
+    \ la tendencia financiera como estable, pero no aporta series ni períodos para\
+    \ sustentarla. No es posible calcular un CAGR de ingresos de tres años: los datos\
+    \ disponibles no conforman períodos comparables separados exactamente por tres\
+    \ años. Tampoco se proporcionan cifras suficientes de flujo de caja operativo\
+    \ y capex para calcular la conversión de beneficio en FCF.\n\n**Estructura de\
+    \ capital:** no se aportan cifras de deuda, caja, vencimientos ni capitalización\
+    \ que permitan evaluar apalancamiento o solvencia. La lectura del FCF TTM positivo\
+    \ es evidencia de caja generada durante ese período, pero no establece su sostenibilidad.\n\
+    \n## 4. Management y Gobierno Corporativo\n\nLa evaluación disponible califica\
+    \ la calidad del management como **regular**, la asignación de capital como **neutral**\
+    \ y el alineamiento de insiders como **débil**. Sin embargo, el material no incluye\
+    \ métricas de desempeño del equipo directivo, detalles de remuneración, tenencia\
+    \ accionaria de insiders ni información sobre la composición o independencia del\
+    \ board.\n\nPor tanto, esas calificaciones deben tratarse como evaluaciones no\
+    \ verificadas y no como conclusiones basadas en datos de gobierno corporativo\
+    \ comparables. Se requiere revisar proxies y divulgaciones corporativas antes\
+    \ de formular un juicio más firme.\n\n## 5. Tesis de Inversión\n\n### Caso alcista\
+    \ — hipótesis condicionada\n\n- Etsy opera marketplaces que conectan a compradores\
+    \ con vendedores independientes y ofrece acceso a productos diferenciados, personalizados,\
+    \ hechos a mano o vintage.\n- La marca y la oferta diferenciada podrían contribuir\
+    \ a la atracción y retención de participantes. Los efectos de red entre compradores\
+    \ y vendedores podrían reforzar esa dinámica si se mantienen la liquidez y la\
+    \ recurrencia del marketplace.\n- Depop amplía el negocio hacia la reventa de\
+    \ moda. La información futura desglosada por plataforma permitiría evaluar si\
+    \ contribuye al crecimiento y a la generación de caja.\n- Los materiales reportan\
+    \ un margen bruto TTM de 71,42%, ROIC de 30,78%, margen operativo de 15,13% y\
+    \ FCF TTM positivo. Estas cifras pueden ser indicios favorables, pero no se proporcionan\
+    \ fuentes primarias ni detalles suficientes para validar períodos, métodos o sostenibilidad.\n\
+    - Una recuperación verificable del crecimiento de ingresos o del FCF podría mejorar\
+    \ la lectura del mecanismo de crecimiento.\n\n**Grado de convicción:** no concluyente.\
+    \ El caso favorable depende de comprobar que la actividad del marketplace, la\
+    \ retención y la monetización sostienen los resultados financieros.\n\n## 6. Riesgos\
+    \ y Contra-Tesis\n\n### Caso bajista\n\nLa propuesta diferenciada y los posibles\
+    \ efectos de red no aseguran que compradores y vendedores permanezcan en la plataforma.\
+    \ La competencia de marketplaces generalistas y especializados puede presionar\
+    \ tráfico, recurrencia, conversión y tarifas. Además, los datos disponibles no\
+    \ permiten determinar si el negocio mantiene crecimiento orgánico ni si la generación\
+    \ de FCF es sostenible.\n\n### Riesgos clave\n\n| Riesgo | Evaluación disponible\
+    \ | Qué falta para medirlo |\n|---|---|---|\n| Pérdida de compradores o vendedores,\
+    \ menor recurrencia o deterioro de conversión | Impacto alto; probabilidad media,\
+    \ según AOIF | Series de compradores activos, frecuencia, retención, conversión\
+    \ y vendedores activos. |\n| Competencia y presión sobre tráfico, tarifas y diferenciación\
+    \ | Impacto alto; probabilidad alta, según AOIF | Comparaciones de cuota, costos\
+    \ de adquisición, precios y retención frente a alternativas. |\n| Debilidad o\
+    \ volatilidad del FCF | El FCF TTM reportado es inferior al de FY 2025 y su crecimiento\
+    \ TTM se reporta en −12,01% | Importes por período y conciliación entre resultado,\
+    \ flujo operativo, capex y FCF. |\n| Cobertura de intereses reportada en 0× |\
+    \ Señal por debajo del umbral de 2,0× | Confirmación de la métrica, definición\
+    \ usada y datos de deuda e intereses. |\n| Evidencia operativa insuficiente |\
+    \ No se aportan métricas esenciales del marketplace | Evolución de GMS, compradores,\
+    \ vendedores, retención y monetización por plataforma. |\n\n### Triggers de falsación\
+    \ de la tesis\n\n- Una serie comparable que muestre contracción persistente de\
+    \ ingresos o FCF refutaría el supuesto de recuperación operativa.\n- Datos que\
+    \ acrediten pérdida de compradores, vendedores o actividad frente a alternativas\
+    \ competitivas debilitarían la hipótesis de fortaleza de la marca y efectos de\
+    \ red.\n- Un deterioro persistente de la recurrencia, la conversión o la monetización\
+    \ cuestionaría la capacidad del marketplace para sostener sus resultados.\n- La\
+    \ confirmación de una cobertura de intereses estructuralmente baja aumentaría\
+    \ la preocupación sobre la flexibilidad financiera.\n\n## 7. Catalizadores y Timeline\n\
+    \n| Fecha o ventana | Evento a observar | Impacto potencial |\n|---|---|---|\n\
+    | Próximos reportes, fecha no especificada | Evolución comparable de ingresos\
+    \ y FCF | Una recuperación confirmada podría respaldar la hipótesis de mejora\
+    \ operativa; una contracción persistente la falsaría. |\n| Próximos reportes,\
+    \ fecha no especificada | Divulgación separada del desempeño de Etsy y Depop |\
+    \ Permitiría evaluar la contribución de cada plataforma a ingresos, crecimiento\
+    \ y caja. |\n| Próximos reportes, fecha no especificada | Métricas de compradores,\
+    \ vendedores, GMS, retención y frecuencia | Ayudaría a valorar la salud y la liquidez\
+    \ de los marketplaces. |\n| Continuo | Verificación del FCF TTM, su comparación\
+    \ con FY 2025 y la cobertura de intereses | Aclararía la sostenibilidad de la\
+    \ caja y la señal de riesgo de cobertura. |\n\nNo se aportan fechas concretas\
+    \ de resultados, guía corporativa ni calendario de eventos. Los catalizadores\
+    \ son, por tanto, puntos de observación y no anuncios programados.\n\n## 8. Marco\
+    \ de Valoración\n\n### Evidencia disponible\n\nAl 2026-10-30, la cotización reportada\
+    \ era de **USD 88,96**. Al 2026-11-20, el consenso reportado de precio objetivo\
+    \ tenía una media de **USD 98,48**. No se incluyen número de analistas ni metodología\
+    \ del consenso. Los objetivos son referencias observadas, no una estimación intrínseca\
+    \ ni evidencia de que exista un error de valoración.\n\nEl análisis DDD presenta\
+    \ escenarios a horizonte **2027-11-20**:\n\n| Escenario | Precio objetivo | Ancla\
+    \ descrita |\n|---|---:|---|\n| Bajista | USD 78 | Extremo bajo del rango de objetivos\
+    \ de analistas. |\n| Alcista | USD 115 | Extremo alto del rango de objetivos de\
+    \ analistas. |\n\nEstos valores no se derivan de proyecciones explícitas de ingresos,\
+    \ márgenes o flujos de caja. El propio análisis indica que la valoración no es\
+    \ validable con la evidencia disponible.\n\nAOIF reporta P/E de **7,6×**, EV/EBITDA\
+    \ de **14,89×** y FCF yield de **0%**, pero no proporciona fechas, fuentes, precio\
+    \ de referencia ni definiciones. No deben tratarse como múltiplos verificados\
+    \ ni compararse con otros períodos sin aclaraciones.\n\n### Metodología apropiada\
+    \ y datos necesarios\n\nUna valoración más rigurosa debería combinar:\n\n1. **Flujo\
+    \ de caja descontado**, con proyecciones explícitas de ingresos, márgenes, inversión,\
+    \ capital de trabajo y FCF, y supuestos de tasa de descuento y crecimiento terminal.\n\
+    2. **Valoración por múltiplos**, usando comparables pertinentes y datos sincronizados\
+    \ de precio, capitalización, deuda, caja y resultados.\n3. **Análisis por plataforma**,\
+    \ si se dispone de información financiera suficiente para Etsy y Depop por separado.\n\
+    \nLa sensibilidad debería centrarse en el crecimiento de GMS e ingresos, la monetización,\
+    \ la retención de compradores y vendedores, los márgenes, la conversión a FCF,\
+    \ el costo de adquisición y la tasa de descuento. Como esos insumos no están disponibles,\
+    \ no corresponde estimar un valor intrínseco ni un margen de seguridad. La clasificación\
+    \ de oportunidad del material es **«Research requerido»**; su score general es\
+    \ **55**, sin metodología aportada para interpretar el puntaje.\n\n## 9. Preguntas\
+    \ Abiertas y Agenda de Investigación\n\n1. ¿Cómo evolucionan compradores activos,\
+    \ vendedores activos, frecuencia de compra, retención y GMS?\n2. ¿Qué parte de\
+    \ los ingresos y del FCF corresponde a Etsy y a Depop, y cómo cambian esas contribuciones?\n\
+    3. ¿Qué explica la diferencia entre el FCF TTM reportado y el del FY 2025? ¿Qué\
+    \ factores explican la variación del ingreso neto?\n4. ¿Cuál es la tendencia comparable\
+    \ de ingresos y FCF? ¿Puede establecerse una serie histórica suficiente para calcular\
+    \ un CAGR de tres años?\n5. ¿Qué proporción de ingresos proviene de tarifas de\
+    \ transacción, publicidad, servicios a vendedores u otras fuentes? Los materiales\
+    \ no ofrecen el desglose.\n6. ¿Qué evidencia cuantitativa respalda la fortaleza\
+    \ de la marca, la posición de liderazgo y los efectos de red frente a competidores?\n\
+    7. ¿Es correcta la cobertura de intereses reportada en 0×? ¿Cuál es la estructura\
+    \ de deuda, caja, vencimientos e intereses?\n8. ¿Qué respaldan los valores de\
+    \ ROIC, margen operativo, crecimiento de ingresos y múltiplos: cuáles son sus\
+    \ fuentes, períodos y definiciones?\n9. ¿Qué muestran las divulgaciones sobre\
+    \ desempeño directivo, remuneración, propiedad de insiders y composición del board?\n\
+    10. ¿Qué supuestos operativos justifican los objetivos de analistas y qué distribución\
+    \ de resultados implican, más allá de sus extremos reportados?\n\n**Estado de\
+    \ la investigación:** pendiente de validación fundamental y de valoración; la\
+    \ evidencia aportada no permite una conclusión firme sobre la sostenibilidad del\
+    \ crecimiento, la calidad de la caja ni el valor intrínseco.\n\n---\n\n## Related\
+    \ Companies\n\n- **Same Sector**: [[ABNB|Airbnb, Inc.]], [[ANF|Abercrombie & Fitch\
+    \ Co.]], [[AVY|Avery Dennison Corporation]], [[BKNG|Booking Holdings Inc.]], [[CCL|Carnival\
+    \ Corporation Ltd.]], [[DECK|Deckers Outdoor Corporation]], [[EBAY|eBay Inc.]]\n\
+    - **Same Industry**: [[EBAY|eBay Inc.]]"
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": null, "field_sources": {"analyst_consensus":
     ["stockanalysis.com"], "beta_5y": ["stockanalysis.com"], "capex_history": ["stockanalysis.com"],
@@ -247,7 +440,7 @@ research_input_snapshot:
     ["stockanalysis.com"], "shares_outstanding": ["stockanalysis.com"], "short_pct_of_float":
     ["stockanalysis.com"], "short_ratio": ["stockanalysis.com"], "total_debt_history":
     ["stockanalysis.com"], "volume_avg": ["stockanalysis.com"]}, "observations": {},
-    "observed_at": "2026-11-20T17:36:46.653406+00:00", "period_end": "2026-09-30",
+    "observed_at": "2026-12-02T12:39:01.476152+00:00", "period_end": "2026-09-30",
     "sources_used": ["stockanalysis.com"]}'
   geography: ''
   insider_ownership: 0
@@ -267,7 +460,7 @@ research_input_snapshot:
     as well as from optional sel
   revenue: 3010000000.0
   revenue_growth: 10.76
-  roic: 30.78
+  roic: 22.31
   scenario_financial_evidence:
     source_observations:
       cash_and_investments_history:
@@ -408,102 +601,100 @@ research_input_snapshot:
         unit: null
     validated_metric_observations: {}
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    115.0, "low": 78.0, "mean": 98.48, "median": 98.48, "observed_at": "2026-11-20T14:36:50.279313-03:00",
-    "sources": [{"as_of_date": "2026-11-20", "name": "stockanalysis", "observed_at":
-    "2026-11-20T14:36:50.279313-03:00", "observed_date": "2026-11-20", "target_price":
+    115.0, "low": 78.0, "mean": 98.48, "median": 98.48, "observed_at": "2026-12-02T09:39:04.751178-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T09:39:04.751178-03:00", "observed_date": "2026-12-02", "target_price":
     98.48, "url": "https://stockanalysis.com/stocks/etsy/forecast/"}, {"as_of_date":
-    "2026-11-20", "name": "yfinance", "observed_at": "2026-11-20T14:36:50.279313-03:00",
-    "observed_date": "2026-11-20", "target_price": 98.48148, "url": "https://finance.yahoo.com/quote/ETSY/"}]},
-    "current_quote": {"as_of_date": "2026-10-30", "currency": "USD", "price": 88.95999908447266,
-    "sources": [{"as_of_date": "2026-10-30", "name": "yfinance", "url": "https://finance.yahoo.com/quote/ETSY/"}]}}'
+    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T09:39:04.751178-03:00",
+    "observed_date": "2026-12-02", "target_price": 98.48148, "url": "https://finance.yahoo.com/quote/ETSY/"}]},
+    "current_quote": {"as_of_date": "2026-12-01", "currency": "USD", "price": 81.7750015258789,
+    "sources": [{"as_of_date": "2026-12-01", "name": "yfinance", "url": "https://finance.yahoo.com/quote/ETSY/"}]}}'
   sector: Consumer Cyclical
   ticker: ETSY
 research_trigger:
-  discovery_snapshot_hash: 54b1ebf0b5752af972563f7b44eb494a5d60110b648a7d90ce0f34d246b2f374
+  discovery_snapshot_hash: 54625002ede4bc2f487d5a2f37ae82db47cfec5d2e9faf67429018bc03b45b00
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: 905548366daafb50e7bd8eb15ee1536b45e539fbb86ac356a223fc061070f052
+    sha256: 0f61597297960e9950f6e93edd1b1a8e738c0ea16553bd403b8ad3985bc2739c
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   trigger_type: monthly
-  triggered_at: '2026-11-20T14:37:18.845515-03:00'
+  triggered_at: '2026-12-02T09:39:26.175741-03:00'
 resumen_ejecutivo: ''
 risk_flags:
 - metric: current_ratio
-  observation: 1.36x al 2026-09-30; no está por debajo del umbral configurado de 0.5x.
+  observation: 1,36 al 2026-09-30; no cruza el umbral.
   source: https://stockanalysis.com/stocks/ETSY/statistics/
-  threshold: current_ratio_below 0.5
-- metric: interest_coverage
-  observation: La fuente reporta 0x al 2026-09-30, por debajo del umbral configurado
-    de 2.0x; debe verificarse, pues el paquete no aporta interés expense ni una explicación
-    del valor.
-  source: https://stockanalysis.com/stocks/ETSY/statistics/
-  threshold: interest_coverage_below 2.0
-- metric: net_debt_ebitda
-  observation: 1.51x calculado para el período terminado el 2026-09-30; no excede
-    el umbral configurado de 4.0x.
-  source: https://stockanalysis.com/stocks/ETSY/financials/
-  threshold: net_debt_ebitda_above 4.0
+  threshold: below 0.5
 - metric: dilution_yoy_pct
-  observation: 'No evaluable frente al umbral de 10%: falta el dato comparable del
-    período anterior.'
+  observation: No disponible; faltan acciones históricas comparables.
   source: https://stockanalysis.com/stocks/ETSY/statistics/
-  threshold: dilution_yoy_above_pct 10
+  threshold: above 10%
+- metric: interest_coverage
+  observation: La fuente reporta 0 al 2026-09-30; requiere validación porque el paquete
+    no aporta EBIT ni gasto por intereses para revisar el dato.
+  source: https://stockanalysis.com/stocks/ETSY/statistics/
+  threshold: below 2.0x
+- metric: negative_fcf_runway_months
+  observation: No aplica al FCF TTM reportado como positivo al 2026-09-30.
+  source: https://stockanalysis.com/stocks/ETSY/statistics/
+  threshold: below 12 months cuando FCF es negativo
+- metric: net_debt_ebitda
+  observation: No disponible por incompatibilidad no resuelta de moneda y escala de
+    los inputs.
+  source: https://stockanalysis.com/stocks/ETSY/financials/
+  threshold: above 4.0x
+- metric: share_count_cagr_3y_pct
+  observation: No disponible; faltan acciones históricas comparables.
+  source: https://stockanalysis.com/stocks/ETSY/statistics/
+  threshold: above 5%
 scenario_analysis:
-  as_of_date: '2026-11-20'
+  as_of_date: '2026-12-02'
   currency: USD
-  horizon_date: '2027-11-20'
+  horizon_date: '2027-12-02'
   scenarios:
   - falsifiers:
-    - Mejora sostenida y documentada de ingresos y FCF, junto con evidencia de retención
-      y fortaleza competitiva.
+    - Mejora reportada y sostenida de FCF y de la actividad del marketplace.
     id: BEAR
     key_assumptions:
-    - El objetivo bajo de analistas sigue siendo una referencia pertinente para el
-      horizonte indicado, aunque su horizonte propio no está especificado en el paquete.
-    - La evidencia disponible no demuestra una recuperación de FCF ni una ventaja
-      competitiva duradera.
-    rationale: 'Ancla observada: extremo bajo del rango de objetivos de analistas.
-      Es un resultado adverso plausible si la debilidad del FCF TTM continúa y el
-      mercado no observa recuperación operativa; el paquete no permite cuantificar
-      esos efectos.'
+    - La actividad o monetización del marketplace no mejora lo suficiente para revertir
+      la caída de FCF TTM reportada.
+    - La ancla representa el mínimo del rango de consenso observado, no una previsión
+      propia.
+    rationale: 'Ancla observada: extremo bajo del rango de consenso de analistas.
+      Es el resultado adverso plausible dentro de la evidencia de mercado disponible,
+      pero no constituye una valoración intrínseca.'
     sources:
-    - as_of_date: '2026-11-20'
-      name: stockanalysis
+    - as_of_date: '2026-12-02'
+      name: StockAnalysis, consenso de analistas
       url: https://stockanalysis.com/stocks/etsy/forecast/
-    - as_of_date: '2026-09-30'
-      name: StockAnalysis financials
-      url: https://stockanalysis.com/stocks/etsy/financials/
-    target_price: 78.0
+    target_price: 78
   - falsifiers:
-    - Deterioro persistente de ingresos o FCF, o evidencia de erosión competitiva
-      que impida sostener la generación de caja.
+    - Persistencia de la contracción del FCF o deterioro de los indicadores operativos
+      reportados.
     id: BULL
     key_assumptions:
-    - El objetivo alto de analistas sigue siendo una referencia pertinente para el
-      horizonte indicado, aunque su horizonte propio no está especificado en el paquete.
-    - La generación de FCF TTM positivo se mantiene y la trayectoria operativa mejora.
-    rationale: 'Ancla observada: extremo alto del rango de objetivos de analistas.
-      Es un resultado favorable plausible si el mercado reconoce una mejora operativa
-      y la capacidad de generar caja; los datos del paquete no prueban que esos supuestos
-      vayan a materializarse.'
+    - La ancla superior del consenso resulta alcanzable si las condiciones de negocio
+      respaldan una mejora frente al FCF TTM reportado.
+    - El paquete no aporta objetivos operativos que validen independientemente esa
+      mejora.
+    rationale: 'Ancla observada: extremo alto del rango de consenso de analistas.
+      Es el mejor resultado plausible representado por esa ancla, no una valoración
+      intrínseca ni un resultado garantizado.'
     sources:
-    - as_of_date: '2026-11-20'
-      name: stockanalysis
+    - as_of_date: '2026-12-02'
+      name: StockAnalysis, consenso de analistas
       url: https://stockanalysis.com/stocks/etsy/forecast/
-    - as_of_date: '2026-09-30'
-      name: StockAnalysis financials
-      url: https://stockanalysis.com/stocks/etsy/financials/
-    target_price: 115.0
+    target_price: 115
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 55
+score_general: 54
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-11-20T14:36:50.279313-03:00'
+  calculado_at: '2026-12-02T09:39:04.751178-03:00'
   fuentes:
     stockanalysis: 98.48
     yfinance: 98.48148
@@ -511,25 +702,24 @@ target_consensus:
   n_fuentes: 2
   promedio: 98.48
   source_references:
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-11-20T14:36:50.279313-03:00'
-    observed_date: '2026-11-20'
+    observed_at: '2026-12-02T09:39:04.751178-03:00'
+    observed_date: '2026-12-02'
     target_price: 98.48
     url: https://stockanalysis.com/stocks/etsy/forecast/
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: yfinance
-    observed_at: '2026-11-20T14:36:50.279313-03:00'
-    observed_date: '2026-11-20'
+    observed_at: '2026-12-02T09:39:04.751178-03:00'
+    observed_date: '2026-12-02'
     target_price: 98.48148
     url: https://finance.yahoo.com/quote/ETSY/
   target_high: 115.0
   target_low: 78.0
-tesis_inversion: Etsy opera mercados en línea de dos lados, incluidos Etsy y Depop.
-  El caso favorable depende de que esos mercados sostengan ingresos y generación de
-  caja; los datos aportados muestran FCF TTM positivo, pero crecimiento de FCF TTM
-  negativo y no permiten evaluar penetración, reinversión ni retornos sobre capital
-  con profundidad. La tesis queda condicionada a verificar la trayectoria operativa
-  y las ventajas competitivas.
+tesis_inversion: Etsy opera marketplaces de dos lados y genera ingresos mediante transacciones,
+  publicidad, procesamiento de pagos y tarifas de publicación; Depop añade un marketplace
+  de reventa de moda. La evidencia disponible muestra margen bruto TTM elevado, pero
+  FCF TTM inferior al FY 2025 y no permite verificar crecimiento de ingresos a tres
+  años ni dilución.
 ticker: ETSY
 version: '3.0'

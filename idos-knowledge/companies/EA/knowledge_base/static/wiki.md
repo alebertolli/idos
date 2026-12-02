@@ -1,163 +1,143 @@
 ## 1. Visión General de la Compañía
 
-**Electronic Arts Inc. (EA)** desarrolla, publica y distribuye videojuegos y servicios para consolas, PC y dispositivos móviles. Su cadena de valor abarca la creación o adquisición de propiedad intelectual, el desarrollo y producción de juegos, su publicación y comercialización, y la distribución de contenido y servicios.
+**Electronic Arts Inc. (EA)** desarrolla, publica y distribuye videojuegos para consolas, PC y dispositivos móviles. Su cadena de valor incluye la creación o adquisición de propiedad intelectual, el desarrollo y marketing de juegos, y la gestión de comunidades y servicios asociados.
 
-La cartera descrita en la investigación incluye experiencias de fútbol bajo **EA SPORTS FC**, además de **EA SPORTS Madden NFL** y **EA SPORTS College Football**. El negocio combina ventas de juegos con contenido adicional y servicios, incluidos mecanismos de monetización dentro del juego.
+La información disponible destaca franquicias deportivas como **EA SPORTS College Football** y **EA SPORTS Madden NFL**, además de **The Sims**. El modelo combina ventas de lanzamientos con contenidos adicionales y servicios recurrentes. Los contextos no especifican la distribución geográfica de ingresos ni la composición detallada por plataformas o segmentos.
 
-- **Sector:** videojuegos y entretenimiento interactivo.
-- **Clientes:** jugadores de consolas y PC, y jugadores móviles.
-- **Geografía:** la información aportada no especifica el desglose geográfico de ingresos u operaciones.
-- **Compañía del mismo sector indicada en la wiki:** [[AMX]]. No se aportó evidencia para comparar directamente sus negocios.
+EA opera en el sector de videojuegos y entretenimiento interactivo, donde compite por el tiempo y el gasto de los jugadores con empresas de videojuegos y plataformas de distribución y medios. Entre las compañías proporcionadas en la misma industria o sector figuran [[GOOGL]], [[ROKU]] y [[SPOT]]; su inclusión no implica que tengan modelos de negocio idénticos ni que sean competidores directos en todos los segmentos.
+
+**Base de evidencia:** análisis AOIF y DDD proporcionados; no se incluyeron enlaces ni referencias primarias.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-### Fuentes de ingresos
+### Fuentes de ingresos y drivers
 
-| Driver | Descripción |
-|---|---|
-| Ventas y lanzamientos de juegos | Ingresos asociados con la publicación y venta de títulos para consolas, PC y móviles. |
-| Reservas, compras dentro del juego y contenido adicional | Monetización posterior al lanzamiento y servicios vinculados a los juegos. |
-| Franquicias deportivas | EA SPORTS FC, Madden NFL y College Football son ejemplos de propiedades mencionadas en la investigación. |
+- **Lanzamientos de juegos:** ventas asociadas a nuevos títulos y entregas de franquicias existentes.
+- **Servicios y monetización recurrente:** contenidos adicionales y servicios vinculados a juegos y comunidades activas.
+- **Franquicias deportivas:** el reconocimiento de marca, las comunidades de jugadores y los derechos o licencias deportivos pueden contribuir a la demanda y a la continuidad de ingresos.
+- **Juegos para móviles:** el modelo también abarca usuarios móviles, aunque no se aportan datos sobre su contribución a ingresos.
 
-El modelo combina ingresos ligados a lanzamientos con servicios y contenido que pueden generar monetización posterior. La investigación plantea que esta combinación podría favorecer la recurrencia y los costes de cambio, pero no aporta métricas de retención, frecuencia de compra o proporción de ingresos recurrentes que permitan confirmar esos efectos.
+La evidencia no cuantifica reservas, usuarios activos, retención, gasto por jugador ni ingresos recurrentes por franquicia. Por tanto, el peso relativo de cada driver no puede establecerse con precisión.
 
-### Posición competitiva y moat
+### Moat y posición competitiva
 
-La evaluación AOIF describe a EA como un **líder competitivo**, con un **moat estrecho**. Las fuentes potenciales de ventaja identificadas son las franquicias conocidas, las comunidades de jugadores, los derechos y licencias deportivos y las capacidades de desarrollo y publicación.
+AOIF describe una ventaja competitiva basada en el reconocimiento de franquicias, comunidades de jugadores, derechos y licencias deportivas, y experiencia en el desarrollo de juegos. La posición competitiva se calificó como **líder**, pero la amplitud del moat como **estrecha**. Esta valoración es provisional: no se aportan métricas comparativas de cuota de mercado, retención, rentabilidad por franquicia ni costos de cambio.
 
-La industria es competitiva y depende de éxitos creativos, ciclos de lanzamiento y cambios en plataformas. Por ello, la posición de EA no elimina el riesgo de que una franquicia pierda relevancia o de que un lanzamiento tenga un desempeño inferior a lo esperado.
+La industria presenta competencia intensa, costos de desarrollo relevantes y preferencias de los jugadores que pueden cambiar rápidamente. La ventaja de la propiedad intelectual y los servicios en vivo depende de mantener la relevancia de los títulos y ejecutar lanzamientos satisfactorios.
 
 ## 3. Perfil Financiero
 
-Las métricas siguientes proceden de los inputs de investigación. No se aportan definiciones, periodos de cálculo o series históricas para todas ellas; deben considerarse observaciones puntuales, no evidencia de una tendencia prolongada.
+Las métricas siguientes proceden de los análisis aportados. No todas incluyen período, definición o fuente verificable; deben tratarse como referencias pendientes de reconciliación.
 
-| Métrica | Valor informado | Fecha o contexto | Nota |
+| Métrica | Dato disponible | Período / definición | Observación |
 |---|---:|---|---|
-| Crecimiento de ingresos | 4,98% | Periodo no especificado | AOIF lo caracteriza como crecimiento positivo moderado. |
-| Margen operativo | 17,91% | Periodo no especificado | Observación puntual; no se suministra serie histórica. |
-| ROIC | 17,38% | Periodo no especificado | Observación puntual; la metodología no está detallada. |
-| FCF TTM | USD 2.060 millones | Periodo terminado el 2026-06-30 | Dato informado por StockAnalysis según DDD; no se aporta desglose ni enlace. |
-| FCF yield | 0% | AOIF | No se explica su método de cálculo; debe reconciliarse con el FCF TTM informado antes de usarlo en valoración. |
-| P/E | 48,96 | Fecha/base no especificadas | Múltiplo informado por AOIF. |
-| EV/EBITDA | 30,37 | Fecha/base no especificadas | Múltiplo informado por AOIF. |
+| Crecimiento de ingresos | 4,98% | No especificado | Indicador aportado por AOIF; no se conoce el período ni la base de comparación. |
+| Margen operativo | 17,91% | No especificado | Definición y período no especificados. |
+| ROIC | 17,38% | No especificado | No se aportan metodología ni serie histórica. |
+| FCF | USD 2.060 millones | TTM terminado el 2026-06-30 | Dato recogido por DDD; selección del período atribuida a la fuente de análisis, sin enlace primario aportado. |
+| Conversión a FCF | No calculable | — | AOIF señala que faltan cifras comparables de flujo operativo e inversión de capital para calcularla. |
+| P/E | 48,96 | Período no especificado | Múltiplo aportado por AOIF; no se indica fecha de cotización ni definición. |
+| EV/EBITDA | 30,37 | Período no especificado | Múltiplo aportado por AOIF; no se indica fecha ni definición. |
+| FCF yield | 0 | Período y metodología no especificados | No debe interpretarse como rendimiento confirmado sin aclarar fórmula y datos de entrada. |
 
-**Tendencia y conversión de caja:** AOIF califica la tendencia como estable y menciona indicadores de crecimiento y rentabilidad positivos. No se aportan cifras de flujo de caja operativo, beneficio neto ni conversión de beneficios a FCF para calcular la conversión de caja. DDD señala el FCF TTM indicado arriba, pero advierte que una sola observación no basta para establecer una tendencia.
-
-**Estructura de capital:** no se proporcionan datos de deuda, efectivo, acciones diluidas, vencimientos o valor de empresa. Por tanto, no es posible caracterizar la estructura de capital ni evaluar apalancamiento con la evidencia disponible.
+DDD registra una cotización de **USD 209,70 el 2026-08-04**, anterior a la fecha de observación del consenso de objetivos, **2026-12-02**. Por ello, no es una cotización contemporánea al consenso citado. DDD considera adecuada la salud financiera, pero la información entregada no permite reconstruir deuda, caja, vencimientos, liquidez ni una serie financiera comparable.
 
 ## 4. Management y Gobierno Corporativo
 
-La evaluación AOIF asigna calidad **buena** al management, alineamiento de insiders **moderado** y asignación de capital **neutral**. La continuidad de franquicias y servicios se considera compatible con capacidad de ejecución, pero la investigación no aporta información concreta sobre decisiones de capital o resultados frente a objetivos.
+AOIF califica provisionalmente la calidad del management como **buena**, el alineamiento de insiders como **moderado** y la asignación de capital como **neutral**. La propia evaluación advierte que no se aportaron datos suficientes sobre remuneración, propiedad accionarial de insiders, recompras, adquisiciones ni desempeño histórico del equipo directivo.
 
-No se suministran datos verificables sobre:
-
-- Equipo directivo y trayectoria individual.
-- Compensación y métricas de incentivos.
-- Propiedad accionaria de insiders o transacciones recientes.
-- Composición, independencia o experiencia del consejo de administración.
-
-Estas valoraciones son, por tanto, provisionales y no permiten una evaluación completa de gobierno corporativo.
+No hay información disponible sobre la composición del consejo, independencia de sus miembros, comités, políticas de sucesión o gobierno de riesgos. Estas calificaciones no equivalen a una evaluación documentada de gobierno corporativo.
 
 ## 5. Tesis de Inversión
 
-**Tesis:** EA podría ser un negocio de calidad razonable si conserva la relevancia de sus franquicias y mantiene la monetización de servicios y contenido posterior al lanzamiento. La evidencia disponible respalda una oportunidad de tipo **quality at fair price**, no una conclusión firme de compounder: faltan datos suficientes sobre durabilidad, crecimiento a largo plazo y retornos acumulados del capital.
+### Caso alcista
 
-### Elementos favorables observados
+- EA posee franquicias reconocidas y una presencia descrita como líder en su mercado. La combinación de propiedad intelectual, comunidades y servicios recurrentes **podría** apoyar la continuidad de ingresos y la monetización entre lanzamientos.
+- Los juegos deportivos y *The Sims* ofrecen una base de franquicias con potencial para generar nuevos lanzamientos, contenidos adicionales y actividad continua. La evidencia aportada no cuantifica cuánto aporta cada franquicia.
+- Los datos suministrados por AOIF —crecimiento de ingresos de 4,98%, margen operativo de 17,91% y ROIC de 17,38%— apuntan a una actividad rentable, aunque la falta de período y fuente impide confirmar la tendencia.
+- DDD reporta FCF de USD 2.060 millones TTM al 2026-06-30. Si se confirma con estados financieros comparables, podría respaldar la capacidad de generación de caja.
+- La clasificación de DDD es **calidad a precio aproximadamente razonable** (*quality at fair price*), no una conclusión de infravaloración demostrada. Su tesis es que el mercado podría subestimar la capacidad de las franquicias deportivas y los servicios recurrentes para sostener la actividad, pero el error de valoración se considera **incierto**.
 
-- El negocio combina ventas de juegos con reservas, compras dentro del juego y contenido adicional.
-- La investigación identifica franquicias reconocidas, comunidades de jugadores, licencias deportivas y capacidades de desarrollo como fuentes potenciales de ventaja.
-- AOIF informa crecimiento de ingresos de 4,98%, margen operativo de 17,91% y ROIC de 17,38%; son datos favorables, aunque sus periodos y metodología no están detallados.
-- DDD informa FCF TTM de USD 2.060 millones para el periodo terminado el 2026-06-30. Es una observación puntual y no demuestra por sí sola una generación de caja sostenida.
-- La continuidad de servicios y franquicias podría reducir la dependencia de ventas iniciales de juegos, pero no se aportan métricas que confirmen la magnitud de este efecto.
+**Síntesis:** EA presenta una tesis de calidad potencial respaldada por franquicias reconocidas y monetización recurrente. La durabilidad del moat y la valoración no quedan demostradas con la información disponible.
 
-### Evidencia de mercado disponible
-
-DDD informa que, al **2026-11-20**, el consenso de analistas observado tenía un objetivo medio y mediano de **USD 205,63**, con un rango de **USD 168 a USD 210**. El análisis lo considera insuficiente para determinar que exista un error de valoración aprovechable.
-
-Los escenarios suministrados para el horizonte **2027-11-20** son objetivos de analistas utilizados como anclas, no valoraciones intrínsecas independientes:
-
-| Escenario | Objetivo por acción | Base descrita |
-|---|---:|---|
-| Adverso | USD 168 | Límite inferior del rango de objetivos observado. |
-| Favorable | USD 210 | Límite superior del rango de objetivos observado. |
-
-No se proporcionó un precio de acción al 2026-11-20 con el cual comparar estos objetivos.
+**Evidencia:** análisis AOIF y DDD proporcionados. No se incluyeron enlaces a estados financieros, presentaciones corporativas u otras fuentes primarias.
 
 ## 6. Riesgos y Contra-Tesis
 
 ### Riesgos principales
 
-| Riesgo | Impacto / probabilidad indicados | Posible consecuencia |
-|---|---|---|
-| Pérdida de relevancia o menor monetización de una franquicia principal | Alto / media | Menores ventas, actividad o ingresos de servicios asociados. |
-| Retrasos, recepción débil o calidad insuficiente de lanzamientos | Alto / media | Volatilidad en resultados y postergación de ingresos esperados. |
-| Menor retención o monetización de servicios en vivo | Alto / media | Reducción de la recurrencia que podría respaldar el modelo de negocio. |
-| Competencia, cambios de plataforma y dependencia de éxitos creativos | Riesgo sectorial identificado; probabilidad no cuantificada | Debilitamiento de la posición competitiva o del rendimiento de los títulos. |
-| Valoración exigente | AOIF informa P/E de 48,96 y EV/EBITDA de 30,37; bases no especificadas | Menor margen de seguridad si el crecimiento o la rentabilidad no cumplen las expectativas. |
+| Riesgo | Impacto estimado | Probabilidad estimada | Posible efecto |
+|---|---|---|---|
+| Retraso, mala recepción o bajo rendimiento comercial de un lanzamiento relevante | Alto | Media | Menores ventas, reservas o actividad de jugadores. |
+| Pérdida de relevancia de franquicias principales | Alto | Media | Debilitamiento de la demanda, la retención y la monetización. |
+| Caída de actividad, retención o gasto en servicios en vivo | Alto | Media | Menores ingresos recurrentes y menor participación de jugadores. |
+| Dependencia de plataformas, licencias y canales de distribución de terceros | Medio | Media | Cambios en condiciones comerciales o de distribución que afecten márgenes y acceso a usuarios. |
+| Cambios rápidos en preferencias y competencia intensa | No cuantificado | No especificada | Mayor dificultad para sostener la base de jugadores y recuperar costos de desarrollo. |
+
+Los primeros tres riesgos aparecen en las evaluaciones DDD y AOIF; la dependencia de terceros se identifica en DDD. Las probabilidades e impactos son valoraciones cualitativas de esos análisis, no estimaciones derivadas de una serie estadística.
 
 ### Contra-tesis
 
-La tesis podría fallar si el valor de las franquicias y servicios no se traduce en monetización sostenida, o si los ciclos de lanzamiento producen resultados volátiles que no compensen las expectativas implícitas en los múltiplos informados. La investigación no incluye estimaciones independientes de crecimiento, márgenes futuros o valor intrínseco que permitan cuantificar ese riesgo.
+La actividad podría ser menos recurrente o duradera de lo que sugiere la tesis favorable. Los servicios y franquicias requieren mantener la atención de los jugadores, y el atractivo histórico de una propiedad intelectual no garantiza resultados futuros. Además, los múltiplos comunicados por AOIF —P/E de 48,96 y EV/EBITDA de 30,37, sin período ni definición— se describen como elevados y podrían implicar expectativas exigentes.
 
-### Triggers de falsación y seguimiento
+### Triggers de falsación
 
-- Deterioro sostenido de reservas, ingresos de servicios en vivo, actividad, retención o monetización por franquicia.
-- Lanzamientos retrasados o con recepción y desempeño comercial débiles.
-- Evidencia de que las franquicias principales pierden relevancia o de que el contenido adicional no sostiene la participación de jugadores.
-- Resultados que no confirmen crecimiento y monetización sostenidos de las principales franquicias y servicios.
+- Resultados que muestren deterioro sostenido de ingresos, reservas o monetización de servicios.
+- Caídas persistentes de actividad, retención o gasto en las franquicias principales.
+- Lanzamientos importantes con retrasos o resultados comerciales débiles que revelen una pérdida de relevancia difícil de revertir.
+- Evidencia de que la generación de FCF reportada no se mantiene al reconciliarla con estados financieros comparables.
 
-No se aportaron umbrales cuantitativos para estos triggers; deben definirse al actualizar la investigación.
+No se aportan datos que confirmen que alguno de estos triggers ya se haya materializado.
 
 ## 7. Catalizadores y Timeline
 
-No se identifican eventos concretos con fechas confirmadas en los inputs. Los catalizadores son condicionales y tienen horizontes estimados, no calendarios verificables.
+Las fechas indicadas a continuación proceden del horizonte general de escenarios de DDD. No se proporcionaron fechas específicas de resultados ni de lanzamientos.
 
-| Catalizador | Horizonte indicado | Impacto potencial | Probabilidad / confianza |
-|---|---|---|---|
-| Resultados que confirmen crecimiento sostenido y monetización de servicios y franquicias principales | Medio plazo | Medio | 45%; confianza baja |
-| Lanzamientos futuros con recepción comercial y crítica favorable que amplíen la base de jugadores o fortalezcan la actividad de las franquicias | Medio plazo | Alto | 40%; confianza baja |
+| Catalizador | Horizonte indicado | Probabilidad | Impacto | Confianza | Estado / limitaciones |
+|---|---|---:|---|---|---|
+| Resultados que confirmen crecimiento sostenido y monetización de servicios y franquicias principales | Medio; horizonte de escenario hasta 2027-12-02 | 45% | Medio | Baja | Vigente según DDD. No se aportan métricas operativas suficientes. |
+| Lanzamientos con recepción comercial y crítica favorable que amplíen la base de jugadores o fortalezcan franquicias | Medio; horizonte de escenario hasta 2027-12-02 | 40% | Alto | Baja | Vigente según DDD. No se especifican títulos, fechas ni resultados. |
 
-La investigación no aporta fechas de lanzamientos, reportes de resultados ni otros hitos específicos para incorporar a un calendario.
+Las probabilidades son estimaciones de DDD, no probabilidades implícitas de mercado ni resultados observados.
 
 ## 8. Marco de Valoración
 
-La valoración independiente **no es estimable con la información disponible**. AOIF clasifica el margen de seguridad como insuficiente y no aporta precio vigente, flujo de caja libre verificable para una proyección, ni hipótesis completas para calcular valor intrínseco.
+### Datos y referencias disponibles
 
-### Enfoques apropiados para una actualización
+- DDD clasifica EA como **justa** en valoración y en la categoría **quality at fair price**.
+- DDD registra una cotización de USD 209,70 al 2026-08-04, mientras que el consenso de objetivos se observó el 2026-12-02. La cotización citada es histórica respecto de esa observación y no debe tratarse como precio contemporáneo al consenso.
+- AOIF informa P/E de 48,96 y EV/EBITDA de 30,37, pero no especifica fecha, período ni definiciones. AOIF considera insuficiente el margen de seguridad y declara que no puede estimar de forma fiable el valor intrínseco.
+- Los valores siguientes son anclas tomadas por DDD del rango de objetivos observado; **no son una valoración independiente ni precios garantizados**.
 
-1. **Flujo de caja descontado:** proyectar ingresos y márgenes por ventas de juegos y servicios; estimar inversión, impuestos, conversión a caja y tasa de descuento.
-2. **Valoración relativa:** contrastar P/E y EV/EBITDA con su propia historia y con comparables pertinentes, verificando primero fecha, periodo, deuda neta y metodología.
-3. **Escenarios por franquicia y calendario de lanzamientos:** modelar separadamente el desempeño de lanzamientos, servicios posteriores y posibles retrasos.
+| Escenario | Ancla de precio | Interpretación |
+|---|---:|---|
+| Bajista | USD 168 | Límite bajo del rango de objetivos observado; supuesto de referencia, no valor intrínseco estimado. |
+| Alcista | USD 210 | Límite alto del rango de objetivos observado; supuesto de referencia, no valor intrínseco estimado. |
 
-### Supuestos y datos pendientes
+### Metodología y supuestos a validar
 
-- Precio de la acción y número de acciones diluidas.
-- Deuda, efectivo y valor de empresa.
-- Serie histórica y proyecciones de ingresos, márgenes y FCF.
-- Conversión de beneficios a caja y gastos de inversión.
-- Tasas de descuento y crecimiento terminal.
-- Reconciliación del FCF TTM de USD 2.060 millones con el FCF yield de 0% informado por AOIF.
-- Base temporal y fuente de los múltiplos P/E 48,96 y EV/EBITDA 30,37.
+Para una evaluación más sólida conviene contrastar múltiplos con una valoración basada en flujos de caja, utilizando FCF normalizado por franquicia, costos de desarrollo, inversión en capital y necesidades operativas. También sería necesario evaluar por separado lanzamientos, servicios recurrentes y actividades móviles, evitando asumir que el crecimiento histórico se mantiene automáticamente.
 
-Los objetivos de USD 168 y USD 210 corresponden a los extremos del rango de objetivos de analistas citado en DDD para el análisis de escenarios; no deben interpretarse como estimaciones independientes de valor intrínseco.
+No hay información suficiente para producir sensibilidad cuantitativa fiable. Las variables críticas serían el crecimiento de reservas e ingresos, la retención y monetización de jugadores, la duración de las franquicias, los márgenes, la conversión a FCF y la tasa de descuento.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cuál era la cotización de EA al 2026-11-20 y cómo había evolucionado desde el cierre del 2026-08-04 mencionado como referencia pendiente en DDD?
-2. ¿Cuáles eran los múltiplos vigentes, el valor de empresa, el precio/FCF y las hipótesis implícitas de crecimiento y margen al 2026-11-20?
-3. ¿Qué periodos y metodologías corresponden al crecimiento de ingresos de 4,98%, al margen operativo de 17,91%, al ROIC de 17,38% y a los múltiplos informados por AOIF?
-4. ¿Cómo se reconcilian el FCF TTM de USD 2.060 millones terminado el 2026-06-30 y el FCF yield de 0% informado por AOIF?
-5. ¿Qué proporción de ingresos y FCF corresponde a ventas de juegos, contenido adicional y servicios, y cómo han evolucionado retención y monetización por franquicia?
-6. ¿Qué calendario de lanzamientos está confirmado y qué evidencia existe sobre recepción, reservas y desempeño comercial de los próximos títulos?
-7. ¿Cuál es el nivel de deuda, efectivo, acciones diluidas y necesidades de capital?
-8. ¿Qué evidencia detallada respalda las evaluaciones de management, asignación de capital, incentivos e insider ownership?
-9. ¿Qué métricas ESG y qué información sobre la cadena de suministro, proveedores y riesgos laborales o ambientales están disponibles?
-10. ¿Qué comparables son adecuados para evaluar la valoración y la posición competitiva de EA? La wiki menciona [[AMX]] como compañía del mismo sector, pero los inputs no establecen que sea un comparable directo.
+1. ¿Cuál era la cotización de EA en una fecha contemporánea al consenso de objetivos observado el 2026-12-02?
+2. ¿Cuáles son los ingresos, reservas, usuarios activos, retención, gasto por jugador e ingresos recurrentes de cada franquicia?
+3. ¿Qué proporción de los ingresos procede de lanzamientos, servicios en vivo, contenidos adicionales y juegos móviles?
+4. ¿Se pueden validar y normalizar el crecimiento de ingresos, el margen operativo y el ROIC de AOIF con períodos y definiciones comparables?
+5. ¿El FCF TTM de USD 2.060 millones al 2026-06-30 se reconcilia con los estados financieros? ¿Cuáles son el flujo operativo, el gasto de capital y la conversión a FCF?
+6. ¿Cuál es la estructura de capital de EA, incluidos deuda, caja, vencimientos y necesidades de liquidez?
+7. ¿Qué datos respaldan los múltiplos P/E de 48,96 y EV/EBITDA de 30,37, y qué precio y período se utilizaron?
+8. ¿Qué evidencia cuantitativa apoya la posición competitiva de líder y el moat estrecho descritos por AOIF?
+9. ¿Qué títulos y eventos concretos sostienen los catalizadores de lanzamientos y resultados, y cuáles son sus fechas esperadas?
+10. ¿Cómo se relacionan la remuneración, la propiedad de insiders y las decisiones de asignación de capital con los resultados para accionistas?
+11. ¿Qué información hay sobre composición e independencia del consejo, privacidad, moderación de contenidos, condiciones laborales, emisiones y otros riesgos ESG?
 
-**Estado de la tesis:** activa según DDD, sin flags de integridad reportados. La conclusión de error de valoración es **incierta** y la opinión de valoración suministrada es **justa**, condicionada por la falta de datos de precio y de una valoración independiente.
+**Agenda prioritaria:** obtener estados financieros y métricas operativas comparables; reconciliar la fecha de cotización con los objetivos de consenso; y comprobar, por franquicia, la retención y monetización que sustentan la tesis de recurrencia.
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[AMX|América Móvil, S.A.B. de C.V.]]
+- **Same Sector**: [[AMX|América Móvil, S.A.B. de C.V.]], [[GOOGL|Alphabet Inc.]], [[JOYY|JOYY Inc.]], [[PSO|Pearson plc]], [[ROKU|Roku, Inc.]], [[SPOT|Spotify Technology S.A.]], [[TEO|Telecom Argentina S.A.]], [[VOD|Vodafone Group Public Limited Company]], [[VZ|Verizon Communications Inc.]]

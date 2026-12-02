@@ -1,188 +1,228 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - La combinación de soluciones especializadas y servicios para varios sectores podría
-    favorecer costes de cambio y resiliencia, pero no hay datos directos de retención
-    o cuota de mercado.
-  - La diferencia entre cotización y objetivos de analistas no prueba una infravaloración,
-    porque los objetivos no son valoraciones independientes.
-  - El perfil parece compatible con calidad empresarial, aunque la evidencia presentada
-    no valida completamente la durabilidad del moat.
-  - Los catalizadores, riesgos y probabilidades asignadas son estimaciones analíticas,
-    no hechos observados ni probabilidades calibradas.
-  - 'Campo fcf: valor reportado USD 1.870 millones; fuente seleccionada stockanalysis.com;
-    periodo TTM con fecha de periodo 2026-09-30. La unidad original es provider_financial_currency
-    y la moneda general declarada en la evidencia financiera es USD.'
-  - 'Campo operating_margin_pct: valor reportado 19,217 puntos porcentuales; fuente
-    seleccionada yfinance; fecha de periodo 2026-09-30; periodo no especificado por
-    el proveedor.'
-  - 'Campo revenue_growth_pct: valor reportado 12,7 puntos porcentuales; fuente seleccionada
-    yfinance; fecha de periodo 2026-09-30; periodo no especificado por el proveedor.'
-  - 'Campo current_quote: USD 303,005; fuente yfinance; fecha de cotización 2026-10-30.'
-  - 'Campo analyst_target_consensus: media y mediana observadas de USD 342,95, con
-    mínimo USD 310 y máximo USD 385; fuentes stockanalysis y yfinance; fecha de observación
-    2026-11-20.'
+  - La combinación de soluciones y servicio técnico podría favorecer recurrencia y
+    costes de cambio; no se verifica su magnitud.
+  - La cotización disponible está por debajo de la media del consenso de objetivos
+    observado, pero la comparación es temporalmente imperfecta y no demuestra infravaloración.
+  - Los resultados financieros aislados no bastan para establecer tendencias de crecimiento,
+    márgenes o fortaleza del balance.
   preguntas_abiertas:
-  - ¿Cuál es la composición orgánica del crecimiento por volumen, precio, adquisiciones
-    y divisas, y cuál es su evolución interanual?
-  - ¿Qué valoración implican los múltiplos actuales y qué supuestos de crecimiento
-    y márgenes los sostienen?
-  - ¿Cuáles son la deuda neta, los vencimientos, la liquidez disponible y la cobertura
-    de intereses?
-  - ¿Qué evidencias de retención, costes de cambio, cuota de mercado y rendimiento
-    por segmento confirman la durabilidad del moat?
-  - ¿Cómo se asignó el capital entre adquisiciones, inversión, recompras y dividendos,
-    y cuál ha sido el retorno de esas decisiones?
-  - ¿Qué incidentes regulatorios, ambientales, de seguridad de producto o de cadena
-    de suministro son materiales, y qué controles existen?
-  - ¿Cuál es el periodo exacto al que corresponden el crecimiento de ingresos y el
-    margen operativo reportados por yfinance?
-catalizadores_previos: &id001 []
-clasificacion_oportunidad:
-  categoria: quality_at_fair_price
-  categorias_descartadas: 'Compounder: la calidad y duración del moat son plausibles,
-    pero no están suficientemente documentadas aquí para afirmar un compounder excepcional.
-    Compounder castigado: no hay evidencia de una caída temporal del negocio o de
-    una discrepancia de valoración demostrada. Turnaround: no se aporta evidencia
-    de declive operativo ni de un plan de recuperación. Deep Value: no hay múltiplos
-    ni datos de activos que sustenten infravaloración profunda. Cíclica: la exposición
-    a clientes industriales podría transmitir ciclos, pero no acredita que el negocio
-    sea intrínsecamente cíclico. Special Situation: no se describen spin-off, fusión
-    o reestructuración. Distressed: no se aportan señales de insolvencia. Hype: no
-    hay evidencia de valoración puramente especulativa ni de ausencia de ganancias.
-    Value Trap: tampoco hay evidencia de destrucción estructural de valor.'
-  justificacion: Ecolab presenta un perfil de negocio que, por la descripción disponible,
-    combina soluciones de agua, higiene y prevención de infecciones con servicios
-    para clientes de distintos sectores. Esto es compatible con una empresa de calidad,
-    pero la información aportada no basta para validar con profundidad la durabilidad
-    del moat ni para demostrar que la acción esté barata. La cotización observada
-    está por debajo del objetivo medio de analistas, aunque esos objetivos no constituyen
-    una valoración independiente. Por ello, la clasificación más prudente es calidad
-    a precio razonable, no compounder castigado.
-comparativa_catalizadores:
-- delta_pct: 45
-  descripcion: Confirmación de crecimiento rentable y generación de caja mediante
-    resultados futuros con desglose operativo.
-  estado: nuevo
-  nota_comparacion: No se proporcionaron catalizadores históricos; se incorpora como
-    catalizador nuevo. La probabilidad es una estimación analítica con confianza baja.
-  probabilidad_actual: 45
-  probabilidad_anterior: 0
-- delta_pct: 35
-  descripcion: Revisión de expectativas a la baja si resultados o guía muestran desaceleración
-    o presión de márgenes.
-  estado: nuevo
-  nota_comparacion: No se proporcionaron catalizadores históricos; se incorpora como
-    riesgo-catalizador nuevo. La probabilidad es una estimación analítica con confianza
-    baja.
-  probabilidad_actual: 35
-  probabilidad_anterior: 0
-dominio_business_quality:
-  analisis: La descripción disponible cubre agua, higiene, prevención de infecciones
-    y servicios para múltiples industrias, lo que sugiere una propuesta especializada
-    y diversificada. Puede haber costes de cambio asociados a procesos críticos y
-    a la integración de productos y servicios, pero esto es una inferencia, no una
-    verificación de retención, cuota de mercado o ventaja de costes. Faltan datos
-    de concentración de clientes, recurrencia, márgenes por segmento y competencia.
-  rating: buena
-dominio_catalizadores:
+  - ¿Cuál era la cotización de ECL al 2026-12-02 y cuáles son los múltiplos comparables
+    y actuales?
+  - ¿Qué período cubren exactamente las observaciones de crecimiento de ingresos y
+    margen operativo de yfinance?
+  - ¿Cuál es el crecimiento orgánico separado de precio, adquisiciones y divisas,
+    y cómo evoluciona por segmento?
+  - ¿Cómo evolucionan flujo de caja libre, conversión de caja, deuda, vencimientos,
+    liquidez y cobertura de intereses?
+  - ¿Qué evidencia primaria reciente confirma o refuta la evolución de márgenes, guía
+    y objetivos de la dirección?
+  - ¿Qué concentración existe en clientes, proveedores, materias primas y geografías,
+    y qué métricas verificables hay sobre riesgos ESG y cadena de suministro?
+  - ¿Cuál ha sido el retorno de la asignación de capital y qué incentivos vinculan
+    la dirección con accionistas?
+catalizadores_previos: &id001
 - descripcion: Confirmación en resultados futuros de crecimiento rentable y generación
     de caja, con desglose que permita distinguir crecimiento orgánico de precios,
     adquisiciones y divisas.
+  generated_at: '2026-11-20T14:13:22.450979-03:00'
+  horizonte: medio
+  impacto: medio
+  nivel_confianza: bajo
+  opp_id: OPP-COMPOUNDER-ECL-0001
+  probabilidad_anterior: 45
+- descripcion: Actualización de resultados o guía que revele desaceleración o presión
+    de márgenes y lleve al mercado a revisar a la baja expectativas y objetivos.
+  generated_at: '2026-11-20T14:13:22.450979-03:00'
+  horizonte: corto
+  impacto: medio
+  nivel_confianza: bajo
+  opp_id: OPP-COMPOUNDER-ECL-0001
+  probabilidad_anterior: 35
+- descripcion: ''
+  generated_at: '2026-11-22T08:28:16.834093-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-ECL
+  probabilidad_anterior: null
+- descripcion: ''
+  generated_at: '2026-11-22T08:28:16.834093-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-ECL
+  probabilidad_anterior: null
+- descripcion: ''
+  generated_at: '2026-11-22T08:28:16.834093-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-ECL
+  probabilidad_anterior: null
+clasificacion_oportunidad:
+  categoria: quality_at_fair_price
+  categorias_descartadas: 'Compounder: es una descripción plausible de la calidad
+    del negocio, pero la categoría principal solicitada considera también el precio
+    y no se acredita aquí una valoración claramente atractiva. Compounder castigado:
+    no hay evidencia nueva verificable de que el mercado haya castigado temporalmente
+    a Ecolab. Turnaround, Deep Value, Cíclica, Special Situation y Distressed: no
+    se aportan datos que indiquen deterioro operativo que requiera recuperación, valoración
+    de activos profundamente baja, exposición cíclica dominante, evento corporativo
+    especial o problemas de solvencia. Hype y Value Trap: la evidencia disponible
+    no demuestra crecimiento especulativo sin beneficios ni destrucción estructural
+    de valor.'
+  justificacion: Ecolab encaja mejor como negocio de calidad con un modelo de soluciones
+    y servicios recurrentes en agua, higiene, prevención de infecciones y control
+    de plagas. El precio disponible es de USD 303,01 al 2026-10-30, mientras que el
+    consenso de objetivos observado el 2026-12-02 presenta un rango de USD 310 a USD
+    385 y una media de USD 342,95. Estas referencias sugieren potencial alcista frente
+    a esa cotización, pero no constituyen una valoración independiente ni son plenamente
+    contemporáneas; sin múltiplos, previsiones de beneficios y una cotización del
+    2026-12-02, no hay base suficiente para afirmar que exista un gran descuento.
+comparativa_catalizadores:
+- delta_pct: 0
+  descripcion: Confirmación en resultados futuros de crecimiento rentable y generación
+    de caja, con desglose que permita distinguir crecimiento orgánico de precios,
+    adquisiciones y divisas.
+  estado: vigente
+  nota_comparacion: La evidencia recibida incluye flujo de caja libre TTM y observaciones
+    de crecimiento de ingresos y margen operativo, pero no aporta desglose de crecimiento
+    ni series comparables que confirmen el catalizador. Se mantiene la probabilidad
+    anterior; no se considera cumplido.
+  probabilidad_actual: 45
+  probabilidad_anterior: 45
+- delta_pct: 0
+  descripcion: Actualización de resultados o guía que revele desaceleración o presión
+    de márgenes y lleve el mercado a revisar a la baja expectativas y objetivos.
+  estado: vigente
+  nota_comparacion: No se aportan resultados primarios ni una actualización de guía
+    que confirme desaceleración, presión de márgenes o revisión de objetivos. Se conserva
+    la probabilidad anterior por falta de evidencia nueva concluyente.
+  probabilidad_actual: 35
+  probabilidad_anterior: 35
+dominio_business_quality:
+  analisis: El contexto histórico de análisis describe una oferta que combina tratamiento
+    de agua, higiene, limpieza, prevención de infecciones y control de plagas con
+    servicio técnico y soluciones integradas, atendiendo a operaciones relevantes
+    para clientes de diversos sectores. Como inferencia, la integración en procesos
+    del cliente puede favorecer recurrencia, costes de cambio y relaciones de servicio.
+    No se aportan datos nuevos sobre cuota de mercado, retención, precios, rentabilidad
+    por segmento o sustitución competitiva; por tanto, no se verifica aquí la magnitud
+    ni la durabilidad del moat.
+  rating: buena
+dominio_catalizadores:
+- descripcion: Resultados futuros con desglose de crecimiento orgánico, precio, adquisiciones
+    y divisas, y evidencia de conversión de crecimiento en rentabilidad y caja.
   horizonte: medio
   impacto: medio
   nivel_confianza: bajo
   probabilidad_pct: 45
-- descripcion: Actualización de resultados o guía que revele desaceleración o presión
-    de márgenes y lleve al mercado a revisar a la baja expectativas y objetivos.
+- descripcion: Una actualización de resultados o guía que revele desaceleración o
+    presión de márgenes y provoque una revisión a la baja de expectativas y objetivos.
   horizonte: corto
   impacto: medio
   nivel_confianza: bajo
   probabilidad_pct: 35
 dominio_esg_supply_chain:
-  analisis: La actividad en tratamiento de agua e higiene hace pertinentes riesgos
-    de uso de agua, químicos, seguridad de producto, cumplimiento ambiental y salud
-    laboral. No se aportan datos de incidentes, auditorías, intensidad de recursos,
-    proveedores críticos o concentración geográfica. La calificación es provisional
-    y expresa incertidumbre material sobre exposición y controles.
+  analisis: El negocio opera en áreas relacionadas con gestión de agua, higiene y
+    prevención de infecciones, pero no se aportan métricas verificables de impacto,
+    consumo de recursos, emisiones, seguridad de producto, cumplimiento ni desempeño
+    de proveedores. Riesgos plausibles que deben investigarse incluyen disponibilidad
+    y coste de insumos químicos, transporte, cumplimiento ambiental y sanitario, y
+    continuidad de suministro. No hay evidencia suficiente para evaluar concentración
+    de proveedores o asignar una calificación ESG más concluyente.
   rating: medio_riesgo
 dominio_financial_health:
-  analisis: La evidencia financiera estructurada reporta FCF de USD 1.870 millones,
-    TTM con fecha de periodo 2026-09-30, seleccionado de stockanalysis.com. Yfinance
-    reporta margen operativo de 19,217% y crecimiento de ingresos de 12,7%, ambos
-    con fecha de periodo 2026-09-30 y periodo no especificado por el proveedor. Estos
-    datos no permiten evaluar por sí solos apalancamiento, vencimientos, liquidez,
-    cobertura de intereses o conversión histórica de caja; las métricas de balance
-    no están incluidas como observaciones utilizables.
+  analisis: La evidencia financiera directa disponible informa flujo de caja libre
+    TTM de 1.870 millones de USD al 2026-09-30, desde stockanalysis.com. También informa
+    margen operativo de 18,465% y crecimiento de ingresos de 12,7% al 2026-09-30 desde
+    yfinance, pero sus períodos se describen como no especificados; no deben interpretarse
+    como tasas anuales, trimestrales o comparables sin aclaración. Estos datos aislados
+    no bastan para evaluar la trayectoria, conversión de caja, liquidez, deuda, vencimientos
+    o cobertura de intereses. El rating es provisional, no una conclusión sobre solvencia.
   rating: adecuada
 dominio_growth:
-  analisis: La observación de yfinance informa crecimiento de ingresos de 12,7% al
-    2026-09-30, pero el periodo está especificado como no identificado por el proveedor.
-    No hay descomposición entre crecimiento orgánico, precios, volumen, adquisiciones
-    y divisas, ni guía o previsiones verificables. La diversificación sectorial descrita
-    podría ofrecer oportunidades de crecimiento, como inferencia, pero no permite
-    cuantificar su visibilidad.
+  analisis: La observación de yfinance registra crecimiento de ingresos de 12,7% al
+    2026-09-30, pero con período no especificado. No permite establecer crecimiento
+    orgánico, sostenibilidad, contribución de precio, adquisiciones o divisas. La
+    amplitud de las soluciones de agua, higiene y prevención de infecciones ofrece
+    impulsores potenciales como inferencia, pero su magnitud y visibilidad requieren
+    desglose de resultados y guía.
   rating: moderado
 dominio_management:
-  analisis: No se aportan datos verificables sobre incentivos, compras y ventas de
-    insiders, adquisiciones, retornos sobre capital, política de dividendos o recompras,
-    ni ejecución histórica frente a objetivos. La calificación refleja falta de evidencia
-    para evaluar, no una conclusión de mala gestión.
+  analisis: No se incluyen datos verificables sobre remuneración, participación accionaria,
+    retorno sobre capital, adquisiciones, recompras, dividendos, rotación directiva
+    ni decisiones recientes de asignación de capital. En consecuencia, no hay base
+    para confirmar alineación o track record. La valoración de la calidad directiva
+    queda abierta y el rating refleja insuficiencia de evidencia, no un hallazgo de
+    mala gestión.
   rating: regular
 dominio_riesgos:
-- impacto: alto
-  probabilidad: media
-  riesgo: La valoración podría depender de expectativas de crecimiento y márgenes
-    que no pueden contrastarse con los datos parciales disponibles.
+- impacto: medio
+  probabilidad: alta
+  riesgo: La cotización disponible y las referencias de objetivos de analistas tienen
+    fechas distintas; estas últimas no sustituyen una valoración independiente ni
+    reflejan necesariamente expectativas actuales de negocio.
 - impacto: medio
   probabilidad: media
-  riesgo: La competencia, la pérdida de contratos o la menor capacidad de trasladar
-    costes podrían debilitar el crecimiento y los márgenes.
-- impacto: alto
-  probabilidad: media
-  riesgo: Riesgos regulatorios, ambientales, de seguridad de producto o de cumplimiento
-    asociados a soluciones químicas y de tratamiento de agua.
+  riesgo: Desaceleración de crecimiento o presión de márgenes, que podría reducir
+    expectativas de crecimiento rentable.
 - impacto: medio
   probabilidad: media
-  riesgo: Exposición a ciclos de actividad de clientes industriales, de alimentos
-    y bebidas y de otros sectores atendidos.
+  riesgo: Aumento de costes de materias primas, energía o transporte que no pueda
+    trasladarse a clientes con rapidez suficiente.
 - impacto: alto
   probabilidad: baja
-  riesgo: La falta de evidencia disponible sobre deuda, liquidez y vencimientos impide
-    descartar vulnerabilidades financieras relevantes.
+  riesgo: Pérdida de clientes, sustitución de soluciones o presión competitiva que
+    debilite la recurrencia y los costes de cambio inferidos.
+- impacto: alto
+  probabilidad: media
+  riesgo: Riesgo permanente de pagar una valoración que requiera crecimiento y expansión
+    de márgenes superiores a los que el negocio finalmente entregue.
+- impacto: alto
+  probabilidad: baja
+  riesgo: Incumplimiento regulatorio, de seguridad de producto o ambiental en mercados
+    y aplicaciones regulados.
 error_mercado:
   catalizador_cambio:
-    descripcion: Una secuencia de resultados y comunicaciones corporativas que confirme
-      crecimiento rentable y conversión de caja, y que reduzca la incertidumbre sobre
-      la sostenibilidad del crecimiento. Es un catalizador condicional; no se aportaron
-      fechas de resultados futuros ni evidencia primaria que confirme tal mejora.
+    descripcion: Resultados futuros que desglosen crecimiento orgánico, precio, adquisiciones
+      y divisas, y permitan confirmar si el crecimiento se traduce en rentabilidad
+      y generación de caja. Es un catalizador por verificar; no se dispone en este
+      expediente de resultados primarios que acrediten su ocurrencia.
     horizonte: medio
     impacto: medio
     probabilidad_pct: 45
   conclusion_error_valoracion: INCIERTO
-  consenso_actual: La cotización disponible es USD 303,005, con fecha 2026-10-30.
-    El consenso de objetivos observado el 2026-11-20 es USD 342,95, con rango USD
-    310-385. La cotización está por debajo del límite bajo de ese rango; sin embargo,
-    los objetivos son referencias de analistas, no una valoración independiente ni
-    una predicción garantizada. No se proporcionaron múltiplos actuales ni expectativas
-    financieras suficientes para inferir qué escenario operativo descuenta el precio.
-  hipotesis_contraria: El mercado podría estar infravalorando la resiliencia de soluciones
-    integradas y servicios recurrentes si estos generan costes de cambio y relaciones
-    duraderas con clientes. En sentido contrario, el consenso podría estar sobreestimando
-    el crecimiento o la capacidad de trasladar costes. Con la evidencia suministrada
-    no es posible determinar qué variable predomina ni afirmar que exista información
-    material ignorada por el mercado.
-  razonamiento: 'La cotización es inferior a los objetivos observados, pero la diferencia
-    no demuestra por sí sola un error de mercado: los objetivos no son una valoración
-    independiente y faltan múltiplos, previsiones operativas detalladas y evidencia
-    primaria reciente. No se puede establecer si el precio descuenta deterioro excesivo
-    o si el consenso está demasiado optimista.'
-generated_at: '2026-11-20T14:13:22.450979-03:00'
+  consenso_actual: El consenso de objetivos observado el 2026-12-02 es USD 342,95,
+    con mínimo de USD 310 y máximo de USD 385. Frente a la cotización disponible de
+    USD 303,005 al 2026-10-30, la media está aproximadamente 13,2% por encima, aunque
+    las fechas no coinciden. No se proporcionan múltiplos actuales ni expectativas
+    detalladas de beneficios; por ello no se puede determinar con fiabilidad qué escenario
+    de crecimiento está incorporado en el precio ni qué creen los analistas sobre
+    los fundamentos.
+  hipotesis_contraria: Una posible lectura contraria es que el mercado podría infravalorar
+    la resiliencia de un modelo que integra consumibles, tecnología y servicio técnico,
+    y la capacidad de crecer mediante soluciones que ayudan a clientes a gestionar
+    agua, higiene y procesos críticos. En sentido contrario, la cotización puede reflejar
+    expectativas de calidad y crecimiento que no están respaldadas aquí por una serie
+    financiera completa. La información disponible no permite concluir que el consenso
+    ignore una variable concreta ni verificar un error de expectativas.
+  razonamiento: La media de los objetivos de analistas supera la cotización disponible,
+    pero es una referencia de terceros, no una valoración independiente, y se observa
+    más de un mes después de la fecha de la cotización disponible. Además, faltan
+    datos de valoración y evidencia primaria suficiente para evaluar las expectativas
+    incorporadas en el precio. Hay una hipótesis plausible de calidad y resiliencia,
+    pero no se puede establecer que el mercado esté cometiendo un error aprovechable.
+generated_at: '2026-12-02T09:35:37.984993-03:00'
 integridad_tesis:
   flags: []
-  reason: 'No se aporta evidencia que active ninguna de las nueve categorías de invalidación.
-    Esto no equivale a verificar que la tesis esté intacta: moat, gestión, solvencia
-    y riesgos operativos requieren investigación adicional.'
+  reason: No se aporta evidencia nueva que demuestre pérdida del moat, destrucción
+    de capital por la dirección, fin del crecimiento estructural, fraude, insolvencia,
+    riesgo regulatorio extremo, posición inoperable, riesgo de exclusión de cotización
+    o problemas severos de mercado. La ausencia de esa evidencia no equivale a verificar
+    que tales riesgos no existan.
   thesis_active: true
 opinion_valoracion: justo
 opp_id: OPP-COMPOUNDER-ECL-0001
@@ -221,7 +261,7 @@ prompt_inputs:
   ticker: ECL
 ratios_investigados: []
 research_input_snapshot:
-  analysis_as_of_date: '2026-11-20'
+  analysis_as_of_date: '2026-12-02'
   business_model: 'Ecolab Inc. provides water, hygiene, and infection prevention solutions
     and services in the United States and internationally. The company operates through
     four segments: Global Water, Global Institutional & Specialty, Global Pest Elimination,
@@ -249,7 +289,349 @@ research_input_snapshot:
   debt_maturity_profile: N/A
   debt_to_equity: 0.0132
   excess_return_roic_wacc: null
-  existing_wiki: ''
+  existing_wiki: '## 1. Visión General de la Compañía
+
+
+    Ecolab Inc. (ECL) desarrolla, fabrica, distribuye y presta servicios relacionados
+    con tratamiento de agua, higiene, limpieza, prevención de infecciones y control
+    de plagas. Su modelo combina productos y tecnologías con servicio técnico y soluciones
+    integradas para las operaciones de sus clientes.
+
+
+    Los clientes descritos en la investigación abarcan sectores industriales —como
+    manufactura, alimentos y bebidas, energía, minería, refinación, petroquímica y
+    pulpa y papel— y comerciales o institucionales, como restaurantes, hoteles, salud,
+    educación, gobierno y comercio minorista. La información proporcionada no especifica
+    la distribución geográfica de ingresos ni la presencia por región.
+
+
+    **Fuentes:** síntesis de investigación AOIF y DDD proporcionadas; sin URL verificable
+    adjunta para la mayoría de las cifras financieras.
+
+
+    ## 2. Modelo de Negocio y Posición Competitiva
+
+
+    ### Drivers de ingresos
+
+
+    - Venta de productos y tecnologías para tratamiento de agua, limpieza, sanitización
+    e higiene.
+
+    - Servicios asociados y soluciones integradas para procesos de clientes.
+
+    - Demanda relacionada con necesidades recurrentes de seguridad, higiene, prevención
+    de infecciones, eficiencia hídrica y cumplimiento.
+
+    - Exposición a clientes industriales, comerciales e institucionales, con posibles
+    efectos de los volúmenes de actividad y de la inversión de esos clientes.
+
+
+    La investigación describe una cadena de valor que incluye desarrollo y formulación
+    de productos, fabricación y distribución mediante canales propios y de terceros,
+    además de integración en los procesos de los clientes.
+
+
+    ### Posición competitiva y moat
+
+
+    AOIF caracteriza a Ecolab como líder, con un moat amplio, sustentado en servicio
+    técnico en campo, conocimiento de los procesos de los clientes, relaciones de
+    largo plazo y costos operativos de cambio. Estas valoraciones son **inferencias
+    de la investigación**, no una medición independiente: el paquete no aporta cuotas
+    de mercado, datos de retención, comparaciones con competidores ni evidencia cuantitativa
+    de retornos sobre capital incremental.
+
+
+    Como referencias de compañías relacionadas por exposición industrial o química,
+    pueden consultarse [[DD]] y [[DOW]]. La información disponible no establece que
+    sean competidores directos de Ecolab.
+
+
+    ## 3. Perfil Financiero
+
+
+    Las cifras siguientes proceden del paquete de investigación. No se adjuntaron
+    URLs confiables para validar la mayoría de las series o los ratios; por tanto,
+    deben tratarse como datos reportados por el paquete, no como cifras verificadas
+    independientemente.
+
+
+    | Métrica | Valor reportado | Periodo o fecha | Observación |
+
+    |---|---:|---|---|
+
+    | Ingresos | USD 14.188 millones | FY2022 | Serie histórica incluida en DDD |
+
+    | Ingresos | USD 16.081 millones | FY2025 | El paquete señala crecimiento entre
+    FY2022 y FY2025 |
+
+    | Margen bruto | 38,25% | FY2022 | Serie histórica incluida en DDD |
+
+    | Margen bruto | 44,51% | FY2025 | Aumento frente a FY2022, según la serie reportada
+    |
+
+    | Margen bruto | 44,04% | TTM al 2026-09-30 | Inferior al dato FY2025 reportado
+    |
+
+    | FCF | Positivo | FY2021–FY2025 | Sin cifras detalladas ni fuente habilitada
+    para validación |
+
+    | Crecimiento de ingresos | 9,33% | Periodo no especificado en el resumen AOIF
+    | No se proporciona la serie de cálculo |
+
+    | Margen operativo | 18,54% | Periodo no especificado en el resumen AOIF | No
+    se proporciona la serie de cálculo |
+
+    | ROIC | 12,24% | Periodo no especificado en el resumen AOIF | No se aportan cálculo
+    ni retornos incrementales |
+
+    | Current ratio | 1,11 | 2026-09-30 | El paquete indica que no está por debajo
+    del umbral de 0,5; URL de campo citada de forma incompleta |
+
+    | Cobertura de intereses | 0 en el proveedor | Periodo no especificado | DDD advierte
+    que el dato no es validable y no permite concluir que la cobertura económica sea
+    nula |
+
+    | Acciones diluidas / dilución interanual | No evaluable | — | Falta una serie
+    comparable |
+
+
+    AOIF también informa PER de 41,11 y EV/EBITDA de 22,74, pero no especifica la
+    fecha de referencia ni aporta los datos subyacentes. El FCF yield figura como
+    0 en AOIF; el propio análisis indica que no puede corroborarse con la información
+    disponible. No debe interpretarse como una medición validada.
+
+
+    **Lectura:** las series reportadas apuntan a crecimiento de ingresos y expansión
+    del margen bruto entre FY2022 y FY2025, así como a FCF positivo en FY2021–FY2025.
+    La falta de estados financieros enlazados y de cifras de caja detalladas impide
+    validar la conversión de beneficios a FCF, el apalancamiento y la rentabilidad
+    incremental.
+
+
+    ## 4. Management y Gobierno Corporativo
+
+
+    La investigación AOIF califica la calidad de gestión como buena y la asignación
+    de capital como neutral, pero no ofrece evidencia concreta sobre resultados de
+    gestión, retornos de adquisiciones, política de capital, remuneración ejecutiva
+    o composición del consejo.
+
+
+    El alineamiento de insiders se califica como débil. No se adjuntan datos de propiedad
+    accionaria de insiders que permitan cuantificar o verificar esa evaluación.
+
+
+    **Conclusión:** no hay base suficiente en el paquete para evaluar de forma independiente
+    el desempeño del equipo directivo, los incentivos, el ownership interno ni la
+    composición y supervisión del board.
+
+
+    ## 5. Tesis de Inversión
+
+
+    ### Caso alcista — hipótesis que requiere validación
+
+
+    - **Modelo de demanda recurrente:** las soluciones de agua, higiene, prevención
+    de infecciones y control de plagas responden a necesidades operativas continuas
+    de clientes industriales, comerciales e institucionales.
+
+    - **Integración con operaciones de clientes:** el servicio técnico y el conocimiento
+    de procesos podrían favorecer relaciones duraderas y elevar los costos operativos
+    de cambio. Esta es una caracterización de AOIF, no una ventaja demostrada cuantitativamente
+    en el material disponible.
+
+    - **Crecimiento y expansión de margen históricos:** los ingresos reportados subieron
+    de USD 14.188 millones en FY2022 a USD 16.081 millones en FY2025, mientras el
+    margen bruto reportado aumentó de 38,25% a 44,51%. Son tendencias históricas;
+    por sí solas no demuestran que puedan mantenerse.
+
+    - **Generación de caja reportada:** DDD señala FCF positivo en FY2021–FY2025,
+    aunque no facilita importes ni fuentes verificables para analizar su calidad.
+
+
+    La posible combinación de servicios técnicos recurrentes y necesidades de higiene
+    y eficiencia tiene paralelos temáticos con empresas industriales y químicas como
+    [[DD]] y [[DOW]], sin que la investigación establezca una comparación competitiva
+    directa.
+
+
+    ## 6. Riesgos y Contra-Tesis
+
+
+    - **Desaceleración de clientes:** una menor actividad industrial o comercial podría
+    reducir volúmenes y demanda de servicios. AOIF asigna impacto y probabilidad medios.
+
+    - **Presión sobre márgenes:** inflación de insumos, mano de obra o logística,
+    o dificultad para trasladar costos a precios, podría erosionar márgenes. AOIF
+    asigna impacto y probabilidad medios.
+
+    - **Durabilidad del crecimiento no demostrada:** las tendencias históricas reportadas
+    no bastan para acreditar crecimiento futuro ni penetración sostenible de mercado.
+
+    - **Calidad de la caja por validar:** no hay cifras detalladas de flujo operativo,
+    capex y FCF. La señal de FCF positivo no permite evaluar conversión, volatilidad
+    ni necesidades de inversión.
+
+    - **Apalancamiento y liquidez insuficientemente documentados:** la cobertura de
+    intereses del proveedor figura como 0, pero DDD considera que el dato no es validable.
+    El current ratio reportado de 1,11 está por encima del umbral de alerta de 0,5,
+    aunque la fuente no queda plenamente documentada.
+
+    - **Valoración exigente según los múltiplos reportados:** AOIF informa PER de
+    41,11 y EV/EBITDA de 22,74, sin fecha ni datos suficientes para recalcularlos.
+    El margen de seguridad se califica como insuficiente.
+
+    - **Riesgo de que el consenso no refleje deterioro:** los objetivos de analistas
+    podrían no incorporar una desaceleración o presión de márgenes; el paquete no
+    aporta evidencia para confirmar o descartar esa hipótesis.
+
+
+    ### Triggers de falsación
+
+
+    - Ingresos futuros o FCF que contradigan la continuidad sugerida por las series
+    históricas reportadas.
+
+    - Deterioro sostenido del margen bruto frente a los niveles reportados entre FY2022
+    y FY2025.
+
+    - Evidencia de que los retornos sobre capital incremental o la conversión de beneficios
+    a caja no respaldan el crecimiento.
+
+    - Datos de mercado que contradigan la hipótesis de posición competitiva o de costos
+    de cambio.
+
+
+    ## 7. Catalizadores y Timeline
+
+
+    | Catalizador o evento | Fecha esperada | Impacto potencial | Estado de evidencia
+    |
+
+    |---|---|---|---|
+
+    | Publicación de resultados financieros posteriores | Sin fecha especificada |
+    Permitiría evaluar continuidad del crecimiento, generación de caja y evolución
+    de márgenes | Catalizador señalado por DDD; no se aporta calendario |
+
+    | Evolución de ingresos | Serie observada FY2022–FY2025 | Confirmaría o debilitaría
+    la tendencia de crecimiento reportada | Histórico; no es una previsión |
+
+    | Evolución del margen bruto | Serie observada FY2022–FY2025 y TTM al 2026-09-30
+    | Podría indicar continuidad o reversión de la expansión observada | Histórico;
+    el margen TTM reportado es 44,04% |
+
+    | Revisión de objetivos de analistas | No especificada | Podría modificar la referencia
+    de mercado, pero no determina valor intrínseco | El consenso citado tiene fecha
+    2026-11-22 |
+
+
+    No hay en la información suministrada anuncios corporativos, fechas de resultados
+    confirmadas ni otros eventos específicos con calendario definido.
+
+
+    ## 8. Marco de Valoración
+
+
+    ### Información disponible
+
+
+    DDD registra un precio observado de **USD 303,01 al 2026-10-30** y un consenso
+    de precio objetivo de **USD 342,95 al 2026-11-22**. También presenta escenarios
+    basados en extremos del rango de objetivos de analistas al 2026-11-22:
+
+
+    | Escenario | Precio objetivo | Base descrita |
+
+    |---|---:|---|
+
+    | Bajista | USD 310 | Extremo bajo del rango de objetivos de analistas |
+
+    | Alcista | USD 385 | Extremo alto del rango de objetivos de analistas |
+
+
+    Estas cifras son referencias de objetivos de analistas, no una valoración fundamental
+    independiente. Las fechas del precio observado y del consenso son distintas. DDD
+    concluye que la información no valida un error de valoración y que no se proporciona
+    un método suficiente para determinar valor intrínseco.
+
+
+    AOIF reporta PER de 41,11 y EV/EBITDA de 22,74, pero sin fecha de referencia ni
+    inputs para verificación. También califica el margen de seguridad como insuficiente.
+
+
+    ### Método apropiado y datos necesarios
+
+
+    Para una valoración fundamental sería necesario construir un análisis de flujos
+    de caja descontados o una valoración por múltiplos comparables con datos consistentes.
+    El paquete no permite estimar un valor intrínseco: faltan previsiones de ingresos
+    y márgenes, flujo operativo, capex, coste de capital, estructura de deuda validada
+    y supuestos de crecimiento terminal.
+
+
+    Las variables clave de sensibilidad serían crecimiento orgánico, márgenes, conversión
+    a FCF, reinversión necesaria y coste de capital. No hay datos suficientes para
+    cuantificar sensibilidad o establecer un precio objetivo propio.
+
+
+    ## 9. Preguntas Abiertas y Agenda de Investigación
+
+
+    1. ¿Cuál es el mercado direccionable, la penetración por segmento y la cuota de
+    Ecolab?
+
+    2. ¿Qué retornos obtiene sobre el capital incremental y cuánto necesita reinvertir
+    para crecer?
+
+    3. ¿Qué parte del crecimiento de ingresos proviene de volumen, precios, adquisiciones
+    y efectos cambiarios?
+
+    4. ¿Cómo evolucionan el flujo de caja operativo, el capex, el FCF y la conversión
+    de beneficios a caja?
+
+    5. ¿Cuál es la deuda, el calendario de vencimientos y la cobertura de intereses
+    calculada con estados financieros verificables?
+
+    6. ¿Qué evidencia cuantitativa existe sobre retención de clientes, duración de
+    contratos, costos de cambio y ventaja frente a competidores?
+
+    7. ¿Cómo se distribuyen ingresos y resultados por segmento y geografía?
+
+    8. ¿Qué historial tiene la dirección en adquisiciones y asignación de capital,
+    y cómo se vincula la remuneración a resultados de largo plazo?
+
+    9. ¿Cuál es el ownership de insiders y cuál es la estructura, independencia y
+    experiencia del board?
+
+    10. ¿Qué fuentes primarias sustentan las métricas financieras, los múltiplos y
+    las cifras de mercado citadas?
+
+
+    **Estado de la oportunidad:** investigación fundamental requerida. La evidencia
+    disponible sugiere tendencias financieras históricas favorables y una propuesta
+    de valor basada en servicios integrados, pero no permite validar plenamente la
+    calidad del negocio, la durabilidad de la ventaja competitiva ni el valor intrínseco.
+
+
+    ---
+
+
+    ## Related Companies
+
+
+    - **Same Sector**: [[AEM|Agnico Eagle Mines Limited]], [[B|Barrick Mining Corporation]],
+    [[BHP|BHP Group Limited]], [[CDE|Coeur Mining, Inc.]], [[CX|CEMEX, S.A.B. de C.V.]],
+    [[DD|DuPont de Nemours, Inc.]], [[DOW|Dow Inc.]], [[FCX|Freeport-McMoRan Inc.]],
+    [[GGB|Gerdau S.A.]], [[HL|Hecla Mining Company]], [[IFF|International Flavors
+    & Fragrances Inc.]], [[NEM|Newmont Corporation]], [[NUE|Nucor Corporation]], [[SCCO|Southern
+    Copper Corporation]], [[TX|Ternium S.A.]]
+
+    - **Same Industry**: [[DD|DuPont de Nemours, Inc.]], [[IFF|International Flavors
+    & Fragrances Inc.]]'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": "USD", "field_sources":
     {"analyst_consensus": ["stockanalysis.com"], "asset_type": ["yfinance"], "avg_dollar_volume_usd":
@@ -301,13 +683,13 @@ research_input_snapshot:
     "unit": "provider_financial_currency"}}, "unit": "provider_financial_currency",
     "values": {"stockanalysis.com": 1870000000.0}}, "operating_margin_pct": {"currency":
     null, "non_comparable_reason": null, "non_comparable_values": {}, "observed_at":
-    "2026-11-01T10:17:30.135843+00:00", "period_end_date": "2026-09-30", "period_status":
+    "2026-12-01T20:45:10.969749+00:00", "period_end_date": "2026-09-30", "period_status":
     "PERIOD_UNSPECIFIED", "period_type": "PROVIDER_REPORTED_UNSPECIFIED", "provider_period_end_timestamp":
     1790726400, "selected_source": "yfinance", "source_metadata": {"yfinance": {"currency":
     null, "period_end_date": "2026-09-30", "period_type": "PROVIDER_REPORTED_UNSPECIFIED",
     "unit": "percentage_points"}}, "unit": "percentage_points", "values": {"yfinance":
-    19.217000000000002}}, "revenue_growth_pct": {"currency": null, "non_comparable_reason":
-    null, "non_comparable_values": {}, "observed_at": "2026-11-01T10:17:30.135843+00:00",
+    18.465}}, "revenue_growth_pct": {"currency": null, "non_comparable_reason": null,
+    "non_comparable_values": {}, "observed_at": "2026-12-01T20:45:10.969749+00:00",
     "period_end_date": "2026-09-30", "period_status": "PERIOD_UNSPECIFIED", "period_type":
     "PROVIDER_REPORTED_UNSPECIFIED", "provider_period_end_timestamp": 1790726400,
     "selected_source": "yfinance", "source_metadata": {"yfinance": {"currency": null,
@@ -335,12 +717,12 @@ research_input_snapshot:
   revenue_growth: 9.33
   roic: 12.24
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    385.0, "low": 310.0, "mean": 342.95, "median": 342.95, "observed_at": "2026-11-20T14:12:49.016878-03:00",
-    "sources": [{"as_of_date": "2026-11-20", "name": "stockanalysis", "observed_at":
-    "2026-11-20T14:12:49.016878-03:00", "observed_date": "2026-11-20", "target_price":
+    385.0, "low": 310.0, "mean": 342.95, "median": 342.95, "observed_at": "2026-12-02T09:35:11.695920-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T09:35:11.695920-03:00", "observed_date": "2026-12-02", "target_price":
     342.95, "url": "https://stockanalysis.com/stocks/ecl/forecast/"}, {"as_of_date":
-    "2026-11-20", "name": "yfinance", "observed_at": "2026-11-20T14:12:49.016878-03:00",
-    "observed_date": "2026-11-20", "target_price": 342.9524, "url": "https://finance.yahoo.com/quote/ECL/"}]},
+    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T09:35:11.695920-03:00",
+    "observed_date": "2026-12-02", "target_price": 342.9524, "url": "https://finance.yahoo.com/quote/ECL/"}]},
     "current_quote": {"as_of_date": "2026-10-30", "currency": "USD", "price": 303.0050048828125,
     "sources": [{"as_of_date": "2026-10-30", "name": "yfinance", "url": "https://finance.yahoo.com/quote/ECL/"}]}}'
   sector: Basic Materials
@@ -350,86 +732,80 @@ research_trigger:
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: 3ba1a5384a3f682eaa1cfb6bcf3a9c1eb4a8aff85c5700bf3a410c340cf0279c
+    sha256: f82b4fe0967db484082d7279c75f15c997dbbd9a80c5272c19ea6317dee32a07
   strategy_id: COMPOUNDER
   strategy_version: positive_fundamentals_v1
   trigger_type: monthly
-  triggered_at: '2026-11-20T14:13:22.450979-03:00'
-resumen_ejecutivo: 'Ecolab parece tener atributos compatibles con un negocio de calidad:
-  ofrece soluciones especializadas de agua, higiene y prevención de infecciones a
-  clientes de varios sectores. No obstante, la información disponible es insuficiente
-  para verificar la intensidad y durabilidad del moat, la calidad del balance, la
-  asignación de capital o la valoración relativa. Los datos financieros aportados
-  muestran FCF TTM de USD 1.870 millones hasta 2026-09-30, crecimiento de ingresos
-  reportado de 12,7% y margen operativo reportado de 19,217% para el periodo que termina
-  en esa fecha; las dos últimas observaciones tienen periodo no especificado por el
-  proveedor. La cotización queda por debajo del rango de objetivos de analistas, pero
-  eso no basta para concluir que exista una oportunidad. Tesis: calidad potencial,
-  valoración y error de mercado aún no demostrados.'
+  triggered_at: '2026-12-02T09:35:37.984993-03:00'
+resumen_ejecutivo: 'La tesis cualitativa conocida de Ecolab —soluciones integradas,
+  productos y servicios para operaciones de clientes— es compatible con un negocio
+  de calidad y potencial resiliencia. Sin embargo, la evidencia nueva incluida es
+  limitada: sólo hay tres observaciones financieras directas y una cotización fechada
+  el 2026-10-30, mientras el consenso de objetivos está observado el 2026-12-02. No
+  se debe inferir de esas referencias una valoración intrínseca ni una tendencia financiera.
+  Clasificación: Quality at Fair Price, con valoración no concluyente. Conviene vigilar
+  crecimiento orgánico, márgenes, conversión a caja, deuda y disciplina de asignación
+  de capital.'
 risk_flags: []
 scenario_analysis:
-  as_of_date: '2026-11-20'
+  as_of_date: '2026-12-02'
   currency: USD
-  horizon_date: '2027-11-20'
+  horizon_date: '2027-12-02'
   scenarios:
   - falsifiers:
-    - Resultados publicados que muestren desaceleración material o deterioro persistente
-      de márgenes.
-    - Evidencia de crecimiento orgánico rentable y conversión de caja que sostenga
-      una valoración superior al extremo inferior observado.
+    - Una actualización verificable de objetivos de analistas que cambie materialmente
+      el rango observado.
+    - Resultados primarios que muestren una evolución fundamental incompatible con
+      usar el mínimo del consenso como ancla.
     id: BEAR
     key_assumptions:
-    - La incertidumbre sobre crecimiento y márgenes persiste durante el horizonte.
-    - El mercado no concede una prima superior a la implícita en el extremo inferior
-      del rango de analistas observado.
-    - No se produce un deterioro operativo grave que requiera un objetivo fuera del
-      rango de referencia disponible.
-    rationale: Usa el límite inferior del rango de objetivos observado como ancla,
-      no como valoración independiente. Representa un resultado adverso plausible
-      en el que la incertidumbre sobre crecimiento y márgenes limita la revalorización.
-      La entrada no aporta evidencia primaria suficiente para sostener una cifra inferior
-      al rango observado.
+    - El límite inferior del consenso observado se mantiene como referencia pertinente
+      durante el horizonte.
+    - No se dispone de una fuente independiente que justifique un objetivo por debajo
+      del mínimo observado, por lo que no se extrapola fuera del rango.
+    - El escenario no supone ni afirma una cifra concreta de crecimiento, margen,
+      múltiplo o beneficio futuro.
+    rationale: Caso bajista anclado en el límite inferior del rango de objetivos de
+      analistas observado el 2026-12-02. Es una referencia de mercado, no una valoración
+      independiente ni una estimación garantizada. La cotización disponible corresponde
+      al 2026-10-30, por lo que la comparación no representa un retorno calculado
+      desde el 2026-12-02.
     sources:
-    - as_of_date: '2026-11-20'
-      name: StockAnalysis, consenso de objetivos de ECL
+    - as_of_date: '2026-12-02'
+      name: Stock Analysis, consenso de objetivos
       url: https://stockanalysis.com/stocks/ecl/forecast/
-    - as_of_date: '2026-10-30'
-      name: yfinance, cotización de ECL
-      url: https://finance.yahoo.com/quote/ECL/
     target_price: 310
   - falsifiers:
-    - Resultados o guía que indiquen desaceleración persistente o presión relevante
-      sobre márgenes.
-    - Evidencia de que el crecimiento reportado depende principalmente de factores
-      no recurrentes o de adquisiciones no reflejadas en crecimiento orgánico.
+    - Una actualización verificable de objetivos de analistas que reduzca el rango
+      de referencia.
+    - Resultados primarios que muestren una evolución fundamental incompatible con
+      usar el máximo del consenso como ancla.
     id: BULL
     key_assumptions:
-    - El crecimiento y los márgenes se mantienen suficientemente sólidos como para
-      apoyar el extremo superior de las expectativas observadas.
-    - No aparece evidencia material de deterioro del moat, pérdida de contratos o
-      presión estructural de márgenes.
-    - El mercado conserva una valoración compatible con el objetivo máximo observado.
-    rationale: Usa el límite superior del rango de objetivos observado como ancla,
-      no como valoración independiente. Es el mejor resultado plausible respaldado
-      por las referencias suministradas si los resultados y la generación de caja
-      sostienen una interpretación favorable. No se proyecta por encima del rango
-      observado porque no se proporcionó una fuente independiente que lo respalde.
+    - El límite superior del consenso observado se mantiene como referencia pertinente
+      durante el horizonte.
+    - No se dispone de una fuente independiente que sustente un precio superior al
+      máximo observado.
+    - El escenario no atribuye probabilidades ni supone cifras concretas de crecimiento,
+      margen, múltiplo o beneficio futuro.
+    rationale: Caso alcista anclado en el límite superior del rango de objetivos de
+      analistas observado el 2026-12-02. Este objetivo representa una referencia publicada
+      por un proveedor, no una valoración independiente ni una promesa de precio.
+      Sin supuestos operativos detallados o fuente independiente, no se propone un
+      objetivo superior al máximo observado.
     sources:
-    - as_of_date: '2026-11-20'
-      name: StockAnalysis, consenso de objetivos de ECL
+    - as_of_date: '2026-12-02'
+      name: Stock Analysis, consenso de objetivos
       url: https://stockanalysis.com/stocks/ecl/forecast/
-    - as_of_date: '2026-10-30'
-      name: yfinance, cotización de ECL
-      url: https://finance.yahoo.com/quote/ECL/
     target_price: 385
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 58
+score_general: 61
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-11-20T14:12:49.016878-03:00'
+  calculado_at: '2026-12-02T09:35:11.695920-03:00'
   fuentes:
     stockanalysis: 342.95
     yfinance: 342.9524
@@ -437,27 +813,28 @@ target_consensus:
   n_fuentes: 2
   promedio: 342.95
   source_references:
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-11-20T14:12:49.016878-03:00'
-    observed_date: '2026-11-20'
+    observed_at: '2026-12-02T09:35:11.695920-03:00'
+    observed_date: '2026-12-02'
     target_price: 342.95
     url: https://stockanalysis.com/stocks/ecl/forecast/
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: yfinance
-    observed_at: '2026-11-20T14:12:49.016878-03:00'
-    observed_date: '2026-11-20'
+    observed_at: '2026-12-02T09:35:11.695920-03:00'
+    observed_date: '2026-12-02'
     target_price: 342.9524
     url: https://finance.yahoo.com/quote/ECL/
   target_high: 385.0
   target_low: 310.0
-tesis_inversion: La tesis favorable depende de que Ecolab convierta su cartera especializada
-  y su presencia en varias industrias en demanda recurrente, crecimiento rentable
-  y caja sostenible. Los datos suministrados son compatibles con generación de caja
-  y crecimiento, pero no permiten verificar la recurrencia, la ventaja competitiva,
-  el balance ni el precio intrínseco. La diferencia entre cotización y objetivos de
-  analistas es una señal para investigar, no evidencia suficiente de infravaloración.
-  Mantener una postura de calidad potencial a valoración no demostrada, con incertidumbre
-  elevada sobre el margen de seguridad.
+tesis_inversion: 'Ecolab parece ofrecer características cualitativas compatibles con
+  un compounder: soluciones de misión operativa, combinación de consumibles y servicio,
+  y exposición a necesidades recurrentes de agua, higiene y prevención. No obstante,
+  la información proporcionada no permite verificar la evolución de esas ventajas
+  ni establecer valor intrínseco. La cotización disponible está por debajo del rango
+  observado de objetivos de analistas, pero la diferencia temporal y la falta de valoración
+  independiente impiden tratarla como margen de seguridad. La tesis queda condicionada
+  a comprobar crecimiento orgánico rentable, generación de caja sostenida, resiliencia
+  de márgenes y una valoración que no exija supuestos excesivos.'
 ticker: ECL
 version: '3.0'

@@ -1,0 +1,46 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación requerida; evidencia insuficiente para validar una
+  tesis de crecimiento compuesto'
+- 'Market error: No validado: hay cotización y rango de consenso en USD, pero no evidencia
+  suficiente para establecer un error de valoración.'
+- 'Thesis: FMX opera un negocio diversificado que incluye embotellado y distribución
+  de bebidas Coca-Cola, además de divisiones de proximidad, salud y combustibles,
+  según el resumen financiero (2026-12-02). La e'
+generated_at: '2026-12-02T09:46:05.759772-03:00'
+id: ass-3566f1f5
+recommendation: REVIEW
+risks:
+- evidencia: La serie de deuda neta está expresada como importe reportado y EBITDA
+    como valor en moneda financiera del proveedor; la cobertura de intereses aparece
+    como 0, sin importe de gasto por intereses disponible.
+  fuentes:
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/FMX/statistics/
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/fmx/financials/
+  riesgo: Deuda y cobertura financiera no quedan validadas con inputs compatibles.
+- evidencia: El proveedor reporta tasas históricas de crecimiento de FCF distintas
+    entre ejercicios; los importes disponibles no identifican una moneda y escala
+    compatibles entre las series.
+  fuentes:
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/fmx/financials/
+  riesgo: La serie de FCF presenta variabilidad y no permite una comparación TTM/FY
+    homogénea para el ratio requerido.
+- evidencia: Sólo se incluye un dato de acciones en circulación, sin serie histórica
+    comparable.
+  fuentes:
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/FMX/statistics/
+  riesgo: No hay historia de acciones suficiente para evaluar dilución interanual
+    o CAGR de acciones.
+- evidencia: No se pueden confirmar esos factores ni evaluar su evolución con el material
+    suministrado.
+  fuentes: []
+  riesgo: El resumen no aporta datos de mercado direccionable, penetración, participación,
+    retorno sobre capital ni asignación de capital.
+score: 55
+status: COMPLETED
+version: '3.0'

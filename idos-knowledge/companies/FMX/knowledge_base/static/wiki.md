@@ -1,135 +1,143 @@
 ## 1. Visión General de la Compañía
 
-Fomento Económico Mexicano, S.A.B. de C.V. (FMX; FEMSA) es un grupo diversificado de consumo y comercio minorista. Según la información aportada, sus principales actividades incluyen el embotellado y distribución de bebidas de marcas Coca-Cola mediante Coca-Cola FEMSA, y tiendas de proximidad como OXXO y otros formatos.
+Fomento Económico Mexicano, S.A.B. de C.V. (FMX; FEMSA) es un grupo diversificado de consumo y distribución. Sus actividades descritas en los materiales incluyen embotellado, comercialización y distribución de bebidas de marcas Coca-Cola, así como tiendas de conveniencia y formatos relacionados, entre ellos OXXO, Bara y marcas europeas.
 
-Su cadena de valor comprende abastecimiento de productos e insumos, manufactura y embotellado, almacenamiento, distribución y operación de tiendas. Atiende principalmente a consumidores minoristas y clientes de sus formatos de proximidad.
+La compañía atiende a consumidores de bebidas y productos de consumo cotidiano, y a clientes de tiendas de conveniencia y formatos de proximidad. La información disponible describe operaciones en varios países latinoamericanos y negocios de proximidad en Europa, pero no aporta el desglose geográfico de ingresos ni la contribución de cada segmento.
 
-La wiki existente describe a la compañía como operadora, a través de subsidiarias, de un negocio de embotellado bajo franquicia. La información disponible no detalla de manera suficiente la distribución de ingresos, activos o rentabilidad por segmento y geografía.
-
-**Compañías relacionadas:** [[ABEV]], [[CL]], [[COST]] y [[DEO]] aparecen en la wiki existente como compañías de la misma industria o sector. La comparabilidad específica entre sus modelos y el de FMX no está establecida en los datos aportados.
+FEMSA combina actividades vinculadas al sistema Coca-Cola con operaciones de conveniencia. Entre las compañías relacionadas por sector o exposición a bebidas y consumo figuran [[KO]], [[ABEV]], [[CL]] y [[MDLZ]]; por conveniencia y venta minorista, [[COST]], [[TGT]] y [[WMT]].
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-### Fuentes de ingresos y drivers
+### Drivers de ingresos
 
-Los principales motores descritos son:
+Los principales impulsores identificados son:
 
-- **Bebidas:** embotellado, distribución y venta de bebidas de marcas Coca-Cola.
-- **Proximidad y comercio minorista:** operación de tiendas OXXO y otros formatos, con ingresos vinculados a la actividad minorista y a los productos y servicios ofrecidos en ellas.
+- Volumen de bebidas vendido y mezcla de productos, canales y formatos.
+- Precios y promociones.
+- Costos de insumos y distribución.
+- En tiendas de conveniencia, actividad de los consumidores y desempeño de los formatos y ubicaciones.
 
-Los posibles drivers incluyen volumen, precio, mezcla de productos, cobertura de distribución, desempeño de tiendas y evolución del consumo. Sin datos comparables por segmento, volumen, precio y geografía, no es posible determinar qué factores explican el crecimiento reportado.
+La cadena de valor descrita comprende obtener derechos y capacidades de producción o distribución, abastecer materias primas y productos, y venderlos mediante redes de distribución y tiendas.
 
-### Ventajas competitivas
+### Moat y competencia
 
-El análisis AOIF caracteriza el moat como amplio y señala ventajas potenciales derivadas de marcas reconocidas, escala de distribución, presencia geográfica, densidad de tiendas y relaciones comerciales. También califica la posición competitiva como líder. Estas son evaluaciones cualitativas del análisis suministrado; no se aportan métricas comparativas que permitan verificarlas de forma independiente.
+La evaluación suministrada considera posible una ventaja derivada de la escala de distribución de bebidas, la relación de embotellado con Coca-Cola y la capilaridad comercial. También clasifica a FEMSA como líder y califica la amplitud del moat como estrecha. Estas calificaciones no vienen acompañadas de datos comparativos sobre participación de mercado, costos, retornos o productividad, por lo que deben tratarse como evaluaciones preliminares, no como hechos cuantificados.
 
-### Dinámica competitiva
-
-Bebidas y comercio minorista de conveniencia pueden beneficiarse de escala, ubicaciones y frecuencia de compra. En sentido contrario, enfrentan presión competitiva y cambios en las preferencias de los consumidores. La evidencia disponible no cuantifica el efecto de estos factores ni la posición de FMX frente a competidores concretos.
+La demanda recurrente de bebidas y conveniencia puede favorecer la resiliencia, pero ambas actividades afrontan competencia intensa y sensibilidad a precios, tráfico y márgenes. Entre las referencias sectoriales pertinentes están [[KO]] y [[ABEV]] para bebidas, y [[COST]], [[TGT]] y [[WMT]] para comercio minorista y conveniencia.
 
 ## 3. Perfil Financiero
 
-Las métricas siguientes proceden de los análisis suministrados. Los paquetes no incluyen una conciliación completa de períodos, definiciones y unidades para todas ellas. Deben tratarse como datos reportados o evaluaciones de esos análisis, no como una serie financiera reconstruida.
-
-| Métrica | Valor reportado | Período / fecha | Observaciones |
+| Métrica o indicador | Dato disponible | Período / alcance | Limitaciones |
 |---|---:|---|---|
-| Crecimiento de ingresos | 7,85% | No especificado en el dato AOIF | No se indica período, base de comparación ni desglose por segmento. |
-| Margen operativo | 9,48% | No especificado en el dato AOIF | No se aporta conciliación con estados financieros. |
-| ROIC | 13,42% | No especificado en el dato AOIF | No se detallan definición, período ni componentes del capital invertido. |
-| Crecimiento de FCF | 112,19% | TTM terminado el 2026-09-30, según StockAnalysis citado en DDD | Crecimiento reportado por el proveedor. No se aporta el FCF del TTM comparable anterior para verificarlo. |
-| CAGR de ingresos a tres años | No disponible | Hasta el 2026-09-30 | Falta un ingreso al 2023-09-30 comparable con el TTM terminado el 2026-09-30; el FY 2023 no es equivalente. |
-| Current ratio | 1,15 | 2026-09-30 | StockAnalysis; no cruza el umbral de alerta de 0,5 utilizado en DDD. |
-| net_cash | -135.427 | 2026-09-30 | Cifra atribuida a StockAnalysis en DDD. No se proporcionan unidades ni conciliación para calcular deuda neta. |
-| Cobertura de intereses | 0 | TTM terminado el 2026-09-30 | Dato reportado por el proveedor; sin desglose o conciliación no permite concluir que la cobertura económica sea nula ni evaluar por sí solo la capacidad de pago. |
-| PER | 23,14 | Fecha no especificada en AOIF | Múltiplo reportado por el análisis. |
-| EV/EBITDA | 9,08 | Fecha no especificada en AOIF | Múltiplo reportado por el análisis. |
-| FCF yield | 0 | Fecha no especificada en AOIF | El paquete no explica definición, unidades ni cálculo. |
+| Crecimiento de ingresos | 7,85% | Período no especificado en AOIF | No se indican fuente, moneda ni método; no debe interpretarse como tasa histórica comparable. |
+| Margen operativo | 9,48% | Período no especificado en AOIF | Falta fecha, fuente y definición. |
+| ROIC | 13,05% | Período no especificado en AOIF | Falta metodología y serie histórica. |
+| P/E | 23,54x | Período no especificado en AOIF | No se indica fecha ni fuente. |
+| EV/EBITDA | 8,9x | Período no especificado en AOIF | No se indica fecha ni metodología. |
+| FCF yield | 0% | Período no especificado en AOIF | Dato no verificado; no permite evaluar la conversión a FCF. |
+| Margen bruto | 40,49% | TTM al 2026-09-30, según DDD | No se adjunta una fuente verificable en el material recibido. |
+| Current ratio | 1,15x | 2026-09-30 | El proveedor reportado no cruza el umbral configurado de 0,5x; fuente: [Stock Analysis](https://stockanalysis.com/stocks/FMX/statistics/). |
+| Crecimiento de ingresos a 3 años | No disponible | TTM terminado el 2026-09-30 | No hay observación de ingresos exactamente tres años antes en una base comparable. |
+| Crecimiento de FCF | No disponible | TTM terminado el 2026-09-30 | Períodos y moneda/escala de los importes no están suficientemente identificados para comparar. |
+| Dilución interanual | No evaluable | Sin período comparable | No se proporcionó una serie interanual comparable de acciones; fuente reportada: [Stock Analysis](https://stockanalysis.com/stocks/FMX/statistics/). |
 
-**Fuentes y límites:** la URL suministrada para las estadísticas de FMX es [StockAnalysis — estadísticas de FMX](https://stockanalysis.com/stocks/FMX/statistics/). DDD también atribuye cifras de estados financieros a StockAnalysis para el período terminado el 2026-09-30, sin incluir en el paquete los valores originales completos ni sus unidades. Por tanto, no es posible reconciliar de forma fiable caja, deuda, EBITDA, EBIT e intereses ni concluir cuál es la estructura de capital.
+El análisis DDD describe un aumento de los ingresos reportados entre FY 2023 y FY 2025, y señala que el dato TTM al 2026-09-30 supera FY 2025. Sin cifras homogéneas ni fuentes adjuntas en ese material, esto constituye una señal descriptiva, pero no permite calcular una tasa de crecimiento comparable ni determinar cuánto fue orgánico.
 
-El análisis AOIF califica la tendencia financiera como estable, pero señala que no hay información suficiente para cuantificar la conversión de utilidades en flujo de caja libre. La evaluación de la variabilidad del FCF y su capacidad para financiar inversiones sigue siendo una cuestión abierta.
+La deuda neta y el EBITDA disponibles no se consideran compatibles para validar apalancamiento o cobertura. Tampoco se puede establecer una tendencia homogénea del FCF. En consecuencia, la estructura de capital y la conversión de beneficios a caja requieren conciliación antes de evaluar la solidez financiera.
 
 ## 4. Management y Gobierno Corporativo
 
-El análisis AOIF califica la calidad del management como regular, la asignación de capital como neutral y el alineamiento de insiders como moderado. No se incluyen nombres, historial de decisiones, composición del consejo, políticas de remuneración, participaciones de insiders ni métricas que sustenten esas evaluaciones.
+La evaluación AOIF califica la calidad del management como buena, el alineamiento de insiders como moderado y la asignación de capital como neutral. El fundamento disponible es limitado y no incluye nombres, desempeño por ejecutivo, composición del consejo, remuneración, tenencia accionaria ni métricas de retorno de las decisiones de inversión.
 
-Por ello, no hay base suficiente para evaluar de forma independiente la calidad del liderazgo, la estructura de incentivos o el gobierno corporativo. La valoración debe considerarse provisional.
+Estas calificaciones se consideran provisionales: el material recibido no permite verificar la calidad del liderazgo, los incentivos ni la estructura de gobierno corporativo. Se requiere revisar información corporativa y regulatoria antes de llegar a una conclusión.
 
 ## 5. Tesis de Inversión
 
-### Caso alcista
+**Tesis provisional: negocio diversificado con crecimiento reportado, pero evidencia insuficiente para validar una tesis de crecimiento compuesto rentable.**
 
-- **Plataforma diversificada de consumo:** FMX combina un negocio de bebidas de gran escala con una red de proximidad y actividades minoristas. La diversificación podría ofrecer distintas fuentes de actividad, aunque no hay datos segmentados suficientes para cuantificar su contribución.
-- **Activos competitivos potenciales:** AOIF identifica marcas reconocidas, distribución, densidad de tiendas y relaciones comerciales como fuentes de ventaja competitiva, y califica a FMX como líder. La falta de métricas comparables limita la verificación de esas afirmaciones.
-- **Indicadores financieros reportados positivos:** AOIF reporta crecimiento de ingresos de 7,85%, margen operativo de 9,48% y ROIC de 13,42%, sin especificar períodos ni definiciones. DDD registra un crecimiento de FCF reportado por StockAnalysis de 112,19% para el TTM terminado el 2026-09-30, pero no se aporta el período anterior comparable para comprobarlo.
-- **Momentum de precio y referencias de analistas:** DDD señala una referencia de precio objetivo de analistas de USD 137,4, con rango de USD 106–158 al 2026-11-20. Es una observación de consenso, no una estimación de valor intrínseco ni prueba de infravaloración.
+Elementos favorables descritos en los materiales:
 
-La tesis de crecimiento de largo plazo queda pendiente de validar: el paquete no permite atribuir el crecimiento a reinversión productiva ni medir retornos por segmento.
+- FEMSA reúne actividades de bebidas y conveniencia, con exposición a productos de consumo cotidiano.
+- La serie reportada de ingresos aumenta de FY 2023 a FY 2025; el dato TTM al 2026-09-30 se reporta por encima de FY 2025.
+- El margen bruto TTM reportado al 2026-09-30 fue 40,49%.
+- La evaluación AOIF reporta margen operativo de 9,48% y ROIC de 13,05%, aunque sin período, fuente ni metodología especificados.
+- La escala de distribución, la relación de embotellado con el sistema Coca-Cola y la capilaridad comercial podrían constituir ventajas competitivas, pero no están demostradas con métricas comparables.
+
+La información disponible no establece que el crecimiento sea orgánico, persistente o rentable. Tampoco permite evaluar con precisión la conversión a FCF, el capital necesario para sostener el crecimiento ni los retornos incrementales. Por ello, la categoría de oportunidad indicada por DDD es **investigación requerida; evidencia insuficiente para validar una tesis de crecimiento compuesto**.
 
 ## 6. Riesgos y Contra-Tesis
 
-- **Evidencia financiera incompleta:** faltan períodos comparables y desglose de ingresos por segmento, volumen, precio y geografía. No se puede validar la persistencia del crecimiento ni su calidad.
-- **Conversión de resultados en caja:** no hay información suficiente para medir de manera fiable la conversión de utilidades en FCF ni el efecto del capital de trabajo y la inversión de capital.
-- **Apalancamiento y servicio de deuda:** StockAnalysis reporta net_cash negativo de 135.427 al 2026-09-30, pero no se proporcionan unidades ni conciliación. La cobertura de intereses reportada como 0 requiere aclaración antes de extraer conclusiones sobre solvencia.
-- **Competencia y preferencias:** los negocios de bebidas y conveniencia están expuestos a presión competitiva y cambios en las preferencias del consumidor; el impacto no está cuantificado.
-- **Riesgo de inversión y liquidez:** AOIF identifica como riesgo la variabilidad del flujo de caja libre y la dificultad potencial de sostener inversiones y crecimiento con generación interna de caja.
-- **Valoración no demostrada:** el rango de objetivos de analistas es una referencia de mercado, no evidencia de error de valoración. Con los datos disponibles no se valida que el consenso subestime o sobrestime los fundamentos.
+### Riesgos principales
+
+- **Dependencia del sistema Coca-Cola:** cambios en los términos comerciales, disponibilidad de concentrados u otros aspectos de la relación podrían afectar el negocio de bebidas. El material califica el impacto como alto y la probabilidad como media.
+- **Competencia:** competencia en bebidas, tiendas de conveniencia, farmacias y combustibles podría presionar precios, tráfico y márgenes. El material califica el impacto como medio y la probabilidad como alta.
+- **Crecimiento de calidad incierta:** el aumento de ingresos reportados no prueba crecimiento orgánico ni rentabilidad incremental.
+- **Visibilidad financiera limitada:** las cifras de deuda neta, EBITDA y FCF no se consideran compatibles u homogéneas en el paquete recibido.
+- **Riesgo de valoración:** el rango de objetivos de analistas no constituye una estimación de valor intrínseco ni demuestra una discrepancia de mercado.
+- **Calidad de datos:** varias métricas financieras carecen de fecha, fuente, período o metodología.
+
+### Contra-tesis
+
+El crecimiento reportado podría no sostenerse o no traducirse en mayor caja y retornos sobre capital atractivos. La competencia y los costos de distribución e insumos podrían erosionar márgenes. Además, el valor atribuido a la relación con Coca-Cola podría no compensar la dependencia de ese sistema.
 
 ### Triggers de falsación
 
-La tesis se debilitaría materialmente si:
-
-1. La comparación de períodos equivalentes muestra contracción persistente de ingresos o FCF.
-2. Una conciliación de deuda, caja, EBITDA, EBIT e intereses confirma deterioro material de la deuda neta o cobertura de intereses insuficiente.
-3. La información por segmento revela deterioro sostenido de márgenes o retornos que no se compensa con crecimiento o reinversión rentable.
+- Deterioro de ingresos comparables o del margen bruto frente a los períodos reportados.
+- Datos conciliados que muestren FCF persistentemente débil.
+- Evidencia de apalancamiento materialmente superior a lo que sugieren las cifras disponibles.
+- Resultados que no confirmen la evolución de ingresos, márgenes y FCF.
+- Evidencia de que la expansión requiere capital elevado sin retornos adecuados.
 
 ## 7. Catalizadores y Timeline
 
-| Catalizador | Fecha esperada | Qué observar | Impacto potencial |
+| Catalizador | Fecha esperada | Impacto potencial | Estado de la evidencia |
 |---|---|---|---|
-| Publicación de períodos financieros comparables | Próximos reportes; fecha no especificada | Ingresos y FCF de períodos equivalentes, con desglose por segmento y explicación de capital de trabajo. | Confirmaría o debilitaría la continuidad del crecimiento y la conversión a caja. |
-| Aclaración de deuda y capacidad de servicio | Próximos datos financieros conciliados; fecha no especificada | Unidades y cifras comparables de deuda, caja, EBITDA, EBIT e intereses. | Permitiría evaluar apalancamiento, liquidez y sostenibilidad financiera. |
-| Evolución del precio objetivo de analistas | Referencia disponible al 2026-11-20 | Revisión del consenso y del rango frente a nueva evidencia financiera. | Puede modificar las expectativas de mercado, pero no constituye por sí sola una validación de valor intrínseco. |
+| Próximos resultados financieros comparables | Sin fecha proporcionada | Confirmar o contradecir la evolución de ingresos, márgenes y FCF | Catalizador identificado por DDD; no se proporcionó calendario. |
+| Evolución del margen bruto | Próximos períodos de reporte | Determinar si el 40,49% TTM reportado al 2026-09-30 se sostiene o se erosiona | Dato histórico reportado; sin fuente adjunta en DDD. |
+| Datos de crecimiento orgánico y por segmento | Sin fecha proporcionada | Aclarar el origen y la calidad del crecimiento | Pendiente de investigación. |
 
-No se proporcionan fechas concretas para los próximos reportes ni otros eventos corporativos específicos.
+DDD incluye escenarios con horizonte al 2027-12-02. Son anclas derivadas de extremos del rango de objetivos de analistas, no eventos corporativos ni proyecciones propias: escenario bajo USD 106 y escenario alto USD 158.
 
 ## 8. Marco de Valoración
 
-El análisis AOIF reporta PER de 23,14 y EV/EBITDA de 9,08, pero no especifica fecha, definiciones ni conciliación de los datos subyacentes. También informa FCF yield de 0, sin información suficiente para determinar cómo se calculó. AOIF considera que el valor intrínseco no puede estimarse con rigor a partir de los datos aportados y califica el margen de seguridad como insuficiente.
+No es posible estimar responsablemente un valor intrínseco con la información recibida. AOIF señala que faltan, entre otros elementos, precio y acciones diluidas de referencia, deuda neta conciliada y una base suficiente para valorar el negocio. El FCF yield informado como 0% requiere verificación y no permite sustentar una valoración por flujo de caja.
 
-Un marco de valoración apropiado requeriría:
+### Referencias observadas
 
-- Valorar por segmento, dada la combinación de bebidas y proximidad, usando datos financieros consistentes.
-- Contrastar múltiplos de beneficios y EV/EBITDA con crecimiento, márgenes, reinversión y retornos sobre capital comparables.
-- Estimar el valor mediante flujos de caja solo después de obtener una serie conciliada de FCF, inversión de capital, capital de trabajo y deuda neta.
+- DDD reporta una cotización de **USD 126,345 al 2026-12-01**.
+- El consenso observado de precio objetivo es **USD 137,73**.
+- Los objetivos observados abarcan **USD 106–158**; se utilizan como extremos de escenarios, no como valor intrínseco.
+- AOIF reporta P/E de **23,54x** y EV/EBITDA de **8,9x**, pero sin fecha, fuente ni metodología especificadas.
 
-### Escenarios observados
+La diferencia entre la cotización y el consenso medio no constituye una estimación independiente de valor ni prueba un error de valoración. No se dispone de información suficiente para una sensibilidad cuantitativa fiable.
 
-DDD ofrece referencias de objetivos de analistas a un horizonte del 2027-11-20, con fecha de análisis 2026-11-20:
+**Metodología a desarrollar cuando haya datos compatibles:**
 
-| Escenario | Precio objetivo | Interpretación |
-|---|---:|---|
-| Bajista | USD 106 | Extremo bajo del rango de analistas observado; no es una valoración intrínseca. |
-| Alcista | USD 158 | Extremo alto del rango de analistas observado; no es una valoración intrínseca. |
+1. Conciliar flujos de caja operativos, inversión de capital y FCF por período.
+2. Estimar crecimiento orgánico por segmento y país, márgenes y reinversión necesaria.
+3. Validar deuda neta, EBITDA y acciones diluidas a una fecha común.
+4. Contrastar una valoración por flujo de caja descontado con múltiplos comparables, documentando supuestos y sensibilidades.
 
-El consenso observado es USD 137,4, con rango de USD 106–158 al 2026-11-20. La cotización disponible no está incluida en los datos aportados, por lo que no puede calcularse el retorno implícito desde el precio de mercado ni el margen de seguridad. Los escenarios son anclas de mercado, no proyecciones fundamentales independientes.
+Hasta completar estas verificaciones, el margen de seguridad se considera insuficiente o no estimable.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cuál es el crecimiento comparable de ingresos por segmento, volumen, precio y geografía?
-2. ¿Qué períodos y definiciones respaldan las cifras AOIF de crecimiento de ingresos, margen operativo y ROIC?
-3. ¿Cuáles son los retornos sobre capital por segmento y qué oportunidades de reinversión existen?
-4. ¿Cuál es la serie comparable de FCF y qué parte de su variación procede de capital de trabajo, inversión de capital u otros factores?
-5. ¿Cuál es la deuda bruta, la caja, la deuda neta y la cobertura de intereses, con unidades y conciliación consistentes?
-6. ¿Qué explica la cifra de cobertura de intereses reportada como 0 para el TTM terminado el 2026-09-30?
-7. ¿Cómo se componen la remuneración ejecutiva, la participación de insiders y el consejo de administración?
-8. ¿Qué supuestos sustentan la evaluación cualitativa del moat y la posición de liderazgo?
-9. ¿Cuál era la cotización de FMX al 2026-11-20 y cómo se relaciona con el consenso de objetivos de analistas?
-10. ¿Qué evidencia financiera futura permitiría distinguir crecimiento sostenible de cambios temporales en precios, mezcla o capital de trabajo?
+1. ¿Cuál es el crecimiento orgánico por segmento y país, y qué mercado direccionable y nivel de penetración sustentan la expansión?
+2. ¿Qué retornos sobre capital obtiene FEMSA por segmento y cuánto capital debe reinvertir para mantener el crecimiento?
+3. ¿Cómo evolucionan volúmenes, precios, mezcla de productos y promociones en bebidas?
+4. ¿Cuáles son las ventas comparables, aperturas, productividad y economía unitaria de las tiendas?
+5. ¿Qué cifras conciliadas de flujo operativo, inversión de capital y FCF existen por ejercicio y para el período TTM?
+6. ¿Cuáles son la deuda neta, el EBITDA y las métricas de cobertura calculados con períodos, moneda y definiciones compatibles?
+7. ¿Cuál es la evolución comparable de márgenes por segmento y qué efecto tienen costos de insumos y distribución?
+8. ¿Cómo se estructura la relación comercial con Coca-Cola y qué riesgos existen respecto de sus términos y abastecimiento?
+9. ¿Qué evidencia respalda las calificaciones de liderazgo, moat, alineamiento de insiders y asignación de capital?
+10. ¿Cuál es la fuente, fecha y metodología de las métricas AOIF de crecimiento, margen operativo, ROIC, P/E, EV/EBITDA y FCF yield?
+
+**Conclusión de investigación:** la evidencia permite describir un grupo diversificado con crecimiento reportado y algunos indicadores financieros positivos, pero no validar todavía la calidad del crecimiento, la generación de caja, los retornos sobre capital ni una valoración intrínseca.
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[ABEV|Ambev S.A.]], [[CL|Colgate-Palmolive Company]], [[COST|Costco Wholesale Corporation]], [[DEO|Diageo plc]]
+- **Same Sector**: [[ABEV|Ambev S.A.]], [[CL|Colgate-Palmolive Company]], [[COST|Costco Wholesale Corporation]], [[DEO|Diageo plc]], [[KMB|Kimberly-Clark Corporation]], [[KO|The Coca-Cola Company]], [[MDLZ|Mondelez International, Inc.]], [[MO|Altria Group, Inc.]], [[PM|Philip Morris International Inc.]], [[SYY|Sysco Corporation]], [[TGT|Target Corporation]], [[WMT|Walmart Inc.]]
 - **Same Industry**: [[ABEV|Ambev S.A.]]
