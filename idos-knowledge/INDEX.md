@@ -7,7 +7,7 @@ aliases:
 
 # IDOS Company Index
 
-Total: 179 companies tracked
+Total: 180 companies tracked
 
 ## Basic Materials
 - 📄 [[AEM|Agnico Eagle Mines Limited]]
@@ -71,6 +71,7 @@ Total: 179 companies tracked
 - 📄 [[KO|The Coca-Cola Company]]
 - 📄 [[MDLZ|Mondelez International, Inc.]]
 - 📄 [[MO|Altria Group, Inc.]]
+- 📄 [[PG|The Procter & Gamble Company]]
 - 📄 [[PM|Philip Morris International Inc.]]
 - 📄 [[SYY|Sysco Corporation]]
 - 📄 [[TGT|Target Corporation]]
@@ -166,7 +167,6 @@ Total: 179 companies tracked
 - 📄 [[UNP|Union Pacific Corporation]]
 
 ## Other
-- 📄 [[PG|The Procter & Gamble Company]]
 - ⏳ [[XLE|State Street Energy Select Sector SPDR ETF]]
 - ⏳ [[XLF|State Street Financial Select Sector SPDR ETF]]
 
@@ -196,6 +196,7 @@ Total: 179 companies tracked
 - 📄 [[MSFT|Microsoft Corporation]]
 - 📄 [[MSI|Motorola Solutions, Inc.]]
 - 📄 [[NVDA|NVIDIA Corporation]]
+- 📄 [[PAGS|PagSeguro Digital Ltd.]]
 - 📄 [[PANW|Palo Alto Networks, Inc.]]
 - 📄 [[SNOW|Snowflake Inc.]]
 - 📄 [[SONY|Sony Group Corporation]]

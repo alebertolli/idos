@@ -1,143 +1,136 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El margen bruto TTM terminado el 2027-09-30 queda más de 1,0 punto
-      porcentual por debajo del TTM terminado el 2026-09-30.
+  - condition: El crecimiento de ventas orgánicas del ejercicio fiscal 2027 es inferior
+      a 2,0%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Dos publicaciones consecutivas disponibles antes de la fecha objetivo
-      muestran una disminución interanual del margen bruto.
+  - condition: El volumen orgánico acumulado del ejercicio fiscal 2027 es negativo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen bruto TTM terminado el 2027-09-30 queda más de 1,0 punto porcentual
-    por debajo del TTM terminado el 2026-09-30.
-  - Dos publicaciones consecutivas disponibles antes de la fecha objetivo muestran
-    una disminución interanual del margen bruto.
+  - El crecimiento de ventas orgánicas del ejercicio fiscal 2027 es inferior a 2,0%.
+  - El volumen orgánico acumulado del ejercicio fiscal 2027 es negativo.
   horizon: medio
   id: H1-OPP-MB-PG
   opportunity_id: OPP-MB-PG
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-09-30'
-    expected: -1.0
+    deadline: '2027-06-30'
+    expected: 3.0
     met: null
-    metric: Variación del margen bruto TTM frente al TTM terminado el 2026-09-30
-    prediction: En la publicación de resultados que permita calcular el TTM terminado
-      el 2027-09-30, el margen bruto será como mínimo el margen bruto TTM informado
-      para 2026-09-30 menos 1,0 punto porcentual.
-    unit: puntos porcentuales como máximo de caída
-  priority: critical
+    metric: Crecimiento de ventas orgánicas en el ejercicio fiscal 2027
+    prediction: En el ejercicio fiscal que termina el 2027-06-30, las ventas orgánicas
+      crecerán al menos 3,0% frente al ejercicio fiscal 2026 y el volumen orgánico
+      no será negativo.
+    unit: '% interanual como mínimo'
+  priority: important
   probability: 0.5
-  rationale: La información de StockAnalysis para el período terminado el 2026-09-30
-    indica que el margen bruto TTM está por debajo del FY 2025. Esa diferencia señala
-    presión, pero por sí sola no demuestra un deterioro persistente. La hipótesis
-    es que, si la presión no se intensifica, el margen se estabilizará cerca de su
-    nivel TTM de referencia; no se dispone de datos para atribuirlo a un mecanismo
-    operativo específico.
-  review_trigger: Dejar de creerla si una publicación de resultados disponible antes
-    del 2027-09-30 muestra que el margen bruto TTM ha caído más de 1,0 punto porcentual
-    frente al nivel TTM del 2026-09-30.
+  rationale: La tesis plantea que la cartera de marcas y la escala de distribución
+    pueden sostener la demanda. El paquete disponible no cuantifica penetración ni
+    crecimiento futuro, por lo que el crecimiento orgánico y sus componentes deben
+    verificarse en los resultados publicados.
+  review_trigger: Dejar de creerla si dos informes trimestrales consecutivos publicados
+    antes del 2027-06-30 muestran volumen orgánico negativo, o si PG reduce su previsión
+    de crecimiento orgánico para el ejercicio fiscal 2027 por debajo de 2,0%.
   secondary_hypotheses: []
-  statement: PG conservará la mayor parte de su margen bruto TTM pese a la compresión
-    observada frente al ejercicio fiscal 2025.
+  statement: PG mantendrá crecimiento orgánico de ventas durante el ejercicio fiscal
+    2027, apoyado en la capacidad de sus marcas y su escala para sostener precios
+    y volumen.
   status: ACTIVE
   ticker: PG
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El FCF TTM terminado el 2027-09-30 es negativo.
+  - condition: El FCF del ejercicio fiscal 2027 crece menos de 2,0% interanual.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El FCF TTM terminado el 2027-09-30 es inferior al nivel TTM terminado
-      el 2026-09-30.
+  - condition: El FCF del ejercicio fiscal 2027 es inferior al del ejercicio fiscal
+      2026.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El FCF TTM terminado el 2027-09-30 es negativo.
-  - El FCF TTM terminado el 2027-09-30 es inferior al nivel TTM terminado el 2026-09-30.
+  - El FCF del ejercicio fiscal 2027 crece menos de 2,0% interanual.
+  - El FCF del ejercicio fiscal 2027 es inferior al del ejercicio fiscal 2026.
   horizon: medio
   id: H2-OPP-MB-PG
   opportunity_id: OPP-MB-PG
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-09-30'
-    expected: 0.0
+    deadline: '2027-06-30'
+    expected: 5.0
     met: null
-    metric: Cambio porcentual del FCF TTM frente al TTM terminado el 2026-09-30
-    prediction: El FCF TTM informado para el período terminado el 2027-09-30 será
-      positivo y al menos igual al FCF TTM informado por StockAnalysis para el 2026-09-30.
-    unit: porcentaje como mínimo; FCF TTM también debe ser positivo
+    metric: Crecimiento interanual del FCF del ejercicio fiscal 2027
+    prediction: El flujo de caja libre del ejercicio fiscal que termina el 2027-06-30,
+      definido como flujo de caja operativo menos inversiones de capital, será al
+      menos 5,0% superior al del ejercicio fiscal 2026.
+    unit: '% como mínimo'
   priority: critical
   probability: 0.5
-  rationale: La evidencia proporcionada señala FCF positivo y crecimiento reportado
-    moderado. Esto respalda la posibilidad de continuidad, pero no permite identificar
-    la contribución de beneficios, capital circulante, inversión o asignación de capital.
-    La hipótesis se limita a comprobar si la generación de caja se sostiene, sin asumir
-    un mecanismo aún no documentado.
-  review_trigger: Dejar de creerla si una publicación disponible antes del 2027-09-30
-    presenta FCF TTM negativo, o si el FCF TTM terminado el 2027-09-30 queda por debajo
-    del nivel de referencia del 2026-09-30.
+  rationale: La evidencia disponible señala crecimiento moderado del FCF TTM, pero
+    no permite determinar si es sostenible. Si las ventas se mantienen y la disciplina
+    operativa limita el consumo de efectivo, el FCF debería crecer frente al ejercicio
+    fiscal 2026; la comparación anual permitirá comprobarlo.
+  review_trigger: Dejar de creerla si PG reduce su previsión de FCF para el ejercicio
+    fiscal 2027 por debajo del FCF reportado en el ejercicio fiscal 2026, o si dos
+    informes trimestrales consecutivos muestran una caída interanual del FCF acumulado.
   secondary_hypotheses:
   - H1-OPP-MB-PG
-  statement: PG mantendrá FCF TTM positivo y evitará una contracción frente al nivel
-    de referencia informado para el período terminado el 2026-09-30.
+  statement: PG convertirá el crecimiento de ventas en mayor flujo de caja libre durante
+    el ejercicio fiscal 2027.
   status: ACTIVE
   ticker: PG
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de PG menos la rentabilidad total del S&P 500
-      es inferior a 5 puntos porcentuales entre las fechas indicadas.
+  - condition: La rentabilidad total de PG no supera la de XLP en el periodo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La rentabilidad relativa de PG es negativa durante el período.
+  - condition: La rentabilidad total de PG queda al menos 3 puntos porcentuales por
+      debajo de la de XLP.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de PG menos la rentabilidad total del S&P 500 es inferior
-    a 5 puntos porcentuales entre las fechas indicadas.
-  - La rentabilidad relativa de PG es negativa durante el período.
+  - La rentabilidad total de PG no supera la de XLP en el periodo.
+  - La rentabilidad total de PG queda al menos 3 puntos porcentuales por debajo de
+    la de XLP.
   horizon: medio
   id: H3-OPP-MB-PG
   opportunity_id: OPP-MB-PG
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-20'
-    expected: 5.0
+    deadline: '2027-12-02'
+    expected: 3.0
     met: null
-    metric: Rentabilidad total relativa de PG frente al S&P 500
-    prediction: Desde el 2026-11-20 hasta el 2027-11-20, la rentabilidad total de
-      PG, incluidos dividendos, superará en al menos 5 puntos porcentuales la rentabilidad
-      total del S&P 500 durante el mismo período.
-    unit: puntos porcentuales como mínimo en 12 meses
-  priority: important
+    metric: Rentabilidad total de PG menos rentabilidad total de XLP
+    prediction: Desde el cierre del 2026-12-02 hasta el cierre del 2027-12-02, la
+      rentabilidad total de PG, con dividendos reinvertidos, superará la rentabilidad
+      total de XLP en al menos 3 puntos porcentuales.
+    unit: puntos porcentuales en 12 meses como mínimo
+  priority: informational
   probability: 0.5
-  rationale: La tesis plantea que el mercado podría estar interpretando la compresión
-    del margen y el crecimiento moderado del FCF como señales de deterioro duradero,
-    pero la evidencia disponible no demuestra que ese deterioro sea persistente ni
-    que la valoración lo refleje en exceso. Si las métricas operativas y de caja se
-    mantienen, una revisión de expectativas podría favorecer la rentabilidad relativa.
-    La falta de datos de valoración hace que esta sea una hipótesis por comprobar,
-    no una conclusión sobre infravaloración.
-  review_trigger: Dejar de creerla si al 2027-11-20 la rentabilidad total de PG no
-    supera en 5 puntos porcentuales la del S&P 500; reevaluarla antes si H1 o H2 se
-    falsifica.
+  rationale: 'Si la capacidad de las marcas y la generación de caja se mantienen,
+    la acción podría atraer demanda relativa frente a una referencia sectorial defensiva.
+    Esta hipótesis no presupone que la valoración actual sea atractiva: contrasta
+    directamente el desempeño de mercado de PG con el de XLP.'
+  review_trigger: Dejar de creerla si, antes del 2027-12-02, la rentabilidad total
+    acumulada de PG queda 8 puntos porcentuales o más por debajo de la de XLP, medida
+    desde el cierre del 2026-12-02.
   secondary_hypotheses:
   - H1-OPP-MB-PG
   - H2-OPP-MB-PG
-  statement: Si PG sostiene el margen bruto y el FCF, su rentabilidad total a 12 meses
-    será superior a la del mercado amplio; esta hipótesis de valoración es provisional
-    porque el paquete no aporta datos de precio, valoración ni expectativas incorporadas.
+  statement: La acción de PG ofrecerá una rentabilidad total superior a la del ETF
+    Consumer Staples Select Sector SPDR (XLP) durante los 12 meses posteriores a la
+    fecha de corte.
   status: ACTIVE
   ticker: PG
   version: 1

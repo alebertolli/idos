@@ -1,0 +1,34 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación requerida'
+- 'Market error: No se valida un error de valoración: el consenso y la cotización
+  son referencias observadas, no una estimación de valor intrínseco.'
+- 'Thesis: Petrobras es una compañía integrada de exploración y producción, refinación,
+  transporte, marketing y gas, según el resumen financiero. La evidencia financiera
+  reportada muestra FCF positivo en TTM y m'
+generated_at: '2026-12-02T11:52:55.913451-03:00'
+id: ass-f97c1ce8
+recommendation: REVIEW
+risks:
+- fuente: StockAnalysis, financials, período Current al 2026-09-30.
+  riesgo: 'La deuda neta reportada sigue siendo negativa como caja neta: -299869 en
+    Current al 2026-09-30; las unidades y la comparabilidad con EBITDA no están establecidas
+    en la evidencia entregada.'
+  url: https://stockanalysis.com/stocks/pbr/financials/
+- fuente: StockAnalysis, statistics, período TTM al 2026-09-30.
+  riesgo: El paquete reporta current ratio de 0,9 al 2026-09-30, inferior a 1; la
+    definición no permite por sí sola evaluar composición, vencimientos o liquidez
+    disponible.
+  url: https://stockanalysis.com/stocks/PBR/statistics/
+- fuente: yfinance, historial de cotización, período 2025-10-31/2026-10-30.
+  riesgo: El momentum de precio a 12 meses fue 89,433% y la volatilidad de 90 días
+    fue 43,155% al 2026-10-30; son observaciones de mercado y no evidencia de crecimiento
+    operativo.
+  url: https://finance.yahoo.com/quote/PBR/history/
+- riesgo: La evidencia suministrada no cuantifica exposición a precios de commodities,
+    necesidades de inversión, riesgos regulatorios o decisiones de asignación de capital;
+    son áreas abiertas para diligencia.
+score: 55
+status: COMPLETED
+version: '3.0'

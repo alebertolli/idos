@@ -1,145 +1,6 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Los ingresos TTM reportados al 2027-10-31 son inferiores a USD 13.696
-      millones.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La empresa informa crecimiento interanual de ingresos inferior al 10%
-      en dos trimestres consecutivos antes de la fecha objetivo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - Los ingresos TTM reportados al 2027-10-31 son inferiores a USD 13.696 millones.
-  - La empresa informa crecimiento interanual de ingresos inferior al 10% en dos trimestres
-    consecutivos antes de la fecha objetivo.
-  horizon: medio
-  id: H1-OPP-MB-PANW
-  opportunity_id: OPP-MB-PANW
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-11-30'
-    expected: 13696.0
-    met: null
-    metric: Ingresos TTM reportados
-    prediction: En los resultados publicados para el periodo TTM terminado el 2027-10-31,
-      los ingresos reportados serán al menos un 10% superiores a los del TTM terminado
-      el 2026-10-31, es decir, alcanzarán al menos USD 13.696 millones.
-    unit: USD millones; mínimo para representar aproximadamente 10% de crecimiento
-      interanual
-  priority: critical
-  probability: 0.5
-  rationale: Los ingresos TTM reportados al 2026-10-31 fueron de USD 12.451 millones.
-    La diversificación de soluciones podría sostener la expansión, pero los datos
-    disponibles no demuestran qué productos o segmentos impulsan el crecimiento ni
-    si este es sostenible.
-  review_trigger: Dejar de creerla si un informe trimestral publicado antes del 2027-11-30
-    muestra crecimiento interanual de ingresos inferior al 8% y la dirección reduce
-    su previsión de ingresos para el ejercicio en curso.
-  secondary_hypotheses: []
-  statement: Palo Alto Networks mantendrá un crecimiento de ingresos de dos dígitos
-    durante los próximos doce meses, apoyado por la demanda de ciberseguridad de red,
-    acceso seguro y protección cloud.
-  status: ACTIVE
-  ticker: PANW
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El margen de FCF TTM reportado al 2027-10-31 es igual o inferior al
-      30%.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El FCF TTM cae por debajo de USD 4.109 millones cuando los ingresos
-      TTM alcanzan al menos USD 13.696 millones.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El margen de FCF TTM reportado al 2027-10-31 es igual o inferior al 30%.
-  - El FCF TTM cae por debajo de USD 4.109 millones cuando los ingresos TTM alcanzan
-    al menos USD 13.696 millones.
-  horizon: medio
-  id: H2-OPP-MB-PANW
-  opportunity_id: OPP-MB-PANW
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-11-30'
-    expected: 30.0
-    met: null
-    metric: Margen de FCF TTM
-    prediction: El margen de FCF TTM al 2027-10-31 será superior al 30%; si los ingresos
-      alcanzan el mínimo previsto en H1, esto implica un FCF superior a USD 4.109
-      millones.
-    unit: '%; umbral estrictamente superior'
-  priority: critical
-  probability: 0.5
-  rationale: El FCF TTM al 2026-10-31 fue de USD 4.268 millones, equivalente a aproximadamente
-    34,3% de los ingresos TTM de USD 12.451 millones. Ese nivel ofrece una base cuantitativa
-    favorable, aunque no basta para demostrar que sea sostenible y puede variar por
-    capital circulante, inversión y compensación en acciones.
-  review_trigger: Dejar de creerla si dos informes trimestrales consecutivos publicados
-    antes del 2027-11-30 muestran un margen de FCF TTM inferior al 30%, o si la empresa
-    revisa a la baja su previsión anual de FCF.
-  secondary_hypotheses:
-  - H1-OPP-MB-PANW
-  statement: Palo Alto Networks conservará una elevada generación de flujo de caja
-    libre, con un margen de FCF superior al 30% durante el periodo TTM que termina
-    en octubre de 2027.
-  status: ACTIVE
-  ticker: PANW
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El margen neto TTM al 2027-10-31 es igual o inferior al 5%.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El beneficio neto TTM al 2027-10-31 es inferior a USD 685 millones,
-      incluso si los ingresos superan USD 13.696 millones.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El margen neto TTM al 2027-10-31 es igual o inferior al 5%.
-  - El beneficio neto TTM al 2027-10-31 es inferior a USD 685 millones, incluso si
-    los ingresos superan USD 13.696 millones.
-  horizon: medio
-  id: H3-OPP-MB-PANW
-  opportunity_id: OPP-MB-PANW
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-11-30'
-    expected: 5.0
-    met: null
-    metric: Margen neto TTM
-    prediction: El margen neto TTM reportado al 2027-10-31 será superior al 5%, equivalente
-      a un beneficio neto superior a USD 685 millones si los ingresos TTM alcanzan
-      USD 13.696 millones.
-    unit: '%; umbral estrictamente superior'
-  priority: important
-  probability: 0.5
-  rationale: El beneficio neto TTM al 2026-10-31 fue de USD 455 millones frente a
-    ingresos de USD 12.451 millones, un margen neto aproximado de 3,65%. La diferencia
-    entre ese margen y la elevada generación de FCF hace relevante comprobar si los
-    beneficios contables crecen, sin asumir que la brecha se cerrará automáticamente.
-  review_trigger: Dejar de creerla si los resultados publicados para el segundo trimestre
-    fiscal de 2027 muestran que el margen neto TTM permanece por debajo del 4% y la
-    dirección no presenta una vía cuantificada de mejora.
-  secondary_hypotheses:
-  - H1-OPP-MB-PANW
-  statement: La rentabilidad contable de Palo Alto Networks mejorará, y su margen
-    neto TTM superará el 5% para octubre de 2027.
-  status: ACTIVE
-  ticker: PANW
-  version: 1
-- confidence: 0.0
-  falsification:
   - condition: La rentabilidad total de PANW menos la del Nasdaq-100 durante el periodo
       indicado es inferior a 10 puntos porcentuales.
     metric: ''
@@ -184,6 +45,149 @@ hypotheses:
   - H3-OPP-MB-PANW
   statement: La acción de Palo Alto Networks tendrá una rentabilidad total superior
     a la del Nasdaq-100 durante los doce meses siguientes al corte de investigación.
+  status: ACTIVE
+  ticker: PANW
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El crecimiento interanual de ingresos del ejercicio fiscal 2027 es
+      inferior al 12%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La compañía no publica ingresos comparables para los ejercicios fiscales
+      2026 y 2027 antes de la fecha objetivo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El crecimiento interanual de ingresos del ejercicio fiscal 2027 es inferior al
+    12%.
+  - La compañía no publica ingresos comparables para los ejercicios fiscales 2026
+    y 2027 antes de la fecha objetivo.
+  horizon: medio
+  id: H1-OPP-MB-PANW
+  opportunity_id: OPP-MB-PANW
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-09-15'
+    expected: 12.0
+    met: null
+    metric: Crecimiento interanual de ingresos del ejercicio fiscal 2027
+    prediction: Los ingresos consolidados del ejercicio fiscal terminado el 2027-07-31
+      serán al menos un 12% superiores a los del ejercicio fiscal terminado el 2026-07-31,
+      según los estados financieros publicados antes del 2027-09-15.
+    unit: porcentaje mínimo
+  priority: critical
+  probability: 0.5
+  rationale: La compañía ofrece productos en varias áreas de ciberseguridad, lo que
+    podría sostener la demanda y el crecimiento de ingresos. Sin embargo, la información
+    disponible no permite verificar su cuota de mercado ni su ventaja competitiva;
+    esta hipótesis pone a prueba si el crecimiento se mantiene pese a esas incertidumbres.
+  review_trigger: Dejar de creerla si los resultados del ejercicio fiscal 2027 muestran
+    un crecimiento interanual de ingresos inferior al 12%, o si una revisión de previsiones
+    antes del 2027-09-15 indica que no se alcanzará ese umbral.
+  secondary_hypotheses: []
+  statement: Palo Alto Networks mantendrá un crecimiento de ingresos de dos dígitos
+    durante el ejercicio fiscal 2027.
+  status: ACTIVE
+  ticker: PANW
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El margen bruto TTM del período terminado el 2027-10-31 es inferior
+      al 68,5%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La compañía deja de divulgar datos suficientes para calcular el margen
+      bruto TTM con criterios comparables.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El margen bruto TTM del período terminado el 2027-10-31 es inferior al 68,5%.
+  - La compañía deja de divulgar datos suficientes para calcular el margen bruto TTM
+    con criterios comparables.
+  horizon: medio
+  id: H2-OPP-MB-PANW
+  opportunity_id: OPP-MB-PANW
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-15'
+    expected: 68.5
+    met: null
+    metric: Margen bruto TTM
+    prediction: El margen bruto TTM correspondiente al período terminado el 2027-10-31
+      será de al menos el 68,5%, según estados financieros publicados antes del 2027-12-15.
+    unit: porcentaje mínimo
+  priority: critical
+  probability: 0.5
+  rationale: El margen bruto TTM informado al 2026-10-31 era del 68,96%, inferior
+    al 73,42% del ejercicio fiscal 2025. La hipótesis es que el crecimiento del negocio
+    no continuará acompañado de una erosión marcada del margen bruto; la estabilización
+    puede comprobarse en los estados financieros posteriores.
+  review_trigger: Dejar de creerla cuando los resultados publicados para el período
+    terminado el 2027-10-31 indiquen un margen bruto TTM inferior al 68,5%, o si antes
+    de esa fecha dos trimestres consecutivos reportan un margen bruto inferior al
+    68%.
+  secondary_hypotheses: []
+  statement: El margen bruto TTM de Palo Alto Networks dejará de deteriorarse y se
+    estabilizará en torno a su nivel observado al 2026-10-31.
+  status: ACTIVE
+  ticker: PANW
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El rendimiento total de PANW supera al del Nasdaq-100, o queda menos
+      de 5 puntos porcentuales por debajo, en el período especificado.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: No es posible calcular rendimientos comparables usando precios de cierre
+      ajustados por eventos corporativos y dividendos para ambas referencias.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El rendimiento total de PANW supera al del Nasdaq-100, o queda menos de 5 puntos
+    porcentuales por debajo, en el período especificado.
+  - No es posible calcular rendimientos comparables usando precios de cierre ajustados
+    por eventos corporativos y dividendos para ambas referencias.
+  horizon: medio
+  id: H3-OPP-MB-PANW
+  opportunity_id: OPP-MB-PANW
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-02'
+    expected: -5.0
+    met: null
+    metric: Rendimiento total de PANW menos rendimiento total del Nasdaq-100
+    prediction: Entre el cierre del mercado del 2026-12-02 y el del 2027-12-02, el
+      rendimiento total de PANW, incluidos dividendos si los hubiera, será al menos
+      5 puntos porcentuales inferior al rendimiento total del Nasdaq-100 en el mismo
+      intervalo.
+    unit: puntos porcentuales o menos
+  priority: important
+  probability: 0.5
+  rationale: El beneficio neto TTM informado al 2026-10-31 era de USD 455 millones,
+    frente a USD 1.134 millones en el ejercicio fiscal 2025, y el margen bruto TTM
+    había descendido frente a FY 2025. Si el mercado interpreta esa combinación como
+    un riesgo para la conversión del crecimiento en beneficios, la acción podría rendir
+    menos que un índice amplio de tecnología. Es una hipótesis de mercado, no una
+    afirmación sobre la valoración actual.
+  review_trigger: Dejar de creerla el 2027-12-02 si PANW no ha quedado al menos 5
+    puntos porcentuales por debajo del Nasdaq-100 en rendimiento total, o antes si
+    los resultados publicados muestran una recuperación del beneficio neto TTM hasta
+    al menos USD 1.134 millones sin deterioro del margen bruto TTM.
+  secondary_hypotheses:
+  - H2-OPP-MB-PANW
+  statement: La rentabilidad bursátil de PANW quedará rezagada frente al Nasdaq-100
+    durante los 12 meses siguientes al corte, si la presión sobre beneficios y márgenes
+    persiste.
   status: ACTIVE
   ticker: PANW
   version: 1

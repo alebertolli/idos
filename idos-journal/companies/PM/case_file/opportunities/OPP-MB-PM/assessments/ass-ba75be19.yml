@@ -1,0 +1,34 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación requerida'
+- 'Market error: No puede establecerse un error de valoración con la evidencia disponible:
+  el consenso es una referencia de mercado, no una valoración intrínseca.'
+- 'Thesis: La tesis a investigar es si el crecimiento de ingresos y FCF observado
+  puede mantenerse mediante los productos sin humo, preservando márgenes y retornos
+  de capital. El paquete describe las marcas IQOS'
+generated_at: '2026-12-02T12:00:48.745218-03:00'
+id: ass-ba75be19
+recommendation: REVIEW
+risks:
+- evidencia: StockAnalysis, período terminado 2026-09-30.
+  riesgo: 'Apalancamiento: la deuda total reportada supera el efectivo e inversiones
+    al 2026-09-30, aunque no se dispone de EBITDA compatible dentro de los campos
+    permitidos para calcular deuda neta/EBITDA.'
+  sources:
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/pm/financials/
+- evidencia: StockAnalysis, TTM al 2026-09-30.
+  riesgo: La cobertura de intereses reportada como 0 al 2026-09-30 requiere verificación;
+    el paquete no proporciona el gasto por intereses para recalcularla.
+  sources:
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/PM/statistics/
+- evidencia: No se proporcionan datos segmentarios, de mercado direccionable o de
+    inversión y retornos incrementales.
+  riesgo: El paquete no permite evaluar penetración, crecimiento por categoría, exposición
+    regulatoria, erosión competitiva ni retornos sobre el capital invertido.
+  sources: []
+score: 69.97
+status: COMPLETED
+version: '3.0'

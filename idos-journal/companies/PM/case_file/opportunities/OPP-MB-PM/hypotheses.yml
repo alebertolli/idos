@@ -1,200 +1,203 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El aumento de la participación de productos sin combustión frente a
-      2026 es inferior a 1,0 punto porcentual.
+  - condition: Los ingresos netos de productos sin humo a tipos de cambio constantes
+      crecen menos del 10% en 2027 frente a 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Los ingresos netos orgánicos de productos sin combustión disminuyen
-      en 2027 frente a 2026.
+  - condition: La compañía no publica datos que permitan calcular o verificar el crecimiento
+      de ingresos sin humo para esos ejercicios.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El aumento de la participación de productos sin combustión frente a 2026 es inferior
-    a 1,0 punto porcentual.
-  - Los ingresos netos orgánicos de productos sin combustión disminuyen en 2027 frente
-    a 2026.
+  - Los ingresos netos de productos sin humo a tipos de cambio constantes crecen menos
+    del 10% en 2027 frente a 2026.
+  - La compañía no publica datos que permitan calcular o verificar el crecimiento
+    de ingresos sin humo para esos ejercicios.
   horizon: medio
   id: H1-OPP-MB-PM
   opportunity_id: OPP-MB-PM
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-02-15'
-    expected: 3.0
+    deadline: '2028-03-31'
+    expected: 10.0
     met: null
-    metric: Aumento de la participación de productos sin combustión en los ingresos
-      netos orgánicos
-    prediction: En el ejercicio fiscal 2027, los ingresos netos orgánicos de productos
-      sin combustión representarán al menos un 3,0% más de los ingresos netos orgánicos
-      totales que en el ejercicio fiscal 2026, según las cifras comparables publicadas
-      por la empresa.
-    unit: puntos porcentuales frente al ejercicio fiscal 2026
+    metric: Crecimiento interanual de ingresos netos de productos sin humo a tipos
+      de cambio constantes
+    prediction: En el ejercicio terminado el 2027-12-31, los ingresos netos de productos
+      sin humo a tipos de cambio constantes aumentarán al menos un 10% frente a 2026,
+      según la definición que publique la compañía.
+    unit: porcentaje mínimo
   priority: critical
   probability: 0.5
-  rationale: La ampliación de la base de consumidores y la disponibilidad de productos
-    sin combustión pueden impulsar su contribución a los ingresos, mientras la migración
-    desde cigarrillos tradicionales ofrece una vía de crecimiento. El riesgo central
-    es que la adopción se desacelere por preferencias de los consumidores, competencia
-    o restricciones regulatorias.
-  review_trigger: Dejar de creerla si los resultados anuales de 2027 muestran un aumento
-    inferior a 1,0 punto porcentual frente a 2026, o si la empresa informa que la
-    adopción o disponibilidad de estos productos se ha deteriorado de forma persistente.
-  secondary_hypotheses: []
-  statement: La adopción de productos sin combustión seguirá aumentando y elevará
-    su peso en los ingresos de Philip Morris International durante 2027.
+  rationale: IQOS, VEEV y ZYN ofrecen vías de crecimiento distintas de los cigarrillos
+    combustibles. Si la expansión comercial y la demanda de estas marcas se mantienen,
+    deberían traducirse en crecimiento agregado de ingresos sin humo. El contexto
+    disponible identifica las marcas, pero no aporta datos suficientes de penetración,
+    retención o cuota; por ello, esta hipótesis requiere validación con resultados
+    publicados.
+  review_trigger: Dejar de creerla si los resultados anuales de 2027, publicados como
+    máximo el 2028-03-31, muestran crecimiento inferior al 10% a tipos de cambio constantes
+    o no permiten verificarlo.
+  secondary_hypotheses:
+  - H2-OPP-MB-PM
+  statement: 'Los productos sin humo seguirán siendo un motor de crecimiento: sus
+    ingresos netos crecerán en 2027 frente a 2026, medidos a tipos de cambio constantes.'
   status: ACTIVE
   ticker: PM
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El flujo de caja libre de los doce meses terminados el 2027-12-31 es
-      inferior al de los doce meses terminados el 2026-09-30.
+  - condition: El volumen comparable de productos sin humo crece menos del 8% en 2027
+      frente a 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La empresa no puede reconciliar la variación del flujo de caja libre
-      con sus estados financieros publicados o cambia la definición de la métrica
-      sin presentar comparativos.
+  - condition: La compañía no divulga volúmenes comparables de productos sin humo
+      para ambos ejercicios.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El flujo de caja libre de los doce meses terminados el 2027-12-31 es inferior
-    al de los doce meses terminados el 2026-09-30.
-  - La empresa no puede reconciliar la variación del flujo de caja libre con sus estados
-    financieros publicados o cambia la definición de la métrica sin presentar comparativos.
+  - El volumen comparable de productos sin humo crece menos del 8% en 2027 frente
+    a 2026.
+  - La compañía no divulga volúmenes comparables de productos sin humo para ambos
+    ejercicios.
   horizon: medio
   id: H2-OPP-MB-PM
   opportunity_id: OPP-MB-PM
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-02-15'
-    expected: 5.0
+    deadline: '2028-03-31'
+    expected: 8.0
     met: null
-    metric: Crecimiento del flujo de caja libre de los últimos doce meses
-    prediction: El flujo de caja libre de los doce meses terminados el 2027-12-31
-      será al menos un 5% superior al de los doce meses terminados el 2026-09-30,
-      usando la definición de flujo de caja libre divulgada por la empresa y cifras
-      comparables.
-    unit: por ciento frente a los doce meses terminados el 2026-09-30
-  priority: critical
+    metric: Crecimiento interanual del volumen comparable de productos sin humo
+    prediction: El volumen total de productos sin humo vendido en 2027 aumentará al
+      menos un 8% frente a 2026, usando la métrica de volumen comparable que publique
+      Philip Morris International.
+    unit: porcentaje mínimo
+  priority: important
   probability: 0.5
-  rationale: Una cartera de marcas estable y la generación de caja del negocio tradicional
-    pueden financiar inversiones en productos sin combustión y dividendos. La tesis
-    falla si el capital de trabajo, la inversión necesaria o una menor rentabilidad
-    operativa absorben ese flujo.
-  review_trigger: Dejar de creerla si el flujo de caja libre comparable cae frente
-    al periodo de referencia o si dos informes trimestrales consecutivos muestran
-    una caída interanual atribuible a debilidad operativa, inversión estructuralmente
-    mayor o absorción persistente de capital de trabajo.
-  secondary_hypotheses:
-  - H1-OPP-MB-PM
-  statement: PM mantendrá una generación de flujo de caja libre creciente, suficiente
-    para sostener la inversión y las distribuciones de capital sin deteriorar sustancialmente
-    su conversión de caja.
+  rationale: Un aumento de volumen indicaría que la expansión de IQOS, VEEV y ZYN
+    se acompaña de mayor demanda o adopción, y no solo de precios más altos. El material
+    disponible no informa penetración, retención ni cuota, por lo que los volúmenes
+    reportados son una prueba directa del mecanismo comercial.
+  review_trigger: Dejar de creerla si los resultados anuales de 2027, publicados como
+    máximo el 2028-03-31, muestran crecimiento de volumen inferior al 8% o una caída
+    del volumen comparable.
+  secondary_hypotheses: []
+  statement: El volumen de productos sin humo crecerá lo suficiente para respaldar
+    el crecimiento de ingresos, sin depender exclusivamente de aumentos de precio
+    o mezcla.
   status: ACTIVE
   ticker: PM
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de PM supera la del índice de referencia en menos
-      de 3 puntos porcentuales.
+  - condition: El flujo de caja libre comparable de 2027 crece menos del 8% frente
+      a 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La rentabilidad total de PM queda por debajo de la del índice durante
-      el periodo.
+  - condition: El margen operativo ajustado de 2027 cae más de 100 puntos básicos
+      frente a 2026.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: Cambios de definición o de perímetro impiden comparar ambas métricas
+      entre ejercicios.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de PM supera la del índice de referencia en menos de 3 puntos
-    porcentuales.
-  - La rentabilidad total de PM queda por debajo de la del índice durante el periodo.
+  - El flujo de caja libre comparable de 2027 crece menos del 8% frente a 2026.
+  - El margen operativo ajustado de 2027 cae más de 100 puntos básicos frente a 2026.
+  - Cambios de definición o de perímetro impiden comparar ambas métricas entre ejercicios.
   horizon: medio
   id: H3-OPP-MB-PM
   opportunity_id: OPP-MB-PM
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-19'
+    deadline: '2028-03-31'
     expected: 8.0
     met: null
-    metric: Rentabilidad total relativa de PM frente al S&P 500 Consumer Staples
-    prediction: Entre el cierre del 2026-11-20 y el cierre del 2027-11-19, la rentabilidad
-      total de PM, incluidos dividendos reinvertidos, superará en al menos 8 puntos
-      porcentuales la del índice S&P 500 Consumer Staples, calculada en dólares estadounidenses.
-    unit: puntos porcentuales en doce meses
-  priority: important
+    metric: Crecimiento del flujo de caja libre y variación del margen operativo ajustado
+    prediction: En 2027, el flujo de caja libre —definido como flujo de caja operativo
+      menos inversiones en activos fijos, salvo que la empresa publique otra definición
+      comparable— crecerá al menos un 8% frente a 2026, y el margen operativo ajustado
+      no caerá más de 100 puntos básicos frente a 2026.
+    unit: porcentaje mínimo de crecimiento del flujo de caja libre; caída del margen
+      no superior a 100 puntos básicos
+  priority: critical
   probability: 0.5
-  rationale: Si la compañía mantiene el crecimiento de productos sin combustión y
-    la generación de caja, los inversores podrían reducir el descuento aplicado por
-    los riesgos de transición y regulación. La rentabilidad también dependerá de cambios
-    en tipos de interés, preferencias de riesgo y noticias regulatorias.
-  review_trigger: Dejar de creerla al cierre del 2027-11-19 si la ventaja de rentabilidad
-    total frente al índice es inferior a 3 puntos porcentuales; una pérdida relativa
-    frente al índice constituye una refutación más contundente.
+  rationale: Si las ventas adicionales generan caja y no exigen un aumento desproporcionado
+    de costes, inversión o capital circulante, el flujo de caja libre debería crecer.
+    La tesis depende también de que la inversión para desarrollar y comercializar
+    los productos sin humo no erosione los márgenes consolidados.
+  review_trigger: Dejar de creerla cuando los resultados anuales de 2027, publicados
+    como máximo el 2028-03-31, incumplan cualquiera de los dos umbrales o no permitan
+    una comparación consistente.
   secondary_hypotheses:
   - H1-OPP-MB-PM
   - H2-OPP-MB-PM
-  statement: El mercado reconocerá la resiliencia de la generación de caja y el avance
-    de la transición de PM, dando lugar a una rentabilidad total superior a la del
-    mercado amplio de consumo defensivo en los siguientes doce meses.
+  statement: El crecimiento de productos sin humo se convertirá en crecimiento de
+    flujo de caja libre sin deteriorar materialmente el margen operativo ajustado
+    del grupo.
   status: ACTIVE
   ticker: PM
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: No se produce una reducción de al menos 2 puntos porcentuales en la
-      guía de crecimiento orgánico de ingresos netos dentro del horizonte.
+  - condition: El rendimiento total de PM menos el rendimiento total de XLP es inferior
+      a 5 puntos porcentuales durante el periodo indicado.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La empresa reduce la guía, pero atribuye el cambio exclusivamente a
-      factores distintos de la regulación o de restricciones de productos sin combustión.
+  - condition: No se pueden obtener precios ajustados por dividendos y distribuciones
+      para comparar ambos activos en la misma moneda y fechas.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - No se produce una reducción de al menos 2 puntos porcentuales en la guía de crecimiento
-    orgánico de ingresos netos dentro del horizonte.
-  - La empresa reduce la guía, pero atribuye el cambio exclusivamente a factores distintos
-    de la regulación o de restricciones de productos sin combustión.
-  horizon: largo
+  - El rendimiento total de PM menos el rendimiento total de XLP es inferior a 5 puntos
+    porcentuales durante el periodo indicado.
+  - No se pueden obtener precios ajustados por dividendos y distribuciones para comparar
+    ambos activos en la misma moneda y fechas.
+  horizon: medio
   id: H4-OPP-MB-PM
   opportunity_id: OPP-MB-PM
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-11-20'
-    expected: 2.0
+    deadline: '2027-12-02'
+    expected: 5.0
     met: null
-    metric: Reducción de la guía de crecimiento orgánico de ingresos netos atribuida
-      a regulación
-    prediction: Antes del 2028-11-20, PM reducirá al menos una vez en 2 puntos porcentuales
-      o más su guía de crecimiento orgánico de ingresos netos para el ejercicio en
-      curso, y atribuirá públicamente parte de la reducción a cambios regulatorios
-      o restricciones de comercialización de productos sin combustión.
-    unit: puntos porcentuales o más
-  priority: important
+    metric: Rendimiento total de PM menos rendimiento total de XLP
+    prediction: Entre el 2026-12-02 y el 2027-12-02, el rendimiento total de PM, con
+      dividendos reinvertidos, superará en al menos 5 puntos porcentuales el rendimiento
+      total del Consumer Staples Select Sector SPDR Fund (XLP), calculado en dólares
+      estadounidenses.
+    unit: puntos porcentuales mínimos
+  priority: informational
   probability: 0.5
-  rationale: La disponibilidad y comercialización de productos de nicotina dependen
-    de autorizaciones y normas que pueden variar por jurisdicción. Una restricción
-    relevante puede frenar la adopción y ventas, aunque la diversificación geográfica
-    podría amortiguar su impacto.
-  review_trigger: Dejar de creerla el 2028-11-20 si no se ha cumplido la predicción;
-    también dejar de creerla antes si la empresa confirma que no anticipa un impacto
-    material de restricciones regulatorias sobre sus productos sin combustión durante
-    el horizonte.
+  rationale: 'Si el mercado considera que el crecimiento y la caja son sostenibles,
+    la acción podría obtener un rendimiento superior al de un referente de consumo
+    defensivo. Esta hipótesis es de mercado y no presupone que la valoración actual
+    sea atractiva: comprueba un resultado relativo observable, que también puede verse
+    afectado por cambios de múltiplos, tipos de interés y noticias específicas.'
+  review_trigger: Dejar de creerla el 2027-12-02 si la diferencia de rendimiento total
+    frente a XLP es inferior a 5 puntos porcentuales.
   secondary_hypotheses:
   - H1-OPP-MB-PM
-  statement: La exposición regulatoria limitará el crecimiento de los productos sin
-    combustión en al menos un mercado material, y el riesgo se reflejará en una reducción
-    de la guía corporativa de crecimiento orgánico.
+  - H3-OPP-MB-PM
+  statement: La continuidad del crecimiento de productos sin humo y de la generación
+    de caja se reflejará en un rendimiento total para el accionista superior al del
+    sector de consumo defensivo.
   status: ACTIVE
   ticker: PM
   version: 1

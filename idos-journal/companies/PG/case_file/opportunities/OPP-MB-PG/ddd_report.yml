@@ -1,166 +1,205 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - La variación del margen bruto y el crecimiento moderado de FCF justifican investigar
-    la persistencia de los resultados, pero no demuestran una tendencia estructural.
-  - Los extremos de analistas se usan como anclas de escenarios de mercado, no como
-    valoraciones intrínsecas.
-  - FCF TTM reportado de 15,340 y margen bruto TTM de 50.59%, con período terminado
-    2026-09-30; StockAnalysis.
-  - FCF de FY 2026 de 15,147 y FY 2025 de 14,044, con períodos terminados 2026-06-30
-    y 2025-06-30; StockAnalysis.
-  - Precio USD 161.57 al 2026-10-30 y rango de objetivos USD 151–190 observado el
-    2026-11-20; resumen financiero, fuentes Yahoo Finance y StockAnalysis.
+  - El FCF positivo observado sugiere capacidad actual de autofinanciamiento, pero
+    no demuestra retornos incrementales ni crecimiento futuro.
+  - Las anclas de escenarios son extremos observados del consenso, no resultados garantizados
+    ni valoraciones propias.
+  - Precio de USD 171.96 con fecha 2026-12-01, fuente yfinance.
+  - Consenso de objetivos de USD 151 a USD 197, media y mediana USD 177.26, observado
+    el 2026-12-02.
+  - Ingresos TTM de USD 87,922 millones, FCF TTM de USD 15,340 millones y utilidad
+    neta TTM de USD 15,736 millones, período terminado 2026-09-30; fuente StockAnalysis.
+  - 'El modelo de negocio resumido comprende cinco segmentos: Beauty; Grooming; Health
+    Care; Fabric & Home Care; y Baby, Feminine & Family Care.'
   preguntas_abiertas:
-  - '¿Qué explican los cambios de margen y FCF: precio, volumen, mezcla, costos, capital
-    de trabajo u otros factores?'
-  - ¿Cuáles son el mercado direccionable, la penetración, los retornos sobre capital
-    y la necesidad de reinversión?
-  - ¿Qué muestran las series completas de deuda, acciones diluidas y resultados comparables
-    para validar apalancamiento y dilución?
-catalizadores_previos: &id001 []
+  - ¿Cuál es la penetración, cuota y tamaño de mercado por segmento y geografía?
+  - ¿Qué retornos sobre capital obtiene la empresa y cómo evolucionan frente al costo
+    de capital?
+  - ¿Cuánto capital se reinvierte y qué proporción se destina a dividendos, recompras
+    o adquisiciones?
+  - ¿Qué explican la cobertura de intereses reportada como cero y la falta de historia
+    de acciones diluidas?
+catalizadores_previos: &id001
+- descripcion: ''
+  generated_at: '2026-11-20T18:16:26.058865-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-PG
+  probabilidad_anterior: null
+- descripcion: ''
+  generated_at: '2026-11-20T18:16:26.058865-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-PG
+  probabilidad_anterior: null
 clasificacion_oportunidad:
-  categoria: Investigación fundamental requerida; calidad operativa observable, pero
-    evidencia insuficiente para validar una tesis de multibagger.
-  justificacion: El paquete muestra generación positiva de FCF y márgenes brutos cercanos
-    al 51%, pero no aporta evidencia suficiente sobre mercado direccionable, penetración,
-    retornos sobre capital o crecimiento estructural.
+  categoria: RESEARCH_REQUIRED
+  justificacion: El paquete asigna perfil multibaggers y prioridad 80.32; ese puntaje
+    es una señal de investigación, no evidencia de que PG tenga características de
+    alto crecimiento.
 comparativa_catalizadores: []
 dominio_business_quality:
-  analisis: El paquete reporta FCF positivo de 15,340 y margen bruto TTM de 50.59%,
-    ambos al 2026-09-30. No contiene datos suficientes para evaluar retornos sobre
-    capital, reinversión, moat, erosión competitiva, productos, geografía o mercado
-    direccionable.
-  rating: Calidad operativa observable, validación incompleta
+  analisis: La empresa comercializa productos de consumo en cinco segmentos y el paquete
+    identifica varias marcas; esto describe amplitud de negocio, pero no prueba moat,
+    poder de fijación de precios o penetración. FCF TTM reportado de USD 15,340 millones
+    y margen bruto TTM de 50.59% al 2026-09-30 son observaciones favorables de escala
+    y generación de caja, sin datos suficientes para medir retornos sobre capital
+    o reinversión.
+  rating: Calidad operativa potencial, evidencia incompleta
 dominio_catalizadores:
-- catalizador: El crecimiento reportado del FCF en FY 2026 fue positivo frente a FY
-    2025.
-  evidencia: FCF de 15,147 en FY 2026 y 14,044 en FY 2025; períodos fiscales terminados
-    2026-06-30 y 2025-06-30, respectivamente; StockAnalysis.
-  hito: Verificar en períodos futuros si el crecimiento y la conversión de caja se
-    mantienen.
-- catalizador: El consenso de analistas ofrece un rango de objetivos observable en
-    USD.
-  evidencia: Rango USD 151–190, observado el 2026-11-20; resumen financiero, fuentes
-    StockAnalysis y Yahoo Finance.
-  hito: Revisar cambios de objetivos junto con resultados financieros publicados;
-    el paquete no aporta estimaciones de resultados.
+- analisis: Los próximos datos comparables de ventas, margen bruto y FCF permitirían
+    verificar si la tendencia TTM observada continúa.
+  catalizador: Actualizaciones financieras
+- analisis: Información fechada sobre inversión, adquisiciones, dividendos y recompras
+    permitiría evaluar reinversión y asignación de capital; no está incluida en el
+    paquete.
+  catalizador: Ejecución de capital
+- analisis: La actualización del consenso y su contraste con resultados operativos
+    podría aclarar si cambia la brecha entre expectativas y evidencia.
+  catalizador: Validación de expectativas
 dominio_esg_supply_chain: {}
 dominio_financial_health: {}
 dominio_growth: {}
 dominio_management: {}
 dominio_riesgos:
-- evidencia: Current ratio 0.72, período terminado 2026-09-30; StockAnalysis.
-  implicacion: Revisar composición y vencimientos de pasivos antes de concluir sobre
-    liquidez.
-  riesgo: La liquidez corriente reportada es inferior a 1; el paquete no incluye activos
-    y pasivos corrientes desglosados para verificar el cálculo.
-- evidencia: 50.59% TTM al 2026-09-30 frente a 51.34% en FY 2025; StockAnalysis.
-  implicacion: El paquete no desglosa precios, volúmenes, mezcla ni costos para identificar
-    la causa.
-  riesgo: El margen bruto TTM reportado es inferior al de FY 2025.
-- evidencia: Faltan historia de ingresos FY 2023 y serie de acciones; EBITDA no está
-    entre los campos permitidos para este ratio.
-  implicacion: Estos aspectos permanecen sin resolver, no se interpretan como ausencia
-    de riesgo.
-  riesgo: No hay datos suficientes en los campos permitidos para validar crecimiento
-    de ingresos a tres años, dilución o deuda neta/EBITDA.
+- analisis: El margen bruto reportado pasó de 51.34% en FY 2025 a 50.87% en FY 2026
+    y 50.59% TTM al 2026-09-30; la serie no identifica causas ni permite atribuir
+    sostenibilidad.
+  riesgo: Crecimiento y márgenes
+- analisis: El current ratio reportado fue 0.72x y la deuda neta inferible con datos
+    del proveedor equivale a USD 23,560 millones al 2026-09-30; el paquete no permite
+    evaluar vencimientos o covenants.
+  riesgo: Liquidez y deuda
+- analisis: La cobertura de intereses aparece como 0 en las estadísticas TTM al 2026-09-30,
+    pero faltan EBIT e intereses compatibles para validar o interpretar ese dato.
+  riesgo: Calidad de datos de cobertura
+- analisis: El precio objetivo consensuado tiene un rango amplio de USD 151–197 al
+    2026-12-02; no se suministra metodología ni fundamentos de cada extremo.
+  riesgo: Mercado y valoración
 error_mercado:
-  catalizador_cambio: Una mejora sostenida del margen bruto junto con aceleración
-    del FCF sería evidencia para revisar la hipótesis de menor impulso; el paquete
-    no documenta catalizadores corporativos concretos.
-  conclusion_error_valoracion: 'No se valida un error de valoración: el paquete ofrece
-    consenso de analistas, pero no un método de valoración propio ni evidencia suficiente
-    para juzgar si el consenso refleja correctamente los fundamentales.'
-  consenso_actual: 'El consenso de analistas observado el 2026-11-20 registra objetivo
-    medio de USD 175.31 y rango de USD 151 a USD 190; la cotización observada fue
-    USD 161.57 al 2026-10-30. Fuentes: StockAnalysis y Yahoo Finance, resumen financiero.'
-  hipotesis_contraria: 'La compresión del margen bruto TTM frente a FY 2025 y el crecimiento
-    moderado del FCF podrían ser indicios de menor impulso operativo; no bastan para
-    demostrar que el mercado subestima un deterioro duradero. Fuente: StockAnalysis,
-    período terminado 2026-09-30 y ejercicios fiscales indicados.'
-  razonamiento: La cotización y los objetivos de analistas son observaciones de mercado,
-    no estimaciones intrínsecas. El historial financiero disponible describe resultados,
-    pero no permite evaluar penetración, retornos sobre capital o expectativas de
-    crecimiento incorporadas en el precio.
-generated_at: '2026-11-20T18:16:26.058865-03:00'
+  catalizador_cambio: Una actualización verificable de ventas, márgenes, FCF y asignación
+    de capital permitiría contrastar la evolución operativa con las expectativas observadas.
+  conclusion_error_valoracion: No se valida un error de valoración con la evidencia
+    disponible; el rango de analistas es una referencia observada, no una valoración
+    intrínseca.
+  consenso_actual: La cotización observada fue USD 171.96 al 2026-12-01; el consenso
+    de precio objetivo reportado el 2026-12-02 fue USD 177.26, con rango USD 151–197.
+  hipotesis_contraria: La evidencia financiera disponible muestra crecimiento moderado
+    de FCF TTM reportado, pero no permite establecer si el mercado subestima o sobreestima
+    el crecimiento sostenible, la reinversión ni los retornos incrementales sobre
+    capital.
+  razonamiento: El precio observado y el consenso están en USD, pero el paquete no
+    aporta múltiplos, estimaciones detalladas ni un método de valoración defendible
+    para concluir que la cotización esté equivocada.
+generated_at: '2026-12-02T11:55:21.325255-03:00'
 integridad_tesis: {}
 opinion_valoracion: ''
 opp_id: OPP-MB-PG
 prompt_inputs:
-  business_model: ''
+  business_model: 'The Procter & Gamble Company provides branded consumer packaged
+    goods worldwide. It operates through five segments: Beauty; Grooming; Health Care;
+    Fabric & Home Care; and Baby, Feminine & Family Care. The company offers conditioners,
+    shampoos, styling aids, and treatments under the Head & Shoulders, Herbal Essences,
+    Pantene, and Rejoice brands; antiperspirants, deodorants, and personal cleansing
+    products under the Native, Old Spice, Safeguard, and Secret brands; and facial
+    moisturizers, cleaners, and treatments under the Olay and SK-II brands. It also
+    provides blades, razors, shave products, appliances, and other grooming products
+    under the Braun, Gillette, and Venus brands. In addition, the company offers toothbrushes,
+    toothpastes, and other oral care products under the Crest and Oral-B brands; and
+    gastrointestinal, pain relief, rapid diagnostics, respiratory, vitamins/minerals/supplements,
+    and other personal health care products under the Metamucil, Neurobion, Pepto-Bismol,
+    and Vicks brands. Further, it provides fabric enhancers, and laundry additives
+    and detergents under the Ariel, Downy, Gain, and Tide brands; and air and dish
+    care, P&G professional, and surface care under the Cascade, Dawn, Fairy, Febreze,
+    Mr. Clean, and Swiffer brands. Additionally, the company offers baby wipes, taped
+    diapers, and pants under the Luvs and Pampers brands; adult incontinence and menstrual
+    care products under the Always, Always Discreet, and Tampax brands; and paper
+    towels, tissues, and toilet papers under the Bounty, Charmin, and Puffs brands.
+    It sells its products through mass merchandisers, social ecommerce channels, grocery
+    and specialty beauty stores, membership club stores, drug and department stores,
+    distributors, wholesalers, airport duty-free and high-frequency stores, pharmacies,
+    electronics stores, and professional channels, as well as directly to consumers.
+    The company was founded in 1837 and is headquartered in Cincinnati, Ohio.'
   ceo_tenure: 0
   debt_to_equity: 0.7
   fcf_adjusted: null
   insider_ownership: 0
   name: The Procter & Gamble Company
   operating_margin: 24.88
-  pe_ratio: 25.61
+  pe_ratio: 25.92
   products: ''
   revenue: 87920000000.0
   revenue_growth: 3.52
-  roic: 21.88
-  sector: ''
+  roic: 22.03
+  sector: Consumer Defensive
   ticker: PG
 ratios_investigados:
 - formula: (revenue_t / revenue_t-3)^(1/3) - 1
   inputs:
-    revenue_history: Hay observaciones fechadas desde FY 2024, pero no una fila FY
-      2023 utilizable.
-  limitations: Falta revenue FY 2023 en la historia suministrada; no se puede calcular
-    una CAGR de tres años con períodos compatibles.
+    revenue_history: null
+  limitations: La historia disponible contiene FY 2024, FY 2025 y FY 2026, pero no
+    un punto fechado FY 2023 para ingresos; falta el período t-3 requerido.
   metric: revenue_cagr_3y_pct
   period_end: null
-  sources:
-  - name: StockAnalysis
-    url: https://stockanalysis.com/stocks/pg/financials/
+  sources: []
   status: unavailable
   unit: percent
   value: null
-- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
-    a sus inputs de evidencia.
+- formula: Crecimiento de FCF reportado por el proveedor; no se recalcula entre períodos
+    no comparables.
+  inputs:
+    fcf_growth_history: 2.66
+  limitations: Valor reportado para TTM al 2026-09-30. No se proporciona definición
+    de la base comparativa del proveedor, por lo que no se interpreta como crecimiento
+    interanual calculado independientemente.
   metric: fcf_growth_pct
-  period_end: '2026-06-30'
+  period_end: '2026-09-30'
   sources:
-  - name: StockAnalysis
+  - name: StockAnalysis, estados financieros
     url: https://stockanalysis.com/stocks/pg/financials/
-  status: unavailable
+  status: reported
   unit: percent
-  value: null
+  value: 2.66
 - limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
     a sus inputs de evidencia.
   metric: fcf_conversion_pct
   period_end: '2026-09-30'
   sources:
-  - name: StockAnalysis
+  - name: StockAnalysis, estadísticas financieras
+    url: https://stockanalysis.com/stocks/PG/statistics/
+  - name: StockAnalysis, estados financieros
     url: https://stockanalysis.com/stocks/pg/financials/
   status: unavailable
   unit: percent
   value: null
-- formula: (total_debt - cash_and_equivalents) / EBITDA
-  inputs:
-    net_cash_history:
-      Current al 2026-09-30: -23560.0
-    total_debt_history:
-      Current al 2026-09-30: 38925.0
-  limitations: EBITDA no figura entre los campos permitidos para este ratio; la deuda
-    neta no puede dividirse por EBITDA sin usar un input no autorizado.
+- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
+    a sus inputs de evidencia.
   metric: net_debt_ebitda
   period_end: '2026-09-30'
   sources:
-  - name: StockAnalysis
+  - name: StockAnalysis, estados financieros
     url: https://stockanalysis.com/stocks/pg/financials/
+  - name: StockAnalysis, estadísticas financieras
+    url: https://stockanalysis.com/stocks/PG/statistics/
   status: unavailable
   unit: x
   value: null
 - formula: (diluted_shares_t / diluted_shares_t-1) - 1
-  inputs: {}
-  limitations: No se proporciona diluted_shares_history ni una serie comparable de
-    acciones diluidas con fuente y períodos; las acciones en circulación actuales
-    no bastan para calcular dilución interanual.
+  inputs:
+    diluted_shares: null
+    diluted_shares_history: null
+    shares_outstanding: 2320000000
+    shares_outstanding_history: null
+  limitations: Sólo se aporta shares_outstanding actual al 2026-09-30; falta una observación
+    previa comparable y no hay historial de acciones diluidas.
   metric: dilution_yoy_pct
   period_end: null
-  sources: []
+  sources:
+  - name: StockAnalysis, estadísticas financieras
+    url: https://stockanalysis.com/stocks/PG/statistics/
   status: unavailable
   unit: percent
   value: null
@@ -195,17 +234,300 @@ ratios_investigados:
   unit: percent
   value: null
 research_input_snapshot:
-  analysis_as_of_date: '2026-11-20'
-  business_model: ''
+  analysis_as_of_date: '2026-12-02'
+  business_model: 'The Procter & Gamble Company provides branded consumer packaged
+    goods worldwide. It operates through five segments: Beauty; Grooming; Health Care;
+    Fabric & Home Care; and Baby, Feminine & Family Care. The company offers conditioners,
+    shampoos, styling aids, and treatments under the Head & Shoulders, Herbal Essences,
+    Pantene, and Rejoice brands; antiperspirants, deodorants, and personal cleansing
+    products under the Native, Old Spice, Safeguard, and Secret brands; and facial
+    moisturizers, cleaners, and treatments under the Olay and SK-II brands. It also
+    provides blades, razors, shave products, appliances, and other grooming products
+    under the Braun, Gillette, and Venus brands. In addition, the company offers toothbrushes,
+    toothpastes, and other oral care products under the Crest and Oral-B brands; and
+    gastrointestinal, pain relief, rapid diagnostics, respiratory, vitamins/minerals/supplements,
+    and other personal health care products under the Metamucil, Neurobion, Pepto-Bismol,
+    and Vicks brands. Further, it provides fabric enhancers, and laundry additives
+    and detergents under the Ariel, Downy, Gain, and Tide brands; and air and dish
+    care, P&G professional, and surface care under the Cascade, Dawn, Fairy, Febreze,
+    Mr. Clean, and Swiffer brands. Additionally, the company offers baby wipes, taped
+    diapers, and pants under the Luvs and Pampers brands; adult incontinence and menstrual
+    care products under the Always, Always Discreet, and Tampax brands; and paper
+    towels, tissues, and toilet papers under the Bounty, Charmin, and Puffs brands.
+    It sells its products through mass merchandisers, social ecommerce channels, grocery
+    and specialty beauty stores, membership club stores, drug and department stores,
+    distributors, wholesalers, airport duty-free and high-frequency stores, pharmacies,
+    electronics stores, and professional channels, as well as directly to consumers.
+    The company was founded in 1837 and is headquartered in Cincinnati, Ohio.'
   capital_allocation: N/A
   ceo_tenure: 0
-  current_price: 161.57000732421875
-  current_price_as_of_date: '2026-10-30'
+  current_price: 171.9600067138672
+  current_price_as_of_date: '2026-12-01'
   current_price_source: yfinance
   debt_maturity_profile: N/A
   debt_to_equity: 0.7
   excess_return_roic_wacc: null
-  existing_wiki: ''
+  existing_wiki: '## 1. Visión General de la Compañía
+
+
+    **The Procter & Gamble Company (PG)** es una compañía de bienes de consumo básico
+    que diseña, fabrica y comercializa productos de consumo recurrente bajo marcas
+    reconocidas. Su negocio incluye productos para el cuidado del hogar, cuidado personal
+    y salud. Atiende a hogares y consumidores individuales, y vende también a minoristas
+    y cadenas de supermercados. [AOIF, análisis del negocio; fecha no indicada]
+
+
+    La cadena de valor descrita comprende investigación y desarrollo, abastecimiento
+    de materias primas y empaques, fabricación, marketing y gestión de marcas, además
+    de distribución. El paquete de investigación no especifica la distribución geográfica
+    de ingresos ni operaciones.
+
+
+    ## 2. Modelo de Negocio y Posición Competitiva
+
+
+    Los principales drivers de ingresos identificados son el **volumen vendido** y
+    los **precios y la mezcla de productos**. La recurrencia de la demanda, las marcas
+    reconocidas, la escala de fabricación y distribución, la innovación y la inversión
+    publicitaria son elementos que pueden respaldar la posición competitiva de la
+    compañía. [AOIF, análisis del negocio y competitivo; fecha no indicada]
+
+
+    La evaluación AOIF caracteriza a P&G como líder competitivo, con un moat amplio.
+    Esta valoración es una conclusión del análisis recibido, no una medida cuantitativa
+    independiente. La industria se describe como madura y defensiva, pero competitiva:
+    la innovación, los precios, los costos y la respuesta del consumidor son factores
+    relevantes. [AOIF, análisis competitivo; fecha no indicada]
+
+
+    No se proporcionaron compañías comparables ni competidores específicos; por ello,
+    no se añaden [[wikilinks]] a otras compañías.
+
+
+    ## 3. Perfil Financiero
+
+
+    | Métrica | Valor | Período / fecha | Fuente y observaciones |
+
+    |---|---:|---|---|
+
+    | Ingresos, crecimiento | 3,52% | Período no especificado | AOIF; no se define
+    la base temporal ni la metodología |
+
+    | Margen operativo | 24,88% | Período no especificado | AOIF |
+
+    | ROIC | 21,88% | Período no especificado | AOIF |
+
+    | Margen bruto | 50,59% | TTM al 2026-09-30 | StockAnalysis, según DDD |
+
+    | Margen bruto | 51,34% | FY 2025 | StockAnalysis, según DDD |
+
+    | Flujo de caja libre (FCF) | 15.340 | TTM al 2026-09-30 | StockAnalysis, según
+    DDD; unidad no especificada en el paquete |
+
+    | FCF | 15.147 | FY 2026, terminado el 2026-06-30 | StockAnalysis, según DDD;
+    unidad no especificada |
+
+    | FCF | 14.044 | FY 2025, terminado el 2025-06-30 | StockAnalysis, según DDD;
+    unidad no especificada |
+
+    | Current ratio | 0,72 | Al 2026-09-30 | StockAnalysis, según DDD |
+
+
+    El paquete informa FCF positivo y crecimiento de FCF entre FY 2025 y FY 2026,
+    pero no aporta un análisis de sus componentes ni una serie suficiente para establecer
+    la persistencia de esa tendencia. DDD también señala que el margen bruto TTM está
+    por debajo del registrado en FY 2025; no proporciona un desglose que permita atribuir
+    el cambio a precios, volumen, mezcla, costos u otros factores.
+
+
+    La liquidez corriente reportada es inferior a 1. El paquete no incluye el detalle
+    de activos y pasivos corrientes, vencimientos de deuda, deuda neta, apalancamiento
+    ni composición del capital; por ello, no permite evaluar integralmente la liquidez
+    o la estructura de capital. Tampoco contiene una serie comparable de acciones
+    diluidas para medir la dilución.
+
+
+    ## 4. Management y Gobierno Corporativo
+
+
+    AOIF califica la calidad del management como buena y la asignación de capital
+    como creadora de valor; también caracteriza el alineamiento de insiders como moderado.
+    El análisis vincula la evaluación favorable con la escala operativa y la inversión
+    sostenida en marcas e innovación. Estas son valoraciones del análisis proporcionado:
+    no se incluyen nombres de ejecutivos, métricas de compensación, propiedad accionaria
+    de insiders ni evidencia detallada de decisiones de capital. [AOIF, evaluación
+    del management; fecha no indicada]
+
+
+    No se aportan datos sobre composición, independencia, comités o funcionamiento
+    del board. Estos aspectos quedan pendientes de investigación.
+
+
+    ## 5. Tesis de Inversión
+
+
+    **Caso alcista — hipótesis por validar**
+
+
+    - La demanda recurrente de productos de consumo básico y la fortaleza de las marcas
+    podrían respaldar la resiliencia del negocio. La evaluación AOIF identifica marcas
+    reconocidas, escala de fabricación y distribución, innovación e inversión publicitaria
+    como fuentes potenciales de ventaja competitiva. [AOIF, análisis del negocio y
+    competitivo; fecha no indicada]
+
+    - La rentabilidad reportada es elevada en las métricas disponibles: margen operativo
+    de 24,88% y ROIC de 21,88%, aunque el período y la metodología no están especificados.
+    [AOIF, análisis financiero]
+
+    - La compañía generó FCF positivo: 15.147 en FY 2026 frente a 14.044 en FY 2025,
+    según los datos de StockAnalysis recogidos en DDD. La comparación es consistente
+    con un aumento interanual, pero el paquete no presenta una serie más larga ni
+    una explicación de los factores que lo impulsaron.
+
+    - El consenso observado ofrece referencias de mercado: precio objetivo medio de
+    USD 175,31 y rango de USD 151 a USD 190 al 2026-11-20. Estos objetivos no constituyen
+    una estimación de valor intrínseco. [StockAnalysis y Yahoo Finance, según DDD]
+
+
+    La evidencia respalda una calidad operativa observable, pero no basta para validar
+    la durabilidad del crecimiento, la evolución de márgenes o el rendimiento esperado
+    de la acción. DDD clasifica la oportunidad como investigación fundamental requerida
+    y asigna un score general de 59.
+
+
+    ## 6. Riesgos y Contra-Tesis
+
+
+    **Caso bajista — hipótesis por validar**
+
+
+    - El margen bruto TTM de 50,59% al 2026-09-30 fue inferior al 51,34% de FY 2025.
+    Sin un desglose de precio, volumen, mezcla y costos, no se puede determinar si
+    se trata de una fluctuación o de un deterioro persistente. [StockAnalysis, según
+    DDD]
+
+    - El aumento de los costos de materias primas, empaques, transporte o fabricación
+    podría presionar los márgenes. AOIF califica estos riesgos de negocio con impacto
+    y probabilidad medios. [AOIF, evaluación de riesgos; fecha no indicada]
+
+    - Pérdida de cuota frente a competidores o marcas privadas, o menor aceptación
+    de aumentos de precios, podría afectar el volumen y la mezcla. AOIF también califica
+    este riesgo con impacto y probabilidad medios. [AOIF, evaluación de riesgos; fecha
+    no indicada]
+
+    - El current ratio de 0,72 al 2026-09-30 señala que la razón corriente reportada
+    es inferior a 1. Sin el detalle de activos, pasivos y vencimientos, no es posible
+    concluir sobre la capacidad de atender obligaciones de corto plazo. [StockAnalysis,
+    según DDD]
+
+    - El crecimiento moderado del FCF y la falta de explicación de sus impulsores
+    dejan abierta la posibilidad de que la mejora no sea sostenible. [DDD, inferencia
+    de investigación]
+
+
+    **Triggers de falsación**
+
+
+    - FCF negativo o una caída sostenida frente a períodos comparables debilitaría
+    la hipótesis de generación de caja resiliente. [DDD]
+
+    - Un deterioro persistente del margen bruto debilitaría la hipótesis de estabilidad
+    operativa. [DDD]
+
+    - Una mejora sostenida del margen bruto junto con aceleración del FCF sería evidencia
+    para revisar la hipótesis de presión sobre la rentabilidad. [DDD]
+
+
+    ## 7. Catalizadores y Timeline
+
+
+    | Catalizador o hito | Fecha esperada | Impacto potencial | Estado de la evidencia
+    |
+
+    |---|---|---|---|
+
+    | Próximos resultados financieros: comprobar si se mantiene el crecimiento de
+    FCF observado entre FY 2025 y FY 2026 | Fecha no proporcionada | La continuidad
+    respaldaría la hipótesis de generación de caja; una reversión la debilitaría |
+    El paquete recomienda seguimiento, pero no aporta calendario ni estimaciones futuras.
+    [DDD] |
+
+    | Próximas publicaciones financieras: revisar la evolución del margen bruto y
+    sus impulsores | Fecha no proporcionada | Una recuperación sostenida podría respaldar
+    estabilidad operativa; una compresión persistente aumentaría el riesgo | No hay
+    desglose de precios, volúmenes, mezcla o costos. [DDD] |
+
+    | Actualización del consenso de analistas | Sin fecha; referencia observada al
+    2026-11-20 | Cambios en objetivos pueden mostrar variaciones de expectativas de
+    mercado, pero no determinan el valor intrínseco | Objetivo medio de USD 175,31;
+    rango de USD 151–190. Fuentes: StockAnalysis y Yahoo Finance, según DDD. |
+
+
+    ## 8. Marco de Valoración
+
+
+    El valor intrínseco **no es determinable con la información disponible**. AOIF
+    reporta múltiplos de **PER 25,61** y **EV/EBITDA 16,67**, pero no especifica período,
+    fecha de observación ni metodología. También indica un FCF yield de 0; ese dato
+    no permite cuantificar adecuadamente el rendimiento de caja sin aclarar su definición
+    y los inputs utilizados. AOIF califica el margen de seguridad como insuficiente.
+    [AOIF, análisis de valoración; fecha no indicada]
+
+
+    Para una valoración fundamentada sería pertinente contrastar un modelo de flujo
+    de caja descontado con múltiplos comparables, sujeto a la disponibilidad de datos.
+    Los supuestos clave incluirían crecimiento de ingresos, evolución de precios y
+    volumen, márgenes, reinversión, conversión de beneficios a FCF, tasa de descuento
+    y valor terminal. El paquete no contiene información suficiente para fijar esos
+    supuestos ni para construir un análisis de sensibilidad numérico.
+
+
+    El rango de USD 151–190 y el objetivo medio de USD 175,31, observados el 2026-11-20,
+    deben tratarse únicamente como referencias del consenso de analistas. DDD advierte
+    explícitamente que los extremos pueden servir como anclas de escenarios de mercado,
+    no como valoraciones intrínsecas. [StockAnalysis y Yahoo Finance, según DDD]
+
+
+    ## 9. Preguntas Abiertas y Agenda de Investigación
+
+
+    1. ¿Qué explica el cambio del margen bruto entre FY 2025 y el dato TTM al 2026-09-30:
+    precios, volumen, mezcla, costos u otros factores?
+
+    2. ¿Qué componentes explican el FCF de FY 2025 y FY 2026, y cuánto de su variación
+    proviene de resultados operativos, capital de trabajo, inversión u otros elementos?
+
+    3. ¿Cómo evolucionan por categoría y región los ingresos, volúmenes, precios y
+    cuotas de mercado? El paquete no proporciona datos geográficos ni segmentación
+    financiera.
+
+    4. ¿Cuál es el mercado direccionable, la penetración de las categorías relevantes
+    y la necesidad de reinversión para mantener marcas y capacidad competitiva?
+
+    5. ¿Cómo se comparan los retornos sobre capital con el costo de capital y qué
+    período o metodología respaldan el ROIC de 21,88% reportado por AOIF?
+
+    6. ¿Cuál es la composición de activos y pasivos corrientes y qué vencimientos
+    explican el current ratio de 0,72?
+
+    7. ¿Cuál es la deuda neta, el calendario de vencimientos y la política de capital
+    —incluidas inversiones, dividendos y recompras—?
+
+    8. ¿Cómo se calculan y a qué período corresponden el crecimiento de ingresos de
+    3,52%, los márgenes y los múltiplos reportados por AOIF?
+
+    9. ¿Cuál es la participación accionaria de insiders, cómo se estructuran sus incentivos
+    y qué características tiene el board?
+
+    10. ¿Cuál es la serie histórica comparable de acciones diluidas y cuál ha sido
+    la dilución interanual?
+
+    11. ¿Qué supuestos respaldan los objetivos de analistas y cómo cambian junto con
+    los resultados publicados? DDD no proporciona estimaciones detalladas de resultados.
+
+    12. ¿Qué compañías comparables son adecuadas para evaluar posición competitiva
+    y múltiplos? El paquete de investigación no identifica pares.'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": null, "field_sources": {"analyst_consensus":
     ["stockanalysis.com"], "beta_5y": ["stockanalysis.com"], "capex_history": ["stockanalysis.com"],
@@ -240,7 +562,7 @@ research_input_snapshot:
     ["stockanalysis.com"], "shares_outstanding": ["stockanalysis.com"], "short_pct_of_float":
     ["stockanalysis.com"], "short_ratio": ["stockanalysis.com"], "total_debt_history":
     ["stockanalysis.com"], "volume_avg": ["stockanalysis.com"]}, "observations": {},
-    "observed_at": "2026-11-20T21:15:52.759451+00:00", "period_end": "2026-09-30",
+    "observed_at": "2026-12-02T14:54:52.216890+00:00", "period_end": "2026-09-30",
     "sources_used": ["stockanalysis.com"]}'
   geography: ''
   insider_ownership: 0
@@ -251,10 +573,16 @@ research_input_snapshot:
   prior_catalysts: *id001
   products: ''
   quote_currency: USD
-  recent_events: ''
+  recent_events: 'The Procter & Gamble Company provides branded consumer packaged
+    goods worldwide. It operates through five segments: Beauty; Grooming; Health Care;
+    Fabric & Home Care; and Baby, Feminine & Family Care. The company offers conditioners,
+    shampoos, styling aids, and treatments under the Head & Shoulders, Herbal Essences,
+    Pantene, and Rejoice brands; antiperspirants, deodorants, and personal cleansing
+    products under the Native, Old Spice, Safeguard, and Secret brands; and facial
+    moisturizers, cleaners'
   revenue: 87920000000.0
   revenue_growth: 3.52
-  roic: 21.88
+  roic: 22.03
   scenario_financial_evidence:
     source_observations:
       cash_and_investments_history:
@@ -395,137 +723,152 @@ research_input_snapshot:
         unit: null
     validated_metric_observations: {}
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    190.0, "low": 151.0, "mean": 175.31, "median": 175.31, "observed_at": "2026-11-20T18:15:56.139593-03:00",
-    "sources": [{"as_of_date": "2026-11-20", "name": "stockanalysis", "observed_at":
-    "2026-11-20T18:15:56.139593-03:00", "observed_date": "2026-11-20", "target_price":
-    175.83, "url": "https://stockanalysis.com/stocks/pg/forecast/"}, {"as_of_date":
-    "2026-11-20", "name": "yfinance", "observed_at": "2026-11-20T18:15:56.139593-03:00",
-    "observed_date": "2026-11-20", "target_price": 174.78261, "url": "https://finance.yahoo.com/quote/PG/"}]},
-    "current_quote": {"as_of_date": "2026-10-30", "currency": "USD", "price": 161.57000732421875,
-    "sources": [{"as_of_date": "2026-10-30", "name": "yfinance", "url": "https://finance.yahoo.com/quote/PG/"}]}}'
-  sector: ''
+    197.0, "low": 151.0, "mean": 177.26, "median": 177.26, "observed_at": "2026-12-02T11:54:55.236956-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T11:54:55.236956-03:00", "observed_date": "2026-12-02", "target_price":
+    177.26, "url": "https://stockanalysis.com/stocks/pg/forecast/"}, {"as_of_date":
+    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T11:54:55.236956-03:00",
+    "observed_date": "2026-12-02", "target_price": 177.26086, "url": "https://finance.yahoo.com/quote/PG/"}]},
+    "current_quote": {"as_of_date": "2026-12-01", "currency": "USD", "price": 171.9600067138672,
+    "sources": [{"as_of_date": "2026-12-01", "name": "yfinance", "url": "https://finance.yahoo.com/quote/PG/"}]}}'
+  sector: Consumer Defensive
   ticker: PG
 research_trigger:
-  discovery_snapshot_hash: d8d8bee112697f6bb621cc6fc80b87fbd29bc0907cbac39b9b2409b01469efad
+  discovery_snapshot_hash: 19af369b6052959f31a24972ceef74fb51a49f9889ca3b6aced8083f01eebbcf
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: ce2da933e07a8c7bb584a44f0d96b1814429a6d4ce0a5a665aa8e81bd9ec4d73
+    sha256: 3edd756f86f418e99f7276c583fd4ee075642141cb16090fb870014554311a50
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   trigger_type: monthly
-  triggered_at: '2026-11-20T18:16:26.058865-03:00'
+  triggered_at: '2026-12-02T11:55:21.325255-03:00'
 resumen_ejecutivo: ''
 risk_flags:
-- assessment_note: Observación para Assessment; no constituye decisión de inversión.
-  metric: current_ratio
-  observation: 0.72 al 2026-09-30, fuente StockAnalysis; no está por debajo del umbral
-    configurado.
-  threshold: below 0.5
-- assessment_note: No puede determinarse si supera el umbral.
-  metric: dilution_yoy_pct
-  observation: 'No disponible: falta serie comparable de acciones diluidas.'
+- metric: current_ratio
+  observation: 0.72x al 2026-09-30, superior al umbral configurado.
+  source:
+    name: StockAnalysis, estadísticas financieras
+    url: https://stockanalysis.com/stocks/PG/statistics/
+  threshold: below 0.5x
+- metric: dilution_yoy_pct
+  observation: 'No evaluable: falta historial comparable de acciones diluidas; acciones
+    en circulación reportadas al 2026-09-30 no bastan para calcular variación interanual.'
+  source:
+    name: StockAnalysis, estadísticas financieras
+    url: https://stockanalysis.com/stocks/PG/statistics/
   threshold: above 10%
-- assessment_note: Dato reportado no validado; no se interpreta como cobertura nula
-    confirmada.
-  metric: interest_coverage
-  observation: El proveedor reporta 0 al 2026-09-30; no se proporcionan EBIT y gasto
-    por intereses compatibles para verificarlo.
+- metric: interest_coverage
+  observation: El proveedor reporta 0 al 2026-09-30, pero no hay inputs compatibles
+    de EBIT y gasto por intereses para validarlo; tratar como señal de calidad de
+    datos, no como cobertura confirmada.
+  source:
+    name: StockAnalysis, estadísticas financieras
+    url: https://stockanalysis.com/stocks/PG/statistics/
   threshold: below 2.0x
-- assessment_note: No calcular runway con FCF positivo.
-  metric: negative_fcf_runway_months
-  observation: FCF TTM positivo de 15,340 al 2026-09-30; la condición de FCF negativo
-    no aplica a ese período.
-  threshold: below 12 months
-- assessment_note: No puede determinarse si supera el umbral.
-  metric: net_debt_ebitda
-  observation: 'No disponible: EBITDA no está entre los inputs permitidos para este
-    ratio.'
+- metric: net_debt_ebitda
+  observation: 0.94x calculado con datos TTM/actuales al 2026-09-30, inferior al umbral
+    configurado.
+  source:
+    name: StockAnalysis, estadísticas financieras
+    url: https://stockanalysis.com/stocks/PG/statistics/
   threshold: above 4.0x
-- assessment_note: No puede determinarse si supera el umbral.
-  metric: share_count_cagr_3y_pct
-  observation: 'No disponible: falta historia de acciones con observaciones fechadas
-    comparables.'
+- metric: share_count_cagr_3y_pct
+  observation: 'No evaluable: falta una serie fechada de acciones en circulación o
+    diluidas para tres años.'
+  source:
+    name: StockAnalysis, estadísticas financieras
+    url: https://stockanalysis.com/stocks/PG/statistics/
   threshold: above 5%
+- metric: negative_fcf_runway_months
+  observation: 'No aplica al dato TTM disponible: FCF reportado positivo de 15,340
+    millones al 2026-09-30.'
+  source:
+    name: StockAnalysis, estadísticas financieras
+    url: https://stockanalysis.com/stocks/PG/statistics/
+  threshold: below 12 months
 scenario_analysis:
-  as_of_date: '2026-11-20'
+  as_of_date: '2026-12-02'
   currency: USD
-  horizon_date: '2027-11-20'
+  horizon_date: '2027-12-02'
   scenarios:
   - falsifiers:
-    - Mejora sostenida del margen bruto y aceleración del FCF debilitarían esta lectura
-      adversa.
+    - Resultados comparables que demuestren mejora sostenida de ventas y margen bruto.
+    - Evidencia de crecimiento de FCF y retornos sobre capital superior a la tendencia
+      observada.
     id: BEAR
     key_assumptions:
-    - El objetivo bajo de analistas observado el 2026-11-20 se usa como ancla de escenario.
-    - El paquete no permite cuantificar cuánto del movimiento reflejaría cambios futuros
-      de fundamentales.
-    rationale: Ancla observada en el extremo bajo del rango de objetivos de analistas,
-      no valoración intrínseca propia. Es el resultado adverso relativo dentro del
-      rango observado; la compresión del margen bruto TTM frente a FY 2025 aporta
-      una señal operativa cautelosa, pero no prueba deterioro persistente.
+    - El extremo bajo del rango consensuado sigue siendo una referencia pertinente
+      al horizonte, aunque el paquete no aporta metodología del analista.
+    - No se presupone una mejora operativa que no esté documentada.
+    rationale: 'Ancla de consenso observada: extremo bajo de los objetivos de analistas
+      al 2026-12-02, no valoración intrínseca. En la misma tesis, el resultado adverso
+      sería que el crecimiento y la presión reciente sobre margen bruto no mejoren
+      lo suficiente para sostener expectativas; el paquete no cuantifica ese efecto.'
     sources:
-    - as_of_date: '2026-11-20'
-      name: StockAnalysis
+    - as_of_date: '2026-12-02'
+      name: stockanalysis, consenso de precio objetivo
       url: https://stockanalysis.com/stocks/pg/forecast/
     - as_of_date: '2026-09-30'
-      name: StockAnalysis
+      name: StockAnalysis, estados financieros
       url: https://stockanalysis.com/stocks/pg/financials/
-    target_price: 151.0
+    target_price: 151
   - falsifiers:
-    - Descenso persistente del margen bruto o deterioro del FCF debilitarían esta
-      lectura favorable.
+    - Deterioro persistente de margen bruto o FCF en períodos comparables.
+    - Resultados que no respalden las expectativas implícitas en el extremo alto del
+      consenso.
     id: BULL
     key_assumptions:
-    - El objetivo alto de analistas observado el 2026-11-20 se usa como ancla de escenario.
-    - La generación de FCF y la resiliencia del margen se mantienen; el paquete no
-      proporciona una proyección que cuantifique esa hipótesis.
-    rationale: Ancla observada en el extremo alto del rango de objetivos de analistas,
-      no valoración intrínseca propia. Es el resultado favorable relativo dentro del
-      rango observado; FCF positivo y crecimiento reportado en FY 2026 son evidencia
-      compatible con ese caso, pero no demuestran que se sostenga.
+    - El extremo alto del rango consensuado sigue siendo una referencia pertinente
+      al horizonte, aunque el paquete no aporta metodología del analista.
+    - La generación de FCF observada no se deteriora materialmente; esto es un supuesto,
+      no un pronóstico respaldado.
+    rationale: 'Ancla de consenso observada: extremo alto de los objetivos de analistas
+      al 2026-12-02, no valoración intrínseca. En la misma tesis, el resultado favorable
+      requeriría que la generación de caja y la capacidad de sostener márgenes respalden
+      expectativas más altas; el paquete no contiene estimaciones operativas que validen
+      ese resultado.'
     sources:
-    - as_of_date: '2026-11-20'
-      name: StockAnalysis
+    - as_of_date: '2026-12-02'
+      name: stockanalysis, consenso de precio objetivo
       url: https://stockanalysis.com/stocks/pg/forecast/
     - as_of_date: '2026-09-30'
-      name: StockAnalysis
-      url: https://stockanalysis.com/stocks/pg/financials/
-    target_price: 190.0
+      name: StockAnalysis, estadísticas financieras
+      url: https://stockanalysis.com/stocks/PG/statistics/
+    target_price: 197
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 59
+score_general: 65
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-11-20T18:15:56.139593-03:00'
+  calculado_at: '2026-12-02T11:54:55.236956-03:00'
   fuentes:
-    stockanalysis: 175.83
-    yfinance: 174.78261
-  mediana: 175.31
+    stockanalysis: 177.26
+    yfinance: 177.26086
+  mediana: 177.26
   n_fuentes: 2
-  promedio: 175.31
+  promedio: 177.26
   source_references:
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-11-20T18:15:56.139593-03:00'
-    observed_date: '2026-11-20'
-    target_price: 175.83
+    observed_at: '2026-12-02T11:54:55.236956-03:00'
+    observed_date: '2026-12-02'
+    target_price: 177.26
     url: https://stockanalysis.com/stocks/pg/forecast/
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: yfinance
-    observed_at: '2026-11-20T18:15:56.139593-03:00'
-    observed_date: '2026-11-20'
-    target_price: 174.78261
+    observed_at: '2026-12-02T11:54:55.236956-03:00'
+    observed_date: '2026-12-02'
+    target_price: 177.26086
     url: https://finance.yahoo.com/quote/PG/
-  target_high: 190.0
+  target_high: 197.0
   target_low: 151.0
-tesis_inversion: La evidencia disponible muestra una compañía con FCF positivo y margen
-  bruto elevado, aunque el margen TTM está por debajo de FY 2025 y el crecimiento
-  de FCF reportado es moderado. La hipótesis a investigar es si la generación de caja
-  y la capacidad de sostener márgenes pueden mantenerse; faltan datos del paquete
-  sobre mecanismo de crecimiento, reinversión, retornos sobre capital, mercado direccionable,
-  penetración, ventaja competitiva y asignación de capital para validar esa hipótesis.
+tesis_inversion: PG vende bienes de consumo empaquetados mediante cinco segmentos
+  y marcas identificadas en el resumen financiero. La tesis por investigar es si sus
+  marcas y escala pueden sostener ventas, márgenes y flujo de caja suficientes para
+  financiar reinversión y retornos al accionista; el paquete no aporta evidencia para
+  cuantificar penetración de mercado, retornos sobre capital ni el crecimiento futuro.
 ticker: PG
 version: '3.0'

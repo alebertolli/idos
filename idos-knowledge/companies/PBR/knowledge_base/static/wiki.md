@@ -1,122 +1,129 @@
 ## 1. Visión General de la Compañía
 
-Petróleo Brasileiro S.A. — Petrobras (PBR) es una compañía energética integrada que opera en la cadena de valor de hidrocarburos: prospección y desarrollo de yacimientos, extracción de petróleo y gas, procesamiento y logística, refinación y comercialización. Los productos identificados en la información disponible incluyen petróleo crudo, líquidos de gas natural, gas natural y gas natural licuado.
+Petróleo Brasileiro S.A. — Petrobras (PBR) es una compañía energética integrada, controlada por el Estado brasileño según el análisis proporcionado. Opera en la cadena de hidrocarburos: exploración y producción, procesamiento y transporte, refinación, comercialización y actividades de gas. Su actividad se concentra principalmente en Brasil y en la producción offshore.
 
-Su exposición abarca actividades de upstream y downstream. La información recibida no especifica la distribución geográfica de activos, ingresos o producción, por lo que no se puede evaluar aquí su perfil regional.
+Sus productos incluyen petróleo crudo, líquidos de gas natural y gas natural. Entre sus clientes se describen refinerías, compradores mayoristas y distribuidores de combustibles. La evidencia disponible no detalla la composición geográfica de los ingresos ni los resultados por segmento.
 
-La compañía pertenece al sector energético y comparte exposiciones sectoriales con [[BP]], [[CVX]], [[SHEL]], [[TTE]] y [[E]]. También presenta riesgos industriales comunes a compañías de servicios y equipos como [[BKR]], [[HAL]] y [[SLB]], aunque sus modelos de negocio no son equivalentes.
+Compañías relacionadas del sector: [[BP]], [[CVX]], [[E]], [[EQNR]], [[SHEL]], [[COP]], [[PSX]], [[OXY]], [[BKR]], [[HAL]], [[SLB]] y [[TS]].
 
-**Estado de la tesis:** investigación requerida. Hay indicadores financieros y de mercado favorables en los datos recibidos, pero faltan detalles comparables sobre producción, reservas, inversiones y generación de caja para establecer una tesis de valoración independiente o de crecimiento sostenible.
+**Estado de la evidencia:** la descripción del negocio procede del paquete de investigación; no se incluyen aquí documentos corporativos primarios que permitan verificar cada aspecto.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-**Fuentes de ingresos y cadena de valor**
+### Drivers de ingresos
 
-- Exploración y producción de petróleo, gas y líquidos de gas natural.
-- Procesamiento, transporte y logística de hidrocarburos.
-- Refinación y producción de combustibles.
-- Comercialización a refinerías, compradores de crudo, distribuidores y comercializadores de combustibles.
+Los ingresos dependen de la producción y venta de hidrocarburos y de las actividades de refinación, transporte y comercialización. El análisis identifica como variables relevantes los precios internacionales del petróleo y el gas, la demanda, los costos de desarrollo y operación, y las prioridades de inversión.
 
-Los ingresos y márgenes están expuestos a los precios del crudo, el gas y los derivados. La integración vertical puede conectar las actividades de producción, refinación y comercialización, pero la información disponible no cuantifica cuánto reduce la volatilidad ni cómo se distribuye la rentabilidad entre segmentos.
+La integración de actividades puede vincular la producción de crudo con el procesamiento y la venta de productos derivados. Sin embargo, los datos disponibles no permiten cuantificar la contribución de cada segmento ni evaluar cuánto compensa la integración las variaciones de precios.
 
-**Posición competitiva y moat**
+### Ventajas competitivas y dinámica del sector
 
-AOIF caracteriza a Petrobras como líder y atribuye su ventaja potencial a escala, integración vertical, experiencia técnica en exploración offshore e infraestructura de producción y logística. El moat se califica como **estrecho**. Estas evaluaciones no vienen acompañadas de comparaciones cuantitativas con competidores, por lo que deben tratarse como caracterizaciones preliminares, no como ventajas verificadas frente a [[BP]], [[CVX]], [[SHEL]], [[TTE]] o [[E]].
+El análisis AOIF califica la posición competitiva como **líder** y el moat como **estrecho**. Atribuye posibles ventajas a la escala, la experiencia técnica y el acceso a recursos offshore brasileños, además de activos de larga vida. Estas caracterizaciones son evaluaciones del paquete, no conclusiones validadas mediante datos comparables de competidores.
 
-La industria es intensiva en capital y cíclica. La producción, los costos unitarios, el reemplazo de reservas y la ejecución de nuevos proyectos serán determinantes para valorar la posición competitiva. Los datos entregados no incluyen series para analizarlos.
+La industria es intensiva en capital y cíclica. Las compañías comparables o vinculadas para seguimiento incluyen [[BP]], [[CVX]], [[E]], [[EQNR]], [[SHEL]] y [[COP]]. Para actividades de refinación, servicios petroleros y equipos, pueden ser pertinentes [[PSX]], [[BKR]], [[HAL]] y [[SLB]].
 
 ## 3. Perfil Financiero
 
-Las cifras de AOIF no incluyen referencias específicas de período, metodología o fuente primaria en el material recibido. Se presentan como datos reportados pendientes de validación. Los indicadores de DDD se refieren, cuando se especifica, al período terminado el 30 de septiembre de 2026.
+Las cifras provienen de los análisis suministrados y deben tratarse como **datos reportados o proporcionados, no como cifras conciliadas**. En particular, algunas series carecen de definición de moneda y escala.
 
-| Métrica | Valor reportado | Período / referencia | Estado y limitación |
+| Métrica | Dato reportado | Período / fecha | Estado y limitación |
 |---|---:|---|---|
-| Crecimiento de ingresos | 23,51% | Período no indicado | AOIF; no se dispone de cifras subyacentes para verificar el cálculo. |
-| Margen operativo | 38,1% | Período no indicado | AOIF; metodología y período por validar. |
-| ROIC | 20,55% | Período no indicado | AOIF; metodología y período por validar. |
-| Crecimiento de FCF | 22,87% | TTM terminado el 30-09-2026 | Reportado por Stock Analysis; no se especifica en el paquete el período comparativo usado. |
-| FCF TTM | Positivo | TTM terminado el 30-09-2026 | DDD lo describe como positivo, pero no proporciona el importe. |
-| Current ratio | 0,9x | 30-09-2026 | Reportado por Stock Analysis. Está por encima del umbral de observación de 0,5x, pero no elimina el riesgo de liquidez. |
-| Cobertura de intereses | 0x | 30-09-2026 | Reportado por Stock Analysis y señalado por DDD como inferior al umbral de 2,0x. El cálculo requiere aclaración. |
-| PER | 4,37x | Período no indicado | AOIF; fuente, período y metodología no especificados. |
-| EV/EBITDA | 2,9x | Período no indicado | AOIF; fuente, período y metodología no especificados. |
-| FCF yield | 0 | Período no indicado | AOIF; unidad y metodología no especificadas; no debe interpretarse como una medida validada. |
+| Crecimiento de ingresos | 20,04% | Período no especificado en el insumo AOIF | Reproducido como dato proporcionado; metodología y período por validar |
+| Margen operativo | 38,1% | Período no especificado en el insumo AOIF | No se especifican fuente, definición ni período comparable |
+| ROIC | 21,29% | Período no especificado en el insumo AOIF | No se especifican metodología ni período |
+| Margen bruto | 52,09% | TTM al 30-09-2026 | StockAnalysis; frente a 47,63% en FY 2025. Definición y comparabilidad por comprobar |
+| FCF | 20.090 millones, según el reporte de statistics | TTM al 30-09-2026 | StockAnalysis; la moneda y escala requieren conciliación |
+| Crecimiento de FCF | 19,42% | TTM al 30-09-2026 | Reportado por el proveedor; no recalculado por falta de comparabilidad confirmada |
+| FCF en otra serie financiera | 1, valor reportado | TTM al 30-09-2026 | La serie financiera no está conciliada con los 20.090 millones reportados en statistics |
+| Deuda neta | −299.869, reportada como caja neta | Current al 30-09-2026 | StockAnalysis; unidades y escala por confirmar |
+| Current ratio | 0,9 | TTM al 30-09-2026 | StockAnalysis; inferior a 1, pero su definición no basta para evaluar por sí sola la liquidez |
+| Crecimiento de ingresos a 3 años | No disponible | Evaluación al 30-09-2026 | Falta una observación fechada comparable para FY 2023 y hay dudas sobre la serie histórica |
 
-**Fuentes identificadas:** [Stock Analysis — Financials](https://stockanalysis.com/stocks/pbr/financials/) para el crecimiento de FCF y el FCF TTM; [Stock Analysis — Statistics](https://stockanalysis.com/stocks/PBR/statistics/) para current ratio y cobertura de intereses. DDD indica como período el 30 de septiembre de 2026. AOIF no adjunta fuentes o fechas específicas para las métricas de su análisis.
+**Fuentes:** [StockAnalysis — Statistics](https://stockanalysis.com/stocks/PBR/statistics/) y [StockAnalysis — Financials](https://stockanalysis.com/stocks/pbr/financials/), con períodos indicados en la tabla. El paquete AOIF no identifica la fuente o metodología de crecimiento de ingresos, margen operativo y ROIC.
 
-No se proporcionan cifras de deuda, vencimientos, gasto de capital, flujo de caja operativo ni asignación de caja entre inversión, dividendos y reducción de deuda. Por tanto, no se puede evaluar de forma completa la estructura de capital, la conversión de beneficios en efectivo ni la sostenibilidad de las distribuciones.
+**Estructura de capital y calidad de caja:** el valor de deuda neta reportado se interpreta en el insumo como caja neta, pero su unidad y comparabilidad deben verificarse. No se proporcionan datos suficientes de flujo de caja operativo, capex de mantenimiento, inversión de crecimiento ni dividendos para evaluar la conversión de beneficios en caja a través de un ciclo.
 
 ## 4. Management y Gobierno Corporativo
 
-AOIF califica la calidad del management como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **débil**. El material no contiene las métricas ni la evidencia que sustentan esas evaluaciones.
+La evaluación AOIF califica la calidad del management como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **débil**. La justificación señala la influencia del Estado como accionista controlador y la posibilidad de objetivos públicos que no coincidan plenamente con la maximización de valor para accionistas minoritarios.
 
-No se aportan nombres o trayectoria de directivos, incentivos, participación accionaria de insiders, composición del consejo, independencia de sus miembros ni detalles sobre la influencia de accionistas o del Estado. En consecuencia, no es posible evaluar de manera independiente la calidad del liderazgo, los controles de gobierno corporativo o el grado de alineamiento entre management y accionistas.
-
-La posibilidad de interferencia política en prioridades de inversión, precios domésticos y distribución de capital figura entre los riesgos identificados por AOIF; su alcance y evidencia específica están pendientes de investigación.
+El paquete no aporta nombres, trayectoria, remuneración, tenencia accionaria de directivos, composición del consejo ni datos específicos de incentivos. Por tanto, estas calificaciones deben considerarse preliminares y no una evaluación verificable del gobierno corporativo.
 
 ## 5. Tesis de Inversión
 
-El caso alcista a investigar se apoya en los siguientes elementos, que todavía requieren validación:
+**Caso potencialmente alcista — sujeto a verificación**
 
-1. **Modelo integrado y escala.** Petrobras opera desde exploración y producción hasta refinación, logística y comercialización. AOIF considera que la escala, la integración vertical, la experiencia offshore y la infraestructura podrían ofrecer una ventaja competitiva estrecha.
-2. **Indicadores financieros reportados favorables.** AOIF presenta crecimiento de ingresos de 23,51%, margen operativo de 38,1% y ROIC de 20,55%. Como no se indican período, metodología ni fuente, no se pueden tomar como evidencia confirmada de una tendencia persistente.
-3. **Caja TTM positiva y crecimiento reportado.** DDD informa FCF TTM positivo y crecimiento de FCF de 22,87% al 30 de septiembre de 2026. La cifra sugiere un posible catalizador si se confirma con períodos comparables y se aclara la asignación de caja. Fuente: [Stock Analysis — Financials](https://stockanalysis.com/stocks/pbr/financials/).
-4. **Valoración aparente baja en los múltiplos reportados.** AOIF indica PER de 4,37x y EV/EBITDA de 2,9x. Sin una metodología, un período homogéneo y estimaciones de valor intrínseco, estos múltiplos no demuestran por sí solos infravaloración.
-5. **Precio y objetivos de analistas.** DDD reporta un cierre de USD 22,05 al 30 de octubre de 2026 y un rango de objetivos de USD 17,40–27,00, con objetivo medio de USD 22,83. El precio está cerca del objetivo medio; el consenso es una referencia de mercado, no una estimación independiente de valor intrínseco.
+- Petrobras combina actividades de exploración y producción con refinación, transporte, comercialización y gas. La integración y la escala podrían ser ventajas operativas, aunque no se ha cuantificado su efecto en márgenes o estabilidad de caja.
+- El análisis AOIF identifica liderazgo en el sector y ventajas potenciales asociadas a experiencia técnica y activos offshore brasileños. El moat se califica como estrecho, no amplio.
+- StockAnalysis reporta un margen bruto de 52,09% TTM al 30-09-2026, frente a 47,63% en FY 2025, y un crecimiento del FCF de 19,42% TTM. Estas cifras pueden apuntar a una mejora reciente, pero la comparabilidad de las series y la sostenibilidad de la tendencia no están verificadas.
+- La deuda neta aparece como negativa en la serie de StockAnalysis, es decir, como caja neta según la interpretación del paquete. Antes de utilizarla como soporte de la tesis, deben confirmarse moneda, escala y definición.
 
-La tesis dependerá de demostrar que la producción y los proyectos pueden sostener retornos sobre capital y flujo de caja suficiente tras cubrir las necesidades de inversión.
+**Conclusión provisional:** la combinación de escala, integración y activos offshore puede justificar investigación adicional. La evidencia disponible no basta para determinar si esas características se traducen en rendimientos sostenibles sobre el capital o en una ventaja competitiva duradera.
 
 ## 6. Riesgos y Contra-Tesis
 
-- **Ciclicidad de hidrocarburos:** una caída de precios del petróleo, gas o derivados podría reducir ingresos, márgenes y caja. Es una exposición compartida con compañías integradas como [[BP]], [[CVX]], [[SHEL]], [[TTE]] y [[E]].
-- **Riesgo regulatorio y político:** AOIF identifica como riesgo de impacto alto y probabilidad media la posible interferencia en prioridades de inversión, precios domésticos y distribución de capital. La información no detalla escenarios ni antecedentes concretos.
-- **Liquidez:** el current ratio reportado de 0,9x indica liquidez corriente acotada. La cifra está por encima del umbral de observación de 0,5x utilizado por DDD, pero se necesitan composición y vencimientos de activos y pasivos para evaluar el riesgo. Fuente: [Stock Analysis — Statistics](https://stockanalysis.com/stocks/PBR/statistics/).
-- **Cobertura de intereses no aclarada:** Stock Analysis reporta 0x al 30 de septiembre de 2026, por debajo del umbral de 2,0x. Como el paquete no valida el cálculo ni aporta los datos que lo sustentan, este indicador requiere aclaración antes de extraer conclusiones sobre solvencia.
-- **Intensidad de capital y ejecución:** retrasos de proyectos, costos superiores a lo previsto, declinación de campos o inversión necesaria para mantener producción podrían reducir el efectivo disponible.
-- **Tesis de valoración no demostrada:** los múltiplos de AOIF carecen de metodología y no hay un cálculo independiente de valor intrínseco. DDD concluye que no puede confirmarse un error de valoración con la evidencia disponible.
-- **Falsadores de la tesis:** resultados posteriores que muestren deterioro persistente de márgenes o FCF; evidencia verificable de menor producción; retrasos de proyectos; o necesidades de inversión que reduzcan la caja disponible para accionistas y balance.
+- **Exposición a precios de materias primas:** las variaciones del petróleo y el gas pueden afectar ingresos, márgenes, caja y dividendos. El análisis AOIF clasifica este riesgo como de impacto y probabilidad altos. Es un riesgo compartido con compañías como [[BP]], [[CVX]], [[E]], [[EQNR]] y [[SHEL]].
+- **Interferencia política:** la influencia del Estado podría afectar precios de combustibles, inversiones, dividendos o prioridades operativas. AOIF la califica como de impacto alto y probabilidad media.
+- **Intensidad de capital y ciclo:** el desarrollo de campos y la operación de activos energéticos requieren capital, mientras que los resultados dependen de precios, demanda y costos. No se aportan cifras de capex de mantenimiento ni retornos por proyecto.
+- **Liquidez:** el current ratio reportado es 0,9 al 30-09-2026. Es una señal que requiere contexto sobre composición de activos y pasivos; no permite concluir por sí sola que exista una tensión de liquidez.
+- **Calidad y comparabilidad de datos:** hay una discrepancia entre el FCF de 20.090 millones reportado en statistics y el valor 1 de la serie financiera, además de dudas sobre moneda, escala y definiciones.
+
+**Triggers de falsación o revisión negativa**
+
+1. Estados financieros comparables que muestren deterioro material del FCF, márgenes o posición de deuda frente a los valores reportados.
+2. Confirmación de que los valores de FCF, caja y deuda no son comparables por diferencias de moneda, escala o definición.
+3. Evidencia de que el crecimiento o los márgenes dependen de condiciones temporales de precios y no se sostienen a través del ciclo.
+4. Datos de inversión y producción que indiquen que el capital requerido no genera retornos adecuados.
 
 ## 7. Catalizadores y Timeline
 
-| Catalizador | Fecha esperada | Impacto potencial | Evidencia disponible |
-|---|---|---|---|
-| Confirmación de la tendencia de FCF | Próximos resultados comparables; fecha no proporcionada | Positivo si se confirma el crecimiento y se demuestra conversión sostenible a caja después de inversión; negativo si se deteriora. | FCF TTM positivo y crecimiento reportado de 22,87% al 30-09-2026. Falta identificar el período comparativo y la asignación de caja. Fuente: [Stock Analysis — Financials](https://stockanalysis.com/stocks/pbr/financials/). |
-| Evolución de producción y reservas | Sin fecha proporcionada | Positivo si la producción y las reservas respaldan crecimiento rentable; negativo si se observa deterioro o necesidad de inversión desproporcionada. | El paquete no contiene series de producción, reservas ni proyectos. |
-| Resultados financieros comparables y evidencia de ejecución | Sin fecha corporativa identificada | Podrían aclarar márgenes, FCF, inversión y sostenibilidad de retornos. | DDD no identifica un catalizador corporativo fechado. |
+No se identifican eventos corporativos fechados —como proyectos, decisiones de inversión, cambios regulatorios o hitos de producción— en los insumos.
 
-El escenario de DDD usa un horizonte del 21 de noviembre de 2026 al 21 de noviembre de 2027, con anclas de USD 17,40 (bajista) y USD 27,00 (alcista). Son los extremos del rango de objetivos de analistas observado, no precios objetivo derivados de una valoración intrínseca ni eventos corporativos programados.
+| Fecha / período | Observación | Impacto potencial | Estado |
+|---|---|---|---|
+| 30-09-2026 | Datos TTM de margen bruto y FCF en StockAnalysis | Podrían servir para evaluar la trayectoria reciente de márgenes y caja | Datos reportados; comparabilidad por verificar |
+| 30-09-2026 | Caja neta reportada y current ratio de 0,9 | Afectan la evaluación de balance y liquidez | Definiciones y unidades pendientes |
+| Sin fecha indicada | Política de precios, inversión, dividendos y prioridades públicas | Puede alterar retornos para accionistas y asignación de capital | Riesgo estructural; no se aporta evento concreto |
+| Sin fecha indicada | Evolución de precios del petróleo y gas, demanda y costos | Puede afectar ingresos, márgenes y FCF | Factor macroeconómico; no es un catalizador corporativo fechado |
 
 ## 8. Marco de Valoración
 
-La valoración debería combinar métricas de activos y producción con una valoración de flujos de caja, debido al carácter cíclico e intensivo en capital del negocio:
+**Valor intrínseco:** no determinable con rigor con los datos disponibles. Faltan un precio de referencia asociado a una fecha, beneficios normalizados a través del ciclo, flujo de caja libre conciliado, capex de mantenimiento y supuestos verificables de producción y costos.
 
-- **Flujo de caja:** estimar FCF normalizado a través de distintos precios de hidrocarburos, separando flujo operativo, capex de mantenimiento y capex de crecimiento. No se cuenta con las cifras necesarias para hacerlo.
-- **Valoración por múltiplos:** contrastar PER y EV/EBITDA con períodos comparables y un conjunto de empresas pertinentes, como [[BP]], [[CVX]], [[SHEL]], [[TTE]] y [[E]]. Los múltiplos recibidos —PER 4,37x y EV/EBITDA 2,9x— son preliminares y no están acompañados de período o fuente.
-- **Análisis de activos y producción:** relacionar reservas, vida de los campos, costos unitarios, declinación y proyectos futuros con la capacidad de generar caja. Faltan datos para realizarlo.
-- **Riesgo de balance y asignación de capital:** incorporar deuda, vencimientos, cobertura de intereses validada, inversión comprometida y política de distribución. El material no incluye suficiente detalle.
+El AOIF reproduce PER de **4,33**, EV/EBITDA de **3,04** y FCF yield de **0**. Se presentan como cifras proporcionadas, no verificadas; no se especifican fecha, precio de referencia ni metodología. El FCF yield de 0 se conserva como entrada, pero no puede interpretarse sin resolver la discrepancia entre las series de FCF.
 
-**Sensibilidad disponible:** el único rango numérico de escenarios es USD 17,40–27,00 para el horizonte al 21 de noviembre de 2027. DDD lo construye con objetivos de analistas, no con supuestos independientes de precios del crudo, producción, márgenes o capex. No debe confundirse con una valoración propia.
+Como referencia observada —no como valoración intrínseca—, el paquete indica una cotización de **USD 22,05 al 30-10-2026** y un consenso medio de precio objetivo de **USD 21,46 al 02-12-2026**, con rango de **USD 18–27**. El consenso medio está por debajo de la cotización indicada, pero el rango incluye valores por debajo y por encima. Estas referencias no validan por sí solas un error de valoración.
 
-**Conclusión de valoración:** margen de seguridad no establecido. AOIF indica que el valor intrínseco no es estimable de forma independiente con la información disponible; DDD tampoco identifica evidencia suficiente para validar una infravaloración.
+### Escenarios observados a 12 meses
+
+Horizonte indicado: **02-12-2027**. Las cifras son anclas tomadas de los extremos del rango de objetivos de analistas, no precios objetivos propios ni valores intrínsecos.
+
+| Escenario | Precio de referencia | Interpretación |
+|---|---:|---|
+| Bajista | USD 18 | Extremo inferior observado del rango de analistas |
+| Alcista | USD 27 | Extremo superior observado del rango de analistas |
+
+**Variables para una valoración futura:** producción y declinación por activo, precios realizados, costos, capex de mantenimiento y crecimiento, impuestos, deuda neta conciliada, política de dividendos y retornos sobre capital por segmento. La sensibilidad debería modelar, como mínimo, variaciones de precio de crudo y gas, producción, costos de desarrollo y gasto de capital. Los insumos no permiten asignar valores fiables a esas variables.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Qué series verificables de producción, reservas, costos unitarios y declinación respaldan la trayectoria del negocio?
-2. ¿Qué proyectos están en ejecución, cuál es su calendario, qué capex requieren y qué retornos se esperan?
-3. ¿Cuál es el FCF en períodos comparables y qué parte se asigna a inversión, dividendos y reducción de deuda?
-4. ¿Cuál es la fuente, período y metodología de las cifras de crecimiento de ingresos, margen operativo y ROIC reportadas por AOIF?
-5. ¿Qué definición y período comparativo utiliza Stock Analysis para el crecimiento de FCF de 22,87%?
-6. ¿Cómo se calcula la cobertura de intereses de 0x reportada y qué datos de deuda e intereses la sustentan?
-7. ¿Cuál es la composición de deuda, sus vencimientos y la exposición a monedas, tasas y refinanciación?
-8. ¿Qué segmentos generan los márgenes y la caja, y cómo se comportan a través del ciclo de precios?
-9. ¿Qué mecanismos de gobierno corporativo y políticas de asignación de capital determinan las prioridades de inversión y distribución?
-10. ¿Qué fuente, fecha y supuestos sustentan los múltiplos de valoración de AOIF y el FCF yield reportado como 0?
-11. ¿Cómo se compara Petrobras, sobre bases homogéneas, con [[BP]], [[CVX]], [[SHEL]], [[TTE]] y [[E]]?
-12. ¿Qué resultados comparables o datos operativos permitirían confirmar o falsar la tesis de generación sostenible de caja?
+1. ¿Qué moneda, escala y definición usan las series financieras de StockAnalysis identificadas como `source_reported_amount`?
+2. ¿Cómo se concilian los valores de FCF —20.090 millones en statistics frente a 1 en la serie financiera— y qué período, unidad y metodología corresponde a cada uno?
+3. ¿Qué componentes explican la caja neta reportada de −299.869 y cuál es su unidad y definición?
+4. ¿Cuáles son los retornos sobre capital, la inversión de mantenimiento y el crecimiento de producción por segmento y período comparable?
+5. ¿Qué parte del crecimiento de ingresos de 20,04%, margen operativo de 38,1% y ROIC de 21,29% corresponde a cada período y fuente?
+6. ¿Cuál es la generación de flujo de caja operativo y el capex, desglosados entre mantenimiento y crecimiento, a través de un ciclo de precios?
+7. ¿Cómo se compone la deuda por vencimiento y moneda, y qué liquidez disponible existe además de la cifra reportada de current ratio?
+8. ¿Qué objetivos concretos de política pública pueden influir en precios de combustibles, inversión, dividendos o asignación de capital?
+9. ¿Cuál es la composición del consejo, la remuneración ejecutiva y la tenencia accionaria de directivos e insiders?
+10. ¿Qué datos de producción, costos y reservas permiten comparar la posición competitiva de Petrobras con [[BP]], [[CVX]], [[E]], [[EQNR]] y [[SHEL]]?
+11. ¿Se mantiene la mejora reportada en margen bruto y FCF cuando se normalizan los precios de los hidrocarburos y se incluyen las necesidades de inversión?
+
+**Clasificación provisional:** investigación requerida. La calidad del negocio y la valoración permanecen sin verificar; la evidencia disponible no permite concluir que exista una ventaja competitiva amplia ni un error de valoración.
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[BKR|Baker Hughes Company]], [[BP|BP p.l.c.]], [[COP|ConocoPhillips]], [[CVX|Chevron Corporation]], [[E|Eni S.p.A.]], [[EQNR|Equinor ASA]], [[HAL|Halliburton Company]], [[OXY|Occidental Petroleum Corporation]], [[PSX|Phillips 66]], [[SHEL|Shell plc]], [[SLB|SLB N.V.]], [[TS|Tenaris S.A.]], [[TTE|TotalEnergies SE]], [[UGP|Ultrapar Participações S.A.]], [[VIST|Vista Energy, S.A.B. de C.V.]], [[XOM|ExxonMobil Holdings Corporation]], [[YPF|YPF Sociedad Anónima]]
+- **Same Sector**: [[BKR|Baker Hughes Company]], [[BP|BP p.l.c.]], [[COP|ConocoPhillips]], [[CVX|Chevron Corporation]], [[E|Eni S.p.A.]], [[EQNR|Equinor ASA]], [[GLNG|Golar LNG Limited]], [[HAL|Halliburton Company]], [[OXY|Occidental Petroleum Corporation]], [[PSX|Phillips 66]], [[SHEL|Shell plc]], [[SLB|SLB N.V.]], [[TS|Tenaris S.A.]], [[TTE|TotalEnergies SE]], [[UGP|Ultrapar Participações S.A.]], [[VIST|Vista Energy, S.A.B. de C.V.]], [[XOM|ExxonMobil Holdings Corporation]], [[YPF|YPF Sociedad Anónima]]
 - **Same Industry**: [[BP|BP p.l.c.]], [[CVX|Chevron Corporation]], [[E|Eni S.p.A.]], [[EQNR|Equinor ASA]], [[SHEL|Shell plc]], [[TTE|TotalEnergies SE]], [[XOM|ExxonMobil Holdings Corporation]], [[YPF|YPF Sociedad Anónima]]

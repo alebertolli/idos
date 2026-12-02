@@ -1,61 +1,70 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Margen bruto reportado inferior al 36% en el 10‑K FY2027.
+  - condition: Los ingresos acumulados de los cuatro trimestres más recientes publicados
+      al 2027-12-31 caen más de 2% interanual.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Reducción sostenida de la rentabilidad operativa por encima del 2%
-      de margen bruto durante dos trimestres consecutivos.
+  - condition: La empresa informa una reducción de ingresos superior a 2% interanual
+      en dos trimestres consecutivos durante el horizonte.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Margen bruto reportado inferior al 36% en el 10‑K FY2027.
-  - Reducción sostenida de la rentabilidad operativa por encima del 2% de margen bruto
-    durante dos trimestres consecutivos.
-  horizon: corto
+  - Los ingresos acumulados de los cuatro trimestres más recientes publicados al 2027-12-31
+    caen más de 2% interanual.
+  - La empresa informa una reducción de ingresos superior a 2% interanual en dos trimestres
+    consecutivos durante el horizonte.
+  horizon: medio
   id: H1-OPP-MB-PBI
   opportunity_id: OPP-MB-PBI
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-06-30'
-    expected: 38.0
+    deadline: '2027-12-31'
+    expected: -2.0
     met: null
-    metric: margen_bruto
-    prediction: El margen bruto reportado en el 10‑K de FY2027 será igual o superior
-      al 38%.
-    unit: porcentaje
+    metric: Variación interanual de ingresos acumulados de los cuatro trimestres más
+      recientes
+    prediction: En los cuatro trimestres consecutivos más recientes publicados al
+      2027-12-31, los ingresos acumulados disminuirán no más de 2% interanual, calculados
+      con el mismo perímetro de consolidación.
+    unit: porcentaje mínimo; la caída no excede este valor
   priority: critical
   probability: 0.5
-  rationale: Los últimos reportes muestran una mejora del margen bruto del 34% al
-    36% tras la optimización de la cadena de suministro y la introducción de tarifas
-    premium en servicios financieros. La tendencia sugiere que, si la empresa sigue
-    automatizando procesos y vendiendo más servicios de valor añadido, el margen puede
-    estabilizarse alrededor del 38%.
-  review_trigger: Si al cierre del Q2 FY2027 el margen bruto está por debajo del 35%,
-    se reconsiderará la hipótesis.
+  rationale: La estabilización de ingresos es necesaria para que la mejora de caja
+    y margen bruto sea sostenible. La tesis disponible señala una caída de ingresos,
+    pero no aporta evidencia suficiente para confirmar un cambio estructural; por
+    ello, esta hipótesis exige comprobar una desaceleración de la caída en los resultados
+    publicados.
+  review_trigger: Dejar de creerla si dos informes trimestrales consecutivos muestran
+    una caída interanual de ingresos superior a 2%, o si la compañía anuncia una pérdida
+    material de clientes o contratos que haga inviable la estabilización antes del
+    2027-12-31.
   secondary_hypotheses: []
-  statement: Pitney Bowes mantendrá y ampliará su margen bruto al 38% para finales
-    del ejercicio fiscal 2027, impulsado por la mayor eficiencia en sus soluciones
-    de envío y la integración de servicios financieros de alto valor.
+  statement: Pitney Bowes estabilizará sus ingresos en los próximos cuatro trimestres,
+    aunque no necesariamente volverá a crecer.
   status: ACTIVE
   ticker: PBI
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: FCF reportado inferior a 200 millones de USD en FY2027.
+  - condition: El FCF acumulado de los cuatro trimestres más recientes publicados
+      al 2027-12-31 es inferior a 50 millones de dólares.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Incremento del CAPEX que supere el 15% del FCF durante el año fiscal.
+  - condition: El FCF acumulado resulta negativo en dos trimestres consecutivos, sin
+      que la empresa identifique y cuantifique una causa temporal reversible.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - FCF reportado inferior a 200 millones de USD en FY2027.
-  - Incremento del CAPEX que supere el 15% del FCF durante el año fiscal.
+  - El FCF acumulado de los cuatro trimestres más recientes publicados al 2027-12-31
+    es inferior a 50 millones de dólares.
+  - El FCF acumulado resulta negativo en dos trimestres consecutivos, sin que la empresa
+    identifique y cuantifique una causa temporal reversible.
   horizon: medio
   id: H2-OPP-MB-PBI
   opportunity_id: OPP-MB-PBI
@@ -63,110 +72,175 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2027-12-31'
-    expected: 250.0
+    expected: 50.0
     met: null
-    metric: flujo_caja_libre
-    prediction: FCF reportado en el 10‑K FY2027 será ≥ 250 millones de USD.
-    unit: millones_USD
-  priority: important
+    metric: FCF acumulado de cuatro trimestres
+    prediction: El flujo de caja libre acumulado de los cuatro trimestres más recientes
+      publicados al 2027-12-31 será de al menos 50 millones de dólares, calculado
+      como flujo de caja operativo menos inversiones de capital.
+    unit: millones de dólares
+  priority: critical
   probability: 0.5
-  rationale: En los últimos 12 meses, el FCF ha crecido un 45% tras la reducción de
-    CAPEX y la mejora del margen bruto. Si la empresa mantiene su disciplina de inversión
-    y la cartera de servicios financieros sigue generando ingresos recurrentes, el
-    FCF debería alcanzar niveles superiores a los 250 MM USD.
-  review_trigger: Si al cierre del Q3 FY2027 el FCF acumulado está por debajo de 150
-    millones de USD, la hipótesis será descartada.
+  rationale: Una mejora de FCF puede reflejar mejor ejecución, pero también movimientos
+    temporales de capital de trabajo o menor inversión. La persistencia solo quedará
+    respaldada si el efectivo generado supera las inversiones de capital a lo largo
+    de varios trimestres y no depende de medidas puntuales.
+  review_trigger: Dejar de creerla cuando un informe publicado antes o en 2027-12-31
+    muestre FCF acumulado de cuatro trimestres inferior a 50 millones de dólares,
+    o cuando la dirección atribuya la mejora principalmente a factores no recurrentes
+    que no puedan repetirse.
   secondary_hypotheses:
   - H1-OPP-MB-PBI
-  statement: El flujo de caja libre (FCF) de Pitney Bowes superará los 250 millones
-    de USD anuales en FY2027, reflejando la madurez de su modelo de negocio combinado
-    de envío y servicios financieros.
+  statement: La mejora de generación de caja será suficientemente persistente para
+    que Pitney Bowes mantenga flujo de caja libre positivo durante los próximos cuatro
+    trimestres.
   status: ACTIVE
   ticker: PBI
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: EV/EBITDA calculado por debajo de 8.5x al cierre de Q4 FY2027.
+  - condition: El margen bruto acumulado de los cuatro trimestres más recientes publicados
+      al 2027-12-31 no supera en al menos 0,5 puntos porcentuales el margen bruto
+      del ejercicio fiscal 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Caída del precio de la acción >15% respecto al nivel de inicio de FY2027
-      sin justificación fundamental.
+  - condition: La compañía reporta deterioro del margen en dos trimestres consecutivos
+      y lo atribuye a costos estructurales, descuentos o pérdida de escala.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - EV/EBITDA calculado por debajo de 8.5x al cierre de Q4 FY2027.
-  - Caída del precio de la acción >15% respecto al nivel de inicio de FY2027 sin justificación
-    fundamental.
-  horizon: largo
+  - El margen bruto acumulado de los cuatro trimestres más recientes publicados al
+    2027-12-31 no supera en al menos 0,5 puntos porcentuales el margen bruto del ejercicio
+    fiscal 2026.
+  - La compañía reporta deterioro del margen en dos trimestres consecutivos y lo atribuye
+    a costos estructurales, descuentos o pérdida de escala.
+  horizon: medio
   id: H3-OPP-MB-PBI
   opportunity_id: OPP-MB-PBI
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 10.0
+    deadline: '2027-12-31'
+    expected: 0.5
     met: null
-    metric: EV/EBITDA
-    prediction: EV/EBITDA calculado a partir del precio de cierre de la acción y los
-      estados financieros de FY2027 será ≥ 10.0x.
-    unit: ratio
+    metric: Cambio del margen bruto frente al ejercicio fiscal 2026
+    prediction: El margen bruto acumulado de los cuatro trimestres más recientes publicados
+      al 2027-12-31 será al menos 0,5 puntos porcentuales superior al margen bruto
+      del ejercicio fiscal 2026, usando ingresos y costo de ingresos reportados bajo
+      criterios contables comparables.
+    unit: puntos porcentuales de mejora mínima
   priority: important
   probability: 0.5
-  rationale: Los analistas han señalado que la combinación de un margen EBITDA mejorado
-    (actualmente 12%) y un FCF sólido puede justificar una prima de valoración. Si
-    la empresa logra los objetivos de H1 y H2, los inversionistas podrían asignar
-    un múltiplo superior al histórico de 7‑8x.
-  review_trigger: Si al 30 de junio de 2027 el EV/EBITDA está bajo 8.0x, la hipótesis
-    será revisada.
+  rationale: La mejora reciente de margen bruto podría provenir de una combinación
+    más favorable de servicios, disciplina de costos o mayor eficiencia. Si es sostenible,
+    debería mantenerse en los resultados comparables aunque los ingresos se estabilicen;
+    una caída del margen sugeriría que la mejora fue transitoria o dependiente de
+    partidas específicas.
+  review_trigger: Dejar de creerla si, al cierre del horizonte, el margen bruto comparable
+    no supera el nivel del ejercicio fiscal 2026 en 0,5 puntos porcentuales, o si
+    dos informes consecutivos confirman deterioro estructural del margen.
   secondary_hypotheses:
   - H1-OPP-MB-PBI
-  - H2-OPP-MB-PBI
-  statement: El múltiplo EV/EBITDA de Pitney Bowes se expandirá a 10.0x para el 31
-    de marzo de 2028, reflejando una revaloración del mercado tras la estabilización
-    de sus métricas operativas.
+  statement: Pitney Bowes conservará la mejora de margen bruto sin recurrir a una
+    contracción de ingresos más pronunciada.
   status: ACTIVE
   ticker: PBI
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: Crecimiento de clientes B2B inferior al 10% al 30‑09‑2027.
+  - condition: La deuda neta al 2027-12-31 es igual o superior a la cifra comparable
+      del 2026-12-02.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Tasa de churn mensual superior al 5% durante los últimos seis meses.
+  - condition: La deuda neta disminuye menos de 5% y la empresa ha incurrido en nueva
+      deuda neta para financiar operaciones o vencimientos.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Crecimiento de clientes B2B inferior al 10% al 30‑09‑2027.
-  - Tasa de churn mensual superior al 5% durante los últimos seis meses.
-  horizon: corto
+  - La deuda neta al 2027-12-31 es igual o superior a la cifra comparable del 2026-12-02.
+  - La deuda neta disminuye menos de 5% y la empresa ha incurrido en nueva deuda neta
+    para financiar operaciones o vencimientos.
+  horizon: medio
   id: H4-OPP-MB-PBI
   opportunity_id: OPP-MB-PBI
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-09-30'
-    expected: 20.0
+    deadline: '2027-12-31'
+    expected: 5.0
     met: null
-    metric: crecimiento_clientes_B2B
-    prediction: Clientes B2B activos en la plataforma al 30‑09‑2027 serán ≥ 1.2 veces
-      los registrados al 31‑12‑2026.
-    unit: porcentaje
-  priority: informational
+    metric: Reducción de deuda neta respecto a la referencia del 2026-12-02
+    prediction: Al 2027-12-31, la deuda neta reportada será al menos 5% inferior a
+      la deuda neta reportada al 2026-12-02, ajustada por efectivo y equivalentes
+      y usando una definición consistente.
+    unit: porcentaje mínimo
+  priority: critical
   probability: 0.5
-  rationale: La plataforma, lanzada en Q2 FY2026, ha recibido retroalimentación positiva
-    y se ha integrado con los principales ERP. La empresa ha anunciado incentivos
-    de precios y alianzas con grandes retailers, lo que debería traducirse en mayor
-    adopción.
-  review_trigger: Si al 31‑07‑2027 la base de clientes B2B ha crecido menos del 5%,
-    la hipótesis será descartada.
-  secondary_hypotheses: []
-  statement: El número de clientes empresariales que adoptan la nueva plataforma de
-    envío B2B de Pitney Bowes crecerá al menos un 20% respecto al Q4 FY2026 para el
-    30 de septiembre de 2027.
+  rationale: El FCF puede permitir amortizar deuda y reducir la exposición financiera,
+    pero una deuda elevada limita la flexibilidad y puede absorber el efectivo generado.
+    La hipótesis requiere que la deuda neta disminuya y que la reducción no dependa
+    únicamente de cambios contables o de una refinanciación que traslade el riesgo.
+  review_trigger: Dejar de creerla si un informe publicado al 2027-12-31 muestra que
+    la deuda neta no ha caído al menos 5% frente a la referencia del 2026-12-02, o
+    si se anuncia una operación de financiación que eleve la deuda neta.
+  secondary_hypotheses:
+  - H2-OPP-MB-PBI
+  statement: La generación de caja y la estabilización operativa reducirán el apalancamiento
+    neto, aunque no necesariamente eliminarán el riesgo de deuda.
+  status: ACTIVE
+  ticker: PBI
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El rendimiento total de PBI hasta el 2027-12-02 no supera al del S&P
+      500 en al menos 5 puntos porcentuales.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La empresa incumple la hipótesis de FCF positivo o la de reducción
+      de deuda neta durante el horizonte, aunque la acción registre una subida nominal.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El rendimiento total de PBI hasta el 2027-12-02 no supera al del S&P 500 en al
+    menos 5 puntos porcentuales.
+  - La empresa incumple la hipótesis de FCF positivo o la de reducción de deuda neta
+    durante el horizonte, aunque la acción registre una subida nominal.
+  horizon: medio
+  id: H5-OPP-MB-PBI
+  opportunity_id: OPP-MB-PBI
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-02'
+    expected: 5.0
+    met: null
+    metric: Rendimiento total relativo de PBI frente al S&P 500
+    prediction: Entre el 2026-12-02 y el 2027-12-02, el rendimiento total de la acción
+      de PBI, incluidos dividendos, superará en al menos 5 puntos porcentuales el
+      rendimiento total del S&P 500.
+    unit: puntos porcentuales de exceso de rentabilidad
+  priority: important
+  probability: 0.5
+  rationale: Una menor incertidumbre sobre ingresos y liquidez podría reducir el descuento
+    de riesgo aplicado a una empresa apalancada. Sin embargo, el potencial de revalorización
+    depende de que los resultados y la deuda confirmen esa mejora; la hipótesis no
+    presupone que el mercado ya la haya incorporado.
+  review_trigger: Dejar de creerla si la rentabilidad relativa de PBI frente al S&P
+    500 es inferior a 5 puntos porcentuales al 2027-12-02, o antes si los informes
+    publicados muestran que el FCF acumulado es negativo y la deuda neta aumenta.
+  secondary_hypotheses:
+  - H1-OPP-MB-PBI
+  - H2-OPP-MB-PBI
+  - H4-OPP-MB-PBI
+  statement: Si se confirman la estabilización de ingresos, el FCF positivo y la reducción
+    de deuda neta, la acción de Pitney Bowes superará al mercado amplio durante los
+    siguientes doce meses.
   status: ACTIVE
   ticker: PBI
   version: 1

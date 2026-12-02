@@ -1,162 +1,167 @@
 # OXY — Occidental Petroleum Corporation
 
-> **Estado de la evidencia:** evaluación preliminar basada únicamente en los inputs de investigación proporcionados. Varias métricas carecen de período, metodología o fuente primaria verificable; se señalan como tales y no se consideran hechos plenamente confirmados. No se ha validado un valor intrínseco ni una recomendación de inversión.
+> **Estado de la evidencia:** evaluación preliminar basada únicamente en los inputs DDD y AOIF suministrados, con fecha de corte del 2 de diciembre de 2026. Algunas métricas carecen de período, unidad o fuente verificable; se identifican como tales y no deben tratarse como datos confirmados. No se agregan datos externos.
 
 ## 1. Visión General de la Compañía
 
-Occidental Petroleum Corporation (OXY) es una compañía del sector energético dedicada a adquirir, explorar, desarrollar y producir petróleo, condensado, líquidos de gas natural (NGL) y gas. La descripción disponible también incluye actividades de recolección, transporte, comercialización y distribución relacionadas con esos productos.
+Occidental Petroleum Corporation (OXY) es una empresa integrada de energía dedicada a adquirir derechos y propiedades, explorar, desarrollar y producir hidrocarburos. También participa en actividades de procesamiento, transporte, almacenamiento y comercialización.
 
-La cadena de valor descrita es: adquisición de derechos y activos → exploración y desarrollo → producción → recolección, transporte y comercialización. Los clientes incluyen refinerías y compradores de petróleo y condensado, además de empresas de procesamiento, comercialización y distribución de gas y NGL.
+Sus productos identificados en los inputs son petróleo y condensado, y líquidos de gas natural (NGL). Entre sus clientes figuran refinerías y otros compradores de petróleo, además de empresas de servicios públicos, comercializadores y consumidores industriales de gas natural.
 
-Los inputs no detallan los países o regiones donde opera la compañía, ni la distribución geográfica de sus activos, ingresos o producción. Por tanto, no se puede evaluar aquí su exposición geográfica.
+La cadena de valor descrita es: adquisición de activos y derechos → exploración y desarrollo → producción → procesamiento, transporte, almacenamiento y comercialización. Los materiales disponibles no detallan los países o regiones en que opera ni el peso relativo de sus segmentos.
 
-OXY opera en una industria cíclica e intensiva en capital, expuesta a los precios de las materias primas, a la declinación natural de los yacimientos y a las necesidades de inversión. Comparte riesgos sectoriales con compañías como [[COP]], [[CVX]], [[BP]], [[SHEL]], [[TTE]] y [[EQNR]], y compite en distintos eslabones de la cadena con empresas como [[BKR]], [[HAL]] y [[SLB]].
+OXY pertenece al sector energético y está expuesta a los ciclos de precios globales del petróleo y el gas. Comparables y compañías relacionadas en la industria incluyen [[COP]], [[CVX]], [[XOM]], [[BP]], [[SHEL]], [[TTE]] y [[E]]; también pueden ser relevantes empresas de servicios petroleros como [[BKR]], [[HAL]] y [[SLB]].
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-### Drivers de ingresos y flujo de caja
+### Drivers de ingresos y caja
 
-Los principales factores económicos identificados son:
+Los principales factores que pueden incidir en los ingresos, márgenes y flujo de caja son:
 
-- Precios realizados de petróleo, condensado, NGL y gas.
-- Volúmenes producidos y desempeño de los activos.
-- Costos de producción y operación.
-- Inversión de capital necesaria para desarrollar activos y compensar la declinación de producción.
-- Resultados de las actividades de recolección, transporte y comercialización descritas en los inputs.
+- Precios realizados de petróleo, gas y NGL.
+- Volúmenes de producción.
+- Costos de exploración, desarrollo, producción y servicios.
+- Inversiones de capital (CAPEX), impuestos y condiciones regulatorias.
+- Eficiencia operativa y costos de transporte y comercialización.
 
-El flujo de caja libre (FCF) puede variar considerablemente con los precios de hidrocarburos, la inversión de capital y las necesidades operativas. La información disponible no desglosa cuánto aporta cada segmento al revenue, al margen o al FCF.
+La integración de producción con actividades logísticas y comerciales puede contribuir a la eficiencia operativa y a la continuidad de las ventas. Sin embargo, los inputs no cuantifican cuánto mitiga esa integración la exposición de OXY a los precios de las materias primas.
 
 ### Moat y competencia
 
-La evaluación AOIF describe un **moat estrecho**, sustentado en activos de producción e infraestructura, experiencia operativa y cierta integración entre producción, transporte y comercialización. También clasifica la posición competitiva como “líder”, pero los inputs no aportan datos comparativos de producción, costos, reservas, participación de mercado o retornos frente a competidores. Esa clasificación debe tratarse como una evaluación preliminar, no como un hecho verificado independientemente.
+La evaluación AOIF caracteriza el moat como **estrecho** y la posición competitiva como **retador**. La escala de activos, la experiencia operativa, los derechos sobre recursos y la infraestructura pueden favorecer costos, continuidad y acceso a mercados, pero la información disponible no cuantifica esas ventajas frente a competidores.
 
-La industria está expuesta a ciclos de precios y requiere inversión continua. La integración puede ofrecer flexibilidad operativa, pero no elimina la exposición a las materias primas ni demuestra por sí sola una ventaja competitiva duradera.
+La industria es cíclica e intensiva en capital. Está expuesta a precios globales, decisiones de producción, costos de servicios, regulación y transición energética. En ese entorno, OXY comparte riesgos y dinámicas con [[CVX]], [[XOM]], [[COP]], [[BP]] y [[TTE]], entre otras compañías del sector.
 
 ## 3. Perfil Financiero
 
-| Métrica | Dato reportado | Período / referencia | Observaciones |
+| Métrica | Valor informado | Período / estado | Evidencia y limitaciones |
 |---|---:|---|---|
-| FCF | USD 5.575 millones | TTM al 2026-09-30 | DDD indica USD 5.575 millones en una observación y USD 5.580 millones en otra. La discrepancia no está resuelta. [Stock Analysis — financieros](https://stockanalysis.com/stocks/oxy/financials/) |
-| Crecimiento del FCF | 9,36% | TTM al 2026-09-30 | Dato reportado por la fuente; no se especifica claramente el período comparativo. No fue recalculado. [Stock Analysis — financieros](https://stockanalysis.com/stocks/oxy/financials/) |
-| Tendencia del FCF | Descensos en FY 2023, FY 2024 y FY 2025 | FY 2023–FY 2025 | Según la serie descrita en el input. La recuperación del TTM requiere confirmación en períodos posteriores. [Stock Analysis — financieros](https://stockanalysis.com/stocks/oxy/financials/) |
-| Deuda total | USD 23.351 millones → USD 12.617 millones | FY 2025 → Current al 2026-09-30 | La variación es significativa y su causa no está explicada en los inputs. Requiere reconciliación con informes de la compañía. [Stock Analysis — financieros](https://stockanalysis.com/stocks/oxy/financials/) |
-| Posición de caja neta / deuda neta | La serie `net_cash_history` reporta −USD 8.733 millones | Current al 2026-09-30 | Un saldo negativo de caja neta implica deuda neta, no caja neta. El input no aporta una conciliación detallada. [Stock Analysis — financieros](https://stockanalysis.com/stocks/oxy/financials/) |
-| Current ratio | 1,38 | Al 2026-09-30 | No cruza el umbral de alerta de 0,5 usado en el análisis. [Stock Analysis — estadísticas](https://stockanalysis.com/stocks/OXY/statistics/) |
-| Cobertura de intereses | 0 reportado | Al 2026-09-30 | No se puede determinar si significa cobertura nula o dato no disponible; no se interpreta como cifra confirmada. [Stock Analysis — estadísticas](https://stockanalysis.com/stocks/OXY/statistics/) |
-| Crecimiento de revenue | 34,74% | Período no especificado | Métrica proporcionada por AOIF, sin período ni metodología identificados. |
-| Margen operativo | 29,31% | Período no especificado | Métrica proporcionada por AOIF; falta fecha y definición de la fuente. |
-| ROIC | 9,95% | Período no especificado | Métrica proporcionada por AOIF; no se suministran fórmula ni componentes. |
-| EV/EBITDA | 4,26x | Período no especificado | Dato de AOIF. Sin fecha y metodología, no debe compararse directamente con pares. |
-| P/E | 7,25x | Período no especificado | Dato de AOIF; falta aclarar si utiliza beneficios históricos o estimados. |
-| FCF yield | 0 | Período no especificado | El significado, unidad y cálculo no están aclarados; no es interpretable como rendimiento confirmado. |
+| Margen bruto | ~74% | No especificado | Afirmación incluida en la tesis DDD; no se aporta período ni fuente primaria. |
+| Crecimiento de FCF | 9,36% | TTM; fecha de corte del input: 2026-12-02 | Reportado por StockAnalysis; el input no detalla cifras de base ni definición del cálculo. [StockAnalysis — financials](https://stockanalysis.com/stocks/oxy/financials/) |
+| Cobertura de intereses | 0 | No se especifica el período | Señal de riesgo informada por DDD; el umbral de alerta usado es 2,0. No se aporta detalle del cálculo. [StockAnalysis — statistics](https://stockanalysis.com/stocks/OXY/statistics/) |
+| Margen operativo | 29,31 | Período, unidad y fuente no especificados | Dato de AOIF; no permite validar tendencia ni comparabilidad. |
+| Crecimiento de ingresos | 34,74 | Período, unidad y fuente no especificados | Dato de AOIF; no permite validación independiente. |
+| ROIC | 9,95 | Período, unidad y fuente no especificados | Dato de AOIF; requiere aclaración antes de utilizarse en una valoración. |
+| EV/EBITDA | 4,39 | Fecha y fuente no especificadas | Múltiplo reportado en AOIF; no se facilitan sus componentes ni base temporal. |
+| PER | 7,51 | Fecha y fuente no especificadas | Múltiplo reportado en AOIF; no se especifica si es histórico o proyectado. |
+| FCF yield | 0 | Fecha y fuente no especificadas | Dato AOIF; no se aportan precio, FCF ni método de cálculo para verificarlo. |
+| CAGR de ingresos a 3 años | No disponible | No calculable con los datos aportados | Faltan ingresos de FY 2022 y FY 2023, según DDD. |
 
-DDD indica que no puede calcularse un CAGR de revenue a tres años porque falta un dato comparable y fechado tres años antes. En conjunto, los inputs apuntan a FCF TTM positivo y a una posible reducción de deuda reportada, pero no permiten confirmar la persistencia del FCF ni explicar el cambio de deuda. La combinación de ambas cifras es consistente con capacidad reciente de desapalancamiento, pero no demuestra por sí sola su causa o sostenibilidad.
+**Lectura financiera:** los inputs describen FCF positivo y creciente, junto con un margen bruto robusto, pero no aportan una serie suficiente para verificar la tendencia histórica. La deuda neta se califica como elevada, aunque no se proporciona su importe. La cobertura de intereses reportada como cero es una señal de riesgo importante, pero el período y el método de cálculo deben verificarse antes de extraer conclusiones más precisas.
+
+La sensibilidad del FCF a precios de petróleo y gas, volúmenes, impuestos y CAPEX limita la extrapolación de una tasa de crecimiento TTM. AOIF califica la tendencia financiera como estable, pero advierte que faltan datos para comprobar la conversión de caja.
 
 ## 4. Management y Gobierno Corporativo
 
-La evaluación AOIF califica la calidad del management como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **moderado**. Estas calificaciones no vienen acompañadas de nombres, métricas, fechas, historial de decisiones de capital ni detalles sobre remuneración.
+La evaluación AOIF califica la calidad del management como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **débil**. No se aporta evidencia suficiente para comprobar esas valoraciones ni información detallada sobre:
 
-Los inputs no incluyen información sobre:
+- Trayectoria del equipo directivo y resultados frente a objetivos.
+- Remuneración, métricas de incentivos o estructura de compensación.
+- Participación accionaria de insiders.
+- Historial de adquisiciones, recompras, dividendos o reducción de deuda.
+- Composición, independencia y competencias del consejo de administración.
 
-- Composición, independencia o experiencia del board.
-- Participación accionaria de directivos y consejeros.
-- Estructura de incentivos y métricas de remuneración.
-- Historial de adquisiciones, desinversiones, dividendos o recompras.
-- Explicación de la variación reportada en deuda total entre FY 2025 y septiembre de 2026.
-
-Por ello, la evaluación de gobierno corporativo es incompleta y no permite formular una conclusión independiente sobre el liderazgo o la calidad de asignación de capital.
+Por tanto, estas calificaciones deben tratarse como evaluaciones preliminares, no como hechos confirmados. La agenda de diligencia debe priorizar la revisión de estas áreas antes de atribuir una valoración positiva o negativa al gobierno corporativo.
 
 ## 5. Tesis de Inversión
 
 ### Caso alcista
 
-- **FCF TTM positivo:** se reportan aproximadamente USD 5.575–5.580 millones al 2026-09-30. Si se confirma y persiste, podría respaldar inversión, servicio de deuda y otras prioridades de capital. La discrepancia entre cifras y la falta de validación en períodos futuros limitan la conclusión. [Stock Analysis — financieros](https://stockanalysis.com/stocks/oxy/financials/)
-- **Posible reducción de deuda:** la deuda total reportada baja de USD 23.351 millones en FY 2025 a USD 12.617 millones en Current al 2026-09-30. Si la variación es comparable y se reconcilia, podría representar una mejora de balance; los inputs no explican su origen. [Stock Analysis — financieros](https://stockanalysis.com/stocks/oxy/financials/)
-- **Activos e integración operativa:** la evaluación AOIF identifica activos de producción e infraestructura, experiencia operativa y cierta integración entre producción, transporte y comercialización como fuentes potenciales de ventaja.
-- **Ancla de mercado favorable:** el resumen DDD reporta una cotización de USD 64,00 al 2026-10-30 y un precio objetivo de consenso de USD 71,11, con un rango de USD 60–83. Esos objetivos reflejan referencias de mercado, no valor intrínseco ni una validación de la tesis.
-- **Posible cambio de percepción:** la confirmación de FCF positivo y de una menor deuda neta en resultados posteriores podría modificar la percepción del riesgo financiero, especialmente si se mantiene a través de distintos niveles de precios de hidrocarburos.
+- **Potencial de recuperación del flujo de caja:** DDD informa un crecimiento de FCF TTM de 9,36%, con referencia a [StockAnalysis — financials](https://stockanalysis.com/stocks/oxy/financials/). El dato es favorable, aunque su sostenibilidad depende de precios, volúmenes y CAPEX.
+- **Margen bruto informado como sólido:** la tesis DDD cita aproximadamente 74%. La falta de período y fuente detallada impide verificarlo, pero, de confirmarse y sostenerse, podría respaldar la generación de caja.
+- **Mejora operativa:** la reducción de costos y una mejora de EBIT aparecen como posibles fuentes de avance. DDD les asigna impacto medio, pero no aporta un plan cuantificado ni fechas.
+- **Posible recuperación del crudo:** DDD identifica una recuperación sostenida del precio del petróleo como catalizador de alto impacto para cerrar la brecha de valoración.
+- **Valoración potencialmente inferior al consenso:** el precio de referencia de **$55,94** incluido en DDD queda por debajo del rango de objetivos de analistas de **$60–$80**, con media de **$70,63**. El input estima una posible subvaloración de 4–24%, pero no entrega la fecha de los objetivos, el universo de analistas ni su metodología; no es una valoración intrínseca independiente.
+- **Integración de actividades:** la combinación de producción con procesamiento, transporte, almacenamiento y comercialización puede favorecer la eficiencia y la continuidad operativa. Su beneficio económico no está cuantificado.
 
-La tesis sigue siendo **dependiente del ciclo de materias primas** y requiere validar costos, reservas, volúmenes, inversión y retornos sobre capital. La información disponible no demuestra que OXY esté infravalorada.
+La lectura alcista depende de que el FCF se mantenga, mejore la rentabilidad operativa y la empresa pueda atender y reducir sus pasivos. Las cifras de consenso no bastan por sí solas para confirmar que exista un margen de seguridad.
 
 ## 6. Riesgos y Contra-Tesis
 
 ### Caso bajista y riesgos clave
 
-1. **Descenso de precios de hidrocarburos:** menores precios del petróleo, gas o NGL podrían reducir ingresos, márgenes y FCF. AOIF asigna impacto alto y probabilidad media a este riesgo.
-2. **Volatilidad del FCF:** el FCF descendió en FY 2023, FY 2024 y FY 2025, según la serie descrita en DDD. Un resultado TTM positivo podría no ser representativo de la generación normalizada.
-3. **Riesgo de balance:** la cifra reportada de deuda neta al 2026-09-30 es negativa en la serie `net_cash_history`, es decir, consistente con deuda neta de USD 8.733 millones, no con caja neta. Además, la aparente reducción de deuda total requiere explicación.
-4. **Intensidad de capital y declinación:** la inversión necesaria para sostener o desarrollar producción puede limitar el FCF disponible. Los inputs no aportan datos de reservas, declinación, costos unitarios ni presupuesto de capital.
-5. **Cobertura de intereses no aclarada:** la fuente reporta 0 al 2026-09-30, pero no se sabe si es un dato real o una ausencia de información. No debe ignorarse ni tratarse como una cobertura confirmada.
-6. **Valoración no validada:** los múltiplos de AOIF carecen de fecha y metodología, y no se han proporcionado supuestos suficientes para estimar valor intrínseco.
-7. **Riesgo de extrapolar el consenso:** los objetivos de analistas y el avance de cotización reportado no prueban que el mercado esté valorando incorrectamente la compañía.
+| Riesgo | Impacto indicado | Evidencia / comentario |
+|---|---|---|
+| Cobertura de intereses insuficiente | Alto | DDD reporta una cobertura de 0 frente a un umbral de alerta de 2,0; requiere verificar período y cálculo. [StockAnalysis — statistics](https://stockanalysis.com/stocks/OXY/statistics/) |
+| Deuda neta elevada | Alto en la tesis; medio en la lista de riesgos DDD | No se aporta importe, calendario de vencimientos ni costo promedio de la deuda. |
+| Descenso prolongado de petróleo o gas | Alto | Reduciría ingresos, márgenes y capacidad de generar caja; es central para el caso bajista. |
+| CAPEX inesperadamente alto | No cuantificado | Puede reducir el FCF disponible para pagar deuda o remunerar accionistas. |
+| Cambios regulatorios adversos | No cuantificado | Figura como falsador de la tesis DDD, sin detalle de jurisdicción o norma concreta. |
+| Datos financieros incompletos | Alto para la confianza de la valoración | Varios indicadores AOIF carecen de período, unidad o fuente; no se aportan datos suficientes para una valoración intrínseca. |
 
-### Triggers de falsación
+### Falsadores de la tesis
 
-- FCF negativo o sustancialmente inferior en períodos posteriores al TTM terminado el 2026-09-30.
-- Aumento de deuda neta frente a la cifra reportada al 2026-09-30.
-- Evidencia de que la caída reportada de deuda total obedece a diferencias de clasificación, perímetro o metodología y no a desapalancamiento económico.
-- Deterioro persistente de precios realizados, volúmenes o márgenes que no pueda compensarse mediante costos o inversión.
-- Necesidades de capital o costos operativos mayores que reduzcan de forma material la generación de caja.
+La tesis de recuperación o subvaloración quedaría debilitada si se observa:
+
+1. Persistencia de precios bajos del crudo, especialmente si mantiene deprimidos los ingresos y el flujo de caja.
+2. Ausencia de mejora del EBIT o incapacidad para sostener márgenes.
+3. Deuda neta que no disminuye, o una cobertura de intereses que continúa insuficiente.
+4. CAPEX que absorbe el FCF disponible.
+5. Cambios regulatorios adversos con impacto material en las operaciones.
+
+DDD incluye como falsadores de escenarios un incremento sostenido del precio del crudo y una reducción significativa de deuda; en la lectura bajista, esos hechos invalidarían las premisas de precios bajos y apalancamiento persistente, no constituirían riesgos adicionales.
 
 ## 7. Catalizadores y Timeline
 
-| Fecha / ventana | Evento o indicador | Impacto potencial | Estado de evidencia |
+| Catalizador | Fecha esperada en los inputs | Impacto potencial | Qué verificar |
 |---|---|---|---|
-| Próximos períodos de reporte posteriores al 2026-09-30 | Confirmación de la generación de FCF y explicación de la deuda total y neta | Positivo si el FCF se mantiene y el desapalancamiento se reconcilia; negativo si el FCF cae o aumenta la deuda neta | No se proporciona fecha de reporte ni guía |
-| Próximos períodos de reporte | Datos de precios realizados, volúmenes, costos de producción e inversión | Permitirían evaluar la sostenibilidad del FCF y la sensibilidad al ciclo | Pendiente de investigación |
-| Al 2026-10-30, como referencia de mercado | Cotización reportada de USD 64,00 y consenso de precio objetivo de USD 71,11; rango indicado de USD 60–83 | Los objetivos pueden influir en expectativas, pero no son catalizadores operativos ni estimaciones de valor intrínseco | Dato de DDD; metodología del consenso no detallada |
-| Horizonte de escenarios al 2027-11-21 | Escenarios de USD 60 (bear) y USD 83 (bull) | Delimitan escenarios basados en los extremos del rango de objetivos de analistas, no una valoración fundamental | Escenarios de referencia de mercado en DDD |
+| Recuperación sostenida del precio del petróleo | Sin fecha específica | Alto, según DDD | Precios realizados y efecto en margen, FCF y capacidad de pago de deuda. |
+| Mejora operativa y reducción de costos | Sin fecha específica | Medio, según DDD | Evolución de costos unitarios, EBIT y generación de FCF. |
+| Estabilización del precio del crudo alrededor de $80/bbl | Horizonte de escenario: 2027-12-02 | Asociado al escenario base | Supuesto de DDD; no es una previsión confirmada. |
+| Reducción significativa de deuda | Sin fecha específica | Podría debilitar la tesis bajista | Deuda neta, intereses pagados y calendario de vencimientos; el input no fija objetivo. |
 
-No se identifican fechas confirmadas para anuncios corporativos, resultados o eventos operativos específicos. El principal catalizador analítico es verificar las cifras financieras reportadas y su persistencia.
+Los escenarios DDD/AOIF se elaboraron el **2026-12-02** y usan como horizonte el **2027-12-02**. No se proporcionan fechas para resultados, anuncios corporativos, revisiones regulatorias u otros eventos discretos.
 
 ## 8. Marco de Valoración
 
-### Enfoque apropiado
+### Metodología apropiada
 
-Por tratarse de una compañía de exploración, desarrollo y producción expuesta a precios de materias primas y a necesidades de capital, la valoración debería considerar generación de caja normalizada a través de distintos escenarios de precios, además de balance, inversión y características de los activos. Los inputs no contienen los datos necesarios para construir un valor intrínseco fiable.
+Para una productora integrada y cíclica, la valoración debería combinar:
 
-Como referencias complementarias podrían utilizarse múltiplos de valoración y objetivos de analistas, siempre que se normalicen períodos, definiciones y supuestos. Los datos actuales no permiten hacer esas comprobaciones.
+- **Flujo de caja normalizado:** estimar FCF a través de distintos supuestos de precios realizados, volúmenes, costos, impuestos y CAPEX.
+- **Valoración relativa:** contrastar EV/EBITDA y otros múltiplos con compañías comparables, usando períodos y definiciones homogéneas.
+- **Análisis de balance:** incorporar deuda neta, intereses, vencimientos y capacidad de reducción de pasivos.
+- **Escenarios de materias primas:** evaluar sensibilidad a precios y no depender de un único supuesto puntual.
 
-### Datos disponibles y limitaciones
+### Referencias disponibles y límites
 
-- AOIF reporta EV/EBITDA de 4,26x, P/E de 7,25x y FCF yield de 0. No se especifican fecha, fuente ni metodología; el FCF yield no es interpretable con la información proporcionada.
-- DDD reporta una cotización de USD 64,00 al 2026-10-30, un consenso de USD 71,11 y un rango de objetivos de USD 60–83. Los objetivos son referencias de mercado, no estimaciones de valor intrínseco.
-- Los escenarios DDD al 2027-11-21 usan USD 60 como escenario bajista y USD 83 como escenario alcista. Son anclas del rango de objetivos observado, no resultados de una valoración fundamental.
-- AOIF declara que el valor intrínseco no es determinable con la información disponible, en particular por falta de supuestos explícitos sobre precios de hidrocarburos a lo largo del tiempo.
+DDD informa precio de referencia de **$55,94** y consenso de objetivos entre **$60 y $80**, con media de **$70,63**. En el análisis de escenarios, aparecen objetivos de **$60** para BEAR y **$70,63** para BASE, ambos con horizonte 2027-12-02.
 
-### Sensibilidades que deben modelarse
+Hay una inconsistencia relevante: el escenario etiquetado **BEAR** supone petróleo por debajo de $70/bbl y EBIT sin mejora, pero su objetivo de $60 está por encima del precio de referencia de $55,94. Por ello, no debe interpretarse automáticamente como una pérdida frente al precio actual. El escenario BASE supone petróleo alrededor de $80/bbl y mejora moderada de EBIT. Los objetivos no incluyen probabilidades ni una metodología explícita y no son estimaciones independientes de valor intrínseco.
 
-Una valoración futura debería probar, como mínimo, sensibilidad a:
+AOIF reporta EV/EBITDA de 4,39, PER de 7,51 y FCF yield de 0, pero faltan fecha, fuentes y componentes para verificarlos. AOIF señala que no puede estimarse de forma independiente el valor intrínseco por falta de datos de referencia, deuda neta, flujos normalizados y supuestos de valoración.
 
-- Precios de petróleo, gas y NGL.
-- Volúmenes y declinación de producción.
-- Costos unitarios de producción y operación.
-- Inversión de capital y necesidades de desarrollo.
-- FCF normalizado y ritmo de reducción de deuda.
-- Tasas de descuento y supuestos de valor terminal.
+### Sensibilidad cualitativa
 
-Sin esos datos y supuestos, no se puede afirmar que exista margen de seguridad ni validar un error de valoración del mercado.
+| Variable | Escenario favorable | Escenario adverso |
+|---|---|---|
+| Precio de petróleo y gas | Recuperación sostenida; mayores ingresos y FCF | Precios persistentemente bajos; menor caja y capacidad de servicio de deuda |
+| EBIT y costos | Mejora operativa y reducción de costos | EBIT sin mejora o presión de costos |
+| CAPEX | Inversión disciplinada, preservando FCF | Aumento inesperado que reduce la caja disponible |
+| Deuda y cobertura | Reducción de deuda y mejora de cobertura | Deuda elevada y cobertura insuficiente persistentes |
+
+Con la evidencia disponible, el margen de seguridad se considera **insuficiente para concluir de forma independiente**. El aparente descuento frente al consenso es una hipótesis que debe contrastarse con datos financieros normalizados y verificables.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Qué explica la diferencia entre deuda total de USD 23.351 millones en FY 2025 y USD 12.617 millones en Current al 2026-09-30? ¿Son comparables el perímetro y la metodología?
-2. ¿Cuál es la deuda neta conciliada al 2026-09-30? ¿Cómo se relaciona con el valor de −USD 8.733 millones reportado en `net_cash_history`?
-3. ¿Por qué DDD presenta FCF TTM de USD 5.575 millones en una observación y USD 5.580 millones en otra?
-4. ¿Se sostuvo el FCF positivo después del 2026-09-30 y qué parte se explica por precios, volúmenes, capital de trabajo o inversión?
-5. ¿Cuáles son los retornos sobre capital por segmento y cómo se comparan con el costo de capital y con competidores como [[COP]], [[CVX]] y [[E]]?
-6. ¿Cuáles son las reservas, tasas de declinación, costos de producción, precios realizados y vida económica de los activos?
-7. ¿Qué planes de inversión se requieren para sostener y desarrollar la producción? ¿Cómo varía la inversión con los precios de hidrocarburos?
-8. ¿Qué significa la cobertura de intereses reportada como 0: cobertura efectivamente nula, dato faltante o limitación de la fuente?
-9. ¿A qué período se refieren el crecimiento de revenue de 34,74%, el margen operativo de 29,31% y el ROIC de 9,95% reportados por AOIF?
-10. ¿Cuál es la metodología y fecha de los múltiplos EV/EBITDA, P/E y FCF yield? ¿Por qué el FCF yield se reporta como 0?
-11. ¿Cuál es la exposición geográfica de activos, producción e ingresos?
-12. ¿Quiénes integran el equipo directivo y el board, y qué evidencia respalda las evaluaciones de alineamiento de insiders, calidad del management y asignación de capital?
+1. ¿Cuál es la deuda neta actual, su calendario de vencimientos, costo de financiación y evolución reciente?
+2. ¿Cómo se calcula la cobertura de intereses reportada como cero y a qué período corresponde?
+3. ¿Qué cifras respaldan el margen bruto aproximado de 74%, y cuál es su período?
+4. ¿A qué período, unidad y fuente corresponden el crecimiento de ingresos de 34,74, el margen operativo de 29,31 y el ROIC de 9,95 informados por AOIF?
+5. ¿Cuáles son los importes de flujo de caja operativo, CAPEX y FCF que sustentan el crecimiento TTM de 9,36% y el FCF yield de 0?
+6. ¿Qué precios realizados, volúmenes y costos explican la sensibilidad de la generación de caja?
+7. ¿Qué supuesto de precio, fecha y método sostiene el precio de referencia de $55,94 y los objetivos de consenso de $60–$80?
+8. ¿Cómo se construyeron los escenarios de $60 y $70,63, y por qué el objetivo etiquetado BEAR supera el precio de referencia informado?
+9. ¿Qué proporción de ingresos, EBIT y activos corresponde a producción, procesamiento, transporte, almacenamiento y comercialización?
+10. ¿Qué regiones y jurisdicciones concentran las operaciones y qué exposición regulatoria relevante existe?
+11. ¿Qué evidencia concreta sustenta las calificaciones de management, alineamiento de insiders y asignación de capital?
+12. ¿Cómo se comparan sus múltiplos y estructura de capital con [[COP]], [[CVX]], [[XOM]], [[BP]], [[SHEL]] y [[TTE]], utilizando datos con igual período y metodología?
 
-**Prioridad de investigación:** reconciliar la deuda, confirmar el FCF y sus componentes, y reunir datos de reservas, costos, volúmenes e inversión antes de actualizar la evaluación financiera o formular una valoración.
+**Fuentes citadas en los inputs:** [StockAnalysis — financials de OXY](https://stockanalysis.com/stocks/oxy/financials/) (fecha indicada: 2026-12-02) y [StockAnalysis — statistics de OXY](https://stockanalysis.com/stocks/OXY/statistics/) (fecha indicada: 2026-12-02). Datos AOIF sin fuentes individualizadas.
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[BKR|Baker Hughes Company]], [[BP|BP p.l.c.]], [[COP|ConocoPhillips]], [[CVX|Chevron Corporation]], [[E|Eni S.p.A.]], [[EQNR|Equinor ASA]], [[HAL|Halliburton Company]], [[PBR|Petróleo Brasileiro S.A. - Petrobras]], [[PSX|Phillips 66]], [[SHEL|Shell plc]], [[SLB|SLB N.V.]], [[TS|Tenaris S.A.]], [[TTE|TotalEnergies SE]], [[UGP|Ultrapar Participações S.A.]], [[VIST|Vista Energy, S.A.B. de C.V.]], [[XOM|ExxonMobil Holdings Corporation]], [[YPF|YPF Sociedad Anónima]]
+- **Same Sector**: [[BKR|Baker Hughes Company]], [[BP|BP p.l.c.]], [[COP|ConocoPhillips]], [[CVX|Chevron Corporation]], [[E|Eni S.p.A.]], [[EQNR|Equinor ASA]], [[GLNG|Golar LNG Limited]], [[HAL|Halliburton Company]], [[PBR|Petróleo Brasileiro S.A. - Petrobras]], [[PSX|Phillips 66]], [[SHEL|Shell plc]], [[SLB|SLB N.V.]], [[TS|Tenaris S.A.]], [[TTE|TotalEnergies SE]], [[UGP|Ultrapar Participações S.A.]], [[VIST|Vista Energy, S.A.B. de C.V.]], [[XOM|ExxonMobil Holdings Corporation]], [[YPF|YPF Sociedad Anónima]]
 - **Same Industry**: [[COP|ConocoPhillips]], [[VIST|Vista Energy, S.A.B. de C.V.]]
