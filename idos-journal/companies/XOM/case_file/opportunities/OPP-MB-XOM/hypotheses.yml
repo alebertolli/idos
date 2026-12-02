@@ -1,105 +1,158 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: La producción promedio diaria de 2027 resulta inferior al 95% del promedio
-      de 2026, según los informes anuales de la compañía.
+  - condition: La producción neta atribuible promedia 4,8 millones de barriles equivalentes
+      de petróleo por día o menos en el cuarto trimestre de 2027.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía informa una reducción material de capacidad productiva
-      durante 2027 que no se compensa con nueva producción antes del cierre del año.
+  - condition: La producción anual de 2027 no supera la de 2026 y la compañía no atribuye
+      la diferencia a cambios de perímetro o desinversiones.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La producción promedio diaria de 2027 resulta inferior al 95% del promedio de
-    2026, según los informes anuales de la compañía.
-  - La compañía informa una reducción material de capacidad productiva durante 2027
-    que no se compensa con nueva producción antes del cierre del año.
+  - La producción neta atribuible promedia 4,8 millones de barriles equivalentes de
+    petróleo por día o menos en el cuarto trimestre de 2027.
+  - La producción anual de 2027 no supera la de 2026 y la compañía no atribuye la
+    diferencia a cambios de perímetro o desinversiones.
   horizon: medio
   id: H1-OPP-MB-XOM
   opportunity_id: OPP-MB-XOM
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 95.0
+    deadline: '2028-02-15'
+    expected: 4.8
     met: null
-    metric: Producción promedio diaria de hidrocarburos de 2027 como proporción de
-      la de 2026
-    prediction: La producción promedio diaria de hidrocarburos en el año calendario
-      2027 será al menos el 95% de la producción promedio diaria reportada para 2026,
-      usando en ambos casos la misma definición de producción de ExxonMobil y cifras
-      de sus informes anuales.
-    unit: porcentaje mínimo
+    metric: Producción neta promedio del cuarto trimestre de 2027
+    prediction: La producción neta atribuible a ExxonMobil promediará más de 4,8 millones
+      de barriles equivalentes de petróleo por día durante el cuarto trimestre de
+      2027, según los resultados trimestrales publicados por la compañía.
+    unit: millones de barriles equivalentes de petróleo por día; umbral mínimo
   priority: important
   probability: 0.5
-  rationale: La información disponible describe actividades integradas de exploración
-    y producción, productos energéticos, químicos y productos especializados, pero
-    no aporta datos sobre proyectos, reservas ni crecimiento. Por ello, la hipótesis
-    es de continuidad operativa, no de crecimiento estructural.
-  review_trigger: Dejar de creerla si el informe anual de 2027, o una actualización
-    oficial posterior con datos comparables, muestra que la producción promedio diaria
-    cayó más del 5% frente a 2026.
+  rationale: La expansión de activos de bajo costo puede compensar descensos naturales
+    en campos maduros y sostener el crecimiento de volumen. La predicción es condicional
+    a que no haya interrupciones operativas prolongadas ni cambios materiales en el
+    perímetro de consolidación.
+  review_trigger: Dejar de creerla si, antes del 2027-12-31, ExxonMobil reduce formalmente
+    su previsión de producción para 2027 por debajo de 4,8 millones de barriles equivalentes
+    de petróleo por día, o si anuncia una interrupción de activos que haga inviable
+    ese nivel.
   secondary_hypotheses: []
-  statement: La escala y diversificación del negocio integrado de ExxonMobil permitirán
-    mantener la producción anual de hidrocarburos aproximadamente estable durante
-    2027, en vez de sufrir un deterioro operativo material.
+  statement: La puesta en marcha y el aumento de producción de activos de Guyana y
+    la Cuenca Pérmica elevarán la producción de ExxonMobil por encima de 4,8 millones
+    de barriles equivalentes de petróleo por día.
   status: ACTIVE
   ticker: XOM
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El flujo de caja libre TTM al 2027-09-30 es igual o inferior a cero.
+  - condition: El Brent cumple la condición indicada, pero el flujo de caja libre
+      de los doce meses terminados el 2027-06-30 es igual o inferior a 25.000 millones
+      de dólares.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía publica datos comparables que muestran FCF TTM negativo
-      antes de la fecha objetivo y no informa una recuperación suficiente para volver
-      a terreno positivo al 2027-09-30.
+  - condition: La compañía no puede reconciliar el flujo de caja de operaciones y
+      las inversiones de capital con los estados financieros publicados.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El flujo de caja libre TTM al 2027-09-30 es igual o inferior a cero.
-  - La compañía publica datos comparables que muestran FCF TTM negativo antes de la
-    fecha objetivo y no informa una recuperación suficiente para volver a terreno
-    positivo al 2027-09-30.
+  - El Brent cumple la condición indicada, pero el flujo de caja libre de los doce
+    meses terminados el 2027-06-30 es igual o inferior a 25.000 millones de dólares.
+  - La compañía no puede reconciliar el flujo de caja de operaciones y las inversiones
+    de capital con los estados financieros publicados.
   horizon: medio
   id: H2-OPP-MB-XOM
   opportunity_id: OPP-MB-XOM
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-09-30'
-    expected: 0.0
+    deadline: '2027-08-15'
+    expected: 25.0
     met: null
-    metric: Flujo de caja libre TTM
-    prediction: El flujo de caja libre TTM al 2027-09-30 será mayor que cero, calculado
-      como flujo de caja de operaciones menos gastos de capital, con criterios consistentes
-      con los reportes de ExxonMobil.
-    unit: USD miles de millones, estrictamente mayor que cero
+    metric: Flujo de caja libre de doce meses, condicionado a Brent promedio de al
+      menos 60 dólares por barril
+    prediction: Si el Brent promedia al menos 60 dólares por barril entre el 2026-07-01
+      y el 2027-06-30, el flujo de caja libre de los doce meses terminados el 2027-06-30
+      será superior a 25.000 millones de dólares. Se define flujo de caja libre como
+      flujo de caja de operaciones menos inversiones de capital, según los informes
+      de la compañía.
+    unit: miles de millones de dólares; umbral mínimo
   priority: critical
   probability: 0.5
-  rationale: El paquete indica que el FCF TTM era positivo al 2026-09-30. La generación
-    de FCF podría persistir si el flujo operativo continúa cubriendo las inversiones
-    de capital; no se proporcionan datos suficientes para estimar cuánto depende del
-    ciclo de materias primas.
-  review_trigger: Dejar de creerla si un reporte oficial muestra FCF TTM negativo
-    al 2027-09-30 o si la compañía confirma que el flujo de caja de operaciones no
-    cubrirá los gastos de capital en ese período.
+  rationale: Una cartera integrada y activos de costo competitivo pueden respaldar
+    la conversión de ingresos en efectivo; sin embargo, el resultado depende del precio
+    del crudo, los márgenes de refinación y el gasto de capital. La tesis se contrasta
+    bajo una condición observable de precio para separar desempeño operativo de un
+    entorno excepcionalmente favorable.
+  review_trigger: Dejar de creerla si los datos de precios disponibles al 2027-07-31
+    confirman que el Brent promedió al menos 60 dólares por barril durante el período
+    y los resultados publicados muestran un flujo de caja libre de 25.000 millones
+    de dólares o menos.
   secondary_hypotheses:
   - H1-OPP-MB-XOM
-  statement: ExxonMobil conservará flujo de caja libre TTM positivo durante los próximos
-    doce meses, aunque la evidencia disponible no permite concluir que ese flujo implique
-    reinversión rentable o crecimiento estructural.
+  statement: ExxonMobil generará flujo de caja libre suficiente para sostener inversiones
+    y retornos al accionista, incluso con precios del crudo moderados.
   status: ACTIVE
   ticker: XOM
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total de XOM menos el rendimiento total de XLE durante
-      el período es inferior a 5 puntos porcentuales.
+  - condition: La razón de deuda neta sobre EBITDA es igual o superior a 0,5 veces
+      al 2027-12-31.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La compañía informa una razón superior a 0,5 veces en dos trimestres
+      consecutivos antes de la fecha objetivo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La razón de deuda neta sobre EBITDA es igual o superior a 0,5 veces al 2027-12-31.
+  - La compañía informa una razón superior a 0,5 veces en dos trimestres consecutivos
+    antes de la fecha objetivo.
+  horizon: medio
+  id: H3-OPP-MB-XOM
+  opportunity_id: OPP-MB-XOM
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-02-15'
+    expected: 0.5
+    met: null
+    metric: Deuda neta sobre EBITDA de los últimos doce meses
+    prediction: La deuda neta dividida por el EBITDA de los últimos doce meses será
+      inferior a 0,5 veces al 2027-12-31. Para esta hipótesis, deuda neta significa
+      deuda total menos efectivo y equivalentes, y EBITDA se calculará con cifras
+      reportadas para los doce meses terminados en esa fecha.
+    unit: veces; límite superior
+  priority: important
+  probability: 0.5
+  rationale: Una generación de caja elevada frente a las necesidades de inversión
+    permite financiar operaciones, dividendos y recompras sin depender de un aumento
+    sustancial de deuda. El indicador puede deteriorarse si caen los precios de la
+    energía, aumenta el gasto de capital o se realizan adquisiciones financiadas con
+    deuda.
+  review_trigger: Dejar de creerla si la razón supera 0,5 veces en dos informes trimestrales
+    consecutivos, o si ExxonMobil anuncia una adquisición financiada principalmente
+    con deuda que, según su propia previsión, eleve la razón por encima de ese umbral.
+  secondary_hypotheses:
+  - H2-OPP-MB-XOM
+  statement: La disciplina financiera de ExxonMobil mantendrá el apalancamiento neto
+    bajo, limitando el riesgo de que la deuda restrinja inversiones o distribuciones
+    al accionista.
+  status: ACTIVE
+  ticker: XOM
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La diferencia entre el rendimiento total de XOM y el de XLE es inferior
+      a 8 puntos porcentuales al 2027-12-02.
     metric: ''
     threshold: 0.0
     triggered: false
@@ -108,37 +161,38 @@ hypotheses:
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total de XOM menos el rendimiento total de XLE durante el período
-    es inferior a 5 puntos porcentuales.
+  - La diferencia entre el rendimiento total de XOM y el de XLE es inferior a 8 puntos
+    porcentuales al 2027-12-02.
   - XOM obtiene un rendimiento total inferior al de XLE durante el período.
   horizon: medio
-  id: H3-OPP-MB-XOM
+  id: H4-OPP-MB-XOM
   opportunity_id: OPP-MB-XOM
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-21'
-    expected: 5.0
+    deadline: '2027-12-02'
+    expected: 8.0
     met: null
     metric: Rendimiento total de XOM menos rendimiento total de XLE
-    prediction: El rendimiento total de XOM entre el cierre del 2026-11-21 y el cierre
-      del 2027-11-21 superará el rendimiento total de XLE en al menos 5 puntos porcentuales,
-      incluyendo dividendos y usando precios ajustados por distribuciones.
-    unit: puntos porcentuales como mínimo
-  priority: informational
+    prediction: Entre el 2026-12-02 y el 2027-12-02, el rendimiento total de XOM,
+      incluidos dividendos, superará en al menos 8 puntos porcentuales el rendimiento
+      total de XLE, medidos en dólares y con dividendos reinvertidos.
+    unit: puntos porcentuales; umbral mínimo
+  priority: important
   probability: 0.5
-  rationale: El negocio integrado y el FCF TTM positivo podrían favorecer la resistencia
-    relativa de XOM frente a una exposición más amplia al sector energético. Sin embargo,
-    el paquete no incluye estimaciones de analistas, supuestos de valoración ni datos
-    para determinar si la cotización actual ya refleja esas características.
-  review_trigger: Dejar de creerla al cierre del 2027-11-21 si la diferencia de rendimiento
-    total frente a XLE es inferior a 5 puntos porcentuales.
+  rationale: Si la generación de caja y el apalancamiento se mantienen sólidos, los
+    inversores podrían asignar mayor valor a la resiliencia financiera de la empresa.
+    La exposición al crudo puede impedir esa revaloración si los precios caen o si
+    el sector energético en conjunto se beneficia más que ExxonMobil.
+  review_trigger: Dejar de creerla si, al 2027-06-02, XOM acumula un rendimiento total
+    inferior al de XLE por 8 puntos porcentuales o más y los resultados publicados
+    muestran que la generación de caja también está por debajo del umbral de H2.
   secondary_hypotheses:
   - H2-OPP-MB-XOM
-  statement: Durante los doce meses posteriores al corte, la acción de XOM tendrá
-    un rendimiento total superior al del ETF Energy Select Sector SPDR (XLE), aunque
-    la información disponible no permite sostener una tesis de revalorización absoluta
-    ni calcular un valor razonable.
+  - H3-OPP-MB-XOM
+  statement: El mercado reconocerá parcialmente la capacidad de generación de caja
+    de ExxonMobil y sus acciones superarán a las de un índice amplio del sector energético
+    durante los próximos doce meses.
   status: ACTIVE
   ticker: XOM
   version: 1

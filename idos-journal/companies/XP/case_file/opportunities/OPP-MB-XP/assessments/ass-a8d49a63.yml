@@ -1,0 +1,30 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación requerida; evidencia fundamental incompleta'
+- 'Market error: La cotización superaba el extremo alto del rango de objetivos observado;
+  esto documenta una diferencia de precios, no prueba por sí mismo un error de valoración.'
+- 'Thesis: XP opera una plataforma brasileña que ofrece productos y servicios financieros.
+  La evidencia disponible muestra aumento de ingresos y beneficio neto entre FY 2022
+  y FY 2025, pero el FCF TTM reportado '
+generated_at: '2026-12-02T13:41:30.877141-03:00'
+id: ass-a8d49a63
+recommendation: REVIEW
+risks:
+- fuente: StockAnalysis, financieros de XP, TTM y FY 2025 terminados el 2026-09-30
+    y 2025-12-31.
+  riesgo: El FCF reportado para TTM terminado el 2026-09-30 es negativo, mientras
+    que FY 2025 fue positivo; el paquete no explica la variación.
+- fuente: StockAnalysis, estadísticas y financieros de XP, período TTM terminado el
+    2026-09-30.
+  riesgo: No hay datos verificables en el paquete para cuantificar dilución, EBITDA,
+    cobertura de intereses con EBIT, ni runway de caja con unidades comparables.
+- fuente: Resumen financiero de contexto, consultado al 2026-12-02.
+  riesgo: El negocio se concentra en servicios y productos financieros en Brasil según
+    la descripción disponible; no se aportan datos que permitan medir exposición regulatoria
+    o competitiva.
+- fuente: yfinance, historial de XP, período 2025-10-23/2026-10-23.
+  riesgo: La volatilidad de 90 días reportada fue 65,2509% para el período 2025-10-23/2026-10-23.
+score: 55
+status: COMPLETED
+version: '3.0'

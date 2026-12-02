@@ -1,117 +1,120 @@
 ## 1. Visión General de la Compañía
 
-**Block, Inc.** (ticker indicado en los datos: **XYZ**) opera dos ecosistemas principales: **Square**, orientado a comercios, y **Cash App**, orientado a consumidores. Su actividad combina pagos, software comercial, hardware y servicios financieros. La información disponible no especifica geografía, distribución de ingresos por región ni exposición internacional.
+**Block, Inc.** (ticker indicado en los datos: **XYZ**) opera dos ecosistemas principales: **Square**, orientado a comercios, y **Cash App**, orientado a consumidores. La compañía combina software, hardware, procesamiento de pagos y servicios financieros.
 
-Block participa en los sectores de pagos digitales, software comercial y servicios financieros, mercados con innovación rápida y competencia intensa. Sus clientes incluyen pequeños y medianos comercios que usan Square y consumidores que utilizan Cash App.
+- **Square** ofrece soluciones de pagos y herramientas para comercios, incluidos software, hardware de punto de venta y servicios relacionados con operaciones comerciales.
+- **Cash App** ofrece pagos entre personas y otros servicios financieros para consumidores, como tarjeta, pagos, depósitos directos, corretaje y preparación de impuestos.
+- **Sector:** pagos digitales, software comercial y servicios financieros/fintech.
+- **Geografía:** la información recibida no permite precisar de forma fiable la distribución geográfica de ingresos ni las principales jurisdicciones operativas.
+
+Las fuentes aportadas no incluyen una descripción verificable de la estructura legal de los segmentos, sus ingresos desglosados o la contribución de cada producto.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-| Ecosistema | Productos y servicios descritos | Clientes principales |
-|---|---|---|
-| **Square** | Procesamiento de pagos, software y hardware de punto de venta, servicios bancarios, préstamos, nóminas y gestión comercial. | Comercios pequeños y medianos, y otros vendedores. |
-| **Cash App** | Pagos entre personas, tarjeta de débito, pagos a comercios, depósitos directos, corretaje y preparación de impuestos. | Consumidores que usan servicios de pago y herramientas financieras. |
+Block busca combinar la distribución de pagos con software y servicios financieros dentro de dos ecosistemas: Square para comercios y Cash App para consumidores. Los ingresos pueden estar vinculados al procesamiento de pagos y a la adopción de productos complementarios; sin embargo, no se aportan datos suficientes para cuantificar los ingresos por línea, segmento o cliente.
 
-La cadena de valor integra captación de clientes y comercios, aceptación y procesamiento de pagos, software, hardware y servicios financieros. La integración puede favorecer la distribución cruzada y la retención, pero los datos aportados no cuantifican esos efectos ni la contribución de cada producto a los ingresos.
+**Posibles fuentes de ventaja competitiva descritas en la investigación:**
 
-La evaluación disponible caracteriza la posición competitiva como la de un **retador** y el moat como **estrecho**. Entre las ventajas potenciales figuran la integración de servicios y la distribución de Cash App; no se aportan datos suficientes para medir costes de cambio, efectos de red o ventajas de escala. La competencia abarca pagos, banca digital, software comercial y servicios financieros. Entre las compañías relacionadas de la lista sectorial figuran [[ADP]] y [[ACN]], aunque la información disponible no establece comparaciones directas de productos o cuota de mercado.
+- Integración de pagos, software y hardware para comercios mediante Square.
+- Distribución de Cash App y potenciales efectos de red entre usuarios y servicios.
+- Oferta de varios productos dentro de cada ecosistema, que podría favorecer la adopción cruzada.
+
+La amplitud del moat se calificó como **estrecha** y la posición competitiva como **retadora**. Estas evaluaciones son cualitativas: la información recibida no aporta métricas de retención, cuota de mercado, costes de cambio ni adopción cruzada para validarlas.
+
+La industria de pagos digitales y fintech es competitiva, regulada y expuesta a innovación rápida. Block compite con procesadores de pagos, proveedores de software comercial, billeteras digitales y empresas de servicios financieros. Las compañías de la lista sectorial —como [[AAPL]], [[ADP]] y [[ACN]]— pueden compartir exposición a tendencias tecnológicas o de servicios, pero la evidencia aportada no establece que sean comparables directos de Block.
 
 ## 3. Perfil Financiero
 
-Las cifras siguientes son las reportadas en los inputs de investigación. Las métricas no vienen acompañadas de una conciliación completa entre fuentes o períodos, por lo que no deben tratarse como una serie financiera homogénea.
-
-| Métrica | Valor reportado | Período / referencia | Observación |
+| Métrica | Dato reportado | Periodo / fecha | Fuente y limitaciones |
 |---|---:|---|---|
-| Crecimiento de ingresos | 6,98% | Período no especificado en AOIF | La evidencia no permite calcular un CAGR de ingresos de tres años comparable. |
-| Margen operativo | 4,87% | Período no especificado en AOIF | No se aporta desglose por Square y Cash App. |
-| ROIC | 3,6% | Período no especificado en AOIF | No se especifica metodología ni serie histórica. |
-| Margen bruto | 43,06% | FY 2025 | Referencia para comprobar su evolución en períodos posteriores. |
-| FCF | Positivo | TTM al 2026-09-30, según DDD | No se aportan cifras ni conciliación completa con beneficio neto o flujo de caja reportado. |
-| Current ratio | 2,23x | 2026-09-30 | Por encima del umbral de revisión de 0,5x citado en el input. |
-| Cobertura de intereses | 0x | 2026-09-30 | Bajo el umbral de 2,0x; falta el gasto por intereses y no debe sustituirse EBIT por EBITDA para validarlo. |
-| PER | 107,16x | Referencia AOIF | No se proporciona fecha, precio ni cálculo detallado. |
-| EV/EBITDA | 29,11x | Referencia AOIF | No se proporcionan los componentes ni su fecha. |
-| FCF yield | 0 | Referencia AOIF | No se aporta una base verificable ni conciliación con la mención de FCF TTM positivo. |
+| CAGR de ingresos | Aproximadamente **11,35%** | FY 2022–FY 2025 | Cálculo indicado en DDD con importes reportados por la misma fuente; no se incluyen aquí los importes subyacentes. |
+| Crecimiento de ingresos | **6,98%** | Periodo no especificado | AOIF; no se indica fecha, metodología ni fuente. No es directamente conciliable con el CAGR anterior. |
+| Margen operativo | **4,87%** | Periodo no especificado | AOIF; periodo y fuente no indicados. |
+| ROIC | **3,6%** | Periodo no especificado | AOIF; periodo y metodología no indicados. |
+| Flujo de caja libre (FCF) | Positivo | FY 2024, FY 2025 y TTM al 2026-09-30 | [StockAnalysis, estados financieros](https://stockanalysis.com/stocks/xyz/financials/). La observación no demuestra sostenibilidad ni calidad del FCF. |
+| Beneficio neto | **1.306,0** en FY 2025; **461,15** en TTM | FY 2025 y TTM al 2026-09-30 | [StockAnalysis, estados financieros](https://stockanalysis.com/stocks/xyz/financials/). Periodos no directamente comparables. |
+| Current ratio | **2,23x** | 2026-09-30 | [StockAnalysis, estadísticas](https://stockanalysis.com/stocks/XYZ/statistics/). Por encima del umbral de riesgo configurado de 0,5x. |
+| Dilución interanual | No calculable | — | Falta un dato comparable del periodo anterior; no puede evaluarse frente al umbral de 10%. |
 
-**Tendencia y límites de la evidencia.** AOIF califica la tendencia financiera como estable, pero el paquete no permite reconstruir series comparables. DDD señala que no hay datos suficientes para calcular el crecimiento de FCF ni el CAGR de ingresos a tres años. La referencia a FCF TTM positivo debe conciliarse con el FCF yield reportado como cero.
-
-**Estructura de capital.** No se proporcionan cifras completas de deuda, efectivo, vencimientos, gasto por intereses ni historial de acciones. Por ello, no es posible evaluar de forma suficiente apalancamiento, dilución o cobertura financiera.
-
-*Fuentes indicadas en los inputs: Stock Analysis, historial financiero — FY 2025 y TTM al 2026-09-30; Stock Analysis, estadísticas — datos al 2026-09-30, https://stockanalysis.com/stocks/XYZ/statistics/.*
+El paquete de investigación no contiene cifras suficientes de flujo de caja operativo, inversión de capital o series históricas de acciones diluidas para evaluar conversión de beneficios a caja, reinversión o dilución. Tampoco permite caracterizar con precisión la deuda, la liquidez total o la estructura de capital.
 
 ## 4. Management y Gobierno Corporativo
 
-La evaluación AOIF califica la calidad del management como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **moderado**. El análisis reconoce que la información suministrada no permite evaluar de forma completa la ejecución del liderazgo, la compensación, las tenencias de los directivos o el gobierno corporativo.
+La evaluación disponible califica la calidad del management como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **moderado**. Estas valoraciones tienen validación incompleta: no se aportan evidencia detallada sobre resultados del liderazgo, remuneración, propiedad accionaria de insiders ni decisiones históricas de asignación de capital.
 
-No se aportan composición del board, independencia de sus miembros, historial de cambios de liderazgo, compensación ejecutiva ni datos cuantitativos de insider ownership. Tampoco se dispone de un historial de acciones para medir dilución. Estas áreas requieren investigación adicional antes de formular una conclusión más firme.
+No se proporcionan datos sobre la composición, independencia, experiencia o funcionamiento del board. Por tanto, no es posible emitir una evaluación fundamentada de gobierno corporativo ni determinar si los incentivos están alineados con la creación de valor por acción.
 
 ## 5. Tesis de Inversión
 
-**Caso alcista sujeto a verificación:** Block reúne en Square pagos, software y hardware para comercios, y en Cash App pagos y servicios financieros para consumidores. Esta amplitud podría permitir ofrecer varios productos a una misma base de clientes y sostener la actividad de ambos ecosistemas; los datos disponibles, sin embargo, no cuantifican la venta cruzada, la retención ni su impacto económico.
+**Hipótesis de inversión — requiere validación adicional:** Block podría beneficiarse de la combinación de una plataforma para comercios (Square) y un ecosistema financiero de consumo (Cash App). Si la integración de productos se traduce en mayor adopción, retención y monetización, ambos ecosistemas podrían respaldar crecimiento y generación de caja.
 
-Los inputs reportan crecimiento de ingresos de **6,98%**, margen operativo de **4,87%** y margen bruto de **43,06% en FY 2025**. DDD también señala FCF TTM positivo al 2026-09-30. Si estas métricas se mantienen o mejoran, y si el FCF resulta recurrente y conciliable con los estados financieros, aportarían respaldo a una tesis de mejora operativa.
+**Evidencia disponible:**
 
-El consenso de analistas informado es **USD 101,16**, con un rango de **USD 80 a USD 125**, frente a una cotización de **USD 79,595** en el paquete. Esta comparación es una referencia observable, no una estimación de valor intrínseco ni prueba de infravaloración. El propio análisis concluye que no puede determinarse si existe un error de valoración.
+- El CAGR de ingresos calculado para FY 2022–FY 2025 es aproximadamente **11,35%**, según DDD. La fuente indicada para los estados financieros es [StockAnalysis](https://stockanalysis.com/stocks/xyz/financials/); el paquete no incluye los importes empleados en el cálculo.
+- Se reportó FCF positivo en FY 2024, FY 2025 y TTM al 2026-09-30 ([StockAnalysis](https://stockanalysis.com/stocks/xyz/financials/)).
+- El current ratio reportado de **2,23x** al 2026-09-30 supera el umbral de riesgo configurado de 0,5x ([StockAnalysis](https://stockanalysis.com/stocks/XYZ/statistics/)).
+
+Estos datos no bastan para demostrar crecimiento rentable, rendimiento atractivo sobre el capital o sostenibilidad del FCF. El ROIC de 3,6% y el margen operativo de 4,87% reportados por AOIF carecen de periodo y metodología especificados. La oportunidad se clasifica como **RESEARCH_REQUIRED**; el score general indicado es **58** y la calidad de negocio se describe como mixta, con validación incompleta.
 
 ## 6. Riesgos y Contra-Tesis
 
-**Caso bajista:** las señales de margen y generación de caja podrían no ser sostenibles o podrían no reflejar una mejora orgánica del negocio. La evidencia no permite atribuirlas a crecimiento, eficiencia, cambios en la mezcla de productos u otros factores. Además, la competencia puede presionar precios, márgenes y retención en pagos, banca digital, software comercial y servicios financieros.
+**Caso bajista:** la competencia, la regulación o una monetización insuficiente podrían limitar el crecimiento o presionar márgenes. Además, las métricas disponibles no permiten confirmar que la generación de FCF sea sostenible ni que el crecimiento se traduzca en retornos atractivos sobre el capital.
 
-Riesgos identificados en los inputs:
+| Riesgo | Evaluación disponible | Observación |
+|---|---|---|
+| Competencia | Impacto alto; probabilidad alta | Presión potencial sobre precios, márgenes y adopción en pagos, software comercial, billeteras y servicios financieros. |
+| Regulación y cumplimiento | Impacto alto; probabilidad media | Cambios en licencias, protección al consumidor, prevención de fraude y obligaciones de cumplimiento podrían elevar costes o restringir actividades. |
+| Calidad del FCF | No resuelta | El FCF positivo observado en ciertos periodos no demuestra sostenibilidad ni calidad. |
+| Beneficio neto | Señal que requiere seguimiento | Se reportaron 1.306,0 en FY 2025 y 461,15 en TTM al 2026-09-30; la comparación entre periodos es limitada. |
+| Dilución | No evaluable | No hay una serie comparable de acciones diluidas. |
+| Retornos y reinversión | No resueltos | No se aportan retornos sobre capital ni reinversión incremental por segmento y a través del ciclo. |
+| Moat | Estrecho, según AOIF | Faltan métricas para confirmar efectos de red, retención, costes de cambio o ventaja frente a competidores. |
 
-- **Competencia:** impacto alto y probabilidad alta, según AOIF.
-- **Crédito:** deterioro de la calidad crediticia o pérdidas en actividades de préstamos y compra ahora, paga después; impacto alto y probabilidad media, según AOIF.
-- **Calidad y recurrencia del FCF:** el FCF TTM positivo no está conciliado con beneficio neto, flujo de caja ni el FCF yield reportado.
-- **Crecimiento y dilución:** faltan datos completos para calcular el CAGR de ingresos a tres años y medir la evolución de las acciones.
-- **Cobertura de intereses:** el valor reportado de 0x merece revisión, pero no puede verificarse sin gasto por intereses y definición metodológica.
-- **Valoración:** los múltiplos reportados son elevados y el margen de seguridad fue calificado como insuficiente; no hay datos suficientes para estimar valor intrínseco con rigor.
+**Falsadores a vigilar:**
 
-**Falsadores de la tesis:**
-
-1. Deterioro sostenido del margen bruto o del FCF en períodos posteriores.
-2. Comparaciones de períodos homogéneos que muestren que el crecimiento de ingresos no respalda una expansión del negocio.
-3. Evidencia de que la generación de caja no es recurrente o no puede reconciliarse con los estados financieros.
+- Resultados posteriores que contradigan la continuidad del crecimiento de ingresos o la expansión observada del margen bruto.
+- Evidencia de que el FCF reportado no es comparable o sostenible, o de un deterioro material de la liquidez.
 
 ## 7. Catalizadores y Timeline
 
-| Fecha esperada | Evento o verificación | Impacto potencial |
-|---|---|---|
-| Próximos reportes financieros; fecha no especificada | Comprobar si el margen bruto se mantiene o amplía frente al **43,06% de FY 2025**. | Positivo si la mejora se sostiene; negativo si se deteriora. |
-| Próximos períodos reportados; fecha no especificada | Verificar la continuidad del FCF TTM y conciliarlo con beneficio neto y flujo de caja reportados. | Ayudaría a determinar la calidad y recurrencia de la generación de caja. |
-| Próximos resultados con desglose segmentario; fecha no especificada | Analizar ingresos y márgenes de Square y Cash App, así como clientes, volumen y monetización. | Permitiría evaluar fuentes de crecimiento y diferencias entre ecosistemas. |
-| Próximos datos financieros comparables; fecha no especificada | Revisar deuda, efectivo, gasto por intereses, acciones y dilución. | Mejoraría la evaluación de solvencia, cobertura y retorno para accionistas. |
+No se identifica en la evidencia recibida un catalizador corporativo fechado que permita validar un cambio de expectativas.
 
-Los inputs no identifican fechas de eventos corporativos concretos; el horizonte de escenarios de DDD llega al **2027-12-01**, pero no corresponde a una fecha de catalizador confirmada.
+| Evento u observación | Fecha | Posible impacto | Estado |
+|---|---|---|---|
+| Publicación financiera con FCF positivo | FY 2024, FY 2025 y TTM al 2026-09-30 | Puede servir para evaluar generación de caja, sujeto a su composición y sostenibilidad. | Dato histórico; no es una guía futura. |
+| Cotización observada | 2026-12-01 | Referencia de mercado para comparar con objetivos de analistas. | USD 79,595 según DDD. |
+| Objetivos de analistas observados | 2026-12-02 | Los objetivos podrían influir en expectativas, pero no constituyen una estimación intrínseca. | Rango de USD 80–125; no se proporcionan fechas individuales ni supuestos. |
+
+No se han aportado fechas de próximos resultados, lanzamientos de productos, cambios regulatorios específicos ni otros eventos futuros verificables.
 
 ## 8. Marco de Valoración
 
-No es posible estimar con rigor el valor intrínseco con los datos disponibles: faltan precio y capitalización fechados de forma consistente, deuda y efectivo, flujos de caja detallados y supuestos comparables de crecimiento y rentabilidad.
+La información recibida **no permite estimar con rigor el valor intrínseco**. Faltan previsiones operativas, supuestos de crecimiento y márgenes, datos fechados de capitalización y deuda, así como un puente cuantitativo entre expectativas y valoración.
 
-Un análisis futuro podría combinar:
+DDD registra una cotización de **USD 79,595** al 2026-12-01 y un rango de objetivos de analistas de **USD 80–125** observado el 2026-12-02. Esos objetivos son referencias de consenso, no una valoración intrínseca; no se incluyen sus supuestos ni las fechas de publicación individuales. La conclusión de DDD es que el error de valoración no está validado.
 
-- **Flujo de caja descontado**, una vez que se disponga de FCF normalizado, inversión de capital, capital circulante, estructura de capital y supuestos explícitos de crecimiento y descuento.
-- **Múltiplos comparables**, con períodos y definiciones homogéneos. Los múltiplos reportados —PER de 107,16x y EV/EBITDA de 29,11x— no bastan por sí solos para determinar el valor razonable.
-- **Valoración por escenarios**, separando Square y Cash App si hay datos segmentarios suficientes, y reflejando posibles diferencias de crecimiento, márgenes y riesgo.
+AOIF menciona PER de **107,92**, EV/EBITDA de **30,79** y FCF yield de **0**, pero no aporta fechas, periodos ni fuentes para esos múltiplos. Por ello, no deben tratarse como métricas confirmadas ni emplearse para inferir margen de seguridad. AOIF califica el margen de seguridad como insuficiente, aunque la base cuantitativa de esa conclusión no queda documentada en el paquete.
 
-El escenario DDD presenta anclas de objetivos de analistas, no valoraciones intrínsecas: **USD 80** como escenario bajista, asociado al extremo inferior, y **USD 125** como escenario alcista, asociado al extremo superior del rango informado. El rango de consenso reportado es USD 80–125, con consenso de USD 101,16. Estas cifras no sustituyen un análisis de flujos ni demuestran margen de seguridad. AOIF califica este último como **insuficiente**.
+Como marco de análisis futuro, convendría valorar por separado Square y Cash App si se obtienen datos de segmento suficientes, y contrastar escenarios de crecimiento, márgenes, reinversión, conversión a caja y dilución. No se dispone de insumos fiables para construir sensibilidades cuantitativas ahora.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cuál es el tamaño del mercado direccionable y la penetración de Block por segmento y geografía?
-2. ¿Cómo evolucionan el volumen de pagos, los clientes activos y la monetización en Square y Cash App?
-3. ¿Qué proporción del crecimiento es orgánica y qué retornos obtiene Block sobre el capital reinvertido?
-4. ¿Qué partidas explican la evolución del margen bruto desde el **43,06% de FY 2025**?
-5. ¿Cuál es el importe exacto del FCF TTM y cómo se concilia con beneficio neto, flujo de caja operativo, inversión de capital y FCF yield?
-6. ¿Qué parte de los ingresos, margen y FCF corresponde a Square, Cash App y otras actividades?
-7. ¿Cuál es la exposición a préstamos y compra ahora, paga después, y cómo evolucionan morosidad, pérdidas y provisiones?
-8. ¿Cuál es la deuda neta, el gasto por intereses y la cobertura calculada con una metodología verificable?
-9. ¿Cómo han evolucionado las acciones en circulación y la compensación basada en acciones?
-10. ¿Qué evidencia existe sobre ejecución del management, incentivos, propiedad de insiders y composición e independencia del board?
+1. ¿Cuáles son los retornos sobre capital y la reinversión incremental por segmento, y cómo varían a través del ciclo?
+2. ¿Cuál es el mercado direccionable y la penetración verificable de Square y Cash App?
+3. ¿Qué proporción de ingresos, margen y FCF aporta cada ecosistema y cada producto?
+4. ¿Qué componentes explican el FCF reportado y hasta qué punto es sostenible?
+5. ¿Cómo evolucionan la retención, el uso por cliente, la adopción cruzada y los costes de adquisición en Square y Cash App?
+6. ¿Qué evidencia cuantitativa respalda los efectos de red, los costes de cambio o la amplitud del moat?
+7. ¿Cuál es la serie comparable de acciones diluidas y cuál ha sido la dilución interanual?
+8. ¿Qué periodos y metodologías sustentan el crecimiento de ingresos de 6,98%, el margen operativo de 4,87%, el ROIC de 3,6% y los múltiplos mencionados por AOIF?
+9. ¿Qué supuestos operativos y financieros explican los objetivos de analistas de USD 80–125?
+10. ¿Cuáles son la composición y la independencia del board, la remuneración ejecutiva y la propiedad accionaria de insiders?
 
-**Estado de la evaluación:** Investigación requerida. La evidencia disponible aporta señales de crecimiento, margen y liquidez, pero no alcanza para establecer la sostenibilidad de esas métricas, la calidad del retorno sobre el capital o una valoración intrínseca.
+**Prioridad de investigación:** obtener estados financieros recientes y series comparables de ingresos, márgenes, ROIC, flujo de caja operativo, inversión de capital, FCF y acciones diluidas; verificar la fecha, fuente y metodología de los múltiplos; y completar el análisis por segmento.
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[AAPL|Apple Inc.]], [[ACN|Accenture plc]], [[ADBE|Adobe Inc.]], [[ADI|Analog Devices, Inc.]], [[ADP|Automatic Data Processing, Inc.]], [[ALAB|Astera Labs, Inc.]], [[AMAT|Applied Materials, Inc.]], [[AMD|Advanced Micro Devices, Inc.]], [[ARM|Arm Holdings plc]], [[ASML|ASML Holding N.V.]], [[AVGO|Broadcom Inc.]], [[BB|BlackBerry Limited]], [[CLS|Celestica Inc.]], [[CRM|Salesforce, Inc.]], [[CRWD|CrowdStrike Holdings, Inc.]], [[CSCO|Cisco Systems, Inc.]], [[DOCU|DocuSign, Inc.]], [[GRMN|Garmin Ltd.]], [[HPQ|HP Inc.]], [[MSFT|Microsoft Corporation]], [[MSI|Motorola Solutions, Inc.]], [[NVDA|NVIDIA Corporation]], [[PANW|Palo Alto Networks, Inc.]], [[SNOW|Snowflake Inc.]], [[SONY|Sony Group Corporation]], [[SWKS|Skyworks Solutions, Inc.]], [[TSM|Taiwan Semiconductor Manufacturing Company Limited]], [[TWLO|Twilio Inc.]], [[TXN|Texas Instruments Incorporated]], [[VRSN|VeriSign, Inc.]]
-- **Same Industry**: [[BB|BlackBerry Limited]], [[CRWD|CrowdStrike Holdings, Inc.]], [[MSFT|Microsoft Corporation]], [[PANW|Palo Alto Networks, Inc.]], [[TWLO|Twilio Inc.]], [[VRSN|VeriSign, Inc.]]
+- **Same Sector**: [[AAPL|Apple Inc.]], [[ACN|Accenture plc]], [[ADBE|Adobe Inc.]], [[ADI|Analog Devices, Inc.]], [[ADP|Automatic Data Processing, Inc.]], [[ALAB|Astera Labs, Inc.]], [[AMAT|Applied Materials, Inc.]], [[AMD|Advanced Micro Devices, Inc.]], [[ARM|Arm Holdings plc]], [[ASML|ASML Holding N.V.]], [[AVGO|Broadcom Inc.]], [[BB|BlackBerry Limited]], [[CLS|Celestica Inc.]], [[CRM|Salesforce, Inc.]], [[CRWD|CrowdStrike Holdings, Inc.]], [[CSCO|Cisco Systems, Inc.]], [[DOCU|DocuSign, Inc.]], [[GRMN|Garmin Ltd.]], [[HPQ|HP Inc.]], [[MSFT|Microsoft Corporation]], [[MSI|Motorola Solutions, Inc.]], [[NVDA|NVIDIA Corporation]], [[PAGS|PagSeguro Digital Ltd.]], [[PANW|Palo Alto Networks, Inc.]], [[SNOW|Snowflake Inc.]], [[SONY|Sony Group Corporation]], [[SWKS|Skyworks Solutions, Inc.]], [[TSM|Taiwan Semiconductor Manufacturing Company Limited]], [[TWLO|Twilio Inc.]], [[TXN|Texas Instruments Incorporated]], [[VRSN|VeriSign, Inc.]]
+- **Same Industry**: [[BB|BlackBerry Limited]], [[CRWD|CrowdStrike Holdings, Inc.]], [[MSFT|Microsoft Corporation]], [[PAGS|PagSeguro Digital Ltd.]], [[PANW|Palo Alto Networks, Inc.]], [[TWLO|Twilio Inc.]], [[VRSN|VeriSign, Inc.]]

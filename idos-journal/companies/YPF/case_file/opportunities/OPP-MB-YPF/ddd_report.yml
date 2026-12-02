@@ -1,96 +1,105 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - La variabilidad histórica de beneficio neto y FCF hace insuficiente tratar el
-    dato TTM como evidencia de una mejora estructural.
-  - La integración por segmentos descrita no permite inferir por sí sola una ventaja
-    competitiva o retornos incrementales atractivos.
-  - La fuente reporta ingresos de 32,736,313 y margen bruto de 38.74% para TTM terminado
-    el 2026-09-30; la unidad de los valores monetarios de la serie financiera se expresa
-    como source_reported_amount.
-  - La fuente reporta FCF de 5,372,752 y beneficio neto de 3,194,759 para TTM terminado
-    el 2026-09-30, ambos en source_reported_amount.
-  - La cotización fue USD 47.00 al 2026-10-30; el rango de objetivos de analistas
-    reportado fue USD 48.70–84.00 al 2026-11-20.
+  - Los cambios en margen y FCF son indicios de mejora reportada, pero no prueban
+    que sea estructural ni que provenga de una ventaja competitiva.
+  - Sin supuestos publicados del consenso, sus objetivos sólo pueden usarse como anclas
+    observadas de escenario.
+  - 'El precio reportado fue USD 47,00 al 2026-10-30; el momentum a 12 meses fue 29,0145%
+    para 2025-10-31/2026-10-30. Fuente: https://finance.yahoo.com/quote/YPF/history/.'
+  - 'Stockanalysis reporta ingresos TTM de 32.736.313, margen bruto TTM de 38,74%
+    y FCF TTM de 5.372.752 al 2026-09-30. Fuente: https://stockanalysis.com/stocks/ypf/financials/.'
+  - 'El rango de objetivos de analistas informado al 2026-12-02 fue USD 47,00–78,00,
+    con media y mediana de USD 60,63. Fuente: https://stockanalysis.com/stocks/ypf/forecast/.'
   preguntas_abiertas:
-  - ¿Qué parte del crecimiento de ingresos y FCF responde a volumen, precios, mezcla,
-    tipo de cambio u otros factores, y qué parte es repetible?
-  - ¿Cuáles son capex de mantenimiento y crecimiento, producción, reservas, costos
-    unitarios y retornos sobre capital por segmento?
-  - ¿Qué explican las diferencias entre revenue_ttm de statistics y revenue_history
-    TTM, y entre los campos FCF de statistics y financials?
-  - ¿Cuál es la moneda y escala exactas de los importes reportados, y cómo se reconcilian
-    deuda, caja, intereses y EBITDA?
-catalizadores_previos: &id001 []
+  - ¿Qué explica la evolución de ingresos, margen y FCF, y qué parte es sostenible?
+  - ¿Cuáles son los retornos sobre capital, las necesidades de reinversión y la dilución
+    accionaria en períodos comparables?
+  - ¿Qué tamaño y penetración tiene cada mercado relevante, y qué datos respaldan
+    una ventaja competitiva durable?
+  - ¿Qué definiciones y unidades usa el proveedor para las series financieras y la
+    cobertura de intereses?
+catalizadores_previos: &id001
+- descripcion: ''
+  generated_at: '2026-11-20T22:12:36.413785-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-YPF
+  probabilidad_anterior: null
+- descripcion: ''
+  generated_at: '2026-11-20T22:12:36.413785-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-YPF
+  probabilidad_anterior: null
 clasificacion_oportunidad:
-  categoria: RESEARCH_REQUIRED
-  justificacion: El paquete identifica YPF con perfil MULTIBAGGERS y discovery_score
-    de 68.65, pero no aporta evidencia suficiente para validar retornos sobre capital,
-    ventaja competitiva duradera ni expansión del mercado direccionable.
+  categoria: Research requerido; oportunidad ligada a energía y a la ejecución operativa
+  justificacion: El paquete presenta a YPF como compañía integrada de hidrocarburos
+    y muestra mejora reciente en algunos datos financieros, pero no aporta evidencia
+    suficiente sobre mercado direccionable, retornos sobre capital, ventaja competitiva
+    o asignación de capital para validar una tesis de crecimiento de largo plazo.
 comparativa_catalizadores: []
 dominio_business_quality:
-  analisis: El resumen describe actividades integradas de petróleo y gas en upstream,
-    midstream, downstream, LNG e integrated gas, además de nuevas energías; no aporta
-    datos para medir cuota, costos relativos, poder de precios, retornos sobre capital
-    o duración de una ventaja competitiva. El margen bruto reportado para TTM al 2026-09-30
-    fue 38.74%, pero por sí solo no demuestra calidad o persistencia económica.
-  rating: No determinado
+  analisis: YPF opera en actividades upstream, midstream, downstream, LNG e integrated
+    gas, y nuevas energías, según el resumen financiero. El margen bruto TTM reportado
+    supera los valores FY 2023–FY 2025, pero el paquete no permite atribuir esa diferencia
+    a ventajas competitivas, mejoras operativas durables o condiciones de mercado;
+    tampoco ofrece retornos sobre capital o evidencia suficiente sobre reinversión.
+  rating: Inconcluso
 dominio_catalizadores:
-- fuentes:
-  - name: Stock Analysis
-    url: https://stockanalysis.com/stocks/ypf/financials/
-  observacion: Una serie posterior que confirme ingresos, margen bruto y FCF TTM al
-    alza sería evidencia relevante para evaluar la persistencia de la mejora reportada
-    al 2026-09-30.
-- fuentes: []
-  observacion: La ejecución y rentabilidad de inversiones en los segmentos descritos
-    podría respaldar el mecanismo de crecimiento, pero el paquete no identifica proyectos,
-    montos ni fechas de hitos.
+- catalizador: Confirmación de la mejora financiera
+  fuente: https://stockanalysis.com/stocks/ypf/financials/
+  observacion: La comparación de períodos homogéneos futuros podría establecer si
+    el margen bruto y el FCF del TTM se sostienen.
+  periodo: TTM al 2026-09-30
+- catalizador: Actualización de expectativas de mercado
+  fuente: https://stockanalysis.com/stocks/ypf/forecast/
+  observacion: El rango de objetivos de analistas disponible ofrece anclas observadas,
+    pero no explica los supuestos que las sustentan.
+  periodo: '2026-12-02'
 dominio_esg_supply_chain: {}
 dominio_financial_health: {}
 dominio_growth: {}
 dominio_management: {}
 dominio_riesgos:
-- fuentes:
-  - name: Stock Analysis
-    url: https://stockanalysis.com/stocks/ypf/financials/
-  observacion: 'La deuda neta reportada fue negativa en la métrica net_cash: -11,136,224
-    en la unidad reportada por la fuente al 2026-09-30; no se valida net debt/EBITDA
-    por falta de unidad y compatibilidad monetaria entre inputs.'
-- fuentes:
-  - name: Stock Analysis
-    url: https://stockanalysis.com/stocks/ypf/financials/
-  observacion: El beneficio neto reportado alternó entre valores positivos y negativos
-    en FY 2022–FY 2025; el FCF reportado también fue muy variable entre esos ejercicios,
-    lo que limita extrapolar el dato TTM.
-- fuentes:
-  - name: Yahoo Finance
-    url: https://finance.yahoo.com/quote/YPF/history/
-  observacion: La volatilidad a 90 días fue 33.90% para el período informado al 2026-10-30;
-    la métrica proviene del historial de precios, no de estados financieros.
-- fuentes: []
-  observacion: El paquete no aporta datos de reservas, declinación de activos, capex
-    de mantenimiento y crecimiento, exposición a precios o regulación, ni retornos
-    sobre capital invertido.
+- fuente: https://finance.yahoo.com/quote/YPF/history/
+  observacion: La volatilidad a 90 días fue 33,8976% y el drawdown reportado fue 18,4169%
+    para los períodos indicados.
+  periodo: 2025-10-31/2026-10-30
+  riesgo: Volatilidad y riesgo de mercado
+- fuente: https://stockanalysis.com/stocks/ypf/financials/
+  observacion: La serie reportada muestra net cash de -11.136.224 al 2026-09-30; la
+    cobertura de intereses reportada es 0, pero el paquete no permite verificar su
+    definición o validez económica.
+  periodo: '2026-09-30'
+  riesgo: Deuda neta y servicio de deuda
+- fuente: https://stockanalysis.com/stocks/ypf/financials/
+  observacion: Los importes de distintas series del proveedor presentan escalas o
+    unidades no suficientemente especificadas para combinarlos con seguridad; no se
+    deben tratar como una base monetaria homogénea.
+  periodo: '2026-09-30'
+  riesgo: Comparabilidad de cifras financieras
+- fuente: https://stockanalysis.com/stocks/ypf/financials/
+  observacion: El paquete no informa costos de producción, retorno sobre capital,
+    proyectos, necesidades de inversión ni métricas de penetración de mercado.
+  periodo: '2026-09-30'
+  riesgo: Riesgos operativos y de asignación de capital no evaluables
 error_mercado:
-  catalizador_cambio: La confirmación en períodos posteriores de crecimiento rentable
-    y generación de FCF, junto con evidencia de ejecución de inversiones, podría cambiar
-    la lectura; el paquete no proporciona hitos operativos fechados.
-  conclusion_error_valoracion: Hay una diferencia entre la cotización y el consenso
-    medio observado, pero no evidencia suficiente para concluir que el mercado esté
-    equivocado ni para estimar valor intrínseco.
-  consenso_actual: 'La cotización observada fue USD 47.00 al 2026-10-30; el consenso
-    de precio objetivo reportado al 2026-11-20 fue USD 61.55, con rango USD 48.70–84.00.
-    Fuentes: Yahoo Finance, https://finance.yahoo.com/quote/YPF/; Stock Analysis,
-    https://stockanalysis.com/stocks/ypf/forecast/.'
-  hipotesis_contraria: La mejora de ingresos, margen bruto y FCF reportada para TTM
-    al 2026-09-30 podría no ser sostenible; la información suministrada no separa
-    cuánto corresponde a volumen, precio, mezcla, costos o condiciones de mercado.
-  razonamiento: El precio avanzó 29.01% en los 12 meses terminados el 2026-10-30 y
-    el drawdown informado fue 18.42% en ese período. Las cifras fundamentales TTM
-    muestran mejora frente a algunos ejercicios previos, aunque existen diferencias
-    entre campos del resumen financiero que requieren conciliación.
-generated_at: '2026-11-20T22:12:36.413785-03:00'
+  catalizador_cambio: La evidencia de resultados posteriores al 2026-09-30 y su comparación
+    con períodos homogéneos podrían confirmar o refutar la mejora observada.
+  conclusion_error_valoracion: 'No se valida un error de valoración: el paquete aporta
+    cotización y objetivos de analistas, pero no una valoración intrínseca verificable.'
+  consenso_actual: La cotización reportada fue USD 47,00 al 2026-10-30; el consenso
+    de precio objetivo disponible al 2026-12-02 fue USD 60,63, con rango USD 47,00–78,00.
+  hipotesis_contraria: La mejora de resultados y margen en el TTM puede no ser sostenible;
+    el paquete no permite separar crecimiento estructural de variaciones cíclicas
+    o efectos de período.
+  razonamiento: El momentum a 12 meses fue positivo, pero no demuestra que las expectativas
+    implícitas estén equivocadas. No hay desglose de supuestos del consenso ni datos
+    suficientes sobre crecimiento, reinversión y retornos incrementales.
+generated_at: '2026-12-02T13:43:53.228959-03:00'
 integridad_tesis: {}
 opinion_valoracion: ''
 opp_id: OPP-MB-YPF
@@ -118,11 +127,11 @@ prompt_inputs:
   insider_ownership: 0
   name: YPF Sociedad Anónima
   operating_margin: 22.39
-  pe_ratio: 6.26
+  pe_ratio: 6.84
   products: ''
   revenue: 21470000000.0
   revenue_growth: 52.51
-  roic: 10.89
+  roic: 11.1
   sector: Energy
   ticker: YPF
 ratios_investigados:
@@ -131,60 +140,79 @@ ratios_investigados:
   metric: revenue_cagr_3y_pct
   period_end: '2025-12-31'
   sources:
-  - name: Stock Analysis
+  - name: stockanalysis.com
     url: https://stockanalysis.com/stocks/ypf/financials/
   status: unavailable
   unit: percent
   value: null
-- formula: Valor de fcf_growth_history reportado para FY 2025; no recalculado.
+- formula: FCF growth reportado; definición del proveedor no detallada en el paquete
   inputs:
     fcf_growth_history:
       period: FY 2025
+      period_end: '2025-12-31'
       value: -80.37
-  limitations: El paquete reporta la variación porcentual, pero no permite validar
-    aquí la comparabilidad de la definición del FCF subyacente entre períodos.
+  limitations: El proveedor reporta crecimiento de FCF; el paquete no detalla el cálculo
+    ni permite verificar la comparabilidad de las cifras subyacentes.
   metric: fcf_growth_pct
   period_end: '2025-12-31'
   sources:
-  - name: Stock Analysis
+  - name: stockanalysis.com
     url: https://stockanalysis.com/stocks/ypf/financials/
   status: reported
   unit: percent
   value: -80.37
-- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
-    a sus inputs de evidencia.
+- formula: FCF / net_income * 100
+  inputs:
+    fcf_history:
+      period: TTM
+      period_end: '2026-09-30'
+      value: 5372752.0
+    net_income_history:
+      period: TTM
+      period_end: '2026-09-30'
+      value: 3194759.0
+  limitations: No se calcula porque la unidad monetaria y la escala de FCF y net income
+    no están especificadas de forma verificable como compatibles.
   metric: fcf_conversion_pct
   period_end: '2026-09-30'
   sources:
-  - name: Stock Analysis
+  - name: stockanalysis.com
     url: https://stockanalysis.com/stocks/ypf/financials/
   status: unavailable
   unit: percent
   value: null
 - formula: (total_debt - cash_and_equivalents) / EBITDA
   inputs:
-    ebitda: 7590000000.0
-    net_cash_history:
-      Current: -11136224.0
-  limitations: El paquete no ofrece una URL confiable de trusted_source_urls que respalde
-    conjuntamente los inputs; además, net_cash_history está en source_reported_amount
-    y EBITDA no tiene unidad monetaria explícita compatible. No se calcula el ratio.
+    cash_and_investments_history:
+      period: Current
+      period_end: '2026-09-30'
+      value: 5526646.0
+    ebitda:
+      period_end: '2026-09-30'
+      period_type: TTM
+      value: 7590000000.0
+    total_debt_history:
+      period: Current
+      period_end: '2026-09-30'
+      value: 16662870.0
+  limitations: No se calcula porque la escala y unidad de deuda y efectivo reportados
+    no se pueden reconciliar con las del EBITDA TTM reportado en otra serie del proveedor.
   metric: net_debt_ebitda
   period_end: '2026-09-30'
-  sources: []
+  sources:
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/ypf/financials/
   status: unavailable
   unit: x
   value: null
 - formula: (diluted_shares_t / diluted_shares_t-1) - 1
-  inputs:
-    shares_outstanding: 3930000000.0
-  limitations: Sólo se proporciona un dato puntual de shares_outstanding; falta una
-    observación comparable del período anterior y no hay historia de diluted_shares.
+  inputs: {}
+  limitations: Faltan acciones diluidas u otra serie de acciones con valores y períodos
+    comparables; el saldo aislado de acciones en circulación no permite calcular dilución
+    interanual.
   metric: dilution_yoy_pct
   period_end: '2026-09-30'
-  sources:
-  - name: Stock Analysis
-    url: https://stockanalysis.com/stocks/YPF/statistics/
+  sources: []
   status: unavailable
   unit: percent
   value: null
@@ -219,7 +247,7 @@ ratios_investigados:
   unit: percent
   value: null
 research_input_snapshot:
-  analysis_as_of_date: '2026-11-20'
+  analysis_as_of_date: '2026-12-02'
   business_model: YPF Sociedad Anónima, an energy company, engages in the oil and
     gas upstream and downstream activities in South America and Argentina. The company
     operates through the Upstream, Midstream and Downstream, LNG and Integrated Gas,
@@ -245,7 +273,353 @@ research_input_snapshot:
   debt_maturity_profile: N/A
   debt_to_equity: 0.79
   excess_return_roic_wacc: null
-  existing_wiki: ''
+  existing_wiki: '## 1. Visión General de la Compañía
+
+
+    YPF Sociedad Anónima es una empresa energética integrada con operaciones en la
+    cadena de valor de petróleo y gas: exploración y producción, transporte y procesamiento,
+    refinación y comercialización. Sus productos incluyen petróleo crudo, gas natural
+    y combustibles refinados, además de nafta, asfaltos y coque de petróleo. Atiende
+    a consumidores y distribuidores de combustibles, así como a empresas industriales
+    y petroquímicas.
+
+
+    La información disponible la caracteriza como un actor de escala y posición destacada
+    en el mercado energético argentino. Su exposición a Argentina implica sensibilidad
+    a las condiciones macroeconómicas y regulatorias locales. El perfil se compara
+    con compañías del sector como [[BP]], [[CVX]], [[PBR]], [[SHEL]] y [[TTE]], aunque
+    sus geografías, activos y condiciones operativas no son necesariamente equivalentes.
+
+
+    **Estado de la evaluación:** investigación requerida. La tesis depende de confirmar
+    la sostenibilidad de la mejora financiera reportada y la rentabilidad de las inversiones.
+
+
+    ## 2. Modelo de Negocio y Posición Competitiva
+
+
+    YPF combina actividades de upstream y downstream con transporte, procesamiento
+    e infraestructura asociada. La integración vertical puede conectar la producción
+    de hidrocarburos con su transformación y venta, pero la información disponible
+    no demuestra por sí sola que esa integración genere una ventaja competitiva duradera
+    o retornos incrementales.
+
+
+    **Drivers de ingresos y rentabilidad que requieren seguimiento:**
+
+
+    - Volumen de producción y ventas.
+
+    - Precios realizados del petróleo y el gas.
+
+    - Mezcla de productos y diferenciales entre precios locales e internacionales.
+
+    - Costos de extracción, operación y refinación.
+
+    - Tipo de cambio, regulación y restricciones comerciales.
+
+    - Inversiones necesarias para sostener o ampliar la producción.
+
+
+    La evaluación recibida califica la posición competitiva como **líder** y el moat
+    como **estrecho**. Atribuye posibles ventajas a la integración vertical, escala
+    operativa, infraestructura y conocimiento del mercado local. Sin datos desglosados
+    de producción, costos unitarios, reservas y retornos por segmento, estas ventajas
+    deben considerarse una hipótesis, no una conclusión verificada.
+
+
+    YPF opera en una industria intensiva en capital y cíclica, expuesta a precios
+    internacionales, demanda y costos de extracción. Entre las compañías relacionadas
+    por sector figuran [[COP]], [[OXY]], [[E]], [[EQNR]] y [[PBR]]; en servicios petroleros,
+    [[BKR]], [[HAL]] y [[SLB]]; y en refinación y comercialización, [[PSX]].
+
+
+    ## 3. Perfil Financiero
+
+
+    Las métricas siguientes son las reportadas en los materiales de investigación.
+    No se aportaron referencias primarias para validarlas ni definiciones completas
+    para compararlas con otros períodos o compañías.
+
+
+    | Métrica | Valor reportado | Período / fecha | Observaciones |
+
+    |---|---:|---|---|
+
+    | Crecimiento de ingresos | 52,51% | Período no especificado en el resumen AOIF
+    | No se aclara la base de comparación ni la contribución de volumen, precios,
+    mezcla o tipo de cambio. |
+
+    | Margen operativo | 22,39% | Período no especificado en el resumen AOIF | Definición
+    y base temporal no especificadas. |
+
+    | ROIC | 10,89% | Período no especificado en el resumen AOIF | No se aportan cálculo,
+    serie histórica ni desglose por segmento. |
+
+    | EV/EBITDA | 2,9x | Fecha no especificada | Métrica reportada; no se proporcionan
+    inputs o metodología de cálculo. |
+
+    | PER | 6,26x | Fecha no especificada | Métrica reportada; no se especifican período
+    de beneficios ni ajuste por partidas extraordinarias. |
+
+    | FCF yield | 0 | Fecha no especificada | No se aportan cifras comparables de
+    FCF y capitalización para validar el cálculo. |
+
+    | Variación de FCF | -80,37% | FY 2025 | Reportada; la definición del FCF y su
+    comparabilidad no se pueden validar con la información disponible. |
+
+    | Beneficio neto | Alternó entre positivo y negativo | FY 2022–FY 2025 | Evidencia
+    de volatilidad de resultados; no se aportan importes. |
+
+    | Deuda neta / caja neta | -11.136.224 en la unidad de la fuente | Al 2026-09-30
+    | La fuente lo presenta como valor negativo en la métrica `net_cash`; la unidad
+    y la definición requieren validación. |
+
+    | Current ratio | 1,24 | Al 2026-09-30 | Por encima del umbral de alerta de 0,5
+    usado en el análisis. |
+
+    | Dilución interanual | No evaluable | — | Falta el número de acciones diluidas
+    del período comparable anterior. |
+
+
+    El paquete de investigación informa que los ingresos, el margen bruto y el FCF
+    TTM mejoraron hasta el 2026-09-30, pero no ofrece las series ni los importes necesarios
+    para comprobar la tendencia. Por ello, la evaluación de calidad de tendencia como
+    “mejorando” debe tratarse con cautela. La variabilidad histórica del beneficio
+    neto y del FCF hace insuficiente tomar un único dato TTM como evidencia de una
+    mejora estructural.
+
+
+    ## 4. Management y Gobierno Corporativo
+
+
+    La evaluación disponible califica la calidad del management como **regular**,
+    la asignación de capital como **neutral** y la alineación de insiders como **débil**.
+    No se incluyen nombres de ejecutivos, remuneración, participación accionaria de
+    insiders, composición del board ni historial detallado de decisiones de capital.
+
+
+    Estas calificaciones son evaluaciones del material de investigación y no están
+    acompañadas por evidencia que permita verificarlas. No hay datos suficientes para
+    concluir si los incentivos del equipo directivo están vinculados a creación de
+    valor por acción, retornos sobre capital o generación de caja.
+
+
+    ## 5. Tesis de Inversión
+
+
+    La tesis por investigar es si la escala, integración y posición de YPF en el mercado
+    energético argentino pueden traducirse en crecimiento rentable y generación sostenible
+    de caja.
+
+
+    **Elementos que podrían respaldar el caso alcista:**
+
+
+    - La empresa participa en distintas etapas de la cadena de hidrocarburos, desde
+    exploración y producción hasta refinación y comercialización.
+
+    - La evaluación competitiva recibida identifica escala, infraestructura e integración
+    como posibles fuentes de ventaja.
+
+    - El resumen AOIF reporta crecimiento de ingresos del 52,51%, margen operativo
+    del 22,39% y ROIC del 10,89%; el período y la metodología no están especificados,
+    por lo que estos datos requieren validación.
+
+    - Se informa una mejora de ingresos, margen bruto y FCF TTM hasta el 2026-09-30.
+    La persistencia de esa mejora sería relevante, pero todavía no está demostrada
+    con series comparables.
+
+
+    La evaluación de oportunidad clasifica a YPF como **RESEARCH_REQUIRED**, con score
+    general de **55** y discovery score de **68,65**. La etiqueta “perfil MULTIBAGGERS”
+    aparece en el material de investigación, pero no constituye evidencia independiente
+    de potencial de retorno. La clasificación refleja que faltan datos para validar
+    la mejora financiera, la rentabilidad del capital y la sostenibilidad de la generación
+    de caja.
+
+
+    ## 6. Riesgos y Contra-Tesis
+
+
+    **Riesgos identificados:**
+
+
+    - **Regulatorio:** riesgo evaluado como de impacto alto y probabilidad alta. Cambios
+    en regulación, controles de precios, restricciones a exportaciones o modificaciones
+    de las reglas del sector podrían afectar precios realizados, volúmenes y rentabilidad.
+
+    - **Macroeconómico:** riesgo evaluado como de impacto alto y probabilidad alta.
+    Inflación, devaluación, controles cambiarios y limitaciones de acceso a financiación
+    pueden afectar costos, capital de trabajo, inversiones y resultados.
+
+    - **Ciclicidad y precios:** los resultados son sensibles a los precios internacionales,
+    la demanda y los costos de extracción.
+
+    - **Volatilidad de beneficios y FCF:** el beneficio neto alternó entre valores
+    positivos y negativos en FY 2022–FY 2025; el FCF reportado cayó 80,37% en FY 2025.
+
+    - **Intensidad de capital:** el crecimiento podría requerir inversiones elevadas
+    sin retornos adecuados.
+
+    - **Calidad de los datos:** faltan series y referencias para validar las cifras
+    financieras y aclarar la unidad de la métrica de caja neta.
+
+
+    **Contra-tesis:** la mejora reportada para el TTM terminado el 2026-09-30 podría
+    ser transitoria, explicarse por precios, tipo de cambio, mezcla u otros factores
+    no recurrentes, o no convertirse en flujo de caja libre sostenible. La integración
+    por segmentos tampoco demuestra automáticamente una ventaja de costes o retornos
+    superiores.
+
+
+    **Falsadores de la tesis:**
+
+
+    1. Períodos posteriores muestran deterioro sostenido de ingresos, margen bruto
+    o FCF frente al TTM terminado el 2026-09-30.
+
+    2. Datos operativos y de capex muestran que el crecimiento requiere reinversión
+    sin retornos adecuados sobre el capital.
+
+
+    ## 7. Catalizadores y Timeline
+
+
+    | Fecha / horizonte | Catalizador o evento de seguimiento | Impacto potencial
+    |
+
+    |---|---|---|
+
+    | Próximos períodos de reporte posteriores al 2026-09-30 | Confirmar si ingresos,
+    margen bruto y FCF TTM mantienen una tendencia favorable. No se proporcionó una
+    fecha concreta de publicación. | Una mejora persistente respaldaría la tesis de
+    crecimiento rentable; un deterioro sostenido la debilitaría. |
+
+    | Próximos períodos de reporte | Obtener datos de precios realizados, volúmenes,
+    costos operativos, producción y capital de trabajo. | Ayudaría a separar el crecimiento
+    operativo de efectos de precios, mezcla, tipo de cambio u otros factores. |
+
+    | Próximos períodos de inversión y reporte | Evaluar ejecución y rentabilidad
+    de las inversiones por segmento. No se aportó calendario ni rentabilidad esperada.
+    | Podría confirmar o cuestionar que el crecimiento de capacidad genere retornos
+    adecuados. |
+
+    | 2027-11-20 | Horizonte de los escenarios de precio incluidos en la investigación.
+    | Referencia de seguimiento del análisis, no fecha de un evento corporativo ni
+    valoración intrínseca. |
+
+
+    La investigación reportó una cotización de **USD 47,00 al 2026-10-30** y un consenso
+    medio de precio objetivo de **USD 61,50 al 2026-11-20**. También señaló una subida
+    de **29,01%** en los 12 meses terminados el 2026-10-30 y un drawdown informado
+    de **18,42%** en ese período. La diferencia entre cotización y consenso no basta
+    para concluir que exista infravaloración.
+
+
+    Los escenarios disponibles para el 2027-11-20 son anclas del rango de consenso
+    observado, no estimaciones propias de valor intrínseco:
+
+
+    | Escenario | Precio objetivo (USD) | Interpretación reportada |
+
+    |---|---:|---|
+
+    | Bajista | 48,70 | Ancla inferior del rango de consenso. |
+
+    | Alcista | 84,00 | Ancla superior del rango de consenso. |
+
+
+    ## 8. Marco de Valoración
+
+
+    No es posible determinar un valor intrínseco con rigor a partir de la información
+    disponible. La evaluación AOIF también considera insuficiente el margen de seguridad
+    y señala que faltan precio de referencia, acciones diluidas y datos suficientes
+    para calcular el valor intrínseco.
+
+
+    **Metodologías apropiadas para una evaluación posterior:**
+
+
+    - **Flujo de caja descontado (DCF):** separar flujos por segmentos y distinguir
+    capex de mantenimiento de capex de crecimiento. Requiere previsiones verificables
+    de producción, precios realizados, costos, impuestos, capital de trabajo y capex.
+
+    - **Valoración por segmentos:** analizar upstream, transporte/procesamiento y
+    downstream por separado, y luego consolidar, evitando asumir que la integración
+    produce sinergias no demostradas.
+
+    - **Múltiplos relativos:** comparar métricas como EV/EBITDA con empresas del sector,
+    por ejemplo [[BP]], [[CVX]], [[PBR]], [[SHEL]] y [[TTE]], ajustando por geografía,
+    perfil de activos, riesgo macroeconómico y estructura de capital.
+
+    - **Escenarios:** someter a sensibilidad precios de hidrocarburos, tipo de cambio,
+    regulación, volúmenes, costos y reinversión necesaria.
+
+
+    Los múltiplos reportados de EV/EBITDA de **2,9x** y PER de **6,26x** no son suficientes
+    para establecer infravaloración sin verificar sus inputs, período de beneficios,
+    tratamiento de partidas extraordinarias y comparabilidad. El FCF yield reportado
+    de **0** tampoco permite valorar la acción sin conocer la definición utilizada
+    y los datos subyacentes.
+
+
+    ## 9. Preguntas Abiertas y Agenda de Investigación
+
+
+    1. ¿Qué parte del crecimiento de ingresos y FCF hasta el 2026-09-30 se explica
+    por volumen, precios, mezcla, tipo de cambio, regulación u otros factores?
+
+    2. ¿Cuáles son la producción, las reservas, los costos unitarios y los retornos
+    sobre capital por segmento?
+
+    3. ¿Qué parte del capex corresponde a mantenimiento y cuál a crecimiento? ¿Qué
+    retornos generan las inversiones?
+
+    4. ¿Se sostiene la mejora de ingresos, margen bruto y FCF en períodos posteriores
+    comparables?
+
+    5. ¿Cuál es la definición, unidad y composición de la métrica `net_cash` reportada
+    en -11.136.224 al 2026-09-30?
+
+    6. ¿Cómo se reconcilian el FCF yield reportado de 0 y la caída de FCF de 80,37%
+    en FY 2025 con la mejora de FCF TTM mencionada?
+
+    7. ¿Cuál es la evolución de deuda, vencimientos, costo de financiación, liquidez
+    y exposición cambiaria?
+
+    8. ¿Cuántas acciones diluidas hay y cómo ha cambiado el recuento interanual?
+
+    9. ¿Qué políticas de precios, exportación y regulación afectan a cada segmento?
+
+    10. ¿Quiénes integran el equipo directivo y el board, qué participación accionaria
+    tienen los insiders y cómo se estructura su remuneración?
+
+    11. ¿Qué supuestos respaldan los múltiplos financieros reportados y el consenso
+    de precio objetivo?
+
+    12. ¿Cómo se comparan las operaciones y los retornos de YPF con los de pares como
+    [[PBR]], [[E]], [[BP]] y [[CVX]], una vez ajustados por geografía, regulación
+    y composición de activos?
+
+
+    ---
+
+
+    ## Related Companies
+
+
+    - **Same Sector**: [[BKR|Baker Hughes Company]], [[BP|BP p.l.c.]], [[COP|ConocoPhillips]],
+    [[CVX|Chevron Corporation]], [[E|Eni S.p.A.]], [[EQNR|Equinor ASA]], [[HAL|Halliburton
+    Company]], [[OXY|Occidental Petroleum Corporation]], [[PBR|Petróleo Brasileiro
+    S.A. - Petrobras]], [[PSX|Phillips 66]], [[SHEL|Shell plc]], [[SLB|SLB N.V.]],
+    [[TS|Tenaris S.A.]], [[TTE|TotalEnergies SE]], [[UGP|Ultrapar Participações S.A.]],
+    [[VIST|Vista Energy, S.A.B. de C.V.]], [[XOM|ExxonMobil Holdings Corporation]]
+
+    - **Same Industry**: [[BP|BP p.l.c.]], [[CVX|Chevron Corporation]], [[E|Eni S.p.A.]],
+    [[EQNR|Equinor ASA]], [[PBR|Petróleo Brasileiro S.A. - Petrobras]], [[SHEL|Shell
+    plc]], [[TTE|TotalEnergies SE]], [[XOM|ExxonMobil Holdings Corporation]]'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": null, "field_sources": {"analyst_consensus":
     ["stockanalysis.com"], "beta_5y": ["stockanalysis.com"], "capex_history": ["stockanalysis.com"],
@@ -280,7 +654,7 @@ research_input_snapshot:
     ["stockanalysis.com"], "shares_outstanding": ["stockanalysis.com"], "short_pct_of_float":
     ["stockanalysis.com"], "short_ratio": ["stockanalysis.com"], "total_debt_history":
     ["stockanalysis.com"], "volume_avg": ["stockanalysis.com"]}, "observations": {},
-    "observed_at": "2026-11-21T01:12:00.305542+00:00", "period_end": "2026-09-30",
+    "observed_at": "2026-12-02T16:43:21.935863+00:00", "period_end": "2026-09-30",
     "sources_used": ["stockanalysis.com"]}'
   geography: ''
   insider_ownership: 0
@@ -300,7 +674,7 @@ research_input_snapshot:
     and commercialization o
   revenue: 21470000000.0
   revenue_growth: 52.51
-  roic: 10.89
+  roic: 11.1
   scenario_financial_evidence:
     source_observations:
       cash_and_investments_history:
@@ -441,12 +815,12 @@ research_input_snapshot:
         unit: null
     validated_metric_observations: {}
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    84.0, "low": 48.7, "mean": 61.55, "median": 61.55, "observed_at": "2026-11-20T22:12:03.681738-03:00",
-    "sources": [{"as_of_date": "2026-11-20", "name": "stockanalysis", "observed_at":
-    "2026-11-20T22:12:03.681738-03:00", "observed_date": "2026-11-20", "target_price":
-    61.55, "url": "https://stockanalysis.com/stocks/ypf/forecast/"}, {"as_of_date":
-    "2026-11-20", "name": "yfinance", "observed_at": "2026-11-20T22:12:03.681738-03:00",
-    "observed_date": "2026-11-20", "target_price": 61.55385, "url": "https://finance.yahoo.com/quote/YPF/"}]},
+    78.0, "low": 47.0, "mean": 60.63, "median": 60.63, "observed_at": "2026-12-02T13:43:25.217334-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T13:43:25.217334-03:00", "observed_date": "2026-12-02", "target_price":
+    60.63, "url": "https://stockanalysis.com/stocks/ypf/forecast/"}, {"as_of_date":
+    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T13:43:25.217334-03:00",
+    "observed_date": "2026-12-02", "target_price": 60.63077, "url": "https://finance.yahoo.com/quote/YPF/"}]},
     "current_quote": {"as_of_date": "2026-10-30", "currency": "USD", "price": 47.0,
     "sources": [{"as_of_date": "2026-10-30", "name": "yfinance", "url": "https://finance.yahoo.com/quote/YPF/"}]}}'
   sector: Energy
@@ -456,132 +830,120 @@ research_trigger:
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: 28468e34823c6e92b3b583e318bb5bfe647623ce3e2971f25478b47174ca46fb
+    sha256: 556ad5ef7411576ee8668f724404089dcd1d43460acd85ccb76f085eacc4f87e
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   trigger_type: monthly
-  triggered_at: '2026-11-20T22:12:36.413785-03:00'
+  triggered_at: '2026-12-02T13:43:53.228959-03:00'
 resumen_ejecutivo: ''
 risk_flags:
 - metric: current_ratio
-  observation: 1.24 al 2026-09-30; no está por debajo del umbral configurado.
-  sources:
-  - name: Stock Analysis
-    url: https://stockanalysis.com/stocks/YPF/statistics/
+  observation: 1.24 al 2026-09-30; no activa el umbral configurado.
+  source: https://stockanalysis.com/stocks/YPF/statistics/
   threshold: below 0.5
 - metric: dilution_yoy_pct
-  observation: 'No evaluable: falta el número de acciones diluidas del período comparable
-    anterior.'
-  sources: []
+  observation: 'No calculable: falta una serie comparable de acciones diluidas por
+    período.'
+  source: https://stockanalysis.com/stocks/ypf/financials/
   threshold: above 10%
 - metric: interest_coverage
-  observation: La fuente reporta 0 para TTM al 2026-09-30; requiere validación de
-    EBIT e interest expense y no se interpreta como cobertura confirmada.
-  sources:
-  - name: Stock Analysis
-    url: https://stockanalysis.com/stocks/YPF/statistics/
+  observation: El proveedor reporta 0 al 2026-09-30; requiere validación de definición
+    y dato subyacente.
+  source: https://stockanalysis.com/stocks/YPF/statistics/
   threshold: below 2.0x
 - metric: negative_fcf_runway_months
-  observation: No aplica al FCF TTM reportado positivo al 2026-09-30; no se calcula
-    runway de quema de caja.
-  sources:
-  - name: Stock Analysis
-    url: https://stockanalysis.com/stocks/YPF/statistics/
+  observation: No aplica al FCF TTM reportado como positivo; no se calcula runway.
+  source: https://stockanalysis.com/stocks/ypf/financials/
   threshold: below 12 months
 - metric: net_debt_ebitda
-  observation: No evaluable con compatibilidad y fuente verificable para el ratio;
-    ver ratios_investigados.
-  sources: []
+  observation: No calculable por incompatibilidad no resuelta de unidades/escala entre
+    deuda, efectivo y EBITDA.
+  source: https://stockanalysis.com/stocks/ypf/financials/
   threshold: above 4.0x
 - metric: share_count_cagr_3y_pct
-  observation: 'No evaluable: no se proporciona historia de acciones para períodos
-    comparables de tres años.'
-  sources: []
+  observation: 'No calculable: faltan datos históricos comparables de acciones.'
+  source: https://stockanalysis.com/stocks/ypf/financials/
   threshold: above 5%
 scenario_analysis:
-  as_of_date: '2026-11-20'
+  as_of_date: '2026-12-02'
   currency: USD
-  horizon_date: '2027-11-20'
+  horizon_date: '2027-12-02'
   scenarios:
   - falsifiers:
-    - Resultados posteriores que sostengan crecimiento de ingresos y FCF comparable.
-    - Evidencia fechada de retornos atractivos sobre inversiones y reducción de riesgos
-      de ejecución.
+    - Resultados comparables posteriores que confirmen una mejora sostenida de margen
+      y FCF.
     id: BEAR
     key_assumptions:
-    - Los datos TTM al 2026-09-30 no se interpretan como una tendencia confirmada
-      por falta de períodos posteriores comparables.
-    - El extremo inferior del consenso reportado al 2026-11-20 sirve como ancla de
-      escenario y no como precio garantizado.
-    rationale: Ancla inferior del rango de consenso observado, no valoración intrínseca
-      propia. Es compatible con una tesis en la que la mejora TTM no se sostiene y
-      la volatilidad de resultados y FCF documentada en los ejercicios previos vuelve
-      a pesar.
+    - La mejora de margen bruto y FCF del TTM no se mantiene en períodos comparables.
+    - El extremo bajo observado del consenso sirve como ancla, no como valoración
+      intrínseca.
+    rationale: Ancla del extremo bajo del rango de analistas, igual a la cotización
+      reportada al 2026-10-30. Representa un resultado adverso plausible si la mejora
+      financiera reciente no se sostiene; el paquete no aporta datos para cuantificar
+      un deterioro adicional.
     sources:
-    - as_of_date: '2026-11-20'
-      name: Stock Analysis
+    - as_of_date: '2026-10-30'
+      name: yfinance, cotización incluida en el resumen financiero
+      url: https://finance.yahoo.com/quote/YPF/
+    - as_of_date: '2026-12-02'
+      name: stockanalysis, rango de objetivos de analistas
       url: https://stockanalysis.com/stocks/ypf/forecast/
     - as_of_date: '2026-09-30'
-      name: Stock Analysis
+      name: stockanalysis, estados financieros
       url: https://stockanalysis.com/stocks/ypf/financials/
-    target_price: 48.7
+    target_price: 47.0
   - falsifiers:
-    - Reversión de la mejora TTM en ingresos, margen o FCF.
-    - Evidencia de que la inversión requerida no genera retornos suficientes o de
-      que el crecimiento no es sostenible.
+    - Períodos comparables posteriores que reviertan la mejora financiera observada.
     id: BULL
     key_assumptions:
-    - La mejora reportada de ingresos, margen bruto y FCF TTM continúa en períodos
-      posteriores comparables.
-    - El extremo superior del consenso reportado al 2026-11-20 se utiliza únicamente
-      como ancla observada.
-    rationale: Ancla superior del rango de consenso observado, no valoración intrínseca
-      propia. Es compatible con una tesis en la que el crecimiento y la mejora de
-      FCF reportados para TTM al 2026-09-30 persisten, aunque el paquete no contiene
-      datos suficientes para validar esa continuidad ni sus impulsores.
+    - La mejora reportada en margen bruto y FCF puede sostenerse en períodos comparables.
+    - El extremo alto observado del consenso funciona sólo como ancla de escenario.
+    rationale: Ancla del extremo alto del rango de analistas al 2026-12-02, no una
+      valoración intrínseca propia. Es el mejor resultado plausible dentro de las
+      anclas disponibles si la mejora financiera reciente se mantiene; el paquete
+      no documenta los supuestos de negocio del objetivo.
     sources:
-    - as_of_date: '2026-11-20'
-      name: Stock Analysis
+    - as_of_date: '2026-12-02'
+      name: stockanalysis, rango de objetivos de analistas
       url: https://stockanalysis.com/stocks/ypf/forecast/
     - as_of_date: '2026-09-30'
-      name: Stock Analysis
+      name: stockanalysis, estados financieros
       url: https://stockanalysis.com/stocks/ypf/financials/
-    target_price: 84.0
+    target_price: 78.0
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 55
+score_general: 60
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-11-20T22:12:03.681738-03:00'
+  calculado_at: '2026-12-02T13:43:25.217334-03:00'
   fuentes:
-    stockanalysis: 61.55
-    yfinance: 61.55385
-  mediana: 61.55
+    stockanalysis: 60.63
+    yfinance: 60.63077
+  mediana: 60.63
   n_fuentes: 2
-  promedio: 61.55
+  promedio: 60.63
   source_references:
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-11-20T22:12:03.681738-03:00'
-    observed_date: '2026-11-20'
-    target_price: 61.55
+    observed_at: '2026-12-02T13:43:25.217334-03:00'
+    observed_date: '2026-12-02'
+    target_price: 60.63
     url: https://stockanalysis.com/stocks/ypf/forecast/
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: yfinance
-    observed_at: '2026-11-20T22:12:03.681738-03:00'
-    observed_date: '2026-11-20'
-    target_price: 61.55385
+    observed_at: '2026-12-02T13:43:25.217334-03:00'
+    observed_date: '2026-12-02'
+    target_price: 60.63077
     url: https://finance.yahoo.com/quote/YPF/
-  target_high: 84.0
-  target_low: 48.7
-tesis_inversion: La tesis por investigar es si el crecimiento y la mejora de generación
-  de caja reportados para TTM al 2026-09-30 pueden sostenerse mediante reinversión
-  rentable en las actividades upstream, midstream, downstream, LNG e integrated gas
-  descritas en el paquete. No hay datos suficientes sobre producción, reservas, capex,
-  retornos incrementales, costos de capital, penetración del mercado o ventajas competitivas
-  para validar ese mecanismo; la deuda neta reportada y la variabilidad histórica
-  de resultados y FCF son riesgos de la tesis.
+  target_high: 78.0
+  target_low: 47.0
+tesis_inversion: La tesis a investigar es si la mejora reciente en ingresos, margen
+  bruto y flujo de caja libre puede sostenerse mediante crecimiento operativo y reinversión
+  rentable. La evidencia suministrada no permite confirmar el mercado direccionable,
+  la penetración, una ventaja competitiva durable ni la calidad de la asignación de
+  capital; por ello la tesis permanece condicionada a validación de resultados y datos
+  operativos comparables.
 ticker: YPF
 version: '3.0'

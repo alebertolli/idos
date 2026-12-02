@@ -1,161 +1,188 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: La producción diaria promedio de petróleo shale de los doce meses terminados
-      el 2027-09-30 es inferior al 110% de la correspondiente a los doce meses terminados
-      el 2026-09-30.
+  - condition: La producción trimestral de petróleo al cierre de 2027 es inferior
+      a la del trimestre comparable de referencia.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: YPF no divulga datos comparables que permitan comprobar la variación
-      de producción en la fecha objetivo.
+  - condition: El crecimiento es menor al 8% o depende de cambios de perímetro que
+      impidan establecer una comparación homogénea.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La producción diaria promedio de petróleo shale de los doce meses terminados el
-    2027-09-30 es inferior al 110% de la correspondiente a los doce meses terminados
-    el 2026-09-30.
-  - YPF no divulga datos comparables que permitan comprobar la variación de producción
-    en la fecha objetivo.
+  - La producción trimestral de petróleo al cierre de 2027 es inferior a la del trimestre
+    comparable de referencia.
+  - El crecimiento es menor al 8% o depende de cambios de perímetro que impidan establecer
+    una comparación homogénea.
   horizon: medio
   id: H1-OPP-MB-YPF
   opportunity_id: OPP-MB-YPF
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-09-30'
-    expected: 10.0
+    deadline: '2027-12-31'
+    expected: 8.0
     met: null
-    metric: Variación de la producción diaria promedio de petróleo shale frente a
-      los doce meses terminados el 2026-09-30
-    prediction: Al 2027-09-30, la producción diaria promedio de petróleo shale de
-      los últimos doce meses será al menos un 10% superior a la producción diaria
-      promedio de los doce meses terminados el 2026-09-30, usando la misma definición
-      de producción y perímetro divulgados por YPF.
-    unit: porcentaje mínimo
+    metric: Variación interanual de la producción trimestral de petróleo
+    prediction: Al 2027-12-31, la producción trimestral de petróleo será al menos
+      un 8% superior a la del trimestre comparable más reciente informado públicamente
+      al 2026-12-02, usando la misma definición de producción y perímetro operativo.
+    unit: porcentaje
   priority: critical
   probability: 0.5
-  rationale: La tesis contempla reinvertir en actividades upstream y reporta una mejora
-    de ingresos y margen, pero la información disponible no desglosa el crecimiento
-    por volumen, precio, mezcla o costos ni aporta datos suficientes de producción,
-    reservas o capex. Por ello, esta es una hipótesis de ejecución que debe verificarse
-    con volúmenes publicados, no asumirse a partir de resultados financieros.
-  review_trigger: Dejar de creerla si una divulgación de YPF anterior o igual al 2027-09-30
-    muestra que la producción diaria promedio de petróleo shale no creció al menos
-    un 5% interanual durante dos trimestres consecutivos, o si al 2027-09-30 no se
-    puede comprobar el crecimiento previsto.
+  rationale: La tesis plantea que la mejora de resultados debe sostenerse con crecimiento
+    operativo. La información suministrada no cuantifica producción ni permite atribuirle
+    el avance reciente; por eso la hipótesis se probará contra una base comparable
+    publicada por la compañía.
+  review_trigger: Dejar de creerla si dos trimestres consecutivos publicados antes
+    del 2027-12-31 muestran producción de petróleo interanual estancada o en descenso,
+    sin explicación temporal documentada.
   secondary_hypotheses: []
-  statement: La reinversión en upstream permitirá que la producción de petróleo shale
-    de YPF crezca durante los próximos doce meses, en lugar de que la mejora reciente
-    de resultados dependa exclusivamente de precios o mezcla.
+  statement: La producción de petróleo de YPF crecerá mediante expansión operativa,
+    y no solo por efectos de precio o mezcla.
   status: ACTIVE
   ticker: YPF
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El FCF de los doce meses terminados el 2027-09-30 es inferior al 90%
-      del FCF comparable de los doce meses terminados el 2026-09-30.
+  - condition: El margen bruto TTM al cierre de 2027 cae por debajo del 90% del margen
+      bruto TTM de referencia.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El FCF comparable es negativo en los doce meses terminados el 2027-09-30.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La comparación no puede realizarse con datos públicos consistentes
-      sobre flujo operativo e inversiones de capital.
+  - condition: La comparación no puede replicarse con cifras publicadas y una definición
+      consistente de ingresos y costo de ventas.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El FCF de los doce meses terminados el 2027-09-30 es inferior al 90% del FCF comparable
-    de los doce meses terminados el 2026-09-30.
-  - El FCF comparable es negativo en los doce meses terminados el 2027-09-30.
-  - La comparación no puede realizarse con datos públicos consistentes sobre flujo
-    operativo e inversiones de capital.
+  - El margen bruto TTM al cierre de 2027 cae por debajo del 90% del margen bruto
+    TTM de referencia.
+  - La comparación no puede replicarse con cifras publicadas y una definición consistente
+    de ingresos y costo de ventas.
   horizon: medio
   id: H2-OPP-MB-YPF
   opportunity_id: OPP-MB-YPF
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-09-30'
+    deadline: '2027-12-31'
     expected: 90.0
     met: null
-    metric: FCF de los doce meses terminados el 2027-09-30 como proporción del FCF
-      de los doce meses terminados el 2026-09-30
-    prediction: El FCF acumulado de los doce meses terminados el 2027-09-30 será al
-      menos el 90% del FCF de los doce meses terminados el 2026-09-30, calculado con
-      la misma definición y moneda constante; si YPF no publica FCF, se reconstruirá
-      con flujo operativo menos inversiones de capital divulgadas.
-    unit: porcentaje mínimo
+    metric: Margen bruto TTM al 2027-12-31 como proporción del margen bruto TTM de
+      referencia
+    prediction: El margen bruto TTM informado al 2027-12-31 será igual o superior
+      al 90% del margen bruto TTM más reciente disponible públicamente al 2026-12-02.
+    unit: porcentaje
   priority: critical
   probability: 0.5
-  rationale: La tesis parte de una mejora de FCF en TTM al 2026-09-30, pero no hay
-    información suficiente para atribuirla a volúmenes, precios, costos, capital de
-    trabajo o menor capex, ni para determinar su sostenibilidad. La deuda neta y la
-    variabilidad histórica de resultados y FCF elevan el riesgo de reversión. La comparación
-    debe usar una definición consistente de FCF y moneda comparable.
-  review_trigger: Dejar de creerla si, en una divulgación publicada antes o en la
-    fecha objetivo, el FCF de los últimos doce meses cae por debajo del 90% de la
-    base comparable de 2026-09-30, o si se vuelve negativo.
+  rationale: El contexto identifica una mejora reciente de ingresos y margen bruto,
+    pero advierte que no permite separar crecimiento estructural de efectos cíclicos
+    o de período. La prueba compara el margen futuro con el TTM más reciente disponible
+    al corte, calculado con una definición uniforme.
+  review_trigger: Dejar de creerla si un reporte trimestral publicado antes del 2027-12-31
+    muestra que el margen bruto TTM cayó por debajo del umbral del 90%, salvo que
+    la compañía documente una reclasificación contable que invalide la comparación.
   secondary_hypotheses:
   - H1-OPP-MB-YPF
-  statement: La mejora reportada en generación de caja podrá sostenerse durante los
-    próximos doce meses, aunque no se presupone que el crecimiento de ingresos o margen
-    bruto se traduzca automáticamente en más flujo de caja libre.
+  statement: La mejora de margen bruto se sostendrá en términos relativos, en lugar
+    de revertirse por completo al normalizarse las condiciones del período reciente.
   status: ACTIVE
   ticker: YPF
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total del ADR de YPF menos la rentabilidad total de
-      XLE entre las fechas definidas es inferior a 10 puntos porcentuales.
+  - condition: El flujo de caja libre TTM al cierre de 2027 es cero o negativo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La rentabilidad relativa es negativa al cierre de la ventana.
+  - condition: La positividad depende de excluir desembolsos de capital recurrentes
+      o de usar una definición distinta de la establecida en la hipótesis.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total del ADR de YPF menos la rentabilidad total de XLE entre
-    las fechas definidas es inferior a 10 puntos porcentuales.
-  - La rentabilidad relativa es negativa al cierre de la ventana.
+  - El flujo de caja libre TTM al cierre de 2027 es cero o negativo.
+  - La positividad depende de excluir desembolsos de capital recurrentes o de usar
+    una definición distinta de la establecida en la hipótesis.
   horizon: medio
   id: H3-OPP-MB-YPF
   opportunity_id: OPP-MB-YPF
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-19'
-    expected: 10.0
+    deadline: '2027-12-31'
+    expected: 0.0
     met: null
-    metric: Rentabilidad total en dólares del ADR de YPF menos rentabilidad total
-      de XLE
-    prediction: Entre el cierre del 2026-11-20 y el cierre del 2027-11-19, la rentabilidad
-      total en dólares del ADR de YPF, incluidos dividendos, superará en al menos
-      10 puntos porcentuales la rentabilidad total del ETF Energy Select Sector SPDR
-      Fund (XLE), usando precios de cierre ajustados y la misma ventana temporal.
-    unit: puntos porcentuales mínimos
-  priority: important
+    metric: Flujo de caja libre TTM
+    prediction: El flujo de caja libre TTM al 2027-12-31 será positivo, calculado
+      como flujo de efectivo de actividades operativas menos adquisiciones de propiedad,
+      planta y equipo y otros desembolsos de capital reportados por la compañía.
+    unit: USD positivo
+  priority: critical
   probability: 0.5
-  rationale: La tesis de mercado depende de que el crecimiento y la generación de
-    caja resulten sostenibles y de que los inversores reconozcan esa ejecución. Sin
-    datos suficientes sobre valoración, costo de capital o ventajas competitivas,
-    no se puede justificar un múltiplo objetivo; por ello, la hipótesis se limita
-    a una comparación observable de rentabilidad relativa, no a afirmar que la acción
-    esté infravalorada.
-  review_trigger: Dejar de creerla si al cierre del 2027-11-19 la rentabilidad total
-    del ADR de YPF no supera la de XLE por al menos 10 puntos porcentuales; no prolongar
-    la ventana para reinterpretar el resultado.
+  rationale: La tesis señala una mejora reciente del flujo de caja libre, pero la
+    información suministrada no permite evaluar su persistencia ni la rentabilidad
+    de la reinversión. La hipótesis exige que el flujo de caja libre permanezca positivo
+    después de inversiones, según una definición consistente.
+  review_trigger: Dejar de creerla ante dos reportes trimestrales consecutivos publicados
+    antes del 2027-12-31 con flujo de caja libre TTM negativo bajo la definición indicada.
   secondary_hypotheses:
   - H1-OPP-MB-YPF
   - H2-OPP-MB-YPF
-  statement: Si YPF demuestra crecimiento operativo y conserva la mayor parte de la
-    mejora de FCF, sus acciones ADR obtendrán una rentabilidad total superior a la
-    del ETF XLE durante los próximos doce meses.
+  statement: YPF mantendrá flujo de caja libre TTM positivo mientras financia su inversión
+    operativa.
+  status: ACTIVE
+  ticker: YPF
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El múltiplo valor empresa/EBITDA TTM al 2027-12-31 aumenta menos del
+      10% o disminuye frente al valor calculado al corte.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El cambio aparente se explica únicamente por inconsistencias en la
+      metodología, el perímetro o la definición de deuda o EBITDA.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El múltiplo valor empresa/EBITDA TTM al 2027-12-31 aumenta menos del 10% o disminuye
+    frente al valor calculado al corte.
+  - El cambio aparente se explica únicamente por inconsistencias en la metodología,
+    el perímetro o la definición de deuda o EBITDA.
+  horizon: medio
+  id: H4-OPP-MB-YPF
+  opportunity_id: OPP-MB-YPF
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-31'
+    expected: 10.0
+    met: null
+    metric: Variación del múltiplo valor empresa/EBITDA TTM respecto del 2026-12-02
+    prediction: Al 2027-12-31, el múltiplo valor empresa/EBITDA TTM de YPF será al
+      menos un 10% superior al observado al 2026-12-02, utilizando la misma fuente,
+      tratamiento de deuda y definición de EBITDA para ambas fechas.
+    unit: porcentaje
+  priority: important
+  probability: 0.5
+  rationale: La tesis sigue condicionada porque no hay evidencia suficiente sobre
+    ventaja competitiva durable ni calidad de asignación de capital. Si el crecimiento
+    operativo, el margen y la generación de caja se sostienen, el mercado podría asignar
+    un múltiplo mayor; esta hipótesis mide esa respuesta sin presuponer que ocurrirá.
+  review_trigger: Dejar de creerla si, una vez publicados los resultados correspondientes
+    al cierre de 2027, el múltiplo comparable no supera en al menos 10% el valor de
+    referencia calculado al 2026-12-02.
+  secondary_hypotheses:
+  - H1-OPP-MB-YPF
+  - H2-OPP-MB-YPF
+  - H3-OPP-MB-YPF
+  statement: La valoración relativa de YPF mejorará si los resultados operativos y
+    financieros ofrecen evidencia verificable de sostenibilidad.
   status: ACTIVE
   ticker: YPF
   version: 1
