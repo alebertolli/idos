@@ -1,130 +1,6 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Ventas reportadas de LiveWire 2027 en EE.UU. menores a 8,000 unidades.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Anuncio oficial de retraso del lanzamiento más allá de 2027.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - Ventas reportadas de LiveWire 2027 en EE.UU. menores a 8,000 unidades.
-  - Anuncio oficial de retraso del lanzamiento más allá de 2027.
-  horizon: medio
-  id: H1-OPP-MB-HOG
-  opportunity_id: OPP-MB-HOG
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-12-31'
-    expected: 12000.0
-    met: null
-    metric: ventas_unidades
-    prediction: Ventas de LiveWire 2027 ≥ 12,000 unidades en EE.UU. para 2027-12-31.
-    unit: unidades
-  priority: critical
-  probability: 0.5
-  rationale: La compañía ha invertido US$1.2 bn en desarrollo eléctrico y ha anunciado
-    una red de distribuidores dedicada. La demanda de motocicletas eléctricas en EE.UU.
-    creció 38% en 2025‑2026, y la marca Harley tiene alta afinidad de marca entre
-    consumidores premium que buscan movilidad sostenible.
-  review_trigger: Si el informe trimestral de resultados de Q2 2027 muestra ventas
-    de LiveWire por debajo de 2,000 unidades acumuladas, dejaremos de creer la hipótesis.
-  secondary_hypotheses: []
-  statement: Harley-Davidson lanzará su nuevo modelo eléctrico LiveWire 2027 y alcanzará
-    ventas acumuladas de al menos 12,000 unidades en EE.UU. antes del 31 de diciembre
-    de 2027.
-  status: ACTIVE
-  ticker: HOG
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: Deuda neta reportada al 2028-06-30 superior a US$3.0 bn.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Incumplimiento de los objetivos de refinanciamiento anunciados en la
-      guía de 2027.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - Deuda neta reportada al 2028-06-30 superior a US$3.0 bn.
-  - Incumplimiento de los objetivos de refinanciamiento anunciados en la guía de 2027.
-  horizon: medio
-  id: H2-OPP-MB-HOG
-  opportunity_id: OPP-MB-HOG
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-06-30'
-    expected: 2500.0
-    met: null
-    metric: deuda_neta
-    prediction: Deuda neta ≤ 2,500 millones de dólares al 2028-06-30.
-    unit: millones USD
-  priority: important
-  probability: 0.5
-  rationale: La empresa ha anunciado un plan de desinversión de activos no esenciales
-    y la emisión de bonos senior a tasas más bajas. Además, la mejora esperada en
-    márgenes operativos y la venta de inventario de modelos tradicionales deberían
-    generar cash flow libre suficiente para amortizar deuda.
-  review_trigger: Si el balance del Q3 2027 muestra una deuda neta superior a US$3.2 bn,
-    la hipótesis se considerará refutada.
-  secondary_hypotheses:
-  - H1-OPP-MB-HOG
-  statement: Harley-Davidson reducirá su deuda neta total a menos de US$2.5 bn para
-    el 30 de junio de 2028 mediante refinanciamiento y generación de flujo de caja
-    operativo.
-  status: ACTIVE
-  ticker: HOG
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: Precio de cierre de HOG por debajo de 20 USD en la fecha objetivo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Caída sostenida del EPS (ganancias por acción) durante 4 trimestres
-      consecutivos.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - Precio de cierre de HOG por debajo de 20 USD en la fecha objetivo.
-  - Caída sostenida del EPS (ganancias por acción) durante 4 trimestres consecutivos.
-  horizon: largo
-  id: H3-OPP-MB-HOG
-  opportunity_id: OPP-MB-HOG
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-12-31'
-    expected: 25.0
-    met: null
-    metric: precio_accion
-    prediction: Precio de cierre de HOG ≥ 25 USD el 2028-12-31.
-    unit: USD
-  priority: important
-  probability: 0.5
-  rationale: Los analistas subestiman la capacidad de la empresa para revertir su
-    rentabilidad mediante la línea eléctrica y la disciplina de costos. La reducción
-    de deuda y el aumento del margen operativo deberían mejorar el flujo de caja libre,
-    permitiendo recompras de acciones y elevando la valoración.
-  review_trigger: Si el precio promedio de la acción durante los últimos 30 días de
-    Q3 2028 se mantiene bajo 22 USD, abandonaremos la hipótesis.
-  secondary_hypotheses:
-  - H2-OPP-MB-HOG
-  statement: El precio de la acción de Harley-Davidson superará los US$25 por acción
-    antes del 31 de diciembre de 2028, impulsado por la mejora de márgenes y la reducción
-    de deuda.
-  status: ACTIVE
-  ticker: HOG
-  version: 1
-- confidence: 0.0
-  falsification:
   - condition: Margen operativo reportado para FY 2028 inferior al 10.5%.
     metric: ''
     threshold: 0.0
@@ -161,6 +37,150 @@ hypotheses:
   statement: El margen operativo ajustado de Harley-Davidson alcanzará al menos el
     12% en el año fiscal 2028, reflejando eficiencias de producción y mayor contribución
     de la línea eléctrica.
+  status: ACTIVE
+  ticker: HOG
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: Las ventas netas del segmento de motocicletas en el ejercicio fiscal
+      2027 caen más de un 8% frente al ejercicio fiscal 2026.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: Los resultados publicados muestran caídas interanuales superiores al
+      8% en dos trimestres consecutivos del ejercicio fiscal 2027.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - Las ventas netas del segmento de motocicletas en el ejercicio fiscal 2027 caen
+    más de un 8% frente al ejercicio fiscal 2026.
+  - Los resultados publicados muestran caídas interanuales superiores al 8% en dos
+    trimestres consecutivos del ejercicio fiscal 2027.
+  horizon: medio
+  id: H1-OPP-MB-HOG
+  opportunity_id: OPP-MB-HOG
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-02-15'
+    expected: 0.0
+    met: null
+    metric: Variación interanual de ventas netas del segmento de motocicletas, ejercicio
+      fiscal 2027 frente a 2026
+    prediction: Las ventas netas del segmento de motocicletas del ejercicio fiscal
+      2027 estarán entre un 3% por debajo y un 3% por encima de las del ejercicio
+      fiscal 2026, según los estados financieros anuales publicados hasta la fecha
+      objetivo.
+    unit: porcentaje; intervalo esperado de -3% a +3%
+  priority: critical
+  probability: 0.5
+  rationale: La tesis depende de estabilizar el negocio de motocicletas tras el deterioro
+    TTM. La información disponible no demuestra que la recuperación haya comenzado;
+    por eso, la hipótesis se limita a una estabilización medible y no presupone crecimiento.
+  review_trigger: Dejar de creerla si los resultados de dos trimestres consecutivos
+    de 2027 muestran caídas interanuales superiores al 8% en las ventas netas del
+    segmento, o, como límite, cuando se publiquen los resultados anuales de 2027.
+  secondary_hypotheses: []
+  statement: Harley-Davidson estabilizará las ventas de motocicletas en el ejercicio
+    fiscal 2027, sin una nueva contracción anual pronunciada.
+  status: ACTIVE
+  ticker: HOG
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El flujo de caja libre consolidado del ejercicio fiscal 2027 es igual
+      o inferior a cero.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La empresa informa flujo de caja libre negativo en dos trimestres consecutivos
+      de 2027 y no lo compensa con generación positiva suficiente en el resto del
+      ejercicio.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El flujo de caja libre consolidado del ejercicio fiscal 2027 es igual o inferior
+    a cero.
+  - La empresa informa flujo de caja libre negativo en dos trimestres consecutivos
+    de 2027 y no lo compensa con generación positiva suficiente en el resto del ejercicio.
+  horizon: medio
+  id: H2-OPP-MB-HOG
+  opportunity_id: OPP-MB-HOG
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-02-15'
+    expected: 100.0
+    met: null
+    metric: Flujo de caja libre consolidado del ejercicio fiscal 2027
+    prediction: El flujo de caja libre consolidado del ejercicio fiscal 2027 será
+      superior a 100 millones de dólares, calculado como flujo de caja operativo menos
+      inversiones de capital.
+    unit: millones de dólares; superior a 100
+  priority: critical
+  probability: 0.5
+  rationale: La tesis requiere que la empresa mantenga capacidad de generar flujo
+    de caja libre mientras estabiliza el negocio y gestiona su deuda neta positiva.
+    La evidencia disponible apunta a que esa capacidad es relevante, pero no basta
+    para asegurar su continuidad ni para cuantificarla; esta hipótesis la somete a
+    una prueba futura.
+  review_trigger: Dejar de creerla si los datos acumulados del ejercicio fiscal 2027
+    hacen improbable superar 100 millones de dólares, o si el flujo de caja libre
+    anual informado es igual o inferior a cero.
+  secondary_hypotheses:
+  - H1-OPP-MB-HOG
+  statement: Harley-Davidson conservará la generación de flujo de caja libre consolidado
+    positivo durante el ejercicio fiscal 2027.
+  status: ACTIVE
+  ticker: HOG
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La diferencia entre el rendimiento total de HOG y el de XLY durante
+      el periodo es superior a -5 puntos porcentuales.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: HOG iguala o supera el rendimiento total de XLY durante el periodo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La diferencia entre el rendimiento total de HOG y el de XLY durante el periodo
+    es superior a -5 puntos porcentuales.
+  - HOG iguala o supera el rendimiento total de XLY durante el periodo.
+  horizon: medio
+  id: H3-OPP-MB-HOG
+  opportunity_id: OPP-MB-HOG
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-02'
+    expected: -10.0
+    met: null
+    metric: Rendimiento total de HOG menos rendimiento total de XLY
+    prediction: Entre el cierre del 2 de diciembre de 2026 y el cierre del 2 de diciembre
+      de 2027, el rendimiento total de HOG, incluidos dividendos, será al menos 10
+      puntos porcentuales inferior al rendimiento total de XLY, incluidos dividendos.
+    unit: puntos porcentuales o menos
+  priority: important
+  probability: 0.5
+  rationale: La información disponible plantea que la cotización podría no reflejar
+    el deterioro operativo TTM o que el mercado podría estar descontando una recuperación
+    aún no demostrada. Si los resultados futuros no confirman la estabilización, el
+    riesgo de decepción podría traducirse en un rendimiento relativo inferior. Esta
+    hipótesis no presupone un nivel de valoración concreto.
+  review_trigger: Dejar de creerla al 2 de diciembre de 2027 si el rendimiento total
+    de HOG queda a menos de 5 puntos porcentuales por debajo de XLY; abandonarla antes
+    si H1 se confirma y los resultados muestran estabilización dentro del intervalo
+    previsto.
+  secondary_hypotheses:
+  - H1-OPP-MB-HOG
+  statement: La acción de HOG tendrá un rendimiento total inferior al de Consumer
+    Discretionary Select Sector SPDR Fund (XLY) durante los 12 meses posteriores a
+    la fecha de corte, si no se confirma la estabilización operativa.
   status: ACTIVE
   ticker: HOG
   version: 1

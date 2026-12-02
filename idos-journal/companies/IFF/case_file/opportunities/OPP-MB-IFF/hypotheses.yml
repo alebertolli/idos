@@ -6,15 +6,13 @@ hypotheses:
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía no publica una conciliación suficiente para comparar el
-      crecimiento orgánico de 2027 con 2026.
+  - condition: El crecimiento orgánico es negativo en dos o más trimestres de 2027.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
   - El crecimiento orgánico de ventas del ejercicio fiscal 2027 es inferior a 2,0%.
-  - La compañía no publica una conciliación suficiente para comparar el crecimiento
-    orgánico de 2027 con 2026.
+  - El crecimiento orgánico es negativo en dos o más trimestres de 2027.
   horizon: medio
   id: H1-OPP-MB-IFF
   opportunity_id: OPP-MB-IFF
@@ -25,42 +23,40 @@ hypotheses:
     expected: 2.0
     met: null
     metric: Crecimiento orgánico de ventas del ejercicio fiscal 2027
-    prediction: En los resultados del ejercicio fiscal 2027, IFF reportará crecimiento
-      orgánico de ventas de al menos 2,0% frente al ejercicio fiscal 2026, usando
-      la definición de crecimiento orgánico de la compañía.
-    unit: '%'
-  priority: critical
+    prediction: En el ejercicio fiscal 2027, IFF reportará crecimiento orgánico de
+      ventas de al menos 2,0% para el año completo y crecimiento orgánico positivo
+      en al menos tres de sus cuatro trimestres.
+    unit: porcentaje interanual
+  priority: important
   probability: 0.5
-  rationale: La compañía opera en varias categorías de ingredientes y fragancias;
-    una recuperación de la demanda y una mejor ejecución comercial podrían traducirse
-    en crecimiento. Sin embargo, la evidencia disponible no valida todavía una tendencia
-    comparable de ingresos, por lo que esta hipótesis exige confirmación en resultados
-    reportados.
-  review_trigger: Dejar de creerla si la publicación de resultados del ejercicio fiscal
-    2027 muestra crecimiento orgánico inferior a 2,0%, o si no se publica una métrica
-    comparable antes del 2028-03-31.
+  rationale: La mejora reciente del flujo de caja libre TTM y del margen bruto podría
+    reflejar una recuperación de costos, mezcla o ejecución. Sin embargo, la información
+    disponible no demuestra que esa mejora sea sostenible ni que ya se traduzca en
+    crecimiento de ventas; por ello, el crecimiento orgánico reportado será la prueba
+    directa.
+  review_trigger: Dejar de creerla si IFF informa dos trimestres consecutivos con
+    crecimiento orgánico negativo durante 2027; también se considerará refutada si
+    el resultado anual de 2027 queda por debajo de 2,0%.
   secondary_hypotheses: []
-  statement: IFF logrará crecimiento orgánico positivo de ventas durante el ejercicio
-    fiscal 2027, señal de que la mejora operativa no dependerá únicamente de márgenes
-    o generación de caja.
+  statement: IFF sostendrá una recuperación operativa y volverá a generar crecimiento
+    orgánico positivo en sus negocios.
   status: ACTIVE
   ticker: IFF
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El aumento del margen bruto del ejercicio fiscal 2027 frente a 2026
-      es inferior a 0,5 puntos porcentuales.
+  - condition: El FCF TTM al cierre de 2027 es inferior al nivel TTM de referencia
+      al 2026-12-02.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El margen bruto del ejercicio fiscal 2027 disminuye frente al de 2026.
+  - condition: El FCF TTM aumenta menos de 10% frente al nivel de referencia.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El aumento del margen bruto del ejercicio fiscal 2027 frente a 2026 es inferior
-    a 0,5 puntos porcentuales.
-  - El margen bruto del ejercicio fiscal 2027 disminuye frente al de 2026.
+  - El FCF TTM al cierre de 2027 es inferior al nivel TTM de referencia al 2026-12-02.
+  - El FCF TTM aumenta menos de 10% frente al nivel de referencia.
   horizon: medio
   id: H2-OPP-MB-IFF
   opportunity_id: OPP-MB-IFF
@@ -68,53 +64,45 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-03-31'
-    expected: 0.5
+    expected: 10.0
     met: null
-    metric: Variación del margen bruto de 2027 frente a 2026
-    prediction: El margen bruto consolidado del ejercicio fiscal 2027 será al menos
-      0,5 puntos porcentuales superior al margen bruto consolidado del ejercicio fiscal
-      2026, calculados ambos como beneficio bruto dividido por ventas netas.
-    unit: puntos porcentuales
-  priority: important
+    metric: Variación del FCF TTM frente al nivel de referencia al 2026-12-02
+    prediction: Al cierre del ejercicio fiscal 2027, el FCF TTM será al menos 10%
+      superior al FCF TTM del período más reciente reportado públicamente al 2026-12-02.
+      Para evitar efectos de estacionalidad, se utilizará la misma definición de FCF
+      en ambos períodos.
+    unit: porcentaje
+  priority: critical
   probability: 0.5
-  rationale: El contexto disponible indica que el margen bruto TTM es ligeramente
-    superior al del ejercicio fiscal 2025. Si esa mejora refleja eficiencias, mezcla
-    de productos y disciplina de precios —y no solo factores temporales—, debería
-    mantenerse y ampliarse en el siguiente ejercicio completo.
-  review_trigger: Dejar de creerla cuando la publicación de resultados del ejercicio
-    fiscal 2027 muestre una mejora inferior a 0,5 puntos porcentuales o una disminución,
-    y en todo caso si no hay datos comparables al 2028-03-31.
-  secondary_hypotheses: []
-  statement: La mejora reciente del margen bruto se consolidará y el margen bruto
-    anual de IFF aumentará en el ejercicio fiscal 2027 respecto al ejercicio fiscal
-    2026.
+  rationale: El FCF TTM y el margen bruto muestran señales favorables según el contexto
+    disponible, pero no hay datos suficientes para atribuirlas a factores recurrentes.
+    Un aumento del FCF TTM frente al nivel reportado más reciente en la fecha de corte
+    permitiría comprobar si la conversión de caja se sostiene.
+  review_trigger: Dejar de creerla si dos informes trimestrales consecutivos publicados
+    después del 2026-12-02 muestran FCF TTM inferior al nivel de referencia; la hipótesis
+    se considerará refutada si el aumento al cierre de 2027 es inferior a 10%.
+  secondary_hypotheses:
+  - H1-OPP-MB-IFF
+  statement: La mejora del flujo de caja libre de IFF persistirá y aumentará, en lugar
+    de ser un repunte transitorio.
   status: ACTIVE
   ticker: IFF
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La reducción de deuda neta entre los cierres de 2026 y 2027 es inferior
-      a 500 millones de dólares.
+  - condition: La razón deuda neta/EBITDA ajustado al cierre de 2027 es igual o superior
+      a la razón de referencia.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La deuda neta al cierre de 2027 es igual o superior a la deuda neta
-      al cierre de 2026.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: No se dispone de cifras comparables de deuda financiera total y efectivo
-      para ambos cierres.
+  - condition: La reducción frente a la razón de referencia es inferior a 0,5 veces.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La reducción de deuda neta entre los cierres de 2026 y 2027 es inferior a 500
-    millones de dólares.
-  - La deuda neta al cierre de 2027 es igual o superior a la deuda neta al cierre
-    de 2026.
-  - No se dispone de cifras comparables de deuda financiera total y efectivo para
-    ambos cierres.
+  - La razón deuda neta/EBITDA ajustado al cierre de 2027 es igual o superior a la
+    razón de referencia.
+  - La reducción frente a la razón de referencia es inferior a 0,5 veces.
   horizon: medio
   id: H3-OPP-MB-IFF
   opportunity_id: OPP-MB-IFF
@@ -122,76 +110,76 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-03-31'
-    expected: 500.0
+    expected: 0.5
     met: null
-    metric: Reducción de deuda neta entre los cierres de 2026 y 2027
-    prediction: La deuda neta al cierre del ejercicio fiscal 2027 será al menos 500
-      millones de dólares inferior a la deuda neta al cierre del ejercicio fiscal
-      2026. Deuda neta se define como deuda financiera total menos efectivo y equivalentes.
-    unit: millones de dólares
-  priority: critical
+    metric: Reducción de deuda neta/EBITDA ajustado frente al nivel de referencia
+    prediction: La razón deuda neta/EBITDA ajustado reportada por IFF para el ejercicio
+      fiscal 2027 será al menos 0,5 veces menor que la razón correspondiente al período
+      más reciente reportado públicamente al 2026-12-02, usando definiciones consistentes.
+    unit: veces
+  priority: important
   probability: 0.5
-  rationale: La mejora reciente del flujo de caja libre podría facilitar el pago de
-    deuda, mientras que la deuda neta reportada limita la solidez de la tesis. La
-    hipótesis se validará solo si la caja generada se traduce en una reducción neta
-    de deuda y no se compensa con distribuciones, adquisiciones u otros usos de efectivo.
-  review_trigger: Dejar de creerla si los estados financieros del ejercicio fiscal
-    2027 muestran una reducción inferior a 500 millones de dólares, o si la deuda
-    neta aumenta; confirmar la evaluación a más tardar el 2028-03-31.
+  rationale: 'El endeudamiento es un riesgo señalado en la tesis: podría limitar la
+    flexibilidad si la generación de caja no se mantiene. Una reducción medible de
+    deuda neta respecto del EBITDA ajustado mostraría que la caja se destina, al menos
+    en parte, a fortalecer el balance.'
+  review_trigger: Dejar de creerla si IFF informa un aumento de al menos 0,25 veces
+    en la razón deuda neta/EBITDA ajustado frente al nivel de referencia, o si una
+    adquisición, distribución de capital u otro uso de caja impide alcanzar una reducción
+    de 0,5 veces al cierre de 2027.
   secondary_hypotheses:
   - H2-OPP-MB-IFF
-  statement: IFF reducirá su deuda neta durante el ejercicio fiscal 2027, convirtiendo
-    la mejora del flujo de caja en una reducción observable del apalancamiento.
+  statement: IFF reducirá su apalancamiento y, con ello, mejorará su flexibilidad
+    financiera.
   status: ACTIVE
   ticker: IFF
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total de IFF menos el rendimiento total del S&P 500
-      es inferior a 10 puntos porcentuales en el periodo indicado.
+  - condition: El rendimiento total de IFF no supera al del S&P 500 en el período.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El rendimiento total de IFF es inferior al del S&P 500 durante el periodo
-      indicado.
+  - condition: La ventaja de rendimiento total de IFF frente al S&P 500 es inferior
+      a 5 puntos porcentuales.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total de IFF menos el rendimiento total del S&P 500 es inferior
-    a 10 puntos porcentuales en el periodo indicado.
-  - El rendimiento total de IFF es inferior al del S&P 500 durante el periodo indicado.
+  - El rendimiento total de IFF no supera al del S&P 500 en el período.
+  - La ventaja de rendimiento total de IFF frente al S&P 500 es inferior a 5 puntos
+    porcentuales.
   horizon: medio
   id: H4-OPP-MB-IFF
   opportunity_id: OPP-MB-IFF
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-21'
-    expected: 10.0
+    deadline: '2027-12-02'
+    expected: 5.0
     met: null
-    metric: Rendimiento total relativo de IFF frente al S&P 500 a doce meses
-    prediction: Entre el cierre del 2026-11-21 y el cierre del 2027-11-21, el rendimiento
-      total de IFF, incluidos dividendos, superará en al menos 10 puntos porcentuales
+    metric: Rendimiento total de IFF menos rendimiento total del S&P 500
+    prediction: Entre el cierre del 2026-12-02 y el cierre del 2027-12-02, el rendimiento
+      total de IFF, incluidos dividendos, superará en al menos 5 puntos porcentuales
       el rendimiento total del S&P 500.
     unit: puntos porcentuales
   priority: informational
   probability: 0.5
-  rationale: 'Una mejora sostenida del margen, crecimiento orgánico positivo y reducción
-    de deuda podrían reducir la percepción de riesgo y apoyar una revaloración. La
-    tesis de valoración no está validada actualmente: la comparación de rendimiento
-    permite comprobar si esos fundamentos se traducen efectivamente en desempeño relativo
-    de mercado.'
-  review_trigger: Dejar de creerla si al cierre del 2027-11-21 la rentabilidad total
-    relativa de IFF frente al S&P 500 es inferior a 10 puntos porcentuales; abandonar
-    antes si IFF reduce o suspende dividendos por estrés financiero material.
+  rationale: Si la mejora operativa y de caja se confirma, podría reducirse el descuento
+    que el mercado aplica a la incertidumbre sobre la sostenibilidad de los resultados
+    y el apalancamiento. No hay evidencia suficiente para afirmar que IFF tenga una
+    ventaja competitiva o una valoración atractiva hoy; por eso, esta hipótesis se
+    limita a una comparación de rendimiento observable.
+  review_trigger: Dejar de creerla si, al 2027-06-02, IFF acumula un rendimiento total
+    al menos 10 puntos porcentuales inferior al del S&P 500 desde el 2026-12-02; la
+    predicción quedará refutada si la ventaja al 2027-12-02 es inferior a 5 puntos
+    porcentuales.
   secondary_hypotheses:
   - H1-OPP-MB-IFF
   - H2-OPP-MB-IFF
-  - H3-OPP-MB-IFF
-  statement: La acción de IFF tendrá un rendimiento total superior al del S&P 500
-    durante los doce meses posteriores a la fecha de corte, si el mercado empieza
-    a reconocer una mejora operativa y financiera verificable.
+  statement: La acción de IFF ofrecerá un rendimiento total superior al del mercado
+    general durante los próximos doce meses, a medida que los resultados permitan
+    validar la recuperación.
   status: ACTIVE
   ticker: IFF
   version: 1

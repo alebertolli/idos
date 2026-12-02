@@ -1,66 +1,107 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - Cálculo del CAGR de ingresos
-  - Interpretación de riesgos basados en umbrales
-  - Precio actual 31.46 USD (yfinance, 2026-10-30)
-  - Revenue FY2025 24,459 (stockanalysis, 2025-12-31)
-  - Revenue FY2022 29,423 (stockanalysis, 2022-12-31)
-  - Current ratio 0 (stockanalysis, 2026-09-30)
-  - Interest coverage 0 (stockanalysis, 2026-09-30)
+  - La información proporcionada no basta para evaluar la capacidad de reinversión,
+    los retornos sobre capital ni la durabilidad de una ventaja competitiva.
+  - Los objetivos de analistas pueden usarse como anclas observadas de escenario en
+    USD, pero no demuestran valor intrínseco.
+  - 'El negocio incluye cinco segmentos: Retail Netherlands, Retail Belgium, Retail
+    Germany, Retail Other y Wholesale Banking, según el resumen financiero del paquete;
+    fecha de referencia 2026-12-02.'
+  - Stockanalysis reporta ingresos TTM de 25466 y beneficio neto TTM de 8760, ambos
+    con período terminado el 2026-09-30.
+  - Yfinance reporta momentum de precio a 12 meses de 16,4297%, drawdown de 18,7148%
+    y volatilidad de 90 días de 28,6454%, para períodos terminados el 2026-12-01.
   preguntas_abiertas:
-  - ¿Cuál es la unidad exacta de los valores de FCF y net income?
-  - ¿Existe EBITDA reportado para calcular net debt/EBITDA?
-catalizadores_previos: &id001 []
+  - ¿Cómo evolucionan los ingresos y los retornos sobre capital en períodos comparables,
+    y qué componentes explican sus cambios?
+  - ¿Qué datos comparables de acciones diluidas, FCF, deuda, efectivo y EBITDA permiten
+    calcular los ratios requeridos?
+  - ¿Qué evidencia documenta la asignación de capital, la calidad crediticia, el capital
+    regulatorio y las ventajas competitivas de ING?
+catalizadores_previos: &id001
+- descripcion: ''
+  generated_at: '2026-11-20T15:54:31.347384-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-ING
+  probabilidad_anterior: null
+- descripcion: ''
+  generated_at: '2026-11-20T15:54:31.347384-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-ING
+  probabilidad_anterior: null
+- descripcion: ''
+  generated_at: '2026-11-20T15:54:31.347384-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-ING
+  probabilidad_anterior: null
+- descripcion: ''
+  generated_at: '2026-11-20T15:54:31.347384-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-ING
+  probabilidad_anterior: null
 clasificacion_oportunidad:
-  categoria: Neutral
-  justificacion: La evidencia muestra crecimiento de ingresos negativo y ratios clave
-    no disponibles, mientras que el precio actual está por debajo del rango bajo de
-    consenso de analistas.
+  categoria: Investigación fundamental incompleta
+  justificacion: El paquete contiene datos de mercado y algunos estados financieros
+    agregados, pero no permite validar los ratios clave ni evaluar adecuadamente retornos
+    sobre capital, reinversión o valoración.
 comparativa_catalizadores: []
 dominio_business_quality:
-  analisis: Ingresos en declive (-5.96% CAGR 3 años) y márgenes no reportados limitan
-    la claridad del desempeño operativo.
-  rating: Media
+  analisis: El modelo descrito comprende banca minorista y mayorista y productos de
+    depósitos y préstamos en Países Bajos, Bélgica, Alemania, otros mercados europeos
+    e internacionalmente. No hay evidencia suficiente para puntuar ventaja competitiva,
+    erosión, penetración, retornos sobre capital o calidad de la reinversión.
+  rating: No concluyente
 dominio_catalizadores:
-- catalizador: Mejora de la rentabilidad neta
-  efecto: Podría elevar el precio objetivo hacia el extremo alto del consenso.
-- catalizador: Reducción del endeudamiento neto
-  efecto: Mejoraría el ratio net debt/EBITDA y la percepción de riesgo.
-- catalizador: Revaluación de la cobertura de intereses
-  efecto: Aumentaría la confianza del mercado en la solvencia.
-- catalizador: Política regulatoria favorable en Europa
-  efecto: Podría impulsar la expansión de préstamos y márgenes.
+- catalizador: Publicación de resultados que permita contrastar crecimiento y rentabilidad
+    recientes.
+  condicion: Debe aportar cifras financieras comparables y definiciones verificables;
+    el paquete no ofrece una fecha futura de publicación.
+- catalizador: Evidencia futura sobre asignación de capital y evolución de acciones
+    en circulación.
+  condicion: El paquete no incluye historial suficiente de acciones ni información
+    verificable sobre decisiones de capital.
 dominio_esg_supply_chain: {}
 dominio_financial_health: {}
 dominio_growth: {}
 dominio_management: {}
 dominio_riesgos:
-- impacto: Indicador de liquidez insuficiente para cubrir obligaciones a corto plazo.
-  riesgo: Current ratio muy bajo (0)
-- impacto: Posible dificultad para cumplir con pagos de intereses en escenarios de
-    estrés.
-  riesgo: Cobertura de intereses nula (0)
-- impacto: Limitada capacidad de reinversión y generación de valor para accionistas.
-  riesgo: FCF negativo y sin crecimiento positivo
-- impacto: Incertidumbre sobre la presión de emisión de acciones futuras.
-  riesgo: Falta de datos de dilución de acciones
+- evidencia: La serie reportada incluye FCF negativo en FY 2025 y FY 2024, positivo
+    en FY 2023 y negativo en FY 2022 y FY 2021.
+  fuente: https://stockanalysis.com/stocks/ing/financials/
+  riesgo: Los datos de flujo de caja libre son volátiles y no permiten establecer
+    una tendencia de crecimiento comparable.
+- evidencia: Stockanalysis reporta net cash de -170931 al 2026-09-30, frente a -103756
+    al 2025-12-31.
+  fuente: https://stockanalysis.com/stocks/ing/financials/
+  riesgo: La serie reportada de net cash es negativa y aumenta en magnitud en el dato
+    actual; su interpretación requiere considerar la estructura propia de un banco.
+- evidencia: El paquete no incluye las métricas necesarias para esas evaluaciones.
+  fuente: https://stockanalysis.com/stocks/ING/statistics/
+  riesgo: La evidencia disponible no permite comprobar retornos sobre capital, calidad
+    crediticia, suficiencia de capital regulatorio ni evolución de costes.
 error_mercado:
-  catalizador_cambio: Un repunte inesperado en la rentabilidad neta o una mejora significativa
-    del ratio de cobertura de intereses.
-  conclusion_error_valoracion: El precio actual (31.46 USD) está por debajo del límite
-    inferior del consenso, indicando posible subvaloración.
-  consenso_actual:
-    currency: USD
-    high: 43.0
-    low: 32.0
-    mean: 36.67
-  hipotesis_contraria: El mercado podría estar sobrevalorando ING al asumir una recuperación
-    de ingresos más rápida de lo que la tendencia histórica sugiere.
-  razonamiento: Los analistas proyectan precios superiores al actual pese a la caída
-    de ingresos y la ausencia de cobertura de intereses, lo que sugiere que el mercado
-    está penalizando riesgos percibidos.
-generated_at: '2026-11-20T15:54:31.347384-03:00'
+  catalizador_cambio: Resultados financieros posteriores que permitan comprobar crecimiento
+    de ingresos, rentabilidad y evolución de balances; el paquete no identifica catalizadores
+    corporativos concretos.
+  conclusion_error_valoracion: 'No se valida un error de valoración: el rango de analistas
+    es una referencia observada, no una valoración intrínseca independiente.'
+  consenso_actual: La cotización observada fue USD 30,295 el 2026-12-01. El consenso
+    de precio objetivo observado el 2026-12-02 tiene rango USD 32–43 y media USD 36,67.
+  hipotesis_contraria: La evidencia disponible no demuestra que el mercado esté subestimando
+    el crecimiento, la rentabilidad o la calidad competitiva de ING.
+  razonamiento: La cotización y los objetivos están expresados en USD, pero faltan
+    estimaciones operativas verificables y un método de valoración con inputs fechados
+    para contrastar las expectativas.
+generated_at: '2026-12-02T10:31:18.142906-03:00'
 integridad_tesis: {}
 opinion_valoracion: ''
 opp_id: OPP-MB-ING
@@ -83,7 +124,7 @@ prompt_inputs:
   insider_ownership: 0
   name: ING Groep N.V.
   operating_margin: 52.03
-  pe_ratio: 8.93
+  pe_ratio: 9.16
   products: ''
   revenue: 28920000000.0
   revenue_growth: 27.08
@@ -91,21 +132,22 @@ prompt_inputs:
   sector: Financial Services
   ticker: ING
 ratios_investigados:
-- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
-    a sus inputs de evidencia.
+- formula: (revenue_t / revenue_t-3)^(1/3) - 1
+  inputs: {}
+  limitations: Falta una observación de ingresos fechada para el mismo período de
+    2023 que el TTM terminado el 2026-09-30; la fila FY 2023 termina el 2023-12-31
+    y no es un período comparable.
   metric: revenue_cagr_3y_pct
-  period_end: '2025-12-31'
-  sources:
-  - name: stockanalysis
-    url: https://stockanalysis.com/stocks/ing/financials/
+  period_end: null
+  sources: []
   status: unavailable
   unit: percent
   value: null
 - formula: (FCF_t / FCF_t-1) - 1
-  inputs:
-    fcf_FY2024: -56148.0
-    fcf_FY2025: -44036.0
-  limitations: FCF negativo impide cálculo de crecimiento positivo.
+  inputs: {}
+  limitations: La fórmula requiere FCF comparable y positivo en ambos períodos. La
+    serie fuente reporta FCF negativo para FY 2025 y FY 2024; no se puede calcular
+    crecimiento compatible.
   metric: fcf_growth_pct
   period_end: null
   sources: []
@@ -113,10 +155,10 @@ ratios_investigados:
   unit: percent
   value: null
 - formula: FCF / net_income * 100
-  inputs:
-    fcf_TTM: -44060000000.0
-    net_income_TTM: 8760.0
-  limitations: Unidades de FCF y net income no son comparables.
+  inputs: {}
+  limitations: El FCF TTM se reporta en provider_financial_currency y el beneficio
+    neto en source_reported_amount; la evidencia no establece una unidad y moneda
+    compatibles. No se calcula el ratio.
   metric: fcf_conversion_pct
   period_end: null
   sources: []
@@ -124,10 +166,9 @@ ratios_investigados:
   unit: percent
   value: null
 - formula: (total_debt - cash_and_equivalents) / EBITDA
-  inputs:
-    cash_and_equivalents_Current: 135528.0
-    total_debt_Current: 306459.0
-  limitations: EBITDA no reportado (valor "n/a").
+  inputs: {}
+  limitations: EBITDA figura como n/a para el período terminado el 2026-09-30; no
+    hay denominador verificable para calcular el ratio.
   metric: net_debt_ebitda
   period_end: null
   sources: []
@@ -136,7 +177,9 @@ ratios_investigados:
   value: null
 - formula: (diluted_shares_t / diluted_shares_t-1) - 1
   inputs: {}
-  limitations: No se dispone de series históricas de acciones diluidas.
+  limitations: Se reporta shares_outstanding de 2840000000 al 2026-09-30, pero falta
+    una observación comparable del período anterior y no se proporciona una serie
+    de acciones diluidas.
   metric: dilution_yoy_pct
   period_end: null
   sources: []
@@ -174,7 +217,7 @@ ratios_investigados:
   unit: percent
   value: null
 research_input_snapshot:
-  analysis_as_of_date: '2026-11-20'
+  analysis_as_of_date: '2026-12-02'
   business_model: 'ING Groep N.V. provides various banking products and services in
     the Netherlands, Belgium, Germany, rest of Europe, and internationally. The company
     operates through five segments: Retail Netherlands, Retail Belgium, Retail Germany,
@@ -189,13 +232,341 @@ research_input_snapshot:
     and is headquartered in Amsterdam, the Netherlands.'
   capital_allocation: N/A
   ceo_tenure: 0
-  current_price: 31.459999084472656
-  current_price_as_of_date: '2026-10-30'
+  current_price: 30.295000076293945
+  current_price_as_of_date: '2026-12-01'
   current_price_source: yfinance
   debt_maturity_profile: N/A
   debt_to_equity: 0.06
   excess_return_roic_wacc: null
-  existing_wiki: ''
+  existing_wiki: '## 1. Visión General de la Compañía
+
+
+    ING Groep N.V. es un banco universal con operaciones minoristas y mayoristas.
+    Su actividad consiste principalmente en captar depósitos y financiación, originar
+    crédito y gestionar balance, liquidez y capital. También ofrece servicios de pagos
+    y otros productos financieros.
+
+
+    La información disponible identifica operaciones minoristas en Países Bajos y
+    Bélgica, y una presencia más amplia en Europa y otros mercados internacionales.
+    La descripción existente de la compañía también menciona Alemania y el resto de
+    Europa, pero los materiales aportados no detallan el peso ni la evolución de cada
+    geografía.
+
+
+    ING compite en el sector bancario, junto con compañías relacionadas del sector
+    como [[HSBC]], [[C]] y [[IBN]]. La evidencia de investigación disponible no proporciona
+    estados financieros recientes ni datos verificables suficientes para confirmar
+    tendencias operativas o estimar valor intrínseco.
+
+
+    ## 2. Modelo de Negocio y Posición Competitiva
+
+
+    ING transforma depósitos y otras fuentes de financiación en préstamos y activos
+    financieros. Sus fuentes de ingresos incluyen el margen de intereses y los servicios
+    bancarios.
+
+
+    **Principales drivers de ingresos identificados:**
+
+
+    - Volumen y composición de depósitos y préstamos.
+
+    - Margen de intereses, influido por los tipos de interés y la velocidad con que
+    se reajustan los precios de activos y pasivos.
+
+    - Actividad de clientes particulares, empresas y pymes.
+
+
+    **Productos y clientes señalados en la investigación:**
+
+
+    - Cuentas corrientes, cuentas de ahorro y depósitos a plazo.
+
+    - Préstamos a empresas y pymes, y soluciones de capital circulante.
+
+    - Clientes particulares, empresas y pymes.
+
+
+    **Posición competitiva y moat — evaluación preliminar:**
+
+
+    La investigación caracteriza a ING como líder competitivo, con un moat potencialmente
+    estrecho. Las posibles ventajas incluyen escala, marca, base de depósitos, relaciones
+    de largo plazo, presencia en varios mercados europeos y distribución digital.
+    La durabilidad de estas ventajas no está demostrada por los datos aportados.
+
+
+    La industria se describe como madura, regulada e intensiva en capital. La competencia
+    por depósitos, crédito e hipotecas puede presionar precios y márgenes. La digitalización
+    podría reducir costes, aunque también intensificar la competencia. Estas dinámicas
+    son pertinentes para bancos como [[HSBC]], [[C]] y [[IBN]].
+
+
+    ## 3. Perfil Financiero
+
+
+    Los datos financieros aportados son insuficientes para construir un perfil verificado.
+    La investigación señala una caída de ingresos, pero su cálculo y periodo no están
+    respaldados por referencias de evidencia explícitas. Los valores de flujo de caja
+    libre tampoco tienen una unidad confirmada; además, el flujo de caja libre convencional
+    es poco representativo para un banco.
+
+
+    | Métrica o tema | Dato de investigación | Estado y limitaciones |
+
+    |---|---:|---|
+
+    | CAGR de ingresos a 3 años | −5,96% | Cálculo citado por DDD, pero no validado
+    con referencias explícitas a sus inputs. No tratar como hecho confirmado. |
+
+    | FCF FY2024 | −56.148 | Unidad y fuente no especificadas. |
+
+    | FCF FY2025 | −44.036 | Unidad y fuente no especificadas. |
+
+    | Crecimiento del FCF | No disponible | El FCF negativo dificulta interpretar
+    una tasa de crecimiento convencional; la métrica no se considera fiable para evaluar
+    un banco. |
+
+    | Current ratio | 0 | Dato atribuido a StockAnalysis con fecha 2026-09-30; no
+    verificado independientemente. Su interpretación requiere cautela para una entidad
+    bancaria. |
+
+    | Cobertura de intereses | 0 | Dato atribuido a StockAnalysis con fecha 2026-09-30;
+    no verificado independientemente. No se aportan cálculo ni metodología. |
+
+    | Net debt/EBITDA | No disponible | No se identificó EBITDA reportado ni inputs
+    verificables; además, no es una métrica central para valorar un banco. |
+
+    | Tendencia financiera general | Sin determinar | AOIF indica que no se aportaron
+    series financieras ni estados con fecha de corte verificable. |
+
+
+    **Lectura:** AOIF califica la tendencia como estable, pero especifica que no hay
+    series financieras para sustentar una evaluación de ingresos, márgenes o retornos.
+    Por tanto, esa calificación no confirma estabilidad financiera. ROIC, margen operativo,
+    FCF y EBITDA requieren cautela al aplicarse a un banco; para el análisis bancario
+    son más pertinentes datos sobre rentabilidad, margen de intereses, calidad de
+    activos, capital y liquidez, que no se proporcionan aquí.
+
+
+    **Fuente citada en el material:** [StockAnalysis — estados financieros de ING](https://stockanalysis.com/stocks/ing/financials/)
+    (referencia incluida en DDD; fecha de consulta no especificada). La investigación
+    atribuye a StockAnalysis los ratios con fecha 2026-09-30, pero no aporta enlaces
+    directos a esas observaciones.
+
+
+    ## 4. Management y Gobierno Corporativo
+
+
+    **Evaluación provisional:** calidad de gestión regular; asignación de capital
+    neutral; alineamiento de insiders débil, según AOIF. Estas etiquetas no están
+    respaldadas por datos concretos sobre desempeño, remuneración, compras o ventas
+    de insiders, propiedad accionarial, composición del consejo ni decisiones de capital.
+
+
+    No hay evidencia aportada para evaluar la composición del board, su independencia,
+    la trayectoria individual de sus miembros o la eficacia de los mecanismos de supervisión.
+    Estas calificaciones deben tratarse como preliminares, no como conclusiones confirmadas.
+
+
+    ## 5. Tesis de Inversión
+
+
+    **Caso alcista — hipótesis, no conclusión verificada:**
+
+
+    - La escala, la marca, la base de depósitos y la distribución digital podrían
+    favorecer la captación y retención de clientes, aunque su ventaja y durabilidad
+    no se cuantifican.
+
+    - Una mejora de la rentabilidad neta podría respaldar una valoración mayor.
+
+    - Una reducción del endeudamiento neto —si la métrica se define de forma pertinente
+    para el banco y se confirma con datos— podría mejorar la percepción de riesgo.
+
+    - DDD reporta una cotización de **31,46 USD** y un consenso de analistas entre
+    **32 y 43 USD**, con media de **36,67 USD**. Si esas cifras fueran actuales, comparables
+    y verificables, indicarían que la cotización está por debajo del extremo inferior
+    del rango. Sin embargo, el material no incluye fuente, fecha de cotización ni
+    metodología del consenso; no constituyen por sí solos evidencia de subvaloración.
+
+
+    El caso alcista depende de que ING mantenga su capacidad de generar ingresos y
+    mejore la rentabilidad, sin deterioro relevante de liquidez, calidad de activos
+    o capital. La información disponible no permite confirmar que esos supuestos se
+    estén cumpliendo.
+
+
+    ## 6. Riesgos y Contra-Tesis
+
+
+    **Caso bajista — hipótesis respaldada parcialmente por la falta de datos y por
+    señales no verificadas:**
+
+
+    - **Ingresos:** DDD informa un CAGR de ingresos de −5,96% a tres años, aunque
+    el cálculo no está validado con inputs y citas explícitas. Si la contracción persistiera,
+    debilitaría la tesis de recuperación.
+
+    - **Margen de intereses y depósitos:** cambios en los tipos, repricing y competencia
+    pueden comprimir márgenes o encarecer la financiación.
+
+    - **Riesgo macroeconómico:** deterioro económico, desempleo o caída de precios
+    inmobiliarios podrían elevar impagos y provisiones. AOIF asigna a este riesgo
+    impacto alto y probabilidad media.
+
+    - **Competencia:** presión en depósitos, crédito e hipotecas puede afectar precios,
+    volúmenes y retención de clientes.
+
+    - **Indicadores de liquidez y cobertura:** DDD señala current ratio y cobertura
+    de intereses de 0, atribuidos a StockAnalysis el 2026-09-30. Son alertas que requieren
+    verificación y contexto; no deben interpretarse sin más como medidas bancarias
+    convencionales.
+
+    - **Valoración incierta:** no hay estados financieros, cotización fechada ni previsiones
+    verificables suficientes para estimar valor intrínseco. El consenso citado puede
+    estar desactualizado o ser incomparable.
+
+    - **Riesgo de expectativas:** la hipótesis contraria de DDD es que el mercado
+    podría estar descontando una recuperación de ingresos más rápida que la tendencia
+    histórica sugerida por el cálculo no verificado.
+
+
+    **Triggers de falsación señalados en la investigación:**
+
+
+    - Persistencia de ingresos decrecientes.
+
+    - Falta de mejora de la cobertura de intereses, si la métrica y el dato resultan
+    aplicables y verificables.
+
+    - Persistencia de FCF negativo y deterioro de liquidez, con la salvedad de que
+    el FCF convencional no es una medida suficiente para evaluar un banco.
+
+
+    ## 7. Catalizadores y Timeline
+
+
+    No se proporcionan eventos corporativos, fechas de resultados ni anuncios regulatorios
+    concretos. El horizonte de escenarios indicado en DDD y AOIF es el **30 de octubre
+    de 2027**, con fecha de análisis **20 de noviembre de 2026**; no se especifica
+    un calendario de eventos dentro de ese periodo.
+
+
+    | Catalizador o hito | Fecha esperada | Impacto potencial | Estado de evidencia
+    |
+
+    |---|---|---|---|
+
+    | Mejora de la rentabilidad neta | Sin fecha especificada | Podría respaldar una
+    valoración mayor y acercar el precio al extremo alto del consenso citado. | Hipótesis
+    de DDD; no se aportan resultados ni previsiones que la confirmen. |
+
+    | Reducción del endeudamiento neto | Sin fecha especificada | Podría mejorar la
+    percepción de riesgo, sujeto a que la métrica sea adecuada para un banco. | Hipótesis
+    de DDD; faltan definición e inputs. |
+
+    | Mejora del margen de intereses o del coste de depósitos | Sin fecha especificada
+    | Podría sostener ingresos y rentabilidad. | Driver de negocio identificado por
+    AOIF; no se aportan datos de evolución. |
+
+    | Escenarios de consenso a octubre de 2027 | 2027-10-30 | DDD presenta objetivos
+    de 32 USD (bajista) y 43 USD (alcista). | Escenarios basados en el rango de consenso
+    aportado; fuentes de los objetivos no identificadas. |
+
+
+    ## 8. Marco de Valoración
+
+
+    **Valor intrínseco:** no estimable con rigor con los datos disponibles. AOIF indica
+    que faltan cotización verificable, beneficio por acción, patrimonio, capital regulatorio
+    y previsiones verificables.
+
+
+    **Metodología apropiada:** priorizar un análisis específico de bancos, apoyado
+    en la rentabilidad sobre el patrimonio, el valor contable tangible, la calidad
+    de activos, las provisiones, el capital regulatorio, la liquidez, la evolución
+    de depósitos y préstamos y la sostenibilidad del margen de intereses. Las métricas
+    EV/EBITDA, FCF yield, margen operativo y FCF convencional no son centrales o pueden
+    ser engañosas para una entidad bancaria.
+
+
+    | Elemento de valoración | Información disponible | Limitación |
+
+    |---|---|---|
+
+    | Cotización | 31,46 USD | Dato de DDD sin fuente ni fecha de observación identificadas.
+    |
+
+    | Consenso de analistas | Rango 32–43 USD; media 36,67 USD | No se identifica
+    fuente, fecha ni número de analistas. |
+
+    | Objetivo bajista | 32 USD | Escenario de DDD; no se aportan supuestos financieros
+    cuantificados ni fuente del objetivo. |
+
+    | Objetivo alcista | 43 USD | Escenario de DDD; presupone una mejora significativa
+    de rentabilidad y liquidez, sin evidencia cuantitativa aportada. |
+
+    | Valor intrínseco | No estimable | Faltan datos bancarios, financieros y de valoración
+    verificables. |
+
+
+    El rango de objetivos de analistas no equivale a una estimación independiente
+    del valor intrínseco. La conclusión de posible subvaloración depende de validar
+    la cotización, la fecha y la comparabilidad del consenso, además de comprobar
+    que las expectativas de mejora sean razonables.
+
+
+    ## 9. Preguntas Abiertas y Agenda de Investigación
+
+
+    1. ¿Qué estados financieros recientes y auditados permiten verificar ingresos,
+    beneficio neto, margen de intereses y costes por segmento y geografía?
+
+    2. ¿Cuál es la fuente, la fecha y la moneda de la cotización de 31,46 USD y del
+    consenso de 32–43 USD?
+
+    3. ¿Cómo se calcularon el CAGR de ingresos de −5,96% y las cifras de FCF de FY2024
+    y FY2025? ¿Cuál es la unidad exacta de esos importes?
+
+    4. ¿Qué datos de margen de intereses, volúmenes de préstamos y depósitos, coste
+    de depósitos y sensibilidad a tipos sustentan el análisis operativo?
+
+    5. ¿Son aplicables y están correctamente calculados los valores de current ratio
+    y cobertura de intereses de 0 atribuidos a StockAnalysis el 2026-09-30? ¿Qué indicadores
+    bancarios de liquidez y financiación resultan más adecuados?
+
+    6. ¿Qué datos de capital regulatorio, calidad de activos, morosidad, provisiones
+    y cobertura de pérdidas están disponibles?
+
+    7. ¿Existe una definición relevante de deuda neta para ING y hay datos verificables
+    para evaluar su evolución? ¿Se reporta EBITDA y, de ser así, es útil para comparar
+    el apalancamiento de un banco?
+
+    8. ¿Qué evidencias respaldan las evaluaciones de calidad de gestión, asignación
+    de capital y alineamiento de insiders? ¿Cuál es la composición y estructura de
+    supervisión del consejo?
+
+    9. ¿Qué supuestos financieros concretos sustentan los escenarios de 32 y 43 USD
+    a 2027-10-30, y cuáles son sus fuentes?
+
+    10. ¿Cómo se comparan los resultados, la competencia y los riesgos de ING con
+    los de otros bancos del sector, incluidos [[HSBC]], [[C]] e [[IBN]]?
+
+
+    ---
+
+
+    ## Related Companies
+
+
+    - **Same Sector**: [[AEG|Aegon Ltd.]], [[AIG|American International Group, Inc.]],
+    [[AXP|American Express Company]], [[BSBR|Banco Santander (Brasil) S.A.]], [[BX|Blackstone
+    Inc.]], [[C|Citigroup Inc.]], [[HSBC|HSBC Holdings plc]], [[IBN|ICICI Bank Limited]]
+
+    - **Same Industry**: [[C|Citigroup Inc.]], [[HSBC|HSBC Holdings plc]]'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": null, "field_sources": {"analyst_consensus":
     ["stockanalysis.com"], "beta_5y": ["stockanalysis.com"], "capex_history": ["stockanalysis.com"],
@@ -228,7 +599,7 @@ research_input_snapshot:
     ["stockanalysis.com"], "shares_outstanding": ["stockanalysis.com"], "short_pct_of_float":
     ["stockanalysis.com"], "short_ratio": ["stockanalysis.com"], "total_debt_history":
     ["stockanalysis.com"], "volume_avg": ["stockanalysis.com"]}, "observations": {},
-    "observed_at": "2026-11-20T18:54:16.653596+00:00", "period_end": "2026-09-30",
+    "observed_at": "2026-12-02T13:30:54.465341+00:00", "period_end": "2026-09-30",
     "sources_used": ["stockanalysis.com"]}'
   geography: ''
   insider_ownership: 0
@@ -373,77 +744,104 @@ research_input_snapshot:
         unit: null
     validated_metric_observations: {}
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    43.0, "low": 32.0, "mean": 36.67, "median": 36.67, "observed_at": "2026-11-20T15:54:20.580896-03:00",
-    "sources": [{"as_of_date": "2026-11-20", "name": "stockanalysis", "observed_at":
-    "2026-11-20T15:54:20.580896-03:00", "observed_date": "2026-11-20", "target_price":
+    43.0, "low": 32.0, "mean": 36.67, "median": 36.67, "observed_at": "2026-12-02T10:30:57.689630-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T10:30:57.689630-03:00", "observed_date": "2026-12-02", "target_price":
     36.67, "url": "https://stockanalysis.com/stocks/ing/forecast/"}, {"as_of_date":
-    "2026-11-20", "name": "yfinance", "observed_at": "2026-11-20T15:54:20.580896-03:00",
-    "observed_date": "2026-11-20", "target_price": 36.66667, "url": "https://finance.yahoo.com/quote/ING/"}]},
-    "current_quote": {"as_of_date": "2026-10-30", "currency": "USD", "price": 31.459999084472656,
-    "sources": [{"as_of_date": "2026-10-30", "name": "yfinance", "url": "https://finance.yahoo.com/quote/ING/"}]}}'
+    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T10:30:57.689630-03:00",
+    "observed_date": "2026-12-02", "target_price": 36.66667, "url": "https://finance.yahoo.com/quote/ING/"}]},
+    "current_quote": {"as_of_date": "2026-12-01", "currency": "USD", "price": 30.295000076293945,
+    "sources": [{"as_of_date": "2026-12-01", "name": "yfinance", "url": "https://finance.yahoo.com/quote/ING/"}]}}'
   sector: Financial Services
   ticker: ING
 research_trigger:
-  discovery_snapshot_hash: 055e0680b9017b8bc0f1ec2f8cd173be1f2d303ec89667e74efc3f9061952c88
+  discovery_snapshot_hash: b34b5194b6b350bed493db5d1860db46d2aeaf8491b794cfbf2ca3463dcf2682
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: c626527c407a3030aa1ae0124b8392040882f94e34bc18dae81cd3874cab5a85
+    sha256: 72e22a9ae71f740e6517591fff59f613061bd5685f52063466f660775d048f71
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   trigger_type: monthly
-  triggered_at: '2026-11-20T15:54:31.347384-03:00'
+  triggered_at: '2026-12-02T10:31:18.142906-03:00'
 resumen_ejecutivo: ''
 risk_flags:
-- detail: Current ratio reportado es 0 (stockanalysis, 2026-09-30).
-  flag: Current ratio below 0.5
-- detail: Interest coverage reportado es 0 (stockanalysis, 2026-09-30).
-  flag: Interest coverage below 2.0
+- assessment_note: Umbral configurado para revisión, no es una decisión de compra.
+  metric: current_ratio
+  observation: Stockanalysis reporta 0 para el período terminado el 2026-09-30; el
+    paquete no verifica la definición ni su aplicabilidad a un banco.
+  threshold: below 0.5
+- assessment_note: Umbral configurado para revisión, no es una decisión de compra.
+  metric: dilution_yoy_pct
+  observation: 'No evaluable: falta una serie comparable de acciones diluidas.'
+  threshold: above 10 percent
+- assessment_note: Umbral configurado para revisión, no es una decisión de compra.
+  metric: interest_coverage
+  observation: Stockanalysis reporta 0 para el período terminado el 2026-09-30; EBIT
+    figura como n/a y el paquete no valida la definición de la métrica.
+  threshold: below 2.0x
+- assessment_note: Umbral configurado para revisión, no es una decisión de compra.
+  metric: negative_fcf_runway_months
+  observation: 'No evaluable: el paquete no proporciona los inputs configurados para
+    calcular runway con FCF negativo.'
+  threshold: below 12 months
+- assessment_note: Umbral configurado para revisión, no es una decisión de compra.
+  metric: net_debt_ebitda
+  observation: 'No evaluable: EBITDA figura como n/a para el período terminado el
+    2026-09-30.'
+  threshold: above 4.0x
+- assessment_note: Umbral configurado para revisión, no es una decisión de compra.
+  metric: share_count_cagr_3y_pct
+  observation: 'No evaluable: no se proporciona una serie histórica comparable de
+    acciones.'
+  threshold: above 5 percent
 scenario_analysis:
-  as_of_date: '2026-11-20'
+  as_of_date: '2026-12-02'
   currency: USD
-  horizon_date: '2027-10-30'
+  horizon_date: '2027-12-02'
   scenarios:
   - falsifiers:
-    - Recuperación de ingresos superior al -5.96% CAGR
+    - Un objetivo de analistas actualizado que deje de respaldar el extremo bajo observado.
+    - Resultados posteriores que permitan establecer un método de valoración con inputs
+      verificables.
     id: BEAR
     key_assumptions:
-    - Ingresos continúan disminuyendo
-    - Sin mejora en cobertura de intereses
-    rationale: Precio objetivo bajo del consenso refleja la visión más pesimista de
-      los analistas.
+    - Se usa el objetivo bajo observado como ancla de escenario.
+    - No se dispone de supuestos verificables de ingresos, rentabilidad, riesgo crediticio
+      o valoración que expliquen ese objetivo.
+    rationale: 'Ancla observada: extremo inferior del rango de objetivos de analistas.
+      No es una valoración intrínseca ni un precio garantizado; la evidencia del paquete
+      no permite asociarlo a un resultado operativo específico.'
     sources:
-    - as_of_date: '2026-11-20'
+    - as_of_date: '2026-12-02'
       name: stockanalysis
       url: https://stockanalysis.com/stocks/ing/forecast/
-    - as_of_date: '2026-11-20'
-      name: yfinance
-      url: https://finance.yahoo.com/quote/ING/
-    target_price: 32.0
+    target_price: 32
   - falsifiers:
-    - Persistencia de FCF negativo y deterioro de liquidez
+    - Un objetivo de analistas actualizado que deje de respaldar el extremo alto observado.
+    - Resultados posteriores que permitan establecer un método de valoración con inputs
+      verificables.
     id: BULL
     key_assumptions:
-    - Mejora sustancial de la rentabilidad neta
-    - Reducción del endeudamiento neto
-    rationale: Precio objetivo alto del consenso asume una recuperación significativa
-      de márgenes y liquidez.
+    - Se usa el objetivo alto observado como ancla de escenario.
+    - No se dispone de supuestos verificables de ingresos, rentabilidad, riesgo crediticio
+      o valoración que expliquen ese objetivo.
+    rationale: 'Ancla observada: extremo superior del rango de objetivos de analistas.
+      No es una valoración intrínseca ni un precio garantizado; la evidencia del paquete
+      no permite asociarlo a un resultado operativo específico.'
     sources:
-    - as_of_date: '2026-11-20'
+    - as_of_date: '2026-12-02'
       name: stockanalysis
       url: https://stockanalysis.com/stocks/ing/forecast/
-    - as_of_date: '2026-11-20'
-      name: yfinance
-      url: https://finance.yahoo.com/quote/ING/
-    target_price: 43.0
+    target_price: 43
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 73
+score_general: 42
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-11-20T15:54:20.580896-03:00'
+  calculado_at: '2026-12-02T10:30:57.689630-03:00'
   fuentes:
     stockanalysis: 36.67
     yfinance: 36.66667
@@ -451,23 +849,24 @@ target_consensus:
   n_fuentes: 2
   promedio: 36.67
   source_references:
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-11-20T15:54:20.580896-03:00'
-    observed_date: '2026-11-20'
+    observed_at: '2026-12-02T10:30:57.689630-03:00'
+    observed_date: '2026-12-02'
     target_price: 36.67
     url: https://stockanalysis.com/stocks/ing/forecast/
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: yfinance
-    observed_at: '2026-11-20T15:54:20.580896-03:00'
-    observed_date: '2026-11-20'
+    observed_at: '2026-12-02T10:30:57.689630-03:00'
+    observed_date: '2026-12-02'
     target_price: 36.66667
     url: https://finance.yahoo.com/quote/ING/
   target_high: 43.0
   target_low: 32.0
-tesis_inversion: ING enfrenta presión de ingresos y liquidez, con indicadores de solvencia
-  débiles; sin embargo, el precio está por debajo del rango bajo de valoración de
-  analistas, lo que abre una posible ventana de compra si la recuperación de márgenes
-  se materializa.
+tesis_inversion: ING es un banco diversificado con operaciones de banca minorista
+  y mayorista en varios mercados europeos. El paquete no aporta evidencia suficiente
+  para determinar si puede expandir de forma sostenible sus ingresos y retornos sobre
+  capital mediante reinversión, ni para medir penetración de mercado, ventaja competitiva
+  o asignación de capital.
 ticker: ING
 version: '3.0'

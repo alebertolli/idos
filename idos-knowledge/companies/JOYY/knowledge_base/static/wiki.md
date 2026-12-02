@@ -1,131 +1,125 @@
 ## 1. Visión General de la Compañía
 
-JOYY Inc. opera plataformas digitales sociales y de comunicación dirigidas a usuarios internacionales. Entre sus productos se encuentran **Bigo Live**, para transmisiones en vivo e interacción entre creadores y espectadores, e **imo**, para mensajería y comunicación por audio y video. La cartera también se describe como orientada a usuarios de video y juegos, aunque la información disponible no detalla esos productos.
+JOYY Inc. (JOYY) opera plataformas sociales y de comunicación. El material disponible identifica los segmentos **BIGO** y **All Other**, y menciona como productos Bigo Live —transmisiones en vivo e interacción entre usuarios— e imo —mensajería y comunicación por audio y video—. La compañía desarrolla y mantiene plataformas y tecnología, atrae usuarios y creadores, facilita interacciones y contenido, y monetiza esos servicios mediante publicidad y servicios relacionados.
 
-El negocio requiere desarrollar y operar aplicaciones e infraestructura tecnológica, atraer y retener usuarios y creadores, y monetizar la interacción en sus plataformas. Según el resumen financiero disponible, la compañía presenta los segmentos **BIGO** y **All Other**. No se proporcionan datos suficientes para precisar la distribución de ingresos por país, región o producto.
+La información proporcionada no detalla la distribución geográfica de los ingresos, la sede operativa de cada negocio ni la exposición por país. Tampoco cuantifica el peso de cada producto o segmento.
 
-JOYY participa en el sector de plataformas sociales, comunicación digital y entretenimiento en línea, donde compite por usuarios, creadores y gasto con empresas como [[GOOGL]], [[EA]], [[PSO]] y [[ROKU]]. La comparación es sectorial y no implica que sus modelos de negocio sean idénticos.
+**Sector:** plataformas digitales sociales, comunicación y entretenimiento en línea. Comparables o compañías relacionadas del sector, según la lista aportada: [[GOOGL]], [[SPOT]], [[ROKU]], [[EA]], [[PSO]], [[AMX]], [[TEO]], [[VOD]] y [[VZ]]. La lista es una referencia sectorial, no una afirmación de que todas sean competidores directos.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-### Fuentes de ingresos
+### Drivers de ingresos
 
-La monetización se describe principalmente a través de la interacción en las plataformas. Las vías mencionadas incluyen pagos, publicidad y actividades vinculadas al contenido en vivo. No se dispone de un desglose cuantitativo que permita evaluar el peso relativo de cada fuente, producto o región.
+- **Usuarios y actividad:** el uso de las plataformas y la interacción entre usuarios y creadores pueden sostener la oferta de contenido y servicios. No se aportan cifras de usuarios activos, retención o actividad.
+- **Monetización:** el contexto describe ingresos por publicidad y servicios relacionados, pero no desglosa el ingreso por producto, modalidad de monetización o usuario.
+- **Creadores y contenido:** la disponibilidad y atractivo del contenido pueden influir en la participación y retención; no se proporcionan métricas para cuantificar esa relación.
+- **Diversificación de productos:** Bigo Live e imo representan usos distintos —transmisiones en vivo y comunicación—, aunque no hay datos suficientes para evaluar su contribución individual.
 
-Los principales grupos de clientes y participantes son:
+### Moat y competencia
 
-- Usuarios de plataformas sociales, mensajería, video y juegos.
-- Creadores y presentadores que monetizan contenido en vivo.
+La evaluación aportada describe un **moat estrecho no validado**. Las posibles ventajas provendrían de las marcas, la escala de usuarios, los efectos de red y la tecnología de comunicación y recomendación. No se aportan datos que permitan medir la fuerza de esas ventajas, su duración o los retornos asociados.
 
-### Ventajas y límites competitivos
-
-La escala de usuarios, el reconocimiento de algunas aplicaciones, las redes de creadores y la experiencia en transmisión en vivo podrían respaldar la competitividad de JOYY. Sin embargo, la evidencia disponible no cuantifica estas ventajas ni demuestra que sean duraderas.
-
-La evaluación aportada caracteriza el moat como **estrecho** y la posición competitiva como la de un **retador**. La industria es competitiva y cambiante: los costos de cambio suelen ser bajos y existe competencia intensa por usuarios, creadores y atención. Esto limita la capacidad de asumir que la escala o la red de creadores se traducirán necesariamente en poder de precios o retención sostenida.
-
-Como referencias de sectores adyacentes y riesgos similares de competencia por atención y usuarios pueden consultarse [[GOOGL]], [[EA]], [[PSO]] y [[ROKU]].
+La industria presenta competencia intensa por usuarios, creadores y gasto publicitario, además de requerir inversión continua en producto y tecnología. La posición competitiva se clasifica como la de un **retador** en el análisis suministrado. Entre las compañías relacionadas por exposición a medios, plataformas digitales o entretenimiento figuran [[GOOGL]], [[SPOT]], [[ROKU]] y [[EA]]; no se dispone de un análisis comparativo de cuota de mercado.
 
 ## 3. Perfil Financiero
 
-La evidencia disponible apunta a presión en ingresos y flujo de caja libre (FCF). No incluye cifras absolutas verificables para ingresos, caja neta o deuda neta, por lo que no permite reconstruir una serie financiera completa ni calcular una valoración intrínseca.
+Los datos financieros se reproducen con las fechas y atribuciones disponibles. La unidad de los valores de ingresos y caja no está especificada en el extracto proporcionado; no se asume una unidad.
 
-| Métrica o indicador | Dato disponible | Lectura y limitaciones |
-|---|---:|---|
-| Ingresos FY 2022–FY 2025 | FY 2025 inferior a FY 2022 | Señal de contracción en el período; no se aportan los valores absolutos ni una tasa de crecimiento calculable. |
-| FCF FY 2025 frente a FY 2024 | **−29,22 %** interanual | Descenso reportado; ambos períodos se describen como positivos, pero no se aportan sus importes absolutos. |
-| Current ratio | **2,08 al 2026-09-30** | No cruza el umbral de alerta definido en el análisis (<0,5). |
-| Posición de caja y deuda | Se describe una posición de efectivo neto reportada | No se aportan cifras, fecha de referencia ni desglose que permitan verificarla independientemente. |
-| Dilución de acciones | No evaluable | Falta un historial comparable de acciones en circulación. |
-| CAGR de ingresos a tres años | No disponible | No se calculó por falta de referencias explícitas para los inputs. |
+| Métrica | Dato disponible | Período / fecha | Fuente y observaciones |
+|---|---:|---|---|
+| Ingresos | 2.412 | FY 2022 | StockAnalysis, resumen financiero incluido en el análisis DDD. Unidad no especificada en el extracto. |
+| Ingresos | 2.124 | FY 2025 | StockAnalysis, resumen financiero incluido en el análisis DDD. El dato es inferior al de FY 2022. |
+| Ingresos | No se proporciona cifra | TTM al 2026-09-30 | El DDD indica que hubo ingresos TTM, pero no permite establecer en la entrada una comparación homogénea con un año fiscal. |
+| Caja neta | 1.155 | 2025-12-31 | StockAnalysis, financials, según DDD. Unidad no especificada en el extracto. |
+| Caja neta | 1.433 | 2026-09-30 | StockAnalysis, financials, según DDD. El cambio no viene acompañado de una explicación de sus causas o uso. |
+| Current ratio | 2,08 | 2026-09-30 | StockAnalysis, statistics: [JOYY statistics](https://stockanalysis.com/stocks/JOYY/statistics/). No alcanza el umbral de alerta configurado en el análisis DDD. |
+| Crecimiento de ingresos | 12,48% | Período no precisado en AOIF | Métrica incluida en AOIF sin referencias explícitas a los períodos o datos de entrada; no debe tratarse como tendencia verificada. |
+| Margen operativo | 2,6% | Período no precisado en AOIF | Métrica incluida en AOIF; período y base de cálculo no especificados. |
+| ROIC | 1,18% | Período no precisado en AOIF | Métrica incluida en AOIF; período y método no especificados. |
+| FCF | Sin cifra comparable disponible | FY 2025 / TTM al 2026-09-30 | El material señala generación de FCF, pero no ofrece series cuantificadas y trazables suficientes para validar su nivel, tendencia o conversión. |
 
-**Fuentes y fechas citadas en el material de investigación:** StockAnalysis, ingresos FY 2022 y FY 2025, período terminado el **2025-12-31**; StockAnalysis, FCF FY 2024 y FY 2025, períodos terminados el **2024-12-31** y **2025-12-31**. El análisis también reporta un current ratio de **2,08 al 2026-09-30**, pero no especifica la fuente de ese dato.
+El DDD informa una disminución de ingresos entre FY 2022 y FY 2025, pero no aporta una serie homogénea que permita calcular una CAGR de tres años. También indica que el FCF cayó entre FY 2024 y FY 2025, sin proporcionar los importes ni explicar la variación. La evaluación de calidad de tendencia en AOIF es “estable”, pero no puede reconciliarse con esas observaciones sin períodos y datos detallados.
 
-La evaluación de tendencia financiera se clasifica como **deteriorando**. Aunque se reportan FCF positivo y efectivo neto, la falta de importes comparables impide juzgar la magnitud, sostenibilidad y calidad de esas posiciones.
+La caja neta reportada aumentó entre el cierre de 2025 y el 30 de septiembre de 2026. La generación de caja y la posición de caja neta son señales favorables de capacidad financiera, pero no prueban por sí solas una reinversión rentable ni una asignación de capital eficaz. La dilución no pudo evaluarse por falta de una serie comparable de acciones.
 
 ## 4. Management y Gobierno Corporativo
 
-La evidencia disponible no permite evaluar de forma concluyente la calidad del liderazgo, la estructura de incentivos, la asignación de capital o la composición del consejo.
+La evaluación AOIF clasifica la calidad del management como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **débil**. Estas calificaciones se presentan con evidencia limitada: el propio contexto señala que no aporta datos sobre resultados operativos atribuibles al equipo directivo, remuneración, propiedad accionaria o recompras.
 
-La evaluación aportada califica:
-
-- **Calidad del management:** regular, con información insuficiente para una conclusión firme.
-- **Alineamiento de insiders:** débil, sin cifras de participación accionaria o transacciones proporcionadas.
-- **Asignación de capital:** neutral.
-
-No se aportan datos verificables sobre propiedad de insiders, remuneración, composición e independencia del consejo, historial de recompras o adquisiciones, ni objetivos de desempeño vinculados a la compensación. Estas calificaciones deben considerarse preliminares, no conclusiones basadas en una revisión completa de documentos corporativos.
+No se proporcionan nombres, trayectoria, tenencia accionaria individual, estructura de incentivos, composición del consejo ni información sobre independencia de sus miembros. Por ello, no es posible emitir una evaluación independiente de liderazgo, gobierno corporativo o alineamiento económico.
 
 ## 5. Tesis de Inversión
 
-La tesis favorable depende de que JOYY pueda sostener o recuperar el crecimiento y convertir la actividad de sus plataformas en flujo de caja. Los elementos que podrían respaldarla son:
+### Caso alcista a investigar
 
-1. **Cartera de plataformas con distintos usos:** Bigo Live combina transmisiones en vivo e interacción entre creadores y espectadores, mientras que imo se centra en mensajería y comunicación por audio y video.
-2. **Posibles efectos de escala y red:** usuarios, creadores y experiencia en transmisión podrían reforzar la propuesta de valor, aunque la información disponible no cuantifica la retención ni la fortaleza de esos efectos.
-3. **FCF positivo y posición de efectivo neto reportada:** ofrecen una señal favorable de liquidez y generación de caja, pero faltan importes y series comparables para evaluar su solidez.
-4. **Potencial de recuperación:** una mejora sostenida de ingresos y FCF, junto con datos verificables de usuarios y monetización, podría respaldar una tesis de recuperación. Esa mejora aún no está demostrada por la evidencia suministrada.
+- JOYY opera una cartera de plataformas sociales y de comunicación, con productos para transmisiones en vivo y mensajería. Esta diversidad funcional podría ofrecer distintas vías de participación y monetización; no se dispone de datos para cuantificar la complementariedad entre productos.
+- El material reporta caja neta de 1.433 al 2026-09-30, frente a 1.155 al 2025-12-31, y describe generación de FCF. Si se confirman con estados financieros comparables, estos elementos podrían respaldar la capacidad financiera de la compañía. **No prueban por sí solos** que el FCF sea sostenible ni que la caja se asigne a proyectos con retornos atractivos.
+- Los posibles efectos de red, las marcas, la escala de usuarios y la tecnología constituyen fuentes potenciales de diferenciación. Su existencia y fortaleza económica no quedan demostradas en los datos disponibles.
+- El análisis DDD recopiló un consenso de objetivos de analistas al 2026-12-02 con media y mediana de USD 97,45 y rango de USD 74–125. Es una referencia de expectativas de terceros, no una estimación independiente del valor intrínseco ni evidencia suficiente de infravaloración.
 
-**Evidencia y referencias:** StockAnalysis reporta que los ingresos FY 2025 fueron inferiores a los de FY 2022 y que el FCF FY 2025 disminuyó un **29,22 %** frente a FY 2024. Estos datos hacen que una tesis de crecimiento compuesto requiera confirmación, en lugar de poder darse por sentada.
+La tesis central pendiente de validación es si las plataformas de JOYY pueden sostener sus ingresos y generación de caja, y convertirlos en retornos atractivos mediante reinversión o retornos a accionistas.
 
 ## 6. Riesgos y Contra-Tesis
 
-La contra-tesis es que JOYY no consiga retener usuarios y creadores ni monetizar suficientemente su actividad, mientras persiste la presión observada en ingresos y FCF. En ese escenario, las ventajas de escala o de red podrían ser insuficientes para compensar la competencia y los bajos costos de cambio.
+- **Contracción de ingresos:** los ingresos reportados bajaron de 2.412 en FY 2022 a 2.124 en FY 2025, según StockAnalysis citado en DDD. La falta de desglose impide identificar qué productos, mercados o factores explican el descenso.
+- **Presión sobre el FCF:** el DDD señala una caída del FCF entre FY 2024 y FY 2025, pero no aporta los importes, la conciliación desde utilidad operativa ni los factores explicativos.
+- **Competencia:** la competencia por usuarios, creadores y anunciantes podría afectar crecimiento, retención, monetización y gastos de producto.
+- **Riesgo regulatorio:** cambios en regulación, privacidad, restricciones de contenido o requisitos para operar en los mercados donde presta servicios podrían elevar costos o limitar actividades. No se aportan exposiciones geográficas detalladas para dimensionar este riesgo.
+- **Economía unitaria no demostrada:** no hay cifras de mercado direccionable, penetración, retención, monetización por usuario, coste de adquisición ni retornos sobre capital por segmento.
+- **Asignación de capital:** el aumento de caja neta no viene explicado. Sin información sobre su origen y destino, no se puede determinar si refleja generación operativa sostenible, cambios en capital de trabajo u otros factores.
+- **Valoración no validada:** la diferencia entre la cotización y los objetivos de analistas no basta para concluir que exista infravaloración. Faltan estimaciones detalladas, múltiplos comparables y un método de valoración independiente.
+- **Dilución:** no evaluable con la información disponible, por ausencia de una serie comparable de acciones diluidas o en circulación.
 
-| Riesgo | Evaluación disponible | Implicación |
-|---|---|---|
-| Pérdida de usuarios o creadores | Impacto alto; probabilidad alta en la evaluación aportada | Debilitaría la actividad, la retención y la monetización de las plataformas. |
-| Contracción de ingresos | Ingresos FY 2025 inferiores a FY 2022 | La trayectoria histórica disponible no confirma crecimiento sostenido. |
-| Deterioro del FCF | FCF FY 2025 cayó 29,22 % frente a FY 2024 | Reduce la evidencia de una mejora en generación de caja. |
-| Monetización insuficiente | Impacto alto; probabilidad media en la evaluación aportada | Podría impedir que la actividad de usuarios se traduzca en crecimiento financiero. |
-| Competencia y bajos costos de cambio | Riesgo estructural del sector | Puede presionar la retención, la adquisición de usuarios y el gasto por usuario. |
-| Dilución | No evaluable | No hay una serie comparable de acciones en circulación. |
+**Falsadores de la tesis:**
 
-### Triggers de falsación
-
-- **Se debilitaría la preocupación por la contracción** si períodos posteriores comparables mostraran crecimiento sostenido de ingresos.
-- **Se debilitaría la preocupación por el FCF** si períodos posteriores confirmaran una recuperación sostenida frente a FY 2025.
-- **La tesis favorable perdería respaldo** si los ingresos o el FCF continuaran deteriorándose, o si la empresa no aportara datos suficientes para confirmar crecimiento de usuarios, retención y monetización.
+1. Períodos comparables posteriores muestran contracción sostenida de ingresos o FCF frente a FY 2025.
+2. La caja neta se deteriora sin una explicación verificable de inversión productiva o retorno a accionistas.
+3. Datos de usuarios y monetización muestran una evolución persistentemente débil que no se compensa con eficiencia o generación de caja.
 
 ## 7. Catalizadores y Timeline
 
-| Catalizador | Fecha esperada | Evidencia o hito a observar | Impacto potencial |
+| Hito | Fecha esperada | Impacto potencial | Estado / fuente |
 |---|---|---|---|
-| Confirmación de crecimiento orgánico | Próximas publicaciones financieras comparables; fecha no especificada | Ingresos posteriores con períodos y bases de comparación claramente identificados | Una recuperación sostenida respaldaría la tesis de crecimiento; su ausencia mantendría la preocupación por la contracción. |
-| Recuperación o expansión del FCF | Próximas publicaciones financieras comparables; fecha no especificada | FCF positivo y comparable frente a FY 2025 | Una mejora reforzaría la evidencia de generación de caja; un nuevo descenso debilitaría la tesis. |
-| Información sobre usuarios y monetización | Próximos informes o comunicaciones operativas; fecha no especificada | Datos de usuarios activos, retención, gasto por usuario y monetización para Bigo Live e imo | Permitiría comprobar si el desempeño financiero refleja tendencias sostenibles de producto. |
+| Nuevos reportes financieros comparables posteriores al período TTM terminado el 2026-09-30 | Fecha de publicación no proporcionada | Podrían confirmar o debilitar la continuidad de ingresos, márgenes y FCF. | El DDD propone seguir los reportes posteriores al 2026-09-30; no identifica fechas concretas. |
+| Evolución de caja neta y endeudamiento | Próximos reportes; fecha no proporcionada | Permitiría comprobar si continúa el aumento reportado de caja neta y entender su origen y uso. | StockAnalysis, financials, con observaciones al 2025-12-31 y 2026-09-30, según DDD. |
+| Información por producto y métricas de usuarios | Fecha no proporcionada | Ayudaría a evaluar retención, monetización y desempeño de Bigo Live, imo, Likee y otros productos mencionados en AOIF. | Requiere datos adicionales; no se identifica un evento fechado. |
 
-No se proporcionan fechas de publicación concretas para estos hitos. La fecha de horizonte usada en el análisis de escenarios es el **2027-11-26**, pero los objetivos correspondientes son extremos del consenso y no una estimación independiente de valor intrínseco.
+El horizonte de escenarios facilitado en DDD es el 2027-12-02, con fecha de análisis 2026-12-02. No constituye por sí mismo un catalizador corporativo fechado.
 
 ## 8. Marco de Valoración
 
-La valoración intrínseca **no es estimable de forma responsable** con la información disponible. Faltan, entre otros elementos, precio y capitalización actuales debidamente fechados, valores absolutos de ingresos y FCF, caja y deuda netas cuantificadas, datos de acciones en circulación y supuestos de crecimiento por plataforma o segmento.
+**Valor intrínseco:** no estimable con la información disponible. AOIF señala que faltan un precio y fecha de referencia verificables y series financieras comparables. Tampoco hay datos suficientes para construir una valoración por flujo de caja descontado con supuestos auditables.
 
-El consenso de precio objetivo reportado es **USD 96,98**, con un rango de **USD 74–125**. La cotización observada en el análisis fue **USD 80,32 al 2026-11-20**. Estos datos son referencias de mercado del material de investigación, no una valoración propia ni evidencia de que la acción esté infravalorada.
+**Métricas indicativas de AOIF:** PER de 18,27, EV/EBITDA de 14,69 y FCF yield de 0. El extracto no especifica fecha, precio de referencia, períodos, cálculo ni fuentes de los componentes. Por ello, estas cifras no deben tratarse como múltiplos verificados ni como una base suficiente para estimar valor intrínseco.
 
-El análisis de escenarios fechado el **2026-11-26**, con horizonte al **2027-11-26**, utiliza los extremos del rango de consenso como anclas:
+**Referencias de mercado incluidas en DDD:** consenso de objetivos recopilado al 2026-12-02 con media y mediana de USD 97,45 y rango de USD 74–125. El paquete no proporciona la cotización comparable ni el detalle de las estimaciones de analistas. Los escenarios bajista y alcista de USD 74 y USD 125 son anclas tomadas de los extremos del rango de analistas, no valoraciones independientes.
 
-| Escenario | Precio objetivo | Interpretación |
-|---|---:|---|
-| Bajista | **USD 74** | Ancla en el extremo bajo del consenso observado; no es una valoración intrínseca propia. |
-| Alcista | **USD 125** | Ancla en el extremo alto del consenso observado; dependería de una evolución compatible con expectativas más favorables. |
+**Enfoque apropiado para una revisión posterior:**
 
-No se puede validar un error de valoración ni un margen de seguridad con estos datos. Para una valoración más defendible sería necesario construir escenarios basados en ingresos y FCF normalizados, crecimiento y monetización por plataforma, reinversión, necesidades de capital y caja y deuda verificadas. La conclusión de la evaluación disponible es que el margen de seguridad es **insuficiente**.
+- Construir un DCF con flujos de caja normalizados y escenarios explícitos de crecimiento, márgenes, inversión y capital de trabajo, una vez disponibles series comparables.
+- Contrastar el resultado con múltiplos de compañías del sector, sin asumir que [[GOOGL]], [[SPOT]], [[ROKU]] o [[EA]] sean comparables directos sin ajustar por modelo de negocio, crecimiento y riesgo.
+- Evaluar por separado los negocios y productos cuando existan datos segmentados fiables.
+- Probar la sensibilidad a crecimiento de ingresos, margen operativo, conversión a FCF y retorno sobre el capital invertido.
+
+No se valida un error de valoración con los datos actuales. La puntuación general DDD de 63 es un resultado del marco de análisis utilizado, no una estimación de valor intrínseco.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cómo evolucionan los usuarios activos, la retención, el gasto por usuario y la monetización en **Bigo Live** e **imo**?
-2. ¿Cuál es el mercado direccionable y la penetración de cada producto por geografía?
-3. ¿Qué proporción de los ingresos y del FCF corresponde a BIGO y a All Other, y cómo ha cambiado con el tiempo?
-4. ¿Cuáles son los importes absolutos y las definiciones contables comparables de ingresos y FCF para FY 2022–FY 2025?
-5. ¿Qué explica la caída de ingresos entre FY 2022 y FY 2025 y el descenso del FCF en FY 2025?
-6. ¿Qué parte de la monetización proviene de pagos, publicidad u otras actividades, y cómo varía por plataforma y región?
-7. ¿Cuál es la posición actual y verificable de caja, deuda y acciones en circulación? ¿Cómo evoluciona la dilución?
-8. ¿Qué información pública permite evaluar la propiedad de insiders, los incentivos, la composición del consejo y las decisiones de asignación de capital?
-9. ¿Qué métricas permiten medir la retención de creadores y la fortaleza de las redes frente a competidores como [[GOOGL]], [[EA]], [[PSO]] y [[ROKU]]?
+1. ¿Qué explica la variación de la utilidad neta y la caída del FCF entre FY 2024 y FY 2025? Obtener estados financieros comparables, conciliación de FCF y detalle de partidas no recurrentes.
+2. ¿Cuáles son el mercado direccionable, la penetración, la retención, la monetización por usuario y los retornos sobre capital por segmento y producto?
+3. ¿Qué proporción de ingresos, margen y FCF corresponde a BIGO, All Other, Bigo Live, imo y otros productos?
+4. ¿Cómo evolucionan los usuarios activos, la retención, los creadores, el ingreso por usuario y los costes de adquisición por plataforma?
+5. ¿Qué mercados geográficos explican ingresos y costos, y qué exposición tiene la compañía a cambios regulatorios locales?
+6. ¿Cómo se explica el cambio de caja neta entre 2025-12-31 y 2026-09-30? ¿Qué parte procede de operaciones, inversión, capital de trabajo u otros movimientos, y cuál es el uso previsto del capital?
+7. ¿Cuál es la serie histórica comparable de acciones diluidas y qué impacto tienen remuneración en acciones, recompras o emisiones?
+8. ¿Qué datos respaldan las métricas de crecimiento de ingresos, margen operativo, ROIC, PER, EV/EBITDA y FCF yield citadas por AOIF, y a qué períodos corresponden?
+9. ¿Qué evidencia permite evaluar el liderazgo, los incentivos, la propiedad de insiders, la independencia del consejo y la disciplina de asignación de capital?
 
-**Estado de la evaluación:** research requerida. La evidencia disponible no basta para validar una tesis de crecimiento compuesto ni para estimar un valor intrínseco defendible.
+**Fuentes citadas en los inputs:** StockAnalysis, financials y statistics (resumen y fechas incluidos en DDD); [StockAnalysis – JOYY statistics](https://stockanalysis.com/stocks/JOYY/statistics/). El análisis DDD está fechado al 2026-12-02. AOIF no aporta referencias específicas para varias métricas y calificaciones; se identifican como datos no verificados cuando corresponde.
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[AMX|América Móvil, S.A.B. de C.V.]], [[EA|Electronic Arts Inc]], [[GOOGL|Alphabet Inc.]], [[PSO|Pearson plc]], [[ROKU|Roku, Inc.]], [[TEO|Telecom Argentina S.A.]], [[VOD|Vodafone Group Public Limited Company]], [[VZ|Verizon Communications Inc.]]
-- **Same Industry**: [[GOOGL|Alphabet Inc.]]
+- **Same Sector**: [[AMX|América Móvil, S.A.B. de C.V.]], [[EA|Electronic Arts Inc]], [[GOOGL|Alphabet Inc.]], [[PSO|Pearson plc]], [[ROKU|Roku, Inc.]], [[SPOT|Spotify Technology S.A.]], [[TEO|Telecom Argentina S.A.]], [[VOD|Vodafone Group Public Limited Company]], [[VZ|Verizon Communications Inc.]]
+- **Same Industry**: [[GOOGL|Alphabet Inc.]], [[SPOT|Spotify Technology S.A.]]
