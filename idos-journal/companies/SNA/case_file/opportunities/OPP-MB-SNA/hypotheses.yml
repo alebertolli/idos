@@ -1,188 +1,187 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento interanual de ingresos TTM al 2027-09-30 es inferior
-      al 3%.
+  - condition: El crecimiento interanual de ventas netas consolidadas de los cuatro
+      trimestres acumulados es inferior al 2%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Los ingresos TTM disminuyen frente al periodo comparable de 2026.
+  - condition: Las ventas netas consolidadas de los cuatro trimestres acumulados disminuyen
+      frente a los cuatro trimestres anteriores.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El crecimiento interanual de ingresos TTM al 2027-09-30 es inferior al 3%.
-  - Los ingresos TTM disminuyen frente al periodo comparable de 2026.
+  - El crecimiento interanual de ventas netas consolidadas de los cuatro trimestres
+    acumulados es inferior al 2%.
+  - Las ventas netas consolidadas de los cuatro trimestres acumulados disminuyen frente
+    a los cuatro trimestres anteriores.
   horizon: medio
   id: H1-OPP-MB-SNA
   opportunity_id: OPP-MB-SNA
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-15'
-    expected: 3.0
+    deadline: '2027-12-02'
+    expected: 2.0
     met: null
-    metric: Crecimiento interanual de ingresos consolidados TTM
-    prediction: Los ingresos consolidados de los últimos doce meses al 2027-09-30
-      serán al menos un 3% superiores a los de los doce meses al 2026-09-30, comparados
-      en dólares nominales y con la misma definición contable.
+    metric: Crecimiento interanual de ventas netas consolidadas acumuladas de cuatro
+      trimestres
+    prediction: La suma de las ventas netas consolidadas de los cuatro trimestres
+      más recientes publicados hasta la fecha objetivo será al menos un 2% superior
+      a la suma de los cuatro trimestres inmediatamente anteriores, comparando cifras
+      reportadas.
     unit: porcentaje mínimo
   priority: important
   probability: 0.5
-  rationale: La exposición a clientes profesionales y a actividades de diagnóstico
-    puede sostener compras recurrentes y reemplazos. Sin embargo, la serie de ingresos
-    disponible está incompleta, por lo que esta hipótesis requiere comprobarse con
-    resultados publicados.
-  review_trigger: Dejar de creerla si los resultados publicados hasta el 2027-09-30
-    muestran ingresos TTM planos o decrecientes frente al periodo comparable, o si
-    la empresa atribuye la debilidad a una reducción persistente de la demanda profesional.
+  rationale: La empresa vende herramientas, equipos, diagnósticos y soluciones de
+    información a usuarios profesionales. La diversificación de productos y segmentos
+    podría amortiguar la debilidad de una categoría concreta; sin embargo, la información
+    disponible no permite validar una tendencia reciente de crecimiento ni estimaciones
+    de consenso.
+  review_trigger: Dejar de creerla si una publicación trimestral muestra ventas netas
+    consolidadas interanuales negativas y la siguiente publicación no vuelve a terreno
+    positivo.
   secondary_hypotheses: []
-  statement: La demanda de herramientas, equipos y soluciones de diagnóstico para
-    usuarios profesionales permitirá que Snap-on mantenga crecimiento positivo de
-    ingresos, aunque la información disponible no permite confirmar todavía una tendencia
-    histórica de tres años.
+  statement: Snap-on mantendrá crecimiento positivo de ventas consolidadas durante
+    los próximos cuatro trimestres, pese al riesgo de desaceleración señalado en la
+    tesis.
   status: ACTIVE
   ticker: SNA
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El FCF TTM reportado al 2027-09-30 es inferior a 1.000 millones de
-      dólares.
+  - condition: El margen bruto TTM es inferior al 50,5% en la fecha objetivo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La empresa informa que la caída del FCF se debe a un deterioro operativo
-      persistente y no principalmente a fluctuaciones temporales del capital circulante.
+  - condition: Dos publicaciones trimestrales consecutivas muestran un margen bruto
+      inferior al 50,5%.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El FCF TTM reportado al 2027-09-30 es inferior a 1.000 millones de dólares.
-  - La empresa informa que la caída del FCF se debe a un deterioro operativo persistente
-    y no principalmente a fluctuaciones temporales del capital circulante.
+  - El margen bruto TTM es inferior al 50,5% en la fecha objetivo.
+  - Dos publicaciones trimestrales consecutivas muestran un margen bruto inferior
+    al 50,5%.
   horizon: medio
   id: H2-OPP-MB-SNA
   opportunity_id: OPP-MB-SNA
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-15'
-    expected: 1000.0
+    deadline: '2027-12-02'
+    expected: 50.5
     met: null
-    metric: Flujo de caja libre TTM
-    prediction: El flujo de caja libre TTM al 2027-09-30 será de al menos 1.000 millones
-      de dólares, calculado de forma consistente con la definición utilizada para
-      el dato TTM disponible.
-    unit: millones de USD, mínimo
+    metric: Margen bruto TTM
+    prediction: El margen bruto TTM publicado para el periodo terminado más cercano
+      al 2027-12-02 será igual o superior al 50,5%.
+    unit: porcentaje mínimo
   priority: critical
   probability: 0.5
-  rationale: El FCF TTM disponible es de 1.074 millones de dólares. Esa cifra respalda
-    la posibilidad de una conversión de caja robusta, pero por sí sola no demuestra
-    que el nivel sea sostenible; deberá validarse con los siguientes resultados y
-    con la evolución del capital circulante y la inversión.
-  review_trigger: Dejar de creerla si cualquier dato TTM publicado antes o el 2027-11-15
-    sitúa el FCF por debajo de 1.000 millones de dólares y la empresa no identifica
-    una causa temporal cuantificada con reversión verificable.
-  secondary_hypotheses: []
-  statement: Snap-on sostendrá una generación de flujo de caja libre anual elevada,
-    respaldada por su capacidad de convertir la actividad operativa en caja.
+  rationale: El margen bruto TTM disponible es del 51,87%, lo que ofrece un punto
+    de referencia observable. La capacidad de sostenerlo dependerá de la mezcla de
+    productos, los precios, los costes de insumos y la eficiencia operativa; el paquete
+    no aporta datos suficientes para determinar la tendencia de esos factores.
+  review_trigger: Dejar de creerla al publicarse un margen bruto TTM inferior al 50,5%;
+    la conclusión se refuerza si el siguiente trimestre permanece por debajo de ese
+    nivel.
+  secondary_hypotheses:
+  - H1-OPP-MB-SNA
+  statement: Snap-on conservará la mayor parte de su margen bruto TTM actual, sin
+    que la posible presión sobre márgenes se traduzca en una caída pronunciada.
   status: ACTIVE
   ticker: SNA
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El margen bruto TTM al 2027-09-30 es inferior al 51,0%.
+  - condition: El FCF TTM es inferior a 900 millones en la fecha objetivo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Dos trimestres consecutivos publicados antes de la fecha objetivo muestran
-      contracción interanual del margen bruto sin evidencia de reversión.
+  - condition: El FCF TTM cae por debajo de 900 millones en dos publicaciones trimestrales
+      consecutivas.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen bruto TTM al 2027-09-30 es inferior al 51,0%.
-  - Dos trimestres consecutivos publicados antes de la fecha objetivo muestran contracción
-    interanual del margen bruto sin evidencia de reversión.
+  - El FCF TTM es inferior a 900 millones en la fecha objetivo.
+  - El FCF TTM cae por debajo de 900 millones en dos publicaciones trimestrales consecutivas.
   horizon: medio
   id: H3-OPP-MB-SNA
   opportunity_id: OPP-MB-SNA
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-15'
-    expected: 51.0
+    deadline: '2027-12-02'
+    expected: 900.0
     met: null
-    metric: Margen bruto TTM
-    prediction: El margen bruto acumulado de los doce meses terminados el 2027-09-30
-      será igual o superior al 51,0%, calculado como beneficio bruto dividido por
-      ingresos.
-    unit: porcentaje mínimo
-  priority: important
+    metric: FCF TTM
+    prediction: El FCF TTM reportado para el periodo terminado más cercano al 2027-12-02
+      será de al menos 900 millones en las mismas unidades del proveedor.
+    unit: millones en las unidades reportadas por el proveedor
+  priority: critical
   probability: 0.5
-  rationale: El margen bruto TTM informado es del 51,87%. La combinación de productos
-    profesionales y soluciones de diagnóstico puede respaldar precios y mezcla de
-    productos, pero la información disponible no permite separar esos efectos de costos,
-    volúmenes o cambios de mezcla.
-  review_trigger: Dejar de creerla si el margen bruto TTM cae por debajo del 51,0%
-    o si la dirección confirma que presiones de costos, precios o mezcla adversa persistirán
-    más allá de los siguientes dos trimestres.
+  rationale: El FCF TTM reportado disponible es de 1.074 millones en las unidades
+    del proveedor. Esa cifra constituye una referencia relevante de generación de
+    caja, pero el paquete no permite validar su composición, conversión respecto al
+    beneficio ni sostenibilidad; por ello, la hipótesis fija un umbral inferior al
+    dato observado.
+  review_trigger: Dejar de creerla cuando una publicación muestre FCF TTM inferior
+    a 900 millones; si la publicación siguiente no recupera el umbral, considerar
+    la hipótesis refutada.
   secondary_hypotheses:
   - H1-OPP-MB-SNA
-  statement: Snap-on conservará un margen bruto cercano o superior al nivel TTM disponible,
-    mostrando que la resiliencia de márgenes no depende exclusivamente de un trimestre
-    favorable.
+  - H2-OPP-MB-SNA
+  statement: Snap-on seguirá generando flujo de caja libre anual elevado, aunque las
+    ventas o los márgenes se moderen.
   status: ACTIVE
   ticker: SNA
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de SNA durante el periodo es igual o inferior
-      a la del S&P 500 más 5 puntos porcentuales.
+  - condition: La rentabilidad total de SNA menos la rentabilidad total de XLI es
+      inferior a 5 puntos porcentuales en la fecha objetivo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: SNA registra rentabilidad total negativa durante el periodo, aunque
-      supere al índice.
+  - condition: La rentabilidad total de SNA es inferior a la de XLI en la fecha objetivo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de SNA durante el periodo es igual o inferior a la del S&P
-    500 más 5 puntos porcentuales.
-  - SNA registra rentabilidad total negativa durante el periodo, aunque supere al
-    índice.
+  - La rentabilidad total de SNA menos la rentabilidad total de XLI es inferior a
+    5 puntos porcentuales en la fecha objetivo.
+  - La rentabilidad total de SNA es inferior a la de XLI en la fecha objetivo.
   horizon: medio
   id: H4-OPP-MB-SNA
   opportunity_id: OPP-MB-SNA
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-19'
+    deadline: '2027-12-02'
     expected: 5.0
     met: null
-    metric: Rentabilidad total de SNA menos rentabilidad total del S&P 500
-    prediction: Entre el cierre del 2026-11-20 y el cierre del 2027-11-19, la rentabilidad
-      total de SNA, incluidos dividendos y ajustada por dividendos, superará la del
-      S&P 500 en al menos 5 puntos porcentuales.
-    unit: puntos porcentuales, mínimo
+    metric: Rentabilidad total de SNA menos rentabilidad total de XLI
+    prediction: Entre el cierre del 2026-12-02 y el cierre del 2027-12-02, la rentabilidad
+      total de SNA, incluidos dividendos, superará la rentabilidad total de XLI en
+      al menos 5 puntos porcentuales.
+    unit: puntos porcentuales mínimos
   priority: informational
   probability: 0.5
-  rationale: El FCF TTM de 1.074 millones de dólares y el margen bruto del 51,87%
-    son evidencia de rentabilidad y caja potencialmente resilientes. La serie incompleta
-    de ingresos y la falta de una valoración de partida verificable impiden afirmar
-    que el mercado esté infravalorando la acción; por ello, la tesis se formula como
-    una predicción relativa de mercado, no como una conclusión de valoración ya demostrada.
-  review_trigger: Abandonar la hipótesis si, antes del 2027-11-19, los resultados
-    publicados muestran que el FCF TTM cae por debajo de 1.000 millones de dólares
-    o el margen bruto TTM cae por debajo del 51,0%; la evaluación definitiva de la
-    predicción se realiza el 2027-11-19.
+  rationale: La generación de FCF TTM de 1.074 millones y el margen bruto TTM del
+    51,87% podrían respaldar la valoración relativa de una compañía industrial especializada
+    si se mantienen. No se dispone de valoración actual, precio objetivo ni consenso,
+    así que la predicción se limita a un resultado bursátil relativo observable y
+    no presupone un múltiplo específico.
+  review_trigger: Dejar de creerla si, en la revisión del 2027-06-02, SNA acumula
+    una rentabilidad total inferior a la de XLI en 10 puntos porcentuales o más desde
+    el 2026-12-02.
   secondary_hypotheses:
   - H2-OPP-MB-SNA
   - H3-OPP-MB-SNA
-  statement: Si la generación de caja y los márgenes se sostienen, la cotización de
-    Snap-on ofrecerá una rentabilidad total superior a la del mercado durante los
-    doce meses siguientes al corte.
+  statement: La rentabilidad total de SNA superará a la del ETF SPDR S&P 500 Industrials
+    (XLI) durante los próximos doce meses.
   status: ACTIVE
   ticker: SNA
   version: 1

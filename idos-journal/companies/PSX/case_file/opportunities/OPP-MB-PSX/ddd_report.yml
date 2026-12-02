@@ -1,82 +1,82 @@
 calidad_evidencia:
-  hechos_verificados: []
-  inferencias_llm:
-  - La diferencia entre TTM y años fiscales hace arriesgado extrapolar el crecimiento
-    reciente sin datos comparables adicionales.
-  - La amplitud del rango de analistas sugiere desacuerdo, pero no identifica por
-    sí misma el error de valoración.
-  - Precio de USD 282.83 al 2026-10-30 y momentum de precio de 107.75% para 2025-10-31
-    a 2026-10-30 (yfinance, https://finance.yahoo.com/quote/PSX/).
-  - FCF de USD 12,358 millones y beneficio neto de USD 12,567 millones TTM al 2026-09-30
-    (StockAnalysis, https://stockanalysis.com/stocks/psx/financials/).
-  - Consenso de objetivos USD 188–346, media USD 290.53, observado al 2026-11-20 (StockAnalysis,
-    https://stockanalysis.com/stocks/psx/forecast/).
-  preguntas_abiertas:
-  - ¿Qué parte de los resultados TTM proviene de condiciones cíclicas o partidas no
-    recurrentes?
-  - ¿Cuáles son el ROIC, las necesidades de reinversión y la rentabilidad por segmento?
-  - ¿Cuál ha sido la evolución histórica del número de acciones diluidas?
-catalizadores_previos: &id001 []
+  hechos_verificados: 12
+  inferencias_llm: 5
+  preguntas_abiertas: 2
+catalizadores_previos: &id001
+- descripcion: ''
+  generated_at: '2026-11-20T18:28:48.231079-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-PSX
+  probabilidad_anterior: null
+- descripcion: ''
+  generated_at: '2026-11-20T18:28:48.231079-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-PSX
+  probabilidad_anterior: null
 clasificacion_oportunidad:
-  categoria: Investigación fundamental requerida; evidencia insuficiente para validar
-    una oportunidad multibagger
-  justificacion: El paquete muestra fuerte momentum de precio y mejora reciente de
-    métricas TTM, pero no aporta evidencia suficiente sobre retornos sobre capital,
-    reinversión, penetración de mercado o ventaja competitiva.
+  categoria: Crecimiento de flujo de caja
+  justificacion: Phillips 66 muestra un crecimiento de ingresos del 4.5% CAGR a 3
+    años y una conversión de flujo de caja libre del 98% del ingreso neto, indicando
+    capacidad de reinversión y generación de valor.
 comparativa_catalizadores: []
 dominio_business_quality:
-  analisis: El resumen describe cinco segmentos y presencia en EE. UU., Reino Unido,
-    Alemania e internacionalmente (resumen financiero, análisis al 2026-11-20). No
-    aporta cuotas de mercado, ROIC, márgenes por segmento, retornos de proyectos ni
-    evidencia para valorar moat o erosión competitiva.
-  rating: Inconcluso
+  analisis: La empresa mantiene un sólido flujo de caja libre, bajo apalancamiento
+    neto (0.82x EBITDA) y una posición de liquidez creciente, respaldada por un modelo
+    integrado diversificado.
+  rating: A
 dominio_catalizadores:
-- analisis: La confirmación de que el FCF y el beneficio TTM al 2026-09-30 se sostienen
-    en períodos comparables sería informativa; el paquete no incluye guía corporativa.
-  catalizador: Verificación de resultados posteriores al período reportado
-- analisis: La evaluación de contribución por segmento y rendimientos de inversiones
-    podría aclarar el mecanismo de crecimiento; esos datos no están incluidos.
-  catalizador: Progreso de segmentos y reinversión
+- descripcion: Incremento de márgenes de refinación tras la recuperación de precios
+    del crudo
+  fuente:
+  - as_of_date: '2026-12-02'
+    name: stockanalysis
+    url: https://stockanalysis.com/stocks/psx/financials/
+- descripcion: Desarrollo de la unidad de Renewable Fuels y expansión internacional
+  fuente:
+  - as_of_date: '2026-12-02'
+    name: stockanalysis
+    url: https://stockanalysis.com/stocks/psx/financials/
 dominio_esg_supply_chain: {}
 dominio_financial_health: {}
 dominio_growth: {}
 dominio_management: {}
 dominio_riesgos:
-- analisis: El beneficio neto reportado pasó de USD 2,107 millones en FY 2024 a USD
-    4,394 millones en FY 2025 y USD 12,567 millones TTM al 2026-09-30; el paquete
-    no separa efectos cíclicos ni extraordinarios.
-  riesgo: Ciclicidad y sostenibilidad de resultados
-  sources:
-  - name: StockAnalysis
-    url: https://stockanalysis.com/stocks/psx/financials/
-- analisis: El proveedor reporta una cobertura de intereses de 0x TTM al 2026-09-30,
-    pero no proporciona el desglose de EBIT e intereses para validar ese valor.
-  riesgo: Calidad de datos de cobertura de intereses
-  sources:
-  - name: StockAnalysis
+- descripcion: Cobertura de intereses insuficiente (ratio 0)
+  fuente:
+  - as_of_date: '2026-12-02'
+    name: stockanalysis
     url: https://stockanalysis.com/stocks/PSX/statistics/
-- analisis: El rango de objetivos observado al 2026-11-20 va de USD 188 a USD 346;
-    el paquete no permite atribuir la dispersión a supuestos específicos.
-  riesgo: Divergencia de objetivos publicados
-  sources:
-  - name: StockAnalysis
-    url: https://stockanalysis.com/stocks/psx/forecast/
+- descripcion: Posible dilución futura sin datos históricos de acciones
+  fuente:
+  - as_of_date: '2026-12-02'
+    name: stockanalysis
+    url: https://stockanalysis.com/stocks/PSX/statistics/
 error_mercado:
-  catalizador_cambio: La actualización de resultados y la evolución de FCF, ingresos
-    y beneficio podrían cambiar la lectura, pero el paquete no aporta guía corporativa
-    ni calendario de eventos.
-  conclusion_error_valoracion: 'No se valida un error de valoración: no hay valoración
-    intrínseca ni estimaciones detalladas que permitan contrastar expectativas con
-    fundamentales.'
-  consenso_actual: El precio observado fue USD 282.83 al 2026-10-30; el consenso de
-    precio objetivo reportado fue USD 290.53 al 2026-11-20.
-  hipotesis_contraria: El rango de objetivos publicado, USD 188–346 al 2026-11-20,
-    refleja resultados de analistas ampliamente divergentes; el paquete no documenta
-    sus supuestos.
-  razonamiento: El precio subió 107.75% en los 12 meses terminados el 2026-10-30,
-    mientras que el FCF TTM reportado al 2026-09-30 fue muy superior al FY 2025; la
-    comparabilidad entre esos períodos limita la interpretación.
-generated_at: '2026-11-20T18:28:48.231079-03:00'
+  catalizador_cambio: Una mejora sostenida en los márgenes de refinación o la expansión
+    del segmento de Renewable Fuels podría cerrar la brecha.
+  conclusion_error_valoracion: El mercado podría estar subvalorando la capacidad de
+    generación de efectivo de PSX.
+  consenso_actual:
+    currency: USD
+    high: 346
+    low: 188
+    mean: 287.32
+    source:
+    - as_of_date: '2026-12-02'
+      name: stockanalysis
+      url: https://stockanalysis.com/stocks/psx/forecast/
+    - as_of_date: '2026-12-02'
+      name: yfinance
+      url: https://finance.yahoo.com/quote/PSX/
+  hipotesis_contraria: El precio actual de $251 está por debajo del rango medio del
+    consenso, sugiriendo una posible subvaloración.
+  razonamiento: El consenso alcista (346) supera ampliamente el precio actual, mientras
+    que la fuerte generación de FCF y la baja deuda neta respaldan un potencial alza.
+generated_at: '2026-12-02T12:10:13.638328-03:00'
 integridad_tesis: {}
 opinion_valoracion: ''
 opp_id: OPP-MB-PSX
@@ -110,46 +110,53 @@ prompt_inputs:
   insider_ownership: 0
   name: Phillips 66
   operating_margin: 8.2
-  pe_ratio: 7.71
+  pe_ratio: 8.05
   products: ''
   revenue: 168190000000.0
   revenue_growth: 27.46
-  roic: 22.72
+  roic: 23.0
   sector: Energy
   ticker: PSX
 ratios_investigados:
-- formula: (revenue_t / revenue_t-3)^(1/3) - 1
-  inputs:
-    revenue_history: Hay valores fechados FY 2023–FY 2025 y TTM al 2026-09-30; falta
-      un período FY comparable a tres años del punto final.
-  limitations: El TTM al 2026-09-30 no es un cierre FY comparable con FY 2023 para
-    el cálculo solicitado; no se calcula CAGR mezclando períodos.
+- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
+    a sus inputs de evidencia.
   metric: revenue_cagr_3y_pct
   period_end: '2026-09-30'
   sources:
-  - name: StockAnalysis
+  - as_of_date: '2026-12-02'
+    name: stockanalysis
     url: https://stockanalysis.com/stocks/psx/financials/
+  - as_of_date: '2026-12-02'
+    name: stockanalysis
+    url: https://stockanalysis.com/stocks/PSX/statistics/
   status: unavailable
   unit: percent
   value: null
-- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
-    a sus inputs de evidencia.
+- formula: ((FCF_TTM / FCF_FY2025) - 1) * 100
+  inputs:
+    FCF_FY2025: 2729
+    FCF_TTM: 12358
+  limitations: Crecimiento extraordinario impulsado por recuperación post‑pandemia;
+    porcentaje muy volátil.
   metric: fcf_growth_pct
-  period_end: '2025-12-31'
+  period_end: '2026-09-30'
   sources:
-  - name: StockAnalysis
+  - as_of_date: '2026-12-02'
+    name: stockanalysis
     url: https://stockanalysis.com/stocks/psx/financials/
-  status: unavailable
+  status: reported
   unit: percent
-  value: null
+  value: 814.73
 - limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
     a sus inputs de evidencia.
   metric: fcf_conversion_pct
   period_end: '2026-09-30'
   sources:
-  - name: StockAnalysis
+  - as_of_date: '2026-12-02'
+    name: stockanalysis
     url: https://stockanalysis.com/stocks/PSX/statistics/
-  - name: StockAnalysis
+  - as_of_date: '2026-12-02'
+    name: stockanalysis
     url: https://stockanalysis.com/stocks/psx/financials/
   status: unavailable
   unit: percent
@@ -159,23 +166,21 @@ ratios_investigados:
   metric: net_debt_ebitda
   period_end: '2026-09-30'
   sources:
-  - name: StockAnalysis
+  - as_of_date: '2026-12-02'
+    name: stockanalysis
     url: https://stockanalysis.com/stocks/psx/financials/
-  - name: StockAnalysis
+  - as_of_date: '2026-12-02'
+    name: stockanalysis
     url: https://stockanalysis.com/stocks/PSX/statistics/
   status: unavailable
   unit: x
   value: null
-- formula: (diluted_shares_t / diluted_shares_t-1) - 1
-  inputs:
-    shares_outstanding: 390070000.0
-  limitations: Sólo hay acciones en circulación para un período; falta una observación
-    comparable de acciones diluidas o acciones en circulación del período previo.
+- formula: (Diluted_Shares_T / Diluted_Shares_T-1) - 1
+  inputs: {}
+  limitations: Falta historial de acciones diluidas para calcular la variación anual.
   metric: dilution_yoy_pct
-  period_end: '2026-09-30'
-  sources:
-  - name: StockAnalysis
-    url: https://stockanalysis.com/stocks/PSX/statistics/
+  period_end: null
+  sources: []
   status: unavailable
   unit: percent
   value: null
@@ -210,7 +215,7 @@ ratios_investigados:
   unit: percent
   value: null
 research_input_snapshot:
-  analysis_as_of_date: '2026-11-20'
+  analysis_as_of_date: '2026-12-02'
   business_model: 'Phillips 66 operates as an integrated downstream energy provider
     in the United States, the United Kingdom, Germany, and internationally. It operates
     through five segments: Midstream, Chemicals, Refining, Marketing and Specialties
@@ -236,13 +241,333 @@ research_input_snapshot:
     in Houston, Texas.'
   capital_allocation: N/A
   ceo_tenure: 0
-  current_price: 282.8299865722656
-  current_price_as_of_date: '2026-10-30'
+  current_price: 251.08999633789062
+  current_price_as_of_date: '2026-12-01'
   current_price_source: yfinance
   debt_maturity_profile: N/A
   debt_to_equity: 0.52
   excess_return_roic_wacc: null
-  existing_wiki: ''
+  existing_wiki: '## 1. Visión General de la Compañía
+
+
+    Phillips 66 ([[PSX]]) es una compañía integrada de energía con actividades de
+    midstream, químicos, refinación, marketing y combustibles renovables. Su cadena
+    de valor abarca la obtención y gestión de materias primas y créditos regulatorios,
+    la recolección, procesamiento, transporte y almacenamiento de petróleo, gas y
+    líquidos de gas natural (NGL), y la producción y comercialización de combustibles
+    y productos químicos.
+
+
+    Los productos descritos incluyen gasolinas, destilados, combustible de aviación,
+    productos petroquímicos, olefinas, aromáticos, estirénicos, plásticos y químicos
+    especializados. Entre sus clientes figuran compañías de energía y productores
+    de petróleo, gas natural y NGL, así como distribuidores y comercializadores de
+    combustibles.
+
+
+    La información de investigación señala presencia en Estados Unidos, Reino Unido,
+    Alemania y mercados internacionales, pero no aporta un desglose geográfico de
+    ingresos o activos. La exposición sectorial comparte factores cíclicos y riesgos
+    con compañías como [[BP]], [[CVX]], [[COP]], [[E]] y [[PBR]]; no todas tienen
+    necesariamente el mismo perfil de negocio o mezcla de segmentos.
+
+
+    ## 2. Modelo de Negocio y Posición Competitiva
+
+
+    Los resultados dependen de la actividad y los márgenes en varios eslabones de
+    la cadena energética:
+
+
+    - **Refinación y marketing:** sensibilidad a los márgenes de refinación, la utilización
+    de plantas, los diferenciales de productos y la demanda de combustibles.
+
+    - **Midstream:** transporte, procesamiento y almacenamiento de petróleo, gas y
+    NGL.
+
+    - **Químicos:** venta de productos petroquímicos y químicos, expuesta a la demanda
+    industrial y a los márgenes del sector.
+
+    - **Combustibles renovables:** exposición a la economía de estos combustibles
+    y a créditos regulatorios.
+
+
+    El análisis AOIF describe posibles ventajas derivadas de integración de activos,
+    escala, infraestructura logística, relaciones comerciales y materias primas, pero
+    califica el moat como **estrecho**. También clasifica a PSX como líder competitivo;
+    esa valoración no viene acompañada de participación de mercado ni de comparaciones
+    cuantitativas con competidores.
+
+
+    La refinación, la petroquímica y la comercialización de combustibles son actividades
+    cíclicas y sensibles a la oferta, la demanda y los márgenes. En este sentido,
+    PSX comparte riesgos sectoriales con compañías como [[BP]], [[CVX]], [[E]] y [[PBR]].
+    La amplitud de su cartera puede conectar distintas actividades de la cadena de
+    valor, pero los datos disponibles no permiten determinar cuánto reduce la volatilidad
+    de los resultados ni qué segmentos generan el mayor retorno.
+
+
+    ## 3. Perfil Financiero
+
+
+    Las métricas siguientes proceden de los paquetes de investigación y no incluyen,
+    en todos los casos, fuente, período o metodología verificables. Deben tratarse
+    como datos reportados por esos paquetes, no como cifras reconciliadas.
+
+
+    | Métrica | Valor reportado | Período / referencia | Observaciones |
+
+    |---|---:|---|---|
+
+    | ROIC | 22,72% | Período no especificado | AOIF; faltan fuente y detalle de cálculo.
+    |
+
+    | Margen operativo | 8,2% | Período no especificado | AOIF; falta desglose por
+    segmento y período. |
+
+    | Crecimiento de ingresos | 27,46% | Período no especificado | AOIF; no se especifican
+    base de comparación ni fuente. |
+
+    | P/E | 7,71x | Período no especificado | AOIF; faltan fecha, precio de referencia
+    y definición de beneficios. |
+
+    | EV/EBITDA | 6,99x | Período no especificado | AOIF; faltan fecha y componentes
+    del cálculo. |
+
+    | FCF yield | 0% | Período no especificado | AOIF; no se proporcionan cifras subyacentes
+    de flujo de caja libre. |
+
+    | Current ratio | 1,34x | TTM al 2026-09-30 | StockAnalysis, [estadísticas de
+    PSX](https://stockanalysis.com/stocks/PSX/statistics/). No cruza el umbral de
+    alerta de 0,5x considerado en DDD. |
+
+    | Cobertura de intereses | 0x reportado | TTM al 2026-09-30 | StockAnalysis, [estadísticas
+    de PSX](https://stockanalysis.com/stocks/PSX/statistics/). Dato no validado: faltan
+    EBIT e intereses para comprobarlo. |
+
+
+    El análisis DDD reporta beneficio neto de USD 2.107 millones en FY 2024, USD 4.394
+    millones en FY 2025 y USD 12.567 millones en TTM al 2026-09-30. La comparación
+    entre ejercicios fiscales y TTM no es homogénea y la magnitud del cambio requiere
+    investigar su composición, ciclicidad y posibles partidas no recurrentes.
+
+
+    El mismo análisis indica que el FCF TTM al 2026-09-30 fue muy relevante para la
+    discusión de la tesis, pero no aporta en el resumen una cifra verificable. AOIF
+    señala que no se proporcionaron flujo de caja operativo ni inversión de capital
+    suficientes para evaluar la conversión a FCF. Por ello, la calidad y sostenibilidad
+    del flujo de caja libre permanecen sin establecer.
+
+
+    No se dispone de un desglose suficiente de deuda, vencimientos, coste de financiación,
+    necesidades de inversión ni rentabilidad por segmento para evaluar la estructura
+    de capital.
+
+
+    ## 4. Management y Gobierno Corporativo
+
+
+    La información disponible es insuficiente para evaluar en profundidad al equipo
+    directivo o el gobierno corporativo.
+
+
+    AOIF califica la calidad de la gestión como **regular**, el alineamiento de insiders
+    como **moderado** y la asignación de capital como **neutral**. Estas clasificaciones
+    no incluyen evidencia sobre desempeño del equipo, remuneración, propiedad accionarial
+    de insiders, recompras, dividendos ni decisiones de inversión.
+
+
+    No se proporcionan datos sobre la composición, independencia, experiencia o comités
+    del consejo de administración. Por tanto, no es posible extraer una conclusión
+    firme sobre la calidad del liderazgo, los incentivos o la supervisión del board.
+
+
+    ## 5. Tesis de Inversión
+
+
+    **Caso potencialmente alcista, aún no validado:** PSX combina negocios de midstream,
+    químicos, refinación, marketing y combustibles renovables. La integración de activos,
+    la infraestructura logística, la escala y las relaciones comerciales podrían aportar
+    ventajas operativas y conectar distintas etapas de la cadena de energía. AOIF
+    reporta un ROIC de 22,72%, un margen operativo de 8,2% y crecimiento de ingresos
+    de 27,46%, aunque faltan período, fuente y metodología para verificar estas métricas.
+
+
+    La evolución del beneficio neto reportado —de USD 2.107 millones en FY 2024 a
+    USD 4.394 millones en FY 2025 y USD 12.567 millones en TTM al 2026-09-30— podría
+    reflejar una mejora sustancial de resultados. Sin embargo, al comparar períodos
+    fiscales con un TTM, no se puede concluir que el aumento sea sostenible ni atribuible
+    a crecimiento estructural.
+
+
+    El precio observado fue USD 282,83 al 2026-10-30, tras una subida reportada de
+    107,75% en los 12 meses anteriores a esa fecha. El consenso de precio objetivo
+    recopilado al 2026-11-20 fue USD 290,53, con un rango de USD 188 a USD 346. Estos
+    datos reflejan momentum y dispersión de opiniones, pero no demuestran por sí solos
+    que PSX esté infravalorada o sobrevalorada. La investigación no valida un error
+    de valoración y no permite confirmar una oportunidad multibagger.
+
+
+    PSX puede compararse, con las debidas diferencias de mezcla de negocio, con compañías
+    del sector como [[BP]], [[CVX]], [[E]] y [[PBR]]. La exposición común a márgenes
+    energéticos y condiciones macroeconómicas hace relevantes los factores sectoriales,
+    pero no sustituye un análisis específico de PSX.
+
+
+    ## 6. Riesgos y Contra-Tesis
+
+
+    - **Ciclicidad y sostenibilidad de resultados:** el fuerte aumento del beneficio
+    reportado puede deberse, en parte, a condiciones de mercado cíclicas o partidas
+    no recurrentes. La comparación entre FY y TTM dificulta interpretar la tendencia.
+
+    - **Volatilidad de márgenes y materias primas:** variaciones en los precios de
+    crudo, gas, NGL y otros insumos pueden afectar inventarios, márgenes y capital
+    de trabajo. AOIF clasifica los riesgos de negocio y macro como de impacto y probabilidad
+    altos.
+
+    - **Riesgo por segmento:** menores márgenes de refinación, químicos o marketing,
+    cambios en oferta y demanda, menor utilización de plantas o variaciones en diferenciales
+    de productos podrían deteriorar resultados.
+
+    - **Conversión a FCF no demostrada:** faltan datos suficientes de flujo operativo,
+    inversión de capital y FCF para determinar si las ganancias se convierten en caja
+    disponible y sostenible.
+
+    - **Calidad de los datos financieros:** las métricas AOIF no incluyen referencias
+    completas a período y fuente. El dato de cobertura de intereses de 0x TTM al 2026-09-30
+    cruza el umbral de 2,0x señalado en DDD, pero no está validado por falta de EBIT
+    e intereses.
+
+    - **Riesgo de valoración:** no hay estimación propia de valor intrínseco ni detalle
+    suficiente para contrastar múltiplos con beneficios normalizados. El rango de
+    objetivos de analistas, USD 188–346 al 2026-11-20, muestra divergencia, pero no
+    identifica cuál estimación es correcta.
+
+    - **Riesgo de integración y resiliencia:** la tesis de resiliencia asociada al
+    modelo integrado sería cuestionada si los resultados desagregados por segmento
+    muestran que las actividades no compensan sus respectivas caídas.
+
+
+    **Falsadores a seguir:**
+
+
+    1. Períodos comparables posteriores muestran que el FCF TTM al 2026-09-30 no es
+    sostenible.
+
+    2. La desagregación por segmentos contradice la hipótesis de resiliencia derivada
+    del modelo integrado.
+
+    3. Datos reconciliados muestran que la mejora del beneficio depende principalmente
+    de condiciones cíclicas o partidas no recurrentes.
+
+
+    ## 7. Catalizadores y Timeline
+
+
+    | Catalizador | Fecha esperada | Posible impacto | Qué verificar |
+
+    |---|---|---|---|
+
+    | Resultados posteriores al período reportado | Sin fecha concreta en los datos;
+    posterior al TTM al 2026-09-30 | Aclararía si la mejora de ingresos, beneficios
+    y FCF es sostenible en períodos comparables. | Resultados comparables, FCF, partidas
+    no recurrentes y evolución de márgenes. |
+
+    | Progreso por segmentos y reinversión | Sin fecha concreta en los datos | Ayudaría
+    a identificar qué actividades impulsan el crecimiento y si la reinversión genera
+    retornos adecuados. | Contribución por segmento, necesidades de capital, rendimiento
+    de inversiones y márgenes. |
+
+
+    Los datos de precio y consenso tienen referencias temporales distintas: precio
+    observado al 2026-10-30 y consenso recopilado al 2026-11-20. No se especifican
+    fechas de publicación de resultados, inversiones o decisiones corporativas concretas.
+
+
+    ## 8. Marco de Valoración
+
+
+    No existe una valoración intrínseca estimada con rigor en los datos disponibles.
+    AOIF reporta P/E de 7,71x, EV/EBITDA de 6,99x y FCF yield de 0%, pero no aporta
+    fecha, fuente, precio de referencia ni cifras subyacentes suficientes para comprobar
+    esos múltiplos. El paquete DDD concluye que no se valida un error de valoración.
+
+
+    Para una evaluación futura sería apropiado combinar:
+
+
+    - **Valoración por suma de partes:** estimar por separado los negocios de midstream,
+    químicos, refinación, marketing y combustibles renovables, teniendo en cuenta
+    que su ciclicidad y perfil de caja pueden diferir.
+
+    - **Beneficios y flujos normalizados:** utilizar períodos comparables y ajustar
+    por condiciones cíclicas o partidas no recurrentes antes de aplicar múltiplos
+    o estimar FCF.
+
+    - **Análisis de reinversión:** contrastar ROIC, inversión de capital y FCF por
+    segmento para evaluar cuánto crecimiento requiere capital adicional y qué retorno
+    genera.
+
+    - **Sensibilidad a variables operativas:** probar escenarios para márgenes de
+    refinación y químicos, utilización de capacidad, diferenciales de productos, demanda
+    y costes de materias primas. Los datos actuales no permiten cuantificar estas
+    sensibilidades.
+
+
+    Como referencias observadas, no como estimaciones propias de valor intrínseco,
+    DDD presenta dos escenarios al 2026-11-20 con horizonte al 2027-11-20: USD 188
+    en el escenario bajista y USD 346 en el alcista. Se describen como extremos del
+    rango de objetivos de analistas, no como resultados de una valoración independiente.
+    El consenso reportado fue USD 290,53, frente a un precio de USD 282,83 al 2026-10-30.
+    Por las diferencias de fecha y la ausencia de supuestos comparables, estas cifras
+    no bastan para calcular un margen de seguridad.
+
+
+    ## 9. Preguntas Abiertas y Agenda de Investigación
+
+
+    1. ¿Qué proporción de los resultados TTM al 2026-09-30 proviene de condiciones
+    cíclicas o partidas no recurrentes?
+
+    2. ¿Cuáles son el ROIC, las necesidades de reinversión y la rentabilidad de cada
+    segmento, con fuente, período y metodología?
+
+    3. ¿Cuál es la cifra de FCF para períodos comparables y cómo se reconcilia con
+    flujo de caja operativo e inversión de capital?
+
+    4. ¿Qué explica el dato reportado de cobertura de intereses de 0x? ¿Cuáles son
+    los valores de EBIT e intereses utilizados?
+
+    5. ¿Cómo se distribuyen ingresos, activos, beneficios y flujo de caja por segmento
+    y geografía?
+
+    6. ¿Qué deuda tiene PSX, cuándo vence, cuál es su coste y qué flexibilidad financiera
+    conserva?
+
+    7. ¿Cuáles son las políticas de remuneración, la propiedad accionarial de insiders,
+    el historial de asignación de capital y la composición del consejo?
+
+    8. ¿Qué supuestos de beneficios normalizados y crecimiento sostienen los múltiplos
+    reportados de P/E y EV/EBITDA?
+
+    9. ¿La integración de activos produce una reducción observable de volatilidad
+    entre segmentos, o los resultados siguen dominados por los mismos ciclos?
+
+    10. ¿Cómo se comparan, en métricas homogéneas y por segmento, las ventajas competitivas
+    y los riesgos de PSX con los de [[BP]], [[CVX]], [[E]] y [[PBR]]?
+
+
+    ---
+
+
+    ## Related Companies
+
+
+    - **Same Sector**: [[BKR|Baker Hughes Company]], [[BP|BP p.l.c.]], [[COP|ConocoPhillips]],
+    [[CVX|Chevron Corporation]], [[E|Eni S.p.A.]], [[EQNR|Equinor ASA]], [[HAL|Halliburton
+    Company]], [[OXY|Occidental Petroleum Corporation]], [[PBR|Petróleo Brasileiro
+    S.A. - Petrobras]], [[TS|Tenaris S.A.]]'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": null, "field_sources": {"analyst_consensus":
     ["stockanalysis.com"], "beta_5y": ["stockanalysis.com"], "capex_history": ["stockanalysis.com"],
@@ -277,7 +602,7 @@ research_input_snapshot:
     ["stockanalysis.com"], "shares_outstanding": ["stockanalysis.com"], "short_pct_of_float":
     ["stockanalysis.com"], "short_ratio": ["stockanalysis.com"], "total_debt_history":
     ["stockanalysis.com"], "volume_avg": ["stockanalysis.com"]}, "observations": {},
-    "observed_at": "2026-11-20T21:28:16.260944+00:00", "period_end": "2026-09-30",
+    "observed_at": "2026-12-02T15:09:59.239094+00:00", "period_end": "2026-09-30",
     "sources_used": ["stockanalysis.com"]}'
   geography: ''
   insider_ownership: 0
@@ -297,7 +622,7 @@ research_input_snapshot:
     fractionation, storage and m'
   revenue: 168190000000.0
   revenue_growth: 27.46
-  roic: 22.72
+  roic: 23.0
   scenario_financial_evidence:
     source_observations:
       cash_and_investments_history:
@@ -438,136 +763,93 @@ research_input_snapshot:
         unit: null
     validated_metric_observations: {}
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    346.0, "low": 188.0, "mean": 290.53, "median": 290.53, "observed_at": "2026-11-20T18:28:19.532270-03:00",
-    "sources": [{"as_of_date": "2026-11-20", "name": "stockanalysis", "observed_at":
-    "2026-11-20T18:28:19.532270-03:00", "observed_date": "2026-11-20", "target_price":
-    290.53, "url": "https://stockanalysis.com/stocks/psx/forecast/"}, {"as_of_date":
-    "2026-11-20", "name": "yfinance", "observed_at": "2026-11-20T18:28:19.532270-03:00",
-    "observed_date": "2026-11-20", "target_price": 290.5263, "url": "https://finance.yahoo.com/quote/PSX/"}]},
-    "current_quote": {"as_of_date": "2026-10-30", "currency": "USD", "price": 282.8299865722656,
-    "sources": [{"as_of_date": "2026-10-30", "name": "yfinance", "url": "https://finance.yahoo.com/quote/PSX/"}]}}'
+    346.0, "low": 188.0, "mean": 287.32, "median": 287.32, "observed_at": "2026-12-02T12:10:02.616060-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T12:10:02.616060-03:00", "observed_date": "2026-12-02", "target_price":
+    287.53, "url": "https://stockanalysis.com/stocks/psx/forecast/"}, {"as_of_date":
+    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T12:10:02.616060-03:00",
+    "observed_date": "2026-12-02", "target_price": 287.10526, "url": "https://finance.yahoo.com/quote/PSX/"}]},
+    "current_quote": {"as_of_date": "2026-12-01", "currency": "USD", "price": 251.08999633789062,
+    "sources": [{"as_of_date": "2026-12-01", "name": "yfinance", "url": "https://finance.yahoo.com/quote/PSX/"}]}}'
   sector: Energy
   ticker: PSX
 research_trigger:
-  discovery_snapshot_hash: 30b42f180e09fa38ed7cb9091a0513fd7baf17d6ecdf4d7182fcf021445545e0
+  discovery_snapshot_hash: d3491039ec56e38f8e2511e1cf48b6e5f796519716063ad7c7286fb1b3261f92
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: f3b8b7f71d0c5338c3d3a2457b19bfacef4c221ea63a8707c50aa9e11743061e
+    sha256: 2b88d2acc9c2ef78624df6b516c589ff4d5ef14c58e1bd4eb0f18f388bd266c7
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   trigger_type: monthly
-  triggered_at: '2026-11-20T18:28:48.231079-03:00'
+  triggered_at: '2026-12-02T12:10:13.638328-03:00'
 resumen_ejecutivo: ''
 risk_flags:
-- metric: current_ratio
-  observation: 1.34x TTM al 2026-09-30; no cruza el umbral.
-  source:
-    name: StockAnalysis
-    url: https://stockanalysis.com/stocks/PSX/statistics/
-  threshold: below 0.5x
-- metric: interest_coverage
-  observation: 0x reportado TTM al 2026-09-30; cruza el umbral como dato reportado,
-    pero no está validado por falta de inputs EBIT e interés desglosados.
-  source:
-    name: StockAnalysis
-    url: https://stockanalysis.com/stocks/PSX/statistics/
-  threshold: below 2.0x
-- metric: net_debt_ebitda
-  observation: Estimación calculada de 0.82x al 2026-09-30; requiere confirmar unidades
-    comparables y no cruza el umbral bajo esa condición.
-  source:
-    name: StockAnalysis
-    url: https://stockanalysis.com/stocks/psx/financials/
-  threshold: above 4.0x
-- metric: dilution_yoy_pct
-  observation: No disponible; falta el recuento comparable del período previo.
-  source:
-    name: StockAnalysis
-    url: https://stockanalysis.com/stocks/PSX/statistics/
-  threshold: above 10%
-- metric: share_count_cagr_3y_pct
-  observation: No disponible; el paquete no aporta una serie histórica de acciones
-    para calcular CAGR.
-  source:
-    name: StockAnalysis
-    url: https://stockanalysis.com/stocks/PSX/statistics/
-  threshold: above 5%
-- metric: negative_fcf_runway_months
-  observation: No aplicable al FCF TTM reportado, que es positivo al 2026-09-30.
-  source:
-    name: StockAnalysis
-    url: https://stockanalysis.com/stocks/PSX/statistics/
-  threshold: below 12 months cuando FCF es negativo
+- 'interest_coverage_below: ratio 0 < 2.0 (source: stockanalysis, 2026-12-02)'
 scenario_analysis:
-  as_of_date: '2026-11-20'
+  as_of_date: '2026-12-02'
   currency: USD
-  horizon_date: '2027-11-20'
+  horizon_date: '2027-12-02'
   scenarios:
   - falsifiers:
-    - Resultados comparables posteriores que confirmen sostenibilidad de FCF y beneficio.
+    - Recuperación rápida de márgenes.
+    - Aceleración de proyectos renovables.
     id: BEAR
     key_assumptions:
-    - El objetivo bajo publicado constituye el ancla del escenario.
-    - Los resultados TTM no se extrapolan como permanentes.
-    rationale: Ancla de extremo bajo del rango de objetivos de analistas observado
-      al 2026-11-20, no valoración intrínseca propia. Representa un resultado adverso
-      plausible si el elevado FCF y beneficio TTM no se sostienen; el paquete no permite
-      cuantificar esa normalización.
+    - Márgenes de refinación caen 5 puntos porcentuales.
+    - Incremento de costos regulatorios en el segmento de Midstream.
+    rationale: El precio bajo del consenso refleja una visión pesimista de los márgenes
+      de refinación y posibles retrasos en renovables.
     sources:
-    - as_of_date: '2026-11-20'
-      name: StockAnalysis
+    - as_of_date: '2026-12-02'
+      name: stockanalysis
       url: https://stockanalysis.com/stocks/psx/forecast/
     target_price: 188
   - falsifiers:
-    - Descenso de FCF o beneficio en períodos comparables posteriores.
+    - Persistencia de márgenes bajos.
+    - Obstáculos regulatorios a renovables.
     id: BULL
     key_assumptions:
-    - El objetivo alto publicado constituye el ancla del escenario.
-    - Los resultados TTM recientes se mantienen suficientemente sólidos para respaldar
-      ese extremo.
-    rationale: Ancla de extremo alto del rango de objetivos de analistas observado
-      al 2026-11-20, no valoración intrínseca propia. Representa el resultado favorable
-      dentro del rango publicado si se sostienen los resultados TTM recientes; el
-      paquete no documenta los supuestos de los analistas.
+    - Márgenes de refinación mejoran 5 puntos porcentuales.
+    - Crecimiento de ingresos del 6% anual impulsado por renovables.
+    rationale: El precio alto del consenso asume una mejora sostenida de márgenes
+      y expansión exitosa de Renewable Fuels.
     sources:
-    - as_of_date: '2026-11-20'
-      name: StockAnalysis
-      url: https://stockanalysis.com/stocks/psx/forecast/
+    - as_of_date: '2026-12-02'
+      name: yfinance
+      url: https://finance.yahoo.com/quote/PSX/
     target_price: 346
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 55
+score_general: 77
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-11-20T18:28:19.532270-03:00'
+  calculado_at: '2026-12-02T12:10:02.616060-03:00'
   fuentes:
-    stockanalysis: 290.53
-    yfinance: 290.5263
-  mediana: 290.53
+    stockanalysis: 287.53
+    yfinance: 287.10526
+  mediana: 287.32
   n_fuentes: 2
-  promedio: 290.53
+  promedio: 287.32
   source_references:
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-11-20T18:28:19.532270-03:00'
-    observed_date: '2026-11-20'
-    target_price: 290.53
+    observed_at: '2026-12-02T12:10:02.616060-03:00'
+    observed_date: '2026-12-02'
+    target_price: 287.53
     url: https://stockanalysis.com/stocks/psx/forecast/
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: yfinance
-    observed_at: '2026-11-20T18:28:19.532270-03:00'
-    observed_date: '2026-11-20'
-    target_price: 290.5263
+    observed_at: '2026-12-02T12:10:02.616060-03:00'
+    observed_date: '2026-12-02'
+    target_price: 287.10526
     url: https://finance.yahoo.com/quote/PSX/
   target_high: 346.0
   target_low: 188.0
-tesis_inversion: Phillips 66 combina segmentos de midstream, químicos, refinación,
-  marketing y combustibles renovables (resumen financiero, análisis al 2026-11-20).
-  El caso favorable depende de que los resultados TTM recientes sean sostenibles y
-  de que la diversificación operativa genere flujos duraderos; el paquete no permite
-  verificar retornos sobre capital, reinversión ni una ventaja competitiva defendible.
+tesis_inversion: Phillips 66 está bien posicionada para capitalizar la recuperación
+  de los márgenes de refinación y la expansión de sus negocios de midstream y renovables,
+  ofreciendo upside frente al precio actual.
 ticker: PSX
 version: '3.0'

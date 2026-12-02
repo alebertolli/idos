@@ -1,0 +1,32 @@
+confidence: LOW
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación requerida; oportunidad de crecimiento no validada'
+- 'Market error: No se valida un error de valoración; los objetivos de analistas son
+  referencias observadas y no una estimación intrínseca propia.'
+- 'Thesis: SABESP presta servicios de agua y saneamiento en el estado de São Paulo,
+  según el resumen financiero. La tesis de crecimiento dependería de expansión o mejora
+  de esos servicios y de que la reinversión'
+generated_at: '2026-12-02T12:21:57.872594-03:00'
+id: ass-dd9b6a94
+recommendation: REVIEW
+risks:
+- observacion: StockAnalysis reporta FCF TTM negativo de -1.890 millones al 2026-09-30;
+    la unidad y comparabilidad con los demás campos reportados no quedan suficientemente
+    establecidas para derivar ratios.
+  riesgo: Generación de caja
+- observacion: La cobertura de intereses reportada es 0 al 2026-09-30 y la deuda total
+    reportada asciende a 46.437 millones; faltan definiciones e inputs compatibles
+    para validar la carga financiera.
+  riesgo: Deuda y cobertura
+- observacion: El paquete no aporta datos sobre regulación, tarifas, competencia,
+    calidad del servicio ni concesiones; su impacto y la resiliencia de la ventaja
+    competitiva quedan abiertos.
+  riesgo: Erosión competitiva y regulación
+- observacion: No se aportan historial de acciones, política de dividendos, retornos
+    de proyectos ni detalle de inversiones; no puede evaluarse la calidad de asignación
+    de capital.
+  riesgo: Asignación de capital y dilución
+score: 36
+status: COMPLETED
+version: '3.0'

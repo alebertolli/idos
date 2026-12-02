@@ -1,142 +1,149 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento orgánico de ingresos de FY 2027 es inferior al 5% frente
-      a FY 2026.
+  - condition: Las ventas orgánicas del ejercicio 2027 crecen menos del 5% frente
+      al ejercicio 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Los resultados publicados atribuyen el crecimiento reportado principalmente
-      a divisas o adquisiciones y muestran crecimiento orgánico inferior al umbral.
+  - condition: Las ventas orgánicas del ejercicio 2027 son inferiores a las del ejercicio
+      2026.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El crecimiento orgánico de ingresos de FY 2027 es inferior al 5% frente a FY 2026.
-  - Los resultados publicados atribuyen el crecimiento reportado principalmente a
-    divisas o adquisiciones y muestran crecimiento orgánico inferior al umbral.
+  - Las ventas orgánicas del ejercicio 2027 crecen menos del 5% frente al ejercicio
+    2026.
+  - Las ventas orgánicas del ejercicio 2027 son inferiores a las del ejercicio 2026.
   horizon: medio
   id: H1-OPP-MB-RTX
   opportunity_id: OPP-MB-RTX
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-02-15'
+    deadline: '2028-03-31'
     expected: 5.0
     met: null
-    metric: Crecimiento orgánico de ingresos de FY 2027 frente a FY 2026
-    prediction: Los ingresos orgánicos de FY 2027 crecerán al menos un 5% frente a
-      FY 2026, excluyendo efectos de divisas y cambios de perímetro, según los resultados
-      anuales publicados a más tardar el 2028-02-15.
+    metric: Crecimiento interanual de ventas orgánicas en el ejercicio 2027
+    prediction: En los resultados del ejercicio 2027, publicados a más tardar el 2028-03-31,
+      las ventas orgánicas de RTX habrán crecido al menos un 5% frente al ejercicio
+      2026, según la métrica comparable divulgada por la compañía.
     unit: porcentaje mínimo
   priority: important
   probability: 0.5
-  rationale: Los ingresos crecieron entre FY 2022 y FY 2025, según el contexto disponible.
-    La exposición de RTX a aeroespacial y defensa ofrece una base para que la actividad
-    continúe expandiéndose, aunque el paquete no permite confirmar la magnitud ni
-    la composición de ese crecimiento.
-  review_trigger: Dejar de creerla si RTX reduce su previsión de crecimiento orgánico
-    de FY 2027 por debajo del 5% o si los resultados anuales de FY 2027 muestran un
-    crecimiento inferior al umbral.
+  rationale: La compañía combina Collins Aerospace, Pratt & Whitney y Raytheon, con
+    exposición tanto a la actividad aeroespacial comercial como a defensa. El contexto
+    disponible informa crecimiento de ingresos en períodos reportados, pero no demuestra
+    que vaya a persistir; esta hipótesis pone a prueba esa continuidad sin asumir
+    una ventaja competitiva duradera.
+  review_trigger: Dejar de creerla si la publicación de resultados del ejercicio 2027
+    muestra crecimiento orgánico inferior al 5% frente al ejercicio 2026; si los resultados
+    no se publican antes del 2028-03-31, reevaluar con la primera publicación anual
+    disponible.
   secondary_hypotheses: []
-  statement: El crecimiento de los ingresos de RTX continuará durante el ejercicio
-    fiscal 2027, impulsado por la demanda de servicios aeroespaciales y de defensa.
+  statement: RTX aumentará sus ventas orgánicas en el ejercicio 2027, impulsada por
+    la demanda de servicios aeroespaciales comerciales y por la actividad de defensa.
   status: ACTIVE
   ticker: RTX
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El margen de flujo de caja libre de FY 2027 es inferior al 7,5%.
+  - condition: El FCF del ejercicio 2027 crece menos del 5% frente al ejercicio 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: RTX no publica una conciliación que permita calcular el flujo de caja
-      libre de forma consistente con FY 2026.
+  - condition: El FCF del ejercicio 2027 es inferior al del ejercicio 2026.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La compañía no proporciona cifras comparables y no puede calcularse
+      el cambio con información pública.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen de flujo de caja libre de FY 2027 es inferior al 7,5%.
-  - RTX no publica una conciliación que permita calcular el flujo de caja libre de
-    forma consistente con FY 2026.
+  - El FCF del ejercicio 2027 crece menos del 5% frente al ejercicio 2026.
+  - El FCF del ejercicio 2027 es inferior al del ejercicio 2026.
+  - La compañía no proporciona cifras comparables y no puede calcularse el cambio
+    con información pública.
   horizon: medio
   id: H2-OPP-MB-RTX
   opportunity_id: OPP-MB-RTX
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-02-15'
-    expected: 7.5
+    deadline: '2028-03-31'
+    expected: 5.0
     met: null
-    metric: Margen de flujo de caja libre de FY 2027
-    prediction: El margen de flujo de caja libre de FY 2027 —flujo de caja libre dividido
-      por ingresos reportados— será de al menos el 7,5%, calculado con la definición
-      de flujo de caja libre utilizada por RTX en sus informes anuales, a más tardar
-      el 2028-02-15.
-    unit: porcentaje mínimo de los ingresos
+    metric: Crecimiento interanual del FCF
+    prediction: El FCF del ejercicio 2027 será al menos un 5% superior al FCF del
+      ejercicio 2026, medido con la definición de FCF que RTX presente de forma comparable
+      en sus resultados anuales, publicados a más tardar el 2028-03-31.
+    unit: porcentaje mínimo
   priority: critical
   probability: 0.5
-  rationale: El contexto indica que el flujo de caja libre de los últimos doce meses
-    es positivo. Sin datos sobre conversión de beneficios, capital circulante o inversión
-    incremental, la hipótesis comprobable es que la generación de caja se mantenga
-    en un nivel mínimo frente a los ingresos.
-  review_trigger: Dejar de creerla si una actualización de previsiones sitúa el margen
-    esperado de FY 2027 por debajo del 7,5%, o si el informe anual de FY 2027 confirma
-    un resultado inferior.
+  rationale: El contexto disponible señala FCF positivo y crecimiento en períodos
+    reportados, pero no permite concluir que la tendencia sea sostenible. La hipótesis
+    es que el crecimiento de la actividad se traduzca en una mejora de caja, sin dar
+    por probada la conversión de beneficios en efectivo ni los retornos incrementales
+    sobre capital.
+  review_trigger: Dejar de creerla cuando la publicación anual de RTX para 2027 muestre
+    un aumento del FCF inferior al 5% frente a 2026; si no hay cifras comparables
+    al 2028-03-31, suspender la hipótesis hasta contar con una conciliación verificable.
   secondary_hypotheses:
   - H1-OPP-MB-RTX
-  statement: RTX mantendrá una generación de flujo de caja libre suficiente para respaldar
-    sus necesidades de inversión y sus compromisos financieros durante FY 2027.
+  statement: RTX incrementará su flujo de caja libre (FCF) en el ejercicio 2027 respecto
+    al ejercicio 2026.
   status: ACTIVE
   ticker: RTX
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de RTX menos la rentabilidad total del S&P 500
-      es inferior a 5 puntos porcentuales en el periodo definido.
+  - condition: El exceso de rentabilidad total de RTX frente al S&P 500 es inferior
+      a 5 puntos porcentuales en el período definido.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La acción de RTX obtiene una rentabilidad total inferior a la del S&P
-      500 durante el periodo.
+  - condition: La rentabilidad total de RTX es igual o inferior a la del S&P 500 en
+      el período definido.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de RTX menos la rentabilidad total del S&P 500 es inferior
-    a 5 puntos porcentuales en el periodo definido.
-  - La acción de RTX obtiene una rentabilidad total inferior a la del S&P 500 durante
-    el periodo.
+  - El exceso de rentabilidad total de RTX frente al S&P 500 es inferior a 5 puntos
+    porcentuales en el período definido.
+  - La rentabilidad total de RTX es igual o inferior a la del S&P 500 en el período
+    definido.
   horizon: medio
   id: H3-OPP-MB-RTX
   opportunity_id: OPP-MB-RTX
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-20'
+    deadline: '2028-12-02'
     expected: 5.0
     met: null
-    metric: Rentabilidad total relativa de RTX frente al S&P 500
-    prediction: Entre el cierre del 2026-11-20 y el cierre del 2027-11-20, la rentabilidad
-      total de RTX, incluidos dividendos reinvertidos, superará la rentabilidad total
-      del S&P 500 en al menos 5 puntos porcentuales.
-    unit: puntos porcentuales de exceso mínimo
+    metric: Exceso de rentabilidad total de RTX frente al S&P 500
+    prediction: Entre el cierre del 2026-12-02 y el cierre del 2028-12-02, la rentabilidad
+      total de RTX, incluidos dividendos reinvertidos, superará en al menos 5 puntos
+      porcentuales la rentabilidad total del S&P 500 en el mismo intervalo.
+    unit: puntos porcentuales mínimo
   priority: informational
   probability: 0.5
-  rationale: El crecimiento de ingresos entre FY 2022 y FY 2025 y el flujo de caja
-    libre TTM positivo son señales compatibles con continuidad operativa y generación
-    de caja. Sin embargo, no se dispone aquí de una valoración actual, de retornos
-    sobre capital ni de una estimación cuantificada de riesgos; por ello, la ventaja
-    de mercado es una hipótesis que debe probarse frente a un índice amplio, no una
-    conclusión sobre infravaloración.
-  review_trigger: Abandonar la hipótesis al cierre del 2027-11-20 si la rentabilidad
-    relativa acumulada es inferior a 5 puntos porcentuales; reevaluarla antes si RTX
-    anuncia una reducción material de previsiones de ingresos o flujo de caja libre.
+  rationale: RTX reúne exposición a aeroespacial comercial y defensa y ha registrado
+    ingresos y FCF positivos en los períodos descritos en el contexto. Sin embargo,
+    no hay datos suficientes para afirmar que la acción esté infravalorada o que el
+    precio incorpore expectativas demasiado bajas; por ello, esta hipótesis evalúa
+    una diferencia futura de rentabilidad, no presupone una valoración atractiva.
+  review_trigger: Dejar de creerla el 2028-12-02 si el exceso de rentabilidad total,
+    con dividendos reinvertidos, es inferior a 5 puntos porcentuales; antes de esa
+    fecha no considerar la hipótesis confirmada solo por una evolución temporal favorable.
   secondary_hypotheses:
   - H1-OPP-MB-RTX
   - H2-OPP-MB-RTX
-  statement: La acción de RTX obtendrá una rentabilidad total superior a la del S&P
-    500 durante los doce meses posteriores a la fecha de corte.
+  statement: Desde la fecha de corte hasta el 2028-12-02, la acción de RTX obtendrá
+    una rentabilidad total superior a la del S&P 500, compatible con que el mercado
+    reconozca mejor sus perspectivas de negocio y generación de caja.
   status: ACTIVE
   ticker: RTX
   version: 1

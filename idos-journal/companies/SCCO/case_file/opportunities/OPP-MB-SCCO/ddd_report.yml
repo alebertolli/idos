@@ -1,82 +1,107 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - El crecimiento reciente podría reflejar condiciones cíclicas y no necesariamente
-    capacidad estructural; el paquete no permite descomponer sus causas.
-  - Los objetivos de analistas se usan solo como anclas observadas de escenarios y
-    no como valor intrínseco.
-  - Ingresos TTM reportados de 17,107 millones y margen bruto TTM de 65.84%, con período
-    terminado el 2026-09-30; StockAnalysis, https://stockanalysis.com/stocks/scco/financials/.
-  - FCF TTM reportado de 5,599 millones y utilidad neta TTM de 6,357 millones, período
-    terminado el 2026-09-30; StockAnalysis, https://stockanalysis.com/stocks/scco/financials/.
-  - Momentum de precio a 12 meses de 45.8711% y drawdown de 14.9772%, período 2025-10-27/2026-10-26;
-    Yahoo Finance, https://finance.yahoo.com/quote/SCCO/history/.
-  - Consenso objetivo de USD 143.48–272.12 y media USD 177.77, observado el 2026-11-20;
-    StockAnalysis, https://stockanalysis.com/stocks/scco/forecast/.
+  - La amplitud del rango de objetivos y la diferencia frente al precio observado
+    no bastan para demostrar error de valoración.
+  - La mejora financiera reciente podría ser cíclica o transitoria; el paquete no
+    permite determinar su sostenibilidad.
+  - Precio de USD 186.795 al 2026-10-26 y momentum de precio a 12 meses de 45.8711%
+    para 2025-10-27/2026-10-26; fuente y período consignados en el intake.
+  - Ingresos TTM de USD 17,107 millones, FCF de USD 5,599 millones y margen bruto
+    de 65.84%, período terminado 2026-09-30.
+  - El consenso de analistas al 2026-12-02 registra rango USD 143.48–272.12 y media
+    USD 175.77.
   preguntas_abiertas:
-  - ¿Qué parte del crecimiento de ingresos y márgenes proviene de precios, volúmenes,
-    mezcla o costes?
-  - ¿Qué proyectos, capex y retornos incrementales respaldan el crecimiento futuro?
-  - ¿Cuál es el historial verificable de asignación de capital y desempeño de management?
-  - ¿Qué datos de mercado permiten medir mercado direccionable, penetración y barreras
-    competitivas?
-catalizadores_previos: &id001 []
+  - ¿Qué producción, reservas, costos, capex y proyectos sustentan el crecimiento
+    futuro?
+  - ¿Cómo se comparan los retornos sobre capital y costos de SCCO con sus competidores?
+  - ¿Cuál es el historial comparable de acciones diluidas y la política de asignación
+    de capital?
+catalizadores_previos: &id001
+- descripcion: ''
+  generated_at: '2026-11-20T19:05:53.851509-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-SCCO
+  probabilidad_anterior: null
+- descripcion: ''
+  generated_at: '2026-11-20T19:05:53.851509-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-SCCO
+  probabilidad_anterior: null
+- descripcion: ''
+  generated_at: '2026-11-20T19:05:53.851509-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-SCCO
+  probabilidad_anterior: null
 clasificacion_oportunidad:
-  categoria: Empresa minera cíclica; investigación fundamental requerida
-  justificacion: El paquete muestra crecimiento reciente de ingresos y flujo de caja
-    libre, pero no aporta datos operativos suficientes para separar crecimiento estructural
-    de efectos de precios de materias primas.
+  categoria: Investigación requerida; exposición cíclica a cobre
+  justificacion: El paquete identifica SCCO como oportunidad de investigación con
+    perfil multibaggers y score de descubrimiento 71.04; la evidencia disponible no
+    valida por sí sola una tesis de multibagger.
 comparativa_catalizadores: []
 dominio_business_quality:
-  analisis: El margen bruto TTM reportado es 65.84% y el FCF TTM, 5,599 millones en
-    unidades monetarias reportadas por la fuente, al 2026-09-30. Sin datos de coste
-    unitario, reservas, capex, retorno sobre capital y ventajas competitivas, no se
-    puede juzgar la durabilidad de esos resultados ni la erosión competitiva.
-  rating: Evidencia parcial; calidad no concluyente
+  analisis: El negocio cubre varias etapas de la cadena del cobre y los datos TTM
+    muestran margen bruto de 65.84% y FCF positivo al 2026-09-30. Sin información
+    sobre costos, reservas, producción, reinversión, ROIC o ventaja frente a competidores,
+    no es posible concluir calidad o durabilidad del moat.
+  rating: Evidencia incompleta
 dominio_catalizadores:
-- analisis: Los siguientes datos comparables de ingresos, margen bruto y flujo de
-    caja permitirían evaluar si la mejora TTM continúa; no se incluyen fechas de publicación
-    futuras.
-  catalizador: Evolución de resultados y márgenes
-- analisis: Datos verificables de volúmenes, costes, capex y calendario de proyectos
-    ayudarían a validar capacidad y reinversión; no están disponibles en el paquete.
-  catalizador: Actualizaciones de producción y proyectos
-- analisis: Los saldos reportados a septiembre de 2026 muestran una mejora frente
-    a ejercicios anteriores; su continuidad puede comprobarse en reportes posteriores.
-  catalizador: Variación de liquidez y deuda
+- catalizador: Sostener la mejora reciente de ingresos, margen bruto y FCF.
+  evidencia: Ingresos TTM USD 17,107 millones, margen bruto TTM 65.84% y FCF TTM USD
+    5,599 millones, todos al 2026-09-30.
+  fuente: https://stockanalysis.com/stocks/scco/financials/
+- catalizador: Conversión de resultados en liquidez y manejo de deuda.
+  evidencia: Efectivo e inversiones USD 8,063 millones y deuda total USD 8,598 millones
+    al 2026-09-30; son observaciones, no una guía futura.
+  fuente: https://stockanalysis.com/stocks/scco/financials/
+- catalizador: Actualización de expectativas del mercado.
+  evidencia: El paquete registra objetivos de analistas entre USD 143.48 y USD 272.12
+    al 2026-12-02.
+  fuente: Stock Analysis, consenso de analistas, 2026-12-02.
 dominio_esg_supply_chain: {}
 dominio_financial_health: {}
 dominio_growth: {}
 dominio_management: {}
 dominio_riesgos:
-- analisis: La evidencia financiera no separa cambios de precios, volúmenes y costes;
-    no puede atribuirse el crecimiento reciente a factores persistentes.
-  riesgo: Ciclicidad y sensibilidad a precios de metales
-- analisis: No se proporcionan capex, cronograma de proyectos, producción ni retornos
-    incrementales sobre capital.
-  riesgo: Ejecución y reinversión
-- analisis: La deuda total y el efectivo/inversiones reportados permiten observar
-    saldos, pero la cobertura de intereses reportada como cero requiere verificación.
-  riesgo: Apalancamiento y coste financiero
-- analisis: El paquete no documenta historial de adquisiciones, dividendos, recompra,
-    remuneración ni decisiones de management.
-  riesgo: Evidencia limitada sobre gobierno y asignación de capital
+- evidencia: El modelo de negocio descrito comprende minería y procesamiento de cobre
+    y otros minerales; falta evidencia para cuantificar la sensibilidad.
+  fuente: Resumen financiero de contexto; modelo de negocio, sin período informado.
+  riesgo: 'Exposición cíclica: el paquete no incluye precios del cobre ni sensibilidad
+    de resultados a commodities.'
+- evidencia: Sólo consta shares_outstanding para el período TTM terminado 2026-09-30.
+  fuente: Stock Analysis, estadísticas financieras, período terminado 2026-09-30.
+  riesgo: No se puede validar dilución ni tendencia de acciones con una observación
+    aislada de acciones en circulación.
+- evidencia: Los campos de geografía detallada, productos y ventaja competitiva están
+    vacíos o incompletos.
+  fuente: Resumen financiero de contexto; análisis al 2026-12-02.
+  riesgo: El paquete no detalla permisos, riesgos de ejecución, costos por unidad,
+    reservas ni concentración de activos.
+- evidencia: No hay observaciones reconciliadas ni conflictos reportados, pero tampoco
+    evidencia primaria en el paquete.
+  fuente: Stock Analysis, financials y estadísticas, período terminado 2026-09-30.
+  riesgo: Las métricas financieras proceden de una fuente agregadora y el paquete
+    no incluye estados auditados ni reconciliación.
 error_mercado:
-  catalizador_cambio: Actualizaciones de resultados, producción, costes y proyectos
-    podrían aportar evidencia para revisar la sostenibilidad del crecimiento; el paquete
-    no documenta hitos concretos.
-  conclusion_error_valoracion: 'No es posible establecer un error de valoración: el
-    consenso es una referencia observada, no una valoración intrínseca, y faltan datos
-    operativos y un método de valoración defendible.'
-  consenso_actual: El consenso de precio objetivo reportado el 2026-11-20 es USD 177.77;
-    su rango es USD 143.48–272.12. La cotización del 2026-10-26 fue USD 186.795.
-  hipotesis_contraria: El negocio podría sostener una generación de caja superior
-    a la histórica reciente, o sufrir una reversión de márgenes; la evidencia disponible
-    no cuantifica sensibilidad a precios de metales ni volúmenes.
-  razonamiento: La cotización observada excede el objetivo medio reportado, pero las
-    fechas difieren y el rango de objetivos es amplio. Esa comparación por sí sola
-    no demuestra infravaloración ni sobrevaloración.
-generated_at: '2026-11-20T19:05:53.851509-03:00'
+  catalizador_cambio: Una actualización verificable de producción, proyectos, costos
+    o resultados podría cambiar la evaluación; el paquete no identifica hitos fechados.
+  conclusion_error_valoracion: 'No se valida un error de valoración: los objetivos
+    de analistas son referencias observadas y no una valoración intrínseca.'
+  consenso_actual: El precio objetivo medio y mediano de analistas es USD 175.77 al
+    2026-12-02; el precio observado es USD 186.795 al 2026-10-26.
+  hipotesis_contraria: La mejora reportada en ingresos, margen bruto y flujo de caja
+    libre podría no ser sostenible; el paquete no aporta previsiones operativas ni
+    supuestos de precio del cobre.
+  razonamiento: El precio observado supera el consenso medio, mientras que el rango
+    de objetivos es amplio. No hay evidencia en el paquete para atribuir esa diferencia
+    a expectativas concretas o a una tesis de valoración defendible.
+generated_at: '2026-12-02T12:24:24.125978-03:00'
 integridad_tesis: {}
 opinion_valoracion: ''
 opp_id: OPP-MB-SCCO
@@ -107,11 +132,11 @@ prompt_inputs:
   insider_ownership: 0
   name: Southern Copper Corporation
   operating_margin: 58.63
-  pe_ratio: 18.1
+  pe_ratio: 20.15
   products: ''
   revenue: 17110000000.0
   revenue_growth: 38.69
-  roic: 45.71
+  roic: 46.67
   sector: Basic Materials
   ticker: SCCO
 ratios_investigados:
@@ -120,49 +145,39 @@ ratios_investigados:
   metric: revenue_cagr_3y_pct
   period_end: '2025-12-31'
   sources:
-  - name: stockanalysis.com
+  - name: Stock Analysis
     url: https://stockanalysis.com/stocks/scco/financials/
   status: unavailable
   unit: percent
   value: null
-- formula: Crecimiento de FCF TTM reportado por la fuente
-  inputs:
-    fcf_growth_history:
-      TTM: 60.86
-  limitations: Valor de crecimiento reportado por la fuente; no se reconstruyó desde
-    períodos comparables.
+- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
+    a sus inputs de evidencia.
   metric: fcf_growth_pct
-  period_end: '2026-09-30'
+  period_end: '2025-12-31'
   sources:
-  - name: stockanalysis.com
+  - name: Stock Analysis
     url: https://stockanalysis.com/stocks/scco/financials/
-  status: reported
+  status: unavailable
   unit: percent
-  value: 60.86
+  value: null
 - limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
     a sus inputs de evidencia.
   metric: fcf_conversion_pct
   period_end: '2026-09-30'
   sources:
-  - name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/SCCO/statistics/
-  - name: stockanalysis.com
+  - name: Stock Analysis
     url: https://stockanalysis.com/stocks/scco/financials/
   status: unavailable
   unit: percent
   value: null
-- formula: (total_debt - cash_and_equivalents) / EBITDA
-  inputs:
-    cash_and_investments_history:
-      Current: 8063.0
-    total_debt_history:
-      Current: 8598.0
-  limitations: El EBITDA no figura entre los campos de entrada permitidos para este
-    ratio; no se calcula el múltiplo aunque exista un dato EBITDA en otra observación.
+- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
+    a sus inputs de evidencia.
   metric: net_debt_ebitda
   period_end: '2026-09-30'
   sources:
-  - name: stockanalysis.com
+  - name: Stock Analysis
+    url: https://stockanalysis.com/stocks/SCCO/statistics/
+  - name: Stock Analysis
     url: https://stockanalysis.com/stocks/scco/financials/
   status: unavailable
   unit: x
@@ -170,12 +185,12 @@ ratios_investigados:
 - formula: (diluted_shares_t / diluted_shares_t-1) - 1
   inputs:
     shares_outstanding: 853290000.0
-  limitations: Falta una observación comparable de acciones diluidas o en circulación
-    del período anterior; un único saldo no permite calcular dilución interanual.
+  limitations: Falta una observación comparable del número de acciones para el período
+    anterior; no se puede calcular dilución interanual.
   metric: dilution_yoy_pct
   period_end: '2026-09-30'
   sources:
-  - name: stockanalysis.com
+  - name: Stock Analysis
     url: https://stockanalysis.com/stocks/SCCO/statistics/
   status: unavailable
   unit: percent
@@ -211,7 +226,7 @@ ratios_investigados:
   unit: percent
   value: null
 research_input_snapshot:
-  analysis_as_of_date: '2026-11-20'
+  analysis_as_of_date: '2026-12-02'
   business_model: Southern Copper Corporation engages in mining, exploring, smelting,
     and refining copper and other minerals in Mexico, the United States, Peru, Brazil,
     Chile, and Other American countries. The company is involved in the mining, milling,
@@ -240,7 +255,333 @@ research_input_snapshot:
   debt_maturity_profile: N/A
   debt_to_equity: 0.63
   excess_return_roic_wacc: null
-  existing_wiki: ''
+  existing_wiki: '## 1. Visión General de la Compañía
+
+
+    Southern Copper Corporation (SCCO) es una empresa minera integrada que explora,
+    extrae y procesa cobre y otros metales. Su cadena de valor comprende exploración
+    y concesiones, minería a cielo abierto y subterránea, molienda y flotación, producción
+    de concentrados y actividades de fundición y refinación.
+
+
+    Los productos mencionados en la investigación incluyen cobre en concentrados,
+    cobre blister y ánodos. Entre los clientes potenciales figuran fundiciones y refinerías,
+    así como fabricantes y transformadores de cobre. La información disponible no
+    detalla las operaciones por país, activos, capacidad, producción ni distribución
+    geográfica; por tanto, no permite describir con precisión la exposición geográfica
+    de la compañía.
+
+
+    SCCO pertenece al sector minero y está expuesta a los ciclos de precios de los
+    metales y de la demanda industrial. Comparables del sector incluidos en la base
+    de conocimiento: [[BHP]], [[FCX]], [[AEM]], [[NEM]], [[CDE]] y [[HL]].
+
+
+    ## 2. Modelo de Negocio y Posición Competitiva
+
+
+    **Drivers de ingresos identificados:**
+
+
+    - Precio del cobre y de los metales secundarios.
+
+    - Volumen producido y vendido.
+
+    - Mezcla de productos y, potencialmente, costes de producción; la información
+    disponible no cuantifica por separado sus efectos.
+
+
+    La integración desde la extracción hasta la fundición y refinación puede ofrecer
+    ventajas operativas y de comercialización. También se identifican como ventajas
+    potenciales los activos mineros de larga vida, las concesiones, la escala y el
+    acceso a yacimientos. Sin datos específicos de activos, costes, reservas o resultados
+    operativos, estas ventajas no pueden verificarse ni cuantificarse.
+
+
+    La clasificación disponible sitúa a SCCO como líder competitivo, pero asigna a
+    su moat una amplitud **estrecha**. La industria es intensiva en capital y está
+    regulada; la oferta de largo plazo depende de exploración, permisos y desarrollo
+    de proyectos. La posición competitiva y la solidez del moat requieren más evidencia
+    sobre costes relativos, reservas, producción, calidad del mineral y retornos de
+    inversión.
+
+
+    ## 3. Perfil Financiero
+
+
+    Las métricas de AOIF se proporcionaron sin fecha, fuente ni metodología verificables.
+    Deben tratarse como valores reportados, no como cifras financieras confirmadas
+    o directamente comparables. Las métricas de DDD se refieren al TTM terminado el
+    30 de septiembre de 2026, salvo indicación distinta.
+
+
+    | Métrica | Valor reportado | Período / fecha | Calidad y limitaciones |
+
+    |---|---:|---|---|
+
+    | Margen bruto | 65,84% | TTM; fecha de referencia reportada en el análisis financiero
+    | Reportado por DDD; no se incluye aquí una fuente primaria ni desglose por precio,
+    volumen o costes. |
+
+    | Flujo de caja libre (FCF) | 5.599 millones, en unidades monetarias reportadas
+    por la fuente | TTM; fecha de referencia reportada en el análisis financiero |
+    Unidad monetaria según la fuente; no se proporciona conciliación ni desglose.
+    |
+
+    | Crecimiento del FCF | 60,86% | Reportado al 30-09-2026 | Valor reportado por
+    la fuente; no reconstruido con períodos comparables. |
+
+    | Current ratio | 4,31x | 30-09-2026 | StockAnalysis; no cruza el umbral de alerta
+    de 0,5x. [Fuente](https://stockanalysis.com/stocks/SCCO/statistics/) |
+
+    | Dilución interanual | No disponible | — | Falta un saldo comparable del período
+    anterior. [Fuente consultada](https://stockanalysis.com/stocks/SCCO/statistics/)
+    |
+
+    | Crecimiento de ingresos | 38,69% | Período no especificado | Valor AOIF sin
+    fecha ni fuente verificables; no se debe interpretar como crecimiento estructural.
+    |
+
+    | Margen operativo | 58,63% | Período no especificado | Valor AOIF sin fecha ni
+    fuente verificables. |
+
+    | ROIC | 45,71% | Período no especificado | Valor AOIF sin fecha ni fuente verificables;
+    metodología no indicada. |
+
+    | PER | 18,1x | Fecha no especificada | Valor AOIF reproducido sin fuente o referencia
+    temporal verificable. |
+
+    | EV/EBITDA | 10,5x | Fecha no especificada | Valor AOIF reproducido sin fuente
+    o referencia temporal verificable. |
+
+    | FCF yield | 0% | Fecha no especificada | Valor AOIF; no hay datos suficientes
+    para validar el cálculo. |
+
+
+    DDD reporta crecimiento reciente del FCF, pero la evidencia disponible no permite
+    determinar qué parte de la mejora procede de precios, volúmenes, mezcla o costes.
+    Tampoco se aportan datos suficientes sobre deuda, vencimientos, capex, dividendos
+    o necesidades de financiación para caracterizar la estructura de capital. La conversión
+    de beneficios a FCF no puede evaluarse con los datos suministrados.
+
+
+    ## 4. Management y Gobierno Corporativo
+
+
+    La evaluación disponible califica la calidad del management como **regular**,
+    la asignación de capital como **neutral** y el alineamiento de insiders como **moderado**.
+    Estas valoraciones son preliminares: la investigación no incluye historial de
+    ejecución, remuneración, participación accionarial de insiders, retornos de inversiones,
+    política de dividendos ni datos sobre la composición o independencia del board.
+
+
+    No hay evidencia suficiente para concluir si la dirección ha asignado capital
+    de forma consistente y rentable. Se requiere revisar información corporativa y
+    regulatoria verificable antes de emitir una valoración más firme sobre liderazgo
+    y gobierno.
+
+
+    ## 5. Tesis de Inversión
+
+
+    **Hipótesis de inversión a investigar:** SCCO podría sostener una generación de
+    caja elevada si el crecimiento reciente de ingresos, márgenes y FCF se confirma
+    con resultados comparables y con datos operativos que muestren producción, costes
+    y proyectos financiables.
+
+
+    Elementos favorables reportados:
+
+
+    - El margen bruto TTM reportado es de 65,84% y el FCF TTM, de 5.599 millones en
+    las unidades monetarias indicadas por la fuente.
+
+    - El crecimiento del FCF reportado por la fuente es de 60,86% al 30-09-2026, aunque
+    no se reconstruyó a partir de períodos comparables.
+
+    - La integración de actividades mineras, de procesamiento, fundición y refinación,
+    junto con la escala y los activos de larga vida, podría ofrecer ventajas competitivas.
+
+    - El current ratio reportado de 4,31x al 30-09-2026 no cruza el umbral de alerta
+    definido en el análisis.
+
+
+    Estos puntos son indicios, no una demostración de crecimiento estructural ni de
+    valor intrínseco. La tesis depende de verificar las cifras, analizar la sensibilidad
+    al precio del cobre y confirmar que el crecimiento puede sostenerse mediante producción
+    y reinversión con retornos adecuados. Empresas del sector como [[FCX]] y [[BHP]]
+    pueden servir como referencias comparativas, siempre que se normalicen períodos
+    y metodologías.
+
+
+    ## 6. Riesgos y Contra-Tesis
+
+
+    - **Ciclicidad y precios de metales — impacto alto, probabilidad media:** una
+    caída del precio del cobre u otros metales, o un debilitamiento de la demanda
+    industrial, podría reducir ingresos, márgenes y caja.
+
+    - **Riesgo operativo — impacto alto, probabilidad media:** interrupciones por
+    problemas operativos, geológicos, energéticos, laborales o de transporte podrían
+    afectar producción y costes.
+
+    - **Ejecución y reinversión:** no se proporcionan datos suficientes de capex,
+    proyectos, cronogramas, producción o retornos incrementales sobre el capital.
+
+    - **Atribución incompleta del crecimiento:** la evidencia financiera no separa
+    los efectos de precio, volumen, mezcla y costes. El crecimiento reciente podría
+    responder a condiciones cíclicas y no a una mejora estructural.
+
+    - **Riesgo de valoración:** los objetivos de analistas son referencias observadas,
+    no estimaciones de valor intrínseco. La cotización y los objetivos citados corresponden
+    a fechas distintas.
+
+
+    **Triggers de falsación de la tesis:**
+
+
+    1. Resultados comparables que muestren una reversión persistente del margen bruto
+    o del FCF TTM reportados.
+
+    2. Datos de producción, costes o capex que contradigan la hipótesis de crecimiento
+    financiable y sostenible.
+
+    3. Evidencia de que los retornos de nuevos proyectos son insuficientes o de que
+    el crecimiento requiere una inversión que deteriora la generación de caja.
+
+
+    ## 7. Catalizadores y Timeline
+
+
+    | Catalizador | Fecha esperada | Impacto potencial | Evidencia necesaria |
+
+    |---|---|---|---|
+
+    | Evolución de resultados y márgenes | Próximas publicaciones de resultados; fecha
+    no proporcionada | Alto: permitiría evaluar la continuidad o reversión del crecimiento
+    de ingresos, márgenes y FCF | Resultados comparables y desglose de precios, volúmenes,
+    mezcla y costes. |
+
+    | Actualizaciones de producción y proyectos | Sin calendario proporcionado | Alto:
+    ayudaría a validar la capacidad, la reinversión y el crecimiento futuro | Producción,
+    costes, capex, hitos y cronogramas de proyectos. |
+
+    | Cambios en el precio del cobre y demanda industrial | Continuo; sin fecha de
+    evento específica | Alto: puede afectar los ingresos y la rentabilidad por la
+    exposición a metales | Evolución de precios, demanda, ventas y sensibilidad operativa
+    de SCCO. |
+
+
+    La investigación no identifica eventos corporativos con fecha confirmada. Las
+    actualizaciones anteriores son áreas de seguimiento, no catalizadores fechados.
+
+
+    ## 8. Marco de Valoración
+
+
+    No es posible estimar responsablemente un valor intrínseco con la información
+    disponible. Los múltiplos de AOIF —PER de 18,1x, EV/EBITDA de 10,5x y FCF yield
+    de 0%— carecen de fecha y fuente verificables; no deben usarse como base suficiente
+    para concluir que la acción está barata o cara.
+
+
+    Para una minera cíclica integrada, un análisis posterior debería combinar:
+
+
+    - **Valoración por escenarios de flujo de caja:** normalizar precios de metales,
+    producción, costes operativos, impuestos, capex de mantenimiento y de crecimiento,
+    y capital circulante.
+
+    - **Múltiplos comparables:** contrastar PER y EV/EBITDA con compañías como [[FCX]]
+    y [[BHP]], ajustando por ciclo, geografía, calidad de activos, estructura de costes
+    y composición de productos.
+
+    - **Sensibilidad:** evaluar el efecto de variaciones en precios del cobre, volúmenes,
+    costes, capex y cronogramas de proyectos sobre FCF y valor estimado.
+
+
+    DDD reporta un consenso de precio objetivo al 20-11-2026 de **USD 177,77**, con
+    un rango de **USD 143,48–272,12**. El análisis señala que la cotización observada
+    al 20-11-2026 excedía el objetivo medio reportado, pero no proporciona en esta
+    entrada el precio exacto ni su relación temporal completa con las estimaciones.
+    El rango de objetivos se utiliza únicamente como ancla observada de escenarios,
+    no como valoración intrínseca.
+
+
+    | Escenario | Ancla observada a 20-11-2026 | Interpretación |
+
+    |---|---:|---|
+
+    | Bajista | USD 143,48 | Extremo bajo del rango de objetivos de analistas; no
+    es una estimación independiente de valor. |
+
+    | Alcista | USD 272,12 | Extremo alto del rango de objetivos de analistas; no
+    es una estimación independiente de valor. |
+
+    | Objetivo medio reportado | USD 177,77 | Consenso reportado; no equivale a valor
+    intrínseco. |
+
+
+    El margen de seguridad se clasificó como insuficiente en AOIF, pero esa conclusión
+    no puede validarse sin una valoración independiente y datos financieros con fecha
+    y metodología verificables.
+
+
+    ## 9. Preguntas Abiertas y Agenda de Investigación
+
+
+    1. ¿Qué parte del crecimiento de ingresos y márgenes proviene de precios, volúmenes,
+    mezcla de productos y costes?
+
+    2. ¿Los márgenes y el FCF TTM se sostienen en períodos comparables o reflejan
+    condiciones cíclicas?
+
+    3. ¿Cuáles son la producción, las reservas, la calidad del mineral, las tasas
+    de recuperación y los costes por operación?
+
+    4. ¿Qué proyectos, capex y calendarios respaldan el crecimiento futuro, y cuáles
+    son sus retornos incrementales esperados?
+
+    5. ¿Cuál es la deuda neta, su calendario de vencimientos y la política de dividendos
+    y recompras?
+
+    6. ¿Qué fechas, fuentes y metodologías corresponden a los valores de crecimiento
+    de ingresos, margen operativo, ROIC, PER, EV/EBITDA y FCF yield reportados por
+    AOIF?
+
+    7. ¿Cuál es el historial de ejecución de la dirección y cómo están estructurados
+    los incentivos y la participación accionarial de insiders?
+
+    8. ¿Cuál es la composición del board y qué evidencia existe sobre independencia
+    y supervisión de riesgos?
+
+    9. ¿Cuál es la cotización de referencia exacta usada en la comparación con los
+    objetivos de analistas y en qué fecha se observó?
+
+    10. ¿Cómo se comparan costes, reservas, retornos y múltiplos de SCCO con [[FCX]],
+    [[BHP]] y otros pares mineros relevantes?
+
+
+    **Estado de la investigación:** oportunidad clasificada como empresa minera cíclica
+    con investigación fundamental requerida. El puntaje general reportado es **67**,
+    pero el paquete disponible no especifica su escala ni metodología; no se interpreta
+    como recomendación. La decisión de inversión queda pendiente de validar las métricas
+    y completar la investigación operativa y de valoración.
+
+
+    ---
+
+
+    ## Related Companies
+
+
+    - **Same Sector**: [[AEM|Agnico Eagle Mines Limited]], [[B|Barrick Mining Corporation]],
+    [[BHP|BHP Group Limited]], [[CDE|Coeur Mining, Inc.]], [[CX|CEMEX, S.A.B. de C.V.]],
+    [[DD|DuPont de Nemours, Inc.]], [[DOW|Dow Inc.]], [[ECL|Ecolab Inc.]], [[FCX|Freeport-McMoRan
+    Inc.]], [[GGB|Gerdau S.A.]], [[HL|Hecla Mining Company]], [[IFF|International
+    Flavors & Fragrances Inc.]], [[NEM|Newmont Corporation]], [[NUE|Nucor Corporation]]
+
+    - **Same Industry**: [[FCX|Freeport-McMoRan Inc.]]'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": null, "field_sources": {"analyst_consensus":
     ["stockanalysis.com"], "beta_5y": ["stockanalysis.com"], "capex_history": ["stockanalysis.com"],
@@ -275,7 +616,7 @@ research_input_snapshot:
     ["stockanalysis.com"], "shares_outstanding": ["stockanalysis.com"], "short_pct_of_float":
     ["stockanalysis.com"], "short_ratio": ["stockanalysis.com"], "total_debt_history":
     ["stockanalysis.com"], "volume_avg": ["stockanalysis.com"]}, "observations": {},
-    "observed_at": "2026-11-20T22:05:21.654366+00:00", "period_end": "2026-09-30",
+    "observed_at": "2026-12-02T15:23:56.190695+00:00", "period_end": "2026-09-30",
     "sources_used": ["stockanalysis.com"]}'
   geography: ''
   insider_ownership: 0
@@ -295,7 +636,7 @@ research_input_snapshot:
     and sulfuric acid; pro
   revenue: 17110000000.0
   revenue_growth: 38.69
-  roic: 45.71
+  roic: 46.67
   scenario_financial_evidence:
     source_observations:
       cash_and_investments_history:
@@ -436,12 +777,12 @@ research_input_snapshot:
         unit: null
     validated_metric_observations: {}
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    272.12, "low": 143.48, "mean": 177.77, "median": 177.77, "observed_at": "2026-11-20T19:05:24.776939-03:00",
-    "sources": [{"as_of_date": "2026-11-20", "name": "stockanalysis", "observed_at":
-    "2026-11-20T19:05:24.776939-03:00", "observed_date": "2026-11-20", "target_price":
-    177.77, "url": "https://stockanalysis.com/stocks/scco/forecast/"}, {"as_of_date":
-    "2026-11-20", "name": "yfinance", "observed_at": "2026-11-20T19:05:24.776939-03:00",
-    "observed_date": "2026-11-20", "target_price": 177.77461, "url": "https://finance.yahoo.com/quote/SCCO/"}]},
+    272.12, "low": 143.48, "mean": 175.77, "median": 175.77, "observed_at": "2026-12-02T12:23:59.355584-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T12:23:59.355584-03:00", "observed_date": "2026-12-02", "target_price":
+    175.77, "url": "https://stockanalysis.com/stocks/scco/forecast/"}, {"as_of_date":
+    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T12:23:59.355584-03:00",
+    "observed_date": "2026-12-02", "target_price": 175.77461, "url": "https://finance.yahoo.com/quote/SCCO/"}]},
     "current_quote": {"as_of_date": "2026-10-26", "currency": "USD", "price": 186.7949981689453,
     "sources": [{"as_of_date": "2026-10-26", "name": "yfinance", "url": "https://finance.yahoo.com/quote/SCCO/"}]}}'
   sector: Basic Materials
@@ -451,126 +792,106 @@ research_trigger:
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: 7f4efdc067f0a9de986b4489c447d2c012b06b4d5e66ba85509076892c83003c
+    sha256: daa1b44b338d2c400bd837eaceb69aa2ae5c98892f9204aa5cc226666e323adf
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   trigger_type: monthly
-  triggered_at: '2026-11-20T19:05:53.851509-03:00'
+  triggered_at: '2026-12-02T12:24:24.125978-03:00'
 resumen_ejecutivo: ''
 risk_flags:
 - metric: current_ratio
-  observation: 4.31x al 2026-09-30; no cruza el umbral.
+  observation: 4.31x al 2026-09-30; no activa el umbral configurado.
   source:
-    name: stockanalysis.com
+    name: Stock Analysis
     url: https://stockanalysis.com/stocks/SCCO/statistics/
   threshold: below 0.5
 - metric: dilution_yoy_pct
-  observation: 'No disponible: falta saldo comparable del período anterior.'
-  source:
-    name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/SCCO/statistics/
-  threshold: above 10 percent
+  observation: 'No evaluable: falta el número de acciones del período comparable.'
+  threshold: above 10%
 - metric: interest_coverage
-  observation: La fuente reporta 0 al 2026-09-30; dato que requiere verificación y
-    no se sustituye por otro cálculo.
-  source:
-    name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/SCCO/statistics/
+  observation: La cobertura reportada es 0 al 2026-09-30, pero el paquete no permite
+    verificar si representa cobertura cero o dato ausente; requiere revisión.
   threshold: below 2.0x
-- metric: negative_fcf_runway_months
-  observation: 'No aplicable a los datos disponibles: FCF TTM reportado positivo de
-    5,599 al 2026-09-30.'
-  source:
-    name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/SCCO/statistics/
-  threshold: below 12 months
 - metric: net_debt_ebitda
-  observation: 'No disponible: el ratio no puede calcularse con los campos de entrada
-    permitidos.'
-  source:
-    name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/scco/financials/
+  observation: Cálculo no plenamente validable por falta de unidad explícita para
+    deuda y efectivo; no usar como señal concluyente.
   threshold: above 4.0x
 - metric: share_count_cagr_3y_pct
-  observation: 'No disponible: falta historial de acciones con fechas comparables.'
-  source:
-    name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/SCCO/statistics/
-  threshold: above 5 percent
+  observation: 'No evaluable: no se proporciona una serie histórica de acciones para
+    tres años.'
+  threshold: above 5%
 scenario_analysis:
-  as_of_date: '2026-11-20'
+  as_of_date: '2026-12-02'
   currency: USD
-  horizon_date: '2027-11-20'
+  horizon_date: '2027-12-02'
   scenarios:
   - falsifiers:
-    - Una actualización verificable del consenso o de resultados que invalide el ancla
-      observada.
+    - Evidencia futura de crecimiento operativo y FCF sostenidos que contradiga la
+      hipótesis de reversión.
     id: BEAR
     key_assumptions:
-    - Se usa el extremo bajo observado del consenso, sin extrapolar una valoración
-      intrínseca.
-    - No hay evidencia en el paquete para cuantificar una caída de precios, producción
-      o márgenes.
-    rationale: 'Ancla observada: extremo bajo del rango de objetivos de analistas.
-      Representa el resultado adverso dentro del rango publicado, no una valoración
-      propia; el paquete no permite atribuirlo a supuestos cuantificados de negocio.'
+    - El extremo bajo del consenso sirve como ancla de escenario.
+    - No se dispone de previsiones de producción, precios, costos ni múltiplos para
+      derivar un objetivo propio.
+    rationale: Ancla observada en el extremo bajo del rango de objetivos de analistas,
+      no valoración intrínseca. Representa el peor resultado plausible entre las anclas
+      disponibles si la mejora financiera no se sostiene; el paquete no permite atribuirlo
+      a un supuesto cuantificado de negocio.
     sources:
-    - as_of_date: '2026-11-20'
-      name: stockanalysis
+    - as_of_date: '2026-12-02'
+      name: Stock Analysis, consenso de analistas
       url: https://stockanalysis.com/stocks/scco/forecast/
     target_price: 143.48
   - falsifiers:
-    - Una actualización verificable del consenso o de resultados que invalide el ancla
-      observada.
+    - Deterioro de resultados o FCF que contradiga la continuidad de la mejora observada.
     id: BULL
     key_assumptions:
-    - Se usa el extremo alto observado del consenso, sin extrapolar una valoración
-      intrínseca.
-    - El crecimiento y los márgenes recientes son hechos reportados, pero su sostenibilidad
-      no está demostrada.
-    rationale: 'Ancla observada: extremo alto del rango de objetivos de analistas.
-      Representa el resultado favorable dentro del rango publicado, no una valoración
-      propia; el paquete no ofrece supuestos operativos que justifiquen por separado
-      ese extremo.'
+    - El extremo alto del consenso sirve como ancla de escenario.
+    - La sostenibilidad de la mejora observada no está demostrada por el paquete.
+    rationale: Ancla observada en el extremo alto del rango de objetivos de analistas,
+      no valoración intrínseca. Representa el mejor resultado plausible entre las
+      anclas disponibles si se mantiene la mejora financiera; el paquete no ofrece
+      supuestos para justificarla como pronóstico propio.
     sources:
-    - as_of_date: '2026-11-20'
-      name: stockanalysis
+    - as_of_date: '2026-12-02'
+      name: Stock Analysis, consenso de analistas
       url: https://stockanalysis.com/stocks/scco/forecast/
     target_price: 272.12
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 67
+score_general: 71.04
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-11-20T19:05:24.776939-03:00'
+  calculado_at: '2026-12-02T12:23:59.355584-03:00'
   fuentes:
-    stockanalysis: 177.77
-    yfinance: 177.77461
-  mediana: 177.77
+    stockanalysis: 175.77
+    yfinance: 175.77461
+  mediana: 175.77
   n_fuentes: 2
-  promedio: 177.77
+  promedio: 175.77
   source_references:
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-11-20T19:05:24.776939-03:00'
-    observed_date: '2026-11-20'
-    target_price: 177.77
+    observed_at: '2026-12-02T12:23:59.355584-03:00'
+    observed_date: '2026-12-02'
+    target_price: 175.77
     url: https://stockanalysis.com/stocks/scco/forecast/
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: yfinance
-    observed_at: '2026-11-20T19:05:24.776939-03:00'
-    observed_date: '2026-11-20'
-    target_price: 177.77461
+    observed_at: '2026-12-02T12:23:59.355584-03:00'
+    observed_date: '2026-12-02'
+    target_price: 175.77461
     url: https://finance.yahoo.com/quote/SCCO/
   target_high: 272.12
   target_low: 143.48
-tesis_inversion: La tesis a investigar es si Southern Copper puede sostener el crecimiento
-  de ingresos, márgenes y flujo de caja libre observado hasta septiembre de 2026 mediante
-  reinversión productiva y retornos sobre capital duraderos. El paquete no incluye
-  capex, producción, reservas, coste por unidad, retorno sobre capital ni desglose
-  de proyectos, por lo que no permite validar ese mecanismo ni cuantificar mercado
-  direccionable, penetración o ventaja competitiva.
+tesis_inversion: SCCO explora, extrae, procesa, funde y refina cobre y otros minerales;
+  la tesis depende de que la mejora financiera observada se sostenga y de la ejecución
+  operativa, pero el paquete no aporta producción, reservas, costos, proyectos, precios
+  de commodities ni retorno sobre capital para validar el mecanismo de crecimiento,
+  reinversión o penetración de mercado. La liquidez corriente reportada y el flujo
+  de caja libre positivo son datos favorables, aunque no sustituyen evidencia sobre
+  ventaja competitiva, asignación de capital o retornos incrementales.
 ticker: SCCO
 version: '3.0'

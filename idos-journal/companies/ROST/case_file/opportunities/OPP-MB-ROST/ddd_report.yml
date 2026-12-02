@@ -1,87 +1,86 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - El avance simultáneo de ingresos, margen bruto y FCF es consistente con una mejora
-    operativa, pero no identifica causalidad ni persistencia.
-  - La divergencia entre los escenarios depende de la continuidad o reversión de esa
-    trayectoria; no se dispone de un modelo fundamental para cuantificarla.
-  - 'Ingresos: USD 25,167 millones TTM al 2026-10-31; margen bruto: 34.19% en el mismo
-    período. Fuente: https://stockanalysis.com/stocks/rost/financials/.'
-  - 'FCF: USD 2,536 millones y utilidad neta: USD 2,753 millones TTM al 2026-10-31.
-    Fuente: https://stockanalysis.com/stocks/rost/financials/.'
-  - 'Precio: USD 228.28 al 2026-10-30; consenso de objetivos recopilado al 2026-11-20:
-    rango USD 187–307. Fuentes: https://finance.yahoo.com/quote/ROST/ y https://stockanalysis.com/stocks/rost/forecast/.'
+  - El aumento de ingresos y FCF reportados ofrece evidencia de crecimiento reciente,
+    pero no prueba su durabilidad ni el retorno de la reinversión.
+  - Las anclas de consenso sirven para escenarios observados, no como valoración intrínseca
+    validada.
+  - La ficha describe a Ross Stores como operador de tiendas off-price de ropa y artículos
+    para el hogar en Estados Unidos, bajo Ross Dress for Less y dd’s DISCOUNTS.
+  - StockAnalysis reporta ingresos de USD 25.167 mil millones y FCF de USD 2.536 mil
+    millones para TTM terminado el 2026-10-31.
+  - YFinance reporta precio de USD 213 al 2026-12-01; el rango de objetivos de analistas
+    reportado el 2026-12-02 es USD 187–307.
   preguntas_abiertas:
-  - ¿Cuál es la penetración del formato off-price y cuánto crecimiento queda disponible
-    por mercado, tienda y canal?
-  - ¿Qué retornos sobre capital genera la expansión y cómo se asigna el capital entre
-    tiendas, recompras, dividendos y balance?
-  - ¿Qué datos de tráfico, ventas comparables, inventario, proveedores y competencia
-    sustentan la durabilidad de la ventaja?
-catalizadores_previos: &id001 []
+  - ¿Cuál es el crecimiento de tiendas y ventas comparables, y cómo evoluciona la
+    productividad por tienda?
+  - ¿Qué ROIC obtiene la empresa y qué oportunidades de reinversión respaldan crecimiento
+    adicional?
+  - ¿Qué métricas de dilución, asignación de capital y metodología sustentan los objetivos
+    de analistas?
+catalizadores_previos: &id001
+- descripcion: ''
+  generated_at: '2026-11-20T18:42:03.496152-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-ROST
+  probabilidad_anterior: null
+- descripcion: ''
+  generated_at: '2026-11-20T18:42:03.496152-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-ROST
+  probabilidad_anterior: null
 clasificacion_oportunidad:
-  categoria: Research requerido; evidencia parcial
-  justificacion: El paquete muestra crecimiento histórico de ingresos y FCF, pero
-    no aporta suficiente evidencia sobre penetración de mercado, retornos sobre capital,
-    ventajas competitivas o expectativas incorporadas para establecer una tesis de
-    compounder con alta confianza.
+  categoria: RESEARCH_REQUIRED
+  justificacion: El paquete muestra crecimiento reciente de ingresos y FCF, pero no
+    aporta evidencia suficiente sobre mercado direccionable, penetración, retornos
+    sobre capital ni ventajas competitivas para validar una tesis de multibagger.
 comparativa_catalizadores: []
 dominio_business_quality:
-  analisis: El negocio combina dos formatos off-price y el registro financiero muestra
-    expansión histórica de ingresos, margen bruto y FCF. No hay evidencia suficiente
-    para valorar retornos sobre capital, ventajas competitivas, reinversión incremental
-    o calidad de la asignación de capital.
-  rating: Prometedora pero incompletamente validada
+  analisis: El modelo off-price y los datos disponibles muestran actividad rentable
+    y generación de FCF, pero el paquete no ofrece evidencia suficiente sobre moat,
+    poder de fijación de precios, retorno sobre capital, reinversión o asignación
+    de capital. No es posible concluir la fortaleza o erosión de una ventaja competitiva.
+  rating: Evidencia parcial; calidad no validada
 dominio_catalizadores:
-- catalizador: La continuidad del crecimiento de ingresos y del margen bruto sería
-    evidencia favorable para la tesis operativa.
-  hito: Contrastar próximos períodos reportados con la trayectoria histórica; el paquete
-    no proporciona fechas de próximos resultados.
-- catalizador: La capacidad de convertir resultados en FCF y mantener caja disponible
-    puede respaldar la flexibilidad financiera.
-  hito: Verificar FCF, necesidades de inversión y balance en períodos comparables
+- catalizador: La evidencia financiera reporta ingresos TTM de USD 25.167 mil millones
+    al 2026-10-31, frente a USD 22.751 mil millones en FY 2026.
+  hito: Verificar si el crecimiento continúa en períodos comparables y con información
+    reportada por la compañía.
+- catalizador: El FCF reportado fue USD 2.536 mil millones TTM al 2026-10-31 y USD
+    2.208 mil millones en FY 2026.
+  hito: Seguir la conversión de beneficios a caja y la continuidad del FCF en períodos
     futuros.
 dominio_esg_supply_chain: {}
 dominio_financial_health: {}
 dominio_growth: {}
 dominio_management: {}
 dominio_riesgos:
-- evidencia: El resumen identifica operación de tiendas en Estados Unidos, pero no
-    incluye estimaciones de mercado o penetración.
-  riesgo: La evidencia no cuantifica el mercado direccionable, la penetración de Ross
-    ni la evolución de participación; por ello, el espacio de crecimiento no queda
-    validado.
-- evidencia: La descripción del modelo y los resultados financieros agregados no aíslan
-    esos mecanismos.
-  riesgo: La ventaja competitiva y su posible erosión no pueden evaluarse con datos
-    de precios, tráfico, rotación, proveedores o competencia incluidos en el paquete.
-- evidencia: El paquete no incluye ROIC, capex histórico desglosado, recompras ni
-    dividendos.
-  riesgo: La asignación de capital y los retornos sobre capital no están suficientemente
-    documentados; caja e inversiones y deuda agregadas no sustituyen datos de reinversión
-    o retorno incremental.
-- evidencia: El momentum a 12 meses fue 43.6446% en el período 2025-10-31/2026-10-30,
-    según yfinance.
-  riesgo: El crecimiento observado del precio no permite inferir expectativas de beneficios
-    ni descartar riesgo de valoración.
+- implicacion: Limita la evaluación del mecanismo de crecimiento y de la reinversión.
+  riesgo: No hay evidencia del paquete para cuantificar mercado direccionable, penetración,
+    ventas comparables, aperturas de tiendas o retornos sobre capital.
+- implicacion: La evolución del valor por acción no queda completamente evaluada.
+  riesgo: Los datos disponibles no permiten verificar la trayectoria de acciones diluidas
+    ni estimar dilución interanual.
+- implicacion: El consenso no basta para establecer una valoración fundamental.
+  riesgo: Los objetivos de analistas presentan un rango amplio y no se aportan sus
+    métodos ni supuestos.
 error_mercado:
-  catalizador_cambio: Los datos disponibles no documentan catalizadores corporativos
-    fechados; la evidencia de resultados operativos futuros sería necesaria para validar
-    un cambio de expectativas.
-  conclusion_error_valoracion: 'No se puede validar un error de valoración con la
-    evidencia disponible: los objetivos de analistas son referencias observadas, no
-    una valoración intrínseca independiente.'
-  consenso_actual: El precio observado fue USD 228.28 al 2026-10-30. El consenso recopilado
-    al 2026-11-20 presenta objetivo medio/mediano de USD 267.79 y rango de USD 187
-    a USD 307.
-  hipotesis_contraria: El precio podría subestimar la capacidad del modelo off-price
-    de sostener crecimiento y márgenes; también podría sobrestimar su persistencia
-    si se deterioran la demanda, la disponibilidad de mercancía atractiva o la rentabilidad.
-  razonamiento: El precio y el rango de objetivos son observaciones de mercado en
-    USD, pero faltan expectativas de beneficios, múltiplos comparables y un método
-    de valoración con inputs fechados. El impulso de precio a 12 meses fue positivo,
-    aunque no demuestra infravaloración.
-generated_at: '2026-11-20T18:42:03.496152-03:00'
+  catalizador_cambio: La evidencia financiera disponible muestra crecimiento TTM de
+    ingresos y FCF, pero no contiene una guía futura ni fechas de catalizadores empresariales.
+  conclusion_error_valoracion: No se valida un error de valoración con la evidencia
+    disponible.
+  consenso_actual: El precio observado fue USD 213 el 2026-12-01; el consenso de precio
+    objetivo reportado el 2026-12-02 tiene media y mediana de USD 265.11 y rango de
+    USD 187 a USD 307.
+  hipotesis_contraria: 'El rango de objetivos no demuestra por sí mismo infravaloración:
+    faltan estimaciones, supuestos de valoración y metodología de los analistas.'
+  razonamiento: Las anclas observadas permiten describir un rango de consenso, no
+    determinar valor intrínseco ni expectativas implícitas con rigor.
+generated_at: '2026-12-02T12:15:48.147826-03:00'
 integridad_tesis: {}
 opinion_valoracion: ''
 opp_id: OPP-MB-ROST
@@ -98,7 +97,7 @@ prompt_inputs:
   insider_ownership: 0
   name: Ross Stores, Inc.
   operating_margin: 13.86
-  pe_ratio: 25.2
+  pe_ratio: 24.72
   products: ''
   revenue: 25170000000.0
   revenue_growth: 14.25
@@ -133,25 +132,29 @@ ratios_investigados:
   sources:
   - name: stockanalysis.com
     url: https://stockanalysis.com/stocks/rost/financials/
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/ROST/statistics/
   status: unavailable
   unit: percent
   value: null
-- formula: (total_debt - cash_and_equivalents) / EBITDA
-  inputs: {}
-  limitations: La definición requiere EBITDA, pero EBITDA no figura entre los campos
-    permitidos para este ratio; no se calcula el cociente aunque exista una observación
-    de EBITDA en otro campo.
+- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
+    a sus inputs de evidencia.
   metric: net_debt_ebitda
   period_end: '2026-10-31'
-  sources: []
+  sources:
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/rost/financials/
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/ROST/statistics/
   status: unavailable
   unit: x
   value: null
 - formula: (diluted_shares_t / diluted_shares_t-1) - 1
   inputs:
     shares_outstanding: 319450000
-  limitations: Falta el recuento de acciones comparable del período anterior; una
-    sola observación no permite calcular dilución interanual.
+  limitations: Falta una serie fechada de acciones diluidas o acciones en circulación
+    para el período comparable anterior; el dato puntual no permite calcular dilución
+    interanual.
   metric: dilution_yoy_pct
   period_end: '2026-10-31'
   sources:
@@ -191,7 +194,7 @@ ratios_investigados:
   unit: percent
   value: null
 research_input_snapshot:
-  analysis_as_of_date: '2026-11-20'
+  analysis_as_of_date: '2026-12-02'
   business_model: Ross Stores, Inc., together with its subsidiaries, operates off-price
     retail apparel and home fashion stores under the Ross Dress for Less and dd's
     DISCOUNTS brands in the United States. The company offers designer apparel, accessories,
@@ -200,13 +203,360 @@ research_input_snapshot:
     Ross Stores, Inc. was incorporated in 1957 and is headquartered in Dublin, California.
   capital_allocation: N/A
   ceo_tenure: 0
-  current_price: 228.27999877929688
-  current_price_as_of_date: '2026-10-30'
+  current_price: 213.0
+  current_price_as_of_date: '2026-12-01'
   current_price_source: yfinance
   debt_maturity_profile: N/A
   debt_to_equity: 0.71
   excess_return_roic_wacc: null
-  existing_wiki: ''
+  existing_wiki: '## 1. Visión General de la Compañía
+
+
+    [[ROST]] (Ross Stores, Inc.) es una minorista estadounidense de formato *off-price*
+    que opera las cadenas Ross Dress for Less y dd’s DISCOUNTS. Vende ropa, accesorios
+    y artículos para el hogar a precios rebajados. Su operación se concentra en Estados
+    Unidos, según la información de investigación disponible.
+
+
+    El modelo consiste en adquirir mercancía de marca y moda para el hogar mediante
+    compras oportunistas, seleccionar y distribuir productos a una red de tiendas,
+    y venderlos con descuento. Sus clientes incluyen hogares de ingresos medios y
+    hogares de ingresos bajos a moderados.
+
+
+    **Alcance de la evidencia:** la investigación describe el negocio y aporta algunos
+    indicadores financieros, pero no ofrece una evaluación completa de penetración
+    de mercado, participación, valoración intrínseca ni asignación de capital.
+
+
+    ## 2. Modelo de Negocio y Posición Competitiva
+
+
+    ### Drivers de ingresos
+
+
+    Los ingresos dependen de la capacidad de conseguir mercancía atractiva, mantener
+    una propuesta de valor basada en descuentos y generar visitas y compras en las
+    tiendas. La información recibida no desglosa cuantitativamente el crecimiento
+    entre aperturas, ventas comparables, tráfico, precios o mezcla de productos.
+
+
+    ### Ventaja competitiva
+
+
+    La evaluación de AOIF identifica como posibles fuentes de ventaja:
+
+
+    - Escala de compras.
+
+    - Experiencia en abastecimiento *off-price*.
+
+    - Flexibilidad para adquirir excedentes.
+
+    - Capacidad para ofrecer una selección cambiante de productos a precios atractivos.
+
+
+    AOIF califica el *moat* como **estrecho** y la posición competitiva como **líder**.
+    Estas son valoraciones analíticas del paquete recibido, no medidas verificadas
+    con datos detallados de cuota de mercado, precios, tráfico o desempeño de proveedores.
+    La dinámica competitiva depende de precio, disponibilidad y atractivo de la selección.
+
+
+    **Compañías relacionadas:** la lista sectorial existente incluye [[ANF]], aunque
+    no se aportó evidencia específica para establecer una comparación directa de modelo
+    o competencia. El resto de compañías de esa lista pertenece a actividades diversas
+    y no se consideran competidores demostrados de [[ROST]] con la evidencia disponible.
+
+
+    ## 3. Perfil Financiero
+
+
+    Las cifras siguientes proceden de los outputs de investigación y no incluyen referencias
+    primarias detalladas para verificar definiciones, períodos comparables o metodología,
+    salvo donde se indica expresamente.
+
+
+    | Métrica | Valor reportado | Período / referencia | Observación |
+
+    |---|---:|---|---|
+
+    | Crecimiento de ingresos | 14,25% | Período no especificado en el output de AOIF
+    | No se aporta cálculo ni desglose por fuente de crecimiento. |
+
+    | Margen operativo | 13,86% | Período no especificado en el output de AOIF | Cifra
+    reportada por AOIF. |
+
+    | ROIC | 36,15% | Período no especificado en el output de AOIF | Cifra reportada
+    por AOIF; metodología no disponible. |
+
+    | Margen bruto | 34,19% | TTM al 2026-10-31 | Dato citado en DDD como referencia
+    para un posible falsador. |
+
+    | Ratio corriente | 1,58x | 2026-10-31 | Por encima del umbral de alerta de 0,5x
+    utilizado en DDD. |
+
+    | Crecimiento de FCF | No disponible | Período terminado el 2026-01-31 | DDD descartó
+    el cálculo por falta de referencias explícitas a los datos de entrada. |
+
+    | CAGR de ingresos a 3 años | No disponible | Período terminado el 2026-01-31
+    | DDD descartó el cálculo por falta de referencias explícitas a los datos de entrada.
+    |
+
+    | FCF yield | 0 | Período no especificado en AOIF | AOIF no aporta cifras de FCF
+    que permitan evaluar conversión o rendimiento. |
+
+
+    DDD caracteriza la trayectoria histórica de ingresos, margen bruto y FCF como
+    expansiva, pero también indica que no puede calcular de forma trazable las tasas
+    de crecimiento solicitadas. Por ello, la evidencia respalda una señal cualitativa
+    de mejora, pero no basta para cuantificar su magnitud o atribuirle causas.
+
+
+    No se proporcionan cifras suficientes para describir deuda, caja, vencimientos,
+    recompras, dividendos o necesidades de inversión. La asignación de capital se
+    calificó como creadora de valor en AOIF, pero no se incluyen datos que permitan
+    comprobar esa conclusión.
+
+
+    **Fuentes incluidas en el paquete:** [Stock Analysis — estadísticas de ROST](https://stockanalysis.com/stocks/ROST/statistics/)
+    para el ratio corriente y la información sobre dilución citada por DDD.
+
+
+    ## 4. Management y Gobierno Corporativo
+
+
+    AOIF califica la calidad del management como **buena**, el alineamiento de insiders
+    como **moderado** y la asignación de capital como **creadora de valor**. El paquete
+    no aporta nombres, historial de resultados, remuneración, participaciones individuales
+    de insiders ni composición del consejo.
+
+
+    DDD indica que la dilución interanual no es evaluable porque falta un recuento
+    comparable del período anterior. No hay evidencia suficiente para concluir si
+    la compensación está alineada con la creación de valor por acción o para evaluar
+    la independencia y experiencia del consejo.
+
+
+    ## 5. Tesis de Inversión
+
+
+    ### Caso alcista
+
+
+    - [[ROST]] opera un modelo *off-price* cuyo abastecimiento oportunista y flexibilidad
+    para comprar excedentes pueden sostener una oferta de descuentos y una selección
+    cambiante.
+
+    - AOIF identifica escala de compras y experiencia de abastecimiento como fuentes
+    potenciales de ventaja, y califica a la compañía como líder de su posición competitiva.
+    El *moat*, sin embargo, se considera estrecho.
+
+    - Los indicadores reportados por AOIF —crecimiento de ingresos de 14,25%, margen
+    operativo de 13,86% y ROIC de 36,15%— son compatibles con un negocio rentable,
+    aunque el período y la metodología no están especificados.
+
+    - DDD describe una trayectoria histórica de crecimiento de ingresos, margen bruto
+    y FCF. Si esa tendencia continúa y se confirma con datos comparables, reforzaría
+    la tesis operativa.
+
+    - La flexibilidad financiera podría respaldar la operación y la inversión, pero
+    los datos de caja, FCF e inversión no están suficientemente detallados para confirmarlo.
+
+
+    **Calidad de la evidencia:** el paquete presenta señales favorables, pero no ofrece
+    datos primarios trazables suficientes para validar la durabilidad de los márgenes,
+    las ventajas competitivas o los retornos de la expansión. DDD clasifica la oportunidad
+    como investigación requerida y evidencia parcial; AOIF no formula una recomendación
+    final y deja la decisión pendiente.
+
+
+    ## 6. Riesgos y Contra-Tesis
+
+
+    ### Caso bajista y riesgos principales
+
+
+    - **Disponibilidad y atractivo de la mercancía:** una oferta menos atractiva puede
+    afectar el tráfico, las ventas comparables y la percepción de valor.
+
+    - **Presión sobre márgenes:** descuentos, salarios, transporte u otros gastos
+    operativos pueden reducir la rentabilidad. AOIF asigna impacto medio y probabilidad
+    media a este riesgo.
+
+    - **Erosión de la ventaja:** la evidencia no permite medir cómo evolucionan los
+    precios relativos, la rotación de inventario, el acceso a proveedores o la competencia
+    por mercancía.
+
+    - **Crecimiento no persistente:** la trayectoria histórica podría revertirse;
+    el material no contiene un modelo que permita estimar la sensibilidad de resultados
+    a una desaceleración.
+
+    - **Valoración:** faltan estimaciones de beneficios, supuestos de crecimiento
+    y un valor intrínseco contrastable. Los objetivos de analistas citados por DDD
+    no son una valoración fundamental.
+
+    - **Mercado direccionable:** no se proporcionan estimaciones de penetración del
+    formato *off-price*, cuota de mercado o potencial de expansión por mercado, tienda
+    y canal.
+
+
+    ### Triggers de falsación
+
+
+    La tesis se debilitaría si se observa:
+
+
+    1. Una reversión sostenida de los ingresos o del FCF frente a la trayectoria histórica
+    descrita en DDD.
+
+    2. Un deterioro persistente del margen bruto frente al 34,19% TTM reportado al
+    2026-10-31.
+
+    3. Deterioro de ventas comparables o tráfico, especialmente si coincide con menor
+    disponibilidad de mercancía atractiva.
+
+    4. Presión persistente en el margen operativo por costos laborales, logísticos
+    u otros gastos.
+
+    5. Evidencia de que la expansión de tiendas no genera retornos adecuados sobre
+    el capital invertido.
+
+
+    ## 7. Catalizadores y Timeline
+
+
+    No se identifican eventos corporativos fechados ni fechas concretas de próximos
+    resultados en el paquete de investigación.
+
+
+    | Catalizador o hito | Fecha esperada | Impacto potencial | Qué comprobar |
+
+    |---|---|---|---|
+
+    | Próximos resultados reportados | No especificada | La continuidad del crecimiento
+    de ingresos y margen bruto respaldaría la tesis operativa; una reversión la debilitaría.
+    | Ingresos, ventas comparables, tráfico y margen bruto en períodos comparables.
+    |
+
+    | Evolución de FCF y caja | No especificada | Una conversión sostenida de resultados
+    en FCF podría respaldar flexibilidad financiera y necesidades de inversión. |
+    Flujo operativo, inversiones, FCF y balance. |
+
+    | Evolución de gastos operativos | No especificada | Una presión sostenida sobre
+    costos laborales o logísticos podría reducir márgenes. | Margen operativo y desglose
+    de gastos. |
+
+
+    ## 8. Marco de Valoración
+
+
+    ### Datos de mercado y referencias disponibles
+
+
+    - DDD reporta un precio observado de **USD 228,28 al 2026-10-30**.
+
+    - Al 2026-11-20, DDD describe un consenso de analistas con un rango de objetivos,
+    pero el paquete no incluye el objetivo medio o mediano completo.
+
+    - Los escenarios de DDD, con horizonte al 2027-11-20, usan **USD 187** como ancla
+    bajista y **USD 307** como ancla alcista. El propio output aclara que son extremos
+    observados de objetivos de analistas, **no valores intrínsecos**.
+
+    - AOIF reporta **P/E de 25,2x** y **EV/EBITDA de 17,26x**, sin fecha de referencia
+    ni supuestos detallados. AOIF califica el margen de seguridad como insuficiente
+    y señala que no puede estimar el valor intrínseco con rigor.
+
+
+    ### Enfoque apropiado
+
+
+    Una valoración más sólida debería contrastar:
+
+
+    1. **Múltiplos de beneficios y EBITDA**, usando períodos consistentes y comparables
+    apropiados.
+
+    2. **Flujo de caja descontado**, con supuestos explícitos de crecimiento, márgenes,
+    inversión en tiendas, capital de trabajo y costo de capital.
+
+    3. **Retornos de expansión**, para determinar si las nuevas tiendas generan rendimientos
+    que justifiquen la reinversión.
+
+    4. **Rendimiento total para accionistas**, incorporando dividendos y recompras
+    solo cuando sus importes y efectos por acción estén documentados.
+
+
+    ### Sensibilidades que faltan
+
+
+    No es posible cuantificar una sensibilidad fiable con la evidencia disponible.
+    Las variables críticas serían:
+
+
+    - Crecimiento de ingresos y ventas comparables.
+
+    - Margen bruto y margen operativo.
+
+    - Conversión de resultados en FCF.
+
+    - Inversión necesaria para expandir o mantener la red de tiendas.
+
+    - Retorno sobre capital y asignación entre tiendas, recompras, dividendos y balance.
+
+
+    Los objetivos de analistas y los múltiplos citados deben tratarse como referencias
+    de mercado reportadas, no como validación independiente del valor razonable.
+
+
+    ## 9. Preguntas Abiertas y Agenda de Investigación
+
+
+    1. ¿Cuál es la penetración del formato *off-price* y cuánto crecimiento queda
+    disponible por mercado, tienda y canal?
+
+    2. ¿Qué parte del crecimiento de ingresos proviene de aperturas, ventas comparables,
+    tráfico, precios o mezcla?
+
+    3. ¿Cómo evolucionan ventas comparables, tráfico y rotación de inventario?
+
+    4. ¿Qué datos demuestran la ventaja de [[ROST]] en escala de compras, abastecimiento
+    y acceso a mercancía frente a alternativas?
+
+    5. ¿Qué retornos genera la expansión de tiendas y cómo se comparan con el costo
+    de capital?
+
+    6. ¿Cuáles son las cifras verificables de flujo operativo, inversiones, FCF y
+    conversión de beneficios en caja?
+
+    7. ¿Cómo se asigna el capital entre aperturas, mantenimiento de tiendas, recompras,
+    dividendos y balance?
+
+    8. ¿Cuál es la trayectoria de deuda, liquidez y dilución por acción en períodos
+    comparables?
+
+    9. ¿Qué composición, independencia y experiencia tiene el consejo, y cómo se vincula
+    la remuneración ejecutiva con resultados por acción?
+
+    10. ¿Qué supuestos de crecimiento y márgenes están incorporados en el precio y
+    cómo se comparan con los resultados futuros?
+
+    11. ¿Puede verificarse la metodología y el período de los indicadores de crecimiento
+    de ingresos, margen operativo, ROIC, P/E y EV/EBITDA reportados por AOIF?
+
+
+    ---
+
+
+    ## Related Companies
+
+
+    - **Same Sector**: [[ABNB|Airbnb, Inc.]], [[ANF|Abercrombie & Fitch Co.]], [[AVY|Avery
+    Dennison Corporation]], [[BKNG|Booking Holdings Inc.]], [[CCL|Carnival Corporation
+    Ltd.]], [[DECK|Deckers Outdoor Corporation]], [[EBAY|eBay Inc.]], [[ETSY|Etsy,
+    Inc.]], [[GM|General Motors Company]], [[HMC|Honda Motor Co., Ltd.]], [[HOG|Harley-Davidson,
+    Inc.]], [[RACE|Ferrari N.V.]]
+
+    - **Same Industry**: [[ANF|Abercrombie & Fitch Co.]]'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": null, "field_sources": {"analyst_consensus":
     ["stockanalysis.com"], "beta_5y": ["stockanalysis.com"], "capex_history": ["stockanalysis.com"],
@@ -241,7 +591,7 @@ research_input_snapshot:
     ["stockanalysis.com"], "shares_outstanding": ["stockanalysis.com"], "short_pct_of_float":
     ["stockanalysis.com"], "short_ratio": ["stockanalysis.com"], "total_debt_history":
     ["stockanalysis.com"], "volume_avg": ["stockanalysis.com"]}, "observations": {},
-    "observed_at": "2026-11-20T21:41:28.519888+00:00", "period_end": "2026-10-31",
+    "observed_at": "2026-12-02T15:15:21.457798+00:00", "period_end": "2026-10-31",
     "sources_used": ["stockanalysis.com"]}'
   geography: ''
   insider_ownership: 0
@@ -401,138 +751,138 @@ research_input_snapshot:
         unit: null
     validated_metric_observations: {}
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    307.0, "low": 187.0, "mean": 267.79, "median": 267.79, "observed_at": "2026-11-20T18:41:31.936364-03:00",
-    "sources": [{"as_of_date": "2026-11-20", "name": "stockanalysis", "observed_at":
-    "2026-11-20T18:41:31.936364-03:00", "observed_date": "2026-11-20", "target_price":
+    307.0, "low": 187.0, "mean": 265.11, "median": 265.11, "observed_at": "2026-12-02T12:15:24.679627-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T12:15:24.679627-03:00", "observed_date": "2026-12-02", "target_price":
     265.11, "url": "https://stockanalysis.com/stocks/rost/forecast/"}, {"as_of_date":
-    "2026-11-20", "name": "yfinance", "observed_at": "2026-11-20T18:41:31.936364-03:00",
-    "observed_date": "2026-11-20", "target_price": 270.4737, "url": "https://finance.yahoo.com/quote/ROST/"}]},
-    "current_quote": {"as_of_date": "2026-10-30", "currency": "USD", "price": 228.27999877929688,
-    "sources": [{"as_of_date": "2026-10-30", "name": "yfinance", "url": "https://finance.yahoo.com/quote/ROST/"}]}}'
+    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T12:15:24.679627-03:00",
+    "observed_date": "2026-12-02", "target_price": 265.10526, "url": "https://finance.yahoo.com/quote/ROST/"}]},
+    "current_quote": {"as_of_date": "2026-12-01", "currency": "USD", "price": 213.0,
+    "sources": [{"as_of_date": "2026-12-01", "name": "yfinance", "url": "https://finance.yahoo.com/quote/ROST/"}]}}'
   sector: Consumer Cyclical
   ticker: ROST
 research_trigger:
-  discovery_snapshot_hash: 1d8729b72866b442ff54097b3c39f076ed8b4e57c2458e372e691a69dff88971
+  discovery_snapshot_hash: bd958a526dd4c592903e2fcaafa4a79b6df12b44c59176272cfece3bacec96bf
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: 73e453e31fd2b98fa4784b1b2ee0ea158f45fda2c2087363686ba062a0dd15f3
+    sha256: 50af62fc108e1f61adc735dc74490c8b1daed950960e3fe37e4cefa3081b258f
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   trigger_type: monthly
-  triggered_at: '2026-11-20T18:42:03.496152-03:00'
+  triggered_at: '2026-12-02T12:15:48.147826-03:00'
 resumen_ejecutivo: ''
 risk_flags:
 - metric: current_ratio
-  observation: 1.58x al 2026-10-31; no está por debajo del umbral.
-  source:
-    name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/ROST/statistics/
+  observation: 1.58 al 2026-10-31, según StockAnalysis.
+  status: umbral no activado
   threshold: below 0.5
 - metric: dilution_yoy_pct
-  observation: 'No evaluable: falta recuento comparable del período anterior.'
-  source:
-    name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/ROST/statistics/
-  threshold: above 10%
+  observation: No disponible por falta de acciones diluidas o acciones en circulación
+    históricas comparables.
+  status: no evaluable
+  threshold: above 10 percent
 - metric: interest_coverage
-  observation: La fuente reporta 0 al 2026-10-31; no se puede determinar si representa
-    cobertura nula o dato no disponible.
-  source:
-    name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/ROST/statistics/
+  observation: El proveedor reporta 0 al 2026-10-31, pero no se aportan EBIT ni gasto
+    por intereses que permitan validar el ratio.
+  status: dato reportado no validado
   threshold: below 2.0x
-- metric: negative_fcf_runway_months
-  observation: 'No aplica al FCF TTM reportado, que es positivo: USD 2,536 millones
-    al 2026-10-31.'
-  source:
-    name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/rost/financials/
-  threshold: below 12 months
 - metric: net_debt_ebitda
-  observation: No evaluable con los campos permitidos para el ratio; falta un input
-    de EBITDA autorizado en ratio_input_fields.
-  source:
-    name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/rost/financials/
+  observation: 0.18x calculado para el período terminado el 2026-10-31 con los importes
+    reportados; sujeto a la limitación de unidades indicada en el ratio.
+  status: umbral no activado según cálculo
   threshold: above 4.0x
 - metric: share_count_cagr_3y_pct
-  observation: 'No evaluable: no se proporciona una serie histórica de acciones comparable.'
-  source:
-    name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/ROST/statistics/
-  threshold: above 5%
+  observation: No forma parte de ratios_to_review y no hay una serie histórica de
+    acciones suficiente para calcularlo.
+  status: no evaluable
+  threshold: above 5 percent
+- metric: negative_fcf_runway_months
+  observation: FCF reportado positivo para TTM terminado el 2026-10-31; el umbral
+    de runway aplica sólo si FCF es negativo.
+  status: no aplicable al período observado
+  threshold: below 12 months
 scenario_analysis:
-  as_of_date: '2026-11-20'
+  as_of_date: '2026-12-02'
   currency: USD
-  horizon_date: '2027-11-20'
+  horizon_date: '2027-12-02'
   scenarios:
   - falsifiers:
-    - Crecimiento y márgenes sostenidos en períodos posteriores debilitarían la premisa
-      operativa adversa.
+    - Un método de valoración sustentado en inputs fechados que justifique una ancla
+      inferior o superior.
+    - Información empresarial futura que documente una trayectoria distinta a la implícita
+      en el ancla de consenso.
     id: BEAR
     key_assumptions:
-    - El negocio no mantiene la trayectoria reciente de ingresos, margen bruto y FCF.
-    - El objetivo bajo recopilado constituye una referencia de escenario, no un precio
-      garantizado.
+    - Se usa el extremo inferior del rango de objetivos publicado el 2026-12-02 como
+      ancla de escenario.
+    - No se modela una caída de ingresos o márgenes porque el paquete no aporta supuestos
+      ni guía que la sustenten.
     rationale: Ancla inferior observada del rango de objetivos de analistas, no valoración
-      intrínseca. Representa el resultado adverso dentro de ese rango si el crecimiento
-      y la mejora de márgenes recientes no se sostienen.
+      intrínseca propia. Representa el extremo adverso del consenso; la evidencia
+      disponible no permite atribuirlo a un supuesto empresarial específico.
     sources:
-    - as_of_date: '2026-11-20'
+    - as_of_date: '2026-12-02'
       name: stockanalysis
       url: https://stockanalysis.com/stocks/rost/forecast/
     target_price: 187
   - falsifiers:
-    - Una reversión sostenida del crecimiento, margen bruto o FCF debilitaría la premisa
-      favorable.
+    - Un método de valoración sustentado en inputs fechados que justifique una ancla
+      inferior o superior.
+    - Información empresarial futura que documente una trayectoria distinta a la implícita
+      en el ancla de consenso.
     id: BULL
     key_assumptions:
-    - Los resultados posteriores respaldan la continuidad de la trayectoria financiera
-      reciente.
-    - El objetivo alto recopilado constituye una referencia de escenario, no un precio
-      garantizado.
+    - Se usa el extremo superior del rango de objetivos publicado el 2026-12-02 como
+      ancla de escenario.
+    - No se extrapola el crecimiento financiero observado ni se asigna un múltiplo
+      no presente en las fuentes.
     rationale: Ancla superior observada del rango de objetivos de analistas, no valoración
-      intrínseca. Representa el resultado favorable dentro de ese rango si se sostienen
-      el crecimiento y la mejora de márgenes y FCF observados.
+      intrínseca propia. Es el extremo favorable del consenso; el crecimiento de ingresos
+      y FCF reportado aporta contexto operativo, pero no demuestra que ese objetivo
+      sea alcanzable.
     sources:
-    - as_of_date: '2026-11-20'
+    - as_of_date: '2026-12-02'
       name: stockanalysis
       url: https://stockanalysis.com/stocks/rost/forecast/
+    - as_of_date: '2026-10-31'
+      name: stockanalysis.com
+      url: https://stockanalysis.com/stocks/rost/financials/
     target_price: 307
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 68
+score_general: 68.53
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-11-20T18:41:31.936364-03:00'
+  calculado_at: '2026-12-02T12:15:24.679627-03:00'
   fuentes:
     stockanalysis: 265.11
-    yfinance: 270.4737
-  mediana: 267.79
+    yfinance: 265.10526
+  mediana: 265.11
   n_fuentes: 2
-  promedio: 267.79
+  promedio: 265.11
   source_references:
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-11-20T18:41:31.936364-03:00'
-    observed_date: '2026-11-20'
+    observed_at: '2026-12-02T12:15:24.679627-03:00'
+    observed_date: '2026-12-02'
     target_price: 265.11
     url: https://stockanalysis.com/stocks/rost/forecast/
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: yfinance
-    observed_at: '2026-11-20T18:41:31.936364-03:00'
-    observed_date: '2026-11-20'
-    target_price: 270.4737
+    observed_at: '2026-12-02T12:15:24.679627-03:00'
+    observed_date: '2026-12-02'
+    target_price: 265.10526
     url: https://finance.yahoo.com/quote/ROST/
   target_high: 307.0
   target_low: 187.0
-tesis_inversion: Ross opera tiendas off-price de ropa y artículos para el hogar en
-  Estados Unidos bajo Ross Dress for Less y dd’s DISCOUNTS. El crecimiento histórico
-  de ingresos, FCF y margen bruto respalda investigar la capacidad de reinversión
-  y la resiliencia del formato, pero el paquete no permite medir penetración, retornos
-  incrementales sobre capital ni la durabilidad de su ventaja competitiva.
+tesis_inversion: Ross opera tiendas de moda y artículos para el hogar de precio descontado
+  bajo Ross Dress for Less y dd’s DISCOUNTS. La evidencia financiera muestra expansión
+  de ingresos y FCF y margen bruto TTM superior a los ejercicios anuales mostrados;
+  sin datos de tiendas, ventas comparables, inversión, ROIC, mercado direccionable
+  o ventaja competitiva, no se puede validar la durabilidad ni la escalabilidad del
+  crecimiento.
 ticker: ROST
 version: '3.0'

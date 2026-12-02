@@ -1,0 +1,30 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Research required; perfil multibaggers no validado'
+- 'Market error: No se valida un error de valoración. El rango de analistas es una
+  referencia observada, no una valoración intrínseca independiente.'
+- 'Thesis: Shell combina operaciones integradas en gas, upstream, marketing, productos
+  químicos y soluciones renovables, según el resumen financiero. La evidencia disponible
+  muestra FCF TTM de USD 37.361 millone'
+generated_at: '2026-12-02T12:27:50.413992-03:00'
+id: ass-dffd597e
+recommendation: REVIEW
+risks:
+- evidencia: El resumen describe actividades de exploración, extracción, gas, GNL,
+    combustibles y productos petroquímicos; no aporta sensibilidad cuantificada a
+    precios.
+  riesgo: Exposición a la volatilidad de los mercados energéticos.
+- evidencia: StockAnalysis reporta variaciones anuales de FCF de -31,84% en FY 2025
+    y +41,49% en TTM al 2026-09-30.
+  riesgo: La trayectoria del FCF no es uniforme.
+- evidencia: Sólo hay una observación de acciones en circulación, al 2026-09-30.
+  riesgo: No se puede verificar con los campos aportados la dilución ni la evolución
+    de acciones a tres años.
+- evidencia: El paquete no incluye cuota de mercado, retornos sobre capital ni resultados
+    de proyectos por segmento.
+  riesgo: La evidencia no permite evaluar ventaja competitiva, penetración de mercado
+    ni retornos incrementales de reinversión.
+score: 67
+status: COMPLETED
+version: '3.0'

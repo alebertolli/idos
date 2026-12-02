@@ -1,148 +1,6 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El volumen de GNL comercializado en 2027 aumenta menos del 3% frente
-      a 2026.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Shell no publica datos comparables de volumen para ambos ejercicios;
-      en ese caso, la predicción se considerará no verificable, no confirmada.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El volumen de GNL comercializado en 2027 aumenta menos del 3% frente a 2026.
-  - Shell no publica datos comparables de volumen para ambos ejercicios; en ese caso,
-    la predicción se considerará no verificable, no confirmada.
-  horizon: medio
-  id: H1-OPP-MB-SHEL
-  opportunity_id: OPP-MB-SHEL
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-03-31'
-    expected: 3.0
-    met: null
-    metric: Variación interanual del volumen de GNL comercializado
-    prediction: En el ejercicio 2027, el volumen de GNL comercializado por Shell será
-      al menos un 3% superior al de 2026, medido con la misma definición y perímetro
-      que la compañía emplee en sus informes anuales.
-    unit: '% mínimo en 2027 frente a 2026'
-  priority: important
-  probability: 0.5
-  rationale: La integración entre producción, licuefacción y comercialización puede
-    facilitar la captura de valor a lo largo de la cadena y compensar variaciones
-    entre segmentos. La tesis no aporta datos para confirmar crecimiento de mercado,
-    capacidad nueva ni ventaja competitiva; por ello, la hipótesis se limita a una
-    mejora observable de volumen, no a rentabilidad.
-  review_trigger: Dejar de creerla si los resultados anuales de 2027 muestran un crecimiento
-    inferior al 3% o si la compañía indica que un cambio de perímetro impide una comparación
-    homogénea.
-  secondary_hypotheses: []
-  statement: La cartera integrada de Shell permitirá aumentar los volúmenes de GNL
-    comercializados en 2027, aunque la evidencia disponible no permite asumir de antemano
-    que ese crecimiento se traduzca en mayores retornos sobre el capital.
-  status: ACTIVE
-  ticker: SHEL
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El FCF comparable de 2027 es igual o superior al de 2026.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La diferencia entre los ejercicios se explica principalmente por reclasificaciones
-      o cambios de perímetro que impidan aplicar la definición indicada.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El FCF comparable de 2027 es igual o superior al de 2026.
-  - La diferencia entre los ejercicios se explica principalmente por reclasificaciones
-    o cambios de perímetro que impidan aplicar la definición indicada.
-  horizon: medio
-  id: H2-OPP-MB-SHEL
-  opportunity_id: OPP-MB-SHEL
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-03-31'
-    expected: -5.0
-    met: null
-    metric: Variación interanual del FCF reportado comparable
-    prediction: El flujo de caja libre reportado para el ejercicio 2027, calculado
-      como flujo de caja de operaciones menos adiciones a propiedades, planta y equipo,
-      será al menos un 5% inferior al valor de 2026, usando cifras en dólares estadounidenses
-      y una definición comparable.
-    unit: '% máximo en 2027 frente a 2026'
-  priority: critical
-  probability: 0.5
-  rationale: La tesis indica que el FCF TTM reportado puede no sostenerse y que la
-    serie anual presenta variaciones importantes sin una atribución clara a crecimiento
-    estructural. Los precios de materias primas, el capital circulante, los impuestos
-    y las inversiones pueden generar oscilaciones; por tanto, una caída interanual
-    es una predicción que permite poner a prueba la sostenibilidad, no una afirmación
-    de deterioro permanente.
-  review_trigger: Dejar de creerla cuando Shell publique los resultados anuales de
-    2027 si el FCF comparable no cae al menos un 5% frente a 2026.
-  secondary_hypotheses: []
-  statement: 'La mejora reciente del flujo de caja libre no bastará por sí sola para
-    demostrar una tendencia estructural: el flujo de caja libre de Shell en 2027 será
-    inferior al de 2026.'
-  status: ACTIVE
-  ticker: SHEL
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: Las adiciones a propiedades, planta y equipo de 2027 superan los USD
-      25.000 millones.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El flujo de caja de operaciones menos esas adiciones es igual o inferior
-      a cero en 2027.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - Las adiciones a propiedades, planta y equipo de 2027 superan los USD 25.000 millones.
-  - El flujo de caja de operaciones menos esas adiciones es igual o inferior a cero
-    en 2027.
-  horizon: medio
-  id: H3-OPP-MB-SHEL
-  opportunity_id: OPP-MB-SHEL
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-03-31'
-    expected: 25000.0
-    met: null
-    metric: Adiciones a propiedades, planta y equipo en 2027
-    prediction: Las adiciones a propiedades, planta y equipo de 2027 no superarán
-      los USD 25.000 millones y el flujo de caja de operaciones menos esas adiciones
-      será positivo en el ejercicio, según los estados financieros anuales.
-    unit: USD millones como máximo; FCF definido como flujo de caja de operaciones
-      menos adiciones, superior a USD 0 millones
-  priority: important
-  probability: 0.5
-  rationale: La tesis plantea que la cartera puede convertir una reinversión disciplinada
-    en retornos sostenibles, pero no ofrece datos suficientes sobre retornos incrementales
-    sobre capital. Un tope observable de inversión permite comprobar disciplina financiera
-    sin confundirla con la creación de valor de los proyectos.
-  review_trigger: Dejar de creerla al publicarse los resultados anuales de 2027 si
-    se incumple cualquiera de los dos umbrales, o antes si Shell anuncia un aumento
-    material y aprobado de inversión que haga inviable el límite.
-  secondary_hypotheses:
-  - H2-OPP-MB-SHEL
-  statement: La reinversión de Shell se mantendrá dentro de un límite compatible con
-    generación de caja positiva, pero los datos disponibles no bastan para concluir
-    que esa reinversión produzca crecimiento rentable.
-  status: ACTIVE
-  ticker: SHEL
-  version: 1
-- confidence: 0.0
-  falsification:
   - condition: La diferencia entre el rendimiento total de SHEL y el del MSCI World
       Energy Index es superior a -5 puntos porcentuales.
     metric: ''
@@ -190,6 +48,172 @@ hypotheses:
   statement: Si Shell no demuestra crecimiento de caja y retornos incrementales verificables,
     su acción tendrá un rendimiento total inferior al de un índice amplio de energía
     durante los próximos doce meses.
+  status: ACTIVE
+  ticker: SHEL
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La producción media de 2027 aumenta menos de un 3% frente al promedio
+      de 2026.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La producción media de 2027 es igual o inferior al promedio de 2026.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: Shell cambia la definición de la métrica y no publica datos que permitan
+      una comparación homogénea.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La producción media de 2027 aumenta menos de un 3% frente al promedio de 2026.
+  - La producción media de 2027 es igual o inferior al promedio de 2026.
+  - Shell cambia la definición de la métrica y no publica datos que permitan una comparación
+    homogénea.
+  horizon: medio
+  id: H1-OPP-MB-SHEL
+  opportunity_id: OPP-MB-SHEL
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-03-31'
+    expected: 3.0
+    met: null
+    metric: Crecimiento de la producción media diaria de hidrocarburos de 2027 frente
+      a 2026
+    prediction: El promedio de producción diaria de hidrocarburos reportado para 2027
+      será al menos un 3% superior al promedio de 2026, usando la misma definición
+      y perímetro de reporte.
+    unit: porcentaje
+  priority: important
+  probability: 0.5
+  rationale: Una cartera integrada puede sostener el crecimiento operativo si los
+    nuevos desarrollos y las rampas de producción compensan los declives de activos
+    maduros. El contexto disponible no confirma este crecimiento ni aporta datos de
+    volúmenes; por ello, la hipótesis requiere validación con las cifras de producción
+    publicadas por Shell.
+  review_trigger: Dejar de creerla si los resultados publicados para el cuarto trimestre
+    de 2027 muestran que el promedio anual de producción no alcanza el crecimiento
+    del 3% frente a 2026, o si Shell anuncia antes un recorte material de producción
+    o de su cartera de proyectos que haga improbable ese umbral.
+  secondary_hypotheses: []
+  statement: La producción total de hidrocarburos de Shell crecerá al menos un 3%
+    en 2027 frente al promedio anual de 2026, apoyada por la entrada en operación
+    o el aumento de producción de proyectos existentes.
+  status: ACTIVE
+  ticker: SHEL
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El FCF TTM reportado para el periodo terminado el 2027-09-30 es inferior
+      a USD 25.000 millones.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El FCF TTM cae por debajo de USD 25.000 millones en dos publicaciones
+      trimestrales consecutivas antes de la fecha objetivo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La cifra solo supera el umbral por una reclasificación contable o un
+      cambio de definición que impida compararla con el dato de partida.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El FCF TTM reportado para el periodo terminado el 2027-09-30 es inferior a USD
+    25.000 millones.
+  - El FCF TTM cae por debajo de USD 25.000 millones en dos publicaciones trimestrales
+    consecutivas antes de la fecha objetivo.
+  - La cifra solo supera el umbral por una reclasificación contable o un cambio de
+    definición que impida compararla con el dato de partida.
+  horizon: medio
+  id: H2-OPP-MB-SHEL
+  opportunity_id: OPP-MB-SHEL
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-11-30'
+    expected: 25000.0
+    met: null
+    metric: FCF TTM al 2027-09-30
+    prediction: El FCF de los doce meses terminados el 2027-09-30 será igual o superior
+      a USD 25.000 millones, medido con la definición de flujo de caja libre que Shell
+      publique y conciliando cualquier cambio metodológico.
+    unit: millones de USD, mínimo
+  priority: critical
+  probability: 0.5
+  rationale: El FCF TTM reportado de USD 37.361 millones al 2026-09-30 proporciona
+    un punto de partida elevado, pero no demuestra por sí solo que sea sostenible.
+    La hipótesis plantea que la combinación de negocios de Shell seguirá convirtiendo
+    operaciones en caja; el umbral inferior reconoce que los precios de materias primas
+    y las necesidades de inversión pueden reducir el resultado.
+  review_trigger: Dejar de creerla cuando un informe trimestral publicado antes del
+    2027-11-30 muestre FCF TTM inferior a USD 25.000 millones y la compañía no atribuya
+    la caída exclusivamente a un elemento excepcional, claramente cuantificado y no
+    recurrente.
+  secondary_hypotheses:
+  - H1-OPP-MB-SHEL
+  statement: Shell mantendrá una generación de flujo de caja libre TTM de al menos
+    USD 25.000 millones hasta el 30 de septiembre de 2027, aunque el dato de partida
+    pueda reflejar condiciones cíclicas favorables.
+  status: ACTIVE
+  ticker: SHEL
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La rentabilidad total de SHEL menos la rentabilidad total de XLE es
+      inferior a 5 puntos porcentuales en la fecha objetivo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: SHEL obtiene una rentabilidad total inferior a la de XLE durante el
+      periodo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La ventaja relativa desaparece al calcular ambas rentabilidades en
+      USD e incluir distribuciones reinvertidas de forma homogénea.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La rentabilidad total de SHEL menos la rentabilidad total de XLE es inferior a
+    5 puntos porcentuales en la fecha objetivo.
+  - SHEL obtiene una rentabilidad total inferior a la de XLE durante el periodo.
+  - La ventaja relativa desaparece al calcular ambas rentabilidades en USD e incluir
+    distribuciones reinvertidas de forma homogénea.
+  horizon: medio
+  id: H3-OPP-MB-SHEL
+  opportunity_id: OPP-MB-SHEL
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-02'
+    expected: 5.0
+    met: null
+    metric: Rentabilidad total relativa de SHEL frente a XLE
+    prediction: Entre el cierre del 2026-12-02 y el cierre del 2027-12-02, la rentabilidad
+      total de SHEL, incluidos dividendos reinvertidos y expresada en USD, superará
+      la de XLE en al menos 5 puntos porcentuales.
+    unit: puntos porcentuales de exceso de rentabilidad
+  priority: important
+  probability: 0.5
+  rationale: Una generación de caja sostenida podría respaldar dividendos y recompras
+    y reducir el riesgo de que el valor dependa exclusivamente de una expansión de
+    múltiplos. Sin embargo, la evidencia disponible no demuestra que SHEL esté infravalorada;
+    la rentabilidad relativa frente a XLE permite someter a prueba si el mercado recompensa
+    su combinación de negocios y sus retornos al accionista.
+  review_trigger: Dejar de creerla en la fecha objetivo si la rentabilidad total relativa
+    de SHEL frente a XLE es inferior a 5 puntos porcentuales, o antes si Shell reduce
+    o suspende distribuciones por una debilidad persistente del flujo de caja.
+  secondary_hypotheses:
+  - H2-OPP-MB-SHEL
+  statement: La acción de Shell ofrecerá una rentabilidad total superior a la del
+    ETF Energy Select Sector SPDR (XLE) durante los doce meses posteriores a la fecha
+    de corte, si conserva una generación de caja significativa.
   status: ACTIVE
   ticker: SHEL
   version: 1

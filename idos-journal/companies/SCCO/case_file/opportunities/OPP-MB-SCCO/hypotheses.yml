@@ -1,60 +1,67 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: La producción de cobre de 2027 resulta inferior a la de 2026.
+  - condition: La producción de cobre de 2027 crece menos de 3% frente a 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El aumento de producción es menor a 3%.
+  - condition: La empresa no publica datos comparables de producción para ambos años
+      antes de la fecha objetivo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La producción de cobre de 2027 resulta inferior a la de 2026.
-  - El aumento de producción es menor a 3%.
+  - La producción de cobre de 2027 crece menos de 3% frente a 2026.
+  - La empresa no publica datos comparables de producción para ambos años antes de
+    la fecha objetivo.
   horizon: medio
   id: H1-OPP-MB-SCCO
   opportunity_id: OPP-MB-SCCO
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
+    deadline: '2028-04-30'
     expected: 3.0
     met: null
-    metric: Crecimiento interanual de producción de cobre
-    prediction: La producción anual de cobre reportada para 2027 será al menos 3%
-      superior a la de 2026.
-    unit: '%'
+    metric: Variación interanual de la producción anual de cobre
+    prediction: La producción de cobre reportada para el año calendario 2027 será
+      al menos 3% superior a la producción reportada para 2026.
+    unit: porcentaje mínimo
   priority: important
   probability: 0.5
-  rationale: La tesis plantea que el crecimiento puede sostenerse mediante reinversión
-    productiva, pero la información disponible no incluye producción, capex ni desglose
-    de proyectos; por tanto, esto es una hipótesis por verificar, no un mecanismo
-    ya confirmado. Un aumento de producción permitiría distinguir crecimiento operativo
-    de uno explicado principalmente por precios.
-  review_trigger: Dejar de creerla si el reporte anual de 2027, o una actualización
-    corporativa que confirme el resultado, muestra crecimiento de producción inferior
-    a 3% frente a 2026.
+  rationale: La tesis identifica la ejecución operativa como un factor clave, pero
+    el material disponible no incluye producción, capacidad ni guía. Por ello, el
+    aumento de producción es una hipótesis que debe verificarse en los reportes operativos,
+    no un hecho establecido.
+  review_trigger: Dejar de creerla si la producción acumulada de 2027 queda por debajo
+    de la de igual período de 2026 en dos reportes trimestrales consecutivos, o si
+    el reporte anual de 2027 confirma crecimiento inferior a 3%.
   secondary_hypotheses: []
-  statement: Southern Copper aumentará su producción anual de cobre en 2027 respecto
-    de 2026, señal de que la reinversión y la ejecución operativa pueden sostener
-    el crecimiento del negocio.
+  statement: SCCO aumentará su producción anual de cobre en 2027 respecto de 2026,
+    señal de que la mejora financiera podrá apoyarse también en ejecución operativa.
   status: ACTIVE
   ticker: SCCO
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El margen operativo anual de 2027 es inferior a 35%.
+  - condition: El flujo de caja libre es negativo en dos o más de esos cuatro trimestres.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El margen cae por debajo de 35% en dos trimestres consecutivos de 2027.
+  - condition: El flujo de caja libre acumulado de los cuatro trimestres es negativo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La empresa cambia la definición o la presentación de la métrica y no
+      ofrece una conciliación que permita comparar los períodos.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen operativo anual de 2027 es inferior a 35%.
-  - El margen cae por debajo de 35% en dos trimestres consecutivos de 2027.
+  - El flujo de caja libre es negativo en dos o más de esos cuatro trimestres.
+  - El flujo de caja libre acumulado de los cuatro trimestres es negativo.
+  - La empresa cambia la definición o la presentación de la métrica y no ofrece una
+    conciliación que permita comparar los períodos.
   horizon: medio
   id: H2-OPP-MB-SCCO
   opportunity_id: OPP-MB-SCCO
@@ -62,118 +69,122 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-03-31'
-    expected: 35.0
+    expected: 3.0
     met: null
-    metric: Margen operativo anual
-    prediction: El margen operativo anual de 2027, calculado como resultado operativo
-      dividido por ingresos, será igual o superior a 35%.
-    unit: '%'
+    metric: Trimestres con flujo de caja libre positivo
+    prediction: El flujo de caja libre acumulado será positivo en al menos tres de
+      los cuatro trimestres comprendidos entre 2027-01-01 y 2027-12-31, usando la
+      definición de flujo de caja libre publicada por la empresa de forma consistente.
+    unit: de 4 trimestres
   priority: critical
   probability: 0.5
-  rationale: La tesis investiga si los márgenes observados hasta septiembre de 2026
-    pueden perdurar. La información proporcionada no cuantifica costes unitarios ni
-    sensibilidad a precios; por ello, la predicción debe contrastarse con estados
-    financieros y no puede atribuirse de antemano a una ventaja de costes. Un margen
-    dentro del umbral indicaría resiliencia financiera durante el período.
-  review_trigger: Dejar de creerla si el reporte anual de 2027 muestra un margen operativo
-    inferior a 35%, usando cifras reportadas y una definición consistente.
+  rationale: El contexto informa flujo de caja libre positivo, pero advierte que su
+    sostenibilidad no está demostrada. La repetición de ese resultado en varios trimestres
+    permitiría evaluar si la mejora financiera se sostiene, aunque por sí sola no
+    probaría retornos atractivos sobre el capital.
+  review_trigger: Dejar de creerla cuando se publiquen dos trimestres consecutivos
+    con flujo de caja libre negativo, o cuando el acumulado anual de 2027 resulte
+    negativo.
   secondary_hypotheses:
   - H1-OPP-MB-SCCO
-  statement: Southern Copper sostendrá en 2027 un margen operativo anual de al menos
-    35%, pese a posibles fluctuaciones de precios y costes.
+  statement: SCCO conservará generación de flujo de caja libre positiva durante la
+    mayor parte de los próximos cuatro trimestres.
   status: ACTIVE
   ticker: SCCO
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El flujo de caja libre acumulado de 2027 es cero o negativo.
+  - condition: Los ingresos consolidados de 2027 crecen menos de 5% respecto de 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El flujo de caja libre es positivo, pero inferior al 10% de los ingresos
-      de 2027.
+  - condition: Los ingresos de 2027 disminuyen respecto de 2026.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: No se publican cifras anuales comparables antes de la fecha objetivo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El flujo de caja libre acumulado de 2027 es cero o negativo.
-  - El flujo de caja libre es positivo, pero inferior al 10% de los ingresos de 2027.
+  - Los ingresos consolidados de 2027 crecen menos de 5% respecto de 2026.
+  - Los ingresos de 2027 disminuyen respecto de 2026.
+  - No se publican cifras anuales comparables antes de la fecha objetivo.
   horizon: medio
   id: H3-OPP-MB-SCCO
   opportunity_id: OPP-MB-SCCO
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 10.0
+    deadline: '2028-04-30'
+    expected: 5.0
     met: null
-    metric: Flujo de caja libre como porcentaje de ingresos
-    prediction: El flujo de caja libre acumulado de 2027 —flujo de efectivo de operaciones
-      menos compras de propiedad, planta y equipo— será positivo y equivaldrá al menos
-      al 10% de los ingresos de 2027.
-    unit: '%'
-  priority: critical
+    metric: Variación interanual de los ingresos anuales
+    prediction: Los ingresos consolidados de 2027 serán al menos 5% superiores a los
+      de 2026, según los estados financieros anuales publicados por la empresa.
+    unit: porcentaje mínimo
+  priority: important
   probability: 0.5
-  rationale: La tesis pregunta si la generación de caja puede sostenerse mediante
-    reinversión productiva. El paquete no incluye capex ni flujo de caja libre cuantificado,
-    así que no permite evaluar esa relación. Una generación positiva después de capex
-    sería evidencia observable de que la operación financia las inversiones sin consumir
-    caja neta en el ejercicio.
-  review_trigger: Dejar de creerla si los estados financieros anuales de 2027 muestran
-    flujo de caja libre inferior al 10% de los ingresos, calculado con la definición
-    indicada.
+  rationale: El contexto reporta una mejora de ingresos, pero no aporta previsiones
+    de producción ni supuestos de precios de los metales. Comparar los ingresos anuales
+    con el año previo permite comprobar si la mejora se mantiene, aunque no separa
+    por sí sola el efecto de volumen del de precio.
+  review_trigger: Dejar de creerla si los ingresos acumulados de 2027 son inferiores
+    a los del mismo período de 2026 en dos reportes trimestrales consecutivos, o si
+    el resultado anual confirma crecimiento menor de 5%.
   secondary_hypotheses:
   - H1-OPP-MB-SCCO
-  - H2-OPP-MB-SCCO
-  statement: Southern Copper generará flujo de caja libre positivo en 2027 y conservará
-    una conversión significativa de ingresos en caja después de inversiones de capital.
+  statement: La mejora de ingresos de SCCO se sostendrá en 2027 y no dependerá únicamente
+    de un trimestre favorable.
   status: ACTIVE
   ticker: SCCO
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total de SCCO es igual o inferior al de COPX durante
-      el período.
+  - condition: El rendimiento total de SCCO iguala o supera el de COPX durante el
+      período.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: SCCO supera a COPX, pero por menos de 5 puntos porcentuales.
+  - condition: La diferencia de rendimiento de SCCO frente a COPX es superior a -5
+      puntos porcentuales.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total de SCCO es igual o inferior al de COPX durante el período.
-  - SCCO supera a COPX, pero por menos de 5 puntos porcentuales.
+  - El rendimiento total de SCCO iguala o supera el de COPX durante el período.
+  - La diferencia de rendimiento de SCCO frente a COPX es superior a -5 puntos porcentuales.
   horizon: medio
   id: H4-OPP-MB-SCCO
   opportunity_id: OPP-MB-SCCO
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-20'
-    expected: 5.0
+    deadline: '2027-12-02'
+    expected: -5.0
     met: null
-    metric: Rendimiento total excedente de SCCO frente a COPX
-    prediction: El rendimiento total de SCCO superará en al menos 5 puntos porcentuales
-      el rendimiento total del ETF Global X Copper Miners (COPX) durante el período
-      indicado.
-    unit: puntos porcentuales
+    metric: Rendimiento total relativo de SCCO frente a COPX
+    prediction: Entre 2026-12-02 y 2027-12-02, el rendimiento total de SCCO, incluidos
+      dividendos, será al menos 5 puntos porcentuales inferior al rendimiento total
+      de COPX durante el mismo período.
+    unit: puntos porcentuales o menos
   priority: informational
   probability: 0.5
-  rationale: La tesis de retornos duraderos solo tendrá respaldo de mercado si la
-    acción supera a una referencia sectorial comparable. No se proporciona valoración,
-    precio objetivo ni evidencia de una prima competitiva; por tanto, esta hipótesis
-    contrasta desempeño relativo y no presupone que SCCO esté barata. El rendimiento
-    total incorpora dividendos para hacer la comparación más completa.
-  review_trigger: Dejar de creerla el 2027-11-20 si la diferencia de rendimiento total
-    entre SCCO y COPX es inferior a 5 puntos porcentuales; usar precios ajustados
-    por distribuciones y la misma moneda y ventana temporal.
+  rationale: La información disponible señala mejoras financieras, pero no aporta
+    datos suficientes para sustentar una ventaja competitiva, retornos incrementales
+    sobre el capital o una valoración atractiva. La hipótesis de rezago relativo pone
+    a prueba si esa falta de evidencia se traduce en un desempeño de mercado inferior;
+    no presupone una caída absoluta de la acción.
+  review_trigger: Dejar de creerla si, al 2027-12-02, SCCO no ha quedado rezagada
+    frente a COPX por al menos 5 puntos porcentuales, o antes si se publican pruebas
+    de retornos incrementales sobre el capital persistentemente superiores al costo
+    de capital.
   secondary_hypotheses:
   - H2-OPP-MB-SCCO
   - H3-OPP-MB-SCCO
-  statement: Entre el 20 de noviembre de 2026 y el 20 de noviembre de 2027, SCCO tendrá
-    un rendimiento total superior al de un índice de compañías mineras de cobre, reflejando
-    que el mercado reconocerá la continuidad de sus resultados.
+  statement: La acción de SCCO tendrá un rendimiento total inferior al de un referente
+    amplio de mineras de metales durante los próximos doce meses, mientras no se compruebe
+    que la mejora financiera es sostenible.
   status: ACTIVE
   ticker: SCCO
   version: 1

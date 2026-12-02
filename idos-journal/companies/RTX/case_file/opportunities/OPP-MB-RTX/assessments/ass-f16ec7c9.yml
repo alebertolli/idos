@@ -1,0 +1,30 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación requerida — perfil multibaggers'
+- 'Market error: No queda validado un error de valoración: hay anclas de consenso
+  observadas, pero no una valoración intrínseca sustentada por método e inputs suficientes.'
+- 'Thesis: RTX combina exposición a aeroespacial comercial y defensa con tres segmentos
+  —Collins Aerospace, Pratt & Whitney y Raytheon— según la descripción del modelo
+  de negocio del resumen financiero. Los dato'
+generated_at: '2026-12-02T12:19:13.017826-03:00'
+id: ass-f16ec7c9
+recommendation: REVIEW
+risks:
+- fuente: StockAnalysis, estados financieros al 2026-09-30.
+  riesgo: 'Apalancamiento: el historial reporta net cash negativo de 29,701 al 2026-09-30;
+    el ratio deuda neta/EBITDA no se valida por incompatibilidad de unidades entre
+    observaciones.'
+- fuente: StockAnalysis, estadísticas al 2026-09-30.
+  riesgo: El current ratio reportado es 1.05 al 2026-09-30; es una observación de
+    liquidez, no una conclusión de solvencia.
+- fuente: StockAnalysis, estados financieros al 2026-09-30.
+  riesgo: La serie de FCF presenta variación entre ejercicios y TTM; el crecimiento
+    TTM reportado no demuestra por sí mismo que el ritmo sea sostenible.
+- fuente: Descripción del modelo de negocio en el resumen financiero.
+  riesgo: La exposición a aviación comercial y defensa puede implicar dinámicas distintas,
+    pero el paquete no contiene desglose suficiente para cuantificar concentración,
+    contratos o riesgos operativos.
+score: 74.09
+status: COMPLETED
+version: '3.0'

@@ -1,116 +1,136 @@
 ## 1. Visión General de la Compañía
 
-Phillips 66 ([[PSX]]) es una compañía integrada de energía con actividades de midstream, químicos, refinación, marketing y combustibles renovables. Su cadena de valor abarca la obtención y gestión de materias primas y créditos regulatorios, la recolección, procesamiento, transporte y almacenamiento de petróleo, gas y líquidos de gas natural (NGL), y la producción y comercialización de combustibles y productos químicos.
+Phillips 66 ([[PSX]]) es una compañía integrada del sector energético. Sus actividades abarcan midstream, químicos, refinación, marketing y combustibles renovables. Su cadena de valor incluye la recepción de materias primas, su transporte y almacenamiento, y su procesamiento en combustibles, productos químicos y otros productos.
 
-Los productos descritos incluyen gasolinas, destilados, combustible de aviación, productos petroquímicos, olefinas, aromáticos, estirénicos, plásticos y químicos especializados. Entre sus clientes figuran compañías de energía y productores de petróleo, gas natural y NGL, así como distribuidores y comercializadores de combustibles.
+La empresa presta servicios de transporte, almacenamiento y terminales para crudo y productos refinados. También recolecta, procesa, transporta, fracciona, almacena y comercializa gas natural y líquidos de gas natural. Entre sus clientes se encuentran productores y comercializadores de crudo, gas y líquidos de gas natural, además de refinerías, compañías energéticas y clientes industriales.
 
-La información de investigación señala presencia en Estados Unidos, Reino Unido, Alemania y mercados internacionales, pero no aporta un desglose geográfico de ingresos o activos. La exposición sectorial comparte factores cíclicos y riesgos con compañías como [[BP]], [[CVX]], [[COP]], [[E]] y [[PBR]]; no todas tienen necesariamente el mismo perfil de negocio o mezcla de segmentos.
+La información disponible describe un negocio diversificado e integrado, pero no especifica el desglose geográfico de operaciones ni de ingresos. **No se proporcionaron datos suficientes para caracterizar con precisión su exposición por región.**
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-Los resultados dependen de la actividad y los márgenes en varios eslabones de la cadena energética:
+Los principales motores económicos descritos en la investigación son:
 
-- **Refinación y marketing:** sensibilidad a los márgenes de refinación, la utilización de plantas, los diferenciales de productos y la demanda de combustibles.
-- **Midstream:** transporte, procesamiento y almacenamiento de petróleo, gas y NGL.
-- **Químicos:** venta de productos petroquímicos y químicos, expuesta a la demanda industrial y a los márgenes del sector.
-- **Combustibles renovables:** exposición a la economía de estos combustibles y a créditos regulatorios.
+- **Midstream:** transporte, almacenamiento, procesamiento y comercialización de hidrocarburos.
+- **Refinación y marketing:** transformación y comercialización de crudo y productos refinados. La rentabilidad depende, entre otros factores, de los diferenciales entre el crudo y los productos refinados, así como de la utilización de las refinerías.
+- **Químicos:** procesamiento y comercialización de productos químicos.
+- **Combustibles renovables:** desarrollo de la unidad de Renewable Fuels y posibles oportunidades de expansión internacional.
 
-El análisis AOIF describe posibles ventajas derivadas de integración de activos, escala, infraestructura logística, relaciones comerciales y materias primas, pero califica el moat como **estrecho**. También clasifica a PSX como líder competitivo; esa valoración no viene acompañada de participación de mercado ni de comparaciones cuantitativas con competidores.
+La escala, la integración de activos, su ubicación, las relaciones comerciales y las marcas pueden aportar ventajas logísticas, de costos y distribución. La evaluación AOIF caracteriza a PSX como un líder competitivo, aunque considera que su moat es **estrecho**. La industria es madura y cíclica: los resultados pueden fluctuar con la demanda, los márgenes de refinación, los precios y diferenciales de materias primas y productos, y los costos de los insumos.
 
-La refinación, la petroquímica y la comercialización de combustibles son actividades cíclicas y sensibles a la oferta, la demanda y los márgenes. En este sentido, PSX comparte riesgos sectoriales con compañías como [[BP]], [[CVX]], [[E]] y [[PBR]]. La amplitud de su cartera puede conectar distintas actividades de la cadena de valor, pero los datos disponibles no permiten determinar cuánto reduce la volatilidad de los resultados ni qué segmentos generan el mayor retorno.
+Entre las compañías del sector que pueden servir como referencias comparativas se encuentran [[BP]], [[CVX]], [[SHEL]], [[TTE]] y [[XOM]]. La información disponible no incluye una comparación cuantitativa de desempeño, participación de mercado o rentabilidad frente a ellas.
 
 ## 3. Perfil Financiero
 
-Las métricas siguientes proceden de los paquetes de investigación y no incluyen, en todos los casos, fuente, período o metodología verificables. Deben tratarse como datos reportados por esos paquetes, no como cifras reconciliadas.
+Las cifras siguientes proceden del conjunto de investigación DDD y deben interpretarse con cautela: algunos cálculos tienen limitaciones de evidencia o comparabilidad. AOIF señala que no recibió estados financieros ni series históricas suficientes para verificar tendencias y métricas de forma independiente.
 
-| Métrica | Valor reportado | Período / referencia | Observaciones |
+| Métrica | Valor informado | Periodo o fecha | Calidad y limitaciones |
 |---|---:|---|---|
-| ROIC | 22,72% | Período no especificado | AOIF; faltan fuente y detalle de cálculo. |
-| Margen operativo | 8,2% | Período no especificado | AOIF; falta desglose por segmento y período. |
-| Crecimiento de ingresos | 27,46% | Período no especificado | AOIF; no se especifican base de comparación ni fuente. |
-| P/E | 7,71x | Período no especificado | AOIF; faltan fecha, precio de referencia y definición de beneficios. |
-| EV/EBITDA | 6,99x | Período no especificado | AOIF; faltan fecha y componentes del cálculo. |
-| FCF yield | 0% | Período no especificado | AOIF; no se proporcionan cifras subyacentes de flujo de caja libre. |
-| Current ratio | 1,34x | TTM al 2026-09-30 | StockAnalysis, [estadísticas de PSX](https://stockanalysis.com/stocks/PSX/statistics/). No cruza el umbral de alerta de 0,5x considerado en DDD. |
-| Cobertura de intereses | 0x reportado | TTM al 2026-09-30 | StockAnalysis, [estadísticas de PSX](https://stockanalysis.com/stocks/PSX/statistics/). Dato no validado: faltan EBIT e intereses para comprobarlo. |
+| Crecimiento de ingresos, CAGR a 3 años | 4,5% | No especificado | Afirmación del resumen DDD; el ratio investigado figura como no disponible por falta de referencias explícitas a los datos de entrada. |
+| Conversión de flujo de caja libre sobre ingreso neto | 98% | No especificado | Afirmación del resumen DDD; no se aportó una serie comparable que permita validarla de forma independiente. |
+| FCF de FY2025 | USD 2.729 millones | FY2025 | Cifra utilizada en el cálculo de crecimiento de FCF; no se adjunta una serie completa. |
+| FCF TTM | USD 12.358 millones | Hasta el 30-09-2026 | Cifra informada por DDD; su comparación con FY2025 puede abarcar periodos y condiciones de negocio distintos. |
+| Crecimiento de FCF calculado | 814,73% | Hasta el 30-09-2026 frente a FY2025 | Calculado como \((FCF_{TTM}/FCF_{FY2025}-1)\times100\). DDD advierte que el resultado puede estar distorsionado por una recuperación posterior a la pandemia y que es muy volátil. |
+| Deuda neta / EBITDA | 0,82x | No especificado | Métrica informada por DDD; sin serie histórica ni conciliación disponible en el material. |
+| Cobertura de intereses | 0 | No especificado | Señalada como riesgo por DDD. No se proporcionan componentes o cálculo; requiere verificación antes de interpretarse. |
+| Ingresos, CAGR a 3 años — ratio investigado | No disponible | Periodo terminado el 30-09-2026 | El cálculo fue descartado por falta de referencias explícitas a sus inputs. |
 
-El análisis DDD reporta beneficio neto de USD 2.107 millones en FY 2024, USD 4.394 millones en FY 2025 y USD 12.567 millones en TTM al 2026-09-30. La comparación entre ejercicios fiscales y TTM no es homogénea y la magnitud del cambio requiere investigar su composición, ciclicidad y posibles partidas no recurrentes.
-
-El mismo análisis indica que el FCF TTM al 2026-09-30 fue muy relevante para la discusión de la tesis, pero no aporta en el resumen una cifra verificable. AOIF señala que no se proporcionaron flujo de caja operativo ni inversión de capital suficientes para evaluar la conversión a FCF. Por ello, la calidad y sostenibilidad del flujo de caja libre permanecen sin establecer.
-
-No se dispone de un desglose suficiente de deuda, vencimientos, coste de financiación, necesidades de inversión ni rentabilidad por segmento para evaluar la estructura de capital.
+DDD asigna una calificación de **A** al dominio de calidad del negocio y destaca generación de efectivo, apalancamiento neto bajo y liquidez creciente. Esta valoración es una conclusión del análisis proporcionado, no una validación independiente de las métricas subyacentes. AOIF considera que la tendencia financiera parece estable, pero señala que faltan datos para evaluar de forma fiable la conversión de caja, la deuda y la rentabilidad.
 
 ## 4. Management y Gobierno Corporativo
 
-La información disponible es insuficiente para evaluar en profundidad al equipo directivo o el gobierno corporativo.
+La información disponible no contiene datos actuales sobre composición del consejo, remuneración, propiedad de insiders, incentivos, historial de asignación de capital ni retornos de proyectos. Por tanto, no es posible evaluar con rigor el gobierno corporativo o la alineación de la dirección con los accionistas.
 
-AOIF califica la calidad de la gestión como **regular**, el alineamiento de insiders como **moderado** y la asignación de capital como **neutral**. Estas clasificaciones no incluyen evidencia sobre desempeño del equipo, remuneración, propiedad accionarial de insiders, recompras, dividendos ni decisiones de inversión.
+AOIF ofrece una evaluación provisional: calidad de management **regular**, asignación de capital **neutral** y alineamiento de insiders **débil**. La propia evaluación advierte que se basa en información incompleta y en la descripción del negocio; no debe considerarse una conclusión respaldada por datos específicos de gobierno corporativo.
 
-No se proporcionan datos sobre la composición, independencia, experiencia o comités del consejo de administración. Por tanto, no es posible extraer una conclusión firme sobre la calidad del liderazgo, los incentivos o la supervisión del board.
+**Pendiente de verificación:** composición y renovación del consejo, estructura de incentivos, propiedad de insiders, decisiones de inversión y retornos de proyectos.
 
 ## 5. Tesis de Inversión
 
-**Caso potencialmente alcista, aún no validado:** PSX combina negocios de midstream, químicos, refinación, marketing y combustibles renovables. La integración de activos, la infraestructura logística, la escala y las relaciones comerciales podrían aportar ventajas operativas y conectar distintas etapas de la cadena de energía. AOIF reporta un ROIC de 22,72%, un margen operativo de 8,2% y crecimiento de ingresos de 27,46%, aunque faltan período, fuente y metodología para verificar estas métricas.
+La tesis alcista proporcionada plantea que PSX podría generar valor si combina la recuperación de márgenes de refinación con una ejecución satisfactoria en midstream y combustibles renovables.
 
-La evolución del beneficio neto reportado —de USD 2.107 millones en FY 2024 a USD 4.394 millones en FY 2025 y USD 12.567 millones en TTM al 2026-09-30— podría reflejar una mejora sustancial de resultados. Sin embargo, al comparar períodos fiscales con un TTM, no se puede concluir que el aumento sea sostenible ni atribuible a crecimiento estructural.
+Elementos que respaldan esta hipótesis:
 
-El precio observado fue USD 282,83 al 2026-10-30, tras una subida reportada de 107,75% en los 12 meses anteriores a esa fecha. El consenso de precio objetivo recopilado al 2026-11-20 fue USD 290,53, con un rango de USD 188 a USD 346. Estos datos reflejan momentum y dispersión de opiniones, pero no demuestran por sí solos que PSX esté infravalorada o sobrevalorada. La investigación no valida un error de valoración y no permite confirmar una oportunidad multibagger.
+- El modelo integrado y diversificado combina infraestructura y comercialización con negocios cíclicos de refinación y químicos.
+- DDD informa un apalancamiento neto de 0,82x EBITDA y una conversión de FCF del 98% del ingreso neto. Estas cifras son indicativas, pero necesitan confirmación con estados financieros y periodos comparables.
+- DDD identifica la mejora de los márgenes de refinación y el desarrollo de Renewable Fuels como posibles catalizadores.
+- El consenso recopilado por DDD presenta un objetivo medio de **USD 287,32**, dentro de un rango de **USD 188–346**. Frente al precio de **USD 251** citado en ese análisis, el objetivo medio implica una posible diferencia al alza. Tanto el precio de referencia como el consenso están fechados en el material el **2 de diciembre de 2026** y requieren verificación antes de usarse como cotización actual.
 
-PSX puede compararse, con las debidas diferencias de mezcla de negocio, con compañías del sector como [[BP]], [[CVX]], [[E]] y [[PBR]]. La exposición común a márgenes energéticos y condiciones macroeconómicas hace relevantes los factores sectoriales, pero no sustituye un análisis específico de PSX.
+**Hipótesis de inversión, no hecho confirmado:** el mercado podría estar subvalorando la capacidad de generación de efectivo de PSX. La hipótesis depende de que los márgenes se recuperen y de que el negocio renovable aporte crecimiento; no queda demostrada únicamente por la diferencia entre el precio citado y los objetivos de analistas.
+
+La clasificación DDD de la oportunidad es **“Crecimiento de flujo de caja”**, con una puntuación general de 77. Estas son evaluaciones del análisis de entrada, no métricas financieras auditadas.
 
 ## 6. Riesgos y Contra-Tesis
 
-- **Ciclicidad y sostenibilidad de resultados:** el fuerte aumento del beneficio reportado puede deberse, en parte, a condiciones de mercado cíclicas o partidas no recurrentes. La comparación entre FY y TTM dificulta interpretar la tendencia.
-- **Volatilidad de márgenes y materias primas:** variaciones en los precios de crudo, gas, NGL y otros insumos pueden afectar inventarios, márgenes y capital de trabajo. AOIF clasifica los riesgos de negocio y macro como de impacto y probabilidad altos.
-- **Riesgo por segmento:** menores márgenes de refinación, químicos o marketing, cambios en oferta y demanda, menor utilización de plantas o variaciones en diferenciales de productos podrían deteriorar resultados.
-- **Conversión a FCF no demostrada:** faltan datos suficientes de flujo operativo, inversión de capital y FCF para determinar si las ganancias se convierten en caja disponible y sostenible.
-- **Calidad de los datos financieros:** las métricas AOIF no incluyen referencias completas a período y fuente. El dato de cobertura de intereses de 0x TTM al 2026-09-30 cruza el umbral de 2,0x señalado en DDD, pero no está validado por falta de EBIT e intereses.
-- **Riesgo de valoración:** no hay estimación propia de valor intrínseco ni detalle suficiente para contrastar múltiplos con beneficios normalizados. El rango de objetivos de analistas, USD 188–346 al 2026-11-20, muestra divergencia, pero no identifica cuál estimación es correcta.
-- **Riesgo de integración y resiliencia:** la tesis de resiliencia asociada al modelo integrado sería cuestionada si los resultados desagregados por segmento muestran que las actividades no compensan sus respectivas caídas.
+La contra-tesis es que la generación de efectivo y la valoración pueden depender de condiciones cíclicas que no se mantengan. La integración y diversificación no eliminan la exposición a márgenes de refinación, demanda energética, regulación o transición energética.
 
-**Falsadores a seguir:**
+Riesgos identificados:
 
-1. Períodos comparables posteriores muestran que el FCF TTM al 2026-09-30 no es sostenible.
-2. La desagregación por segmentos contradice la hipótesis de resiliencia derivada del modelo integrado.
-3. Datos reconciliados muestran que la mejora del beneficio depende principalmente de condiciones cíclicas o partidas no recurrentes.
+- **Compresión de márgenes de refinación:** una caída de los diferenciales entre crudo y productos refinados, o de la utilización de las refinerías, podría reducir la rentabilidad.
+- **Demanda y transición energética:** una desaceleración económica, mejoras de eficiencia o cambios estructurales en el uso de combustibles fósiles podrían afectar volúmenes y márgenes.
+- **Precios del crudo:** DDD incluye una caída prolongada de los precios del crudo entre los falsadores de la tesis. El impacto dependerá también de cómo evolucionen los diferenciales de productos y los costos de las materias primas.
+- **Regulación:** cambios adversos en EE. UU. o la UE podrían aumentar costos o dificultar la expansión de combustibles renovables. AOIF también señala posibles costos regulatorios en midstream.
+- **Cobertura de intereses:** DDD reporta una ratio de 0 y marca una alerta de cobertura inferior a 2,0. La cifra es lo bastante atípica como para requerir comprobación del cálculo y de los datos de entrada.
+- **Dilución potencial:** DDD señala posible dilución futura, pero indica que no dispone de datos históricos de acciones que permitan evaluar la tendencia.
+
+**Falsadores propuestos en la investigación:** una caída prolongada de los precios del crudo y cambios regulatorios adversos en EE. UU. o la UE. La tesis alcista también perdería fuerza si persistieran márgenes bajos o se retrasara la expansión de Renewable Fuels.
 
 ## 7. Catalizadores y Timeline
 
-| Catalizador | Fecha esperada | Posible impacto | Qué verificar |
-|---|---|---|---|
-| Resultados posteriores al período reportado | Sin fecha concreta en los datos; posterior al TTM al 2026-09-30 | Aclararía si la mejora de ingresos, beneficios y FCF es sostenible en períodos comparables. | Resultados comparables, FCF, partidas no recurrentes y evolución de márgenes. |
-| Progreso por segmentos y reinversión | Sin fecha concreta en los datos | Ayudaría a identificar qué actividades impulsan el crecimiento y si la reinversión genera retornos adecuados. | Contribución por segmento, necesidades de capital, rendimiento de inversiones y márgenes. |
+Las fechas de los catalizadores no están especificadas. Las referencias disponibles están fechadas el **2 de diciembre de 2026** y no establecen un calendario de ejecución o de publicación de resultados.
 
-Los datos de precio y consenso tienen referencias temporales distintas: precio observado al 2026-10-30 y consenso recopilado al 2026-11-20. No se especifican fechas de publicación de resultados, inversiones o decisiones corporativas concretas.
+| Catalizador | Fecha esperada | Impacto potencial | Evidencia y condición |
+|---|---|---|---|
+| Mejora sostenida de los márgenes de refinación | No especificada | Positivo para generación de efectivo y valoración si se mantiene | Identificado por DDD como catalizador; depende de diferenciales y condiciones operativas. |
+| Desarrollo de Renewable Fuels | No especificada | Potencialmente positivo si genera crecimiento rentable | DDD menciona desarrollo y expansión internacional; no se proporcionan hitos, inversiones ni fechas. |
+| Recuperación de márgenes de refinación en el escenario alcista | Horizonte del escenario: 02-12-2027 | El escenario BULL asume una mejora de 5 puntos porcentuales | Supuesto de escenario de DDD, no previsión confirmada. |
+| Crecimiento asociado a renovables en el escenario alcista | Horizonte del escenario: 02-12-2027 | El escenario BULL asume crecimiento de ingresos del 6% anual impulsado por renovables | Supuesto de escenario de DDD, no dato observado. |
 
 ## 8. Marco de Valoración
 
-No existe una valoración intrínseca estimada con rigor en los datos disponibles. AOIF reporta P/E de 7,71x, EV/EBITDA de 6,99x y FCF yield de 0%, pero no aporta fecha, fuente, precio de referencia ni cifras subyacentes suficientes para comprobar esos múltiplos. El paquete DDD concluye que no se valida un error de valoración.
+AOIF concluye que no puede estimar el valor intrínseco con rigor con la información disponible. Faltan precio de mercado verificable, estados financieros recientes, deuda neta, flujo de caja normalizado y supuestos explícitos suficientemente documentados. Su evaluación del margen de seguridad es **insuficiente**.
 
-Para una evaluación futura sería apropiado combinar:
+Un análisis posterior debería normalizar la generación de caja a través del ciclo y distinguir entre los segmentos, en particular las actividades de refinación, midstream, químicos y combustibles renovables. Los supuestos más relevantes para la sensibilidad serían:
 
-- **Valoración por suma de partes:** estimar por separado los negocios de midstream, químicos, refinación, marketing y combustibles renovables, teniendo en cuenta que su ciclicidad y perfil de caja pueden diferir.
-- **Beneficios y flujos normalizados:** utilizar períodos comparables y ajustar por condiciones cíclicas o partidas no recurrentes antes de aplicar múltiplos o estimar FCF.
-- **Análisis de reinversión:** contrastar ROIC, inversión de capital y FCF por segmento para evaluar cuánto crecimiento requiere capital adicional y qué retorno genera.
-- **Sensibilidad a variables operativas:** probar escenarios para márgenes de refinación y químicos, utilización de capacidad, diferenciales de productos, demanda y costes de materias primas. Los datos actuales no permiten cuantificar estas sensibilidades.
+- Márgenes y diferenciales de refinación, así como utilización de capacidad.
+- Volúmenes, tarifas y utilización de activos midstream.
+- Inversión y rentabilidad de proyectos de Renewable Fuels.
+- Costos operativos, regulatorios y de capital.
+- Deuda neta, costo de financiación y conversión de beneficios en flujo de caja.
 
-Como referencias observadas, no como estimaciones propias de valor intrínseco, DDD presenta dos escenarios al 2026-11-20 con horizonte al 2027-11-20: USD 188 en el escenario bajista y USD 346 en el alcista. Se describen como extremos del rango de objetivos de analistas, no como resultados de una valoración independiente. El consenso reportado fue USD 290,53, frente a un precio de USD 282,83 al 2026-10-30. Por las diferencias de fecha y la ausencia de supuestos comparables, estas cifras no bastan para calcular un margen de seguridad.
+DDD recopiló el siguiente rango de consenso, fechado el **2 de diciembre de 2026**:
+
+| Referencia de consenso | Precio objetivo |
+|---|---:|
+| Bajo | USD 188 |
+| Medio | USD 287,32 |
+| Alto | USD 346 |
+| Precio de referencia citado en DDD | USD 251 |
+
+El rango no equivale a una valoración intrínseca ni a un pronóstico propio. Los escenarios BEAR y BULL replican referencias de consenso y usan supuestos ilustrativos: el escenario bajista contempla una caída de 5 puntos porcentuales en márgenes y mayores costos regulatorios en midstream; el alcista supone una mejora de 5 puntos en márgenes y crecimiento de ingresos del 6% anual por renovables. Las fuentes de precios objetivo de los escenarios figuran como no especificadas en el material.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Qué proporción de los resultados TTM al 2026-09-30 proviene de condiciones cíclicas o partidas no recurrentes?
-2. ¿Cuáles son el ROIC, las necesidades de reinversión y la rentabilidad de cada segmento, con fuente, período y metodología?
-3. ¿Cuál es la cifra de FCF para períodos comparables y cómo se reconcilia con flujo de caja operativo e inversión de capital?
-4. ¿Qué explica el dato reportado de cobertura de intereses de 0x? ¿Cuáles son los valores de EBIT e intereses utilizados?
-5. ¿Cómo se distribuyen ingresos, activos, beneficios y flujo de caja por segmento y geografía?
-6. ¿Qué deuda tiene PSX, cuándo vence, cuál es su coste y qué flexibilidad financiera conserva?
-7. ¿Cuáles son las políticas de remuneración, la propiedad accionarial de insiders, el historial de asignación de capital y la composición del consejo?
-8. ¿Qué supuestos de beneficios normalizados y crecimiento sostienen los múltiplos reportados de P/E y EV/EBITDA?
-9. ¿La integración de activos produce una reducción observable de volatilidad entre segmentos, o los resultados siguen dominados por los mismos ciclos?
-10. ¿Cómo se comparan, en métricas homogéneas y por segmento, las ventajas competitivas y los riesgos de PSX con los de [[BP]], [[CVX]], [[E]] y [[PBR]]?
+1. ¿Cuáles son los ingresos, márgenes, deuda neta, inversiones y flujos de caja más recientes por segmento?
+2. ¿Puede reconciliarse el FCF TTM de USD 12.358 millones con el FCF de FY2025 de USD 2.729 millones? ¿Qué parte del cambio refleja recuperación cíclica u otros factores temporales?
+3. ¿Cómo se calcularon el CAGR de ingresos del 4,5%, la conversión de FCF del 98% y la ratio de cobertura de intereses de 0? ¿Qué periodos y definiciones se utilizaron?
+4. ¿Cuál es la composición de deuda, su vencimiento y su costo? ¿Cómo se calcula exactamente la ratio de deuda neta/EBITDA de 0,82x?
+5. ¿Qué exposición tiene PSX a distintos diferenciales de crudo y productos refinados, y cuál es la sensibilidad de beneficios ante cambios en esos diferenciales?
+6. ¿Cuáles son los hitos, necesidades de capital, capacidad prevista y retornos esperados de la unidad Renewable Fuels y de sus planes de expansión internacional?
+7. ¿Qué datos actuales permiten evaluar la asignación de capital, la remuneración, la propiedad de insiders y la composición del consejo?
+8. ¿Cuál ha sido la evolución histórica del número de acciones y existe evidencia de dilución reciente o prevista?
+9. ¿Cuál es la cotización verificable y la metodología detrás del consenso de USD 188–346? ¿Qué analistas y fechas de actualización incluye?
+10. ¿Qué diferencias operativas y financieras explican la posición de PSX frente a comparables como [[BP]], [[CVX]], [[SHEL]], [[TTE]] y [[XOM]]?
+
+### Fuentes disponibles en el material de investigación
+
+- Stock Analysis, información financiera de PSX, consultada el 02-12-2026: https://stockanalysis.com/stocks/psx/financials/
+- Stock Analysis, estadísticas de PSX, consultadas el 02-12-2026: https://stockanalysis.com/stocks/PSX/statistics/
+- Stock Analysis, pronóstico de PSX, consultado el 02-12-2026: https://stockanalysis.com/stocks/psx/forecast/
+- Yahoo Finance, página de PSX, consultada el 02-12-2026: https://finance.yahoo.com/quote/PSX/
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[BKR|Baker Hughes Company]], [[BP|BP p.l.c.]], [[COP|ConocoPhillips]], [[CVX|Chevron Corporation]], [[E|Eni S.p.A.]], [[EQNR|Equinor ASA]], [[HAL|Halliburton Company]], [[OXY|Occidental Petroleum Corporation]], [[PBR|Petróleo Brasileiro S.A. - Petrobras]], [[TS|Tenaris S.A.]]
+- **Same Sector**: [[BKR|Baker Hughes Company]], [[BP|BP p.l.c.]], [[COP|ConocoPhillips]], [[CVX|Chevron Corporation]], [[E|Eni S.p.A.]], [[EQNR|Equinor ASA]], [[GLNG|Golar LNG Limited]], [[HAL|Halliburton Company]], [[OXY|Occidental Petroleum Corporation]], [[PBR|Petróleo Brasileiro S.A. - Petrobras]], [[SHEL|Shell plc]], [[SLB|SLB N.V.]], [[TS|Tenaris S.A.]], [[TTE|TotalEnergies SE]], [[UGP|Ultrapar Participações S.A.]], [[VIST|Vista Energy, S.A.B. de C.V.]], [[XOM|ExxonMobil Holdings Corporation]], [[YPF|YPF Sociedad Anónima]]
+- **Same Industry**: [[UGP|Ultrapar Participações S.A.]]

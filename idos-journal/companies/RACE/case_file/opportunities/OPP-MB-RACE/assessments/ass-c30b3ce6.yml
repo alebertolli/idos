@@ -1,0 +1,32 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación fundamental requerida; evidencia disponible insuficiente
+  para concluir sobre valoración intrínseca.'
+- 'Market error: No se puede validar un error de valoración con la evidencia disponible.'
+- 'Thesis: Ferrari combina un modelo de automóviles de lujo de alto desempeño con
+  actividades de posventa, repuestos, motores y licencias de marca, según el resumen
+  financiero. La evidencia histórica muestra cre'
+generated_at: '2026-12-02T12:13:26.433504-03:00'
+id: ass-c30b3ce6
+recommendation: REVIEW
+risks:
+- evidencia: El paquete incluye cotización y objetivos de analistas, pero no un método
+    de valoración con inputs operativos fechados.
+  fuente: Resumen financiero, observaciones de mercado al 2026-12-01 y 2026-12-02.
+  riesgo: La evidencia no permite medir valoración intrínseca ni expectativas operativas
+    implícitas.
+- evidencia: La serie de caja/inversiones y deuda no aporta una base de EBITDA compatible
+    y fechada en las mismas unidades; sólo hay una observación de acciones en circulación.
+  fuente: Stock Analysis, series financieras y estadísticas al 2026-09-30.
+  riesgo: No se puede evaluar plenamente apalancamiento y dilución con los datos disponibles.
+- evidencia: La volatilidad a 90 días reportada es 26.8708% para el período 2025-12-01/2026-12-01.
+  fuente: Yahoo Finance, historial de RACE al 2026-12-01.
+  riesgo: La volatilidad observada puede generar variaciones relevantes de precio.
+- evidencia: No se incluyen datos comparativos de competidores, cuota, precios, pedidos
+    ni retención de clientes.
+  fuente: Paquete de investigación y resumen financiero al 2026-12-02.
+  riesgo: La ventaja competitiva y su erosión no pueden verificarse con el paquete.
+score: 67.94
+status: COMPLETED
+version: '3.0'

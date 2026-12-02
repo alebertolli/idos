@@ -1,0 +1,40 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación fundamental requerida; evidencia mixta'
+- 'Market error: No se valida un error de valoración con la evidencia del paquete;
+  los objetivos de analistas son referencias observadas, no una valoración intrínseca
+  propia.'
+- 'Thesis: Starbucks combina una escala internacional y un modelo que incluye tiendas,
+  café empacado y bebidas listas para consumir, con una generación de FCF positiva
+  en FY2026. Sin embargo, el crecimiento de i'
+generated_at: '2026-12-02T12:23:54.312707-03:00'
+id: ass-c2bbccce
+recommendation: REVIEW
+risks:
+- analisis: El margen bruto reportado bajó de 27,43% en FY2023 a 22,56% en FY2026.
+    El paquete no desglosa las causas ni permite determinar si la tendencia se estabilizó.
+  fuente: https://stockanalysis.com/stocks/sbux/financials/
+  periodo: FY2023–FY2026
+  riesgo: Erosión de rentabilidad bruta
+- analisis: Los ingresos reportados aumentaron de 35.976 en FY2023 a 37.911 en FY2026,
+    en unidades reportadas por la fuente. No hay datos del paquete sobre crecimiento
+    comparable de tiendas, precios o volumen.
+  fuente: https://stockanalysis.com/stocks/sbux/financials/
+  periodo: FY2023–FY2026
+  riesgo: Crecimiento histórico moderado
+- analisis: La deuda total reportada fue 22.436 y el efectivo e inversiones 3.864
+    al 2026-09-27; no se puede calcular el ratio solicitado net_debt_ebitda porque
+    EBITDA no figura entre sus inputs configurados. La fuente también reporta interest_coverage_ratio
+    igual a 0, pero no aporta aquí los componentes para validar esa cifra.
+  fuente: https://stockanalysis.com/stocks/sbux/financials/
+  periodo: '2026-09-27'
+  riesgo: Apalancamiento y cobertura no plenamente validados
+- analisis: El paquete no incluye historial de acciones diluidas, retornos sobre capital,
+    tamaño del mercado direccionable, penetración ni datos para evaluar la erosión
+    competitiva. Estas ausencias limitan la evaluación de reinversión, management
+    y asignación de capital.
+  riesgo: Información incompleta sobre capital y mercado
+score: 68
+status: COMPLETED
+version: '3.0'
