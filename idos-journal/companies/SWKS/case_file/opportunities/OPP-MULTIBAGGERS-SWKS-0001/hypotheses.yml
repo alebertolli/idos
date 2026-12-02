@@ -1,141 +1,140 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Los ingresos del trimestre más reciente reportado con fecha de cierre
-      igual o anterior a 2027-06-30 crecen menos del 5% interanual.
+  - condition: Los ingresos reportados para FY 2027 son iguales o inferiores a los
+      de FY 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Los ingresos de ese trimestre disminuyen interanualmente.
+  - condition: El crecimiento interanual de ingresos en FY 2027 es inferior al 5%.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Los ingresos del trimestre más reciente reportado con fecha de cierre igual o
-    anterior a 2027-06-30 crecen menos del 5% interanual.
-  - Los ingresos de ese trimestre disminuyen interanualmente.
+  - Los ingresos reportados para FY 2027 son iguales o inferiores a los de FY 2026.
+  - El crecimiento interanual de ingresos en FY 2027 es inferior al 5%.
   horizon: medio
   id: H1-OPP-MULTIBAGGERS-SWKS-0001
   opportunity_id: OPP-MULTIBAGGERS-SWKS-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-06-30'
+    deadline: '2027-11-30'
     expected: 5.0
     met: null
-    metric: Variación interanual de los ingresos trimestrales
-    prediction: En el trimestre más reciente reportado con fecha de cierre igual o
-      anterior a 2027-06-30, los ingresos serán al menos un 5% superiores a los del
-      mismo trimestre del año anterior, comparados sobre bases contables equivalentes.
+    metric: crecimiento de ingresos de FY 2027 frente a FY 2026
+    prediction: En los resultados de FY 2027, los ingresos serán al menos un 5% superiores
+      a los ingresos reportados para FY 2026.
     unit: porcentaje mínimo
   priority: critical
   probability: 0.5
-  rationale: Una recuperación de la demanda de los productos de la compañía podría
-    traducirse en crecimiento de ingresos. Sin embargo, la información aportada no
-    identifica mercados finales, productos o cartera de pedidos que permitan respaldar
-    esa recuperación; esta hipótesis debe tratarse como una posibilidad por comprobar,
-    no como una conclusión.
-  review_trigger: Dejar de creerla si el reporte financiero disponible al 2027-06-30
-    muestra crecimiento interanual inferior al 5% en el trimestre más reciente con
-    cierre reportado igual o anterior a esa fecha.
+  rationale: La tesis alcista depende de que el negocio de semiconductores analógicos
+    y de señal mixta recupere demanda. El contexto indica que los ingresos disminuyeron
+    frente a FY 2025, pero no aporta datos por producto, cliente o mercado que permitan
+    identificar qué segmento impulsaría una recuperación. Por ello, la hipótesis se
+    limita a una prueba observable de crecimiento agregado.
+  review_trigger: Dejar de creerla si el informe anual de FY 2027, o una comunicación
+    oficial anterior que presente resultados anuales comparables, muestra crecimiento
+    de ingresos inferior al 5% frente a FY 2026.
   secondary_hypotheses: []
-  statement: Skyworks recuperará crecimiento interanual de ingresos, señal de que
-    la demanda de sus soluciones analógicas y de conectividad inalámbrica está dejando
-    atrás el descenso reciente.
+  statement: Skyworks volverá a crecer en ingresos durante FY 2027, señal de que la
+    contracción reciente empieza a revertirse.
   status: ACTIVE
   ticker: SWKS
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El margen de FCF de los últimos doce meses es inferior al 12% en la
-      información financiera disponible al 2027-09-30.
+  - condition: El margen de FCF de FY 2027 mejora menos de 2 puntos porcentuales frente
+      a FY 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El FCF de los últimos doce meses es cero o negativo en esa información.
+  - condition: El FCF de FY 2027 es negativo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen de FCF de los últimos doce meses es inferior al 12% en la información
-    financiera disponible al 2027-09-30.
-  - El FCF de los últimos doce meses es cero o negativo en esa información.
+  - El margen de FCF de FY 2027 mejora menos de 2 puntos porcentuales frente a FY
+    2026.
+  - El FCF de FY 2027 es negativo.
   horizon: medio
   id: H2-OPP-MULTIBAGGERS-SWKS-0001
   opportunity_id: OPP-MULTIBAGGERS-SWKS-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-09-30'
-    expected: 12.0
+    deadline: '2027-11-30'
+    expected: 2.0
     met: null
-    metric: Margen de FCF de los últimos doce meses
-    prediction: En la información financiera publicada hasta 2027-09-30, el flujo
-      de caja libre de los últimos doce meses —flujo de caja operativo menos inversiones
-      en propiedades y equipo— será al menos el 12% de los ingresos de los mismos
-      doce meses.
-    unit: porcentaje mínimo de ingresos
+    metric: variación del margen de FCF de FY 2027 frente a FY 2026
+    prediction: El margen de FCF de FY 2027 será al menos 2 puntos porcentuales superior
+      al margen de FCF de FY 2026, calculados con la misma definición de FCF y los
+      ingresos reportados de cada ejercicio.
+    unit: puntos porcentuales, mínimo
   priority: critical
   probability: 0.5
-  rationale: La recuperación de ingresos podría elevar la generación de caja si se
-    mantiene el control de costes y de la inversión de capital. El contexto señala
-    un descenso reciente del FCF, pero no aporta cifras, desglose de inversiones ni
-    evidencia suficiente para concluir que esa mejora ocurrirá.
-  review_trigger: Dejar de creerla si los estados financieros publicados hasta el
-    2027-09-30 muestran un margen de FCF de los últimos doce meses inferior al 12%.
+  rationale: La tesis requiere que la recuperación de ingresos se traduzca en generación
+    sostenible de FCF, no solo en ventas. El contexto informa que el FCF fue menor
+    que en FY 2025 y que la compañía tenía efectivo e inversiones de 2,606.0 y liquidez
+    corriente de 5.01x al 2026-10-02; esos datos describen liquidez, pero no demuestran
+    por sí solos una mejora de la conversión de ingresos en caja.
+  review_trigger: Dejar de creerla si los resultados anuales de FY 2027 muestran una
+    mejora del margen de FCF inferior a 2 puntos porcentuales frente a FY 2026, o
+    FCF negativo.
   secondary_hypotheses:
   - H1-OPP-MULTIBAGGERS-SWKS-0001
-  statement: Skyworks mejorará su generación de caja y alcanzará un margen de flujo
-    de caja libre positivo de al menos el 12% en los últimos doce meses.
+  statement: Skyworks mejorará su generación de caja operativa en relación con sus
+    ventas durante FY 2027.
   status: ACTIVE
   ticker: SWKS
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total de SWKS menos el rendimiento total del SOX entre
-      las fechas indicadas es inferior a 10 puntos porcentuales.
+  - condition: El rendimiento total de SWKS no supera al del índice Nasdaq Semiconductor
+      en el periodo indicado.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: SWKS registra un rendimiento total igual o inferior al del SOX en ese
-      periodo.
+  - condition: La diferencia de rendimiento total entre SWKS y el índice es inferior
+      a 5 puntos porcentuales.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total de SWKS menos el rendimiento total del SOX entre las fechas
-    indicadas es inferior a 10 puntos porcentuales.
-  - SWKS registra un rendimiento total igual o inferior al del SOX en ese periodo.
+  - El rendimiento total de SWKS no supera al del índice Nasdaq Semiconductor en el
+    periodo indicado.
+  - La diferencia de rendimiento total entre SWKS y el índice es inferior a 5 puntos
+    porcentuales.
   horizon: medio
   id: H3-OPP-MULTIBAGGERS-SWKS-0001
   opportunity_id: OPP-MULTIBAGGERS-SWKS-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-01'
-    expected: 10.0
+    deadline: '2027-12-02'
+    expected: 5.0
     met: null
-    metric: Rendimiento total de SWKS menos rendimiento total del SOX
-    prediction: Entre el cierre del mercado del 2026-12-01 y el del 2027-12-01, el
-      rendimiento total de SWKS, incluidos dividendos, superará en al menos 10 puntos
-      porcentuales el rendimiento total del índice SOX durante el mismo periodo.
-    unit: puntos porcentuales mínimos en doce meses
-  priority: important
+    metric: rendimiento total de SWKS menos rendimiento total del índice Nasdaq Semiconductor
+    prediction: Entre el cierre del 2026-12-02 y el cierre del 2027-12-02, el rendimiento
+      total de SWKS superará al del índice Nasdaq Semiconductor en al menos 5 puntos
+      porcentuales.
+    unit: puntos porcentuales, mínimo
+  priority: informational
   probability: 0.5
-  rationale: Si los inversores perciben una recuperación operativa y financiera, la
-    acción podría obtener un rendimiento superior al de sus pares sectoriales. El
-    contexto no proporciona valoración, precio de referencia ni evidencia que permita
-    afirmar que la acción está infravalorada; por ello, esta predicción mide rendimiento
-    relativo y no presupone una valoración concreta.
-  review_trigger: Dejar de creerla al cierre del 2027-12-01 si la diferencia de rendimiento
-    total entre SWKS y SOX desde el cierre del 2026-12-01 es inferior a 10 puntos
-    porcentuales.
+  rationale: 'Una recuperación verificable de ingresos y FCF podría mejorar las expectativas
+    del mercado sobre la capacidad de Skyworks para superar la contracción. Sin datos
+    aportados sobre valoración actual, múltiplos o ventaja competitiva, esta hipótesis
+    no presupone que la acción esté barata: propone únicamente una comparación futura
+    de rendimiento relativo.'
+  review_trigger: Dejar de creerla el 2027-12-02 si el rendimiento total de SWKS,
+    incluidos dividendos, no supera al del índice Nasdaq Semiconductor en al menos
+    5 puntos porcentuales.
   secondary_hypotheses:
   - H1-OPP-MULTIBAGGERS-SWKS-0001
   - H2-OPP-MULTIBAGGERS-SWKS-0001
-  statement: La acción de Skyworks superará al índice PHLX Semiconductor Sector (SOX)
-    durante los doce meses posteriores al 2026-12-01, en línea con una eventual mejora
-    de las expectativas sobre crecimiento y caja.
+  statement: Si el mercado empieza a reconocer una recuperación operativa y financiera,
+    la acción de Skyworks tendrá un rendimiento superior al del índice Nasdaq Semiconductor
+    durante los próximos doce meses.
   status: ACTIVE
   ticker: SWKS
   version: 1

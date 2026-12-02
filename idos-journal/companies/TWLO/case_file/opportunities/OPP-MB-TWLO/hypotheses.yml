@@ -1,196 +1,190 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento de ingresos del ejercicio fiscal 2027 es inferior al
-      8% interanual.
+  - condition: Los ingresos del trimestre finalizado el 2027-03-31 aumentan menos
+      de un 5% interanual.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La empresa reporta ingresos del ejercicio fiscal 2027 inferiores a
-      los del ejercicio fiscal 2026.
+  - condition: La compañía informa una contracción interanual de ingresos en ese trimestre.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El crecimiento de ingresos del ejercicio fiscal 2027 es inferior al 8% interanual.
-  - La empresa reporta ingresos del ejercicio fiscal 2027 inferiores a los del ejercicio
-    fiscal 2026.
-  horizon: medio
+  - Los ingresos del trimestre finalizado el 2027-03-31 aumentan menos de un 5% interanual.
+  - La compañía informa una contracción interanual de ingresos en ese trimestre.
+  horizon: corto
   id: H1-OPP-MB-TWLO
   opportunity_id: OPP-MB-TWLO
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 8.0
+    deadline: '2027-05-15'
+    expected: 5.0
     met: null
-    metric: Crecimiento interanual de ingresos del ejercicio fiscal 2027
-    prediction: En el ejercicio fiscal 2027, los ingresos totales reportados crecerán
-      al menos un 8% respecto al ejercicio fiscal 2026.
+    metric: Crecimiento interanual de ingresos trimestrales
+    prediction: En el trimestre finalizado el 2027-03-31, los ingresos reportados
+      crecerán al menos un 5% interanual, medidos en dólares y sobre la base comparable
+      que presente la compañía.
     unit: porcentaje mínimo
   priority: critical
   probability: 0.5
-  rationale: La tesis atribuye a Twilio una oferta amplia de APIs y software para
-    comunicaciones, marketing, centros de interacción y autenticación. Si la adopción
-    y el uso de esos productos siguen creciendo, los ingresos deberían expandirse;
-    sin datos cuantificados de mercado direccionable o penetración, esta hipótesis
-    debe validarse mediante resultados reportados.
-  review_trigger: Dejar de creerla si Twilio reporta crecimiento de ingresos inferior
-    al 8% para el ejercicio fiscal 2027 o si, antes de esa fecha, revisa a la baja
-    su perspectiva de crecimiento anual por debajo de ese umbral.
+  rationale: El contexto disponible señala crecimiento de ingresos y una oferta que
+    abarca mensajería, voz, email, marketing, centros de interacción y autenticación.
+    La amplitud de la plataforma podría sostener la demanda, pero el paquete no aporta
+    tasas de crecimiento ni evidencia de penetración de mercado; la hipótesis debe
+    comprobarse con resultados publicados.
+  review_trigger: Dejar de creerla si el informe del trimestre finalizado el 2027-03-31
+    muestra crecimiento interanual inferior al 5%, o si la compañía comunica antes
+    de esa fecha una reducción de su previsión de ingresos que haga improbable alcanzar
+    ese umbral.
   secondary_hypotheses: []
-  statement: Twilio mantendrá un crecimiento de ingresos de al menos un dígito alto,
-    señal de que la demanda de sus servicios de comunicaciones e interacción con clientes
-    sigue expandiéndose.
+  statement: Twilio mantendrá un crecimiento interanual positivo de ingresos, compatible
+    con una demanda sostenida por sus servicios de comunicaciones y software de interacción
+    con clientes.
   status: ACTIVE
   ticker: TWLO
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El margen bruto GAAP del ejercicio fiscal 2027 cae más de 1 punto porcentual
-      frente al ejercicio fiscal 2026.
+  - condition: El margen de FCF de los últimos doce meses hasta el 2027-03-31 es inferior
+      al 5%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La empresa atribuye una reducción sostenida del margen a mayores costos
-      de prestación de servicios o a una mezcla de ingresos menos rentable.
+  - condition: El FCF acumulado de los últimos doce meses hasta el 2027-03-31 es negativo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen bruto GAAP del ejercicio fiscal 2027 cae más de 1 punto porcentual frente
-    al ejercicio fiscal 2026.
-  - La empresa atribuye una reducción sostenida del margen a mayores costos de prestación
-    de servicios o a una mezcla de ingresos menos rentable.
-  horizon: medio
+  - El margen de FCF de los últimos doce meses hasta el 2027-03-31 es inferior al
+    5%.
+  - El FCF acumulado de los últimos doce meses hasta el 2027-03-31 es negativo.
+  horizon: corto
   id: H2-OPP-MB-TWLO
   opportunity_id: OPP-MB-TWLO
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: -1.0
+    deadline: '2027-05-15'
+    expected: 5.0
     met: null
-    metric: Variación del margen bruto GAAP del ejercicio fiscal 2027 frente al ejercicio
-      fiscal 2026
-    prediction: El margen bruto GAAP del ejercicio fiscal 2027 será como máximo 1
-      punto porcentual inferior al margen bruto GAAP del ejercicio fiscal 2026.
-    unit: puntos porcentuales, como límite inferior
+    metric: Margen de FCF de los últimos doce meses
+    prediction: El margen de FCF de los últimos doce meses hasta el 2027-03-31 será
+      igual o superior al 5%, calculado como FCF dividido por ingresos del mismo periodo,
+      utilizando la definición de FCF divulgada por Twilio.
+    unit: porcentaje mínimo
   priority: critical
   probability: 0.5
-  rationale: La tesis identifica la compresión reciente del margen bruto como un riesgo
-    para la durabilidad del crecimiento y la mejora del flujo de caja libre. Si la
-    empresa conserva una economía unitaria adecuada, el margen bruto reportado debería
-    mantenerse cerca del nivel de referencia del ejercicio fiscal 2026.
-  review_trigger: Dejar de creerla si los resultados del ejercicio fiscal 2027 muestran
-    una caída del margen bruto GAAP superior a 1 punto porcentual respecto al ejercicio
-    fiscal 2026; también si la empresa comunica antes de esa fecha que espera una
-    reducción estructural mayor.
+  rationale: El contexto indica que la compañía ya presenta FCF positivo, pero no
+    aporta cifras ni demuestra que sea sostenible. Una conversión de ingresos en caja
+    que se mantenga sería evidencia observable de que el crecimiento no está deteriorando
+    materialmente la generación de caja.
+  review_trigger: Dejar de creerla si el informe correspondiente al trimestre finalizado
+    el 2027-03-31 muestra un margen de FCF de los últimos doce meses inferior al 5%
+    o un FCF acumulado negativo.
   secondary_hypotheses:
   - H1-OPP-MB-TWLO
-  statement: Twilio preservará su margen bruto, evitando que la expansión o composición
-    de sus servicios deteriore materialmente la economía unitaria.
+  statement: Twilio conservará una generación de flujo de caja libre positiva y material,
+    sin que la expansión del negocio dependa de sacrificar de forma marcada la rentabilidad
+    de caja.
   status: ACTIVE
   ticker: TWLO
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El margen de flujo de caja libre del ejercicio fiscal 2027 es inferior
-      al 10%.
+  - condition: La tasa divulgada para el trimestre es inferior al 100%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El flujo de caja libre del ejercicio fiscal 2027 es negativo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La empresa deja de reportar una cifra comparable de flujo de caja libre
-      y no proporciona datos suficientes para calcularla.
+  - condition: La compañía deja de divulgar una métrica comparable y los datos segmentados
+      disponibles muestran una contracción interanual del gasto de clientes existentes.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen de flujo de caja libre del ejercicio fiscal 2027 es inferior al 10%.
-  - El flujo de caja libre del ejercicio fiscal 2027 es negativo.
-  - La empresa deja de reportar una cifra comparable de flujo de caja libre y no proporciona
-    datos suficientes para calcularla.
-  horizon: medio
+  - La tasa divulgada para el trimestre es inferior al 100%.
+  - La compañía deja de divulgar una métrica comparable y los datos segmentados disponibles
+    muestran una contracción interanual del gasto de clientes existentes.
+  horizon: corto
   id: H3-OPP-MB-TWLO
   opportunity_id: OPP-MB-TWLO
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 10.0
+    deadline: '2027-05-15'
+    expected: 100.0
     met: null
-    metric: Margen de flujo de caja libre del ejercicio fiscal 2027
-    prediction: El margen de flujo de caja libre del ejercicio fiscal 2027 será al
-      menos del 10%, calculado como flujo de caja libre reportado dividido por ingresos
-      reportados del mismo ejercicio.
-    unit: porcentaje mínimo de los ingresos
-  priority: critical
+    metric: Tasa de expansión neta en dólares de clientes existentes
+    prediction: La tasa de expansión neta en dólares de clientes existentes del trimestre
+      finalizado el 2027-03-31, si Twilio la divulga con una definición comparable,
+      será de al menos el 100%.
+    unit: porcentaje mínimo
+  priority: important
   probability: 0.5
-  rationale: La tesis señala una mejora reciente del flujo de caja libre, pero advierte
-    que podría no traducirse en crecimiento duradero si se debilita la economía unitaria
-    o persiste la presión sobre el margen bruto. La conversión de ingresos en caja
-    y la evolución del margen bruto permiten contrastar si la mejora es consistente.
-  review_trigger: Dejar de creerla si los resultados del ejercicio fiscal 2027 muestran
-    un margen de flujo de caja libre inferior al 10% o flujo de caja libre negativo.
-    Si cambia la definición de la métrica, suspender la hipótesis hasta poder reconstruir
-    una serie comparable.
+  rationale: La plataforma cubre varios canales y funciones de interacción, lo que
+    podría permitir que clientes existentes adopten más productos o casos de uso.
+    Sin embargo, el contexto no aporta una métrica de retención ni evidencia de adopción
+    cruzada, por lo que esta explicación causal debe verificarse directamente.
+  review_trigger: Dejar de creerla si la tasa comparable del trimestre finalizado
+    el 2027-03-31 es inferior al 100%; si la métrica deja de divulgarse, suspender
+    la conclusión hasta contar con una medida alternativa verificable, en vez de tratar
+    la falta de datos como confirmación.
   secondary_hypotheses:
   - H1-OPP-MB-TWLO
-  - H2-OPP-MB-TWLO
-  statement: La mejora del flujo de caja libre será sostenible y no dependerá únicamente
-    de recortes o de una contracción de la inversión necesaria para sostener el negocio.
+  statement: La expansión dentro de la base de clientes de Twilio seguirá compensando
+    parcialmente la presión de precios, la pérdida de clientes o la menor actividad
+    de uso, si estos factores se producen.
   status: ACTIVE
   ticker: TWLO
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total de TWLO supera al Nasdaq-100 por menos de 10 puntos
-      porcentuales durante el periodo especificado.
+  - condition: La rentabilidad total de TWLO menos la rentabilidad total del Nasdaq-100
+      es inferior a 5 puntos porcentuales en el periodo definido.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El rendimiento total de TWLO es inferior o igual al del Nasdaq-100
-      durante el periodo especificado.
+  - condition: TWLO obtiene una rentabilidad total negativa y no supera al Nasdaq-100
+      por al menos 5 puntos porcentuales.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total de TWLO supera al Nasdaq-100 por menos de 10 puntos porcentuales
-    durante el periodo especificado.
-  - El rendimiento total de TWLO es inferior o igual al del Nasdaq-100 durante el
-    periodo especificado.
+  - La rentabilidad total de TWLO menos la rentabilidad total del Nasdaq-100 es inferior
+    a 5 puntos porcentuales en el periodo definido.
+  - TWLO obtiene una rentabilidad total negativa y no supera al Nasdaq-100 por al
+    menos 5 puntos porcentuales.
   horizon: medio
   id: H4-OPP-MB-TWLO
   opportunity_id: OPP-MB-TWLO
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-20'
-    expected: 10.0
+    deadline: '2027-12-02'
+    expected: 5.0
     met: null
-    metric: Rendimiento total de TWLO menos rendimiento total del Nasdaq-100
-    prediction: Entre el cierre del 2026-11-20 y el cierre del 2027-11-19, el rendimiento
-      total de TWLO superará al del Nasdaq-100 en al menos 10 puntos porcentuales.
+    metric: Rentabilidad total relativa de TWLO frente al Nasdaq-100
+    prediction: Entre el cierre del 2026-12-02 y el cierre del 2027-12-02, la rentabilidad
+      total de TWLO, incluidos dividendos si los hubiera, superará en al menos 5 puntos
+      porcentuales la del Nasdaq-100.
     unit: puntos porcentuales mínimos
   priority: important
   probability: 0.5
-  rationale: Una expansión de ingresos acompañada por flujo de caja libre sostenible
-    podría mejorar la percepción del mercado sobre la calidad del crecimiento. Sin
-    evidencia suficiente para afirmar una ventaja competitiva, retornos sobre capital
-    o una valoración intrínseca, la hipótesis se limita a una predicción relativa
-    y medible de rendimiento bursátil.
-  review_trigger: Dejar de creerla al cierre del 2027-11-19 si TWLO no ha superado
-    al Nasdaq-100 por al menos 10 puntos porcentuales; abandonarla antes si los resultados
-    publicados hasta entonces falsan H1 o H3.
+  rationale: Un crecimiento sostenido acompañado de FCF positivo podría reducir la
+    incertidumbre sobre la calidad del crecimiento y favorecer una reevaluación del
+    negocio. El contexto no proporciona valoración, expectativas del mercado ni una
+    referencia de consenso; por ello, esta hipótesis no presupone que TWLO esté barata
+    y se contrasta únicamente mediante rentabilidad relativa observable.
+  review_trigger: Dejar de creerla el 2027-12-02 si la rentabilidad total relativa
+    acumulada desde el 2026-12-02 es inferior a 5 puntos porcentuales, o antes si
+    TWLO incumple los umbrales de H1 y H2 en resultados publicados.
   secondary_hypotheses:
   - H1-OPP-MB-TWLO
-  - H3-OPP-MB-TWLO
-  statement: Si Twilio entrega crecimiento y generación de caja verificables, su acción
-    superará al Nasdaq-100 durante los próximos doce meses.
+  - H2-OPP-MB-TWLO
+  statement: Si Twilio sostiene el crecimiento de ingresos y la generación de FCF
+    planteados, sus acciones ofrecerán una rentabilidad total superior a la del Nasdaq-100
+    durante los doce meses siguientes a la fecha de corte.
   status: ACTIVE
   ticker: TWLO
   version: 1

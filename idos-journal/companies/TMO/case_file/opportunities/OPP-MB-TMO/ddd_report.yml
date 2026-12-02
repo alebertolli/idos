@@ -1,89 +1,98 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - La estabilidad del margen bruto entre FY 2025 y TTM es consistente con resiliencia
-    operativa, pero no demuestra por sí sola ventaja competitiva sostenible.
-  - El FCF TTM positivo es favorable para la generación de caja, pero no permite inferir
-    crecimiento estructural al compararlo directamente con un año fiscal.
-  - 'Ingresos reportados: USD 44,556 millones en FY 2025 y USD 44,915 millones en
-    FY 2022; margen bruto reportado: 41.26% TTM al 2026-09-26. Fuente: https://stockanalysis.com/stocks/tmo/financials/;
-    períodos terminados 2025-12-31, 2022-12-31 y 2026-09-26.'
-  - 'FCF reportado: USD 7,596 millones TTM y USD 6,293 millones FY 2025. Fuente: https://stockanalysis.com/stocks/tmo/financials/;
-    períodos terminados 2026-09-26 y 2025-12-31.'
-  - 'La cotización reportada fue USD 697.00 al 2026-10-30. Fuente: https://finance.yahoo.com/quote/TMO/;
-    observación al 2026-10-30.'
-  - 'El resumen financiero informa objetivos de analistas entre USD 590 y USD 830
-    al 2026-11-20. Fuente: https://stockanalysis.com/stocks/tmo/forecast/; observación
-    al 2026-11-20.'
+  - La relación entre FCF TTM y beneficio neto TTM indica conversión de caja superior
+    al 100% para ese período, sin establecer persistencia.
+  - El apalancamiento calculado está por debajo del umbral de 4.0x definido en el
+    paquete, sujeto a las bases reportadas.
+  - Ingresos TTM de 47,351 millones y FCF TTM de 7,596 millones, ambos con período
+    terminado el 2026-09-26, según Stock Analysis.
+  - Margen bruto TTM de 41.26% y EBITDA TTM de 12,130 millones, período terminado
+    el 2026-09-26, según Stock Analysis.
+  - Precio de USD 680.32 al 2026-12-01 y rango de objetivos de analistas de USD 590–830
+    al 2026-12-02.
   preguntas_abiertas:
-  - ¿Cuál es el crecimiento orgánico por segmento y cuánto proviene de adquisiciones,
-    precios, volumen o divisas?
-  - ¿Qué ROIC y retornos incrementales obtiene la empresa sobre reinversión y adquisiciones?
-  - ¿Cuál es el tamaño y la penetración de los mercados relevantes, y qué evidencia
-    cuantifica la ventaja competitiva o su erosión?
-  - ¿Cuál es la tendencia comparable de acciones diluidas y el valor válido de cobertura
-    de intereses?
-catalizadores_previos: &id001 []
+  - ¿Cuál es el crecimiento orgánico por segmento y qué parte proviene de adquisiciones
+    o divisas?
+  - ¿Cuál es el mercado direccionable, la penetración y la cuota competitiva por negocio?
+  - ¿Qué retornos incrementales sobre capital obtiene la compañía y cómo asigna capital
+    entre inversión, adquisiciones, deuda y accionistas?
+  - ¿Cuáles son el gasto por intereses y la serie histórica comparable de acciones
+    diluidas?
+catalizadores_previos: &id001
+- descripcion: ''
+  generated_at: '2026-11-20T19:47:57.231212-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-TMO
+  probabilidad_anterior: null
+- descripcion: ''
+  generated_at: '2026-11-20T19:47:57.231212-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-TMO
+  probabilidad_anterior: null
 clasificacion_oportunidad:
-  categoria: Investigación fundamental requerida
-  justificacion: El paquete asigna perfil MULTIBAGGERS y discovery_score de 78.26,
-    pero esa puntuación no mide probabilidad de retorno ni sustituye la evaluación
-    fundamental. La evidencia permite revisar varios ratios, aunque faltan datos para
-    validar crecimiento de FCF comparable y evolución de acciones.
+  categoria: Research requerido; evidencia fundamental parcial
+  justificacion: El paquete contiene métricas financieras y datos de mercado, pero
+    no evidencia suficiente sobre mercado direccionable, penetración, retornos sobre
+    capital, gestión o expectativas operativas para validar una tesis completa.
 comparativa_catalizadores: []
 dominio_business_quality:
-  analisis: El modelo de negocio comprende cuatro segmentos y presencia internacional
-    según el resumen financiero. El margen bruto TTM fue 41.26% al 2026-09-26 frente
-    a 41.08% en FY 2025, pero el paquete no incluye ROIC, inversión de capital, adquisiciones
-    desglosadas, mercado direccionable, penetración ni métricas de erosión competitiva;
-    por ello no permite cuantificar moat, reinversión o retornos incrementales.
-  rating: Calidad operativa observable, con validación incompleta de crecimiento y
-    retornos sobre capital
+  analisis: El modelo comprende cuatro segmentos y opera internacionalmente según
+    el resumen financiero, pero no hay evidencia suficiente para evaluar mercado direccionable,
+    penetración, moat, reinversión o retornos sobre capital. El FCF TTM positivo y
+    el margen bruto reportado son datos favorables de capacidad financiera, no una
+    prueba de ventaja sostenible.
+  rating: Calidad no plenamente validada
 dominio_catalizadores:
-- catalizador: Una actualización financiera que confirme crecimiento de FCF en períodos
-    comparables ayudaría a validar la recuperación de caja.
-  hito: Comparar FCF de períodos anuales de duración equivalente; el paquete no aporta
-    una fecha futura para ese hito.
-- catalizador: La confirmación de crecimiento de ingresos y estabilidad o mejora de
-    margen bruto respaldaría la calidad del mecanismo de crecimiento.
-  hito: Revisar la siguiente divulgación financiera disponible; no se proporcionó
-    calendario.
+- catalizador: Conversión de crecimiento de ingresos en caja
+  detalle: La comparación futura de ingresos y FCF en períodos homogéneos ayudaría
+    a verificar si el FCF TTM reportado refleja una mejora sostenida.
+- catalizador: Evolución de márgenes
+  detalle: El margen bruto TTM es 41.26%; observar su trayectoria en períodos posteriores
+    permitiría evaluar estabilidad o presión.
+- catalizador: Reducción de deuda neta
+  detalle: La deuda neta reportada aumentó entre FY 2025 y el período actual; una
+    serie posterior permitiría comprobar si se revierte esa evolución.
+- catalizador: Actualización de expectativas de analistas
+  detalle: El rango observado de objetivos ofrece referencias de mercado que pueden
+    contrastarse con nuevas estimaciones fechadas.
 dominio_esg_supply_chain: {}
 dominio_financial_health: {}
 dominio_growth: {}
 dominio_management: {}
 dominio_riesgos:
-- evidencia: StockAnalysis, financials; ingresos FY 2022 y FY 2025, períodos terminados
-    2022-12-31 y 2025-12-31.
-  riesgo: 'Crecimiento de ingresos débil en la ventana anual comparable disponible:
-    FY 2025 quedó por debajo de FY 2022.'
-- evidencia: StockAnalysis, financials y statistics; datos al 2026-09-26.
-  riesgo: Deuda neta reportada de USD 35.309 mil millones al 2026-09-26 y apalancamiento
-    calculado de aproximadamente 2.91x EBITDA TTM.
-- evidencia: El paquete aporta una observación de acciones en circulación, no una
-    serie histórica.
-  riesgo: No hay historial de acciones diluidas o en circulación que permita evaluar
-    dilución o crecimiento del número de acciones.
-- evidencia: StockAnalysis, statistics; TTM terminado 2026-09-26.
-  riesgo: La cobertura de intereses reportada como cero no permite una lectura fiable
-    sin aclarar metodología o disponibilidad del dato.
+- detalle: La deuda neta reportada equivale a aproximadamente 2.91x EBITDA; el paquete
+    no aporta gasto por intereses verificable para calcular cobertura.
+  riesgo: Apalancamiento y costo financiero
+- detalle: El FCF TTM reportado es superior al de FY 2025, pero los períodos no son
+    iguales y la serie incluye variaciones interanuales.
+  riesgo: Durabilidad del flujo de caja
+- detalle: No hay información del paquete sobre participación, precios, retención
+    de clientes, innovación o intensidad competitiva que permita medir erosión.
+  riesgo: Deterioro competitivo o de márgenes
+- detalle: Se dispone de objetivos de analistas, pero no de estimaciones operativas
+    detalladas ni de un método de valoración defendible.
+  riesgo: Expectativas y valoración insuficientemente documentadas
 error_mercado:
-  catalizador_cambio: La evidencia suministrada no identifica catalizadores corporativos
-    fechados; resultados financieros futuros que confirmen o contradigan la evolución
-    de ingresos, márgenes y FCF podrían cambiar la lectura.
-  conclusion_error_valoracion: No se puede validar un error de valoración con los
-    datos disponibles. El rango de analistas es una referencia observada, no una valoración
-    fundamental defendible.
-  consenso_actual: La cotización reportada es USD 697.00 al 2026-10-30; el consenso
-    de objetivos observado el 2026-11-20 tiene media y mediana de USD 756.52, con
-    rango USD 590–830. Son datos observados, no estimaciones propias de valor intrínseco.
-  hipotesis_contraria: El mercado podría estar subestimando la resiliencia del negocio
-    si el FCF TTM y la estabilidad del margen bruto persisten; podría estar sobreestimando
-    el crecimiento si no se recuperan ingresos y FCF comparables.
-  razonamiento: Los ingresos FY 2025 fueron inferiores a FY 2022, mientras que el
-    FCF TTM reportado supera FY 2025; estos períodos no son comparables en duración.
-    El crecimiento compuesto de ingresos FY 2022–FY 2025 calculado es levemente negativo.
-generated_at: '2026-11-20T19:47:57.231212-03:00'
+  catalizador_cambio: La evidencia de crecimiento sostenido de ingresos y FCF, junto
+    con márgenes y deuda observables en períodos comparables, permitiría evaluar si
+    cambian las expectativas.
+  conclusion_error_valoracion: 'No se valida un error de valoración: los objetivos
+    de analistas son anclas observadas, no una valoración intrínseca, y faltan expectativas
+    operativas verificables.'
+  consenso_actual: 'Precio observado de USD 680.32 al 2026-12-01; consenso de precio
+    objetivo de analistas: media y mediana USD 755.12, rango USD 590–830 al 2026-12-02.'
+  hipotesis_contraria: El consenso podría no reflejar una recuperación sostenida del
+    flujo de caja libre; el FCF TTM reportado supera el de FY 2025, mientras que no
+    hay evidencia operativa suficiente para determinar su durabilidad.
+  razonamiento: La cotización subió 16.2642% en los doce meses terminados el 2026-12-01;
+    sin embargo, no se dispone de previsiones de ingresos, beneficios o múltiplos
+    comparables para contrastar el precio con expectativas fundamentales.
+generated_at: '2026-12-02T12:51:08.247272-03:00'
 integridad_tesis: {}
 opinion_valoracion: ''
 opp_id: OPP-MB-TMO
@@ -117,11 +126,11 @@ prompt_inputs:
   insider_ownership: 0
   name: Thermo Fisher Scientific Inc.
   operating_margin: 19.06
-  pe_ratio: 35.29
+  pe_ratio: 35.68
   products: ''
   revenue: 47350000000.0
   revenue_growth: 8.27
-  roic: 9.0
+  roic: 9.42
   sector: Healthcare
   ticker: TMO
 ratios_investigados:
@@ -130,27 +139,33 @@ ratios_investigados:
   metric: revenue_cagr_3y_pct
   period_end: '2025-12-31'
   sources:
-  - name: StockAnalysis
+  - name: stockanalysis.com
     url: https://stockanalysis.com/stocks/tmo/financials/
   status: unavailable
   unit: percent
   value: null
-- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
-    a sus inputs de evidencia.
+- formula: Crecimiento de FCF reportado por la fuente; no recalculado
+  inputs:
+    fcf_growth_history:
+      TTM: 24.3
+  limitations: La fuente reporta el crecimiento TTM; el paquete no especifica la base
+    de comparación exacta. No se interpreta como crecimiento anual comparable calculado.
   metric: fcf_growth_pct
-  period_end: '2025-12-31'
+  period_end: '2026-09-26'
   sources:
-  - name: StockAnalysis
+  - name: stockanalysis.com
     url: https://stockanalysis.com/stocks/tmo/financials/
-  status: unavailable
+  status: reported
   unit: percent
-  value: null
+  value: 24.3
 - limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
     a sus inputs de evidencia.
   metric: fcf_conversion_pct
   period_end: '2026-09-26'
   sources:
-  - name: StockAnalysis
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/TMO/statistics/
+  - name: stockanalysis.com
     url: https://stockanalysis.com/stocks/tmo/financials/
   status: unavailable
   unit: percent
@@ -160,11 +175,9 @@ ratios_investigados:
   metric: net_debt_ebitda
   period_end: '2026-09-26'
   sources:
-  - name: StockAnalysis
-    period_end: '2026-09-26'
+  - name: stockanalysis.com
     url: https://stockanalysis.com/stocks/tmo/financials/
-  - name: StockAnalysis
-    period_end: '2026-09-26'
+  - name: stockanalysis.com
     url: https://stockanalysis.com/stocks/TMO/statistics/
   status: unavailable
   unit: x
@@ -172,13 +185,13 @@ ratios_investigados:
 - formula: (diluted_shares_t / diluted_shares_t-1) - 1
   inputs:
     shares_outstanding: 370520000.0
-  limitations: Falta una observación histórica compatible de acciones diluidas o en
-    circulación para el período comparativo; una sola cifra no permite calcular dilución
-    interanual.
+  limitations: Falta una serie fechada de acciones diluidas o acciones en circulación
+    para el período comparable anterior; el valor actual aislado no permite calcular
+    dilución interanual.
   metric: dilution_yoy_pct
   period_end: '2026-09-26'
   sources:
-  - name: StockAnalysis
+  - name: stockanalysis.com
     url: https://stockanalysis.com/stocks/TMO/statistics/
   status: unavailable
   unit: percent
@@ -214,7 +227,7 @@ ratios_investigados:
   unit: percent
   value: null
 research_input_snapshot:
-  analysis_as_of_date: '2026-11-20'
+  analysis_as_of_date: '2026-12-02'
   business_model: 'Thermo Fisher Scientific Inc. provides life sciences solutions,
     analytical instruments, specialty diagnostics, and laboratory products and biopharma
     services internationally. It operates through four segments: Life Sciences Solutions,
@@ -240,13 +253,387 @@ research_input_snapshot:
     Scientific Inc. was founded in 1956 and is headquartered in Waltham, Massachusetts.'
   capital_allocation: N/A
   ceo_tenure: 0
-  current_price: 697.0
-  current_price_as_of_date: '2026-10-30'
+  current_price: 680.3200073242188
+  current_price_as_of_date: '2026-12-01'
   current_price_source: yfinance
   debt_maturity_profile: N/A
   debt_to_equity: 0.75
   excess_return_roic_wacc: null
-  existing_wiki: ''
+  existing_wiki: '## 1. Visión General de la Compañía
+
+
+    **Thermo Fisher Scientific Inc. (TMO)** es un proveedor global diversificado de
+    productos y servicios para ciencias de la vida, investigación biomédica, diagnóstico
+    y desarrollo y producción de fármacos. Su oferta incluye instrumentos, reactivos,
+    consumibles, soluciones analíticas y servicios. Atiende, entre otros, a empresas
+    farmacéuticas y biotecnológicas, laboratorios clínicos, hospitales y redes de
+    diagnóstico.
+
+
+    La compañía participa en varias etapas de la cadena de valor: desarrolla o adquiere
+    tecnologías y productos, obtiene materias primas y componentes, fabrica instrumentos
+    y consumibles, y ofrece soluciones y servicios a clientes de investigación y salud.
+    La información disponible describe una presencia internacional, pero no ofrece
+    un desglose geográfico cuantitativo.
+
+
+    TMO opera en un sector relacionado con las ciencias de la vida y la salud. Entre
+    las compañías relacionadas figuran [[DHR]], [[ABT]], [[ABBV]], [[AMGN]], [[AZN]],
+    [[BIIB]], [[BMY]], [[GILD]], [[GSK]], [[JNJ]] y [[LLY]].
+
+
+    ## 2. Modelo de Negocio y Posición Competitiva
+
+
+    ### Fuentes de ingresos y drivers
+
+
+    Los principales motores de demanda identificados son:
+
+
+    - Volumen de investigación científica y gasto en I+D de los clientes.
+
+    - Demanda de instrumentos, reactivos y consumibles.
+
+    - Utilización de la capacidad instalada en laboratorios.
+
+    - Necesidad de soluciones para descubrimiento, desarrollo y producción de fármacos
+    y vacunas.
+
+    - Demanda de servicios y productos para laboratorios clínicos y redes de diagnóstico.
+
+
+    ### Ventajas competitivas
+
+
+    La evaluación suministrada caracteriza la amplitud del moat como **amplia** y
+    la posición competitiva como **líder**. Las ventajas propuestas son un catálogo
+    extenso, marcas y reputación, relaciones de largo plazo con los clientes, una
+    red global de distribución y una oferta diversificada. Estas características pueden
+    favorecer la venta cruzada y la continuidad de las relaciones comerciales, aunque
+    el material disponible no cuantifica su impacto en retención, precios o retornos
+    sobre capital.
+
+
+    La industria se beneficia de tendencias estructurales como la investigación biomédica,
+    la biotecnología y la medicina de precisión. Sin embargo, esa exposición no elimina
+    la sensibilidad a los presupuestos de investigación, la utilización de laboratorios
+    o los ciclos de inversión de los clientes.
+
+
+    ### Competencia y vínculos sectoriales
+
+
+    [[DHR]] es una compañía relacionada del sector. TMO también comparte exposición
+    a tendencias de investigación, desarrollo de fármacos y diagnóstico con empresas
+    farmacéuticas y biotecnológicas como [[ABBV]], [[AMGN]], [[AZN]], [[BIIB]], [[BMY]],
+    [[GILD]], [[GSK]], [[JNJ]] y [[LLY]]. La información recibida no permite comparar
+    cuotas de mercado, márgenes o crecimiento frente a competidores concretos.
+
+
+    ## 3. Perfil Financiero
+
+
+    Los datos financieros recibidos combinan períodos y fechas de corte distintos.
+    No deben interpretarse como una serie homogénea ni como evidencia de crecimiento
+    estructural.
+
+
+    | Métrica | Valor reportado | Período o fecha | Observaciones |
+
+    |---|---:|---|---|
+
+    | Crecimiento de ingresos | 8,27% | Período no especificado | Valor incluido en
+    AOIF; no se proporcionan metodología ni período de referencia. |
+
+    | Margen operativo | 19,06% | Período no especificado | Valor incluido en AOIF;
+    no se especifica período. |
+
+    | ROIC | 9,0% | Período no especificado | Valor incluido en AOIF; no se especifica
+    período ni método de cálculo. |
+
+    | Margen bruto | Estable | FY 2025 frente a TTM | La estabilidad reportada es
+    compatible con resiliencia operativa, pero no la demuestra por sí sola. |
+
+    | Ingresos | FY 2025 por debajo de FY 2022 | Años fiscales terminados el 2025-12-31
+    y 2022-12-31 | Señala debilidad en esa ventana anual comparable; no se facilita
+    la serie de valores. |
+
+    | Flujo de caja libre (FCF) | TTM positivo y superior al FCF de FY 2025 | TTM
+    frente a FY 2025 | Períodos no equivalentes; no permite concluir que el FCF esté
+    creciendo. |
+
+    | Deuda neta | USD 35.309 mil millones | 2026-09-26 | Dato atribuido a StockAnalysis.
+    |
+
+    | Apalancamiento calculado | Aproximadamente 2,91× EBITDA | 2026-09-26 | Cálculo
+    reportado en el análisis suministrado; no se proporciona la metodología detallada.
+    |
+
+    | Current ratio | 1,81× | 2026-09-26 | No cruza el umbral de alerta indicado en
+    el análisis (<0,5×). |
+
+    | Dilución interanual | No evaluable | Sin fecha específica | Falta historial
+    compatible de acciones. |
+
+
+    **Fuentes señaladas en los inputs:** StockAnalysis, páginas de *financials* y
+    *statistics*. En el material se mencionan las fechas de corte anteriores, pero
+    no se proporcionaron enlaces directos a las páginas de *financials*. Enlace disponible
+    para estadísticas: [StockAnalysis — TMO Statistics](https://stockanalysis.com/stocks/TMO/statistics/).
+
+
+    La información no aporta series comparables suficientes para calcular el CAGR
+    de ingresos o el crecimiento del FCF. Tampoco permite evaluar la conversión de
+    beneficios en caja en una tendencia de varios períodos.
+
+
+    ## 4. Management y Gobierno Corporativo
+
+
+    La evaluación AOIF califica la calidad del management como **buena**, la asignación
+    de capital como **neutral** y el alineamiento de insiders como **moderado**. Estas
+    valoraciones no vienen acompañadas de evidencia detallada sobre resultados, incentivos
+    o decisiones específicas.
+
+
+    No se proporcionan datos actuales sobre:
+
+
+    - Propiedad accionaria de insiders ni compras o ventas recientes.
+
+    - Diseño de incentivos y métricas de remuneración.
+
+    - Composición, independencia, experiencia o comités del board.
+
+    - Retornos obtenidos sobre reinversión y adquisiciones.
+
+
+    Por tanto, la valoración del gobierno corporativo debe considerarse preliminar
+    y pendiente de verificación.
+
+
+    ## 5. Tesis de Inversión
+
+
+    **Hipótesis de inversión:** TMO ofrece exposición diversificada a herramientas,
+    productos y servicios esenciales para ciencias de la vida, investigación biomédica,
+    diagnóstico y desarrollo de fármacos. Su catálogo amplio, reputación, relaciones
+    de largo plazo y red de distribución podrían respaldar una posición competitiva
+    sólida.
+
+
+    Elementos que respaldan la hipótesis, con sus límites:
+
+
+    - La evaluación competitiva describe a TMO como **líder**, con un moat **amplio**.
+    Es una valoración cualitativa del análisis recibido; no incluye métricas de cuota
+    de mercado o retención.
+
+    - El margen bruto se reporta estable entre FY 2025 y TTM. Esto es compatible con
+    resiliencia operativa, pero no demuestra por sí solo que la rentabilidad sea sostenible.
+
+    - El FCF TTM se reporta positivo. Es favorable para la generación de caja en ese
+    período, aunque la comparación con FY 2025 no permite inferir crecimiento porque
+    los períodos no son equivalentes.
+
+    - La diversificación de productos, clientes y aplicaciones podría reducir la dependencia
+    de una sola línea de negocio; el material no incluye datos segmentados para cuantificar
+    ese efecto.
+
+    - La exposición a investigación biomédica, biotecnología y medicina de precisión
+    ofrece vínculos con tendencias de largo plazo, pero no se aportan estimaciones
+    de crecimiento atribuible a esas tendencias.
+
+
+    El análisis asigna **score general de 62** y **discovery score de 78,26**, y clasifica
+    la oportunidad como «Investigación fundamental requerida». Estos puntajes son
+    señales internas del paquete de investigación; no miden por sí mismos la probabilidad
+    de rentabilidad ni validan una valoración. La recomendación de AOIF figura como
+    **PENDIENTE_DECISION_BOARD**.
+
+
+    ## 6. Riesgos y Contra-Tesis
+
+
+    ### Caso bajista y riesgos principales
+
+
+    - **Crecimiento débil en el período observado:** los ingresos de FY 2025 fueron
+    inferiores a los de FY 2022. La serie disponible no permite identificar las causas
+    ni separar volumen, precio, divisas y adquisiciones.
+
+    - **Sensibilidad a la actividad de investigación:** presupuestos menores, menor
+    utilización de laboratorios o aplazamiento de inversiones podrían afectar la demanda
+    de instrumentos, reactivos y consumibles. El análisis clasifica este riesgo como
+    de impacto alto y probabilidad media.
+
+    - **Riesgo sobre márgenes y caja:** si no se sostiene la recuperación de ingresos
+    o la generación de FCF, podrían deteriorarse el crecimiento, los márgenes o el
+    flujo de caja. El análisis también lo clasifica como de impacto alto y probabilidad
+    media.
+
+    - **Apalancamiento:** la deuda neta reportada es de USD 35.309 mil millones y
+    el apalancamiento calculado, aproximadamente 2,91× EBITDA, al 2026-09-26. No se
+    proporcionan vencimientos, coste de deuda ni covenants.
+
+    - **Incertidumbre sobre retornos de capital:** faltan datos comparables de ROIC
+    y retornos incrementales sobre reinversión y adquisiciones.
+
+    - **Incertidumbre de valoración:** no hay base suficiente para determinar un valor
+    intrínseco con rigor.
+
+
+    ### Triggers de falsación
+
+
+    La hipótesis de resiliencia o recuperación operativa quedaría cuestionada si:
+
+
+    1. Los ingresos y el FCF se deterioran en períodos comparables.
+
+    2. El margen bruto cae de forma sostenida.
+
+    3. La siguiente divulgación financiera no confirma crecimiento de ingresos o estabilidad/mejora
+    de márgenes, especialmente si el deterioro se extiende a la generación de caja.
+
+
+    ## 7. Catalizadores y Timeline
+
+
+    | Catalizador o hito | Fecha esperada | Impacto potencial | Estado de evidencia
+    |
+
+    |---|---|---|---|
+
+    | Próxima divulgación financiera disponible | No indicada | Confirmar o refutar
+    crecimiento de ingresos y estabilidad o mejora del margen bruto. | No se proporcionó
+    calendario. |
+
+    | Comparación de FCF en períodos anuales de duración equivalente | Sin fecha futura
+    indicada | Aclarar si el FCF TTM positivo refleja mejora sostenida o diferencias
+    entre períodos. | Hito de análisis, no evento corporativo fechado. |
+
+    | Evidencia de crecimiento orgánico por segmento | No indicada | Separar la contribución
+    de volumen, precios, adquisiciones y divisas. | Pregunta abierta; no hay desglose
+    en los inputs. |
+
+
+    Los escenarios de precios aportados no constituyen catalizadores corporativos:
+    son anclas de escenarios basadas en objetivos de analistas y no en una valoración
+    intrínseca propia.
+
+
+    ## 8. Marco de Valoración
+
+
+    El valor intrínseco **no es estimable con rigor** usando la información disponible.
+    Faltan, entre otros, un precio y fecha de referencia coherentes, acciones diluidas,
+    deuda y caja con metodología verificable, proyecciones financieras comparables
+    y supuestos explícitos para coste de capital y crecimiento terminal.
+
+
+    AOIF conserva los siguientes múltiplos, pero advierte que no se especifican la
+    fecha de corte ni la metodología:
+
+
+    | Métrica | Valor reportado | Limitación |
+
+    |---|---:|---|
+
+    | P/E | 35,29× | Sin fecha de referencia ni metodología verificable. |
+
+    | EV/EBITDA | 23,36× | Sin fecha de referencia ni metodología verificable. |
+
+    | FCF yield | 0% | No se proporciona cálculo ni período de referencia; requiere
+    verificación. |
+
+    | Margen de seguridad | Insuficiente | Evaluación cualitativa de AOIF; no se presenta
+    valor intrínseco calculado. |
+
+
+    El análisis de escenarios, fechado el **2026-11-20** y con horizonte al **2027-11-20**,
+    registra:
+
+
+    | Escenario | Precio objetivo | Base indicada |
+
+    |---|---:|---|
+
+    | Bear | USD 590 | Extremo bajo observado del rango de objetivos de analistas;
+    no es una valoración intrínseca propia. |
+
+    | Bull | USD 830 | Extremo alto observado del rango de objetivos de analistas;
+    no es una valoración intrínseca propia. |
+
+
+    El paquete también menciona una cotización de **USD 697,00 al 2026-10-30** y un
+    consenso de objetivos observado el **2026-11-20**, pero no incluye los valores
+    completos del consenso ni permite verificar su metodología. Estos datos no bastan
+    para concluir que exista un error de valoración. El análisis DDD señala explícitamente
+    que no puede validarse tal error con la evidencia disponible.
+
+
+    Para una valoración futura convendría contrastar métodos basados en flujos de
+    caja descontados y múltiplos comparables, con escenarios de crecimiento orgánico,
+    márgenes, reinversión, adquisiciones, conversión a FCF, deuda y coste de capital.
+    Ninguno de esos supuestos está suficientemente detallado en el paquete recibido.
+
+
+    ## 9. Preguntas Abiertas y Agenda de Investigación
+
+
+    1. ¿Cuál es el crecimiento orgánico de ingresos por segmento y qué proporción
+    proviene de volumen, precios, adquisiciones y divisas?
+
+    2. ¿Qué tendencias muestran los segmentos de instrumentos, reactivos, consumibles,
+    diagnóstico y servicios en períodos comparables?
+
+    3. ¿Cómo evolucionan el margen bruto y el margen operativo en series anuales y
+    trimestrales homogéneas?
+
+    4. ¿El FCF TTM positivo se sostiene frente a períodos anuales equivalentes? ¿Cómo
+    es la conversión de beneficios en FCF?
+
+    5. ¿Qué ROIC obtiene TMO por segmento y qué retornos incrementales genera sobre
+    reinversión y adquisiciones?
+
+    6. ¿Cómo se distribuyen la deuda, los vencimientos y los costes financieros? ¿Cuál
+    es la evolución del apalancamiento en períodos comparables?
+
+    7. ¿Cuál es la propiedad accionaria de insiders y cómo están diseñados los incentivos
+    del management?
+
+    8. ¿Qué evidencia cuantitativa respalda la caracterización de moat amplio y posición
+    de liderazgo: cuota de mercado, retención, precios o costes de cambio?
+
+    9. ¿Qué valoración resulta de supuestos verificables de flujos de caja, coste
+    de capital y crecimiento, y cómo cambia ante escenarios adversos?
+
+    10. ¿Qué próximos hitos financieros o corporativos tienen fechas confirmadas?
+    El material recibido no proporciona un calendario futuro.
+
+
+    **Prioridad de investigación:** obtener divulgaciones financieras y segmentarias
+    comparables, verificar las métricas de valoración y capital, y contrastar la evolución
+    del FCF y los márgenes antes de convertir la tesis preliminar en una decisión
+    de inversión.
+
+
+    ---
+
+
+    ## Related Companies
+
+
+    - **Same Sector**: [[ABBV|AbbVie Inc.]], [[ABT|Abbott Laboratories]], [[AMGN|Amgen
+    Inc.]], [[AZN|AstraZeneca PLC]], [[BIIB|Biogen Inc.]], [[BMY|Bristol-Myers Squibb
+    Company]], [[CAH|Cardinal Health, Inc.]], [[CVS|CVS Health Corporation]], [[DHR|Danaher
+    Corporation]], [[GILD|Gilead Sciences, Inc.]], [[GSK|GSK plc]], [[JNJ|Johnson
+    & Johnson]], [[LLY|Eli Lilly and Company]], [[MDT|Medtronic plc]], [[MRK|Merck
+    & Co., Inc.]], [[NVS|Novartis AG]]
+
+    - **Same Industry**: [[DHR|Danaher Corporation]]'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": null, "field_sources": {"analyst_consensus":
     ["stockanalysis.com"], "beta_5y": ["stockanalysis.com"], "capex_history": ["stockanalysis.com"],
@@ -281,7 +668,7 @@ research_input_snapshot:
     ["stockanalysis.com"], "shares_outstanding": ["stockanalysis.com"], "short_pct_of_float":
     ["stockanalysis.com"], "short_ratio": ["stockanalysis.com"], "total_debt_history":
     ["stockanalysis.com"], "volume_avg": ["stockanalysis.com"]}, "observations": {},
-    "observed_at": "2026-11-20T22:47:24.129138+00:00", "period_end": "2026-09-26",
+    "observed_at": "2026-12-02T15:50:41.497513+00:00", "period_end": "2026-09-26",
     "sources_used": ["stockanalysis.com"]}'
   geography: ''
   insider_ownership: 0
@@ -301,7 +688,7 @@ research_input_snapshot:
     of drugs and vaccines; a'
   revenue: 47350000000.0
   revenue_growth: 8.27
-  roic: 9.0
+  roic: 9.42
   scenario_financial_evidence:
     source_observations:
       cash_and_investments_history:
@@ -442,132 +829,134 @@ research_input_snapshot:
         unit: null
     validated_metric_observations: {}
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    830.0, "low": 590.0, "mean": 756.52, "median": 756.52, "observed_at": "2026-11-20T19:47:27.461740-03:00",
-    "sources": [{"as_of_date": "2026-11-20", "name": "stockanalysis", "observed_at":
-    "2026-11-20T19:47:27.461740-03:00", "observed_date": "2026-11-20", "target_price":
-    756.52, "url": "https://stockanalysis.com/stocks/tmo/forecast/"}, {"as_of_date":
-    "2026-11-20", "name": "yfinance", "observed_at": "2026-11-20T19:47:27.461740-03:00",
-    "observed_date": "2026-11-20", "target_price": 756.52, "url": "https://finance.yahoo.com/quote/TMO/"}]},
-    "current_quote": {"as_of_date": "2026-10-30", "currency": "USD", "price": 697.0,
-    "sources": [{"as_of_date": "2026-10-30", "name": "yfinance", "url": "https://finance.yahoo.com/quote/TMO/"}]}}'
+    830.0, "low": 590.0, "mean": 755.12, "median": 755.12, "observed_at": "2026-12-02T12:50:45.100429-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T12:50:45.100429-03:00", "observed_date": "2026-12-02", "target_price":
+    755.12, "url": "https://stockanalysis.com/stocks/tmo/forecast/"}, {"as_of_date":
+    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T12:50:45.100429-03:00",
+    "observed_date": "2026-12-02", "target_price": 755.1223, "url": "https://finance.yahoo.com/quote/TMO/"}]},
+    "current_quote": {"as_of_date": "2026-12-01", "currency": "USD", "price": 680.3200073242188,
+    "sources": [{"as_of_date": "2026-12-01", "name": "yfinance", "url": "https://finance.yahoo.com/quote/TMO/"}]}}'
   sector: Healthcare
   ticker: TMO
 research_trigger:
-  discovery_snapshot_hash: 270ccc5470c94cda1aa37f52ec7e592e85fe0681a68dce37a1c3d6706b4237fe
+  discovery_snapshot_hash: c07437e9306d5e1d73de0bb4d5c8b45d2b3490f5851271ae8c07a86b82580667
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: 5e4baced74c5f946a0f4b4fb5f687a50fd669df0884ad628c12f0ae7dd3c583e
+    sha256: dd718bacbe39a3169376b49d73a3903656b05ba77d9ece08db7bad9c10e7ec12
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   trigger_type: monthly
-  triggered_at: '2026-11-20T19:47:57.231212-03:00'
+  triggered_at: '2026-12-02T12:51:08.247272-03:00'
 resumen_ejecutivo: ''
 risk_flags:
 - metric: current_ratio
   observation: 1.81x al 2026-09-26; no cruza el umbral.
-  source: https://stockanalysis.com/stocks/TMO/statistics/
-  threshold: below 0.5
+  source:
+    name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/TMO/statistics/
+  threshold: below 0.5x
 - metric: dilution_yoy_pct
-  observation: 'No evaluable: falta historial compatible de acciones.'
-  source: https://stockanalysis.com/stocks/TMO/statistics/
+  observation: 'No evaluable: falta dato comparable de acciones diluidas.'
+  source:
+    name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/TMO/statistics/
   threshold: above 10%
 - metric: interest_coverage
-  observation: El proveedor reporta 0 al 2026-09-26; dato no interpretable sin aclarar
-    metodología o disponibilidad.
-  source: https://stockanalysis.com/stocks/TMO/statistics/
+  observation: 'No evaluable: la fuente reporta 0, pero no hay gasto por intereses
+    verificable para validar el cálculo.'
   threshold: below 2.0x
-- metric: fcf_runway_months
-  observation: 'No aplica a los datos aportados: FCF TTM reportado positivo al 2026-09-26.'
-  source: https://stockanalysis.com/stocks/TMO/statistics/
-  threshold: below 12 meses cuando FCF es negativo
+- metric: negative_fcf_runway_months
+  observation: 'No aplica al dato TTM reportado: el FCF es positivo, USD 7,600 millones
+    aproximadamente al 2026-09-26.'
+  source:
+    name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/TMO/statistics/
+  threshold: below 12 months
 - metric: net_debt_ebitda
-  observation: Calculado aproximadamente 2.91x al 2026-09-26; no cruza el umbral.
-  source: https://stockanalysis.com/stocks/tmo/financials/
+  observation: 2.91x calculado con datos reportados al 2026-09-26; no cruza el umbral.
+  source:
+    name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/TMO/statistics/
   threshold: above 4.0x
 - metric: share_count_cagr_3y_pct
-  observation: 'No evaluable: falta serie histórica de acciones.'
-  source: https://stockanalysis.com/stocks/TMO/statistics/
+  observation: 'No evaluable: falta una serie fechada de acciones para el período
+    de tres años.'
   threshold: above 5%
 scenario_analysis:
-  as_of_date: '2026-11-20'
+  as_of_date: '2026-12-02'
   currency: USD
-  horizon_date: '2027-11-20'
+  horizon_date: '2027-12-02'
   scenarios:
   - falsifiers:
-    - Crecimiento sostenido de ingresos en períodos comparables.
-    - FCF creciente y márgenes estables o mejores en períodos anuales comparables.
+    - Una actualización verificable de objetivos de analistas que deje de incluir
+      USD 590 como referencia baja.
     id: BEAR
     key_assumptions:
-    - El crecimiento de ingresos no mejora frente a la evidencia anual FY 2022–FY
-      2025.
-    - La generación de FCF TTM no se mantiene al comparar períodos de duración equivalente.
-    rationale: Ancla en el extremo bajo observado del rango de objetivos de analistas,
-      no valoración intrínseca propia. Es el resultado adverso dentro de las anclas
-      disponibles si la debilidad de ingresos comparables y la presión de FCF persistieran.
+    - El precio objetivo bajo publicado sigue siendo una referencia de escenario,
+      no un resultado garantizado.
+    - No se dispone de supuestos operativos publicados en el paquete que permitan
+      explicar cuantitativamente el extremo.
+    rationale: Ancla baja observada del rango de objetivos de analistas, no valoración
+      intrínseca. Representa el extremo adverso del rango publicado; la evidencia
+      disponible no permite atribuirlo a una previsión operativa concreta.
     sources:
-    - as_of_date: '2026-11-20'
-      name: StockAnalysis, consenso de objetivos
+    - as_of_date: '2026-12-02'
+      name: stockanalysis
       url: https://stockanalysis.com/stocks/tmo/forecast/
-    - as_of_date: '2026-09-26'
-      name: StockAnalysis, estados financieros
-      url: https://stockanalysis.com/stocks/tmo/financials/
-    target_price: 590.0
+    target_price: 590
   - falsifiers:
-    - Descenso persistente de ingresos comparables.
-    - Contracción del margen bruto o deterioro del FCF en períodos comparables.
+    - Una actualización verificable de objetivos de analistas que deje de incluir
+      USD 830 como referencia alta.
     id: BULL
     key_assumptions:
-    - El FCF TTM positivo se sostiene en períodos comparables.
-    - La compañía recupera crecimiento de ingresos sin deterioro material del margen
-      bruto.
-    rationale: Ancla en el extremo alto observado del rango de objetivos de analistas,
-      no valoración intrínseca propia. Es el mejor resultado dentro de las anclas
-      disponibles si se sostienen la generación de FCF y la estabilidad del margen
-      bruto, junto con una mejora de crecimiento que aún no está validada.
+    - El precio objetivo alto publicado sigue siendo una referencia de escenario,
+      no un resultado garantizado.
+    - No se dispone de supuestos operativos publicados en el paquete que permitan
+      explicar cuantitativamente el extremo.
+    rationale: Ancla alta observada del rango de objetivos de analistas, no valoración
+      intrínseca. Representa el extremo favorable del rango publicado; la evidencia
+      disponible no permite vincularlo a una previsión operativa concreta.
     sources:
-    - as_of_date: '2026-11-20'
-      name: StockAnalysis, consenso de objetivos
+    - as_of_date: '2026-12-02'
+      name: stockanalysis
       url: https://stockanalysis.com/stocks/tmo/forecast/
-    - as_of_date: '2026-09-26'
-      name: StockAnalysis, estados financieros
-      url: https://stockanalysis.com/stocks/tmo/financials/
-    target_price: 830.0
+    target_price: 830
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 62
+score_general: 54
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-11-20T19:47:27.461740-03:00'
+  calculado_at: '2026-12-02T12:50:45.100429-03:00'
   fuentes:
-    stockanalysis: 756.52
-    yfinance: 756.52
-  mediana: 756.52
+    stockanalysis: 755.12
+    yfinance: 755.1223
+  mediana: 755.12
   n_fuentes: 2
-  promedio: 756.52
+  promedio: 755.12
   source_references:
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-11-20T19:47:27.461740-03:00'
-    observed_date: '2026-11-20'
-    target_price: 756.52
+    observed_at: '2026-12-02T12:50:45.100429-03:00'
+    observed_date: '2026-12-02'
+    target_price: 755.12
     url: https://stockanalysis.com/stocks/tmo/forecast/
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: yfinance
-    observed_at: '2026-11-20T19:47:27.461740-03:00'
-    observed_date: '2026-11-20'
-    target_price: 756.52
+    observed_at: '2026-12-02T12:50:45.100429-03:00'
+    observed_date: '2026-12-02'
+    target_price: 755.1223
     url: https://finance.yahoo.com/quote/TMO/
   target_high: 830.0
   target_low: 590.0
-tesis_inversion: Thermo Fisher ofrece exposición diversificada a soluciones de ciencias
-  de la vida, instrumentos analíticos, diagnóstico especializado y productos y servicios
-  para laboratorios y biofarmacia. La evidencia disponible muestra margen bruto TTM
-  relativamente estable frente a FY 2025 y FCF TTM positivo, pero no basta para validar
-  un mecanismo de crecimiento sostenido, retornos incrementales sobre capital ni la
-  magnitud de reinversión; tampoco aporta datos de mercado direccionable, penetración
-  o retorno sobre capital.
+tesis_inversion: TMO ofrece exposición a soluciones para ciencias de la vida, instrumentos
+  analíticos, diagnósticos especializados y productos y servicios de laboratorio y
+  biofarmacia. La evidencia disponible muestra FCF TTM positivo, margen bruto TTM
+  de 41.26% y deuda neta equivalente a aproximadamente 2.91x EBITDA según los datos
+  reportados; no demuestra por sí sola el crecimiento estructural, los retornos incrementales
+  sobre capital ni la resistencia de la ventaja competitiva.
 ticker: TMO
 version: '3.0'

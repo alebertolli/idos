@@ -1,0 +1,32 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación fundamental requerida; compañía integrada de energía,
+  no evidencia suficiente para clasificarla como multibagger.'
+- 'Market error: No se valida un error de valoración. El rango de analistas es una
+  referencia observada, no una valoración intrínseca independiente.'
+- 'Thesis: TotalEnergies combina actividades de exploración y producción, LNG, electricidad
+  integrada, refinación y comercialización. La tesis favorable depende de que la generación
+  de caja reportada se sostenga'
+generated_at: '2026-12-02T12:58:52.606297-03:00'
+id: ass-d8e341be
+recommendation: REVIEW
+risks:
+- analisis: El FCF reportado fue 33.34% menor en FY 2025 y 28.17% menor en FY 2024,
+    según la serie de stockanalysis.com. El dato TTM al 2026-09-30 mejora frente a
+    FY 2025, pero no es un período anual comparable.
+  riesgo: Volatilidad de resultados y caja
+- analisis: La compañía opera en petróleo, gas, refinación y electricidad/renovables;
+    el paquete no contiene sensibilidades por segmento ni información para medir el
+    ritmo de sustitución o la exposición económica.
+  riesgo: Exposición a materias primas y transición energética
+- analisis: La fuente reporta deuda total de 63,171 y net cash de -25,368 al 2026-09-30,
+    pero no se puede validar net_debt/EBITDA con unidades compatibles y evidencia
+    verificable para la combinación.
+  riesgo: Balance y servicio de deuda sin validación suficiente
+- analisis: El valor reportado para interest_coverage_ratio es 0 al 2026-09-30; falta
+    desglose de EBIT y gasto por intereses para interpretar o validar ese dato.
+  riesgo: Datos de cobertura de intereses no concluyentes
+score: 60
+status: COMPLETED
+version: '3.0'

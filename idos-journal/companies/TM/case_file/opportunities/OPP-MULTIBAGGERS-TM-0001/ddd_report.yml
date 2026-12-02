@@ -1,61 +1,122 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - Interpretación de riesgo de deuda basada en net cash negativo
-  - Suposición de unidades consistentes entre deuda y EBITDA
-  - Precio actual 213.93 USD (yfinance, 2026-12-01)
-  - Cobertura de intereses 0 (stockanalysis, 2026-09-30)
-  - FCF -808,617 (stockanalysis, 2026-09-30)
-  - Net income 4,311,118 (stockanalysis, 2026-09-30)
+  - El FCF TTM negativo y la reducción del margen frente a FY2025 justifican examinar
+    la capacidad de autofinanciar crecimiento; no demuestran por sí solos deterioro
+    estructural.
+  - Las anclas de escenario representan extremos observados del consenso y no estimaciones
+    intrínsecas.
+  - La cotización reportada fue USD 213,93 al 2026-12-01; la fuente es yfinance, https://finance.yahoo.com/quote/TM/.
+  - El FCF TTM reportado es -808617 en unidades source_reported_amount al 2026-09-30;
+    fuente StockAnalysis, https://stockanalysis.com/stocks/tm/financials/.
+  - El margen bruto fue 16,93% TTM al 2026-09-30, 16,71% FY2026 y 19,92% FY2025; fuente
+    StockAnalysis, https://stockanalysis.com/stocks/tm/financials/.
+  - El rango de objetivos de analistas observado fue USD 230–253, con media y mediana
+    USD 238,08, al 2026-12-02; fuente Stock Analysis, https://stockanalysis.com/stocks/tm/forecast/.
   preguntas_abiertas:
-  - ¿Cuál es la composición exacta de la deuda (corto vs largo plazo)?
-  - ¿Datos de dilución de acciones disponibles?
-catalizadores_previos: &id001 []
+  - ¿Cuál es la trayectoria comparable de ingresos, FCF, inversión, retornos sobre
+    capital y acciones diluidas?
+  - ¿Qué tamaño y penetración tienen los mercados relevantes y qué evidencia respalda
+    la durabilidad o erosión del moat?
+  - ¿Qué expectativas de crecimiento, margen y capital están incorporadas en la cotización,
+    y cuál es la política de asignación de capital?
+catalizadores_previos: &id001
+- descripcion: ''
+  generated_at: '2026-12-01T18:43:31.838919-03:00'
+  horizonte: ''
+  impacto: Positivo
+  nivel_confianza: ''
+  opp_id: OPP-MULTIBAGGERS-TM-0001
+  probabilidad_anterior: null
+- descripcion: ''
+  generated_at: '2026-12-01T18:43:31.838919-03:00'
+  horizonte: ''
+  impacto: Positivo
+  nivel_confianza: ''
+  opp_id: OPP-MULTIBAGGERS-TM-0001
+  probabilidad_anterior: null
+- descripcion: ''
+  generated_at: '2026-12-01T18:43:31.838919-03:00'
+  horizonte: ''
+  impacto: Positivo
+  nivel_confianza: ''
+  opp_id: OPP-MULTIBAGGERS-TM-0001
+  probabilidad_anterior: null
+- descripcion: ''
+  generated_at: '2026-12-01T18:43:31.838919-03:00'
+  horizonte: ''
+  impacto: Positivo
+  nivel_confianza: ''
+  opp_id: OPP-MULTIBAGGERS-TM-0001
+  probabilidad_anterior: null
 clasificacion_oportunidad:
-  categoria: Neutral
-  justificacion: 'Evidencia mixta: margen bruto estable, pero flujo de caja libre
-    negativo y cobertura de intereses nula.'
+  categoria: Investigación requerida; evidencia insuficiente para validar una tesis
+    de multibagger.
+  justificacion: El paquete muestra momentum positivo a 12 meses, pero también FCF
+    TTM negativo, deuda neta y margen bruto TTM inferior a los dos ejercicios fiscales
+    anteriores reportados. La evidencia no cuantifica mercado direccionable, penetración,
+    retornos sobre capital ni reinversión.
 comparativa_catalizadores: []
 dominio_business_quality:
-  analisis: Modelo de negocio diversificado y margen bruto estable, pero la generación
-    de efectivo es insuficiente y la deuda neta es alta.
-  rating: Adecuado
+  analisis: Toyota diseña, fabrica, ensambla y vende vehículos y partes, y opera en
+    los segmentos Automotive, Financial Services y All Other, según el resumen financiero
+    con fecha de análisis 2026-12-02. No hay evidencia suficiente en el paquete para
+    medir retornos sobre capital, reinversión, penetración, moat o calidad de la asignación
+    de capital; FCF TTM y margen bruto reportados plantean asuntos que requieren seguimiento.
+  rating: No concluyente
 dominio_catalizadores:
-- catalizador: Recuperación de ventas en mercados emergentes
-  impacto: Positivo
-- catalizador: Innovación en vehículos eléctricos
-  impacto: Positivo
-- catalizador: Reducción de costos operativos
-  impacto: Positivo
-- catalizador: Mejora de la generación de flujo de caja libre
-  impacto: Positivo
+- catalizador: Una recuperación del margen bruto respecto del 16,93% TTM sería un
+    dato a seguir, pero el paquete no aporta guía ni fecha para esa recuperación.
+  fuente: https://stockanalysis.com/stocks/tm/financials/
+  periodo: TTM al 2026-09-30
+- catalizador: La conversión del FCF TTM negativo a positivo, sostenida en períodos
+    comparables, permitiría evaluar mejor la capacidad de autofinanciar reinversión;
+    no hay evidencia de cuándo podría ocurrir.
+  fuente: https://stockanalysis.com/stocks/tm/financials/
+  periodo: TTM al 2026-09-30
+- catalizador: Los objetivos de analistas observados ofrecen referencias de mercado
+    para revisión, pero no constituyen por sí mismos un catalizador operativo ni una
+    valoración propia.
+  fuente: https://stockanalysis.com/stocks/tm/forecast/
+  periodo: Observado el 2026-12-02
 dominio_esg_supply_chain: {}
 dominio_financial_health: {}
 dominio_growth: {}
 dominio_management: {}
 dominio_riesgos:
-- impacto: Alto
-  riesgo: Cobertura de intereses insuficiente
-- impacto: Alto
-  riesgo: Flujo de caja libre negativo
-- impacto: Medio
-  riesgo: Deuda neta elevada
-- impacto: Desconocido
-  riesgo: Dilución potencial de acciones
+- fuente: https://stockanalysis.com/stocks/tm/financials/
+  periodo: TTM al 2026-09-30; ejercicios FY2023–FY2026
+  riesgo: FCF TTM negativo; la serie histórica alterna períodos positivos y negativos,
+    por lo que el crecimiento de FCF no queda validado.
+- fuente: https://stockanalysis.com/stocks/tm/financials/
+  periodo: Current al 2026-09-30; FY2023–FY2026
+  riesgo: La serie de deuda neta reporta una posición negativa de caja neta en el
+    período actual y en cada ejercicio mostrado; no es posible calcular net debt/EBITDA
+    con unidades comparables verificadas.
+- fuente: https://stockanalysis.com/stocks/tm/financials/
+  periodo: TTM al 2026-09-30; FY2024–FY2025
+  riesgo: El margen bruto TTM reportado es inferior al de FY2025 y FY2024; el paquete
+    no explica los factores operativos que lo impulsan.
+- fuente: Paquete de contexto y evidencia financiera proporcionados
+  periodo: Corte de análisis 2026-12-02
+  riesgo: El paquete carece de datos verificables sobre retornos sobre capital, mercado
+    direccionable, penetración, ventaja competitiva y asignación de capital.
 error_mercado:
-  catalizador_cambio: Mejora de la generación de flujo de caja libre y reducción de
-    deuda.
-  conclusion_error_valoracion: Posible sesgo a la baja en la valoración del mercado.
-  consenso_actual:
-    currency: USD
-    high: 253.0
-    low: 230.0
-    mean: 238.08
-  hipotesis_contraria: El precio actual (213.93 USD) sugiere subvaloración respecto
-    al rango bajo del consenso.
-  razonamiento: El precio está por debajo del extremo inferior del consenso, indicando
-    que el mercado podría estar descontando riesgos no materializados.
-generated_at: '2026-12-01T18:43:31.838919-03:00'
+  catalizador_cambio: Una mejora verificable del FCF y de los márgenes en períodos
+    comparables podría cambiar la lectura; el paquete no aporta una guía corporativa
+    ni un calendario de catalizadores.
+  conclusion_error_valoracion: 'No se valida un error de valoración: los objetivos
+    de analistas son anclas observadas, no una valoración intrínseca, y faltan datos
+    para contrastar expectativas de negocio.'
+  consenso_actual: El consenso de analistas reportado es USD 238,08, con rango de
+    USD 230 a USD 253; la cotización observada fue USD 213,93 al 2026-12-01.
+  hipotesis_contraria: 'La evidencia financiera disponible también permite cuestionar
+    la expectativa de mejora: FCF TTM negativo y margen bruto TTM de 16,93%, frente
+    a 19,92% en FY2025.'
+  razonamiento: La cotización está por debajo del rango de objetivos de analistas
+    observado, pero la evidencia disponible no identifica las expectativas incorporadas
+    en el precio ni permite reconciliarlas con una valoración fundamental.
+generated_at: '2026-12-02T12:49:10.790859-03:00'
 integridad_tesis: {}
 opinion_valoracion: ''
 opp_id: OPP-MULTIBAGGERS-TM-0001
@@ -91,22 +152,30 @@ prompt_inputs:
 ratios_investigados:
 - formula: (revenue_t / revenue_t-3)^(1/3) - 1
   inputs:
-    revenue_history: FY 2023 no disponible
-  limitations: Falta el dato de ingresos de FY 2023 para calcular el CAGR de 3 años.
+    revenue_history: La serie disponible incluye FY2024, FY2025 y FY2026, pero no
+      una observación fechada FY2023.
+  limitations: Falta revenue_t-3 con período fechado; no se puede calcular un CAGR
+    de tres años.
   metric: revenue_cagr_3y_pct
-  period_end: '2026-09-30'
-  sources: []
+  period_end: null
+  sources:
+  - name: StockAnalysis
+    url: https://stockanalysis.com/stocks/tm/financials/
   status: unavailable
   unit: percent
   value: null
-- formula: (FCF_t / FCF_t-1) - 1
+- formula: (FCF_t / FCF_t-1) - 1; requiere FCF comparable y positivo en ambos períodos
   inputs:
-    fcf_history: No hay dos periodos consecutivos con FCF positivo
-  limitations: Los valores de FCF son negativos en la mayoría de los periodos, impidiendo
-    cálculo.
+    fcf_history: 'TTM al 2026-09-30: -808617; FY2026 al 2026-03-31: 558376; FY2025
+      al 2025-03-31: -1206797; FY2024 al 2024-03-31: -507734; FY2023 al 2023-03-31:
+      -402476.'
+  limitations: No hay dos períodos consecutivos comparables y positivos; el cambio
+    requerido no es calculable bajo la definición configurada.
   metric: fcf_growth_pct
-  period_end: '2026-09-30'
-  sources: []
+  period_end: null
+  sources:
+  - name: StockAnalysis
+    url: https://stockanalysis.com/stocks/tm/financials/
   status: unavailable
   unit: percent
   value: null
@@ -115,34 +184,40 @@ ratios_investigados:
   metric: fcf_conversion_pct
   period_end: '2026-09-30'
   sources:
-  - as_of_date: '2026-12-01'
-    name: stockanalysis
-    url: https://stockanalysis.com/stocks/tm/financials/
-  - as_of_date: '2026-12-01'
-    name: stockanalysis
+  - name: StockAnalysis
     url: https://stockanalysis.com/stocks/tm/financials/
   status: unavailable
   unit: percent
   value: null
-- formula: (total_debt - cash_and_equivalents) / EBITDA
+- formula: (total_debt - cash_and_equivalents) / EBITDA; equivalente a -net_cash /
+    EBITDA si net_cash = cash - debt
   inputs:
-    cash_and_investments_history: 14226496.0
-    ebitda: 37890000000.0
-    total_debt_history: 43199819.0
-  limitations: Unidades de deuda/cash (millones) y EBITDA (dólares) no son comparables.
+    ebitda: 37890000000
+    net_cash_history: -28973323
+    total_debt_history: 43199819
+  limitations: Los importes de deuda y net cash son source_reported_amount; EBITDA
+    está reportado en provider_financial_currency. La escala y moneda no son verificablemente
+    compatibles, así que no se deriva el ratio.
   metric: net_debt_ebitda
   period_end: '2026-09-30'
-  sources: []
+  sources:
+  - name: StockAnalysis
+    url: https://stockanalysis.com/stocks/tm/financials/
+  - name: StockAnalysis statistics
+    url: https://stockanalysis.com/stocks/TM/statistics/
   status: unavailable
   unit: x
   value: null
 - formula: (diluted_shares_t / diluted_shares_t-1) - 1
   inputs:
-    diluted_shares_history: No disponible
-  limitations: Falta información de acciones diluidas históricas.
+    shares_outstanding: 11780000000
+  limitations: Sólo hay una observación de shares_outstanding; falta un dato comparable
+    del período anterior o una serie histórica de acciones diluidas.
   metric: dilution_yoy_pct
   period_end: '2026-09-30'
-  sources: []
+  sources:
+  - name: StockAnalysis statistics
+    url: https://stockanalysis.com/stocks/TM/statistics/
   status: unavailable
   unit: percent
   value: null
@@ -177,7 +252,7 @@ ratios_investigados:
   unit: percent
   value: null
 research_input_snapshot:
-  analysis_as_of_date: '2026-12-01'
+  analysis_as_of_date: '2026-12-02'
   business_model: Toyota Motor Corporation designs, manufactures, assembles, and sells
     passenger vehicles, minivans and commercial vehicles, and related parts and accessories
     in Japan, North America, Europe, Asia, Central and South America, Oceania, Africa,
@@ -201,7 +276,325 @@ research_input_snapshot:
   debt_maturity_profile: N/A
   debt_to_equity: 0.0113
   excess_return_roic_wacc: null
-  existing_wiki: ''
+  existing_wiki: '## 1. Visión General de la Compañía
+
+
+    Toyota Motor Corporation (TM) es un fabricante global de vehículos. Su actividad
+    abarca el diseño, desarrollo, fabricación, ensamblaje y venta de automóviles,
+    vehículos comerciales, piezas y accesorios. También ofrece servicios financieros,
+    entre ellos financiación, leasing, seguros y tarjetas.
+
+
+    La oferta descrita incluye vehículos de pasajeros, SUV, camionetas, minivanes,
+    camiones y autobuses, bajo las marcas Toyota y Lexus. Sus clientes incluyen consumidores
+    particulares, empresas de transporte y flotas.
+
+
+    La cadena de valor comprende diseño e ingeniería, desarrollo de plataformas y
+    sistemas híbridos, abastecimiento de componentes y materias primas, fabricación,
+    logística y distribución. La información suministrada no detalla la distribución
+    de ingresos por región, segmento o marca.
+
+
+    La compañía compite en una industria global, cíclica y de alta intensidad de capital.
+    Entre las compañías relacionadas disponibles en la lista sectorial se encuentran
+    [[GM]] y [[HMC]].
+
+
+    ## 2. Modelo de Negocio y Posición Competitiva
+
+
+    **Fuentes de ingresos identificadas**
+
+    - Venta de automóviles y vehículos comerciales.
+
+    - Venta de piezas y accesorios.
+
+    - Servicios financieros: financiación, leasing, seguros y tarjetas.
+
+
+    **Posición competitiva.** El análisis recibido caracteriza a Toyota como líder,
+    con un moat amplio apoyado en su escala global, la reputación de Toyota y Lexus,
+    la red de distribución y posventa, la experiencia en fabricación eficiente y la
+    amplitud de su oferta híbrida. Estas valoraciones son conclusiones del análisis
+    proporcionado; no se adjuntan métricas comparativas para verificarlas independientemente.
+
+
+    **Dinámica competitiva.** La competencia se da en precio, calidad, escala y tecnología.
+    La electrificación, las baterías, el software y las normas ambientales pueden
+    modificar las ventajas existentes y exigir inversiones relevantes. [[GM]] y [[HMC]]
+    son referencias pertinentes para comparar la competencia en vehículos y tecnologías
+    de propulsión.
+
+
+    ## 3. Perfil Financiero
+
+
+    Las métricas siguientes proceden de los inputs de investigación y, salvo indicación,
+    no incluyen periodo, moneda, metodología ni fuente primaria verificable. Deben
+    tratarse como datos pendientes de validación.
+
+
+    | Métrica | Valor informado | Periodo / limitación |
+
+    |---|---:|---|
+
+    | Crecimiento de ingresos | 7,35% | Periodo y fuente no indicados |
+
+    | Margen operativo | 7,46% | Periodo y fuente no indicados |
+
+    | ROIC | 4,86% | Periodo y metodología no indicados |
+
+    | P/E | 9,99x | Fecha y definición no indicadas |
+
+    | EV/EBITDA | 11,56x | Fecha y definición no indicadas |
+
+    | FCF yield | 0% | No se aporta cálculo ni periodo |
+
+    | FCF | Señalado como negativo en el análisis | No se incluyen importes ni serie
+    histórica |
+
+    | Cobertura de intereses | 0 | Indicador de riesgo reportado al 2026-12-01; requiere
+    verificar cálculo y periodo |
+
+    | Deuda neta | Descrita como alta y net cash negativo | No se aportan importes
+    ni composición |
+
+
+    El análisis califica la tendencia financiera como estable, pero advierte una generación
+    de efectivo insuficiente. No se proporcionan datos de flujo de caja operativo,
+    inversión de capital o cifras de FCF que permitan calcular su conversión o verificar
+    la evolución.
+
+
+    La señal de cobertura de intereses inferior al umbral de 2,0 procede de [Stock
+    Analysis](https://stockanalysis.com/stocks/TM/statistics/), con fecha de observación
+    **2026-12-01**. El valor indicado es 0. La cifra y su interpretación deben confirmarse
+    antes de utilizarlas en una valoración: no se incluye la definición del indicador
+    ni el periodo contable correspondiente.
+
+
+    También falta la composición de la deuda entre corto y largo plazo, así como información
+    sobre acciones diluidas y potencial dilución. El CAGR de ingresos a tres años
+    no pudo calcularse porque falta el dato de ingresos de FY 2023; el crecimiento
+    de FCF tampoco pudo calcularse al no haber dos periodos consecutivos con FCF positivo.
+
+
+    ## 4. Management y Gobierno Corporativo
+
+
+    El análisis suministrado califica la calidad del management como buena, el alineamiento
+    de insiders como moderado y la asignación de capital como neutral. Señala la experiencia
+    operativa y la orientación a la fabricación como fortalezas atribuibles al historial
+    de Toyota.
+
+
+    No se aportan datos actuales suficientes para evaluar remuneración, propiedad
+    accionaria de insiders, transacciones de directivos ni composición e independencia
+    del consejo. Por ello, las calificaciones anteriores deben considerarse preliminares,
+    no una evaluación verificable del gobierno corporativo.
+
+
+    ## 5. Tesis de Inversión
+
+
+    **Caso alcista — hipótesis de inversión**
+
+    - La escala global, las marcas Toyota y Lexus y la red de distribución y posventa
+    podrían respaldar la competitividad y la retención de clientes.
+
+    - La experiencia en fabricación eficiente y la oferta híbrida podrían ser ventajas
+    en un sector sometido a cambios tecnológicos.
+
+    - La recuperación de ventas en mercados emergentes y la innovación en vehículos
+    eléctricos se identifican como catalizadores potencialmente positivos, aunque
+    no se aportan fechas ni estimaciones cuantitativas.
+
+    - Según los datos recibidos, el precio de referencia de **213,93 USD** estaría
+    por debajo del rango de consenso informado (**230–253 USD**, media de **238,08
+    USD**). Esto podría sugerir una valoración atractiva **si** las expectativas de
+    consenso son comparables y si mejoran la caja y el endeudamiento; no demuestra
+    por sí solo infravaloración.
+
+
+    **Evidencia y límites.** La investigación presenta un crecimiento de ingresos
+    de 7,35%, un margen operativo de 7,46% y un ROIC de 4,86%, pero sin periodo ni
+    fuente indicados. No hay suficientes datos financieros trazables para confirmar
+    la sostenibilidad de esos indicadores o estimar un valor intrínseco con rigor.
+    El propio análisis de valoración considera insuficiente el margen de seguridad.
+
+
+    ## 6. Riesgos y Contra-Tesis
+
+
+    **Caso bajista — hipótesis de riesgo**
+
+    - **Generación de caja:** el FCF se describe como negativo y el FCF yield informado
+    es 0%. Si el déficit persiste, podría limitar la inversión, la reducción de deuda
+    y la flexibilidad financiera.
+
+    - **Cobertura de intereses:** el valor informado de 0 es inferior al umbral de
+    2,0. Si se confirma con una definición y un periodo comparables, indicaría una
+    capacidad insuficiente para cubrir intereses. La señal procede de [Stock Analysis](https://stockanalysis.com/stocks/TM/statistics/)
+    al 2026-12-01.
+
+    - **Demanda y márgenes:** una desaceleración de la demanda o presión competitiva
+    sobre precios podría debilitar resultados en una industria cíclica.
+
+    - **Transición tecnológica:** mantener la competitividad en vehículos eléctricos,
+    baterías y software requiere inversión y ejecución; el análisis recibido clasifica
+    este riesgo como de impacto alto y probabilidad alta.
+
+    - **Endeudamiento:** la deuda neta se describe como alta, pero no se proporcionan
+    importes ni composición. La interpretación de riesgo basada en net cash negativo
+    es una inferencia del análisis, no un hecho verificado con balances adjuntos.
+
+
+    **Falsadores y señales de revisión.** El análisis identifica como falsadores de
+    la tesis la persistencia de FCF negativo y la cobertura de intereses nula. En
+    sentido contrario, una mejora inesperada del FCF o una reducción significativa
+    de deuda debilitarían el escenario bajista. Estas condiciones requieren definiciones
+    cuantitativas y periodos de seguimiento para ser operacionalizables.
+
+
+    ## 7. Catalizadores y Timeline
+
+
+    No se proporcionan fechas esperadas concretas para los catalizadores. El horizonte
+    de los escenarios recibidos es el **2027-12-01**; la fecha de análisis indicada
+    es **2026-12-01**.
+
+
+    | Catalizador o evento | Fecha esperada | Impacto potencial | Estado de evidencia
+    |
+
+    |---|---|---|---|
+
+    | Recuperación de ventas en mercados emergentes | No indicada | Positivo si se
+    traduce en crecimiento rentable | Catalizador propuesto; sin métricas ni calendario
+    |
+
+    | Innovación en vehículos eléctricos | No indicada | Positivo si mejora la competitividad
+    y la economía del producto | Catalizador propuesto; sin hitos concretos |
+
+    | Mejora del FCF y reducción de deuda | No indicada | Positivo para la liquidez
+    y la valoración | Condición señalada por el análisis; no es un evento fechado
+    |
+
+    | Estabilización financiera contemplada en el escenario base | FY 2027 / horizonte
+    2027-12-01 | Podría respaldar el escenario base si el FCF se vuelve positivo y
+    la cobertura alcanza al menos 2x | Supuesto del escenario, no pronóstico confirmado
+    |
+
+
+    ## 8. Marco de Valoración
+
+
+    La información disponible no permite establecer un valor intrínseco fiable. El
+    análisis de entrada señala que faltan precio de referencia verificable, deuda
+    neta, caja, acciones diluidas, proyecciones financieras y una metodología completa.
+
+
+    **Métodos a contrastar en una revisión futura**
+
+    - **Valoración relativa:** P/E y EV/EBITDA, verificando fecha, definición, moneda
+    y comparabilidad con pares como [[GM]] y [[HMC]].
+
+    - **Flujo de caja descontado:** solo después de construir proyecciones explícitas
+    de ingresos, márgenes, inversión de capital, capital de trabajo y FCF.
+
+    - **Análisis del balance:** incorporar caja, deuda por vencimiento y coste de
+    financiación, además de acciones diluidas.
+
+
+    | Elemento de valoración recibido | Dato | Precaución |
+
+    |---|---:|---|
+
+    | Precio de referencia indicado | 213,93 USD | No se aporta fuente ni fecha independiente
+    para este dato |
+
+    | Rango de consenso | 230–253 USD | Moneda USD; no se aportan analistas, fecha
+    de corte ni metodología |
+
+    | Consenso medio | 238,08 USD | No constituye valor intrínseco |
+
+    | Escenario BEAR, horizonte 2027-12-01 | 213,93 USD | Supone FCF negativo y ausencia
+    de mejora en cobertura; fuente no adjunta |
+
+    | Escenario BASE, horizonte 2027-12-01 | 238,08 USD | Supone FCF positivo en FY
+    2027 y cobertura de al menos 2x; fuente no adjunta |
+
+
+    El escenario base se falsaría, según los supuestos recibidos, ante deterioro de
+    márgenes o aumento de la deuda neta. El escenario bajista se debilitaría con una
+    mejora inesperada del FCF o una reducción significativa de deuda. Los precios
+    de escenarios parecen estar vinculados al precio de referencia y al consenso informado;
+    sin una metodología independiente, no deben interpretarse como objetivos de valoración
+    fundamentados.
+
+
+    ## 9. Preguntas Abiertas y Agenda de Investigación
+
+
+    1. ¿Cuáles son las cifras verificables de ingresos, margen operativo, ROIC, FCF
+    y deuda neta, y a qué periodos corresponden?
+
+    2. ¿Cuál es la composición de la deuda entre corto y largo plazo, sus vencimientos
+    y su coste?
+
+    3. ¿Cómo se calcula la cobertura de intereses reportada como 0 y a qué periodo
+    se refiere? ¿Es compatible con los estados financieros correspondientes?
+
+    4. ¿Cuáles son el flujo de caja operativo, la inversión de capital y el FCF por
+    ejercicio, con una definición consistente?
+
+    5. ¿Qué explicación tiene el FCF negativo descrito y qué inversión o factores
+    de capital de trabajo lo impulsan?
+
+    6. ¿Cuál es el número de acciones diluidas y cómo ha evolucionado?
+
+    7. ¿Cuál es la distribución de ingresos y rentabilidad por región, negocio y marca?
+
+    8. ¿Qué hitos y fechas concretas existen para la recuperación en mercados emergentes
+    y la innovación en vehículos eléctricos?
+
+    9. ¿Qué precio, fecha, universo de analistas y metodología respaldan el consenso
+    de 230–253 USD?
+
+    10. ¿Qué información actualizada sobre incentivos, propiedad de insiders y consejo
+    permite evaluar el gobierno corporativo?
+
+    11. ¿Puede reconstruirse el CAGR de ingresos a tres años cuando se obtenga el
+    dato faltante de FY 2023?
+
+    12. ¿Hay dos periodos comparables que permitan medir el crecimiento del FCF, una
+    vez que existan cifras consistentes?
+
+
+    **Conclusión provisional:** la evidencia recibida combina una posición competitiva
+    descrita como sólida con preocupaciones de liquidez y generación de efectivo que
+    no están respaldadas por series financieras completas. La clasificación proporcionada
+    es **Neutral**; cualquier conclusión de valoración o inversión requiere validar
+    los datos clave y sus periodos.
+
+
+    ---
+
+
+    ## Related Companies
+
+
+    - **Same Sector**: [[ABNB|Airbnb, Inc.]], [[AMZN|Amazon.com, Inc.]], [[ANF|Abercrombie
+    & Fitch Co.]], [[AVY|Avery Dennison Corporation]], [[BKNG|Booking Holdings Inc.]],
+    [[CCL|Carnival Corporation Ltd.]], [[DECK|Deckers Outdoor Corporation]], [[EBAY|eBay
+    Inc.]], [[ETSY|Etsy, Inc.]], [[GM|General Motors Company]], [[HD|The Home Depot,
+    Inc.]], [[HMC|Honda Motor Co., Ltd.]], [[HOG|Harley-Davidson, Inc.]], [[RACE|Ferrari
+    N.V.]], [[ROST|Ross Stores, Inc.]], [[SBUX|Starbucks Corporation]], [[TJX|The
+    TJX Companies, Inc.]], [[URBN|Urban Outfitters, Inc.]]
+
+    - **Same Industry**: [[GM|General Motors Company]], [[HMC|Honda Motor Co., Ltd.]],
+    [[RACE|Ferrari N.V.]]'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": null, "field_sources": {"analyst_consensus":
     ["stockanalysis.com"], "beta_5y": ["stockanalysis.com"], "capex_history": ["stockanalysis.com"],
@@ -236,7 +629,7 @@ research_input_snapshot:
     ["stockanalysis.com"], "shares_outstanding": ["stockanalysis.com"], "short_pct_of_float":
     ["stockanalysis.com"], "short_ratio": ["stockanalysis.com"], "total_debt_history":
     ["stockanalysis.com"], "volume_avg": ["stockanalysis.com"]}, "observations": {},
-    "observed_at": "2026-12-01T21:43:17.194513+00:00", "period_end": "2026-09-30",
+    "observed_at": "2026-12-02T15:48:40.319076+00:00", "period_end": "2026-09-30",
     "sources_used": ["stockanalysis.com"]}'
   geography: ''
   insider_ownership: 0
@@ -397,12 +790,12 @@ research_input_snapshot:
         unit: null
     validated_metric_observations: {}
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    253.0, "low": 230.0, "mean": 238.08, "median": 238.08, "observed_at": "2026-12-01T18:43:21.440534-03:00",
-    "sources": [{"as_of_date": "2026-12-01", "name": "stockanalysis", "observed_at":
-    "2026-12-01T18:43:21.440534-03:00", "observed_date": "2026-12-01", "target_price":
+    253.0, "low": 230.0, "mean": 238.08, "median": 238.08, "observed_at": "2026-12-02T12:48:43.561660-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T12:48:43.561660-03:00", "observed_date": "2026-12-02", "target_price":
     238.08, "url": "https://stockanalysis.com/stocks/tm/forecast/"}, {"as_of_date":
-    "2026-12-01", "name": "yfinance", "observed_at": "2026-12-01T18:43:21.440534-03:00",
-    "observed_date": "2026-12-01", "target_price": 238.07802, "url": "https://finance.yahoo.com/quote/TM/"}]},
+    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T12:48:43.561660-03:00",
+    "observed_date": "2026-12-02", "target_price": 238.07802, "url": "https://finance.yahoo.com/quote/TM/"}]},
     "current_quote": {"as_of_date": "2026-12-01", "currency": "USD", "price": 213.92999267578125,
     "sources": [{"as_of_date": "2026-12-01", "name": "yfinance", "url": "https://finance.yahoo.com/quote/TM/"}]}}'
   sector: Consumer Cyclical
@@ -412,82 +805,97 @@ research_trigger:
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: 5e5dab516ac4d13b37beca535df28b66456e6f32d5a9f5e3f0067bc0c3503ae3
+    sha256: c868c1f65ecd835a7fa78501eebe22c33c9aeba640735682426e0de6b991a23f
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   trigger_type: monthly
-  triggered_at: '2026-12-01T18:43:31.838919-03:00'
+  triggered_at: '2026-12-02T12:49:10.790859-03:00'
 resumen_ejecutivo: ''
 risk_flags:
-- actual: 0
-  observation: Valor 0 está por debajo del umbral de 2.0
-  risk: Cobertura de intereses
+- metric: current_ratio
+  observation: 1.19x al 2026-09-30, por encima del umbral configurado.
   source:
-    as_of_date: '2026-12-01'
-    name: stockanalysis
+    name: StockAnalysis statistics
     url: https://stockanalysis.com/stocks/TM/statistics/
-  threshold: 2.0
+  threshold: below 0.5
+- metric: interest_coverage
+  observation: La fuente reporta 0 al 2026-09-30; requiere validación, pues el paquete
+    no proporciona interés expense ni explicación de esta observación.
+  source:
+    name: StockAnalysis statistics
+    url: https://stockanalysis.com/stocks/TM/statistics/
+  threshold: below 2.0x
+- metric: net_debt_ebitda
+  observation: 'No evaluable frente al umbral: las unidades de net cash/deuda y EBITDA
+    no son verificablemente compatibles en el paquete.'
+  source:
+    name: https://stockanalysis.com/stocks/tm/financials/
+    url: https://stockanalysis.com/stocks/tm/financials/
+  threshold: above 4.0x
+- metric: dilution_yoy_pct
+  observation: 'No evaluable frente al umbral: falta una observación comparable de
+    acciones del período anterior.'
+  source:
+    name: StockAnalysis statistics
+    url: https://stockanalysis.com/stocks/TM/statistics/
+  threshold: above 10%
 scenario_analysis:
-  as_of_date: '2026-12-01'
+  as_of_date: '2026-12-02'
   currency: USD
-  horizon_date: '2027-12-01'
+  horizon_date: '2027-12-02'
   scenarios:
   - falsifiers:
-    - Mejora inesperada del flujo de caja libre
-    - Reducción significativa de deuda
+    - Publicación de datos comparables que demuestren recuperación sostenida de FCF
+      y margen bruto.
+    - Evidencia posterior que cambie el rango de objetivos observado.
     id: BEAR
     key_assumptions:
-    - Flujo de caja libre sigue negativo
-    - Cobertura de intereses no mejora
-    - Demanda de vehículos se debilita
-    rationale: Precio actual por debajo del rango bajo del consenso indica riesgo
-      de caída adicional si persisten los problemas de liquidez.
+    - Se usa USD 230 como ancla observada del extremo bajo del rango de analistas
+      al 2026-12-02.
+    - No se supone una mejora de FCF o margen no demostrada por el paquete.
+    rationale: Ancla en el extremo bajo del rango de objetivos de analistas observado,
+      no valoración intrínseca propia. Representa el resultado menos favorable dentro
+      de ese rango; el FCF TTM negativo y el margen bruto TTM por debajo de FY2025
+      son riesgos respaldados por la evidencia, pero el paquete no permite justificar
+      una cifra inferior al ancla.
     sources:
-    - as_of_date: '2026-12-01'
-      name: yfinance
-      url: https://finance.yahoo.com/quote/TM/
-    - as_of_date: '2026-12-01'
-      name: stockanalysis
+    - as_of_date: '2026-12-02'
+      name: Stock Analysis, consenso y rango de objetivos
       url: https://stockanalysis.com/stocks/tm/forecast/
-    target_price: 213.93
+    - as_of_date: '2026-09-30'
+      name: StockAnalysis, estados financieros
+      url: https://stockanalysis.com/stocks/tm/financials/
+    target_price: 230
   - falsifiers:
-    - Deterioro de márgenes
-    - Aumento de la deuda neta
-    id: BASE
-    key_assumptions:
-    - FCF se vuelve positivo en FY 2027
-    - Cobertura de intereses alcanza al menos 2x
-    - Crecimiento de ingresos moderado
-    rationale: Precio medio del consenso refleja expectativas de mercado si la empresa
-      estabiliza su flujo de caja y mejora la cobertura de intereses.
-    sources:
-    - as_of_date: '2026-12-01'
-      name: stockanalysis
-      url: https://stockanalysis.com/stocks/tm/forecast/
-    target_price: 238.08
-  - falsifiers:
-    - Recesión global prolongada
-    - Problemas regulatorios en mercados clave
+    - Persistencia o deterioro del FCF negativo y del margen bruto en datos posteriores
+      comparables.
+    - Evidencia posterior que reduzca el rango de objetivos observado.
     id: BULL
     key_assumptions:
-    - FCF positivo y creciente
-    - Cobertura de intereses supera 2x
-    - Crecimiento de ingresos superior al 5% anual
-    rationale: Alcanzar el extremo alto del consenso supone una recuperación robusta
-      de ventas y generación de efectivo.
+    - Se usa USD 253 como ancla observada del extremo alto del rango de analistas
+      al 2026-12-02.
+    - La mejora operativa es una condición de escenario, no un hecho verificado ni
+      una guía corporativa aportada.
+    rationale: Ancla en el extremo alto del rango de objetivos de analistas observado,
+      no valoración intrínseca propia. Representa el resultado más favorable dentro
+      de ese rango; una mejora de FCF y margen sería coherente con ese extremo, pero
+      no está demostrada ni cuantificada en el paquete.
     sources:
-    - as_of_date: '2026-12-01'
-      name: stockanalysis
+    - as_of_date: '2026-12-02'
+      name: Stock Analysis, consenso y rango de objetivos
       url: https://stockanalysis.com/stocks/tm/forecast/
-    target_price: 253.0
+    - as_of_date: '2026-09-30'
+      name: StockAnalysis, estados financieros
+      url: https://stockanalysis.com/stocks/tm/financials/
+    target_price: 253
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 66.99
+score_general: 67
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-12-01T18:43:21.440534-03:00'
+  calculado_at: '2026-12-02T12:48:43.561660-03:00'
   fuentes:
     stockanalysis: 238.08
     yfinance: 238.07802
@@ -495,22 +903,26 @@ target_consensus:
   n_fuentes: 2
   promedio: 238.08
   source_references:
-  - as_of_date: '2026-12-01'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-12-01T18:43:21.440534-03:00'
-    observed_date: '2026-12-01'
+    observed_at: '2026-12-02T12:48:43.561660-03:00'
+    observed_date: '2026-12-02'
     target_price: 238.08
     url: https://stockanalysis.com/stocks/tm/forecast/
-  - as_of_date: '2026-12-01'
+  - as_of_date: '2026-12-02'
     name: yfinance
-    observed_at: '2026-12-01T18:43:21.440534-03:00'
-    observed_date: '2026-12-01'
+    observed_at: '2026-12-02T12:48:43.561660-03:00'
+    observed_date: '2026-12-02'
     target_price: 238.07802
     url: https://finance.yahoo.com/quote/TM/
   target_high: 253.0
   target_low: 230.0
-tesis_inversion: Toyota muestra solidez operativa pero enfrenta desafíos de liquidez
-  y generación de efectivo, lo que limita su atractivo hasta que mejore su flujo de
-  caja libre y cobertura de intereses.
+tesis_inversion: La tesis a investigar es que la escala y las operaciones diversificadas
+  de Toyota puedan sostener crecimiento y retornos mediante reinversión; el paquete
+  no permite confirmar esos mecanismos ni su rentabilidad. En sentido contrario, FCF
+  TTM negativo, margen bruto TTM más bajo que FY2025 y deuda neta reportada pueden
+  limitar la capacidad de financiar crecimiento o devolver capital. No hay datos suficientes
+  sobre mercado direccionable, penetración, ventaja competitiva, erosión, dirección
+  o asignación de capital para emitir una conclusión firme.
 ticker: TM
 version: '3.0'

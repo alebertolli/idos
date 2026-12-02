@@ -1,90 +1,114 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - El crecimiento reportado de ventas, margen bruto y FCF es compatible con mejora
-    operativa reciente, pero no demuestra causalidad ni durabilidad.
-  - Los objetivos de analistas sirven como anclas observadas de escenario, no como
-    valor intrínseco.
-  - El modelo descrito opera en ropa y artículos para el hogar off-price mediante
-    cuatro segmentos; resumen financiero, análisis al 2026-11-20.
-  - StockAnalysis reporta ingresos FY 2023 de 49.936 y FY 2026 de 60.372, con períodos
-    terminados el 2023-01-28 y 2026-01-31, respectivamente.
-  - StockAnalysis reporta FCF TTM de 6.010 y utilidad neta TTM de 6.168, con período
-    terminado el 2026-10-31.
+  - El crecimiento histórico de ingresos y FCF justifica investigar la continuidad
+    del mecanismo de crecimiento, pero no prueba su durabilidad.
+  - El rango de objetivos de analistas se usa solo como ancla observada para escenarios,
+    no como valoración intrínseca.
+  - Ingresos, FCF, utilidad neta, margen bruto, deuda y efectivo neto constan en observaciones
+    de Stock Analysis con períodos reportados.
+  - Precio, momentum, drawdown y volatilidad constan en la instantánea de mercado
+    de Yahoo Finance para períodos terminados el 2026-10-26.
+  - El resumen describe cuatro segmentos operativos y el negocio como minorista off-price.
   preguntas_abiertas:
-  - ¿Cuál es el mercado direccionable y la penetración de TJX por geografía y categoría?
-  - ¿Qué retornos sobre capital genera el negocio y cuánto capital puede reinvertirse
-    a retornos atractivos?
-  - ¿Qué supuestos de ventas, margen y valoración sustentan los objetivos de analistas?
-  - ¿Cuál es la evolución histórica de acciones diluidas y cómo se compone la deuda
-    reportada?
-catalizadores_previos: &id001 []
+  - ¿Qué parte del crecimiento proviene de tiendas, ventas comparables, precios, mezcla
+    o expansión geográfica?
+  - ¿Cuáles son el mercado direccionable, la penetración, los retornos sobre capital
+    y la intensidad de reinversión?
+  - ¿Qué explica el valor reportado de cobertura de intereses igual a cero y cuál
+    es la estructura de vencimientos de deuda?
+  - ¿Qué políticas y resultados de asignación de capital y remuneración de management
+    están documentados?
+catalizadores_previos: &id001
+- descripcion: ''
+  generated_at: '2026-11-20T19:45:51.907153-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-TJX
+  probabilidad_anterior: null
+- descripcion: ''
+  generated_at: '2026-11-20T19:45:51.907153-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-TJX
+  probabilidad_anterior: null
+- descripcion: ''
+  generated_at: '2026-11-20T19:45:51.907153-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-TJX
+  probabilidad_anterior: null
 clasificacion_oportunidad:
-  categoria: Investigación requerida; evidencia operativa favorable, pero tesis de
-    multibagger no validada
-  justificacion: El paquete muestra crecimiento de ingresos y flujo de caja libre
-    (FCF) y margen bruto al alza. No aporta datos suficientes sobre mercado direccionable,
-    penetración, retornos sobre capital, reinversión ni valoración para validar una
-    tesis multibagger.
+  categoria: Retail off-price establecido; investigación requerida
+  justificacion: El paquete identifica TJX como minorista global de ropa y artículos
+    para el hogar y asigna discovery_profile multibaggers. La evidencia disponible
+    no permite validar por sí sola una tesis de crecimiento multibagger.
 comparativa_catalizadores: []
 dominio_business_quality:
-  analisis: El modelo descrito es de retail off-price de ropa y artículos para el
-    hogar, operado mediante cuatro segmentos. El crecimiento reportado de ventas,
-    margen bruto y FCF es favorable, pero no basta para inferir moat, retornos sobre
-    capital o capacidad de reinversión; tampoco se aportan datos de retención, productividad
-    por tienda o penetración.
-  rating: Calidad operativa potencialmente sólida, no plenamente validada
+  analisis: El modelo descrito opera en cuatro segmentos y la serie reportada muestra
+    margen bruto TTM de 31.34% al 2026-10-31. No hay datos suficientes para medir
+    retornos sobre capital, reinversión, poder de fijación de precios, ventaja competitiva
+    o asignación de capital; la evaluación de management también queda abierta.
+  rating: Evidencia parcial; calidad económica no validada integralmente
 dominio_catalizadores:
-- catalizador: La continuación del crecimiento de ventas podría confirmar la expansión
-    operativa.
-  evidencia: 'Ventas reportadas: FY 2023 49.936, FY 2026 60.372 y TTM 63.198 al 2026-10-31;
-    StockAnalysis, financials.'
-- catalizador: La evolución del margen bruto puede mostrar si la mejora reciente es
-    sostenible.
-  evidencia: Margen bruto reportado de 27,61% en FY 2023, 30,96% en FY 2026 y 31,34%
-    TTM al 2026-10-31; StockAnalysis, financials.
-- catalizador: La conversión de resultados a FCF puede aportar evidencia sobre generación
-    de caja.
-  evidencia: FCF TTM de 6.010 y utilidad neta TTM de 6.168 al 2026-10-31; StockAnalysis,
-    statistics.
+- catalizador: La evolución reportada de ingresos ofrece una base para comprobar si
+    el crecimiento continúa, aunque no identifica sus impulsores.
+  evidencia: Ingresos FY 2026 de 60,372 frente a FY 2023 de 49,936; períodos terminados
+    el 2026-01-31 y 2023-01-28.
+  fuente: https://stockanalysis.com/stocks/tjx/financials/
+- catalizador: La conversión de actividad a caja puede ser un indicador de seguimiento
+    si se confirma la comparabilidad de los datos TTM.
+  evidencia: FCF TTM reportado de 6,009 al 2026-10-31.
+  fuente: https://stockanalysis.com/stocks/tjx/financials/
+- catalizador: El consenso observado ofrece referencias públicas para revisar cambios
+    de expectativas, no una estimación independiente del valor.
+  evidencia: Rango de objetivos USD 135–190, observado el 2026-12-02.
+  fuente: https://stockanalysis.com/stocks/tjx/forecast/
 dominio_esg_supply_chain: {}
 dominio_financial_health: {}
 dominio_growth: {}
 dominio_management: {}
 dominio_riesgos:
-- evidencia: El paquete incluye ventas, utilidad neta, FCF y EBITDA, pero no esos
-    indicadores.
-  riesgo: La evaluación de retornos sobre capital y capacidad de reinversión queda
-    limitada por la ausencia de datos de capital invertido y retornos.
-- evidencia: Deuda total 13.417 y efectivo e inversiones 4.610, ambos reportados al
-    2026-10-31 por StockAnalysis; la unidad y escala no se explicitan en la evidencia
-    recibida.
-  riesgo: La deuda total supera el efectivo reportado en el período actual disponible.
-- evidencia: La descripción de negocio identifica segmentos y productos, pero no aporta
-    métricas de mercado o participación.
-  riesgo: No hay información suficiente para cuantificar mercado direccionable, penetración,
-    competencia o erosión de ventaja.
-- evidencia: Sólo se aporta un dato de acciones en circulación, sin serie histórica.
-  riesgo: La serie de acciones diluidas no está disponible para medir dilución interanual
-    o crecimiento de acciones a tres años.
+- evidencia: El resumen describe segmentos y productos, pero no aporta tamaño de mercado,
+    participación ni series segmentadas.
+  fuente: Resumen financiero de contexto, recibido 2026-12-02
+  riesgo: La evidencia sobre mercado direccionable, penetración y economía por segmento
+    es insuficiente para evaluar el potencial de crecimiento.
+- evidencia: Stock Analysis informa interest_coverage_ratio = 0 para TTM terminado
+    el 2026-10-31.
+  fuente: https://stockanalysis.com/stocks/TJX/statistics/
+  riesgo: El valor de cobertura de intereses reportado es cero, incompatible con una
+    lectura operativa ordinaria de cobertura y pendiente de verificación.
+- evidencia: 'Net cash reportado: -8,807 al 2026-10-31; la fuente también reporta
+    deuda total de 13,417.'
+  fuente: https://stockanalysis.com/stocks/tjx/financials/
+  riesgo: La deuda neta reportada es negativa en efectivo neto, aunque los datos entregados
+    no permiten atribuir ese saldo a obligaciones específicas ni evaluar vencimientos.
+- evidencia: Momentum 12 meses 1.1377% y volatilidad 90 días 23.6933% para períodos
+    terminados el 2026-10-26.
+  fuente: https://finance.yahoo.com/quote/TJX/history/
+  riesgo: El momentum de 12 meses fue bajo frente a la volatilidad observada; esto
+    describe comportamiento de precio, no desempeño fundamental.
 error_mercado:
-  catalizador_cambio: La evidencia disponible no identifica un catalizador corporativo
-    fechado. La actualización de ventas, márgenes y FCF en nuevos períodos permitiría
-    revisar si persiste la tendencia reportada.
-  conclusion_error_valoracion: 'No validado: el consenso de analistas es una referencia
-    de mercado, no una estimación de valor intrínseco, y el paquete no incluye inputs
-    suficientes para estimar este último.'
-  consenso_actual: 'El precio observado fue USD 144,90 al 2026-10-26; el consenso
-    de precio objetivo reportado fue USD 165,55, con rango de USD 135 a USD 190 al
-    2026-11-20. Fuentes: yfinance y StockAnalysis, resumen financiero.'
+  catalizador_cambio: Una actualización verificable de ventas, márgenes, flujo de
+    caja o guía de la empresa podría cambiar la lectura; el paquete no documenta próximos
+    eventos concretos.
+  conclusion_error_valoracion: 'No se valida un error de valoración: el rango de analistas
+    es una referencia observada, no una valoración intrínseca, y faltan expectativas
+    operativas comparables.'
+  consenso_actual: La cotización observada fue USD 144.90 al 2026-10-26; el consenso
+    de precio objetivo reportado al 2026-12-02 fue USD 165.40, con rango de USD 135
+    a USD 190.
   hipotesis_contraria: La cotización podría no reflejar la continuidad del crecimiento
-    reciente; también podría estar justificada si la evolución futura de ventas, márgenes
-    o FCF se debilita. El paquete no proporciona expectativas de crecimiento ni valoración
-    fundamental para contrastarlo.
-  razonamiento: El impulso de precio a 12 meses fue 1,1377% y el drawdown reportado
-    fue 13,96% para 2025-10-27/2026-10-26 (yfinance, historial de TJX). Esas observaciones
-    de mercado no demuestran por sí solas una brecha entre precio y valor.
-generated_at: '2026-11-20T19:45:51.907153-03:00'
+    operativo; el paquete no ofrece estimaciones de mercado sobre ventas, márgenes
+    o beneficios que permitan probar esa hipótesis.
+  razonamiento: El precio tuvo momentum de 12 meses de 1.1377% y drawdown de 13.96%
+    al 2026-10-26. Esos datos de mercado no bastan para concluir que la cotización
+    esté mal valorada.
+generated_at: '2026-12-02T12:47:13.514718-03:00'
 integridad_tesis: {}
 opinion_valoracion: ''
 opp_id: OPP-MB-TJX
@@ -105,7 +129,7 @@ prompt_inputs:
   insider_ownership: 0
   name: The TJX Companies, Inc.
   operating_margin: 12.03
-  pe_ratio: 25.33
+  pe_ratio: 24.7
   products: ''
   revenue: 63200000000.0
   revenue_growth: 7.15
@@ -118,20 +142,21 @@ ratios_investigados:
   metric: revenue_cagr_3y_pct
   period_end: '2026-01-31'
   sources:
-  - name: StockAnalysis
+  - name: Stock Analysis
     url: https://stockanalysis.com/stocks/tjx/financials/
   status: unavailable
   unit: percent
   value: null
-- formula: Variación de FCF reportada por la fuente para TTM
+- formula: FCF growth TTM reportado por la fuente; no recalculado
   inputs:
-    fcf_growth_history TTM: 36.01
-  limitations: La fuente reporta el crecimiento TTM, pero el paquete no incluye la
-    base comparativa TTM necesaria para recalcularlo.
+    fcf_growth_history:
+      TTM: 36.01
+  limitations: Se conserva la tasa reportada por el proveedor; la observación no incluye
+    en el paquete los importes comparativos que originan el crecimiento TTM.
   metric: fcf_growth_pct
   period_end: '2026-10-31'
   sources:
-  - name: StockAnalysis
+  - name: Stock Analysis
     url: https://stockanalysis.com/stocks/tjx/financials/
   status: reported
   unit: percent
@@ -141,9 +166,9 @@ ratios_investigados:
   metric: fcf_conversion_pct
   period_end: '2026-10-31'
   sources:
-  - name: StockAnalysis
+  - name: Stock Analysis
     url: https://stockanalysis.com/stocks/TJX/statistics/
-  - name: StockAnalysis
+  - name: Stock Analysis
     url: https://stockanalysis.com/stocks/tjx/financials/
   status: unavailable
   unit: percent
@@ -153,22 +178,22 @@ ratios_investigados:
   metric: net_debt_ebitda
   period_end: '2026-10-31'
   sources:
-  - name: StockAnalysis
+  - name: Stock Analysis
     url: https://stockanalysis.com/stocks/tjx/financials/
-  - name: StockAnalysis
+  - name: Stock Analysis
     url: https://stockanalysis.com/stocks/TJX/statistics/
   status: unavailable
   unit: x
   value: null
 - formula: (diluted_shares_t / diluted_shares_t-1) - 1
   inputs:
-    shares_outstanding: 1100000000.0
-  limitations: Falta una serie de acciones diluidas o acciones en circulación para
-    el período comparable anterior; un único dato no permite calcular dilución interanual.
+    shares_outstanding: 1090000000.0
+  limitations: El paquete solo aporta acciones en circulación para un período; faltan
+    diluted_shares_history o shares_outstanding_history con dos períodos comparables.
   metric: dilution_yoy_pct
   period_end: '2026-10-31'
   sources:
-  - name: StockAnalysis
+  - name: Stock Analysis
     url: https://stockanalysis.com/stocks/TJX/statistics/
   status: unavailable
   unit: percent
@@ -204,7 +229,7 @@ ratios_investigados:
   unit: percent
   value: null
 research_input_snapshot:
-  analysis_as_of_date: '2026-11-20'
+  analysis_as_of_date: '2026-12-02'
   business_model: 'The TJX Companies, Inc., together with its subsidiaries, operates
     as an off-price apparel and home fashions retailer worldwide. It operates through
     four segments: Marmaxx, HomeGoods, TJX Canada, and TJX International. The company
@@ -223,7 +248,404 @@ research_input_snapshot:
   debt_maturity_profile: N/A
   debt_to_equity: 0.0125
   excess_return_roic_wacc: null
-  existing_wiki: ''
+  existing_wiki: '## 1. Visión General de la Compañía
+
+
+    The TJX Companies, Inc. ([[TJX]]) es un minorista global de ropa, calzado, accesorios
+    y artículos para el hogar que opera con una estrategia *off-price*. Compra mercancía
+    de marca y de temporada a fabricantes, marcas y otros proveedores, incluidos excedentes,
+    y la ofrece a consumidores a precios descontados. Su propuesta combina ahorro
+    con una selección cambiante de productos.
+
+
+    El negocio opera mediante cuatro segmentos, según el material de investigación
+    disponible. No se proporcionan nombres de segmentos, desglose de ventas por geografía
+    ni datos de penetración por mercado o categoría; por tanto, la composición geográfica
+    y la exposición de cada segmento no pueden cuantificarse aquí.
+
+
+    La oportunidad de inversión se clasifica como **investigación requerida**: la
+    evidencia operativa disponible es favorable, pero no valida por sí sola una tesis
+    de crecimiento extraordinario ni una valoración atractiva.
+
+
+    ## 2. Modelo de Negocio y Posición Competitiva
+
+
+    ### Fuentes de valor y drivers de ingresos
+
+
+    El modelo depende de la capacidad de comprar mercancía atractiva a precios que
+    permitan mantener la propuesta de descuento y de rotar una oferta suficientemente
+    variada. Los principales drivers identificados son:
+
+
+    - Disponibilidad y calidad de las oportunidades de compra de mercancía.
+
+    - Atractivo de la selección y frecuencia de rotación de productos.
+
+    - Tráfico y demanda de consumidores sensibles al precio.
+
+    - Ejecución de compras, logística y operación de tiendas.
+
+    - Evolución de ventas y márgenes.
+
+
+    Entre los clientes se encuentran consumidores sensibles al precio que buscan marcas
+    con descuento y compradores que valoran la variedad y la rotación frecuente.
+
+
+    ### Ventaja competitiva
+
+
+    La ventaja descrita se basa en escala de compras, relaciones con proveedores,
+    experiencia en la adquisición de mercancía oportunista y capacidades logísticas.
+    La evaluación aportada caracteriza el posicionamiento como líder y el moat como
+    **estrecho**. Estas calificaciones son cualitativas y no están acompañadas de
+    datos que permitan medir durabilidad, retornos incrementales sobre capital o ventaja
+    frente a competidores.
+
+
+    [[ROST]] es la compañía relacionada más directamente identificada en la lista
+    de empresas del sector. La competencia también incluye otros minoristas de ropa
+    y hogar y canales de comercio electrónico, pero el material disponible no aporta
+    comparaciones cuantitativas de cuota, precios o crecimiento.
+
+
+    ## 3. Perfil Financiero
+
+
+    Las cifras siguientes proceden del material de investigación suministrado. Cuando
+    no se indica una fuente o período verificable, se señala expresamente.
+
+
+    | Métrica | Valor | Período / fecha | Fuente y limitaciones |
+
+    |---|---:|---|---|
+
+    | Ventas | 49.936 | FY 2023 | StockAnalysis, *financials*; unidad no especificada
+    en el paquete |
+
+    | Ventas | 60.372 | FY 2026 | StockAnalysis, *financials*; unidad no especificada
+    en el paquete |
+
+    | Ventas | 63.198 | TTM | Al 2026-10-31; StockAnalysis, *financials*; unidad no
+    especificada en el paquete |
+
+    | Margen bruto | 27,61% | FY 2023 | StockAnalysis, *financials* |
+
+    | Margen bruto | 30,96% | FY 2026 | StockAnalysis, *financials* |
+
+    | Margen bruto | 31,34% | TTM | Al 2026-10-31; StockAnalysis, *financials* |
+
+    | Crecimiento del FCF | 36,01% | TTM | Valor reportado; falta la base comparativa
+    necesaria para recalcularlo |
+
+    | Deuda total | 13.417 | Al 2026-10-31 | StockAnalysis, *financials*; unidad y
+    escala no especificadas |
+
+    | Efectivo e inversiones | 4.610 | Al 2026-10-31 | StockAnalysis, *financials*;
+    unidad y escala no especificadas |
+
+    | Current ratio | 1,13x | Al 2026-10-31 | [StockAnalysis](https://stockanalysis.com/stocks/TJX/statistics/)
+    |
+
+    | Crecimiento de ingresos | 7,15% | No especificado | AOIF; no se proporcionan
+    fuente ni fecha de corte |
+
+    | Margen operativo | 12,03% | No especificado | AOIF; no se proporcionan fuente
+    ni fecha de corte |
+
+    | ROIC | 30,53% | No especificado | AOIF; no se proporcionan fuente ni fecha de
+    corte |
+
+    | P/E | 25,33x | No especificado | AOIF; no se proporcionan fecha ni fuente |
+
+    | EV/EBITDA | 18,22x | No especificado | AOIF; no se proporcionan fecha ni fuente
+    |
+
+
+    Las ventas y el margen bruto reportados muestran una trayectoria ascendente entre
+    los períodos indicados. Esto es **compatible** con mejora operativa reciente,
+    pero no basta para atribuirla a factores estructurales ni para demostrar que sea
+    sostenible. El FCF reportado creció 36,01% en TTM, pero el paquete no contiene
+    la base de comparación para verificar el cálculo.
+
+
+    La deuda total supera el efectivo e inversiones reportados en la fecha indicada.
+    No se proporcionan definiciones, vencimientos, costos de deuda ni reconciliación
+    de estas partidas, por lo que no se puede evaluar con precisión la carga financiera.
+    El current ratio reportado de 1,13x no cruza el umbral de alerta indicado de 0,5x.
+
+
+    El crecimiento compuesto de ingresos a tres años no está disponible: se descartó
+    calcularlo al no estar identificadas explícitamente las referencias de sus inputs.
+    Tampoco hay datos suficientes para evaluar dilución interanual.
+
+
+    ## 4. Management y Gobierno Corporativo
+
+
+    La evaluación cualitativa de AOIF califica la calidad del management como buena,
+    la asignación de capital como creadora de valor y el alineamiento de insiders
+    como moderado. No se adjuntan datos sobre el equipo directivo, remuneración, tenencia
+    accionarial, historial de recompras o adquisiciones, ni composición e independencia
+    del consejo de administración.
+
+
+    En consecuencia, estas valoraciones deben tratarse como **juicios cualitativos
+    no verificados**, no como conclusiones respaldadas por evidencia detallada. La
+    evaluación de gobierno corporativo requiere revisar documentos de la compañía
+    y datos de propiedad e incentivos antes de incorporarla a una tesis de inversión.
+
+
+    ## 5. Tesis de Inversión
+
+
+    ### Caso alcista
+
+
+    La hipótesis de inversión es que la escala de compras, las relaciones con proveedores
+    y la capacidad de adquirir mercancía oportunista permiten a TJX ofrecer una selección
+    cambiante a precios descontados y sostener el interés de consumidores sensibles
+    al precio.
+
+
+    La evidencia operativa disponible es favorable:
+
+
+    - Las ventas reportadas aumentaron de 49.936 en FY 2023 a 60.372 en FY 2026 y
+    63.198 en TTM al 2026-10-31.
+
+    - El margen bruto reportado subió de 27,61% en FY 2023 a 30,96% en FY 2026 y 31,34%
+    en TTM al 2026-10-31.
+
+    - StockAnalysis reportó crecimiento del FCF TTM de 36,01%, aunque el material
+    no incluye la base comparativa para comprobarlo.
+
+    - AOIF aporta, sin período ni fuente especificados, cifras de 30,53% de ROIC,
+    12,03% de margen operativo y 7,15% de crecimiento de ingresos. Deben verificarse
+    antes de usarse como evidencia de calidad financiera.
+
+
+    Si las tendencias de ventas y márgenes continúan y el FCF resulta sostenible,
+    podrían respaldar una evaluación más favorable de la calidad operativa. No se
+    ha demostrado, sin embargo, la escala de oportunidades de reinversión ni los retornos
+    que TJX puede generar sobre el capital incremental.
+
+
+    ### Evaluación de oportunidad
+
+
+    La clasificación general es **investigación requerida; evidencia operativa favorable,
+    pero tesis de multibagger no validada**. El consenso de analistas y los escenarios
+    de precio no sustituyen una estimación de valor intrínseco.
+
+
+    ## 6. Riesgos y Contra-Tesis
+
+
+    ### Caso bajista y riesgos clave
+
+
+    - **Abastecimiento y atractivo de la mercancía:** TJX podría tener dificultades
+    para obtener inventario atractivo a precios que sostengan su propuesta de valor.
+    La investigación asigna a este riesgo impacto alto y probabilidad media, aunque
+    sin cuantificación.
+
+    - **Debilidad del consumo discrecional:** una reducción del gasto o una presión
+    sobre el poder adquisitivo podría afectar la demanda. La evaluación aportada asigna
+    impacto y probabilidad medios.
+
+    - **Sostenibilidad de márgenes y FCF:** la mejora reciente podría ser transitoria
+    o depender de factores que no se repitan.
+
+    - **Balance y liquidez:** la deuda total reportada supera el efectivo e inversiones
+    disponibles. La falta de información sobre vencimientos, costos y definiciones
+    impide evaluar completamente la exposición.
+
+    - **Ausencia de métricas de reinversión:** no hay datos verificables suficientes
+    sobre capital invertido, retornos incrementales y capacidad de reinversión.
+
+    - **Competencia y cambios de canal:** el comercio minorista de ropa y hogar está
+    expuesto a cambios en preferencias, comercio electrónico y presión competitiva,
+    según la evaluación de AOIF.
+
+
+    ### Contra-tesis de valoración
+
+
+    La cotización podría ya reflejar expectativas de continuidad del crecimiento reciente.
+    También es posible que el comportamiento operativo no justifique la valoración
+    observada si el margen bruto o la generación de FCF se normalizan. El paquete
+    no permite determinar cuál de estas interpretaciones es más probable.
+
+
+    ### Falsadores de la tesis
+
+
+    - Períodos posteriores muestran un deterioro persistente de ventas, margen bruto
+    o FCF frente a las tendencias reportadas.
+
+    - Datos verificables muestran que la generación de FCF no es sostenible o depende
+    de factores transitorios.
+
+    - La investigación sobre proveedores, inventario y márgenes indica que TJX no
+    puede mantener una oferta atractiva a precios compatibles con su propuesta *off-price*.
+
+    - Datos de capital y beneficios normalizados no respaldan retornos sobre capital
+    o reinversión atractivos.
+
+
+    ## 7. Catalizadores y Timeline
+
+
+    | Catalizador / evento | Fecha esperada | Impacto potencial | Evidencia y limitaciones
+    |
+
+    |---|---|---|---|
+
+    | Próxima actualización de ventas | No especificada | Podría confirmar o debilitar
+    la continuidad del crecimiento operativo | El paquete no identifica un anuncio
+    corporativo fechado ni una fecha de resultados |
+
+    | Próxima actualización de márgenes | No especificada | Permitiría evaluar si
+    la mejora de margen bruto es sostenible | Margen bruto reportado de 27,61% en
+    FY 2023, 30,96% en FY 2026 y 31,34% TTM al 2026-10-31; StockAnalysis, *financials*
+    |
+
+    | Próxima actualización del FCF | No especificada | Ayudaría a comprobar la conversión
+    de beneficios en caja y la sostenibilidad del crecimiento | Crecimiento TTM reportado
+    de 36,01%, sin base comparativa proporcionada |
+
+    | Verificación de retornos y reinversión | Sin fecha | Podría cambiar la evaluación
+    de calidad del negocio y su capacidad de crecimiento | Preguntas abiertas sobre
+    ROIC verificable, capital reinvertible y retornos incrementales |
+
+
+    No se identificó un catalizador corporativo fechado. Las actualizaciones de ventas,
+    márgenes y FCF son puntos de seguimiento, no eventos confirmados con calendario
+    disponible.
+
+
+    ## 8. Marco de Valoración
+
+
+    No se estima un valor intrínseco con la información disponible. AOIF señala que
+    faltan, entre otros elementos, FCF normalizado y datos de deuda comparables. También
+    faltan supuestos trazables sobre crecimiento de largo plazo, márgenes sostenibles,
+    reinversión y costo de capital.
+
+
+    ### Metodologías apropiadas para una investigación posterior
+
+
+    1. **Flujo de caja descontado:** normalizar FCF a través de varios períodos y
+    explicitar crecimiento, márgenes, inversión, capital de trabajo, estructura financiera
+    y tasa de descuento.
+
+    2. **Múltiplos relativos:** comparar P/E y EV/EBITDA con compañías pertinentes,
+    en particular [[ROST]], verificando que las cifras sean contemporáneas y calculadas
+    con definiciones coherentes.
+
+    3. **Escenarios operativos:** modelar casos bajista, base y alcista a partir de
+    supuestos explícitos sobre ventas, margen bruto, gastos, FCF y reinversión.
+
+
+    Los múltiplos de 25,33x P/E y 18,22x EV/EBITDA aportados por AOIF no tienen período,
+    fecha ni fuente especificados y no pueden emplearse como referencia concluyente.
+    AOIF califica el margen de seguridad como insuficiente y señala que no puede estimarse
+    rigurosamente el valor intrínseco con el material proporcionado.
+
+
+    ### Anclas observadas de analistas
+
+
+    Al 2026-10-26, el precio reportado era USD 144,90 y el consenso de precio objetivo
+    USD 165,55, con rango de objetivos de USD 135 a USD 190. El análisis original
+    aclara que estos valores son referencias del mercado y no una estimación de valor
+    intrínseco.
+
+
+    El análisis de escenarios, con fecha de referencia 2026-11-20 y horizonte 2027-11-20,
+    utiliza:
+
+
+    | Escenario | Precio objetivo | Interpretación |
+
+    |---|---:|---|
+
+    | Bajista | USD 135 | Extremo bajo observado del rango de objetivos de analistas;
+    no es una valoración intrínseca propia |
+
+    | Alcista | USD 190 | Extremo alto observado del rango de objetivos de analistas;
+    no es una valoración intrínseca propia |
+
+
+    No se aporta un escenario base ni supuestos operativos que permitan atribuir estos
+    objetivos a una proyección financiera independiente. Por ello, no constituyen
+    análisis de sensibilidad de valor intrínseco.
+
+
+    ## 9. Preguntas Abiertas y Agenda de Investigación
+
+
+    1. ¿Cuál es el mercado direccionable de TJX y cuál es su penetración por geografía
+    y categoría?
+
+    2. ¿Qué retornos sobre capital genera el negocio de forma verificable y cuánto
+    capital puede reinvertirse a retornos atractivos?
+
+    3. ¿Qué períodos, fuentes y definiciones respaldan el crecimiento de ingresos
+    de 7,15%, el margen operativo de 12,03% y el ROIC de 30,53% reportados por AOIF?
+
+    4. ¿Cómo se reconcilian las cifras de ventas, FCF, deuda y efectivo con estados
+    financieros verificables, y en qué unidades están expresadas?
+
+    5. ¿Cuál es la base comparativa del crecimiento del FCF TTM de 36,01%, y qué parte
+    es recurrente?
+
+    6. ¿Qué factores explican la expansión del margen bruto y cuánto de ella puede
+    sostenerse?
+
+    7. ¿Cómo evolucionan ventas comparables, tráfico, transacciones, inventario y
+    rotación de mercancía?
+
+    8. ¿Qué proporción de ventas y rentabilidad aporta cada uno de los cuatro segmentos
+    y cada geografía?
+
+    9. ¿Cuáles son los vencimientos, costos y condiciones de la deuda, y cómo se relacionan
+    con el efectivo e inversiones reportados?
+
+    10. ¿Cuál es la dilución interanual y cómo se distribuye la asignación de capital
+    entre inversión, recompras, dividendos y otras partidas?
+
+    11. ¿Qué evidencia respalda las evaluaciones cualitativas de calidad del management,
+    alineamiento de insiders y asignación de capital?
+
+    12. ¿Qué fecha y fuente corresponden a los múltiplos de valoración aportados,
+    y qué comparación pertinente ofrecen frente a [[ROST]]?
+
+
+    **Agenda prioritaria:** verificar estados financieros y fechas de corte; reconstruir
+    FCF y balance con unidades consistentes; analizar retornos sobre capital y reinversión;
+    y desarrollar una valoración basada en supuestos explícitos antes de tomar una
+    decisión.
+
+
+    ---
+
+
+    ## Related Companies
+
+
+    - **Same Sector**: [[ABNB|Airbnb, Inc.]], [[ANF|Abercrombie & Fitch Co.]], [[AVY|Avery
+    Dennison Corporation]], [[BKNG|Booking Holdings Inc.]], [[CCL|Carnival Corporation
+    Ltd.]], [[DECK|Deckers Outdoor Corporation]], [[EBAY|eBay Inc.]], [[ETSY|Etsy,
+    Inc.]], [[GM|General Motors Company]], [[HMC|Honda Motor Co., Ltd.]], [[HOG|Harley-Davidson,
+    Inc.]], [[RACE|Ferrari N.V.]], [[ROST|Ross Stores, Inc.]], [[SBUX|Starbucks Corporation]]
+
+    - **Same Industry**: [[ANF|Abercrombie & Fitch Co.]], [[ROST|Ross Stores, Inc.]]'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": null, "field_sources": {"analyst_consensus":
     ["stockanalysis.com"], "beta_5y": ["stockanalysis.com"], "capex_history": ["stockanalysis.com"],
@@ -258,7 +680,7 @@ research_input_snapshot:
     ["stockanalysis.com"], "shares_outstanding": ["stockanalysis.com"], "short_pct_of_float":
     ["stockanalysis.com"], "short_ratio": ["stockanalysis.com"], "total_debt_history":
     ["stockanalysis.com"], "volume_avg": ["stockanalysis.com"]}, "observations": {},
-    "observed_at": "2026-11-20T22:45:21.298811+00:00", "period_end": "2026-10-31",
+    "observed_at": "2026-12-02T15:46:44.472901+00:00", "period_end": "2026-10-31",
     "sources_used": ["stockanalysis.com"]}'
   geography: ''
   insider_ownership: 0
@@ -419,12 +841,12 @@ research_input_snapshot:
         unit: null
     validated_metric_observations: {}
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    190.0, "low": 135.0, "mean": 165.55, "median": 165.55, "observed_at": "2026-11-20T19:45:24.912430-03:00",
-    "sources": [{"as_of_date": "2026-11-20", "name": "stockanalysis", "observed_at":
-    "2026-11-20T19:45:24.912430-03:00", "observed_date": "2026-11-20", "target_price":
-    165.55, "url": "https://stockanalysis.com/stocks/tjx/forecast/"}, {"as_of_date":
-    "2026-11-20", "name": "yfinance", "observed_at": "2026-11-20T19:45:24.912430-03:00",
-    "observed_date": "2026-11-20", "target_price": 165.55, "url": "https://finance.yahoo.com/quote/TJX/"}]},
+    190.0, "low": 135.0, "mean": 165.4, "median": 165.4, "observed_at": "2026-12-02T12:46:47.681685-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T12:46:47.681685-03:00", "observed_date": "2026-12-02", "target_price":
+    165.4, "url": "https://stockanalysis.com/stocks/tjx/forecast/"}, {"as_of_date":
+    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T12:46:47.681685-03:00",
+    "observed_date": "2026-12-02", "target_price": 165.4, "url": "https://finance.yahoo.com/quote/TJX/"}]},
     "current_quote": {"as_of_date": "2026-10-26", "currency": "USD", "price": 144.89999389648438,
     "sources": [{"as_of_date": "2026-10-26", "name": "yfinance", "url": "https://finance.yahoo.com/quote/TJX/"}]}}'
   sector: Consumer Cyclical
@@ -434,82 +856,107 @@ research_trigger:
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: a033db9037f47109bf95580b690abc40e7dce7f8dd138262082d8ef0f1bf5cd6
+    sha256: 5b604a1a82df0b2d0123de442fae4710168e89893b0bc59d37a303b309f2b4b9
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   trigger_type: monthly
-  triggered_at: '2026-11-20T19:45:51.907153-03:00'
+  triggered_at: '2026-12-02T12:47:13.514718-03:00'
 resumen_ejecutivo: ''
 risk_flags:
-- metric: current_ratio
-  observation: 1.13x al 2026-10-31; no cruza el umbral.
+- assessment_note: Observación para Assessment; no cruza el umbral configurado.
+  metric: current_ratio
+  observation: 1.13
+  period_end: '2026-10-31'
   source:
-    name: StockAnalysis
+    name: Stock Analysis
     url: https://stockanalysis.com/stocks/TJX/statistics/
   threshold: below 0.5
-- metric: dilution_yoy_pct
-  observation: No disponible; no se puede evaluar frente al umbral.
-  threshold: above 10%
-- metric: interest_coverage
-  observation: La fuente reporta 0 al 2026-10-31, pero el paquete no permite validar
-    si representa ausencia de cobertura o dato faltante.
+  unit: x
+- assessment_note: 'No evaluable: falta una serie de acciones comparable.'
+  metric: dilution_yoy_pct
+  observation: null
+  period_end: '2026-10-31'
   source:
-    name: StockAnalysis
+    name: Stock Analysis
+    url: https://stockanalysis.com/stocks/TJX/statistics/
+  threshold: above 10 percent
+  unit: percent
+- assessment_note: Cruza el umbral configurado; el valor reportado requiere verificación
+    por posible anomalía de datos.
+  metric: interest_coverage
+  observation: 0
+  period_end: '2026-10-31'
+  source:
+    name: Stock Analysis
     url: https://stockanalysis.com/stocks/TJX/statistics/
   threshold: below 2.0x
-- metric: negative_fcf_runway_months
-  observation: 'No aplica a la observación disponible: FCF TTM reportado positivo,
-    6.010 al 2026-10-31.'
+  unit: x
+- assessment_note: El FCF TTM reportado es positivo; no corresponde calcular runway
+    de consumo negativo.
+  metric: negative_fcf_runway_months
+  observation: no aplicable
+  period_end: '2026-10-31'
   source:
-    name: StockAnalysis
+    name: Stock Analysis
     url: https://stockanalysis.com/stocks/TJX/statistics/
   threshold: below 12 months
-- metric: net_debt_ebitda
-  observation: Estimación aritmética cercana a 0.98x, pero la compatibilidad de escala
-    de los inputs no está validada; no usar como conclusión firme.
+  unit: months
+- assessment_note: Observación calculada con net_cash y EBITDA reportados; no cruza
+    el umbral bajo los supuestos de escala indicados.
+  metric: net_debt_ebitda
+  observation: 0.98
+  period_end: '2026-10-31'
+  source:
+    name: Stock Analysis
+    url: https://stockanalysis.com/stocks/tjx/financials/
   threshold: above 4.0x
-- metric: share_count_cagr_3y_pct
-  observation: No disponible; falta historia de acciones para tres años.
-  threshold: above 5%
+  unit: x
+- assessment_note: 'No evaluable: faltan observaciones de acciones para los períodos
+    requeridos.'
+  metric: share_count_cagr_3y_pct
+  observation: null
+  period_end: '2026-10-31'
+  source:
+    name: Stock Analysis
+    url: https://stockanalysis.com/stocks/TJX/statistics/
+  threshold: above 5 percent
+  unit: percent
 scenario_analysis:
-  as_of_date: '2026-11-20'
+  as_of_date: '2026-12-02'
   currency: USD
-  horizon_date: '2027-11-20'
+  horizon_date: '2027-12-02'
   scenarios:
   - falsifiers:
-    - La publicación de una previsión verificable que vincule resultados operativos
-      con un valor inferior al ancla.
+    - Una actualización verificable que aporte un método de valoración y supuestos
+      operativos fechados podría justificar una ancla distinta.
+    - Un cambio documentado en el rango de objetivos invalidaría esta referencia observada.
     id: BEAR
     key_assumptions:
-    - El precio objetivo bajo reportado es una referencia de mercado comparable en
-      USD.
-    - No se dispone de supuestos de analistas ni de datos operativos futuros para
-      explicar ese extremo.
-    rationale: 'Ancla observada: extremo bajo del rango de precios objetivo de analistas,
-      no valoración intrínseca propia. Representa el resultado desfavorable dentro
-      del rango publicado; el paquete no permite asociarlo a una previsión operativa
-      específica.'
+    - El extremo bajo del consenso sigue siendo una referencia comparable en USD.
+    - No se atribuye al precio una causa fundamental que el paquete no documenta.
+    rationale: Ancla baja observada del rango de objetivos de analistas; se usa como
+      escenario adverso de referencia, no como valoración intrínseca propia. La evidencia
+      del paquete no permite asociar ese extremo a una previsión operativa específica.
     sources:
-    - as_of_date: '2026-11-20'
-      name: StockAnalysis
+    - as_of_date: '2026-12-02'
+      name: Stock Analysis, consenso de objetivos de analistas
       url: https://stockanalysis.com/stocks/tjx/forecast/
     target_price: 135.0
   - falsifiers:
-    - Una reversión persistente del crecimiento de ventas, margen bruto o FCF en períodos
-      posteriores.
+    - Una actualización verificable que aporte un método de valoración y supuestos
+      operativos fechados podría justificar una ancla distinta.
+    - Un cambio documentado en el rango de objetivos invalidaría esta referencia observada.
     id: BULL
     key_assumptions:
-    - El precio objetivo alto reportado es una referencia de mercado comparable en
-      USD.
-    - La tendencia de ventas, margen bruto y FCF reportada podría continuar, aunque
-      el paquete no ofrece previsiones para el horizonte.
-    rationale: 'Ancla observada: extremo alto del rango de precios objetivo de analistas,
-      no valoración intrínseca propia. Es el resultado favorable dentro del rango
-      publicado; el crecimiento histórico reportado es compatible con una tesis operativa
-      favorable, pero no demuestra que se alcance ese precio.'
+    - El extremo alto del consenso sigue siendo una referencia comparable en USD.
+    - No se supone crecimiento, expansión de margen ni múltiplo distintos de los respaldados
+      por el paquete.
+    rationale: Ancla alta observada del rango de objetivos de analistas; se usa como
+      escenario favorable de referencia, no como valoración intrínseca propia. El
+      paquete no documenta las hipótesis operativas que sustentan ese extremo.
     sources:
-    - as_of_date: '2026-11-20'
-      name: StockAnalysis
+    - as_of_date: '2026-12-02'
+      name: Stock Analysis, consenso de objetivos de analistas
       url: https://stockanalysis.com/stocks/tjx/forecast/
     target_price: 190.0
   schema_version: bear_bull_v2
@@ -519,32 +966,33 @@ scenario_validation:
 score_general: 58
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-11-20T19:45:24.912430-03:00'
+  calculado_at: '2026-12-02T12:46:47.681685-03:00'
   fuentes:
-    stockanalysis: 165.55
-    yfinance: 165.55
-  mediana: 165.55
+    stockanalysis: 165.4
+    yfinance: 165.4
+  mediana: 165.4
   n_fuentes: 2
-  promedio: 165.55
+  promedio: 165.4
   source_references:
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-11-20T19:45:24.912430-03:00'
-    observed_date: '2026-11-20'
-    target_price: 165.55
+    observed_at: '2026-12-02T12:46:47.681685-03:00'
+    observed_date: '2026-12-02'
+    target_price: 165.4
     url: https://stockanalysis.com/stocks/tjx/forecast/
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: yfinance
-    observed_at: '2026-11-20T19:45:24.912430-03:00'
-    observed_date: '2026-11-20'
-    target_price: 165.55
+    observed_at: '2026-12-02T12:46:47.681685-03:00'
+    observed_date: '2026-12-02'
+    target_price: 165.4
     url: https://finance.yahoo.com/quote/TJX/
   target_high: 190.0
   target_low: 135.0
-tesis_inversion: La tesis a investigar es que el modelo minorista off-price y la capacidad
-  de generar FCF puedan sostener crecimiento rentable; la evidencia suministrada muestra
-  crecimiento de ventas y FCF y mejora del margen bruto, pero no demuestra retornos
-  sobre capital, escala reinvertible ni durabilidad de la ventaja. El paquete tampoco
-  permite establecer si el mercado subestima o sobreestima ese potencial.
+tesis_inversion: La tesis a investigar es si el modelo off-price de TJX puede sostener
+  crecimiento de ventas y flujo de caja mediante sus segmentos Marmaxx, HomeGoods,
+  TJX Canada y TJX International. La evidencia financiera disponible muestra crecimiento
+  de ingresos y FCF en los períodos reportados, pero no documenta mercado direccionable,
+  penetración, retornos sobre capital, reinversión, ventajas competitivas ni desempeño
+  comparable por segmento; por ello, la durabilidad de la tesis sigue abierta.
 ticker: TJX
 version: '3.0'
