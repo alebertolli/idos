@@ -1,100 +1,212 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - Deckers posee un moat de marcas premium.
-  - El mercado está penalizando temporalmente a la compañía por incertidumbres macro.
-  - El crecimiento de HOKA es el principal motor de expansión futura.
+  - La cartera de marcas descrita en el contexto podría proporcionar diferenciación
+    y apoyar una tesis de compounder, pero no hay datos aportados para verificar la
+    durabilidad del moat.
+  - El FCF TTM reportado y el margen operativo observado sugieren capacidad de generación
+    de caja y rentabilidad, sin demostrar por sí solos su sostenibilidad.
+  - La cotización observada es inferior al consenso medio observado, pero las fechas
+    difieren y los objetivos de analistas no constituyen valoración independiente.
+  - La dependencia de proveedores externos puede producir riesgos operativos y ESG;
+    no se aportan métricas para medirlos.
+  - 'FCF TTM reportado: USD 1.120 millones; período terminado 2026-09-30; fuente seleccionada
+    StockAnalysis; observación directa disponible en el expediente.'
+  - 'Margen operativo reportado: 23,593 puntos porcentuales; período terminado 2026-09-30;
+    fuente seleccionada yfinance; período de reporte no especificado por el proveedor
+    en la observación.'
+  - 'Crecimiento de ingresos reportado: 3,5 puntos porcentuales; período terminado
+    2026-09-30; fuente seleccionada yfinance; período de reporte no especificado por
+    el proveedor en la observación.'
   preguntas_abiertas:
-  - Nivel actual de deuda y ratios de apalancamiento.
-  - Detalle de la capitalización de mercado para calcular múltiplos EV/EBITDA.
-  - Planes específicos de expansión DTC y su timeline.
-catalizadores_previos: &id001 []
-clasificacion_oportunidad:
-  categoria: compounder_castigado
-  categorias_descartadas: turnaround, deep_value, ciclica, special_situation, distressed,
-    quality_at_fair_price, hype, value_trap
-  justificacion: Deckers Outdoor posee marcas con moat reconocido (UGG, HOKA, Teva),
-    márgenes operativos sólidos (26,3%) y flujo de caja libre robusto (1,12 MM USD
-    TTM). Sin embargo, el precio actual (81,78 USD) está significativamente bajo el
-    consenso medio de los analistas (96,98 USD), indicando una posible penalización
-    temporal del mercado por incertidumbres macroeconómicas o de consumo.
-comparativa_catalizadores: []
-dominio_business_quality:
-  analisis: UGG, HOKA y Teva son marcas con fuerte lealtad y diferenciación. La combinación
-    de productos de lifestyle y performance brinda diversificación de demanda y protege
-    contra la erosión de un solo segmento.
-  rating: excepcional
-dominio_catalizadores:
+  - ¿Cuáles son las ventas, crecimiento, margen y contribución al beneficio por UGG,
+    HOKA y Teva?
+  - ¿Qué tendencia trimestral y anual muestran ingresos, márgenes, inventario, capital
+    circulante y FCF?
+  - ¿Cuál es la caja, deuda, vencimiento de obligaciones y liquidez disponibles en
+    la misma fecha de corte?
+  - ¿Qué múltiplos de valoración corresponden a la cotización de referencia y a qué
+    período financiero?
+  - ¿Qué concentración existe por proveedor, país de fabricación y canal de distribución,
+    y qué resultados arrojan las auditorías ESG?
+  - ¿Qué evidencia primaria confirma expansión de HOKA en Asia-Pacífico, recompras
+    o dividendos recientes, y lanzamientos UGG con materiales reciclados?
+catalizadores_previos: &id001
 - descripcion: Expansión de HOKA en mercados emergentes (Asia‑Pacífico)
+  generated_at: '2026-11-20T13:30:27.326462-03:00'
   horizonte: medio
   impacto: alto
   nivel_confianza: medio
-  probabilidad_pct: 30
+  opp_id: OPP-COMPOUNDER-DECK-0001
+  probabilidad_anterior: 30
 - descripcion: Recompras de acciones o aumento de dividendos impulsado por fuerte
     FCF
+  generated_at: '2026-11-20T13:30:27.326462-03:00'
   horizonte: corto
   impacto: medio
   nivel_confianza: alto
-  probabilidad_pct: 25
+  opp_id: OPP-COMPOUNDER-DECK-0001
+  probabilidad_anterior: 25
 - descripcion: Lanzamiento de línea sostenible de UGG con materiales reciclados
+  generated_at: '2026-11-20T13:30:27.326462-03:00'
   horizonte: largo
   impacto: medio
   nivel_confianza: bajo
-  probabilidad_pct: 20
+  opp_id: OPP-COMPOUNDER-DECK-0001
+  probabilidad_anterior: 20
+clasificacion_oportunidad:
+  categoria: compounder
+  categorias_descartadas: 'Compounder castigado: no se aportan datos suficientes para
+    establecer que el negocio esté temporalmente fuera de favor ni demostrar una valoración
+    con descuento. Quality at Fair Price: la calidad y el precio razonable no pueden
+    verificarse suficientemente con el expediente. Cíclica: podría tener exposición
+    a demanda discrecional, pero no hay evidencia aquí para concluir que el negocio
+    esté intrínsecamente dominado por el ciclo. Turnaround, deep_value, special_situation,
+    distressed, hype y value_trap: no hay evidencia directa suficiente de recuperación,
+    activos infravalorados, evento corporativo, insolvencia, valoración especulativa
+    o destrucción estructural de valor.'
+  justificacion: La información de contexto describe un negocio de marcas de calzado
+    y una cartera con UGG y HOKA; esto sugiere potencial de crecimiento y valor de
+    marca, pero el expediente no contiene evidencia suficiente para verificar la durabilidad
+    del moat ni evaluar múltiplos actuales. La clasificación es provisional y no equivale
+    a una conclusión de que DECK esté barata. La evidencia financiera disponible muestra
+    FCF TTM reportado de USD 1.120 millones al 2026-09-30; otros datos financieros
+    disponibles tienen períodos no especificados.
+comparativa_catalizadores:
+- delta_pct: 0
+  descripcion: Expansión de HOKA en mercados emergentes (Asia-Pacífico)
+  estado: vigente
+  nota_comparacion: Se mantiene como hipótesis posible, sin evidencia nueva en el
+    expediente que permita confirmar avance, cumplimiento o desestimación; confianza
+    actual baja.
+  probabilidad_actual: 30
+  probabilidad_anterior: 30
+- delta_pct: 0
+  descripcion: Recompras de acciones o aumento de dividendos impulsado por fuerte
+    FCF
+  estado: vigente
+  nota_comparacion: El FCF TTM reportado aporta contexto de capacidad de generación
+    de caja, pero no verifica recompras, aumentos de dividendos ni una decisión de
+    asignación de capital.
+  probabilidad_actual: 25
+  probabilidad_anterior: 25
+- delta_pct: -5
+  descripcion: Lanzamiento de línea sostenible de UGG con materiales reciclados
+  estado: vigente
+  nota_comparacion: No se aporta evidencia nueva de lanzamiento o escala comercial.
+    Se reduce modestamente la probabilidad por falta de confirmación, no por evidencia
+    de cancelación.
+  probabilidad_actual: 15
+  probabilidad_anterior: 20
+dominio_business_quality:
+  analisis: 'El contexto recibido atribuye a DECK marcas UGG, HOKA y Teva y un modelo
+    de diseño, comercialización y distribución con fabricación principalmente mediante
+    proveedores externos. Esto permite plantear una hipótesis de diferenciación por
+    marca y diseño, pero no verificarla ni medir su durabilidad: faltan datos de participación
+    de mercado, retención, precios, márgenes por marca, canales y competencia. La
+    calificación es provisional.'
+  rating: buena
+dominio_catalizadores:
+- descripcion: Crecimiento sostenido de HOKA y expansión internacional, incluida Asia-Pacífico;
+    hipótesis sin verificación de evolución comercial en la evidencia aportada.
+  horizonte: medio
+  impacto: alto
+  nivel_confianza: bajo
+  probabilidad_pct: 30
+- descripcion: Recompras o aumento de dividendos respaldados por generación de caja;
+    no hay evidencia aportada de una decisión o anuncio de la compañía.
+  horizonte: corto
+  impacto: medio
+  nivel_confianza: bajo
+  probabilidad_pct: 25
+- descripcion: Lanzamiento o expansión de productos UGG con materiales reciclados;
+    no hay evidencia aportada de un lanzamiento concreto.
+  horizonte: largo
+  impacto: medio
+  nivel_confianza: bajo
+  probabilidad_pct: 15
 dominio_esg_supply_chain:
-  analisis: La empresa reporta iniciativas ESG, pero la exposición a proveedores en
-    Asia y a materias primas (cuero, caucho) implica riesgos medioambientales y de
-    cadena de suministro que requieren monitoreo.
+  analisis: El contexto indica fabricación principalmente mediante proveedores externos,
+    lo que puede exponer a riesgos de concentración, trazabilidad, condiciones laborales,
+    cumplimiento y disrupción logística. No se proporcionan datos de concentración
+    de proveedores, auditorías, incidencias, emisiones o objetivos ESG; por ello,
+    el nivel es provisional y no representa un hallazgo de incumplimiento.
   rating: medio_riesgo
 dominio_financial_health:
-  analisis: Flujo de caja libre de 1,12 MM USD (TTM) y margen operativo de 26,3% indican
-    alta rentabilidad. No se dispone de datos de deuda, pero la generación de caja
-    sugiere capacidad de cubrir obligaciones sin presión.
+  analisis: La observación financiera disponible registra FCF TTM de USD 1.120 millones
+    para el período terminado el 2026-09-30, según StockAnalysis. Yfinance registra
+    margen operativo de 23,593% y crecimiento de ingresos de 3,5% para el mismo cierre,
+    pero con período reportado no especificado. Estas cifras sugieren capacidad de
+    generación de caja y rentabilidad, aunque no bastan para evaluar tendencia, conversión
+    de caja, liquidez, deuda o resiliencia del balance. El FCF se describe como reportado,
+    no como ajustado.
   rating: fuerte
 dominio_growth:
-  analisis: Crecimiento de ingresos del 3,5% en el último TTM es modesto, pero impulsado
-    principalmente por HOKA. Oportunidades de expansión internacional y canales DTC
-    pueden elevar la tasa de crecimiento a doble dígitos.
+  analisis: El contexto presenta HOKA como posible motor de crecimiento y UGG como
+    marca relevante, pero no aporta ventas por marca, geografía o canal ni previsiones
+    verificables. La observación de crecimiento de ingresos de 3,5% al 2026-09-30
+    tiene período no especificado; no permite afirmar por sí sola una tendencia estructural.
   rating: moderado
 dominio_management:
-  analisis: El equipo directivo ha demostrado capacidad para crecer marcas (ej. HOKA)
-    y mantener márgenes. No se observan señales de mala asignación de capital.
-  rating: bueno
+  analisis: No se aportan datos verificables sobre remuneración, tenencia accionaria,
+    historial de asignación de capital, recompras, dividendos, adquisiciones ni ejecución
+    de la dirección. No es posible sustentar una evaluación más favorable o adversa.
+  rating: regular
 dominio_riesgos:
 - impacto: alto
   probabilidad: media
-  riesgo: Desaceleración del gasto del consumidor en categorías discretionary
+  riesgo: Desaceleración de la demanda o cambio de preferencias que reduzca el atractivo
+    de una marca o categoría de producto.
 - impacto: medio
   probabilidad: media
-  riesgo: Intensificación de la competencia en calzado deportivo (Nike, Adidas, etc.)
+  riesgo: Competencia que presione precios, participación o márgenes en calzado deportivo
+    y de estilo de vida.
 - impacto: alto
-  probabilidad: baja
-  riesgo: Disrupciones en la cadena de suministro de materias primas
+  probabilidad: media
+  riesgo: Dependencia de fabricación externa y potenciales disrupciones, concentración
+    de proveedores o fallas de cumplimiento.
+- impacto: alto
+  probabilidad: alta
+  riesgo: Riesgo de valoración por falta de múltiplos actuales, estimaciones operativas
+    completas y cotización coincidente con la fecha de análisis.
 error_mercado:
   catalizador_cambio:
-    descripcion: Lanzamiento exitoso de nuevas líneas HOKA en Asia‑Pacífico y expansión
-      de canales direct‑to‑consumer (DTC) que impulsen crecimiento de ingresos superior
-      al 5% anual.
+    descripcion: Una secuencia de resultados reportados que muestre crecimiento sostenido
+      de ingresos y generación de caja, particularmente en HOKA, podría revisar las
+      expectativas de desaceleración. Es una hipótesis de catalizador, no un evento
+      confirmado por la evidencia disponible.
     horizonte: medio
     impacto: alto
     probabilidad_pct: 30
-  conclusion_error_valoracion: SI
-  consenso_actual: Los analistas proyectan un precio objetivo medio de 96,98 USD,
-    lo que implica que el mercado está descontando riesgos de consumo, presión competitiva
-    y posibles problemas de inventario.
-  hipotesis_contraria: El mercado podría estar sobreestimando la sensibilidad de Deckers
-    a los ciclos de consumo y subestimando la fortaleza del moat de HOKA y la capacidad
-    de la compañía para generar flujo de caja libre consistente, lo que justifica
-    un múltiplo más alto.
-  razonamiento: El desfase entre el precio actual y el objetivo medio sugiere que
-    el mercado está subvalorando la capacidad de generación de caja y el moat de la
-    empresa; la evidencia de márgenes y FCF respalda una valoración más alta.
-generated_at: '2026-11-20T13:30:27.326462-03:00'
+  conclusion_error_valoracion: INCIERTO
+  consenso_actual: La cotización disponible es USD 81,78 al 2026-10-30; el consenso
+    observado de analistas es USD 96,98 al 2026-12-02, con rango de USD 70 a USD 137.
+    La comparación es orientativa porque las observaciones tienen fechas distintas
+    y los objetivos de analistas no son una valoración independiente ni precios garantizados.
+    No se proporcionan múltiplos actuales en las observaciones financieras utilizables,
+    por lo que no puede inferirse con rigor qué escenario descuentan los múltiplos.
+  hipotesis_contraria: El mercado podría estar infravalorando la capacidad de las
+    marcas para sostener crecimiento y generación de caja, o podría estar justificadamente
+    incorporando desaceleración, competencia, cambios de preferencia y riesgo de concentración
+    en marcas o productos. El expediente no permite decidir cuál de estas variables
+    pesa más ni verificar una dislocación entre precio y valor intrínseco.
+  razonamiento: El consenso observado supera la cotización disponible, pero las fechas
+    no coinciden y el rango de objetivos es amplio. Sin múltiplos comparables, series
+    financieras completas, expectativas incorporadas ni evidencia de resultados segmentados,
+    no puede determinarse si existe un error de valoración aprovechable. La oportunidad
+    depende de que el crecimiento y el poder de marca resistan; el caso contrario
+    es que la desaceleración o la normalización del atractivo de las marcas hagan
+    razonable un precio menor.
+generated_at: '2026-12-02T09:07:06.982004-03:00'
 integridad_tesis:
   flags: []
-  reason: ''
+  reason: No se aporta evidencia directa de deterioro irreversible del moat, destrucción
+    de capital por la dirección, finalización del crecimiento estructural, fraude,
+    insolvencia, riesgo regulatorio extremo, posición inoperable, riesgo de exclusión
+    de bolsa o problemas severos de mercado. La falta de información no demuestra
+    que estos riesgos estén ausentes.
   thesis_active: true
-opinion_valoracion: infravalorado
+opinion_valoracion: justo
 opp_id: OPP-COMPOUNDER-DECK-0001
 prompt_inputs:
   business_model: Deckers Outdoor Corporation, together with its subsidiaries, designs,
@@ -124,7 +236,7 @@ prompt_inputs:
   ticker: DECK
 ratios_investigados: []
 research_input_snapshot:
-  analysis_as_of_date: '2026-11-20'
+  analysis_as_of_date: '2026-12-02'
   business_model: Deckers Outdoor Corporation, together with its subsidiaries, designs,
     markets, and distributes footwear, apparel, and accessories for casual lifestyle
     use and high-performance activities in the United States and internationally.
@@ -145,7 +257,301 @@ research_input_snapshot:
   debt_maturity_profile: N/A
   debt_to_equity: 0.23
   excess_return_roic_wacc: null
-  existing_wiki: ''
+  existing_wiki: '## 1. Visión General de la Compañía
+
+
+    Deckers Outdoor Corporation (DECK) diseña, comercializa y distribuye calzado,
+    ropa y accesorios para uso casual y actividades de alto rendimiento. Sus marcas
+    mencionadas en la investigación son UGG, HOKA y Teva; el análisis operativo de
+    AOIF detalla productos de UGG y HOKA, pero no incluye información equivalente
+    sobre Teva. [[DECK]]
+
+
+    La compañía coordina el desarrollo de productos y la cadena de suministro, y fabrica
+    principalmente mediante proveedores externos. Vende a través de canales mayoristas
+    y de venta directa al consumidor (DTC). Atiende tanto a consumidores de productos
+    de estilo de vida como a atletas y clientes orientados al rendimiento. La información
+    disponible no precisa mercados geográficos actuales ni el desglose de ingresos
+    por región. [AOIF, fecha de análisis no especificada; escenario fechado 2026-11-20]
+
+
+    Deckers compite en categorías de consumo discrecional, donde la demanda puede
+    variar con las tendencias, las preferencias de los consumidores y los ciclos de
+    gasto. Para referencias de empresas relacionadas o comparables sectoriales incluidas
+    en la wiki existente, véase [[ANF]] y [[AVY]]; estos enlaces no implican que tengan
+    el mismo modelo de negocio.
+
+
+    ## 2. Modelo de Negocio y Posición Competitiva
+
+
+    **Fuentes de ingresos y drivers.** Los ingresos proceden de la venta de calzado,
+    ropa y accesorios, mediante canales mayoristas y DTC. El análisis identifica el
+    desempeño de HOKA y UGG, la expansión internacional y el desarrollo del canal
+    DTC como variables relevantes para el crecimiento. La posible expansión de HOKA
+    en Asia-Pacífico y el crecimiento de ingresos por encima del 5% anual se presentan
+    como hipótesis y catalizadores, no como resultados confirmados. [DDD; AOIF]
+
+
+    **Moat y posición competitiva.** La investigación atribuye a las marcas reconocimiento,
+    diferenciación y capacidad para generar fidelidad y apoyar la fijación de precios.
+    AOIF caracteriza la amplitud del moat como **estrecha** y la posición competitiva
+    como **líder**; DDD ofrece una valoración más favorable de la calidad del negocio
+    y describe las marcas como poseedoras de un moat. Esta diferencia debe mantenerse
+    como una evaluación cualitativa, no como un hecho establecido. [DDD; AOIF]
+
+
+    La ventaja competitiva dependería de que las marcas conserven atractivo, de la
+    innovación y de la ejecución en producto, marketing e inventario. La industria
+    es sensible a tendencias y competitiva. Entre los competidores mencionados en
+    DDD figuran [[Nike]] y [[Adidas]].
+
+
+    ## 3. Perfil Financiero
+
+
+    Las cifras siguientes son las proporcionadas por los análisis. Como no se especifican
+    periodos y fuentes primarias para todas las métricas, no deben interpretarse como
+    una serie homogénea ni necesariamente comparable.
+
+
+    | Métrica | Dato reportado | Contexto y cautela |
+
+    |---|---:|---|
+
+    | Crecimiento de ingresos | 3,5% | TTM según DDD; la fecha exacta del periodo
+    no está indicada. |
+
+    | Crecimiento de ingresos | 6,34% | AOIF; periodo y fuente no especificados. Difiere
+    del dato de DDD. |
+
+    | Margen operativo | 26,3% | DDD; periodo exacto no especificado. |
+
+    | Margen operativo | 23,59% | AOIF; periodo y fuente no especificados. Difiere
+    del dato de DDD. |
+
+    | ROIC | 71,94% | AOIF; metodología y periodo no especificados. |
+
+    | Flujo de caja libre (FCF) | USD 1,12 mil millones | DDD lo identifica como TTM;
+    no se aportan cálculo ni serie de flujo operativo y capex. AOIF indica que no
+    puede validar la conversión a FCF. |
+
+    | PER | 10,79× | AOIF; precio de referencia y fecha no especificados. |
+
+    | EV/EBITDA | 7,49× | AOIF; fecha y componentes del cálculo no especificados.
+    |
+
+    | FCF yield | 0 | AOIF; AOIF aclara que no debe interpretarse como una medida
+    validada de conversión de caja. |
+
+
+    DDD califica la salud financiera como fuerte, apoyándose en el FCF y el margen
+    operativo reportados. AOIF, en cambio, señala que faltan series para validar la
+    conversión de caja. Por tanto, la cifra de FCF y sus implicaciones requieren verificación
+    antes de usarse en una valoración. [DDD; AOIF]
+
+
+    **Estructura de capital:** no se aportan datos de deuda, efectivo, vencimientos
+    ni ratios de apalancamiento. Tampoco se incluyen cifras verificables de capitalización
+    bursátil, necesarias para reconstruir el valor empresa y comprobar el múltiplo
+    EV/EBITDA. [DDD; AOIF]
+
+
+    ## 4. Management y Gobierno Corporativo
+
+
+    AOIF evalúa la calidad del management como **buena**, la asignación de capital
+    como **creadora de valor** y el alineamiento de insiders como **débil**. DDD destaca
+    la capacidad del equipo para desarrollar marcas —con HOKA como ejemplo— y mantener
+    márgenes, sin identificar señales concretas de mala asignación de capital. Estas
+    son valoraciones de los análisis aportados, no una revisión independiente de resultados
+    o decisiones específicas. [DDD; AOIF]
+
+
+    No hay información sobre composición del consejo de administración, independencia
+    de sus miembros, remuneración ejecutiva, participación accionarial de insiders
+    ni mecanismos de incentivos. La posibilidad de recompras o aumentos de dividendos
+    se plantea como catalizador potencial, pero no se aporta un anuncio corporativo
+    que lo confirme. [DDD]
+
+
+    ## 5. Tesis de Inversión
+
+
+    **Caso alcista — hipótesis de inversión:** DECK podría combinar marcas reconocidas
+    con una cartera que abarca productos de estilo de vida y rendimiento, apoyada
+    por canales mayoristas y DTC. Si HOKA mantiene su crecimiento, la expansión internacional
+    resulta exitosa y las marcas conservan su atractivo, los ingresos y la rentabilidad
+    podrían sostenerse o crecer. DDD destaca márgenes operativos elevados y FCF robusto;
+    AOIF reporta un ROIC alto. No obstante, las métricas financieras y sus periodos
+    requieren validación. [DDD; AOIF]
+
+
+    La tesis contraria a la valoración de mercado propuesta por DDD es que el mercado
+    podría estar descontando en exceso los riesgos de consumo, competencia e inventario,
+    y subestimando la fortaleza de las marcas y la generación de caja. DDD clasifica
+    la oportunidad como «compounder castigado» y considera que existe infravaloración.
+    Esa conclusión es una **opinión de valoración**, no un hecho confirmado: los datos
+    suministrados no incluyen el precio de referencia, una valoración intrínseca reproducible
+    ni fuentes para el precio objetivo consensuado. [DDD]
+
+
+    **Evidencia y límites:** AOIF caracteriza la posición competitiva como líder,
+    pero el moat como estrecho; DDD considera la calidad del negocio excepcional.
+    Las evaluaciones respaldan una hipótesis de calidad de marca, aunque no bastan
+    por sí solas para confirmar una ventaja duradera o una infravaloración.
+
+
+    ## 6. Riesgos y Contra-Tesis
+
+
+    **Caso bajista.** La demanda de productos discrecionales puede debilitarse, mientras
+    que cambios en preferencias o tendencias pueden reducir el atractivo de UGG, HOKA
+    u otras marcas. La competencia podría limitar el crecimiento, la capacidad de
+    fijación de precios o los márgenes. AOIF asigna impacto alto y probabilidad media
+    a la pérdida de atractivo de marcas y a la competencia intensa; DDD también identifica
+    la desaceleración del gasto discrecional como riesgo de alto impacto. [DDD; AOIF]
+
+
+    Otros riesgos citados son la exposición de la cadena de suministro a proveedores
+    en Asia y a materias primas como cuero y caucho. La investigación señala riesgos
+    medioambientales y de suministro, pero no cuantifica su impacto ni describe medidas
+    concretas de mitigación. [DDD]
+
+
+    **Triggers de falsación o deterioro de la tesis, según los escenarios aportados:**
+
+
+    - Crecimiento de ingresos inferior a 0% durante 12–18 meses.
+
+    - Margen operativo por debajo del 20%.
+
+    - Estancamiento del crecimiento de HOKA o caída de sus ventas en EE. UU.
+
+    - Aumento significativo de costes de materias primas que no pueda trasladarse
+    a precios. [DDD]
+
+
+    DDD incluye también como señales favorables —no como resultados observados— ingresos
+    positivos y márgenes estables durante los próximos dos trimestres, o un anuncio
+    de recompra significativa. La materialización de estas señales no eliminaría por
+    sí sola los riesgos competitivos o de demanda.
+
+
+    ## 7. Catalizadores y Timeline
+
+
+    Las probabilidades e impactos de esta tabla son estimaciones del análisis DDD;
+    no constituyen probabilidades objetivas ni eventos confirmados.
+
+
+    | Catalizador | Horizonte indicado | Impacto / probabilidad reportados | Estado
+    de la evidencia |
+
+    |---|---|---|---|
+
+    | Expansión de HOKA en mercados emergentes, especialmente Asia-Pacífico | Medio
+    plazo | Impacto alto; 30% de probabilidad; confianza media | Oportunidad hipotética.
+    No se aporta calendario ni anuncio corporativo. |
+
+    | Crecimiento de ingresos superior al 5% anual, apoyado por nuevas líneas de HOKA
+    y expansión DTC | Medio plazo | Impacto alto; 30% de probabilidad para el catalizador
+    de cambio descrito | Condición hipotética para que cambie la percepción de valoración;
+    sin fechas de lanzamiento. |
+
+    | Recompras de acciones o aumento de dividendos con apoyo del FCF | Corto plazo
+    | Impacto medio; 25% de probabilidad; confianza alta | Posibilidad planteada por
+    DDD; no hay anuncio confirmado. |
+
+
+    El análisis de escenarios fija como fecha de referencia el **2026-11-20** y horizonte
+    al **2027-11-20**. Los escenarios incluyen objetivos de precio de USD 70 (bajista)
+    y USD 137 (alcista), pero no se proporcionan fuentes ni detalle suficiente de
+    los cálculos; deben considerarse estimaciones del análisis, no objetivos verificados.
+    [DDD; AOIF]
+
+
+    ## 8. Marco de Valoración
+
+
+    AOIF proporciona PER de 10,79× y EV/EBITDA de 7,49×, pero no identifica fecha,
+    precio de referencia, capitalización bursátil ni los datos usados para construir
+    esos múltiplos. DDD señala expresamente que faltan datos de capitalización para
+    calcular múltiplos de valor empresa. Por ello, no es posible comprobar si las
+    métricas son actuales o comparables. [DDD; AOIF]
+
+
+    **Enfoques apropiados para una evaluación posterior:**
+
+
+    - **Valoración por beneficios o EBITDA:** contrastar PER y EV/EBITDA con resultados
+    normalizados, incluyendo supuestos explícitos de crecimiento y márgenes.
+
+    - **Flujo de caja descontado:** requiere validar flujo operativo, capex, conversión
+    a FCF, reinversión, costo de capital y crecimiento terminal. AOIF indica que los
+    datos disponibles no permiten estimar con rigor un valor intrínseco.
+
+    - **Valoración por escenarios:** la investigación propone escenarios bajista y
+    alcista a un año, pero no aporta los modelos ni fuentes que permitan reproducir
+    sus precios objetivo.
+
+
+    DDD cita un precio objetivo medio de analistas de **USD 96,98**, sin especificar
+    fecha o fuente. No se aporta el precio de mercado necesario para calcular el potencial
+    implícito. AOIF califica el margen de seguridad como insuficiente, mientras DDD
+    opina que la acción está infravalorada; la discrepancia no puede resolverse con
+    la información suministrada. [DDD; AOIF]
+
+
+    ## 9. Preguntas Abiertas y Agenda de Investigación
+
+
+    1. ¿Cuál es la fecha, fuente y periodo exactos de las cifras de crecimiento de
+    ingresos, margen operativo, ROIC y múltiplos?
+
+    2. ¿Por qué difieren el crecimiento de ingresos de 3,5% (DDD) y 6,34% (AOIF),
+    y el margen operativo de 26,3% y 23,59%?
+
+    3. ¿Puede verificarse el FCF TTM de USD 1,12 mil millones con datos de flujo operativo
+    y capex? ¿A qué periodo corresponde?
+
+    4. ¿Cuál es la deuda, el efectivo, el apalancamiento y el calendario de vencimientos
+    de DECK?
+
+    5. ¿Cuál era el precio de referencia y la capitalización bursátil usados para
+    los múltiplos? ¿Cómo se calcula el EV/EBITDA de 7,49×?
+
+    6. ¿Cuál es el precio de mercado y la fecha detrás del objetivo consensuado de
+    USD 96,98?
+
+    7. ¿Qué parte de ingresos y beneficios corresponde a UGG, HOKA, Teva y otras marcas,
+    y cómo evoluciona por región y canal?
+
+    8. ¿Qué evidencia cuantitativa respalda el crecimiento de HOKA en Asia-Pacífico
+    y el potencial de expansión DTC?
+
+    9. ¿Qué datos respaldan las evaluaciones de amplitud del moat, liderazgo competitivo
+    y asignación de capital?
+
+    10. ¿Cuál es la participación accionarial de insiders, la estructura de incentivos
+    y la composición del consejo?
+
+    11. ¿Qué exposición concreta existe a proveedores y materias primas, y qué medidas
+    de mitigación o continuidad de suministro están documentadas?
+
+    12. ¿Qué supuestos financieros y de valoración generan los objetivos de USD 70
+    y USD 137, y cómo se reconcilian con la evaluación de margen de seguridad insuficiente?
+
+
+    ---
+
+
+    ## Related Companies
+
+
+    - **Same Sector**: [[ABNB|Airbnb, Inc.]], [[ANF|Abercrombie & Fitch Co.]], [[AVY|Avery
+    Dennison Corporation]], [[BKNG|Booking Holdings Inc.]], [[CCL|Carnival Corporation
+    Ltd.]]'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": "USD", "field_sources":
     {"analyst_consensus": ["stockanalysis.com"], "asset_type": ["yfinance"], "avg_dollar_volume_usd":
@@ -197,13 +603,13 @@ research_input_snapshot:
     "unit": "provider_financial_currency"}}, "unit": "provider_financial_currency",
     "values": {"stockanalysis.com": 1120000000.0}}, "operating_margin_pct": {"currency":
     null, "non_comparable_reason": null, "non_comparable_values": {}, "observed_at":
-    "2026-11-01T10:17:27.182542+00:00", "period_end_date": "2026-09-30", "period_status":
+    "2026-12-01T20:45:07.766433+00:00", "period_end_date": "2026-09-30", "period_status":
     "PERIOD_UNSPECIFIED", "period_type": "PROVIDER_REPORTED_UNSPECIFIED", "provider_period_end_timestamp":
     1790726400, "selected_source": "yfinance", "source_metadata": {"yfinance": {"currency":
     null, "period_end_date": "2026-09-30", "period_type": "PROVIDER_REPORTED_UNSPECIFIED",
     "unit": "percentage_points"}}, "unit": "percentage_points", "values": {"yfinance":
-    26.301999999999996}}, "revenue_growth_pct": {"currency": null, "non_comparable_reason":
-    null, "non_comparable_values": {}, "observed_at": "2026-11-01T10:17:27.182542+00:00",
+    23.593001}}, "revenue_growth_pct": {"currency": null, "non_comparable_reason":
+    null, "non_comparable_values": {}, "observed_at": "2026-12-01T20:45:07.766433+00:00",
     "period_end_date": "2026-09-30", "period_status": "PERIOD_UNSPECIFIED", "period_type":
     "PROVIDER_REPORTED_UNSPECIFIED", "provider_period_end_timestamp": 1790726400,
     "selected_source": "yfinance", "source_metadata": {"yfinance": {"currency": null,
@@ -231,12 +637,12 @@ research_input_snapshot:
   revenue_growth: 6.34
   roic: 71.94
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    137.0, "low": 70.0, "mean": 96.98, "median": 96.98, "observed_at": "2026-11-20T13:30:18.042625-03:00",
-    "sources": [{"as_of_date": "2026-11-20", "name": "stockanalysis", "observed_at":
-    "2026-11-20T13:30:18.042625-03:00", "observed_date": "2026-11-20", "target_price":
+    137.0, "low": 70.0, "mean": 96.98, "median": 96.98, "observed_at": "2026-12-02T09:06:40.365419-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T09:06:40.365419-03:00", "observed_date": "2026-12-02", "target_price":
     96.98, "url": "https://stockanalysis.com/stocks/deck/forecast/"}, {"as_of_date":
-    "2026-11-20", "name": "yfinance", "observed_at": "2026-11-20T13:30:18.042625-03:00",
-    "observed_date": "2026-11-20", "target_price": 96.98261, "url": "https://finance.yahoo.com/quote/DECK/"}]},
+    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T09:06:40.365419-03:00",
+    "observed_date": "2026-12-02", "target_price": 96.98261, "url": "https://finance.yahoo.com/quote/DECK/"}]},
     "current_quote": {"as_of_date": "2026-10-30", "currency": "USD", "price": 81.77999877929688,
     "sources": [{"as_of_date": "2026-10-30", "name": "yfinance", "url": "https://finance.yahoo.com/quote/DECK/"}]}}'
   sector: Consumer Cyclical
@@ -246,66 +652,85 @@ research_trigger:
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: 09b7040dab3dd774ae21d0a4fb562011db16d5cc4ed12efb225e22022085655e
+    sha256: 55e6978a06dea23b6af89661e4825dad81066a9e49cf731551b30ba08d85f484
   strategy_id: COMPOUNDER
   strategy_version: positive_fundamentals_v1
   trigger_type: monthly
-  triggered_at: '2026-11-20T13:30:27.326462-03:00'
-resumen_ejecutivo: Deckers Outdoor es una compañía de consumo cíclico con marcas de
-  alto reconocimiento y márgenes operativos sólidos. Genera flujo de caja libre de
-  1,12 MM USD y muestra crecimiento de ingresos del 3,5% en el último TTM. El precio
-  cotiza 18% bajo el objetivo medio de los analistas, lo que indica un posible error
-  de mercado que puede ser aprovechado si la empresa logra impulsar el crecimiento
-  de HOKA y expandir su canal DTC.
+  triggered_at: '2026-12-02T09:07:06.982004-03:00'
+resumen_ejecutivo: DECK parece corresponder a un negocio de marcas de consumo con
+  potencial de compounder, pero la evidencia aportada no basta para confirmar la fortaleza
+  del moat, la trayectoria de cada marca, la calidad de la administración ni la valoración.
+  El FCF TTM reportado es USD 1.120 millones al 2026-09-30; el crecimiento de ingresos
+  reportado es 3,5% y el margen operativo 23,593%, ambos con período no especificado
+  por el proveedor. La cotización disponible es de octubre, mientras que el consenso
+  es de diciembre. Con estos límites, la valoración se considera incierta y los escenarios
+  se usan únicamente como anclas observadas del rango de objetivos de analistas, no
+  como valoración independiente.
 risk_flags: []
 scenario_analysis:
-  as_of_date: '2026-11-20'
+  as_of_date: '2026-12-02'
   currency: USD
-  horizon_date: '2027-11-20'
+  horizon_date: '2027-12-02'
   scenarios:
   - falsifiers:
-    - Reporte de ingresos positivos y márgenes estables en los próximos 2 trimestres.
-    - Anuncio de recompra de acciones significativa.
+    - Resultados posteriores muestran crecimiento sostenido de ingresos y márgenes
+      sin deterioro material.
+    - La dirección y los estados financieros reportados confirman una trayectoria
+      de caja superior a la implícita en el escenario adverso.
     id: BEAR
     key_assumptions:
-    - Crecimiento de ingresos < 0% durante 12‑18 meses.
-    - Márgenes operativos caen por debajo del 20%.
-    rationale: Si el consumo discretionary se debilita y la competencia erosiona márgenes,
-      el precio podría caer al límite inferior del consenso analista.
+    - La demanda o el crecimiento se debilitan frente a las expectativas incorporadas
+      en los objetivos de analistas.
+    - La presión competitiva o promocional afecta el margen o la percepción de marca.
+    - El extremo bajo del consenso observado funciona únicamente como referencia disponible,
+      no como estimación garantizada.
+    rationale: Se utiliza el extremo bajo observado del rango de objetivos de analistas
+      como ancla de un resultado adverso plausible, no como valoración independiente.
+      La evidencia disponible no permite calcular un precio objetivo fundamental ni
+      sustentar un valor fuera del rango observado.
     sources:
-    - as_of_date: '2026-11-20'
-      name: stockanalysis
+    - as_of_date: '2026-12-02'
+      name: StockAnalysis, consenso de objetivos
       url: https://stockanalysis.com/stocks/deck/forecast/
     - as_of_date: '2026-10-30'
-      name: yfinance
+      name: yfinance, cotización de DECK
       url: https://finance.yahoo.com/quote/DECK/
     target_price: 70
   - falsifiers:
-    - Detención del crecimiento de HOKA o caída de ventas en EE.UU.
-    - Incremento significativo de costos de materias primas sin traspasar al precio.
+    - Resultados posteriores muestran desaceleración persistente o contracción de
+      márgenes.
+    - La generación de caja se deteriora de forma sostenida o aparecen problemas materiales
+      de inventario o ejecución.
     id: BULL
     key_assumptions:
-    - Crecimiento de ingresos > 7% anual sostenido.
-    - Márgenes operativos se mantienen > 27% gracias a economías de escala.
-    rationale: Un impulso de crecimiento de HOKA en Asia‑Pacífico y una exitosa expansión
-      DTC podrían elevar los múltiplos a los niveles superiores del consenso, impulsando
-      el precio al rango alto.
+    - El crecimiento y la demanda de las marcas se mantienen suficientemente sólidos
+      para favorecer una revisión positiva de expectativas.
+    - La generación de caja observada continúa sin deterioro material.
+    - El extremo alto del consenso observado funciona únicamente como referencia disponible,
+      no como estimación garantizada.
+    rationale: Se utiliza el extremo alto observado del rango de objetivos de analistas
+      como ancla de un resultado favorable plausible, no como valoración independiente.
+      Apartarse al alza de esta referencia no está sustentado por evidencia independiente
+      en el expediente.
     sources:
-    - as_of_date: '2026-11-20'
-      name: stockanalysis
+    - as_of_date: '2026-12-02'
+      name: StockAnalysis, consenso de objetivos
       url: https://stockanalysis.com/stocks/deck/forecast/
     - as_of_date: '2026-10-30'
-      name: yfinance
+      name: yfinance, cotización de DECK
       url: https://finance.yahoo.com/quote/DECK/
+    - as_of_date: '2026-09-30'
+      name: StockAnalysis, estadísticas financieras
+      url: https://stockanalysis.com/stocks/DECK/statistics/
     target_price: 137
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 78
+score_general: 61
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-11-20T13:30:18.042625-03:00'
+  calculado_at: '2026-12-02T09:06:40.365419-03:00'
   fuentes:
     stockanalysis: 96.98
     yfinance: 96.98261
@@ -313,23 +738,26 @@ target_consensus:
   n_fuentes: 2
   promedio: 96.98
   source_references:
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-11-20T13:30:18.042625-03:00'
-    observed_date: '2026-11-20'
+    observed_at: '2026-12-02T09:06:40.365419-03:00'
+    observed_date: '2026-12-02'
     target_price: 96.98
     url: https://stockanalysis.com/stocks/deck/forecast/
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: yfinance
-    observed_at: '2026-11-20T13:30:18.042625-03:00'
-    observed_date: '2026-11-20'
+    observed_at: '2026-12-02T09:06:40.365419-03:00'
+    observed_date: '2026-12-02'
     target_price: 96.98261
     url: https://finance.yahoo.com/quote/DECK/
   target_high: 137.0
   target_low: 70.0
-tesis_inversion: Deckers Outdoor combina un moat de marcas premium con generación
-  de caja libre robusta y márgenes operativos elevados. El precio actual está descontado
-  respecto al consenso de analistas, ofreciendo un margen de seguridad mientras la
-  compañía capitaliza oportunidades de crecimiento en HOKA y canales DTC.
+tesis_inversion: La tesis potencial es la de un negocio de marcas de consumo capaz
+  de convertir diferenciación y distribución en crecimiento y caja. La evidencia disponible
+  de FCF y margen operativo es favorable, pero incompleta para evaluar tendencia,
+  balance, durabilidad del moat y precio intrínseco. La cotización disponible y el
+  consenso de analistas son referencias de fechas distintas; por tanto, no justifican
+  por sí solos una conclusión de infravaloración. La tesis requiere verificar desempeño
+  por marca, márgenes, capital circulante, deuda y valoración.
 ticker: DECK
 version: '3.0'

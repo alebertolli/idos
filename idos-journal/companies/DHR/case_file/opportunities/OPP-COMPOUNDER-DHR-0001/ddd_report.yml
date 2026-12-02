@@ -1,225 +1,262 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - La mezcla descrita de equipos, consumibles y servicios podría favorecer recurrencia,
-    integración en flujos de trabajo y costos de cambio.
-  - La exposición a investigación y biotecnología podría generar sensibilidad a ciclos
-    de financiación, presupuestos de laboratorio y ajustes de inventario.
-  - La cotización por debajo del consenso medio no demuestra infravaloración porque
-    los objetivos de analistas no son una valoración independiente.
-  - La calificación de calidad y crecimiento es provisional dada la falta de métricas
-    de mercado, datos segmentarios y series históricas comparables.
-  - La observación financiera de fcf registra 5730000000, unidad provider_financial_currency,
-    período TTM terminado el 2026-09-25, seleccionada de stockanalysis.com y observada
-    el 2026-10-30; la entrada indica moneda general USD.
-  - La observación de operating_margin_pct registra 21.132 percentage_points, fecha
-    de período 2026-09-25, seleccionada de yfinance y observada el 2026-11-01; el
-    período está especificado como PROVIDER_REPORTED_UNSPECIFIED.
-  - La observación de revenue_growth_pct registra 8.3 percentage_points, fecha de
-    período 2026-09-25, seleccionada de yfinance y observada el 2026-11-01; el período
-    está especificado como PROVIDER_REPORTED_UNSPECIFIED.
-  - La cotización suministrada es USD 232.05999755859375 con fecha 2026-10-30 y fuente
-    yfinance.
-  - El consenso suministrado reporta objetivos en USD con mínimo 220, media 259.9,
-    mediana 259.9 y máximo 310, observado el 2026-11-20; las fuentes indicadas son
-    stockanalysis y yfinance.
+  - El modelo combinado de equipos, consumibles y servicios puede generar recurrencia
+    y costes de cambio en determinados flujos de trabajo.
+  - La compañía parece tener calidad operativa potencialmente alta, pero el expediente
+    no permite cuantificar la durabilidad del moat ni verificar la recuperación por
+    segmento.
+  - La diferencia entre cotización observada y consenso medio podría ser favorable,
+    pero no constituye por sí sola evidencia de infravaloración.
+  - Los riesgos de ciclo de demanda, múltiplos, competencia y cadena de suministro
+    son riesgos plausibles del modelo y los sectores descritos, no eventos recientes
+    verificados.
+  - La observación financiera fcf registra 5730000000 en USD, período TTM con period_end_date
+    2026-09-25, selected_source stockanalysis.com, observed_at 2026-10-30T16:53:29.271496+00:00
+    y source_url https://stockanalysis.com/stocks/DHR/statistics/.
+  - La observación financiera revenue_growth_pct registra 8.3 percentage_points, con
+    period_end_date 2026-09-25, período informado por el proveedor como PROVIDER_REPORTED_UNSPECIFIED,
+    selected_source yfinance, observed_at 2026-12-01T20:45:08.744509+00:00.
+  - La observación financiera operating_margin_pct registra 21.97 percentage_points,
+    con period_end_date 2026-09-25, período informado por el proveedor como PROVIDER_REPORTED_UNSPECIFIED,
+    selected_source yfinance, observed_at 2026-12-01T20:45:08.744509+00:00.
+  - La cotización suministrada registra USD 232.05999755859375 al 2026-10-30, fuente
+    yfinance, URL https://finance.yahoo.com/quote/DHR/.
+  - El consenso de objetivos suministrado registra low USD 220, mean USD 259.86 y
+    high USD 310, observado el 2026-12-02; las fuentes incluidas son stockanalysis,
+    https://stockanalysis.com/stocks/dhr/forecast/, y yfinance, https://finance.yahoo.com/quote/DHR/.
   preguntas_abiertas:
-  - ¿Cuál es el crecimiento orgánico, la evolución de pedidos y la contribución de
-    adquisiciones y divisas por segmento?
-  - ¿Qué deuda, caja, vencimientos, cobertura de intereses y liquidez tiene la compañía
-    en el período más reciente?
-  - ¿Cuáles son los múltiplos actuales y su comparación histórica y con pares, usando
-    una fecha y metodología consistentes?
-  - ¿Qué evidencia cuantitativa existe sobre cuota de mercado, retención, poder de
-    precios, costos de cambio y durabilidad del moat?
-  - ¿Cuál es la definición y composición del FCF reportado, y cómo ha evolucionado
-    a lo largo del ciclo?
-  - ¿Qué resultados de asignación de capital y adquisiciones, incentivos ejecutivos
-    y métricas de alineación pueden verificarse en fuentes primarias?
-  - ¿Hay concentraciones materiales de proveedores, clientes o geografías, y cuáles
-    son los riesgos ESG y regulatorios concretos?
-  - ¿A qué período corresponde el crecimiento de ingresos y el margen operativo reportados
-    por yfinance?
-catalizadores_previos: &id001 []
+  - ¿Cuál es el crecimiento orgánico más reciente por segmento y cuánto corresponde
+    a adquisiciones, divisas o cambios de alcance?
+  - ¿Qué resultados trimestrales y comentarios corporativos primarios sustentan una
+    recuperación sostenida de la demanda?
+  - ¿Cuáles son deuda neta, vencimientos, cobertura de intereses, liquidez y conversión
+    histórica de beneficio en caja?
+  - ¿Qué múltiplos actuales y series históricas de valoración permiten juzgar si el
+    precio es razonable?
+  - ¿Qué concentración de proveedores y clientes existe, y cuáles son las dependencias
+    críticas de componentes o materiales?
+  - ¿Qué evidencia actual hay de rentabilidad de adquisiciones, asignación de capital,
+    incentivos y alineación directiva?
+  - La cotización disponible tiene fecha 2026-10-30 y no se suministra una cotización
+    del 2026-12-02; ¿cuál era el precio contemporáneo a la fecha del análisis?
+catalizadores_previos: &id001
+- descripcion: Confirmación mediante resultados y comentarios corporativos de una
+    mejora sostenida de demanda y crecimiento orgánico en los segmentos relevantes.
+  generated_at: '2026-11-20T13:34:35.639849-03:00'
+  horizonte: medio
+  impacto: medio
+  nivel_confianza: bajo
+  opp_id: OPP-COMPOUNDER-DHR-0001
+  probabilidad_anterior: 50
+- descripcion: Evidencia de que la generación de caja se mantiene sólida mientras
+    se recupera el crecimiento, reduciendo dudas sobre la conversión de resultados.
+  generated_at: '2026-11-20T13:34:35.639849-03:00'
+  horizonte: medio
+  impacto: medio
+  nivel_confianza: bajo
+  opp_id: OPP-COMPOUNDER-DHR-0001
+  probabilidad_anterior: 45
+- descripcion: Revisión de expectativas de analistas si los resultados publicados
+    superan o incumplen sus supuestos; los objetivos disponibles son referencias observadas,
+    no garantía de actualización.
+  generated_at: '2026-11-20T13:34:35.639849-03:00'
+  horizonte: corto
+  impacto: medio
+  nivel_confianza: bajo
+  opp_id: OPP-COMPOUNDER-DHR-0001
+  probabilidad_anterior: 40
+- descripcion: ''
+  generated_at: '2026-11-22T08:17:36.259582-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-DHR
+  probabilidad_anterior: null
+- descripcion: ''
+  generated_at: '2026-11-22T08:17:36.259582-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-DHR
+  probabilidad_anterior: null
 clasificacion_oportunidad:
   categoria: quality_at_fair_price
-  categorias_descartadas: 'Compounder: plausible como descripción de calidad, pero
-    no hay series históricas suficientes en la evidencia para corroborar la longevidad
-    del crecimiento y del retorno sobre capital. Compounder castigado: no se demuestra
-    que el negocio esté temporalmente fuera de favor ni que la cotización implique
-    un descuento claro frente al valor intrínseco. Turnaround: no hay evidencia de
-    declive operativo y de un plan de recuperación. Deep Value: no se aportan múltiplos
-    que acrediten infravaloración profunda. Cíclica: puede tener exposición a ciclos
-    de financiación biotecnológica y demanda de laboratorios, pero el negocio descrito
-    no queda caracterizado como intrínsecamente cíclico. Special Situation: no se
-    presenta una transacción o reestructuración concreta. Distressed: no hay evidencia
-    de insolvencia. Hype: no se demuestra que la valoración dependa de crecimiento
-    sin beneficios. Value Trap: no hay evidencia de destrucción estructural de valor.'
-  justificacion: La descripción del negocio y las observaciones disponibles son compatibles
-    con una compañía de herramientas de ciencias de la vida, biotecnología y diagnóstico
-    de alta calidad. El precio observado de USD 232,06 está por debajo del consenso
-    medio de USD 259,90, pero dentro del rango publicado de USD 220 a USD 310; eso
-    no demuestra por sí solo infravaloración. La evidencia entregada es insuficiente
-    para cuantificar múltiplos actuales, crecimiento orgánico o una prima de calidad
-    frente a pares. Por tanto, la clasificación más prudente es Quality at Fair Price,
-    con confianza moderada-baja.
+  categorias_descartadas: 'Compounder: es una descripción plausible de la calidad
+    histórica del negocio, pero la categoría principal se elige por la valoración
+    y no hay datos suficientes aquí para establecer que el precio sea justo o atractivo
+    con rigor. Compounder castigado: no hay evidencia nueva verificable de un castigo
+    de mercado temporal ni de una recuperación sostenida. Turnaround: no está demostrado
+    un declive operativo estructural ni un plan de recuperación. Deep value: no se
+    aportan múltiplos comparables o evidencia de activos infravalorados. Cíclica:
+    puede haber exposición a ciclos de financiación biotecnológica y demanda de diagnóstico,
+    pero no se acredita que el negocio sea intrínsecamente cíclico en conjunto. Special
+    situation: no se identifica una operación corporativa material. Distressed: no
+    hay evidencia aportada de problemas de solvencia. Hype: el perfil descrito no
+    corresponde a una empresa sin beneficios. Value trap: no hay evidencia de destrucción
+    estructural de valor.'
+  justificacion: 'Danaher encaja en un negocio de alta calidad con oferta integrada
+    de instrumentos, consumibles, reactivos y servicios en ciencias de la vida, biotecnología
+    y diagnóstico. Sin embargo, la evidencia entregada no basta para demostrar un
+    descuento de valoración: la cotización observada está dentro del rango de objetivos
+    de analistas y por debajo de su consenso medio, pero esos objetivos no son una
+    valoración independiente. La clasificación refleja calidad del negocio conocida
+    y ausencia de evidencia suficiente para calificarlo como oportunidad claramente
+    infravalorada.'
 comparativa_catalizadores:
-- delta_pct: null
-  descripcion: Confirmación de mejora sostenida de demanda y crecimiento orgánico
-    en los segmentos relevantes.
-  estado: nuevo
-  nota_comparacion: No se proporcionaron catalizadores históricos previos; no es posible
-    evaluar cumplimiento ni cambio de probabilidad.
+- delta_pct: 0
+  descripcion: Confirmación mediante resultados y comentarios corporativos de una
+    mejora sostenida de demanda y crecimiento orgánico en los segmentos relevantes.
+  estado: vigente
+  nota_comparacion: Se mantiene sin cambio por falta de evidencia nueva verificable
+    que confirme o descarte una mejora sostenida.
   probabilidad_actual: 50
-  probabilidad_anterior: null
-- delta_pct: null
-  descripcion: Mantenimiento de generación de caja sólida durante una eventual recuperación
-    del crecimiento.
-  estado: nuevo
-  nota_comparacion: No se proporcionaron catalizadores históricos previos; la probabilidad
-    actual es una estimación analítica no calibrada.
+  probabilidad_anterior: 50
+- delta_pct: 0
+  descripcion: Evidencia de que la generación de caja se mantiene sólida mientras
+    se recupera el crecimiento, reduciendo dudas sobre la conversión de resultados.
+  estado: vigente
+  nota_comparacion: La observación disponible de FCF TTM es una lectura de fuente
+    única y no basta para confirmar su evolución durante una recuperación; se mantiene
+    la probabilidad previa.
   probabilidad_actual: 45
-  probabilidad_anterior: null
-- delta_pct: null
-  descripcion: Revisión de expectativas de analistas tras resultados que superen o
-    incumplan supuestos.
-  estado: nuevo
-  nota_comparacion: No se proporcionaron catalizadores históricos previos; los objetivos
-    actuales son referencias observadas y no prueban una revisión futura.
+  probabilidad_anterior: 45
+- delta_pct: 0
+  descripcion: Revisión de expectativas de analistas si los resultados publicados
+    superan o incumplen sus supuestos; los objetivos disponibles son referencias observadas,
+    no garantía de actualización.
+  estado: vigente
+  nota_comparacion: El consenso observado proporciona objetivos de analistas, pero
+    no demuestra que las expectativas se hayan revisado a raíz de resultados; se mantiene
+    la probabilidad previa.
   probabilidad_actual: 40
-  probabilidad_anterior: null
+  probabilidad_anterior: 40
 dominio_business_quality:
-  analisis: El perfil presentado describe soluciones profesionales, médicas, de investigación
-    e industriales mediante segmentos de biotecnología, ciencias de la vida y diagnóstico.
-    La combinación de equipos, consumibles y servicios puede favorecer recurrencia,
-    integración en flujos de trabajo y costos de cambio; esto es una inferencia sobre
-    el modelo, no una medición de retención, cuota de mercado o poder de precios.
-    No hay datos de ingresos por segmento, concentración de clientes, márgenes segmentarios,
-    participación de mercado ni tasas de renovación para evaluar la fortaleza y durabilidad
-    del moat. El entorno de ciencias de la vida también puede sufrir ajustes de inventario
-    y ciclos de financiación.
+  analisis: El modelo descrito combina equipos con consumibles, reactivos, repuestos,
+    software y servicios; esa integración puede favorecer recurrencia, costes de cambio
+    y presencia en flujos de trabajo críticos. La actividad en biotecnología, ciencias
+    de la vida y diagnóstico ofrece diversificación entre clientes y aplicaciones.
+    Estas características son inferencias sobre la calidad del modelo, consistentes
+    con el contexto histórico proporcionado, pero no se aportan datos actuales por
+    segmento, cuota de mercado, retención, concentración de clientes o rentabilidad
+    que permitan verificar la intensidad y durabilidad del moat.
   rating: buena
 dominio_catalizadores:
 - descripcion: Confirmación mediante resultados y comentarios corporativos de una
-    mejora sostenida de demanda y crecimiento orgánico en los segmentos relevantes.
+    mejora sostenida de la demanda y del crecimiento orgánico en los segmentos relevantes.
   horizonte: medio
   impacto: medio
   nivel_confianza: bajo
   probabilidad_pct: 50
-- descripcion: Evidencia de que la generación de caja se mantiene sólida mientras
-    se recupera el crecimiento, reduciendo dudas sobre la conversión de resultados.
+- descripcion: Confirmación de generación sólida de caja durante una recuperación
+    del crecimiento, reduciendo dudas sobre conversión de resultados.
   horizonte: medio
   impacto: medio
   nivel_confianza: bajo
   probabilidad_pct: 45
-- descripcion: Revisión de expectativas de analistas si los resultados publicados
-    superan o incumplen sus supuestos; los objetivos disponibles son referencias observadas,
+- descripcion: Revisión de expectativas de analistas si resultados publicados superan
+    o incumplen sus supuestos; los objetivos disponibles son referencias observadas,
     no garantía de actualización.
   horizonte: corto
   impacto: medio
   nivel_confianza: bajo
   probabilidad_pct: 40
 dominio_esg_supply_chain:
-  analisis: No se proporcionan métricas verificables de emisiones, agua, seguridad,
-    cumplimiento, controversias, auditorías de proveedores o concentración de abastecimiento.
-    Como inferencia general para un fabricante global de instrumentos, reactivos y
-    consumibles, son relevantes la continuidad de componentes especializados, la calidad
-    y trazabilidad de insumos, los controles regulatorios, la ciberseguridad y la
-    exposición geográfica. No hay evidencia suficiente para afirmar que exista una
-    falla material concreta.
+  analisis: La fabricación de instrumentos y reactivos puede depender de componentes
+    especializados, proveedores cualificados, controles de calidad, disponibilidad
+    de materiales y cumplimiento regulatorio en varias jurisdicciones. El negocio
+    también puede enfrentar exigencias ambientales y de seguridad asociadas a fabricación,
+    productos químicos y cadenas globales. No se aportan datos de concentración de
+    proveedores, incidentes, emisiones, auditorías, trazabilidad o continuidad operativa;
+    la calificación es preliminar y basada en riesgos inherentes, no en incidentes
+    verificados.
   rating: medio_riesgo
 dominio_financial_health:
-  analisis: La evidencia estructurada registra FCF de 5.730 millones en moneda del
-    proveedor indicada como USD, período TTM terminado el 2026-09-25, fuente stockanalysis.com.
-    Es una observación de caja relevante, pero no se aporta definición de ajuste ni
-    desglose de conversión, por lo que no se denomina FCF ajustado. También se reportan
-    margen operativo de 21,132% y crecimiento de ingresos de 8,3% por yfinance, ambos
-    con período no especificado y fecha de período 2026-09-25; no deben interpretarse
-    como tasas interanuales sin confirmación. No se aportan observaciones utilizables
-    de deuda, vencimientos, caja, cobertura de intereses o liquidez. La calificación
-    no implica que el balance haya quedado verificado.
+  analisis: La observación disponible informa FCF TTM de USD 5.730 millones con período
+    finalizado el 2026-09-25, procedente de stockanalysis.com y de fuente única. El
+    dato no está identificado como ajustado. También se observan crecimiento de ingresos
+    de 8,3% y margen operativo de 21,97% para la misma fecha final, pero el proveedor
+    no especifica el período de forma suficiente. No se proporcionan observaciones
+    trazables de efectivo, deuda, vencimientos, cobertura de intereses o liquidez;
+    por tanto, no puede emitirse una conclusión robusta sobre balance o perfil de
+    deuda.
   rating: adecuada
 dominio_growth:
-  analisis: El perfil de productos sugiere exposición a demanda de investigación,
-    desarrollo y fabricación de terapias y diagnóstico. El crecimiento de ingresos
-    de 8,3% reportado por yfinance tiene período no especificado y no permite distinguir
-    crecimiento orgánico, adquisiciones, divisas o efectos de base. No se aportan
-    datos de pedidos, cartera, crecimiento por segmento ni previsiones corporativas.
-    El potencial estructural existe como hipótesis, pero su ritmo y calidad no están
-    establecidos por la evidencia entregada.
+  analisis: Los impulsores potenciales incluyen investigación y desarrollo biofarmacéutico,
+    fabricación de terapias, consumibles recurrentes y necesidades de diagnóstico.
+    La observación disponible de crecimiento de ingresos de 8,3% no especifica adecuadamente
+    su período ni su base de comparación, así que no demuestra por sí sola una recuperación
+    orgánica sostenida. Faltan crecimiento orgánico por segmento, contribución de
+    adquisiciones, pedidos, cartera y guía corporativa verificable.
   rating: moderado
 dominio_management:
-  analisis: La información suministrada no incluye datos verificables sobre asignación
-    de capital, retornos de adquisiciones, remuneración, propiedad accionaria, rotación
-    ejecutiva o cumplimiento de objetivos. La reputación y los procesos de gestión
-    no se pueden dar por probados a partir del perfil descriptivo. Se requiere revisar
-    informes anuales, transcripciones y resultados de adquisiciones antes de emitir
-    una evaluación más favorable.
-  rating: regular
+  analisis: La estructura de negocios y el modelo de mejora continua asociados históricamente
+    a Danaher son compatibles con una capacidad de asignación operativa y de capital
+    relevante, pero la evidencia suministrada no incluye adquisiciones recientes,
+    retornos sobre capital, compensación, tenencia accionaria ni métricas de integración.
+    La valoración del equipo directivo es provisional y no constituye una verificación
+    actual de desempeño.
+  rating: bueno
 dominio_riesgos:
 - impacto: alto
   probabilidad: media
-  riesgo: La demanda de herramientas de investigación y biotecnología puede verse
-    afectada por ciclos de financiación, presupuestos de laboratorio y ajustes de
-    inventario de clientes.
+  riesgo: Recuperación más lenta o desigual de la demanda en bioprocesamiento, ciencias
+    de la vida o diagnóstico, con presión sobre crecimiento orgánico y expectativas.
 - impacto: alto
   probabilidad: media
-  riesgo: La cotización puede sufrir compresión de múltiplos si las expectativas de
-    crecimiento o márgenes no se cumplen; la evidencia disponible no incluye múltiplos
-    para medir el punto de partida.
+  riesgo: Compresión de múltiplos si el crecimiento o la conversión de caja no justifican
+    las expectativas de valoración.
 - impacto: alto
   probabilidad: baja
-  riesgo: La falta de información sobre deuda, vencimientos y liquidez impide descartar
-    riesgos de balance o evaluar sensibilidad a tasas.
-- impacto: alto
+  riesgo: Competencia, sustitución tecnológica o pérdida de posición en determinados
+    instrumentos, reactivos o flujos de trabajo.
+- impacto: medio
+  probabilidad: media
+  riesgo: Disrupción de proveedores, restricciones comerciales o cambios regulatorios
+    que afecten producción y acceso a mercados.
+- impacto: medio
   probabilidad: baja
-  riesgo: Cambios regulatorios, fallas de calidad o problemas de cumplimiento podrían
-    afectar productos de diagnóstico, investigación o fabricación terapéutica.
-- impacto: medio
-  probabilidad: media
-  riesgo: La presión competitiva, sustitución tecnológica o pérdida de relevancia
-    de un producto podría erosionar márgenes o costos de cambio.
-- impacto: medio
-  probabilidad: media
-  riesgo: Interrupciones en proveedores especializados o en logística internacional
-    podrían afectar producción y entrega.
+  riesgo: Adquisiciones con integración deficiente o retornos inferiores al coste
+    de capital.
 error_mercado:
   catalizador_cambio:
-    descripcion: Una secuencia de resultados trimestrales que confirme mejora sostenida
-      del crecimiento orgánico y de la generación de caja, acompañada de comentarios
-      verificables de la dirección sobre demanda y pedidos por segmento, podría cambiar
-      la percepción sobre la normalización del negocio. La probabilidad es una estimación
-      analítica no calibrada, no una frecuencia observada.
+    descripcion: Una secuencia de resultados trimestrales y comentarios corporativos
+      que confirme una recuperación sostenida del crecimiento orgánico en los negocios
+      relevantes, acompañada de conversión consistente de resultados en caja. No se
+      aportan aquí resultados o comentarios primarios que confirmen que ese cambio
+      ya ocurrió.
     horizonte: medio
     impacto: medio
     probabilidad_pct: 50
   conclusion_error_valoracion: INCIERTO
-  consenso_actual: La cotización disponible es USD 232,06 al 2026-10-30; el consenso
-    de analistas observado el 2026-11-20 tiene media y mediana cercanas a USD 259,90,
-    con rango de USD 220 a USD 310. La diferencia entre cotización y media del consenso
-    sugiere expectativa agregada de apreciación, pero no constituye una valoración
-    independiente ni revela qué supuestos operativos están descontados. No se proporcionan
-    múltiplos de valoración utilizables en las observaciones seleccionadas, por lo
-    que no se puede inferir rigurosamente el escenario implícito en ellos.
-  hipotesis_contraria: 'Una posible lectura contraria es que el mercado y el consenso
-    subestimen la capacidad de recuperación de la demanda en herramientas de ciencias
-    de la vida y la contribución de consumibles, servicios y soluciones integradas.
-    En sentido opuesto, el consenso podría sobreestimar la velocidad de normalización
-    de la demanda o la conversión de crecimiento en caja. Estas son hipótesis, no
-    hechos confirmados: la evidencia no desglosa crecimiento orgánico, pedidos, utilización
-    de capacidad, cartera de pedidos ni evolución por segmento.'
-  razonamiento: El precio se encuentra entre los extremos del rango de objetivos de
-    analistas y por debajo de su media, pero esos objetivos no son una valoración
-    independiente. Faltan múltiplos, datos históricos comparables, expectativas de
-    beneficios y evidencia segmentaria para afirmar que exista un error explotable.
-    La hipótesis de oportunidad depende de una recuperación operativa que debe verificarse.
-generated_at: '2026-11-20T13:34:35.639849-03:00'
+  consenso_actual: La cotización disponible es USD 232,06 al 2026-10-30. El consenso
+    de objetivos observado el 2026-12-02 es USD 259,86, con rango USD 220–310. El
+    consenso implica una referencia central aproximadamente 12% superior a la cotización,
+    pero no equivale a una expectativa garantizada ni a una valoración independiente.
+    La información entregada no incluye los múltiplos actuales ni estimaciones detalladas
+    de beneficios, por lo que no permite afirmar qué escenario de crecimiento está
+    descontado por el mercado a través de esos múltiplos.
+  hipotesis_contraria: El mercado podría estar dando demasiado peso a la debilidad
+    cíclica o temporal de ciertas líneas de demanda y demasiado poco a la persistencia
+    de consumibles, servicios y flujos de trabajo integrados. En sentido contrario,
+    la tesis optimista podría subestimar cuánto tarda en recuperarse la demanda de
+    bioprocesamiento y ciencias de la vida, la presión competitiva o el riesgo de
+    pagar una prima alta por crecimiento aún no confirmado. Estas son hipótesis de
+    segundo nivel, no hechos verificados por la evidencia proporcionada.
+  razonamiento: La diferencia entre la cotización observada y el objetivo medio de
+    analistas sugiere una posible asimetría favorable, pero el precio está dentro
+    del rango de objetivos y no se dispone de valoración independiente, múltiplos,
+    historial financiero completo ni evidencia primaria reciente que sustente una
+    discrepancia entre expectativas y fundamentales. No puede afirmarse un error de
+    valoración aprovechable con confianza.
+generated_at: '2026-12-02T09:10:56.412909-03:00'
 integridad_tesis:
   flags: []
-  reason: No se aporta evidencia verificable de que se haya vulnerado alguna de las
-    categorías de integridad indicadas. La ausencia de datos suficientes sobre moat,
-    gestión y balance es una limitación de diligencia, no evidencia de que la tesis
-    se haya roto.
+  reason: No se aporta evidencia de pérdida estructural del moat, destrucción de capital,
+    fin del crecimiento estructural, fraude, riesgo de insolvencia, riesgo regulatorio
+    extremo, posición inoperable, riesgo de exclusión de cotización o problemas severos
+    de mercado. La ausencia de evidencia en esta entrada no equivale a confirmar que
+    esos riesgos no existan.
   thesis_active: true
 opinion_valoracion: justo
 opp_id: OPP-COMPOUNDER-DHR-0001
@@ -263,7 +300,7 @@ prompt_inputs:
   ticker: DHR
 ratios_investigados: []
 research_input_snapshot:
-  analysis_as_of_date: '2026-11-20'
+  analysis_as_of_date: '2026-12-02'
   business_model: Danaher Corporation designs, manufactures, and markets professional,
     medical, research, and industrial products and services in the United States,
     China, and internationally. The company operates through Biotechnology, Life Sciences,
@@ -296,7 +333,398 @@ research_input_snapshot:
   debt_maturity_profile: N/A
   debt_to_equity: 0.52
   excess_return_roic_wacc: null
-  existing_wiki: ''
+  existing_wiki: '## 1. Visión General de la Compañía
+
+
+    Danaher Corporation (DHR) desarrolla, fabrica y comercializa instrumentos, consumibles,
+    reactivos, software y servicios utilizados en investigación científica, desarrollo
+    y fabricación biofarmacéutica y diagnóstico clínico. Sus actividades abarcan biotecnología,
+    ciencias de la vida y diagnóstico.
+
+
+    El modelo combina equipos e instrumentos con consumibles, reactivos, repuestos,
+    software y servicios. Parte de la oferta se integra en flujos de trabajo y procesos
+    críticos de los clientes. La información suministrada describe clientes como empresas
+    biofarmacéuticas, fabricantes de terapias, universidades, centros de investigación
+    y laboratorios científicos. No aporta un desglose geográfico verificable de ingresos
+    o activos.
+
+
+    Entre los productos mencionados figuran soluciones para desarrollo y fabricación
+    de terapias —como medios de cultivo, resinas de cromatografía, filtración y sistemas
+    de un solo uso—, además de instrumentos y consumibles para espectrometría de masas,
+    citometría de flujo, genómica, automatización de laboratorio, microscopía y preparación
+    de muestras.
+
+
+    DHR comparte exposición sectorial con compañías como [[TMO]] y [[ABT]], además
+    de empresas de biotecnología y diagnóstico incluidas en el universo relacionado,
+    como [[ABBV]], [[AMGN]], [[GILD]] y [[LLY]]. La relación sectorial no implica
+    que todas sean competidores directos.
+
+
+    ## 2. Modelo de Negocio y Posición Competitiva
+
+
+    **Drivers de ingresos identificados en la investigación:**
+
+
+    - Demanda de consumibles, reactivos, servicios y repuestos asociados a la base
+    instalada.
+
+    - Inversión de clientes en instrumentos y capacidad de laboratorios y plantas
+    biofarmacéuticas.
+
+    - Necesidades de investigación biomédica, desarrollo y fabricación de biológicos,
+    genómica y diagnóstico.
+
+
+    La combinación de instrumentos con consumibles y servicios puede favorecer ingresos
+    recurrentes después de la instalación del equipo. La investigación describe una
+    posible ventaja competitiva basada en marcas, base instalada, integración en procesos
+    críticos y costos de cambio. Sin embargo, no aporta medidas cuantitativas de ingresos
+    recurrentes, retención de clientes, cuota de mercado o costos de cambio; por tanto,
+    el alcance y la persistencia de ese moat no están verificados.
+
+
+    AOIF clasifica la posición competitiva como “líder” y el moat como “amplio”, pero
+    no proporciona fuentes, métricas ni comparaciones que permitan corroborar esas
+    valoraciones. La dinámica competitiva exige innovación, fiabilidad, cumplimiento
+    regulatorio y capacidad de servicio. Entre las compañías relacionadas con exposiciones
+    potencialmente comparables figuran [[TMO]] y [[ABT]]; la información disponible
+    no establece una comparación directa de productos o cuota de mercado.
+
+
+    ## 3. Perfil Financiero
+
+
+    Las métricas recopiladas proceden de fuentes y períodos distintos. Deben considerarse
+    observaciones pendientes de conciliación, no una serie financiera homogénea.
+
+
+    | Métrica | Valor reportado | Período / referencia | Fuente y limitación |
+
+    |---|---:|---|---|
+
+    | Margen bruto | 59,36% | TTM terminado el 2026-09-25 | [StockAnalysis](https://stockanalysis.com/stocks/DHR/statistics/).
+    Dato reportado; no acredita persistencia. |
+
+    | Flujo de caja libre (FCF) | USD 5.727 mil millones | TTM terminado el 2026-09-25
+    | [StockAnalysis](https://stockanalysis.com/stocks/DHR/statistics/). Comparabilidad
+    con el año fiscal no verificada. |
+
+    | FCF | USD 5.260 mil millones | FY 2025 | [StockAnalysis](https://stockanalysis.com/stocks/DHR/statistics/).
+    |
+
+    | Crecimiento reportado del FCF | -21,89% | FY 2023 | [StockAnalysis](https://stockanalysis.com/stocks/DHR/statistics/).
+    |
+
+    | Crecimiento reportado del FCF | -8,39% | FY 2024 | [StockAnalysis](https://stockanalysis.com/stocks/DHR/statistics/).
+    |
+
+    | Crecimiento reportado del FCF | -0,68% | FY 2025 | [StockAnalysis](https://stockanalysis.com/stocks/DHR/statistics/).
+    |
+
+    | Crecimiento reportado del FCF | 14,15% | TTM terminado el 2026-09-25 | [StockAnalysis](https://stockanalysis.com/stocks/DHR/statistics/).
+    |
+
+    | Deuda neta | USD 22.100 millones | 2026-09-25 | [StockAnalysis](https://stockanalysis.com/stocks/DHR/statistics/).
+    El dato aislado no permite evaluar capacidad de servicio ni apalancamiento relativo.
+    |
+
+    | Current ratio | 1,63x | 2026-09-25 | [StockAnalysis](https://stockanalysis.com/stocks/DHR/statistics/).
+    No cruza el umbral de alerta indicado en el input (<0,5x). |
+
+    | Crecimiento de ingresos | 5,52% | Período y fuente no especificados | AOIF;
+    definición y comparabilidad pendientes de validar. |
+
+    | Margen operativo | 21,97% | Período y fuente no especificados | AOIF; definición
+    y comparabilidad pendientes de validar. |
+
+    | ROIC | 6,6% | Período y fuente no especificados | AOIF; definición y comparabilidad
+    pendientes de validar. |
+
+    | PER | 38,09x | Fecha y fuente no especificadas | AOIF; no debe interpretarse
+    como valoración actual verificada. |
+
+    | EV/EBITDA | 22,72x | Fecha y fuente no especificadas | AOIF; no debe interpretarse
+    como valoración actual verificada. |
+
+    | FCF yield | 0 | Fecha, definición y fuente no especificadas | AOIF; valor no
+    validado y no interpretable sin contexto. |
+
+
+    El paquete DDD reporta que el precio observado fue USD 232,06 al 2026-10-30. StockAnalysis
+    reporta un consenso de precio objetivo de USD 259,86, con rango de USD 220 a USD
+    310, observado el 2026-11-22; no se especifican el horizonte ni la metodología
+    de esos objetivos. Estas observaciones de mercado no constituyen una estimación
+    independiente de valor intrínseco.
+
+
+    El dato de deuda neta debe analizarse junto con vencimientos, intereses, EBITDA,
+    caja y generación de flujo. La evidencia aportada no incluye esos elementos ni
+    una serie comparable de acciones para evaluar dilución. Aunque el FCF reportado
+    fue positivo en el período TTM indicado, su trayectoria histórica presenta variaciones
+    y no demuestra por sí sola crecimiento sostenible.
+
+
+    ## 4. Management y Gobierno Corporativo
+
+
+    AOIF califica la calidad del management como buena, la asignación de capital como
+    creadora de valor y el alineamiento de insiders como moderado. El fundamento citado
+    es el historial de adquisiciones e integración y el uso de un sistema operativo
+    corporativo para impulsar mejoras.
+
+
+    Estas son evaluaciones cualitativas del input, no conclusiones verificadas mediante
+    datos de desempeño, adquisiciones o gobierno corporativo. No se aportan información
+    actual sobre compensación, propiedad accionaria de insiders, composición e independencia
+    del consejo, estructura de comités ni resultados de adquisiciones. En consecuencia,
+    la calidad del liderazgo y el alineamiento económico requieren validación adicional.
+
+
+    ## 5. Tesis de Inversión
+
+
+    **Caso alcista sujeto a verificación:**
+
+
+    - DHR participa en investigación científica, fabricación biofarmacéutica y diagnóstico,
+    actividades que pueden beneficiarse de la demanda de instrumentos, reactivos,
+    consumibles y servicios.
+
+    - La combinación de equipos con consumibles y soporte puede crear ingresos asociados
+    a la base instalada. La investigación identifica esta recurrencia como una fuente
+    potencial de resiliencia, aunque no cuantifica su peso.
+
+    - El margen bruto reportado fue 59,36% y el FCF reportado fue positivo —USD 5.727
+    millones en TTM terminado el 2026-09-25—, según [StockAnalysis](https://stockanalysis.com/stocks/DHR/statistics/).
+    Son datos puntuales que no prueban persistencia ni retornos atractivos sobre capital.
+
+    - AOIF proporciona, sin especificar período ni fuente, crecimiento de ingresos
+    de 5,52% y margen operativo de 21,97%. Hasta validar definiciones y series históricas,
+    deben tratarse como referencias preliminares, no como evidencia confirmada de
+    tendencia.
+
+    - La amplitud de aplicaciones y la combinación de instrumentos, consumibles y
+    servicios podrían respaldar relaciones duraderas con clientes. La magnitud de
+    los costos de cambio y la fortaleza de esa ventaja competitiva no están cuantificadas.
+
+
+    La evidencia disponible no valida un error de valoración ni permite estimar valor
+    intrínseco. El paquete DDD clasifica la oportunidad como “Investigación requerida”,
+    con discovery score de 69,09 en el Research Intake Package observado el 2026-11-01;
+    no equivale a una recomendación de compra.
+
+
+    ## 6. Riesgos y Contra-Tesis
+
+
+    **Riesgos identificados:**
+
+
+    - **Presupuestos y ciclos de inversión:** una reducción o postergación del gasto
+    en investigación o de la inversión biofarmacéutica podría limitar la demanda de
+    instrumentos y consumibles. AOIF clasifica este riesgo como de impacto alto y
+    probabilidad media.
+
+    - **Competencia y cambio tecnológico:** la pérdida de relevancia de productos,
+    la innovación de competidores o cambios en preferencias de los clientes pueden
+    erosionar la posición competitiva. AOIF lo clasifica como de impacto alto y probabilidad
+    media.
+
+    - **Variabilidad del FCF:** el crecimiento reportado del FCF fue negativo en FY
+    2023, FY 2024 y FY 2025, y positivo en el TTM terminado el 2026-09-25. Es necesario
+    confirmar definiciones, comparabilidad y causas de los cambios.
+
+    - **Deuda neta:** se reportaron USD 22.100 millones al 2026-09-25. Sin vencimientos,
+    costo financiero y métricas de capacidad de pago no es posible concluir si el
+    endeudamiento representa un riesgo material.
+
+    - **Retornos sobre capital:** el ROIC de 6,6% informado por AOIF carece de período
+    y fuente. Si fuera representativo y persistentemente bajo frente al costo de capital,
+    cuestionaría la creación de valor; la comparación no puede hacerse con la evidencia
+    disponible.
+
+    - **Valoración:** el rango de objetivos de analistas no demuestra que el mercado
+    esté equivocado. Faltan estimaciones operativas, múltiplos comparables y un modelo
+    verificable.
+
+    - **Dilución:** no hay historial de acciones comparable ni fuente validada para
+    evaluar la evolución de acciones en circulación.
+
+
+    **Falsadores de la tesis:**
+
+
+    1. Una serie financiera primaria y comparable que mostrara deterioro sostenido
+    de ingresos, margen bruto o FCF debilitaría la tesis de calidad y crecimiento.
+
+    2. Evidencia verificable de que la deuda neta crece más rápido que la capacidad
+    de generación de caja debilitaría la tesis.
+
+    3. Evidencia de menor relevancia de productos, pérdida de clientes o debilitamiento
+    de la demanda de consumibles cuestionaría la recurrencia atribuida a la base instalada.
+
+
+    ## 7. Catalizadores y Timeline
+
+
+    | Catalizador o seguimiento | Fecha esperada | Impacto potencial | Estado de evidencia
+    |
+
+    |---|---|---|---|
+
+    | Confirmación de la trayectoria de FCF y conciliación entre FY 2025 y TTM | Sin
+    fecha identificada | Podría confirmar o cuestionar la capacidad de generación
+    de caja y su sostenibilidad. | FCF reportado de USD 5.260 millones en FY 2025
+    y USD 5.727 millones en TTM terminado el 2026-09-25; [StockAnalysis](https://stockanalysis.com/stocks/DHR/statistics/).
+    |
+
+    | Nuevas cifras verificables de crecimiento, márgenes o caja | Sin fecha identificada
+    | Podrían modificar la evaluación de calidad y crecimiento. | El paquete no identifica
+    un evento fechado específico. |
+
+    | Evolución del gasto de clientes en investigación y capacidad biofarmacéutica
+    | Sin fecha identificada | Podría afectar demanda de instrumentos, consumibles
+    y servicios. | Riesgo macro señalado por AOIF; no se aporta calendario. |
+
+    | Consenso de precio objetivo | Observado el 2026-11-22 | Puede reflejar cambios
+    en expectativas de mercado, pero no es por sí solo un catalizador operativo ni
+    una valoración intrínseca. | USD 259,86; rango USD 220–310, sin horizonte ni metodología
+    especificados (StockAnalysis). |
+
+
+    No se identifican resultados próximos, lanzamientos, aprobaciones, adquisiciones
+    u otros eventos corporativos con fechas concretas en la información suministrada.
+
+
+    ## 8. Marco de Valoración
+
+
+    No es posible derivar un valor intrínseco riguroso con los datos disponibles.
+    El paquete AOIF indica PER de 38,09x y EV/EBITDA de 22,72x, pero no especifica
+    fecha, fuente, denominador ni metodología. También informa un FCF yield de 0,
+    sin definición ni respaldo; no debe utilizarse como dato validado.
+
+
+    **Metodología apropiada para una investigación posterior:**
+
+
+    - Estimar el flujo de caja libre normalizado mediante una serie histórica comparable,
+    separando crecimiento orgánico, capital de trabajo, capex y elementos no recurrentes.
+
+    - Contrastar un modelo de flujo de caja descontado con múltiplos de empresas comparables,
+    definiendo qué compañías son realmente comparables. [[TMO]] y [[ABT]] pueden ser
+    referencias sectoriales para investigar, no comparables asumibles sin análisis.
+
+    - Evaluar retornos sobre capital y reinversión por segmento antes de proyectar
+    crecimiento.
+
+    - Incorporar deuda neta, costo de deuda, vencimientos y caja al puente entre valor
+    de empresa y valor del capital.
+
+
+    **Variables para sensibilidad, aún no cuantificables con la evidencia disponible:**
+
+
+    | Variable | Qué debe establecerse |
+
+    |---|---|
+
+    | Crecimiento orgánico | Trayectoria histórica y prospectiva por segmento, incluyendo
+    volúmenes y demanda de consumibles. |
+
+    | Márgenes | Evolución de márgenes brutos y operativos, con definiciones comparables.
+    |
+
+    | FCF normalizado | Conversión de beneficios a caja, capital de trabajo y capex.
+    |
+
+    | Reversión o persistencia del crecimiento | Duración del crecimiento y necesidades
+    de reinversión. |
+
+    | Tasa de descuento | Costo de capital coherente con moneda, estructura financiera
+    y riesgos. |
+
+    | Deuda y dilución | Deuda neta, vencimientos y evolución de acciones diluidas.
+    |
+
+    | Múltiplos | Fecha, definiciones y comparables sectoriales justificados. |
+
+
+    El rango de precio objetivo reportado de USD 220–310 no sustituye este análisis:
+    no se informa su horizonte y no representa una valoración independiente.
+
+
+    ## 9. Preguntas Abiertas y Agenda de Investigación
+
+
+    1. ¿Cuál es la trayectoria de crecimiento orgánico por segmento y qué aportan
+    precio, volumen, adquisiciones y divisas?
+
+    2. ¿Cuál es el mercado direccionable y la penetración de cada negocio o familia
+    de productos?
+
+    3. ¿Qué proporción de ingresos y margen proviene de consumibles, servicios, reactivos
+    e instrumentos?
+
+    4. ¿Cómo evolucionan pedidos, cartera, utilización de instrumentos y gasto de
+    clientes biofarmacéuticos?
+
+    5. ¿Qué retornos sobre capital obtiene DHR por segmento y cuánto reinvierte para
+    sostenerlos?
+
+    6. ¿Cuáles son las definiciones, fuentes y períodos exactos del crecimiento de
+    ingresos de 5,52%, margen operativo de 21,97% y ROIC de 6,6% reportados por AOIF?
+
+    7. ¿Son comparables el FCF de FY 2025 y el FCF TTM terminado el 2026-09-25? ¿Qué
+    explica la variación interanual?
+
+    8. ¿Cuál es el calendario de vencimientos, costo financiero y capacidad de servicio
+    de la deuda neta reportada?
+
+    9. ¿Qué evidencia cuantitativa respalda las afirmaciones de liderazgo, costos
+    de cambio, moat amplio y recurrencia?
+
+    10. ¿Qué adquisiciones recientes explican el crecimiento y qué retornos han generado
+    después de su integración?
+
+    11. ¿Cuál es la propiedad accionaria de insiders, la estructura de incentivos
+    y la composición e independencia del consejo?
+
+    12. ¿Cuál es el horizonte y la metodología del consenso de precio objetivo observado
+    el 2026-11-22?
+
+    13. ¿Cuál es la evolución comparable de acciones en circulación y existe dilución
+    material?
+
+    14. ¿Qué comparables son apropiados para valoración frente a empresas de ciencias
+    de la vida, diagnóstico y herramientas biofarmacéuticas?
+
+
+    Las razones de crecimiento a tres años de ingresos y crecimiento de FCF se marcaron
+    como no disponibles en el paquete DDD porque faltaban URL autorizadas y datos
+    respaldables con la metodología indicada. La investigación adicional debe priorizar
+    fuentes primarias y series con períodos y definiciones comparables.
+
+
+    ---
+
+
+    ## Related Companies
+
+
+    - **Same Sector**: [[ABBV|AbbVie Inc.]], [[ABT|Abbott Laboratories]], [[AMGN|Amgen
+    Inc.]], [[AZN|AstraZeneca PLC]], [[BIIB|Biogen Inc.]], [[BMY|Bristol-Myers Squibb
+    Company]], [[CAH|Cardinal Health, Inc.]], [[CVS|CVS Health Corporation]], [[GILD|Gilead
+    Sciences, Inc.]], [[GSK|GSK plc]], [[JNJ|Johnson & Johnson]], [[LLY|Eli Lilly
+    and Company]], [[MDT|Medtronic plc]], [[MRK|Merck & Co., Inc.]], [[NVS|Novartis
+    AG]], [[PFE|Pfizer Inc.]], [[TMO|Thermo Fisher Scientific Inc.]], [[UNH|UnitedHealth
+    Group Incorporated]], [[VRTX|Vertex Pharmaceuticals Incorporated]]
+
+    - **Same Industry**: [[TMO|Thermo Fisher Scientific Inc.]]'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": "USD", "field_sources":
     {"analyst_consensus": ["stockanalysis.com"], "asset_type": ["yfinance"], "avg_dollar_volume_usd":
@@ -348,13 +776,13 @@ research_input_snapshot:
     "unit": "provider_financial_currency"}}, "unit": "provider_financial_currency",
     "values": {"stockanalysis.com": 5730000000.0}}, "operating_margin_pct": {"currency":
     null, "non_comparable_reason": null, "non_comparable_values": {}, "observed_at":
-    "2026-11-01T10:17:28.014260+00:00", "period_end_date": "2026-09-25", "period_status":
+    "2026-12-01T20:45:08.744509+00:00", "period_end_date": "2026-09-25", "period_status":
     "PERIOD_UNSPECIFIED", "period_type": "PROVIDER_REPORTED_UNSPECIFIED", "provider_period_end_timestamp":
     1790294400, "selected_source": "yfinance", "source_metadata": {"yfinance": {"currency":
     null, "period_end_date": "2026-09-25", "period_type": "PROVIDER_REPORTED_UNSPECIFIED",
     "unit": "percentage_points"}}, "unit": "percentage_points", "values": {"yfinance":
-    21.132}}, "revenue_growth_pct": {"currency": null, "non_comparable_reason": null,
-    "non_comparable_values": {}, "observed_at": "2026-11-01T10:17:28.014260+00:00",
+    21.97}}, "revenue_growth_pct": {"currency": null, "non_comparable_reason": null,
+    "non_comparable_values": {}, "observed_at": "2026-12-01T20:45:08.744509+00:00",
     "period_end_date": "2026-09-25", "period_status": "PERIOD_UNSPECIFIED", "period_type":
     "PROVIDER_REPORTED_UNSPECIFIED", "provider_period_end_timestamp": 1790294400,
     "selected_source": "yfinance", "source_metadata": {"yfinance": {"currency": null,
@@ -382,12 +810,12 @@ research_input_snapshot:
   revenue_growth: 5.52
   roic: 6.6
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    310.0, "low": 220.0, "mean": 259.9, "median": 259.9, "observed_at": "2026-11-20T13:33:57.875504-03:00",
-    "sources": [{"as_of_date": "2026-11-20", "name": "stockanalysis", "observed_at":
-    "2026-11-20T13:33:57.875504-03:00", "observed_date": "2026-11-20", "target_price":
-    259.9, "url": "https://stockanalysis.com/stocks/dhr/forecast/"}, {"as_of_date":
-    "2026-11-20", "name": "yfinance", "observed_at": "2026-11-20T13:33:57.875504-03:00",
-    "observed_date": "2026-11-20", "target_price": 259.90475, "url": "https://finance.yahoo.com/quote/DHR/"}]},
+    310.0, "low": 220.0, "mean": 259.86, "median": 259.86, "observed_at": "2026-12-02T09:10:26.136611-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T09:10:26.136611-03:00", "observed_date": "2026-12-02", "target_price":
+    259.86, "url": "https://stockanalysis.com/stocks/dhr/forecast/"}, {"as_of_date":
+    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T09:10:26.136611-03:00",
+    "observed_date": "2026-12-02", "target_price": 259.85715, "url": "https://finance.yahoo.com/quote/DHR/"}]},
     "current_quote": {"as_of_date": "2026-10-30", "currency": "USD", "price": 232.05999755859375,
     "sources": [{"as_of_date": "2026-10-30", "name": "yfinance", "url": "https://finance.yahoo.com/quote/DHR/"}]}}'
   sector: Healthcare
@@ -397,121 +825,112 @@ research_trigger:
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: 2dcac34ca7d8dc997a8c055893fffcb8b408471698b30a5ed4ad197bbae0d27f
+    sha256: 9d94da15f3d8ecfab3890a4098909694c03bf69b02b2378bd37e0a5b0fe0938d
   strategy_id: COMPOUNDER
   strategy_version: positive_fundamentals_v1
   trigger_type: monthly
-  triggered_at: '2026-11-20T13:34:35.639849-03:00'
-resumen_ejecutivo: 'DHR parece reunir atributos de calidad y un modelo de negocio
-  diversificado en áreas de herramientas para ciencias de la vida, biotecnología y
-  diagnóstico, pero la información suministrada no basta para verificar la durabilidad
-  del moat, la valoración relativa ni el perfil de deuda. La evidencia financiera
-  disponible registra FCF TTM de USD 5.730 millones al 2026-09-25, un crecimiento
-  de ingresos reportado por yfinance de 8,3% con período no especificado y margen
-  operativo reportado de 21,132% también con período no especificado. No se debe interpretar
-  ese crecimiento como orgánico ni anualizado. El consenso de analistas supera la
-  cotización observada, aunque no prueba infravaloración. Conclusión: calidad potencialmente
-  alta, valoración no demostrablemente atractiva y tesis dependiente de confirmar
-  recuperación y crecimiento sostenible.'
+  triggered_at: '2026-12-02T09:10:56.412909-03:00'
+resumen_ejecutivo: 'Danaher conserva un perfil de negocio de calidad basado en instrumentos,
+  consumibles, reactivos y servicios que pueden integrarse en procesos de investigación,
+  fabricación biofarmacéutica y diagnóstico. La evidencia financiera estructurada
+  es limitada: reporta FCF TTM de USD 5.730 millones al 2026-09-25 según una sola
+  fuente; crecimiento de ingresos de 8,3% y margen operativo de 21,97% en datos de
+  proveedor cuyo período está especificado de forma incompleta. La cotización disponible
+  es anterior a la fecha del análisis, mientras que el consenso de analistas es del
+  2026-12-02. La tesis de calidad sigue siendo plausible, pero la oportunidad de valoración
+  no queda demostrada. Clasificación: calidad a precio razonable, con conclusión de
+  error de mercado incierta y preguntas relevantes pendientes sobre crecimiento orgánico,
+  múltiplos, deuda y evolución por segmento.'
 risk_flags: []
 scenario_analysis:
-  as_of_date: '2026-11-20'
+  as_of_date: '2026-12-02'
   currency: USD
-  horizon_date: '2027-11-20'
+  horizon_date: '2027-12-02'
   scenarios:
   - falsifiers:
-    - Resultados publicados que demuestren crecimiento orgánico sostenido y mejora
-      de pedidos en los segmentos relevantes.
-    - Generación de caja y márgenes sostenidos que superen claramente el escenario
-      operativo prudente.
-    - Revisiones verificables de expectativas de analistas que eleven el extremo inferior
-      del rango.
+    - Resultados primarios de varios períodos que confirmen aceleración orgánica amplia
+      y sostenida.
+    - Mejora verificable de conversión de caja junto con crecimiento y márgenes estables.
     id: BEAR
     key_assumptions:
-    - El crecimiento de ingresos no se acelera o la demanda en ciencias de la vida
-      y biotecnología permanece irregular.
-    - Los márgenes o la generación de caja no muestran una mejora suficiente para
-      respaldar expectativas más altas.
-    - La referencia baja de USD 220 sigue siendo pertinente durante el horizonte,
-      aunque no se dispone de la metodología de sus analistas.
-    rationale: Se usa el extremo inferior del rango de objetivos de analistas observado
-      como ancla, no como valoración independiente. Representa un caso adverso en
-      que la recuperación esperada no se materializa plenamente y las expectativas
-      convergen hacia el extremo bajo del rango disponible. No se puede justificar
-      un precio inferior con las referencias incluidas.
+    - La demanda relevante no mejora de forma sostenida o la recuperación resulta
+      desigual.
+    - Los resultados o comentarios corporativos no validan las expectativas de crecimiento.
+    - El mercado converge hacia el límite bajo del rango de objetivos observado.
+    rationale: Se utiliza el límite bajo observado del rango de objetivos de analistas
+      como ancla de escenario, no como valoración independiente. El caso representa
+      un resultado adverso compatible con menor crecimiento, decepción en la recuperación
+      o reducción de expectativas; la evidencia aportada no permite derivar un precio
+      objetivo fundamental distinto de esa referencia.
     sources:
-    - as_of_date: '2026-11-20'
-      name: stockanalysis
+    - as_of_date: '2026-12-02'
+      name: Stock Analysis, consenso de objetivos
       url: https://stockanalysis.com/stocks/dhr/forecast/
     - as_of_date: '2026-10-30'
-      name: yfinance
+      name: yfinance, cotización observada
       url: https://finance.yahoo.com/quote/DHR/
     target_price: 220
   - falsifiers:
-    - Contracción persistente de demanda, pedidos o crecimiento orgánico en los segmentos
-      relevantes.
-    - Deterioro material de márgenes o de generación de caja frente a las observaciones
-      disponibles.
-    - Revisiones a la baja de los objetivos de analistas o evidencia de que el extremo
-      alto del rango no representa expectativas vigentes.
+    - Crecimiento orgánico estancado o deterioro de resultados en segmentos relevantes.
+    - Debilitamiento persistente de caja, márgenes o posición competitiva.
+    - Revisión a la baja de expectativas que haga inalcanzable la referencia alta
+      del consenso.
     id: BULL
     key_assumptions:
-    - Los resultados futuros confirman mejora sostenida de demanda y crecimiento orgánico,
-      no explicada únicamente por adquisiciones o divisas.
-    - La generación de caja y los márgenes se mantienen suficientemente resilientes
-      durante la expansión.
-    - El mercado mantiene una valoración que permite alcanzar el extremo alto del
-      consenso observado.
-    rationale: Se usa el extremo superior del rango de objetivos de analistas observado
-      como ancla. El caso supone que la demanda y el crecimiento se normalizan mejor
-      de lo esperado y que la calidad de la caja respalda una valoración en el extremo
-      alto del rango. No se extrapola por encima de esa referencia porque la entrada
-      no aporta una fuente independiente que sustente un objetivo mayor.
+    - La recuperación de la demanda se confirma con resultados y comentarios corporativos
+      verificables.
+    - El crecimiento se acompaña de conversión de caja sólida y no depende exclusivamente
+      de adquisiciones.
+    - Las expectativas de mercado se desplazan hacia el límite alto del rango observado.
+    rationale: Se utiliza el límite alto observado del rango de objetivos de analistas
+      como ancla de escenario, no como valoración independiente ni precio garantizado.
+      El caso requiere que una mejora de demanda, crecimiento orgánico y generación
+      de caja lleve al mercado a aceptar la referencia alta; no se dispone de evidencia
+      suficiente para justificar un objetivo superior.
     sources:
-    - as_of_date: '2026-11-20'
-      name: stockanalysis
+    - as_of_date: '2026-12-02'
+      name: Stock Analysis, consenso de objetivos
       url: https://stockanalysis.com/stocks/dhr/forecast/
     - as_of_date: '2026-10-30'
-      name: yfinance
+      name: yfinance, cotización observada
       url: https://finance.yahoo.com/quote/DHR/
     target_price: 310
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 63
+score_general: 68
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-11-20T13:33:57.875504-03:00'
+  calculado_at: '2026-12-02T09:10:26.136611-03:00'
   fuentes:
-    stockanalysis: 259.9
-    yfinance: 259.90475
-  mediana: 259.9
+    stockanalysis: 259.86
+    yfinance: 259.85715
+  mediana: 259.86
   n_fuentes: 2
-  promedio: 259.9
+  promedio: 259.86
   source_references:
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-11-20T13:33:57.875504-03:00'
-    observed_date: '2026-11-20'
-    target_price: 259.9
+    observed_at: '2026-12-02T09:10:26.136611-03:00'
+    observed_date: '2026-12-02'
+    target_price: 259.86
     url: https://stockanalysis.com/stocks/dhr/forecast/
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: yfinance
-    observed_at: '2026-11-20T13:33:57.875504-03:00'
-    observed_date: '2026-11-20'
-    target_price: 259.90475
+    observed_at: '2026-12-02T09:10:26.136611-03:00'
+    observed_date: '2026-12-02'
+    target_price: 259.85715
     url: https://finance.yahoo.com/quote/DHR/
   target_high: 310.0
   target_low: 220.0
-tesis_inversion: 'La tesis favorable es que una plataforma diversificada de herramientas,
-  consumibles y servicios para ciencias de la vida, biotecnología y diagnóstico puede
-  sostener demanda recurrente y generar caja a lo largo del tiempo. La evidencia aportada
-  no permite demostrar cuánto de esa calidad ya está incluido en el precio ni verificar
-  la normalización del crecimiento. La posición analítica es neutral: el precio está
-  por debajo del consenso medio, pero dentro del rango observado y sin prueba independiente
-  de infravaloración. La tesis se fortalecería con crecimiento orgánico segmentario
-  y caja sostenibles; se debilitaría con contracción persistente de demanda, erosión
-  de márgenes o evidencia de pérdida de relevancia competitiva.'
+tesis_inversion: 'La tesis favorable depende de la persistencia del modelo integrado
+  de Danaher, de la recurrencia potencial de consumibles y servicios y de una recuperación
+  sostenible de la demanda en sus mercados. La cotización observada se sitúa por debajo
+  del consenso medio de analistas, pero ese diferencial no demuestra infravaloración:
+  el consenso es una referencia de terceros y la evidencia aportada no permite calcular
+  valor intrínseco ni evaluar múltiplos. La tesis permanece activa, aunque la entrada
+  y el margen de seguridad requieren confirmar crecimiento orgánico, conversión de
+  caja y valoración con información primaria y series financieras comparables.'
 ticker: DHR
 version: '3.0'

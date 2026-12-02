@@ -1,138 +1,139 @@
 ## 1. Visión General de la Compañía
 
-**Dow Inc. (DOW)** es una compañía global de ciencia de materiales que desarrolla, fabrica y comercializa productos químicos y materiales para clientes industriales y comerciales. Su negocio transforma hidrocarburos y otras materias primas en productos intermedios y materiales utilizados, entre otros ámbitos, en envases, bienes de consumo y construcción e infraestructura. [Investigación de negocio, contexto AOIF; sin fecha ni fuente primaria especificadas]
+**Dow Inc. (DOW)** es una compañía global de ciencia de materiales que fabrica y comercializa productos químicos, polímeros, recubrimientos y otros materiales. Sus productos se utilizan, entre otros ámbitos, en embalajes, infraestructura, movilidad y aplicaciones de consumo.
 
-La cadena de valor descrita comprende el abastecimiento de materias primas, su transformación en productos químicos básicos y derivados, y la venta a fabricantes y otros clientes. Entre los productos indicados están polietileno, etileno, propileno, aromáticos, elastómeros y copolímeros, además de poliuretanos, óxido de propileno, propilenglicol y polioles de poliéter. [AOIF; sin fecha ni fuente primaria especificadas]
+Su cadena de valor comprende la obtención de materias primas petroquímicas y otros insumos, su transformación mediante procesos químicos intensivos en capital y energía, y la venta de productos a clientes industriales. Entre los productos mencionados en la investigación figuran polietileno, etileno, propileno, aromáticos y derivados especializados, además de poliuretanos, propilenglicol, poliéter polioles e isocianatos. Entre los clientes identificados están fabricantes de envases y empresas de construcción e infraestructura.
 
-Dow opera en una industria global, intensiva en capital y energía, cuyos resultados pueden variar con la demanda industrial y los precios de materias primas, energía y productos. El paquete de investigación caracteriza a la compañía como líder competitivo, pero califica su ventaja competitiva como estrecha; esas valoraciones no vienen acompañadas de comparables ni de fuentes verificables en el material disponible. [AOIF; sin fecha ni fuente primaria especificadas]
+La información disponible describe una compañía con presencia en múltiples regiones y tres segmentos, pero no aporta sus nombres, distribución geográfica de ingresos ni ventas por segmento. DOW opera en una industria cíclica e intensiva en capital, con exposición a la demanda industrial, los precios de las materias primas y la energía.
 
-Entre las compañías relacionadas de la wiki están [[DD]], [[IFF]] y [[ECL]]. Su inclusión indica relación sectorial o temática, no que sean comparables directos en todos los segmentos.
+**Fecha de corte de los datos financieros citados:** TTM terminado el 30 de septiembre de 2026. Los datos de consenso y el análisis de escenarios están fechados el 2 de diciembre de 2026.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-### Drivers de ingresos y rentabilidad
+Los principales drivers del negocio son:
 
-Los ingresos dependen de la demanda de materiales químicos por parte de fabricantes de envases, embalajes y bienes de consumo, así como de empresas de construcción e infraestructura. La rentabilidad también está expuesta a los precios de materias primas y energía, los diferenciales entre insumos y productos, y la utilización de capacidad. [AOIF; sin fecha ni fuente primaria especificadas]
+- **Volumen y demanda final:** actividad en embalajes, construcción e infraestructura, movilidad y mercados de consumo.
+- **Precios de venta y mezcla de productos:** la composición de las ventas entre productos básicos y especializados puede afectar los ingresos y márgenes; no se proporcionan datos para cuantificar ese efecto.
+- **Costos de insumos y energía:** la volatilidad de materias primas petroquímicas y energía puede presionar los márgenes.
+- **Utilización y eficiencia de activos:** el desempeño depende de activos productivos intensivos en capital y de su nivel de utilización.
 
-La investigación describe como posibles fuentes de ventaja la escala, la integración industrial, la experiencia técnica, la amplitud de la cartera y las relaciones de largo plazo con clientes. Las mismas fuentes califican el moat como **estrecho**: no aportan datos cuantitativos que permitan confirmar la magnitud o durabilidad de esas ventajas. [AOIF; sin fecha ni fuente primaria especificadas]
+La evaluación competitiva disponible caracteriza a DOW como un **líder** con un **moat estrecho**. Las ventajas potenciales señaladas —no demostradas con métricas específicas— son la escala, los activos productivos, la experiencia de proceso, la propiedad intelectual y la amplitud de cartera. La escala y la integración de procesos podrían ser relevantes para competir en costos y suministro, aunque la investigación no incluye evidencia comparativa de costos, cuotas de mercado, retención de clientes o retornos por producto.
 
-### Dinámica competitiva
-
-La industria se describe como global, cíclica e intensiva en capital y energía. La combinación de ciclos de demanda y variaciones en precios de insumos puede presionar los márgenes incluso en empresas con escala e integración. El paquete califica la posición de Dow como “líder”, pero no incluye cuota de mercado, comparaciones por producto ni evidencia independiente para verificar esa clasificación. [AOIF; sin fecha ni fuente primaria especificadas]
+La industria está expuesta a ciclos de oferta y demanda, precios de materias primas y energía, y costos de producción. Por su exposición a materiales industriales, DOW comparte riesgos cíclicos con compañías como [[DD]], [[IFF]], [[ECL]] y [[GGB]], aunque sus carteras y mercados finales no son necesariamente equivalentes.
 
 ## 3. Perfil Financiero
 
-Las cifras siguientes proceden de los paquetes de investigación. Cuando estos no especifican período, definición o fuente primaria, se presentan como **datos reportados por el paquete**, no como métricas verificadas de forma independiente.
+Las cifras provienen de la investigación suministrada. Salvo donde se indica, no se especifican el período exacto, la metodología ni una fuente primaria para validar cada métrica.
 
-| Métrica | Dato reportado | Período / limitación |
+| Métrica | Valor o tendencia reportada | Período / limitación |
 |---|---:|---|
-| Crecimiento de ingresos | 4,15% | Período y metodología no especificados en AOIF |
-| Margen operativo | 4,29% | Período y metodología no especificados en AOIF |
-| ROIC | 5,65% | Período y metodología no especificados en AOIF |
-| EV/EBITDA | 8,72x | Fecha y componentes de cálculo no especificados en AOIF |
-| PER | 0 | Cifra facilitada; no debe interpretarse como un múltiplo válido sin aclarar el denominador |
-| FCF yield | 0 | Cifra facilitada; base de cálculo no especificada |
-| FCF FY 2024 y FY 2025 | Negativo en ambos ejercicios | Reportado en el contexto de investigación; sin enlaces a estados financieros |
-| FCF TTM | Positivo | Referido al 30-09-2026; no se aportan períodos posteriores |
-| Net income TTM | Negativo | Referido en el paquete; sin importe ni fuente primaria |
-| Deuda total / posición de caja | Deuda total reportada y net cash negativo | Al 30-09-2026; importes no incluidos |
-| Current ratio | 1,76 | Al 30-09-2026; atribuido por el paquete a Stockanalysis.com |
-| Interest coverage | 0 | Al 30-09-2026; atribuido por el paquete a Stockanalysis.com; dato y definición pendientes de validación |
+| Crecimiento de ingresos | 4,15% | La investigación no precisa el período ni la fórmula usada. |
+| Margen operativo | 4,29% | Período no especificado. |
+| ROIC | 5,65% | Período no especificado. |
+| EV/EBITDA | 8,72x | Fecha de referencia y componentes del cálculo no especificados. |
+| Calidad de tendencia financiera | Deteriorando | Evaluación cualitativa de AOIF. |
+| FCF | Positivo en TTM | TTM terminado el 30-09-2026; no se proporciona el importe. |
+| Ingreso neto | Negativo en TTM | TTM terminado el 30-09-2026; no se proporciona el importe. |
+| Margen bruto | 11,01% | TTM terminado el 30-09-2026. |
+| Current ratio | 1,76 | Al 30-09-2026; StockAnalysis. |
 
-El material caracteriza la tendencia financiera como **deteriorándose**, pero no aporta fechas ni series comparables para las métricas de ingresos, margen operativo y ROIC. La conversión de FCF tampoco puede evaluarse de forma fiable: se indica que el FCF anual fue negativo en FY 2024 y FY 2025 y que el FCF TTM era positivo al 30-09-2026, pero faltan detalles comparables sobre flujo de caja operativo, inversiones y períodos posteriores. [AOIF y contexto de investigación DDD; datos y períodos según se indica]
+La serie resumida por StockAnalysis describe FCF negativo en FY 2024 y FY 2025, seguido de FCF positivo en el TTM terminado el 30 de septiembre de 2026. La investigación no aporta importes comparables, por lo que no permite medir la magnitud o la fuente de esa variación. Tampoco incluye cifras para calcular una tasa de conversión de FCF. La combinación de FCF TTM positivo con ingreso neto TTM negativo requiere comprobar si el flujo es sostenible y cómo se relaciona con capital de trabajo, inversión y resultados operativos.
 
-El paquete marca como asuntos de riesgo la volatilidad de resultados y caja, y el apalancamiento y la cobertura. El current ratio de 1,76 no cruza el umbral de alerta definido en ese paquete (<0,5). En cambio, la cifra de cobertura de intereses de 0 requiere validación antes de extraer conclusiones. La razón deuda neta/EBITDA no se valida en el material recibido.
+**Fuente citada para algunos datos de ratios:** [StockAnalysis — estadísticas de DOW](https://stockanalysis.com/stocks/DOW/statistics/) (consultada en el paquete de investigación con referencia a datos al 30-09-2026). La investigación no proporciona URL verificables para todas las métricas ni cifras detalladas de deuda, vencimientos, liquidez total o acciones en circulación. No es posible evaluar con rigor el apalancamiento ni la dilución.
 
 ## 4. Management y Gobierno Corporativo
 
-La evaluación aportada califica la calidad del management como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **moderado**. El propio análisis advierte que la información disponible no permite evaluar en detalle el historial de ejecución, la compensación ni la propiedad accionaria. [AOIF; sin fecha ni fuentes primarias especificadas]
+La información disponible califica la calidad de la administración como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **moderado**. Estas evaluaciones carecen de respaldo detallado en el material suministrado.
 
-No se proporcionan nombres de directivos o consejeros, composición del board, participación accionaria de insiders, estructura de incentivos ni datos de votación. Por tanto, no es posible evaluar de forma fundamentada la independencia del consejo, la alineación de la remuneración con el rendimiento a largo plazo o la disciplina de asignación de capital.
+No se incluyen datos sobre:
 
-**Evaluación provisional:** evidencia insuficiente para establecer una conclusión firme sobre gobierno corporativo.
+- Trayectoria y desempeño del equipo directivo.
+- Remuneración e incentivos, ni su vínculo con objetivos operativos o retornos de largo plazo.
+- Participación accionaria de insiders o transacciones recientes.
+- Composición, independencia, experiencia o renovación del consejo de administración.
+- Decisiones específicas de asignación de capital, como inversiones, adquisiciones, dividendos o recompras.
+
+Por tanto, no hay evidencia suficiente para emitir una conclusión independiente sobre la calidad del liderazgo o la gobernanza.
 
 ## 5. Tesis de Inversión
 
-### Caso alcista a investigar
+### Caso alcista
 
-- **Recuperación cíclica:** Dow podría beneficiarse de una mejora sostenida de la demanda industrial y de mejores diferenciales entre materias primas y productos. El paquete describe una cartera diversificada y una cadena industrial integrada, pero no cuantifica la contribución de cada segmento. [AOIF]
-- **Mejora de caja:** el FCF TTM reportado era positivo al 30-09-2026, tras FCF negativos en FY 2024 y FY 2025. Si la mejora se mantiene en períodos posteriores y viene acompañada de una recuperación del resultado neto, apoyaría la hipótesis de recuperación. La evidencia actual no confirma su sostenibilidad. [Contexto de investigación DDD; fecha de referencia: 30-09-2026]
-- **Escala e integración:** escala, integración y experiencia técnica podrían ayudar a competir en una industria de procesos intensivos en capital. El paquete las presenta como fuentes potenciales de ventaja, pero no aporta mediciones comparativas de costos, retornos o cuota de mercado. [AOIF]
+- **Escala y amplitud de cartera:** DOW opera globalmente y ofrece materiales para diversos mercados finales. La escala, los activos productivos y la experiencia de proceso podrían contribuir a su posición competitiva, aunque el material no cuantifica esas ventajas.
+- **Posible recuperación cíclica:** una recuperación sostenida de volúmenes, márgenes y utilización de plantas podría mejorar la rentabilidad de una compañía expuesta a químicos y polímeros.
+- **Mejora reciente del FCF:** el FCF TTM reportado fue positivo después de dos ejercicios fiscales con FCF negativo. Si la mejora persiste en períodos comparables, podría ser una señal favorable; con la información disponible no se puede atribuir a mejoras operativas sostenibles.
+- **Presencia en distintos mercados finales:** la exposición a embalajes, infraestructura, movilidad y consumo puede diversificar los usos de sus productos. No hay datos de ingresos por mercado para medir el beneficio de esa diversificación.
 
-### Lectura del precio y los escenarios
-
-El precio observado reportado fue **USD 34,33 al 30-10-2026**. El consenso de precio objetivo reportado al **27-11-2026** fue **USD 34,39**, cerca del precio citado. Por ello, el paquete no valida una brecha clara entre precio y consenso ni un error de valoración. [Contexto de investigación DDD; fuentes originales no incluidas]
-
-La tesis no debe considerarse confirmada por la sola presencia de un FCF TTM positivo. Requiere evidencia posterior sobre rentabilidad, caja y balances.
+La investigación clasifica a DOW como una oportunidad **cíclica de materiales que requiere investigación fundamental**. La evaluación de calidad del negocio es **inconclusa**. Estos elementos respaldan una hipótesis a investigar, no una conclusión de infravaloración.
 
 ## 6. Riesgos y Contra-Tesis
 
-### Caso bajista
+### Caso bajista y riesgos principales
 
-La recuperación de caja podría ser transitoria y coexistir con rentabilidad débil. El paquete reporta FCF negativo en FY 2024 y FY 2025 y net income TTM negativo, mientras que no aporta series posteriores para confirmar una mejora sostenida. La hipótesis contraria es que la debilidad operativa persista y que el FCF vuelva a deteriorarse. [Contexto de investigación DDD]
+1. **Ciclo desfavorable:** menor demanda o exceso de oferta en químicos y polímeros puede reducir precios, volúmenes y utilización de plantas. AOIF califica este riesgo como de impacto y probabilidad altos.
+2. **Presión sobre márgenes:** volatilidad en materias primas, energía y costos de producción puede comprimir la rentabilidad. AOIF también califica este riesgo como de impacto y probabilidad altos.
+3. **Rentabilidad débil:** el ingreso neto TTM al 30 de septiembre de 2026 fue negativo y el margen bruto reportado fue 11,01%. La investigación también describe un margen bruto históricamente variable, pero no presenta la serie completa.
+4. **FCF volátil:** el cambio de FCF negativo en FY 2024 y FY 2025 a positivo en el TTM posterior no demuestra por sí solo una mejora estructural.
+5. **Ventaja competitiva no verificada:** las ventajas potenciales por escala, activos y experiencia no están respaldadas por datos de costos relativos, retornos por segmento o evolución de cuotas de mercado.
+6. **Riesgo de valoración:** no hay una estimación de valor intrínseco verificable ni datos suficientes para determinar un margen de seguridad.
 
-### Riesgos principales
+### Falsadores de la tesis de recuperación
 
-| Riesgo | Descripción y estado de evidencia |
-|---|---|
-| Ciclo industrial y demanda | Una recesión industrial o una caída de la demanda en embalaje, construcción, movilidad o bienes de consumo podría afectar volúmenes y utilización de capacidad. Clasificado en AOIF como impacto alto y probabilidad media. |
-| Materias primas, energía y márgenes | La volatilidad de insumos y energía, y los cambios en diferenciales entre insumos y productos, pueden comprimir márgenes. Clasificado en AOIF como impacto alto y probabilidad alta. |
-| Volatilidad de resultados y caja | FCF negativo en FY 2024 y FY 2025, junto con net income TTM negativo, hace incierta la sostenibilidad de la mejora reciente de FCF. |
-| Deuda y cobertura | Se reportan deuda total y net cash negativo al 30-09-2026. Faltan importes y no se valida deuda neta/EBITDA; la cobertura de intereses reportada como 0 requiere revisión. |
-| Intensidad de capital | La industria requiere capital y energía; el material no cuantifica necesidades de inversión ni retornos por segmento. |
-
-### Triggers de falsación
-
-- El FCF deja de ser positivo en períodos posteriores, debilitando la hipótesis de recuperación reciente.
-- Persisten las pérdidas netas y no aparece evidencia fechada de mejora de rentabilidad.
-- Los márgenes o la utilización de capacidad se deterioran de forma persistente ante cambios en demanda o diferenciales de precios.
+- La utilidad neta y los márgenes no mejoran en períodos posteriores comparables.
+- El FCF vuelve a ser negativo o la mejora frente a FY 2025 no persiste.
+- La recuperación de márgenes no se traduce en retornos adecuados sobre el capital invertido.
 
 ## 7. Catalizadores y Timeline
 
-| Catalizador / hito | Fecha esperada | Impacto potencial | Evidencia y condición |
-|---|---|---|---|
-| Próximos resultados financieros disponibles | No especificada en los inputs | Alto para validar la tesis | Confirmar si el FCF positivo TTM al 30-09-2026 continúa y si mejora el resultado neto. |
-| Evolución de márgenes por segmento y utilización de capacidad | Seguimiento continuo; fechas no especificadas | Alto | El paquete recomienda seguir márgenes por segmento, utilización de capacidad y diferenciales entre materias primas y productos. No aporta objetivos ni calendario. [AOIF] |
-| Actualización de la situación de deuda y cobertura | Fecha no especificada | Potencialmente alto | Verificar importes, vencimientos, deuda neta/EBITDA y la cifra de cobertura de intereses reportada como 0. |
-| Revisión de anclas de analistas | Referencia observada al 27-11-2026 | Informativo, no catalizador operativo | Rango de objetivos citado entre USD 29 y USD 41; son extremos observados de analistas, no valoraciones intrínsecas. [Contexto de investigación DDD] |
+La investigación no identifica catalizadores con fechas futuras confirmadas. Los siguientes son indicadores que conviene monitorear, no eventos fechados:
 
-No se facilitaron fechas de resultados futuros, guías de la empresa, objetivos por segmento ni eventos corporativos específicos. Por ello, el calendario de catalizadores es condicional y no constituye un cronograma confirmado.
+| Indicador o posible catalizador | Fecha esperada | Impacto potencial |
+|---|---|---|
+| Publicación de períodos financieros posteriores que permita comprobar una mejora sostenida de márgenes y utilidad neta | No especificada | Favorable si la rentabilidad se recupera de forma persistente; adverso si continúa débil. |
+| Confirmación de que el FCF positivo del TTM terminado el 30-09-2026 persiste en períodos comparables | No especificada | Favorable si el flujo se sostiene y es consistente con la operación; adverso si vuelve a ser negativo. |
+| Evolución de ingresos, márgenes operativos y ROIC frente al ciclo de la industria | Seguimiento continuo; sin fecha específica | Permite evaluar recuperación operativa y retornos del capital. |
+| Evolución de costos de materias primas, energía y utilización de plantas | Seguimiento continuo; sin fecha específica | Puede afectar directamente márgenes y competitividad. |
 
 ## 8. Marco de Valoración
 
-El valor intrínseco **no es estimable con rigor** a partir de la información recibida. Los datos de valoración comunicados —EV/EBITDA de 8,72x, PER 0 y FCF yield 0— carecen de fechas, definiciones y detalles de cálculo suficientes. En particular, un PER de 0 no debe leerse como evidencia de una valoración baja sin conocer el beneficio utilizado y su signo.
+Una valoración de DOW debería incorporar explícitamente la ciclicidad del sector, la volatilidad de márgenes, la intensidad de capital y la conversión de resultados en efectivo. El material disponible no permite construir una valoración intrínseca defendible: faltan precio de referencia verificable para el modelo, estados financieros completos, deuda neta, flujos de caja detallados, inversión necesaria y supuestos explícitos por segmento.
 
-### Metodología apropiada para una investigación posterior
+El múltiplo EV/EBITDA reportado de **8,72x** no basta para concluir si la acción está barata o cara, ya que no se especifican fecha, EBITDA utilizado, deuda neta ni referencia histórica o de comparables.
 
-1. **Valoración de ciclo normalizado:** estimar ingresos, márgenes y beneficios a través de un ciclo completo, evitando extrapolar un único período débil o favorable.
-2. **DCF con escenarios:** modelar flujos de caja con supuestos explícitos sobre demanda, precios de materias primas, márgenes, inversiones y capital de trabajo. La serie de FCF disponible no basta para construirlo de forma fiable.
-3. **EV/EBITDA comparable:** contrastar un EBITDA normalizado con múltiplos de compañías y negocios comparables, después de validar los segmentos y las definiciones contables. No se aportan comparables en los inputs.
+El análisis de escenarios aportado usa objetivos de analistas, no una estimación de valor intrínseco:
 
-### Escenarios observados
-
-El análisis fechado al **27-11-2026** presenta estos objetivos para un horizonte al **27-11-2027**:
-
-| Escenario | Precio objetivo | Interpretación del paquete |
+| Escenario aportado | Objetivo a 12 meses | Interpretación |
 |---|---:|---|
-| Bajista | USD 29 | Ancla en el extremo bajo del rango observado de objetivos de analistas |
-| Alcista | USD 41 | Ancla en el extremo alto del rango observado de objetivos de analistas |
+| Bajista | USD 29 | Anclado al extremo bajo del rango de objetivos de analistas reportado el 02-12-2026. |
+| Alcista | USD 41 | Anclado al extremo alto del rango de objetivos de analistas reportado el 02-12-2026. |
 
-Estos valores son **referencias de escenarios**, no estimaciones de valor intrínseco. El paquete no proporciona supuestos financieros detallados que expliquen su derivación. El consenso citado de USD 34,39 al 27-11-2026 es cercano al precio observado de USD 34,33 al 30-10-2026; la comparación usa fechas distintas y no demuestra por sí sola una discrepancia de valoración.
+El consenso reportado para el 02-12-2026 tenía media y mediana de **USD 34,39**, frente a una cotización indicada de **USD 34,30**. La proximidad entre ambas no demuestra que el precio refleje correctamente las expectativas ni permite establecer el valor intrínseco.
+
+Una valoración más robusta debería sensibilizar al menos:
+
+- Precios de venta y volúmenes por segmento.
+- Márgenes operativos a través del ciclo, no solo en un período.
+- Costos de materias primas y energía.
+- Utilización de plantas e inversión de mantenimiento.
+- Capital de trabajo y conversión de beneficios en FCF.
+- Deuda neta, costo de capital y valor terminal.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cuál es la evolución comparable de ingresos, margen operativo, ROIC y FCF por segmento, con fechas y fuentes primarias?
-2. ¿El FCF TTM positivo al 30-09-2026 se mantuvo en períodos posteriores? ¿Qué contribución tuvieron el flujo operativo, el capital de trabajo y las inversiones?
-3. ¿Cuándo se alcanzó el punto de partida de las métricas reportadas de crecimiento de ingresos, margen operativo y ROIC? ¿Con qué definiciones se calcularon?
-4. ¿Qué importes, vencimientos y costos componen la deuda total y la posición de net cash negativo? ¿Cuál es la deuda neta/EBITDA con definiciones validadas?
-5. ¿Por qué la cobertura de intereses aparece como 0 al 30-09-2026? ¿Es un dato real, un resultado de la fórmula o una limitación de la fuente?
-6. ¿Qué retornos sobre capital, reinversión y crecimiento puede demostrar cada segmento con datos comparables?
-7. ¿Qué evidencia cuantifica la escala, integración, costos, cuota de mercado y durabilidad del moat frente a competidores?
-8. ¿Cuál es el historial de ejecución del management, la estructura de incentivos, la propiedad de insiders y la composición del board?
-9. ¿Qué supuestos financieros sostienen los objetivos de analistas de USD 29 y USD 41? ¿Cómo se comparan con un valor intrínseco basado en flujos normalizados?
-10. ¿Qué información permitiría verificar el tamaño y la penetración de los mercados servidos y la exposición de cada segmento a envases, construcción, movilidad y bienes de consumo?
+1. ¿Cuáles son los ingresos, márgenes y retornos sobre capital de cada segmento, y cómo evolucionan a través del ciclo?
+2. ¿Cuáles son los retornos incrementales de la reinversión y cómo se comparan con el costo de capital?
+3. ¿Qué productos y mercados aportan la mayor parte de los ingresos y beneficios? ¿Cómo se distribuyen las ventas por geografía y mercado final?
+4. ¿Qué evidencia cuantitativa respalda las ventajas competitivas atribuidas a escala, activos productivos, experiencia de proceso y propiedad intelectual?
+5. ¿Cuál fue el origen del FCF positivo TTM al 30-09-2026, y qué proporción es repetible frente a efectos temporales de capital de trabajo o inversión?
+6. ¿Cómo se reconcilian el FCF positivo y el ingreso neto TTM negativo?
+7. ¿Cuál es la estructura de deuda, sus vencimientos, el costo financiero y la liquidez disponible?
+8. ¿Qué período y definición corresponden a las cifras de crecimiento de ingresos, margen operativo, ROIC y EV/EBITDA reportadas por AOIF?
+9. ¿Qué retornos exige la inversión en los activos existentes y qué nivel de utilización se necesita para alcanzar rentabilidad adecuada?
+10. ¿Qué datos respaldan las evaluaciones de management, alineamiento de insiders y asignación de capital?
+11. ¿Cómo se compara DOW, con métricas homogéneas y ajustadas por ciclo, con compañías relacionadas como [[DD]], [[IFF]], [[ECL]] y [[GGB]]?
+12. ¿Qué escenarios de precios de materias primas, energía y demanda explican mejor la sensibilidad de los márgenes y del FCF?
 
-**Estado de la evidencia:** los contextos recibidos no incluyen enlaces HTTPS a fuentes primarias ni referencias bibliográficas completas. Las cifras y caracterizaciones de esta entrada deben tratarse como datos de investigación pendientes de verificación, salvo que se indique expresamente su fecha de observación.
+**Limitación de evidencia:** varias conclusiones de negocio, calidad competitiva y gestión son evaluaciones de la investigación suministrada, no hechos acompañados de documentación verificable. Las métricas sin período o fuente especificados deben validarse antes de utilizarlas en una decisión de inversión.
 
 ---
 

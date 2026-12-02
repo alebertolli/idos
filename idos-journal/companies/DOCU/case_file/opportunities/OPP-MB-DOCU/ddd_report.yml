@@ -1,96 +1,128 @@
 calidad_evidencia:
-  hechos_verificados: 12
-  inferencias_llm: 5
-  preguntas_abiertas: 2
+  hechos_verificados: []
+  inferencias_llm:
+  - La combinación de crecimiento histórico de ingresos y FCF con margen bruto estable
+    es compatible con una oportunidad de crecimiento, pero no demuestra causalidad
+    ni retornos incrementales sobre capital.
+  - Los extremos del consenso sirven como anclas de escenario observadas y no establecen
+    valor intrínseco.
+  - La descripción del modelo incluye firma electrónica, IAM, CLM y generación de
+    documentos; el resumen financiero no especifica período para esa descripción.
+  - 'Ingresos TTM reportados: USD 3,361 millones; FCF TTM reportado: USD 1,198 millones;
+    margen bruto TTM reportado: 79.61%, todos al período terminado 2026-07-31.'
+  - 'Momentum de precio a 12 meses reportado: 17.8194%; volatilidad a 90 días: 49.0885%;
+    drawdown reportado: 1.2898%, para el período terminado 2026-10-26.'
+  preguntas_abiertas:
+  - ¿Qué retención, expansión de clientes, adopción de IAM/CLM y penetración de mercado
+    sostienen el crecimiento?
+  - ¿Cuáles son los retornos sobre capital y la reinversión incremental, y cómo se
+    compara la evolución de acciones diluidas?
+  - ¿Qué factores explican los cambios de efectivo, deuda y utilidad neta, y cuáles
+    son las prácticas de remuneración y asignación de capital?
 catalizadores_previos: &id001
-- descripcion: Resultados futuros que muestren aceleración de ingresos o expansión
-    de clientes atribuible a IAM/CLM, con márgenes y caja sostenibles.
-  generated_at: '2026-11-20T13:45:36.655097-03:00'
+- descripcion: Resultados que demuestren aceleración o expansión de clientes atribuible
+    a IAM/CLM, con márgenes y caja sostenibles.
+  generated_at: '2026-12-02T09:12:59.747509-03:00'
   horizonte: medio
   impacto: alto
   nivel_confianza: bajo
   opp_id: OPP-COMPOUNDER-DOCU-0001
   probabilidad_anterior: 35
-- descripcion: Evidencia de continuidad de crecimiento rentable y generación de FCF,
-    que reduzca la preocupación por madurez del producto principal.
-  generated_at: '2026-11-20T13:45:36.655097-03:00'
+- descripcion: Continuidad del crecimiento rentable y de la generación de FCF, reduciendo
+    la preocupación por la madurez de eSignature.
+  generated_at: '2026-12-02T09:12:59.747509-03:00'
   horizonte: corto
   impacto: medio
   nivel_confianza: bajo
   opp_id: OPP-COMPOUNDER-DOCU-0001
   probabilidad_anterior: 45
-- descripcion: Implementación exitosa de la plataforma IA podría acelerar el crecimiento
-    de ingresos.
-  generated_at: '2026-11-21T15:28:29.067228-03:00'
+- descripcion: Mejora de eficiencia y nuevas oportunidades de precios a partir de
+    productos de gestión del ciclo de acuerdos.
+  generated_at: '2026-12-02T09:12:59.747509-03:00'
+  horizonte: medio
+  impacto: medio
+  nivel_confianza: bajo
+  opp_id: OPP-COMPOUNDER-DOCU-0001
+  probabilidad_anterior: 30
+- descripcion: Aumento de la base de clientes empresariales y de ingresos recurrentes
+    asociado a la plataforma.
+  generated_at: '2026-12-02T09:12:59.747509-03:00'
+  horizonte: medio
+  impacto: medio
+  nivel_confianza: bajo
+  opp_id: OPP-COMPOUNDER-DOCU-0001
+  probabilidad_anterior: 30
+- descripcion: Mejora la eficiencia y abre nuevas oportunidades de precios.
+  generated_at: '2026-11-22T08:26:09.295990-03:00'
   horizonte: ''
   impacto: ''
   nivel_confianza: ''
   opp_id: OPP-MB-DOCU
   probabilidad_anterior: null
-- descripcion: Mayor penetración en mercados fuera de EE.UU. aumentaría la base de
-    clientes.
-  generated_at: '2026-11-21T15:28:29.067228-03:00'
-  horizonte: ''
-  impacto: ''
-  nivel_confianza: ''
-  opp_id: OPP-MB-DOCU
-  probabilidad_anterior: null
-- descripcion: Optimización de costos y precios podría elevar el margen bruto por
-    encima del 80%.
-  generated_at: '2026-11-21T15:28:29.067228-03:00'
-  horizonte: ''
-  impacto: ''
-  nivel_confianza: ''
-  opp_id: OPP-MB-DOCU
-  probabilidad_anterior: null
-- descripcion: Uso de efectivo disponible para reducir deuda mejoraría la cobertura
-    de intereses.
-  generated_at: '2026-11-21T15:28:29.067228-03:00'
+- descripcion: Incrementa la base de clientes empresariales y los ingresos recurrentes.
+  generated_at: '2026-11-22T08:26:09.295990-03:00'
   horizonte: ''
   impacto: ''
   nivel_confianza: ''
   opp_id: OPP-MB-DOCU
   probabilidad_anterior: null
 clasificacion_oportunidad:
-  categoria: Growth
-  justificacion: DocuSign muestra fuerte margen bruto y crecimiento de FCF, pero enfrenta
-    presión de liquidez y cobertura de intereses.
+  categoria: RESEARCH_REQUIRED
+  justificacion: El paquete asigna a DOCU el perfil MULTIBAGGERS y un discovery_score
+    de 68.1; la evidencia suministrada no basta para validar los ratios requeridos
+    ni una valoración intrínseca.
 comparativa_catalizadores: []
 dominio_business_quality:
-  analisis: Margen bruto sólido y crecimiento de FCF, pero liquidez limitada y cobertura
-    de intereses nula.
-  rating: Medium
+  analisis: La descripción presenta un negocio de software de firma electrónica y
+    gestión del ciclo de acuerdos. El margen bruto TTM reportado y los niveles históricos
+    sugieren estabilidad en esa métrica, pero faltan datos verificables sobre retención,
+    costes de adquisición, reinversión, retornos sobre capital y ventaja competitiva.
+  rating: Evidencia incompleta
 dominio_catalizadores:
-- catalizador: Adopción de IA en la plataforma IAM
-  descripcion: Mejora la eficiencia y abre nuevas oportunidades de precios.
-- catalizador: Expansión del mercado CLM
-  descripcion: Incrementa la base de clientes empresariales y los ingresos recurrentes.
+- catalizador: La adopción y monetización de la plataforma IAM, CLM y generación de
+    documentos podría respaldar crecimiento si se materializa; el paquete no aporta
+    métricas de adopción o ingresos por producto.
+  fuente: Resumen financiero, descripción del modelo de negocio; sin período financiero
+    especificado.
+- catalizador: La evolución reportada del FCF ofrece una serie observable para seguimiento,
+    aunque el paquete no desglosa sus impulsores.
+  fuente: Evidencia financiera por campo, fcf_history; StockAnalysis, períodos terminados
+    2023-01-31 a 2026-07-31.
 dominio_esg_supply_chain: {}
 dominio_financial_health: {}
 dominio_growth: {}
 dominio_management: {}
 dominio_riesgos:
-- descripcion: Interest coverage ratio es 0, muy por debajo del umbral de 2.0.
-  riesgo: Cobertura de intereses insuficiente
-- descripcion: Falta de datos históricos de acciones diluidas impide evaluar la dilución
-    YoY.
-  riesgo: Dilución potencial desconocida
+- fuente: Resumen financiero, revenue_history; StockAnalysis, período terminado 2026-07-31.
+  riesgo: La tendencia de ingresos muestra crecimiento en los períodos reportados,
+    pero el paquete no proporciona tamaño de mercado ni penetración para medir el
+    recorrido restante.
+- fuente: Evidencia financiera por campo, fcf y reconciled_observations; StockAnalysis,
+    período terminado 2026-07-31.
+  riesgo: El FCF reportado depende de una sola fuente reconciliada en el paquete y
+    no se aporta una serie de reinversión o retornos sobre capital.
+- fuente: Evidencia financiera por campo, cash_and_investments_history; StockAnalysis,
+    períodos terminados 2023-01-31 a 2026-07-31.
+  riesgo: El efectivo e inversiones reportados disminuyeron frente a los ejercicios
+    fiscales anteriores incluidos en la serie; el paquete no explica las causas.
+- fuente: Resumen financiero y campos disponibles en el paquete.
+  riesgo: La información proporcionada no permite valorar presión competitiva, retención
+    de clientes, remuneración de management ni asignación de capital.
 error_mercado:
-  catalizador_cambio: Lanzamiento de nuevas funcionalidades de IA que aumentan la
-    retención y el ticket medio de los clientes.
-  conclusion_error_valoracion: La valoración actual no refleja plenamente el potencial
-    de crecimiento de ingresos y margen.
-  consenso_actual:
-    as_of_date: '2026-11-22'
-    currency: USD
-    high: 90.0
-    low: 60.0
-    mean: 73.93
-  hipotesis_contraria: El mercado subvalora la capacidad de la plataforma IAM impulsada
-    por IA para capturar cuota de mercado adicional.
-  razonamiento: Los múltiplos implícitos están por debajo de los de pares con crecimiento
-    similar, pese a la alta rentabilidad operativa.
-generated_at: '2026-11-22T08:26:09.295990-03:00'
+  catalizador_cambio: La evidencia disponible no identifica catalizadores fechados;
+    resultados futuros que confirmen o debiliten la progresión de ingresos y FCF permitirían
+    reevaluar la tesis.
+  conclusion_error_valoracion: 'No se puede validar que exista un error de valoración:
+    el consenso es una referencia observada, no una valoración intrínseca.'
+  consenso_actual: La cotización observada fue USD 81.92 al 2026-10-30; el consenso
+    de precio objetivo observado al 2026-12-02 fue USD 73.93, con rango USD 60–90.
+  hipotesis_contraria: El rango de objetivos observados deja abierta una dispersión
+    relevante de valoración; el paquete no aporta estimaciones de crecimiento o márgenes
+    que expliquen esa dispersión.
+  razonamiento: La cotización y el consenso corresponden a fechas distintas. No se
+    proporcionan expectativas de mercado desglosadas ni un método de valoración con
+    inputs fechados.
+generated_at: '2026-12-02T09:14:41.682472-03:00'
 integridad_tesis: {}
 opinion_valoracion: ''
 opp_id: OPP-MB-DOCU
@@ -128,51 +160,63 @@ prompt_inputs:
   sector: Technology
   ticker: DOCU
 ratios_investigados:
-- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
-    a sus inputs de evidencia.
-  metric: revenue_cagr_3y_pct
-  period_end: '2026-07-31'
-  sources:
-  - name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/DOCU/statistics/
-  status: unavailable
-  unit: percent
-  value: null
-- formula: FY 2026 reported growth
+- formula: (revenue_t / revenue_t-3)^(1/3) - 1
   inputs:
-    fcf_growth_FY_2026: 15.03
-  limitations: null
-  metric: fcf_growth_pct
-  period_end: '2026-07-31'
-  sources:
-  - name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/DOCU/statistics/
-  status: reported
-  unit: percent
-  value: 15.03
-- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
-    a sus inputs de evidencia.
-  metric: fcf_conversion_pct
-  period_end: '2026-07-31'
-  sources:
-  - name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/DOCU/statistics/
+    revenue_history: null
+  limitations: El paquete incluye una serie de ingresos, pero trusted_source_urls
+    está vacío. La instrucción exige una URL copiada de ese campo para citar el ratio,
+    por lo que no se puede validar ni reportar el cálculo.
+  metric: revenue_cagr_3y_pct
+  period_end: null
+  sources: []
   status: unavailable
   unit: percent
   value: null
-- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
-    a sus inputs de evidencia.
+- formula: (FCF_t / FCF_t-1) - 1; requiere FCF comparable y positivo en ambos períodos
+  inputs:
+    fcf_history: null
+  limitations: Hay valores de FCF en más de un período, pero trusted_source_urls está
+    vacío; no existe URL permitida para respaldar el ratio.
+  metric: fcf_growth_pct
+  period_end: null
+  sources: []
+  status: unavailable
+  unit: percent
+  value: null
+- formula: FCF / net_income * 100; informar no significativo si net_income <= 0
+  inputs:
+    free_cash_flow: null
+    net_income_ttm: null
+  limitations: Los campos reportan FCF y utilidad neta TTM al 2026-07-31, pero trusted_source_urls
+    está vacío; no se puede citar ni validar el ratio conforme a las reglas.
+  metric: fcf_conversion_pct
+  period_end: null
+  sources: []
+  status: unavailable
+  unit: percent
+  value: null
+- formula: (total_debt - cash_and_equivalents) / EBITDA
+  inputs:
+    cash_and_equivalents: null
+    ebitda: null
+    total_debt: null
+  limitations: Hay datos de deuda, net cash y EBITDA reportados, pero trusted_source_urls
+    está vacío y no hay URL permitida para respaldar el ratio.
   metric: net_debt_ebitda
-  period_end: '2026-07-31'
-  sources:
-  - name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/DOCU/statistics/
+  period_end: null
+  sources: []
   status: unavailable
   unit: x
   value: null
 - formula: (diluted_shares_t / diluted_shares_t-1) - 1
-  inputs: {}
-  limitations: Falta historial de acciones diluidas para calcular la dilución YoY.
+  inputs:
+    diluted_shares: null
+    diluted_shares_history: null
+    shares_outstanding: null
+    shares_outstanding_history: null
+  limitations: El paquete no aporta historia de acciones diluidas ni de acciones en
+    circulación comparable para calcular dilución interanual; además, trusted_source_urls
+    está vacío.
   metric: dilution_yoy_pct
   period_end: null
   sources: []
@@ -210,7 +254,7 @@ ratios_investigados:
   unit: percent
   value: null
 research_input_snapshot:
-  analysis_as_of_date: '2026-11-22'
+  analysis_as_of_date: '2026-12-02'
   business_model: DocuSign, Inc. provides electronic signature solution in the United
     States and internationally. The company offers AI-powered intelligent agreement
     management (IAM) platform to optimize the gain intelligence and automation across
@@ -241,294 +285,300 @@ research_input_snapshot:
   existing_wiki: '## 1. Visión General de la Compañía
 
 
-    DocuSign, Inc. ([[DOCU]]) desarrolla y opera software en la nube para preparar,
-    firmar, gestionar y analizar acuerdos durante su ciclo de vida. Su plataforma
-    combina firma electrónica con funciones de identidad, cumplimiento, analítica
-    y gestión de acuerdos, incluidas las ofertas Intelligent Agreement Management
-    (IAM) y eSignature.
+    DocuSign, Inc. ([[DOCU]]) desarrolla y opera software en la nube para crear, enviar,
+    firmar y gestionar acuerdos digitales. Su oferta incluye eSignature y la iniciativa
+    Intelligent Agreement Management (IAM), orientada a ampliar la gestión del ciclo
+    de vida de los acuerdos.
 
 
-    La compañía opera principalmente bajo un modelo SaaS, con ingresos provenientes
-    de suscripciones y transacciones. Sus clientes incluyen pequeñas y medianas empresas
-    y grandes corporaciones. Los datos facilitados no especifican el desglose geográfico
-    de los ingresos ni la distribución de clientes por región.
+    La compañía comercializa principalmente mediante suscripciones a empresas de distintos
+    tamaños y a agencias del gobierno federal de Estados Unidos. Su cadena de valor
+    comprende el desarrollo y operación de software en la nube, la integración de
+    capacidades de identidad, automatización y analítica, y la distribución de sus
+    productos.
 
 
-    Compañías indicadas como parte del mismo sector en la wiki existente: [[AAPL]],
-    [[ACN]], [[ADBE]], [[ADI]], [[ADP]], [[ALAB]], [[AMAT]], [[AMD]], [[ARM]], [[ASML]],
-    [[AVGO]], [[BB]], [[CLS]], [[CRM]], [[CRWD]], [[CSCO]], [[GRMN]], [[HPQ]] y [[MSFT]].
-    No hay evidencia aportada que permita clasificarlas a todas como competidores
-    directos de DocuSign.
+    La información disponible no precisa la distribución geográfica de los ingresos
+    ni el peso de cada tipo de cliente.
 
 
     ## 2. Modelo de Negocio y Posición Competitiva
 
 
-    **Drivers de ingresos identificados:**
-
-    - Número de clientes y usuarios suscritos.
-
-    - Retención y expansión de cuentas existentes.
-
-    - Adopción de productos de gestión y automatización de acuerdos, como IAM y CLM.
+    ### Fuentes de ingresos y posibles impulsores
 
 
-    La firma electrónica digitaliza procesos contractuales y puede integrarse en flujos
-    de trabajo empresariales existentes. La industria se beneficia de la digitalización
-    de acuerdos y la automatización contractual, aunque la firma electrónica se considera
-    una categoría madura y competida.
+    El modelo depende de ingresos por suscripción vinculados a herramientas de firma
+    y gestión de acuerdos. Los posibles impulsores de crecimiento incluyen:
 
 
-    **Ventajas competitivas potenciales:** la marca, la confianza en la validez del
-    proceso de firma, las integraciones empresariales, los flujos de trabajo establecidos
-    y los requisitos de cumplimiento pueden favorecer la retención y elevar los costos
-    de cambio. La evaluación disponible caracteriza el moat como **estrecho** y la
-    posición competitiva como **líder**, sin aportar datos independientes de cuota
-    de mercado.
+    - Venta adicional de productos a clientes existentes y mayor gasto por cliente.
+
+    - Adopción de IAM y de capacidades de gestión del ciclo de vida de contratos (CLM).
+
+    - Automatización de flujos de trabajo y digitalización de acuerdos.
 
 
-    **Competencia y contexto:** enfrenta presión de precios por suites empresariales
-    y proveedores especializados. [[ADBE]] y [[MSFT]] son compañías relacionadas de
-    software empresarial en la lista sectorial existente, pero los datos facilitados
-    no detallan productos, cuotas ni competencia directa frente a DocuSign.
+    Estos impulsores son oportunidades plausibles, pero la evidencia disponible no
+    cuantifica su contribución a ingresos, retención o expansión de clientes.
+
+
+    ### Posición competitiva y moat
+
+
+    La evaluación suministrada clasifica a DocuSign como líder en firma electrónica,
+    con un moat estrecho. Las fuentes potenciales de ventaja identificadas son la
+    escala de su red de usuarios, la integración en flujos de trabajo, la confianza
+    de marca y los costes de cambio. No se aportan métricas que permitan medir la
+    fortaleza o durabilidad de cada elemento.
+
+
+    La firma electrónica compite con funcionalidades incluidas en suites de productividad
+    y plataformas empresariales, así como con proveedores especializados. Entre compañías
+    relacionadas de software y tecnología figuran [[ADBE]] y [[ACN]]; la información
+    suministrada no detalla la cuota de mercado ni compara directamente sus productos
+    con los de DocuSign.
 
 
     ## 3. Perfil Financiero
 
 
-    | Métrica | Valor informado | Fecha / período | Observaciones |
+    Las métricas siguientes son datos reportados en los inputs de investigación. No
+    se proporcionan período, fecha de mercado ni metodología para todas ellas, por
+    lo que no deben interpretarse como cifras verificadas independientemente.
 
-    |---|---:|---|---|
 
-    | Crecimiento de ingresos | 8,59% | No especificado | No se aporta serie histórica
-    para confirmar tendencia o método de cálculo. |
+    | Métrica | Dato disponible | Contexto y limitación |
 
-    | Margen operativo | 11,96% | No especificado | Valor proporcionado en el análisis
-    financiero. |
+    |---|---:|---|
 
-    | ROIC | 26,08% | No especificado | No se aportan componentes ni período de cálculo.
+    | Crecimiento de ingresos | 8,59 % | Período exacto no indicado |
+
+    | Margen operativo | 11,96 % | Período exacto no indicado |
+
+    | ROIC | 26,08 % | Período exacto no indicado |
+
+    | FCF TTM | USD 1.200 millones | Reportado para TTM terminado el 2026-07-31; la
+    fuente no documenta aquí la composición ni la recurrencia |
+
+    | Conversión de FCF | No disponible | No se proporcionan los datos necesarios
+    para calcularla |
+
+    | PER | 50,55x | Dato suministrado; fecha y metodología no verificadas |
+
+    | EV/EBITDA | 33,53x | Dato suministrado; fecha y metodología no verificadas |
+
+    | FCF yield | 0 % | Dato suministrado, sin contexto suficiente para interpretarlo
     |
 
-    | Margen bruto | 79,6% aprox. | Supuesto del escenario base | Es un supuesto de
-    escenario, no una serie histórica verificada. |
 
-    | Crecimiento de FCF | 28,06% | TTM al 31-07-2026 | Valor reportado; no se aportan
-    aquí cifras absolutas de FCF. Fuente: [Stock Analysis – estadísticas de DOCU](https://stockanalysis.com/stocks/DOCU/statistics/).
-    |
-
-    | Margen operativo por acción | — | — | No se proporciona una serie para evaluar
-    su evolución. |
-
-    | Current ratio | 0,64 | Fecha no especificada | Supera el umbral mínimo de 0,5
-    usado en el análisis. |
-
-    | Interest coverage | 0 | Fecha no especificada | Por debajo del umbral de 2,0
-    usado en el análisis; el cálculo y sus inputs no están documentados en los datos
-    disponibles. |
-
-    | PER | 50,55 | Fecha no especificada | Métrica reportada; faltan precio, período
-    de beneficios y metodología detallada. |
-
-    | EV/EBITDA | 33,53 | Fecha no especificada | Métrica reportada; faltan inputs
-    verificables para reproducirla. |
-
-    | FCF yield | 0 | Fecha no especificada | Valor reportado, pero sin base de cálculo
-    detallada. |
-
-
-    La calidad de tendencia financiera se calificó como **estable**, aunque no se
-    aportó una serie temporal suficiente para verificar la dirección de ingresos,
-    márgenes o retornos. Tampoco se proporcionan cifras de flujo de caja operativo,
-    FCF absoluto, deuda, caja o acciones diluidas históricas. Por ello, no es posible
-    evaluar con rigor la conversión de beneficios a caja, el apalancamiento neto ni
-    la dilución.
+    La información disponible sugiere una generación de FCF significativa en el período
+    indicado, pero no incluye una serie histórica con la que evaluar su estabilidad
+    o conversión. Tampoco aporta datos suficientes sobre deuda, caja, vencimientos
+    u otra información para caracterizar la estructura de capital.
 
 
     ## 4. Management y Gobierno Corporativo
 
 
-    La evaluación disponible califica la calidad del management como **buena**, el
-    alineamiento de insiders como **moderado** y la asignación de capital como **neutral**.
-    También indica que la información aportada no permite juzgar de forma concluyente
-    la ejecución de las oportunidades en IAM y CLM.
+    La evaluación disponible califica la calidad del management como buena, la asignación
+    de capital como neutral y el alineamiento de insiders como débil. Sin embargo,
+    no se incluyen datos específicos sobre compensación, participación accionaria
+    de directivos, recompras, adquisiciones ni decisiones de asignación de capital
+    que permitan validar esas valoraciones.
 
 
-    No se proporcionaron nombres de ejecutivos, remuneración, participación accionaria
-    de insiders, composición del consejo, independencia de sus miembros ni historial
-    de decisiones de capital. Por tanto, esas dimensiones quedan pendientes de verificación
-    y no deben interpretarse como evaluadas.
+    La estrategia de expandir la firma electrónica hacia IAM y CLM es coherente con
+    el objetivo de aumentar el valor ofrecido a los clientes. Su eficacia comercial
+    todavía no está demostrada con evidencia desglosada de ingresos, retención o gasto
+    por cliente.
+
+
+    No se proporciona información sobre la composición, independencia o experiencia
+    del consejo de administración.
 
 
     ## 5. Tesis de Inversión
 
 
-    - DocuSign participa en la digitalización de acuerdos mediante una plataforma
-    en la nube que cubre preparación, firma, gestión y análisis.
+    **Tesis positiva:** DocuSign podría ampliar una posición establecida en firma
+    electrónica hacia una plataforma más amplia de gestión de acuerdos. Si IAM y CLM
+    generan adopción recurrente y elevan el gasto por cliente, podrían compensar la
+    madurez del producto de firma electrónica.
 
-    - Su modelo de suscripción y transacciones puede crecer mediante la incorporación
-    de clientes, la retención y la expansión de cuentas existentes.
 
-    - La marca, las integraciones empresariales, los flujos de trabajo establecidos
-    y los requisitos de cumplimiento pueden favorecer la retención, aunque el moat
-    se califica como estrecho.
+    Elementos que respaldan esta hipótesis:
 
-    - IAM y CLM ofrecen una oportunidad de ampliar la relación con los clientes y
-    aumentar la venta cruzada. La adopción de capacidades de IA también podría respaldar
-    nuevos casos de uso, pero su impacto económico no está demostrado en los datos
-    disponibles.
 
-    - El análisis proporcionado reporta crecimiento de ingresos de 8,59%, margen operativo
-    de 11,96% y ROIC de 26,08%. La ausencia de períodos y series históricas limita
-    la comparabilidad y la confirmación de tendencias.
+    - El producto puede integrarse en procesos empresariales; la familiaridad de los
+    usuarios, las integraciones y los costes de cambio podrían favorecer la continuidad
+    de uso.
 
-    - La investigación clasifica la oportunidad como de **alto potencial**, con una
-    evaluación de calidad de negocio **moderada** y una puntuación general de 68.
-    Estas son conclusiones del análisis aportado, no hechos financieros independientes.
+    - El modelo de suscripción puede sostener ingresos recurrentes.
+
+    - Los datos suministrados reportan un margen operativo de 11,96 %, un ROIC de
+    26,08 % y FCF TTM de USD 1.200 millones para el período terminado el 2026-07-31.
+    No se especifican los períodos de las dos primeras métricas y la cifra de FCF
+    no basta, por sí sola, para confirmar su recurrencia.
+
+    - La automatización de flujos y la venta adicional a clientes existentes ofrecen
+    vías potenciales de crecimiento.
+
+
+    **Estado de la tesis:** activa, pero su validación depende de evidencia comercial
+    específica sobre IAM/CLM y de la continuidad del crecimiento rentable. La clasificación
+    suministrada es **calidad a precio razonable**, con opinión de valoración **justa**
+    e incertidumbre sobre si existe un error de valoración del mercado.
 
 
     ## 6. Riesgos y Contra-Tesis
 
 
-    **Caso bajista:** la firma electrónica podría seguir madurando y sufrir presión
-    de precios, mientras que la expansión hacia IAM, CLM y funciones de IA quizá no
-    compense una desaceleración del producto principal. Además, la cobertura de intereses
-    reportada como cero requiere aclaración y podría señalar un riesgo financiero
-    si el dato y su metodología se confirman.
+    ### Caso bajista
 
 
-    **Riesgos principales:**
-
-    - **Competencia y madurez:** suites empresariales y proveedores especializados
-    pueden limitar el crecimiento o presionar precios.
-
-    - **Ejecución de nuevos productos:** IAM, CLM y las capacidades de IA podrían
-    no traducirse en ingresos recurrentes, adopción o expansión de cuentas.
-
-    - **Cobertura de intereses:** el valor reportado de 0 está por debajo del umbral
-    de 2,0, pero no se aportan sus inputs ni cálculo verificable.
-
-    - **Dilución:** faltan datos históricos de acciones diluidas para medir la variación
-    interanual.
-
-    - **Valoración:** la cotización indicada de 81,92 USD supera el consenso medio
-    de 73,93 USD, lo que puede implicar expectativas optimistas no respaldadas por
-    los datos disponibles.
-
-    - **Calidad de la evidencia financiera:** faltan series verificables de ingresos,
-    FCF, deuda, caja y acciones diluidas; varias métricas no incluyen período o método.
+    El producto de firma electrónica podría madurar o comoditizarse, mientras que
+    suites de productividad, plataformas empresariales y proveedores especializados
+    presionan los precios. En paralelo, IAM/CLM podría no convertirse en una fuente
+    significativa de crecimiento recurrente o de expansión del gasto de clientes.
 
 
-    **Falsadores y señales a vigilar:**
+    ### Riesgos principales
 
-    - La cobertura de intereses continúa en 0, una vez verificados el dato y su cálculo.
 
-    - El margen bruto no mejora; el escenario bajista contempla una compresión por
-    debajo de 77%.
+    | Riesgo | Impacto estimado | Probabilidad estimada |
 
-    - Como señal que debilitaría el escenario bajista, el análisis señala ingresos
-    creciendo de forma sostenida por encima del 5%.
+    |---|---|---|
+
+    | Madurez o comoditización de eSignature, con presión competitiva y sobre precios
+    | Alto | Media |
+
+    | IAM/CLM no convierte interés o adopción inicial en expansión recurrente de ingresos
+    y gasto por cliente | Alto | Media |
+
+    | Competencia de suites de productividad, plataformas empresariales y proveedores
+    especializados | Medio | Alta |
+
+    | Riesgos de seguridad, privacidad de datos y disponibilidad del servicio en la
+    nube | No cuantificado | No cuantificada |
+
+
+    ### Triggers de falsación
+
+
+    La tesis se debilitaría si los resultados futuros muestran que:
+
+
+    - IAM/CLM no aporta crecimiento incremental, mayor gasto por cliente o expansión
+    de clientes.
+
+    - La retención, las renovaciones o la adopción de productos se deterioran.
+
+    - La generación de FCF deja de acompañar el crecimiento o se muestra poco sostenible.
+
+    - La competencia produce presión persistente sobre precios o diferenciación.
+
+
+    No se aporta evidencia verificable de pérdida del moat, destrucción de capital
+    por la dirección o deterioro estructural del negocio, pero tampoco una serie suficiente
+    para descartar esos riesgos.
 
 
     ## 7. Catalizadores y Timeline
 
 
-    | Catalizador | Fecha esperada | Impacto potencial | Estado de evidencia |
-
-    |---|---|---|---|
-
-    | Adopción de capacidades de IA en la plataforma | No especificada | Podría acelerar
-    el crecimiento si se traduce en uso, retención o monetización; el impacto no está
-    cuantificado. | Hipótesis de catalizador. |
-
-    | Mayor penetración internacional | No especificada | Podría ampliar la base de
-    clientes; no se proporcionan objetivos ni datos regionales. | Hipótesis de catalizador.
-    |
-
-    | Expansión de IAM y CLM | No especificada | Podría elevar la venta cruzada y
-    los ingresos recurrentes si la adopción compensa la madurez de eSignature. | Oportunidad
-    identificada; resultados no demostrados. |
-
-    | Mejora de la cobertura de intereses | No especificada | Reduciría una preocupación
-    financiera si se confirma que el indicador actual es cero y mejora de manera sostenida.
-    | Catalizador condicionado a verificar el dato. |
+    Las probabilidades indicadas son estimaciones de los inputs de investigación,
+    no resultados observados. No se especifican fechas exactas para la publicación
+    de resultados o la materialización de los catalizadores.
 
 
-    No se proporcionan fechas corporativas, lanzamientos confirmados ni calendarios
-    de resultados. Por tanto, no es posible asignar un timeline más específico.
+    | Catalizador | Horizonte indicado | Probabilidad | Impacto potencial | Evidencia
+    necesaria |
+
+    |---|---|---:|---|---|
+
+    | Resultados que demuestren aceleración o expansión de clientes atribuible a IAM/CLM,
+    con márgenes y caja sostenibles | Medio plazo | 35 % | Alto | Desglose de ingresos,
+    adopción, gasto por cliente y contribución a retención |
+
+    | Continuidad del crecimiento rentable y de la generación de FCF | Corto plazo
+    | 45 % | Medio | Resultados comparables a lo largo del tiempo y datos sobre conversión
+    y recurrencia de FCF |
+
+
+    Ambos catalizadores figuran como vigentes. Los inputs no reportan avances nuevos
+    que permitan considerar cumplido o descartado ninguno.
 
 
     ## 8. Marco de Valoración
 
 
-    El valor intrínseco no puede determinarse rigurosamente con los datos disponibles:
-    faltan precio y fecha de cotización verificables para un cálculo completo, acciones
-    diluidas, deuda y caja, una serie de FCF y supuestos explícitos de largo plazo.
-    Los múltiplos reportados —PER de 50,55 y EV/EBITDA de 33,53— no incluyen la información
-    necesaria para reproducirlos.
+    La información disponible no permite estimar de forma independiente el valor intrínseco
+    con rigor. Faltan un precio y una capitalización de mercado fechados, una serie
+    de flujos de caja libre y supuestos verificables de crecimiento, márgenes y dilución.
+    Los múltiplos suministrados —PER de 50,55x y EV/EBITDA de 33,53x— no incluyen
+    fecha ni contexto suficiente para establecer su atractivo relativo.
 
 
-    **Consenso y escenarios aportados** —USD, al 21-11-2026; horizonte al 21-11-2027:
+    Como referencia de escenarios, se proporcionó un rango de objetivos de analistas
+    de **USD 60 a USD 90**, con media y mediana de **USD 73,93**, registrado el **2026**;
+    no se especifica una fecha más precisa. Estos valores se utilizan como anclas
+    de escenario, no como valoración independiente:
 
 
-    | Escenario | Precio objetivo | Supuestos principales |
+    | Escenario | Precio objetivo de referencia | Interpretación |
 
     |---|---:|---|
 
-    | Bajista | 60,00 | Crecimiento de ingresos de 3% anual y margen bruto por debajo
-    de 77%. |
+    | Bajista | USD 60 | Límite inferior del rango observado de objetivos |
 
-    | Base | 73,93 | Crecimiento de ingresos cercano al 5% anual y margen bruto alrededor
-    de 79,6%. |
+    | Alcista | USD 90 | Límite superior del rango observado de objetivos |
 
 
-    El rango de consenso informado es de **60 a 90 USD**, con media de **73,93 USD**.
-    La cotización indicada es **81,92 USD**; supera la media del consenso en aproximadamente
-    7,99 USD, o 10,8% respecto a la media. El análisis interpreta esta diferencia
-    como indicio de posible sobrevaloración relativa al consenso, no como una estimación
-    independiente de valor intrínseco. Fuente del consenso: datos de investigación
-    aportados, con fecha 21-11-2026.
-
-
-    **Sensibilidad:** el escenario base depende de que se sostenga un crecimiento
-    cercano al 5% y el margen bruto se mantenga en torno a 79,6%. Un crecimiento próximo
-    al 3% junto con margen inferior al 77% respalda el escenario bajista. No se proporcionó
-    escenario alcista ni una sensibilidad cuantitativa para otras combinaciones de
-    crecimiento y margen.
+    La sensibilidad económica de la tesis depende especialmente de que IAM/CLM aporte
+    crecimiento incremental y de que la generación de caja se mantenga. Sin datos
+    de valoración fechados y supuestos financieros completos, no es posible calcular
+    margen de seguridad ni elaborar una sensibilidad cuantitativa confiable.
 
 
     ## 9. Preguntas Abiertas y Agenda de Investigación
 
 
-    1. ¿Cuál es la definición y el cálculo de la cobertura de intereses reportada
-    como 0? ¿Cuáles son sus inputs y período?
+    1. ¿A qué períodos corresponden exactamente el crecimiento de ingresos del 8,59
+    % y el margen operativo del 11,96 %?
 
-    2. ¿Cuál ha sido la evolución anual de ingresos, margen bruto, margen operativo
-    y FCF, y qué períodos respaldan las métricas reportadas?
+    2. ¿Qué proporción del crecimiento, la retención y la expansión de clientes se
+    atribuye específicamente a IAM y CLM?
 
-    3. ¿Cuáles son el FCF absoluto, la deuda, la caja y las obligaciones financieras
-    relevantes?
+    3. ¿Cómo evolucionan la retención, las renovaciones, la adopción de productos
+    y el gasto por cliente?
 
-    4. ¿Cómo han evolucionado las acciones diluidas y la remuneración en acciones?
-    La información disponible no permite medir dilución interanual.
+    4. ¿El FCF TTM de USD 1.200 millones para el período terminado el 2026-07-31 es
+    recurrente y cómo se convierte respecto de los beneficios operativos?
 
-    5. ¿Qué porcentaje de ingresos, clientes y crecimiento corresponde a eSignature
-    frente a IAM y CLM?
+    5. ¿Cuáles son la caja, la deuda, los vencimientos y las necesidades de inversión
+    de la compañía?
 
-    6. ¿Qué evidencia cuantitativa existe sobre retención neta, expansión de cuentas,
-    adopción de nuevos productos y monetización de IA?
+    6. ¿Qué datos respaldan la evaluación de alineamiento débil de insiders y cuáles
+    son la compensación y propiedad accionaria del management?
 
-    7. ¿Qué proporción de ingresos procede de fuera de Estados Unidos y qué objetivos
-    de expansión internacional existen?
+    7. ¿Cuál es la composición y el nivel de independencia del consejo de administración?
 
-    8. ¿Qué fecha, precio de mercado y período de resultados respaldan las métricas
-    de valoración reportadas?
+    8. ¿Cómo se comparan los productos, precios y resultados de DocuSign frente a
+    suites de productividad, plataformas empresariales y proveedores especializados?
 
-    9. ¿Cuál es la composición del consejo, el historial de asignación de capital
-    y el alineamiento económico de los insiders?
+    9. ¿Qué controles y resultados verificables existen respecto de seguridad, privacidad
+    de datos y disponibilidad del servicio?
 
-    10. ¿Qué empresas de la lista sectorial existente compiten directamente con DocuSign
-    en firma electrónica, CLM o gestión de acuerdos, y con qué evidencia de productos
-    y posición competitiva?
+    10. ¿Cuál era el precio de mercado y la capitalización en la fecha de los múltiplos
+    suministrados, y cómo se calcularon el PER, EV/EBITDA y FCF yield?
+
+    11. ¿Qué período exacto corresponde a la referencia de consenso registrada en
+    2026 y qué supuestos subyacen a sus objetivos?
+
+
+    **Fuentes:** inputs de investigación DDD y AOIF proporcionados para esta entrada.
+    No se incluyeron enlaces externos ni citas documentales adicionales en esos inputs.
 
 
     ---
@@ -545,8 +595,9 @@ research_input_snapshot:
     [[CRWD|CrowdStrike Holdings, Inc.]], [[CSCO|Cisco Systems, Inc.]], [[GRMN|Garmin
     Ltd.]], [[HPQ|HP Inc.]], [[MSFT|Microsoft Corporation]], [[MSI|Motorola Solutions,
     Inc.]], [[NVDA|NVIDIA Corporation]], [[PANW|Palo Alto Networks, Inc.]], [[SNOW|Snowflake
-    Inc.]], [[TSM|Taiwan Semiconductor Manufacturing Company Limited]], [[TWLO|Twilio
-    Inc.]], [[TXN|Texas Instruments Incorporated]], [[VRSN|VeriSign, Inc.]]
+    Inc.]], [[SONY|Sony Group Corporation]], [[SWKS|Skyworks Solutions, Inc.]], [[TSM|Taiwan
+    Semiconductor Manufacturing Company Limited]], [[TWLO|Twilio Inc.]], [[TXN|Texas
+    Instruments Incorporated]], [[VRSN|VeriSign, Inc.]], [[XYZ|Block, Inc.]]
 
     - **Same Industry**: [[ADBE|Adobe Inc.]], [[ADP|Automatic Data Processing, Inc.]],
     [[CRM|Salesforce, Inc.]], [[SNOW|Snowflake Inc.]]'
@@ -779,12 +830,12 @@ research_input_snapshot:
         unit: null
     validated_metric_observations: {}
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    90.0, "low": 60.0, "mean": 73.93, "median": 73.93, "observed_at": "2026-11-22T08:25:58.348820-03:00",
-    "sources": [{"as_of_date": "2026-11-22", "name": "stockanalysis", "observed_at":
-    "2026-11-22T08:25:58.348820-03:00", "observed_date": "2026-11-22", "target_price":
+    90.0, "low": 60.0, "mean": 73.93, "median": 73.93, "observed_at": "2026-12-02T09:12:24.441196-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T09:12:24.441196-03:00", "observed_date": "2026-12-02", "target_price":
     73.93, "url": "https://stockanalysis.com/stocks/docu/forecast/"}, {"as_of_date":
-    "2026-11-22", "name": "yfinance", "observed_at": "2026-11-22T08:25:58.348820-03:00",
-    "observed_date": "2026-11-22", "target_price": 73.93333, "url": "https://finance.yahoo.com/quote/DOCU/"}]},
+    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T09:12:24.441196-03:00",
+    "observed_date": "2026-12-02", "target_price": 73.93333, "url": "https://finance.yahoo.com/quote/DOCU/"}]},
     "current_quote": {"as_of_date": "2026-10-30", "currency": "USD", "price": 81.91999816894531,
     "sources": [{"as_of_date": "2026-10-30", "name": "yfinance", "url": "https://finance.yahoo.com/quote/DOCU/"}]}}'
   sector: Technology
@@ -794,78 +845,92 @@ research_trigger:
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: 3ac06295d0f0aa834ad76a4ad34310bf1942775a992eb88da692b9712a78bd3b
+    sha256: fc89fe277e9fb9bc0eb867ebc06101b06f387ed821678d632e9b1f9525619fc5
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   trigger_type: monthly
-  triggered_at: '2026-11-22T08:26:09.295990-03:00'
+  triggered_at: '2026-12-02T09:14:41.682472-03:00'
 resumen_ejecutivo: ''
 risk_flags:
-- Interest coverage ratio 0 below threshold 2.0
-- Dilution YoY unavailable; cannot assess threshold 10%
-- Share count CAGR unavailable; cannot assess threshold 5%
+- metric: current_ratio
+  observation: El ratio reportado es 0.64 al período terminado 2026-07-31; no está
+    por debajo del umbral configurado.
+  source: StockAnalysis, https://stockanalysis.com/stocks/DOCU/statistics/
+  threshold: below 0.5
+- metric: dilution_yoy_pct
+  observation: 'No evaluable: falta una serie comparable de acciones diluidas o acciones
+    en circulación.'
+  source: No disponible en las fuentes verificables del paquete.
+  threshold: above 10 percent
+- metric: interest_coverage
+  observation: El campo reporta 0 al período terminado 2026-07-31, pero no se suministra
+    interés pagado ni definición que permita validar el cálculo EBIT/intereses.
+  source: StockAnalysis, https://stockanalysis.com/stocks/DOCU/statistics/
+  threshold: below 2.0x
+- metric: negative_fcf_runway_months
+  observation: 'No aplica a los datos incluidos: el FCF reportado es positivo al período
+    terminado 2026-07-31.'
+  source: StockAnalysis, https://stockanalysis.com/stocks/DOCU/statistics/
+  threshold: below 12 months
+- metric: net_debt_ebitda
+  observation: No evaluado como ratio por falta de URL permitida en trusted_source_urls;
+    el campo net_cash reportado es positivo al período terminado 2026-07-31.
+  source: StockAnalysis, https://stockanalysis.com/stocks/DOCU/statistics/
+  threshold: above 4.0x
+- metric: share_count_cagr_3y_pct
+  observation: 'No evaluable: no se proporciona una serie histórica de acciones comparable.'
+  source: No disponible en las fuentes verificables del paquete.
+  threshold: above 5 percent
 scenario_analysis:
-  as_of_date: '2026-11-22'
+  as_of_date: '2026-12-02'
   currency: USD
-  horizon_date: '2027-11-22'
+  horizon_date: '2027-12-02'
   scenarios:
   - falsifiers:
-    - Ingresos crecen >5% anual
-    - Mejora del margen EBIT >15%
+    - Evidencia financiera posterior que muestre deterioro sostenido de ingresos o
+      FCF debilitaría la interpretación de este extremo como peor caso plausible dentro
+      del rango observado.
     id: BEAR
     key_assumptions:
-    - Crecimiento de ingresos < 2% anual
-    - Incremento del gasto en ventas y marketing sin retorno
-    rationale: Supone desaceleración de ingresos y mayor competencia que reduce margen.
+    - La referencia de USD 60 corresponde al extremo bajo del consenso observado al
+      2026-12-02.
+    - El paquete no permite verificar adopción de IAM, retención ni sostenibilidad
+      de márgenes.
+    rationale: Ancla en el extremo bajo del rango de objetivos de analistas observado,
+      no una valoración intrínseca propia. Representa el resultado adverso plausible
+      dentro del rango disponible si la expansión del negocio no logra sostener las
+      tendencias reportadas de ingresos y FCF.
     sources:
-    - as_of_date: '2026-11-22'
+    - as_of_date: '2026-12-02'
       name: stockanalysis
       url: https://stockanalysis.com/stocks/docu/forecast/
-    - as_of_date: '2026-11-22'
-      name: yfinance
-      url: https://finance.yahoo.com/quote/DOCU/
     target_price: 60.0
   - falsifiers:
-    - Caída de ingresos >10% en 12 meses
-    - Margen bruto cae bajo 75%
-    id: BASE
-    key_assumptions:
-    - Ingresos crecen 8% anual
-    - Margen bruto se mantiene ~80%
-    rationale: Refleja el consenso medio de analistas basado en expectativas actuales.
-    sources:
-    - as_of_date: '2026-11-22'
-      name: stockanalysis
-      url: https://stockanalysis.com/stocks/docu/forecast/
-    - as_of_date: '2026-11-22'
-      name: yfinance
-      url: https://finance.yahoo.com/quote/DOCU/
-    target_price: 73.93
-  - falsifiers:
-    - Crecimiento de ingresos <5% anual
-    - EBIT margin se mantiene <12%
+    - Una reversión persistente de ingresos, FCF o margen bruto debilitaría los supuestos
+      operativos de este escenario.
     id: BULL
     key_assumptions:
-    - Crecimiento de ingresos >12% anual
-    - EBIT margin mejora a 20%
-    rationale: Supone adopción acelerada de IA y expansión de CLM que impulsa ingresos
-      y margen.
+    - La referencia de USD 90 corresponde al extremo alto del consenso observado al
+      2026-12-02.
+    - La continuidad del crecimiento y del margen bruto es una condición del escenario,
+      no un resultado garantizado.
+    rationale: Ancla en el extremo alto del rango de objetivos de analistas observado,
+      no una valoración intrínseca propia. Representa el mejor resultado plausible
+      dentro del rango disponible si el crecimiento de ingresos y FCF reportado se
+      sostiene y la plataforma mantiene su margen bruto.
     sources:
-    - as_of_date: '2026-11-22'
+    - as_of_date: '2026-12-02'
       name: stockanalysis
       url: https://stockanalysis.com/stocks/docu/forecast/
-    - as_of_date: '2026-11-22'
-      name: yfinance
-      url: https://finance.yahoo.com/quote/DOCU/
     target_price: 90.0
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 68
+score_general: 68.1
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-11-22T08:25:58.348820-03:00'
+  calculado_at: '2026-12-02T09:12:24.441196-03:00'
   fuentes:
     stockanalysis: 73.93
     yfinance: 73.93333
@@ -873,22 +938,26 @@ target_consensus:
   n_fuentes: 2
   promedio: 73.93
   source_references:
-  - as_of_date: '2026-11-22'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-11-22T08:25:58.348820-03:00'
-    observed_date: '2026-11-22'
+    observed_at: '2026-12-02T09:12:24.441196-03:00'
+    observed_date: '2026-12-02'
     target_price: 73.93
     url: https://stockanalysis.com/stocks/docu/forecast/
-  - as_of_date: '2026-11-22'
+  - as_of_date: '2026-12-02'
     name: yfinance
-    observed_at: '2026-11-22T08:25:58.348820-03:00'
-    observed_date: '2026-11-22'
+    observed_at: '2026-12-02T09:12:24.441196-03:00'
+    observed_date: '2026-12-02'
     target_price: 73.93333
     url: https://finance.yahoo.com/quote/DOCU/
   target_high: 90.0
   target_low: 60.0
-tesis_inversion: DocuSign posee una ventaja competitiva en gestión de acuerdos digitales
-  y está posicionada para beneficiarse de la adopción de IA, aunque su alta volatilidad
-  y cobertura de intereses limitada generan riesgos.
+tesis_inversion: La tesis a investigar es si la plataforma de gestión de acuerdos
+  puede sostener el crecimiento de ingresos y convertirlo en FCF, mientras conserva
+  su margen bruto. La evidencia suministrada muestra crecimiento histórico de ingresos
+  y FCF, pero no permite validar penetración de mercado, retornos sobre capital, reinversión
+  incremental ni la durabilidad de la ventaja competitiva; por ello, los escenarios
+  usan únicamente los extremos observados del consenso como anclas, no como valoración
+  propia.
 ticker: DOCU
 version: '3.0'

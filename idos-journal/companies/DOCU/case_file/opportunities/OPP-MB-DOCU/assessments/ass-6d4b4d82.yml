@@ -1,0 +1,31 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: RESEARCH_REQUIRED'
+- 'Market error: No se puede validar que exista un error de valoración: el consenso
+  es una referencia observada, no una valoración intrínseca.'
+- 'Thesis: La tesis a investigar es si la plataforma de gestión de acuerdos puede
+  sostener el crecimiento de ingresos y convertirlo en FCF, mientras conserva su margen
+  bruto. La evidencia suministrada muestra cr'
+generated_at: '2026-12-02T09:16:01.838456-03:00'
+id: ass-6d4b4d82
+recommendation: REVIEW
+risks:
+- fuente: Resumen financiero, revenue_history; StockAnalysis, período terminado 2026-07-31.
+  riesgo: La tendencia de ingresos muestra crecimiento en los períodos reportados,
+    pero el paquete no proporciona tamaño de mercado ni penetración para medir el
+    recorrido restante.
+- fuente: Evidencia financiera por campo, fcf y reconciled_observations; StockAnalysis,
+    período terminado 2026-07-31.
+  riesgo: El FCF reportado depende de una sola fuente reconciliada en el paquete y
+    no se aporta una serie de reinversión o retornos sobre capital.
+- fuente: Evidencia financiera por campo, cash_and_investments_history; StockAnalysis,
+    períodos terminados 2023-01-31 a 2026-07-31.
+  riesgo: El efectivo e inversiones reportados disminuyeron frente a los ejercicios
+    fiscales anteriores incluidos en la serie; el paquete no explica las causas.
+- fuente: Resumen financiero y campos disponibles en el paquete.
+  riesgo: La información proporcionada no permite valorar presión competitiva, retención
+    de clientes, remuneración de management ni asignación de capital.
+score: 68.1
+status: COMPLETED
+version: '3.0'

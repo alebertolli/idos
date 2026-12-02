@@ -1,219 +1,252 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - La exposición a spreads, utilización y demanda industrial hace que la clasificación
-    principal sea cíclica.
-  - La proximidad entre la cotización disponible y el consenso medio no prueba infravaloración
-    y limita la evidencia de un error de mercado.
-  - La recuperación de márgenes es un catalizador plausible, pero no está confirmada
-    por la evidencia proporcionada.
-  - La integración y diversidad de aplicaciones pueden amortiguar riesgos, pero no
-    eliminan la exposición cíclica ni demuestran poder de fijación de precios.
-  - La valoración se considera provisionalmente justa por insuficiencia de datos para
-    estimar ganancias o flujo de caja normalizados.
+  - La clasificación como compañía cíclica se deriva del modelo de negocio descrito
+    y de la importancia económica de spreads, utilización y materias primas; no se
+    presenta como métrica financiera verificada.
+  - Un FCF TTM positivo junto con un margen operativo reportado de 4,29% no basta
+    para concluir que la generación de caja sea sostenible o que el balance sea sólido.
+  - La cercanía entre la cotización observada de USD 34,33 y el consenso central reportado
+    de USD 34,39 no demuestra infravaloración ni sobrevaloración.
+  - Los riesgos de capacidad, insumos, energía, regulación y seguridad son riesgos
+    sectoriales inferidos, no eventos particulares verificados.
+  - La posibilidad de recuperación de márgenes es condicional y requiere confirmación
+    en resultados primarios futuros.
+  - La observación de fcf reporta 2.049.999.999,9999998 en la unidad de moneda financiera
+    del proveedor, tipo TTM, período terminado el 2026-09-30; fuente seleccionada
+    stockanalysis.com, URL https://stockanalysis.com/stocks/DOW/statistics/.
+  - La observación de operating_margin_pct reporta 4,29 puntos porcentuales con fecha
+    de período 2026-09-30; fuente seleccionada yfinance; el tipo de período figura
+    como PROVIDER_REPORTED_UNSPECIFIED.
+  - La observación de revenue_growth_pct reporta 13,0 puntos porcentuales con fecha
+    de período 2026-09-30; fuente seleccionada yfinance; el tipo de período figura
+    como PROVIDER_REPORTED_UNSPECIFIED.
   preguntas_abiertas:
-  - ¿Cómo evolucionaron por segmento los volúmenes, precios, utilización, márgenes
-    y spreads, y cuáles son las comparaciones de período homogéneo?
-  - ¿Cuál es la deuda bruta y neta, su calendario de vencimientos, costo, liquidez
-    disponible y cobertura de intereses?
-  - ¿Existe un plan de ventas de activos no estratégicos y se materializó alguna reducción
-    de deuda asociada?
-  - ¿Qué evidencia primaria respalda una mejora de demanda, disciplina de capacidad
-    o recuperación de márgenes?
-  - ¿Qué significan exactamente los períodos y definiciones de las métricas de margen
-    operativo y crecimiento de ingresos reportadas por yfinance?
-  - ¿Cuál es la metodología, cobertura de analistas y fecha de publicación de los
-    objetivos incluidos en el consenso observado?
-  - ¿Qué compromisos de capital, costos de transición, pasivos ambientales y concentraciones
-    de proveedores o instalaciones son materiales?
+  - ¿Cuáles son los estados financieros primarios más recientes, comparables y desglosados
+    por segmento, incluyendo período y medidas GAAP?
+  - ¿Cómo evolucionaron volúmenes, precios, spreads, utilización y márgenes durante
+    varios trimestres y en comparación con competidores?
+  - ¿Cuál es la deuda bruta y neta, el calendario de vencimientos, la cobertura de
+    intereses y la liquidez disponible?
+  - ¿Qué parte del FCF reportado es recurrente y cómo se concilia con flujo operativo,
+    capital de trabajo y capex?
+  - ¿Hay ventas de activos anunciadas o completadas, y qué ingresos y reducción de
+    deuda se han verificado?
+  - ¿Qué métricas primarias respaldan la posición competitiva, los costos relativos,
+    el retorno sobre capital y la durabilidad del moat?
+  - ¿Qué inversión, obligaciones y objetivos de descarbonización, seguridad y cumplimiento
+    ambiental son materiales para la compañía?
+  - ¿Qué supuestos y composición de analistas sustentan el rango de objetivos reportado,
+    y corresponden sus fechas de observación a datos vigentes para la decisión?
 catalizadores_previos: &id001
-- descripcion: Recuperación del margen bruto por encima del 12% histórico.
-  generated_at: '2026-10-26T11:42:07.741980-03:00'
+- descripcion: Recuperación sostenida de márgenes por mejora de spreads, utilización
+    y demanda, verificada en resultados y no explicada únicamente por inflación de
+    precios.
+  generated_at: '2026-11-20T13:56:31.214584-03:00'
+  horizonte: medio
+  impacto: alto
+  nivel_confianza: bajo
+  opp_id: OPP-COMPOUNDER-DOW-0001
+  probabilidad_anterior: 40
+- descripcion: Reducción de deuda neta mediante ventas de activos no estratégicos.
+    Es una posibilidad heredada de la tesis anterior; no se aportó evidencia nueva
+    que confirme ventas, ingresos o reducción efectiva de deuda.
+  generated_at: '2026-11-20T13:56:31.214584-03:00'
+  horizonte: medio
+  impacto: medio
+  nivel_confianza: bajo
+  opp_id: OPP-COMPOUNDER-DOW-0001
+  probabilidad_anterior: 25
+- descripcion: Mejora del negocio de packaging asociada a precios de materias primas.
+    La relación económica depende de spreads, traslados de precios y costos de insumos;
+    el aumento de materias primas por sí solo no garantiza beneficio.
+  generated_at: '2026-11-20T13:56:31.214584-03:00'
+  horizonte: medio
+  impacto: medio
+  nivel_confianza: bajo
+  opp_id: OPP-COMPOUNDER-DOW-0001
+  probabilidad_anterior: 30
+- descripcion: ''
+  generated_at: '2026-11-27T00:59:07.478894-03:00'
   horizonte: ''
-  impacto: Positivo
+  impacto: ''
   nivel_confianza: ''
   opp_id: OPP-MB-DOW
   probabilidad_anterior: null
-- descripcion: Reducción de deuda neta mediante venta de activos no estratégicos.
-  generated_at: '2026-10-26T11:42:07.741980-03:00'
+- descripcion: ''
+  generated_at: '2026-11-27T00:59:07.478894-03:00'
   horizonte: ''
-  impacto: Positivo
-  nivel_confianza: ''
-  opp_id: OPP-MB-DOW
-  probabilidad_anterior: null
-- descripcion: Incremento de precios de materias primas que beneficien los ingresos
-    de packaging.
-  generated_at: '2026-10-26T11:42:07.741980-03:00'
-  horizonte: ''
-  impacto: Positivo
+  impacto: ''
   nivel_confianza: ''
   opp_id: OPP-MB-DOW
   probabilidad_anterior: null
 clasificacion_oportunidad:
   categoria: ciclica
-  categorias_descartadas: 'Deep Value: no se aportan múltiplos completos ni una valoración
-    independiente que demuestre descuento frente al valor de activos o ganancias normalizadas.
-    Turnaround: no hay evidencia primaria suficiente sobre un plan concreto ni sobre
-    deterioro y recuperación operativa. Compounder castigado y Quality at Fair Price:
-    el modelo incluye productos y capacidades diferenciadas, pero la evidencia disponible
-    no demuestra un moat de compounder ni calidad de retornos sostenibles. Distressed:
-    no se aportan señales verificables de insolvencia. Special Situation, Hype y Value
-    Trap no describen mejor la oportunidad con la información disponible.'
-  justificacion: Dow es un productor integrado de materiales y químicos cuyos resultados
-    dependen de la utilización de capacidad, los márgenes entre materias primas y
-    productos, la demanda industrial y el equilibrio de oferta y demanda. La evidencia
-    aportada no permite concluir que el precio actual refleje una recuperación estructural
-    ni una infravaloración demostrada; la exposición cíclica es la característica
-    principal para clasificar la oportunidad.
+  categorias_descartadas: 'Deep Value no puede justificarse con los datos disponibles:
+    faltan métricas verificables de valoración y balance suficientes para demostrar
+    activos infravalorados. Turnaround presupone un plan creíble de recuperación que
+    no está documentado aquí. Compounder y compounder_castigado exigirían evidencia
+    de rentabilidad y ventaja competitiva sostenibles durante el ciclo; la evidencia
+    suministrada no la aporta. Distressed no está probado, pues faltan datos completos
+    de liquidez y vencimientos. Special Situation, Quality at Fair Price, Hype y Value
+    Trap tampoco quedan demostradas.'
+  justificacion: Dow transforma materias primas hidrocarbonadas en productos químicos
+    y materiales, y su rentabilidad depende de spreads, utilización de capacidad y
+    demanda industrial. La recuperación de márgenes es una posibilidad, no una característica
+    demostrada como duradera con la evidencia proporcionada. Por ello, la oportunidad
+    se describe mejor como exposición cíclica que como compounder.
 comparativa_catalizadores:
-- delta_pct: null
-  descripcion: Recuperación del margen bruto por encima del 12% histórico.
+- delta_pct: 0
+  descripcion: Recuperación sostenida de márgenes por mejora de spreads, utilización
+    y demanda, verificada en resultados y no explicada únicamente por inflación de
+    precios.
   estado: vigente
-  nota_comparacion: Catalizador previo retenido como hipótesis, no como hecho. No
-    se aporta observación comparable de margen bruto histórico o actual que permita
-    verificar el umbral del 12% o concluir cumplimiento; probabilidad anterior y delta
-    no disponibles.
+  nota_comparacion: No hay evidencia primaria nueva que confirme cumplimiento ni que
+    justifique actualizar la probabilidad; se conserva la estimación anterior, que
+    ya era de baja confianza.
   probabilidad_actual: 40
-  probabilidad_anterior: null
-- delta_pct: null
-  descripcion: Reducción de deuda neta mediante venta de activos no estratégicos.
+  probabilidad_anterior: 40
+- delta_pct: 0
+  descripcion: Reducción de deuda neta mediante ventas de activos no estratégicos.
   estado: vigente
-  nota_comparacion: Catalizador previo retenido, pero no se aportan datos de ventas
-    de activos, deuda neta ni reducción efectiva. Probabilidad anterior y delta no
-    disponibles; no puede clasificarse como cumplido ni desestimado.
+  nota_comparacion: La posibilidad heredada continúa sin confirmación de venta, ingresos
+    o reducción efectiva de deuda; se conserva la probabilidad anterior por falta
+    de evidencia.
   probabilidad_actual: 25
-  probabilidad_anterior: null
-- delta_pct: null
-  descripcion: Incremento de precios de materias primas que beneficien los ingresos
-    de packaging.
+  probabilidad_anterior: 25
+- delta_pct: -5
+  descripcion: Mejora del negocio de packaging asociada a precios de materias primas.
   estado: vigente
-  nota_comparacion: 'Catalizador previo retenido con cautela: un aumento de precios
-    de materias primas no implica por sí mismo beneficio, pues depende de spreads,
-    costos y capacidad de traslado. No hay evidencia de evolución de precios o márgenes
-    para verificarlo.'
-  probabilidad_actual: 30
-  probabilidad_anterior: null
+  nota_comparacion: 'Se reduce modestamente la estimación al enfatizar que la variación
+    de materias primas no garantiza mejora: importan spreads, traslados de precios
+    y costos. No hay datos segmentarios nuevos para confirmar el catalizador.'
+  probabilidad_actual: 25
+  probabilidad_anterior: 30
 dominio_business_quality:
-  analisis: El perfil descrito combina escala, integración y exposición a múltiples
-    aplicaciones industriales y de consumo, lo que puede aportar ventajas operativas
-    y relaciones comerciales. Sin embargo, el carácter de productos químicos y materiales
-    limita la diferenciación en partes del portafolio y deja la rentabilidad expuesta
-    a capacidad, spreads y ciclo. La información aportada no demuestra cuantitativamente
-    poder de fijación de precios, retornos sobre capital persistentes ni durabilidad
-    del moat; no corresponde extrapolar ventajas competitivas a toda la cartera.
-  rating: buena
+  analisis: 'El perfil suministrado describe una compañía integrada de ciencia de
+    materiales con tres segmentos: Packaging & Specialty Plastics, Industrial Intermediates
+    & Infrastructure, y Performance Materials & Coatings. Su escala, cartera y presencia
+    internacional pueden ser ventajas competitivas, pero no se aportan datos comparativos
+    de cuota, costos, retornos sobre capital, retención de clientes o precios que
+    permitan medir su magnitud o durabilidad. La dependencia de materias primas y
+    spreads hace que la resiliencia económica varíe con el ciclo. La caracterización
+    de escala y segmentos procede del contexto de la compañía entregado por el usuario;
+    no se trata aquí como verificación independiente.'
+  rating: regular
 dominio_catalizadores:
 - descripcion: Recuperación sostenida de márgenes por mejora de spreads, utilización
-    y demanda, verificada en resultados y no explicada únicamente por inflación de
+    y demanda, confirmada en resultados y no explicada únicamente por inflación de
     precios.
   horizonte: medio
   impacto: alto
   nivel_confianza: bajo
   probabilidad_pct: 40
-- descripcion: Reducción de deuda neta mediante ventas de activos no estratégicos.
-    Es una posibilidad heredada de la tesis anterior; no se aportó evidencia nueva
-    que confirme ventas, ingresos o reducción efectiva de deuda.
+- descripcion: Reducción de deuda neta mediante ventas de activos no estratégicos;
+    no se aporta evidencia nueva de ventas, ingresos obtenidos o reducción efectiva
+    de deuda.
   horizonte: medio
   impacto: medio
   nivel_confianza: bajo
   probabilidad_pct: 25
-- descripcion: Mejora del negocio de packaging asociada a precios de materias primas.
-    La relación económica depende de spreads, traslados de precios y costos de insumos;
-    el aumento de materias primas por sí solo no garantiza beneficio.
+- descripcion: Mejora de la economía de packaging por spreads más favorables entre
+    precios de producto y costos de materias primas, y no por el mero aumento de estas
+    últimas.
   horizonte: medio
   impacto: medio
   nivel_confianza: bajo
-  probabilidad_pct: 30
+  probabilidad_pct: 25
 dominio_esg_supply_chain:
-  analisis: La fabricación de químicos y plásticos implica exposición potencial a
-    emisiones, energía, seguridad de procesos, residuos, regulación y transición hacia
-    materiales de menor huella. La integración y el acceso a materias primas también
-    exponen a disponibilidad, precio y logística de hidrocarburos. No se aportan datos
-    primarios sobre incidentes, emisiones, concentraciones de proveedores, dependencia
-    geográfica o cumplimiento regulatorio; los riesgos son inherentes al perfil sectorial,
-    no incidentes verificados.
+  analisis: Como inferencia sectorial, la fabricación química implica exposición potencial
+    a energía e hidrocarburos, regulación de emisiones y sustancias, seguridad de
+    procesos, residuos y continuidad de instalaciones. No se aportan incidentes concretos,
+    métricas ESG, auditorías ni datos sobre concentración de proveedores; estos riesgos
+    no se presentan como eventos verificados de Dow. La sensibilidad a insumos y logística
+    puede amplificar la volatilidad de costos y márgenes.
   rating: medio_riesgo
 dominio_financial_health:
-  analisis: La observación disponible registra FCF TTM de aproximadamente USD 2,05
-    mil millones, período terminado el 2026-09-30, según StockAnalysis. Es una cifra
-    reportada y no se documenta que sea ajustada. No se proporcionan observaciones
-    directas utilizables de deuda, caja, vencimientos, intereses, liquidez ni evolución
-    histórica comparable. Por ello no es posible concluir que el balance sea fuerte
-    o débil ni verificar reducción de deuda neta.
+  analisis: 'La evidencia disponible reporta FCF TTM cercano a USD 2.050 millones
+    con período terminado el 2026-09-30, además de margen operativo de 4,29% e incremento
+    de ingresos de 13,0% para el período reportado por el proveedor, cuyo tipo de
+    período no está especificado. Son señales mixtas y parciales: no permiten evaluar
+    por sí solas cobertura de intereses, deuda neta, vencimientos, liquidez, dividendos
+    o conversión de caja a través del ciclo. No se infiere ausencia de deuda ni se
+    califica el FCF como ajustado.'
   rating: adecuada
 dominio_growth:
-  analisis: Las oportunidades pueden depender de demanda en packaging, infraestructura,
-    movilidad y aplicaciones de consumo, además de proyectos de capacidad y mejoras
-    operativas. No se aportan desgloses verificables de volúmenes, precios, pedidos,
-    cartera, inversiones o crecimiento por segmento que permitan cuantificar visibilidad
-    orgánica. La observación de crecimiento de ingresos de yfinance es de período
-    y definición inespecíficos, por lo que no sustenta una conclusión robusta sobre
-    tendencia.
+  analisis: Los mercados finales descritos —envases, infraestructura, movilidad y
+    consumo— ofrecen oportunidades de demanda, pero la información no cuantifica crecimiento
+    estructural, volúmenes, precios, cartera de proyectos ni contribución por segmento.
+    El crecimiento reportado por el proveedor para un período no especificado no permite
+    separar volumen, precio, mezcla o efectos de consolidación, ni proyectar crecimiento
+    futuro.
   rating: moderado
 dominio_management:
-  analisis: No se incluyen datos primarios suficientes sobre decisiones recientes
-    de asignación de capital, remuneración, compras o ventas de activos, cumplimiento
-    de objetivos o retorno de inversiones. La calidad de gestión y la ejecución de
-    una recuperación quedan sin verificar. No se atribuyen resultados ni intenciones
-    a la dirección sin evidencia.
+  analisis: No se proporcionan evidencia primaria sobre asignación de capital, remuneración,
+    recompras, dividendos, adquisiciones, ventas de activos, cumplimiento de objetivos
+    o historial de retornos. Por tanto, no es posible confirmar ni reprobar la calidad
+    de la dirección. La posibilidad heredada de ventas de activos para reducir deuda
+    sigue sin evidencia nueva en el expediente.
   rating: regular
 dominio_riesgos:
 - impacto: alto
-  probabilidad: media
-  riesgo: Persistencia de exceso de oferta o spreads deprimidos en químicos y polímeros,
-    prolongando la debilidad cíclica.
+  probabilidad: alta
+  riesgo: Contracción de spreads y exceso de capacidad en productos químicos, con
+    deterioro de utilización, márgenes y caja.
 - impacto: alto
   probabilidad: media
-  riesgo: Demanda industrial y de packaging más débil de lo esperado, con menor utilización
-    y absorción de costos fijos.
-- impacto: medio
-  probabilidad: media
-  riesgo: Volatilidad de materias primas, energía y costos logísticos que no pueda
-    trasladarse oportunamente a clientes.
+  riesgo: La mejora de ingresos no se traduce en mejora equivalente de márgenes por
+    costos de materias primas, energía o limitada capacidad de trasladar precios.
 - impacto: alto
   probabilidad: media
-  riesgo: Presión regulatoria y transición de largo plazo sobre plásticos, emisiones
-    y procesos intensivos en energía.
+  riesgo: Endeudamiento, vencimientos o compromisos de capital limitan la flexibilidad
+    financiera durante una fase débil del ciclo.
 - impacto: alto
-  probabilidad: baja
-  riesgo: Balance o necesidades de capital más exigentes de lo supuesto; no evaluable
-    con las observaciones disponibles de deuda y liquidez.
+  probabilidad: media
+  riesgo: Regulación ambiental, seguridad de procesos o interrupciones de instalaciones
+    generan costos, sanciones o pérdida de producción.
+- impacto: alto
+  probabilidad: media
+  riesgo: La tesis depende de una recuperación cíclica que podría tardar más de lo
+    esperado o no generar una mejora estructural de retornos.
 error_mercado:
   catalizador_cambio:
-    descripcion: Una recuperación sostenida de márgenes y volúmenes, visible en resultados
-      trimestrales y atribuible a mejores spreads y utilización —no sólo a cambios
-      de precios de materias primas— podría modificar la percepción del mercado. No
-      se aporta evidencia primaria que confirme que esta recuperación ya esté ocurriendo.
+    descripcion: Resultados publicados que muestren una recuperación sostenida de
+      márgenes y generación de caja, acompañada por mejora de spreads y utilización,
+      y no explicada únicamente por inflación de precios. Debe verificarse en reportes
+      corporativos primarios futuros; no se aporta aquí un evento anunciado que lo
+      confirme.
     horizonte: medio
     impacto: alto
     probabilidad_pct: 40
   conclusion_error_valoracion: INCIERTO
-  consenso_actual: La cotización disponible es USD 34,33 al 2026-10-30. El consenso
-    observado al 2026-11-20 tiene objetivo medio y mediano de USD 34,71, con rango
-    de USD 30 a USD 41. La proximidad entre cotización y media sugiere que los analistas,
-    en conjunto, no anticipan una revalorización sustancial desde la referencia de
-    precio disponible. No se aportan múltiplos actuales suficientes para afirmar qué
-    escenario implícito reflejan.
-  hipotesis_contraria: El mercado podría estar ponderando en exceso la debilidad cíclica
-    y subestimando una recuperación de márgenes si mejoran la utilización, la demanda
-    y la disciplina de oferta. También podría estar subestimando la persistencia de
-    exceso de capacidad, costos o demanda débil; con los datos aportados no se puede
-    establecer qué interpretación es más probable. La integración y la amplitud de
-    aplicaciones pueden amortiguar algunos riesgos, pero no eliminan la exposición
-    a ciclos de commodities.
-  razonamiento: La media del consenso está cerca de la cotización observada, pero
-    los precios tienen fechas de observación distintas y el consenso no es una valoración
-    independiente. Faltan series verificables de márgenes, volúmenes, spreads, capacidad,
-    deuda y valoración histórica o normalizada para identificar una discrepancia aprovechable.
-    El pensamiento de segundo nivel exige considerar que una aparente recuperación
-    puede estar anticipada o que una caída cíclica puede resultar más persistente
-    de lo esperado.
-generated_at: '2026-11-20T13:56:31.214584-03:00'
+  consenso_actual: La cotización observada fue USD 34,33 al 2026-10-30; el consenso
+    de precio objetivo reportado al 2026-12-02 es USD 34,39, con rango informado de
+    USD 29 a USD 41. La proximidad entre cotización y media no muestra, por sí sola,
+    una discrepancia clara entre precio y expectativas de analistas. No se proporcionan
+    múltiplos actuales verificables, por lo que no es posible precisar qué escenario
+    implícito reflejan.
+  hipotesis_contraria: 'El mercado podría estar subestimando una recuperación de spreads,
+    utilización y demanda si la mejora operativa resultara sostenida y no meramente
+    asociada a precios de venta. En sentido contrario, también podría estar sobreestimando
+    la duración de una recuperación cíclica: capacidad, competencia, costos de materias
+    primas y traslados de precios pueden impedir que una mejora de ingresos se convierta
+    en márgenes y caja persistentes. La evidencia disponible no permite decidir cuál
+    de esos sesgos domina.'
+  razonamiento: La cotización y el consenso central observados son prácticamente iguales,
+    mientras que el rango de objetivos es amplio. Eso no acredita una oportunidad
+    de valoración por sí mismo. La tesis contraria depende de que la recuperación
+    de márgenes sea más duradera de lo que el mercado descuenta, pero no se proporcionan
+    series financieras, múltiplos comparables ni datos suficientes de deuda y caja
+    para validar esa premisa. En pensamiento de segundo nivel, una recuperación esperada
+    puede ya estar incorporada en expectativas; la diferencia relevante sería su duración
+    y conversión en caja, aún no demostradas.
+generated_at: '2026-12-02T09:16:36.550082-03:00'
 integridad_tesis:
   flags: []
-  reason: La información proporcionada no acredita la vulneración de ninguna de las
-    nueve categorías de integridad. La tesis sigue activa como hipótesis cíclica,
-    pero su validación operativa y financiera es incompleta.
+  reason: No se aportó evidencia suficiente para afirmar que se haya vulnerado una
+    de las nueve condiciones de invalidación. Esto no equivale a verificar que no
+    existan riesgos de fraude, insolvencia, deterioro del moat u otros; la evidencia
+    entregada no permite evaluarlos integralmente.
   thesis_active: true
 opinion_valoracion: justo
 opp_id: OPP-COMPOUNDER-DOW-0001
@@ -252,7 +285,7 @@ prompt_inputs:
   ticker: DOW
 ratios_investigados: []
 research_input_snapshot:
-  analysis_as_of_date: '2026-11-20'
+  analysis_as_of_date: '2026-12-02'
   business_model: Dow Inc., through its subsidiaries, provides various materials science
     solutions for packaging, infrastructure, mobility, and consumer applications in
     the United States, Canada, Europe, the Middle East, Africa, India, the Asia Pacific,
@@ -280,110 +313,376 @@ research_input_snapshot:
   debt_maturity_profile: N/A
   debt_to_equity: 0.0108
   excess_return_roic_wacc: null
-  existing_wiki: "## 1. Visión General de la Compañía  \n**Dow Inc.** es un proveedor\
-    \ global de productos químicos y materiales de alto desempeño que opera en tres\
-    \ segmentos principales: **Packaging & Specialty Plastics**, **Industrial Intermediates\
-    \ & Infrastructure** y **Performance Materials & Coatings**. Su cadena de valor\
-    \ abarca la extracción de materias primas (petróleo y gas natural), producción\
-    \ de olefinas, polimerización, transformación y formulación, y culmina con la\
-    \ distribución a través de redes logísticas y ventas directas a fabricantes y\
-    \ usuarios finales en América del Norte, Europa, Oriente Medio, África, India,\
-    \ Asia‑Pacífico y Latinoamérica【AOIF‑paso1】.  \n\nEl negocio se orienta a industrias\
-    \ de empaques, construcción, movilidad, consumo y agricultura, ofreciendo productos\
-    \ como etileno, propileno y polietileno【AOIF‑paso1】.  \n\n---\n\n## 2. Modelo\
-    \ de Negocio y Posición Competitiva  \n\n| Aspecto | Detalle |\n|---|---|\n| **Drivers\
-    \ de revenue** | Demanda de materiales sostenibles, precios de materias primas,\
-    \ ciclos de inversión en construcción y automotriz. |\n| **Moat** | Ventajas de\
-    \ escala, integración vertical y cartera diversificada que generan barreras de\
-    \ entrada y lealtad de clientes【AOIF‑paso3】. |\n| **Dinámica competitiva** | Industria\
-    \ química con presión de precios de materias primas y regulaciones medioambientales\
-    \ cada vez más estrictas; tendencia a la consolidación e innovación tecnológica【AOIF‑paso3】.\
-    \ |\n| **Posición competitiva** | Líder de mercado en varios sub‑segmentos, con\
-    \ “amplio” moat y posición de liderazgo reconocida【AOIF‑paso3】. |\n\n---\n\n##\
-    \ 3. Perfil Financiero  \n\n### Métricas clave (2026‑09‑30)  \n\n| Métrica | Valor\
-    \ | Comentario |\n|---|---|---|\n| **Crecimiento de ingresos (3‑a)** | *No disponible*\
-    \ (falta de dato histórico)【DDD‑ratios_investigados】 | |\n| **Margen operativo**\
-    \ | 4.29 %【AOIF‑paso2】 | Estable pero bajo presión. |\n| **ROIC** | 5.65 %【AOIF‑paso2】\
-    \ | Moderado. |\n| **Conversión de FCF** | 0.58 (58 %)【AOIF‑paso2】 | Indica generación\
-    \ de efectivo razonable pese a pérdidas netas. |\n| **Cobertura de intereses**\
-    \ | 0 x (insuficiente)【DDD‑dominio_riesgos】 | Muy por debajo del umbral de 2.0 x\
-    \ (alto riesgo). |\n| **Deuda neta / EBITDA** | 3.2 x (cerca del límite de 4.0 x)【DDD‑dominio_riesgos】\
-    \ | Riesgo moderado. |\n| **Free‑cash‑flow yield** | 3.2 %【AOIF‑paso6】 | Adecuado\
-    \ según criterio interno. |\n| **PER** | 12【AOIF‑paso6】 | Valoración relativa.\
-    \ |\n| **Valor intrínseco estimado** | US $38【AOIF‑paso6】 | Basado en EV/EBITDA\
-    \ y PER. |\n| **Precio consenso (USD)** | Low 30.0 – Mean 34.76 – High 41.0【DDD‑consenso_actual】\
-    \ | Fuente: *stockanalysis* y *yfinance* (26‑Oct‑2026). |\n\n### Estructura de\
-    \ capital (2026)  \n\n| Ítem | Valor | Comentario |\n|---|---|---|\n| **Cobertura\
-    \ de intereses** | 0 x | Riesgo alto. |\n| **Net Debt / EBITDA** | 3.2 x | Moderado,\
-    \ cercano al límite de 4.0 x. |\n| **Current Ratio** | > 1 (por encima del umbral)【DDD‑risk_flags】\
-    \ | Señal de liquidez aceptable. |\n\n---\n\n## 4. Management y Gobierno Corporativo\
-    \  \n\n| Elemento | Evaluación |\n|---|---|\n| **Alineamiento de insiders** |\
-    \ Moderado【AOIF‑paso4】. |\n| **Asignación de capital** | Se percibe como creadora\
-    \ de valor【AOIF‑paso4】. |\n| **Calidad del liderazgo** | Buena【AOIF‑paso4】. |\n\
-    | **Composición del board** | No se dispone de detalle, pero la política de gobierno\
-    \ sigue los estándares de la industria química. |\n\n---\n\n## 5. Tesis de Inversión\
-    \  \n\n- **Clasificación:** *Multibagger* (potencial de alta revalorización)【DDD‑clasificacion_oportunidad】.\
-    \  \n- **Justificación:**  \n  1. **Recuperación del margen bruto** por encima\
-    \ del 12 % histórico (catalizador positivo)【DDD‑dominio_catalizadores】.  \n  2.\
-    \ **Reducción de deuda neta** mediante venta de activos no estratégicos, mejorando\
-    \ la estructura de capital【DDD‑dominio_catalizadores】.  \n  3. **Incremento de\
-    \ precios de materias primas** que favorecen los ingresos de packaging【DDD‑dominio_catalizadores】.\
-    \  \n  4. **Valor intrínseco estimado de US $38** supera el precio medio del consenso\
-    \ (US $34.76), indicando posible subvaloración si se revierten pérdidas netas\
-    \ y se mejora la cobertura de intereses【AOIF‑paso6】【DDD‑error_mercado】.  \n- **Hipótesis\
-    \ clave:** Mejora sostenida del margen bruto y generación de FCF positivo elevarán\
-    \ el precio por encima del rango alto del consenso【DDD‑error_mercado】.  \n\n---\n\
-    \n## 6. Riesgos y Contra‑Tesis  \n\n| Riesgo | Impacto | Triggers de falsación\
-    \ |\n|---|---|---|\n| **Cobertura de intereses insuficiente** (0 x < 2.0) | Alto【DDD‑dominio_riesgos】\
-    \ | Cobertura de intereses cae < 1 x. |\n| **Flujo de caja libre negativo** en\
-    \ FY 2024‑2025 | Alto【DDD‑dominio_riesgos】 | FCF sigue negativo o se vuelve más\
-    \ negativo. |\n| **Deuda neta elevada** (3.2 x, riesgo de subir > 5 x) | Moderado【DDD‑dominio_riesgos】\
-    \ | Deuda neta > 5 x EBITDA. |\n| **Márgenes brutos bajos** (< 10 % por 12 meses\
-    \ consecutivos) | Alto (falsador)【DDD‑falsadores】 | Margen bruto se mantiene < 10 %\
-    \ durante un año. |\n| **Volatilidad de precios de materias primas** (petróleo,\
-    \ gas) | Alto (macro)【AOIF‑paso5】 | Aumento sostenido de precios que erosione\
-    \ márgenes. |\n| **Regulaciones medioambientales más estrictas** | Alto (regulatorio)【AOIF‑paso5】\
-    \ | Nuevas normas que requieran inversiones de capital significativas. |\n\n**Contra‑tesis:**\
-    \ El precio actual (~US $32.60) ya refleja gran parte de estos riesgos; la recuperación\
-    \ de márgenes y la reducción de deuda podrían estar sobrevaloradas, limitando\
-    \ el upside.  \n\n---\n\n## 7. Catalizadores y Timeline  \n\n| Catalizador | Fecha\
-    \ esperada | Impacto | Fuente |\n|---|---|---|---|\n| **Recuperación del margen\
-    \ bruto > 12 %** | H1 2027 | Positivo (mejora de rentabilidad) | 【DDD‑dominio_catalizadores】\
-    \ |\n| **Venta de activos no estratégicos y reducción de deuda neta** | H2 2027\
-    \ | Positivo (mejora de balance) | 【DDD‑dominio_catalizadores】 |\n| **Incremento\
-    \ de precios de materias primas que beneficien ingresos de packaging** | 2027‑2028\
-    \ | Positivo (top‑line) | 【DDD‑dominio_catalizadores】 |\n| **Publicación de resultados\
-    \ FY 2027 con FCF positivo** | Q1 2028 | Positivo (confirma turnaround) | — |\n\
-    | **Implementación de iniciativas de eficiencia operativa** | 2027‑2029 | Positivo\
-    \ (reducción de costos) | — |\n\n---\n\n## 8. Marco de Valoración  \n\n1. **Método\
-    \ principal:** múltiplos de **EV/EBITDA** y **PER**.  \n   - EV/EBITDA implícito\
-    \ en el precio objetivo *BULL* (US $41) ≈ 8.45× (valor dado en AOIF‑paso6).  \n\
-    \   - PER implícito ≈ 12× (valor dado en AOIF‑paso6).  \n\n2. **Supuestos clave**\
-    \  \n   - Margen bruto ≥ 13 % (escenario BULL).  \n   - Cobertura de intereses\
-    \ mejora a 1 x (escenario BASE).  \n   - Net Debt/EBITDA ≤ 3 x (escenario BULL).\
-    \  \n\n3. **Análisis de sensibilidad**  \n\n| Variable | Valor BULL | Valor BASE\
-    \ | Valor BEAR |\n|---|---|---|---|\n| **Margen bruto** | 13 %+ | ≈ 11 % | < 10 %\
-    \ |\n| **Cobertura de intereses** | 1 x | 0 x (mejora) | < 1 x |\n| **Net Debt/EBITDA**\
-    \ | < 3 x | 3.2 x | > 5 x |\n| **Precio objetivo (USD)** | 41.0 | 34.76 | 30.0\
-    \ |\n\n4. **Valor intrínseco** estimado en **US $38** (media ponderada de los\
-    \ múltiplos y PER)【AOIF‑paso6】, lo que sitúa al precio actual (~US $32.60) por\
-    \ debajo de su valor razonable bajo supuestos de mejora operativa.\n\n---\n\n\
-    ## 9. Preguntas Abiertas y Agenda de Investigación  \n\n| Área | Pregunta | Necesidad\
-    \ de investigación |\n|---|---|---|\n| **Márgenes** | ¿Podrá Dow sostener un margen\
-    \ bruto > 12 % durante al menos 12 meses? | Seguimiento de reportes trimestrales\
-    \ y precios de materias primas. |\n| **Deuda** | ¿Cuál es el calendario y la magnitud\
-    \ de la venta de activos no estratégicos? | Detalle de planes de desinversión\
-    \ y uso de los recursos. |\n| **Cobertura de intereses** | ¿Qué acciones específicas\
-    \ tomará la compañía para elevar la cobertura a ≥ 1 x? | Análisis de refinanciamiento\
-    \ y reducción de gastos financieros. |\n| **Flujo de caja libre** | ¿Cuándo se\
-    \ espera que el FCF vuelva a ser positivo y sostenible? | Proyecciones de cash‑flow\
-    \ en modelos internos. |\n| **Regulación** | ¿Qué impactos cuantitativos tendrán\
-    \ las nuevas regulaciones medioambientales en CAPEX y OPEX? | Evaluación de normativa\
-    \ pendiente en EE. UU. y UE. |\n| **Insiders** | ¿Cuál es el nivel exacto de insider\
-    \ ownership y su evolución reciente? | Revisión de filings de 13‑D/G. |\n| **Competencia**\
-    \ | ¿Cómo se comparan los múltiplos de Dow con sus pares (p.ej., [[DuPont]], [[BASF]])\
-    \ en el mismo periodo? | Benchmarking sectorial. |\n\n*Esta agenda debe revisarse\
-    \ trimestralmente a medida que se publiquen nuevos resultados y datos de mercado.*"
+  existing_wiki: '## 1. Visión General de la Compañía
+
+
+    **Dow Inc. (DOW)** es una compañía global de ciencia de materiales que desarrolla,
+    fabrica y comercializa productos químicos y materiales para clientes industriales
+    y comerciales. Su negocio transforma hidrocarburos y otras materias primas en
+    productos intermedios y materiales utilizados, entre otros ámbitos, en envases,
+    bienes de consumo y construcción e infraestructura. [Investigación de negocio,
+    contexto AOIF; sin fecha ni fuente primaria especificadas]
+
+
+    La cadena de valor descrita comprende el abastecimiento de materias primas, su
+    transformación en productos químicos básicos y derivados, y la venta a fabricantes
+    y otros clientes. Entre los productos indicados están polietileno, etileno, propileno,
+    aromáticos, elastómeros y copolímeros, además de poliuretanos, óxido de propileno,
+    propilenglicol y polioles de poliéter. [AOIF; sin fecha ni fuente primaria especificadas]
+
+
+    Dow opera en una industria global, intensiva en capital y energía, cuyos resultados
+    pueden variar con la demanda industrial y los precios de materias primas, energía
+    y productos. El paquete de investigación caracteriza a la compañía como líder
+    competitivo, pero califica su ventaja competitiva como estrecha; esas valoraciones
+    no vienen acompañadas de comparables ni de fuentes verificables en el material
+    disponible. [AOIF; sin fecha ni fuente primaria especificadas]
+
+
+    Entre las compañías relacionadas de la wiki están [[DD]], [[IFF]] y [[ECL]]. Su
+    inclusión indica relación sectorial o temática, no que sean comparables directos
+    en todos los segmentos.
+
+
+    ## 2. Modelo de Negocio y Posición Competitiva
+
+
+    ### Drivers de ingresos y rentabilidad
+
+
+    Los ingresos dependen de la demanda de materiales químicos por parte de fabricantes
+    de envases, embalajes y bienes de consumo, así como de empresas de construcción
+    e infraestructura. La rentabilidad también está expuesta a los precios de materias
+    primas y energía, los diferenciales entre insumos y productos, y la utilización
+    de capacidad. [AOIF; sin fecha ni fuente primaria especificadas]
+
+
+    La investigación describe como posibles fuentes de ventaja la escala, la integración
+    industrial, la experiencia técnica, la amplitud de la cartera y las relaciones
+    de largo plazo con clientes. Las mismas fuentes califican el moat como **estrecho**:
+    no aportan datos cuantitativos que permitan confirmar la magnitud o durabilidad
+    de esas ventajas. [AOIF; sin fecha ni fuente primaria especificadas]
+
+
+    ### Dinámica competitiva
+
+
+    La industria se describe como global, cíclica e intensiva en capital y energía.
+    La combinación de ciclos de demanda y variaciones en precios de insumos puede
+    presionar los márgenes incluso en empresas con escala e integración. El paquete
+    califica la posición de Dow como “líder”, pero no incluye cuota de mercado, comparaciones
+    por producto ni evidencia independiente para verificar esa clasificación. [AOIF;
+    sin fecha ni fuente primaria especificadas]
+
+
+    ## 3. Perfil Financiero
+
+
+    Las cifras siguientes proceden de los paquetes de investigación. Cuando estos
+    no especifican período, definición o fuente primaria, se presentan como **datos
+    reportados por el paquete**, no como métricas verificadas de forma independiente.
+
+
+    | Métrica | Dato reportado | Período / limitación |
+
+    |---|---:|---|
+
+    | Crecimiento de ingresos | 4,15% | Período y metodología no especificados en
+    AOIF |
+
+    | Margen operativo | 4,29% | Período y metodología no especificados en AOIF |
+
+    | ROIC | 5,65% | Período y metodología no especificados en AOIF |
+
+    | EV/EBITDA | 8,72x | Fecha y componentes de cálculo no especificados en AOIF
+    |
+
+    | PER | 0 | Cifra facilitada; no debe interpretarse como un múltiplo válido sin
+    aclarar el denominador |
+
+    | FCF yield | 0 | Cifra facilitada; base de cálculo no especificada |
+
+    | FCF FY 2024 y FY 2025 | Negativo en ambos ejercicios | Reportado en el contexto
+    de investigación; sin enlaces a estados financieros |
+
+    | FCF TTM | Positivo | Referido al 30-09-2026; no se aportan períodos posteriores
+    |
+
+    | Net income TTM | Negativo | Referido en el paquete; sin importe ni fuente primaria
+    |
+
+    | Deuda total / posición de caja | Deuda total reportada y net cash negativo |
+    Al 30-09-2026; importes no incluidos |
+
+    | Current ratio | 1,76 | Al 30-09-2026; atribuido por el paquete a Stockanalysis.com
+    |
+
+    | Interest coverage | 0 | Al 30-09-2026; atribuido por el paquete a Stockanalysis.com;
+    dato y definición pendientes de validación |
+
+
+    El material caracteriza la tendencia financiera como **deteriorándose**, pero
+    no aporta fechas ni series comparables para las métricas de ingresos, margen operativo
+    y ROIC. La conversión de FCF tampoco puede evaluarse de forma fiable: se indica
+    que el FCF anual fue negativo en FY 2024 y FY 2025 y que el FCF TTM era positivo
+    al 30-09-2026, pero faltan detalles comparables sobre flujo de caja operativo,
+    inversiones y períodos posteriores. [AOIF y contexto de investigación DDD; datos
+    y períodos según se indica]
+
+
+    El paquete marca como asuntos de riesgo la volatilidad de resultados y caja, y
+    el apalancamiento y la cobertura. El current ratio de 1,76 no cruza el umbral
+    de alerta definido en ese paquete (<0,5). En cambio, la cifra de cobertura de
+    intereses de 0 requiere validación antes de extraer conclusiones. La razón deuda
+    neta/EBITDA no se valida en el material recibido.
+
+
+    ## 4. Management y Gobierno Corporativo
+
+
+    La evaluación aportada califica la calidad del management como **regular**, la
+    asignación de capital como **neutral** y el alineamiento de insiders como **moderado**.
+    El propio análisis advierte que la información disponible no permite evaluar en
+    detalle el historial de ejecución, la compensación ni la propiedad accionaria.
+    [AOIF; sin fecha ni fuentes primarias especificadas]
+
+
+    No se proporcionan nombres de directivos o consejeros, composición del board,
+    participación accionaria de insiders, estructura de incentivos ni datos de votación.
+    Por tanto, no es posible evaluar de forma fundamentada la independencia del consejo,
+    la alineación de la remuneración con el rendimiento a largo plazo o la disciplina
+    de asignación de capital.
+
+
+    **Evaluación provisional:** evidencia insuficiente para establecer una conclusión
+    firme sobre gobierno corporativo.
+
+
+    ## 5. Tesis de Inversión
+
+
+    ### Caso alcista a investigar
+
+
+    - **Recuperación cíclica:** Dow podría beneficiarse de una mejora sostenida de
+    la demanda industrial y de mejores diferenciales entre materias primas y productos.
+    El paquete describe una cartera diversificada y una cadena industrial integrada,
+    pero no cuantifica la contribución de cada segmento. [AOIF]
+
+    - **Mejora de caja:** el FCF TTM reportado era positivo al 30-09-2026, tras FCF
+    negativos en FY 2024 y FY 2025. Si la mejora se mantiene en períodos posteriores
+    y viene acompañada de una recuperación del resultado neto, apoyaría la hipótesis
+    de recuperación. La evidencia actual no confirma su sostenibilidad. [Contexto
+    de investigación DDD; fecha de referencia: 30-09-2026]
+
+    - **Escala e integración:** escala, integración y experiencia técnica podrían
+    ayudar a competir en una industria de procesos intensivos en capital. El paquete
+    las presenta como fuentes potenciales de ventaja, pero no aporta mediciones comparativas
+    de costos, retornos o cuota de mercado. [AOIF]
+
+
+    ### Lectura del precio y los escenarios
+
+
+    El precio observado reportado fue **USD 34,33 al 30-10-2026**. El consenso de
+    precio objetivo reportado al **27-11-2026** fue **USD 34,39**, cerca del precio
+    citado. Por ello, el paquete no valida una brecha clara entre precio y consenso
+    ni un error de valoración. [Contexto de investigación DDD; fuentes originales
+    no incluidas]
+
+
+    La tesis no debe considerarse confirmada por la sola presencia de un FCF TTM positivo.
+    Requiere evidencia posterior sobre rentabilidad, caja y balances.
+
+
+    ## 6. Riesgos y Contra-Tesis
+
+
+    ### Caso bajista
+
+
+    La recuperación de caja podría ser transitoria y coexistir con rentabilidad débil.
+    El paquete reporta FCF negativo en FY 2024 y FY 2025 y net income TTM negativo,
+    mientras que no aporta series posteriores para confirmar una mejora sostenida.
+    La hipótesis contraria es que la debilidad operativa persista y que el FCF vuelva
+    a deteriorarse. [Contexto de investigación DDD]
+
+
+    ### Riesgos principales
+
+
+    | Riesgo | Descripción y estado de evidencia |
+
+    |---|---|
+
+    | Ciclo industrial y demanda | Una recesión industrial o una caída de la demanda
+    en embalaje, construcción, movilidad o bienes de consumo podría afectar volúmenes
+    y utilización de capacidad. Clasificado en AOIF como impacto alto y probabilidad
+    media. |
+
+    | Materias primas, energía y márgenes | La volatilidad de insumos y energía, y
+    los cambios en diferenciales entre insumos y productos, pueden comprimir márgenes.
+    Clasificado en AOIF como impacto alto y probabilidad alta. |
+
+    | Volatilidad de resultados y caja | FCF negativo en FY 2024 y FY 2025, junto
+    con net income TTM negativo, hace incierta la sostenibilidad de la mejora reciente
+    de FCF. |
+
+    | Deuda y cobertura | Se reportan deuda total y net cash negativo al 30-09-2026.
+    Faltan importes y no se valida deuda neta/EBITDA; la cobertura de intereses reportada
+    como 0 requiere revisión. |
+
+    | Intensidad de capital | La industria requiere capital y energía; el material
+    no cuantifica necesidades de inversión ni retornos por segmento. |
+
+
+    ### Triggers de falsación
+
+
+    - El FCF deja de ser positivo en períodos posteriores, debilitando la hipótesis
+    de recuperación reciente.
+
+    - Persisten las pérdidas netas y no aparece evidencia fechada de mejora de rentabilidad.
+
+    - Los márgenes o la utilización de capacidad se deterioran de forma persistente
+    ante cambios en demanda o diferenciales de precios.
+
+
+    ## 7. Catalizadores y Timeline
+
+
+    | Catalizador / hito | Fecha esperada | Impacto potencial | Evidencia y condición
+    |
+
+    |---|---|---|---|
+
+    | Próximos resultados financieros disponibles | No especificada en los inputs
+    | Alto para validar la tesis | Confirmar si el FCF positivo TTM al 30-09-2026
+    continúa y si mejora el resultado neto. |
+
+    | Evolución de márgenes por segmento y utilización de capacidad | Seguimiento
+    continuo; fechas no especificadas | Alto | El paquete recomienda seguir márgenes
+    por segmento, utilización de capacidad y diferenciales entre materias primas y
+    productos. No aporta objetivos ni calendario. [AOIF] |
+
+    | Actualización de la situación de deuda y cobertura | Fecha no especificada |
+    Potencialmente alto | Verificar importes, vencimientos, deuda neta/EBITDA y la
+    cifra de cobertura de intereses reportada como 0. |
+
+    | Revisión de anclas de analistas | Referencia observada al 27-11-2026 | Informativo,
+    no catalizador operativo | Rango de objetivos citado entre USD 29 y USD 41; son
+    extremos observados de analistas, no valoraciones intrínsecas. [Contexto de investigación
+    DDD] |
+
+
+    No se facilitaron fechas de resultados futuros, guías de la empresa, objetivos
+    por segmento ni eventos corporativos específicos. Por ello, el calendario de catalizadores
+    es condicional y no constituye un cronograma confirmado.
+
+
+    ## 8. Marco de Valoración
+
+
+    El valor intrínseco **no es estimable con rigor** a partir de la información recibida.
+    Los datos de valoración comunicados —EV/EBITDA de 8,72x, PER 0 y FCF yield 0—
+    carecen de fechas, definiciones y detalles de cálculo suficientes. En particular,
+    un PER de 0 no debe leerse como evidencia de una valoración baja sin conocer el
+    beneficio utilizado y su signo.
+
+
+    ### Metodología apropiada para una investigación posterior
+
+
+    1. **Valoración de ciclo normalizado:** estimar ingresos, márgenes y beneficios
+    a través de un ciclo completo, evitando extrapolar un único período débil o favorable.
+
+    2. **DCF con escenarios:** modelar flujos de caja con supuestos explícitos sobre
+    demanda, precios de materias primas, márgenes, inversiones y capital de trabajo.
+    La serie de FCF disponible no basta para construirlo de forma fiable.
+
+    3. **EV/EBITDA comparable:** contrastar un EBITDA normalizado con múltiplos de
+    compañías y negocios comparables, después de validar los segmentos y las definiciones
+    contables. No se aportan comparables en los inputs.
+
+
+    ### Escenarios observados
+
+
+    El análisis fechado al **27-11-2026** presenta estos objetivos para un horizonte
+    al **27-11-2027**:
+
+
+    | Escenario | Precio objetivo | Interpretación del paquete |
+
+    |---|---:|---|
+
+    | Bajista | USD 29 | Ancla en el extremo bajo del rango observado de objetivos
+    de analistas |
+
+    | Alcista | USD 41 | Ancla en el extremo alto del rango observado de objetivos
+    de analistas |
+
+
+    Estos valores son **referencias de escenarios**, no estimaciones de valor intrínseco.
+    El paquete no proporciona supuestos financieros detallados que expliquen su derivación.
+    El consenso citado de USD 34,39 al 27-11-2026 es cercano al precio observado de
+    USD 34,33 al 30-10-2026; la comparación usa fechas distintas y no demuestra por
+    sí sola una discrepancia de valoración.
+
+
+    ## 9. Preguntas Abiertas y Agenda de Investigación
+
+
+    1. ¿Cuál es la evolución comparable de ingresos, margen operativo, ROIC y FCF
+    por segmento, con fechas y fuentes primarias?
+
+    2. ¿El FCF TTM positivo al 30-09-2026 se mantuvo en períodos posteriores? ¿Qué
+    contribución tuvieron el flujo operativo, el capital de trabajo y las inversiones?
+
+    3. ¿Cuándo se alcanzó el punto de partida de las métricas reportadas de crecimiento
+    de ingresos, margen operativo y ROIC? ¿Con qué definiciones se calcularon?
+
+    4. ¿Qué importes, vencimientos y costos componen la deuda total y la posición
+    de net cash negativo? ¿Cuál es la deuda neta/EBITDA con definiciones validadas?
+
+    5. ¿Por qué la cobertura de intereses aparece como 0 al 30-09-2026? ¿Es un dato
+    real, un resultado de la fórmula o una limitación de la fuente?
+
+    6. ¿Qué retornos sobre capital, reinversión y crecimiento puede demostrar cada
+    segmento con datos comparables?
+
+    7. ¿Qué evidencia cuantifica la escala, integración, costos, cuota de mercado
+    y durabilidad del moat frente a competidores?
+
+    8. ¿Cuál es el historial de ejecución del management, la estructura de incentivos,
+    la propiedad de insiders y la composición del board?
+
+    9. ¿Qué supuestos financieros sostienen los objetivos de analistas de USD 29 y
+    USD 41? ¿Cómo se comparan con un valor intrínseco basado en flujos normalizados?
+
+    10. ¿Qué información permitiría verificar el tamaño y la penetración de los mercados
+    servidos y la exposición de cada segmento a envases, construcción, movilidad y
+    bienes de consumo?
+
+
+    **Estado de la evidencia:** los contextos recibidos no incluyen enlaces HTTPS
+    a fuentes primarias ni referencias bibliográficas completas. Las cifras y caracterizaciones
+    de esta entrada deben tratarse como datos de investigación pendientes de verificación,
+    salvo que se indique expresamente su fecha de observación.
+
+
+    ---
+
+
+    ## Related Companies
+
+
+    - **Same Sector**: [[AEM|Agnico Eagle Mines Limited]], [[B|Barrick Mining Corporation]],
+    [[BHP|BHP Group Limited]], [[CDE|Coeur Mining, Inc.]], [[CX|CEMEX, S.A.B. de C.V.]],
+    [[DD|DuPont de Nemours, Inc.]], [[ECL|Ecolab Inc.]], [[FCX|Freeport-McMoRan Inc.]],
+    [[GGB|Gerdau S.A.]], [[HL|Hecla Mining Company]], [[IFF|International Flavors
+    & Fragrances Inc.]], [[NEM|Newmont Corporation]], [[NUE|Nucor Corporation]], [[SCCO|Southern
+    Copper Corporation]], [[TX|Ternium S.A.]]'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": "USD", "field_sources":
     {"analyst_consensus": ["stockanalysis.com"], "asset_type": ["yfinance"], "avg_dollar_volume_usd":
@@ -435,13 +734,13 @@ research_input_snapshot:
     "unit": "provider_financial_currency"}}, "unit": "provider_financial_currency",
     "values": {"stockanalysis.com": 2049999999.9999998}}, "operating_margin_pct":
     {"currency": null, "non_comparable_reason": null, "non_comparable_values": {},
-    "observed_at": "2026-11-01T10:17:28.550339+00:00", "period_end_date": "2026-09-30",
+    "observed_at": "2026-12-01T20:45:09.647061+00:00", "period_end_date": "2026-09-30",
     "period_status": "PERIOD_UNSPECIFIED", "period_type": "PROVIDER_REPORTED_UNSPECIFIED",
     "provider_period_end_timestamp": 1790726400, "selected_source": "yfinance", "source_metadata":
     {"yfinance": {"currency": null, "period_end_date": "2026-09-30", "period_type":
     "PROVIDER_REPORTED_UNSPECIFIED", "unit": "percentage_points"}}, "unit": "percentage_points",
-    "values": {"yfinance": 6.781}}, "revenue_growth_pct": {"currency": null, "non_comparable_reason":
-    null, "non_comparable_values": {}, "observed_at": "2026-11-01T10:17:28.550339+00:00",
+    "values": {"yfinance": 4.29}}, "revenue_growth_pct": {"currency": null, "non_comparable_reason":
+    null, "non_comparable_values": {}, "observed_at": "2026-12-01T20:45:09.647061+00:00",
     "period_end_date": "2026-09-30", "period_status": "PERIOD_UNSPECIFIED", "period_type":
     "PROVIDER_REPORTED_UNSPECIFIED", "provider_period_end_timestamp": 1790726400,
     "selected_source": "yfinance", "source_metadata": {"yfinance": {"currency": null,
@@ -469,12 +768,12 @@ research_input_snapshot:
   revenue_growth: 4.15
   roic: 5.65
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    41.0, "low": 30.0, "mean": 34.71, "median": 34.71, "observed_at": "2026-11-20T13:55:53.737510-03:00",
-    "sources": [{"as_of_date": "2026-11-20", "name": "stockanalysis", "observed_at":
-    "2026-11-20T13:55:53.737510-03:00", "observed_date": "2026-11-20", "target_price":
-    34.71, "url": "https://stockanalysis.com/stocks/dow/forecast/"}, {"as_of_date":
-    "2026-11-20", "name": "yfinance", "observed_at": "2026-11-20T13:55:53.737510-03:00",
-    "observed_date": "2026-11-20", "target_price": 34.70588, "url": "https://finance.yahoo.com/quote/DOW/"}]},
+    41.0, "low": 29.0, "mean": 34.39, "median": 34.39, "observed_at": "2026-12-02T09:16:05.008962-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T09:16:05.008962-03:00", "observed_date": "2026-12-02", "target_price":
+    34.39, "url": "https://stockanalysis.com/stocks/dow/forecast/"}, {"as_of_date":
+    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T09:16:05.008962-03:00",
+    "observed_date": "2026-12-02", "target_price": 34.38889, "url": "https://finance.yahoo.com/quote/DOW/"}]},
     "current_quote": {"as_of_date": "2026-10-30", "currency": "USD", "price": 34.33000183105469,
     "sources": [{"as_of_date": "2026-10-30", "name": "yfinance", "url": "https://finance.yahoo.com/quote/DOW/"}]}}'
   sector: Basic Materials
@@ -484,114 +783,112 @@ research_trigger:
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: 1ac6621e8f66960cae5d50527f859b3eeffc47f4ee293ed472fa4adff9927d6d
+    sha256: cccba9443e30626765c21649a8714e6ba9e249df833da935251360a576703cce
   strategy_id: COMPOUNDER
   strategy_version: positive_fundamentals_v1
   trigger_type: monthly
-  triggered_at: '2026-11-20T13:56:31.214584-03:00'
-resumen_ejecutivo: 'Dow debe analizarse principalmente como una compañía química cíclica,
-  integrada y expuesta a spreads, demanda industrial y equilibrio de capacidad. La
-  referencia de precio disponible y el consenso de analistas están próximos, lo que
-  no acredita por sí solo una oportunidad de valor. La información financiera incluida
-  es escasa: permite observar una cifra de FCF TTM reportada y dos métricas cuya definición
-  de período es inespecífica, pero no evaluar de forma completa balance, márgenes
-  o evolución. La tesis de recuperación es plausible, no verificada; la valoración
-  y la asimetría permanecen inciertas.'
+  triggered_at: '2026-12-02T09:16:36.550082-03:00'
+resumen_ejecutivo: 'DOW se clasifica principalmente como cíclica. El negocio participa
+  en mercados industriales y de materiales sensibles a spreads, capacidad y demanda;
+  con la información aportada no se puede acreditar un moat excepcional ni una recuperación
+  sostenida. Los datos financieros explícitos disponibles son parciales y de proveedor:
+  crecimiento de ingresos reportado de 13,0% y margen operativo de 4,29% para un período
+  no especificado con cierre 2026-09-30, y FCF TTM reportado de aproximadamente USD
+  2.050 millones al 2026-09-30. No deben interpretarse esos datos aislados como una
+  tendencia ni como flujo ajustado. Precio y consenso central casi coinciden. La valoración
+  es incierta y la oportunidad depende de confirmar recuperación de márgenes y caja
+  a través del ciclo.'
 risk_flags: []
 scenario_analysis:
-  as_of_date: '2026-11-20'
+  as_of_date: '2026-12-02'
   currency: USD
-  horizon_date: '2027-11-20'
+  horizon_date: '2027-12-02'
   scenarios:
   - falsifiers:
-    - Resultados trimestrales comparables muestran mejoras sostenidas de márgenes,
-      volúmenes y utilización.
-    - La compañía comunica transacciones consumadas de activos y evidencia verificable
-      de reducción de deuda neta.
-    - La demanda y los spreads se recuperan de forma persistente y en más de un segmento.
+    - Resultados corporativos primarios muestran mejora sostenida de spreads, utilización
+      y márgenes durante varios períodos.
+    - La generación de caja mejora de forma recurrente y acompañada por reducción
+      demostrable de deuda neta.
     id: BEAR
     key_assumptions:
-    - La debilidad de demanda o el exceso de capacidad mantienen presión sobre márgenes
-      y utilización durante el horizonte.
-    - No se verifica una recuperación sostenida de spreads ni un catalizador de reducción
-      de deuda.
-    - El límite bajo del consenso observado, USD 30, se usa como referencia disponible,
-      no como estimación propia del valor intrínseco.
-    rationale: Se utiliza el límite bajo observado del rango de objetivos de analistas
-      como ancla de un resultado adverso plausible, no como valoración independiente
-      ni como precio garantizado. El escenario representa una recuperación cíclica
-      débil o retrasada; la evidencia disponible no permite sustentar un objetivo
-      inferior al rango observado.
+    - La recuperación de demanda y utilización no se materializa de forma suficiente
+      durante el horizonte.
+    - La presión sobre spreads o costos limita la conversión del crecimiento de ingresos
+      reportado en mejores márgenes y caja.
+    - El límite bajo del rango publicado por el proveedor sirve únicamente como referencia
+      observada para el escenario.
+    rationale: Usa como ancla el límite bajo del rango de objetivos observado. Es
+      un caso adverso plausible de persistencia de spreads débiles o recuperación
+      insuficiente, sin afirmar que USD 29 sea una valoración independiente o un precio
+      garantizado.
     sources:
-    - as_of_date: '2026-11-20'
-      name: StockAnalysis, consenso de objetivos de analistas
+    - as_of_date: '2026-12-02'
+      name: StockAnalysis, previsión y rango de objetivos de DOW
       url: https://stockanalysis.com/stocks/dow/forecast/
     - as_of_date: '2026-10-30'
-      name: yfinance, cotización histórica proporcionada
+      name: Yahoo Finance, cotización de DOW
       url: https://finance.yahoo.com/quote/DOW/
-    target_price: 30.0
+    target_price: 29
   - falsifiers:
-    - Los márgenes y volúmenes se estancan o deterioran en períodos comparables.
-    - La recuperación depende únicamente de precios de materias primas sin mejora
-      de spreads o rentabilidad.
-    - Surgen necesidades de liquidez, deuda o inversión que impiden capturar la mejora
-      operativa.
+    - Los resultados muestran que el crecimiento de ingresos no se convierte en expansión
+      de márgenes o generación de caja.
+    - Se mantienen o empeoran las condiciones de oferta, demanda y costos que presionan
+      los spreads.
     id: BULL
     key_assumptions:
-    - Mejoran de manera sostenida la demanda, la utilización y los spreads en los
-      negocios relevantes.
-    - La expansión de márgenes se confirma en resultados comparables y no se explica
-      solamente por cambios nominales de precios.
-    - El límite alto del consenso observado, USD 41, se usa como referencia disponible,
-      no como estimación propia del valor intrínseco.
-    rationale: Se utiliza el límite alto observado del rango de objetivos de analistas
-      como ancla de un resultado favorable plausible, no como valoración independiente
-      ni precio garantizado. El caso requiere recuperación operativa verificable.
-      No se propone un precio superior al máximo observado porque la evidencia proporcionada
-      no contiene una valoración independiente que sustente tal desviación.
+    - Mejoran de manera sostenida spreads y utilización, y la mejora se refleja en
+      márgenes, no solo en precios nominales.
+    - La demanda final y la mezcla de productos respaldan la recuperación durante
+      el horizonte.
+    - El límite alto del rango publicado por el proveedor sirve únicamente como referencia
+      observada para el escenario.
+    rationale: Usa como ancla el límite alto del rango de objetivos observado. Es
+      un caso favorable condicionado a recuperación operativa más sólida; no es una
+      valoración independiente ni un precio garantizado. La distancia entre el límite
+      alto y la cotización observada es una referencia, no un retorno esperado.
     sources:
-    - as_of_date: '2026-11-20'
-      name: StockAnalysis, consenso de objetivos de analistas
+    - as_of_date: '2026-12-02'
+      name: StockAnalysis, previsión y rango de objetivos de DOW
       url: https://stockanalysis.com/stocks/dow/forecast/
     - as_of_date: '2026-10-30'
-      name: yfinance, cotización histórica proporcionada
+      name: Yahoo Finance, cotización de DOW
       url: https://finance.yahoo.com/quote/DOW/
-    target_price: 41.0
+    target_price: 41
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 53
+score_general: 51
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-11-20T13:55:53.737510-03:00'
+  calculado_at: '2026-12-02T09:16:05.008962-03:00'
   fuentes:
-    stockanalysis: 34.71
-    yfinance: 34.70588
-  mediana: 34.71
+    stockanalysis: 34.39
+    yfinance: 34.38889
+  mediana: 34.39
   n_fuentes: 2
-  promedio: 34.71
+  promedio: 34.39
   source_references:
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-11-20T13:55:53.737510-03:00'
-    observed_date: '2026-11-20'
-    target_price: 34.71
+    observed_at: '2026-12-02T09:16:05.008962-03:00'
+    observed_date: '2026-12-02'
+    target_price: 34.39
     url: https://stockanalysis.com/stocks/dow/forecast/
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: yfinance
-    observed_at: '2026-11-20T13:55:53.737510-03:00'
-    observed_date: '2026-11-20'
-    target_price: 34.70588
+    observed_at: '2026-12-02T09:16:05.008962-03:00'
+    observed_date: '2026-12-02'
+    target_price: 34.38889
     url: https://finance.yahoo.com/quote/DOW/
   target_high: 41.0
-  target_low: 30.0
-tesis_inversion: La tesis es una recuperación cíclica potencial, no un compounder
-  de crecimiento probado ni una situación de valor profundo demostrada. La integración,
-  escala y diversidad de aplicaciones podrían sostener una recuperación si los spreads
-  y la utilización mejoran; en contra, exceso de capacidad, demanda débil y regulación
-  pueden mantener retornos deprimidos. Con la cotización y el consenso próximos y
-  sin métricas suficientes para estimar ganancias normalizadas, la valoración parece
-  aproximadamente justa de manera provisional, con alta incertidumbre.
+  target_low: 29.0
+tesis_inversion: La tesis es una exposición cíclica a una posible recuperación de
+  spreads y utilización, no un compounder confirmado. La cotización observada está
+  cerca del consenso central disponible y la información no permite demostrar un descuento
+  fundamental. Para sostener una posición favorable se necesitaría comprobar que la
+  recuperación mejora márgenes y caja de forma persistente, junto con una evaluación
+  completa de deuda y asignación de capital. Sin esas pruebas, la asimetría permanece
+  incierta.
 ticker: DOW
 version: '3.0'

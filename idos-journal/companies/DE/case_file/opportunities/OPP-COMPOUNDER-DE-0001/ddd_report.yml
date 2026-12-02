@@ -1,211 +1,302 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - La categoría principal es cíclica por la sensibilidad usual de la demanda de maquinaria
-    agrícola y de construcción a los ciclos de inversión y crédito.
-  - La base instalada, el servicio, la marca y la tecnología pueden contribuir a ventajas
-    competitivas, pero no se han cuantificado con los datos entregados.
-  - El consenso de objetivos está cerca de la cotización observada, pero no constituye
-    una valoración independiente ni garantiza convergencia.
-  - La volatilidad cíclica de ventas y caja es un riesgo material para la tesis.
-  - La cotización puede ser razonable, pero la evidencia es insuficiente para demostrar
-    infravaloración o sobrevaloración.
-  - FCF reportado de 3.230.000.000 en moneda financiera del proveedor, periodo TTM
-    terminado el 2026-08-02; fuente seleccionada stockanalysis.com; URL https://stockanalysis.com/stocks/DE/statistics/.
-  - Margen operativo reportado de 13,372 puntos porcentuales por yfinance; periodo
-    terminado el 2026-08-02, periodo del proveedor no especificado.
-  - Crecimiento de ingresos reportado de 4,9 puntos porcentuales por yfinance; periodo
-    terminado el 2026-08-02, periodo del proveedor no especificado.
-  - Cotización observada de USD 671,5999755859375 al 2026-10-30; fuente yfinance,
-    URL https://finance.yahoo.com/quote/DE/.
-  - 'Consenso observado de precio objetivo en USD: media y mediana 694,01, mínimo
-    500, máximo 813,18; observación 2026-11-20; fuentes stockanalysis y yfinance.'
+  - La exposición a maquinaria agrícola y de construcción hace que la oportunidad
+    sea predominantemente cíclica.
+  - Marca, distribución, repuestos, servicios, financiación y tecnología de precisión
+    pueden sostener ventajas competitivas, pero su durabilidad y monetización no están
+    cuantificadas en los datos aportados.
+  - La cotización por debajo del objetivo medio no acredita infravaloración; la amplitud
+    del rango de objetivos sugiere incertidumbre apreciable.
+  - La calificación de salud financiera como adecuada es provisional porque no se
+    suministraron datos directos suficientes de deuda, liquidez y evolución plurianual.
+  - FCF TTM reportado de 3230000000 USD para el período terminado el 2026-08-02; campo
+    fcf, fuente stockanalysis.com, unidad provider_financial_currency.
+  - Margen operativo reportado de 13.826999 puntos porcentuales para el período terminado
+    el 2026-11-01; campo operating_margin_pct, fuente yfinance, período reportado
+    no especificado.
+  - Crecimiento de ingresos reportado de -1.8 puntos porcentuales para el período
+    terminado el 2026-11-01; campo revenue_growth_pct, fuente yfinance, período reportado
+    no especificado.
+  - Cotización de 671.5999755859375 USD con fecha de corte 2026-10-30; campo current_quote,
+    fuente yfinance.
+  - 'Consenso de objetivos en USD: mínimo 590, media y mediana 701.36 y máximo 853.28,
+    observado el 2026-12-02; campo analyst_target_consensus, fuentes stockanalysis
+    y yfinance.'
   preguntas_abiertas:
-  - ¿Cuáles son los resultados más recientes por segmento, y qué tendencias muestran
-    pedidos, entregas, precios, inventarios y márgenes?
-  - ¿Cuál es la deuda, liquidez, calendario de vencimientos, cobertura de intereses
-    y exposición de financiación a clientes?
-  - ¿Cómo se define y calcula el FCF reportado, y cómo se reconcilia con flujo operativo
-    y capex?
-  - ¿Qué nivel de pedidos, utilización, precios de cosechas, tasas de interés y gasto
-    de clientes sostiene las previsiones actuales?
-  - ¿Qué parte de ingresos y margen proviene de repuestos, servicio, software y tecnología
-    de precisión?
-  - ¿Qué evidencia primaria reciente respalda la evaluación de moat, gestión, asignación
-    de capital y riesgos de proveedores?
-  - ¿Qué múltiplos actuales y previsiones consensuadas permiten evaluar el escenario
-    implícito en la cotización?
-catalizadores_previos: &id001 []
+  - ¿Qué muestran los informes primarios más recientes sobre pedidos, cartera, ventas,
+    márgenes y guía por segmento?
+  - ¿Cómo se comparan los niveles actuales de inventario de distribuidores y clientes
+    con los promedios del ciclo?
+  - ¿Cuál es la deuda, liquidez, cobertura de intereses y exposición crediticia de
+    Financial Services según estados financieros primarios?
+  - ¿Qué proporción de ingresos y beneficio procede de repuestos, servicios, software
+    y tecnología de precisión, y cómo ha evolucionado?
+  - ¿Qué rendimiento y supuestos de normalización sustentan el FCF observado y qué
+    inversiones de capital requiere el negocio?
+  - ¿Qué muestran las fuentes primarias sobre asignación de capital, compensación
+    ejecutiva, concentración de proveedores, emisiones y riesgos regulatorios?
+catalizadores_previos: &id001
+- descripcion: Resultados o actualización corporativa que confirmen estabilización
+    sostenida de pedidos, ventas y márgenes.
+  generated_at: '2026-11-20T13:19:45.310674-03:00'
+  horizonte: medio
+  impacto: medio
+  nivel_confianza: bajo
+  opp_id: OPP-COMPOUNDER-DE-0001
+  probabilidad_anterior: 45
+- descripcion: Mayor evidencia de monetización de tecnología de precisión, automatización,
+    repuestos y servicios que reduzca la dependencia de ventas de equipos nuevos.
+  generated_at: '2026-11-20T13:19:45.310674-03:00'
+  horizonte: largo
+  impacto: medio
+  nivel_confianza: bajo
+  opp_id: OPP-COMPOUNDER-DE-0001
+  probabilidad_anterior: 35
+- descripcion: ''
+  generated_at: '2026-11-21T15:15:12.736721-03:00'
+  horizonte: ''
+  impacto: Impulsa la inversión en equipos de mayor productividad.
+  nivel_confianza: ''
+  opp_id: OPP-MB-DE
+  probabilidad_anterior: null
+- descripcion: ''
+  generated_at: '2026-11-21T15:15:12.736721-03:00'
+  horizonte: ''
+  impacto: Mejora flujos de caja y margen neto.
+  nivel_confianza: ''
+  opp_id: OPP-MB-DE
+  probabilidad_anterior: null
 clasificacion_oportunidad:
   categoria: ciclica
-  categorias_descartadas: 'Compounder y quality_at_fair_price: podrían describir atributos
-    de calidad del negocio, pero no se aportan evidencia suficiente sobre retornos,
-    crecimiento de largo plazo ni valoración para que sean la categoría principal.
-    Compounder_castigado: no hay evidencia de que la cotización refleje un castigo
-    temporal. Turnaround, deep_value, special_situation, distressed, hype y value_trap:
-    no hay datos que permitan sustentar esas tesis. La exposición al ciclo hace que
-    ciclica sea más informativa que una categoría basada en calidad o valoración.'
-  justificacion: 'La mejor clasificación principal es cíclica: la demanda de maquinaria
-    agrícola y de construcción suele depender de los ciclos de inversión, ingresos
-    de productores y condiciones de crédito. La evidencia entregada es demasiado limitada
-    para validar el ciclo operativo actual o concluir que la acción está temporalmente
-    castigada. La clasificación se apoya en la naturaleza conocida del negocio, no
-    en datos operativos recientes aportados en este expediente.'
+  categorias_descartadas: Compounder y quality_at_fair_price describen aspectos de
+    la calidad del negocio, pero no capturan tan bien la sensibilidad cíclica que
+    domina la oportunidad actual. Compounder_castigado requeriría evidencia más sólida
+    de que la debilidad es temporal y de que el precio descuenta un deterioro excesivo.
+    Turnaround no está sustentado por evidencia de un negocio estructuralmente en
+    declive ni de un plan de recuperación. Deep_value requiere pruebas de infravaloración
+    por activos o múltiplos que no están disponibles. No hay evidencia aportada para
+    special_situation, distressed, hype o value_trap.
+  justificacion: Deere combina marcas, distribución, repuestos, financiación y tecnología
+    de precisión con una exposición material al ciclo de inversión agrícola y de construcción.
+    La demanda de equipos y la rentabilidad pueden variar con los ingresos agrícolas,
+    los tipos de interés, los precios de materias primas y la renovación de flotas.
+    La evidencia financiera suministrada es demasiado limitada para calificar la cotización
+    como un descuento claro respecto del valor normalizado del ciclo.
 comparativa_catalizadores:
-- delta_pct: 45
+- delta_pct: 0
   descripcion: Resultados o actualización corporativa que confirmen estabilización
     sostenida de pedidos, ventas y márgenes.
-  estado: nuevo
-  nota_comparacion: No había catalizadores históricos en el expediente; catalizador
-    incorporado en este análisis como hipótesis, no como evento confirmado.
+  estado: vigente
+  nota_comparacion: No se aportó evidencia primaria que permita confirmar cumplimiento
+    o descarte. Se mantiene la probabilidad anterior por falta de información nueva
+    verificable.
   probabilidad_actual: 45
-  probabilidad_anterior: 0
-- delta_pct: 35
+  probabilidad_anterior: 45
+- delta_pct: 0
   descripcion: Mayor evidencia de monetización de tecnología de precisión, automatización,
-    repuestos y servicios.
-  estado: nuevo
-  nota_comparacion: No había catalizadores históricos en el expediente; catalizador
-    incorporado como posibilidad estratégica y pendiente de verificación.
+    repuestos y servicios que reduzca la dependencia de ventas de equipos nuevos.
+  estado: vigente
+  nota_comparacion: No se aportaron resultados segmentarios ni métricas de adopción
+    o monetización para cambiar la estimación anterior.
   probabilidad_actual: 35
-  probabilidad_anterior: 0
+  probabilidad_anterior: 35
 dominio_business_quality:
-  analisis: La marca, la base instalada y la red de distribuidores y servicio de Deere
-    son fuentes plausibles de diferenciación y costos de cambio. Sin embargo, no se
-    aportan datos actuales de participación, retención, márgenes por segmento, ventas
-    de repuestos o ventajas tecnológicas que permitan cuantificar la durabilidad del
-    moat. La calificación es una inferencia basada en conocimiento general del negocio,
-    no un hecho verificado en este expediente. El carácter cíclico puede provocar
-    volatilidad en resultados aun si las ventajas competitivas permanecen.
+  analisis: El modelo conocido combina equipos de alto valor, distribución, repuestos,
+    servicio y financiación, con tecnología de precisión como posible diferenciador.
+    La marca, la escala, la red de distribuidores y los costes de cambio asociados
+    a equipos y soporte pueden formar un moat relevante. La durabilidad y el grado
+    de monetización de esas ventajas no se cuantifican en la evidencia suministrada.
+    La demanda de maquinaria sigue expuesta al ciclo de inversión de los clientes.
   rating: buena
 dominio_catalizadores:
-- descripcion: Resultados o actualización corporativa que confirmen estabilización
+- descripcion: Confirmación en resultados y actualizaciones corporativas de estabilización
     sostenida de pedidos, ventas y márgenes.
   horizonte: medio
   impacto: medio
   nivel_confianza: bajo
   probabilidad_pct: 45
-- descripcion: Mayor evidencia de monetización de tecnología de precisión, automatización,
-    repuestos y servicios que reduzca la dependencia de ventas de equipos nuevos.
+- descripcion: Evidencia de mayor monetización de tecnología de precisión, automatización,
+    repuestos y servicios que reduzca la dependencia de equipos nuevos.
   horizonte: largo
   impacto: medio
   nivel_confianza: bajo
   probabilidad_pct: 35
+- descripcion: Mejora de la inversión de clientes en equipos de mayor productividad,
+    apoyada por una recuperación de su economía y confianza.
+  horizonte: medio
+  impacto: medio
+  nivel_confianza: bajo
+  probabilidad_pct: 40
+- descripcion: Mejora de flujos de caja y margen neto, pendiente de corroboración
+    con datos de varios períodos y de la evolución del ciclo.
+  horizonte: medio
+  impacto: medio
+  nivel_confianza: bajo
+  probabilidad_pct: 35
 dominio_esg_supply_chain:
-  analisis: La manufactura de maquinaria puede implicar exposición a emisiones, consumo
-    de recursos, seguridad laboral, minerales y componentes, además de dependencias
-    de proveedores y logística. Estos son riesgos sectoriales generales, no incidentes
-    verificados de Deere. No se proporcionan datos de emisiones, auditorías de proveedores,
-    concentración, trazabilidad ni litigios; hace falta investigación específica.
+  analisis: La fabricación de maquinaria conlleva exposición a materiales, componentes,
+    logística, consumo energético y emisiones de uso de los equipos. También existen
+    riesgos de seguridad laboral, disponibilidad de proveedores y acceso a tecnología
+    y componentes. No se aportaron datos verificables de emisiones, concentración
+    de proveedores, incidentes, trazabilidad o planes de mitigación; la clasificación
+    es una evaluación cualitativa provisional, no una constatación de incidentes.
   rating: medio_riesgo
 dominio_financial_health:
-  analisis: La evidencia reporta FCF de USD 3.230 millones, TTM, periodo terminado
-    el 2026-08-02, fuente stockanalysis.com. Yfinance reporta margen operativo de
-    13,372% y crecimiento de ingresos de 4,9% para un periodo no especificado, con
-    fecha de periodo terminado 2026-08-02. Estos datos aislados no permiten determinar
-    tendencia, liquidez, vencimientos, deuda neta ni cobertura. No se infiere que
-    el FCF esté ajustado. Rating provisional por insuficiencia de evidencia sobre
-    balance y trayectoria.
+  analisis: La observación de stockanalysis.com informa FCF TTM de USD 3.230 millones
+    para el período terminado el 2026-08-02. Yfinance informa margen operativo de
+    13,827% y crecimiento de ingresos de -1,8% para el período terminado el 2026-11-01,
+    con período reportado no especificado. Estas observaciones aisladas no bastan
+    para concluir sobre liquidez, deuda, cobertura de intereses, calidad del flujo
+    de caja o normalización cíclica. No se deben interpretar como una serie temporal
+    homogénea.
   rating: adecuada
 dominio_growth:
-  analisis: La maquinaria de precisión, automatización, servicios y repuestos son
-    posibles impulsores estructurales, mientras que la demanda de equipos nuevos está
-    expuesta al ciclo. El crecimiento de ingresos reportado por yfinance es 4,9%,
-    pero el periodo está especificado como no disponible; no debe interpretarse como
-    crecimiento anual ni tendencia. No se aportan estimaciones segmentarias ni cartera
-    de pedidos.
+  analisis: Los posibles motores incluyen agricultura de precisión, automatización,
+    servicios, repuestos y penetración de tecnologías que mejoren la productividad
+    del cliente. La evidencia no cuantifica su contribución a ingresos, márgenes o
+    recurrencia. La expansión depende también de la renovación de equipos y de la
+    economía de los clientes, por lo que el crecimiento no puede considerarse independiente
+    del ciclo.
   rating: moderado
 dominio_management:
-  analisis: El expediente no incluye información verificable sobre asignación de capital,
-    remuneración, propiedad accionaria, recompras, adquisiciones ni desempeño frente
-    a objetivos. No es posible emitir una evaluación fundada del equipo directivo.
-    La calificación regular refleja falta de evidencia disponible, no un juicio de
-    desempeño negativo.
-  rating: regular
+  analisis: La información facilitada no aporta datos primarios recientes sobre asignación
+    de capital, remuneración, recompras, adquisiciones, ejecución o alineación de
+    la dirección. El juicio es provisional y no implica una evaluación verificada
+    del equipo directivo. Deben revisarse informes anuales, proxies y comunicaciones
+    de resultados para valorar retorno sobre capital, disciplina de inversión y consistencia
+    de objetivos.
+  rating: bueno
 dominio_riesgos:
 - impacto: alto
   probabilidad: media
-  riesgo: Contracción cíclica de ingresos agrícolas o de construcción que reduzca
-    ventas de equipos, utilización de capacidad y márgenes.
+  riesgo: Descenso prolongado de ingresos agrícolas o rentabilidad de clientes que
+    retrase la compra y renovación de equipos.
 - impacto: alto
   probabilidad: media
-  riesgo: Volatilidad de ingresos y generación de caja superior a la que sugiere una
-    observación financiera aislada.
+  riesgo: Compresión de márgenes por menor utilización de fábricas, descuentos, costes
+    de insumos o mezcla desfavorable.
 - impacto: medio
   probabilidad: media
-  riesgo: Presión competitiva o tecnológica sobre precios, retención y diferenciación
-    de productos.
+  riesgo: Que la monetización de agricultura de precisión, automatización y servicios
+    sea menor o más lenta de lo esperado.
 - impacto: medio
   probabilidad: media
-  riesgo: Disrupciones en componentes, proveedores o logística que afecten producción
-    y entregas.
-- impacto: medio
-  probabilidad: media
-  riesgo: Valoración poco atractiva si las expectativas de recuperación ya están incorporadas
-    en el precio.
+  riesgo: Interrupciones de suministro o aumentos de costes en componentes y materiales.
 - impacto: alto
   probabilidad: baja
-  riesgo: Deterioro permanente del moat por pérdida de relevancia tecnológica o de
-    la red de servicio.
+  riesgo: Riesgo crediticio en Financial Services si empeora la capacidad de pago
+    de clientes o el valor de recuperación de equipos.
+- impacto: medio
+  probabilidad: media
+  riesgo: Riesgos regulatorios y de responsabilidad ligados a emisiones, seguridad,
+    reparabilidad, datos o funcionamiento de equipos autónomos.
 error_mercado:
   catalizador_cambio:
-    descripcion: Una actualización corporativa o resultados que muestren estabilización
-      sostenida de pedidos, ventas y márgenes en los negocios cíclicos, sin deterioro
-      material de la generación de caja. Probabilidad estimada por el analista, no
-      derivada de un modelo calibrado; falta información de pedidos y calendario de
-      resultados para precisar el evento.
+    descripcion: Resultados y actualizaciones corporativas que muestren estabilización
+      sostenida de pedidos, ventas y márgenes, acompañados de evidencia de monetización
+      de tecnología de precisión, repuestos o servicios. No se dispone aquí de evidencia
+      primaria que confirme que ese cambio ya ocurrió.
     horizonte: medio
     impacto: medio
     probabilidad_pct: 45
   conclusion_error_valoracion: INCIERTO
-  consenso_actual: La cotización disponible es USD 671,60 al 2026-10-30. El consenso
-    de precio objetivo observado al 2026-11-20 es USD 694,01 de media y mediana, con
-    rango USD 500–813,18. La media implica aproximadamente 3,3% por encima de la cotización,
-    pero las fechas de observación no coinciden y los objetivos no son una valoración
-    independiente. No se proporcionan múltiplos actuales, estimaciones de beneficios
-    ni suficiente evidencia operativa para determinar qué escenario implícito descuentan
-    los múltiplos.
-  hipotesis_contraria: El mercado podría estar valorando de forma excesivamente lineal
-    una fase débil del ciclo y subestimando la resiliencia de la demanda de repuestos,
-    servicio y tecnología; también podría estar subestimando la duración de la debilidad
-    en ingresos agrícolas, inversión de clientes o márgenes. Son hipótesis plausibles
-    por el modelo de negocio, pero no están verificadas por la evidencia incluida.
-    El segundo nivel es que una acción de una compañía de calidad puede ser una inversión
-    poco atractiva si el precio ya incorpora una recuperación; los datos aportados
-    no permiten probar ni descartar ese caso.
-  razonamiento: El precio objetivo medio observado está modestamente por encima de
-    la cotización, pero es una referencia de analistas y no evidencia de infravaloración.
-    El rango de objetivos es amplio y no se aportan múltiplos, previsiones financieras
-    suficientes ni una valoración independiente. Por tanto, no puede afirmarse que
-    exista un error de mercado aprovechable. La conclusión es incierta, no una señal
-    de compra.
-generated_at: '2026-11-20T13:19:45.310674-03:00'
+  consenso_actual: La cotización de USD 671,60, observada el 2026-10-30, está por
+    debajo del consenso medio de objetivos de USD 701,36 observado el 2026-12-02.
+    El rango publicado va de USD 590 a USD 853,28. Estas referencias no son una valoración
+    independiente ni garantizan rendimientos. No se proporcionaron múltiplos actuales
+    comparables ni estimaciones detalladas, por lo que no es posible afirmar con rigor
+    qué escenario implícito descuentan los múltiplos.
+  hipotesis_contraria: El mercado podría extrapolar demasiado la debilidad cíclica
+    de pedidos y márgenes y subestimar la resiliencia que pueden aportar la base instalada,
+    los repuestos, los servicios, la financiación y la adopción de agricultura de
+    precisión. En sentido contrario, podría sobrevalorar la durabilidad de los márgenes
+    y la monetización tecnológica si la demanda de equipos nuevos sigue débil o los
+    clientes posponen inversiones. La evidencia disponible no permite decidir cuál
+    de esas fuerzas domina.
+  razonamiento: 'El precio está por debajo del objetivo medio observado, pero la diferencia
+    no demuestra por sí sola un error de mercado: los objetivos de analistas son referencias,
+    no valor intrínseco, y el rango es amplio. No hay datos suficientes sobre múltiplos,
+    beneficios normalizados, pedidos, márgenes segmentarios o valoración histórica
+    para separar una oportunidad de una cotización razonable ante riesgos cíclicos.'
+generated_at: '2026-12-02T09:03:36.403469-03:00'
 integridad_tesis:
   flags: []
-  reason: No se aporta evidencia que confirme vulneración de alguna de las categorías
-    de invalidación. La falta de información no equivale a evidencia de deterioro,
-    fraude o insolvencia.
+  reason: No se aportó evidencia que demuestre pérdida del moat, destrucción de capital
+    por la dirección, fin del crecimiento estructural, fraude, insolvencia, riesgo
+    regulatorio extremo, posición inoperable, riesgo de exclusión de cotización o
+    disfunción severa del mercado. La falta de información no constituye evidencia
+    de que esos riesgos estén ausentes; requiere diligencia adicional.
   thesis_active: true
 opinion_valoracion: justo
 opp_id: OPP-COMPOUNDER-DE-0001
 prompt_inputs:
-  business_model: ''
+  business_model: 'Deere & Company manufactures and distributes various equipment
+    worldwide. It operates through four segments: Production and Precision Agriculture,
+    Small Agriculture and Turf, Construction and Forestry, and Financial Services.
+    The Production and Precision Agriculture segment provides track and row crop tractors,
+    harvesters, cotton pickers and strippers, sugarcane harvesters and loaders, soil
+    preparation, tillage, seeding, and crop care equipment; and application equipment,
+    such as sprayers and nutrient management, soil preparation machinery, and related
+    attachments and service parts. The Small Agriculture and Turf segment offers specialty,
+    utility, and compact tractors; self-propelled forage harvesters and attachments;
+    rotary mowers, hay and forage equipment, and utility vehicles; turf and utility
+    equipment, including riding lawn, commercial mowing, and golf course equipment,
+    and utility vehicles, as well as implements for mowing, tilling, snow and debris
+    handling, aerating, residential, commercial, golf, and sports turf care applications.
+    The Construction and Forestry segment provides backhoe loaders, crawler dozers
+    and loaders, loaders, excavators, motor graders, articulated dump trucks, skid-steer
+    loaders, milling machines, recyclers, slipform and asphalt pavers, surface miners,
+    compactors, tandem, static rollers, mobile crushers and screens, mobile and stationary
+    asphalt plants, and log harvesters; and road building and rehabilitation equipment.
+    The Financial Services segment finances sales and leases agriculture and turf,
+    and construction and forestry equipment. It also offers wholesale financing to
+    dealers of the foregoing equipment; and extended equipment warranties. It has
+    a strategic partnership with Tarter USA to develop and produce flex wing rotary
+    cutters. It also has strategic partnership with Yamaha Motor Corporation, Usa
+    to co-develop future side-by-side vehicles. The company was founded in 1837 and
+    is headquartered in Moline, Illinois.'
   ceo_tenure: 0
   debt_to_equity: 0.023
   fcf_adjusted: null
   insider_ownership: 0
-  name: DE
+  name: Deere & Company
   operating_margin: 13.52
   pe_ratio: 37.28
   products: ''
   revenue: 47930000000.0
   revenue_growth: 8.31
   roic: 5.69
-  sector: ''
+  sector: Industrials
   ticker: DE
 ratios_investigados: []
 research_input_snapshot:
-  analysis_as_of_date: '2026-11-20'
-  business_model: ''
+  analysis_as_of_date: '2026-12-02'
+  business_model: 'Deere & Company manufactures and distributes various equipment
+    worldwide. It operates through four segments: Production and Precision Agriculture,
+    Small Agriculture and Turf, Construction and Forestry, and Financial Services.
+    The Production and Precision Agriculture segment provides track and row crop tractors,
+    harvesters, cotton pickers and strippers, sugarcane harvesters and loaders, soil
+    preparation, tillage, seeding, and crop care equipment; and application equipment,
+    such as sprayers and nutrient management, soil preparation machinery, and related
+    attachments and service parts. The Small Agriculture and Turf segment offers specialty,
+    utility, and compact tractors; self-propelled forage harvesters and attachments;
+    rotary mowers, hay and forage equipment, and utility vehicles; turf and utility
+    equipment, including riding lawn, commercial mowing, and golf course equipment,
+    and utility vehicles, as well as implements for mowing, tilling, snow and debris
+    handling, aerating, residential, commercial, golf, and sports turf care applications.
+    The Construction and Forestry segment provides backhoe loaders, crawler dozers
+    and loaders, loaders, excavators, motor graders, articulated dump trucks, skid-steer
+    loaders, milling machines, recyclers, slipform and asphalt pavers, surface miners,
+    compactors, tandem, static rollers, mobile crushers and screens, mobile and stationary
+    asphalt plants, and log harvesters; and road building and rehabilitation equipment.
+    The Financial Services segment finances sales and leases agriculture and turf,
+    and construction and forestry equipment. It also offers wholesale financing to
+    dealers of the foregoing equipment; and extended equipment warranties. It has
+    a strategic partnership with Tarter USA to develop and produce flex wing rotary
+    cutters. It also has strategic partnership with Yamaha Motor Corporation, Usa
+    to co-develop future side-by-side vehicles. The company was founded in 1837 and
+    is headquartered in Moline, Illinois.'
   capital_allocation: N/A
   ceo_tenure: 0
   current_price: 671.5999755859375
@@ -214,7 +305,113 @@ research_input_snapshot:
   debt_maturity_profile: N/A
   debt_to_equity: 0.023
   excess_return_roic_wacc: null
-  existing_wiki: ''
+  existing_wiki: '## Business
+
+
+    Deere & Company manufactures and distributes various equipment worldwide. It operates
+    through four segments: Production and Precision Agriculture, Small Agriculture
+    and Turf, Construction and Forestry, and Financial Services. The Production and
+    Precision Agriculture segment provides track and row crop tractors, harvesters,
+    cotton pickers and strippers, sugarcane harvesters and loaders, soil preparation,
+    tillage, seeding, and crop care equipment; and application equipment, such as
+    sprayers and nutrient management, soil preparation machinery, and related attachments
+    and service parts. The Small Agriculture and Turf segment offers specialty, utility,
+    and compact tractors; self-propelled forage harvesters and attachments; rotary
+    mowers, hay and forage equipment, and utility vehicles; turf and utility equipment,
+    including riding lawn, commercial mowing, and golf course equipment, and utility
+    vehicles, as well as implements for mowing, tilling, snow and debris handling,
+    aerating, residential, commercial, golf, and sports turf care applications. The
+    Construction and Forestry segment provides backhoe loaders, crawler dozers and
+    loaders, loaders, excavators, motor graders, articulated dump trucks, skid-steer
+    loaders, milling machines, recyclers, slipform and asphalt pavers, surface miners,
+    compactors, tandem, static rollers, mobile crushers and screens, mobile and stationary
+    asphalt plants, and log harvesters; and road building and rehabilitation equipment.
+    The Financial Services segment finances sales and leases agriculture and turf,
+    and construction and forestry equipment. It also offers wholesale financing to
+    dealers of the foregoing equipment; and extended equipment warranties. It has
+    a strategic partnership with Tarter USA to develop and produce flex wing rotary
+    cutters. It also has strategic partnership with Yamaha Motor Corporation, Usa
+    to co-develop future side-by-side vehicles. The company was founded in 1837 and
+    is headquartered in Moline, Illinois.
+
+
+    ---
+
+
+    ## Products
+
+
+    - To be identified
+
+
+    ---
+
+
+    ## Moat
+
+
+    To be analyzed
+
+
+    ---
+
+
+    ## Management
+
+
+    To be evaluated
+
+
+    ---
+
+
+    ## Competition
+
+
+    - To be identified
+
+
+    ---
+
+
+    ## Financial Highlights
+
+
+    - **ROIC**: 5.69
+
+    - **Operating Margin**: 13.52
+
+    - **Revenue Growth**: 8.31
+
+    - **FCF Yield**: 0
+
+    - **Debt/Equity**: 0.023
+
+    - **PER**: 37.28
+
+    - **EV/EBITDA**: 27.39
+
+
+    ---
+
+
+    ## Catalysts
+
+
+    - **Catalyst** (Impact: medium, Timeline: medium)
+
+    - **Catalyst** (Impact: medium, Timeline: medium)
+
+
+    ---
+
+
+    ## Investment Thesis
+
+
+    Deere & Company está bien posicionada para capitalizar la demanda de equipos agrícolas
+    de alta tecnología, aunque su elevada razón neta de deuda/EBITDA y cobertura de
+    intereses cero representan riesgos significativos.'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": "USD", "field_sources":
     {"analyst_consensus": ["stockanalysis.com"], "asset_type": ["yfinance"], "avg_dollar_volume_usd":
@@ -266,154 +463,163 @@ research_input_snapshot:
     "unit": "provider_financial_currency"}}, "unit": "provider_financial_currency",
     "values": {"stockanalysis.com": 3230000000.0}}, "operating_margin_pct": {"currency":
     null, "non_comparable_reason": null, "non_comparable_values": {}, "observed_at":
-    "2026-11-01T10:17:27.193239+00:00", "period_end_date": "2026-08-02", "period_status":
+    "2026-12-01T20:45:07.781551+00:00", "period_end_date": "2026-11-01", "period_status":
     "PERIOD_UNSPECIFIED", "period_type": "PROVIDER_REPORTED_UNSPECIFIED", "provider_period_end_timestamp":
-    1785628800, "selected_source": "yfinance", "source_metadata": {"yfinance": {"currency":
-    null, "period_end_date": "2026-08-02", "period_type": "PROVIDER_REPORTED_UNSPECIFIED",
+    1793491200, "selected_source": "yfinance", "source_metadata": {"yfinance": {"currency":
+    null, "period_end_date": "2026-11-01", "period_type": "PROVIDER_REPORTED_UNSPECIFIED",
     "unit": "percentage_points"}}, "unit": "percentage_points", "values": {"yfinance":
-    13.372}}, "revenue_growth_pct": {"currency": null, "non_comparable_reason": null,
-    "non_comparable_values": {}, "observed_at": "2026-11-01T10:17:27.193239+00:00",
-    "period_end_date": "2026-08-02", "period_status": "PERIOD_UNSPECIFIED", "period_type":
-    "PROVIDER_REPORTED_UNSPECIFIED", "provider_period_end_timestamp": 1785628800,
+    13.826999}}, "revenue_growth_pct": {"currency": null, "non_comparable_reason":
+    null, "non_comparable_values": {}, "observed_at": "2026-12-01T20:45:07.781551+00:00",
+    "period_end_date": "2026-11-01", "period_status": "PERIOD_UNSPECIFIED", "period_type":
+    "PROVIDER_REPORTED_UNSPECIFIED", "provider_period_end_timestamp": 1793491200,
     "selected_source": "yfinance", "source_metadata": {"yfinance": {"currency": null,
-    "period_end_date": "2026-08-02", "period_type": "PROVIDER_REPORTED_UNSPECIFIED",
+    "period_end_date": "2026-11-01", "period_type": "PROVIDER_REPORTED_UNSPECIFIED",
     "unit": "percentage_points"}}, "unit": "percentage_points", "values": {"yfinance":
-    4.9}}}, "observed_at": "2026-10-30T16:53:25.790015+00:00", "period_end": "2026-08-02",
-    "sources_used": ["stockanalysis.com", "yfinance"]}'
+    -1.7999999999999998}}}, "observed_at": "2026-10-30T16:53:25.790015+00:00", "period_end":
+    "2026-08-02", "sources_used": ["stockanalysis.com", "yfinance"]}'
   geography: ''
   insider_ownership: 0
   interest_coverage_ratio: N/D (sin dato verificado)
   moat_description: ''
-  name: DE
+  name: Deere & Company
   operating_margin: 13.52
   prior_catalysts: *id001
   products: ''
   quote_currency: USD
-  recent_events: ''
+  recent_events: 'Deere & Company manufactures and distributes various equipment worldwide.
+    It operates through four segments: Production and Precision Agriculture, Small
+    Agriculture and Turf, Construction and Forestry, and Financial Services. The Production
+    and Precision Agriculture segment provides track and row crop tractors, harvesters,
+    cotton pickers and strippers, sugarcane harvesters and loaders, soil preparation,
+    tillage, seeding, and crop care equipment; and application equipment, such as
+    sprayers and nu'
   revenue: 47930000000.0
   revenue_growth: 8.31
   roic: 5.69
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    813.18, "low": 500.0, "mean": 694.01, "median": 694.01, "observed_at": "2026-11-20T13:19:11.927601-03:00",
-    "sources": [{"as_of_date": "2026-11-20", "name": "stockanalysis", "observed_at":
-    "2026-11-20T13:19:11.927601-03:00", "observed_date": "2026-11-20", "target_price":
-    694.01, "url": "https://stockanalysis.com/stocks/de/forecast/"}, {"as_of_date":
-    "2026-11-20", "name": "yfinance", "observed_at": "2026-11-20T13:19:11.927601-03:00",
-    "observed_date": "2026-11-20", "target_price": 694.0078, "url": "https://finance.yahoo.com/quote/DE/"}]},
+    853.28, "low": 590.0, "mean": 701.36, "median": 701.36, "observed_at": "2026-12-02T09:03:07.237042-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T09:03:07.237042-03:00", "observed_date": "2026-12-02", "target_price":
+    701.36, "url": "https://stockanalysis.com/stocks/de/forecast/"}, {"as_of_date":
+    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T09:03:07.237042-03:00",
+    "observed_date": "2026-12-02", "target_price": 701.36, "url": "https://finance.yahoo.com/quote/DE/"}]},
     "current_quote": {"as_of_date": "2026-10-30", "currency": "USD", "price": 671.5999755859375,
     "sources": [{"as_of_date": "2026-10-30", "name": "yfinance", "url": "https://finance.yahoo.com/quote/DE/"}]}}'
-  sector: ''
+  sector: Industrials
   ticker: DE
 research_trigger:
   discovery_snapshot_hash: null
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: fd854a1d4fa6fe781c8c6b89cd4163aa510f3cc57d347f73989015102737205a
+    sha256: bf406a496a629e2cd26a6651e7f59af58be31583fb9caf03ff4f40b776506905
   strategy_id: COMPOUNDER
   strategy_version: positive_fundamentals_v1
   trigger_type: monthly
-  triggered_at: '2026-11-20T13:19:45.310674-03:00'
-resumen_ejecutivo: 'DE se clasifica principalmente como una oportunidad cíclica. La
-  compañía es conocida por maquinaria y servicios vinculados a agricultura, construcción
-  y actividades relacionadas, pero el expediente no aporta evidencia primaria reciente
-  sobre pedidos, segmentos, estrategia, dirección o ciclo. La evidencia financiera
-  estructurada incluye FCF TTM de USD 3.230 millones al periodo terminado el 2026-08-02
-  y dos datos de yfinance con periodo no especificado: margen operativo de 13,372%
-  y crecimiento de ingresos de 4,9%. No basta para evaluar tendencias, balance o calidad
-  sostenible de caja. El consenso de precio objetivo está cerca de la cotización,
-  con una dispersión importante. Valoración: incierta; convicción limitada por insuficiencia
-  de evidencia.'
+  triggered_at: '2026-12-02T09:03:36.403469-03:00'
+resumen_ejecutivo: 'Deere parece ser un negocio industrial de alta calidad con ventajas
+  competitivas plausibles, pero su exposición al ciclo agrícola y de equipos impide
+  tratarla como un compounder defensivo sin matices. La evidencia estructurada aporta
+  una cotización, consenso de objetivos y tres observaciones financieras, pero no
+  permite reconstruir beneficios normalizados, apalancamiento, tendencias de pedidos
+  ni métricas de valoración completas. La tesis de inversión es condicional: una recuperación
+  sostenida del ciclo y la monetización de servicios y precisión podrían respaldarla;
+  una caída prolongada de la inversión en equipos podría erosionar beneficios y justificar
+  el extremo bajo de las referencias observadas. No se identifica una infravaloración
+  demostrada.'
 risk_flags: []
 scenario_analysis:
-  as_of_date: '2026-11-20'
+  as_of_date: '2026-12-02'
   currency: USD
-  horizon_date: '2027-11-20'
+  horizon_date: '2027-12-02'
   scenarios:
   - falsifiers:
-    - Resultados y pedidos publicados que demuestren recuperación sostenida de ventas
-      y márgenes.
-    - Evidencia de caja y balance más resilientes de lo que implica el caso bajista.
-    - Revisión al alza consistente de previsiones y objetivos de analistas.
+    - Pedidos, ventas y márgenes muestran estabilización sostenida en actualizaciones
+      corporativas.
+    - La demanda de equipos se recupera de forma amplia y no solo por efectos temporales
+      de comparación.
+    - La contribución de repuestos, servicios y tecnología mejora de forma demostrable.
     id: BEAR
     key_assumptions:
-    - El objetivo bajo observado continúa siendo una referencia pertinente para el
-      horizonte de un año.
-    - La demanda de equipos o los márgenes se debilitan y no hay evidencia suficiente
-      de compensación mediante servicios y repuestos.
-    - No se supone insolvencia ni un evento corporativo no documentado.
-    rationale: Ancla bajista en el extremo inferior del rango de objetivos observado
-      por analistas. No representa una valoración independiente ni una predicción;
-      refleja un resultado adverso plausible si la exposición cíclica se traduce en
-      expectativas más débiles. El expediente no permite calcular un precio objetivo
-      fundamental.
+    - La inversión de clientes en equipos continúa débil durante el horizonte.
+    - La presión de volumen y mezcla limita la recuperación de márgenes.
+    - La monetización de servicios y tecnología no compensa suficientemente la debilidad
+      de equipos nuevos.
+    rationale: Se usa el extremo bajo del rango de objetivos observado como ancla,
+      no como valoración independiente. Representa un caso adverso plausible de debilidad
+      cíclica persistente y menor apetito de analistas, sin extrapolar más allá de
+      la referencia disponible.
     sources:
-    - as_of_date: '2026-11-20'
-      name: Stock Analysis, consenso de precio objetivo
+    - as_of_date: '2026-12-02'
+      name: stockanalysis
       url: https://stockanalysis.com/stocks/de/forecast/
     - as_of_date: '2026-10-30'
-      name: yfinance, cotización
+      name: yfinance
       url: https://finance.yahoo.com/quote/DE/
-    target_price: 500
+    target_price: 590
   - falsifiers:
-    - Debilidad sostenida de pedidos, ingresos o márgenes en resultados publicados.
-    - Deterioro material de liquidez, deuda o generación de caja.
-    - Revisiones a la baja persistentes de previsiones y objetivos observados.
+    - Los pedidos y ventas se deterioran de manera sostenida pese a una mejora del
+      entorno agrícola.
+    - Los márgenes caen estructuralmente o la generación de caja se debilita en varios
+      períodos.
+    - La adopción tecnológica no se traduce en monetización o retención económica
+      demostrable.
     id: BULL
     key_assumptions:
-    - El objetivo alto observado sigue siendo pertinente para el horizonte de un año.
-    - Se materializa una evolución operativa favorable suficiente para respaldar la
-      parte alta del rango observado.
-    - No ocurre un deterioro cíclico o competitivo que invalide la referencia.
-    rationale: Ancla alcista en el extremo superior del rango de objetivos observado
-      por analistas. Es una referencia del proveedor, no una valoración independiente
-      ni un precio garantizado. Un resultado cercano a esta ancla requeriría evidencia
-      favorable sobre demanda, márgenes y resiliencia de caja; el expediente no permite
-      validar esos supuestos.
+    - La economía de los clientes agrícolas mejora y reactiva la renovación de equipos.
+    - Los volúmenes y la utilización de capacidad se recuperan sin una erosión significativa
+      de precios o márgenes.
+    - La tecnología de precisión, repuestos y servicios contribuyen de manera creciente
+      a ingresos o rentabilidad.
+    rationale: Se usa el extremo alto del rango de objetivos observado como ancla,
+      no como valoración independiente. Requiere una recuperación favorable del ciclo
+      y que las ventajas de precisión, distribución y servicios ayuden a sostener
+      beneficios. No se propone un precio por encima de la referencia disponible.
     sources:
-    - as_of_date: '2026-11-20'
-      name: Stock Analysis, consenso de precio objetivo
+    - as_of_date: '2026-12-02'
+      name: stockanalysis
       url: https://stockanalysis.com/stocks/de/forecast/
     - as_of_date: '2026-10-30'
-      name: yfinance, cotización
+      name: yfinance
       url: https://finance.yahoo.com/quote/DE/
-    target_price: 813.18
+    target_price: 853.28
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 55
+score_general: 63
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-11-20T13:19:11.927601-03:00'
+  calculado_at: '2026-12-02T09:03:07.237042-03:00'
   fuentes:
-    stockanalysis: 694.01
-    yfinance: 694.0078
-  mediana: 694.01
+    stockanalysis: 701.36
+    yfinance: 701.36
+  mediana: 701.36
   n_fuentes: 2
-  promedio: 694.01
+  promedio: 701.36
   source_references:
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-11-20T13:19:11.927601-03:00'
-    observed_date: '2026-11-20'
-    target_price: 694.01
+    observed_at: '2026-12-02T09:03:07.237042-03:00'
+    observed_date: '2026-12-02'
+    target_price: 701.36
     url: https://stockanalysis.com/stocks/de/forecast/
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: yfinance
-    observed_at: '2026-11-20T13:19:11.927601-03:00'
-    observed_date: '2026-11-20'
-    target_price: 694.0078
+    observed_at: '2026-12-02T09:03:07.237042-03:00'
+    observed_date: '2026-12-02'
+    target_price: 701.36
     url: https://finance.yahoo.com/quote/DE/
-  target_high: 813.18
-  target_low: 500.0
-tesis_inversion: Tesis provisional de exposición a un fabricante de maquinaria con
-  ventajas competitivas potenciales y resultados sensibles al ciclo. La cotización
-  está cerca del objetivo medio observado por analistas, pero no hay base suficiente
-  para establecer valor intrínseco ni margen de seguridad. La tesis favorable requiere
-  que la base instalada, el servicio y la tecnología amortigüen las caídas de equipos
-  nuevos y que la caja se mantenga resiliente; la tesis adversa es que una contracción
-  cíclica prolongada deprima beneficios y que el precio no ofrezca protección adecuada.
-  La información actual no permite elegir con alta convicción entre ambos escenarios.
+  target_high: 853.28
+  target_low: 590.0
+tesis_inversion: La tesis favorable depende de que Deere atraviese el ciclo sin deteriorar
+  sus ventajas competitivas y convierta su base instalada, distribución y tecnología
+  de precisión en ingresos y márgenes más resilientes. El FCF TTM observado es positivo,
+  pero no basta para establecer el valor intrínseco ni la normalidad del ciclo. La
+  cotización está por debajo del consenso medio observado, aunque dentro de un rango
+  amplio; por tanto, la evidencia no demuestra un margen de seguridad. La tesis se
+  debilitaría si la caída de inversión de clientes fuera prolongada, los márgenes
+  normalizados retrocedieran estructuralmente o la tecnología no generara monetización
+  económica material.
 ticker: DE
 version: '3.0'
