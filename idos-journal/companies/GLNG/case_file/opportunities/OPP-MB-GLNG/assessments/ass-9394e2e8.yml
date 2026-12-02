@@ -1,0 +1,35 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación requerida; evidencia financiera mixta'
+- 'Market error: No se valida un error de valoración: el paquete no aporta un método
+  intrínseco ni inputs suficientes para contrastarlo con el precio.'
+- 'Thesis: Golar LNG opera infraestructura marítima para licuefacción de gas natural,
+  con segmentos FLNG y Corporate and Other. La tesis a investigar es si el crecimiento
+  de ingresos y la mejora reciente del mar'
+generated_at: '2026-12-02T10:00:11.757485-03:00'
+id: ass-9394e2e8
+recommendation: REVIEW
+risks:
+- fuente: StockAnalysis, financials, TTM y FY2022–FY2025 al 2026-09-30
+  riesgo: El FCF TTM fue negativo y también lo fueron los valores anuales reportados
+    para FY2022–FY2025, lo que limita la evidencia de autofinanciamiento.
+  url: https://stockanalysis.com/stocks/glng/financials/
+- fuente: StockAnalysis, financials, Current al 2026-09-30
+  riesgo: El net cash reportado fue negativo al 2026-09-30 y la deuda total reportada
+    fue USD 2.645 millones según los valores de la fuente; no se puede validar el
+    ratio deuda neta/EBITDA con los campos y unidades disponibles.
+  url: https://stockanalysis.com/stocks/glng/financials/
+- fuente: StockAnalysis, statistics, TTM al 2026-09-30
+  riesgo: El ratio de cobertura de intereses reportado aparece como 0 al 2026-09-30;
+    el paquete no explica su metodología ni aporta EBIT e interés compatible para
+    comprobarlo.
+  url: https://stockanalysis.com/stocks/GLNG/statistics/
+- fuente: Campos y métricas incluidos en el Research Intake Package y resumen financiero,
+    consultados al 2026-12-02
+  riesgo: La evidencia provista no permite evaluar dilución, contratos, concentración
+    de clientes, ejecución de proyectos ni retornos sobre capital.
+  url: https://stockanalysis.com/stocks/GLNG/statistics/
+score: 53
+status: COMPLETED
+version: '3.0'

@@ -1,144 +1,185 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Menos de 3 segmentos registran crecimiento de ingresos interanual de
-      al menos 5% en el ejercicio fiscal 2027.
+  - condition: El crecimiento de ingresos de FY2027 frente a FY2026 es inferior al
+      5%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Los ingresos consolidados del ejercicio fiscal 2027 disminuyen respecto
-      del ejercicio fiscal 2026.
+  - condition: Los ingresos consolidados de FY2027 disminuyen respecto de FY2026.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Menos de 3 segmentos registran crecimiento de ingresos interanual de al menos
-    5% en el ejercicio fiscal 2027.
-  - Los ingresos consolidados del ejercicio fiscal 2027 disminuyen respecto del ejercicio
-    fiscal 2026.
+  - El crecimiento de ingresos de FY2027 frente a FY2026 es inferior al 5%.
+  - Los ingresos consolidados de FY2027 disminuyen respecto de FY2026.
   horizon: medio
   id: H1-OPP-MB-GRMN
   opportunity_id: OPP-MB-GRMN
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 3.0
+    deadline: '2028-04-30'
+    expected: 5.0
     met: null
-    metric: Número de segmentos con crecimiento de ingresos interanual de al menos
-      5%
-    prediction: En el ejercicio fiscal 2027, al menos 3 de los 5 segmentos reportados
-      por Garmin —Fitness, Outdoor, Aviation, Marine y Auto OEM— registrarán crecimiento
-      de ingresos interanual de al menos 5%.
-    unit: segmentos de 5
+    metric: Crecimiento interanual de ingresos consolidados en FY2027
+    prediction: Los ingresos consolidados del ejercicio fiscal 2027 crecerán al menos
+      un 5% frente a los del ejercicio fiscal 2026, según los resultados anuales publicados
+      a más tardar el 2028-04-30.
+    unit: porcentaje mínimo
   priority: critical
   probability: 0.5
-  rationale: La tesis atribuye la continuidad del crecimiento a productos y servicios
-    diferenciados, pero la información disponible no permite medir la durabilidad
-    de esa ventaja. El crecimiento simultáneo en varios segmentos sería evidencia
-    observable de que no depende únicamente de una categoría o lanzamiento aislado.
-  review_trigger: Dejar de creerla cuando Garmin publique los resultados del ejercicio
-    fiscal 2027 si menos de 3 segmentos cumplen el umbral de crecimiento del 5%, o
-    antes si en dos informes trimestrales consecutivos al menos 3 segmentos presentan
-    una caída interanual de ingresos.
+  rationale: La evidencia disponible indica crecimiento de ingresos, pero no demuestra
+    que sea sostenible. La hipótesis es que la combinación de productos GPS, dispositivos
+    conectados y servicios asociados conservará suficiente demanda para prolongar
+    esa tendencia.
+  review_trigger: Dejar de creerla si los resultados de FY2027 muestran crecimiento
+    interanual inferior al 5%; no esperar más allá del 2028-04-30 para verificarla.
   secondary_hypotheses: []
-  statement: Garmin mantendrá crecimiento amplio en sus líneas de negocio durante
-    el ejercicio fiscal 2027, lo que sería consistente con una demanda sostenida por
-    productos diferenciados.
+  statement: Garmin mantendrá crecimiento de ingresos durante el ejercicio fiscal
+    2027.
   status: ACTIVE
   ticker: GRMN
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El margen de flujo de caja libre del ejercicio fiscal 2027 es inferior
-      al 15%.
+  - condition: El margen bruto de FY2027 cae más de 1 punto porcentual frente al de
+      FY2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La caja neta al cierre del ejercicio fiscal 2027 es cero o negativa.
+  - condition: La empresa informa presión persistente sobre márgenes por precios,
+      costos o mezcla de productos que no se compensa durante FY2027.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen de flujo de caja libre del ejercicio fiscal 2027 es inferior al 15%.
-  - La caja neta al cierre del ejercicio fiscal 2027 es cero o negativa.
+  - El margen bruto de FY2027 cae más de 1 punto porcentual frente al de FY2026.
+  - La empresa informa presión persistente sobre márgenes por precios, costos o mezcla
+    de productos que no se compensa durante FY2027.
   horizon: medio
   id: H2-OPP-MB-GRMN
   opportunity_id: OPP-MB-GRMN
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 15.0
+    deadline: '2028-04-30'
+    expected: -1.0
     met: null
-    metric: Margen de flujo de caja libre en el ejercicio fiscal 2027
-    prediction: En el ejercicio fiscal 2027, Garmin generará un margen de flujo de
-      caja libre de al menos 15% de los ingresos y cerrará el ejercicio con caja neta
-      positiva, definida como efectivo, equivalentes e inversiones negociables menos
-      deuda financiera.
-    unit: porcentaje de ingresos, mínimo
-  priority: critical
+    metric: Cambio del margen bruto consolidado de FY2027 frente a FY2026
+    prediction: El margen bruto consolidado de FY2027 será como mínimo igual al margen
+      bruto de FY2026 menos 1 punto porcentual, según resultados publicados a más
+      tardar el 2028-04-30.
+    unit: puntos porcentuales como mínimo
+  priority: important
   probability: 0.5
-  rationale: La tesis señala generación de FCF y caja neta positiva, pero no cuantifica
-    su estabilidad ni las necesidades de inversión. La persistencia de un margen de
-    FCF significativo junto con caja neta positiva permitiría comprobar si el crecimiento
-    se sostiene sin deteriorar la posición financiera.
-  review_trigger: Dejar de creerla al publicarse los resultados del ejercicio fiscal
-    2027 si se incumple cualquiera de los dos umbrales; revisar la hipótesis antes
-    si dos trimestres consecutivos muestran flujo de caja libre negativo.
-  secondary_hypotheses: []
-  statement: Garmin conservará una conversión sólida de ventas en flujo de caja libre
-    y mantendrá caja neta positiva durante el ejercicio fiscal 2027.
+  rationale: La evidencia disponible señala expansión del margen bruto. Si la mezcla
+    de productos, la disciplina de precios y los costos de fabricación no se deterioran
+    materialmente, el margen debería mantenerse cerca del nivel de FY2026; el paquete
+    no permite confirmar cuánto de la expansión es estructural.
+  review_trigger: Dejar de creerla si el margen bruto anual de FY2027 queda más de
+    1 punto porcentual por debajo del de FY2026; verificación límite el 2028-04-30.
+  secondary_hypotheses:
+  - H1-OPP-MB-GRMN
+  statement: Garmin conservará la expansión de margen bruto observada en la evidencia
+    disponible, sin una reversión material en FY2027.
   status: ACTIVE
   ticker: GRMN
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total acumulado de GRMN no supera al del S&P 500 en
-      el período por al menos 10 puntos porcentuales.
+  - condition: El FCF de FY2027 es cero o negativo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: GRMN obtiene un rendimiento total acumulado inferior al del S&P 500
-      durante el período.
+  - condition: El margen de FCF de FY2027 es inferior al 8% de los ingresos.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La cifra de FCF depende de partidas extraordinarias que impiden considerarla
+      representativa de la generación recurrente de caja.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total acumulado de GRMN no supera al del S&P 500 en el período
-    por al menos 10 puntos porcentuales.
-  - GRMN obtiene un rendimiento total acumulado inferior al del S&P 500 durante el
-    período.
+  - El FCF de FY2027 es cero o negativo.
+  - El margen de FCF de FY2027 es inferior al 8% de los ingresos.
+  - La cifra de FCF depende de partidas extraordinarias que impiden considerarla representativa
+    de la generación recurrente de caja.
   horizon: medio
   id: H3-OPP-MB-GRMN
   opportunity_id: OPP-MB-GRMN
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-11-20'
-    expected: 10.0
+    deadline: '2028-04-30'
+    expected: 8.0
     met: null
-    metric: Rendimiento total acumulado de GRMN menos rendimiento total acumulado
-      del S&P 500
-    prediction: Desde el cierre del 2026-11-20 hasta el cierre del 2028-11-20, el
-      rendimiento total de GRMN, incluidos dividendos, superará en al menos 10 puntos
-      porcentuales el rendimiento total del S&P 500.
-    unit: puntos porcentuales, mínimo
+    metric: Margen de flujo de caja libre de FY2027
+    prediction: El flujo de caja libre de FY2027 —definido como flujo de caja operativo
+      menos gastos de capital— será positivo y equivaldrá al menos al 8% de los ingresos
+      consolidados de FY2027. Verificación con resultados publicados a más tardar
+      el 2028-04-30.
+    unit: porcentaje mínimo de ingresos
+  priority: critical
+  probability: 0.5
+  rationale: La evidencia disponible indica FCF positivo. Si el crecimiento de ingresos
+    se mantiene y la inversión en capital circulante y activos no absorbe desproporcionadamente
+    la caja operativa, Garmin debería conservar FCF positivo.
+  review_trigger: 'Dejar de creerla si el informe anual de FY2027 revela FCF negativo
+    o margen de FCF inferior al 8%; fecha límite de evaluación: 2028-04-30.'
+  secondary_hypotheses:
+  - H1-OPP-MB-GRMN
+  statement: Garmin seguirá generando flujo de caja libre positivo y conservará una
+    conversión de caja relevante durante FY2027.
+  status: ACTIVE
+  ticker: GRMN
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La rentabilidad total de GRMN no supera la del S&P 500 por al menos
+      5 puntos porcentuales en el periodo definido.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La rentabilidad total de GRMN es inferior a la del S&P 500.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La rentabilidad total de GRMN no supera la del S&P 500 por al menos 5 puntos porcentuales
+    en el periodo definido.
+  - La rentabilidad total de GRMN es inferior a la del S&P 500.
+  horizon: corto
+  id: H4-OPP-MB-GRMN
+  opportunity_id: OPP-MB-GRMN
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-02'
+    expected: 5.0
+    met: null
+    metric: Rentabilidad total de GRMN menos rentabilidad total del S&P 500
+    prediction: Entre el cierre del 2026-12-02 y el cierre del 2027-12-02, la rentabilidad
+      total de GRMN, incluidos dividendos reinvertidos, superará en al menos 5 puntos
+      porcentuales la del S&P 500 en el mismo periodo.
+    unit: puntos porcentuales mínimos
   priority: important
   probability: 0.5
-  rationale: Si los productos diferenciados sostienen el crecimiento y la empresa
-    preserva su conversión de caja, el mercado podría estar infravalorando la durabilidad
-    de esos resultados. Esta hipótesis pone a prueba esa interpretación mediante rendimiento
-    relativo, sin asumir un múltiplo de valoración inicial no proporcionado.
-  review_trigger: Dejar de creerla el 2028-11-20 si la diferencia de rendimiento total
-    entre GRMN y el S&P 500 es inferior a 10 puntos porcentuales; no atribuir la diferencia
-    a la tesis operativa si H1 o H2 quedan falsadas antes.
+  rationale: Si el mercado reconoce la continuidad del crecimiento, la estabilidad
+    del margen y la generación de caja, esos resultados podrían respaldar una rentabilidad
+    relativa favorable. La tesis no dispone de datos suficientes para concluir que
+    la valoración actual sea atractiva, por lo que esta hipótesis se limita a una
+    comparación futura observable.
+  review_trigger: Dejar de creerla si al cierre del 2027-12-02 la rentabilidad total
+    relativa acumulada es inferior a 5 puntos porcentuales; no extender el plazo para
+    reinterpretar la predicción.
   secondary_hypotheses:
   - H1-OPP-MB-GRMN
   - H2-OPP-MB-GRMN
-  statement: La capacidad de Garmin para mantener crecimiento amplio y generación
-    de caja se reflejará en un rendimiento bursátil superior al del mercado durante
-    los próximos dos años.
+  - H3-OPP-MB-GRMN
+  statement: La acción de Garmin ofrecerá una rentabilidad total superior a la del
+    mercado amplio durante los próximos 12 meses.
   status: ACTIVE
   ticker: GRMN
   version: 1

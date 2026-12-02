@@ -7,7 +7,7 @@ aliases:
 
 # IDOS Company Index
 
-Total: 177 companies tracked
+Total: 178 companies tracked
 
 ## Basic Materials
 - 📄 [[AEM|Agnico Eagle Mines Limited]]
@@ -82,6 +82,7 @@ Total: 177 companies tracked
 - 📄 [[CVX|Chevron Corporation]]
 - 📄 [[E|Eni S.p.A.]]
 - 📄 [[EQNR|Equinor ASA]]
+- 📄 [[GLNG|Golar LNG Limited]]
 - 📄 [[HAL|Halliburton Company]]
 - 📄 [[OXY|Occidental Petroleum Corporation]]
 - 📄 [[PBR|Petróleo Brasileiro S.A. - Petrobras]]

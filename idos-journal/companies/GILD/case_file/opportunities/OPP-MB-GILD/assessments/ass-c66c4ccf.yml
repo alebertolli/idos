@@ -1,0 +1,34 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación requerida; crecimiento y calidad por validar'
+- 'Market error: No se valida un error de valoración: el consenso y la cotización
+  son observaciones de mercado, no una valoración intrínseca.'
+- 'Thesis: La tesis que requiere investigación es si el negocio biofarmacéutico de
+  Gilead puede sostener crecimiento rentable mediante sus medicamentos y reinversión
+  en su cartera. La información aportada muestr'
+generated_at: '2026-12-02T09:58:20.213448-03:00'
+id: ass-c66c4ccf
+recommendation: REVIEW
+risks:
+- fuente: StockAnalysis, TTM al 2026-09-30
+  riesgo: La utilidad neta TTM reportada es negativa, lo que impide interpretar FCF/utilidad
+    neta como una medida significativa de conversión.
+  url: https://stockanalysis.com/stocks/gild/financials/
+- fuente: StockAnalysis, TTM al 2026-09-30
+  riesgo: El paquete informa cobertura de intereses de 0x, pero no aporta el gasto
+    por intereses ni una explicación del dato; requiere validación.
+  url: https://stockanalysis.com/stocks/GILD/statistics/
+- fuente: StockAnalysis, Current al 2026-09-30
+  riesgo: La deuda neta reportada es negativa en la serie de net_cash; la razón deuda
+    neta/EBITDA no puede calcularse con los campos y evidencia verificable disponibles
+    para el ratio solicitado.
+  url: https://stockanalysis.com/stocks/gild/financials/
+- fuente: Evidencia financiera disponible; sólo se reportan acciones en circulación
+    actuales al 2026-09-30
+  riesgo: No hay serie de acciones diluidas o acciones en circulación para medir dilución
+    interanual o CAGR de acciones.
+  url: https://stockanalysis.com/stocks/GILD/statistics/
+score: 59
+status: COMPLETED
+version: '3.0'
