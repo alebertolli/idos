@@ -1,193 +1,196 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Los ingresos de los últimos doce meses registran un crecimiento interanual
-      inferior al 13% en dos trimestres consecutivos.
+  - condition: Las noches y experiencias reservadas reportadas para el trimestre terminado
+      el 2027-09-30 crecen menos del 5% interanual.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El crecimiento de noches y experiencias reservadas cae por debajo del
-      8% interanual durante dos trimestres consecutivos.
+  - condition: Airbnb informa una caída interanual de la oferta activa de alojamientos
+      en mercados que representen al menos el 20% de las noches reservadas, atribuida
+      a restricciones regulatorias o salida de anfitriones.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Los ingresos de los últimos doce meses registran un crecimiento interanual inferior
-    al 13% en dos trimestres consecutivos.
-  - El crecimiento de noches y experiencias reservadas cae por debajo del 8% interanual
-    durante dos trimestres consecutivos.
+  - Las noches y experiencias reservadas reportadas para el trimestre terminado el
+    2027-09-30 crecen menos del 5% interanual.
+  - Airbnb informa una caída interanual de la oferta activa de alojamientos en mercados
+    que representen al menos el 20% de las noches reservadas, atribuida a restricciones
+    regulatorias o salida de anfitriones.
   horizon: medio
   id: H1-OPP-20261023-003
   opportunity_id: OPP-20261023-003
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-19'
-    expected: 13.0
+    deadline: '2027-11-15'
+    expected: 5.0
     met: null
-    metric: Crecimiento interanual de ingresos de los últimos doce meses
-    prediction: En los resultados publicados hasta 2027-11-19, los ingresos de los
-      últimos doce meses crecerán al menos un 13% interanual, calculados con cifras
-      reportadas y sin ajustar por tipo de cambio.
-    unit: '% mínimo'
+    metric: Crecimiento interanual de noches y experiencias reservadas
+    prediction: En el trimestre terminado el 2027-09-30, las noches y experiencias
+      reservadas aumentarán al menos un 5% interanual, según la métrica que Airbnb
+      reporte para ese periodo.
+    unit: porcentaje mínimo
   priority: critical
   probability: 0.5
-  rationale: Una oferta amplia y diferenciada puede atraer huéspedes y, a su vez,
-    incentivar la incorporación de anfitriones, reforzando los efectos de red. La
-    tesis de inversión plantea crecimiento superior al 13%; la hipótesis es que ese
-    ritmo puede sostenerse pese a la competencia y las restricciones regulatorias.
-  review_trigger: Dejar de creerla si dos informes trimestrales consecutivos publicados
-    antes del 2027-11-19 muestran crecimiento interanual de ingresos inferior al 13%.
+  rationale: La escala global puede conectar anfitriones y viajeros en distintos mercados
+    y favorecer la repetición de uso. Sin embargo, la información disponible no demuestra
+    que el crecimiento persista ni permite descartar efectos de regulación, competencia
+    o sensibilidad a los viajes discrecionales.
+  review_trigger: Dejar de creerla si los resultados del trimestre terminado el 2027-09-30
+    muestran crecimiento interanual inferior al 5%, o antes si Airbnb comunica una
+    reducción material y persistente de la oferta en mercados relevantes.
   secondary_hypotheses: []
-  statement: Airbnb mantendrá un crecimiento de ingresos superior al 13% gracias a
-    la fortaleza de su red de anfitriones y huéspedes y a la expansión de la oferta
-    y la demanda fuera de sus mercados más maduros.
+  statement: Airbnb mantendrá crecimiento positivo en la actividad de su marketplace,
+    sin que una contracción de la oferta o de la demanda elimine el crecimiento interanual
+    de las noches y experiencias reservadas.
   status: ACTIVE
   ticker: ABNB
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El margen de EBITDA ajustado del ejercicio fiscal 2027 es inferior
-      al 20%.
+  - condition: El margen de flujo de caja libre de los doce meses terminados el 2027-09-30
+      es inferior al 25%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El flujo de caja libre acumulado del ejercicio fiscal 2027 es negativo.
+  - condition: El flujo de caja libre acumulado de esos doce meses es negativo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen de EBITDA ajustado del ejercicio fiscal 2027 es inferior al 20%.
-  - El flujo de caja libre acumulado del ejercicio fiscal 2027 es negativo.
+  - El margen de flujo de caja libre de los doce meses terminados el 2027-09-30 es
+    inferior al 25%.
+  - El flujo de caja libre acumulado de esos doce meses es negativo.
   horizon: medio
   id: H2-OPP-20261023-003
   opportunity_id: OPP-20261023-003
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-02-28'
-    expected: 20.0
+    deadline: '2027-11-15'
+    expected: 25.0
     met: null
-    metric: Margen de EBITDA ajustado del ejercicio fiscal 2027
-    prediction: En el ejercicio fiscal 2027, Airbnb reportará un margen de EBITDA
-      ajustado de al menos el 20% y flujo de caja libre positivo para el conjunto
-      del ejercicio.
-    unit: '% mínimo; flujo de caja libre anual mayor que cero'
+    metric: Margen de flujo de caja libre en doce meses
+    prediction: El margen de flujo de caja libre de los doce meses terminados el 2027-09-30
+      será igual o superior al 25%, calculado como flujo de caja libre dividido por
+      ingresos del mismo periodo.
+    unit: porcentaje mínimo
   priority: critical
   probability: 0.5
-  rationale: El modelo de plataforma puede crecer sin que los costes operativos aumenten
-    al mismo ritmo que los ingresos. No obstante, la competencia y los costes de cumplimiento
-    regulatorio podrían presionar los márgenes; por ello, la hipótesis exige verificar
-    conjuntamente margen y caja.
-  review_trigger: Dejar de creerla cuando la publicación de resultados del ejercicio
-    fiscal 2027 muestre un margen de EBITDA ajustado inferior al 20% o flujo de caja
-    libre anual negativo.
+  rationale: Un marketplace puede beneficiarse de su escala si el volumen adicional
+    genera ingresos sin exigir un aumento proporcional de los costes. La tesis proporcionada
+    señala generación de caja como posible ventaja, pero no aporta una serie suficiente
+    para confirmar su persistencia.
+  review_trigger: Dejar de creerla cuando la información financiera de los doce meses
+    terminados el 2027-09-30 muestre un margen inferior al 25%; una revisión posterior
+    de los datos solo cambiaría la conclusión si Airbnb corrige oficialmente las cifras.
   secondary_hypotheses:
   - H1-OPP-20261023-003
-  statement: Airbnb conservará una rentabilidad operativa robusta y generará flujo
-    de caja libre positivo, incluso si aumenta la inversión para competir y adaptarse
-    a la regulación.
+  statement: Airbnb convertirá el crecimiento de ingresos en flujo de caja libre positivo
+    y sostendrá un margen de flujo de caja libre de al menos el 25% sobre ingresos
+    en los doce meses terminados el 2027-09-30.
   status: ACTIVE
   ticker: ABNB
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: Las noches y experiencias reservadas registran crecimiento interanual
-      inferior al 8% durante dos trimestres consecutivos.
+  - condition: Ningún cierre bursátil entre el 2026-12-03 y el 2027-12-02 supera 207,18
+      USD.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La empresa informa que cambios regulatorios redujeron en términos netos
-      la oferta disponible o el volumen de reservas en el conjunto de sus mercados.
+  - condition: Antes de la fecha objetivo, la mediana del consenso de analistas cae
+      por debajo de 184,54 USD y la compañía comunica deterioro de crecimiento o de
+      flujo de caja.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Las noches y experiencias reservadas registran crecimiento interanual inferior
-    al 8% durante dos trimestres consecutivos.
-  - La empresa informa que cambios regulatorios redujeron en términos netos la oferta
-    disponible o el volumen de reservas en el conjunto de sus mercados.
+  - Ningún cierre bursátil entre el 2026-12-03 y el 2027-12-02 supera 207,18 USD.
+  - Antes de la fecha objetivo, la mediana del consenso de analistas cae por debajo
+    de 184,54 USD y la compañía comunica deterioro de crecimiento o de flujo de caja.
   horizon: medio
   id: H3-OPP-20261023-003
   opportunity_id: OPP-20261023-003
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-19'
-    expected: 8.0
+    deadline: '2027-12-02'
+    expected: 207.18
     met: null
-    metric: Crecimiento interanual de noches y experiencias reservadas
-    prediction: En el periodo de doce meses terminado el 2027-11-19, las noches y
-      experiencias reservadas crecerán al menos un 8% interanual, según las cifras
-      divulgadas para los trimestres que cubran dicho periodo.
-    unit: '% mínimo'
+    metric: Precio máximo de cierre de ABNB durante el periodo de evaluación
+    prediction: El precio de cierre de la acción será superior a 207,18 USD al menos
+      en una sesión bursátil entre el 2026-12-03 y el 2027-12-02.
+    unit: USD; debe superarse
   priority: important
   probability: 0.5
-  rationale: Las restricciones locales pueden reducir la oferta disponible o elevar
-    los costes de cumplimiento en ciudades concretas. La diversificación geográfica
-    y la incorporación de oferta en otros destinos podrían compensar esas pérdidas,
-    pero esta compensación debe reflejarse en el volumen global de reservas.
-  review_trigger: Dejar de creerla si dos informes trimestrales consecutivos publicados
-    antes del 2027-11-19 muestran crecimiento de noches y experiencias reservadas
-    inferior al 8%, o si la empresa cuantifica un impacto regulatorio neto negativo
-    sobre las reservas globales.
+  rationale: El precio de 184,54 USD informado para la fecha de corte está por debajo
+    del consenso observado de 207,18 USD, aunque dentro del rango de analistas de
+    164 a 245 USD. Esa diferencia ofrece una hipótesis verificable de recuperación,
+    pero el consenso no garantiza valor razonable ni constituye evidencia independiente
+    de infravaloración.
+  review_trigger: Dejar de creerla si ABNB no registra ningún cierre superior a 207,18
+    USD hasta el 2027-12-02; revisar anticipadamente si una actualización de resultados
+    reduce de forma sustancial las perspectivas operativas o financieras.
   secondary_hypotheses:
   - H1-OPP-20261023-003
-  statement: La presión regulatoria en mercados urbanos relevantes no impedirá que
-    Airbnb aumente las noches reservadas en términos globales durante los próximos
-    doce meses.
+  - H2-OPP-20261023-003
+  statement: La cotización de ABNB superará 207,18 USD antes del 2027-12-02, siempre
+    que los resultados futuros no muestren un deterioro material de la actividad o
+    de la generación de caja.
   status: ACTIVE
   ticker: ABNB
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El múltiplo EV/ventas de ABNB es inferior a 1,10 veces la mediana de
-      Booking Holdings y Expedia Group en la fecha objetivo.
+  - condition: El crecimiento interanual de ingresos para el trimestre terminado el
+      2027-09-30 es inferior al 8%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: ABNB obtiene una rentabilidad total inferior a la mediana de ese grupo
-      durante el periodo comprendido entre 2026-11-19 y 2027-11-19.
+  - condition: Los ingresos crecen menos del 8% pese a que las noches y experiencias
+      reservadas aumentan al menos un 5%, lo que indicaría una monetización o mezcla
+      inferior a la prevista.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El múltiplo EV/ventas de ABNB es inferior a 1,10 veces la mediana de Booking Holdings
-    y Expedia Group en la fecha objetivo.
-  - ABNB obtiene una rentabilidad total inferior a la mediana de ese grupo durante
-    el periodo comprendido entre 2026-11-19 y 2027-11-19.
+  - El crecimiento interanual de ingresos para el trimestre terminado el 2027-09-30
+    es inferior al 8%.
+  - Los ingresos crecen menos del 8% pese a que las noches y experiencias reservadas
+    aumentan al menos un 5%, lo que indicaría una monetización o mezcla inferior a
+    la prevista.
   horizon: medio
   id: H4-OPP-20261023-003
   opportunity_id: OPP-20261023-003
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-19'
-    expected: 10.0
+    deadline: '2027-11-15'
+    expected: 8.0
     met: null
-    metric: Prima de EV/ventas de ABNB frente a la mediana de Booking Holdings y Expedia
-      Group
-    prediction: A 2027-11-19, el múltiplo EV/ventas de los últimos doce meses de ABNB
-      será al menos un 10% superior al múltiplo EV/ventas mediano de Booking Holdings
-      y Expedia Group, calculados con datos de mercado de esa fecha y cifras financieras
-      reportadas más recientes.
-    unit: '% mínimo'
+    metric: Crecimiento interanual de ingresos trimestrales
+    prediction: Los ingresos reportados para el trimestre terminado el 2027-09-30
+      crecerán al menos un 8% interanual en dólares, frente al mismo trimestre del
+      año anterior.
+    unit: porcentaje mínimo
   priority: important
   probability: 0.5
-  rationale: Un crecimiento sostenido de ingresos junto con generación de caja y márgenes
-    resilientes puede reducir la percepción de riesgo de ejecución y regulación. La
-    hipótesis contraria es que la competencia y las restricciones justifiquen que
-    el mercado mantenga un descuento de valoración.
-  review_trigger: Dejar de creerla si se cumple cualquiera de los dos criterios de
-    falsación en la fecha objetivo; no interpretar una subida del precio por sí sola
-    como confirmación si el múltiplo relativo no mejora.
+  rationale: La capacidad de monetizar una base amplia de anfitriones y viajeros puede
+    sostener los ingresos si el volumen de actividad crece y la empresa mantiene su
+    capacidad de cobro. La información aportada no identifica el crecimiento actual
+    de ingresos ni demuestra que las tarifas, la mezcla de estancias o la competencia
+    permitan mantenerlo.
+  review_trigger: Dejar de creerla al publicarse los ingresos del trimestre terminado
+    el 2027-09-30 si el crecimiento interanual es inferior al 8%, o si una revisión
+    oficial de las cuentas cambia esa medición.
   secondary_hypotheses:
   - H1-OPP-20261023-003
-  - H2-OPP-20261023-003
-  - H3-OPP-20261023-003
-  statement: Si Airbnb cumple sus objetivos de crecimiento y rentabilidad, la valoración
-    relativa de sus acciones mejorará frente a un grupo comparable de plataformas
-    de viajes.
+  statement: Airbnb conservará crecimiento de ingresos de al menos un 8% interanual
+    en el trimestre terminado el 2027-09-30, señal de que la monetización de la plataforma
+    no se debilita frente al crecimiento de reservas.
   status: ACTIVE
   ticker: ABNB
   version: 1
