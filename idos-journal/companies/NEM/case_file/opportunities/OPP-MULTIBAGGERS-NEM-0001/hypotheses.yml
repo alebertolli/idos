@@ -1,152 +1,148 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: La producción atribuible de oro de 2027 resulta inferior al 95% de
-      la de 2026.
+  - condition: La producción atribuible de oro de los primeros nueve meses de 2027
+      resulta inferior al 95% de la registrada en los primeros nueve meses de 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía informa una interrupción, reducción de capacidad o revisión
-      de guía que haga improbable alcanzar ese umbral.
+  - condition: Newmont reduce su guía de producción de oro para 2027 en más del 5%
+      respecto de la guía inicial publicada para ese año.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La producción atribuible de oro de 2027 resulta inferior al 95% de la de 2026.
-  - La compañía informa una interrupción, reducción de capacidad o revisión de guía
-    que haga improbable alcanzar ese umbral.
+  - La producción atribuible de oro de los primeros nueve meses de 2027 resulta inferior
+    al 95% de la registrada en los primeros nueve meses de 2026.
+  - Newmont reduce su guía de producción de oro para 2027 en más del 5% respecto de
+    la guía inicial publicada para ese año.
   horizon: medio
   id: H1-OPP-MULTIBAGGERS-NEM-0001
   opportunity_id: OPP-MULTIBAGGERS-NEM-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 0.95
+    deadline: '2027-12-02'
+    expected: 0.0
     met: null
-    metric: Producción atribuible de oro 2027 / producción atribuible de oro 2026
-    prediction: La producción atribuible de oro de 2027 será al menos el 95% de la
-      producción atribuible de 2026, usando en ambos años la misma definición reportada
-      por Newmont.
-    unit: ratio mínimo
-  priority: important
+    metric: Cambio interanual en producción atribuible de oro acumulada durante los
+      primeros nueve meses
+    prediction: La producción atribuible de oro acumulada entre el 2027-01-01 y el
+      2027-09-30 será como mínimo el 95% y como máximo el 105% de la producción atribuible
+      de oro del mismo periodo de 2026.
+    unit: porcentaje; rango aceptable de -5% a +5%
+  priority: critical
   probability: 0.5
-  rationale: La compañía opera una cartera de activos diversificada, pero la información
-    disponible no incluye producción, planes mineros ni reservas. La hipótesis supone
-    que el crecimiento reciente de ingresos y FCF no depende de una expansión productiva
-    difícil de sostener; debe contrastarse con los resultados operativos y la guía
-    de la compañía.
-  review_trigger: Dejar de creerla si, antes del 2027-09-30, la guía vigente implica
-    una producción de 2027 inferior al 95% de la producción de 2026, o si un informe
-    operativo confirma una pérdida persistente de producción que no pueda recuperarse
-    durante el año.
+  rationale: La tesis considera que los resultados financieros recientes podrían sostenerse,
+    pero la información disponible no incluye producción, reservas ni planes de mina.
+    Por eso, la estabilidad de la producción debe comprobarse directamente en los
+    informes operativos; no se presume que los márgenes recientes garanticen continuidad.
+  review_trigger: Dejar de creerla si un informe trimestral publicado antes del 2027-12-02
+    muestra una caída interanual acumulada superior al 5% en producción atribuible
+    de oro, o si la empresa anuncia una reducción de guía superior al 5%.
   secondary_hypotheses: []
-  statement: Newmont mantendrá en 2027 una producción atribuible de oro cercana a
-    la de 2026, sin una contracción material.
+  statement: Newmont mantendrá una producción de oro relativamente estable durante
+    los primeros nueve meses de 2027, sin una caída material frente al mismo periodo
+    de 2026.
   status: ACTIVE
   ticker: NEM
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El FCF comparable de 2027 es inferior al 105% del FCF comparable de
-      2026.
+  - condition: El margen de FCF de los cuatro trimestres terminados el 2027-09-30
+      es inferior al 10%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El aumento del FCF depende de una reducción temporal del capital de
-      trabajo o de recortes de inversión que la compañía no mantenga en su guía posterior.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El FCF de 2027 es negativo.
+  - condition: Newmont registra flujo de caja libre negativo en dos trimestres consecutivos
+      antes del 2027-09-30.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El FCF comparable de 2027 es inferior al 105% del FCF comparable de 2026.
-  - El aumento del FCF depende de una reducción temporal del capital de trabajo o
-    de recortes de inversión que la compañía no mantenga en su guía posterior.
-  - El FCF de 2027 es negativo.
+  - El margen de FCF de los cuatro trimestres terminados el 2027-09-30 es inferior
+    al 10%.
+  - Newmont registra flujo de caja libre negativo en dos trimestres consecutivos antes
+    del 2027-09-30.
   horizon: medio
   id: H2-OPP-MULTIBAGGERS-NEM-0001
   opportunity_id: OPP-MULTIBAGGERS-NEM-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 1.05
+    deadline: '2027-12-02'
+    expected: 10.0
     met: null
-    metric: FCF comparable 2027 / FCF comparable 2026
-    prediction: El FCF reportado para 2027 será al menos 1,05 veces el FCF reportado
-      para 2026, comparando la misma definición de FCF y excluyendo ajustes no recurrentes
-      solo si la compañía los identifica y cuantifica.
-    unit: ratio mínimo
+    metric: Margen de flujo de caja libre TTM
+    prediction: El margen de flujo de caja libre acumulado en los cuatro trimestres
+      terminados el 2027-09-30 será igual o superior al 10% de los ingresos del mismo
+      periodo.
+    unit: porcentaje de los ingresos TTM
   priority: critical
   probability: 0.5
-  rationale: El contexto reporta crecimiento reciente del FCF y márgenes brutos elevados,
-    pero no aporta cifras de costes, inversiones, precios realizados ni capital de
-    trabajo. La hipótesis plantea que la generación de caja puede continuar; la atribución
-    a operaciones, precios o inversión deberá verificarse con las divulgaciones de
-    la empresa.
-  review_trigger: Dejar de creerla si, al cierre del tercer trimestre de 2027, el
-    FCF acumulado y la guía anual actualizada hacen improbable que el FCF comparable
-    de 2027 alcance el 105% del de 2026.
+  rationale: La información de corte señala que el margen de FCF TTM mejoró hasta
+    el 2026-09-30, pero no aporta costos unitarios, necesidades de reinversión ni
+    otros datos para evaluar su sostenibilidad. Un margen de FCF positivo y superior
+    al umbral propuesto sería evidencia observable de que la generación de caja no
+    dependió exclusivamente de un resultado puntual.
+  review_trigger: Dejar de creerla cuando un informe publicado antes del 2027-12-02
+    muestre un margen de FCF TTM inferior al 10% o dos trimestres consecutivos de
+    FCF negativo.
   secondary_hypotheses:
   - H1-OPP-MULTIBAGGERS-NEM-0001
-  statement: Newmont convertirá el desempeño reciente de FCF en un aumento del FCF
-    anual en 2027, sin depender únicamente de mayores precios de los metales.
+  statement: Newmont conservará una generación de flujo de caja libre significativa
+    en relación con sus ingresos durante los cuatro trimestres que terminan el 2027-09-30.
   status: ACTIVE
   ticker: NEM
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de NEM menos la variación del precio spot del
-      oro es inferior a 5 puntos porcentuales.
+  - condition: La diferencia entre la rentabilidad total de NEM y la de GDX durante
+      el periodo es inferior a 10 puntos porcentuales.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: NEM registra una rentabilidad total negativa aunque el oro no caiga
-      en el mismo período.
+  - condition: La rentabilidad total de NEM es inferior a la de GDX al 2027-12-02.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de NEM menos la variación del precio spot del oro es inferior
-    a 5 puntos porcentuales.
-  - NEM registra una rentabilidad total negativa aunque el oro no caiga en el mismo
-    período.
+  - La diferencia entre la rentabilidad total de NEM y la de GDX durante el periodo
+    es inferior a 10 puntos porcentuales.
+  - La rentabilidad total de NEM es inferior a la de GDX al 2027-12-02.
   horizon: medio
   id: H3-OPP-MULTIBAGGERS-NEM-0001
   opportunity_id: OPP-MULTIBAGGERS-NEM-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-22'
-    expected: 5.0
+    deadline: '2027-12-02'
+    expected: 10.0
     met: null
-    metric: Rentabilidad total de NEM menos variación del precio spot del oro
-    prediction: Entre el 2026-11-22 y el 2027-11-22, la rentabilidad total de NEM
-      en dólares estadounidenses, incluidos dividendos, superará en al menos 5 puntos
-      porcentuales la variación del precio spot del oro en dólares durante el mismo
-      período.
-    unit: puntos porcentuales como mínimo
+    metric: Rentabilidad total de NEM menos rentabilidad total de GDX
+    prediction: La rentabilidad total de NEM entre el 2026-12-02 y el 2027-12-02 superará
+      la rentabilidad total de GDX en al menos 10 puntos porcentuales, incluyendo
+      dividendos y usando precios de cierre ajustados.
+    unit: puntos porcentuales en 12 meses
   priority: important
   probability: 0.5
-  rationale: 'El contexto indica crecimiento reciente de ingresos y FCF, pero advierte
-    que la diferencia entre cotización y consenso no prueba infravaloración. Esta
-    hipótesis no presupone un valor razonable: propone una prueba relativa frente
-    al oro, cuya evolución es un impulsor central de los ingresos de un productor
-    aurífero. Los costes, la producción, el riesgo operativo y la valoración pueden
-    impedir ese rendimiento superior.'
-  review_trigger: Dejar de creerla si, al 2027-08-22, el rendimiento relativo acumulado
-    de NEM frente al oro es inferior a -10 puntos porcentuales y no existe una recuperación
-    de producción o FCF confirmada por resultados publicados.
+  rationale: El paquete disponible no permite determinar qué expectativas están incorporadas
+    en el precio ni calcular una valoración fundamental. Por ello, la hipótesis de
+    mercado se formula como una comparación relativa verificable, no como una afirmación
+    de que la acción esté infravalorada. La continuidad de la producción y del FCF
+    podría respaldar una rentabilidad relativa superior, aunque también dependerá
+    de factores externos y de las expectativas del mercado.
+  review_trigger: Abandonar la hipótesis si, al 2027-06-02, NEM acumula una rentabilidad
+    total inferior a GDX por más de 15 puntos porcentuales y los informes disponibles
+    no muestran una mejora operacional o financiera que permita revertir esa brecha
+    antes del objetivo.
   secondary_hypotheses:
   - H1-OPP-MULTIBAGGERS-NEM-0001
   - H2-OPP-MULTIBAGGERS-NEM-0001
-  statement: Durante los próximos 12 meses, la rentabilidad total de NEM superará
-    la variación del precio del oro en dólares estadounidenses, señal de que el mercado
-    reconocerá parte de la mejora de caja sin exigir una expansión productiva extraordinaria.
+  statement: Durante los 12 meses posteriores a la fecha de corte, la rentabilidad
+    total de la acción de Newmont superará la del ETF VanEck Gold Miners (GDX), lo
+    que sería compatible con una mejora relativa de la valoración del negocio frente
+    a sus pares.
   status: ACTIVE
   ticker: NEM
   version: 1

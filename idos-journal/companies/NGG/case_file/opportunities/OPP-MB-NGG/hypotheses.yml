@@ -1,146 +1,6 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: La base de activos regulados consolidada aumenta menos de un 5% en
-      términos reales frente al 2026-03-31.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La compañía no publica datos suficientes para calcular una comparación
-      consolidada y comparable en esa fecha.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - La base de activos regulados consolidada aumenta menos de un 5% en términos reales
-    frente al 2026-03-31.
-  - La compañía no publica datos suficientes para calcular una comparación consolidada
-    y comparable en esa fecha.
-  horizon: medio
-  id: H1-OPP-MB-NGG
-  opportunity_id: OPP-MB-NGG
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-06-30'
-    expected: 5.0
-    met: null
-    metric: Crecimiento real acumulado de la base de activos regulados consolidada
-    prediction: A más tardar el 2028-06-30, la última información anual disponible
-      mostrará que la base de activos regulados consolidada aumentó al menos un 5%
-      en términos reales frente al ejercicio terminado el 2026-03-31.
-    unit: '% mínimo frente al 2026-03-31'
-  priority: important
-  probability: 0.5
-  rationale: La inversión en transmisión y distribución puede ampliar la base sobre
-    la que se reconocen ingresos regulados. Sin embargo, la información disponible
-    no permite verificar el plan de inversión ni los retornos obtenidos; por ello,
-    el crecimiento de la base de activos debe comprobarse en las publicaciones de
-    la compañía.
-  review_trigger: Dejar de creerla si la información anual publicada antes del 2028-06-30
-    muestra crecimiento real inferior al 5%, o si la compañía deja de divulgar datos
-    comparables sobre la base de activos.
-  secondary_hypotheses: []
-  statement: La base de activos regulados de National Grid crecerá en términos reales
-    durante los próximos dos ejercicios, reflejando la ejecución de inversiones en
-    redes.
-  status: ACTIVE
-  ticker: NGG
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: La deuda neta comparable al 2027-03-31 aumenta menos de un 5% frente
-      al 2026-03-31.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La deuda neta comparable disminuye frente al 2026-03-31.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - La deuda neta comparable al 2027-03-31 aumenta menos de un 5% frente al 2026-03-31.
-  - La deuda neta comparable disminuye frente al 2026-03-31.
-  horizon: corto
-  id: H2-OPP-MB-NGG
-  opportunity_id: OPP-MB-NGG
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-06-30'
-    expected: 5.0
-    met: null
-    metric: Variación interanual de la deuda neta
-    prediction: En la información anual publicada a más tardar el 2027-06-30, la deuda
-      neta reportada será al menos un 5% superior a la cifra comparable del 2026-03-31.
-    unit: '% mínimo'
-  priority: critical
-  probability: 0.5
-  rationale: El contexto disponible indica FCF TTM negativo y aumento de deuda neta.
-    Si las inversiones exceden el efectivo generado por las operaciones, la diferencia
-    puede financiarse con más deuda, aunque la financiación de capital u otros cambios
-    podrían moderar ese efecto.
-  review_trigger: Dejar de creerla cuando se publiquen los resultados anuales correspondientes
-    al 2027-03-31 si muestran un aumento de deuda neta inferior al 5%, o una reducción.
-  secondary_hypotheses:
-  - H1-OPP-MB-NGG
-  statement: El flujo de caja libre negativo y las inversiones en redes seguirán presionando
-    al alza la deuda neta de National Grid durante el ejercicio terminado el 2027-03-31.
-  status: ACTIVE
-  ticker: NGG
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: La compañía divulga un retorno sobre capital empleado superior a su
-      coste de capital declarado para el ejercicio terminado el 2028-03-31.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La compañía demuestra con datos comparables que el retorno incremental
-      de las inversiones en redes supera el coste de capital.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - La compañía divulga un retorno sobre capital empleado superior a su coste de capital
-    declarado para el ejercicio terminado el 2028-03-31.
-  - La compañía demuestra con datos comparables que el retorno incremental de las
-    inversiones en redes supera el coste de capital.
-  horizon: medio
-  id: H3-OPP-MB-NGG
-  opportunity_id: OPP-MB-NGG
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-06-30'
-    expected: 0.0
-    met: null
-    metric: Diferencia entre retorno sobre capital empleado y coste de capital declarado
-    prediction: A más tardar el 2028-06-30, National Grid no habrá divulgado para
-      el ejercicio terminado el 2028-03-31 un retorno sobre capital empleado superior
-      a su coste de capital declarado para ese ejercicio, calculado sobre una base
-      comparable.
-    unit: puntos porcentuales o menos
-  priority: important
-  probability: 0.5
-  rationale: 'La expansión de activos regulados no garantiza creación de valor para
-    los accionistas: los retornos dependen de los marcos regulatorios, la ejecución
-    de proyectos, los costes y la financiación. El FCF TTM negativo y el aumento reportado
-    de deuda neta hacen necesario verificar tanto la rentabilidad como la conversión
-    de inversiones en ingresos.'
-  review_trigger: Dejar de creerla si los resultados publicados antes del 2028-06-30
-    muestran un retorno sobre capital empleado superior al coste de capital declarado,
-    o evidencia comparable de retornos incrementales superiores a dicho coste.
-  secondary_hypotheses:
-  - H1-OPP-MB-NGG
-  - H2-OPP-MB-NGG
-  statement: El gasto de capital en redes no se traducirá de forma suficiente en retornos
-    reconocidos para compensar el coste de capital y la presión financiera.
-  status: ACTIVE
-  ticker: NGG
-  version: 1
-- confidence: 0.0
-  falsification:
   - condition: La rentabilidad total de NGG iguala o supera la del FTSE All-Share
       en el periodo.
     metric: ''
@@ -184,6 +44,155 @@ hypotheses:
   - H3-OPP-MB-NGG
   statement: La acción de NGG obtendrá una rentabilidad total inferior a la del mercado
     británico amplio durante los 12 meses posteriores a la fecha de corte.
+  status: ACTIVE
+  ticker: NGG
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La base de activos regulados combinada crece menos de 5% interanual
+      o la compañía no publica una métrica comparable.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La compañía no identifica retornos permitidos o mecanismos regulatorios
+      aplicables a la inversión que impulsa ese crecimiento.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La base de activos regulados combinada crece menos de 5% interanual o la compañía
+    no publica una métrica comparable.
+  - La compañía no identifica retornos permitidos o mecanismos regulatorios aplicables
+    a la inversión que impulsa ese crecimiento.
+  horizon: corto
+  id: H1-OPP-MB-NGG
+  opportunity_id: OPP-MB-NGG
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-06-30'
+    expected: 5.0
+    met: null
+    metric: Crecimiento interanual de la base de activos regulados combinada o métrica
+      equivalente
+    prediction: En su próxima actualización anual de resultados publicada hasta 2027-06-30,
+      la compañía informará un crecimiento interanual de al menos 5% en la base de
+      activos regulados combinada de Reino Unido y Estados Unidos, o en la métrica
+      equivalente que utilice para esos activos, y proporcionará una estimación de
+      los retornos permitidos aplicables a la inversión.
+    unit: '% mínimo'
+  priority: critical
+  probability: 0.5
+  rationale: La expansión de redes puede elevar los activos que generan ingresos regulados.
+    Sin embargo, la información disponible no cuantifica el plan de inversión, el
+    crecimiento de la base de activos ni los retornos incrementales; por ello, esta
+    hipótesis se limita a un umbral verificable en la próxima actualización corporativa.
+  review_trigger: Dejar de creerla si la actualización anual publicada hasta 2027-06-30
+    no muestra crecimiento de al menos 5% ni ofrece una métrica comparable con retornos
+    regulatorios identificables.
+  secondary_hypotheses: []
+  statement: National Grid aumentará su base de activos regulados mediante la ejecución
+    de inversiones en redes, pero la evidencia solo respaldará la tesis de crecimiento
+    si la compañía comunica un avance cuantificable y retornos regulatorios asociados.
+  status: ACTIVE
+  ticker: NGG
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El flujo de caja libre acumulado de los doce meses hasta 2027-09-30
+      es igual o superior a cero.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La deuda neta al 2027-09-30 es menos de 5% superior a la del 2026-09-30
+      o disminuye, con definiciones contables comparables.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El flujo de caja libre acumulado de los doce meses hasta 2027-09-30 es igual o
+    superior a cero.
+  - La deuda neta al 2027-09-30 es menos de 5% superior a la del 2026-09-30 o disminuye,
+    con definiciones contables comparables.
+  horizon: medio
+  id: H2-OPP-MB-NGG
+  opportunity_id: OPP-MB-NGG
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-09-30'
+    expected: 5.0
+    met: null
+    metric: Variación interanual de la deuda neta al cierre
+    prediction: En el período de doce meses terminado el 2027-09-30, el flujo de caja
+      libre acumulado —definido como flujo de caja operativo menos inversiones de
+      capital— será negativo y la deuda neta al cierre será al menos 5% superior a
+      la del 2026-09-30, usando definiciones consistentes.
+    unit: '% mínimo'
+  priority: critical
+  probability: 0.5
+  rationale: El contexto indica que el flujo de caja libre reportado es negativo y
+    que la deuda neta implícita en el historial de efectivo neto aumentó hasta el
+    período terminado el 2026-09-30. Si el gasto de capital continúa sin una generación
+    de caja suficiente, la financiación externa o el uso de caja tenderán a aumentar
+    el endeudamiento.
+  review_trigger: Dejar de creerla si los resultados correspondientes a los doce meses
+    terminados el 2027-09-30 muestran flujo de caja libre no negativo o deuda neta
+    inferior al umbral previsto.
+  secondary_hypotheses:
+  - H1-OPP-MB-NGG
+  statement: La inversión en redes mantendrá el flujo de caja libre negativo y elevará
+    la deuda neta implícita de National Grid durante los próximos doce meses, aumentando
+    la presión sobre la financiación.
+  status: ACTIVE
+  ticker: NGG
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El retorno total de NGG iguala o supera el del FTSE All-Share en el
+      período indicado.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: NGG supera al índice por más de 5 puntos porcentuales, incluso si el
+      flujo de caja libre sigue siendo negativo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El retorno total de NGG iguala o supera el del FTSE All-Share en el período indicado.
+  - NGG supera al índice por más de 5 puntos porcentuales, incluso si el flujo de
+    caja libre sigue siendo negativo.
+  horizon: medio
+  id: H3-OPP-MB-NGG
+  opportunity_id: OPP-MB-NGG
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-02'
+    expected: -5.0
+    met: null
+    metric: Diferencia entre el retorno total de NGG y el del FTSE All-Share
+    prediction: Entre el cierre del 2026-12-02 y el 2027-12-02, el retorno total de
+      NGG, incluidos dividendos, será al menos 5 puntos porcentuales inferior al retorno
+      total del FTSE All-Share, medidos ambos en libras esterlinas.
+    unit: puntos porcentuales o menos
+  priority: important
+  probability: 0.5
+  rationale: El flujo de caja libre negativo y el aumento reciente de la deuda neta
+    implícita plantean riesgos de financiación, mientras que la información disponible
+    no permite confirmar retornos adecuados sobre la inversión. Si estos riesgos no
+    se despejan con datos verificables, pueden limitar la valoración relativa de la
+    acción; esta es una hipótesis sobre el mercado, no una afirmación de que actualmente
+    exista una infravaloración.
+  review_trigger: Dejar de creerla el 2027-12-02 si la diferencia de retorno total
+    de NGG frente al FTSE All-Share es igual o superior a cero puntos porcentuales.
+  secondary_hypotheses:
+  - H1-OPP-MB-NGG
+  - H2-OPP-MB-NGG
+  statement: La incertidumbre sobre la financiación de la inversión y los retornos
+    incrementales pesará sobre la rentabilidad bursátil de NGG frente al mercado durante
+    los próximos doce meses.
   status: ACTIVE
   ticker: NGG
   version: 1

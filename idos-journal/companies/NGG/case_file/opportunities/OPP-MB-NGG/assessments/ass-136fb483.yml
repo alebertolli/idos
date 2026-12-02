@@ -1,0 +1,35 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Empresa regulada de redes eléctricas y gas; investigación fundamental
+  requerida'
+- 'Market error: No se valida un error de valoración. Los objetivos de analistas son
+  referencias observadas, no una estimación intrínseca propia, y faltan datos de retornos
+  sobre capital y valoración.'
+- 'Thesis: National Grid opera redes de transmisión y distribución en Reino Unido
+  y Estados Unidos, un modelo en el que la expansión de activos podría sostener el
+  crecimiento si la inversión se ejecuta y obtiene'
+generated_at: '2026-12-02T11:27:41.346314-03:00'
+id: ass-136fb483
+recommendation: REVIEW
+risks:
+- analisis: StockAnalysis reporta FCF TTM negativo al 2026-09-30; su historial también
+    muestra valores negativos en FY 2025 y FY 2026. El paquete no detalla necesidades
+    de financiación ni calendario de vencimientos.
+  riesgo: Financiación e intensidad de capital
+- analisis: El historial de efectivo neto reporta -49.284 en el período terminado
+    el 2026-09-30, y la razón corriente reportada es 0,62 para ese período. Las unidades
+    del efectivo neto y de EBITDA no son compatibles en la evidencia suministrada
+    para calcular deuda neta/EBITDA.
+  riesgo: Apalancamiento y liquidez
+- analisis: No hay evidencia del paquete sobre retornos incrementales sobre capital,
+    tarifas reguladas, incentivos, límites de inversión o cambios regulatorios; por
+    tanto, la creación de valor de la reinversión no puede validarse.
+  riesgo: Retornos y marco regulatorio no verificados
+- analisis: La cifra de FCF TTM aparece como -3.710 millones en estadísticas y -2.850
+    en el historial financiero del mismo proveedor. No se reconcilian las cifras y
+    se excluyen cálculos que dependen de ellas.
+  riesgo: Calidad y comparabilidad de datos
+score: 52
+status: COMPLETED
+version: '3.0'

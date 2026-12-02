@@ -50,147 +50,142 @@ hypotheses:
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento interanual en moneda constante es inferior al 25% en
-      dos o más de esos tres trimestres.
+  - condition: Los ingresos TTM reportados al 2027-06-30 son inferiores a USD 381.090
+      millones.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Microsoft deja de divulgar una métrica comparable de crecimiento de
-      Azure y otros servicios en la nube, impidiendo verificar la predicción.
+  - condition: El crecimiento interanual de ingresos TTM al 2027-06-30 es inferior
+      al 10%.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El crecimiento interanual en moneda constante es inferior al 25% en dos o más
-    de esos tres trimestres.
-  - Microsoft deja de divulgar una métrica comparable de crecimiento de Azure y otros
-    servicios en la nube, impidiendo verificar la predicción.
+  - Los ingresos TTM reportados al 2027-06-30 son inferiores a USD 381.090 millones.
+  - El crecimiento interanual de ingresos TTM al 2027-06-30 es inferior al 10%.
   horizon: medio
   id: H1-OPP-MB-MSFT
   opportunity_id: OPP-MB-MSFT
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-08-31'
-    expected: 2.0
+    deadline: '2027-06-30'
+    expected: 381090.0
     met: null
-    metric: Trimestres con crecimiento interanual de ingresos de Azure y otros servicios
-      en la nube en moneda constante igual o superior al 25%
-    prediction: En al menos dos de los tres trimestres fiscales de Microsoft que terminen
-      entre 2026-12-31 y 2027-06-30, el crecimiento interanual de los ingresos de
-      Azure y otros servicios en la nube, en moneda constante y según la métrica divulgada
-      por Microsoft, será de al menos 25%.
-    unit: trimestres de 3
+    metric: Ingresos TTM
+    prediction: Al 2027-06-30, los ingresos TTM serán al menos un 10% superiores a
+      USD 346.445 millones, es decir, alcanzarán al menos USD 381.090 millones.
+    unit: USD millones
   priority: critical
   probability: 0.5
-  rationale: La escala y rentabilidad bruta de Microsoft pueden facilitar la expansión
-    de sus servicios en la nube, pero la evidencia disponible no permite confirmar
-    la demanda, la penetración ni la durabilidad de esa expansión. Esta hipótesis
-    pone a prueba directamente la continuidad del crecimiento del negocio.
-  review_trigger: Dejar de creerla cuando se publiquen los resultados del trimestre
-    terminado el 2027-06-30 si el umbral del 25% no se alcanzó en al menos dos de
-    los tres trimestres evaluados.
+  rationale: La base disponible registra ingresos TTM de USD 346.445 millones al 2026-09-30,
+    pero no identifica impulsores por segmento. La hipótesis plantea que la expansión
+    del negocio agregado continuará; no presupone qué segmento la impulsará.
+  review_trigger: Dejar de creerla si los ingresos TTM publicados para el periodo
+    terminado el 2027-03-31 muestran crecimiento interanual inferior al 8%, o, como
+    máximo, si al 2027-06-30 no se cumple el umbral de USD 381.090 millones.
   secondary_hypotheses: []
-  statement: Microsoft mantendrá un crecimiento elevado en Azure y otros servicios
-    en la nube durante los próximos tres trimestres reportados.
+  statement: Microsoft mantendrá un crecimiento de ingresos de doble dígito, señal
+    de que la expansión del negocio no depende únicamente de los resultados ya reflejados
+    en el TTM al 2026-09-30.
   status: ACTIVE
   ticker: MSFT
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El FCF del ejercicio fiscal 2027 crece menos del 10% frente al del
-      ejercicio fiscal 2026.
+  - condition: El FCF TTM al 2027-06-30 es inferior a USD 65.000 millones.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El FCF del ejercicio fiscal 2027 es igual o inferior al del ejercicio
-      fiscal 2026.
+  - condition: El margen de FCF TTM al 2027-06-30 es inferior a 16,5%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El FCF aumenta, pero el crecimiento de ingresos y caja se acompaña
+      de una caída persistente del margen durante dos trimestres consecutivos.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El FCF del ejercicio fiscal 2027 crece menos del 10% frente al del ejercicio fiscal
-    2026.
-  - El FCF del ejercicio fiscal 2027 es igual o inferior al del ejercicio fiscal 2026.
+  - El FCF TTM al 2027-06-30 es inferior a USD 65.000 millones.
+  - El margen de FCF TTM al 2027-06-30 es inferior a 16,5%.
+  - El FCF aumenta, pero el crecimiento de ingresos y caja se acompaña de una caída
+    persistente del margen durante dos trimestres consecutivos.
   horizon: medio
   id: H2-OPP-MB-MSFT
   opportunity_id: OPP-MB-MSFT
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-09-30'
-    expected: 10.0
+    deadline: '2027-06-30'
+    expected: 70000.0
     met: null
-    metric: Crecimiento interanual del flujo de caja libre del ejercicio fiscal 2027
-    prediction: El flujo de caja libre del ejercicio fiscal 2027, definido como flujo
-      de caja operativo menos adiciones a propiedades y equipo, será al menos un 10%
-      superior al del ejercicio fiscal 2026, según los estados financieros anuales
-      publicados por Microsoft.
-    unit: porcentaje mínimo
+    metric: FCF TTM
+    prediction: Al 2027-06-30, el FCF TTM será de al menos USD 70.000 millones y el
+      margen de FCF TTM será de al menos 17,5%.
+    unit: USD millones
   priority: critical
   probability: 0.5
-  rationale: La tesis requiere que la generación de caja cubra las necesidades de
-    reinversión; sin embargo, la evidencia disponible no identifica las causas de
-    la contracción reciente del FCF ni permite atribuirla a una inversión concreta.
-    Comparar el FCF anual con el ejercicio fiscal anterior permitirá comprobar si
-    la conversión de resultados en caja mejora, sin presuponer qué explica el cambio.
-  review_trigger: Dejar de creerla cuando Microsoft publique sus resultados anuales
-    del ejercicio fiscal 2027 si el crecimiento interanual del FCF es inferior al
-    10%.
+  rationale: El FCF TTM disponible es USD 59.957 millones al 2026-09-30, equivalente
+    a aproximadamente 17,3% de los ingresos TTM. Un aumento del FCF junto con un margen
+    sostenido permitiría evaluar si el crecimiento se traduce en caja, aunque la evidencia
+    disponible no detalla inversión, capital de trabajo ni retornos sobre capital.
+  review_trigger: Dejar de creerla si el FCF TTM reportado al 2027-03-31 es inferior
+    a USD 63.000 millones o si su margen cae por debajo de 16,5%; en cualquier caso,
+    reevaluar definitivamente con los resultados disponibles al 2027-06-30.
   secondary_hypotheses:
   - H1-OPP-MB-MSFT
-  statement: Microsoft convertirá el crecimiento de sus ingresos y beneficios en una
-    recuperación del flujo de caja libre durante el ejercicio fiscal 2027.
+  statement: El crecimiento de ingresos se convertirá en una mejora del flujo de caja
+    libre, llevando el FCF TTM a por lo menos USD 70.000 millones sin deterioro sustancial
+    del margen de FCF.
   status: ACTIVE
   ticker: MSFT
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de MSFT menos la del Nasdaq-100 es inferior a
-      5 puntos porcentuales en el periodo.
+  - condition: La capitalización bursátil al cierre del 2027-12-02 dividida por el
+      FCF TTM reportado más reciente es inferior a 30 veces.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La rentabilidad total de MSFT es inferior o igual a la del Nasdaq-100
-      durante el periodo.
+  - condition: El múltiplo cae por debajo de 30 veces durante al menos 20 sesiones
+      bursátiles consecutivas antes de la fecha objetivo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de MSFT menos la del Nasdaq-100 es inferior a 5 puntos porcentuales
-    en el periodo.
-  - La rentabilidad total de MSFT es inferior o igual a la del Nasdaq-100 durante
-    el periodo.
+  - La capitalización bursátil al cierre del 2027-12-02 dividida por el FCF TTM reportado
+    más reciente es inferior a 30 veces.
+  - El múltiplo cae por debajo de 30 veces durante al menos 20 sesiones bursátiles
+    consecutivas antes de la fecha objetivo.
   horizon: medio
   id: H3-OPP-MB-MSFT
   opportunity_id: OPP-MB-MSFT
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-21'
-    expected: 5.0
+    deadline: '2027-12-02'
+    expected: 30.0
     met: null
-    metric: Rentabilidad total relativa de MSFT frente al Nasdaq-100
-    prediction: Entre el cierre del mercado del 2026-11-21 y el cierre del 2027-11-21,
-      la rentabilidad total de MSFT, incluidos dividendos, superará la rentabilidad
-      total del Nasdaq-100 en al menos 5 puntos porcentuales. Si alguna fecha no es
-      día hábil, se utilizará el cierre del día hábil inmediatamente anterior.
-    unit: puntos porcentuales mínimos
+    metric: Capitalización bursátil / FCF TTM
+    prediction: Al 2027-12-02, la capitalización bursátil de Microsoft dividida por
+      su FCF TTM más reciente será igual o superior a 30 veces.
+    unit: veces
   priority: important
   probability: 0.5
-  rationale: Si Microsoft sostiene el crecimiento de su negocio y convierte una mayor
-    proporción de sus resultados en caja, esos avances pueden respaldar el desempeño
-    relativo de la acción. La evidencia disponible no permite determinar la valoración
-    actual ni anticipar cuánto de esas expectativas está reflejado en el precio; por
-    eso la predicción se limita a un resultado de mercado verificable.
-  review_trigger: Dejar de creerla al cierre del 2027-11-21 si la rentabilidad total
-    relativa de MSFT frente al Nasdaq-100 es inferior a 5 puntos porcentuales.
+  rationale: La tesis plantea que la valoración depende de sostener el crecimiento
+    y generar FCF suficiente. Como no se aportan precio, capitalización bursátil ni
+    estimaciones de analistas, esta hipótesis se limita a una prueba futura y verificable
+    de capitalización bursátil sobre FCF TTM, sin afirmar cuál es el múltiplo actual.
+  review_trigger: Dejar de creerla si el múltiplo capitalización bursátil/FCF TTM
+    permanece por debajo de 30 veces durante 20 sesiones bursátiles consecutivas,
+    o si al 2027-12-02 no alcanza ese umbral.
   secondary_hypotheses:
   - H1-OPP-MB-MSFT
   - H2-OPP-MB-MSFT
-  statement: La rentabilidad total de la acción de Microsoft superará la del Nasdaq-100
-    durante los próximos doce meses, lo que será compatible con que el mercado siga
-    reconociendo valor en su capacidad de crecimiento y generación de caja.
+  statement: El mercado seguirá asignando a Microsoft una valoración elevada respecto
+    de su generación de caja, consistente con la expectativa de que el crecimiento
+    y la conversión a FCF sean duraderos.
   status: ACTIVE
   ticker: MSFT
   version: 1

@@ -1,189 +1,182 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: La ocupación publicada para el cuarto trimestre de 2027 es inferior
-      al 98,0%.
+  - condition: La ocupación económica reportada para el cuarto trimestre de 2027 es
+      inferior a 98,0%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La ocupación cae por debajo del 97,0% en dos trimestres consecutivos
-      antes de la fecha objetivo.
+  - condition: La empresa informa una caída de al menos 1,0 punto porcentual en la
+      ocupación respecto del cuarto trimestre de 2026.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La ocupación publicada para el cuarto trimestre de 2027 es inferior al 98,0%.
-  - La ocupación cae por debajo del 97,0% en dos trimestres consecutivos antes de
-    la fecha objetivo.
+  - La ocupación económica reportada para el cuarto trimestre de 2027 es inferior
+    a 98,0%.
+  - La empresa informa una caída de al menos 1,0 punto porcentual en la ocupación
+    respecto del cuarto trimestre de 2026.
   horizon: medio
   id: H1-OPP-MB-O
   opportunity_id: OPP-MB-O
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-02-29'
+    deadline: '2028-03-31'
     expected: 98.0
     met: null
-    metric: Ocupación de la cartera
+    metric: Ocupación económica de la cartera
     prediction: En el informe correspondiente al cuarto trimestre de 2027, la ocupación
-      de la cartera será igual o superior al 98,0%, medida según la definición de
-      la compañía.
-    unit: porcentaje mínimo
+      económica de la cartera será de al menos 98,0%.
+    unit: '%'
   priority: important
   probability: 0.5
-  rationale: La compañía posee una cartera de más de 15.500 propiedades en Estados
-    Unidos y Europa a 2026-06-30. La diversificación puede amortiguar vacantes individuales,
-    aunque el contexto disponible no aporta una tasa de ocupación reciente que confirme
-    esta hipótesis.
-  review_trigger: Dejar de creerla si la ocupación cae por debajo del 97,0% en dos
-    trimestres consecutivos, o si la compañía anuncia una reducción material de su
-    previsión de ocupación antes del 2028-02-29.
+  rationale: El modelo de arrendamiento de largo plazo y la diversificación de más
+    de 15.500 propiedades en varios países pueden amortiguar vacantes individuales.
+    La tesis se debilitaría si la expansión viniera acompañada de deterioro persistente
+    en la ocupación.
+  review_trigger: Dejar de creerla si la ocupación reportada cae por debajo de 98,0%
+    en dos informes trimestrales consecutivos, o si la empresa anuncia una revisión
+    a la baja de su previsión de ocupación por deterioro de arrendatarios.
   secondary_hypotheses: []
-  statement: La cartera de Realty Income mantendrá una ocupación elevada durante el
-    próximo año, apoyada por la diversificación de inquilinos y la demanda de ubicaciones
-    comerciales.
+  statement: Realty Income mantendrá una ocupación elevada, lo que permitirá sostener
+    la continuidad de los ingresos por alquiler pese a la expansión de su cartera.
   status: ACTIVE
   ticker: O
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La compañía informa crecimiento interanual de ingresos por alquiler
-      comparables inferior al 1,0% para 2027.
+  - condition: El AFFO por acción diluido de 2027 crece menos de 2,0% frente a 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La métrica comparable es negativa durante dos trimestres consecutivos
-      de 2027.
+  - condition: El AFFO por acción diluido de 2027 es inferior al de 2026.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La compañía informa crecimiento interanual de ingresos por alquiler comparables
-    inferior al 1,0% para 2027.
-  - La métrica comparable es negativa durante dos trimestres consecutivos de 2027.
+  - El AFFO por acción diluido de 2027 crece menos de 2,0% frente a 2026.
+  - El AFFO por acción diluido de 2027 es inferior al de 2026.
   horizon: medio
   id: H2-OPP-MB-O
   opportunity_id: OPP-MB-O
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-02-29'
-    expected: 1.0
+    deadline: '2028-03-31'
+    expected: 2.0
     met: null
-    metric: Crecimiento interanual de ingresos por alquiler de propiedades comparables
-      en 2027
-    prediction: Para el ejercicio 2027, el crecimiento de los ingresos por alquiler
-      de propiedades comparables será de al menos el 1,0% interanual, según la métrica
-      comparable que publique la compañía.
-    unit: porcentaje mínimo
-  priority: important
+    metric: Crecimiento interanual del AFFO por acción diluido
+    prediction: El AFFO por acción diluido de 2027 será al menos 2,0% superior al
+      de 2026, usando las cifras anuales reportadas por la empresa y una metodología
+      comparable.
+    unit: '%'
+  priority: critical
   probability: 0.5
-  rationale: El modelo de propietario inmobiliario y la expansión de la cartera pueden
-    generar ingresos recurrentes. Sin datos verificables en el contexto sobre aumentos
-    contractuales, renovaciones o rentas comparables, la hipótesis supone crecimiento
-    modesto y queda sujeta a confirmación por los resultados publicados.
-  review_trigger: Dejar de creerla si la métrica de ingresos por alquiler comparables
-    resulta negativa durante dos trimestres consecutivos de 2027 o si la compañía
-    retira su metodología comparable sin ofrecer una serie alternativa verificable.
+  rationale: Las adquisiciones pueden aumentar los alquileres recurrentes, pero solo
+    crean valor por acción si el rendimiento de los activos supera el coste combinado
+    de deuda y capital, incluidos los gastos de financiación. El AFFO por acción permite
+    observar el resultado neto de esos efectos.
+  review_trigger: Dejar de creerla cuando Realty Income publique el resultado anual
+    de 2027 si el crecimiento comparable del AFFO por acción diluido es inferior a
+    2,0%, o antes si la empresa reduce su previsión anual de AFFO por acción por costes
+    de financiación o dilución.
   secondary_hypotheses:
   - H1-OPP-MB-O
-  statement: El crecimiento de las rentas de propiedades comparables será positivo
-    y moderado, contribuyendo al crecimiento orgánico de los ingresos.
+  statement: El crecimiento de la cartera y de los ingresos recurrentes se traducirá
+    en crecimiento positivo del AFFO por acción, sin que la financiación o la emisión
+    de acciones lo neutralicen.
   status: ACTIVE
   ticker: O
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La proporción de pago del dividendo ordinario sobre AFFO por acción
-      supera el 85% para 2027.
+  - condition: La razón dividendo ordinario por acción/AFFO por acción supera 85%
+      en dos trimestres de 2027.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía reduce el dividendo ordinario por acción antes de la fecha
-      objetivo.
+  - condition: La empresa reduce el dividendo ordinario por acción durante 2027.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La proporción de pago del dividendo ordinario sobre AFFO por acción supera el
-    85% para 2027.
-  - La compañía reduce el dividendo ordinario por acción antes de la fecha objetivo.
+  - La razón dividendo ordinario por acción/AFFO por acción supera 85% en dos trimestres
+    de 2027.
+  - La empresa reduce el dividendo ordinario por acción durante 2027.
   horizon: medio
   id: H3-OPP-MB-O
   opportunity_id: OPP-MB-O
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-02-29'
+    deadline: '2028-03-31'
     expected: 85.0
     met: null
-    metric: Dividendo ordinario por acción / AFFO por acción en 2027
-    prediction: En el ejercicio 2027, el dividendo ordinario declarado por acción
-      dividido por AFFO por acción será igual o inferior al 85%, usando las cifras
-      anuales divulgadas por la compañía.
-    unit: porcentaje máximo
+    metric: Dividendo ordinario por acción como porcentaje del AFFO por acción
+    prediction: En cada uno de los cuatro trimestres de 2027, el dividendo ordinario
+      declarado por acción no superará el 85% del AFFO por acción del mismo trimestre,
+      calculado con cifras reportadas y comparables.
+    unit: '%'
   priority: critical
   probability: 0.5
-  rationale: La política de dividendos mensuales crecientes hace que la cobertura
-    sea central para evaluar su sostenibilidad. El contexto no cuantifica AFFO, dividendo
-    por acción ni proporción de pago; por tanto, esta hipótesis plantea un umbral
-    comprobable, no una afirmación sobre la cobertura actual.
-  review_trigger: Dejar de creerla si la proporción de pago supera el 85% en cualquier
-    periodo anualizado durante dos trimestres consecutivos, si la compañía reduce
-    el dividendo ordinario, o si deja de divulgar AFFO por acción sin una métrica
-    reconciliable.
+  rationale: Los alquileres recurrentes proporcionan una base para pagar dividendos,
+    pero una cobertura insuficiente del dividendo con AFFO puede presionar la distribución,
+    especialmente si aumentan los intereses o las necesidades de inversión.
+  review_trigger: Dejar de creerla si la cobertura supera 85% durante dos trimestres
+    consecutivos o si la empresa anuncia un recorte del dividendo ordinario.
   secondary_hypotheses:
   - H2-OPP-MB-O
-  statement: El dividendo ordinario seguirá cubierto por los fondos ajustados de operaciones
-    por acción (AFFO por acción), sin que la proporción de pago anual supere el 85%.
+  statement: El dividendo ordinario seguirá cubierto por el AFFO, de modo que la expansión
+    y el coste de financiación no obliguen a recortarlo para preservar liquidez.
   status: ACTIVE
   ticker: O
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total de O menos el rendimiento total del FTSE Nareit
-      All Equity REITs Index es inferior a 3 puntos porcentuales en el periodo definido.
+  - condition: La rentabilidad total acumulada de O es igual o inferior a la de VNQ
+      en el periodo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El rendimiento total de O es negativo en el periodo definido.
+  - condition: La rentabilidad total acumulada de O supera a VNQ, pero por menos de
+      5 puntos porcentuales.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total de O menos el rendimiento total del FTSE Nareit All Equity
-    REITs Index es inferior a 3 puntos porcentuales en el periodo definido.
-  - El rendimiento total de O es negativo en el periodo definido.
-  horizon: medio
+  - La rentabilidad total acumulada de O es igual o inferior a la de VNQ en el periodo.
+  - La rentabilidad total acumulada de O supera a VNQ, pero por menos de 5 puntos
+    porcentuales.
+  horizon: largo
   id: H4-OPP-MB-O
   opportunity_id: OPP-MB-O
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-21'
-    expected: 3.0
+    deadline: '2028-12-02'
+    expected: 5.0
     met: null
-    metric: Rendimiento total de O menos rendimiento total del FTSE Nareit All Equity
-      REITs Index
-    prediction: Entre el cierre del 2026-11-21 y el cierre del 2027-11-21, el rendimiento
-      total de O, incluidos dividendos reinvertidos, superará en al menos 3 puntos
-      porcentuales el rendimiento total del FTSE Nareit All Equity REITs Index.
-    unit: puntos porcentuales mínimos
+    metric: Ventaja de rentabilidad total acumulada de O frente a VNQ
+    prediction: La rentabilidad total acumulada de O, incluidos dividendos reinvertidos,
+      superará en al menos 5 puntos porcentuales la rentabilidad total acumulada de
+      VNQ entre el 2026-12-02 y el 2028-12-02.
+    unit: puntos porcentuales
   priority: informational
   probability: 0.5
-  rationale: Una cartera amplia de propiedades y el dividendo mensual pueden atraer
-    inversores que buscan ingresos, pero el contexto no permite determinar si la valoración
-    actual compensa el apalancamiento, el coste de capital o los riesgos de crecimiento.
-    La hipótesis es una prueba de desempeño relativo, no una conclusión de infravaloración.
-  review_trigger: Dejar de creerla si, al cierre del 2027-05-21, O acumula un rendimiento
-    total al menos 5 puntos porcentuales inferior al índice desde el cierre del 2026-11-21;
-    en todo caso, evaluar definitivamente la hipótesis el 2027-11-21.
+  rationale: La percepción de estabilidad de los alquileres y del dividendo podría
+    favorecer a O si sus resultados por acción se sostienen. Sin datos suficientes
+    de AFFO, tasas de capitalización y supuestos de descuento, la comparación de rentabilidad
+    total ofrece una prueba de mercado observable, no una demostración de valor intrínseco.
+  review_trigger: Dejar de creerla si al cierre de 2027 la rentabilidad total acumulada
+    de O desde la fecha de corte queda más de 5 puntos porcentuales por debajo de
+    VNQ, o de forma definitiva al cierre del periodo si no alcanza la ventaja prevista.
   secondary_hypotheses:
-  - H1-OPP-MB-O
   - H2-OPP-MB-O
   - H3-OPP-MB-O
-  statement: La acción de Realty Income obtendrá un rendimiento total superior al
-    de un índice amplio de REIT cotizados durante los doce meses posteriores al corte.
+  statement: Desde la fecha de corte, la rentabilidad total de O superará a la del
+    ETF inmobiliario cotizado de Estados Unidos VNQ en un horizonte de dos años, aunque
+    esto no implica por sí solo que la acción esté infravalorada.
   status: ACTIVE
   ticker: O
   version: 1

@@ -1,214 +1,190 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Los ingresos consolidados del ejercicio fiscal 2027 crecen menos del
-      5% interanual.
+  - condition: El crecimiento interanual de los ingresos acumulados de doce meses
+      es inferior al 5%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Los ingresos del segundo semestre fiscal 2027 caen interanualmente
-      y la compañía atribuye la caída a debilidad persistente de la demanda, no solo
-      a calendario o comparables.
+  - condition: Los ingresos acumulados de doce meses disminuyen frente al periodo
+      comparable.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Los ingresos consolidados del ejercicio fiscal 2027 crecen menos del 5% interanual.
-  - Los ingresos del segundo semestre fiscal 2027 caen interanualmente y la compañía
-    atribuye la caída a debilidad persistente de la demanda, no solo a calendario
-    o comparables.
+  - El crecimiento interanual de los ingresos acumulados de doce meses es inferior
+    al 5%.
+  - Los ingresos acumulados de doce meses disminuyen frente al periodo comparable.
   horizon: medio
   id: H1-OPP-MB-MSI
   opportunity_id: OPP-MB-MSI
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
+    deadline: '2027-12-02'
     expected: 5.0
     met: null
-    metric: Crecimiento interanual de ingresos consolidados del ejercicio fiscal 2027
-    prediction: Los ingresos consolidados del ejercicio fiscal 2027 crecerán al menos
-      un 5% frente al ejercicio fiscal 2026, según los resultados anuales publicados
-      por la compañía.
-    unit: porcentaje mínimo
+    metric: Crecimiento interanual de ingresos acumulados de doce meses
+    prediction: En los doce meses terminados el 30 de septiembre de 2027, los ingresos
+      reportados acumulados de MSI crecerán al menos un 5% frente a los doce meses
+      terminados el 30 de septiembre de 2026.
+    unit: '%'
   priority: critical
   probability: 0.5
-  rationale: La tesis considera que la combinación de soluciones y servicios puede
-    sostener la expansión del negocio. El crecimiento financiero reciente es evidencia
-    favorable, aunque no basta por sí solo para demostrar la durabilidad de la demanda;
-    por eso esta hipótesis se centra en ingresos reportados y no presupone una expansión
-    del mercado direccionable.
-  review_trigger: Dejar de creerla si la publicación de resultados del ejercicio fiscal
-    2027 muestra crecimiento de ingresos inferior al 5%, o si antes de esa fecha la
-    compañía reduce su previsión anual por deterioro de la demanda.
+  rationale: La tesis señala expansión de ingresos y una oferta que atiende a clientes
+    de seguridad pública, gobierno, defensa y empresas. La recurrencia de servicios
+    y software podría complementar las ventas de equipos y respaldar el crecimiento,
+    aunque no se dispone aquí de datos suficientes para cuantificar el mercado direccionable
+    ni la penetración.
+  review_trigger: Dejar de creerla si los resultados de los doce meses terminados
+    el 30 de septiembre de 2027 muestran crecimiento de ingresos inferior al 5%, o
+    antes si dos trimestres consecutivos reportan una caída interanual de ingresos.
   secondary_hypotheses: []
-  statement: Motorola Solutions mantendrá crecimiento de ingresos en el ejercicio
-    fiscal 2027, apoyado por la demanda de sus soluciones de productos, integración,
-    software y servicios.
+  statement: La demanda de comunicaciones, software y servicios de MSI sostendrá el
+    crecimiento de ingresos sin una desaceleración pronunciada.
   status: ACTIVE
   ticker: MSI
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento interanual de los ingresos del segmento es inferior
-      al 7%.
+  - condition: El FCF acumulado de doce meses cae frente al periodo comparable.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El crecimiento del segmento es igual o inferior al crecimiento de los
-      ingresos consolidados.
+  - condition: El crecimiento interanual del FCF es inferior al 5%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía modifica la presentación de segmentos de modo que no sea
-      posible verificar una comparación comparable, sin publicar una conciliación
-      suficiente.
+  - condition: El margen de FCF disminuye más de 1 punto porcentual frente al periodo
+      comparable.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El crecimiento interanual de los ingresos del segmento es inferior al 7%.
-  - El crecimiento del segmento es igual o inferior al crecimiento de los ingresos
-    consolidados.
-  - La compañía modifica la presentación de segmentos de modo que no sea posible verificar
-    una comparación comparable, sin publicar una conciliación suficiente.
+  - El FCF acumulado de doce meses cae frente al periodo comparable.
+  - El crecimiento interanual del FCF es inferior al 5%.
+  - El margen de FCF disminuye más de 1 punto porcentual frente al periodo comparable.
   horizon: medio
   id: H2-OPP-MB-MSI
   opportunity_id: OPP-MB-MSI
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 7.0
+    deadline: '2027-12-02'
+    expected: 5.0
     met: null
-    metric: Crecimiento interanual de ingresos del segmento Software and Services
-      en el ejercicio fiscal 2027
-    prediction: Los ingresos del segmento Software and Services crecerán al menos
-      un 7% interanual en el ejercicio fiscal 2027 y superarán el crecimiento de los
-      ingresos consolidados de ese ejercicio.
-    unit: porcentaje mínimo, y superior al crecimiento consolidado
-  priority: important
+    metric: Crecimiento interanual de FCF acumulado de doce meses
+    prediction: En los doce meses terminados el 30 de septiembre de 2027, el FCF reportado
+      crecerá al menos un 5% interanual y su margen sobre ingresos no caerá más de
+      1 punto porcentual frente a los doce meses terminados el 30 de septiembre de
+      2026.
+    unit: '%'
+  priority: critical
   probability: 0.5
-  rationale: La tesis atribuye parte de la continuidad del crecimiento a software
-    y servicios junto con productos e integración. Un crecimiento superior al de la
-    compañía en su conjunto sería una señal observable de que esa composición está
-    ganando peso; no demostraría por sí solo mayor retención o rentabilidad.
-  review_trigger: Dejar de creerla al publicarse los resultados del ejercicio fiscal
-    2027 si se incumple cualquiera de los dos umbrales de crecimiento; también si
-    la compañía comunica antes un deterioro estructural de la demanda del segmento.
+  rationale: La evidencia resumida en la tesis indica expansión del FCF. Si los ingresos
+    siguen creciendo y los márgenes operativos se mantienen, la generación de caja
+    debería acompañar ese crecimiento; una conversión débil o decreciente refutaría
+    que la calidad operativa se está traduciendo en caja.
+  review_trigger: Dejar de creerla si se cumple cualquiera de los criterios de falsación
+    al cierre del periodo objetivo; reconsiderarla antes si dos trimestres consecutivos
+    muestran una caída interanual del FCF.
   secondary_hypotheses:
   - H1-OPP-MB-MSI
-  statement: El segmento Software and Services crecerá más rápido que los ingresos
-    consolidados en el ejercicio fiscal 2027, sosteniendo la expansión de la oferta
-    de mayor recurrencia.
+  statement: MSI convertirá el crecimiento del negocio en una expansión del flujo
+    de caja libre, sin deterioro material de su margen de FCF.
   status: ACTIVE
   ticker: MSI
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El margen de FCF del ejercicio fiscal 2027 es inferior al 18%.
+  - condition: La deuda neta al 30 de septiembre de 2027 supera en más de un 5% la
+      del 30 de septiembre de 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía presenta flujo de caja libre negativo en dos trimestres
-      consecutivos del ejercicio fiscal 2027 y lo atribuye a necesidades operativas
-      recurrentes.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La cifra depende de ajustes que excluyen costes de caja recurrentes
-      y no se ofrece una conciliación verificable.
+  - condition: La razón deuda neta/EBITDA aumenta al menos 0,25 veces frente al nivel
+      del 30 de septiembre de 2026.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen de FCF del ejercicio fiscal 2027 es inferior al 18%.
-  - La compañía presenta flujo de caja libre negativo en dos trimestres consecutivos
-    del ejercicio fiscal 2027 y lo atribuye a necesidades operativas recurrentes.
-  - La cifra depende de ajustes que excluyen costes de caja recurrentes y no se ofrece
-    una conciliación verificable.
+  - La deuda neta al 30 de septiembre de 2027 supera en más de un 5% la del 30 de
+    septiembre de 2026.
+  - La razón deuda neta/EBITDA aumenta al menos 0,25 veces frente al nivel del 30
+    de septiembre de 2026.
   horizon: medio
   id: H3-OPP-MB-MSI
   opportunity_id: OPP-MB-MSI
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 18.0
+    deadline: '2027-12-02'
+    expected: 5.0
     met: null
-    metric: Margen de flujo de caja libre del ejercicio fiscal 2027
-    prediction: El margen de flujo de caja libre del ejercicio fiscal 2027 será de
-      al menos el 18%, calculado como flujo de caja libre dividido por ingresos consolidados,
-      utilizando la definición y las conciliaciones publicadas por la compañía.
-    unit: porcentaje mínimo de ingresos
-  priority: critical
+    metric: Variación interanual de deuda neta reportada
+    prediction: La deuda neta reportada al 30 de septiembre de 2027 será como máximo
+      un 5% superior a la deuda neta reportada al 30 de septiembre de 2026.
+    unit: '% máximo'
+  priority: important
   probability: 0.5
-  rationale: La tesis requiere que la expansión del negocio se traduzca en efectivo
-    después de inversiones. La generación reciente de FCF es evidencia favorable,
-    pero la información disponible no cuantifica las necesidades futuras de reinversión
-    ni los retornos sobre capital; por eso se contrasta directamente el margen de
-    FCF reportado.
-  review_trigger: Dejar de creerla al publicarse los resultados del ejercicio fiscal
-    2027 si el margen de FCF es inferior al 18%; abandonar antes si la empresa revisa
-    a la baja su previsión de caja anual por necesidades recurrentes de capital de
-    trabajo o inversión.
+  rationale: La tesis identifica un aumento de la deuda neta reportada como riesgo,
+    mientras que también señala una generación de FCF creciente. Si esa caja se mantiene,
+    MSI debería poder limitar el crecimiento de la deuda neta, salvo que el uso de
+    efectivo para adquisiciones, recompras u otros fines exceda la capacidad de generación.
+  review_trigger: Dejar de creerla si la deuda neta excede el umbral del 5% o si la
+    razón deuda neta/EBITDA aumenta al menos 0,25 veces en la fecha objetivo.
   secondary_hypotheses:
-  - H1-OPP-MB-MSI
-  statement: Motorola Solutions conservará una generación de flujo de caja libre robusta
-    en relación con sus ingresos durante el ejercicio fiscal 2027.
+  - H2-OPP-MB-MSI
+  statement: La generación de caja permitirá contener el apalancamiento y evitar que
+    la deuda neta aumente de forma material.
   status: ACTIVE
   ticker: MSI
   version: 1
 - confidence: 0.0
   falsification:
   - condition: La rentabilidad total de MSI es igual o inferior a la del S&P 500 durante
-      el periodo definido.
+      el periodo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La rentabilidad relativa supera al índice únicamente por un cambio
-      metodológico o por datos de precios no ajustados por dividendos, y no se confirma
-      con fuentes comparables.
+  - condition: La rentabilidad total de MSI supera al S&P 500, pero por menos de 5
+      puntos porcentuales.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de MSI es igual o inferior a la del S&P 500 durante el periodo
-    definido.
-  - La rentabilidad relativa supera al índice únicamente por un cambio metodológico
-    o por datos de precios no ajustados por dividendos, y no se confirma con fuentes
-    comparables.
-  horizon: medio
+  - La rentabilidad total de MSI es igual o inferior a la del S&P 500 durante el periodo.
+  - La rentabilidad total de MSI supera al S&P 500, pero por menos de 5 puntos porcentuales.
+  horizon: largo
   id: H4-OPP-MB-MSI
   opportunity_id: OPP-MB-MSI
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-20'
+    deadline: '2028-12-02'
     expected: 5.0
     met: null
-    metric: Rentabilidad total relativa de MSI frente al S&P 500 en doce meses
-    prediction: Entre el cierre del 2026-11-20 y el cierre del 2027-11-20, la rentabilidad
-      total de MSI, incluidos dividendos reinvertidos, superará en al menos 5 puntos
-      porcentuales la rentabilidad total del S&P 500.
-    unit: puntos porcentuales de exceso de rentabilidad mínimo
-  priority: important
+    metric: Rentabilidad total acumulada relativa de MSI frente al S&P 500
+    prediction: Entre el cierre del 2 de diciembre de 2026 y el cierre del 2 de diciembre
+      de 2028, la rentabilidad total de MSI, incluidos dividendos, superará en al
+      menos 5 puntos porcentuales la rentabilidad total del S&P 500.
+    unit: puntos porcentuales de exceso
+  priority: informational
   probability: 0.5
-  rationale: El riesgo planteado es que el consenso subestime la continuidad del crecimiento
-    y del FCF, mientras que la valoración podría limitar o amplificar la rentabilidad.
-    Una comparación de rentabilidad total con un índice amplio permite comprobar el
-    resultado de mercado, aunque no identifica por sí sola si la causa fue crecimiento,
-    valoración u otros factores.
-  review_trigger: Dejar de creerla al cierre del 2027-11-20 si MSI no supera al S&P
-    500 por al menos 5 puntos porcentuales; reevaluar antes si una revisión material
-    de previsiones o un deterioro de resultados invalida la premisa de crecimiento
-    y caja.
+  rationale: Si se confirman el crecimiento de ingresos y la conversión en FCF, el
+    mercado podría valorar favorablemente la calidad y resiliencia del negocio. La
+    predicción también puede fallar aunque se cumplan los fundamentos, por ejemplo,
+    si la valoración inicial es exigente o aumenta la aversión al riesgo.
+  review_trigger: Dejar de creerla al cierre del 2 de diciembre de 2028 si MSI no
+    supera al S&P 500 por al menos 5 puntos porcentuales; antes, reevaluar si se falsan
+    H1 y H2.
   secondary_hypotheses:
   - H1-OPP-MB-MSI
+  - H2-OPP-MB-MSI
   - H3-OPP-MB-MSI
-  statement: La rentabilidad total de MSI superará la del S&P 500 durante los doce
-    meses posteriores a la fecha de corte, consistente con que el mercado no descuente
-    plenamente la continuidad del crecimiento y la generación de efectivo.
+  statement: La continuidad del crecimiento y de la generación de caja será suficiente
+    para que la rentabilidad total de MSI supere a la del mercado amplio en un horizonte
+    de dos años.
   status: ACTIVE
   ticker: MSI
   version: 1

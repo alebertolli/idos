@@ -1,0 +1,35 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación requerida; perfil de descubrimiento MULTIBAGGERS'
+- 'Market error: No puede validarse un error de valoración con los datos disponibles:
+  el rango de analistas aporta anclas observadas, no una valoración intrínseca.'
+- 'Thesis: Nucor fabrica y vende acero y productos de acero mediante los segmentos
+  Steel Mills, Steel Products y Raw Materials, según el resumen financiero sin fecha
+  de período especificada. La evidencia financi'
+generated_at: '2026-12-02T11:29:33.843220-03:00'
+id: ass-00ba0d9a
+recommendation: REVIEW
+risks:
+- fuentes:
+  - as_of_date: '2026-10-03'
+    name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/nue/financials/
+  observacion: El margen bruto fue 30.18% en FY 2022, 12.03% en FY 2025 y 17.39% TTM
+    al 2026-10-03; el FCF pasó de USD 8,124 millones en FY 2022 a -USD 188 millones
+    en FY 2025 y USD 2,658 millones TTM.
+  riesgo: Ciclicidad y variabilidad de resultados
+- fuentes:
+  - as_of_date: '2026-10-03'
+    name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/nue/financials/
+  observacion: El historial reporta net cash de -3,453 al 2026-10-03; esto indica
+    deuda neta según la convención cash menos deuda de la fuente, pero no basta para
+    calcular deuda neta/EBITDA con unidades verificablemente compatibles.
+  riesgo: Deuda neta reportada
+- observacion: El paquete no aporta retornos sobre capital, datos de mercado direccionable
+    o penetración, ni evidencia de erosión o duración de ventajas competitivas.
+  riesgo: Información insuficiente sobre ventajas y retornos
+score: 72
+status: COMPLETED
+version: '3.0'

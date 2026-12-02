@@ -1,122 +1,134 @@
 ## 1. Visión General de la Compañía
 
-National Grid plc (NGG) opera redes de transmisión y distribución de electricidad y gas en el Reino Unido y el noreste de Estados Unidos. Su actividad consiste en planificar, financiar, construir, operar y mantener infraestructura energética. Atiende a hogares, empresas e industrias.
+National Grid plc (NGG) opera redes reguladas de transmisión y distribución de electricidad y gas en Reino Unido y el noreste de Estados Unidos. Su actividad comprende planificar, financiar, construir, operar y mantener infraestructura que transporta energía desde los puntos de generación hasta los usuarios.
 
-El negocio combina activos de red regulados con actividades de ventures. La información disponible describe una industria intensiva en capital, en la que las inversiones pueden destinarse a renovar redes, conectar generación y responder a la electrificación. No se proporcionaron fuentes primarias ni fechas para verificar de forma independiente esta descripción.
+La compañía presta servicios a hogares, empresas y usuarios industriales. Su modelo está expuesto a marcos regulatorios y tarifas en las jurisdicciones donde opera. La información disponible no detalla los segmentos, activos ni geografías con suficiente precisión para desglosar la contribución de cada uno.
 
-Compañías del mismo sector mencionadas en la información de entrada: [[CEG]] y [[NEE]].
+**Clasificación:** empresa regulada de redes eléctricas y gas; requiere investigación fundamental adicional.
+
+**Compañías relacionadas del sector:** [[CEG]], [[NEE]] y [[SBS]]. La información disponible no permite establecer comparaciones operativas o de valoración homogéneas con estas compañías.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-**Drivers de ingresos señalados en la investigación**
-- Operación de redes de transmisión y distribución de electricidad y gas.
-- Inversión y desarrollo de infraestructura energética.
-- Exposición a marcos regulatorios que determinan tarifas, incentivos y retornos permitidos.
+### Fuentes de ingresos y actividad
 
-**Moat y posición competitiva — valoración provisional**
+Los ingresos están vinculados a la operación y expansión de redes de transmisión y distribución. La inversión en nuevos activos podría sostener el crecimiento si los proyectos entran en servicio y obtienen retornos adecuados. No se proporcionan datos sobre ingresos por segmento, volúmenes, tarifas ni retornos incrementales.
 
-La evaluación AOIF caracteriza el moat como amplio y la posición competitiva como líder. La justificación propuesta es que las redes son activos esenciales, costosos de duplicar y asociados a territorios definidos. Estas son evaluaciones de investigación, no hechos respaldados aquí por fuentes independientes.
+### Ventajas competitivas
 
-La regulación puede proteger la posición de los operadores establecidos, pero también limita sus retornos y los expone a cambios en tarifas, incentivos, límites de rentabilidad y requisitos de calidad. No hay datos suficientes para evaluar la ventaja competitiva por segmento, la eficiencia relativa frente a pares o la rentabilidad de nuevas inversiones. [[CEG]] y [[NEE]] son referencias sectoriales para futuras comparaciones, no comparables analizados en esta entrada.
+La evaluación AOIF describe una industria esencial, intensiva en capital y regulada, con demanda relativamente resiliente. Identifica como barreras de entrada los elevados costes de construcción, los derechos de paso, los requisitos técnicos y la regulación. La misma evaluación califica el moat como amplio y la posición competitiva como líder; estas son valoraciones analíticas del material suministrado, no conclusiones verificadas con datos comparativos.
+
+La electrificación y la conexión de nueva generación se mencionan como factores potenciales de la dinámica del sector. No se cuantifica su efecto sobre los ingresos ni sobre la rentabilidad de NGG. Los riesgos regulatorios son relevantes: la remuneración de los activos depende de los marcos tarifarios y de las decisiones de los reguladores.
+
+Las compañías [[CEG]] y [[NEE]] también se incluyen en la lista de empresas relacionadas. La información disponible no demuestra que compitan directamente con NGG en sus mismas actividades o mercados.
 
 ## 3. Perfil Financiero
 
-Las cifras siguientes se reproducen de los outputs de investigación. Salvo donde se indica una fecha concreta, no se especifican fuente primaria, definición contable o periodo comparable; deben tratarse como datos reportados por esos outputs y no como cifras verificadas independientemente.
+Las cifras siguientes proceden de las evaluaciones suministradas. Salvo cuando se indica una fecha o fuente, no se aportan período, metodología ni referencias documentales suficientes para verificarlas de forma independiente.
 
-| Métrica | Valor reportado | Periodo / fecha | Observación |
-|---|---:|---|---|
-| Crecimiento de ingresos | 6,07% | No especificado | AOIF no detalla la base de cálculo ni la serie de ingresos. |
-| Margen operativo | 31,02% | No especificado | Definición y periodo no especificados. |
-| ROIC | 4,12% | No especificado | Sin metodología, periodo ni coste de capital asociado. |
-| EV/EBITDA | 13,97× | No especificado | Sin fecha de precio ni definición de EBITDA. |
-| PER | 15,54× | No especificado | Sin fecha de referencia ni definición de beneficio. |
-| FCF yield | 0% | No especificado | No se aporta metodología. |
-| FCF TTM | −USD 2.850 millones | 30-09-2026 | Reportado en DDD; moneda y convención deben confirmarse. |
-| Current ratio | 0,62 | 30-09-2026 | No cruza el umbral configurado de 0,5. |
-| Crecimiento de FCF | No disponible | Hasta 30-09-2026 | No calculado: los periodos disponibles son negativos y no hay dos periodos positivos comparables. |
-| CAGR de ingresos a 3 años | No disponible | Periodo terminado el 31-03-2026 | No calculado por falta de referencias explícitas a los inputs. |
-| Dilución interanual | No disponible | No especificado | Faltan series comparables de acciones diluidas o en circulación. |
+| Métrica | Valor reportado | Período / limitación |
+|---|---:|---|
+| Crecimiento de ingresos | 6,07 % | AOIF; período y base de cálculo no especificados |
+| Margen operativo | 31,02 % | AOIF; período no especificado |
+| ROIC | 4,12 % | AOIF; período y metodología no especificados |
+| PER | 15,78 | AOIF; fecha y precio de referencia no especificados |
+| EV/EBITDA | 14,07 | AOIF; fecha y metodología no especificadas |
+| FCF yield | 0 | AOIF; no se especifican período ni cálculo |
+| FCF TTM | Negativo | StockAnalysis, período terminado el 2026-09-30 |
+| FCF en ejercicios anteriores | Negativo en FY 2025 y FY 2024 | Según el resumen de StockAnalysis; no se incluyen importes |
+| Efectivo neto | −49.284 | StockAnalysis, período terminado el 2026-09-30; moneda y unidades no especificadas en el material |
+| Razón corriente | 0,62 | StockAnalysis, período terminado el 2026-09-30 |
+| Cobertura de intereses | 0 | StockAnalysis, período terminado el 2026-09-30; dato que requiere validación |
 
-El DDD también describe deuda neta histórica negativa bajo la convención de caja menos deuda y un aumento reportado de deuda, pero no ofrece importes, fechas comparables ni conciliación. Por tanto, no puede establecerse aquí la evolución de la deuda ni su relación con el FCF.
+**Fuentes:** [StockAnalysis — estadísticas de NGG](https://stockanalysis.com/stocks/NGG/statistics/) (cifras referidas al 2026-09-30 en el material suministrado); evaluación AOIF (sin referencias externas ni fecha de corte detalladas).
 
-El FCF negativo puede aumentar la dependencia de financiación externa, pero por sí solo no demuestra una restricción financiera. No se dispone de un desglose del gasto de inversión financiado con caja operativa, deuda o emisión de acciones. La clasificación AOIF de tendencia financiera como “estable” debe interpretarse junto con el FCF TTM negativo y sin asumir que ambos outputs utilizan periodos o metodologías comparables.
+La evaluación AOIF califica la tendencia financiera como estable, pero señala que los datos disponibles no permiten evaluar una serie histórica de conversión de beneficios en flujo de caja libre. El crecimiento del FCF no se calculó: no se cumplían los requisitos de FCF positivo en ambos períodos comparables. Tampoco se calculó el CAGR de ingresos a tres años por falta de referencias explícitas a los datos de entrada.
+
+La inversión intensiva en redes podría requerir financiación adicional. No se proporcionan desglose de deuda, vencimientos, coste de financiación, liquidez disponible ni fuentes previstas para financiar el plan de inversión.
 
 ## 4. Management y Gobierno Corporativo
 
-La evaluación AOIF califica provisionalmente la calidad del management como buena, la asignación de capital como neutral y el alineamiento de insiders como débil. El propio output señala que faltan datos sobre compensación, propiedad accionarial de directivos y resultados frente a objetivos.
+La evaluación AOIF califica la calidad del management como regular, la asignación de capital como neutral y el alineamiento de insiders como débil. No se aportan nombres de directivos, datos de propiedad accionarial, remuneraciones, incentivos, composición del consejo ni historial de decisiones de capital que permitan comprobar estas valoraciones.
 
-No se proporcionaron nombres de ejecutivos, composición del board, historial de asignación de capital, estructura de incentivos ni datos de insider ownership. En consecuencia, estas calificaciones no bastan para concluir sobre la calidad del liderazgo o el alineamiento con accionistas.
+La evaluación de gobierno corporativo debe considerarse preliminar hasta contar con información primaria sobre incentivos, participación accionarial, supervisión del consejo y decisiones de inversión y financiación.
 
 ## 5. Tesis de Inversión
 
-**Caso alcista — hipótesis, no conclusión verificada**
+- **Infraestructura esencial y regulada:** NGG opera redes de transmisión y distribución en Reino Unido y Estados Unidos. La naturaleza esencial del servicio y las barreras de entrada descritas en AOIF podrían favorecer una demanda relativamente resiliente.
+- **Posible crecimiento asociado a la inversión en redes:** la ampliación de la infraestructura podría aumentar la base de activos y sostener el crecimiento si los proyectos se ejecutan y reciben una remuneración regulatoria adecuada. El material disponible no cuantifica esos retornos.
+- **Entorno sectorial potencialmente favorable:** la electrificación y la conexión de generación podrían impulsar necesidades de red, aunque no se aportan estimaciones específicas del efecto sobre NGG.
+- **Momentum frente a generación de caja:** el resumen DDD indica una cotización observada de USD 81,35 al 2026-12-01 y momentum positivo a 12 meses, junto con FCF TTM negativo al 2026-09-30. Esta combinación puede justificar investigar la diferencia entre expectativas de crecimiento e inversión requerida; por sí sola no demuestra infravaloración.
 
-- La operación de redes esenciales y costosas de duplicar podría sostener una posición competitiva duradera en los territorios donde opera, según la evaluación cualitativa AOIF.
-- Los marcos regulados podrían proporcionar un mecanismo para recuperar inversiones y obtener retornos permitidos; la información disponible no cuantifica esos retornos ni confirma que sean suficientes.
-- La renovación de redes, la conexión de generación y la electrificación son áreas de inversión señaladas como relevantes para la industria.
-- AOIF reporta un margen operativo de 31,02% y un crecimiento de ingresos de 6,07%, aunque no aporta periodos, metodología ni fuentes que permitan evaluar su persistencia.
-- La exposición a Reino Unido y Estados Unidos ofrece presencia en más de una geografía, pero no se dispone de un desglose que permita evaluar la diversificación económica efectiva.
-
-**Límite de la tesis:** no hay evidencia suficiente para determinar los retornos incrementales sobre el capital, la rentabilidad de los proyectos o la capacidad de financiar el plan de inversión sin deteriorar el balance.
+**Balance de evidencia:** la tesis de crecimiento por inversión es plausible, pero depende de la ejecución, la recuperación regulatoria de costes, los retornos incrementales y la financiación. La información disponible no valida un error de valoración ni permite estimar un valor intrínseco.
 
 ## 6. Riesgos y Contra-Tesis
 
-- **Financiación y flujo de caja:** el FCF TTM reportado fue de −USD 2.850 millones al 30-09-2026. Si el déficit persiste, podría aumentar la dependencia de deuda, emisión de acciones u otras fuentes de financiación. No se conocen los vencimientos, el coste de financiación ni el plan de financiación del capex.
-- **Deuda:** DDD señala un aumento de deuda reportado, pero no aporta cifras comparables. Esto limita la evaluación del apalancamiento y de la capacidad de servicio de deuda.
-- **Regulación:** cambios en tarifas, incentivos, límites de retorno o requisitos de calidad podrían afectar los retornos de la red. AOIF evalúa este riesgo como de impacto alto y probabilidad media; es una estimación cualitativa no acompañada por evidencia cuantitativa.
-- **Retornos de inversión:** la evidencia no contiene métricas verificables de retorno sobre capital por proyecto o segmento. No puede concluirse que el crecimiento de la red vaya a producir retornos incrementales sostenibles.
-- **Deterioro de la tesis:** el FCF negativo y el aumento de deuda reportado podrían contrarrestar los beneficios potenciales de una base de activos esenciales.
+| Riesgo | Evidencia disponible | Implicación |
+|---|---|---|
+| Intensidad de capital y financiación | FCF TTM negativo al 2026-09-30; FCF también negativo en FY 2025 y FY 2024, según StockAnalysis | La inversión podría requerir financiación adicional y presionar la liquidez o la rentabilidad para accionistas |
+| Apalancamiento y liquidez | Efectivo neto reportado de −49.284 y razón corriente de 0,62 al 2026-09-30, según StockAnalysis | Se requiere aclarar unidades, composición de deuda, vencimientos y disponibilidad de liquidez |
+| Cobertura de intereses | StockAnalysis reporta 0 al 2026-09-30 | Dato anómalo o incompleto que requiere validación con EBIT y gasto por intereses |
+| Regulación | AOIF identifica como riesgo de impacto alto y probabilidad media cambios en tarifas, límites de retorno o remuneración permitida | Una regulación menos favorable podría reducir retornos o retrasar la recuperación de costes |
+| Ejecución de proyectos | No se proporcionan calendarios ni resultados por proyecto | Retrasos, sobrecostes o retornos inferiores a los previstos podrían debilitar la tesis de crecimiento |
 
-**Falsadores propuestos por DDD**
-1. Un FCF comparable positivo y sostenido, acompañado por una reducción de la deuda neta, debilitaría la hipótesis de financiación restrictiva.
-2. Evidencia de retornos sobre capital inferiores al coste de financiación, o de deterioro regulatorio, debilitaría la tesis de inversión.
+**Contra-tesis:** la expansión de redes podría no generar retornos sobre el capital adecuados, mientras que la necesidad de inversión y el FCF negativo aumentan la dependencia de financiación. La evidencia financiera disponible puede reflejar presión estructural que no quede compensada por el crecimiento de la base de activos.
+
+**Falsadores de la tesis alcista:**
+
+1. Resultados posteriores que muestren que la inversión en redes no genera crecimiento o retornos sobre capital adecuados.
+2. Deterioro sostenido del FCF y de la posición financiera sin financiación suficiente ni explicaciones conciliables.
+3. Cambios regulatorios que reduzcan materialmente la remuneración permitida o dificulten la recuperación de costes.
 
 ## 7. Catalizadores y Timeline
 
-| Fecha / hito | Catalizador o seguimiento | Impacto potencial |
-|---|---|---|
-| 30-09-2026 | Base de comparación para contrastar futuros estados financieros con el FCF TTM reportado de −USD 2.850 millones. | Un FCF comparable positivo y sostenido, especialmente junto con menor deuda, podría reducir las preocupaciones de financiación. |
-| 20-11-2026 | Consenso de analistas reportado: objetivo medio de USD 91,77 y rango de USD 73,40–100,00. | Proporciona referencias de consenso, no validación de valor intrínseco ni garantía de resultados. |
-| Sin fecha específica | Seguimiento del FCF, la deuda neta y el coste de financiación. | Permitiría evaluar la capacidad de financiar inversiones y sus implicaciones para el balance. |
-| Sin fecha específica | Seguimiento del avance, presupuesto y retornos regulatorios de proyectos de redes. | Permitiría contrastar si la inversión se convierte en retornos adecuados. |
+| Catalizador | Fecha esperada | Impacto potencial | Estado de la evidencia |
+|---|---|---|---|
+| Resultados de inversiones en redes y entrada de activos en servicio | Sin fecha proporcionada | Permitiría evaluar crecimiento, ejecución y retornos incrementales | No se incluyen proyectos, calendarios ni objetivos por segmento |
+| Actualizaciones sobre FCF y financiación | Próximos resultados; fecha no proporcionada | Aclararía la sostenibilidad de la inversión, las fuentes de financiación y la evolución de la liquidez | FCF TTM negativo reportado al 2026-09-30 |
+| Decisiones regulatorias y cambios tarifarios | Sin fechas ni procesos concretos proporcionados | Podrían modificar la recuperación de costes y los retornos permitidos | No se identifican reguladores, revisiones ni tarifas específicas |
 
-DDD no identifica un catalizador fechado. Los extremos del rango de objetivos se usan como anclas de escenarios, no como pronósticos propios ni resultados garantizados.
+El material no aporta fechas de publicación de resultados ni hitos regulatorios concretos. Por tanto, no es posible construir un calendario verificable.
 
 ## 8. Marco de Valoración
 
-AOIF informa PER de 15,54×, EV/EBITDA de 13,97× y FCF yield de 0%, pero no incluye fechas de referencia, metodología completa ni datos suficientes para recalcularlos. AOIF indica expresamente que no puede estimar con rigor el valor intrínseco por falta de precio y fecha de referencia, flujos de caja normalizados y otros supuestos.
+La valoración debe centrarse en la capacidad de generar retornos regulados sobre la inversión en redes y en la financiación necesaria para sostener el plan de capital. Con la información disponible no es posible calcular un valor intrínseco fiable.
 
-Para una empresa de redes intensiva en capital, una valoración útil debería considerar flujos de caja de largo plazo, inversión de mantenimiento y crecimiento, coste de financiación y retornos permitidos bajo los marcos regulatorios. Los datos disponibles no permiten fijar esos supuestos ni calcular un valor intrínseco o margen de seguridad.
+**Métodos relevantes para una investigación posterior:**
 
-**Referencias de escenarios de analistas, no valoración intrínseca**  
-Fecha de observación: 20-11-2026. Horizonte indicado: 20-11-2027. Moneda: USD.
+- Valoración de activos regulados y de los flujos de caja permitidos por segmento y jurisdicción.
+- Flujo de caja descontado con proyecciones explícitas de inversión, entrada en servicio, recuperación tarifaria, coste de financiación y deuda.
+- Comparación de múltiplos únicamente con compañías de redes comparables y datos calculados sobre bases consistentes.
 
-| Escenario | Precio objetivo observado | Interpretación |
-|---|---:|---|
-| Bajista | USD 73,40 | Extremo bajo del rango de objetivos de analistas. |
-| Alcista | USD 100,00 | Extremo alto del rango de objetivos de analistas. |
-| Consenso medio | USD 91,77 | Consenso reportado; no se proporciona método de valoración. |
+La evaluación AOIF califica el margen de seguridad como insuficiente y el valor intrínseco estimado como no determinable, por falta de precio y fecha comparables, deuda neta detallada y proyecciones. También reporta PER de 15,78 y EV/EBITDA de 14,07, pero no se indican fecha ni metodología suficientes para interpretar estos múltiplos como referencias actuales.
 
-DDD advierte que las fechas de observación de cotización y objetivos difieren y que no se dispone de un método de valoración verificable. Por ello, no se puede inferir un retorno esperado fiable ni una oportunidad de valoración a partir de estas referencias.
+El resumen DDD registra una cotización de USD 81,35 al 2026-12-01 y un consenso de precio objetivo de USD 91,77, con rango de USD 73,40 a USD 100,00. El mismo material advierte que los objetivos de analistas son referencias observadas y no una estimación intrínseca validada.
+
+| Escenario informado | Precio objetivo | Horizonte indicado | Interpretación del material |
+|---|---:|---|---|
+| Bajista | USD 73,40 | 2027-12-02 | Ancla en el extremo bajo del rango de objetivos de analistas |
+| Alcista | USD 100,00 | 2027-12-02 | Ancla en el extremo alto del rango de objetivos de analistas |
+
+Estos escenarios no constituyen una valoración independiente: se basan en extremos de objetivos de analistas y no en proyecciones financieras detalladas. La sensibilidad debería centrarse en retornos regulatorios, calendario y coste de los proyectos, crecimiento de la inversión, coste de financiación y evolución del FCF.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cuáles son los retornos incrementales sobre capital y el rendimiento esperado de los proyectos de redes?
-2. ¿Qué parte del gasto de inversión se financia con caja operativa, deuda o emisión de acciones?
-3. ¿Cuál es la evolución comparable del FCF por ejercicio y en los últimos periodos TTM, y qué parte responde a inversión discrecional, mantenimiento o movimientos de capital circulante?
-4. ¿Cuáles son los importes, vencimientos, tipos y costes efectivos de la deuda, y cómo se concilian con la deuda neta reportada?
-5. ¿Qué retornos están permitidos por segmento y marco regulatorio, y cómo se comparan con los retornos efectivamente obtenidos?
-6. ¿Cómo se distribuyen ingresos, beneficios, activos, inversión y deuda entre Reino Unido, Estados Unidos y ventures?
-7. ¿Cuál es la metodología y el periodo detrás del crecimiento de ingresos de 6,07%, margen operativo de 31,02%, ROIC de 4,12%, PER de 15,54× y EV/EBITDA de 13,97× reportados por AOIF?
-8. ¿Cuál es la cotización de referencia, su fecha y la metodología usada para el consenso de USD 91,77 y su rango?
-9. ¿Cómo han evolucionado el número de acciones, la dilución y la remuneración de los ejecutivos?
-10. ¿Qué composición tiene el board y qué métricas se usan para evaluar objetivos de management y asignación de capital?
-
-**Estado de investigación:** RESEARCH_REQUIRED según DDD. La recomendación AOIF permanece como `PENDIENTE_DECISION_BOARD`; no constituye una decisión de compra o venta.
+1. ¿Cuál es el plan de inversión por segmento y jurisdicción, y cuáles son las fechas previstas de entrada en servicio?
+2. ¿Qué retornos incrementales se esperan de cada proyecto y cómo se comparan con el coste de capital?
+3. ¿Qué reglas tarifarias, incentivos y cambios regulatorios afectan la recuperación de costes en Reino Unido y Estados Unidos?
+4. ¿Cuál es la composición de la deuda, su calendario de vencimientos y su coste medio de financiación?
+5. ¿Qué fuentes de financiación cubrirán la inversión si el FCF continúa siendo negativo?
+6. ¿Cuáles son los importes y la evolución histórica del FCF, y cómo se reconcilian con beneficios, inversión y dividendos?
+7. ¿Cómo se explica el dato de cobertura de intereses de cero reportado por StockAnalysis al 2026-09-30?
+8. ¿A qué moneda y unidades corresponde el efectivo neto de −49.284?
+9. ¿Qué segmentos y activos contribuyen al crecimiento de ingresos reportado por AOIF del 6,07 %, y cuál es el período de cálculo?
+10. ¿Qué evidencias respaldan las calificaciones AOIF de moat amplio, posición competitiva líder y management regular?
+11. ¿Qué incentivos, propiedad accionarial y mecanismos de supervisión tiene el equipo directivo y el consejo?
+12. ¿Cuál es la base temporal y metodológica de las métricas de PER, EV/EBITDA, margen operativo y ROIC reportadas por AOIF?
+13. ¿Qué proyectos, resultados regulatorios y fechas concretas deberían incorporarse a un calendario de catalizadores verificable?
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[CEG|Constellation Energy Corporation]], [[NEE|NextEra Energy, Inc.]]
+- **Same Sector**: [[CEG|Constellation Energy Corporation]], [[NEE|NextEra Energy, Inc.]], [[SBS|Companhia de Saneamento Básico do Estado de São Paulo - SABESP]]
 - **Same Industry**: [[NEE|NextEra Energy, Inc.]]

@@ -1,200 +1,211 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Los ingresos operativos consolidados crecen menos de un 5% interanual
-      en el ejercicio fiscal terminado el 31 de marzo de 2028.
+  - condition: El aumento interanual de los ingresos netos por intereses nacionales
+      es inferior al 5%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El ratio de gastos operativos sobre ingresos operativos no mejora al
-      menos 0,5 puntos porcentuales frente al ejercicio fiscal anterior.
+  - condition: Los ingresos netos por intereses nacionales disminuyen interanualmente.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La empresa no divulga datos comparables que permitan comprobar la variación.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Los ingresos operativos consolidados crecen menos de un 5% interanual en el ejercicio
-    fiscal terminado el 31 de marzo de 2028.
-  - El ratio de gastos operativos sobre ingresos operativos no mejora al menos 0,5
-    puntos porcentuales frente al ejercicio fiscal anterior.
-  horizon: medio
+  - El aumento interanual de los ingresos netos por intereses nacionales es inferior
+    al 5%.
+  - Los ingresos netos por intereses nacionales disminuyen interanualmente.
+  - La empresa no divulga datos comparables que permitan comprobar la variación.
+  horizon: corto
   id: H1-OPP-MB-MUFG
   opportunity_id: OPP-MB-MUFG
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-05-15'
+    deadline: '2027-03-31'
     expected: 5.0
     met: null
-    metric: Crecimiento interanual de ingresos operativos consolidados
-    prediction: En el ejercicio fiscal que termina el 31 de marzo de 2028, los ingresos
-      operativos consolidados aumentarán al menos un 5% interanual y el ratio de gastos
-      operativos sobre ingresos operativos mejorará al menos 0,5 puntos porcentuales
-      frente al ejercicio fiscal anterior, usando las definiciones publicadas por
-      MUFG.
+    metric: Variación interanual de los ingresos netos por intereses de operaciones
+      bancarias nacionales
+    prediction: En el ejercicio fiscal terminado el 2027-03-31, los ingresos netos
+      por intereses de las operaciones bancarias nacionales aumentarán al menos un
+      5% interanual respecto del ejercicio fiscal terminado el 2026-03-31.
     unit: porcentaje mínimo
-  priority: important
+  priority: critical
   probability: 0.5
-  rationale: La tesis de inversión indica fuerte crecimiento de ingresos y potencial
-    de mejora operativa. Si los ingresos por intereses y comisiones crecen más rápido
-    que los costes, MUFG debería generar una mejora observable en su ratio de gastos
-    operativos sobre ingresos operativos.
-  review_trigger: Dejar de creerla si MUFG informa, en sus resultados del ejercicio
-    terminado el 31 de marzo de 2027, que los ingresos operativos cayeron interanualmente
-    y que el ratio de gastos sobre ingresos empeoró frente al ejercicio anterior.
+  rationale: Tipos de interés domésticos más altos pueden elevar el rendimiento de
+    los préstamos y de los activos que se reprician. El contexto disponible no incluye
+    cifras recientes que confirmen cuánto de ese beneficio ya está incorporado en
+    los resultados; por ello, esta hipótesis debe comprobarse frente al ejercicio
+    fiscal 2026.
+  review_trigger: Dejar de creerla si los resultados del ejercicio fiscal 2027 muestran
+    un crecimiento interanual inferior al 5%, o si MUFG deja de divulgar una serie
+    comparable que permita verificarlo.
   secondary_hypotheses: []
-  statement: MUFG aumentará sus ingresos operativos y mejorará su eficiencia durante
-    los próximos ejercicios, siempre que el crecimiento del negocio supere el aumento
-    de los gastos.
+  statement: La normalización de los tipos de interés en Japón permitirá a MUFG aumentar
+    los ingresos netos por intereses de sus operaciones bancarias nacionales durante
+    el ejercicio fiscal 2027.
   status: ACTIVE
   ticker: MUFG
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: Los costes netos de crédito alcanzan o superan el 0,30% de los préstamos
-      medios en el ejercicio fiscal terminado el 31 de marzo de 2028.
+  - condition: El beneficio neto atribuible crece menos del 5% interanual.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: MUFG informa de un aumento interanual de préstamos dudosos acompañado
-      de provisiones que reducen el beneficio neto consolidado.
+  - condition: El beneficio neto atribuible disminuye interanualmente.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El crecimiento de ingresos divulgado no se refleja en un aumento del
+      beneficio neto atribuible.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Los costes netos de crédito alcanzan o superan el 0,30% de los préstamos medios
-    en el ejercicio fiscal terminado el 31 de marzo de 2028.
-  - MUFG informa de un aumento interanual de préstamos dudosos acompañado de provisiones
-    que reducen el beneficio neto consolidado.
-  horizon: medio
+  - El beneficio neto atribuible crece menos del 5% interanual.
+  - El beneficio neto atribuible disminuye interanualmente.
+  - El crecimiento de ingresos divulgado no se refleja en un aumento del beneficio
+    neto atribuible.
+  horizon: corto
   id: H2-OPP-MB-MUFG
   opportunity_id: OPP-MB-MUFG
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-05-15'
-    expected: 0.3
+    deadline: '2027-03-31'
+    expected: 5.0
     met: null
-    metric: Costes netos de crédito sobre préstamos medios
-    prediction: En el ejercicio fiscal terminado el 31 de marzo de 2028, los costes
-      netos de crédito consolidados serán inferiores al 0,30% de los préstamos medios,
-      calculados como costes netos de crédito divididos por préstamos medios del periodo.
-    unit: porcentaje máximo
+    metric: Crecimiento interanual del beneficio neto atribuible
+    prediction: El beneficio neto atribuible al ejercicio fiscal terminado el 2027-03-31
+      será al menos un 5% superior al del ejercicio fiscal terminado el 2026-03-31.
+    unit: porcentaje mínimo
   priority: critical
   probability: 0.5
-  rationale: La tesis identifica mayores pérdidas crediticias como riesgo para el
-    desempeño. Si los costes netos de crédito se mantienen contenidos, MUFG podrá
-    conservar el beneficio de su crecimiento de ingresos sin que las provisiones absorban
-    una parte sustancial de esa mejora.
-  review_trigger: Dejar de creerla si MUFG publica antes del 31 de marzo de 2028 una
-    previsión anual de costes netos de crédito igual o superior al 0,30% de los préstamos
-    medios, o si registra un deterioro sustancial de la calidad crediticia que obligue
-    a elevar esa previsión.
+  rationale: La tesis plantea que el crecimiento de ingresos y beneficio puede sostenerse,
+    pero el contexto disponible no demuestra que ese crecimiento sea rentable ni reinvertible.
+    Una comparación del beneficio neto atribuible con el ejercicio anterior permite
+    probar si el crecimiento de los ingresos llega al resultado final.
+  review_trigger: Dejar de creerla cuando MUFG publique los resultados del ejercicio
+    fiscal 2027 si el beneficio neto atribuible no alcanza un crecimiento interanual
+    del 5%.
   secondary_hypotheses:
   - H1-OPP-MB-MUFG
-  statement: El riesgo de crédito seguirá siendo manejable y no provocará un deterioro
-    material de la rentabilidad crediticia de MUFG.
+  statement: El crecimiento de los ingresos de MUFG se traducirá en un aumento del
+    beneficio neto atribuible durante el ejercicio fiscal 2027.
   status: ACTIVE
   ticker: MUFG
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: Una entidad bancaria principal sujeta al requisito informa de una ratio
-      de cobertura de liquidez inferior al 100% en la fecha objetivo.
+  - condition: La rentabilidad sobre el patrimonio divulgada es inferior al 8%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: MUFG anuncia una reducción extraordinaria de préstamos y atribuye explícitamente
-      la medida a tensiones de liquidez o financiación.
+  - condition: El beneficio neto aumenta, pero la rentabilidad sobre el patrimonio
+      disminuye frente al ejercicio fiscal 2026.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: MUFG cambia la metodología de cálculo y no proporciona una conciliación
+      comparable.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Una entidad bancaria principal sujeta al requisito informa de una ratio de cobertura
-    de liquidez inferior al 100% en la fecha objetivo.
-  - MUFG anuncia una reducción extraordinaria de préstamos y atribuye explícitamente
-    la medida a tensiones de liquidez o financiación.
-  horizon: medio
+  - La rentabilidad sobre el patrimonio divulgada es inferior al 8%.
+  - El beneficio neto aumenta, pero la rentabilidad sobre el patrimonio disminuye
+    frente al ejercicio fiscal 2026.
+  - MUFG cambia la metodología de cálculo y no proporciona una conciliación comparable.
+  horizon: corto
   id: H3-OPP-MB-MUFG
   opportunity_id: OPP-MB-MUFG
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-05-15'
-    expected: 100.0
+    deadline: '2027-03-31'
+    expected: 8.0
     met: null
-    metric: Ratio de cobertura de liquidez de las entidades sujetas al requisito
-    prediction: En las divulgaciones correspondientes al 31 de marzo de 2028, las
-      principales entidades bancarias reguladas de MUFG que estén sujetas al requisito
-      de ratio de cobertura de liquidez presentarán una ratio igual o superior al
-      100%; además, MUFG no anunciará una reducción extraordinaria de préstamos atribuida
-      a una escasez de liquidez.
+    metric: Rentabilidad sobre el patrimonio
+    prediction: La rentabilidad sobre el patrimonio de MUFG para el ejercicio fiscal
+      terminado el 2027-03-31 será igual o superior al 8%, calculada según la definición
+      que la entidad divulgue y aplicada de forma consistente.
     unit: porcentaje mínimo
   priority: critical
   probability: 0.5
-  rationale: La tesis señala riesgos de liquidez que podrían limitar el desempeño.
-    Mantener colchones regulatorios suficientes reduciría la probabilidad de que tensiones
-    de financiación interrumpan el crecimiento del negocio o fuercen medidas costosas
-    de captación de fondos.
-  review_trigger: Dejar de creerla si una divulgación regulatoria o financiera publicada
-    antes del 31 de marzo de 2028 muestra que una entidad bancaria principal incumple
-    el mínimo aplicable o si MUFG comunica restricciones de crédito por falta de liquidez.
-  secondary_hypotheses: []
-  statement: La liquidez de las entidades bancarias reguladas de MUFG se mantendrá
-    por encima del mínimo regulatorio, sin que las necesidades de financiación obliguen
-    a una contracción extraordinaria del crédito.
+  rationale: El crecimiento del beneficio por sí solo no demuestra que el capital
+    se esté utilizando a retornos atractivos. La rentabilidad sobre el patrimonio
+    permite comprobar si la generación de beneficios es proporcional al capital invertido.
+    El contexto proporcionado no aporta una cifra base ni evidencia suficiente para
+    asumir que ese umbral ya se cumple.
+  review_trigger: Dejar de creerla si los resultados del ejercicio fiscal 2027 muestran
+    una rentabilidad sobre el patrimonio inferior al 8%, o si no es posible establecer
+    una comparación consistente por falta de datos.
+  secondary_hypotheses:
+  - H2-OPP-MB-MUFG
+  statement: MUFG convertirá el crecimiento de beneficios en una rentabilidad sobre
+    el patrimonio de al menos el 8% en el ejercicio fiscal 2027.
   status: ACTIVE
   ticker: MUFG
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: MUFG no eleva su previsión de costes de crédito ni comunica una restricción
-      regulatoria material antes de la fecha objetivo y el precio de cierre supera
-      18,33 USD.
+  - condition: La rentabilidad total de MUFG iguala o queda por debajo de la del TOPIX
+      durante el período.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El precio de cierre del 21 de noviembre de 2027 supera 18,33 USD, aunque
-      se haya materializado uno de esos riesgos.
+  - condition: La rentabilidad total de MUFG supera al TOPIX, pero por menos de 5
+      puntos porcentuales.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La comparación no puede ajustarse de forma consistente por dividendos,
+      desdoblamientos u otras acciones corporativas.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - MUFG no eleva su previsión de costes de crédito ni comunica una restricción regulatoria
-    material antes de la fecha objetivo y el precio de cierre supera 18,33 USD.
-  - El precio de cierre del 21 de noviembre de 2027 supera 18,33 USD, aunque se haya
-    materializado uno de esos riesgos.
+  - La rentabilidad total de MUFG iguala o queda por debajo de la del TOPIX durante
+    el período.
+  - La rentabilidad total de MUFG supera al TOPIX, pero por menos de 5 puntos porcentuales.
+  - La comparación no puede ajustarse de forma consistente por dividendos, desdoblamientos
+    u otras acciones corporativas.
   horizon: medio
   id: H4-OPP-MB-MUFG
   opportunity_id: OPP-MB-MUFG
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-21'
-    expected: 18.33
+    deadline: '2028-12-01'
+    expected: 5.0
     met: null
-    metric: Precio de cierre de MUFG en USD
-    prediction: El precio de cierre de la cotización de MUFG en dólares estadounidenses
-      será igual o inferior a 18,33 USD el 21 de noviembre de 2027, equivalente a
-      una caída de al menos el 15% respecto de 21,56 USD, si antes de esa fecha MUFG
-      eleva su previsión de costes de crédito o informa de una nueva restricción regulatoria
-      material para sus beneficios.
-    unit: USD máximo en la fecha objetivo bajo la condición indicada
+    metric: Exceso de rentabilidad total de MUFG frente al TOPIX
+    prediction: Entre el cierre del 2026-12-02 y el cierre del 2028-12-01, la rentabilidad
+      total de la acción de MUFG, incluidos dividendos, superará la del índice TOPIX
+      por al menos 5 puntos porcentuales.
+    unit: puntos porcentuales acumulados
   priority: important
   probability: 0.5
-  rationale: La tesis plantea que el precio actual podría estar sobrevalorado ante
-    esos riesgos. Un aumento de las pérdidas crediticias reduce los beneficios disponibles
-    y una regulación más restrictiva puede limitar la rentabilidad o elevar los costes
-    de cumplimiento; cualquiera de los dos mecanismos puede comprimir la valoración.
-  review_trigger: Dejar de creerla si, antes del 21 de noviembre de 2027, MUFG confirma
-    que mantiene o reduce su previsión de costes de crédito, no se aprueban restricciones
-    regulatorias materiales y la cotización se mantiene por encima de 18,33 USD durante
-    20 sesiones bursátiles consecutivas.
+  rationale: La evidencia de mercado descrita es positiva en precio, pero no prueba
+    por sí sola la sostenibilidad del crecimiento ni la durabilidad de la ventaja
+    competitiva. Una comparación de rentabilidad total con un índice amplio japonés
+    permite contrastar si la acción mantiene un desempeño diferencial, sin confundirlo
+    con la validación fundamental de la tesis.
+  review_trigger: Dejar de creerla al cierre del 2028-12-01 si MUFG no supera al TOPIX
+    por al menos 5 puntos porcentuales en rentabilidad total; la hipótesis también
+    quedará invalidada antes si se produce una suspensión prolongada de cotización
+    que impida medirla.
   secondary_hypotheses:
   - H2-OPP-MB-MUFG
   - H3-OPP-MB-MUFG
-  statement: El precio de MUFG, de 21,56 USD en la fecha de corte indicada, caerá
-    si el mercado reevalúa a la baja las perspectivas de beneficios por pérdidas crediticias
-    o restricciones regulatorias.
+  statement: La acción de MUFG superará al mercado japonés durante los próximos dos
+    años, señal de que la evolución de beneficios y retornos para accionistas recibe
+    una valoración favorable del mercado.
   status: ACTIVE
   ticker: MUFG
   version: 1

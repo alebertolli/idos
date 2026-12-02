@@ -1,130 +1,143 @@
 ## 1. Visión General de la Compañía
 
-Realty Income Corporation (ticker: O) es un REIT de arrendamiento neto (net lease) que adquiere, financia y administra inmuebles comerciales arrendados a empresas. Además de ser propietaria de inmuebles, ofrece capital inmobiliario y soluciones de financiación a clientes.
+Realty Income Corporation (ticker: O) es un REIT de arrendamiento neto (*net lease*) que adquiere, financia y posee inmuebles comerciales, alquilados principalmente mediante contratos de arrendamiento. Además de arrendar inmuebles, ofrece capital inmobiliario y soluciones de financiación a empresas.
 
-La compañía obtiene capital mediante deuda, emisión de acciones y otras fuentes; posteriormente identifica, adquiere o financia propiedades y negocia contratos de arrendamiento con inquilinos. Su cartera y sus clientes se describen como diversificados entre distintos sectores. La información corporativa de contexto indica que tenía más de 15.500 propiedades al 30 de junio de 2026. Opera en Estados Unidos, Reino Unido y otros países europeos.
+La cartera descrita supera las 15.500 propiedades y se extiende por los 50 estados de EE. UU., el Reino Unido y otros ocho países europeos. Esta cifra procede del resumen financiero incluido en el paquete de investigación; no se proporciona una fecha de referencia específica para el recuento de propiedades.
 
-Pertenece al sector inmobiliario cotizado, específicamente a los REIT de arrendamiento neto. No se proporcionaron compañías relacionadas para enlazar en esta entrada.
+La compañía obtiene capital mediante deuda, emisión de capital propio y flujo operativo, y lo emplea para adquirir inmuebles y generar ingresos por alquiler. La tesis depende, por tanto, tanto de la capacidad de mantener los ingresos de la cartera como del coste y la disponibilidad de financiación.
+
+**Fuentes:** [Stock Analysis — Financials](https://stockanalysis.com/stocks/o/financials/), consultado según el paquete el 2026-12-02; análisis AOIF incluido en el paquete de investigación.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-### Fuentes de ingresos y crecimiento
+### Fuentes de ingresos y drivers
 
-Los ingresos proceden principalmente de los arrendamientos de inmuebles comerciales y de soluciones de capital y financiación inmobiliaria para clientes. La expansión puede depender de adquirir o financiar propiedades, negociar nuevos contratos y sostener la ocupación y el cobro de rentas.
+Los principales drivers identificados son:
 
-Los factores económicos relevantes incluyen el rendimiento de las nuevas inversiones frente al coste de la deuda y del capital, la solvencia de los inquilinos y la capacidad de financiar adquisiciones en condiciones atractivas. Los datos disponibles no permiten determinar si las adquisiciones recientes han generado retornos superiores al coste incremental de financiación.
+- Ingresos por arrendamientos de inmuebles comerciales.
+- Adquisición de propiedades que amplíe la cartera y la base de ingresos.
+- Financiación y capital inmobiliario ofrecidos a empresas.
+- Capacidad de obtener deuda y capital propio a un coste que permita financiar nuevas inversiones.
 
-### Ventajas y competencia
+La investigación describe los ingresos como recurrentes, pero no aporta datos comparables sobre AFFO, flujo de caja operativo, vencimientos de contratos, ocupación o crecimiento de rentas que permitan evaluar la estabilidad y la conversión de esos ingresos.
 
-La evaluación disponible caracteriza a Realty Income como líder, con ventajas potenciales derivadas de la escala, el acceso a mercados de capital, la diversificación de la cartera y la experiencia en estructuración de operaciones. Sin embargo, clasifica el moat como estrecho: esos atributos no demuestran por sí solos una ventaja competitiva duradera ni una rentabilidad superior sobre el capital.
+### Ventajas competitivas y competencia
 
-Los REIT de arrendamiento neto compiten por propiedades, inquilinos y financiación. La capacidad de crecer depende de adquirir activos a precios y rendimientos que resulten atractivos frente al coste de capital, así como de mantener relaciones con inquilinos solventes. La amplitud geográfica y el número de propiedades son datos descriptivos, no evidencia suficiente de una ventaja económica sostenible.
+AOIF caracteriza la posición competitiva como líder y el moat como estrecho. Las ventajas potenciales señaladas son la escala de la cartera, el acceso a capital, la experiencia en selección de inmuebles y las relaciones con inquilinos. Estas ventajas son una evaluación cualitativa del análisis proporcionado; el paquete no incluye comparaciones cuantitativas con competidores ni evidencia suficiente para medir su durabilidad.
+
+La dinámica del sector depende de los tipos de interés, las valoraciones inmobiliarias, la disponibilidad y el coste de financiación, la competencia por activos y la solvencia de los inquilinos. El paquete no identifica compañías comparables concretas, por lo que no se añaden [[wikilinks]] a competidores.
 
 ## 3. Perfil Financiero
 
-Las cifras de crecimiento y márgenes provienen del análisis AOIF; no se proporcionan períodos, definiciones ni conciliaciones suficientes para tratarlas como series comparables. Los datos de ingresos y deuda del resumen financiero tienen fechas específicas, pero las unidades de deuda y caja neta no están claramente verificadas.
-
-| Métrica | Valor observado | Fecha/período | Interpretación y limitaciones |
+| Métrica | Dato reportado | Periodo / alcance | Limitaciones |
 |---|---:|---|---|
-| Ingresos | 6.216,0 | TTM al 30-09-2026 | Fuente: [Stock Analysis](https://stockanalysis.com/stocks/o/financials/). No se especifica aquí la unidad. |
-| Ingresos | 5.279,0 | FY 2024 | Misma fuente. La comparación con TTM no permite calcular una tasa de crecimiento anual comparable. |
-| Crecimiento de ingresos | 10,71% | Período no especificado | Métrica del análisis AOIF; no se documentan aquí definición ni período. |
-| Margen operativo | 46,78% | Período no especificado | Métrica del análisis AOIF; faltan definición y período. |
-| ROIC | 3,68% | Período no especificado | Métrica del análisis AOIF; faltan metodología y período. |
-| EV/EBITDA | 15,84x | Período no especificado | Métrica reportada por AOIF; no se proporcionan fecha de mercado ni componentes. |
-| P/E | 39,9x | Período no especificado | Métrica reportada por AOIF; su interpretación requiere considerar las particularidades contables de un REIT. |
-| Deuda total | 32.110,0 | 30-09-2026 | Fuente: Stock Analysis; unidad y definición requieren confirmación. |
-| Caja neta | -31.707,0 | 30-09-2026 | Fuente: Stock Analysis; unidad y conciliación requieren confirmación. |
-| Current ratio | 2,17x | 30-09-2026 | Fuente: [Stock Analysis, estadísticas](https://stockanalysis.com/stocks/O/statistics/); por encima del umbral de alerta de 0,5x indicado en el análisis. |
-| FCF TTM | -3,16 mil millones | 30-09-2026 | Reportado en estadísticas; definición y comparabilidad no verificadas. |
-| FCF TTM | 4.149,0 | TTM reportado | La historia financiera presenta un dato incompatible con el anterior; período y unidades no se concilian. |
-| FCF FY 2025 | 3.995,0 | FY 2025 | La definición y las unidades no se concilian con las demás cifras de FCF. |
-| FCF yield | 0% | Período no especificado | Métrica AOIF; no se documentan fórmula ni datos de entrada. |
+| Ingresos | USD 6.216,0 millones | TTM al 2026-09-30 | Serie reportada por Stock Analysis. |
+| Ingresos | USD 5.763,0 millones | FY 2025 | No se facilita conciliación con la cifra TTM. |
+| Crecimiento de ingresos | 10,71% | Periodo no especificado en AOIF | No se proporciona fórmula ni periodo de comparación. |
+| Margen operativo | 46,78% | Periodo no especificado en AOIF | Definición y conciliación no incluidas. |
+| ROIC | 3,81% | Periodo no especificado en AOIF | Metodología de cálculo no incluida. |
+| Current ratio | 2,17x | Al 2026-09-30 | El paquete indica que está por encima del umbral de riesgo configurado de 0,5x; no es una evaluación completa de liquidez. |
+| Net cash | USD -31.707,0 millones | “Current”, terminado el 2026-09-30 | La serie se presenta como negativa; la unidad y la conciliación deben verificarse. |
+| PER | 40,41x | Periodo no especificado en AOIF | Métrica reportada, sin cálculo o fecha detallados. |
+| EV/EBITDA | 15,97x | Periodo no especificado en AOIF | Métrica reportada, sin cálculo o fecha detallados. |
+| FCF yield | 0% | Periodo no especificado en AOIF | AOIF señala que no hay cifras comparables de FCF para evaluarlo. |
 
-No hay datos suficientes para calcular de forma fiable el CAGR de ingresos a tres años ni el crecimiento de FCF. El análisis identifica la comparabilidad del FCF como una limitación material: los valores reportados difieren de signo y no incluyen una conciliación de definiciones o unidades.
+**Flujo de caja:** no es posible establecer una tendencia fiable. Para el TTM al 2026-09-30, un campo reporta FCF de -USD 3.160 millones, mientras que `fcf_history` informa 4.149,0 para el mismo periodo, sin unidad comparable. Por esta discrepancia, el crecimiento del FCF se clasifica como no disponible y no debe inferirse a partir de esos valores.
 
-En un REIT, el FFO y, especialmente, el AFFO por acción suelen ser referencias más útiles para evaluar el desempeño operativo y la cobertura del dividendo que el FCF convencional. No se proporcionan cifras de FFO/AFFO, dividendos, vencimientos de deuda ni coste de financiación para completar ese análisis. Tampoco hay una serie comparable de acciones diluidas con la que evaluar la dilución.
+**Crecimiento de ingresos:** el CAGR a tres años no se pudo calcular porque falta una observación comparable de ingresos de tres años antes del 2026-09-30 y la serie presenta duplicados.
+
+**Estructura de capital:** la investigación indica que la empresa depende de deuda, capital propio y flujo operativo para financiar adquisiciones. No aporta evolución de acciones diluidas, calendario de vencimientos ni coste marginal de deuda y capital; por ello, no permite cuantificar el grado de dilución ni la capacidad de financiación incremental.
+
+**Fuentes:** [Stock Analysis — Financials](https://stockanalysis.com/stocks/o/financials/) y [Stock Analysis — Statistics](https://stockanalysis.com/stocks/O/statistics/), con datos y observaciones referidos en el paquete al 2026-09-30 y al 2026-12-02; métricas AOIF sin periodo especificado.
 
 ## 4. Management y Gobierno Corporativo
 
-La evaluación AOIF califica la calidad del management como buena y la asignación de capital como neutral. A la vez, califica el alineamiento de insiders como débil. No se proporcionan nombres, datos de propiedad accionaria, remuneraciones, transacciones de insiders ni información sobre la composición o independencia del board; por tanto, estas valoraciones no pueden verificarse con el material disponible.
+El análisis AOIF califica la calidad del management como buena, la asignación de capital como neutral y el alineamiento de insiders como moderado. Son valoraciones cualitativas del paquete, sin evidencia detallada que las sustente.
 
-La evaluación de management requiere contrastar la disciplina de adquisición con el coste de capital, la evolución de AFFO por acción y la política de financiación. No se aportan datos suficientes para determinar la rentabilidad histórica de las inversiones ni si la remuneración del liderazgo está alineada con la creación de valor por acción.
+No se proporcionan nombres de directivos, historial de decisiones de capital, incentivos, participación accionaria de insiders ni composición, independencia o experiencia del board. Tampoco hay datos para evaluar la relación entre remuneración, crecimiento por acción y cobertura del dividendo. Estos aspectos requieren investigación adicional antes de formular una conclusión más firme sobre gobierno corporativo.
 
 ## 5. Tesis de Inversión
 
-**Hipótesis de inversión — requiere investigación adicional:** Realty Income podría beneficiarse de una plataforma de gran escala y diversificada para adquirir, poseer y financiar inmuebles comerciales mediante contratos de arrendamiento neto. La escala geográfica y las más de 15.500 propiedades reportadas al 30-06-2026 son atributos descriptivos que podrían facilitar el acceso a oportunidades y a capital, pero no prueban por sí mismos una ventaja competitiva ni un crecimiento rentable.
+La tesis a investigar es que una cartera extensa de inmuebles comerciales y contratos de arrendamiento podría generar ingresos recurrentes, mientras que la expansión mediante adquisiciones podría ampliar la base de rentas.
 
-Elementos favorables observados:
+**Elementos que respaldan la hipótesis:**
 
-- La compañía opera en varios mercados, incluidos Estados Unidos, Reino Unido y otros países europeos, y atiende a empresas de distintos sectores.
-- El análisis AOIF describe su posición competitiva como líder y señala como ventajas potenciales la escala, el acceso a mercados de capital, la diversificación y la experiencia en estructuración.
-- Los ingresos reportados fueron 6.216,0 en TTM al 30-09-2026, frente a 5.279,0 en FY 2024. La diferencia entre períodos impide interpretar esta comparación como una tasa de crecimiento anual comparable. Fuente: [Stock Analysis, estados financieros](https://stockanalysis.com/stocks/o/financials/).
-- El modelo de arrendamiento neto puede proporcionar rentas contractuales, aunque el material disponible no cuantifica duración de contratos, escaladores de renta, ocupación ni cobertura del dividendo.
+- La cartera descrita supera las 15.500 propiedades y abarca EE. UU., el Reino Unido y otros ocho países europeos. La escala y la diversificación geográfica podrían reducir la dependencia de un solo mercado, aunque el paquete no aporta datos de concentración por inquilino, activo o país.
+- Los ingresos reportados fueron de USD 6.216,0 millones en TTM al 2026-09-30 frente a USD 5.763,0 millones para FY 2025. Estas cifras indican escala, pero no constituyen por sí solas una comparación de crecimiento homogénea.
+- El modelo de arrendamiento neto y la misión descrita de aumentar el dividendo mensual pueden resultar atractivos para inversores que buscan ingresos. Sin embargo, no se aportan cifras comparables de dividendos, AFFO ni cobertura para comprobar la sostenibilidad o el crecimiento de las distribuciones.
+- AOIF describe a Realty Income como líder y señala ventajas potenciales de escala, acceso a capital y experiencia en selección de inmuebles. La evaluación del moat es estrecha y cualitativa, no una prueba cuantitativa de poder competitivo.
 
-La evidencia no permite establecer un valor intrínseco independiente ni validar un error de valoración. La conclusión disponible clasifica la oportunidad como **RESEARCH_REQUIRED** y el score general es 43. La recomendación AOIF queda pendiente de decisión del comité.
+La oportunidad está clasificada como **RESEARCH_REQUIRED**. La evidencia disponible no valida todavía los retornos sobre capital, la conversión a flujo de caja ni la capacidad de financiar el crecimiento sin un aumento perjudicial de deuda o dilución.
+
+**Fuentes:** [Stock Analysis — Financials](https://stockanalysis.com/stocks/o/financials/); análisis AOIF incluido en el paquete.
 
 ## 6. Riesgos y Contra-Tesis
 
 ### Riesgos principales
 
-| Riesgo | Evidencia disponible | Implicación |
+| Riesgo | Evidencia disponible | Relevancia |
 |---|---|---|
-| Coste y acceso a financiación | AOIF identifica como riesgo de alto impacto el encarecimiento de la deuda o dificultades para refinanciar vencimientos. | Un mayor coste de capital puede reducir el diferencial entre el rendimiento de las adquisiciones y su financiación. |
-| Crédito de inquilinos | AOIF identifica impago, quiebra o deterioro crediticio de inquilinos como riesgo de alto impacto. | Puede ocasionar vacancia, costes de reposición o menores rentas. |
-| Apalancamiento | Se reportan deuda total de 32.110,0 y caja neta de -31.707,0 al 30-09-2026, pero las unidades y definiciones no están confirmadas. | No es posible evaluar con rigor el apalancamiento o la capacidad de refinanciación sin conciliación y datos de vencimientos. |
-| Calidad y comparabilidad del FCF | Se reportan valores TTM incompatibles: -3,16 mil millones en estadísticas y 4.149,0 en la historia financiera. | Sin reconciliación de definición, unidades y tratamiento de inversión inmobiliaria, no se puede extraer una conclusión fiable sobre la generación de caja. |
-| Dilución | No hay una serie comparable de acciones diluidas o en circulación. | No se puede evaluar la evolución por acción ni el efecto de emisiones de capital. |
-| Crecimiento rentable | No se aportan retornos sobre capital, coste incremental de financiación ni rentabilidad de nuevas adquisiciones. | El crecimiento de la plataforma podría no crear valor si las inversiones rinden menos que su coste de capital. |
+| Apalancamiento y financiación | La serie de net cash reporta USD -31.707,0 millones para el periodo “Current” terminado el 2026-09-30. La unidad y la interpretación deben verificarse. | Un coste de deuda más alto, condiciones desfavorables de refinanciación o menor acceso a capital podrían reducir la rentabilidad de nuevas adquisiciones. |
+| Dilución por financiación externa | No se incluye una serie de acciones diluidas o en circulación comparable. | No es posible saber cuánto crecimiento por acción se conserva tras financiar adquisiciones con capital propio. |
+| Solvencia de inquilinos | AOIF identifica impagos, quiebras o deterioro financiero de inquilinos como riesgos de impacto alto y probabilidad media. | Podrían producir vacancia, pérdida de ingresos y costes de reposición. |
+| Tipos de interés y valoraciones inmobiliarias | El análisis sectorial señala sensibilidad a tipos, coste de financiación y valoraciones de activos. | Puede afectar tanto el coste de capital como la rentabilidad y el precio de adquisición de inmuebles. |
+| Calidad de los datos financieros | Las series de ingresos presentan duplicados y las cifras de FCF no son conciliables con la información disponible. | La falta de comparabilidad dificulta evaluar crecimiento, conversión de caja y cobertura de distribuciones. |
 
 ### Contra-tesis
 
-La escala y el crecimiento de la cartera podrían no traducirse en creación de valor por acción si las adquisiciones se financian a un coste elevado o si sus rendimientos son insuficientes. Una concentración o deterioro de inquilinos no documentados podría aumentar vacancias y gastos de reposición. Además, las métricas disponibles no permiten confirmar una generación de caja comparable, la cobertura del dividendo ni una mejora del valor económico por acción.
+El crecimiento de la cartera y de los ingresos no garantiza crecimiento del AFFO por acción ni del valor para el accionista. Si las adquisiciones se financian a un coste elevado, si aumenta la dilución o si la rentabilidad incremental de los activos no supera el coste de capital, la expansión podría destruir valor. La investigación no aporta los datos necesarios para resolver esta cuestión.
 
-### Falsadores y señales de deterioro
+### Falsadores identificados
 
-- Datos comparables que muestren contracción sostenida de ingresos o deterioro material de la cartera debilitarían la tesis.
-- Una conciliación que confirmase FCF persistentemente negativo sin explicación relacionada con inversión inmobiliaria debilitaría la tesis.
-- Evidencia de que el rendimiento de adquisiciones queda por debajo del coste incremental de financiación cuestionaría la calidad del crecimiento.
-- Un deterioro de ocupación, concentración de inquilinos, cobrabilidad o vencimientos de arrendamientos aumentaría el riesgo operativo.
-- Una evolución desfavorable del coste de deuda o de la capacidad de refinanciación debilitaría la tesis financiera.
+- Una serie financiera conciliada que invalide la lectura de crecimiento de ingresos o resuelva la discrepancia de FCF modificaría la tesis.
+- Evidencia de un aumento persistente de la deuda o de la dilución que supere los umbrales definidos por el análisis debilitaría la tesis de reinversión.
+- Un deterioro de la solvencia de inquilinos con efectos persistentes sobre ingresos, ocupación o costes de reposición debilitaría la hipótesis de estabilidad de rentas.
+
+**Fuentes:** [Stock Analysis — Financials](https://stockanalysis.com/stocks/o/financials/) y [Stock Analysis — Statistics](https://stockanalysis.com/stocks/O/statistics/); evaluación de riesgos AOIF incluida en el paquete.
 
 ## 7. Catalizadores y Timeline
 
-| Catalizador | Fecha esperada | Impacto potencial | Estado de evidencia |
+| Fecha o ventana | Catalizador | Impacto potencial | Estado de la evidencia |
 |---|---|---|---|
-| Evolución de la plataforma inmobiliaria | Sin fecha futura específica | Podría contribuir al crecimiento si las nuevas adquisiciones producen retornos adecuados frente al coste de capital. | Se reportan más de 15.500 propiedades al 30-06-2026, pero no se dispone de una serie histórica comparable ni de retornos de inversión. |
-| Crecimiento de ingresos reportado | Actualización periódica; sin evento fechado | Una trayectoria comparable y sostenida podría respaldar el crecimiento operativo. | Se reportan ingresos TTM al 30-09-2026 y FY 2024; los períodos no son directamente comparables. |
-| Información sobre AFFO, dividendo y financiación | Próximas publicaciones; fechas no suministradas | Permitiría evaluar crecimiento por acción, cobertura del dividendo y coste de capital. | No se proporcionan AFFO por acción, cobertura, calendario de vencimientos ni fechas de publicación. |
+| 2026-09-30, dato observado | Actualización de la serie financiera: ingresos TTM de USD 6.216,0 millones y net cash reportado en USD -31.707,0 millones. | Puede ayudar a evaluar escala y financiación, una vez verificadas las unidades y conciliaciones. | Observación histórica reportada por [Stock Analysis — Financials](https://stockanalysis.com/stocks/o/financials/); no es un catalizador futuro. |
+| 2026-12-02, referencia observada | Consenso de precio objetivo de USD 63,82, con rango de USD 59 a USD 75; la cotización se describe como inferior al consenso, pero no se incluye su valor exacto. | Los cambios en objetivos o perspectivas de negocio podrían modificar las referencias observadas del mercado. | El rango es una referencia de escenarios, no una valoración intrínseca propia. [Stock Analysis — Statistics](https://stockanalysis.com/stocks/O/statistics/). |
+| Sin fecha especificada | Publicación de resultados o actualización de perspectivas de negocio. | Podría aportar información sobre ingresos, AFFO, dividendo, adquisiciones y financiación. | El paquete no aporta fechas de resultados ni guía corporativa. |
+| Sin fecha especificada | Cambios en tipos de interés, costes de deuda o acceso a mercados de capital. | Podrían modificar la rentabilidad de adquisiciones y el coste de refinanciación. | Riesgo sectorial señalado por AOIF; no se identifica un evento fechado. |
 
-No hay catalizadores corporativos futuros fechados y verificables en el material disponible. Los datos financieros llegan al 30-09-2026. Los elementos de la tabla son temas de seguimiento, no eventos confirmados.
+No se dispone de un calendario verificable de próximos eventos ni de catalizadores corporativos con fecha concreta.
 
 ## 8. Marco de Valoración
 
-Para un REIT de arrendamiento neto, una evaluación debería priorizar AFFO por acción, crecimiento sostenible de AFFO, cobertura y crecimiento del dividendo, calidad de la cartera y coste de capital. Como contraste, pueden emplearse múltiplos de FFO/AFFO y una valoración por flujo de caja descontado o NAV, siempre que existan datos suficientes sobre activos, deuda, rentas, vacancias y vencimientos.
+El paquete no permite calcular con rigor un valor intrínseco. Para un REIT, el análisis debería priorizar métricas por acción y específicas del sector, en especial AFFO por acción, crecimiento orgánico de rentas, cobertura del dividendo, deuda y coste de capital. No se proporcionan los datos conciliados necesarios para aplicar ese marco.
 
-El material disponible no permite calcular un valor intrínseco: faltan AFFO/FFO por acción, deuda conciliada, coste de financiación, calendario de vencimientos, supuestos de rentas y datos verificables de mercado para reproducir la valoración. AOIF califica el margen de seguridad como insuficiente y presenta un valor intrínseco no determinable.
-
-La referencia de mercado disponible indica una cotización observada de USD 56,93 al 30-10-2026. El 21-11-2026 se observó un consenso de analistas con media y mediana, pero el paquete no especifica aquí sus valores. Los escenarios suministrados para el 21-11-2027 son anclas del rango de objetivos de analistas, no estimaciones intrínsecas independientes:
-
-| Escenario | Precio objetivo (USD) | Interpretación |
+| Referencia disponible | Valor | Interpretación y limitación |
 |---|---:|---|
-| Bajista | 59 | Extremo bajo observado del rango de objetivos de analistas; no equivale a una valoración propia. |
-| Alcista | 74 | Extremo alto observado del rango de objetivos de analistas; no equivale a una valoración propia. |
+| Consenso de precio objetivo | USD 63,82 | Referencia de analistas observada el 2026-12-02; no equivale a valor intrínseco. |
+| Extremo bajo del rango de analistas | USD 59 | Ancla del escenario bajista para el horizonte indicado; no es una valoración propia. |
+| Extremo alto del rango de analistas | USD 75 | Ancla del escenario alcista para el horizonte indicado; no es una valoración propia. |
+| PER | 40,41x | Valor reportado por AOIF, sin periodo ni metodología detallados. |
+| EV/EBITDA | 15,97x | Valor reportado por AOIF, sin periodo ni metodología detallados. |
+| Margen de seguridad | Insuficiente | Evaluación AOIF; el valor intrínseco se considera no determinable con los datos proporcionados. |
 
-La diferencia entre cotización y objetivos no valida por sí misma un error de valoración: no se incluyen las metodologías ni los supuestos de los analistas. La sensibilidad de la valoración debería centrarse, una vez obtenidos datos suficientes, en el crecimiento de AFFO por acción, el coste de capital, los rendimientos de adquisición, la ocupación, el coste de deuda y las tasas de capitalización.
+**Escenarios observados al 2026-12-02, con horizonte al 2027-12-02:**
+
+| Escenario | Precio objetivo | Base |
+|---|---:|---|
+| Bajista | USD 59 | Extremo bajo observado del rango de analistas. |
+| Alcista | USD 75 | Extremo alto observado del rango de analistas. |
+
+Estos escenarios son anclas de mercado, no estimaciones propias. La diferencia entre cotización y objetivos de analistas no demuestra por sí sola un error de valoración. El paquete no incluye la cotización exacta ni supuestos suficientes para efectuar una sensibilidad propia sobre AFFO, tipos de interés, crecimiento de rentas, coste de deuda o dilución.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cuáles son los retornos sobre capital de las adquisiciones recientes, el coste incremental de deuda y capital y el diferencial entre ambos?
-2. ¿Cómo han evolucionado, en una serie comparable, la ocupación, la concentración de inquilinos y el calendario de vencimientos de los arrendamientos?
-3. ¿Cuáles son AFFO y FFO por acción, y cómo han evolucionado frente al dividendo por acción?
-4. ¿Qué explica la discrepancia entre el FCF TTM de -3,16 mil millones y el FCF TTM de 4.149,0? ¿Difieren las unidades, la definición o el tratamiento de inversión inmobiliaria?
-5. ¿Qué unidades y definiciones corresponden a deuda total de 32.110,0 y caja neta de -31.707,0 al 30-09-2026?
-6. ¿Cuál es el calendario de vencimientos, el coste promedio de la deuda y la proporción de financiación a tasa fija o variable?
-7. ¿Qué proporción de los ingresos y del valor de la cartera corresponde a cada sector, inquilino y país?
-8. ¿Cómo se han financiado las adquisiciones y qué efecto han tenido las emisiones de acciones sobre AFFO por acción y dilución?
-9. ¿Cuál es la composición del board, qué incentivos recibe el management y qué participación accionaria mantienen los insiders?
-10. ¿Qué supuestos sustentan el consenso y los objetivos de analistas observados, y cómo se comparan con los datos operativos de la compañía?
+1. **Flujo de caja y distribuciones:** ¿Cuál es el FCF comparable y conciliado, y cómo se relaciona con el ingreso neto, el AFFO y las distribuciones?
+2. **Calidad del crecimiento:** ¿Cuál es el crecimiento de ingresos comparable a tres años y qué parte procede de adquisiciones frente a crecimiento orgánico de rentas?
+3. **Cobertura del dividendo:** ¿Cuál es la evolución de AFFO por acción, la cobertura del dividendo y el crecimiento efectivo de las distribuciones?
+4. **Estructura de capital:** ¿Cómo evolucionan las acciones diluidas y en circulación? ¿Cuál es el coste marginal de deuda y de capital propio?
+5. **Deuda y refinanciación:** ¿Cuál es el calendario de vencimientos, el coste medio de la deuda, la proporción a tipo fijo y la sensibilidad a cambios en tipos de interés?
+6. **Cartera e inquilinos:** ¿Cómo se distribuyen propiedades, ingresos e inquilinos por sector, país y concentración? ¿Cuál es la exposición a inquilinos con deterioro crediticio?
+7. **Gobierno corporativo:** ¿Quién integra el equipo directivo y el board? ¿Qué incentivos, remuneración e historial de asignación de capital tienen?
+8. **Valoración:** ¿Cuál es una estimación de AFFO por acción normalizado y qué múltiplo sería defendible bajo distintos escenarios de crecimiento, tipos y coste de capital?
+9. **Calidad de las fuentes:** ¿Cuál es la unidad correcta para las cifras de net cash y FCF? ¿Cómo se reconcilian las series duplicadas de ingresos y la discrepancia entre FCF y `fcf_history`?
 
-La clasificación de investigación permanece **RESEARCH_REQUIRED** hasta resolver, como mínimo, las discrepancias de FCF, la estructura y el coste de financiación, y la rentabilidad de nuevas adquisiciones.
+La investigación disponible deja la clasificación de la oportunidad como **RESEARCH_REQUIRED** y la decisión de inversión pendiente de resolver estas preguntas.
