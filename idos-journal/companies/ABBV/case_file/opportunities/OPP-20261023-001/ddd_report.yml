@@ -1,109 +1,270 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - AbbVie posee un moat basado en patentes y relaciones con pagadores.
-  - El management tiene historial de dividend growth y adquisiciones estratégicas.
-  - Los riesgos principales son expiración de patentes y presión regulatoria.
+  - La cartera de medicamentos de marca puede proporcionar barreras competitivas por
+    propiedad intelectual, evidencia clínica y escala comercial, pero su durabilidad
+    depende de cada producto.
+  - El FCF y el margen operativo reportados son compatibles con una capacidad relevante
+    de generación de caja; no permiten concluir por sí solos que el balance sea fuerte.
+  - La cotización registrada está por debajo del consenso de precio objetivo observado,
+    pero el diferencial no demuestra infravaloración intrínseca.
+  - La continuidad del crecimiento depende de que productos y pipeline compensen la
+    erosión de medicamentos maduros.
+  - Los catalizadores y probabilidades consignados son estimaciones analíticas y no
+    hechos ni probabilidades calibradas.
   preguntas_abiertas:
-  - ¿Cuál es el nivel exacto de deuda neta y ratios de cobertura?
-  - ¿Qué fechas específicas de presentación de datos de ensayos clínicos están programadas
-    para 2027?
-  - ¿Existen litigios pendientes que puedan afectar significativamente los flujos
-    de caja?
-catalizadores_previos: &id001 []
+  - ¿Cuáles son los ingresos y el crecimiento recientes por producto y segmento, y
+    cómo se reconcilian con los reportes SEC y resultados corporativos?
+  - ¿Cuáles son las fechas de expiración de patentes, riesgos de litigio y calendarios
+    de entrada de biosimilares o genéricos por producto?
+  - ¿Qué decisiones regulatorias oficiales, resultados de ensayos y cambios de indicación
+    han ocurrido para Elahere, Epkinly y Skyrizi desde el análisis previo?
+  - ¿Cuál es la deuda neta, el calendario de vencimientos, la cobertura de intereses
+    y la liquidez disponible?
+  - ¿Qué múltiplos actuales, crecimiento esperado y supuestos de margen justifican
+    el precio de mercado y el consenso de analistas?
+  - ¿Qué concentración existe en proveedores, centros de fabricación y sustancias
+    farmacéuticas críticas, y se han registrado incidencias de calidad o suministro?
+  - ¿Qué historial verificable tienen las adquisiciones y el gasto en I+D en términos
+    de retorno sobre capital?
+catalizadores_previos: &id001
+- descripcion: Aprobación FDA de nueva indicación oncológica para Elahere
+  generated_at: '2026-11-05T10:56:53.719517-03:00'
+  horizonte: medio
+  impacto: alto
+  nivel_confianza: medio
+  opp_id: OPP-20261023-001
+  probabilidad_anterior: 30
+- descripcion: Resultados positivos de fase III para Epkinly en linfoma
+  generated_at: '2026-11-05T10:56:53.719517-03:00'
+  horizonte: medio
+  impacto: alto
+  nivel_confianza: medio
+  opp_id: OPP-20261023-001
+  probabilidad_anterior: 25
+- descripcion: Acuerdo de adquisición de biotech con pipeline complementario
+  generated_at: '2026-11-05T10:56:53.719517-03:00'
+  horizonte: corto
+  impacto: medio
+  nivel_confianza: bajo
+  opp_id: OPP-20261023-001
+  probabilidad_anterior: 20
+- descripcion: Aprobación y adopción de Elahere en indicaciones oncológicas
+  generated_at: '2026-11-05T11:25:41.648311-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-ABBV
+  probabilidad_anterior: null
+- descripcion: Expansión de Skyrizi a nuevas enfermedades autoinmunes
+  generated_at: '2026-11-05T11:25:41.648311-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-ABBV
+  probabilidad_anterior: null
 clasificacion_oportunidad:
   categoria: quality_at_fair_price
-  categorias_descartadas: compounder, compounder_castigado, turnaround, deep_value,
-    ciclica, special_situation, distressed, hype, value_trap
-  justificacion: AbbVie muestra un crecimiento de ingresos del 10.68% TTM, margen
-    operativo del 36.46% y flujo de caja libre de 18.21 B USD, indicadores típicos
-    de un compounder de alta calidad. La cotización actual (290.87 USD) está por debajo
-    del consenso medio de precio objetivo (306.42 USD) y dentro del rango de valoración,
-    lo que sugiere que el mercado no está penalizando excesivamente su negocio, pero
-    tampoco lo está valorando con gran descuento. Por tanto, se percibe como un negocio
-    excelente a precio razonable.
-comparativa_catalizadores: []
+  categorias_descartadas: 'Compounder castigado: no se aporta evidencia nueva que
+    demuestre que el mercado haya castigado temporalmente la acción ni una valoración
+    independiente que pruebe un descuento. Compounder: plausible por la naturaleza
+    del negocio, pero no hay serie suficiente aquí para validar retornos compuestos
+    o durabilidad de crecimiento. Turnaround y distressed: no hay evidencia aportada
+    de declive operativo severo o riesgo de solvencia. Deep value: faltan múltiplos
+    y valoración de activos verificables en las observaciones permitidas. Cíclica:
+    la demanda farmacéutica no parece principalmente ligada al ciclo económico. Special
+    situation: no se aporta una operación corporativa verificada. Hype: no hay evidencia
+    de valoración especulativa impulsada por una compañía sin beneficios. Value trap:
+    no se ha demostrado destrucción estructural de valor.'
+  justificacion: 'AbbVie encaja mejor como negocio farmacéutico de calidad a precio
+    razonable: la información de contexto describe una cartera de medicamentos de
+    marca y evidencia financiera disponible muestra generación de flujo de caja libre
+    y márgenes operativos positivos. La cotización de USD 291,10 está por debajo del
+    consenso observado de USD 317,15, pero ese consenso es una referencia de analistas,
+    no una valoración independiente ni una garantía de retorno. No hay datos suficientes
+    aquí para demostrar un descuento amplio frente al valor intrínseco.'
+comparativa_catalizadores:
+- delta_pct: 0
+  descripcion: Aprobación FDA de nueva indicación oncológica para Elahere
+  estado: vigente
+  nota_comparacion: No hay evidencia primaria actual suficiente para confirmar aprobación
+    ni desestimación; se mantiene como posibilidad pendiente, no como evento ocurrido.
+  probabilidad_actual: 30
+  probabilidad_anterior: 30
+- delta_pct: 0
+  descripcion: Resultados positivos de fase III para Epkinly en linfoma
+  estado: vigente
+  nota_comparacion: No se aportan resultados clínicos actuales verificables; se conserva
+    la probabilidad anterior y no se presenta el resultado como hecho.
+  probabilidad_actual: 25
+  probabilidad_anterior: 25
+- delta_pct: 0
+  descripcion: Acuerdo de adquisición de biotech con pipeline complementario
+  estado: vigente
+  nota_comparacion: No se aporta anuncio corporativo verificable ni evidencia de que
+    la oportunidad haya sido descartada; permanece como posibilidad estratégica.
+  probabilidad_actual: 20
+  probabilidad_anterior: 20
+- delta_pct: null
+  descripcion: Aprobación y adopción de Elahere en indicaciones oncológicas
+  estado: vigente
+  nota_comparacion: El registro histórico no contiene probabilidad anterior. Se conserva
+    como catalizador condicional, sin afirmar aprobación o adopción actual.
+  probabilidad_actual: 30
+  probabilidad_anterior: null
+- delta_pct: null
+  descripcion: Expansión de Skyrizi a nuevas enfermedades autoinmunes
+  estado: vigente
+  nota_comparacion: El registro histórico no contiene probabilidad anterior. No hay
+    evidencia primaria actual sobre una nueva aprobación; la probabilidad es una estimación
+    analítica.
+  probabilidad_actual: 40
+  probabilidad_anterior: null
+- delta_pct: null
+  descripcion: Crecimiento sostenido de la cartera de productos de crecimiento que
+    compense la erosión de medicamentos maduros
+  estado: nuevo
+  nota_comparacion: Catalizador agregado para expresar la condición central de la
+    tesis; no es un evento confirmado y no tiene probabilidad histórica comparable.
+  probabilidad_actual: 55
+  probabilidad_anterior: null
 dominio_business_quality:
-  analisis: AbbVie posee un portafolio de productos líderes (Humira, Imbruvica, Venclexta)
-    y una pipeline robusta en inmunología y oncología. Las barreras de entrada incluyen
-    patentes, datos clínicos y relaciones con pagadores, lo que genera un moat sostenible.
-  rating: excepcional
+  analisis: El modelo de investigación, desarrollo, fabricación y comercialización
+    de medicamentos de marca puede sostener barreras de entrada basadas en propiedad
+    intelectual, evidencia clínica, escala comercial y relaciones con pagadores. El
+    contexto recibido identifica productos en inmunología y oncología, pero no aporta
+    cuotas de mercado, duración de exclusividades, datos de prescripción ni evidencia
+    primaria reciente para cuantificar el moat. En este sector, la ventaja competitiva
+    puede ser significativa pero específica por producto y limitada por patentes,
+    competencia y regulación.
+  rating: buena
 dominio_catalizadores:
-- descripcion: Aprobación FDA de nueva indicación oncológica para Elahere
+- descripcion: Crecimiento sostenido de la cartera de productos de crecimiento que
+    compense la erosión de medicamentos maduros, sujeto a confirmación en resultados
+    corporativos.
   horizonte: medio
   impacto: alto
-  nivel_confianza: medio
+  nivel_confianza: bajo
+  probabilidad_pct: 55
+- descripcion: Aprobación o ampliación de indicación oncológica para Elahere. Catalizador
+    condicional; no se verifica aquí una decisión regulatoria ni una fecha.
+  horizonte: medio
+  impacto: alto
+  nivel_confianza: bajo
   probabilidad_pct: 30
-- descripcion: Resultados positivos de fase III para Epkinly en linfoma
+- descripcion: Resultados positivos de fase III para Epkinly en linfoma. Catalizador
+    condicional; no se aportan resultados clínicos primarios actuales.
   horizonte: medio
   impacto: alto
-  nivel_confianza: medio
+  nivel_confianza: bajo
   probabilidad_pct: 25
-- descripcion: Acuerdo de adquisición de biotech con pipeline complementario
+- descripcion: Adquisición de biotech con pipeline complementario. No se aporta evidencia
+    de una transacción anunciada; se trata de una posibilidad estratégica.
   horizonte: corto
   impacto: medio
   nivel_confianza: bajo
   probabilidad_pct: 20
 dominio_esg_supply_chain:
-  analisis: Sector farmacéutico enfrenta riesgos regulatorios y de precios, pero AbbVie
-    muestra políticas de acceso a medicamentos y gestión de proveedores diversificada.
-    No se identifican controversias ESG mayores en la evidencia disponible.
+  analisis: Los riesgos relevantes incluyen acceso y precio de medicamentos, seguridad
+    del paciente, integridad de ensayos, impacto ambiental de fabricación y continuidad
+    de suministros farmacéuticos. No se aportan datos de auditoría de proveedores,
+    concentración de fabricación, incidentes de calidad, métricas ambientales ni evaluaciones
+    ESG específicas de AbbVie. El riesgo de suministro es una consideración sectorial,
+    no un incidente confirmado de la compañía.
   rating: medio_riesgo
 dominio_financial_health:
-  analisis: Flujo de caja libre de 18.21 B USD (TTM) y margen operativo de 36.46%
-    indican alta rentabilidad. No se dispone de métricas de deuda en la evidencia,
-    pero la generación de caja sugiere capacidad de servicio de deuda y recompra de
-    acciones/dividendos.
-  rating: fuerte
+  analisis: La observación financiera disponible reporta FCF TTM de USD 18.870 millones
+    al 2026-09-30 y margen operativo TTM de 36,63% en la misma fecha, ambos provenientes
+    de stockanalysis.com. Son indicadores compatibles con capacidad de generación
+    de caja y rentabilidad operativa; no bastan para evaluar solvencia, vencimientos,
+    apalancamiento, cobertura de intereses o liquidez. No se interpreta FCF como ajustado.
+    La cifra de crecimiento de ingresos disponible es de fuente única y se reporta
+    con una observación no comparable de yfinance, por lo que no se usa para afirmar
+    una tasa de crecimiento verificada.
+  rating: adecuada
 dominio_growth:
-  analisis: Crecimiento de ingresos del 10.68% TTM, impulsado por Skyrizi, Rinvoq
-    y la expansión de Imbruvica. La pipeline incluye varios candidatos oncológicos
-    y de enfermedades autoinmunes que podrían añadir entre 2‑4 B USD de ingresos anuales
-    en los próximos 3‑5 años.
-  rating: fuerte
+  analisis: La cartera descrita y los catalizadores históricos apuntan a potencial
+    de crecimiento mediante productos existentes, nuevas indicaciones y pipeline.
+    Sin embargo, las oportunidades de Elahere, Epkinly y la expansión de Skyrizi recibidas
+    del análisis previo no están verificadas por evidencia primaria actual en este
+    expediente. La visibilidad de ingresos depende de adopción clínica, reembolso,
+    competencia, resultados de ensayos y fechas de expiración de patentes.
+  rating: moderado
 dominio_management:
-  analisis: El equipo directivo ha demostrado disciplina en asignación de capital
-    mediante adquisiciones estratégicas y un historial de crecimiento de dividendos.
-    La continuidad del CEO y la estrategia de expansión de pipeline refuerzan la alineación
-    con los accionistas.
-  rating: excepcional
+  analisis: No se aportan datos verificables en este expediente sobre remuneración,
+    compras o ventas de insiders, retorno sobre capital de adquisiciones, integración
+    de activos ni decisiones recientes de asignación de capital. En una farmacéutica,
+    la evaluación debe considerar disciplina de I+D, adquisiciones, estructura de
+    deuda y gestión de la transición de cartera. La calificación refleja insuficiencia
+    de evidencia, no una conclusión negativa sobre la dirección.
+  rating: regular
 dominio_riesgos:
 - impacto: alto
   probabilidad: alta
-  riesgo: Expiración de patentes clave (p.e., Humira)
+  riesgo: Pérdida de exclusividad, erosión de ventas y sustitución competitiva de
+    productos maduros.
 - impacto: alto
   probabilidad: media
-  riesgo: Retrasos regulatorios en nuevos lanzamientos
-- impacto: medio
+  riesgo: Resultados clínicos negativos, retrasos regulatorios o rechazo de nuevas
+    indicaciones en pipeline.
+- impacto: alto
   probabilidad: media
-  riesgo: Presión de precios en EE.UU. y Europa
+  riesgo: Presión de precios, reembolso y cambios regulatorios en los mercados farmacéuticos.
+- impacto: alto
+  probabilidad: media
+  riesgo: Concentración de ingresos en productos clave o incapacidad de compensar
+    la erosión de productos maduros.
+- impacto: medio
+  probabilidad: baja
+  riesgo: Interrupciones de fabricación, problemas de calidad o dependencias de proveedores
+    especializados.
+- impacto: medio
+  probabilidad: baja
+  riesgo: Apalancamiento o necesidades de refinanciación que limiten flexibilidad
+    financiera.
 error_mercado:
   catalizador_cambio:
-    descripcion: Aprobación FDA de un nuevo indicación oncológica para Elahere o Epkinly
-      con resultados clínicos positivos.
+    descripcion: Evidencia verificable de crecimiento sostenido de los productos de
+      la cartera de crecimiento y de que ese crecimiento compensa la erosión de productos
+      maduros, confirmada mediante resultados corporativos y, cuando corresponda,
+      decisiones regulatorias oficiales. Es una hipótesis de catalizador, no un evento
+      confirmado.
     horizonte: medio
     impacto: alto
-    probabilidad_pct: 30
-  conclusion_error_valoracion: SI
-  consenso_actual: Los analistas promedian un target de 306.42 USD, lo que implica
-    un descuento de ~5% respecto al precio actual (290.87 USD). El consenso parece
-    descontar riesgos de expiración de patentes y posibles retrasos regulatorios,
-    pero subestima la fortaleza del flujo de caja y la visibilidad de nuevos lanzamientos
-    (Skyrizi, Rinvoq, Imbruvica, Venclexta, Elahere, Epkinly, Emrelis).
-  hipotesis_contraria: El mercado podría estar sobreestimando la presión de la competencia
-    y la pérdida de ingresos de Humira, mientras que subestima la capacidad de AbbVie
-    para compensar con su pipeline y adquisiciones estratégicas. Además, la alta generación
-    de caja libre y el sólido margen operativo indican mayor capacidad de reinversión
-    y retorno a accionistas que el consenso refleja.
-  razonamiento: La diferencia entre precio y target, junto con fundamentos financieros
-    robustos y potenciales catalizadores de pipeline, indican que el mercado está
-    subvalorando a AbbVie.
-generated_at: '2026-11-05T10:56:53.719517-03:00'
+    probabilidad_pct: 55
+  conclusion_error_valoracion: INCIERTO
+  consenso_actual: La cotización registrada al 2026-11-30 es USD 291,10; el consenso
+    de precio objetivo observado al 2026-12-02 tiene media y mediana de USD 317,15,
+    con rango de USD 237 a USD 350. Ese diferencial refleja expectativas de analistas
+    más favorables que la cotización, pero no permite inferir por sí solo qué crecimiento,
+    márgenes o múltiplos descuenta el mercado. Los múltiplos actuales no están disponibles
+    en las observaciones financieras suministradas, por lo que no se puede caracterizar
+    rigurosamente el escenario implícito en ellos.
+  hipotesis_contraria: 'El mercado podría subestimar la capacidad de la cartera de
+    productos de AbbVie para sostener ingresos y caja a medida que cambian las fuentes
+    de crecimiento, especialmente si los medicamentos de crecimiento mantienen adopción
+    y el pipeline aporta nuevas indicaciones. La hipótesis contraria también puede
+    fallar: la competencia, la pérdida de exclusividad, la presión de precios o resultados
+    clínicos/regulatorios adversos pueden hacer que el consenso de analistas sea demasiado
+    optimista. No hay evidencia primaria nueva en el expediente que permita confirmar
+    esos desarrollos.'
+  razonamiento: La diferencia entre cotización y consenso sugiere una posible oportunidad,
+    pero no es suficiente para establecer un error de valoración aprovechable. Faltan
+    múltiplos comparables, una valoración independiente, datos completos sobre vencimientos
+    de patentes y resultados recientes contrastados con fuentes primarias. En pensamiento
+    de segundo nivel, la pregunta clave es si el mercado ya descuenta una transición
+    exitosa de cartera o si el consenso de analistas extrapola demasiado optimistamente
+    el crecimiento.
+generated_at: '2026-12-02T03:20:41.710691-03:00'
 integridad_tesis:
   flags: []
-  reason: ''
+  reason: No se aporta evidencia que demuestre pérdida del moat, destrucción de capital
+    por la dirección, fin estructural del crecimiento, fraude, insolvencia, riesgo
+    regulatorio extremo, inoperabilidad de la posición, riesgo de exclusión de cotización
+    o problemas severos de mercado. La ausencia de esa evidencia no equivale a probar
+    que tales riesgos no existan.
   thesis_active: true
-opinion_valoracion: infravalorado
+opinion_valoracion: justo
 opp_id: OPP-20261023-001
 prompt_inputs:
   business_model: AbbVie Inc., a research-based biopharmaceutical company, engages
@@ -133,17 +294,17 @@ prompt_inputs:
   fcf_adjusted: null
   insider_ownership: 0
   name: AbbVie Inc.
-  operating_margin: 36.46
-  pe_ratio: 50.03
+  operating_margin: 36.63
+  pe_ratio: 50.12
   products: ''
   revenue: 66010000000.00001
   revenue_growth: 10.68
-  roic: 17.29
+  roic: 19.62
   sector: Healthcare
   ticker: ABBV
 ratios_investigados: []
 research_input_snapshot:
-  analysis_as_of_date: '2026-11-05'
+  analysis_as_of_date: '2026-12-02'
   business_model: AbbVie Inc., a research-based biopharmaceutical company, engages
     in the research and development, manufacturing, commercializing, and sale of medicines
     and therapies worldwide. The company offers Skyrizi to treat autoimmune diseases;
@@ -168,13 +329,117 @@ research_input_snapshot:
     The company was incorporated in 2012 and is headquartered in North Chicago, Illinois.
   capital_allocation: N/A
   ceo_tenure: 0
-  current_price: 290.8699951171875
-  current_price_as_of_date: '2026-11-04'
+  current_price: 291.1000061035156
+  current_price_as_of_date: '2026-11-30'
   current_price_source: yfinance
   debt_maturity_profile: N/A
   debt_to_equity: 0
   excess_return_roic_wacc: null
-  existing_wiki: ''
+  existing_wiki: '## Business
+
+
+    AbbVie Inc., a research-based biopharmaceutical company, engages in the research
+    and development, manufacturing, commercializing, and sale of medicines and therapies
+    worldwide. The company offers Skyrizi to treat autoimmune diseases; Rinvoq to
+    treat inflammatory diseases; Imbruvica for the treatment of adult patients with
+    blood cancers; Venclexta to treat blood cancers; Elahere to treat various cancer;
+    and Epkinly to treat lymphoma; and Emrelis for the treatment of lung cancer. It
+    also provides facial injectables, plastics and regenerative medicine, body contouring,
+    and skincare products; botox Cosmetic for the treatment of glabellar lines, crow''s
+    feet, forehead lines, and platysma bands; Juvederm Collection to treat volume
+    loss in the temples, undereye, cheeks, chin, lips and lower face; Vraylar to treat
+    schizophrenia, bipolar disorder, and depressive disorder; Duodopa to treat Parkinson''s
+    disease; Ubrelvy to treat migraine; Qulipta for episodic and chronic migraine;
+    and Vyalev for the treatment of motor fluctuations, as well as Botox Therapeutic
+    to treat chronic migraine, overactive bladder, spasticity, cervical dystonia,
+    and other conditions. In addition, the company offers Ozurdex for visual impairment;
+    Lumigan/Ganfort and Alphagan/Combigan for the reduction of elevated intraocular
+    pressure in patients with open angle glaucoma or ocular hypertension; and other
+    eye care products, including Refresh/Optive, Xen, Durysta, and Restasis. Further,
+    it provides Mavyret to treat chronic hepatitis C virus genotype 1-6 infection;
+    Creon, a pancreatic enzyme therapy; and Linzess/Constella to treat irritable bowel
+    syndrome with constipation and chronic idiopathic constipation. The company was
+    incorporated in 2012 and is headquartered in North Chicago, Illinois.
+
+
+    ---
+
+
+    ## Products
+
+
+    - To be identified
+
+
+    ---
+
+
+    ## Moat
+
+
+    To be analyzed
+
+
+    ---
+
+
+    ## Management
+
+
+    To be evaluated
+
+
+    ---
+
+
+    ## Competition
+
+
+    - To be identified
+
+
+    ---
+
+
+    ## Financial Highlights
+
+
+    - **ROIC**: 17.29
+
+    - **Operating Margin**: 36.46
+
+    - **Revenue Growth**: 10.68
+
+    - **FCF Yield**: 0
+
+    - **Debt/Equity**: 0
+
+    - **PER**: 50.03
+
+    - **EV/EBITDA**: 17.97
+
+
+    ---
+
+
+    ## Catalysts
+
+
+    - **Catalyst** (Impact: medium, Timeline: medium)
+
+    - **Catalyst** (Impact: medium, Timeline: medium)
+
+
+    ---
+
+
+    ## Investment Thesis
+
+
+    AbbVie combina un sólido flujo de caja libre con un margen bruto elevado y un
+    crecimiento de ingresos sostenido, mientras que su pipeline de inmunología y oncología
+    ofrece oportunidades de upside, aunque la alta deuda neta y la cobertura de intereses
+    limitada representan riesgos.'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": "USD", "field_sources":
     {"analyst_consensus": ["stockanalysis.com"], "asset_type": ["yfinance"], "avg_dollar_volume_usd":
@@ -196,47 +461,47 @@ research_input_snapshot:
     ["stockanalysis.com"], "financials_data_updated_date": ["stockanalysis.com"],
     "forward_pe": ["stockanalysis.com"], "forward_ps": ["stockanalysis.com"], "gross_margin_history":
     ["stockanalysis.com"], "gross_margin_pct": ["stockanalysis.com"], "gross_profit_history":
-    ["stockanalysis.com"], "liquidity_provenance": ["yfinance"], "ma_200d": ["stockanalysis.com"],
-    "ma_50d": ["stockanalysis.com"], "market_cap": ["stockanalysis.com", "yfinance"],
-    "market_cap_currency": ["yfinance"], "market_cap_provenance": ["yfinance"], "market_cap_usd":
-    ["yfinance"], "market_data_normalization": ["yfinance"], "net_cash_history": ["stockanalysis.com"],
-    "net_income_history": ["stockanalysis.com"], "operating_cash_flow_history": ["stockanalysis.com"],
-    "operating_income_history": ["stockanalysis.com"], "operating_margin_history":
-    ["stockanalysis.com"], "operating_margin_pct": ["stockanalysis.com"], "p_fcf_ratio":
-    ["stockanalysis.com"], "payout_ratio_pct": ["stockanalysis.com"], "pb_ratio":
-    ["stockanalysis.com"], "pe_ratio_ttm": ["stockanalysis.com"], "peg_ratio": ["stockanalysis.com"],
-    "period_end_date": ["stockanalysis.com"], "pretax_margin_pct": ["stockanalysis.com"],
-    "price_history": ["yfinance"], "price_history_basis": ["yfinance"], "price_history_dates":
-    ["yfinance"], "price_target_avg": ["stockanalysis.com"], "provider_data_updated_date":
-    ["stockanalysis.com"], "ps_ratio_ttm": ["stockanalysis.com"], "quick_ratio": ["stockanalysis.com"],
-    "quote_currency": ["yfinance"], "revenue_growth_forecast_3y_pct": ["stockanalysis.com"],
-    "revenue_growth_history": ["stockanalysis.com"], "revenue_growth_pct": ["stockanalysis.com"],
-    "revenue_history": ["stockanalysis.com"], "revenue_ttm": ["stockanalysis.com"],
-    "roa_pct": ["stockanalysis.com"], "roe_pct": ["stockanalysis.com"], "roic_pct":
-    ["stockanalysis.com"], "shares_outstanding": ["stockanalysis.com"], "short_pct_of_float":
-    ["stockanalysis.com"], "short_ratio": ["stockanalysis.com"], "size_metric_provenance":
-    ["yfinance"], "size_metric_usd": ["yfinance"], "source": ["stockanalysis.com",
-    "yfinance"], "ticker": ["stockanalysis.com", "yfinance"], "total_debt_history":
-    ["stockanalysis.com"], "url": ["stockanalysis.com"], "volume_avg": ["stockanalysis.com"],
-    "volume_history": ["yfinance"]}, "observations": {"fcf": {"currency": null, "non_comparable_reason":
-    null, "non_comparable_values": {}, "observed_at": "2026-11-01T10:16:41.330481+00:00",
+    ["stockanalysis.com"], "levered_fcf": ["yfinance"], "liquidity_provenance": ["yfinance"],
+    "ma_200d": ["stockanalysis.com"], "ma_50d": ["stockanalysis.com"], "market_cap":
+    ["stockanalysis.com", "yfinance"], "market_cap_currency": ["yfinance"], "market_cap_provenance":
+    ["yfinance"], "market_cap_usd": ["yfinance"], "market_data_normalization": ["yfinance"],
+    "net_cash_history": ["stockanalysis.com"], "net_income_history": ["stockanalysis.com"],
+    "operating_cash_flow_history": ["stockanalysis.com"], "operating_income_history":
+    ["stockanalysis.com"], "operating_margin_history": ["stockanalysis.com"], "operating_margin_pct":
+    ["stockanalysis.com"], "p_fcf_ratio": ["stockanalysis.com"], "payout_ratio_pct":
+    ["stockanalysis.com"], "pb_ratio": ["stockanalysis.com"], "pe_ratio_ttm": ["stockanalysis.com"],
+    "peg_ratio": ["stockanalysis.com"], "period_end_date": ["stockanalysis.com"],
+    "pretax_margin_pct": ["stockanalysis.com"], "price_history": ["yfinance"], "price_history_basis":
+    ["yfinance"], "price_history_dates": ["yfinance"], "price_target_avg": ["stockanalysis.com"],
+    "provider_data_updated_date": ["stockanalysis.com"], "ps_ratio_ttm": ["stockanalysis.com"],
+    "quick_ratio": ["stockanalysis.com"], "quote_currency": ["yfinance"], "revenue_growth_forecast_3y_pct":
+    ["stockanalysis.com"], "revenue_growth_history": ["stockanalysis.com"], "revenue_growth_pct":
+    ["stockanalysis.com"], "revenue_history": ["stockanalysis.com"], "revenue_ttm":
+    ["stockanalysis.com"], "roa_pct": ["stockanalysis.com"], "roe_pct": ["stockanalysis.com"],
+    "roic_pct": ["stockanalysis.com"], "shares_outstanding": ["stockanalysis.com"],
+    "short_pct_of_float": ["stockanalysis.com"], "short_ratio": ["stockanalysis.com"],
+    "size_metric_provenance": ["yfinance"], "size_metric_usd": ["yfinance"], "source":
+    ["stockanalysis.com", "yfinance"], "ticker": ["stockanalysis.com", "yfinance"],
+    "total_debt_history": ["stockanalysis.com"], "url": ["stockanalysis.com"], "volume_avg":
+    ["stockanalysis.com"], "volume_history": ["yfinance"]}, "observations": {"fcf":
+    {"currency": null, "non_comparable_reason": null, "non_comparable_values": {},
+    "observed_at": "2026-12-01T20:44:23.751823+00:00", "period_end_date": "2026-09-30",
+    "period_status": "SINGLE_SOURCE", "period_type": "TTM", "provider_period_end_timestamp":
+    null, "selected_source": "stockanalysis.com", "source_metadata": {"stockanalysis.com":
+    {"currency": null, "period_end_date": "2026-09-30", "period_type": "TTM", "source_url":
+    "https://stockanalysis.com/stocks/ABBV/statistics/", "unit": "provider_financial_currency"}},
+    "unit": "provider_financial_currency", "values": {"stockanalysis.com": 18870000000.0}},
+    "operating_margin_pct": {"currency": null, "non_comparable_reason": "missing_period_unit_or_cutoff",
+    "non_comparable_values": {"yfinance": 36.635}, "observed_at": "2026-12-01T20:44:23.751823+00:00",
     "period_end_date": "2026-09-30", "period_status": "SINGLE_SOURCE", "period_type":
     "TTM", "provider_period_end_timestamp": null, "selected_source": "stockanalysis.com",
     "source_metadata": {"stockanalysis.com": {"currency": null, "period_end_date":
     "2026-09-30", "period_type": "TTM", "source_url": "https://stockanalysis.com/stocks/ABBV/statistics/",
-    "unit": "provider_financial_currency"}}, "unit": "provider_financial_currency",
-    "values": {"stockanalysis.com": 18210000000.0}}, "operating_margin_pct": {"currency":
-    null, "non_comparable_reason": "missing_period_unit_or_cutoff", "non_comparable_values":
-    {"yfinance": 39.525002}, "observed_at": "2026-11-01T10:16:41.330481+00:00", "period_end_date":
-    "2026-09-30", "period_status": "SINGLE_SOURCE", "period_type": "TTM", "provider_period_end_timestamp":
-    null, "selected_source": "stockanalysis.com", "source_metadata": {"stockanalysis.com":
-    {"currency": null, "period_end_date": "2026-09-30", "period_type": "TTM", "source_url":
-    "https://stockanalysis.com/stocks/ABBV/statistics/", "unit": "percentage_points"},
-    "yfinance": {"currency": null, "period_end_date": "2026-09-30", "period_type":
-    "PROVIDER_REPORTED_UNSPECIFIED", "unit": "percentage_points"}}, "unit": "percentage_points",
-    "values": {"stockanalysis.com": 36.46}}, "revenue_growth_pct": {"currency": null,
-    "non_comparable_reason": "missing_period_unit_or_cutoff", "non_comparable_values":
-    {"yfinance": 10.299999999999999}, "observed_at": "2026-11-01T10:16:41.330481+00:00",
+    "unit": "percentage_points"}, "yfinance": {"currency": null, "period_end_date":
+    "2026-09-30", "period_type": "PROVIDER_REPORTED_UNSPECIFIED", "unit": "percentage_points"}},
+    "unit": "percentage_points", "values": {"stockanalysis.com": 36.63}}, "revenue_growth_pct":
+    {"currency": null, "non_comparable_reason": "missing_period_unit_or_cutoff", "non_comparable_values":
+    {"yfinance": 10.299999999999999}, "observed_at": "2026-12-01T20:44:23.751823+00:00",
     "period_end_date": "2026-09-30", "period_status": "SINGLE_SOURCE", "period_type":
     "TTM", "provider_period_end_timestamp": null, "selected_source": "stockanalysis.com",
     "source_metadata": {"stockanalysis.com": {"currency": null, "period_end_date":
@@ -244,14 +509,14 @@ research_input_snapshot:
     "unit": "percentage_points"}, "yfinance": {"currency": null, "period_end_date":
     "2026-09-30", "period_type": "PROVIDER_REPORTED_UNSPECIFIED", "unit": "percentage_points"}},
     "unit": "percentage_points", "values": {"stockanalysis.com": 10.68}}}, "observed_at":
-    "2026-11-04T18:20:45.617198+00:00", "period_end": "2026-09-30", "sources_used":
+    "2026-11-30T23:49:06.773573+00:00", "period_end": "2026-09-30", "sources_used":
     ["stockanalysis.com", "yfinance"]}'
   geography: ''
   insider_ownership: 0
   interest_coverage_ratio: N/D (sin dato verificado)
   moat_description: ''
   name: AbbVie Inc.
-  operating_margin: 36.46
+  operating_margin: 36.63
   prior_catalysts: *id001
   products: ''
   quote_currency: USD
@@ -264,16 +529,16 @@ research_input_snapshot:
     It also provides '
   revenue: 66010000000.00001
   revenue_growth: 10.68
-  roic: 17.29
+  roic: 19.62
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    350.0, "low": 237.0, "mean": 306.42, "median": 306.42, "observed_at": "2026-11-05T10:55:44.137027-03:00",
-    "sources": [{"as_of_date": "2026-11-05", "name": "stockanalysis", "observed_at":
-    "2026-11-05T10:55:44.137027-03:00", "observed_date": "2026-11-05", "target_price":
-    306.42, "url": "https://stockanalysis.com/stocks/abbv/forecast/"}, {"as_of_date":
-    "2026-11-05", "name": "yfinance", "observed_at": "2026-11-05T10:55:44.137027-03:00",
-    "observed_date": "2026-11-05", "target_price": 306.42307, "url": "https://finance.yahoo.com/quote/ABBV/"}]},
-    "current_quote": {"as_of_date": "2026-11-04", "currency": "USD", "price": 290.8699951171875,
-    "sources": [{"name": "yfinance", "url": "https://finance.yahoo.com/quote/ABBV/"}]}}'
+    350.0, "low": 237.0, "mean": 317.15, "median": 317.15, "observed_at": "2026-12-02T03:20:09.519044-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T03:20:09.519044-03:00", "observed_date": "2026-12-02", "target_price":
+    317.15, "url": "https://stockanalysis.com/stocks/abbv/forecast/"}, {"as_of_date":
+    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T03:20:09.519044-03:00",
+    "observed_date": "2026-12-02", "target_price": 317.14816, "url": "https://finance.yahoo.com/quote/ABBV/"}]},
+    "current_quote": {"as_of_date": "2026-11-30", "currency": "USD", "price": 291.1000061035156,
+    "sources": [{"as_of_date": "2026-11-30", "name": "yfinance", "url": "https://finance.yahoo.com/quote/ABBV/"}]}}'
   sector: Healthcare
   ticker: ABBV
 research_trigger:
@@ -281,94 +546,114 @@ research_trigger:
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: c307901a0472b049facf9e1be44d56308b4578b2843b058186e2b13a2440ec9f
+    sha256: 938c74f37494af54999b7dbefcef6c83bda2dfb68cc165f4db1736e1071129eb
   strategy_id: COMPOUNDER
   strategy_version: positive_fundamentals_v1
-  trigger_type: monthly
-  triggered_at: '2026-11-05T10:56:53.719517-03:00'
-resumen_ejecutivo: AbbVie es una compañía biofarmacéutica con un portafolio diversificado
-  y un fuerte moat basado en patentes y relaciones con pagadores. Presenta crecimiento
-  de ingresos sólido (10.68% TTM), márgenes operativos elevados (36.46%) y generación
-  de caja libre significativa (18.21 B USD). El precio actual está ligeramente por
-  debajo del consenso medio, lo que sugiere una ligera infravaloración. Los principales
-  riesgos provienen de expiraciones de patentes y la competencia en inmunología, pero
-  los próximos lanzamientos y aprobaciones regulatorias pueden impulsar el valor.
-  Se recomienda mantener/añadir posición con expectativa de revaluación a medio plazo.
+  trigger_type: re-research-30d
+  triggered_at: '2026-12-02T03:20:41.710691-03:00'
+resumen_ejecutivo: 'AbbVie presenta una tesis de calidad apoyada en una cartera farmacéutica
+  diversificada y generación de caja reportada, pero el expediente no permite verificar
+  desarrollos recientes de productos, eventos regulatorios ni múltiplos de valoración.
+  La cotización está por debajo del consenso observado, aunque este no constituye
+  valoración independiente. La oportunidad es incierta: atractiva si la cartera de
+  crecimiento compensa la presión sobre productos maduros, pero vulnerable a competencia,
+  patentes, precios y resultados clínicos.'
 risk_flags: []
 scenario_analysis:
-  as_of_date: '2026-11-05'
+  as_of_date: '2026-12-02'
   currency: USD
-  horizon_date: '2027-11-05'
+  horizon_date: '2027-12-02'
   scenarios:
   - falsifiers:
-    - Aprobación temprana de al menos una indicación oncológica en 2026
-    - Recuperación de ingresos de Humira superior al 10% anual
+    - Resultados corporativos que muestren crecimiento sostenido de ventas y caja
+      en la cartera de crecimiento.
+    - Aprobaciones regulatorias o resultados clínicos positivos que amplíen de forma
+      material las oportunidades comerciales.
+    - Evidencia de que la erosión de productos maduros es inferior a la esperada.
     id: BEAR
     key_assumptions:
-    - Humira pierde >30% de ingresos en 2025‑2026
-    - Ninguna de las nuevas indicaciones recibe aprobación FDA antes de 2027
-    rationale: Precio objetivo bajo del consenso refleja escenarios de pérdida de
-      ingresos por expiración de Humira y retrasos regulatorios en la pipeline, con
-      presión de precios en EE.UU.
+    - La evolución comercial de productos de crecimiento no alcanza para compensar
+      la presión sobre productos maduros.
+    - La competencia, los precios o los resultados clínicos/regulatorios reducen las
+      expectativas de crecimiento.
+    - El mercado mantiene o reduce su disposición a pagar por la trayectoria futura
+      de beneficios.
+    rationale: Se utiliza el límite bajo observado del rango de objetivos de analistas
+      como ancla Bear, no como valoración independiente. El caso representa una revisión
+      desfavorable de expectativas si el crecimiento de la cartera no compensa la
+      erosión de productos maduros. La referencia no prueba que USD 237 sea un valor
+      intrínseco.
     sources:
-    - as_of_date: '2026-11-05'
+    - as_of_date: '2026-12-02'
       name: stockanalysis
-      url: https://stockanalysis.com/stocks/abbv/forecast
-    - as_of_date: '2026-11-04'
+      url: https://stockanalysis.com/stocks/abbv/forecast/
+    - as_of_date: '2026-11-30'
       name: yfinance
       url: https://finance.yahoo.com/quote/ABBV/
-    target_price: 237.0
+    target_price: 237
   - falsifiers:
-    - Rechazo regulatorio de los principales candidatos en 2026‑2027
-    - Caída del margen operativo por debajo del 30% sostenido
+    - Caída sostenida de ventas o caja atribuible a competencia, expiración de exclusividad
+      o presión de precios.
+    - Resultados clínicos negativos, retrasos regulatorios o decisiones regulatorias
+      adversas.
+    - Deterioro significativo de márgenes, liquidez o capacidad de financiar operaciones
+      y desarrollo.
     id: BULL
     key_assumptions:
-    - Al menos una nueva indicación oncológica recibe aprobación FDA antes de fin
-      de 2026
-    - Crecimiento de ingresos sostenido >12% TTM
-    - Márgenes operativos se mantienen por encima del 35%
-    rationale: Precio objetivo alto del consenso asume éxito regulatorio de Elahere
-      y Epkinly, crecimiento de ingresos >12% anual y mantenimiento de márgenes operativos,
-      impulsando múltiplos de valoración.
+    - Los productos de crecimiento mantienen adopción y compensan la erosión de medicamentos
+      maduros.
+    - El pipeline y las posibles ampliaciones de indicación aportan oportunidades
+      comerciales sin contratiempos materiales.
+    - La generación de caja y la rentabilidad operativa permanecen sólidas y el mercado
+      sostiene una valoración favorable.
+    rationale: Se utiliza el límite alto observado del rango de objetivos de analistas
+      como ancla Bull, no como valoración independiente. El caso requiere una ejecución
+      favorable de la cartera y una percepción de menor riesgo de transición. El consenso
+      es una referencia observada, no un precio garantizado ni una valoración propia.
     sources:
-    - as_of_date: '2026-11-05'
+    - as_of_date: '2026-12-02'
       name: stockanalysis
-      url: https://stockanalysis.com/stocks/abbv/forecast
-    - as_of_date: '2026-11-04'
+      url: https://stockanalysis.com/stocks/abbv/forecast/
+    - as_of_date: '2026-11-30'
       name: yfinance
       url: https://finance.yahoo.com/quote/ABBV/
-    target_price: 350.0
+    target_price: 350
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 78
+score_general: 66
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-11-05T10:55:44.137027-03:00'
+  calculado_at: '2026-12-02T03:20:09.519044-03:00'
   fuentes:
-    stockanalysis: 306.42
-    yfinance: 306.42307
-  mediana: 306.42
+    stockanalysis: 317.15
+    yfinance: 317.14816
+  mediana: 317.15
   n_fuentes: 2
-  promedio: 306.42
+  promedio: 317.15
   source_references:
-  - as_of_date: '2026-11-05'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-11-05T10:55:44.137027-03:00'
-    observed_date: '2026-11-05'
-    target_price: 306.42
+    observed_at: '2026-12-02T03:20:09.519044-03:00'
+    observed_date: '2026-12-02'
+    target_price: 317.15
     url: https://stockanalysis.com/stocks/abbv/forecast/
-  - as_of_date: '2026-11-05'
+  - as_of_date: '2026-12-02'
     name: yfinance
-    observed_at: '2026-11-05T10:55:44.137027-03:00'
-    observed_date: '2026-11-05'
-    target_price: 306.42307
+    observed_at: '2026-12-02T03:20:09.519044-03:00'
+    observed_date: '2026-12-02'
+    target_price: 317.14816
     url: https://finance.yahoo.com/quote/ABBV/
   target_high: 350.0
   target_low: 237.0
-tesis_inversion: Mantener/añadir posición en AbbVie dado su fuerte flujo de caja,
-  margen operativo elevado y potenciales catalizadores de pipeline que pueden cerrar
-  la brecha entre precio actual y target medio.
+tesis_inversion: La tesis depende de que AbbVie sostenga la generación de caja y renueve
+  el crecimiento mediante su cartera y pipeline, mientras gestiona la erosión de productos
+  maduros. La cotización de USD 291,10 se sitúa por debajo del consenso observado
+  de USD 317,15, pero el consenso no es una valoración independiente y el expediente
+  no aporta múltiplos suficientes para demostrar infravaloración. La relación riesgo-retorno
+  es razonable pero incierta; la tesis se fortalece con evidencia de crecimiento y
+  se debilita si la pérdida de exclusividad y la presión competitiva exceden la capacidad
+  de compensación de la cartera.
 ticker: ABBV
 version: '3.0'

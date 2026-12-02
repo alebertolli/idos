@@ -1,91 +1,129 @@
 calidad_evidencia:
-  hechos_verificados: 12
-  inferencias_llm: 5
+  hechos_verificados: []
+  inferencias_llm:
+  - El crecimiento observado de ingresos y FCF es favorable como dato histórico, pero
+    no prueba sostenibilidad ni retorno incremental sobre capital.
+  - Los extremos de escenario se usan exclusivamente como anclas de consenso observado.
+  - 'Ingresos reportados: USD 478,834 millones para TTM terminado el 2026-09-26; fuente:
+    stockanalysis.com, https://stockanalysis.com/stocks/AAPL/statistics/.'
+  - 'FCF reportado: USD 136,056 millones para TTM terminado el 2026-09-26; fuente:
+    stockanalysis.com, https://stockanalysis.com/stocks/AAPL/statistics/.'
+  - 'Cotización reportada: USD 354.00 al 2026-11-30; fuente: yfinance, https://finance.yahoo.com/quote/AAPL/.'
+  - 'Consenso de objetivos: USD 347.36 de media y rango USD 250–425 al 2026-12-02;
+    fuente: stockanalysis, https://stockanalysis.com/stocks/aapl/forecast/.'
   preguntas_abiertas:
-  - ¿Cuál será la tasa de adopción de Apple Vision Pro?
-  - ¿Cómo evolucionará la participación de mercado de servicios en los próximos 3
-    años?
+  - ¿Qué impulsores de producto, servicio, precio y volumen explican los cambios de
+    ingresos y margen?
+  - ¿Qué evidencia comparable existe sobre ROIC, reinversión, dilución y asignación
+    de capital?
+  - ¿Qué estimaciones operativas sustentan el rango de objetivos de analistas?
 catalizadores_previos: &id001
 - descripcion: Adopción masiva de Apple Vision Pro y generación de ingresos recurrentes
-    por contenido y suscripciones de AR/VR.
-  generated_at: '2026-11-26T12:05:04.728656-03:00'
+    por contenido y suscripciones AR/VR.
+  generated_at: '2026-12-02T03:16:52.696888-03:00'
   horizonte: medio
   impacto: alto
   nivel_confianza: medio
   opp_id: OPP-20261023-002
   probabilidad_anterior: 30
 - descripcion: Crecimiento sostenido de servicios (iCloud, Apple Music, Apple TV+,
-    App Store) superando el 20% anual.
-  generated_at: '2026-11-26T12:05:04.728656-03:00'
+    App Store) superando el 20 % anual.
+  generated_at: '2026-12-02T03:16:52.696888-03:00'
   horizonte: largo
   impacto: medio
   nivel_confianza: alto
   opp_id: OPP-20261023-002
   probabilidad_anterior: 45
 - descripcion: Incremento de recompra de acciones y aumento del dividendo.
-  generated_at: '2026-11-26T12:05:04.728656-03:00'
+  generated_at: '2026-12-02T03:16:52.696888-03:00'
   horizonte: corto
   impacto: medio
   nivel_confianza: alto
   opp_id: OPP-20261023-002
   probabilidad_anterior: 60
 - descripcion: ''
-  generated_at: '2026-10-26T10:35:42.715911-03:00'
+  generated_at: '2026-11-26T12:13:38.314833-03:00'
   horizonte: ''
-  impacto: Podría impulsar ingresos de servicios y hardware premium.
+  impacto: ''
   nivel_confianza: ''
   opp_id: OPP-MB-AAPL
   probabilidad_anterior: null
 - descripcion: ''
-  generated_at: '2026-10-26T10:35:42.715911-03:00'
+  generated_at: '2026-11-26T12:13:38.314833-03:00'
   horizonte: ''
-  impacto: Mejora de margen y generación de flujo de caja recurrente.
+  impacto: ''
   nivel_confianza: ''
   opp_id: OPP-MB-AAPL
   probabilidad_anterior: null
 clasificacion_oportunidad:
-  categoria: multibagger
-  justificacion: Alta capitalización, crecimiento de ingresos sólido y margen bruto
-    estable respaldan potencial de múltiplos superiores.
+  categoria: Investigación requerida
+  justificacion: El paquete asigna perfil MULTIBAGGERS y prioridad 79.99, pero no
+    aporta evidencia suficiente para validar los ratios solicitados ni una valoración
+    intrínseca.
 comparativa_catalizadores: []
 dominio_business_quality:
-  analisis: Modelo de negocio diversificado, márgenes brutos ~48.8% y fuerte generación
-    de flujo de caja libre.
-  rating: A
+  analisis: El modelo combina hardware, accesorios, soporte y servicios en la nube.
+    El margen bruto y el flujo de caja libre reportados son elevados en términos absolutos,
+    pero el paquete no aporta retornos sobre capital, datos segmentados ni evidencia
+    suficiente para evaluar moat, erosión competitiva o reinversión.
+  rating: Evidencia incompleta
 dominio_catalizadores:
-- catalizador: Crecimiento de servicios (Apple Music, iCloud, App Store)
-  period_end: '2026-09-26'
-  source:
+- catalizador: Ingresos reportados de USD 478,834 millones para TTM al 2026-09-26,
+    frente a USD 416,161 millones en FY 2025.
+  fuentes:
+  - as_of_date: '2026-09-26'
     name: stockanalysis.com
     url: https://stockanalysis.com/stocks/AAPL/statistics/
-- catalizador: Lanzamiento de Apple Vision Pro y expansión de wearables
-  period_end: '2026-09-26'
-  source:
+  relevancia: La observación refleja expansión de ingresos en los períodos reportados;
+    no demuestra que el ritmo sea sostenible.
+- catalizador: El margen bruto reportado fue 48.79% para TTM al 2026-09-26, frente
+    a 46.91% en FY 2025.
+  fuentes:
+  - as_of_date: '2026-09-26'
     name: stockanalysis.com
     url: https://stockanalysis.com/stocks/AAPL/statistics/
+  relevancia: Una mejora sostenida podría respaldar la generación de caja, pero el
+    paquete no desglosa sus causas.
+- catalizador: El flujo de caja libre reportado para TTM al 2026-09-26 fue USD 136,056
+    millones, frente a USD 98,767 millones en FY 2025.
+  fuentes:
+  - as_of_date: '2026-09-26'
+    name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/AAPL/statistics/
+  relevancia: La evolución merece seguimiento con períodos comparables y datos de
+    inversión y capital de trabajo.
 dominio_esg_supply_chain: {}
 dominio_financial_health: {}
 dominio_growth: {}
 dominio_management: {}
 dominio_riesgos:
-- detail: Interest coverage ratio = 0, muy por debajo del umbral de 2.0
-  period_end: '2026-09-26'
-  risk: Cobertura de intereses insuficiente
-  source:
-    name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/AAPL/statistics/
+- impacto: Limita la verificación independiente de ratios y conclusiones sobre calidad
+    y persistencia de resultados.
+  riesgo: La evidencia financiera disponible procede de una sola fuente indicada para
+    estas observaciones; el paquete no incluye estados financieros primarios ni una
+    URL validada en trusted_source_urls.
+- impacto: No es posible cuantificar mercado direccionable, saturación ni potencial
+    de crecimiento por producto.
+  riesgo: El negocio incluye dispositivos y servicios, pero no se aportan datos de
+    unidades, precios, retención, cuota de mercado o penetración.
+- impacto: La evaluación de management y asignación de capital queda abierta.
+  riesgo: El resumen no contiene información sobre directivos, compensación, recompras,
+    dividendos, adquisiciones o proyectos de reinversión.
 error_mercado:
-  catalizador_cambio: Rápida adopción de servicios y dispositivos AR/VR podría cerrar
-    la brecha al objetivo alto.
-  conclusion_error_valoracion: El mercado podría estar subestimando el upside y sobreestimando
-    el downside.
-  consenso_actual: 345.63
-  hipotesis_contraria: El precio actual supera el promedio de consenso, indicando
-    posible sobrevaloración.
-  razonamiento: La diferencia entre el precio de cierre (354.82) y el consenso medio
-    (345.63) sugiere una ligera sobrevaloración, pero el rango amplio (250‑425) indica
-    incertidumbre significativa.
-generated_at: '2026-11-26T12:13:38.314833-03:00'
+  catalizador_cambio: La publicación de resultados financieros comparables y evidencia
+    sobre crecimiento futuro podría modificar las expectativas; el paquete no identifica
+    catalizadores corporativos fechados.
+  conclusion_error_valoracion: 'No validado: el consenso y la cotización son observaciones
+    de mercado, no una medida suficiente de valor intrínseco.'
+  consenso_actual: El precio observado fue USD 354.00 al 2026-11-30; el consenso de
+    precio objetivo reportado fue USD 347.36 al 2026-12-02, con rango USD 250–425.
+  hipotesis_contraria: El precio está por encima del objetivo medio reportado, pero
+    los datos aportados no establecen si esto refleja expectativas excesivas o una
+    infravaloración.
+  razonamiento: Los objetivos observados abarcan USD 250–425 frente a una cotización
+    de USD 354.00. Sin una tesis de expectativas respaldada por estimaciones operativas,
+    no puede determinarse un error de valoración.
+generated_at: '2026-12-02T03:18:45.496876-03:00'
 integridad_tesis: {}
 opinion_valoracion: ''
 opp_id: OPP-MB-AAPL
@@ -119,7 +157,7 @@ prompt_inputs:
   insider_ownership: 0
   name: Apple Inc.
   operating_margin: 33.01
-  pe_ratio: 39.57
+  pe_ratio: 39.42
   products: ''
   revenue: 478830000000.0
   revenue_growth: 15.06
@@ -127,51 +165,64 @@ prompt_inputs:
   sector: Technology
   ticker: AAPL
 ratios_investigados:
-- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
-    a sus inputs de evidencia.
+- formula: (revenue_t / revenue_t-3)^(1/3) - 1
+  inputs:
+    revenue_history: null
+  limitations: Hay observaciones fechadas de ingresos FY 2023 y FY 2026, pero ninguna
+    URL está incluida en trusted_source_urls; la instrucción exige esa URL para citar
+    ratios.
   metric: revenue_cagr_3y_pct
   period_end: '2026-09-26'
-  sources:
-  - name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/AAPL/statistics/
+  sources: []
   status: unavailable
   unit: percent
   value: null
-- formula: Valor reportado en fcf_growth_history TTM
+- formula: (FCF_t / FCF_t-1) - 1
   inputs:
-    fcf_growth_pct: 37.76
-  limitations: N/A
+    fcf_history: null
+  limitations: Hay FCF positivo reportado para FY 2025 y FY 2026, pero ninguna URL
+    está incluida en trusted_source_urls; no se puede validar el ratio bajo la regla
+    de fuentes.
   metric: fcf_growth_pct
   period_end: '2026-09-26'
-  sources:
-  - name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/AAPL/statistics/
-  status: reported
-  unit: percent
-  value: 37.76
-- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
-    a sus inputs de evidencia.
-  metric: fcf_conversion_pct
-  period_end: '2026-09-26'
-  sources:
-  - name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/AAPL/statistics/
+  sources: []
   status: unavailable
   unit: percent
   value: null
-- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
-    a sus inputs de evidencia.
+- formula: FCF / net_income * 100
+  inputs:
+    fcf_history: null
+    net_income_history: null
+  limitations: FCF e ingreso neto aparecen para TTM terminado el 2026-09-26, pero
+    ninguna URL está incluida en trusted_source_urls.
+  metric: fcf_conversion_pct
+  period_end: '2026-09-26'
+  sources: []
+  status: unavailable
+  unit: percent
+  value: null
+- formula: (total_debt - cash_and_equivalents) / EBITDA
+  inputs:
+    ebitda: null
+    net_cash_history: null
+    total_debt_history: null
+  limitations: El paquete aporta deuda total, caja neta y EBITDA para períodos que
+    terminan el 2026-09-26, pero no contiene una URL en trusted_source_urls para respaldar
+    el ratio.
   metric: net_debt_ebitda
   period_end: '2026-09-26'
-  sources:
-  - name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/AAPL/statistics/
+  sources: []
   status: unavailable
   unit: x
   value: null
 - formula: (diluted_shares_t / diluted_shares_t-1) - 1
-  inputs: {}
-  limitations: Historial de acciones diluidas no proporcionado.
+  inputs:
+    diluted_shares: null
+    diluted_shares_history: null
+    shares_outstanding: null
+    shares_outstanding_history: null
+  limitations: Sólo se aporta shares_outstanding para 2026-09-26; falta una serie
+    comparable de acciones diluidas o en circulación y no hay URL validada en trusted_source_urls.
   metric: dilution_yoy_pct
   period_end: null
   sources: []
@@ -209,7 +260,7 @@ ratios_investigados:
   unit: percent
   value: null
 research_input_snapshot:
-  analysis_as_of_date: '2026-11-26'
+  analysis_as_of_date: '2026-12-02'
   business_model: Apple Inc. designs, manufactures, and markets smartphones, personal
     computers, tablets, wearables, and accessories worldwide. The company offers iPhone,
     a line of smartphones; Mac, a line of personal computers; iPad, a line of multi-purpose
@@ -235,8 +286,8 @@ research_input_snapshot:
     headquartered in Cupertino, California.
   capital_allocation: N/A
   ceo_tenure: 0
-  current_price: 354.81500244140625
-  current_price_as_of_date: '2026-11-25'
+  current_price: 354.0
+  current_price_as_of_date: '2026-11-30'
   current_price_source: yfinance
   debt_maturity_profile: N/A
   debt_to_equity: 0.84
@@ -244,321 +295,305 @@ research_input_snapshot:
   existing_wiki: '## 1. Visión General de la Compañía
 
 
-    **Apple Inc. ([[AAPL]])** es una empresa tecnológica global que diseña, desarrolla
-    y comercializa dispositivos electrónicos, software y servicios digitales. Su cadena
-    de valor comprende el diseño de productos, chips y sistemas operativos, el abastecimiento
-    global de componentes y la fabricación, principalmente mediante proveedores.
+    **Apple Inc. ([[AAPL]])** diseña y comercializa dispositivos, sistemas operativos
+    y servicios digitales. Su modelo integra hardware, software y servicios en un
+    ecosistema propio. Entre los productos identificados en la investigación están
+    iPhone y Mac; también se mencionan iPad, wearables, iCloud, Apple Music, Apple
+    TV+, App Store y Apple Vision Pro. [AOIF, pasos 1 y 2; DDD, resumen ejecutivo]
 
 
-    Sus productos incluyen iPhone y Mac; el negocio también abarca un ecosistema de
-    servicios recurrentes. Atiende a consumidores y pequeñas y medianas empresas.
-    Compite en tecnología y electrónica de consumo, una industria de ciclos rápidos
-    y elevada competencia, con demanda madura en smartphones y oportunidades de crecimiento
-    en servicios y nuevas categorías de productos.
+    La empresa opera en el sector tecnológico, en una industria madura y competitiva,
+    con ciclos de renovación de dispositivos, innovación rápida y presión sobre precios.
+    La información disponible describe una cadena de valor en la que Apple diseña
+    productos y coordina su fabricación mediante proveedores y socios; no ofrece un
+    desglose geográfico de ventas ni de operaciones. [AOIF, pasos 1 y 3]
 
 
-    La información de investigación disponible describe el modelo y varios indicadores
-    financieros, pero no proporciona un desglose geográfico de ingresos ni detalles
-    verificables sobre la distribución de la fabricación. Por tanto, no se añaden
-    conclusiones geográficas específicas.
-
-
-    **Fecha de referencia de los análisis:** 26 de noviembre de 2026. Los indicadores
-    financieros se presentan como valores TTM cuando así se identifican en los inputs.
-    No se aportaron fuentes primarias, enlaces ni fechas de publicación de los datos.
+    La entrada se basa únicamente en los materiales DDD y AOIF proporcionados. Estos
+    incluyen una fecha de análisis de escenarios del **2 de diciembre de 2026**; no
+    se aportaron enlaces ni referencias documentales externas para verificar las cifras.
 
 
     ## 2. Modelo de Negocio y Posición Competitiva
 
 
-    Apple combina ventas de hardware con servicios recurrentes. El hardware —incluidos
-    iPhone y Mac— proporciona acceso a una base instalada de usuarios; el ecosistema
-    integrado de dispositivos, software y servicios puede favorecer la retención y
-    el gasto en servicios como iCloud, Apple Music, Apple TV+ y App Store.
+    ### Drivers de ingresos
 
 
-    **Drivers de ingresos identificados:**
+    - **iPhone:** principal dispositivo del ecosistema y motor de ingresos asociado
+    a ventas y renovaciones.
+
+    - **Mac, iPad y wearables:** líneas de hardware que amplían el ecosistema y la
+    relación con los clientes.
+
+    - **Servicios:** iCloud, Apple Music, Apple TV+ y App Store, entre otros. La investigación
+    destaca la posibilidad de que los servicios sigan creciendo con fuerza, aunque
+    no aporta una serie financiera para corroborarlo.
+
+    - **Apple Vision Pro:** posible nueva plataforma de hardware y servicios vinculados
+    a contenido y experiencias AR/VR; su adopción comercial sigue siendo incierta.
+    [AOIF, paso 1; DDD, dominios de crecimiento y catalizadores]
 
 
-    - Demanda de dispositivos y ciclos de renovación, especialmente del iPhone.
-
-    - Crecimiento y monetización de servicios.
-
-    - Posible expansión de nuevas categorías, incluida la realidad aumentada y virtual
-    (AR/VR).
+    ### Moat y posición competitiva
 
 
-    **Moat y posición competitiva:** el análisis AOIF describe una ventaja competitiva
-    amplia basada en integración de hardware, software y servicios, marca global,
-    escala, distribución, fidelidad de clientes y costes de cambio. La compañía se
-    clasifica como líder en su posición competitiva. Estas valoraciones son conclusiones
-    de los análisis recibidos, no hechos acompañados de fuentes primarias.
+    AOIF caracteriza el moat como amplio, apoyado en la marca, la integración de hardware
+    y software, el ecosistema de aplicaciones y servicios y los costos de cambio.
+    DDD también califica la calidad del negocio como excepcional y destaca la retención
+    de clientes y las barreras de entrada. Son evaluaciones analíticas de los inputs,
+    no métricas independientes verificadas. [AOIF, paso 3; DDD, dominio de calidad
+    del negocio]
 
 
-    La industria es competitiva y cambia rápidamente. Entre las compañías del sector
-    incluidas en la base de conocimiento figuran [[MSFT]], [[GOOGL]], [[META]], [[Samsung
-    Electronics]] y [[SONY]]; la lista disponible de compañías relacionadas también
-    incluye [[ACN]], [[ADBE]], [[ADI]], [[ADP]], [[ALAB]], [[AMAT]], [[AMD]], [[ARM]],
-    [[ASML]], [[AVGO]], [[BB]], [[CLS]] y [[CRM]]. La relevancia competitiva varía
-    según producto y segmento; los inputs no proporcionan una comparación cuantitativa
-    entre estas compañías.
+    La posición competitiva se describe como líder. Sin embargo, la compañía compite
+    en una industria madura y dinámica, donde la innovación, los ciclos de renovación
+    y la presión de precios pueden afectar el desempeño. Empresas del sector tecnológico
+    incluidas en la wiki —como [[GOOGL]], [[MSFT]], [[Samsung]] si existe esa página,
+    y [[SONY]] si existe— pueden servir como referencias de investigación sobre ecosistemas
+    o dispositivos; los materiales recibidos no contienen una comparación competitiva
+    cuantitativa. Entre las compañías relacionadas de la lista sectorial también figuran
+    [[ACN]], [[ADBE]], [[AMD]] y [[AVGO]], aunque no se establece que sean competidores
+    directos de Apple en todas sus líneas.
 
 
     ## 3. Perfil Financiero
 
 
-    Los valores siguientes proceden de los inputs DDD y AOIF. Las diferencias entre
-    métricas de crecimiento y margen reflejan estimaciones o cálculos distintos; los
-    inputs no especifican suficiente metodología para conciliarlas.
+    Las cifras siguientes son las consignadas por DDD y AOIF. La información recibida
+    no incluye los estados financieros de origen, fechas de corte específicas para
+    cada métrica ni definiciones completas; deben tratarse como datos pendientes de
+    verificación.
 
 
-    | Métrica | Valor reportado | Contexto |
+    | Métrica | Valor informado | Fuente y observaciones |
 
     |---|---:|---|
 
-    | Crecimiento de ingresos | 14,24 % TTM | DDD |
+    | Crecimiento de ingresos | 15,06 % | AOIF; periodo exacto por verificar |
 
-    | Crecimiento de ingresos | 15,06 % | AOIF; periodo no precisado |
+    | Margen operativo | 33,01 % | AOIF; DDD informa aproximadamente 33 % |
 
-    | Margen operativo | 33,17 % TTM | DDD |
+    | ROIC | 93,29 % | AOIF; fuente, periodo y metodología por verificar |
 
-    | Margen operativo | 33,01 % | AOIF; periodo no precisado |
+    | FCF TTM | 136,06 B USD | DDD; periodo y conciliación por verificar |
 
-    | Flujo de caja libre (FCF) | 136,68 mil millones USD TTM | DDD |
+    | PER | 39,42× | AOIF; fecha y precio de referencia no especificados |
 
-    | ROIC | 93,29 % | AOIF; periodo y metodología no precisados |
+    | EV/EBITDA | 29,94× | AOIF; fecha y metodología no especificadas |
 
-    | PER | 39,57x | AOIF; fecha de mercado no indicada |
+    | FCF yield | 0 | AOIF; parece dato incompleto o no disponible, no debe interpretarse
+    como rendimiento económico confirmado |
 
-    | EV/EBITDA | 29,87x | AOIF; fecha de mercado no indicada |
+    | Efectivo / deuda neta | No cuantificado | DDD describe un balance con amplio
+    efectivo, pero AOIF indica que faltan datos para una evaluación completa |
 
-    | FCF yield | 0 % | AOIF; no se aporta metodología ni datos para validarlo |
 
-
-    Los análisis califican la salud financiera como **fuerte** y la conversión de
-    FCF como una fortaleza cualitativa. No se aportan datos suficientes para describir
-    deuda neta, efectivo, vencimientos, recompras por periodo, dividendos o estructura
-    de capital en detalle. DDD menciona disciplina en recompras, pero no incluye cifras
-    que permitan cuantificarla.
+    AOIF califica la tendencia financiera como estable y la salud financiera como
+    fuerte en DDD. También señala una conversión sólida de beneficios en flujo de
+    caja libre. Estas valoraciones deben leerse junto con la falta de series históricas,
+    cifras de deuda y detalles de cálculo. [AOIF, paso 2; DDD, dominios de salud financiera
+    y calidad del negocio]
 
 
     ## 4. Management y Gobierno Corporativo
 
 
-    La investigación AOIF califica la calidad del management como **buena**, la asignación
-    de capital como creadora de valor y el alineamiento de insiders como **moderado**.
-    DDD destaca disciplina en recompras y expansión de servicios de alto margen, aunque
-    no aporta cifras de retornos de capital ni evidencia detallada que permita evaluar
-    esas conclusiones de forma independiente.
+    Los inputs califican la calidad de la dirección como buena en AOIF y excepcional
+    en DDD. Se atribuye a Tim Cook y su equipo capacidad de ejecución, inversión en
+    producto y disciplina en la asignación de capital, incluyendo recompras de acciones
+    y dividendos. AOIF considera que la asignación de capital crea valor. [AOIF, paso
+    4; DDD, dominio de management]
 
 
-    Los inputs no incluyen nombres ni evaluación individual de directivos, composición
-    del consejo, independencia de sus miembros, estructura de incentivos, participación
-    accionarial de insiders o transacciones de estos. Esos aspectos quedan pendientes
-    de verificación.
+    AOIF califica la alineación de insiders como moderada. No se proporcionan porcentajes
+    de propiedad de insiders, transacciones de directivos, composición del consejo,
+    independencia de sus miembros ni estructura de comités. Por tanto, no es posible
+    evaluar esos aspectos con la evidencia disponible.
 
 
     ## 5. Tesis de Inversión
 
 
-    **Tesis resumida:** Apple combina un ecosistema integrado y una posición competitiva
-    de liderazgo con una elevada rentabilidad operativa y una importante generación
-    de caja. Si mantiene la retención de usuarios y continúa monetizando su base instalada
-    mediante servicios, podría sostener el crecimiento y la rentabilidad. Nuevos productos,
-    como Vision Pro, representan una oportunidad adicional, pero su adopción e impacto
-    económico siguen siendo inciertos.
+    ### Caso alcista
 
 
-    **Evidencia y calificaciones disponibles:**
+    - **Ecosistema y marca:** la integración de hardware, software y servicios puede
+    sostener retención, ventas cruzadas y barreras de entrada. AOIF califica el moat
+    como amplio y la posición competitiva como líder. [AOIF, paso 3]
+
+    - **Generación de caja y rentabilidad:** DDD informa FCF TTM de 136,06 B USD y
+    margen operativo cercano al 33 %. AOIF consigna un ROIC de 93,29 %, pendiente
+    de verificar en cuanto a fuente y metodología. [DDD, dominio financiero; AOIF,
+    paso 2]
+
+    - **Servicios:** un crecimiento sostenido de servicios podría reforzar los ingresos
+    recurrentes y diversificar parcialmente la exposición al hardware. El crecimiento
+    superior al 20 % anual es una **hipótesis/catalizador**, no una tasa futura confirmada.
+    [DDD, catalizadores y preguntas abiertas]
+
+    - **Vision Pro:** una adopción significativa y la monetización de contenido o
+    suscripciones AR/VR podrían abrir una nueva fuente de crecimiento. DDD asigna
+    una probabilidad del 30 % a este catalizador; es una estimación del análisis,
+    no un hecho observado. [DDD, dominio de catalizadores]
+
+    - **Asignación de capital:** los materiales atribuyen a la dirección disciplina
+    en recompras y dividendos, aunque no se aportan importes ni retornos históricos
+    atribuibles a cada decisión. [AOIF, paso 4; DDD, dominio de management]
 
 
-    - Margen operativo reportado de **33,17 % TTM** y FCF de **136,68 mil millones
-    USD TTM** (DDD).
-
-    - Crecimiento de ingresos reportado de **14,24 % TTM** (DDD), y de **15,06 %**
-    en AOIF, con periodo no especificado.
-
-    - Ventaja competitiva descrita como amplia y posición competitiva como líder (AOIF).
-
-    - Calidad del negocio calificada como excepcional en DDD; salud financiera calificada
-    como fuerte.
-
-    - DDD clasifica la oportunidad como **quality_at_fair_price** y la valoración
-    como **justa**, pero considera que no hay evidencia suficiente para caracterizarla
-    como claramente barata.
-
-
-    **Inferencias, no hechos confirmados:** DDD interpreta el margen operativo como
-    señal de alta rentabilidad y el crecimiento de ingresos como indicio de expansión
-    de la base de usuarios y los servicios. Los inputs no aportan datos de usuarios,
-    crecimiento segmentado de servicios ni desglose de márgenes que confirmen esas
-    explicaciones.
+    DDD clasifica la oportunidad como **quality at fair price** y marca la tesis como
+    activa. También sostiene que el consenso podría subestimar el potencial de servicios
+    y Vision Pro. Estas son conclusiones analíticas, no hechos confirmados. [DDD,
+    clasificación de oportunidad, integridad de tesis y error de mercado]
 
 
     ## 6. Riesgos y Contra-Tesis
 
 
-    1. **Dependencia del iPhone y de los ciclos de renovación — impacto alto, probabilidad
-    media (AOIF).** Una desaceleración prolongada de la demanda o pérdida de cuota
-    podría afectar ingresos y aprovechamiento del ecosistema.
+    - **Dependencia del iPhone:** la exposición a un producto principal puede hacer
+    que los resultados dependan de los ciclos de renovación y de cambios en las preferencias
+    de los consumidores. AOIF califica el impacto como alto y la probabilidad como
+    media. [AOIF, paso 5]
 
-    2. **Regulación y litigios sobre la App Store — impacto alto, probabilidad alta
-    (AOIF).** Cambios en comisiones, pagos, publicidad o prácticas de plataforma podrían
-    reducir los ingresos o márgenes de servicios. DDD también identifica este riesgo,
-    con probabilidad media; las evaluaciones de probabilidad difieren.
+    - **Regulación y litigios:** medidas en EE. UU. o la UE que afecten comisiones,
+    distribución de aplicaciones, pagos o publicidad podrían presionar el modelo de
+    App Store y servicios. AOIF lo clasifica como riesgo de impacto alto y probabilidad
+    alta; DDD también lo identifica como riesgo antitrust. [AOIF, paso 5; DDD, dominio
+    de riesgos]
 
-    3. **Adopción más lenta de Vision Pro — impacto alto, probabilidad media (DDD).**
-    La oportunidad de AR/VR podría tardar más de lo previsto en generar escala o ingresos
-    recurrentes.
+    - **Concentración de suministro:** DDD destaca la dependencia de proveedores de
+    chips, incluido TSMC, con impacto alto y probabilidad media. Una interrupción
+    o restricción de capacidad podría afectar la producción. [DDD, dominio de riesgos]
 
-    4. **Crecimiento de servicios por debajo de las expectativas.** La tesis contempla
-    que los servicios crezcan más del 20 % anual, pero los inputs no aportan una serie
-    histórica ni el crecimiento reciente del segmento que permita verificar esa premisa.
+    - **Valoración:** AOIF considera elevados los múltiplos informados y el margen
+    de seguridad insuficiente. Si el crecimiento o los márgenes decepcionan, podría
+    producirse compresión de múltiplos. [AOIF, paso 6]
 
-    5. **Valoración exigente y margen de seguridad insuficiente.** AOIF reporta PER
-    de 39,57x y EV/EBITDA de 29,87x, y concluye que el margen de seguridad es insuficiente.
-    La fecha y las bases de cálculo de esos múltiplos no se especifican.
+    - **Adopción de Vision Pro:** la adopción puede ser más lenta de lo esperado;
+    los volúmenes reales de ventas en los próximos 12–24 meses son una pregunta abierta.
+    [DDD, preguntas abiertas]
 
-
-    **Contra-tesis:** el precio podría ya incorporar una parte sustancial del crecimiento
-    futuro. Si el hardware se debilita, los servicios crecen menos de lo esperado
-    y la regulación restringe la economía de la App Store, la rentabilidad y la valoración
-    podrían deteriorarse. DDD califica como **incierta** la posibilidad de que exista
-    un error de valoración del mercado.
-
-
-    **Triggers de falsación de la tesis:**
+    - **Crecimiento de servicios:** el supuesto de superar el 20 % anual sostenido
+    puede no materializarse. DDD lo presenta como catalizador con probabilidad estimada
+    del 45 %, no como previsión confirmada. [DDD, dominio de catalizadores]
 
 
-    - Desaceleración persistente de ingresos, unidades o renovaciones del iPhone.
+    ### Triggers de falsación
 
-    - Deterioro de márgenes o conversión de caja respecto de los niveles reportados.
 
-    - Crecimiento de servicios insuficiente para sostener las expectativas incorporadas
-    en la tesis.
-
-    - Cambios regulatorios o judiciales que reduzcan de forma material la monetización
-    de la App Store.
-
-    - Adopción de Vision Pro muy inferior a la necesaria para justificar su papel
-    como catalizador.
+    La tesis perdería fuerza si se observa evidencia de deterioro persistente en la
+    retención o el ecosistema; desaceleración relevante del iPhone o de los servicios;
+    presión sostenida en márgenes y flujo de caja; adopción de Vision Pro insuficiente
+    para justificar expectativas; o cambios regulatorios que reduzcan de forma material
+    la monetización de la App Store. Los materiales no proporcionan umbrales cuantitativos
+    para estos triggers.
 
 
     ## 7. Catalizadores y Timeline
 
 
-    | Catalizador | Horizonte indicado | Probabilidad estimada por DDD | Impacto potencial
-    | Estado y limitaciones |
+    Las fechas exactas de eventos no están disponibles. Los horizontes y probabilidades
+    siguientes son los indicados por DDD, con fecha de análisis de escenarios del
+    2 de diciembre de 2026.
+
+
+    | Catalizador | Horizonte indicado | Probabilidad informada | Impacto potencial
+    | Estado / evidencia |
 
     |---|---|---:|---|---|
 
-    | Adopción de Vision Pro y generación de ingresos recurrentes por contenido y
-    suscripciones AR/VR | Medio plazo | 30 % | Alto | Hipótesis vigente; sin evidencia
-    aportada de cumplimiento o desestimación |
+    | Adopción de Apple Vision Pro y monetización recurrente de contenido o suscripciones
+    AR/VR | Medio | 30 % | Alto | Vigente según DDD; volúmenes y ritmo de adopción
+    desconocidos |
 
-    | Crecimiento sostenido de servicios por encima del 20 % anual | Largo plazo |
-    45 % | Medio | Hipótesis vigente; DDD señala que el crecimiento total de ingresos
-    de 14,24 % TTM no la desmiente, pero ese dato no confirma el crecimiento del segmento
+    | Crecimiento de servicios por encima del 20 % anual | Largo | 45 % | Medio |
+    Vigente según DDD; requiere verificar tasas, base de comparación y persistencia
     |
 
-    | Posible penetración de Vision Pro de al menos 1 % de usuarios de iPhone en 18
-    meses | Medio plazo | 30 % | Alto | Umbral planteado como catalizador en DDD;
-    no se proporciona una fecha de inicio para calcular el plazo |
 
-
-    DDD no indica fechas calendario concretas para estos eventos. El análisis de escenarios
-    fija un horizonte hasta el **30 de noviembre de 2028**, pero no constituye una
-    fecha prevista de materialización de los catalizadores.
-
-
-    **Seguimiento operativo:** evolución de ingresos, unidades y renovación del iPhone;
-    contribución de hardware y servicios; crecimiento y márgenes de servicios; y cambios
-    regulatorios que afecten a la App Store.
+    No se aportaron fechas previstas de lanzamientos, resultados financieros, decisiones
+    regulatorias ni otros hitos específicos. Las probabilidades son estimaciones de
+    DDD y no deben interpretarse como frecuencias objetivas.
 
 
     ## 8. Marco de Valoración
 
 
-    La clasificación DDD es **quality_at_fair_price** y la opinión de valoración es
-    **justo**. AOIF considera insuficiente el margen de seguridad y no estima un valor
-    intrínseco con rigor, por falta de precio y capitalización de referencia, FCF
-    normalizado y otros supuestos necesarios.
+    AOIF informa un PER de 39,42× y un EV/EBITDA de 29,94×, y califica el margen de
+    seguridad como insuficiente. La misma evaluación indica que no puede estimarse
+    rigurosamente el valor intrínseco con la información disponible: faltan precio
+    y capitalización fechados, así como un flujo de caja libre normalizado. El FCF
+    yield consignado como cero no es utilizable sin aclarar su origen. [AOIF, paso
+    6]
 
 
-    **Enfoque apropiado para profundizar:**
+    DDD expresa una opinión de valoración de “infravalorado” y registra un consenso
+    medio de 347,36 USD, pero no aporta en el material un precio de mercado fechado
+    que permita comprobar la comparación. AOIF, en cambio, advierte que los múltiplos
+    son elevados y que la valoración es sensible a una desaceleración del crecimiento
+    o a una reducción de márgenes. Las dos perspectivas no quedan reconciliadas con
+    los datos disponibles. [DDD, opinión de valoración y error de mercado; AOIF, paso
+    6]
 
 
-    - Valorar por separado el hardware y los servicios, con supuestos explícitos de
-    crecimiento, márgenes y reinversión.
-
-    - Usar un modelo de flujo de caja descontado sobre FCF normalizado, sometiendo
-    a sensibilidad el crecimiento, los márgenes, el coste de capital y el valor terminal.
-
-    - Contrastar el resultado con múltiplos de mercado, teniendo presente que los
-    múltiplos reportados no incluyen fecha de referencia verificable en los inputs.
+    ### Escenarios aportados por DDD
 
 
-    DDD aporta dos escenarios para el 30 de noviembre de 2028. No se proporciona el
-    precio actual ni la metodología que los genera; por ello, no pueden interpretarse
-    como rendimientos esperados ni validarse como valores intrínsecos.
+    | Escenario | Precio objetivo | Supuestos descritos | Fecha y horizonte |
+
+    |---|---:|---|---|
+
+    | Bajista | 300 USD | Retraso de Vision Pro, servicios estabilizados en 10 % de
+    crecimiento anual y aparición de presiones; el detalle completo del racional no
+    está disponible | 2 dic. 2026–2 dic. 2027 |
+
+    | Alcista | 460 USD | Adopción rápida de Vision Pro, servicios con crecimiento
+    superior al 20 % anual y mantenimiento de márgenes operativos; supuestos de DDD,
+    no hechos | 2 dic. 2026–2 dic. 2027 |
 
 
-    | Escenario | Precio objetivo reportado | Supuestos resumidos |
-
-    |---|---:|---|
-
-    | Bajista | 250 USD | Adopción lenta de Vision Pro, crecimiento de servicios inferior
-    al 10 % anual y presión regulatoria |
-
-    | Alcista | 425 USD | Penetración de Vision Pro del 1 % entre usuarios de iPhone
-    en 18 meses e impulso de ingresos AR/VR |
-
-
-    La sensibilidad principal reside en la velocidad de adopción de Vision Pro, el
-    crecimiento y los márgenes de servicios, la evolución del iPhone, el impacto regulatorio
-    y la valoración terminal. AOIF no presenta escenarios numéricos utilizables, por
-    lo que no se deben combinar ni completar con supuestos externos.
+    Estos objetivos no incluyen un escenario base y no vienen acompañados de un modelo
+    de valoración reproducible. Para una valoración propia se requiere actualizar
+    precio, acciones diluidas, deuda y efectivo; normalizar FCF; establecer supuestos
+    explícitos de crecimiento, márgenes, reinversión y costo de capital; y comprobar
+    la sensibilidad a crecimiento de servicios, ciclo del iPhone y múltiplos terminales.
 
 
     ## 9. Preguntas Abiertas y Agenda de Investigación
 
 
-    - ¿Cuál es la adopción real de Apple Vision Pro y cómo evoluciona durante los
-    próximos 12–24 meses?
+    1. ¿Cuáles son los volúmenes reales de ventas de Vision Pro y cómo evolucionan
+    en los próximos 12–24 meses? [DDD]
 
-    - ¿Qué ingresos, costes y márgenes puede generar Vision Pro, y qué evidencia respalda
-    el umbral de penetración del 1 % de usuarios de iPhone?
+    2. ¿Qué ingresos, márgenes y crecimiento aportan los servicios, y es sostenible
+    una tasa superior al 20 % anual? [DDD]
 
-    - ¿Cuál es el crecimiento reciente de servicios por segmento y qué proporción
-    corresponde a ingresos recurrentes?
+    3. ¿Cómo evolucionan las regulaciones antitrust en EE. UU. y la UE, y cuál es
+    su impacto cuantificable en la App Store? [DDD]
 
-    - ¿Qué cambios regulatorios o litigios sobre la App Store están en curso y cuál
-    sería su impacto cuantificable en comisiones y márgenes?
+    4. ¿Cuál es la fecha, periodo y fuente de las cifras de crecimiento de ingresos,
+    margen operativo, ROIC y FCF TTM?
 
-    - ¿Cómo evolucionan las unidades, el ciclo de renovación y la cuota del iPhone?
+    5. ¿Qué explican los datos de FCF yield igual a cero consignados por AOIF? ¿Se
+    trata de una ausencia de dato o de una cifra calculada?
 
-    - ¿Cuál es la deuda neta, la liquidez y el calendario de vencimientos? Los inputs
-    no permiten evaluar la estructura de capital.
+    6. ¿Cuál era el precio de mercado y la capitalización utilizados para comparar
+    la cotización con el consenso de 347,36 USD?
 
-    - ¿Qué fecha y metodología corresponden a los múltiplos PER y EV/EBITDA reportados,
-    y por qué AOIF registra un FCF yield de 0 %?
+    7. ¿Qué supuestos sostienen los objetivos de 300 y 460 USD, y cuál sería un escenario
+    base?
 
-    - ¿Cuáles son las fuentes, periodos y definiciones de los indicadores TTM y de
-    las métricas AOIF? También debe reconciliarse la diferencia entre crecimiento
-    de ingresos de 14,24 % y 15,06 %, y entre margen operativo de 33,17 % y 33,01
-    %.
+    8. ¿Qué concentración existe por producto, geografía y proveedor, y cómo se traduce
+    la exposición a TSMC en sensibilidad operativa?
 
-    - ¿Qué fuentes primarias sustentan las cifras, las valoraciones de calidad y management,
-    y los precios objetivo de 250 y 425 USD?
+    9. ¿Cuál es la composición actual del consejo, la propiedad de insiders y la estructura
+    de incentivos de la dirección?
 
-    - ¿Quiénes integran el consejo y el equipo directivo, y qué datos públicos existen
-    sobre incentivos y participación accionarial de insiders?
-
-
-    **Nota de evidencia:** los inputs identifican los análisis DDD y AOIF y una fecha
-    de análisis de 26 de noviembre de 2026, pero no incluyen enlaces, citas a documentos
-    externos ni fechas de publicación por métrica. Las afirmaciones y cifras anteriores
-    se atribuyen a esos análisis; no se han añadido datos externos.
+    10. ¿Cómo se compara Apple con competidores relevantes en retención, crecimiento
+    de servicios, márgenes y ciclos de renovación? Los materiales disponibles no ofrecen
+    esa comparación; puede investigarse frente a compañías del sector como [[MSFT]],
+    [[GOOGL]] u otras páginas relacionadas disponibles en la wiki.
 
 
     ---
@@ -575,8 +610,11 @@ research_input_snapshot:
     Inc.]], [[CSCO|Cisco Systems, Inc.]], [[DOCU|DocuSign, Inc.]], [[GRMN|Garmin Ltd.]],
     [[HPQ|HP Inc.]], [[MSFT|Microsoft Corporation]], [[MSI|Motorola Solutions, Inc.]],
     [[NVDA|NVIDIA Corporation]], [[PANW|Palo Alto Networks, Inc.]], [[SNOW|Snowflake
-    Inc.]], [[TSM|Taiwan Semiconductor Manufacturing Company Limited]], [[TWLO|Twilio
-    Inc.]], [[TXN|Texas Instruments Incorporated]], [[VRSN|VeriSign, Inc.]]'
+    Inc.]], [[SONY|Sony Group Corporation]], [[SWKS|Skyworks Solutions, Inc.]], [[TSM|Taiwan
+    Semiconductor Manufacturing Company Limited]], [[TWLO|Twilio Inc.]], [[TXN|Texas
+    Instruments Incorporated]], [[VRSN|VeriSign, Inc.]], [[XYZ|Block, Inc.]]
+
+    - **Same Industry**: [[SONY|Sony Group Corporation]]'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": "USD", "field_sources":
     {"analyst_consensus": ["stockanalysis.com"], "asset_type": ["yfinance"], "avg_dollar_volume_usd":
@@ -622,14 +660,14 @@ research_input_snapshot:
     "total_debt_history": ["stockanalysis.com"], "url": ["stockanalysis.com"], "volume_avg":
     ["stockanalysis.com"], "volume_history": ["yfinance"]}, "observations": {"fcf":
     {"currency": null, "non_comparable_reason": null, "non_comparable_values": {},
-    "observed_at": "2026-11-25T20:18:40.444753+00:00", "period_end_date": "2026-09-26",
+    "observed_at": "2026-11-30T23:49:08.577634+00:00", "period_end_date": "2026-09-26",
     "period_status": "SINGLE_SOURCE", "period_type": "TTM", "provider_period_end_timestamp":
     null, "selected_source": "stockanalysis.com", "source_metadata": {"stockanalysis.com":
     {"currency": null, "period_end_date": "2026-09-26", "period_type": "TTM", "source_url":
     "https://stockanalysis.com/stocks/AAPL/statistics/", "unit": "provider_financial_currency"}},
     "unit": "provider_financial_currency", "values": {"stockanalysis.com": 136060000000.0}},
     "operating_margin_pct": {"currency": null, "non_comparable_reason": "missing_period_unit_or_cutoff",
-    "non_comparable_values": {"yfinance": 33.009997}, "observed_at": "2026-11-25T20:18:40.444753+00:00",
+    "non_comparable_values": {"yfinance": 33.009997}, "observed_at": "2026-11-30T23:49:08.577634+00:00",
     "period_end_date": "2026-09-26", "period_status": "SINGLE_SOURCE", "period_type":
     "TTM", "provider_period_end_timestamp": null, "selected_source": "stockanalysis.com",
     "source_metadata": {"stockanalysis.com": {"currency": null, "period_end_date":
@@ -638,7 +676,7 @@ research_input_snapshot:
     "2026-09-26", "period_type": "PROVIDER_REPORTED_UNSPECIFIED", "unit": "percentage_points"}},
     "unit": "percentage_points", "values": {"stockanalysis.com": 33.01}}, "revenue_growth_pct":
     {"currency": null, "non_comparable_reason": "missing_period_unit_or_cutoff", "non_comparable_values":
-    {"yfinance": 11.700000000000001}, "observed_at": "2026-11-25T20:18:40.444753+00:00",
+    {"yfinance": 11.700000000000001}, "observed_at": "2026-11-30T23:49:08.577634+00:00",
     "period_end_date": "2026-09-26", "period_status": "SINGLE_SOURCE", "period_type":
     "TTM", "provider_period_end_timestamp": null, "selected_source": "stockanalysis.com",
     "source_metadata": {"stockanalysis.com": {"currency": null, "period_end_date":
@@ -646,7 +684,7 @@ research_input_snapshot:
     "unit": "percentage_points"}, "yfinance": {"currency": null, "period_end_date":
     "2026-09-26", "period_type": "PROVIDER_REPORTED_UNSPECIFIED", "unit": "percentage_points"}},
     "unit": "percentage_points", "values": {"stockanalysis.com": 15.06}}}, "observed_at":
-    "2026-11-25T20:18:40.444753+00:00", "period_end": "2026-09-26", "sources_used":
+    "2026-11-30T23:49:08.577634+00:00", "period_end": "2026-09-26", "sources_used":
     ["stockanalysis.com", "yfinance"]}'
   geography: ''
   insider_ownership: 0
@@ -807,99 +845,128 @@ research_input_snapshot:
         unit: null
     validated_metric_observations: {}
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    425.0, "low": 250.0, "mean": 345.63, "median": 345.63, "observed_at": "2026-11-26T12:13:27.999141-03:00",
-    "sources": [{"as_of_date": "2026-11-26", "name": "stockanalysis", "observed_at":
-    "2026-11-26T12:13:27.999141-03:00", "observed_date": "2026-11-26", "target_price":
-    345.63, "url": "https://stockanalysis.com/stocks/aapl/forecast/"}, {"as_of_date":
-    "2026-11-26", "name": "yfinance", "observed_at": "2026-11-26T12:13:27.999141-03:00",
-    "observed_date": "2026-11-26", "target_price": 345.6313, "url": "https://finance.yahoo.com/quote/AAPL/"}]},
-    "current_quote": {"as_of_date": "2026-11-25", "currency": "USD", "price": 354.81500244140625,
-    "sources": [{"as_of_date": "2026-11-25", "name": "yfinance", "url": "https://finance.yahoo.com/quote/AAPL/"}]}}'
+    425.0, "low": 250.0, "mean": 347.36, "median": 347.36, "observed_at": "2026-12-02T03:16:42.520898-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T03:16:42.520898-03:00", "observed_date": "2026-12-02", "target_price":
+    347.36, "url": "https://stockanalysis.com/stocks/aapl/forecast/"}, {"as_of_date":
+    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T03:16:42.520898-03:00",
+    "observed_date": "2026-12-02", "target_price": 347.35843, "url": "https://finance.yahoo.com/quote/AAPL/"}]},
+    "current_quote": {"as_of_date": "2026-11-30", "currency": "USD", "price": 354.0,
+    "sources": [{"as_of_date": "2026-11-30", "name": "yfinance", "url": "https://finance.yahoo.com/quote/AAPL/"}]}}'
   sector: Technology
   ticker: AAPL
 research_trigger:
-  discovery_snapshot_hash: 3fe50f40f91772273db3071037b8b3ab2e8b4848e1ec3b0ca85d0408b722aa1e
+  discovery_snapshot_hash: 5e727289e5be373075e8854fc66d07e306a5a7ef6994557ec7c6c0e658bfc042
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: d822063158c9c04ac06efb69b0a341c1ca7755b482ab4485709e07e971d94784
+    sha256: 1c4e2819659aec04cec2098d50d8def7ed849b874bb0b39c413ccf6ca7672355
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
-  trigger_type: monthly
-  triggered_at: '2026-11-26T12:13:38.314833-03:00'
+  trigger_type: re-research-30d
+  triggered_at: '2026-12-02T03:18:45.496876-03:00'
 resumen_ejecutivo: ''
 risk_flags:
-- Interest coverage ratio below threshold (0 < 2.0) as of 2026-09-26
+- assessment_note: Umbral configurado para revisión; no constituye decisión de inversión.
+  metric: current_ratio
+  observation: El paquete reporta 1.02 al 2026-09-26; no es uno de los ratios solicitados
+    para investigación y la URL no figura en trusted_source_urls.
+  threshold: below 0.5
+- assessment_note: Umbral configurado para revisión; no puede evaluarse con el dato
+    aportado.
+  metric: dilution_yoy_pct
+  observation: 'No disponible: falta serie comparable de acciones diluidas o en circulación.'
+  threshold: above 10%
+- assessment_note: Umbral configurado para revisión; el valor reportado requiere validación
+    antes de interpretarse.
+  metric: interest_coverage
+  observation: El campo reporta 0, pero no se aportan EBIT y gasto por intereses verificables
+    para confirmar la cobertura.
+  threshold: below 2.0x
+- assessment_note: Umbral configurado para revisión; no es una decisión de inversión.
+  metric: negative_fcf_runway_months
+  observation: No aplicable con el FCF positivo reportado para TTM al 2026-09-26.
+  threshold: below 12 months
+- assessment_note: Umbral configurado para revisión; ratio marcado unavailable.
+  metric: net_debt_ebitda
+  observation: No calculado por falta de URL validada en trusted_source_urls.
+  threshold: above 4.0x
+- assessment_note: Umbral configurado para revisión; no puede evaluarse con el dato
+    aportado.
+  metric: share_count_cagr_3y_pct
+  observation: 'No disponible: falta historia comparable de acciones.'
+  threshold: above 5%
 scenario_analysis:
-  as_of_date: '2026-11-26'
+  as_of_date: '2026-12-02'
   currency: USD
-  horizon_date: '2027-11-26'
+  horizon_date: '2027-12-02'
   scenarios:
   - falsifiers:
-    - Superación del 5% de crecimiento de servicios
-    - Lanzamiento exitoso de Vision Pro
+    - Evidencia futura verificable de crecimiento y generación de caja que contradiga
+      el caso adverso.
     id: BEAR
     key_assumptions:
-    - Crecimiento de ingresos anual < 2%
-    - Margen bruto cae por debajo del 45%
-    rationale: Desaceleración del iPhone y presión regulatoria reducen ingresos y
-      márgenes.
+    - El mercado podría valorar la acción cerca del extremo bajo del rango de objetivos
+      observado.
+    - No se asume una tasa de crecimiento, múltiplo ni valoración intrínseca no provistos.
+    rationale: 'Ancla observada: extremo bajo del rango de objetivos de analistas.
+      Representa el resultado adverso del rango publicado; los datos disponibles no
+      permiten atribuirlo a un deterioro operativo específico.'
     sources:
-    - as_of_date: '2026-11-26'
-      name: stockanalysis.com
-      url: https://stockanalysis.com/stocks/aapl/forecast
-    - as_of_date: '2026-11-25'
-      name: yfinance
-      url: https://finance.yahoo.com/quote/AAPL/
-    target_price: 250.0
+    - as_of_date: '2026-12-02'
+      name: stockanalysis
+      url: https://stockanalysis.com/stocks/aapl/forecast/
+    target_price: 250
   - falsifiers:
-    - Caída del 10% en ventas de iPhone
-    - Regulaciones que limiten ingresos de App Store
+    - Evidencia futura verificable de deterioro de ingresos, márgenes o generación
+      de caja que contradiga el caso favorable.
     id: BULL
     key_assumptions:
-    - Crecimiento de ingresos anual > 8%
-    - Margen bruto se mantiene > 48%
-    rationale: Expansión de servicios y adopción masiva de AR/VR impulsan ingresos
-      y cash flow.
+    - El mercado podría valorar la acción cerca del extremo alto del rango de objetivos
+      observado.
+    - No se asume que el crecimiento reciente de ingresos o flujo de caja libre vaya
+      a persistir.
+    rationale: 'Ancla observada: extremo alto del rango de objetivos de analistas.
+      Representa el resultado favorable del rango publicado; no es una valoración
+      intrínseca propia ni está sustentado por un desglose de estimaciones operativas.'
     sources:
-    - as_of_date: '2026-11-26'
-      name: stockanalysis.com
-      url: https://stockanalysis.com/stocks/aapl/forecast
-    - as_of_date: '2026-11-25'
-      name: yfinance
-      url: https://finance.yahoo.com/quote/AAPL/
-    target_price: 425.0
+    - as_of_date: '2026-12-02'
+      name: stockanalysis
+      url: https://stockanalysis.com/stocks/aapl/forecast/
+    target_price: 425
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 80
+score_general: 60
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-11-26T12:13:27.999141-03:00'
+  calculado_at: '2026-12-02T03:16:42.520898-03:00'
   fuentes:
-    stockanalysis: 345.63
-    yfinance: 345.6313
-  mediana: 345.63
+    stockanalysis: 347.36
+    yfinance: 347.35843
+  mediana: 347.36
   n_fuentes: 2
-  promedio: 345.63
+  promedio: 347.36
   source_references:
-  - as_of_date: '2026-11-26'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-11-26T12:13:27.999141-03:00'
-    observed_date: '2026-11-26'
-    target_price: 345.63
+    observed_at: '2026-12-02T03:16:42.520898-03:00'
+    observed_date: '2026-12-02'
+    target_price: 347.36
     url: https://stockanalysis.com/stocks/aapl/forecast/
-  - as_of_date: '2026-11-26'
+  - as_of_date: '2026-12-02'
     name: yfinance
-    observed_at: '2026-11-26T12:13:27.999141-03:00'
-    observed_date: '2026-11-26'
-    target_price: 345.6313
+    observed_at: '2026-12-02T03:16:42.520898-03:00'
+    observed_date: '2026-12-02'
+    target_price: 347.35843
     url: https://finance.yahoo.com/quote/AAPL/
   target_high: 425.0
   target_low: 250.0
-tesis_inversion: Apple mantiene una posición dominante en hardware premium y está
-  expandiendo servicios y AR/VR, lo que sustenta un potencial de revaluación superior
-  al consenso medio.
+tesis_inversion: Apple diseña, fabrica y comercializa dispositivos y ofrece soporte
+  y servicios en la nube. Los datos financieros proporcionados muestran crecimiento
+  reciente de ingresos y flujo de caja libre, pero no permiten verificar reinversión,
+  retornos sobre capital, penetración del mercado direccionable ni la durabilidad
+  de su ventaja competitiva.
 ticker: AAPL
 version: '3.0'
