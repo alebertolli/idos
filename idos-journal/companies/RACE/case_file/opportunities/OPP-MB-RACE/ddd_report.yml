@@ -1,91 +1,95 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - La tendencia histórica de margen bruto e ingresos es compatible con crecimiento
-    y mejora de rentabilidad, pero no prueba causalidad ni retornos incrementales
-    sobre capital.
-  - Los extremos de consenso se usan como anclas de escenario observadas, no como
-    estimaciones propias de valor intrínseco.
-  - 'Ingresos: 7,146 en FY 2025 y 5,095 en FY 2022; margen bruto: 51.68% y 48.01%,
-    respectivamente. Fuente: https://stockanalysis.com/stocks/race/financials/; períodos
-    FY 2025 y FY 2022.'
-  - 'FCF: 1,864 en FY 2025; beneficio neto: 1,597 en FY 2025. Fuente: https://stockanalysis.com/stocks/race/financials/;
-    período FY 2025.'
-  - 'Cotización: USD 395.99 al 2026-10-30. Fuente: https://finance.yahoo.com/quote/RACE/;
-    fecha de cotización 2026-10-30.'
-  - 'Rango de objetivos de analistas: USD 407.66–510.05 al 2026-11-20. Fuente: https://stockanalysis.com/stocks/race/forecast/;
-    fecha 2026-11-20.'
+  - El crecimiento histórico de ingresos y la expansión del margen bruto son consistentes
+    con mejora operativa histórica, pero no prueban que continúen.
+  - La diversidad de actividades descrita podría ampliar las fuentes de ingresos;
+    el paquete no cuantifica su contribución ni su rentabilidad.
+  - 'Ingresos reportados de 5,095 en FY 2022 y 7,146 en FY 2025; margen bruto de 48.01%
+    y 51.68%, respectivamente. Fuente: Stock Analysis, https://stockanalysis.com/stocks/race/financials/,
+    períodos FY 2022 y FY 2025.'
+  - 'FCF reportado de 1,444 en FY 2024 y 1,864 en FY 2025; ingreso neto TTM de 1,685
+    al 2026-09-30. Fuente: Stock Analysis, https://stockanalysis.com/stocks/race/financials/,
+    períodos indicados.'
+  - 'Cotización USD 396.86 al 2026-12-01 y rango de objetivos USD 405.87–507.81 al
+    2026-12-02. Fuentes: Yahoo Finance y Stock Analysis, URLs citadas en el escenario.'
   preguntas_abiertas:
-  - ¿Cuál es el mercado direccionable, la penetración por producto y la cuota de Ferrari?
-  - ¿Qué retornos sobre capital produce la reinversión y cómo se financia?
-  - ¿Qué evidencia cuantitativa respalda la durabilidad del moat y la resiliencia
-    de la marca?
-  - ¿Cuál es la serie comparable de acciones diluidas y la reconciliación de deuda
-    neta y EBITDA?
-catalizadores_previos: &id001 []
+  - ¿Cuál es el mercado direccionable, la penetración y la cuota de Ferrari por segmento
+    y geografía?
+  - ¿Qué retornos sobre capital produce la reinversión y cómo se comparan con su coste?
+  - ¿Qué supuestos operativos y de valoración explican los objetivos de analistas?
+catalizadores_previos: &id001
+- descripcion: ''
+  generated_at: '2026-11-20T18:37:52.646108-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-RACE
+  probabilidad_anterior: null
+- descripcion: ''
+  generated_at: '2026-11-20T18:37:52.646108-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-RACE
+  probabilidad_anterior: null
 clasificacion_oportunidad:
-  categoria: Investigación fundamental requerida
-  justificacion: La evidencia disponible respalda una revisión de calidad de negocio
-    y crecimiento, pero no permite validar todos los ratios ni determinar una valoración
-    intrínseca.
+  categoria: Investigación fundamental requerida; evidencia disponible insuficiente
+    para concluir sobre valoración intrínseca.
+  justificacion: El paquete muestra crecimiento histórico y márgenes brutos al alza,
+    pero no incluye datos suficientes sobre mercado direccionable, penetración, reinversión
+    ni retornos sobre capital.
 comparativa_catalizadores: []
 dominio_business_quality:
-  analisis: El modelo descrito abarca automóviles deportivos de lujo, repuestos, motores,
-    posventa, reparación, mantenimiento, restauración, museos y licencias de marca.
-    El crecimiento histórico de ingresos y margen bruto es favorable, pero no se aportan
-    datos para medir moat, reinversión, retornos sobre capital, penetración o erosión
-    competitiva.
-  rating: Calidad potencialmente alta, evidencia incompleta
+  analisis: El modelo descrito abarca vehículos, servicios posventa, repuestos, motores
+    y licencias. Los datos reportados muestran margen bruto TTM de 52.19% al 2026-09-30
+    y crecimiento histórico de ingresos y FCF, pero faltan métricas verificables de
+    retorno sobre capital, reinversión, mercado direccionable, penetración y ventaja
+    frente a competidores.
+  rating: Calidad operativa históricamente favorable; durabilidad no validada
 dominio_catalizadores:
-- catalizador: La mejora del margen bruto desde 48.01% en FY 2022 hasta 51.68% en
-    FY 2025 y 52.19% TTM al 2026-09-30 es una tendencia histórica observable.
-  condicion: Comprobar que la tendencia continúe en períodos comparables posteriores.
-  fuentes:
-  - name: Stock Analysis
-    url: https://stockanalysis.com/stocks/race/financials/
-- catalizador: Los ingresos reportados aumentaron de 5,095 en FY 2022 a 7,146 en FY
-    2025.
-  condicion: La evidencia no identifica los impulsores, volúmenes, precios ni contribución
-    de productos y servicios.
+- catalizador: Resultados financieros posteriores al 2026-09-30.
+  evidencia: Podrían actualizar la serie de ingresos, FCF, márgenes y posición financiera;
+    no se proporciona una fecha de publicación futura.
+- catalizador: Cambios en objetivos de analistas.
+  evidencia: El paquete registra objetivos de USD 405.87–507.81 al 2026-12-02, sin
+    explicar sus supuestos.
 dominio_esg_supply_chain: {}
 dominio_financial_health: {}
 dominio_growth: {}
 dominio_management: {}
 dominio_riesgos:
-- fuentes:
-  - name: Research Intake Package y resumen financiero
-    url: https://stockanalysis.com/stocks/race/financials/
-  implicacion: No se puede evaluar rigurosamente el espacio de crecimiento ni la productividad
-    de la reinversión.
-  riesgo: La base de evidencia no incluye datos de mercado direccionable, cuota/penetración
-    ni retornos sobre capital.
-- implicacion: La carga financiera y su evolución requieren reconciliar los importes
-    y unidades reportados.
-  riesgo: El apalancamiento neto no puede compararse con EBITDA por incompatibilidad
-    verificable de unidades entre las series disponibles.
-- implicacion: Son observaciones de mercado, no evidencia suficiente sobre cambios
-    en fundamentales.
-  riesgo: La cotización registró momentum de 12 meses de -1.9705% y volatilidad de
-    90 días de 25.4907% al 2026-10-30.
-- implicacion: No puede evaluarse el cambio del número de acciones con la definición
-    configurada.
-  riesgo: No hay serie de acciones diluidas u ordinarias para medir dilución.
+- evidencia: El paquete incluye cotización y objetivos de analistas, pero no un método
+    de valoración con inputs operativos fechados.
+  fuente: Resumen financiero, observaciones de mercado al 2026-12-01 y 2026-12-02.
+  riesgo: La evidencia no permite medir valoración intrínseca ni expectativas operativas
+    implícitas.
+- evidencia: La serie de caja/inversiones y deuda no aporta una base de EBITDA compatible
+    y fechada en las mismas unidades; sólo hay una observación de acciones en circulación.
+  fuente: Stock Analysis, series financieras y estadísticas al 2026-09-30.
+  riesgo: No se puede evaluar plenamente apalancamiento y dilución con los datos disponibles.
+- evidencia: La volatilidad a 90 días reportada es 26.8708% para el período 2025-12-01/2026-12-01.
+  fuente: Yahoo Finance, historial de RACE al 2026-12-01.
+  riesgo: La volatilidad observada puede generar variaciones relevantes de precio.
+- evidencia: No se incluyen datos comparativos de competidores, cuota, precios, pedidos
+    ni retención de clientes.
+  fuente: Paquete de investigación y resumen financiero al 2026-12-02.
+  riesgo: La ventaja competitiva y su erosión no pueden verificarse con el paquete.
 error_mercado:
-  catalizador_cambio: No se proporcionan anuncios corporativos ni calendario de próximos
-    hitos verificables en el paquete.
-  conclusion_error_valoracion: No puede validarse un error de valoración con la evidencia
-    disponible; el rango de analistas es una referencia observada, no una valoración
-    intrínseca.
-  consenso_actual: La cotización observada fue USD 395.99 al 2026-10-30; el consenso
-    de analistas observado al 2026-11-20 fue USD 458.55 de media y USD 407.66–510.05
-    de rango.
-  hipotesis_contraria: El mercado podría estar subestimando la persistencia de crecimiento
-    y márgenes; también podría estar descontando una desaceleración que la evidencia
-    suministrada no permite confirmar.
-  razonamiento: Ingresos y margen bruto históricos crecieron, pero faltan datos de
-    mercado direccionable, penetración, retornos sobre capital y expectativas operativas
-    suficientes para establecer una brecha de valoración.
-generated_at: '2026-11-20T18:37:52.646108-03:00'
+  catalizador_cambio: La actualización de resultados y de objetivos de analistas podría
+    cambiar la evidencia disponible; el paquete no identifica catalizadores corporativos
+    fechados.
+  conclusion_error_valoracion: No se puede validar un error de valoración con la evidencia
+    disponible.
+  consenso_actual: La cotización reportada es USD 396.86 al 2026-12-01; el consenso
+    de objetivos reportado al 2026-12-02 tiene un rango de USD 405.87–507.81.
+  hipotesis_contraria: El rango de objetivos no demuestra que el mercado esté infravalorando
+    o sobrevalorando Ferrari; el paquete no aporta una valoración propia ni expectativas
+    operativas detalladas.
+  razonamiento: La cotización y los objetivos son observaciones de mercado, no estimaciones
+    intrínsecas. Faltan expectativas de crecimiento, márgenes futuros, múltiplos y
+    supuestos de valoración verificables.
+generated_at: '2026-12-02T12:12:03.057198-03:00'
 integridad_tesis: {}
 opinion_valoracion: ''
 opp_id: OPP-MB-RACE
@@ -107,11 +111,11 @@ prompt_inputs:
   insider_ownership: 0
   name: Ferrari N.V.
   operating_margin: 29.7
-  pe_ratio: 37.74
+  pe_ratio: 38.34
   products: ''
   revenue: 8500000000.0
   revenue_growth: 5.7
-  roic: 31.76
+  roic: 32.15
   sector: Consumer Cyclical
   ticker: RACE
 ratios_investigados:
@@ -138,21 +142,20 @@ ratios_investigados:
 - limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
     a sus inputs de evidencia.
   metric: fcf_conversion_pct
-  period_end: '2025-12-31'
+  period_end: '2026-09-30'
   sources:
   - name: Stock Analysis
     url: https://stockanalysis.com/stocks/race/financials/
   status: unavailable
   unit: percent
   value: null
-- formula: (total_debt - cash_and_equivalents) / EBITDA; alternativamente -net_cash
-    / EBITDA
+- formula: (total_debt - cash_and_equivalents) / EBITDA
   inputs:
     ebitda: 2880000000.0
     net_cash_history:
-      Current: -1427.0
-  limitations: Los importes de net_cash_history y EBITDA no tienen una unidad común
-    verificable en la evidencia suministrada; no se calcula el ratio.
+      net_cash_Current: -1427.0
+  limitations: No se puede validar que las unidades de net_cash_history y EBITDA sean
+    compatibles; no se calcula un múltiplo mezclando escalas monetarias no verificadas.
   metric: net_debt_ebitda
   period_end: '2026-09-30'
   sources:
@@ -164,13 +167,15 @@ ratios_investigados:
   unit: x
   value: null
 - formula: (diluted_shares_t / diluted_shares_t-1) - 1
-  inputs: {}
-  limitations: Falta una serie de acciones diluidas con períodos comparables y fuente
-    HTTPS verificable; el dato puntual de acciones en circulación no permite calcular
-    cambio interanual.
+  inputs:
+    shares_outstanding: 175420000.0
+  limitations: Falta una observación comparable de acciones diluidas o en circulación
+    para el período anterior; una observación no permite calcular variación interanual.
   metric: dilution_yoy_pct
   period_end: '2026-09-30'
-  sources: []
+  sources:
+  - name: Stock Analysis
+    url: https://stockanalysis.com/stocks/RACE/statistics/
   status: unavailable
   unit: percent
   value: null
@@ -205,7 +210,7 @@ ratios_investigados:
   unit: percent
   value: null
 research_input_snapshot:
-  analysis_as_of_date: '2026-11-20'
+  analysis_as_of_date: '2026-12-02'
   business_model: Ferrari N.V., through its subsidiaries, engages in design, engineering,
     production, and sale of luxury performance sports cars worldwide. It offers sports,
     track, one-off, and road cars, as well as supercars. The company also provides
@@ -219,13 +224,383 @@ research_input_snapshot:
     and is headquartered in Maranello, Italy.
   capital_allocation: N/A
   ceo_tenure: 0
-  current_price: 395.989990234375
-  current_price_as_of_date: '2026-10-30'
+  current_price: 396.8599853515625
+  current_price_as_of_date: '2026-12-01'
   current_price_source: yfinance
   debt_maturity_profile: N/A
   debt_to_equity: 0.8
   excess_return_roic_wacc: null
-  existing_wiki: ''
+  existing_wiki: '## 1. Visión General de la Compañía
+
+
+    Ferrari N.V. (RACE) diseña, desarrolla, fabrica y vende automóviles deportivos
+    de lujo y alto rendimiento. Su cadena de valor incluye ingeniería y desarrollo
+    de producto, fabricación y ensamblaje, comercialización y distribución. Complementa
+    la venta de vehículos con repuestos, servicios posventa —incluidos reparación
+    y mantenimiento—, motores y licencias.
+
+
+    La oferta incluye automóviles deportivos de carretera y de pista, además de modelos
+    únicos o series limitadas dirigidos, entre otros, a coleccionistas. La evidencia
+    disponible describe un negocio global, pero no proporciona un desglose geográfico
+    de ventas ni de producción.
+
+
+    Ferrari compite en automóviles de lujo y alto rendimiento. Entre las compañías
+    de la lista sectorial suministrada, [[GM]], [[HMC]] y [[HOG]] ofrecen referencias
+    relacionadas con la industria automotriz, aunque sus modelos de negocio no son
+    equivalentes a los de Ferrari. Otras empresas de la lista, como [[DECK]] y [[ANF]],
+    pertenecen a industrias distintas y no son comparables directos con la información
+    disponible.
+
+
+    ## 2. Modelo de Negocio y Posición Competitiva
+
+
+    ### Drivers de ingresos
+
+
+    Los ingresos pueden provenir de la venta de automóviles de carretera y de pista,
+    así como de servicios, repuestos, motores y licencias. Sin embargo, el paquete
+    de investigación no cuantifica la contribución de cada línea ni identifica cuánto
+    del crecimiento histórico corresponde a volumen, precio, mezcla de modelos o posventa.
+
+
+    La oportunidad comercial está vinculada a la capacidad de mantener una marca exclusiva
+    y monetizar el diseño, el rendimiento, la experiencia y el acceso a productos
+    limitados. La amplitud del mercado direccionable, la penetración por producto
+    y la cuota de Ferrari no están documentadas en la evidencia disponible.
+
+
+    ### Posición competitiva y moat
+
+
+    El análisis AOIF caracteriza la marca Ferrari como globalmente reconocida y asociada
+    con exclusividad, rendimiento, historia y competición. También considera amplio
+    su moat y describe a la empresa como líder. Estos son juicios del análisis suministrado,
+    no mediciones independientes incluidas en las fuentes.
+
+
+    Las fuentes de diferenciación identificadas son:
+
+
+    - Marca y asociación con la competición.
+
+    - Diseño, ingeniería y rendimiento.
+
+    - Exclusividad y oferta de modelos únicos o series limitadas.
+
+    - Experiencia de propiedad y servicios relacionados.
+
+
+    La ventaja competitiva dependería de que Ferrari preserve la percepción de exclusividad
+    y su capacidad de sostener precios. Los datos disponibles no permiten comparar
+    de forma cuantitativa sus precios, volúmenes o cuota con competidores concretos.
+    [[GM]], [[HMC]] y [[HOG]] pueden servir como referencias sectoriales amplias,
+    pero no deben tratarse como comparables directos sin un análisis adicional.
+
+
+    ## 3. Perfil Financiero
+
+
+    ### Métricas disponibles
+
+
+    | Métrica | Valor reportado | Periodo o fecha | Fuente / limitación |
+
+    |---|---:|---|---|
+
+    | Ingresos reportados | 5.095 | FY 2022 | Moneda y unidad no especificadas en
+    el extracto DDD |
+
+    | Ingresos reportados | 7.146 | FY 2025 | Moneda y unidad no especificadas en
+    el extracto DDD |
+
+    | Margen bruto | 48,01% | FY 2022 | Serie reportada en DDD |
+
+    | Margen bruto | 51,68% | FY 2025 | Serie reportada en DDD |
+
+    | Margen bruto | 52,19% | TTM al 2026-09-30 | Serie reportada en DDD |
+
+    | Crecimiento de ingresos | 5,7% | Periodo no precisado | Métrica del análisis
+    AOIF; periodo y metodología no detallados |
+
+    | Margen operativo | 29,7% | Periodo no precisado | Métrica del análisis AOIF;
+    periodo no detallado |
+
+    | ROIC | 31,76% | Periodo no precisado | Métrica del análisis AOIF; metodología
+    no detallada |
+
+    | Current ratio | 2,36x | 2026-09-30 | Stock Analysis: [estadísticas de RACE](https://stockanalysis.com/stocks/RACE/statistics/)
+    |
+
+    | CAGR de ingresos a 3 años | No disponible | FY 2025 | Descartado por falta de
+    referencias explícitas a los inputs |
+
+    | Crecimiento de FCF | No disponible | FY 2025 | Descartado por falta de referencias
+    explícitas a los inputs |
+
+    | Conversión a FCF | No evaluable | — | No se proporcionan series de flujo operativo
+    ni inversión de capital |
+
+    | FCF yield | 0 | Periodo no precisado | Métrica AOIF; definición y datos de base
+    no incluidos |
+
+
+    La serie reportada muestra mayores ingresos entre FY 2022 y FY 2025 y una expansión
+    del margen bruto hasta TTM al 2026-09-30. Esto es compatible con crecimiento y
+    mejora de rentabilidad, pero no prueba sus causas ni permite atribuirlas a volumen,
+    precio o mezcla. Las series no incluyen referencias verificables para todos sus
+    datos.
+
+
+    ### Estructura de capital
+
+
+    El paquete señala que el apalancamiento neto no puede compararse rigurosamente
+    con EBITDA debido a una incompatibilidad verificable de unidades entre las series
+    disponibles. Por tanto, no se puede concluir sobre el nivel o la trayectoria del
+    apalancamiento. Tampoco se dispone de una serie comparable de acciones diluidas
+    para evaluar dilución.
+
+
+    ## 4. Management y Gobierno Corporativo
+
+
+    El análisis AOIF califica la calidad de la dirección como buena, la asignación
+    de capital como creadora de valor y la alineación de insiders como moderada. Son
+    evaluaciones cualitativas del análisis suministrado; no se acompañan de datos
+    sobre resultados por decisión de capital, propiedad de insiders, remuneración
+    o incentivos.
+
+
+    La información disponible no identifica:
+
+
+    - La composición, independencia o experiencia del consejo de administración.
+
+    - La participación accionaria de ejecutivos y directores.
+
+    - Los objetivos y métricas de la remuneración ejecutiva.
+
+    - El historial detallado de adquisiciones, dividendos, recompras o inversiones
+    de capital.
+
+
+    Por ello, la calidad de gestión y gobierno requiere validación adicional con documentos
+    corporativos y datos verificables. La recomendación AOIF quedó como **PENDIENTE_DECISION_BOARD**.
+
+
+    ## 5. Tesis de Inversión
+
+
+    **Caso alcista condicionado:** Ferrari combina una marca diferenciada con un modelo
+    que integra diseño, ingeniería, fabricación y venta de automóviles de lujo, y
+    que también monetiza servicios posventa, repuestos, motores y licencias. La exclusividad,
+    el rendimiento, la historia y la conexión con la competición podrían respaldar
+    el poder de fijación de precios y la fidelidad de clientes.
+
+
+    La evidencia financiera disponible es compatible con una evolución favorable:
+    los ingresos reportados aumentaron de 5.095 en FY 2022 a 7.146 en FY 2025, mientras
+    que el margen bruto pasó de 48,01% a 51,68% y alcanzó 52,19% TTM al 2026-09-30.
+    AOIF también reporta un margen operativo de 29,7% y un ROIC de 31,76%, aunque
+    no especifica en el extracto sus periodos ni metodologías.
+
+
+    El caso alcista dependería de que Ferrari sostenga crecimiento y márgenes sin
+    erosionar la exclusividad, y de que la reinversión genere retornos atractivos.
+    La evidencia no permite verificar el tamaño de mercado, la productividad de la
+    reinversión ni la conversión de beneficios a flujo de caja libre.
+
+
+    ## 6. Riesgos y Contra-Tesis
+
+
+    ### Riesgos principales
+
+
+    - **Exclusividad y marca:** un deterioro de la percepción de marca o de la capacidad
+    de sostener precios podría debilitar la diferenciación del negocio. AOIF asigna
+    a este riesgo impacto alto y probabilidad baja.
+
+    - **Transición tecnológica y regulación:** los requisitos de electrificación podrían
+    exigir inversión considerable o afectar el atractivo de los productos. AOIF asigna
+    impacto alto y probabilidad media.
+
+    - **Crecimiento y reinversión:** no hay datos de mercado direccionable, cuota,
+    penetración ni retornos sobre capital suficientemente trazables para evaluar el
+    espacio de crecimiento y la productividad de la reinversión.
+
+    - **Conversión a caja:** faltan datos de flujo de caja operativo, inversión de
+    capital y series temporales para comprobar si el FCF acompaña a los beneficios.
+
+    - **Apalancamiento:** no se puede evaluar de forma consistente frente al EBITDA
+    debido a la incompatibilidad de unidades señalada en DDD.
+
+    - **Dilución:** no es evaluable por falta de una serie comparable de acciones
+    diluidas.
+
+
+    ### Contra-tesis
+
+
+    El crecimiento de ingresos y la expansión del margen bruto podrían no mantenerse.
+    También es posible que la evolución de los beneficios no se traduzca en generación
+    de FCF, o que las exigencias tecnológicas y regulatorias reduzcan los retornos
+    de la inversión. Sin datos de mercado y de retornos de reinversión, no se puede
+    confirmar que las tendencias históricas impliquen una oportunidad de crecimiento
+    duradero.
+
+
+    ### Triggers de falsación
+
+
+    - Reversión sostenida del crecimiento de ingresos.
+
+    - Reversión sostenida de la expansión del margen bruto observada.
+
+    - Evidencia futura de que el FCF no acompaña la evolución de los beneficios netos.
+
+
+    ## 7. Catalizadores y Timeline
+
+
+    | Catalizador o seguimiento | Fecha esperada | Impacto potencial | Estado de evidencia
+    |
+
+    |---|---|---|---|
+
+    | Confirmación de la continuidad de la expansión del margen bruto | Próximos periodos
+    comparables; fecha no indicada | Positivo si se sostiene; negativo si revierte
+    | Tendencia reportada de 48,01% en FY 2022 a 51,68% en FY 2025 y 52,19% TTM al
+    2026-09-30 |
+
+    | Evolución de ingresos y sus impulsores | Próximos resultados; fecha no indicada
+    | Permitiría distinguir crecimiento por volumen, precio, mezcla y servicios |
+    Ingresos reportados de 5.095 en FY 2022 a 7.146 en FY 2025; impulsores no identificados
+    |
+
+    | Información sobre flujo de caja y reinversión | Fecha no indicada | Clave para
+    validar la calidad de beneficios y productividad del capital | No hay serie de
+    FCF, flujo operativo ni capex en el paquete |
+
+    | Próximos anuncios corporativos o hitos de producto | No disponibles | No evaluable
+    | El paquete no proporciona anuncios ni calendario verificable |
+
+
+    No se proporcionan fechas esperadas concretas para próximos hitos corporativos.
+
+
+    ## 8. Marco de Valoración
+
+
+    La información disponible no permite construir una estimación rigurosa de valor
+    intrínseco. AOIF indica que faltan un precio y una fecha de referencia verificables,
+    así como previsiones detalladas de flujo de caja. DDD advierte que los extremos
+    del consenso de analistas son anclas observadas, no estimaciones propias de valor
+    intrínseco.
+
+
+    ### Referencias observadas
+
+
+    | Referencia | Valor | Fecha / horizonte | Interpretación |
+
+    |---|---:|---|---|
+
+    | Cotización observada | USD 395,99 | 2026-10-30 | Dato reportado en DDD |
+
+    | Consenso de analistas | USD 458,55 | 2026-11-20 | Referencia de consenso observada
+    |
+
+    | Escenario BEAR | USD 407,66 | Horizonte 2027-11-20 | Ancla en el extremo bajo
+    de objetivos de analistas; no es valoración propia |
+
+    | Escenario BULL | USD 510,05 | Horizonte 2027-11-20 | Ancla en el extremo alto
+    de objetivos de analistas; no es valoración propia |
+
+    | P/E | 37,74x | Periodo no precisado | Métrica AOIF; fecha y metodología no detalladas
+    |
+
+    | EV/EBITDA | 27,09x | Periodo no precisado | Métrica AOIF; fecha y metodología
+    no detalladas |
+
+    | Margen de seguridad | Insuficiente | — | Evaluación AOIF |
+
+    | Valor intrínseco estimado | No estimable con rigor | — | Insuficiencia de precio
+    de referencia, previsiones y datos de FCF |
+
+
+    Una valoración futura debería priorizar escenarios de flujo de caja descontado
+    con supuestos explícitos sobre crecimiento, márgenes, capex, capital de trabajo,
+    conversión a FCF y coste de capital. Como contraste, podrían utilizarse múltiplos
+    de beneficios o EV/EBITDA, siempre que se armonicen periodos, unidades y bases
+    de comparación.
+
+
+    La sensibilidad debería centrarse en crecimiento de ingresos, persistencia de
+    márgenes, inversión requerida para la transición tecnológica, conversión a caja
+    y tasa de descuento. No se proporciona información suficiente para cuantificar
+    esos escenarios. La diferencia entre cotización y objetivos de analistas no demuestra
+    por sí sola un error de valoración.
+
+
+    ## 9. Preguntas Abiertas y Agenda de Investigación
+
+
+    1. ¿Cuál es el mercado direccionable por producto y región, y qué penetración
+    y cuota tiene Ferrari?
+
+    2. ¿Qué proporción de ingresos y márgenes procede de automóviles, posventa, repuestos,
+    motores y licencias?
+
+    3. ¿Qué parte del crecimiento histórico se explica por volumen, precio, mezcla
+    de modelos o servicios?
+
+    4. ¿Cómo evolucionan el flujo de caja operativo, el capex y el FCF, y qué proporción
+    de beneficios se convierte en caja?
+
+    5. ¿Qué retornos produce la reinversión y cómo se financia?
+
+    6. ¿Cuáles son las unidades, periodos y fuentes comparables de las series de ingresos,
+    margen, EBITDA y apalancamiento?
+
+    7. ¿Cuál es la trayectoria de deuda, caja y apalancamiento neto usando datos con
+    unidades reconciliadas?
+
+    8. ¿Cómo afectan la electrificación y los requisitos regulatorios a la inversión,
+    el coste, la mezcla de productos y la demanda?
+
+    9. ¿Cuál es la composición del consejo, la participación de insiders y la estructura
+    de incentivos ejecutivos?
+
+    10. ¿Existe una serie comparable de acciones diluidas para medir la dilución?
+
+    11. ¿Qué anuncios corporativos, lanzamientos o hitos futuros tienen fechas verificables?
+
+    12. ¿Cómo se justifican las métricas AOIF de crecimiento de ingresos, margen operativo,
+    ROIC, P/E y EV/EBITDA en cuanto a periodo, definición y fuente?
+
+
+    **Clasificación de la oportunidad:** investigación fundamental requerida. La evidencia
+    respalda una revisión de la calidad del negocio y de su crecimiento, pero no permite
+    validar todos los elementos de la tesis ni establecer un valor intrínseco.
+
+
+    ---
+
+
+    ## Related Companies
+
+
+    - **Same Sector**: [[ABNB|Airbnb, Inc.]], [[ANF|Abercrombie & Fitch Co.]], [[AVY|Avery
+    Dennison Corporation]], [[BKNG|Booking Holdings Inc.]], [[CCL|Carnival Corporation
+    Ltd.]], [[DECK|Deckers Outdoor Corporation]], [[EBAY|eBay Inc.]], [[ETSY|Etsy,
+    Inc.]], [[GM|General Motors Company]], [[HMC|Honda Motor Co., Ltd.]], [[HOG|Harley-Davidson,
+    Inc.]]
+
+    - **Same Industry**: [[GM|General Motors Company]], [[HMC|Honda Motor Co., Ltd.]]'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": null, "field_sources": {"analyst_consensus":
     ["stockanalysis.com"], "beta_5y": ["stockanalysis.com"], "capex_history": ["stockanalysis.com"],
@@ -260,7 +635,7 @@ research_input_snapshot:
     ["stockanalysis.com"], "shares_outstanding": ["stockanalysis.com"], "short_pct_of_float":
     ["stockanalysis.com"], "short_ratio": ["stockanalysis.com"], "total_debt_history":
     ["stockanalysis.com"], "volume_avg": ["stockanalysis.com"]}, "observations": {},
-    "observed_at": "2026-11-20T21:37:19.402566+00:00", "period_end": "2026-09-30",
+    "observed_at": "2026-12-02T15:11:31.742924+00:00", "period_end": "2026-09-30",
     "sources_used": ["stockanalysis.com"]}'
   geography: ''
   insider_ownership: 0
@@ -280,7 +655,7 @@ research_input_snapshot:
     and Maranell
   revenue: 8500000000.0
   revenue_growth: 5.7
-  roic: 31.76
+  roic: 32.15
   scenario_financial_evidence:
     source_observations:
       cash_and_investments_history:
@@ -421,126 +796,145 @@ research_input_snapshot:
         unit: null
     validated_metric_observations: {}
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    510.05, "low": 407.66, "mean": 458.55, "median": 458.55, "observed_at": "2026-11-20T18:37:23.080867-03:00",
-    "sources": [{"as_of_date": "2026-11-20", "name": "stockanalysis", "observed_at":
-    "2026-11-20T18:37:23.080867-03:00", "observed_date": "2026-11-20", "target_price":
-    458.63, "url": "https://stockanalysis.com/stocks/race/forecast/"}, {"as_of_date":
-    "2026-11-20", "name": "yfinance", "observed_at": "2026-11-20T18:37:23.080867-03:00",
-    "observed_date": "2026-11-20", "target_price": 458.47302, "url": "https://finance.yahoo.com/quote/RACE/"}]},
-    "current_quote": {"as_of_date": "2026-10-30", "currency": "USD", "price": 395.989990234375,
-    "sources": [{"as_of_date": "2026-10-30", "name": "yfinance", "url": "https://finance.yahoo.com/quote/RACE/"}]}}'
+    507.81, "low": 405.87, "mean": 458.93, "median": 458.93, "observed_at": "2026-12-02T12:11:34.846259-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T12:11:34.846259-03:00", "observed_date": "2026-12-02", "target_price":
+    460.26, "url": "https://stockanalysis.com/stocks/race/forecast/"}, {"as_of_date":
+    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T12:11:34.846259-03:00",
+    "observed_date": "2026-12-02", "target_price": 457.60254, "url": "https://finance.yahoo.com/quote/RACE/"}]},
+    "current_quote": {"as_of_date": "2026-12-01", "currency": "USD", "price": 396.8599853515625,
+    "sources": [{"as_of_date": "2026-12-01", "name": "yfinance", "url": "https://finance.yahoo.com/quote/RACE/"}]}}'
   sector: Consumer Cyclical
   ticker: RACE
 research_trigger:
-  discovery_snapshot_hash: 5be83d6b026bbe2307954c5b2825fa01b05afb3694e8e8931edb852760b84da7
+  discovery_snapshot_hash: 161245911aa54d8f7bf0070ca8f89d22448fc707aea5c5e25e46a50a07c33016
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: 31f3502f45f3510f29dc98973c69b88a1e74a59ed77e8ddcf13bfb5efd3203df
+    sha256: ffbe937dd88d7e22b8cb9f612ea2d5f350194548b08daab64fc2eecc6ba0be73
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   trigger_type: monthly
-  triggered_at: '2026-11-20T18:37:52.646108-03:00'
+  triggered_at: '2026-12-02T12:12:03.057198-03:00'
 resumen_ejecutivo: ''
 risk_flags:
 - metric: current_ratio
-  observation: 2.36x al 2026-09-30; por encima del umbral configurado.
+  observation: 2.36x reportado al 2026-09-30
   source:
     name: Stock Analysis
     url: https://stockanalysis.com/stocks/RACE/statistics/
+  status: no supera el umbral observado
   threshold: below 0.5x
 - metric: dilution_yoy_pct
-  observation: 'No evaluable: falta serie comparable de acciones diluidas.'
+  observation: 'No calculable: falta una observación comparable del período anterior.'
+  source:
+    name: Stock Analysis
+    url: https://stockanalysis.com/stocks/RACE/statistics/
+  status: no evaluable
   threshold: above 10%
 - metric: interest_coverage
-  observation: La fuente reporta 0 al 2026-09-30, pero no se proporcionan EBIT y gasto
-    por intereses conciliables para validar el ratio; requiere revisión.
+  observation: 0 reportado al 2026-09-30; no se dispone de inputs para validar el
+    cálculo EBIT/intereses.
+  source:
+    name: Stock Analysis
+    url: https://stockanalysis.com/stocks/RACE/statistics/
+  status: observación requiere validación; no se interpreta como cobertura confirmada
   threshold: below 2.0x
 - metric: negative_fcf_runway_months
-  observation: 'No aplicable a la condición de FCF negativo: FCF reportado positivo,
-    2,074 para TTM al 2026-09-30.'
-  threshold: below 12 months
+  observation: FCF TTM reportado positivo, 2,250,000,000 al 2026-09-30; no aplica
+    la condición de FCF negativo.
+  source:
+    name: Stock Analysis
+    url: https://stockanalysis.com/stocks/RACE/statistics/
+  status: no se activa la condición
+  threshold: below 12 meses, sólo si FCF es negativo
 - metric: net_debt_ebitda
-  observation: No evaluable por incompatibilidad verificable de unidades entre deuda
-    neta y EBITDA.
+  observation: No calculable por incompatibilidad de unidades verificables entre los
+    inputs disponibles.
+  source:
+    name: Stock Analysis
+    url: https://stockanalysis.com/stocks/race/financials/
+  status: no evaluable
   threshold: above 4.0x
 - metric: share_count_cagr_3y_pct
-  observation: 'No evaluable: falta historia comparable de acciones.'
+  observation: 'No evaluable: no hay una serie de acciones con observaciones fechadas
+    suficientes en los campos disponibles.'
+  source:
+    name: Stock Analysis
+    url: https://stockanalysis.com/stocks/RACE/statistics/
+  status: no evaluable
   threshold: above 5%
 scenario_analysis:
-  as_of_date: '2026-11-20'
+  as_of_date: '2026-12-02'
   currency: USD
-  horizon_date: '2027-11-20'
+  horizon_date: '2027-12-02'
   scenarios:
   - falsifiers:
-    - Resultados operativos futuros que contradigan la hipótesis de desaceleración;
-      no hay datos futuros en el paquete para comprobarlo.
+    - Un objetivo de analista actualizado que deje de respaldar el extremo bajo del
+      rango.
+    - Inputs verificables de valoración que justifiquen una ancla distinta.
     id: BEAR
     key_assumptions:
-    - El crecimiento y la expansión de margen históricos no se aceleran; el paquete
-      no aporta previsiones operativas verificables.
-    - El extremo bajo del consenso observado sirve únicamente como ancla comparativa.
-    rationale: Ancla en el extremo bajo del rango de objetivos de analistas observado,
-      no valoración intrínseca propia. Es el resultado adverso relativo dentro del
-      rango disponible; la evidencia no ofrece supuestos operativos suficientes para
-      justificar una cifra inferior.
+    - Se usa el extremo bajo observado como ancla, no como pronóstico garantizado.
+    - La evidencia no permite atribuir ese objetivo a supuestos específicos de negocio.
+    rationale: Ancla observada en el extremo bajo del rango de objetivos de analistas,
+      no valoración intrínseca propia. Es el resultado menos favorable dentro del
+      rango observado; el paquete no permite cuantificar escenarios operativos peores.
     sources:
-    - as_of_date: '2026-11-20'
-      name: Stock Analysis, consenso de objetivos
+    - as_of_date: '2026-12-02'
+      name: Stock Analysis
       url: https://stockanalysis.com/stocks/race/forecast/
-    target_price: 407.66
+    target_price: 405.87
   - falsifiers:
-    - Deterioro de ingresos o márgenes frente a la tendencia histórica; no hay evidencia
-      posterior incluida que permita verificarlo.
+    - Un objetivo de analista actualizado que deje de respaldar el extremo alto del
+      rango.
+    - Inputs verificables de valoración que justifiquen una ancla distinta.
     id: BULL
     key_assumptions:
-    - El crecimiento y los márgenes históricos podrían persistir, aunque el paquete
-      no aporta guía ni previsiones para confirmarlo.
-    - El extremo alto del consenso observado sirve únicamente como ancla comparativa.
-    rationale: Ancla en el extremo alto del rango de objetivos de analistas observado,
-      no valoración intrínseca propia. Representa el resultado favorable relativo
-      dentro del rango disponible; no se dispone de supuestos de negocio suficientes
-      para extrapolarlo más allá.
+    - Se usa el extremo alto observado como ancla, no como pronóstico garantizado.
+    - La evidencia no permite atribuir ese objetivo a supuestos específicos de negocio.
+    rationale: Ancla observada en el extremo alto del rango de objetivos de analistas,
+      no valoración intrínseca propia. Es el resultado más favorable dentro del rango
+      observado; el paquete no identifica las hipótesis operativas que lo sustentarían.
     sources:
-    - as_of_date: '2026-11-20'
-      name: Stock Analysis, consenso de objetivos
+    - as_of_date: '2026-12-02'
+      name: Stock Analysis
       url: https://stockanalysis.com/stocks/race/forecast/
-    target_price: 510.05
+    target_price: 507.81
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 67
+score_general: 67.94
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-11-20T18:37:23.080867-03:00'
+  calculado_at: '2026-12-02T12:11:34.846259-03:00'
   fuentes:
-    stockanalysis: 458.63
-    yfinance: 458.47302
-  mediana: 458.55
+    stockanalysis: 460.26
+    yfinance: 457.60254
+  mediana: 458.93
   n_fuentes: 2
-  promedio: 458.55
+  promedio: 458.93
   source_references:
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-11-20T18:37:23.080867-03:00'
-    observed_date: '2026-11-20'
-    target_price: 458.63
+    observed_at: '2026-12-02T12:11:34.846259-03:00'
+    observed_date: '2026-12-02'
+    target_price: 460.26
     url: https://stockanalysis.com/stocks/race/forecast/
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: yfinance
-    observed_at: '2026-11-20T18:37:23.080867-03:00'
-    observed_date: '2026-11-20'
-    target_price: 458.47302
+    observed_at: '2026-12-02T12:11:34.846259-03:00'
+    observed_date: '2026-12-02'
+    target_price: 457.60254
     url: https://finance.yahoo.com/quote/RACE/
-  target_high: 510.05
-  target_low: 407.66
-tesis_inversion: Ferrari combina diseño, ingeniería, producción y venta de vehículos
-  deportivos de lujo con servicios posventa y licencias de marca. Los datos proporcionados
-  muestran crecimiento histórico de ingresos, FCF y margen bruto, pero no bastan para
-  validar el tamaño del mercado, la penetración, el moat, los retornos incrementales
-  del capital ni la sostenibilidad de las expectativas. La tesis debe contrastar la
-  resiliencia de estos resultados con riesgos de ejecución y erosión de marca; el
-  paquete no aporta datos operativos suficientes para cuantificar esos factores.
+  target_high: 507.81
+  target_low: 405.87
+tesis_inversion: Ferrari combina un modelo de automóviles de lujo de alto desempeño
+  con actividades de posventa, repuestos, motores y licencias de marca, según el resumen
+  financiero. La evidencia histórica muestra crecimiento de ingresos y FCF, y expansión
+  del margen bruto; no permite verificar mercado direccionable, penetración, retornos
+  sobre capital, reinversión futura ni sostenibilidad de la ventaja competitiva. La
+  tesis queda condicionada a validar esos factores y la valoración.
 ticker: RACE
 version: '3.0'

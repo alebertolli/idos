@@ -1,143 +1,111 @@
 ## 1. Visión General de la Compañía
 
-Starbucks Corporation opera como tostador, comercializador y minorista de café. Su actividad combina una red global de cafeterías propias y licenciadas con la venta de café y otros productos a través de canales minoristas y de alimentación. La cadena de valor incluye abastecimiento de café e insumos, tostado, desarrollo de productos, gestión de marca, distribución y venta.
+Starbucks Corporation ([[SBUX]]) opera como tostador, comercializador y minorista de café. Su cadena de valor comprende el abastecimiento de café y otros insumos, el tostado y desarrollo de productos, el marketing y la gestión de marcas, y la distribución a través de distintos canales.
 
-Sus principales productos incluyen café preparado, otras bebidas, té y bebidas listas para consumir. Atiende tanto a consumidores que visitan cafeterías como a clientes de establecimientos licenciados. La información disponible describe operaciones internacionales y segmentos regionales, pero no aporta una apertura geográfica detallada.
+El modelo combina una red internacional de tiendas propias y licenciadas con la venta de productos por canales minoristas y de distribución. Entre sus productos se incluyen café preparado, bebidas a base de café, té y otras bebidas. Atiende tanto a consumidores que visitan sus tiendas como a compradores de productos de café y bebidas en tiendas de comestibles y otros puntos de venta.
 
-**Fuentes:** contexto de investigación AOIF, pasos 1–3; DDD, análisis del modelo de negocio. No se proporcionaron referencias primarias ni fechas de publicación para estos datos.
+La evidencia disponible describe operaciones y canales internacionales, pero no incluye un desglose geográfico detallado ni cifras por segmento. Por ello, no se puede evaluar aquí la contribución relativa de cada mercado o canal.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-### Drivers de ingresos
+Los ingresos dependen de las ventas en tiendas propias y licenciadas, además de la comercialización de productos por canales minoristas y de distribución. El paquete de investigación no desglosa el crecimiento por tráfico, gasto por visita, precios, aperturas, ventas comparables ni canales.
 
-Los ingresos dependen, entre otros factores, del tráfico en tiendas, el ticket medio, la mezcla de productos y canales, las ventas comparables y el desempeño de las tiendas licenciadas. La investigación disponible no desglosa la contribución de cada driver ni sus cambios por región.
+La marca global, la escala y la red de tiendas pueden respaldar una oferta estandarizada y una experiencia reconocible. La evaluación AOIF clasifica a Starbucks como líder competitivo, pero describe su ventaja como un *moat* estrecho. La industria es fragmentada y competitiva, con rivalidad entre cadenas globales, cafeterías locales y alternativas de consumo.
 
-El modelo combina ventas en cafeterías con productos comercializados mediante canales minoristas. La marca, la presencia física y la fidelización digital pueden apoyar la frecuencia de compra y la comercialización de productos en varios canales, aunque no se aportan mediciones que permitan cuantificar su impacto.
-
-### Moat y competencia
-
-AOIF califica la amplitud del moat como **amplia** y la posición competitiva como **líder**. Entre las ventajas identificadas figuran una marca global reconocida, escala de compras y distribución, ubicaciones, fidelización digital y capacidad de vender mediante múltiples canales. Estas evaluaciones son conclusiones del análisis recibido, no medidas verificadas con datos detallados.
-
-La industria se describe como competitiva y fragmentada, con presión de cafeterías independientes, cadenas, restaurantes y bebidas preparadas. La lista de compañías relacionadas disponible incluye empresas de otros segmentos de consumo y viajes, como [[ANF]], [[ROST]], [[BKNG]] y [[CCL]]; no hay evidencia suficiente en los inputs para clasificarlas como competidores directos de Starbucks.
-
-**Fuente:** AOIF, pasos 1–3; sin fecha de publicación especificada.
+Entre las compañías incluidas en la misma lista sectorial de la wiki están [[AMZN]] y [[ANF]]. La información disponible no establece que sean competidores directos de Starbucks; no se les atribuye aquí esa relación.
 
 ## 3. Perfil Financiero
 
-| Métrica | Valor reportado | Período / fecha | Observación |
-|---|---:|---|---|
-| Ingresos | USD 35.976 millones | FY 2023 | Dato incluido en DDD |
-| Ingresos | USD 37.911 millones | TTM al 2026-09-27 | Crecimiento frente a FY 2023, pero los períodos no son estrictamente comparables |
-| Margen bruto | 27,43% | FY 2023 | Dato incluido en DDD |
-| Margen bruto | 23,05% | FY 2025 | Inferior al dato FY 2023 |
-| Margen bruto | 22,56% | TTM al 2026-09-27 | DDD identifica compresión del margen |
-| Flujo de caja libre (FCF) | USD 2.442 millones | FY 2025 | Dato incluido en DDD |
-| FCF | USD 3.725 millones | TTM al 2026-09-27 | DDD reporta crecimiento de FCF de 52,53%; base temporal insuficientemente especificada |
-| Crecimiento de ingresos | 1,95% | Período no especificado | Métrica de AOIF; no se define la base de cálculo |
-| Margen operativo | 10,95% | Período no especificado | Métrica de AOIF |
-| ROIC | 14,9% | Período no especificado | Métrica de AOIF; no se aportan metodología ni serie histórica |
-| Net cash | –USD 18.572 millones | Al 2026-09-27 | Posición negativa según DDD; no se aporta desglose de deuda y efectivo |
-| Current ratio | 0,76x | Al 2026-09-27 | DDD indica que no supera el umbral de alerta configurado de 0,5x |
-| P/E | 46,95x | Fecha no especificada | Múltiplo reportado por AOIF |
-| EV/EBITDA | 24,23x | Fecha no especificada | Múltiplo reportado por AOIF |
-| FCF yield | 0% | Fecha no especificada | Valor reportado por AOIF; cálculo y denominador no disponibles |
+Las cifras recopiladas sugieren crecimiento de ingresos moderado y deterioro de algunos indicadores de rentabilidad. Las unidades de ingresos y flujo de caja libre (FCF) corresponden a las reportadas por la fuente citada; no se especifican en el material suministrado.
 
-**Lectura de la tendencia:** los ingresos aumentaron entre FY 2023 y el TTM terminado el 2026-09-27, mientras que el margen bruto reportado descendió de 27,43% en FY 2023 a 22,56% en el TTM. El FCF TTM reportado es superior al de FY 2025, pero los inputs no permiten establecer si la mejora es sostenible ni comparar períodos homogéneos.
+| Métrica | Observación | Fuente / período |
+|---|---:|---|
+| Ingresos | 35.976 en FY2023; 37.911 en FY2026 | [StockAnalysis – financieros](https://stockanalysis.com/stocks/sbux/financials/), FY2023–FY2026 |
+| Margen bruto | 27,43% en FY2023; 23,05% en FY2025; 22,56% en FY2026 | [StockAnalysis – financieros](https://stockanalysis.com/stocks/sbux/financials/), FY2023–FY2026 |
+| FCF | 2.442 en FY2025; 3.725 en FY2026 | [StockAnalysis – financieros](https://stockanalysis.com/stocks/sbux/financials/), FY2025–FY2026 |
+| Crecimiento de ingresos | 1,95% | AOIF; período y metodología no especificados en el paquete |
+| Margen operativo | 10,95% | AOIF; período no especificado |
+| ROIC | 13,62% | AOIF; período y metodología no especificados |
+| PER | 49,53 | AOIF; fecha de referencia no especificada |
+| EV/EBITDA | 24,95 | AOIF; fecha de referencia no especificada |
+| FCF yield | 0% reportado | AOIF; metodología no especificada |
+| Current ratio | 0,76 al 2026-09-27 | [StockAnalysis – estadísticas](https://stockanalysis.com/stocks/SBUX/statistics/); por encima del umbral de alerta configurado de 0,5 |
 
-La estructura de capital requiere más información: DDD reporta net cash negativo de USD 18.572 millones y un current ratio de 0,76x, pero no proporciona desglose de vencimientos, costo de deuda ni cobertura de intereses. La dilución interanual tampoco es evaluable por falta de historial comparable de acciones.
+La recuperación del FCF entre FY2025 y FY2026 es favorable, pero un solo cambio interanual no permite establecer una tendencia. A la vez, el margen bruto descendió entre FY2023 y FY2026. El paquete no desglosa las causas de estos movimientos ni ofrece datos suficientes de flujo de caja operativo y gasto de capital para evaluar la conversión de beneficios en caja.
 
-**Fuentes:** DDD, métricas financieras con período indicado hasta 2026-09-27; AOIF, paso 2 y paso 6, sin fecha específica para cada métrica.
+No hay información suficiente para caracterizar la deuda, la caja, el calendario de vencimientos o la evolución de las acciones en circulación. La dilución interanual no pudo evaluarse por falta de un historial comparable.
 
 ## 4. Management y Gobierno Corporativo
 
-AOIF caracteriza la calidad del management como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **débil**. Los inputs no incluyen nombres de ejecutivos, remuneración, tenencia accionaria, historial de decisiones de capital ni composición del consejo. Por ello, estas valoraciones no pueden contrastarse aquí con evidencia detallada.
+La evaluación disponible califica la calidad de la gestión como regular y la asignación de capital como neutral. También califica el alineamiento de insiders como débil, pero no aporta evidencia detallada sobre compras o ventas de insiders, incentivos, participación accionaria, resultados de gestión recientes ni composición del consejo de administración.
 
-**Agenda de verificación:** revisar incentivos ejecutivos, propiedad de insiders, composición e independencia del board, decisiones de inversión y retornos de nuevas tiendas.
-
-**Fuente:** AOIF, paso 4; sin detalles cuantitativos ni fecha especificada.
+Por tanto, estas valoraciones deben tratarse como conclusiones preliminares del análisis AOIF, no como una evaluación verificable del desempeño individual del liderazgo o de las prácticas de gobierno corporativo.
 
 ## 5. Tesis de Inversión
 
-La hipótesis favorable es que la escala, la marca y la red multicanal de Starbucks puedan sostener el crecimiento de ingresos y recuperar la rentabilidad y la generación de caja. La empresa reportó ingresos TTM de USD 37.911 millones al 2026-09-27 y FCF TTM de USD 3.725 millones; el proveedor también reporta crecimiento del FCF de 52,53%, aunque no especifica suficientemente la base temporal.
+**Caso alcista — hipótesis, no conclusión demostrada:**
 
-Elementos que respaldan la hipótesis, sujetos a validación:
+- La marca global, la escala y la red de tiendas podrían sostener una posición competitiva diferenciada dentro de una industria fragmentada.
+- El aumento reportado del FCF desde 2.442 en FY2025 hasta 3.725 en FY2026 podría ser una señal favorable si se mantiene en períodos posteriores. La evidencia disponible no establece que la recuperación sea recurrente. ([StockAnalysis – financieros](https://stockanalysis.com/stocks/sbux/financials/), FY2025–FY2026).
+- Una estabilización o recuperación del margen bruto reduciría la preocupación por la erosión de rentabilidad observada entre FY2023 y FY2026. Aún no hay evidencia de que esa estabilización haya ocurrido.
 
-- AOIF identifica marca global, escala de compras y distribución, ubicaciones y fidelización digital como fuentes de ventaja competitiva.
-- El negocio abarca cafeterías propias y licenciadas, además de canales minoristas, lo que ofrece varios canales de comercialización.
-- El FCF TTM reportado supera el FCF de FY 2025, aunque no se puede concluir que la mejora sea recurrente.
-- El consenso observado de precio objetivo es USD 111,07, con un rango de USD 82 a USD 141. Esas cifras son referencias de analistas, no una estimación intrínseca independiente ni evidencia suficiente de infravaloración.
-
-La tesis depende de que el crecimiento de ingresos se sostenga y de que los márgenes y el FCF se estabilicen o mejoren. La evidencia actual no permite confirmar esas condiciones ni determinar retornos marginales sobre nuevas tiendas e inversiones.
-
-**Fuentes:** DDD, métricas y consenso al contexto fechado 2026-09-27; AOIF, pasos 1–3. Escenarios de analistas descritos en DDD al 2026-11-20.
+La tesis requiere confirmar que la caja mejora de forma sostenible y que la rentabilidad no sigue deteriorándose. Los datos suministrados no permiten estimar con rigor el valor intrínseco ni demostrar que la cotización esté infravalorada.
 
 ## 6. Riesgos y Contra-Tesis
 
-- **Compresión de márgenes:** el margen bruto reportado bajó de 27,43% en FY 2023 a 23,05% en FY 2025 y 22,56% en el TTM al 2026-09-27.
-- **Presión de costes y ejecución:** AOIF señala costes de insumos, salarios, promociones y ejecución operativa como riesgos de negocio de impacto y probabilidad altos.
-- **Sensibilidad del consumidor:** una menor afluencia o un ticket medio más bajo, debido a sensibilidad al precio o cambios de preferencias, podría debilitar ventas; AOIF clasifica este riesgo macro con impacto alto y probabilidad media.
-- **Apalancamiento y liquidez:** DDD reporta net cash negativo de USD 18.572 millones y current ratio de 0,76x. No hay datos suficientes para evaluar plenamente cobertura de intereses o perfil de vencimientos.
-- **Persistencia del FCF:** la mejora de FCF podría no sostenerse si continúa el deterioro de márgenes, según la hipótesis contraria planteada en DDD.
-- **Valoración exigente:** AOIF reporta P/E de 46,95x y EV/EBITDA de 24,23x, y considera insuficiente el margen de seguridad. La fecha y metodología de los múltiplos no están especificadas.
-- **Evidencia incompleta:** no hay desglose de ventas comparables, tráfico, ticket, mezcla de canales, retorno de nuevas tiendas ni serie comparable de acciones.
+**Caso bajista — riesgos respaldados por los datos y análisis disponibles:**
 
-### Triggers de falsación
+- **Erosión de rentabilidad bruta:** el margen bruto reportado bajó de 27,43% en FY2023 a 22,56% en FY2026. No se dispone del desglose necesario para determinar qué parte del deterioro es recurrente. ([StockAnalysis – financieros](https://stockanalysis.com/stocks/sbux/financials/), FY2023–FY2026).
+- **Crecimiento histórico moderado:** los ingresos reportados aumentaron de 35.976 en FY2023 a 37.911 en FY2026. La serie no basta para explicar las fuentes del crecimiento ni su sostenibilidad. ([StockAnalysis – financieros](https://stockanalysis.com/stocks/sbux/financials/), FY2023–FY2026).
+- **Presión sobre márgenes:** costos, promociones o cambios en la mezcla de ventas podrían reducir la rentabilidad; el análisis AOIF considera este un riesgo de impacto alto y probabilidad media.
+- **Debilidad de la demanda:** cambios en las preferencias o mayor sensibilidad a los precios podrían afectar el tráfico o el gasto por visita; el análisis AOIF lo califica también como de impacto alto y probabilidad media.
+- **Valoración exigente:** los múltiplos reportados por AOIF —PER de 49,53 y EV/EBITDA de 24,95— implican expectativas relevantes, aunque la fecha y metodología de esos indicadores no están especificadas.
 
-1. Ingresos de períodos posteriores inferiores a los USD 37.911 millones TTM reportados al 2026-09-27.
-2. Deterioro adicional del margen bruto respecto del 22,56% TTM reportado a esa fecha.
-3. FCF que no sostenga la mejora reportada, especialmente si coincide con nuevos descensos de margen.
-4. Evidencia de deterioro persistente en tráfico, ventas comparables o ticket medio.
+**Falsadores de la tesis:**
 
-**Fuentes:** DDD, período terminado el 2026-09-27 y falsadores; AOIF, paso 5.
+1. Que el FCF de períodos posteriores caiga por debajo del valor reportado para FY2025 y no se recupere.
+2. Que el margen bruto continúe descendiendo desde el 22,56% reportado para FY2026.
+
+La evidencia disponible no demuestra que el mercado esté equivocado ni valida un error de valoración.
 
 ## 7. Catalizadores y Timeline
 
-| Catalizador | Fecha esperada | Impacto potencial | Qué observar |
+| Catalizador o indicador | Fecha / período | Impacto potencial | Estado de la evidencia |
 |---|---|---|---|
-| Confirmación de crecimiento de ingresos | Próximos reportes; fecha no especificada | Positivo si el crecimiento se sostiene; negativo si los ingresos retroceden | Ingresos y ventas comparables por región y canal |
-| Estabilización o recuperación del margen bruto | Próximos reportes; fecha no especificada | Positivo para rentabilidad y calidad del crecimiento | Margen bruto frente al 22,56% TTM al 2026-09-27 |
-| Sostenibilidad de la recuperación del FCF | Próximos reportes; fecha no especificada | Positivo si la generación de caja se mantiene; limitado si depende de factores no recurrentes | FCF frente a USD 3.725 millones TTM reportados al 2026-09-27 |
-| Evolución del tráfico y del ticket medio | Próximos reportes; fecha no especificada | Determina la calidad del crecimiento y la respuesta del consumidor | Tráfico, ticket, mezcla de productos y promociones |
+| Sostener la recuperación del FCF | Períodos posteriores a FY2026; sin fecha concreta en el paquete | Favorable si la mejora se mantiene; desfavorable si el FCF retrocede | FCF reportado de 2.442 en FY2025 y 3.725 en FY2026. [Fuente](https://stockanalysis.com/stocks/sbux/financials/) |
+| Estabilizar o revertir la caída del margen bruto | Períodos posteriores a FY2026; sin fecha concreta en el paquete | Favorable si se estabiliza o mejora; desfavorable si continúa la erosión | Margen de 23,05% en FY2025 y 22,56% en FY2026. [Fuente](https://stockanalysis.com/stocks/sbux/financials/) |
 
-DDD señala como catalizador la combinación de crecimiento de ingresos con estabilización o recuperación de márgenes y FCF. No se proporcionan fechas concretas para eventos empresariales ni reportes futuros.
-
-**Fuente:** DDD, catalizadores y falsadores; AOIF, puntos de monitoreo del paso 8.
+No se proporcionan fechas de publicación de resultados ni eventos corporativos futuros concretos. La cotización observada fue de USD 109,59 al 2026-12-01; el consenso de precio objetivo observado al 2026-12-02 fue de USD 111. El rango de objetivos citado en el análisis va de USD 82 a USD 141, pero esos valores son referencias de analistas, no estimaciones de valor intrínseco. La cotización y el consenso están próximos, y el rango es amplio. No se valida con estos datos un error de valoración.
 
 ## 8. Marco de Valoración
 
-El valor intrínseco no es determinable con rigor a partir de los datos disponibles. AOIF considera que los múltiplos aportados sugieren una valoración exigente y que el margen de seguridad es insuficiente. El P/E de 46,95x, el EV/EBITDA de 24,23x y el FCF yield reportado de 0% carecen de fecha precisa y de detalles metodológicos en los inputs.
+La valoración intrínseca no puede estimarse con rigor a partir del material suministrado: faltan cifras completas y comparables de deuda, caja, inversión, conversión de beneficios en caja y supuestos operativos. El FCF yield reportado como 0% por AOIF tampoco puede interpretarse sin conocer su fecha de referencia y metodología.
 
-Un marco de valoración adecuado requeriría:
+Un análisis posterior debería combinar:
 
-- Proyectar ventas comparables, tráfico, ticket medio y mezcla de canales.
-- Estimar márgenes operativos y brutos bajo escenarios de costes, promociones y productividad.
-- Normalizar FCF y evaluar conversión de beneficios en caja con una serie histórica comparable.
-- Incorporar deuda, efectivo, vencimientos y costo de capital.
-- Evaluar retornos sobre capital y rentabilidad marginal de tiendas e inversiones.
+- **Valoración por flujos de caja:** construir escenarios explícitos de ingresos, márgenes, inversión y conversión de caja, con especial atención a la sostenibilidad del FCF y la estabilización del margen bruto.
+- **Múltiplos:** contrastar PER y EV/EBITDA con períodos consistentes y supuestos comparables; los valores reportados por AOIF son indicativos, pero no están fechados en el paquete.
+- **Sensibilidad:** evaluar cómo cambian los resultados ante variaciones en crecimiento, márgenes y generación de caja.
 
-Como referencias observadas, DDD aporta un consenso de precio objetivo de USD 111,07 y un rango de USD 82–141. En el análisis de escenarios, USD 82 (bajista) y USD 141 (alcista) son extremos observados de objetivos de analistas, no valores intrínsecos calculados independientemente. La cotización aparece truncada en el input (“USD 10…”), por lo que no es posible comparar de forma fiable esos objetivos con el precio actual.
-
-**Sensibilidad cualitativa:** una valoración sería más favorable si se confirma crecimiento junto con recuperación de márgenes y FCF; sería menos favorable si persiste la compresión del margen bruto o se revierte la mejora de caja.
-
-**Fuentes:** AOIF, paso 6; DDD, error de mercado y escenarios al 2026-11-20.
+Como referencias de escenarios a 12 meses, el análisis DDD registra USD 82 para el escenario bajista y USD 141 para el alcista, con horizonte al 2027-12-02. Son anclas observadas en los extremos de objetivos de analistas, no una valoración intrínseca propia. El análisis AOIF califica el margen de seguridad como insuficiente y deja el valor intrínseco como no estimable con rigor.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Qué explican los cambios en ventas comparables, tráfico, ticket medio y mezcla de canales, por región?
-2. ¿Cómo evolucionan ventas y márgenes en tiendas propias frente a tiendas licenciadas?
-3. ¿Cuáles son los retornos sobre capital y la rentabilidad marginal de nuevas tiendas e inversiones?
-4. ¿Qué factores explican la compresión del margen bruto desde FY 2023 y qué evidencia existe de estabilización?
-5. ¿Qué parte del FCF TTM es recurrente y cómo se compara con una serie histórica homogénea?
-6. ¿Cuál es el desglose de deuda, efectivo, vencimientos, costo de financiación y cobertura de intereses?
-7. ¿Cuál es la serie comparable de acciones y la evolución de la dilución?
-8. ¿Qué evidencia concreta respalda las evaluaciones de amplitud del moat, liderazgo competitivo y calidad del management?
-9. ¿Qué métricas y supuestos sustentan el crecimiento de ingresos de 1,95%, el margen operativo de 10,95%, el ROIC de 14,9% y los múltiplos de valoración reportados por AOIF?
-10. ¿Cuál es el precio de cotización de referencia completo y en qué fecha se midió, para poder contrastarlo con los objetivos de analistas?
+- ¿Qué factores explican la caída del margen bruto entre FY2023 y FY2026, y qué parte es recurrente?
+- ¿El FCF de FY2026 representa una mejora sostenible o una variación de un solo período?
+- ¿Cómo evolucionan el ROIC, la inversión, las ventas comparables, el tráfico, el gasto por visita, los precios y el retorno de nuevas aperturas?
+- ¿Qué parte del crecimiento de ingresos proviene de tiendas propias, tiendas licenciadas y canales minoristas o de distribución?
+- ¿Cómo se distribuyen ingresos, márgenes y crecimiento por segmento y geografía?
+- ¿Cuáles son la deuda, la caja, los vencimientos y las necesidades de inversión de capital?
+- ¿Cuál es la conversión de beneficios en caja a lo largo de varios períodos?
+- ¿Qué evidencia respalda la evaluación del alineamiento de insiders, los incentivos y la asignación de capital?
+- ¿Qué metodología y fecha corresponden al crecimiento de ingresos, ROIC, PER, EV/EBITDA y FCF yield reportados por AOIF?
+- ¿Cómo se compara la valoración actual con escenarios operativos sustentados por datos completos y comparables?
 
-**Estado de la investigación:** pendiente de validación; la recomendación de AOIF figura como `PENDIENTE_DECISION_BOARD`.
+**Estado de la evaluación:** investigación fundamental requerida; evidencia mixta y evaluación incompleta.
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[ABNB|Airbnb, Inc.]], [[ANF|Abercrombie & Fitch Co.]], [[AVY|Avery Dennison Corporation]], [[BKNG|Booking Holdings Inc.]], [[CCL|Carnival Corporation Ltd.]], [[DECK|Deckers Outdoor Corporation]], [[EBAY|eBay Inc.]], [[ETSY|Etsy, Inc.]], [[GM|General Motors Company]], [[HMC|Honda Motor Co., Ltd.]], [[HOG|Harley-Davidson, Inc.]], [[RACE|Ferrari N.V.]], [[ROST|Ross Stores, Inc.]]
+- **Same Sector**: [[ABNB|Airbnb, Inc.]], [[AMZN|Amazon.com, Inc.]], [[ANF|Abercrombie & Fitch Co.]], [[AVY|Avery Dennison Corporation]], [[BKNG|Booking Holdings Inc.]], [[CCL|Carnival Corporation Ltd.]], [[DECK|Deckers Outdoor Corporation]], [[EBAY|eBay Inc.]], [[ETSY|Etsy, Inc.]], [[GM|General Motors Company]], [[HD|The Home Depot, Inc.]], [[HMC|Honda Motor Co., Ltd.]], [[HOG|Harley-Davidson, Inc.]], [[ORLY|O'Reilly Automotive, Inc.]], [[RACE|Ferrari N.V.]], [[ROST|Ross Stores, Inc.]], [[TJX|The TJX Companies, Inc.]], [[TM|Toyota Motor Corporation]], [[URBN|Urban Outfitters, Inc.]]

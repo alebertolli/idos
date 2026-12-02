@@ -1,152 +1,129 @@
 ## 1. Visión General de la Compañía
 
-Ferrari N.V. (RACE) diseña, desarrolla, fabrica y vende automóviles deportivos de lujo y alto rendimiento. Su cadena de valor incluye ingeniería y desarrollo de producto, fabricación y ensamblaje, comercialización y distribución. Complementa la venta de vehículos con repuestos, servicios posventa —incluidos reparación y mantenimiento—, motores y licencias.
+Ferrari N.V. (RACE) diseña, desarrolla, fabrica y vende automóviles deportivos de lujo y alto rendimiento. Su modelo combina producción deliberadamente limitada con actividades complementarias de posventa, repuestos, motores y licencias. La información disponible describe vehículos deportivos de carretera y superdeportivos, así como modelos de pista y ediciones únicas, dirigidos principalmente a compradores de alto patrimonio y coleccionistas.
 
-La oferta incluye automóviles deportivos de carretera y de pista, además de modelos únicos o series limitadas dirigidos, entre otros, a coleccionistas. La evidencia disponible describe un negocio global, pero no proporciona un desglose geográfico de ventas ni de producción.
+Ferrari compite en el sector del lujo automotriz, donde la marca, el diseño, el rendimiento, la innovación y la experiencia del cliente son factores diferenciadores. La cadena de valor descrita abarca diseño e ingeniería propios, gestión de marca y desarrollo de producto, además de adquisición de componentes y fabricación especializada. Los datos proporcionados no detallan la distribución geográfica de ingresos ni la cuota de mercado por región o segmento.
 
-Ferrari compite en automóviles de lujo y alto rendimiento. Entre las compañías de la lista sectorial suministrada, [[GM]], [[HMC]] y [[HOG]] ofrecen referencias relacionadas con la industria automotriz, aunque sus modelos de negocio no son equivalentes a los de Ferrari. Otras empresas de la lista, como [[DECK]] y [[ANF]], pertenecen a industrias distintas y no son comparables directos con la información disponible.
+En el conjunto de compañías relacionadas por industria o sector de la wiki figuran [[GM]], [[HMC]] y [[HOG]], aunque el material disponible no ofrece una comparación directa de productos, segmentos o resultados con Ferrari.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-### Drivers de ingresos
+### Fuentes de ingresos y drivers
 
-Los ingresos pueden provenir de la venta de automóviles de carretera y de pista, así como de servicios, repuestos, motores y licencias. Sin embargo, el paquete de investigación no cuantifica la contribución de cada línea ni identifica cuánto del crecimiento histórico corresponde a volumen, precio, mezcla de modelos o posventa.
+Las actividades identificadas en el material son:
 
-La oportunidad comercial está vinculada a la capacidad de mantener una marca exclusiva y monetizar el diseño, el rendimiento, la experiencia y el acceso a productos limitados. La amplitud del mercado direccionable, la penetración por producto y la cuota de Ferrari no están documentadas en la evidencia disponible.
+- Venta de automóviles deportivos de carretera, superdeportivos y modelos de pista.
+- Modelos únicos o exclusivos y personalización, según la descripción del negocio.
+- Servicios posventa y repuestos.
+- Motores y licencias.
 
-### Posición competitiva y moat
+La producción limitada y la exclusividad forman parte del posicionamiento descrito. El paquete no cuantifica cuánto aporta cada actividad a los ingresos, los márgenes o la generación de caja; tampoco proporciona datos suficientes para medir precios, volúmenes o demanda por categoría.
 
-El análisis AOIF caracteriza la marca Ferrari como globalmente reconocida y asociada con exclusividad, rendimiento, historia y competición. También considera amplio su moat y describe a la empresa como líder. Estos son juicios del análisis suministrado, no mediciones independientes incluidas en las fuentes.
+### Ventaja competitiva
 
-Las fuentes de diferenciación identificadas son:
+El análisis AOIF caracteriza el moat como amplio y la posición competitiva como líder. Atribuye esa posición a una marca global excepcionalmente reconocida, su herencia deportiva, la capacidad de cobrar precios premium y una base de clientes y coleccionistas. Estas son conclusiones analíticas del material proporcionado, no una medición independiente de la duración o magnitud futura de la ventaja.
 
-- Marca y asociación con la competición.
-- Diseño, ingeniería y rendimiento.
-- Exclusividad y oferta de modelos únicos o series limitadas.
-- Experiencia de propiedad y servicios relacionados.
-
-La ventaja competitiva dependería de que Ferrari preserve la percepción de exclusividad y su capacidad de sostener precios. Los datos disponibles no permiten comparar de forma cuantitativa sus precios, volúmenes o cuota con competidores concretos. [[GM]], [[HMC]] y [[HOG]] pueden servir como referencias sectoriales amplias, pero no deben tratarse como comparables directos sin un análisis adicional.
+La exclusividad es también una posible vulnerabilidad: decisiones sobre producción, producto o licencias que la debiliten podrían erosionar la marca. En la industria, la electrificación y el cambio tecnológico añaden exigencias de inversión y ejecución.
 
 ## 3. Perfil Financiero
 
-### Métricas disponibles
+Las cifras siguientes proceden de los inputs de investigación. No se proporciona para todas las métricas el período, la definición, la fuente primaria ni una base comparable; deben verificarse antes de utilizarlas en una valoración.
 
-| Métrica | Valor reportado | Periodo o fecha | Fuente / limitación |
+| Métrica | Valor reportado | Período o referencia | Observaciones |
 |---|---:|---|---|
-| Ingresos reportados | 5.095 | FY 2022 | Moneda y unidad no especificadas en el extracto DDD |
-| Ingresos reportados | 7.146 | FY 2025 | Moneda y unidad no especificadas en el extracto DDD |
-| Margen bruto | 48,01% | FY 2022 | Serie reportada en DDD |
-| Margen bruto | 51,68% | FY 2025 | Serie reportada en DDD |
-| Margen bruto | 52,19% | TTM al 2026-09-30 | Serie reportada en DDD |
-| Crecimiento de ingresos | 5,7% | Periodo no precisado | Métrica del análisis AOIF; periodo y metodología no detallados |
-| Margen operativo | 29,7% | Periodo no precisado | Métrica del análisis AOIF; periodo no detallado |
-| ROIC | 31,76% | Periodo no precisado | Métrica del análisis AOIF; metodología no detallada |
-| Current ratio | 2,36x | 2026-09-30 | Stock Analysis: [estadísticas de RACE](https://stockanalysis.com/stocks/RACE/statistics/) |
-| CAGR de ingresos a 3 años | No disponible | FY 2025 | Descartado por falta de referencias explícitas a los inputs |
-| Crecimiento de FCF | No disponible | FY 2025 | Descartado por falta de referencias explícitas a los inputs |
-| Conversión a FCF | No evaluable | — | No se proporcionan series de flujo operativo ni inversión de capital |
-| FCF yield | 0 | Periodo no precisado | Métrica AOIF; definición y datos de base no incluidos |
+| Crecimiento de ingresos | 5,7% | Período no especificado | Métrica aportada por AOIF; definición y ventana temporal no indicadas. |
+| Margen operativo | 29,7% | Período no especificado | Métrica aportada por AOIF; falta referencia temporal explícita. |
+| ROIC | 32,15% | Período no especificado | Métrica aportada por AOIF; faltan definición y detalle de cálculo. |
+| PER | 38,34x | Período no especificado | Falta precio y fecha de referencia asociados. |
+| EV/EBITDA | 26,96x | Período no especificado | Faltan fecha, componentes de EV y EBITDA compatible. |
+| FCF yield | 0 | Período no especificado | No debe interpretarse como rendimiento económico confirmado: el material indica que no hay cifras de FCF para evaluarlo con precisión. |
+| Current ratio | 2,36x | 2026-09-30 | Reportado por Stock Analysis; no supera el umbral de alerta indicado de menos de 0,5x. |
+| Cotización | USD 396,86 | 2026-12-01 | Observación de mercado reportada en el material DDD. |
 
-La serie reportada muestra mayores ingresos entre FY 2022 y FY 2025 y una expansión del margen bruto hasta TTM al 2026-09-30. Esto es compatible con crecimiento y mejora de rentabilidad, pero no prueba sus causas ni permite atribuirlas a volumen, precio o mezcla. Las series no incluyen referencias verificables para todos sus datos.
+El análisis AOIF describe la tendencia financiera como “estable”. DDD señala que la serie histórica disponible es compatible con crecimiento de ingresos y expansión del margen bruto, pero no aporta cifras verificables en el paquete ni permite confirmar la durabilidad de esa tendencia. No se proporcionan cifras suficientes para calcular de forma respaldada el CAGR de ingresos a tres años o el crecimiento del FCF.
 
-### Estructura de capital
+| Aspecto de estructura de capital | Estado de la evidencia |
+|---|---|
+| Deuda y caja/inversiones | Las series mencionadas no están acompañadas por una base compatible y fechada de EBITDA; no es posible evaluar plenamente el apalancamiento. |
+| Dilución | No evaluable: falta una observación comparable del período anterior. |
+| Conversión a FCF | No evaluable con precisión: faltan cifras de flujo de caja operativo y flujo de caja libre. |
 
-El paquete señala que el apalancamiento neto no puede compararse rigurosamente con EBITDA debido a una incompatibilidad verificable de unidades entre las series disponibles. Por tanto, no se puede concluir sobre el nivel o la trayectoria del apalancamiento. Tampoco se dispone de una serie comparable de acciones diluidas para evaluar dilución.
+**Fuente citada:** Stock Analysis, estadísticas de RACE, observación del current ratio al 2026-09-30: [stockanalysis.com/stocks/RACE/statistics](https://stockanalysis.com/stocks/RACE/statistics/). Las demás métricas financieras se reproducen del paquete AOIF, que no especifica fuentes y períodos comparables para cada cifra.
 
 ## 4. Management y Gobierno Corporativo
 
-El análisis AOIF califica la calidad de la dirección como buena, la asignación de capital como creadora de valor y la alineación de insiders como moderada. Son evaluaciones cualitativas del análisis suministrado; no se acompañan de datos sobre resultados por decisión de capital, propiedad de insiders, remuneración o incentivos.
+El análisis AOIF califica la calidad del management como buena, la asignación de capital como creadora de valor y el alineamiento de insiders como moderado. El paquete no aporta nombres, trayectoria, remuneración, participación accionarial de directivos, composición del consejo ni políticas de gobierno corporativo que permitan corroborar o profundizar esas evaluaciones.
 
-La información disponible no identifica:
-
-- La composición, independencia o experiencia del consejo de administración.
-- La participación accionaria de ejecutivos y directores.
-- Los objetivos y métricas de la remuneración ejecutiva.
-- El historial detallado de adquisiciones, dividendos, recompras o inversiones de capital.
-
-Por ello, la calidad de gestión y gobierno requiere validación adicional con documentos corporativos y datos verificables. La recomendación AOIF quedó como **PENDIENTE_DECISION_BOARD**.
+La valoración de la asignación de capital debe contrastarse con evidencia de retornos sobre reinversión y su comparación con el coste de capital. El propio material identifica esa cuestión como pendiente.
 
 ## 5. Tesis de Inversión
 
-**Caso alcista condicionado:** Ferrari combina una marca diferenciada con un modelo que integra diseño, ingeniería, fabricación y venta de automóviles de lujo, y que también monetiza servicios posventa, repuestos, motores y licencias. La exclusividad, el rendimiento, la historia y la conexión con la competición podrían respaldar el poder de fijación de precios y la fidelidad de clientes.
+**Caso alcista — hipótesis de trabajo, no conclusión de valoración**
 
-La evidencia financiera disponible es compatible con una evolución favorable: los ingresos reportados aumentaron de 5.095 en FY 2022 a 7.146 en FY 2025, mientras que el margen bruto pasó de 48,01% a 51,68% y alcanzó 52,19% TTM al 2026-09-30. AOIF también reporta un margen operativo de 29,7% y un ROIC de 31,76%, aunque no especifica en el extracto sus periodos ni metodologías.
+- Ferrari combina automóviles deportivos de lujo con actividades complementarias de posventa, repuestos, motores y licencias. Esta diversidad podría ampliar las fuentes de ingresos, aunque el paquete no cuantifica su contribución.
+- El análisis AOIF atribuye a Ferrari una marca excepcionalmente reconocida, herencia deportiva, poder de fijación de precios y una base de clientes y coleccionistas. También clasifica su moat como amplio y su posición competitiva como líder.
+- Las cifras aportadas por AOIF —crecimiento de ingresos de 5,7%, margen operativo de 29,7% y ROIC de 32,15%— serían compatibles con un negocio de rentabilidad atractiva si se verifican sus períodos, definiciones y fuentes.
+- DDD interpreta el crecimiento histórico de ingresos y la expansión del margen bruto como evidencia compatible con mejora operativa histórica. Sin datos comparables ni cálculos trazables, esto no confirma que la mejora continúe.
+- La producción deliberadamente limitada podría respaldar la exclusividad y el posicionamiento premium, siempre que las decisiones de producto y producción preserven la marca.
 
-El caso alcista dependería de que Ferrari sostenga crecimiento y márgenes sin erosionar la exclusividad, y de que la reinversión genere retornos atractivos. La evidencia no permite verificar el tamaño de mercado, la productividad de la reinversión ni la conversión de beneficios a flujo de caja libre.
+**Límite de la tesis:** la evidencia disponible no permite estimar el valor intrínseco, cuantificar la durabilidad del moat ni concluir que la acción esté infravalorada. La cotización y los objetivos de analistas son observaciones de mercado, no estimaciones independientes de valor.
 
 ## 6. Riesgos y Contra-Tesis
 
-### Riesgos principales
+- **Erosión de exclusividad y marca:** una producción, estrategia de producto o política de licencias que no preserve la exclusividad podría debilitar la disposición a pagar precios premium. El análisis AOIF asigna a este riesgo impacto alto y probabilidad media.
+- **Transición tecnológica y regulatoria:** la evolución hacia vehículos de menores emisiones podría exigir inversiones y ejecución significativas. AOIF la califica como de impacto alto y probabilidad alta.
+- **Valoración no demostrada:** el material no contiene una valoración intrínseca con supuestos operativos fechados. Los múltiplos reportados no pueden interpretarse plenamente sin período, precio de referencia y métricas comparables.
+- **Visibilidad incompleta de caja y deuda:** no hay base compatible para evaluar en conjunto deuda, caja, EBITDA y conversión de beneficios a FCF.
+- **Durabilidad operativa no validada:** el crecimiento y la mejora de márgenes mencionados no bastan para establecer que sean sostenibles.
+- **Diluición no evaluable:** no hay observación comparable del período anterior para calcular la dilución interanual.
 
-- **Exclusividad y marca:** un deterioro de la percepción de marca o de la capacidad de sostener precios podría debilitar la diferenciación del negocio. AOIF asigna a este riesgo impacto alto y probabilidad baja.
-- **Transición tecnológica y regulación:** los requisitos de electrificación podrían exigir inversión considerable o afectar el atractivo de los productos. AOIF asigna impacto alto y probabilidad media.
-- **Crecimiento y reinversión:** no hay datos de mercado direccionable, cuota, penetración ni retornos sobre capital suficientemente trazables para evaluar el espacio de crecimiento y la productividad de la reinversión.
-- **Conversión a caja:** faltan datos de flujo de caja operativo, inversión de capital y series temporales para comprobar si el FCF acompaña a los beneficios.
-- **Apalancamiento:** no se puede evaluar de forma consistente frente al EBITDA debido a la incompatibilidad de unidades señalada en DDD.
-- **Dilución:** no es evaluable por falta de una serie comparable de acciones diluidas.
+**Contra-tesis:** una marca sólida y márgenes reportados elevados no garantizan retornos adecuados para el accionista si la valoración incorpora expectativas exigentes, si la exclusividad se deteriora o si la transición tecnológica afecta la rentabilidad y la caja.
 
-### Contra-tesis
+**Triggers de falsación identificados en DDD:**
 
-El crecimiento de ingresos y la expansión del margen bruto podrían no mantenerse. También es posible que la evolución de los beneficios no se traduzca en generación de FCF, o que las exigencias tecnológicas y regulatorias reduzcan los retornos de la inversión. Sin datos de mercado y de retornos de reinversión, no se puede confirmar que las tendencias históricas impliquen una oportunidad de crecimiento duradero.
-
-### Triggers de falsación
-
-- Reversión sostenida del crecimiento de ingresos.
-- Reversión sostenida de la expansión del margen bruto observada.
-- Evidencia futura de que el FCF no acompaña la evolución de los beneficios netos.
+1. Datos futuros comparables que muestren deterioro sostenido de ingresos, FCF o margen bruto.
+2. Evidencia verificable de que la reinversión no genera retornos adecuados o de que existe erosión competitiva.
 
 ## 7. Catalizadores y Timeline
 
-| Catalizador o seguimiento | Fecha esperada | Impacto potencial | Estado de evidencia |
+| Evento | Fecha esperada | Impacto potencial | Estado de la evidencia |
 |---|---|---|---|
-| Confirmación de la continuidad de la expansión del margen bruto | Próximos periodos comparables; fecha no indicada | Positivo si se sostiene; negativo si revierte | Tendencia reportada de 48,01% en FY 2022 a 51,68% en FY 2025 y 52,19% TTM al 2026-09-30 |
-| Evolución de ingresos y sus impulsores | Próximos resultados; fecha no indicada | Permitiría distinguir crecimiento por volumen, precio, mezcla y servicios | Ingresos reportados de 5.095 en FY 2022 a 7.146 en FY 2025; impulsores no identificados |
-| Información sobre flujo de caja y reinversión | Fecha no indicada | Clave para validar la calidad de beneficios y productividad del capital | No hay serie de FCF, flujo operativo ni capex en el paquete |
-| Próximos anuncios corporativos o hitos de producto | No disponibles | No evaluable | El paquete no proporciona anuncios ni calendario verificable |
+| Resultados financieros posteriores al 2026-09-30 | No especificada | Podrían actualizar ingresos, FCF, márgenes y posición financiera; ayudarían a verificar tendencias y calidad de beneficios. | El paquete identifica el evento, pero no proporciona fecha de publicación. |
+| Evolución de objetivos de analistas | Observación disponible al 2026-12-02; próximos cambios sin fecha | Puede modificar la referencia de expectativas del mercado, pero no determina el valor intrínseco. | Rango reportado de USD 405,87–507,81; no se detallan supuestos. |
 
-No se proporcionan fechas esperadas concretas para próximos hitos corporativos.
+No se aportan fechas concretas para lanzamientos, anuncios regulatorios u otros eventos corporativos.
 
 ## 8. Marco de Valoración
 
-La información disponible no permite construir una estimación rigurosa de valor intrínseco. AOIF indica que faltan un precio y una fecha de referencia verificables, así como previsiones detalladas de flujo de caja. DDD advierte que los extremos del consenso de analistas son anclas observadas, no estimaciones propias de valor intrínseco.
+La valoración intrínseca **no es determinable con la información disponible**. Faltan flujos de caja proyectados, coste de capital, supuestos operativos fechados y una conciliación clara entre precio, deuda, caja e instrumentos potencialmente dilutivos.
 
-### Referencias observadas
+### Método de trabajo recomendado
 
-| Referencia | Valor | Fecha / horizonte | Interpretación |
-|---|---:|---|---|
-| Cotización observada | USD 395,99 | 2026-10-30 | Dato reportado en DDD |
-| Consenso de analistas | USD 458,55 | 2026-11-20 | Referencia de consenso observada |
-| Escenario BEAR | USD 407,66 | Horizonte 2027-11-20 | Ancla en el extremo bajo de objetivos de analistas; no es valoración propia |
-| Escenario BULL | USD 510,05 | Horizonte 2027-11-20 | Ancla en el extremo alto de objetivos de analistas; no es valoración propia |
-| P/E | 37,74x | Periodo no precisado | Métrica AOIF; fecha y metodología no detalladas |
-| EV/EBITDA | 27,09x | Periodo no precisado | Métrica AOIF; fecha y metodología no detalladas |
-| Margen de seguridad | Insuficiente | — | Evaluación AOIF |
-| Valor intrínseco estimado | No estimable con rigor | — | Insuficiencia de precio de referencia, previsiones y datos de FCF |
+- **DCF de flujo de caja libre:** apropiado para evaluar el valor del negocio si se construyen proyecciones verificables de ingresos, márgenes, impuestos, inversión, capital de trabajo y conversión a caja.
+- **Múltiplos comparables:** PER y EV/EBITDA pueden servir como referencias relativas, siempre que se usen cifras con períodos y definiciones consistentes. Los múltiplos reportados —PER de 38,34x y EV/EBITDA de 26,96x— no bastan por sí solos para concluir sobre valoración.
+- **Escenarios:** modelar sensibilidad a volúmenes y precios, mezcla de modelos, margen, inversión de transición tecnológica y preservación de exclusividad.
 
-Una valoración futura debería priorizar escenarios de flujo de caja descontado con supuestos explícitos sobre crecimiento, márgenes, capex, capital de trabajo, conversión a FCF y coste de capital. Como contraste, podrían utilizarse múltiplos de beneficios o EV/EBITDA, siempre que se armonicen periodos, unidades y bases de comparación.
-
-La sensibilidad debería centrarse en crecimiento de ingresos, persistencia de márgenes, inversión requerida para la transición tecnológica, conversión a caja y tasa de descuento. No se proporciona información suficiente para cuantificar esos escenarios. La diferencia entre cotización y objetivos de analistas no demuestra por sí sola un error de valoración.
+DDD reporta un rango de objetivos de analistas de USD 405,87–507,81 al 2026-12-02. Su escenario bajista usa USD 405,87 y el alcista USD 507,81 como anclas en los extremos de ese rango; **no son valoraciones intrínsecas propias**. Frente a la cotización reportada de USD 396,86 al 2026-12-01, el rango no demuestra por sí mismo infravaloración ni sobrevaloración. AOIF califica el margen de seguridad como insuficiente, pero el material no aporta el cálculo subyacente.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cuál es el mercado direccionable por producto y región, y qué penetración y cuota tiene Ferrari?
-2. ¿Qué proporción de ingresos y márgenes procede de automóviles, posventa, repuestos, motores y licencias?
-3. ¿Qué parte del crecimiento histórico se explica por volumen, precio, mezcla de modelos o servicios?
-4. ¿Cómo evolucionan el flujo de caja operativo, el capex y el FCF, y qué proporción de beneficios se convierte en caja?
-5. ¿Qué retornos produce la reinversión y cómo se financia?
-6. ¿Cuáles son las unidades, periodos y fuentes comparables de las series de ingresos, margen, EBITDA y apalancamiento?
-7. ¿Cuál es la trayectoria de deuda, caja y apalancamiento neto usando datos con unidades reconciliadas?
-8. ¿Cómo afectan la electrificación y los requisitos regulatorios a la inversión, el coste, la mezcla de productos y la demanda?
-9. ¿Cuál es la composición del consejo, la participación de insiders y la estructura de incentivos ejecutivos?
-10. ¿Existe una serie comparable de acciones diluidas para medir la dilución?
-11. ¿Qué anuncios corporativos, lanzamientos o hitos futuros tienen fechas verificables?
-12. ¿Cómo se justifican las métricas AOIF de crecimiento de ingresos, margen operativo, ROIC, P/E y EV/EBITDA en cuanto a periodo, definición y fuente?
+1. ¿Cuál es el mercado direccionable, la penetración y la cuota de Ferrari por segmento y geografía?
+2. ¿Qué proporción de ingresos, margen y caja aporta cada actividad: vehículos, posventa, repuestos, motores y licencias?
+3. ¿Son comparables y verificables las cifras reportadas de crecimiento de ingresos, margen operativo y ROIC? ¿A qué períodos corresponden y cómo se calcularon?
+4. ¿Cuál ha sido la evolución de ingresos, margen bruto, FCF y flujo de caja operativo en períodos comparables?
+5. ¿Qué retornos produce la reinversión y cómo se comparan con el coste de capital?
+6. ¿Cuál es la posición de deuda neta y cómo se relacionan deuda, caja e inversiones con un EBITDA de período compatible?
+7. ¿Cuál ha sido la dilución accionarial interanual y qué instrumentos podrían afectar el número de acciones?
+8. ¿Qué inversiones y riesgos de ejecución supone la transición tecnológica y regulatoria?
+9. ¿Cómo se preservan la exclusividad, el poder de precios y el valor de marca ante cambios de producción, producto y licencias?
+10. ¿Qué supuestos sostienen los objetivos de analistas de USD 405,87–507,81 y cómo se comparan con una valoración independiente?
+11. ¿Cuál es la composición del consejo, la estructura de incentivos y la participación de insiders?
 
-**Clasificación de la oportunidad:** investigación fundamental requerida. La evidencia respalda una revisión de la calidad del negocio y de su crecimiento, pero no permite validar todos los elementos de la tesis ni establecer un valor intrínseco.
+**Estado de la investigación:** requiere investigación fundamental adicional. La evidencia disponible sugiere una calidad operativa históricamente favorable según el análisis proporcionado, pero no valida la durabilidad de esa calidad ni una conclusión sobre valor intrínseco.
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[ABNB|Airbnb, Inc.]], [[ANF|Abercrombie & Fitch Co.]], [[AVY|Avery Dennison Corporation]], [[BKNG|Booking Holdings Inc.]], [[CCL|Carnival Corporation Ltd.]], [[DECK|Deckers Outdoor Corporation]], [[EBAY|eBay Inc.]], [[ETSY|Etsy, Inc.]], [[GM|General Motors Company]], [[HMC|Honda Motor Co., Ltd.]], [[HOG|Harley-Davidson, Inc.]]
-- **Same Industry**: [[GM|General Motors Company]], [[HMC|Honda Motor Co., Ltd.]]
+- **Same Sector**: [[ABNB|Airbnb, Inc.]], [[AMZN|Amazon.com, Inc.]], [[ANF|Abercrombie & Fitch Co.]], [[AVY|Avery Dennison Corporation]], [[BKNG|Booking Holdings Inc.]], [[CCL|Carnival Corporation Ltd.]], [[DECK|Deckers Outdoor Corporation]], [[EBAY|eBay Inc.]], [[ETSY|Etsy, Inc.]], [[GM|General Motors Company]], [[HD|The Home Depot, Inc.]], [[HMC|Honda Motor Co., Ltd.]], [[HOG|Harley-Davidson, Inc.]], [[ORLY|O'Reilly Automotive, Inc.]], [[ROST|Ross Stores, Inc.]], [[SBUX|Starbucks Corporation]], [[TJX|The TJX Companies, Inc.]], [[TM|Toyota Motor Corporation]], [[URBN|Urban Outfitters, Inc.]]
+- **Same Industry**: [[GM|General Motors Company]], [[HMC|Honda Motor Co., Ltd.]], [[TM|Toyota Motor Corporation]]

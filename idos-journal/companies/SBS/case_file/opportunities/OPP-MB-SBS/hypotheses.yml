@@ -1,28 +1,28 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento interanual de conexiones activas de agua o alcantarillado
-      es inferior al 3% al 2027-12-31.
+  - condition: El aumento de conexiones activas de alcantarillado frente al período
+      comparable es inferior al 2%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La empresa no divulga cifras comparables que permitan verificar la
-      variación frente al cierre de 2026.
+  - condition: La empresa deja de divulgar una serie comparable y no es posible verificar
+      el crecimiento con otra fuente oficial.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El crecimiento de conexiones se acompaña de una caída interanual de
-      ingresos reales por cliente, sin explicación temporal o regulatoria documentada.
+  - condition: El crecimiento declarado proviene principalmente de cambios de perímetro
+      o reclasificaciones, no de nuevas conexiones.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El crecimiento interanual de conexiones activas de agua o alcantarillado es inferior
-    al 3% al 2027-12-31.
-  - La empresa no divulga cifras comparables que permitan verificar la variación frente
-    al cierre de 2026.
-  - El crecimiento de conexiones se acompaña de una caída interanual de ingresos reales
-    por cliente, sin explicación temporal o regulatoria documentada.
+  - El aumento de conexiones activas de alcantarillado frente al período comparable
+    es inferior al 2%.
+  - La empresa deja de divulgar una serie comparable y no es posible verificar el
+    crecimiento con otra fuente oficial.
+  - El crecimiento declarado proviene principalmente de cambios de perímetro o reclasificaciones,
+    no de nuevas conexiones.
   horizon: medio
   id: H1-OPP-MB-SBS
   opportunity_id: OPP-MB-SBS
@@ -30,139 +30,142 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2027-12-31'
-    expected: 3.0
+    expected: 2.0
     met: null
-    metric: Crecimiento interanual de conexiones activas, por servicio
-    prediction: Al 2027-12-31, el número de conexiones activas de agua y alcantarillado
-      habrá crecido al menos un 3% frente al cierre de 2026, calculado por separado
-      para cada servicio.
-    unit: '% mínimo'
+    metric: Crecimiento interanual de conexiones activas de alcantarillado
+    prediction: A 2027-12-31, el total de conexiones activas de alcantarillado será
+      al menos un 2% superior al del último período comparable publicado antes de
+      la fecha de corte, usando la misma definición contable y perímetro.
+    unit: '%'
   priority: important
   probability: 0.5
-  rationale: La ampliación de redes puede generar nuevos clientes y volumen facturado
-    si la infraestructura entra en operación y existe demanda atendible. El material
-    disponible no documenta proyectos, contratos ni métricas de conexiones, por lo
-    que esta hipótesis requiere validación con divulgaciones primarias.
-  review_trigger: Dejar de creerla si el informe anual de 2027, o una divulgación
-    oficial equivalente publicada antes del 2028-03-31, muestra crecimiento inferior
-    al 3% en cualquiera de los dos servicios.
+  rationale: La prestación de servicios de agua y saneamiento ofrece un mecanismo
+    plausible de crecimiento a través de nuevas conexiones y mayor cobertura. Sin
+    embargo, el material disponible no cuantifica la cobertura actual, los objetivos
+    de expansión ni la inversión prevista; esta hipótesis es una predicción que debe
+    verificarse, no un hecho establecido.
+  review_trigger: Dejar de creerla si el primer informe anual o trimestral que permita
+    evaluar el cierre de 2027 muestra un crecimiento comparable inferior al 2%, o
+    si antes de 2027-12-31 la empresa comunica una reducción material de sus objetivos
+    de expansión de saneamiento.
   secondary_hypotheses: []
-  statement: La expansión de la infraestructura de SABESP se traducirá en crecimiento
-    medible de conexiones activas de agua y alcantarillado durante 2027.
+  statement: SABESP aumentará la cobertura efectiva de saneamiento mediante el crecimiento
+    de sus conexiones de alcantarillado, señal de expansión operativa del servicio.
   status: ACTIVE
   ticker: SBS
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El flujo de caja libre de los doce meses terminados el 2028-03-31 es
-      nulo o negativo.
+  - condition: El aumento del margen EBITDA ajustado frente a la línea base definida
+      es inferior a 1 punto porcentual.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El flujo de caja libre es positivo, pero inferior al 10% del EBITDA
-      de los mismos doce meses.
+  - condition: El margen cae frente a la línea base durante dos períodos trimestrales
+      consecutivos, sin que exista una explicación transitoria cuantificada y verificable.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La conversión aparente depende de partidas extraordinarias o reclasificaciones
-      que no se mantienen al aplicar una metodología consistente con los estados financieros
-      auditados.
+  - condition: El margen solo mejora por partidas no recurrentes o por un cambio de
+      definición contable.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El flujo de caja libre de los doce meses terminados el 2028-03-31 es nulo o negativo.
-  - El flujo de caja libre es positivo, pero inferior al 10% del EBITDA de los mismos
-    doce meses.
-  - La conversión aparente depende de partidas extraordinarias o reclasificaciones
-    que no se mantienen al aplicar una metodología consistente con los estados financieros
-    auditados.
-  horizon: medio
+  - El aumento del margen EBITDA ajustado frente a la línea base definida es inferior
+    a 1 punto porcentual.
+  - El margen cae frente a la línea base durante dos períodos trimestrales consecutivos,
+    sin que exista una explicación transitoria cuantificada y verificable.
+  - El margen solo mejora por partidas no recurrentes o por un cambio de definición
+    contable.
+  horizon: largo
   id: H2-OPP-MB-SBS
   opportunity_id: OPP-MB-SBS
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 10.0
+    deadline: '2028-12-31'
+    expected: 1.0
     met: null
-    metric: FCF de doce meses dividido por EBITDA de doce meses
-    prediction: En los doce meses terminados el 2028-03-31, el flujo de caja libre,
-      definido como flujo de caja neto de actividades operativas menos adquisiciones
-      de inmovilizado e intangibles, será positivo y equivaldrá al menos al 10% del
-      EBITDA del mismo período.
-    unit: '% mínimo, con FCF positivo'
-  priority: critical
+    metric: Cambio del margen EBITDA ajustado respecto a la línea base de los doce
+      meses terminados el 2026-09-30
+    prediction: Para los doce meses terminados el 2028-12-31, el margen EBITDA ajustado
+      será al menos 1 punto porcentual superior al margen EBITDA ajustado de los doce
+      meses terminados el 2026-09-30, calculado con una definición constante y cifras
+      comparables.
+    unit: punto porcentual
+  priority: important
   probability: 0.5
-  rationale: La tesis de inversión requiere que el crecimiento de la red y de la base
-    de clientes termine convirtiéndose en caja. El FCF negativo y el aumento reportado
-    de deuda son señales que deben reconciliarse con estados financieros primarios;
-    no se dispone aquí de cifras ni períodos verificables para establecer una base.
-  review_trigger: Dejar de creerla si los estados financieros correspondientes a los
-    doce meses terminados el 2028-03-31, una vez publicados, muestran FCF inferior
-    al umbral definido; confirmar la decisión como máximo el 2028-05-31.
+  rationale: Una mayor escala, mejoras operativas o una combinación de ingresos y
+    costos más favorable podrían elevar el margen EBITDA. El material disponible no
+    aporta retornos sobre capital, trayectoria de márgenes ni un plan de inversión
+    cuantificado, por lo que la hipótesis exige comprobar el resultado en los estados
+    financieros y no presupone que la reinversión sea rentable.
+  review_trigger: Dejar de creerla si los resultados publicados para los doce meses
+    terminados el 2028-12-31 muestran una mejora inferior a 1 punto porcentual, o
+    antes si SABESP comunica que abandona o pospone las medidas operativas que sustentan
+    la mejora.
   secondary_hypotheses:
   - H1-OPP-MB-SBS
-  statement: La inversión en infraestructura empezará a traducirse en generación de
-    caja operativa suficiente para cubrir una parte material del capex, sin deterioro
-    desproporcionado de la deuda.
+  statement: SABESP mejorará su rentabilidad operativa, reflejando que el crecimiento
+    y la eficiencia de sus servicios se traducen en mayor margen.
   status: ACTIVE
   ticker: SBS
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de SBS en dólares estadounidenses no supera la
-      del Ibovespa en al menos 10 puntos porcentuales al 2028-11-20.
+  - condition: El rendimiento total de SBS menos el rendimiento total del S&P 500
+      es inferior a 8 puntos porcentuales al 2027-12-02.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La acción supera al índice únicamente por diferencias en el tratamiento
-      de dividendos, moneda o eventos corporativos que no puedan conciliarse con datos
-      públicos comparables.
+  - condition: SBS queda por debajo del S&P 500 en rendimiento total durante el intervalo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La rentabilidad relativa es negativa al cierre del período.
+  - condition: No se dispone de precios y dividendos ajustados verificables para comparar
+      ambos activos en la misma moneda y período.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de SBS en dólares estadounidenses no supera la del Ibovespa
-    en al menos 10 puntos porcentuales al 2028-11-20.
-  - La acción supera al índice únicamente por diferencias en el tratamiento de dividendos,
-    moneda o eventos corporativos que no puedan conciliarse con datos públicos comparables.
-  - La rentabilidad relativa es negativa al cierre del período.
-  horizon: largo
+  - El rendimiento total de SBS menos el rendimiento total del S&P 500 es inferior
+    a 8 puntos porcentuales al 2027-12-02.
+  - SBS queda por debajo del S&P 500 en rendimiento total durante el intervalo.
+  - No se dispone de precios y dividendos ajustados verificables para comparar ambos
+    activos en la misma moneda y período.
+  horizon: corto
   id: H3-OPP-MB-SBS
   opportunity_id: OPP-MB-SBS
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-11-20'
-    expected: 10.0
+    deadline: '2027-12-02'
+    expected: 8.0
     met: null
-    metric: Rentabilidad total de SBS menos rentabilidad total del Ibovespa
-    prediction: Entre el cierre del 2026-11-20 y el cierre del 2028-11-20, la rentabilidad
-      total de SBS, incluidos dividendos y ajustada por eventos corporativos, superará
-      en al menos 10 puntos porcentuales la rentabilidad total del Ibovespa, medidas
-      ambas en dólares estadounidenses.
-    unit: puntos porcentuales acumulados en dólares estadounidenses
-  priority: important
+    metric: Rendimiento total de SBS menos rendimiento total del S&P 500
+    prediction: Entre el cierre de mercado del 2026-12-02 y el del 2027-12-02, el
+      rendimiento total de SBS, incluidos dividendos y medido en dólares estadounidenses,
+      superará en al menos 8 puntos porcentuales al rendimiento total del S&P 500
+      en dólares durante el mismo intervalo.
+    unit: puntos porcentuales
+  priority: informational
   probability: 0.5
-  rationale: Una mejora verificable en conexiones y caja podría reducir la incertidumbre
-    sobre la rentabilidad de la inversión y favorecer una reevaluación de la acción.
-    No se proporcionan precio, múltiplos, consenso ni datos de valoración, por lo
-    que esta hipótesis no presupone que la acción esté actualmente infravalorada.
-  review_trigger: Dejar de creerla si al 2028-11-20 la rentabilidad total relativa
-    acumulada es inferior a 10 puntos porcentuales; revisar antes si se publican resultados
-    que falsen H1 o H2 y no muestran una fuente alternativa y verificable de creación
-    de valor.
+  rationale: La expansión del servicio y una posible mejora de márgenes podrían favorecer
+    la percepción de crecimiento y rentabilidad. No hay evidencia en el paquete sobre
+    la valoración actual, expectativas incorporadas en el precio ni rendimiento requerido;
+    por ello, la tesis de mercado es condicional y se contrasta mediante rendimiento
+    relativo, sin afirmar que la acción esté actualmente infravalorada.
+  review_trigger: Dejar de creerla al cierre del 2027-12-02 si el rendimiento total
+    relativo de SBS es inferior a 8 puntos porcentuales; antes, si SABESP anuncia
+    una revisión material a la baja de sus objetivos de negocio o una alteración de
+    capital que invalide la tesis de mejora de expectativas.
   secondary_hypotheses:
   - H1-OPP-MB-SBS
   - H2-OPP-MB-SBS
-  statement: Si SABESP demuestra crecimiento operativo y mejora de conversión de caja,
-    la acción ofrecerá una rentabilidad superior a la del mercado brasileño en el
-    horizonte de dos años.
+  statement: La rentabilidad total de la acción de SABESP superará a la del S&P 500
+    durante los doce meses posteriores a la fecha de corte, lo que sería consistente
+    con una mejora de expectativas del mercado sobre la empresa.
   status: ACTIVE
   ticker: SBS
   version: 1

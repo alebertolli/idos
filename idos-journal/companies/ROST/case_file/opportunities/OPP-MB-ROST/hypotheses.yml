@@ -1,149 +1,6 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Las ventas comparables del ejercicio fiscal terminado en enero de 2028
-      son inferiores al 2%.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La empresa comunica ventas comparables negativas durante dos trimestres
-      consecutivos antes del cierre del ejercicio.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - Las ventas comparables del ejercicio fiscal terminado en enero de 2028 son inferiores
-    al 2%.
-  - La empresa comunica ventas comparables negativas durante dos trimestres consecutivos
-    antes del cierre del ejercicio.
-  horizon: medio
-  id: H1-OPP-MB-ROST
-  opportunity_id: OPP-MB-ROST
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-03-31'
-    expected: 2.0
-    met: null
-    metric: Crecimiento de ventas comparables del ejercicio fiscal terminado en enero
-      de 2028
-    prediction: En el ejercicio fiscal que termine en enero de 2028, las ventas comparables
-      crecerán al menos un 2% frente al ejercicio anterior.
-    unit: porcentaje interanual mínimo
-  priority: critical
-  probability: 0.5
-  rationale: La oferta de ropa y artículos para el hogar a precios reducidos puede
-    captar demanda de consumidores sensibles al precio. El crecimiento histórico de
-    ingresos mencionado en el contexto respalda investigar esta posibilidad, pero
-    no demuestra que la tendencia vaya a continuar.
-  review_trigger: Dejar de creerla si Ross reporta dos trimestres consecutivos de
-    ventas comparables negativas antes del 2028-03-31, o si el resultado anual queda
-    por debajo del 2%.
-  secondary_hypotheses: []
-  statement: Ross sostendrá crecimiento de ventas comparables positivo durante el
-    próximo ejercicio fiscal completo, señal de que la propuesta de valor off-price
-    sigue atrayendo clientes.
-  status: ACTIVE
-  ticker: ROST
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El margen bruto del ejercicio terminado en enero de 2028 cae más de
-      0,5 puntos porcentuales interanuales.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Ross atribuye una caída material del margen a menor disponibilidad
-      de mercancía atractiva, exceso de rebajas o presión persistente sobre los costes.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El margen bruto del ejercicio terminado en enero de 2028 cae más de 0,5 puntos
-    porcentuales interanuales.
-  - Ross atribuye una caída material del margen a menor disponibilidad de mercancía
-    atractiva, exceso de rebajas o presión persistente sobre los costes.
-  horizon: medio
-  id: H2-OPP-MB-ROST
-  opportunity_id: OPP-MB-ROST
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-03-31'
-    expected: -0.5
-    met: null
-    metric: Variación interanual del margen bruto
-    prediction: El margen bruto del ejercicio fiscal terminado en enero de 2028 no
-      caerá más de 0,5 puntos porcentuales frente al margen bruto del ejercicio fiscal
-      terminado en enero de 2027.
-    unit: puntos porcentuales; límite inferior
-  priority: important
-  probability: 0.5
-  rationale: El formato off-price puede beneficiarse de oportunidades de compra de
-    inventario a precios convenientes, pero su margen depende de la calidad y disponibilidad
-    de la mercancía, así como de la capacidad de venderla sin descuentos excesivos.
-    El crecimiento histórico del margen bruto indicado en el contexto motiva comprobar
-    su persistencia, no asumirla.
-  review_trigger: Dejar de creerla si un informe anual o una revisión de resultados
-    confirma una caída interanual superior a 0,5 puntos porcentuales para el ejercicio
-    terminado en enero de 2028.
-  secondary_hypotheses:
-  - H1-OPP-MB-ROST
-  statement: Ross conservará una rentabilidad bruta estable, pese a posibles cambios
-    en la demanda y en la disponibilidad de mercancía atractiva.
-  status: ACTIVE
-  ticker: ROST
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El número total de tiendas en la fecha objetivo ha aumentado menos
-      del 5% respecto de la cifra disponible al corte.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La empresa anuncia una pausa de aperturas o cierres netos que impiden
-      alcanzar ese crecimiento.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El número total de tiendas en la fecha objetivo ha aumentado menos del 5% respecto
-    de la cifra disponible al corte.
-  - La empresa anuncia una pausa de aperturas o cierres netos que impiden alcanzar
-    ese crecimiento.
-  horizon: largo
-  id: H3-OPP-MB-ROST
-  opportunity_id: OPP-MB-ROST
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-11-20'
-    expected: 5.0
-    met: null
-    metric: Crecimiento del número total de tiendas
-    prediction: Al 2028-11-20, el número total de tiendas Ross Dress for Less y dd’s
-      DISCOUNTS será al menos un 5% superior al número reportado al 2026-11-20.
-    unit: porcentaje acumulado mínimo
-  priority: important
-  probability: 0.5
-  rationale: La expansión de tiendas puede sostener el crecimiento de ingresos y extender
-    la presencia del modelo, siempre que existan ubicaciones viables y que la economía
-    de las nuevas tiendas justifique el capital invertido. El contexto identifica
-    la reinversión como una cuestión pendiente, por lo que esta hipótesis prueba expansión,
-    no su rentabilidad incremental.
-  review_trigger: Dejar de creerla si la cifra de tiendas comunicada en un informe
-    trimestral posterior al 2028-05-20 deja el crecimiento acumulado por debajo de
-    la trayectoria necesaria para alcanzar el 5% al 2028-11-20, o si Ross cancela
-    su plan de expansión.
-  secondary_hypotheses:
-  - H1-OPP-MB-ROST
-  statement: Ross continuará ampliando su base de tiendas en Estados Unidos sin detener
-    la reinversión en el formato durante los próximos dos años.
-  status: ACTIVE
-  ticker: ROST
-  version: 1
-- confidence: 0.0
-  falsification:
   - condition: La rentabilidad total de ROST es igual o inferior a la del S&P 500
       en el periodo.
     metric: ''
@@ -186,6 +43,148 @@ hypotheses:
   statement: La acción de ROST generará una rentabilidad total superior a la del S&P
     500 durante los 12 meses posteriores al corte, si los inversores reconocen la
     resiliencia operativa del formato.
+  status: ACTIVE
+  ticker: ROST
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: Las ventas comparables del ejercicio fiscal 2028 son iguales o inferiores
+      a las del ejercicio fiscal anterior.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La compañía deja de divulgar ventas comparables y no proporciona una
+      métrica equivalente que permita evaluar el crecimiento de tiendas existentes.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - Las ventas comparables del ejercicio fiscal 2028 son iguales o inferiores a las
+    del ejercicio fiscal anterior.
+  - La compañía deja de divulgar ventas comparables y no proporciona una métrica equivalente
+    que permita evaluar el crecimiento de tiendas existentes.
+  horizon: medio
+  id: H1-OPP-MB-ROST
+  opportunity_id: OPP-MB-ROST
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-04-30'
+    expected: 2.0
+    met: null
+    metric: Crecimiento de ventas comparables del ejercicio fiscal 2028
+    prediction: En el ejercicio fiscal que termine en 2028, las ventas comparables
+      aumentarán al menos un 2% frente al ejercicio fiscal anterior.
+    unit: porcentaje interanual mínimo
+  priority: important
+  probability: 0.5
+  rationale: El contexto informa expansión de ingresos, compatible con una demanda
+    creciente, pero no aporta datos de ventas comparables ni de tiendas. Por ello,
+    la hipótesis se plantea como una prueba prospectiva de si el crecimiento alcanza
+    también a las tiendas existentes, y no solo a la expansión de la red.
+  review_trigger: Dejar de creerla si un informe trimestral publicado antes del 2028-04-30
+    muestra ventas comparables negativas durante dos trimestres consecutivos, o si
+    el resultado anual del ejercicio fiscal 2028 es igual o inferior a cero.
+  secondary_hypotheses: []
+  statement: Ross Stores mantendrá crecimiento de ventas comparables positivo durante
+    el próximo ejercicio fiscal completo, apoyado por la demanda de productos de descuento.
+  status: ACTIVE
+  ticker: ROST
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El margen de FCF del ejercicio fiscal 2027 es inferior al 4%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El FCF anual del ejercicio fiscal 2027 es igual o inferior al del ejercicio
+      fiscal anterior.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El margen de FCF del ejercicio fiscal 2027 es inferior al 4%.
+  - El FCF anual del ejercicio fiscal 2027 es igual o inferior al del ejercicio fiscal
+    anterior.
+  horizon: medio
+  id: H2-OPP-MB-ROST
+  opportunity_id: OPP-MB-ROST
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-04-30'
+    expected: 4.0
+    met: null
+    metric: Margen de FCF anual
+    prediction: El margen de FCF —FCF dividido por ingresos— será de al menos 4% en
+      el ejercicio fiscal 2027, calculado con las cifras anuales reportadas por la
+      compañía.
+    unit: porcentaje mínimo de los ingresos
+  priority: critical
+  probability: 0.5
+  rationale: El contexto señala expansión de ingresos y FCF, pero no incluye cifras
+    de inversión, conversión de caja ni ROIC. La hipótesis evalúa si el crecimiento
+    observado se sostiene en generación de caja proporcional y no depende de una mejora
+    temporal o de factores no recurrentes.
+  review_trigger: Dejar de creerla cuando se publiquen los resultados anuales del
+    ejercicio fiscal 2027 si el margen de FCF es inferior al 4%, o antes si la compañía
+    revisa sus cifras y el FCF acumulado de los últimos doce meses cae por debajo
+    del nivel del ejercicio fiscal anterior.
+  secondary_hypotheses:
+  - H1-OPP-MB-ROST
+  statement: La expansión de ingresos y del flujo de caja libre (FCF) se traducirá
+    en una generación de FCF que represente al menos el 4% de los ingresos en el ejercicio
+    fiscal 2027.
+  status: ACTIVE
+  ticker: ROST
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La rentabilidad total de ROST menos la del S&P 500 es inferior a 5
+      puntos porcentuales al 2027-12-02.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La comparación no puede realizarse con precios ajustados por dividendos
+      y desdoblamientos de acciones de forma consistente.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La rentabilidad total de ROST menos la del S&P 500 es inferior a 5 puntos porcentuales
+    al 2027-12-02.
+  - La comparación no puede realizarse con precios ajustados por dividendos y desdoblamientos
+    de acciones de forma consistente.
+  horizon: medio
+  id: H3-OPP-MB-ROST
+  opportunity_id: OPP-MB-ROST
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-02'
+    expected: 5.0
+    met: null
+    metric: Rentabilidad total relativa de ROST frente al S&P 500
+    prediction: Entre el 2026-12-02 y el 2027-12-02, la rentabilidad total de ROST,
+      incluidos dividendos, superará en al menos 5 puntos porcentuales la rentabilidad
+      total del S&P 500.
+    unit: puntos porcentuales de exceso mínimo
+  priority: informational
+  probability: 0.5
+  rationale: La expansión de ingresos y FCF y un margen bruto TTM superior al de los
+    ejercicios anuales mencionados pueden respaldar las expectativas del mercado,
+    pero no bastan para establecer valor intrínseco ni infravaloración. La hipótesis
+    convierte esa posibilidad en una comparación de rendimiento observable, sin atribuir
+    un precio objetivo ni supuestos de valoración no disponibles.
+  review_trigger: Dejar de creerla al 2027-12-02 si la rentabilidad total relativa
+    a ROST es inferior a 5 puntos porcentuales; no interpretar un rendimiento absoluto
+    positivo como confirmación si el S&P 500 obtiene un resultado igual o superior.
+  secondary_hypotheses:
+  - H1-OPP-MB-ROST
+  - H2-OPP-MB-ROST
+  statement: ROST superará al S&P 500 en rentabilidad total durante los doce meses
+    posteriores a la fecha de corte, aunque el contexto disponible no permite afirmar
+    que la acción esté infravalorada.
   status: ACTIVE
   ticker: ROST
   version: 1

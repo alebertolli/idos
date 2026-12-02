@@ -1,0 +1,35 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación requerida; exposición cíclica a cobre'
+- 'Market error: No se valida un error de valoración: los objetivos de analistas son
+  referencias observadas y no una valoración intrínseca.'
+- 'Thesis: SCCO explora, extrae, procesa, funde y refina cobre y otros minerales;
+  la tesis depende de que la mejora financiera observada se sostenga y de la ejecución
+  operativa, pero el paquete no aporta producc'
+generated_at: '2026-12-02T12:25:51.949567-03:00'
+id: ass-4195b459
+recommendation: REVIEW
+risks:
+- evidencia: El modelo de negocio descrito comprende minería y procesamiento de cobre
+    y otros minerales; falta evidencia para cuantificar la sensibilidad.
+  fuente: Resumen financiero de contexto; modelo de negocio, sin período informado.
+  riesgo: 'Exposición cíclica: el paquete no incluye precios del cobre ni sensibilidad
+    de resultados a commodities.'
+- evidencia: Sólo consta shares_outstanding para el período TTM terminado 2026-09-30.
+  fuente: Stock Analysis, estadísticas financieras, período terminado 2026-09-30.
+  riesgo: No se puede validar dilución ni tendencia de acciones con una observación
+    aislada de acciones en circulación.
+- evidencia: Los campos de geografía detallada, productos y ventaja competitiva están
+    vacíos o incompletos.
+  fuente: Resumen financiero de contexto; análisis al 2026-12-02.
+  riesgo: El paquete no detalla permisos, riesgos de ejecución, costos por unidad,
+    reservas ni concentración de activos.
+- evidencia: No hay observaciones reconciliadas ni conflictos reportados, pero tampoco
+    evidencia primaria en el paquete.
+  fuente: Stock Analysis, financials y estadísticas, período terminado 2026-09-30.
+  riesgo: Las métricas financieras proceden de una fuente agregadora y el paquete
+    no incluye estados auditados ni reconciliación.
+score: 71.04
+status: COMPLETED
+version: '3.0'

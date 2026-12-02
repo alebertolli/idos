@@ -1,0 +1,38 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación requerida; negocio industrial establecido con evidencia
+  financiera positiva, pero faltan datos para validar varios ratios y el potencial
+  de mercado.'
+- 'Market error: No se valida un error de valoración: el consenso observado supera
+  la cotización en su media, pero no hay método ni inputs suficientes para estimar
+  valor intrínseco.'
+- 'Thesis: Snap-on fabrica y comercializa herramientas, equipos, diagnósticos y soluciones
+  de información y sistemas para usuarios profesionales, con cuatro segmentos descritos
+  en el resumen financiero. La evide'
+generated_at: '2026-12-02T12:31:44.186474-03:00'
+id: ass-3aa19afd
+recommendation: REVIEW
+risks:
+- fuentes:
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/sna/financials/
+  riesgo: No se puede calcular el crecimiento de ingresos a tres años con las filas
+    fechadas disponibles; la historia de ingresos presenta observaciones TTM y FY
+    2025 duplicadas y no incluye FY 2023.
+- fuentes:
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/sna/financials/
+  riesgo: El crecimiento del FCF reportado varía entre períodos; se observa -11.31%
+    en FY 2025 y 4.58% en TTM al 2026-10-03.
+- fuentes:
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/SNA/statistics/
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/sna/financials/
+  riesgo: El paquete no aporta historial comparable de acciones diluidas ni datos
+    suficientes para validar deuda neta/EBITDA; por ello no permite concluir sobre
+    dilución o apalancamiento frente a los umbrales.
+score: 58
+status: COMPLETED
+version: '3.0'
