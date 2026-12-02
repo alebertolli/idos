@@ -1,147 +1,135 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Crecimiento de ingresos a tipos de cambio constantes inferior a 5%
-      en el ejercicio fiscal 2027.
+  - condition: Los ingresos de los doce meses terminados el 2027-09-30 crecen menos
+      de un 5% frente al período comparable.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Margen bruto inferior a 80% en el ejercicio fiscal 2027.
+  - condition: La compañía informa una contracción interanual de ingresos para el
+      período comparable.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Crecimiento de ingresos a tipos de cambio constantes inferior a 5% en el ejercicio
-    fiscal 2027.
-  - Margen bruto inferior a 80% en el ejercicio fiscal 2027.
+  - Los ingresos de los doce meses terminados el 2027-09-30 crecen menos de un 5%
+    frente al período comparable.
+  - La compañía informa una contracción interanual de ingresos para el período comparable.
   horizon: medio
   id: H1-OPP-MULTIBAGGERS-AZN-0001
   opportunity_id: OPP-MULTIBAGGERS-AZN-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
+    deadline: '2027-09-30'
     expected: 5.0
     met: null
-    metric: Crecimiento anual de ingresos a tipos de cambio constantes
-    prediction: En los resultados del ejercicio fiscal 2027, los ingresos crecerán
-      al menos 5% a tipos de cambio constantes frente al ejercicio fiscal 2026 y el
-      margen bruto será igual o superior a 80%.
-    unit: porcentaje mínimo
-  priority: critical
+    metric: crecimiento interanual de ingresos en los últimos doce meses
+    prediction: Los ingresos de los doce meses terminados el 2027-09-30 serán al menos
+      un 5% mayores que los de los doce meses terminados el 2026-09-30, usando una
+      base de reporte comparable.
+    unit: '%'
+  priority: important
   probability: 0.5
-  rationale: La evidencia disponible indica crecimiento de ingresos y margen bruto
-    elevado. Si el crecimiento continúa sin deterioro sustancial de la mezcla de productos
-    o de precios, los ingresos deberían aumentar mientras el margen bruto se conserva.
-    El contexto no aporta datos suficientes sobre pipeline, penetración o mercados
-    direccionables, por lo que esta hipótesis se limita a resultados financieros observables.
-  review_trigger: Dejar de creerla si un informe trimestral o semestral publicado
-    antes del 2028-03-31 muestra una caída interanual de ingresos a tipos de cambio
-    constantes y una reducción del margen bruto de al menos 2 puntos porcentuales,
-    o si los resultados anuales incumplen cualquiera de los dos umbrales.
+  rationale: Los ingresos crecieron entre FY 2023 y el TTM finalizado el 2026-09-30.
+    Esa tendencia respalda una hipótesis de continuidad a corto plazo, pero no demuestra
+    por sí sola la durabilidad del crecimiento ni una ventaja competitiva.
+  review_trigger: Dejar de creerla si un informe financiero publicado antes o en 2027-09-30
+    muestra que los ingresos acumulados de los últimos doce meses crecieron menos
+    de un 5% frente a la base comparable.
   secondary_hypotheses: []
-  statement: AstraZeneca mantendrá crecimiento operativo de ingresos y un margen bruto
-    elevado durante el ejercicio fiscal 2027.
+  statement: AstraZeneca mantendrá el crecimiento de ingresos durante los próximos
+    doce meses, aunque la evidencia disponible no permite determinar qué productos
+    o mercados lo impulsarán.
   status: ACTIVE
   ticker: AZN
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El FCF del ejercicio fiscal 2027 es igual o inferior al del ejercicio
-      fiscal 2026.
+  - condition: El FCF TTM al 2027-09-30 aumenta menos de un 10% frente al FCF TTM
+      al 2026-09-30.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El FCF aumenta menos de 5% frente al ejercicio fiscal 2026.
+  - condition: El FCF TTM al 2027-09-30 es igual o inferior al nivel del 2026-09-30.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El FCF del ejercicio fiscal 2027 es igual o inferior al del ejercicio fiscal 2026.
-  - El FCF aumenta menos de 5% frente al ejercicio fiscal 2026.
+  - El FCF TTM al 2027-09-30 aumenta menos de un 10% frente al FCF TTM al 2026-09-30.
+  - El FCF TTM al 2027-09-30 es igual o inferior al nivel del 2026-09-30.
   horizon: medio
   id: H2-OPP-MULTIBAGGERS-AZN-0001
   opportunity_id: OPP-MULTIBAGGERS-AZN-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 5.0
+    deadline: '2027-09-30'
+    expected: 10.0
     met: null
-    metric: Crecimiento del FCF anual frente al ejercicio fiscal 2026
-    prediction: El FCF del ejercicio fiscal 2027, definido como flujo de efectivo
-      de actividades operativas menos adquisiciones de propiedad, planta y equipo,
-      será al menos 5% superior al del ejercicio fiscal 2026.
-    unit: porcentaje mínimo
+    metric: variación del FCF TTM frente al 2026-09-30
+    prediction: El FCF de los doce meses terminados el 2027-09-30 será al menos un
+      10% superior al FCF de los doce meses terminados el 2026-09-30, medido con una
+      definición comparable.
+    unit: '%'
   priority: critical
   probability: 0.5
-  rationale: El contexto señala que el FCF TTM está por debajo del FCF del ejercicio
-    fiscal 2025, pese al crecimiento de ingresos y al margen bruto elevado. Si el
-    crecimiento de ventas se mantiene y no se produce un aumento desproporcionado
-    de inversión, capital de trabajo u otros usos de caja, el FCF debería crecer.
-    La evidencia disponible no permite identificar cuál de esos factores explica la
-    brecha actual, por lo que la hipótesis debe comprobarse directamente con los estados
-    de flujo de efectivo.
-  review_trigger: Dejar de creerla si los resultados anuales del ejercicio fiscal
-    2027 muestran un FCF inferior al del ejercicio fiscal 2026, o si una actualización
-    de resultados antes de esa fecha reduce la expectativa de FCF anual por debajo
-    del nivel de 2026.
+  rationale: El FCF TTM reportado disminuyó un 19,34% frente al período comparativo,
+    pese al crecimiento de ingresos y beneficio neto desde FY 2023. Una recuperación
+    parcial es verificable, pero la información disponible no identifica si la caída
+    fue temporal ni su causa.
+  review_trigger: Dejar de creerla cuando se publique información suficiente para
+    calcular el FCF TTM terminado el 2027-09-30 si el aumento frente a la base comparable
+    es inferior al 10%.
   secondary_hypotheses:
   - H1-OPP-MULTIBAGGERS-AZN-0001
-  statement: La generación de flujo de caja libre de AstraZeneca se recuperará en
-    el ejercicio fiscal 2027 y crecerá frente al ejercicio fiscal 2026.
+  statement: El flujo de caja libre TTM de AstraZeneca se recuperará parcialmente
+    respecto de su nivel del 2026-09-30.
   status: ACTIVE
   ticker: AZN
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total de AstraZeneca es igual o inferior al del índice
-      de referencia durante el periodo.
+  - condition: La rentabilidad total de AZN supera a la del FTSE All-World por menos
+      de 5 puntos porcentuales en el período definido.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La ventaja de rendimiento total de AstraZeneca frente al índice es
-      inferior a 5 puntos porcentuales.
+  - condition: La rentabilidad total de AZN es igual o inferior a la del FTSE All-World.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total de AstraZeneca es igual o inferior al del índice de referencia
-    durante el periodo.
-  - La ventaja de rendimiento total de AstraZeneca frente al índice es inferior a
-    5 puntos porcentuales.
+  - La rentabilidad total de AZN supera a la del FTSE All-World por menos de 5 puntos
+    porcentuales en el período definido.
+  - La rentabilidad total de AZN es igual o inferior a la del FTSE All-World.
   horizon: medio
   id: H3-OPP-MULTIBAGGERS-AZN-0001
   opportunity_id: OPP-MULTIBAGGERS-AZN-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-21'
+    deadline: '2027-12-02'
     expected: 5.0
     met: null
-    metric: Rendimiento total relativo frente al FTSE All-World Health Care
-    prediction: Entre el 2026-11-21 y el 2027-11-21, el rendimiento total de la acción
-      ordinaria de AstraZeneca, incluidos dividendos y medido en libras esterlinas,
-      superará en al menos 5 puntos porcentuales al del índice FTSE All-World Health
-      Care en libras esterlinas.
-    unit: puntos porcentuales de exceso de rendimiento
-  priority: important
+    metric: rentabilidad total relativa frente al FTSE All-World
+    prediction: Entre el 2026-12-02 y el 2027-12-02, la rentabilidad total de AZN,
+      incluidos dividendos reinvertidos, superará en al menos 5 puntos porcentuales
+      la del FTSE All-World en la misma moneda.
+    unit: puntos porcentuales
+  priority: informational
   probability: 0.5
-  rationale: El crecimiento de ingresos y la conservación del margen bruto podrían
-    reducir la preocupación del mercado sobre la caída del FCF TTM si además se traducen
-    en una recuperación verificable de caja. No hay evidencia en el paquete sobre
-    valoración actual, expectativas del mercado o catalizadores clínicos; por ello,
-    esta hipótesis no presupone una expansión del múltiplo y se evalúa mediante rendimiento
-    relativo observable.
-  review_trigger: Dejar de creerla si, en cualquier fecha de cierre mensual entre
-    el 2027-05-21 y el 2027-11-21, AstraZeneca acumula un rendimiento total inferior
-    al del índice en al menos 10 puntos porcentuales y no existe una recuperación
-    hasta la fecha objetivo.
+  rationale: El crecimiento de ingresos y beneficio neto desde FY 2023 y un margen
+    bruto TTM del 81,78% pueden respaldar el interés del mercado, pero la caída del
+    FCF y la falta de datos sobre valoración impiden afirmar que la acción esté barata
+    o que vaya a superar al mercado. Esta hipótesis contrasta directamente esa posibilidad.
+  review_trigger: Dejar de creerla el 2027-12-02 si la rentabilidad total acumulada
+    de AZN no supera en al menos 5 puntos porcentuales la del FTSE All-World.
   secondary_hypotheses:
   - H1-OPP-MULTIBAGGERS-AZN-0001
   - H2-OPP-MULTIBAGGERS-AZN-0001
-  statement: La acción ordinaria de AstraZeneca tendrá un rendimiento total superior
-    al del sector sanitario global durante los 12 meses siguientes al corte de investigación.
+  statement: La acción de AstraZeneca ofrecerá una rentabilidad total superior a la
+    del mercado global durante los próximos doce meses.
   status: ACTIVE
   ticker: AZN
   version: 1

@@ -1,146 +1,154 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: La producción atribuible de oro de 2027 resulta inferior al 95% del
-      punto medio de la guía anual publicada por Barrick.
+  - condition: La producción atribuible de oro de 2027 resulta inferior al 90% de
+      la de 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía retira la guía de producción de oro de 2027 y no ofrece
-      una cifra sustituta cuantificable antes de publicar los resultados anuales.
+  - condition: La empresa informa que una interrupción operativa, una menor ley del
+      mineral o un retraso de proyectos redujo materialmente la producción anual.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La producción atribuible de oro de 2027 resulta inferior al 95% del punto medio
-    de la guía anual publicada por Barrick.
-  - La compañía retira la guía de producción de oro de 2027 y no ofrece una cifra
-    sustituta cuantificable antes de publicar los resultados anuales.
+  - La producción atribuible de oro de 2027 resulta inferior al 90% de la de 2026.
+  - La empresa informa que una interrupción operativa, una menor ley del mineral o
+    un retraso de proyectos redujo materialmente la producción anual.
   horizon: medio
   id: H1-OPP-20261023-022
   opportunity_id: OPP-20261023-022
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 0.95
+    deadline: '2028-02-29'
+    expected: 90.0
     met: null
-    metric: Producción atribuible de oro de 2027 como proporción del punto medio de
-      la guía anual
-    prediction: En los resultados anuales de 2027, la producción atribuible de oro
-      reportada será igual o superior al 95% del punto medio de la guía de producción
-      de oro para 2027 publicada por la compañía.
-    unit: proporción mínima
-  priority: critical
+    metric: Producción atribuible de oro de 2027 como porcentaje de la producción
+      atribuible de oro de 2026
+    prediction: La producción atribuible de oro informada para el año calendario 2027
+      será al menos el 90% de la producción atribuible de oro informada para 2026.
+    unit: '%'
+  priority: important
   probability: 0.5
-  rationale: La producción depende de la continuidad operativa y de la ejecución en
-    las minas. Cumplir casi toda la guía sería evidencia de que los riesgos de ejecución
-    y sostenimiento no están deteriorando materialmente el negocio; la información
-    disponible al corte no permite confirmar de antemano el nivel de producción ni
-    la guía aplicable.
-  review_trigger: Dejar de creerla si Barrick reduce o retira la guía de producción
-    de 2027 por problemas operativos materiales, o si los resultados anuales publicados
-    antes del 2028-03-31 muestran una producción inferior al umbral del 95%.
+  rationale: La tesis depende de que los volúmenes acompañen los precios de los metales
+    y de que la ejecución operativa sostenga la generación de caja. No se proporcionan
+    datos de producción ni guía, por lo que esta hipótesis se plantea como una prueba
+    de continuidad, no como una afirmación sobre el nivel absoluto de producción.
+  review_trigger: Dejar de creerla si un informe de resultados de 2027 proyecta que
+    la producción anual de oro será inferior al 90% del resultado de 2026, o cuando
+    se publiquen los resultados anuales de 2027 si se confirma ese umbral.
   secondary_hypotheses: []
-  statement: Durante 2027, Barrick alcanzará al menos el 95% del punto medio de la
-    guía anual de producción atribuible de oro que publique para ese ejercicio.
+  statement: Barrick mantendrá en 2027 una producción atribuible de oro cercana a
+    la de 2026, lo que indicaría continuidad operativa pese a la exposición cíclica
+    del negocio.
   status: ACTIVE
   ticker: B
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El flujo de caja libre acumulado reportado para 2027 es cero o negativo.
+  - condition: El FCF es negativo en dos o más de los cuatro trimestres del período
+      definido.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Barrick deja de divulgar el flujo de caja libre y no proporciona una
-      conciliación suficiente para calcularlo a partir de sus estados financieros.
+  - condition: La deuda neta al 2027-09-30 supera en más de un 20% la deuda neta al
+      2026-09-30.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La empresa atribuye el deterioro de caja a factores recurrentes, como
+      costos persistentemente superiores o menor producción, y no únicamente a partidas
+      puntuales identificables.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El flujo de caja libre acumulado reportado para 2027 es cero o negativo.
-  - Barrick deja de divulgar el flujo de caja libre y no proporciona una conciliación
-    suficiente para calcularlo a partir de sus estados financieros.
+  - El FCF es negativo en dos o más de los cuatro trimestres del período definido.
+  - La deuda neta al 2027-09-30 supera en más de un 20% la deuda neta al 2026-09-30.
+  - La empresa atribuye el deterioro de caja a factores recurrentes, como costos persistentemente
+    superiores o menor producción, y no únicamente a partidas puntuales identificables.
   horizon: medio
   id: H2-OPP-20261023-022
   opportunity_id: OPP-20261023-022
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 0.0
+    deadline: '2027-11-15'
+    expected: 3.0
     met: null
-    metric: Flujo de caja libre acumulado en 2027
-    prediction: El flujo de caja libre acumulado de los cuatro trimestres de 2027,
-      medido según la definición que Barrick reporte para ese ejercicio, será superior
-      a cero.
-    unit: USD, estrictamente mayor que cero
+    metric: Trimestres con FCF positivo entre los cuatro evaluados
+    prediction: En al menos tres de los cuatro trimestres terminados entre el 2026-12-31
+      y el 2027-09-30, Barrick reportará FCF positivo; además, la deuda neta al 2027-09-30
+      no superará en más de un 20% la deuda neta al 2026-09-30.
+    unit: trimestres
   priority: critical
   probability: 0.5
-  rationale: La tesis considera que la generación de caja es un soporte central del
-    caso de inversión. Si la compañía convierte la actividad minera en flujo de caja
-    libre positivo durante el ejercicio, pese a la exposición cíclica a los metales
-    y a los costos operativos y de inversión, habrá evidencia financiera favorable.
-    El dato disponible al corte no basta para proyectar su magnitud.
-  review_trigger: Dejar de creerla si un resultado trimestral de 2027 muestra que
-    el flujo de caja libre acumulado del año es negativo y la compañía no lo revierte
-    en los trimestres posteriores, o si los resultados anuales confirman un valor
-    igual o inferior a cero.
+  rationale: La tesis reconoce que el FCF TTM reportado podría no ser sostenible y
+    que la evidencia disponible no permite evaluar su recurrencia. La prueba relevante
+    es observar si el flujo de caja libre continúa siendo positivo en resultados sucesivos
+    y si esa generación evita un aumento pronunciado de la deuda neta.
+  review_trigger: Dejar de creerla si dos informes trimestrales consecutivos muestran
+    FCF negativo, si se supera el umbral de deuda neta o, como máximo, al publicarse
+    los resultados del trimestre terminado el 2027-09-30.
   secondary_hypotheses:
   - H1-OPP-20261023-022
-  statement: Barrick mantendrá flujo de caja libre reportado positivo en el conjunto
-    del ejercicio 2027.
+  statement: Barrick conservará generación de caja libre positiva durante la mayor
+    parte de los próximos cuatro trimestres, sin un deterioro marcado del apalancamiento.
   status: ACTIVE
   ticker: B
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de Barrick menos la rentabilidad del oro en USD
-      es inferior a 10 puntos porcentuales en el intervalo definido.
+  - condition: El precio de cierre del 2027-12-31 es inferior al 90% del precio objetivo
+      medio de consenso archivado al 2026-12-02.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La acción obtiene una rentabilidad total negativa en el período, aunque
-      el oro también registre una caída.
+  - condition: No es posible verificar la cifra de consenso de la fecha de corte mediante
+      una fuente archivada y comparable; en ese caso, la predicción se considera no
+      evaluable, no confirmada.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de Barrick menos la rentabilidad del oro en USD es inferior
-    a 10 puntos porcentuales en el intervalo definido.
-  - La acción obtiene una rentabilidad total negativa en el período, aunque el oro
-    también registre una caída.
+  - El precio de cierre del 2027-12-31 es inferior al 90% del precio objetivo medio
+    de consenso archivado al 2026-12-02.
+  - No es posible verificar la cifra de consenso de la fecha de corte mediante una
+    fuente archivada y comparable; en ese caso, la predicción se considera no evaluable,
+    no confirmada.
   horizon: medio
   id: H3-OPP-20261023-022
   opportunity_id: OPP-20261023-022
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-19'
-    expected: 10.0
+    deadline: '2027-12-31'
+    expected: 90.0
     met: null
-    metric: Rentabilidad total de Barrick menos rentabilidad del oro en USD
-    prediction: Entre el cierre del 2026-11-19 y el cierre del 2027-11-19, la rentabilidad
-      total de las acciones de Barrick, incluidos dividendos, superará en al menos
-      10 puntos porcentuales la rentabilidad del oro en USD durante el mismo intervalo.
-    unit: puntos porcentuales mínimos
-  priority: important
+    metric: Precio de cierre como porcentaje del precio objetivo medio de consenso
+      del 2026-12-02
+    prediction: Al cierre del 2027-12-31, el precio de la acción será al menos el
+      90% del precio objetivo medio de consenso registrado al 2026-12-02, ajustando
+      ambos valores por desdoblamientos de acciones y usando la misma moneda y clase
+      de acción.
+    unit: '%'
+  priority: informational
   probability: 0.5
-  rationale: Si el mercado está asignando demasiado peso a la volatilidad de los metales
-    y la generación de caja y la ejecución operativa se mantienen, la acción podría
-    capturar una revaloración mayor que la del metal. La diferencia entre la cotización
-    y los objetivos de analistas, por sí sola, no demuestra infravaloración; esta
-    hipótesis contrasta el desempeño bursátil con un referente observable.
-  review_trigger: Dejar de creerla si, al cierre del 2027-06-30, la rentabilidad total
-    acumulada de Barrick queda más de 10 puntos porcentuales por debajo de la del
-    oro y la compañía ha reducido su guía operativa o reportado flujo de caja libre
-    negativo; en cualquier caso, evaluar definitivamente el 2027-11-19.
+  rationale: El precio se describe como inferior al consenso medio observado, pero
+    el consenso puede incorporar expectativas optimistas y no constituye una estimación
+    independiente de valor intrínseco. La hipótesis permite comprobar si el precio
+    converge hacia esa referencia, sin confundir convergencia con confirmación de
+    valor fundamental.
+  review_trigger: Dejar de creerla si el precio permanece por debajo del 90% de la
+    referencia de consenso al 2027-12-31, o antes si una modificación corporativa
+    impide una comparación homogénea de precios.
   secondary_hypotheses:
   - H1-OPP-20261023-022
   - H2-OPP-20261023-022
-  statement: En el período de un año posterior al corte, la rentabilidad total de
-    la acción de Barrick superará la del oro en al menos 10 puntos porcentuales.
+  statement: El precio de la acción se acercará al consenso medio de analistas observado
+    en la fecha de corte, aunque esa convergencia por sí sola no demostrará que la
+    acción estuviera infravalorada.
   status: ACTIVE
   ticker: B
   version: 1

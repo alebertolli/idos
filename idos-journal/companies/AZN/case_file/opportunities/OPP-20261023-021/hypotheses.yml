@@ -1,148 +1,6 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento de ingresos a tipos de cambio constantes en 2027 es
-      inferior al 7%.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El crecimiento agregado depende de un único producto o área terapéutica
-      y el resto de las principales áreas reporta ingresos estables o decrecientes.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El crecimiento de ingresos a tipos de cambio constantes en 2027 es inferior al
-    7%.
-  - El crecimiento agregado depende de un único producto o área terapéutica y el resto
-    de las principales áreas reporta ingresos estables o decrecientes.
-  horizon: medio
-  id: H1-OPP-20261023-021
-  opportunity_id: OPP-20261023-021
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-02-29'
-    expected: 7.0
-    met: null
-    metric: Crecimiento de ingresos totales a tipos de cambio constantes en 2027 frente
-      a 2026
-    prediction: En los resultados del ejercicio 2027, los ingresos totales crecerán
-      al menos un 7% frente a 2026 a tipos de cambio constantes.
-    unit: porcentaje mínimo
-  priority: critical
-  probability: 0.5
-  rationale: La tesis aportada señala crecimiento de ingresos, pero no aporta desglose
-    por producto ni evidencia suficiente sobre su duración. Si la demanda de varias
-    franquicias sigue compensando la erosión de productos maduros, el crecimiento
-    debería persistir en los próximos resultados.
-  review_trigger: Dejar de creerla si los resultados anuales de 2027 muestran crecimiento
-    a tipos de cambio constantes inferior al 7%, o si una actualización de la compañía
-    reduce su perspectiva de crecimiento para 2027 por debajo de ese umbral.
-  secondary_hypotheses: []
-  statement: AstraZeneca mantendrá un crecimiento amplio de ingresos, apoyado por
-    la demanda de sus medicamentos innovadores y una cartera diversificada.
-  status: ACTIVE
-  ticker: AZN
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: La compañía comunica resultados de menos de dos ensayos pivotales de
-      fase III que cumplan su criterio principal durante el periodo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Dos o más ensayos pivotales anunciados como positivos no alcanzan el
-      criterio principal preespecificado o presentan resultados que la compañía no
-      considera suficientes para respaldar una solicitud regulatoria.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - La compañía comunica resultados de menos de dos ensayos pivotales de fase III
-    que cumplan su criterio principal durante el periodo.
-  - Dos o más ensayos pivotales anunciados como positivos no alcanzan el criterio
-    principal preespecificado o presentan resultados que la compañía no considera
-    suficientes para respaldar una solicitud regulatoria.
-  horizon: medio
-  id: H2-OPP-20261023-021
-  opportunity_id: OPP-20261023-021
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-12-31'
-    expected: 2.0
-    met: null
-    metric: Ensayos pivotales de fase III con resultado positivo y criterio principal
-      alcanzado
-    prediction: Entre el 2026-11-20 y el 2027-12-31, AstraZeneca comunicará resultados
-      positivos de al menos dos ensayos pivotales de fase III en los que se alcance
-      el criterio principal de valoración preespecificado.
-    unit: ensayos como mínimo
-  priority: important
-  probability: 0.5
-  rationale: La tesis depende de que la reinversión en I+D genere medicamentos capaces
-    de reemplazar ingresos afectados por competencia o pérdida de exclusividad. Un
-    número verificable de resultados positivos en ensayos pivotales sería una señal
-    de productividad, aunque no demostraría por sí solo su éxito comercial.
-  review_trigger: Dejar de creerla el 2027-12-31 si no se han comunicado al menos
-    dos resultados positivos que cumplan el criterio principal, o antes si la compañía
-    retira o cancela programas pivotales que hacían alcanzable el umbral.
-  secondary_hypotheses:
-  - H1-OPP-20261023-021
-  statement: La cartera de I+D producirá avances clínicos relevantes suficientes para
-    respaldar la renovación de la cartera comercial.
-  status: ACTIVE
-  ticker: AZN
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: La proporción entre flujo de caja libre definido en esta hipótesis
-      e ingresos reportados es inferior al 18% en 2027.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El flujo de caja libre es negativo en 2027.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - La proporción entre flujo de caja libre definido en esta hipótesis e ingresos
-    reportados es inferior al 18% en 2027.
-  - El flujo de caja libre es negativo en 2027.
-  horizon: medio
-  id: H3-OPP-20261023-021
-  opportunity_id: OPP-20261023-021
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-02-29'
-    expected: 18.0
-    met: null
-    metric: Flujo de caja libre dividido por ingresos reportados en 2027
-    prediction: En el ejercicio 2027, el flujo de caja libre calculado como flujo
-      de efectivo neto de actividades operativas menos compras de propiedad, planta
-      y equipo será al menos el 18% de los ingresos reportados.
-    unit: porcentaje mínimo
-  priority: critical
-  probability: 0.5
-  rationale: La evidencia aportada es compatible con generación de flujo de caja libre,
-    pero no valida su conversión ni su persistencia. Medir el flujo de caja libre
-    como proporción de ventas permite contrastar directamente la conversión de ingresos
-    en caja, considerando inversiones de capital.
-  review_trigger: Dejar de creerla cuando se publiquen los resultados anuales de 2027
-    si el flujo de caja libre calculado con la definición indicada es inferior al
-    18% de los ingresos.
-  secondary_hypotheses:
-  - H1-OPP-20261023-021
-  statement: El crecimiento de ventas se traducirá en generación de caja operativa
-    suficiente para sostener la reinversión y reducir el riesgo de que los resultados
-    contables sobreestimen la capacidad financiera.
-  status: ACTIVE
-  ticker: AZN
-  version: 1
-- confidence: 0.0
-  falsification:
   - condition: La rentabilidad total de AZN menos la rentabilidad total del STOXX
       Europe 600 Health Care es inferior a 5 puntos porcentuales en el periodo.
     metric: ''
@@ -188,6 +46,157 @@ hypotheses:
   statement: Si se cumplen las expectativas operativas y de caja, la acción ofrecerá
     una rentabilidad total superior a la del sector; esta hipótesis contrasta una
     posible infravaloración sin dar por demostrado que exista un descuento de valoración.
+  status: ACTIVE
+  ticker: AZN
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El crecimiento de las ventas de oncología en 2027 a tipos de cambio
+      constantes es inferior al 10%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La compañía comunica que la pérdida de exclusividad, la competencia
+      o la presión de precios redujeron el crecimiento orgánico de oncología por debajo
+      del umbral previsto.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El crecimiento de las ventas de oncología en 2027 a tipos de cambio constantes
+    es inferior al 10%.
+  - La compañía comunica que la pérdida de exclusividad, la competencia o la presión
+    de precios redujeron el crecimiento orgánico de oncología por debajo del umbral
+    previsto.
+  horizon: medio
+  id: H1-OPP-20261023-021
+  opportunity_id: OPP-20261023-021
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-03-31'
+    expected: 10.0
+    met: null
+    metric: Crecimiento interanual de ventas de oncología en 2027 a tipos de cambio
+      constantes
+    prediction: En los resultados anuales de 2027, las ventas de oncología crecerán
+      al menos un 10% frente a 2026 a tipos de cambio constantes.
+    unit: porcentaje mínimo
+  priority: critical
+  probability: 0.5
+  rationale: 'Una cartera diversificada de tratamientos oncológicos y la ampliación
+    de sus usos clínicos pueden sostener el crecimiento incluso si algunos hitos regulatorios
+    se retrasan. La hipótesis no presupone que todos los candidatos del pipeline obtengan
+    aprobación: depende de que el crecimiento de los productos comercializados compense
+    la competencia y la presión de precios.'
+  review_trigger: Dejar de creerla si los resultados anuales de 2027 muestran crecimiento
+    de oncología inferior al 10% a tipos de cambio constantes, o si antes del 2028-03-31
+    la compañía recorta su perspectiva para esa franquicia por deterioro de demanda
+    o competencia.
+  secondary_hypotheses: []
+  statement: El negocio de oncología de AstraZeneca mantendrá un crecimiento orgánico
+    de doble dígito durante el ejercicio 2027, apoyado por la expansión de indicaciones
+    y la adopción de productos ya comercializados.
+  status: ACTIVE
+  ticker: AZN
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El flujo de caja libre de 2027 dividido por los ingresos reportados
+      de 2027 es inferior al 18%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La compañía atribuye una reducción sustancial de caja a costes operativos
+      recurrentes, deterioro de cobros o inversión necesaria para sostener el negocio.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El flujo de caja libre de 2027 dividido por los ingresos reportados de 2027 es
+    inferior al 18%.
+  - La compañía atribuye una reducción sustancial de caja a costes operativos recurrentes,
+    deterioro de cobros o inversión necesaria para sostener el negocio.
+  horizon: medio
+  id: H2-OPP-20261023-021
+  opportunity_id: OPP-20261023-021
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-03-31'
+    expected: 18.0
+    met: null
+    metric: Flujo de caja libre reportado como porcentaje de ingresos reportados en
+      2027
+    prediction: Para el ejercicio 2027, el flujo de caja libre reportado será al menos
+      el 18% de los ingresos totales reportados.
+    unit: porcentaje mínimo
+  priority: critical
+  probability: 0.5
+  rationale: La escala de sus franquicias comerciales puede financiar la inversión
+    en el pipeline y sostener la generación de caja. La tesis quedaría debilitada
+    si los costes de ensayos, fabricación o comercialización crecieran más rápido
+    que los ingresos, o si la presión de precios redujera la rentabilidad.
+  review_trigger: Dejar de creerla si los resultados anuales de 2027 publicados antes
+    del 2028-03-31 muestran un margen de flujo de caja libre inferior al 18%, o si
+    una actualización previa indica que no se alcanzará ese nivel.
+  secondary_hypotheses:
+  - H1-OPP-20261023-021
+  statement: AstraZeneca convertirá el crecimiento de sus ventas en generación de
+    caja libre significativa durante 2027, sin que el gasto en investigación, desarrollo
+    y lanzamientos erosione materialmente su margen de caja.
+  status: ACTIVE
+  ticker: AZN
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La rentabilidad total de AZN menos la del MSCI World Health Care Index
+      es inferior a 5 puntos porcentuales en el periodo definido.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La acción queda rezagada frente al índice debido a recortes de expectativas
+      de beneficios, decepciones regulatorias o compresión de su valoración.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La rentabilidad total de AZN menos la del MSCI World Health Care Index es inferior
+    a 5 puntos porcentuales en el periodo definido.
+  - La acción queda rezagada frente al índice debido a recortes de expectativas de
+    beneficios, decepciones regulatorias o compresión de su valoración.
+  horizon: largo
+  id: H3-OPP-20261023-021
+  opportunity_id: OPP-20261023-021
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-12-02'
+    expected: 5.0
+    met: null
+    metric: Rentabilidad total acumulada de AZN menos rentabilidad total acumulada
+      del MSCI World Health Care Index
+    prediction: Entre el cierre del 2026-12-02 y el 2028-12-02, la rentabilidad total
+      de AZN, incluidos dividendos, superará en al menos 5 puntos porcentuales la
+      del MSCI World Health Care Index, en dólares estadounidenses.
+    unit: puntos porcentuales mínimos
+  priority: important
+  probability: 0.5
+  rationale: Si se cumplen las hipótesis de crecimiento oncológico y conversión de
+    caja, el mercado podría reconocer mayor resiliencia de beneficios y capacidad
+    de financiar el pipeline. La rentabilidad relativa también puede verse afectada
+    por resultados clínicos, aprobaciones, competencia, tipos de interés y cambios
+    generales en la valoración del sector.
+  review_trigger: Dejar de creerla el 2028-12-02 si la rentabilidad total relativa
+    acumulada es inferior a 5 puntos porcentuales; abandonar antes la hipótesis si
+    la compañía reduce materialmente sus perspectivas de crecimiento o caja por deterioro
+    estructural del negocio.
+  secondary_hypotheses:
+  - H1-OPP-20261023-021
+  - H2-OPP-20261023-021
+  statement: La acción de AstraZeneca obtendrá una rentabilidad total superior a la
+    del sector sanitario global en los próximos dos años, a medida que el crecimiento
+    del negocio y la generación de caja sostengan la valoración.
   status: ACTIVE
   ticker: AZN
   version: 1

@@ -1,0 +1,142 @@
+type: opportunity:transitioned
+opportunity_id: OPP-20261023-022
+assessments:
+  BusinessAssessmentEngine:
+    id: BusinessAssessmentEngine-20261202072335
+    engine: BusinessAssessmentEngine
+    version: '1.0'
+    status: COMPLETED
+    score: 76
+    confidence: HIGH
+    findings:
+    - type: POSITIVE
+      detail: 'Exceptional ROIC: 24.69%'
+    - type: POSITIVE
+      detail: 'High revenue growth: 47.77%'
+    - type: POSITIVE
+      detail: 'Excellent margins: 52.02%'
+    risks: []
+    recommendation: FAVORABLE
+    evidence_ids: []
+    dependencies: []
+    generated_at: '2026-12-02T07:23:35.630739-03:00'
+  ValuationAssessmentEngine:
+    id: ValuationAssessmentEngine-20261202072335
+    engine: ValuationAssessmentEngine
+    version: '1.1'
+    status: COMPLETED
+    score: 60
+    confidence: MEDIUM
+    findings:
+    - type: POSITIVE
+      detail: 'FCF Yield: 8.3%'
+    risks: []
+    recommendation: FAIR
+    evidence_ids: []
+    dependencies: []
+    generated_at: '2026-12-02T07:23:35.630755-03:00'
+  RecoveryAssessmentEngine:
+    id: RecoveryAssessmentEngine-20261202072335
+    engine: RecoveryAssessmentEngine
+    version: '1.0'
+    status: COMPLETED
+    score: 59
+    confidence: MEDIUM
+    findings:
+    - type: DIMENSION
+      dimension: business_momentum
+      score: 70
+      level: HIGH
+    - type: DIMENSION
+      dimension: valuation_gap
+      score: 60
+      level: MEDIUM
+    - type: DIMENSION
+      dimension: market_expectations
+      score: 50
+      level: MEDIUM
+    - type: DIMENSION
+      dimension: catalysts
+      score: 55
+      level: MEDIUM
+    - type: DIMENSION
+      dimension: technical_confirmation
+      score: 50
+      level: MEDIUM
+    - type: DIMENSION
+      dimension: risk_compression
+      score: 60
+      level: MEDIUM
+    risks: []
+    recommendation: MODERATE
+    evidence_ids: []
+    dependencies: []
+    generated_at: '2026-12-02T07:23:35.630778-03:00'
+  RiskAssessmentEngine:
+    id: RiskAssessmentEngine-20261202072335
+    engine: RiskAssessmentEngine
+    version: '1.0'
+    status: COMPLETED
+    score: 80
+    confidence: HIGH
+    findings:
+    - type: POSITIVE
+      detail: Low leverage
+    risks: []
+    recommendation: LOW_RISK
+    evidence_ids: []
+    dependencies: []
+    generated_at: '2026-12-02T07:23:35.630787-03:00'
+  PortfolioAssessmentEngine:
+    id: PortfolioAssessmentEngine-20261202072335
+    engine: PortfolioAssessmentEngine
+    version: '1.1'
+    status: COMPLETED
+    score: 50
+    confidence: LOW
+    findings:
+    - type: PENDING
+      detail: Private family portfolio source is not connected; portfolio fit is not
+        assessed
+    risks:
+    - type: DATA_UNAVAILABLE
+      detail: Do not infer capacity, diversification, or position count from missing
+        or paper data
+    recommendation: NOT_ASSESSED
+    evidence_ids: []
+    dependencies: []
+    generated_at: '2026-12-02T07:23:35.630792-03:00'
+rules_passed:
+- RULE-001
+- RULE-003
+- RULE-004
+- RULE-005
+- RULE-008
+- RULE-010
+rules_failed: []
+conviction_score: 67
+recommendation: PENDING_REVIEW
+reasoning: 'Conviction: 67/100, 6 rules passed'
+rules_details:
+  RULE-001: 'Business quality: 76/70'
+  RULE-003: 'Rerating: 59/50'
+  RULE-004: 'Risk: 80/50'
+  RULE-005: 'Conviction: 67/65'
+  RULE-008: B/R 3.8:1 ✅ (Bull +63.0% / Bear -16.4%)
+  RULE-010: Fuente y fecha de corte verificadas; cobertura 5/5
+scenario_hash: 19750c1e242d4787cf703ad04b0dc8ad61ac080395bf0f4524d2ff4c0de89412
+financial_data_quality:
+  status: good
+  core_metric_coverage: 5/5
+  missing_core_metrics: []
+  source: stockanalysis.com
+  as_of_date: '2026-09-30'
+  as_of_basis: period_end_date
+  as_of_date_source: stockanalysis.com
+  missing_provenance: []
+  conflicting_core_metrics: []
+  unreconciled_core_metrics: []
+status: AUTO_BLOCKED
+created_at: '2026-12-02T07:23:35.630857-03:00'
+generated_at: '2026-12-02T07:23:35.630960-03:00'
+automatic_block_reason: current_and_target_prices_required

@@ -1,171 +1,133 @@
 # BHP Group Limited (BHP)
 
-> **Estado de la evidencia:** Esta entrada resume los datos proporcionados por los análisis DDD y AOIF. No se aportaron informes corporativos, estados financieros ni fuentes primarias que permitan verificar de forma independiente la mayoría de las métricas. Se distinguen los datos reportados, las inferencias analíticas y los aspectos pendientes de investigación. La única fuente enlazada para métricas financieras es [Stock Analysis: estadísticas de BHP](https://stockanalysis.com/stocks/BHP/statistics/).
+> **Estado de la evidencia:** Esta entrada sintetiza los análisis DDD y AOIF proporcionados. Los datos y conclusiones cuantitativos se presentan como **reportados por esos análisis**, no como verificados de forma independiente: el paquete no incluye enlaces a fuentes primarias admitidas. Se distinguen observaciones, inferencias y asuntos pendientes.
+
+Compañías relacionadas del mismo sector o con exposiciones potencialmente comparables: [[AEM]], [[B]], [[CDE]], [[CX]], [[DD]], [[DOW]], [[ECL]], [[FCX]], [[GGB]], [[HL]], [[IFF]], [[NEM]], [[NUE]], [[SCCO]].
 
 ## 1. Visión General de la Compañía
 
-BHP es una compañía minera diversificada que explora y desarrolla yacimientos, extrae y procesa materias primas, y comercializa su producción. Los productos identificados en el análisis son cobre y mineral de hierro. Entre sus clientes se encuentran fabricantes de acero, empresas siderúrgicas, fundiciones y compañías de procesamiento de metales.
+BHP Group Limited es una compañía de recursos naturales que explora, desarrolla y opera activos mineros para extraer y procesar materias primas. Los análisis describen exposición a cobre y mineral de hierro, y también mencionan carbón y otros productos. La información disponible no detalla la contribución de cada producto ni permite precisar la distribución geográfica de activos, ingresos o clientes. [DDD; AOIF, sin fecha de publicación indicada]
 
-La cadena de valor descrita incluye exploración y evaluación de yacimientos, desarrollo de proyectos e infraestructura, extracción, procesamiento y, en ciertos casos, fundición y refinación. La actividad requiere capital e infraestructura y está expuesta a los ciclos de demanda industrial y a los precios de las materias primas. El análisis señala que China y otros mercados asiáticos son relevantes para la demanda de acero y minerales, pero no aporta un desglose geográfico de ingresos o producción.
+La cadena de valor descrita abarca exploración y evaluación de yacimientos, desarrollo de proyectos, extracción y procesamiento. Sus clientes incluyen productores de acero y empresas siderúrgicas, así como fundiciones y procesadores de metales. [AOIF, sin fecha de publicación indicada]
 
-**Alcance de la información:** No se suministraron datos verificables sobre la distribución de ingresos por producto o país, la producción por activo, ni la contribución de cada división.
+El negocio pertenece a una industria intensiva en capital y cíclica: ingresos, márgenes y flujo de caja pueden variar con los precios de las materias primas, la demanda industrial, los volúmenes producidos y los costos operativos. [AOIF, sin fecha de publicación indicada]
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
 ### Drivers de ingresos
 
-Los ingresos dependen principalmente de:
+- **Precios realizados** de cobre, mineral de hierro, carbón y otros productos descritos en el paquete.
+- **Volúmenes producidos y vendidos**, sujetos a la capacidad de los activos, interrupciones operativas y logística.
+- **Mezcla de productos y activos**, cuya contribución y rentabilidad por segmento no están cuantificadas en la evidencia recibida.
+- **Inversión en proyectos y mantenimiento**, que puede afectar la producción futura y el capital requerido.
 
-- Los precios de venta del cobre, el mineral de hierro y otros commodities.
-- Los volúmenes producidos y vendidos.
-- La demanda industrial, incluida la demanda de acero en China y otros mercados asiáticos.
-- Los costos operativos y la disponibilidad de infraestructura y capacidad productiva.
+### Moat y dinámica competitiva
 
-El análisis identifica la expansión de las divisiones de cobre y potasio como posible catalizador, aunque no incluye cronogramas, inversión prevista ni volúmenes incrementales.
+AOIF caracteriza a BHP como líder y asigna una amplitud de moat «amplia». Como fundamentos potenciales, señala yacimientos de gran escala, activos de larga vida, experiencia operativa e infraestructura. Estas son valoraciones del análisis, no hechos demostrados con datos comparativos de costos, reservas, retornos por segmento o desempeño frente a competidores. [AOIF, sin fecha de publicación indicada]
 
-### Ventajas competitivas
+La diversificación entre materias primas podría distribuir la exposición entre productos, pero la información disponible no permite cuantificar si reduce la volatilidad de resultados ni cuánto depende BHP de cada mercado. [DDD, sin fecha de publicación indicada]
 
-AOIF caracteriza la posición competitiva de BHP como líder y su moat como amplio. La justificación propuesta —que debe considerarse una evaluación analítica, no una ventaja cuantificada con datos comparativos— incluye:
-
-- Yacimientos de larga vida.
-- Escala y experiencia operativa.
-- Infraestructura integrada.
-- Acceso a mercados globales.
-- Barreras de entrada asociadas con la intensidad de capital y los largos plazos de desarrollo minero.
-
-Estas características podrían sostener costos competitivos y resiliencia operativa, pero no se proporcionaron datos de costos unitarios, reservas, vida de minas o comparación con pares para confirmarlo. Entre las compañías relacionadas del sector están [[FCX]], [[SCCO]], [[NEM]] y [[AEM]]; la información disponible no contiene una comparación directa de su posición competitiva con BHP.
-
-### Dinámica de la industria
-
-La minería es intensiva en capital, cíclica y sensible a la demanda industrial. Los proyectos requieren largos plazos, mientras que los ingresos pueden variar significativamente con los precios de los commodities. La transición energética se menciona como contexto favorable para la relevancia del cobre, pero no se aportan estimaciones de demanda ni de exposición específica de BHP a ese crecimiento.
+La industria presenta sensibilidad a los ciclos de materias primas y demanda industrial. Entre las compañías relacionadas que pueden servir como referencias para análisis sectoriales se encuentran [[FCX]] y [[SCCO]] en cobre, y [[NUE]] y [[GGB]] en materiales vinculados al acero. La inclusión no implica que sus negocios o perfiles de riesgo sean directamente equivalentes.
 
 ## 3. Perfil Financiero
 
-Las cifras siguientes son las reportadas por los análisis suministrados. Salvo donde se indica una fuente, no se aportaron referencias verificables a estados financieros ni detalles suficientes para establecer definiciones, períodos comparables o cálculos independientes.
+Las cifras siguientes son las reportadas en los inputs; no se aportaron URLs ni documentación de soporte para validarlas o comprobar que los períodos sean comparables.
 
-| Métrica | Valor reportado | Período / observación | Evidencia y limitaciones |
+| Métrica | Valor reportado | Período / referencia | Calidad y limitaciones |
 |---|---:|---|---|
-| Crecimiento de ingresos | 8,84% | Período no especificado | AOIF lo reporta; no se proporcionó desglose ni referencia verificable. |
-| CAGR de ingresos a 3 años | No disponible | Solicitado con fecha de cierre 2026-06-30 | DDD indica que no se calculó por falta de referencias explícitas a los inputs. [Stock Analysis](https://stockanalysis.com/stocks/BHP/statistics/). |
-| Margen operativo | 42,1% | Período no especificado | AOIF; sin fuente primaria o definición del período. |
-| Margen bruto | Superior al 85% | DDD lo describe como elevado; 86% se usa como supuesto del escenario base | El 86% es una hipótesis de escenario, no una cifra confirmada para un período concreto. |
-| Crecimiento de FCF | 16,43% | TTM; fecha de referencia indicada: 2026-06-30 | Reportado, sin desglose anual. [Stock Analysis](https://stockanalysis.com/stocks/BHP/statistics/). |
-| FCF yield | 0 | Período no especificado | AOIF; no se aportó método de cálculo ni explicación del valor. |
-| ROIC | 21,72% | Período no especificado | AOIF; sin fuente verificable ni definición. |
-| P/E | 18,46 | Fecha de referencia no especificada | AOIF; no se aportó precio de referencia ni período de beneficios. |
-| EV/EBITDA | 6,33 | Fecha de referencia no especificada | AOIF; sin componentes ni fuente verificable. |
-| Cobertura de intereses | 0x | Fecha de referencia no especificada | DDD la identifica como inferior al umbral de 2,0x. [Stock Analysis](https://stockanalysis.com/stocks/BHP/statistics/). |
-| Deuda neta | Tendencia creciente | Sin cifras ni período | Afirmación cualitativa de DDD; no se aportó saldo ni relación con EBITDA. |
+| ROIC | 21,77% | Sin período especificado | AOIF lo presenta como indicador favorable; faltan definición, cálculo y fuente verificable. |
+| Margen operativo | 42,1% | Sin período especificado | Reportado por AOIF; no hay serie histórica ni desglose por segmento. |
+| Crecimiento de ingresos | 8,84% | Sin período especificado | Reportado por AOIF; no se especifica horizonte ni comparabilidad. |
+| FCF | USD 11.521 millones | FY 2026 | Reportado por StockAnalysis según DDD; sin enlace admitido en el paquete. |
+| Crecimiento del FCF | 29,48% | FY 2026 | Reportado por StockAnalysis según DDD; no validado y dependiente de la comparabilidad entre períodos. |
+| Margen bruto | 85,92% frente a 82,21% | FY 2026 frente a FY 2025 | Reportado por StockAnalysis según DDD; falta URL para validar la serie y la definición. |
+| Deuda neta | USD 9.866 millones | 30-06-2026 | DDD interpreta como deuda neta el valor de «net cash» de −USD 9.866 millones reportado por StockAnalysis; dato pendiente de verificación. |
+| Current ratio | 1,88 | 30-06-2026 | Reportado por StockAnalysis según DDD; no se aportan componentes ni fuente verificable. |
+| PER | 20,0 | Sin fecha especificada | Reportado por AOIF; no se indica precio o beneficio usado. |
+| EV/EBITDA | 6,76 | Sin fecha especificada | Reportado por AOIF; no se indican fecha, definición ni fuente. |
+| FCF yield | 0 | Sin fecha especificada | Reportado por AOIF; metodología y denominador no especificados; no debe interpretarse como una medición validada. |
 
-**Lectura financiera:** AOIF describe la tendencia financiera como estable y señala márgenes y retornos sólidos. DDD, por su parte, destaca generación de FCF, pero también cobertura de intereses insuficiente y deuda neta creciente. Esta tensión no puede resolverse con los datos disponibles. La afirmación de “posición de liquidez robusta” aparece en la tesis de DDD, pero no está respaldada por métricas de liquidez en los inputs.
+**Lectura prudente:** DDD observa una mejora reportada del FCF y del margen bruto en FY 2026, pero señala que esos datos no prueban crecimiento futuro. AOIF indica que no hay cifras periódicas de flujo de caja operativo, capex y FCF suficientes para analizar conversión de caja. Por ello, no es posible establecer con estos inputs una tendencia financiera robusta ni la calidad del FCF a través del ciclo. [DDD; AOIF, sin fecha de publicación indicada]
+
+La estructura de capital requiere validación adicional. El dato reportado de deuda neta corresponde al 30 de junio de 2026; no se proporcionan vencimientos, costo de deuda, liquidez disponible ni una serie comparable. La dilución interanual tampoco puede evaluarse por falta de una serie de acciones diluidas. [DDD]
 
 ## 4. Management y Gobierno Corporativo
 
-AOIF evalúa la calidad del management como buena, la asignación de capital como creadora de valor y el alineamiento de insiders como moderado. Estas son valoraciones cualitativas del análisis, no conclusiones verificadas mediante datos sobre resultados de proyectos, remuneración o transacciones de insiders.
+AOIF califica la calidad del management como «buena», la asignación de capital como creadora de valor y el alineamiento de insiders como «moderado». El análisis también señala que la escala y complejidad de BHP requieren disciplina en inversión, adquisiciones, dividendos y gestión de activos. No se incluyen evidencia, métricas de desempeño ni períodos que permitan corroborar esas valoraciones. [AOIF, sin fecha de publicación indicada]
 
-No se suministraron nombres o trayectorias del equipo directivo, estructura de incentivos, participación accionaria de insiders, composición e independencia del consejo, comités, ni historial de gobierno corporativo. Por tanto, no es posible evaluar esos aspectos de forma independiente.
+El paquete no aporta información sobre integrantes del equipo directivo, composición o independencia del consejo, remuneración, participación accionaria de insiders, historial de adquisiciones ni resultados de proyectos de inversión. En consecuencia, no es posible evaluar aquí el gobierno corporativo en detalle.
 
 ## 5. Tesis de Inversión
 
-### Caso alcista
+**Caso potencialmente favorable, sujeto a verificación:**
 
-La tesis favorable combina escala minera, activos de larga vida, exposición al cobre y al mineral de hierro, márgenes reportados como elevados y generación positiva de flujo de caja libre.
+- BHP opera una cartera descrita como diversificada entre distintas materias primas y cuenta, según AOIF, con activos de gran escala y barreras de entrada elevadas. La diversificación puede ampliar las fuentes de ingresos, aunque su efecto real sobre el riesgo no está cuantificado. [DDD; AOIF]
+- AOIF reporta ROIC de 21,77%, margen operativo de 42,1% y crecimiento de ingresos de 8,84%. Si las cifras, períodos y definiciones se confirman, serían indicadores favorables de rentabilidad y crecimiento; el paquete no permite comprobarlos ni establecer su persistencia. [AOIF]
+- DDD informa FCF de USD 11.521 millones y crecimiento interanual reportado de 29,48% para FY 2026, además de una mejora del margen bruto respecto de FY 2025. Son observaciones históricas pendientes de validación, no evidencia suficiente de crecimiento estructural. [DDD; FY 2025–FY 2026]
+- Los activos de larga vida, la escala y la experiencia operativa podrían respaldar una posición competitiva relevante. Para confirmar esta hipótesis se requieren datos de costos, reservas, retornos por segmento y desempeño comparado con pares. [AOIF]
 
-Elementos que podrían respaldarla:
-
-1. **Generación de efectivo:** DDD reporta crecimiento del FCF de 16,43% TTM. La cifra es reportada, no desglosada por año y atribuida a [Stock Analysis](https://stockanalysis.com/stocks/BHP/statistics/).
-2. **Márgenes y retornos:** AOIF reporta margen operativo de 42,1% y ROIC de 21,72%, aunque sin período ni fuente primaria verificable.
-3. **Escala y activos:** AOIF atribuye la posición competitiva de BHP a yacimientos de larga vida, escala, experiencia operativa e infraestructura integrada.
-4. **Potencial de recuperación de commodities:** DDD plantea que una recuperación sostenida del cobre y el hierro podría favorecer ingresos y márgenes.
-5. **Expansión:** el desarrollo de las divisiones de cobre y potasio se identifica como catalizador potencial, sin datos de cronograma o impacto cuantitativo.
-
-### Valoración de mercado reportada
-
-A fecha de análisis **2026-11-21**, DDD indica un precio actual de **USD 68,16** y un precio objetivo medio de consenso de **USD 79,36**. El rango citado va de **USD 67** a **USD 96**. El análisis advierte que la posible subvaloración se infiere de los objetivos de analistas y no de un modelo de valoración interno verificable. El objetivo bajo está cerca del precio actual, mientras que el alto refleja expectativas más optimistas sobre los precios de las materias primas.
+**Conclusión provisional:** la evidencia sugiere una compañía de recursos de gran escala y con indicadores reportados potencialmente atractivos, pero no basta para establecer el crecimiento sostenible, la calidad de la reinversión ni el valor intrínseco. DDD clasifica la oportunidad como «Investigación requerida»; AOIF deja la recomendación pendiente de decisión. [DDD; AOIF]
 
 ## 6. Riesgos y Contra-Tesis
 
-### Riesgos principales
+- **Ciclo de materias primas:** una caída o elevada volatilidad en cobre, mineral de hierro o carbón podría presionar ingresos, márgenes y FCF. AOIF lo clasifica como riesgo de impacto alto y probabilidad alta. [AOIF]
+- **Interrupciones operativas:** incidentes de seguridad, fallas de equipos o problemas de transporte e infraestructura podrían afectar producción y costos. AOIF lo clasifica como riesgo de impacto alto y probabilidad media. [AOIF]
+- **Asignación de capital:** proyectos de reinversión con retornos insuficientes podrían reducir el valor para los accionistas. No se proporcionan retornos esperados por proyecto ni retornos incrementales sobre el capital. [DDD; AOIF]
+- **Deuda y liquidez:** DDD recoge un dato de deuda neta de USD 9.866 millones al 30-06-2026, pendiente de validación. El current ratio reportado de 1,88 no basta por sí solo para concluir sobre la resiliencia financiera. [DDD]
+- **Calidad de la evidencia financiera:** las métricas de FCF, márgenes, ROIC y múltiplos carecen de fuentes verificables en el paquete. Una revisión podría modificar la lectura de la tendencia y de la valoración.
+- **Tesis contraria:** un movimiento favorable del precio de la acción o una mejora puntual del FCF no demuestra crecimiento estructural ni que las expectativas del mercado sean demasiado bajas. Los objetivos de analistas tampoco equivalen a valor intrínseco. [DDD]
 
-| Riesgo | Evaluación reportada | Implicación posible |
-|---|---|---|
-| Caída de los precios del cobre, hierro u otros commodities | Impacto alto; probabilidad alta según AOIF | Menores ingresos y márgenes; sensibilidad significativa del FCF. |
-| Desaceleración de China u otros mercados asiáticos | Impacto alto; probabilidad media según AOIF | Menor demanda de acero y materias primas. |
-| Cobertura de intereses insuficiente | 0x frente a umbral de 2,0x en DDD | Señal de riesgo financiero que requiere verificación del cálculo y de sus inputs. |
-| Deuda neta creciente | Afirmación cualitativa de DDD | Podría reducir flexibilidad financiera, en especial durante una caída de precios. |
-| Regulaciones ambientales restrictivas | Falsador identificado por DDD | Podrían afectar permisos, costos, calendario o viabilidad de proyectos. |
-| Intensidad de capital y riesgos operativos | Inferencia coherente con el modelo minero descrito por AOIF | Retrasos o costos superiores podrían deteriorar retornos; no se aportan datos específicos de BHP. |
+**Falsadores que conviene monitorear:**
 
-### Contra-tesis
-
-La exposición a commodities puede limitar la capacidad de sostener márgenes y flujo de caja a través del ciclo. La aparente oportunidad de valoración depende de que los precios y la operación se mantengan favorables; el rango de objetivos reportado es amplio y no sustituye una valoración independiente. La cobertura de intereses de 0x y la deuda neta creciente, si se confirman bajo definiciones comparables, contrarrestarían la lectura positiva basada en márgenes y FCF.
-
-### Triggers de falsación
-
-DDD identifica como falsadores:
-
-- Una caída prolongada de los precios del cobre.
-- Regulaciones ambientales restrictivas.
-
-En el escenario bajista, se añaden como condiciones que invalidarían ese escenario una recuperación del cobre por encima de **USD 9.000 por tonelada** o un aumento de **10% en la producción de cobre**. Son umbrales del análisis, no hechos observados.
+1. Períodos comparables posteriores muestran deterioro persistente de ingresos, FCF o márgenes frente a FY 2026. [DDD]
+2. Evidencia financiera verificable muestra que la reinversión no genera retornos adecuados sobre el capital. [DDD]
 
 ## 7. Catalizadores y Timeline
 
-No se proporcionaron fechas confirmadas para anuncios corporativos, puesta en marcha de proyectos o cambios de capacidad. El horizonte explícito del análisis de escenarios va del **2026-11-21 al 2027-11-21**.
+El paquete no identifica eventos corporativos específicos con fecha esperada. Los elementos siguientes son **puntos de seguimiento**, no catalizadores fechados ni predicciones:
 
-| Fecha / horizonte | Catalizador o evento a seguir | Impacto potencial |
-|---|---|---|
-| Sin fecha especificada | Recuperación sostenida de los precios del cobre y el hierro | Podría elevar ingresos, márgenes y FCF; también reducir la brecha frente al objetivo de consenso reportado. |
-| Sin fecha especificada | Expansión de las divisiones de cobre y potasio | Podría aumentar capacidad o diversificar la contribución de productos; faltan calendario y cifras de producción. |
-| 2026-11-21 a 2027-11-21 | Evolución de los precios de commodities y desempeño frente a los escenarios | Determinaría si el caso se acerca al escenario bajista o base. |
-| Continuo | Demanda de acero en China y otros mercados asiáticos | Indicador de demanda para mineral de hierro y otros insumos. |
-| Continuo | Márgenes, FCF, deuda neta y cobertura de intereses | Permitiría comprobar la resiliencia financiera y resolver la discrepancia entre la generación de efectivo reportada y los indicadores de riesgo financiero. |
+| Evento o indicador a seguir | Fecha esperada disponible | Impacto potencial | Evidencia / condición |
+|---|---|---|---|
+| Próxima publicación de resultados comparables | No indicada | Podría aclarar la sostenibilidad de ingresos, márgenes y FCF | DDD señala que períodos futuros comparables ayudarían a evaluar la tendencia; no aporta calendario. |
+| Evolución del FCF | Sin fecha específica | Positivo si la mejora reportada se mantiene con conversión de caja y capex sostenibles; negativo si se revierte | FCF FY 2026 reportado de USD 11.521 millones y crecimiento reportado de 29,48%, pendientes de verificación. [DDD] |
+| Evolución de precios y volúmenes de cobre, mineral de hierro y carbón | Continua; sin fechas de eventos | Puede afectar ingresos, márgenes y FCF | Indicador de monitoreo propuesto por AOIF. |
+| Capex, dividendos, deuda neta y retornos de reinversión | Sin fechas específicas | Permitiría valorar disciplina de capital, resiliencia financiera y retornos incrementales | Indicadores de monitoreo propuestos por AOIF; datos no incluidos. |
+| Revisión del consenso de analistas | Referencias observadas al 01–02-12-2026 | Puede cambiar la percepción de mercado, sin determinar valor intrínseco | Precio observado de USD 73,94 al 01-12-2026 y consenso informado de USD 76,58 al 02-12-2026. [DDD] |
 
 ## 8. Marco de Valoración
 
-La minería es cíclica; por ello, una valoración útil debería combinar métricas relativas con una estimación de flujos normalizados a través del ciclo. Los datos disponibles no permiten construir una valoración intrínseca robusta.
+**Estado:** no se puede determinar un valor intrínseco defendible con la información recibida. DDD concluye que el paquete no valida un error de valoración y que precio y consenso son referencias observadas, no estimaciones intrínsecas. AOIF también indica que los múltiplos disponibles no bastan para estimar valor intrínseco. [DDD; AOIF]
 
-### Datos disponibles
+Para una minera diversificada, el análisis debería considerar escenarios de precios y volúmenes por producto, costos operativos, capex de mantenimiento y crecimiento, impuestos, cierre de minas, capital de trabajo y deuda neta. También debería evaluar activos y proyectos por segmento, con supuestos explícitos de vida útil y retornos sobre el capital. El paquete no proporciona la información necesaria para cuantificar esos componentes.
 
-- P/E reportado: **18,46**.
-- EV/EBITDA reportado: **6,33**.
-- FCF yield reportado: **0**, sin definición ni método de cálculo.
-- Precio actual y objetivos de analistas reportados por DDD a 2026-11-21: **USD 68,16**, objetivo medio **USD 79,36**, rango **USD 67–96**.
-- AOIF califica el margen de seguridad como **insuficiente** y afirma que no puede estimar un valor intrínseco robusto con los datos suministrados.
+| Referencia disponible | Valor reportado | Interpretación y limitación |
+|---|---:|---|
+| Precio observado | USD 73,94 al 01-12-2026 | Cotización reportada por DDD; no es una valoración intrínseca. |
+| Consenso de precio objetivo | USD 76,58 al 02-12-2026 | Referencia de analistas reportada por DDD; no se detallan analistas ni metodología. |
+| Escenario bajista | USD 67 | Ancla basada en el extremo bajo del rango de objetivos de analistas, según DDD; no es un modelo fundamental. |
+| Escenario alcista | USD 91 | Ancla basada en el extremo alto del rango de objetivos de analistas, según DDD; no es un modelo fundamental. |
+| PER / EV-EBITDA | 20,0 / 6,76 | Múltiplos reportados por AOIF sin fecha, definiciones o datos de soporte suficientes. |
 
-### Escenarios disponibles
+Las referencias de escenarios tienen horizonte del 02-12-2027 y fecha de análisis del 02-12-2026, según DDD. Deben tratarse como anclas de consenso, no como objetivos derivados de una valoración propia.
 
-| Escenario | Supuestos principales | Objetivo reportado | Limitaciones |
-|---|---|---:|---|
-| Bajista | Cobre cae 30% y hierro cae 20%; los precios reducen ingresos y márgenes | USD 67 | No se aportan modelo financiero, probabilidades ni fuentes para los supuestos. |
-| Base | Cobre y hierro se mantienen alrededor de niveles actuales; margen bruto cercano al 86% | USD 79,36 | El objetivo se describe como basado en consenso; no se aportan cálculo ni fuentes de los supuestos. |
-
-No se suministró un escenario alcista estructurado. El objetivo alto de USD 96 citado por DDD no viene acompañado de supuestos o metodología.
-
-### Sensibilidades que conviene modelar
-
-Una investigación posterior debería estimar cómo cambian EBITDA, FCF, deuda neta y valor por acción ante variaciones en:
-
-- Precios del cobre y del mineral de hierro.
-- Volúmenes producidos y costos unitarios.
-- Inversión de capital y calendario de expansión.
-- Tipo de cambio, impuestos y costos de cierre, si se obtienen datos verificables.
-- Deuda neta, costo de financiación y cobertura de intereses.
+**Sensibilidades principales para investigar:** precios realizados por producto; volúmenes y costos; duración de la mejora reportada del FCF y los márgenes; capex y retornos de nuevos proyectos; deuda neta; y valor relativo frente a compañías como [[FCX]], [[SCCO]], [[NUE]] y [[GGB]], ajustando por diferencias de activos y mezcla de productos.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. **Estados financieros:** ¿Cuáles son los valores y períodos exactos detrás del crecimiento de ingresos, margen operativo, margen bruto, ROIC y crecimiento del FCF?
-2. **Cobertura de intereses:** ¿Cómo se obtuvo el valor de 0x y qué período, definición de intereses y medida de EBIT utiliza? ¿Es consistente con las demás métricas financieras?
-3. **Liquidez y deuda:** ¿Cuál es la caja, deuda bruta, deuda neta y deuda neta/EBITDA? ¿Qué evidencia respalda la afirmación de liquidez robusta y la tendencia creciente de deuda neta?
-4. **FCF:** ¿Cuál es el FCF absoluto, su conversión desde beneficios y su evolución anual? ¿Por qué se reporta un FCF yield de 0?
-5. **Crecimiento:** ¿Cuál es el crecimiento de ingresos comparable a tres años? DDD indica que el CAGR solicitado no está disponible por falta de referencias explícitas a sus inputs.
-6. **Segmentos y geografía:** ¿Qué proporción de ingresos, producción y beneficios corresponde a cobre, hierro, potasio y otras actividades? ¿Cuál es la exposición efectiva a China y otros mercados asiáticos?
-7. **Activos y costos:** ¿Cuáles son los costos unitarios, vida de minas, reservas, necesidades de mantenimiento y desempeño frente a competidores como [[FCX]], [[SCCO]], [[NEM]] y [[AEM]]?
-8. **Expansión:** ¿Qué proyectos de cobre y potasio están contemplados, con qué inversión, calendario, capacidad incremental y retornos esperados?
-9. **Management y gobierno:** ¿Quiénes integran el equipo directivo y el consejo? ¿Qué incentivos, participación accionaria de insiders e indicadores de asignación de capital sustentan la evaluación cualitativa de AOIF?
-10. **Valoración:** ¿Qué precio y fecha sustentan el P/E y EV/EBITDA reportados? ¿Cómo se construyeron los objetivos de USD 67 y USD 79,36, y qué supuestos sustentan el objetivo alto de USD 96?
-11. **Regulación y ambiente:** ¿Qué regulaciones concretas podrían afectar las operaciones o proyectos y en qué jurisdicciones?
-12. **Cadena de evidencia:** Obtener referencias primarias y fechas para verificar las métricas financieras, los precios objetivo, los riesgos y los supuestos de escenarios.
+1. ¿Cuáles son los ingresos, márgenes, FCF, ROIC y retornos sobre el capital por segmento y producto?
+2. ¿Qué retornos se esperan de los proyectos de reinversión y cómo se comparan con el costo de capital?
+3. ¿Qué evidencia respalda la posición de costos, el mercado direccionable, la penetración y la durabilidad de las ventajas competitivas?
+4. ¿Qué proporción de ingresos, beneficios y FCF aporta cada materia prima, y cómo cambia esa mezcla a través del ciclo?
+5. ¿Son comparables y verificables las cifras reportadas de FCF, crecimiento del FCF, margen bruto, ROIC, margen operativo y crecimiento de ingresos?
+6. ¿Cuál es la conversión de beneficio en caja considerando flujo operativo, capex de mantenimiento y expansión, y dividendos?
+7. ¿Cuál es la composición, vencimiento y costo de la deuda, y cómo se reconcilia el dato de deuda neta reportado al 30-06-2026?
+8. ¿Cómo han evolucionado las acciones diluidas, la remuneración y la propiedad de insiders?
+9. ¿Qué datos respaldan las evaluaciones de AOIF sobre liderazgo, alineamiento de insiders y asignación de capital?
+10. ¿Qué información permite evaluar la composición, independencia y supervisión del consejo?
+11. ¿Cuáles son los riesgos y planes de mitigación ante interrupciones operativas, incidentes de seguridad y restricciones de transporte?
+12. ¿Qué calendario corporativo y de resultados puede confirmar o refutar las tendencias observadas en FY 2026?
+
+**Prioridad de investigación:** obtener estados financieros y reportes de compañía verificables; reconstruir series comparables de ingresos, márgenes, FCF, deuda y acciones diluidas; y evaluar retornos por segmento y proyecto antes de formular una conclusión de valoración o inversión.
 
 ---
 
