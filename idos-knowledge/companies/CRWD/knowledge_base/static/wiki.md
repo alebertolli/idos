@@ -1,144 +1,126 @@
 ## 1. Visión General de la Compañía
 
-CrowdStrike Holdings, Inc. ([[CRWD]]) desarrolla y vende soluciones de ciberseguridad en Estados Unidos y otros mercados internacionales. Su negocio se centra en Falcon, una plataforma SaaS que integra telemetría y capacidades de detección y protección para endpoints, cargas de trabajo en la nube y otros entornos tecnológicos.
+CrowdStrike Holdings, Inc. ([[CRWD]]) desarrolla y opera una plataforma de ciberseguridad cloud-native. Su plataforma Falcon reúne telemetría para detectar amenazas y ofrece soluciones de protección y servicios mediante suscripción. Los productos identificados incluyen seguridad de endpoints y de cargas de trabajo en la nube, servicios de seguridad gestionados e inteligencia de amenazas. Atiende a empresas de distintos sectores, incluidas grandes organizaciones con entornos híbridos o multinube. [AOIF, análisis del negocio, estado completado; sin fecha indicada]
 
-La compañía opera en el sector de software y servicios de ciberseguridad. Sus clientes incluyen empresas de distintos tamaños y sectores, en particular organizaciones con infraestructura híbrida o cargas de trabajo en la nube. También ofrece servicios gestionados de seguridad e inteligencia de amenazas. [[AAPL]], [[ACN]], [[ADBE]], [[ADI]], [[ADP]], [[ALAB]], [[AMAT]], [[AMD]], [[ARM]], [[ASML]], [[AVGO]], [[BB]] y [[CLS]] figuran en la wiki como compañías de la misma industria o sector; la información disponible no las identifica necesariamente como competidores directos.
-
-**Estado de la evidencia:** los datos financieros y de mercado de esta entrada proceden del paquete de investigación proporcionado. Las afirmaciones estratégicas sobre escala, plataforma y posición competitiva deben tratarse como evaluaciones de investigación, no como hechos demostrados por cifras operativas completas.
+El modelo es principalmente SaaS: los ingresos dependen de captar clientes, retenerlos y ampliar el número de módulos contratados. La evidencia proporcionada describe actividad en Estados Unidos y mercados internacionales, pero no aporta un desglose geográfico de ingresos. [Wiki existente, sección de visión general; texto recibido parcialmente truncado]
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-CrowdStrike comercializa suscripciones SaaS a Falcon y sus módulos de ciberseguridad. La plataforma se entrega desde la nube e integra capacidades de seguridad para endpoints y cargas de trabajo en la nube. La investigación también identifica servicios gestionados e inteligencia de amenazas.
+**Drivers de ingresos identificados**
+- Adquisición y retención de clientes de la plataforma Falcon.
+- Venta cruzada y expansión de módulos dentro de la base instalada.
+- Adopción de soluciones de seguridad para endpoints, cargas de trabajo en la nube e identidad.
+- Servicios gestionados e inteligencia de amenazas. [AOIF, análisis del negocio; DDD, catalizadores]
 
-**Drivers de ingresos identificados:**
+**Moat y posición competitiva.** La plataforma unificada, la escala de telemetría, la integración entre módulos y los posibles costos de cambio pueden favorecer la retención y la venta cruzada. AOIF caracteriza el moat como **estrecho** y la posición competitiva como **líder**; también señala que la innovación acelerada y la consolidación de plataformas definen la dinámica de la industria. Estas valoraciones son conclusiones del análisis recibido, no una medición independiente de cuota de mercado. [AOIF, análisis competitivo, estado completado]
 
-- Crecimiento de clientes y suscripciones.
-- Retención y expansión de clientes existentes.
-- Adopción de módulos adicionales por cliente.
-- Demanda de protección de endpoints, infraestructura híbrida y cargas de trabajo en la nube.
-
-El paquete no incluye datos de retención, expansión neta, ingresos recurrentes por módulo ni adopción de productos; por tanto, estos drivers son áreas de seguimiento, no resultados confirmados.
-
-**Ventaja competitiva:** la evaluación AOIF describe una posible ventaja basada en la escala de telemetría, las capacidades de detección en la nube y la integración de la plataforma. Califica a CrowdStrike como líder, pero estima la amplitud del moat como **estrecha**. La evidencia facilitada no cuantifica cuánto de esa ventaja se traduce en retención, poder de precios o menores costes de adquisición.
-
-**Dinámica competitiva:** la ciberseguridad se caracteriza por amenazas cambiantes, innovación rápida y competencia de proveedores especializados y grandes plataformas. La presión competitiva podría afectar precios, retención y expansión de módulos. No se proporcionan comparaciones directas con competidores específicos; por ello, no se presenta a las compañías enlazadas como pares competitivos confirmados.
+Entre las compañías del mismo sector o universo tecnológico recogidas en la wiki figuran [[MSFT]] y [[CSCO]]. La información disponible no establece comparaciones directas de productos, precios o cuota frente a ellas, por lo que no se presentan aquí como competidores específicos demostrados.
 
 ## 3. Perfil Financiero
 
-Las métricas disponibles muestran crecimiento y generación de flujo de caja libre (FCF), junto con EBIT y métricas de rentabilidad operativa negativas. Las fechas y períodos de referencia no son uniformes; conviene evitar comparaciones directas entre cifras con diferentes cierres.
-
-| Métrica | Valor informado | Fecha o período | Fuente / observación |
+| Métrica | Dato disponible | Periodo / fuente | Observaciones |
 |---|---:|---|---|
-| Ingresos FY 2023 | USD 2.241 millones | Ejercicio fiscal 2023 | Serie financiera citada por StockAnalysis en el paquete DDD |
-| Ingresos FY 2026 | USD 4.812 millones | Ejercicio fiscal 2026 | Serie financiera citada por StockAnalysis en el paquete DDD |
-| Crecimiento de ingresos | 24,3% | Período no especificado en AOIF | Dato proporcionado por AOIF; período y base no detallados |
-| Margen bruto TTM | 75,19% | TTM al 2026-07-31 | StockAnalysis, según DDD |
-| EBIT TTM | –USD 133,18 millones | TTM al 2026-07-31 | StockAnalysis, según DDD |
-| Margen operativo | –2,47% | Período no especificado en AOIF | Dato proporcionado por AOIF; período y base no detallados |
-| FCF TTM | USD 1.609 millones | TTM al 2026-07-31 | DDD informa también USD 1.610 millones en otra referencia al mismo período; existe una diferencia menor entre cifras |
-| Crecimiento interanual del FCF | 45,37% | Período terminado el 2026-07-31 | DDD |
-| Utilidad neta | Negativa, según la síntesis DDD | TTM; fecha asociada al paquete 2026-07-31 | No se aportó importe |
-| ROIC | –14,1% | Período no especificado en AOIF | Dato proporcionado por AOIF; no se incluyeron inputs ni metodología |
-| Current ratio | 1,57x | 2026-07-31 | StockAnalysis, [estadísticas](https://stockanalysis.com/stocks/CRWD/statistics/); no cruza el umbral de alerta de 0,5x definido en DDD |
-| Dilución interanual de acciones | No evaluable | Sin serie comparable | DDD indica que falta la serie de acciones diluidas |
+| Crecimiento de ingresos | 25,85% | AOIF; periodo no especificado | No se proporciona referencia directa a la serie utilizada. |
+| CAGR de ingresos a 3 años | ~36,9% | DDD; periodo alegado, pero cálculo no disponible | DDD indica que el cálculo fue descartado por falta de referencias explícitas a los inputs de evidencia. No tratar como dato verificado. |
+| Crecimiento de FCF | 53,15% | TTM terminado el 2026-10-31; Stock Analysis, consultado el 2026-12-02 | Reportado directamente; no se aporta desglose trimestral. |
+| Margen bruto | ~75%; también se describe como superior a 75% | DDD; periodo no especificado | No se aporta una serie histórica verificable en los materiales. |
+| Margen operativo | -1,26% | AOIF; periodo no especificado | Indica rentabilidad operativa negativa en los datos analizados. |
+| ROIC | -1,77% | AOIF; periodo no especificado | No se especifica periodo ni metodología. |
+| Current ratio | 1,59 | DDD; periodo no especificado | Indicador de liquidez reportado en el análisis recibido. |
+| Cobertura de intereses | 0x | Stock Analysis, consultado el 2026-12-02; umbral de referencia: 2x | Señalado como inferior al umbral. Debe verificarse su metodología y aplicabilidad. |
+| Deuda neta / caja neta | Caja neta positiva, según DDD | Periodo no especificado | No se incluyen cifras de caja, deuda ni vencimientos. |
+| FCF yield | 0% | AOIF; periodo no especificado | Dato del análisis recibido; no se aportan inputs suficientes para reproducirlo. |
+| EV/EBITDA y P/E | 1.227,78x y 2.453,66x | AOIF; periodo no especificado | Múltiplos reportados por AOIF; faltan los inputs y la metodología para validarlos. |
 
-El crecimiento de ingresos y el margen bruto elevado son compatibles con un modelo de software escalable, pero no prueban por sí solos la calidad de la economía unitaria ni la rentabilidad de la reinversión. La diferencia entre EBIT negativo y FCF positivo requiere reconciliar partidas no monetarias, capital de trabajo, compensación basada en acciones y otros componentes de la conversión de caja; esos datos no están incluidos.
+**Fuentes financieras enlazadas en DDD**, consultadas el 2026-12-02: [estadísticas de CRWD en Stock Analysis](https://stockanalysis.com/stocks/CRWD/statistics/) y [estados financieros de CRWD en Stock Analysis](https://stockanalysis.com/stocks/crwd/financials/).
 
-**Estructura de capital:** no se proporcionan cifras suficientes sobre deuda, efectivo, número de acciones, compensación basada en acciones o evolución de acciones diluidas para evaluar de manera completa el apalancamiento y la dilución.
+**Lectura y limitaciones.** Los datos presentan una compañía con crecimiento elevado y generación de FCF creciente según el dato TTM citado, pero con margen operativo y ROIC negativos en el conjunto de cifras de AOIF. La cobertura de intereses de 0x requiere investigación adicional, especialmente porque DDD también describe una posición de caja neta positiva. Los materiales no incluyen importes de deuda, caja, flujo de caja operativo ni beneficio neto suficientes para reconciliar esas señales.
 
 ## 4. Management y Gobierno Corporativo
 
-AOIF califica la calidad de la dirección como **buena**, el alineamiento de insiders como **moderado** y la asignación de capital como **neutral**. La evaluación destaca que la dirección ha escalado una plataforma reconocida en un mercado exigente, pero no aporta evidencia cuantitativa suficiente para juzgar la asignación de capital o los retornos de reinversión.
+AOIF califica la calidad del management como **buena**, el alineamiento de insiders como **moderado** y la asignación de capital como **neutral**. Sin embargo, también indica que la información disponible no basta para evaluar con precisión compensación, participación accionaria, adquisiciones, recompras o retornos de inversiones. [AOIF, evaluación de management, estado completado]
 
-No se incluyen nombres, experiencia individual, composición del consejo de administración, independencia de sus miembros, estructura de incentivos ni porcentajes de propiedad de insiders. Por tanto, no es posible evaluar esos aspectos de gobierno corporativo con el material disponible.
+No se proporcionan nombres de directivos, composición del consejo, independencia de sus miembros, estructura de comités ni datos verificables de propiedad de insiders. Estas dimensiones quedan pendientes de investigación; no es posible extraer una conclusión detallada sobre gobierno corporativo con la evidencia disponible.
 
 ## 5. Tesis de Inversión
 
-**Caso alcista, sujeto a confirmación:**
+**Caso alcista — hipótesis respaldada parcialmente por los datos recibidos:**
 
-- **Crecimiento de ingresos:** la serie citada por DDD muestra ingresos de USD 4.812 millones en FY 2026 frente a USD 2.241 millones en FY 2023. Esta expansión respalda la existencia de crecimiento histórico, aunque el paquete no proporciona una serie completa ni una tasa de crecimiento calculada con inputs verificables.
-- **Margen bruto elevado:** el margen bruto TTM informado fue de 75,19% al 2026-07-31, consistente con una economía de software potencialmente escalable.
-- **Generación de caja:** el FCF TTM fue de aproximadamente USD 1.609–1.610 millones al 2026-07-31; DDD informa un crecimiento interanual de 45,37%.
-- **Exposición a una necesidad empresarial persistente:** la ciberseguridad responde a amenazas cambiantes y necesidades de protección de endpoints, entornos híbridos y cargas de trabajo en la nube. La investigación identifica esos mercados como parte de la oferta de Falcon.
-- **Potencial de expansión de plataforma:** si la retención, la venta de módulos adicionales y la adopción por cliente se mantienen, la plataforma podría ampliar ingresos por cliente. Esta posibilidad sigue siendo una hipótesis mientras no se disponga de métricas de retención y adopción.
+- La plataforma SaaS ofrece varias vías de expansión de ingresos: captación de clientes, venta cruzada de módulos y adopción de soluciones para nube, endpoints e identidad. [AOIF, modelo de negocio; DDD, catalizadores]
+- AOIF describe a CRWD como líder competitivo y destaca la integración de la plataforma, la telemetría y los posibles costos de cambio como factores que pueden favorecer retención y expansión. El moat se califica, no obstante, como estrecho. [AOIF, análisis competitivo]
+- DDD reporta un margen bruto cercano o superior al 75% y una posición de liquidez robusta, con current ratio de 1,59 y caja neta positiva. Estos datos no incluyen desglose suficiente para verificarlos de forma independiente.
+- El crecimiento de FCF de 53,15% TTM hasta el 2026-10-31 es un dato reportado directamente por Stock Analysis, aunque no se proporciona desglose trimestral. [Stock Analysis, [financieros de CRWD](https://stockanalysis.com/stocks/crwd/financials/), consultado el 2026-12-02]
+- La demanda estructural de protección de endpoints, nube, identidad y datos puede respaldar el mercado, aunque los materiales no cuantifican su crecimiento ni la participación de CRWD. [AOIF, dinámica de industria]
 
-La tesis depende de que el crecimiento y la generación de caja puedan sostenerse y se traduzcan en mejora del EBIT y de la utilidad neta. La evidencia actual no demuestra todavía retornos operativos positivos.
+La tesis depende de que el crecimiento se traduzca en retención, venta cruzada y mejora de rentabilidad, y no solo en expansión de ingresos.
 
 ## 6. Riesgos y Contra-Tesis
 
-**Caso bajista:** CrowdStrike podría no convertir el crecimiento en rentabilidad operativa sostenible, y su crecimiento futuro podría estar sobrevalorado por el mercado. La investigación no ofrece evidencia suficiente para afirmar que la cotización esté equivocada en ninguna dirección.
+**Caso bajista.** El mercado podría estar asignando expectativas exigentes a una empresa que, en las cifras aportadas por AOIF, todavía presenta margen operativo y ROIC negativos. Una desaceleración del crecimiento o presión competitiva sobre precios y márgenes podría debilitar la conversión de crecimiento en rentabilidad. DDD también identifica la cobertura de intereses de 0x como una señal de riesgo; su relación con la caja neta positiva reportada requiere aclaración.
 
-**Riesgos clave:**
+**Riesgos identificados**
+- Competencia intensa que presione precios, retención o venta cruzada de módulos: impacto alto; probabilidad alta según AOIF.
+- Incidente de seguridad o interrupción del servicio que afecte confianza, reputación o continuidad operativa: impacto alto; probabilidad media según AOIF.
+- Desaceleración macroeconómica del gasto en ciberseguridad.
+- Dependencia del crecimiento de ingresos para sostener márgenes.
+- Competidores con precios más bajos. [AOIF, riesgos; DDD, riesgos y falsadores]
 
-1. **Rentabilidad operativa:** el EBIT TTM fue de –USD 133,18 millones al 2026-07-31, pese al FCF positivo informado para el período. AOIF también reporta margen operativo de –2,47% y ROIC de –14,1%, aunque sin especificar el período y los inputs de cálculo.
-2. **Competencia:** la presión de proveedores especializados y grandes plataformas podría afectar precios, retención y expansión de módulos. AOIF califica este riesgo de impacto alto y probabilidad alta.
-3. **Ejecución financiera:** no está demostrado que el crecimiento pueda traducirse en rentabilidad operativa sostenida. AOIF califica este riesgo de impacto alto y probabilidad media.
-4. **Expectativas y volatilidad:** el precio observado subió 84,48% en los 12 meses terminados el 2026-10-30; la volatilidad a 90 días fue de 67,60% en el período informado. La combinación puede elevar el riesgo de una corrección si el crecimiento o la rentabilidad decepcionan.
-5. **Dilución:** no se puede evaluar porque falta una serie comparable de acciones diluidas.
-6. **Moat no cuantificado:** la investigación califica la amplitud del moat como estrecha; no se proporcionan datos que permitan comprobar si la integración de Falcon produce ventajas persistentes de retención o precios.
-
-**Triggers de falsación de la tesis alcista:**
-
-- La serie de ingresos deja de crecer o el FCF comparable se contrae de forma sostenida.
-- La generación de FCF no se acompaña de mejora del EBIT y de la utilidad neta.
-- Las métricas de retención, expansión o adopción por módulo —cuando se obtengan— muestran deterioro sostenido.
-- La evolución de acciones diluidas revela una dilución material que reduzca la participación económica por acción.
+**Falsadores y señales de revisión**
+- Desaceleración general del gasto en ciberseguridad o pérdida de capacidad de retener y expandir clientes.
+- Crecimiento de ingresos inferior a las hipótesis de los escenarios recibidos.
+- Margen bruto por debajo de 70% en el escenario bajista de DDD, o deterioro de márgenes por mayores costos.
+- Para cuestionar el escenario bajista: resultados con crecimiento de ingresos superior a 30% interanual y margen bruto sostenido por encima de 73%, según los falsadores definidos por DDD. Estos umbrales son condiciones analíticas, no previsiones confirmadas.
 
 ## 7. Catalizadores y Timeline
 
-| Catalizador / hito | Fecha esperada | Impacto potencial | Evidencia y limitaciones |
+No se proporcionan fechas esperadas para eventos corporativos concretos. Por ello, los catalizadores siguientes deben entenderse como temas de seguimiento, no como eventos con calendario confirmado.
+
+| Catalizador | Horizonte conocido | Impacto potencial | Indicadores de seguimiento |
 |---|---|---|---|
-| Publicación de resultados y actualización de ingresos | Próximo informe financiero; fecha no facilitada | Alto: confirmaría o debilitaría la continuidad del crecimiento | La serie disponible muestra crecimiento entre FY 2023 y FY 2026, pero no se proporcionan fechas de próximos resultados |
-| Evolución de FCF y su conciliación con EBIT | Próximo período financiero disponible; fecha no facilitada | Alto: permitiría evaluar la calidad y conversión de caja | FCF TTM de USD 1.609–1.610 millones frente a EBIT TTM negativo al 2026-07-31 |
-| Mejora del resultado operativo | Sin fecha específica; a monitorizar en próximos períodos | Alto: apoyaría la conversión del crecimiento en rentabilidad | Es una condición central de la tesis y un falsador si no se materializa |
-| Retención, expansión y adopción de módulos | Sin fecha específica; depende de divulgación de la compañía | Alto: permitiría validar la economía de suscripciones y el crecimiento dentro de clientes | Las métricas no están incluidas en el paquete |
-| Consenso de precio objetivo | Referencia al 2026-11-20, no evento futuro | Contextual: sirve como referencia de expectativas, no como catalizador empresarial | Cotización de USD 250,43 al 2026-10-30 y consenso medio de USD 251 según DDD |
-| Rango de escenarios de analistas | Horizonte al 2027-11-20 | Contextual: muestra dispersión de expectativas, no valor intrínseco | Anclas de USD 132 (BEAR) y USD 325 (BULL); no son estimaciones propias |
+| Expansión de la base de clientes en la nube | Sin fecha indicada | Alto, según DDD | Crecimiento de ingresos, incorporación de clientes y expansión de módulos. |
+| Adopción de módulos de seguridad de identidad | Sin fecha indicada | Medio, según DDD | Adopción, retención y venta cruzada. |
+| Nuevas soluciones de protección de cargas de trabajo en la nube | Sin fecha indicada | Posible catalizador de cambio según DDD | Lanzamientos, adopción comercial y contribución a ingresos y márgenes. |
+| Resultados financieros y evolución de rentabilidad | Próxima publicación no especificada | Relevante para validar la tesis | Crecimiento recurrente, márgenes bruto y operativo, ROIC y FCF. |
+
+Las previsiones deben revisarse frente a resultados publicados; los materiales no contienen fechas de próximos resultados ni un calendario de lanzamientos.
 
 ## 8. Marco de Valoración
 
-No hay base suficiente en el material disponible para estimar con rigor un valor intrínseco. DDD señala que el consenso medio de precio objetivo era de USD 251 al 2026-11-20, frente a una cotización observada de USD 250,43 al 2026-10-30. La proximidad entre ambas cifras no demuestra que la acción esté correctamente valorada ni que el consenso sea una estimación fiable del valor.
+**Limitación principal:** AOIF concluye que el valor intrínseco no puede estimarse con fiabilidad con la información disponible. Faltan precio y capitalización verificables, deuda y caja detalladas, acciones diluidas, flujo de caja normalizado y supuestos suficientes. También reporta margen de seguridad insuficiente.
 
-DDD proporciona escenarios con horizonte al 2027-11-20:
+DDD incluye referencias de consenso y escenarios a doce meses, pero no constituyen una valoración intrínseca reproducible:
 
-| Escenario | Precio objetivo | Interpretación |
+| Referencia / escenario | Precio objetivo | Interpretación y supuestos recibidos |
 |---|---:|---|
-| BEAR | USD 132 | Extremo bajo observado en el rango de objetivos de analistas; no es una valoración intrínseca propia |
-| BULL | USD 325 | Extremo alto observado en el rango de objetivos de analistas; no es una valoración intrínseca propia |
+| Consenso medio | US$248,59 | Dato reportado por DDD; no se incluye fuente explícita del consenso. |
+| Consenso bajo / escenario BEAR | US$174,00 | Hipótesis de desaceleración del crecimiento hacia ~20% y margen bruto inferior a 70%. |
+| Consenso alto | US$320,00 | DDD lo describe como reflejo de expectativas de crecimiento continuo; no aporta supuestos detallados. |
+| Precio actual usado en DDD | US$250,43 | Referencia recibida, sin fecha o fuente de precio verificable en el material. |
+| Escenario BASE | US$248,59 | Supone crecimiento cercano a 35% y margen bruto alrededor de 75%; los soportes de precio figuran como nulos en el análisis recibido. |
 
-AOIF informa PER de 6.604,28 y EV/EBITDA de 2.298,57, pero no se proporcionan los inputs, fechas o metodología. Dadas las pérdidas operativas informadas y la falta de datos de cálculo, esos ratios no deben interpretarse como medidas fiables de valoración sin verificar su definición y base. AOIF también informa FCF yield de 0, pero sin precio y cálculo verificables en el paquete.
+Estas cifras deben tratarse como referencias suministradas por DDD, no como precios objetivo propios ni como estimaciones verificadas. La discrepancia entre el crecimiento de ingresos de 25,85% reportado por AOIF y el crecimiento cercano a 35% supuesto en el escenario base exige reconciliar periodo y metodología.
 
-**Metodología apropiada para investigación posterior:**
-
-- Priorizar un modelo de flujo de caja descontado o múltiplos de valor empresarial sobre ingresos/FCF solo después de validar la conversión de caja, la compensación basada en acciones y la dilución.
-- Incorporar escenarios de crecimiento, margen operativo, FCF, reinversión y número diluido de acciones.
-- Contrastar los resultados con un análisis de sensibilidad para crecimiento, márgenes y tasa de descuento.
-- Evitar tratar los objetivos de analistas como valor intrínseco y no inferir un margen de seguridad con los datos actuales.
+**Metodología apropiada para una investigación posterior:** valoración por flujo de caja descontado con escenarios, complementada por múltiplos de empresas comparables, solo después de reconstruir FCF normalizado, dilución, caja y deuda, coste de capital y trayectoria de márgenes. La sensibilidad debería concentrarse en crecimiento de ingresos, margen operativo/FCF, retención y costes de adquisición, así como en la tasa de descuento. Con la evidencia actual no procede presentar un valor intrínseco ni una sensibilidad numérica propia.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cómo evolucionan la retención, la expansión de clientes, los ingresos recurrentes y la adopción por módulo?
-2. ¿Qué explica la diferencia entre EBIT TTM negativo y FCF TTM positivo? ¿Cuál es la contribución de compensación basada en acciones, partidas no monetarias y capital de trabajo?
-3. ¿El FCF informado es comparable entre períodos y consistente con la definición usada en los estados financieros?
-4. ¿Cómo evolucionan el EBIT, el margen operativo y la utilidad neta a medida que crecen los ingresos?
-5. ¿Cuál es el capital empleado y qué retornos genera la reinversión? ¿Se puede reconciliar el ROIC negativo reportado por AOIF con estados financieros y período definidos?
-6. ¿Cuál es la evolución de acciones diluidas y de la compensación basada en acciones? ¿Qué impacto tienen sobre el valor por acción?
-7. ¿Cuál es la composición de deuda, efectivo y otros compromisos financieros?
-8. ¿Qué métricas directas respaldan la calificación de CrowdStrike como líder y la evaluación de moat estrecho?
-9. ¿Cómo se comparan retención, precios, expansión de productos y márgenes con proveedores relevantes? El material disponible no identifica comparables directos.
-10. ¿Cuál es la composición del consejo, la independencia de sus miembros, los incentivos de la dirección y la propiedad de insiders?
-11. ¿Qué período y metodología sustentan el crecimiento de ingresos de 24,3%, el margen operativo de –2,47%, el ROIC de –14,1% y los ratios de valoración informados por AOIF?
-12. ¿Cómo se reconcilian las cifras de FCF de USD 1.609 millones y USD 1.610 millones reportadas para el TTM al 2026-07-31?
+1. ¿Qué periodo y definición corresponden al crecimiento de ingresos de 25,85% de AOIF y al CAGR de tres años cercano a 36,9% mencionado por DDD? El cálculo del CAGR figura como no disponible por falta de referencias explícitas a sus inputs.
+2. ¿Cuál es la serie verificable de ingresos, margen bruto, margen operativo, ROIC y FCF, y cómo evolucionan por trimestre o ejercicio?
+3. ¿Qué explica la cobertura de intereses de 0x, y es comparable con la caja neta positiva y el current ratio de 1,59 reportados por DDD?
+4. ¿Cuáles son la deuda, caja, vencimientos, acciones diluidas y capitalización bursátil actuales? No se incluyen cifras para validarlos.
+5. ¿Qué proporción de ingresos procede de suscripciones, servicios, clientes existentes y venta cruzada de módulos?
+6. ¿Cómo evolucionan retención, renovaciones, clientes que adoptan varios módulos y exposición a grandes clientes? Los materiales identifican estas áreas como relevantes, pero no aportan métricas.
+7. ¿Qué evidencia cuantitativa respalda la posición de liderazgo y el moat estrecho descritos por AOIF?
+8. ¿Cómo se comparan producto, precios, retención y crecimiento con otros proveedores? Los materiales no contienen una comparación competitiva detallada.
+9. ¿Cuáles son la propiedad de insiders, los incentivos ejecutivos, la composición del consejo y los resultados de asignación de capital?
+10. ¿Cuáles son las fechas de próximos resultados y lanzamientos, y qué metas públicas permitirían evaluar los catalizadores de nube e identidad?
+11. ¿Qué fuente y metodología respaldan los datos de consenso, los múltiplos reportados por AOIF y los escenarios de precio de DDD?
 
-**Referencias disponibles en los inputs de investigación:**
-
-- StockAnalysis, estadísticas de CRWD: [https://stockanalysis.com/stocks/CRWD/statistics/](https://stockanalysis.com/stocks/CRWD/statistics/) (current ratio, 2026-07-31, según DDD).
-- DDD cita también estadísticas y estados financieros de StockAnalysis al 2026-07-31 y una serie financiera FY 2023–FY 2026, pero no proporciona enlaces específicos adicionales.
-- AOIF y DDD: análisis y métricas incluidos en los paquetes de investigación facilitados; no se proporcionaron enlaces a sus documentos de origen.
+**Estado de decisión:** AOIF deja la recomendación como `PENDIENTE_DECISION_BOARD`. La evidencia disponible respalda investigar una compañía de crecimiento con una plataforma SaaS amplia, pero no permite cerrar una valoración fiable ni resolver las incertidumbres sobre rentabilidad, cobertura de intereses y métricas de retención.
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[AAPL|Apple Inc.]], [[ACN|Accenture plc]], [[ADBE|Adobe Inc.]], [[ADI|Analog Devices, Inc.]], [[ADP|Automatic Data Processing, Inc.]], [[ALAB|Astera Labs, Inc.]], [[AMAT|Applied Materials, Inc.]], [[AMD|Advanced Micro Devices, Inc.]], [[ARM|Arm Holdings plc]], [[ASML|ASML Holding N.V.]], [[AVGO|Broadcom Inc.]], [[BB|BlackBerry Limited]], [[CLS|Celestica Inc.]], [[CRM|Salesforce, Inc.]], [[NVDA|NVIDIA Corporation]]
-- **Same Industry**: [[BB|BlackBerry Limited]]
+- **Same Sector**: [[AAPL|Apple Inc.]], [[ACN|Accenture plc]], [[ADBE|Adobe Inc.]], [[ADI|Analog Devices, Inc.]], [[ADP|Automatic Data Processing, Inc.]], [[ALAB|Astera Labs, Inc.]], [[AMAT|Applied Materials, Inc.]], [[AMD|Advanced Micro Devices, Inc.]], [[ARM|Arm Holdings plc]], [[ASML|ASML Holding N.V.]], [[AVGO|Broadcom Inc.]], [[BB|BlackBerry Limited]], [[CLS|Celestica Inc.]], [[CRM|Salesforce, Inc.]], [[CSCO|Cisco Systems, Inc.]], [[DOCU|DocuSign, Inc.]], [[GRMN|Garmin Ltd.]], [[HPQ|HP Inc.]], [[MSFT|Microsoft Corporation]], [[MSI|Motorola Solutions, Inc.]], [[NVDA|NVIDIA Corporation]], [[PANW|Palo Alto Networks, Inc.]], [[SNOW|Snowflake Inc.]], [[SONY|Sony Group Corporation]], [[SWKS|Skyworks Solutions, Inc.]], [[TSM|Taiwan Semiconductor Manufacturing Company Limited]], [[TWLO|Twilio Inc.]], [[TXN|Texas Instruments Incorporated]], [[VRSN|VeriSign, Inc.]], [[XYZ|Block, Inc.]]
+- **Same Industry**: [[BB|BlackBerry Limited]], [[MSFT|Microsoft Corporation]], [[PANW|Palo Alto Networks, Inc.]], [[TWLO|Twilio Inc.]], [[VRSN|VeriSign, Inc.]], [[XYZ|Block, Inc.]]

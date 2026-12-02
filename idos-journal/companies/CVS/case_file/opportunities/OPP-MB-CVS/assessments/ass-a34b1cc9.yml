@@ -1,0 +1,32 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación requerida'
+- 'Market error: No se puede validar un error de valoración: el rango de analistas
+  es una referencia observada, no una valoración intrínseca, y el paquete no aporta
+  un método defendible con inputs suficientes.'
+- 'Thesis: CVS combina beneficios de salud, servicios de farmacia y soluciones de
+  salud en Estados Unidos, según la descripción disponible. La tesis a investigar
+  es si el crecimiento de FCF observado en TTM hast'
+generated_at: '2026-12-02T08:45:25.239717-03:00'
+id: ass-a34b1cc9
+recommendation: REVIEW
+risks:
+- implicacion: Sin ratio net debt/EBITDA validado no se puede evaluar el apalancamiento
+    frente al umbral configurado.
+  riesgo: 'Endeudamiento: el net cash reportado es negativo en USD 62,348 millones
+    al 2026-06-30.'
+- implicacion: La serie respalda una erosión histórica, aunque el TTM al 2026-06-30
+    sube a 13.64%.
+  riesgo: El margen bruto reportado bajó de 16.68% en FY 2022 a 13.29% en FY 2025.
+- implicacion: No hay explicación causal ni desglose suficiente en el paquete para
+    atribuir la variabilidad.
+  riesgo: 'El ingreso neto reportado varió entre ejercicios: USD 8,344 millones en
+    FY 2023 y USD 1,768 millones en FY 2025.'
+- implicacion: Esas dimensiones permanecen abiertas y no deben inferirse de métricas
+    incompletas.
+  riesgo: El paquete no aporta datos suficientes para validar dilución, cobertura
+    de intereses o runway de FCF negativo.
+score: 55
+status: COMPLETED
+version: '3.0'

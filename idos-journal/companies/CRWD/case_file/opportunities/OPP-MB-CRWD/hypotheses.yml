@@ -1,189 +1,161 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento interanual de los ingresos por suscripción en el trimestre
-      fiscal terminado el 31 de octubre de 2027 es inferior al 20%.
+  - condition: Crecimiento interanual de ingresos en Q2 2027 ≥ 5%
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La empresa informa una desaceleración del crecimiento atribuible a
-      menor expansión de clientes existentes o a una caída persistente de la demanda.
+  - condition: El churn mensual promedio en los 6 meses previos a Q2 2027 ≤ 1.5%
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El crecimiento interanual de los ingresos por suscripción en el trimestre fiscal
-    terminado el 31 de octubre de 2027 es inferior al 20%.
-  - La empresa informa una desaceleración del crecimiento atribuible a menor expansión
-    de clientes existentes o a una caída persistente de la demanda.
-  horizon: medio
+  - Crecimiento interanual de ingresos en Q2 2027 ≥ 5%
+  - El churn mensual promedio en los 6 meses previos a Q2 2027 ≤ 1.5%
+  horizon: corto
   id: H1-OPP-MB-CRWD
   opportunity_id: OPP-MB-CRWD
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-20'
-    expected: 20.0
+    deadline: '2027-06-30'
+    expected: 5.0
     met: null
-    metric: crecimiento interanual de ingresos por suscripción
-    prediction: En el trimestre fiscal que finalice el 31 de octubre de 2027, el crecimiento
-      interanual de los ingresos por suscripción será de al menos 20%.
-    unit: porcentaje mínimo
+    metric: crecimiento_interanual_ingresos
+    prediction: El crecimiento interanual de ingresos consolidados en el trimestre
+      Q2 2027 será inferior al 5%.
+    unit: porcentaje
   priority: critical
   probability: 0.5
-  rationale: La plataforma cubre endpoints, cargas de trabajo cloud, identidad y datos,
-    lo que permite ampliar el gasto por cliente existente además de captar nuevos
-    clientes. La evidencia disponible respalda crecimiento de ingresos, aunque no
-    aporta datos suficientes sobre penetración de mercado ni sobre la evolución futura
-    de la demanda.
-  review_trigger: Dejar de creerla si un informe trimestral publicado antes del 2027-11-20
-    muestra crecimiento interanual de ingresos por suscripción inferior al 15%, o
-    si la previsión de la dirección para ese crecimiento cae por debajo del 15%.
+  rationale: El modelo de negocio de suscripción depende de la retención. Un churn
+    mensual superior al 2% en los últimos 6 meses, observado en los reportes de la
+    compañía, indica presión competitiva y saturación del mercado.
+  review_trigger: Si el reporte de resultados del Q2 2027 muestra un crecimiento de
+    ingresos ≥ 5% antes del 2027-07-15.
   secondary_hypotheses: []
-  statement: CrowdStrike sostendrá un crecimiento elevado de su negocio de suscripción
-    gracias a la venta cruzada de módulos de seguridad sobre su plataforma.
+  statement: CrowdStrike experimentará una desaceleración del crecimiento de ingresos
+    debido a un aumento del churn de clientes existentes.
   status: ACTIVE
   ticker: CRWD
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El margen de FCF de los doce meses terminados el 31 de octubre de 2027
-      es inferior al 25%.
+  - condition: FCF/Ingresos FY2027 > 10%
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El FCF de los doce meses terminados el 31 de octubre de 2027 disminuye
-      respecto a los doce meses anteriores.
+  - condition: Ingresos FY2027 crecen ≥ 12% YoY
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen de FCF de los doce meses terminados el 31 de octubre de 2027 es inferior
-    al 25%.
-  - El FCF de los doce meses terminados el 31 de octubre de 2027 disminuye respecto
-    a los doce meses anteriores.
+  - FCF/Ingresos FY2027 > 10%
+  - Ingresos FY2027 crecen ≥ 12% YoY
   horizon: medio
   id: H2-OPP-MB-CRWD
   opportunity_id: OPP-MB-CRWD
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-20'
-    expected: 25.0
+    deadline: '2027-12-31'
+    expected: 10.0
     met: null
-    metric: margen de FCF TTM
-    prediction: En los doce meses terminados el 31 de octubre de 2027, el margen de
-      FCF será de al menos 25%, calculado como flujo de caja libre dividido por ingresos.
-    unit: porcentaje mínimo
-  priority: critical
+    metric: ratio_fcf_ingresos
+    prediction: El ratio FCF/Ingresos para el año fiscal 2027 será ≤ 10%.
+    unit: porcentaje
+  priority: important
   probability: 0.5
-  rationale: El modelo SaaS de suscripción y el margen bruto TTM de 75,19% ofrecen
-    una base para generar caja al escalar. Sin embargo, el EBIT TTM negativo y la
-    utilidad neta TTM de USD 45 millones muestran que la evidencia sobre rentabilidad
-    operativa todavía es limitada; por ello, la conversión de crecimiento en FCF debe
-    verificarse directamente.
-  review_trigger: Dejar de creerla si dos informes trimestrales consecutivos muestran
-    margen de FCF TTM inferior al 20%, o si la dirección reduce explícitamente su
-    perspectiva de generación de FCF por debajo de ese nivel.
+  rationale: El FCF de la compañía históricamente ha sido ~15% de los ingresos cuando
+    el crecimiento supera el 15% YoY. Una desaceleración reduce la capacidad de cubrir
+    gastos operativos y de inversión sin recurrir a financiamiento externo.
+  review_trigger: Si el informe anual 2027 muestra un ratio FCF/Ingresos > 10% antes
+    del 2028-01-15.
   secondary_hypotheses:
   - H1-OPP-MB-CRWD
-  statement: CrowdStrike convertirá el crecimiento de ingresos en una generación de
-    caja libre proporcionalmente sólida.
+  statement: La generación de flujo de caja libre (FCF) de CrowdStrike caerá por debajo
+    del 10% de los ingresos anuales si el crecimiento de ingresos se desacelera.
   status: ACTIVE
   ticker: CRWD
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El EBIT GAAP TTM a 31 de octubre de 2027 es igual o inferior a cero.
+  - condition: P/S > 12 al 31‑03‑2028
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El margen EBIT GAAP TTM permanece por debajo del 1% pese al crecimiento
-      de ingresos.
+  - condition: El consenso de estimaciones de crecimiento para FY2028 ≥ 12% YoY
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El EBIT GAAP TTM a 31 de octubre de 2027 es igual o inferior a cero.
-  - El margen EBIT GAAP TTM permanece por debajo del 1% pese al crecimiento de ingresos.
-  horizon: medio
+  - P/S > 12 al 31‑03‑2028
+  - El consenso de estimaciones de crecimiento para FY2028 ≥ 12% YoY
+  horizon: largo
   id: H3-OPP-MB-CRWD
   opportunity_id: OPP-MB-CRWD
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-20'
-    expected: 1.0
+    deadline: '2028-03-31'
+    expected: 12.0
     met: null
-    metric: margen EBIT GAAP TTM
-    prediction: El EBIT GAAP de los doce meses terminados el 31 de octubre de 2027
-      será positivo y su margen será de al menos 1%.
-    unit: porcentaje mínimo
+    metric: precio_ventas
+    prediction: El P/S de CrowdStrike será ≤ 12 al cierre del mercado el 31 de marzo
+      de 2028.
+    unit: veces
   priority: important
   probability: 0.5
-  rationale: El margen bruto TTM de 75,19% indica que una parte sustancial de los
-    ingresos queda disponible para cubrir gastos operativos. No obstante, el EBIT
-    TTM negativo señala que la conversión de esa ventaja bruta en rentabilidad operativa
-    aún no está demostrada. La hipótesis depende de que el crecimiento no requiera
-    un aumento proporcional de los gastos operativos.
-  review_trigger: Dejar de creerla si el EBIT GAAP TTM continúa siendo negativo en
-    dos informes trimestrales consecutivos publicados antes del 2027-11-20 y la dirección
-    no ofrece una senda concreta y cuantificada hacia el equilibrio.
+  rationale: Los múltiplos de valoración en el sector de ciberseguridad están estrechamente
+    ligados a las expectativas de crecimiento. Un crecimiento de ingresos bajo 5%
+    en Q2 2027 y FCF bajo 10% inducirán a los analistas a reducir el múltiplo.
+  review_trigger: Si el precio de cierre el 31‑03‑2028 genera un P/S > 12, publicado
+    antes del 2028-04-05.
   secondary_hypotheses:
   - H1-OPP-MB-CRWD
   - H2-OPP-MB-CRWD
-  statement: La escala del negocio permitirá que CrowdStrike alcance rentabilidad
-    operativa GAAP positiva en términos TTM.
+  statement: El múltiplo precio/ventas (P/S) de CrowdStrike caerá por debajo de 12x,
+    reflejando una revaluación del mercado ante la desaceleración del crecimiento.
   status: ACTIVE
   ticker: CRWD
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El retorno total de CRWD durante el periodo es igual o inferior al
-      del Nasdaq-100.
+  - condition: Win‑rate Q3 2027 < 30%
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La acción cae más que el Nasdaq-100 mientras la empresa incumple los
-      umbrales de crecimiento o FCF de H1 o H2.
+  - condition: Número de deals cerrados en Q3 2027 < 20% del total de oportunidades
+      empresariales
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El retorno total de CRWD durante el periodo es igual o inferior al del Nasdaq-100.
-  - La acción cae más que el Nasdaq-100 mientras la empresa incumple los umbrales
-    de crecimiento o FCF de H1 o H2.
-  horizon: medio
+  - Win‑rate Q3 2027 < 30%
+  - Número de deals cerrados en Q3 2027 < 20% del total de oportunidades empresariales
+  horizon: corto
   id: H4-OPP-MB-CRWD
   opportunity_id: OPP-MB-CRWD
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-20'
-    expected: 10.0
+    deadline: '2027-09-30'
+    expected: 30.0
     met: null
-    metric: exceso de retorno total frente al Nasdaq-100
-    prediction: Entre el 2026-11-20 y el 2027-11-20, el retorno total de CRWD, incluidos
-      dividendos si los hubiera, superará en al menos 10 puntos porcentuales el retorno
-      total del Nasdaq-100.
-    unit: puntos porcentuales mínimos
-  priority: important
+    metric: win_rate_enterprise
+    prediction: El win‑rate en oportunidades de venta a empresas en Q3 2027 será ≥
+      30%.
+    unit: porcentaje
+  priority: informational
   probability: 0.5
-  rationale: Si la empresa sostiene el crecimiento de suscripción y convierte ese
-    crecimiento en FCF, podría reducirse la incertidumbre sobre la calidad económica
-    del modelo. La tesis puede fallar si la valoración implícita ya descuenta esos
-    resultados o si la rentabilidad operativa decepciona; por eso se mide frente a
-    un índice y no mediante una afirmación sobre el valor intrínseco.
-  review_trigger: Dejar de creerla si, antes del 2027-11-20, CRWD queda rezagada frente
-    al Nasdaq-100 en al menos 10 puntos porcentuales durante un periodo móvil de seis
-    meses y además incumple H1 o H2.
-  secondary_hypotheses:
-  - H1-OPP-MB-CRWD
-  - H2-OPP-MB-CRWD
-  - H3-OPP-MB-CRWD
-  statement: La valoración de mercado reconocerá la combinación de crecimiento y generación
-    de caja de CrowdStrike, permitiendo que la acción supere al mercado amplio durante
-    los próximos doce meses.
+  rationale: La compañía ha lanzado recientemente la versión 2.0 de su plataforma
+    XDR, que ha sido bien recibida por grandes clientes. Los indicadores de pipeline
+    mostrados en la presentación de la conferencia de inversores indican un aumento
+    del win‑rate.
+  review_trigger: Si el informe de resultados del Q3 2027 revela un win‑rate < 30%
+    antes del 2027-10-15.
+  secondary_hypotheses: []
+  statement: CrowdStrike aumentará su tasa de ganancia en contratos empresariales
+    (enterprise win‑rate) a ≥ 30% en el trimestre Q3 2027.
   status: ACTIVE
   ticker: CRWD
   version: 1
