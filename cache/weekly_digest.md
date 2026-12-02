@@ -1,46 +1,54 @@
 # IDOS DDD Research Digest
 
-_Generado: 2026-12-02 05:46 AR _
+_Generado: 2026-12-02 06:01 AR _
 
 ## Resumen
 
-- 🟢 **Oportunidades procesadas:** 3
-- ✅ **Assessment completados:** 3
+- 🟢 **Oportunidades procesadas:** 4
+- ✅ **Assessment completados:** 4
 - 🔖 **Approved:** 0
 - 🔴 **Errores:** 0
-- 📊 **Total encontradas:** 3
+- 📊 **Total encontradas:** 4
 
 ### STEP 2 - Research (DDD + AOIF + Hypothesis)
 
-- ✅ **ABEV** (OPP-MB-ABEV): score=87, class=?
-- ✅ **ABNB** (OPP-20261023-003): score=67, class=?
-- ✅ **ABNB** (OPP-MB-ABNB): score=58, class=?
+- ✅ **ABT** (OPP-20261023-004): score=78, class=?
+- ✅ **ACN** (OPP-20261023-005): score=61, class=?
+- ✅ **ADBE** (OPP-20261023-006): score=65, class=?
+- ✅ **ADI** (OPP-20261023-007): score=62, class=?
 
 ### STEP 3-7 - Assessment Pipeline
 
-- ⚠️ **ABEV**
-  - Opp: [OPP-MB-ABEV]
-  - Conviction: 64/100 | Rec: BLOCKED
-  - Scores: Business: 68 | Valuation: 60 | Recovery: 56 | Risk: 80 | Portfolio: 50
+- ⚠️ **ABT**
+  - Opp: [OPP-20261023-004]
+  - Conviction: 56/100 | Rec: BLOCKED
+  - Scores: Business: 54 | Valuation: 50 | Recovery: 58 | Risk: 70 | Portfolio: 50
   - Rules BLOCKED:
-    - 🚫 RULE-001: Business quality: 68/70
-    - 🚫 RULE-005: Conviction: 64/65
-- ⚠️ **ABNB**
-  - Opp: [OPP-20261023-003]
+    - 🚫 RULE-001: Business quality: 54/70
+    - 🚫 RULE-005: Conviction: 56/65
+    - 🚫 RULE-008: B/R 2.5:1 ❌ (Bull +24.0% / Bear -9.4%)
+- ⚠️ **ACN**
+  - Opp: [OPP-20261023-005]
+  - Conviction: 62/100 | Rec: BLOCKED
+  - Scores: Business: 64 | Valuation: 60 | Recovery: 60 | Risk: 70 | Portfolio: 50
+  - Rules BLOCKED:
+    - 🚫 RULE-001: Business quality: 64/70
+    - 🚫 RULE-005: Conviction: 62/65
+    - 🚫 RULE-008: B/R 1.1:1 ❌ (Bull +31.8% / Bear -28.4%)
+- ⚠️ **ADBE**
+  - Opp: [OPP-20261023-006]
   - Conviction: 63/100 | Rec: BLOCKED
-  - Scores: Business: 68 | Valuation: 50 | Recovery: 64 | Risk: 80 | Portfolio: 50
+  - Scores: Business: 72 | Valuation: 60 | Recovery: 60 | Risk: 60 | Portfolio: 50
   - Rules BLOCKED:
-    - 🚫 RULE-001: Business quality: 68/70
     - 🚫 RULE-005: Conviction: 63/65
-    - 🚫 RULE-008: B/R 2.9:1 ❌ (Bull +32.8% / Bear -11.1%)
-- ⚠️ **ABNB**
-  - Opp: [OPP-MB-ABNB]
-  - Conviction: 61/100 | Rec: BLOCKED
-  - Scores: Business: 68 | Valuation: 50 | Recovery: 54 | Risk: 80 | Portfolio: 50
+    - 🚫 RULE-008: B/R 1.8:1 ❌ (Bull +67.2% / Bear -37.3%)
+- ⚠️ **ADI**
+  - Opp: [OPP-20261023-007]
+  - Conviction: 60/100 | Rec: BLOCKED
+  - Scores: Business: 66 | Valuation: 50 | Recovery: 60 | Risk: 70 | Portfolio: 50
   - Rules BLOCKED:
-    - 🚫 RULE-001: Business quality: 68/70
-    - 🚫 RULE-005: Conviction: 61/65
-    - 🚫 RULE-008: B/R 2.9:1 ❌ (Bull +32.8% / Bear -11.1%)
+    - 🚫 RULE-001: Business quality: 66/70
+    - 🚫 RULE-005: Conviction: 60/65
 
 ---
 

@@ -1,170 +1,199 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: La tasa de renovación bruta reportada en el trimestre Q2 FY2027 es
-      ≤ 90%
+  - condition: El crecimiento interanual de Digital Media ARR es inferior al 10%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Una tendencia descendente sostenida de la tasa de renovación durante
-      tres trimestres consecutivos
+  - condition: La compañía deja de reportar una métrica comparable y las métricas
+      sustitutas disponibles muestran una desaceleración equivalente o mayor.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La tasa de renovación bruta reportada en el trimestre Q2 FY2027 es ≤ 90%
-  - Una tendencia descendente sostenida de la tasa de renovación durante tres trimestres
-    consecutivos
+  - El crecimiento interanual de Digital Media ARR es inferior al 10%.
+  - La compañía deja de reportar una métrica comparable y las métricas sustitutas
+    disponibles muestran una desaceleración equivalente o mayor.
   horizon: corto
   id: H1-OPP-20261023-006
   opportunity_id: OPP-20261023-006
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-06-30'
-    expected: 92.0
+    deadline: '2027-03-31'
+    expected: 10.0
     met: null
-    metric: tasa_de_renovacion_bruta
-    prediction: La tasa de renovación bruta alcanzará al menos 92% en el trimestre
-      que cierre el 2027-06-30.
-    unit: porcentaje
+    metric: Crecimiento interanual de Digital Media ARR
+    prediction: En los resultados correspondientes al primer trimestre fiscal de 2027,
+      publicados antes del 2027-03-31, Adobe reportará crecimiento interanual de al
+      menos 10% en Digital Media ARR.
+    unit: '% mínimo'
   priority: critical
   probability: 0.5
-  rationale: La integración de IA generativa en Photoshop, Illustrator y otras apps
-    ha sido anunciada y los clientes valoran la mejora de productividad; históricamente,
-    mejoras de producto aumentan la retención. Además, la base de suscriptores está
-    en fase de madurez, lo que favorece la lealtad.
-  review_trigger: Si al cierre del trimestre Q2 FY2027 (2027-03-31) la tasa de renovación
-    bruta está ≤ 90% y no muestra señales de mejora.
+  rationale: La base instalada, los flujos de trabajo integrados y los costes de cambio
+    podrían sostener renovaciones y ventas cruzadas. Sin embargo, la información disponible
+    no demuestra que esas ventajas estén resistiendo actualmente la sustitución o
+    la presión competitiva; la hipótesis se debe contrastar con métricas reportadas.
+  review_trigger: Dejar de creerla si los resultados del primer trimestre fiscal de
+    2027 muestran crecimiento de Digital Media ARR inferior al 10%; si no se publica
+    una métrica comparable antes del 2027-03-31, suspender la evaluación hasta disponer
+    de datos verificables.
   secondary_hypotheses: []
-  statement: Adobe incrementará la tasa de renovación bruta de suscripciones de Creative
-    Cloud gracias a la incorporación de funcionalidades generativas de IA, superando
-    el 92% antes del 2027-06-30.
+  statement: Adobe conservará el crecimiento de su negocio creativo y documental recurrente
+    durante el próximo año, pese a la expansión de herramientas de IA competidoras.
   status: ACTIVE
   ticker: ADBE
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El margen de FCF reportado para FY2028 es < 25%
+  - condition: El crecimiento interanual de ingresos totales del ejercicio fiscal
+      2027 es inferior al 8%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Una caída del margen de FCF de más del 5% respecto al FY2027
+  - condition: El margen operativo no-GAAP del ejercicio fiscal 2027 cae más de 1
+      punto porcentual frente al del ejercicio fiscal 2026.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La dirección atribuye la desaceleración a menor disposición a pagar,
+      canibalización o presión competitiva en productos creativos o documentales.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen de FCF reportado para FY2028 es < 25%
-  - Una caída del margen de FCF de más del 5% respecto al FY2027
+  - El crecimiento interanual de ingresos totales del ejercicio fiscal 2027 es inferior
+    al 8%.
+  - El margen operativo no-GAAP del ejercicio fiscal 2027 cae más de 1 punto porcentual
+    frente al del ejercicio fiscal 2026.
+  - La dirección atribuye la desaceleración a menor disposición a pagar, canibalización
+    o presión competitiva en productos creativos o documentales.
   horizon: medio
   id: H2-OPP-20261023-006
   opportunity_id: OPP-20261023-006
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-12-31'
-    expected: 30.0
+    deadline: '2027-12-02'
+    expected: 8.0
     met: null
-    metric: margen_fcf
-    prediction: El margen de FCF será ≥ 30% en el FY2028.
-    unit: porcentaje
-  priority: important
+    metric: Crecimiento interanual de ingresos totales en el ejercicio fiscal 2027
+    prediction: En el ejercicio fiscal 2027, Adobe reportará crecimiento interanual
+      de ingresos totales de al menos 8%, sin reducir su margen operativo no-GAAP
+      respecto al ejercicio fiscal 2026.
+    unit: '% mínimo'
+  priority: critical
   probability: 0.5
-  rationale: Una mayor retención reduce costos de adquisición; la automatización de
-    procesos internos y la monetización de IA generan ingresos de alto margen. Adobe
-    históricamente mantiene márgenes operativos superiores al 35%, lo que sugiere
-    capacidad para elevar el FCF.
-  review_trigger: Si al cierre del Q4 FY2028 (2028-12-31) el margen de FCF es < 25%
-    y la tendencia es a la baja.
+  rationale: Si las funciones de IA mejoran los flujos de trabajo y se incorporan
+    a planes o créditos de pago, pueden elevar la retención, las ventas cruzadas o
+    el ingreso por cliente. La evidencia suministrada no cuantifica aún la contribución
+    incremental de IA, por lo que el crecimiento agregado de ingresos será una comprobación
+    indirecta y no una atribución causal definitiva.
+  review_trigger: Dejar de creerla cuando Adobe publique los resultados del ejercicio
+    fiscal 2027 si el crecimiento de ingresos es inferior al 8% o el margen operativo
+    no-GAAP cae más de 1 punto porcentual respecto al ejercicio fiscal 2026.
   secondary_hypotheses:
   - H1-OPP-20261023-006
-  statement: El margen de flujo de caja libre (FCF/Ingresos) de Adobe superará el
-    30% al cierre del ejercicio fiscal 2028 (2028-12-31) impulsado por mayores renovaciones
-    y eficiencias operativas.
+  statement: La integración de IA en los productos de Adobe permitirá sostener el
+    crecimiento de ingresos, en vez de limitarse a sustituir funciones existentes
+    sin ampliar el gasto de los clientes.
   status: ACTIVE
   ticker: ADBE
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: EV/EBITDA permanece > 22 al 2028-06-30
+  - condition: El flujo de caja libre dividido por los ingresos del ejercicio fiscal
+      2027 es inferior al 30%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El múltiplo sube a > 24 en cualquier punto antes del 2028-12-31
+  - condition: La compañía presenta flujo de caja libre negativo en el ejercicio fiscal
+      2027.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - EV/EBITDA permanece > 22 al 2028-06-30
-  - El múltiplo sube a > 24 en cualquier punto antes del 2028-12-31
-  horizon: largo
+  - El flujo de caja libre dividido por los ingresos del ejercicio fiscal 2027 es
+    inferior al 30%.
+  - La compañía presenta flujo de caja libre negativo en el ejercicio fiscal 2027.
+  horizon: medio
   id: H3-OPP-20261023-006
   opportunity_id: OPP-20261023-006
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-12-31'
-    expected: 20.0
+    deadline: '2027-12-02'
+    expected: 30.0
     met: null
-    metric: EV/EBITDA
-    prediction: EV/EBITDA será ≤ 20 al cierre del 2028-12-31.
-    unit: veces
+    metric: Flujo de caja libre como porcentaje de ingresos
+    prediction: En el ejercicio fiscal 2027, el flujo de caja libre de Adobe será
+      al menos 30% de los ingresos totales del mismo ejercicio.
+    unit: '% mínimo'
   priority: important
   probability: 0.5
-  rationale: Los analistas están sobrevalorando a Adobe basándose en múltiplos de
-    software de crecimiento rápido, sin ajustar por su alta generación de caja y márgenes
-    estables. Una mayor claridad sobre la monetización de IA y la sinergia con Figma
-    reducirá la prima de valoración.
-  review_trigger: Si el 30 de junio de 2028 (2028-06-30) el EV/EBITDA está > 22, indicando
-    que el mercado no ha ajustado la valoración.
+  rationale: El contexto indica que Adobe ha reportado rentabilidad y caja, pero no
+    aporta cifras suficientes para evaluar su trayectoria ni para concluir que la
+    cotización esté infravalorada. Una conversión persistente de ingresos en flujo
+    de caja libre sería evidencia observable de resiliencia y disciplina de inversión.
+  review_trigger: Dejar de creerla al publicarse los resultados del ejercicio fiscal
+    2027 si el margen de flujo de caja libre es inferior al 30%; si no se publican
+    las cifras necesarias antes del 2027-12-02, mantenerla sin confirmar y no tratarla
+    como validada.
   secondary_hypotheses:
   - H2-OPP-20261023-006
-  statement: El múltiplo EV/EBITDA de Adobe se revaluará a ≤ 20x antes del 2028-12-31,
-    reflejando una corrección de valoración frente a comparables de alto múltiplo.
+  statement: La generación de caja de Adobe seguirá respaldando la calidad financiera
+    del negocio, incluso mientras invierte en IA y compite por retener clientes.
   status: ACTIVE
   ticker: ADBE
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: Los ingresos de Figma representan < 3% del total en el trimestre Q1
-      FY2028
+  - condition: La rentabilidad total de ADBE menos la rentabilidad total del Nasdaq-100
+      es inferior a 10 puntos porcentuales en el periodo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: No hay crecimiento interanual del ingreso de Figma superior al 10%
-      en los últimos dos trimestres
+  - condition: ADBE obtiene una rentabilidad total negativa en el periodo, aunque
+      supere al Nasdaq-100.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Los ingresos de Figma representan < 3% del total en el trimestre Q1 FY2028
-  - No hay crecimiento interanual del ingreso de Figma superior al 10% en los últimos
-    dos trimestres
+  - La rentabilidad total de ADBE menos la rentabilidad total del Nasdaq-100 es inferior
+    a 10 puntos porcentuales en el periodo.
+  - ADBE obtiene una rentabilidad total negativa en el periodo, aunque supere al Nasdaq-100.
   horizon: medio
   id: H4-OPP-20261023-006
   opportunity_id: OPP-20261023-006
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 5.0
+    deadline: '2027-12-02'
+    expected: 10.0
     met: null
-    metric: participacion_ingresos_figma
-    prediction: Ingresos de Figma ≥ 5% del total de ingresos consolidados en el trimestre
-      que cierre el 2028-03-31.
-    unit: porcentaje
-  priority: informational
+    metric: Rentabilidad total de ADBE menos rentabilidad total del Nasdaq-100
+    prediction: Entre el cierre del 2026-12-02 y el cierre del 2027-12-02, la rentabilidad
+      total de ADBE, incluidos dividendos, superará en al menos 10 puntos porcentuales
+      la rentabilidad total del Nasdaq-100.
+    unit: puntos porcentuales mínimo
+  priority: important
   probability: 0.5
-  rationale: Desde la adquisición, Adobe ha lanzado paquetes combinados y funcionalidades
-    cruzadas que facilitan la adopción de Figma dentro del ecosistema Creative Cloud.
-    La tendencia de crecimiento de usuarios de Figma y la estrategia de cross‑selling
-    sugieren una contribución creciente.
-  review_trigger: Si al cierre del Q1 FY2028 (2028-03-31) la participación de ingresos
-    de Figma es < 3% y la tasa de crecimiento anual es ≤ 10%.
+  rationale: La incertidumbre sobre IA y competencia podría haber reducido las expectativas
+    del mercado, mientras que la persistencia de ingresos recurrentes y caja podría
+    favorecer una revisión de esas expectativas. No hay datos de precio, múltiplo
+    o consenso en la información suministrada; por ello, esta es una hipótesis de
+    desempeño relativo, no una afirmación de infravaloración demostrada.
+  review_trigger: Evaluarla al cierre del 2027-12-02; dejar de creerla para ese horizonte
+    si la ventaja de rentabilidad total frente al Nasdaq-100 es inferior a 10 puntos
+    porcentuales. No inferir infravaloración a partir del rendimiento relativo por
+    sí solo.
   secondary_hypotheses:
   - H1-OPP-20261023-006
-  statement: Los ingresos atribuibles a la integración de Figma representarán al menos
-    el 5% del total de ingresos de Adobe antes del 2028-03-31.
+  - H2-OPP-20261023-006
+  - H3-OPP-20261023-006
+  statement: Si Adobe confirma crecimiento recurrente y monetización sin deterioro
+    material de márgenes, su acción ofrecerá una rentabilidad total superior a la
+    del Nasdaq-100 durante los siguientes doce meses.
   status: ACTIVE
   ticker: ADBE
   version: 1

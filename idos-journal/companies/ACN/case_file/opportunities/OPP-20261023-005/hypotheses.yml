@@ -1,173 +1,199 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Los ingresos de IA crecen menos del 10% interanual en Q2‑2027.
+  - condition: El crecimiento de ingresos en moneda constante del ejercicio fiscal
+      2028 es inferior al 5%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Accenture reduce o elimina su oferta de IA antes de la fecha objetivo.
+  - condition: La dirección atribuye la falta de crecimiento principalmente a menor
+      volumen de trabajo o presión de precios por automatización, sin compensación
+      suficiente por nuevos proyectos.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Los ingresos de IA crecen menos del 10% interanual en Q2‑2027.
-  - Accenture reduce o elimina su oferta de IA antes de la fecha objetivo.
-  horizon: corto
+  - El crecimiento de ingresos en moneda constante del ejercicio fiscal 2028 es inferior
+    al 5%.
+  - La dirección atribuye la falta de crecimiento principalmente a menor volumen de
+    trabajo o presión de precios por automatización, sin compensación suficiente por
+    nuevos proyectos.
+  horizon: medio
   id: H1-OPP-20261023-005
   opportunity_id: OPP-20261023-005
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-06-30'
-    expected: 3.6
+    deadline: '2028-10-31'
+    expected: 5.0
     met: null
-    metric: Ingresos IA
-    prediction: Los ingresos de la línea de IA de Accenture superarán los $3.6 bn
-      en el trimestre Q2‑2027, representando un crecimiento del 20% respecto al mismo
-      trimestre de 2026.
-    unit: billones USD
+    metric: Crecimiento de ingresos en moneda constante en el ejercicio fiscal 2028
+    prediction: En el ejercicio fiscal 2028, los ingresos de Accenture crecerán al
+      menos un 5% en moneda constante frente al ejercicio fiscal 2027.
+    unit: porcentaje interanual mínimo
   priority: critical
   probability: 0.5
-  rationale: El mercado global de IA está proyectado a crecer > 30% CAGR 2024‑2029
-    y Accenture ha anunciado nuevas alianzas estratégicas con proveedores de nube
-    y ha incrementado su capacidad de entrega de IA mediante la adquisición de firmas
-    especializadas, lo que debería traducirse en mayor captación de clientes.
-  review_trigger: Si al cierre del Q2‑2027 los ingresos de IA no superan los $3.2 bn
-    (crecimiento < 10%).
+  rationale: La IA puede reducir horas necesarias para tareas existentes, pero también
+    crear demanda de estrategia, integración, modernización, seguridad y operación.
+    El efecto neto no está demostrado; la hipótesis se centra en si la demanda nueva
+    se refleja finalmente en ingresos consolidados.
+  review_trigger: Dejar de creerla si Accenture informa crecimiento de ingresos en
+    moneda constante inferior al 3% durante dos ejercicios fiscales consecutivos,
+    o si al publicar los resultados del ejercicio fiscal 2028 no alcanza el umbral
+    del 5%.
   secondary_hypotheses: []
-  statement: La demanda de servicios de inteligencia artificial (IA) de Accenture
-    crecerá al menos un 20% interanual durante el primer semestre de 2027.
+  statement: La demanda de servicios de IA generativa, cloud y ciberseguridad compensará
+    la posible reducción de trabajo facturable causada por la automatización, y permitirá
+    que Accenture mantenga crecimiento de ingresos.
   status: ACTIVE
   ticker: ACN
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El margen operativo ajustado queda por debajo del 13.5% al cierre del
-      FY2027.
+  - condition: El margen operativo ajustado del ejercicio fiscal 2028 aumenta menos
+      de 0,30 puntos porcentuales frente al ejercicio fiscal 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Se registran aumentos de costos operativos superiores al 5% interanual
-      sin compensación de ingresos.
+  - condition: El margen disminuye frente al ejercicio fiscal 2026 y la empresa atribuye
+      el deterioro a presión de precios, menor utilización o costes de transición
+      relacionados con la automatización.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen operativo ajustado queda por debajo del 13.5% al cierre del FY2027.
-  - Se registran aumentos de costos operativos superiores al 5% interanual sin compensación
-    de ingresos.
+  - El margen operativo ajustado del ejercicio fiscal 2028 aumenta menos de 0,30 puntos
+    porcentuales frente al ejercicio fiscal 2026.
+  - El margen disminuye frente al ejercicio fiscal 2026 y la empresa atribuye el deterioro
+    a presión de precios, menor utilización o costes de transición relacionados con
+    la automatización.
   horizon: medio
   id: H2-OPP-20261023-005
   opportunity_id: OPP-20261023-005
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-31'
-    expected: 15.0
+    deadline: '2028-10-31'
+    expected: 0.3
     met: null
-    metric: Margen operativo ajustado
-    prediction: El margen operativo ajustado reportado en el FY2027 será ≥ 15.0%.
-    unit: porcentaje
-  priority: important
+    metric: Variación del margen operativo ajustado frente al ejercicio fiscal 2026
+    prediction: El margen operativo ajustado del ejercicio fiscal 2028 será al menos
+      0,30 puntos porcentuales superior al margen operativo ajustado del ejercicio
+      fiscal 2026.
+    unit: puntos porcentuales de aumento mínimo
+  priority: critical
   probability: 0.5
-  rationale: La automatización de procesos internos y la mayor venta cruzada de servicios
-    de nube y ciberseguridad están reduciendo costos operativos, mientras que la mezcla
-    de contratos de mayor valor y duración mejora la rentabilidad.
-  review_trigger: Si el informe anual FY2027 muestra un margen operativo ajustado
-    ≤ 13.5%.
+  rationale: La automatización puede reducir el coste de entrega, pero también erosionar
+    las horas facturables y aumentar la competencia por precio. La hipótesis se sostiene
+    si Accenture conserva parte de los ahorros mediante una mejor mezcla de proyectos,
+    precios basados en resultados o menores costes de ejecución.
+  review_trigger: Dejar de creerla si el margen operativo ajustado cae por debajo
+    del nivel del ejercicio fiscal 2026 durante dos ejercicios fiscales consecutivos,
+    o si no alcanza la mejora de 0,30 puntos porcentuales al publicarse los resultados
+    del ejercicio fiscal 2028.
   secondary_hypotheses:
   - H1-OPP-20261023-005
-  statement: El margen operativo ajustado de Accenture alcanzará al menos el 15.0%
-    al cierre del ejercicio fiscal 2027.
+  statement: La productividad derivada de la automatización y la mezcla de servicios
+    de mayor valor permitirán que Accenture mejore su margen operativo ajustado, en
+    vez de trasladar toda la eficiencia a menores precios.
   status: ACTIVE
   ticker: ACN
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El precio de cierre el 2028-03-31 está ≤ 5% por encima de la mediana
-      de precios objetivo.
+  - condition: La rentabilidad total de ACN es igual o inferior a la del S&P 500 durante
+      el periodo definido.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Los analistas reducen la mediana de precios objetivo en más del 5%
-      respecto al nivel actual.
+  - condition: ACN supera al S&P 500 por menos de 5 puntos porcentuales, aunque registre
+      rentabilidad positiva.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El precio de cierre el 2028-03-31 está ≤ 5% por encima de la mediana de precios
-    objetivo.
-  - Los analistas reducen la mediana de precios objetivo en más del 5% respecto al
-    nivel actual.
-  horizon: largo
+  - La rentabilidad total de ACN es igual o inferior a la del S&P 500 durante el periodo
+    definido.
+  - ACN supera al S&P 500 por menos de 5 puntos porcentuales, aunque registre rentabilidad
+    positiva.
+  horizon: corto
   id: H3-OPP-20261023-005
   opportunity_id: OPP-20261023-005
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 1.1
+    deadline: '2027-12-02'
+    expected: 5.0
     met: null
-    metric: Relación precio/consenso
-    prediction: El precio de cierre de ACN el 2028-03-31 será ≥ 1.10 × mediana de
-      precios objetivo de analistas al 12‑meses (publicada en Bloomberg).
-    unit: ratio
+    metric: Rentabilidad total de ACN menos rentabilidad total del S&P 500
+    prediction: Entre el 2026-12-02 y el 2027-12-02, la rentabilidad total de ACN,
+      incluidos dividendos, superará la del S&P 500 por al menos 5 puntos porcentuales.
+    unit: puntos porcentuales de exceso mínimo
   priority: important
   probability: 0.5
-  rationale: El mercado está subvalorando la exposición de Accenture a IA y nube;
-    una confirmación de crecimiento de ingresos y mejora de márgenes impulsará revisiones
-    al alza de los analistas, elevando los precios objetivo.
-  review_trigger: Si el 31‑mar‑2028 el precio de ACN está ≤ 1.05 × mediana de precios
-    objetivo.
+  rationale: Una ejecución que confirme crecimiento rentable puede reducir la incertidumbre
+    sobre la canibalización de servicios y sostener el interés de los inversores.
+    Sin datos de precio, valoración o consenso en el contexto suministrado, no se
+    puede concluir que exista infravaloración; la predicción se limita al rendimiento
+    relativo futuro.
+  review_trigger: Dejar de creerla el 2027-12-02 si la rentabilidad total relativa
+    de ACN no supera en al menos 5 puntos porcentuales la del S&P 500; antes, reconsiderarla
+    si dos publicaciones trimestrales consecutivas muestran incumplimiento de las
+    previsiones de ingresos y margen de H1 y H2.
   secondary_hypotheses:
   - H1-OPP-20261023-005
   - H2-OPP-20261023-005
-  statement: El precio de la acción de ACN superará en al menos un 10% la mediana
-    de los precios objetivo de los analistas a 12 meses vista para finales de marzo
-    de 2028.
+  statement: Si Accenture demuestra crecimiento y rentabilidad pese a la disrupción
+    de la IA, su acción obtendrá una rentabilidad total superior a la del mercado
+    amplio en los próximos doce meses; esta hipótesis no presupone que la acción esté
+    infravalorada.
   status: ACTIVE
   ticker: ACN
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La contribución de cross‑sell queda ≤ 25% de los ingresos totales en
-      Q2‑2028.
+  - condition: La razón entre flujo de caja operativo y beneficio neto atribuible
+      en el ejercicio fiscal 2027 es inferior a 1,00.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Accenture anuncia una reorientación que reduce el enfoque en ventas
-      cruzadas antes de la fecha objetivo.
+  - condition: La empresa informa que la conversión inferior al umbral se debe a deterioro
+      persistente del capital circulante, cobros más lentos o mayores necesidades
+      de efectivo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La contribución de cross‑sell queda ≤ 25% de los ingresos totales en Q2‑2028.
-  - Accenture anuncia una reorientación que reduce el enfoque en ventas cruzadas antes
-    de la fecha objetivo.
-  horizon: largo
+  - La razón entre flujo de caja operativo y beneficio neto atribuible en el ejercicio
+    fiscal 2027 es inferior a 1,00.
+  - La empresa informa que la conversión inferior al umbral se debe a deterioro persistente
+    del capital circulante, cobros más lentos o mayores necesidades de efectivo.
+  horizon: corto
   id: H4-OPP-20261023-005
   opportunity_id: OPP-20261023-005
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-06-30'
-    expected: 30.0
+    deadline: '2027-10-31'
+    expected: 1.0
     met: null
-    metric: Participación de ingresos cross‑sell
-    prediction: En el reporte financiero de Q2‑2028, la contribución de cross‑sell
-      será ≥ 30% de los ingresos totales.
-    unit: porcentaje
-  priority: informational
+    metric: Flujo de caja operativo dividido por beneficio neto atribuible
+    prediction: En el ejercicio fiscal 2027, el flujo de caja operativo será al menos
+      el 100% del beneficio neto atribuible a Accenture.
+    unit: veces, mínimo
+  priority: important
   probability: 0.5
-  rationale: La estrategia de integración de ofertas y la plataforma de entrega unificada
-    facilitan la venta de paquetes combinados de IA, nube y ciberseguridad, lo que
-    debería elevar la proporción de ingresos cross‑sell.
-  review_trigger: Si el reporte Q2‑2028 muestra una contribución de cross‑sell ≤ 25%.
-  secondary_hypotheses:
-  - H1-OPP-20261023-005
-  statement: El porcentaje de ingresos provenientes de ventas cruzadas (cross‑sell)
-    de al menos dos líneas de servicio diferentes superará el 30% del total de ingresos
-    de Accenture para junio de 2028.
+  rationale: Una conversión elevada del beneficio en flujo de caja operativo respaldaría
+    la capacidad de financiar inversiones, dividendos y recompras sin depender de
+    que la tesis de crecimiento se traduzca inmediatamente en mayores márgenes. La
+    métrica permite comprobar la calidad financiera de los beneficios, no solo su
+    crecimiento contable.
+  review_trigger: Dejar de creerla si la razón es inferior a 1,00 al publicarse los
+    resultados del ejercicio fiscal 2027, o si cae por debajo de 0,90 en dos ejercicios
+    fiscales consecutivos.
+  secondary_hypotheses: []
+  statement: Accenture mantendrá una conversión de beneficios en efectivo sólida mientras
+    invierte en capacidades de IA y otras áreas de crecimiento.
   status: ACTIVE
   ticker: ACN
   version: 1
