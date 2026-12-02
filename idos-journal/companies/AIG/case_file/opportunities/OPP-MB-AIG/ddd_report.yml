@@ -1,66 +1,77 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - Cálculo de net_debt_ebitda a partir de deuda y efectivo.
-  - Interpretación de rangos de consenso como anclas BEAR/BULL.
+  - Interpretación de net debt como 8686 (negativo cash).
+  - Cálculo de net_debt_ebitda ≈1.0.
+  - Precio actual $80.85 (yfinance, 2026-12-01).
   - Current ratio 0.61 (stockanalysis, 2026-09-30).
-  - Interest coverage 0 (stockanalysis, 2026-09-30).
-  - EBIT 5.06B (stockanalysis, 2026-09-30).
-  - EBITDA 8.7B (stockanalysis, 2026-09-30).
-  - Total debt 10,410M (stockanalysis, 2026-09-30).
-  - Cash & investments 1,724M (stockanalysis, 2026-09-30).
-  - FCF growth 85.44% TTM (stockanalysis, 2026-09-30).
-  - Analyst target range 80‑103 USD (stockanalysis, 2026-11-19).
-  - Current price 81.90 USD (yfinance, 2026-10-30).
+  - EBITDA $8.7B (stockanalysis, 2026-09-30).
+  - Total debt $10.41B (stockanalysis, 2026-09-30).
+  - Cash & investments $1.724B (stockanalysis, 2026-09-30).
+  - Interest coverage ratio 0 (stockanalysis, 2026-09-30).
+  - FCF growth TTM 85.44% (stockanalysis, 2026-09-30).
+  - Gross margin 34.97% (stockanalysis, 2026-09-30).
   preguntas_abiertas:
-  - ¿Cuál es la dilución de acciones año a año?
-  - ¿Cuál es la generación de FCF real para calcular conversion?
-catalizadores_previos: &id001 []
-clasificacion_oportunidad:
-  categoria: Neutral
-  justificacion: La evidencia muestra una cobertura de liquidez limitada (current
-    ratio 0.61) y un interés coverage muy bajo (0), pero la valoración de mercado
-    está dentro del rango de consenso y la empresa mantiene generación de flujo de
-    caja positivo.
-comparativa_catalizadores: []
-dominio_business_quality:
-  analisis: Modelo de seguros diversificado con presencia global; sin embargo, la
-    rentabilidad reciente muestra volatilidad y alta deuda neta.
-  rating: Adecuado
-dominio_catalizadores:
+  - ¿Cuál es la tendencia de diluted shares para calcular dilution_yoy_pct?
+  - ¿Disponibilidad de FCF absoluto para calcular fcf_conversion_pct?
+catalizadores_previos: &id001
 - descripcion: Incrementos en EBIT podrían elevar el interest coverage y reducir la
     percepción de riesgo.
-  tipo: Mejora de EBIT
+  generated_at: '2026-11-19T18:05:48.986879-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-AIG
+  probabilidad_anterior: null
 - descripcion: Ajustes al consenso de analistas si se evidencia mayor generación de
     flujo de caja.
-  tipo: Revaluación de precios objetivo
+  generated_at: '2026-11-19T18:05:48.986879-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-AIG
+  probabilidad_anterior: null
+clasificacion_oportunidad:
+  categoria: neutral
+  justificacion: Evidencia limitada en métricas clave y riesgos de cobertura de intereses
+    reducen la claridad de la oportunidad.
+comparativa_catalizadores: []
+dominio_business_quality:
+  analisis: Crecimiento de ingresos modestamente positivo y margen bruto estable,
+    pero alta deuda neta y cobertura de intereses insuficiente.
+  rating: moderado
+dominio_catalizadores:
+- catalizador: Reducción de siniestralidad en seguros comerciales.
+  impacto: Positivo
+- catalizador: Incremento de tasas de interés que eleve los costos de deuda.
+  impacto: Negativo
 dominio_esg_supply_chain: {}
 dominio_financial_health: {}
 dominio_growth: {}
 dominio_management: {}
 dominio_riesgos:
-- descripcion: Interest coverage ratio es 0, indicando incapacidad actual para cubrir
-    intereses con EBIT.
-  tipo: Cobertura de intereses
-- descripcion: Current ratio de 0.61 está por encima del umbral crítico pero sigue
-    siendo bajo.
-  tipo: Liquidez
+- descripcion: Ratio de cobertura de intereses = 0, por debajo del umbral de 2.0 (stockanalysis,
+    2026-09-30).
+  tipo: interest_coverage
 error_mercado:
-  catalizador_cambio: Una mejora sostenida del interest coverage por reducción de
-    gastos de intereses o aumento de EBIT.
-  conclusion_error_valoracion: El mercado podría estar penalizando excesivamente la
-    debilidad de cobertura de intereses.
+  catalizador_cambio: Mejoras en la rentabilidad de seguros comerciales podrían impulsar
+    el precio hacia el extremo superior del consenso.
+  conclusion_error_valoracion: El mercado podría estar subestimando la capacidad de
+    generación de flujo de caja de AIG.
   consenso_actual:
-    as_of_date: '2026-11-19'
     currency: USD
-    high: 103
-    low: 80
-    mean: 88.9
-  hipotesis_contraria: El precio actual de 81.9 USD subestima la capacidad de recuperación
-    de ingresos tras la reestructuración de seguros comerciales.
-  razonamiento: Los analistas asumen riesgos de margen y deuda que podrían mitigarse
-    si la empresa logra mejorar su rentabilidad operativa.
-generated_at: '2026-11-19T18:05:48.986879-03:00'
+    high: 103.0
+    low: 80.0
+    mean: 88.95
+    source:
+      as_of_date: '2026-12-02'
+      name: stockanalysis
+      url: https://stockanalysis.com/stocks/aig/forecast/
+  hipotesis_contraria: El precio actual de $80.85 refleja una subvaloración respecto
+    al rango medio del consenso.
+  razonamiento: El precio está cerca del límite inferior del consenso mientras que
+    la empresa muestra recuperación de ingresos y margen bruto del 34.97%.
+generated_at: '2026-12-02T06:23:30.319916-03:00'
 integridad_tesis: {}
 opinion_valoracion: ''
 opp_id: OPP-MB-AIG
@@ -90,19 +101,18 @@ prompt_inputs:
   insider_ownership: 0
   name: American International Group, Inc.
   operating_margin: 18.21
-  pe_ratio: 12.99
+  pe_ratio: 13.19
   products: ''
   revenue: 27790000000.0
   revenue_growth: 2.47
-  roic: 8.34
+  roic: 8.29
   sector: Financial Services
   ticker: AIG
 ratios_investigados:
 - formula: (revenue_t / revenue_t-3)^(1/3) - 1
   inputs:
-    revenue_history: FY 2025, FY 2024, FY 2022 (faltante)
-  limitations: Falta el dato de revenue para FY 2022, impide cálculo del CAGR de 3
-    años.
+    revenue_history: null
+  limitations: Faltan datos de ingresos para FY2023 y FY2022 en el paquete.
   metric: revenue_cagr_3y_pct
   period_end: '2026-09-30'
   sources: []
@@ -116,16 +126,17 @@ ratios_investigados:
   metric: fcf_growth_pct
   period_end: '2026-09-30'
   sources:
-  - name: stockanalysis
+  - as_of_date: '2026-12-02'
+    name: stockanalysis
     url: https://stockanalysis.com/stocks/aig/financials/
   status: reported
   unit: percent
   value: 85.44
 - formula: FCF / net_income * 100
   inputs:
-    fcf: n/a
-    net_income_history: TTM 3,290M
-  limitations: FCF reportado como n/a, impide cálculo del ratio.
+    fcf: null
+    net_income_history: TTM 3.29B
+  limitations: Valor de FCF reportado como 'n/a' en el paquete.
   metric: fcf_conversion_pct
   period_end: '2026-09-30'
   sources: []
@@ -137,17 +148,20 @@ ratios_investigados:
   metric: net_debt_ebitda
   period_end: '2026-09-30'
   sources:
-  - name: stockanalysis
+  - as_of_date: '2026-12-02'
+    name: stockanalysis
     url: https://stockanalysis.com/stocks/aig/financials/
-  - name: stockanalysis
+  - as_of_date: '2026-12-02'
+    name: stockanalysis
     url: https://stockanalysis.com/stocks/AIG/statistics/
   status: unavailable
   unit: x
   value: null
 - formula: (diluted_shares_t / diluted_shares_t-1) - 1
   inputs:
-    diluted_shares_history: no disponible
-  limitations: No se dispone de datos de diluted shares en el paquete.
+    diluted_shares_history: null
+  limitations: No se proporcionó historial de diluted shares ni shares outstanding
+    históricos.
   metric: dilution_yoy_pct
   period_end: '2026-09-30'
   sources: []
@@ -185,7 +199,7 @@ ratios_investigados:
   unit: percent
   value: null
 research_input_snapshot:
-  analysis_as_of_date: '2026-11-19'
+  analysis_as_of_date: '2026-12-02'
   business_model: 'American International Group, Inc. provides insurance products
     for commercial, institutional, and individual customers in North America and internationally.
     It operates through three segments: North America Commercial, International Commercial,
@@ -207,13 +221,389 @@ research_input_snapshot:
     was founded in 1919 and is headquartered in New York, New York.'
   capital_allocation: N/A
   ceo_tenure: 0
-  current_price: 81.9000015258789
-  current_price_as_of_date: '2026-10-30'
+  current_price: 80.8499984741211
+  current_price_as_of_date: '2026-12-01'
   current_price_source: yfinance
   debt_maturity_profile: N/A
   debt_to_equity: 0.27
   excess_return_roic_wacc: null
-  existing_wiki: ''
+  existing_wiki: '## 1. Visión General de la Compañía
+
+
+    American International Group, Inc. (AIG) es una aseguradora global que ofrece
+    productos para clientes comerciales, institucionales y personales en Norteamérica
+    y otros mercados internacionales. Su actividad comprende la evaluación y suscripción
+    de riesgos, la distribución de pólizas mediante intermediarios, corredores y canales
+    directos, y la inversión de los fondos disponibles.
+
+
+    La información disponible destaca seguros comerciales de propiedad, interrupción
+    de negocio y paquetes, además de responsabilidad civil, seguros ambientales, automovilísticos
+    comerciales y compensación laboral. Entre sus clientes figuran empresas e instituciones,
+    incluidas multinacionales, asociaciones y empleadores. (AOIF, análisis recibido
+    el 19 de noviembre de 2026).
+
+
+    AIG opera en el sector asegurador, una industria madura y competitiva, expuesta
+    a ciclos de precios, inflación de siniestros, catástrofes naturales, regulación
+    y rendimientos de inversión. Para referencias de compañías del mismo sector, véanse
+    [[AEG]] y [[AEG]].
+
+
+    ## 2. Modelo de Negocio y Posición Competitiva
+
+
+    ### Fuentes de ingresos y drivers
+
+
+    El modelo combina la suscripción de riesgos y el cobro de primas con los ingresos
+    de inversión obtenidos sobre los fondos disponibles. Los principales factores
+    que pueden influir en sus resultados incluyen:
+
+
+    - Volumen y composición de las primas suscritas.
+
+    - Precios de renovación y retención de clientes.
+
+    - Selección de riesgos y resultados de suscripción.
+
+    - Frecuencia y severidad de siniestros, incluidas catástrofes.
+
+    - Estimación y adecuación de reservas.
+
+    - Rendimientos de las inversiones.
+
+
+    La información proporcionada no cuantifica estos factores por segmento ni desglosa
+    la contribución de ingresos por geografía o línea de negocio.
+
+
+    ### Posición competitiva y moat
+
+
+    AOIF caracteriza a AIG como un líder competitivo, con un moat estrecho. Las fuentes
+    potenciales de ventaja mencionadas son la escala, la diversificación geográfica
+    y de productos, la experiencia en riesgos comerciales complejos, y las relaciones
+    con corredores y clientes corporativos. Estas características podrían favorecer
+    la distribución y la suscripción de riesgos especializados, pero no eliminan la
+    competencia ni los riesgos de tarificación y siniestralidad.
+
+
+    La industria es sensible al ciclo de precios de seguros, la inflación de siniestros,
+    los eventos catastróficos, los cambios regulatorios y los rendimientos de inversión.
+    Por tanto, la posición competitiva no debe interpretarse como garantía de márgenes
+    estables.
+
+
+    ## 3. Perfil Financiero
+
+
+    Las métricas siguientes proceden de los inputs DDD y AOIF recibidos el 19 de noviembre
+    de 2026. No se proporcionan definiciones completas, periodos de comparación ni
+    conciliaciones para todas ellas.
+
+
+    | Métrica | Valor informado | Observaciones |
+
+    |---|---:|---|
+
+    | Crecimiento de ingresos | 2,47% | AOIF; el periodo y la metodología no están
+    especificados en el input. |
+
+    | Margen operativo | 18,21% | AOIF; no se especifica el periodo ni la definición
+    exacta. |
+
+    | ROIC | 8,34% | AOIF; no se proporciona cálculo ni serie histórica. |
+
+    | PER | 12,99x | AOIF; faltan detalles sobre la base de resultados empleada. |
+
+    | EV/EBITDA | 5,77x | AOIF; faltan detalles sobre el cálculo y el periodo. |
+
+    | FCF yield | 0% | AOIF; no se aporta el cálculo subyacente. |
+
+    | Crecimiento de FCF TTM | 85,44% | DDD lo identifica como reportado; la fuente
+    indicada es Stock Analysis. |
+
+    | Current ratio | 0,61x | DDD; descrito como bajo, aunque por encima del umbral
+    crítico utilizado en el análisis. |
+
+    | Interest coverage | 0x | DDD; el análisis lo considera inferior al umbral de
+    2x. La definición y los componentes utilizados no están disponibles. |
+
+    | Precio de referencia | USD 81,90 | DDD, al 19 de noviembre de 2026. |
+
+
+    **Fuente disponible para crecimiento de FCF:** [Stock Analysis — financials de
+    AIG](https://stockanalysis.com/stocks/aig/financials/) (consultado como referencia
+    del input DDD del 19 de noviembre de 2026). No se proporcionan otras fuentes o
+    fechas para las métricas de la tabla.
+
+
+    DDD indica que el CAGR de ingresos a tres años no pudo calcularse porque faltaba
+    el dato de ingresos de FY 2022. También señala que no se puede evaluar con precisión
+    la conversión a FCF con los datos disponibles. En una aseguradora, la interpretación
+    del flujo de caja requiere considerar la variación de primas, pagos de siniestros,
+    reservas e inversiones (AOIF).
+
+
+    El análisis DDD señala riesgos de liquidez y cobertura de intereses, pero no aporta
+    un detalle verificable de deuda bruta, efectivo, vencimientos o gastos de intereses.
+    Por ello, no es posible caracterizar de forma independiente la estructura de capital
+    ni validar el cálculo de deuda neta/EBITDA. El propio DDD identifica ese cálculo
+    como una inferencia y no como un hecho verificado.
+
+
+    ## 4. Management y Gobierno Corporativo
+
+
+    AOIF califica la calidad del management como **regular**, la asignación de capital
+    como **neutral** y el alineamiento de insiders como **débil**. Estas son valoraciones
+    del análisis recibido, no conclusiones respaldadas aquí por datos detallados sobre
+    remuneración, propiedad accionaria o decisiones de capital.
+
+
+    Los inputs no incluyen nombres o trayectoria del equipo directivo, composición
+    del consejo, independencia de consejeros, estructura de comités, remuneración
+    ejecutiva ni porcentajes de insider ownership. La evaluación de gobierno corporativo
+    es, por tanto, incompleta y requiere investigación adicional.
+
+
+    ## 5. Tesis de Inversión
+
+
+    **Tesis:** AIG combina escala y diversificación en seguros comerciales con una
+    posible oportunidad de recuperación de rentabilidad. La hipótesis favorable depende
+    de que la compañía mejore sus resultados operativos y la cobertura de intereses
+    sin deteriorar la calidad de suscripción.
+
+
+    Elementos que respaldan el caso alcista:
+
+
+    - **Escala y diversificación:** la presencia global y la amplitud de productos
+    pueden contribuir a distribuir riesgos y atender necesidades complejas de clientes
+    corporativos. AOIF considera que la escala, la experiencia de suscripción y las
+    relaciones con corredores son fuentes de ventaja competitiva.
+
+    - **Posible mejora operativa:** un aumento sostenido del EBIT podría elevar la
+    cobertura de intereses y reducir la percepción de riesgo. Este es un catalizador
+    planteado por DDD, no una mejora ya confirmada.
+
+    - **Crecimiento informado del FCF:** DDD recoge un crecimiento TTM de FCF de 85,44%,
+    con referencia a Stock Analysis. El input no aporta la serie, el importe absoluto
+    ni una conciliación, por lo que esta cifra requiere validación y no basta para
+    concluir que la conversión a caja sea sólida.
+
+    - **Valoración dentro del rango de consenso informado:** con un precio de referencia
+    de USD 81,90, el precio se encuentra entre el mínimo y el máximo del consenso
+    recopilado por DDD. El rango no constituye una estimación independiente de valor
+    intrínseco.
+
+
+    DDD plantea que el mercado podría estar penalizando en exceso la debilidad de
+    cobertura de intereses y que el precio podría subestimar una recuperación de ingresos
+    tras la reestructuración de seguros comerciales. Esta interpretación es una **hipótesis**,
+    no un hecho verificado por los datos aportados.
+
+
+    ## 6. Riesgos y Contra-Tesis
+
+
+    La contra-tesis es que la mejora operativa necesaria no se materialice, mientras
+    persisten presiones de cobertura, suscripción o siniestros. En ese caso, la valoración
+    podría reflejar riesgos económicos reales y no una penalización excesiva.
+
+
+    | Riesgo | Evidencia o evaluación disponible | Posible consecuencia |
+
+    |---|---|---|
+
+    | Cobertura de intereses débil | DDD informa una ratio de 0x y la marca como inferior
+    al umbral de 2x; el cálculo no está documentado en los inputs. | Mayor percepción
+    de riesgo financiero y menor margen para absorber resultados débiles. |
+
+    | Liquidez | DDD informa un current ratio de 0,61x. | Menor flexibilidad financiera;
+    la interpretación debe considerar la estructura específica de una aseguradora.
+    |
+
+    | Siniestros catastróficos | AOIF lo clasifica como riesgo de impacto alto y probabilidad
+    media. | Pérdidas de suscripción y presión sobre resultados y reservas. |
+
+    | Tarificación, selección de riesgos y reservas | AOIF identifica errores en estas
+    áreas como riesgos de impacto alto y probabilidad media. | Márgenes inferiores
+    a los esperados o revisiones de reservas. |
+
+    | Ciclo y competitividad del sector | La industria está expuesta a ciclos de precios,
+    inflación de siniestros y regulación. | Dificultad para sostener precios y rentabilidad.
+    |
+
+    | Conversión de FCF incierta | AOIF indica que no puede evaluarse con precisión;
+    DDD plantea la necesidad de conocer la generación real de FCF. | El crecimiento
+    de FCF informado podría no representar una generación de caja sostenible. |
+
+
+    **Triggers de falsación de la tesis alcista, según DDD:**
+
+
+    - La cobertura de intereses permanece baja o no mejora.
+
+    - Se deterioran los ingresos por eventos catastróficos.
+
+    - No se materializa una mejora de EBIT suficiente para fortalecer la cobertura.
+
+    - Se deterioran los márgenes de suscripción o aumentan inesperadamente los gastos
+    de intereses.
+
+
+    La ratio de cobertura informada merece verificación antes de utilizarla como medida
+    concluyente: los inputs no exponen su fórmula ni cómo se aplica a la estructura
+    financiera de AIG.
+
+
+    ## 7. Catalizadores y Timeline
+
+
+    | Fecha o horizonte | Catalizador | Impacto potencial | Estado de la evidencia
+    |
+
+    |---|---|---|---|
+
+    | Sin fecha específica; seguimiento continuo | Aumento del EBIT y mejora sostenida
+    de la cobertura de intereses. | Podría reducir la percepción de riesgo y apoyar
+    una revalorización. | Hipótesis de DDD; no se aporta una fecha de ejecución ni
+    datos que confirmen la mejora. |
+
+    | Sin fecha específica; seguimiento de resultados | Evidencia de mayor generación
+    y conversión de FCF. | Podría llevar a revisiones del consenso y reforzar la confianza
+    en la capacidad de financiación. | Catalizador propuesto por DDD; la conversión
+    de FCF no es evaluable con precisión según AOIF. |
+
+    | Horizonte de escenarios: 19 de noviembre de 2026–19 de noviembre de 2027 | Escenario
+    alcista condicionado a crecimiento anual de EBIT de al menos 10% y cobertura superior
+    a 2x. | El escenario asigna un precio objetivo de USD 103. | Supuestos de escenario
+    de DDD, no pronóstico confirmado. |
+
+    | Mismo horizonte | Escenario bajista condicionado a cobertura que no supere 1x,
+    EBIT estable o decreciente y posibles pérdidas de suscripción. | El escenario
+    asigna un precio objetivo de USD 80. | Supuestos de escenario de DDD, no pronóstico
+    confirmado. |
+
+
+    No se proporcionan fechas de resultados, anuncios corporativos u otros eventos
+    concretos. Los objetivos de USD 80 y USD 103 deben leerse como anclas de escenarios
+    asociadas al análisis, no como precios garantizados.
+
+
+    ## 8. Marco de Valoración
+
+
+    ### Referencias disponibles
+
+
+    Al 19 de noviembre de 2026, DDD informa un precio de referencia de **USD 81,90**
+    y un consenso de analistas con mínimo de **USD 80**, media de **USD 88,90** y
+    máximo de **USD 103**. El precio de referencia está cerca del extremo inferior
+    del rango. El consenso y sus extremos son datos reportados por el input, pero
+    no se incluyen la lista de analistas, la fecha de cada objetivo ni las metodologías
+    subyacentes.
+
+
+    AOIF informa PER de 12,99x y EV/EBITDA de 5,77x, pero no ofrece suficiente detalle
+    para comprobar el cálculo o determinar si los resultados empleados son representativos.
+    También informa FCF yield de 0%.
+
+
+    ### Metodología apropiada y limitaciones
+
+
+    Para una aseguradora, una valoración responsable debería contrastar métricas de
+    beneficios y capital con la calidad de suscripción, las reservas y la generación
+    de caja normalizada. Los múltiplos PER y EV/EBITDA pueden utilizarse como referencias
+    comparativas, pero los datos disponibles no permiten establecer por sí solos un
+    valor intrínseco. AOIF califica el margen de seguridad como **insuficiente** y
+    señala que el valor intrínseco no puede estimarse responsablemente con la información
+    disponible.
+
+
+    La información faltante incluye, entre otros datos, el precio y número de acciones
+    de referencia para el cálculo completo, el valor contable por acción, resultados
+    normalizados de suscripción y una serie de FCF conciliada.
+
+
+    ### Sensibilidad por escenarios
+
+
+    | Escenario | Precio objetivo | Supuestos principales | Qué invalidaría el escenario
+    |
+
+    |---|---:|---|---|
+
+    | BEAR | USD 80 | La cobertura no mejora por encima de 1x; EBIT estable o a la
+    baja; posibles pérdidas de suscripción. | Mejora significativa de la cobertura
+    y reducción sustancial de deuda neta. |
+
+    | BULL | USD 103 | Crecimiento de EBIT de al menos 10% anual y cobertura de intereses
+    superior a 2x. | Deterioro de márgenes de suscripción o aumento inesperado de
+    gastos de intereses. |
+
+
+    Los precios objetivo proceden del análisis de escenarios DDD al 19 de noviembre
+    de 2026, con horizonte al 19 de noviembre de 2027. No se proporcionan probabilidades
+    para los escenarios ni una valoración basada en flujos de caja.
+
+
+    ## 9. Preguntas Abiertas y Agenda de Investigación
+
+
+    1. **Cobertura de intereses:** ¿Cómo se calcula la ratio de 0x informada por DDD
+    y qué partidas de EBIT e intereses incluye? ¿Es una medida adecuada para la estructura
+    de una aseguradora?
+
+    2. **Deuda y liquidez:** ¿Cuáles son la deuda bruta, el efectivo, la deuda neta,
+    los vencimientos y los gastos de intereses? ¿Cómo se concilian con el cálculo
+    de deuda neta/EBITDA mencionado en DDD?
+
+    3. **Dilución:** ¿Cuál ha sido la evolución anual del número de acciones y qué
+    efecto tienen la remuneración en acciones, recompras o emisiones?
+
+    4. **Flujo de caja:** ¿Cuál es el FCF absoluto y cómo se calcula? ¿Qué partidas
+    explican el crecimiento TTM de 85,44% y cómo se relaciona con la conversión de
+    beneficios a caja?
+
+    5. **Ingresos y crecimiento:** ¿Cuál es la cifra de ingresos de FY 2022 que falta
+    y qué periodo sustenta el crecimiento de ingresos de 2,47% informado por AOIF?
+
+    6. **Suscripción y reservas:** ¿Cómo evolucionan por segmento las primas, renovaciones,
+    retención, ratio combinado, siniestralidad y suficiencia de reservas?
+
+    7. **Exposición catastrófica:** ¿Cuál es la exposición por región y línea, y qué
+    protecciones de reaseguro existen?
+
+    8. **Valoración:** ¿Qué beneficios normalizados, valor contable por acción y supuestos
+    permiten estimar el valor intrínseco y el margen de seguridad?
+
+    9. **Gobierno corporativo:** ¿Quién integra el equipo directivo y el consejo?
+    ¿Cuáles son la remuneración, los incentivos, la independencia del board y el insider
+    ownership?
+
+    10. **Consenso:** ¿Qué analistas y fechas sustentan el rango de USD 80–103, y
+    cómo se comparan sus supuestos con los escenarios de DDD?
+
+
+    **Estado de la decisión:** AOIF deja la recomendación como `PENDIENTE_DECISION_BOARD`.
+    Los inputs disponibles no bastan para resolver las principales preguntas sobre
+    cobertura, deuda y conversión de FCF.
+
+
+    ---
+
+
+    ## Related Companies
+
+
+    - **Same Sector**: [[AEG|Aegon Ltd.]]
+
+    - **Same Industry**: [[AEG|Aegon Ltd.]]'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": null, "field_sources": {"analyst_consensus":
     ["stockanalysis.com"], "beta_5y": ["stockanalysis.com"], "cash_and_investments_history":
@@ -246,7 +636,7 @@ research_input_snapshot:
     ["stockanalysis.com"], "shares_outstanding": ["stockanalysis.com"], "short_pct_of_float":
     ["stockanalysis.com"], "short_ratio": ["stockanalysis.com"], "total_debt_history":
     ["stockanalysis.com"], "volume_avg": ["stockanalysis.com"]}, "observations": {},
-    "observed_at": "2026-11-19T21:05:35.694537+00:00", "period_end": "2026-09-30",
+    "observed_at": "2026-12-02T09:23:17.139634+00:00", "period_end": "2026-09-30",
     "sources_used": ["stockanalysis.com"]}'
   geography: ''
   insider_ownership: 0
@@ -266,7 +656,7 @@ research_input_snapshot:
     liabilit'
   revenue: 27790000000.0
   revenue_growth: 2.47
-  roic: 8.34
+  roic: 8.29
   scenario_financial_evidence:
     source_observations:
       cash_and_investments_history:
@@ -391,69 +781,71 @@ research_input_snapshot:
         unit: null
     validated_metric_observations: {}
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    103.0, "low": 80.0, "mean": 88.9, "median": 88.9, "observed_at": "2026-11-19T18:05:39.167040-03:00",
-    "sources": [{"as_of_date": "2026-11-19", "name": "stockanalysis", "observed_at":
-    "2026-11-19T18:05:39.167040-03:00", "observed_date": "2026-11-19", "target_price":
-    88.9, "url": "https://stockanalysis.com/stocks/aig/forecast/"}, {"as_of_date":
-    "2026-11-19", "name": "yfinance", "observed_at": "2026-11-19T18:05:39.167040-03:00",
-    "observed_date": "2026-11-19", "target_price": 88.9, "url": "https://finance.yahoo.com/quote/AIG/"}]},
-    "current_quote": {"as_of_date": "2026-10-30", "currency": "USD", "price": 81.9000015258789,
-    "sources": [{"as_of_date": "2026-10-30", "name": "yfinance", "url": "https://finance.yahoo.com/quote/AIG/"}]}}'
+    103.0, "low": 80.0, "mean": 88.95, "median": 88.95, "observed_at": "2026-12-02T06:23:20.379251-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T06:23:20.379251-03:00", "observed_date": "2026-12-02", "target_price":
+    88.95, "url": "https://stockanalysis.com/stocks/aig/forecast/"}, {"as_of_date":
+    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T06:23:20.379251-03:00",
+    "observed_date": "2026-12-02", "target_price": 88.95, "url": "https://finance.yahoo.com/quote/AIG/"}]},
+    "current_quote": {"as_of_date": "2026-12-01", "currency": "USD", "price": 80.8499984741211,
+    "sources": [{"as_of_date": "2026-12-01", "name": "yfinance", "url": "https://finance.yahoo.com/quote/AIG/"}]}}'
   sector: Financial Services
   ticker: AIG
 research_trigger:
-  discovery_snapshot_hash: f647fe03586c524f58b0e1fb229973f272a36a66c9f75211189f916fa03af536
+  discovery_snapshot_hash: 6fd36cb77f7b28ed4b52f3855da023033b2c39a5dd083677a961e2b8820642cf
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: 89a64d6a54251a65bf8649f8df8210963c48e0a5e5372dc7cbbbbc7b3bb4b329
+    sha256: 7caef072835ac81640f153281acfd33002f91cad4223973fdbaf955cd1070c6e
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   trigger_type: monthly
-  triggered_at: '2026-11-19T18:05:48.986879-03:00'
+  triggered_at: '2026-12-02T06:23:30.319916-03:00'
 resumen_ejecutivo: ''
 risk_flags:
-- detail: Interest coverage ratio es 0, por debajo del umbral de 2.0.
+- description: Interest coverage ratio 0 < 2.0 (stockanalysis, 2026-09-30).
   flag: interest_coverage_below_threshold
 scenario_analysis:
-  as_of_date: '2026-11-19'
+  as_of_date: '2026-12-02'
   currency: USD
-  horizon_date: '2027-11-19'
+  horizon_date: '2027-12-02'
   scenarios:
   - falsifiers:
-    - Mejora significativa del interest coverage.
-    - Reducción sustancial de deuda neta.
+    - Mejora sustancial de la cobertura de intereses.
+    - Reducción de siniestralidad por debajo del 5%.
     id: BEAR
     key_assumptions:
-    - Interest coverage no mejora por debajo de 1x.
-    - EBIT se mantiene estable o disminuye.
-    rationale: El precio se mantiene cerca del límite inferior del consenso debido
-      a la persistente debilidad del interest coverage y posibles pérdidas de suscripción.
+    - Interest coverage ratio se mantiene en 0.
+    - Incremento de siniestralidad del 10% anual.
+    - Deuda neta no se reduce significativamente.
+    rationale: Precio alineado al límite inferior del consenso, reflejando riesgos
+      de cobertura de intereses y posibles pérdidas de suscripción.
     sources:
-    - as_of_date: '2026-11-19'
+    - as_of_date: '2026-12-02'
       name: stockanalysis
       url: https://stockanalysis.com/stocks/aig/forecast/
-    - as_of_date: '2026-10-30'
+    - as_of_date: '2026-12-01'
       name: yfinance
       url: https://finance.yahoo.com/quote/AIG/
-    target_price: 80
+    target_price: 80.0
   - falsifiers:
-    - Deterioro de márgenes de suscripción.
-    - Aumento inesperado de gastos de intereses.
+    - Aumento de siniestralidad sostenido.
+    - Deterioro de la rentabilidad operativa.
     id: BULL
     key_assumptions:
-    - EBIT crece al menos 10% anual.
-    - Interest coverage supera 2x.
-    rationale: El precio alcanza el extremo superior del consenso si la empresa logra
-      elevar su EBIT, mejorando el interest coverage y reduciendo la presión de deuda.
+    - Interest coverage ratio mejora a >2.
+    - Siniestralidad disminuye 5% anual.
+    - Reducción de deuda neta en 20%.
+    rationale: Precio alineado al límite superior del consenso, impulsado por mejora
+      de márgenes y reducción de deuda neta.
     sources:
-    - as_of_date: '2026-11-19'
+    - as_of_date: '2026-12-02'
       name: stockanalysis
       url: https://stockanalysis.com/stocks/aig/forecast/
-    - as_of_date: '2026-10-30'
+    - as_of_date: '2026-12-01'
       name: yfinance
       url: https://finance.yahoo.com/quote/AIG/
-    target_price: 103
+    target_price: 103.0
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
@@ -461,30 +853,30 @@ scenario_validation:
 score_general: 73
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-11-19T18:05:39.167040-03:00'
+  calculado_at: '2026-12-02T06:23:20.379251-03:00'
   fuentes:
-    stockanalysis: 88.9
-    yfinance: 88.9
-  mediana: 88.9
+    stockanalysis: 88.95
+    yfinance: 88.95
+  mediana: 88.95
   n_fuentes: 2
-  promedio: 88.9
+  promedio: 88.95
   source_references:
-  - as_of_date: '2026-11-19'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-11-19T18:05:39.167040-03:00'
-    observed_date: '2026-11-19'
-    target_price: 88.9
+    observed_at: '2026-12-02T06:23:20.379251-03:00'
+    observed_date: '2026-12-02'
+    target_price: 88.95
     url: https://stockanalysis.com/stocks/aig/forecast/
-  - as_of_date: '2026-11-19'
+  - as_of_date: '2026-12-02'
     name: yfinance
-    observed_at: '2026-11-19T18:05:39.167040-03:00'
-    observed_date: '2026-11-19'
-    target_price: 88.9
+    observed_at: '2026-12-02T06:23:20.379251-03:00'
+    observed_date: '2026-12-02'
+    target_price: 88.95
     url: https://finance.yahoo.com/quote/AIG/
   target_high: 103.0
   target_low: 80.0
-tesis_inversion: AIG presenta una combinación de riesgos de cobertura y oportunidades
-  de mejora operativa; el rango de precios objetivo sugiere potencial al alza si se
-  resuelven los problemas de interés coverage.
+tesis_inversion: AIG presenta una recuperación de ingresos y margen bruto, pero enfrenta
+  presión de cobertura de intereses y falta de datos de flujo de caja libre, lo que
+  genera una valoración mixta.
 ticker: AIG
 version: '3.0'
