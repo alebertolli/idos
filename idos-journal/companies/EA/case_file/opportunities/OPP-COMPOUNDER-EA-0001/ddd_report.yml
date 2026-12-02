@@ -1,196 +1,227 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - La combinación de franquicias y servicios puede favorecer recurrencia y costes
-    de cambio, pero no hay métricas aportadas que cuantifiquen esos efectos.
-  - La generación de FCF observada y el margen operativo reportado son indicios favorables,
-    pero una sola observación y períodos no especificados para algunas métricas no
-    permiten establecer tendencias o sostenibilidad.
-  - El consenso de objetivos cerca del precio suministrado no demuestra por sí solo
-    que el mercado haya valorado correctamente la compañía, especialmente porque las
-    fechas de precio y consenso difieren.
-  - Las probabilidades asignadas a catalizadores son estimaciones cualitativas del
-    analista, no probabilidades calibradas ni hechos.
-  - 'La observación seleccionada de StockAnalysis informa FCF TTM de 2.060.000.000
-    en la unidad de moneda financiera del proveedor, con período terminado el 2026-06-30.
-    Fuente: https://stockanalysis.com/stocks/EA/statistics/ ; campo: fcf; fecha: 2026-06-30.'
-  - 'La observación seleccionada de YFinance informa margen operativo de 25,881 puntos
-    porcentuales, con fecha de período 2026-06-30 y período reportado no especificado.
-    Fuente identificada en la entrada: YFinance; campo: operating_margin_pct; fecha:
-    2026-06-30.'
-  - 'La observación seleccionada de YFinance informa crecimiento de ingresos de 18,9
-    puntos porcentuales, con fecha de período 2026-06-30 y período reportado no especificado.
-    Fuente identificada en la entrada: YFinance; campo: revenue_growth_pct; fecha:
-    2026-06-30.'
+  - La combinación descrita de franquicias, propiedad intelectual y servicios recurrentes
+    puede constituir una ventaja competitiva y apoyar monetización entre lanzamientos.
+  - La dependencia de la relevancia de franquicias, licencias y ejecución crea riesgo
+    de discontinuidad en la actividad y la monetización.
+  - El crecimiento de ingresos reportado podría ser favorable, pero no es prudente
+    extrapolarlo sin conocer el período, la composición y su sostenibilidad.
+  - La información recibida no permite determinar con rigor el valor intrínseco ni
+    afirmar un error de mercado aprovechable.
+  - FCF de 2.060.000.000 USD, tipo TTM, período terminado el 2026-06-30; campo fcf,
+    fuente stockanalysis.com, observado el 2026-10-30.
+  - Margen operativo de 25,881 puntos porcentuales, fecha de período reportada 2026-06-30;
+    campo operating_margin_pct, fuente yfinance, observado el 2026-12-01; período
+    indicado por el proveedor como no especificado.
+  - Crecimiento de ingresos de 18,9 puntos porcentuales, fecha de período reportada
+    2026-06-30; campo revenue_growth_pct, fuente yfinance, observado el 2026-12-01;
+    período indicado por el proveedor como no especificado.
+  - Cotización de 209,6999969482422 USD con fecha de referencia 2026-08-04; campo
+    current_quote, fuente yfinance.
+  - Consenso de objetivos en USD con media y mediana de 205,63, mínimo 168 y máximo
+    210, observado el 2026-12-02; campo analyst_target_consensus, con fuentes stockanalysis
+    y yfinance.
   preguntas_abiertas:
-  - ¿Cuál era la cotización de EA al 2026-11-20 y cómo evolucionó desde el cierre
-    suministrado del 2026-08-04?
-  - ¿Cuáles son los múltiplos vigentes, el valor de empresa, el precio/FCF y las hipótesis
-    implícitas de crecimiento y márgenes?
-  - ¿Qué período cubren exactamente las observaciones de margen operativo y crecimiento
-    de ingresos de YFinance?
-  - ¿Cómo se distribuyen ingresos, reservas y rentabilidad entre franquicias, servicios
-    recurrentes, plataformas y geografías?
-  - ¿Qué muestran usuarios activos, retención, gasto por usuario, reservas y ventas
-    de contenido adicional?
-  - ¿Cuál es el balance actualizado, incluyendo efectivo, inversiones, deuda, vencimientos,
-    liquidez y compromisos?
-  - ¿Qué calendario de lanzamientos y guía corporativa están confirmados, y qué dependencias
-    de licencias o plataformas existen?
-  - ¿Cuál es el historial de asignación de capital, compensación ejecutiva, recompras,
-    dividendos y adquisiciones?
-  - ¿Qué exposición concreta tiene EA a riesgos de privacidad, seguridad, moderación,
-    monetización, proveedores y concentración de plataformas?
-catalizadores_previos: &id001 []
-clasificacion_oportunidad:
-  categoria: quality_at_fair_price
-  categorias_descartadas: 'Compounder: calidad y durabilidad plausibles, pero no hay
-    evidencia suficiente para caracterizarla como compounder de larga data ni para
-    sostener que la valoración sea atractiva. Compounder castigado: no se acredita
-    que esté temporalmente fuera de favor; el consenso observado está cerca de la
-    cotización disponible. Turnaround: no se aporta evidencia de deterioro operativo
-    ni de un plan de recuperación. Deep Value: no hay múltiplos o análisis de activos
-    que respalden un descuento profundo. Cíclica: las ventas de lanzamientos pueden
-    ser volátiles, pero no se acredita que el negocio sea intrínsecamente dependiente
-    del ciclo económico. Special Situation: no se proporciona una operación corporativa
-    o reestructuración. Distressed: no hay evidencia de insolvencia; tampoco hay datos
-    suficientes para evaluar exhaustivamente el balance. Hype: no se acredita que
-    la valoración dependa exclusivamente de crecimiento especulativo sin beneficios.
-    Value Trap: no se demuestra destrucción estructural de valor.'
-  justificacion: La oportunidad se apoya en franquicias reconocibles y en un modelo
-    que combina ventas de juegos con servicios y contenido recurrentes, pero la evidencia
-    aportada no permite demostrar una ventaja competitiva cuantificada ni un descuento
-    de valoración. La cotización disponible de 209,70 USD corresponde al 2026-08-04
-    y el consenso observado posteriormente tiene media y mediana de 205,63 USD, con
-    rango de 168 a 210 USD. Esto no demuestra infravaloración; además, la cotización
-    está desfasada respecto de la fecha del análisis.
-comparativa_catalizadores: []
-dominio_business_quality:
-  analisis: El perfil suministrado describe una cartera de juegos en consolas, PC
-    y móviles, junto con servicios, contenido adicional y franquicias deportivas.
-    La combinación de propiedad intelectual, comunidades de jugadores y contenido
-    recurrente puede generar costes de cambio y monetización continuada, pero esto
-    es una inferencia del analista, no una medición directa de retención o poder de
-    precios. La concentración potencial en franquicias de éxito, la competencia por
-    tiempo de juego y la dependencia de plataformas de terceros limitan la certeza
-    sobre la durabilidad del moat. No se aportan datos de cuota, usuarios activos,
-    ingresos por franquicia o retención.
-  rating: buena
-dominio_catalizadores:
+  - ¿Cuál es la cotización de EA en una fecha contemporánea a las observaciones de
+    consenso del 2026-12-02?
+  - ¿Qué reservas, usuarios activos, retención, gasto por jugador e ingresos recurrentes
+    registra cada franquicia y cómo evolucionan?
+  - ¿Qué calendario de lanzamientos, guía de resultados y expectativas de reservas
+    ha comunicado la compañía en fuentes primarias?
+  - ¿Cuál es la deuda bruta y neta, la liquidez, el calendario de vencimientos y la
+    cobertura de intereses?
+  - ¿Qué historial de asignación de capital, recompras, adquisiciones y remuneración
+    directiva está documentado?
+  - ¿Qué dependencias concretas existen respecto de licencias, plataformas, proveedores,
+    privacidad y controles de cadena de suministro?
+  - ¿Cuál es el período comparable del crecimiento de ingresos y qué definiciones
+    utiliza el proveedor para las métricas reportadas?
+catalizadores_previos: &id001
 - descripcion: Resultados futuros que confirmen crecimiento sostenido y monetización
     de servicios y franquicias principales; no se dispone de métricas de reservas
     ni guía para fijar un evento más específico.
+  generated_at: '2026-11-20T14:00:43.038085-03:00'
+  horizonte: medio
+  impacto: medio
+  nivel_confianza: bajo
+  opp_id: OPP-COMPOUNDER-EA-0001
+  probabilidad_anterior: 45
+- descripcion: Lanzamientos futuros con recepción comercial y crítica favorable que
+    amplíen la base de jugadores o fortalezcan la actividad recurrente; el calendario
+    y los títulos no están documentados en la evidencia aportada.
+  generated_at: '2026-11-20T14:00:43.038085-03:00'
+  horizonte: medio
+  impacto: alto
+  nivel_confianza: bajo
+  opp_id: OPP-COMPOUNDER-EA-0001
+  probabilidad_anterior: 40
+clasificacion_oportunidad:
+  categoria: quality_at_fair_price
+  categorias_descartadas: 'Compounder: la calidad y durabilidad del negocio son plausibles,
+    pero la evidencia aportada no demuestra una valoración atractiva ni cuantifica
+    el crecimiento de largo plazo. Compounder castigado: no hay evidencia de un deterioro
+    transitorio del precio frente a fundamentos. Turnaround y value_trap: no se documentan
+    un declive operativo ni destrucción estructural de valor. Deep value: no hay datos
+    comparables suficientes para sostener una valoración de activos o múltiplos especialmente
+    bajos. Cíclica: la exposición principal descrita es a franquicias y servicios
+    de videojuegos, no a un ciclo económico puro. Special situation y distressed:
+    no se aportan eventos de reestructuración ni indicios de solvencia comprometida.
+    Hype: la información disponible no sustenta una tesis basada en crecimiento especulativo
+    sin ganancias.'
+  justificacion: EA se clasifica como negocio de calidad a precio aproximadamente
+    razonable, no como una oportunidad de descuento demostrado. La información de
+    contexto describe franquicias reconocidas y servicios recurrentes; las referencias
+    disponibles muestran una cotización de USD 209,70 al 2026-08-04 y un consenso
+    de objetivos observado el 2026-12-02 de USD 205,63, con rango de USD 168 a USD
+    210. Las fechas no son contemporáneas, y el consenso no equivale a una valoración
+    independiente. Por tanto, la evidencia no permite afirmar que exista un margen
+    de seguridad significativo.
+comparativa_catalizadores:
+- delta_pct: 0
+  descripcion: Resultados futuros que confirmen crecimiento sostenido y monetización
+    de servicios y franquicias principales; no se dispone de métricas de reservas
+    ni guía para fijar un evento más específico.
+  estado: vigente
+  nota_comparacion: Se retiene la probabilidad anterior porque la evidencia nueva
+    no aporta resultados o métricas operativas suficientes para confirmar cumplimiento,
+    desestimación o recalibración.
+  probabilidad_actual: 45
+  probabilidad_anterior: 45
+- delta_pct: 0
+  descripcion: Lanzamientos futuros con recepción comercial y crítica favorable que
+    amplíen la base de jugadores o fortalezcan la actividad recurrente; calendario
+    y títulos no documentados en la evidencia aportada.
+  estado: vigente
+  nota_comparacion: Se retiene la probabilidad anterior. No se aportan títulos, fechas,
+    resultados comerciales ni recepción crítica verificable que permitan actualizar
+    el catalizador.
+  probabilidad_actual: 40
+  probabilidad_anterior: 40
+dominio_business_quality:
+  analisis: El contexto previo describe desarrollo, publicación y distribución de
+    juegos, con franquicias deportivas y servicios que pueden generar actividad recurrente.
+    Esto sugiere reconocimiento de marca, comunidades de jugadores y valor de propiedad
+    intelectual; son fuentes plausibles de ventaja competitiva, pero no se aportan
+    métricas de cuota, retención, ingresos recurrentes o poder de fijación de precios
+    para verificar su magnitud y durabilidad. El moat parece depender de mantener
+    la relevancia de franquicias, licencias y calidad de ejecución; no debe asumirse
+    permanente.
+  rating: buena
+dominio_catalizadores:
+- descripcion: Resultados que confirmen crecimiento sostenido y monetización de servicios
+    y franquicias principales; no se aportan métricas de reservas ni una guía que
+    permita precisar el hito.
   horizonte: medio
   impacto: medio
   nivel_confianza: bajo
   probabilidad_pct: 45
 - descripcion: Lanzamientos futuros con recepción comercial y crítica favorable que
-    amplíen la base de jugadores o fortalezcan la actividad recurrente; el calendario
-    y los títulos no están documentados en la evidencia aportada.
+    amplíen la base de jugadores o fortalezcan la actividad recurrente; calendario
+    y títulos no documentados en la evidencia recibida.
   horizonte: medio
   impacto: alto
   nivel_confianza: bajo
   probabilidad_pct: 40
 dominio_esg_supply_chain:
-  analisis: La evidencia aportada no contiene métricas ESG ni información sobre proveedores.
-    Como riesgos sectoriales a investigar —no hechos verificados de EA— se encuentran
-    condiciones laborales en ciclos de producción intensivos, privacidad y seguridad
-    de datos, moderación de comunidades, compras dentro del juego y exposición a políticas
-    de consolas, tiendas digitales, motores de juego y servicios en la nube de terceros.
-    La dependencia de distribuidores y plataformas puede afectar comisiones, acceso
-    al consumidor y condiciones comerciales.
+  analisis: No se aportan datos específicos sobre emisiones, condiciones laborales,
+    gobernanza, privacidad, moderación de contenidos o auditorías de proveedores.
+    Como inferencia general del modelo descrito, el desarrollo depende de talento
+    especializado, plataformas de distribución de terceros, hardware y licencias de
+    propiedad intelectual; interrupciones, cambios de reglas de plataformas o controversias
+    laborales podrían afectar la ejecución. La concentración y los controles de la
+    cadena de suministro requieren verificación.
   rating: medio_riesgo
 dominio_financial_health:
-  analisis: La observación seleccionada de StockAnalysis informa FCF TTM de 2.060
-    millones, con fecha de período 2026-06-30; no consta aquí unidad explícita distinta
-    de la moneda financiera del proveedor y no debe denominarse flujo ajustado. YFinance
-    informa margen operativo de 25,881 puntos porcentuales y crecimiento de ingresos
-    de 18,9 puntos porcentuales para 2026-06-30, pero el período está marcado como
-    no especificado. Estos datos sugieren capacidad de generación de caja y rentabilidad
-    operativa, aunque no bastan para evaluar tendencia, liquidez, deuda, vencimientos,
-    recompras o sostenibilidad. No se dispone de evidencia directa suficiente sobre
-    deuda y efectivo.
+  analisis: La observación financiera disponible informa FCF de USD 2.060 millones,
+    tipo TTM y período terminado el 2026-06-30, seleccionado de stockanalysis.com.
+    También se reportan margen operativo de 25,881% e ingresos con crecimiento de
+    18,9%, ambos seleccionados de yfinance y con período indicado como no especificado
+    por el proveedor, aunque con fecha de período reportada 2026-06-30. Son señales
+    compatibles con generación de caja y rentabilidad, pero la evidencia no incluye
+    en las observaciones valores de deuda neta, vencimientos, liquidez o cobertura,
+    por lo que no permite concluir que el balance sea fuerte. El FCF citado no se
+    califica como ajustado.
   rating: adecuada
 dominio_growth:
-  analisis: Las franquicias existentes, nuevos lanzamientos, contenido adicional y
-    expansión de servicios son posibles impulsores orgánicos, según el perfil proporcionado.
-    La observación de crecimiento de ingresos de YFinance es 18,9 puntos porcentuales
-    al 2026-06-30, con período no especificado, por lo que no se puede interpretar
-    como crecimiento interanual o sostenido. No se proporcionan calendario de lanzamientos,
-    reservas, previsiones corporativas, crecimiento por segmento ni evidencia de adquisiciones.
+  analisis: Las franquicias principales, los contenidos adicionales y los servicios
+    recurrentes descritos en el contexto ofrecen vías plausibles de crecimiento orgánico.
+    La observación de crecimiento de ingresos de 18,9% proviene de yfinance, con período
+    no especificado y fecha de período reportada 2026-06-30; no debe extrapolarse
+    como tasa sostenible. No se proporcionan calendario de lanzamientos, reservas,
+    guía, crecimiento por franquicia ni evidencia de adquisiciones.
   rating: moderado
 dominio_management:
-  analisis: No se aportan datos sobre decisiones de asignación de capital, compensación,
-    propiedad accionaria, resultados frente a objetivos, adquisiciones o retorno sobre
-    capital. Por ello no es posible evaluar de forma fundada el track record ni la
-    alineación. La calificación refleja falta de evidencia en el expediente, no una
-    afirmación de mala gestión.
+  analisis: No hay evidencia primaria aportada sobre desempeño del equipo directivo,
+    remuneración, compras o ventas de acciones, recompras, adquisiciones, retorno
+    sobre capital asignado ni cumplimiento de previsiones. La evaluación queda indeterminada;
+    no se atribuyen virtudes o fallos de gestión sin datos verificables.
   rating: regular
 dominio_riesgos:
 - impacto: alto
   probabilidad: media
-  riesgo: Pérdida de relevancia o menor monetización de una franquicia principal,
-    con impacto en ventas y servicios recurrentes.
+  riesgo: Desempeño decepcionante de lanzamientos o pérdida de relevancia de franquicias,
+    con impacto en ventas, reservas y participación de jugadores.
+- impacto: medio
+  probabilidad: media
+  riesgo: Dependencia de plataformas de terceros, licencias y canales de distribución,
+    incluidos posibles cambios de condiciones o acceso.
 - impacto: alto
   probabilidad: media
-  riesgo: Retrasos, recepción débil o calidad insuficiente de lanzamientos, que pueden
-    concentrar volatilidad en resultados.
+  riesgo: Competencia por el tiempo y el gasto de los jugadores, y cambios en preferencias
+    o modelos de monetización.
 - impacto: medio
   probabilidad: media
-  riesgo: Cambios en comisiones, reglas de distribución o acceso a plataformas de
-    terceros.
+  riesgo: Riesgos de ejecución, retención de talento y costes de producción en proyectos
+    de videojuegos.
 - impacto: medio
-  probabilidad: alta
-  riesgo: Competencia intensa por tiempo de juego y gasto del consumidor, incluida
-    la sustitución por otros títulos o formas de entretenimiento.
+  probabilidad: media
+  riesgo: Valoración vulnerable a una revisión de expectativas, dada la proximidad
+    de la cotización histórica disponible al extremo alto del rango de objetivos observado
+    posteriormente.
 - impacto: alto
-  probabilidad: media
-  riesgo: Deterioro de reputación, privacidad, seguridad o prácticas de monetización
-    que provoque sanciones o pérdida de confianza.
-- impacto: medio
-  probabilidad: media
-  riesgo: La falta de datos completos sobre deuda, liquidez, flujo de caja histórico
-    y asignación de capital impide descartar riesgos financieros o de ejecución.
+  probabilidad: baja
+  riesgo: Información insuficiente sobre deuda, liquidez, vencimientos y asignación
+    de capital para descartar riesgos financieros o de gobernanza.
 error_mercado:
   catalizador_cambio:
-    descripcion: 'Evidencia verificable en resultados futuros de crecimiento y monetización
-      sostenidos de los servicios y franquicias principales, sin deterioro de la demanda
-      de los lanzamientos. Es un catalizador condicional: no se proporcionan calendario
-      de lanzamientos, previsiones de la empresa ni indicadores de reservas que permitan
-      afirmar que ocurrirá.'
+    descripcion: Publicación de resultados que muestre crecimiento sostenido y monetización
+      de servicios y franquicias principales, respaldados por métricas comparables
+      de reservas o actividad recurrente. No se aporta una fecha de publicación ni
+      guía que permita identificar un evento corporativo más específico.
     horizonte: medio
     impacto: medio
     probabilidad_pct: 45
   conclusion_error_valoracion: INCIERTO
-  consenso_actual: El consenso de analistas observado el 2026-11-20 registra un objetivo
-    medio y mediano de 205,63 USD, con rango de 168 a 210 USD. La cotización suministrada
-    es 209,70 USD, pero su fecha es 2026-08-04; por tanto, no debe tratarse como cotización
-    actual al 2026-11-20. No se proporcionan múltiplos de valoración comparables o
-    series de precio que permitan inferir con rigor qué crecimiento o rentabilidad
-    descuenta el mercado. La cercanía entre el precio disponible y la parte alta del
-    rango observado solo permite una comparación indicativa, no una conclusión sobre
-    valoración actual.
-  hipotesis_contraria: 'El mercado podría subestimar la resiliencia de las franquicias
-    deportivas y el valor de los servicios recurrentes si estos mantienen la participación
-    de los jugadores y el gasto por usuario. En sentido contrario, la tesis puede
-    sobrevalorar esa recurrencia: el éxito depende de mantener la relevancia de cada
-    franquicia, la calidad de los lanzamientos y la disposición de los consumidores
-    a pagar por contenido adicional. Sin datos de retención, reservas, ventas por
-    título o composición de ingresos, no se puede confirmar cuál de estas variables
-    está siendo exagerada o ignorada.'
-  razonamiento: 'La información disponible no basta para concluir que exista un error
-    aprovechable: el consenso está observado en una fecha posterior a la única cotización
-    aportada y no hay múltiplos, valor intrínseco independiente ni datos operativos
-    detallados. La hipótesis de resiliencia del modelo es plausible, pero no está
-    contrastada aquí con métricas de retención, crecimiento por franquicia o reservas.
-    La conclusión depende de datos nuevos y de verificar el precio vigente.'
-generated_at: '2026-11-20T14:00:43.038085-03:00'
+  consenso_actual: La cotización disponible es USD 209,70, observada el 2026-08-04;
+    el consenso de objetivos observado el 2026-12-02 presenta media y mediana de USD
+    205,63, con rango de USD 168 a USD 210. El precio observado queda prácticamente
+    en el extremo superior de ese rango, aunque la comparación es imperfecta por la
+    diferencia de fechas. No se proporcionan múltiplos completos ni una guía financiera
+    suficientemente detallada para deducir con precisión qué crecimiento o rentabilidad
+    descuenta el mercado.
+  hipotesis_contraria: 'El mercado podría estar infravalorando la capacidad de las
+    franquicias deportivas y de los servicios recurrentes para sostener la participación
+    de jugadores y la monetización entre lanzamientos. En sentido contrario, podría
+    sobreestimar la persistencia de éxitos de franquicia: cambios en preferencias,
+    competencia por tiempo y gasto del usuario, o un lanzamiento decepcionante podrían
+    afectar reservas y márgenes. Estas son inferencias; la evidencia aportada no incluye
+    datos actuales de reservas, usuarios, retención ni rendimiento por título.'
+  razonamiento: Las referencias de precio sitúan la cotización histórica cerca del
+    extremo alto del consenso observado posteriormente, lo que no constituye por sí
+    solo evidencia de infravaloración. Tampoco contamos con la fecha y el precio de
+    mercado contemporáneos al consenso, múltiplos trazables en las observaciones financieras
+    suministradas, o proyecciones operativas suficientemente detalladas. La posible
+    discrepancia sobre la durabilidad de los servicios es una hipótesis contrastable,
+    pero aún no acredita un error de valoración aprovechable.
+generated_at: '2026-12-02T09:30:27.561822-03:00'
 integridad_tesis:
   flags: []
-  reason: No hay evidencia aportada de que se haya vulnerado alguna de las nueve condiciones
-    de integridad. La tesis permanece activa como hipótesis de diligencia, no como
-    conclusión confirmada; la falta de información no se interpreta como evidencia
-    de deterioro ni de ausencia de riesgo.
+  reason: No se aporta evidencia de pérdida del moat, destrucción de capital por la
+    dirección, fin del crecimiento estructural, fraude, insolvencia, riesgo regulatorio
+    extremo, inoperabilidad de la posición, riesgo de exclusión de cotización o disfunción
+    severa del mercado. La falta de evidencia sobre estos aspectos no equivale a su
+    verificación positiva.
   thesis_active: true
 opinion_valoracion: justo
 opp_id: OPP-COMPOUNDER-EA-0001
@@ -221,7 +252,7 @@ prompt_inputs:
   ticker: EA
 ratios_investigados: []
 research_input_snapshot:
-  analysis_as_of_date: '2026-11-20'
+  analysis_as_of_date: '2026-12-02'
   business_model: Electronic Arts Inc. develops, markets, publishes, and delivers
     games, content, and services for game consoles, PCs, and mobile phones worldwide.
     It develops and publishes games and experiences across diverse genres, such as
@@ -241,7 +272,379 @@ research_input_snapshot:
   debt_maturity_profile: N/A
   debt_to_equity: 0.26
   excess_return_roic_wacc: null
-  existing_wiki: ''
+  existing_wiki: '## 1. Visión General de la Compañía
+
+
+    **Electronic Arts Inc. (EA)** desarrolla, publica y distribuye videojuegos y servicios
+    para consolas, PC y dispositivos móviles. Su cadena de valor abarca la creación
+    o adquisición de propiedad intelectual, el desarrollo y producción de juegos,
+    su publicación y comercialización, y la distribución de contenido y servicios.
+
+
+    La cartera descrita en la investigación incluye experiencias de fútbol bajo **EA
+    SPORTS FC**, además de **EA SPORTS Madden NFL** y **EA SPORTS College Football**.
+    El negocio combina ventas de juegos con contenido adicional y servicios, incluidos
+    mecanismos de monetización dentro del juego.
+
+
+    - **Sector:** videojuegos y entretenimiento interactivo.
+
+    - **Clientes:** jugadores de consolas y PC, y jugadores móviles.
+
+    - **Geografía:** la información aportada no especifica el desglose geográfico
+    de ingresos u operaciones.
+
+    - **Compañía del mismo sector indicada en la wiki:** [[AMX]]. No se aportó evidencia
+    para comparar directamente sus negocios.
+
+
+    ## 2. Modelo de Negocio y Posición Competitiva
+
+
+    ### Fuentes de ingresos
+
+
+    | Driver | Descripción |
+
+    |---|---|
+
+    | Ventas y lanzamientos de juegos | Ingresos asociados con la publicación y venta
+    de títulos para consolas, PC y móviles. |
+
+    | Reservas, compras dentro del juego y contenido adicional | Monetización posterior
+    al lanzamiento y servicios vinculados a los juegos. |
+
+    | Franquicias deportivas | EA SPORTS FC, Madden NFL y College Football son ejemplos
+    de propiedades mencionadas en la investigación. |
+
+
+    El modelo combina ingresos ligados a lanzamientos con servicios y contenido que
+    pueden generar monetización posterior. La investigación plantea que esta combinación
+    podría favorecer la recurrencia y los costes de cambio, pero no aporta métricas
+    de retención, frecuencia de compra o proporción de ingresos recurrentes que permitan
+    confirmar esos efectos.
+
+
+    ### Posición competitiva y moat
+
+
+    La evaluación AOIF describe a EA como un **líder competitivo**, con un **moat
+    estrecho**. Las fuentes potenciales de ventaja identificadas son las franquicias
+    conocidas, las comunidades de jugadores, los derechos y licencias deportivos y
+    las capacidades de desarrollo y publicación.
+
+
+    La industria es competitiva y depende de éxitos creativos, ciclos de lanzamiento
+    y cambios en plataformas. Por ello, la posición de EA no elimina el riesgo de
+    que una franquicia pierda relevancia o de que un lanzamiento tenga un desempeño
+    inferior a lo esperado.
+
+
+    ## 3. Perfil Financiero
+
+
+    Las métricas siguientes proceden de los inputs de investigación. No se aportan
+    definiciones, periodos de cálculo o series históricas para todas ellas; deben
+    considerarse observaciones puntuales, no evidencia de una tendencia prolongada.
+
+
+    | Métrica | Valor informado | Fecha o contexto | Nota |
+
+    |---|---:|---|---|
+
+    | Crecimiento de ingresos | 4,98% | Periodo no especificado | AOIF lo caracteriza
+    como crecimiento positivo moderado. |
+
+    | Margen operativo | 17,91% | Periodo no especificado | Observación puntual; no
+    se suministra serie histórica. |
+
+    | ROIC | 17,38% | Periodo no especificado | Observación puntual; la metodología
+    no está detallada. |
+
+    | FCF TTM | USD 2.060 millones | Periodo terminado el 2026-06-30 | Dato informado
+    por StockAnalysis según DDD; no se aporta desglose ni enlace. |
+
+    | FCF yield | 0% | AOIF | No se explica su método de cálculo; debe reconciliarse
+    con el FCF TTM informado antes de usarlo en valoración. |
+
+    | P/E | 48,96 | Fecha/base no especificadas | Múltiplo informado por AOIF. |
+
+    | EV/EBITDA | 30,37 | Fecha/base no especificadas | Múltiplo informado por AOIF.
+    |
+
+
+    **Tendencia y conversión de caja:** AOIF califica la tendencia como estable y
+    menciona indicadores de crecimiento y rentabilidad positivos. No se aportan cifras
+    de flujo de caja operativo, beneficio neto ni conversión de beneficios a FCF para
+    calcular la conversión de caja. DDD señala el FCF TTM indicado arriba, pero advierte
+    que una sola observación no basta para establecer una tendencia.
+
+
+    **Estructura de capital:** no se proporcionan datos de deuda, efectivo, acciones
+    diluidas, vencimientos o valor de empresa. Por tanto, no es posible caracterizar
+    la estructura de capital ni evaluar apalancamiento con la evidencia disponible.
+
+
+    ## 4. Management y Gobierno Corporativo
+
+
+    La evaluación AOIF asigna calidad **buena** al management, alineamiento de insiders
+    **moderado** y asignación de capital **neutral**. La continuidad de franquicias
+    y servicios se considera compatible con capacidad de ejecución, pero la investigación
+    no aporta información concreta sobre decisiones de capital o resultados frente
+    a objetivos.
+
+
+    No se suministran datos verificables sobre:
+
+
+    - Equipo directivo y trayectoria individual.
+
+    - Compensación y métricas de incentivos.
+
+    - Propiedad accionaria de insiders o transacciones recientes.
+
+    - Composición, independencia o experiencia del consejo de administración.
+
+
+    Estas valoraciones son, por tanto, provisionales y no permiten una evaluación
+    completa de gobierno corporativo.
+
+
+    ## 5. Tesis de Inversión
+
+
+    **Tesis:** EA podría ser un negocio de calidad razonable si conserva la relevancia
+    de sus franquicias y mantiene la monetización de servicios y contenido posterior
+    al lanzamiento. La evidencia disponible respalda una oportunidad de tipo **quality
+    at fair price**, no una conclusión firme de compounder: faltan datos suficientes
+    sobre durabilidad, crecimiento a largo plazo y retornos acumulados del capital.
+
+
+    ### Elementos favorables observados
+
+
+    - El negocio combina ventas de juegos con reservas, compras dentro del juego y
+    contenido adicional.
+
+    - La investigación identifica franquicias reconocidas, comunidades de jugadores,
+    licencias deportivas y capacidades de desarrollo como fuentes potenciales de ventaja.
+
+    - AOIF informa crecimiento de ingresos de 4,98%, margen operativo de 17,91% y
+    ROIC de 17,38%; son datos favorables, aunque sus periodos y metodología no están
+    detallados.
+
+    - DDD informa FCF TTM de USD 2.060 millones para el periodo terminado el 2026-06-30.
+    Es una observación puntual y no demuestra por sí sola una generación de caja sostenida.
+
+    - La continuidad de servicios y franquicias podría reducir la dependencia de ventas
+    iniciales de juegos, pero no se aportan métricas que confirmen la magnitud de
+    este efecto.
+
+
+    ### Evidencia de mercado disponible
+
+
+    DDD informa que, al **2026-11-20**, el consenso de analistas observado tenía un
+    objetivo medio y mediano de **USD 205,63**, con un rango de **USD 168 a USD 210**.
+    El análisis lo considera insuficiente para determinar que exista un error de valoración
+    aprovechable.
+
+
+    Los escenarios suministrados para el horizonte **2027-11-20** son objetivos de
+    analistas utilizados como anclas, no valoraciones intrínsecas independientes:
+
+
+    | Escenario | Objetivo por acción | Base descrita |
+
+    |---|---:|---|
+
+    | Adverso | USD 168 | Límite inferior del rango de objetivos observado. |
+
+    | Favorable | USD 210 | Límite superior del rango de objetivos observado. |
+
+
+    No se proporcionó un precio de acción al 2026-11-20 con el cual comparar estos
+    objetivos.
+
+
+    ## 6. Riesgos y Contra-Tesis
+
+
+    ### Riesgos principales
+
+
+    | Riesgo | Impacto / probabilidad indicados | Posible consecuencia |
+
+    |---|---|---|
+
+    | Pérdida de relevancia o menor monetización de una franquicia principal | Alto
+    / media | Menores ventas, actividad o ingresos de servicios asociados. |
+
+    | Retrasos, recepción débil o calidad insuficiente de lanzamientos | Alto / media
+    | Volatilidad en resultados y postergación de ingresos esperados. |
+
+    | Menor retención o monetización de servicios en vivo | Alto / media | Reducción
+    de la recurrencia que podría respaldar el modelo de negocio. |
+
+    | Competencia, cambios de plataforma y dependencia de éxitos creativos | Riesgo
+    sectorial identificado; probabilidad no cuantificada | Debilitamiento de la posición
+    competitiva o del rendimiento de los títulos. |
+
+    | Valoración exigente | AOIF informa P/E de 48,96 y EV/EBITDA de 30,37; bases
+    no especificadas | Menor margen de seguridad si el crecimiento o la rentabilidad
+    no cumplen las expectativas. |
+
+
+    ### Contra-tesis
+
+
+    La tesis podría fallar si el valor de las franquicias y servicios no se traduce
+    en monetización sostenida, o si los ciclos de lanzamiento producen resultados
+    volátiles que no compensen las expectativas implícitas en los múltiplos informados.
+    La investigación no incluye estimaciones independientes de crecimiento, márgenes
+    futuros o valor intrínseco que permitan cuantificar ese riesgo.
+
+
+    ### Triggers de falsación y seguimiento
+
+
+    - Deterioro sostenido de reservas, ingresos de servicios en vivo, actividad, retención
+    o monetización por franquicia.
+
+    - Lanzamientos retrasados o con recepción y desempeño comercial débiles.
+
+    - Evidencia de que las franquicias principales pierden relevancia o de que el
+    contenido adicional no sostiene la participación de jugadores.
+
+    - Resultados que no confirmen crecimiento y monetización sostenidos de las principales
+    franquicias y servicios.
+
+
+    No se aportaron umbrales cuantitativos para estos triggers; deben definirse al
+    actualizar la investigación.
+
+
+    ## 7. Catalizadores y Timeline
+
+
+    No se identifican eventos concretos con fechas confirmadas en los inputs. Los
+    catalizadores son condicionales y tienen horizontes estimados, no calendarios
+    verificables.
+
+
+    | Catalizador | Horizonte indicado | Impacto potencial | Probabilidad / confianza
+    |
+
+    |---|---|---|---|
+
+    | Resultados que confirmen crecimiento sostenido y monetización de servicios y
+    franquicias principales | Medio plazo | Medio | 45%; confianza baja |
+
+    | Lanzamientos futuros con recepción comercial y crítica favorable que amplíen
+    la base de jugadores o fortalezcan la actividad de las franquicias | Medio plazo
+    | Alto | 40%; confianza baja |
+
+
+    La investigación no aporta fechas de lanzamientos, reportes de resultados ni otros
+    hitos específicos para incorporar a un calendario.
+
+
+    ## 8. Marco de Valoración
+
+
+    La valoración independiente **no es estimable con la información disponible**.
+    AOIF clasifica el margen de seguridad como insuficiente y no aporta precio vigente,
+    flujo de caja libre verificable para una proyección, ni hipótesis completas para
+    calcular valor intrínseco.
+
+
+    ### Enfoques apropiados para una actualización
+
+
+    1. **Flujo de caja descontado:** proyectar ingresos y márgenes por ventas de juegos
+    y servicios; estimar inversión, impuestos, conversión a caja y tasa de descuento.
+
+    2. **Valoración relativa:** contrastar P/E y EV/EBITDA con su propia historia
+    y con comparables pertinentes, verificando primero fecha, periodo, deuda neta
+    y metodología.
+
+    3. **Escenarios por franquicia y calendario de lanzamientos:** modelar separadamente
+    el desempeño de lanzamientos, servicios posteriores y posibles retrasos.
+
+
+    ### Supuestos y datos pendientes
+
+
+    - Precio de la acción y número de acciones diluidas.
+
+    - Deuda, efectivo y valor de empresa.
+
+    - Serie histórica y proyecciones de ingresos, márgenes y FCF.
+
+    - Conversión de beneficios a caja y gastos de inversión.
+
+    - Tasas de descuento y crecimiento terminal.
+
+    - Reconciliación del FCF TTM de USD 2.060 millones con el FCF yield de 0% informado
+    por AOIF.
+
+    - Base temporal y fuente de los múltiplos P/E 48,96 y EV/EBITDA 30,37.
+
+
+    Los objetivos de USD 168 y USD 210 corresponden a los extremos del rango de objetivos
+    de analistas citado en DDD para el análisis de escenarios; no deben interpretarse
+    como estimaciones independientes de valor intrínseco.
+
+
+    ## 9. Preguntas Abiertas y Agenda de Investigación
+
+
+    1. ¿Cuál era la cotización de EA al 2026-11-20 y cómo había evolucionado desde
+    el cierre del 2026-08-04 mencionado como referencia pendiente en DDD?
+
+    2. ¿Cuáles eran los múltiplos vigentes, el valor de empresa, el precio/FCF y las
+    hipótesis implícitas de crecimiento y margen al 2026-11-20?
+
+    3. ¿Qué periodos y metodologías corresponden al crecimiento de ingresos de 4,98%,
+    al margen operativo de 17,91%, al ROIC de 17,38% y a los múltiplos informados
+    por AOIF?
+
+    4. ¿Cómo se reconcilian el FCF TTM de USD 2.060 millones terminado el 2026-06-30
+    y el FCF yield de 0% informado por AOIF?
+
+    5. ¿Qué proporción de ingresos y FCF corresponde a ventas de juegos, contenido
+    adicional y servicios, y cómo han evolucionado retención y monetización por franquicia?
+
+    6. ¿Qué calendario de lanzamientos está confirmado y qué evidencia existe sobre
+    recepción, reservas y desempeño comercial de los próximos títulos?
+
+    7. ¿Cuál es el nivel de deuda, efectivo, acciones diluidas y necesidades de capital?
+
+    8. ¿Qué evidencia detallada respalda las evaluaciones de management, asignación
+    de capital, incentivos e insider ownership?
+
+    9. ¿Qué métricas ESG y qué información sobre la cadena de suministro, proveedores
+    y riesgos laborales o ambientales están disponibles?
+
+    10. ¿Qué comparables son adecuados para evaluar la valoración y la posición competitiva
+    de EA? La wiki menciona [[AMX]] como compañía del mismo sector, pero los inputs
+    no establecen que sea un comparable directo.
+
+
+    **Estado de la tesis:** activa según DDD, sin flags de integridad reportados.
+    La conclusión de error de valoración es **incierta** y la opinión de valoración
+    suministrada es **justa**, condicionada por la falta de datos de precio y de una
+    valoración independiente.
+
+
+    ---
+
+
+    ## Related Companies
+
+
+    - **Same Sector**: [[AMX|América Móvil, S.A.B. de C.V.]]'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": "USD", "field_sources":
     {"analyst_consensus": ["stockanalysis.com"], "analyst_count": ["yfinance"], "asset_type":
@@ -297,13 +700,13 @@ research_input_snapshot:
     "https://stockanalysis.com/stocks/EA/statistics/", "unit": "provider_financial_currency"}},
     "unit": "provider_financial_currency", "values": {"stockanalysis.com": 2060000000.0}},
     "operating_margin_pct": {"currency": null, "non_comparable_reason": null, "non_comparable_values":
-    {}, "observed_at": "2026-11-01T10:17:29.056034+00:00", "period_end_date": "2026-06-30",
+    {}, "observed_at": "2026-12-01T20:45:10.052403+00:00", "period_end_date": "2026-06-30",
     "period_status": "PERIOD_UNSPECIFIED", "period_type": "PROVIDER_REPORTED_UNSPECIFIED",
     "provider_period_end_timestamp": 1782777600, "selected_source": "yfinance", "source_metadata":
     {"yfinance": {"currency": null, "period_end_date": "2026-06-30", "period_type":
     "PROVIDER_REPORTED_UNSPECIFIED", "unit": "percentage_points"}}, "unit": "percentage_points",
     "values": {"yfinance": 25.881}}, "revenue_growth_pct": {"currency": null, "non_comparable_reason":
-    null, "non_comparable_values": {}, "observed_at": "2026-11-01T10:17:29.056034+00:00",
+    null, "non_comparable_values": {}, "observed_at": "2026-12-01T20:45:10.052403+00:00",
     "period_end_date": "2026-06-30", "period_status": "PERIOD_UNSPECIFIED", "period_type":
     "PROVIDER_REPORTED_UNSPECIFIED", "provider_period_end_timestamp": 1782777600,
     "selected_source": "yfinance", "source_metadata": {"yfinance": {"currency": null,
@@ -331,12 +734,12 @@ research_input_snapshot:
   revenue_growth: 4.98
   roic: 17.38
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    210.0, "low": 168.0, "mean": 205.63, "median": 205.63, "observed_at": "2026-11-20T14:00:05.063934-03:00",
-    "sources": [{"as_of_date": "2026-11-20", "name": "stockanalysis", "observed_at":
-    "2026-11-20T14:00:05.063934-03:00", "observed_date": "2026-11-20", "target_price":
+    210.0, "low": 168.0, "mean": 205.63, "median": 205.63, "observed_at": "2026-12-02T09:29:58.409349-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T09:29:58.409349-03:00", "observed_date": "2026-12-02", "target_price":
     205.79, "url": "https://stockanalysis.com/stocks/ea/forecast/"}, {"as_of_date":
-    "2026-11-20", "name": "yfinance", "observed_at": "2026-11-20T14:00:05.063934-03:00",
-    "observed_date": "2026-11-20", "target_price": 205.46153, "url": "https://finance.yahoo.com/quote/EA/"}]},
+    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T09:29:58.409349-03:00",
+    "observed_date": "2026-12-02", "target_price": 205.46153, "url": "https://finance.yahoo.com/quote/EA/"}]},
     "current_quote": {"as_of_date": "2026-08-04", "currency": "USD", "price": 209.6999969482422,
     "sources": [{"as_of_date": "2026-08-04", "name": "yfinance", "url": "https://finance.yahoo.com/quote/EA/"}]}}'
   sector: Communication Services
@@ -346,83 +749,83 @@ research_trigger:
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: e7ef90dfc8e49abc964cf352d98639ec874147391b603dc5e248bf7d444876ed
+    sha256: dbaf33dfe9860042a13c96b70b9633bac3ff2e7fc74dc91185d83c8f6ea9ed24
   strategy_id: COMPOUNDER
   strategy_version: positive_fundamentals_v1
   trigger_type: monthly
-  triggered_at: '2026-11-20T14:00:43.038085-03:00'
-resumen_ejecutivo: 'EA presenta una tesis plausible de calidad basada en franquicias
-  y servicios recurrentes, pero el expediente aportado es insuficiente para una convicción
-  alta sobre moat, gestión, balance o valoración. Los datos financieros directos disponibles
-  son limitados: FCF TTM de 2.060 millones en la observación de StockAnalysis al 2026-06-30,
-  y cifras de margen operativo y crecimiento de ingresos de YFinance para la misma
-  fecha cuyo período no está especificado. La cotización de 209,70 USD tiene fecha
-  2026-08-04 y el consenso de objetivos está observado el 2026-11-20; no son referencias
-  contemporáneas. Clasificación: Quality at Fair Price, con error de valoración incierto
-  y necesidad de completar diligencia operativa y financiera.'
+  triggered_at: '2026-12-02T09:30:27.561822-03:00'
+resumen_ejecutivo: 'EA presenta una tesis de calidad potencialmente respaldada por
+  franquicias conocidas y monetización recurrente, según el contexto suministrado.
+  No obstante, la evidencia financiera estructurada es limitada: informa FCF TTM de
+  USD 2.060 millones al 2026-06-30 y ciertos indicadores reportados por proveedores,
+  pero no ofrece aquí un historial completo ni datos de balance suficientes para una
+  evaluación amplia. La cotización disponible es anterior a las referencias de consenso
+  y no permite una comparación contemporánea. Conclusión: calidad razonable como hipótesis
+  de inversión, pero error de mercado no demostrado; clasificación de calidad a precio
+  razonable y convicción limitada por evidencia incompleta.'
 risk_flags: []
 scenario_analysis:
-  as_of_date: '2026-11-20'
+  as_of_date: '2026-12-02'
   currency: USD
-  horizon_date: '2027-11-20'
+  horizon_date: '2027-12-02'
   scenarios:
   - falsifiers:
-    - Resultados y guía futuros muestran crecimiento sostenido de reservas y servicios
-      sin deterioro material de márgenes.
-    - Métricas verificables de retención, actividad y monetización mejoran de manera
-      persistente.
+    - Resultados y métricas comparables muestran crecimiento sostenido de reservas,
+      participación y monetización de servicios.
+    - La compañía publica guía que confirme una trayectoria de crecimiento y generación
+      de caja superior a la implícita en el caso adverso.
     id: BEAR
     key_assumptions:
-    - Los servicios o franquicias principales no mantienen el crecimiento o la monetización
-      que el mercado espera.
-    - Los lanzamientos o la competencia presionan las expectativas de ingresos y rentabilidad.
-    - El mercado asigna menor valoración a la perspectiva de crecimiento.
-    rationale: Caso adverso anclado en el límite inferior del rango de objetivos de
-      analistas observado. Representa una contracción de expectativas relativa al
-      consenso, no una valoración independiente ni un precio objetivo calculado mediante
-      un modelo fundamental. La cotización disponible de 209,70 USD es anterior a
-      la fecha de análisis y no se emplea como precio vigente.
+    - La monetización de franquicias y servicios resulta menos persistente de lo esperado.
+    - Los lanzamientos no compensan una menor actividad o gasto recurrente.
+    - Los inversores asignan una valoración menor a las expectativas de crecimiento
+      y rentabilidad.
+    rationale: Se usa el límite bajo del rango de objetivos observado como ancla,
+      no como valoración independiente ni como precio garantizado. El escenario representa
+      una revisión adversa de expectativas compatible con la referencia disponible;
+      la cotización de entrada suministrada es anterior al consenso y no permite calcular
+      un retorno contemporáneo fiable.
     sources:
-    - as_of_date: '2026-11-20'
-      name: StockAnalysis, consenso de objetivos
+    - as_of_date: '2026-12-02'
+      name: Stock Analysis, consenso de objetivos de EA
       url: https://stockanalysis.com/stocks/ea/forecast/
     - as_of_date: '2026-08-04'
-      name: YFinance, cotización suministrada
+      name: Yahoo Finance, cotización histórica suministrada
       url: https://finance.yahoo.com/quote/EA/
     target_price: 168
   - falsifiers:
-    - La guía o los resultados muestran deterioro sostenido de reservas, actividad,
-      ingresos o márgenes.
-    - Una pérdida persistente de relevancia de franquicias o cambios adversos en plataformas
-      reducen la capacidad de monetización.
+    - Debilitamiento persistente de la actividad, reservas o monetización de franquicias
+      principales.
+    - Retrasos, mala recepción o bajo rendimiento comercial de lanzamientos relevantes.
+    - La compañía reduce sus expectativas de crecimiento o muestra deterioro sostenido
+      de generación de caja.
     id: BULL
     key_assumptions:
-    - Las franquicias principales conservan relevancia y sostienen servicios y contenido
-      recurrentes.
-    - Lanzamientos futuros y monetización superan las preocupaciones del caso adverso.
-    - El mercado mantiene expectativas de valoración cercanas al extremo superior
-      del rango de consenso observado.
-    rationale: 'Caso favorable anclado en el límite superior del rango de objetivos
-      de analistas observado. Refleja el extremo favorable de la referencia disponible,
-      no una valoración independiente ni una garantía de precio. La evidencia de precios
-      es temporalmente desigual: el consenso fue observado el 2026-11-20, mientras
-      que la cotización suministrada corresponde al 2026-08-04.'
+    - Las franquicias principales mantienen relevancia y actividad de jugadores.
+    - Los servicios y contenidos adicionales apoyan la monetización entre lanzamientos.
+    - Los lanzamientos y resultados confirman la continuidad de crecimiento y generación
+      de caja.
+    rationale: Se usa el límite alto del rango de objetivos observado como ancla,
+      no como valoración independiente ni como precio garantizado. El escenario supone
+      que la ejecución y la monetización recurrente sostienen la percepción favorable;
+      la referencia de cotización disponible es anterior y no permite estimar retorno
+      con precisión.
     sources:
-    - as_of_date: '2026-11-20'
-      name: StockAnalysis, consenso de objetivos
+    - as_of_date: '2026-12-02'
+      name: Stock Analysis, consenso de objetivos de EA
       url: https://stockanalysis.com/stocks/ea/forecast/
     - as_of_date: '2026-08-04'
-      name: YFinance, cotización suministrada
+      name: Yahoo Finance, cotización histórica suministrada
       url: https://finance.yahoo.com/quote/EA/
     target_price: 210
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 57
+score_general: 58
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-11-20T14:00:05.063934-03:00'
+  calculado_at: '2026-12-02T09:29:58.409349-03:00'
   fuentes:
     stockanalysis: 205.79
     yfinance: 205.46153
@@ -430,26 +833,28 @@ target_consensus:
   n_fuentes: 2
   promedio: 205.63
   source_references:
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-11-20T14:00:05.063934-03:00'
-    observed_date: '2026-11-20'
+    observed_at: '2026-12-02T09:29:58.409349-03:00'
+    observed_date: '2026-12-02'
     target_price: 205.79
     url: https://stockanalysis.com/stocks/ea/forecast/
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: yfinance
-    observed_at: '2026-11-20T14:00:05.063934-03:00'
-    observed_date: '2026-11-20'
+    observed_at: '2026-12-02T09:29:58.409349-03:00'
+    observed_date: '2026-12-02'
     target_price: 205.46153
     url: https://finance.yahoo.com/quote/EA/
   target_high: 210.0
   target_low: 168.0
-tesis_inversion: EA puede ser un negocio de calidad razonable si sus franquicias conservan
-  relevancia y sus servicios sostienen ingresos recurrentes. No obstante, los datos
-  disponibles no permiten demostrar una valoración atractiva ni establecer un valor
-  intrínseco independiente. El consenso observado el 2026-11-20 se sitúa cerca de
-  la cotización suministrada, pero esta última es del 2026-08-04 y no constituye una
-  comparación actual. La tesis debe permanecer condicionada a verificar precio, resultados
-  por franquicia, retención, reservas, deuda, caja y decisiones de asignación de capital.
+tesis_inversion: 'La tesis favorable es que la propiedad intelectual, la marca y los
+  servicios recurrentes pueden sostener una generación de caja relevante y amortiguar
+  la dependencia de lanzamientos individuales. El segundo nivel es que el mercado
+  quizá no valore plenamente la persistencia de esa monetización, pero la evidencia
+  aquí no demuestra que el consenso esté equivocado: las referencias de precio son
+  temporalmente dispares y no hay suficientes datos operativos ni múltiplos trazables
+  para calcular valor intrínseco. La tesis se fortalece si resultados futuros confirman
+  crecimiento recurrente y ejecución consistente; se debilita si la actividad depende
+  más de lanzamientos puntuales de lo esperado o se erosiona la relevancia de franquicias.'
 ticker: EA
 version: '3.0'

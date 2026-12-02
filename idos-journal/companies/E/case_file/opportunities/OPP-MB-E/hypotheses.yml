@@ -43,21 +43,17 @@ hypotheses:
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La producción media diaria de hidrocarburos reportada para 2027 es
-      inferior al 97% del promedio reportado para 2026.
+  - condition: La producción media anual de 2027 aumenta menos de un 3% frente a 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Eni informa una reducción permanente de capacidad o una interrupción
-      material que haga improbable alcanzar el umbral antes de la fecha objetivo.
+  - condition: La producción media anual de 2027 disminuye frente a 2026.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La producción media diaria de hidrocarburos reportada para 2027 es inferior al
-    97% del promedio reportado para 2026.
-  - Eni informa una reducción permanente de capacidad o una interrupción material
-    que haga improbable alcanzar el umbral antes de la fecha objetivo.
+  - La producción media anual de 2027 aumenta menos de un 3% frente a 2026.
+  - La producción media anual de 2027 disminuye frente a 2026.
   horizon: medio
   id: H1-OPP-MB-E
   opportunity_id: OPP-MB-E
@@ -65,137 +61,127 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-03-31'
-    expected: 97.0
+    expected: 3.0
     met: null
-    metric: Producción media diaria de hidrocarburos de 2027 como porcentaje del promedio
-      de 2026
-    prediction: La producción media diaria de hidrocarburos en 2027, según la métrica
-      reportada por Eni, será al menos el 97% de la producción media diaria de 2026.
-    unit: '% mínimo'
+    metric: Crecimiento interanual de la producción media anual de hidrocarburos
+    prediction: En el ejercicio 2027, la producción media anual de hidrocarburos reportada
+      por Eni aumentará al menos un 3% frente a la media anual de 2026.
+    unit: '%'
   priority: important
   probability: 0.5
-  rationale: La cartera de Eni abarca varias actividades energéticas y la tesis describe
-    un negocio integrado. Esa diversificación podría amortiguar el efecto de interrupciones
-    o descensos en activos individuales, aunque la información disponible no permite
-    confirmar tendencias recientes de producción ni metas de gestión.
-  review_trigger: Dejar de creerla si Eni comunica antes del 2028-03-31 una revisión
-    a la baja de su producción esperada para 2027 que implique una caída superior
-    al 3% frente al promedio de 2026, o si los resultados anuales de 2027 quedan por
-    debajo del umbral.
+  rationale: La actividad integrada de Eni incluye exploración y producción, pero
+    la información disponible no permite verificar el ritmo de crecimiento ni la contribución
+    de proyectos concretos. La hipótesis se basa en que las nuevas incorporaciones
+    compensarán el declive natural de los activos existentes; deberá contrastarse
+    con los datos operativos publicados por la compañía.
+  review_trigger: Dejar de creerla si los resultados anuales de 2027 muestran un crecimiento
+    interanual inferior al 3%, o si antes de la publicación anual Eni comunica una
+    reducción de su previsión de producción que haga improbable alcanzar ese umbral.
   secondary_hypotheses: []
-  statement: La producción de hidrocarburos de Eni se mantendrá prácticamente estable
-    durante 2027, pese a la exposición del negocio a factores de mercado y operativos
-    no cuantificados en la evidencia disponible.
+  statement: La producción de hidrocarburos de Eni crecerá en 2027, apoyada por la
+    puesta en marcha y la contribución de nuevos proyectos.
   status: ACTIVE
   ticker: E
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El FCF TTM al 2027-09-30 es cero o negativo.
+  - condition: El flujo de caja libre acumulado de 2027 es cero o negativo bajo la
+      definición indicada.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El FCF TTM al 2027-09-30 es inferior al 75% del FCF TTM al 2026-09-30,
-      usando una definición comparable.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Una modificación metodológica impide comparar ambas cifras y Eni no
-      proporciona una conciliación suficiente.
+  - condition: La compañía no publica datos suficientes para reconstruir de forma
+      comparable el flujo de caja operativo y las inversiones de capital.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El FCF TTM al 2027-09-30 es cero o negativo.
-  - El FCF TTM al 2027-09-30 es inferior al 75% del FCF TTM al 2026-09-30, usando
-    una definición comparable.
-  - Una modificación metodológica impide comparar ambas cifras y Eni no proporciona
-    una conciliación suficiente.
+  - El flujo de caja libre acumulado de 2027 es cero o negativo bajo la definición
+    indicada.
+  - La compañía no publica datos suficientes para reconstruir de forma comparable
+    el flujo de caja operativo y las inversiones de capital.
   horizon: medio
   id: H2-OPP-MB-E
   opportunity_id: OPP-MB-E
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-15'
-    expected: 75.0
+    deadline: '2028-03-31'
+    expected: 0.0
     met: null
-    metric: FCF TTM al 2027-09-30 como porcentaje del FCF TTM al 2026-09-30
-    prediction: El FCF TTM reportado al 2027-09-30 será positivo y equivaldrá al menos
-      al 75% del FCF TTM reportado al 2026-09-30, calculado con una definición y un
-      perímetro comparables.
-    unit: '% mínimo; FCF TTM mayor que cero'
+    metric: Flujo de caja libre acumulado de 2027
+    prediction: El flujo de caja libre acumulado de 2027 será positivo, calculado
+      como flujo de caja operativo menos inversiones de capital, usando las cifras
+      reportadas por Eni y una definición consistente entre periodos.
+    unit: EUR; superior a cero
   priority: critical
   probability: 0.5
-  rationale: El FCF reportado fue positivo y creció en el TTM terminado el 2026-09-30,
-    lo que aporta evidencia de generación reciente de caja. Sin datos de inversión,
-    precios realizados, volúmenes o retornos sobre capital, no se puede concluir que
-    ese crecimiento sea estructural; por eso la hipótesis se limita a una prueba de
-    resistencia y no presupone crecimiento continuo.
-  review_trigger: Dejar de creerla cuando Eni publique el resultado del tercer trimestre
-    de 2027 o, como máximo, el 2027-11-15, si el FCF TTM es negativo o inferior al
-    umbral del 75%.
-  secondary_hypotheses: []
-  statement: Eni conservará flujo de caja libre (FCF) TTM positivo durante el año
-    siguiente a la fecha de corte, aunque no necesariamente mantenga el crecimiento
-    observado en el TTM terminado el 2026-09-30.
+  rationale: El FCF TTM y la caja e inversiones comunicados en el paquete son referencias
+    iniciales, pero no bastan para establecer la sostenibilidad de la generación de
+    caja. La hipótesis plantea que el flujo operativo cubrirá las inversiones de capital
+    durante el ejercicio; la conclusión depende de cifras comparables y de la definición
+    de FCF empleada por Eni.
+  review_trigger: Dejar de creerla si los resultados anuales de 2027 muestran FCF
+    negativo según la definición indicada, o si una revisión de cifras publicada por
+    Eni convierte en negativo el saldo anual.
+  secondary_hypotheses:
+  - H1-OPP-MB-E
+  statement: Eni conservará una generación de flujo de caja libre positiva en 2027,
+    aun cuando los resultados estén expuestos a la volatilidad del sector energético.
   status: ACTIVE
   ticker: E
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de Eni es igual o inferior a la del índice de
-      referencia durante el periodo.
+  - condition: La rentabilidad total de Eni supera la del índice STOXX Europe 600
+      Oil & Gas en 5 puntos porcentuales o más durante el periodo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La rentabilidad total de Eni supera la del índice, pero por menos de
-      5 puntos porcentuales.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: No se pueden comparar los retornos con dividendos reinvertidos y fechas
-      de cierre equivalentes.
+  - condition: Eni registra un rendimiento superior al índice y publica, durante el
+      periodo, evidencia de mejora sostenida en FCF o retornos sobre capital que explique
+      ese desempeño.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de Eni es igual o inferior a la del índice de referencia
-    durante el periodo.
-  - La rentabilidad total de Eni supera la del índice, pero por menos de 5 puntos
-    porcentuales.
-  - No se pueden comparar los retornos con dividendos reinvertidos y fechas de cierre
-    equivalentes.
+  - La rentabilidad total de Eni supera la del índice STOXX Europe 600 Oil & Gas en
+    5 puntos porcentuales o más durante el periodo.
+  - Eni registra un rendimiento superior al índice y publica, durante el periodo,
+    evidencia de mejora sostenida en FCF o retornos sobre capital que explique ese
+    desempeño.
   horizon: medio
   id: H3-OPP-MB-E
   opportunity_id: OPP-MB-E
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-27'
-    expected: 5.0
+    deadline: '2027-12-02'
+    expected: -5.0
     met: null
-    metric: Exceso de rentabilidad total de Eni frente al STOXX Europe 600 Oil & Gas
-    prediction: Entre el cierre del 2026-11-27 y el cierre del 2027-11-27, la rentabilidad
-      total de Eni, incluidos dividendos, superará en al menos 5 puntos porcentuales
-      la rentabilidad total del índice STOXX Europe 600 Oil & Gas.
-    unit: puntos porcentuales mínimo
-  priority: informational
+    metric: Rentabilidad total relativa de Eni frente al STOXX Europe 600 Oil & Gas
+    prediction: Entre el 2026-12-02 y el 2027-12-02, la rentabilidad total de Eni,
+      incluidos dividendos, quedará al menos 5 puntos porcentuales por debajo de la
+      rentabilidad total del índice STOXX Europe 600 Oil & Gas.
+    unit: puntos porcentuales
+  priority: important
   probability: 0.5
-  rationale: La acción podría beneficiarse si el mercado valora favorablemente la
-    generación reciente de FCF positivo y creciente. Sin datos de valoración, expectativas
-    del mercado ni determinantes cuantificados de resultados, esta es una hipótesis
-    de desempeño relativo, no una afirmación de infravaloración ni de ventaja competitiva.
-  review_trigger: Dejar de creerla si al cierre del 2027-11-27 el exceso de rentabilidad
-    total de Eni frente al índice es inferior a 5 puntos porcentuales; antes de esa
-    fecha, reevaluar si Eni publica una revisión material a la baja de sus perspectivas
-    financieras.
+  rationale: La cotización observada está por encima de la media del consenso, pero
+    la evidencia disponible no permite determinar si el mercado infravalora o sobrevalora
+    la capacidad de generación de caja. Sin pruebas de crecimiento compuesto sostenible,
+    reinversión de alto retorno o ventaja competitiva resistente, no está justificado
+    asumir que Eni mantendrá un rendimiento superior. La comparación con un índice
+    de pares permite comprobar la hipótesis sin depender de un precio objetivo no
+    validado.
+  review_trigger: Dejar de creerla el 2027-12-02 si Eni iguala o supera al índice
+    en rentabilidad total, o antes si una mejora operativa y financiera sostenida
+    lleva a revisar explícitamente la tesis de ausencia de catalizadores verificables.
   secondary_hypotheses:
   - H2-OPP-MB-E
-  statement: En los 12 meses posteriores a la fecha de corte, la rentabilidad total
-    de la acción de Eni superará la del índice STOXX Europe 600 Oil & Gas, pero la
-    evidencia disponible no permite afirmar que ese desempeño provenga de una revalorización
-    estructural.
+  statement: La cotización de Eni no superará de forma sostenida a sus comparables
+    europeos de energía durante los próximos doce meses, salvo que los resultados
+    demuestren una mejora verificable en la generación de caja o en los retornos sobre
+    capital.
   status: ACTIVE
   ticker: E
   version: 1

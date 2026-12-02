@@ -1,175 +1,230 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - El perfil proporcionado describe a Equifax como una compañía de datos, analítica
-    y tecnología con los segmentos Workforce Solutions, U.S. Information Solutions
-    e International; se trata de información de contexto suministrada, no de una verificación
-    independiente.
-  - El FCF observado es 1.100 millones en USD del proveedor, TTM con fecha de período
-    2026-09-30, seleccionado de stockanalysis.com; no se especifica que sea ajustado.
-  - Yfinance reporta crecimiento de ingresos de 9,6% y margen operativo de 20,993%,
-    ambos con fecha de período 2026-09-30 y período no especificado.
-  - La cotización estructurada es 184,4250030517578 USD al 2026-10-30. El consenso
-    observado al 2026-11-20 tiene low 169 USD, mean y median 205 USD, y high 245 USD.
-  - La posible existencia de efectos de red, costes de cambio y reutilización de datos
-    como fuentes de moat es una hipótesis que requiere verificación.
-  - Las probabilidades de catalizadores y los ratings de dominios son estimaciones
-    del analista, no resultados de un modelo calibrado ni hechos observados.
+  - El modelo de integración y comercialización de datos puede generar economías de
+    escala, costos de cambio y recurrencia, pero el expediente no cuantifica esos
+    atributos.
+  - La actividad puede estar expuesta a ciclos de crédito, vivienda y empleo, y a
+    riesgos de privacidad, ciberseguridad y regulación.
+  - La diferencia entre la cotización observada y el objetivo medio del consenso no
+    demuestra infravaloración ni una oportunidad de inversión.
+  - La clasificación de calidad a precio razonable es provisional y refleja tanto
+    la naturaleza del negocio descrito como la insuficiencia de evidencia de valoración.
+  - La observación estructurada de fcf reporta USD 1.100 millones, período TTM terminado
+    el 2026-09-30, fuente seleccionada stockanalysis.com.
+  - La observación estructurada de operating_margin_pct reporta 19,233999%, fecha
+    de período 2026-09-30, fuente seleccionada yfinance; el proveedor no especifica
+    el período comparable.
+  - La observación estructurada de revenue_growth_pct reporta 9,6%, fecha de período
+    2026-09-30, fuente seleccionada yfinance; el proveedor no especifica el período
+    comparable.
+  - La cotización estructurada reporta USD 184,4250030517578 para EFX al 2026-10-30,
+    fuente yfinance.
+  - El consenso estructurado reporta objetivo medio y mediano de USD 204,60, rango
+    bajo de USD 169 y alto de USD 235, observado el 2026-12-02.
   preguntas_abiertas:
-  - ¿Qué muestran los informes regulatorios y resultados primarios más recientes sobre
-    crecimiento, márgenes, FCF, deuda, liquidez y vencimientos?
-  - ¿Cuál es la contribución y tendencia de cada segmento, y qué parte del crecimiento
-    es orgánica, por volumen, precio o adquisiciones?
-  - ¿Qué indicadores verificables de retención, cuota de mercado, costes de cambio
-    y competencia sostienen la durabilidad del moat?
-  - ¿Qué incidentes, litigios, sanciones o cambios regulatorios recientes afectan
-    privacidad, exactitud, consentimiento, ciberseguridad o uso de datos?
-  - ¿Cómo se comparan los objetivos de analistas con estimaciones verificables y con
-    una valoración independiente basada en supuestos explícitos?
-  - ¿Cuál es el período exacto de las observaciones de crecimiento de ingresos y margen
-    operativo reportadas por yfinance?
-catalizadores_previos: &id001 []
-clasificacion_oportunidad:
-  categoria: quality_at_fair_price
-  categorias_descartadas: 'Compounder: podría describir la calidad del negocio, pero
-    no se aportan series verificables suficientes para sustentar su desempeño compuesto
-    de largo plazo. Compounder castigado: no hay evidencia de un deterioro temporal
-    ni de una discrepancia demostrada entre precio y valor. Turnaround: no se documenta
-    un declive operativo con plan de recuperación. Deep Value: no hay evidencia de
-    activos infravalorados o múltiplos bajos. Cíclica: el perfil descrito no acredita
-    que el negocio esté intrínsecamente ligado al ciclo, aunque la actividad crediticia
-    podría tener sensibilidad económica. Special Situation: no se aporta una operación
-    corporativa o reestructuración. Distressed: no se aportan señales verificables
-    de insolvencia. Hype: no hay evidencia de ausencia de beneficios que justifique
-    esa clasificación. Value Trap: no hay evidencia suficiente de destrucción estructural
-    de valor.'
-  justificacion: La información disponible describe un negocio de datos y analítica
-    con servicios de verificación y segmentos diversificados, rasgos compatibles con
-    una franquicia de calidad. Sin embargo, la evidencia aportada no permite confirmar
-    por sí sola la durabilidad del moat ni calcular una valoración intrínseca. La
-    cotización observada y el consenso de analistas ofrecen referencias, no una demostración
-    de infravaloración; por ello, la categoría más prudente es Quality at Fair Price.
-comparativa_catalizadores: []
-dominio_business_quality:
-  analisis: El perfil de compañía describe tres segmentos —Workforce Solutions, U.S.
-    Information Solutions e International— y servicios que aprovechan datos y analítica
-    para verificaciones y decisiones de clientes. Una base de datos acumulada, procesos
-    de integración y costes de cambio podrían apoyar una ventaja competitiva; esta
-    es una inferencia y no está demostrada por métricas de retención, cuota, precios
-    o rendimiento de clientes en la evidencia aportada. La resiliencia dependería
-    también de la confianza en la precisión y seguridad de los datos.
-  rating: buena
-dominio_catalizadores:
+  - ¿Cuál es la evolución comparable de ingresos, márgenes y flujo de caja por segmento,
+    separando crecimiento orgánico de adquisiciones, divisas y otros efectos?
+  - ¿Qué métricas primarias respaldan retención, renovación, concentración de clientes,
+    cuota de mercado y costos de sustitución?
+  - ¿Cuál es la deuda neta, el calendario de vencimientos, la cobertura de intereses
+    y la liquidez disponible?
+  - ¿Qué inversiones tecnológicas, gastos de transformación y compromisos de capital
+    explican la evolución de caja y márgenes?
+  - ¿Se han producido incidentes materiales, investigaciones, litigios o sanciones
+    de privacidad, ciberseguridad o regulación? No se verificaron eventos de ese tipo
+    con evidencia primaria en los datos recibidos.
+  - ¿Qué fecha de corte y período exacto describen el crecimiento de ingresos y el
+    margen operativo reportados por yfinance?
+  - ¿Cuál era la cotización de EFX el 2026-12-02? La cotización disponible corresponde
+    al 2026-10-30, por lo que no es simultánea con el consenso observado.
+  - ¿Qué múltiplos actuales y comparables justifican el consenso de analistas y cuáles
+    son sus supuestos de crecimiento y margen?
+catalizadores_previos: &id001
 - descripcion: Confirmación en resultados y divulgaciones corporativas de crecimiento
     de ingresos y generación de caja sostenibles, con detalle suficiente para separar
     desempeño orgánico de otros factores.
+  generated_at: '2026-11-20T14:24:23.243002-03:00'
+  horizonte: medio
+  impacto: medio
+  nivel_confianza: bajo
+  opp_id: OPP-COMPOUNDER-EFX-0001
+  probabilidad_anterior: 50
+- descripcion: Deterioro de crecimiento, márgenes o caja, o un evento material de
+    privacidad, ciberseguridad o regulación que obligue a revisar expectativas de
+    riesgo y valor.
+  generated_at: '2026-11-20T14:24:23.243002-03:00'
+  horizonte: medio
+  impacto: alto
+  nivel_confianza: bajo
+  opp_id: OPP-COMPOUNDER-EFX-0001
+  probabilidad_anterior: 30
+clasificacion_oportunidad:
+  categoria: quality_at_fair_price
+  categorias_descartadas: 'Compounder: la calidad del negocio es plausible, pero los
+    datos disponibles no verifican una trayectoria larga de crecimiento y generación
+    de caja. Compounder castigado: no hay evidencia suficiente de que el mercado haya
+    penalizado temporalmente una empresa cuya calidad siga intacta. Turnaround y distressed:
+    no se aportan señales verificables de declive operativo severo o insolvencia.
+    Deep Value: no hay evidencia de activos infravalorados ni de múltiplos suficientemente
+    bajos. Cíclica: el modelo tiene exposición indirecta al ciclo crediticio y laboral,
+    pero no se acredita que sea intrínsecamente cíclico. Special situation: no se
+    identifica una transacción o reestructuración. Hype: no hay base para describir
+    el negocio como carente de beneficios. Value trap: no se demuestra destrucción
+    estructural de valor.'
+  justificacion: Equifax presenta características de un negocio de datos y analítica
+    con activos informativos y servicios de verificación que pueden ser difíciles
+    de replicar a escala. La tesis de calidad es coherente con el modelo descrito,
+    pero la evidencia financiera aportada es limitada y no basta para demostrar por
+    sí sola la durabilidad de márgenes, crecimiento o caja. La cotización disponible
+    es de 2026-10-30, mientras que el consenso observado el 2026-12-02 sitúa el precio
+    objetivo medio en USD 204,60, con rango de USD 169 a USD 235. Ese rango no es
+    una valoración independiente y no demuestra infravaloración; por ello, la clasificación
+    prudente es calidad a precio razonable, no compounder castigado.
+comparativa_catalizadores:
+- delta_pct: 0
+  descripcion: Confirmación en resultados y divulgaciones corporativas de crecimiento
+    de ingresos y generación de caja sostenibles, con detalle suficiente para separar
+    desempeño orgánico de otros factores.
+  estado: vigente
+  nota_comparacion: Las observaciones disponibles reportan crecimiento de ingresos
+    y FCF, pero no ofrecen una serie comparable ni desglosan crecimiento orgánico
+    o factores no recurrentes. No hay confirmación suficiente para marcar el catalizador
+    como cumplido.
+  probabilidad_actual: 50
+  probabilidad_anterior: 50
+- delta_pct: 0
+  descripcion: Deterioro de crecimiento, márgenes o caja, o un evento material de
+    privacidad, ciberseguridad o regulación que obligue a revisar expectativas de
+    riesgo y valor.
+  estado: vigente
+  nota_comparacion: No se aportó evidencia primaria verificable de deterioro sostenido
+    o de un evento material. El riesgo continúa vigente por la exposición del modelo,
+    no porque se haya confirmado un evento.
+  probabilidad_actual: 30
+  probabilidad_anterior: 30
+dominio_business_quality:
+  analisis: El negocio descrito agrega datos de fuentes públicas y privadas, los integra
+    en plataformas y vende información y servicios de verificación a empresas e instituciones
+    financieras. La utilidad de los datos, la cobertura y la integración operativa
+    pueden favorecer escala, recurrencia y costos de cambio. Workforce Solutions ofrece
+    verificaciones laborales, de ingresos y otras categorías de información, según
+    el perfil aportado. No se suministran datos primarios recientes sobre cuota de
+    mercado, retención, concentración de clientes, diferenciación frente a competidores
+    o economía unitaria; por ello, la durabilidad del moat es una inferencia razonable,
+    no un hecho cuantificado en esta revisión.
+  rating: buena
+dominio_catalizadores:
+- descripcion: Resultados y divulgaciones por segmento que confirmen crecimiento orgánico
+    y generación de caja sostenibles, con claridad sobre impulsores y factores no
+    recurrentes.
   horizonte: medio
   impacto: medio
   nivel_confianza: bajo
   probabilidad_pct: 50
-- descripcion: Deterioro de crecimiento, márgenes o caja, o un evento material de
-    privacidad, ciberseguridad o regulación que obligue a revisar expectativas de
-    riesgo y valor.
+- descripcion: Deterioro de crecimiento, márgenes o caja, o divulgación verificable
+    de un evento material de privacidad, ciberseguridad o regulación que requiera
+    revisar las expectativas de riesgo y valor.
   horizonte: medio
   impacto: alto
   nivel_confianza: bajo
   probabilidad_pct: 30
 dominio_esg_supply_chain:
-  analisis: La actividad descrita implica tratamiento de datos personales y sensibles,
-    por lo que privacidad, consentimiento, exactitud, sesgo, ciberseguridad y cumplimiento
-    son exposiciones relevantes. La operación también puede depender de fuentes externas
-    de datos, integraciones y proveedores tecnológicos. No se aportaron informes ESG,
-    incidentes verificados, detalles de proveedores ni auditorías; la calificación
-    es preliminar.
+  analisis: Los riesgos más relevantes son privacidad, tratamiento de información
+    personal, ciberseguridad, exactitud de datos y cumplimiento regulatorio. El modelo
+    depende de obtener, mantener e integrar datos de fuentes externas y de operar
+    plataformas tecnológicas; la información entregada no cuantifica concentración
+    de proveedores, disponibilidad de fuentes, incidentes, auditorías ni controles.
+    La evaluación es cualitativa y no implica que haya ocurrido un evento material.
   rating: medio_riesgo
 dominio_financial_health:
-  analisis: La observación de FCF reporta 1.100 millones en USD del proveedor para
-    TTM terminado el 2026-09-30. Yfinance reporta margen operativo de 20,993% y crecimiento
-    de ingresos de 9,6% para 2026-09-30, pero el período de ambas métricas figura
-    como no especificado. Estos datos aislados no permiten evaluar tendencia, cobertura
-    de deuda, vencimientos, liquidez, conversión de beneficios ni calidad recurrente
-    del flujo. No se debe interpretar el FCF como ajustado, pues la evidencia no documenta
-    ese ajuste.
+  analisis: Las observaciones estructuradas reportan FCF TTM de USD 1.100 millones
+    con período terminado el 2026-09-30, margen operativo de 19,234% y crecimiento
+    de ingresos de 9,6% para la misma fecha. Los dos últimos indicadores tienen período
+    descrito como no especificado por el proveedor; no deben interpretarse como una
+    serie comparable ni como crecimiento anual confirmado. No se aportan observaciones
+    directas de deuda, vencimientos, cobertura de intereses, liquidez o caja disponibles
+    para fundamentar una evaluación completa del balance. El FCF es un valor reportado
+    de fuente única y no se denomina ajustado.
   rating: adecuada
 dominio_growth:
-  analisis: La observación de yfinance reporta crecimiento de ingresos de 9,6% con
-    fecha de período 2026-09-30, pero su período está especificado como no determinado.
-    El perfil sugiere oportunidades asociadas a verificaciones de empleo, ingresos
-    y otros datos, pero faltan desglose por segmento, crecimiento orgánico, volumen,
-    precios, previsiones y evidencia sobre productos nuevos para estimar la visibilidad
-    y sostenibilidad.
+  analisis: El crecimiento puede proceder de la demanda de verificaciones, analítica,
+    automatización y expansión de productos o geografías. La observación disponible
+    reporta crecimiento de ingresos de 9,6% al 2026-09-30, pero el período está especificado
+    como no definido por el proveedor y no se aporta desagregación por segmento, crecimiento
+    orgánico ni una serie histórica en este expediente. No corresponde extrapolar
+    esa cifra como tendencia sostenible.
   rating: moderado
 dominio_management:
-  analisis: No se aportaron datos verificables sobre asignación de capital, remuneración,
-    propiedad de insiders, retorno sobre adquisiciones, gobierno corporativo o historial
-    de ejecución. La calificación refleja insuficiencia de evidencia para una valoración
-    positiva o negativa, no una conclusión de mala gestión.
+  analisis: La información suministrada no incluye evidencia primaria específica sobre
+    asignación de capital, remuneración, operaciones de insiders, objetivos de gestión
+    o cumplimiento histórico de compromisos. No es posible emitir una conclusión firme
+    sobre la calidad de la dirección; el rating refleja insuficiencia de evidencia,
+    no una constatación de mala gestión.
   rating: regular
 dominio_riesgos:
 - impacto: alto
   probabilidad: media
-  riesgo: Incidente cibernético, acceso no autorizado o interrupción que afecte datos,
-    operaciones o confianza de clientes.
+  riesgo: Incidente de privacidad o ciberseguridad que afecte datos personales, confianza
+    de clientes, costos o continuidad operativa.
 - impacto: alto
   probabilidad: media
-  riesgo: Cambios regulatorios, litigios o decisiones sobre privacidad, consentimiento,
-    uso de datos y exactitud de informes.
+  riesgo: Cambios regulatorios o litigios relacionados con información crediticia,
+    privacidad, consentimiento, exactitud de datos o decisiones automatizadas.
 - impacto: medio
   probabilidad: media
-  riesgo: Sensibilidad de ciertos productos a originación de crédito, empleo y actividad
-    económica.
-- impacto: alto
-  probabilidad: media
-  riesgo: Errores, sesgos o pérdida de cobertura en datos propios o de terceros que
-    reduzcan la utilidad de los productos.
+  riesgo: Debilidad cíclica en crédito, vivienda o empleo que reduzca volúmenes de
+    consultas y verificaciones.
 - impacto: medio
   probabilidad: media
-  riesgo: Valoración que incorpore expectativas de crecimiento o márgenes no respaldadas
-    por las observaciones disponibles.
+  riesgo: Inversiones tecnológicas y costos de transformación que no se traduzcan
+    en crecimiento orgánico, productividad o márgenes sostenibles.
 - impacto: alto
-  probabilidad: baja
-  riesgo: 'Apalancamiento, liquidez y vencimientos: no evaluables con los campos financieros
-    concretos aportados; un deterioro material sería un riesgo permanente para el
-    capital.'
+  probabilidad: media
+  riesgo: Dependencia de datos de terceros y pérdida de cobertura, calidad o acceso
+    a fuentes relevantes.
+- impacto: medio
+  probabilidad: media
+  riesgo: Valoración difícil de justificar si el crecimiento y la generación de caja
+    se desaceleran respecto de las expectativas del mercado.
 error_mercado:
   catalizador_cambio:
-    descripcion: Una secuencia de resultados y divulgaciones corporativas que confirme
-      crecimiento sostenido de ingresos, conversión a caja y resiliencia de márgenes
-      podría reforzar la percepción de durabilidad del negocio; un deterioro de esos
-      indicadores o un evento regulatorio material podría debilitarla. No se aporta
-      un calendario de resultados ni evidencia primaria de un evento próximo.
+    descripcion: Divulgaciones trimestrales que permitan confirmar crecimiento orgánico
+      y generación de caja sostenibles, desglosando los impulsores por segmento y
+      aclarando la evolución de márgenes. La información disponible no confirma todavía
+      esa tendencia de forma longitudinal.
     horizonte: medio
     impacto: medio
     probabilidad_pct: 50
   conclusion_error_valoracion: INCIERTO
-  consenso_actual: 'La cotización de referencia es 184,43 USD al 2026-10-30. El consenso
-    observado al 2026-11-20 presenta un objetivo medio y mediano de 205 USD, con rango
-    de 169 a 245 USD. Esto apunta a una expectativa central de apreciación frente
-    a la cotización indicada, pero no permite inferir qué crecimiento, márgenes o
-    múltiplos están implícitos: no se proporcionaron múltiplos ni una valoración independiente.
-    Las observaciones financieras disponibles reportan FCF TTM de 1.100 millones en
-    USD del proveedor al 2026-09-30, y crecimiento de ingresos de 9,6% y margen operativo
-    de 20,993% al 2026-09-30; el período de estas dos últimas métricas está especificado
-    por el proveedor como no determinado.'
-  hipotesis_contraria: El consenso podría estar equivocado si extrapola la monetización
-    de datos y verificaciones sin ponderar suficientemente los riesgos de privacidad,
-    regulación, calidad de datos, competencia o sensibilidad a la actividad crediticia.
-    En sentido contrario, el mercado podría subestimar la persistencia de la demanda
-    por verificaciones y la capacidad de reutilizar activos de datos y tecnología
-    entre productos. Estas son hipótesis, no hechos confirmados por la evidencia entregada.
-  razonamiento: 'La diferencia entre la cotización y el consenso de objetivos no demuestra
-    un error de mercado: los objetivos son referencias de analistas, no una valoración
-    independiente. La información disponible carece de series financieras suficientes,
-    múltiplos completos utilizables, expectativas verificables y evidencia primaria
-    sobre catalizadores o riesgos recientes. Puede existir una oportunidad si la calidad
-    y el crecimiento se sostienen a un precio razonable, pero no está demostrada con
-    el expediente proporcionado.'
-generated_at: '2026-11-20T14:24:23.243002-03:00'
+  consenso_actual: La referencia de cotización disponible es USD 184,43 al 2026-10-30,
+    mientras que el consenso observado el 2026-12-02 es USD 204,60, con rango de USD
+    169 a USD 235. El precio observado está por debajo de la media del consenso, pero
+    la cotización es anterior a la fecha de observación de los objetivos y no se dispone
+    de múltiplos actuales suficientemente detallados en las observaciones entregadas.
+    Por tanto, no puede afirmarse qué crecimiento o múltiplos exactos descuenta el
+    mercado. El consenso de analistas es una referencia observada, no un valor garantizado.
+  hipotesis_contraria: El mercado podría estar subestimando la persistencia de la
+    demanda por verificación de ingresos, empleo y datos crediticios, así como el
+    valor de plataformas que integran información de múltiples fuentes. En sentido
+    contrario, una visión optimista podría exagerar la estabilidad del crecimiento
+    y subestimar la sensibilidad a los ciclos de crédito, vivienda y empleo, además
+    de riesgos de privacidad, ciberseguridad y regulación. No hay datos suficientes
+    para concluir que el precio incorpora incorrectamente alguno de esos factores.
+  razonamiento: 'La cotización disponible está por debajo del objetivo medio observado,
+    pero esa comparación no acredita una oportunidad: la fecha de la cotización es
+    anterior a la observación del consenso, los objetivos no son una valoración independiente
+    y no se proporcionan múltiplos comparables ni una serie financiera suficiente
+    para estimar valor intrínseco. La posibilidad de un desajuste es plausible, pero
+    no demostrable con esta evidencia.'
+generated_at: '2026-12-02T09:37:34.566281-03:00'
 integridad_tesis:
   flags: []
-  reason: No hay evidencia aportada que confirme la vulneración de una de las nueve
-    categorías de invalidación. La falta de información sobre riesgos, deuda y gestión
-    limita la convicción, pero no equivale a evidencia de deterioro.
+  reason: No se aportó evidencia de pérdida del moat, destrucción de capital por la
+    dirección, fin del crecimiento estructural, fraude, riesgo de insolvencia, riesgo
+    regulatorio extremo, imposibilidad de mantener la posición, riesgo de exclusión
+    bursátil o problemas severos de mercado. La ausencia de evidencia en este expediente
+    no equivale a demostrar que esos riesgos no existan.
   thesis_active: true
 opinion_valoracion: justo
 opp_id: OPP-COMPOUNDER-EFX-0001
@@ -212,7 +267,7 @@ prompt_inputs:
   ticker: EFX
 ratios_investigados: []
 research_input_snapshot:
-  analysis_as_of_date: '2026-11-20'
+  analysis_as_of_date: '2026-12-02'
   business_model: 'Equifax Inc. operates as a data, analytics, and technology company.
     The company operates through three segments: Workforce Solutions, U.S. Information
     Solutions (USIS), and International. The Workforce Solutions segment offers services
@@ -244,7 +299,361 @@ research_input_snapshot:
   debt_maturity_profile: N/A
   debt_to_equity: 0.0113
   excess_return_roic_wacc: null
-  existing_wiki: ''
+  existing_wiki: '## 1. Visión General de la Compañía
+
+
+    **Equifax Inc. (EFX)** es una compañía de datos, analítica y tecnología. Su negocio
+    consiste en recopilar y licenciar datos de fuentes públicas y privadas, integrarlos
+    y mantenerlos en plataformas tecnológicas, y ofrecer información y servicios de
+    verificación a empresas e instituciones financieras.
+
+
+    La información disponible identifica tres segmentos: **Workforce Solutions**,
+    **U.S. Information Solutions** e **International**. Entre los servicios descritos
+    figuran la verificación de ingresos, empleo, educación, antecedentes y licencias
+    profesionales, además de automatización de procesos de nómina y recursos humanos.
+    Sus clientes incluyen empleadores, empresas, bancos, prestamistas y otras instituciones
+    financieras.
+
+
+    La actividad depende del tratamiento de datos personales y sensibles. Por ello,
+    la privacidad, la exactitud de los informes, la ciberseguridad y el cumplimiento
+    regulatorio son elementos centrales del perfil de riesgo.
+
+
+    ## 2. Modelo de Negocio y Posición Competitiva
+
+
+    ### Fuentes de ingresos y drivers
+
+
+    Equifax monetiza datos, analítica y tecnología mediante servicios de información
+    crediticia y verificación, así como soluciones relacionadas con empleo, ingresos
+    y procesos de recursos humanos. Los posibles drivers incluyen:
+
+
+    - Volumen de verificaciones y consultas de información.
+
+    - Demanda de análisis de riesgo, prevención de fraude y verificación digital.
+
+    - Adopción de servicios de automatización de nómina y recursos humanos.
+
+    - Ampliación o profundización de relaciones con clientes existentes.
+
+
+    Estos drivers son una descripción del modelo; los materiales disponibles no desglosan
+    cuánto aporta cada uno al crecimiento ni distinguen entre crecimiento orgánico,
+    volumen, precio o adquisiciones.
+
+
+    ### Ventajas competitivas
+
+
+    El análisis AOIF caracteriza la amplitud del moat como **amplia** y la posición
+    competitiva como **líder**. Las ventajas propuestas —sin evidencia cuantitativa
+    primaria aportada— son:
+
+
+    - Bases de datos amplias y acumuladas.
+
+    - Integración de productos en procesos críticos para clientes.
+
+    - Relaciones con clientes y potenciales costes de cambio.
+
+    - Economías de escala en datos, tecnología y analítica.
+
+
+    La demanda de verificación digital, analítica de riesgo, prevención de fraude
+    y automatización de recursos humanos podría respaldar el negocio. No se proporcionan
+    comparaciones verificables con competidores ni datos que permitan medir la durabilidad
+    o el alcance de estas ventajas. Las compañías del listado sectorial, como [[ASR]],
+    [[CAAP]], [[CAR]], [[CAT]], [[DAL]] y [[DE]], no se identifican en los materiales
+    como competidores directos de Equifax.
+
+
+    ## 3. Perfil Financiero
+
+
+    Las métricas disponibles proceden de contextos de investigación y no se acompañan
+    de informes regulatorios, resultados corporativos ni una definición homogénea
+    de períodos. Deben tratarse como **observaciones por verificar**, no como una
+    serie financiera confirmada.
+
+
+    | Métrica | Valor observado | Período / fecha indicada | Observaciones |
+
+    |---|---:|---|---|
+
+    | Crecimiento de ingresos | 9,6% | Período terminado el 2026-09-30, según DDD
+    | El período y la metodología no están confirmados. |
+
+    | Crecimiento de ingresos | 10,92% | AOIF; período no especificado | No es directamente
+    comparable con la cifra de DDD sin aclarar períodos y definiciones. |
+
+    | Margen operativo | 19,23% | AOIF; período no especificado | Base y período no
+    detallados. |
+
+    | ROIC | 9,54% | AOIF; período no especificado | No se proporciona metodología
+    de cálculo. |
+
+    | FCF | 1.100 millones USD | TTM terminado el 2026-09-30, según DDD | Dato atribuido
+    a un proveedor; requiere corroboración primaria. |
+
+    | EV/EBITDA | 12,83x | AOIF; fecha y base no especificadas | No se aporta cálculo
+    ni precio de referencia asociado. |
+
+    | PER | 29,63x | AOIF; fecha y base no especificadas | No se aporta cálculo ni
+    definición de beneficios. |
+
+    | FCF yield | 0 | AOIF; fecha y metodología no especificadas | No interpretable
+    sin conocer fórmula, unidades y datos usados. |
+
+
+    **Tendencia y conversión de caja:** AOIF califica la calidad de la tendencia financiera
+    como estable, pero señala que no se proporcionan cifras de flujo de caja operativo,
+    inversión de capital o FCF para evaluar su conversión y evolución. La cifra de
+    FCF de DDD no basta por sí sola para establecer una tendencia.
+
+
+    **Estructura de capital:** no se incluyen cifras verificables de deuda, efectivo,
+    vencimientos, apalancamiento o cobertura de intereses. La salud financiera fue
+    calificada como adecuada en DDD, pero no se ofrece evidencia suficiente para reproducir
+    esa valoración.
+
+
+    ## 4. Management y Gobierno Corporativo
+
+
+    La información disponible es limitada. AOIF califica la calidad del management
+    como **regular**, la asignación de capital como **neutral** y la alineación de
+    insiders como **débil**. DDD indica que no se aportaron datos verificables sobre
+    asignación de capital, remuneración, propiedad de insiders o retornos de adquisiciones.
+
+
+    No se proporcionan nombres, trayectoria del equipo directivo, estructura de incentivos,
+    participación accionaria de insiders, composición del consejo ni evaluación de
+    su independencia. Por tanto, las calificaciones anteriores son señales preliminares,
+    no conclusiones corroboradas.
+
+
+    ## 5. Tesis de Inversión
+
+
+    La tesis potencial es que Equifax posee activos de datos y analítica integrados
+    en procesos relevantes para empleadores, prestamistas e instituciones financieras.
+    La oferta descrita cubre información crediticia, verificación de empleo e ingresos
+    y soluciones de recursos humanos. Si estos servicios son difíciles de sustituir
+    y la demanda de verificación digital y análisis de riesgo continúa creciendo,
+    la compañía podría combinar ingresos recurrentes con oportunidades de ampliar
+    servicios a clientes existentes.
+
+
+    **Evidencia disponible, con limitaciones:**
+
+
+    - El perfil de negocio describe tres segmentos y servicios de verificación y analítica.
+
+    - AOIF reporta crecimiento de ingresos de 10,92%, margen operativo de 19,23% y
+    ROIC de 9,54%, pero sin períodos ni metodología suficientes para verificarlos.
+
+    - DDD reporta FCF de 1.100 millones USD para TTM terminado el 2026-09-30, atribuido
+    a un proveedor.
+
+    - AOIF califica la posición competitiva como líder y el moat como amplio; no aporta
+    comparativas o datos primarios que permitan confirmar esas valoraciones.
+
+
+    La clasificación de DDD es **quality at fair price**, con opinión de valoración
+    **justo**. Sin embargo, esa conclusión es provisional: la propia información disponible
+    reconoce que faltan datos primarios para verificar las tendencias financieras
+    y estimar valor intrínseco con rigor.
+
+
+    ## 6. Riesgos y Contra-Tesis
+
+
+    ### Riesgos principales
+
+
+    | Riesgo | Impacto / probabilidad indicados | Implicación |
+
+    |---|---|---|
+
+    | Incidente cibernético, acceso no autorizado o interrupción operativa | Impacto
+    alto; probabilidad media | Podría afectar datos, operaciones, confianza de clientes
+    y continuidad del servicio. |
+
+    | Cambios regulatorios, litigios o decisiones sobre privacidad, consentimiento,
+    uso de datos y exactitud de informes | Impacto alto; probabilidad media | Podrían
+    restringir prácticas de negocio, elevar costes o generar responsabilidades legales.
+    |
+
+    | Deterioro de crecimiento, márgenes o generación de caja | Impacto alto; probabilidad
+    no cuantificada | Debilitaría la tesis de crecimiento rentable y la valoración.
+    |
+
+    | Dependencia de la monetización de datos y verificaciones | No cuantificada |
+    Una desaceleración de demanda o menor utilización por clientes podría presionar
+    los ingresos. |
+
+    | Riesgo de valoración | No cuantificado | Las métricas disponibles no permiten
+    calcular con confianza el valor intrínseco ni el margen de seguridad. |
+
+
+    ### Contra-tesis
+
+
+    El mercado podría estar valorando en exceso la capacidad de monetizar datos y
+    verificaciones sin ponderar suficientemente los riesgos de privacidad, regulación,
+    ciberseguridad y exactitud de la información. Además, las cifras financieras observadas
+    podrían no ser comparables o sostenibles, y la calificación favorable del moat
+    no está respaldada por evidencia cuantitativa suficiente en los materiales aportados.
+
+
+    ### Triggers de falsación
+
+
+    La tesis perdería respaldo si divulgaciones primarias mostraran:
+
+
+    - Deterioro sostenido de ingresos, márgenes o generación de caja.
+
+    - Conversión de beneficios en efectivo inferior a la esperada o mayor necesidad
+    de inversión.
+
+    - Un incidente material de privacidad o ciberseguridad, o interrupciones relevantes
+    del servicio.
+
+    - Cambios regulatorios o litigios con efectos adversos materiales sobre el uso
+    de datos o las operaciones.
+
+
+    DDD señala que no hay evidencia aportada de que se haya activado una categoría
+    de invalidación; esto refleja una falta de evidencia disponible, no una confirmación
+    de que tales riesgos estén ausentes.
+
+
+    ## 7. Catalizadores y Timeline
+
+
+    | Catalizador o evento | Fecha esperada | Impacto potencial | Estado de evidencia
+    |
+
+    |---|---|---|---|
+
+    | Resultados y divulgaciones que confirmen crecimiento sostenible, márgenes y
+    conversión a caja | Horizonte medio; sin fecha concreta | Medio | Catalizador
+    descrito por DDD, confianza baja; probabilidad estimada en 50%. |
+
+    | Deterioro de crecimiento, márgenes o caja | Horizonte medio; sin fecha concreta
+    | Alto | Escenario de riesgo de DDD, confianza baja; probabilidad estimada en
+    30%. |
+
+    | Incidente material de privacidad, ciberseguridad o regulación | Sin fecha previsible
+    | Alto | Riesgo identificado; no se aporta un evento específico anunciado. |
+
+
+    Las probabilidades son estimaciones incluidas en DDD y no están respaldadas por
+    una metodología detallada. No se aportan fechas de resultados, anuncios corporativos
+    u otros eventos concretos.
+
+
+    ## 8. Marco de Valoración
+
+
+    La valoración debe abordarse con cautela hasta confirmar la base financiera y
+    los períodos de las métricas. Para un negocio de datos y analítica, sería razonable
+    contrastar:
+
+
+    1. **Flujos de caja descontados**, utilizando FCF normalizado y supuestos explícitos
+    de crecimiento, márgenes, inversión, impuestos y coste de capital.
+
+    2. **Múltiplos de beneficios y flujo de caja**, como PER y EV/FCF, contrastados
+    con la evolución histórica y comparables pertinentes.
+
+    3. **EV/EBITDA**, como referencia complementaria, no como sustituto del análisis
+    de generación de caja.
+
+
+    AOIF informa PER de 29,63x y EV/EBITDA de 12,83x, pero sin fecha, denominador
+    o cálculo verificables. También señala margen de seguridad insuficiente y concluye
+    que el valor intrínseco no es estimable con rigor a partir de los datos suministrados.
+    Su FCF yield reportado como cero no debe utilizarse sin aclarar la fórmula y los
+    datos.
+
+
+    DDD registra una cotización de referencia de **184,43 USD al 2026-10-30** y un
+    consenso observado al **2026-11-20**, pero no incluye en el material el valor
+    medio ni el rango de objetivos. El análisis de escenarios de DDD está anclado
+    al rango de objetivos observado, no a una valoración independiente:
+
+
+    | Escenario | Fecha de referencia | Precio objetivo | Interpretación |
+
+    |---|---|---:|---|
+
+    | Bajista | 2026-11-20; horizonte 2027-11-20 | 169 USD | Límite bajo del rango
+    de objetivos observado; no es una valoración independiente. |
+
+    | Alcista | 2026-11-20; horizonte 2027-11-20 | 245 USD | Límite alto del rango;
+    requiere que crecimiento y generación de caja sean sostenibles. |
+
+
+    La conclusión de DDD sobre un posible error de valoración del mercado es **incierta**.
+    La diferencia entre cotización y objetivos de analistas no demuestra por sí misma
+    una mala valoración. No se dispone de supuestos suficientes para construir una
+    sensibilidad cuantitativa independiente.
+
+
+    ## 9. Preguntas Abiertas y Agenda de Investigación
+
+
+    - ¿Qué muestran los informes regulatorios y resultados corporativos más recientes
+    sobre crecimiento, márgenes, FCF, deuda y liquidez?
+
+    - ¿A qué períodos corresponden exactamente el crecimiento de ingresos de 9,6%
+    y 10,92%?
+
+    - ¿Cuál es la contribución y tendencia de cada segmento? ¿Qué parte del crecimiento
+    es orgánica y cuánto procede de volumen, precio, adquisiciones o mezcla?
+
+    - ¿Cuál es la conversión de beneficios en caja, y cómo evolucionan el flujo de
+    caja operativo y la inversión de capital?
+
+    - ¿Cuál es la deuda neta, el calendario de vencimientos y la capacidad de servicio
+    de deuda?
+
+    - ¿Qué evidencia cuantitativa respalda el moat, la posición de liderazgo, las
+    tasas de retención y los costes de cambio?
+
+    - ¿Qué incidentes, litigios, sanciones o cambios regulatorios relevantes se han
+    producido o están en curso?
+
+    - ¿Cómo se determinan las cifras de PER, EV/EBITDA y FCF yield de AOIF, y a qué
+    fecha corresponden?
+
+    - ¿Cuáles son la participación de insiders, la estructura de remuneración, los
+    incentivos y la composición del consejo?
+
+    - ¿Qué supuestos sustentan el consenso y los objetivos de precio citados por DDD?
+
+
+    **Agenda prioritaria:** contrastar las métricas con divulgaciones primarias, reconstruir
+    una serie histórica comparable por segmento y flujo de caja, y evaluar deuda,
+    riesgos regulatorios y ciberseguridad antes de emitir una conclusión firme de
+    valoración.
+
+
+    ---
+
+
+    ## Related Companies
+
+
+    - **Same Sector**: [[ASR|Grupo Aeroportuario del Sureste, S. A. B. de C. V.]],
+    [[CAAP|Corporación América Airports S.A.]], [[CAR|Avis Budget Group, Inc.]], [[CAT|Caterpillar
+    Inc.]], [[DAL|Delta Air Lines, Inc.]], [[DE|Deere & Company]]'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": "USD", "field_sources":
     {"analyst_consensus": ["stockanalysis.com"], "asset_type": ["yfinance"], "avg_dollar_volume_usd":
@@ -296,13 +705,13 @@ research_input_snapshot:
     "unit": "provider_financial_currency"}}, "unit": "provider_financial_currency",
     "values": {"stockanalysis.com": 1100000000.0}}, "operating_margin_pct": {"currency":
     null, "non_comparable_reason": null, "non_comparable_values": {}, "observed_at":
-    "2026-11-01T10:17:30.991821+00:00", "period_end_date": "2026-09-30", "period_status":
+    "2026-12-01T20:45:11.567919+00:00", "period_end_date": "2026-09-30", "period_status":
     "PERIOD_UNSPECIFIED", "period_type": "PROVIDER_REPORTED_UNSPECIFIED", "provider_period_end_timestamp":
     1790726400, "selected_source": "yfinance", "source_metadata": {"yfinance": {"currency":
     null, "period_end_date": "2026-09-30", "period_type": "PROVIDER_REPORTED_UNSPECIFIED",
     "unit": "percentage_points"}}, "unit": "percentage_points", "values": {"yfinance":
-    20.993000000000002}}, "revenue_growth_pct": {"currency": null, "non_comparable_reason":
-    null, "non_comparable_values": {}, "observed_at": "2026-11-01T10:17:30.991821+00:00",
+    19.233998999999997}}, "revenue_growth_pct": {"currency": null, "non_comparable_reason":
+    null, "non_comparable_values": {}, "observed_at": "2026-12-01T20:45:11.567919+00:00",
     "period_end_date": "2026-09-30", "period_status": "PERIOD_UNSPECIFIED", "period_type":
     "PROVIDER_REPORTED_UNSPECIFIED", "provider_period_end_timestamp": 1790726400,
     "selected_source": "yfinance", "source_metadata": {"yfinance": {"currency": null,
@@ -330,12 +739,12 @@ research_input_snapshot:
   revenue_growth: 10.92
   roic: 9.54
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    245.0, "low": 169.0, "mean": 205.0, "median": 205.0, "observed_at": "2026-11-20T14:23:50.802065-03:00",
-    "sources": [{"as_of_date": "2026-11-20", "name": "stockanalysis", "observed_at":
-    "2026-11-20T14:23:50.802065-03:00", "observed_date": "2026-11-20", "target_price":
-    205.0, "url": "https://stockanalysis.com/stocks/efx/forecast/"}, {"as_of_date":
-    "2026-11-20", "name": "yfinance", "observed_at": "2026-11-20T14:23:50.802065-03:00",
-    "observed_date": "2026-11-20", "target_price": 205.0, "url": "https://finance.yahoo.com/quote/EFX/"}]},
+    235.0, "low": 169.0, "mean": 204.6, "median": 204.6, "observed_at": "2026-12-02T09:37:04.277373-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T09:37:04.277373-03:00", "observed_date": "2026-12-02", "target_price":
+    204.6, "url": "https://stockanalysis.com/stocks/efx/forecast/"}, {"as_of_date":
+    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T09:37:04.277373-03:00",
+    "observed_date": "2026-12-02", "target_price": 204.6, "url": "https://finance.yahoo.com/quote/EFX/"}]},
     "current_quote": {"as_of_date": "2026-10-30", "currency": "USD", "price": 184.4250030517578,
     "sources": [{"as_of_date": "2026-10-30", "name": "yfinance", "url": "https://finance.yahoo.com/quote/EFX/"}]}}'
   sector: Industrials
@@ -345,122 +754,124 @@ research_trigger:
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: 81131bebedbf4ce6e649ea2615338440932b3f2bf9abd446732397acd7ab9973
+    sha256: 03b215f4bdeb649461a373f0e3891774f093135e57725ddb7478574fdd65100e
   strategy_id: COMPOUNDER
   strategy_version: positive_fundamentals_v1
   trigger_type: monthly
-  triggered_at: '2026-11-20T14:24:23.243002-03:00'
-resumen_ejecutivo: Equifax parece, según el perfil suministrado, una compañía de datos,
-  analítica y tecnología con actividades de verificación de identidad, empleo, ingresos
-  y crédito. La evidencia financiera estructurada incluye FCF TTM de 1.100 millones
-  al 2026-09-30, además de crecimiento de ingresos de 9,6% y margen operativo de 20,993%
-  para un período que el proveedor no especifica. La cotización disponible es 184,43
-  USD al 2026-10-30 y el consenso observado al 2026-11-20 tiene media y mediana de
-  205 USD, con rango de 169 a 245 USD. Esas referencias no bastan para establecer
-  valor intrínseco ni para concluir que el mercado comete un error. La tesis depende
-  de la persistencia de la demanda, la protección de los activos de datos y la gestión
-  de riesgos regulatorios, cibernéticos y de calidad de información; dichos puntos
-  requieren verificación adicional.
+  triggered_at: '2026-12-02T09:37:34.566281-03:00'
+resumen_ejecutivo: 'Equifax opera un negocio basado en datos, analítica, verificación
+  y soluciones tecnológicas, con segmentos Workforce Solutions, U.S. Information Solutions
+  e International, según el contexto proporcionado. El modelo puede beneficiarse de
+  escala, integración de datos y costos de sustitución, pero los datos de entrada
+  no permiten verificar cuantitativamente la fortaleza actual del moat ni la trayectoria
+  de resultados. Las observaciones financieras disponibles muestran crecimiento de
+  ingresos reportado de 9,6%, margen operativo de 19,234% y FCF TTM de USD 1.100 millones,
+  aunque el período de los dos primeros indicadores está especificado de manera ambigua
+  por el proveedor y el FCF es de fuente única. La valoración no puede resolverse
+  con rigor: el precio disponible es de USD 184,43 y el consenso observado tiene media
+  de USD 204,60, pero ambos registros corresponden a fechas distintas y el consenso
+  no es una valoración independiente. Conclusión: negocio potencialmente de alta calidad,
+  con incertidumbre material sobre precio y sostenibilidad financiera a partir de
+  la evidencia entregada.'
 risk_flags: []
 scenario_analysis:
-  as_of_date: '2026-11-20'
+  as_of_date: '2026-12-02'
   currency: USD
-  horizon_date: '2027-11-20'
+  horizon_date: '2027-12-02'
   scenarios:
   - falsifiers:
-    - Resultados y divulgaciones primarias muestran crecimiento orgánico sostenido
-      y conversión estable a caja durante el horizonte.
-    - La empresa demuestra resiliencia de márgenes y ausencia de deterioro material
-      en riesgos regulatorios, cibernéticos o de calidad de datos.
+    - Divulgaciones por segmento que demuestren crecimiento orgánico sostenido y caja
+      resistente.
+    - Evidencia verificable de mejora estructural de márgenes y reducción de riesgos
+      materiales.
+    - Una cotización o nueva evidencia de valoración que haga obsoleta o no comparable
+      el ancla de precio usada.
     id: BEAR
     key_assumptions:
-    - El crecimiento de ingresos observado no se mantiene o su período no especificado
-      impide que el mercado lo trate como tendencia sostenible.
-    - La generación de caja pierde impulso o se deteriora la percepción de su calidad
-      y recurrencia.
-    - El mercado aplica una valoración más prudente por riesgos de privacidad, seguridad,
-      regulación o sensibilidad económica.
-    rationale: Caso adverso anclado al límite bajo del rango de objetivos observado,
-      no a una valoración independiente. Representa una revisión a la baja de expectativas
-      por desaceleración, presión sobre márgenes o mayor percepción de riesgo regulatorio,
-      de datos o ciberseguridad. El límite observado no garantiza que el precio no
-      pueda caer por debajo.
+    - El crecimiento y la generación de caja no se aceleran de forma demostrable.
+    - La incertidumbre sobre riesgos regulatorios, privacidad, ciberseguridad o exposición
+      cíclica mantiene presión sobre la valoración.
+    - El objetivo bajo de consenso observado sirve únicamente como referencia de escenario,
+      no como precio garantizado.
+    rationale: Se utiliza el extremo bajo observado del rango de objetivos como ancla
+      conservadora, no como valoración independiente. El caso representa una reevaluación
+      adversa compatible con la incertidumbre sobre la sostenibilidad del crecimiento
+      y la exposición a ciclos y riesgos regulatorios. No hay evidencia suficiente
+      para justificar un objetivo por debajo del mínimo observado.
     sources:
-    - as_of_date: '2026-11-20'
-      name: Stock Analysis, consenso de analistas
+    - as_of_date: '2026-12-02'
+      name: Stock Analysis, consenso de objetivos de EFX
       url: https://stockanalysis.com/stocks/efx/forecast/
     - as_of_date: '2026-10-30'
-      name: Yahoo Finance, cotización EFX
+      name: yfinance, cotización de EFX
       url: https://finance.yahoo.com/quote/EFX/
     target_price: 169
   - falsifiers:
-    - Divulgaciones primarias muestran desaceleración persistente, caída de márgenes
-      o contracción de flujo de caja.
-    - Se materializa un evento adverso significativo de privacidad, ciberseguridad,
-      regulación o pérdida de confianza de clientes.
-    - El consenso observado deja de ser una referencia pertinente por cambios materiales
-      en el negocio o en las condiciones de valoración.
+    - Desaceleración sostenida de ingresos o deterioro de márgenes y flujo de caja.
+    - Un incidente material de datos o cambio regulatorio adverso que afecte la continuidad
+      o economía del negocio.
+    - Resultados futuros que no corroboren la durabilidad de la demanda y del moat
+      inferido.
     id: BULL
     key_assumptions:
-    - El crecimiento de ingresos resulta sostenible cuando se aclara el período y
-      se confirma con divulgaciones corporativas primarias.
-    - El FCF reportado se mantiene sólido y la compañía conserva márgenes operativos
-      resilientes.
-    - La demanda por los servicios de verificación y datos se mantiene, sin un evento
-      regulatorio, cibernético o de calidad de datos que altere la tesis.
-    rationale: Caso favorable anclado al límite alto del rango de objetivos observado,
-      no a una valoración independiente. Requiere que el mercado reconozca crecimiento
-      y generación de caja sostenibles y que no se materialice un deterioro relevante
-      en los riesgos principales. El límite observado no garantiza que el precio no
-      pueda superarlo.
+    - La compañía confirma crecimiento orgánico sostenido, con desglose suficiente
+      por segmento.
+    - La generación de caja y los márgenes permanecen resilientes, sin que el valor
+      reportado de FCF sea tomado como una serie temporal.
+    - No ocurre un evento material de privacidad, ciberseguridad o regulación que
+      altere la tesis.
+    - El objetivo alto de consenso observado se utiliza como límite de referencia,
+      no como estimación propia de valor intrínseco.
+    rationale: Se utiliza el extremo alto observado del rango de objetivos como ancla
+      favorable. El caso supone que la evidencia futura confirma crecimiento y generación
+      de caja sostenibles y que el mercado reconoce la resiliencia y utilidad de las
+      plataformas. El expediente no contiene una valoración independiente que justifique
+      superar el extremo alto observado.
     sources:
-    - as_of_date: '2026-11-20'
-      name: Stock Analysis, consenso de analistas
+    - as_of_date: '2026-12-02'
+      name: Stock Analysis, consenso de objetivos de EFX
       url: https://stockanalysis.com/stocks/efx/forecast/
     - as_of_date: '2026-10-30'
-      name: Yahoo Finance, cotización EFX
+      name: yfinance, cotización de EFX
       url: https://finance.yahoo.com/quote/EFX/
-    target_price: 245
+    target_price: 235
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 61
+score_general: 62
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-11-20T14:23:50.802065-03:00'
+  calculado_at: '2026-12-02T09:37:04.277373-03:00'
   fuentes:
-    stockanalysis: 205.0
-    yfinance: 205.0
-  mediana: 205.0
+    stockanalysis: 204.6
+    yfinance: 204.6
+  mediana: 204.6
   n_fuentes: 2
-  promedio: 205.0
+  promedio: 204.6
   source_references:
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-11-20T14:23:50.802065-03:00'
-    observed_date: '2026-11-20'
-    target_price: 205.0
+    observed_at: '2026-12-02T09:37:04.277373-03:00'
+    observed_date: '2026-12-02'
+    target_price: 204.6
     url: https://stockanalysis.com/stocks/efx/forecast/
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: yfinance
-    observed_at: '2026-11-20T14:23:50.802065-03:00'
-    observed_date: '2026-11-20'
-    target_price: 205.0
+    observed_at: '2026-12-02T09:37:04.277373-03:00'
+    observed_date: '2026-12-02'
+    target_price: 204.6
     url: https://finance.yahoo.com/quote/EFX/
-  target_high: 245.0
+  target_high: 235.0
   target_low: 169.0
-tesis_inversion: 'La tesis potencial es la de una empresa de información y analítica
-  con servicios críticos para decisiones de clientes y posibilidades de reutilizar
-  datos, tecnología y relaciones comerciales. La evidencia recibida ofrece indicios
-  financieros favorables, pero no suficientes para probar la duración del moat, la
-  calidad del flujo o el valor intrínseco. Al precio de referencia disponible, el
-  consenso de analistas apunta a un valor central superior, aunque sus objetivos no
-  son una valoración independiente. La postura adecuada es neutral y condicionada
-  a verificar resultados segmentados, deuda, conversión de caja, riesgos regulatorios
-  y cibernéticos, y la evolución de los productos. El segundo nivel: el riesgo es
-  tanto pagar de más por una franquicia aparentemente defensiva como infravalorar
-  la persistencia de sus activos de información; el expediente no permite resolver
-  cuál domina.'
+tesis_inversion: La tesis depende de que Equifax sostenga la utilidad comercial de
+  sus bases de datos y plataformas de verificación, conserve la confianza de clientes
+  y reguladores, y convierta la escala tecnológica en crecimiento y caja duraderos.
+  La evidencia aportada es compatible con una compañía rentable y con generación de
+  caja, pero no basta para validar tendencias, calidad del balance o valor intrínseco.
+  El precio observado está por debajo del consenso medio disponible, aunque la diferencia
+  entre fechas y la naturaleza no independiente de los objetivos impiden tratarla
+  como señal concluyente de infravaloración. Mantener la clasificación de calidad
+  a precio razonable hasta contar con datos primarios y comparables adicionales.
 ticker: EFX
 version: '3.0'

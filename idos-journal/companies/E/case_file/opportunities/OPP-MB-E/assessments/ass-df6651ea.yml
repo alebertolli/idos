@@ -1,0 +1,31 @@
+confidence: LOW
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación requerida; oportunidad no validada como multibagger'
+- 'Market error: No validado: el paquete no contiene una valoración intrínseca ni
+  evidencia operativa suficiente para concluir que exista un error de valoración.'
+- 'Thesis: Eni es una compañía integrada de energía con operaciones de exploración
+  y producción, gas y GNL, refinación, química y energías renovables, según el resumen
+  financiero. El FCF TTM reportado por una fu'
+generated_at: '2026-12-02T09:29:56.531978-03:00'
+id: ass-df6651ea
+recommendation: REVIEW
+risks:
+- base: Inferencia a partir del modelo de negocio descrito en el resumen financiero;
+    el paquete no cuantifica sensibilidad a precios ni coberturas.
+  riesgo: Exposición a la volatilidad de los mercados energéticos y a cambios en las
+    condiciones de negocio de una compañía integrada.
+- base: Stockanalysis, estadísticas financieras; EUR, fechas de período indicadas.
+    El paquete no permite atribuir la variación ni determinar su sostenibilidad.
+  riesgo: La deuda reportada aumentó de EUR 34.202 millones en FY 2025 a EUR 39.898
+    millones al 2026-09-30.
+- base: Stockanalysis, estadísticas financieras; períodos FY 2023–FY 2025 y TTM terminado
+    el 2026-09-30.
+  riesgo: Las tasas históricas de crecimiento del FCF reportadas fueron negativas
+    para FY 2025, FY 2024 y FY 2023; la observación TTM más reciente es positiva.
+- riesgo: Faltan datos comparables y fuentes incluidas en trusted_source_urls para
+    validar varios ratios exigidos y evaluar retornos sobre capital, dilución y cobertura
+    de intereses.
+score: 48
+status: COMPLETED
+version: '3.0'

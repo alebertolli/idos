@@ -1,77 +1,95 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - La variación observada del FCF y la exposición minera justifican tratar la ciclicidad
-    y la ejecución operativa como riesgos, sin cuantificar su impacto futuro.
-  - Los extremos de objetivos de analistas sirven como anclas observadas de escenarios,
-    no como valoración intrínseca ni como resultados garantizados.
-  - 'Ingresos TTM de USD 26.442 millones, beneficio neto TTM de USD 3.436 millones
-    y FCF TTM de USD 1.976 millones, período terminado el 2026-09-30; fuente: https://stockanalysis.com/stocks/fcx/financials/.'
-  - 'Cotización de USD 62,47 al 2026-10-30 y consenso de objetivos con rango USD 33–90
-    al 2026-11-20; fuentes: https://finance.yahoo.com/quote/FCX/ y https://stockanalysis.com/stocks/fcx/forecast/.'
-  - 'Momentum de precio a 12 meses de 49,8082%, drawdown de 21,8246% y volatilidad
-    de 90 días de 43,145%, período terminado el 2026-10-30; fuente: https://finance.yahoo.com/quote/FCX/history/.'
+  - La variación histórica de FCF respalda tratar la conversión de resultados en caja
+    como una cuestión central de diligencia, no como una tendencia estable.
+  - La descripción de activos y metales sugiere diversificación de operaciones, pero
+    no prueba una ventaja competitiva ni reduce necesariamente la exposición al ciclo.
+  - 'Ingresos reportados: USD 25,915 millones en FY 2025 y USD 22,780 millones en
+    FY 2022; fuente StockAnalysis, estados financieros, períodos terminados el 2025-12-31
+    y 2022-12-31.'
+  - 'FCF reportado: USD 1,976 millones TTM al 2026-09-30; fuente StockAnalysis, estados
+    financieros.'
+  - 'Cotización observada: USD 62.47 al 2026-10-30; fuente yfinance.'
   preguntas_abiertas:
-  - ¿Cuáles son las reservas, leyes, costos unitarios, producción esperada y necesidades
-    de inversión por activo?
-  - ¿Qué retornos sobre capital obtiene la empresa y cómo se comparan con el costo
-    de capital?
-  - ¿Qué supuestos operativos y de materias primas sustentan los objetivos de analistas?
-catalizadores_previos: &id001 []
+  - ¿Cuáles son los volúmenes, costos unitarios, reservas y retornos sobre capital
+    por activo y proyecto?
+  - ¿Qué inversión y hitos operativos explican la trayectoria futura de producción
+    y FCF?
+  - ¿Cuál es la cobertura de intereses reconciliada con EBIT y el saldo de deuda y
+    efectivo en unidades comparables?
+catalizadores_previos: &id001
+- descripcion: ''
+  generated_at: '2026-11-20T14:39:19.813001-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-FCX
+  probabilidad_anterior: null
+- descripcion: ''
+  generated_at: '2026-11-20T14:39:19.813001-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-FCX
+  probabilidad_anterior: null
 clasificacion_oportunidad:
   categoria: Investigación requerida; exposición minera cíclica
-  justificacion: El paquete muestra momentum de precio positivo y métricas financieras
-    rentables, pero no aporta evidencia suficiente sobre costos por activo, reservas,
-    retornos sobre capital ni perspectivas de producción para validar una tesis de
-    crecimiento de largo plazo.
+  justificacion: El paquete muestra un negocio diversificado por metales y regiones,
+    pero no aporta datos de producción, reservas, costos, precios de commodities ni
+    retornos sobre capital para validar una tesis de crecimiento de largo plazo.
 comparativa_catalizadores: []
 dominio_business_quality:
-  analisis: La escala de ingresos y el FCF positivo son hechos reportados para TTM
-    terminado el 2026-09-30. Los márgenes brutos reportados han sido 42,63% en FY
-    2022 y 38,86% en TTM a esa fecha; faltan datos de costos por activo, capital empleado
-    y reservas para valorar la persistencia de esos resultados o una ventaja competitiva.
-  rating: Mixta; evidencia insuficiente
+  analisis: La empresa cuenta con activos mineros descritos en varias regiones y produce
+    o explora varios metales, pero la evidencia entregada no permite calificar costos,
+    duración de reservas, ventajas de costo, retornos incrementales ni capacidad de
+    fijación de precios. El margen bruto TTM reportado fue 38.86% al 2026-09-30; por
+    sí solo no demuestra una ventaja competitiva durable.
+  rating: Inconcluso
 dominio_catalizadores:
-- catalizador: Resultados financieros TTM
-  evaluacion: Al 2026-09-30 se reportaron ingresos de USD 26.442 millones, beneficio
-    neto de USD 3.436 millones y FCF de USD 1.976 millones.
-- catalizador: Exposición diversificada por metales y geografías
-  evaluacion: El modelo descrito incluye cobre, oro, molibdeno, plata y activos en
-    América e Indonesia; no hay evidencia en el paquete para cuantificar crecimiento
-    atribuible a esa exposición.
+- catalizador: Actualización de resultados operativos
+  observacion: Producción, costos y guía por activo permitirían evaluar la capacidad
+    de sostener márgenes y caja; no se proporcionan fechas de hitos.
+- catalizador: Evolución de la inversión y los proyectos
+  observacion: Datos de capex, calendario, capacidad y retornos por proyecto serían
+    necesarios para comprobar crecimiento reinvertible; el paquete no detalla proyectos.
+- catalizador: Confirmación de conversión a caja
+  observacion: La evolución del FCF frente a ingresos y utilidad neta puede aclarar
+    la calidad de resultados; el FCF TTM reportado al 2026-09-30 fue positivo.
 dominio_esg_supply_chain: {}
 dominio_financial_health: {}
 dominio_growth: {}
 dominio_management: {}
 dominio_riesgos:
-- evaluacion: La actividad minera y la variedad de metales están documentadas en el
-    resumen financiero; no se aportan sensibilidades de resultados a precios de materias
-    primas.
-  riesgo: Ciclicidad y exposición a precios de metales
-- evaluacion: El FCF reportado fue USD 2.352 millones en FY 2024 y USD 1.116 millones
-    en FY 2025; la serie evidencia variación interanual.
-  riesgo: Variabilidad del flujo de caja
-- evaluacion: El resumen identifica activos en Indonesia, Norteamérica, Perú y Chile,
-    pero no aporta datos de producción, interrupciones, permisos o riesgos por operación.
-  riesgo: Ejecución y concentración de activos
-- evaluacion: No hay datos verificables de reservas, costos de sostenimiento, retorno
-    sobre capital ni estimaciones operativas prospectivas.
-  riesgo: Evidencia incompleta para valoración y calidad del negocio
+- observacion: La acción tuvo volatilidad de 43.145% a 90 días y drawdown de 21.825%
+    durante el período anual terminado el 2026-10-30.
+  riesgo: Ciclicidad y volatilidad de mercado
+- observacion: El FCF reportado fue USD 455 millones en FY 2023, USD 2,352 millones
+    en FY 2024, USD 1,116 millones en FY 2025 y USD 1,976 millones TTM al 2026-09-30.
+  riesgo: Variabilidad de caja libre
+- observacion: La fuente reporta net cash de -6,021 millones al 2026-09-30, pero las
+    unidades no permiten reconciliarlo con EBITDA; la cobertura de intereses reportada
+    como cero requiere verificación.
+  riesgo: Deuda neta y cobertura de intereses no concluyentes
+- observacion: El paquete no aporta costos unitarios, volúmenes, reservas, capex por
+    proyecto ni datos para estimar retornos sobre capital o penetración del mercado
+    direccionable.
+  riesgo: Evidencia operativa incompleta
 error_mercado:
-  catalizador_cambio: La evidencia disponible no identifica un catalizador fechado
-    específico; cambios en resultados, producción o costos requerirían información
-    adicional para evaluarse.
-  conclusion_error_valoracion: No validado con la evidencia suministrada.
-  consenso_actual: El consenso de analistas observado es USD 78,22, con rango de USD
-    33 a USD 90, frente a una cotización de USD 62,47 al 2026-10-30. Estos datos describen
-    expectativas observadas, no valor intrínseco.
-  hipotesis_contraria: 'El paquete no permite determinar si el mercado subestima o
-    sobrestima los resultados: faltan estimaciones operativas, precios de metales,
-    costos y un método de valoración sustentado.'
-  razonamiento: El precio subió 49,81% en el período anual terminado el 2026-10-30,
-    pero también registró volatilidad de 90 días de 43,15% y drawdown de 21,82%. El
-    rango de objetivos de analistas es amplio y no sustituye datos fundamentales prospectivos.
-generated_at: '2026-11-20T14:39:19.813001-03:00'
+  catalizador_cambio: Resultados operativos y financieros futuros que permitan evaluar
+    producción, costos, inversión, generación de caja y desempeño de los activos.
+  conclusion_error_valoracion: 'No se valida un error de valoración: las anclas de
+    analistas son observaciones de mercado, no una valoración intrínseca, y faltan
+    datos operativos para contrastarlas.'
+  consenso_actual: La cotización observada fue USD 62.47 al 2026-10-30; el consenso
+    de precio objetivo reportado el 2026-12-02 fue USD 78.22, con rango USD 33–90.
+  hipotesis_contraria: El precio puede estar incorporando una continuidad de resultados
+    que el paquete no permite comprobar, dada la variabilidad observada en el FCF
+    anual.
+  razonamiento: El precio subió 49.81% en los 12 meses hasta 2026-10-30 y registró
+    volatilidad de 43.145% en 90 días; esto confirma movimiento de mercado, no infravaloración.
+    El FCF TTM fue positivo, pero su serie anual reportada muestra fluctuaciones pronunciadas.
+generated_at: '2026-12-02T09:41:13.433825-03:00'
 integridad_tesis: {}
 opinion_valoracion: ''
 opp_id: OPP-MB-FCX
@@ -91,11 +109,11 @@ prompt_inputs:
   insider_ownership: 0
   name: Freeport-McMoRan Inc.
   operating_margin: 28.6
-  pe_ratio: 19.28
+  pe_ratio: 22.03
   products: ''
   revenue: 26440000000.0
   revenue_growth: 1.69
-  roic: 13.83
+  roic: 14.41
   sector: Basic Materials
   ticker: FCX
 ratios_investigados:
@@ -109,10 +127,16 @@ ratios_investigados:
   status: unavailable
   unit: percent
   value: null
-- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
-    a sus inputs de evidencia.
+- formula: (FCF_t / FCF_t-1) - 1; requiere FCF comparable y positivo en ambos períodos
+  inputs:
+    fcf_history:
+      FY 2025: 1116.0
+      TTM al 2026-09-30: 1976.0
+  limitations: TTM y FY 2025 son períodos de distinta duración; la tasa de crecimiento
+    reportada para TTM no aporta un período comparativo explícito compatible para
+    verificar la fórmula requerida.
   metric: fcf_growth_pct
-  period_end: '2025-12-31'
+  period_end: '2026-09-30'
   sources:
   - name: stockanalysis.com
     url: https://stockanalysis.com/stocks/fcx/financials/
@@ -132,28 +156,26 @@ ratios_investigados:
 - formula: (total_debt - cash_and_equivalents) / EBITDA; equivalente a -net_cash /
     EBITDA
   inputs:
-    ebitda_TTM: 9960000000.0
-    net_cash_current: -6021.0
-  limitations: La serie de net cash usa unidad source_reported_amount y la estadística
-    EBITDA está expresada como valor monetario sin una unidad armonizada explícita
-    en el paquete; no se puede validar la compatibilidad de escala para calcular el
-    ratio.
+    ebitda: 9960000000.0
+    net_cash_history:
+      Current al 2026-09-30: -6021.0
+  limitations: La serie de net cash está en source_reported_amount y EBITDA en provider_financial_currency;
+    el paquete no establece una escala comparable entre ambos valores.
   metric: net_debt_ebitda
   period_end: '2026-09-30'
   sources:
   - name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/fcx/financials/
-  - name: stockanalysis.com
     url: https://stockanalysis.com/stocks/FCX/statistics/
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/fcx/financials/
   status: unavailable
   unit: x
   value: null
 - formula: (diluted_shares_t / diluted_shares_t-1) - 1
   inputs:
     shares_outstanding: 1430000000.0
-  limitations: El paquete solo proporciona shares_outstanding para un período; falta
-    una observación comparable del período anterior o una serie histórica de acciones
-    diluidas.
+  limitations: Solo se proporciona una observación de acciones en circulación; falta
+    una observación comparable del período anterior o una serie de acciones diluidas.
   metric: dilution_yoy_pct
   period_end: '2026-09-30'
   sources:
@@ -193,7 +215,7 @@ ratios_investigados:
   unit: percent
   value: null
 research_input_snapshot:
-  analysis_as_of_date: '2026-11-20'
+  analysis_as_of_date: '2026-12-02'
   business_model: Freeport-McMoRan Inc. engages in the mining of mineral properties
     in North America, South America, and Indonesia. The company primarily explores
     for copper, gold, molybdenum, silver, and other metals. Its assets include the
@@ -211,7 +233,359 @@ research_input_snapshot:
   debt_maturity_profile: N/A
   debt_to_equity: 0.31
   excess_return_roic_wacc: null
-  existing_wiki: ''
+  existing_wiki: '## 1. Visión General de la Compañía
+
+
+    Freeport-McMoRan Inc. (FCX) es una empresa minera integrada que explora, desarrolla
+    y explota recursos, procesa mineral y comercializa principalmente cobre, además
+    de oro, molibdeno y otros metales, incluidos plata. La información disponible
+    sitúa sus activos en América e Indonesia. Sus clientes incluyen fundiciones y
+    refinadores, así como fabricantes de productos de cobre y componentes eléctricos.
+    [AOIF, sin fecha especificada]
+
+
+    La empresa opera en una industria intensiva en capital y cíclica, cuyos precios
+    están determinados en mercados globales. La exposición a metales y geografías
+    puede diversificar sus fuentes de ingresos, pero la información disponible no
+    cuantifica la contribución ni las sensibilidades de cada metal o activo. [DDD;
+    AOIF]
+
+
+    Entre las compañías relacionadas del sector se encuentran [[BHP]] y [[AEM]]; también
+    figuran [[B]], [[CDE]], [[CX]], [[DD]], [[DOW]] y [[ECL]] en la lista de pares
+    suministrada.
+
+
+    ## 2. Modelo de Negocio y Posición Competitiva
+
+
+    **Cadena de valor.** El modelo descrito abarca exploración y desarrollo de recursos,
+    extracción, procesamiento y concentración, y fundición y refinación según el activo.
+    [AOIF, sin fecha especificada]
+
+
+    **Drivers de ingresos y caja:**
+
+
+    - Precios de cobre y otros metales, que influyen en los ingresos y márgenes.
+
+    - Volúmenes producidos y leyes del mineral.
+
+    - Costos unitarios, continuidad operativa y necesidades de inversión.
+
+    - Impuestos y capital de trabajo, que afectan la conversión de resultados en flujo
+    de caja.
+
+
+    Los factores anteriores son drivers identificados por la investigación; no se
+    proporcionaron sensibilidades cuantitativas. [DDD; AOIF]
+
+
+    **Posición competitiva.** AOIF caracteriza a FCX como líder y atribuye sus ventajas
+    a activos minerales de gran escala y larga vida, permisos, infraestructura y experiencia
+    operativa. El moat se califica como **estrecho**. Estas conclusiones son evaluaciones
+    analíticas, no métricas verificadas en los datos suministrados; faltan comparaciones
+    por activo, costos y reservas para contrastarlas. [AOIF, sin fecha especificada]
+
+
+    La ciclicidad y los precios globales hacen que la posición competitiva no elimine
+    la exposición a las condiciones de mercado. Riesgos comparables pueden ser relevantes
+    para mineras como [[BHP]] y [[AEM]].
+
+
+    ## 3. Perfil Financiero
+
+
+    | Métrica | Valor reportado | Periodo / fecha | Calidad y limitaciones |
+
+    |---|---:|---|---|
+
+    | Ingresos | USD 26.442 millones | TTM terminado el 2026-09-30 | Reportado por
+    DDD; no se incluye enlace directo a la fuente primaria en el paquete. |
+
+    | Beneficio neto | USD 3.436 millones | TTM terminado el 2026-09-30 | Reportado
+    por DDD. |
+
+    | Flujo de caja libre (FCF) | USD 1.976 millones | TTM terminado el 2026-09-30
+    | Reportado por DDD. |
+
+    | FCF | USD 2.352 millones | FY 2024 | Reportado por DDD. |
+
+    | FCF | USD 1.116 millones | FY 2025 | Reportado por DDD; señala variabilidad
+    interanual. |
+
+    | Current ratio | 2,02x | 2026-09-30 | No cruza el umbral de riesgo de 0,5x. Fuente
+    indicada: [Stock Analysis — estadísticas de FCX](https://stockanalysis.com/stocks/FCX/statistics/).
+    |
+
+    | Crecimiento de ingresos | 1,69% | Periodo no especificado | Cifra de AOIF; periodo,
+    metodología y fuente no indicados. |
+
+    | Margen operativo | 28,6% | Periodo no especificado | Cifra de AOIF; no comparable
+    sin confirmar periodo y metodología. |
+
+    | ROIC | 13,83% | Periodo no especificado | Cifra de AOIF; faltan fuente y periodo.
+    |
+
+    | PER | 19,28x | Fecha no especificada | Cifra de AOIF; no se informa el precio
+    ni el periodo de beneficios empleados. |
+
+    | EV/EBITDA | 7,68x | Fecha no especificada | Cifra de AOIF; inputs y metodología
+    no disponibles. |
+
+    | FCF yield | 0% | Fecha no especificada | Cifra de AOIF; no se especifica su
+    base de cálculo. |
+
+
+    El FCF positivo reportado en el TTM y en los dos ejercicios mostrados es evidencia
+    de generación de caja en esos periodos, no de que sea estable o sostenible. La
+    variación entre FY 2024 y FY 2025 respalda el seguimiento de la ciclicidad y la
+    ejecución operativa. [DDD]
+
+
+    **Estructura de capital y dilución.** No se aportaron datos suficientes sobre
+    deuda, vencimientos, liquidez total o acciones diluidas comparables. El cambio
+    interanual de acciones diluidas no está disponible; por tanto, no es posible evaluar
+    la dilución. [DDD]
+
+
+    Las cifras de AOIF no deben interpretarse como una serie histórica ni combinarse
+    directamente con las cifras TTM de DDD sin verificar periodos y definiciones.
+
+
+    ## 4. Management y Gobierno Corporativo
+
+
+    La información disponible no permite evaluar de forma concluyente la calidad del
+    liderazgo, la ejecución histórica, la remuneración, la propiedad de insiders ni
+    las decisiones de asignación de capital.
+
+
+    AOIF califica la calidad del management como **regular**, el alineamiento de insiders
+    como **débil** y la asignación de capital como **neutral**, pero indica que no
+    dispone de historial de ejecución, datos de remuneración ni propiedad de insiders
+    para respaldar esas evaluaciones. Son valoraciones preliminares, no hechos verificados.
+    [AOIF, sin fecha especificada]
+
+
+    No se proporcionaron datos sobre la composición, independencia, experiencia o
+    comités del consejo de administración. La evaluación de gobierno corporativo queda
+    pendiente.
+
+
+    ## 5. Tesis de Inversión
+
+
+    **Caso alcista — hipótesis sujetas a verificación:**
+
+
+    - FCX ofrece exposición a cobre, oro, molibdeno y otros metales mediante activos
+    en América e Indonesia. Una cartera con distintos metales y geografías podría
+    diversificar fuentes de ingresos, aunque el paquete no cuantifica el efecto. [DDD]
+
+    - La escala de ingresos, el beneficio neto y el FCF positivo reportados para el
+    TTM terminado el 2026-09-30 muestran rentabilidad y generación de caja durante
+    ese periodo. [DDD]
+
+    - AOIF describe activos de gran escala y larga vida, permisos, infraestructura
+    y experiencia operativa como posibles ventajas competitivas. El moat se evalúa
+    como estrecho; faltan datos de reservas, leyes y costos para validar su durabilidad.
+    [AOIF]
+
+    - AOIF atribuye relevancia estructural a la demanda de cobre asociada a la electrificación,
+    pero no aporta estimaciones de demanda, exposición de FCX ni evidencia cuantitativa
+    de su impacto económico. [AOIF]
+
+
+    **Contexto de mercado observado.** El precio de la acción subió 49,81% en el periodo
+    anual terminado el 2026-10-30, mientras que la volatilidad de 90 días se reportó
+    en 43,1%. La subida y la volatilidad son datos de mercado, no evidencia por sí
+    solos de infravaloración o de mejora fundamental. [DDD]
+
+
+    La clasificación de oportunidad de DDD es **“Investigación requerida; exposición
+    minera cíclica”**, con puntuación general de 61. La recomendación de AOIF queda
+    como **PENDIENTE_DECISION_BOARD**. Ninguno de los dos outputs establece una recomendación
+    de inversión final.
+
+
+    ## 6. Riesgos y Contra-Tesis
+
+
+    **Caso bajista e hipótesis de riesgo:**
+
+
+    - **Precios de metales:** una caída del cobre u otros metales podría reducir ingresos,
+    márgenes y caja. AOIF asigna impacto y probabilidad altos a este riesgo; no aporta
+    sensibilidades cuantitativas. [AOIF]
+
+    - **Ejecución y continuidad operativa:** interrupciones, accidentes, problemas
+    geotécnicos o menores leyes del mineral pueden afectar la producción. AOIF evalúa
+    el impacto como alto y la probabilidad como media. [AOIF]
+
+    - **Variabilidad del FCF:** el FCF reportado fue USD 2.352 millones en FY 2024
+    y USD 1.116 millones en FY 2025. La serie limitada muestra variación interanual
+    y no permite aislar sus causas. [DDD]
+
+    - **Inversión y costos:** no se proporcionaron necesidades de inversión por activo,
+    costos unitarios ni datos operativos comparables; esto dificulta estimar cuánto
+    de los ingresos se convierte en caja.
+
+    - **Permisos y operaciones de activos relevantes:** la evidencia suministrada
+    no detalla el estado de permisos, riesgos específicos por jurisdicción ni continuidad
+    de cada operación. [DDD]
+
+    - **Riesgo de valoración:** los objetivos de analistas y múltiplos disponibles
+    no validan una valoración intrínseca. El escenario de error de valoración no está
+    validado con la evidencia suministrada. [DDD; AOIF]
+
+
+    **Triggers de falsación que conviene vigilar:**
+
+
+    1. Resultados futuros que contradigan la persistencia de ingresos, beneficio neto
+    o FCF positivos observados en el TTM terminado el 2026-09-30.
+
+    2. Evidencia de deterioro de producción, costos, permisos o continuidad en activos
+    relevantes. [DDD]
+
+    3. Datos de operación que muestren que las leyes, volúmenes o costos no respaldan
+    las expectativas incorporadas en la tesis.
+
+
+    ## 7. Catalizadores y Timeline
+
+
+    No se identificó un catalizador fechado específico en la información disponible.
+    Por ello, no se asignan fechas futuras ni impactos cuantitativos.
+
+
+    | Catalizador a seguir | Fecha esperada | Impacto potencial | Estado de evidencia
+    |
+
+    |---|---|---|---|
+
+    | Próximos resultados financieros | No especificada | Podrían actualizar la evaluación
+    de ingresos, beneficio y FCF. | DDD identifica resultados financieros como catalizador,
+    sin fecha futura concreta. |
+
+    | Cambios en producción y volúmenes | No especificada | Podrían afectar ingresos,
+    costos y caja. | Catalizador señalado por DDD; faltan previsiones por activo.
+    |
+
+    | Evolución de costos y necesidades de inversión | No especificada | Podría modificar
+    márgenes y conversión de caja. | Relevante para la tesis, pero no cuantificado.
+    |
+
+    | Evolución de precios de los metales | No especificada | Podría afectar materialmente
+    ingresos y márgenes. | Riesgo y driver descritos por AOIF; sin sensibilidades
+    numéricas. |
+
+
+    **Anclas de escenario al 2026-11-20, horizonte al 2027-11-20:**
+
+
+    - **Escenario bajista:** USD 33 por acción, extremo bajo del rango de objetivos
+    de analistas observado.
+
+    - **Escenario alcista:** USD 90 por acción, extremo alto del rango observado.
+
+
+    Son anclas observadas de escenarios, no estimaciones independientes de valor intrínseco
+    ni objetivos propios. El consenso reportado fue USD 78,22, con rango de USD 33–90,
+    frente a una cotización de USD 62,47 al 2026-11-20. [DDD]
+
+
+    ## 8. Marco de Valoración
+
+
+    La valoración debe tratar a FCX como una minera cíclica e intensiva en capital.
+    Un análisis adecuado requeriría normalizar precios de metales y producción a través
+    del ciclo, incorporar costos, impuestos, inversión de sostenimiento y crecimiento,
+    y descontar los flujos resultantes. Con los datos actuales no es posible estimar
+    de forma independiente un valor intrínseco.
+
+
+    **Datos disponibles, con reservas:**
+
+
+    - AOIF reporta PER de 19,28x y EV/EBITDA de 7,68x, pero no especifica fecha, fuente,
+    precio ni metodología. No deben considerarse comparables o concluyentes sin verificar
+    esos inputs.
+
+    - AOIF reporta FCF yield de 0%; no se proporciona base de cálculo y la cifra requiere
+    conciliación con los valores positivos de FCF reportados por DDD para FY 2024,
+    FY 2025 y el TTM.
+
+    - DDD presenta objetivos de analistas de USD 33–90 y consenso de USD 78,22 frente
+    a USD 62,47 al 2026-11-20. Se trata de referencias de mercado, no de valoraciones
+    intrínsecas.
+
+    - AOIF califica el margen de seguridad como insuficiente y señala que no puede
+    estimar valor intrínseco de manera independiente con la información disponible.
+
+
+    **Sensibilidad que debe desarrollarse cuando haya datos suficientes:** escenarios
+    de precio del cobre y otros metales, producción y leyes, costos unitarios, inversión
+    de capital, disponibilidad operativa y supuestos de descuento. La amplitud de
+    los objetivos de analistas puede emplearse como contexto de escenarios, pero no
+    sustituye esa sensibilidad fundamental.
+
+
+    ## 9. Preguntas Abiertas y Agenda de Investigación
+
+
+    1. ¿Cuáles son las reservas, leyes, vida útil, costos unitarios y producción esperada
+    de cada activo?
+
+    2. ¿Qué inversión de mantenimiento y crecimiento requiere cada operación, y cómo
+    se distribuye en el tiempo?
+
+    3. ¿Cuáles son las sensibilidades de ingresos, EBITDA y FCF a los precios de cobre,
+    oro, molibdeno y otros metales?
+
+    4. ¿Qué factores explican la variación del FCF entre FY 2024, FY 2025 y el TTM
+    terminado el 2026-09-30?
+
+    5. ¿Qué retornos sobre capital obtiene FCX por activo y en conjunto, y cómo se
+    comparan con su costo de capital? El ROIC de 13,83% de AOIF carece de periodo,
+    fuente y metodología verificables.
+
+    6. ¿Cuál es la deuda neta, el calendario de vencimientos y la liquidez disponible?
+    ¿Qué parte del FCF se destina a inversión, deuda y retornos a accionistas?
+
+    7. ¿Cuál es la evolución de las acciones diluidas y el grado de dilución interanual?
+
+    8. ¿Qué historial verificable existe sobre ejecución del management, remuneración,
+    propiedad de insiders y asignación de capital?
+
+    9. ¿Cómo se componen el consejo y sus comités, y qué grado de independencia y
+    experiencia sectorial tienen?
+
+    10. ¿Qué fechas tienen los próximos resultados y qué hitos operativos o de permisos
+    son relevantes por activo?
+
+    11. ¿Qué fuentes y metodologías respaldan el crecimiento de ingresos, margen operativo,
+    ROIC y múltiplos proporcionados por AOIF?
+
+    12. ¿Cómo se compara la competitividad en costos, reservas y retorno sobre capital
+    con pares como [[BHP]] y [[AEM]]?
+
+
+    **Fuentes de evidencia incluidas en los inputs:** DDD y AOIF. La única URL explícita
+    proporcionada es [Stock Analysis — estadísticas de FCX](https://stockanalysis.com/stocks/FCX/statistics/);
+    no se suministraron enlaces directos a fuentes primarias para las cifras financieras.
+
+
+    ---
+
+
+    ## Related Companies
+
+
+    - **Same Sector**: [[AEM|Agnico Eagle Mines Limited]], [[B|Barrick Mining Corporation]],
+    [[BHP|BHP Group Limited]], [[CDE|Coeur Mining, Inc.]], [[CX|CEMEX, S.A.B. de C.V.]],
+    [[DD|DuPont de Nemours, Inc.]], [[DOW|Dow Inc.]], [[ECL|Ecolab Inc.]]'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": null, "field_sources": {"analyst_consensus":
     ["stockanalysis.com"], "beta_5y": ["stockanalysis.com"], "capex_history": ["stockanalysis.com"],
@@ -246,7 +620,7 @@ research_input_snapshot:
     ["stockanalysis.com"], "shares_outstanding": ["stockanalysis.com"], "short_pct_of_float":
     ["stockanalysis.com"], "short_ratio": ["stockanalysis.com"], "total_debt_history":
     ["stockanalysis.com"], "volume_avg": ["stockanalysis.com"]}, "observations": {},
-    "observed_at": "2026-11-20T17:38:47.449953+00:00", "period_end": "2026-09-30",
+    "observed_at": "2026-12-02T12:40:45.052586+00:00", "period_end": "2026-09-30",
     "sources_used": ["stockanalysis.com"]}'
   geography: ''
   insider_ownership: 0
@@ -266,7 +640,7 @@ research_input_snapshot:
     The company was formerly known as Freep
   revenue: 26440000000.0
   revenue_growth: 1.69
-  roic: 13.83
+  roic: 14.41
   scenario_financial_evidence:
     source_observations:
       cash_and_investments_history:
@@ -407,12 +781,12 @@ research_input_snapshot:
         unit: null
     validated_metric_observations: {}
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    90.0, "low": 33.0, "mean": 78.22, "median": 78.22, "observed_at": "2026-11-20T14:38:50.464914-03:00",
-    "sources": [{"as_of_date": "2026-11-20", "name": "stockanalysis", "observed_at":
-    "2026-11-20T14:38:50.464914-03:00", "observed_date": "2026-11-20", "target_price":
+    90.0, "low": 33.0, "mean": 78.22, "median": 78.22, "observed_at": "2026-12-02T09:40:48.144866-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T09:40:48.144866-03:00", "observed_date": "2026-12-02", "target_price":
     78.22, "url": "https://stockanalysis.com/stocks/fcx/forecast/"}, {"as_of_date":
-    "2026-11-20", "name": "yfinance", "observed_at": "2026-11-20T14:38:50.464914-03:00",
-    "observed_date": "2026-11-20", "target_price": 78.22273, "url": "https://finance.yahoo.com/quote/FCX/"}]},
+    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T09:40:48.144866-03:00",
+    "observed_date": "2026-12-02", "target_price": 78.22273, "url": "https://finance.yahoo.com/quote/FCX/"}]},
     "current_quote": {"as_of_date": "2026-10-30", "currency": "USD", "price": 62.470001220703125,
     "sources": [{"as_of_date": "2026-10-30", "name": "yfinance", "url": "https://finance.yahoo.com/quote/FCX/"}]}}'
   sector: Basic Materials
@@ -422,95 +796,126 @@ research_trigger:
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: b5e2a385bbcc009879eabe7b37b5717381bbfaf239cdbc5bfa6275b1bda2cb79
+    sha256: 6633cf6f2da012b164445c35a4f49eab228cce094649fec1a387cf3894a18a5b
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   trigger_type: monthly
-  triggered_at: '2026-11-20T14:39:19.813001-03:00'
+  triggered_at: '2026-12-02T09:41:13.433825-03:00'
 resumen_ejecutivo: ''
 risk_flags:
-- metric: current_ratio
-  observation: 2.02x al 2026-09-30; no cruza el umbral configurado.
-  source: https://stockanalysis.com/stocks/FCX/statistics/
-  threshold: below 0.5x
-- metric: dilution_yoy_pct
-  observation: No disponible; el paquete no contiene acciones diluidas comparables
-    interanuales.
-  source: https://stockanalysis.com/stocks/FCX/statistics/
-  threshold: above 10%
-- metric: interest_coverage
-  observation: El proveedor reporta 0 al 2026-09-30, pero el paquete no permite verificar
-    si representa una cobertura económica válida; requiere revisión.
-  source: https://stockanalysis.com/stocks/FCX/statistics/
-  threshold: below 2.0x
-- metric: negative_fcf_runway_months
-  observation: No aplica al FCF positivo reportado para TTM terminado el 2026-09-30;
-    no se calcula runway.
-  source: https://stockanalysis.com/stocks/FCX/statistics/
-  threshold: below 12 months
-- metric: net_debt_ebitda
-  observation: No disponible por incompatibilidad de unidades/escala entre los inputs
-    reportados.
-  source: https://stockanalysis.com/stocks/FCX/financials/
-  threshold: above 4.0x
-- metric: share_count_cagr_3y_pct
-  observation: No disponible; falta una serie histórica de acciones para períodos
-    comparables.
-  source: https://stockanalysis.com/stocks/FCX/statistics/
-  threshold: above 5%
+- assessment_note: La observación reportada está por encima del umbral configurado;
+    no constituye decisión de compra.
+  metric: current_ratio
+  observed_value: 2.02
+  period_end: '2026-09-30'
+  source:
+    name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/FCX/statistics/
+  threshold_observation: Revisar si está por debajo de 0.5x.
+  unit: x
+- assessment_note: El dato reportado como cero requiere validación con EBIT e interés;
+    no se interpreta como cobertura económica confirmada.
+  metric: interest_coverage
+  observed_value: 0
+  period_end: '2026-09-30'
+  source:
+    name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/FCX/statistics/
+  threshold_observation: Revisar si está por debajo de 2.0x.
+  unit: x
+- assessment_note: No calculable con unidades no reconciliadas; requiere validar deuda
+    neta y EBITDA en escala comparable.
+  metric: net_debt_ebitda
+  observed_value: null
+  period_end: '2026-09-30'
+  source:
+    name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/FCX/statistics/
+  threshold_observation: Revisar si está por encima de 4.0x.
+  unit: x
+- assessment_note: No calculable sin conteo comparable de acciones del período anterior.
+  metric: dilution_yoy_pct
+  observed_value: null
+  period_end: '2026-09-30'
+  source:
+    name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/FCX/statistics/
+  threshold_observation: Revisar si está por encima de 10%.
+  unit: percent
+- assessment_note: No hay serie histórica de acciones para el intervalo de tres años.
+  metric: share_count_cagr_3y_pct
+  observed_value: null
+  period_end: '2026-09-30'
+  source:
+    name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/FCX/statistics/
+  threshold_observation: Revisar si está por encima de 5%.
+  unit: percent
+- assessment_note: El FCF TTM reportado es positivo, por lo que el umbral condicional
+    de runway no aplica.
+  metric: negative_fcf_runway_months
+  observed_value: null
+  period_end: '2026-09-30'
+  source:
+    name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/fcx/financials/
+  threshold_observation: Si el FCF es negativo, revisar runway por debajo de 12 meses.
+  unit: months
 scenario_analysis:
-  as_of_date: '2026-11-20'
+  as_of_date: '2026-12-02'
   currency: USD
-  horizon_date: '2027-11-20'
+  horizon_date: '2027-12-02'
   scenarios:
   - falsifiers:
-    - Evidencia operativa y financiera futura que descarte el escenario de deterioro
-      implícito en el extremo bajo.
+    - Datos posteriores que demuestren generación de caja y resultados operativos
+      sostenibles podrían invalidar la interpretación bajista.
     id: BEAR
     key_assumptions:
-    - El objetivo bajo observado es un ancla de consenso, no una valoración propia.
-    - La naturaleza minera del negocio hace posible una evolución desfavorable, pero
-      su magnitud no puede estimarse con los datos disponibles.
-    rationale: 'Ancla observada: extremo bajo del rango de objetivos de analistas
-      al 2026-11-20. Un resultado débil es plausible para un productor minero cíclico
-      si se deterioran las condiciones operativas o económicas; el paquete no aporta
-      sensibilidades para cuantificar ese mecanismo.'
+    - La ancla corresponde al mínimo del consenso de analistas reportado el 2026-12-02,
+      no a una estimación propia.
+    - La variabilidad histórica reportada del FCF hace pertinente comprobar si la
+      generación de caja se sostiene.
+    rationale: Ancla en el extremo bajo del rango de objetivos de analistas observado.
+      Es el peor resultado plausible dentro de las anclas disponibles si la caja y
+      los márgenes se deterioran; el paquete no aporta evidencia para cuantificar
+      ese deterioro ni para defender una valoración intrínseca.
     sources:
-    - as_of_date: '2026-11-20'
-      name: stockanalysis
+    - as_of_date: '2026-12-02'
+      name: stockanalysis, consenso de objetivos
       url: https://stockanalysis.com/stocks/fcx/forecast/
     - as_of_date: '2026-09-30'
-      name: Resumen financiero de contexto
+      name: StockAnalysis, estados financieros
       url: https://stockanalysis.com/stocks/fcx/financials/
-    target_price: 33
+    target_price: 33.0
   - falsifiers:
-    - Deterioro de resultados operativos o financieros que contradiga la continuidad
-      de la rentabilidad observada.
+    - Deterioro de resultados, márgenes o caja frente a períodos reportados debilitaría
+      la interpretación alcista.
     id: BULL
     key_assumptions:
-    - El objetivo alto observado es un ancla de consenso, no una valoración propia.
-    - La continuidad de resultados positivos es una condición del caso favorable,
-      no una previsión validada.
-    rationale: 'Ancla observada: extremo alto del rango de objetivos de analistas
-      al 2026-11-20. Un resultado favorable es plausible si se sostienen la rentabilidad
-      y el FCF reportados y las condiciones del negocio minero acompañan; el paquete
-      no aporta proyecciones que permitan validar ese resultado.'
+    - La ancla corresponde al máximo del consenso de analistas reportado el 2026-12-02,
+      no a una estimación propia.
+    - La empresa mantiene resultados y caja suficientes para respaldar el escenario;
+      el paquete solo verifica FCF TTM positivo, no su persistencia.
+    rationale: Ancla en el extremo alto del rango de objetivos de analistas observado.
+      Es el mejor resultado plausible dentro de las anclas disponibles si la generación
+      de caja y los resultados operativos se sostienen; no hay información operativa
+      suficiente para validar ese supuesto ni para inferir valoración intrínseca.
     sources:
-    - as_of_date: '2026-11-20'
-      name: stockanalysis
+    - as_of_date: '2026-12-02'
+      name: stockanalysis, consenso de objetivos
       url: https://stockanalysis.com/stocks/fcx/forecast/
     - as_of_date: '2026-09-30'
-      name: stockanalysis.com
+      name: StockAnalysis, estados financieros
       url: https://stockanalysis.com/stocks/fcx/financials/
-    target_price: 90
+    target_price: 90.0
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 61
+score_general: 58
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-11-20T14:38:50.464914-03:00'
+  calculado_at: '2026-12-02T09:40:48.144866-03:00'
   fuentes:
     stockanalysis: 78.22
     yfinance: 78.22273
@@ -518,25 +923,26 @@ target_consensus:
   n_fuentes: 2
   promedio: 78.22
   source_references:
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-11-20T14:38:50.464914-03:00'
-    observed_date: '2026-11-20'
+    observed_at: '2026-12-02T09:40:48.144866-03:00'
+    observed_date: '2026-12-02'
     target_price: 78.22
     url: https://stockanalysis.com/stocks/fcx/forecast/
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: yfinance
-    observed_at: '2026-11-20T14:38:50.464914-03:00'
-    observed_date: '2026-11-20'
+    observed_at: '2026-12-02T09:40:48.144866-03:00'
+    observed_date: '2026-12-02'
     target_price: 78.22273
     url: https://finance.yahoo.com/quote/FCX/
   target_high: 90.0
   target_low: 33.0
-tesis_inversion: FCX ofrece exposición a cobre, oro, molibdeno, plata y otros metales
-  mediante activos en América e Indonesia; el resumen financiero registra ingresos
-  TTM de USD 26.442 millones y FCF TTM positivo de USD 1.976 millones al 2026-09-30.
-  La oportunidad depende de que mantenga producción y rentabilidad en un negocio minero
-  cíclico, pero el paquete no permite verificar crecimiento orgánico, retornos sobre
-  capital, reservas, costos unitarios ni ventaja competitiva sostenible.
+tesis_inversion: FCX opera activos mineros de cobre, oro, molibdeno, plata y otros
+  metales en Norteamérica, Sudamérica e Indonesia. La tesis que habría que validar
+  es si sus activos pueden sostener o ampliar producción rentable y convertir inversión
+  en caja a través del ciclo; el paquete no incluye datos suficientes de producción,
+  costos, reservas, proyectos ni retornos incrementales sobre capital para confirmar
+  ese mecanismo. La cartera geográfica y de metales diversifica la exposición entre
+  activos, pero no elimina la sensibilidad minera y cíclica.
 ticker: FCX
 version: '3.0'

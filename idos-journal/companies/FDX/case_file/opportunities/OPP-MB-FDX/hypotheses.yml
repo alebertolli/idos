@@ -1,124 +1,6 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Margen bruto ajustado < 20% en el Q2 FY2028
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Disminución del margen respecto al Q1 FY2028
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - Margen bruto ajustado < 20% en el Q2 FY2028
-  - Disminución del margen respecto al Q1 FY2028
-  horizon: medio
-  id: H1-OPP-MB-FDX
-  opportunity_id: OPP-MB-FDX
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-07-31'
-    expected: 22.0
-    met: null
-    metric: Margen Bruto Ajustado
-    prediction: Margen bruto ajustado ≥ 22% en el reporte del Q2 FY2028.
-    unit: '%'
-  priority: critical
-  probability: 0.5
-  rationale: Las iniciativas de mejora de eficiencia operativa, la automatización
-    de centros de clasificación y la expansión de la plataforma digital reducen costos
-    variables, lo que estabiliza y eleva el margen bruto.
-  review_trigger: Si el reporte de resultados del Q2 FY2028 muestra un margen bruto
-    ajustado inferior al 20% antes del 2028-07-31.
-  secondary_hypotheses: []
-  statement: El margen bruto ajustado de FedEx superará el 22% en el trimestre Q2
-    del año fiscal 2028.
-  status: ACTIVE
-  ticker: FDX
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: FCF anual < 2.0 B USD en el FY2028
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: FCF negativo en cualquiera de los trimestres del FY2028
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - FCF anual < 2.0 B USD en el FY2028
-  - FCF negativo en cualquiera de los trimestres del FY2028
-  horizon: medio
-  id: H2-OPP-MB-FDX
-  opportunity_id: OPP-MB-FDX
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-12-31'
-    expected: 2.8
-    met: null
-    metric: Flujo de Caja Libre
-    prediction: FCF ≥ 2.8 B USD en el FY2028.
-    unit: billones USD
-  priority: important
-  probability: 0.5
-  rationale: La combinación de márgenes brutos más altos, mayor eficiencia de capital
-    y la monetización de servicios digitales genera cash flow adicional, mientras
-    que la disciplina en CAPEX mantiene la inversión neta bajo control.
-  review_trigger: Si el Form 10-K de FedEx para el FY2028 reporta un flujo de caja
-    libre inferior a 2.0 B USD antes del 2028-12-31.
-  secondary_hypotheses:
-  - H1-OPP-MB-FDX
-  statement: El flujo de caja libre anual de FedEx alcanzará al menos 2.8 mil millones
-    de dólares en el FY2028.
-  status: ACTIVE
-  ticker: FDX
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: EV/EBITDA > 11.0 en la fecha objetivo
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Múltiplo se mantiene por encima del promedio sectorial (>10.5) sin
-      tendencia a la baja
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - EV/EBITDA > 11.0 en la fecha objetivo
-  - Múltiplo se mantiene por encima del promedio sectorial (>10.5) sin tendencia a
-    la baja
-  horizon: medio
-  id: H3-OPP-MB-FDX
-  opportunity_id: OPP-MB-FDX
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-06-30'
-    expected: 9.0
-    met: null
-    metric: EV/EBITDA
-    prediction: EV/EBITDA ≤ 9.0 en 2028-06-30.
-    unit: x
-  priority: important
-  probability: 0.5
-  rationale: Los analistas reconocerán la mejora operativa y el crecimiento del cash
-    flow, ajustando la valoración a múltiplos más cercanos al promedio del sector
-    industrial.
-  review_trigger: Si el Bloomberg Terminal muestra un EV/EBITDA superior a 11.0 el
-    2028-06-30.
-  secondary_hypotheses:
-  - H2-OPP-MB-FDX
-  statement: El múltiplo EV/EBITDA de FedEx caerá a 9.0 o menos para mediados de 2028,
-    reflejando una revaluación del mercado.
-  status: ACTIVE
-  ticker: FDX
-  version: 1
-- confidence: 0.0
-  falsification:
   - condition: Crecimiento YoY < 10% en FY2028
     metric: ''
     threshold: 0.0
@@ -153,6 +35,152 @@ hypotheses:
   - H1-OPP-MB-FDX
   statement: Los ingresos de la unidad FedEx Services Digital crecerán un 18% interanual
     en el FY2028.
+  status: ACTIVE
+  ticker: FDX
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El FCF de los doce meses terminados el 2027-09-30 es inferior a 3.000
+      millones de dólares.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El FCF acumulado de los últimos doce meses es negativo en dos trimestres
+      consecutivos antes de la fecha objetivo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El FCF de los doce meses terminados el 2027-09-30 es inferior a 3.000 millones
+    de dólares.
+  - El FCF acumulado de los últimos doce meses es negativo en dos trimestres consecutivos
+    antes de la fecha objetivo.
+  horizon: corto
+  id: H1-OPP-MB-FDX
+  opportunity_id: OPP-MB-FDX
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-02'
+    expected: 3000.0
+    met: null
+    metric: FCF de los últimos doce meses
+    prediction: El flujo de caja libre acumulado de los doce meses terminados el 2027-09-30
+      será de al menos 3.000 millones de dólares, calculado como flujo de caja operativo
+      menos gastos de capital.
+    unit: millones de USD, mínimo
+  priority: critical
+  probability: 0.5
+  rationale: El contexto confirma FCF TTM positivo, aunque no aporta su importe ni
+    evidencia suficiente sobre las necesidades de inversión futuras. La hipótesis
+    pone a prueba si la actividad de transporte, comercio electrónico y servicios
+    empresariales sigue convirtiéndose en caja después de gastos de capital.
+  review_trigger: Dejar de creerla si los resultados publicados antes del 2027-12-02
+    muestran FCF inferior a 3.000 millones de dólares para los doce meses terminados
+    el 2027-09-30, o si la empresa revisa a la baja sus perspectivas de caja por menor
+    actividad o mayores inversiones.
+  secondary_hypotheses: []
+  statement: FedEx mantendrá una generación de caja libre positiva y material durante
+    los próximos doce meses, señal de que su escala operativa puede financiar el negocio
+    sin depender de una mejora del mercado de capitales.
+  status: ACTIVE
+  ticker: FDX
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El margen operativo ajustado del ejercicio fiscal 2028 mejora menos
+      de 100 puntos básicos frente al ejercicio fiscal 2026.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El margen operativo ajustado del ejercicio fiscal 2028 es inferior
+      al del ejercicio fiscal 2026.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El margen operativo ajustado del ejercicio fiscal 2028 mejora menos de 100 puntos
+    básicos frente al ejercicio fiscal 2026.
+  - El margen operativo ajustado del ejercicio fiscal 2028 es inferior al del ejercicio
+    fiscal 2026.
+  horizon: largo
+  id: H2-OPP-MB-FDX
+  opportunity_id: OPP-MB-FDX
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-07-31'
+    expected: 100.0
+    met: null
+    metric: Cambio del margen operativo ajustado frente al ejercicio fiscal 2026
+    prediction: El margen operativo ajustado del ejercicio fiscal terminado el 2028-05-31
+      superará en al menos 100 puntos básicos el margen operativo ajustado del ejercicio
+      fiscal terminado el 2026-05-31, usando definiciones comparables de la empresa.
+    unit: puntos básicos, mínimo
+  priority: critical
+  probability: 0.5
+  rationale: El margen bruto estable y el FCF TTM positivo aportan indicios de resiliencia,
+    pero no validan una mejora de retornos ni explican sus causas. Una mejora sostenida
+    del margen operativo ajustado sería una señal observable de que la escala y la
+    gestión de la red generan apalancamiento operativo.
+  review_trigger: Dejar de creerla si FedEx publica resultados del ejercicio fiscal
+    2028 que muestren una mejora inferior a 100 puntos básicos frente al ejercicio
+    fiscal 2026, o si antes de esa publicación retira sus perspectivas de mejora de
+    margen por deterioro operativo persistente.
+  secondary_hypotheses:
+  - H1-OPP-MB-FDX
+  statement: FedEx mejorará su rentabilidad operativa ajustada a medida que la actividad
+    de su red se traduzca en mayor eficiencia, en lugar de limitarse a sostener márgenes
+    estables.
+  status: ACTIVE
+  ticker: FDX
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La diferencia entre el rendimiento total de FDX y el del S&P 500 es
+      inferior a 5 puntos porcentuales en la fecha objetivo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: FDX registra un rendimiento total inferior al del S&P 500 durante el
+      período de medición.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La diferencia entre el rendimiento total de FDX y el del S&P 500 es inferior a
+    5 puntos porcentuales en la fecha objetivo.
+  - FDX registra un rendimiento total inferior al del S&P 500 durante el período de
+    medición.
+  horizon: corto
+  id: H3-OPP-MB-FDX
+  opportunity_id: OPP-MB-FDX
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-02'
+    expected: 5.0
+    met: null
+    metric: Rendimiento total relativo de FDX frente al S&P 500
+    prediction: Entre el 2026-12-02 y el 2027-12-02, el rendimiento total de FDX,
+      incluidos dividendos, superará en al menos 5 puntos porcentuales el rendimiento
+      total del S&P 500 en dólares estadounidenses.
+    unit: puntos porcentuales, mínimo
+  priority: important
+  probability: 0.5
+  rationale: 'La evidencia disponible no establece una valoración atractiva ni explica
+    la amplitud de los objetivos de mercado. Por ello, esta hipótesis no presupone
+    un múltiplo concreto: prueba si el rendimiento total de la acción supera al del
+    mercado en un plazo definido mientras se observa la evolución de los fundamentales.'
+  review_trigger: Dejar de creerla en la fecha objetivo si la rentabilidad total relativa
+    de FDX no alcanza 5 puntos porcentuales, o antes si la empresa comunica una revisión
+    material a la baja de sus perspectivas de caja o margen.
+  secondary_hypotheses:
+  - H1-OPP-MB-FDX
+  - H2-OPP-MB-FDX
+  statement: La acción de FedEx superará al mercado en los doce meses siguientes,
+    si la generación de caja y la mejora operativa previstas se reflejan en una reevaluación
+    relativa de la compañía.
   status: ACTIVE
   ticker: FDX
   version: 1
