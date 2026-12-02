@@ -64,3 +64,23 @@ events:
   event_type: conviction:recalibrated
   source: monthly_reassessment_worker
   timestamp: '2026-12-02T03:22:10.826088'
+- data:
+    error: 'Failed to parse JSON at line 48, column 28: Expecting value'
+    event_evidence:
+      event_id: 3257dbd66e1a843e748a2cd18e5e3a62149c3095981bf7854e40ef3a52a46c21
+      event_type: quarterly_results
+      observed_at: '2026-12-02T08:23:19.976395+00:00'
+      occurred_at: '2026-11-19'
+      source_name: Yahoo Finance earnings calendar via yfinance
+      source_url: https://finance.yahoo.com/calendar/earnings/?symbol=WMT
+      summary: El calendario de resultados indica la fecha 2026-11-19. La fecha no
+        confirma por sí sola la publicación del reporte; Research debe verificar el
+        resultado en una fuente primaria.
+      ticker: WMT
+    event_type: quarterly_results
+    forced: true
+    opp_id: OPP-MB-WMT
+    ticker: WMT
+  event_type: research:failed
+  source: research_worker
+  timestamp: '2026-12-02T05:24:07.560014'
