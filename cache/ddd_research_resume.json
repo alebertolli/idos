@@ -2030,17 +2030,6 @@
       "next_attempt_date": "2026-12-02"
     },
     {
-      "opp_id": "OPP-MB-WMT",
-      "ticker": "WMT",
-      "score": 50,
-      "current_status": "UNDER_RESEARCH",
-      "reason": "FORCE re-research UNDER_RESEARCH (score=50)",
-      "force_reprocess": true,
-      "trigger_type": null,
-      "event_evidence": null,
-      "next_attempt_date": "2026-12-02"
-    },
-    {
       "opp_id": "OPP-MB-XOM",
       "ticker": "XOM",
       "score": 0,
@@ -2083,6 +2072,28 @@
       "trigger_type": null,
       "event_evidence": null,
       "next_attempt_date": "2026-12-02"
+    },
+    {
+      "opp_id": "OPP-MB-WMT",
+      "ticker": "WMT",
+      "score": 50,
+      "current_status": "UNDER_RESEARCH",
+      "reason": "configured event trigger: quarterly_results (status=UNDER_RESEARCH)",
+      "force_reprocess": true,
+      "trigger_type": "quarterly_results",
+      "event_evidence": {
+        "event_type": "quarterly_results",
+        "ticker": "WMT",
+        "occurred_at": "2026-11-19",
+        "source_name": "Yahoo Finance earnings calendar via yfinance",
+        "source_url": "https://finance.yahoo.com/calendar/earnings/?symbol=WMT",
+        "summary": "El calendario de resultados indica la fecha 2026-11-19. La fecha no confirma por s\u00ed sola la publicaci\u00f3n del reporte; Research debe verificar el resultado en una fuente primaria.",
+        "observed_at": "2026-12-02T08:23:19.976395+00:00",
+        "event_id": "3257dbd66e1a843e748a2cd18e5e3a62149c3095981bf7854e40ef3a52a46c21"
+      },
+      "attempt_count": 1,
+      "last_error": "Failed to parse JSON at line 48, column 28: Expecting value",
+      "next_attempt_date": "2026-12-03"
     }
   ]
 }
