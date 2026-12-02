@@ -1,169 +1,190 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El gasto operativo en Asia no disminuye al menos un 5% respecto al
-      Q4‑2026.
+  - condition: El crecimiento interanual comparable de los ingresos por comisiones
+      del segmento en 2027 es inferior al 5%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El flujo de caja libre regional sigue siendo negativo al cierre del
-      trimestre.
+  - condition: HSBC no publica datos segmentarios suficientes para calcular la variación
+      frente a 2026.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El gasto operativo en Asia no disminuye al menos un 5% respecto al Q4‑2026.
-  - El flujo de caja libre regional sigue siendo negativo al cierre del trimestre.
+  - El crecimiento interanual comparable de los ingresos por comisiones del segmento
+    en 2027 es inferior al 5%.
+  - HSBC no publica datos segmentarios suficientes para calcular la variación frente
+    a 2026.
   horizon: medio
   id: H1-OPP-MB-HSBC
   opportunity_id: OPP-MB-HSBC
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-06-30'
-    expected: 7.0
+    deadline: '2028-03-31'
+    expected: 5.0
     met: null
-    metric: gasto_operativo_asia
-    prediction: Reducción del gasto operativo en Asia en al menos un 7% y generación
-      de flujo de caja libre regional positivo (FCF > 0) para el trimestre terminado
-      el 30‑Jun‑2027.
-    unit: porcentaje
-  priority: critical
+    metric: Crecimiento interanual comparable de los ingresos por comisiones de International
+      Wealth and Premier Banking
+    prediction: En los resultados de HSBC para el ejercicio 2027, los ingresos por
+      comisiones de International Wealth and Premier Banking crecerán al menos un
+      5% interanual en términos comparables frente a 2026.
+    unit: '%'
+  priority: important
   probability: 0.5
-  rationale: La estrategia de HSBC de enfocarse en mercados de alto crecimiento y
-    la reciente inversión de $2.5 bn en tecnología digital en Asia sugieren que la
-    automatización y la mejora de la experiencia cliente reducirán gastos de personal
-    y de infraestructura, como lo demuestran casos similares en competidores que lograron
-    una reducción de costos del 8% tras digitalizar sus operaciones.
-  review_trigger: Si al 30‑Jun‑2027 el gasto operativo en Asia no muestra una reducción
-    mínima del 5% y el FCF regional sigue negativo, abandonaremos la hipótesis.
+  rationale: La escala internacional y la oferta de gestión patrimonial y banca premier
+    podrían permitir crecer en ingresos recurrentes por comisiones. El contexto no
+    aporta datos de crecimiento ni de rentabilidad por segmento, por lo que esta hipótesis
+    debe validarse con resultados publicados y cifras comparables.
+  review_trigger: Dejar de creerla si los resultados anuales de 2027 muestran crecimiento
+    comparable inferior al 5%, o si HSBC deja de divulgar datos que permitan verificar
+    la métrica.
   secondary_hypotheses: []
-  statement: HSBC implementará una plataforma digital de banca minorista en Asia que
-    reducirá sus costos operativos y generará flujo de caja libre positivo en la región.
+  statement: El negocio International Wealth and Premier Banking aumentará sus ingresos
+    por comisiones en 2027, apoyado por la captación y monetización de clientes patrimoniales.
   status: ACTIVE
   ticker: HSBC
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: FCF consolidado sigue siendo negativo al cierre del trimestre.
+  - condition: El coste del riesgo de crédito de 2027 alcanza o supera 50 puntos básicos.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El margen de generación de efectivo no supera el -0.5% de los ingresos
-      totales.
+  - condition: Las definiciones divulgadas impiden calcular el coste del riesgo de
+      forma comparable con la fórmula especificada.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - FCF consolidado sigue siendo negativo al cierre del trimestre.
-  - El margen de generación de efectivo no supera el -0.5% de los ingresos totales.
-  horizon: corto
+  - El coste del riesgo de crédito de 2027 alcanza o supera 50 puntos básicos.
+  - Las definiciones divulgadas impiden calcular el coste del riesgo de forma comparable
+    con la fórmula especificada.
+  horizon: medio
   id: H2-OPP-MB-HSBC
   opportunity_id: OPP-MB-HSBC
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-09-30'
-    expected: 0.0
+    deadline: '2028-03-31'
+    expected: 50.0
     met: null
-    metric: flujo_caja_libre
-    prediction: Flujo de caja libre consolidado superior a 0 USD al cierre del trimestre
-      terminado el 30‑Sep‑2027.
-    unit: USD
+    metric: Coste del riesgo de crédito
+    prediction: El coste del riesgo de crédito de HSBC para el ejercicio 2027 será
+      inferior a 50 puntos básicos, calculado como cargo por deterioro de préstamos
+      dividido por préstamos brutos promedio.
+    unit: puntos básicos, máximo
   priority: critical
   probability: 0.5
-  rationale: La mejora operativa esperada en Asia (H1) y la reestructuración de la
-    unidad de banca de inversión en Europa, que incluye la venta de activos no estratégicos
-    por $5 bn, deberían reducir la presión de liquidez y mejorar la generación de
-    efectivo.
-  review_trigger: Si al 30‑Sep‑2027 el FCF consolidado permanece negativo, la hipótesis
-    se descartará.
-  secondary_hypotheses:
-  - H1-OPP-MB-HSBC
-  statement: HSBC revertirá su generación de efectivo negativo a nivel consolidado
-    y reportará flujo de caja libre positivo en el segundo trimestre de 2027.
+  rationale: La calidad de activos condiciona la sostenibilidad de los beneficios
+    y la capacidad de reinvertir capital en un banco internacional. El material proporcionado
+    no incluye pérdidas crediticias, morosidad ni provisiones; por ello, el umbral
+    es una predicción que debe contrastarse con las divulgaciones futuras, no un dato
+    observado.
+  review_trigger: Dejar de creerla cuando los resultados anuales de 2027 indiquen
+    un coste del riesgo igual o superior a 50 puntos básicos, o cuando una actualización
+    de la metodología de HSBC impida una comparación válida.
+  secondary_hypotheses: []
+  statement: HSBC mantendrá un coste del riesgo crediticio inferior a 50 puntos básicos
+    durante 2027, sin que el crecimiento rentable dependa de una relajación sustancial
+    de los estándares de crédito.
   status: ACTIVE
   ticker: HSBC
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: P/B permanece por debajo de 0.8 al cierre del día.
+  - condition: El ratio CET1 reportado al 31 de diciembre de 2027 es inferior al 13,5%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El precio de la acción cae más del 15% respecto al nivel de 2026‑11‑21
-      sin justificación de deterioro fundamental.
+  - condition: HSBC no publica el ratio CET1 correspondiente a esa fecha o una medida
+      reconciliable.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - P/B permanece por debajo de 0.8 al cierre del día.
-  - El precio de la acción cae más del 15% respecto al nivel de 2026‑11‑21 sin justificación
-    de deterioro fundamental.
-  horizon: largo
+  - El ratio CET1 reportado al 31 de diciembre de 2027 es inferior al 13,5%.
+  - HSBC no publica el ratio CET1 correspondiente a esa fecha o una medida reconciliable.
+  horizon: medio
   id: H3-OPP-MB-HSBC
   opportunity_id: OPP-MB-HSBC
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-06-30'
-    expected: 0.9
+    deadline: '2028-02-28'
+    expected: 13.5
     met: null
-    metric: price_to_book
-    prediction: P/B ≥ 0.9 en la fecha de cierre del mercado al 30‑Jun‑2028.
-    unit: ratio
-  priority: important
+    metric: Ratio CET1 al cierre del ejercicio
+    prediction: El ratio CET1 reportado por HSBC al 31 de diciembre de 2027 será igual
+      o superior al 13,5%.
+    unit: '%'
+  priority: critical
   probability: 0.5
-  rationale: Los analistas han subvalorado los riesgos de liquidez; una reversión
-    a FCF positivo (H2) y una mayor cobertura de riesgos de tipo de cambio deberían
-    reducir el riesgo percibido, impulsando el precio de la acción.
-  review_trigger: Si al 30‑Jun‑2028 el P/B está bajo 0.8 y no hay mejora en los indicadores
-    de liquidez, la hipótesis será descartada.
+  rationale: El capital regulatorio es una restricción directa a la distribución de
+    capital y al crecimiento de los activos ponderados por riesgo. El contexto no
+    proporciona el nivel actual de CET1, las exigencias regulatorias ni una trayectoria
+    de capital; la hipótesis propone un umbral futuro verificable y no presupone que
+    el banco ya lo cumpla.
+  review_trigger: Dejar de creerla si la divulgación de resultados de 2027 muestra
+    un CET1 inferior al 13,5%, o si una revisión regulatoria publicada antes de esa
+    fecha vuelve no comparable el indicador.
   secondary_hypotheses:
   - H2-OPP-MB-HSBC
-  statement: El múltiplo precio/valor contable (P/B) de HSBC superará 0.9, reflejando
-    una revaloración del mercado tras la mejora de liquidez.
+  statement: HSBC conservará un colchón de capital CET1 de al menos 13,5% al cierre
+    de 2027, manteniendo capacidad para absorber pérdidas y financiar su actividad.
   status: ACTIVE
   ticker: HSBC
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El ratio neto de deuda a capital sigue siendo > 1.7 al cierre del ejercicio.
+  - condition: La rentabilidad total de HSBC menos la del índice de referencia es
+      inferior a 5 puntos porcentuales durante el periodo definido.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía anuncia una ampliación de capital significativa que aumente
-      la deuda neta.
+  - condition: No es posible calcular ambas rentabilidades con precios de cierre y
+      dividendos distribuidos verificables.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El ratio neto de deuda a capital sigue siendo > 1.7 al cierre del ejercicio.
-  - La compañía anuncia una ampliación de capital significativa que aumente la deuda
-    neta.
-  horizon: largo
+  - La rentabilidad total de HSBC menos la del índice de referencia es inferior a
+    5 puntos porcentuales durante el periodo definido.
+  - No es posible calcular ambas rentabilidades con precios de cierre y dividendos
+    distribuidos verificables.
+  horizon: medio
   id: H4-OPP-MB-HSBC
   opportunity_id: OPP-MB-HSBC
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2029-03-31'
-    expected: 1.5
+    deadline: '2027-12-02'
+    expected: 5.0
     met: null
-    metric: net_debt_to_equity
-    prediction: Net Debt/Equity ≤ 1.5 al cierre del ejercicio fiscal 2028 (31‑Mar‑2029).
-    unit: ratio
-  priority: important
+    metric: Rentabilidad total relativa de HSBC frente al STOXX Europe 600 Banks
+    prediction: Entre el cierre del 2026-12-02 y el cierre del 2027-12-02, la rentabilidad
+      total en libras esterlinas de HSBC Holdings plc en Londres, con dividendos reinvertidos,
+      superará en al menos 5 puntos porcentuales la rentabilidad total en libras esterlinas
+      del STOXX Europe 600 Banks.
+    unit: puntos porcentuales, mínimo
+  priority: informational
   probability: 0.5
-  rationale: La necesidad de reforzar la solvencia tras la mejora de liquidez (H2)
-    y la intención de la directiva de optimizar la estructura de capital impulsarán
-    una estrategia de deleveraging que incluye emisión de deuda a tasas favorables
-    y uso de efectivo para recomprar acciones.
-  review_trigger: Si al 31‑Mar‑2029 el ratio supera 1.7, la hipótesis será rechazada.
+  rationale: Si el mercado reconoce una generación de beneficios resiliente y una
+    calidad de activos y capital compatibles con las hipótesis financieras, la acción
+    podría ofrecer un rendimiento superior al de sus pares bancarios. El contexto
+    no aporta valoración, consenso de beneficios ni precios, así que esta es una predicción
+    relativa de mercado y no una afirmación de infravaloración observada.
+  review_trigger: Dejar de creerla al cierre del 2027-12-02 si la rentabilidad relativa
+    acumulada es inferior a 5 puntos porcentuales; no esperar a que se publiquen resultados
+    anuales posteriores.
   secondary_hypotheses:
+  - H1-OPP-MB-HSBC
   - H2-OPP-MB-HSBC
-  statement: HSBC reducirá su ratio neto de deuda a capital (Net Debt/Equity) por
-    debajo de 1.5 mediante la emisión de deuda senior y la recompra de acciones.
+  - H3-OPP-MB-HSBC
+  statement: La rentabilidad total de la acción ordinaria de HSBC cotizada en Londres
+    superará la del índice STOXX Europe 600 Banks durante los doce meses posteriores
+    al corte.
   status: ACTIVE
   ticker: HSBC
   version: 1

@@ -1,124 +1,112 @@
 ## 1. Visión General de la Compañía
 
-Honda Motor Co., Ltd. (HMC) es un fabricante global diversificado que desarrolla, produce y distribuye motocicletas, automóviles y productos de potencia, además de ofrecer servicios financieros. Su cadena de valor comprende investigación y desarrollo, diseño e ingeniería, abastecimiento, fabricación, distribución y posventa. Atiende a consumidores particulares y hogares, así como a usuarios profesionales y empresas. [AOIF, paso 1; resumen financiero incluido en DDD]
+Honda Motor Co., Ltd. (HMC) es un fabricante y distribuidor global diversificado. Sus actividades comprenden el desarrollo, fabricación y venta de motocicletas y vehículos todoterreno, automóviles y minivehículos, además de productos de fuerza y servicios financieros. La cadena de valor incluye ingeniería, abastecimiento, fabricación y ensamblaje, y distribución mediante concesionarios, distribuidores independientes y licenciatarios. [AOIF, análisis recibido el 2 de diciembre de 2026]
 
-La actividad está expuesta a mercados internacionales y a la demanda de vehículos y productos de potencia. La información recibida no detalla el desglose geográfico de ingresos ni la contribución de cada segmento, por lo que no permite evaluar la exposición regional con precisión.
-
-**Compañías relacionadas:** [[GM]] es una referencia del sector automotriz; la información disponible no permite comparar su posición o resultados con los de Honda.
+La compañía atiende tanto a consumidores particulares como a empresas y usuarios profesionales. Opera en industrias cíclicas y competitivas, expuestas a la demanda de vehículos, los precios de insumos, los tipos de cambio, la regulación y los cambios tecnológicos. Entre las compañías relacionadas por industria se encuentran [[TM]], [[GM]] y [[HOG]].
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-**Productos y clientes**
+**Fuentes de ingresos y drivers.** Honda obtiene ingresos de la venta de motocicletas, automóviles, productos de fuerza y otros productos, así como de servicios financieros. Los principales factores que pueden influir en sus resultados incluyen el volumen y la combinación de productos vendidos, los precios, los costes de insumos, las divisas, la demanda regional y los márgenes de fabricación. La información recibida no desglosa ingresos ni rentabilidad por segmento.
 
-- Motocicletas, vehículos todoterreno y side-by-side.
-- Automóviles, camionetas ligeras y minivehículos.
-- Productos de potencia y servicios financieros, según el resumen de negocio del paquete de investigación.
-- Clientes particulares, hogares, profesionales y empresas. [AOIF, paso 1]
+**Posición competitiva.** El análisis AOIF califica a Honda como líder en posicionamiento competitivo, con un moat estrecho. Identifica como posibles fuentes de ventaja la escala global, la marca, la experiencia de ingeniería, la red de fabricación y distribución y la base instalada que puede sostener la demanda de repuestos y servicios posventa. Estas ventajas coexisten con competencia intensa y presión sobre precios y márgenes; no se proporcionan datos comparativos para cuantificar la posición relativa.
 
-**Drivers de ingresos:** volumen vendido, mezcla de productos y precios; la información disponible no desglosa su impacto ni los ingresos por segmento. Los servicios financieros añaden una fuente de actividad distinta a la venta de vehículos, pero no se proporcionan datos para cuantificar su aporte.
-
-**Posición competitiva y moat — evaluación provisional:** AOIF caracteriza a Honda como líder competitivo y atribuye posibles ventajas a su escala global, marca, ingeniería, distribución y posventa, y amplitud de productos. También califica el moat como estrecho. Estas valoraciones son análisis del paquete, no hechos cuantificados con evidencia de cuota de mercado, retención de clientes, márgenes superiores o retornos sobre capital.
-
-La industria se describe como cíclica, intensiva en capital y competitiva, con exposición a cambios tecnológicos y regulatorios. La electrificación de los automóviles es un desafío competitivo señalado por AOIF. [[GM]] comparte exposición a la competencia y a la transición tecnológica en automóviles; no se dispone de datos comparativos para medir quién está mejor posicionado.
+**Dinámica de la industria.** La transición tecnológica, incluida la electrificación, exige inversiones y ejecución sostenidas. También influyen las regulaciones de emisiones y seguridad, la evolución de las preferencias de los consumidores y la competencia de fabricantes como [[TM]] y [[GM]]. [[HOG]] es una referencia relacionada en motocicletas, aunque la información disponible no permite comparar directamente sus segmentos o resultados con los de Honda.
 
 ## 3. Perfil Financiero
 
-Las cifras recibidas presentan diferencias de período y limitaciones de comparabilidad. No deben interpretarse como una serie financiera homogénea sin verificar sus definiciones y fuentes originales.
+Las cifras proceden de los análisis proporcionados y no están todas conciliadas por período, definición o fuente. Deben tratarse como datos reportados en esos análisis, no como una serie financiera verificada de manera independiente.
 
-| Métrica | Valor reportado | Período / fecha | Observaciones |
+| Métrica | Valor reportado | Período / fuente | Observaciones |
 |---|---:|---|---|
-| Crecimiento de ingresos | 7,8% | No especificado en AOIF | Base de comparación, moneda y período no aclarados. |
-| Margen operativo | -0,67% | No especificado en AOIF | AOIF lo describe junto con otros indicadores como deteriorando; se requiere confirmar el período y el cálculo. |
-| ROIC | -0,73% | No especificado en AOIF | No se identifican período, metodología ni inputs comparables. |
-| Margen bruto | 16,05% | TTM a 2026-09-30 | DDD señala 16,75% para FY 2026; TTM y ejercicio fiscal no son períodos directamente comparables. |
-| EBIT | Negativo | TTM a 2026-09-30 | DDD lo identifica como señal de rentabilidad débil reciente; no se proporciona el importe. |
-| Crecimiento de FCF | 197,27% | TTM a 2026-09-30 | Porcentaje reportado por la fuente; el período de comparación no está suficientemente claro. No equivale por sí solo a una mejora sostenible. |
-| FCF | Serie con valores positivos y negativos | Ejercicios distintos, sin detalle | Tendencia no establecida; no se proporcionan datos comparables de flujo operativo y capex. |
-| Current ratio | 1,32x | 2026-09-30 | No cruza el umbral de alerta de 0,5x utilizado en el análisis. Fuente: [Stock Analysis — HMC Statistics](https://stockanalysis.com/stocks/HMC/statistics/). |
-| EV/EBITDA | 14,92x | Período no especificado en AOIF | No se facilitan precio, deuda, EBITDA ni fecha de cálculo para verificar el múltiplo. |
-| FCF yield | 0 | Período no especificado en AOIF | Convención y datos de cálculo no especificados; no debe leerse como una medida validada. |
+| Crecimiento de ingresos | ~11% CAGR a 3 años | DDD; período no especificado | Afirmación del análisis de calidad del negocio. |
+| Crecimiento de ingresos | 7,8% | AOIF; período y unidades no especificados | No coincide necesariamente con la cifra de CAGR de DDD; requiere verificación. |
+| Margen operativo | -0,67% | AOIF; período no especificado | El análisis advierte que el período, las unidades y la fuente deben verificarse. |
+| ROIC | -0,75% | AOIF; período no especificado | El análisis advierte que el período, las unidades y la fuente deben verificarse. |
+| Crecimiento de FCF | 197,27% | TTM al 30-09-2026, según DDD; Stock Analysis | Reportado por la fuente; no se proporcionan el nivel de FCF ni la base de comparación. |
+| FCF / conversión de caja | No calculable | AOIF | Faltan datos de flujo de caja operativo, capex y FCF para calcular la conversión. |
+| EBIT | Negativo | DDD; período de referencia no aclarado | Señal de presión sobre la rentabilidad operativa. |
+| Cobertura de intereses | 0 | 30-09-2026, según DDD; Stock Analysis | Por debajo del umbral de 2,0 usado en el análisis. |
+| EV/EBITDA | 15,19 | AOIF; fecha y fuente no especificadas | Cifra reportada sin detalle de inputs ni metodología. |
 
-DDD no pudo calcular el CAGR de ingresos a tres años por falta de referencias explícitas a sus inputs. AOIF indica que no hay datos suficientes de flujo de caja operativo, capex y FCF para evaluar la conversión de beneficios en caja. Tampoco se aporta una serie comparable de acciones para calcular dilución interanual.
+**Lectura financiera.** DDD describe el crecimiento de ingresos como sólido, pero señala volatilidad en márgenes y generación de efectivo. La cobertura de intereses de cero y el EBIT negativo son riesgos financieros destacados en el material recibido. DDD no pudo calcular el CAGR de ingresos de tres años como ratio investigado porque no identificó referencias explícitas a los inputs de evidencia; por ello, el ~11% no debe considerarse verificado.
 
-**Estructura de capital:** la información disponible no incluye deuda, caja, vencimientos, coste de financiación ni evolución de acciones. Por tanto, no permite evaluar apalancamiento, solvencia de largo plazo ni dilución.
+**Estructura de capital y dilución.** El material menciona la posibilidad de que la deuda neta aumente en el escenario bajista, pero no aporta un nivel de deuda neta verificable. Tampoco hay datos de dilución interanual de acciones: no se puede evaluar el umbral del 10% señalado en DDD.
+
+**Fuentes financieras disponibles:** [Stock Analysis — estados financieros](https://stockanalysis.com/stocks/hmc/financials/) y [Stock Analysis — estadísticas](https://stockanalysis.com/stocks/HMC/statistics/), ambas consultadas según DDD el 2 de diciembre de 2026.
 
 ## 4. Management y Gobierno Corporativo
 
-AOIF califica la calidad de management como **regular**, el alineamiento de insiders como **débil** y la asignación de capital como **neutral**. El paquete no aporta los criterios, las series ni las fuentes que sustentan esas calificaciones, por lo que deben tratarse como evaluaciones preliminares, no como conclusiones verificadas.
+AOIF califica la calidad del management como regular, la asignación de capital como neutral y el alineamiento de insiders como débil. El material no incluye nombres de directivos, datos de remuneración, porcentajes de propiedad de insiders, composición del consejo ni información sobre independencia o comités.
 
-No se proporcionan datos sobre propiedad de insiders, compensación, composición e independencia del board, historial de decisiones de capital ni objetivos de retorno. No es posible formular una evaluación independiente del gobierno corporativo.
+En consecuencia, estas valoraciones son señales preliminares del análisis recibido y no permiten evaluar en detalle la calidad del liderazgo ni el gobierno corporativo. La propiedad de insiders y la composición del consejo quedan pendientes de investigación.
 
 ## 5. Tesis de Inversión
 
-**Caso alcista — hipótesis por verificar**
+**Caso alcista — hipótesis sujetas a confirmación:**
 
-- Honda combina varias líneas de negocio —motocicletas, automóviles, productos de potencia y servicios financieros—, lo que podría diversificar sus fuentes de ingresos. El paquete no cuantifica cuánto contribuye cada segmento ni cómo se comporta en distintos ciclos. [Resumen financiero incluido en DDD; AOIF, paso 1]
-- AOIF identifica escala global, marca, ingeniería y redes de distribución y posventa como posibles fuentes de ventaja, y clasifica a la compañía como líder con un moat estrecho. No se aportan datos de cuota, retornos sobre capital o desempeño frente a competidores que validen la magnitud o durabilidad de esa ventaja. [AOIF, paso 3]
-- Una mejora sostenida de EBIT, márgenes y FCF en períodos comparables podría respaldar una reevaluación favorable. DDD identifica la evolución de los próximos resultados como un catalizador, pero no confirma que ya exista una recuperación. [DDD, dominio de catalizadores]
+- La escala global, la marca, la ingeniería y la red de distribución podrían ayudar a sostener la posición competitiva y el negocio de posventa.
+- La recuperación de las ventas de automóviles en Estados Unidos aparece como catalizador potencial positivo en DDD.
+- Una mejora del margen bruto asociada a nuevos modelos de motocicletas podría apoyar la rentabilidad, según el análisis de catalizadores.
+- La hipótesis alcista de DDD para el horizonte al 2 de diciembre de 2027 supone un margen bruto del 18%, crecimiento de FCF superior al 200% y reducción de deuda neta mediante generación de efectivo. Bajo esos supuestos, el precio objetivo del escenario es **36,26 USD**. Es un escenario condicional, no una previsión confirmada.
+- DDD plantea que una mejora inesperada del EBIT y de la cobertura de intereses podría impulsar el precio hacia el extremo alto del rango de consenso informado.
 
-**Estado de la tesis:** la oportunidad está clasificada como investigación requerida; la evidencia disponible no valida una tesis de crecimiento multibagger ni un error de valoración. DDD asigna un score general de 48, sin que el paquete proporcione una metodología detallada que permita interpretarlo como recomendación autónoma.
+**Valoración de la oportunidad.** DDD clasifica la oportunidad como moderada por la evidencia mixta: crecimiento de ingresos considerado sólido, pero rentabilidad y cobertura de intereses débiles. AOIF estima que el margen de seguridad es insuficiente y que no es posible determinar con rigor un valor intrínseco con los datos disponibles.
 
 ## 6. Riesgos y Contra-Tesis
 
-**Caso bajista y riesgos identificados**
+**Caso bajista.** La tesis puede deteriorarse si persisten las pérdidas operativas, la cobertura de intereses continúa en cero, la generación de caja no mejora o aumenta la deuda neta. El escenario bajista de DDD mantiene presión sobre el precio por EBIT negativo y cobertura de intereses cero; supone que los ingresos crecen sin una mejora de margen, que el FCF sigue siendo bajo y que la deuda neta aumenta. Su precio objetivo es **34,00 USD** al 2 de diciembre de 2027.
 
-- **Rentabilidad reciente débil:** EBIT TTM negativo y margen bruto TTM de 16,05% a 2026-09-30, frente al 16,75% de FY 2026. La diferencia de períodos impide concluir por sí sola cuánto cambió la rentabilidad en términos comparables. [DDD, dominio de riesgos]
-- **Generación de caja incierta:** el FCF presenta valores positivos y negativos en distintos ejercicios, y no hay datos suficientes para establecer una tendencia o evaluar la conversión de beneficios en caja. [DDD, dominio de riesgos; AOIF, paso 2]
-- **Transición tecnológica:** riesgo de pérdida de competitividad si la oferta de vehículos electrificados no responde a la evolución del mercado. AOIF lo califica de impacto alto y probabilidad media; es una evaluación cualitativa del paquete. [AOIF, paso 5]
-- **Ciclicidad:** demanda de vehículos y productos de potencia sensible al entorno económico y a la confianza del consumidor. AOIF lo califica de impacto medio y probabilidad alta. [AOIF, paso 5]
-- **Moat no demostrado:** las ventajas atribuidas a escala, marca, ingeniería y distribución no están respaldadas en el paquete por métricas comparativas de rentabilidad, cuota o retención.
+**Riesgos principales identificados:**
 
-**Triggers de falsación de una tesis de recuperación**
+- **Rentabilidad y solvencia:** EBIT negativo y cobertura de intereses reportada en cero.
+- **Ciclo y competencia:** alta exposición a la ciclicidad de la demanda de automóviles y motocicletas y a la presión sobre precios y márgenes.
+- **Ejecución tecnológica:** necesidad de inversión sostenida en electrificación y desarrollo de productos; el impacto de esa transición sobre los márgenes no está cuantificado.
+- **Flujo de caja y deuda:** falta de datos suficientes para valorar la conversión de beneficios en caja, el FCF absoluto y la evolución de deuda neta.
+- **Dilución:** información interanual de acciones pendiente, por lo que no se puede evaluar su evolución.
 
-1. Que EBIT y márgenes sigan deteriorándose en períodos posteriores comparables. [DDD, falsadores]
-2. Que el FCF permanezca persistentemente negativo o no se recupere en períodos comparables. [DDD, falsadores]
-3. Que no se observe evidencia de mejora competitiva en la oferta electrificada; el paquete no define métricas o umbrales cuantitativos para esta prueba. [AOIF, paso 5]
+**Triggers de falsación y seguimiento:**
+
+- DDD señala como falsadores de la tesis una continuación sostenida del EBIT negativo y una cobertura de intereses en cero.
+- El escenario alcista quedaría cuestionado ante pérdidas operativas persistentes o un aumento de deuda neta sin mejora del flujo de caja.
+- El escenario bajista perdería fuerza si el EBIT mejora de forma sostenida y la cobertura de intereses supera 2,0.
 
 ## 7. Catalizadores y Timeline
 
-| Evento / catalizador | Fecha esperada | Impacto potencial | Estado de la evidencia |
+| Fecha esperada | Evento o condición | Impacto potencial | Estado de la evidencia |
 |---|---|---|---|
-| Próximos resultados financieros | Sin fecha proporcionada | Una mejora verificable de EBIT, márgenes y FCF frente a períodos comparables podría respaldar una reevaluación favorable; un deterioro adicional reforzaría la contra-tesis. | Catalizador señalado por DDD; no se aporta calendario de publicación. |
-| Actualización del consenso de analistas | Sin fecha proporcionada | Cambios en objetivos o estimaciones podrían aportar información nueva, aunque el consenso no prueba por sí solo el valor intrínseco. | DDD no incluye historial de revisiones ni sus razones. |
-| Horizonte de escenarios de DDD | 2027-11-20 | Escenarios anclados en los extremos observados del rango de objetivos de analistas. | Escenarios de referencia, no catalizadores operativos ni estimaciones independientes de valor. |
+| Sin fecha especificada | Recuperación de ventas de automóviles en Estados Unidos | Positivo si se traduce en mayores ventas y mejora de resultados | Catalizador identificado por DDD; no se aporta calendario ni datos de ventas. |
+| Sin fecha especificada | Mejora del margen bruto mediante nuevos modelos de motocicletas | Positivo si se materializa en márgenes y resultados | Catalizador identificado por DDD; no se especifican modelos ni fechas de lanzamiento. |
+| 2 de diciembre de 2027 | Horizonte de los escenarios alcista y bajista | Alcista: 36,26 USD; bajista: 34,00 USD | Escenarios condicionales de DDD, no objetivos garantizados. |
+| Sin fecha especificada | Mejora del EBIT y de la cobertura de intereses | Potencialmente positiva para la valoración | Hipótesis de cambio identificada por DDD; requiere confirmación en resultados. |
 
 ## 8. Marco de Valoración
 
-**Datos de mercado y consenso reportados por DDD**
+La información recibida no permite estimar con rigor el valor intrínseco: faltan un precio y fecha de referencia verificables para el análisis fundamental, beneficios normalizados, flujos de caja libres y supuestos de valoración detallados. AOIF califica el margen de seguridad como insuficiente. El EV/EBITDA de 15,19 se reporta sin período, fuente o inputs suficientes para interpretarlo como valoración comparable.
 
-| Referencia | Valor | Fecha |
+DDD ofrece un rango de consenso en USD de **34,00–36,26**, con media de **34,75**, junto con un precio actual indicado de **34,22 USD**. La fecha de referencia del precio actual no queda especificada en el material; el análisis está fechado el 2 de diciembre de 2026. DDD plantea como hipótesis que el precio subvalora ligeramente la media del consenso, pero también señala incertidumbre sobre la reversión de la pérdida operativa.
+
+| Escenario DDD | Precio objetivo | Supuestos principales |
 |---|---:|---|
-| Cotización observada | USD 33,96 | 2026-10-30 |
-| Precio objetivo medio de analistas | USD 34,75 | 2026-11-20 |
-| Extremo bajo del rango de objetivos | USD 34,00 | 2026-11-20 |
-| Extremo alto del rango de objetivos | USD 36,26 | 2026-11-20 |
+| Bajista | 34,00 USD | Ingresos a ritmo histórico sin mejora de margen, FCF bajo y aumento de deuda neta. |
+| Alcista | 36,26 USD | Margen bruto del 18%, crecimiento de FCF superior al 200% y reducción de deuda neta mediante generación de efectivo. |
 
-Los escenarios de DDD para el horizonte **2027-11-20** usan USD 34,00 como caso bajista y USD 36,26 como caso alcista, anclados en los extremos observados del consenso. No constituyen una valoración independiente ni incorporan en el paquete una modelización de beneficios, caja o múltiplos normalizados. La cotización y el consenso están fechados en días distintos.
-
-DDD concluye que no se valida un error de valoración con la evidencia disponible. AOIF también considera insuficiente el margen de seguridad y señala que no puede estimar el valor intrínseco por falta de precio de referencia, beneficios y flujo de caja normalizados y datos de deuda.
-
-**Metodología apropiada para una evaluación posterior:** normalizar beneficios y FCF a través del ciclo; valorar por segmentos si se obtienen datos comparables; y contrastar múltiplos con empresas pertinentes, incluida [[GM]] solo cuando se ajusten diferencias de negocio y mix. Un análisis de sensibilidad debería variar, como mínimo, volumen y mezcla, márgenes, inversión de capital, coste de capital y valor terminal. Con la información actual no es posible asignar supuestos defendibles ni calcular un valor intrínseco.
+La sensibilidad clave es operativa: la mejora sostenida del EBIT, del margen y de la cobertura de intereses podría respaldar el escenario alcista; si continúan las pérdidas o aumenta la deuda neta sin mejora de caja, ganaría peso el escenario bajista. Los objetivos deben leerse como escenarios proporcionados, no como estimaciones independientes de valor razonable.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cómo evolucionan ingresos, EBIT, márgenes y FCF por segmento en períodos comparables, con unidades, definiciones y fuentes verificables?
-2. ¿Qué explican el EBIT TTM negativo y la diferencia entre el margen bruto TTM y el de FY 2026?
-3. ¿Cuál es la serie comparable de flujo de caja operativo, capex y FCF, y cómo se reconcilian los valores positivos y negativos reportados?
-4. ¿Cuáles son los ROIC y márgenes por segmento, sus metodologías de cálculo y su evolución a lo largo del ciclo?
-5. ¿Qué evidencia de cuota de mercado, penetración, mercado direccionable, precios o retención sustenta la posición de liderazgo y el moat?
-6. ¿Cómo se compara la competitividad de la oferta electrificada de Honda con la de sus rivales y qué indicadores permitirían seguir su progreso?
-7. ¿Cuál es la exposición por geografía, moneda y segmento, y qué sensibilidad tiene la demanda a condiciones macroeconómicas?
-8. ¿Cuáles son la deuda neta, los vencimientos, la liquidez de largo plazo y el historial de emisión o recompra de acciones?
-9. ¿Qué métricas y evidencia respaldan las evaluaciones de management, alineamiento de insiders y asignación de capital? ¿Cuáles son la propiedad de insiders, la composición del board y los incentivos ejecutivos?
-10. ¿Cómo se calcula el múltiplo EV/EBITDA de 14,92x y qué convención sustenta el FCF yield reportado como 0?
-11. ¿Cuál es el período de comparación del crecimiento de ingresos de 7,8% y del crecimiento de FCF de 197,27%?
-12. ¿Qué revisiones históricas de analistas sustentan el consenso y cómo se relacionan con cambios en las estimaciones fundamentales?
-
-**Conclusión de investigación:** la información disponible permite identificar líneas de negocio, riesgos generales y algunas señales financieras, pero presenta vacíos de fuentes, períodos y métricas comparables. La tesis permanece **no concluyente** hasta resolver esas limitaciones.
+1. **Dilución:** ¿Cómo evoluciona el número de acciones y cuál es la variación interanual? DDD indica que falta información para evaluar el umbral del 10%.
+2. **Electrificación:** ¿Qué inversión requiere la estrategia eléctrica y cómo afecta a márgenes, capex y flujo de caja?
+3. **Rentabilidad:** ¿En qué período y bajo qué definición se reportan el EBIT negativo, el margen operativo de -0,67% y el ROIC de -0,75%?
+4. **Crecimiento de ingresos:** ¿Cómo se reconcilian el CAGR aproximado del 11% indicado en DDD y el crecimiento del 7,8% reportado por AOIF? DDD no pudo verificar el CAGR mediante el cálculo de ratios.
+5. **Flujo de caja:** ¿Cuáles son el FCF absoluto, el flujo de caja operativo y el capex? ¿Es sostenible el crecimiento TTM de FCF reportado en 197,27%?
+6. **Deuda y cobertura:** ¿Cuál es la deuda neta y cómo se calcula la cobertura de intereses reportada en cero? ¿Se observa una mejora posterior?
+7. **Segmentos y geografía:** ¿Qué proporción de ingresos y beneficios corresponde a motocicletas, automóviles, productos de fuerza y servicios financieros, y cómo varía por región?
+8. **Management y gobierno:** ¿Quiénes integran la dirección y el consejo? ¿Qué datos respaldan las valoraciones de alineamiento de insiders débil y calidad de management regular?
+9. **Valoración:** ¿Qué fecha, precio y supuestos sustentan el EV/EBITDA de 15,19 y los escenarios de precio? ¿Cómo se comparan con pares como [[TM]], [[GM]] y [[HOG]] usando datos homogéneos?
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[ABNB|Airbnb, Inc.]], [[ANF|Abercrombie & Fitch Co.]], [[AVY|Avery Dennison Corporation]], [[BKNG|Booking Holdings Inc.]], [[CCL|Carnival Corporation Ltd.]], [[DECK|Deckers Outdoor Corporation]], [[EBAY|eBay Inc.]], [[ETSY|Etsy, Inc.]], [[GM|General Motors Company]]
-- **Same Industry**: [[GM|General Motors Company]]
+- **Same Sector**: [[ABNB|Airbnb, Inc.]], [[AMZN|Amazon.com, Inc.]], [[ANF|Abercrombie & Fitch Co.]], [[AVY|Avery Dennison Corporation]], [[BKNG|Booking Holdings Inc.]], [[CCL|Carnival Corporation Ltd.]], [[DECK|Deckers Outdoor Corporation]], [[EBAY|eBay Inc.]], [[ETSY|Etsy, Inc.]], [[GM|General Motors Company]], [[HD|The Home Depot, Inc.]], [[HOG|Harley-Davidson, Inc.]], [[RACE|Ferrari N.V.]], [[ROST|Ross Stores, Inc.]], [[SBUX|Starbucks Corporation]], [[TJX|The TJX Companies, Inc.]], [[TM|Toyota Motor Corporation]], [[URBN|Urban Outfitters, Inc.]]
+- **Same Industry**: [[GM|General Motors Company]], [[RACE|Ferrari N.V.]], [[TM|Toyota Motor Corporation]]

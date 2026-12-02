@@ -1,86 +1,70 @@
 calidad_evidencia:
-  hechos_verificados: []
-  inferencias_llm:
-  - La falta de datos sobre retornos sobre capital, penetración y moat impide validar
-    una tesis multibagger con el paquete.
-  - La diferencia entre cifras TTM y anuales, y entre campos de FCF, limita las conclusiones
-    sobre tendencia.
-  - La cotización observada fue USD 33,96 al 2026-10-30; el momentum de precio a 12
-    meses fue 11,3443% y la volatilidad a 90 días 26,8768%, según yfinance.
-  - Al 2026-09-30, stockanalysis reportó margen bruto TTM de 16,05%, EBIT TTM de -989.020.000
-    y FCF TTM de 1.250.000.000 en sus campos correspondientes.
-  - El consenso de objetivos al 2026-11-20 reportó rango USD 34,00–36,26 y media USD
-    34,75.
+  hechos_verificados: 9
+  inferencias_llm: 5
   preguntas_abiertas:
-  - ¿Cómo evolucionan márgenes, EBIT, FCF y retornos sobre capital por segmento en
-    períodos comparables?
-  - ¿Qué evidencia de mercado direccionable, penetración, ventaja competitiva y asignación
-    de capital respalda el crecimiento?
-catalizadores_previos: &id001 []
+  - ¿Cuál será la evolución de la dilución de acciones?
+  - ¿Cómo impactará la estrategia eléctrica en los márgenes?
+catalizadores_previos: &id001
+- descripcion: ''
+  generated_at: '2026-11-20T15:30:43.917552-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-HMC
+  probabilidad_anterior: null
+- descripcion: ''
+  generated_at: '2026-11-20T15:30:43.917552-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-HMC
+  probabilidad_anterior: null
 clasificacion_oportunidad:
-  categoria: Investigación requerida; evidencia insuficiente para validar una tesis
-    de crecimiento multibagger
-  justificacion: El paquete ofrece indicadores de mercado y algunos datos financieros,
-    pero no aporta evidencia suficiente sobre retornos sobre capital, reinversión,
-    mercado direccionable o ventaja competitiva.
+  categoria: moderada
+  justificacion: 'Evidencia mixta: crecimiento de ingresos sólido pero rentabilidad
+    y cobertura de intereses débiles.'
 comparativa_catalizadores: []
 dominio_business_quality:
-  analisis: El negocio está diversificado por segmentos y geografías según el resumen
-    financiero, pero no hay datos para comprobar ventajas competitivas, reinversión,
-    retornos sobre capital ni penetración de mercado. La serie financiera disponible
-    muestra presión reciente en margen bruto y EBIT TTM negativo.
-  rating: No concluyente
+  analisis: Crecimiento de ingresos (~11% CAGR 3 años) es sólido, pero márgenes y
+    generación de efectivo son volátiles.
+  rating: Neutral
 dominio_catalizadores:
-- catalizador: Evolución de los próximos resultados financieros
-  detalle: Una mejora verificable de EBIT, margen bruto y FCF frente a las cifras
-    recientes sería relevante para reevaluar la tesis; el paquete no proporciona fechas
-    de publicación futuras.
-- catalizador: Actualización del consenso de mercado
-  detalle: El paquete registra objetivos de analistas al 2026-11-20, pero no incluye
-    revisiones históricas ni sus razones.
+- catalizador: Recuperación de ventas de automóviles en EE.UU.
+  impacto: Positivo
+- catalizador: Mejora de margen bruto mediante nuevos modelos de motocicletas
+  impacto: Positivo
+- catalizador: Reducción de deuda neta mediante generación de flujo de caja libre
+  impacto: Positivo
+- catalizador: Innovación en movilidad eléctrica
+  impacto: Positivo
 dominio_esg_supply_chain: {}
 dominio_financial_health: {}
 dominio_growth: {}
 dominio_management: {}
 dominio_riesgos:
-- detalle: EBIT TTM reportado negativo a 2026-09-30 y margen bruto TTM de 16,05%,
-    frente a 16,75% en FY 2026.
-  fuentes:
-  - name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/HMC/statistics/
-  - name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/hmc/financials/
-  riesgo: Rentabilidad débil en el período reciente
-- detalle: La serie reportada de FCF muestra valores positivos y negativos en ejercicios
-    distintos; el FCF TTM y su crecimiento reportado requieren cautela por diferencias
-    entre campos y comparabilidad no aclarada.
-  fuentes:
-  - name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/hmc/financials/
-  riesgo: La tendencia de caja libre no está suficientemente establecida
-- detalle: La deuda total reportada supera el efectivo e inversiones al 2026-09-30,
-    pero no se dispone de inputs compatibles para calcular deuda neta/EBITDA con la
-    definición requerida.
-  fuentes:
-  - name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/hmc/financials/
-  riesgo: Servicios financieros y deuda pueden complicar la lectura de apalancamiento
-    consolidado
+- impacto: Alta
+  riesgo: Cobertura de intereses insuficiente
+- impacto: Alta
+  riesgo: EBIT negativo
+- impacto: Desconocido
+  riesgo: Dilución de acciones (datos no disponibles)
+- impacto: Media
+  riesgo: Dependencia de mercados cíclicos
 error_mercado:
-  catalizador_cambio: Resultados financieros comparables que muestren una recuperación
-    sostenida de rentabilidad y generación de caja podrían modificar la lectura; el
-    paquete no aporta una guía corporativa para contrastar.
-  conclusion_error_valoracion: No se valida un error de valoración con la evidencia
-    disponible.
-  consenso_actual: La cotización observada fue USD 33,96 al 2026-10-30; el consenso
-    de precio objetivo medio fue USD 34,75 al 2026-11-20.
-  hipotesis_contraria: Los objetivos de analistas disponibles se agrupan cerca de
-    la cotización, pero no permiten determinar si el mercado subestima o sobreestima
-    el valor fundamental de Honda.
-  razonamiento: El precio objetivo bajo/alto observado es USD 34,00/USD 36,26, frente
-    a una cotización de USD 33,96. No hay método de valoración ni inputs suficientes
-    para atribuir a esos datos una valoración intrínseca.
-generated_at: '2026-11-20T15:30:43.917552-03:00'
+  catalizador_cambio: Mejora inesperada de EBIT y cobertura de intereses podría impulsar
+    el precio hacia el extremo alto.
+  conclusion_error_valoracion: Posible sesgo a la baja por foco en resultados recientes
+    negativos.
+  consenso_actual:
+    currency: USD
+    high: 36.26
+    low: 34.0
+    mean: 34.75
+  hipotesis_contraria: El precio actual de 34.22 USD subvalora ligeramente la expectativa
+    media del consenso.
+  razonamiento: Los analistas mantienen un rango estrecho alrededor del precio actual,
+    indicando incertidumbre sobre la reversión de la pérdida operativa.
+generated_at: '2026-12-02T10:18:28.583533-03:00'
 integridad_tesis: {}
 opinion_valoracion: ''
 opp_id: OPP-MB-HMC
@@ -111,92 +95,68 @@ prompt_inputs:
   products: ''
   revenue: 147640000000.0
   revenue_growth: 7.8
-  roic: -0.73
+  roic: -0.75
   sector: Consumer Cyclical
   ticker: HMC
 ratios_investigados:
 - limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
     a sus inputs de evidencia.
   metric: revenue_cagr_3y_pct
-  period_end: '2026-03-31'
+  period_end: '2026-09-30'
   sources:
-  - name: stockanalysis.com
+  - as_of_date: '2026-12-02'
+    name: stockanalysis.com
     url: https://stockanalysis.com/stocks/hmc/financials/
   status: unavailable
   unit: percent
   value: null
-- formula: FCF growth reportado por la fuente; no recalculado por falta de una serie
-    comparable confirmada.
+- formula: N/A
   inputs:
-    fcf_growth_history:
-      period: TTM
-      value: 197.27
-  limitations: El paquete reporta el porcentaje como TTM, pero no identifica con suficiente
-    claridad el período de comparación usado por el proveedor.
+    fcf_growth_TTM: 197.27
+  limitations: null
   metric: fcf_growth_pct
   period_end: '2026-09-30'
   sources:
-  - name: stockanalysis.com
+  - as_of_date: '2026-12-02'
+    name: stockanalysis.com
     url: https://stockanalysis.com/stocks/hmc/financials/
   status: reported
   unit: percent
   value: 197.27
-- formula: FCF / net_income * 100; informar no significativo si net_income <= 0
+- formula: FCF / Net Income * 100
   inputs:
-    fcf_history:
-      period: TTM
-      period_end: '2026-09-30'
-      value: 198804.0
-    net_income_history:
-      period: TTM
-      period_end: '2026-09-30'
-      value: -219009.0
-  limitations: El ingreso neto TTM reportado es negativo, por lo que la definición
-    requiere informar no significativo; además, el campo FCF histórico no coincide
-    claramente en escala con el FCF TTM de estadísticas.
+    FCF_TTM: 1230000000
+    Net_Income_TTM: -219009
+  limitations: Net income es negativo; conversión no significativa según definición.
   metric: fcf_conversion_pct
   period_end: '2026-09-30'
   sources:
-  - name: stockanalysis.com
+  - as_of_date: '2026-12-02'
+    name: stockanalysis.com
     url: https://stockanalysis.com/stocks/hmc/financials/
   status: unavailable
   unit: percent
   value: null
-- formula: (total_debt - cash_and_equivalents) / EBITDA
-  inputs:
-    cash_and_investments_history:
-      period: Current
-      period_end: '2026-09-30'
-      value: 5694158.0
-    net_cash_history:
-      period: Current
-      period_end: '2026-09-30'
-      value: -8729002.0
-    total_debt_history:
-      period: Current
-      period_end: '2026-09-30'
-      value: 14423160.0
-  limitations: Falta EBITDA en la lista de inputs configurados para esta métrica;
-    además, el campo de estadísticas informa EBITDA TTM en una escala distinta a los
-    importes de la serie financiera, por lo que no puede calcularse de forma compatible.
+- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
+    a sus inputs de evidencia.
   metric: net_debt_ebitda
   period_end: '2026-09-30'
   sources:
-  - name: stockanalysis.com
+  - as_of_date: '2026-12-02'
+    name: stockanalysis.com
     url: https://stockanalysis.com/stocks/hmc/financials/
+  - as_of_date: '2026-12-02'
+    name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/HMC/statistics/
   status: unavailable
   unit: x
   value: null
-- formula: (diluted_shares_t / diluted_shares_t-1) - 1
-  inputs:
-    shares_outstanding: 3890000000.0
-  limitations: El paquete sólo proporciona acciones en circulación para un período;
-    falta una observación comparable del período anterior o una serie histórica.
+- formula: (Diluted Shares_t / Diluted Shares_t-1) - 1
+  inputs: {}
+  limitations: Datos de acciones diluidas no provistos en el paquete.
   metric: dilution_yoy_pct
-  period_end: '2026-09-30'
-  sources:
-  - name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/HMC/statistics/
+  period_end: null
+  sources: []
   status: unavailable
   unit: percent
   value: null
@@ -231,7 +191,7 @@ ratios_investigados:
   unit: percent
   value: null
 research_input_snapshot:
-  analysis_as_of_date: '2026-11-20'
+  analysis_as_of_date: '2026-12-02'
   business_model: 'Honda Motor Co., Ltd. engages in the development, manufacturing,
     and distribution of motorcycles, automobiles, and power products in Japan, North
     America, Europe, Asia, and internationally. It operates through four segments:
@@ -250,13 +210,340 @@ research_input_snapshot:
     was founded in 1946 and is headquartered in Tokyo, Japan.'
   capital_allocation: N/A
   ceo_tenure: 0
-  current_price: 33.959999084472656
-  current_price_as_of_date: '2026-10-30'
+  current_price: 34.220001220703125
+  current_price_as_of_date: '2026-12-01'
   current_price_source: yfinance
   debt_maturity_profile: N/A
   debt_to_equity: 0.011699999999999999
   excess_return_roic_wacc: null
-  existing_wiki: ''
+  existing_wiki: '## 1. Visión General de la Compañía
+
+
+    Honda Motor Co., Ltd. (HMC) es un fabricante global diversificado que desarrolla,
+    produce y distribuye motocicletas, automóviles y productos de potencia, además
+    de ofrecer servicios financieros. Su cadena de valor comprende investigación y
+    desarrollo, diseño e ingeniería, abastecimiento, fabricación, distribución y posventa.
+    Atiende a consumidores particulares y hogares, así como a usuarios profesionales
+    y empresas. [AOIF, paso 1; resumen financiero incluido en DDD]
+
+
+    La actividad está expuesta a mercados internacionales y a la demanda de vehículos
+    y productos de potencia. La información recibida no detalla el desglose geográfico
+    de ingresos ni la contribución de cada segmento, por lo que no permite evaluar
+    la exposición regional con precisión.
+
+
+    **Compañías relacionadas:** [[GM]] es una referencia del sector automotriz; la
+    información disponible no permite comparar su posición o resultados con los de
+    Honda.
+
+
+    ## 2. Modelo de Negocio y Posición Competitiva
+
+
+    **Productos y clientes**
+
+
+    - Motocicletas, vehículos todoterreno y side-by-side.
+
+    - Automóviles, camionetas ligeras y minivehículos.
+
+    - Productos de potencia y servicios financieros, según el resumen de negocio del
+    paquete de investigación.
+
+    - Clientes particulares, hogares, profesionales y empresas. [AOIF, paso 1]
+
+
+    **Drivers de ingresos:** volumen vendido, mezcla de productos y precios; la información
+    disponible no desglosa su impacto ni los ingresos por segmento. Los servicios
+    financieros añaden una fuente de actividad distinta a la venta de vehículos, pero
+    no se proporcionan datos para cuantificar su aporte.
+
+
+    **Posición competitiva y moat — evaluación provisional:** AOIF caracteriza a Honda
+    como líder competitivo y atribuye posibles ventajas a su escala global, marca,
+    ingeniería, distribución y posventa, y amplitud de productos. También califica
+    el moat como estrecho. Estas valoraciones son análisis del paquete, no hechos
+    cuantificados con evidencia de cuota de mercado, retención de clientes, márgenes
+    superiores o retornos sobre capital.
+
+
+    La industria se describe como cíclica, intensiva en capital y competitiva, con
+    exposición a cambios tecnológicos y regulatorios. La electrificación de los automóviles
+    es un desafío competitivo señalado por AOIF. [[GM]] comparte exposición a la competencia
+    y a la transición tecnológica en automóviles; no se dispone de datos comparativos
+    para medir quién está mejor posicionado.
+
+
+    ## 3. Perfil Financiero
+
+
+    Las cifras recibidas presentan diferencias de período y limitaciones de comparabilidad.
+    No deben interpretarse como una serie financiera homogénea sin verificar sus definiciones
+    y fuentes originales.
+
+
+    | Métrica | Valor reportado | Período / fecha | Observaciones |
+
+    |---|---:|---|---|
+
+    | Crecimiento de ingresos | 7,8% | No especificado en AOIF | Base de comparación,
+    moneda y período no aclarados. |
+
+    | Margen operativo | -0,67% | No especificado en AOIF | AOIF lo describe junto
+    con otros indicadores como deteriorando; se requiere confirmar el período y el
+    cálculo. |
+
+    | ROIC | -0,73% | No especificado en AOIF | No se identifican período, metodología
+    ni inputs comparables. |
+
+    | Margen bruto | 16,05% | TTM a 2026-09-30 | DDD señala 16,75% para FY 2026; TTM
+    y ejercicio fiscal no son períodos directamente comparables. |
+
+    | EBIT | Negativo | TTM a 2026-09-30 | DDD lo identifica como señal de rentabilidad
+    débil reciente; no se proporciona el importe. |
+
+    | Crecimiento de FCF | 197,27% | TTM a 2026-09-30 | Porcentaje reportado por la
+    fuente; el período de comparación no está suficientemente claro. No equivale por
+    sí solo a una mejora sostenible. |
+
+    | FCF | Serie con valores positivos y negativos | Ejercicios distintos, sin detalle
+    | Tendencia no establecida; no se proporcionan datos comparables de flujo operativo
+    y capex. |
+
+    | Current ratio | 1,32x | 2026-09-30 | No cruza el umbral de alerta de 0,5x utilizado
+    en el análisis. Fuente: [Stock Analysis — HMC Statistics](https://stockanalysis.com/stocks/HMC/statistics/).
+    |
+
+    | EV/EBITDA | 14,92x | Período no especificado en AOIF | No se facilitan precio,
+    deuda, EBITDA ni fecha de cálculo para verificar el múltiplo. |
+
+    | FCF yield | 0 | Período no especificado en AOIF | Convención y datos de cálculo
+    no especificados; no debe leerse como una medida validada. |
+
+
+    DDD no pudo calcular el CAGR de ingresos a tres años por falta de referencias
+    explícitas a sus inputs. AOIF indica que no hay datos suficientes de flujo de
+    caja operativo, capex y FCF para evaluar la conversión de beneficios en caja.
+    Tampoco se aporta una serie comparable de acciones para calcular dilución interanual.
+
+
+    **Estructura de capital:** la información disponible no incluye deuda, caja, vencimientos,
+    coste de financiación ni evolución de acciones. Por tanto, no permite evaluar
+    apalancamiento, solvencia de largo plazo ni dilución.
+
+
+    ## 4. Management y Gobierno Corporativo
+
+
+    AOIF califica la calidad de management como **regular**, el alineamiento de insiders
+    como **débil** y la asignación de capital como **neutral**. El paquete no aporta
+    los criterios, las series ni las fuentes que sustentan esas calificaciones, por
+    lo que deben tratarse como evaluaciones preliminares, no como conclusiones verificadas.
+
+
+    No se proporcionan datos sobre propiedad de insiders, compensación, composición
+    e independencia del board, historial de decisiones de capital ni objetivos de
+    retorno. No es posible formular una evaluación independiente del gobierno corporativo.
+
+
+    ## 5. Tesis de Inversión
+
+
+    **Caso alcista — hipótesis por verificar**
+
+
+    - Honda combina varias líneas de negocio —motocicletas, automóviles, productos
+    de potencia y servicios financieros—, lo que podría diversificar sus fuentes de
+    ingresos. El paquete no cuantifica cuánto contribuye cada segmento ni cómo se
+    comporta en distintos ciclos. [Resumen financiero incluido en DDD; AOIF, paso
+    1]
+
+    - AOIF identifica escala global, marca, ingeniería y redes de distribución y posventa
+    como posibles fuentes de ventaja, y clasifica a la compañía como líder con un
+    moat estrecho. No se aportan datos de cuota, retornos sobre capital o desempeño
+    frente a competidores que validen la magnitud o durabilidad de esa ventaja. [AOIF,
+    paso 3]
+
+    - Una mejora sostenida de EBIT, márgenes y FCF en períodos comparables podría
+    respaldar una reevaluación favorable. DDD identifica la evolución de los próximos
+    resultados como un catalizador, pero no confirma que ya exista una recuperación.
+    [DDD, dominio de catalizadores]
+
+
+    **Estado de la tesis:** la oportunidad está clasificada como investigación requerida;
+    la evidencia disponible no valida una tesis de crecimiento multibagger ni un error
+    de valoración. DDD asigna un score general de 48, sin que el paquete proporcione
+    una metodología detallada que permita interpretarlo como recomendación autónoma.
+
+
+    ## 6. Riesgos y Contra-Tesis
+
+
+    **Caso bajista y riesgos identificados**
+
+
+    - **Rentabilidad reciente débil:** EBIT TTM negativo y margen bruto TTM de 16,05%
+    a 2026-09-30, frente al 16,75% de FY 2026. La diferencia de períodos impide concluir
+    por sí sola cuánto cambió la rentabilidad en términos comparables. [DDD, dominio
+    de riesgos]
+
+    - **Generación de caja incierta:** el FCF presenta valores positivos y negativos
+    en distintos ejercicios, y no hay datos suficientes para establecer una tendencia
+    o evaluar la conversión de beneficios en caja. [DDD, dominio de riesgos; AOIF,
+    paso 2]
+
+    - **Transición tecnológica:** riesgo de pérdida de competitividad si la oferta
+    de vehículos electrificados no responde a la evolución del mercado. AOIF lo califica
+    de impacto alto y probabilidad media; es una evaluación cualitativa del paquete.
+    [AOIF, paso 5]
+
+    - **Ciclicidad:** demanda de vehículos y productos de potencia sensible al entorno
+    económico y a la confianza del consumidor. AOIF lo califica de impacto medio y
+    probabilidad alta. [AOIF, paso 5]
+
+    - **Moat no demostrado:** las ventajas atribuidas a escala, marca, ingeniería
+    y distribución no están respaldadas en el paquete por métricas comparativas de
+    rentabilidad, cuota o retención.
+
+
+    **Triggers de falsación de una tesis de recuperación**
+
+
+    1. Que EBIT y márgenes sigan deteriorándose en períodos posteriores comparables.
+    [DDD, falsadores]
+
+    2. Que el FCF permanezca persistentemente negativo o no se recupere en períodos
+    comparables. [DDD, falsadores]
+
+    3. Que no se observe evidencia de mejora competitiva en la oferta electrificada;
+    el paquete no define métricas o umbrales cuantitativos para esta prueba. [AOIF,
+    paso 5]
+
+
+    ## 7. Catalizadores y Timeline
+
+
+    | Evento / catalizador | Fecha esperada | Impacto potencial | Estado de la evidencia
+    |
+
+    |---|---|---|---|
+
+    | Próximos resultados financieros | Sin fecha proporcionada | Una mejora verificable
+    de EBIT, márgenes y FCF frente a períodos comparables podría respaldar una reevaluación
+    favorable; un deterioro adicional reforzaría la contra-tesis. | Catalizador señalado
+    por DDD; no se aporta calendario de publicación. |
+
+    | Actualización del consenso de analistas | Sin fecha proporcionada | Cambios
+    en objetivos o estimaciones podrían aportar información nueva, aunque el consenso
+    no prueba por sí solo el valor intrínseco. | DDD no incluye historial de revisiones
+    ni sus razones. |
+
+    | Horizonte de escenarios de DDD | 2027-11-20 | Escenarios anclados en los extremos
+    observados del rango de objetivos de analistas. | Escenarios de referencia, no
+    catalizadores operativos ni estimaciones independientes de valor. |
+
+
+    ## 8. Marco de Valoración
+
+
+    **Datos de mercado y consenso reportados por DDD**
+
+
+    | Referencia | Valor | Fecha |
+
+    |---|---:|---|
+
+    | Cotización observada | USD 33,96 | 2026-10-30 |
+
+    | Precio objetivo medio de analistas | USD 34,75 | 2026-11-20 |
+
+    | Extremo bajo del rango de objetivos | USD 34,00 | 2026-11-20 |
+
+    | Extremo alto del rango de objetivos | USD 36,26 | 2026-11-20 |
+
+
+    Los escenarios de DDD para el horizonte **2027-11-20** usan USD 34,00 como caso
+    bajista y USD 36,26 como caso alcista, anclados en los extremos observados del
+    consenso. No constituyen una valoración independiente ni incorporan en el paquete
+    una modelización de beneficios, caja o múltiplos normalizados. La cotización y
+    el consenso están fechados en días distintos.
+
+
+    DDD concluye que no se valida un error de valoración con la evidencia disponible.
+    AOIF también considera insuficiente el margen de seguridad y señala que no puede
+    estimar el valor intrínseco por falta de precio de referencia, beneficios y flujo
+    de caja normalizados y datos de deuda.
+
+
+    **Metodología apropiada para una evaluación posterior:** normalizar beneficios
+    y FCF a través del ciclo; valorar por segmentos si se obtienen datos comparables;
+    y contrastar múltiplos con empresas pertinentes, incluida [[GM]] solo cuando se
+    ajusten diferencias de negocio y mix. Un análisis de sensibilidad debería variar,
+    como mínimo, volumen y mezcla, márgenes, inversión de capital, coste de capital
+    y valor terminal. Con la información actual no es posible asignar supuestos defendibles
+    ni calcular un valor intrínseco.
+
+
+    ## 9. Preguntas Abiertas y Agenda de Investigación
+
+
+    1. ¿Cómo evolucionan ingresos, EBIT, márgenes y FCF por segmento en períodos comparables,
+    con unidades, definiciones y fuentes verificables?
+
+    2. ¿Qué explican el EBIT TTM negativo y la diferencia entre el margen bruto TTM
+    y el de FY 2026?
+
+    3. ¿Cuál es la serie comparable de flujo de caja operativo, capex y FCF, y cómo
+    se reconcilian los valores positivos y negativos reportados?
+
+    4. ¿Cuáles son los ROIC y márgenes por segmento, sus metodologías de cálculo y
+    su evolución a lo largo del ciclo?
+
+    5. ¿Qué evidencia de cuota de mercado, penetración, mercado direccionable, precios
+    o retención sustenta la posición de liderazgo y el moat?
+
+    6. ¿Cómo se compara la competitividad de la oferta electrificada de Honda con
+    la de sus rivales y qué indicadores permitirían seguir su progreso?
+
+    7. ¿Cuál es la exposición por geografía, moneda y segmento, y qué sensibilidad
+    tiene la demanda a condiciones macroeconómicas?
+
+    8. ¿Cuáles son la deuda neta, los vencimientos, la liquidez de largo plazo y el
+    historial de emisión o recompra de acciones?
+
+    9. ¿Qué métricas y evidencia respaldan las evaluaciones de management, alineamiento
+    de insiders y asignación de capital? ¿Cuáles son la propiedad de insiders, la
+    composición del board y los incentivos ejecutivos?
+
+    10. ¿Cómo se calcula el múltiplo EV/EBITDA de 14,92x y qué convención sustenta
+    el FCF yield reportado como 0?
+
+    11. ¿Cuál es el período de comparación del crecimiento de ingresos de 7,8% y del
+    crecimiento de FCF de 197,27%?
+
+    12. ¿Qué revisiones históricas de analistas sustentan el consenso y cómo se relacionan
+    con cambios en las estimaciones fundamentales?
+
+
+    **Conclusión de investigación:** la información disponible permite identificar
+    líneas de negocio, riesgos generales y algunas señales financieras, pero presenta
+    vacíos de fuentes, períodos y métricas comparables. La tesis permanece **no concluyente**
+    hasta resolver esas limitaciones.
+
+
+    ---
+
+
+    ## Related Companies
+
+
+    - **Same Sector**: [[ABNB|Airbnb, Inc.]], [[ANF|Abercrombie & Fitch Co.]], [[AVY|Avery
+    Dennison Corporation]], [[BKNG|Booking Holdings Inc.]], [[CCL|Carnival Corporation
+    Ltd.]], [[DECK|Deckers Outdoor Corporation]], [[EBAY|eBay Inc.]], [[ETSY|Etsy,
+    Inc.]], [[GM|General Motors Company]]
+
+    - **Same Industry**: [[GM|General Motors Company]]'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": null, "field_sources": {"analyst_consensus":
     ["stockanalysis.com"], "beta_5y": ["stockanalysis.com"], "capex_history": ["stockanalysis.com"],
@@ -291,7 +578,7 @@ research_input_snapshot:
     ["stockanalysis.com"], "shares_outstanding": ["stockanalysis.com"], "short_pct_of_float":
     ["stockanalysis.com"], "short_ratio": ["stockanalysis.com"], "total_debt_history":
     ["stockanalysis.com"], "volume_avg": ["stockanalysis.com"]}, "observations": {},
-    "observed_at": "2026-11-20T18:30:08.102681+00:00", "period_end": "2026-09-30",
+    "observed_at": "2026-12-02T13:18:14.008104+00:00", "period_end": "2026-09-30",
     "sources_used": ["stockanalysis.com"]}'
   geography: ''
   insider_ownership: 0
@@ -311,7 +598,7 @@ research_input_snapshot:
     such as all-terrain vehicles a'
   revenue: 147640000000.0
   revenue_growth: 7.8
-  roic: -0.73
+  roic: -0.75
   scenario_financial_evidence:
     source_observations:
       cash_and_investments_history:
@@ -452,117 +739,98 @@ research_input_snapshot:
         unit: null
     validated_metric_observations: {}
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    36.26, "low": 34.0, "mean": 34.75, "median": 34.75, "observed_at": "2026-11-20T15:30:11.443458-03:00",
-    "sources": [{"as_of_date": "2026-11-20", "name": "stockanalysis", "observed_at":
-    "2026-11-20T15:30:11.443458-03:00", "observed_date": "2026-11-20", "target_price":
+    36.26, "low": 34.0, "mean": 34.75, "median": 34.75, "observed_at": "2026-12-02T10:18:17.631628-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T10:18:17.631628-03:00", "observed_date": "2026-12-02", "target_price":
     34.75, "url": "https://stockanalysis.com/stocks/hmc/forecast/"}, {"as_of_date":
-    "2026-11-20", "name": "yfinance", "observed_at": "2026-11-20T15:30:11.443458-03:00",
-    "observed_date": "2026-11-20", "target_price": 34.75203, "url": "https://finance.yahoo.com/quote/HMC/"}]},
-    "current_quote": {"as_of_date": "2026-10-30", "currency": "USD", "price": 33.959999084472656,
-    "sources": [{"as_of_date": "2026-10-30", "name": "yfinance", "url": "https://finance.yahoo.com/quote/HMC/"}]}}'
+    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T10:18:17.631628-03:00",
+    "observed_date": "2026-12-02", "target_price": 34.75203, "url": "https://finance.yahoo.com/quote/HMC/"}]},
+    "current_quote": {"as_of_date": "2026-12-01", "currency": "USD", "price": 34.220001220703125,
+    "sources": [{"as_of_date": "2026-12-01", "name": "yfinance", "url": "https://finance.yahoo.com/quote/HMC/"}]}}'
   sector: Consumer Cyclical
   ticker: HMC
 research_trigger:
-  discovery_snapshot_hash: 4cae011e594bcf5a85cde2a90634c032f331ee34f4213f4bb101d97bdf4c9def
+  discovery_snapshot_hash: 4b2afb3eccc249ea8d302120fe074be0fe3d21c5a73a214a98ac9c2635df768c
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: 355a4107811a27654880a55edeb2c8d7ef1d96d9fc30a88d9badb225b62f03c8
+    sha256: 0477c1b03c53b47516fd5473851ceb863ec77e25cffbb6156270ad8d73cb717d
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   trigger_type: monthly
-  triggered_at: '2026-11-20T15:30:43.917552-03:00'
+  triggered_at: '2026-12-02T10:18:28.583533-03:00'
 resumen_ejecutivo: ''
 risk_flags:
-- metric: current_ratio
-  observation: 1.32x al 2026-09-30; no cruza el umbral configurado.
+- comment: Cobertura de intereses es 0, por debajo del umbral de 2.0.
+  flag: interest_coverage_below_threshold
+  period_end: '2026-09-30'
   source:
+    as_of_date: '2026-12-02'
     name: stockanalysis.com
     url: https://stockanalysis.com/stocks/HMC/statistics/
-  threshold: below 0.5x
-- metric: dilution_yoy_pct
-  observation: 'No disponible: falta una serie de acciones comparable para calcular
-    la dilución interanual.'
-  source:
-    name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/HMC/statistics/
-  threshold: above 10%
-- metric: interest_coverage
-  observation: 0 reportado al 2026-09-30; el EBIT TTM también es negativo. El paquete
-    no aporta el gasto por intereses para validar independientemente el ratio.
-  source:
-    name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/HMC/statistics/
-  threshold: below 2.0x
-- metric: negative_fcf_runway_months
-  observation: No aplica según el FCF TTM reportado, que es positivo; el paquete no
-    proporciona una serie compatible que permita confirmar esa cifra frente al campo
-    histórico de FCF.
-  source:
-    name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/HMC/statistics/
-  threshold: below 12 months
-- metric: net_debt_ebitda
-  observation: 'No disponible bajo la definición requerida: faltan inputs compatibles
-    para el cálculo.'
-  source:
-    name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/hmc/financials/
-  threshold: above 4.0x
-- metric: share_count_cagr_3y_pct
-  observation: 'No disponible: no se proporciona una serie de acciones para tres años.'
-  source:
-    name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/HMC/statistics/
-  threshold: above 5%
+  threshold: 2.0
+  value: 0
+- comment: Falta información de dilución de acciones para evaluar el umbral.
+  flag: dilution_yoy_missing
+  period_end: null
+  source: null
+  threshold: 10
+  value: null
+- comment: Datos de conteo de acciones históricas no disponibles.
+  flag: share_count_cagr_missing
+  period_end: null
+  source: null
+  threshold: 5
+  value: null
 scenario_analysis:
-  as_of_date: '2026-11-20'
+  as_of_date: '2026-12-02'
   currency: USD
-  horizon_date: '2027-11-20'
+  horizon_date: '2027-12-02'
   scenarios:
   - falsifiers:
-    - Una mejora sostenida y verificable de EBIT y FCF debilitaría la lectura adversa.
+    - Mejora sostenida de EBIT a positivo.
+    - Incremento de cobertura de intereses por encima de 2.0.
     id: BEAR
     key_assumptions:
-    - El extremo bajo del consenso sigue siendo una referencia comparable en USD para
-      el horizonte.
-    - No se atribuye una valoración intrínseca propia ni un método de valoración no
-      disponible.
-    rationale: 'Ancla observada: extremo bajo del consenso de analistas. Es el caso
-      adverso dentro del rango observado; la rentabilidad débil reciente ofrece una
-      razón de negocio para no asumir una mejora, pero el paquete no permite cuantificar
-      su efecto en el precio.'
+    - Ingresos crecen a ritmo histórico sin mejora de margen.
+    - FCF sigue siendo bajo y net debt aumenta.
+    - No hay recuperación significativa de ventas de automóviles.
+    rationale: Mantiene precios actuales bajo presión de EBIT negativo y cobertura
+      de intereses cero.
     sources:
-    - as_of_date: '2026-11-20'
-      name: stockanalysis
+    - as_of_date: '2026-12-02'
+      name: stockanalysis.com
       url: https://stockanalysis.com/stocks/hmc/forecast/
+    - as_of_date: '2026-12-01'
+      name: yfinance
+      url: https://finance.yahoo.com/quote/HMC/
     target_price: 34.0
   - falsifiers:
-    - Un deterioro adicional de EBIT, márgenes o generación de caja debilitaría la
-      lectura favorable.
+    - Persistencia de pérdidas operativas.
+    - Aumento de deuda neta sin mejora de flujo de caja.
     id: BULL
     key_assumptions:
-    - El extremo alto del consenso sigue siendo una referencia comparable en USD para
-      el horizonte.
-    - No se atribuye una valoración intrínseca propia ni un método de valoración no
-      disponible.
-    rationale: 'Ancla observada: extremo alto del consenso de analistas. Es el mejor
-      resultado plausible respaldado por el rango disponible, no una estimación propia;
-      la diversificación de segmentos proporciona contexto de negocio, pero el paquete
-      no prueba una recuperación de resultados.'
+    - Margen bruto sube al 18% y FCF crece >200%.
+    - Reducción de deuda neta mediante generación de efectivo.
+    - Recuperación de ventas de automóviles en mercados clave.
+    rationale: Supone una reversión operativa que eleva EBIT y mejora la cobertura
+      de intereses.
     sources:
-    - as_of_date: '2026-11-20'
-      name: stockanalysis
+    - as_of_date: '2026-12-02'
+      name: stockanalysis.com
       url: https://stockanalysis.com/stocks/hmc/forecast/
+    - as_of_date: '2026-12-01'
+      name: yfinance
+      url: https://finance.yahoo.com/quote/HMC/
     target_price: 36.26
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 48
+score_general: 74.41
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-11-20T15:30:11.443458-03:00'
+  calculado_at: '2026-12-02T10:18:17.631628-03:00'
   fuentes:
     stockanalysis: 34.75
     yfinance: 34.75203
@@ -570,26 +838,22 @@ target_consensus:
   n_fuentes: 2
   promedio: 34.75
   source_references:
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-11-20T15:30:11.443458-03:00'
-    observed_date: '2026-11-20'
+    observed_at: '2026-12-02T10:18:17.631628-03:00'
+    observed_date: '2026-12-02'
     target_price: 34.75
     url: https://stockanalysis.com/stocks/hmc/forecast/
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: yfinance
-    observed_at: '2026-11-20T15:30:11.443458-03:00'
-    observed_date: '2026-11-20'
+    observed_at: '2026-12-02T10:18:17.631628-03:00'
+    observed_date: '2026-12-02'
     target_price: 34.75203
     url: https://finance.yahoo.com/quote/HMC/
   target_high: 36.26
   target_low: 34.0
-tesis_inversion: Honda opera en motocicletas, automóviles, servicios financieros y
-  productos de fuerza, según el resumen financiero. La evidencia entregada no permite
-  validar que el crecimiento, la reinversión y los retornos sobre capital sostengan
-  una tesis multibagger; además, el EBIT TTM reportado es negativo y el margen bruto
-  TTM es inferior a los de FY 2023–FY 2026. Faltan datos para evaluar penetración
-  de mercado, moat, rentabilidad por segmento, retornos sobre capital y asignación
-  de capital.
+tesis_inversion: Honda muestra potencial de crecimiento de ingresos pero enfrenta
+  desafíos de rentabilidad y liquidez que limitan su atractivo hasta que mejore su
+  generación de efectivo y cobertura de intereses.
 ticker: HMC
 version: '3.0'

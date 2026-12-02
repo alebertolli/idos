@@ -1,45 +1,91 @@
 calidad_evidencia:
-  hechos_verificados: 12
-  inferencias_llm: 5
+  hechos_verificados: []
+  inferencias_llm:
+  - La diferencia entre FCF TTM y FY 2025 aumenta la incertidumbre sobre la generación
+    reciente de caja, pero no revela la causa.
+  - Precio de USD 234.98 al 2026-12-01 y rango de objetivos de analistas de USD 186–290
+    observado el 2026-12-02.
+  - Ingresos TTM de 37,743 millones, FCF TTM de 967 millones y margen bruto TTM de
+    37.21%, con período terminado el 2026-09-30.
   preguntas_abiertas:
-  - ¿Cuál es la tasa de crecimiento de acciones diluidas?
-  - ¿Cómo evolucionará la cobertura de intereses en los próximos años?
-catalizadores_previos: &id001 []
+  - ¿Qué explica la variación del FCF y cuánto corresponde a factores temporales?
+  - ¿Cuáles son los retornos sobre capital, necesidades de reinversión, mercados direccionables,
+    penetración y ventajas competitivas por segmento?
+  - ¿Cuál es la trayectoria verificable de dilución y la definición homogénea de deuda
+    neta?
+catalizadores_previos: &id001
+- descripcion: ''
+  generated_at: '2026-12-01T18:16:36.443743-03:00'
+  horizonte: ''
+  impacto: Podría elevar ingresos y márgenes operativos.
+  nivel_confianza: ''
+  opp_id: OPP-MULTIBAGGERS-HON-0001
+  probabilidad_anterior: null
+- descripcion: ''
+  generated_at: '2026-12-01T18:16:36.443743-03:00'
+  horizonte: ''
+  impacto: Incrementaría el net debt/EBITDA y la flexibilidad financiera.
+  nivel_confianza: ''
+  opp_id: OPP-MULTIBAGGERS-HON-0001
+  probabilidad_anterior: null
 clasificacion_oportunidad:
-  categoria: multibagger
-  justificacion: El crecimiento de ingresos (CAGR 3 años ~4.6%) y márgenes estables
-    respaldan potencial de apreciación significativa.
+  categoria: Investigación requerida; calidad del negocio y expectativas aún no validadas
+  justificacion: El paquete registra una puntuación de descubrimiento de 72.82, pero
+    no aporta evidencia suficiente para confirmar una tesis de crecimiento multibagger
+    ni valorar el negocio intrínsecamente.
 comparativa_catalizadores: []
 dominio_business_quality:
-  analisis: Modelo de negocio diversificado, márgenes brutos estables (~37%) y generación
-    de flujo de caja libre positivo.
-  rating: A
+  analisis: La empresa opera en tres áreas industriales descritas en el resumen financiero.
+    El margen bruto reportado fue 37.21% TTM al 2026-09-30 y los ingresos TTM fueron
+    37,743 millones; la evidencia no permite evaluar retornos sobre capital, ventajas
+    competitivas, reinversión ni durabilidad.
+  rating: Incompleto
 dominio_catalizadores:
-- catalizador: Expansión en soluciones de automatización industrial
-  impacto: Podría elevar ingresos y márgenes operativos.
-- catalizador: Mejora de la eficiencia de capital y reducción de deuda neta
-  impacto: Incrementaría el net debt/EBITDA y la flexibilidad financiera.
+- catalizador: La comparación de FCF de períodos posteriores con el TTM al 2026-09-30
+    podría aclarar si la caída observada persiste o revierte.
+  hito: Publicación de un nuevo período financiero comparable.
+- catalizador: La evolución de ingresos y margen bruto puede ayudar a evaluar continuidad
+    del crecimiento y estabilidad económica.
+  hito: Nuevos datos financieros comparables a los períodos históricos reportados.
+- catalizador: El resumen identifica los segmentos de automatización industrial, automatización
+    de edificios y soluciones energéticas y de sostenibilidad, pero no aporta hitos
+    operativos cuantificados.
+  hito: Evidencia futura sobre crecimiento, penetración o retornos por segmento.
 dominio_esg_supply_chain: {}
 dominio_financial_health: {}
 dominio_growth: {}
 dominio_management: {}
 dominio_riesgos:
-- impacto: El ratio de cobertura de intereses es 0, indicando vulnerabilidad a aumentos
-    de costos financieros.
-  riesgo: Cobertura de intereses insuficiente
-- impacto: Falta de datos de dilución impide evaluar riesgo de emisión de acciones.
-  riesgo: Dilución potencial
+- fuente: 'StockAnalysis, estados financieros: https://stockanalysis.com/stocks/hon/financials/'
+  riesgo: 'Contracción observada del FCF: 967 millones en TTM al 2026-09-30 frente
+    a 5,422 millones en FY 2025.'
+- fuente: 'StockAnalysis, estadísticas: https://stockanalysis.com/stocks/HON/statistics/'
+  riesgo: El current ratio reportado es 0.96x al 2026-09-30; está por encima del umbral
+    configurado de 0.5x, pero no elimina el riesgo de liquidez.
+- fuente: 'StockAnalysis, estados financieros: https://stockanalysis.com/stocks/hon/financials/'
+  riesgo: Las observaciones de deuda neta y efectivo/inversiones difieren marcadamente
+    entre períodos; no se puede concluir la evolución sin conciliar definiciones y
+    cifras.
+- fuente: Resumen financiero y paquete de evidencia financiera proporcionados; sin
+    fuente adicional verificable.
+  riesgo: El paquete no documenta el mercado direccionable, penetración, retornos
+    sobre capital, posición competitiva ni causas de la variación del FCF.
 error_mercado:
-  catalizador_cambio: Mejoras operativas que impulsen márgenes y crecimiento de flujo
-    de caja libre.
-  conclusion_error_valoracion: Posible subvaloración de aproximadamente 8% respecto
-    al promedio de analistas.
-  consenso_actual: 253.87
-  hipotesis_contraria: El precio actual (234.98) refleja una valoración conservadora
-    frente al consenso alcista.
-  razonamiento: El precio está por debajo del objetivo medio y la empresa muestra
-    fundamentos sólidos.
-generated_at: '2026-12-01T18:16:36.443743-03:00'
+  catalizador_cambio: Una recuperación o deterioro verificable del FCF en períodos
+    posteriores permitiría reevaluar la divergencia entre el FCF TTM y el FY 2025.
+  conclusion_error_valoracion: 'No se demuestra un error de valoración: el paquete
+    aporta cotización y rango de analistas, pero no un método de valoración intrínseca
+    ni expectativas empresariales explícitas comparables.'
+  consenso_actual: 'El consenso de precio objetivo es USD 253.87, con rango observado
+    de USD 186–290, frente a una cotización de USD 234.98 al 2026-12-01. Fuentes:
+    StockAnalysis y Yahoo Finance, observadas el 2026-12-02.'
+  hipotesis_contraria: El TTM finalizado el 2026-09-30 reporta FCF de 967 millones,
+    frente a 5,422 millones en FY 2025; esta caída observada podría cuestionar la
+    sostenibilidad de la generación reciente de caja, aunque no identifica su causa.
+  razonamiento: La cotización avanzó 17.7865% en los 12 meses terminados el 2026-12-01,
+    mientras el FCF TTM informado es muy inferior al FY 2025; la evidencia no permite
+    atribuir el movimiento a expectativas concretas ni establecer causalidad.
+generated_at: '2026-12-02T10:22:12.500496-03:00'
 integridad_tesis: {}
 opinion_valoracion: ''
 opp_id: OPP-MULTIBAGGERS-HON-0001
@@ -69,7 +115,7 @@ prompt_inputs:
   insider_ownership: 0
   name: Honeywell International Inc.
   operating_margin: 20.26
-  pe_ratio: 10.57
+  pe_ratio: 10.58
   products: ''
   revenue: 37740000000.0
   revenue_growth: 79.64
@@ -77,69 +123,74 @@ prompt_inputs:
   sector: Industrials
   ticker: HON
 ratios_investigados:
-- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
-    a sus inputs de evidencia.
+- formula: (revenue_t / revenue_t-3)^(1/3) - 1
+  inputs:
+    revenue_history: Hay ingresos FY 2023 y TTM terminado el 2026-09-30, pero no son
+      períodos de igual duración ni fechas de cierre anual comparables para este cálculo.
+  limitations: Falta una observación comparable con fecha de cierre que corresponda
+    exactamente a t-3 respecto del período actual; no se anualiza ni se mezclan períodos.
   metric: revenue_cagr_3y_pct
-  period_end: '2026-09-30'
+  period_end: null
   sources:
-  - as_of_date: '2026-12-01'
-    name: stockanalysis
+  - name: StockAnalysis, estados financieros
     url: https://stockanalysis.com/stocks/hon/financials/
-  - as_of_date: '2026-12-01'
-    name: stockanalysis
-    url: https://stockanalysis.com/stocks/HON/statistics/
   status: unavailable
   unit: percent
   value: null
-- formula: valor reportado en fcf_growth_history para TTM
+- formula: (FCF_t / FCF_t-1) - 1
   inputs:
-    fcf_growth_history:
-      TTM: -86.2
-      period_end: '2026-09-30'
-  limitations: Valor negativo indica caída significativa del flujo de caja libre.
+    fcf_history: 'FCF TTM terminado el 2026-09-30: 967.0; FY 2025: 5422.0'
+  limitations: Los períodos comparados no tienen igual duración; no se calcula crecimiento
+    combinando TTM con FY.
   metric: fcf_growth_pct
-  period_end: '2026-09-30'
+  period_end: null
   sources:
-  - as_of_date: '2026-12-01'
-    name: stockanalysis
+  - name: StockAnalysis, estados financieros
     url: https://stockanalysis.com/stocks/hon/financials/
-  status: reported
+  status: unavailable
   unit: percent
-  value: -86.2
+  value: null
 - limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
     a sus inputs de evidencia.
   metric: fcf_conversion_pct
   period_end: '2026-09-30'
   sources:
-  - as_of_date: '2026-12-01'
-    name: stockanalysis
-    url: https://stockanalysis.com/stocks/hon/financials/
-  - as_of_date: '2026-12-01'
-    name: stockanalysis
+  - name: StockAnalysis, estadísticas
+    url: https://stockanalysis.com/stocks/HON/statistics/
+  - name: StockAnalysis, estados financieros
     url: https://stockanalysis.com/stocks/hon/financials/
   status: unavailable
   unit: percent
   value: null
-- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
-    a sus inputs de evidencia.
+- formula: (total_debt - cash_and_equivalents) / EBITDA
+  inputs:
+    cash_and_investments_history: 6186.0
+    ebitda: 9020000000.0
+    total_debt_history: 17240.0
+  limitations: Las cifras de deuda y efectivo/inversiones no especifican unidad monetaria
+    en el paquete, mientras EBITDA se reporta en USD; no se puede validar compatibilidad
+    de unidades ni que inversiones equivalgan a efectivo.
   metric: net_debt_ebitda
-  period_end: '2026-09-30'
+  period_end: null
   sources:
-  - as_of_date: '2026-12-01'
-    name: stockanalysis
-    url: https://stockanalysis.com/stocks/hon/financials/
-  - as_of_date: '2026-12-01'
-    name: stockanalysis
+  - name: StockAnalysis, estadísticas
     url: https://stockanalysis.com/stocks/HON/statistics/
+  - name: StockAnalysis, estados financieros
+    url: https://stockanalysis.com/stocks/hon/financials/
   status: unavailable
   unit: x
   value: null
 - formula: (diluted_shares_t / diluted_shares_t-1) - 1
-  inputs: {}
-  limitations: No se dispone de datos de diluted_shares_history en el paquete.
+  inputs:
+    diluted_shares_history: null
+    shares_outstanding: 317360000.0
+  limitations: Falta una serie histórica de acciones diluidas, o acciones en circulación
+    de dos períodos comparables; un dato puntual no permite calcular dilución interanual.
   metric: dilution_yoy_pct
   period_end: null
-  sources: []
+  sources:
+  - name: StockAnalysis, estadísticas
+    url: https://stockanalysis.com/stocks/HON/statistics/
   status: unavailable
   unit: percent
   value: null
@@ -174,7 +225,7 @@ ratios_investigados:
   unit: percent
   value: null
 research_input_snapshot:
-  analysis_as_of_date: '2026-12-01'
+  analysis_as_of_date: '2026-12-02'
   business_model: Honeywell International Inc. engages in the industrial automation,
     building automation, and energy and sustainability solutions businesses in the
     United States, Europe, and internationally. The Industrial Automation segment
@@ -202,7 +253,335 @@ research_input_snapshot:
   debt_maturity_profile: N/A
   debt_to_equity: 0.76
   excess_return_roic_wacc: null
-  existing_wiki: ''
+  existing_wiki: '## 1. Visión General de la Compañía
+
+
+    Honeywell International Inc. (HON) es una compañía industrial diversificada que
+    opera en automatización industrial, automatización de edificios y soluciones energéticas
+    y de sostenibilidad. Diseña y desarrolla tecnologías, software y propiedad intelectual;
+    fabrica equipos y sistemas; licencia procesos y tecnologías; y ofrece servicios
+    de instalación, mantenimiento y actualización.
+
+
+    Su modelo combina hardware, software, tecnología licenciada y servicios para fabricantes
+    y operadores industriales, empresas de distribución y logística, y otros clientes
+    empresariales. Los materiales disponibles describen operaciones en Estados Unidos,
+    pero no aportan un desglose geográfico verificable de ingresos o activos. *(AOIF,
+    análisis del negocio; Wiki existente, “Business Model”)*
+
+
+    Entre las compañías relacionadas del sector o de actividades industriales cercanas
+    figuran [[GE]], [[CAT]], [[DE]], [[JCI]], [[MMM]], [[SIEGY]] y [[SNA]]. Estas
+    referencias indican proximidad sectorial, no necesariamente competencia directa
+    en todos los mercados de HON.
+
+
+    ## 2. Modelo de Negocio y Posición Competitiva
+
+
+    Honeywell obtiene ingresos de la venta de controles, instrumentación, sensores,
+    tecnologías de detección de gases y equipos de protección personal, además de
+    software, licencias y servicios asociados. Los drivers identificados en la investigación
+    son:
+
+
+    - Inversión empresarial en automatización, digitalización y modernización de instalaciones.
+
+    - Demanda de sistemas de eficiencia energética, seguridad y control de edificios.
+
+    - Necesidad de automatizar procesos industriales y operaciones de distribución,
+    logística y fulfillment.
+
+
+    La investigación caracteriza la posición competitiva como líder y el moat como
+    potencialmente amplio. Las fuentes de ventaja señaladas —sin cuantificación independiente—
+    incluyen la base instalada, reputación, propiedad intelectual, certificaciones
+    y la integración de hardware, software y servicios. La compañía compite en mercados
+    heterogéneos, donde la demanda depende de inversión industrial, eficiencia energética,
+    seguridad y modernización de activos; también enfrenta competencia y sustitución
+    tecnológica en automatización, software, sensores y sistemas de edificios. *(AOIF,
+    análisis competitivo y de drivers; fecha del análisis no indicada)*
+
+
+    Entre comparables industriales relacionados para seguimiento se encuentran [[GE]],
+    [[CAT]], [[DE]], [[JCI]], [[MMM]] y [[SIEGY]]; la información disponible no ofrece
+    una comparación de participación de mercado, crecimiento o márgenes frente a estas
+    compañías.
+
+
+    ## 3. Perfil Financiero
+
+
+    La investigación presenta algunas métricas puntuales, pero no aporta series financieras
+    comparables suficientes para establecer tendencias fiables. Las cifras de ratios
+    y flujo de caja proceden de Stock Analysis y tienen fecha de consulta indicada
+    de **2026-12-01**.
+
+
+    | Métrica | Valor o evaluación | Período / referencia | Evidencia y limitaciones
+    |
+
+    |---|---:|---|---|
+
+    | CAGR de ingresos a 3 años | No disponible | Período terminado 2026-09-30 | El
+    cálculo fue descartado por falta de referencias explícitas a los datos de entrada.
+    [Stock Analysis: Financials](https://stockanalysis.com/stocks/hon/financials/),
+    consultado 2026-12-01 |
+
+    | Crecimiento del FCF | -86,2% | TTM, período terminado 2026-09-30 | Valor reportado
+    en el historial de crecimiento de FCF; la investigación lo describe como una caída
+    significativa. [Stock Analysis: Financials](https://stockanalysis.com/stocks/hon/financials/),
+    consultado 2026-12-01 |
+
+    | Margen bruto | Aproximadamente 37% | Período no especificado | Dato afirmado
+    en el análisis DDD; no se adjuntó una serie ni un desglose de fuente verificable.
+    |
+
+    | PER | 10,57 | Fecha de análisis no especificada | Reportado por AOIF; no se
+    proporcionan fecha de referencia ni inputs verificables. |
+
+    | EV/EBITDA | 9,26 | Fecha de análisis no especificada | Reportado por AOIF; no
+    se proporcionan fecha de referencia ni inputs verificables. |
+
+    | Cobertura de intereses | 0 observado | Estadística consultada 2026-12-01 | Marcado
+    como alerta frente a un umbral de 2,0. [Stock Analysis: Statistics](https://stockanalysis.com/stocks/HON/statistics/),
+    consultado 2026-12-01. La métrica requiere validación antes de interpretarse como
+    cobertura económica efectiva. |
+
+    | Flujo de caja libre | Positivo, según DDD | Período no especificado | No se
+    proporcionaron cifras absolutas ni serie temporal; AOIF indica que no puede calcular
+    conversión a FCF con los datos entregados. |
+
+    | Tendencia financiera general | Estable, según AOIF | Sin series comparables
+    | AOIF señala que faltan datos de ingresos, márgenes, retornos y flujo de caja
+    para determinar la evolución con fiabilidad. |
+
+
+    La caracterización de “deuda manejable” aparece en la tesis DDD, pero no está
+    acompañada de cifras de deuda neta, vencimientos o apalancamiento. Por ello, no
+    puede reconciliarse aquí con la alerta de cobertura de intereses reportada. Tampoco
+    se proporcionan datos de acciones diluidas o su evolución.
+
+
+    ## 4. Management y Gobierno Corporativo
+
+
+    La evaluación AOIF califica la calidad del management como **buena**, la asignación
+    de capital como **neutral** y el alineamiento de insiders como **débil**. Sin
+    embargo, la información entregada no incluye métricas recientes de cumplimiento
+    de objetivos, compensación, compras o ventas de acciones por insiders, adquisiciones,
+    deuda ni retornos de capital.
+
+
+    No se aportan nombres o antecedentes de ejecutivos, composición del board, independencia
+    de sus miembros, comités, estructura de incentivos ni porcentajes de propiedad
+    de insiders. Por tanto, las calificaciones anteriores son evaluaciones generales
+    de AOIF y no pueden verificarse con los datos disponibles.
+
+
+    ## 5. Tesis de Inversión
+
+
+    La tesis favorable es que Honeywell combina exposición a tendencias de automatización,
+    digitalización, eficiencia energética y modernización industrial con una oferta
+    integrada de equipos, software, licencias y servicios. La base instalada y la
+    integración de soluciones podrían respaldar relaciones duraderas con clientes,
+    aunque el valor económico de esas ventajas no está cuantificado en los materiales
+    disponibles. *(AOIF, análisis del negocio y competitivo)*
+
+
+    El análisis DDD destaca márgenes brutos de aproximadamente 37%, márgenes descritos
+    como estables y generación positiva de flujo de caja libre. No obstante, no incluye
+    series que permitan comprobar esas afirmaciones; además, reporta una caída del
+    crecimiento del FCF de 86,2% en TTM, lo que introduce una señal de cautela. [Stock
+    Analysis: Financials](https://stockanalysis.com/stocks/hon/financials/), consultado
+    2026-12-01.
+
+
+    DDD señala que el precio de 234,98 USD está por debajo de un consenso medio de
+    analistas de 253,87 USD y estima una posible subvaloración cercana al 8%. Esa
+    comparación no es una valoración independiente: los datos no incluyen fecha verificable
+    del precio, método de estimación del consenso ni supuestos subyacentes. El AOIF,
+    por su parte, concluye que el valor intrínseco no puede estimarse de forma independiente
+    con la información disponible y califica el margen de seguridad como insuficiente.
+
+
+    La investigación plantea expansión en automatización industrial y mejoras operativas
+    como posibles fuentes de crecimiento de ingresos, márgenes y flujo de caja. En
+    el escenario alcista proporcionado, se asumen CAGR de ingresos superior al 6%,
+    margen bruto superior al 39% y reducción de deuda neta, con un precio objetivo
+    de 290 USD a 2027-12-01. Es un escenario hipotético, no una previsión confirmada.
+    *(DDD, análisis de escenarios; fecha de análisis 2026-12-01)*
+
+
+    ## 6. Riesgos y Contra-Tesis
+
+
+    - **Desaceleración industrial:** menor actividad o aplazamiento de inversiones
+    podría reducir pedidos y proyectos. AOIF la califica como riesgo macro de impacto
+    alto y probabilidad media.
+
+    - **Competencia y sustitución tecnológica:** puede afectar automatización, software,
+    sensores y sistemas de edificios. AOIF la califica como riesgo de negocio de impacto
+    y probabilidad medios.
+
+    - **Presión sobre márgenes y caja:** el escenario bajista supone CAGR de ingresos
+    inferior al 2% y margen bruto inferior al 35%. También identifica presión de deuda
+    y caída de FCF como elementos adversos. *(DDD, escenario bajista; AOIF, riesgos)*
+
+    - **Cobertura de intereses:** Stock Analysis reporta una observación de 0, frente
+    al umbral de alerta de 2,0. El dato necesita validación antes de concluir que
+    existe cobertura insuficiente. [Stock Analysis: Statistics](https://stockanalysis.com/stocks/HON/statistics/),
+    consultado 2026-12-01.
+
+    - **Dilución:** no hay datos de evolución de acciones diluidas; DDD identifica
+    la dilución potencial como riesgo no evaluable.
+
+    - **Tasas de interés y regulación:** DDD incluye incrementos inesperados de tasas
+    y cambios regulatorios en automatización como falsadores de la tesis.
+
+    - **Materias primas y ciclo económico:** el escenario alcista quedaría en cuestión
+    ante una recesión macro que reduzca la demanda industrial o un aumento significativo
+    de costos de materias primas. *(DDD, escenario alcista y sus falsadores)*
+
+
+    La tesis quedaría debilitada si los ingresos crecen menos de lo esperado, los
+    márgenes se comprimen, la conversión de caja continúa deteriorándose o los datos
+    financieros confirman una cobertura de intereses insuficiente y una carga de deuda
+    mayor a la descrita.
+
+
+    ## 7. Catalizadores y Timeline
+
+
+    | Catalizador o evento | Fecha esperada | Impacto potencial | Estado de la evidencia
+    |
+
+    |---|---|---|---|
+
+    | Expansión de soluciones de automatización industrial | Sin fecha especificada
+    | Podría elevar ingresos y márgenes operativos si aumenta la demanda y se mantiene
+    la rentabilidad de los proyectos. | Catalizador identificado por DDD; no se aporta
+    cartera de pedidos ni calendario. |
+
+    | Inversión en digitalización y modernización de instalaciones | Sin fecha especificada
+    | Podría favorecer ventas de hardware, software y servicios. | Driver de ingresos
+    identificado por AOIF; sin cuantificación. |
+
+    | Demanda de eficiencia energética, seguridad y control de edificios | Sin fecha
+    especificada | Podría sostener demanda en soluciones de edificios y energía. |
+    Driver de ingresos identificado por AOIF; sin fechas ni métricas. |
+
+    | Mejoras operativas y eficiencia de capital | Sin fecha especificada | Podrían
+    impulsar márgenes y FCF; la reducción de deuda neta podría mejorar la flexibilidad
+    financiera. | Catalizador de DDD; no se proporcionan objetivos o hitos. |
+
+    | Escenarios de valoración | Horizonte 2027-12-01 | Escenario bajista: 186 USD;
+    alcista: 290 USD. | Escenarios hipotéticos de DDD, con supuestos propios y sin
+    fuentes específicas adjuntas. |
+
+
+    No se han aportado anuncios corporativos ni fechas verificables de resultados,
+    lanzamientos, desinversiones u otros eventos concretos. Los escenarios de precio
+    no constituyen eventos ni objetivos confirmados.
+
+
+    ## 8. Marco de Valoración
+
+
+    **Métodos pertinentes para investigación posterior:** valoración por flujo de
+    caja descontado (DCF), comparación de múltiplos con compañías industriales de
+    exposición comparable y análisis de suma de partes si los segmentos muestran perfiles
+    económicos distintos. Los materiales disponibles no contienen datos suficientes
+    para construir una valoración independiente.
+
+
+    **Datos y supuestos necesarios:**
+
+
+    - Ingresos por segmento y geografía, crecimiento orgánico y cartera de pedidos.
+
+    - Márgenes operativos y brutos por segmento, impuestos y necesidades de capital.
+
+    - FCF normalizado y conversión de beneficios a caja, con reconciliación de la
+    caída de FCF reportada.
+
+    - Deuda bruta, efectivo, deuda neta, vencimientos y costo de financiación.
+
+    - Número de acciones diluidas actual y trayectoria esperada.
+
+    - Precio de referencia fechado y metodología de comparables.
+
+
+    AOIF informa PER de 10,57 y EV/EBITDA de 9,26, pero sin fecha ni inputs verificables
+    no deben tratarse como múltiplos comparables concluyentes. También califica el
+    margen de seguridad como insuficiente y el valor intrínseco como no estimable
+    independientemente.
+
+
+    Como referencias de escenario, DDD presenta 186 USD para el caso bajista y 290
+    USD para el alcista, a horizonte 2027-12-01. El caso bajista asume CAGR de ingresos
+    inferior al 2% y margen bruto menor al 35%; el alcista, CAGR superior al 6% y
+    margen bruto superior al 39%. No se proporciona un caso base ni probabilidades
+    asignadas, por lo que no corresponde derivar un valor esperado sin supuestos adicionales.
+
+
+    ## 9. Preguntas Abiertas y Agenda de Investigación
+
+
+    1. ¿Cuál ha sido la evolución de las acciones diluidas y qué impacto tendría la
+    compensación en acciones sobre el valor por acción?
+
+    2. ¿Cuál es la cobertura de intereses calculada con estados financieros y una
+    definición verificable? ¿Cómo evolucionaría bajo distintos niveles de tasas y
+    beneficios?
+
+    3. ¿Qué explican la caída de 86,2% del crecimiento TTM del FCF y la afirmación
+    de que el FCF es positivo? ¿Cuál es el nivel normalizado?
+
+    4. ¿Cuál es la deuda neta, el calendario de vencimientos y la trayectoria de apalancamiento?
+    ¿Es consistente con la caracterización de deuda manejable?
+
+    5. ¿Qué muestran las series comparables de ingresos, márgenes, ROIC y conversión
+    de caja por segmento?
+
+    6. ¿Qué proporción del crecimiento proviene de demanda orgánica, adquisiciones,
+    precios o efectos cambiarios?
+
+    7. ¿Qué métricas de pedidos, cartera, cancelaciones y demanda de clientes permiten
+    comprobar los catalizadores de automatización, digitalización y edificios?
+
+    8. ¿Qué evidencia cuantitativa respalda el moat, el liderazgo competitivo y la
+    evaluación del management?
+
+    9. ¿Cuál es la fecha y metodología del precio de 234,98 USD, del consenso de 253,87
+    USD y de los múltiplos de valoración reportados?
+
+    10. ¿Qué objetivos de capital allocation, recompra, dividendo, inversión y reducción
+    de deuda existen, y cómo se evalúa su ejecución?
+
+
+    **Estado de decisión:** la investigación AOIF deja la recomendación como **PENDIENTE_DECISION_BOARD**.
+    Antes de una conclusión de inversión conviene validar las métricas de caja, deuda,
+    cobertura de intereses y dilución, y actualizar las series financieras con períodos
+    comparables.
+
+
+    ---
+
+
+    ## Related Companies
+
+
+    - **Same Sector**: [[ASR|Grupo Aeroportuario del Sureste, S. A. B. de C. V.]],
+    [[CAAP|Corporación América Airports S.A.]], [[CAR|Avis Budget Group, Inc.]], [[CAT|Caterpillar
+    Inc.]], [[DAL|Delta Air Lines, Inc.]], [[DE|Deere & Company]], [[EFX|Equifax Inc.]],
+    [[FDX|FedEx Corporation]], [[GE|GE Aerospace]], [[JCI|Johnson Controls International
+    plc]], [[LMT|Lockheed Martin Corporation]], [[MMM|3M Company]], [[PAM|Pampa Energía
+    S.A.]], [[PBI|Pitney Bowes Inc.]], [[RTX|RTX Corporation]], [[SIEGY|Siemens Aktiengesellschaft]],
+    [[SNA|Snap-on Incorporated]], [[UNP|Union Pacific Corporation]]
+
+    - **Same Industry**: [[MMM|3M Company]], [[PAM|Pampa Energía S.A.]]'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": null, "field_sources": {"analyst_consensus":
     ["stockanalysis.com"], "beta_5y": ["stockanalysis.com"], "capex_history": ["stockanalysis.com"],
@@ -237,7 +616,7 @@ research_input_snapshot:
     ["stockanalysis.com"], "shares_outstanding": ["stockanalysis.com"], "short_pct_of_float":
     ["stockanalysis.com"], "short_ratio": ["stockanalysis.com"], "total_debt_history":
     ["stockanalysis.com"], "volume_avg": ["stockanalysis.com"]}, "observations": {},
-    "observed_at": "2026-12-01T21:16:22.223982+00:00", "period_end": "2026-09-30",
+    "observed_at": "2026-12-02T13:21:45.929924+00:00", "period_end": "2026-09-30",
     "sources_used": ["stockanalysis.com"]}'
   geography: ''
   insider_ownership: 0
@@ -398,12 +777,12 @@ research_input_snapshot:
         unit: null
     validated_metric_observations: {}
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    290.0, "low": 186.0, "mean": 253.87, "median": 253.87, "observed_at": "2026-12-01T18:16:26.040313-03:00",
-    "sources": [{"as_of_date": "2026-12-01", "name": "stockanalysis", "observed_at":
-    "2026-12-01T18:16:26.040313-03:00", "observed_date": "2026-12-01", "target_price":
+    290.0, "low": 186.0, "mean": 253.87, "median": 253.87, "observed_at": "2026-12-02T10:21:49.140042-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T10:21:49.140042-03:00", "observed_date": "2026-12-02", "target_price":
     253.87, "url": "https://stockanalysis.com/stocks/hon/forecast/"}, {"as_of_date":
-    "2026-12-01", "name": "yfinance", "observed_at": "2026-12-01T18:16:26.040313-03:00",
-    "observed_date": "2026-12-01", "target_price": 253.86957, "url": "https://finance.yahoo.com/quote/HON/"}]},
+    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T10:21:49.140042-03:00",
+    "observed_date": "2026-12-02", "target_price": 253.86957, "url": "https://finance.yahoo.com/quote/HON/"}]},
     "current_quote": {"as_of_date": "2026-12-01", "currency": "USD", "price": 234.97999572753906,
     "sources": [{"as_of_date": "2026-12-01", "name": "yfinance", "url": "https://finance.yahoo.com/quote/HON/"}]}}'
   sector: Industrials
@@ -413,68 +792,89 @@ research_trigger:
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: dfa16ef578dcaccbd854c2ea9a0733ebeaeb21ead62f2f33f0b4b929acd78229
+    sha256: 794ed63b7daeb86f6639f10e483ae643dd796b11105427001e7ee38005a79e2c
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   trigger_type: monthly
-  triggered_at: '2026-12-01T18:16:36.443743-03:00'
+  triggered_at: '2026-12-02T10:22:12.500496-03:00'
 resumen_ejecutivo: ''
 risk_flags:
-- fuente:
-    as_of_date: '2026-12-01'
-    name: stockanalysis
-    url: https://stockanalysis.com/stocks/HON/statistics/
-  observado: 0
-  risk: Cobertura de intereses insuficiente
-  umbral: 2.0
+- metric: current_ratio
+  observation: 0.96x al 2026-09-30; no activa el umbral configurado.
+  source: https://stockanalysis.com/stocks/HON/statistics/
+  threshold: below 0.5x
+- metric: dilution_yoy_pct
+  observation: 'No disponible: falta una serie comparable de acciones diluidas.'
+  source: https://stockanalysis.com/stocks/HON/statistics/
+  threshold: above 10%
+- metric: interest_coverage
+  observation: El campo reportado es 0 al 2026-09-30, pero no hay definición ni desglose
+    que permita validarlo como EBIT dividido por gasto por intereses.
+  source: https://stockanalysis.com/stocks/HON/statistics/
+  threshold: below 2.0x
+- metric: negative_fcf_runway_months
+  observation: No aplica al FCF TTM reportado como positivo; no se calcula runway.
+  source: https://stockanalysis.com/stocks/HON/statistics/
+  threshold: below 12 months
+- metric: net_debt_ebitda
+  observation: 'No disponible: unidades de deuda y efectivo/inversiones no verificables
+    frente a EBITDA.'
+  source: https://stockanalysis.com/stocks/HON/financials/
+  threshold: above 4.0x
+- metric: share_count_cagr_3y_pct
+  observation: 'No disponible: falta una serie histórica de acciones comparable.'
+  source: https://stockanalysis.com/stocks/HON/statistics/
+  threshold: above 5%
 scenario_analysis:
-  as_of_date: '2026-12-01'
+  as_of_date: '2026-12-02'
   currency: USD
-  horizon_date: '2027-12-01'
+  horizon_date: '2027-12-02'
   scenarios:
   - falsifiers:
-    - Crecimiento de ingresos superior al 3% anual
-    - Márgenes brutos estables o en mejora
+    - Datos financieros posteriores muestran recuperación sostenida del FCF en períodos
+      comparables.
     id: BEAR
     key_assumptions:
-    - CAGR de ingresos <2%
-    - Margen bruto cae a <35%
-    - FCF negativo
-    rationale: Desaceleración de ingresos, compresión de márgenes y presión de deuda.
+    - El FCF débil observado al 2026-09-30 no se recupera de forma verificable.
+    - El precio objetivo inferior observado sigue siendo una referencia pertinente
+      al horizonte.
+    rationale: Ancla inferior del rango de objetivos de analistas observado, no valoración
+      intrínseca. Es el resultado adverso dentro del rango publicado si la debilidad
+      de FCF TTM frente a FY 2025 persiste.
     sources:
-    - as_of_date: '2026-12-01'
-      name: stockanalysis
+    - as_of_date: '2026-12-02'
+      name: StockAnalysis, consenso de objetivos de analistas
       url: https://stockanalysis.com/stocks/hon/forecast/
-    - as_of_date: '2026-12-01'
-      name: yfinance
-      url: https://finance.yahoo.com/quote/HON/
+    - as_of_date: '2026-09-30'
+      name: StockAnalysis, estados financieros
+      url: https://stockanalysis.com/stocks/hon/financials/
     target_price: 186.0
   - falsifiers:
-    - Recesión macro que reduzca demanda industrial
-    - Aumento significativo de costos de materias primas
+    - La debilidad de FCF persiste o empeora en períodos posteriores comparables.
     id: BULL
     key_assumptions:
-    - CAGR de ingresos >6%
-    - Margen bruto >39%
-    - FCF crecimiento >10% anual
-    rationale: Crecimiento robusto de ingresos, expansión de márgenes y reducción
-      de deuda neta.
+    - El FCF mejora en períodos posteriores comparables al TTM finalizado el 2026-09-30.
+    - El precio objetivo superior observado sigue siendo una referencia pertinente
+      al horizonte.
+    rationale: Ancla superior del rango de objetivos de analistas observado, no valoración
+      intrínseca. Es el resultado favorable dentro del rango publicado si la generación
+      de FCF mejora respecto del TTM informado.
     sources:
-    - as_of_date: '2026-12-01'
-      name: stockanalysis
+    - as_of_date: '2026-12-02'
+      name: StockAnalysis, consenso de objetivos de analistas
       url: https://stockanalysis.com/stocks/hon/forecast/
-    - as_of_date: '2026-12-01'
-      name: yfinance
-      url: https://finance.yahoo.com/quote/HON/
+    - as_of_date: '2026-09-30'
+      name: StockAnalysis, estados financieros
+      url: https://stockanalysis.com/stocks/hon/financials/
     target_price: 290.0
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 72.82
+score_general: 55
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-12-01T18:16:26.040313-03:00'
+  calculado_at: '2026-12-02T10:21:49.140042-03:00'
   fuentes:
     stockanalysis: 253.87
     yfinance: 253.86957
@@ -482,22 +882,26 @@ target_consensus:
   n_fuentes: 2
   promedio: 253.87
   source_references:
-  - as_of_date: '2026-12-01'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-12-01T18:16:26.040313-03:00'
-    observed_date: '2026-12-01'
+    observed_at: '2026-12-02T10:21:49.140042-03:00'
+    observed_date: '2026-12-02'
     target_price: 253.87
     url: https://stockanalysis.com/stocks/hon/forecast/
-  - as_of_date: '2026-12-01'
+  - as_of_date: '2026-12-02'
     name: yfinance
-    observed_at: '2026-12-01T18:16:26.040313-03:00'
-    observed_date: '2026-12-01'
+    observed_at: '2026-12-02T10:21:49.140042-03:00'
+    observed_date: '2026-12-02'
     target_price: 253.86957
     url: https://finance.yahoo.com/quote/HON/
   target_high: 290.0
   target_low: 186.0
-tesis_inversion: Honeywell combina crecimiento moderado de ingresos con generación
-  de flujo de caja libre positivo y una posición de deuda manejable, lo que sugiere
-  una oportunidad de upside frente al consenso de mercado.
+tesis_inversion: Honeywell opera en automatización industrial, automatización de edificios
+  y soluciones energéticas y de sostenibilidad. La evidencia disponible muestra ingresos
+  TTM de 37,743 millones y margen bruto TTM de 37.21% al 2026-09-30, pero también
+  FCF TTM de 967 millones frente a 5,422 millones en FY 2025. No hay información suficiente
+  sobre reinversión, retornos sobre capital, mercado direccionable, penetración, ventajas
+  competitivas, erosión o asignación de capital para confirmar una tesis de crecimiento
+  de largo plazo.
 ticker: HON
 version: '3.0'

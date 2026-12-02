@@ -1,0 +1,30 @@
+confidence: LOW
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación fundamental incompleta'
+- 'Market error: No se valida un error de valoración: el rango de analistas es una
+  referencia observada, no una valoración intrínseca independiente.'
+- 'Thesis: ING es un banco diversificado con operaciones de banca minorista y mayorista
+  en varios mercados europeos. El paquete no aporta evidencia suficiente para determinar
+  si puede expandir de forma sostenibl'
+generated_at: '2026-12-02T10:32:35.681471-03:00'
+id: ass-6debbcfa
+recommendation: REVIEW
+risks:
+- evidencia: La serie reportada incluye FCF negativo en FY 2025 y FY 2024, positivo
+    en FY 2023 y negativo en FY 2022 y FY 2021.
+  fuente: https://stockanalysis.com/stocks/ing/financials/
+  riesgo: Los datos de flujo de caja libre son volátiles y no permiten establecer
+    una tendencia de crecimiento comparable.
+- evidencia: Stockanalysis reporta net cash de -170931 al 2026-09-30, frente a -103756
+    al 2025-12-31.
+  fuente: https://stockanalysis.com/stocks/ing/financials/
+  riesgo: La serie reportada de net cash es negativa y aumenta en magnitud en el dato
+    actual; su interpretación requiere considerar la estructura propia de un banco.
+- evidencia: El paquete no incluye las métricas necesarias para esas evaluaciones.
+  fuente: https://stockanalysis.com/stocks/ING/statistics/
+  riesgo: La evidencia disponible no permite comprobar retornos sobre capital, calidad
+    crediticia, suficiencia de capital regulatorio ni evolución de costes.
+score: 42
+status: COMPLETED
+version: '3.0'

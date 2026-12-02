@@ -1,140 +1,168 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Los ingresos TTM reportados al 2027-09-30 son inferiores a USD 102.315
-      mil millones.
+  - condition: El crecimiento orgánico de ventas de 2027 es inferior a 5%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Los ingresos reportados de cualquiera de los dos segmentos caen interanualmente
-      durante dos trimestres consecutivos, según los informes publicados antes de
-      la fecha objetivo.
+  - condition: El crecimiento reportado depende de forma material de adquisiciones
+      o movimientos cambiarios y no alcanza 5% al excluirlos.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: Una de las dos áreas de negocio registra una caída orgánica anual que
+      impide alcanzar el umbral consolidado.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Los ingresos TTM reportados al 2027-09-30 son inferiores a USD 102.315 mil millones.
-  - Los ingresos reportados de cualquiera de los dos segmentos caen interanualmente
-    durante dos trimestres consecutivos, según los informes publicados antes de la
-    fecha objetivo.
+  - El crecimiento orgánico de ventas de 2027 es inferior a 5%.
+  - El crecimiento reportado depende de forma material de adquisiciones o movimientos
+    cambiarios y no alcanza 5% al excluirlos.
+  - Una de las dos áreas de negocio registra una caída orgánica anual que impide alcanzar
+    el umbral consolidado.
   horizon: medio
   id: H1-OPP-MB-JNJ
   opportunity_id: OPP-MB-JNJ
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-09-30'
-    expected: 102.315
+    deadline: '2028-03-31'
+    expected: 5.0
     met: null
-    metric: Ingresos TTM reportados
-    prediction: Al 2027-09-30, los ingresos TTM reportados de Johnson & Johnson serán
-      al menos 3% superiores a USD 99.335 mil millones.
-    unit: USD miles de millones
-  priority: critical
+    metric: Crecimiento orgánico de ventas en 2027
+    prediction: En los resultados del año calendario 2027, publicados a más tardar
+      el 2028-03-31, la compañía reportará crecimiento orgánico de ventas de al menos
+      5% frente a 2026, excluyendo efectos cambiarios y adquisiciones o desinversiones
+      materiales según la metodología divulgada por la compañía.
+    unit: '%'
+  priority: important
   probability: 0.5
-  rationale: La tesis favorable depende de que ambos segmentos sostengan el crecimiento.
-    Los ingresos TTM reportados fueron USD 99.335 mil millones al 2026-09-27, pero
-    la información disponible no permite validar por separado el crecimiento, la cartera
-    de productos ni la erosión competitiva; por ello, la hipótesis se limita a comprobar
-    el resultado agregado.
-  review_trigger: Dejar de creerla si un informe trimestral publicado antes del 2027-09-30
-    muestra ingresos agregados TTM inferiores a USD 99.335 mil millones o dos trimestres
-    consecutivos de caída interanual en los ingresos agregados.
+  rationale: La información disponible indica crecimiento de ingresos, pero no permite
+    atribuirlo a productos, volumen, precios o adquisiciones ni evaluar su sostenibilidad.
+    La hipótesis supone que la demanda de ambas áreas de negocio será suficiente para
+    sostener el crecimiento sin depender principalmente de adquisiciones o efectos
+    cambiarios.
+  review_trigger: Dejar de creerla si los resultados publicados para 2027 muestran
+    crecimiento orgánico inferior a 5%, o si antes del 2028-03-31 la compañía reduce
+    su perspectiva para 2027 por debajo de ese umbral.
   secondary_hypotheses: []
-  statement: Los negocios de Innovative Medicine y MedTech mantendrán crecimiento
-    agregado de ingresos durante los próximos cuatro trimestres.
+  statement: Johnson & Johnson mantendrá un crecimiento orgánico de ventas de al menos
+    5% durante el año calendario 2027, impulsado por la demanda conjunta de Innovative
+    Medicine y MedTech.
   status: ACTIVE
   ticker: JNJ
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El FCF TTM reportado al 2027-09-30 es inferior a USD 18.0 mil millones.
+  - condition: El margen de flujo de caja libre de 2027 es inferior a 20% usando la
+      definición indicada.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El FCF TTM cae por debajo de USD 18.0 mil millones en un informe trimestral
-      anterior y no se recupera en el siguiente informe disponible.
+  - condition: El margen solo alcanza 20% mediante ajustes no recurrentes o una definición
+      distinta de flujo de caja libre.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: Una caída del flujo de caja operativo o un aumento de las inversiones
+      de capital reduce el margen por debajo del umbral.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El FCF TTM reportado al 2027-09-30 es inferior a USD 18.0 mil millones.
-  - El FCF TTM cae por debajo de USD 18.0 mil millones en un informe trimestral anterior
-    y no se recupera en el siguiente informe disponible.
+  - El margen de flujo de caja libre de 2027 es inferior a 20% usando la definición
+    indicada.
+  - El margen solo alcanza 20% mediante ajustes no recurrentes o una definición distinta
+    de flujo de caja libre.
+  - Una caída del flujo de caja operativo o un aumento de las inversiones de capital
+    reduce el margen por debajo del umbral.
   horizon: medio
   id: H2-OPP-MB-JNJ
   opportunity_id: OPP-MB-JNJ
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-09-30'
-    expected: 18.0
+    deadline: '2028-03-31'
+    expected: 20.0
     met: null
-    metric: FCF TTM reportado
-    prediction: Al 2027-09-30, el FCF TTM reportado será de al menos USD 18.0 mil
-      millones.
-    unit: USD miles de millones
-  priority: critical
+    metric: Margen de flujo de caja libre en 2027
+    prediction: Para el año calendario 2027, el flujo de caja libre, definido como
+      flujo de caja operativo menos inversiones de capital, será al menos 20% de las
+      ventas reportadas; el resultado deberá estar publicado a más tardar el 2028-03-31.
+    unit: '%'
+  priority: important
   probability: 0.5
-  rationale: El FCF TTM reportado fue USD 20.590 mil millones al 2026-09-27. La continuidad
-    de la tesis depende de que los negocios conviertan sus ingresos en caja; no se
-    dispone de evidencia suficiente para dar por demostrada la estabilidad futura
-    de esa conversión.
-  review_trigger: Dejar de creerla cuando un informe publicado antes del 2027-09-30
-    sitúe el FCF TTM por debajo de USD 18.0 mil millones y el siguiente informe no
-    muestre recuperación por encima de ese umbral.
+  rationale: El contexto disponible señala crecimiento del flujo de caja libre, pero
+    no aporta cifras suficientes para juzgar su margen, conversión o sostenibilidad.
+    Un margen de al menos 20% sería evidencia verificable de que el crecimiento de
+    ingresos no se está absorbiendo de manera desproporcionada en costos, inversión
+    o capital de trabajo.
+  review_trigger: Dejar de creerla si los resultados de 2027 muestran un margen de
+    flujo de caja libre inferior a 20%, o si una revisión de la guía publicada antes
+    del 2028-03-31 anticipa un margen inferior a ese nivel.
   secondary_hypotheses:
   - H1-OPP-MB-JNJ
-  statement: Johnson & Johnson conservará una generación sustancial de flujo de caja
-    libre, aunque podría moderarse respecto del nivel TTM observado.
+  statement: Johnson & Johnson convertirá una proporción sustancial de sus ventas
+    en flujo de caja libre y alcanzará un margen de flujo de caja libre de al menos
+    20% en 2027.
   status: ACTIVE
   ticker: JNJ
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total de JNJ desde el 2026-11-20 hasta el 2027-11-20
-      iguala o supera al del MSCI World Health Care.
+  - condition: La diferencia entre el rendimiento total de Johnson & Johnson y el
+      del S&P 500 es inferior a 5 puntos porcentuales al 2028-12-02.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La diferencia entre el rendimiento total de JNJ y el del índice es
-      superior a -5 puntos porcentuales en la fecha objetivo.
+  - condition: La acción obtiene un rendimiento total inferior al del S&P 500 durante
+      el período.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La compañía no sostiene el crecimiento orgánico o el margen de flujo
+      de caja libre definidos en H1 y H2.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total de JNJ desde el 2026-11-20 hasta el 2027-11-20 iguala o supera
-    al del MSCI World Health Care.
-  - La diferencia entre el rendimiento total de JNJ y el del índice es superior a
-    -5 puntos porcentuales en la fecha objetivo.
+  - La diferencia entre el rendimiento total de Johnson & Johnson y el del S&P 500
+    es inferior a 5 puntos porcentuales al 2028-12-02.
+  - La acción obtiene un rendimiento total inferior al del S&P 500 durante el período.
+  - La compañía no sostiene el crecimiento orgánico o el margen de flujo de caja libre
+    definidos en H1 y H2.
   horizon: largo
   id: H3-OPP-MB-JNJ
   opportunity_id: OPP-MB-JNJ
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-20'
-    expected: -5.0
+    deadline: '2028-12-02'
+    expected: 5.0
     met: null
-    metric: Rendimiento total relativo de JNJ frente al MSCI World Health Care
-    prediction: Entre el 2026-11-20 y el 2027-11-20, el rendimiento total de JNJ quedará
-      al menos 5 puntos porcentuales por debajo del rendimiento total del índice MSCI
-      World Health Care, medido en USD.
+    metric: Rendimiento total relativo frente al S&P 500
+    prediction: Entre el cierre del 2026-12-02 y el cierre del 2028-12-02, el rendimiento
+      total de la acción de Johnson & Johnson, con dividendos reinvertidos, superará
+      en al menos 5 puntos porcentuales el rendimiento total del S&P 500 en el mismo
+      período.
     unit: puntos porcentuales
-  priority: important
+  priority: informational
   probability: 0.5
-  rationale: La acción subió 44.6498% en los doce meses terminados el 2026-10-30,
-    mientras que la evidencia disponible no cuantifica crecimiento sostenible de beneficios
-    ni retornos sobre capital que justifiquen la continuidad de ese ritmo. Esto sustenta
-    una hipótesis de riesgo de valoración, no una estimación del valor intrínseco.
-  review_trigger: Dejar de creerla si, en cualquier cierre mensual anterior al 2027-11-20,
-    JNJ supera al índice en al menos 5 puntos porcentuales desde el 2026-11-20 y mantiene
-    esa ventaja en el cierre mensual siguiente.
+  rationale: 'El paquete disponible no demuestra que el mercado esté subestimando
+    los beneficios futuros ni aporta una valoración de partida suficiente para sostener
+    una tesis de revalorización. Esta hipótesis trata la posible ventaja bursátil
+    como una predicción independiente y falsable: el crecimiento operativo y la generación
+    de caja tendrían que traducirse en una rentabilidad total superior a la del índice,
+    incluidos dividendos.'
+  review_trigger: Dejar de creerla al 2028-12-02 si la rentabilidad total relativa
+    es inferior a 5 puntos porcentuales; reconsiderarla antes si la compañía incumple
+    las predicciones operativas y financieras de H1 o H2 de manera material.
   secondary_hypotheses:
   - H1-OPP-MB-JNJ
   - H2-OPP-MB-JNJ
-  statement: El avance de la acción observado antes de la fecha de corte no se traducirá
-    en un rendimiento relativo superior durante los siguientes doce meses.
+  statement: La acción de Johnson & Johnson obtendrá un rendimiento total superior
+    al del S&P 500 durante los 24 meses posteriores a la fecha de corte de la investigación.
   status: ACTIVE
   ticker: JNJ
   version: 1

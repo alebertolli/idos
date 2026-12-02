@@ -1,166 +1,216 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento interanual de anticipos netos es inferior al 10% o superior
-      al 16%.
+  - condition: El crecimiento anual compuesto de los anticipos promedio entre los
+      ejercicios fiscales 2026 y 2028 es inferior al 12% o superior al 18%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El crecimiento de depósitos queda más de 3 puntos porcentuales por
-      debajo del crecimiento de anticipos.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El banco no publica datos comparables de anticipos y depósitos que
-      permitan comprobar la predicción.
+  - condition: El crecimiento anual compuesto de los depósitos promedio en ese período
+      es inferior al de los anticipos promedio.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El crecimiento interanual de anticipos netos es inferior al 10% o superior al
-    16%.
-  - El crecimiento de depósitos queda más de 3 puntos porcentuales por debajo del
-    crecimiento de anticipos.
-  - El banco no publica datos comparables de anticipos y depósitos que permitan comprobar
-    la predicción.
+  - El crecimiento anual compuesto de los anticipos promedio entre los ejercicios
+    fiscales 2026 y 2028 es inferior al 12% o superior al 18%.
+  - El crecimiento anual compuesto de los depósitos promedio en ese período es inferior
+    al de los anticipos promedio.
   horizon: medio
   id: H1-OPP-MB-IBN
   opportunity_id: OPP-MB-IBN
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-06-30'
-    expected: 13.0
+    deadline: '2028-03-31'
+    expected: 12.0
     met: null
-    metric: Crecimiento interanual de anticipos netos
-    prediction: En los resultados de FY 2027, publicados previsiblemente antes del
-      30 de junio de 2027, los anticipos netos habrán aumentado entre 10% y 16% interanual
-      y los depósitos totales no habrán crecido más de 3 puntos porcentuales por debajo
-      de los anticipos.
-    unit: '%'
+    metric: Crecimiento anual compuesto de anticipos promedio entre los ejercicios
+      fiscales 2026 y 2028
+    prediction: En el ejercicio fiscal terminado el 31 de marzo de 2028, los anticipos
+      promedio de ICICI Bank habrán crecido entre un 12% y un 18% anual compuesto
+      respecto al ejercicio fiscal terminado el 31 de marzo de 2026; el crecimiento
+      anual compuesto de los depósitos promedio no será inferior al de los anticipos
+      promedio.
+    unit: '% anual como umbral inferior; rango previsto de 12% a 18%'
   priority: important
   probability: 0.5
-  rationale: La información disponible indica crecimiento de ingresos y beneficio
-    neto entre FY 2023 y FY 2026, pero no identifica sus motores ni demuestra que
-    la expansión sea sostenible. La hipótesis se comprobará directamente con las variaciones
-    interanuales de anticipos y depósitos comunicadas por el banco; no se presupone
-    que la evidencia disponible ya confirme una ventaja competitiva.
-  review_trigger: Dejar de creerla cuando se publiquen los resultados de FY 2027 si
-    se incumple cualquiera de los umbrales de crecimiento o financiación; como fecha
-    límite de evaluación, 2027-06-30.
+  rationale: El crecimiento histórico de ingresos y beneficios es compatible con una
+    expansión del negocio, pero por sí solo no demuestra que esta sea sostenible.
+    Comparar el crecimiento de préstamos con el de depósitos permitirá comprobar si
+    la financiación acompaña al crecimiento de los activos.
+  review_trigger: Dejar de creerla si los resultados anuales auditados del ejercicio
+    fiscal 2027 muestran que el crecimiento acumulado de depósitos promedio ya va
+    por debajo del crecimiento de anticipos promedio y la dirección no identifica
+    una fuente de financiación estable que cierre la brecha.
   secondary_hypotheses: []
-  statement: ICICI Bank mantendrá crecimiento de crédito de dos dígitos sin que los
-    depósitos crezcan sustancialmente más despacio, lo que permitirá expandir el negocio
-    sin depender de un deterioro pronunciado de la financiación.
+  statement: ICICI Bank sostendrá un crecimiento rentable de su negocio de préstamos,
+    sin depender de una expansión de crédito que exceda persistentemente su capacidad
+    de financiación mediante depósitos.
   status: ACTIVE
   ticker: IBN
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento medio sobre activos de FY 2027 es inferior al 1,8%.
+  - condition: La tasa de gross NPA supera el 2,0% al 31 de marzo de 2028.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La ratio GNPA al cierre de FY 2027 supera el 2,0%.
+  - condition: El coste del riesgo del ejercicio fiscal 2028 supera el 0,8% de los
+      anticipos promedio.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La entidad no presenta datos o definiciones que permitan comparar estas
-      métricas con los umbrales indicados.
+  - condition: El banco revisa sustancialmente a la baja sus datos de calidad de activos
+      de forma que, aplicando la misma metodología, se rebasen esos umbrales.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento medio sobre activos de FY 2027 es inferior al 1,8%.
-  - La ratio GNPA al cierre de FY 2027 supera el 2,0%.
-  - La entidad no presenta datos o definiciones que permitan comparar estas métricas
-    con los umbrales indicados.
+  - La tasa de gross NPA supera el 2,0% al 31 de marzo de 2028.
+  - El coste del riesgo del ejercicio fiscal 2028 supera el 0,8% de los anticipos
+    promedio.
+  - El banco revisa sustancialmente a la baja sus datos de calidad de activos de forma
+    que, aplicando la misma metodología, se rebasen esos umbrales.
   horizon: medio
   id: H2-OPP-MB-IBN
   opportunity_id: OPP-MB-IBN
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-06-30'
-    expected: 1.8
+    deadline: '2028-03-31'
+    expected: 2.0
     met: null
-    metric: Rendimiento medio sobre activos en FY 2027
-    prediction: Para FY 2027, el rendimiento medio sobre activos será al menos 1,8%
-      y la ratio de préstamos brutos dudosos (GNPA) al cierre será como máximo 2,0%.
-    unit: '%'
+    metric: Gross NPA al cierre del ejercicio fiscal 2028
+    prediction: Al 31 de marzo de 2028, la tasa de préstamos brutos morosos (gross
+      NPA) será igual o inferior al 2,0% y el coste del riesgo acumulado durante el
+      ejercicio fiscal 2028 será igual o inferior al 0,8% de los anticipos promedio.
+    unit: '% de anticipos brutos; umbral máximo'
   priority: critical
   probability: 0.5
-  rationale: El paquete informa que el beneficio neto aumentó entre FY 2023 y FY 2026,
-    pero no aporta datos suficientes para validar retornos sostenibles sobre capital
-    o riesgo crediticio. La hipótesis exige que la rentabilidad y la morosidad se
-    mantengan simultáneamente dentro de umbrales observables; el crecimiento del beneficio
-    por sí solo no la confirma.
-  review_trigger: 'Dejar de creerla al publicarse los resultados de FY 2027 si el
-    rendimiento sobre activos queda por debajo del umbral o la GNPA lo supera; fecha
-    límite de evaluación: 2027-06-30.'
+  rationale: El crecimiento de ingresos y beneficios no basta para establecer que
+    la rentabilidad sea sostenible si viene acompañado de deterioro crediticio. La
+    evolución de los préstamos brutos morosos y del coste del riesgo permite contrastar
+    directamente esa posibilidad.
+  review_trigger: Dejar de creerla si cualquier informe trimestral publicado antes
+    del 31 de marzo de 2028 muestra gross NPA superior al 2,0% o coste del riesgo
+    anualizado superior al 0,8% durante dos trimestres consecutivos.
   secondary_hypotheses:
   - H1-OPP-MB-IBN
-  statement: ICICI Bank conservará una rentabilidad sobre activos elevada y una calidad
-    de activos controlada durante FY 2027, señal de que el crecimiento observado no
-    depende únicamente de expansión de balance ni de una relajación excesiva del riesgo.
+  statement: ICICI Bank mantendrá la calidad de sus activos mientras continúa expandiendo
+    su cartera de préstamos.
   status: ACTIVE
   ticker: IBN
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El exceso de rendimiento total del ADR frente al Nifty Bank en USD
-      es inferior a 8 puntos porcentuales al 2027-11-21.
+  - condition: El ROA del ejercicio fiscal 2028 es inferior al 1,8%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El rendimiento total del ADR es inferior al del índice de referencia
-      al 2027-11-21.
+  - condition: El ratio CET1 al 31 de marzo de 2028 es inferior al 15,0%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Los resultados de FY 2027 incumplen los umbrales de GNPA o rendimiento
-      sobre activos de H2 antes de la fecha objetivo.
+  - condition: El número de acciones diluidas promedio del ejercicio fiscal 2028 supera
+      en más de un 2,0% el del ejercicio fiscal 2026.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El exceso de rendimiento total del ADR frente al Nifty Bank en USD es inferior
-    a 8 puntos porcentuales al 2027-11-21.
-  - El rendimiento total del ADR es inferior al del índice de referencia al 2027-11-21.
-  - Los resultados de FY 2027 incumplen los umbrales de GNPA o rendimiento sobre activos
-    de H2 antes de la fecha objetivo.
+  - El ROA del ejercicio fiscal 2028 es inferior al 1,8%.
+  - El ratio CET1 al 31 de marzo de 2028 es inferior al 15,0%.
+  - El número de acciones diluidas promedio del ejercicio fiscal 2028 supera en más
+    de un 2,0% el del ejercicio fiscal 2026.
   horizon: medio
   id: H3-OPP-MB-IBN
   opportunity_id: OPP-MB-IBN
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-21'
-    expected: 8.0
+    deadline: '2028-03-31'
+    expected: 1.8
     met: null
-    metric: Exceso de rendimiento total de IBN frente al Nifty Bank en USD
-    prediction: Entre el cierre del 2026-11-21 y el 2027-11-21, el rendimiento total
-      del ADR IBN, incluidos dividendos y medido en USD, superará en al menos 8 puntos
-      porcentuales al rendimiento total del Nifty Bank convertido a USD.
-    unit: puntos porcentuales
-  priority: important
+    metric: ROA del ejercicio fiscal 2028
+    prediction: En el ejercicio fiscal terminado el 31 de marzo de 2028, el ROA de
+      ICICI Bank será igual o superior al 1,8%; el ratio CET1 al cierre será igual
+      o superior al 15,0%, y el número de acciones diluidas promedio no habrá aumentado
+      más de un 2,0% acumulado respecto al ejercicio fiscal 2026.
+    unit: '%; umbral mínimo'
+  priority: critical
   probability: 0.5
-  rationale: 'El paquete no aporta una explicación documentada de una infravaloración
-    ni datos de valoración que permitan afirmar que el mercado esté descontando mal
-    el negocio. Por ello, esta es una hipótesis de desempeño relativo, no una conclusión
-    de valor intrínseco: se somete a prueba mediante el rendimiento observable del
-    ADR frente a un referente sectorial y queda condicionada a que las métricas operativas
-    y financieras no se deterioren.'
-  review_trigger: Dejar de creerla si los resultados de FY 2027 incumplen cualquiera
-    de los umbrales de H2 o, en todo caso, si el exceso de rendimiento no alcanza
-    8 puntos porcentuales al cierre del 2027-11-21.
+  rationale: El aumento histórico de beneficios no demuestra por sí solo que el banco
+    genere retornos atractivos sobre su base de activos ni que pueda sostenerlos con
+    capital suficiente. El ROA, el capital CET1 y el número de acciones diluidas permiten
+    evaluar esas tres dimensiones; el FCF negativo no es una medida adecuada de generación
+    de efectivo para juzgar a un banco.
+  review_trigger: Dejar de creerla si los resultados anuales auditados del ejercicio
+    fiscal 2027 muestran ROA inferior al 1,6% o ratio CET1 inferior al 15,0%, o si
+    una emisión de acciones eleva el número de acciones diluidas en más del 2,0% acumulado
+    frente al ejercicio fiscal 2026.
   secondary_hypotheses:
   - H1-OPP-MB-IBN
   - H2-OPP-MB-IBN
-  statement: Durante los 12 meses posteriores a la fecha de corte, el ADR de ICICI
-    Bank generará un rendimiento total superior al del índice Nifty Bank convertido
-    a dólares estadounidenses, siempre que los resultados de FY 2027 no contradigan
-    las hipótesis de crecimiento y calidad de activos.
+  statement: El crecimiento de ICICI Bank se traducirá en rentabilidad sobre activos
+    sostenida y se financiará sin deteriorar materialmente su colchón de capital ni
+    aumentar excesivamente la dilución.
+  status: ACTIVE
+  ticker: IBN
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La rentabilidad total acumulada de IBN en dólares estadounidenses no
+      supera en al menos 10 puntos porcentuales la del Nifty Bank convertida a dólares
+      estadounidenses en el período definido.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La acción registra rentabilidad total negativa en dólares estadounidenses
+      en el período, aunque supere al índice de referencia.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La rentabilidad total acumulada de IBN en dólares estadounidenses no supera en
+    al menos 10 puntos porcentuales la del Nifty Bank convertida a dólares estadounidenses
+    en el período definido.
+  - La acción registra rentabilidad total negativa en dólares estadounidenses en el
+    período, aunque supere al índice de referencia.
+  horizon: medio
+  id: H4-OPP-MB-IBN
+  opportunity_id: OPP-MB-IBN
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-12-02'
+    expected: 10.0
+    met: null
+    metric: Rentabilidad total acumulada de IBN menos rentabilidad total acumulada
+      del Nifty Bank, en dólares estadounidenses
+    prediction: Entre el 2 de diciembre de 2026 y el 2 de diciembre de 2028, la rentabilidad
+      total de IBN, incluidos dividendos y medida en dólares estadounidenses, superará
+      en al menos 10 puntos porcentuales la rentabilidad total del Nifty Bank, medida
+      en rupias y convertida a dólares al tipo de cambio vigente en cada fecha.
+    unit: puntos porcentuales; exceso mínimo
+  priority: important
+  probability: 0.5
+  rationale: El crecimiento histórico de ingresos y beneficios no demuestra que la
+    acción esté infravalorada; además, la información disponible no permite establecer
+    un múltiplo de valoración de partida ni compararlo con fundamentales. Por ello,
+    la hipótesis se plantea como una predicción relativa de rentabilidad observable,
+    no como una conclusión de infravaloración.
+  review_trigger: Dejar de creerla si al 2 de diciembre de 2027 IBN acumula una rentabilidad
+    total inferior a la del Nifty Bank en al menos 10 puntos porcentuales y los datos
+    disponibles confirman que el crecimiento de depósitos no acompaña al crédito o
+    que se incumple alguno de los umbrales de calidad de activos o capital de H2 y
+    H3.
+  secondary_hypotheses:
+  - H1-OPP-MB-IBN
+  - H2-OPP-MB-IBN
+  - H3-OPP-MB-IBN
+  statement: Desde la fecha de corte, la acción de IBN ofrecerá una rentabilidad total
+    superior a la del índice Nifty Bank durante los próximos dos años, siempre que
+    se materialicen el crecimiento y la disciplina de riesgo y capital previstos.
   status: ACTIVE
   ticker: IBN
   version: 1

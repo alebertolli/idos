@@ -1,134 +1,6 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: No se publica ningún anuncio de contrato con Boeing antes de la fecha
-      objetivo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Boeing anuncia la selección de otro proveedor para el mismo sistema
-      antes del 2028-03-31.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - No se publica ningún anuncio de contrato con Boeing antes de la fecha objetivo.
-  - Boeing anuncia la selección de otro proveedor para el mismo sistema antes del
-    2028-03-31.
-  horizon: corto
-  id: H1-OPP-MULTIBAGGERS-HON-0001
-  opportunity_id: OPP-MULTIBAGGERS-HON-0001
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-03-31'
-    expected: 2000.0
-    met: null
-    metric: valor_contrato
-    prediction: Se anunciará oficialmente la firma del contrato con Boeing y se publicará
-      el valor del mismo (≥2,000 millones USD).
-    unit: millones USD
-  priority: critical
-  probability: 0.5
-  rationale: Honeywell ha invertido intensamente en su línea de productos de aviación
-    y mantiene relaciones estratégicas con Boeing; la tendencia de modernización de
-    flotas y la necesidad de sistemas más eficientes crean una demanda creciente que
-    favorece a proveedores con historial probado como Honeywell.
-  review_trigger: Si antes del 2028-03-31 Boeing comunica públicamente que ha adjudicado
-    el contrato a un competidor.
-  secondary_hypotheses: []
-  statement: Honeywell cerrará un contrato de suministro de sistemas de control de
-    vuelo para la nueva generación de aviones comerciales de Boeing, valor superior
-    a 2,000 millones de USD, antes del 2028-03-31.
-  status: ACTIVE
-  ticker: HON
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El ratio FCF/Ingresos reportado para FY2028 es inferior al 13%.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Honeywell revisa a la baja su guía de FCF antes del 2028-06-30.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El ratio FCF/Ingresos reportado para FY2028 es inferior al 13%.
-  - Honeywell revisa a la baja su guía de FCF antes del 2028-06-30.
-  horizon: medio
-  id: H2-OPP-MULTIBAGGERS-HON-0001
-  opportunity_id: OPP-MULTIBAGGERS-HON-0001
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-12-31'
-    expected: 15.0
-    met: null
-    metric: FCF/Ingresos
-    prediction: En los estados financieros de FY2028, el ratio FCF/Ingresos será ≥15%.
-    unit: '%'
-  priority: important
-  probability: 0.5
-  rationale: La compañía ha mejorado su gestión de capital de trabajo y está reduciendo
-    inversiones de capital no esenciales, mientras mantiene márgenes operativos estables;
-    además, la generación de efectivo de sus unidades de software y automatización
-    está creciendo a tasas superiores al promedio del sector.
-  review_trigger: Si antes del 2028-06-30 la compañía publica una guía de FCF que
-    indica un ratio esperado menor al 13% para FY2028.
-  secondary_hypotheses: []
-  statement: El flujo de caja libre (FCF) de Honeywell alcanzará al menos el 15% de
-    los ingresos consolidados al cierre del ejercicio fiscal 2028 (2028-12-31).
-  status: ACTIVE
-  ticker: HON
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El precio de cierre de HON no supera los 260 USD al 2028-12-31.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El promedio de los precios objetivo de los analistas principales cae
-      por debajo de 260 USD antes del 2028-06-30.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El precio de cierre de HON no supera los 260 USD al 2028-12-31.
-  - El promedio de los precios objetivo de los analistas principales cae por debajo
-    de 260 USD antes del 2028-06-30.
-  horizon: largo
-  id: H3-OPP-MULTIBAGGERS-HON-0001
-  opportunity_id: OPP-MULTIBAGGERS-HON-0001
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-12-31'
-    expected: 280.0
-    met: null
-    metric: PrecioAccion
-    prediction: El precio de cierre de HON será ≥280 USD en cualquier día antes del
-      2028-12-31.
-    unit: USD
-  priority: important
-  probability: 0.5
-  rationale: El consenso de analistas está subvaluando la combinación de crecimiento
-    moderado de ingresos, generación de flujo de caja libre positivo y una estructura
-    de deuda manejable; la materialización de los drivers operacionales y financieros
-    impulsará una revaloración del múltiplo EV/EBITDA y, por ende, del precio de la
-    acción.
-  review_trigger: Si antes del 2028-06-30 el consenso de precios objetivo de los analistas
-    principales se sitúa bajo 260 USD y no muestra tendencia de mejora.
-  secondary_hypotheses:
-  - H1-OPP-MULTIBAGGERS-HON-0001
-  - H2-OPP-MULTIBAGGERS-HON-0001
-  statement: El precio de la acción de Honeywell (HON) superará los 280 USD antes
-    del 2028-12-31.
-  status: ACTIVE
-  ticker: HON
-  version: 1
-- confidence: 0.0
-  falsification:
   - condition: El margen operativo ajustado reportado para FY2028 es inferior al 18%.
     metric: ''
     threshold: 0.0
@@ -167,6 +39,146 @@ hypotheses:
   statement: El margen operativo ajustado de Honeywell alcanzará el 20% al cierre
     del ejercicio fiscal 2028 (2028-12-31) gracias a la adopción del programa de Digital
     Twins en sus unidades de automatización industrial.
+  status: ACTIVE
+  ticker: HON
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: Los ingresos TTM al 2027-09-30 son inferiores a 38.875 millones de
+      dólares.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: Los ingresos orgánicos publicados para el periodo comparable muestran
+      una contracción interanual.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - Los ingresos TTM al 2027-09-30 son inferiores a 38.875 millones de dólares.
+  - Los ingresos orgánicos publicados para el periodo comparable muestran una contracción
+    interanual.
+  horizon: medio
+  id: H1-OPP-MULTIBAGGERS-HON-0001
+  opportunity_id: OPP-MULTIBAGGERS-HON-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-09-30'
+    expected: 38875.0
+    met: null
+    metric: Ingresos TTM
+    prediction: En el periodo TTM finalizado el 2027-09-30, los ingresos serán al
+      menos un 3% superiores a los 37.743 millones de dólares del TTM finalizado el
+      2026-09-30.
+    unit: millones de USD
+  priority: important
+  probability: 0.5
+  rationale: La empresa opera en varios mercados industriales y de infraestructura,
+    lo que podría sostener la demanda en más de un segmento. Los ingresos TTM reportados
+    de 37.743 millones de dólares ofrecen una base para medir el crecimiento, pero
+    la información disponible no permite confirmar la demanda, la cartera de pedidos
+    ni la cuota de mercado.
+  review_trigger: Dejar de creerla si Honeywell reporta dos trimestres consecutivos
+    de contracción interanual de ingresos orgánicos antes del 2027-09-30.
+  secondary_hypotheses: []
+  statement: Honeywell mantendrá crecimiento orgánico moderado en sus negocios de
+    automatización, edificios y soluciones energéticas, pese a la incertidumbre sobre
+    la conversión de ingresos en caja.
+  status: ACTIVE
+  ticker: HON
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El FCF TTM al 2027-09-30 es inferior a 3.000 millones de dólares.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: En dos publicaciones trimestrales consecutivas anteriores a la fecha
+      objetivo, el FCF acumulado de los últimos cuatro trimestres no supera 1.500
+      millones de dólares.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El FCF TTM al 2027-09-30 es inferior a 3.000 millones de dólares.
+  - En dos publicaciones trimestrales consecutivas anteriores a la fecha objetivo,
+    el FCF acumulado de los últimos cuatro trimestres no supera 1.500 millones de
+    dólares.
+  horizon: medio
+  id: H2-OPP-MULTIBAGGERS-HON-0001
+  opportunity_id: OPP-MULTIBAGGERS-HON-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-09-30'
+    expected: 3000.0
+    met: null
+    metric: FCF TTM
+    prediction: El FCF TTM al 2027-09-30 será de al menos 3.000 millones de dólares.
+    unit: millones de USD
+  priority: critical
+  probability: 0.5
+  rationale: El FCF TTM de 967 millones de dólares contrasta con 5.422 millones de
+    dólares en FY 2025. La brecha justifica probar una recuperación, aunque los datos
+    disponibles no identifican si se debe a capital de trabajo, inversión, resultados
+    operativos u otros factores; por ello, la hipótesis no presupone una causa concreta.
+  review_trigger: Dejar de creerla si un reporte trimestral muestra FCF TTM inferior
+    a 1.500 millones de dólares después del 2027-03-31, o si la dirección reduce explícitamente
+    su previsión de caja para el periodo siguiente.
+  secondary_hypotheses:
+  - H1-OPP-MULTIBAGGERS-HON-0001
+  statement: La generación de flujo de caja libre de Honeywell se recuperará desde
+    el nivel TTM inusualmente bajo reportado al 2026-09-30.
+  status: ACTIVE
+  ticker: HON
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La rentabilidad total de HON menos la de XLI es inferior a 5 puntos
+      porcentuales al 2027-12-02.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: HON registra una rentabilidad total inferior a la de XLI durante el
+      periodo de medición.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La rentabilidad total de HON menos la de XLI es inferior a 5 puntos porcentuales
+    al 2027-12-02.
+  - HON registra una rentabilidad total inferior a la de XLI durante el periodo de
+    medición.
+  horizon: medio
+  id: H3-OPP-MULTIBAGGERS-HON-0001
+  opportunity_id: OPP-MULTIBAGGERS-HON-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-02'
+    expected: 5.0
+    met: null
+    metric: Rentabilidad total relativa de HON frente a XLI
+    prediction: Entre el 2026-12-02 y el 2027-12-02, la rentabilidad total de HON,
+      incluidos dividendos, superará en al menos 5 puntos porcentuales la rentabilidad
+      total del ETF Industrial Select Sector SPDR (XLI).
+    unit: puntos porcentuales
+  priority: informational
+  probability: 0.5
+  rationale: Una recuperación de la caja, junto con un crecimiento moderado de ingresos,
+    podría mejorar la percepción de la calidad de los resultados y respaldar el rendimiento
+    relativo. Sin datos de valoración, rentabilidad sobre el capital o expectativas
+    del mercado, esta es una hipótesis de mercado de confianza limitada y se contrasta
+    directamente con un índice sectorial.
+  review_trigger: Dejar de creerla antes de la fecha objetivo si HON acumula una rentabilidad
+    total inferior a la de XLI por al menos 10 puntos porcentuales al cierre de un
+    mes calendario posterior al 2026-12-02.
+  secondary_hypotheses:
+  - H1-OPP-MULTIBAGGERS-HON-0001
+  - H2-OPP-MULTIBAGGERS-HON-0001
+  statement: La acción de Honeywell obtendrá una rentabilidad total superior a la
+    del mercado industrial estadounidense durante los próximos doce meses.
   status: ACTIVE
   ticker: HON
   version: 1

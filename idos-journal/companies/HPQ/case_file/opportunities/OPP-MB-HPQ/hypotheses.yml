@@ -1,148 +1,193 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El margen operativo ajustado del ejercicio fiscal 2027 aumenta al menos
-      0,50 puntos porcentuales frente al ejercicio fiscal 2026.
+  - condition: Los ingresos TTM publicados para FY 2027 son iguales o inferiores a
+      los del período TTM anterior.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La empresa reporta crecimiento de ingresos de al menos 3% en el ejercicio
-      fiscal 2027 y un aumento del margen operativo ajustado de al menos 0,50 puntos
-      porcentuales.
+  - condition: Los ingresos de dos trimestres consecutivos disminuyen interanualmente
+      y la dirección atribuye la caída a debilidad persistente de demanda, no a factores
+      temporales.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen operativo ajustado del ejercicio fiscal 2027 aumenta al menos 0,50 puntos
-    porcentuales frente al ejercicio fiscal 2026.
-  - La empresa reporta crecimiento de ingresos de al menos 3% en el ejercicio fiscal
-    2027 y un aumento del margen operativo ajustado de al menos 0,50 puntos porcentuales.
+  - Los ingresos TTM publicados para FY 2027 son iguales o inferiores a los del período
+    TTM anterior.
+  - Los ingresos de dos trimestres consecutivos disminuyen interanualmente y la dirección
+    atribuye la caída a debilidad persistente de demanda, no a factores temporales.
   horizon: medio
   id: H1-OPP-MB-HPQ
   opportunity_id: OPP-MB-HPQ
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-15'
-    expected: 0.5
+    deadline: '2027-12-02'
+    expected: 2.0
     met: null
-    metric: Cambio interanual del margen operativo ajustado
-    prediction: En el ejercicio fiscal 2027, el margen operativo ajustado reportado
-      por HP será menos de 0,50 puntos porcentuales superior al del ejercicio fiscal
-      2026.
-    unit: puntos porcentuales como umbral de mejora que la hipótesis predice que no
-      se alcanzará
-  priority: critical
+    metric: Variación interanual de ingresos TTM al cierre de FY 2027
+    prediction: En los resultados del FY 2027, publicados como máximo el 2027-12-02,
+      los ingresos de los últimos doce meses serán al menos un 2% superiores a los
+      de los doce meses anteriores.
+    unit: porcentaje mínimo
+  priority: important
   probability: 0.5
-  rationale: La presión competitiva y la posible debilidad de la demanda pueden limitar
-    el crecimiento de ingresos y la expansión de márgenes. La tesis de mejora operativa
-    quedaría cuestionada si los resultados no muestran una mejora medible frente al
-    ejercicio fiscal 2026.
-  review_trigger: Dejar de creer esta hipótesis si los resultados anuales del ejercicio
-    fiscal 2027, o una actualización oficial que presente resultados completos de
-    ese ejercicio, muestran una expansión del margen operativo ajustado de al menos
-    0,50 puntos porcentuales frente al ejercicio fiscal 2026.
+  rationale: Los ingresos TTM aumentaron frente al FY 2025, lo que indica que la actividad
+    reciente no muestra un deterioro inmediato. La hipótesis supone que esa tendencia
+    puede mantenerse, pero el contexto disponible no permite verificar demanda por
+    producto ni crecimiento de mercado.
+  review_trigger: Dejar de creerla si un informe trimestral publicado antes del 2027-12-02
+    muestra una caída interanual de ingresos TTM, o si la guía de ingresos para FY
+    2027 se revisa a la baja por debilidad de demanda.
   secondary_hypotheses: []
-  statement: HP Inc. no logrará una mejora operativa suficiente en el ejercicio fiscal
-    2027 para compensar el bajo crecimiento de sus negocios principales.
+  statement: El crecimiento de ingresos de HP Inc. continuará durante los próximos
+    cuatro trimestres, en lugar de revertirse tras el aumento observado frente al
+    FY 2025.
   status: ACTIVE
   ticker: HPQ
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La cobertura de intereses del ejercicio fiscal 2027 es igual o superior
-      a 4,0 veces, usando beneficio operativo GAAP y gasto por intereses reportados
-      en los estados financieros.
+  - condition: El margen bruto GAAP de FY 2027 cae más de 0,5 puntos porcentuales
+      frente a FY 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: HP reduce el gasto por intereses y eleva el beneficio operativo de
-      forma que la cobertura calculada con esas partidas alcanza al menos 4,0 veces.
+  - condition: Dos trimestres consecutivos muestran una caída interanual del margen
+      bruto y la dirección no identifica medidas con efecto cuantificable para revertirla.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La cobertura de intereses del ejercicio fiscal 2027 es igual o superior a 4,0
-    veces, usando beneficio operativo GAAP y gasto por intereses reportados en los
-    estados financieros.
-  - HP reduce el gasto por intereses y eleva el beneficio operativo de forma que la
-    cobertura calculada con esas partidas alcanza al menos 4,0 veces.
+  - El margen bruto GAAP de FY 2027 cae más de 0,5 puntos porcentuales frente a FY
+    2026.
+  - Dos trimestres consecutivos muestran una caída interanual del margen bruto y la
+    dirección no identifica medidas con efecto cuantificable para revertirla.
   horizon: medio
   id: H2-OPP-MB-HPQ
   opportunity_id: OPP-MB-HPQ
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-15'
-    expected: 4.0
+    deadline: '2027-12-02'
+    expected: -0.5
     met: null
-    metric: Cobertura de intereses
-    prediction: La cobertura de intereses del ejercicio fiscal 2027, calculada como
-      beneficio operativo GAAP dividido por gasto por intereses, será inferior a 4,0
-      veces.
-    unit: veces; se predice un resultado inferior a este umbral
+    metric: Variación del margen bruto GAAP de FY 2027 frente a FY 2026
+    prediction: El margen bruto GAAP de FY 2027 no será más de 0,5 puntos porcentuales
+      inferior al margen bruto GAAP de FY 2026.
+    unit: puntos porcentuales como límite inferior
   priority: critical
   probability: 0.5
-  rationale: Si el crecimiento y la mejora operativa son limitados, el beneficio operativo
-    puede no aumentar lo suficiente para fortalecer la capacidad de cubrir los gastos
-    por intereses. La evolución de esta métrica permitirá comprobar directamente la
-    parte financiera de la tesis.
-  review_trigger: Dejar de creer esta hipótesis si los estados financieros anuales
-    del ejercicio fiscal 2027 muestran una cobertura de intereses igual o superior
-    a 4,0 veces.
+  rationale: El margen bruto descendió pese al aumento de ingresos y FCF TTM frente
+    al FY 2025. Si el crecimiento se sostiene, una estabilización del margen impediría
+    que la presión de costes, mezcla de productos o precios se traduzca en un deterioro
+    adicional; el contexto disponible no permite identificar cuál de esos factores
+    explica la caída.
+  review_trigger: Dejar de creerla cuando un informe de resultados muestre una caída
+    interanual superior a 0,5 puntos porcentuales en el margen bruto GAAP TTM, o cuando
+    la guía anual implique superar ese umbral de deterioro.
   secondary_hypotheses:
   - H1-OPP-MB-HPQ
-  statement: La cobertura de intereses de HP no mejorará hasta un nivel que reduzca
-    materialmente el riesgo financiero durante el ejercicio fiscal 2027.
+  statement: La presión sobre el margen bruto se moderará y no continuará deteriorándose
+    de forma significativa durante FY 2027.
   status: ACTIVE
   ticker: HPQ
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El precio de cierre ajustado del 2027-11-26 es superior al 85% del
-      precio de cierre ajustado del 2026-11-26.
+  - condition: El FCF TTM de FY 2027 es inferior al FCF TTM de FY 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La acción registra un rendimiento total positivo entre ambas fechas,
-      incluidos los dividendos.
+  - condition: HP reduce su guía de FCF para FY 2027 por debajo del nivel de FY 2026
+      y la causa principal es una menor generación operativa recurrente.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El precio de cierre ajustado del 2027-11-26 es superior al 85% del precio de cierre
-    ajustado del 2026-11-26.
-  - La acción registra un rendimiento total positivo entre ambas fechas, incluidos
-    los dividendos.
+  - El FCF TTM de FY 2027 es inferior al FCF TTM de FY 2026.
+  - HP reduce su guía de FCF para FY 2027 por debajo del nivel de FY 2026 y la causa
+    principal es una menor generación operativa recurrente.
   horizon: medio
   id: H3-OPP-MB-HPQ
   opportunity_id: OPP-MB-HPQ
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-26'
-    expected: -15.0
+    deadline: '2027-12-02'
+    expected: 3.0
     met: null
-    metric: Variación del precio de cierre ajustado
-    prediction: El precio de cierre ajustado de HP el 2027-11-26 será al menos 15%
-      inferior al precio de cierre ajustado del 2026-11-26.
-    unit: porcentaje entre 2026-11-26 y 2027-11-26
-  priority: important
+    metric: Variación interanual del FCF TTM de FY 2027
+    prediction: El FCF TTM reportado para FY 2027 será al menos un 3% superior al
+      FCF TTM de FY 2026, usando la definición de FCF que HP presente de forma consistente
+      en ambos períodos.
+    unit: porcentaje mínimo
+  priority: critical
   probability: 0.5
-  rationale: La tesis sostiene que la acción cotiza por encima del máximo consenso
-    de analistas. Si el crecimiento o la cobertura de intereses decepcionan, el precio
-    puede ajustarse a la baja; sin embargo, esa premisa de valoración debe verificarse
-    con datos de mercado fechados y no se da por confirmada aquí.
-  review_trigger: Dejar de creer esta hipótesis si el precio de cierre ajustado al
-    2027-11-26 no muestra una caída de al menos 15% frente al 2026-11-26, o si antes
-    de esa fecha HP reporta resultados que provocan una revisión sostenida al alza
-    de sus perspectivas de crecimiento y beneficios.
+  rationale: El FCF TTM aumentó frente al FY 2025, una señal favorable que complementa
+    el crecimiento de ingresos. La persistencia dependerá de que la generación operativa
+    de caja no se vea contrarrestada por capital circulante, impuestos, reestructuración
+    u otros usos de efectivo.
+  review_trigger: Dejar de creerla ante una revisión de guía que sitúe el FCF de FY
+    2027 por debajo del de FY 2026, o cuando un informe anual confirme una variación
+    interanual negativa.
   secondary_hypotheses:
   - H1-OPP-MB-HPQ
   - H2-OPP-MB-HPQ
-  statement: La valoración de HP se contraerá durante los próximos doce meses, en
-    línea con la posibilidad de que el precio actual incorpore expectativas de crecimiento
-    y mejora operativa superiores a las que finalmente se materialicen.
+  statement: HP mantendrá crecimiento positivo del flujo de caja libre TTM en FY 2027,
+    aunque su conversión de ingresos a caja podría seguir siendo sensible al capital
+    circulante y a la inversión.
+  status: ACTIVE
+  ticker: HPQ
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El rendimiento total de HPQ queda por debajo del del S&P 500, o lo
+      supera en menos de 5 puntos porcentuales, durante el período definido.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El desempeño relativo negativo coincide con una reducción de la guía
+      de FCF o con un deterioro del margen bruto superior al umbral de H2.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El rendimiento total de HPQ queda por debajo del del S&P 500, o lo supera en menos
+    de 5 puntos porcentuales, durante el período definido.
+  - El desempeño relativo negativo coincide con una reducción de la guía de FCF o
+    con un deterioro del margen bruto superior al umbral de H2.
+  horizon: medio
+  id: H4-OPP-MB-HPQ
+  opportunity_id: OPP-MB-HPQ
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-02'
+    expected: 5.0
+    met: null
+    metric: Rendimiento total de HPQ menos rendimiento total del S&P 500
+    prediction: Entre el cierre del 2026-12-02 y el cierre del 2027-12-02, el rendimiento
+      total de HPQ, incluidos dividendos, superará el rendimiento total del S&P 500
+      en al menos 5 puntos porcentuales.
+    unit: puntos porcentuales mínimo
+  priority: informational
+  probability: 0.5
+  rationale: El crecimiento de ingresos y FCF puede respaldar expectativas de beneficios
+    y reducir la percepción de deterioro operativo. Sin embargo, el paquete no aporta
+    valoración, expectativas del mercado ni datos de precio; por ello, esta hipótesis
+    de mercado es condicional y no implica que la acción esté infravalorada.
+  review_trigger: Dejar de creerla si, antes del 2027-12-02, HPQ acumula un rendimiento
+    total inferior al S&P 500 en 10 puntos porcentuales o más y la diferencia coincide
+    con revisiones negativas de ingresos, margen o FCF.
+  secondary_hypotheses:
+  - H1-OPP-MB-HPQ
+  - H2-OPP-MB-HPQ
+  - H3-OPP-MB-HPQ
+  statement: Si HP sostiene el crecimiento de ingresos y estabiliza sus márgenes y
+    FCF, su acción obtendrá un rendimiento total superior al del S&P 500 durante los
+    doce meses posteriores a la fecha de corte.
   status: ACTIVE
   ticker: HPQ
   version: 1

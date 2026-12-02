@@ -1,69 +1,101 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - CAGR de ingresos 3 años ≈ 6.2%.
-  - Conversión de FCF a ingreso ≈ -274%.
-  - Precio actual 85.42 USD (2026-10-30) – yfinance.
-  - Revenue TTM 67,440 millones (2026-09-30) – stockanalysis.com.
-  - FCF TTM -72,510 millones (2026-09-30) – stockanalysis.com.
-  - Current ratio 0 (2026-09-30) – stockanalysis.com.
+  - La amplitud geográfica y de segmentos podría ofrecer varios motores de ingresos,
+    pero el paquete no permite determinar su contribución relativa ni rentabilidad.
+  - La brecha entre cotización y objetivos consensuados es una expectativa observable,
+    no evidencia suficiente de infravaloración.
+  - 'El resumen identifica cuatro segmentos de negocio y describe actividades bancarias
+    y de gestión patrimonial; fuente: resumen financiero, análisis al 2026-12-02.'
+  - 'La cotización reportada fue USD 83.33 al 2026-12-01; fuente: yfinance, https://finance.yahoo.com/quote/HSBC/.'
+  - 'El consenso observado reportó un rango de objetivos de USD 90.00–112.05 al 2026-12-02;
+    fuente: stockanalysis, https://stockanalysis.com/stocks/hsbc/forecast/.'
+  - 'La evidencia de mercado reporta momentum de 12 meses de 16.7741%, drawdown de
+    22.7424% y volatilidad de 90 días de 26.9543% para los períodos especificados
+    en el Research Intake Package; fuente: yfinance, https://finance.yahoo.com/quote/HSBC/history/.'
   preguntas_abiertas:
-  - EBITDA no reportado, impide cálculo de net debt/EBITDA.
-  - Datos de diluted shares ausentes, impide cálculo de dilution yoy.
+  - ¿Qué retornos sobre capital obtiene cada segmento y cómo se comparan con su costo
+    de capital?
+  - ¿Qué mercados direccionables y penetración corresponden a cada franquicia, y qué
+    evidencia sustenta su evolución?
+  - ¿Cómo se reconcilian las unidades, monedas y períodos de FCF, deuda y efectivo
+    reportados para un banco?
+  - ¿Qué supuestos, cobertura y fecha base respaldan los objetivos de analistas?
 catalizadores_previos: &id001
 - descripcion: ''
-  generated_at: '2026-11-20T15:42:14.421969-03:00'
+  generated_at: '2026-11-21T16:06:55.387597-03:00'
   horizonte: ''
   impacto: ''
   nivel_confianza: ''
   opp_id: OPP-MB-HSBC
   probabilidad_anterior: null
 - descripcion: ''
-  generated_at: '2026-11-20T15:42:14.421969-03:00'
+  generated_at: '2026-11-21T16:06:55.387597-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-HSBC
+  probabilidad_anterior: null
+- descripcion: ''
+  generated_at: '2026-11-21T16:06:55.387597-03:00'
   horizonte: ''
   impacto: ''
   nivel_confianza: ''
   opp_id: OPP-MB-HSBC
   probabilidad_anterior: null
 clasificacion_oportunidad:
-  categoria: moderada
-  justificacion: El precio actual (85.42 USD) está por debajo del consenso medio de
-    103.02 USD, indicando posible margen de revalorización, pero la liquidez y cobertura
-    son muy débiles.
+  categoria: Investigación requerida; evidencia insuficiente para validar una tesis
+    de crecimiento de tipo multibagger.
+  justificacion: El paquete identifica un perfil de investigación multibaggers y una
+    puntuación de descubrimiento de 65.06, pero no aporta datos suficientes sobre
+    retornos sobre capital, reinversión, penetración de mercado ni dilución para validar
+    ese encuadre.
 comparativa_catalizadores: []
 dominio_business_quality:
-  analisis: Modelo de negocio diversificado y presencia global, pero la calidad de
-    activos y generación de efectivo son débiles.
-  rating: B
+  analisis: El resumen describe un modelo bancario internacional y cuatro segmentos,
+    pero no cuantifica mercados direccionables, penetración, retornos sobre capital,
+    costos de cambio ni poder de fijación de precios. Sin esos datos no puede determinarse
+    la fortaleza del moat ni su erosión.
+  rating: No concluyente
 dominio_catalizadores:
-- catalizador: Recuperación en Asia
-  detalle: Mayor crecimiento de ingresos en el segmento Hong Kong podría impulsar
-    el CAGR.
-- catalizador: Programa de reducción de costos
-  detalle: Podría mejorar márgenes y generar flujo de caja positivo.
-- catalizador: Alivio regulatorio de capital
-  detalle: Reduciría el net debt y mejoraría la relación net debt/EBITDA.
+- catalizador: Resultados financieros posteriores con desglose comparable por segmento
+    podrían esclarecer el mecanismo de crecimiento y la rentabilidad de las franquicias.
+  estado: Hito por observar; el paquete no proporciona una fecha de publicación.
+- catalizador: Información verificable sobre asignación de capital, recompras, dividendos
+    y evolución de acciones en circulación permitiría evaluar retornos al accionista
+    y dilución.
+  estado: Pendiente; no se aportan series de acciones ni datos de asignación de capital.
+- catalizador: Datos de ingresos, beneficios y flujo de caja con períodos y monedas
+    reconciliados permitirían contrastar la trayectoria financiera con el consenso.
+  estado: Pendiente; los campos disponibles presentan limitaciones de comparabilidad.
 dominio_esg_supply_chain: {}
 dominio_financial_health: {}
 dominio_growth: {}
 dominio_management: {}
 dominio_riesgos:
-- detalle: Current ratio reportado es 0, muy por debajo del umbral de 0.5.
-  riesgo: Liquidez
-- detalle: Interest coverage ratio reportado es 0, bajo el umbral de 2.0.
-  riesgo: Cobertura de intereses
-- detalle: FCF es negativo y la conversión de FCF a ingresos es -274%.
-  riesgo: Flujo de caja libre
+- riesgo: La evidencia financiera aportada no permite calcular los cinco ratios solicitados
+    con inputs comparables, fechados y respaldados por las URL autorizadas.
+- riesgo: El FCF reportado para TTM al 2026-09-30 es negativo, pero la unidad monetaria
+    y la comparabilidad con la serie histórica no están establecidas en el paquete.
+- riesgo: Los datos disponibles no permiten evaluar solvencia bancaria, calidad de
+    activos, adecuación de capital ni sensibilidad a tasas.
+- riesgo: La medición de drawdown y volatilidad corresponde al período informado y
+    no establece por sí misma la causa ni la persistencia del riesgo.
 error_mercado:
-  catalizador_cambio: Mejora inesperada en márgenes netos o reducción de deuda neta.
-  conclusion_error_valoracion: Existe una discrepancia entre el precio y el consenso
-    que justifica una revisión de los supuestos de riesgo.
-  consenso_actual: 103.02
-  hipotesis_contraria: El mercado podría estar subvalorando riesgos de liquidez y
-    generación de efectivo negativos.
-  razonamiento: El precio está 20% por debajo del promedio de los analistas, mientras
-    que indicadores clave como current ratio e interest coverage son cero.
-generated_at: '2026-11-21T16:06:55.387597-03:00'
+  catalizador_cambio: La publicación de resultados comparables y datos sobre capital,
+    calidad de activos, ingresos y flujo de caja permitiría evaluar si la evidencia
+    financiera converge o diverge del consenso observado.
+  conclusion_error_valoracion: La diferencia entre cotización y consenso es observable,
+    pero no basta para concluir que existe un error de valoración.
+  consenso_actual: El precio observado fue USD 83.33 al 2026-12-01; el consenso de
+    precio objetivo reportado fue USD 103.02 al 2026-12-02, con rango USD 90.00–112.05.
+  hipotesis_contraria: El rango de analistas podría no reflejar deterioro en beneficios,
+    calidad del flujo de caja o riesgos propios de un banco; el paquete no aporta
+    estimaciones de beneficios ni metodología del consenso para comprobarlo.
+  razonamiento: El precio tuvo momentum de 12 meses de 16.7741% y drawdown de 22.7424%
+    en el período reportado; esos datos de mercado no sustituyen una valoración fundamental
+    ni explican por sí solos la brecha frente al consenso.
+generated_at: '2026-12-02T10:25:49.632926-03:00'
 integridad_tesis: {}
 opinion_valoracion: ''
 opp_id: OPP-MB-HSBC
@@ -86,7 +118,7 @@ prompt_inputs:
   insider_ownership: 0
   name: HSBC Holdings plc
   operating_margin: 49.04
-  pe_ratio: 10.63
+  pe_ratio: 11.11
   products: ''
   revenue: 67440000000.0
   revenue_growth: 16.35
@@ -94,57 +126,76 @@ prompt_inputs:
   sector: Financial Services
   ticker: HSBC
 ratios_investigados:
-- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
-    a sus inputs de evidencia.
-  metric: revenue_cagr_3y_pct
-  period_end: '2026-09-30'
-  sources:
-  - name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/HSBC/financials/
-  status: unavailable
-  unit: percent
-  value: null
-- formula: reported
+- formula: (revenue_t / revenue_t-3)^(1/3) - 1
   inputs:
-    fcf_growth_FY_2022: 1352.41
-  limitations: Solo disponible FY 2022; falta serie histórica completa.
-  metric: fcf_growth_pct
-  period_end: '2022-12-31'
+    revenue_history: Se reportan observaciones FY 2022 a FY 2025, pero en source_reported_amount
+      sin moneda declarada.
+  limitations: No se calcula porque el paquete no especifica la moneda de la serie
+    de ingresos; no puede validarse compatibilidad monetaria con los inputs exigidos.
+  metric: revenue_cagr_3y_pct
+  period_end: null
   sources:
   - name: stockanalysis.com
     url: https://stockanalysis.com/stocks/hsbc/financials/
-  status: reported
+  status: unavailable
   unit: percent
-  value: 1352.41
-- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
-    a sus inputs de evidencia.
+  value: null
+- formula: (FCF_t / FCF_t-1) - 1; requiere FCF comparable y positivo en ambos períodos
+  inputs:
+    fcf_history: La serie incluye valores positivos y negativos en FY 2022–FY 2025.
+  limitations: No se calcula porque los períodos consecutivos no tienen FCF positivo
+    en ambos períodos, condición requerida; además, la moneda no está especificada.
+  metric: fcf_growth_pct
+  period_end: null
+  sources:
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/hsbc/financials/
+  status: unavailable
+  unit: percent
+  value: null
+- formula: FCF / net_income * 100
+  inputs:
+    fcf: 'TTM al 2026-09-30: -72510000000, unit provider_financial_currency.'
+    net_income_history: 'TTM al 2026-09-30: 26435.0, unit source_reported_amount.'
+  limitations: No se calcula porque las unidades y escalas reportadas no son compatibles
+    ni se declara la moneda del FCF y del ingreso neto.
   metric: fcf_conversion_pct
   period_end: '2026-09-30'
   sources:
   - name: stockanalysis.com
     url: https://stockanalysis.com/stocks/HSBC/statistics/
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/hsbc/financials/
   status: unavailable
   unit: percent
   value: null
-- formula: (Total_Debt - Cash_and_Investments) / EBITDA
+- formula: (total_debt - cash_and_equivalents) / EBITDA
   inputs:
-    Cash_and_Investments: 1188199
-    Total_Debt: 851906
-  limitations: EBITDA no reportado (valor 'n/a').
+    ebitda: n/a, TTM al 2026-09-30.
+    net_cash_history: 'Current al 2026-09-30: 336293.0, unit source_reported_amount.'
+  limitations: EBITDA no está disponible como valor numérico y la unidad monetaria
+    de net_cash no está declarada; no se puede calcular ni validar compatibilidad.
   metric: net_debt_ebitda
   period_end: '2026-09-30'
   sources:
   - name: stockanalysis.com
     url: https://stockanalysis.com/stocks/hsbc/financials/
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/HSBC/statistics/
   status: unavailable
   unit: x
   value: null
-- formula: (Diluted_Shares_t / Diluted_Shares_t-1) - 1
-  inputs: {}
-  limitations: Datos de diluted shares no proporcionados.
+- formula: (diluted_shares_t / diluted_shares_t-1) - 1
+  inputs:
+    shares_outstanding: 17110000000.0, TTM al 2026-09-30; no se aporta observación
+      comparable del período anterior.
+  limitations: Falta una serie fechada de acciones diluidas o en circulación para
+    ambos períodos comparables; el dato puntual no permite calcular dilución interanual.
   metric: dilution_yoy_pct
-  period_end: null
-  sources: []
+  period_end: '2026-09-30'
+  sources:
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/HSBC/statistics/
   status: unavailable
   unit: percent
   value: null
@@ -179,7 +230,7 @@ ratios_investigados:
   unit: percent
   value: null
 research_input_snapshot:
-  analysis_as_of_date: '2026-11-21'
+  analysis_as_of_date: '2026-12-02'
   business_model: 'HSBC Holdings plc engages in the provision of banking and financial
     products and services worldwide. It operates through four segments: Hong Kong,
     UK, Corporate and Institutional Banking, and International Wealth and Premier
@@ -194,184 +245,386 @@ research_input_snapshot:
     United Kingdom.'
   capital_allocation: N/A
   ceo_tenure: 0
-  current_price: 85.41999816894531
-  current_price_as_of_date: '2026-10-30'
+  current_price: 83.33000183105469
+  current_price_as_of_date: '2026-12-01'
   current_price_source: yfinance
   debt_maturity_profile: N/A
   debt_to_equity: 0.0434
   excess_return_roic_wacc: null
-  existing_wiki: "## 1. Visión General de la Compañía\n\nHSBC Holdings plc es un banco\
-    \ universal internacional que ofrece productos y servicios bancarios y patrimoniales\
-    \ a particulares, empresas e instituciones. El resumen disponible identifica cuatro\
-    \ segmentos: Hong Kong, UK, Corporate and Institutional Banking e International\
-    \ Wealth and Premier Banking. La compañía opera en varias geografías, con presencia\
-    \ destacada en Hong Kong y el Reino Unido.\n\nSu modelo bancario comprende captación\
-    \ de depósitos y financiación mayorista, evaluación de crédito y asignación de\
-    \ capital, y distribución de préstamos, pagos y productos financieros. Los productos\
-    \ descritos incluyen cuentas, depósitos, tarjetas, préstamos hipotecarios, personales\
-    \ y comerciales, además de servicios financieros y patrimoniales.  \n**Fuente:**\
-    \ descripción de negocio proporcionada en la wiki existente y análisis AOIF; no\
-    \ se aportan fechas de referencia para estas descripciones.\n\n## 2. Modelo de\
-    \ Negocio y Posición Competitiva\n\nLos principales motores de ingresos son el\
-    \ margen entre los intereses cobrados por préstamos y los pagados por depósitos,\
-    \ junto con comisiones por servicios financieros. La financiación y los pagos\
-    \ comerciales, la banca minorista y la gestión patrimonial complementan esas fuentes.\n\
-    \nEl análisis AOIF caracteriza la posición competitiva como líder y el moat como\
-    \ estrecho. Las ventajas señaladas son la marca global, las relaciones de largo\
-    \ plazo con clientes, la escala en pagos y financiación comercial y las redes\
-    \ internacionales, incluida la presencia en Hong Kong. Estas ventajas no están\
-    \ respaldadas en el material suministrado por métricas de cuota de mercado, retención,\
-    \ precios o rentabilidad por segmento; por tanto, su sostenibilidad no queda verificada.\n\
-    \nLa industria es madura y fuertemente regulada. La rentabilidad es sensible a\
-    \ los tipos de interés, el ciclo crediticio y la actividad económica. La digitalización\
-    \ puede presionar costes y fidelidad, aunque el paquete no cuantifica esos efectos.\
-    \ Entre las compañías relacionadas del sector figuran [[C]], [[BSBR]], [[AIG]],\
-    \ [[AXP]], [[AEG]] y [[BX]]; la lista de entrada también incluye [[C]] dos veces.\n\
-    \n## 3. Perfil Financiero\n\nLas cifras siguientes se reproducen tal como aparecen\
-    \ en los inputs. No se especifican unidades ni, para varias métricas, el método\
-    \ de cálculo; no deben interpretarse como series plenamente comparables sin verificar\
-    \ la fuente primaria.\n\n| Métrica | Valor o período informado | Lectura y limitaciones\
-    \ |\n|---|---:|---|\n| Crecimiento de ingresos | 16,35% | AOIF lo informa como\
-    \ crecimiento de revenue; no se especifican período, fórmula ni unidades. |\n\
-    | Margen operativo | 49,04% | Valor AOIF; definición y período no especificados.\
-    \ |\n| ROIC | 13,63% | Valor AOIF; definición y período no especificados. La utilidad\
-    \ de esta métrica requiere revisión para un banco. |\n| PER | 10,79 | Valor AOIF;\
-    \ fecha y base de beneficios no especificadas. |\n| Ingresos FY 2022–FY 2025 |\
-    \ Se describe crecimiento | No se suministran los importes ni una tasa verificable.\
-    \ |\n| Utilidad neta TTM al 2026-09-30 | Positiva | El importe no se incluye en\
-    \ el material disponible. |\n| FCF FY 2024 | 19.724 | Unidad no especificada.\
-    \ |\n| FCF FY 2025 | -140.588 | Unidad no especificada; el cambio de signo impide\
-    \ calcular un crecimiento convencional. |\n| Deuda total FY 2025 | 699.906 | Unidad\
-    \ y definición contable no especificadas. |\n| Deuda total al 2026-09-30 | 851.906\
-    \ | Aumento frente al dato FY 2025; no se proporciona conciliación ni información\
-    \ suficiente para evaluar apalancamiento bancario. |\n| Current ratio al 2026-09-30\
-    \ | 0 | Dato reportado por la fuente; no se considera indicador validado de riesgo\
-    \ bancario sin revisar definición y componentes. |\n| FCF TTM | No disponible\
-    \ | No se proporciona un dato validado. |\n\n**Fuentes:** AOIF, sin fecha de corte\
-    \ indicada para las métricas; StockAnalysis, estados financieros e indicadores\
-    \ FY 2022–TTM al 2026-09-30, según el paquete de investigación: [estados financieros\
-    \ de HSBC](https://stockanalysis.com/stocks/hsbc/financials/).\n\nEl FCF no es\
-    \ una métrica especialmente representativa para un banco, pues los flujos operativos\
-    \ pueden variar con los movimientos de depósitos, préstamos y otros activos y\
-    \ pasivos financieros. El material tampoco permite conciliar las cifras de FCF\
-    \ con esos movimientos. No hay datos utilizables para calcular deuda neta/EBITDA,\
-    \ y el paquete advierte que esa razón no puede evaluarse con el EBITDA disponible.\n\
-    \n## 4. Management y Gobierno Corporativo\n\nEl AOIF califica la asignación de\
-    \ capital como neutral, el alineamiento de insiders como moderado y la calidad\
-    \ general como buena. Son evaluaciones cualitativas del análisis suministrado,\
-    \ no conclusiones respaldadas aquí por datos detallados.\n\nNo se proporcionan\
-    \ nombres o trayectoria del equipo directivo, composición del board, participación\
-    \ accionaria de insiders, estructura de remuneración, historial de recompras o\
-    \ dividendos, ni métricas de rentabilidad de las decisiones de capital. La evaluación\
-    \ de gobierno corporativo y alineamiento requiere investigación adicional.\n\n\
-    ## 5. Tesis de Inversión\n\n- **Franquicia diversificada:** HSBC combina banca\
-    \ minorista, comercial, institucional y patrimonial en varios mercados y segmentos.\
-    \ Esta amplitud puede diversificar sus fuentes de ingresos, aunque no se proporcionan\
-    \ datos sobre la contribución o rentabilidad de cada segmento.\n- **Presencia\
-    \ internacional y escala:** el AOIF identifica como ventajas potenciales la marca\
-    \ global, las relaciones con clientes, la escala en pagos y financiación comercial\
-    \ y la presencia en Hong Kong y el Reino Unido.\n- **Crecimiento reciente por\
-    \ investigar:** los ingresos aumentaron entre FY 2022 y FY 2025, según la descripción\
-    \ del paquete. Esta observación es una señal descriptiva; por sí sola no demuestra\
-    \ crecimiento rentable, retornos atractivos sobre capital ni sostenibilidad.\n\
-    - **Rentabilidad positiva reportada:** el paquete señala ingresos y utilidad neta\
-    \ TTM positivos al 2026-09-30. No incluye importes ni datos por segmento para\
-    \ evaluar la calidad o persistencia de esos resultados.\n- **Valoración no resuelta:**\
-    \ AOIF informa un PER de 10,79, sin fecha ni base de beneficios especificadas.\
-    \ Ese dato aislado no demuestra infravaloración; no hay una estimación verificable\
-    \ de valor intrínseco.\n\nEn conjunto, el caso alcista se apoya en la amplitud\
-    \ de la franquicia y en señales financieras que merecen seguimiento, pero la evidencia\
-    \ disponible no valida la sostenibilidad del crecimiento, el moat ni la creación\
-    \ de valor sobre el coste de capital.\n\n## 6. Riesgos y Contra-Tesis\n\n- **Riesgo\
-    \ crediticio y macroeconómico:** una desaceleración puede deteriorar la calidad\
-    \ crediticia, aumentar los impagos y elevar las provisiones. AOIF califica el\
-    \ impacto como alto y la probabilidad como media; no se incluyen cifras de morosidad\
-    \ o coste del riesgo.\n- **Exposición a Hong Kong y China:** la volatilidad económica,\
-    \ inmobiliaria y geopolítica puede afectar resultados y calidad de activos. AOIF\
-    \ califica el impacto como alto y la probabilidad como media.\n- **Sensibilidad\
-    \ a tipos de interés y ciclo:** cambios en tipos, competencia por depósitos y\
-    \ demanda de crédito pueden modificar el margen financiero neto. El paquete no\
-    \ cuantifica la sensibilidad.\n- **Sostenibilidad de la rentabilidad no demostrada:**\
-    \ no hay desglose de segmentos, retornos sobre capital verificables ni evidencia\
-    \ sobre reinversión y penetración de mercado.\n- **Conversión de caja ambigua:**\
-    \ el FCF pasa de 19.724 en FY 2024 a -140.588 en FY 2025, según la fuente citada,\
-    \ pero falta una conciliación con los flujos bancarios y movimientos de balance.\
-    \ No es posible atribuir el cambio a deterioro operativo con la información disponible.\n\
-    - **Aumento de deuda reportada:** la deuda total informada sube de 699.906 en\
-    \ FY 2025 a 851.906 al 2026-09-30. Sin definiciones, unidades y métricas bancarias\
-    \ de capital y liquidez, el dato no basta para concluir que aumentó el riesgo\
-    \ financiero.\n- **Riesgo de interpretación de ratios:** el current ratio reportado\
-    \ como cero no se considera un indicador validado para un banco sin verificar\
-    \ la definición y sus componentes.\n- **Contra-tesis de valoración:** los objetivos\
-    \ de analistas pueden no reflejar riesgos o catalizadores específicos; el paquete\
-    \ no contiene sus supuestos ni estimaciones de resultados.\n\n**Falsadores identificados\
-    \ en el paquete:** resultados futuros que contradigan la continuidad del crecimiento\
-    \ de ingresos descrito entre FY 2022 y FY 2025; o evidencia de deterioro persistente\
-    \ de la utilidad neta o de la calidad de activos. Esta última no aparece cuantificada\
-    \ en el material disponible.\n\n## 7. Catalizadores y Timeline\n\n| Fecha o ventana\
-    \ | Evento o catalizador | Impacto potencial | Estado de la evidencia |\n|---|---|---|---|\n\
-    | Sin fecha especificada | Próximos resultados financieros y métricas de rentabilidad\
-    \ | Permitirían comprobar si continúa el crecimiento y cómo evoluciona la rentabilidad.\
-    \ | No se proporcionan calendario, expectativas ni objetivos cuantificados. |\n\
-    | Sin fecha especificada | Divulgaciones sobre capital | Podrían ayudar a evaluar\
-    \ la capacidad de distribución, la solidez financiera y la asignación de capital.\
-    \ | El paquete no incluye hitos ni objetivos de capital. |\n| 2026-09-30 | Referencia\
-    \ del dato de utilidad neta TTM y de deuda reportada | Base para comparar resultados\
-    \ y estructura financiera posteriores. | La utilidad neta se describe como positiva;\
-    \ el importe y la conciliación de deuda no están disponibles. |\n| 2026-11-20\
-    \ | Consenso de precio objetivo informado: USD 103,02; rango USD 90,00–112,05\
-    \ | Referencia de expectativas de mercado, no catalizador operativo ni valor intrínseco.\
-    \ | No se aportan estimaciones de resultados ni supuestos de analistas. |\n| 2026-10-30\
-    \ | Precio observado: USD 85,42 | Punto de referencia de mercado para contextualizar\
-    \ el consenso citado. | Observación de precio; no constituye una valoración fundamental.\
-    \ |\n\n## 8. Marco de Valoración\n\nLa valoración debe priorizar métodos apropiados\
-    \ para un banco, en lugar de depender de múltiplos empresariales genéricos o del\
-    \ FCF sin ajustes:\n\n1. **Valoración por beneficios normalizados o rentabilidad\
-    \ del capital:** requiere beneficios por segmento, coste del riesgo a través del\
-    \ ciclo, coste de capital, estructura accionaria y supuestos de crecimiento sostenible.\n\
-    2. **Valoración basada en valor contable y retorno sobre patrimonio:** requiere\
-    \ capital tangible por acción, retornos sobre patrimonio normalizados, coste de\
-    \ capital y evaluación de la calidad de activos.\n3. **Múltiplos comparables bancarios:**\
-    \ el PER de 10,79 informado por AOIF puede servir únicamente como dato inicial,\
-    \ una vez verificados fecha, beneficios de referencia y comparabilidad con otros\
-    \ bancos como [[C]] y [[BSBR]].\n\nNo se considera apropiado aplicar EV/EBITDA\
-    \ o FCF yield como medidas principales con los datos suministrados: AOIF reporta\
-    \ EV/EBITDA y FCF yield como 0, pero no aporta una valoración intrínseca estimable\
-    \ ni los datos necesarios para interpretar esos valores. El propio análisis señala\
-    \ que faltan fecha de valoración, precio, beneficio normalizado, coste de capital,\
-    \ crecimiento sostenible y datos de capital y riesgo.\n\n**Referencias de mercado\
-    \ del paquete:** precio observado de USD 85,42 al 2026-10-30; precio objetivo\
-    \ medio informado de USD 103,02, con rango de USD 90,00 a USD 112,05, al 2026-11-20.\
-    \ Estas cifras no determinan el valor intrínseco ni validan un error de valoración.\n\
-    \n**Sensibilidad y margen de seguridad:** no puede cuantificarse rigurosamente\
-    \ sin supuestos verificables de beneficios normalizados, coste de capital, crecimiento,\
-    \ coste del riesgo y capital. AOIF califica el margen de seguridad como insuficiente\
-    \ y declara que el valor intrínseco no es estimable con la información proporcionada.\n\
-    \n## 9. Preguntas Abiertas y Agenda de Investigación\n\n1. ¿Qué segmentos y geografías\
-    \ explican el crecimiento de ingresos y utilidad entre FY 2022 y FY 2025, y qué\
-    \ retornos sobre capital generan?\n2. ¿Cómo evolucionan el margen financiero neto,\
-    \ su sensibilidad a los tipos de interés y el coste de financiación por depósitos?\n\
-    3. ¿Cuál es la morosidad, el coste del riesgo, el nivel de provisiones y la exposición\
-    \ crediticia a Hong Kong, China y el sector inmobiliario?\n4. ¿Qué parte del cambio\
-    \ en FCF entre FY 2024 y FY 2025 se explica por movimientos de balance, y cómo\
-    \ debe interpretarse para un banco?\n5. ¿Cómo se concilia el aumento de deuda\
-    \ total reportada entre FY 2025 y 2026-09-30? ¿Cuáles son las medidas pertinentes\
-    \ de capital, liquidez y financiación?\n6. ¿Qué evidencia cuantitativa respalda\
-    \ el moat, la posición competitiva y la sostenibilidad de las relaciones con clientes?\n\
-    7. ¿Cuál es la composición del board, cómo se remunera al equipo directivo y qué\
-    \ participación accionaria tienen los insiders?\n8. ¿Qué políticas y resultados\
-    \ históricos de asignación de capital —dividendos, recompras, adquisiciones o\
-    \ inversión— respaldan la calificación cualitativa de AOIF?\n9. ¿Cuáles son la\
-    \ fecha, definición y base de beneficios de las métricas AOIF de crecimiento de\
-    \ ingresos, margen operativo, ROIC y PER?\n10. ¿Qué supuestos de resultados y\
-    \ valoración sustentan el consenso de precio objetivo citado?\n\n**Conclusión\
-    \ de investigación:** evidencia insuficiente para validar una tesis de multibagger\
-    \ o determinar si existe un error de valoración. La prioridad es verificar rentabilidad\
-    \ por segmento, retornos sobre capital, calidad de activos, capital bancario y\
-    \ conciliación de flujos de caja.\n\n---\n\n## Related Companies\n\n- **Same Sector**:\
-    \ [[AEG|Aegon Ltd.]], [[AIG|American International Group, Inc.]], [[AXP|American\
-    \ Express Company]], [[BSBR|Banco Santander (Brasil) S.A.]], [[BX|Blackstone Inc.]],\
-    \ [[C|Citigroup Inc.]]\n- **Same Industry**: [[C|Citigroup Inc.]]"
+  existing_wiki: '## 1. Visión General de la Compañía
+
+
+    HSBC Holdings plc es un banco universal internacional. Capta depósitos y obtiene
+    financiación en los mercados, que utiliza para originar préstamos y mantener otros
+    activos financieros. Complementa los ingresos por intereses con comisiones, negociación
+    y servicios bancarios y patrimoniales.
+
+
+    Entre los productos indicados en la investigación figuran cuentas, depósitos,
+    tarjetas, préstamos personales, hipotecas y financiación comercial. Atiende a
+    clientes minoristas, hogares y clientes de banca premier y alto patrimonio. Su
+    actividad internacional y su posición en Hong Kong, Reino Unido y banca internacional
+    son elementos relevantes de su perfil, aunque los datos aportados no detallan
+    ingresos, activos ni rentabilidad por región.
+
+
+    HSBC opera en una industria madura y altamente regulada, sensible a los tipos
+    de interés, el ciclo crediticio y las condiciones macroeconómicas. Entre las compañías
+    del sector incluidas en la wiki están [[JPM]], [[C]], [[ING]], [[SAN]], [[LYG]],
+    [[MUFG]], [[IBN]] y [[ITUB]].
+
+
+    ## 2. Modelo de Negocio y Posición Competitiva
+
+
+    ### Drivers de ingresos
+
+
+    Las principales actividades descritas son la captación de depósitos, la concesión
+    de préstamos y la prestación de servicios financieros. Los ingresos pueden depender
+    del margen entre el rendimiento de préstamos y activos y el coste de depósitos
+    y financiación, así como de comisiones y actividades de negociación. La investigación
+    no aporta el desglose de ingresos por línea de negocio ni la evolución histórica
+    de estos componentes.
+
+
+    ### Ventajas competitivas y moat
+
+
+    La evaluación de investigación caracteriza el moat como **estrecho**. Las ventajas
+    potenciales identificadas son:
+
+
+    - Marca reconocida y escala internacional.
+
+    - Relaciones de depósito y crédito con clientes.
+
+    - Licencias y capacidades para operar en un entorno regulatorio complejo.
+
+    - Red internacional que puede ser útil para clientes con actividad transfronteriza.
+
+
+    La posición competitiva fue calificada como líder, pero la información disponible
+    no incluye métricas comparativas que permitan contrastar esa clasificación. La
+    presencia global no elimina la competencia de bancos internacionales y locales,
+    ni la de gestores de activos y otros proveedores financieros.
+
+
+    ## 3. Perfil Financiero
+
+
+    Los indicadores aportados carecen, en varios casos, de periodo, moneda y metodología
+    verificables. Por ello no deben interpretarse automáticamente como una serie financiera
+    comparable.
+
+
+    | Métrica | Valor aportado | Periodo / unidad | Calidad y limitaciones |
+
+    |---|---:|---|---|
+
+    | Crecimiento de ingresos | 16,35% | No especificado | AOIF; sin periodo, moneda
+    ni metodología confirmados |
+
+    | Margen operativo | 49,04% | No especificado | AOIF; requiere verificación y
+    contexto bancario |
+
+    | ROIC | 13,63% | No especificado | AOIF; metodología y periodo no especificados
+    |
+
+    | CAGR de ingresos a 3 años | ≈ 6,2% | Inferencia | DDD la identifica como inferencia,
+    no como hecho verificado |
+
+    | Conversión de FCF a ingresos | ≈ −274% | Inferencia | DDD; no es una métrica
+    especialmente comparable para un banco |
+
+    | Crecimiento de FCF | 1.352,41% | FY 2022 | Reportado; solo se aporta un año,
+    sin serie histórica completa |
+
+    | P/E | 10,63 | No especificado | AOIF; faltan fecha y metodología |
+
+    | Current ratio | 0 | No especificado | DDD; valor reportado que requiere validación,
+    especialmente por su interpretación en banca |
+
+    | Cobertura de intereses | 0 | No especificado | DDD; valor reportado que requiere
+    validación y aclaración metodológica |
+
+    | EBITDA | No disponible | — | No se pudo calcular deuda neta/EBITDA; además,
+    no es una métrica central para valorar un banco |
+
+    | Acciones diluidas | No disponibles | — | Impide calcular la variación interanual
+    de acciones diluidas |
+
+
+    La investigación de AOIF señala que el flujo de caja libre no es una medida directamente
+    comparable para un banco: los movimientos de depósitos y préstamos forman parte
+    de sus flujos financieros. Por tanto, la conversión de FCF a ingresos y el FCF
+    yield no deben leerse como indicadores ordinarios de calidad o valoración en este
+    caso.
+
+
+    Los valores de current ratio y cobertura de intereses iguales a cero aparecen
+    como alertas en DDD, pero no hay evidencia suficiente para concluir, sin verificar
+    la fuente y la definición, que representen insolvencia o incapacidad efectiva
+    de pagar intereses. Para una entidad bancaria conviene complementar estos indicadores
+    con medidas regulatorias de capital y liquidez, calidad de activos, provisiones
+    y financiación; esos datos no se proporcionaron.
+
+
+    **Fuentes citadas en la investigación:** StockAnalysis, [financieros de HSBC](https://stockanalysis.com/stocks/hsbc/financials/).
+    DDD advierte que no pudo identificar referencias explícitas que respaldaran los
+    inputs de algunos ratios. No se aportaron fechas de consulta para estas cifras.
+
+
+    ## 4. Management y Gobierno Corporativo
+
+
+    La evaluación disponible califica la calidad del management como regular, la asignación
+    de capital como neutral y el alineamiento de insiders como débil. Sin embargo,
+    la propia investigación indica que no se proporcionaron antecedentes de ejecución,
+    métricas de remuneración, participación accionarial de insiders ni resultados
+    de decisiones de capital.
+
+
+    No hay información disponible sobre la composición del consejo, independencia
+    de sus miembros, comités, sucesión o políticas de remuneración. Las calificaciones
+    anteriores deben tratarse como evaluaciones preliminares, no como conclusiones
+    respaldadas por evidencia detallada.
+
+
+    ## 5. Tesis de Inversión
+
+
+    ### Caso alcista
+
+
+    - **Escala y diversificación internacional:** el modelo de banco universal y su
+    red internacional pueden permitir atender distintas necesidades de clientes y
+    diversificar las fuentes de ingresos. La investigación destaca posiciones relevantes
+    en Hong Kong, Reino Unido y banca internacional, sin aportar métricas regionales
+    para cuantificar su contribución.
+
+    - **Recuperación en Asia:** un mayor crecimiento en Hong Kong podría impulsar
+    los ingresos. Es un catalizador propuesto por DDD, no un resultado confirmado.
+
+    - **Reducción de costes:** un programa de eficiencia podría mejorar los márgenes
+    y contribuir a una generación de caja más favorable; su impacto depende de la
+    ejecución y no está cuantificado.
+
+    - **Discrepancia entre precio y consenso:** DDD indica un precio de referencia
+    de 85,42 USD frente a un consenso medio de 103,02 USD, una diferencia aproximada
+    del 20%. Esto es una referencia de la investigación recibida, no una valoración
+    independiente ni una cotización con fecha verificada.
+
+    - **Valoración bancaria:** AOIF informa un P/E de 10,63, aunque sin periodo ni
+    metodología detallados. Su utilidad como señal de valoración es limitada hasta
+    verificar el dato y compararlo con beneficios normalizados y pares.
+
+
+    La tesis depende, en particular, de confirmar que las cifras financieras sean
+    comparables y de observar mejoras en eficiencia, calidad de activos y liquidez.
+
+
+    ## 6. Riesgos y Contra-Tesis
+
+
+    ### Riesgos principales
+
+
+    | Riesgo | Evaluación aportada | Implicación |
+
+    |---|---|---|
+
+    | Calidad crediticia | Impacto alto; probabilidad media, según AOIF | Una desaceleración,
+    el desempleo o el estrés inmobiliario podrían elevar las pérdidas crediticias
+    y las provisiones |
+
+    | Margen de interés neto | Impacto financiero medio; probabilidad alta, según
+    AOIF | Cambios en tipos y competencia por depósitos pueden reducir el margen |
+
+    | Liquidez y cobertura | DDD reporta current ratio y cobertura de intereses de
+    0 | Señales que requieren comprobar la fuente, definición y pertinencia para una
+    entidad bancaria |
+
+    | Márgenes y costes regulatorios | Presión contemplada en el escenario bajista
+    | Podría limitar la rentabilidad y el valor atribuible a los beneficios |
+
+    | Generación de efectivo | Conversión FCF/ingresos estimada en ≈ −274% por DDD
+    | Dato de carácter inferencial y de interpretación limitada para un banco; no
+    debe tomarse aisladamente como prueba de deterioro |
+
+
+    ### Contra-tesis
+
+
+    El descuento frente al consenso podría estar justificado si el mercado anticipa
+    deterioro de márgenes, pérdidas crediticias, costes regulatorios o dificultades
+    para sostener la generación de efectivo. La investigación también plantea que
+    los datos de liquidez y cobertura podrían reflejar riesgos relevantes, pero no
+    aporta detalle suficiente para determinar si los valores reportados son correctos
+    o directamente aplicables a HSBC.
+
+
+    ### Triggers de falsación y seguimiento
+
+
+    La tesis alcista perdería fuerza ante:
+
+
+    - Deterioro significativo de la generación de efectivo, interpretado con métricas
+    adecuadas para bancos.
+
+    - Incremento abrupto de pérdidas crediticias o provisiones.
+
+    - Compresión persistente del margen de interés neto por tipos o competencia por
+    depósitos.
+
+    - Falta de mejora en márgenes y costes, o aumento de la presión regulatoria.
+
+    - Confirmación de debilidad en liquidez o financiación mediante medidas bancarias
+    pertinentes.
+
+
+    La tesis bajista se debilitaría si se verifican mejoras sostenidas en márgenes,
+    eficiencia y calidad de activos, o una reducción significativa de la deuda neta
+    según una definición aplicable al banco.
+
+
+    ## 7. Catalizadores y Timeline
+
+
+    | Catalizador | Fecha esperada | Impacto potencial | Estado de la evidencia |
+
+    |---|---|---|---|
+
+    | Recuperación de ingresos en Hong Kong / Asia | Sin fecha aportada | Positivo
+    si impulsa el crecimiento y la rentabilidad | Hipótesis de DDD; sin estimación
+    de contribución |
+
+    | Programa de reducción de costes | Sin fecha aportada | Positivo si mejora márgenes
+    y eficiencia | Catalizador propuesto; no se detallan medidas ni calendario |
+
+    | Mejora de márgenes netos | Sin fecha aportada | Podría favorecer la valoración
+    y debilitar la tesis bajista | Identificada por DDD como posible catalizador de
+    cambio |
+
+    | Reducción de deuda neta | Sin fecha aportada | Podría mejorar la percepción
+    de riesgo financiero | Identificada por DDD; definición y plan no especificados
+    |
+
+
+    Los escenarios de DDD y AOIF tienen fecha de análisis **21 de noviembre de 2026**
+    y horizonte al **21 de noviembre de 2027**. No se proporcionan fechas concretas
+    para resultados, anuncios corporativos u otros eventos que permitan fijar un calendario
+    más preciso.
+
+
+    ## 8. Marco de Valoración
+
+
+    Para un banco, la valoración debe centrarse en medidas compatibles con su estructura
+    financiera y regulatoria, como precio/beneficio normalizado, precio/valor contable
+    y rentabilidad sostenible frente al coste de capital. También conviene analizar
+    capital, liquidez, calidad de activos, provisiones y sensibilidad del margen de
+    interés. La investigación recibida no aporta datos suficientes para calcular de
+    forma independiente un valor intrínseco mediante estas métricas.
+
+
+    EV/EBITDA y FCF yield aparecen como cero en AOIF por el formato de los datos,
+    pero la misma evaluación advierte que no son métricas adecuadas para interpretar
+    la valoración bancaria en este caso. No deben tratarse como valores económicos
+    reales.
+
+
+    ### Escenarios recibidos
+
+
+    Los objetivos son referencias de escenarios provistas por la investigación, no
+    estimaciones independientes verificadas.
+
+
+    | Escenario | Objetivo por acción | Supuestos y justificación |
+
+    |---|---:|---|
+
+    | Bajista | 90,00 USD | Presión continuada en márgenes y costes regulatorios;
+    DDD menciona crecimiento inferior al 3%, compresión de márgenes y deuda neta alta
+    |
+
+    | Base | 103,02 USD | Recuperación moderada; DDD supone CAGR de ingresos de aproximadamente
+    6% y costes operativos estables |
+
+
+    AOIF también menciona un rango de objetivos de **90,00–112,05 USD**, pero no aporta
+    los supuestos detallados del extremo de 112,05 USD. Ese valor no debe atribuirse
+    a un escenario concreto sin aclaración.
+
+
+    La referencia de precio de 85,42 USD frente al consenso medio de 103,02 USD sugiere
+    una diferencia de aproximadamente el 20%, según DDD. La comparación requiere verificar
+    la fecha, la moneda, el instrumento y la fuente de ambos valores antes de utilizarla
+    como margen de seguridad.
+
+
+    ## 9. Preguntas Abiertas y Agenda de Investigación
+
+
+    1. ¿Qué periodos, monedas, definiciones y fuentes respaldan el crecimiento de
+    ingresos de 16,35%, el margen operativo de 49,04%, el ROIC de 13,63% y el P/E
+    de 10,63?
+
+    2. ¿Cuál es la fuente y la metodología de los valores de current ratio y cobertura
+    de intereses iguales a cero? ¿Son datos observados, campos ausentes o resultados
+    de una fórmula?
+
+    3. ¿Qué medidas bancarias de capital y liquidez —y qué series históricas— describen
+    mejor la posición financiera de HSBC?
+
+    4. ¿Cómo evolucionan el margen de interés neto, el coste de depósitos y las pérdidas
+    crediticias por mercado y segmento?
+
+    5. ¿Cuál es la exposición a inmuebles y otras carteras sensibles al ciclo, y cómo
+    ha cambiado la cobertura de provisiones?
+
+    6. ¿Qué parte de los ingresos y beneficios procede de Hong Kong, Reino Unido y
+    otras regiones? ¿Qué supuestos respaldan el potencial de recuperación en Asia?
+
+    7. ¿Qué programa de reducción de costes está en marcha, cuál es su calendario
+    y qué costes de ejecución implica?
+
+    8. ¿Cuál es la evolución de acciones diluidas y qué efectos tienen las decisiones
+    de capital sobre la participación de los accionistas?
+
+    9. ¿Qué historial de ejecución, incentivos, propiedad de insiders y composición
+    del consejo sustenta las evaluaciones de management?
+
+    10. ¿A qué fechas y fuentes corresponden el precio de 85,42 USD, el consenso medio
+    de 103,02 USD y los objetivos de escenario? ¿Qué explica el objetivo de 112,05
+    USD citado por AOIF?
+
+    11. ¿Qué evidencia primaria respalda las estimaciones de CAGR de ingresos de aproximadamente
+    6,2% y conversión de FCF a ingresos de aproximadamente −274%? DDD las clasifica
+    como inferencias y, además, la conversión de FCF tiene utilidad limitada para
+    comparar bancos.
+
+
+    ---
+
+
+    ## Related Companies
+
+
+    - **Same Sector**: [[AEG|Aegon Ltd.]], [[AIG|American International Group, Inc.]],
+    [[AXP|American Express Company]], [[BSBR|Banco Santander (Brasil) S.A.]], [[BX|Blackstone
+    Inc.]], [[C|Citigroup Inc.]], [[IBN|ICICI Bank Limited]], [[ING|ING Groep N.V.]],
+    [[ITUB|Itaú Unibanco Holding S.A.]], [[JPM|JPMorgan Chase & Co.]], [[KB|KB Financial
+    Group Inc.]], [[LYG|Lloyds Banking Group plc]], [[MA|Mastercard Incorporated]],
+    [[MFG|Mizuho Financial Group, Inc.]], [[MUFG|Mitsubishi UFJ Financial Group, Inc.]],
+    [[NMR|Nomura Holdings, Inc.]], [[SAN|Banco Santander, S.A.]], [[SPGI|S&P Global
+    Inc.]], [[USB|U.S. Bancorp]], [[V|Visa Inc.]], [[XP|XP Inc.]]
+
+    - **Same Industry**: [[C|Citigroup Inc.]], [[ING|ING Groep N.V.]], [[JPM|JPMorgan
+    Chase & Co.]], [[MUFG|Mitsubishi UFJ Financial Group, Inc.]], [[SAN|Banco Santander,
+    S.A.]]'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": null, "field_sources": {"analyst_consensus":
     ["stockanalysis.com"], "beta_5y": ["stockanalysis.com"], "capex_history": ["stockanalysis.com"],
@@ -404,7 +657,7 @@ research_input_snapshot:
     ["stockanalysis.com"], "shares_outstanding": ["stockanalysis.com"], "short_pct_of_float":
     ["stockanalysis.com"], "short_ratio": ["stockanalysis.com"], "total_debt_history":
     ["stockanalysis.com"], "volume_avg": ["stockanalysis.com"]}, "observations": {},
-    "observed_at": "2026-11-21T19:06:39.299208+00:00", "period_end": "2026-09-30",
+    "observed_at": "2026-12-02T13:25:22.148938+00:00", "period_end": "2026-09-30",
     "sources_used": ["stockanalysis.com"]}'
   geography: ''
   insider_ownership: 0
@@ -549,94 +802,104 @@ research_input_snapshot:
         unit: null
     validated_metric_observations: {}
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    112.05, "low": 90.0, "mean": 103.02, "median": 103.02, "observed_at": "2026-11-21T16:06:42.690699-03:00",
-    "sources": [{"as_of_date": "2026-11-21", "name": "stockanalysis", "observed_at":
-    "2026-11-21T16:06:42.690699-03:00", "observed_date": "2026-11-21", "target_price":
+    112.05, "low": 90.0, "mean": 103.02, "median": 103.02, "observed_at": "2026-12-02T10:25:25.414451-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T10:25:25.414451-03:00", "observed_date": "2026-12-02", "target_price":
     103.02, "url": "https://stockanalysis.com/stocks/hsbc/forecast/"}, {"as_of_date":
-    "2026-11-21", "name": "yfinance", "observed_at": "2026-11-21T16:06:42.690699-03:00",
-    "observed_date": "2026-11-21", "target_price": 103.01667, "url": "https://finance.yahoo.com/quote/HSBC/"}]},
-    "current_quote": {"as_of_date": "2026-10-30", "currency": "USD", "price": 85.41999816894531,
-    "sources": [{"as_of_date": "2026-10-30", "name": "yfinance", "url": "https://finance.yahoo.com/quote/HSBC/"}]}}'
+    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T10:25:25.414451-03:00",
+    "observed_date": "2026-12-02", "target_price": 103.01667, "url": "https://finance.yahoo.com/quote/HSBC/"}]},
+    "current_quote": {"as_of_date": "2026-12-01", "currency": "USD", "price": 83.33000183105469,
+    "sources": [{"as_of_date": "2026-12-01", "name": "yfinance", "url": "https://finance.yahoo.com/quote/HSBC/"}]}}'
   sector: Financial Services
   ticker: HSBC
 research_trigger:
-  discovery_snapshot_hash: 6a2b6bdeb939dd69ce75062c8f90369790c918431022d59240956bdda8e8502c
+  discovery_snapshot_hash: 611cb77bfbb42d02172248ed16adfa0cc048672c7d7c79f6a539718d5b7ddda8
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: e4235dfbbdef75929e49ae7109a84fdcba72c25551a68651d95c1a4275811b6f
+    sha256: 1f60d98e8d38370de65d5125777581940605e8cd4ff4efc905a8b28c30b6c5d6
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   trigger_type: monthly
-  triggered_at: '2026-11-21T16:06:55.387597-03:00'
+  triggered_at: '2026-12-02T10:25:49.632926-03:00'
 resumen_ejecutivo: ''
 risk_flags:
-- Current ratio 0 está por debajo del umbral de 0.5.
-- Interest coverage ratio 0 está por debajo del umbral de 2.0.
+- assessment_note: Umbral configurado para revisión, no decisión.
+  metric: current_ratio
+  observation: El proveedor reporta 0 para TTM al 2026-09-30; el dato no se interpreta
+    como ratio bancario válido sin verificar definición y componentes.
+  threshold: below 0.5
+- assessment_note: No es posible evaluar el umbral.
+  metric: dilution_yoy_pct
+  observation: 'No calculable: falta una serie comparable de acciones.'
+  threshold: above 10 percent
+- assessment_note: No es posible validar el ratio con EBIT e interés numéricos.
+  metric: interest_coverage
+  observation: El proveedor reporta 0 para TTM al 2026-09-30; EBIT figura como n/a.
+  threshold: below 2.0x
+- assessment_note: Runway no calculable.
+  metric: negative_fcf_runway_months
+  observation: El FCF TTM es reportado negativo, pero faltan datos compatibles de
+    caja disponible y consumo mensual de FCF.
+  threshold: below 12 months
+- assessment_note: No es posible evaluar el umbral.
+  metric: net_debt_ebitda
+  observation: 'No calculable: EBITDA figura como n/a y net cash carece de moneda
+    declarada.'
+  threshold: above 4.0x
+- assessment_note: No es posible evaluar el umbral.
+  metric: share_count_cagr_3y_pct
+  observation: 'No calculable: faltan observaciones históricas comparables de acciones.'
+  threshold: above 5 percent
 scenario_analysis:
-  as_of_date: '2026-11-21'
+  as_of_date: '2026-12-02'
   currency: USD
-  horizon_date: '2027-11-21'
+  horizon_date: '2027-12-02'
   scenarios:
   - falsifiers:
-    - Mejora inesperada de márgenes netos.
-    - Reducción significativa de la deuda neta.
+    - Un método de valoración defendible con inputs fechados que justifique un resultado
+      inferior o superior al ancla.
+    - Evidencia financiera comparable que permita identificar una trayectoria de negocio
+      distinta de la implícita en el ancla.
     id: BEAR
     key_assumptions:
-    - Crecimiento de ingresos se desacelera por debajo del 3% anual.
-    - Márgenes netos se comprimen y la deuda neta permanece alta.
-    rationale: El objetivo bajo del consenso refleja expectativas de presión continua
-      en márgenes y costos regulatorios.
+    - Se mantiene como referencia el extremo bajo reportado por el consenso al 2026-12-02.
+    - No se interpreta el objetivo como valoración intrínseca ni como resultado garantizado.
+    rationale: Ancla en el extremo bajo del rango de objetivos de analistas observado.
+      Representa el resultado más débil de las anclas disponibles; el paquete no aporta
+      datos de negocio suficientes para atribuir ese nivel a un deterioro fundamental
+      específico.
     sources:
-    - as_of_date: '2026-11-21'
-      name: stockanalysis.com
+    - as_of_date: '2026-12-02'
+      name: stockanalysis
       url: https://stockanalysis.com/stocks/hsbc/forecast/
-    - as_of_date: '2026-11-21'
-      name: yfinance
-      url: https://finance.yahoo.com/quote/HSBC/
     target_price: 90.0
   - falsifiers:
-    - Deterioro significativo de la generación de efectivo.
-    - Incremento abrupto de pérdidas crediticias.
-    id: BASE
-    key_assumptions:
-    - CAGR de ingresos de ~6% anual.
-    - Costos operativos se mantienen estables.
-    rationale: El consenso medio asume una recuperación moderada del ingreso y estabilidad
-      de costos.
-    sources:
-    - as_of_date: '2026-11-21'
-      name: stockanalysis.com
-      url: https://stockanalysis.com/stocks/hsbc/forecast/
-    - as_of_date: '2026-11-21'
-      name: yfinance
-      url: https://finance.yahoo.com/quote/HSBC/
-    target_price: 103.02
-  - falsifiers:
-    - Crisis crediticia importante.
-    - Recesión macroeconómica prolongada.
+    - Un método de valoración defendible con inputs fechados que justifique un resultado
+      inferior o superior al ancla.
+    - Evidencia financiera comparable que permita identificar una trayectoria de negocio
+      distinta de la implícita en el ancla.
     id: BULL
     key_assumptions:
-    - Crecimiento de ingresos supera el 8% anual.
-    - FCF se vuelve positivo y la deuda neta disminuye.
-    rationale: El objetivo alto del consenso supone un impulso de los mercados asiáticos
-      y eficiencias de costos.
+    - Se mantiene como referencia el extremo alto reportado por el consenso al 2026-12-02.
+    - No se interpreta el objetivo como valoración intrínseca ni como resultado garantizado.
+    rationale: Ancla en el extremo alto del rango de objetivos de analistas observado.
+      Representa el mejor resultado entre las anclas disponibles; la evidencia del
+      paquete no permite justificar una valoración propia ni explicar qué supuestos
+      de negocio sostienen ese extremo.
     sources:
-    - as_of_date: '2026-11-21'
-      name: stockanalysis.com
+    - as_of_date: '2026-12-02'
+      name: stockanalysis
       url: https://stockanalysis.com/stocks/hsbc/forecast/
-    - as_of_date: '2026-11-21'
-      name: yfinance
-      url: https://finance.yahoo.com/quote/HSBC/
     target_price: 112.05
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 68
+score_general: 48
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-11-21T16:06:42.690699-03:00'
+  calculado_at: '2026-12-02T10:25:25.414451-03:00'
   fuentes:
     stockanalysis: 103.02
     yfinance: 103.01667
@@ -644,22 +907,24 @@ target_consensus:
   n_fuentes: 2
   promedio: 103.02
   source_references:
-  - as_of_date: '2026-11-21'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-11-21T16:06:42.690699-03:00'
-    observed_date: '2026-11-21'
+    observed_at: '2026-12-02T10:25:25.414451-03:00'
+    observed_date: '2026-12-02'
     target_price: 103.02
     url: https://stockanalysis.com/stocks/hsbc/forecast/
-  - as_of_date: '2026-11-21'
+  - as_of_date: '2026-12-02'
     name: yfinance
-    observed_at: '2026-11-21T16:06:42.690699-03:00'
-    observed_date: '2026-11-21'
+    observed_at: '2026-12-02T10:25:25.414451-03:00'
+    observed_date: '2026-12-02'
     target_price: 103.01667
     url: https://finance.yahoo.com/quote/HSBC/
   target_high: 112.05
   target_low: 90.0
-tesis_inversion: HSBC presenta un potencial de revalorización si logra revertir su
-  generación de efectivo negativo y mejorar su liquidez, aunque enfrenta riesgos estructurales
-  de cobertura y deuda.
+tesis_inversion: HSBC es un banco internacional con segmentos reportados en Hong Kong,
+  Reino Unido, Corporate and Institutional Banking e International Wealth and Premier
+  Banking. La tesis por validar es que esos negocios puedan sostener crecimiento rentable
+  y reinversión; el paquete no permite confirmar retornos sobre capital, ventaja competitiva
+  duradera ni la capacidad de financiar crecimiento sin deteriorar calidad o capital.
 ticker: HSBC
 version: '3.0'

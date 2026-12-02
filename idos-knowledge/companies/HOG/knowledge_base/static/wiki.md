@@ -1,128 +1,129 @@
 ## 1. Visión General de la Compañía
 
-Harley-Davidson, Inc. ([[HOG]]) diseña, fabrica y vende motocicletas, además de partes, accesorios y productos de marca. También ofrece servicios financieros. Su distribución combina una red de concesionarios independientes con canales digitales. La información disponible describe actividad en Estados Unidos y mercados internacionales, pero no proporciona un desglose geográfico de ingresos.
+Harley-Davidson, Inc. ([[HOG]]) diseña, desarrolla, fabrica y vende motocicletas y productos relacionados. Su oferta incluye motocicletas de combustión en categorías como cruiser, trike, touring, estándar, sportbike, adventure touring y dual sport, además de motocicletas y bicicletas eléctricas.
 
-El negocio depende de compras discrecionales y de la demanda de motocicletas. La expansión de LiveWire y las iniciativas de reducción de costos aparecen como posibles palancas de crecimiento o recuperación, aunque los materiales no incluyen resultados detallados que permitan medir su avance.
+El modelo comprende tres segmentos: Harley-Davidson Motor Company, LiveWire y Harley-Davidson Financial Services. Además de motocicletas, la compañía comercializa repuestos, accesorios, ropa y productos con licencia de la marca. La cadena de valor abarca diseño y desarrollo, fabricación y gestión de proveedores, y distribución mediante concesionarios independientes. Harley-Davidson Financial Services complementa la actividad con financiación, incluida financiación mayorista a concesionarios.
 
-**Clasificación de oportunidad:** Neutral en el análisis DDD. La marca y el potencial de mejora coexisten con señales de presión sobre rentabilidad, deuda y liquidez. La recomendación AOIF figura como pendiente de decisión del comité.
+La información de investigación disponible describe clientes consumidores y concesionarios, pero no proporciona un desglose geográfico de ingresos o actividades. Por tanto, no se puede precisar aquí la exposición por región.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-### Fuentes de ingresos y drivers
+**Drivers de ingresos identificados:**
 
-| Fuente o driver | Descripción |
-|---|---|
-| Motocicletas | Volumen vendido, mezcla de modelos y precios. |
-| Productos relacionados | Repuestos, accesorios, ropa y otros productos de marca; la demanda depende, entre otros factores, de la base de usuarios y de las ventas de motocicletas. |
-| Servicios financieros | Ingresos complementarios vinculados a la financiación; los materiales no detallan su magnitud ni sus resultados. |
+- Venta de motocicletas nuevas y productos relacionados.
+- Repuestos, accesorios, ropa y licencias de marca.
+- Actividad de motocicletas y bicicletas eléctricas asociada con LiveWire.
+- Servicios financieros, incluida financiación a concesionarios.
 
-La cadena de valor comprende diseño y desarrollo, fabricación y gestión de proveedores, y distribución mediante concesionarios independientes y canales digitales.
+La marca, su legado, la comunidad de propietarios y la red de concesionarios pueden diferenciar la oferta y favorecer la fidelidad. La investigación clasifica la amplitud del moat como **estrecha**: esas características son activos competitivos potenciales, pero la evidencia disponible no valida una ventaja duradera ni su efecto económico a largo plazo.
 
-### Posición competitiva y moat
-
-El análisis AOIF caracteriza a Harley-Davidson como líder de su mercado y asigna un **moat estrecho**. La marca, la comunidad de usuarios, su identidad distintiva y la red de concesionarios podrían favorecer la lealtad y respaldar precios prémium. Esto es una ventaja potencial, no evidencia suficiente de que la marca elimine la sensibilidad cíclica de la demanda.
-
-La industria es sensible a los ingresos discrecionales, al crédito y a las tasas de interés. Compite con fabricantes establecidos y con alternativas de distintos precios. [[HMC]] es una referencia de comparación en vehículos y motocicletas; [[GM]] puede servir como comparador más amplio de la industria automotriz, aunque sus modelos de negocio no son equivalentes.
+La compañía compite en categorías de motocicletas de combustión y eléctricas. La demanda está expuesta a ciclos de consumo discrecional, confianza del consumidor y condiciones macroeconómicas. Entre las compañías del sector o industrias relacionadas figuran [[HMC]] y [[GM]], aunque la información disponible no ofrece una comparación cuantitativa de cuota, márgenes o posicionamiento.
 
 ## 3. Perfil Financiero
 
-Las cifras disponibles no incluyen en todos los casos periodo, metodología o desglose por segmento. Deben leerse como datos reportados por los análisis recibidos, no como una serie financiera reconciliada.
+Los datos siguientes proceden del paquete de investigación, con referencias temporales y bases de comparación distintas. No deben interpretarse como una serie homogénea.
 
-| Métrica | Valor reportado | Periodo o limitación |
-|---|---:|---|
-| Variación de ingresos | -14,64% | AOIF; periodo de referencia no especificado. |
-| Margen operativo | -4,26% | AOIF; periodo de referencia no especificado. |
-| ROIC | -2,91% | AOIF; periodo de referencia no especificado. |
-| Crecimiento del FCF | -20,39% | DDD; TTM, fecha indicada: 2026-09-30. La fuente citada es Stock Analysis; no se aportan los valores absolutos que permitan validar el cálculo. |
-| Cobertura de intereses | 0 | DDD; periodo y metodología no especificados. |
-| Deuda | 2.403 millones USD | DDD; fecha de referencia no precisada. |
-| Posición de caja neta | -966,7 millones USD | DDD la describe como net cash negativo, señal de deuda neta; fecha no precisada. |
-| Deuda neta / EBITDA | 467 | DDD indica que supera un umbral de 4,0, pero no aclara unidad, escala ni metodología. No interpretar como múltiplo confirmado sin validación. |
-| Flujo de caja libre | FCF yield: 0 | AOIF; definición y periodo no informados. |
+| Métrica | Valor | Periodo/base | Fuente indicada |
+|---|---:|---|---|
+| Ingresos | USD 3.982 millones | TTM al 2026-09-30 | StockAnalysis, según el paquete de investigación |
+| Ingresos | USD 4.473 millones | FY 2025 | StockAnalysis, según el paquete de investigación |
+| Beneficio neto | USD -131,96 millones | TTM al 2026-09-30 | StockAnalysis, según el paquete de investigación |
+| Beneficio neto | USD 338,74 millones | FY 2025 | StockAnalysis, según el paquete de investigación |
+| Margen bruto | 19,68% | TTM al 2026-09-30 | StockAnalysis, financials |
+| Margen bruto | 29,84% | FY 2025 | StockAnalysis, financials |
+| Flujo de caja libre (FCF) | USD 311,94 millones | TTM al 2026-09-30 | StockAnalysis, según el paquete de investigación |
+| FCF | USD 415,24 millones | FY 2025 | StockAnalysis, según el paquete de investigación |
+| FCF | USD 867,27 millones | FY 2024 | StockAnalysis, según el paquete de investigación |
+| Crecimiento reportado del FCF | -52,12% | FY 2025 | Variación reportada; no recalculada |
+| Current ratio | 1,97 | Al 2026-09-30 | [StockAnalysis, statistics](https://stockanalysis.com/stocks/HOG/statistics/) |
 
-**Lectura financiera:** Los datos disponibles apuntan a ingresos en descenso, margen operativo y ROIC negativos, y presión financiera. DDD también señala cobertura de intereses nula y flujo de caja libre deteriorándose. Sin periodo uniforme, estados financieros detallados ni reconciliación de deuda, no es posible establecer la magnitud o duración de estas tendencias con alta confianza.
+La comparación entre los datos TTM al 2026-09-30 y FY 2025 apunta a un deterioro reciente: menores ingresos y una pérdida neta TTM, junto con una contracción del margen bruto. El FCF TTM también es inferior a los valores FY 2025 y FY 2024. Estas comparaciones usan periodos diferentes y requieren confirmación con reportes homogéneos.
 
-**Fuentes citadas en los inputs:** Stock Analysis, [estados financieros de HOG](https://stockanalysis.com/stocks/hog/financials/) y [estadísticas de HOG](https://stockanalysis.com/stocks/HOG/statistics/). Fecha de corte indicada para la métrica de crecimiento del FCF: 2026-09-30.
+Un análisis complementario reporta crecimiento de ingresos de -14,64%, margen operativo de -4,26% y ROIC de -2,91%, pero no especifica periodo ni base de cálculo. Se registran como indicadores suministrados, no como métricas comparables verificadas. No se aportaron datos suficientes para calcular conversión de beneficios a FCF, evaluar acciones diluidas o describir con rigor deuda neta y estructura de capital.
 
 ## 4. Management y Gobierno Corporativo
 
-El análisis AOIF califica la calidad del management como **regular**, la asignación de capital como **neutral** y la alineación de insiders como **débil**. No aporta evidencia detallada para evaluar estas valoraciones: faltan historial de decisiones de capital, estructura de incentivos, participación accionaria de insiders y resultados cuantificados de iniciativas estratégicas.
+La evaluación suministrada clasifica la calidad del management como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **débil**. Sin embargo, el paquete no incluye historial del equipo directivo, propiedad accionaria de insiders, incentivos, composición del board ni decisiones concretas de asignación de capital.
 
-Tampoco se proporcionan datos sobre composición, independencia, experiencia o comités del board. Por tanto, no es posible emitir una evaluación independiente de la calidad del gobierno corporativo con la información disponible.
+Por ello, estas clasificaciones son señales preliminares y no permiten una evaluación independiente de la gobernanza. Se requiere revisar documentación corporativa y comparar incentivos, propiedad y resultados con periodos anteriores antes de concluir sobre la calidad del liderazgo.
 
 ## 5. Tesis de Inversión
 
-### Caso alcista
+La tesis alcista dependería de que Harley-Davidson estabilice el negocio de motocicletas y recupere rentabilidad tras el deterioro reflejado en las cifras TTM al 2026-09-30.
 
-- **Marca y comunidad:** La identidad de Harley-Davidson y su comunidad de usuarios pueden apoyar lealtad, ventas de productos relacionados y precios prémium. El análisis AOIF atribuye a estos factores una ventaja competitiva, aunque de amplitud estrecha.
-- **Potencial de LiveWire:** Si las ventas de motocicletas eléctricas aceleran y el negocio alcanza una escala que mejore su economía, podría contribuir al crecimiento. Se trata de un catalizador potencial; los inputs no aportan metas, resultados ni evidencia financiera para confirmar que ya esté materializándose.
-- **Reducción de costos:** Las iniciativas de reestructuración podrían elevar el margen bruto si se ejecutan y los ahorros no se ven compensados por menores volúmenes u otros costos.
-- **Recuperación financiera:** Una mejora sostenida del flujo de caja libre y una reducción de deuda podrían disminuir la presión financiera y cambiar la percepción del mercado.
+Elementos que podrían respaldar el caso alcista:
 
-El escenario alcista DDD, con horizonte al **2027-11-26**, plantea un precio objetivo de **40 USD**. Sus supuestos son aceleración de ventas de LiveWire, margen bruto superior al 25% y desendeudamiento gradual. No se incluyen fuentes específicas que respalden ese objetivo ni una metodología de valoración verificable.
+- **Marca y comunidad:** el legado de Harley-Davidson y la comunidad de propietarios pueden diferenciar los productos y sostener la relación con clientes.
+- **Red comercial y oferta relacionada:** los concesionarios, repuestos, accesorios, ropa y licencias diversifican las fuentes de ingresos vinculadas a la marca.
+- **Posible recuperación operativa:** un aumento verificable de ingresos y márgenes, acompañado por la vuelta a beneficios, cambiaría la lectura adversa de los datos TTM.
+- **Recuperación del FCF:** la estabilización o mejora del FCF frente a los USD 311,94 millones TTM al 2026-09-30 sería una señal favorable, siempre que se confirme con información financiera comparable.
+- **Momentum bursátil reportado:** la acción subió 40,55% en los 12 meses terminados el 2026-12-01. Ese comportamiento no demuestra por sí mismo una recuperación fundamental ni una valoración atractiva.
+
+La investigación califica la calidad del negocio como mixta y no validada como duradera. Por tanto, el caso alcista es condicional a evidencia futura de recuperación, no a una ventaja competitiva demostrada.
 
 ## 6. Riesgos y Contra-Tesis
 
-### Caso bajista y riesgos principales
+El escenario bajista se apoya en el deterioro reciente de ingresos, margen bruto y beneficio neto. El paquete de investigación señala como riesgos de alta probabilidad y alto impacto la continuación de la contracción de ingresos y la presión sobre la rentabilidad del negocio de motocicletas. También identifica riesgo macroeconómico de impacto alto y probabilidad media, debido a la sensibilidad de motocicletas, accesorios y ropa al ciclo y a la confianza del consumidor.
 
-- **Demanda cíclica:** Una contracción de compras discrecionales puede reducir ventas y afectar la utilización de la red de distribuidores.
-- **Rentabilidad débil:** El EBIT negativo, el margen operativo negativo y el ROIC negativo limitan la evidencia de que el negocio esté generando retornos adecuados.
-- **Deuda y liquidez:** DDD reporta deuda de 2.403 millones USD y una posición de caja neta de -966,7 millones USD. La cobertura de intereses indicada como cero plantea un riesgo significativo, aunque faltan periodo y metodología.
-- **Flujo de caja:** El crecimiento del FCF reportado es -20,39% TTM a 2026-09-30. La falta de cifras absolutas impide valorar el nivel de caja disponible y la capacidad de repago.
-- **Transición eléctrica:** El caso de LiveWire puede no materializarse si las ventas no alcanzan las expectativas o si sus márgenes no mejoran.
-- **Riesgo de valoración:** DDD advierte que el mercado podría estar sobrevalorando el potencial alcista frente a la presión financiera. La diferencia entre el objetivo bajo de 21 USD y el alto de 40 USD refleja una dispersión amplia de escenarios, no una valoración confirmada.
+Riesgos adicionales y limitaciones de la evidencia:
 
-### Falsadores y señales de revisión
+- **Persistencia del deterioro:** los ingresos TTM al 2026-09-30 fueron USD 3.982 millones frente a USD 4.473 millones en FY 2025; la pérdida neta TTM fue USD 131,96 millones frente a un beneficio neto de USD 338,74 millones en FY 2025.
+- **Presión sobre márgenes:** el margen bruto reportado cayó de 29,84% en FY 2025 a 19,68% TTM al 2026-09-30.
+- **Menor FCF:** el FCF TTM de USD 311,94 millones fue inferior a los valores reportados para FY 2025 y FY 2024.
+- **Moat no validado:** la marca y la red pueden diferenciar la oferta, pero no se ha demostrado que produzcan retornos superiores sostenibles.
+- **Dilución no evaluada:** no hay historial comparable de acciones diluidas. La dilución interanual no está disponible; no debe inferirse ausencia de dilución.
+- **Valoración incierta:** un análisis no pudo estimar valor intrínseco con rigor por falta de inputs y datos de valoración suficientes.
 
-El análisis DDD propone como falsadores de la tesis bajista:
+**Falsadores de la tesis de recuperación:**
 
-1. Recuperación de ingresos superior al **5% interanual**.
-2. EBITDA positivo de forma sostenida.
-
-Para el escenario alcista, los supuestos quedarían cuestionados si LiveWire no alcanza sus metas de ventas o si los márgenes permanecen por debajo del 20%. Estos umbrales son condiciones de escenario aportadas por DDD, no resultados observados.
+1. Reportes posteriores que mantengan la caída de ingresos y margen bruto o prolonguen las pérdidas netas refutarían la hipótesis de estabilización.
+2. Una recuperación documentada de rentabilidad y FCF debilitaría el escenario adverso basado en el deterioro TTM.
+3. Para validar el caso alcista harían falta resultados comparables que muestren mejora sostenida, no solo un avance puntual del precio de la acción.
 
 ## 7. Catalizadores y Timeline
 
-| Catalizador o hito | Fecha o horizonte | Impacto potencial | Estado de evidencia |
+| Catalizador o evento | Fecha esperada | Impacto potencial | Evidencia que habría que observar |
 |---|---|---|---|
-| Crecimiento de LiveWire | Sin fecha específica; considerado en el escenario hasta 2027-11-26 | Positivo si acelera ventas y contribuye a mejores márgenes; negativo si no cumple metas. | Hipótesis de catalizador; no se aportan metas ni resultados. |
-| Reducción de costos | Sin fecha específica | Podría mejorar el margen bruto si se ejecuta con éxito. | Iniciativa potencial mencionada por DDD, sin cuantificación. |
-| Recuperación del flujo de caja libre y reducción de deuda | Sin fecha específica | Podrían aliviar la presión financiera y apoyar una revaloración. | Catalizador identificado por DDD; requiere confirmación en resultados. |
-| Escenarios de precio | Horizonte: 2027-11-26; análisis fechado 2026-11-26 | DDD plantea 21 USD en el caso bajista y 40 USD en el alcista. | Escenarios, no objetivos verificados mediante fuentes subyacentes en los inputs. |
+| Próximos resultados financieros comparables | No indicada en el paquete | Alto para la tesis | Evolución de ingresos, margen bruto, beneficio neto y márgenes operativos frente a los datos TTM al 2026-09-30 |
+| Recuperación de actividad y rentabilidad | Sin fecha específica; seguimiento en resultados posteriores | Positivo si se confirma | Mejora verificable de ingresos, margen bruto y beneficio neto |
+| Estabilización o recuperación del FCF | Sin fecha específica; seguimiento en resultados posteriores | Positivo si se confirma | FCF comparable y explicación de su evolución |
+| Actualización de expectativas y objetivos de analistas | Referencia observada al 2026-12-02; próxima fecha no indicada | Puede afectar el precio, sin validar valor intrínseco | Cambios de objetivos y supuestos; distinguir consenso de valoración propia |
+
+No se proporcionaron fechas de publicación de resultados, lanzamientos u otros eventos corporativos concretos. Las referencias anteriores son hitos de seguimiento, no un calendario confirmado.
 
 ## 8. Marco de Valoración
 
-La valoración debe tratarse como **no concluyente** con los datos disponibles. AOIF indica que el valor intrínseco no puede estimarse fiablemente por falta de precio y fecha de cotización, acciones diluidas, deuda neta, flujo de caja normalizado y supuestos de valoración documentados. También reporta un margen de seguridad insuficiente.
+La información disponible no permite estimar con rigor un valor intrínseco: faltan inputs necesarios, entre ellos datos suficientes para caracterizar deuda neta, EBITDA y flujos de caja normalizados. La investigación AOIF también clasifica el margen de seguridad como insuficiente, pero no proporciona un cálculo verificable que permita reconstruirlo.
 
-| Referencia de valoración | Dato disponible | Limitación |
-|---|---:|---|
-| Precio actual citado por DDD | 31,22 USD | Fecha de cotización no indicada. |
-| Consenso citado por DDD | 31,68 USD | No se identifica la fecha ni la fuente del consenso. |
-| Escenario bajista | 21 USD | Horizonte 2027-11-26; supuestos de demanda débil, deuda elevada y FCF negativo persistente. |
-| Escenario alcista | 40 USD | Horizonte 2027-11-26; supone éxito de LiveWire, mejora de márgenes y desendeudamiento gradual. |
-| EV/EBITDA | 2.138,67 | AOIF no aporta periodo, fórmula ni componentes; cifra no validable con los inputs. |
-| P/E | 0 | Sin metodología o contexto; no debe interpretarse como múltiplo informativo. |
-| FCF yield | 0 | Sin definición, periodo o datos de respaldo. |
+El paquete registra:
 
-**Metodología apropiada para una revisión futura:** valorar por escenarios usando flujo de caja libre normalizado y una estructura de capital reconciliada; contrastar el resultado con múltiplos de compañías comparables, teniendo en cuenta las diferencias de negocio. El análisis debería incluir sensibilidad a volúmenes, precios y mezcla de modelos, márgenes, inversión requerida, tasas de interés y ritmo de reducción de deuda. No hay datos suficientes para asignar valores fiables a esas variables.
+- Cotización observada de **USD 33,985** al 2026-12-01.
+- Consenso de precio objetivo observado de **USD 31** al 2026-12-02.
+- Rango de escenarios a 12 meses, con horizonte al 2027-12-02:
+  - **Bajista: USD 21**
+  - **Alcista: USD 40**
+
+Los escenarios se describen como anclas en los extremos observados del rango de objetivos de analistas, no como valoraciones intrínsecas independientes. No constituyen una estimación propia ni garantizan resultados. Según el paquete, el precio observado estaba por encima del objetivo medio; por ello, no se valida un error de valoración con la evidencia disponible.
+
+Para una valoración futura sería necesario modelar ingresos y márgenes por segmento, normalizar la rentabilidad a través del ciclo, proyectar flujo de caja libre y contrastar escenarios de recuperación frente a persistencia del deterioro. La sensibilidad debería centrarse, como mínimo, en volumen, mezcla de producto, margen bruto, gastos operativos y conversión de beneficios a caja. No se proporcionan supuestos cuantitativos suficientes para realizar ese análisis.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿A qué periodos exactos corresponden la caída de ingresos de -14,64%, el margen operativo de -4,26% y el ROIC de -2,91%?
-2. ¿Cuál es la deuda neta reconciliada, su calendario de vencimientos, costo de financiación y cobertura de intereses? ¿Cómo se calcula el valor reportado de deuda neta/EBITDA de 467?
-3. ¿Cuáles son el flujo de caja operativo y el FCF absolutos, y cómo evolucionan por segmento y periodo?
-4. ¿Qué proporción de ingresos, beneficio y deuda corresponde a motocicletas, productos relacionados y servicios financieros?
-5. ¿Qué resultados, ventas, márgenes y necesidades de financiación presenta LiveWire? ¿Cuáles son sus metas verificables?
-6. ¿Qué medidas concretas de reducción de costos están en curso, cuál es su costo de implementación y qué ahorros se esperan?
-7. ¿Qué historial verificable existe sobre asignación de capital, incentivos, propiedad de insiders y supervisión del board?
-8. ¿Qué precio, fecha, acciones diluidas y supuestos sustentan las cifras de consenso y los objetivos de 21 y 40 USD?
-9. ¿Qué metodología produjo las métricas de valoración reportadas por AOIF —EV/EBITDA, P/E y FCF yield— y pueden reconciliarse con los estados financieros?
-10. ¿Qué evidencia permitiría confirmar una recuperación sostenida de la demanda, del EBITDA y del flujo de caja libre?
+1. ¿Qué explica el descenso de ingresos y margen bruto observado en los datos TTM al 2026-09-30, y qué perspectivas operativas ha comunicado la compañía?
+2. ¿Cómo evolucionan ingresos, márgenes y beneficios al comparar periodos homogéneos y los tres segmentos: Harley-Davidson Motor Company, LiveWire y Harley-Davidson Financial Services?
+3. ¿Cuáles son los retornos sobre capital y la evolución de acciones diluidas en una serie histórica comparable?
+4. ¿Cuál es el FCF comparable por periodo, y qué relación existe entre beneficio operativo, flujo de caja operativo y capex?
+5. ¿Qué componentes explican la caída del FCF desde FY 2024 hasta FY 2025 y el dato TTM al 2026-09-30?
+6. ¿Qué datos de deuda, liquidez, vencimientos y financiación permitirían evaluar la estructura de capital y los riesgos de [[HOG]]?
+7. ¿Qué evidencia cuantitativa respalda la durabilidad del moat asociado a marca, comunidad y concesionarios?
+8. ¿Cuál es el historial de incentivos, propiedad de insiders, composición del board y desempeño del equipo directivo?
+9. ¿Cuál es el calendario confirmado de próximos resultados y otros eventos relevantes?
+10. ¿Qué supuestos y metodología respaldan los objetivos de analistas y los escenarios de USD 21 y USD 40?
 
-**Calidad de evidencia declarada por DDD:** 12 hechos verificados, 5 inferencias del modelo y 2 preguntas abiertas. El análisis de CAGR de ingresos a tres años quedó como no disponible, porque no se identificaron referencias explícitas para sus inputs. La evidencia suministrada no incluye documentación adicional para verificar los hechos ni fuentes subyacentes de los escenarios.
+**Estado de investigación:** pendiente de validar la recuperación operativa, la calidad del flujo de caja, la durabilidad de la ventaja competitiva y la valoración.
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[ABNB|Airbnb, Inc.]], [[ANF|Abercrombie & Fitch Co.]], [[AVY|Avery Dennison Corporation]], [[BKNG|Booking Holdings Inc.]], [[CCL|Carnival Corporation Ltd.]], [[DECK|Deckers Outdoor Corporation]], [[EBAY|eBay Inc.]], [[ETSY|Etsy, Inc.]], [[GM|General Motors Company]], [[HMC|Honda Motor Co., Ltd.]], [[RACE|Ferrari N.V.]], [[ROST|Ross Stores, Inc.]], [[SBUX|Starbucks Corporation]], [[TJX|The TJX Companies, Inc.]], [[URBN|Urban Outfitters, Inc.]]
+- **Same Sector**: [[ABNB|Airbnb, Inc.]], [[AMZN|Amazon.com, Inc.]], [[ANF|Abercrombie & Fitch Co.]], [[AVY|Avery Dennison Corporation]], [[BKNG|Booking Holdings Inc.]], [[CCL|Carnival Corporation Ltd.]], [[DECK|Deckers Outdoor Corporation]], [[EBAY|eBay Inc.]], [[ETSY|Etsy, Inc.]], [[GM|General Motors Company]], [[HD|The Home Depot, Inc.]], [[HMC|Honda Motor Co., Ltd.]], [[RACE|Ferrari N.V.]], [[ROST|Ross Stores, Inc.]], [[SBUX|Starbucks Corporation]], [[TJX|The TJX Companies, Inc.]], [[TM|Toyota Motor Corporation]], [[URBN|Urban Outfitters, Inc.]]
