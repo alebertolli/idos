@@ -1,231 +1,279 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - La especialización en productos analógicos y de señal mixta puede favorecer costos
-    de cambio, relaciones de diseño prolongadas y resiliencia, pero no se aportan
-    medidas directas de esos atributos.
-  - La diferencia entre cotización y consenso puede reflejar expectativas de recuperación
-    o crecimiento, pero no permite inferir por sí sola una infravaloración.
-  - La exposición a demanda industrial y automotriz puede introducir sensibilidad
-    cíclica; la magnitud concreta no está demostrada por la evidencia recibida.
-  - Los riesgos de suministro, regulación comercial y concentración geográfica son
-    riesgos sectoriales plausibles, no hechos específicos verificados sobre la cadena
-    de ADI.
-  - La observación financiera fcf reporta 4.940.000.000 en la unidad provider_financial_currency,
-    con moneda USD en la evidencia financiera general, para TTM terminado el 2026-08-01;
-    fuente seleccionada stockanalysis.com; observación del 2026-11-01.
-  - La observación financiera operating_margin_pct reporta 35,67 puntos porcentuales
-    para TTM terminado el 2026-08-01; fuente seleccionada stockanalysis.com; observación
-    del 2026-11-01. El valor de yfinance figura como no comparable.
-  - La observación financiera revenue_growth_pct reporta 33,65 puntos porcentuales
-    para TTM terminado el 2026-08-01; fuente seleccionada stockanalysis.com; observación
-    del 2026-11-01. El valor de yfinance figura como no comparable.
-  - La cotización aportada es 356,6700134277344 USD al 2026-11-20, con fuente yfinance.
-  - El consenso de objetivos aportado tiene media y mediana de 474,47 USD, rango informado
-    de 365 a 675 USD y fecha de observación 2026-11-21; se atribuye a stockanalysis
-    y yfinance.
+  - La compañía puede clasificarse cualitativamente como compounder por su modelo
+    especializado y el contexto previo, pero la entrada no verifica de nuevo la durabilidad
+    del moat.
+  - La cotización inferior al consenso medio no demuestra infravaloración, porque
+    los objetivos de analistas no son una valoración independiente y el rango observado
+    es amplio.
+  - El crecimiento TTM y el margen operativo reportados por una fuente podrían ser
+    sensibles al ciclo, al efecto base, al mix u otros factores; no se puede determinar
+    la causa con la evidencia disponible.
+  - La exposición potencial a demanda industrial, automotriz y de centros de datos
+    puede ofrecer crecimiento, pero su contribución no está cuantificada en la entrada.
   preguntas_abiertas:
-  - ¿Qué muestran los reportes primarios más recientes de ADI sobre ingresos, pedidos,
-    inventarios, márgenes, guía y desempeño por segmento y geografía?
-  - ¿Cuál es el detalle del balance, deuda, vencimientos, efectivo, liquidez y obligaciones
-    financieras actuales?
-  - ¿Qué parte del crecimiento reportado es orgánica y cuánto se explica por adquisiciones,
-    precios, mix o comparación contra una base débil?
-  - ¿Cuál es la trayectoria histórica de FCF, retornos sobre capital, reinversión,
-    dividendos y recompras, usando definiciones y períodos comparables?
-  - ¿Está anunciada o comercializada la familia ADI-AIX de convertidores de 10-Gbit/s
-    mencionada en el historial, y hay evidencia primaria de productos, clientes o
-    ingresos?
-  - ¿Existe una adquisición anunciada o completada de una empresa de sensores de potencia
-    para automoción? No se aportó evidencia que lo confirme.
-  - ¿Qué metodología, universo de analistas y horizonte sustentan el rango de objetivos
-    365-675 USD?
-  - ¿Cuál es la concentración real de fabricación y proveedores críticos, y qué planes
-    de continuidad y mitigación están documentados?
-  - ¿Qué evidencia reciente permite medir cuota, poder de precios, tasas de diseño
-    ganado/perdido y durabilidad del moat?
+  - ¿Qué muestran los reportes primarios más recientes sobre ingresos, márgenes, inventarios
+    y demanda, desglosados por mercado final?
+  - ¿Qué parte del crecimiento TTM reportado es orgánica, sostenible y no atribuible
+    a efectos de base, precios, mix o adquisiciones?
+  - ¿Cuáles son la deuda, caja, vencimientos, liquidez y necesidades de inversión
+    de capital actuales?
+  - ¿Qué valoración independiente resulta de escenarios explícitos de crecimiento,
+    márgenes, coste de capital y generación de caja normalizada?
+  - ¿Qué cuota, retención, poder de fijación de precios y contenido por cliente respaldan
+    la durabilidad del moat?
+  - ¿Qué exposición concreta existe a proveedores, fundiciones, geografías y restricciones
+    de exportación, y qué mitigaciones están disponibles?
+  - ¿Hay evidencia primaria de adopción y contribución económica de productos para
+    centros de datos y de los productos ADI-AIX mencionados en el histórico?
+  - ¿Se anunció o completó una adquisición de una empresa de sensores de potencia
+    para reforzar la oferta automotriz? La entrada no contiene evidencia primaria
+    que lo confirme.
+  - ¿Cuál es el próximo hito de resultados y qué métricas de demanda y márgenes permitirían
+    comprobar o refutar la tesis de recuperación?
 catalizadores_previos: &id001
-- descripcion: Lanzamiento de la familia ADI‑AIX de convertidores de datos de 10‑Gbit/s
-    para centros de datos
-  generated_at: '2026-11-19T17:21:39.849630-03:00'
-  horizonte: medio
-  impacto: alto
-  nivel_confianza: alto
-  opp_id: OPP-20261023-007
-  probabilidad_anterior: 45
-- descripcion: Adquisición de una empresa de sensores de potencia para reforzar la
-    oferta automotriz
-  generated_at: '2026-11-19T17:21:39.849630-03:00'
-  horizonte: corto
-  impacto: medio
-  nivel_confianza: medio
-  opp_id: OPP-20261023-007
-  probabilidad_anterior: 30
-clasificacion_oportunidad:
-  categoria: quality_at_fair_price
-  categorias_descartadas: 'Compounder y compounder_castigado describen plausiblemente
-    la calidad del negocio, pero no hay evidencia suficiente sobre valoración histórica,
-    ciclo actual o expectativas para establecer que sea una oportunidad castigada
-    o un compounder a precio atractivo. Cíclica: la exposición a industrias cíclicas
-    puede influir en resultados, pero no basta para clasificar todo el negocio como
-    intrínsecamente cíclico. Turnaround, deep_value, special_situation y distressed:
-    no se aportan pruebas de una recuperación operativa, activos infravalorados, evento
-    corporativo material o estrés de solvencia. Hype y value_trap: tampoco hay evidencia
-    suficiente para sostener crecimiento especulativo sin beneficios o destrucción
-    estructural de valor.'
-  justificacion: ADI es un negocio de semiconductores analógicos y de señal mixta
-    cuyo modelo, según el contexto previo, se apoya en productos que conectan señales
-    del mundo real con sistemas digitales y en mercados industriales y automotrices.
-    Esa descripción es coherente con un negocio potencialmente duradero, pero la evidencia
-    financiera disponible aquí es demasiado limitada para afirmar que la valoración
-    ofrece un descuento claro. La cotización observada es 356,67 USD al 2026-11-20
-    y el consenso de objetivos es 474,47 USD al 2026-11-21; la diferencia no demuestra
-    por sí sola infravaloración, pues los objetivos no son una valoración independiente.
-comparativa_catalizadores:
-- delta_pct: -20
-  descripcion: Lanzamiento de la familia ADI-AIX de convertidores de datos de 10-Gbit/s
-    para centros de datos
-  estado: vigente
-  nota_comparacion: No se aportó evidencia nueva que confirme lanzamiento, clientes
-    o contribución comercial; tampoco hay prueba suficiente para desestimarlo. Se
-    conserva como posibilidad no verificada, con menor probabilidad actual y confianza
-    baja. La etiqueta vigente no implica que el evento esté confirmado.
-  probabilidad_actual: 25
-  probabilidad_anterior: 45
-- delta_pct: -15
-  descripcion: Adquisición de una empresa de sensores de potencia para reforzar la
-    oferta automotriz
-  estado: vigente
-  nota_comparacion: No se aportó anuncio, registro u otra evidencia primaria de una
-    operación. No puede afirmarse que haya ocurrido ni que haya sido descartada; se
-    mantiene como posibilidad especulativa y se reduce su probabilidad.
-  probabilidad_actual: 15
-  probabilidad_anterior: 30
-dominio_business_quality:
-  analisis: El modelo descrito ofrece componentes para procesar y gestionar señales
-    y energía, con aplicaciones industriales y automotrices. La especialización, la
-    necesidad de desempeño fiable y los ciclos de diseño prolongados podrían respaldar
-    costos de cambio y relaciones duraderas; esto es una inferencia basada en la naturaleza
-    del modelo, no una medición de retención, cuota de mercado o poder de precios.
-    El contexto previo es consistente con una compañía de semiconductores analógicos
-    y de señal mixta, pero no se aportan datos primarios recientes que permitan verificar
-    la fortaleza o evolución del moat.
-  rating: buena
-dominio_catalizadores:
 - descripcion: Recuperación sostenida de demanda y márgenes, confirmada en reportes
     futuros con desglose por mercado y evidencia de mejora no explicada únicamente
     por efectos de base.
+  generated_at: '2026-11-21T06:22:30.117489-03:00'
   horizonte: medio
   impacto: alto
   nivel_confianza: bajo
-  probabilidad_pct: 45
+  opp_id: OPP-20261023-007
+  probabilidad_anterior: 45
 - descripcion: Adopción y contribución material de nuevos productos de conversión
     de datos para centros de datos. La familia ADI-AIX de convertidores de 10-Gbit/s
     mencionada en catalizadores anteriores no está verificada con evidencia primaria
     en esta entrada.
+  generated_at: '2026-11-21T06:22:30.117489-03:00'
+  horizonte: medio
+  impacto: medio
+  nivel_confianza: bajo
+  opp_id: OPP-20261023-007
+  probabilidad_anterior: 25
+- descripcion: Adquisición de una empresa de sensores de potencia para reforzar la
+    oferta automotriz. No se aporta evidencia primaria que confirme que exista una
+    operación anunciada o completada.
+  generated_at: '2026-11-21T06:22:30.117489-03:00'
+  horizonte: corto
+  impacto: medio
+  nivel_confianza: bajo
+  opp_id: OPP-20261023-007
+  probabilidad_anterior: 15
+- descripcion: Crecimiento de la demanda en automoción eléctrica y sistemas de asistencia
+    al conductor.
+  generated_at: '2026-11-27T00:57:23.661450-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-ADI
+  probabilidad_anterior: null
+- descripcion: Expansión de la cartera de productos de gestión de energía para data
+    centers.
+  generated_at: '2026-11-27T00:57:23.661450-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-ADI
+  probabilidad_anterior: null
+clasificacion_oportunidad:
+  categoria: compounder
+  categorias_descartadas: 'Compounder castigado: no hay evidencia suficiente de que
+    la cotización actual refleje una dislocación temporal frente al valor intrínseco.
+    Quality at Fair Price: faltan métricas completas de valoración y una estimación
+    independiente del valor razonable. Cíclica: la demanda de semiconductores puede
+    ser cíclica, pero la oportunidad no se describe únicamente por el ciclo. Turnaround:
+    no se aporta evidencia de un deterioro estructural con plan de recuperación. Deep
+    Value, Special Situation, Distressed, Hype y Value Trap: no hay evidencia disponible
+    que sustente esas categorías.'
+  justificacion: ADI encaja mejor como compounder por su negocio de semiconductores
+    analógicos y de señal mixta, productos especializados y exposición a aplicaciones
+    industriales, automotrices y de comunicaciones. La tesis de calidad y moat procede
+    del contexto previo aportado; los datos financieros disponibles aquí son limitados
+    y no bastan para acreditar por sí solos la durabilidad futura ni para concluir
+    que la acción esté barata.
+comparativa_catalizadores:
+- delta_pct: 0
+  descripcion: Recuperación sostenida de demanda y márgenes, confirmada en reportes
+    futuros con desglose por mercado y evidencia de mejora no explicada únicamente
+    por efectos de base.
+  estado: vigente
+  nota_comparacion: La evidencia estructurada reporta crecimiento de ingresos y margen
+    operativo TTM, pero no aporta desglose por mercado ni prueba de sostenibilidad
+    o de mejora no explicada por efectos de base. Se mantiene la probabilidad anterior
+    sin elevar el nivel de confianza.
+  probabilidad_actual: 45
+  probabilidad_anterior: 45
+- delta_pct: 0
+  descripcion: Adopción y contribución material de nuevos productos de conversión
+    de datos para centros de datos; la familia ADI-AIX de convertidores de 10-Gbit/s
+    no está verificada con evidencia primaria en esta entrada.
+  estado: vigente
+  nota_comparacion: No se aporta evidencia primaria nueva de producto, adopción o
+    contribución a ingresos. Se conserva la probabilidad anterior, con confianza baja.
+  probabilidad_actual: 25
+  probabilidad_anterior: 25
+- delta_pct: 0
+  descripcion: Adquisición de una empresa de sensores de potencia para reforzar la
+    oferta automotriz.
+  estado: vigente
+  nota_comparacion: No hay evidencia primaria que confirme anuncio o cierre de la
+    operación. Se mantiene como posibilidad no verificada, no como hecho.
+  probabilidad_actual: 15
+  probabilidad_anterior: 15
+- delta_pct: null
+  descripcion: Crecimiento de la demanda en automoción eléctrica y sistemas de asistencia
+    al conductor.
+  estado: vigente
+  nota_comparacion: Catalizador del histórico sin probabilidad anterior cuantificada.
+    Se conserva como hipótesis de demanda; la entrada no cuantifica adopción ni contribución.
+  probabilidad_actual: 35
+  probabilidad_anterior: null
+- delta_pct: null
+  descripcion: Expansión de la cartera de productos de gestión de energía para data
+    centers.
+  estado: vigente
+  nota_comparacion: Catalizador del histórico sin probabilidad anterior cuantificada.
+    No hay evidencia nueva de adopción o ingresos atribuibles.
+  probabilidad_actual: 30
+  probabilidad_anterior: null
+dominio_business_quality:
+  analisis: El modelo descrito —diseño y comercialización de circuitos integrados,
+    software y subsistemas que convierten señales físicas en información utilizable—
+    atiende aplicaciones industriales, automotrices y de comunicaciones. El contexto
+    previo identifica la especialización analógica y de señal mixta como parte de
+    la tesis de moat. La evidencia incluida no contiene datos de cuota, retención
+    de clientes, precios, competencia por producto ni concentración de ingresos para
+    verificar su amplitud y durabilidad. La calificación refleja el perfil cualitativo
+    conocido, no una verificación nueva de cada ventaja competitiva.
+  rating: buena
+dominio_catalizadores:
+- descripcion: Confirmación de recuperación sostenida de demanda y márgenes, con desglose
+    por mercado y evidencia de que la mejora no se explica únicamente por efectos
+    de base.
+  horizonte: medio
+  impacto: alto
+  nivel_confianza: bajo
+  probabilidad_pct: 45
+- descripcion: Adopción y contribución material de productos de conversión de datos
+    para centros de datos. La familia ADI-AIX de convertidores de 10-Gbit/s mencionada
+    en el histórico no está verificada con evidencia primaria en esta entrada.
   horizonte: medio
   impacto: medio
   nivel_confianza: bajo
   probabilidad_pct: 25
-- descripcion: Adquisición de una empresa de sensores de potencia para reforzar la
-    oferta automotriz. No se aporta evidencia primaria que confirme que exista una
-    operación anunciada o completada.
-  horizonte: corto
+- descripcion: Crecimiento de la demanda de productos para automoción eléctrica y
+    sistemas de asistencia al conductor; la entrada no aporta cuantificación de ventas
+    o contenido por vehículo.
+  horizonte: medio
   impacto: medio
   nivel_confianza: bajo
-  probabilidad_pct: 15
+  probabilidad_pct: 35
+- descripcion: Expansión de la cartera de gestión de energía para centros de datos;
+    falta evidencia primaria de adopción, ingresos o contribución material.
+  horizonte: medio
+  impacto: medio
+  nivel_confianza: bajo
+  probabilidad_pct: 30
 dominio_esg_supply_chain:
-  analisis: Como fabricante y comercializador de semiconductores, ADI está expuesta
-    a continuidad de suministro, capacidad de fabricación, materiales, logística,
-    controles de exportación y riesgos de concentración geográfica. Son riesgos sectoriales
-    inferidos, no dependencias específicas verificadas para ADI en la evidencia proporcionada.
-    No hay información suficiente sobre emisiones, agua, seguridad laboral, auditorías
-    de proveedores, concentración de foundries o planes de continuidad para asignar
-    un riesgo más preciso.
+  analisis: La evidencia aportada no incluye información directa sobre emisiones,
+    agua, seguridad laboral, minerales, proveedores, fundiciones, capacidad de fabricación,
+    concentración geográfica ni planes de continuidad. Como compañía de semiconductores,
+    la dependencia de una cadena global de fabricación y componentes es un área material
+    de diligencia, pero su nivel concreto para ADI no está verificado en esta entrada.
   rating: medio_riesgo
 dominio_financial_health:
-  analisis: La observación disponible de FCF reporta 4.940 millones de USD para TTM
-    terminado el 2026-08-01, desde stockanalysis.com; la evidencia no documenta que
-    sea un flujo de caja ajustado. También se reportan margen operativo TTM de 35,67%
-    y crecimiento de ingresos TTM de 33,65% para esa fecha por la misma fuente. Los
-    valores de yfinance para margen operativo e ingresos no son comparables según
-    los metadatos aportados. No hay observaciones seleccionadas de deuda, vencimientos,
-    liquidez o efectivo que permitan evaluar balance y servicio de deuda; ausencia
-    de dato no significa cero.
+  analisis: La evidencia estructurada registra FCF TTM de USD 5.450 millones para
+    el periodo terminado el 2026-10-31, seleccionado de stockanalysis.com. La misma
+    fuente reporta margen operativo TTM de 38,71% y crecimiento de ingresos TTM de
+    37,74% para ese periodo; son datos de fuente única y no se deben interpretar como
+    tasas normalizadas o sostenibles. Existe una cifra de margen operativo de yfinance
+    marcada como no comparable por falta de periodo/unidad/corte coincidente; no se
+    resuelve el conflicto por intuición. No hay observaciones seleccionadas utilizables
+    aquí para deuda, caja, vencimientos o liquidez, por lo que no se puede concluir
+    sobre solvencia ni apalancamiento.
   rating: adecuada
 dominio_growth:
-  analisis: El crecimiento TTM de ingresos informado es 33,65% al 2026-08-01, pero
-    procede de una sola fuente seleccionada y el valor alternativo de yfinance está
-    marcado como no comparable. No se puede separar crecimiento orgánico, adquisiciones,
-    precios, mix ni efecto de base. La expansión de aplicaciones industriales, automotrices
-    y de centros de datos puede ser una oportunidad, pero no hay datos aportados que
-    cuantifiquen su contribución futura o visibilidad.
+  analisis: Los impulsores potenciales coherentes con el modelo incluyen aplicaciones
+    industriales, electrificación y electrónica automotriz, y gestión de energía para
+    centros de datos; en esta entrada son tesis o catalizadores por verificar, no
+    contribuciones cuantificadas. El crecimiento de ingresos TTM reportado por stockanalysis.com
+    no permite atribuir la evolución a mercados, productos, adquisiciones, precios
+    o efecto base. La visibilidad de crecimiento a medio plazo es limitada sin guía
+    y desglose primario.
   rating: moderado
 dominio_management:
-  analisis: La información entregada no incluye evidencia primaria suficiente sobre
-    asignación de capital, remuneración, compras de acciones, adquisiciones, retorno
-    sobre capital o cumplimiento de objetivos de la dirección. No es responsable inferir
-    un juicio positivo o negativo de gestión únicamente a partir de la descripción
-    del negocio o de catalizadores previos no verificados.
+  analisis: No se aportan datos primarios sobre incentivos, compras de acciones, remuneración,
+    decisiones recientes de asignación de capital, integración de adquisiciones o
+    retorno sobre inversiones. Por tanto, no es posible calificar con confianza el
+    track record de la dirección. La calificación expresa insuficiencia de evidencia,
+    no una conclusión de mala gestión.
   rating: regular
 dominio_riesgos:
 - impacto: alto
   probabilidad: media
-  riesgo: Ciclo de demanda e inventarios en mercados industriales y automotrices,
-    con posible impacto en ingresos, utilización y márgenes.
+  riesgo: Ciclo de semiconductores, corrección de inventarios o debilidad de demanda
+    en mercados finales; la información disponible no cuantifica la exposición por
+    mercado.
 - impacto: alto
   probabilidad: media
-  riesgo: Competencia tecnológica y presión de precios en productos analógicos, de
-    señal mixta y gestión de potencia.
+  riesgo: Que el crecimiento TTM y la mejora operativa observados sean temporales,
+    dependan de efectos de base o no se sostengan al normalizar la demanda.
 - impacto: alto
   probabilidad: media
-  riesgo: Interrupciones o concentración de la cadena de suministro de semiconductores,
-    incluida exposición geográfica y restricciones comerciales.
-- impacto: medio
+  riesgo: 'Riesgo de valoración: el consenso de objetivos no es una valoración independiente
+    y el precio puede incorporar expectativas de crecimiento no documentadas en esta
+    entrada.'
+- impacto: alto
   probabilidad: media
-  riesgo: La valoración podría depender de expectativas de crecimiento o recuperación
-    que no están corroboradas por previsiones operativas detalladas en la evidencia
-    recibida.
+  riesgo: Dependencias de fabricación, proveedores o geografía que interrumpan la
+    producción o eleven costes; falta evidencia específica sobre concentración y mitigaciones.
+- impacto: alto
+  probabilidad: baja
+  riesgo: Presión competitiva, sustitución tecnológica o pérdida de contenido por
+    producto en clientes; faltan datos de cuota y retención para medirlo.
 - impacto: medio
   probabilidad: baja
-  riesgo: Riesgo de asignación de capital o integración de adquisiciones no evaluable
-    con la información suministrada.
+  riesgo: Adquisiciones o asignación de capital que no generen retornos adecuados;
+    no se aportan datos suficientes para evaluar decisiones recientes.
 error_mercado:
   catalizador_cambio:
-    descripcion: Confirmación en reportes futuros de una recuperación amplia y sostenida
-      de ingresos y márgenes, con evidencia de demanda en mercados industrial y automotriz
-      y sin depender únicamente de comparación favorable contra una base débil. No
-      hay un evento concreto de ese tipo verificado en los datos proporcionados.
+    descripcion: Próximos resultados y comentarios de la dirección que confirmen,
+      con desglose por mercado, crecimiento de demanda y márgenes sostenibles, no
+      atribuibles solamente a efectos de base. La entrada no incluye el próximo calendario
+      de resultados ni evidencia primaria de una guía futura.
     horizonte: medio
     impacto: alto
     probabilidad_pct: 45
   conclusion_error_valoracion: INCIERTO
-  consenso_actual: La cotización disponible es 356,67 USD al 2026-11-20. El consenso
-    de objetivos informado es 474,47 USD, con referencias de 365 USD y 675 USD, observado
-    al 2026-11-21. No se aportan múltiplos actuales directamente utilizables, beneficios
-    previstos detallados ni metodología de valoración; por tanto, no puede determinarse
-    qué escenario de crecimiento está implícito en los múltiplos. Los objetivos son
-    estimaciones de analistas, no precios garantizados ni una valoración independiente.
-  hipotesis_contraria: Una posible lectura de segundo nivel es que el mercado pudiera
-    estar ponderando en exceso la normalización cíclica de inventarios o la volatilidad
-    de la demanda industrial, mientras subestima la persistencia del valor de productos
-    analógicos especializados, sus ciclos de diseño y los costos de sustitución en
-    aplicaciones críticas. Es una hipótesis, no un hecho demostrado por la evidencia
-    suministrada. También es posible que el consenso de objetivos exagere el potencial
-    si presupone recuperación de demanda o crecimiento que todavía no están corroborados.
-  razonamiento: La cotización está por debajo del promedio de objetivos informado,
-    pero la dispersión entre 365 y 675 USD es amplia y los objetivos no sustituyen
-    una valoración fundamental. Las observaciones disponibles no incluyen precio/beneficio,
-    flujo de caja libre por acción, deuda, múltiplos comparables ni previsiones operativas
-    suficientes para validar un error de mercado. La tesis contraria sobre la durabilidad
-    del moat es plausible, pero no está cuantificada ni contrastada con información
-    primaria actual.
-generated_at: '2026-11-21T06:22:30.117489-03:00'
+  consenso_actual: La cotización observada es USD 369,19 al 2026-12-01. El consenso
+    de objetivos de analistas observado el 2026-12-02 es USD 441,34, con rango de
+    USD 323 a USD 575. El consenso apunta a un precio medio por encima de la cotización,
+    pero no es una valoración independiente ni una garantía de retorno. No se aportan
+    múltiplos actuales completos ni expectativas de beneficios suficientes para inferir
+    con rigor qué escenario está descontando el precio.
+  hipotesis_contraria: El mercado podría estar subestimando la capacidad de recuperación
+    de la demanda y la persistencia del valor de productos especializados; también
+    podría estar sobreestimando la velocidad o duración de esa recuperación. La observación
+    disponible de crecimiento de ingresos TTM no permite separar recuperación de base,
+    mix, precios u otros factores, ni demuestra que la tendencia sea sostenible. El
+    segundo nivel es que una compañía de alta calidad no constituye necesariamente
+    una inversión atractiva si el precio ya incorpora crecimiento y márgenes exigentes.
+  razonamiento: La cotización está por debajo del consenso medio observado, pero dentro
+    del amplio rango de objetivos. Sin valoración independiente, múltiplos completos,
+    estimaciones verificables de beneficios y desglose operativo reciente, la diferencia
+    frente al consenso no acredita un error de mercado aprovechable. La hipótesis
+    de recuperación puede ser correcta, pero también puede estar ya reflejada parcialmente
+    en el precio.
+generated_at: '2026-12-02T05:59:36.940067-03:00'
 integridad_tesis:
   flags: []
-  reason: No hay evidencia recibida que demuestre la vulneración de alguna de las
-    nueve categorías de integridad. Esto no equivale a una verificación independiente
-    de la continuidad del moat, la gestión o la solvencia.
+  reason: No hay evidencia en la entrada de pérdida del moat, destrucción de capital
+    por la dirección, fin del crecimiento estructural, fraude, insolvencia, riesgo
+    regulatorio extremo, posición inoperable, riesgo de exclusión de cotización o
+    problemas severos de mercado. La ausencia de tales datos no equivale a una verificación
+    exhaustiva.
   thesis_active: true
 opinion_valoracion: justo
 opp_id: OPP-20261023-007
@@ -251,21 +299,21 @@ prompt_inputs:
     sales representatives, as well as online. The company was incorporated in 1965
     and is headquartered in Wilmington, Massachusetts.
   ceo_tenure: 0
-  debt_to_equity: 0.27
+  debt_to_equity: 0.35
   fcf_adjusted: null
   insider_ownership: 0
   name: Analog Devices, Inc.
-  operating_margin: 35.67
-  pe_ratio: 41.96
+  operating_margin: 38.71
+  pe_ratio: 36.16
   products: ''
-  revenue: 13880000000.0
-  revenue_growth: 33.65
-  roic: 10.96
+  revenue: 15180000000.0
+  revenue_growth: 37.74
+  roic: 13.05
   sector: Technology
   ticker: ADI
 ratios_investigados: []
 research_input_snapshot:
-  analysis_as_of_date: '2026-11-21'
+  analysis_as_of_date: '2026-12-02'
   business_model: Analog Devices, Inc. engages in the design, manufacture, testing,
     and marketing of integrated circuits (ICs), software, and subsystems products
     in the United States, rest of North and South America, Europe, Japan, China, and
@@ -288,318 +336,379 @@ research_input_snapshot:
     and is headquartered in Wilmington, Massachusetts.
   capital_allocation: N/A
   ceo_tenure: 0
-  current_price: 356.6700134277344
-  current_price_as_of_date: '2026-11-20'
+  current_price: 369.19000244140625
+  current_price_as_of_date: '2026-12-01'
   current_price_source: yfinance
   debt_maturity_profile: N/A
-  debt_to_equity: 0.27
+  debt_to_equity: 0.35
   excess_return_roic_wacc: null
-  existing_wiki: '## 1. Visión General de la Compañía
+  existing_wiki: '# Analog Devices, Inc. (ADI)
 
 
-    Analog Devices, Inc. (ADI) diseña, fabrica, prueba y comercializa circuitos integrados,
-    software y subsistemas que conectan señales del mundo real con sistemas digitales.
-    Su oferta incluye convertidores analógico-digitales y digital-analógicos, así
-    como productos de gestión de potencia y referencia.
+    ## 1. Visión General de la Compañía
 
 
-    Opera en el sector de semiconductores, con aplicaciones en mercados como el industrial
-    y la automoción. Su modelo combina diseño y fabricación con ventas globales directas
-    y mediante canales externos. La información disponible no detalla la distribución
-    geográfica de sus ingresos, operaciones o cadena de suministro.
+    Analog Devices, Inc. diseña, fabrica, prueba y comercializa circuitos integrados,
+    software y subsistemas que convierten señales del mundo físico en información
+    utilizable por sistemas electrónicos. Su actividad se concentra en semiconductores
+    analógicos y de señal mixta, incluidos convertidores de datos y circuitos de gestión
+    de energía.
 
 
-    **Estado de la evidencia:** la descripción del negocio y los productos aparece
-    en el análisis AOIF; no se aportan fuentes externas, enlaces ni fechas de publicación
-    para esos datos. [AOIF, pasos 1–3]
+    La compañía atiende mercados como el industrial y la instrumentación, la automoción
+    y las comunicaciones. La información disponible no especifica el desglose geográfico
+    de ingresos ni la distribución de instalaciones por región.
+
+
+    ADI combina diseño e ingeniería propios con fabricación y pruebas mediante operaciones
+    propias y capacidad externa, según corresponda. Los datos proporcionados no permiten
+    precisar la proporción de fabricación interna frente a la subcontratada. Forma
+    parte del ecosistema de semiconductores junto con compañías como [[AVGO]], [[AMD]],
+    [[AMAT]] y [[ASML]]; estas referencias no implican que todas sean competidores
+    directos.
 
 
     ## 2. Modelo de Negocio y Posición Competitiva
 
 
-    Los ingresos proceden de la venta de circuitos integrados, software y subsistemas.
-    Entre los factores que pueden impulsar la demanda figuran la digitalización y
-    la necesidad de sensores, conversión de señales y gestión eficiente de potencia
-    en aplicaciones industriales y automotrices. El material también plantea oportunidades
-    en centros de datos, IA, 5G y energía, pero no aporta desglose de ingresos por
-    mercado final ni datos que permitan atribuirles el crecimiento reciente.
+    **Drivers de ingresos identificados:**
 
 
-    El análisis AOIF clasifica la posición competitiva como **líder** y el moat como
-    **amplio**. La explicación propuesta es que la amplitud del catálogo, el conocimiento
-    especializado en señales analógicas y mixtas, la fiabilidad y los costes de sustituir
-    componentes integrados en los sistemas de clientes pueden favorecer la retención.
-    DDD también caracteriza como elevada la fricción de entrada y la importancia de
-    la propiedad intelectual. Estas son evaluaciones de los análisis recibidos, no
-    hechos cuantificados con datos comparativos.
+    - Volumen de producción e inventarios de los clientes en los distintos mercados
+    finales.
+
+    - Contenido de semiconductores analógicos por equipo y vehículo.
+
+    - Demanda en mercados como el industrial, la instrumentación y la automoción.
+
+    - Incorporación de componentes de gestión de energía y conversión de datos en
+    nuevas aplicaciones.
 
 
-    Las empresas proporcionadas como pertenecientes al mismo sector son [[AAPL]],
-    [[ACN]], [[ADBE]], [[AMAT]], [[ASML]] y [[NVDA]]. La información disponible no
-    las identifica como competidores directos de ADI; por tanto, se incluyen únicamente
-    como referencias sectoriales o de exposición a tendencias relacionadas.
+    **Productos principales:**
+
+
+    - Convertidores analógico-digitales y digital-analógicos.
+
+    - Circuitos integrados de gestión de energía y referencias.
+
+    - Software y subsistemas asociados a sus soluciones.
+
+
+    **Moat y posición competitiva — evaluación cualitativa, no verificada independientemente:**
+    La investigación describe posibles ventajas derivadas de décadas de experiencia
+    en diseño analógico y de señal mixta, propiedad intelectual, fiabilidad, desempeño
+    de los componentes y relaciones técnicas con clientes. También caracteriza a ADI
+    como líder y atribuye al negocio un moat amplio. Estas evaluaciones son hipótesis
+    de calidad del negocio, no métricas demostradas en los datos aportados.
+
+
+    La diferenciación técnica y los ciclos largos de diseño pueden favorecer relaciones
+    duraderas con clientes, pero la industria exige inversión continua en ingeniería
+    y capacidad productiva. También está expuesta a ciclos de oferta, demanda e inventarios.
+    Empresas como [[AVGO]] y [[AMD]] participan en la industria de semiconductores;
+    no se dispone aquí de un análisis comparativo que permita establecer su solapamiento
+    competitivo específico con ADI.
 
 
     ## 3. Perfil Financiero
 
 
-    Los datos siguientes se presentan tal como aparecen en los análisis recibidos.
-    En la mayoría de los casos faltan periodo, fuente primaria y base de comparación;
-    no deben interpretarse como una serie financiera validada.
+    Las cifras siguientes proceden de los inputs de investigación. Algunas carecen
+    de periodo, definición o referencia de fuente verificable; por ello deben tratarse
+    como provisionales y no como datos confirmados.
 
 
-    | Métrica | Dato recibido | Contexto y limitaciones |
+    | Métrica | Valor reportado | Estado y limitaciones |
 
     |---|---:|---|
 
-    | Crecimiento de ingresos | 33,65% | AOIF; no se especifica periodo ni base de
-    comparación. DDD lo describe como crecimiento TTM, sin aportar fuente o fecha
-    verificable. |
+    | Crecimiento de ingresos | 23% interanual | Reportado en DDD para 2025–2026;
+    no se aportan estados financieros ni enlace directo que lo confirme. |
 
-    | Margen operativo | 35,67% | AOIF; periodo y definición no especificados. DDD
-    también informa de un margen del 35,7%, sin referencia temporal verificable. |
+    | Crecimiento de ingresos | 37,74% | Reportado en AOIF; periodo y base de comparación
+    no especificados. No es directamente conciliable con el 23% anterior. |
 
-    | ROIC | 10,96% | AOIF; no se especifican periodo, método de cálculo ni comparables.
+    | CAGR de ingresos a 3 años | No disponible | Se indicó que no podía calcularse
+    por falta de referencias explícitas a los datos de entrada. |
+
+    | Margen bruto | 67% | Reportado en DDD; periodo y fuente primaria no detallados.
     |
 
-    | FCF | 4,94 B USD | DDD; no se aporta periodo ni conciliación. AOIF indica que
-    no dispone de datos de flujo operativo, capex o FCF para calcular la conversión.
+    | Margen operativo | 38,71% | Reportado en AOIF; periodo y comparabilidad no especificados.
     |
 
-    | PER | 45,63 | AOIF; fecha y base de beneficios no especificadas. |
+    | FCF | 5.450 millones de USD | Reportado en DDD; no se aportan serie, periodo
+    ni conciliación con flujo operativo y capex. |
 
-    | EV/EBITDA | 27,73 | AOIF; fecha y definiciones no especificadas. |
+    | Crecimiento del FCF | 27,44% | Reportado para FCF; fuente indicada: Stock Analysis,
+    corte 2026-10-31. |
 
-    | FCF yield | 0 | AOIF advierte que este valor no constituye una medida útil con
-    la información disponible. |
+    | Conversión de FCF | >100% | Hipótesis del escenario base de DDD; AOIF indica
+    que no hay series para verificarla. |
 
-    | Deuda neta y apalancamiento | No disponibles | DDD señala esta cuestión como
-    abierta; AOIF indica que falta deuda neta para estimar el valor intrínseco. |
+    | ROIC | 13,05% | Reportado en AOIF; periodo y metodología no especificados. |
+
+    | PER | 32,63x | Reportado en AOIF; falta fecha de referencia y definición del
+    beneficio utilizado. |
+
+    | EV/EBITDA | 21,26x | Reportado en AOIF; falta fecha de referencia y detalle
+    de los componentes del cálculo. |
+
+    | FCF yield | 0% | Reportado en AOIF; no se aportan inputs para validarlo. |
+
+    | Ratio de liquidez | 1,84x | Reportado en DDD; periodo y composición no especificados.
+    |
+
+    | Cobertura de intereses | 0x | Bandera de riesgo en DDD al 2026-10-31; requiere
+    verificación, pues no se incluyen sus componentes ni cálculo. |
+
+    | Dilución interanual | No disponible | No puede evaluarse el cambio en el número
+    de acciones. |
 
 
-    La evaluación DDD califica la salud financiera como “fuerte”, apoyándose en el
-    FCF y el margen operativo reportados. Sin embargo, la falta de periodo, conciliación
-    del FCF y datos de deuda impide confirmar esa conclusión de forma independiente.
-    [DDD; AOIF, pasos 2 y 6]
+    **Tendencia y estructura de capital:** La investigación califica la tendencia
+    financiera como estable, pero también señala que los datos no permiten establecer
+    una serie histórica fiable de ingresos, márgenes, retornos o FCF. No se incluyen
+    deuda, caja, acciones diluidas ni vencimientos. Por tanto, no es posible evaluar
+    rigurosamente el apalancamiento, la dilución o la conversión de beneficios en
+    caja.
+
+
+    **Fuente citada para una métrica:** Stock Analysis, estadísticas de ADI, referencia
+    fechada en el material al 2026-10-31: [stockanalysis.com/stocks/ADI/statistics](https://stockanalysis.com/stocks/ADI/statistics/).
 
 
     ## 4. Management y Gobierno Corporativo
 
 
-    Las evaluaciones disponibles no son uniformes:
+    La evaluación de AOIF califica provisionalmente la calidad de la dirección como
+    buena, la asignación de capital como creadora de valor y el alineamiento de insiders
+    como moderado. Sin embargo, el propio análisis advierte que no incluye métricas
+    verificables de compensación, propiedad accionaria, compras o ventas de insiders
+    ni un historial detallado de asignación de capital.
 
 
-    - **DDD** califica como excepcional la gestión y atribuye al equipo directivo
-    una asignación eficaz de capital. Menciona la adquisición de Maxim Integrated
-    como ejemplo de ampliación del portafolio.
-
-    - **AOIF** califica la calidad de management como regular, la asignación de capital
-    como neutral y el alineamiento de insiders como moderado.
-
-
-    Estas valoraciones son juicios de los análisis recibidos y no vienen acompañadas
-    de métricas, series de decisiones de capital o referencias verificables que permitan
-    resolver la discrepancia. No se proporcionan datos sobre remuneración, participación
-    accionaria de insiders, composición del consejo, independencia de sus miembros
-    ni cambios en la dirección. [DDD, dominio de management; AOIF, paso 4]
+    No se proporcionan nombres o trayectoria de los directivos, composición del consejo,
+    independencia de sus miembros, comités, política de remuneración ni datos de propiedad
+    de insiders. En consecuencia, las calificaciones cualitativas no bastan para una
+    conclusión firme sobre la calidad del gobierno corporativo.
 
 
     ## 5. Tesis de Inversión
 
 
-    ### Caso alcista
+    **Caso alcista — hipótesis sujeta a verificación:**
 
 
-    - **Especialización y posibles costes de sustitución:** los productos de ADI conectan
-    señales analógicas con sistemas digitales y pueden quedar integrados en sistemas
-    de clientes. El análisis AOIF considera que el conocimiento especializado, la
-    amplitud del catálogo y la fiabilidad sostienen una posición competitiva favorable.
-    La magnitud de los costes de sustitución no está cuantificada. [AOIF, pasos 1
-    y 3]
+    - ADI opera en aplicaciones donde el rendimiento, la fiabilidad y la integración
+    de componentes analógicos y de señal mixta pueden favorecer relaciones técnicas
+    duraderas con clientes.
 
-    - **Exposición a varias aplicaciones:** los análisis identifican demanda potencial
-    en mercados industriales y automotrices, así como tendencias de digitalización,
-    IA, 5G, energía y centros de datos. No se aportan cifras de ventas por aplicación
-    que demuestren cuánto contribuyen estas áreas al crecimiento. [DDD, dominios de
-    crecimiento y catalizadores; AOIF, paso 3]
+    - La investigación reporta un margen bruto del 67%, FCF de 5.450 millones de USD
+    y crecimiento del FCF del 27,44%. Si las cifras y sus periodos se confirman, respaldarían
+    una capacidad relevante de generación de caja. La métrica de crecimiento del FCF
+    se atribuye a Stock Analysis con fecha de referencia 2026-10-31.
 
-    - **Rentabilidad reportada:** se indican un margen operativo de aproximadamente
-    35,7% y un FCF de 4,94 B USD, pero faltan periodo, fuente primaria y conciliación
-    del flujo de caja. Son indicadores prometedores si se verifican, no una base suficiente
-    por sí sola para extrapolar resultados. [DDD; AOIF, paso 2]
+    - La cartera de productos de gestión de energía podría beneficiarse de una mayor
+    demanda de centros de datos, mientras que la automoción eléctrica y los sistemas
+    avanzados de asistencia al conductor podrían elevar el contenido de semiconductores
+    por vehículo. Estos son catalizadores propuestos por la investigación, no resultados
+    confirmados.
 
-    - **Posible crecimiento de nuevos productos:** DDD plantea que una familia denominada
-    “ADI‑AIX” de convertidores de datos de alta velocidad podría favorecer la captura
-    de cuota en centros de datos y automoción. El material no incluye evidencia independiente
-    del producto, su calendario, adopción o contribución financiera; debe tratarse
-    como hipótesis. [DDD, dominio de catalizadores y escenarios]
+    - DDD plantea que nuevos convertidores de alta precisión y la expansión en automoción
+    y 5G podrían apoyar el crecimiento. No se facilitan nombres de productos, fechas
+    de lanzamiento ni estimaciones cuantitativas.
+
+    - La diferencia entre el precio de 333,11 USD y el consenso medio reportado de
+    441,34 USD se presenta como posible infravaloración. Sin fecha de referencia verificable
+    para el precio, metodología de consenso ni análisis independiente de valor intrínseco,
+    la brecha no demuestra por sí sola que ADI esté infravalorada.
 
 
-    **Lectura de oportunidad:** DDD clasifica ADI como *quality at fair price* y expresa
-    una opinión de valoración “infravalorado”. AOIF, en cambio, considera insuficiente
-    el margen de seguridad y deja el valor intrínseco como indeterminado por falta
-    de datos. La clasificación y la opinión de DDD no quedan verificadas por la evidencia
-    financiera disponible. [DDD, clasificación y opinión de valoración; AOIF, paso
-    6]
+    El escenario base de DDD supone un crecimiento anual de ingresos cercano al 7%
+    y conversión de FCF superior al 100%, con objetivo de 441,34 USD al 2027-11-27.
+    Son supuestos del escenario, no previsiones verificadas. AOIF considera que no
+    es posible estimar el valor intrínseco con rigor a partir de los datos disponibles.
 
 
     ## 6. Riesgos y Contra-Tesis
 
 
-    ### Riesgos principales
+    **Caso bajista:** El negocio puede afrontar una desaceleración de demanda, correcciones
+    de inventario, presión sobre márgenes o pérdida de diseños frente a competidores.
+    En ese caso, una valoración basada en continuidad del crecimiento y elevada conversión
+    de caja podría resultar demasiado optimista. AOIF califica como de impacto alto
+    y probabilidad media tanto el riesgo macroeconómico y cíclico como la competencia
+    y la presión de precios; son valoraciones cualitativas.
 
 
-    | Riesgo | Evaluación recibida | Observaciones |
-
-    |---|---|---|
-
-    | Desaceleración macroeconómica o acumulación de inventarios | Impacto alto; probabilidad
-    media | Podría reducir la demanda en mercados industriales, automotrices y de
-    comunicaciones. [AOIF, paso 5; DDD, dominio de riesgos] |
-
-    | Presión competitiva y de precios | Impacto medio; probabilidad media | Puede
-    afectar productos analógicos, de potencia y procesamiento de señales. [AOIF, paso
-    5] |
-
-    | Interrupción de suministros | Impacto alto; probabilidad media | DDD menciona
-    materiales críticos como silicio y gases especiales; no aporta exposición por
-    proveedor o región. [DDD, dominio de riesgos] |
-
-    | Dependencia del crecimiento reciente | Hipótesis contraria de DDD | El crecimiento
-    reportado de 33,6% podría no mantenerse; el material no permite confirmar su composición
-    ni sostenibilidad. [DDD, error de valoración] |
-
-    | Erosión de márgenes | Riesgo planteado en escenarios | El escenario bajista
-    supone que el margen operativo cae al 30%; no es una previsión confirmada. [DDD,
-    escenarios] |
+    **Riesgos principales:**
 
 
-    ### Falsación y señales de seguimiento
+    - **Ciclo e inventarios:** fluctuaciones en pedidos y producción de clientes pueden
+    afectar ingresos y utilización de capacidad.
+
+    - **Competencia y diseño de producto:** presión de precios, sustitución o pérdida
+    de diseños frente a otros proveedores.
+
+    - **Rentabilidad financiera y liquidez:** DDD señala cobertura de intereses de
+    0x, inferior a su umbral de 2x. El dato requiere comprobación antes de utilizarlo
+    como evidencia de tensión financiera.
+
+    - **Dilución:** no hay datos de dilución interanual para evaluar el posible impacto
+    sobre los accionistas.
+
+    - **Calidad de los datos financieros:** las cifras de crecimiento de ingresos
+    difieren entre inputs (23% y 37,74%) y no se define su periodo de comparación.
+    La información sobre FCF tampoco incluye una serie comprobable.
 
 
-    El escenario alcista de DDD quedaría cuestionado, según sus propios criterios,
-    por retrasos o fallos de producción de ADI‑AIX, o por un crecimiento de ingresos
-    inferior al 30% en Q1 2027. El escenario bajista propone como señales que lo refutarían
-    un crecimiento superior al 20% y un margen operativo superior al 33% en Q1 2027.
-    Estas condiciones son parámetros del escenario, no resultados conocidos. [DDD,
-    análisis de escenarios; fecha de análisis: 2026-11-19]
+    **Falsadores incluidos en los escenarios:**
+
+
+    - DDD indica que un crecimiento trimestral de ingresos superior al 5% invalidaría
+    su escenario bajista. No especifica trimestre ni base interanual o secuencial.
+
+    - DDD indica que márgenes brutos inferiores al 65% invalidarían su escenario alcista.
+
+    - En el escenario base, una caída del CAGR de ingresos por debajo del 4% anual
+    aparece como falsador.
+
+    - El escenario bajista presupone CAGR de ingresos del 3% y conversión de FCF por
+    debajo del 90%; son supuestos, no datos observados.
 
 
     ## 7. Catalizadores y Timeline
 
 
-    | Catalizador planteado | Horizonte o fecha | Impacto y probabilidad indicados
-    | Nivel de evidencia |
+    No se proporcionan fechas confirmadas para los catalizadores. El horizonte de
+    escenarios indicado en DDD es el 2027-11-27; no debe interpretarse como fecha
+    prevista de lanzamiento de productos o de materialización de los catalizadores.
+
+
+    | Catalizador | Fecha esperada en los inputs | Impacto potencial | Estado |
 
     |---|---|---|---|
 
-    | Lanzamiento de la familia ADI‑AIX de convertidores de datos de 10‑Gbit/s para
-    centros de datos | Medio plazo; sin fecha concreta | Impacto alto; probabilidad
-    45% | Hipótesis de DDD. No se aportan anuncio corporativo, calendario ni evidencia
-    de disponibilidad comercial. |
+    | Demanda de semiconductores para automoción eléctrica y sistemas avanzados de
+    asistencia al conductor | Sin fecha especificada | Podría impulsar el contenido
+    por vehículo y los ingresos de automoción. | Tema de demanda propuesto; sin cuantificación.
+    |
 
-    | Posible adquisición de una empresa de sensores de potencia para reforzar la
-    oferta automotriz | Corto plazo; sin fecha concreta | Impacto medio; probabilidad
-    30% | Hipótesis de DDD; no se identifica una empresa objetivo ni una operación
-    anunciada. |
+    | Expansión de productos de gestión de energía para centros de datos | Sin fecha
+    especificada | Podría ampliar la oportunidad en aplicaciones de energía para infraestructura
+    de datos. | Catalizador propuesto; sin productos ni calendario detallados. |
 
-    | Escenario alcista de captura de cuota en centros de datos y automoción | Horizonte
-    del escenario: 2028-11-19 | Precio objetivo del escenario: 650 USD | Escenario
-    de DDD, no hecho ni previsión validada. |
+    | Nuevos convertidores de alta precisión | Sin fecha especificada | Podrían respaldar
+    la diferenciación y las ventas de conversión de datos. | DDD lo identifica como
+    catalizador, sin detalles de producto o lanzamiento. |
+
+    | Expansión en mercados de automoción y 5G | Sin fecha especificada | Podría ampliar
+    los mercados atendidos. | Hipótesis de crecimiento sin estimación cuantitativa.
+    |
 
 
-    El análisis de escenarios está fechado **2026-11-19** y utiliza como horizonte
-    **2028-11-19**. No se proporcionan fechas calendarizadas para los catalizadores
-    de producto o adquisición. [DDD, `scenario_analysis` y `dominio_catalizadores`]
+    La demanda de semiconductores para centros de datos y automoción también es relevante
+    para el ecosistema de compañías como [[AVGO]] y [[AMD]], aunque la exposición
+    concreta y el impacto relativo para ADI no están cuantificados en los datos disponibles.
 
 
     ## 8. Marco de Valoración
 
 
-    La valoración debería contrastar los múltiplos con una estimación de flujo de
-    caja normalizado, incorporando crecimiento, márgenes, inversión necesaria, deuda
-    neta y riesgos cíclicos. Con la información disponible no es posible elaborar
-    una valoración intrínseca sólida: faltan una serie verificable de FCF, deuda neta,
-    acciones diluidas, previsiones sustentadas y una fecha común para precio y métricas.
+    La valoración rigurosa requiere completar datos que no aparecen en los inputs:
+    precio de referencia fechado, acciones diluidas, deuda y caja, FCF normalizado,
+    ciclo de beneficios y supuestos de descuento. AOIF concluye que el valor intrínseco
+    no puede estimarse con rigor con la información disponible y califica el margen
+    de seguridad como insuficiente.
 
 
-    | Referencia disponible | Valor | Interpretación y cautela |
+    **Enfoques apropiados para una investigación posterior:**
+
+
+    - **Flujo de caja descontado:** utilizar FCF normalizado a través del ciclo y
+    escenarios explícitos de crecimiento, márgenes, inversión, capital circulante
+    y tasa de descuento.
+
+    - **Múltiplos comparables:** contrastar PER y EV/EBITDA con empresas comparables,
+    normalizando periodos y condiciones cíclicas. Los múltiplos de 32,63x y 21,26x
+    reportados por AOIF carecen de fecha y detalle suficientes para concluir si son
+    atractivos.
+
+    - **Rendimiento del FCF:** validar primero FCF, capitalización bursátil y acciones
+    diluidas. El FCF yield de 0% reportado por AOIF no puede interpretarse sin conocer
+    su cálculo.
+
+
+    **Escenarios disponibles:** DDD presenta objetivos a un año, con fecha de análisis
+    2026-11-27 y horizonte 2027-11-27. No se aportan fuentes directas para los objetivos.
+
+
+    | Escenario | Objetivo por acción | Supuestos descritos |
 
     |---|---:|---|
 
-    | PER | 45,63 | Dato AOIF sin fecha ni periodo de beneficios especificados. |
+    | Bajista | 323 USD | CAGR de ingresos del 3% anual y conversión de FCF inferior
+    al 90%; refleja posible desaceleración y presión de márgenes. |
 
-    | EV/EBITDA | 27,73 | Dato AOIF sin fecha ni definición del EBITDA especificadas.
-    |
-
-    | Precio actual citado por DDD | 380,84 USD | No se proporciona fecha de referencia.
-    |
-
-    | Objetivo medio de analistas citado por DDD | 474,47 USD | DDD afirma que implica
-    un descuento aproximado del 20% frente al precio citado; no aporta fecha, muestra
-    ni fuente de consenso. |
-
-    | FCF yield | 0 | AOIF advierte que el dato no es interpretable con la información
-    disponible. |
+    | Base | 441,34 USD | CAGR de ingresos cercano al 7% y conversión de FCF superior
+    al 100%; supone continuidad del desempeño. |
 
 
-    Los escenarios de DDD al 2028-11-19 plantean **350 USD** en el caso bajista y
-    **650 USD** en el alcista. El caso bajista supone crecimiento de ingresos del
-    15% y margen operativo del 30%; el alcista supone crecimiento anual superior al
-    40% durante dos años y margen superior al 38%. Son supuestos hipotéticos: el material
-    no proporciona probabilidades para ambos escenarios, modelo de valoración ni fuentes
-    para los precios objetivo. [DDD, escenarios; AOIF, paso 6]
-
-
-    **Conclusión de valoración:** no puede confirmarse que ADI esté infravalorada
-    a partir de los datos recibidos. DDD plantea esa hipótesis basándose, entre otros
-    elementos, en un objetivo de consenso citado; AOIF concluye que el margen de seguridad
-    es insuficiente y que el valor intrínseco es indeterminado. La discrepancia debe
-    resolverse con datos fechados y verificables.
+    DDD también reporta un precio de 333,11 USD y un consenso medio de 441,34 USD,
+    pero no documenta suficientemente la fecha del precio, la metodología del consenso
+    ni las fuentes de los objetivos. No se incluye una sensibilidad numérica por cambios
+    de crecimiento, margen o tasa de descuento; elaborarla sin los inputs faltantes
+    produciría precisión aparente.
 
 
     ## 9. Preguntas Abiertas y Agenda de Investigación
 
 
-    1. **Deuda y capital:** ¿Cuál es la deuda neta, el calendario de vencimientos
-    y el apalancamiento en la fecha de referencia de la valoración?
+    1. ¿Cuál es el crecimiento de ingresos comparable y correctamente fechado? Conciliar
+    el 23% interanual reportado por DDD con el 37,74% de AOIF.
 
-    2. **Calidad del flujo de caja:** ¿A qué periodo corresponde el FCF de 4,94 B
-    USD y cómo se reconcilia con flujo operativo y capex?
+    2. ¿Cuál es la evolución histórica de ingresos por mercado final, región y producto?
+    Verificar especialmente el peso de industrial, automoción, comunicaciones y gestión
+    de energía.
 
-    3. **Comparabilidad financiera:** ¿Qué periodos y bases de cálculo corresponden
-    al crecimiento del 33,65%, al margen operativo del 35,67%, al ROIC del 10,96%
-    y a los múltiplos comunicados?
+    3. ¿Qué periodo y definición corresponden al margen bruto del 67%, margen operativo
+    del 38,71% y ROIC del 13,05%?
 
-    4. **Composición del crecimiento:** ¿Cuánto crecimiento procede de cada mercado
-    final y cuánto es orgánico, adquisitivo o cíclico?
+    4. ¿Cuál fue el FCF real por periodo, cómo se calcula y qué parte del crecimiento
+    reportado del 27,44% se debe a factores cíclicos o de capital circulante?
 
-    5. **Cadena de suministro:** ¿Qué materiales, proveedores, instalaciones y regiones
-    concentran el riesgo de suministro?
+    5. ¿Es válida la cobertura de intereses de 0x reportada por DDD? Obtener deuda,
+    gasto financiero, caja y metodología del ratio.
 
-    6. **ADI‑AIX:** ¿Existe evidencia verificable del lanzamiento, sus especificaciones,
-    disponibilidad, clientes y potencial de ingresos?
+    6. ¿Cuál es el número de acciones diluidas y su evolución? ¿Existe dilución material
+    o compensación significativa basada en acciones?
 
-    7. **Adquisición potencial:** ¿Hay una operación anunciada o el catalizador es
-    únicamente especulativo?
+    7. ¿Qué proporción de fabricación y pruebas se realiza internamente y cuál mediante
+    capacidad externa?
 
-    8. **Management y gobierno:** ¿Qué datos de compensación, propiedad accionaria
-    de insiders, composición del consejo y decisiones de capital permitirían reconciliar
-    las evaluaciones contradictorias?
+    8. ¿Qué evidencia cuantitativa respalda la evaluación del moat, el liderazgo y
+    las relaciones duraderas con clientes?
 
-    9. **Valoración:** ¿Cuál es la fecha de referencia del precio de 380,84 USD, del
-    objetivo medio de 474,47 USD y de los múltiplos? ¿Qué previsiones y fuentes sustentan
-    esos valores?
+    9. ¿Qué productos concretos respaldan los catalizadores de automoción eléctrica,
+    asistencia al conductor, centros de datos y 5G, y cuál es su calendario de lanzamiento?
 
-    10. **Seguimiento operativo:** Verificar crecimiento orgánico, pedidos e inventarios
-    por mercado final, además de señales de recuperación o desaceleración cíclica.
-    [AOIF, paso 8]
+    10. ¿Qué datos verificables permiten evaluar a la dirección, la remuneración,
+    la propiedad de insiders, la asignación de capital y la composición del consejo?
+
+    11. ¿A qué fecha corresponden el precio de 333,11 USD y el consenso de 441,34
+    USD, y qué analistas o metodología sustentan este último?
+
+    12. ¿Qué supuestos de crecimiento, márgenes, inversión y descuento justificarían
+    los escenarios de valoración, y cómo cambia el resultado ante variaciones de esos
+    supuestos?
 
 
-    **Integridad de la tesis:** DDD no reporta flags y marca la tesis como activa;
-    AOIF deja la recomendación pendiente de decisión del comité. Dado que faltan fuentes
-    primarias y fechas comparables para varias métricas clave, la tesis debe considerarse
-    **provisional y pendiente de validación**.
+    **Cadena de evidencia disponible:** Los inputs citan Stock Analysis para estadísticas
+    de ADI con fecha de referencia 2026-10-31: [stockanalysis.com/stocks/ADI/statistics](https://stockanalysis.com/stocks/ADI/statistics/).
+    AOIF y DDD aportan evaluaciones y cifras adicionales, pero no incluyen referencias
+    primarias suficientes para verificarlas independientemente.
 
 
     ---
@@ -609,9 +718,20 @@ research_input_snapshot:
 
 
     - **Same Sector**: [[AAPL|Apple Inc.]], [[ACN|Accenture plc]], [[ADBE|Adobe Inc.]],
-    [[AMAT|Applied Materials, Inc.]], [[ASML|ASML Holding N.V.]], [[NVDA|NVIDIA Corporation]]
+    [[ADP|Automatic Data Processing, Inc.]], [[ALAB|Astera Labs, Inc.]], [[AMAT|Applied
+    Materials, Inc.]], [[AMD|Advanced Micro Devices, Inc.]], [[ARM|Arm Holdings plc]],
+    [[ASML|ASML Holding N.V.]], [[AVGO|Broadcom Inc.]], [[BB|BlackBerry Limited]],
+    [[CLS|Celestica Inc.]], [[CRM|Salesforce, Inc.]], [[CRWD|CrowdStrike Holdings,
+    Inc.]], [[CSCO|Cisco Systems, Inc.]], [[DOCU|DocuSign, Inc.]], [[GRMN|Garmin Ltd.]],
+    [[HPQ|HP Inc.]], [[MSFT|Microsoft Corporation]], [[MSI|Motorola Solutions, Inc.]],
+    [[NVDA|NVIDIA Corporation]], [[PANW|Palo Alto Networks, Inc.]], [[SNOW|Snowflake
+    Inc.]], [[TSM|Taiwan Semiconductor Manufacturing Company Limited]], [[TWLO|Twilio
+    Inc.]], [[TXN|Texas Instruments Incorporated]], [[VRSN|VeriSign, Inc.]]
 
-    - **Same Industry**: [[NVDA|NVIDIA Corporation]]'
+    - **Same Industry**: [[ALAB|Astera Labs, Inc.]], [[AMD|Advanced Micro Devices,
+    Inc.]], [[ARM|Arm Holdings plc]], [[AVGO|Broadcom Inc.]], [[NVDA|NVIDIA Corporation]],
+    [[TSM|Taiwan Semiconductor Manufacturing Company Limited]], [[TXN|Texas Instruments
+    Incorporated]]'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": "USD", "field_sources":
     {"analyst_consensus": ["stockanalysis.com"], "asset_type": ["yfinance"], "avg_dollar_volume_usd":
@@ -657,37 +777,38 @@ research_input_snapshot:
     "total_debt_history": ["stockanalysis.com"], "url": ["stockanalysis.com"], "volume_avg":
     ["stockanalysis.com"], "volume_history": ["yfinance"]}, "observations": {"fcf":
     {"currency": null, "non_comparable_reason": null, "non_comparable_values": {},
-    "observed_at": "2026-11-01T10:16:46.422616+00:00", "period_end_date": "2026-08-01",
+    "observed_at": "2026-12-01T20:44:28.394979+00:00", "period_end_date": "2026-10-31",
     "period_status": "SINGLE_SOURCE", "period_type": "TTM", "provider_period_end_timestamp":
     null, "selected_source": "stockanalysis.com", "source_metadata": {"stockanalysis.com":
-    {"currency": null, "period_end_date": "2026-08-01", "period_type": "TTM", "source_url":
+    {"currency": null, "period_end_date": "2026-10-31", "period_type": "TTM", "source_url":
     "https://stockanalysis.com/stocks/ADI/statistics/", "unit": "provider_financial_currency"}},
-    "unit": "provider_financial_currency", "values": {"stockanalysis.com": 4940000000.0}},
+    "unit": "provider_financial_currency", "values": {"stockanalysis.com": 5450000000.0}},
     "operating_margin_pct": {"currency": null, "non_comparable_reason": "missing_period_unit_or_cutoff",
-    "non_comparable_values": {"yfinance": 39.503}, "observed_at": "2026-11-01T10:16:46.422616+00:00",
-    "period_end_date": "2026-08-01", "period_status": "SINGLE_SOURCE", "period_type":
+    "non_comparable_values": {"yfinance": 38.714}, "observed_at": "2026-12-01T20:44:28.394979+00:00",
+    "period_end_date": "2026-10-31", "period_status": "SINGLE_SOURCE", "period_type":
     "TTM", "provider_period_end_timestamp": null, "selected_source": "stockanalysis.com",
     "source_metadata": {"stockanalysis.com": {"currency": null, "period_end_date":
-    "2026-08-01", "period_type": "TTM", "source_url": "https://stockanalysis.com/stocks/ADI/statistics/",
+    "2026-10-31", "period_type": "TTM", "source_url": "https://stockanalysis.com/stocks/ADI/statistics/",
     "unit": "percentage_points"}, "yfinance": {"currency": null, "period_end_date":
-    "2026-08-01", "period_type": "PROVIDER_REPORTED_UNSPECIFIED", "unit": "percentage_points"}},
-    "unit": "percentage_points", "values": {"stockanalysis.com": 35.67}}, "revenue_growth_pct":
+    "2026-10-31", "period_type": "PROVIDER_REPORTED_UNSPECIFIED", "unit": "percentage_points"}},
+    "unit": "percentage_points", "values": {"stockanalysis.com": 38.71}}, "revenue_growth_pct":
     {"currency": null, "non_comparable_reason": "missing_period_unit_or_cutoff", "non_comparable_values":
-    {"yfinance": 39.6}, "observed_at": "2026-11-01T10:16:46.422616+00:00", "period_end_date":
-    "2026-08-01", "period_status": "SINGLE_SOURCE", "period_type": "TTM", "provider_period_end_timestamp":
-    null, "selected_source": "stockanalysis.com", "source_metadata": {"stockanalysis.com":
-    {"currency": null, "period_end_date": "2026-08-01", "period_type": "TTM", "source_url":
-    "https://stockanalysis.com/stocks/adi/financials/", "unit": "percentage_points"},
-    "yfinance": {"currency": null, "period_end_date": "2026-08-01", "period_type":
-    "PROVIDER_REPORTED_UNSPECIFIED", "unit": "percentage_points"}}, "unit": "percentage_points",
-    "values": {"stockanalysis.com": 33.65}}}, "observed_at": "2026-11-20T18:54:58.885475+00:00",
-    "period_end": "2026-08-01", "sources_used": ["stockanalysis.com", "yfinance"]}'
+    {"yfinance": 42.199999999999996}, "observed_at": "2026-12-01T20:44:28.394979+00:00",
+    "period_end_date": "2026-10-31", "period_status": "SINGLE_SOURCE", "period_type":
+    "TTM", "provider_period_end_timestamp": null, "selected_source": "stockanalysis.com",
+    "source_metadata": {"stockanalysis.com": {"currency": null, "period_end_date":
+    "2026-10-31", "period_type": "TTM", "source_url": "https://stockanalysis.com/stocks/adi/financials/",
+    "unit": "percentage_points"}, "yfinance": {"currency": null, "period_end_date":
+    "2026-10-31", "period_type": "PROVIDER_REPORTED_UNSPECIFIED", "unit": "percentage_points"}},
+    "unit": "percentage_points", "values": {"stockanalysis.com": 37.74}}}, "observed_at":
+    "2026-12-02T08:22:17.261634+00:00", "period_end": "2026-10-31", "sources_used":
+    ["stockanalysis.com", "yfinance"]}'
   geography: ''
   insider_ownership: 0
   interest_coverage_ratio: N/D (sin dato verificado)
   moat_description: ''
   name: Analog Devices, Inc.
-  operating_margin: 35.67
+  operating_margin: 38.71
   prior_catalysts: *id001
   products: ''
   quote_currency: USD
@@ -698,18 +819,18 @@ research_input_snapshot:
     analog signals into digital data, as well as translates digital data into analog
     signals; power management and reference products for power conversion, driver
     monitoring, sequencing, and energy man
-  revenue: 13880000000.0
-  revenue_growth: 33.65
-  roic: 10.96
+  revenue: 15180000000.0
+  revenue_growth: 37.74
+  roic: 13.05
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    675.0, "low": 365.0, "mean": 474.47, "median": 474.47, "observed_at": "2026-11-21T06:21:49.963796-03:00",
-    "sources": [{"as_of_date": "2026-11-21", "name": "stockanalysis", "observed_at":
-    "2026-11-21T06:21:49.963796-03:00", "observed_date": "2026-11-21", "target_price":
-    474.47, "url": "https://stockanalysis.com/stocks/adi/forecast/"}, {"as_of_date":
-    "2026-11-21", "name": "yfinance", "observed_at": "2026-11-21T06:21:49.963796-03:00",
-    "observed_date": "2026-11-21", "target_price": 474.46875, "url": "https://finance.yahoo.com/quote/ADI/"}]},
-    "current_quote": {"as_of_date": "2026-11-20", "currency": "USD", "price": 356.6700134277344,
-    "sources": [{"as_of_date": "2026-11-20", "name": "yfinance", "url": "https://finance.yahoo.com/quote/ADI/"}]}}'
+    575.0, "low": 323.0, "mean": 441.34, "median": 441.34, "observed_at": "2026-12-02T05:59:06.607905-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T05:59:06.607905-03:00", "observed_date": "2026-12-02", "target_price":
+    441.34, "url": "https://stockanalysis.com/stocks/adi/forecast/"}, {"as_of_date":
+    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T05:59:06.607905-03:00",
+    "observed_date": "2026-12-02", "target_price": 441.34375, "url": "https://finance.yahoo.com/quote/ADI/"}]},
+    "current_quote": {"as_of_date": "2026-12-01", "currency": "USD", "price": 369.19000244140625,
+    "sources": [{"as_of_date": "2026-12-01", "name": "yfinance", "url": "https://finance.yahoo.com/quote/ADI/"}]}}'
   sector: Technology
   ticker: ADI
 research_trigger:
@@ -717,82 +838,78 @@ research_trigger:
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: 4cd5201c722a98f1dfa673fa6f97125c721b8bbd10ab1663b0f5e69ae2f59e48
+    sha256: d8380a1f3c95480821c349f03a6ae55a9490a4c10c553530034656f25963fb4b
   strategy_id: COMPOUNDER
   strategy_version: positive_fundamentals_v1
   trigger_type: monthly
-  triggered_at: '2026-11-21T06:22:30.117489-03:00'
-resumen_ejecutivo: 'ADI presenta una propuesta de negocio coherente con un proveedor
-  especializado de circuitos integrados que traduce señales del mundo real a sistemas
-  digitales. El contexto previo identifica exposición industrial y automotriz; la
-  evidencia cuantitativa entregada, sin embargo, es escasa y de fuente secundaria.
-  Se observa FCF TTM de 4.940 millones de USD al 2026-08-01, además de margen operativo
-  TTM de 35,67% y crecimiento de ingresos TTM de 33,65%, ambos reportados por una
-  sola fuente y con discrepancias no comparables frente a valores de otro proveedor.
-  No es posible concluir que esas tasas sean sostenibles o representativas de crecimiento
-  orgánico. La cotización y el consenso sugieren una posible brecha de expectativas,
-  no una oportunidad demostrada. Clasificación: Quality at Fair Price; conclusión
-  sobre error de valoración: incierto.'
+  triggered_at: '2026-12-02T05:59:36.940067-03:00'
+resumen_ejecutivo: ADI presenta un perfil cualitativo compatible con un negocio de
+  semiconductores especializados y una tesis de compounder, según el contexto previo
+  aportado. La evidencia financiera estructurada disponible muestra FCF TTM reportado
+  de USD 5.450 millones y márgenes y crecimiento reportados por una sola fuente; no
+  permite establecer por sí sola la calidad normalizada del ciclo. A USD 369,19, la
+  acción está por debajo del consenso medio de objetivos, pero dentro de un rango
+  amplio y no independiente. La conclusión sobre oportunidad de valoración es INCIERTA.
+  Se requiere validar resultados por mercado, valoración, balance, asignación de capital
+  y cadena de suministro antes de adoptar una conclusión de inversión más firme.
 risk_flags: []
 scenario_analysis:
-  as_of_date: '2026-11-21'
+  as_of_date: '2026-12-02'
   currency: USD
-  horizon_date: '2027-11-21'
+  horizon_date: '2027-12-02'
   scenarios:
   - falsifiers:
-    - Reportes primarios posteriores muestran crecimiento sostenido y mejora operativa
-      por encima de las expectativas comunicadas por la empresa.
-    - Evidencia de adopción y contribución material de nuevos productos o aplicaciones
-      que reduzca la incertidumbre sobre crecimiento.
-    - Revisión amplia y verificable al alza de previsiones operativas respaldada por
-      demanda y resultados, no solo por objetivos de analistas.
+    - Resultados primarios posteriores que confirmen crecimiento y márgenes sostenibles,
+      con mejora distribuida entre mercados y no explicada únicamente por efecto base.
+    - Evidencia verificable de adopción material de nuevos productos que sostenga
+      crecimiento y rentabilidad por encima de lo implícito en el caso Bear.
     id: BEAR
     key_assumptions:
-    - La demanda o la recuperación operativa no alcanza expectativas optimistas.
-    - La incertidumbre sobre crecimiento sostenible y ciclo mantiene limitada la reevaluación
-      del mercado.
-    - El objetivo de 365 USD del rango observado se utiliza únicamente como referencia
-      disponible para este ejercicio.
-    rationale: Se usa el extremo bajo del rango de objetivos observado como ancla
-      de escenario, no como valoración independiente ni como pronóstico garantizado.
-      La referencia está apenas por encima de la cotización observada de 356,67 USD.
-      La información recibida no permite construir una valoración fundamental autónoma
-      ni justificar un objetivo por debajo de esa ancla.
+    - La demanda o los márgenes no mantienen la mejora reportada y las expectativas
+      de crecimiento se moderan.
+    - El mercado asigna una valoración más cercana al extremo bajo del rango de objetivos
+      observado.
+    - El objetivo es una referencia de escenario derivada del rango observado, no
+      una estimación fundamental propia.
+    rationale: Se utiliza el límite bajo del rango de objetivos de analistas observado
+      como ancla Bear, no como valoración independiente. Es un caso de compresión
+      de expectativas o ejecución insuficiente dentro de las referencias suministradas;
+      no hay evidencia independiente que permita justificar un objetivo inferior al
+      rango.
     sources:
-    - as_of_date: '2026-11-20'
-      name: yfinance
-      url: https://finance.yahoo.com/quote/ADI/
-    - as_of_date: '2026-11-21'
-      name: stockanalysis
+    - as_of_date: '2026-12-02'
+      name: Stock Analysis, consenso de objetivos de ADI
       url: https://stockanalysis.com/stocks/adi/forecast/
-    target_price: 365
+    - as_of_date: '2026-12-01'
+      name: yfinance, cotización de ADI
+      url: https://finance.yahoo.com/quote/ADI/
+    target_price: 323
   - falsifiers:
-    - La empresa reporta deterioro sostenido de ingresos, márgenes o generación de
-      caja.
-    - La recuperación se limita a efectos temporales de comparación y no se sostiene
-      en pedidos o demanda final.
-    - La evidencia posterior muestra pérdida de competitividad, presión estructural
-      de precios o una ruptura de suministro con impacto material.
+    - Resultados o guía que muestren desaceleración sostenida, erosión de márgenes
+      o debilidad persistente en mercados finales.
+    - Falta de evidencia de adopción o contribución económica material de los productos
+      y aplicaciones señalados como impulsores.
     id: BULL
     key_assumptions:
-    - La demanda en mercados relevantes mejora de manera amplia y sostenida, y los
-      resultados futuros confirman que el crecimiento es durable.
-    - La compañía mantiene la generación de caja y la calidad económica que sugiere
-      el FCF TTM reportado, sin deterioro material de márgenes.
-    - El extremo alto de 675 USD del consenso funciona como referencia observada y
-      no como pronóstico validado independientemente.
-    rationale: Se usa el extremo alto del rango de objetivos observado como ancla
-      de escenario, no como valoración independiente ni precio garantizado. Alcanzarlo
-      requeriría una mejora de expectativas y resultados que no queda demostrada por
-      la evidencia disponible. No se propone un objetivo superior al límite observado.
+    - La recuperación de demanda se sostiene y se refleja en crecimiento y márgenes
+      futuros.
+    - La contribución de aplicaciones industriales, automotrices o de centros de datos
+      respalda expectativas más optimistas.
+    - El mercado asigna un precio cercano al extremo alto del rango de objetivos observado,
+      sin que la entrada permita validar sus supuestos.
+    rationale: Se utiliza el límite alto del rango de objetivos de analistas observado
+      como ancla Bull. Alcanzarlo requeriría que la recuperación de demanda y la contribución
+      de aplicaciones de crecimiento se traduzcan en resultados y expectativas favorables.
+      El valor es una referencia observada, no una valoración independiente ni una
+      predicción.
     sources:
-    - as_of_date: '2026-11-20'
-      name: yfinance
-      url: https://finance.yahoo.com/quote/ADI/
-    - as_of_date: '2026-11-21'
-      name: stockanalysis
+    - as_of_date: '2026-12-02'
+      name: Stock Analysis, consenso de objetivos de ADI
       url: https://stockanalysis.com/stocks/adi/forecast/
-    target_price: 675
+    - as_of_date: '2026-12-01'
+      name: yfinance, cotización de ADI
+      url: https://finance.yahoo.com/quote/ADI/
+    target_price: 575
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
@@ -800,36 +917,34 @@ scenario_validation:
 score_general: 62
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-11-21T06:21:49.963796-03:00'
+  calculado_at: '2026-12-02T05:59:06.607905-03:00'
   fuentes:
-    stockanalysis: 474.47
-    yfinance: 474.46875
-  mediana: 474.47
+    stockanalysis: 441.34
+    yfinance: 441.34375
+  mediana: 441.34
   n_fuentes: 2
-  promedio: 474.47
+  promedio: 441.34
   source_references:
-  - as_of_date: '2026-11-21'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-11-21T06:21:49.963796-03:00'
-    observed_date: '2026-11-21'
-    target_price: 474.47
+    observed_at: '2026-12-02T05:59:06.607905-03:00'
+    observed_date: '2026-12-02'
+    target_price: 441.34
     url: https://stockanalysis.com/stocks/adi/forecast/
-  - as_of_date: '2026-11-21'
+  - as_of_date: '2026-12-02'
     name: yfinance
-    observed_at: '2026-11-21T06:21:49.963796-03:00'
-    observed_date: '2026-11-21'
-    target_price: 474.46875
+    observed_at: '2026-12-02T05:59:06.607905-03:00'
+    observed_date: '2026-12-02'
+    target_price: 441.34375
     url: https://finance.yahoo.com/quote/ADI/
-  target_high: 675.0
-  target_low: 365.0
-tesis_inversion: La tesis favorable depende de que ADI mantenga la relevancia de sus
-  componentes especializados, traduzca relaciones de diseño duraderas en generación
-  de caja y convierta la demanda de mercados industriales, automotrices y otras aplicaciones
-  en crecimiento sostenible. El FCF TTM reportado es sustancial, pero la evidencia
-  suministrada no permite evaluar deuda, múltiplos, conversión de caja histórica o
-  normalización cíclica. El precio por debajo del consenso de objetivos no prueba
-  infravaloración. Mantener una postura de calidad potencial a precio razonable, con
-  convicción limitada hasta contrastar datos operativos y financieros primarios y
-  actuales.
+  target_high: 575.0
+  target_low: 323.0
+tesis_inversion: La tesis favorable depende de que la especialización de ADI en semiconductores
+  analógicos y de señal mixta sostenga ventajas competitivas y de que la recuperación
+  de demanda se traduzca en crecimiento y márgenes persistentes. La cotización observada
+  está por debajo del consenso medio, pero ese consenso no constituye valor intrínseco
+  y su rango es amplio. Sin valoración independiente, desglose operativo y datos de
+  balance suficientes, la postura apropiada es neutral y condicionada a nueva evidencia;
+  no se presenta el descuento frente al consenso como margen de seguridad demostrado.
 ticker: ADI
 version: '3.0'

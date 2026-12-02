@@ -1,136 +1,130 @@
 ## 1. Visión General de la Compañía
 
-Adobe Inc. es una compañía de software cuyo modelo se apoya principalmente en suscripciones de servicios en la nube. Sus productos abarcan creación de contenido digital, documentos y experiencia digital para clientes empresariales. Entre los productos identificados en la investigación están Photoshop e Illustrator.
+Adobe Inc. (ADBE) desarrolla y comercializa software y servicios digitales. Su negocio comprende herramientas de creación, edición y publicación de contenido —incluidos fotografía, vídeo, diseño y documentos— y soluciones empresariales de marketing digital, analítica, comercio y gestión de experiencias de cliente.
 
-La cadena de valor descrita comprende desarrollo de software propietario, integración de IA, distribución mediante suscripciones en la nube, soporte y servicios profesionales, y un ecosistema de partners y marketplace. Los segmentos de clientes señalados incluyen creadores de contenido y profesionales de marketing. La información disponible no especifica geografía operativa ni desglose de ingresos por segmento.
+La compañía atiende a consumidores, estudiantes, creadores individuales, profesionales creativos y clientes empresariales. Distribuye sus productos a través de adobe.com, tiendas de aplicaciones y canales de distribución empresarial. El modelo combina suscripciones, licencias y soluciones para empresas; la información disponible describe las suscripciones como una parte central del negocio. [AOIF, paso 1; fecha no especificada]
 
-**Base de evidencia:** análisis AOIF, pasos 1–3; evaluación DDD. Los contextos no incluyen fuentes primarias ni enlaces.
+Adobe opera en software creativo y documental, así como en software empresarial de experiencia digital. [[CRM]] es una compañía relacionada en el ámbito del software empresarial, aunque la información disponible no aporta una comparación directa entre ambas.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-Adobe genera ingresos principalmente mediante suscripciones de software en la nube, incluidos Creative Cloud, Document Cloud y Experience Cloud. También se mencionan ventas de licencias perpetuas, sin datos sobre su peso relativo.
+### Drivers de ingresos
 
-La evaluación de investigación caracteriza la posición competitiva como líder y el moat como amplio, sustentado en:
+- Renovaciones y expansión de suscripciones de productos de creación y productividad.
+- Adopción de soluciones empresariales de experiencia digital, marketing, analítica y comercio.
+- Posible contribución de funciones de inteligencia artificial (IA) generativa integradas en productos creativos; la monetización incremental aún no está demostrada en la evidencia suministrada.
 
-- Un conjunto integrado de productos y servicios.
-- Retención de suscriptores y costos de cambio asociados al ecosistema creativo y de datos.
-- Distribución mediante la nube y relaciones recurrentes con clientes.
-- Desarrollo e integración de funciones de IA generativa.
+[AOIF, paso 1; fecha no especificada]
 
-La industria combina oportunidades de crecimiento en software creativo y experiencia digital con presión competitiva, entrada de nuevos participantes y cambios asociados a la IA. Entre los competidores mencionados en la investigación están Canva, Microsoft y Google. Como empresas relacionadas del sector tecnológico, la wiki existente también enlaza a [[AAPL]], [[ACN]], [[AMAT]], [[ASML]] y [[NVDA]]; la información disponible no establece que todas compitan directamente con Adobe.
+### Moat y posición competitiva
 
-La evaluación del moat y de la retención es una conclusión analítica de DDD y AOIF, no un hecho acompañado aquí por métricas de retención o fuentes verificables.
+El análisis AOIF caracteriza la posición de Adobe como líder y su moat como amplio, sustentado en marcas reconocidas, herramientas creativas ampliamente utilizadas y flujos de trabajo integrados. También identifica como soporte de la demanda la creación de contenido, la digitalización del marketing y la personalización de experiencias. Estas evaluaciones son cualitativas y no vienen acompañadas de datos primarios sobre retención, participación de mercado o costes de cambio. [AOIF, paso 3; fecha no especificada]
+
+La IA es una variable competitiva de doble efecto: podría reforzar la diferenciación de Adobe si aumenta la utilidad de sus productos, o debilitarla si las capacidades creativas y documentales se comoditizan o son sustituidas por alternativas. La evidencia disponible no permite determinar cuál de estos resultados está prevaleciendo.
 
 ## 3. Perfil Financiero
 
-Las métricas siguientes proceden de los inputs de investigación. No se proporcionan fechas de publicación de estados financieros ni enlaces a las fuentes; salvo indicación, los valores se describen como TTM en DDD.
+Las cifras siguientes son observaciones reproducidas en los inputs de investigación; no se incluyen estados financieros primarios para verificarlas. Los periodos y definiciones no siempre están detallados.
 
-| Métrica | Valor reportado | Contexto |
-|---|---:|---|
-| Crecimiento de ingresos | 12,03% | TTM, según DDD; AOIF también lo reporta sin periodo explícito |
-| Margen operativo | 36,3% | TTM, según DDD; AOIF reporta 36,32% |
-| Flujo de caja libre | 10.590 M USD | TTM, según DDD |
-| Conversión de FCF | 0,78 | AOIF; definición y periodo no especificados |
-| ROIC | 57,22% | AOIF; periodo no especificado |
-| EV/EBITDA | 8,91 | AOIF; fecha y metodología no especificadas |
-| PER | 12,5 | AOIF; fecha y metodología no especificadas |
-| Rentabilidad del FCF | 2,5% | AOIF; periodo y cálculo no especificados |
+| Métrica | Valor reportado | Fecha / periodo | Observación |
+|---|---:|---|---|
+| Crecimiento de ingresos | 12,03% | TTM al 2026-08-28 | Atribuido a StockAnalysis en el input DDD; no verificado independientemente. |
+| Margen operativo | 36,32% | TTM al 2026-08-28 | Reportado en DDD y AOIF; definición y periodo requieren confirmación. |
+| Flujo de caja libre (FCF) | USD 10.590 millones | TTM al 2026-08-28 | Reportado en DDD; no se aportan cálculos ni estados financieros de respaldo. |
+| ROIC | 58,32% | Sin fecha especificada | Dato aportado en AOIF; metodología y periodo no especificados. |
+| PER | 12,45x | Sin fecha de referencia | Dato de entrada en AOIF, no verificado. |
+| EV/EBITDA | 8,87x | Sin fecha de referencia | Dato de entrada en AOIF, no verificado. |
+| FCF yield | 0 | Sin fecha de referencia | Dato de entrada en AOIF; definición y unidad no especificadas. |
 
-DDD califica la salud financiera como fuerte y AOIF señala una calidad de negocio excepcional. Sin embargo, el material no aporta estados financieros, definiciones de métricas ni series históricas para corroborar estas evaluaciones.
+DDD califica la salud financiera como fuerte, mientras AOIF señala que no cuenta con cifras suficientes de flujo de caja operativo y capex para evaluar la conversión a FCF. Por tanto, la cifra de FCF reportada no permite por sí sola validar la conversión de beneficios en caja ni su tendencia. [DDD, corte reportado 2026-08-28; AOIF, paso 2]
 
-**Estructura de capital:** no hay datos confirmados sobre deuda, caja o deuda neta. DDD identifica expresamente como pregunta abierta el nivel exacto de deuda neta y los ratios de apalancamiento. La ausencia de esos datos no permite concluir que el balance carezca de deuda o que sea sólido.
+No se proporcionan datos verificables sobre deuda, efectivo, vencimientos, recompras u otra información suficiente para describir la estructura de capital. La calidad de la tendencia financiera se clasifica como estable en AOIF, pero esa valoración requiere contraste con series históricas.
 
 ## 4. Management y Gobierno Corporativo
 
-La investigación califica la gestión como buena y la asignación de capital como creadora de valor. Atribuye al equipo directivo capacidad para ejecutar adquisiciones estratégicas y lanzar productos basados en IA, pero no presenta evidencia detallada que permita evaluar esos antecedentes.
+La evaluación disponible es incompleta. AOIF califica la calidad del management como buena, el alineamiento de insiders como moderado y la asignación de capital como neutral; también indica que la información suministrada no incluye datos recientes sobre compensación, tenencia accionaria, recompras o adquisiciones. [AOIF, paso 4; fecha no especificada]
 
-AOIF califica el alineamiento de insiders como fuerte. No se aportan porcentajes de participación, transacciones de insiders, estructura de incentivos, composición del consejo, independencia de sus miembros ni información sobre gobierno corporativo. Por tanto, esas conclusiones requieren validación adicional.
-
-DDD describe las políticas de sostenibilidad y gobernanza como robustas y califica la exposición ESG y de cadena de suministro como de bajo riesgo; no incluye fuentes o indicadores específicos que permitan verificarlo.
+No se aportan datos sobre integrantes o composición del board, independencia de directores, remuneración ejecutiva, transacciones de insiders ni métricas de desempeño vinculadas a incentivos. En consecuencia, las calificaciones cualitativas no bastan para concluir si los incentivos están alineados con la creación de valor para accionistas.
 
 ## 5. Tesis de Inversión
 
-**Tesis de trabajo:** Adobe podría combinar ingresos recurrentes, una posición competitiva amplia y elevada generación de caja con oportunidades de crecimiento derivadas de la IA generativa y de una posible integración de Figma.
+### Caso alcista
 
-Elementos de respaldo reportados por la investigación:
-
-1. **Ingresos recurrentes y ecosistema integrado.** El negocio se apoya principalmente en suscripciones de Creative Cloud, Document Cloud y Experience Cloud. AOIF atribuye el moat a la integración de productos, la retención y los costos de cambio.
-2. **Márgenes y generación de caja.** DDD reporta un margen operativo TTM de 36,3% y FCF TTM de 10.590 M USD. Estos valores, si se corroboran, respaldan la capacidad de financiar inversión y retornos de capital.
-3. **Crecimiento.** DDD reporta crecimiento de ingresos TTM de 12,03%. La investigación señala las suscripciones y la expansión en la nube como impulsores.
-4. **Opción de crecimiento en IA.** La expansión de funciones de IA generativa en Creative Cloud podría contribuir a la captación, retención o monetización. El impacto de este catalizador se considera de impacto alto, pero con confianza media y probabilidad estimada del 30% en DDD.
-5. **Posible integración de Figma.** DDD asigna a la integración y expansión de suscripciones cruzadas un impacto potencial alto, confianza media y probabilidad estimada del 25%. El input no detalla el estado de la operación ni sus condiciones; no debe interpretarse como una integración completada.
-
-La tesis depende de que el crecimiento y los márgenes se sostengan y de que la IA y Figma generen beneficios económicos verificables. Las estimaciones de probabilidad son juicios del análisis, no hechos observados.
+- El modelo de suscripción descrito puede favorecer la recurrencia de ingresos. La magnitud de esa recurrencia, la retención y los costes de cambio no están cuantificados en los inputs.
+- La posición competitiva se apoya, según AOIF, en marcas, herramientas creativas utilizadas de forma extendida y flujos de trabajo integrados. La amplitud y durabilidad de esa ventaja requieren verificación con evidencia cuantitativa.
+- El crecimiento de ingresos TTM reportado fue de 12,03% y el margen operativo de 36,32% al 2026-08-28. Si las cifras son comparables y se sostienen, serían compatibles con un negocio de crecimiento y rentabilidad significativos. [StockAnalysis, citado en DDD; AOIF]
+- La monetización de funciones de IA generativa en Creative Cloud podría añadir valor si produce adopción, retención y contribución incremental demostrables. DDD asigna a este catalizador una probabilidad actual de 35%, con confianza baja: es una estimación, no un hecho confirmado.
+- DDD clasifica la oportunidad como **compounder castigado**, pero también califica la valoración como **justa** y la conclusión sobre un posible error de mercado como **incierta**. La cotización reportada, USD 223,14 al 2026-12-01, está por debajo del consenso de analistas reportado, USD 266,91 al 2026-12-02. El consenso no constituye por sí mismo una valoración independiente ni evidencia de infravaloración. [DDD, datos fechados 2026-12-01 y 2026-12-02]
 
 ## 6. Riesgos y Contra-Tesis
 
-| Riesgo | Impacto y probabilidad reportados | Posible efecto |
+### Riesgos principales
+
+| Riesgo | Evaluación reportada | Implicación |
 |---|---|---|
-| Competencia de Canva, Microsoft y Google | Alto; probabilidad media | Presión sobre precios, retención y captación de clientes |
-| Desaceleración macroeconómica | Medio; probabilidad media | Menor gasto en software empresarial |
-| Monetización de IA generativa y ejecución relacionada con Figma | Riesgo de negocio; impacto alto, probabilidad media en AOIF | La inversión no se traduce en crecimiento, retención o ingresos adicionales |
-| Presión de precios y competencia en suscripciones | Riesgo de negocio; impacto medio en AOIF | Deterioro del crecimiento o de los márgenes |
-| Incertidumbre sobre deuda y apalancamiento | No cuantificada | Dificulta evaluar resiliencia financiera y asignación de capital |
+| Sustitución o comoditización de funciones creativas y documentales por IA propia o de terceros | Impacto alto; probabilidad media en DDD. AOIF también lo considera de impacto alto y probabilidad alta. | Podría erosionar la diferenciación, modificar flujos de trabajo o presionar precios y retención. |
+| Monetización insuficiente de las funciones de IA | Impacto alto; probabilidad media | Los ingresos incrementales podrían no compensar los costes de desarrollo e infraestructura. |
+| Desaceleración de suscripciones, menor retención o menor expansión del gasto empresarial | Impacto alto; probabilidad media en AOIF | Debilitaría el crecimiento y la previsibilidad atribuidos al modelo. |
+| Incertidumbre sobre Figma y suscripciones cruzadas | Probabilidad asignada de 25%, con confianza baja | La premisa y el estado de la operación no están confirmados en la evidencia suministrada. |
 
-**Contra-tesis:** el mercado podría estar anticipando dificultades para monetizar la IA, presión competitiva o desaceleración de la demanda. Si el crecimiento se debilita y los márgenes se comprimen, la elevada calidad atribuida al negocio no necesariamente se traduciría en retornos atractivos para el accionista.
+[DDD, dominio de riesgos y catalizadores; AOIF, paso 5]
 
-**Triggers de falsación aportados por DDD:**
+### Contra-tesis
 
-- Escenario bajista: crecimiento anual de ingresos inferior al 5% y márgenes operativos por debajo del 30%.
-- El escenario alcista se consideraría en cuestión si el crecimiento anual de ingresos fuese inferior al 8% o los márgenes cayesen por debajo del 34%.
-- La tesis necesita vigilar si se sostienen crecimiento y márgenes; los umbrales exactos de falsación requieren confirmación con métricas comparables y periodos definidos.
+El mercado podría estar reflejando riesgos estructurales, no una reacción excesiva: las herramientas de IA podrían reducir la diferenciación de los productos creativos y documentales, limitar la capacidad de monetización o alterar los flujos de trabajo. También es posible que la expansión de suscripciones y la demanda empresarial se desaceleren. Los inputs no permiten descartar estas hipótesis mediante datos de adopción, retención o ingresos incrementales.
+
+### Triggers de falsación y vigilancia
+
+- Evidencia de deterioro sostenido en renovaciones, retención o expansión de suscripciones.
+- Debilitamiento de crecimiento o rentabilidad frente a periodos históricos comparables.
+- Adopción de IA sin contribución incremental demostrable, o con costes que reduzcan la rentabilidad.
+- Evidencia de sustitución de herramientas de Adobe o presión competitiva que debilite sus flujos de trabajo.
+- Confirmación de que las cifras financieras reportadas no son comparables o no se sostienen al contrastarlas con fuentes primarias.
+
+DDD indica que no se aportó evidencia que demostrara la vulneración de sus categorías de invalidación; esto no confirma que la tesis siga intacta, solo refleja una carencia de evidencia en el material revisado.
 
 ## 7. Catalizadores y Timeline
 
-| Catalizador | Horizonte esperado | Impacto potencial | Probabilidad/confianza reportadas | Evidencia o condición a observar |
-|---|---|---|---|---|
-| Despliegue de funciones de IA generativa en Creative Cloud | Medio; fecha concreta no indicada | Alto | 30%; confianza media | Adopción, retención y monetización de las funciones |
-| Integración de Figma y expansión de suscripciones cruzadas | Medio; fecha concreta no indicada | Alto | 25%; confianza media | Estado de la integración y evidencia de ventas cruzadas |
-| Aumento de suscripciones o precios apoyado por IA y Figma | Medio; fecha concreta no indicada | Alto en el escenario alcista | Sin probabilidad independiente | Crecimiento de ingresos, expansión de suscripciones y márgenes |
+| Catalizador | Horizonte indicado | Probabilidad reportada | Impacto / confianza | Estado de evidencia |
+|---|---|---:|---|---|
+| Monetización demostrable de IA generativa en Creative Cloud mediante adopción, retención y contribución incremental | Medio; sin fecha concreta | 35% | Impacto alto; confianza baja | Potencial estratégico. No se aportó evidencia primaria reciente que confirme despliegue, adopción o monetización. |
+| Expansión de suscripciones cruzadas o integración relacionada con Figma | Medio; sin fecha concreta | 25% | Impacto alto; confianza baja | La premisa y el estado de la operación no están confirmados en los inputs. |
 
-Los horizontes y probabilidades proceden del análisis DDD. No se aportan fechas de anuncios, hitos corporativos ni cronogramas verificables. La integración de Figma debe tratarse como catalizador potencial, no como hecho consumado.
+DDD compara estas probabilidades con estimaciones anteriores de 30% para IA y 25% para Figma. El aumento de cinco puntos porcentuales para IA no se apoya en nueva evidencia primaria de despliegue, según la nota del propio input. No se proporcionan fechas de eventos específicas ni un calendario verificable. [DDD, comparación de catalizadores; fecha de evaluación 2026-12-02]
 
 ## 8. Marco de Valoración
 
-Los inputs contienen estimaciones que no son plenamente consistentes entre sí y carecen de metodología y fuentes visibles. Deben considerarse referencias de análisis, no una valoración auditada.
+La información disponible no permite estimar rigurosamente el valor intrínseco: faltan una base financiera completa y verificable, definiciones y periodos consistentes para las métricas, y supuestos explícitos sobre crecimiento, márgenes, reinversión y coste de capital. AOIF califica el margen de seguridad como insuficiente y no estima valor intrínseco. El PER, EV/EBITDA y FCF yield aportados requieren validar fecha y metodología antes de utilizarlos.
 
-| Referencia de valoración reportada | Valor | Limitaciones |
-|---|---:|---|
-| Valor intrínseco estimado por AOIF | 350 USD | No se proporciona modelo, supuestos ni fecha de cálculo |
-| Precio objetivo medio de analistas citado por DDD | 266,91 USD | No se proporcionan analistas, fecha ni enlaces |
-| Rango de objetivos citado por DDD | 140–373 USD | Fuente y periodo no especificados |
-| Precio de la acción usado en DDD | 222 USD | Fecha y fuente no especificadas en el input |
+DDD reporta una cotización de USD 223,14 al 2026-12-01 y un consenso de analistas de USD 266,91 al 2026-12-02. El rango de objetivos observado es amplio. Los escenarios suministrados utilizan los extremos de ese consenso como anclas, no como estimaciones independientes:
 
-DDD describe el precio de 222 USD como aproximadamente un 16% por debajo del consenso medio de 266,91 USD y califica la acción como infravalorada. Esta conclusión depende de cifras cuya fecha y metodología no están documentadas en los contextos. AOIF también informa PER de 12,5, EV/EBITDA de 8,91 y rentabilidad del FCF de 2,5%, pero no aporta definiciones ni fecha de referencia.
+| Escenario | Precio objetivo (USD) | Horizonte | Interpretación |
+|---|---:|---|---|
+| Bajista | 140 | 2027-12-02 | Anclado al límite bajo observado del consenso; no es una valoración propia. |
+| Alcista | 373 | 2027-12-02 | Anclado al límite alto observado del consenso; no es una valoración propia. |
 
-**Marco apropiado para una evaluación posterior:** contrastar un modelo de flujo de caja descontado con múltiplos de compañías comparables, teniendo en cuenta crecimiento, márgenes, conversión de caja, inversión necesaria y estructura de capital. Los inputs disponibles no incluyen los datos suficientes para reconstruir dichos modelos ni para determinar un precio objetivo propio.
+[DDD, escenario bear/bull con fecha de análisis 2026-12-02]
 
-**Escenarios DDD a dos años, con fecha de referencia 2026-11-19:**
-
-| Escenario | Fecha horizonte | Precio objetivo | Supuestos principales reportados |
-|---|---|---:|---|
-| Bajista | 2028-11-19 | 140 USD | Crecimiento de ingresos inferior al 5% anual y margen operativo inferior al 30% |
-| Alcista | 2028-11-19 | 373 USD | Crecimiento de ingresos superior al 15% anual y margen operativo superior al 38% |
-
-El análisis suministrado no presenta escenario base ni explica la metodología de estos objetivos. Las referencias de precio, múltiplos y escenarios deben reconciliarse antes de utilizarlas en una decisión de inversión.
+La sensibilidad central de la tesis está en la capacidad de mantener suscripciones y diferenciación frente a la IA, y en que las funciones de IA generen ingresos incrementales sin deteriorar márgenes. Sin supuestos financieros cuantificados, no corresponde derivar un rango de valor intrínseco ni interpretar los escenarios como una recomendación.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-- ¿Cuál es la deuda neta y cuáles son los ratios de apalancamiento, caja y vencimientos?
-- ¿Qué fuentes primarias respaldan el crecimiento de ingresos, margen operativo y FCF reportados, y a qué periodos exactos corresponden?
-- ¿Cuál es la retención de suscriptores y la expansión neta de ingresos por producto o segmento?
-- ¿Qué planes de precios futuros contempla Adobe y qué cambios concretos contiene su roadmap de IA?
-- ¿Qué métricas demostrarían que las funciones de IA generan ingresos incrementales o reducen la rotación?
-- ¿Cuál es el estado verificable de la operación o integración de Figma, y qué costes, condiciones y sinergias se esperan?
-- ¿Qué participación tienen los insiders y cómo se estructuran sus incentivos?
-- ¿Quiénes integran el consejo y qué información existe sobre independencia y supervisión de riesgos de IA?
-- ¿Qué evidencia sustenta las estimaciones de valoración de 350 USD, el consenso de 266,91 USD y los objetivos de 140–373 USD?
-- ¿Cómo se comparan los productos y precios de Adobe frente a Canva, Microsoft y Google?
+1. ¿Qué muestran los informes y presentaciones primarios más recientes sobre crecimiento por segmento, ARR, retención, churn y expansión de clientes?
+2. ¿Qué evidencia cuantitativa existe sobre usuarios activos, conversión a planes de pago e ingresos incrementales atribuibles a las funciones de IA?
+3. ¿Cuál es la contribución económica de las suscripciones frente a licencias y soluciones empresariales?
+4. ¿Cómo se definen y calculan el FCF de USD 10.590 millones, el margen operativo de 36,32%, el crecimiento de 12,03% y el ROIC de 58,32%? ¿Son comparables entre periodos?
+5. ¿Qué evolución presentan los segmentos Digital Media y Digital Experience, y qué factores explican sus renovaciones y expansión?
+6. ¿Cuál es el estado verificable de la operación o integración relacionada con Figma, y qué implicaciones tiene para suscripciones cruzadas?
+7. ¿Qué muestran los estados financieros sobre deuda, efectivo, capex, conversión de beneficios a caja y asignación de capital?
+8. ¿Cuáles son las prácticas actuales de remuneración ejecutiva, tenencia accionaria de insiders, recompras, adquisiciones y supervisión del board?
+9. ¿Qué evidencia existe sobre privacidad, seguridad, moderación de contenido, derechos de autor y otros riesgos ESG relevantes para los productos de IA?
+10. ¿Cuál es la fecha y metodología de los múltiplos reportados, del consenso de analistas y de los escenarios de valoración?
 
-**Estado de la evidencia:** los contextos DDD y AOIF incluyen análisis y métricas reportadas, pero no proporcionan citas, enlaces a fuentes externas ni fechas de publicación para verificarlos. La fecha explícita del análisis de escenarios es 2026-11-19.
+La agenda prioritaria es contrastar las métricas financieras y competitivas con fuentes primarias recientes, y comprobar si la IA está generando adopción, retención y monetización incremental.
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[AAPL|Apple Inc.]], [[ACN|Accenture plc]], [[AMAT|Applied Materials, Inc.]], [[ASML|ASML Holding N.V.]], [[NVDA|NVIDIA Corporation]]
+- **Same Sector**: [[AAPL|Apple Inc.]], [[ACN|Accenture plc]], [[ADI|Analog Devices, Inc.]], [[ADP|Automatic Data Processing, Inc.]], [[ALAB|Astera Labs, Inc.]], [[AMAT|Applied Materials, Inc.]], [[AMD|Advanced Micro Devices, Inc.]], [[ARM|Arm Holdings plc]], [[ASML|ASML Holding N.V.]], [[AVGO|Broadcom Inc.]], [[BB|BlackBerry Limited]], [[CLS|Celestica Inc.]], [[CRM|Salesforce, Inc.]], [[CRWD|CrowdStrike Holdings, Inc.]], [[CSCO|Cisco Systems, Inc.]], [[DOCU|DocuSign, Inc.]], [[GRMN|Garmin Ltd.]], [[HPQ|HP Inc.]], [[MSFT|Microsoft Corporation]], [[MSI|Motorola Solutions, Inc.]], [[NVDA|NVIDIA Corporation]], [[PANW|Palo Alto Networks, Inc.]], [[SNOW|Snowflake Inc.]], [[SONY|Sony Group Corporation]], [[SWKS|Skyworks Solutions, Inc.]], [[TSM|Taiwan Semiconductor Manufacturing Company Limited]], [[TWLO|Twilio Inc.]], [[TXN|Texas Instruments Incorporated]], [[VRSN|VeriSign, Inc.]], [[XYZ|Block, Inc.]]
+- **Same Industry**: [[ADP|Automatic Data Processing, Inc.]], [[CRM|Salesforce, Inc.]], [[DOCU|DocuSign, Inc.]], [[SNOW|Snowflake Inc.]]

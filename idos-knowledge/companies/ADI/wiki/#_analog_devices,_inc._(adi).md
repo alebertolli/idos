@@ -1,0 +1,1 @@
+> **Estado de la información:** Los datos cuantitativos y las valoraciones de esta entrada provienen de los contextos de investigación DDD y AOIF. La mayoría carece de fuente primaria, periodo claramente especificado o metodología verificable; deben tratarse como datos reportados por esos análisis, no como cifras auditadas. No se agregan fuentes externas.
