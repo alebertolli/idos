@@ -1,20 +1,20 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento de ingresos de FY 2027 frente a FY 2026 es inferior
-      al 4%.
+  - condition: Los ingresos consolidados del ejercicio fiscal 2027 aumentan menos
+      del 4% frente al ejercicio fiscal 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La empresa reduce su previsión de ingresos de FY 2027 por debajo de
-      ese umbral antes de publicar los resultados anuales.
+  - condition: La empresa no publica resultados anuales comparables antes de la fecha
+      objetivo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El crecimiento de ingresos de FY 2027 frente a FY 2026 es inferior al 4%.
-  - La empresa reduce su previsión de ingresos de FY 2027 por debajo de ese umbral
-    antes de publicar los resultados anuales.
+  - Los ingresos consolidados del ejercicio fiscal 2027 aumentan menos del 4% frente
+    al ejercicio fiscal 2026.
+  - La empresa no publica resultados anuales comparables antes de la fecha objetivo.
   horizon: medio
   id: H1-OPP-MB-LMT
   opportunity_id: OPP-MB-LMT
@@ -24,40 +24,42 @@ hypotheses:
     deadline: '2028-02-15'
     expected: 4.0
     met: null
-    metric: Crecimiento de ingresos consolidados de FY 2027 frente a FY 2026
-    prediction: Los ingresos consolidados de FY 2027 serán al menos un 4% superiores
-      a los de FY 2026, según los estados financieros anuales publicados.
+    metric: Variación interanual de ingresos consolidados del ejercicio fiscal 2027
+    prediction: Los ingresos consolidados del ejercicio fiscal 2027 serán al menos
+      un 4% superiores a los del ejercicio fiscal 2026, según los estados financieros
+      anuales publicados a más tardar el 2028-02-15.
     unit: porcentaje mínimo
   priority: critical
   probability: 0.5
-  rationale: Los datos aportados muestran crecimiento histórico de ingresos entre
-    FY 2022 y FY 2025, pero no prueban su continuidad. La hipótesis es que la demanda
-    de sistemas de defensa y la ejecución de los programas permitirán mantener un
-    crecimiento superior al de una expansión meramente nominal.
-  review_trigger: Dejar de creerla si una previsión oficial reduce el crecimiento
-    esperado de FY 2027 por debajo del 4%, o si los resultados anuales publicados
-    el 2028-02-15 muestran crecimiento inferior al umbral.
+  rationale: La demanda de sistemas de defensa y aeroespaciales puede sostener ventas,
+    mientras que la tesis disponible señala crecimiento reciente verificable. Sin
+    datos sobre el mercado direccionable, la penetración o la conversión de la cartera
+    en ventas, no se justifica asumir una aceleración mayor.
+  review_trigger: Dejar de creerla cuando la publicación de resultados anuales del
+    ejercicio fiscal 2027 muestre un crecimiento de ingresos inferior al 4%, o el
+    2028-02-15 si no hay información comparable.
   secondary_hypotheses: []
-  statement: La demanda de defensa y la capacidad de entrega de Lockheed Martin sostendrán
-    crecimiento de ingresos durante el ejercicio fiscal 2027.
+  statement: Los ingresos de Lockheed Martin crecerán en el ejercicio fiscal 2027,
+    pero la expansión será moderada y no bastará por sí sola para demostrar una aceleración
+    estructural del negocio.
   status: ACTIVE
   ticker: LMT
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El FCF de FY 2027 es inferior al de FY 2026.
+  - condition: El flujo de caja libre del ejercicio fiscal 2027 es cero o negativo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La empresa reduce su previsión oficial de FCF de FY 2027 a un nivel
-      inferior al FCF reportado de FY 2026.
+  - condition: La razón entre flujo de caja libre y utilidad neta atribuible es igual
+      o superior a 1,00x.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El FCF de FY 2027 es inferior al de FY 2026.
-  - La empresa reduce su previsión oficial de FCF de FY 2027 a un nivel inferior al
-    FCF reportado de FY 2026.
+  - El flujo de caja libre del ejercicio fiscal 2027 es cero o negativo.
+  - La razón entre flujo de caja libre y utilidad neta atribuible es igual o superior
+    a 1,00x.
   horizon: medio
   id: H2-OPP-MB-LMT
   opportunity_id: OPP-MB-LMT
@@ -65,76 +67,120 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-02-15'
-    expected: 100.0
+    expected: 0.99
     met: null
-    metric: FCF de FY 2027 como porcentaje del FCF de FY 2026
-    prediction: El FCF de FY 2027, medido con la definición de la empresa y comparado
-      de forma consistente, será al menos el 100% del FCF de FY 2026.
-    unit: porcentaje mínimo
+    metric: Razón entre flujo de caja libre y utilidad neta atribuible en el ejercicio
+      fiscal 2027
+    prediction: En el ejercicio fiscal 2027, el flujo de caja libre será positivo
+      y su razón frente a la utilidad neta atribuible a la compañía será inferior
+      a 1,00x.
+    unit: veces, máximo
   priority: critical
   probability: 0.5
-  rationale: La evidencia aportada indica FCF positivo en los períodos reportados,
-    pero no demuestra que la caja libre vaya a crecer ni que la conversión de beneficios
-    se mantenga. La hipótesis plantea que la ejecución de programas y la disciplina
-    de capital de trabajo evitarán que el crecimiento de ingresos se traduzca en una
-    reducción material del FCF.
-  review_trigger: Dejar de creerla si la previsión oficial de FCF para FY 2027 cae
-    por debajo del resultado de FY 2026, o si los resultados anuales publicados el
-    2028-02-15 confirman una disminución.
+  rationale: El contexto confirma una mejora reciente del FCF, pero no demuestra que
+    sea sostenible ni que derive de mayor rentabilidad incremental. El capital de
+    trabajo, las inversiones y el calendario de cobros de contratos pueden reducir
+    la conversión de ganancias en caja.
+  review_trigger: Dejar de creerla al publicarse los resultados anuales del ejercicio
+    fiscal 2027 si el FCF es negativo o si la razón FCF/utilidad neta alcanza o supera
+    1,00x.
   secondary_hypotheses:
   - H1-OPP-MB-LMT
-  statement: Lockheed Martin convertirá el crecimiento del negocio en generación de
-    caja libre sostenida durante FY 2027.
+  statement: La mejora reciente del flujo de caja libre no se traducirá en una conversión
+    persistentemente superior a la utilidad neta; el flujo de caja libre de 2027 será
+    positivo, pero no superará la utilidad neta del ejercicio.
   status: ACTIVE
   ticker: LMT
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de LMT menos la del índice de referencia es inferior
-      a 5 puntos porcentuales en la fecha objetivo.
+  - condition: El margen bruto de 2027 cae menos de 0,3 puntos porcentuales frente
+      a 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La rentabilidad total de LMT es inferior a la del índice de referencia
-      durante el período.
+  - condition: El margen bruto de 2027 aumenta frente a 2026.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de LMT menos la del índice de referencia es inferior a 5
-    puntos porcentuales en la fecha objetivo.
-  - La rentabilidad total de LMT es inferior a la del índice de referencia durante
-    el período.
+  - El margen bruto de 2027 cae menos de 0,3 puntos porcentuales frente a 2026.
+  - El margen bruto de 2027 aumenta frente a 2026.
   horizon: medio
   id: H3-OPP-MB-LMT
   opportunity_id: OPP-MB-LMT
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-20'
-    expected: 5.0
+    deadline: '2028-02-15'
+    expected: -0.3
     met: null
-    metric: Rentabilidad total de LMT menos rentabilidad total del índice de referencia
-    prediction: Entre el 2026-11-20 y el 2027-11-20, la rentabilidad total de LMT,
-      incluidos dividendos, superará en al menos 5 puntos porcentuales la rentabilidad
-      total del S&P 500 Aerospace & Defense Select Industry Index.
-    unit: puntos porcentuales mínimos
+    metric: Cambio interanual del margen bruto consolidado
+    prediction: El margen bruto consolidado del ejercicio fiscal 2027 disminuirá al
+      menos 0,3 puntos porcentuales frente al ejercicio fiscal 2026, calculado como
+      ingresos menos costo de ventas dividido por ingresos.
+    unit: puntos porcentuales, máximo
   priority: important
   probability: 0.5
-  rationale: La evidencia disponible no cuantifica la duración del crecimiento ni
-    demuestra que el mercado la esté subestimando. Si los inversores observan ejecución
-    y generación de caja compatibles con H1 y H2, la acción podría superar a sus pares;
-    esta hipótesis se limita a un resultado de mercado verificable y no presupone
-    un múltiplo concreto.
-  review_trigger: Dejar de creerla el 2027-11-20 si la diferencia de rentabilidad
-    total frente al índice es inferior a 5 puntos porcentuales, calculada en la misma
-    moneda y con dividendos reinvertidos.
+  rationale: La tesis identifica la mejora del margen bruto como un driver clave,
+    pero no aporta evidencia suficiente para establecer su persistencia. En programas
+    de defensa, los costos de ejecución, las mezclas de productos y los cargos contractuales
+    pueden revertir mejoras recientes.
+  review_trigger: Dejar de creerla cuando los resultados anuales del ejercicio fiscal
+    2027 muestren una caída inferior a 0,3 puntos porcentuales o un aumento frente
+    a 2026.
+  secondary_hypotheses:
+  - H1-OPP-MB-LMT
+  statement: 'La mejora reciente del margen bruto no se sostendrá plenamente: el margen
+    bruto anual de 2027 será inferior al de 2026.'
+  status: ACTIVE
+  ticker: LMT
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El rendimiento total de LMT queda menos de 5 puntos porcentuales por
+      debajo del S&P 500.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El rendimiento total de LMT iguala o supera al del S&P 500.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El rendimiento total de LMT queda menos de 5 puntos porcentuales por debajo del
+    S&P 500.
+  - El rendimiento total de LMT iguala o supera al del S&P 500.
+  horizon: medio
+  id: H4-OPP-MB-LMT
+  opportunity_id: OPP-MB-LMT
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-02'
+    expected: -5.0
+    met: null
+    metric: Rendimiento total de LMT menos rendimiento total del S&P 500
+    prediction: Entre el cierre del 2026-12-02 y el cierre del 2027-12-02, el rendimiento
+      total de LMT, incluidos dividendos, quedará al menos 5 puntos porcentuales por
+      debajo del rendimiento total del S&P 500 en el mismo periodo.
+    unit: puntos porcentuales, máximo
+  priority: important
+  probability: 0.5
+  rationale: La información disponible reconoce crecimiento de ingresos y FCF, pero
+    no demuestra la magnitud del mercado direccionable, la penetración, la rentabilidad
+    incremental del capital ni cuánto de las mejoras está incorporado en el precio.
+    Esa incertidumbre puede limitar la expansión relativa de la valoración.
+  review_trigger: Dejar de creerla al cierre del 2027-12-02 si la diferencia de rendimiento
+    total entre LMT y el S&P 500 es superior a -5 puntos porcentuales.
   secondary_hypotheses:
   - H1-OPP-MB-LMT
   - H2-OPP-MB-LMT
-  statement: La valoración de mercado reconocerá la capacidad de LMT para sostener
-    crecimiento y caja, reflejándose en una rentabilidad total superior a la de un
-    índice comparable del sector.
+  - H3-OPP-MB-LMT
+  statement: Durante los doce meses posteriores a la fecha de corte, la acción de
+    Lockheed Martin tendrá un rendimiento total inferior al del S&P 500, reflejando
+    que el crecimiento y la mejora de márgenes todavía no prueban una rentabilidad
+    incremental suficiente para justificar una revalorización relativa.
   status: ACTIVE
   ticker: LMT
   version: 1

@@ -1,167 +1,6 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Crecimiento de ventas netas LATAM ≤ 2% YoY al 2027-06-30
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Cancelación o postergación del lanzamiento del producto plant‑based
-      antes de 2027-03-01
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - Crecimiento de ventas netas LATAM ≤ 2% YoY al 2027-06-30
-  - Cancelación o postergación del lanzamiento del producto plant‑based antes de 2027-03-01
-  horizon: medio
-  id: H1-OPP-MB-MDLZ
-  opportunity_id: OPP-MB-MDLZ
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-06-30'
-    expected: 5.0
-    met: null
-    metric: Crecimiento ventas LATAM YoY
-    prediction: El crecimiento interanual de ventas netas en América Latina será mayor
-      al 5% al cierre del trimestre Q2 2027.
-    unit: '%'
-  priority: critical
-  probability: 0.5
-  rationale: La tendencia de consumo hacia productos plant‑based está creciendo rápidamente
-    en LATAM (CAGR 12% 2023‑2026). Mondelez ya posee capacidad de producción y marcas
-    fuertes (LU, Oreo) que pueden extenderse a esta categoría, lo que debería traducirse
-    en mayor volumen y precios premium.
-  review_trigger: Si al final del Q1 2027 la empresa anuncia la suspensión del proyecto
-    plant‑based o los resultados de ventas LATAM muestran crecimiento ≤2% YoY.
-  secondary_hypotheses: []
-  statement: Mondelez lanzará una línea de snacks a base de plantas en América Latina,
-    impulsando un crecimiento de ventas netas en la región superior al 5% interanual.
-  status: ACTIVE
-  ticker: MDLZ
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: FCF/EBIT ≤ 12% al 2027-12-31
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Incumplimiento de los objetivos de reducción de CAPEX anunciados para
-      2027
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - FCF/EBIT ≤ 12% al 2027-12-31
-  - Incumplimiento de los objetivos de reducción de CAPEX anunciados para 2027
-  horizon: medio
-  id: H2-OPP-MB-MDLZ
-  opportunity_id: OPP-MB-MDLZ
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-12-31'
-    expected: 15.0
-    met: null
-    metric: FCF sobre EBIT
-    prediction: FCF/EBIT será ≥ 15% al 31 de diciembre de 2027.
-    unit: '%'
-  priority: important
-  probability: 0.5
-  rationale: Mondelez ha implementado iniciativas de optimización de costos y mejora
-    de la cadena de suministro que, combinadas con la expansión de márgenes en productos
-    premium, deberían elevar la generación de caja respecto al EBIT.
-  review_trigger: Si el informe financiero de Q4 2027 muestra un ratio FCF/EBIT inferior
-    al 12% o si la empresa revisa a la baja su guía de generación de caja.
-  secondary_hypotheses: []
-  statement: El ratio de conversión de flujo de caja libre sobre EBIT de Mondelez
-    superará el 15% al cierre de 2027, reflejando una mayor eficiencia operativa y
-    gestión de capital.
-  status: ACTIVE
-  ticker: MDLZ
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: Precio/EBITDA > 12.0x al 2028-06-30
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Desviación significativa del crecimiento de EBITDA respecto a la guía
-      de consenso (> -5% YoY)
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - Precio/EBITDA > 12.0x al 2028-06-30
-  - Desviación significativa del crecimiento de EBITDA respecto a la guía de consenso
-    (> -5% YoY)
-  horizon: largo
-  id: H3-OPP-MB-MDLZ
-  opportunity_id: OPP-MB-MDLZ
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-06-30'
-    expected: 10.0
-    met: null
-    metric: Precio/EBITDA
-    prediction: Precio/EBITDA de Mondelez será ≤ 10.0x al 30 de junio de 2028.
-    unit: x
-  priority: informational
-  probability: 0.5
-  rationale: Los analistas actualmente cotizan a MDLZ con un múltiplo de 12x, superior
-    al promedio de 10x de compañías como PepsiCo, Kellogg y Hershey. Si la empresa
-    demuestra consistencia en márgenes y crecimiento de flujo de caja, el mercado
-    debería ajustar el múltiplo a la media sectorial.
-  review_trigger: Si al cierre del Q2 2028 el múltiplo sigue por encima de 12x o si
-    la empresa revisa a la baja su guidance de EBITDA en más del 5%.
-  secondary_hypotheses: []
-  statement: El múltiplo precio/EBITDA de Mondelez convergirá al promedio de sus pares
-    del sector (≈10x) para mediados de 2028, indicando una revaluación del mercado
-    basada en expectativas de crecimiento sostenido.
-  status: ACTIVE
-  ticker: MDLZ
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: Deuda neta/EBITDA > 3.0x al 2027-09-30
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Emisión de nueva deuda superior a 2 bn USD en 2027
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - Deuda neta/EBITDA > 3.0x al 2027-09-30
-  - Emisión de nueva deuda superior a 2 bn USD en 2027
-  horizon: medio
-  id: H4-OPP-MB-MDLZ
-  opportunity_id: OPP-MB-MDLZ
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-09-30'
-    expected: 2.5
-    met: null
-    metric: Deuda neta/EBITDA
-    prediction: Deuda neta/EBITDA será ≤ 2.5x al 30 de septiembre de 2027.
-    unit: x
-  priority: important
-  probability: 0.5
-  rationale: Mondelez ha anunciado un plan de recompra de deuda y generación de caja
-    robusta. Con un FCF esperado de >3.5 bn USD y una política de reducción de apalancamiento,
-    el ratio debería disminuir significativamente.
-  review_trigger: Si el reporte financiero del Q3 2027 muestra un ratio superior a
-    3.0x o si la empresa anuncia una emisión de deuda significativa que eleve el apalancamiento.
-  secondary_hypotheses: []
-  statement: El ratio deuda neta/EBITDA de Mondelez caerá por debajo de 2.5x al cierre
-    del tercer trimestre de 2027, reflejando un proceso de desendeudamiento exitoso.
-  status: ACTIVE
-  ticker: MDLZ
-  version: 1
-- confidence: 0.0
-  falsification:
   - condition: Margen bruto < 36% al 2027-12-31
     metric: ''
     threshold: 0.0
@@ -198,6 +37,205 @@ hypotheses:
   secondary_hypotheses: []
   statement: Mondelez incrementará sus precios promedio en EE. UU. un 3% sin perder
     volumen, lo que elevará el margen bruto global a 38% al cierre de 2027.
+  status: ACTIVE
+  ticker: MDLZ
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El crecimiento orgánico de ingresos del ejercicio fiscal 2027 es inferior
+      a 3,0%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La compañía informa crecimiento orgánico positivo, pero el volumen
+      o la mezcla de productos cae más de 1,0% en el ejercicio fiscal 2027.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El crecimiento orgánico de ingresos del ejercicio fiscal 2027 es inferior a 3,0%.
+  - La compañía informa crecimiento orgánico positivo, pero el volumen o la mezcla
+    de productos cae más de 1,0% en el ejercicio fiscal 2027.
+  horizon: medio
+  id: H1-OPP-MB-MDLZ
+  opportunity_id: OPP-MB-MDLZ
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-03-31'
+    expected: 3.0
+    met: null
+    metric: Crecimiento orgánico de ingresos del ejercicio fiscal 2027
+    prediction: Para el ejercicio fiscal 2027, Mondelez reportará crecimiento orgánico
+      de ingresos de al menos 3,0%, según la métrica definida por la compañía y excluyendo
+      adquisiciones, desinversiones y efectos cambiarios.
+    unit: porcentaje interanual o más
+  priority: critical
+  probability: 0.5
+  rationale: Una cartera amplia de marcas y una distribución internacional extensa
+    podrían respaldar crecimiento mediante precios, innovación y expansión de volumen.
+    Sin datos desglosados recientes no se puede determinar cuál de esos mecanismos
+    predomina; la hipótesis debe comprobarse con resultados orgánicos reportados por
+    la compañía.
+  review_trigger: Dejar de creerla si los resultados anuales de 2027 publicados hasta
+    2028-03-31 muestran crecimiento orgánico inferior a 3,0%, o si antes la compañía
+    reduce su previsión anual a menos de 3,0% y no la revisa al alza.
+  secondary_hypotheses: []
+  statement: La cartera global de marcas y snacks de Mondelez sostendrá crecimiento
+    orgánico de ingresos de al menos 3% anual durante 2027.
+  status: ACTIVE
+  ticker: MDLZ
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El FCF TTM al 2027-12-31 es inferior a USD 4.000 millones.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: Más del 50% del aumento del FCF frente a la base de USD 3.658 millones
+      proviene de una liberación de capital de trabajo, según las conciliaciones de
+      flujo de caja publicadas.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El FCF TTM al 2027-12-31 es inferior a USD 4.000 millones.
+  - Más del 50% del aumento del FCF frente a la base de USD 3.658 millones proviene
+    de una liberación de capital de trabajo, según las conciliaciones de flujo de
+    caja publicadas.
+  horizon: medio
+  id: H2-OPP-MB-MDLZ
+  opportunity_id: OPP-MB-MDLZ
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-03-31'
+    expected: 4000.0
+    met: null
+    metric: FCF TTM al 2027-12-31
+    prediction: Al 2027-12-31, el FCF TTM será de al menos USD 4.000 millones y la
+      variación del capital de trabajo no explicará más de la mitad del incremento
+      frente a USD 3.658 millones.
+    unit: USD millones o más
+  priority: critical
+  probability: 0.5
+  rationale: Si el crecimiento de ingresos se convierte en caja y la inversión operativa
+    se mantiene disciplinada, la generación de caja podría crecer. El dato de FCF
+    TTM de USD 3.658 millones ofrece una base cuantitativa, pero no permite por sí
+    solo distinguir mejoras estructurales de efectos temporales de capital de trabajo.
+  review_trigger: Dejar de creerla si los resultados del cuarto trimestre de 2027
+    publicados hasta 2028-03-31 muestran FCF TTM inferior a USD 4.000 millones, o
+    revelan que la mayoría del aumento provino de una liberación no recurrente de
+    capital de trabajo.
+  secondary_hypotheses:
+  - H1-OPP-MB-MDLZ
+  statement: Mondelez aumentará su flujo de caja libre TTM respecto de los USD 3.658
+    millones reportados al 2026-09-30, sin que el aumento dependa exclusivamente de
+    una reducción temporal del capital de trabajo.
+  status: ACTIVE
+  ticker: MDLZ
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El margen operativo ajustado de 2027 es igual o inferior al de 2026.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La comparación no puede reconciliarse sobre una definición constante
+      por cambios metodológicos o partidas excluidas, y la compañía no publica una
+      conciliación suficiente.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El margen operativo ajustado de 2027 es igual o inferior al de 2026.
+  - La comparación no puede reconciliarse sobre una definición constante por cambios
+    metodológicos o partidas excluidas, y la compañía no publica una conciliación
+    suficiente.
+  horizon: medio
+  id: H3-OPP-MB-MDLZ
+  opportunity_id: OPP-MB-MDLZ
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-03-31'
+    expected: 0.3
+    met: null
+    metric: Variación del margen operativo ajustado de 2027 frente a 2026
+    prediction: El margen operativo ajustado del ejercicio fiscal 2027 será al menos
+      0,3 puntos porcentuales superior al margen operativo ajustado del ejercicio
+      fiscal 2026, usando la definición de la compañía y comparando ambos ejercicios
+      sobre la misma base.
+    unit: puntos porcentuales o más
+  priority: important
+  probability: 0.5
+  rationale: El crecimiento de ventas solo respalda una tesis de reinversión rentable
+    si la empresa conserva o mejora su margen operativo. La información disponible
+    no incluye una base de margen futuro ni retornos sobre capital; por ello, esta
+    hipótesis se limita a una métrica reportada y comparable con la base anual que
+    se obtenga de los estados financieros.
+  review_trigger: Dejar de creerla cuando se publiquen los resultados anuales de 2027,
+    a más tardar el 2028-03-31, si el margen ajustado no mejora al menos 0,3 puntos
+    porcentuales frente a 2026.
+  secondary_hypotheses:
+  - H1-OPP-MB-MDLZ
+  statement: El crecimiento de ingresos de Mondelez se traducirá en una mejora de
+    la rentabilidad operativa, en lugar de ser absorbido íntegramente por costos,
+    promociones o inversión comercial.
+  status: ACTIVE
+  ticker: MDLZ
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El rendimiento total de MDLZ menos el rendimiento total de XLP durante
+      el periodo es inferior a 5 puntos porcentuales.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El rendimiento relativo es positivo únicamente por una diferencia de
+      dividendos y el rendimiento de precio de MDLZ es inferior al de XLP en el mismo
+      periodo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El rendimiento total de MDLZ menos el rendimiento total de XLP durante el periodo
+    es inferior a 5 puntos porcentuales.
+  - El rendimiento relativo es positivo únicamente por una diferencia de dividendos
+    y el rendimiento de precio de MDLZ es inferior al de XLP en el mismo periodo.
+  horizon: largo
+  id: H4-OPP-MB-MDLZ
+  opportunity_id: OPP-MB-MDLZ
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-12-02'
+    expected: 5.0
+    met: null
+    metric: Rendimiento total de MDLZ menos rendimiento total de XLP
+    prediction: Entre el cierre del 2026-12-02 y el cierre del 2028-12-01, el rendimiento
+      total de MDLZ, incluidos dividendos, superará en al menos 5 puntos porcentuales
+      el rendimiento total del ETF Consumer Staples Select Sector SPDR (XLP), medido
+      en USD.
+    unit: puntos porcentuales o más
+  priority: informational
+  probability: 0.5
+  rationale: Un crecimiento verificable de ingresos y FCF podría mejorar la percepción
+    del mercado sobre la capacidad de la cartera para financiar reinversión y retornos
+    al accionista. Sin estimaciones de crecimiento, valoración intrínseca ni una comparación
+    de múltiplos disponible en el contexto, el rendimiento relativo es una prueba
+    observable, no una conclusión de infravaloración.
+  review_trigger: Dejar de creerla al cierre del 2028-12-01 si MDLZ no supera a XLP
+    por al menos 5 puntos porcentuales en rendimiento total; revisar antes si H1 o
+    H2 quedan falsadas.
+  secondary_hypotheses:
+  - H1-OPP-MB-MDLZ
+  - H2-OPP-MB-MDLZ
+  - H3-OPP-MB-MDLZ
+  statement: Si se materializan el crecimiento orgánico y la generación de caja previstos,
+    la acción de Mondelez tendrá un rendimiento total superior al de un referente
+    sectorial de consumo defensivo durante los dos años siguientes al corte, aunque
+    esto no presupone que la cotización actual esté infravalorada.
   status: ACTIVE
   ticker: MDLZ
   version: 1

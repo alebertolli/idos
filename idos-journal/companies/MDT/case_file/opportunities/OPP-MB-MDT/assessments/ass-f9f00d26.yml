@@ -1,0 +1,28 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación fundamental requerida'
+- 'Market error: No se valida un error de valoración con la evidencia disponible.'
+- 'Thesis: Medtronic desarrolla, fabrica y vende terapias basadas en dispositivos
+  médicos y opera en Cardiovascular, Neuroscience y Medical Surgical, según el resumen
+  financiero de contexto al 2026-12-02. La evi'
+generated_at: '2026-12-02T11:02:13.759938-03:00'
+id: ass-f9f00d26
+recommendation: REVIEW
+risks:
+- evidencia: 'net_cash_history: -19,171 al 2026-10-30; stockanalysis.com, https://stockanalysis.com/stocks/mdt/financials/.'
+  riesgo: El efectivo neto reportado es negativo y el paquete no proporciona los inputs
+    verificables suficientes para calcular net_debt_ebitda según la definición configurada.
+- evidencia: 'Margen bruto: 65.98% en FY 2023 y 65.06% TTM al 2026-10-30; stockanalysis.com,
+    https://stockanalysis.com/stocks/mdt/financials/.'
+  riesgo: La trayectoria de margen bruto reportada muestra una disminución gradual
+    en los períodos incluidos.
+- evidencia: El paquete contiene acciones en circulación actuales, pero no una serie
+    histórica fechada de acciones diluidas o acciones en circulación.
+  riesgo: No se puede evaluar la dilución ni el cambio de acciones en tres años con
+    la evidencia disponible.
+- riesgo: El paquete no incluye evidencia suficiente para medir mercado direccionable,
+    penetración, cuota, ventaja competitiva o su erosión.
+score: 69.75
+status: COMPLETED
+version: '3.0'

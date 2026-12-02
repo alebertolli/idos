@@ -1,0 +1,31 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación requerida; evidencia incompleta para validar una
+  tesis de crecimiento multibagger'
+- 'Market error: No se valida un error de valoración: el consenso medio está cerca
+  de la cotización, pero el paquete no incluye un método de valoración intrínseca
+  ni datos suficientes para contrastarlo.'
+- 'Thesis: La tesis a investigar es si la escala y diversificación de 3M pueden sostener
+  márgenes y convertir ingresos estables en crecimiento duradero de caja. La evidencia
+  disponible no demuestra expansión de '
+generated_at: '2026-12-02T11:05:49.092441-03:00'
+id: ass-a08f7b72
+recommendation: REVIEW
+risks:
+- fuente: https://stockanalysis.com/stocks/mmm/financials/
+  observacion: El FCF reportado fue 638 en FY 2024, 1,396 en FY 2025 y 2,677 TTM al
+    2026-09-30; FY y TTM no son períodos directamente equivalentes.
+  riesgo: Volatilidad de caja libre
+- fuente: https://stockanalysis.com/stocks/mmm/financials/
+  observacion: La serie de net cash reportó -8,201 al 2026-09-30; la escala y moneda
+    de source_reported_amount no están explicitadas en el paquete.
+  riesgo: Deuda neta reportada
+- fuente: Paquete de Research Intake y resumen financiero, observados al 2026-12-02.
+  observacion: El paquete no proporciona tamaño de mercado, penetración, retornos
+    sobre capital, datos de reinversión ni resultados por segmento suficientes para
+    evaluar el crecimiento estructural.
+  riesgo: Evidencia de mercado incompleta
+score: 62
+status: COMPLETED
+version: '3.0'

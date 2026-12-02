@@ -1,2 +1,1 @@
-> **Estado de la evaluación:** investigación en curso. La evidencia disponible describe un contratista de defensa con barreras de entrada relevantes, pero no permite validar una valoración intrínseca ni concluir que el FCF reciente sea sostenible.  
-> **Fecha de referencia de los escenarios recibidos:** 20 de noviembre de 2026.
+> **Estado de la evaluación:** investigación en curso. La información disponible respalda la posición de Lockheed Martin como contratista aeroespacial y de defensa con barreras de entrada relevantes, pero no basta para validar una valoración intrínseca ni la sostenibilidad de las mejoras financieras recientes. La evaluación de AOIF quedó **pendiente de decisión**.

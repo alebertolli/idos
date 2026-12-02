@@ -1,193 +1,221 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento orgánico de ingresos del ejercicio fiscal 2027 es inferior
-      a 4,0%.
+  - condition: El crecimiento orgánico de ingresos del ejercicio fiscal 2027 será
+      inferior a 3% o superior a 7%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El crecimiento orgánico de ingresos es negativo durante dos trimestres
-      consecutivos de 2027.
+  - condition: El volumen de cajas unitarias disminuirá en el ejercicio fiscal 2027.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El crecimiento orgánico procederá exclusivamente de precios y mezcla,
+      con volumen plano o negativo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El crecimiento orgánico de ingresos del ejercicio fiscal 2027 es inferior a 4,0%.
-  - El crecimiento orgánico de ingresos es negativo durante dos trimestres consecutivos
-    de 2027.
+  - El crecimiento orgánico de ingresos del ejercicio fiscal 2027 será inferior a
+    3% o superior a 7%.
+  - El volumen de cajas unitarias disminuirá en el ejercicio fiscal 2027.
+  - El crecimiento orgánico procederá exclusivamente de precios y mezcla, con volumen
+    plano o negativo.
   horizon: medio
   id: H1-OPP-MB-KO
   opportunity_id: OPP-MB-KO
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-31'
-    expected: 4.0
+    deadline: '2028-03-31'
+    expected: 5.0
     met: null
     metric: Crecimiento orgánico de ingresos en el ejercicio fiscal 2027
-    prediction: En el ejercicio fiscal terminado el 2027-12-31, el crecimiento orgánico
-      de ingresos de KO será de al menos 4,0% interanual.
-    unit: '% interanual, mínimo'
-  priority: important
+    prediction: En el ejercicio fiscal 2027, KO reportará crecimiento orgánico de
+      ingresos de entre 4% y 6%, y el volumen de cajas unitarias crecerá al menos
+      1%. La comprobación se realizará con los resultados anuales publicados hasta
+      la fecha objetivo.
+    unit: '%'
+  priority: critical
   probability: 0.5
-  rationale: La tesis plantea que el crecimiento de ingresos puede sostener resultados
-    favorables. Los datos disponibles no cuantifican el mercado direccionable ni la
-    penetración, por lo que esta hipótesis pone a prueba el crecimiento observado
-    sin asumir que la expansión del mercado sea suficiente.
-  review_trigger: Dejar de creerla si un informe trimestral publicado antes del 2027-12-31
-    muestra crecimiento orgánico negativo durante dos trimestres consecutivos, o si
-    el resultado anual de 2027 queda por debajo de 4,0%.
+  rationale: La combinación de marcas consolidadas, distribución amplia y capacidad
+    para ajustar precios puede sostener el crecimiento orgánico. Sin embargo, la información
+    disponible no acredita por sí sola la magnitud del mercado direccionable ni la
+    contribución relativa de precio y volumen; por ello, la hipótesis exige comprobar
+    el crecimiento y sus componentes en los resultados publicados.
+  review_trigger: Dejar de creerla si KO informa crecimiento orgánico inferior a 3%
+    en el ejercicio fiscal 2027, o si dos trimestres consecutivos muestran una caída
+    interanual del volumen de cajas unitarias.
   secondary_hypotheses: []
-  statement: KO mantendrá crecimiento orgánico de ingresos durante el ejercicio fiscal
-    2027, apoyado por precios, mezcla de productos y demanda de bebidas.
+  statement: KO mantendrá un crecimiento orgánico de ingresos de un dígito medio durante
+    los dos ejercicios siguientes, apoyado por precios, mezcla de productos y expansión
+    de volumen.
   status: ACTIVE
   ticker: KO
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La expansión del margen bruto entre 2026 y 2027 es inferior a 0,5 puntos
-      porcentuales.
+  - condition: El margen bruto del ejercicio fiscal 2027 será inferior a 58%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El margen bruto del ejercicio fiscal 2027 es igual o inferior al de
-      2026.
+  - condition: El flujo de caja libre del ejercicio fiscal 2027 será negativo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El flujo de caja libre será inferior a 12% de los ingresos netos.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La expansión del margen bruto entre 2026 y 2027 es inferior a 0,5 puntos porcentuales.
-  - El margen bruto del ejercicio fiscal 2027 es igual o inferior al de 2026.
+  - El margen bruto del ejercicio fiscal 2027 será inferior a 58%.
+  - El flujo de caja libre del ejercicio fiscal 2027 será negativo.
+  - El flujo de caja libre será inferior a 12% de los ingresos netos.
   horizon: medio
   id: H2-OPP-MB-KO
   opportunity_id: OPP-MB-KO
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-31'
-    expected: 0.5
+    deadline: '2028-03-31'
+    expected: 60.0
     met: null
-    metric: Variación del margen bruto entre los ejercicios fiscales 2026 y 2027
-    prediction: El margen bruto del ejercicio fiscal 2027 superará en al menos 0,5
-      puntos porcentuales el margen bruto del ejercicio fiscal 2026.
-    unit: puntos porcentuales, mínimo
+    metric: Margen bruto en el ejercicio fiscal 2027
+    prediction: En el ejercicio fiscal 2027, el margen bruto será de al menos 60%
+      y el flujo de caja libre —flujo de efectivo operativo menos inversión de capital—
+      será positivo y equivalente a por lo menos 15% de los ingresos netos.
+    unit: '%'
   priority: critical
   probability: 0.5
-  rationale: La expansión del margen bruto es uno de los motores señalados para sostener
-    mejores resultados. La hipótesis exige que el crecimiento de ingresos se convierta
-    en una mejora cuantificable de rentabilidad bruta, en lugar de limitarse a aumentar
-    ventas.
-  review_trigger: Dejar de creerla si dos informes trimestrales consecutivos de 2027
-    muestran una reducción interanual del margen bruto, o si el resultado anual de
-    2027 no alcanza una expansión de 0,5 puntos porcentuales frente a 2026.
+  rationale: La tesis favorable plantea que los márgenes brutos altos y el flujo de
+    caja libre pueden respaldar inversión y retornos al accionista. La prueba relevante
+    no es solo el nivel del margen, sino que se mantenga mientras KO cubre inversión
+    de capital y genera caja operativa.
+  review_trigger: Dejar de creerla si los resultados anuales del ejercicio fiscal
+    2027 muestran margen bruto inferior a 58% o flujo de caja libre negativo; reconsiderarla
+    antes si dos trimestres consecutivos muestran una caída interanual de al menos
+    200 puntos básicos en el margen bruto.
   secondary_hypotheses:
   - H1-OPP-MB-KO
-  statement: La mejora de precios y mezcla, junto con la gestión de costos, permitirá
-    a KO expandir su margen bruto en el ejercicio fiscal 2027 frente al ejercicio
-    fiscal 2026.
+  statement: KO conservará márgenes brutos elevados y generará flujo de caja libre
+    positivo, sin que el crecimiento de ingresos requiera un deterioro sustancial
+    de la rentabilidad.
   status: ACTIVE
   ticker: KO
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El flujo de caja libre de 2027 es inferior al de 2026.
+  - condition: El dividendo trimestral por acción declarado al 31 de diciembre de
+      2028 será inferior al vigente al 2 de diciembre de 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El crecimiento interanual del flujo de caja libre de 2027 es inferior
-      a 5,0%.
+  - condition: La deuda neta al cierre del ejercicio fiscal 2028 superará en más de
+      10% la del cierre del ejercicio fiscal 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El flujo de caja libre de 2027 es negativo.
+  - condition: El dividendo aumenta, pero el flujo de caja libre acumulado de los
+      ejercicios fiscales 2027 y 2028 no cubre los dividendos pagados en ese período.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El flujo de caja libre de 2027 es inferior al de 2026.
-  - El crecimiento interanual del flujo de caja libre de 2027 es inferior a 5,0%.
-  - El flujo de caja libre de 2027 es negativo.
+  - El dividendo trimestral por acción declarado al 31 de diciembre de 2028 será inferior
+    al vigente al 2 de diciembre de 2026.
+  - La deuda neta al cierre del ejercicio fiscal 2028 superará en más de 10% la del
+    cierre del ejercicio fiscal 2026.
+  - El dividendo aumenta, pero el flujo de caja libre acumulado de los ejercicios
+    fiscales 2027 y 2028 no cubre los dividendos pagados en ese período.
   horizon: medio
   id: H3-OPP-MB-KO
   opportunity_id: OPP-MB-KO
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-31'
-    expected: 5.0
+    deadline: '2028-12-31'
+    expected: 3.0
     met: null
-    metric: Crecimiento del flujo de caja libre reportado en el ejercicio fiscal 2027
-      frente a 2026
-    prediction: El flujo de caja libre reportado para el ejercicio fiscal 2027, definido
-      como flujo de efectivo de operaciones menos inversiones de capital, será al
-      menos 5,0% superior al de 2026.
-    unit: '% interanual, mínimo'
-  priority: critical
+    metric: Aumento mínimo del dividendo trimestral por acción frente al vigente el
+      2026-12-02
+    prediction: Para el 31 de diciembre de 2028, el dividendo trimestral por acción
+      declarado será al menos 3% superior al dividendo trimestral vigente al 2 de
+      diciembre de 2026, y la deuda neta no habrá aumentado más de 10% frente al cierre
+      del ejercicio fiscal 2026.
+    unit: '%'
+  priority: important
   probability: 0.5
-  rationale: La generación positiva de FCF es parte central de la tesis, pero el contexto
-    no ofrece una previsión operativa que demuestre su sostenibilidad. Esta hipótesis
-    comprueba si el crecimiento se traduce en mayor caja después de inversiones de
-    capital.
-  review_trigger: Dejar de creerla si un informe anual de 2027 confirma crecimiento
-    del flujo de caja libre inferior a 5,0% frente a 2026, o si un informe trimestral
-    muestra flujo de caja libre acumulado negativo y la compañía no lo revierte en
-    el siguiente informe trimestral.
+  rationale: Un flujo de caja libre positivo puede financiar dividendos y recompras;
+    no obstante, el paquete de evidencia no demuestra que el crecimiento sea suficiente
+    para sostener esos retornos ni que los retornos sobre capital justifiquen una
+    tesis de multibagger. Esta hipótesis se limita a una predicción verificable sobre
+    dividendos y deuda neta.
+  review_trigger: Dejar de creerla si KO reduce el dividendo, si anuncia que lo financiará
+    con deuda, o si la deuda neta supera en más de 10% el nivel del cierre del ejercicio
+    fiscal 2026.
   secondary_hypotheses:
-  - H1-OPP-MB-KO
   - H2-OPP-MB-KO
-  statement: KO aumentará su flujo de caja libre reportado en el ejercicio fiscal
-    2027, apoyada por el crecimiento de ingresos y la expansión del margen bruto.
+  statement: El crecimiento orgánico y la generación de caja permitirán sostener el
+    retorno al accionista sin depender de un aumento material del apalancamiento.
   status: ACTIVE
   ticker: KO
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de KO durante el período es igual o inferior
-      a la del S&P 500.
+  - condition: El múltiplo precio/ganancias de los próximos doce meses cae más de
+      2,0 puntos respecto del nivel del 2 de diciembre de 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La rentabilidad total de KO supera a la del S&P 500 en menos de 3 puntos
-      porcentuales.
+  - condition: El múltiplo se mantiene o aumenta, pero KO incumple los umbrales de
+      crecimiento orgánico de H1 y de flujo de caja libre de H2.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El múltiplo solo se sostiene por una expansión de valoración mientras
+      las ganancias por acción de los próximos doce meses disminuyen interanualmente.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de KO durante el período es igual o inferior a la del S&P
-    500.
-  - La rentabilidad total de KO supera a la del S&P 500 en menos de 3 puntos porcentuales.
-  horizon: medio
+  - El múltiplo precio/ganancias de los próximos doce meses cae más de 2,0 puntos
+    respecto del nivel del 2 de diciembre de 2026.
+  - El múltiplo se mantiene o aumenta, pero KO incumple los umbrales de crecimiento
+    orgánico de H1 y de flujo de caja libre de H2.
+  - El múltiplo solo se sostiene por una expansión de valoración mientras las ganancias
+    por acción de los próximos doce meses disminuyen interanualmente.
+  horizon: largo
   id: H4-OPP-MB-KO
   opportunity_id: OPP-MB-KO
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-21'
-    expected: 3.0
+    deadline: '2028-12-31'
+    expected: 2.0
     met: null
-    metric: Rentabilidad total de KO menos rentabilidad total del S&P 500 entre 2026-11-21
-      y 2027-11-21
-    prediction: Entre el 2026-11-21 y el 2027-11-21, la rentabilidad total de KO,
-      incluidos dividendos, superará la del S&P 500 en al menos 3 puntos porcentuales.
-    unit: puntos porcentuales, mínimo
-  priority: informational
+    metric: Caída máxima del múltiplo precio/ganancias de los próximos doce meses
+      frente al 2026-12-02
+    prediction: Entre el 2 de diciembre de 2026 y el 31 de diciembre de 2028, el múltiplo
+      precio/ganancias de los próximos doce meses de KO disminuirá no más de 2,0 puntos
+      respecto de su nivel al inicio del período, usando la misma fuente y metodología
+      para ambas mediciones.
+    unit: puntos de múltiplo
+  priority: important
   probability: 0.5
-  rationale: 'Si las mejoras operativas se traducen en resultados y caja, podrían
-    respaldar la rentabilidad de la acción. Sin datos suficientes sobre valoración,
-    expectativas implícitas o prima de riesgo, esta hipótesis no presupone que KO
-    esté barata: contrasta directamente su rendimiento de mercado con un índice de
-    referencia.'
-  review_trigger: Dejar de creerla al 2027-11-21 si la rentabilidad total de KO, incluidos
-    dividendos, no supera en al menos 3 puntos porcentuales la rentabilidad total
-    del S&P 500; no abandonarla antes por movimientos de corto plazo sin una reevaluación
-    de la tesis operativa.
+  rationale: La evidencia disponible no permite concluir que las expectativas de crecimiento
+    implícitas en el precio sean demasiado altas o demasiado bajas. Una prueba directa
+    es observar si el múltiplo de ganancias futuras se contrae sustancialmente durante
+    un período en que los resultados operativos y la caja siguen respaldando la tesis.
+  review_trigger: Dejar de creerla si el múltiplo precio/ganancias de los próximos
+    doce meses cae más de 2,0 puntos frente al nivel del 2 de diciembre de 2026, o
+    si KO incumple los umbrales operativos y financieros de H1 y H2 en los resultados
+    del ejercicio fiscal 2027.
   secondary_hypotheses:
   - H1-OPP-MB-KO
   - H2-OPP-MB-KO
-  - H3-OPP-MB-KO
-  statement: La combinación de crecimiento de ingresos, expansión del margen bruto
-    y crecimiento del flujo de caja libre permitirá que KO supere al S&P 500 en rentabilidad
-    total durante los 12 meses posteriores a la fecha de corte.
+  statement: La valoración de KO no sufrirá una contracción extrema si la empresa
+    cumple sus objetivos operativos y financieros, aunque esos resultados no bastarán
+    por sí solos para acreditar potencial de multibagger.
   status: ACTIVE
   ticker: KO
   version: 1

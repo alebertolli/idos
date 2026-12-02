@@ -1,0 +1,34 @@
+confidence: HIGH
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación fundamental requerida; evidencia insuficiente para
+  validar una tesis de multibagger.'
+- 'Market error: No se valida un error de valoración: el consenso y la cotización
+  son referencias observadas, no una estimación intrínseca.'
+- 'Thesis: Lockheed Martin diseña, desarrolla, fabrica, integra y sostiene sistemas
+  aeroespaciales y de defensa mediante cuatro segmentos. El crecimiento verificable
+  en ingresos y FCF ofrece una base para invest'
+generated_at: '2026-12-02T10:54:41.206590-03:00'
+id: ass-232106a8
+recommendation: REVIEW
+risks:
+- fuente: StockAnalysis, estados financieros y estadísticas al 2026-09-27.
+  observacion: La deuda total reportada fue 20,498 millones y el efectivo e inversiones
+    5,960 millones al 2026-09-27; el apalancamiento neto calculado frente a EBITDA
+    es 1.47x.
+  riesgo: Endeudamiento
+- fuente: StockAnalysis, estadísticas al 2026-09-27.
+  observacion: El proveedor informa cobertura de intereses de 0x al 2026-09-27, pero
+    el paquete no aporta EBIT ni gasto por intereses separados para verificar el dato.
+  riesgo: Cobertura de intereses
+- fuente: StockAnalysis, estados financieros, FY 2023–FY 2025.
+  observacion: El FCF anual reportado cambió de 6,229 millones en FY 2023 a 5,287
+    millones en FY 2024 y 6,908 millones en FY 2025.
+  riesgo: Variabilidad del FCF
+- fuente: Paquete de investigación, corte 2026-12-02.
+  observacion: No se suministran cuantificación del mercado direccionable, penetración,
+    cuotas de mercado, retornos sobre capital ni información para medir erosión competitiva.
+  riesgo: Evidencia competitiva y de mercado incompleta
+score: 76.2
+status: COMPLETED
+version: '3.0'

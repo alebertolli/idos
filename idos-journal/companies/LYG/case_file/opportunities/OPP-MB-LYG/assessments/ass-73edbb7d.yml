@@ -1,0 +1,36 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: RESEARCH_REQUIRED'
+- 'Market error: No se valida un error de valoración: los objetivos son referencias
+  observadas, no una valoración intrínseca independiente.'
+- 'Thesis: Lloyds es un grupo bancario del Reino Unido con negocios de banca minorista
+  y comercial, además de seguros, pensiones e inversiones. La evidencia aportada muestra
+  ingresos y beneficio neto reportados,'
+generated_at: '2026-12-02T10:56:27.493749-03:00'
+id: ass-73edbb7d
+recommendation: REVIEW
+risks:
+- fuentes:
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/LYG/statistics/
+  riesgo: El FCF reportado para TTM al 2026-09-30 fue negativo en USD 3.83 mil millones;
+    su comparabilidad con los importes históricos de FCF del proveedor no está establecida
+    en el paquete.
+- fuentes: []
+  riesgo: No se proporcionan métricas verificables suficientes para evaluar retornos
+    sobre capital, solvencia bancaria regulatoria, calidad del crédito o pérdidas
+    crediticias.
+- fuentes: []
+  riesgo: Las series de acciones necesarias para medir dilución y crecimiento del
+    número de acciones no están incluidas en la evidencia financiera.
+- fuentes:
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/LYG/statistics/
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/lyg/financials/
+  riesgo: Los datos de deuda, efectivo y EBITDA suministrados no bastan para calcular
+    una razón deuda neta/EBITDA comparable; además, EBITDA figura como n/a.
+score: 70
+status: COMPLETED
+version: '3.0'

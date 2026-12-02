@@ -1,147 +1,158 @@
 ## 1. Visión General de la Compañía
 
-**Mastercard Incorporated (MA)** es una compañía de tecnología de pagos que opera una red global para procesar transacciones y ofrece servicios relacionados con pagos. Conecta emisores y proveedores de cuentas con titulares de cuentas, comercios, adquirentes y otros participantes.
+**Mastercard Incorporated (MA)** es una compañía de tecnología de pagos. Opera una red que conecta emisores, titulares de cuentas, comercios, empresas y gobiernos, y proporciona infraestructura, reglas y tecnología para autorizar, enrutar y procesar pagos electrónicos.
 
-Su modelo se basa en mantener la red, las reglas, la marca y la infraestructura tecnológica; la emisión de tarjetas y la provisión de cuentas corresponden a otros participantes. Sus productos incluyen redes y procesamiento de pagos bajo las marcas Mastercard, Maestro y Cirrus, además de productos de crédito, débito y prepago.
+Su actividad incluye procesamiento de pagos y soluciones de gateway, además de productos de crédito, débito y prepago. La información disponible describe una red global, pero no detalla el desglose geográfico de ingresos ni la exposición por región.
 
-La información proporcionada no detalla la distribución geográfica de ingresos ni la exposición por país. Como pares o compañías del sector financiero relacionadas se incluyen [[AXP]], [[JPM]], [[C]], [[HSBC]], [[IBN]], [[ING]], [[ITUB]], [[BSBR]], [[AIG]] y [[AEG]]. La información disponible no permite establecer que todas sean competidores directos de Mastercard.
+Mastercard facilita pagos entre participantes de la red; los datos proporcionados no especifican qué proporción de sus ingresos procede de procesamiento, servicios relacionados u otras fuentes.
+
+**Compañías relacionadas del sector:** [[AXP]], [[JPM]], [[C]], [[HSBC]], [[IBN]], [[ING]], [[ITUB]], [[BSBR]], [[KB]] y [[LYG]].
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
 ### Drivers de ingresos
 
-Los principales motores descritos en la investigación son el procesamiento de transacciones y los servicios relacionados con pagos. La digitalización y el crecimiento de los pagos electrónicos, transfronterizos y comerciales se consideran factores estructurales favorables, pero el paquete no aporta una descomposición cuantitativa de ingresos por producto, geografía o tipo de transacción.
+Los posibles impulsores operativos identificados en la investigación son:
 
-### Ventajas competitivas
+- Volumen de pagos y número de transacciones procesadas.
+- Actividad de pagos transfronterizos.
+- Adopción de pagos digitales y comercio electrónico.
+- Uso de productos de crédito, débito y prepago.
+- Servicios complementarios de pago y gateway.
 
-La evaluación AOIF caracteriza el moat como amplio y la posición competitiva como líder. Las ventajas identificadas son:
+El material disponible no cuantifica la contribución de cada driver al crecimiento de ingresos ni separa crecimiento por volumen, precio, mezcla de productos o adquisiciones.
 
-- Efectos de red derivados de la aceptación global.
-- Escala, marca y confianza.
-- Integración con emisores y adquirentes.
-- Infraestructura tecnológica y reglas compartidas por los participantes.
-- Servicios de seguridad y capacidades complementarias.
+### Ventaja competitiva
 
-Estas características pueden reforzarse mutuamente: una red ampliamente aceptada resulta más útil para participantes y comercios, mientras que la escala puede sostener inversiones en infraestructura y servicios. Se trata de una evaluación cualitativa; no se proporcionan series comparables para verificar la evolución de cuota de mercado, márgenes o retención.
+La evaluación AOIF caracteriza a Mastercard como líder, con un moat amplio atribuido a:
+
+- Alcance y aceptación de su red.
+- Escala y confianza entre participantes y comercios.
+- Efectos de red: la utilidad de la plataforma depende de la participación de emisores, titulares y comercios.
+- Barreras asociadas a la infraestructura, las reglas de red y la integración con los participantes.
+
+Esta valoración competitiva debe considerarse **una evaluación de investigación**, no una demostración independiente de la durabilidad del moat: el paquete no incluye datos comparativos de cuota de mercado, costes de cambio, aceptación por región ni tendencias de competencia.
 
 ### Dinámica competitiva
 
-El análisis identifica como fuerzas competitivas potenciales los pagos instantáneos, las redes locales, las carteras digitales y otras vías de pago que podrían sustituir o desintermediar las redes tradicionales. No se incluyen datos sobre cuota de mercado ni comparaciones directas con competidores. [[AXP]] es una compañía relacionada con pagos y servicios financieros, aunque la información disponible no establece que tenga un modelo idéntico.
+La industria puede beneficiarse de la sustitución del efectivo por pagos digitales, el crecimiento del comercio electrónico y la expansión de pagos electrónicos. También está expuesta a competencia de otros proveedores de pagos y a cambios en las reglas de red o en el marco regulatorio. La información suministrada no cuantifica estos efectos ni identifica competidores con datos comparables.
 
 ## 3. Perfil Financiero
 
-Las cifras financieras provienen de la investigación aportada y deben interpretarse teniendo en cuenta sus limitaciones de período, definición y comparabilidad. La fuente financiera citada no especifica en el paquete la moneda de las series.
-
-| Métrica | Valor o tendencia reportada | Período / limitación |
+| Métrica | Valor reportado | Periodo / limitación |
 |---|---:|---|
-| Ingresos | 22.237 en FY 2022; 32.791 en FY 2025 | Unidades y moneda no especificadas en el paquete |
-| FCF | 16.082 | TTM terminado el 2026-09-30; unidad y moneda no especificadas |
-| Crecimiento de FCF | -5,44% | TTM al 2026-09-30; la base comparativa no está detallada |
-| Deuda total | 19.833 en FY 2025; 23.938 al 2026-09-30 | Unidades y moneda no especificadas |
-| Current ratio | 1,01 | Al 2026-09-30; no está por debajo del umbral de alerta señalado (0,5) |
-| ROIC | 90,98% | Cifra aportada sin fecha ni serie histórica verificable |
-| Margen operativo | 60,07% | Cifra aportada sin fecha ni serie histórica verificable |
-| Crecimiento de ingresos | 15,29% | Cifra aportada sin período o serie histórica verificable |
-| PER | 33,21 | Fecha y cotización de referencia no verificadas |
-| EV/EBITDA | 24,28 | Fecha y cotización de referencia no verificadas |
-| FCF yield | 0 en AOIF | No se aportan precio, fecha ni cálculo verificable |
+| Crecimiento de ingresos | 15,29% | AOIF; el periodo y la metodología no están especificados en el material |
+| Margen operativo | 60,07% | AOIF; no se especifica el periodo |
+| ROIC | 96,93% | AOIF; no se especifica el periodo ni la metodología |
+| Crecimiento del FCF | -5,44% | TTM al 30-09-2026, reportado por Stock Analysis; no se detalla la base comparativa |
+| Current ratio | 1,01x | Al 30-09-2026; Stock Analysis |
+| Deuda total | Aumentó frente al cierre de FY 2025 | No se proporcionan importe, vencimientos, coste ni estructura |
+| FCF yield | 0 | AOIF; definición y periodo no especificados, no debe interpretarse como una estimación verificable de rendimiento |
+| Crecimiento de ingresos a 3 años | No disponible | El cálculo se descartó por falta de referencias explícitas a sus inputs |
+| Dilución interanual | No evaluable | Falta una serie comparable de acciones diluidas |
 
-**Lectura:** Los ingresos reportados aumentaron entre FY 2022 y FY 2025, pero la serie proporcionada no permite validar una tasa de crecimiento comparable de tres años con el dato TTM. El FCF TTM reportado presenta una variación negativa de 5,44%, por lo que conviene comprobar si se trata de una desaceleración temporal o de un cambio persistente. El aumento de la deuda total entre FY 2025 y el 2026-09-30 también requiere seguimiento.
+La evaluación AOIF describe rentabilidad elevada y una tendencia financiera estable, pero advierte que no hay series temporales comparables suficientes para evaluar con precisión la evolución. DDD señala crecimiento histórico de ingresos y FCF positivo a largo plazo, aunque también registra una moderación reciente del FCF: -5,44% TTM al 30-09-2026.
 
-**Fuentes financieras:** [StockAnalysis — financials](https://stockanalysis.com/stocks/ma/financials/) y [StockAnalysis — statistics](https://stockanalysis.com/stocks/MA/statistics/).
+La conversión de beneficios en caja no puede cuantificarse con la información suministrada: no se incluyen cifras de flujo de caja operativo, inversión de capital ni una conciliación de FCF.
+
+**Fuentes:** [Stock Analysis — estados financieros](https://stockanalysis.com/stocks/ma/financials/) (datos TTM al 30-09-2026 y referencias a FY 2025); [Stock Analysis — estadísticas](https://stockanalysis.com/stocks/MA/statistics/) (current ratio y dilución, al 30-09-2026). Las métricas de AOIF carecen de una fuente enlazada y de periodos especificados en el material recibido.
 
 ## 4. Management y Gobierno Corporativo
 
-La evaluación AOIF califica la calidad del management como buena y la asignación de capital como creadora de valor. El análisis señala que un modelo relativamente ligero en activos puede permitir invertir en capacidades de red, seguridad y servicios complementarios.
+La evaluación AOIF califica la calidad de la gestión como **buena**, la asignación de capital como **creadora de valor** y el alineamiento de insiders como **moderado**. Sin embargo, el propio análisis señala que no se aportan datos específicos para sustentar esas valoraciones.
 
-Sin embargo, estas valoraciones no vienen acompañadas de una serie histórica de retornos de inversión, decisiones de capital o métricas de desempeño que permita verificarlas. El alineamiento de insiders se califica como débil, pero el paquete no incluye datos de propiedad accionaria, transacciones de insiders, remuneración ejecutiva ni composición del board.
-
-**Pendiente de verificación:** incentivos y métricas de remuneración, participación accionaria de directivos, historial de recompras y dividendos, composición e independencia del board, y resultados de inversiones en servicios complementarios.
+No se proporcionan nombres ni antecedentes del equipo directivo, remuneración e incentivos, participación accionaria de insiders, operaciones de estos ni composición, independencia o experiencia del consejo de administración. Por tanto, la valoración de gobierno corporativo es preliminar y requiere verificación documental.
 
 ## 5. Tesis de Inversión
 
-### Caso alcista
+La tesis favorable se apoya en los siguientes elementos:
 
-La tesis positiva es que Mastercard opera una red de pagos global cuyo valor puede sostenerse en la aceptación, la escala, la marca, la confianza y la integración con múltiples participantes. Si continúa la digitalización de pagos y la red conserva su relevancia frente a métodos alternativos, el negocio podría beneficiarse del crecimiento de transacciones electrónicas, transfronterizas y comerciales.
+1. **Red de pagos de escala global.** Mastercard proporciona infraestructura y reglas para conectar participantes de pagos y procesar transacciones.
+2. **Efectos de red y aceptación.** La escala y la aceptación por emisores y comercios pueden reforzar la utilidad de la plataforma y crear barreras competitivas. Es una evaluación de AOIF; el material no ofrece métricas independientes para medir su duración o magnitud.
+3. **Indicadores de rentabilidad elevados.** AOIF reporta un margen operativo de 60,07% y un ROIC de 96,93%, aunque no especifica periodos ni metodología.
+4. **Crecimiento financiero observado.** DDD y AOIF describen crecimiento histórico de ingresos; DDD también indica FCF positivo a largo plazo. No se aportan en el paquete series completas para verificar las tasas y su composición.
+5. **Vientos de cola sectoriales.** La sustitución de efectivo por pagos digitales, el comercio electrónico y el crecimiento de pagos electrónicos podrían favorecer la actividad de la red.
 
-La evidencia financiera aportada muestra un aumento de ingresos de 22.237 en FY 2022 a 32.791 en FY 2025. AOIF también reporta cifras elevadas de ROIC y margen operativo, aunque sin fecha ni serie histórica verificable. Estos datos son compatibles con un negocio rentable y escalable, pero por sí solos no demuestran la durabilidad de los retornos ni la oportunidad incremental disponible.
-
-**Evidencia:** [StockAnalysis — financials](https://stockanalysis.com/stocks/ma/financials/). Las cifras de ROIC y margen operativo proceden del paquete AOIF y no cuentan con una fuente externa o período identificados.
-
-**Estado de la tesis:** plausible, pero aún incompleta. Faltan datos para evaluar penetración, mercado direccionable, crecimiento por producto y geografía, reinversión y creación de valor a lo largo del tiempo.
+La tesis debe ponderarse frente a la caída reportada del crecimiento del FCF en el periodo TTM más reciente disponible y a la falta de información detallada sobre drivers, competencia, regulación y valoración intrínseca.
 
 ## 6. Riesgos y Contra-Tesis
 
-### Riesgos principales
+### Riesgos identificados
 
-| Riesgo | Evaluación aportada | Posible consecuencia |
-|---|---|---|
-| Regulación y litigios | Impacto alto; probabilidad media | Presión sobre tarifas, condiciones de acceso o prácticas de red |
-| Sustitución o desintermediación | Impacto alto; probabilidad media | Pérdida de transacciones ante pagos instantáneos, redes locales, carteras digitales u otras vías |
-| Desaceleración del FCF | FCF TTM reportado con crecimiento de -5,44% al 2026-09-30 | Menor generación de caja o deterioro de conversión |
-| Aumento de deuda | De 19.833 en FY 2025 a 23.938 al 2026-09-30 | Mayor apalancamiento; faltan datos para medir su sostenibilidad |
-| Dilución | No evaluable | No hay una serie comparable de acciones diluidas |
-
-La competencia de redes de pago alternativas también puede afectar a empresas relacionadas como [[AXP]], aunque los modelos de negocio no deben considerarse idénticos sin análisis adicional.
+- **Regulación — impacto alto, probabilidad media según AOIF:** cambios en comisiones, reglas de red, competencia o tratamiento de pagos y transferencias.
+- **Ciberseguridad y continuidad operativa — impacto alto, probabilidad media según AOIF:** ciberataques, fraude, interrupciones o fallas de seguridad podrían afectar la confianza en la red.
+- **Moderación del FCF:** Stock Analysis reporta un crecimiento de FCF de -5,44% TTM al 30-09-2026. La definición de comparación no se detalla, por lo que el dato debe confirmarse y seguirse en periodos posteriores.
+- **Aumento de deuda:** la deuda total reportada al 30-09-2026 aumentó frente al cierre de FY 2025. No hay datos para evaluar su importe, coste, vencimientos o capacidad de servicio.
+- **Valoración exigente:** AOIF reporta PER de 34,61 y EV/EBITDA de 25,6, sin periodo ni precio de referencia especificados. La evaluación AOIF considera insuficiente el margen de seguridad, pero no aporta un valor intrínseco.
+- **Riesgo de ejecución y competencia:** los efectos de red no garantizan crecimiento futuro ni inmunidad frente a cambios tecnológicos, nuevos participantes o presión competitiva. El paquete no incluye evidencia comparativa suficiente para medir la exposición.
 
 ### Contra-tesis
 
-La escala y los efectos de red no garantizan que la red conserve su poder económico. Cambios regulatorios podrían limitar las tarifas o condiciones de operación; a la vez, nuevos rieles de pago o intermediarios podrían reducir el papel de las redes tradicionales. Además, el crecimiento histórico de ingresos no basta para demostrar crecimiento futuro, y la caída del FCF TTM amerita seguimiento.
+La calidad aparente del negocio y el crecimiento histórico podrían no traducirse en crecimiento futuro del FCF. Además, el consenso de analistas no constituye una estimación independiente de valor intrínseco. La información disponible no permite establecer que la cotización esté por debajo del valor fundamental.
 
 ### Triggers de falsación
 
-- Una serie comparable que muestre deterioro persistente de ingresos, beneficios o FCF frente a la trayectoria histórica.
-- Evidencia verificable de pérdida de competitividad o erosión sostenida de márgenes.
-- Evidencia de sustitución o desintermediación que afecte materialmente el volumen procesado o la capacidad de monetización.
-- Cambios regulatorios o litigios que reduzcan de forma relevante tarifas o acceso a la red.
+- Que los ingresos futuros reviertan el crecimiento histórico reportado.
+- Que la contracción del FCF persista más allá de la observación TTM disponible.
+- Que la evolución de volúmenes, pagos transfronterizos o transacciones contradiga la tesis de expansión.
+- Que cambios regulatorios o incidentes operativos afecten de forma material las reglas, la confianza o el funcionamiento de la red.
 
 ## 7. Catalizadores y Timeline
 
-El paquete no identifica catalizadores corporativos fechados ni proporciona una guía futura. Los puntos siguientes son **eventos de seguimiento**, no anuncios confirmados:
+| Fecha / periodo | Evento o indicador | Impacto potencial |
+|---|---|---|
+| Próximos periodos de resultados; fecha no especificada | Actualizaciones de ingresos, volúmenes, transacciones transfronterizas y FCF | Permitirían comprobar si continúa el crecimiento y si se recupera o persiste la moderación del FCF. No se identifica una fecha concreta de resultados en el material. |
+| Cotización observada al 01-12-2026 | Precio de mercado y objetivos de analistas | DDD registra una cotización de USD 664,10 y un consenso de precio objetivo de USD 724,54. Los objetivos pueden actualizarse; no se proporciona un catalizador corporativo próximo que explique su evolución. |
+| TTM al 30-09-2026 | Crecimiento de FCF reportado de -5,44% | La evolución en los siguientes periodos ayudaría a determinar si fue una variación transitoria o una tendencia persistente. |
 
-| Fecha esperada | Evento de seguimiento | Impacto potencial | Evidencia o limitación |
-|---|---|---|---|
-| Próximos resultados financieros; fecha no aportada | Comprobar la continuidad del crecimiento de ingresos desde FY 2025 | Positivo si confirma crecimiento comparable; negativo si revela desaceleración persistente | [StockAnalysis — financials](https://stockanalysis.com/stocks/ma/financials/) |
-| Próximos períodos trimestrales; fecha no aportada | Seguir FCF, su conversión y su relación con el beneficio neto | Positivo si se recupera la tendencia; negativo si persiste el descenso | FCF TTM reportado de 16.082 y crecimiento de -5,44% al 2026-09-30 |
-| Próximos períodos trimestrales; fecha no aportada | Vigilar deuda total y liquidez | Potencialmente negativo si aumenta el apalancamiento sin mejora de generación de caja | Deuda reportada de 23.938 y current ratio de 1,01 al 2026-09-30 |
-
-A 2026-11-20, el paquete reporta un consenso de precio objetivo de USD 720,69, con rango de USD 550 a USD 800. No aporta la cotización observada ni una fuente verificable para esas cifras. El rango de analistas es una referencia de mercado, no un catalizador fechado ni una estimación independiente de valor intrínseco.
+Fuente de cotización y consenso: [Yahoo Finance — MA](https://finance.yahoo.com/quote/MA/). Fuente de los indicadores financieros: [Stock Analysis — estados financieros](https://stockanalysis.com/stocks/ma/financials/).
 
 ## 8. Marco de Valoración
 
-No es posible estimar con rigor el valor intrínseco a partir de los datos disponibles. AOIF reporta un PER de 33,21 y un EV/EBITDA de 24,28, pero advierte que no se verificaron la fecha ni la cotización de referencia. El FCF yield figura como 0, sin insumos suficientes para reconstruir o validar el cálculo.
+No es posible estimar un valor intrínseco con la información disponible: faltan proyecciones de flujos de caja, supuestos de crecimiento y márgenes, coste de capital, necesidades de inversión y una metodología de valoración documentada.
 
-### Enfoques apropiados para una evaluación futura
+### Referencias disponibles
 
-1. **Flujo de caja descontado:** proyectar ingresos, márgenes, impuestos, inversión, capital de trabajo y FCF; descontarlos con una tasa coherente con el riesgo del negocio.
-2. **Valoración relativa:** comparar PER, EV/EBITDA y FCF yield con pares relevantes y con el historial propio, usando fechas y definiciones consistentes.
-3. **Análisis de escenarios:** modelar supuestos distintos para crecimiento de transacciones, precios, mezcla de servicios, márgenes, inversión y evolución competitiva.
+| Referencia | Valor | Interpretación y limitación |
+|---|---:|---|
+| Cotización observada | USD 664,10 al 01-12-2026 | Precio observado, no estimación de valor razonable |
+| Consenso de precio objetivo | USD 724,54 | Promedio reportado por DDD; sus supuestos y metodología no están disponibles |
+| Rango de objetivos | USD 550–800 | Extremos usados como anclas de escenarios, no como estimaciones propias de valor intrínseco |
+| PER | 34,61 | Reportado por AOIF; periodo y fecha de referencia no especificados |
+| EV/EBITDA | 25,6 | Reportado por AOIF; periodo y fecha de referencia no especificados |
+| Margen de seguridad | Insuficiente | Evaluación de AOIF; no se acompaña de cálculo de valor intrínseco |
 
-### Sensibilidad y datos requeridos
+### Escenarios de referencia
 
-La sensibilidad debería centrarse en el crecimiento de ingresos, la sostenibilidad de márgenes, la conversión de beneficios en FCF y el impacto de regulación o sustitución sobre la monetización. El paquete no proporciona supuestos suficientes para cuantificar rangos de valor intrínseco, margen de seguridad o sensibilidad por variable.
+DDD presenta dos escenarios para el horizonte del **02-12-2027**, con fecha de análisis **02-12-2026**. Son anclas tomadas del rango de objetivos de analistas, no una valoración fundamental independiente.
 
-Como referencias externas aportadas por el paquete —no como valoración propia—, el rango de objetivos de analistas a 2026-11-20 es USD 550–800, con consenso de USD 720,69. Esos objetivos no prueban que el mercado esté subestimando o sobrestimando el crecimiento del negocio.
+| Escenario | Precio objetivo | Base |
+|---|---:|---|
+| Bajista | USD 550 | Extremo bajo del rango de objetivos observado |
+| Alcista | USD 800 | Extremo alto del rango de objetivos observado |
+
+El consenso medio supera la cotización registrada, pero ello no demuestra infravaloración. El extremo bajo queda por debajo de la cotización y el rango amplio refleja incertidumbre; el paquete no proporciona supuestos que permitan evaluar la calidad de los objetivos. Para una valoración propia sería necesario construir escenarios de volumen, ingresos, márgenes, FCF, coste de capital y valoración terminal, y contrastarlos con una valoración relativa.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cuál es el mercado direccionable, su penetración actual y la oportunidad incremental por producto y geografía?
-2. ¿Cómo se descomponen los ingresos y el crecimiento entre procesamiento, transacciones transfronterizas y servicios complementarios?
-3. ¿Qué series comparables de ingresos, beneficios, FCF y márgenes están disponibles para varios años?
-4. ¿Cuál es la definición y base comparativa del crecimiento de FCF TTM de -5,44% al 2026-09-30?
-5. ¿Qué flujo de caja operativo, capex y beneficios netos permiten medir la conversión de beneficios en caja?
-6. ¿Qué datos de capital invertido, ROIC y reinversión permiten verificar la creación de valor y la cifra de ROIC reportada?
-7. ¿Cómo evolucionan deuda, vencimientos, coste de financiación y liquidez?
-8. ¿Cuál es la evolución de acciones diluidas y de la propiedad de insiders?
-9. ¿Qué métricas de remuneración, independencia del board y asignación de capital respaldan las evaluaciones cualitativas de management?
-10. ¿Qué evidencia cuantitativa existe sobre cuota, aceptación, tarifas y exposición a pagos alternativos?
-11. ¿Cuáles son la cotización, las estimaciones de negocio y los supuestos necesarios para calcular una valoración intrínseca y un margen de seguridad?
+1. ¿Cuál es el tamaño del mercado direccionable y qué proporción está penetrada?
+2. ¿Qué parte del crecimiento de ingresos proviene de volumen de pagos, transacciones transfronterizas, precio, mezcla de productos o servicios?
+3. ¿Qué series verificables sustentan el crecimiento histórico de ingresos y FCF, y cómo se reconcilian con el descenso de FCF de -5,44% TTM?
+4. ¿Cuáles son la definición, el periodo y las fuentes de las métricas AOIF de crecimiento de ingresos, margen operativo, ROIC, PER y EV/EBITDA?
+5. ¿Qué evidencia cuantitativa respalda la cuota de mercado, la amplitud y durabilidad del moat, la aceptación de la red y los efectos de red?
+6. ¿Cómo se distribuyen los ingresos y las transacciones por geografía, producto y tipo de cliente?
+7. ¿Cuál es la exposición a cambios regulatorios en comisiones, reglas de red y tratamiento de pagos?
+8. ¿Qué medidas, incidentes y pérdidas relacionadas con fraude, ciberseguridad o interrupciones operativas son relevantes para evaluar el riesgo de la red?
+9. ¿Cómo se explica el aumento de deuda respecto a FY 2025 y cuáles son sus vencimientos, costes y condiciones?
+10. ¿Qué revelan las series comparables de acciones diluidas sobre recompra, emisión y posible dilución?
+11. ¿Cuáles son los incentivos de la dirección, la participación accionaria de insiders y la composición e independencia del consejo?
+12. ¿Qué supuestos utiliza el consenso de analistas para el rango de USD 550–800, y cómo se comparan con escenarios propios de ingresos, FCF y coste de capital?
 
-**Estado de investigación:** investigación requerida; la evidencia financiera y competitiva disponible no basta para validar una tesis de crecimiento multibagger ni para establecer una valoración propia.
+**Fuentes disponibles en el paquete:** [Stock Analysis — estados financieros](https://stockanalysis.com/stocks/ma/financials/), [Stock Analysis — estadísticas](https://stockanalysis.com/stocks/MA/statistics/) y [Yahoo Finance — MA](https://finance.yahoo.com/quote/MA/). La demás información financiera y competitiva procede de los outputs de investigación DDD y AOIF proporcionados; cuando no se indicó periodo, metodología o enlace, se señala expresamente.
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[AEG|Aegon Ltd.]], [[AIG|American International Group, Inc.]], [[AXP|American Express Company]], [[BSBR|Banco Santander (Brasil) S.A.]], [[BX|Blackstone Inc.]], [[C|Citigroup Inc.]], [[HSBC|HSBC Holdings plc]], [[IBN|ICICI Bank Limited]], [[ING|ING Groep N.V.]], [[ITUB|Itaú Unibanco Holding S.A.]], [[JPM|JPMorgan Chase & Co.]], [[KB|KB Financial Group Inc.]], [[LYG|Lloyds Banking Group plc]]
-- **Same Industry**: [[AXP|American Express Company]]
+- **Same Sector**: [[AEG|Aegon Ltd.]], [[AIG|American International Group, Inc.]], [[AXP|American Express Company]], [[BSBR|Banco Santander (Brasil) S.A.]], [[BX|Blackstone Inc.]], [[C|Citigroup Inc.]], [[HSBC|HSBC Holdings plc]], [[IBN|ICICI Bank Limited]], [[ING|ING Groep N.V.]], [[ITUB|Itaú Unibanco Holding S.A.]], [[JPM|JPMorgan Chase & Co.]], [[KB|KB Financial Group Inc.]], [[LYG|Lloyds Banking Group plc]], [[MFG|Mizuho Financial Group, Inc.]], [[MUFG|Mitsubishi UFJ Financial Group, Inc.]], [[NMR|Nomura Holdings, Inc.]], [[SAN|Banco Santander, S.A.]], [[SPGI|S&P Global Inc.]], [[USB|U.S. Bancorp]], [[V|Visa Inc.]], [[XP|XP Inc.]]
+- **Same Industry**: [[AXP|American Express Company]], [[V|Visa Inc.]]
