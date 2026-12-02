@@ -1212,3 +1212,173 @@ events:
   event_type: research:force_reprocess
   source: research_worker
   timestamp: '2026-12-02T08:08:03.600803'
+- data:
+    error: 'Failed to parse JSON at line 165, column 3: Expecting '','' delimiter'
+    event_evidence: null
+    event_type: monthly
+    forced: true
+    opp_id: OPP-20261023-036
+    ticker: CCL
+  event_type: research:failed
+  source: research_worker
+  timestamp: '2026-12-02T08:15:32.718787'
+- data:
+    classification: ciclica
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 4
+    input_snapshot_sha256: 67afb5131e083ff2280bc53da5e372e136ff61bd8359614f5ee1ec971390cb3b
+    opp_id: OPP-20261023-037
+    original_status: UNDER_RESEARCH
+    score: 46
+    strategy_version: positive_fundamentals_v1
+    ticker: CDE
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-02T08:17:22.692607'
+- data:
+    classification: quality_at_fair_price
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 4
+    input_snapshot_sha256: 27c74cd846fe97046be373bbf1aeda99bf5e593b35cf739e4ba6d71e17daccf8
+    opp_id: OPP-20261023-038
+    original_status: UNDER_RESEARCH
+    score: 56
+    strategy_version: positive_fundamentals_v1
+    ticker: CEG
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-02T08:19:14.063471'
+- data:
+    classification: quality_at_fair_price
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 4
+    input_snapshot_sha256: 978df527ba1c176b90fb0092fd9c91e31248110b976a16752774a391af8b9fe7
+    opp_id: OPP-20261023-039
+    original_status: UNDER_RESEARCH
+    score: 62
+    strategy_version: positive_fundamentals_v1
+    ticker: CL
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-02T08:20:58.133668'
+- data:
+    classification: compounder
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 3
+    input_snapshot_sha256: 2b20816ffc5e4a525d55f3e07b79c069c5735abf5f6a31005c8f14c9abed77e8
+    opp_id: OPP-20261023-040
+    original_status: UNDER_RESEARCH
+    score: 58
+    strategy_version: positive_fundamentals_v1
+    ticker: CLS
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-02T08:22:46.013631'
+- data:
+    classification: ciclica
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 4
+    input_snapshot_sha256: 51c5fae6ee1d5ba0a8acb6007b07d60892b9b92d30397f38523dd15d7ce6fdde
+    opp_id: OPP-20261023-041
+    original_status: UNDER_RESEARCH
+    score: 57
+    strategy_version: positive_fundamentals_v1
+    ticker: COP
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-02T08:24:31.055259'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MB-COP
+    ticker: COP
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2026-12-02T08:24:52.065563'
+- data:
+    classification: Research requerido; productor integrado en la cadena de hidrocarburos,
+      con resultados sensibles a condiciones de mercado.
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 4
+    input_snapshot_sha256: e2defff8f00d42c923d664e3624f31ce52b6c1ab4c58a0ecff484700004cd708
+    opp_id: OPP-MB-COP
+    original_status: UNDER_RESEARCH
+    score: 55
+    strategy_version: '1.5'
+    ticker: COP
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-02T08:26:09.526989'
+- data:
+    classification: compounder
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 4
+    input_snapshot_sha256: 93a467920bf66810655a557dd8b3b200e39a2e3918e8b21dfb674c9f04685912
+    opp_id: OPP-20261023-042
+    original_status: UNDER_RESEARCH
+    score: 70
+    strategy_version: positive_fundamentals_v1
+    ticker: COST
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-02T08:27:53.085049'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MB-COST
+    ticker: COST
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2026-12-02T08:28:13.842001'
+- data:
+    classification: Research requerido; oportunidad de crecimiento por validar
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 4
+    input_snapshot_sha256: 034e7ecb4fb5dcb1fe67003eb2f731fdbdd8125f89b9e70bb623091ba013e7aa
+    opp_id: OPP-MB-COST
+    original_status: UNDER_RESEARCH
+    score: 62
+    strategy_version: '1.5'
+    ticker: COST
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-02T08:29:34.341440'
+- data:
+    classification: compounder_castigado
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 4
+    input_snapshot_sha256: abe5a5762d9b5b8897d3d876252d5774e573684785b0856438763918728f52e0
+    opp_id: OPP-20261023-001
+    original_status: UNDER_RESEARCH
+    score: 63
+    strategy_version: positive_fundamentals_v1
+    ticker: CRM
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-02T08:31:28.784154'

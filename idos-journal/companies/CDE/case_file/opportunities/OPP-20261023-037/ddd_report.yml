@@ -1,74 +1,116 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - La actividad minera expone estructuralmente a CDE a precios de metales, geología,
-    costos, ejecución y riesgos regulatorios.
-  - Las métricas TTM favorables reportadas no demuestran por sí solas la sostenibilidad
-    de la generación de caja o del crecimiento.
-  - La brecha entre la cotización y los objetivos de analistas no demuestra infravaloración
-    porque dichos objetivos no son una valoración independiente.
-  - La clasificación cíclica es más adecuada que compounder, deep value o turnaround
-    con la evidencia disponible.
-  - La observación financiera de fcf reporta 1160000000.0 para TTM con period_end_date
-    2026-06-30; selected_source stockanalysis.com; source_url https://stockanalysis.com/stocks/CDE/statistics/;
-    unidad provider_financial_currency.
-  - La observación financiera de operating_margin_pct reporta 34.88 para TTM con period_end_date
-    2026-06-30; selected_source stockanalysis.com; source_url https://stockanalysis.com/stocks/CDE/statistics/;
-    unidad percentage_points.
-  - La observación financiera de revenue_growth_pct reporta 117.26 para TTM con period_end_date
-    2026-06-30; selected_source stockanalysis.com; source_url https://stockanalysis.com/stocks/cde/financials/;
-    unidad percentage_points.
-  - 'La cotización proporcionada es USD 11.704999923706055 con fecha 2026-11-19 y
-    fuente yfinance: https://finance.yahoo.com/quote/CDE/.'
-  - 'El consenso de objetivos proporcionado es USD 21.32, con rango bajo USD 16.0
-    y alto USD 27.0, observado el 2026-11-20; fuentes stockanalysis: https://stockanalysis.com/stocks/cde/forecast/
-    y yfinance: https://finance.yahoo.com/quote/CDE/.'
+  - La categoría principal más adecuada es cíclica porque el modelo aportado es minero
+    y está expuesto a los precios de los metales y a riesgos de operación.
+  - La cotización observada de USD 13,21 es inferior al consenso de objetivos observado
+    de USD 21,32 y al rango de USD 16 a USD 27; esas referencias no constituyen una
+    valoración independiente.
+  - El FCF TTM reportado y el margen operativo TTM reportado no bastan, sin desglose
+    ni reconciliación, para concluir que la generación de caja sea sostenible.
+  - La ausencia de evidencia verificable sobre reservas, deuda, costos, asignación
+    de capital y ventajas competitivas limita la confianza de la tesis.
+  - El rating de riesgos ESG refleja riesgos generales propios de la minería y no
+    afirma incidentes específicos de Coeur Mining.
   preguntas_abiertas:
-  - ¿Cuáles son la deuda neta, caja disponible, vencimientos, covenants y obligaciones
-    de cierre al último período?
-  - ¿Qué explica el FCF TTM reportado y cómo se reconcilia con estados financieros
-    primarios, capex de sostenimiento y capital de trabajo?
-  - ¿Cuáles son la producción, costos unitarios, leyes, reservas, recursos y vida
-    útil de cada operación?
-  - ¿Qué proporción del crecimiento de ingresos proviene de precio, volumen, mezcla
-    o cambios de perímetro?
-  - ¿Cuál es la sensibilidad de resultados y valor de activos a precios de oro, plata,
-    zinc y plomo?
-  - ¿Qué evidencia existe sobre asignación de capital, dilución, adquisiciones y desempeño
-    de la dirección a través del ciclo?
-  - ¿Cuáles son los principales riesgos ambientales, de seguridad, comunitarios, permisos
-    y concentración de clientes o proveedores?
-catalizadores_previos: &id001 []
-clasificacion_oportunidad:
-  categoria: ciclica
-  categorias_descartadas: 'Deep Value es una alternativa cercana, pero no hay datos
-    suficientes de balance, deuda, múltiplos o valor de activos para acreditar una
-    infravaloración fundamental. Turnaround no queda sustentada: las observaciones
-    disponibles no documentan un declive operativo ni un plan de recuperación. Compounder
-    y Compounder castigado se descartan por falta de evidencia de moat durable y de
-    retornos compuestos consistentes. Distressed no se puede afirmar sin información
-    suficiente sobre deuda y liquidez. Special Situation, Hype, Value Trap y Quality
-    at Fair Price tampoco están demostradas por la evidencia disponible.'
-  justificacion: 'Coeur Mining es un productor de oro y plata: sus ingresos, márgenes
-    y valor económico dependen en gran medida de precios de metales, leyes del mineral,
-    costos de extracción y ejecución operativa. La evidencia financiera proporcionada
-    muestra crecimiento TTM elevado y margen operativo positivo, pero no basta para
-    demostrar una ventaja competitiva durable ni un perfil de compounder. La cotización
-    también está expuesta a la volatilidad de commodities y a riesgos propios de activos
-    mineros.'
-comparativa_catalizadores: []
-dominio_business_quality:
-  analisis: La actividad minera y la cartera de operaciones en Estados Unidos, Canadá
-    y México pueden diversificar parcialmente la exposición a un solo activo o jurisdicción,
-    pero no eliminan los riesgos de geología, ejecución, permisos y precios de metales.
-    El modelo de productor y vendedor a terceros está descrito en el perfil entregado;
-    no se aportan datos para cuantificar concentración de clientes, calidad de reservas,
-    costos relativos, vida útil de minas o barreras competitivas. No hay evidencia
-    suficiente para afirmar un moat durable.
-  rating: regular
-dominio_catalizadores:
+  - ¿Cuál es la deuda bruta y neta, la caja disponible, el calendario de vencimientos
+    y el costo de financiación?
+  - ¿Cómo se reconcilia el FCF TTM reportado con flujo operativo, capex de sostenimiento,
+    capex de crecimiento y capital de trabajo?
+  - ¿Qué producción, costos unitarios, recuperación, precios realizados y guía reportó
+    la compañía en sus últimos resultados primarios?
+  - ¿Cuáles son las reservas y recursos auditados, la vida de mina por activo y los
+    supuestos de precios usados para estimarlos?
+  - ¿Qué proporción de ventas y costos está expuesta a cada metal, moneda, jurisdicción
+    y contraparte?
+  - ¿Qué incidentes, pasivos ambientales, obligaciones de cierre, permisos o compromisos
+    comunitarios materiales existen?
+  - ¿Qué historial verificable tiene la dirección en asignación de capital, adquisiciones,
+    retornos de proyectos y dilución?
+  - ¿Qué metodología, fecha de publicación y supuestos sustentan los objetivos de
+    analistas observados?
+catalizadores_previos: &id001
 - descripcion: Confirmación de generación de caja y márgenes en reportes posteriores,
     con desglose de producción, costos, capex y capital de trabajo.
+  generated_at: '2026-11-20T11:48:25.450769-03:00'
+  horizonte: corto
+  impacto: alto
+  nivel_confianza: bajo
+  opp_id: OPP-20261023-037
+  probabilidad_anterior: 45
+- descripcion: Actualización verificable de reservas, vida de mina y planes de producción
+    que mejore la visibilidad de flujos futuros.
+  generated_at: '2026-11-20T11:48:25.450769-03:00'
+  horizonte: medio
+  impacto: medio
+  nivel_confianza: bajo
+  opp_id: OPP-20261023-037
+  probabilidad_anterior: 40
+- descripcion: Mejora o deterioro persistente del precio realizado de los metales
+    que cambie las expectativas de rentabilidad del sector.
+  generated_at: '2026-11-20T11:48:25.450769-03:00'
+  horizonte: medio
+  impacto: alto
+  nivel_confianza: bajo
+  opp_id: OPP-20261023-037
+  probabilidad_anterior: 50
+clasificacion_oportunidad:
+  categoria: ciclica
+  categorias_descartadas: 'Deep Value: no hay evidencia suficiente de activos infravalorados
+    ni de múltiplos comparables para sostener esa clasificación. Turnaround: no se
+    proporciona evidencia de declive operativo ni un plan verificable de recuperación.
+    Compounder o Compounder castigado: no se ha documentado una ventaja competitiva
+    duradera ni una trayectoria de reinversión y retornos que justifique esa categoría.
+    Distressed: no hay datos suficientes de deuda o liquidez para evaluar solvencia;
+    tampoco evidencia positiva de problemas inminentes. Las demás categorías no describen
+    mejor el modelo cíclico aportado.'
+  justificacion: La compañía es una productora de oro y plata cuya rentabilidad depende
+    de los precios de los metales, los costos de extracción y la continuidad operativa
+    de sus minas. El material aportado la clasifica como cíclica y describe un modelo
+    minero expuesto a esos factores. La información financiera disponible es insuficiente
+    para establecer una valoración independiente o concluir que exista una dislocación
+    específica del ciclo.
+comparativa_catalizadores:
+- delta_pct: 0
+  descripcion: Confirmación de generación de caja y márgenes en reportes posteriores,
+    con desglose de producción, costos, capex y capital de trabajo.
+  estado: vigente
+  nota_comparacion: La observación financiera disponible incluye FCF y margen operativo
+    TTM de una sola fuente, pero no el desglose operativo requerido ni evidencia primaria
+    que confirme su sostenibilidad. No se considera cumplido.
+  probabilidad_actual: 45
+  probabilidad_anterior: 45
+- delta_pct: 0
+  descripcion: Actualización verificable de reservas, vida de mina y planes de producción
+    que mejore la visibilidad de flujos futuros.
+  estado: vigente
+  nota_comparacion: No se aporta una actualización verificable de reservas, vida de
+    mina o planes de producción; se mantiene vigente sin cambio de probabilidad.
+  probabilidad_actual: 40
+  probabilidad_anterior: 40
+- delta_pct: 0
+  descripcion: Mejora o deterioro persistente del precio realizado de los metales
+    que cambie las expectativas de rentabilidad del sector.
+  estado: vigente
+  nota_comparacion: No se aportan series de precios realizados ni datos de cobertura
+    que permitan comprobar una mejora o deterioro persistente; se mantiene vigente.
+  probabilidad_actual: 50
+  probabilidad_anterior: 50
+dominio_business_quality:
+  analisis: El modelo descrito comprende exploración, extracción, procesamiento y
+    venta de metales a terceros, con exposición a ciclos de commodities y riesgos
+    propios de operar minas. La actividad minera puede beneficiarse de una base de
+    activos y conocimiento operativo, pero no se aporta evidencia verificable sobre
+    costos relativos, reservas, leyes minerales, vida de mina, recuperación metalúrgica,
+    contratos o ventajas competitivas que permita afirmar que Coeur posee un moat
+    durable. La diversificación geográfica y de metales que sugiere el perfil aportado
+    puede reducir algunas concentraciones, pero no elimina riesgos comunes de precios,
+    costos y ejecución.
+  rating: regular
+dominio_catalizadores:
+- descripcion: Resultados posteriores con desglose de producción, precios realizados,
+    costos, capex y capital de trabajo que confirmen o refuten la persistencia de
+    la generación de caja.
   horizonte: corto
   impacto: alto
   nivel_confianza: bajo
@@ -79,107 +121,107 @@ dominio_catalizadores:
   impacto: medio
   nivel_confianza: bajo
   probabilidad_pct: 40
-- descripcion: Mejora o deterioro persistente del precio realizado de los metales
-    que cambie las expectativas de rentabilidad del sector.
+- descripcion: Persistencia de cambios en precios realizados de oro y plata que altere
+    las expectativas de rentabilidad.
   horizonte: medio
   impacto: alto
   nivel_confianza: bajo
   probabilidad_pct: 50
 dominio_esg_supply_chain:
-  analisis: La minería implica riesgos materiales de seguridad, agua, relaves, biodiversidad,
-    emisiones, relaciones comunitarias, permisos y cierre de minas. El perfil recibido
-    ubica operaciones en Estados Unidos, Canadá y México y señala ventas a terceros,
-    incluidos refinadores y fundiciones, bajo acuerdos de offtake; no aporta evidencia
-    primaria sobre incidentes, desempeño ambiental, concentración de proveedores o
-    clientes, trazabilidad de concentrados ni términos contractuales. La calificación
-    refleja riesgos sectoriales y falta de datos, no una constatación de incumplimientos.
+  analisis: La minería está expuesta, por la naturaleza de la actividad, a riesgos
+    ambientales, de seguridad y salud laboral, uso de agua y energía, relaves, permisos,
+    relaciones comunitarias y cierre de minas. El material no incluye incidentes,
+    auditorías, métricas ESG, estado de permisos ni datos de proveedores, fundiciones
+    o contratos de venta; por tanto, no se atribuyen incidentes concretos a la compañía.
+    La dependencia de infraestructura, insumos, mano de obra especializada y compradores
+    terceros es una consideración del modelo, pendiente de verificar para CDE.
   rating: medio_riesgo
 dominio_financial_health:
-  analisis: La evidencia proporcionada reporta FCF TTM de 1.160 millones de USD al
-    2026-06-30, con fuente única stockanalysis.com y unidad indicada como moneda financiera
-    del proveedor; el contexto señala USD, pero no aporta una conciliación primaria
-    ni desglose. También reporta margen operativo TTM de 34,88% al 2026-06-30. Estos
-    datos son favorables como observaciones puntuales, no prueban sostenibilidad.
-    No se han proporcionado valores verificables de deuda, liquidez, vencimientos,
-    caja, capex ni obligaciones de cierre; la salud del balance no puede calificarse
-    como fuerte.
+  analisis: La evidencia estructurada reporta FCF TTM de 1.210.000.000 en moneda financiera
+    del proveedor, seleccionada de stockanalysis.com, con período terminado el 2026-09-30;
+    reporta también margen operativo TTM de 30,18% para el mismo período y fuente.
+    Son observaciones de una sola fuente y no se aportan en esta entrada saldo de
+    caja, deuda, vencimientos, capex detallado ni conciliación del flujo de caja.
+    Por ello, no se puede verificar la calidad, recurrencia o sostenibilidad de la
+    caja, ni evaluar de forma suficiente el apalancamiento o la solvencia. No se denomina
+    ajustado al FCF reportado.
   rating: adecuada
 dominio_growth:
-  analisis: El crecimiento de ingresos TTM reportado es 117,26% al 2026-06-30, según
-    stockanalysis.com. Es una observación retrospectiva de una sola fuente y no permite
-    inferir crecimiento orgánico futuro ni separar volumen, precio, mezcla o cambios
-    de perímetro. No hay información suficiente sobre planes de expansión, reservas,
-    producción prevista o cronograma de proyectos para estimar visibilidad.
+  analisis: El crecimiento de una minera puede proceder de expansión, exploración,
+    adquisiciones, mejoras operativas o precios de metales, pero no se aportan planes
+    de producción, cronogramas de proyectos, reservas actualizadas ni guía empresarial.
+    La observación de crecimiento de ingresos de stockanalysis.com es 111,69% TTM
+    al 2026-09-30; la entrada marca valores de yfinance como no comparables por diferencias
+    de período, unidad o corte. Un crecimiento histórico reportado no permite inferir
+    crecimiento orgánico futuro ni separar volumen, precio y adquisiciones.
   rating: moderado
 dominio_management:
-  analisis: No hay evidencia aportada sobre historial de asignación de capital, remuneración,
-    compras o ventas de activos, dilución, cumplimiento de objetivos o alineación
-    accionaria. No corresponde atribuir mérito o deficiencias a la dirección sin esos
-    datos. La evaluación queda limitada y requiere revisar reportes corporativos y
-    decisiones de capital a través del ciclo.
+  analisis: No se aportan datos verificables sobre dirección, compensación, compras
+    o ventas de insiders, historial de adquisiciones, retornos sobre capital o decisiones
+    de asignación de capital. La falta de evidencia impide evaluar positivamente o
+    negativamente el track record; el rating refleja esa limitación, no una conclusión
+    de mala gestión.
   rating: regular
 dominio_riesgos:
 - impacto: alto
   probabilidad: media
-  riesgo: Caída de precios de oro y plata o deterioro de precios de metales asociados,
-    con efecto en ingresos, márgenes y valor de reservas.
+  riesgo: Caída de precios del oro o la plata y deterioro de precios realizados, con
+    presión directa sobre ingresos y márgenes.
 - impacto: alto
   probabilidad: media
-  riesgo: Aumento de costos, interrupciones, menor ley del mineral o fallas de ejecución
-    en operaciones mineras.
+  riesgo: Costos de operación, energía, mano de obra o insumos superiores a lo esperado,
+    o ejecución minera inferior a los planes.
 - impacto: alto
   probabilidad: media
-  riesgo: Necesidades de capital, deuda o compromisos de cierre no evaluables por
-    falta de datos de balance y vencimientos.
+  riesgo: Interrupciones operativas, accidentes, fallas de equipos o problemas de
+    procesamiento en activos mineros.
 - impacto: alto
   probabilidad: media
-  riesgo: Cambios regulatorios, permisos, litigios, incidentes ambientales o conflictos
-    comunitarios en jurisdicciones operativas.
+  riesgo: Reservas, vida de mina o proyectos de expansión insuficientemente demostrados
+    para respaldar producción futura.
 - impacto: alto
   probabilidad: media
-  riesgo: 'Reversión de resultados recientes: crecimiento de ingresos o flujo de caja
-    no recurrente o impulsado por factores cíclicos.'
+  riesgo: Riesgos ambientales, regulatorios, comunitarios o de cierre de minas que
+    ocasionen costos, retrasos o restricciones operativas.
 - impacto: medio
-  probabilidad: media
-  riesgo: Concentración de operaciones, clientes, fundiciones o proveedores críticos
-    no cuantificada en la evidencia recibida.
+  probabilidad: alta
+  riesgo: Calidad o comparabilidad insuficiente de la información financiera usada
+    para extrapolar generación de caja y fortaleza del balance.
 error_mercado:
   catalizador_cambio:
-    descripcion: Confirmación en reportes futuros de que la generación de caja y el
-      margen operativo se sostienen, acompañada de información verificable sobre costos,
-      producción, inversión y balance. Un resultado aislado no sería suficiente para
-      establecer persistencia.
+    descripcion: Publicación de resultados posteriores con desglose verificable de
+      producción, precios realizados, costos, capex y capital de trabajo, que permita
+      comprobar si la generación de caja es sostenible. No se ha aportado evidencia
+      de que ese evento ya haya ocurrido o de sus resultados.
     horizonte: corto
     impacto: alto
     probabilidad_pct: 45
   conclusion_error_valoracion: INCIERTO
-  consenso_actual: La cotización observada fue USD 11,705 al 2026-11-19. El consenso
-    de objetivos aportado, observado el 2026-11-20, es USD 21,32, con rango de USD
-    16 a USD 27. La diferencia entre cotización y objetivos sugiere una brecha de
-    expectativas, pero los objetivos de analistas no son una valoración independiente
-    ni garantizan convergencia. No se aportan múltiplos actuales completos para inferir
-    qué escenario está descontando el mercado; por tanto, no es posible caracterizarlo
-    con precisión.
-  hipotesis_contraria: 'El mercado podría estar descontando riesgos de ciclo de metales,
-    costos, ejecución minera, necesidades de inversión o incertidumbre sobre la duración
-    de resultados recientes. En sentido contrario, puede estar subestimando la posibilidad
-    de que márgenes y generación de caja se mantengan si los precios realizados y
-    la operación son favorables. La observación de FCF TTM elevada y crecimiento de
-    ingresos TTM no basta para distinguir entre mejora estructural y efectos de precio,
-    base de comparación u otros factores: no se dispone de detalle suficiente para
-    atribuirlos.'
-  razonamiento: 'La brecha entre cotización y rango de objetivos es observable, pero
-    no prueba que exista un error explotable: los objetivos son referencias de analistas,
-    no una valoración independiente, y faltan datos de reservas, producción, costos,
-    balance, inversiones y sensibilidad a los metales. El pensamiento de segundo nivel
-    exige considerar que el descuento aparente podría compensar riesgos cíclicos y
-    operativos que no están cuantificados en la evidencia recibida.'
-generated_at: '2026-11-20T11:48:25.450769-03:00'
+  consenso_actual: La cotización observada es USD 13,21 al 2026-12-01. El consenso
+    de precio objetivo reportado es USD 21,32, con rango observado de USD 16 a USD
+    27 al 2026-12-02. Son referencias de proveedores, no una valoración independiente
+    ni una garantía de precio. No se aportan múltiplos actuales comparables, por lo
+    que no puede determinarse qué escenario implícito reflejan.
+  hipotesis_contraria: Una hipótesis contraria es que la brecha entre la cotización
+    y los objetivos observados refleje un mercado que descuenta riesgos operativos,
+    de costos, capital de trabajo o precios de metales que los objetivos no capturan
+    plenamente. La hipótesis opuesta es que el mercado esté sobreponderando riesgos
+    transitorios y subestimando la capacidad de generar caja si los precios realizados
+    y la operación se mantienen favorables. La evidencia entregada no permite discriminar
+    entre ambas.
+  razonamiento: 'La diferencia entre la cotización observada y el consenso de objetivos
+    es llamativa, pero no basta para identificar un error aprovechable: faltan datos
+    operativos y de valoración, y los objetivos no son una valoración independiente.
+    Bajo pensamiento de segundo nivel, también es posible que el consenso de analistas
+    no refleje plenamente riesgos mineros o que el precio de mercado exagere riesgos
+    transitorios. No hay base suficiente para afirmar cuál interpretación es correcta.'
+generated_at: '2026-12-02T08:16:01.837815-03:00'
 integridad_tesis:
   flags: []
-  reason: No se aporta evidencia verificable de que se haya vulnerado alguna de las
-    nueve condiciones de invalidación. Esto no acredita la ausencia de esos riesgos;
-    faltan datos para evaluarlos plenamente.
+  reason: No hay evidencia aportada de pérdida del moat, destrucción de capital por
+    la dirección, fin del crecimiento estructural, fraude, insolvencia, riesgo regulatorio
+    extremo, posición inoperable, riesgo de exclusión bursátil o dislocación severa
+    de mercado. La tesis continúa activa, con limitaciones importantes de evidencia.
   thesis_active: true
 opinion_valoracion: justo
 opp_id: OPP-20261023-037
@@ -198,16 +240,16 @@ prompt_inputs:
   insider_ownership: 0
   name: Coeur Mining, Inc.
   operating_margin: 30.18
-  pe_ratio: 15.03
+  pe_ratio: 16.22
   products: ''
   revenue: 3600000000.0
   revenue_growth: 111.69
-  roic: 7.06
+  roic: 10.74
   sector: Basic Materials
   ticker: CDE
 ratios_investigados: []
 research_input_snapshot:
-  analysis_as_of_date: '2026-11-20'
+  analysis_as_of_date: '2026-12-02'
   business_model: Coeur Mining, Inc. operates as a gold and silver producer in the
     United States, Canada, and Mexico. The company operates through Palmarejo, Rochester,
     Kensington, Wharf, Silvertip, and Las Chispas segments. It explores for gold,
@@ -218,13 +260,330 @@ research_input_snapshot:
     in 1928 and is headquartered in Chicago, Illinois.
   capital_allocation: N/A
   ceo_tenure: 0
-  current_price: 11.704999923706055
-  current_price_as_of_date: '2026-11-19'
+  current_price: 13.210000038146973
+  current_price_as_of_date: '2026-12-01'
   current_price_source: yfinance
   debt_maturity_profile: N/A
   debt_to_equity: 0.07
   excess_return_roic_wacc: null
-  existing_wiki: ''
+  existing_wiki: '## 1. Visión General de la Compañía
+
+
+    Coeur Mining, Inc. (CDE) es un productor minero de oro y plata con operaciones
+    en Estados Unidos, Canadá y México. Explora, desarrolla, extrae y procesa yacimientos,
+    y vende productos y concentrados con contenido de oro y plata a refinadores y
+    fundiciones. La actividad pertenece al sector minero y está expuesta a los ciclos
+    de precios de los metales y a riesgos propios de operar minas.
+
+
+    La clasificación de inversión aportada es **cíclica**. La diversificación geográfica
+    puede reducir parcialmente la dependencia de una sola jurisdicción, pero no elimina
+    la exposición común a los precios de los metales, los costos y la ejecución operativa.
+    Entre las compañías relacionadas del sector están [[AEM]], [[B]], [[BHP]] y [[DOW]];
+    la relevancia competitiva concreta de cada una no se ha establecido con la evidencia
+    disponible.
+
+
+    ## 2. Modelo de Negocio y Posición Competitiva
+
+
+    **Cadena de valor:** exploración y desarrollo de yacimientos; obtención de permisos
+    y construcción de infraestructura; extracción; trituración y procesamiento; venta
+    a refinadores y fundiciones.
+
+
+    **Principales drivers de ingresos y márgenes:**
+
+
+    - Precios del oro y la plata, además de la exposición a otros metales asociada
+    a sus operaciones.
+
+    - Volumen y composición de la producción.
+
+    - Ley del mineral y tasas de recuperación.
+
+    - Costos operativos, capex y continuidad de las operaciones.
+
+    - Ejecución de planes mineros y disponibilidad de infraestructura.
+
+
+    La ventaja competitiva potencial descansa en sus activos mineros, permisos, conocimiento
+    geológico, infraestructura y experiencia operativa. La evaluación aportada caracteriza
+    el moat como **estrecho** y a CDE como un **retador** en una industria intensiva
+    en capital y cíclica. No hay evidencia suficiente para concluir que esas ventajas
+    se traduzcan en poder de fijación de precios o retornos sostenibles.
+
+
+    La competencia incluye a otros productores expuestos a los mismos ciclos de metales.
+    [[AEM]], [[B]] y [[BHP]] pueden servir como referencias sectoriales generales,
+    pero no se aportó una comparación operativa o financiera directa.
+
+
+    ## 3. Perfil Financiero
+
+
+    Las cifras siguientes son las reportadas en los inputs de investigación. No se
+    proporcionaron estados financieros primarios ni una conciliación entre las métricas;
+    deben considerarse **pendientes de verificación**.
+
+
+    | Métrica | Valor reportado | Período / fecha | Observaciones |
+
+    |---|---:|---|---|
+
+    | Crecimiento de ingresos TTM | 117,26% | TTM al 2026-06-30 | Atribuido a StockAnalysis;
+    fuente única según DDD. |
+
+    | Crecimiento de ingresos | 111,69% | Sin fecha especificada en AOIF | Discrepa
+    del valor TTM reportado por DDD; períodos y definiciones no aclarados. |
+
+    | Margen operativo | 30,18% | Sin fecha especificada en AOIF | No se aportan estados
+    primarios ni desglose. |
+
+    | ROIC | 7,06% | Sin fecha especificada en AOIF | Definición y período no indicados.
+    |
+
+    | FCF TTM | USD 1.160 millones | TTM al 2026-06-30 | Reportado por StockAnalysis;
+    no está reconciliado con flujo operativo y capex. |
+
+    | FCF yield | 0% | Sin fecha especificada en AOIF | No se indica metodología;
+    su relación con el FCF TTM reportado no está explicada. |
+
+    | PER | 15,03 | Sin fecha especificada en AOIF | Referencia no fechada y metodología
+    no especificada. |
+
+    | EV/EBITDA | 6,69 | Sin fecha especificada en AOIF | Referencia no fechada y
+    metodología no especificada. |
+
+
+    AOIF califica la tendencia financiera como **mejorando**, pero advierte que faltan
+    períodos y definiciones comparables. DDD califica la salud financiera como **adecuada**,
+    aunque señala que las cifras favorables de FCF no prueban por sí solas su sostenibilidad.
+
+
+    **Estructura de capital:** no se proporcionaron datos verificables sobre caja,
+    deuda neta, vencimientos, covenants, necesidades de financiación ni obligaciones
+    de cierre. Por ello, no es posible evaluar plenamente liquidez, apalancamiento
+    o flexibilidad financiera.
+
+
+    ## 4. Management y Gobierno Corporativo
+
+
+    La evaluación disponible califica la calidad del management como **regular**,
+    la asignación de capital como **neutral** y el alineamiento de insiders como **débil**.
+    Estas valoraciones son preliminares: no se aportaron datos sobre historial de
+    inversión y venta de activos, remuneración, dilución, tenencia accionaria de insiders
+    o transacciones de directivos.
+
+
+    Tampoco hay información suficiente sobre la composición, independencia, experiencia
+    o supervisión del board. No es posible extraer una conclusión firme sobre la calidad
+    del gobierno corporativo sin revisar documentación corporativa y reportes primarios.
+
+
+    ## 5. Tesis de Inversión
+
+
+    La tesis potencial es la exposición cíclica a un productor de oro y plata con
+    activos en Estados Unidos, Canadá y México. Si los precios de los metales y la
+    ejecución operativa fueran favorables, y si CDE sostuviera márgenes y generación
+    de caja, la compañía podría beneficiarse de mejores resultados financieros. La
+    cartera geográfica podría aportar diversificación parcial.
+
+
+    **Evidencia disponible, con reservas:**
+
+
+    - Se reportan crecimiento de ingresos TTM de 117,26% y FCF TTM de USD 1.160 millones
+    al 2026-06-30, según StockAnalysis citado en DDD. La fuente es única y las métricas
+    no están reconciliadas con estados financieros primarios.
+
+    - AOIF reporta margen operativo de 30,18% y ROIC de 7,06%, pero sin fecha, definición
+    ni período especificados.
+
+    - El caso dependería de confirmar que la generación de caja y los márgenes persisten
+    al considerar capex de sostenimiento, capex de expansión y capital de trabajo.
+
+
+    La valoración aportada es **justa**, pero también se indica que no puede determinarse
+    un valor intrínseco independiente ni un margen de seguridad suficiente con los
+    datos disponibles. En consecuencia, la tesis es condicional, no una conclusión
+    de infravaloración demostrada.
+
+
+    ## 6. Riesgos y Contra-Tesis
+
+
+    **Caso bajista:** la cotización podría reflejar riesgos que no quedan capturados
+    por las cifras TTM reportadas. Una caída del oro o la plata, el aumento de costos
+    o problemas en las operaciones podrían reducir márgenes y caja; la inversión necesaria
+    para sostener o desarrollar minas podría limitar el flujo disponible. Sin datos
+    de deuda neta y obligaciones de cierre, tampoco se puede descartar que la flexibilidad
+    financiera sea menor de lo que sugieren las métricas favorables.
+
+
+    | Riesgo | Impacto / probabilidad aportados | Implicación |
+
+    |---|---|---|
+
+    | Caída o volatilidad de los precios del oro y la plata | Alto / media | Menores
+    ingresos, márgenes y valor económico de la producción. |
+
+    | Aumento de costos, interrupciones, menores leyes o fallas de ejecución | Alto
+    / media | Menor producción o rentabilidad y posibles necesidades adicionales de
+    capital. |
+
+    | Riesgos de seguridad, agua, relaves, biodiversidad, emisiones y relaciones comunitarias
+    | Exposición material; calificada como “medio_riesgo” en ESG | Posibles interrupciones,
+    costos, obligaciones o restricciones operativas; no se aportaron datos específicos
+    por activo. |
+
+    | Deuda, vencimientos y obligaciones de cierre no verificados | Sin evaluación
+    cuantitativa | Impide medir adecuadamente solvencia, liquidez y pasivos de largo
+    plazo. |
+
+    | Sostenibilidad del FCF reportado no demostrada | Incertidumbre | El FCF TTM
+    podría no representar la caja recurrente después de capex de sostenimiento y otros
+    usos. |
+
+
+    **Triggers de falsación que conviene vigilar:** deterioro persistente de producción,
+    leyes, recuperación o costos; incapacidad de sostener márgenes y caja tras incluir
+    capex; o evidencia de que la deuda y las obligaciones de cierre reducen materialmente
+    la flexibilidad financiera. No se aportaron umbrales cuantitativos para estos
+    triggers.
+
+
+    DDD indica que no se identificaron flags de invalidación de la tesis, pero aclara
+    que esto no demuestra que tales condiciones no existan.
+
+
+    ## 7. Catalizadores y Timeline
+
+
+    | Catalizador | Horizonte / fecha | Impacto potencial | Evidencia y limitaciones
+    |
+
+    |---|---|---|---|
+
+    | Próximos reportes que confirmen producción, costos, capex, márgenes y generación
+    de caja | Corto plazo; sin fecha concreta aportada | Alto | Catalizador condicionado
+    a que los resultados sean sostenibles y verificables con reportes primarios. Probabilidad
+    estimada en DDD: 45%, con confianza baja. |
+
+    | Actualización verificable de reservas, vida de mina y planes de producción |
+    Medio plazo; sin fecha concreta aportada | Medio | Podría mejorar la visibilidad
+    de flujos futuros. Probabilidad estimada en DDD: 40%, con confianza baja. |
+
+
+    No se proporcionaron fechas de publicación de resultados, calendarios operativos
+    ni eventos corporativos específicos. Las probabilidades anteriores son estimaciones
+    del análisis aportado, no frecuencias observadas ni previsiones verificadas.
+
+
+    ## 8. Marco de Valoración
+
+
+    La valoración más apropiada debería combinar:
+
+
+    1. **Escenarios de flujo de caja**, con producción, precios de metales, costos,
+    capex de sostenimiento y expansión, impuestos y capital de trabajo por operación.
+
+    2. **Valoración de activos mineros**, incorporando reservas, vida de mina, riesgos
+    de ejecución y obligaciones de cierre.
+
+    3. **Múltiplos comparables**, como EV/EBITDA, interpretados en contexto de ciclo
+    y calidad de activos, no como evidencia autónoma de infravaloración.
+
+
+    AOIF reporta PER de 15,03 y EV/EBITDA de 6,69, pero no identifica fecha de referencia
+    ni metodología. También reporta FCF yield de 0%, mientras DDD cita FCF TTM de
+    USD 1.160 millones al 2026-06-30; la discrepancia no puede resolverse con la información
+    disponible. AOIF considera el margen de seguridad **insuficiente** y señala que
+    el valor intrínseco no es determinable sin, entre otros datos, precio y número
+    de acciones de referencia, deuda neta y proyecciones financieras.
+
+
+    **Referencias de mercado y escenarios aportados:**
+
+
+    | Referencia | Valor | Fecha / horizonte | Interpretación |
+
+    |---|---:|---|---|
+
+    | Cotización observada | USD 11,705 | 2026-11-19 | DDD; valor observado, no validado
+    aquí con otra fuente. |
+
+    | Escenario bajista | USD 16 | Horizonte al 2027-11-20 | Anclado al límite bajo
+    observado del consenso; no es una valoración independiente ni el peor caso. |
+
+    | Escenario alcista | USD 27 | Horizonte al 2027-11-20 | Anclado al límite alto
+    observado del consenso; no es una valoración independiente ni un pronóstico. |
+
+
+    El rango de escenarios no demuestra por sí mismo que exista un error de valoración:
+    los objetivos de consenso pueden no reflejar adecuadamente riesgos, supuestos
+    o dispersión. DDD clasifica la conclusión sobre posible error de mercado como
+    **incierta**. No se aportaron supuestos de sensibilidad que permitan cuantificar
+    cómo cambiarían esos escenarios ante variaciones de metales, producción, costos
+    o capex.
+
+
+    ## 9. Preguntas Abiertas y Agenda de Investigación
+
+
+    - ¿Cuál es la caja disponible, la deuda bruta y neta, y el calendario de vencimientos
+    al último período reportado?
+
+    - ¿Qué covenants financieros y restricciones de liquidez aplican?
+
+    - ¿Cuáles son las obligaciones de cierre, restauración y remediación por operación?
+
+    - ¿Cómo se reconcilia el FCF TTM de USD 1.160 millones con los estados financieros
+    primarios, el flujo operativo y el capex de sostenimiento y expansión?
+
+    - ¿Por qué difieren las tasas de crecimiento de ingresos reportadas —117,26% en
+    DDD y 111,69% en AOIF— y qué períodos y definiciones usa cada una?
+
+    - ¿Qué períodos y metodologías corresponden al margen operativo, ROIC, PER, EV/EBITDA
+    y FCF yield reportados?
+
+    - ¿Cuál es la producción por mina, y cómo evolucionan leyes, recuperación, costos
+    unitarios, capex y vida de mina?
+
+    - ¿Qué reservas y recursos están respaldados por divulgación verificable, y cuándo
+    se actualizaron?
+
+    - ¿Qué historial documentado tiene el management en asignación de capital, adquisiciones,
+    ventas de activos, dilución y remuneración?
+
+    - ¿Cuáles son la propiedad accionaria de insiders, la composición e independencia
+    del board y sus responsabilidades de supervisión?
+
+    - ¿Qué resultados, actualizaciones de reservas o eventos operativos tienen fechas
+    confirmadas?
+
+    - ¿Qué supuestos y cobertura de analistas sustentan el rango de objetivos de consenso
+    utilizado como ancla para los escenarios?
+
+
+    La prioridad de investigación es contrastar las métricas agregadas con reportes
+    primarios y construir una visión por operación de producción, costos, capex, reservas,
+    deuda y obligaciones de cierre.
+
+
+    ---
+
+
+    ## Related Companies
+
+
+    - **Same Sector**: [[AEM|Agnico Eagle Mines Limited]], [[B|Barrick Mining Corporation]],
+    [[BHP|BHP Group Limited]], [[DOW|Dow Inc.]]
+
+    - **Same Industry**: [[AEM|Agnico Eagle Mines Limited]], [[B|Barrick Mining Corporation]]'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": "USD", "field_sources":
     {"analyst_consensus": ["stockanalysis.com"], "asset_type": ["yfinance"], "avg_dollar_volume_usd":
@@ -270,32 +629,31 @@ research_input_snapshot:
     "total_debt_history": ["stockanalysis.com"], "url": ["stockanalysis.com"], "volume_avg":
     ["stockanalysis.com"], "volume_history": ["yfinance"]}, "observations": {"fcf":
     {"currency": null, "non_comparable_reason": null, "non_comparable_values": {},
-    "observed_at": "2026-11-01T10:17:19.994615+00:00", "period_end_date": "2026-06-30",
+    "observed_at": "2026-12-01T20:44:59.926593+00:00", "period_end_date": "2026-09-30",
     "period_status": "SINGLE_SOURCE", "period_type": "TTM", "provider_period_end_timestamp":
     null, "selected_source": "stockanalysis.com", "source_metadata": {"stockanalysis.com":
-    {"currency": null, "period_end_date": "2026-06-30", "period_type": "TTM", "source_url":
+    {"currency": null, "period_end_date": "2026-09-30", "period_type": "TTM", "source_url":
     "https://stockanalysis.com/stocks/CDE/statistics/", "unit": "provider_financial_currency"}},
-    "unit": "provider_financial_currency", "values": {"stockanalysis.com": 1160000000.0}},
+    "unit": "provider_financial_currency", "values": {"stockanalysis.com": 1210000000.0}},
     "operating_margin_pct": {"currency": null, "non_comparable_reason": "missing_period_unit_or_cutoff",
-    "non_comparable_values": {"yfinance": 19.387}, "observed_at": "2026-11-01T10:17:19.994615+00:00",
-    "period_end_date": "2026-06-30", "period_status": "SINGLE_SOURCE", "period_type":
+    "non_comparable_values": {"yfinance": 30.181998}, "observed_at": "2026-12-01T20:44:59.926593+00:00",
+    "period_end_date": "2026-09-30", "period_status": "SINGLE_SOURCE", "period_type":
     "TTM", "provider_period_end_timestamp": null, "selected_source": "stockanalysis.com",
     "source_metadata": {"stockanalysis.com": {"currency": null, "period_end_date":
-    "2026-06-30", "period_type": "TTM", "source_url": "https://stockanalysis.com/stocks/CDE/statistics/",
+    "2026-09-30", "period_type": "TTM", "source_url": "https://stockanalysis.com/stocks/CDE/statistics/",
     "unit": "percentage_points"}, "yfinance": {"currency": null, "period_end_date":
-    "2026-06-30", "period_type": "PROVIDER_REPORTED_UNSPECIFIED", "unit": "percentage_points"}},
-    "unit": "percentage_points", "values": {"stockanalysis.com": 34.88}}, "revenue_growth_pct":
+    "2026-09-30", "period_type": "PROVIDER_REPORTED_UNSPECIFIED", "unit": "percentage_points"}},
+    "unit": "percentage_points", "values": {"stockanalysis.com": 30.18}}, "revenue_growth_pct":
     {"currency": null, "non_comparable_reason": "missing_period_unit_or_cutoff", "non_comparable_values":
-    {"yfinance": 125.89999999999999}, "observed_at": "2026-11-01T10:17:19.994615+00:00",
-    "period_end_date": "2026-06-30", "period_status": "SINGLE_SOURCE", "period_type":
-    "TTM", "provider_period_end_timestamp": null, "selected_source": "stockanalysis.com",
-    "source_metadata": {"stockanalysis.com": {"currency": null, "period_end_date":
-    "2026-06-30", "period_type": "TTM", "source_url": "https://stockanalysis.com/stocks/cde/financials/",
-    "unit": "percentage_points"}, "yfinance": {"currency": null, "period_end_date":
-    "2026-06-30", "period_type": "PROVIDER_REPORTED_UNSPECIFIED", "unit": "percentage_points"}},
-    "unit": "percentage_points", "values": {"stockanalysis.com": 117.26}}}, "observed_at":
-    "2026-11-19T19:16:10.005666+00:00", "period_end": "2026-09-30", "sources_used":
-    ["stockanalysis.com", "yfinance"]}'
+    {"yfinance": 77.4}, "observed_at": "2026-12-01T20:44:59.926593+00:00", "period_end_date":
+    "2026-09-30", "period_status": "SINGLE_SOURCE", "period_type": "TTM", "provider_period_end_timestamp":
+    null, "selected_source": "stockanalysis.com", "source_metadata": {"stockanalysis.com":
+    {"currency": null, "period_end_date": "2026-09-30", "period_type": "TTM", "source_url":
+    "https://stockanalysis.com/stocks/cde/financials/", "unit": "percentage_points"},
+    "yfinance": {"currency": null, "period_end_date": "2026-09-30", "period_type":
+    "PROVIDER_REPORTED_UNSPECIFIED", "unit": "percentage_points"}}, "unit": "percentage_points",
+    "values": {"stockanalysis.com": 111.69}}}, "observed_at": "2026-12-02T08:23:03.912545+00:00",
+    "period_end": "2026-09-30", "sources_used": ["stockanalysis.com", "yfinance"]}'
   geography: ''
   insider_ownership: 0
   interest_coverage_ratio: N/D (sin dato verificado)
@@ -314,16 +672,16 @@ research_input_snapshot:
     its name to Coeur Minin
   revenue: 3600000000.0
   revenue_growth: 111.69
-  roic: 7.06
+  roic: 10.74
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    27.0, "low": 16.0, "mean": 21.32, "median": 21.32, "observed_at": "2026-11-20T11:47:51.588190-03:00",
-    "sources": [{"as_of_date": "2026-11-20", "name": "stockanalysis", "observed_at":
-    "2026-11-20T11:47:51.588190-03:00", "observed_date": "2026-11-20", "target_price":
+    27.0, "low": 16.0, "mean": 21.32, "median": 21.32, "observed_at": "2026-12-02T08:15:35.691590-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T08:15:35.691590-03:00", "observed_date": "2026-12-02", "target_price":
     21.32, "url": "https://stockanalysis.com/stocks/cde/forecast/"}, {"as_of_date":
-    "2026-11-20", "name": "yfinance", "observed_at": "2026-11-20T11:47:51.588190-03:00",
-    "observed_date": "2026-11-20", "target_price": 21.31818, "url": "https://finance.yahoo.com/quote/CDE/"}]},
-    "current_quote": {"as_of_date": "2026-11-19", "currency": "USD", "price": 11.704999923706055,
-    "sources": [{"as_of_date": "2026-11-19", "name": "yfinance", "url": "https://finance.yahoo.com/quote/CDE/"}]}}'
+    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T08:15:35.691590-03:00",
+    "observed_date": "2026-12-02", "target_price": 21.31818, "url": "https://finance.yahoo.com/quote/CDE/"}]},
+    "current_quote": {"as_of_date": "2026-12-01", "currency": "USD", "price": 13.210000038146973,
+    "sources": [{"as_of_date": "2026-12-01", "name": "yfinance", "url": "https://finance.yahoo.com/quote/CDE/"}]}}'
   sector: Basic Materials
   ticker: CDE
 research_trigger:
@@ -331,85 +689,30 @@ research_trigger:
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: bcd3691b8d66220a46c931623420cbd884105be24501211598529f57a38efd02
+    sha256: 67afb5131e083ff2280bc53da5e372e136ff61bd8359614f5ee1ec971390cb3b
   strategy_id: COMPOUNDER
   strategy_version: positive_fundamentals_v1
   trigger_type: monthly
-  triggered_at: '2026-11-20T11:48:25.450769-03:00'
-resumen_ejecutivo: CDE se clasifica principalmente como una oportunidad cíclica. La
-  evidencia financiera disponible registra FCF TTM de 1.160 millones de USD, margen
-  operativo TTM de 34,88% y crecimiento de ingresos TTM de 117,26%, todos reportados
-  por una sola fuente y sin información suficiente para evaluar sostenibilidad o causas.
-  La cotización observada está por debajo del rango de objetivos aportado, pero no
-  se puede concluir que la acción esté infravalorada sin un análisis de activos, costos,
-  deuda y sensibilidad a los metales. La tesis merece seguimiento, con especial atención
-  a persistencia de caja y riesgo de reversión del ciclo.
+  triggered_at: '2026-12-02T08:16:01.837815-03:00'
+resumen_ejecutivo: Coeur Mining debe analizarse como una minera cíclica, no como un
+  compounder demostrado. La cotización observada está por debajo del rango de objetivos
+  de analistas aportado, pero esa divergencia no prueba infravaloración. La evidencia
+  financiera estructurada incluye una observación de FCF TTM de USD 1.210 millones
+  al 2026-09-30 y una observación de margen operativo TTM de 30,18% de una sola fuente;
+  sin contexto adicional, reconciliación o desglose, no permiten concluir que esos
+  resultados sean sostenibles ni extrapolarlos. La tesis permanece activa, pero con
+  confianza limitada y preguntas materiales sobre caja, deuda, reservas, costos, precios
+  realizados y asignación de capital.
 risk_flags: []
-scenario_analysis:
-  as_of_date: '2026-11-20'
-  currency: USD
-  horizon_date: '2027-11-20'
-  scenarios:
-  - falsifiers:
-    - Reportes primarios posteriores muestran generación de caja sostenible, costos
-      controlados y balance robusto.
-    - Evidencia de producción, reservas y expansión rentable mejora materialmente
-      la visibilidad de flujos.
-    id: BEAR
-    key_assumptions:
-    - La mejora de ingresos y caja TTM no se mantiene o resulta parcialmente cíclica.
-    - Persisten incertidumbres sobre costos, balance y necesidades de inversión por
-      falta de información verificable en el expediente.
-    - El mercado asigna a CDE una referencia cercana al límite bajo del rango de analistas
-      observado.
-    rationale: Se usa el límite bajo observado del consenso como ancla de escenario,
-      no como valoración independiente ni como el peor resultado posible. El caso
-      representa una lectura prudente en la que no se sostiene la mejora operativa
-      y el mercado no valida la cotización por encima de esa referencia. La evidencia
-      disponible no permite construir un objetivo fundamental propio.
-    sources:
-    - as_of_date: '2026-11-20'
-      name: stockanalysis
-      url: https://stockanalysis.com/stocks/cde/forecast/
-    - as_of_date: '2026-11-19'
-      name: yfinance
-      url: https://finance.yahoo.com/quote/CDE/
-    target_price: 16.0
-  - falsifiers:
-    - La caja o los márgenes se deterioran de forma persistente frente a la observación
-      TTM aportada.
-    - Información primaria revela mayor apalancamiento, necesidades de capital o riesgos
-      operativos que impidan sostener los resultados.
-    - La producción o las reservas publicadas no respaldan continuidad de flujos.
-    id: BULL
-    key_assumptions:
-    - La generación de caja y el margen operativo reportados persisten en períodos
-      futuros.
-    - La operación mantiene resultados favorables y no aparecen deterioros materiales
-      de costos, producción o balance.
-    - El mercado asigna a CDE una referencia cercana al límite alto del rango de analistas
-      observado.
-    rationale: Se usa el límite alto observado del consenso como ancla de escenario,
-      no como valoración independiente ni como pronóstico garantizado. El caso requiere
-      que los resultados operativos y de caja se sostengan y que las expectativas
-      de mercado se acerquen al extremo superior del rango observado. La evidencia
-      disponible no permite justificar un objetivo superior a esa ancla.
-    sources:
-    - as_of_date: '2026-11-20'
-      name: stockanalysis
-      url: https://stockanalysis.com/stocks/cde/forecast/
-    - as_of_date: '2026-11-19'
-      name: yfinance
-      url: https://finance.yahoo.com/quote/CDE/
-    target_price: 27.0
-  schema_version: bear_bull_v2
+scenario_analysis: null
 scenario_validation:
-  errors: []
-  status: valid_pending_decision_board
-score_general: 52
+  errors:
+  - scenario_analysis ausente
+  status: invalid_pending_revision
+score_general: 46
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-11-20T11:47:51.588190-03:00'
+  calculado_at: '2026-12-02T08:15:35.691590-03:00'
   fuentes:
     stockanalysis: 21.32
     yfinance: 21.31818
@@ -417,27 +720,27 @@ target_consensus:
   n_fuentes: 2
   promedio: 21.32
   source_references:
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-11-20T11:47:51.588190-03:00'
-    observed_date: '2026-11-20'
+    observed_at: '2026-12-02T08:15:35.691590-03:00'
+    observed_date: '2026-12-02'
     target_price: 21.32
     url: https://stockanalysis.com/stocks/cde/forecast/
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: yfinance
-    observed_at: '2026-11-20T11:47:51.588190-03:00'
-    observed_date: '2026-11-20'
+    observed_at: '2026-12-02T08:15:35.691590-03:00'
+    observed_date: '2026-12-02'
     target_price: 21.31818
     url: https://finance.yahoo.com/quote/CDE/
   target_high: 27.0
   target_low: 16.0
-tesis_inversion: La tesis potencial es una exposición cíclica a productores de oro
-  y plata cuya valoración podría beneficiarse si se sostienen la caja y los márgenes
-  reportados y si las condiciones de metales y operación resultan favorables. La evidencia
-  disponible no permite distinguir con suficiente confianza la mejora sostenible de
-  un pico cíclico, ni valorar balance, reservas y costos. Por ello, la diferencia
-  entre cotización y consenso de analistas no constituye por sí sola una oportunidad
-  demostrada; la valoración se considera indeterminada, con opinión prudencial de
-  justa hasta contar con diligencia adicional.
+tesis_inversion: La tesis potencial es la de una minera cíclica con exposición a oro
+  y plata, cuyo valor depende de precios realizados, desempeño operativo, costos,
+  reservas y disciplina de capital. La cotización de USD 13,21 es inferior a los objetivos
+  observados de analistas, pero esa brecha no basta para concluir que la acción esté
+  infravalorada. La valoración se clasifica como justa por prudencia ante la falta
+  de una valoración independiente y de evidencia suficiente sobre balance, duración
+  de activos y sostenibilidad de caja; no implica que el precio sea intrínsecamente
+  justo.
 ticker: CDE
 version: '3.0'

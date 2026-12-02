@@ -1,0 +1,1 @@
+> **Estado de la evidencia:** Los materiales disponibles contienen observaciones financieras y de valoración atribuidas a fuentes secundarias, pero no incluyen enlaces, documentos regulatorios ni estados financieros primarios que permitan verificarlas. Las inferencias se identifican como tales. No se incorporan datos externos.

@@ -1,170 +1,154 @@
 ## 1. Visión General de la Compañía
 
-**Celestica Inc. (CLS)** es un proveedor global de soluciones de manufactura electrónica y cadena de suministro para mercados tecnológicos. Su actividad abarca diseño e ingeniería, introducción de nuevos productos, abastecimiento de componentes, fabricación, integración y pruebas. Entre los clientes descritos en la investigación figuran fabricantes de equipos originales (OEM), proveedores de servicios en la nube e hiperescaladores.
+**Celestica Inc. (CLS)** presta servicios de manufactura electrónica y soluciones de cadena de suministro para mercados tecnológicos. Según el perfil empresarial incluido en los materiales de investigación, sus capacidades abarcan diseño e ingeniería, introducción de productos, abastecimiento, fabricación, ensamblaje e integración de sistemas.
 
-El negocio ofrece exposición a la demanda de infraestructura tecnológica, incluidos centros de datos. Su actividad también puede ser sensible a los ciclos de inversión, los inventarios, los ciclos de producto y las decisiones de compra de grandes clientes. La investigación caracteriza la industria como competitiva y cíclica.
+- **Sector:** manufactura electrónica y servicios de cadena de suministro.
+- **Clientes descritos:** fabricantes de equipos originales (OEM) y proveedores de servicios en la nube e hiperescaladores.
+- **Modelo de negocio:** servicios que cubren distintas etapas del ciclo de vida de productos electrónicos, además de soluciones de hardware e integración.
+- **Geografía:** la actividad descrita depende de abastecimiento global de componentes y fabricación en distintas regiones. Los materiales no especifican países, instalaciones ni desglose geográfico de ingresos.
 
-**Clasificación provisional:** oportunidad cíclica. La evidencia disponible no basta para clasificar a Celestica como compounder ni como compañía de calidad a precio justo.
-
-**Fuentes y límites:** síntesis de los análisis DDD y AOIF proporcionados. No se aportan enlaces a documentos primarios de Celestica ni datos desglosados por geografía.
+La demanda de infraestructura de nube y de inteligencia artificial podría beneficiar a proveedores de hardware e integración; la magnitud de esa exposición en los ingresos de CLS no está desglosada en la información disponible. La compañía comparte factores sectoriales y de inversión en tecnología con empresas como [[AAPL]], [[ACN]], [[ADI]], [[ALAB]], [[AMAT]], [[AMD]], [[ARM]], [[ASML]] y [[AVGO]], aunque los materiales no establecen que sean competidores directos.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-Celestica genera ingresos principalmente por servicios de manufactura, ingeniería y cadena de suministro. La cadena de valor descrita incluye:
+Celestica participa en varias etapas de la cadena de valor: diseño y desarrollo, introducción de productos, abastecimiento, fabricación, ensamblaje y pruebas. Los productos y servicios identificados incluyen fabricación y ensamblaje electrónico, así como diseño, desarrollo e introducción de nuevos productos. *(Perfil empresarial y AOIF; sin fecha de fuente especificada.)*
 
-- Diseño, desarrollo e ingeniería de productos.
-- Introducción de nuevos productos y aprovisionamiento de componentes.
-- Fabricación, integración y pruebas.
-- Gestión de la cadena de suministro.
+**Posibles drivers de ingresos, según la información disponible:**
 
-Los principales grupos de clientes identificados son OEM, proveedores de servicios en la nube e hiperescaladores. No se proporcionan datos que permitan cuantificar la contribución de cada grupo, cliente, programa o segmento.
+- Demanda de manufactura e integración de sistemas tecnológicos.
+- Pedidos de OEM, proveedores de nube e hiperescaladores.
+- Evolución de la infraestructura de centros de datos y de IA, que podría elevar la complejidad y el valor de los sistemas fabricados.
+- Servicios de ingeniería, introducción de productos y cadena de suministro.
 
-### Drivers de ingresos
+La relación entre estos factores y el crecimiento observado no puede cuantificarse sin datos de ventas por segmento, cliente y producto.
 
-- Volumen y calendario de programas de clientes.
-- Inversión de clientes en infraestructura tecnológica y centros de datos.
-- Introducción y escalado de nuevos productos.
-- Mezcla de productos, utilización de capacidad y demanda de componentes.
-- Continuidad de pedidos y ejecución de los programas contratados.
+**Moat y competencia**
 
-### Posición competitiva y moat
+El análisis AOIF caracteriza el moat como **estrecho** y la posición competitiva como **retador**. Identifica como posibles fortalezas la escala operativa, las capacidades de ingeniería y fabricación, la experiencia en integración de sistemas y las relaciones con clientes. Estas capacidades podrían generar costes de cambio o relaciones duraderas, pero los materiales no aportan evidencia suficiente para confirmar la magnitud de esos efectos.
 
-AOIF califica la posición competitiva como **líder** y el moat como **estrecho**. La posible diferenciación se atribuye a la escala de fabricación, las relaciones con clientes, la experiencia técnica, la presencia geográfica y los costes de cambio. Sin embargo, la investigación no aporta evidencia suficiente para confirmar la magnitud de esos costes de cambio ni la durabilidad de una ventaja competitiva.
-
-La combinación de ingeniería, escalado y ejecución puede ser valiosa para clientes que requieren capacidades complejas, pero eso no demuestra por sí solo poder de fijación de precios, márgenes superiores sostenibles ni un moat amplio.
-
-Como referencias de compañías relacionadas del sector tecnológico y de infraestructura, véanse [[ACN]], [[ALAB]], [[AVGO]], [[NVDA]] y [[AAPL]]. La información proporcionada no establece que todas sean competidoras directas de Celestica.
+La demanda de hardware para nube e IA también puede atraer competencia y elevar las exigencias de capacidad, calidad, precio y entrega. La exposición competitiva concreta frente a [[ACN]], [[AMAT]], [[AMD]], [[AVGO]] u otras compañías relacionadas no está detallada; no deben interpretarse los wikilinks como una lista de competidores directos.
 
 ## 3. Perfil Financiero
 
-Las cifras siguientes proceden de los análisis DDD y AOIF. No se aportan estados financieros primarios, metodología de cálculo ni reconciliación entre proveedores; deben verificarse antes de usarse en una valoración.
+Las métricas siguientes proceden de las observaciones suministradas. No todas incluyen fecha, período, moneda o metodología verificable; no deben combinarse como si fueran una serie homogénea.
 
-| Métrica | Observación reportada | Periodo / referencia | Fuente y limitación |
+| Métrica | Valor informado | Período / referencia | Fuente y limitación |
 |---|---:|---|---|
-| Crecimiento de ingresos TTM | 61,59% | TTM terminado el 2026-09-30 | StockAnalysis, según DDD; no se aporta serie histórica ni desglose orgánico |
-| Flujo de caja libre (FCF) | USD 545,4 millones | TTM terminado el 2026-09-30 | StockAnalysis, según DDD; no se proporciona reconciliación |
-| Margen operativo | 8,32% | Periodo no especificado | AOIF; comparabilidad y base de cálculo pendientes |
-| ROIC | 41,85% | Periodo no especificado | AOIF; requiere verificación en informes primarios |
-| PER | 23,15 | Fecha y precio de referencia no especificados | AOIF |
-| EV/EBITDA | 16,36 | Fecha y definición no especificadas | AOIF |
-| FCF yield | 0 | Fecha y metodología no especificadas | AOIF; no se explica cómo se calculó |
+| Crecimiento de ingresos | 61,59% | TTM terminado el 2026-09-30 | StockAnalysis, según DDD. Una observación puntual; no demuestra continuidad ni crecimiento orgánico. |
+| Flujo de caja libre (FCF) | 545,4 millones | TTM; fecha de término no visible en el material | DDD. La moneda corresponde a la moneda financiera del proveedor, pero no queda identificada en el extracto. |
+| Margen operativo | 8,32% | Período no especificado | AOIF; faltan fecha y metodología comparables. |
+| ROIC | 43,81% | Período y metodología no especificados | AOIF. |
+| P/E | 21,84 | Fecha de referencia no especificada | AOIF. |
+| EV/EBITDA | 15,4 | Fecha de referencia no especificada | AOIF. |
+| FCF yield | 0% | Fecha y metodología no especificadas | AOIF; no se facilita la base del cálculo. |
 
-**Lectura provisional:** las observaciones reportadas apuntan a crecimiento reciente elevado, pero no permiten determinar cuánto es orgánico, recurrente o atribuible a cambios de mezcla. El FCF de un solo periodo no demuestra una conversión sostenible del crecimiento en caja. AOIF señala que faltan series de flujo de caja operativo, capex y FCF para evaluar esa conversión.
+**Lectura financiera:** AOIF describe la tendencia como “mejorando”, a partir del crecimiento y las métricas suministradas. Sin embargo, faltan estados financieros comparables, desglose por segmento, datos de flujo de caja operativo y capex, y una explicación de la conversión de beneficios en caja. DDD también advierte que el FCF TTM observado no demuestra por sí solo una conversión sostenible.
 
-**Estructura de capital:** no se aportan datos suficientes sobre deuda, efectivo, vencimientos, capital circulante o necesidades de financiación. La calidad financiera fue calificada como adecuada en DDD, pero esa valoración no está respaldada aquí por un desglose verificable de balance.
+**Estructura de capital:** los materiales no proporcionan deuda, efectivo, vencimientos, acciones diluidas ni otros datos suficientes para evaluar apalancamiento o solvencia.
 
 ## 4. Management y Gobierno Corporativo
 
-AOIF califica la calidad del management como **buena**, el alineamiento de insiders como **moderado** y la asignación de capital como **neutral**. DDD, por su parte, señala que no se aportan datos sobre el equipo directivo, incentivos, transacciones de insiders, adquisiciones o retornos de capital.
+AOIF califica la calidad del management como **buena**, la asignación de capital como **neutral** y el alineamiento de insiders como **moderado**. Estas valoraciones no vienen acompañadas de datos detallados sobre ejecución, remuneración, propiedad accionaria o transacciones de insiders.
 
-Por tanto, las calificaciones de AOIF deben considerarse evaluaciones preliminares, no conclusiones verificadas en esta entrada. No hay información disponible sobre:
+No se proporcionan en los materiales:
 
-- Identidad y trayectoria del equipo directivo.
-- Estructura de compensación e incentivos.
-- Participación accionaria de insiders y operaciones recientes.
-- Composición, independencia y experiencia del consejo.
-- Historial de adquisiciones, recompras, dividendos o inversión de capital.
+- Composición, independencia o experiencia del consejo de administración.
+- Estructura y métricas de los incentivos ejecutivos.
+- Historial de compras y ventas de insiders.
+- Evolución de la propiedad accionaria de la dirección.
+- Historial detallado de decisiones de inversión, adquisiciones o retorno de capital.
+
+Por tanto, las calificaciones de AOIF deben tratarse como evaluaciones preliminares, no como conclusiones verificadas.
 
 ## 5. Tesis de Inversión
 
-### Caso alcista
+**Tesis condicional de crecimiento:** Celestica podría beneficiarse de la demanda de manufactura e integración de sistemas tecnológicos, especialmente si crece la inversión en nube, centros de datos e infraestructura de IA y la compañía convierte ese crecimiento en rentabilidad y flujo de caja.
 
-La tesis favorable es que Celestica podría beneficiarse de una demanda sostenida de soluciones de manufactura e ingeniería para infraestructura tecnológica. Su participación en varias etapas de la cadena de valor —desde diseño e introducción de productos hasta fabricación, integración y pruebas— podría ayudar a captar programas de mayor complejidad y acompañar a los clientes a medida que escalan sus productos.
+**Elementos de respaldo disponibles:**
 
-Los datos proporcionados ofrecen señales que conviene verificar:
+1. **Crecimiento reciente elevado:** StockAnalysis reporta un crecimiento de ingresos TTM del **61,59%** para el período terminado el **2026-09-30** (DDD). Es una observación histórica, no una previsión, y no permite separar crecimiento orgánico de adquisiciones, mezcla de productos u otros factores.
+2. **Capacidades a lo largo de la cadena de valor:** el perfil empresarial describe servicios desde diseño e introducción hasta abastecimiento, fabricación y ensamblaje. Esta amplitud podría facilitar la participación en proyectos complejos, aunque no demuestra costes de cambio ni relaciones duraderas.
+3. **Rentabilidad informada:** AOIF recoge un margen operativo de **8,32%** y un ROIC de **43,81%**. Sin períodos ni metodologías detallados, su comparabilidad y persistencia no están establecidas.
+4. **Exposición a infraestructura tecnológica:** AOIF señala que la demanda de nube e IA podría impulsar sistemas de mayor complejidad y valor añadido. Los materiales no cuantifican cuánto de las ventas o beneficios depende de esos mercados.
+5. **FCF reportado:** DDD recoge FCF TTM de **545,4 millones**, pero el período exacto y la moneda no aparecen en el extracto. No basta para verificar una conversión sostenible de ingresos en caja.
 
-- StockAnalysis reportó crecimiento de ingresos TTM de **61,59%** al 2026-09-30, según DDD.
-- AOIF reportó margen operativo de **8,32%** y ROIC de **41,85%**, aunque no se especifican los periodos ni las definiciones.
-- DDD reportó **USD 545,4 millones** de FCF TTM al 2026-09-30, según StockAnalysis.
-
-La tesis depende de que el crecimiento se mantenga, se convierta en caja y no requiera un deterioro importante de márgenes, capital circulante o inversión. La evidencia disponible no permite confirmar esos elementos ni establecer su sostenibilidad.
-
-### Evaluación provisional
-
-La oportunidad se clasifica como **cíclica**. El análisis disponible respalda una hipótesis de exposición favorable a la inversión en infraestructura tecnológica, pero no basta para demostrar estabilidad de beneficios, rentabilidad sobre el capital a través del ciclo o una ventaja competitiva duradera.
+La tesis permanece **activa, pero condicional**. El caso dependerá de que los resultados futuros confirmen la continuidad del crecimiento, la evolución de los márgenes y la conversión en flujo de caja libre.
 
 ## 6. Riesgos y Contra-Tesis
 
-### Caso bajista y riesgos principales
+La principal contra-tesis es que el crecimiento reciente resulte transitorio o que la inversión en nube, centros de datos e IA se desacelere antes de que Celestica pueda sostener sus niveles de actividad y rentabilidad.
 
-1. **Ciclo de inversión de clientes.** Una reducción, demora o cancelación de inversiones en infraestructura tecnológica o centros de datos podría reducir volúmenes y retrasar programas.
-2. **Concentración de clientes y programas.** La dependencia de decisiones de compra, previsiones y programas de grandes clientes podría hacer que los resultados sean sensibles a un número limitado de relaciones comerciales. La concentración real no está cuantificada.
-3. **Presión sobre márgenes.** Competencia, mezcla de productos, utilización de capacidad y costes de componentes podrían erosionar la rentabilidad.
-4. **Calidad del crecimiento.** El crecimiento reciente podría no ser recurrente, orgánico o sostenible; faltan datos para separar esos efectos.
-5. **Conversión a caja y capital circulante.** Un crecimiento de ventas que requiera más inventario, cuentas por cobrar o capex podría no traducirse en FCF proporcional.
-6. **Riesgo de cadena de suministro.** La operación internacional y la dependencia de componentes y proveedores son riesgos plausibles; la investigación no cuantifica su exposición ni su mitigación.
-7. **Riesgo de extrapolación de expectativas.** La hipótesis contraria de DDD es que las expectativas podrían sobreestimar la duración del crecimiento ligado a infraestructura tecnológica y la conversión de ventas en caja.
+| Riesgo | Impacto y probabilidad indicados en la investigación | Posible consecuencia |
+|---|---|---|
+| Desaceleración de pedidos o de inversión en nube, centros de datos o IA | Impacto alto; probabilidad media | Menor utilización de capacidad, menor crecimiento y posibles revisiones de expectativas. |
+| Concentración o dependencia de grandes OEM e hiperescaladores | Impacto alto; probabilidad media | Presión sobre precios y condiciones comerciales si pocos clientes representan una parte sustancial del negocio. La concentración no está cuantificada. |
+| Presión sobre márgenes | Impacto alto; probabilidad media | Deterioro por competencia, costes de componentes, mezcla de productos o poder de negociación de clientes. |
+| Riesgo de cadena de suministro | Calificación general de riesgo medio en DDD | Interrupciones o costes ligados al abastecimiento global y a la fabricación en distintas regiones. No se proporcionan incidentes ni exposición cuantificada. |
+| Conversión insuficiente de ventas en caja | Riesgo no descartado por los materiales | El crecimiento de ingresos podría no traducirse en FCF sostenible si cambian capital de trabajo, capex o márgenes. No hay datos para descomponerlo. |
 
-### Triggers de falsación o revisión de la tesis
+**Triggers de falsación o revisión de la tesis:**
 
-- Desaceleración sostenida de pedidos o cancelaciones de programas importantes.
-- Revisiones a la baja de previsiones acompañadas de deterioro de márgenes.
-- Descenso de la conversión de beneficios en FCF o aumento persistente de necesidades de capital circulante y capex.
-- Evidencia de que el crecimiento depende de pocos clientes o programas con visibilidad limitada.
-- Deterioro de la rentabilidad reportada una vez verificados periodos y metodología de ROIC y margen operativo.
+- Desaceleración persistente de ingresos o pedidos, en particular en Connectivity and Cloud Solutions.
+- Contracción sostenida del margen operativo o deterioro del retorno sobre el capital.
+- Crecimiento de ventas sin conversión adecuada en flujo de caja.
+- Evidencia de concentración de clientes o pérdida de pedidos que afecte de forma material los resultados.
+- Deterioro de la utilización de capacidad por menor inversión de clientes tecnológicos o cloud.
 
-La tesis figura como activa en DDD, pero la ausencia de señales confirmadas de invalidación no equivale a evidencia de que los riesgos sean bajos.
+La investigación no aporta series de pedidos, previsiones comparables, márgenes por segmento ni concentración de clientes. Por ello, estos riesgos siguen sin confirmación o descarte suficiente.
 
 ## 7. Catalizadores y Timeline
 
-Las probabilidades siguientes son estimaciones de DDD, con **confianza baja**. No representan resultados observados ni eventos con fecha confirmada.
+Las probabilidades y horizontes que siguen son estimaciones recogidas por DDD, no probabilidades estadísticas verificadas.
 
-| Catalizador o riesgo | Horizonte indicado | Probabilidad estimada | Impacto potencial | Estado y evidencia |
+| Catalizador o evento | Horizonte indicado | Probabilidad estimada | Impacto potencial | Estado de evidencia |
 |---|---|---:|---|---|
-| Resultados y previsiones que confirmen continuidad del crecimiento y conversión de ventas en caja | Medio; sin fecha específica | 45% | Alto | Hipótesis para seguimiento, no evento confirmado |
-| Desaceleración de pedidos o contracción de márgenes que provoque revisiones a la baja | Medio; sin fecha específica | 35% | Alto | Riesgo derivado de la sensibilidad potencial del modelo; pendiente de confirmación |
+| Resultados y previsiones que confirmen la continuidad del crecimiento y su conversión en FCF | Medio plazo | 45% | Alto | Vigente. El crecimiento TTM y el FCF reportados aportan contexto, pero no demuestran continuidad ni conversión sostenible. |
+| Desaceleración de pedidos o contracción de márgenes que provoque revisiones a la baja | Medio plazo | 35% | Alto | Vigente. No hay datos de pedidos, previsiones o series de márgenes comparables para confirmar o descartar el riesgo. |
 
-**Seguimiento sugerido:** contrastar cada publicación de resultados con la evolución de pedidos, ingresos, márgenes, FCF, capital circulante y previsiones. La investigación no proporciona un calendario de resultados ni fechas específicas para estos catalizadores.
+No se proporcionan fechas de resultados, calendario de pedidos ni eventos corporativos específicos. El catalizador principal de seguimiento es la publicación de resultados y previsiones posteriores que permita comprobar crecimiento, márgenes y generación de caja.
 
 ## 8. Marco de Valoración
 
-DDD califica la valoración como **justa** y el margen de seguridad como **insuficiente** en AOIF. La valoración intrínseca no se considera estimable con rigor a partir de los datos aportados, por falta de precio de referencia y de estimaciones verificables de flujo de caja. El consenso y los escenarios siguientes son referencias reportadas, no valoraciones independientes.
+**Datos de mercado y referencias observadas**
 
-### Referencias observadas
+- **Cotización:** USD 230,29 al **2026-12-01**, según DDD.
+- **Objetivo de precio de analistas observado:** USD 454,30, con rango cuyo límite bajo y alto se utilizaron como anclas de escenario. El extracto no especifica fecha de la observación ni número de analistas.
+- DDD califica como **incierta** la posibilidad de que exista un error de valoración y como **justa** la valoración en su opinión. Advierte que los objetivos de analistas no sustituyen una valoración independiente.
+- AOIF indica que no puede estimar responsablemente un valor intrínseco con la información disponible y que el margen de seguridad es insuficiente.
 
-- **Precio observado:** USD 245,15 al 2026-11-19, según DDD.
-- **Consenso de objetivos:** USD 456,17 al 2026-11-20, según DDD.
-- **Rango de objetivos utilizado para escenarios:** USD 340–535, con horizonte al 2027-11-20.
-- **PER:** 23,15 y **EV/EBITDA:** 16,36, según AOIF; faltan fecha de referencia y metodología.
-- DDD concluye que el error de valoración es **incierto**: estar por debajo del rango de objetivos de analistas no demuestra infravaloración, ya que esos objetivos son referencias externas y no una estimación independiente de valor intrínseco.
+**Escenarios proporcionados por DDD**
 
-| Escenario reportado | Precio objetivo | Interpretación y limitación |
+| Escenario | Precio objetivo de referencia | Interpretación |
 |---|---:|---|
-| Bajista | USD 340 | Ancla en el extremo inferior del rango de objetivos observado; no es una valoración independiente ni una garantía |
-| Alcista | USD 535 | Ancla en el extremo superior del rango de objetivos observado; no es una valoración independiente ni una garantía |
+| Bajista | USD 340 | Límite bajo del rango de objetivos observado; no es una valoración independiente. |
+| Alcista | USD 535 | Límite alto del rango de objetivos observado; no es una valoración independiente. |
 
-### Método y sensibilidad
+Los escenarios tienen fecha de referencia **2026-12-02** y horizonte **2027-12-02**. Son anclas basadas en objetivos observados, no resultados de un modelo propio ni una estimación de valor intrínseco.
 
-Una evaluación más robusta requeriría una valoración basada en flujos de caja normalizados a través del ciclo, complementada por múltiplos comparables. Las variables más sensibles serían:
+**Metodología apropiada y supuestos por validar**
 
-- Duración y ritmo del crecimiento de ingresos.
-- Margen operativo sostenible y mezcla de productos.
-- Conversión de beneficios en FCF.
-- Capital circulante, capex y necesidades de financiación.
-- Concentración y duración de programas de clientes.
-- Múltiplo aplicado a beneficios o flujo de caja normalizados.
+Para valorar un fabricante de servicios electrónicos sería útil contrastar múltiplos —como EV/EBITDA— con una valoración basada en flujos de caja, usando supuestos explícitos sobre crecimiento, márgenes, capital de trabajo, capex y conversión a FCF. Los materiales no permiten construir ese análisis de forma responsable: faltan proyecciones, datos comparables de balance y caja, desglose por segmento y valoración independiente.
 
-No se dispone de supuestos verificables para cuantificar estas sensibilidades. Los escenarios de DDD deben tratarse como anclas de seguimiento derivadas de objetivos observados, no como resultados de un modelo de valoración fundamental.
+El precio observado está por debajo del rango de objetivos citado, pero esa diferencia no prueba infravaloración. La hipótesis contraria de DDD es que el mercado descuente una desaceleración o una conversión insuficiente de ventas en caja. Sin un modelo independiente, no hay base para afirmar que exista margen de seguridad.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cuál es la concentración de ingresos y beneficios por cliente, segmento, programa y geografía?
-2. ¿Qué parte del crecimiento reciente es orgánica y cuánto es recurrente?
-3. ¿Cómo evolucionan los pedidos, la cartera de pedidos y la visibilidad de los programas?
-4. ¿Qué parte de la demanda está vinculada a centros de datos, nube o IA, y cuánto depende de otros mercados?
-5. ¿Cómo se reconcilian las métricas financieras reportadas con los estados financieros primarios, incluyendo el periodo y cálculo de crecimiento, margen operativo, ROIC y FCF?
-6. ¿Cuál ha sido la conversión histórica de beneficio en flujo de caja operativo y FCF? ¿Qué papel desempeñan capital circulante y capex?
-7. ¿Qué deuda, efectivo, vencimientos y necesidades de financiación tiene la compañía?
-8. ¿Hay evidencia de costes de cambio, poder de fijación de precios o retornos superiores sostenibles que respalde la hipótesis de moat?
-9. ¿Cuál es la exposición concreta a proveedores, componentes críticos, regiones y riesgos de cadena de suministro?
-10. ¿Qué evidencia sustenta las evaluaciones de calidad del management, asignación de capital y alineamiento de insiders?
-11. ¿Cómo se calcularon el PER, EV/EBITDA y FCF yield reportados, y a qué fecha corresponden?
-12. ¿Qué supuestos y metodología respaldan los objetivos de analistas y los escenarios de USD 340 y USD 535?
+1. ¿Qué parte del crecimiento reciente es orgánica, por segmento, cliente y producto, y qué parte responde a adquisiciones u otros factores?
+2. ¿Qué proporción de ingresos y beneficios depende de los principales clientes? ¿Cómo ha cambiado la concentración?
+3. ¿Qué peso tienen Connectivity and Cloud Solutions y las actividades vinculadas a nube, centros de datos e IA?
+4. ¿Cómo han evolucionado pedidos, cartera de pedidos, utilización de capacidad y previsiones por segmento?
+5. ¿Son comparables y sostenibles el margen operativo del 8,32% y el ROIC del 43,81% informados por AOIF? ¿Qué períodos y metodologías utilizan?
+6. ¿Cómo se reconcilia el FCF TTM de 545,4 millones reportado por DDD con el FCF yield del 0% informado por AOIF? Se necesitan fechas, moneda, precio de referencia y metodología.
+7. ¿Cuáles son la deuda neta, los vencimientos, el efectivo, el capital de trabajo y las necesidades de capex?
+8. ¿Qué exposición concreta existe a interrupciones, aranceles, restricciones comerciales o cambios de costes en la cadena de suministro global?
+9. ¿Qué evidencia hay sobre incentivos, remuneración, propiedad de insiders, compras o ventas de la dirección y composición del consejo?
+10. ¿Qué supuestos explican los objetivos de analistas de USD 454,30 y el rango citado? ¿Qué fecha y cobertura analítica corresponden a esa observación?
+11. ¿Qué datos posteriores permiten determinar si el crecimiento se convierte de forma sostenible en FCF y si los márgenes se mantienen?
 
-**Agenda prioritaria:** verificar los datos financieros en fuentes primarias; construir series históricas comparables de ingresos, márgenes, ROIC y FCF; y cuantificar concentración, pedidos y exposición por cliente, programa y mercado antes de elevar la confianza en la tesis.
+**Agenda prioritaria:** obtener estados financieros y series temporales comparables; analizar crecimiento, pedidos, márgenes y flujo de caja por segmento; medir concentración de clientes y exposición a nube/IA; y revisar fuentes primarias de gobierno corporativo antes de actualizar la tesis o la valoración.
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[AAPL|Apple Inc.]], [[ACN|Accenture plc]], [[ADBE|Adobe Inc.]], [[ADI|Analog Devices, Inc.]], [[ADP|Automatic Data Processing, Inc.]], [[ALAB|Astera Labs, Inc.]], [[AMAT|Applied Materials, Inc.]], [[AMD|Advanced Micro Devices, Inc.]], [[ARM|Arm Holdings plc]], [[ASML|ASML Holding N.V.]], [[AVGO|Broadcom Inc.]], [[BB|BlackBerry Limited]], [[NVDA|NVIDIA Corporation]]
+- **Same Sector**: [[AAPL|Apple Inc.]], [[ACN|Accenture plc]], [[ADBE|Adobe Inc.]], [[ADI|Analog Devices, Inc.]], [[ADP|Automatic Data Processing, Inc.]], [[ALAB|Astera Labs, Inc.]], [[AMAT|Applied Materials, Inc.]], [[AMD|Advanced Micro Devices, Inc.]], [[ARM|Arm Holdings plc]], [[ASML|ASML Holding N.V.]], [[AVGO|Broadcom Inc.]], [[BB|BlackBerry Limited]], [[CRM|Salesforce, Inc.]], [[CRWD|CrowdStrike Holdings, Inc.]], [[CSCO|Cisco Systems, Inc.]], [[DOCU|DocuSign, Inc.]], [[GRMN|Garmin Ltd.]], [[HPQ|HP Inc.]], [[MSFT|Microsoft Corporation]], [[MSI|Motorola Solutions, Inc.]], [[NVDA|NVIDIA Corporation]], [[PANW|Palo Alto Networks, Inc.]], [[SNOW|Snowflake Inc.]], [[SONY|Sony Group Corporation]], [[SWKS|Skyworks Solutions, Inc.]], [[TSM|Taiwan Semiconductor Manufacturing Company Limited]], [[TWLO|Twilio Inc.]], [[TXN|Texas Instruments Incorporated]], [[VRSN|VeriSign, Inc.]], [[XYZ|Block, Inc.]]

@@ -1,71 +1,109 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - Las categorías de productos de uso habitual pueden aportar recurrencia y resiliencia
-    relativa, aunque la evidencia no cuantifica elasticidad ni cuotas.
-  - La cotización dentro del rango de objetivos observados no basta para concluir
-    infravaloración; esos objetivos no son una valoración independiente ni garantías
-    de precio.
-  - La clasificación Quality at Fair Price es provisional y se basa en el perfil del
-    negocio y referencias limitadas, no en un modelo de valoración completo.
-  - 'La observación financial_data_evidence.observations.fcf informa 3790000000, unidad
-    provider_financial_currency, período TTM terminado el 2026-09-30, fuente seleccionada
-    stockanalysis.com, observada el 2026-11-01; metadatos de fuente: https://stockanalysis.com/stocks/CL/statistics/.'
-  - 'La observación financial_data_evidence.observations.operating_margin_pct informa
-    20.66 puntos porcentuales, período TTM terminado el 2026-09-30, fuente seleccionada
-    stockanalysis.com, observada el 2026-11-01; metadatos de fuente: https://stockanalysis.com/stocks/CL/statistics/.'
-  - 'La observación financial_data_evidence.observations.revenue_growth_pct informa
-    5.91 puntos porcentuales, período TTM terminado el 2026-09-30, fuente seleccionada
-    stockanalysis.com, observada el 2026-11-01; metadatos de fuente: https://stockanalysis.com/stocks/cl/financials/.'
-  - 'La cotización suministrada es USD 97.41999816894531 con fecha 2026-11-19 y fuente
-    yfinance: https://finance.yahoo.com/quote/CL/.'
-  - 'El consenso de objetivos suministrado informa mínimo USD 88, media y mediana
-    USD 101.7 y máximo USD 112, observado el 2026-11-20; fuentes: https://stockanalysis.com/stocks/cl/forecast/
-    y https://finance.yahoo.com/quote/CL/.'
+  - La cotización observada de 97,12 USD y el consenso de precio objetivo de 101,9
+    USD indican una diferencia positiva moderada, pero no demuestran infravaloración.
+  - Las categorías descritas como productos de consumo recurrente podrían conferir
+    resiliencia y ventajas de marca o distribución, aunque no se aportan métricas
+    para medirlas.
+  - El crecimiento de ingresos de una sola fuente no basta para establecer crecimiento
+    orgánico sostenible.
+  - La evaluación de salud financiera es incompleta porque las observaciones disponibles
+    no incluyen deuda, liquidez ni historial de caja.
+  - El rango observado de objetivos de analistas puede servir como referencia para
+    escenarios, no como valoración independiente.
   preguntas_abiertas:
-  - ¿Qué muestran los informes anuales y trimestrales más recientes sobre deuda, efectivo,
-    vencimientos, cobertura de intereses y liquidez?
-  - ¿Cómo se descompone el crecimiento orgánico por precio, volumen, divisas, adquisiciones,
-    regiones y segmentos?
-  - ¿Qué evolución presentan cuotas de mercado, marcas, precios relativos y retornos
-    sobre capital frente a competidores?
-  - ¿Qué decisiones recientes de asignación de capital, adquisiciones, recompras y
-    remuneración ejecutiva están documentadas?
-  - ¿Cuáles son los principales proveedores, materias primas críticas y riesgos de
-    continuidad, trazabilidad y cumplimiento ESG?
-  - ¿Qué múltiplos y supuestos de beneficios, crecimiento y descuento están incorporados
-    en la cotización actual?
-catalizadores_previos: &id001 []
+  - ¿Qué muestran los informes corporativos primarios más recientes sobre ventas orgánicas,
+    volúmenes, precios, mix y márgenes por segmento?
+  - ¿Cuál es la deuda neta, el calendario de vencimientos, la liquidez disponible
+    y la cobertura de intereses?
+  - ¿Cómo han evolucionado el flujo de caja, capex, dividendos y recompras durante
+    varios ejercicios, y qué definiciones usa cada proveedor?
+  - ¿Qué proporción de ingresos y beneficios aporta nutrición para mascotas y cuál
+    es su trayectoria de crecimiento y margen?
+  - ¿Qué evidencia reciente existe sobre cuotas de mercado, elasticidad de precios
+    y presión competitiva por categoría y región?
+  - ¿Cuáles son las exposiciones concretas a proveedores, materias primas, divisas,
+    empaques y riesgos ESG?
+catalizadores_previos: &id001
+- descripcion: Resultados futuros que confirmen crecimiento orgánico y estabilidad
+    de márgenes en las principales categorías.
+  generated_at: '2026-11-20T11:59:07.108622-03:00'
+  horizonte: medio
+  impacto: medio
+  nivel_confianza: bajo
+  opp_id: OPP-20261023-039
+  probabilidad_anterior: 45
+- descripcion: Mejora de la percepción del mercado sobre la contribución y crecimiento
+    de nutrición para mascotas.
+  generated_at: '2026-11-20T11:59:07.108622-03:00'
+  horizonte: medio
+  impacto: medio
+  nivel_confianza: bajo
+  opp_id: OPP-20261023-039
+  probabilidad_anterior: 35
+- descripcion: ''
+  generated_at: '2026-11-22T08:03:09.406409-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-CL
+  probabilidad_anterior: null
+- descripcion: ''
+  generated_at: '2026-11-22T08:03:09.406409-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-CL
+  probabilidad_anterior: null
 clasificacion_oportunidad:
   categoria: quality_at_fair_price
-  categorias_descartadas: 'Compounder: sería plausible, pero no hay evidencia longitudinal
-    suficiente sobre retornos, crecimiento, reinversión y durabilidad del moat para
-    afirmarlo con confianza. Compounder castigado: no se aportan pruebas de deterioro
-    temporal del sentimiento o de infravaloración. Turnaround: no hay evidencia de
-    declive operativo ni de un plan de recuperación. Deep Value: no se proporcionan
-    múltiplos observados completos ni evidencia de activos infravalorados. Cíclica:
-    las categorías descritas parecen de demanda recurrente, aunque falta desglosar
-    su exposición al ciclo. Special Situation: no se identifica una operación corporativa
-    concreta. Distressed: no hay evidencia de problemas de solvencia, aunque faltan
-    datos de balance. Hype: no se describe una tesis especulativa de crecimiento sin
-    beneficios. Value Trap: no hay evidencia suficiente de destrucción estructural
-    de valor.'
-  justificacion: La descripción disponible corresponde a un negocio de productos de
-    consumo recurrente, con marcas y categorías de uso cotidiano y una división de
-    nutrición para mascotas. La cotización observada de USD 97,42 está dentro del
-    rango de objetivos de analistas observado, cuyo promedio es USD 101,70; esto no
-    demuestra infravaloración ni constituye una valoración independiente. La información
-    aportada no basta para confirmar la fortaleza actual del moat ni para cuantificar
-    con rigor la valoración por múltiplos. Quality at Fair Price es, por tanto, una
-    clasificación provisional basada en el perfil del negocio y en las referencias
-    de precio disponibles.
-comparativa_catalizadores: []
+  categorias_descartadas: 'Compounder: podría ser una descripción razonable del perfil
+    de negocio, pero los datos disponibles no bastan para confirmar su historial de
+    reinversión, retornos incrementales o crecimiento compuesto. Compounder castigado:
+    no hay evidencia de una caída temporal de expectativas o precio que sustente ese
+    diagnóstico. Turnaround: no se aporta evidencia de deterioro operativo ni de un
+    plan de recuperación. Deep Value: faltan múltiplos verificables y evidencia de
+    activos infravalorados. Cíclica: las categorías descritas sugieren demanda de
+    consumo recurrente, aunque no se aportan datos de sensibilidad al ciclo. Special
+    Situation: no se identifica una operación corporativa transformadora. Distressed:
+    no hay datos de solvencia suficientes para afirmar problemas, pero tampoco para
+    evaluar integralmente el balance. Hype: no hay evidencia de una tesis especulativa
+    de alto crecimiento sin beneficios. Value Trap: no hay evidencia suministrada
+    de destrucción estructural de valor.'
+  justificacion: La información proporcionada describe un negocio de consumo con marcas
+    y categorías de compra recurrente, además de nutrición para mascotas. La cotización
+    observada es 97,12 USD y el consenso de precio objetivo es 101,9 USD; esa diferencia,
+    por sí sola, no demuestra una infravaloración significativa ni permite valorar
+    los múltiplos, que no están incluidos como observaciones utilizables en el expediente.
+    La clasificación refleja calidad aparente del modelo y ausencia de evidencia suficiente
+    para sostener un gran descuento.
+comparativa_catalizadores:
+- delta_pct: 0
+  descripcion: Resultados futuros que confirmen crecimiento orgánico y estabilidad
+    de márgenes en las principales categorías.
+  estado: vigente
+  nota_comparacion: Se mantiene la probabilidad anterior por no disponer de evidencia
+    primaria nueva que permita verificar cumplimiento o revisar la estimación.
+  probabilidad_actual: 45
+  probabilidad_anterior: 45
+- delta_pct: 0
+  descripcion: Mejora de la percepción del mercado sobre la contribución y crecimiento
+    de nutrición para mascotas.
+  estado: vigente
+  nota_comparacion: Se mantiene la estimación histórica. No hay datos segmentados
+    ni evidencia nueva que confirmen una mejora de resultados o percepción.
+  probabilidad_actual: 35
+  probabilidad_anterior: 35
 dominio_business_quality:
-  analisis: 'La descripción del negocio abarca productos recurrentes y marcas en varias
-    categorías, además de nutrición para mascotas, lo que sugiere diversificación
-    y demanda potencialmente resiliente. La existencia y durabilidad de un moat son
-    inferencias: no se aportan cuotas de mercado, datos de precios, retención, inversión
-    publicitaria ni retornos sobre capital. La valoración del dominio es provisional.'
+  analisis: La descripción del negocio incluye productos de uso recurrente y múltiples
+    categorías de consumo, lo que podría contribuir a la resiliencia de la demanda
+    y a una distribución diversificada. Las marcas, la escala y la repetición de compra
+    son mecanismos plausibles de ventaja competitiva, pero no se aportan datos de
+    cuota, retención, poder de precios, costes de cambio ni rentabilidad por segmento
+    para medir la durabilidad del moat. Nutrición para mascotas puede diversificar
+    el negocio, pero su contribución y crecimiento no están cuantificados en la evidencia
+    disponible.
   rating: buena
 dominio_catalizadores:
 - descripcion: Resultados futuros que confirmen crecimiento orgánico y estabilidad
@@ -74,99 +112,100 @@ dominio_catalizadores:
   impacto: medio
   nivel_confianza: bajo
   probabilidad_pct: 45
-- descripcion: Mejora de la percepción del mercado sobre la contribución y crecimiento
-    de nutrición para mascotas.
+- descripcion: Mejora verificable de la contribución y el crecimiento de nutrición
+    para mascotas.
   horizonte: medio
   impacto: medio
   nivel_confianza: bajo
   probabilidad_pct: 35
 dominio_esg_supply_chain:
-  analisis: La fabricación y venta internacional de bienes de consumo implica exposición
-    potencial a materias primas, envases, logística, agua, regulación de productos
-    y condiciones laborales de proveedores. No se proporcionan datos de concentración
-    de proveedores, trazabilidad, incidentes, emisiones, litigios ni auditorías; la
-    calificación refleja incertidumbre y riesgos típicos, no un hallazgo específico
-    contra la compañía.
+  analisis: El expediente no aporta métricas de emisiones, empaques, agua, seguridad
+    de producto, cumplimiento laboral, trazabilidad ni concentración de proveedores.
+    Como inferencia general a partir de las categorías descritas, materias primas,
+    empaques, fabricación y distribución pueden exponer a la compañía a costes, interrupciones
+    y exigencias regulatorias; la magnitud específica de esos riesgos no puede establecerse
+    sin datos primarios.
   rating: medio_riesgo
 dominio_financial_health:
-  analisis: La observación financiera seleccionada informa FCF TTM de USD 3.790 millones
-    para el período terminado el 2026-09-30. También informa margen operativo TTM
-    de 20,66% y crecimiento de ingresos TTM de 5,91% para ese período. Son datos de
-    una sola fuente seleccionada; los valores de otro proveedor se marcaron como no
-    comparables por falta de metadatos comparables. Sin observaciones utilizables
-    de deuda, vencimientos, efectivo y liquidez no es posible concluir sobre apalancamiento
-    o solvencia.
+  analisis: La observación financiera disponible reporta FCF TTM de 3.790 millones
+    de USD con período terminado el 2026-09-30, procedente de stockanalysis.com. La
+    misma fuente reporta margen operativo de 20,66% y crecimiento de ingresos de 5,91%
+    para TTM terminado en esa fecha. Son observaciones de fuente única y no bastan
+    para valorar la conversión de caja, su evolución, el apalancamiento, vencimientos,
+    liquidez o cobertura de intereses. No se infiere que el FCF sea ajustado.
   rating: adecuada
 dominio_growth:
-  analisis: La observación seleccionada informa crecimiento de ingresos TTM de 5,91%
-    al 2026-09-30, pero no permite separar precio, volumen, divisas, adquisiciones
-    ni contribución por segmento. La expansión en cuidado oral y nutrición para mascotas
-    son posibles motores, no resultados futuros verificados. La visibilidad del crecimiento
-    depende de datos por categoría y mercado que no se aportaron.
+  analisis: La observación disponible de stockanalysis.com registra crecimiento de
+    ingresos de 5,91% TTM al 2026-09-30. Es un dato de una sola fuente y no se proporciona
+    descomposición entre volumen, precio, mix, divisas, crecimiento orgánico o adquisiciones.
+    Los catalizadores históricos apuntan a validar crecimiento orgánico, márgenes
+    y nutrición para mascotas, pero siguen siendo hipótesis futuras, no resultados
+    confirmados.
   rating: moderado
 dominio_management:
-  analisis: No se suministran datos sobre incentivos, operaciones con partes relacionadas,
-    decisiones de asignación de capital, adquisiciones, recompras, remuneración frente
-    a resultados ni historial de ejecución. No corresponde atribuir calidad excepcional
-    o mala gestión sin esa evidencia.
+  analisis: El expediente no incluye información verificable sobre remuneración, propiedad
+    accionaria, decisiones de asignación de capital, adquisiciones, recompras, dividendos
+    o trayectoria de la dirección. No es posible emitir una evaluación sólida del
+    equipo directivo; la calificación refleja insuficiencia de evidencia, no una conclusión
+    de mala gestión.
   rating: regular
 dominio_riesgos:
-- impacto: medio
-  probabilidad: media
-  riesgo: Presión competitiva o pérdida de cuota en categorías de cuidado personal,
-    del hogar u oral
-- impacto: medio
-  probabilidad: media
-  riesgo: Aumento de costes de insumos, envases, transporte o fabricación que no pueda
-    trasladarse a precios
-- impacto: medio
-  probabilidad: media
-  riesgo: Riesgo cambiario y de ejecución en operaciones internacionales
 - impacto: alto
-  probabilidad: baja
-  riesgo: Deterioro financiero por deuda o necesidades de liquidez no visibles en
-    la evidencia suministrada
-- impacto: alto
-  probabilidad: baja
-  riesgo: Daño reputacional, regulatorio o de producto que afecte marcas y distribución
+  probabilidad: media
+  riesgo: Presión competitiva o pérdida de cuota en categorías de consumo; el expediente
+    no aporta cuotas ni evidencia reciente para medir la tendencia.
+- impacto: medio
+  probabilidad: media
+  riesgo: Aumento de costes de insumos, empaques o logística que comprima márgenes
+    o exija subidas de precios difíciles de trasladar.
+- impacto: medio
+  probabilidad: media
+  riesgo: Crecimiento o contribución de nutrición para mascotas inferior a las expectativas
+    incorporadas por inversores.
+- impacto: medio
+  probabilidad: media
+  riesgo: Exposición cambiaria por operaciones internacionales; la presencia geográfica
+    se describe como internacional, pero no se aportan cifras de exposición o cobertura.
+- impacto: medio
+  probabilidad: media
+  riesgo: 'Riesgo de valoración: los objetivos de analistas disponibles no sustituyen
+    una valoración fundamental y no se proporcionan múltiplos verificables.'
 error_mercado:
   catalizador_cambio:
-    descripcion: Una secuencia de resultados trimestrales que muestre crecimiento
-      orgánico sostenido y mejora o estabilidad de márgenes podría elevar la confianza
-      en la resiliencia del negocio; la evidencia aportada no permite confirmar que
-      esa mejora esté ocurriendo.
+    descripcion: Publicación de resultados que confirme crecimiento orgánico y estabilidad
+      o mejora de márgenes en las categorías principales, junto con una contribución
+      observable de nutrición para mascotas. Se trata de un catalizador condicionado
+      a resultados futuros; no se afirma que haya ocurrido.
     horizonte: medio
     impacto: medio
     probabilidad_pct: 45
   conclusion_error_valoracion: INCIERTO
-  consenso_actual: La cotización disponible es USD 97,42 al 2026-11-19. El consenso
-    observado de analistas es USD 101,70, con rango USD 88–112, observado el 2026-11-20.
-    La diferencia entre cotización y promedio de objetivos es una referencia, no prueba
-    de que el mercado esté equivocado ni de que esos objetivos sean una valoración
-    independiente. No se aportan múltiplos actuales completos que permitan inferir
-    con precisión el escenario implícito en el precio.
-  hipotesis_contraria: Una posible lectura contraria es que el mercado pueda estar
-    subestimando la resiliencia de categorías de consumo habitual, las marcas y la
-    contribución de nutrición para mascotas. En sentido opuesto, el mercado podría
-    estar justificadamente descontando presión competitiva, inflación de insumos,
-    menor crecimiento o una valoración exigente. Estas son hipótesis de análisis,
-    no hechos verificados en la evidencia suministrada.
-  razonamiento: La referencia de consenso se encuentra modestamente por encima de
-    la cotización, pero el rango observado también incluye un objetivo inferior al
-    precio actual. Sin múltiplos completos, series financieras suficientes, valoración
-    independiente y evidencia primaria sobre los factores operativos recientes, no
-    puede afirmarse que exista un error de valoración aprovechable. El segundo nivel
-    de análisis es reconocer que la narrativa de calidad puede estar ya reflejada
-    en el precio, mientras que una lectura excesivamente pesimista también podría
-    ignorar la recurrencia de la demanda; la información disponible no permite discriminar
-    entre ambas.
-generated_at: '2026-11-20T11:59:07.108622-03:00'
+  consenso_actual: La cotización reportada para 2026-12-01 es 97,12 USD. El consenso
+    observado de precio objetivo para 2026-12-02 es 101,9 USD, con un rango de 88
+    a 112 USD. Esto sugiere una expectativa promedio de apreciación moderada frente
+    a la cotización, pero los objetivos no son una valoración independiente ni garantizan
+    resultados. No se proporcionan múltiplos verificables ni estimaciones detalladas
+    de beneficios, por lo que no es posible identificar qué escenario implícito reflejan
+    los múltiplos actuales.
+  hipotesis_contraria: 'Una hipótesis contraria es que el mercado pueda estar valorando
+    principalmente la estabilidad y recurrencia de las categorías, sin asignar suficiente
+    valor a una mejora sostenida de crecimiento, márgenes o nutrición para mascotas.
+    La hipótesis opuesta también es plausible: que la aparente resiliencia ya esté
+    incorporada en el precio y que presión competitiva, costes o cambios en la demanda
+    impidan una expansión de beneficios. El expediente no aporta información primaria
+    reciente para resolver esas alternativas.'
+  razonamiento: El precio objetivo medio observado supera la cotización, pero la diferencia
+    es limitada y el consenso no constituye una valoración independiente. Sin múltiplos
+    comparables, estados financieros detallados, estimaciones de beneficios y evidencia
+    primaria reciente sobre tendencias operativas, no puede concluirse que exista
+    un error de valoración explotable. La tesis requiere verificar si crecimiento
+    y márgenes sostienen la valoración frente a riesgos de competencia y costes.
+generated_at: '2026-12-02T08:19:40.193871-03:00'
 integridad_tesis:
   flags: []
-  reason: No se aportó evidencia de que se haya vulnerado alguna de las categorías
-    de integridad de tesis. La ausencia de datos detallados sobre balance, gestión
-    y cuota de mercado limita el grado de confianza, pero no es evidencia de un fallo
-    de tesis.
+  reason: No se aporta evidencia que demuestre vulneración de alguna de las nueve
+    categorías de invalidez. La falta de información sobre varios aspectos es una
+    limitación del análisis, no evidencia de que la tesis haya sido invalidada.
   thesis_active: true
 opinion_valoracion: justo
 opp_id: OPP-20261023-039
@@ -197,16 +236,16 @@ prompt_inputs:
   insider_ownership: 0
   name: Colgate-Palmolive Company
   operating_margin: 20.66
-  pe_ratio: 37.54
+  pe_ratio: 37.92
   products: ''
   revenue: 21290000000.0
   revenue_growth: 5.91
-  roic: 46.98
+  roic: 43.15
   sector: Consumer Defensive
   ticker: CL
 ratios_investigados: []
 research_input_snapshot:
-  analysis_as_of_date: '2026-11-20'
+  analysis_as_of_date: '2026-12-02'
   business_model: 'Colgate-Palmolive Company, together with its subsidiaries, manufactures
     and sells consumer products in the United States and internationally. It operates
     through two segments: Oral, Personal and Home Care; and Pet Nutrition. The Oral,
@@ -229,13 +268,375 @@ research_input_snapshot:
     was founded in 1806 and is headquartered in New York, New York.'
   capital_allocation: N/A
   ceo_tenure: 0
-  current_price: 97.41999816894531
-  current_price_as_of_date: '2026-11-19'
+  current_price: 97.12000274658203
+  current_price_as_of_date: '2026-12-01'
   current_price_source: yfinance
   debt_maturity_profile: N/A
   debt_to_equity: 0.1206
   excess_return_roic_wacc: null
-  existing_wiki: ''
+  existing_wiki: '# Colgate-Palmolive Company (CL)
+
+
+    > **Nota de evidencia:** Esta entrada se basa exclusivamente en los materiales
+    DDD y AOIF proporcionados. Las fechas y métricas se reproducen tal como aparecen
+    en esos materiales; algunas no incluyen período de referencia o detalle suficiente
+    para verificarlas o reconciliarlas. Se distingue entre datos reportados, interpretaciones
+    y asuntos pendientes. No se añaden datos externos.
+
+
+    ## 1. Visión General de la Compañía
+
+
+    Colgate-Palmolive es una compañía global de productos de consumo que desarrolla,
+    fabrica y comercializa productos de higiene oral, cuidado personal y del hogar,
+    además de nutrición para mascotas. El paquete describe un negocio orientado a
+    consumidores y hogares, con ventas a través de minoristas tradicionales y comercio
+    electrónico.
+
+
+    La cadena de valor comprende investigación y desarrollo de fórmulas y marcas,
+    abastecimiento de ingredientes y envases, fabricación propia y de terceros, marketing
+    y distribución. Los materiales identifican los segmentos **Oral**, **Personal
+    and Home Care** y **Pet Nutrition**, pero no aportan un desglose verificable de
+    ingresos, geografías ni contribución por segmento.
+
+
+    Las categorías se caracterizan en AOIF como maduras, competitivas y de demanda
+    relativamente recurrente, con exposición limitada al ciclo económico. Entre las
+    empresas incluidas en la lista de compañías del mismo sector o grupo comparativo
+    de la wiki figuran [[MDLZ]], [[KO]], [[DEO]], [[COST]] y [[WMT]]. La información
+    disponible no permite afirmar que todas sean competidores directos en cada categoría.
+
+
+    ## 2. Modelo de Negocio y Posición Competitiva
+
+
+    ### Fuentes de ingresos y drivers
+
+
+    La compañía obtiene ingresos de productos de higiene oral, cuidado personal y
+    del hogar, y nutrición para mascotas. Los materiales describen como drivers relevantes
+    la evolución de ventas orgánicas, volúmenes, precios, mezcla, divisas, participación
+    de mercado y desempeño por segmento y región. No proporcionan un desglose cuantitativo
+    de estos factores.
+
+
+    ### Ventajas competitivas reportadas
+
+
+    AOIF caracteriza el moat como amplio y la posición competitiva como líder. Atribuye
+    posibles ventajas a:
+
+
+    - Reconocimiento y confianza en las marcas.
+
+    - Distribución global y escala de marketing y fabricación.
+
+    - Relaciones con profesionales dentales y veterinarios.
+
+    - Recurrrencia de la demanda en categorías de consumo.
+
+
+    Estas valoraciones son conclusiones del análisis AOIF; el paquete no incluye datos
+    específicos de cuota de mercado, penetración, retención o resultados por geografía
+    que permitan comprobarlas de forma independiente.
+
+
+    ### Dinámica competitiva
+
+
+    La empresa enfrenta competencia de marcas globales, marcas privadas y empresas
+    emergentes o digitales. Entre los riesgos competitivos identificados están la
+    pérdida de cuota y la presión sobre precios. El entorno también está expuesto
+    a variaciones en materias primas, envases, energía y transporte, cuya inflación
+    podría no trasladarse íntegramente a los precios.
+
+
+    La competencia de marcas y productos de consumo es un tema compartido con compañías
+    de la lista sectorial, como [[MDLZ]], [[KO]] y [[DEO]], aunque el paquete no detalla
+    comparaciones de desempeño entre ellas.
+
+
+    ## 3. Perfil Financiero
+
+
+    ### Métricas reportadas
+
+
+    | Métrica | Valor reportado | Período o fecha indicada | Fuente en el paquete
+    | Observaciones |
+
+    |---|---:|---|---|---|
+
+    | Crecimiento de ingresos | 5,91% | No especificado | AOIF | No se indica fórmula,
+    horizonte ni si es crecimiento orgánico. |
+
+    | Margen operativo | 20,66% | No especificado | AOIF | Sin serie histórica en
+    el material. |
+
+    | ROIC | 46,98% | No especificado | AOIF | Sin definición de cálculo ni componentes.
+    |
+
+    | Margen bruto | 60,64% | TTM al 2026-09-30 | DDD, Stock Analysis | DDD lo compara
+    con 60,11% en FY 2025. |
+
+    | Flujo de caja libre (FCF) | USD 3.789 millones | TTM al 2026-09-30 | DDD, Stock
+    Analysis | Observación de una sola fuente; no se desglosan los impulsores. |
+
+    | Current ratio | 0,96x | 2026-09-30 | DDD, Stock Analysis | No está por debajo
+    del umbral de 0,5 indicado en DDD. |
+
+    | Cobertura de intereses | 0 | TTM al 2026-09-30 | DDD, Stock Analysis | DDD señala
+    que no hay datos suficientes para reconciliar la observación; no debe interpretarse
+    sin verificación. |
+
+    | P/E | 38,55x | Período no especificado | AOIF | No se aportan precio de referencia,
+    fecha ni base de beneficios. |
+
+    | EV/EBITDA | 16,49x | Período no especificado | AOIF | No se aportan fecha ni
+    componentes del cálculo. |
+
+    | FCF yield | 0 | Período no especificado | AOIF | No se explica la metodología;
+    no es posible reconciliarlo con el FCF TTM reportado por DDD. |
+
+
+    **Fuentes con URL disponibles en el paquete:** DDD atribuye las observaciones
+    de mercado y ratios a [Stock Analysis — estadísticas de CL](https://stockanalysis.com/stocks/CL/statistics/)
+    y la cotización/consenso a [Stock Analysis — CL](https://stockanalysis.com/stocks/cl/).
+    AOIF no incluye URLs para sus métricas.
+
+
+    ### Tendencia, caja y estructura de capital
+
+
+    AOIF califica la tendencia financiera como estable, pero no aporta una serie temporal
+    para ingresos, márgenes, deuda, capital invertido o FCF. DDD no pudo calcular
+    el CAGR de ingresos a tres años ni el crecimiento comparable del FCF por falta
+    de fuentes admisibles en el conjunto de investigación y de períodos comparables.
+
+
+    No se proporcionan datos suficientes sobre deuda neta, vencimientos, capex, acciones
+    diluidas o evolución de la participación accionaria. Por ello, no puede evaluarse
+    de forma completa la estructura de capital ni la conversión de beneficios en caja.
+
+
+    ## 4. Management y Gobierno Corporativo
+
+
+    AOIF evalúa la calidad del management como **buena**, la asignación de capital
+    como **neutral** y el alineamiento de insiders como **moderado**. El paquete no
+    identifica directivos, operaciones de insiders, remuneración, objetivos de incentivos,
+    composición del consejo ni métricas de independencia.
+
+
+    Estas calificaciones deben tratarse como conclusiones del análisis AOIF, no como
+    una evaluación verificable con la información incluida. Hace falta revisar divulgaciones
+    corporativas para valorar la asignación de capital, los incentivos y el gobierno
+    corporativo con mayor precisión.
+
+
+    ## 5. Tesis de Inversión
+
+
+    ### Caso alcista
+
+
+    - **Demanda potencialmente resiliente:** AOIF describe categorías maduras y de
+    compra recurrente, lo que podría aportar estabilidad relativa frente a negocios
+    más cíclicos.
+
+    - **Marcas y escala:** el análisis AOIF identifica reconocimiento de marca, distribución
+    global y escala de marketing y fabricación como fuentes de ventaja competitiva.
+
+    - **Rentabilidad reportada:** AOIF aporta un ROIC de 46,98% y un margen operativo
+    de 20,66%. Son indicadores favorables si se confirman con definiciones, períodos
+    y series comparables.
+
+    - **Señales operativas por seguir:** DDD reporta un margen bruto TTM de 60,64%
+    al 2026-09-30, frente a 60,11% en FY 2025, y FCF TTM de USD 3.789 millones. Estos
+    datos pueden servir como puntos de seguimiento, pero no identifican por sí solos
+    las causas del cambio en margen ni la sostenibilidad de la generación de caja.
+
+
+    ### Límites de la tesis
+
+
+    La evidencia no demuestra una oportunidad de crecimiento tipo *multibagger*, no
+    cuantifica retornos incrementales sobre capital y no permite separar el crecimiento
+    entre precios, volúmenes, mezcla, divisas o adquisiciones. La cotización y el
+    consenso son referencias de mercado, no estimaciones de valor intrínseco.
+
+
+    DDD reporta un precio objetivo de consenso de **USD 101,70** al 2026-11-22 y una
+    cotización de **USD 99,19** al 2026-11-20. La diferencia entre ambas cifras no
+    constituye por sí sola evidencia de infravaloración.
+
+
+    **Estado de la tesis:** investigación fundamental incompleta; no se valida un
+    error de valoración con la evidencia disponible.
+
+
+    ## 6. Riesgos y Contra-Tesis
+
+
+    ### Riesgos principales
+
+
+    | Riesgo | Evaluación incluida en AOIF | Posible consecuencia |
+
+    |---|---|---|
+
+    | Pérdida de cuota o presión sobre precios | Impacto medio; probabilidad media
+    | Menor crecimiento, deterioro de márgenes o debilitamiento de la posición competitiva.
+    |
+
+    | Inflación de insumos, envases, energía o transporte | Impacto medio; probabilidad
+    media | Compresión de márgenes si no puede trasladarse el aumento de costos a
+    precios. |
+
+    | Evidencia financiera incompleta | Señalado por DDD | Impide evaluar con confianza
+    el crecimiento, la rentabilidad y la capacidad de servicio de deuda. |
+
+    | Dependencia de observaciones de una sola fuente | Señalado por DDD para algunas
+    métricas | Reduce la posibilidad de verificar cifras y explicar sus movimientos.
+    |
+
+
+    ### Contra-tesis y falsadores
+
+
+    - Una serie verificable que mostrara deterioro persistente de márgenes brutos
+    o generación de caja debilitaría la hipótesis de resiliencia operativa.
+
+    - Evidencia de pérdida sostenida de participación, menor penetración o erosión
+    de marca refutaría la hipótesis de una ventaja competitiva duradera.
+
+    - Si el crecimiento reportado dependiera principalmente de subidas de precios,
+    mientras caen volúmenes o cuota, la calidad y sostenibilidad del crecimiento requerirían
+    una reevaluación.
+
+    - Una cobertura de intereses realmente débil podría elevar la preocupación financiera,
+    pero la observación de 0 reportada por DDD no puede interpretarse sin reconciliar
+    EBIT e intereses.
+
+
+    ## 7. Catalizadores y Timeline
+
+
+    No se identifican eventos corporativos fechados, lanzamientos, cambios regulatorios,
+    adquisiciones ni otros catalizadores con fecha esperada en los materiales.
+
+
+    | Elemento de seguimiento | Fecha disponible | Posible relevancia |
+
+    |---|---|---|
+
+    | Margen bruto TTM de 60,64% frente a 60,11% en FY 2025 | TTM al 2026-09-30; comparación
+    con FY 2025 | Puede ayudar a seguir el desempeño operativo. El paquete no explica
+    si el cambio se debe a precios, volúmenes, mezcla, insumos u otros factores. |
+
+    | FCF de USD 3.789 millones | TTM al 2026-09-30 | Punto de referencia para analizar
+    la generación de caja; faltan datos sobre capex y componentes. |
+
+    | Cotización de USD 99,19 | 2026-11-20 | Referencia de mercado, no catalizador
+    corporativo ni valor intrínseco. |
+
+    | Consenso de precio objetivo de USD 101,70 | 2026-11-22 | Referencia de mercado;
+    no permite inferir por sí sola expectativas operativas verificadas. |
+
+
+    El seguimiento debería centrarse en ventas orgánicas, volúmenes, precios y cuotas
+    por segmento y región, además de la evolución de márgenes y la capacidad de compensar
+    la inflación de costos.
+
+
+    ## 8. Marco de Valoración
+
+
+    AOIF reporta P/E de 38,55x y EV/EBITDA de 16,49x, pero no especifica fecha, base
+    de resultados ni supuestos. También reporta FCF yield de 0, sin metodología; esta
+    cifra no puede reconciliarse con el FCF TTM informado por DDD.
+
+
+    AOIF concluye que el valor intrínseco no es estimable rigurosamente con la información
+    disponible y que el margen de seguridad es insuficiente. Faltan, entre otros elementos,
+    un precio de referencia consistente, FCF normalizado, deuda neta y supuestos explícitos
+    de crecimiento y tasa de descuento.
+
+
+    ### Enfoque apropiado para una evaluación posterior
+
+
+    - **Valoración por flujo de caja descontado:** requiere FCF normalizado, inversión
+    necesaria, supuestos de crecimiento por segmento, margen sostenible, tasa de descuento
+    y valor terminal.
+
+    - **Múltiplos comparables:** requiere normalizar beneficios y flujo de caja, fechar
+    las métricas y utilizar comparables pertinentes. La lista sectorial de la wiki
+    incluye [[MDLZ]], [[KO]], [[DEO]] y [[KHC]] no aparece en la lista proporcionada;
+    por tanto, no debe tratarse como comparable sin investigación adicional.
+
+    - **Análisis de sensibilidad:** debería mostrar cómo cambia el valor estimado
+    ante variaciones en crecimiento de ventas, márgenes, conversión de FCF, reinversión
+    y tasa de descuento.
+
+
+    No hay base suficiente para fijar una valoración intrínseca o una sensibilidad
+    numérica. La cotización y el consenso reportados son datos de mercado, no sustitutos
+    de ese análisis.
+
+
+    ## 9. Preguntas Abiertas y Agenda de Investigación
+
+
+    1. ¿Qué proporción del crecimiento reciente procede de volúmenes, precios, mezcla,
+    divisas o adquisiciones?
+
+    2. ¿Cómo evolucionan ventas, participación, penetración y rentabilidad por segmento
+    y geografía?
+
+    3. ¿Qué evidencia cuantitativa respalda la ventaja de marca, la recurrencia y
+    las relaciones con profesionales dentales y veterinarios?
+
+    4. ¿Cómo se comparan los márgenes y la cuota de CL con los de competidores y marcas
+    privadas en cada categoría?
+
+    5. ¿Cuál es la conversión de ingresos y beneficios en flujo de caja operativo
+    y FCF, y qué nivel de capex se requiere?
+
+    6. ¿Cuáles son la deuda neta, los vencimientos y la cobertura de intereses calculada
+    con EBIT e intereses reconciliables?
+
+    7. ¿Cómo han evolucionado las acciones diluidas y la participación de insiders?
+    DDD no pudo evaluar la dilución interanual por falta de una serie comparable.
+
+    8. ¿Qué metodología y períodos sustentan el ROIC de 46,98%, el margen operativo
+    de 20,66%, el P/E de 38,55x y el EV/EBITDA de 16,49x reportados por AOIF?
+
+    9. ¿Cuál es el FCF normalizado y qué supuestos permitirían estimar el valor intrínseco
+    y el margen de seguridad?
+
+    10. ¿Qué divulgaciones permiten evaluar remuneración, incentivos, independencia
+    y composición del consejo?
+
+
+    **Agenda prioritaria:** obtener series financieras comparables y documentación
+    corporativa verificable; desglosar crecimiento y márgenes por segmento y región;
+    reconciliar FCF, deuda y cobertura de intereses; y solo entonces construir escenarios
+    operativos y de valoración.
+
+
+    ---
+
+
+    ## Related Companies
+
+
+    - **Same Sector**: [[ABEV|Ambev S.A.]], [[COST|Costco Wholesale Corporation]],
+    [[DEO|Diageo plc]], [[FMX|Fomento Económico Mexicano, S.A.B. de C.V.]], [[KO|The
+    Coca-Cola Company]], [[MDLZ|Mondelez International, Inc.]], [[MO|Altria Group,
+    Inc.]], [[PM|Philip Morris International Inc.]], [[SYY|Sysco Corporation]], [[TGT|Target
+    Corporation]], [[WMT|Walmart Inc.]]'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": "USD", "field_sources":
     {"analyst_consensus": ["stockanalysis.com"], "asset_type": ["yfinance"], "avg_dollar_volume_usd":
@@ -281,14 +682,14 @@ research_input_snapshot:
     "total_debt_history": ["stockanalysis.com"], "url": ["stockanalysis.com"], "volume_avg":
     ["stockanalysis.com"], "volume_history": ["yfinance"]}, "observations": {"fcf":
     {"currency": null, "non_comparable_reason": null, "non_comparable_values": {},
-    "observed_at": "2026-11-01T10:17:21.433983+00:00", "period_end_date": "2026-09-30",
+    "observed_at": "2026-12-01T20:45:01.897802+00:00", "period_end_date": "2026-09-30",
     "period_status": "SINGLE_SOURCE", "period_type": "TTM", "provider_period_end_timestamp":
     null, "selected_source": "stockanalysis.com", "source_metadata": {"stockanalysis.com":
     {"currency": null, "period_end_date": "2026-09-30", "period_type": "TTM", "source_url":
     "https://stockanalysis.com/stocks/CL/statistics/", "unit": "provider_financial_currency"}},
     "unit": "provider_financial_currency", "values": {"stockanalysis.com": 3790000000.0}},
     "operating_margin_pct": {"currency": null, "non_comparable_reason": "missing_period_unit_or_cutoff",
-    "non_comparable_values": {"yfinance": 20.376}, "observed_at": "2026-11-01T10:17:21.433983+00:00",
+    "non_comparable_values": {"yfinance": 20.662001}, "observed_at": "2026-12-01T20:45:01.897802+00:00",
     "period_end_date": "2026-09-30", "period_status": "SINGLE_SOURCE", "period_type":
     "TTM", "provider_period_end_timestamp": null, "selected_source": "stockanalysis.com",
     "source_metadata": {"stockanalysis.com": {"currency": null, "period_end_date":
@@ -297,14 +698,14 @@ research_input_snapshot:
     "2026-09-30", "period_type": "PROVIDER_REPORTED_UNSPECIFIED", "unit": "percentage_points"}},
     "unit": "percentage_points", "values": {"stockanalysis.com": 20.66}}, "revenue_growth_pct":
     {"currency": null, "non_comparable_reason": "missing_period_unit_or_cutoff", "non_comparable_values":
-    {"yfinance": 4.6}, "observed_at": "2026-11-01T10:17:21.433983+00:00", "period_end_date":
+    {"yfinance": 4.6}, "observed_at": "2026-12-01T20:45:01.897802+00:00", "period_end_date":
     "2026-09-30", "period_status": "SINGLE_SOURCE", "period_type": "TTM", "provider_period_end_timestamp":
     null, "selected_source": "stockanalysis.com", "source_metadata": {"stockanalysis.com":
     {"currency": null, "period_end_date": "2026-09-30", "period_type": "TTM", "source_url":
     "https://stockanalysis.com/stocks/cl/financials/", "unit": "percentage_points"},
     "yfinance": {"currency": null, "period_end_date": "2026-09-30", "period_type":
     "PROVIDER_REPORTED_UNSPECIFIED", "unit": "percentage_points"}}, "unit": "percentage_points",
-    "values": {"stockanalysis.com": 5.91}}}, "observed_at": "2026-11-19T19:16:13.246899+00:00",
+    "values": {"stockanalysis.com": 5.91}}}, "observed_at": "2026-12-02T08:23:07.029658+00:00",
     "period_end": "2026-09-30", "sources_used": ["stockanalysis.com", "yfinance"]}'
   geography: ''
   insider_ownership: 0
@@ -324,16 +725,16 @@ research_input_snapshot:
     and oth'
   revenue: 21290000000.0
   revenue_growth: 5.91
-  roic: 46.98
+  roic: 43.15
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    112.0, "low": 88.0, "mean": 101.7, "median": 101.7, "observed_at": "2026-11-20T11:58:37.055550-03:00",
-    "sources": [{"as_of_date": "2026-11-20", "name": "stockanalysis", "observed_at":
-    "2026-11-20T11:58:37.055550-03:00", "observed_date": "2026-11-20", "target_price":
-    101.7, "url": "https://stockanalysis.com/stocks/cl/forecast/"}, {"as_of_date":
-    "2026-11-20", "name": "yfinance", "observed_at": "2026-11-20T11:58:37.055550-03:00",
-    "observed_date": "2026-11-20", "target_price": 101.7, "url": "https://finance.yahoo.com/quote/CL/"}]},
-    "current_quote": {"as_of_date": "2026-11-19", "currency": "USD", "price": 97.41999816894531,
-    "sources": [{"as_of_date": "2026-11-19", "name": "yfinance", "url": "https://finance.yahoo.com/quote/CL/"}]}}'
+    112.0, "low": 88.0, "mean": 101.9, "median": 101.9, "observed_at": "2026-12-02T08:19:17.096189-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T08:19:17.096189-03:00", "observed_date": "2026-12-02", "target_price":
+    101.9, "url": "https://stockanalysis.com/stocks/cl/forecast/"}, {"as_of_date":
+    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T08:19:17.096189-03:00",
+    "observed_date": "2026-12-02", "target_price": 101.9, "url": "https://finance.yahoo.com/quote/CL/"}]},
+    "current_quote": {"as_of_date": "2026-12-01", "currency": "USD", "price": 97.12000274658203,
+    "sources": [{"as_of_date": "2026-12-01", "name": "yfinance", "url": "https://finance.yahoo.com/quote/CL/"}]}}'
   sector: Consumer Defensive
   ticker: CL
 research_trigger:
@@ -341,101 +742,116 @@ research_trigger:
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: 55293be85c73dde15838aba8aed7d7600f26b50695147c180c98790153681502
+    sha256: 978df527ba1c176b90fb0092fd9c91e31248110b976a16752774a391af8b9fe7
   strategy_id: COMPOUNDER
   strategy_version: positive_fundamentals_v1
   trigger_type: monthly
-  triggered_at: '2026-11-20T11:59:07.108622-03:00'
-resumen_ejecutivo: 'Colgate-Palmolive presenta un perfil de negocio defensivo y diversificado
-  entre productos de cuidado personal y del hogar y nutrición para mascotas. La evidencia
-  financiera estructurada incluye FCF TTM de USD 3.790 millones al 2026-09-30, margen
-  operativo de 20,66% y crecimiento de ingresos de 5,91%, ambos seleccionados de una
-  sola fuente y con datos no comparables de otro proveedor; no deben tratarse como
-  corroboración múltiple. La valoración no se puede establecer con solidez a partir
-  de los datos entregados. Clasificación provisional: Quality at Fair Price; tesis
-  activa, con confianza limitada por la ausencia de documentación primaria y datos
-  detallados de deuda, capital, segmentos y valoración.'
+  triggered_at: '2026-12-02T08:19:40.193871-03:00'
+resumen_ejecutivo: 'CL presenta un perfil de consumo recurrente y una cartera que
+  incluye cuidado oral, personal y del hogar, además de nutrición para mascotas, según
+  el contexto aportado. La evidencia financiera estructurada es limitada: registra
+  FCF TTM de 3.790 millones de USD al 2026-09-30 y crecimiento de ingresos reportado
+  de 5,91% por una sola fuente; el valor de margen operativo reportado es 20,66%.
+  No se aportan datos suficientes para evaluar deuda, liquidez, valoración por múltiplos
+  ni calidad de la caja a lo largo del tiempo. La diferencia entre cotización y consenso
+  de precio objetivo no basta para concluir infravaloración. La oportunidad se clasifica
+  como Quality at Fair Price, con error de mercado incierto y catalizadores operativos
+  que deben confirmarse.'
 risk_flags: []
 scenario_analysis:
-  as_of_date: '2026-11-20'
+  as_of_date: '2026-12-02'
   currency: USD
-  horizon_date: '2027-11-20'
+  horizon_date: '2027-12-02'
   scenarios:
   - falsifiers:
-    - Resultados y divulgaciones primarias que muestren crecimiento orgánico sostenido
-      y márgenes estables o crecientes.
-    - Revisiones de objetivos y datos de mercado verificables que sitúen la referencia
-      relevante por encima del ancla bajista.
+    - Resultados futuros que confirmen crecimiento orgánico y márgenes estables o
+      crecientes.
+    - Evidencia segmentada de contribución y crecimiento sostenidos de nutrición para
+      mascotas.
+    - Revisión observable del rango de objetivos que elimine 88 USD como referencia
+      baja.
     id: BEAR
     key_assumptions:
-    - El sentimiento o las estimaciones de analistas se desplazan hacia el extremo
-      inferior de la referencia observada.
-    - La presión competitiva, los costes o la ejecución podrían limitar la confianza
-      en el crecimiento y los márgenes; son supuestos, no hechos verificados.
-    rationale: 'Caso bajista anclado en el límite inferior del rango de objetivos
-      observado. No se presenta como valoración independiente: la evidencia disponible
-      no permite justificar un precio fuera del rango ni atribuir una causa concreta
-      al escenario.'
+    - El crecimiento orgánico o la estabilidad de márgenes no se confirman en los
+      resultados futuros.
+    - La contribución de nutrición para mascotas no mejora lo suficiente para compensar
+      presión competitiva o de costes.
+    - El mercado asigna a CL una referencia de precio próxima al límite bajo observado
+      de 88 USD.
+    rationale: Caso adverso anclado en el límite bajo del rango de objetivos observado.
+      Representa un resultado en el que las expectativas operativas no se cumplen
+      y la referencia de mercado se desplaza hacia el extremo inferior del rango;
+      no es una valoración independiente ni una predicción.
     sources:
-    - as_of_date: '2026-11-20'
-      name: Stock Analysis
+    - as_of_date: '2026-12-01'
+      name: yfinance
+      url: https://finance.yahoo.com/quote/CL/
+    - as_of_date: '2026-12-02'
+      name: stockanalysis
       url: https://stockanalysis.com/stocks/cl/forecast/
     target_price: 88
   - falsifiers:
-    - Resultados primarios que muestren deterioro sostenido de crecimiento, márgenes
-      o cuota de mercado.
-    - Revisiones verificables del rango de objetivos hacia abajo o evidencia de riesgos
-      financieros materiales.
+    - Debilitamiento persistente del crecimiento o deterioro de márgenes en resultados
+      futuros.
+    - Evidencia de que la contribución de nutrición para mascotas se estanca o reduce
+      la rentabilidad.
+    - Revisión observable del rango de objetivos que elimine 112 USD como referencia
+      alta.
     id: BULL
     key_assumptions:
-    - La confianza del mercado converge hacia el extremo superior de los objetivos
-      observados.
-    - El crecimiento y la resiliencia de las categorías principales se mantienen;
-      los resultados futuros que lo confirmarían no están documentados en la entrada.
-    rationale: Caso alcista anclado en el límite superior del rango de objetivos observado.
-      El precio es una referencia de analistas, no un resultado garantizado ni una
-      valoración independiente. La información suministrada no sustenta objetivos
-      superiores.
+    - Los resultados futuros confirman crecimiento orgánico y estabilidad o mejora
+      de márgenes en las principales categorías.
+    - Nutrición para mascotas contribuye de forma observable al crecimiento sin deteriorar
+      la rentabilidad.
+    - El mercado asigna a CL una referencia de precio próxima al límite alto observado
+      de 112 USD.
+    rationale: Caso favorable anclado en el límite alto del rango de objetivos observado.
+      Requiere confirmación de crecimiento y márgenes y una mejora de expectativas;
+      el objetivo no es una valoración independiente ni una garantía de rendimiento.
     sources:
-    - as_of_date: '2026-11-20'
-      name: Stock Analysis
+    - as_of_date: '2026-12-01'
+      name: yfinance
+      url: https://finance.yahoo.com/quote/CL/
+    - as_of_date: '2026-12-02'
+      name: stockanalysis
       url: https://stockanalysis.com/stocks/cl/forecast/
     target_price: 112
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 61
+score_general: 62
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-11-20T11:58:37.055550-03:00'
+  calculado_at: '2026-12-02T08:19:17.096189-03:00'
   fuentes:
-    stockanalysis: 101.7
-    yfinance: 101.7
-  mediana: 101.7
+    stockanalysis: 101.9
+    yfinance: 101.9
+  mediana: 101.9
   n_fuentes: 2
-  promedio: 101.7
+  promedio: 101.9
   source_references:
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-11-20T11:58:37.055550-03:00'
-    observed_date: '2026-11-20'
-    target_price: 101.7
+    observed_at: '2026-12-02T08:19:17.096189-03:00'
+    observed_date: '2026-12-02'
+    target_price: 101.9
     url: https://stockanalysis.com/stocks/cl/forecast/
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: yfinance
-    observed_at: '2026-11-20T11:58:37.055550-03:00'
-    observed_date: '2026-11-20'
-    target_price: 101.7
+    observed_at: '2026-12-02T08:19:17.096189-03:00'
+    observed_date: '2026-12-02'
+    target_price: 101.9
     url: https://finance.yahoo.com/quote/CL/
   target_high: 112.0
   target_low: 88.0
-tesis_inversion: La tesis es la de un negocio defensivo con productos de compra recurrente
-  y diversidad de categorías, cuya caja reportada y referencias de analistas son compatibles
-  con una valoración razonable, pero no prueban infravaloración. La inversión dependería
-  de la persistencia del crecimiento orgánico, la capacidad de proteger márgenes y
-  la continuidad del moat. Con la información disponible, el caso positivo no compensa
-  de manera demostrable los riesgos de ejecución y valoración; se requiere verificación
-  primaria antes de sostener una conclusión más firme.
+tesis_inversion: La tesis favorable depende de que las categorías de compra recurrente
+  mantengan demanda y poder de precios, y de que nutrición para mascotas aporte crecimiento
+  sin deteriorar márgenes. La evidencia disponible muestra FCF TTM y observaciones
+  de crecimiento y margen operativo de fuente única, pero no permite juzgar la valoración
+  mediante múltiplos ni establecer la salud integral del balance. Por ello, la cotización
+  parece razonable frente al consenso observado, pero no hay base suficiente para
+  afirmar un descuento atractivo. La tesis debe revisarse si se confirma pérdida estructural
+  de cuota, deterioro persistente de márgenes o debilitamiento del crecimiento.
 ticker: CL
 version: '3.0'

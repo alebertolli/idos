@@ -1,160 +1,6 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento interanual de los ingresos del ejercicio fiscal 2027
-      es inferior al 10%.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La empresa informa una pérdida de programas relevantes o una contracción
-      de ingresos que impida alcanzar el umbral anual.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El crecimiento interanual de los ingresos del ejercicio fiscal 2027 es inferior
-    al 10%.
-  - La empresa informa una pérdida de programas relevantes o una contracción de ingresos
-    que impida alcanzar el umbral anual.
-  horizon: medio
-  id: H1-OPP-20261023-040
-  opportunity_id: OPP-20261023-040
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-03-31'
-    expected: 10.0
-    met: null
-    metric: Variación interanual de ingresos consolidados del ejercicio fiscal 2027
-    prediction: Los ingresos consolidados del ejercicio fiscal 2027 serán al menos
-      un 10% superiores a los del ejercicio fiscal 2026, según los estados financieros
-      anuales publicados a más tardar en la fecha objetivo.
-    unit: porcentaje mínimo
-  priority: critical
-  probability: 0.5
-  rationale: La tesis identifica una posible demanda persistente de infraestructura
-    tecnológica y capacidades de ejecución diferenciadas. La evidencia disponible
-    confirma crecimiento elevado en una observación, pero no demuestra que sea sostenible;
-    por ello, esta hipótesis pone a prueba esa persistencia sin asumirla como un hecho.
-  review_trigger: Dejar de creerla si los resultados anuales del ejercicio fiscal
-    2027 muestran crecimiento de ingresos inferior al 10%, o antes si Celestica anuncia
-    la pérdida de un programa relevante que reduzca materialmente las perspectivas
-    de ingresos.
-  secondary_hypotheses: []
-  statement: La demanda de soluciones de manufactura tecnológica y la capacidad de
-    Celestica para integrar ingeniería, abastecimiento y producción permitirán que
-    sus ingresos crezcan durante el ejercicio fiscal 2027.
-  status: ACTIVE
-  ticker: CLS
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El margen operativo ajustado del ejercicio fiscal 2027 resulta inferior
-      al 5,5%.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Dos trimestres consecutivos reportan un margen operativo ajustado inferior
-      al 5,0%, sin una explicación temporal y cuantificada que la empresa sustente
-      posteriormente.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El margen operativo ajustado del ejercicio fiscal 2027 resulta inferior al 5,5%.
-  - Dos trimestres consecutivos reportan un margen operativo ajustado inferior al
-    5,0%, sin una explicación temporal y cuantificada que la empresa sustente posteriormente.
-  horizon: medio
-  id: H2-OPP-20261023-040
-  opportunity_id: OPP-20261023-040
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-03-31'
-    expected: 5.5
-    met: null
-    metric: Margen operativo ajustado del ejercicio fiscal 2027
-    prediction: El margen operativo ajustado acumulado del ejercicio fiscal 2027 será
-      de al menos 5,5%, calculado como el resultado operativo ajustado dividido por
-      los ingresos, usando la definición reportada por la empresa de forma consistente.
-    unit: porcentaje mínimo
-  priority: critical
-  probability: 0.5
-  rationale: La complejidad de integrar ingeniería, abastecimiento y producción podría
-    sostener la rentabilidad, pero la tesis advierte que la estabilidad de márgenes
-    no está demostrada. Un margen ajustado sostenido sería evidencia de que el crecimiento
-    no se está obteniendo a costa de una erosión material de la rentabilidad.
-  review_trigger: Dejar de creerla si los resultados anuales del ejercicio fiscal
-    2027 muestran un margen inferior al 5,5%, o si dos trimestres consecutivos quedan
-    por debajo del 5,0% y la dirección no demuestra una recuperación verificable en
-    el trimestre siguiente.
-  secondary_hypotheses:
-  - H1-OPP-20261023-040
-  statement: Celestica mantendrá márgenes operativos ajustados suficientemente estables
-    durante el ejercicio fiscal 2027, pese a los riesgos de costes, mezcla de productos
-    y ejecución propios de la manufactura por contrato.
-  status: ACTIVE
-  ticker: CLS
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El flujo de caja libre acumulado del ejercicio fiscal 2027 es cero
-      o negativo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Con resultado neto ajustado positivo, el flujo de caja libre representa
-      menos del 50% de ese resultado.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La conversión de caja depende de una reducción puntual de cuentas por
-      cobrar o inventarios que no se sostiene en los trimestres siguientes.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El flujo de caja libre acumulado del ejercicio fiscal 2027 es cero o negativo.
-  - Con resultado neto ajustado positivo, el flujo de caja libre representa menos
-    del 50% de ese resultado.
-  - La conversión de caja depende de una reducción puntual de cuentas por cobrar o
-    inventarios que no se sostiene en los trimestres siguientes.
-  horizon: medio
-  id: H3-OPP-20261023-040
-  opportunity_id: OPP-20261023-040
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-03-31'
-    expected: 50.0
-    met: null
-    metric: Flujo de caja libre del ejercicio fiscal 2027 como proporción del resultado
-      neto ajustado
-    prediction: El flujo de caja libre acumulado del ejercicio fiscal 2027, definido
-      como flujo de efectivo de operaciones menos compras de inmovilizado, será positivo
-      y equivaldrá al menos al 50% del resultado neto ajustado acumulado del mismo
-      ejercicio, siempre que este último sea positivo.
-    unit: porcentaje mínimo, con flujo de caja libre positivo
-  priority: critical
-  probability: 0.5
-  rationale: La evidencia aportada registra flujo de caja libre positivo en una observación,
-    pero no permite establecer si es recurrente ni si acompaña al crecimiento. La
-    conversión de ventas y resultados en caja es un riesgo central para la tesis y
-    puede contrastarse con los estados de flujo de efectivo.
-  review_trigger: Dejar de creerla si los estados anuales del ejercicio fiscal 2027
-    muestran flujo de caja libre no positivo o una conversión inferior al 50%; también
-    si dos trimestres consecutivos exhiben una conversión débil sin recuperación en
-    el siguiente.
-  secondary_hypotheses:
-  - H1-OPP-20261023-040
-  - H2-OPP-20261023-040
-  statement: El crecimiento de Celestica se convertirá en flujo de caja libre positivo
-    y no dependerá principalmente de acumular capital circulante.
-  status: ACTIVE
-  ticker: CLS
-  version: 1
-- confidence: 0.0
-  falsification:
   - condition: La rentabilidad total de CLS menos la del Nasdaq Composite es inferior
       a 10 puntos porcentuales en la fecha objetivo.
     metric: ''
@@ -211,6 +57,154 @@ hypotheses:
   statement: Si el crecimiento y la conversión de caja se sostienen, el mercado reconocerá
     mejor la capacidad de ejecución de Celestica y sus acciones superarán al Nasdaq
     Composite durante los próximos doce meses.
+  status: ACTIVE
+  ticker: CLS
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: Los ingresos del primer trimestre de 2027 crecen menos del 10% interanual.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La empresa no publica ingresos comparables que permitan medir el crecimiento
+      interanual antes de la fecha objetivo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - Los ingresos del primer trimestre de 2027 crecen menos del 10% interanual.
+  - La empresa no publica ingresos comparables que permitan medir el crecimiento interanual
+    antes de la fecha objetivo.
+  horizon: corto
+  id: H1-OPP-20261023-040
+  opportunity_id: OPP-20261023-040
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-05-15'
+    expected: 10.0
+    met: null
+    metric: Crecimiento interanual de ingresos del primer trimestre de 2027
+    prediction: En los resultados del primer trimestre de 2027, publicados a más tardar
+      el 2027-05-15, los ingresos serán al menos un 10% superiores a los del mismo
+      trimestre del año anterior.
+    unit: porcentaje mínimo
+  priority: critical
+  probability: 0.5
+  rationale: 'La demanda sostenida de manufactura e integración de sistemas tecnológicos
+    podría traducirse en nuevos pedidos e ingresos reconocidos. Esta hipótesis es
+    condicional: el contexto disponible no aporta cifras recientes verificadas ni
+    demuestra que la demanda se mantenga.'
+  review_trigger: Dejar de creerla si los resultados del primer trimestre de 2027
+    muestran crecimiento interanual inferior al 10%, o si no se publican datos comparables
+    antes del 2027-05-15.
+  secondary_hypotheses: []
+  statement: Celestica mantendrá crecimiento interanual de ingresos durante el primer
+    trimestre de 2027, en vez de que el crecimiento reciente resulte episódico.
+  status: ACTIVE
+  ticker: CLS
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El flujo de caja libre acumulado de los doce meses terminados el 2027-06-30
+      es negativo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El flujo de caja libre acumulado representa menos del 70% del beneficio
+      neto acumulado.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La empresa no publica datos suficientes para calcular ambas métricas
+      antes de la fecha objetivo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El flujo de caja libre acumulado de los doce meses terminados el 2027-06-30 es
+    negativo.
+  - El flujo de caja libre acumulado representa menos del 70% del beneficio neto acumulado.
+  - La empresa no publica datos suficientes para calcular ambas métricas antes de
+    la fecha objetivo.
+  horizon: medio
+  id: H2-OPP-20261023-040
+  opportunity_id: OPP-20261023-040
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-08-15'
+    expected: 70.0
+    met: null
+    metric: Flujo de caja libre acumulado dividido por beneficio neto acumulado, últimos
+      doce meses
+    prediction: Para los doce meses terminados el 2027-06-30, el flujo de caja libre
+      acumulado será positivo y equivaldrá al menos al 70% del beneficio neto acumulado
+      del mismo periodo; la información deberá estar publicada a más tardar el 2027-08-15.
+    unit: porcentaje mínimo, con flujo de caja libre positivo
+  priority: critical
+  probability: 0.5
+  rationale: El crecimiento de ventas solo respaldaría una tesis de calidad si no
+    queda absorbido por capital de trabajo, inversiones u otros usos de caja. La tesis
+    aportada identifica la conversión de caja como una variable por verificar, pero
+    no ofrece una serie financiera que permita darla por probada.
+  review_trigger: Dejar de creerla si los estados financieros disponibles para el
+    periodo terminado el 2027-06-30 muestran flujo de caja libre negativo o conversión
+    inferior al 70%, o si no permiten calcularla antes del 2027-08-15.
+  secondary_hypotheses:
+  - H1-OPP-20261023-040
+  statement: Celestica convertirá una parte sustancial de sus beneficios en flujo
+    de caja libre durante los doce meses que terminen el 2027-06-30.
+  status: ACTIVE
+  ticker: CLS
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El rendimiento total de CLS menos el rendimiento total del S&P 500
+      es inferior a 10 puntos porcentuales en el periodo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La acción registra un rendimiento total inferior al del S&P 500, aunque
+      los indicadores operativos y de caja cumplan H1 y H2.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El rendimiento total de CLS menos el rendimiento total del S&P 500 es inferior
+    a 10 puntos porcentuales en el periodo.
+  - La acción registra un rendimiento total inferior al del S&P 500, aunque los indicadores
+    operativos y de caja cumplan H1 y H2.
+  horizon: largo
+  id: H3-OPP-20261023-040
+  opportunity_id: OPP-20261023-040
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-02'
+    expected: 10.0
+    met: null
+    metric: Rendimiento total de CLS menos rendimiento total del S&P 500
+    prediction: Entre el cierre del 2026-12-02 y el cierre del 2027-12-02, el rendimiento
+      total de CLS, incluidos dividendos, superará al del S&P 500 en al menos 10 puntos
+      porcentuales.
+    unit: puntos porcentuales mínimos
+  priority: important
+  probability: 0.5
+  rationale: La continuidad del crecimiento y una conversión de caja adecuada podrían
+    reducir la percepción de desaceleración y respaldar la valoración. Sin embargo,
+    la diferencia entre la cotización y los objetivos de analistas mencionada en el
+    contexto no demuestra infravaloración; el rendimiento relativo es una prueba observable
+    de mercado, no una garantía de que la valoración converja.
+  review_trigger: Dejar de creerla el 2027-12-02 si CLS no supera al S&P 500 por al
+    menos 10 puntos porcentuales; abandonar antes la premisa fundamental si se falsan
+    H1 o H2.
+  secondary_hypotheses:
+  - H1-OPP-20261023-040
+  - H2-OPP-20261023-040
+  statement: Si Celestica confirma crecimiento y conversión de caja, su acción superará
+    al S&P 500 en rendimiento total durante los doce meses posteriores a la fecha
+    de corte.
   status: ACTIVE
   ticker: CLS
   version: 1

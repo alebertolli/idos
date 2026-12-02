@@ -1,120 +1,229 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - Evaluación de la fortaleza financiera basada en margen y FCF
-  - Suposición de ausencia de problemas de solvencia por falta de datos de deuda
-  - Calificación de gestión y moat basada en la naturaleza regulada del sector
-  - Precio actual 254.89500427246094 USD (yfinance, 2026-11-19)
-  - Precio objetivo medio 340.29 USD (stockanalysis.com, 2026-11-20)
-  - FCF 295000000 USD TTM (stockanalysis.com, 2026-06-30)
-  - Margen operativo 15.05% TTM (stockanalysis.com, 2026-06-30)
-  - Crecimiento de ingresos 25.99% TTM (stockanalysis.com, 2026-06-30)
+  - La compañía podría beneficiarse de demanda de generación firme y de una cartera
+    diversificada, pero la evidencia recibida no cuantifica estos beneficios.
+  - La diferencia entre cotización y consenso de objetivos no demuestra infravaloración
+    ni un error de mercado.
+  - El FCF, margen operativo y crecimiento de ingresos reportados no bastan para establecer
+    calidad de balance, sostenibilidad de beneficios o crecimiento orgánico.
+  - La clasificación Quality at Fair Price es provisional por insuficiencia de evidencia
+    fundamental y de valoración.
   preguntas_abiertas:
-  - Nivel exacto de deuda y ratios de apalancamiento (debt/EBITDA, debt/equity)
-  - Detalle de planes de capital (CAPEX) y su financiación
-  - Historial de desempeño del equipo directivo y alineación de incentivos
-  - Impacto específico de regulaciones estatales en cada segmento regional
-catalizadores_previos: &id001 []
-clasificacion_oportunidad:
-  categoria: compounder
-  categorias_descartadas: compounder_castigado,turnaround,deep_value,ciclica,special_situation,distressed,hype,value_trap
-  justificacion: Constellation Energy muestra un crecimiento de ingresos del 25.99%
-    TTM, margen operativo del 15.05% y generación de flujo de caja libre de 295 millones
-    USD, indicadores típicos de un negocio con capacidad de generar retornos compuestos.
-    El precio actual (254.9 USD) está significativamente por debajo del consenso de
-    precio objetivo medio (340.29 USD), sugiriendo que el mercado no está valorando
-    plenamente su potencial de crecimiento y generación de caja.
-comparativa_catalizadores: []
-dominio_business_quality:
-  analisis: La empresa opera en un sector regulado que brinda barreras de entrada
-    y estabilidad de flujos. Su mix de generación diversificado y presencia en varios
-    mercados regionales le otorgan cierta resiliencia frente a cambios de precios
-    de combustibles. No obstante, la dependencia de activos nucleares y gas natural
-    introduce riesgos de costos de desmantelamiento y volatilidad de precios.
-  rating: buena
-dominio_catalizadores:
+  - ¿Qué resultados y métricas recientes constan en los informes regulatorios y estados
+    financieros primarios de la compañía?
+  - ¿Cuál es la deuda total, su calendario de vencimientos, coste, liquidez disponible
+    y cobertura de intereses?
+  - ¿Qué parte del FCF reportado es recurrente y cómo se concilia con capex de mantenimiento,
+    inversiones y capital circulante?
+  - ¿Qué proporción de la generación y ventas está cubierta por contratos, por cuánto
+    tiempo y con qué condiciones económicas?
+  - ¿Cómo se desglosan crecimiento, márgenes, deuda y capex por segmento y región?
+  - ¿Qué supuestos de beneficios, precios de energía, descuento y horizonte utilizan
+    los analistas que forman el consenso observado?
+  - ¿Existen aprobaciones regulatorias, adquisiciones renovables o mejoras de eficiencia
+    que hayan ocurrido desde el análisis previo? No se recibieron pruebas primarias
+    que permitan verificarlas.
+catalizadores_previos: &id001
 - descripcion: Aprobación de un plan regulatorio que permita aumentos de tarifas y
     expansión de capacidad renovable
+  generated_at: '2026-11-20T11:56:59.633143-03:00'
   horizonte: medio
   impacto: alto
   nivel_confianza: medio
-  probabilidad_pct: 45
+  opp_id: OPP-20261023-038
+  probabilidad_anterior: 45
 - descripcion: Cierre exitoso de una adquisición estratégica de activos de generación
     renovable
+  generated_at: '2026-11-20T11:56:59.633143-03:00'
   horizonte: corto
   impacto: medio
   nivel_confianza: bajo
-  probabilidad_pct: 30
+  opp_id: OPP-20261023-038
+  probabilidad_anterior: 30
 - descripcion: Reducción de costos operativos mediante mejoras en eficiencia de plantas
     nucleares
+  generated_at: '2026-11-20T11:56:59.633143-03:00'
   horizonte: largo
   impacto: medio
   nivel_confianza: bajo
-  probabilidad_pct: 25
+  opp_id: OPP-20261023-038
+  probabilidad_anterior: 25
+clasificacion_oportunidad:
+  categoria: quality_at_fair_price
+  categorias_descartadas: 'Compounder y Compounder castigado: la información disponible
+    no permite verificar la duración del moat, la reinversión rentable ni que el precio
+    represente un descuento frente al valor intrínseco. Cíclica: la exposición a precios
+    de energía puede aportar ciclicidad, pero no basta para clasificar todo el negocio
+    como intrínsecamente ligado al ciclo económico. Special Situation: no se aportan
+    pruebas actuales de una operación corporativa material. Deep Value: no hay evidencia
+    suficiente de activos infravalorados o múltiplos de valoración. Turnaround, Distressed
+    y Value Trap: no se aportan pruebas de deterioro operativo estructural, insolvencia
+    o destrucción persistente de valor. Hype: no hay evidencia para sostener que la
+    tesis dependa de crecimiento sin beneficios o de valoración especulativa.'
+  justificacion: La información de contexto describe una compañía generadora y comercializadora
+    con una cartera diversificada de generación y una exposición relevante a activos
+    nucleares. Eso es compatible con un negocio de calidad, pero la evidencia financiera
+    disponible es demasiado limitada para demostrar moat durable, valoración intrínseca
+    o descuento de seguridad. La cotización observada es 253,43 USD y el consenso
+    de precio objetivo observado es 337,86 USD; el consenso no equivale a una valoración
+    independiente ni garantiza convergencia. Por ello, la clasificación más prudente
+    es Quality at Fair Price, con convicción limitada.
+comparativa_catalizadores:
+- delta_pct: -10
+  descripcion: Aprobación de un plan regulatorio que permita aumentos de tarifas y
+    expansión de capacidad renovable
+  estado: vigente
+  nota_comparacion: No se aportó evidencia primaria de aprobación o rechazo; se conserva
+    como catalizador potencial no verificado. La probabilidad actual es una estimación
+    analítica con menor confianza por falta de actualización verificable, no una constatación
+    de cambio regulatorio.
+  probabilidad_actual: 35
+  probabilidad_anterior: 45
+- delta_pct: -10
+  descripcion: Cierre exitoso de una adquisición estratégica de activos de generación
+    renovable
+  estado: vigente
+  nota_comparacion: No se recibió información primaria sobre una adquisición específica,
+    su cierre o su abandono. Se mantiene como posibilidad no confirmada y se reduce
+    la estimación por falta de evidencia reciente.
+  probabilidad_actual: 20
+  probabilidad_anterior: 30
+- delta_pct: 5
+  descripcion: Reducción de costos operativos mediante mejoras en eficiencia de plantas
+    nucleares
+  estado: vigente
+  nota_comparacion: No se aportaron métricas de disponibilidad, eficiencia o costes
+    que permitan verificar avances. La probabilidad actual es una estimación analítica
+    basada en que sigue siendo un posible catalizador operativo, sin evidencia de
+    cumplimiento.
+  probabilidad_actual: 30
+  probabilidad_anterior: 25
+dominio_business_quality:
+  analisis: El contexto recibido describe generación nuclear, renovable, gas e hidroeléctrica,
+    junto con comercialización de electricidad, gas y soluciones energéticas. La combinación
+    puede aportar diversidad de activos y exposición a generación firme, pero la rentabilidad
+    depende de precios, contratos, disponibilidad de plantas, combustible, regulación
+    y coberturas. No se aportan datos primarios sobre costes marginales, tasas de
+    disponibilidad, duración de contratos, concentración de clientes o retornos por
+    segmento. La calificación refleja potencial y no una verificación independiente
+    de un moat durable.
+  rating: buena
+dominio_catalizadores:
+- descripcion: Resultados y divulgaciones que confirmen conversión de demanda eléctrica
+    en contratos rentables de largo plazo y generación de caja sostenible.
+  horizonte: medio
+  impacto: alto
+  nivel_confianza: bajo
+  probabilidad_pct: 40
+- descripcion: Evidencia de mejoras sostenidas en disponibilidad y eficiencia de plantas
+    que se reflejen en menores costes y mayor generación de caja.
+  horizonte: largo
+  impacto: medio
+  nivel_confianza: bajo
+  probabilidad_pct: 30
 dominio_esg_supply_chain:
-  analisis: La cartera incluye energía nuclear y gas natural, lo que genera preocupaciones
-    medioambientales y de seguridad. Sin embargo, la empresa también está invirtiendo
-    en energía eólica y solar, lo que mitiga parcialmente el riesgo ESG. La cadena
-    de suministro de combustibles fósiles sigue siendo una exposición relevante.
+  analisis: El perfil descrito incluye generación nuclear y de combustibles fósiles,
+    así como activos renovables e hidroeléctricos. En principio, la generación nuclear
+    y baja en carbono puede enfrentar riesgos regulatorios, de seguridad, residuos
+    y desmantelamiento; los activos fósiles, riesgos de emisiones y transición; y
+    toda la cartera, riesgos de permisos, combustible, equipos y redes. No se recibieron
+    datos primarios de emisiones, incidentes, suministro de combustible, exposición
+    por proveedor, seguros o provisiones de desmantelamiento, por lo que la evaluación
+    es provisional.
   rating: medio_riesgo
 dominio_financial_health:
-  analisis: Flujo de caja libre de 295 millones USD y margen operativo del 15.05%
-    indican capacidad de generar efectivo. El crecimiento de ingresos del 25.99% TTM
-    refuerza la solidez. No se dispone de datos de deuda, por lo que la evaluación
-    de apalancamiento queda como inferencia basada en la ausencia de alertas de distress.
-  rating: fuerte
+  analisis: Las observaciones financieras seleccionadas de StockAnalysis reportan
+    FCF TTM de 1.320 millones de USD, margen operativo TTM de 17,94% y crecimiento
+    de ingresos TTM de 37,88%, todos con período terminado el 2026-09-30. Son datos
+    de fuente única en esta evidencia. No se proporcionan observaciones seleccionadas
+    de deuda, vencimientos, liquidez, cobertura de intereses, capex ni conciliación
+    del flujo de caja. Por ello no es posible emitir una conclusión sólida sobre apalancamiento
+    o resiliencia del balance. El FCF se describe como reportado, no como ajustado.
+  rating: adecuada
 dominio_growth:
-  analisis: El crecimiento de ingresos del 26% TTM, impulsado por la expansión de
-    capacidad renovable y contratos con distribuidores y municipios, indica buenas
-    perspectivas de crecimiento orgánico. No se observan anuncios de adquisiciones
-    recientes, pero la posición en mercados regulados brinda oportunidades de crecimiento
-    inorgánico mediante compras de activos de generación.
-  rating: fuerte
+  analisis: El crecimiento de ingresos TTM reportado de 37,88% al 2026-09-30 es una
+    observación de una sola fuente; no se aportan desglose, comparación homogénea
+    de períodos ni información para determinar si es orgánico, de precios, de volumen
+    o por adquisiciones. La demanda eléctrica y las necesidades de generación firme
+    son posibles impulsores, pero no se suministran contratos, proyectos aprobados
+    o cifras de inversión que permitan cuantificarlos.
+  rating: moderado
 dominio_management:
-  analisis: Aunque no se cuenta con información detallada de la gestión, la ejecución
-    de una estrategia de diversificación de generación y el mantenimiento de márgenes
-    sugiere una administración competente y alineada con la creación de valor para
-    los accionistas.
-  rating: bueno
+  analisis: No se aportan datos verificables sobre remuneración, propiedad accionaria,
+    decisiones recientes de asignación de capital, retornos de adquisiciones, historial
+    de ejecución o metas frente a resultados. No corresponde inferir calidad excepcional
+    o deficiente de la dirección a partir de la descripción general de la compañía.
+    Se requiere revisar presentaciones regulatorias y comunicaciones corporativas
+    primarias.
+  rating: regular
 dominio_riesgos:
 - impacto: alto
   probabilidad: media
-  riesgo: Riesgo regulatorio y de tarifas
+  riesgo: Volatilidad de precios de energía y desajuste entre precios de mercado,
+    coberturas y compromisos de suministro.
 - impacto: alto
   probabilidad: media
-  riesgo: Costos de desmantelamiento nuclear
+  riesgo: Riesgo operativo de indisponibilidad de generación, especialmente en activos
+    con largos tiempos de reparación o exigencias de seguridad.
+- impacto: alto
+  probabilidad: media
+  riesgo: Cambios regulatorios, permisos, reglas de mercado o decisiones sobre compensación
+    de generación.
 - impacto: medio
-  probabilidad: alta
-  riesgo: Volatilidad de precios del gas natural
-- impacto: alto
   probabilidad: media
-  riesgo: Transición a energía limpia y posibles cambios de política
+  riesgo: Ejecución de inversiones o adquisiciones con retornos inferiores al coste
+    de capital.
+- impacto: alto
+  probabilidad: baja
+  riesgo: Riesgos de combustible, cadena de suministro, residuos y desmantelamiento
+    de activos de generación.
+- impacto: alto
+  probabilidad: baja
+  riesgo: Apalancamiento, liquidez o vencimientos de deuda no evaluables con las observaciones
+    proporcionadas.
 error_mercado:
   catalizador_cambio:
-    descripcion: Aprobación de un plan regulatorio favorable que permita incrementar
-      tarifas y/o la incorporación de nuevos proyectos renovables de gran escala.
+    descripcion: Publicación de resultados y divulgaciones corporativas que permitan
+      comprobar si la demanda eléctrica se traduce en contratos de largo plazo, mayores
+      flujos de caja y retornos de capital sostenibles. No se ha recibido evidencia
+      primaria de un contrato concreto o de un hito corporativo que permita afirmar
+      que este catalizador ya ocurrió.
     horizonte: medio
     impacto: alto
-    probabilidad_pct: 45
-  conclusion_error_valoracion: SI
-  consenso_actual: Los analistas promedian un precio objetivo de 340.29 USD, lo que
-    implica un descuento de aproximadamente 25% respecto al precio actual de 254.90
-    USD. El consenso parece estar valorando un crecimiento sostenido y márgenes estables.
-  hipotesis_contraria: El consenso podría sobreestimar la continuidad del crecimiento
-    del 26% y subestimar riesgos regulatorios, costos de desmantelamiento nuclear
-    y volatilidad de precios de energía. Además, la exposición a combustibles fósiles
-    y posibles cambios en políticas de energía limpia podrían limitar la capacidad
-    de mantener los márgenes actuales.
-  razonamiento: El precio actual está por debajo del rango de consenso y la empresa
-    presenta fundamentos sólidos de crecimiento y generación de caja. Los riesgos
-    identificados no parecen estar completamente incorporados en el precio, lo que
-    sugiere una oportunidad de valoración infravalorada.
-generated_at: '2026-11-20T11:56:59.633143-03:00'
+    probabilidad_pct: 40
+  conclusion_error_valoracion: INCIERTO
+  consenso_actual: La cotización de cierre observada para 2026-12-01 es 253,43 USD.
+    El consenso de precio objetivo observado para 2026-12-02 es 337,86 USD, con rango
+    de 240 a 399 USD. La diferencia entre cotización y consenso puede sugerir expectativas
+    de apreciación entre los analistas incluidos en las fuentes, pero no permite saber
+    qué supuestos de beneficios, precios de energía, contratos o tasas de descuento
+    están incorporados. No hay observaciones suficientes de múltiplos actuales para
+    caracterizar el escenario implícito en ellos.
+  hipotesis_contraria: El consenso podría estar equivocado si sobreestima la duración
+    de precios o márgenes favorables, la capacidad de convertir demanda eléctrica
+    en contratos rentables o la ejecución de inversiones. En sentido contrario, el
+    mercado podría subestimar la escasez de generación firme y el valor de activos
+    nucleares de larga vida si esa escasez se traduce en ingresos contratados y retornos
+    adecuados. Son hipótesis de segundo nivel, no hechos verificados con la evidencia
+    recibida.
+  razonamiento: La cotización está por debajo del promedio de objetivos observado,
+    pero los objetivos son referencias de analistas, no una valoración independiente.
+    La evidencia financiera disponible contiene sólo tres observaciones y no proporciona
+    balance, deuda, múltiplos suficientes ni series de resultados para construir una
+    valoración fundamental. No se puede concluir que exista un error de valoración
+    aprovechable sin verificar los supuestos del consenso y la capacidad de generación
+    de caja.
+generated_at: '2026-12-02T08:17:53.650567-03:00'
 integridad_tesis:
   flags: []
-  reason: ''
+  reason: No se ha aportado evidencia que demuestre pérdida del moat, destrucción
+    de capital por la dirección, fin del crecimiento estructural, fraude, insolvencia,
+    riesgo regulatorio extremo, imposibilidad de mantener la posición, riesgo de exclusión
+    de cotización o disfunción severa del mercado. La ausencia de evidencia no prueba
+    que esos riesgos no existan.
   thesis_active: true
-opinion_valoracion: infravalorado
+opinion_valoracion: justo
 opp_id: OPP-20261023-038
 prompt_inputs:
   business_model: 'Constellation Energy Corporation produces and sells energy products
@@ -132,7 +241,7 @@ prompt_inputs:
   insider_ownership: 0
   name: Constellation Energy Corporation
   operating_margin: 17.94
-  pe_ratio: 20.93
+  pe_ratio: 20.03
   products: ''
   revenue: 34250000000.0
   revenue_growth: 37.88
@@ -141,7 +250,7 @@ prompt_inputs:
   ticker: CEG
 ratios_investigados: []
 research_input_snapshot:
-  analysis_as_of_date: '2026-11-20'
+  analysis_as_of_date: '2026-12-02'
   business_model: 'Constellation Energy Corporation produces and sells energy products
     and services in the United States. The company operates through five segments:
     Mid-Atlantic, Midwest, New York, ERCOT, and Other Power Regions. It offers electricity,
@@ -153,13 +262,314 @@ research_input_snapshot:
     Maryland.'
   capital_allocation: N/A
   ceo_tenure: 0
-  current_price: 254.89500427246094
-  current_price_as_of_date: '2026-11-19'
+  current_price: 253.42999267578125
+  current_price_as_of_date: '2026-12-01'
   current_price_source: yfinance
   debt_maturity_profile: N/A
   debt_to_equity: 0.71
   excess_return_roic_wacc: null
-  existing_wiki: ''
+  existing_wiki: '# CEG — Constellation Energy Corporation
+
+
+    ## 1. Visión General de la Compañía
+
+
+    Constellation Energy Corporation produce y vende productos y servicios energéticos
+    en Estados Unidos. Opera como generador y comercializador de energía, con activos
+    de generación nuclear, renovable y de gas natural. Sus clientes incluyen empresas
+    de distribución eléctrica, municipalidades y cooperativas.
+
+
+    La compañía adquiere y mantiene activos de generación, produce electricidad y
+    gestiona el combustible, las operaciones y el cumplimiento ambiental. El negocio
+    pertenece al sector energético y está expuesto a regulación, precios mayoristas
+    y condiciones de oferta y demanda eléctrica.
+
+
+    **Compañías relacionadas:** No se identificaron compañías del mismo sector en
+    la wiki existente ni se proporcionaron nombres de competidores en los análisis
+    recibidos.
+
+
+    ## 2. Modelo de Negocio y Posición Competitiva
+
+
+    Los ingresos dependen principalmente del volumen de generación y venta de electricidad
+    y de los precios mayoristas de electricidad y gas natural. Los contratos con distribuidores
+    y otros compradores pueden influir en la estabilidad de los ingresos, aunque no
+    se aportaron detalles sobre su duración, estructura o cobertura.
+
+
+    La escala de generación y la flota nuclear pueden constituir activos difíciles
+    de replicar, además de aportar experiencia operativa y capacidad. AOIF clasifica
+    la posición competitiva como líder, pero estima que la amplitud del moat es **estrecha**:
+    el análisis no demuestra una ventaja duradera frente a competidores. La industria
+    es intensiva en capital y está regulada; su rentabilidad depende, entre otros
+    factores, de precios mayoristas, demanda y disponibilidad de los activos.
+
+
+    **Evaluación de calidad del negocio:** las evaluaciones recibidas califican la
+    calidad como buena, aunque la evidencia disponible para validar la fortaleza competitiva
+    y la estabilidad de los flujos es limitada.
+
+
+    ## 3. Perfil Financiero
+
+
+    Las cifras financieras suministradas no incluyen fuentes, períodos completos ni
+    fechas de corte uniformes. Por ello, las métricas de DDD y AOIF no deben asumirse
+    como directamente comparables.
+
+
+    | Métrica | Dato informado | Fuente / limitación |
+
+    |---|---:|---|
+
+    | Crecimiento de ingresos | 25,99% TTM | DDD; período TTM, fecha de corte no especificada
+    |
+
+    | Crecimiento de ingresos | 37,88% | AOIF; período no especificado |
+
+    | Margen operativo | 15,05% | DDD; período no especificado |
+
+    | Margen operativo | 17,94% | AOIF; período no especificado |
+
+    | ROIC | 9,58% | AOIF; período no especificado |
+
+    | Flujo de caja libre (FCF) | USD 295 millones | DDD; período no especificado
+    |
+
+    | FCF yield | 0 | AOIF; no se explica el cálculo y AOIF señala que faltan datos
+    para validarlo |
+
+    | PER | 20,93x | AOIF; fecha y base de cálculo no especificadas |
+
+    | EV/EBITDA | 12,15x | AOIF; fecha y base de cálculo no especificadas |
+
+
+    DDD califica la salud financiera como fuerte, apoyándose en el margen operativo
+    y el FCF informado. Sin embargo, la información disponible no permite verificar
+    la conversión de efectivo ni evaluar la sostenibilidad de esa generación. AOIF
+    califica la tendencia financiera como estable, pero señala que faltan cifras de
+    flujo de caja operativo, CAPEX y FCF para validar la conversión.
+
+
+    **Estructura de capital:** no se proporcionaron datos de deuda, efectivo, vencimientos,
+    coste de financiación ni ratios de apalancamiento. No puede inferirse la ausencia
+    de problemas de solvencia a partir de la falta de esos datos.
+
+
+    ## 4. Management y Gobierno Corporativo
+
+
+    La información recibida es insuficiente para evaluar en profundidad al equipo
+    directivo o al consejo de administración. No se proporcionaron nombres, composición
+    del board, historial de ejecución, remuneración, compras o ventas de insiders
+    ni porcentaje de propiedad interna.
+
+
+    AOIF califica la calidad de la gestión como regular, el alineamiento de insiders
+    como débil y la asignación de capital como neutral, señalando que faltan datos
+    para fundamentar una evaluación más precisa. DDD considera buena la gestión de
+    manera provisional, vinculando esa impresión a la estrategia de diversificación,
+    pero reconoce que no dispone de información detallada.
+
+
+    Estas valoraciones son incompletas y no constituyen evidencia suficiente sobre
+    la calidad del liderazgo o el gobierno corporativo.
+
+
+    ## 5. Tesis de Inversión
+
+
+    **Caso alcista — hipótesis que debe verificarse:**
+
+
+    - La escala de generación y la cartera que incluye activos nucleares, renovables
+    y de gas podrían permitir a CEG atender distintas necesidades del sistema eléctrico
+    y diversificar su generación.
+
+    - El crecimiento de ingresos informado —25,99% TTM por DDD y 37,88% por AOIF—,
+    junto con márgenes operativos de 15,05% y 17,94%, respectivamente, sugiere una
+    expansión reciente. La divergencia entre cifras y la falta de períodos y fuentes
+    comparables impiden confirmar su magnitud o continuidad.
+
+    - El FCF de USD 295 millones informado por DDD sería indicativo de capacidad de
+    generación de efectivo si se confirma el período, la definición y su relación
+    con CAPEX.
+
+    - Un entorno regulatorio favorable, la ampliación de capacidad renovable o la
+    incorporación de nuevos activos podrían apoyar el crecimiento. La materialización
+    de estos eventos no está confirmada.
+
+
+    **Valoración reportada, no verificada:** DDD clasifica la acción como infravalorada
+    y afirma que el consenso de analistas promedia un precio objetivo de USD 340,29,
+    aproximadamente un 25% por encima del precio de referencia usado en ese análisis.
+    No se proporciona fecha, fuente del consenso ni precio de mercado de referencia,
+    por lo que la comparación no puede validarse aquí.
+
+
+    **Escenarios recibidos de DDD:** a horizonte del 20 de noviembre de 2028, se indican
+    objetivos de USD 240 en el escenario bajista y USD 399 en el alcista, con fecha
+    de análisis del 20 de noviembre de 2026. Son resultados de escenarios, no valores
+    intrínsecos verificados. AOIF no recibió valores de escenarios utilizables.
+
+
+    ## 6. Riesgos y Contra-Tesis
+
+
+    - **Precios y demanda:** variaciones desfavorables en precios mayoristas de electricidad
+    o gas, o en la demanda, pueden presionar ingresos y márgenes.
+
+    - **Regulación y tarifas:** cambios regulatorios, decisiones tarifarias o requisitos
+    de cumplimiento pueden elevar costes o limitar ingresos. DDD y AOIF califican
+    este riesgo como de alto impacto y probabilidad media.
+
+    - **Riesgo nuclear:** los costes de operación, cumplimiento y desmantelamiento
+    pueden ser relevantes. DDD destaca los costes de desmantelamiento como riesgo
+    de alto impacto y probabilidad media.
+
+    - **Riesgo de ejecución y capital:** la expansión o adquisición de activos puede
+    requerir capital significativo. No se aportaron presupuestos de CAPEX ni planes
+    de financiación.
+
+    - **Financiación y solvencia:** al no conocerse deuda, vencimientos ni ratios
+    de apalancamiento, no es posible evaluar adecuadamente el riesgo financiero.
+
+    - **Calidad de las métricas:** las diferencias entre los datos de crecimiento
+    y margen de DDD y AOIF, y la ausencia de períodos y fuentes detalladas, reducen
+    la confianza en las conclusiones sobre la trayectoria financiera.
+
+    - **Contra-tesis de valoración:** la hipótesis de infravaloración podría depender
+    de que se mantenga el crecimiento reciente. El consenso citado por DDD podría
+    sobreestimar su continuidad y subestimar riesgos regulatorios y costes nucleares;
+    esta es una hipótesis, no un hecho demostrado.
+
+
+    **Triggers de falsación de la tesis:**
+
+
+    1. Evidencia de que el crecimiento de ingresos se desacelera de manera sostenida
+    o no se traduce en efectivo.
+
+    2. FCF débil o negativo tras considerar CAPEX, o incapacidad de explicar el FCF
+    yield informado como cero.
+
+    3. Aumento relevante de deuda o deterioro de la capacidad de financiar inversiones
+    y obligaciones nucleares.
+
+    4. Decisiones regulatorias desfavorables, aumentos de costes de cumplimiento o
+    limitaciones a tarifas e ingresos.
+
+    5. Costes de desmantelamiento o necesidades de inversión que reduzcan materialmente
+    los retornos.
+
+
+    ## 7. Catalizadores y Timeline
+
+
+    Los siguientes eventos se describen como posibilidades en los análisis recibidos;
+    no se aportaron fechas concretas ni confirmación de que estén en curso.
+
+
+    | Catalizador | Horizonte informado | Probabilidad informada | Impacto potencial
+    | Estado / limitación |
+
+    |---|---|---:|---|---|
+
+    | Aprobación de un plan regulatorio que permita aumentos de tarifas o expansión
+    de capacidad renovable | Medio plazo | 45% | Alto | Evaluación de DDD; sin fecha
+    ni jurisdicción especificadas |
+
+    | Aprobación de un plan favorable que permita aumentar tarifas o incorporar nuevos
+    proyectos renovables | Medio plazo | 45% | Alto | Catalizador asociado por DDD
+    a su hipótesis de revalorización; no se aportan detalles verificables |
+
+    | Cierre de una adquisición estratégica de activos de generación renovable | Corto
+    plazo | 30% | Medio | Evaluación de DDD; no se identifica activo, contraparte
+    ni calendario |
+
+
+    Las probabilidades y los horizontes son estimaciones del análisis recibido, no
+    resultados observados. La wiki no cuenta con información para identificar catalizadores
+    compartidos con otras compañías.
+
+
+    ## 8. Marco de Valoración
+
+
+    La valoración requiere distinguir entre generación de efectivo, valor de los activos
+    de generación, exposición a precios mayoristas y compromisos de inversión y desmantelamiento.
+    Con la información disponible, no es posible estimar de forma independiente un
+    valor intrínseco fiable.
+
+
+    **Métricas disponibles:** PER de 20,93x y EV/EBITDA de 12,15x, informados por
+    AOIF sin fecha, período ni fuente detallada. El FCF yield se informa como cero,
+    pero AOIF indica que no hay datos suficientes para calcular o validar la conversión
+    del FCF.
+
+
+    **Metodologías apropiadas para una investigación posterior:**
+
+
+    - Valoración por flujo de caja descontado, con hipótesis explícitas sobre precios,
+    volúmenes, contratos, CAPEX, impuestos y costes de desmantelamiento.
+
+    - Comparación por múltiplos con empresas realmente comparables, una vez identificadas
+    y confirmadas sus diferencias en generación, regulación, deuda y mezcla de activos.
+
+    - Análisis de escenarios para precios de electricidad y gas, disponibilidad de
+    activos, costes de combustible y cumplimiento, y condiciones regulatorias.
+
+
+    **Sensibilidad cualitativa:** los resultados serían especialmente sensibles a
+    los precios mayoristas, la continuidad del crecimiento, el CAPEX, el coste de
+    financiación y las obligaciones relacionadas con activos nucleares. Los objetivos
+    de USD 240 y USD 399 para el 20 de noviembre de 2028, proporcionados por DDD,
+    constituyen escenarios de referencia y no sustituyen una valoración independiente.
+
+
+    ## 9. Preguntas Abiertas y Agenda de Investigación
+
+
+    1. ¿Cuál es la fuente, fecha de corte y período de cada métrica financiera? ¿Cómo
+    se reconcilian el crecimiento de ingresos de 25,99% y 37,88%, y los márgenes operativos
+    de 15,05% y 17,94%?
+
+    2. ¿Cuál es la deuda bruta y neta, el efectivo disponible, el calendario de vencimientos
+    y el coste de financiación? ¿Cuáles son los ratios deuda/EBITDA y deuda/capital?
+
+    3. ¿Cuál fue el flujo de caja operativo, el CAPEX y el FCF en el período correspondiente?
+    ¿Cómo se calcula y por qué se informa un FCF yield de cero?
+
+    4. ¿Cuáles son los planes de capital, sus fuentes de financiación y los retornos
+    esperados de cada inversión?
+
+    5. ¿Qué proporción de generación e ingresos corresponde a nuclear, renovables
+    y gas? ¿Qué exposición queda a precios spot frente a contratos?
+
+    6. ¿Cuáles son las obligaciones de desmantelamiento nuclear, las provisiones asociadas
+    y los supuestos de coste y calendario?
+
+    7. ¿Qué regulación, jurisdicción y mecanismo tarifario respaldarían el catalizador
+    estimado con probabilidad del 45%?
+
+    8. ¿Existe una adquisición renovable en curso? ¿Cuáles serían su precio, financiación,
+    calendario e impacto esperado?
+
+    9. ¿Qué evidencia sustenta la posición competitiva de líder y el moat estrecho?
+    ¿Qué compañías comparables son apropiadas?
+
+    10. ¿Qué información pública permite evaluar la experiencia del equipo directivo,
+    la asignación de capital, la remuneración y la propiedad de insiders?
+
+    11. ¿Cuál era el precio de mercado utilizado por DDD y cuál es la fuente y fecha
+    del consenso de USD 340,29?
+
+    12. ¿Qué supuestos concretos sustentan los escenarios bajista y alcista de USD
+    240 y USD 399?'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": "USD", "field_sources":
     {"analyst_consensus": ["stockanalysis.com"], "asset_type": ["yfinance"], "avg_dollar_volume_usd":
@@ -203,30 +613,30 @@ research_input_snapshot:
     "total_debt_history": ["stockanalysis.com"], "url": ["stockanalysis.com"], "volume_avg":
     ["stockanalysis.com"], "volume_history": ["yfinance"]}, "observations": {"fcf":
     {"currency": null, "non_comparable_reason": null, "non_comparable_values": {},
-    "observed_at": "2026-11-01T10:17:20.191342+00:00", "period_end_date": "2026-06-30",
+    "observed_at": "2026-12-01T20:45:00.236460+00:00", "period_end_date": "2026-09-30",
     "period_status": "SINGLE_SOURCE", "period_type": "TTM", "provider_period_end_timestamp":
     null, "selected_source": "stockanalysis.com", "source_metadata": {"stockanalysis.com":
-    {"currency": null, "period_end_date": "2026-06-30", "period_type": "TTM", "source_url":
+    {"currency": null, "period_end_date": "2026-09-30", "period_type": "TTM", "source_url":
     "https://stockanalysis.com/stocks/CEG/statistics/", "unit": "provider_financial_currency"}},
-    "unit": "provider_financial_currency", "values": {"stockanalysis.com": 295000000.0}},
+    "unit": "provider_financial_currency", "values": {"stockanalysis.com": 1320000000.0}},
     "operating_margin_pct": {"currency": null, "non_comparable_reason": "missing_period_unit_or_cutoff",
-    "non_comparable_values": {"yfinance": 8.6619996}, "observed_at": "2026-11-01T10:17:20.191342+00:00",
-    "period_end_date": "2026-06-30", "period_status": "SINGLE_SOURCE", "period_type":
+    "non_comparable_values": {"yfinance": 17.944999}, "observed_at": "2026-12-01T20:45:00.236460+00:00",
+    "period_end_date": "2026-09-30", "period_status": "SINGLE_SOURCE", "period_type":
     "TTM", "provider_period_end_timestamp": null, "selected_source": "stockanalysis.com",
     "source_metadata": {"stockanalysis.com": {"currency": null, "period_end_date":
-    "2026-06-30", "period_type": "TTM", "source_url": "https://stockanalysis.com/stocks/CEG/statistics/",
+    "2026-09-30", "period_type": "TTM", "source_url": "https://stockanalysis.com/stocks/CEG/statistics/",
     "unit": "percentage_points"}, "yfinance": {"currency": null, "period_end_date":
-    "2026-06-30", "period_type": "PROVIDER_REPORTED_UNSPECIFIED", "unit": "percentage_points"}},
-    "unit": "percentage_points", "values": {"stockanalysis.com": 15.05}}, "revenue_growth_pct":
+    "2026-09-30", "period_type": "PROVIDER_REPORTED_UNSPECIFIED", "unit": "percentage_points"}},
+    "unit": "percentage_points", "values": {"stockanalysis.com": 17.94}}, "revenue_growth_pct":
     {"currency": null, "non_comparable_reason": "missing_period_unit_or_cutoff", "non_comparable_values":
-    {"yfinance": 23.0}, "observed_at": "2026-11-01T10:17:20.191342+00:00", "period_end_date":
-    "2026-06-30", "period_status": "SINGLE_SOURCE", "period_type": "TTM", "provider_period_end_timestamp":
+    {"yfinance": 45.4}, "observed_at": "2026-12-01T20:45:00.236460+00:00", "period_end_date":
+    "2026-09-30", "period_status": "SINGLE_SOURCE", "period_type": "TTM", "provider_period_end_timestamp":
     null, "selected_source": "stockanalysis.com", "source_metadata": {"stockanalysis.com":
-    {"currency": null, "period_end_date": "2026-06-30", "period_type": "TTM", "source_url":
+    {"currency": null, "period_end_date": "2026-09-30", "period_type": "TTM", "source_url":
     "https://stockanalysis.com/stocks/ceg/financials/", "unit": "percentage_points"},
-    "yfinance": {"currency": null, "period_end_date": "2026-06-30", "period_type":
+    "yfinance": {"currency": null, "period_end_date": "2026-09-30", "period_type":
     "PROVIDER_REPORTED_UNSPECIFIED", "unit": "percentage_points"}}, "unit": "percentage_points",
-    "values": {"stockanalysis.com": 25.99}}}, "observed_at": "2026-11-19T19:16:11.671295+00:00",
+    "values": {"stockanalysis.com": 37.88}}}, "observed_at": "2026-12-02T08:23:05.505467+00:00",
     "period_end": "2026-09-30", "sources_used": ["stockanalysis.com", "yfinance"]}'
   geography: ''
   insider_ownership: 0
@@ -248,14 +658,14 @@ research_input_snapshot:
   revenue_growth: 37.88
   roic: 9.58
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    399.0, "low": 240.0, "mean": 340.29, "median": 340.29, "observed_at": "2026-11-20T11:56:50.117969-03:00",
-    "sources": [{"as_of_date": "2026-11-20", "name": "stockanalysis", "observed_at":
-    "2026-11-20T11:56:50.117969-03:00", "observed_date": "2026-11-20", "target_price":
-    340.29, "url": "https://stockanalysis.com/stocks/ceg/forecast/"}, {"as_of_date":
-    "2026-11-20", "name": "yfinance", "observed_at": "2026-11-20T11:56:50.117969-03:00",
-    "observed_date": "2026-11-20", "target_price": 340.2887, "url": "https://finance.yahoo.com/quote/CEG/"}]},
-    "current_quote": {"as_of_date": "2026-11-19", "currency": "USD", "price": 254.89500427246094,
-    "sources": [{"as_of_date": "2026-11-19", "name": "yfinance", "url": "https://finance.yahoo.com/quote/CEG/"}]}}'
+    399.0, "low": 240.0, "mean": 337.86, "median": 337.86, "observed_at": "2026-12-02T08:17:25.780782-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T08:17:25.780782-03:00", "observed_date": "2026-12-02", "target_price":
+    337.86, "url": "https://stockanalysis.com/stocks/ceg/forecast/"}, {"as_of_date":
+    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T08:17:25.780782-03:00",
+    "observed_date": "2026-12-02", "target_price": 337.8626, "url": "https://finance.yahoo.com/quote/CEG/"}]},
+    "current_quote": {"as_of_date": "2026-12-01", "currency": "USD", "price": 253.42999267578125,
+    "sources": [{"as_of_date": "2026-12-01", "name": "yfinance", "url": "https://finance.yahoo.com/quote/CEG/"}]}}'
   sector: Utilities
   ticker: CEG
 research_trigger:
@@ -263,64 +673,76 @@ research_trigger:
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: 4ee26e52082af9fb6409e674ec0865494a0602d13f76411a178ebb9740fb2f66
+    sha256: 27c74cd846fe97046be373bbf1aeda99bf5e593b35cf739e4ba6d71e17daccf8
   strategy_id: COMPOUNDER
   strategy_version: positive_fundamentals_v1
   trigger_type: monthly
-  triggered_at: '2026-11-20T11:56:59.633143-03:00'
-resumen_ejecutivo: Constellation Energy es una empresa de utilities con una cartera
-  diversificada de generación (nuclear, renovables, gas y hidroeléctrica) que muestra
-  fuerte crecimiento de ingresos (26% TTM) y márgenes operativos saludables (15%).
-  El mercado está descontando aproximadamente un 25% respecto a los objetivos de los
-  analistas, lo que indica un posible error de valoración. Los principales riesgos
-  son regulatorios y de transición energética, mientras que los catalizadores incluyen
-  aprobaciones regulatorias y expansión de renovables.
+  triggered_at: '2026-12-02T08:17:53.650567-03:00'
+resumen_ejecutivo: 'CEG presenta un perfil potencialmente atractivo por su cartera
+  de generación descrita en el contexto, pero la evidencia suministrada no permite
+  confirmar la calidad económica actual de cada activo, la situación del balance ni
+  la sostenibilidad de los flujos. Las observaciones financieras seleccionadas indican
+  FCF TTM reportado de 1.320 millones de USD al 2026-09-30, margen operativo TTM de
+  17,94% y crecimiento de ingresos TTM de 37,88%; son datos de una sola fuente y no
+  bastan para establecer tendencia o calidad del crecimiento. La cotización observada
+  está por debajo del consenso de objetivos, pero esto no demuestra infravaloración.
+  Conclusión: oportunidad de calidad potencial a precio razonable, con valoración
+  incierta y necesidad de diligencia primaria adicional.'
 risk_flags: []
 scenario_analysis:
-  as_of_date: '2026-11-20'
+  as_of_date: '2026-12-02'
   currency: USD
-  horizon_date: '2028-11-20'
+  horizon_date: '2027-12-02'
   scenarios:
   - falsifiers:
-    - Publicación de resultados con crecimiento de ingresos >15% anual
-    - Anuncio de aprobación regulatoria que permite aumentos de tarifas
+    - Resultados posteriores muestran generación de caja sostenible y una mejora operativa
+      verificable.
+    - Divulgaciones corporativas confirman contratos rentables y duraderos que respalden
+      expectativas superiores.
+    - El rango de objetivos observado se desplaza de forma sustentada por nuevas estimaciones
+      y datos verificables.
     id: BEAR
     key_assumptions:
-    - Crecimiento de ingresos se desacelera a <10% anual
-    - Márgenes operativos caen por debajo del 12%
-    - Incremento significativo de CAPEX para cumplimiento regulatorio
-    rationale: El precio objetivo bajo refleja un escenario donde los riesgos regulatorios
-      y de costos de desmantelamiento nuclear se materializan, limitando el crecimiento
-      de ingresos y reduciendo márgenes, manteniendo el múltiplo de valoración cercano
-      al extremo inferior del consenso.
+    - Las expectativas incorporadas en los objetivos de analistas se revisan a la
+      baja o no se materializan.
+    - Los flujos de caja y márgenes no demuestran una mejora sostenible frente a lo
+      que el mercado espera.
+    - La valoración converge al extremo inferior del rango observado, sin extrapolar
+      por debajo de la evidencia disponible.
+    rationale: Ancla bajista fijada en el límite inferior del rango de objetivos observado.
+      No constituye una valoración independiente ni una estimación probabilística;
+      representa una referencia de mercado disponible bajo una tesis de presión sobre
+      expectativas y valoración.
     sources:
-    - as_of_date: '2026-11-20'
-      name: stockanalysis.com
-      url: https://stockanalysis.com/stocks/ceg/forecast
-    - as_of_date: '2026-11-19'
+    - as_of_date: '2026-12-02'
+      name: stockanalysis
+      url: https://stockanalysis.com/stocks/ceg/forecast/
+    - as_of_date: '2026-12-01'
       name: yfinance
       url: https://finance.yahoo.com/quote/CEG/
     target_price: 240
   - falsifiers:
-    - Rechazo de planes regulatorios que limiten aumentos de tarifas
-    - Incremento inesperado de costos de desmantelamiento nuclear que reduzcan flujo
-      de caja
+    - Revisiones a la baja del consenso o resultados que contradigan la sostenibilidad
+      de los flujos.
+    - Deterioro operativo, inversiones de baja rentabilidad o cambios regulatorios
+      adversos que reduzcan las expectativas.
+    - El rango de objetivos observado se contrae o deja de respaldar el ancla alcista.
     id: BULL
     key_assumptions:
-    - Crecimiento de ingresos sostenido >25% anual durante 2 años
-    - Márgenes operativos mejoran a >16% gracias a eficiencias y precios regulatorios
-      favorables
-    - Ejecución exitosa de proyectos renovables que aumentan la capacidad sin elevar
-      significativamente la deuda
-    rationale: El precio objetivo alto asume que la empresa supera los riesgos regulatorios,
-      logra una expansión significativa de capacidad renovable y mantiene márgenes
-      operativos superiores al 16%, impulsando un múltiplo de valoración cercano al
-      extremo superior del consenso.
+    - La compañía convierte la demanda de energía en ingresos y flujos de caja sostenibles.
+    - La ejecución operativa y el desempeño de los activos respaldan expectativas
+      optimistas de analistas.
+    - El mercado mantiene una valoración próxima al extremo superior del rango de
+      objetivos observado.
+    rationale: Ancla alcista fijada en el límite superior del rango de objetivos observado.
+      Requiere que se sostengan las expectativas más optimistas representadas por
+      esa referencia; no es una valoración independiente, un precio garantizado ni
+      una probabilidad de resultado.
     sources:
-    - as_of_date: '2026-11-20'
-      name: stockanalysis.com
-      url: https://stockanalysis.com/stocks/ceg/forecast
-    - as_of_date: '2026-11-19'
+    - as_of_date: '2026-12-02'
+      name: stockanalysis
+      url: https://stockanalysis.com/stocks/ceg/forecast/
+    - as_of_date: '2026-12-01'
       name: yfinance
       url: https://finance.yahoo.com/quote/CEG/
     target_price: 399
@@ -328,35 +750,40 @@ scenario_analysis:
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 78
+score_general: 56
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-11-20T11:56:50.117969-03:00'
+  calculado_at: '2026-12-02T08:17:25.780782-03:00'
   fuentes:
-    stockanalysis: 340.29
-    yfinance: 340.2887
-  mediana: 340.29
+    stockanalysis: 337.86
+    yfinance: 337.8626
+  mediana: 337.86
   n_fuentes: 2
-  promedio: 340.29
+  promedio: 337.86
   source_references:
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-11-20T11:56:50.117969-03:00'
-    observed_date: '2026-11-20'
-    target_price: 340.29
+    observed_at: '2026-12-02T08:17:25.780782-03:00'
+    observed_date: '2026-12-02'
+    target_price: 337.86
     url: https://stockanalysis.com/stocks/ceg/forecast/
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: yfinance
-    observed_at: '2026-11-20T11:56:50.117969-03:00'
-    observed_date: '2026-11-20'
-    target_price: 340.2887
+    observed_at: '2026-12-02T08:17:25.780782-03:00'
+    observed_date: '2026-12-02'
+    target_price: 337.8626
     url: https://finance.yahoo.com/quote/CEG/
   target_high: 399.0
   target_low: 240.0
-tesis_inversion: Constellation Energy combina un modelo de negocio regulado con una
-  cartera diversificada y un fuerte crecimiento de ingresos, generando flujos de caja
-  libres robustos. El precio actual está por debajo del consenso de los analistas,
-  lo que sugiere que el mercado no está valorando plenamente su potencial de crecimiento
-  y la capacidad de generar caja, creando una oportunidad de inversión a medio plazo.
+tesis_inversion: La tesis favorable depende de que la cartera de generación descrita
+  conserve valor económico y que la compañía convierta la demanda de energía firme
+  en ingresos contratados con retornos adecuados. La cotización observada de 253,43
+  USD está por debajo del consenso observado de 337,86 USD, pero esa diferencia no
+  es por sí sola evidencia de infravaloración. Sin datos suficientes sobre deuda,
+  capex, flujos normalizados, contratos y supuestos de los analistas, la valoración
+  se considera justa de forma provisional y la oportunidad permanece incierta. La
+  tesis se fortalece con flujos de caja sostenibles y evidencia de contratos rentables;
+  se debilita con deterioro de márgenes, indisponibilidad persistente, inversión de
+  baja rentabilidad o cambios regulatorios adversos.
 ticker: CEG
 version: '3.0'

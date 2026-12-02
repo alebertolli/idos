@@ -1,189 +1,224 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - La exposición a inversiones de clientes y programas de manufactura puede generar
-    sensibilidad cíclica.
-  - Ingeniería, escalado y ejecución pueden aportar diferenciación, aunque la evidencia
-    no demuestra costes de cambio ni moat duradero.
-  - El crecimiento observado no permite distinguir crecimiento orgánico de adquisiciones,
-    mezcla o efectos de base.
-  - La distancia entre cotización y objetivos de analistas no acredita por sí sola
-    infravaloración.
+  - La amplitud de servicios descrita en el perfil podría generar costes de cambio
+    y relaciones duraderas, pero no demuestra por sí sola un moat defendible.
+  - La diferencia entre la cotización observada y los objetivos de analistas puede
+    reflejar oportunidad o expectativas de consenso demasiado optimistas; los datos
+    aportados no permiten discriminarlo.
+  - El crecimiento TTM observado es fuerte, pero no permite inferir sostenibilidad,
+    crecimiento orgánico ni demanda futura.
+  - La naturaleza global de la cadena de suministro implica exposición potencial a
+    interrupciones, regulación comercial y riesgos ESG.
   preguntas_abiertas:
-  - ¿Cuál es la concentración de ingresos y beneficios por cliente, segmento, programa
-    y geografía?
-  - ¿Qué parte del crecimiento reciente es orgánica, cuánto es recurrente y cómo evoluciona
-    la cartera de pedidos?
-  - ¿Cuál es la deuda neta, el calendario de vencimientos, la liquidez disponible
-    y la sensibilidad de cobertura?
-  - ¿Cómo se compara el FCF reportado con flujo operativo, capex, capital de trabajo
-    y conversión de beneficios?
-  - ¿Qué evidencia primaria respalda las previsiones de demanda, las guías de la empresa
-    y los objetivos de analistas?
-  - ¿Cuáles son las exposiciones de proveedores, plantas y clientes a riesgos geopolíticos,
-    regulatorios, laborales y ambientales?
-catalizadores_previos: &id001 []
+  - ¿Qué parte del crecimiento reciente es orgánica, por segmento, cliente y producto,
+    y cuál se explica por adquisiciones o cambios de mezcla?
+  - ¿Qué proporción de ingresos y beneficios depende de los principales clientes,
+    y cómo han evolucionado esas concentraciones?
+  - ¿Cuál es la conversión de ingresos y EBITDA en flujo de caja a través de varios
+    ejercicios y del ciclo?
+  - ¿Cuáles son deuda neta, vencimientos, coste de financiación, liquidez disponible
+    y necesidades de capex?
+  - ¿Qué respaldan los objetivos de analistas y qué supuestos de ingresos, márgenes
+    y múltiplos utilizan?
+  - ¿Qué evidencia primaria existe sobre backlog, cancelaciones, utilización de plantas,
+    pedidos y previsiones por segmento?
+  - ¿Cuál es la concentración de proveedores críticos y qué controles existen para
+    riesgos laborales, ambientales y geopolíticos?
+  - ¿Qué historial verificable tiene la dirección en asignación de capital, adquisiciones,
+    remuneración e incentivos?
+catalizadores_previos: &id001
+- descripcion: Resultados y previsiones que confirmen la continuidad del crecimiento
+    y la conversión de ventas en flujo de caja.
+  generated_at: '2026-11-20T12:03:10.315003-03:00'
+  horizonte: medio
+  impacto: alto
+  nivel_confianza: bajo
+  opp_id: OPP-20261023-040
+  probabilidad_anterior: 45
+- descripcion: Una desaceleración de pedidos o una contracción de márgenes que haga
+    revisar a la baja las expectativas de crecimiento.
+  generated_at: '2026-11-20T12:03:10.315003-03:00'
+  horizonte: medio
+  impacto: alto
+  nivel_confianza: bajo
+  opp_id: OPP-20261023-040
+  probabilidad_anterior: 35
+- descripcion: Mayor divulgación verificable de la contribución por segmento, concentración
+    de clientes y calidad de caja, que reduzca la incertidumbre de valoración.
+  generated_at: '2026-11-20T12:03:10.315003-03:00'
+  horizonte: corto
+  impacto: medio
+  nivel_confianza: bajo
+  opp_id: OPP-20261023-040
+  probabilidad_anterior: 40
 clasificacion_oportunidad:
-  categoria: ciclica
-  categorias_descartadas: 'Compounder y quality_at_fair_price: no hay evidencia suficiente
-    aquí sobre retornos sobre capital, estabilidad de márgenes, reinversión y valoración
-    para sostener esas categorías. Compounder_castigado: no se demuestra que exista
-    una caída temporal de valoración frente a un valor intrínseco estimado. Turnaround,
-    deep_value, distressed y value_trap: faltan pruebas de deterioro, infravaloración,
-    insolvencia o destrucción estructural de valor. Special_situation: no se aporta
-    una operación o reestructuración identificable. Hype: el crecimiento comunicado
-    no basta para determinar que la valoración sea especulativa.'
-  justificacion: Celestica es un proveedor de manufactura y soluciones de cadena de
-    suministro con exposición a ciclos de inversión de clientes, demanda de infraestructura
-    tecnológica y condiciones de la cadena de suministro. La evidencia disponible
-    no basta para concluir que la acción sea un compounder de alta durabilidad ni
-    para establecer que su valoración sea barata. La clasificación refleja la sensibilidad
-    potencial del modelo a los ciclos de pedidos y de inversión, no una afirmación
-    de deterioro operativo actual.
+  categoria: compounder
+  categorias_descartadas: 'Compounder castigado: no hay evidencia nueva suficiente
+    para determinar que la caída o el precio actual sean una reacción temporal del
+    mercado. Quality at Fair Price: no se dispone de una valoración independiente
+    que permita calificar el precio como justo. Cíclica: la manufactura electrónica
+    puede tener exposición cíclica, pero la información disponible no demuestra que
+    el ciclo económico sea el motor dominante de la oportunidad. Hype: el crecimiento
+    reportado es elevado, pero no hay evidencia suficiente para concluir que la valoración
+    dependa exclusivamente de expectativas especulativas. Deep Value, turnaround,
+    special situation, distressed y value trap: no hay datos aportados que sustenten
+    esas categorías.'
+  justificacion: La oportunidad se apoya en la exposición de Celestica a soluciones
+    de manufactura electrónica y cadena de suministro para mercados tecnológicos,
+    incluidos proveedores cloud e hiperescaladores según el perfil proporcionado.
+    La tesis de compounder depende de que el crecimiento asociado a esos mercados
+    se traduzca de forma sostenida en márgenes y caja; la evidencia disponible no
+    permite confirmar por sí sola esa durabilidad ni calificar la valoración como
+    atractiva. Es una clasificación de tesis, no una afirmación de que el moat sea
+    excepcional.
 comparativa_catalizadores:
-- delta_pct: 45
+- delta_pct: 0
   descripcion: Resultados y previsiones que confirmen la continuidad del crecimiento
     y la conversión de ventas en flujo de caja.
-  estado: nuevo
-  nota_comparacion: No se proporcionaron catalizadores previos; se incorpora como
-    hipótesis para seguimiento, no como evento confirmado.
+  estado: vigente
+  nota_comparacion: La observación TTM de crecimiento de ingresos y FCF aporta contexto,
+    pero no demuestra continuidad ni conversión sostenida; no hay evidencia suficiente
+    para marcarlo cumplido.
   probabilidad_actual: 45
-  probabilidad_anterior: 0
-- delta_pct: 35
-  descripcion: Desaceleración de pedidos o contracción de márgenes que provoque revisiones
-    a la baja.
-  estado: nuevo
-  nota_comparacion: No se proporcionaron catalizadores previos; riesgo derivado de
-    la sensibilidad potencial del modelo, pendiente de contraste con información primaria.
+  probabilidad_anterior: 45
+- delta_pct: 0
+  descripcion: Una desaceleración de pedidos o una contracción de márgenes que haga
+    revisar a la baja las expectativas de crecimiento.
+  estado: vigente
+  nota_comparacion: No se aportan datos de pedidos, previsiones o series de márgenes
+    comparables que confirmen o descarten el riesgo.
   probabilidad_actual: 35
-  probabilidad_anterior: 0
-- delta_pct: 40
-  descripcion: Mayor divulgación verificable de segmentos, concentración de clientes
-    y calidad de caja.
-  estado: nuevo
-  nota_comparacion: No se proporcionaron catalizadores previos; posibilidad de mejora
-    de transparencia, sin anuncio específico aportado.
+  probabilidad_anterior: 35
+- delta_pct: 0
+  descripcion: Mayor divulgación verificable de la contribución por segmento, concentración
+    de clientes y calidad de caja, que reduzca la incertidumbre de valoración.
+  estado: vigente
+  nota_comparacion: La entrada actual no incluye divulgación nueva verificable sobre
+    contribución por segmento o concentración de clientes; el catalizador sigue pendiente.
   probabilidad_actual: 40
-  probabilidad_anterior: 0
+  probabilidad_anterior: 40
 dominio_business_quality:
-  analisis: El modelo descrito combina diseño, introducción de nuevos productos, ingeniería,
-    abastecimiento, ensamblaje y pruebas, lo que puede aportar valor operativo a clientes
-    que externalizan manufactura compleja. Sin evidencia de participaciones de mercado,
-    costes de cambio, concentración por cliente, contratos, rentabilidad por segmento
-    o historial de retención, no se puede calificar el moat como excepcional ni medir
-    su durabilidad. La capacidad de ejecución y las relaciones con clientes son hipótesis
-    de ventaja, no hechos verificados en los datos disponibles.
+  analisis: El perfil proporcionado describe capacidades que abarcan diseño e ingeniería,
+    introducción de productos, abastecimiento, fabricación, integración y pruebas,
+    además de exposición a clientes tecnológicos y cloud. Esa amplitud puede facilitar
+    relaciones de cliente y elevar costes de cambio, pero la evidencia disponible
+    no demuestra exclusividad, poder de fijación de precios, cuota de mercado ni retornos
+    superiores sostenibles. El moat debe considerarse plausible pero no verificado;
+    la manufactura por contrato también puede limitar la captura de valor.
   rating: buena
 dominio_catalizadores:
 - descripcion: Resultados y previsiones que confirmen la continuidad del crecimiento
-    y la conversión de ventas en flujo de caja.
+    y su conversión en flujo de caja.
   horizonte: medio
   impacto: alto
   nivel_confianza: bajo
   probabilidad_pct: 45
-- descripcion: Una desaceleración de pedidos o una contracción de márgenes que haga
-    revisar a la baja las expectativas de crecimiento.
+- descripcion: Desaceleración de pedidos o contracción de márgenes que provoque revisiones
+    a la baja de expectativas.
   horizonte: medio
   impacto: alto
   nivel_confianza: bajo
   probabilidad_pct: 35
-- descripcion: Mayor divulgación verificable de la contribución por segmento, concentración
-    de clientes y calidad de caja, que reduzca la incertidumbre de valoración.
+- descripcion: Mayor divulgación verificable de contribución por segmento, concentración
+    de clientes y calidad de caja.
   horizonte: corto
   impacto: medio
   nivel_confianza: bajo
   probabilidad_pct: 40
 dominio_esg_supply_chain:
-  analisis: La operación internacional y la dependencia de componentes y proveedores
-    son riesgos plausibles para un fabricante y proveedor de cadena de suministro.
-    No hay datos específicos de países y plantas, trazabilidad de proveedores, incidentes
-    laborales o ambientales, auditorías, concentración de componentes ni planes de
-    continuidad. La calificación es provisional y no representa una constatación de
-    incumplimientos.
+  analisis: La actividad descrita depende de abastecimiento global de componentes
+    y fabricación en distintas regiones, lo que expone potencialmente a interrupciones,
+    restricciones comerciales, riesgos laborales y exigencias ambientales de clientes.
+    No se aportan datos verificables sobre concentración de proveedores, trazabilidad,
+    auditorías, emisiones o incidentes específicos. La calificación refleja riesgos
+    inherentes al modelo y una brecha de información, no la constatación de un incidente.
   rating: medio_riesgo
 dominio_financial_health:
-  analisis: La observación seleccionada reporta FCF de USD 545,4 millones, TTM terminado
-    el 2026-09-30, de StockAnalysis; no se documenta que sea un flujo ajustado. La
-    evidencia aportada no incluye valores verificables de deuda, efectivo, vencimientos
-    o cobertura, por lo que no es posible evaluar con rigor apalancamiento y liquidez.
-    La diferencia de comparabilidad indicada para márgenes e ingresos entre proveedores
-    impide combinar esos datos como si fueran medidas plenamente consistentes.
+  analisis: La observación seleccionada informa FCF TTM de 545.400.000 en moneda financiera
+    del proveedor, con período terminado el 2026-09-30, y margen operativo TTM de
+    8,32% en el mismo período. La entrada identifica la moneda financiera general
+    como USD, pero no aporta aquí datos directos seleccionados de deuda, vencimientos,
+    liquidez o trayectoria de conversión de caja. No es posible emitir una conclusión
+    sólida sobre apalancamiento o resiliencia del balance a partir de estas observaciones
+    aisladas. El FCF se trata como reportado; no se lo califica como ajustado.
   rating: adecuada
 dominio_growth:
-  analisis: La observación de StockAnalysis indica crecimiento de ingresos TTM de
-    61,59% al periodo terminado el 2026-09-30; el proveedor señala que el valor de
-    yfinance no es comparable por falta de metadatos equivalentes de periodo, unidad
-    o corte. El dato indica fuerte crecimiento reportado en esa observación, pero
-    no prueba crecimiento orgánico, recurrencia, rentabilidad incremental ni continuidad
-    futura. No se aporta desglose por segmento, cliente, programa o adquisición.
+  analisis: StockAnalysis reporta crecimiento de ingresos TTM de 61,59% para el período
+    terminado el 2026-09-30. El dato es una observación de un solo proveedor y no
+    demuestra que el ritmo sea repetible ni orgánico. El perfil vincula el negocio
+    con mercados tecnológicos y cloud, pero no aporta pedidos, backlog, previsiones
+    por segmento ni desglose de crecimiento orgánico e inorgánico. El crecimiento
+    observado es fuerte; su visibilidad y sostenibilidad permanecen abiertas.
   rating: fuerte
 dominio_management:
-  analisis: No se aportan datos sobre equipo directivo, incentivos, compras o ventas
-    de acciones, adquisiciones, retornos de capital, decisiones de inversión ni desempeño
-    frente a objetivos anteriores. No es posible emitir un juicio sólido sobre asignación
-    de capital o alineación; la calificación refleja falta de evidencia suficiente
-    y no una acusación de mala gestión.
+  analisis: La información aportada no incluye evidencia primaria sobre incentivos,
+    remuneración, compras o ventas de insiders, retorno sobre capital, adquisiciones,
+    recompras ni decisiones de asignación de capital. No corresponde atribuir un historial
+    favorable o desfavorable a la dirección sin esos datos. La evaluación queda limitada
+    por falta de evidencia, no por una conclusión de mala gestión.
   rating: regular
 dominio_riesgos:
 - impacto: alto
   probabilidad: media
-  riesgo: Desaceleración o cancelación de inversiones de clientes en infraestructura
-    y productos tecnológicos, con impacto en volumen de pedidos.
+  riesgo: Desaceleración de pedidos o de inversión de clientes tecnológicos y cloud,
+    con caída de utilización de capacidad.
 - impacto: alto
   probabilidad: media
-  riesgo: Presión sobre márgenes por competencia, mezcla de productos, utilización
-    de capacidad o costes de componentes.
+  riesgo: Presión sobre márgenes por competencia, costes de componentes, mezcla de
+    productos o poder de negociación de clientes.
 - impacto: alto
   probabilidad: media
-  riesgo: Concentración de ingresos o dependencia de un número reducido de clientes
-    y programas, no cuantificada en la evidencia.
+  riesgo: Concentración de clientes, segmentos o proveedores que amplifique la volatilidad
+    operativa; no cuantificada con la información disponible.
 - impacto: medio
   probabilidad: media
-  riesgo: Interrupciones de suministro, restricciones comerciales, riesgos geopolíticos
-    o eventos operativos en la red internacional.
+  riesgo: Interrupciones de suministro, restricciones comerciales o eventos geopolíticos
+    que afecten fabricación y entregas.
 - impacto: alto
   probabilidad: media
-  riesgo: Valoración sensible a expectativas de crecimiento y a los objetivos de analistas,
-    que no son estimaciones independientes verificadas.
+  riesgo: Compresión del múltiplo si el mercado revisa a la baja las expectativas
+    de crecimiento o si la caja no acompaña los ingresos.
 - impacto: alto
   probabilidad: baja
-  riesgo: 'Riesgo permanente aún no descartado: pérdida de programas o clientes que
-    reduzca estructuralmente la escala, la rentabilidad o la posición competitiva.'
+  riesgo: La evidencia financiera y de gestión proporcionada es insuficiente para
+    descartar riesgos de balance o de asignación de capital.
 error_mercado:
   catalizador_cambio:
-    descripcion: La publicación de resultados y previsiones que confirmen crecimiento
-      sostenido, márgenes y conversión de caja en los periodos siguientes podría modificar
-      la percepción del mercado. Es un catalizador hipotético; no se aporta un calendario
-      ni evidencia primaria de un evento concreto ya anunciado.
+    descripcion: Resultados y previsiones posteriores que permitan comprobar si el
+      crecimiento de ingresos continúa y se convierte en flujo de caja libre, junto
+      con mayor visibilidad sobre márgenes y contribución de los segmentos.
     horizonte: medio
     impacto: alto
     probabilidad_pct: 45
   conclusion_error_valoracion: INCIERTO
-  consenso_actual: La cotización observada fue USD 245,15 al 2026-11-19. El consenso
-    de objetivos observado al 2026-11-20 es USD 456,17, con rango de USD 340 a USD
-    535. Esto muestra una brecha entre cotización y referencias de analistas, pero
-    no demuestra por sí sola infravaloración ni representa un precio garantizado.
-    No se proporcionan los múltiplos actuales necesarios para determinar qué crecimiento
-    o márgenes descuenta el precio.
-  hipotesis_contraria: El consenso podría sobreestimar la duración del crecimiento
-    ligado a infraestructura tecnológica, la conversión de ventas en caja o la estabilidad
-    de márgenes en un negocio de manufactura por contrato. A la inversa, el mercado
-    podría subestimar la persistencia de la demanda y el valor de las capacidades
-    de ingeniería, escalado y ejecución. La evidencia aportada no permite decidir
-    cuál de estas variables está mal valorada.
-  razonamiento: La cotización está por debajo del rango de objetivos de analistas
-    proporcionado, pero estos objetivos son referencias observadas y no una valoración
-    independiente. Sin múltiplos completos, estimaciones de beneficios, balance detallado,
-    historial de márgenes comparable y contraste con fuentes primarias, no se puede
-    demostrar que exista un error de valoración aprovechable. El análisis de segundo
-    nivel debe considerar tanto que el consenso exagere el crecimiento como que el
-    mercado descuente una desaceleración razonable.
-generated_at: '2026-11-20T12:03:10.315003-03:00'
+  consenso_actual: La cotización disponible es USD 230,29 al 2026-12-01. El consenso
+    de precio objetivo observado es USD 454,30, con rango de USD 340 a USD 535, registrado
+    el 2026-12-02. Esas referencias reflejan expectativas de analistas, no una valoración
+    independiente ni precios garantizados. No se aportan múltiplos actuales cuantificados
+    en las observaciones seleccionadas, por lo que no puede inferirse con rigor qué
+    escenario de beneficios descuentan los múltiplos.
+  hipotesis_contraria: El mercado podría estar descontando una desaceleración del
+    crecimiento o una conversión insuficiente de ventas en caja, mientras que la demanda
+    de infraestructura tecnológica podría sostener el crecimiento durante más tiempo.
+    En sentido contrario, los objetivos de analistas podrían subestimar la ciclicidad,
+    la concentración de clientes, la presión de precios y la intensidad de capital
+    de un proveedor de manufactura. La evidencia disponible no cuantifica esas variables
+    ni permite concluir cuál de los dos errores domina.
+  razonamiento: La cotización está por debajo del rango observado de objetivos de
+    analistas, pero esos objetivos no sustituyen una valoración propia y la evidencia
+    no incluye beneficios proyectados, múltiplos vigentes completos, concentración
+    de clientes ni series suficientes de caja. La divergencia puede indicar una oportunidad
+    o expectativas de consenso excesivas. Sin evidencia independiente sobre los fundamentos
+    y los supuestos incorporados en el precio, no se puede afirmar que exista un error
+    aprovechable.
+generated_at: '2026-12-02T08:21:30.155002-03:00'
 integridad_tesis:
   flags: []
-  reason: No hay evidencia aportada que demuestre la vulneración de alguna de las
-    categorías de invalidación. La falta de datos sobre moat, gestión y balance es
-    una limitación de diligencia, no prueba de deterioro.
+  reason: No hay evidencia aportada que confirme la vulneración de alguna de las nueve
+    categorías de integridad. La falta de datos sobre moat, balance, gestión y concentración
+    limita la confianza, pero no prueba por sí misma deterioro estructural, fraude,
+    insolvencia ni otros fallos de tesis.
   thesis_active: true
 opinion_valoracion: justo
 opp_id: OPP-20261023-040
@@ -213,16 +248,16 @@ prompt_inputs:
   insider_ownership: 0
   name: Celestica Inc.
   operating_margin: 8.32
-  pe_ratio: 23.15
+  pe_ratio: 21.84
   products: ''
   revenue: 18230000000.0
   revenue_growth: 61.59
-  roic: 41.85
+  roic: 43.81
   sector: Technology
   ticker: CLS
 ratios_investigados: []
 research_input_snapshot:
-  analysis_as_of_date: '2026-11-20'
+  analysis_as_of_date: '2026-12-02'
   business_model: Celestica Inc., together with its subsidiaries, provides supply
     chain solutions in Asia, North America, and internationally. It operates through
     two segments, Advanced Technology Solutions, and Connectivity and Cloud Solutions.
@@ -244,13 +279,405 @@ research_input_snapshot:
     incorporated in 1994 and is headquartered in Toronto, Canada.
   capital_allocation: N/A
   ceo_tenure: 0
-  current_price: 245.15499877929688
-  current_price_as_of_date: '2026-11-19'
+  current_price: 230.2899932861328
+  current_price_as_of_date: '2026-12-01'
   current_price_source: yfinance
   debt_maturity_profile: N/A
   debt_to_equity: 0.17
   excess_return_roic_wacc: null
-  existing_wiki: ''
+  existing_wiki: '## 1. Visión General de la Compañía
+
+
+    **Celestica Inc. (CLS)** es un proveedor global de soluciones de manufactura electrónica
+    y cadena de suministro para mercados tecnológicos. Su actividad abarca diseño
+    e ingeniería, introducción de nuevos productos, abastecimiento de componentes,
+    fabricación, integración y pruebas. Entre los clientes descritos en la investigación
+    figuran fabricantes de equipos originales (OEM), proveedores de servicios en la
+    nube e hiperescaladores.
+
+
+    El negocio ofrece exposición a la demanda de infraestructura tecnológica, incluidos
+    centros de datos. Su actividad también puede ser sensible a los ciclos de inversión,
+    los inventarios, los ciclos de producto y las decisiones de compra de grandes
+    clientes. La investigación caracteriza la industria como competitiva y cíclica.
+
+
+    **Clasificación provisional:** oportunidad cíclica. La evidencia disponible no
+    basta para clasificar a Celestica como compounder ni como compañía de calidad
+    a precio justo.
+
+
+    **Fuentes y límites:** síntesis de los análisis DDD y AOIF proporcionados. No
+    se aportan enlaces a documentos primarios de Celestica ni datos desglosados por
+    geografía.
+
+
+    ## 2. Modelo de Negocio y Posición Competitiva
+
+
+    Celestica genera ingresos principalmente por servicios de manufactura, ingeniería
+    y cadena de suministro. La cadena de valor descrita incluye:
+
+
+    - Diseño, desarrollo e ingeniería de productos.
+
+    - Introducción de nuevos productos y aprovisionamiento de componentes.
+
+    - Fabricación, integración y pruebas.
+
+    - Gestión de la cadena de suministro.
+
+
+    Los principales grupos de clientes identificados son OEM, proveedores de servicios
+    en la nube e hiperescaladores. No se proporcionan datos que permitan cuantificar
+    la contribución de cada grupo, cliente, programa o segmento.
+
+
+    ### Drivers de ingresos
+
+
+    - Volumen y calendario de programas de clientes.
+
+    - Inversión de clientes en infraestructura tecnológica y centros de datos.
+
+    - Introducción y escalado de nuevos productos.
+
+    - Mezcla de productos, utilización de capacidad y demanda de componentes.
+
+    - Continuidad de pedidos y ejecución de los programas contratados.
+
+
+    ### Posición competitiva y moat
+
+
+    AOIF califica la posición competitiva como **líder** y el moat como **estrecho**.
+    La posible diferenciación se atribuye a la escala de fabricación, las relaciones
+    con clientes, la experiencia técnica, la presencia geográfica y los costes de
+    cambio. Sin embargo, la investigación no aporta evidencia suficiente para confirmar
+    la magnitud de esos costes de cambio ni la durabilidad de una ventaja competitiva.
+
+
+    La combinación de ingeniería, escalado y ejecución puede ser valiosa para clientes
+    que requieren capacidades complejas, pero eso no demuestra por sí solo poder de
+    fijación de precios, márgenes superiores sostenibles ni un moat amplio.
+
+
+    Como referencias de compañías relacionadas del sector tecnológico y de infraestructura,
+    véanse [[ACN]], [[ALAB]], [[AVGO]], [[NVDA]] y [[AAPL]]. La información proporcionada
+    no establece que todas sean competidoras directas de Celestica.
+
+
+    ## 3. Perfil Financiero
+
+
+    Las cifras siguientes proceden de los análisis DDD y AOIF. No se aportan estados
+    financieros primarios, metodología de cálculo ni reconciliación entre proveedores;
+    deben verificarse antes de usarse en una valoración.
+
+
+    | Métrica | Observación reportada | Periodo / referencia | Fuente y limitación
+    |
+
+    |---|---:|---|---|
+
+    | Crecimiento de ingresos TTM | 61,59% | TTM terminado el 2026-09-30 | StockAnalysis,
+    según DDD; no se aporta serie histórica ni desglose orgánico |
+
+    | Flujo de caja libre (FCF) | USD 545,4 millones | TTM terminado el 2026-09-30
+    | StockAnalysis, según DDD; no se proporciona reconciliación |
+
+    | Margen operativo | 8,32% | Periodo no especificado | AOIF; comparabilidad y
+    base de cálculo pendientes |
+
+    | ROIC | 41,85% | Periodo no especificado | AOIF; requiere verificación en informes
+    primarios |
+
+    | PER | 23,15 | Fecha y precio de referencia no especificados | AOIF |
+
+    | EV/EBITDA | 16,36 | Fecha y definición no especificadas | AOIF |
+
+    | FCF yield | 0 | Fecha y metodología no especificadas | AOIF; no se explica cómo
+    se calculó |
+
+
+    **Lectura provisional:** las observaciones reportadas apuntan a crecimiento reciente
+    elevado, pero no permiten determinar cuánto es orgánico, recurrente o atribuible
+    a cambios de mezcla. El FCF de un solo periodo no demuestra una conversión sostenible
+    del crecimiento en caja. AOIF señala que faltan series de flujo de caja operativo,
+    capex y FCF para evaluar esa conversión.
+
+
+    **Estructura de capital:** no se aportan datos suficientes sobre deuda, efectivo,
+    vencimientos, capital circulante o necesidades de financiación. La calidad financiera
+    fue calificada como adecuada en DDD, pero esa valoración no está respaldada aquí
+    por un desglose verificable de balance.
+
+
+    ## 4. Management y Gobierno Corporativo
+
+
+    AOIF califica la calidad del management como **buena**, el alineamiento de insiders
+    como **moderado** y la asignación de capital como **neutral**. DDD, por su parte,
+    señala que no se aportan datos sobre el equipo directivo, incentivos, transacciones
+    de insiders, adquisiciones o retornos de capital.
+
+
+    Por tanto, las calificaciones de AOIF deben considerarse evaluaciones preliminares,
+    no conclusiones verificadas en esta entrada. No hay información disponible sobre:
+
+
+    - Identidad y trayectoria del equipo directivo.
+
+    - Estructura de compensación e incentivos.
+
+    - Participación accionaria de insiders y operaciones recientes.
+
+    - Composición, independencia y experiencia del consejo.
+
+    - Historial de adquisiciones, recompras, dividendos o inversión de capital.
+
+
+    ## 5. Tesis de Inversión
+
+
+    ### Caso alcista
+
+
+    La tesis favorable es que Celestica podría beneficiarse de una demanda sostenida
+    de soluciones de manufactura e ingeniería para infraestructura tecnológica. Su
+    participación en varias etapas de la cadena de valor —desde diseño e introducción
+    de productos hasta fabricación, integración y pruebas— podría ayudar a captar
+    programas de mayor complejidad y acompañar a los clientes a medida que escalan
+    sus productos.
+
+
+    Los datos proporcionados ofrecen señales que conviene verificar:
+
+
+    - StockAnalysis reportó crecimiento de ingresos TTM de **61,59%** al 2026-09-30,
+    según DDD.
+
+    - AOIF reportó margen operativo de **8,32%** y ROIC de **41,85%**, aunque no se
+    especifican los periodos ni las definiciones.
+
+    - DDD reportó **USD 545,4 millones** de FCF TTM al 2026-09-30, según StockAnalysis.
+
+
+    La tesis depende de que el crecimiento se mantenga, se convierta en caja y no
+    requiera un deterioro importante de márgenes, capital circulante o inversión.
+    La evidencia disponible no permite confirmar esos elementos ni establecer su sostenibilidad.
+
+
+    ### Evaluación provisional
+
+
+    La oportunidad se clasifica como **cíclica**. El análisis disponible respalda
+    una hipótesis de exposición favorable a la inversión en infraestructura tecnológica,
+    pero no basta para demostrar estabilidad de beneficios, rentabilidad sobre el
+    capital a través del ciclo o una ventaja competitiva duradera.
+
+
+    ## 6. Riesgos y Contra-Tesis
+
+
+    ### Caso bajista y riesgos principales
+
+
+    1. **Ciclo de inversión de clientes.** Una reducción, demora o cancelación de
+    inversiones en infraestructura tecnológica o centros de datos podría reducir volúmenes
+    y retrasar programas.
+
+    2. **Concentración de clientes y programas.** La dependencia de decisiones de
+    compra, previsiones y programas de grandes clientes podría hacer que los resultados
+    sean sensibles a un número limitado de relaciones comerciales. La concentración
+    real no está cuantificada.
+
+    3. **Presión sobre márgenes.** Competencia, mezcla de productos, utilización de
+    capacidad y costes de componentes podrían erosionar la rentabilidad.
+
+    4. **Calidad del crecimiento.** El crecimiento reciente podría no ser recurrente,
+    orgánico o sostenible; faltan datos para separar esos efectos.
+
+    5. **Conversión a caja y capital circulante.** Un crecimiento de ventas que requiera
+    más inventario, cuentas por cobrar o capex podría no traducirse en FCF proporcional.
+
+    6. **Riesgo de cadena de suministro.** La operación internacional y la dependencia
+    de componentes y proveedores son riesgos plausibles; la investigación no cuantifica
+    su exposición ni su mitigación.
+
+    7. **Riesgo de extrapolación de expectativas.** La hipótesis contraria de DDD
+    es que las expectativas podrían sobreestimar la duración del crecimiento ligado
+    a infraestructura tecnológica y la conversión de ventas en caja.
+
+
+    ### Triggers de falsación o revisión de la tesis
+
+
+    - Desaceleración sostenida de pedidos o cancelaciones de programas importantes.
+
+    - Revisiones a la baja de previsiones acompañadas de deterioro de márgenes.
+
+    - Descenso de la conversión de beneficios en FCF o aumento persistente de necesidades
+    de capital circulante y capex.
+
+    - Evidencia de que el crecimiento depende de pocos clientes o programas con visibilidad
+    limitada.
+
+    - Deterioro de la rentabilidad reportada una vez verificados periodos y metodología
+    de ROIC y margen operativo.
+
+
+    La tesis figura como activa en DDD, pero la ausencia de señales confirmadas de
+    invalidación no equivale a evidencia de que los riesgos sean bajos.
+
+
+    ## 7. Catalizadores y Timeline
+
+
+    Las probabilidades siguientes son estimaciones de DDD, con **confianza baja**.
+    No representan resultados observados ni eventos con fecha confirmada.
+
+
+    | Catalizador o riesgo | Horizonte indicado | Probabilidad estimada | Impacto
+    potencial | Estado y evidencia |
+
+    |---|---|---:|---|---|
+
+    | Resultados y previsiones que confirmen continuidad del crecimiento y conversión
+    de ventas en caja | Medio; sin fecha específica | 45% | Alto | Hipótesis para
+    seguimiento, no evento confirmado |
+
+    | Desaceleración de pedidos o contracción de márgenes que provoque revisiones
+    a la baja | Medio; sin fecha específica | 35% | Alto | Riesgo derivado de la sensibilidad
+    potencial del modelo; pendiente de confirmación |
+
+
+    **Seguimiento sugerido:** contrastar cada publicación de resultados con la evolución
+    de pedidos, ingresos, márgenes, FCF, capital circulante y previsiones. La investigación
+    no proporciona un calendario de resultados ni fechas específicas para estos catalizadores.
+
+
+    ## 8. Marco de Valoración
+
+
+    DDD califica la valoración como **justa** y el margen de seguridad como **insuficiente**
+    en AOIF. La valoración intrínseca no se considera estimable con rigor a partir
+    de los datos aportados, por falta de precio de referencia y de estimaciones verificables
+    de flujo de caja. El consenso y los escenarios siguientes son referencias reportadas,
+    no valoraciones independientes.
+
+
+    ### Referencias observadas
+
+
+    - **Precio observado:** USD 245,15 al 2026-11-19, según DDD.
+
+    - **Consenso de objetivos:** USD 456,17 al 2026-11-20, según DDD.
+
+    - **Rango de objetivos utilizado para escenarios:** USD 340–535, con horizonte
+    al 2027-11-20.
+
+    - **PER:** 23,15 y **EV/EBITDA:** 16,36, según AOIF; faltan fecha de referencia
+    y metodología.
+
+    - DDD concluye que el error de valoración es **incierto**: estar por debajo del
+    rango de objetivos de analistas no demuestra infravaloración, ya que esos objetivos
+    son referencias externas y no una estimación independiente de valor intrínseco.
+
+
+    | Escenario reportado | Precio objetivo | Interpretación y limitación |
+
+    |---|---:|---|
+
+    | Bajista | USD 340 | Ancla en el extremo inferior del rango de objetivos observado;
+    no es una valoración independiente ni una garantía |
+
+    | Alcista | USD 535 | Ancla en el extremo superior del rango de objetivos observado;
+    no es una valoración independiente ni una garantía |
+
+
+    ### Método y sensibilidad
+
+
+    Una evaluación más robusta requeriría una valoración basada en flujos de caja
+    normalizados a través del ciclo, complementada por múltiplos comparables. Las
+    variables más sensibles serían:
+
+
+    - Duración y ritmo del crecimiento de ingresos.
+
+    - Margen operativo sostenible y mezcla de productos.
+
+    - Conversión de beneficios en FCF.
+
+    - Capital circulante, capex y necesidades de financiación.
+
+    - Concentración y duración de programas de clientes.
+
+    - Múltiplo aplicado a beneficios o flujo de caja normalizados.
+
+
+    No se dispone de supuestos verificables para cuantificar estas sensibilidades.
+    Los escenarios de DDD deben tratarse como anclas de seguimiento derivadas de objetivos
+    observados, no como resultados de un modelo de valoración fundamental.
+
+
+    ## 9. Preguntas Abiertas y Agenda de Investigación
+
+
+    1. ¿Cuál es la concentración de ingresos y beneficios por cliente, segmento, programa
+    y geografía?
+
+    2. ¿Qué parte del crecimiento reciente es orgánica y cuánto es recurrente?
+
+    3. ¿Cómo evolucionan los pedidos, la cartera de pedidos y la visibilidad de los
+    programas?
+
+    4. ¿Qué parte de la demanda está vinculada a centros de datos, nube o IA, y cuánto
+    depende de otros mercados?
+
+    5. ¿Cómo se reconcilian las métricas financieras reportadas con los estados financieros
+    primarios, incluyendo el periodo y cálculo de crecimiento, margen operativo, ROIC
+    y FCF?
+
+    6. ¿Cuál ha sido la conversión histórica de beneficio en flujo de caja operativo
+    y FCF? ¿Qué papel desempeñan capital circulante y capex?
+
+    7. ¿Qué deuda, efectivo, vencimientos y necesidades de financiación tiene la compañía?
+
+    8. ¿Hay evidencia de costes de cambio, poder de fijación de precios o retornos
+    superiores sostenibles que respalde la hipótesis de moat?
+
+    9. ¿Cuál es la exposición concreta a proveedores, componentes críticos, regiones
+    y riesgos de cadena de suministro?
+
+    10. ¿Qué evidencia sustenta las evaluaciones de calidad del management, asignación
+    de capital y alineamiento de insiders?
+
+    11. ¿Cómo se calcularon el PER, EV/EBITDA y FCF yield reportados, y a qué fecha
+    corresponden?
+
+    12. ¿Qué supuestos y metodología respaldan los objetivos de analistas y los escenarios
+    de USD 340 y USD 535?
+
+
+    **Agenda prioritaria:** verificar los datos financieros en fuentes primarias;
+    construir series históricas comparables de ingresos, márgenes, ROIC y FCF; y cuantificar
+    concentración, pedidos y exposición por cliente, programa y mercado antes de elevar
+    la confianza en la tesis.
+
+
+    ---
+
+
+    ## Related Companies
+
+
+    - **Same Sector**: [[AAPL|Apple Inc.]], [[ACN|Accenture plc]], [[ADBE|Adobe Inc.]],
+    [[ADI|Analog Devices, Inc.]], [[ADP|Automatic Data Processing, Inc.]], [[ALAB|Astera
+    Labs, Inc.]], [[AMAT|Applied Materials, Inc.]], [[AMD|Advanced Micro Devices,
+    Inc.]], [[ARM|Arm Holdings plc]], [[ASML|ASML Holding N.V.]], [[AVGO|Broadcom
+    Inc.]], [[BB|BlackBerry Limited]], [[NVDA|NVIDIA Corporation]]'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": "USD", "field_sources":
     {"analyst_consensus": ["stockanalysis.com"], "asset_type": ["yfinance"], "avg_dollar_volume_usd":
@@ -296,14 +723,14 @@ research_input_snapshot:
     "total_debt_history": ["stockanalysis.com"], "url": ["stockanalysis.com"], "volume_avg":
     ["stockanalysis.com"], "volume_history": ["yfinance"]}, "observations": {"fcf":
     {"currency": null, "non_comparable_reason": null, "non_comparable_values": {},
-    "observed_at": "2026-11-01T10:17:22.395398+00:00", "period_end_date": "2026-09-30",
+    "observed_at": "2026-12-01T20:45:02.332495+00:00", "period_end_date": "2026-09-30",
     "period_status": "SINGLE_SOURCE", "period_type": "TTM", "provider_period_end_timestamp":
     null, "selected_source": "stockanalysis.com", "source_metadata": {"stockanalysis.com":
     {"currency": null, "period_end_date": "2026-09-30", "period_type": "TTM", "source_url":
     "https://stockanalysis.com/stocks/CLS/statistics/", "unit": "provider_financial_currency"}},
     "unit": "provider_financial_currency", "values": {"stockanalysis.com": 545400000.0}},
     "operating_margin_pct": {"currency": null, "non_comparable_reason": "missing_period_unit_or_cutoff",
-    "non_comparable_values": {"yfinance": 7.908999999999999}, "observed_at": "2026-11-01T10:17:22.395398+00:00",
+    "non_comparable_values": {"yfinance": 8.319}, "observed_at": "2026-12-01T20:45:02.332495+00:00",
     "period_end_date": "2026-09-30", "period_status": "SINGLE_SOURCE", "period_type":
     "TTM", "provider_period_end_timestamp": null, "selected_source": "stockanalysis.com",
     "source_metadata": {"stockanalysis.com": {"currency": null, "period_end_date":
@@ -312,14 +739,14 @@ research_input_snapshot:
     "2026-09-30", "period_type": "PROVIDER_REPORTED_UNSPECIFIED", "unit": "percentage_points"}},
     "unit": "percentage_points", "values": {"stockanalysis.com": 8.32}}, "revenue_growth_pct":
     {"currency": null, "non_comparable_reason": "missing_period_unit_or_cutoff", "non_comparable_values":
-    {"yfinance": 82.5}, "observed_at": "2026-11-01T10:17:22.395398+00:00", "period_end_date":
+    {"yfinance": 82.5}, "observed_at": "2026-12-01T20:45:02.332495+00:00", "period_end_date":
     "2026-09-30", "period_status": "SINGLE_SOURCE", "period_type": "TTM", "provider_period_end_timestamp":
     null, "selected_source": "stockanalysis.com", "source_metadata": {"stockanalysis.com":
     {"currency": null, "period_end_date": "2026-09-30", "period_type": "TTM", "source_url":
     "https://stockanalysis.com/stocks/cls/financials/", "unit": "percentage_points"},
     "yfinance": {"currency": null, "period_end_date": "2026-09-30", "period_type":
     "PROVIDER_REPORTED_UNSPECIFIED", "unit": "percentage_points"}}, "unit": "percentage_points",
-    "values": {"stockanalysis.com": 61.59}}}, "observed_at": "2026-11-19T19:16:14.910375+00:00",
+    "values": {"stockanalysis.com": 61.59}}}, "observed_at": "2026-12-02T08:23:08.817683+00:00",
     "period_end": "2026-09-30", "sources_used": ["stockanalysis.com", "yfinance"]}'
   geography: ''
   insider_ownership: 0
@@ -339,16 +766,16 @@ research_input_snapshot:
     assembly, systems integ
   revenue: 18230000000.0
   revenue_growth: 61.59
-  roic: 41.85
+  roic: 43.81
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    535.0, "low": 340.0, "mean": 456.17, "median": 456.17, "observed_at": "2026-11-20T12:02:34.694569-03:00",
-    "sources": [{"as_of_date": "2026-11-20", "name": "stockanalysis", "observed_at":
-    "2026-11-20T12:02:34.694569-03:00", "observed_date": "2026-11-20", "target_price":
-    456.17, "url": "https://stockanalysis.com/stocks/cls/forecast/"}, {"as_of_date":
-    "2026-11-20", "name": "yfinance", "observed_at": "2026-11-20T12:02:34.694569-03:00",
-    "observed_date": "2026-11-20", "target_price": 456.17014, "url": "https://finance.yahoo.com/quote/CLS/"}]},
-    "current_quote": {"as_of_date": "2026-11-19", "currency": "USD", "price": 245.15499877929688,
-    "sources": [{"as_of_date": "2026-11-19", "name": "yfinance", "url": "https://finance.yahoo.com/quote/CLS/"}]}}'
+    535.0, "low": 340.0, "mean": 454.3, "median": 454.3, "observed_at": "2026-12-02T08:21:01.285649-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T08:21:01.285649-03:00", "observed_date": "2026-12-02", "target_price":
+    454.3, "url": "https://stockanalysis.com/stocks/cls/forecast/"}, {"as_of_date":
+    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T08:21:01.285649-03:00",
+    "observed_date": "2026-12-02", "target_price": 454.30313, "url": "https://finance.yahoo.com/quote/CLS/"}]},
+    "current_quote": {"as_of_date": "2026-12-01", "currency": "USD", "price": 230.2899932861328,
+    "sources": [{"as_of_date": "2026-12-01", "name": "yfinance", "url": "https://finance.yahoo.com/quote/CLS/"}]}}'
   sector: Technology
   ticker: CLS
 research_trigger:
@@ -356,109 +783,122 @@ research_trigger:
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: 3683d7e98adfcf1bbd89df9d8aee9375ea71d364b8b2193339aa0ef37d976435
+    sha256: 2b20816ffc5e4a525d55f3e07b79c069c5735abf5f6a31005c8f14c9abed77e8
   strategy_id: COMPOUNDER
   strategy_version: positive_fundamentals_v1
   trigger_type: monthly
-  triggered_at: '2026-11-20T12:03:10.315003-03:00'
-resumen_ejecutivo: Celestica ofrece exposición a servicios de manufactura, ingeniería
-  y cadena de suministro para mercados tecnológicos, pero la información disponible
-  es demasiado limitada para verificar la durabilidad del moat, la calidad del balance
-  o la sostenibilidad del crecimiento. Las observaciones financieras aportadas muestran
-  FCF TTM de USD 545,4 millones al 2026-09-30 y crecimiento de ingresos TTM de 61,59%
-  según StockAnalysis, con discrepancias de comparabilidad frente a datos de otro
-  proveedor. La cotización de USD 245,15 es inferior al rango de objetivos de analistas
-  de USD 340–535, sin que esa brecha pruebe infravaloración. Tesis activa, pero con
-  convicción limitada y necesidad de diligencia adicional.
+  triggered_at: '2026-12-02T08:21:30.155002-03:00'
+resumen_ejecutivo: Celestica presenta exposición a soluciones de manufactura electrónica
+  y cadena de suministro para mercados tecnológicos, con dos segmentos descritos en
+  el perfil proporcionado. Las observaciones financieras disponibles muestran crecimiento
+  TTM de ingresos de 61,59%, margen operativo TTM de 8,32% y FCF TTM de USD 545,4
+  millones, todos con fecha de período 2026-09-30 y seleccionados de StockAnalysis.
+  Estos datos son una fotografía limitada y no prueban la persistencia del crecimiento
+  ni la calidad de conversión de caja a través del ciclo. La cotización de USD 230,29
+  y el consenso de objetivos de USD 340–535 presentan una brecha llamativa, pero los
+  objetivos no son una valoración independiente. La conclusión sobre infravaloración
+  es incierta; el caso depende de validar crecimiento, márgenes, caja, concentración
+  y valoración con información primaria y series comparables.
 risk_flags: []
 scenario_analysis:
-  as_of_date: '2026-11-20'
+  as_of_date: '2026-12-02'
   currency: USD
-  horizon_date: '2027-11-20'
+  horizon_date: '2027-12-02'
   scenarios:
   - falsifiers:
-    - Resultados y previsiones primarias que demuestren crecimiento sostenido y conversión
-      de caja robusta.
-    - Revisiones amplias al alza de estimaciones y objetivos, respaldadas por datos
-      verificables de pedidos y rentabilidad.
+    - Resultados y previsiones posteriores que confirmen crecimiento sostenido con
+      conversión consistente de ingresos en caja.
+    - Evidencia primaria de pedidos, márgenes y resultados por segmento que respalde
+      expectativas superiores al caso adverso.
     id: BEAR
     key_assumptions:
-    - La demanda o el crecimiento se desacelera frente al periodo reciente.
-    - La conversión de crecimiento en caja o la estabilidad de márgenes no satisface
-      las expectativas del mercado.
-    - La referencia baja de analistas sigue siendo pertinente durante el horizonte,
-      aunque no se aporta el modelo subyacente.
-    rationale: Ancla bajista en el extremo inferior del rango de objetivos observado.
-      No es una valoración independiente ni una garantía de precio. La evidencia disponible
-      no sustenta un objetivo inferior al mínimo del rango, por lo que se utiliza
-      ese límite como referencia conservadora.
+    - El mercado asigna menor valor a las expectativas de crecimiento que sustentan
+      los objetivos centrales del consenso.
+    - El crecimiento reportado no se mantiene al ritmo observado o la conversión en
+      caja y la rentabilidad no satisfacen las expectativas.
+    - El objetivo bajo observado es una referencia de analistas y no un nivel de soporte
+      ni un precio asegurado.
+    rationale: Se utiliza el límite bajo del rango de objetivos observado como ancla
+      de escenario, no como valoración independiente ni como garantía de precio. Representa
+      un resultado adverso relativo al consenso, pero no permite afirmar que sea el
+      peor resultado plausible absoluto.
     sources:
-    - as_of_date: '2026-11-20'
+    - as_of_date: '2026-12-02'
       name: StockAnalysis
       url: https://stockanalysis.com/stocks/cls/forecast/
-    - as_of_date: '2026-11-19'
+    - as_of_date: '2026-12-01'
       name: Yahoo Finance
       url: https://finance.yahoo.com/quote/CLS/
+    - as_of_date: '2026-09-30'
+      name: StockAnalysis
+      url: https://stockanalysis.com/stocks/CLS/statistics/
     target_price: 340
   - falsifiers:
-    - Desaceleración material de pedidos, pérdida de programas relevantes o revisión
-      a la baja de previsiones.
-    - Caída sostenida de márgenes o flujo de caja, o evidencia de apalancamiento y
-      necesidades de capital incompatibles con la tesis.
+    - Desaceleración material de pedidos o revisiones a la baja de las previsiones
+      de ingresos.
+    - Contracción de márgenes o debilitamiento persistente de la conversión de ventas
+      en FCF.
+    - Evidencia de concentración o riesgos de suministro que deteriore de forma material
+      la estabilidad de resultados.
     id: BULL
     key_assumptions:
-    - La demanda relacionada con los mercados atendidos se mantiene y sostiene crecimiento
-      de ingresos.
-    - Los márgenes y la generación de caja resisten el crecimiento sin deterioro material.
-    - El mercado mantiene o eleva su disposición a valorar favorablemente las perspectivas
-      de la empresa.
-    rationale: Ancla alcista en el extremo superior del rango de objetivos observado.
-      No es una valoración independiente ni una garantía de precio. Se limita al máximo
-      reportado porque no se aporta evidencia independiente que justifique excederlo.
+    - La demanda de mercados tecnológicos y cloud se traduce en continuidad del crecimiento
+      y visibilidad de pedidos.
+    - La rentabilidad operativa y la generación de caja se sostienen o mejoran junto
+      con los ingresos.
+    - El mercado mantiene o eleva su disposición a valorar a Celestica conforme a
+      la referencia alta observada del consenso.
+    rationale: Se utiliza el límite alto del rango de objetivos observado como ancla
+      de escenario. No es una valoración independiente ni una promesa de rentabilidad;
+      alcanzar esa referencia requeriría que los resultados y expectativas respalden
+      el extremo alto del consenso.
     sources:
-    - as_of_date: '2026-11-20'
+    - as_of_date: '2026-12-02'
       name: StockAnalysis
       url: https://stockanalysis.com/stocks/cls/forecast/
-    - as_of_date: '2026-11-19'
+    - as_of_date: '2026-12-01'
       name: Yahoo Finance
       url: https://finance.yahoo.com/quote/CLS/
+    - as_of_date: '2026-09-30'
+      name: StockAnalysis
+      url: https://stockanalysis.com/stocks/cls/financials
     target_price: 535
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 56
+score_general: 58
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-11-20T12:02:34.694569-03:00'
+  calculado_at: '2026-12-02T08:21:01.285649-03:00'
   fuentes:
-    stockanalysis: 456.17
-    yfinance: 456.17014
-  mediana: 456.17
+    stockanalysis: 454.3
+    yfinance: 454.30313
+  mediana: 454.3
   n_fuentes: 2
-  promedio: 456.17
+  promedio: 454.3
   source_references:
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-11-20T12:02:34.694569-03:00'
-    observed_date: '2026-11-20'
-    target_price: 456.17
+    observed_at: '2026-12-02T08:21:01.285649-03:00'
+    observed_date: '2026-12-02'
+    target_price: 454.3
     url: https://stockanalysis.com/stocks/cls/forecast/
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: yfinance
-    observed_at: '2026-11-20T12:02:34.694569-03:00'
-    observed_date: '2026-11-20'
-    target_price: 456.17014
+    observed_at: '2026-12-02T08:21:01.285649-03:00'
+    observed_date: '2026-12-02'
+    target_price: 454.30313
     url: https://finance.yahoo.com/quote/CLS/
   target_high: 535.0
   target_low: 340.0
-tesis_inversion: 'Tesis condicional: Celestica podría beneficiarse de la demanda de
-  soluciones de manufactura tecnológica y de la complejidad de integrar ingeniería,
-  abastecimiento y producción. La evidencia aportada confirma crecimiento elevado
-  reportado y FCF positivo en una observación, pero no permite demostrar que ese crecimiento
-  sea sostenible ni calcular valor intrínseco. La brecha entre cotización y objetivos
-  de analistas merece investigación, no es por sí sola una señal de compra. La tesis
-  se debilitaría materialmente ante contracción sostenida de márgenes o caja, pérdida
-  de programas relevantes o deterioro del balance.'
+tesis_inversion: 'Tesis condicional de crecimiento: Celestica puede beneficiarse de
+  la demanda de manufactura e integración de sistemas tecnológicos si mantiene crecimiento,
+  rentabilidad y conversión de caja. La cotización observada está por debajo de los
+  objetivos de analistas aportados, pero esa diferencia no basta para probar infravaloración.
+  La tesis requiere verificar con informes primarios la persistencia de ingresos,
+  márgenes y FCF, además de la concentración de clientes y la estructura de capital.
+  Si el crecimiento resulta episódico o se erosiona la rentabilidad, el crecimiento
+  reciente no protegería la valoración.'
 ticker: CLS
 version: '3.0'
