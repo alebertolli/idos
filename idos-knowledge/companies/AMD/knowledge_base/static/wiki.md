@@ -1,163 +1,149 @@
 ## 1. Visión General de la Compañía
 
-Advanced Micro Devices, Inc. (AMD) diseña y vende semiconductores y soluciones de procesamiento para centros de datos, computación cliente, videojuegos y sistemas embebidos. Su portafolio incluye procesadores Ryzen, EPYC y Athlon, y GPU Radeon, Radeon PRO e Instinct. La información corporativa disponible en la wiki existente describe a AMD como una compañía internacional y señala tres segmentos: Data Center, Client and Gaming y Embedded. Los datos de investigación también agrupan algunos productos y mercados de forma distinta; no se dispone aquí de un desglose segmentario actualizado para reconciliar esas clasificaciones.
+Advanced Micro Devices, Inc. (AMD) diseña y comercializa semiconductores y soluciones de computación y aceleración. Su cartera incluye procesadores para servidores, aceleradores de IA, GPU y productos integrados. La compañía desarrolla arquitecturas, diseños de chips, plataformas y software; depende de socios externos para la fabricación y otros eslabones de la cadena de suministro. [AOIF, 2026-12-02]
 
-El modelo es principalmente de diseño de chips: AMD desarrolla arquitecturas y productos, y depende de fabricantes externos —principalmente TSMC, según el análisis AOIF— para producirlos. La cadena de valor descrita comprende I+D, diseño, fabricación externa, pruebas y validación, y distribución a fabricantes de equipos originales (OEM) y socios. Sus clientes incluyen OEM y proveedores de nube pública e hyperscalers.
+AMD opera en la industria de semiconductores, caracterizada por ciclos de producto rápidos, competencia tecnológica intensa y dependencia de capacidad de fabricación y empaquetado. Atiende, entre otros, a proveedores de nube pública e hiperescaladores, así como a fabricantes de equipos originales (OEM) y fabricantes de diseño original (ODM). La información disponible no detalla el desglose geográfico de sus ingresos o actividades. [AOIF, 2026-12-02]
 
-**Base de información:** los datos y valoraciones cuantitativos de esta entrada proceden de los outputs DDD y AOIF, con fecha de análisis indicada de **19 de noviembre de 2026**. No se proporcionaron fuentes primarias, enlaces ni referencias externas; por tanto, las cifras deben tratarse como datos reportados por esos análisis, no como cifras verificadas de forma independiente.
+La investigación clasifica la oportunidad como **compounder**, por su exposición a varios mercados de computación y semiconductores. Esta clasificación no demuestra por sí sola la sostenibilidad del crecimiento ni la rentabilidad futura. [DDD, 2026-12-02]
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-### Drivers de ingresos
+### Fuentes potenciales de ingresos
 
-- Venta de CPU para servidores y equipos cliente, incluidas las familias EPYC y Ryzen.
-- Venta de GPU para gaming, estaciones de trabajo y cómputo acelerado, incluidas Radeon, Radeon PRO e Instinct.
-- Demanda de centros de datos, computación de alto rendimiento e inteligencia artificial.
-- Productos para sistemas embebidos. La integración de Xilinx se menciona en DDD como una posible fuente de oportunidades, pero no se aporta un desglose cuantitativo de su contribución.
+Los principales vectores de crecimiento identificados en la investigación son:
 
-### Moat y competencia
+- Procesadores de servidor AMD EPYC y expansión del negocio de centros de datos.
+- Aceleradores de IA AMD Instinct y GPU Radeon.
+- Procesadores Ryzen para computación cliente.
+- Productos para videojuegos y sistemas embebidos.
 
-AOIF caracteriza la ventaja competitiva como amplia y la posición de AMD como líder. Atribuye el moat a sus arquitecturas de CPU y GPU, su presencia en servidores de alto rendimiento y su ecosistema de software, incluidos ROCm y drivers. DDD describe también capacidades de diseño heterogéneo y productos integrados, pero sus afirmaciones de liderazgo y calidad del moat son evaluaciones analíticas, no hechos verificados en los materiales proporcionados.
+La amplitud de la cartera puede ofrecer varias vías de monetización y reducir la dependencia de un solo mercado, pero no elimina la ciclicidad de la demanda. La investigación no aporta un desglose reciente de ingresos por producto o segmento. [DDD, 2026-12-02; AOIF, 2026-12-02]
 
-La industria combina crecimiento de la demanda de IA y computación de alto rendimiento con ciclos rápidos de innovación, presión de costos y alta rivalidad. Los competidores mencionados en los inputs incluyen [[NVDA]] en aceleradores de IA y [[INTC]] en CPU y centros de datos. La oportunidad de AMD depende, entre otros factores, de que los clientes adopten sus aceleradores y de que su software y productos puedan competir con las alternativas disponibles.
+### Ventaja competitiva y competencia
+
+La ventaja competitiva señalada se basa en propiedad intelectual, diseño de CPU y GPU, experiencia de ejecución y relaciones con clientes. AOIF califica el *moat* como **estrecho** y la posición competitiva como **retador**; la evidencia disponible no permite cuantificar su duración o fortaleza frente a competidores. [AOIF, 2026-12-02]
+
+AMD compite en un sector con ciclos tecnológicos rápidos y fuerte rivalidad. Para aceleradores de IA, la adopción rentable depende conjuntamente de rendimiento, software, disponibilidad del producto y aceptación de los clientes. Las fuentes proporcionadas no verifican cuota de mercado, utilización de productos ni compromisos actuales de clientes. [DDD, 2026-12-02]
+
+Las dinámicas de diseño, fabricación y capacidad de producción son relevantes también para compañías como [[ARM]], [[AVGO]], [[ASML]] y [[AMAT]], aunque la información disponible no contiene comparaciones cuantitativas directas entre ellas y AMD.
 
 ## 3. Perfil Financiero
 
-Las métricas recibidas difieren entre DDD y AOIF. No se proporcionan definiciones detalladas, fechas de corte precisas para todas las métricas ni estados financieros de respaldo.
+Las métricas siguientes proceden de AOIF y DDD. No se especifica el período de referencia de todas las métricas de AOIF; por tanto, no deben interpretarse como una serie temporal ni compararse automáticamente con cifras de otros períodos.
 
-| Métrica | DDD | AOIF | Observación |
-|---|---:|---:|---|
-| Crecimiento de ingresos | 39,5% TTM | 41,87% | Diferencia no reconciliada; ambos outputs indican crecimiento elevado. |
-| Margen operativo | 15,8% | 17,82% | Diferencia no reconciliada; no se especifica si usan el mismo periodo o metodología. |
-| Flujo de caja libre | 8.400 M USD TTM | No informado | DDD lo describe como robusto; no se incluye fuente primaria. |
-| Conversión de FCF | No informada | 0,45 | AOIF no define la fórmula usada. |
-| ROIC | No informado | 12,82% | Cifra reportada por AOIF, sin metodología ni serie histórica. |
-| Deuda neta y apalancamiento | No disponible | No disponible | Pregunta abierta en DDD; no es posible evaluar la estructura de capital. |
-| PER | No informado | 114,91 | AOIF; fecha de referencia y base de beneficios no especificadas. |
-| EV/EBITDA | No informado | 78,15 | AOIF; fecha de referencia y metodología no especificadas. |
-| FCF yield | No informado | 0% | AOIF; definición y periodo no especificados. |
+| Métrica | Valor comunicado | Contexto y limitaciones |
+|---|---:|---|
+| Crecimiento de ingresos | 41,87% | Período y base de comparación no especificados en el material suministrado. |
+| Margen operativo | 17,82% | Período no especificado. |
+| ROIC | 12,93% | Período y método de cálculo no especificados. |
+| PER | 100,51 | Fecha y precio de referencia no verificables en AOIF. |
+| EV/EBITDA | 68,34 | Fecha y componentes del cálculo no especificados. |
+| Rentabilidad de FCF | 0% | Reportada por AOIF; no se aportan elementos para reconciliarla con la cifra de FCF indicada por DDD. |
+| FCF TTM | USD 7.060 millones | DDD atribuye esta observación a stockanalysis.com para el período terminado en 2026; no se incluye un enlace ni una conciliación con otras métricas. |
 
-DDD califica la salud financiera como fuerte, apoyándose en el FCF TTM y el margen operativo reportados. Sin información sobre deuda, vencimientos, efectivo y definiciones contables, esa evaluación no permite concluir cuál es el nivel de apalancamiento ni la flexibilidad financiera neta.
+**Tendencia:** AOIF califica la tendencia financiera como **mejorando**. Sin embargo, no proporciona una serie temporal para verificar esa dirección ni datos suficientes para calcular la conversión de beneficios en flujo de caja libre. [AOIF, 2026-12-02]
+
+**Estructura de capital:** No se aportan datos sobre deuda, efectivo, vencimientos, dilución o estructura de capital. La valoración intrínseca se considera no determinable con la información disponible. [AOIF, 2026-12-02]
 
 ## 4. Management y Gobierno Corporativo
 
-Los análisis identifican a Lisa Su como líder del equipo directivo. DDD atribuye al management asignación disciplinada de capital e inversión en I+D; AOIF califica la asignación de capital como creadora de valor y el alineamiento de insiders como fuerte. Estas son evaluaciones de los outputs de investigación y no están acompañadas por datos de compensación, compras o ventas de insiders, ni resultados de votaciones o desempeño frente a objetivos.
+AOIF califica la calidad de management como **buena**, la asignación de capital como **creadora de valor** y el alineamiento de insiders como **moderado**. Estas evaluaciones no están acompañadas de métricas, transacciones, historial detallado de decisiones de capital ni análisis de remuneración. [AOIF, 2026-12-02]
 
-No se proporcionó información sobre:
-
-- Composición, independencia, experiencia o comités del consejo de administración.
-- Participación accionaria de insiders y evolución de sus tenencias.
-- Estructura de incentivos y métricas de remuneración ejecutiva.
-- Datos que permitan evaluar de forma independiente las afirmaciones sobre la calidad del management.
-
-Por ello, las valoraciones de calidad del liderazgo deben considerarse **inferencias de los análisis**, no hechos confirmados por la evidencia disponible.
+No se proporcionan datos sobre composición del consejo, independencia de sus miembros, estructura de comités, propiedad accionaria de insiders ni objetivos de compensación. Por ello, no es posible evaluar esos aspectos de forma independiente a partir de este material.
 
 ## 5. Tesis de Inversión
 
-**Tesis:** AMD podría beneficiarse del crecimiento de la demanda de computación de alto rendimiento y aceleradores de IA, apoyándose en su portafolio de CPU y GPU, su presencia en centros de datos y su generación de caja reportada.
+### Caso alcista
 
-Elementos que respaldan la tesis según los inputs:
+- **Exposición a varios mercados:** la cartera abarca CPU, GPU, aceleradores de IA y productos integrados. La diversificación puede dar a AMD distintas fuentes de crecimiento, aunque no elimina la ciclicidad. [DDD, 2026-12-02; AOIF, 2026-12-02]
+- **Oportunidad en centros de datos:** el crecimiento de EPYC y la expansión de ventas a centros de datos son catalizadores potenciales identificados por la investigación. La probabilidad asignada a este catalizador es del 40%, con confianza baja. [DDD, 2026-12-02]
+- **Potencial de aceleradores:** una adopción rentable y sostenida de aceleradores AMD en centros de datos podría reforzar el crecimiento y la posición competitiva. La investigación asigna a este catalizador una probabilidad del 35%, con confianza baja; no confirma todavía ingresos, pedidos o rentabilidad específicos. [DDD, 2026-12-02]
+- **Crecimiento financiero reportado:** AOIF informa un crecimiento de ingresos del 41,87%, pero al no especificar período ni base de comparación, el dato requiere verificación antes de utilizarse como evidencia de una tendencia persistente. [AOIF, 2026-12-02]
 
-1. **Crecimiento elevado:** los outputs reportan crecimiento de ingresos TTM de 39,5% (DDD) y 41,87% (AOIF). Las diferencias de periodo o metodología no están aclaradas.
-2. **Generación de caja y rentabilidad:** DDD informa FCF TTM de 8.400 M USD y margen operativo de 15,8%; AOIF reporta un margen de 17,82%. Ambas evaluaciones describen la generación financiera como sólida, aunque las cifras no están reconciliadas.
-3. **Exposición a centros de datos e IA:** DDD y AOIF destacan la oportunidad de vender aceleradores y soluciones de procesamiento a proveedores de nube y otros clientes de centros de datos.
-4. **Amplitud de productos:** las familias EPYC, Ryzen, Radeon e Instinct permiten competir en varios mercados de procesamiento. AOIF señala además el ecosistema de software ROCm como parte de la propuesta competitiva.
-5. **Escenarios de valoración:** AOIF reporta un valor intrínseco estimado de 750 USD. DDD expresa una opinión de infravaloración y recoge un precio objetivo medio de analistas de 658 USD, con rango de 525–1.250 USD. No se proporcionan fecha de consulta, muestra de analistas, modelo de valoración ni fuentes para estas cifras; deben tratarse como estimaciones reportadas, no como referencias verificadas.
-
-Las hipótesis de liderazgo competitivo, amplitud del moat y calidad excepcional del management son **inferencias de DDD/AOIF**. No se aportan datos de cuota de mercado, comparaciones de producto ni fuentes primarias para confirmarlas.
+La tesis favorable es que AMD combine el crecimiento en centros de datos y aceleradores con posiciones en CPU y otros mercados. Esta tesis depende de que la adopción comercial se traduzca en ingresos y rentabilidad verificables, no solo en disponibilidad o rendimiento técnico. [DDD, 2026-12-02]
 
 ## 6. Riesgos y Contra-Tesis
 
-### Caso bajista
+### Riesgos principales
 
-La tesis puede fallar si AMD no convierte el crecimiento de la demanda de IA en pedidos y ventas sostenibles, o si la competencia, los costos de fabricación y la ejecución de producto reducen los márgenes. En particular, la valoración reportada por AOIF —PER de 114,91 y EV/EBITDA de 78,15— supone una sensibilidad elevada a las expectativas de crecimiento; si estas no se materializan, existe riesgo de contracción de múltiplos.
-
-### Riesgos identificados
-
-| Riesgo | Evaluación en los inputs | Posible efecto |
+| Riesgo | Evaluación comunicada | Implicación |
 |---|---|---|
-| Competencia de [[NVDA]] en aceleradores de IA y centros de datos | DDD: impacto alto, probabilidad alta. AOIF: impacto alto, probabilidad media para pérdida de cuota frente a Nvidia. | Menor cuota, pedidos o rentabilidad de los aceleradores de AMD. |
-| Competencia de [[INTC]] en CPU y centros de datos | Descrita como parte de la rivalidad del sector; no se cuantifica. | Presión sobre precios, cuota y márgenes. |
-| Dependencia de capacidad de fabricación externa, principalmente TSMC | DDD: impacto alto y probabilidad media de escasez de capacidad. AOIF también la señala como riesgo. | Restricciones de oferta, aumento de costos y retrasos. |
-| Desaceleración de inversión en infraestructura de IA | Hipótesis contraria incluida en DDD. | Menor demanda de aceleradores y de productos para centros de datos. |
-| Riesgos de cadena de suministro y consumo energético | DDD señala riesgos típicos del sector, sin datos específicos de AMD. | Interrupciones operativas, costos o exposición ESG no cuantificada. |
-| Deuda y apalancamiento no conocidos | DDD identifica la falta de datos como pregunta abierta. | Impide evaluar adecuadamente la resiliencia financiera y el riesgo de balance. |
+| Adopción de aceleradores por debajo de las expectativas o sin rentabilidad suficiente | Alto impacto; probabilidad media en DDD y alta en AOIF para la categoría de competencia en aceleradores | El crecimiento de demanda podría no traducirse en márgenes o retornos adecuados. |
+| Dependencia de fabricantes externos y de capacidad de fabricación y empaquetado avanzado | Alto impacto; probabilidad media | Restricciones o interrupciones podrían limitar disponibilidad y entregas. |
+| Competencia tecnológica intensa | Alto impacto; probabilidad alta según AOIF | Puede presionar cuota, precios, márgenes y ritmo de innovación. |
+| Ciclicidad y concentración de demanda en mercados de semiconductores | Riesgo estructural descrito en la investigación | Una desaceleración de clientes o mercados finales puede afectar el crecimiento. |
 
-### Falsación y señales de deterioro
+[DDD, 2026-12-02; AOIF, 2026-12-02]
 
-El escenario bajista AOIF/DD D describe como supuestos un crecimiento inferior al 20% interanual y un margen operativo por debajo del 12%. El escenario alcista señala como condiciones un crecimiento superior al 45% y un margen operativo por encima del 18%. DDD incluye también estos criterios de falsación para el escenario alcista: ingresos TTM superiores al 30% y margen operativo mantenido por encima del 14%; la relación entre estos criterios y los supuestos de escenarios no está explicada. Deben usarse como umbrales de seguimiento reportados, no como reglas verificadas.
+### Contra-tesis
 
-La hipótesis contraria central de DDD es que el consenso podría sobrestimar la capacidad de AMD para ganar cuota frente a [[NVDA]] y subestimar el efecto de una desaceleración macroeconómica sobre la inversión en infraestructura.
+El mercado podría estar anticipando una expansión que no se materialice: la adopción de aceleradores puede ser más lenta, los costes de desarrollo y suministro pueden limitar la rentabilidad, o AMD podría no convertir su cartera de productos en una posición competitiva sostenida. La investigación no confirma pedidos recientes de AWS, Azure o Google ni adopción masiva de MI300X. [DDD, 2026-12-02]
+
+### Triggers de falsación
+
+La tesis alcista perdería respaldo si divulgaciones corporativas y resultados muestran, de forma sostenida:
+
+- ausencia de crecimiento rentable en aceleradores de IA;
+- deterioro de ingresos o márgenes en centros de datos y EPYC;
+- problemas persistentes de disponibilidad o capacidad de fabricación y empaquetado;
+- incapacidad para convertir el crecimiento operativo en flujo de caja libre.
+
+Estos son criterios de seguimiento, no hechos confirmados de deterioro.
 
 ## 7. Catalizadores y Timeline
 
-Las fechas indicadas son horizontes relativos del análisis, no fechas de calendario confirmadas. No se proporcionó un calendario corporativo ni una fecha prevista de lanzamientos o pedidos.
-
-| Catalizador | Horizonte indicado | Impacto potencial | Confianza/probabilidad reportada |
+| Catalizador | Horizonte | Probabilidad / impacto | Estado y evidencia disponible |
 |---|---|---|---|
-| Adopción de aceleradores de IA de AMD, con MI300X citado como ejemplo | Medio plazo | Alto | DDD: confianza media, probabilidad 30%. |
-| Aumento de pedidos de centros de datos por proveedores de nube, incluidos AWS, Azure y Google | Corto plazo | Alto | DDD: confianza media, probabilidad 25%. |
-| Evolución de la línea de aceleradores de IA y de productos de centros de datos | Sin fecha concreta | Potencialmente relevante para crecimiento y cuota | DDD/AOIF lo plantean como oportunidad; no se ofrece una estimación verificable. |
+| Adopción rentable y sostenida de aceleradores AMD en centros de datos | Medio plazo | 35%; impacto alto; confianza baja | Vigente. No se aportan datos primarios recientes sobre ingresos, márgenes, pedidos o despliegues que confirmen su materialización. |
+| Crecimiento de EPYC y expansión de ventas de centros de datos | Corto plazo | 40%; impacto alto; confianza baja | Catalizador identificado, pero falta evidencia primaria reciente para comprobar su evolución. |
+| Aumento de pedidos de proveedores cloud, incluidos AWS, Azure y Google | Sin fecha especificada | 25% en la evaluación comparativa de DDD | Vigente; no se aportan divulgaciones que confirmen pedidos actuales o un cambio frente a una referencia anterior. |
+| Adopción de MI300X | Sin fecha especificada | 15% en la evaluación comparativa de DDD | Vigente; la probabilidad se revisó a la baja en 15 puntos frente a la evaluación anterior. No hay evidencia suministrada de adopción masiva. |
 
-DDD utiliza MI300X tanto como ejemplo de acelerador como catalizador de adopción. Los materiales no confirman fechas de lanzamiento, volúmenes de pedidos, compromisos de clientes ni ingresos asociados. La mención de “próxima generación” no permite inferir una hoja de ruta concreta.
+[DDD, 2026-12-02]
 
-El análisis de escenarios tiene fecha de referencia **19 de noviembre de 2026** y horizonte al **19 de noviembre de 2028**. No se proporcionan fechas esperadas para los catalizadores individuales dentro de ese periodo.
+La investigación no proporciona fechas concretas de lanzamientos, resultados o anuncios futuros; el horizonte indicado es temporal y no una fecha de evento.
 
 ## 8. Marco de Valoración
 
-### Enfoque
+La valoración requiere conciliar datos con períodos y referencias verificables antes de construir una estimación propia. AOIF considera el margen de seguridad **insuficiente** y señala que el valor intrínseco no es determinable con la información disponible. [AOIF, 2026-12-02]
 
-Para una empresa de semiconductores en crecimiento, el análisis debería combinar:
+### Referencias comunicadas, no estimaciones independientes
 
-- Valoración por escenarios de crecimiento, márgenes y generación de FCF.
-- Comparación de múltiplos con empresas del sector, distinguiendo diferencias en crecimiento, rentabilidad y exposición a IA.
-- Evaluación de la sensibilidad a cuota de mercado, demanda de centros de datos, costos de fabricación y conversión de ingresos en caja.
+- Precio suministrado: **USD 463,70 al 2026-12-01**.
+- Consenso de objetivos informado: **USD 646,82 al 2026-12-02**.
+- Escenarios DDD a horizonte **2027-12-02**: **Bear USD 500** y **Bull USD 1.250**. DDD describe estos valores como límites observados de objetivos de analistas y no como valoración propia.
 
-Los datos disponibles no permiten reconstruir un modelo de FCF, calcular un valor por acción verificable ni medir adecuadamente el apalancamiento: faltan deuda neta, número de acciones, supuestos de dilución, flujo de caja proyectado y metodología del valor intrínseco.
+Estas referencias no constituyen una valoración independiente y no se acompañan de los supuestos, dispersión de estimaciones o metodología necesarios para validarlas. [DDD, 2026-12-02]
 
-### Cifras de valoración recibidas
+### Metodología apropiada y datos necesarios
 
-| Elemento | Cifra reportada | Limitación |
-|---|---:|---|
-| Valor intrínseco estimado por AOIF | 750 USD | No se aporta metodología ni supuestos. |
-| Precio objetivo medio de analistas citado por DDD | 658 USD | No se identifica fecha de consulta ni fuentes. |
-| Rango de objetivos citado por DDD | 525–1.250 USD | No se detalla muestra ni dispersión. |
-| Escenario bajista al 19-11-2028 | 450 USD | Supuestos resumidos en el análisis; no hay modelo ni fuente vinculada. |
-| Escenario alcista al 19-11-2028 | 800 USD | Supuestos resumidos en el análisis; no hay modelo ni fuente vinculada. |
-| PER / EV/EBITDA / FCF yield de AOIF | 114,91 / 78,15 / 0% | No se especifican fecha, base de cálculo ni método para FCF yield. |
+Una valoración por escenarios podría combinar crecimiento por línea de negocio, márgenes, flujo de caja libre, inversión necesaria y riesgo de ejecución. Para completar ese análisis se requieren, como mínimo:
 
-DDD califica AMD como infravalorada, basándose en que el precio actual estaría por debajo del límite inferior del consenso citado. Sin embargo, el precio actual no aparece en los inputs y no es posible comprobar esa comparación. AOIF, por su parte, califica el margen de seguridad como insuficiente. **Estas conclusiones son divergentes:** la etiqueta de “infravalorada” no queda sustentada de forma verificable con los datos disponibles, mientras que los múltiplos reportados apuntan a expectativas exigentes. No se dispone de información suficiente para resolver la discrepancia.
+- ingresos, márgenes y pedidos específicos de aceleradores de IA;
+- evolución de EPYC y ventas de centros de datos;
+- una serie temporal de ingresos, márgenes y flujo de caja libre;
+- datos de deuda, efectivo, dilución y acciones en circulación;
+- supuestos explícitos de crecimiento, márgenes y tasa de descuento.
 
-### Sensibilidad principal
-
-La valoración sería especialmente sensible a:
-
-- Crecimiento de ingresos y ritmo de adopción de aceleradores.
-- Evolución del margen operativo y conversión de beneficios en FCF.
-- Cuota ganada o perdida frente a [[NVDA]] y otros competidores.
-- Disponibilidad y costo de capacidad de fabricación.
-- Múltiplo aplicado a beneficios o flujo de caja futuros.
+La sensibilidad debería centrarse en la adopción de aceleradores, la rentabilidad de centros de datos y las restricciones de suministro. Sin esos datos, las métricas de valoración comunicadas —PER de 100,51 y EV/EBITDA de 68,34— no bastan para estimar valor intrínseco ni margen de seguridad. [AOIF, 2026-12-02]
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cuál es la deuda neta, el efectivo disponible, el calendario de vencimientos y los ratios de apalancamiento de AMD?
-2. ¿Qué periodos y metodologías explican las diferencias entre las cifras de crecimiento de ingresos y margen operativo de DDD y AOIF?
-3. ¿Cuál es el desglose actual de ingresos, márgenes y crecimiento de Data Center, Client and Gaming y Embedded?
-4. ¿Qué participación de mercado tiene AMD en aceleradores de IA y cómo cambia frente a [[NVDA]]?
-5. ¿Qué datos verificables existen sobre pedidos, despliegues y recurrencia de compras de hyperscalers?
-6. ¿Cuál es la hoja de ruta de productos de IA para 2027–2028, qué hitos están confirmados y qué volúmenes o clientes se han anunciado?
-7. ¿Qué capacidad de fabricación tiene asegurada AMD con TSMC y cuáles son los riesgos de costo, disponibilidad y concentración?
-8. ¿Qué parte de la ventaja competitiva atribuida a ROCm se refleja en adopción de clientes y disponibilidad de software?
-9. ¿Cuáles son los supuestos y el modelo que sustentan los valores de 750 USD, 450 USD y 800 USD?
-10. ¿Qué precio de mercado y fecha respaldan la afirmación de DDD de que AMD cotiza por debajo del límite inferior del consenso?
-11. ¿Qué datos sobre propiedad accionaria de insiders, remuneración ejecutiva y composición del consejo sustentan las evaluaciones de management de DDD/AOIF?
-12. ¿Qué métricas ESG y de cadena de suministro específicas de AMD permiten evaluar consumo energético, emisiones y dependencia de proveedores?
+1. ¿Qué ingresos, márgenes y pedidos recientes corresponden específicamente a aceleradores de IA, y qué clientes o despliegues los respaldan?
+2. ¿Qué muestran las fuentes corporativas primarias sobre cuota, utilización, disponibilidad de producto y compromisos de clientes?
+3. ¿Se han confirmado pedidos actuales de AWS, Azure o Google? ¿Cómo se comparan con períodos anteriores?
+4. ¿Cuál es la evolución por período de ingresos, márgenes y flujo de caja libre, y cómo se reconcilia el FCF TTM de USD 7.060 millones con la rentabilidad de FCF de 0% reportada por AOIF?
+5. ¿Qué capacidad y disponibilidad tiene AMD para fabricación y empaquetado avanzado, y qué riesgos de suministro están vigentes?
+6. ¿Cuál es la deuda neta, la liquidez, la dilución y el calendario de vencimientos?
+7. ¿Qué evidencias sustentan la evaluación de asignación de capital, el alineamiento de insiders y la calidad del management?
+8. ¿Cuáles son la fecha, el período y la metodología de las métricas de crecimiento, margen operativo, ROIC, PER y EV/EBITDA informadas por AOIF?
+9. ¿Qué fuentes primarias respaldan los objetivos de analistas y los escenarios Bear/Bull comunicados por DDD?
 
-**Estado de la tesis:** activa en DDD; la recomendación de inversión de AOIF figura como pendiente de decisión del board. Las calificaciones de moat, management y valoración son evaluaciones de los análisis recibidos y requieren validación con fuentes primarias.
+**Base documental:** los análisis DDD y AOIF están fechados el 2026-12-02. DDD atribuye la cifra de FCF TTM a stockanalysis.com, pero el material suministrado no incluye enlace ni otros detalles de la fuente. Las conclusiones dependientes de datos no detallados se mantienen como hipótesis o preguntas abiertas, no como hechos verificados.
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[AAPL|Apple Inc.]], [[ACN|Accenture plc]], [[ADBE|Adobe Inc.]], [[ADI|Analog Devices, Inc.]], [[ADP|Automatic Data Processing, Inc.]], [[ALAB|Astera Labs, Inc.]], [[AMAT|Applied Materials, Inc.]], [[ASML|ASML Holding N.V.]], [[NVDA|NVIDIA Corporation]]
-- **Same Industry**: [[ADI|Analog Devices, Inc.]], [[ALAB|Astera Labs, Inc.]], [[NVDA|NVIDIA Corporation]]
+- **Same Sector**: [[AAPL|Apple Inc.]], [[ACN|Accenture plc]], [[ADBE|Adobe Inc.]], [[ADI|Analog Devices, Inc.]], [[ADP|Automatic Data Processing, Inc.]], [[ALAB|Astera Labs, Inc.]], [[AMAT|Applied Materials, Inc.]], [[ARM|Arm Holdings plc]], [[ASML|ASML Holding N.V.]], [[AVGO|Broadcom Inc.]], [[BB|BlackBerry Limited]], [[CLS|Celestica Inc.]], [[CRM|Salesforce, Inc.]], [[CRWD|CrowdStrike Holdings, Inc.]], [[CSCO|Cisco Systems, Inc.]], [[DOCU|DocuSign, Inc.]], [[GRMN|Garmin Ltd.]], [[HPQ|HP Inc.]], [[MSFT|Microsoft Corporation]], [[MSI|Motorola Solutions, Inc.]], [[NVDA|NVIDIA Corporation]], [[PANW|Palo Alto Networks, Inc.]], [[SNOW|Snowflake Inc.]], [[SONY|Sony Group Corporation]], [[SWKS|Skyworks Solutions, Inc.]], [[TSM|Taiwan Semiconductor Manufacturing Company Limited]], [[TWLO|Twilio Inc.]], [[TXN|Texas Instruments Incorporated]], [[VRSN|VeriSign, Inc.]], [[XYZ|Block, Inc.]]
+- **Same Industry**: [[ADI|Analog Devices, Inc.]], [[ALAB|Astera Labs, Inc.]], [[ARM|Arm Holdings plc]], [[AVGO|Broadcom Inc.]], [[NVDA|NVIDIA Corporation]], [[SWKS|Skyworks Solutions, Inc.]], [[TSM|Taiwan Semiconductor Manufacturing Company Limited]], [[TXN|Texas Instruments Incorporated]]

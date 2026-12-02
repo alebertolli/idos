@@ -420,3 +420,83 @@ events:
   event_type: research:force_reprocess
   source: research_worker
   timestamp: '2026-12-02T06:16:17.651071'
+- data:
+    metrics:
+    - net_debt_ebitda
+    opp_id: OPP-MB-AIG
+    ticker: AIG
+  event_type: research:ratio_calculation_discarded
+  source: research_worker
+  timestamp: '2026-12-02T06:23:30.289118'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MB-AIG
+    ticker: AIG
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2026-12-02T06:23:30.311323'
+- data:
+    classification: neutral
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 4
+    input_snapshot_sha256: 7caef072835ac81640f153281acfd33002f91cad4223973fdbaf955cd1070c6e
+    opp_id: OPP-MB-AIG
+    original_status: UNDER_RESEARCH
+    score: 73
+    strategy_version: '1.5'
+    ticker: AIG
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-02T06:24:42.654997'
+- data:
+    classification: compounder
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 4
+    input_snapshot_sha256: 79b2b3782a32f7ca4c4f82af31d534089b776c54e66d2890f03544019654fa71
+    opp_id: OPP-20261023-011
+    original_status: UNDER_RESEARCH
+    score: 58
+    strategy_version: positive_fundamentals_v1
+    ticker: ALAB
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-02T06:26:39.704785'
+- data:
+    classification: ciclica
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 4
+    input_snapshot_sha256: 5d3e680374f00984f1aa938984892ef907f46771a8532e80fc168132d65bb916
+    opp_id: OPP-20261023-010
+    original_status: UNDER_RESEARCH
+    score: 62
+    strategy_version: positive_fundamentals_v1
+    ticker: AMAT
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-02T06:28:33.726059'
+- data:
+    classification: compounder
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 4
+    input_snapshot_sha256: 65d2b44cb7048e8e76091b930896288ec1fbb147a2474b4b242112d36dc106e6
+    opp_id: OPP-20261023-012
+    original_status: UNDER_RESEARCH
+    score: 62
+    strategy_version: positive_fundamentals_v1
+    ticker: AMD
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-02T06:30:22.121349'

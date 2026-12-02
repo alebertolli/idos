@@ -1,212 +1,192 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Los ingresos crecen menos de un 20% interanual en al menos dos de esos
-      cuatro trimestres.
+  - condition: Los ingresos TTM terminados el 2027-09-30 crecen menos de un 15% respecto
+      de la base definida.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La empresa atribuye una desaceleración material a retrasos o cancelaciones
-      de despliegues de clientes de IA.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La empresa reduce su previsión de crecimiento por menor demanda de
-      conectividad para infraestructura de IA.
+  - condition: Los ingresos TTM terminados el 2027-09-30 son inferiores a la base
+      definida.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Los ingresos crecen menos de un 20% interanual en al menos dos de esos cuatro
-    trimestres.
-  - La empresa atribuye una desaceleración material a retrasos o cancelaciones de
-    despliegues de clientes de IA.
-  - La empresa reduce su previsión de crecimiento por menor demanda de conectividad
-    para infraestructura de IA.
+  - Los ingresos TTM terminados el 2027-09-30 crecen menos de un 15% respecto de la
+    base definida.
+  - Los ingresos TTM terminados el 2027-09-30 son inferiores a la base definida.
   horizon: medio
   id: H1-OPP-20261023-011
   opportunity_id: OPP-20261023-011
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-19'
-    expected: 20.0
+    deadline: '2027-12-02'
+    expected: 15.0
     met: null
-    metric: Crecimiento interanual de ingresos trimestrales
-    prediction: En al menos tres de los cuatro próximos trimestres con resultados
-      publicados hasta 2027-11-19, los ingresos trimestrales de Astera Labs crecerán
-      al menos un 20% interanual.
-    unit: porcentaje mínimo en al menos 3 de 4 trimestres
-  priority: critical
+    metric: Crecimiento de ingresos TTM frente al último TTM comparable publicado
+      antes del 2026-12-02
+    prediction: Los ingresos de los doce meses terminados el 2027-09-30 serán al menos
+      un 15% superiores a los ingresos TTM del último periodo comparable publicado
+      antes del 2026-12-02.
+    unit: porcentaje mínimo
+  priority: important
   probability: 0.5
-  rationale: Si aumentan el tamaño y la complejidad de los clústeres de IA, los clientes
-    necesitarán más conectividad especializada. La tesis disponible apunta a esta
-    posible relación, pero no demuestra que la demanda sea persistente ni que Astera
-    capture una cuota creciente.
-  review_trigger: Dejar de creerla si, antes del 2027-11-19, dos trimestres consecutivos
-    registran crecimiento interanual de ingresos inferior al 20% y la dirección no
-    identifica una causa temporal verificable.
+  rationale: La compañía participa en infraestructura vinculada a centros de datos
+    y cargas de trabajo de IA, categorías con potencial de demanda estructural. Sin
+    embargo, la información disponible no permite verificar la durabilidad del crecimiento
+    ni descartar retrasos o cancelaciones de programas de clientes.
+  review_trigger: Dejar de creerla si, al publicarse los resultados correspondientes
+    al tercer trimestre de 2027, el crecimiento de ingresos TTM frente a la base es
+    inferior al 15%.
   secondary_hypotheses: []
-  statement: La creciente demanda de interconexión en clústeres de IA permitirá a
-    Astera Labs sostener un crecimiento elevado de ingresos durante el próximo año.
+  statement: La demanda de productos de conectividad de Astera Labs se traducirá en
+    crecimiento de ingresos durante los próximos doce meses, aunque la concentración
+    de clientes y los ciclos de inversión pueden generar volatilidad trimestral.
   status: ACTIVE
   ticker: ALAB
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El FCF acumulado de los doce meses terminados el 2027-09-30 es negativo.
+  - condition: La compañía divulga, antes o en la fecha objetivo, ingresos recurrentes
+      atribuibles a COSMOS iguales o superiores al 5% de los ingresos de los doce
+      meses anteriores.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El margen de FCF de ese periodo es inferior al 10%.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El FCF positivo se explica principalmente por una reducción no recurrente
-      del capital circulante, mientras el flujo operativo subyacente se deteriora.
+  - condition: La compañía identifica explícitamente COSMOS como una fuente recurrente
+      de ingresos y cuantifica una contribución igual o superior al umbral establecido.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El FCF acumulado de los doce meses terminados el 2027-09-30 es negativo.
-  - El margen de FCF de ese periodo es inferior al 10%.
-  - El FCF positivo se explica principalmente por una reducción no recurrente del
-    capital circulante, mientras el flujo operativo subyacente se deteriora.
+  - La compañía divulga, antes o en la fecha objetivo, ingresos recurrentes atribuibles
+    a COSMOS iguales o superiores al 5% de los ingresos de los doce meses anteriores.
+  - La compañía identifica explícitamente COSMOS como una fuente recurrente de ingresos
+    y cuantifica una contribución igual o superior al umbral establecido.
   horizon: medio
   id: H2-OPP-20261023-011
   opportunity_id: OPP-20261023-011
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-19'
-    expected: 10.0
+    deadline: '2027-12-02'
+    expected: 5.0
     met: null
-    metric: Margen de FCF sobre ingresos en los doce meses terminados el 2027-09-30
-    prediction: En el periodo de doce meses terminado el 2027-09-30, Astera Labs registrará
-      flujo de caja libre positivo y un margen de FCF de al menos el 10% de los ingresos.
-    unit: porcentaje mínimo, con FCF positivo
-  priority: critical
+    metric: Ingresos recurrentes atribuibles a COSMOS como porcentaje de los ingresos
+      de los doce meses anteriores
+    prediction: A más tardar el 2027-12-02, Astera Labs no habrá divulgado que los
+      ingresos recurrentes atribuibles a COSMOS representan al menos el 5% de sus
+      ingresos de los doce meses anteriores.
+    unit: 'porcentaje: permanecer por debajo del umbral'
+  priority: important
   probability: 0.5
-  rationale: La información disponible es compatible con FCF positivo, pero no prueba
-    que este sea recurrente ni que sus márgenes sean sostenibles. La conversión de
-    crecimiento en caja dependerá de márgenes, gastos operativos y capital circulante.
-  review_trigger: Dejar de creerla si dos informes trimestrales consecutivos muestran
-    FCF negativo y la empresa no presenta una explicación temporal respaldada por
-    datos.
+  rationale: La información disponible no demuestra que COSMOS tenga ingresos recurrentes
+    materiales ni que exista un mecanismo de monetización validado. La adopción de
+    una plataforma puede no convertirse en ventas, o su contribución puede permanecer
+    pequeña frente al negocio principal.
+  review_trigger: Dejar de creerla si Astera Labs divulga ingresos recurrentes de
+    COSMOS iguales o superiores al 5% de los ingresos de los doce meses anteriores
+    antes del 2027-12-02.
   secondary_hypotheses:
   - H1-OPP-20261023-011
-  statement: El crecimiento de Astera Labs se traducirá en generación de caja operativa
-    sostenible, y no dependerá únicamente de expansión de ingresos o partidas no monetarias.
+  statement: COSMOS no alcanzará una monetización recurrente material antes de que
+    termine 2027.
   status: ACTIVE
   ticker: ALAB
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: No se divulgan dos adopciones que cumplan los criterios dentro del
-      plazo.
+  - condition: El FCF TTM terminado el 2027-09-30 es igual o inferior a cero.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Las divulgaciones se limitan a muestras, pruebas, anuncios de producto
-      o colaboraciones sin confirmación de uso comercial.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La empresa comunica pérdida de diseños, sustitución por soluciones
-      internas de clientes o presión competitiva que afecte materialmente la oferta
-      integrada.
+  - condition: El margen de FCF TTM terminado el 2027-09-30 es igual o superior al
+      15%.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - No se divulgan dos adopciones que cumplan los criterios dentro del plazo.
-  - Las divulgaciones se limitan a muestras, pruebas, anuncios de producto o colaboraciones
-    sin confirmación de uso comercial.
-  - La empresa comunica pérdida de diseños, sustitución por soluciones internas de
-    clientes o presión competitiva que afecte materialmente la oferta integrada.
+  - El FCF TTM terminado el 2027-09-30 es igual o inferior a cero.
+  - El margen de FCF TTM terminado el 2027-09-30 es igual o superior al 15%.
   horizon: medio
   id: H3-OPP-20261023-011
   opportunity_id: OPP-20261023-011
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-19'
-    expected: 2.0
+    deadline: '2027-12-02'
+    expected: 7.5
     met: null
-    metric: Nuevas adopciones comerciales verificadas de soluciones integradas
-    prediction: Antes del 2027-11-19, Astera Labs divulgará al menos dos nuevas adopciones
-      comerciales de soluciones integradas de hardware y software por clientes o socios
-      distintos, con uso en producción o despliegue comercial explícitamente confirmado.
-    unit: adopciones de clientes o socios distintos
-  priority: important
+    metric: Margen de FCF TTM
+    prediction: El margen de FCF de los doce meses terminados el 2027-09-30 será positivo
+      y menor al 15%, calculado como FCF dividido por ingresos del mismo periodo.
+    unit: porcentaje; positivo y menor al 15%
+  priority: critical
   probability: 0.5
-  rationale: Una oferta integrada podría reducir la complejidad de diseño y gestión
-    para los clientes, pero la tesis disponible no acredita la adopción del software
-    ni la existencia de costes de cambio. La hipótesis requiere señales públicas de
-    despliegue comercial, no solo anuncios de producto.
-  review_trigger: Dejar de creerla el 2027-11-19 si no existen dos adopciones comerciales
-    verificables, o antes si Astera Labs confirma una pérdida material de diseños
-    atribuida a sustitución o falta de diferenciación.
+  rationale: La evidencia de partida indica FCF TTM positivo, lo que respalda la posibilidad
+    de mantener generación de caja. No obstante, el crecimiento, la inversión necesaria
+    para nuevos programas y el capital de trabajo pueden limitar el margen de FCF;
+    no se dispone de datos suficientes para asumir una mejora estructural.
+  review_trigger: Dejar de creerla cuando se publiquen los resultados del tercer trimestre
+    de 2027 si el margen de FCF TTM es igual o inferior a cero, o si alcanza o supera
+    el 15%.
   secondary_hypotheses:
   - H1-OPP-20261023-011
-  statement: La combinación de hardware y software de Astera Labs aportará diferenciación
-    comercial observable y limitará la sustitución de sus soluciones por alternativas
-    internas o de competidores.
+  statement: Astera Labs mantendrá flujo de caja libre positivo, pero no necesariamente
+    ampliará de forma significativa su conversión de ingresos en caja.
   status: ACTIVE
   ticker: ALAB
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de ALAB no supera la del SOX por al menos 10
-      puntos porcentuales en la fecha objetivo.
+  - condition: El rendimiento total de ALAB supera al del índice SOX en 10 puntos
+      porcentuales o más durante el periodo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La acción queda rezagada frente al SOX mientras los resultados publicados
-      no alcanzan las predicciones de crecimiento o FCF.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La rentabilidad relativa positiva, si la hubiera, coincide con deterioro
-      de ingresos o caja y no con una mejora verificable de resultados.
+  - condition: La diferencia entre el rendimiento total de ALAB y el del índice SOX
+      es superior a -10 puntos porcentuales.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de ALAB no supera la del SOX por al menos 10 puntos porcentuales
-    en la fecha objetivo.
-  - La acción queda rezagada frente al SOX mientras los resultados publicados no alcanzan
-    las predicciones de crecimiento o FCF.
-  - La rentabilidad relativa positiva, si la hubiera, coincide con deterioro de ingresos
-    o caja y no con una mejora verificable de resultados.
+  - El rendimiento total de ALAB supera al del índice SOX en 10 puntos porcentuales
+    o más durante el periodo.
+  - La diferencia entre el rendimiento total de ALAB y el del índice SOX es superior
+    a -10 puntos porcentuales.
   horizon: medio
   id: H4-OPP-20261023-011
   opportunity_id: OPP-20261023-011
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-19'
-    expected: 10.0
+    deadline: '2027-12-02'
+    expected: -10.0
     met: null
-    metric: Rentabilidad total de ALAB menos rentabilidad total del índice SOX
-    prediction: Entre el cierre del 2026-11-19 y el cierre del 2027-11-19, la rentabilidad
-      total de ALAB superará en al menos 10 puntos porcentuales la del índice PHLX
-      Semiconductor Sector (SOX), usando precios ajustados por dividendos.
-    unit: puntos porcentuales de exceso de rentabilidad
-  priority: important
+    metric: Rendimiento total de ALAB menos rendimiento total del índice SOX
+    prediction: El rendimiento total de ALAB, incluidos dividendos si los hubiera,
+      será al menos 10 puntos porcentuales inferior al rendimiento total del índice
+      SOX durante el periodo indicado.
+    unit: puntos porcentuales como máximo
+  priority: informational
   probability: 0.5
-  rationale: La tesis plantea que el mercado podría infravalorar la persistencia de
-    la demanda y la propuesta integrada. Sin datos suficientes sobre valoración, previsiones
-    y competencia, no puede afirmarse que la acción esté infravalorada; esta hipótesis
-    pone a prueba una posible revalorización relativa condicionada a resultados observables.
-  review_trigger: Dejar de creerla el 2027-11-19 si la rentabilidad total de ALAB
-    no supera en 10 puntos porcentuales la del SOX; reconsiderarla antes si se incumplen
-    las predicciones de H1 y H2.
+  rationale: La valoración se considera prudencialmente elevada, pero no hay datos
+    suficientes para calcular valor intrínseco ni demostrar un margen de seguridad.
+    Si las expectativas incorporadas en la cotización son vulnerables a normalización
+    del crecimiento o a riesgos de programas y clientes, la acción podría rezagarse
+    frente al sector. Esta predicción es una hipótesis de mercado, no una valoración
+    fundamental demostrada.
+  review_trigger: Dejar de creerla si, al cierre del 2027-12-02, ALAB no ha quedado
+    rezagada frente al SOX por al menos 10 puntos porcentuales.
   secondary_hypotheses:
   - H1-OPP-20261023-011
   - H2-OPP-20261023-011
-  statement: Si Astera Labs confirma crecimiento y conversión a caja, el mercado reconocerá
-    esa ejecución con una rentabilidad bursátil superior a la del sector de semiconductores.
+  - H3-OPP-20261023-011
+  statement: Desde el nivel de cotización observado al cierre del 2026-12-02 hasta
+    el 2027-12-02, ALAB tendrá un rendimiento total inferior al del índice PHLX Semiconductor
+    Sector (SOX), consistente con que los riesgos de crecimiento, concentración y
+    valoración pesen sobre la acción.
   status: ACTIVE
   ticker: ALAB
   version: 1

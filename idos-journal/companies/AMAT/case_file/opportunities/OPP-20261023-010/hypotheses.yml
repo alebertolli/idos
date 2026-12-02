@@ -1,177 +1,210 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: No se publica ningún comunicado de prensa o presentación a inversores
-      que confirme la firma de nuevos contratos de litografía para IA antes de la
-      fecha objetivo.
+  - condition: Los ingresos acumulados de Semiconductor Systems en los cuatro trimestres
+      de evaluación crecen menos de un 5% interanual.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Los informes trimestrales de la compañía muestran una caída del ingreso
-      del segmento IA de al menos 2% YoY en el periodo correspondiente.
+  - condition: La empresa informa una caída interanual de los ingresos del segmento
+      durante dos trimestres consecutivos y atribuye la debilidad a aplazamientos
+      o cancelaciones de inversión de clientes.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - No se publica ningún comunicado de prensa o presentación a inversores que confirme
-    la firma de nuevos contratos de litografía para IA antes de la fecha objetivo.
-  - Los informes trimestrales de la compañía muestran una caída del ingreso del segmento
-    IA de al menos 2% YoY en el periodo correspondiente.
-  horizon: corto
+  - Los ingresos acumulados de Semiconductor Systems en los cuatro trimestres de evaluación
+    crecen menos de un 5% interanual.
+  - La empresa informa una caída interanual de los ingresos del segmento durante dos
+    trimestres consecutivos y atribuye la debilidad a aplazamientos o cancelaciones
+    de inversión de clientes.
+  horizon: medio
   id: H1-OPP-20261023-010
   opportunity_id: OPP-20261023-010
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-09-30'
-    expected: 2.0
+    deadline: '2027-12-02'
+    expected: 5.0
     met: null
-    metric: número de contratos firmados
-    prediction: Se anunciarán dos acuerdos firmados, cada uno con un valor mínimo
-      de $500 millones, lo que incrementará los ingresos del segmento IA en al menos
-      un 5% anual.
-    unit: contratos
+    metric: Crecimiento interanual de ingresos acumulados de Semiconductor Systems
+      en cuatro trimestres
+    prediction: En los cuatro trimestres completos disponibles al 2027-12-02, los
+      ingresos de Semiconductor Systems crecerán al menos un 5% frente a los cuatro
+      trimestres comparables más recientes disponibles al 2026-12-02.
+    unit: porcentaje mínimo
   priority: critical
   probability: 0.5
-  rationale: La demanda de chips de IA está creciendo a una tasa compuesta del 30%
-    anual y los principales fabricantes (por ejemplo, TSMC, Samsung) buscan ampliar
-    su capacidad de producción avanzada. AMAT ha anunciado recientemente mejoras en
-    su plataforma de litografía EUV que reducen el costo por wafer, lo que lo posiciona
-    como proveedor preferido.
-  review_trigger: Si antes del 2027-06-30 la compañía anuncia la pérdida de un cliente
-    clave de litografía para IA o un recorte de capacidad en su línea EUV.
+  rationale: Una mayor complejidad de fabricación puede elevar la intensidad de equipos
+    y servicios por unidad de capacidad, incluso si el gasto agregado de los clientes
+    fluctúa. La tesis depende de que esa demanda se convierta en pedidos y ventas,
+    no solo en planes de inversión. La información disponible en el contexto no incluye
+    cifras operativas verificadas, por lo que la hipótesis debe contrastarse con los
+    informes primarios publicados después de la fecha de corte.
+  review_trigger: Dejar de creerla si, en el informe de resultados más reciente disponible
+    al 2027-12-02, el crecimiento interanual acumulado de Semiconductor Systems es
+    inferior al 5%, o antes si la empresa comunica cancelaciones materiales de pedidos
+    que invaliden la conversión de demanda en ventas.
   secondary_hypotheses: []
-  statement: Applied Materials firmará al menos dos nuevos contratos de suministro
-    de equipos de litografía para fábricas de chips de IA con clientes de nivel 1
-    antes del 2027-09-30.
+  statement: La demanda de equipos para fabricación avanzada, memoria y empaquetado
+    sostendrá el crecimiento de Applied Materials durante los próximos cuatro trimestres.
   status: ACTIVE
   ticker: AMAT
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El ratio FCF/EBIT reportado en el 10‑K de FY2027 es inferior al 80%.
+  - condition: El margen bruto GAAP acumulado cae más de 1,0 punto porcentual frente
+      al periodo comparable.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía declara una disminución del flujo de caja libre respecto
-      al EBIT de más del 10% respecto al año anterior.
+  - condition: La dirección atribuye una caída persistente del margen a presión competitiva,
+      costes o una mezcla de ventas menos rentable.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El ratio FCF/EBIT reportado en el 10‑K de FY2027 es inferior al 80%.
-  - La compañía declara una disminución del flujo de caja libre respecto al EBIT de
-    más del 10% respecto al año anterior.
+  - El margen bruto GAAP acumulado cae más de 1,0 punto porcentual frente al periodo
+    comparable.
+  - La dirección atribuye una caída persistente del margen a presión competitiva,
+    costes o una mezcla de ventas menos rentable.
   horizon: medio
   id: H2-OPP-20261023-010
   opportunity_id: OPP-20261023-010
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-31'
-    expected: 86.0
+    deadline: '2027-12-02'
+    expected: -1.0
     met: null
-    metric: ratio FCF/EBIT
-    prediction: En el reporte financiero del FY2027 (cierre 2027-12-31) la conversión
-      de FCF será de 86% o más.
-    unit: '%'
-  priority: important
+    metric: Cambio interanual del margen bruto GAAP acumulado de cuatro trimestres
+    prediction: El margen bruto GAAP acumulado de los cuatro trimestres completos
+      disponibles al 2027-12-02 no será más de 1,0 punto porcentual inferior al margen
+      bruto GAAP de los cuatro trimestres comparables disponibles al 2026-12-02.
+    unit: puntos porcentuales como límite inferior
+  priority: critical
   probability: 0.5
-  rationale: La empresa ha mejorado su gestión de capital de trabajo y ha reducido
-    su CAPEX relativo al crecimiento de ingresos, mientras mantiene márgenes operativos
-    estables. Además, la mayor eficiencia de sus equipos reduce los costos de mantenimiento
-    para los clientes, impulsando pagos más rápidos.
-  review_trigger: Si antes del 2027-10-15 la empresa anuncia una revisión a la baja
-    de su CAPEX que implique un aumento del gasto de capital superior al 15% del EBIT.
-  secondary_hypotheses: []
-  statement: El ratio de conversión de flujo de caja libre (FCF/EBIT) de AMAT superará
-    el 85% en el ejercicio fiscal 2027.
+  rationale: Las capacidades especializadas y la integración de procesos podrían respaldar
+    precios y mezcla de mayor valor. Sin embargo, menor utilización de capacidad,
+    competencia, costes o restricciones comerciales podrían reducir los márgenes.
+    La hipótesis es comprobable con el margen bruto comunicado en los estados financieros,
+    sin asumir de antemano que la demanda de IA será rentable para los clientes.
+  review_trigger: Dejar de creerla si los informes acumulados hasta el 2027-12-02
+    muestran una contracción superior a 1,0 punto porcentual, o si dos informes trimestrales
+    consecutivos revelan una caída interanual del margen bruto sin una explicación
+    claramente transitoria.
+  secondary_hypotheses:
+  - H1-OPP-20261023-010
+  statement: Applied Materials mantendrá su rentabilidad bruta a pesar de la ciclicidad
+    y de posibles cambios en la mezcla de productos y servicios.
   status: ACTIVE
   ticker: AMAT
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El P/E de AMAT al cierre del mercado el 2028-03-31 está por debajo
-      de 20x.
+  - condition: El flujo de caja libre acumulado es negativo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El precio de la acción permanece bajo $130 pese a EPS de $6.80.
+  - condition: La conversión de ingreso neto a flujo de caja libre es inferior al
+      80%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La empresa financia distribuciones a accionistas mediante un aumento
+      material de deuda neta, sin que el flujo operativo cubra dichas distribuciones.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El P/E de AMAT al cierre del mercado el 2028-03-31 está por debajo de 20x.
-  - El precio de la acción permanece bajo $130 pese a EPS de $6.80.
-  horizon: largo
+  - El flujo de caja libre acumulado es negativo.
+  - La conversión de ingreso neto a flujo de caja libre es inferior al 80%.
+  - La empresa financia distribuciones a accionistas mediante un aumento material
+    de deuda neta, sin que el flujo operativo cubra dichas distribuciones.
+  horizon: medio
   id: H3-OPP-20261023-010
   opportunity_id: OPP-20261023-010
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 22.0
+    deadline: '2027-12-02'
+    expected: 80.0
     met: null
-    metric: P/E ratio
-    prediction: El P/E reportado en la fecha objetivo será entre 21x y 23x, lo que
-      implica un precio de acción ≥ $150.
-    unit: x
+    metric: Flujo de caja libre acumulado dividido por ingreso neto GAAP acumulado,
+      en cuatro trimestres
+    prediction: El flujo de caja libre GAAP acumulado durante los cuatro trimestres
+      completos disponibles al 2027-12-02 será positivo y equivaldrá al menos al 80%
+      del ingreso neto GAAP acumulado del mismo periodo.
+    unit: porcentaje mínimo, con flujo de caja libre positivo
   priority: important
   probability: 0.5
-  rationale: El mercado está subvaluando a AMAT debido a una percepción exagerada
-    de riesgos geopolíticos y a una subestimación de su resiliencia de márgenes. Con
-    la relajación de restricciones EE.UU.-China y la confirmación de crecimiento en
-    IA y automotriz, los analistas ajustarán sus estimaciones, reduciendo el discount
-    aplicado.
-  review_trigger: Si antes del 2028-01-15 la empresa anuncia una reducción significativa
-    del guidance de EPS para FY2028 (menos de $5.50).
+  rationale: 'Un negocio de equipos y servicios con ingresos recurrentes de soporte
+    puede generar caja para financiar inversión, dividendos y recompras. La intensidad
+    del ciclo, el capital circulante y la inversión necesaria pueden limitar esa capacidad.
+    La hipótesis no presupone que las recompras creen valor: mide el flujo de caja
+    libre y contrasta el balance con documentos primarios.'
+  review_trigger: Dejar de creerla si al 2027-12-02 el flujo de caja libre acumulado
+    es negativo o su conversión es inferior al 80%; también si un informe oficial
+    revela que el apalancamiento aumentó para sostener distribuciones mientras se
+    debilitaba el flujo operativo.
   secondary_hypotheses:
+  - H1-OPP-20261023-010
   - H2-OPP-20261023-010
-  statement: El múltiplo precio‑utilidad (P/E) de AMAT convergerá al promedio del
-    sector Technology (22x) para el 31 de marzo de 2028, elevando el precio de la
-    acción a al menos $150, asumiendo el EPS proyectado de $6.80 para FY2028.
+  statement: La generación de caja de Applied Materials permitirá sostener la asignación
+    de capital sin deteriorar materialmente su flexibilidad financiera.
   status: ACTIVE
   ticker: AMAT
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El margen bruto reportado en el 10‑Q Q4‑2027 es inferior al 46.5%.
+  - condition: El rendimiento total de AMAT menos el rendimiento total de SOXX es
+      inferior a 5 puntos porcentuales.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía reconoce una disminución de precios de venta promedio superior
-      al 5% respecto al trimestre anterior.
+  - condition: AMAT obtiene un rendimiento total inferior al de SOXX y, en el periodo,
+      sus ingresos o márgenes quedan por debajo de los umbrales de H1 o H2.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen bruto reportado en el 10‑Q Q4‑2027 es inferior al 46.5%.
-  - La compañía reconoce una disminución de precios de venta promedio superior al
-    5% respecto al trimestre anterior.
-  horizon: corto
+  - El rendimiento total de AMAT menos el rendimiento total de SOXX es inferior a
+    5 puntos porcentuales.
+  - AMAT obtiene un rendimiento total inferior al de SOXX y, en el periodo, sus ingresos
+    o márgenes quedan por debajo de los umbrales de H1 o H2.
+  horizon: medio
   id: H4-OPP-20261023-010
   opportunity_id: OPP-20261023-010
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-31'
-    expected: 48.0
+    deadline: '2027-12-02'
+    expected: 5.0
     met: null
-    metric: margen bruto
-    prediction: En el reporte Q4‑2027 (cierre 2027-12-31) el margen bruto será ≥ 48.0%.
-    unit: '%'
-  priority: critical
+    metric: Rendimiento total de AMAT menos rendimiento total de SOXX
+    prediction: Entre el cierre del 2026-12-02 y el cierre del 2027-12-02, el rendimiento
+      total de AMAT, incluidos dividendos, superará en al menos 5 puntos porcentuales
+      el rendimiento total del ETF iShares Semiconductor ETF (SOXX), calculado en
+      dólares estadounidenses.
+    unit: puntos porcentuales mínimos
+  priority: important
   probability: 0.5
-  rationale: Los productos de alta gama de AMAT (EUV, ALD) tienen precios premium
-    y menor sensibilidad a la demanda cíclica. Además, la empresa ha implementado
-    mejoras de eficiencia operativa que reducen costos de materiales y mano de obra.
-  review_trigger: Si antes del 2027-11-15 la empresa anuncia una reducción de precios
-    de sus equipos EUV de más del 7% para impulsar ventas.
+  rationale: Una demanda persistente de equipos, acompañada por márgenes resilientes,
+    podría mejorar la percepción del mercado sobre la duración del crecimiento. En
+    sentido contrario, una valoración exigente, restricciones de exportación, competencia
+    o menor rentabilidad del gasto en IA podrían impedir la revalorización. El descuento
+    respecto al consenso de analistas mencionado en el contexto no se considera por
+    sí solo evidencia de infravaloración.
+  review_trigger: Dejar de creerla al cierre del 2027-12-02 si la rentabilidad relativa
+    de AMAT frente a SOXX es inferior a 5 puntos porcentuales; antes, si la empresa
+    comunica una restricción de exportación o una cancelación de clientes que reduzca
+    sustancialmente sus perspectivas operativas.
   secondary_hypotheses:
   - H1-OPP-20261023-010
-  statement: El margen bruto de AMAT se mantendrá por encima del 48% en el cuarto
-    trimestre de 2027, aun cuando la demanda global de semiconductores caiga un 10%
-    YoY.
+  - H2-OPP-20261023-010
+  statement: La cotización de AMAT tendrá un rendimiento total superior al de un índice
+    amplio de semiconductores durante los próximos doce meses, si la demanda operativa
+    y la rentabilidad se sostienen.
   status: ACTIVE
   ticker: AMAT
   version: 1

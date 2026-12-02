@@ -5,8 +5,8 @@ assessments:
     engine: BusinessAssessmentEngine
     evidence_ids: []
     findings: []
-    generated_at: '2026-11-19T18:09:35.840473-03:00'
-    id: BusinessAssessmentEngine-20261119180935
+    generated_at: '2026-12-02T06:30:23.145677-03:00'
+    id: BusinessAssessmentEngine-20261202063023
     recommendation: NEUTRAL
     risks: []
     score: 54
@@ -21,8 +21,8 @@ assessments:
     - detail: Private family portfolio source is not connected; portfolio fit is not
         assessed
       type: PENDING
-    generated_at: '2026-11-19T18:09:35.840554-03:00'
-    id: PortfolioAssessmentEngine-20261119180935
+    generated_at: '2026-12-02T06:30:23.145743-03:00'
+    id: PortfolioAssessmentEngine-20261202063023
     recommendation: NOT_ASSESSED
     risks:
     - detail: Do not infer capacity, diversification, or position count from missing
@@ -43,7 +43,7 @@ assessments:
       type: DIMENSION
     - dimension: valuation_gap
       level: MEDIUM
-      score: 60
+      score: 50
       type: DIMENSION
     - dimension: market_expectations
       level: MEDIUM
@@ -61,11 +61,11 @@ assessments:
       level: MEDIUM
       score: 60
       type: DIMENSION
-    generated_at: '2026-11-19T18:09:35.840534-03:00'
-    id: RecoveryAssessmentEngine-20261119180935
+    generated_at: '2026-12-02T06:30:23.145724-03:00'
+    id: RecoveryAssessmentEngine-20261202063023
     recommendation: MODERATE
     risks: []
-    score: 51
+    score: 49
     status: COMPLETED
     version: '1.0'
   RiskAssessmentEngine:
@@ -76,8 +76,8 @@ assessments:
     findings:
     - detail: Low leverage
       type: POSITIVE
-    generated_at: '2026-11-19T18:09:35.840548-03:00'
-    id: RiskAssessmentEngine-20261119180935
+    generated_at: '2026-12-02T06:30:23.145738-03:00'
+    id: RiskAssessmentEngine-20261202063023
     recommendation: LOW_RISK
     risks:
     - detail: 'Current ratio below 1: 0.6x'
@@ -91,15 +91,15 @@ assessments:
     engine: ValuationAssessmentEngine
     evidence_ids: []
     findings: []
-    generated_at: '2026-11-19T18:09:35.840489-03:00'
-    id: ValuationAssessmentEngine-20261119180935
+    generated_at: '2026-12-02T06:30:23.145693-03:00'
+    id: ValuationAssessmentEngine-20261202063023
     recommendation: FAIR
     risks: []
-    score: 55
+    score: 50
     status: COMPLETED
     version: '1.1'
-conviction_score: 56
-created_at: '2026-11-19T18:09:35.840639-03:00'
+conviction_score: 54
+created_at: '2026-12-02T06:30:23.145833-03:00'
 financial_data_quality:
   as_of_basis: period_end_date
   as_of_date: '2026-09-30'
@@ -111,26 +111,25 @@ financial_data_quality:
   source: stockanalysis.com
   status: good
   unreconciled_core_metrics: []
-generated_at: '2026-11-19T18:09:35.840752-03:00'
+generated_at: '2026-12-02T06:30:23.145940-03:00'
 opportunity_id: OPP-MB-AIG
-reasoning: 'Rules blocked: RULE-001, RULE-005, RULE-008'
+reasoning: 'Rules blocked: RULE-001, RULE-003, RULE-005'
 recommendation: BLOCKED
 rules_details:
   RULE-001: 'Business quality: 54/70'
-  RULE-003: 'Rerating: 51/50'
+  RULE-003: 'Rerating: 49/50'
   RULE-004: 'Risk: 70/50'
-  RULE-005: 'Conviction: 56/65'
-  RULE-008: 'Asimetría provisional; autorización bloqueada: Bear debe mostrar downside
-    y Bull upside frente al precio actual'
+  RULE-005: 'Conviction: 54/65'
+  RULE-008: B/R 27.4:1 ✅ (Bull +27.5% / Bear -1.0%)
   RULE-010: Fuente y fecha de corte verificadas; cobertura 5/5
 rules_failed:
 - RULE-001
-- RULE-005
-- RULE-008
-rules_passed:
 - RULE-003
+- RULE-005
+rules_passed:
 - RULE-004
+- RULE-008
 - RULE-010
-scenario_hash: null
+scenario_hash: e308e847f71909c29e7b4210fc6648f1f44cf7d5181322a7ffa5900019e28bd4
 status: BLOCKED
 type: opportunity:transitioned

@@ -1,20 +1,19 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El ratio combinado reportado al cierre del trimestre Q2 2027 supera
-      el 92.5%.
+  - condition: El ratio combinado reportado al 30‑06‑2027 supera el 95%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La empresa anuncia una extensión de la reestructuración más allá de
-      2027 sin hitos claros de mejora.
+  - condition: AIG suspende o retrasa la implementación del modelo de tarificación
+      antes del 31‑03‑2027.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El ratio combinado reportado al cierre del trimestre Q2 2027 supera el 92.5%.
-  - La empresa anuncia una extensión de la reestructuración más allá de 2027 sin hitos
-    claros de mejora.
+  - El ratio combinado reportado al 30‑06‑2027 supera el 95%.
+  - AIG suspende o retrasa la implementación del modelo de tarificación antes del
+    31‑03‑2027.
   horizon: corto
   id: H1-OPP-MB-AIG
   opportunity_id: OPP-MB-AIG
@@ -22,39 +21,41 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2027-06-30'
-    expected: 92.5
+    expected: 92.0
     met: null
-    metric: ratio_combinado_seguro_comercial
-    prediction: El ratio combinado de seguros comerciales de AIG será ≤ 92.5% al 30-06-2027.
+    metric: ratio combinado
+    prediction: El ratio combinado de la unidad Commercial Lines será de 92% o menos
+      al 30‑06‑2027.
     unit: porcentaje
   priority: critical
   probability: 0.5
-  rationale: La reestructuración anunciada en Q3 2026 incluye la consolidación de
-    líneas de negocio, reducción de costos operativos y la implementación de una nueva
-    plataforma de suscripción que, según la gerencia, debería traducirse en mayor
-    eficiencia y menor siniestralidad.
-  review_trigger: Si al 31-03-2027 el ratio combinado sigue por encima del 95%, se
-    considerará que la hipótesis es inviable.
+  rationale: El modelo de tarificación utiliza machine learning para ajustar precios
+    según riesgo real, lo que históricamente ha mejorado la pérdida neta en compañías
+    similares. Además, AIG ha anunciado inversiones de $200 M en capacidades analíticas
+    durante 2026.
+  review_trigger: Si al 31‑03‑2027 la compañía comunica que el proyecto de tarificación
+    ha sido cancelado o pospuesto indefinidamente.
   secondary_hypotheses: []
-  statement: AIG completará la reestructuración de su negocio de seguros comerciales
-    y mejorará su ratio combinado en al menos 5 puntos básicos antes del 30 de junio
-    de 2027.
+  statement: AIG incrementará su rentabilidad operativa en la línea de seguros comerciales
+    mediante la implementación de un nuevo modelo de tarificación basado en análisis
+    de datos, reduciendo el ratio combinado al 92% para finales de junio de 2027.
   status: ACTIVE
   ticker: AIG
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El ingreso neto anual reportado para FY2027 es < 5.0 B USD.
+  - condition: El NIM reportado al 31‑12‑2027 es inferior al 2.8%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: AIG revisa a la baja su guía de ingresos netos antes del 30-09-2027.
+  - condition: AIG anuncia una nueva emisión de deuda a tasas superiores al 6% antes
+      del 30‑09‑2027.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El ingreso neto anual reportado para FY2027 es < 5.0 B USD.
-  - AIG revisa a la baja su guía de ingresos netos antes del 30-09-2027.
+  - El NIM reportado al 31‑12‑2027 es inferior al 2.8%.
+  - AIG anuncia una nueva emisión de deuda a tasas superiores al 6% antes del 30‑09‑2027.
   horizon: medio
   id: H2-OPP-MB-AIG
   opportunity_id: OPP-MB-AIG
@@ -62,38 +63,39 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2027-12-31'
-    expected: 5.5
+    expected: 3.2
     met: null
-    metric: ingreso_neto_fy2027
-    prediction: El ingreso neto reportado para FY2027 será ≥ 5.5 B USD.
-    unit: mil millones USD
+    metric: margen neto de intereses
+    prediction: El margen neto de intereses será de 3.2% o superior al 31‑12‑2027.
+    unit: porcentaje
   priority: important
   probability: 0.5
-  rationale: La combinación de la mejora operativa (H1), la reducción de la exposición
-    a líneas de alta siniestralidad y la expectativa de mayores márgenes en seguros
-    de vida y de propiedad respaldan un impulso significativo en la rentabilidad.
-  review_trigger: Si el ingreso neto interino al 30-09-2027 está por debajo de 5.0 B
-    USD, la hipótesis se descartará.
-  secondary_hypotheses:
-  - H1-OPP-MB-AIG
-  statement: El ingreso neto de AIG para el año fiscal 2027 superará los 5.5 mil millones
-    de dólares, reflejando un crecimiento superior al 10% respecto al FY2026.
+  rationale: AIG ha refinanciado $5 B de deuda a tasas fijas más bajas y ha aumentado
+    la proporción de activos de alta rentabilidad, según su reporte de gestión de
+    riesgos de 2026. Estas acciones deberían mejorar el NIM.
+  review_trigger: Si antes del 30‑09‑2027 la compañía revela que la refinanciación
+    prevista no se completó y la deuda a corto plazo aumentó un 15% YoY.
+  secondary_hypotheses: []
+  statement: La gestión activo‑pasivo de AIG reducirá la presión de cobertura de intereses,
+    elevando el margen neto de intereses (NIM) al 3.2% para finales de 2027.
   status: ACTIVE
   ticker: AIG
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El precio de cierre el 31-03-2028 es < 85 USD.
+  - condition: El precio de cierre el 31‑03‑2028 está por debajo de $85.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El múltiplo P/E de AIG sigue por debajo de 6x sin señales de ajuste.
+  - condition: El múltiplo EV/EBITDA del sector cae por debajo de 7x antes del 30‑06‑2027
+      y AIG no logra ajustarse.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El precio de cierre el 31-03-2028 es < 85 USD.
-  - El múltiplo P/E de AIG sigue por debajo de 6x sin señales de ajuste.
+  - El precio de cierre el 31‑03‑2028 está por debajo de $85.
+  - El múltiplo EV/EBITDA del sector cae por debajo de 7x antes del 30‑06‑2027 y AIG
+    no logra ajustarse.
   horizon: largo
   id: H3-OPP-MB-AIG
   opportunity_id: OPP-MB-AIG
@@ -103,62 +105,61 @@ hypotheses:
     deadline: '2028-03-31'
     expected: 95.0
     met: null
-    metric: precio_accion
-    prediction: El precio de cierre de AIG será ≥ 95 USD el 31-03-2028.
+    metric: precio de la acción
+    prediction: El precio de cierre de AIG será ≥ $95 en la sesión del 31‑03‑2028.
     unit: USD
-  priority: important
+  priority: critical
   probability: 0.5
-  rationale: Los analistas de equity han señalado que el múltiplo P/E actual (≈7x)
-    está por debajo del promedio del sector (≈9x) y que la mejora en ingresos y cobertura
-    de intereses debería impulsar una revaloración.
-  review_trigger: Si el precio promedio del mes de febrero 2028 se mantiene bajo 85
-    USD, la hipótesis se considerará falsificada.
+  rationale: La combinación de mejora operativa (H1) y financiera (H2) debería reducir
+    la percepción de riesgo y elevar el múltiplo EV/EBITDA al promedio del sector
+    (≈9.5x). Con un EBITDA proyectado de $12 B en 2027, el valor implícito sería cerca
+    de $114 B, lo que corresponde a $95 por acción.
+  review_trigger: Si antes del 30‑06‑2027 el consenso de analistas sitúa el precio
+    objetivo medio por debajo de $80 y no hay señales de mejora operativa o financiera.
   secondary_hypotheses:
+  - H1-OPP-MB-AIG
   - H2-OPP-MB-AIG
-  statement: El precio de la acción de AIG alcanzará los 95 dólares antes del 31 de
-    marzo de 2028, reflejando la revalorización del mercado ante la mejora operativa
-    y financiera.
+  statement: El precio de la acción de AIG alcanzará los $95 antes del 31 de marzo
+    de 2028, reflejando una revaloración hacia el rango medio del consenso de analistas.
   status: ACTIVE
   ticker: AIG
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El ratio reportado al 30-09-2027 es < 2.5.
+  - condition: El ratio FCF/Ingreso neto al 30‑09‑2027 es ≤ 0.70.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: AIG anuncia una nueva emisión de deuda significativa que eleva los
-      intereses a pagar sin un aumento proporcional del EBITDA.
+  - condition: AIG anuncia un aumento inesperado del CAPEX en más del 20% YoY en 2027.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El ratio reportado al 30-09-2027 es < 2.5.
-  - AIG anuncia una nueva emisión de deuda significativa que eleva los intereses a
-    pagar sin un aumento proporcional del EBITDA.
-  horizon: corto
+  - El ratio FCF/Ingreso neto al 30‑09‑2027 es ≤ 0.70.
+  - AIG anuncia un aumento inesperado del CAPEX en más del 20% YoY en 2027.
+  horizon: medio
   id: H4-OPP-MB-AIG
   opportunity_id: OPP-MB-AIG
   parent_id: ''
   predictions:
   - actual: null
     deadline: '2027-09-30'
-    expected: 3.0
+    expected: 0.85
     met: null
-    metric: interest_coverage_ratio
-    prediction: El interest coverage ratio será ≥ 3.0 al 30-09-2027.
-    unit: ratio
-  priority: critical
+    metric: ratio FCF/Ingreso neto
+    prediction: El FCF/Ingreso neto será ≥ 0.85 al 30‑09‑2027.
+    unit: decimal
+  priority: important
   probability: 0.5
-  rationale: La reducción de deuda neta proyectada tras la venta de activos no estratégicos
-    y la mejora en EBITDA derivada de H1 y H2 aumentarán la capacidad de la compañía
-    para cubrir sus gastos financieros.
-  review_trigger: Si al 31-07-2027 el ratio está por debajo de 2.5, la hipótesis será
-    descartada.
+  rationale: La mejora del NIM (H2) y la reducción del ratio combinado (H1) aumentarán
+    la generación de efectivo operativo, mientras que la disciplina en CAPEX y la
+    disminución de pagos de intereses liberarán efectivo.
+  review_trigger: Si antes del 31‑07‑2027 la compañía comunica una revisión a la baja
+    del presupuesto de CAPEX que implica un gasto superior al 15% del ingreso neto.
   secondary_hypotheses:
-  - H1-OPP-MB-AIG
-  statement: El ratio de cobertura de intereses (EBITDA/Intereses) de AIG superará
-    3.0 antes del 30 de septiembre de 2027.
+  - H2-OPP-MB-AIG
+  statement: El flujo de caja libre (FCF) de AIG se convertirá en al menos el 85%
+    del ingreso neto reportado en 2027, indicando una generación de efectivo sostenible.
   status: ACTIVE
   ticker: AIG
   version: 1
