@@ -1,0 +1,31 @@
+confidence: LOW
+engine: ResearchWorker
+findings:
+- 'Classification: Research requerido'
+- 'Market error: No validado: faltan expectativas operativas detalladas y un método
+  de valoración respaldado por inputs fechados.'
+- 'Thesis: América Móvil presta servicios de telecomunicaciones inalámbricos y de
+  línea fija, además de datos y servicios de valor agregado, según el resumen financiero.
+  La información financiera reportada muest'
+generated_at: '2026-12-02T06:42:34.651943-03:00'
+id: ass-01091008
+recommendation: REVIEW
+risks:
+- evidencia: La serie reportada de deuda neta y el EBITDA TTM requieren conciliación
+    de unidades y fuente verificable para calcular net_debt_ebitda.
+  riesgo: 'Apalancamiento y cobertura de intereses no quedan validados: los datos
+    financieros disponibles no permiten confirmar los ratios bajo las definiciones
+    requeridas.'
+  tipo: financiero
+- evidencia: El resumen describe servicios y presencia internacional, pero no incluye
+    cifras de mercado, participación ni tendencias competitivas.
+  riesgo: La cobertura de mercado direccionable, penetración, competencia y erosión
+    de ventajas es insuficiente para evaluar el mecanismo de crecimiento.
+  tipo: negocio
+- evidencia: No se suministran series verificables de acciones diluidas ni información
+    sobre decisiones de capital.
+  riesgo: La evidencia de asignación de capital, dilución y reinversión es incompleta.
+  tipo: información
+score: 45
+status: COMPLETED
+version: '3.0'

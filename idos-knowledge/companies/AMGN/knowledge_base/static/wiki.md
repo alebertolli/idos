@@ -1,119 +1,136 @@
 ## 1. Visión General de la Compañía
 
-Amgen Inc. ([[AMGN]]) es una compañía biofarmacéutica integrada dedicada a descubrir, desarrollar, fabricar y comercializar terapias humanas. Su cadena de valor comprende investigación y desarrollo, ensayos clínicos, gestión regulatoria, fabricación y control de calidad, y comercialización.
+Amgen Inc. ([[AMGN]]) es una compañía biofarmacéutica integrada que descubre, desarrolla, fabrica y comercializa terapias humanas. Su cadena de valor comprende investigación y desarrollo, ensayos clínicos, obtención de autorizaciones regulatorias, fabricación biológica y comercialización. Los productos mencionados en los datos de investigación incluyen Enbrel y Otezla; Repatha aparece como posible fuente de crecimiento mediante nuevas indicaciones.
 
-El paquete de investigación identifica a hospitales, médicos y clínicas entre sus segmentos de clientes, y menciona [[Enbrel]] y [[Otezla]] entre sus productos. No aporta un desglose geográfico de ingresos ni información suficiente para caracterizar la exposición por país.
+La información disponible identifica como clientes y usuarios del canal a hospitales, médicos y clínicas, pero no detalla la distribución geográfica de los ingresos ni la exposición de cada producto por región. La compañía opera en un sector caracterizado por elevados costes y riesgos de I+D, ciclos clínicos largos y una regulación estricta.
 
-**Base de evidencia:** descripción del negocio y productos en AOIF; no se proporcionaron fuentes externas autorizadas ni enlaces verificables para estos datos.
+**Base documental:** registros de investigación DDD y AOIF, con fecha de análisis indicada de 2026-12-02. No se proporcionaron enlaces a fuentes primarias ni documentos regulatorios.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-Los principales drivers de ingresos identificados son:
+### Fuentes de ingresos y capacidades
 
-- Volumen, precio y penetración de los productos existentes.
-- Lanzamientos y expansión de indicaciones.
+El modelo depende de la venta de terapias comercializadas y, potencialmente, de nuevos productos e indicaciones derivados de la I+D. La información recibida no desglosa ingresos por producto, segmento ni geografía. Identifica los siguientes elementos:
 
-AOIF caracteriza a Amgen como líder competitivo y califica su moat como amplio. Las ventajas potenciales señaladas incluyen propiedad intelectual, experiencia en biológicos, escala de fabricación y capacidades de investigación y desarrollo. Estas apreciaciones son evaluaciones del paquete de investigación, no conclusiones verificadas con datos comparables sobre cuota de mercado, duración de exclusividad o desempeño por producto.
+- **Productos mencionados:** Enbrel y Otezla.
+- **Producto asociado a un posible catalizador:** Repatha, mediante la aprobación de una nueva indicación.
+- **Capacidades:** investigación, desarrollo clínico, fabricación biológica y comercialización.
 
-La industria requiere inversiones prolongadas en I+D, ensayos clínicos y cumplimiento regulatorio. La protección de propiedad intelectual puede sostener la exclusividad, pero la pérdida de patentes puede facilitar la entrada de biosimilares o genéricos. Entre las compañías relacionadas del sector se encuentran [[ABBV]], [[BIIB]], [[BMY]], [[GILD]], [[GSK]], [[JNJ]] y [[LLY]].
+### Moat y competencia
+
+AOIF describe ventajas potenciales basadas en propiedad intelectual, conocimiento especializado en biología y desarrollo clínico, y escala de fabricación. DDD caracteriza el moat como apoyado en experiencia en biológicos y biosimilares. Estas evaluaciones son análisis de los registros de investigación; no se aportan datos independientes para cuantificar la duración o magnitud de esas ventajas.
+
+AOIF califica la amplitud del moat como amplia y la posición competitiva como de liderazgo. La industria presenta oportunidades por innovación y desarrollo de terapias, pero también riesgo de resultados clínicos fallidos, retrasos regulatorios y pérdida de exclusividad. Entre las compañías relacionadas del sector figuran [[ABBV]], [[AZN]], [[BIIB]], [[BMY]], [[GILD]], [[GSK]], [[JNJ]] y [[LLY]]; los datos disponibles no incluyen una comparación cuantitativa directa con ellas.
 
 ## 3. Perfil Financiero
 
-Las cifras siguientes son las reportadas en los inputs de investigación. No se proporcionaron URL autorizadas para verificar los datos financieros.
+Las métricas que siguen se reproducen de los registros de investigación. No se especifica la fuente primaria, el método de cálculo ni, salvo donde se indica, el periodo de referencia exacto.
 
-| Métrica | Valor reportado | Período / fecha | Fuente indicada | Observaciones |
-|---|---:|---|---|---|
-| Ingresos | USD 38.903 millones | TTM al 2026-09-30 | StockAnalysis, según DDD | Frente a USD 36.751 millones en FY 2025; los períodos no son directamente equivalentes. |
-| FCF | USD 9.581 millones | TTM al 2026-09-30 | StockAnalysis, según DDD | No se aportaron cifras comparables de flujo operativo e inversión de capital para evaluar conversión o sostenibilidad. |
-| Deuda total | USD 54.007 millones | Al 2026-09-30 | StockAnalysis, según DDD | La URL de respaldo no está disponible en el paquete. |
-| Net cash | –USD 40.817 millones | Al 2026-09-30 | StockAnalysis, según DDD | Indica posición neta de deuda según la métrica reportada. |
-| Current ratio | 1,48 | Al 2026-09-30 | StockAnalysis, según DDD | No activa el umbral de riesgo configurado en el input. |
-| Crecimiento de ingresos | 8,15% | Período no especificado | AOIF | La definición y la serie subyacente no están disponibles. |
-| Margen operativo | 34,12% | Período no especificado | AOIF | La fecha y base de cálculo no están disponibles. |
-| ROIC | 20,48% | Período no especificado | AOIF | No hay serie comparable ni cálculo reproducible en el paquete. |
-| Margen bruto | Alto, sin valor numérico | TTM; fecha no especificada | Síntesis DDD | No cuantificado. |
+| Métrica | Valor informado | Periodo o limitación |
+|---|---:|---|
+| Crecimiento de ingresos | 8,15% | TTM según DDD; AOIF indica que es una referencia proporcionada |
+| Margen operativo | 34,12% | TTM según DDD; AOIF indica que es una referencia proporcionada |
+| Flujo de caja libre (FCF) | 9,58 B USD | TTM según DDD; no se aporta desglose de cálculo |
+| ROIC | 20,52% | Referencia indicada en AOIF; periodo no especificado |
+| EV/EBITDA | 16,63 | Referencia de AOIF; fecha y componentes no especificados |
+| PER | 27,04 | Referencia de AOIF; fecha y base de beneficios no especificadas |
+| FCF yield | 0 | Dato conservado por AOIF, no interpretable sin precio, fecha y método de cálculo |
+| Tendencia financiera | Estable | Evaluación cualitativa de AOIF |
 
-DDD describe una generación de FCF compatible con una operación generadora de caja, pero la evidencia disponible no permite afirmar que el crecimiento sea sostenible. AOIF no incluye los datos necesarios para comprobar la conversión a FCF. El paquete tampoco ofrece una serie comparable de acciones diluidas para evaluar dilución.
+DDD califica la salud financiera como fuerte y destaca la generación de FCF y el margen operativo. Sin embargo, AOIF señala que no dispone de cifras de flujo de caja operativo ni de inversión de capital para recalcular la conversión a FCF. Tampoco hay información suficiente para determinar deuda neta, liquidez, vencimientos, coste de deuda o ratios de cobertura. Por ello, no es posible evaluar la estructura de capital con rigor.
 
 ## 4. Management y Gobierno Corporativo
 
-La evaluación de AOIF califica la calidad del management como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **débil**. Sin embargo, el propio análisis indica que no hay información suficiente sobre el equipo directivo, la remuneración, la propiedad accionarial ni la asignación de capital para respaldar una evaluación detallada.
+DDD evalúa la gestión como buena y atribuye al equipo directivo disciplina en la asignación de capital, mantenimiento de dividendos crecientes y reinversión en el negocio. Estas afirmaciones aparecen como inferencias del análisis, no como hechos documentados con historial de pagos o decisiones concretas.
 
-No se suministraron datos sobre composición, independencia, comités o experiencia del consejo de administración. Por tanto, las valoraciones anteriores deben considerarse provisionales y no una evaluación verificada del gobierno corporativo.
+AOIF califica la calidad del management como buena, la asignación de capital como neutral y el alineamiento de insiders como moderado. No se proporcionan nombres de ejecutivos, cifras de propiedad accionaria de insiders, paquetes de incentivos, composición del consejo, independencia de sus miembros ni estructura de comités. En consecuencia, no es posible hacer una evaluación detallada de gobierno corporativo.
 
 ## 5. Tesis de Inversión
 
-**Caso alcista, sujeto a verificación:**
+### Caso alcista
 
-- Amgen opera un modelo integrado que abarca investigación, desarrollo, fabricación y comercialización de terapias humanas.
-- La información aportada reporta ingresos TTM de USD 38.903 millones y FCF TTM de USD 9.581 millones al 2026-09-30.
-- AOIF reporta un margen operativo de 34,12% y un ROIC de 20,48%, aunque no especifica el período ni proporciona cálculos o fuentes que permitan validarlos.
-- La experiencia en biológicos, la escala de fabricación, la propiedad intelectual y las capacidades de desarrollo podrían constituir ventajas competitivas. La amplitud y durabilidad de estas ventajas no están demostradas con evidencia de productos, patentes o cuota de mercado.
-- El paquete describe la tendencia financiera como estable y señala crecimiento positivo, pero no aporta series comparables suficientes para confirmar su duración o composición.
+- **Escala y capacidades integradas:** la combinación de I+D, desarrollo clínico, fabricación y comercialización puede apoyar el desarrollo y la venta de terapias propias.
+- **Generación de caja y márgenes:** DDD informa 9,58 B USD de FCF TTM y un margen operativo de 34,12%. Son cifras potencialmente favorables para financiar I+D y sostener la distribución de capital, aunque faltan los datos necesarios para verificarlas de forma independiente.
+- **Crecimiento informado:** el crecimiento de ingresos de 8,15% TTM se considera sólido para una compañía madura en el análisis DDD.
+- **Posibles catalizadores de cartera:** una nueva indicación de Repatha o un lanzamiento exitoso de un biosimilar de Enbrel podrían mejorar las expectativas, si se materializan comercial y regulatoriamente.
+- **Valoración relativa a escenarios:** el análisis DDD contempla un escenario alcista de 560 USD a 2027-12-02. Es un resultado de escenario, no una previsión confirmada ni una valoración verificable con los datos aportados.
 
-**Conclusión provisional:** existe una base de ingresos y FCF reportados, pero la calidad y sostenibilidad del crecimiento, el rendimiento incremental sobre el capital y la durabilidad del moat requieren investigación adicional. DDD clasifica la oportunidad como **“Investigación requerida; evidencia fundamental incompleta”** y asigna un score general de 43; este score es una salida del análisis, no una métrica financiera verificada.
+**Síntesis:** la tesis depende de que Amgen mantenga la generación de caja, compense la erosión de productos maduros con nuevas oportunidades y convierta su experiencia biológica y capacidad de desarrollo en ingresos sostenibles. La tesis figura como activa en DDD, pero la evidencia disponible es incompleta y no incluye fuentes primarias enlazadas.
 
 ## 6. Riesgos y Contra-Tesis
 
-- **Pérdida de exclusividad:** la expiración de patentes podría reducir ventas de productos maduros por competencia de biosimilares o genéricos. AOIF la clasifica como riesgo de impacto alto y probabilidad alta.
-- **Riesgo clínico y regulatorio:** resultados desfavorables, retrasos o falta de aprobación de productos en desarrollo podrían limitar el crecimiento. AOIF lo clasifica como riesgo de impacto alto y probabilidad media.
-- **Concentración y composición de ingresos:** no se proporcionan ventas por producto, mercados, indicaciones ni grado de concentración; no puede evaluarse cuánto dependen los resultados de productos concretos.
-- **Deuda:** el paquete reporta deuda total de USD 54.007 millones y net cash de –USD 40.817 millones al 2026-09-30. Sin vencimientos, coste de deuda y flujos comparables, no puede evaluarse con precisión la flexibilidad financiera.
-- **Sostenibilidad del FCF:** el FCF reportado no viene acompañado de flujo de caja operativo, inversión de capital ni una serie comparable.
-- **Valoración:** la proximidad entre cotización y consenso de analistas no permite concluir si existe error de valoración o margen de seguridad.
+### Riesgos principales
 
-**Triggers de falsación o revisión de la tesis:**
+| Riesgo | Evaluación en los inputs | Posible consecuencia |
+|---|---|---|
+| Vencimiento de exclusividades, especialmente de Enbrel y Otezla | Alto impacto y probabilidad alta en DDD para expiración de patentes; AOIF señala riesgo general alto por vencimientos y pérdida de ventas | Competencia de biosimilares o genéricos, presión sobre ventas y precios |
+| Presión regulatoria y de precios en EE. UU. y Europa | Alto impacto, probabilidad media en DDD | Menores precios o restricciones de acceso |
+| Resultados clínicos desfavorables, retrasos o rechazo regulatorio | Alto impacto, probabilidad media en AOIF | Retraso o pérdida de ingresos esperados de productos e indicaciones en desarrollo |
+| Dependencia de nuevos productos e indicaciones | Riesgo implícito en la tesis de crecimiento de DDD y AOIF | El crecimiento podría no compensar la erosión de productos maduros |
 
-1. Datos verificables de ventas, crecimiento y concentración por producto que muestren una trayectoria incompatible con la tesis de crecimiento.
-2. Evidencia sobre vencimientos de patentes, competencia biosimilar o resultados clínicos que altere materialmente las perspectivas.
-3. Series comparables que indiquen deterioro persistente de márgenes, FCF o retornos sobre capital.
+### Contra-tesis y falsación
 
-El paquete no aporta suficiente información para formular una contra-tesis cuantificada sobre el valor intrínseco.
+La contra-tesis es que la pérdida de exclusividad y la presión de precios reduzcan las ventas antes de que nuevos productos o indicaciones generen una contribución suficiente. También podría fallar la tesis si los resultados clínicos, las decisiones regulatorias o la ejecución comercial no respaldan las expectativas.
+
+**Triggers para revisar o falsar la tesis:**
+
+- Descenso sostenido de ventas de productos expuestos a pérdida de exclusividad sin compensación de otras líneas.
+- Deterioro material del margen operativo o del FCF frente a las cifras de referencia.
+- Fracaso, retraso o rechazo de desarrollos e indicaciones considerados importantes.
+- Evidencia de que la deuda, su coste o sus vencimientos limitan la inversión o la distribución de capital. La situación actual de deuda no se puede determinar con los inputs disponibles.
+
+DDD señala que el precio supera el objetivo medio del consenso citado en su registro, pero también contiene afirmaciones contradictorias sobre si el mercado penaliza a la compañía más de lo justificado. Por tanto, no queda establecida una conclusión fiable sobre un supuesto error de valoración.
 
 ## 7. Catalizadores y Timeline
 
-| Catalizador | Fecha esperada | Impacto potencial | Estado de evidencia |
-|---|---|---|---|
-| Evolución de ingresos reportados | Observación al 2026-09-30 | Positivo si el crecimiento resulta sostenible y se confirma en períodos comparables | Se reportan USD 38.903 millones de ingresos TTM frente a USD 36.751 millones en FY 2025; no se aporta una serie homogénea ni URL verificable. |
-| Evolución del FCF | Observación al 2026-09-30 | Positivo si se confirma la conversión y sostenibilidad de la generación de caja | FCF TTM reportado de USD 9.581 millones; faltan flujo operativo, inversión de capital y comparables. |
-| Hitos de ensayos, aprobaciones, lanzamientos o expansión de indicaciones | No especificada | Podría afectar crecimiento y expectativas según los resultados | El paquete no identifica eventos próximos verificables. |
+La fecha de referencia de los escenarios es **2026-12-02**. Los horizontes de esta tabla reproducen las categorías de los inputs; no equivalen a fechas de evento confirmadas.
 
-No hay fechas específicas confirmadas para catalizadores clínicos, regulatorios o comerciales. No se debe interpretar la ausencia de esos datos como ausencia de eventos; constituye una laguna de investigación.
+| Catalizador | Horizonte informado | Probabilidad indicada | Impacto potencial | Estado y límites de la evidencia |
+|---|---|---:|---|---|
+| Aprobación FDA de una nueva indicación para Repatha | Medio plazo | 45% en el dominio de catalizadores; 40% en el resumen del supuesto error de valoración | Alto | Evento posible, sin fecha ni decisión regulatoria confirmada en los inputs |
+| Lanzamiento exitoso de biosimilar de Enbrel con márgenes superiores a lo estimado | Corto plazo | 40% | Alto | Confianza cualitativa baja; no se aporta fecha de lanzamiento ni evidencia de márgenes |
+| Publicación de resultados futuros | No especificado | 50% | Permitiría contrastar ingresos y FCF con expectativas | Catalizador vigente en DDD; no se proporciona fecha |
+| Actualizaciones de ensayos, decisiones regulatorias o lanzamientos | No especificado | 40% | Podrían modificar las expectativas sobre la cartera | Catalizador vigente en DDD; no se identifican eventos concretos |
+
+DDD indica que las probabilidades de los dos últimos catalizadores se mantuvieron sin cambios frente a la evaluación anterior. No se proporcionan fechas específicas de presentación de datos clínicos para 2027. Los escenarios financieros utilizan un horizonte de **2027-12-02**, pero no deben interpretarse como un calendario de eventos.
 
 ## 8. Marco de Valoración
 
-No hay una estimación de valor intrínseco sustentada en el paquete. AOIF informa los siguientes múltiplos, pero no incluye fecha, precio de referencia, denominadores ni fuentes verificables:
+AOIF informa un PER de 27,04 y un EV/EBITDA de 16,63, pero no aporta fecha de mercado, precio de referencia, deuda neta ni metodología suficiente para verificar los múltiplos. El FCF yield figura como 0 y AOIF advierte que no se puede interpretar como rendimiento real sin conocer su base de cálculo.
 
-| Indicador reportado | Valor | Limitación |
-|---|---:|---|
-| P/E | 25,46 | Fecha y base de beneficios no especificadas. |
-| EV/EBITDA | 15,78 | Fecha y cálculo no especificados. |
-| FCF yield | 0% | No se aporta cálculo ni precio de referencia; debe verificarse antes de usarlo. |
+AOIF concluye que no es posible estimar el valor intrínseco con rigor a partir de la información disponible y califica el margen de seguridad como insuficiente. DDD clasifica la oportunidad como **quality_at_fair_price** y califica la valoración como justa. Estas conclusiones deben tratarse como juicios de los análisis aportados, no como una valoración verificable.
 
-La cotización observada al 2026-11-20 fue USD 438,xx y el consenso de precio objetivo observado al 2026-11-22 fue USD 440,78, según DDD. La cotización aparece truncada en el input, por lo que no puede compararse con precisión. La proximidad con el consenso no constituye una valoración independiente.
+### Escenarios informados por DDD
 
-DDD presenta escenarios de USD 230 en el caso bajista y USD 550 en el alcista. Ambos se basan en extremos del rango de objetivos de analistas, no en una valoración intrínseca propia; no deben interpretarse como estimaciones de valor fundamental.
+| Escenario | Precio objetivo | Fecha de referencia / horizonte | Racional resumido |
+|---|---:|---|---|
+| Bajista | 380 USD | Desde 2026-12-02 hasta 2027-12-02 | Presión por expiración de patentes y competencia; la descripción completa del escenario está truncada en el input |
+| Alcista | 560 USD | Desde 2026-12-02 hasta 2027-12-02 | Posibles aprobaciones para nuevas indicaciones de Repatha y lanzamiento de un biosimilar; la descripción completa está truncada |
 
-Para una valoración futura convendría contrastar métodos de flujo de caja descontado con métricas comparables, usando supuestos explícitos sobre crecimiento por producto, márgenes, inversión en I+D y capital, vencimientos de exclusividad, competencia, deuda y conversión de FCF. No hay información suficiente para realizar un análisis de sensibilidad fiable ni para afirmar que exista margen de seguridad.
+No se proporciona un escenario base, precio actual verificable, probabilidades de cada escenario ni supuestos explícitos de crecimiento, márgenes, tasa de descuento o múltiplo terminal. El consenso de analistas citado por DDD tiene un objetivo medio de 440,78 USD y un rango de 230–550 USD, pero no se incluye la fecha ni la fuente del consenso. DDD afirma que el precio supera el objetivo medio, aunque el contexto no contiene el precio necesario para comprobar esa comparación.
+
+Para una valoración más sólida sería apropiado combinar flujos de caja descontados con análisis de escenarios de ventas por producto, erosión por pérdida de exclusividad y contribución de nuevos productos, contrastándolo con múltiplos comparables. Con los datos actuales no se puede construir una sensibilidad cuantitativa fiable.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Qué productos, mercados, indicaciones y activos de pipeline explican el crecimiento de ingresos y la exposición competitiva?
-2. ¿Cuáles son las ventas, tasas de crecimiento y concentración por producto, con series históricas y fuentes autorizadas?
-3. ¿Qué patentes y períodos de exclusividad son relevantes, y cuándo podrían afectar las ventas la competencia de biosimilares o genéricos?
-4. ¿Qué retornos sobre capital y reinversión incremental muestra la compañía en series comparables?
-5. ¿Cómo se reconcilian los ingresos, el flujo operativo, la inversión de capital y el FCF reportados?
-6. ¿Cuál es el calendario de vencimientos de deuda, su coste y el perfil de amortización?
-7. ¿Qué hitos clínicos, regulatorios, lanzamientos o expansiones de indicaciones están previstos y en qué fechas?
-8. ¿Qué información pública permite evaluar la experiencia y los incentivos del equipo directivo, la propiedad de insiders y la composición del consejo?
-9. ¿Cuál es la cotización exacta y qué fecha y metodología respaldan los múltiplos reportados por AOIF?
-10. ¿Puede construirse una comparación homogénea con compañías del sector como [[ABBV]], [[BIIB]], [[BMY]], [[GILD]], [[GSK]], [[JNJ]] y [[LLY]]?
+1. ¿Cuál es la deuda neta, la liquidez disponible, el calendario de vencimientos y el coste medio de la deuda?
+2. ¿Cuáles son los ratios de cobertura de intereses y de servicio de deuda?
+3. ¿Cómo se calculó el FCF de 9,58 B USD y cuál es su evolución histórica frente al flujo operativo y el gasto de capital?
+4. ¿Qué proporción de ingresos y beneficios corresponde a Enbrel, Otezla, Repatha y otros productos?
+5. ¿Cuáles son las fechas confirmadas para decisiones regulatorias, resultados de ensayos o presentaciones de datos clínicos en 2027?
+6. ¿Qué exclusividades vencen, en qué mercados y en qué fechas? ¿Qué evidencia concreta respalda la probabilidad alta asignada al riesgo de Enbrel y Otezla?
+7. ¿Existe un lanzamiento confirmado del biosimilar de Enbrel y qué supuestos sustentan la expectativa de márgenes superiores?
+8. ¿Cuál es el precio de mercado y la fecha de referencia de los múltiplos, del FCF yield y de la comparación con el consenso de 440,78 USD?
+9. ¿Qué hipótesis y probabilidades sustentan los escenarios de 380 y 560 USD?
+10. ¿Qué historial verificable respalda la afirmación de dividendos crecientes y la evaluación de disciplina en asignación de capital?
+11. ¿Quiénes integran el equipo directivo y el consejo, y cuáles son sus incentivos, propiedad accionaria y nivel de independencia?
+12. ¿Qué fuentes primarias —informes financieros, presentaciones corporativas y documentos regulatorios— respaldan las cifras y los catalizadores citados?
 
-**Estado de investigación:** incompleto. Los datos financieros y las evaluaciones cualitativas provienen de los paquetes DDD y AOIF; faltan enlaces autorizados y evidencia detallada para validar métricas, competencia, patentes, pipeline, gobierno corporativo y valoración.
+**Límite documental:** los registros DDD y AOIF están fechados o referidos a 2026-12-02, pero no incluyen enlaces a evidencia externa. Algunas descripciones de riesgos, catalizadores y escenarios están truncadas; las afirmaciones correspondientes deben verificarse antes de utilizarlas como hechos confirmados.
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[ABBV|AbbVie Inc.]], [[ABT|Abbott Laboratories]], [[AZN|AstraZeneca PLC]], [[BIIB|Biogen Inc.]], [[BMY|Bristol-Myers Squibb Company]], [[CAH|Cardinal Health, Inc.]], [[CVS|CVS Health Corporation]], [[DHR|Danaher Corporation]], [[GILD|Gilead Sciences, Inc.]], [[GSK|GSK plc]], [[JNJ|Johnson & Johnson]], [[LLY|Eli Lilly and Company]], [[MDT|Medtronic plc]], [[MRK|Merck & Co., Inc.]], [[NVS|Novartis AG]], [[PFE|Pfizer Inc.]], [[TMO|Thermo Fisher Scientific Inc.]], [[UNH|UnitedHealth Group Incorporated]], [[VRTX|Vertex Pharmaceuticals Incorporated]]
+- **Same Sector**: [[ABBV|AbbVie Inc.]], [[ABT|Abbott Laboratories]], [[AZN|AstraZeneca PLC]], [[BIIB|Biogen Inc.]], [[BMY|Bristol-Myers Squibb Company]], [[CAH|Cardinal Health, Inc.]], [[CVS|CVS Health Corporation]], [[DHR|Danaher Corporation]], [[GILD|Gilead Sciences, Inc.]], [[GSK|GSK plc]], [[JNJ|Johnson & Johnson]], [[LLY|Eli Lilly and Company]], [[MDT|Medtronic plc]], [[MRK|Merck & Co., Inc.]], [[NVS|Novartis AG]], [[PFE|Pfizer Inc.]], [[PHG|Koninklijke Philips N.V.]], [[TMO|Thermo Fisher Scientific Inc.]], [[UNH|UnitedHealth Group Incorporated]], [[VRTX|Vertex Pharmaceuticals Incorporated]]
 - **Same Industry**: [[ABBV|AbbVie Inc.]], [[AZN|AstraZeneca PLC]], [[BIIB|Biogen Inc.]], [[BMY|Bristol-Myers Squibb Company]], [[GILD|Gilead Sciences, Inc.]], [[GSK|GSK plc]], [[JNJ|Johnson & Johnson]], [[LLY|Eli Lilly and Company]], [[MRK|Merck & Co., Inc.]], [[NVS|Novartis AG]], [[PFE|Pfizer Inc.]]

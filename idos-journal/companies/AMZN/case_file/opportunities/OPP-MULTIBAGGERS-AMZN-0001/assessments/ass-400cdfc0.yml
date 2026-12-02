@@ -1,0 +1,28 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: RESEARCH_REQUIRED'
+- 'Market error: No se puede validar que exista un error de valoración: el rango de
+  analistas es una referencia observada, no una valoración intrínseca.'
+- 'Thesis: Amazon combina venta minorista, publicidad, suscripciones y AWS, según
+  la descripción empresarial del resumen financiero. La evidencia disponible registra
+  ingresos TTM de USD 797.455 millones, margen '
+generated_at: '2026-12-02T06:44:21.291569-03:00'
+id: ass-400cdfc0
+recommendation: REVIEW
+risks:
+- implicacion: La evidencia no permite atribuir el cambio a una causa concreta ni
+    evaluar su duración.
+  riesgo: FCF TTM de -USD 46.892 millones al 2026-09-30, tras FCF FY 2025 positivo
+    de USD 7.695 millones.
+- implicacion: No se pudo validar net_debt_ebitda por incompatibilidad de escala o
+    unidad entre los campos disponibles.
+  riesgo: Deuda neta reportada de USD 190.615 millones al 2026-09-30, calculada como
+    net_cash negativo en la fuente.
+- implicacion: No se pueden validar el mercado direccionable, la ventaja competitiva
+    o la eficiencia de asignación de capital.
+  riesgo: La evidencia no contiene datos de tamaño de mercado, penetración, cuota,
+    retornos sobre capital, dilución histórica ni desglose de reinversión.
+score: 65.11
+status: COMPLETED
+version: '3.0'

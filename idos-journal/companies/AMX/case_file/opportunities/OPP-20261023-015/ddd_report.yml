@@ -1,114 +1,250 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - El margen operativo del 19.68% indica eficiencia operativa superior al promedio
-    del sector.
-  - El crecimiento de ingresos del 4.04% sugiere expansión moderada pero sostenida.
-  - La diferencia entre precio actual y target medio implica un descuento del ~16%.
-  - FCF TTM = 9.55 B MXN (stockanalysis.com, 2026-09-30)
-  - Operating margin TTM = 19.68 % (stockanalysis.com, 2026-09-30)
-  - Revenue growth TTM = 4.04 % (stockanalysis.com, 2026-09-30)
-  - Current price = USD 24.83 (yfinance, 2026-11-19)
-  - Analyst target consensus mean = USD 29.5 (stockanalysis.com, 2026-11-19)
-  - Analyst target consensus low = USD 20.8 (stockanalysis.com, 2026-11-19)
-  - Analyst target consensus high = USD 35.0 (stockanalysis.com, 2026-11-19)
+  - La escala de red, las marcas y la integración de servicios podrían sustentar barreras
+    de entrada y resiliencia, pero no están cuantificadas aquí.
+  - El descuento de la cotización frente al objetivo medio observado puede reflejar
+    riesgos regulatorios, competitivos, de capital o de mercado; no se puede identificar
+    cuál explica el precio.
+  - La generación de caja reportada puede apoyar inversión, dividendos o desapalancamiento,
+    pero no es posible evaluar su suficiencia sin datos comparables de deuda, capex
+    y vencimientos.
+  - Las probabilidades asignadas a catalizadores son estimaciones analíticas y no
+    probabilidades calibradas.
+  - 'FCF TTM reportado: 9.160.000.000 en la unidad provider_financial_currency; campo
+    fcf, StockAnalysis, periodo terminado 2026-09-30, observado 2026-12-01. Es un
+    valor de fuente única y no está documentado como ajustado.'
+  - 'Margen operativo TTM reportado: 19,68%; campo operating_margin_pct, StockAnalysis,
+    periodo terminado 2026-09-30, observado 2026-12-01. La observación seleccionada
+    es de fuente única.'
+  - 'Crecimiento de ingresos TTM reportado: 4,04%; campo revenue_growth_pct, StockAnalysis,
+    periodo terminado 2026-09-30, observado 2026-12-01. La observación seleccionada
+    es de fuente única.'
+  - 'Cotización observada: USD 24,58 al 2026-12-01; current_quote, yfinance.'
+  - 'Consenso observado de objetivos: mínimo USD 20,80, media y mediana USD 29,50
+    y máximo USD 35,00 al 2026-12-02; analyst_target_consensus, fuentes stockanalysis
+    y yfinance.'
   preguntas_abiertas:
-  - ¿Cuál es el nivel actual de deuda neta y su ratio deuda/EBITDA?
-  - ¿Cuál es el CAPEX proyectado para los próximos 2‑3 años?
-  - ¿Existen litigios regulatorios pendientes que puedan impactar significativamente
-    los ingresos?
-  - ¿Cuál es la exposición exacta al tipo de cambio MXN‑USD en los ingresos y deuda?
-catalizadores_previos: &id001 []
-clasificacion_oportunidad:
-  categoria: quality_at_fair_price
-  categorias_descartadas: compounder, compounder_castigado, turnaround, deep_value,
-    ciclica, special_situation, distressed, hype, value_trap
-  justificacion: América Móvil posee un modelo de negocio con fuerte moat en telecomunicaciones
-    latinoamericanas, generación de flujo de caja libre robusta (FCF 9.55 B MXN) y
-    márgenes operativos sólidos (≈19.7%). La valoración actual (USD 24.83) está por
-    debajo del consenso de analistas (USD 29.5) pero no muestra una gran brecha que
-    justifique una etiqueta de deep value o compounder castigado. Por tanto, se considera
-    un negocio de alta calidad a precio razonable.
-comparativa_catalizadores: []
-dominio_business_quality:
-  analisis: Presencia dominante en México y varios países de América Latina, infraestructura
-    de red propia, alta retención de clientes y barreras de entrada elevadas por licencias
-    de espectro y costos de capital.
-  rating: excepcional
-dominio_catalizadores:
+  - ¿Cuál es la deuda neta, el calendario de vencimientos, el coste efectivo de deuda,
+    la cobertura de intereses y la liquidez disponible?
+  - ¿Cómo evolucionan ingresos, margen, capex, FCF y retorno sobre capital por país
+    y por segmento?
+  - ¿Qué parte del FCF reportado corresponde a inversión recurrente, capital de trabajo,
+    partidas extraordinarias o ajustes del proveedor?
+  - ¿Cuál es el estado verificable de multas, restricciones, procesos regulatorios
+    y medidas competitivas en México?
+  - ¿Qué evidencia primaria permite evaluar asignación de capital, remuneración y
+    alineación de la dirección?
+  - ¿Cuál es la concentración efectiva de proveedores de red y nube y qué controles
+    existen sobre ciberseguridad, privacidad y continuidad?
+  - ¿Qué supuestos de beneficios, deuda y coste de capital sustentan una valoración
+    propia frente a los objetivos de analistas?
+catalizadores_previos: &id001
 - descripcion: Acuerdo regulatorio que reduzca multas o restricciones operativas en
     México
+  generated_at: '2026-11-19T18:48:29.293554-03:00'
   horizonte: medio
   impacto: alto
   nivel_confianza: medio
-  probabilidad_pct: 45
+  opp_id: OPP-20261023-015
+  probabilidad_anterior: 45
 - descripcion: Refinanciamiento de deuda a tasas más bajas
+  generated_at: '2026-11-19T18:48:29.293554-03:00'
   horizonte: medio
   impacto: alto
   nivel_confianza: medio
-  probabilidad_pct: 40
+  opp_id: OPP-20261023-015
+  probabilidad_anterior: 40
 - descripcion: Lanzamiento exitoso de servicios de datos y cloud en América Latina
+  generated_at: '2026-11-19T18:48:29.293554-03:00'
   horizonte: largo
   impacto: medio
   nivel_confianza: bajo
+  opp_id: OPP-20261023-015
+  probabilidad_anterior: 35
+- descripcion: ''
+  generated_at: '2026-11-21T14:24:00.881163-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-AMX
+  probabilidad_anterior: null
+- descripcion: ''
+  generated_at: '2026-11-21T14:24:00.881163-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-AMX
+  probabilidad_anterior: null
+clasificacion_oportunidad:
+  categoria: quality_at_fair_price
+  categorias_descartadas: 'Compounder y compounder_castigado: la información disponible
+    no permite verificar la durabilidad de la rentabilidad, la reinversión incremental
+    ni que la acción esté temporalmente fuera de favor. Deep value: no hay múltiplos
+    actuales suficientemente trazables para establecer una infravaloración por activos
+    o beneficios. Turnaround: no se aportó evidencia de deterioro operativo ni de
+    un plan de recuperación. Cíclica: la exposición macroeconómica existe como riesgo
+    inferido, pero no basta para clasificar el modelo como intrínsecamente cíclico.
+    Special situation: no se documenta una operación corporativa material. Distressed:
+    no hay evidencia disponible de insolvencia. Hype: no es una tesis de crecimiento
+    especulativo según la descripción del negocio. Value trap: no puede afirmarse
+    destrucción estructural de valor con los datos disponibles.'
+  justificacion: América Móvil es un operador integrado de telecomunicaciones con
+    escala, redes y marcas establecidas, características compatibles con un negocio
+    de calidad. Sin embargo, la evidencia financiera disponible es insuficiente para
+    demostrar que su moat y rentabilidad justifiquen una valoración con descuento.
+    La cotización observada de USD 24,58 está por debajo del objetivo medio de analistas
+    de USD 29,50, pero ese consenso no constituye una valoración independiente ni
+    garantiza convergencia.
+comparativa_catalizadores:
+- delta_pct: -10
+  descripcion: Acuerdo regulatorio que reduzca multas o restricciones operativas en
+    México
+  estado: vigente
+  nota_comparacion: No se aportó evidencia primaria nueva que permita darlo por cumplido
+    o desestimado. Se mantiene como posibilidad, pero la probabilidad analítica baja
+    por falta de verificación del avance.
+  probabilidad_actual: 35
+  probabilidad_anterior: 45
+- delta_pct: -10
+  descripcion: Refinanciamiento de deuda a tasas más bajas
+  estado: vigente
+  nota_comparacion: No se recibieron datos de refinanciamientos, vencimientos o coste
+    de deuda que confirmen progreso. Se conserva como catalizador potencial con menor
+    probabilidad por falta de evidencia.
+  probabilidad_actual: 30
+  probabilidad_anterior: 40
+- delta_pct: -10
+  descripcion: Lanzamiento exitoso de servicios de datos y cloud en América Latina
+  estado: vigente
+  nota_comparacion: No se aportaron métricas de lanzamiento, clientes, ingresos ni
+    rentabilidad que permitan confirmar éxito. El catalizador sigue siendo posible,
+    pero su confianza permanece baja.
+  probabilidad_actual: 25
+  probabilidad_anterior: 35
+dominio_business_quality:
+  analisis: La descripción disponible presenta a AMX como operador integrado de servicios
+    móviles, fijos, voz, datos e interconexión, con marcas reconocidas y operación
+    en Latinoamérica y otros mercados. La escala de red, los costes de despliegue
+    y la relación con clientes podrían constituir barreras de entrada, pero su magnitud
+    y ventaja económica no están cuantificadas en la evidencia aportada. La presión
+    competitiva, la sustitución tecnológica y la regulación pueden limitar la capacidad
+    de monetizar esas ventajas.
+  rating: buena
+dominio_catalizadores:
+- descripcion: Acuerdo o cambio regulatorio verificable que reduzca multas, restricciones
+    operativas o incertidumbre regulatoria en México.
+  horizonte: medio
+  impacto: alto
+  nivel_confianza: bajo
   probabilidad_pct: 35
+- descripcion: Refinanciamiento de deuda a tasas más bajas y con mejora demostrable
+    del coste financiero.
+  horizonte: medio
+  impacto: medio
+  nivel_confianza: bajo
+  probabilidad_pct: 30
+- descripcion: Crecimiento rentable y verificable de servicios de datos, nube o centros
+    de datos en América Latina.
+  horizonte: largo
+  impacto: medio
+  nivel_confianza: bajo
+  probabilidad_pct: 25
 dominio_esg_supply_chain:
-  analisis: No se identifican riesgos ESG críticos en la evidencia disponible. La
-    empresa opera en sectores regulados con requisitos de cobertura de infraestructura
-    y responsabilidad social.
-  rating: bajo_riesgo
+  analisis: Como operador de telecomunicaciones, AMX depende de redes, energía, equipos,
+    software y proveedores tecnológicos; esa dependencia y los riesgos de continuidad,
+    ciberseguridad, privacidad, consumo energético y residuos electrónicos son inferencias
+    sectoriales, no eventos específicos verificados sobre la compañía en esta evidencia.
+    No se proporcionó análisis de concentración de proveedores, auditorías ESG ni
+    métricas comparables.
+  rating: medio_riesgo
 dominio_financial_health:
-  analisis: FCF TTM de 9.55 B MXN y margen operativo de 19.68% indican generación
-    de caja robusta. No se dispone de datos de deuda en la evidencia proporcionada,
-    lo que impide una evaluación completa del apalancamiento, pero los flujos de caja
-    sugieren capacidad de servicio de deuda.
-  rating: fuerte
+  analisis: La observación seleccionada de StockAnalysis reporta FCF TTM de 9.160
+    millones en la moneda financiera del proveedor, con periodo terminado el 2026-09-30.
+    La misma fuente reporta margen operativo TTM de 19,68% y crecimiento de ingresos
+    TTM de 4,04% al mismo cierre. Son datos de fuente única; no se aportan aquí valores
+    verificables de deuda neta, vencimientos, liquidez, cobertura de intereses, capex
+    ni conciliación del flujo de caja. Por ello no es posible concluir que el balance
+    sea fuerte ni calificar ese FCF como ajustado.
+  rating: adecuada
 dominio_growth:
-  analisis: Crecimiento de ingresos TTM del 4.04% refleja expansión moderada en mercados
-    maduros. El potencial de crecimiento futuro dependerá de la penetración de servicios
-    de datos y de la expansión de ofertas de valor añadido.
+  analisis: La observación de StockAnalysis registra crecimiento de ingresos TTM de
+    4,04% al 2026-09-30; es una observación de fuente única y no constituye por sí
+    sola una previsión. La demanda de datos, conectividad y servicios empresariales
+    puede apoyar el crecimiento, pero no se aportan datos verificables de clientes,
+    ARPU, churn, crecimiento orgánico por país ni rentabilidad de iniciativas de nube
+    o centros de datos.
   rating: moderado
 dominio_management:
-  analisis: El equipo directivo ha mantenido una política de inversión en infraestructura
-    y expansión regional, alineada con la generación de flujo de caja. No se observan
-    señales de mala asignación de capital en la información disponible.
-  rating: bueno
+  analisis: La evidencia recibida no incluye información primaria suficiente para
+    evaluar asignación de capital, decisiones de inversión, remuneración, propiedad
+    accionaria o cumplimiento de objetivos de la dirección. La calificación refleja
+    incertidumbre documental, no una conclusión de desempeño deficiente.
+  rating: regular
 dominio_riesgos:
 - impacto: alto
   probabilidad: media
-  riesgo: Regulatorio en México y otros mercados latinoamericanos
+  riesgo: Cambios regulatorios, obligaciones de competencia, sanciones o restricciones
+    operativas en mercados relevantes, particularmente México.
+- impacto: alto
+  probabilidad: media
+  riesgo: Competencia en precios, pérdida de clientes o presión sobre ingresos por
+    usuario y márgenes.
+- impacto: alto
+  probabilidad: media
+  riesgo: Inversión intensiva en redes y tecnología que reduzca la caja disponible
+    o produzca retornos inferiores al coste de capital.
 - impacto: medio
   probabilidad: media
-  riesgo: Exposición al tipo de cambio MXN‑USD
+  riesgo: Exposición a monedas, inflación, tasas de interés y condiciones macroeconómicas
+    distintas entre países.
 - impacto: alto
-  probabilidad: alta
-  riesgo: Endeudamiento no visible en la evidencia
+  probabilidad: media
+  riesgo: Ciberataques, interrupciones de servicio, vulneraciones de privacidad o
+    dependencia de proveedores críticos.
+- impacto: alto
+  probabilidad: baja
+  riesgo: Deterioro de solvencia o refinanciamiento desfavorable; no puede cuantificarse
+    sin datos de deuda, vencimientos y liquidez.
 error_mercado:
   catalizador_cambio:
-    descripcion: Resolución favorable de disputas regulatorias en México y mejora
-      de la cobertura de deuda mediante refinanciamiento a tasas más bajas.
+    descripcion: Una mejora verificable del marco regulatorio en México, acompañada
+      por reducción de restricciones o incertidumbre y evidencia de que se traduce
+      en mejores resultados operativos.
     horizonte: medio
     impacto: alto
-    probabilidad_pct: 45
-  conclusion_error_valoracion: SI
-  consenso_actual: Los analistas estiman un precio objetivo medio de USD 29.5 (rango
-    20.8‑35.0), lo que implica que el mercado está descontando aproximadamente un
-    16% respecto al nivel esperado por el consenso.
-  hipotesis_contraria: El mercado podría estar sobrevalorando riesgos regulatorios
-    en México y América Latina, la exposición a la volatilidad del tipo de cambio
-    MXN‑USD y la carga de deuda no divulgada. Estos factores podrían estar inflando
-    la percepción de riesgo y manteniendo el precio bajo, pese a los sólidos flujos
-    de caja y márgenes.
-  razonamiento: La diferencia entre el precio actual y el consenso sugiere un descuento
-    que no está plenamente justificado por los fundamentos financieros verificables.
-    Si los riesgos percibidos se mitigan, el precio podría revaluarse hacia el rango
-    medio‑alto del consenso.
-generated_at: '2026-11-19T18:48:29.293554-03:00'
+    probabilidad_pct: 35
+  conclusion_error_valoracion: INCIERTO
+  consenso_actual: La cotización observada fue USD 24,58 al 2026-12-01. El consenso
+    de objetivos observado al 2026-12-02 registra mínimo USD 20,80, media y mediana
+    USD 29,50, y máximo USD 35,00. El precio está entre el mínimo y la media del rango
+    de objetivos. Sin múltiplos comparables, beneficios por acción, deuda neta y trayectoria
+    histórica suficientemente detallados en la evidencia recibida, no es posible afirmar
+    qué escenario de crecimiento o rentabilidad descuentan los múltiplos actuales.
+  hipotesis_contraria: El mercado podría estar descontando correctamente riesgos persistentes
+    de regulación, competencia, intensidad de capital y exposición a varias monedas
+    y jurisdicciones. La hipótesis contraria es que la escala de red, la base de clientes
+    y la combinación de servicios móviles y fijos sostengan caja y resiliencia mejor
+    de lo que refleje el precio. Esta posibilidad es una inferencia, no un hecho verificado
+    en la evidencia financiera proporcionada.
+  razonamiento: 'La diferencia entre la cotización y el consenso de objetivos sugiere
+    potencial alcista según las referencias observadas, pero no demuestra un error
+    de valoración: los objetivos no son precios garantizados ni una valoración independiente.
+    No se dispone aquí de un análisis verificable de múltiplos, deuda, coste de capital,
+    inversión requerida o valoración por segmentos. En pensamiento de segundo nivel,
+    la pregunta decisiva es si los riesgos regulatorios y de intensidad de capital
+    están sobredescontados o si el consenso está subestimando su persistencia; la
+    evidencia aportada no permite resolverlo.'
+generated_at: '2026-12-02T06:39:34.309864-03:00'
 integridad_tesis:
   flags: []
-  reason: ''
+  reason: No se aportó evidencia nueva que demuestre pérdida del moat, destrucción
+    de capital por la dirección, fin estructural del crecimiento, fraude, insolvencia,
+    riesgo regulatorio extremo, operación inviable, riesgo de exclusión de cotización
+    o disfunción severa del mercado. La falta de datos suficientes genera preguntas
+    de diligencia, no prueba de que la tesis se haya vulnerado.
   thesis_active: true
-opinion_valoracion: infravalorado
+opinion_valoracion: justo
 opp_id: OPP-20261023-015
 prompt_inputs:
   business_model: América Móvil, S.A.B. de C.V. provides telecommunications services
@@ -138,16 +274,16 @@ prompt_inputs:
   insider_ownership: 0
   name: América Móvil, S.A.B. de C.V.
   operating_margin: 19.68
-  pe_ratio: 15.47
+  pe_ratio: 15.95
   products: ''
   revenue: 54010000000.0
   revenue_growth: 4.04
-  roic: 11.68
+  roic: 11.39
   sector: Communication Services
   ticker: AMX
 ratios_investigados: []
 research_input_snapshot:
-  analysis_as_of_date: '2026-11-19'
+  analysis_as_of_date: '2026-12-02'
   business_model: América Móvil, S.A.B. de C.V. provides telecommunications services
     in Latin America and internationally. It offers wireless and fixed-line voice
     services, including airtime, local, domestic, and international long-distance
@@ -171,13 +307,317 @@ research_input_snapshot:
     based in Mexico City, Mexico.
   capital_allocation: N/A
   ceo_tenure: 0
-  current_price: 24.829999923706055
-  current_price_as_of_date: '2026-11-19'
+  current_price: 24.579999923706055
+  current_price_as_of_date: '2026-12-01'
   current_price_source: yfinance
   debt_maturity_profile: N/A
   debt_to_equity: 0.015
   excess_return_roic_wacc: null
-  existing_wiki: ''
+  existing_wiki: '## 1. Visión General de la Compañía
+
+
+    América Móvil, S.A.B. de C.V. (AMX) es una empresa de telecomunicaciones que presta
+    servicios móviles y fijos, voz, datos y servicios de valor añadido. El material
+    de investigación la describe como operador integrado con actividad en Latinoamérica
+    y mercados internacionales, y menciona marcas como Telcel, Telmex e Infinitum.
+    [AOIF, pasos 1 y 3; DDD, tesis de inversión]
+
+
+    La cadena de valor descrita comprende el desarrollo y mantenimiento de redes,
+    la adquisición de espectro y licencias, y la operación de servicios de conectividad.
+    Entre sus productos se citan voz móvil y fija e internet de banda ancha mediante
+    fibra y redes móviles. Los segmentos mencionados incluyen consumidores residenciales
+    y pequeñas y medianas empresas. [AOIF, paso 1]
+
+
+    **Alcance de la evidencia:** los inputs no aportan desgloses por país ni fuentes
+    primarias enlazadas para comprobar el alcance geográfico, la composición de los
+    ingresos o las cifras operativas. Por ello, esas descripciones deben considerarse
+    información reportada por los análisis suministrados, no una verificación independiente.
+    [DDD, calidad de evidencia]
+
+
+    ## 2. Modelo de Negocio y Posición Competitiva
+
+
+    Los ingresos dependerían de la prestación de servicios de conectividad móvil y
+    fija, voz, datos y servicios de valor añadido. La investigación también identifica
+    oportunidades vinculadas al crecimiento de servicios de datos y al despliegue
+    de 5G, junto con presión de precios en algunos mercados. [AOIF, pasos 1 y 3]
+
+
+    AOIF caracteriza la posición competitiva como líder y el moat como amplio, atribuyéndolo
+    a una red extensa, espectro, marcas consolidadas y barreras regulatorias. Estas
+    valoraciones son hipótesis del análisis AOIF; el paquete no incluye datos comparables
+    de cuota de mercado, precios, churn, penetración, calidad de red o retornos sobre
+    capital que permitan verificarlas. [AOIF, paso 3; DDD, dominio business quality]
+
+
+    La dinámica competitiva incluye presión potencial sobre precios y regulación de
+    tarifas y del acceso a infraestructura. Como referencias sectoriales incluidas
+    en la wiki existente, pueden consultarse [[TEO]], [[VOD]] y [[VZ]]; los inputs
+    no ofrecen comparaciones directas de resultados, mercados o posicionamiento entre
+    estas compañías y AMX.
+
+
+    ## 3. Perfil Financiero
+
+
+    Las cifras siguientes se transcriben de los análisis recibidos. No se proporcionaron
+    enlaces admisibles ni conciliaciones con estados financieros; deben tratarse como
+    métricas reportadas, no como cifras verificadas independientemente.
+
+
+    | Métrica | Valor reportado | Periodo / referencia | Fuente en los inputs y limitaciones
+    |
+
+    |---|---:|---|---|
+
+    | Crecimiento de ingresos | 4,04% | Periodo no especificado | AOIF, paso 2. No
+    se identifica periodo, moneda ni método de cálculo. |
+
+    | Margen operativo | 19,68% | Periodo no especificado | AOIF, paso 2. Sin definición
+    ni conciliación. |
+
+    | Conversión a FCF | 68% | Periodo no especificado | AOIF, paso 2. No se especifica
+    fórmula ni base de comparación. |
+
+    | ROIC | 11,68% | Periodo no especificado | AOIF, paso 2. Sin metodología ni fuente
+    primaria. |
+
+    | Deuda total y caja/inversiones | Se reportan cifras, no reproducidas en el paquete
+    | 2026-09-30 | DDD indica que existen datos de Stock Analysis, pero no facilita
+    los importes ni una URL admisible. |
+
+    | Current ratio | 0,75x | 2026-09-30 | DDD atribuye el dato a Stock Analysis;
+    señala que no cruza el umbral configurado de 0,5x. No es una conclusión sobre
+    suficiencia de liquidez. |
+
+    | Deuda neta / EBITDA | No disponible | — | DDD: falta URL admisible y hay incompatibilidad
+    de escalas o periodos. |
+
+    | CAGR de ingresos a 3 años | No disponible | — | DDD: se reporta un historial,
+    pero sin fuente verificable para calcularlo. |
+
+    | Crecimiento de FCF | No disponible | — | DDD: historial no reconciliado y sin
+    fuente admisible. |
+
+    | Dilución interanual | No disponible | — | DDD: falta historial comparable de
+    acciones diluidas con fuente admitida. |
+
+
+    AOIF también reporta EV/EBITDA de 6,12x, FCF yield de 5,2% y PER de 15,6x, pero
+    no especifica fecha, precio de referencia, periodo financiero, definición ni fuente.
+    No deben compararse directamente con otras métricas hasta reconciliar esos datos.
+    [AOIF, paso 6]
+
+
+    **Estructura de capital:** DDD identifica el apalancamiento como un riesgo, pero
+    no permite determinar su nivel con un ratio net debt/EBITDA verificable. AOIF
+    también menciona deuda neta elevada y exposición a tipos de cambio como riesgos,
+    sin cuantificarlos. [DDD, dominio de riesgos; AOIF, paso 5]
+
+
+    ## 4. Management y Gobierno Corporativo
+
+
+    AOIF califica la calidad del management como buena, la asignación de capital como
+    creadora de valor y el alineamiento de insiders como moderado. El paquete no proporciona
+    nombres de directivos, historial de ejecución, métricas de remuneración, propiedad
+    accionaria de insiders ni composición del consejo. Por tanto, esas calificaciones
+    no se pueden corroborar con la evidencia disponible. [AOIF, paso 4; DDD, calidad
+    de evidencia]
+
+
+    ## 5. Tesis de Inversión
+
+
+    **Caso alcista — hipótesis pendiente de validación**
+
+
+    - La escala de la red, el espectro y las marcas Telcel, Telmex e Infinitum podrían
+    respaldar la prestación de servicios de conectividad en mercados clave. AOIF describe
+    estos elementos como fuentes de ventaja competitiva, pero no aporta métricas operativas
+    comparables para demostrar la magnitud o durabilidad del moat. [AOIF, pasos 1
+    y 3]
+
+    - El crecimiento de datos y el despliegue de 5G podrían crear oportunidades de
+    ingresos, sujeto a la demanda, la inversión requerida y la competencia local.
+    [AOIF, paso 3]
+
+    - AOIF reporta crecimiento de ingresos de 4,04%, margen operativo de 19,68%, conversión
+    a FCF de 68% y ROIC de 11,68%. Sin fechas, definiciones ni conciliaciones, estas
+    cifras son indicios para investigar, no evidencia suficiente para confirmar una
+    tendencia financiera favorable. [AOIF, paso 2]
+
+    - Como referencias de mercado, DDD reporta una cotización de USD 25,115 al 2026-11-20
+    y un consenso medio de USD 29,50 al 2026-11-21, dentro de un rango de USD 20,80
+    a USD 35,00. La diferencia frente al promedio no demuestra por sí sola que AMX
+    esté infravalorada: los objetivos de analistas no equivalen a una valoración intrínseca.
+    [DDD, error de mercado]
+
+
+    **Conclusión provisional:** el negocio presenta características que podrían justificar
+    una investigación adicional, pero la oportunidad no está validada. DDD clasifica
+    el caso como «Research requerido; oportunidad no validada» y asigna un score general
+    de 42, sin que se suministre una metodología para interpretar ese score. [DDD,
+    clasificación de oportunidad]
+
+
+    ## 6. Riesgos y Contra-Tesis
+
+
+    - **Regulación:** cambios en tarifas o condiciones de acceso a infraestructura
+    podrían afectar ingresos, márgenes o retornos. AOIF califica el impacto como alto
+    y la probabilidad como media, sin cuantificar la exposición por país. [AOIF, paso
+    5]
+
+    - **Apalancamiento y divisas:** la deuda neta elevada y la exposición a tipos
+    de cambio se señalan como riesgos. DDD no permite verificar el ratio net debt/EBITDA
+    ni evaluar la sensibilidad a tasas o monedas. [AOIF, paso 5; DDD, dominio de riesgos]
+
+    - **Liquidez:** el current ratio reportado de 0,75x requiere análisis junto con
+    vencimientos, flujo de caja y acceso a financiación. El dato está por encima del
+    umbral de 0,5x configurado en DDD, pero no determina por sí mismo la suficiencia
+    de liquidez. [DDD, risk flags]
+
+    - **Inversión y competencia:** la expansión o mantenimiento de redes puede requerir
+    inversión sustancial; el paquete no cuantifica capex ni su retorno. La presión
+    de precios señalada por AOIF podría limitar la rentabilidad. [AOIF, pasos 1 y
+    3; DDD, hipótesis contraria]
+
+    - **Calidad de datos:** las métricas reportadas carecen de URL admitidas, periodos
+    claramente definidos o conciliaciones. Las discrepancias de escala y periodo impiden
+    validar ratios clave. [DDD, ratios investigados]
+
+
+    **Contra-tesis:** la cotización podría reflejar riesgos de deuda, reinversión
+    y competencia que no pueden cuantificarse con la evidencia suministrada. Tampoco
+    hay datos suficientes para establecer si la posición de mercado y los retornos
+    justifican las valoraciones reportadas. [DDD, error de mercado y dominio business
+    quality]
+
+
+    **Falsadores y pruebas relevantes:** DDD identifica como posibles falsadores estados
+    financieros y conciliaciones verificables que contradigan las cifras reportadas,
+    y datos comparables por país que revelen deterioro persistente en ingresos, suscriptores,
+    precios, inversión o competencia. [DDD, falsadores]
+
+
+    ## 7. Catalizadores y Timeline
+
+
+    | Evento | Fecha esperada | Posible impacto | Estado de la evidencia |
+
+    |---|---|---|---|
+
+    | Próxima actualización de resultados | No disponible | Podría actualizar la evaluación
+    de crecimiento, márgenes, FCF, deuda y capex. | DDD indica que no se proporcionó
+    una fecha verificable de publicación. |
+
+    | Revisión de expectativas de analistas | Sin fecha definida | Podría cambiar
+    el consenso y el rango de objetivos. | DDD observa un consenso al 2026-11-21,
+    pero no aporta cambios históricos de estimaciones ni sus fundamentos. |
+
+    | Regulación de tarifas y acceso a infraestructura | Sin fecha definida | Podría
+    afectar precios, costes y condiciones competitivas. | Riesgo descrito por AOIF;
+    no se aportan eventos regulatorios fechados. |
+
+    | Despliegue de 5G y evolución de datos | Sin fecha definida | Podría requerir
+    inversión y habilitar servicios o ingresos adicionales. | Oportunidad sectorial
+    descrita por AOIF, sin hitos o presupuestos verificables. |
+
+
+    No se identifican catalizadores fechados y verificables en los inputs. Los escenarios
+    para el 2027-11-20 utilizan los extremos del rango de objetivos de analistas como
+    anclas, no como precios objetivo derivados de una valoración propia. [DDD, catalizadores
+    y análisis de escenarios]
+
+
+    ## 8. Marco de Valoración
+
+
+    **Referencias disponibles, no valoración validada**
+
+
+    - DDD reporta cotización de USD 25,115 al 2026-11-20 y consenso medio de USD 29,50
+    al 2026-11-21, con rango de USD 20,80–35,00. La cotización se encuentra dentro
+    del rango observado. [DDD, error de mercado]
+
+    - AOIF estima un valor intrínseco de USD 28,50 por acción y califica el margen
+    de seguridad como «adecuado». No proporciona metodología, supuestos, fecha de
+    datos ni cálculo reproducible; por ello, esta cifra no puede validarse ni reconciliarse
+    con el consenso de analistas. [AOIF, paso 6]
+
+    - Los escenarios bear y bull de USD 20,80 y USD 35,00, respectivamente, son extremos
+    del rango de objetivos reportado, no estimaciones propias basadas en proyecciones
+    de negocio. El paquete no modela ingresos, márgenes, inversión ni múltiplos futuros.
+    [DDD, análisis de escenarios]
+
+
+    **Metodología a aplicar cuando haya datos suficientes:** contrastar una valoración
+    basada en flujo de caja libre con una valoración relativa mediante múltiplos operativos,
+    y reconciliar valor de empresa, deuda neta, acciones diluidas, moneda y periodo
+    financiero. Los inputs actuales no permiten ejecutar este análisis de forma reproducible.
+
+
+    **Sensibilidades pendientes:** crecimiento por país y segmento; márgenes y conversión
+    a FCF; capex; coste de capital y tipos de cambio; deuda neta; y múltiplos terminales
+    o comparables. No se puede cuantificar una sensibilidad fiable sin esos datos.
+
+
+    ## 9. Preguntas Abiertas y Agenda de Investigación
+
+
+    1. ¿Cuáles son los ingresos, suscriptores, precios, churn, capex y cuota de mercado
+    por país y segmento?
+
+    2. ¿Qué fuentes primarias y conciliaciones sustentan las cifras financieras reportadas,
+    y qué periodos, monedas y escalas utiliza cada métrica?
+
+    3. ¿Cuál es la deuda neta, su calendario de vencimientos y su exposición a tipos
+    de interés y monedas? ¿Puede calcularse net debt/EBITDA con datos comparables?
+
+    4. ¿Cuál es la evolución histórica comparable del FCF, la conversión de caja,
+    el ROIC y las acciones diluidas?
+
+    5. ¿Qué evidencia cuantitativa respalda la ventaja competitiva atribuida a la
+    red, el espectro y las marcas? ¿Cómo varía por país?
+
+    6. ¿Qué inversiones requiere el despliegue y mantenimiento de redes, incluido
+    5G, y qué retornos generan?
+
+    7. ¿Qué cambios regulatorios concretos podrían afectar tarifas o acceso a infraestructura,
+    y en qué mercados?
+
+    8. ¿Cómo se calculó el valor intrínseco de USD 28,50 por acción reportado por
+    AOIF, y cómo se concilia con los objetivos de analistas?
+
+    9. ¿Cuáles son los incentivos, la propiedad accionaria de insiders, la composición
+    del consejo y el historial de asignación de capital?
+
+    10. ¿Cuál es la fecha verificable de la próxima publicación de resultados y qué
+    cambios recientes hubo en las estimaciones de analistas?
+
+
+    **Estado de investigación:** no hay hechos financieros incluidos en el paquete
+    con una fuente primaria enlazada y verificable. Las métricas de AOIF y las referencias
+    atribuidas a Stock Analysis deben reconciliarse antes de usarse para una conclusión
+    de inversión.
+
+
+    ---
+
+
+    ## Related Companies
+
+
+    - **Same Sector**: [[EA|Electronic Arts Inc]], [[GOOGL|Alphabet Inc.]], [[JOYY|JOYY
+    Inc.]], [[PSO|Pearson plc]], [[ROKU|Roku, Inc.]], [[TEO|Telecom Argentina S.A.]],
+    [[VOD|Vodafone Group Public Limited Company]], [[VZ|Verizon Communications Inc.]]
+
+    - **Same Industry**: [[TEO|Telecom Argentina S.A.]], [[VOD|Vodafone Group Public
+    Limited Company]], [[VZ|Verizon Communications Inc.]]'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": "MXN", "field_sources":
     {"analyst_consensus": ["stockanalysis.com"], "asset_type": ["yfinance"], "avg_dollar_volume_usd":
@@ -223,14 +663,14 @@ research_input_snapshot:
     "total_debt_history": ["stockanalysis.com"], "url": ["stockanalysis.com"], "volume_avg":
     ["stockanalysis.com"], "volume_history": ["yfinance"]}, "observations": {"fcf":
     {"currency": null, "non_comparable_reason": null, "non_comparable_values": {},
-    "observed_at": "2026-11-01T10:16:53.173303+00:00", "period_end_date": "2026-09-30",
+    "observed_at": "2026-12-01T20:44:34.186636+00:00", "period_end_date": "2026-09-30",
     "period_status": "SINGLE_SOURCE", "period_type": "TTM", "provider_period_end_timestamp":
     null, "selected_source": "stockanalysis.com", "source_metadata": {"stockanalysis.com":
     {"currency": null, "period_end_date": "2026-09-30", "period_type": "TTM", "source_url":
     "https://stockanalysis.com/stocks/AMX/statistics/", "unit": "provider_financial_currency"}},
-    "unit": "provider_financial_currency", "values": {"stockanalysis.com": 9550000000.0}},
+    "unit": "provider_financial_currency", "values": {"stockanalysis.com": 9160000000.0}},
     "operating_margin_pct": {"currency": null, "non_comparable_reason": "missing_period_unit_or_cutoff",
-    "non_comparable_values": {"yfinance": 22.787}, "observed_at": "2026-11-01T10:16:53.173303+00:00",
+    "non_comparable_values": {"yfinance": 19.681999}, "observed_at": "2026-12-01T20:44:34.186636+00:00",
     "period_end_date": "2026-09-30", "period_status": "SINGLE_SOURCE", "period_type":
     "TTM", "provider_period_end_timestamp": null, "selected_source": "stockanalysis.com",
     "source_metadata": {"stockanalysis.com": {"currency": null, "period_end_date":
@@ -239,14 +679,14 @@ research_input_snapshot:
     "2026-09-30", "period_type": "PROVIDER_REPORTED_UNSPECIFIED", "unit": "percentage_points"}},
     "unit": "percentage_points", "values": {"stockanalysis.com": 19.68}}, "revenue_growth_pct":
     {"currency": null, "non_comparable_reason": "missing_period_unit_or_cutoff", "non_comparable_values":
-    {"yfinance": 7.6}, "observed_at": "2026-11-01T10:16:53.173303+00:00", "period_end_date":
+    {"yfinance": 7.6}, "observed_at": "2026-12-01T20:44:34.186636+00:00", "period_end_date":
     "2026-09-30", "period_status": "SINGLE_SOURCE", "period_type": "TTM", "provider_period_end_timestamp":
     null, "selected_source": "stockanalysis.com", "source_metadata": {"stockanalysis.com":
     {"currency": null, "period_end_date": "2026-09-30", "period_type": "TTM", "source_url":
     "https://stockanalysis.com/stocks/amx/financials/", "unit": "percentage_points"},
     "yfinance": {"currency": null, "period_end_date": "2026-09-30", "period_type":
     "PROVIDER_REPORTED_UNSPECIFIED", "unit": "percentage_points"}}, "unit": "percentage_points",
-    "values": {"stockanalysis.com": 4.04}}}, "observed_at": "2026-11-19T19:15:35.577319+00:00",
+    "values": {"stockanalysis.com": 4.04}}}, "observed_at": "2026-12-02T08:22:30.542735+00:00",
     "period_end": "2026-09-30", "sources_used": ["stockanalysis.com", "yfinance"]}'
   geography: ''
   insider_ownership: 0
@@ -266,16 +706,16 @@ research_input_snapshot:
     and other wireless entertainment
   revenue: 54010000000.0
   revenue_growth: 4.04
-  roic: 11.68
+  roic: 11.39
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    35.0, "low": 20.8, "mean": 29.5, "median": 29.5, "observed_at": "2026-11-19T18:48:20.696117-03:00",
-    "sources": [{"as_of_date": "2026-11-19", "name": "stockanalysis", "observed_at":
-    "2026-11-19T18:48:20.696117-03:00", "observed_date": "2026-11-19", "target_price":
+    35.0, "low": 20.8, "mean": 29.5, "median": 29.5, "observed_at": "2026-12-02T06:39:05.518691-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T06:39:05.518691-03:00", "observed_date": "2026-12-02", "target_price":
     29.5, "url": "https://stockanalysis.com/stocks/amx/forecast/"}, {"as_of_date":
-    "2026-11-19", "name": "yfinance", "observed_at": "2026-11-19T18:48:20.696117-03:00",
-    "observed_date": "2026-11-19", "target_price": 29.498, "url": "https://finance.yahoo.com/quote/AMX/"}]},
-    "current_quote": {"as_of_date": "2026-11-19", "currency": "USD", "price": 24.829999923706055,
-    "sources": [{"as_of_date": "2026-11-19", "name": "yfinance", "url": "https://finance.yahoo.com/quote/AMX/"}]}}'
+    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T06:39:05.518691-03:00",
+    "observed_date": "2026-12-02", "target_price": 29.498, "url": "https://finance.yahoo.com/quote/AMX/"}]},
+    "current_quote": {"as_of_date": "2026-12-01", "currency": "USD", "price": 24.579999923706055,
+    "sources": [{"as_of_date": "2026-12-01", "name": "yfinance", "url": "https://finance.yahoo.com/quote/AMX/"}]}}'
   sector: Communication Services
   ticker: AMX
 research_trigger:
@@ -283,65 +723,84 @@ research_trigger:
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: b1b02c19f6df12d35d83eeb1be547f4d4849ea0302a947e2aebd1cfbde92c1ad
+    sha256: f8b23c76b569b3ef702ca510bcc92f2d8c44cac23c8376f5ff23ed4a2d60de1b
   strategy_id: COMPOUNDER
   strategy_version: positive_fundamentals_v1
   trigger_type: monthly
-  triggered_at: '2026-11-19T18:48:29.293554-03:00'
-resumen_ejecutivo: América Móvil muestra un negocio de telecomunicaciones con moat
-  significativo, generación de FCF sólido y márgenes operativos estables. El precio
-  cotiza bajo el consenso de analistas, indicando un posible error de mercado vinculado
-  a riesgos regulatorios y de tipo de cambio. Un catalizador clave sería la resolución
-  de dichos riesgos, lo que podría impulsar la revaluación del precio hacia niveles
-  superiores al consenso.
+  triggered_at: '2026-12-02T06:39:34.309864-03:00'
+resumen_ejecutivo: 'AMX ofrece exposición a un operador integrado con escala y presencia
+  regional, pero la información suministrada no basta para acreditar la fortaleza
+  cuantitativa y durabilidad del moat ni para valorar con confianza el balance y el
+  retorno sobre el capital. La evidencia financiera directa disponible muestra FCF
+  TTM reportado de 9.160 millones en moneda financiera del proveedor al 2026-09-30,
+  margen operativo TTM de 19,68% y crecimiento de ingresos TTM de 4,04%, todos según
+  una sola fuente seleccionada. La cotización observada de USD 24,58 queda por debajo
+  del objetivo medio de analistas de USD 29,50, pero el rango de objetivos no reemplaza
+  una valoración propia. Clasificación provisional: calidad a precio razonable; existe
+  una posible oportunidad, pero el error de mercado no está demostrado.'
 risk_flags: []
 scenario_analysis:
-  as_of_date: '2026-11-19'
+  as_of_date: '2026-12-02'
   currency: USD
-  horizon_date: '2027-11-19'
+  horizon_date: '2027-12-02'
   scenarios:
   - falsifiers:
-    - Resolución favorable de los conflictos regulatorios
-    - Reducción significativa del apalancamiento
-    - Mejora del tipo de cambio MXN‑USD
+    - Una mejora operativa sostenida, acompañada de resultados publicados que reduzcan
+      materialmente las preocupaciones sobre caja, inversión o regulación.
+    - Un cambio regulatorio favorable confirmado y reflejado en resultados o previsiones
+      empresariales.
     id: BEAR
     key_assumptions:
-    - Persistencia de disputas regulatorias en México
-    - Deuda elevada que reduzca el flujo de caja disponible
-    - Tipo de cambio MXN se deprecia frente al USD
-    rationale: El precio se mantiene en el extremo bajo del rango de consenso, reflejando
-      la materialización de riesgos regulatorios y una posible presión de deuda que
-      limite la generación de caja.
+    - Se mantiene o aumenta la cautela del mercado ante la regulación y la competencia.
+    - La generación de caja no produce una mejora visible de la percepción de riesgo
+      o del valor por acción.
+    - El objetivo bajo observado sigue siendo una referencia pertinente durante el
+      horizonte.
+    rationale: 'Caso adverso anclado al límite inferior del rango observado de objetivos
+      de analistas. No es una valoración independiente: representa una referencia
+      de mercado para un resultado en que persisten las presiones regulatorias, competitivas
+      o de inversión y no se produce una revalorización.'
     sources:
-    - as_of_date: '2026-11-19'
-      name: stockanalysis.com
+    - as_of_date: '2026-12-02'
+      name: StockAnalysis, consenso de objetivos de analistas
       url: https://stockanalysis.com/stocks/amx/forecast/
+    - as_of_date: '2026-12-01'
+      name: yfinance, cotización de AMX
+      url: https://finance.yahoo.com/quote/AMX/
     target_price: 20.8
   - falsifiers:
-    - Nuevas sanciones regulatorias
-    - Aumento de la carga de deuda
-    - Estancamiento del crecimiento de ingresos
+    - Caída sostenida de ingresos, márgenes o flujo de caja reportado.
+    - Aumento relevante de restricciones, sanciones o presión competitiva que afecte
+      la operación o la rentabilidad.
+    - Evidencia de que la inversión necesaria para sostener la red reduce persistentemente
+      la caja disponible.
     id: BULL
     key_assumptions:
-    - Acuerdo regulatorio positivo en México
-    - Refinanciamiento de deuda a tasas menores al 5 %
-    - Crecimiento de ingresos superior al 6 % anual gracias a servicios de datos
-    rationale: El precio alcanza el extremo alto del consenso, impulsado por la eliminación
-      de riesgos regulatorios, refinanciamiento de deuda a tasas bajas y expansión
-      exitosa de servicios de datos, lo que eleva múltiplos de valoración.
+    - La operación integrada sostiene crecimiento y márgenes sin una presión desproporcionada
+      de inversión.
+    - La percepción de riesgo regulatorio o financiero mejora de forma verificable.
+    - El límite superior observado de objetivos sigue siendo una referencia pertinente
+      durante el horizonte.
+    rationale: Caso favorable anclado al límite superior del rango observado de objetivos
+      de analistas. No es una valoración independiente ni un resultado garantizado.
+      Requiere que una ejecución operativa y una percepción de riesgo más favorables
+      hagan plausible que el mercado se aproxime al extremo superior de ese rango.
     sources:
-    - as_of_date: '2026-11-19'
-      name: stockanalysis.com
+    - as_of_date: '2026-12-02'
+      name: StockAnalysis, consenso de objetivos de analistas
       url: https://stockanalysis.com/stocks/amx/forecast/
-    target_price: 35.0
+    - as_of_date: '2026-12-01'
+      name: yfinance, cotización de AMX
+      url: https://finance.yahoo.com/quote/AMX/
+    target_price: 35
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 78
+score_general: 60
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-11-19T18:48:20.696117-03:00'
+  calculado_at: '2026-12-02T06:39:05.518691-03:00'
   fuentes:
     stockanalysis: 29.5
     yfinance: 29.498
@@ -349,22 +808,27 @@ target_consensus:
   n_fuentes: 2
   promedio: 29.5
   source_references:
-  - as_of_date: '2026-11-19'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-11-19T18:48:20.696117-03:00'
-    observed_date: '2026-11-19'
+    observed_at: '2026-12-02T06:39:05.518691-03:00'
+    observed_date: '2026-12-02'
     target_price: 29.5
     url: https://stockanalysis.com/stocks/amx/forecast/
-  - as_of_date: '2026-11-19'
+  - as_of_date: '2026-12-02'
     name: yfinance
-    observed_at: '2026-11-19T18:48:20.696117-03:00'
-    observed_date: '2026-11-19'
+    observed_at: '2026-12-02T06:39:05.518691-03:00'
+    observed_date: '2026-12-02'
     target_price: 29.498
     url: https://finance.yahoo.com/quote/AMX/
   target_high: 35.0
   target_low: 20.8
-tesis_inversion: América Móvil combina un moat robusto y generación de caja libre
-  consistente con una valoración actual por debajo del consenso de analistas, ofreciendo
-  una oportunidad de upside si se mitigan los riesgos regulatorios y de deuda.
+tesis_inversion: La tesis favorable es que la escala, las redes y la oferta integrada
+  de AMX sostengan generación de caja y crecimiento moderado, mientras una reducción
+  de incertidumbre regulatoria o financiera permita mejorar la percepción del mercado.
+  La tesis contraria es que la competencia, la regulación y la inversión recurrente
+  absorban esos beneficios y que el descuento frente al consenso de analistas no sea
+  una anomalía. Con la evidencia actual, la valoración parece razonable pero no se
+  demuestra una infravaloración aprovechable; la decisión depende de verificar balance,
+  retorno incremental del capex, desempeño por país y trayectoria regulatoria.
 ticker: AMX
 version: '3.0'

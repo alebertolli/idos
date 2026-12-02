@@ -1,171 +1,229 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El ARPU promedio en México crece menos del 3% anual al 31‑12‑2027.
+  - condition: El crecimiento orgánico interanual de ingresos de servicios para los
+      cuatro trimestres acumulados es inferior a 3%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El ARPU promedio se mantiene por debajo de 110 MXN al 31‑12‑2027.
+  - condition: El crecimiento orgánico interanual del EBITDA comparable para el mismo
+      periodo es inferior a 3%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: Dos o más mercados principales reportan contracción orgánica de ingresos
+      de servicios en el periodo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El ARPU promedio en México crece menos del 3% anual al 31‑12‑2027.
-  - El ARPU promedio se mantiene por debajo de 110 MXN al 31‑12‑2027.
+  - El crecimiento orgánico interanual de ingresos de servicios para los cuatro trimestres
+    acumulados es inferior a 3%.
+  - El crecimiento orgánico interanual del EBITDA comparable para el mismo periodo
+    es inferior a 3%.
+  - Dos o más mercados principales reportan contracción orgánica de ingresos de servicios
+    en el periodo.
   horizon: medio
   id: H1-OPP-20261023-015
   opportunity_id: OPP-20261023-015
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-31'
-    expected: 120.0
+    deadline: '2027-06-30'
+    expected: 3.0
     met: null
-    metric: ARPU promedio México
-    prediction: El ARPU promedio en México alcanzará los 120 MXN al cierre del cuarto
-      trimestre de 2027.
-    unit: MXN
+    metric: Crecimiento orgánico interanual acumulado de ingresos de servicios y EBITDA
+      comparable
+    prediction: En los resultados acumulados de los cuatro trimestres que terminen
+      el 2027-06-30, los ingresos de servicios crecerán al menos 3% interanual en
+      términos orgánicos y el EBITDA comparable crecerá al menos 3% orgánico, usando
+      las definiciones de AMX y excluyendo efectos cambiarios.
+    unit: porcentaje mínimo para cada métrica
   priority: critical
   probability: 0.5
-  rationale: La reciente asignación de espectro 5G en la banda de 700 MHz (ver H4)
-    permite una cobertura más amplia y velocidades superiores, lo que históricamente
-    ha generado aumentos de ARPU del 6‑10% en mercados donde se despliega 5G. Además,
-    la compañía ha anunciado paquetes de contenido y IoT que suelen elevar el gasto
-    medio por usuario.
-  review_trigger: Si al 30‑06‑2027 el ARPU promedio en México muestra una tendencia
-    negativa sostenida durante tres trimestres consecutivos.
-  secondary_hypotheses:
-  - H4-OPP-20261023-015
-  statement: América Móvil incrementará su ARPU promedio en México en al menos un
-    8% anual a partir del segundo trimestre de 2027, impulsado por la expansión de
-    la red 5G y nuevos servicios de valor añadido.
+  rationale: Una base amplia de clientes y la combinación de servicios móviles y fijos
+    podrían sostener demanda y venta cruzada. Es un mecanismo plausible, no un resultado
+    confirmado por la información proporcionada; debe comprobarse con resultados por
+    país y cifras orgánicas.
+  review_trigger: Dejar de creerla si, en los resultados publicados para el periodo
+    terminado el 2027-06-30, se incumple cualquiera de los dos umbrales principales
+    de crecimiento o si la contracción en dos o más mercados principales persiste
+    durante dos trimestres consecutivos.
+  secondary_hypotheses: []
+  statement: La escala de red y la oferta integrada de servicios permitirán a AMX
+    mantener crecimiento orgánico de ingresos y expansión moderada de EBITDA durante
+    los próximos trimestres.
   status: ACTIVE
   ticker: AMX
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La razón deuda neta/EBITDA supera 3.0 al 31‑12‑2028.
+  - condition: El flujo de caja libre definido en la predicción es negativo para los
+      doce meses acumulados.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El EBITDA reportado disminuye más del 10% respecto al año 2026.
+  - condition: El flujo de caja libre representa menos del 10% del EBITDA comparable
+      acumulado.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El resultado depende de excluir inversiones recurrentes que AMX clasifique
+      como inversión en activos fijos.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La razón deuda neta/EBITDA supera 3.0 al 31‑12‑2028.
-  - El EBITDA reportado disminuye más del 10% respecto al año 2026.
-  horizon: largo
+  - El flujo de caja libre definido en la predicción es negativo para los doce meses
+    acumulados.
+  - El flujo de caja libre representa menos del 10% del EBITDA comparable acumulado.
+  - El resultado depende de excluir inversiones recurrentes que AMX clasifique como
+    inversión en activos fijos.
+  horizon: medio
   id: H2-OPP-20261023-015
   opportunity_id: OPP-20261023-015
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-12-31'
-    expected: 2.5
+    deadline: '2027-06-30'
+    expected: 10.0
     met: null
-    metric: Deuda neta/EBITDA
-    prediction: Deuda neta/EBITDA será igual o inferior a 2.5 al 31‑12‑2028.
-    unit: ratio
-  priority: important
+    metric: Flujo de caja libre dividido por EBITDA comparable, en doce meses acumulados
+    prediction: Para los doce meses terminados el 2027-06-30, el flujo de caja libre
+      antes de adquisiciones, dividendos y pagos extraordinarios de espectro será
+      positivo y equivaldrá al menos al 10% del EBITDA comparable del mismo periodo.
+      Para esta hipótesis, flujo de caja libre significa flujo de efectivo operativo
+      menos inversiones en activos fijos reportadas.
+    unit: porcentaje mínimo; flujo de caja libre además positivo
+  priority: critical
   probability: 0.5
-  rationale: La compañía ha anunciado un plan de desinversión de activos no estratégicos
-    y la emisión de bonos en dólares a tasas más bajas, lo que reduce el costo de
-    financiamiento. Además, los flujos de caja operativos han sido consistentes, con
-    un crecimiento del 5% anual en los últimos tres años.
-  review_trigger: Si al 30‑09‑2028 la deuda neta aumenta en más del 15% sin un incremento
-    proporcional del EBITDA.
-  secondary_hypotheses: []
-  statement: La razón deuda neta/EBITDA de América Móvil caerá a 2.5 o menos al cierre
-    del ejercicio fiscal 2028, reflejando una gestión activa de la deuda y generación
-    de caja libre sostenida.
+  rationale: La generación de caja es central para financiar redes, servicio de deuda
+    y retornos al accionista. La tesis favorable presupone que el retorno de la inversión
+    en red y clientes supera su costo, pero esa relación no está verificada con la
+    evidencia disponible.
+  review_trigger: Dejar de creerla si el flujo de caja libre acumulado resulta negativo
+    o inferior al 10% del EBITDA al 2027-06-30; también si AMX no proporciona datos
+    suficientes para reconciliar inversión en activos fijos y flujo operativo.
+  secondary_hypotheses:
+  - H1-OPP-20261023-015
+  statement: AMX convertirá una proporción suficiente de su EBITDA en flujo de caja
+    libre después de inversión recurrente, sin que la intensidad de capital anule
+    el crecimiento operativo.
   status: ACTIVE
   ticker: AMX
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El precio de cierre de AMX se mantiene por debajo de 13 USD durante
-      los últimos tres meses del 2027.
+  - condition: La razón deuda neta/EBITDA de los últimos doce meses supera 2,5 veces.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El múltiplo EV/EBITDA se mantiene por encima de 7x al cierre de 2027.
+  - condition: AMX reporta un aumento de deuda neta que coincide con una reducción
+      de liquidez disponible y con recortes materiales de inversión en red.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La comparación no puede reproducirse por falta de conciliación entre
+      deuda neta y EBITDA.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El precio de cierre de AMX se mantiene por debajo de 13 USD durante los últimos
-    tres meses del 2027.
-  - El múltiplo EV/EBITDA se mantiene por encima de 7x al cierre de 2027.
-  horizon: corto
+  - La razón deuda neta/EBITDA de los últimos doce meses supera 2,5 veces.
+  - AMX reporta un aumento de deuda neta que coincide con una reducción de liquidez
+    disponible y con recortes materiales de inversión en red.
+  - La comparación no puede reproducirse por falta de conciliación entre deuda neta
+    y EBITDA.
+  horizon: medio
   id: H3-OPP-20261023-015
   opportunity_id: OPP-20261023-015
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-31'
-    expected: 15.0
+    deadline: '2027-06-30'
+    expected: 2.5
     met: null
-    metric: Precio acción
-    prediction: Precio de cierre de la acción AMX ≥ 15 USD al 31‑12‑2027.
-    unit: USD
+    metric: Deuda neta/EBITDA de los últimos doce meses
+    prediction: En el reporte del trimestre terminado el 2027-06-30, la deuda neta
+      dividida por EBITDA de los últimos doce meses será igual o inferior a 2,5 veces,
+      calculada con las definiciones publicadas por AMX y usando cifras comparables.
+    unit: veces como máximo
   priority: important
   probability: 0.5
-  rationale: La combinación de un ARPU creciente (ver H1), una reducción de la carga
-    de deuda (ver H2) y la percepción de menores riesgos regulatorios (ver H4) debería
-    alinear la valoración de la compañía con el consenso de analistas, que actualmente
-    sitúa el precio objetivo alrededor de 14 USD.
-  review_trigger: Si al 30‑09‑2027 el precio de la acción está por debajo de 12 USD
-    y el volumen negociado muestra una tendencia a la baja sostenida.
+  rationale: La exposición a múltiples monedas y jurisdicciones puede generar volatilidad
+    en deuda y resultados. Una estructura financiera estable reduciría un foco de
+    incertidumbre, pero la información proporcionada no establece el nivel actual
+    de apalancamiento ni su trayectoria.
+  review_trigger: Dejar de creerla si la razón publicada supera 2,5 veces en el reporte
+    del trimestre terminado el 2027-06-30, o si supera ese nivel en dos reportes trimestrales
+    consecutivos antes de esa fecha.
   secondary_hypotheses:
-  - H1-OPP-20261023-015
   - H2-OPP-20261023-015
-  statement: El precio de la acción de AMX superará los 15 USD antes del 31‑12‑2027,
-    reflejando una revaluación del mercado tras la mejora de los fundamentos operativos
-    y financieros.
+  statement: La evolución de la deuda y la liquidez no se deteriorará hasta el punto
+    de comprometer la inversión operativa o elevar materialmente el riesgo financiero
+    percibido por el mercado.
   status: ACTIVE
   ticker: AMX
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El IFT anuncia cargos adicionales o retrasos superiores a 3 meses en
-      la asignación del espectro 700 MHz.
+  - condition: El descuento de AMX frente a la mediana del grupo comparable disminuye
+      menos de 5 puntos porcentuales respecto del 2026-12-02.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La asignación es cancelada o reducida significativamente.
+  - condition: La razón EV/EBITDA de AMX permanece igual o por debajo de su nivel
+      del 2026-12-02 mientras la mediana comparable no cae más que la de AMX.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La comparación cambia de forma material al modificar la composición
+      del grupo o las definiciones contables, impidiendo sostener el resultado con
+      una metodología consistente.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El IFT anuncia cargos adicionales o retrasos superiores a 3 meses en la asignación
-    del espectro 700 MHz.
-  - La asignación es cancelada o reducida significativamente.
-  horizon: corto
+  - El descuento de AMX frente a la mediana del grupo comparable disminuye menos de
+    5 puntos porcentuales respecto del 2026-12-02.
+  - La razón EV/EBITDA de AMX permanece igual o por debajo de su nivel del 2026-12-02
+    mientras la mediana comparable no cae más que la de AMX.
+  - La comparación cambia de forma material al modificar la composición del grupo
+    o las definiciones contables, impidiendo sostener el resultado con una metodología
+    consistente.
+  horizon: largo
   id: H4-OPP-20261023-015
   opportunity_id: OPP-20261023-015
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-06-30'
-    expected: 1.0
+    deadline: '2027-12-31'
+    expected: 5.0
     met: null
-    metric: Aprobación espectro 700 MHz sin cargos
-    prediction: Publicación oficial del IFT confirmando la asignación de 700 MHz sin
-      cargos extra antes del 30‑06‑2027.
-    unit: evento
-  priority: critical
+    metric: Reducción del descuento de AMX frente a la mediana comparable en EV/EBITDA
+    prediction: Al 2027-12-31, el descuento porcentual de AMX frente a la mediana
+      de un grupo de comparables de telecomunicaciones previamente fijado será al
+      menos 5 puntos porcentuales menor que el observado el 2026-12-02, usando EV/EBITDA
+      de los últimos doce meses, el mismo conjunto de comparables y datos de mercado
+      y financieros disponibles en cada fecha.
+    unit: puntos porcentuales como mínimo
+  priority: important
   probability: 0.5
-  rationale: Las recientes negociaciones entre América Móvil y el IFT han avanzado,
-    y la autoridad ha manifestado su intención de fomentar la expansión de 5G para
-    impulsar la competitividad. No se han reportado demandas de pagos extraordinarios
-    en procesos similares en la región.
-  review_trigger: Si el IFT publica un comunicado de rechazo o imposición de tarifas
-    extraordinarias antes del 31‑03‑2027.
-  secondary_hypotheses: []
-  statement: El Instituto Federal de Telecomunicaciones (IFT) aprobará la asignación
-    de 700 MHz para 5G sin imponer cargos adicionales ni condiciones restrictivas
-    antes del 30‑06‑2027.
+  rationale: La percepción de riesgo regulatorio, competencia e intensidad de capital
+    puede explicar parte del descuento. Una mejora operativa y financiera verificable
+    podría reducirlo; no hay evidencia suficiente para afirmar que el descuento actual
+    sea injustificado ni para asegurar una revaloración.
+  review_trigger: Dejar de creerla si, al 2027-12-31, el descuento calculado con la
+    metodología predefinida no se ha reducido al menos 5 puntos porcentuales, o si
+    H1 o H2 incumplen sus umbrales y no hay evidencia de una mejora regulatoria o
+    financiera que compense ese incumplimiento.
+  secondary_hypotheses:
+  - H1-OPP-20261023-015
+  - H2-OPP-20261023-015
+  - H3-OPP-20261023-015
+  statement: Si AMX confirma crecimiento orgánico y generación de caja, el descuento
+    de valoración frente a empresas comparables se reducirá, aunque no necesariamente
+    desaparecerá.
   status: ACTIVE
   ticker: AMX
   version: 1

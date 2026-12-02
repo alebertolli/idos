@@ -1,134 +1,6 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El ARPU promedio en México muestra una variación inferior al 2% al
-      cierre de 2027.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: América Móvil no ha activado cobertura 5G comercial en al menos 3 mercados
-      antes de la fecha objetivo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El ARPU promedio en México muestra una variación inferior al 2% al cierre de 2027.
-  - América Móvil no ha activado cobertura 5G comercial en al menos 3 mercados antes
-    de la fecha objetivo.
-  horizon: corto
-  id: H1-OPP-MB-AMX
-  opportunity_id: OPP-MB-AMX
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-12-31'
-    expected: 5.0
-    met: null
-    metric: ARPU promedio México
-    prediction: El ARPU promedio de clientes móviles en México aumentará un 5% respecto
-      al promedio del cuarto trimestre 2026.
-    unit: '%'
-  priority: critical
-  probability: 0.5
-  rationale: El despliegue de 5G permite ofrecer planes de datos de mayor velocidad
-    y valor añadido, lo que históricamente ha incrementado el ARPU en operadores que
-    adoptan la tecnología. América Móvil ya ha anunciado inversiones de CAPEX en infraestructura
-    5G y posee licencias de espectro adecuadas.
-  review_trigger: Si al 30 de junio de 2027 la cobertura 5G comercial está disponible
-    en menos de 2 mercados, la hipótesis se descartará.
-  secondary_hypotheses: []
-  statement: América Móvil lanzará cobertura 5G comercial en al menos 3 de sus principales
-    mercados de México antes de finales de 2027, impulsando el ARPU promedio de sus
-    clientes móviles.
-  status: ACTIVE
-  ticker: AMX
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El ratio deuda neta/EBITDA al cierre de Q2 2027 supera 3.0x.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: No se registra ninguna operación de refinanciamiento de deuda senior
-      en dólares en los comunicados de la compañía.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El ratio deuda neta/EBITDA al cierre de Q2 2027 supera 3.0x.
-  - No se registra ninguna operación de refinanciamiento de deuda senior en dólares
-    en los comunicados de la compañía.
-  horizon: corto
-  id: H2-OPP-MB-AMX
-  opportunity_id: OPP-MB-AMX
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-06-30'
-    expected: 2.5
-    met: null
-    metric: Deuda neta/EBITDA
-    prediction: El ratio deuda neta/EBITDA reportado en los estados financieros de
-      Q2 2027 será igual o inferior a 2.5.
-    unit: x
-  priority: critical
-  probability: 0.5
-  rationale: Los mercados de crédito internacionales ofrecen tasas más bajas tras
-    la estabilización de los tipos de interés globales, y la compañía ha manifestado
-    intención de optimizar su estructura de capital para mejorar su perfil de riesgo.
-  review_trigger: Si al 31 de mayo de 2027 no se ha anunciado ni ejecutado una operación
-    de refinanciamiento que reduzca la deuda neta, la hipótesis se considerará falsada.
-  secondary_hypotheses: []
-  statement: América Móvil refinanciará parte de su deuda senior en dólares antes
-    de junio de 2027, reduciendo su ratio deuda neta/EBITDA a 2.5x.
-  status: ACTIVE
-  ticker: AMX
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El EV/EBITDA al 31 de marzo de 2028 está por debajo de 6.0x o por encima
-      de 8.0x.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El promedio del sector Communication Services se mantiene estable alrededor
-      de 7.0x y la divergencia persiste.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El EV/EBITDA al 31 de marzo de 2028 está por debajo de 6.0x o por encima de 8.0x.
-  - El promedio del sector Communication Services se mantiene estable alrededor de
-    7.0x y la divergencia persiste.
-  horizon: largo
-  id: H3-OPP-MB-AMX
-  opportunity_id: OPP-MB-AMX
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-03-31'
-    expected: 7.0
-    met: null
-    metric: EV/EBITDA
-    prediction: El EV/EBITDA calculado al cierre del trimestre Q1 2028 será entre
-      6.8x y 7.2x.
-    unit: x
-  priority: important
-  probability: 0.5
-  rationale: El mercado está revalorando la empresa tras la reducción de su apalancamiento
-    y la expansión de servicios de valor añadido, alineando su valoración con la de
-    sus pares internacionales.
-  review_trigger: Si al 30 de junio de 2027 el EV/EBITDA de América Móvil está por
-    debajo de 5.5x, la hipótesis será descartada.
-  secondary_hypotheses:
-  - H2-OPP-MB-AMX
-  statement: El múltiplo EV/EBITDA de América Móvil convergirá al promedio del sector
-    Communication Services (7.0x) antes del 31 de marzo de 2028.
-  status: ACTIVE
-  ticker: AMX
-  version: 1
-- confidence: 0.0
-  falsification:
   - condition: El churn promedio trimestral en Q4 2027 supera 2.0%.
     metric: ''
     threshold: 0.0
@@ -167,6 +39,148 @@ hypotheses:
   statement: La tasa de churn de clientes de telefonía móvil en América Latina disminuirá
     en 0.5 puntos porcentuales en promedio para finales de 2027, gracias a la introducción
     de nuevos paquetes de servicios de valor añadido.
+  status: ACTIVE
+  ticker: AMX
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: Los ingresos TTM reportados al 2027-09-30 son inferiores a MXN 1002649
+      millones.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: No es posible reconciliar la cifra con los informes financieros publicados
+      o cambió la definición de ingresos de manera que invalida la comparación.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - Los ingresos TTM reportados al 2027-09-30 son inferiores a MXN 1002649 millones.
+  - No es posible reconciliar la cifra con los informes financieros publicados o cambió
+    la definición de ingresos de manera que invalida la comparación.
+  horizon: medio
+  id: H1-OPP-MB-AMX
+  opportunity_id: OPP-MB-AMX
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-09-30'
+    expected: 1002649.0
+    met: null
+    metric: Ingresos TTM reportados
+    prediction: Al 2027-09-30, los ingresos TTM reportados serán al menos 3,0% superiores
+      a MXN 973446 millones, es decir, al menos MXN 1002649 millones. La comparación
+      deberá usar cifras publicadas y una definición contable consistente.
+    unit: millones de MXN
+  priority: important
+  probability: 0.5
+  rationale: La compañía ofrece servicios inalámbricos, de línea fija, datos y valor
+    agregado, lo que proporciona varias fuentes de ingresos. El dato disponible de
+    ingresos TTM al 2026-09-30 sirve como base de comparación, pero no demuestra por
+    sí mismo crecimiento ni permite separar crecimiento orgánico, efectos cambiarios
+    o cambios de perímetro.
+  review_trigger: Dejar de creerla si un reporte financiero que cubra el periodo terminado
+    el 2027-09-30 muestra ingresos TTM inferiores a MXN 1002649 millones, o si una
+    corrección posterior invalida la base comparable.
+  secondary_hypotheses: []
+  statement: Los ingresos reportados de América Móvil crecerán en términos nominales
+    en pesos mexicanos durante los próximos doce meses.
+  status: ACTIVE
+  ticker: AMX
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El FCF TTM al 2027-09-30 es inferior a MXN 161493 millones bajo una
+      definición comparable.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La compañía no publica información suficiente para calcular o reconciliar
+      el FCF con la cifra de referencia.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El FCF TTM al 2027-09-30 es inferior a MXN 161493 millones bajo una definición
+    comparable.
+  - La compañía no publica información suficiente para calcular o reconciliar el FCF
+    con la cifra de referencia.
+  horizon: medio
+  id: H2-OPP-MB-AMX
+  opportunity_id: OPP-MB-AMX
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-09-30'
+    expected: 161493.0
+    met: null
+    metric: FCF TTM mínimo
+    prediction: Al 2027-09-30, el FCF TTM será de al menos MXN 161493 millones, equivalente
+      al 90% de MXN 179437 millones, usando una definición de FCF reconciliable con
+      la cifra de referencia.
+    unit: millones de MXN
+  priority: critical
+  probability: 0.5
+  rationale: El FCF TTM reportado al 2026-09-30 es MXN 179437 millones y constituye
+    una referencia cuantitativa para probar la resiliencia de la generación de caja.
+    La información disponible no permite atribuir esa cifra a márgenes, inversión,
+    capital de trabajo ni a una tendencia; por eso esta hipótesis evalúa únicamente
+    su mantenimiento.
+  review_trigger: Dejar de creerla si un informe financiero que cubra el periodo terminado
+    el 2027-09-30 muestra FCF TTM inferior a MXN 161493 millones, o si se confirma
+    que la cifra de referencia no es comparable por diferencias de definición.
+  secondary_hypotheses: []
+  statement: América Móvil conservará al menos el 90% de su FCF TTM de referencia
+    durante los próximos doce meses.
+  status: ACTIVE
+  ticker: AMX
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La diferencia entre el rendimiento total de AMX y el del índice es
+      inferior a 5 puntos porcentuales al 2027-12-02.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: No se puede construir una comparación consistente por moneda, clase
+      de acción, dividendos o ajustes corporativos.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La diferencia entre el rendimiento total de AMX y el del índice es inferior a
+    5 puntos porcentuales al 2027-12-02.
+  - No se puede construir una comparación consistente por moneda, clase de acción,
+    dividendos o ajustes corporativos.
+  horizon: medio
+  id: H3-OPP-MB-AMX
+  opportunity_id: OPP-MB-AMX
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-02'
+    expected: 5.0
+    met: null
+    metric: Exceso de rendimiento total frente al índice
+    prediction: Entre el cierre del 2026-12-02 y el cierre del 2027-12-02, el rendimiento
+      total de la clase de acción de AMX definida al inicio de la medición, incluyendo
+      dividendos y en la misma moneda, superará en al menos 5 puntos porcentuales
+      al rendimiento total del índice MSCI World Communication Services en esa moneda.
+    unit: puntos porcentuales
+  priority: informational
+  probability: 0.5
+  rationale: El FCF TTM reportado aporta una referencia de generación de caja, pero
+    los datos disponibles no permiten establecer si la acción está barata, si el mercado
+    descuenta expectativas excesivas o si los objetivos de analistas son alcanzables.
+    Por ello, esta es una hipótesis de desempeño relativo que debe contrastarse directamente
+    con el mercado, no una conclusión de infravaloración.
+  review_trigger: Dejar de creerla al cierre del 2027-12-02 si AMX no supera al índice
+    por al menos 5 puntos porcentuales; abandonarla antes solo si una suspensión o
+    cambio de cotización impide una comparación válida.
+  secondary_hypotheses:
+  - H2-OPP-MB-AMX
+  statement: La acción de América Móvil tendrá un rendimiento total superior al de
+    un índice amplio de servicios de comunicación durante los próximos doce meses.
   status: ACTIVE
   ticker: AMX
   version: 1
