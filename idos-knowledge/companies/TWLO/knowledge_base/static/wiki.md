@@ -1,157 +1,146 @@
 ## 1. Visión General de la Compañía
 
-Twilio Inc. ([[TWLO]]) ofrece infraestructura de software, APIs y herramientas de datos para que las empresas integren comunicaciones e interacciones digitales con sus clientes. Sus productos incluyen APIs y soluciones de mensajería y voz, además de software de interacción con clientes. La información disponible describe una plataforma dirigida tanto a empresas que incorporan comunicaciones en sus aplicaciones como a organizaciones que gestionan interacciones digitales.
+Twilio Inc. ([[TWLO]]) desarrolla y opera una plataforma de comunicaciones programables y software de engagement para clientes. Sus productos incluyen APIs de mensajería, voz, email y video, además de soluciones de engagement digital y centros de contacto. Sus clientes son empresas que incorporan comunicaciones en productos digitales y compañías que gestionan atención al cliente.
 
-La compañía opera en el sector de software y comunicaciones empresariales. Su modelo combina ingresos asociados al uso de APIs con software de engagement. Los materiales proporcionados no detallan la distribución geográfica de los ingresos ni permiten evaluar su importancia por región.
+El modelo combina software con infraestructura que integra redes de operadores y otros proveedores. La monetización es principalmente basada en consumo: los clientes integran APIs y pagan según el uso. La información disponible no detalla la distribución de ingresos por producto, geografía ni tipo de cliente.
 
-**Base de evidencia:** análisis AOIF y DDD suministrados. No se proporcionaron enlaces específicos para las cifras de negocio, salvo la referencia de estadísticas indicada en la sección financiera.
+**Límite de evidencia:** no se aportaron datos geográficos, participación de mercado ni tamaño de mercado. La descripción del negocio procede del análisis AOIF suministrado, sin una fuente externa específica incluida para ese análisis.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
 ### Drivers de ingresos
 
-- Uso de APIs y soluciones de comunicaciones, incluidas mensajería y voz.
-- Adopción de herramientas de software para interacción y engagement con clientes.
-- Ampliación de las interacciones digitales de los clientes empresariales.
+- Uso de las APIs de mensajería, voz, email y video.
+- Adopción de soluciones de engagement digital y centros de contacto.
+- Crecimiento del consumo dentro de clientes existentes y captación de nuevos clientes.
 
-Los ingresos pueden depender tanto del volumen de uso como de la capacidad de la empresa para expandir su presencia dentro de los clientes. El material disponible no cuantifica la contribución de cada línea de producto, ni aporta métricas de retención, expansión o concentración de clientes.
+El paquete de investigación no cuantifica cuánto aporta cada driver ni la retención, el consumo por cliente o la concentración de ingresos.
 
 ### Moat y competencia
 
-El análisis AOIF caracteriza el moat como **estrecho**. Entre las posibles fuentes de ventaja se mencionan la integración en los flujos de trabajo de los clientes, la amplitud de canales y las herramientas para desarrolladores. El mismo análisis califica a Twilio como líder competitivo, pero la evidencia suministrada no incluye datos comparativos de cuota de mercado o desempeño frente a competidores.
+**Evaluación de AOIF:** Twilio combina APIs fáciles de integrar, escala operativa, presencia en flujos de trabajo críticos y posibles costes de cambio. AOIF caracteriza el moat como **estrecho** y la posición competitiva como **líder**. Estas son evaluaciones del análisis, no hechos cuantificados en los datos suministrados.
 
-La industria se beneficia de la digitalización de la atención y las comunicaciones empresariales, pero afronta competencia intensa y presión sobre precios en servicios más estandarizados. Entre las compañías relacionadas del sector ampliado figuran [[ACN]], [[ADBE]] y [[BB]]. Su inclusión como compañías del mismo sector no implica que sus productos o modelos de negocio sean equivalentes a los de Twilio.
+**Evaluación DDD:** la evidencia es insuficiente para concluir que exista un moat duradero o poder de fijación de precios. Faltan métricas de retención, costes de cambio y desempeño frente a competidores.
+
+La demanda de comunicaciones digitales, automatización y experiencias personalizadas puede favorecer el mercado, pero el análisis también señala competencia y presión de precios en comunicaciones cloud, mensajería y software de engagement. La dependencia de operadores, proveedores cloud y otros terceros expone a Twilio a costes y condiciones de suministro externos.
+
+Las compañías relacionadas incluidas en el universo sectorial —[[AAPL]], [[ACN]], [[ADBE]], [[BB]] y [[ADP]], entre otras— no quedan identificadas en el paquete como competidores directos de Twilio; se incluyen únicamente como vínculos sectoriales de la wiki.
 
 ## 3. Perfil Financiero
 
-Las cifras siguientes proceden de los análisis proporcionados. No todas cuentan con una fuente primaria o una definición completa en el paquete; deben tratarse como datos reportados, no como cifras verificadas independientemente.
+Las cifras siguientes se reproducen en las unidades presentadas por las fuentes; el material no especifica explícitamente la unidad de los valores de ingresos y FCF. Los datos AOIF carecen de periodo y referencias de origen en el paquete, por lo que no deben compararse directamente con la serie de Stock Analysis.
 
-| Métrica | Valor reportado | Periodo / fecha | Interpretación y limitación |
+| Métrica | Valor | Periodo / fecha | Fuente o limitación |
 |---|---:|---|---|
-| Ingresos | USD 5.831 millones | TTM terminado el 2026-09-30 | DDD indica que aumentaron desde USD 5.067 millones en FY2025. |
-| Flujo de caja libre (FCF) | USD 1.173 millones | TTM terminado el 2026-09-30 | DDD señala un aumento frente a USD 997,4 millones en FY2024. |
-| Crecimiento de FCF | 40,62% | FY2025 | Tasa reportada por el proveedor; el paquete no especifica su base de cálculo ni todos los valores empleados. |
-| Margen bruto | 48,61% | TTM terminado el 2026-09-30 | Inferior al 51,13% de FY2024; no se aportan causas del descenso. |
-| Margen operativo | 7,68% | Periodo no precisado en el paquete | Métrica de AOIF cuya definición, periodo y fuente no se detallan. |
-| ROIC | 6,08% | Periodo no precisado en el paquete | Métrica de AOIF; faltan definición, periodo y referencias de cálculo. |
-| PER | 21,33x | Base temporal no precisada | Métrica de AOIF; no se especifican precio ni periodo de beneficios utilizados. |
-| EV/EBITDA | 44,41x | Base temporal no precisada | Métrica de AOIF; definición y periodo no especificados. |
-| FCF yield | 0% | Base temporal no precisada | Métrica de AOIF; no puede reconciliarse con el FCF reportado sin datos de precio y capitalización. |
-| Current ratio | 4,47x | TTM terminado el 2026-09-30 | Reportado por StockAnalysis; no está por debajo del umbral de 0,5x indicado en DDD. |
+| Ingresos | 5,831.0 | TTM al 2026-09-30 | [Stock Analysis – Financials](https://stockanalysis.com/stocks/twlo/financials/) |
+| Ingresos | 5,067.0 | FY 2025 | [Stock Analysis – Financials](https://stockanalysis.com/stocks/twlo/financials/) |
+| FCF | 1,173.0 | TTM al 2026-09-30 | [Stock Analysis – Financials](https://stockanalysis.com/stocks/twlo/financials/) |
+| FCF | 997.4 | FY 2025 | [Stock Analysis – Financials](https://stockanalysis.com/stocks/twlo/financials/) |
+| Margen bruto | 48.61% | TTM al 2026-09-30 | [Stock Analysis – Financials](https://stockanalysis.com/stocks/twlo/financials/) |
+| Margen bruto | 51.13% | FY 2024 | [Stock Analysis – Financials](https://stockanalysis.com/stocks/twlo/financials/) |
+| Crecimiento de ingresos | 19.1% | Periodo no especificado | AOIF; no se aporta fuente ni definición del periodo |
+| Margen operativo | 7.68% | Periodo no especificado | AOIF; no se aporta fuente ni definición |
+| ROIC | 6.46% | Periodo no especificado | AOIF; no se aporta fuente ni definición |
+| PER | 24.06 | Periodo y precio de referencia no especificados | AOIF; requiere verificar inputs |
+| EV/EBITDA | 47.46 | Periodo y precio de referencia no especificados | AOIF; requiere verificar inputs |
+| FCF yield | 0 | Periodo y metodología no especificados | AOIF; no interpretable sin validar inputs |
 
-**Fuente disponible para current ratio y evaluación de dilución:** [StockAnalysis — TWLO statistics](https://stockanalysis.com/stocks/TWLO/statistics/). En el paquete no se incluyeron enlaces para las demás métricas.
+**Lectura de tendencia:** Stock Analysis muestra ingresos y FCF TTM superiores a los valores de FY 2025, pero la comparación entre TTM y año fiscal no demuestra por sí sola crecimiento interanual comparable. El margen bruto TTM es inferior al reportado para FY 2024; la serie aportada no basta para establecer la causa o una tendencia sostenida.
 
-**Tendencia y estructura de capital:** los ingresos y el FCF reportados aumentaron en las comparaciones citadas, mientras que el margen bruto descendió frente a FY2024. No hay suficientes datos sobre deuda, caja, acciones diluidas históricas ni compensación en acciones para evaluar de forma completa el apalancamiento, la dilución o la conversión de beneficios en FCF.
+**Estructura financiera y acciones:**
 
-El AOIF califica la tendencia financiera como estable, pero advierte que las cifras no se han verificado independientemente y que no se aportan los datos necesarios para evaluar la conversión de FCF. La cifra de FCF de DDD no resuelve por sí sola esa limitación.
+| Indicador | Observación | Implicación / limitación |
+|---|---|---|
+| Current ratio | 4.47 al 2026-09-30 | No está por debajo del umbral de riesgo de 0.5 indicado en DDD. |
+| Dilución interanual | No evaluable | Falta una serie histórica de acciones. |
+| Deuda, caja y acciones diluidas | No aportadas en forma suficiente | Impiden validar valoración por acción y estructura de capital. |
+
+Fuentes de current ratio y estadísticas: [Stock Analysis – Statistics](https://stockanalysis.com/stocks/TWLO/statistics/). DDD no pudo calcular el CAGR de ingresos a tres años ni el crecimiento de FCF con referencias verificables a los inputs; ambos ratios figuran como no disponibles.
 
 ## 4. Management y Gobierno Corporativo
 
-La evidencia disponible es insuficiente para evaluar en profundidad al equipo directivo y al gobierno corporativo.
+AOIF califica la calidad del management como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **débil**. El paquete no proporciona datos que permitan verificar esas evaluaciones, como tenencia de insiders, transacciones de directivos, remuneración, objetivos de incentivos o historial de asignación de capital.
 
-- **Calidad del management:** AOIF la califica como regular, pero señala que faltan datos de ejecución reciente, remuneración y propiedad de insiders.
-- **Asignación de capital:** calificada como neutral por AOIF; no se aportan detalles sobre prioridades de reinversión, adquisiciones, recompras o retornos incrementales.
-- **Alineamiento de insiders:** calificado como débil por AOIF, sin datos de propiedad o transacciones que permitan verificar esa evaluación.
-- **Composición del board:** no se proporcionaron datos sobre consejeros, independencia, comités o competencias relevantes.
-- **Dilución:** no evaluable con el paquete disponible; falta una serie comparable de acciones diluidas y detalle de compensación en acciones.
-
-Estas calificaciones deben considerarse evaluaciones del análisis suministrado, no conclusiones verificadas mediante información corporativa primaria.
+No se aportan composición del board, independencia de sus miembros ni información sobre gobierno corporativo. Por tanto, no es posible evaluar de forma independiente la supervisión del consejo o el alineamiento económico de la dirección.
 
 ## 5. Tesis de Inversión
 
-### Caso alcista
+### Caso alcista — hipótesis a comprobar
 
-1. **Plataforma empresarial integrada.** Twilio ofrece APIs y software para comunicaciones y engagement, con potencial de incorporarse a los flujos de trabajo de sus clientes. La integración, la amplitud de canales y las herramientas para desarrolladores podrían contribuir a la retención, aunque el paquete no presenta métricas que permitan confirmarlo.
+- **Plataforma integrada:** Twilio ofrece APIs de comunicaciones y software de engagement en una misma plataforma. La integración puede resultar útil para empresas que incorporan comunicaciones en productos y procesos de atención al cliente.
+- **Demanda estructural potencial:** la mayor adopción de comunicaciones digitales, automatización y experiencias personalizadas podría apoyar la demanda. Esta es una hipótesis de industria recogida por AOIF, no una previsión cuantificada.
+- **Generación de caja observada:** Stock Analysis reporta FCF de 1,173.0 en TTM al 2026-09-30, frente a 997.4 en FY 2025. La continuidad de esta generación de caja sería relevante para reinversión o asignación de capital, pero el paquete no especifica su uso ni establece una comparación homogénea.
+- **Escala y presencia en flujos de trabajo:** AOIF identifica escala operativa, integración sencilla y presencia en flujos críticos como ventajas potenciales. La magnitud de esas ventajas y su efecto sobre retención o precios no están demostrados con métricas en el paquete.
 
-2. **Exposición a la digitalización de las interacciones.** La evolución de la atención y las comunicaciones empresariales hacia canales digitales constituye un viento de cola para la categoría, según AOIF. No se cuantifica el mercado potencial ni la penetración actual de Twilio.
-
-3. **Aumento reciente de ingresos y FCF reportados.** DDD señala ingresos de USD 5.831 millones en TTM terminado el 2026-09-30, frente a USD 5.067 millones en FY2025, y FCF de USD 1.173 millones en TTM frente a USD 997,4 millones en FY2024. Estas comparaciones sugieren una mejora reciente, aunque los periodos no son idénticos y el paquete no incluye las fuentes originales ni una descomposición del crecimiento.
-
-4. **Balance corriente reportado holgado.** El current ratio de 4,47x para TTM terminado el 2026-09-30 no activa el umbral de riesgo de liquidez de corto plazo utilizado en DDD. Esta métrica aislada no sustituye un análisis de caja, deuda y vencimientos.
-
-**Conclusión de la evidencia:** el crecimiento reciente de ingresos y FCF puede respaldar reinversión, pero no se conocen el destino de esa reinversión ni sus retornos incrementales. DDD clasifica la oportunidad como **«Investigación requerida; perfil multibagger»** y asigna una puntuación general de 65,33; esa clasificación no equivale a una valoración ni a una recomendación de compra.
+La oportunidad está clasificada como **“Investigación requerida”** en DDD, con puntuación de descubrimiento de **65.33**. No equivale a una recomendación de compra.
 
 ## 6. Riesgos y Contra-Tesis
 
-### Caso bajista y riesgos clave
+- **Competencia y presión de precios:** riesgo calificado por AOIF como de impacto alto y probabilidad alta. Podría presionar crecimiento, márgenes y retención.
+- **Dependencia de terceros:** riesgo de impacto alto y probabilidad media por la dependencia de operadores, proveedores cloud y otros participantes necesarios para entregar comunicaciones.
+- **Moat no comprobado:** faltan datos de retención, costes de cambio, pricing y resultados frente a competidores para confirmar que la integración de Twilio proteja sus márgenes o clientes.
+- **Variación del margen bruto:** 48.61% TTM al 2026-09-30 frente a 51.13% en FY 2024. La información no permite atribuir la diferencia ni determinar si es persistente.
+- **Dilución no evaluable:** no se aportó una serie de acciones suficiente para calcular dilución interanual o CAGR de acciones.
+- **Valoración no validada:** los datos disponibles no permiten calcular con fiabilidad valor intrínseco, margen de seguridad ni un error de valoración del mercado.
 
-- **Presión sobre precios y márgenes:** AOIF identifica como riesgo de alto impacto y alta probabilidad la competencia en servicios de comunicaciones estandarizados. Un deterioro de precios podría limitar la escalabilidad.
-- **Descenso del margen bruto:** DDD reporta un margen bruto TTM de 48,61%, frente a 51,13% en FY2024. No se aportan causas, por lo que no puede distinguirse entre una presión estructural y una variación temporal.
-- **Sensibilidad al uso y al gasto empresarial:** la actividad depende del volumen de uso y puede verse afectada por desaceleraciones del gasto empresarial o menor crecimiento de clientes. AOIF califica el riesgo macro como de impacto y probabilidad medios.
-- **Sostenibilidad del FCF:** el aumento del FCF podría no ser duradero si se debilita la economía unitaria. El paquete no permite analizar su composición, conversión desde beneficios ni necesidades de inversión.
-- **Moat limitado:** el análisis AOIF califica el moat como estrecho; la integración y la amplitud de canales son ventajas potenciales, pero no se documenta su fuerza relativa.
-- **Dilución no evaluada:** la falta de una serie comparable de acciones impide medir la evolución de la participación económica por acción.
-
-### Triggers de falsación
-
-La tesis de mejora financiera perdería respaldo si:
-
-1. El crecimiento de ingresos y FCF se revierte en periodos posteriores comparables.
-2. El margen bruto sigue deteriorándose sin evidencia de estabilización.
-
-Además, un debilitamiento persistente de la retención, expansión de clientes o economía unitaria sería contrario a la hipótesis de que la plataforma puede convertir su integración en crecimiento rentable; el paquete no aporta aún datos para comprobar estos factores.
+**Falsadores definidos por DDD:**
+1. Ingresos comparables que se estanquen o disminuyan de forma sostenida.
+2. FCF que se vuelva negativo o caiga persistentemente frente a periodos comparables.
 
 ## 7. Catalizadores y Timeline
 
-No se identifica en los materiales un catalizador corporativo fechado —por ejemplo, un lanzamiento, una decisión regulatoria o un evento de producto— con impacto cuantificado. DDD señala que la confirmación de la tesis dependería de resultados financieros futuros.
-
-| Evento o señal de seguimiento | Fecha esperada | Impacto potencial | Estado de evidencia |
+| Catalizador o hito | Fecha / periodo | Impacto potencial | Estado de evidencia |
 |---|---|---|---|
-| Resultados financieros posteriores y evolución del crecimiento de ingresos | Sin fecha especificada | Confirmar o debilitar la tendencia de crecimiento | DDD identifica los resultados futuros como fuente de confirmación; no proporciona calendario. |
-| Evolución del FCF en periodos comparables | Sin fecha especificada | Validar si la mejora reciente es sostenible | El aumento reportado es un dato histórico del paquete, no una previsión. |
-| Estabilización o mayor deterioro del margen bruto | Sin fecha especificada | Aclarar la escalabilidad y la presión competitiva | No se aportan causas del descenso. |
-| Métricas de retención, expansión, concentración y desempeño por producto | Sin fecha especificada | Evaluar la calidad del crecimiento y la economía de clientes | Son preguntas abiertas en DDD. |
+| Evolución de ingresos | TTM al 2026-09-30 | Confirmar si el crecimiento es comparable y sostenible | Ingresos de 5,831.0 frente a 5,067.0 en FY 2025; no es una comparación homogénea. [Fuente](https://stockanalysis.com/stocks/twlo/financials/) |
+| Continuidad del FCF | TTM al 2026-09-30 y periodos posteriores | Evaluar la capacidad de financiar operaciones, inversión o asignación de capital | FCF reportado de 1,173.0 TTM y 997.4 en FY 2025. [Fuente](https://stockanalysis.com/stocks/twlo/financials/) |
+| Trayectoria del margen bruto | Próximos periodos comparables | Determinar si la variación refleja presión competitiva, mezcla u otros factores | El paquete no identifica la causa de la diferencia observada. |
+| Eventos corporativos específicos | No identificados | No estimable | DDD indica que no se identifican catalizadores fechados en la evidencia suministrada. |
 
-El **2026-11-20** es la fecha de corte del análisis de escenario y de la observación del consenso, no una fecha de catalizador.
+No se aportaron fechas de resultados, lanzamientos, cambios regulatorios u otros eventos corporativos concretos. No se asigna una fecha esperada a eventos no documentados.
 
 ## 8. Marco de Valoración
 
-### Evidencia de mercado disponible
+### Información disponible y limitaciones
 
-DDD registra un precio observado de **USD 262,50 al 2026-10-23** y un consenso medio de precio objetivo de **USD 268,37 al 2026-11-20**. El consenso medio está próximo al precio observado, por lo que, según el análisis DDD, no permite validar un error de valoración. Los objetivos de analistas son anclas de escenario y no una estimación de valor intrínseco.
+DDD reporta una cotización observada de **USD 262.50 al 2026-10-23** y un consenso de precio objetivo de **USD 268.00 al 2026-12-02**. El consenso está cerca de la cotización observada, pero las fechas difieren y el paquete no especifica la metodología o composición del consenso. Por ello, no permite concluir que el mercado esté mal valorado.
 
-El análisis AOIF indica que el valor intrínseco no es estimable con rigor a partir de la información suministrada; también califica el margen de seguridad como insuficiente. Las métricas PER y EV/EBITDA reportadas no incluyen periodo ni bases de cálculo suficientes para fundamentar una conclusión de valoración.
+AOIF incluye PER de **24.06**, EV/EBITDA de **47.46** y FCF yield de **0**, pero no aporta periodo, inputs verificables ni precio de referencia. Deben tratarse como cifras pendientes de validación, no como base para una valoración concluyente.
 
-### Escenarios reportados
+### Anclas de escenarios suministradas
 
-Los siguientes precios objetivo son extremos de un rango observado de analistas, no valores intrínsecos calculados por el analista.
+Los objetivos son extremos del rango de objetivos de analistas reportado al 2026-12-02, no estimaciones de valor intrínseco. El horizonte del análisis es el 2027-12-02.
 
-| Escenario | Horizonte | Precio objetivo | Interpretación |
-|---|---|---:|---|
-| Bajista | 2027-11-20 | USD 165 | Ancla observada en el extremo bajo del rango de objetivos de analistas. |
-| Alcista | 2027-11-20 | USD 325 | Ancla observada en el extremo alto del rango de objetivos de analistas. |
+| Escenario | Precio objetivo | Interpretación |
+|---|---:|---|
+| Bajista | USD 165 | Extremo bajo observado de objetivos de analistas. |
+| Alcista | USD 325 | Extremo alto observado de objetivos de analistas. |
 
-**Fecha del análisis de escenarios:** 2026-11-20. **Moneda:** USD.
+DDD reporta momentum de precio de **136.8706%** y drawdown de **12.8689%** en el periodo 2025-10-23 a 2026-10-23, junto con volatilidad; esos datos describen comportamiento de mercado, pero no determinan valor fundamental. No se aporta una tesis de consenso detallada sobre crecimiento, márgenes o valoración que permita construir una sensibilidad independiente.
 
-### Metodología y supuestos pendientes
+### Metodología apropiada para una investigación posterior
 
-Para valorar Twilio de forma más sólida convendría combinar:
-
-- Un análisis de flujo de caja descontado, con supuestos explícitos sobre crecimiento por producto, márgenes, inversión y conversión a FCF.
-- Comparables de software y comunicaciones empresariales, normalizando periodos y definiciones de PER, EV/EBITDA y FCF yield.
-- Análisis de sensibilidad a crecimiento de ingresos, margen bruto, margen operativo, retención y economía unitaria.
-- Una evaluación por acción que incorpore compensación en acciones y evolución de acciones diluidas.
-
-Con los datos disponibles no es posible establecer una valoración intrínseca propia ni un margen de seguridad cuantificable.
+Una valoración fundamentada podría combinar escenarios de ingresos y márgenes con generación de FCF, contrastados mediante múltiplos comparables. Para hacerlo se necesitan, como mínimo, series homogéneas de crecimiento y márgenes, FCF y su conversión, deuda y caja, acciones diluidas y supuestos explícitos de coste de capital y crecimiento terminal. Con la información actual, el valor intrínseco y el margen de seguridad son **no estimables de forma fiable**.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cuál es el TAM, la penetración y la trayectoria de cuota de mercado de las principales líneas de producto?
-2. ¿Cómo evolucionan la retención y expansión de clientes, la concentración y los márgenes por producto?
-3. ¿Qué proporción de los ingresos y del FCF corresponde a APIs de comunicaciones frente a software de engagement y otras líneas?
-4. ¿Qué explica el descenso del margen bruto de 51,13% en FY2024 a 48,61% en TTM terminado el 2026-09-30? ¿Es atribuible a precios, mezcla, costes u otros factores?
-5. ¿Qué parte del aumento del FCF procede de mejoras operativas sostenibles y qué parte de factores temporales o de capital de trabajo?
-6. ¿Cómo convierte Twilio sus beneficios en FCF y cuál es la inversión necesaria para sostener el crecimiento?
-7. ¿Cuál es la trayectoria de acciones diluidas y compensación en acciones, y cómo afecta al crecimiento por acción?
-8. ¿Cuáles son la deuda neta, la liquidez disponible, los vencimientos y la asignación prevista de capital?
-9. ¿Qué evidencia primaria sustenta las métricas de crecimiento, margen operativo, ROIC, PER, EV/EBITDA y FCF yield reportadas por AOIF?
-10. ¿Qué indicadores comparables permiten medir la posición de Twilio frente a otros proveedores del sector, incluidos [[ACN]], [[ADBE]] y [[BB]]?
-11. ¿Qué datos de propiedad de insiders, incentivos, remuneración y composición del board permiten evaluar el alineamiento y el gobierno corporativo?
-12. ¿Qué eventos fechados y métricas futuras podrían confirmar o falsar la tesis más allá de la publicación de resultados?
+1. ¿Cuál es el TAM, la penetración actual y el crecimiento por producto y geografía?
+2. ¿Qué evidencia existe de retención, poder de fijación de precios y costes de cambio?
+3. ¿Cómo evolucionan ingresos, FCF y márgenes en periodos comparables, especialmente en base interanual?
+4. ¿Qué explica la variación del margen bruto entre FY 2024 y TTM al 2026-09-30?
+5. ¿Cuál es el crecimiento orgánico y qué peso tienen el consumo por cliente, la retención y la adquisición de nuevos clientes?
+6. ¿Existe concentración material de clientes o exposición a sectores concretos?
+7. ¿Qué serie de acciones permite medir dilución interanual y evolución de acciones diluidas?
+8. ¿Cuáles son deuda, caja y acciones diluidas necesarias para validar EV, valor por acción y estructura de capital?
+9. ¿Qué evidencia respalda las evaluaciones AOIF de liderazgo competitivo, moat estrecho, ROIC y margen operativo, y a qué periodos corresponden?
+10. ¿Cómo se relacionan los múltiplos reportados por AOIF con la cotización y los estados financieros de referencia?
+11. ¿Cómo utiliza la dirección el FCF y qué objetivos de asignación de capital comunica?
+12. ¿Qué datos de propiedad de insiders, remuneración y composición del board respaldan una evaluación de gobierno corporativo?
+
+**Estado de decisión:** pendiente de investigación y de revisión por el decision board; los inputs no sustentan una recomendación concluyente.
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[AAPL|Apple Inc.]], [[ACN|Accenture plc]], [[ADBE|Adobe Inc.]], [[ADI|Analog Devices, Inc.]], [[ADP|Automatic Data Processing, Inc.]], [[ALAB|Astera Labs, Inc.]], [[AMAT|Applied Materials, Inc.]], [[AMD|Advanced Micro Devices, Inc.]], [[ARM|Arm Holdings plc]], [[ASML|ASML Holding N.V.]], [[AVGO|Broadcom Inc.]], [[BB|BlackBerry Limited]], [[CLS|Celestica Inc.]], [[CRM|Salesforce, Inc.]], [[CRWD|CrowdStrike Holdings, Inc.]], [[CSCO|Cisco Systems, Inc.]], [[DOCU|DocuSign, Inc.]], [[GRMN|Garmin Ltd.]], [[HPQ|HP Inc.]], [[MSFT|Microsoft Corporation]], [[MSI|Motorola Solutions, Inc.]], [[NVDA|NVIDIA Corporation]], [[PANW|Palo Alto Networks, Inc.]], [[SNOW|Snowflake Inc.]], [[TSM|Taiwan Semiconductor Manufacturing Company Limited]]
-- **Same Industry**: [[BB|BlackBerry Limited]], [[CRWD|CrowdStrike Holdings, Inc.]], [[MSFT|Microsoft Corporation]], [[PANW|Palo Alto Networks, Inc.]]
+- **Same Sector**: [[AAPL|Apple Inc.]], [[ACN|Accenture plc]], [[ADBE|Adobe Inc.]], [[ADI|Analog Devices, Inc.]], [[ADP|Automatic Data Processing, Inc.]], [[ALAB|Astera Labs, Inc.]], [[AMAT|Applied Materials, Inc.]], [[AMD|Advanced Micro Devices, Inc.]], [[ARM|Arm Holdings plc]], [[ASML|ASML Holding N.V.]], [[AVGO|Broadcom Inc.]], [[BB|BlackBerry Limited]], [[CLS|Celestica Inc.]], [[CRM|Salesforce, Inc.]], [[CRWD|CrowdStrike Holdings, Inc.]], [[CSCO|Cisco Systems, Inc.]], [[DOCU|DocuSign, Inc.]], [[GRMN|Garmin Ltd.]], [[HPQ|HP Inc.]], [[MSFT|Microsoft Corporation]], [[MSI|Motorola Solutions, Inc.]], [[NVDA|NVIDIA Corporation]], [[PAGS|PagSeguro Digital Ltd.]], [[PANW|Palo Alto Networks, Inc.]], [[SNOW|Snowflake Inc.]], [[SONY|Sony Group Corporation]], [[SWKS|Skyworks Solutions, Inc.]], [[TSM|Taiwan Semiconductor Manufacturing Company Limited]], [[TXN|Texas Instruments Incorporated]], [[VRSN|VeriSign, Inc.]], [[XYZ|Block, Inc.]]
+- **Same Industry**: [[BB|BlackBerry Limited]], [[CRWD|CrowdStrike Holdings, Inc.]], [[MSFT|Microsoft Corporation]], [[PAGS|PagSeguro Digital Ltd.]], [[PANW|Palo Alto Networks, Inc.]], [[VRSN|VeriSign, Inc.]], [[XYZ|Block, Inc.]]

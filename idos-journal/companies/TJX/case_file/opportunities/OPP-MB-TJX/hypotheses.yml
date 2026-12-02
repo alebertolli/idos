@@ -1,189 +1,194 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Las ventas comparables del ejercicio fiscal 2028 son iguales o inferiores
-      a las del ejercicio fiscal 2027.
+  - condition: En dos o más de los tres trimestres, menos de tres segmentos reportan
+      crecimiento interanual de ventas comparables.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía informa una caída de ventas comparables de al menos 1%
-      en el conjunto del ejercicio fiscal 2028.
+  - condition: Cualquier segmento con datos comparables disponibles registra ventas
+      comparables negativas en dos trimestres consecutivos.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Las ventas comparables del ejercicio fiscal 2028 son iguales o inferiores a las
-    del ejercicio fiscal 2027.
-  - La compañía informa una caída de ventas comparables de al menos 1% en el conjunto
-    del ejercicio fiscal 2028.
+  - En dos o más de los tres trimestres, menos de tres segmentos reportan crecimiento
+    interanual de ventas comparables.
+  - Cualquier segmento con datos comparables disponibles registra ventas comparables
+    negativas en dos trimestres consecutivos.
   horizon: medio
   id: H1-OPP-MB-TJX
   opportunity_id: OPP-MB-TJX
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-04-15'
+    deadline: '2028-01-31'
     expected: 3.0
     met: null
-    metric: Crecimiento de ventas comparables en el ejercicio fiscal 2028 frente al
-      ejercicio fiscal 2027
-    prediction: En el ejercicio fiscal 2028, las ventas comparables aumentarán entre
-      2% y 4% frente al ejercicio fiscal 2027, según el resultado anual publicado
-      por la compañía.
-    unit: '%'
+    metric: Número de segmentos con crecimiento interanual positivo de ventas comparables
+      en cada uno de los tres primeros trimestres del ejercicio fiscal 2028
+    prediction: En los tres primeros trimestres del ejercicio fiscal 2028, al menos
+      tres de los cuatro segmentos —Marmaxx, HomeGoods, TJX Canada y TJX International—
+      registrarán crecimiento interanual de ventas comparables en cada trimestre para
+      el que la empresa publique esa métrica.
+    unit: segmentos de 4 o más
   priority: critical
   probability: 0.5
-  rationale: El contexto suministrado señala crecimiento reciente de ventas. La variedad
-    de mercancía y la propuesta de valor del modelo off-price podrían sostener visitas
-    y compras, aunque el paquete no permite medir la fortaleza ni la durabilidad de
-    esa ventaja.
-  review_trigger: Dejar de creerla si TJX informa ventas comparables acumuladas negativas
-    durante dos trimestres consecutivos del ejercicio fiscal 2028 o si el resultado
-    anual queda por debajo del umbral de crecimiento positivo.
+  rationale: La propuesta de valor basada en precios rebajados puede atraer consumidores
+    que buscan ahorrar y permitir a TJX ajustar la oferta mediante compras oportunistas.
+    El contexto disponible informa crecimiento de ingresos, pero no aporta resultados
+    comparables por segmento; esta hipótesis somete a prueba esa continuidad.
+  review_trigger: Dejar de creerla si un informe trimestral publicado antes del 2028-01-31
+    muestra que menos de tres segmentos crecieron en ventas comparables durante dos
+    trimestres consecutivos.
   secondary_hypotheses: []
-  statement: TJX mantendrá crecimiento positivo de ventas comparables durante el ejercicio
-    fiscal 2028, apoyado por la demanda de su oferta off-price.
+  statement: El modelo off-price de TJX sostendrá crecimiento comparable en la mayoría
+    de sus segmentos durante los tres primeros trimestres del ejercicio fiscal que
+    termina en 2028.
   status: ACTIVE
   ticker: TJX
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El flujo de caja libre del ejercicio fiscal 2028 es inferior al del
-      ejercicio fiscal 2027.
+  - condition: El flujo de caja libre de los doce meses terminados el 2027-12-31 es
+      igual o inferior al de los doce meses terminados el 2026-12-31.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El flujo de caja operativo cae y las inversiones de capital aumentan
-      frente al ejercicio fiscal 2027, provocando una reducción del flujo de caja
-      libre.
+  - condition: La comparación no puede reproducirse usando cifras publicadas y una
+      definición consistente de flujo de caja libre.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El flujo de caja libre del ejercicio fiscal 2028 es inferior al del ejercicio
-    fiscal 2027.
-  - El flujo de caja operativo cae y las inversiones de capital aumentan frente al
-    ejercicio fiscal 2027, provocando una reducción del flujo de caja libre.
+  - El flujo de caja libre de los doce meses terminados el 2027-12-31 es igual o inferior
+    al de los doce meses terminados el 2026-12-31.
+  - La comparación no puede reproducirse usando cifras publicadas y una definición
+    consistente de flujo de caja libre.
   horizon: medio
   id: H2-OPP-MB-TJX
   opportunity_id: OPP-MB-TJX
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-04-15'
-    expected: 3.0
+    deadline: '2028-03-31'
+    expected: 5.0
     met: null
-    metric: Crecimiento del flujo de caja libre del ejercicio fiscal 2028 frente al
-      ejercicio fiscal 2027
-    prediction: En el ejercicio fiscal 2028, el flujo de caja libre será al menos
-      3% superior al del ejercicio fiscal 2027.
-    unit: '%'
+    metric: Crecimiento interanual del flujo de caja libre de doce meses
+    prediction: El flujo de caja libre de los doce meses terminados el 2027-12-31
+      será al menos un 5% superior al de los doce meses terminados el 2026-12-31.
+      Se calculará como flujo de caja operativo menos compras de propiedades y equipo,
+      con una definición constante en ambos períodos.
+    unit: porcentaje mínimo
   priority: critical
   probability: 0.5
-  rationale: El contexto indica crecimiento reciente del FCF y mejora del margen bruto.
-    Si se mantienen la disciplina de inventario y la rentabilidad de las ventas, el
-    flujo de caja libre —flujo de caja operativo menos inversiones de capital— debería
-    crecer al menos en línea con las ventas.
-  review_trigger: Dejar de creerla si los resultados publicados muestran una caída
-    interanual del flujo de caja libre durante dos trimestres consecutivos del ejercicio
-    fiscal 2028 o si el dato anual no alcanza el crecimiento mínimo previsto.
+  rationale: El contexto disponible indica que los ingresos y el flujo de caja libre
+    crecieron en los períodos reportados. La generación de caja sostenida sería consistente
+    con la capacidad del modelo para financiar operaciones y reinversión, aunque todavía
+    faltan datos sobre retornos de capital y reinversión.
+  review_trigger: Dejar de creerla si el informe anual que incluya el período terminado
+    el 2027-12-31 muestra crecimiento interanual del flujo de caja libre inferior
+    al 5%, o si una publicación anterior evidencia una caída interanual en esa métrica
+    durante dos trimestres consecutivos.
   secondary_hypotheses:
   - H1-OPP-MB-TJX
-  statement: TJX convertirá el crecimiento de ventas en generación de caja operativa,
-    sin que el gasto de capital absorba una proporción creciente de esa caja.
+  statement: TJX aumentará su flujo de caja libre anual, sin depender únicamente del
+    crecimiento de ingresos.
   status: ACTIVE
   ticker: TJX
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El margen bruto del ejercicio fiscal 2028 cae más de 0,20 puntos porcentuales
-      frente al del ejercicio fiscal 2027.
+  - condition: El crecimiento interanual de ingresos en los cuatro trimestres acumulados
+      es inferior al 3%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía atribuye la contracción anual del margen bruto principalmente
-      a descuentos, costes de mercancía o presión operativa persistente.
+  - condition: Los ingresos consolidados disminuyen interanualmente en dos trimestres
+      consecutivos antes de la fecha objetivo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen bruto del ejercicio fiscal 2028 cae más de 0,20 puntos porcentuales
-    frente al del ejercicio fiscal 2027.
-  - La compañía atribuye la contracción anual del margen bruto principalmente a descuentos,
-    costes de mercancía o presión operativa persistente.
+  - El crecimiento interanual de ingresos en los cuatro trimestres acumulados es inferior
+    al 3%.
+  - Los ingresos consolidados disminuyen interanualmente en dos trimestres consecutivos
+    antes de la fecha objetivo.
   horizon: medio
   id: H3-OPP-MB-TJX
   opportunity_id: OPP-MB-TJX
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-04-15'
-    expected: -0.2
+    deadline: '2028-03-31'
+    expected: 3.0
     met: null
-    metric: Variación del margen bruto del ejercicio fiscal 2028 frente al ejercicio
-      fiscal 2027
-    prediction: El margen bruto anual del ejercicio fiscal 2028 no será más de 0,20
-      puntos porcentuales inferior al del ejercicio fiscal 2027.
-    unit: puntos porcentuales como máximo de contracción
+    metric: Crecimiento interanual de ingresos consolidados en cuatro trimestres acumulados
+    prediction: Los ingresos consolidados de TJX para los cuatro trimestres consecutivos
+      terminados en el último trimestre reportado hasta el 2027-12-31 serán al menos
+      un 3% superiores a los de los cuatro trimestres comparables anteriores.
+    unit: porcentaje mínimo
   priority: important
   probability: 0.5
-  rationale: El contexto suministrado registra una mejora del margen bruto. Una combinación
-    favorable de mercancía y control de costes podría sostenerla, pero no se dispone
-    de datos suficientes para atribuirla a factores estructurales o evaluar su persistencia.
-  review_trigger: Dejar de creerla si TJX informa una contracción interanual superior
-    a 0,20 puntos porcentuales en el margen bruto acumulado durante dos trimestres
-    consecutivos del ejercicio fiscal 2028.
+  rationale: La evidencia disponible señala crecimiento de ingresos, mientras que
+    la expansión del modelo entre cuatro segmentos podría sostener ventas consolidadas.
+    Sin datos de mercado direccionable, penetración o previsiones de la compañía,
+    la prueba debe centrarse en los ingresos efectivamente reportados.
+  review_trigger: Dejar de creerla si una publicación de resultados disponible antes
+    del 2028-03-31 informa una caída interanual de ingresos en dos trimestres consecutivos
+    o si el crecimiento acumulado de cuatro trimestres queda por debajo del 3%.
   secondary_hypotheses:
   - H1-OPP-MB-TJX
-  statement: La mejora reciente del margen bruto de TJX no se revertirá de forma material
-    en el ejercicio fiscal 2028.
+  statement: El crecimiento de ventas de TJX se traducirá en crecimiento de ingresos
+    consolidados durante los próximos cuatro trimestres reportados.
   status: ACTIVE
   ticker: TJX
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de TJX es igual o inferior a la del S&P 500 durante
-      el periodo definido.
+  - condition: El rendimiento total de TJX menos el rendimiento total de XLY es inferior
+      a 5 puntos porcentuales durante el período indicado.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: TJX supera al S&P 500 por menos de 5 puntos porcentuales.
+  - condition: Los datos de precios ajustados y distribuciones muestran que TJX rindió
+      igual o peor que XLY.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de TJX es igual o inferior a la del S&P 500 durante el periodo
-    definido.
-  - TJX supera al S&P 500 por menos de 5 puntos porcentuales.
+  - El rendimiento total de TJX menos el rendimiento total de XLY es inferior a 5
+    puntos porcentuales durante el período indicado.
+  - Los datos de precios ajustados y distribuciones muestran que TJX rindió igual
+    o peor que XLY.
   horizon: medio
   id: H4-OPP-MB-TJX
   opportunity_id: OPP-MB-TJX
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-20'
+    deadline: '2027-12-02'
     expected: 5.0
     met: null
-    metric: Rentabilidad total de TJX menos rentabilidad total del S&P 500
-    prediction: Entre el 2026-11-20 y el 2027-11-20, la rentabilidad total de TJX,
-      incluidos dividendos, superará en al menos 5 puntos porcentuales la rentabilidad
-      total del S&P 500.
-    unit: puntos porcentuales
-  priority: informational
+    metric: Rendimiento total de TJX menos rendimiento total de XLY en doce meses
+    prediction: Entre el cierre del 2026-12-02 y el cierre del 2027-12-02, el rendimiento
+      total de TJX, incluidos dividendos, superará al rendimiento total de XLY en
+      al menos 5 puntos porcentuales.
+    unit: puntos porcentuales mínimo
+  priority: important
   probability: 0.5
-  rationale: La continuidad del crecimiento rentable podría favorecer la valoración
-    de TJX frente al mercado. Sin embargo, el paquete no incluye precio, múltiplos,
-    expectativas de consenso ni una valoración fundamental; por ello, la hipótesis
-    sobre rendimiento relativo es una predicción de mercado que debe contrastarse,
-    no una conclusión sobre infravaloración.
-  review_trigger: Dejar de creerla antes de la fecha objetivo si se incumplen H1 y
-    H2 según sus criterios de falsación; evaluar definitivamente la hipótesis el 2027-11-20.
+  rationale: Si las ventas comparables y la generación de caja se mantienen, la resiliencia
+    operativa del formato off-price podría favorecer el rendimiento de la acción frente
+    a un índice sectorial amplio. El contexto no incluye valoración actual ni expectativas
+    de mercado; por ello, la hipótesis prueba el resultado bursátil relativo, no que
+    la acción esté barata.
+  review_trigger: Dejar de creerla el 2027-12-02 si la diferencia de rendimiento total
+    entre TJX y XLY desde el 2026-12-02 es inferior a 5 puntos porcentuales.
   secondary_hypotheses:
   - H1-OPP-MB-TJX
   - H2-OPP-MB-TJX
-  statement: Si TJX sostiene crecimiento de ventas comparables y de flujo de caja
-    libre, sus acciones obtendrán una rentabilidad total superior a la del S&P 500
-    durante los doce meses posteriores a la fecha de corte.
+  statement: La acción de TJX superará el rendimiento del ETF Consumer Discretionary
+    Select Sector SPDR Fund (XLY) en los doce meses posteriores a la fecha de corte.
   status: ACTIVE
   ticker: TJX
   version: 1

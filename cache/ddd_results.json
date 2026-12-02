@@ -1,116 +1,640 @@
 {
-  "total": 12,
+  "total": 11,
   "processed": [
     {
-      "opp_id": "OPP-MB-PSX",
-      "ticker": "PSX",
-      "status": "completed",
-      "score": 77,
-      "reason": "FORCE re-research UNDER_RESEARCH (score=0)",
-      "errors": []
-    },
-    {
-      "opp_id": "OPP-MB-RACE",
-      "ticker": "RACE",
-      "status": "completed",
-      "score": 67.94,
-      "reason": "FORCE re-research UNDER_RESEARCH (score=60)",
-      "errors": []
-    },
-    {
-      "opp_id": "OPP-MB-ROKU",
-      "ticker": "ROKU",
-      "status": "completed",
-      "score": 100,
-      "reason": "FORCE re-research UNDER_RESEARCH (score=65)",
-      "errors": []
-    },
-    {
-      "opp_id": "OPP-MB-ROST",
-      "ticker": "ROST",
-      "status": "completed",
-      "score": 68.53,
-      "reason": "FORCE re-research UNDER_RESEARCH (score=61)",
-      "errors": []
-    },
-    {
-      "opp_id": "OPP-MB-RTX",
-      "ticker": "RTX",
-      "status": "completed",
-      "score": 74.09,
-      "reason": "FORCE re-research UNDER_RESEARCH (score=0)",
-      "errors": []
-    },
-    {
-      "opp_id": "OPP-MB-SAN",
-      "ticker": "SAN",
-      "status": "ddd_failed",
-      "score": null,
-      "reason": "FORCE re-research UNDER_RESEARCH (score=0)",
-      "errors": []
-    },
-    {
-      "opp_id": "OPP-MB-SBS",
-      "ticker": "SBS",
-      "status": "completed",
-      "score": 36,
-      "reason": "FORCE re-research UNDER_RESEARCH (score=0)",
-      "errors": []
-    },
-    {
-      "opp_id": "OPP-MB-SBUX",
-      "ticker": "SBUX",
+      "opp_id": "OPP-MULTIBAGGERS-SPOT-0001",
+      "ticker": "SPOT",
       "status": "completed",
       "score": 68,
       "reason": "FORCE re-research UNDER_RESEARCH (score=0)",
       "errors": []
     },
     {
-      "opp_id": "OPP-MB-SCCO",
-      "ticker": "SCCO",
+      "opp_id": "OPP-MULTIBAGGERS-SWKS-0001",
+      "ticker": "SWKS",
       "status": "completed",
-      "score": 71.04,
+      "score": 65.6,
       "reason": "FORCE re-research UNDER_RESEARCH (score=0)",
       "errors": []
     },
     {
-      "opp_id": "OPP-MB-SHEL",
-      "ticker": "SHEL",
+      "opp_id": "OPP-MB-SYY",
+      "ticker": "SYY",
+      "status": "completed",
+      "score": 68.04,
+      "reason": "FORCE re-research UNDER_RESEARCH (score=0)",
+      "errors": []
+    },
+    {
+      "opp_id": "OPP-MB-TEO",
+      "ticker": "TEO",
+      "status": "completed",
+      "score": 58,
+      "reason": "FORCE re-research UNDER_RESEARCH (score=0)",
+      "errors": []
+    },
+    {
+      "opp_id": "OPP-MB-TJX",
+      "ticker": "TJX",
+      "status": "completed",
+      "score": 58,
+      "reason": "FORCE re-research UNDER_RESEARCH (score=0)",
+      "errors": []
+    },
+    {
+      "opp_id": "OPP-MULTIBAGGERS-TM-0001",
+      "ticker": "TM",
       "status": "completed",
       "score": 67,
       "reason": "FORCE re-research UNDER_RESEARCH (score=0)",
       "errors": []
     },
     {
-      "opp_id": "OPP-MB-SLB",
-      "ticker": "SLB",
+      "opp_id": "OPP-MB-TMO",
+      "ticker": "TMO",
       "status": "completed",
-      "score": 42,
+      "score": 54,
       "reason": "FORCE re-research UNDER_RESEARCH (score=0)",
       "errors": []
     },
     {
-      "opp_id": "OPP-MB-SNA",
-      "ticker": "SNA",
+      "opp_id": "OPP-MB-TS",
+      "ticker": "TS",
       "status": "completed",
-      "score": 58,
+      "score": 62,
+      "reason": "FORCE re-research UNDER_RESEARCH (score=60)",
+      "errors": []
+    },
+    {
+      "opp_id": "OPP-MB-TSM",
+      "ticker": "TSM",
+      "status": "completed",
+      "score": 56,
+      "reason": "FORCE re-research UNDER_RESEARCH (score=0)",
+      "errors": []
+    },
+    {
+      "opp_id": "OPP-MB-TTE",
+      "ticker": "TTE",
+      "status": "completed",
+      "score": 60,
+      "reason": "FORCE re-research UNDER_RESEARCH (score=0)",
+      "errors": []
+    },
+    {
+      "opp_id": "OPP-MB-TWLO",
+      "ticker": "TWLO",
+      "status": "completed",
+      "score": 65.33,
       "reason": "FORCE re-research UNDER_RESEARCH (score=0)",
       "errors": []
     }
   ],
   "skipped": [],
-  "assessments": [],
-  "errors": [
+  "assessments": [
     {
-      "ticker": "SAN",
-      "opp_id": "OPP-MB-SAN",
-      "status": "ddd_failed",
-      "error": "OpenAI incomplete or refused response (finish_reason=length)",
-      "errors": []
+      "ticker": "SPOT",
+      "opp_id": "OPP-MULTIBAGGERS-SPOT-0001",
+      "status": "completed",
+      "conviction_score": 60,
+      "recommendation": "BLOCKED",
+      "board_approved": false,
+      "decision_type": null,
+      "decision_id": null,
+      "automatic_block_reason": "authorization_rules_not_all_passed",
+      "assessments": {
+        "BusinessAssessmentEngine": 64,
+        "ValuationAssessmentEngine": 50,
+        "RecoveryAssessmentEngine": 54,
+        "RiskAssessmentEngine": 80,
+        "PortfolioAssessmentEngine": 50
+      },
+      "rules_passed": [
+        "RULE-003",
+        "RULE-004",
+        "RULE-010"
+      ],
+      "rules_failed": [
+        "RULE-001",
+        "RULE-005",
+        "RULE-008"
+      ],
+      "rules_details": {
+        "RULE-001": "Business quality: 64/70",
+        "RULE-003": "Rerating: 54/50",
+        "RULE-004": "Risk: 80/50",
+        "RULE-005": "Conviction: 60/65",
+        "RULE-008": "B/R 0.6:1 \u274c (Bull +17.2% / Bear -29.3%)",
+        "RULE-010": "Fuente y fecha de corte verificadas; cobertura 5/5"
+      },
+      "data_quality": "good",
+      "financial_data_quality": {
+        "status": "good",
+        "core_metric_coverage": "5/5",
+        "missing_core_metrics": [],
+        "source": "stockanalysis.com",
+        "as_of_date": "2026-09-30",
+        "as_of_basis": "period_end_date",
+        "as_of_date_source": "stockanalysis.com",
+        "missing_provenance": [],
+        "conflicting_core_metrics": [],
+        "unreconciled_core_metrics": []
+      }
+    },
+    {
+      "ticker": "SWKS",
+      "opp_id": "OPP-MULTIBAGGERS-SWKS-0001",
+      "status": "completed",
+      "conviction_score": 53,
+      "recommendation": "BLOCKED",
+      "board_approved": false,
+      "decision_type": null,
+      "decision_id": null,
+      "automatic_block_reason": "authorization_rules_not_all_passed",
+      "assessments": {
+        "BusinessAssessmentEngine": 50,
+        "ValuationAssessmentEngine": 50,
+        "RecoveryAssessmentEngine": 50,
+        "RiskAssessmentEngine": 70,
+        "PortfolioAssessmentEngine": 50
+      },
+      "rules_passed": [
+        "RULE-003",
+        "RULE-004",
+        "RULE-010"
+      ],
+      "rules_failed": [
+        "RULE-001",
+        "RULE-005",
+        "RULE-008"
+      ],
+      "rules_details": {
+        "RULE-001": "Business quality: 50/70",
+        "RULE-003": "Rerating: 50/50",
+        "RULE-004": "Risk: 70/50",
+        "RULE-005": "Conviction: 53/65",
+        "RULE-008": "B/R 1.3:1 \u274c (Bull +35.3% / Bear -26.7%)",
+        "RULE-010": "Fuente y fecha de corte verificadas; cobertura 5/5"
+      },
+      "data_quality": "good",
+      "financial_data_quality": {
+        "status": "good",
+        "core_metric_coverage": "5/5",
+        "missing_core_metrics": [],
+        "source": "stockanalysis.com",
+        "as_of_date": "2026-10-02",
+        "as_of_basis": "period_end_date",
+        "as_of_date_source": "stockanalysis.com",
+        "missing_provenance": [],
+        "conflicting_core_metrics": [],
+        "unreconciled_core_metrics": []
+      }
+    },
+    {
+      "ticker": "SYY",
+      "opp_id": "OPP-MB-SYY",
+      "status": "completed",
+      "conviction_score": 56,
+      "recommendation": "BLOCKED",
+      "board_approved": false,
+      "decision_type": null,
+      "decision_id": null,
+      "automatic_block_reason": "authorization_rules_not_all_passed",
+      "assessments": {
+        "BusinessAssessmentEngine": 47,
+        "ValuationAssessmentEngine": 60,
+        "RecoveryAssessmentEngine": 51,
+        "RiskAssessmentEngine": 80,
+        "PortfolioAssessmentEngine": 50
+      },
+      "rules_passed": [
+        "RULE-003",
+        "RULE-004",
+        "RULE-008",
+        "RULE-010"
+      ],
+      "rules_failed": [
+        "RULE-001",
+        "RULE-005"
+      ],
+      "rules_details": {
+        "RULE-001": "Business quality: 47/70",
+        "RULE-003": "Rerating: 51/50",
+        "RULE-004": "Risk: 80/50",
+        "RULE-005": "Conviction: 56/65",
+        "RULE-008": "B/R 5.7:1 \u2705 (Bull +25.0% / Bear -4.4%)",
+        "RULE-010": "Fuente y fecha de corte verificadas; cobertura 5/5"
+      },
+      "data_quality": "good",
+      "financial_data_quality": {
+        "status": "good",
+        "core_metric_coverage": "5/5",
+        "missing_core_metrics": [],
+        "source": "stockanalysis.com",
+        "as_of_date": "2026-09-26",
+        "as_of_basis": "period_end_date",
+        "as_of_date_source": "stockanalysis.com",
+        "missing_provenance": [],
+        "conflicting_core_metrics": [],
+        "unreconciled_core_metrics": []
+      }
+    },
+    {
+      "ticker": "TEO",
+      "opp_id": "OPP-MB-TEO",
+      "status": "completed",
+      "conviction_score": 51,
+      "recommendation": "BLOCKED",
+      "board_approved": false,
+      "decision_type": null,
+      "decision_id": null,
+      "automatic_block_reason": "authorization_rules_not_all_passed",
+      "assessments": {
+        "BusinessAssessmentEngine": 40,
+        "ValuationAssessmentEngine": 60,
+        "RecoveryAssessmentEngine": 52,
+        "RiskAssessmentEngine": 60,
+        "PortfolioAssessmentEngine": 50
+      },
+      "rules_passed": [
+        "RULE-003",
+        "RULE-004",
+        "RULE-008",
+        "RULE-010"
+      ],
+      "rules_failed": [
+        "RULE-001",
+        "RULE-005"
+      ],
+      "rules_details": {
+        "RULE-001": "Business quality: 40/70",
+        "RULE-003": "Rerating: 52/50",
+        "RULE-004": "Risk: 60/50",
+        "RULE-005": "Conviction: 51/65",
+        "RULE-008": "B/R 7.7:1 \u2705 (Bull +106.2% / Bear -13.8%)",
+        "RULE-010": "Fuente y fecha de corte verificadas; cobertura 5/5"
+      },
+      "data_quality": "good",
+      "financial_data_quality": {
+        "status": "good",
+        "core_metric_coverage": "5/5",
+        "missing_core_metrics": [],
+        "source": "stockanalysis.com",
+        "as_of_date": "2026-09-30",
+        "as_of_basis": "period_end_date",
+        "as_of_date_source": "stockanalysis.com",
+        "missing_provenance": [],
+        "conflicting_core_metrics": [],
+        "unreconciled_core_metrics": []
+      }
+    },
+    {
+      "ticker": "TJX",
+      "opp_id": "OPP-MB-TJX",
+      "status": "completed",
+      "conviction_score": 58,
+      "recommendation": "BLOCKED",
+      "board_approved": false,
+      "decision_type": null,
+      "decision_id": null,
+      "automatic_block_reason": "authorization_rules_not_all_passed",
+      "assessments": {
+        "BusinessAssessmentEngine": 60,
+        "ValuationAssessmentEngine": 50,
+        "RecoveryAssessmentEngine": 52,
+        "RiskAssessmentEngine": 80,
+        "PortfolioAssessmentEngine": 50
+      },
+      "rules_passed": [
+        "RULE-003",
+        "RULE-004",
+        "RULE-008",
+        "RULE-010"
+      ],
+      "rules_failed": [
+        "RULE-001",
+        "RULE-005"
+      ],
+      "rules_details": {
+        "RULE-001": "Business quality: 60/70",
+        "RULE-003": "Rerating: 52/50",
+        "RULE-004": "Risk: 80/50",
+        "RULE-005": "Conviction: 58/65",
+        "RULE-008": "B/R 110.1:1 \u2705 (Bull +40.2% / Bear -0.4%)",
+        "RULE-010": "Fuente y fecha de corte verificadas; cobertura 5/5"
+      },
+      "data_quality": "good",
+      "financial_data_quality": {
+        "status": "good",
+        "core_metric_coverage": "5/5",
+        "missing_core_metrics": [],
+        "source": "stockanalysis.com",
+        "as_of_date": "2026-10-31",
+        "as_of_basis": "period_end_date",
+        "as_of_date_source": "stockanalysis.com",
+        "missing_provenance": [],
+        "conflicting_core_metrics": [],
+        "unreconciled_core_metrics": []
+      }
+    },
+    {
+      "ticker": "TM",
+      "opp_id": "OPP-MULTIBAGGERS-TM-0001",
+      "status": "completed",
+      "conviction_score": 49,
+      "recommendation": "BLOCKED",
+      "board_approved": false,
+      "decision_type": null,
+      "decision_id": null,
+      "automatic_block_reason": "authorization_rules_not_all_passed",
+      "assessments": {
+        "BusinessAssessmentEngine": 40,
+        "ValuationAssessmentEngine": 40,
+        "RecoveryAssessmentEngine": 50,
+        "RiskAssessmentEngine": 80,
+        "PortfolioAssessmentEngine": 50
+      },
+      "rules_passed": [
+        "RULE-003",
+        "RULE-004",
+        "RULE-010"
+      ],
+      "rules_failed": [
+        "RULE-001",
+        "RULE-005",
+        "RULE-008"
+      ],
+      "rules_details": {
+        "RULE-001": "Business quality: 40/70",
+        "RULE-003": "Rerating: 50/50",
+        "RULE-004": "Risk: 80/50",
+        "RULE-005": "Conviction: 49/65",
+        "RULE-008": "Asimetr\u00eda provisional; autorizaci\u00f3n bloqueada: Bear debe mostrar downside y Bull upside frente al precio actual",
+        "RULE-010": "Fuente y fecha de corte verificadas; cobertura 5/5"
+      },
+      "data_quality": "good",
+      "financial_data_quality": {
+        "status": "good",
+        "core_metric_coverage": "5/5",
+        "missing_core_metrics": [],
+        "source": "stockanalysis.com",
+        "as_of_date": "2026-09-30",
+        "as_of_basis": "period_end_date",
+        "as_of_date_source": "stockanalysis.com",
+        "missing_provenance": [],
+        "conflicting_core_metrics": [],
+        "unreconciled_core_metrics": []
+      }
+    },
+    {
+      "ticker": "TMO",
+      "opp_id": "OPP-MB-TMO",
+      "status": "completed",
+      "conviction_score": 54,
+      "recommendation": "BLOCKED",
+      "board_approved": false,
+      "decision_type": null,
+      "decision_id": null,
+      "automatic_block_reason": "authorization_rules_not_all_passed",
+      "assessments": {
+        "BusinessAssessmentEngine": 54,
+        "ValuationAssessmentEngine": 50,
+        "RecoveryAssessmentEngine": 50,
+        "RiskAssessmentEngine": 70,
+        "PortfolioAssessmentEngine": 50
+      },
+      "rules_passed": [
+        "RULE-003",
+        "RULE-004",
+        "RULE-010"
+      ],
+      "rules_failed": [
+        "RULE-001",
+        "RULE-005",
+        "RULE-008"
+      ],
+      "rules_details": {
+        "RULE-001": "Business quality: 54/70",
+        "RULE-003": "Rerating: 50/50",
+        "RULE-004": "Risk: 70/50",
+        "RULE-005": "Conviction: 54/65",
+        "RULE-008": "B/R 1.3:1 \u274c (Bull +19.3% / Bear -15.2%)",
+        "RULE-010": "Fuente y fecha de corte verificadas; cobertura 5/5"
+      },
+      "data_quality": "good",
+      "financial_data_quality": {
+        "status": "good",
+        "core_metric_coverage": "5/5",
+        "missing_core_metrics": [],
+        "source": "stockanalysis.com",
+        "as_of_date": "2026-09-26",
+        "as_of_basis": "period_end_date",
+        "as_of_date_source": "stockanalysis.com",
+        "missing_provenance": [],
+        "conflicting_core_metrics": [],
+        "unreconciled_core_metrics": []
+      }
+    },
+    {
+      "ticker": "TS",
+      "opp_id": "OPP-MB-TS",
+      "status": "completed",
+      "conviction_score": 59,
+      "recommendation": "BLOCKED",
+      "board_approved": false,
+      "decision_type": null,
+      "decision_id": null,
+      "automatic_block_reason": "authorization_rules_not_all_passed",
+      "assessments": {
+        "BusinessAssessmentEngine": 54,
+        "ValuationAssessmentEngine": 60,
+        "RecoveryAssessmentEngine": 52,
+        "RiskAssessmentEngine": 80,
+        "PortfolioAssessmentEngine": 50
+      },
+      "rules_passed": [
+        "RULE-003",
+        "RULE-004",
+        "RULE-010"
+      ],
+      "rules_failed": [
+        "RULE-001",
+        "RULE-005",
+        "RULE-008"
+      ],
+      "rules_details": {
+        "RULE-001": "Business quality: 54/70",
+        "RULE-003": "Rerating: 52/50",
+        "RULE-004": "Risk: 80/50",
+        "RULE-005": "Conviction: 59/65",
+        "RULE-008": "B/R 2.9:1 \u274c (Bull +51.0% / Bear -17.6%)",
+        "RULE-010": "Fuente y fecha de corte verificadas; cobertura 5/5"
+      },
+      "data_quality": "good",
+      "financial_data_quality": {
+        "status": "good",
+        "core_metric_coverage": "5/5",
+        "missing_core_metrics": [],
+        "source": "stockanalysis.com",
+        "as_of_date": "2026-09-30",
+        "as_of_basis": "period_end_date",
+        "as_of_date_source": "stockanalysis.com",
+        "missing_provenance": [],
+        "conflicting_core_metrics": [],
+        "unreconciled_core_metrics": []
+      }
+    },
+    {
+      "ticker": "TSM",
+      "opp_id": "OPP-MB-TSM",
+      "status": "completed",
+      "conviction_score": 64,
+      "recommendation": "BLOCKED",
+      "board_approved": false,
+      "decision_type": null,
+      "decision_id": null,
+      "automatic_block_reason": "authorization_rules_not_all_passed",
+      "assessments": {
+        "BusinessAssessmentEngine": 76,
+        "ValuationAssessmentEngine": 50,
+        "RecoveryAssessmentEngine": 56,
+        "RiskAssessmentEngine": 80,
+        "PortfolioAssessmentEngine": 50
+      },
+      "rules_passed": [
+        "RULE-001",
+        "RULE-003",
+        "RULE-004",
+        "RULE-010"
+      ],
+      "rules_failed": [
+        "RULE-005",
+        "RULE-008"
+      ],
+      "rules_details": {
+        "RULE-001": "Business quality: 76/70",
+        "RULE-003": "Rerating: 56/50",
+        "RULE-004": "Risk: 80/50",
+        "RULE-005": "Conviction: 64/65",
+        "RULE-008": "Asimetr\u00eda provisional; autorizaci\u00f3n bloqueada: Bear debe mostrar downside y Bull upside frente al precio actual",
+        "RULE-010": "Fuente y fecha de corte verificadas; cobertura 5/5"
+      },
+      "data_quality": "good",
+      "financial_data_quality": {
+        "status": "good",
+        "core_metric_coverage": "5/5",
+        "missing_core_metrics": [],
+        "source": "stockanalysis.com",
+        "as_of_date": "2026-09-30",
+        "as_of_basis": "period_end_date",
+        "as_of_date_source": "stockanalysis.com",
+        "missing_provenance": [],
+        "conflicting_core_metrics": [],
+        "unreconciled_core_metrics": []
+      }
+    },
+    {
+      "ticker": "TTE",
+      "opp_id": "OPP-MB-TTE",
+      "status": "completed",
+      "conviction_score": 59,
+      "recommendation": "BLOCKED",
+      "board_approved": false,
+      "decision_type": null,
+      "decision_id": null,
+      "automatic_block_reason": "authorization_rules_not_all_passed",
+      "assessments": {
+        "BusinessAssessmentEngine": 58,
+        "ValuationAssessmentEngine": 60,
+        "RecoveryAssessmentEngine": 54,
+        "RiskAssessmentEngine": 70,
+        "PortfolioAssessmentEngine": 50
+      },
+      "rules_passed": [
+        "RULE-003",
+        "RULE-004",
+        "RULE-010"
+      ],
+      "rules_failed": [
+        "RULE-001",
+        "RULE-005",
+        "RULE-008"
+      ],
+      "rules_details": {
+        "RULE-001": "Business quality: 58/70",
+        "RULE-003": "Rerating: 54/50",
+        "RULE-004": "Risk: 70/50",
+        "RULE-005": "Conviction: 59/65",
+        "RULE-008": "Asimetr\u00eda provisional; autorizaci\u00f3n bloqueada: Bear debe mostrar downside y Bull upside frente al precio actual",
+        "RULE-010": "Fuente y fecha de corte verificadas; cobertura 5/5"
+      },
+      "data_quality": "good",
+      "financial_data_quality": {
+        "status": "good",
+        "core_metric_coverage": "5/5",
+        "missing_core_metrics": [],
+        "source": "stockanalysis.com",
+        "as_of_date": "2026-09-30",
+        "as_of_basis": "period_end_date",
+        "as_of_date_source": "stockanalysis.com",
+        "missing_provenance": [],
+        "conflicting_core_metrics": [],
+        "unreconciled_core_metrics": []
+      }
+    },
+    {
+      "ticker": "TWLO",
+      "opp_id": "OPP-MB-TWLO",
+      "status": "completed",
+      "conviction_score": 56,
+      "recommendation": "BLOCKED",
+      "board_approved": false,
+      "decision_type": null,
+      "decision_id": null,
+      "automatic_block_reason": "authorization_rules_not_all_passed",
+      "assessments": {
+        "BusinessAssessmentEngine": 54,
+        "ValuationAssessmentEngine": 50,
+        "RecoveryAssessmentEngine": 52,
+        "RiskAssessmentEngine": 80,
+        "PortfolioAssessmentEngine": 50
+      },
+      "rules_passed": [
+        "RULE-003",
+        "RULE-004",
+        "RULE-008",
+        "RULE-010"
+      ],
+      "rules_failed": [
+        "RULE-001",
+        "RULE-005"
+      ],
+      "rules_details": {
+        "RULE-001": "Business quality: 54/70",
+        "RULE-003": "Rerating: 52/50",
+        "RULE-004": "Risk: 80/50",
+        "RULE-005": "Conviction: 56/65",
+        "RULE-008": "B/R 5.0:1 \u2705 (Bull +69.5% / Bear -13.9%)",
+        "RULE-010": "Fuente y fecha de corte verificadas; cobertura 5/5"
+      },
+      "data_quality": "good",
+      "financial_data_quality": {
+        "status": "good",
+        "core_metric_coverage": "5/5",
+        "missing_core_metrics": [],
+        "source": "stockanalysis.com",
+        "as_of_date": "2026-09-30",
+        "as_of_basis": "period_end_date",
+        "as_of_date_source": "stockanalysis.com",
+        "missing_provenance": [],
+        "conflicting_core_metrics": [],
+        "unreconciled_core_metrics": []
+      }
     }
   ],
-  "status": "failed",
-  "deferred_count": 37,
+  "errors": [],
+  "status": "partial_deferred",
+  "deferred_count": 26,
   "quarantined_count": 15,
   "capacity_failure": null,
   "event_type": "monthly",

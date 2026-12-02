@@ -1,162 +1,145 @@
 ## 1. Visión General de la Compañía
 
-The TJX Companies, Inc. ([[TJX]]) es un minorista global de ropa, calzado, accesorios y artículos para el hogar que opera con una estrategia *off-price*. Compra mercancía de marca y de temporada a fabricantes, marcas y otros proveedores, incluidos excedentes, y la ofrece a consumidores a precios descontados. Su propuesta combina ahorro con una selección cambiante de productos.
+The TJX Companies, Inc. ([[TJX]]) es un minorista global de ropa, calzado, accesorios y artículos para el hogar que opera con un modelo *off-price*. Compra mercancía de marca y de temporada a fabricantes, mayoristas y otros proveedores en condiciones consideradas atractivas, y la vende a precios inferiores a los habituales en otros canales.
 
-El negocio opera mediante cuatro segmentos, según el material de investigación disponible. No se proporcionan nombres de segmentos, desglose de ventas por geografía ni datos de penetración por mercado o categoría; por tanto, la composición geográfica y la exposición de cada segmento no pueden cuantificarse aquí.
+La propuesta de valor se dirige a consumidores sensibles al precio que buscan marcas reconocidas y a compradores que valoran la variedad cambiante y el descubrimiento de ofertas. El paquete de investigación identifica cuatro segmentos operativos, aunque solo nombra explícitamente a [[Marmaxx]] y [[HomeGoods]]; la composición completa y la distribución geográfica por segmento requieren verificación.
 
-La oportunidad de inversión se clasifica como **investigación requerida**: la evidencia operativa disponible es favorable, pero no valida por sí sola una tesis de crecimiento extraordinario ni una valoración atractiva.
+**Estado de la evidencia:** la descripción del negocio y sus segmentos procede del resumen de investigación recibido el 2 de diciembre de 2026. No se aportan en el paquete cifras verificables de ventas por país o segmento.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-### Fuentes de valor y drivers de ingresos
+### Modelo y drivers de ingresos
 
-El modelo depende de la capacidad de comprar mercancía atractiva a precios que permitan mantener la propuesta de descuento y de rotar una oferta suficientemente variada. Los principales drivers identificados son:
+El modelo depende de identificar y negociar oportunidades de compra de mercancía y de convertirlas en ventas mediante la red de tiendas. Los drivers identificados son:
 
-- Disponibilidad y calidad de las oportunidades de compra de mercancía.
-- Atractivo de la selección y frecuencia de rotación de productos.
-- Tráfico y demanda de consumidores sensibles al precio.
-- Ejecución de compras, logística y operación de tiendas.
-- Evolución de ventas y márgenes.
+- Apertura y productividad de tiendas.
+- Tráfico, conversión y tamaño promedio de cesta.
+- Disponibilidad de mercancía atractiva y variedad del surtido.
 
-Entre los clientes se encuentran consumidores sensibles al precio que buscan marcas con descuento y compradores que valoran la variedad y la rotación frecuente.
+La información disponible no desglosa cuánto del crecimiento proviene de aperturas, ventas comparables, precios, mezcla o expansión geográfica.
 
-### Ventaja competitiva
+### Ventaja competitiva y dinámica del sector
 
-La ventaja descrita se basa en escala de compras, relaciones con proveedores, experiencia en la adquisición de mercancía oportunista y capacidades logísticas. La evaluación aportada caracteriza el posicionamiento como líder y el moat como **estrecho**. Estas calificaciones son cualitativas y no están acompañadas de datos que permitan medir durabilidad, retornos incrementales sobre capital o ventaja frente a competidores.
+La evaluación cualitativa de AOIF considera que la ventaja competitiva se apoya en la escala de compras, las relaciones con proveedores y la capacidad para adquirir lotes oportunistas. AOIF califica la amplitud del moat como «amplio» y la posición competitiva como «líder». Estas valoraciones son hipótesis de trabajo: el paquete no incluye datos que permitan medir participación de mercado, retornos por segmento, condiciones de compra frente a competidores o durabilidad de esas ventajas.
 
-[[ROST]] es la compañía relacionada más directamente identificada en la lista de empresas del sector. La competencia también incluye otros minoristas de ropa y hogar y canales de comercio electrónico, pero el material disponible no aporta comparaciones cuantitativas de cuota, precios o crecimiento.
+La industria minorista de ropa y hogar es competitiva y sensible al ciclo económico, el empleo, la inflación y el ingreso disponible. Entre las compañías del universo sectorial de la wiki que pueden servir como referencias de exposición al gasto discrecional están [[ANF]], [[DECK]] y [[HD]]; no se aportan comparaciones directas de modelo, escala o resultados frente a ellas.
 
 ## 3. Perfil Financiero
 
-Las cifras siguientes proceden del material de investigación suministrado. Cuando no se indica una fuente o período verificable, se señala expresamente.
+Las métricas siguientes proceden de los inputs recibidos. Sus definiciones, fechas de corte y comparabilidad no están plenamente documentadas, por lo que deben verificarse antes de utilizarlas en una valoración.
 
-| Métrica | Valor | Período / fecha | Fuente y limitaciones |
+| Métrica | Valor reportado | Periodo o fecha | Fuente y observaciones |
 |---|---:|---|---|
-| Ventas | 49.936 | FY 2023 | StockAnalysis, *financials*; unidad no especificada en el paquete |
-| Ventas | 60.372 | FY 2026 | StockAnalysis, *financials*; unidad no especificada en el paquete |
-| Ventas | 63.198 | TTM | Al 2026-10-31; StockAnalysis, *financials*; unidad no especificada en el paquete |
-| Margen bruto | 27,61% | FY 2023 | StockAnalysis, *financials* |
-| Margen bruto | 30,96% | FY 2026 | StockAnalysis, *financials* |
-| Margen bruto | 31,34% | TTM | Al 2026-10-31; StockAnalysis, *financials* |
-| Crecimiento del FCF | 36,01% | TTM | Valor reportado; falta la base comparativa necesaria para recalcularlo |
-| Deuda total | 13.417 | Al 2026-10-31 | StockAnalysis, *financials*; unidad y escala no especificadas |
-| Efectivo e inversiones | 4.610 | Al 2026-10-31 | StockAnalysis, *financials*; unidad y escala no especificadas |
-| Current ratio | 1,13x | Al 2026-10-31 | [StockAnalysis](https://stockanalysis.com/stocks/TJX/statistics/) |
-| Crecimiento de ingresos | 7,15% | No especificado | AOIF; no se proporcionan fuente ni fecha de corte |
-| Margen operativo | 12,03% | No especificado | AOIF; no se proporcionan fuente ni fecha de corte |
-| ROIC | 30,53% | No especificado | AOIF; no se proporcionan fuente ni fecha de corte |
-| P/E | 25,33x | No especificado | AOIF; no se proporcionan fecha ni fuente |
-| EV/EBITDA | 18,22x | No especificado | AOIF; no se proporcionan fecha ni fuente |
+| Ingresos | USD 60.372 millones | FY 2026, terminado el 31-ene-2026 | [Stock Analysis](https://stockanalysis.com/stocks/tjx/financials/) |
+| Ingresos | USD 49.936 millones | FY 2023, terminado el 28-ene-2023 | [Stock Analysis](https://stockanalysis.com/stocks/tjx/financials/) |
+| Margen bruto TTM | 31,34% | TTM al 31-oct-2026 | [Stock Analysis](https://stockanalysis.com/stocks/tjx/financials/) |
+| FCF TTM | USD 6.009 millones | TTM al 31-oct-2026 | [Stock Analysis](https://stockanalysis.com/stocks/tjx/financials/) |
+| Crecimiento de FCF | 36,01% | TTM al 31-oct-2026 | Tasa reportada por el proveedor; no recalculada y sin importes comparativos en el paquete |
+| Crecimiento de ingresos | 7,15% | Fecha y definición no especificadas | AOIF; pendiente de validación |
+| Margen operativo | 12,03% | Fecha y definición no especificadas | AOIF; pendiente de validación |
+| ROIC | 30,53% | Fecha y definición no especificadas | AOIF; pendiente de validación |
+| Current ratio | 1,13x | TTM al 31-oct-2026 | [Stock Analysis](https://stockanalysis.com/stocks/TJX/statistics/) |
+| Cobertura de intereses | 0 reportado | TTM al 31-oct-2026 | [Stock Analysis](https://stockanalysis.com/stocks/TJX/statistics/); cifra anómala que requiere aclaración |
+| Dilución interanual | No evaluable | Al 31-oct-2026 | Falta una serie comparable de acciones; [Stock Analysis](https://stockanalysis.com/stocks/TJX/statistics/) |
 
-Las ventas y el margen bruto reportados muestran una trayectoria ascendente entre los períodos indicados. Esto es **compatible** con mejora operativa reciente, pero no basta para atribuirla a factores estructurales ni para demostrar que sea sostenible. El FCF reportado creció 36,01% en TTM, pero el paquete no contiene la base de comparación para verificar el cálculo.
-
-La deuda total supera el efectivo e inversiones reportados en la fecha indicada. No se proporcionan definiciones, vencimientos, costos de deuda ni reconciliación de estas partidas, por lo que no se puede evaluar con precisión la carga financiera. El current ratio reportado de 1,13x no cruza el umbral de alerta indicado de 0,5x.
-
-El crecimiento compuesto de ingresos a tres años no está disponible: se descartó calcularlo al no estar identificadas explícitamente las referencias de sus inputs. Tampoco hay datos suficientes para evaluar dilución interanual.
+El aumento de ingresos entre FY 2023 y FY 2026 es una observación histórica, pero no establece por sí solo la causa ni la continuidad del crecimiento. Tampoco puede concluirse la calidad de la conversión de beneficios en caja sin cifras comparables de flujo operativo, inversión de capital y FCF.
 
 ## 4. Management y Gobierno Corporativo
 
-La evaluación cualitativa de AOIF califica la calidad del management como buena, la asignación de capital como creadora de valor y el alineamiento de insiders como moderado. No se adjuntan datos sobre el equipo directivo, remuneración, tenencia accionarial, historial de recompras o adquisiciones, ni composición e independencia del consejo de administración.
+AOIF califica cualitativamente la calidad del management como «buena», la asignación de capital como creadora de valor y el alineamiento de insiders como «moderado». Estas apreciaciones son provisionales: no se proporcionaron datos actuales sobre resultados de la dirección, remuneración, participación accionaria de insiders o historial de asignación de capital.
 
-En consecuencia, estas valoraciones deben tratarse como **juicios cualitativos no verificados**, no como conclusiones respaldadas por evidencia detallada. La evaluación de gobierno corporativo requiere revisar documentos de la compañía y datos de propiedad e incentivos antes de incorporarla a una tesis de inversión.
+El paquete tampoco incluye composición del consejo, independencia de sus miembros, comités, mecanismos de sucesión ni métricas de remuneración. No es posible emitir una conclusión fundada sobre la calidad del gobierno corporativo sin esa información.
 
 ## 5. Tesis de Inversión
 
-### Caso alcista
+La tesis a investigar es si el modelo *off-price* de [[TJX]] puede sostener el crecimiento de ventas y flujo de caja mediante una combinación de productividad y expansión de tiendas, tráfico y tamaño de cesta, y acceso continuado a mercancía atractiva.
 
-La hipótesis de inversión es que la escala de compras, las relaciones con proveedores y la capacidad de adquirir mercancía oportunista permiten a TJX ofrecer una selección cambiante a precios descontados y sostener el interés de consumidores sensibles al precio.
+**Evidencia que respalda la investigación de esa tesis:**
 
-La evidencia operativa disponible es favorable:
+- Los ingresos reportados aumentaron de USD 49.936 millones en FY 2023 a USD 60.372 millones en FY 2026. La fuente es [Stock Analysis](https://stockanalysis.com/stocks/tjx/financials/); las fechas de cierre fueron el 28 de enero de 2023 y el 31 de enero de 2026.
+- Stock Analysis reportó FCF TTM de USD 6.009 millones y crecimiento de FCF de 36,01% al 31 de octubre de 2026. La tasa no se recalculó y no se proporcionaron importes comparativos en el paquete.
+- AOIF describe una propuesta de valor basada en marcas, descuentos y surtido cambiante, y atribuye la ventaja competitiva a la escala de compras y las relaciones con proveedores. Esta explicación es cualitativa y todavía necesita validación con datos segmentados y comparativos.
+- AOIF reporta margen operativo de 12,03% y ROIC de 30,53%, pero no especifica las fechas ni las definiciones usadas. No deben tratarse como métricas plenamente verificadas hasta confirmar su origen y metodología.
 
-- Las ventas reportadas aumentaron de 49.936 en FY 2023 a 60.372 en FY 2026 y 63.198 en TTM al 2026-10-31.
-- El margen bruto reportado subió de 27,61% en FY 2023 a 30,96% en FY 2026 y 31,34% en TTM al 2026-10-31.
-- StockAnalysis reportó crecimiento del FCF TTM de 36,01%, aunque el material no incluye la base comparativa para comprobarlo.
-- AOIF aporta, sin período ni fuente especificados, cifras de 30,53% de ROIC, 12,03% de margen operativo y 7,15% de crecimiento de ingresos. Deben verificarse antes de usarse como evidencia de calidad financiera.
-
-Si las tendencias de ventas y márgenes continúan y el FCF resulta sostenible, podrían respaldar una evaluación más favorable de la calidad operativa. No se ha demostrado, sin embargo, la escala de oportunidades de reinversión ni los retornos que TJX puede generar sobre el capital incremental.
-
-### Evaluación de oportunidad
-
-La clasificación general es **investigación requerida; evidencia operativa favorable, pero tesis de multibagger no validada**. El consenso de analistas y los escenarios de precio no sustituyen una estimación de valor intrínseco.
+La tesis no equivale a una conclusión de compra ni demuestra que la acción esté infravalorada. El paquete califica la investigación como incompleta y no ofrece una valoración intrínseca.
 
 ## 6. Riesgos y Contra-Tesis
 
-### Caso bajista y riesgos clave
+### Riesgos principales
 
-- **Abastecimiento y atractivo de la mercancía:** TJX podría tener dificultades para obtener inventario atractivo a precios que sostengan su propuesta de valor. La investigación asigna a este riesgo impacto alto y probabilidad media, aunque sin cuantificación.
-- **Debilidad del consumo discrecional:** una reducción del gasto o una presión sobre el poder adquisitivo podría afectar la demanda. La evaluación aportada asigna impacto y probabilidad medios.
-- **Sostenibilidad de márgenes y FCF:** la mejora reciente podría ser transitoria o depender de factores que no se repitan.
-- **Balance y liquidez:** la deuda total reportada supera el efectivo e inversiones disponibles. La falta de información sobre vencimientos, costos y definiciones impide evaluar completamente la exposición.
-- **Ausencia de métricas de reinversión:** no hay datos verificables suficientes sobre capital invertido, retornos incrementales y capacidad de reinversión.
-- **Competencia y cambios de canal:** el comercio minorista de ropa y hogar está expuesto a cambios en preferencias, comercio electrónico y presión competitiva, según la evaluación de AOIF.
+- **Ciclo y gasto discrecional:** una desaceleración económica, inflación persistente o presión sobre el ingreso disponible podría reducir el gasto en ropa y artículos para el hogar. AOIF evalúa el impacto potencial como alto y la probabilidad como media.
+- **Abastecimiento y surtido:** menor disponibilidad de mercancía atractiva o condiciones de compra menos favorables podría afectar tráfico, márgenes y rotación. AOIF evalúa el impacto potencial como alto y la probabilidad como media.
+- **Economía por segmento insuficientemente documentada:** no se proporcionan series segmentadas ni datos sobre mercado direccionable, penetración o retornos por unidad de negocio.
+- **Indicador financiero anómalo:** la cobertura de intereses reportada como cero al 31 de octubre de 2026 no permite una lectura ordinaria de la cobertura de deuda. Debe comprobarse la definición, el cálculo y la posible calidad del dato antes de concluir que existe presión financiera.
+- **Liquidez y dilución:** el current ratio reportado fue 1,13x. No se aportó una serie comparable para evaluar dilución de acciones.
+- **Riesgo de extrapolación:** las cifras históricas de ingresos y la tasa reportada de crecimiento de FCF no bastan para inferir crecimiento futuro ni sus fuentes.
 
-### Contra-tesis de valoración
+### Contra-tesis
 
-La cotización podría ya reflejar expectativas de continuidad del crecimiento reciente. También es posible que el comportamiento operativo no justifique la valoración observada si el margen bruto o la generación de FCF se normalizan. El paquete no permite determinar cuál de estas interpretaciones es más probable.
+La continuidad del crecimiento podría no estar respaldada por ventas comparables, tráfico, cesta o aperturas sostenibles. Además, si cambia la disponibilidad de compras oportunistas o empeoran sus condiciones económicas, la propuesta de valor y los márgenes podrían debilitarse. El paquete no contiene datos suficientes para estimar la magnitud de estos efectos.
 
-### Falsadores de la tesis
+### Falsadores y señales para revisar la tesis
 
-- Períodos posteriores muestran un deterioro persistente de ventas, margen bruto o FCF frente a las tendencias reportadas.
-- Datos verificables muestran que la generación de FCF no es sostenible o depende de factores transitorios.
-- La investigación sobre proveedores, inventario y márgenes indica que TJX no puede mantener una oferta atractiva a precios compatibles con su propuesta *off-price*.
-- Datos de capital y beneficios normalizados no respaldan retornos sobre capital o reinversión atractivos.
+- Datos posteriores verificables que muestren deterioro persistente de ingresos, márgenes o FCF.
+- Evidencia de que la presión sobre la oferta de mercancía o sus condiciones de compra perjudica tráfico, márgenes o rotación.
+- Una explicación verificable de la cobertura de intereses reportada como cero que confirme presión financiera material.
+- Evidencia segmentada que contradiga la hipótesis de productividad o crecimiento sostenido de tiendas.
 
 ## 7. Catalizadores y Timeline
 
-| Catalizador / evento | Fecha esperada | Impacto potencial | Evidencia y limitaciones |
-|---|---|---|---|
-| Próxima actualización de ventas | No especificada | Podría confirmar o debilitar la continuidad del crecimiento operativo | El paquete no identifica un anuncio corporativo fechado ni una fecha de resultados |
-| Próxima actualización de márgenes | No especificada | Permitiría evaluar si la mejora de margen bruto es sostenible | Margen bruto reportado de 27,61% en FY 2023, 30,96% en FY 2026 y 31,34% TTM al 2026-10-31; StockAnalysis, *financials* |
-| Próxima actualización del FCF | No especificada | Ayudaría a comprobar la conversión de beneficios en caja y la sostenibilidad del crecimiento | Crecimiento TTM reportado de 36,01%, sin base comparativa proporcionada |
-| Verificación de retornos y reinversión | Sin fecha | Podría cambiar la evaluación de calidad del negocio y su capacidad de crecimiento | Preguntas abiertas sobre ROIC verificable, capital reinvertible y retornos incrementales |
+| Fecha o ventana | Evento o dato | Impacto potencial |
+|---|---|---|
+| Próxima actualización financiera; fecha no especificada en el paquete | Resultados verificables de ventas, márgenes y flujo de caja | Podrían confirmar o debilitar la continuidad del crecimiento y la conversión a caja. |
+| Próxima actualización corporativa; fecha no especificada | Ventas comparables, tráfico, cesta promedio y aperturas de tiendas | Permitiría distinguir entre crecimiento por expansión y crecimiento de tiendas existentes. |
+| Próxima divulgación segmentada; fecha no especificada | Resultados y métricas por segmento y geografía | Ayudaría a evaluar la contribución de cada negocio y la calidad del crecimiento. |
+| Próxima actualización financiera o de deuda; fecha no especificada | Aclaración del indicador de cobertura de intereses | Podría cambiar la lectura del riesgo financiero; el valor cero reportado requiere validación. |
 
-No se identificó un catalizador corporativo fechado. Las actualizaciones de ventas, márgenes y FCF son puntos de seguimiento, no eventos confirmados con calendario disponible.
+No se identifican en los inputs fechas concretas de próximos resultados, eventos corporativos o cambios de guía. Las ventanas indicadas son hitos de seguimiento, no eventos calendarizados.
 
 ## 8. Marco de Valoración
 
-No se estima un valor intrínseco con la información disponible. AOIF señala que faltan, entre otros elementos, FCF normalizado y datos de deuda comparables. También faltan supuestos trazables sobre crecimiento de largo plazo, márgenes sostenibles, reinversión y costo de capital.
+### Enfoque apropiado
 
-### Metodologías apropiadas para una investigación posterior
+Para un minorista establecido, la valoración debería combinar:
 
-1. **Flujo de caja descontado:** normalizar FCF a través de varios períodos y explicitar crecimiento, márgenes, inversión, capital de trabajo, estructura financiera y tasa de descuento.
-2. **Múltiplos relativos:** comparar P/E y EV/EBITDA con compañías pertinentes, en particular [[ROST]], verificando que las cifras sean contemporáneas y calculadas con definiciones coherentes.
-3. **Escenarios operativos:** modelar casos bajista, base y alcista a partir de supuestos explícitos sobre ventas, margen bruto, gastos, FCF y reinversión.
+1. **Flujo de caja descontado (DCF):** con supuestos explícitos de crecimiento de ventas comparables, aperturas, márgenes, inversión de capital, capital de trabajo y coste de capital.
+2. **Múltiplos de comparables:** EV/EBITDA y P/E, contrastados con crecimiento, rentabilidad, riesgo y condiciones del ciclo.
+3. **Análisis por segmento:** si se dispone de datos suficientes, para separar la contribución y las perspectivas de los distintos negocios.
 
-Los múltiplos de 25,33x P/E y 18,22x EV/EBITDA aportados por AOIF no tienen período, fecha ni fuente especificados y no pueden emplearse como referencia concluyente. AOIF califica el margen de seguridad como insuficiente y señala que no puede estimarse rigurosamente el valor intrínseco con el material proporcionado.
+### Referencias disponibles y limitaciones
 
-### Anclas observadas de analistas
+AOIF reporta P/E de 24,7 y EV/EBITDA de 17,65, pero no especifica fechas, precios, definiciones ni ajustes. La propia evaluación de AOIF indica que el valor intrínseco no es determinable con la información disponible y que el margen de seguridad es insuficiente. Esas cifras no constituyen por sí solas una valoración.
 
-Al 2026-10-26, el precio reportado era USD 144,90 y el consenso de precio objetivo USD 165,55, con rango de objetivos de USD 135 a USD 190. El análisis original aclara que estos valores son referencias del mercado y no una estimación de valor intrínseco.
+DDD registra una cotización observada de USD 144,90 al 26 de octubre de 2026 y un consenso de precio objetivo de USD 165 reportado al 2 de diciembre de 2026. El rango de objetivos de analistas se utiliza solo como referencia observada, no como valor intrínseco. DDD también informa un momentum de 12 meses de 1,1377% y un *drawdown* de 13,96% al 26 de octubre de 2026; estos datos de mercado no demuestran un error de valoración.
 
-El análisis de escenarios, con fecha de referencia 2026-11-20 y horizonte 2027-11-20, utiliza:
+### Escenarios de referencia
 
-| Escenario | Precio objetivo | Interpretación |
+Los escenarios de DDD tienen horizonte al 2 de diciembre de 2027 y usan anclas del rango de objetivos de analistas:
+
+| Escenario | Precio objetivo | Interpretación y limitación |
 |---|---:|---|
-| Bajista | USD 135 | Extremo bajo observado del rango de objetivos de analistas; no es una valoración intrínseca propia |
-| Alcista | USD 190 | Extremo alto observado del rango de objetivos de analistas; no es una valoración intrínseca propia |
+| Bajista | USD 135 | Ancla baja observada del rango; no es una valoración intrínseca. |
+| Alcista | USD 190 | Ancla alta observada del rango; no es una valoración intrínseca. |
 
-No se aporta un escenario base ni supuestos operativos que permitan atribuir estos objetivos a una proyección financiera independiente. Por ello, no constituyen análisis de sensibilidad de valor intrínseco.
+No se aportan supuestos financieros que permitan construir escenarios propios de beneficios, FCF o múltiplos. Por tanto, no hay base suficiente para calcular una sensibilidad de valoración fundamentada.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cuál es el mercado direccionable de TJX y cuál es su penetración por geografía y categoría?
-2. ¿Qué retornos sobre capital genera el negocio de forma verificable y cuánto capital puede reinvertirse a retornos atractivos?
-3. ¿Qué períodos, fuentes y definiciones respaldan el crecimiento de ingresos de 7,15%, el margen operativo de 12,03% y el ROIC de 30,53% reportados por AOIF?
-4. ¿Cómo se reconcilian las cifras de ventas, FCF, deuda y efectivo con estados financieros verificables, y en qué unidades están expresadas?
-5. ¿Cuál es la base comparativa del crecimiento del FCF TTM de 36,01%, y qué parte es recurrente?
-6. ¿Qué factores explican la expansión del margen bruto y cuánto de ella puede sostenerse?
-7. ¿Cómo evolucionan ventas comparables, tráfico, transacciones, inventario y rotación de mercancía?
-8. ¿Qué proporción de ventas y rentabilidad aporta cada uno de los cuatro segmentos y cada geografía?
-9. ¿Cuáles son los vencimientos, costos y condiciones de la deuda, y cómo se relacionan con el efectivo e inversiones reportados?
-10. ¿Cuál es la dilución interanual y cómo se distribuye la asignación de capital entre inversión, recompras, dividendos y otras partidas?
-11. ¿Qué evidencia respalda las evaluaciones cualitativas de calidad del management, alineamiento de insiders y asignación de capital?
-12. ¿Qué fecha y fuente corresponden a los múltiplos de valoración aportados, y qué comparación pertinente ofrecen frente a [[ROST]]?
-
-**Agenda prioritaria:** verificar estados financieros y fechas de corte; reconstruir FCF y balance con unidades consistentes; analizar retornos sobre capital y reinversión; y desarrollar una valoración basada en supuestos explícitos antes de tomar una decisión.
+1. ¿Qué proporción del crecimiento de ingresos procede de aperturas, ventas comparables, precios, mezcla y expansión geográfica?
+2. ¿Cuál es el mercado direccionable, la penetración de [[TJX]] y la posición competitiva por segmento y geografía?
+3. ¿Cómo evolucionan ventas comparables, tráfico, conversión, cesta promedio y productividad de las tiendas?
+4. ¿Qué retornos sobre capital y plazos de recuperación obtiene la empresa en aperturas, remodelaciones y otras inversiones?
+5. ¿Cómo se distribuyen ingresos, márgenes, crecimiento e inversión de capital entre los cuatro segmentos operativos?
+6. ¿Qué series comparables de flujo operativo, inversión de capital y FCF respaldan la conversión de beneficios en caja?
+7. ¿Cuál es la fecha, definición y fuente de las métricas de AOIF de crecimiento de ingresos, margen operativo, ROIC, P/E y EV/EBITDA?
+8. ¿Por qué Stock Analysis informa una cobertura de intereses de cero al 31 de octubre de 2026, y qué definición utiliza?
+9. ¿Cómo han evolucionado la deuda, el coste de financiación y el número de acciones en circulación?
+10. ¿Qué datos actuales permiten verificar remuneración, propiedad de insiders, composición del consejo y asignación de capital?
+11. ¿Qué supuestos de crecimiento, márgenes, reinversión y coste de capital justifican una valoración intrínseca y un margen de seguridad cuantificables?
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[ABNB|Airbnb, Inc.]], [[ANF|Abercrombie & Fitch Co.]], [[AVY|Avery Dennison Corporation]], [[BKNG|Booking Holdings Inc.]], [[CCL|Carnival Corporation Ltd.]], [[DECK|Deckers Outdoor Corporation]], [[EBAY|eBay Inc.]], [[ETSY|Etsy, Inc.]], [[GM|General Motors Company]], [[HMC|Honda Motor Co., Ltd.]], [[HOG|Harley-Davidson, Inc.]], [[RACE|Ferrari N.V.]], [[ROST|Ross Stores, Inc.]], [[SBUX|Starbucks Corporation]]
-- **Same Industry**: [[ANF|Abercrombie & Fitch Co.]], [[ROST|Ross Stores, Inc.]]
+- **Same Sector**: [[ABNB|Airbnb, Inc.]], [[AMZN|Amazon.com, Inc.]], [[ANF|Abercrombie & Fitch Co.]], [[AVY|Avery Dennison Corporation]], [[BKNG|Booking Holdings Inc.]], [[CCL|Carnival Corporation Ltd.]], [[DECK|Deckers Outdoor Corporation]], [[EBAY|eBay Inc.]], [[ETSY|Etsy, Inc.]], [[GM|General Motors Company]], [[HD|The Home Depot, Inc.]], [[HMC|Honda Motor Co., Ltd.]], [[HOG|Harley-Davidson, Inc.]], [[ORLY|O'Reilly Automotive, Inc.]], [[RACE|Ferrari N.V.]], [[ROST|Ross Stores, Inc.]], [[SBUX|Starbucks Corporation]], [[TM|Toyota Motor Corporation]], [[URBN|Urban Outfitters, Inc.]]
+- **Same Industry**: [[ANF|Abercrombie & Fitch Co.]], [[ROST|Ross Stores, Inc.]], [[URBN|Urban Outfitters, Inc.]]

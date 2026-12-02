@@ -1,86 +1,99 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - La combinación de descenso reciente de ingresos y FCF limita la validación de
-    una tesis de crecimiento sin evidencia de recuperación.
-  - Los extremos de escenario son anclas observadas del consenso, no estimaciones
-    de valor intrínseco ni resultados garantizados.
-  - Ingresos reportados de 3,960.0 millones y FCF de 229.3 millones para TTM terminado
-    el 2026-10-02; fuente StockAnalysis, https://stockanalysis.com/stocks/swks/financials/.
-  - Precio de USD 84.86 y consenso medio de USD 79.11 al 2026-12-01; fuentes Yahoo
-    Finance, https://finance.yahoo.com/quote/SWKS/, y StockAnalysis, https://stockanalysis.com/stocks/swks/forecast/.
-  - Momentum de precio a 12 meses de 28.9078% para 2025-12-01/2026-12-01; fuente Yahoo
-    Finance, https://finance.yahoo.com/quote/SWKS/history/.
+  - La caída del FCF y de los ingresos aumenta la importancia de comprobar recuperación
+    antes de atribuir crecimiento sostenible.
+  - La liquidez corriente reportada y la deuda neta reportada describen posiciones
+    distintas y no bastan para evaluar por sí solas la asignación de capital.
+  - StockAnalysis reportó ingresos de 3,960.0, FCF de 229.3, beneficio neto de 172.1
+    y margen bruto de 40.78% para TTM al 2026-10-02.
+  - StockAnalysis reportó efectivo e inversiones de 2,606.0 y deuda total de 2,651.0
+    al 2026-10-02.
+  - Yfinance reportó momentum de precio a 12 meses de 28.9078% y volatilidad de 90
+    días de 56.0778% al 2026-12-01.
+  - El resumen financiero reporta precio de USD 84.86 al 2026-12-01 y rango de objetivos
+    de analistas de USD 58–107 al 2026-12-02.
   preguntas_abiertas:
-  - ¿Qué explica la caída de FCF y cuál es su composición entre factores operativos,
-    inversión y partidas no recurrentes?
-  - ¿Cuál es el mercado direccionable, la penetración, la cuota y la evolución de
-    demanda por producto y cliente?
-  - ¿Cuáles son los retornos sobre capital, las prioridades de reinversión y el historial
-    de asignación de capital de la dirección?
-catalizadores_previos: &id001 []
+  - ¿Qué productos, clientes y mercados finales explican los resultados y qué tamaño
+    o penetración tienen sus mercados?
+  - ¿Cuál es la evolución de retornos sobre capital, acciones diluidas y compensación
+    basada en acciones?
+  - ¿Qué explica el interest coverage reportado como 0 y cuál es la serie comparable
+    de intereses y EBIT?
+catalizadores_previos: &id001
+- descripcion: ''
+  generated_at: '2026-12-01T18:34:56.706593-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MULTIBAGGERS-SWKS-0001
+  probabilidad_anterior: null
+- descripcion: ''
+  generated_at: '2026-12-01T18:34:56.706593-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MULTIBAGGERS-SWKS-0001
+  probabilidad_anterior: null
 clasificacion_oportunidad:
-  categoria: Investigación requerida; perfil multibagger no validado por la evidencia
-    disponible
-  justificacion: El paquete muestra una mejora del precio a 12 meses, pero los datos
-    financieros disponibles reflejan menores ingresos, flujo de caja libre y beneficio
-    neto en FY 2026 frente a FY 2025. La información aportada no basta para confirmar
-    un mecanismo de crecimiento de largo plazo ni retornos sostenibles sobre capital.
+  categoria: Investigación requerida; evidencia mixta
+  justificacion: El paquete registra momentum de precio positivo a 12 meses, pero
+    los ingresos y el FCF reportados disminuyeron en el período más reciente. La evidencia
+    disponible no basta para validar una tesis de crecimiento estructural ni una valoración
+    intrínseca.
 comparativa_catalizadores: []
 dominio_business_quality:
-  analisis: El negocio se describe como desarrollador, fabricante y comercializador
-    de semiconductores analógicos y de señal mixta. El margen bruto reportado fue
-    40.78% TTM al 2026-10-02, frente a 44.16% en FY 2023, pero faltan datos para valorar
-    retornos sobre capital, reinversión, mercado direccionable, penetración, moat
-    y calidad de gestión.
+  analisis: El resumen describe una empresa que desarrolla, fabrica y comercializa
+    semiconductores analógicos y de señal mixta, pero la descripción de productos
+    está truncada y no incluye evidencia verificable sobre moat, mercado direccionable
+    o retornos sobre capital. Los datos financieros muestran liquidez corriente de
+    5.01x y, a la vez, contracción de ingresos y FCF; no permiten inferir la calidad
+    de la reinversión ni la ventaja competitiva.
   rating: No concluyente
 dominio_catalizadores:
 - catalizador: Recuperación de ingresos
-  detalle: La evidencia futura que confirme crecimiento frente a los 3,960.0 millones
-    TTM terminados el 2026-10-02 permitiría reevaluar el deterioro reciente. No se
-    incluyen previsiones ni calendario de publicación.
+  detalle: El crecimiento de ingresos en períodos posteriores permitiría comprobar
+    si se revierte la caída observada entre FY 2023 y TTM al 2026-10-02.
 - catalizador: Recuperación de FCF
-  detalle: Una reversión sostenida frente a los 229.3 millones TTM terminados el 2026-10-02
-    sería relevante para la tesis; el paquete no explica las causas del descenso ni
-    documenta planes de recuperación.
+  detalle: La evolución del FCF desde los 229.3 reportados para TTM al 2026-10-02
+    es un hito cuantificable para evaluar la tesis.
+- catalizador: Estabilización del margen bruto
+  detalle: El margen bruto futuro permitiría verificar si la reducción frente a FY
+    2023 se estabiliza o continúa.
 dominio_esg_supply_chain: {}
 dominio_financial_health: {}
 dominio_growth: {}
 dominio_management: {}
 dominio_riesgos:
-- detalle: 'Ingresos FY 2026 de 3,960.0 millones frente a 4,087.0 millones en FY 2025;
-    FCF de 229.3 millones frente a 1,106.0 millones, para períodos terminados el 2026-10-02
-    y 2025-10-03, respectivamente. Fuente: StockAnalysis, https://stockanalysis.com/stocks/swks/financials/.'
-  riesgo: Deterioro financiero reciente
-- detalle: 'La deuda total reportada aumentó a 2,651.0 millones al 2026-10-02 desde
-    1,203.0 millones al 2025-10-03; el net cash reportado fue -45.1 millones al 2026-10-02.
-    Fuente: StockAnalysis, https://stockanalysis.com/stocks/swks/financials/.'
-  riesgo: Estructura de capital
-- detalle: 'La volatilidad a 90 días reportada es 56.0778% para el período 2025-12-01/2026-12-01.
-    Fuente: Yahoo Finance, https://finance.yahoo.com/quote/SWKS/history/.'
-  riesgo: Volatilidad del precio
-- detalle: El paquete no aporta series de retornos sobre capital, inversión en I+D
-    o capex, concentración de clientes, cuota de mercado, ni información de compensación
-    y decisiones de asignación de capital.
-  riesgo: Ventaja competitiva y asignación de capital no verificadas
+- detalle: En TTM al 2026-10-02, los ingresos reportados fueron 3,960.0 frente a 4,087.0
+    en FY 2025, y el FCF fue 229.3 frente a 1,106.0.
+  riesgo: Contracción financiera reciente
+- detalle: El margen bruto reportado fue 40.78% en TTM al 2026-10-02, frente a 44.16%
+    en FY 2023.
+  riesgo: Erosión de márgenes
+- detalle: La fuente reporta deuda neta de 45.1 al 2026-10-02. El interest coverage
+    ratio reportado como 0 no permite determinar si refleja cobertura económica nula
+    o un dato ausente/codificado.
+  riesgo: Deuda neta y datos de cobertura
+- detalle: El paquete no contiene cifras sobre mercado direccionable, penetración,
+    retornos sobre capital, concentración de clientes, gestión o asignación de capital.
+  riesgo: Falta de evidencia estratégica
 error_mercado:
-  catalizador_cambio: Una mejora verificable y sostenida de ingresos y FCF frente
-    al TTM terminado el 2026-10-02 podría cambiar la lectura; no se proporcionan previsiones
-    empresariales ni fechas de hitos.
-  conclusion_error_valoracion: 'No se puede establecer un error de valoración: el
-    precio supera el objetivo medio reportado, pero el consenso no equivale a valor
-    intrínseco.'
-  consenso_actual: El consenso de precio objetivo reportado al 2026-12-01 es USD 79.11,
-    frente a una cotización de USD 84.86; el rango observado es USD 58–107. [StockAnalysis;
-    Yahoo Finance]
-  hipotesis_contraria: La cotización podría no reflejar un deterioro persistente si
-    se recuperan ingresos y generación de caja; el paquete no aporta evidencia suficiente
-    para validar esa recuperación.
-  razonamiento: El precio subió 28.9078% entre 2025-12-01 y 2026-12-01, mientras el
-    FCF TTM reportado fue 229.3 millones frente a 1,106.0 millones en FY 2025. Las
-    fuentes no explican la causa del descenso ni permiten atribuirlo a algo transitorio
-    o estructural.
-generated_at: '2026-12-01T18:34:56.706593-03:00'
+  catalizador_cambio: La evidencia disponible no identifica un catalizador fechado
+    específico. La evolución futura de ingresos, márgenes y FCF permitiría evaluar
+    si se materializa una recuperación o una debilidad persistente.
+  conclusion_error_valoracion: No se puede establecer un error de valoración frente
+    a valor intrínseco con los datos aportados; el rango de analistas sirve como ancla
+    observada, no como valoración propia.
+  consenso_actual: El precio observado fue USD 84.86 al 2026-12-01; el consenso de
+    precio objetivo reportado al 2026-12-02 fue USD 79.11, con rango USD 58–107.
+  hipotesis_contraria: El caso alcista supone que Skyworks puede recuperar crecimiento
+    y generación de FCF; el caso bajista considera que la contracción reciente persiste.
+  razonamiento: Los ingresos pasaron de 4,772.0 en FY 2023 a 3,960.0 en FY 2026 y
+    el FCF de 1,646.0 a 229.3, según StockAnalysis. El precio actual está por encima
+    del objetivo medio reportado, pero el rango de objetivos es amplio y no valida
+    por sí solo una tesis fundamental.
+generated_at: '2026-12-02T12:41:16.420760-03:00'
 integridad_tesis: {}
 opinion_valoracion: ''
 opp_id: OPP-MULTIBAGGERS-SWKS-0001
@@ -108,7 +121,7 @@ prompt_inputs:
   insider_ownership: 0
   name: Skyworks Solutions, Inc.
   operating_margin: 10.75
-  pe_ratio: 74.61
+  pe_ratio: 73.99
   products: ''
   revenue: 3960000000.0
   revenue_growth: -3.12
@@ -121,65 +134,55 @@ ratios_investigados:
   metric: revenue_cagr_3y_pct
   period_end: '2026-10-02'
   sources:
-  - name: StockAnalysis, estados financieros
+  - name: StockAnalysis
     url: https://stockanalysis.com/stocks/swks/financials/
   status: unavailable
   unit: percent
   value: null
-- formula: (FCF_t / FCF_t-1) - 1
-  inputs:
-    fcf_growth_history:
-    - period: TTM
-      period_end: '2026-10-02'
-      value: -79.26
-    - period: FY 2025
-      period_end: '2025-10-03'
-      value: -33.69
-  limitations: Porcentaje de crecimiento reportado por el proveedor; la comparación
-    TTM/FY puede no ser estrictamente homogénea. La fuente no especifica moneda o
-    escala de las cantidades de FCF en la evidencia entregada.
+- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
+    a sus inputs de evidencia.
   metric: fcf_growth_pct
   period_end: '2026-10-02'
   sources:
-  - name: StockAnalysis, estados financieros
+  - name: StockAnalysis
     url: https://stockanalysis.com/stocks/swks/financials/
-  status: reported
+  status: unavailable
   unit: percent
-  value: -79.26
+  value: null
 - limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
     a sus inputs de evidencia.
   metric: fcf_conversion_pct
   period_end: '2026-10-02'
   sources:
-  - name: StockAnalysis, estadísticas
+  - name: StockAnalysis
     url: https://stockanalysis.com/stocks/SWKS/statistics/
-  - name: StockAnalysis, estados financieros
+  - name: StockAnalysis
     url: https://stockanalysis.com/stocks/swks/financials/
   status: unavailable
   unit: percent
   value: null
-- formula: (total_debt - cash_and_equivalents) / EBITDA
-  inputs:
-    net_cash: -45.1
-    total_debt: 2651.0
-  limitations: Falta un input permitido de EBITDA con URL respaldada por trusted_source_urls;
-    no se sustituye EBITDA por otra medida. Las cantidades reportadas tampoco especifican
-    moneda o escala en la evidencia entregada.
+- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
+    a sus inputs de evidencia.
   metric: net_debt_ebitda
   period_end: '2026-10-02'
   sources:
-  - name: StockAnalysis, estados financieros
+  - name: StockAnalysis
     url: https://stockanalysis.com/stocks/swks/financials/
+  - name: StockAnalysis
+    url: https://stockanalysis.com/stocks/SWKS/statistics/
   status: unavailable
   unit: x
   value: null
 - formula: (diluted_shares_t / diluted_shares_t-1) - 1
-  inputs: {}
-  limitations: Falta historia fechada de diluted_shares o shares_outstanding para
-    dos períodos comparables; el paquete sólo aporta shares_outstanding de un período.
+  inputs:
+    shares_outstanding: 234850000.0
+  limitations: Falta una observación anterior fechada de acciones diluidas o shares
+    outstanding en los campos permitidos; no se puede calcular variación interanual.
   metric: dilution_yoy_pct
   period_end: '2026-10-02'
-  sources: []
+  sources:
+  - name: StockAnalysis
+    url: https://stockanalysis.com/stocks/SWKS/statistics/
   status: unavailable
   unit: percent
   value: null
@@ -214,7 +217,7 @@ ratios_investigados:
   unit: percent
   value: null
 research_input_snapshot:
-  analysis_as_of_date: '2026-12-01'
+  analysis_as_of_date: '2026-12-02'
   business_model: Skyworks Solutions, Inc., together with its subsidiaries, develops,
     manufactures, and markets analog and mixed-signal semiconductor products and solutions
     in the United States, Taiwan, China, South Korea, Europe, the Middle East, Africa,
@@ -240,7 +243,384 @@ research_input_snapshot:
   debt_maturity_profile: N/A
   debt_to_equity: 0.46
   excess_return_roic_wacc: null
-  existing_wiki: ''
+  existing_wiki: '## 1. Visión General de la Compañía
+
+
+    **Skyworks Solutions, Inc. (SWKS)** desarrolla, fabrica y comercializa semiconductores
+    analógicos y de señal mixta, con foco en conectividad inalámbrica y soluciones
+    de radiofrecuencia (RF). Su oferta incluye amplificadores, filtros, interruptores,
+    módulos front-end de RF, sintonizadores de antena y módulos de recepción de diversidad.
+
+
+    La compañía participa en la cadena de valor desde el diseño y la propiedad intelectual
+    hasta la fabricación, prueba y distribución de semiconductores y módulos. Entre
+    sus clientes y mercados finales identificados están los fabricantes de smartphones,
+    tabletas y dispositivos portátiles, además de fabricantes de equipos de automoción.
+    La información disponible no detalla la distribución geográfica de ingresos o
+    instalaciones.
+
+
+    La actividad está expuesta a los ciclos de demanda y de lanzamiento de dispositivos,
+    en especial de smartphones. La competencia y el carácter cíclico de la industria
+    son factores relevantes para evaluar el desempeño de SWKS y de compañías relacionadas
+    como [[ADI]] y [[AVGO]]; [[AAPL]] es relevante como participante del ecosistema
+    de dispositivos.
+
+
+    **Estado de evidencia:** la descripción del negocio y sus productos procede del
+    análisis AOIF. No se aportaron cifras de mercado, cuotas por producto ni una desagregación
+    geográfica.
+
+
+    ## 2. Modelo de Negocio y Posición Competitiva
+
+
+    ### Fuentes de ingresos y drivers
+
+
+    Los principales drivers de ingresos identificados son:
+
+
+    - El volumen de dispositivos y el contenido de componentes de SWKS por dispositivo,
+    especialmente en smartphones.
+
+    - Los ciclos de lanzamiento de productos y la participación de SWKS en diseños
+    de clientes.
+
+    - La demanda de componentes y módulos para aplicaciones de conectividad inalámbrica
+    y automoción.
+
+
+    La dependencia de volúmenes de dispositivos y de la participación en diseños de
+    clientes puede hacer que los ingresos sean sensibles tanto a los ciclos de mercado
+    como a decisiones de compra y lanzamiento de los fabricantes.
+
+
+    ### Moat y competencia
+
+
+    AOIF caracteriza la amplitud del moat como **estrecha**. Los factores que podrían
+    sostener una ventaja competitiva son la experiencia en RF, la integración de componentes
+    en módulos, la propiedad intelectual y la cualificación de productos con clientes.
+    El mismo análisis describe a SWKS como líder competitivo, pero no aporta datos
+    de cuota de mercado que permitan verificar esa posición de forma independiente.
+
+
+    La industria se describe como competitiva y cíclica, expuesta a ciclos de inventario,
+    lanzamientos de dispositivos y cambios en estándares de conectividad. Por ello,
+    la experiencia técnica y la integración de productos son ventajas potenciales,
+    pero no eliminan la exposición a la demanda ni a la competencia.
+
+
+    **Evaluación disponible:** posición competitiva catalogada como «líder» y moat
+    «estrecho» en AOIF; la evidencia suministrada no cuantifica la cuota, la retención
+    de clientes ni la rentabilidad por producto. [[ADI]] y [[AVGO]] son referencias
+    de compañías relacionadas del sector para investigación comparativa; la información
+    disponible no establece una comparación directa de productos o cuotas.
+
+
+    ## 3. Perfil Financiero
+
+
+    Las cifras siguientes proceden de los inputs de investigación. Las referencias
+    TTM y FY se presentan según fueron reportadas; la comparación entre períodos puede
+    no ser homogénea.
+
+
+    | Métrica | Período / fecha | Valor | Lectura |
+
+    |---|---:|---:|---|
+
+    | Ingresos FY 2025 | FY 2025 | USD 4.087,0 millones | Base comparativa reportada
+    |
+
+    | Ingresos FY 2026 | FY 2026 | USD 3.960,0 millones | Menores que en FY 2025 |
+
+    | Crecimiento de ingresos | Período de AOIF no especificado en el input | −3,12%
+    | Tendencia descrita como deteriorándose |
+
+    | Margen operativo | Período de AOIF no especificado en el input | 10,75% | Métrica
+    reportada; requiere seguimiento |
+
+    | ROIC | Período de AOIF no especificado en el input | 6,04% | Métrica reportada;
+    no se aporta serie |
+
+    | FCF | TTM terminado el 2026-10-02 | USD 229,3 millones | Frente a USD 1.106,0
+    millones en el período comparativo reportado |
+
+    | Variación de FCF | Según proveedor, al 2026-10-02 | −79,26% | El proveedor advierte
+    que la comparación TTM/FY puede no ser homogénea |
+
+    | Deuda total | 2026-10-02 | USD 2.651,0 millones | Aumentó frente a la fecha
+    comparativa |
+
+    | Deuda total | 2025-10-03 | USD 1.203,0 millones | Comparativo reportado |
+
+    | Current ratio | 2026-10-02 | 5,01x | Por encima del umbral de 0,5x utilizado
+    en el análisis |
+
+    | Acciones diluidas | — | No disponible | No hay historia comparable para evaluar
+    dilución |
+
+
+    **Tendencia:** AOIF califica la tendencia financiera como deteriorándose. La disminución
+    de ingresos entre FY 2025 y FY 2026 y la caída reportada del FCF son señales que
+    requieren explicación. No se aportó una descomposición del FCF entre operaciones,
+    inversión y partidas no recurrentes.
+
+
+    **Estructura de capital:** el aumento de deuda total reportado merece seguimiento.
+    El paquete menciona una variación del net cash, pero no proporciona cifras suficientes
+    para reconstruirla ni para determinar la capacidad de repago con precisión.
+
+
+    **Fuentes y limitaciones:** la única URL de evidencia explícita proporcionada
+    para una métrica financiera es [StockAnalysis — estadísticas de SWKS](https://stockanalysis.com/stocks/SWKS/statistics/),
+    citada para el *current ratio* al 2026-10-02. Los demás datos se reproducen de
+    los inputs DDD y AOIF; estos no incluyen referencias verificables a sus fuentes
+    originales.
+
+
+    ## 4. Management y Gobierno Corporativo
+
+
+    La evaluación disponible de AOIF califica la calidad del management como **regular**,
+    la asignación de capital como **neutral** y el alineamiento de insiders como **moderado**.
+    El análisis advierte que la información aportada no permite evaluar suficientemente
+    los resultados de gestión frente a objetivos, la remuneración ni otros aspectos
+    del gobierno corporativo.
+
+
+    No se proporcionaron nombres de ejecutivos, composición del board, porcentajes
+    de propiedad de insiders, estructura de incentivos ni historial de decisiones
+    de asignación de capital. Por tanto, estas calificaciones son indicativas y no
+    sustituyen una revisión de documentos corporativos y regulatorios.
+
+
+    ## 5. Tesis de Inversión
+
+
+    ### Caso alcista — hipótesis a verificar
+
+
+    La tesis positiva depende de que SWKS pueda recuperar crecimiento y generación
+    de caja en sus soluciones analógicas y de conectividad inalámbrica. La compañía
+    cuenta con experiencia en RF, integración de componentes en módulos, propiedad
+    intelectual y cualificación con clientes, factores que **podrían** favorecer su
+    participación en diseños y el contenido de componentes por dispositivo.
+
+
+    Los catalizadores operativos centrales serían:
+
+
+    1. Una recuperación sostenida de ingresos frente a los USD 3.960,0 millones reportados
+    para FY 2026.
+
+    2. Una recuperación del FCF frente a los USD 229,3 millones del TTM terminado
+    el 2026-10-02.
+
+    3. Una mejora de la demanda de smartphones y de los niveles de inventario de clientes.
+
+    4. Evidencia de que SWKS conserva o amplía su participación en diseños de clientes.
+
+
+    Estos puntos son condiciones de una tesis potencial, no hechos confirmados ni
+    una recomendación de inversión. El material disponible no aporta datos de cuota,
+    mercado direccionable o pedidos que confirmen una recuperación.
+
+
+    ## 6. Riesgos y Contra-Tesis
+
+
+    ### Caso bajista
+
+
+    La contra-tesis es que el deterioro de ingresos y FCF persista y que la estructura
+    de capital haya aumentado su riesgo. Los ingresos FY 2026 fueron inferiores a
+    los de FY 2025, mientras que el FCF TTM reportado cayó frente al comparativo.
+    La exposición a ciclos de smartphones, inventarios y lanzamientos puede prolongar
+    o amplificar una contracción.
+
+
+    El aumento de deuda total de USD 1.203,0 millones al 2025-10-03 a USD 2.651,0
+    millones al 2026-10-02 es otro aspecto que requiere explicación. El *current ratio*
+    reportado de 5,01x aporta una señal de liquidez de corto plazo, pero no basta
+    por sí solo para evaluar solvencia, vencimientos o servicio de deuda.
+
+
+    ### Triggers de falsación de una tesis de recuperación
+
+
+    - Ingresos posteriores que confirmen una contracción persistente frente a los
+    USD 3.960,0 millones de FY 2026.
+
+    - FCF posterior que no se recupere frente a los USD 229,3 millones del TTM terminado
+    el 2026-10-02.
+
+    - Evidencia de que la caída de FCF se debe a debilidad operativa sostenida, y
+    no a factores temporales o de inversión.
+
+    - Deterioro adicional de la estructura de capital o de la capacidad de generar
+    caja para atender obligaciones.
+
+
+    La contracción persistente y la falta de recuperación del FCF son falsadores señalados
+    en el análisis DDD; no se aportaron umbrales cuantitativos adicionales.
+
+
+    ## 7. Catalizadores y Timeline
+
+
+    | Catalizador / evento | Fecha esperada | Impacto potencial | Estado |
+
+    |---|---|---|---|
+
+    | Próximos resultados financieros con evolución de ingresos y márgenes | No especificada
+    | Confirmar o refutar una recuperación frente a FY 2026 | Pendiente; no hay calendario
+    aportado |
+
+    | Próximos resultados con actualización del FCF | No especificada | Evaluar si
+    revierte la caída reportada del FCF TTM | Pendiente |
+
+    | Evolución de la demanda de smartphones y de inventarios de clientes | No especificada
+    | Afectar volúmenes, contenido por dispositivo y participación en diseños | Indicador
+    a monitorear |
+
+    | Cambios en la demanda de soluciones para automoción | No especificada | Potencialmente
+    modificar la contribución de ese mercado final | Faltan datos de exposición y
+    pedidos |
+
+
+    DDD propone como catalizadores una recuperación de ingresos y una recuperación
+    del FCF, pero no identifica fechas de eventos concretos. No se debe interpretar
+    el horizonte de escenarios de precio como fecha de un catalizador operativo.
+
+
+    ## 8. Marco de Valoración
+
+
+    La información disponible **no permite determinar un valor intrínseco robusto**.
+    AOIF reporta un PER de 74,61x y un EV/EBITDA de 22,56x, pero no se proporcionan
+    la fecha de referencia del precio, la metodología completa, las proyecciones ni
+    los insumos necesarios para reproducir esos múltiplos. También reporta un FCF
+    yield de 0, sin aclarar la base de cálculo; no debe tratarse como una estimación
+    independiente sin validar sus inputs.
+
+
+    Al 2026-12-01, DDD informa una cotización de **USD 84,86** y un precio objetivo
+    medio de consenso de **USD 79,11**. El rango observado de objetivos es USD 58–107.
+    DDD aclara que estos extremos son anclas del consenso, no estimaciones propias
+    de valor intrínseco.
+
+
+    | Referencia | Valor | Interpretación |
+
+    |---|---:|---|
+
+    | Cotización reportada al 2026-12-01 | USD 84,86 | Precio de referencia del paquete
+    |
+
+    | Objetivo medio de consenso al 2026-12-01 | USD 79,11 | Inferior a la cotización;
+    no equivale a valor intrínseco |
+
+    | Extremo inferior observado | USD 58,00 | Ancla de escenario bajista, no valoración
+    propia |
+
+    | Extremo superior observado | USD 107,00 | Ancla de escenario alcista, no valoración
+    propia |
+
+
+    El análisis DDD señala que el precio subió un 28,9078% entre 2025-12-01 y 2026-12-01,
+    mientras que el FCF TTM reportado fue de USD 229,3 millones frente a USD 1.106,0
+    millones en el comparativo. Esa divergencia no demuestra por sí sola un error
+    de valoración: para evaluarlo se necesitan expectativas de crecimiento, márgenes,
+    normalización del FCF y una tasa de descuento.
+
+
+    **Marco adecuado para una investigación posterior:**
+
+
+    - Normalizar el FCF y separar flujo operativo, inversión y partidas no recurrentes.
+
+    - Construir escenarios de ingresos, márgenes y conversión de caja, con supuestos
+    explícitos sobre ciclos de smartphones, contenido por dispositivo y participación
+    en diseños.
+
+    - Contrastar una valoración por flujo de caja descontado con múltiplos comparables,
+    validando previamente los datos y períodos de referencia.
+
+    - Sensibilizar los resultados a la velocidad de recuperación del FCF, los márgenes
+    y el costo de capital.
+
+
+    DDD clasifica la oportunidad como investigación requerida y no valida un perfil
+    *multibagger* con la evidencia disponible. AOIF considera insuficiente el margen
+    de seguridad y no determina un valor intrínseco robusto.
+
+
+    ## 9. Preguntas Abiertas y Agenda de Investigación
+
+
+    1. **FCF:** ¿Qué explica la caída del FCF y cuánto corresponde a factores operativos,
+    inversión, capital de trabajo o partidas no recurrentes?
+
+    2. **Demanda:** ¿Cuál es el mercado direccionable, la penetración y la evolución
+    de demanda por producto y cliente?
+
+    3. **Concentración:** ¿Qué proporción de ingresos depende de los principales clientes
+    y de fabricantes de smartphones?
+
+    4. **Participación en diseños:** ¿Cómo evolucionan la tasa de adjudicación, el
+    contenido por dispositivo y la duración de los programas de clientes?
+
+    5. **Ingresos por mercado final:** ¿Qué proporción corresponde a smartphones,
+    automoción y otros mercados?
+
+    6. **Deuda y caja:** ¿Cuáles son los vencimientos, el costo de la deuda y la conciliación
+    entre deuda total, caja y net cash?
+
+    7. **Márgenes y retornos:** ¿Cómo han evolucionado el margen operativo y el ROIC
+    en una serie temporal comparable?
+
+    8. **Valoración:** ¿Cuál es la fecha y la base de cálculo de PER, EV/EBITDA y
+    FCF yield, y qué estimaciones están incorporadas en el consenso?
+
+    9. **Management y gobierno corporativo:** ¿Qué muestran la remuneración, los objetivos
+    de desempeño, las transacciones de insiders y la composición del board?
+
+    10. **Dilución:** ¿Cuál es la evolución de acciones diluidas y existe dilución
+    interanual relevante?
+
+
+    **Conclusión de estado:** la evidencia describe un negocio especializado en semiconductores
+    analógicos y RF, con capacidades técnicas potencialmente relevantes, pero muestra
+    deterioro financiero reciente y no permite validar una recuperación, cuantificar
+    el moat ni establecer un valor intrínseco. La prioridad de investigación es explicar
+    la caída del FCF y comprobar la trayectoria futura de ingresos, márgenes y deuda.
+
+
+    ---
+
+
+    ## Related Companies
+
+
+    - **Same Sector**: [[AAPL|Apple Inc.]], [[ACN|Accenture plc]], [[ADBE|Adobe Inc.]],
+    [[ADI|Analog Devices, Inc.]], [[ADP|Automatic Data Processing, Inc.]], [[ALAB|Astera
+    Labs, Inc.]], [[AMAT|Applied Materials, Inc.]], [[AMD|Advanced Micro Devices,
+    Inc.]], [[ARM|Arm Holdings plc]], [[ASML|ASML Holding N.V.]], [[AVGO|Broadcom
+    Inc.]], [[BB|BlackBerry Limited]], [[CLS|Celestica Inc.]], [[CRM|Salesforce, Inc.]],
+    [[CRWD|CrowdStrike Holdings, Inc.]], [[CSCO|Cisco Systems, Inc.]], [[DOCU|DocuSign,
+    Inc.]], [[GRMN|Garmin Ltd.]], [[HPQ|HP Inc.]], [[MSFT|Microsoft Corporation]],
+    [[MSI|Motorola Solutions, Inc.]], [[NVDA|NVIDIA Corporation]], [[PANW|Palo Alto
+    Networks, Inc.]], [[SNOW|Snowflake Inc.]], [[SONY|Sony Group Corporation]], [[TSM|Taiwan
+    Semiconductor Manufacturing Company Limited]], [[TWLO|Twilio Inc.]], [[TXN|Texas
+    Instruments Incorporated]], [[VRSN|VeriSign, Inc.]]
+
+    - **Same Industry**: [[ADI|Analog Devices, Inc.]], [[ALAB|Astera Labs, Inc.]],
+    [[AMD|Advanced Micro Devices, Inc.]], [[ARM|Arm Holdings plc]], [[AVGO|Broadcom
+    Inc.]], [[NVDA|NVIDIA Corporation]], [[TSM|Taiwan Semiconductor Manufacturing
+    Company Limited]], [[TXN|Texas Instruments Incorporated]]'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": null, "field_sources": {"analyst_consensus":
     ["stockanalysis.com"], "beta_5y": ["stockanalysis.com"], "capex_history": ["stockanalysis.com"],
@@ -275,7 +655,7 @@ research_input_snapshot:
     ["stockanalysis.com"], "shares_outstanding": ["stockanalysis.com"], "short_pct_of_float":
     ["stockanalysis.com"], "short_ratio": ["stockanalysis.com"], "total_debt_history":
     ["stockanalysis.com"], "volume_avg": ["stockanalysis.com"]}, "observations": {},
-    "observed_at": "2026-12-01T21:34:29.152714+00:00", "period_end": "2026-10-02",
+    "observed_at": "2026-12-02T15:40:48.893870+00:00", "period_end": "2026-10-02",
     "sources_used": ["stockanalysis.com"]}'
   geography: ''
   insider_ownership: 0
@@ -436,12 +816,12 @@ research_input_snapshot:
         unit: null
     validated_metric_observations: {}
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    107.0, "low": 58.0, "mean": 79.11, "median": 79.11, "observed_at": "2026-12-01T18:34:32.275165-03:00",
-    "sources": [{"as_of_date": "2026-12-01", "name": "stockanalysis", "observed_at":
-    "2026-12-01T18:34:32.275165-03:00", "observed_date": "2026-12-01", "target_price":
+    107.0, "low": 58.0, "mean": 79.11, "median": 79.11, "observed_at": "2026-12-02T12:40:52.108435-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T12:40:52.108435-03:00", "observed_date": "2026-12-02", "target_price":
     79.11, "url": "https://stockanalysis.com/stocks/swks/forecast/"}, {"as_of_date":
-    "2026-12-01", "name": "yfinance", "observed_at": "2026-12-01T18:34:32.275165-03:00",
-    "observed_date": "2026-12-01", "target_price": 79.11111, "url": "https://finance.yahoo.com/quote/SWKS/"}]},
+    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T12:40:52.108435-03:00",
+    "observed_date": "2026-12-02", "target_price": 79.11111, "url": "https://finance.yahoo.com/quote/SWKS/"}]},
     "current_quote": {"as_of_date": "2026-12-01", "currency": "USD", "price": 84.86000061035156,
     "sources": [{"as_of_date": "2026-12-01", "name": "yfinance", "url": "https://finance.yahoo.com/quote/SWKS/"}]}}'
   sector: Technology
@@ -451,67 +831,73 @@ research_trigger:
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: 548064031b9b08d579d459c6f3be281cfd708157c7db896c649f6b942f8ff1f8
+    sha256: 57555c5cb9c6f6b37ecf60c43b062ab06734672f5296d8b35561f4c48379bb3b
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   trigger_type: monthly
-  triggered_at: '2026-12-01T18:34:56.706593-03:00'
+  triggered_at: '2026-12-02T12:41:16.420760-03:00'
 resumen_ejecutivo: ''
 risk_flags:
-- assessment_note: Observación para Assessment; no constituye decisión de inversión.
-  metric: current_ratio
-  observation: 5.01x al 2026-10-02, sobre el umbral configurado.
+- metric: current_ratio
+  observation: 5.01x al 2026-10-02; no está por debajo del umbral configurado.
   source:
-    name: StockAnalysis, estadísticas
+    name: StockAnalysis
     url: https://stockanalysis.com/stocks/SWKS/statistics/
-  threshold: below 0.5
-- assessment_note: No se puede evaluar el umbral con los datos aportados.
-  metric: dilution_yoy_pct
-  observation: 'No disponible: falta historia comparable de acciones diluidas.'
-  threshold: above 10%
-- assessment_note: Señal que requiere verificación; no se interpreta como cobertura
-    confirmada.
-  metric: interest_coverage
-  observation: El proveedor reporta 0 al 2026-10-02; el paquete no aclara si representa
-    cobertura nula o dato ausente.
+  threshold: below 0.5x
+- metric: dilution_yoy_pct
+  observation: 'No disponible: falta una observación comparable de acciones del período
+    anterior.'
   source:
-    name: StockAnalysis, estadísticas
+    name: StockAnalysis
+    url: https://stockanalysis.com/stocks/SWKS/statistics/
+  threshold: above 10%
+- metric: interest_coverage
+  observation: La fuente reporta 0 al 2026-10-02; el dato requiere validación y no
+    permite concluir cobertura económica.
+  source:
+    name: StockAnalysis
     url: https://stockanalysis.com/stocks/SWKS/statistics/
   threshold: below 2.0x
-- assessment_note: No se calcula runway de caja cuando el FCF no es negativo.
-  metric: negative_fcf_runway_months
-  observation: No aplica al FCF TTM reportado como positivo al 2026-10-02.
-  threshold: below 12 months
-- assessment_note: El valor de deuda neta reportado no basta para evaluar el umbral.
-  metric: net_debt_ebitda
-  observation: 'No disponible: falta un cálculo compatible y validable de deuda neta
-    sobre EBITDA.'
+- metric: negative_fcf_runway_months
+  observation: No aplicable al FCF positivo reportado para TTM al 2026-10-02.
+  source:
+    name: StockAnalysis
+    url: https://stockanalysis.com/stocks/SWKS/statistics/
+  threshold: below 12 months, only if FCF is negative
+- metric: net_debt_ebitda
+  observation: Aproximadamente 0.05x, calculado con net_cash de -45.1 y EBITDA de
+    888.1 millones al 2026-10-02.
+  source:
+    name: StockAnalysis
+    url: https://stockanalysis.com/stocks/swks/financials/
   threshold: above 4.0x
-- assessment_note: No se puede evaluar el umbral con los datos aportados.
-  metric: share_count_cagr_3y_pct
-  observation: 'No disponible: falta historia fechada de acciones para el período
-    requerido.'
+- metric: share_count_cagr_3y_pct
+  observation: 'No disponible: no se aporta una serie histórica fechada de acciones
+    para tres años.'
+  source:
+    name: StockAnalysis
+    url: https://stockanalysis.com/stocks/SWKS/statistics/
   threshold: above 5%
 scenario_analysis:
-  as_of_date: '2026-12-01'
+  as_of_date: '2026-12-02'
   currency: USD
-  horizon_date: '2027-12-01'
+  horizon_date: '2027-12-02'
   scenarios:
   - falsifiers:
-    - Crecimiento de ingresos y recuperación de FCF documentados en períodos financieros
-      posteriores.
+    - Recuperación sostenida de ingresos y FCF en datos financieros posteriores.
+    - Evidencia de una mejora persistente del margen bruto.
     id: BEAR
     key_assumptions:
-    - Los descensos financieros reportados no se revierten de forma suficiente para
-      cambiar la lectura del negocio.
-    - El ancla es el objetivo bajo de analistas reportado; no se dispone de un modelo
-      fundamental verificable.
-    rationale: Ancla inferior del rango de objetivos de analistas observado al 2026-12-01,
-      no valoración intrínseca propia. Es un escenario adverso compatible con la contracción
-      reportada de ingresos y FCF, aunque el paquete no permite establecer que el
-      deterioro continuará.
+    - La contracción financiera reportada no se revierte de forma suficiente durante
+      el horizonte.
+    - El precio objetivo bajo de analistas permanece como referencia de mercado, no
+      como resultado garantizado.
+    rationale: 'Ancla observada: extremo bajo del rango de objetivos de analistas
+      reportado al 2026-12-02. Es compatible con un resultado adverso si persisten
+      la contracción de ingresos y la fuerte caída de FCF observadas, pero no constituye
+      una valoración intrínseca.'
     sources:
-    - as_of_date: '2026-12-01'
+    - as_of_date: '2026-12-02'
       name: StockAnalysis, consenso de objetivos
       url: https://stockanalysis.com/stocks/swks/forecast/
     - as_of_date: '2026-10-02'
@@ -519,19 +905,19 @@ scenario_analysis:
       url: https://stockanalysis.com/stocks/swks/financials/
     target_price: 58.0
   - falsifiers:
-    - Persistencia o agravamiento del descenso de ingresos y FCF en períodos posteriores.
+    - Continuación de la caída de ingresos, FCF o margen bruto en períodos posteriores.
+    - Ausencia de evidencia financiera de recuperación durante el horizonte.
     id: BULL
     key_assumptions:
-    - El precio alcanza el objetivo alto reportado por analistas dentro del horizonte
-      convencional de 365 días.
-    - No se aportan supuestos empresariales publicados ni un método de valoración
-      que permita validar el objetivo como valor intrínseco.
-    rationale: Ancla superior del rango de objetivos de analistas observado al 2026-12-01,
-      no valoración intrínseca propia. Representa el resultado favorable del rango
-      observado, pero la evidencia disponible no demuestra recuperación operativa
-      que justifique ese extremo.
+    - Los ingresos y el FCF mejoran frente a los niveles reportados para TTM al 2026-10-02.
+    - El extremo alto del consenso de analistas es una referencia observada, no un
+      precio garantizado.
+    rationale: 'Ancla observada: extremo alto del rango de objetivos de analistas
+      reportado al 2026-12-02. Representa el mejor resultado plausible dentro del
+      rango publicado si se revierte la debilidad financiera reciente; no se aporta
+      evidencia suficiente para atribuirle una valoración intrínseca propia.'
     sources:
-    - as_of_date: '2026-12-01'
+    - as_of_date: '2026-12-02'
       name: StockAnalysis, consenso de objetivos
       url: https://stockanalysis.com/stocks/swks/forecast/
     - as_of_date: '2026-10-02'
@@ -542,10 +928,10 @@ scenario_analysis:
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 55
+score_general: 65.6
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-12-01T18:34:32.275165-03:00'
+  calculado_at: '2026-12-02T12:40:52.108435-03:00'
   fuentes:
     stockanalysis: 79.11
     yfinance: 79.11111
@@ -553,27 +939,26 @@ target_consensus:
   n_fuentes: 2
   promedio: 79.11
   source_references:
-  - as_of_date: '2026-12-01'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-12-01T18:34:32.275165-03:00'
-    observed_date: '2026-12-01'
+    observed_at: '2026-12-02T12:40:52.108435-03:00'
+    observed_date: '2026-12-02'
     target_price: 79.11
     url: https://stockanalysis.com/stocks/swks/forecast/
-  - as_of_date: '2026-12-01'
+  - as_of_date: '2026-12-02'
     name: yfinance
-    observed_at: '2026-12-01T18:34:32.275165-03:00'
-    observed_date: '2026-12-01'
+    observed_at: '2026-12-02T12:40:52.108435-03:00'
+    observed_date: '2026-12-02'
     target_price: 79.11111
     url: https://finance.yahoo.com/quote/SWKS/
   target_high: 107.0
   target_low: 58.0
-tesis_inversion: La tesis a examinar es si Skyworks puede recuperar crecimiento y
-  generación de caja en sus soluciones analógicas y de conectividad inalámbrica, pese
-  al descenso reciente de ingresos y FCF. Los datos aportados no documentan TAM, penetración,
-  cuota, retornos sobre capital, inversión desglosada, cartera de productos ni asignación
-  de capital con suficiente detalle para validar esa tesis. La compañía desarrolla
-  y comercializa productos semiconductores analógicos y de señal mixta, según el resumen
-  financiero; no se proporciona evidencia específica sobre moat, management o erosión
+tesis_inversion: La tesis a evaluar es si Skyworks puede convertir su negocio de semiconductores
+  analógicos y de señal mixta en una recuperación sostenible de ingresos y FCF después
+  de la contracción reportada. La evidencia disponible muestra liquidez corriente
+  reportada de 5.01x y efectivo e inversiones de 2,606.0 al 2026-10-02, pero también
+  ingresos, beneficio neto y FCF menores que en FY 2025; no se aportan datos suficientes
+  para estimar mercado direccionable, penetración, retornos sobre capital o ventaja
   competitiva.
 ticker: SWKS
 version: '3.0'

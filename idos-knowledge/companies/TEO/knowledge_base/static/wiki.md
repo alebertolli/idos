@@ -1,154 +1,165 @@
 ## 1. Visión General de la Compañía
 
-**Telecom Argentina S.A. (TEO)** es un operador integrado de telecomunicaciones y servicios digitales. Su actividad comprende conectividad móvil y fija, telefonía, internet y servicios de conectividad empresarial. Su cadena de valor incluye la adquisición de espectro, equipos, tecnología, contenidos y capacidad de red, seguida del despliegue y mantenimiento de infraestructura.
+**Telecom Argentina S.A. (TEO)** es un operador integrado de telecomunicaciones y servicios digitales. Invierte, opera y mantiene redes e infraestructura para ofrecer conectividad móvil y fija, telefonía, televisión, contenidos y soluciones tecnológicas.
 
-La operación descrita abarca Argentina, Paraguay, Uruguay y Chile, además de una referencia a Estados Unidos en el resumen de investigación. No se proporcionó información para precisar el alcance de esa presencia por país ni el aporte de cada geografía a los ingresos.
+Sus servicios atienden a consumidores residenciales y a empresas u organizaciones que requieren conectividad, transmisión de datos, redes privadas, infraestructura TIC o ciberseguridad. El alcance geográfico descrito en los datos de investigación comprende Argentina, Paraguay, Uruguay, Chile y Estados Unidos; no se proporcionó un desglose de ingresos por país.
 
-La empresa opera en un sector intensivo en capital y tecnología, con demanda recurrente de conectividad y datos. Entre las compañías relacionadas por sector figuran [[AMX]], [[EA]], [[GOOGL]], [[JOYY]], [[PSO]] y [[ROKU]]; la lista de entrada también repite [[AMX]]. La información disponible no establece que todas sean competidores directos de TEO.
+La compañía pertenece al sector de telecomunicaciones, intensivo en capital y expuesto a cambios tecnológicos, competencia, regulación y condiciones macroeconómicas. Entre las compañías relacionadas del sector se encuentran [[AMX]], [[VOD]] y [[VZ]].
 
-**Estado de la evaluación:** investigación fundamental requerida. La evidencia aportada no basta para confirmar una valoración atractiva, la sostenibilidad del crecimiento ni la calidad financiera subyacente.
+**Clasificación provisional:** investigación requerida. El análisis disponible identifica momentum de precio y mejoras en ciertas métricas reportadas, pero no permite validar una ventaja competitiva durable ni un error de valoración.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-### Fuentes de ingresos y clientes
+### Modelo y fuentes de ingresos
 
-| Área | Productos y servicios descritos | Clientes |
-|---|---|---|
-| Móvil | Telefonía, datos, internet móvil y venta de dispositivos | Consumidores residenciales y empresas |
-| Fija y empresarial | Internet fijo, enlaces IP, VPN y conectividad empresarial | Consumidores residenciales y empresas pequeñas, medianas y grandes |
+La cadena de valor incluye inversión en espectro, redes móviles y fijas, infraestructura y plataformas; operación y mantenimiento de esos activos; y comercialización de servicios a clientes residenciales y corporativos.
 
-Los principales drivers potenciales son la evolución de la base de clientes, el consumo de datos, la adopción de servicios de conectividad y la capacidad de monetizar la infraestructura. La evidencia disponible no desglosa ingresos por producto, geografía o segmento de cliente.
+Los principales productos descritos son:
+
+- Telefonía y datos móviles, contenidos y venta de dispositivos.
+- Internet fijo, conectividad, enlaces IP y redes privadas virtuales.
+- Servicios de infraestructura, TIC y ciberseguridad para empresas.
+
+Los ingresos dependen, entre otros factores, de la cantidad de clientes y su consumo, los precios y la combinación de servicios, la cobertura y calidad de red, y la demanda de conectividad empresarial. No se proporcionaron datos por segmento, país, clientes, precios ni penetración.
 
 ### Posición competitiva y moat
 
-La investigación caracteriza a TEO como un **líder** competitivo y estima un moat **estrecho**, pero no incluye cuotas de mercado, métricas de clientes ni evidencia comparable para verificar esas caracterizaciones. Las posibles fuentes de ventaja señaladas son la escala de red, el espectro, la infraestructura instalada, la marca, la base de clientes y los costos de cambio.
+La investigación de AOIF califica la posición competitiva como **líder** y la amplitud del moat como **estrecha**. Los posibles elementos de protección identificados son la escala de red, las licencias y el espectro, la infraestructura instalada, la cobertura y los costos de cambio asociados a los servicios de conectividad. Estas características son hipótesis de ventaja competitiva; la información disponible no aporta comparaciones de mercado que permitan medirlas o confirmar su durabilidad.
 
-La industria requiere inversión continua en redes y tecnología. La competencia móvil y fija, junto con la necesidad de mantener y ampliar infraestructura, puede limitar la rentabilidad y exigir reinversión significativa. Para comparar dinámicas sectoriales, pueden ser relevantes [[AMX]] y, con cautela por la amplitud de la lista sectorial disponible, [[GOOGL]] y [[ROKU]].
+La industria presenta demanda sostenida de conectividad y datos, pero también presión sobre precios y necesidades recurrentes de inversión. La investigación no ofrece un análisis desglosado de competidores ni de participación de mercado. [[AMX]], [[VOD]] y [[VZ]] son referencias sectoriales relacionadas, pero no se aportaron comparaciones financieras u operativas directas con TEO.
 
 ## 3. Perfil Financiero
 
-Las cifras a continuación son **valores reportados en el paquete de investigación**. No se especifican de forma suficiente la moneda, la escala ni la metodología de todas las series; por tanto, no deben tratarse como cifras reconciliadas con estados financieros primarios.
+Las cifras siguientes son las reportadas en los inputs de investigación. Los períodos y definiciones no están uniformemente documentados, por lo que no deben tratarse como una serie plenamente comparable sin verificar las fuentes originales.
 
-| Métrica | Valor reportado | Período | Fuente / limitación |
+| Métrica | Dato reportado | Período / contexto | Observación |
 |---|---:|---|---|
-| Ingresos | 8.328.814 | FY 2025 | Serie financiera resumida; unidades y moneda no aclaradas |
-| Ingresos | 8.897.237 | TTM al 2026-09-30 | Serie financiera resumida; unidades y moneda no aclaradas |
-| FCF | 1.030.797 | FY 2025 | Serie financiera resumida; definición y unidades no aclaradas |
-| FCF | 1.456.868 | TTM al 2026-09-30 | Serie financiera resumida; difiere de otra serie para TTM |
-| Deuda total | 6.074.581 | 2026-09-30 | Serie financiera resumida; moneda y escala no aclaradas |
-| Efectivo e inversiones | 1.211.109 | 2026-09-30 | Serie financiera resumida; moneda y escala no aclaradas |
-| Current ratio | 0,65x | 2026-09-30 | [Stock Analysis](https://stockanalysis.com/stocks/TEO/statistics/) |
-| Interest coverage | 0,0x | 2026-09-30 | [Stock Analysis](https://stockanalysis.com/stocks/TEO/statistics/); el dato requiere aclarar metodología y gasto por intereses |
+| Crecimiento de ingresos | 8,14% | No especificado en el input de AOIF | La tasa no viene acompañada de período, base ni moneda. |
+| Margen operativo | 8,44% | Input de AOIF | Definición y período no especificados. |
+| ROIC | 3,76% | Input de AOIF | Base de cálculo y período no especificados. |
+| Margen bruto | 73,29% | FY 2024 | Dato de proveedor citado por DDD; URL no disponible en el paquete. |
+| Margen bruto | 75,42% | FY 2025 | Dato de proveedor citado por DDD; URL no disponible en el paquete. |
+| Margen bruto | 77,44% | TTM al 2026-09-30 | Dato de proveedor citado por DDD; URL no disponible en el paquete. |
+| Crecimiento de FCF | 53,26% | TTM al 2026-09-30 | Crecimiento reportado por proveedor; no se pudo recalcular sin la serie TTM comparable previa. |
+| Crecimiento de FCF | 69,11% | FY 2025 | Reportado por proveedor. |
+| Crecimiento de FCF | -39,85% | FY 2024 | Reportado por proveedor. |
+| Crecimiento de FCF | 26,62% | FY 2023 | Reportado por proveedor. |
+| Crecimiento de FCF | 133,74% | FY 2022 | Reportado por proveedor. |
+| Current ratio | 0,65 | 2026-09-30 | Por encima del umbral de alerta configurado de 0,5, aunque inferior a 1. |
+| Net cash | Negativo | 2026-09-30 | Indica posición de deuda neta según el dato reportado; no se aportó el importe. |
+| PER | 7,09 | Input de AOIF | Fecha y base de cálculo no especificadas. |
+| EV/EBITDA | 4,26 | Input de AOIF | Fecha y base de cálculo no especificadas. |
+| FCF yield | 0 | Input de AOIF | Interpretación y período no especificados; AOIF no contó con cifras suficientes para verificar conversión de caja. |
 
-Un análisis complementario reporta crecimiento de ingresos de **8,14%**, margen operativo de **8,44%** y ROIC de **3,41%**, pero advierte que los valores no fueron verificados con estados financieros y no especifica de forma suficiente sus períodos y bases de cálculo. No se aportan datos que permitan evaluar independientemente la conversión de beneficios a FCF.
+### Lectura financiera
 
-| Indicador de valoración reportado | Valor | Limitación |
-|---|---:|---|
-| P/E | 6,25x | Valor proporcionado en el análisis; no validado con estados primarios |
-| EV/EBITDA | 4,23x | Valor proporcionado en el análisis; no validado |
-| FCF yield | 0% | Base y metodología no aclaradas |
-| Margen de seguridad | Insuficiente | Conclusión del análisis; no se aportó valoración intrínseca |
+DDD reporta FCF TTM positivo al 2026-09-30 y un crecimiento TTM de 53,26%, junto con una mejora del margen bruto entre FY 2024 y el TTM reportado. Sin embargo, el historial suministrado de crecimiento del FCF es volátil. AOIF señala que no hay datos suficientes para calcular de forma verificable la conversión de caja a partir de flujo operativo, capex y FCF.
 
-La deuda y el efectivo reportados implican una diferencia aritmética positiva entre deuda y efectivo, pero no es apropiado cuantificar o interpretar deuda neta sin confirmar la moneda, escala y composición de ambas partidas. También existe una discrepancia entre series de FCF para TTM que debe resolverse antes de sacar conclusiones.
+El ROIC de 3,76% y el margen operativo de 8,44% reportados por AOIF limitan, por ahora, la evidencia de una alta rentabilidad sobre el capital. El net cash negativo y un current ratio de 0,65 requieren seguimiento. No se proporcionaron deuda neta, EBITDA de período comparable ni una serie de vencimientos; por tanto, no es posible calcular o evaluar con precisión deuda neta/EBITDA.
+
+La tasa de crecimiento de ingresos de tres años figura como **no disponible**: falta una observación comparable separada exactamente por tres años. Tampoco puede evaluarse la dilución interanual de acciones por falta de historial comparable.  
+**Fuente de liquidez:** [StockAnalysis, estadísticas de TEO](https://stockanalysis.com/stocks/TEO/statistics/) (dato de current ratio al 2026-09-30, según DDD).
 
 ## 4. Management y Gobierno Corporativo
 
-La información disponible no permite evaluar de manera concluyente la ejecución del equipo directivo, sus incentivos, la asignación de capital ni la calidad de la supervisión del board.
+La evaluación de AOIF califica la calidad del management como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **débil**. Estas calificaciones son provisionales: el material suministrado no incluye composición del equipo directivo, historial detallado de ejecución, estructura de incentivos, participación accionaria de insiders ni composición del consejo.
 
-El análisis de AOIF caracteriza la calidad del management como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **débil**. Estas calificaciones carecen de detalle verificable en el material suministrado y no se acompañan de datos sobre participación accionaria, remuneración, composición del board, independencia de directores o historial de decisiones de capital.
-
-**Evaluación:** evidencia insuficiente para una conclusión firme sobre gobierno corporativo.
+No es posible valorar de forma independiente la eficacia del gobierno corporativo ni la asignación de capital sin información sobre inversiones, adquisiciones, política de dividendos, recompras, remuneración y rendimientos de proyectos.
 
 ## 5. Tesis de Inversión
 
-La tesis a investigar es si el crecimiento reciente de ingresos y FCF puede sostenerse en un operador integrado que ofrece conectividad móvil, fija y empresarial, y si esa evolución puede generar retornos adecuados sobre el capital invertido.
+La tesis a investigar es que la escala y los activos de red de Telecom Argentina, combinados con la prestación de servicios en varios mercados, puedan sostener la generación de caja y una mejora operativa. La evidencia disponible ofrece indicios, pero todavía no confirma esa tesis.
 
-### Elementos que podrían respaldar el caso alcista
+**Elementos favorables reportados:**
 
-- Los ingresos reportados aumentaron de 8.328.814 en FY 2025 a 8.897.237 en TTM al 2026-09-30. La moneda, escala y comparabilidad de la serie no están confirmadas.
-- El FCF reportado aumentó de 1.030.797 en FY 2025 a 1.456.868 en TTM al 2026-09-30. La discrepancia entre fuentes para FCF TTM impide considerar la tendencia plenamente validada.
-- La demanda recurrente de conectividad y datos, junto con la infraestructura y el espectro, podría sostener una posición competitiva; el material no aporta métricas de mercado para verificar la magnitud de esa ventaja.
-- Se reportaron margen operativo de 8,44% y ROIC de 3,41%, pero sin período y base suficientemente documentados.
+- El proveedor reporta FCF TTM positivo y crecimiento TTM del FCF de 53,26% al 2026-09-30.
+- El margen bruto reportado pasó de 73,29% en FY 2024 a 75,42% en FY 2025 y 77,44% en TTM al 2026-09-30.
+- AOIF identifica escala de red, espectro, infraestructura, cobertura y costos de cambio como posibles fuentes de ventaja competitiva.
+- La acción subió 65,03% en los 12 meses hasta el 2026-10-23, aunque también tuvo un drawdown de 20,995% en ese período. El rendimiento pasado no confirma mejoras fundamentales ni predice rendimientos futuros.
 
-La investigación no valida que TEO esté infravalorada ni que el crecimiento de ingresos o FCF vaya a persistir. El score general reportado fue **62**, pero no se proporciona una metodología que permita interpretarlo como una señal de inversión.
+La hipótesis alcista es que los avances del FCF y del margen bruto persistan y se traduzcan en una mejor generación de caja, mientras la deuda neta y la liquidez se mantienen controladas. Esto requiere confirmación mediante resultados posteriores, datos de capex, deuda y rentabilidad. La evidencia disponible no basta para concluir que el momentum de precio corresponda a una mejora fundamental durable.
 
 ## 6. Riesgos y Contra-Tesis
 
-### Riesgos clave
+### Riesgos principales
 
-| Riesgo | Evidencia o contexto disponible |
-|---|---|
-| Apalancamiento y liquidez | Se reportaron deuda total de 6.074.581 y efectivo e inversiones de 1.211.109 al 2026-09-30, con moneda y escala no aclaradas. El current ratio reportado fue 0,65x. |
-| Cobertura de intereses | La fuente reporta interest coverage de 0,0x. Deben verificarse la metodología y el gasto por intereses subyacente antes de interpretar el dato. |
-| Volatilidad macroeconómica | AOIF identifica como riesgo de impacto y probabilidad altos la inflación, devaluación, volatilidad macroeconómica y restricciones cambiarias en Argentina. |
-| Regulación | AOIF identifica como riesgo de impacto alto y probabilidad media cambios en tarifas, obligaciones de servicio, licencias o condiciones de uso del espectro. |
-| Intensidad de capital y competencia | El negocio exige inversión continua en redes y tecnología; la competencia móvil y fija puede presionar precios y retornos. |
-| Calidad de métricas | Las cifras monetarias carecen de una aclaración completa de moneda, escala y metodología. Además, las series de FCF TTM difieren. |
-| Retornos sobre capital | El ROIC reportado fue 3,41%, pero no se conocen su período ni su cálculo; si se confirma y permanece bajo, podría cuestionar la creación de valor. |
+- **Macroeconómico:** AOIF señala riesgo alto y probabilidad alta por volatilidad macroeconómica, inflación, devaluación y pérdida de poder adquisitivo en mercados con exposición relevante a esas condiciones.
+- **Regulatorio:** impacto alto y probabilidad media, según AOIF. Cambios en tarifas, licencias, espectro o condiciones de competencia podrían afectar ingresos, costos o inversión.
+- **Apalancamiento y liquidez:** net cash negativo y current ratio de 0,65 al 2026-09-30. La falta de deuda neta absoluta, EBITDA comparable y calendario de vencimientos impide cuantificar el riesgo.
+- **Volatilidad de resultados y FCF:** el crecimiento histórico del FCF suministrado varía significativamente; también se reporta que el ingreso neto alterna entre pérdidas y ganancias en distintos ejercicios.
+- **Intensidad de capital y competencia:** sostener redes exige inversión recurrente, mientras la industria enfrenta presión sobre precios. No se cuenta con datos de inversión de mantenimiento, expansión ni retornos por proyecto.
+- **Riesgo de conclusión competitiva prematura:** la clasificación de posición como líder y moat estrecho no está acompañada de cuotas de mercado, comparaciones de cobertura, calidad de red o rentabilidad por segmento.
 
 ### Contra-tesis
 
-El crecimiento reciente de ingresos y FCF podría no sostenerse. La deuda reportada, la liquidez y la volatilidad observada podrían limitar la capacidad para financiar inversión y operaciones. Además, métricas incompletas o no comparables pueden exagerar la aparente mejora financiera. La existencia de múltiplos aparentemente bajos no basta para demostrar infravaloración ante estos riesgos.
+La mejora del margen bruto y el FCF TTM podría ser temporal o no traducirse en mayor rentabilidad sobre el capital. El apalancamiento y la liquidez pueden reducir la flexibilidad financiera, y la inflación, las devaluaciones, la regulación o la competencia podrían erosionar precios y márgenes. Sin desglose de mercados y segmentos, no se puede confirmar que la escala de red constituya una ventaja durable.
 
 ### Triggers de falsación
 
-- Los ingresos o el FCF dejan de crecer o se deterioran en períodos posteriores.
-- La deuda y la liquidez evolucionan de forma incompatible con la continuidad de las operaciones y la inversión.
-- Los estados financieros primarios no confirman las tendencias o métricas reportadas.
-- La rentabilidad sobre el capital resulta insuficiente una vez verificada con datos comparables.
+- Los períodos posteriores muestran deterioro sostenido del FCF o del margen bruto frente al TTM al 2026-09-30.
+- La deuda neta aumenta o la liquidez se debilita sin una explicación y mitigación verificables.
+- Las mejoras reportadas no se traducen en una evolución favorable del margen operativo, el ROIC o la generación de caja.
+- La inversión necesaria para mantener o expandir la red consume sistemáticamente el FCF sin retornos verificables.
 
 ## 7. Catalizadores y Timeline
 
-| Catalizador o referencia | Fecha / período | Impacto potencial y límites de la evidencia |
-|---|---|---|
-| Continuidad del crecimiento de ingresos | Próximos períodos de reporte posteriores al TTM del 2026-09-30 | Podría respaldar la tesis si se confirma en cifras comparables y por moneda, escala y segmento. No se proporciona una fecha específica del próximo reporte. |
-| Conversión operativa en caja | Próximos períodos de reporte posteriores al TTM del 2026-09-30 | El FCF TTM reportado fue 1.456.868, frente a 1.030.797 en FY 2025. La discrepancia entre fuentes debe resolverse antes de atribuirle valor confirmatorio. |
-| Cotización observada | 2026-10-23 | Se reportó un precio de USD 12,625. Es una observación de mercado, no una estimación de valor intrínseco. |
-| Consenso de precio objetivo | 2026-11-20 | Se reportó un consenso de USD 16; no se proporcionó el detalle de analistas, supuestos ni dispersión del consenso. |
-| Horizonte de escenarios | 2027-11-20 | Los escenarios bajista y alcista emplean precios objetivo de analistas como anclas, no como valoración intrínseca propia. |
+| Catalizador o evento | Fecha esperada | Impacto potencial | Estado de la evidencia |
+|---|---|---|---|
+| Publicación de resultados posteriores al TTM | Fecha no especificada | Confirmar si persisten el FCF positivo, el crecimiento de FCF y la expansión del margen bruto; un deterioro sería adverso. | Evento futuro; no se suministró calendario. |
+| Evolución de deuda neta y liquidez | Próximos períodos de reporte; fecha no especificada | Una reducción de deuda y mejora de liquidez podrían reforzar la resiliencia; un deterioro elevaría el riesgo financiero. | No se aportaron importes ni calendario de vencimientos. |
+| Actualización de ingresos y desempeño por segmento o país | Fecha no especificada | Permitiría evaluar crecimiento, mezcla de ingresos, precios y exposición geográfica. | No hay desglose en el paquete. |
+| Inversión en redes y retornos de capital | Fecha no especificada | Aclararía la sostenibilidad del FCF y el rendimiento de la expansión o mantenimiento. | Capex y retornos no disponibles. |
 
-También se reportaron momentum de precio a 12 meses de 65,0327% y drawdown de 20,995% al 2026-10-23. Son datos de mercado y no validan por sí solos una tesis operativa o de valoración.
+No se identificaron fechas concretas de resultados, anuncios corporativos u otros eventos que permitan construir un calendario más preciso.
 
 ## 8. Marco de Valoración
 
-**Conclusión actual:** valor intrínseco no determinable con la información disponible; el margen de seguridad fue calificado como insuficiente.
+El valor intrínseco **no es estimable de forma independiente** con la información disponible. AOIF considera que los múltiplos reportados parecen bajos, pero señala que su interpretación requiere más contexto y que el margen de seguridad es insuficiente.
 
-### Metodología apropiada para una investigación posterior
+### Referencias disponibles
 
-1. **Flujo de caja descontado:** construir proyecciones de ingresos, márgenes, inversión, capital de trabajo y FCF por moneda y geografía, verificadas con estados financieros primarios. Ajustar por inflación, devaluación y restricciones cambiarias solo con supuestos explícitos.
-2. **EV/EBITDA y P/E comparables:** utilizarlos como referencias secundarias, comparando operaciones de telecomunicaciones y considerando diferencias de moneda, país, regulación, intensidad de capital y estructura de capital. Los valores reportados de EV/EBITDA de 4,23x y P/E de 6,25x no bastan para concluir infravaloración.
-3. **Análisis de estructura de capital:** verificar deuda bruta, efectivo disponible, vencimientos, coste de financiación y gasto por intereses antes de calcular deuda neta, cobertura o valor del capital.
+- PER reportado: **7,09**.
+- EV/EBITDA reportado: **4,26**.
+- FCF yield reportado por AOIF: **0**; no se aportaron definición ni período, y la conversión de caja no puede verificarse con la información suministrada.
+- Cotización reportada por DDD: **USD 12,625**, en un contexto fechado hasta el 2026-10-23.
+- Consenso de analistas reportado por DDD: **USD 16,87**, con rango de **USD 9,20–22,00**. No se aportaron fecha de actualización, número de analistas ni metodología.
+- El análisis DDD indica que los objetivos de analistas no constituyen una valoración intrínseca y que no se valida un error de valoración.
 
-### Escenarios disponibles
+### Escenarios de referencia
 
-Los escenarios fechados al 2026-11-20 y con horizonte al 2027-11-20 usan precios objetivo de analistas como anclas, no una valoración fundamental propia:
+Los siguientes escenarios usan los extremos del rango de objetivos de analistas, no una valoración propia ni un cálculo de valor intrínseco. El horizonte consignado en el esquema de escenarios es el **2027-12-02**.
 
-| Escenario | Precio objetivo reportado | Interpretación |
+| Escenario | Precio objetivo | Interpretación |
 |---|---:|---|
-| Bajista | USD 9,20 | Ancla baja del rango de objetivos de analistas; no es una estimación intrínseca propia. |
-| Alcista | USD 22,00 | Ancla alta del rango de objetivos de analistas; no es una estimación intrínseca propia. |
+| Bajista | USD 9,20 | Ancla baja observada del rango de objetivos; no equivale a una estimación independiente de valor razonable. |
+| Alcista | USD 22,00 | Ancla alta observada del rango de objetivos; no equivale a una estimación independiente de valor razonable. |
 
-No se proporcionan supuestos suficientes para construir una sensibilidad cuantitativa propia sobre crecimiento, márgenes, inversión, tipo de cambio o coste de capital.
+### Metodología apropiada y datos necesarios
+
+Para una valoración propia convendría triangular un análisis de flujo de caja descontado con múltiplos comparables de operadores de telecomunicaciones, teniendo en cuenta intensidad de capital, riesgo macroeconómico y exposición regulatoria. Antes de fijar supuestos se necesitan cifras comparables de ingresos, EBITDA, impuestos, capex de mantenimiento y expansión, capital de trabajo, deuda neta, vencimientos y acciones diluidas.
+
+Las variables de sensibilidad más relevantes serían crecimiento y precios por segmento, márgenes operativos, capex, tipo de cambio, costo de capital, crecimiento terminal y evolución de la deuda. El paquete no permite asignar valores defendibles a esos supuestos ni calcular un rango propio.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cuál es la moneda y escala exacta de cada cifra monetaria de las series financieras?
-2. ¿Cómo se reconcilian las distintas cifras de FCF TTM y qué definición utiliza cada fuente?
-3. ¿Qué muestran los estados financieros primarios sobre deuda, efectivo disponible, vencimientos y coste de financiación?
-4. ¿Cuál es el gasto por intereses subyacente y por qué la fuente reporta interest coverage de 0,0x?
-5. ¿Qué partidas explican la inversión de capital, la depreciación y amortización, el capital de trabajo y el FCF?
-6. ¿Cuál es la evolución de ingresos, márgenes y clientes por país, segmento y producto?
-7. ¿Cómo se calculan y a qué períodos corresponden el crecimiento de ingresos de 8,14%, el margen operativo de 8,44% y el ROIC de 3,41%?
-8. ¿Cuál es la cuota de mercado de TEO y qué evidencia sustenta su clasificación como líder y su moat estrecho?
-9. ¿Qué obligaciones regulatorias, controles de tarifas y condiciones de espectro afectan a cada mercado?
-10. ¿Cómo se evalúan la gestión, la asignación de capital y el gobierno corporativo a partir de datos de incentivos, participación accionaria y composición del board?
-11. ¿Cuáles son la metodología y los supuestos detrás del consenso de precio objetivo reportado de USD 16 y del rango de USD 9,20 a USD 22,00?
+1. ¿Qué crecimiento de ingresos, precios, clientes y penetración registra cada mercado y segmento?
+2. ¿Cuál es el desglose de ingresos y rentabilidad por país, producto y tipo de cliente?
+3. ¿Cuál es el capex de mantenimiento y expansión, y qué retornos genera sobre el capital invertido?
+4. ¿Qué proporción del FCF reportado es recurrente y cómo se reconcilia con flujo operativo, capex y capital de trabajo?
+5. ¿Cuál es la deuda neta absoluta, su moneda, costo, calendario de vencimientos y relación con EBITDA comparable?
+6. ¿Cómo evolucionan margen operativo y ROIC sobre una base de períodos y definiciones consistentes?
+7. ¿Qué evidencia cuantitativa respalda la clasificación de posición competitiva como líder y la existencia de costos de cambio o ventajas de escala?
+8. ¿Qué inversiones, políticas tarifarias o cambios regulatorios pueden afectar la rentabilidad y el ritmo de inversión?
+9. ¿Cuáles son la composición del consejo, los incentivos ejecutivos, la propiedad de insiders y el historial de asignación de capital?
+10. ¿Cuál es la evolución comparable del número de acciones y existe dilución relevante?
+11. ¿Qué fecha, universo de analistas y metodología respaldan el consenso de USD 16,87 y el rango de USD 9,20–22,00?
+12. ¿Qué fuentes primarias permiten verificar las métricas reportadas por proveedores y conciliar sus períodos y definiciones?
 
-**Próximo paso de investigación:** verificar las métricas en estados financieros primarios y reconciliar moneda, escala, períodos y definiciones antes de actualizar la tesis o construir una valoración.
+**Estado de la decisión:** pendiente. Los datos disponibles justifican seguimiento e investigación adicional, no una conclusión definitiva de inversión.
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[AMX|América Móvil, S.A.B. de C.V.]], [[EA|Electronic Arts Inc]], [[GOOGL|Alphabet Inc.]], [[JOYY|JOYY Inc.]], [[PSO|Pearson plc]], [[ROKU|Roku, Inc.]]
-- **Same Industry**: [[AMX|América Móvil, S.A.B. de C.V.]]
+- **Same Sector**: [[AMX|América Móvil, S.A.B. de C.V.]], [[EA|Electronic Arts Inc]], [[GOOGL|Alphabet Inc.]], [[JOYY|JOYY Inc.]], [[PSO|Pearson plc]], [[ROKU|Roku, Inc.]], [[SPOT|Spotify Technology S.A.]], [[VOD|Vodafone Group Public Limited Company]], [[VZ|Verizon Communications Inc.]]
+- **Same Industry**: [[AMX|América Móvil, S.A.B. de C.V.]], [[VOD|Vodafone Group Public Limited Company]], [[VZ|Verizon Communications Inc.]]

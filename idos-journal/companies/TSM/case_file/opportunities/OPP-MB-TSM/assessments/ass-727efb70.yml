@@ -1,0 +1,32 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación requerida'
+- 'Market error: No se valida un error de valoración. Las referencias de analistas
+  y la cotización son observaciones de mercado, no una valoración intrínseca.'
+- 'Thesis: TSMC fabrica, empaqueta y prueba circuitos integrados y otros dispositivos
+  semiconductores, según la descripción del modelo de negocio del resumen financiero,
+  sin período indicado. El mecanismo potenc'
+generated_at: '2026-12-02T12:56:42.349415-03:00'
+id: ass-727efb70
+recommendation: REVIEW
+risks:
+- fuente: La descripción del negocio enumera regiones y actividades, pero no cuantifica
+    esas exposiciones; resumen financiero, sin período indicado.
+  riesgo: La evidencia no permite dimensionar exposición geográfica, concentración
+    de clientes, competencia, disrupción tecnológica ni riesgos de ejecución.
+- fuente: 'Evidencia financiera por campo, Stock Analysis, períodos indicados en cada
+    fila: https://stockanalysis.com/stocks/tsm/financials/ y https://stockanalysis.com/stocks/TSM/statistics/'
+  riesgo: La serie de FCF y otros importes históricos está expresada como source_reported_amount,
+    mientras algunas estadísticas aparecen en importes nominales; no se valida compatibilidad
+    de moneda y escala para derivar varios ratios.
+- fuente: 'Stock Analysis y Yahoo Finance, observaciones del 2026-12-02: https://stockanalysis.com/stocks/tsm/forecast/
+    y https://finance.yahoo.com/quote/TSM/'
+  riesgo: El consenso tiene un rango amplio y no se proporcionan supuestos de valoración
+    que permitan interpretar sus extremos como valor fundamental.
+- fuente: Paquete de investigación y resumen financiero, corte de análisis 2026-12-02.
+  riesgo: El paquete no ofrece hitos operativos futuros verificables; por ello, la
+    tesis carece de falsadores ligados a guía, capacidad o demanda cuantificada.
+score: 56
+status: COMPLETED
+version: '3.0'

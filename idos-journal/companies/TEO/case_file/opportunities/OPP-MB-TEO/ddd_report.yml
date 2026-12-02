@@ -1,100 +1,110 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - La continuidad del crecimiento de ingresos y FCF sería relevante para sostener
-    la tesis, pero los datos disponibles no prueban su persistencia.
-  - Las obligaciones financieras y la liquidez reportadas son áreas de atención; no
-    se deriva de ellas una decisión de inversión.
-  - El precio observado fue USD 12,625 al 2026-10-23, según yfinance.
-  - Los ingresos, FCF, margen bruto, deuda y efectivo tienen observaciones reportadas
-    hasta el 2026-09-30 en las fuentes financieras indicadas.
-  - El rango de objetivos de analistas observado fue USD 9,20–22,00 al 2026-11-20.
+  - La persistencia de FCF y margen bruto, junto con reducción de deuda neta, sería
+    coherente con mayor capacidad de reinversión; el paquete no demuestra causalidad
+    ni retornos sobre capital.
+  - La ausencia de desglose de mercado y competencia impide concluir que exista una
+    ventaja competitiva durable o una oportunidad de penetración cuantificada.
+  - La cotización registrada fue USD 12,625 al 2026-10-23; el consenso de objetivos
+    observado al 2026-12-02 fue USD 16,87, con rango USD 9,20–22,00.
+  - El precio tuvo momentum de 12 meses de 65,0327% y drawdown de 20,995% en el período
+    2025-10-23 a 2026-10-23, según yfinance.
+  - El proveedor reportó FCF TTM de 1.456.868 y margen bruto de 77,44% al 2026-09-30;
+    las cantidades se conservan en unidades reportadas por el proveedor.
+  - El paquete describe servicios de telecomunicaciones y venta de dispositivos en
+    Argentina, Paraguay, Uruguay, Chile y Estados Unidos.
   preguntas_abiertas:
-  - ¿Cuál es la moneda y escala exacta de cada cifra monetaria de las series financieras,
-    y cómo se reconcilian las dos cifras de FCF TTM?
-  - ¿Qué muestran los estados financieros primarios sobre deuda, coste de financiación,
-    inversión, retornos sobre capital y acciones diluidas?
-  - ¿Qué datos de mercado direccionable, penetración, competencia, churn y asignación
-    de capital sustentan la evolución futura?
-catalizadores_previos: &id001 []
+  - ¿Qué crecimiento, precios, clientes y penetración registra cada mercado y segmento?
+  - ¿Cuál es la inversión de mantenimiento y expansión, y qué retornos genera sobre
+    el capital invertido?
+  - ¿Son comparables la moneda, escala y definición de los datos de deuda, EBITDA,
+    FCF e ingreso neto del proveedor?
+  - ¿Cuál es el historial de acciones diluidas y qué evidencia existe sobre decisiones
+    de capital y remuneración de management?
+catalizadores_previos: &id001
+- descripcion: ''
+  generated_at: '2026-11-20T19:35:04.723640-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-TEO
+  probabilidad_anterior: null
+- descripcion: ''
+  generated_at: '2026-11-20T19:35:04.723640-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-TEO
+  probabilidad_anterior: null
+- descripcion: ''
+  generated_at: '2026-11-20T19:35:04.723640-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-TEO
+  probabilidad_anterior: null
 clasificacion_oportunidad:
-  categoria: Investigación fundamental requerida
-  justificacion: La evidencia disponible muestra crecimiento reciente de ingresos
-    y FCF, pero no permite validar varios ratios clave ni establecer una valoración
-    intrínseca.
+  categoria: Investigación requerida; telecomunicaciones con momentum de precio observado
+  justificacion: El intake clasifica TEO como RESEARCH_REQUIRED dentro del perfil
+    MULTIBAGGERS. La evidencia disponible muestra momentum positivo, pero no basta
+    para validar una tesis de crecimiento compuesto ni una valoración intrínseca.
 comparativa_catalizadores: []
 dominio_business_quality:
-  analisis: El resumen describe servicios móviles y de conectividad, con operaciones
-    en Argentina, Paraguay, Uruguay, Chile y Estados Unidos. El margen bruto reportado
-    fue 77,44% TTM al 2026-09-30, pero el paquete no permite evaluar retornos sobre
-    capital, intensidad de reinversión, penetración, moat o calidad de la gestión.
-  rating: Evidencia insuficiente
+  analisis: El modelo abarca servicios móviles y conectividad en Argentina, Paraguay,
+    Uruguay, Chile y Estados Unidos, según el resumen financiero. Margen bruto y FCF
+    TTM son altos/positivos en los datos del proveedor, pero faltan penetración, retornos
+    sobre capital, reinversión detallada, ventaja competitiva verificable y métricas
+    comparables para determinar durabilidad.
+  rating: Mixto; calidad parcialmente evidenciada
 dominio_catalizadores:
-- catalizador: Continuidad del crecimiento de ingresos
-  detalle: Los ingresos reportados fueron 8.328.814 en FY 2025 y 8.897.237 en TTM
-    al 2026-09-30; unidades según fuente.
-  fuentes:
-  - name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/teo/financials/
-- catalizador: Conversión operativa en caja
-  detalle: El FCF reportado en la serie financiera fue 1.456.868 TTM al 2026-09-30,
-    frente a 1.030.797 en FY 2025; no se asume que el ritmo sea sostenible.
-  fuentes:
-  - name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/teo/financials/
-- catalizador: Objetivos de analistas como referencias de mercado
-  detalle: El rango observado de objetivos fue USD 9,20–22,00 al 2026-11-20; no constituye
-    una previsión propia ni un catalizador confirmado.
-  fuentes:
-  - name: stockanalysis
-    url: https://stockanalysis.com/stocks/teo/forecast/
-  - name: yfinance
-    url: https://finance.yahoo.com/quote/TEO/
+- catalizador: Persistencia del FCF
+  detalle: El proveedor reporta FCF TTM positivo al 2026-09-30 y crecimiento TTM reportado
+    de 53,26%; los períodos comparables subyacentes requieren validación.
+- catalizador: Evolución de márgenes
+  detalle: El margen bruto reportado avanzó de 73,29% en FY 2024 a 75,42% en FY 2025
+    y 77,44% TTM al 2026-09-30.
+- catalizador: Reducción de deuda neta
+  detalle: El net cash reportado mejoró de -5.033.584 en FY 2025 a -4.863.472 al 2026-09-30,
+    en las unidades del proveedor.
+- catalizador: Próxima evidencia operativa
+  detalle: Los resultados posteriores deberán confirmar ingresos, FCF y deuda; el
+    paquete no proporciona fechas de reportes ni hitos corporativos específicos.
 dominio_esg_supply_chain: {}
 dominio_financial_health: {}
 dominio_growth: {}
 dominio_management: {}
 dominio_riesgos:
-- detalle: La deuda total reportada fue 6.074.581 y el efectivo e inversiones 1.211.109
-    al 2026-09-30; el ratio corriente reportado fue 0,65 para el período indicado.
-  fuentes:
-  - name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/teo/financials/
-  - name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/TEO/statistics/
+- detalle: El net cash reportado es negativo y el current ratio es 0,65 al 2026-09-30;
+    la deuda neta sobre EBITDA no puede calcularse con unidades verificablemente compatibles.
   riesgo: Apalancamiento y liquidez
-- detalle: Las cifras de FCF de la página financiera y de estadísticas difieren para
-    TTM; las unidades monetarias no están explicitadas de forma suficiente en todos
-    los campos.
-  fuentes:
-  - name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/teo/financials/
-  - name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/TEO/statistics/
-  riesgo: Calidad y comparabilidad de métricas
-- detalle: El ingreso neto anual reportado alternó entre valores positivos y negativos
-    durante FY 2022–FY 2025.
-  fuentes:
-  - name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/teo/financials/
-  riesgo: Variabilidad de resultados
+- detalle: El FCF histórico presenta variaciones pronunciadas y el ingreso neto alterna
+    entre pérdidas y ganancias en los ejercicios disponibles.
+  riesgo: Volatilidad de resultados y FCF
+- detalle: El negocio opera en varios países de Latinoamérica y Estados Unidos, pero
+    el paquete no aporta desglose geográfico, penetración, intensidad competitiva
+    ni datos de precios.
+  riesgo: Exposición geográfica y competitiva
+- detalle: No hay historial de acciones para medir dilución ni datos suficientes para
+    evaluar retornos sobre capital, reinversión o asignación de capital.
+  riesgo: Información insuficiente de capital y retornos
 error_mercado:
-  catalizador_cambio: La evidencia de crecimiento de ingresos, FCF y margen bruto
-    hasta el 2026-09-30 podría cambiar la percepción si se mantiene en períodos posteriores.
-  conclusion_error_valoracion: 'No se valida un error de valoración: el paquete ofrece
-    cotización y objetivos de analistas, pero no un método de valoración con inputs
-    suficientes.'
-  consenso_actual: La cotización observada fue USD 12,625 al 2026-10-23. El consenso
-    de precio objetivo reportado el 2026-11-20 fue USD 16,87, con rango de USD 9,20
-    a USD 22,00.
-  hipotesis_contraria: La expansión reciente de ingresos y FCF podría no sostenerse;
-    la deuda neta reportada y la volatilidad observada dejan abierta la posibilidad
-    de deterioro del desempeño o de una menor valoración.
-  razonamiento: El momentum de precio a 12 meses fue 65,0327% y el drawdown informado
-    fue 20,995% al 2026-10-23; son datos de mercado, no evidencia de valor intrínseco.
-    La dispersión entre objetivos de analistas tampoco identifica qué escenario de
-    negocio prevalecerá.
-generated_at: '2026-11-20T19:35:04.723640-03:00'
+  catalizador_cambio: La evidencia futura de ingresos, FCF, deuda y rentabilidad permitiría
+    comprobar si las mejoras TTM persisten; el paquete no identifica un catalizador
+    corporativo fechado.
+  conclusion_error_valoracion: 'No se valida un error de valoración: el paquete aporta
+    objetivos de analistas y datos financieros, pero no un método con inputs suficientes
+    para estimar valor intrínseco.'
+  consenso_actual: El consenso de analistas reportado es USD 16,87, con rango USD
+    9,20–22,00, frente a una cotización de USD 12,625.
+  hipotesis_contraria: La cotización podría no reflejar plenamente una mejora operativa
+    si el FCF TTM y el margen bruto sostienen su avance; también podría estar incorporando
+    expectativas que no se mantienen si los resultados recientes revierten.
+  razonamiento: La cotización subió 65,03% en los 12 meses hasta 2026-10-23 y tuvo
+    un drawdown de 20,995% en ese período. El FCF TTM reportado y el margen bruto
+    TTM son favorables, pero falta evidencia suficiente sobre crecimiento orgánico,
+    retornos sobre capital, deuda comparable y expectativas incorporadas.
+generated_at: '2026-12-02T12:45:20.275334-03:00'
 integridad_tesis: {}
 opinion_valoracion: ''
 opp_id: OPP-MB-TEO
@@ -128,34 +138,42 @@ prompt_inputs:
   insider_ownership: 0
   name: Telecom Argentina S.A.
   operating_margin: 8.44
-  pe_ratio: 6.25
+  pe_ratio: 7.09
   products: ''
   revenue: 5830000000.0
   revenue_growth: 8.14
-  roic: 3.41
+  roic: 3.76
   sector: Communication Services
   ticker: TEO
 ratios_investigados:
-- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
-    a sus inputs de evidencia.
+- formula: (revenue_t / revenue_t-3)^(1/3) - 1
+  inputs:
+    revenue_history: Incluye FY 2023 y TTM al 2026-09-30, pero no un FY 2026 comparable.
+  limitations: Falta un ingreso del mismo tipo de período separado exactamente por
+    tres años; TTM a septiembre de 2026 no es comparable con FY 2023.
   metric: revenue_cagr_3y_pct
-  period_end: '2025-12-31'
+  period_end: '2026-09-30'
   sources:
   - name: stockanalysis.com
     url: https://stockanalysis.com/stocks/teo/financials/
   status: unavailable
   unit: percent
   value: null
-- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
-    a sus inputs de evidencia.
+- formula: (FCF_t / FCF_t-1) - 1; el proveedor reporta crecimiento TTM
+  inputs:
+    fcf_growth_history: 'TTM al 2026-09-30: 53,26%; FY 2025: 69,11%; FY 2024: -39,85%;
+      FY 2023: 26,62%; FY 2022: 133,74%.'
+  limitations: Valor de crecimiento reportado por el proveedor; no se dispone de la
+    serie FCF TTM previa necesaria para recalcular de forma independiente la comparación
+    TTM.
   metric: fcf_growth_pct
-  period_end: '2025-12-31'
+  period_end: '2026-09-30'
   sources:
   - name: stockanalysis.com
     url: https://stockanalysis.com/stocks/teo/financials/
-  status: unavailable
+  status: reported
   unit: percent
-  value: null
+  value: 53.26
 - limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
     a sus inputs de evidencia.
   metric: fcf_conversion_pct
@@ -166,28 +184,30 @@ ratios_investigados:
   status: unavailable
   unit: percent
   value: null
-- formula: (total_debt - cash_and_equivalents) / EBITDA
+- formula: (total_debt - cash_and_equivalents) / EBITDA; alternativamente -net_cash
+    / EBITDA
   inputs:
-    cash_and_investments_history: 1211109.0
-    ebitda: 1890000000.0
-    total_debt_history: 6074581.0
-  limitations: No se puede validar la compatibilidad de escala y moneda entre las
-    cifras de deuda/efectivo de la página financiera y EBITDA de estadísticas.
+    ebitda: 'TTM al 2026-09-30: 1.890.000.000, según estadísticas del proveedor.'
+    net_cash_history: 'Actual al 2026-09-30: -4.863.472, unidades reportadas por el
+      proveedor.'
+  limitations: No se puede verificar que net cash y EBITDA estén expresados en escala
+    y moneda compatibles; no se deriva un múltiplo mezclando campos.
   metric: net_debt_ebitda
   period_end: '2026-09-30'
   sources:
   - name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/teo/financials/
-  - name: stockanalysis.com
     url: https://stockanalysis.com/stocks/TEO/statistics/
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/teo/financials/
   status: unavailable
   unit: x
   value: null
 - formula: (diluted_shares_t / diluted_shares_t-1) - 1
   inputs:
-    shares_outstanding: 2150000000.0
-  limitations: Falta una serie histórica de acciones diluidas o acciones en circulación
-    con dos períodos comparables; la cifra puntual no permite calcular dilución interanual.
+    shares_outstanding: 215.000.000 al 2026-09-30; no se proporciona un valor comparable
+      del período previo.
+  limitations: Falta historial de acciones diluidas o acciones en circulación para
+    comparar año contra año; una observación puntual no permite calcular dilución.
   metric: dilution_yoy_pct
   period_end: '2026-09-30'
   sources:
@@ -227,7 +247,7 @@ ratios_investigados:
   unit: percent
   value: null
 research_input_snapshot:
-  analysis_as_of_date: '2026-11-20'
+  analysis_as_of_date: '2026-12-02'
   business_model: Telecom Argentina S.A., together with its subsidiaries, provides
     telecommunications services in Argentina, Paraguay, Uruguay, Chile and the United
     States. The company offers mobile telecommunications services, including voice
@@ -259,7 +279,387 @@ research_input_snapshot:
   debt_maturity_profile: N/A
   debt_to_equity: 0.65
   excess_return_roic_wacc: null
-  existing_wiki: ''
+  existing_wiki: '## 1. Visión General de la Compañía
+
+
+    **Telecom Argentina S.A. (TEO)** es un operador integrado de telecomunicaciones
+    y servicios digitales. Su actividad comprende conectividad móvil y fija, telefonía,
+    internet y servicios de conectividad empresarial. Su cadena de valor incluye la
+    adquisición de espectro, equipos, tecnología, contenidos y capacidad de red, seguida
+    del despliegue y mantenimiento de infraestructura.
+
+
+    La operación descrita abarca Argentina, Paraguay, Uruguay y Chile, además de una
+    referencia a Estados Unidos en el resumen de investigación. No se proporcionó
+    información para precisar el alcance de esa presencia por país ni el aporte de
+    cada geografía a los ingresos.
+
+
+    La empresa opera en un sector intensivo en capital y tecnología, con demanda recurrente
+    de conectividad y datos. Entre las compañías relacionadas por sector figuran [[AMX]],
+    [[EA]], [[GOOGL]], [[JOYY]], [[PSO]] y [[ROKU]]; la lista de entrada también repite
+    [[AMX]]. La información disponible no establece que todas sean competidores directos
+    de TEO.
+
+
+    **Estado de la evaluación:** investigación fundamental requerida. La evidencia
+    aportada no basta para confirmar una valoración atractiva, la sostenibilidad del
+    crecimiento ni la calidad financiera subyacente.
+
+
+    ## 2. Modelo de Negocio y Posición Competitiva
+
+
+    ### Fuentes de ingresos y clientes
+
+
+    | Área | Productos y servicios descritos | Clientes |
+
+    |---|---|---|
+
+    | Móvil | Telefonía, datos, internet móvil y venta de dispositivos | Consumidores
+    residenciales y empresas |
+
+    | Fija y empresarial | Internet fijo, enlaces IP, VPN y conectividad empresarial
+    | Consumidores residenciales y empresas pequeñas, medianas y grandes |
+
+
+    Los principales drivers potenciales son la evolución de la base de clientes, el
+    consumo de datos, la adopción de servicios de conectividad y la capacidad de monetizar
+    la infraestructura. La evidencia disponible no desglosa ingresos por producto,
+    geografía o segmento de cliente.
+
+
+    ### Posición competitiva y moat
+
+
+    La investigación caracteriza a TEO como un **líder** competitivo y estima un moat
+    **estrecho**, pero no incluye cuotas de mercado, métricas de clientes ni evidencia
+    comparable para verificar esas caracterizaciones. Las posibles fuentes de ventaja
+    señaladas son la escala de red, el espectro, la infraestructura instalada, la
+    marca, la base de clientes y los costos de cambio.
+
+
+    La industria requiere inversión continua en redes y tecnología. La competencia
+    móvil y fija, junto con la necesidad de mantener y ampliar infraestructura, puede
+    limitar la rentabilidad y exigir reinversión significativa. Para comparar dinámicas
+    sectoriales, pueden ser relevantes [[AMX]] y, con cautela por la amplitud de la
+    lista sectorial disponible, [[GOOGL]] y [[ROKU]].
+
+
+    ## 3. Perfil Financiero
+
+
+    Las cifras a continuación son **valores reportados en el paquete de investigación**.
+    No se especifican de forma suficiente la moneda, la escala ni la metodología de
+    todas las series; por tanto, no deben tratarse como cifras reconciliadas con estados
+    financieros primarios.
+
+
+    | Métrica | Valor reportado | Período | Fuente / limitación |
+
+    |---|---:|---|---|
+
+    | Ingresos | 8.328.814 | FY 2025 | Serie financiera resumida; unidades y moneda
+    no aclaradas |
+
+    | Ingresos | 8.897.237 | TTM al 2026-09-30 | Serie financiera resumida; unidades
+    y moneda no aclaradas |
+
+    | FCF | 1.030.797 | FY 2025 | Serie financiera resumida; definición y unidades
+    no aclaradas |
+
+    | FCF | 1.456.868 | TTM al 2026-09-30 | Serie financiera resumida; difiere de
+    otra serie para TTM |
+
+    | Deuda total | 6.074.581 | 2026-09-30 | Serie financiera resumida; moneda y escala
+    no aclaradas |
+
+    | Efectivo e inversiones | 1.211.109 | 2026-09-30 | Serie financiera resumida;
+    moneda y escala no aclaradas |
+
+    | Current ratio | 0,65x | 2026-09-30 | [Stock Analysis](https://stockanalysis.com/stocks/TEO/statistics/)
+    |
+
+    | Interest coverage | 0,0x | 2026-09-30 | [Stock Analysis](https://stockanalysis.com/stocks/TEO/statistics/);
+    el dato requiere aclarar metodología y gasto por intereses |
+
+
+    Un análisis complementario reporta crecimiento de ingresos de **8,14%**, margen
+    operativo de **8,44%** y ROIC de **3,41%**, pero advierte que los valores no fueron
+    verificados con estados financieros y no especifica de forma suficiente sus períodos
+    y bases de cálculo. No se aportan datos que permitan evaluar independientemente
+    la conversión de beneficios a FCF.
+
+
+    | Indicador de valoración reportado | Valor | Limitación |
+
+    |---|---:|---|
+
+    | P/E | 6,25x | Valor proporcionado en el análisis; no validado con estados primarios
+    |
+
+    | EV/EBITDA | 4,23x | Valor proporcionado en el análisis; no validado |
+
+    | FCF yield | 0% | Base y metodología no aclaradas |
+
+    | Margen de seguridad | Insuficiente | Conclusión del análisis; no se aportó valoración
+    intrínseca |
+
+
+    La deuda y el efectivo reportados implican una diferencia aritmética positiva
+    entre deuda y efectivo, pero no es apropiado cuantificar o interpretar deuda neta
+    sin confirmar la moneda, escala y composición de ambas partidas. También existe
+    una discrepancia entre series de FCF para TTM que debe resolverse antes de sacar
+    conclusiones.
+
+
+    ## 4. Management y Gobierno Corporativo
+
+
+    La información disponible no permite evaluar de manera concluyente la ejecución
+    del equipo directivo, sus incentivos, la asignación de capital ni la calidad de
+    la supervisión del board.
+
+
+    El análisis de AOIF caracteriza la calidad del management como **regular**, la
+    asignación de capital como **neutral** y el alineamiento de insiders como **débil**.
+    Estas calificaciones carecen de detalle verificable en el material suministrado
+    y no se acompañan de datos sobre participación accionaria, remuneración, composición
+    del board, independencia de directores o historial de decisiones de capital.
+
+
+    **Evaluación:** evidencia insuficiente para una conclusión firme sobre gobierno
+    corporativo.
+
+
+    ## 5. Tesis de Inversión
+
+
+    La tesis a investigar es si el crecimiento reciente de ingresos y FCF puede sostenerse
+    en un operador integrado que ofrece conectividad móvil, fija y empresarial, y
+    si esa evolución puede generar retornos adecuados sobre el capital invertido.
+
+
+    ### Elementos que podrían respaldar el caso alcista
+
+
+    - Los ingresos reportados aumentaron de 8.328.814 en FY 2025 a 8.897.237 en TTM
+    al 2026-09-30. La moneda, escala y comparabilidad de la serie no están confirmadas.
+
+    - El FCF reportado aumentó de 1.030.797 en FY 2025 a 1.456.868 en TTM al 2026-09-30.
+    La discrepancia entre fuentes para FCF TTM impide considerar la tendencia plenamente
+    validada.
+
+    - La demanda recurrente de conectividad y datos, junto con la infraestructura
+    y el espectro, podría sostener una posición competitiva; el material no aporta
+    métricas de mercado para verificar la magnitud de esa ventaja.
+
+    - Se reportaron margen operativo de 8,44% y ROIC de 3,41%, pero sin período y
+    base suficientemente documentados.
+
+
+    La investigación no valida que TEO esté infravalorada ni que el crecimiento de
+    ingresos o FCF vaya a persistir. El score general reportado fue **62**, pero no
+    se proporciona una metodología que permita interpretarlo como una señal de inversión.
+
+
+    ## 6. Riesgos y Contra-Tesis
+
+
+    ### Riesgos clave
+
+
+    | Riesgo | Evidencia o contexto disponible |
+
+    |---|---|
+
+    | Apalancamiento y liquidez | Se reportaron deuda total de 6.074.581 y efectivo
+    e inversiones de 1.211.109 al 2026-09-30, con moneda y escala no aclaradas. El
+    current ratio reportado fue 0,65x. |
+
+    | Cobertura de intereses | La fuente reporta interest coverage de 0,0x. Deben
+    verificarse la metodología y el gasto por intereses subyacente antes de interpretar
+    el dato. |
+
+    | Volatilidad macroeconómica | AOIF identifica como riesgo de impacto y probabilidad
+    altos la inflación, devaluación, volatilidad macroeconómica y restricciones cambiarias
+    en Argentina. |
+
+    | Regulación | AOIF identifica como riesgo de impacto alto y probabilidad media
+    cambios en tarifas, obligaciones de servicio, licencias o condiciones de uso del
+    espectro. |
+
+    | Intensidad de capital y competencia | El negocio exige inversión continua en
+    redes y tecnología; la competencia móvil y fija puede presionar precios y retornos.
+    |
+
+    | Calidad de métricas | Las cifras monetarias carecen de una aclaración completa
+    de moneda, escala y metodología. Además, las series de FCF TTM difieren. |
+
+    | Retornos sobre capital | El ROIC reportado fue 3,41%, pero no se conocen su
+    período ni su cálculo; si se confirma y permanece bajo, podría cuestionar la creación
+    de valor. |
+
+
+    ### Contra-tesis
+
+
+    El crecimiento reciente de ingresos y FCF podría no sostenerse. La deuda reportada,
+    la liquidez y la volatilidad observada podrían limitar la capacidad para financiar
+    inversión y operaciones. Además, métricas incompletas o no comparables pueden
+    exagerar la aparente mejora financiera. La existencia de múltiplos aparentemente
+    bajos no basta para demostrar infravaloración ante estos riesgos.
+
+
+    ### Triggers de falsación
+
+
+    - Los ingresos o el FCF dejan de crecer o se deterioran en períodos posteriores.
+
+    - La deuda y la liquidez evolucionan de forma incompatible con la continuidad
+    de las operaciones y la inversión.
+
+    - Los estados financieros primarios no confirman las tendencias o métricas reportadas.
+
+    - La rentabilidad sobre el capital resulta insuficiente una vez verificada con
+    datos comparables.
+
+
+    ## 7. Catalizadores y Timeline
+
+
+    | Catalizador o referencia | Fecha / período | Impacto potencial y límites de
+    la evidencia |
+
+    |---|---|---|
+
+    | Continuidad del crecimiento de ingresos | Próximos períodos de reporte posteriores
+    al TTM del 2026-09-30 | Podría respaldar la tesis si se confirma en cifras comparables
+    y por moneda, escala y segmento. No se proporciona una fecha específica del próximo
+    reporte. |
+
+    | Conversión operativa en caja | Próximos períodos de reporte posteriores al TTM
+    del 2026-09-30 | El FCF TTM reportado fue 1.456.868, frente a 1.030.797 en FY
+    2025. La discrepancia entre fuentes debe resolverse antes de atribuirle valor
+    confirmatorio. |
+
+    | Cotización observada | 2026-10-23 | Se reportó un precio de USD 12,625. Es una
+    observación de mercado, no una estimación de valor intrínseco. |
+
+    | Consenso de precio objetivo | 2026-11-20 | Se reportó un consenso de USD 16;
+    no se proporcionó el detalle de analistas, supuestos ni dispersión del consenso.
+    |
+
+    | Horizonte de escenarios | 2027-11-20 | Los escenarios bajista y alcista emplean
+    precios objetivo de analistas como anclas, no como valoración intrínseca propia.
+    |
+
+
+    También se reportaron momentum de precio a 12 meses de 65,0327% y drawdown de
+    20,995% al 2026-10-23. Son datos de mercado y no validan por sí solos una tesis
+    operativa o de valoración.
+
+
+    ## 8. Marco de Valoración
+
+
+    **Conclusión actual:** valor intrínseco no determinable con la información disponible;
+    el margen de seguridad fue calificado como insuficiente.
+
+
+    ### Metodología apropiada para una investigación posterior
+
+
+    1. **Flujo de caja descontado:** construir proyecciones de ingresos, márgenes,
+    inversión, capital de trabajo y FCF por moneda y geografía, verificadas con estados
+    financieros primarios. Ajustar por inflación, devaluación y restricciones cambiarias
+    solo con supuestos explícitos.
+
+    2. **EV/EBITDA y P/E comparables:** utilizarlos como referencias secundarias,
+    comparando operaciones de telecomunicaciones y considerando diferencias de moneda,
+    país, regulación, intensidad de capital y estructura de capital. Los valores reportados
+    de EV/EBITDA de 4,23x y P/E de 6,25x no bastan para concluir infravaloración.
+
+    3. **Análisis de estructura de capital:** verificar deuda bruta, efectivo disponible,
+    vencimientos, coste de financiación y gasto por intereses antes de calcular deuda
+    neta, cobertura o valor del capital.
+
+
+    ### Escenarios disponibles
+
+
+    Los escenarios fechados al 2026-11-20 y con horizonte al 2027-11-20 usan precios
+    objetivo de analistas como anclas, no una valoración fundamental propia:
+
+
+    | Escenario | Precio objetivo reportado | Interpretación |
+
+    |---|---:|---|
+
+    | Bajista | USD 9,20 | Ancla baja del rango de objetivos de analistas; no es una
+    estimación intrínseca propia. |
+
+    | Alcista | USD 22,00 | Ancla alta del rango de objetivos de analistas; no es
+    una estimación intrínseca propia. |
+
+
+    No se proporcionan supuestos suficientes para construir una sensibilidad cuantitativa
+    propia sobre crecimiento, márgenes, inversión, tipo de cambio o coste de capital.
+
+
+    ## 9. Preguntas Abiertas y Agenda de Investigación
+
+
+    1. ¿Cuál es la moneda y escala exacta de cada cifra monetaria de las series financieras?
+
+    2. ¿Cómo se reconcilian las distintas cifras de FCF TTM y qué definición utiliza
+    cada fuente?
+
+    3. ¿Qué muestran los estados financieros primarios sobre deuda, efectivo disponible,
+    vencimientos y coste de financiación?
+
+    4. ¿Cuál es el gasto por intereses subyacente y por qué la fuente reporta interest
+    coverage de 0,0x?
+
+    5. ¿Qué partidas explican la inversión de capital, la depreciación y amortización,
+    el capital de trabajo y el FCF?
+
+    6. ¿Cuál es la evolución de ingresos, márgenes y clientes por país, segmento y
+    producto?
+
+    7. ¿Cómo se calculan y a qué períodos corresponden el crecimiento de ingresos
+    de 8,14%, el margen operativo de 8,44% y el ROIC de 3,41%?
+
+    8. ¿Cuál es la cuota de mercado de TEO y qué evidencia sustenta su clasificación
+    como líder y su moat estrecho?
+
+    9. ¿Qué obligaciones regulatorias, controles de tarifas y condiciones de espectro
+    afectan a cada mercado?
+
+    10. ¿Cómo se evalúan la gestión, la asignación de capital y el gobierno corporativo
+    a partir de datos de incentivos, participación accionaria y composición del board?
+
+    11. ¿Cuáles son la metodología y los supuestos detrás del consenso de precio objetivo
+    reportado de USD 16 y del rango de USD 9,20 a USD 22,00?
+
+
+    **Próximo paso de investigación:** verificar las métricas en estados financieros
+    primarios y reconciliar moneda, escala, períodos y definiciones antes de actualizar
+    la tesis o construir una valoración.
+
+
+    ---
+
+
+    ## Related Companies
+
+
+    - **Same Sector**: [[AMX|América Móvil, S.A.B. de C.V.]], [[EA|Electronic Arts
+    Inc]], [[GOOGL|Alphabet Inc.]], [[JOYY|JOYY Inc.]], [[PSO|Pearson plc]], [[ROKU|Roku,
+    Inc.]]
+
+    - **Same Industry**: [[AMX|América Móvil, S.A.B. de C.V.]]'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": null, "field_sources": {"analyst_consensus":
     ["stockanalysis.com"], "beta_5y": ["stockanalysis.com"], "capex_history": ["stockanalysis.com"],
@@ -294,7 +694,7 @@ research_input_snapshot:
     ["stockanalysis.com"], "shares_outstanding": ["stockanalysis.com"], "short_pct_of_float":
     ["stockanalysis.com"], "short_ratio": ["stockanalysis.com"], "total_debt_history":
     ["stockanalysis.com"], "volume_avg": ["stockanalysis.com"]}, "observations": {},
-    "observed_at": "2026-11-20T22:34:33.788468+00:00", "period_end": "2026-09-30",
+    "observed_at": "2026-12-02T15:44:49.315611+00:00", "period_end": "2026-09-30",
     "sources_used": ["stockanalysis.com"]}'
   geography: ''
   insider_ownership: 0
@@ -314,7 +714,7 @@ research_input_snapshot:
     connectivity products, including
   revenue: 5830000000.0
   revenue_growth: 8.14
-  roic: 3.41
+  roic: 3.76
   scenario_financial_evidence:
     source_observations:
       cash_and_investments_history:
@@ -455,12 +855,12 @@ research_input_snapshot:
         unit: null
     validated_metric_observations: {}
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    22.0, "low": 9.2, "mean": 16.87, "median": 16.87, "observed_at": "2026-11-20T19:34:36.921321-03:00",
-    "sources": [{"as_of_date": "2026-11-20", "name": "stockanalysis", "observed_at":
-    "2026-11-20T19:34:36.921321-03:00", "observed_date": "2026-11-20", "target_price":
+    22.0, "low": 9.2, "mean": 16.87, "median": 16.87, "observed_at": "2026-12-02T12:44:52.614367-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T12:44:52.614367-03:00", "observed_date": "2026-12-02", "target_price":
     16.87, "url": "https://stockanalysis.com/stocks/teo/forecast/"}, {"as_of_date":
-    "2026-11-20", "name": "yfinance", "observed_at": "2026-11-20T19:34:36.921321-03:00",
-    "observed_date": "2026-11-20", "target_price": 16.86667, "url": "https://finance.yahoo.com/quote/TEO/"}]},
+    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T12:44:52.614367-03:00",
+    "observed_date": "2026-12-02", "target_price": 16.86667, "url": "https://finance.yahoo.com/quote/TEO/"}]},
     "current_quote": {"as_of_date": "2026-10-23", "currency": "USD", "price": 12.625,
     "sources": [{"as_of_date": "2026-10-23", "name": "yfinance", "url": "https://finance.yahoo.com/quote/TEO/"}]}}'
   sector: Communication Services
@@ -470,89 +870,77 @@ research_trigger:
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: 3fdfab27e6f1309f26b5d7a26ee7d4e7f0630a75975181aa85e78fd777f28410
+    sha256: 12968d0e356c4f205d955f27e926b8245c20f4be0fbdfe44a4514bb3bfb28e0e
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   trigger_type: monthly
-  triggered_at: '2026-11-20T19:35:04.723640-03:00'
+  triggered_at: '2026-12-02T12:45:20.275334-03:00'
 resumen_ejecutivo: ''
 risk_flags:
-- assessment: La observación está por encima del umbral configurado; se informa sin
-    implicar decisión de inversión.
-  metric: current_ratio
-  observed: 0.65
-  period_end: '2026-09-30'
+- metric: current_ratio
+  observation: 0,65 al 2026-09-30; no cruza el umbral configurado.
   source:
     name: stockanalysis.com
     url: https://stockanalysis.com/stocks/TEO/statistics/
   threshold: below 0.5
-  unit: x
-- assessment: La fuente reporta cero; requiere aclarar metodología y dato subyacente
-    de gasto por intereses.
-  metric: interest_coverage
-  observed: 0
-  period_end: '2026-09-30'
+- metric: dilution_yoy_pct
+  observation: 'No disponible: falta historial comparable de acciones; no puede evaluarse
+    frente al umbral.'
+  threshold: above 10%
+- metric: interest_coverage
+  observation: El proveedor reporta 0 al 2026-09-30, pero no se proporcionan EBIT
+    e interés con definición y componentes verificables para validarlo.
   source:
     name: stockanalysis.com
     url: https://stockanalysis.com/stocks/TEO/statistics/
-  threshold: below 2.0
-  unit: x
-- assessment: 'No evaluable: las unidades y escalas de los inputs disponibles no son
-    comparables de forma verificable.'
-  metric: net_debt_ebitda
-  observed: null
-  threshold: above 4.0
-  unit: x
-- assessment: 'No evaluable: falta una serie comparable de acciones para dos períodos.'
-  metric: dilution_yoy_pct
-  observed: null
-  threshold: above 10
-  unit: percent
-- assessment: No aplica al FCF TTM reportado, que es positivo; no se calcula runway
-    de quema de caja.
-  metric: negative_fcf_runway_months
-  observed: null
-  threshold: below 12
-  unit: months
-- assessment: 'No evaluable: no se proporcionó una serie histórica de acciones con
-    períodos comparables.'
-  metric: share_count_cagr_3y_pct
-  observed: null
-  threshold: above 5
-  unit: percent
+  threshold: below 2.0x
+- metric: negative_fcf_runway_months
+  observation: 'No aplica al dato reportado: FCF TTM positivo al 2026-09-30; no se
+    calcula runway de quema.'
+  threshold: below 12 months
+- metric: net_debt_ebitda
+  observation: No disponible por incompatibilidad verificable de escala o moneda entre
+    net cash y EBITDA.
+  threshold: above 4.0x
+- metric: share_count_cagr_3y_pct
+  observation: 'No disponible: falta historial de acciones comparable a tres años.'
+  threshold: above 5%
 scenario_analysis:
-  as_of_date: '2026-11-20'
+  as_of_date: '2026-12-02'
   currency: USD
-  horizon_date: '2027-11-20'
+  horizon_date: '2027-12-02'
   scenarios:
   - falsifiers:
-    - Crecimiento sostenido de ingresos y FCF en períodos posteriores.
-    - Evidencia verificable de mejora de deuda y liquidez.
+    - Resultados posteriores que confirmen FCF positivo y márgenes sostenidos junto
+      con reducción de deuda neta.
     id: BEAR
     key_assumptions:
-    - La referencia de precio es el objetivo bajo reportado, no un cálculo de valoración.
-    - El crecimiento reciente no demuestra por sí solo su continuidad.
+    - El desempeño TTM no se mantiene; el historial disponible muestra FCF e ingreso
+      neto variables.
+    - La deuda neta sigue siendo negativa y no se acredita una reducción sostenida.
     rationale: Ancla baja observada del rango de objetivos de analistas, no valoración
-      intrínseca propia. Representa el resultado adverso plausible si el crecimiento
-      reciente de ingresos y FCF no se sostiene y pesan las obligaciones financieras.
+      intrínseca propia. Es un resultado adverso plausible si el FCF TTM y la mejora
+      de márgenes no persisten y el apalancamiento continúa siendo una limitación.
     sources:
-    - as_of_date: '2026-11-20'
+    - as_of_date: '2026-12-02'
       name: stockanalysis
       url: https://stockanalysis.com/stocks/teo/forecast/
+    - as_of_date: '2026-09-30'
+      name: stockanalysis.com
+      url: https://stockanalysis.com/stocks/teo/financials/
     target_price: 9.2
   - falsifiers:
-    - Contracción sostenida de ingresos, FCF o margen bruto.
-    - Deterioro de liquidez o aumento de obligaciones financieras.
+    - Caída persistente de FCF o márgenes, o deterioro de deuda neta en períodos posteriores.
     id: BULL
     key_assumptions:
-    - La referencia de precio es el objetivo alto reportado, no un cálculo de valoración.
-    - Los resultados recientes se mantienen, supuesto aún no validado por períodos
-      posteriores.
+    - Se sostiene la mejora de margen bruto observada hasta TTM al 2026-09-30.
+    - El FCF positivo se mantiene y la deuda neta continúa mejorando.
     rationale: Ancla alta observada del rango de objetivos de analistas, no valoración
-      intrínseca propia. Es el resultado favorable plausible si se mantienen el crecimiento
-      reciente de ingresos y FCF y la mejora del margen bruto reportado.
+      intrínseca propia. Es un resultado favorable plausible si el crecimiento de
+      FCF reportado y la expansión de margen bruto TTM persisten y se acompasan con
+      una mejora de la posición de deuda neta.
     sources:
-    - as_of_date: '2026-11-20'
+    - as_of_date: '2026-12-02'
       name: stockanalysis
       url: https://stockanalysis.com/stocks/teo/forecast/
     - as_of_date: '2026-09-30'
@@ -563,10 +951,10 @@ scenario_analysis:
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 62
+score_general: 58
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-11-20T19:34:36.921321-03:00'
+  calculado_at: '2026-12-02T12:44:52.614367-03:00'
   fuentes:
     stockanalysis: 16.87
     yfinance: 16.86667
@@ -574,25 +962,26 @@ target_consensus:
   n_fuentes: 2
   promedio: 16.87
   source_references:
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-11-20T19:34:36.921321-03:00'
-    observed_date: '2026-11-20'
+    observed_at: '2026-12-02T12:44:52.614367-03:00'
+    observed_date: '2026-12-02'
     target_price: 16.87
     url: https://stockanalysis.com/stocks/teo/forecast/
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: yfinance
-    observed_at: '2026-11-20T19:34:36.921321-03:00'
-    observed_date: '2026-11-20'
+    observed_at: '2026-12-02T12:44:52.614367-03:00'
+    observed_date: '2026-12-02'
     target_price: 16.86667
     url: https://finance.yahoo.com/quote/TEO/
   target_high: 22.0
   target_low: 9.2
-tesis_inversion: La tesis a investigar es si el crecimiento reciente de ingresos y
-  flujo de caja libre puede sostenerse en un negocio de servicios de telecomunicaciones
-  con operaciones en varios países, mientras gestiona sus obligaciones financieras.
-  El paquete no aporta datos suficientes sobre reinversión, retornos sobre capital,
-  penetración de mercado, ventaja competitiva o asignación de capital para validar
-  esa tesis.
+tesis_inversion: La tesis a investigar es que la escala y la prestación de servicios
+  de telecomunicaciones en varios países puedan sostener flujos de caja y financiar
+  reinversión; el paquete reporta FCF TTM positivo, margen bruto TTM de 77,44% y FCF
+  histórico volátil. La evidencia no permite confirmar penetración de mercado, retornos
+  sobre capital, ventaja competitiva durable ni la calidad de la asignación de capital;
+  por ello, el caso depende de que los resultados TTM persistan y de que el apalancamiento
+  y la conversión de beneficios sean sostenibles.
 ticker: TEO
 version: '3.0'
