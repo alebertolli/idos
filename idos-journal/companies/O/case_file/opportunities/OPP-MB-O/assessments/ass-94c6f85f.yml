@@ -1,0 +1,34 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: RESEARCH_REQUIRED'
+- 'Market error: No se valida un error de valoración intrínseca con la evidencia disponible.'
+- 'Thesis: La tesis a investigar es si la expansión de la cartera inmobiliaria y los
+  ingresos recurrentes asociados al modelo de arrendamiento pueden sostener el crecimiento
+  y los dividendos sin que el coste de '
+generated_at: '2026-12-02T11:32:52.528208-03:00'
+id: ass-94c6f85f
+recommendation: REVIEW
+risks:
+- fuente: https://stockanalysis.com/stocks/o/financials/
+  observacion: La serie reportada de net cash es negativa y llega a -31.707,0 en el
+    período Current terminado el 2026-09-30; las unidades de esta serie no están conciliadas
+    con las de EBITDA.
+  riesgo: Apalancamiento y financiación
+- fuente: https://stockanalysis.com/stocks/O/statistics/
+  observacion: El paquete no incluye historia de acciones diluidas u acciones en circulación
+    para medir dilución; la magnitud y el coste de esa financiación quedan abiertos.
+  riesgo: Crecimiento financiado con capital externo
+- fuente: https://stockanalysis.com/stocks/O/statistics/
+  observacion: El campo FCF reporta -3.160 millones en TTM al 2026-09-30, mientras
+    la serie fcf_history reporta 4.149,0 para el mismo período y sin unidad comparable
+    explícita.
+  riesgo: Flujo de caja no conciliado
+- fuente: https://finance.yahoo.com/quote/O/history/
+  observacion: La volatilidad de 90 días reportada es 15,8698% para 2025-09-02/2026-12-01
+    según el período y el valor entregados por el paquete; esa ventana declarada no
+    se ha recalculado.
+  riesgo: Evidencia de mercado limitada
+score: 52
+status: COMPLETED
+version: '3.0'

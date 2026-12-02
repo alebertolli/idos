@@ -1,182 +1,200 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento interanual de ingresos TTM al 2027-09-30 es inferior
-      al 5%.
+  - condition: El crecimiento de ventas comparables del ejercicio fiscal 2027 es inferior
+      a 3,0%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Los ingresos TTM al 2027-09-30 son iguales o inferiores a los del TTM
-      terminado el 2026-09-30.
+  - condition: La compañía reporta crecimiento negativo de ventas comparables en dos
+      trimestres consecutivos del ejercicio fiscal 2027.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El crecimiento interanual de ingresos TTM al 2027-09-30 es inferior al 5%.
-  - Los ingresos TTM al 2027-09-30 son iguales o inferiores a los del TTM terminado
-    el 2026-09-30.
+  - El crecimiento de ventas comparables del ejercicio fiscal 2027 es inferior a 3,0%.
+  - La compañía reporta crecimiento negativo de ventas comparables en dos trimestres
+    consecutivos del ejercicio fiscal 2027.
   horizon: medio
   id: H1-OPP-MULTIBAGGERS-ORLY-0001
   opportunity_id: OPP-MULTIBAGGERS-ORLY-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-15'
-    expected: 5.0
+    deadline: '2028-03-15'
+    expected: 3.0
     met: null
-    metric: Crecimiento interanual de ingresos TTM
-    prediction: Los ingresos de los doce meses terminados el 2027-09-30 serán al menos
-      un 5% superiores a los de los doce meses terminados el 2026-09-30.
-    unit: porcentaje mínimo
-  priority: important
+    metric: Crecimiento de ventas comparables del ejercicio fiscal 2027
+    prediction: Para el ejercicio fiscal 2027, el crecimiento acumulado de ventas
+      comparables será de al menos 3,0% interanual, según los resultados anuales publicados
+      por la compañía.
+    unit: '% interanual mínimo'
+  priority: critical
   probability: 0.5
-  rationale: Los datos proporcionados muestran crecimiento de ingresos. La demanda
-    de mantenimiento y reparación de vehículos puede sostener compras recurrentes
-    de repuestos, pero no se aportan datos sobre crecimiento del mercado, cuota o
-    penetración que permitan justificar una aceleración.
-  review_trigger: Dejar de creerla si la publicación de resultados del tercer trimestre
-    de 2027 muestra ingresos TTM con crecimiento inferior al 5% frente al TTM terminado
-    el 2026-09-30.
+  rationale: La venta de repuestos y suministros para mantenimiento puede beneficiarse
+    de compras recurrentes. Sin embargo, el contexto disponible no aporta resultados
+    recientes ni evidencia suficiente sobre penetración de mercado, por lo que la
+    hipótesis debe validarse con ventas comparables reportadas.
+  review_trigger: Dejar de creerla si dos trimestres consecutivos de 2027 muestran
+    ventas comparables negativas o si los resultados anuales publicados antes del
+    2028-03-15 sitúan el crecimiento anual por debajo de 3,0%.
   secondary_hypotheses: []
-  statement: ORLY mantendrá crecimiento positivo de ingresos durante los próximos
-    cuatro trimestres, aunque la evidencia disponible no permite determinar si ese
-    crecimiento será sostenible a largo plazo.
+  statement: O'Reilly mantendrá un crecimiento positivo de las ventas comparables
+    durante el ejercicio fiscal 2027, apoyado por la demanda recurrente de mantenimiento
+    y reparación de vehículos.
   status: ACTIVE
   ticker: ORLY
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El margen bruto TTM al 2027-09-30 se desvía más de 0,5 puntos porcentuales
-      del margen bruto TTM al 2026-09-30.
+  - condition: El flujo de caja libre de 2027 crece menos de 8,0% frente a 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El flujo de caja libre TTM al 2027-09-30 es igual o inferior a cero.
+  - condition: El flujo de caja libre de 2027 representa menos de 80,0% del beneficio
+      neto de 2027.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El flujo de caja operativo de 2027 disminuye interanualmente.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen bruto TTM al 2027-09-30 se desvía más de 0,5 puntos porcentuales del
-    margen bruto TTM al 2026-09-30.
-  - El flujo de caja libre TTM al 2027-09-30 es igual o inferior a cero.
+  - El flujo de caja libre de 2027 crece menos de 8,0% frente a 2026.
+  - El flujo de caja libre de 2027 representa menos de 80,0% del beneficio neto de
+    2027.
+  - El flujo de caja operativo de 2027 disminuye interanualmente.
   horizon: medio
   id: H2-OPP-MULTIBAGGERS-ORLY-0001
   opportunity_id: OPP-MULTIBAGGERS-ORLY-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-15'
-    expected: 0.5
+    deadline: '2028-03-15'
+    expected: 8.0
     met: null
-    metric: Desviación absoluta del margen bruto TTM respecto al TTM terminado el
-      2026-09-30; flujo de caja libre TTM
-    prediction: En el TTM terminado el 2027-09-30, el margen bruto estará dentro de
-      un rango de 0,5 puntos porcentuales respecto al margen bruto del TTM terminado
-      el 2026-09-30 y el flujo de caja libre será superior a cero.
-    unit: puntos porcentuales como máximo; flujo de caja libre estrictamente positivo
+    metric: Crecimiento interanual del flujo de caja libre en 2027
+    prediction: En el ejercicio fiscal 2027, el flujo de caja libre —flujo de caja
+      operativo menos compras de propiedades y equipo— será al menos 8,0% mayor que
+      en el ejercicio fiscal 2026 y equivaldrá a por lo menos 80,0% del beneficio
+      neto del mismo ejercicio.
+    unit: '% mínimo'
   priority: critical
   probability: 0.5
-  rationale: 'El contexto indica que el margen bruto se ha mantenido estable y que
-    el flujo de caja libre fue positivo en el TTM terminado el 2026-09-30. La hipótesis
-    plantea continuidad, no una mejora estructural: no hay evidencia suficiente sobre
-    poder de fijación de precios, eficiencia o retornos de reinversión.'
-  review_trigger: Dejar de creerla ante la publicación de resultados del tercer trimestre
-    de 2027 si se incumple cualquiera de los dos umbrales.
+  rationale: La tesis depende de que el crecimiento del negocio se traduzca en caja
+    disponible después de inversiones. El contexto no proporciona cifras de flujo
+    de caja, inversión ni conversión, así que la hipótesis requiere contrastar los
+    estados financieros y no puede darse por confirmada de antemano.
+  review_trigger: Dejar de creerla si los resultados anuales de 2027 publicados antes
+    del 2028-03-15 incumplen cualquiera de los dos umbrales principales, o antes si
+    una actualización de la compañía anticipa una caída anual del flujo de caja operativo.
   secondary_hypotheses:
   - H1-OPP-MULTIBAGGERS-ORLY-0001
-  statement: ORLY conservará un margen bruto aproximadamente estable mientras mantiene
-    flujo de caja libre TTM positivo.
+  statement: La generación de flujo de caja libre crecerá más rápido que cero y conservará
+    una conversión elevada respecto del beneficio neto en el ejercicio fiscal 2027.
   status: ACTIVE
   ticker: ORLY
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El FCF TTM al 2027-09-30 es igual o inferior a cero.
+  - condition: El ROIC calculado con la metodología indicada es inferior a 15,0% en
+      2027.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El FCF TTM al 2027-09-30 supera en más de un 10% el del TTM terminado
-      el 2026-09-30.
+  - condition: El ROIC cae por debajo de 12,0% en cualquier cálculo anual basado en
+      cifras reportadas de 2027.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El FCF TTM al 2027-09-30 es igual o inferior a cero.
-  - El FCF TTM al 2027-09-30 supera en más de un 10% el del TTM terminado el 2026-09-30.
+  - El ROIC calculado con la metodología indicada es inferior a 15,0% en 2027.
+  - El ROIC cae por debajo de 12,0% en cualquier cálculo anual basado en cifras reportadas
+    de 2027.
   horizon: medio
   id: H3-OPP-MULTIBAGGERS-ORLY-0001
   opportunity_id: OPP-MULTIBAGGERS-ORLY-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-15'
-    expected: 10.0
+    deadline: '2028-03-15'
+    expected: 15.0
     met: null
-    metric: Variación interanual del FCF TTM
-    prediction: El FCF TTM al 2027-09-30 será positivo y no excederá en más de un
-      10% el FCF TTM terminado el 2026-09-30.
-    unit: porcentaje máximo de crecimiento, con FCF positivo
+    metric: ROIC del ejercicio fiscal 2027
+    prediction: El ROIC del ejercicio fiscal 2027 será de al menos 15,0%, calculado
+      como NOPAT dividido por el promedio del capital invertido al inicio y al cierre
+      del ejercicio; NOPAT se calculará como EBIT multiplicado por uno menos la tasa
+      fiscal efectiva.
+    unit: '% mínimo'
   priority: important
   probability: 0.5
-  rationale: El contexto confirma FCF positivo, pero no aporta datos sobre conversión
-    de beneficios en caja, necesidades de capital de trabajo, inversión o retornos
-    sobre el capital reinvertido. Por ello, el crecimiento de ingresos por sí solo
-    no basta para inferir una mejora sustancial del FCF.
-  review_trigger: Dejar de creerla si el informe del tercer trimestre de 2027 muestra
-    FCF TTM negativo o un crecimiento superior al 10% respecto al periodo de referencia.
+  rationale: La tesis de inversión exige demostrar que la expansión y la generación
+    de caja se convierten en retornos sobre el capital, pero el contexto disponible
+    no aporta datos de ROIC ni prueba una ventaja competitiva duradera. El umbral
+    se plantea como una hipótesis cuantitativa que debe verificarse con información
+    financiera publicada.
+  review_trigger: Dejar de creerla si los estados anuales de 2027, publicados antes
+    del 2028-03-15, arrojan un ROIC inferior a 15,0%; una cifra inferior a 12,0% constituye
+    evidencia especialmente fuerte contra la hipótesis.
   secondary_hypotheses:
   - H1-OPP-MULTIBAGGERS-ORLY-0001
   - H2-OPP-MULTIBAGGERS-ORLY-0001
-  statement: El crecimiento de ingresos no se traducirá en una aceleración del flujo
-    de caja libre TTM durante el próximo año, por lo que el FCF se mantendrá positivo
-    pero no superará en más de un 10% el nivel del TTM terminado el 2026-09-30.
+  statement: O'Reilly generará un retorno sobre el capital invertido superior al 15,0%
+    en el ejercicio fiscal 2027, señal de que el crecimiento y la reinversión producen
+    rendimientos atractivos.
   status: ACTIVE
   ticker: ORLY
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total de ORLY iguala o supera al del S&P 500 en el periodo
-      definido.
+  - condition: El rendimiento total de ORLY no queda al menos 5,0 puntos porcentuales
+      por debajo del rendimiento total del S&P 500 en el intervalo definido.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: ORLY supera al S&P 500 por más de 5 puntos porcentuales.
+  - condition: ORLY supera al S&P 500 en rendimiento total durante el intervalo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total de ORLY iguala o supera al del S&P 500 en el periodo definido.
-  - ORLY supera al S&P 500 por más de 5 puntos porcentuales.
+  - El rendimiento total de ORLY no queda al menos 5,0 puntos porcentuales por debajo
+    del rendimiento total del S&P 500 en el intervalo definido.
+  - ORLY supera al S&P 500 en rendimiento total durante el intervalo.
   horizon: medio
   id: H4-OPP-MULTIBAGGERS-ORLY-0001
   opportunity_id: OPP-MULTIBAGGERS-ORLY-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-01'
+    deadline: '2027-12-02'
     expected: -5.0
     met: null
     metric: Rendimiento total de ORLY menos rendimiento total del S&P 500
-    prediction: Entre el cierre del 2026-12-01 y el cierre del 2027-12-01, el rendimiento
-      total de ORLY, incluidos dividendos, quedará al menos 5 puntos porcentuales
-      por debajo del rendimiento total del S&P 500.
-    unit: puntos porcentuales como máximo
+    prediction: Entre el cierre del 2026-12-02 y el cierre del 2027-12-02, el rendimiento
+      total de ORLY, incluidos dividendos, será al menos 5,0 puntos porcentuales inferior
+      al rendimiento total del S&P 500 durante el mismo intervalo.
+    unit: puntos porcentuales o menos
   priority: informational
   probability: 0.5
-  rationale: La información disponible no incluye valoración, expectativas incorporadas
-    en la cotización ni estimaciones de consenso, por lo que no permite concluir que
-    ORLY esté infravalorada. Si el FCF no acelera, la falta de evidencia sobre retornos
-    de reinversión podría limitar una revalorización frente al mercado. Esta es una
-    hipótesis de mercado especulativa y comprobable, no una conclusión de valoración.
-  review_trigger: Dejar de creerla al cierre del 2027-12-01 si ORLY no ha quedado
-    al menos 5 puntos porcentuales por detrás del S&P 500; revisar también antes si
-    los datos publicados muestran una aceleración del FCF TTM superior al 10% frente
-    al TTM terminado el 2026-09-30.
+  rationale: 'El contexto señala un precio objetivo bajo de USD 91, pero no documenta
+    los supuestos de ventas, márgenes o múltiplo que lo sustentan; tampoco aporta
+    el precio de mercado a la fecha de corte. Por ello, la hipótesis no asume que
+    ese objetivo sea válido: pone a prueba si la incertidumbre sobre crecimiento,
+    retornos y valoración se traduce en desempeño relativo débil.'
+  review_trigger: Dejar de creerla el 2027-12-02 si la diferencia de rendimiento total
+    de ORLY frente al S&P 500 es igual o superior a -5,0 puntos porcentuales; dejar
+    de creerla antes si ORLY supera al índice al cierre de cualquier mes durante tres
+    meses consecutivos y sus resultados publicados confirman ventas comparables de
+    al menos 3,0%.
   secondary_hypotheses:
+  - H1-OPP-MULTIBAGGERS-ORLY-0001
+  - H2-OPP-MULTIBAGGERS-ORLY-0001
   - H3-OPP-MULTIBAGGERS-ORLY-0001
-  statement: ORLY obtendrá un rendimiento total inferior al del S&P 500 durante los
-    próximos doce meses si el crecimiento de ingresos no viene acompañado de una mejora
-    observable del flujo de caja libre.
+  statement: Durante los 12 meses posteriores a la fecha de corte, la acción de ORLY
+    tendrá un rendimiento total inferior al del S&P 500, si el mercado continúa sin
+    contar con evidencia suficiente para valorar con confianza la durabilidad de sus
+    retornos sobre el capital.
   status: ACTIVE
   ticker: ORLY
   version: 1

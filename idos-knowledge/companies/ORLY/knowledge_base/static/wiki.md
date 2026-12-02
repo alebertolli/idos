@@ -1,117 +1,131 @@
 ## 1. Visión General de la Compañía
 
-O’Reilly Automotive, Inc. (ORLY) es una compañía minorista y distribuidora de repuestos, herramientas y accesorios automotrices. Atiende tanto a clientes que realizan reparaciones por cuenta propia (DIY) como a talleres y otros clientes profesionales que requieren disponibilidad y suministro frecuente.
+O’Reilly Automotive, Inc. (ORLY) es una minorista y distribuidora de repuestos, herramientas, suministros y accesorios para vehículos nacionales e importados. Atiende tanto a clientes particulares que realizan reparaciones por cuenta propia (DIY) como a talleres y otros clientes profesionales.
 
-Su cadena de valor comprende la adquisición de productos de fabricantes y proveedores, el almacenamiento y la distribución mediante centros de distribución y tiendas, y la venta a sus clientes. La información disponible no especifica la geografía de operación ni aporta detalles sobre su presencia por país o región.
+La compañía opera en Estados Unidos, Puerto Rico, México y Canadá. Su modelo combina tiendas, compras a fabricantes y proveedores, gestión de inventario y una red de distribución para acercar productos a los clientes. La demanda está ligada al mantenimiento y la reparación del parque vehicular.
 
-| Aspecto | Descripción |
-|---|---|
-| Sector | Venta y distribución de repuestos automotrices |
-| Clientes | Consumidores DIY y clientes profesionales |
-| Productos principales | Repuestos y componentes; aceites, fluidos y productos de mantenimiento |
-| Canales e infraestructura | Tiendas y centros de distribución |
-| Geografía | No especificada en la evidencia disponible |
+Entre las compañías relacionadas por exposición a venta minorista, comercio electrónico, distribución o demanda del sector automotor figuran [[AMZN]], [[EBAY]], [[GM]] y [[HMC]]. La pertenencia a la lista de compañías del mismo sector proporcionada no implica que todas sean competidores directos de ORLY.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-Los ingresos dependen de la demanda de mantenimiento y reparación de vehículos, el surtido disponible, la frecuencia de compra y la capacidad de servir con rapidez a clientes DIY y profesionales. La evidencia describe una propuesta basada en la escala de la red de tiendas y distribución, la disponibilidad de inventario y la rapidez de entrega a talleres.
+### Drivers de ingresos
 
-El análisis de investigación clasifica a ORLY como líder y estima un moat estrecho. La posible ventaja competitiva se atribuye a escala, disponibilidad y servicio; no se proporcionan datos comparativos de participación de mercado, costes, precios o retención que permitan verificar la magnitud y durabilidad de esa ventaja.
+- Número de tiendas y expansión geográfica.
+- Ventas comparables y tráfico de clientes.
+- Demanda de repuestos y productos de mantenimiento por parte de clientes DIY y profesionales.
+- Disponibilidad y amplitud del inventario, junto con la capacidad de distribución.
 
-La demanda del sector se apoya en un parque automotor amplio y envejecido, aunque puede variar con las condiciones económicas y de uso de los vehículos. Entre los riesgos competitivos señalados están la presión sobre precios, surtido y servicio por parte de otros distribuidores y canales digitales. No se identificaron compañías comparables concretas en la lista sectorial proporcionada; por ello, no se añaden [[wikilinks]] a competidores.
+La cadena de valor comprende la adquisición de productos a fabricantes y proveedores, la gestión de compras e inventario y la distribución mediante su red logística.
+
+### Moat y competencia
+
+La evaluación suministrada considera que ORLY tiene ventajas potenciales derivadas de la escala de compras, la amplitud del inventario, la distribución y la proximidad de sus tiendas. La misma evaluación clasifica el moat como **estrecho** y la posición competitiva como **líder**, pero no aporta evidencia cuantitativa que permita medir la durabilidad de esas ventajas o compararlas directamente con sus competidores.
+
+La dinámica competitiva incluye otros minoristas, distribuidores y plataformas de comercio electrónico. [[AMZN]] y [[EBAY]] son referencias relevantes para analizar la presión potencial del comercio electrónico, aunque la información disponible no establece que sean sustitutos completos de la oferta y el servicio de ORLY.
 
 ## 3. Perfil Financiero
 
-Las métricas siguientes son las reportadas en los inputs de investigación. Las cifras con fecha TTM corresponden al periodo terminado el 30 de septiembre de 2026. Los materiales no incluyen referencias primarias completas para todas las métricas; deben tratarse como datos reportados por el proveedor, no como cifras verificadas independientemente.
+Las métricas de AOIF se entregaron sin período, fecha de referencia ni definición detallada de la base de comparación. Los datos de StockAnalysis sí identifican algunas fechas, pero el paquete no incluye enlaces específicos para todas las cifras.
 
-| Métrica | Valor reportado | Periodo / fecha | Observación |
+| Métrica | Valor reportado | Fecha o período | Fuente / limitación |
 |---|---:|---|---|
-| Ingresos | USD 18.988 millones | TTM al 30-09-2026 | Frente a USD 17.782 millones en FY 2025 |
-| Crecimiento de ingresos | 8,73% | Periodo no precisado en el input AOIF | La base y el intervalo de cálculo no están detallados |
-| Margen bruto | 51,58% | TTM al 30-09-2026 | 51,59% en FY 2025 |
-| Margen operativo | 19,57% | Periodo no precisado en el input AOIF | No se aporta serie histórica |
-| ROIC | 36,38% | Periodo no precisado en el input AOIF | No se especifica metodología de cálculo |
-| Crecimiento de FCF | −21,37% | FY 2025 | El periodo base de comparación no está especificado |
-| FCF | Positivo | TTM al 30-09-2026 | El paquete reporta un crecimiento TTM de 34,53% frente al periodo comparable, sin cifra absoluta |
-| Deuda neta / EBITDA | Aproximadamente 2,35x | Al 30-09-2026 | Indicador reportado; no se aporta desglose de deuda |
-| Current ratio | 0,77x | Al 30-09-2026 | No alcanza el umbral de alerta indicado de menos de 0,5x |
-| PER | 28,5x | Fecha de valoración no detallada | Métrica reportada en AOIF |
-| EV/EBITDA | 19,82x | Fecha de valoración no detallada | Métrica reportada en AOIF |
-| FCF yield | 0% | Fecha de valoración no detallada | No se aportan inputs para validar el cálculo |
+| Ingresos TTM | USD 18.988 millones | 2026-09-30 | StockAnalysis, estados financieros; la URL específica de esa cifra no se proporcionó |
+| Ingresos FY | USD 17.782 millones | FY 2025 | StockAnalysis, estados financieros; la URL específica de esa cifra no se proporcionó |
+| FCF reportado | USD 2.102 millones | TTM al 2026-09-30 | StockAnalysis, estados financieros; comparación con FY 2025 de distinta duración |
+| FCF reportado | USD 1.593 millones | FY 2025 | StockAnalysis, estados financieros |
+| Crecimiento de FCF reportado | 34,53% | TTM al 2026-09-30 | Dato reportado por la fuente; no se reconstruye su comparación subyacente |
+| Margen operativo | 19,57% | No especificado | AOIF; período y metodología no indicados |
+| ROIC | 36,38% | No especificado | AOIF; período y metodología no indicados |
+| Crecimiento de ingresos | 8,73% | No especificado | AOIF; período y base de comparación no indicados |
+| Ratio corriente | 0,77x | 2026-09-30 | StockAnalysis, [estadísticas de ORLY](https://stockanalysis.com/stocks/ORLY/statistics/); por encima del umbral configurado de 0,5x |
+| Net cash reportado | USD −10.032 millones | 2026-09-30 | StockAnalysis; el paquete no explica las causas ni las condiciones del endeudamiento |
+| Cobertura de intereses reportada | 0 | 2026-09-30 | StockAnalysis; definición y cálculo no especificados |
 
-La lectura general de los inputs es de ingresos crecientes y margen bruto estable. Sin embargo, el descenso del FCF reportado para FY 2025 y el crecimiento positivo del FCF TTM no son periodos directamente intercambiables: con la evidencia disponible no se puede concluir que la recuperación TTM constituya una tendencia anual consolidada.
+El paquete también califica la tendencia financiera como **estable**, pero no aporta una serie suficiente para verificarla de forma independiente. La comparación de FCF entre TTM y FY no es homogénea por duración. Tampoco se proporcionan series de flujo de caja operativo, inversión de capital y capital de trabajo para evaluar la conversión de beneficios en caja.
 
-El paquete señala apalancamiento neto de aproximadamente 2,35x EBITDA. No incluye calendario de vencimientos, coste de financiación, efectivo disponible ni detalle de la asignación de capital, por lo que no permite evaluar de forma completa la flexibilidad financiera.
-
-**Fuentes y fechas reportadas:** estadísticas de ORLY en [StockAnalysis](https://stockanalysis.com/stocks/ORLY/statistics/); métricas financieras y de valoración suministradas en los análisis DDD y AOIF. Los inputs no contienen enlaces específicos para todas las cifras ni documentación de sus metodologías.
+El dato de deuda neta sobre EBITDA no puede validarse frente al umbral de 4,0x, porque las unidades reportadas para net cash y EBITDA no están suficientemente claras. La cobertura de intereses de cero también requiere verificación antes de extraer conclusiones sobre solvencia.
 
 ## 4. Management y Gobierno Corporativo
 
-El análisis AOIF califica la calidad del management como **buena**, la asignación de capital como **creadora de valor** y el alineamiento de insiders como **moderado**. Estas son valoraciones del análisis suministrado; no se acompañan de evidencia detallada sobre resultados de decisiones concretas, remuneración, compras o ventas de insiders.
+La evaluación cualitativa de AOIF califica la calidad del management como **buena**, la asignación de capital como **creadora de valor** y la alineación de insiders como **moderada**. Estas valoraciones no vienen acompañadas de datos actuales sobre incentivos, remuneración, tenencia accionaria de insiders, recompras, dividendos, adquisiciones o composición del consejo.
 
-No hay información suficiente sobre los integrantes del equipo directivo o del consejo, su composición, independencia, experiencia, tenencia accionaria o estructura de incentivos. Por tanto, esas dimensiones quedan pendientes de verificación.
+Por tanto, son valoraciones preliminares, no conclusiones verificadas. No hay información suficiente para evaluar la independencia, experiencia o composición del board ni para comparar las prácticas de gobierno corporativo con otras compañías.
 
 ## 5. Tesis de Inversión
 
-La tesis favorable se apoya en los siguientes elementos reportados:
+**Tesis preliminar:** ORLY podría beneficiarse de su escala de compras y distribución, de una red de tiendas cercana a los clientes y de la demanda recurrente de mantenimiento y reparación de vehículos. El modelo atiende tanto al mercado DIY como al profesional, lo que diversifica los canales de demanda.
 
-- **Crecimiento de ingresos:** ingresos TTM de USD 18.988 millones al 30 de septiembre de 2026, frente a USD 17.782 millones en FY 2025. La comparación sugiere crecimiento, aunque enfrenta periodos distintos y requiere confirmación con cifras comparables posteriores.
-- **Estabilidad del margen bruto:** 51,58% en TTM al 30 de septiembre de 2026 y 51,59% en FY 2025.
-- **Rentabilidad reportada:** el análisis AOIF indica margen operativo de 19,57% y ROIC de 36,38%. No se especifican sus periodos ni los métodos de cálculo.
-- **Propuesta operativa:** la red de tiendas y distribución, el inventario y la rapidez de servicio podrían ser relevantes para atender tanto a clientes DIY como a talleres profesionales.
-- **Demanda de mantenimiento:** la investigación identifica como soporte estructural la demanda asociada a un parque automotor amplio y envejecido. No se aportan datos cuantitativos sobre edad del parque, crecimiento del mercado o participación de ORLY.
-- **Flujo de caja:** se reporta FCF positivo para el TTM terminado el 30 de septiembre de 2026 y crecimiento interanual TTM de 34,53%, aunque el FCF FY 2025 había caído 21,37% según el proveedor.
+### Evidencia favorable disponible
 
-En conjunto, la evidencia respalda una operación de escala con crecimiento reportado y márgenes brutos estables. No demuestra por sí sola la durabilidad del moat, la calidad de los retornos sobre capital incremental ni que la acción esté infravalorada.
+- Los ingresos TTM reportados aumentaron a USD 18.988 millones al 2026-09-30, frente a USD 17.782 millones en FY 2025. Las fechas y duraciones son distintas, por lo que la comparación indica contexto, no una tasa de crecimiento anual homogénea.
+- El FCF reportado fue de USD 2.102 millones en TTM al 2026-09-30, frente a USD 1.593 millones en FY 2025. La diferencia de duración impide interpretarlo como una comparación directa de crecimiento.
+- AOIF reporta un margen operativo de 19,57% y un ROIC de 36,38%, pero no especifica período, metodología o base de comparación.
+- La evaluación competitiva considera a ORLY un líder de la categoría, con un moat estrecho asociado potencialmente a escala, inventario, logística y proximidad de tiendas.
+
+La evidencia permite plantear una hipótesis de calidad operativa, pero no acredita por sí sola la sostenibilidad de los retornos, la ventaja competitiva a largo plazo ni el potencial de rentabilidad de la acción. La clasificación del paquete es **“Investigación requerida; calidad operativa aparente sólida, pero el paquete no acredita el potencial multibagger”**. El score general reportado es 67/100 y la puntuación de descubrimiento es 66,71; no se proporciona una metodología que permita interpretarlos como estimaciones de valor.
 
 ## 6. Riesgos y Contra-Tesis
 
-- **Competencia:** la presión sobre precios, surtido y servicio, incluida la de canales digitales y otros distribuidores, podría limitar el crecimiento o los márgenes. El input no identifica competidores específicos ni cuantifica su impacto.
-- **Cadena de suministro:** interrupciones o mayores costes podrían afectar la disponibilidad de productos, los costes y los niveles de inventario.
-- **Apalancamiento:** la deuda neta reportada de aproximadamente 2,35x EBITDA puede restringir la flexibilidad financiera. Faltan datos para valorar la capacidad de servicio de deuda en distintos escenarios.
-- **Conversión de beneficios en caja:** el FCF FY 2025 cayó 21,37%, mientras el FCF TTM reportado creció 34,53%. La diferencia entre periodos impide interpretar el dato TTM como una recuperación anual ya confirmada.
-- **Liquidez y acciones:** el current ratio reportado es 0,77x. La variación interanual de acciones no está disponible; el paquete no permite evaluar dilución.
-- **Valuación:** los múltiplos reportados no bastan para establecer valor intrínseco. La conclusión suministrada es que el margen de seguridad es insuficiente y que no hay una valoración independiente respaldada por inputs completos.
-- **Consenso y cotización:** el paquete reporta un precio objetivo medio de USD 106,41, con rango de USD 91–122, y una cotización de USD 93,035 al 1 de diciembre de 2026. También reporta una caída de 8,1045% durante los 12 meses hasta esa fecha. Estos datos no prueban un error de valoración: faltan expectativas operativas comparables y un método de valoración fundamentado.
-- **Falsadores de la tesis:** ingresos o margen bruto posteriores que reviertan sostenidamente las tendencias reportadas; o FCF comparable que permanezca débil o negativo frente al FCF positivo reportado para el TTM terminado el 30 de septiembre de 2026.
+### Riesgos principales
+
+- **Competencia y presión de precios:** otros minoristas, distribuidores y plataformas de comercio electrónico podrían presionar márgenes o participación de mercado. La evaluación de AOIF asigna impacto y probabilidad medios.
+- **Gestión de inventario:** errores de pronóstico o exceso de inventario podrían reducir rotación y rentabilidad. AOIF asigna impacto y probabilidad medios.
+- **Endeudamiento y cobertura:** StockAnalysis reporta net cash de USD −10.032 millones y cobertura de intereses de cero al 2026-09-30. El paquete no explica las causas, condiciones ni metodología de estos datos, por lo que requieren verificación.
+- **Liquidez corriente:** el ratio corriente fue de 0,77x al 2026-09-30. Está por encima del umbral configurado de 0,5x, pero debe interpretarse junto con el ciclo de inventario y las obligaciones de corto plazo.
+- **Conversión de caja no establecida:** no se aportan series completas de flujo operativo, inversión de capital y capital de trabajo para comprobar la conversión de beneficios en FCF.
+- **Riesgo de valoración:** los objetivos de analistas no sustituyen una estimación independiente de valor intrínseco.
+- **Momentum bursátil:** el momentum de precio reportado fue de −8,10% entre 2025-12-01 y 2026-12-01. Es un dato de mercado y no demuestra por sí mismo deterioro fundamental.
+
+### Contra-tesis
+
+La escala y la amplitud del inventario podrían no bastar para proteger márgenes frente a competidores, canales digitales o cambios en la estructura de la demanda. Si el crecimiento de ingresos se debilita, el inventario pierde rotación o el FCF se deteriora persistentemente, la calidad operativa aparente podría no traducirse en creación de valor para el accionista.
+
+### Triggers de falsación
+
+- Deterioro persistente de ingresos o FCF frente a las tendencias reportadas.
+- Contracción sostenida del margen bruto respecto de los niveles reportados.
+- Evidencia de que la posición competitiva o las ventajas de distribución no sostienen ventas, márgenes o retornos sobre capital.
 
 ## 7. Catalizadores y Timeline
 
-| Catalizador o hito | Fecha esperada | Impacto potencial | Evidencia / condición de seguimiento |
+| Catalizador | Fecha esperada | Impacto potencial | Evidencia / estado |
 |---|---|---|---|
-| Próximos resultados financieros comparables | No especificada | Podrían confirmar o debilitar la tesis de crecimiento y estabilidad de márgenes | Comparar ingresos, margen bruto y margen operativo con periodos equivalentes; el input no ofrece una fecha de publicación |
-| Evolución del flujo de caja libre | Próximo periodo financiero disponible; fecha no especificada | Determinar si el crecimiento TTM reportado se sostiene y si mejora la conversión de resultados en caja | Contrastar el FCF del periodo comparable con la caída reportada de 21,37% en FY 2025 |
-| Evolución de apalancamiento y liquidez | Próximo periodo financiero disponible; fecha no especificada | Puede modificar la evaluación de flexibilidad financiera | Actualizar deuda neta/EBITDA y current ratio con cifras comparables |
-| Revisión de consenso y cotización | La referencia disponible está fechada al 01-12-2026 | Puede cambiar la percepción de valoración, pero no constituye por sí sola un catalizador fundamental | Comparar nuevos objetivos con resultados operativos y supuestos explícitos |
+| Próximos resultados financieros que permitan evaluar la continuidad o el deterioro del crecimiento de ingresos y del FCF | No especificada | Podrían confirmar o debilitar la tesis operativa | Catalizador identificado en el análisis; no se proporcionó calendario |
+| Evolución de ventas comparables, tráfico y expansión de tiendas | No especificada | Podría aclarar los principales motores del crecimiento | Drivers de ingresos identificados por AOIF; faltan estimaciones y fechas |
+| Evolución de márgenes, inventario y conversión de caja | No especificada | Podría validar la eficiencia operativa o revelar deterioro | Punto de monitoreo de AOIF; faltan series históricas comparables |
 
-Los escenarios de USD 91 (bajista) y USD 122 (alcista) al 1 de diciembre de 2027 están anclados en los extremos del rango de consenso reportado, no en una valoración intrínseca independiente. No se proporcionan fechas de eventos corporativos concretos.
+El paquete identifica crecimiento reciente de ingresos y recuperación del FCF TTM frente al FY 2025 como catalizadores observados. No aporta fechas de próximos anuncios ni permite atribuirles una probabilidad cuantificada.
 
 ## 8. Marco de Valoración
 
-La valoración debe combinar métodos apropiados para un minorista y distribuidor con ventas recurrentes asociadas al mantenimiento automotriz:
+No hay información suficiente para estimar con rigor el valor intrínseco. AOIF reporta PER de 28,44x, EV/EBITDA de 19,78x y FCF yield de 0, pero no especifica fecha, precio de referencia, definición del FCF yield ni estimaciones independientes de beneficios o flujo de caja. La misma evaluación concluye que el margen de seguridad es **insuficiente** y que el valor intrínseco no es estimable con los datos disponibles.
 
-1. **DCF basado en flujo de caja libre:** requiere estimaciones explícitas de crecimiento de ventas, márgenes, impuestos, inversión, capital de trabajo, coste de capital y valor terminal. Los datos disponibles no permiten construir una estimación independiente confiable.
-2. **Múltiplos comparables:** pueden utilizarse PER y EV/EBITDA, pero necesitan un grupo de comparables coherente, periodos y definiciones consistentes, y supuestos de crecimiento y riesgo. El input reporta PER de 28,5x y EV/EBITDA de 19,82x, sin fecha precisa ni comparables.
-3. **Rendimiento del flujo de caja:** el FCF yield reportado como 0% no puede interpretarse sin conocer el numerador, el precio de referencia y el método de cálculo. No se ofrece una cifra de FCF absoluta.
+Como referencias de mercado, al 2026-12-01 la cotización observada fue de USD 93,04 y el consenso de precio objetivo fue de USD 106,41. El rango de objetivos observado fue de USD 91 a USD 122. Estas cifras son anclas de analistas, no una valoración intrínseca ni una validación de que la acción esté infravalorada.
 
-La principal incertidumbre de sensibilidad es si el crecimiento de ingresos, la estabilidad de márgenes y el FCF TTM persisten en periodos comparables. También deben modelarse los efectos de costes de suministro, presión de precios, inversión en inventario y apalancamiento. No se dispone de supuestos cuantificados para estimar una sensibilidad fiable.
+El análisis de escenarios suministrado utiliza esos extremos como referencias para un horizonte al 2027-12-02:
 
-El consenso reportado —USD 91–122, con media de USD 106,41— puede servir como referencia de expectativas externas, pero no reemplaza una valoración intrínseca. La investigación concluye que no se ha validado un error de valoración y que el margen de seguridad es insuficiente con los datos suministrados.
+| Escenario | Precio de referencia | Interpretación |
+|---|---:|---|
+| Bajista | USD 91 | Extremo bajo observado de objetivos de analistas |
+| Alcista | USD 122 | Extremo alto observado de objetivos de analistas |
+
+La cotización observada estaba dentro del rango de objetivos. No se proporcionan supuestos de ingresos, márgenes, múltiplos terminales, coste de capital o valor de caja que permitan reconstruir esos escenarios. Un marco de valoración posterior debería contrastar métodos basados en beneficios normalizados y flujo de caja libre, con sensibilidad a ventas comparables, márgenes, inversión de capital, capital de trabajo, deuda y múltiplos de salida.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-- ¿Cuál es el mercado direccionable de ORLY, su penetración y su participación de mercado por geografía y tipo de cliente?
-- ¿Qué evidencia comparativa respalda la clasificación de ORLY como líder y la estimación de un moat estrecho?
-- ¿Cómo evolucionan las ventas comparables, el crecimiento por tienda y el mix entre clientes DIY y profesionales?
-- ¿Cuál es el FCF absoluto de cada periodo y cómo se reconcilian el descenso de FY 2025 y el crecimiento TTM reportado?
-- ¿Qué retornos obtiene ORLY sobre el capital incremental y cómo reinvierte su flujo de caja?
-- ¿Qué componentes explican el ROIC reportado de 36,38% y cuál es su tendencia histórica?
-- ¿Cuál es el calendario de vencimientos, el coste de la deuda y la capacidad de servicio bajo distintos escenarios?
-- ¿Cómo se distribuyen los ingresos, tiendas y centros de distribución por geografía?
-- ¿Qué métricas comparativas permiten medir la presión de competidores y canales digitales?
-- ¿Cuál es la evolución de acciones en circulación y existe dilución material?
-- ¿Quiénes integran el equipo directivo y el consejo, y qué muestran la remuneración, la propiedad de insiders y las decisiones de asignación de capital?
-- ¿Qué supuestos de crecimiento, márgenes y riesgo sustentan los objetivos de consenso de USD 91–122?
-- ¿Cuándo se publicarán los próximos resultados y qué indicadores serán comparables con las cifras TTM al 30 de septiembre de 2026?
+1. ¿Cuáles son los retornos sobre capital verificables, su evolución histórica y el rendimiento de la reinversión?
+2. ¿Cuáles son las necesidades de capital de trabajo, la rotación de inventario y la conversión de beneficios en FCF a través de un ciclo completo?
+3. ¿Cuál es el mercado direccionable, la penetración de ORLY y la dinámica competitiva por geografía y canal?
+4. ¿Qué proporción de los ingresos y el crecimiento procede de ventas comparables, nuevas tiendas, expansión geográfica y clientes profesionales?
+5. ¿Cómo se calcula la deuda neta, cuáles son sus vencimientos y condiciones, y por qué la fuente reporta cobertura de intereses de cero?
+6. ¿Cuál es la evolución histórica comparable del margen bruto, el margen operativo y el FCF, con períodos y definiciones homogéneos?
+7. ¿Qué datos respaldan las cifras de ROIC, crecimiento de ingresos y PER reportadas por AOIF, y a qué períodos corresponden?
+8. ¿Qué incentivos, tenencia accionaria e historial de asignación de capital tiene el management? ¿Cómo está compuesto el consejo?
+9. ¿Cómo se comparan la disponibilidad, el servicio, los precios y la velocidad de distribución de ORLY con minoristas, distribuidores y plataformas como [[AMZN]] y [[EBAY]]?
+10. ¿Qué estimaciones de beneficios y FCF sustentan los objetivos de analistas, y cómo varían sus supuestos entre los extremos del rango?
 
-**Estado de la investigación:** evidencia financiera parcial. La tesis operativa es plausible, pero la ventaja competitiva, los retornos incrementales y la valoración requieren investigación adicional.
+---
+
+## Related Companies
+
+- **Same Sector**: [[ABNB|Airbnb, Inc.]], [[AMZN|Amazon.com, Inc.]], [[ANF|Abercrombie & Fitch Co.]], [[AVY|Avery Dennison Corporation]], [[BKNG|Booking Holdings Inc.]], [[CCL|Carnival Corporation Ltd.]], [[DECK|Deckers Outdoor Corporation]], [[EBAY|eBay Inc.]], [[ETSY|Etsy, Inc.]], [[GM|General Motors Company]], [[HD|The Home Depot, Inc.]], [[HMC|Honda Motor Co., Ltd.]], [[HOG|Harley-Davidson, Inc.]], [[RACE|Ferrari N.V.]], [[ROST|Ross Stores, Inc.]], [[SBUX|Starbucks Corporation]], [[TJX|The TJX Companies, Inc.]], [[TM|Toyota Motor Corporation]], [[URBN|Urban Outfitters, Inc.]]

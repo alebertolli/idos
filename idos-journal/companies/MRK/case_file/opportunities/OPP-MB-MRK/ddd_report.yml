@@ -3,63 +3,60 @@ calidad_evidencia:
   inferencias_llm: 5
   preguntas_abiertas: 2
 catalizadores_previos: &id001
-- descripcion: ''
-  generated_at: '2026-11-21T16:52:47.351535-03:00'
+- descripcion: Aprobación de nuevas indicaciones de Keytruda
+  generated_at: '2026-11-22T09:03:36.272914-03:00'
   horizonte: ''
   impacto: ''
   nivel_confianza: ''
   opp_id: OPP-MB-MRK
   probabilidad_anterior: null
-- descripcion: ''
-  generated_at: '2026-11-21T16:52:47.351535-03:00'
-  horizonte: ''
-  impacto: ''
-  nivel_confianza: ''
-  opp_id: OPP-MB-MRK
-  probabilidad_anterior: null
-- descripcion: ''
-  generated_at: '2026-11-21T16:52:47.351535-03:00'
+- descripcion: Crecimiento de la línea de vacunas veterinarias
+  generated_at: '2026-11-22T09:03:36.272914-03:00'
   horizonte: ''
   impacto: ''
   nivel_confianza: ''
   opp_id: OPP-MB-MRK
   probabilidad_anterior: null
 clasificacion_oportunidad:
-  categoria: Growth
-  justificacion: MRK muestra fuerte margen bruto (75.2%) y crecimiento de ingresos
-    del 3.9% CAGR a 3 años, con FCF positivo y una posición de deuda moderada.
+  categoria: multibagger
+  justificacion: CAGR de ingresos ~3.9%, crecimiento de FCF 13%, net debt/EBITDA 1.5x
+    y sólido portafolio de productos.
 comparativa_catalizadores: []
 dominio_business_quality:
-  analisis: Modelo de negocio diversificado, alta barrera de entrada y márgenes brutos
-    superiores al 70%.
+  analisis: Modelo de negocio diversificado, márgenes brutos ~75%, y flujo de caja
+    libre positivo con crecimiento sostenido.
   rating: A
 dominio_catalizadores:
-- descripcion: Aprobación de nuevas indicaciones de Keytruda
-- descripcion: Crecimiento de la línea de vacunas veterinarias
+- catalyst: Aprobación de nueva indicación para Keytruda
+  impact: Incremento de ingresos y margen.
+- catalyst: Lanzamiento de vacunas veterinarias ampliadas
+  impact: Diversificación de ingresos.
+- catalyst: Reducción de deuda neta mediante generación de efectivo
+  impact: Mejora de ratios de solvencia.
 dominio_esg_supply_chain: {}
 dominio_financial_health: {}
 dominio_growth: {}
 dominio_management: {}
 dominio_riesgos:
-- descripcion: Cobertura de intereses insuficiente (ratio 0)
-  severidad: Alta
-- descripcion: Posible dilución de acciones sin datos históricos
-  severidad: Media
+- impact: Mayor vulnerabilidad a aumentos de costos de deuda.
+  risk: Cobertura de intereses muy baja (0x) por debajo del umbral de 2.0x
+- impact: Imposibilidad de evaluar potencial de emisión de acciones.
+  risk: Datos de dilución accionaria no disponibles
+- impact: Resultados adversos podrían afectar ingresos y flujo de caja.
+  risk: Dependencia de resultados de Keytruda
 error_mercado:
-  catalizador_cambio: Aprobación de nuevas indicaciones para Keytruda y expansión
-    de la cartera de vacunas veterinarias.
-  conclusion_error_valoracion: Existe una posible subvaloración moderada, reflejada
-    en la brecha entre el precio actual y el objetivo bajo del consenso.
+  catalizador_cambio: Resultados positivos de fase 3 para Keytruda en una nueva indicación.
+  conclusion_error_valoracion: Existe un sesgo alcista potencial en la valoración
+    del mercado.
   consenso_actual:
-    currency: USD
-    high: 186.0
-    low: 105.0
-    mean: 161.53
-  hipotesis_contraria: El precio actual (149.52 USD) subestima el potencial de crecimiento
-    de los productos clave y la capacidad de generación de efectivo.
-  razonamiento: El consenso bajo sugiere riesgos percibidos que no están plenamente
-    reflejados en los fundamentos actuales.
-generated_at: '2026-11-22T09:03:36.272914-03:00'
+    high: 186
+    low: 105
+    mean: 161.56
+  hipotesis_contraria: El precio actual (141.65) está por debajo del promedio de consenso,
+    lo que sugiere una posible subvaloración.
+  razonamiento: El precio cotiza bajo el promedio de los analistas, indicando margen
+    de mejora si se cumplen expectativas.
+generated_at: '2026-12-02T11:15:07.077923-03:00'
 integridad_tesis: {}
 opinion_valoracion: ''
 opp_id: OPP-MB-MRK
@@ -94,11 +91,11 @@ prompt_inputs:
   insider_ownership: 0
   name: Merck & Co., Inc.
   operating_margin: 35.16
-  pe_ratio: 135.24
+  pe_ratio: 142.7
   products: ''
   revenue: 67379999999.99999
   revenue_growth: 4.89
-  roic: 13.69
+  roic: 14.83
   sector: Healthcare
   ticker: MRK
 ratios_investigados:
@@ -107,21 +104,24 @@ ratios_investigados:
   metric: revenue_cagr_3y_pct
   period_end: '2026-09-30'
   sources:
-  - name: stockanalysis
+  - as_of_date: '2026-12-02'
+    name: stockanalysis
     url: https://stockanalysis.com/stocks/MRK/statistics/
-  - name: stockanalysis
+  - as_of_date: '2026-12-02'
+    name: stockanalysis
     url: https://stockanalysis.com/stocks/mrk/financials/
   status: unavailable
   unit: percent
   value: null
 - formula: null
   inputs:
-    fcf_growth_TTM: 13.0
-  limitations: Único dato disponible; no hay desglose anual.
+    fcf_growth: fcf_growth_history_TTM
+  limitations: null
   metric: fcf_growth_pct
   period_end: '2026-09-30'
   sources:
-  - name: stockanalysis
+  - as_of_date: '2026-12-02'
+    name: stockanalysis
     url: https://stockanalysis.com/stocks/mrk/financials/
   status: reported
   unit: percent
@@ -131,9 +131,11 @@ ratios_investigados:
   metric: fcf_conversion_pct
   period_end: '2026-09-30'
   sources:
-  - name: stockanalysis
-    url: https://stockanalysis.com/stocks/MRK/statistics/
-  - name: stockanalysis
+  - as_of_date: '2026-12-02'
+    name: stockanalysis
+    url: https://stockanalysis.com/stocks/mrk/financials/
+  - as_of_date: '2026-12-02'
+    name: stockanalysis
     url: https://stockanalysis.com/stocks/mrk/financials/
   status: unavailable
   unit: percent
@@ -143,16 +145,18 @@ ratios_investigados:
   metric: net_debt_ebitda
   period_end: '2026-09-30'
   sources:
-  - name: stockanalysis
+  - as_of_date: '2026-12-02'
+    name: stockanalysis
     url: https://stockanalysis.com/stocks/mrk/financials/
-  - name: stockanalysis
+  - as_of_date: '2026-12-02'
+    name: stockanalysis
     url: https://stockanalysis.com/stocks/MRK/statistics/
   status: unavailable
   unit: x
   value: null
-- formula: (Diluted_Shares_t / Diluted_Shares_t-1) - 1
+- formula: (diluted_shares_t / diluted_shares_t-1) - 1
   inputs: {}
-  limitations: No se dispone de historial de acciones diluidas ni de acciones en circulación.
+  limitations: Faltan datos históricos de acciones diluidas.
   metric: dilution_yoy_pct
   period_end: null
   sources: []
@@ -190,7 +194,7 @@ ratios_investigados:
   unit: percent
   value: null
 research_input_snapshot:
-  analysis_as_of_date: '2026-11-22'
+  analysis_as_of_date: '2026-12-02'
   business_model: Merck & Co., Inc. operates as a healthcare company worldwide. It
     offers human health pharmaceutical for various areas under the Keytruda, Keytruda
     Qlex, Welireg, Gardasil, ProQuad, M-M-R II, Varivax, Vaxneuvance, Capvaxive, RotaTeq,
@@ -217,199 +221,377 @@ research_input_snapshot:
     in Rahway, New Jersey.
   capital_allocation: N/A
   ceo_tenure: 0
-  current_price: 149.52000427246094
-  current_price_as_of_date: '2026-10-30'
+  current_price: 141.64999389648438
+  current_price_as_of_date: '2026-12-01'
   current_price_source: yfinance
   debt_maturity_profile: N/A
   debt_to_equity: 0.012
   excess_return_roic_wacc: null
-  existing_wiki: "## 1. Visión General de la Compañía\n\nMerck & Co., Inc. (MRK) es\
-    \ una compañía farmacéutica y de salud animal que investiga, desarrolla, fabrica\
-    \ y comercializa medicamentos, vacunas y soluciones veterinarias a escala mundial.\
-    \ Opera en una industria regulada, intensiva en investigación y desarrollo, donde\
-    \ los resultados dependen de la innovación clínica, la aprobación regulatoria,\
-    \ la protección de propiedad intelectual y la capacidad de comercializar productos\
-    \ a gran escala.\n\nSu cadena de valor abarca investigación propia y colaborativa,\
-    \ ensayos clínicos, desarrollo regulatorio, fabricación y comercialización. Atiende\
-    \ a pacientes y profesionales sanitarios, además de hospitales, clínicas, farmacias,\
-    \ distribuidores y sistemas de salud. La división de salud animal ofrece cierta\
-    \ diversificación frente al negocio farmacéutico humano.\n\nEntre los productos\
-    \ mencionados en la información disponible figuran Keytruda, Gardasil, Winrevair,\
-    \ Januvia y Janumet, así como vacunas, productos veterinarios y soluciones de\
-    \ inteligencia ganadera. No se dispone aquí de un desglose verificable de ingresos\
-    \ por producto, geografía o segmento.\n\n**Lectura de la evidencia:** el paquete\
-    \ describe el negocio y algunos indicadores, pero no aporta datos primarios ni\
-    \ documentación corporativa que permita verificar de forma independiente sus afirmaciones\
-    \ sobre cartera, posición competitiva o resultados.\n\n## 2. Modelo de Negocio\
-    \ y Posición Competitiva\n\n### Drivers de ingresos\n\n- Venta de medicamentos\
-    \ y vacunas en distintas áreas terapéuticas.\n- Desarrollo y comercialización\
-    \ de nuevos productos y candidatos.\n- Negocio de salud animal, que incluye productos\
-    \ para animales de compañía y soluciones ganaderas.\n- Colaboraciones de investigación\
-    \ y desarrollo.\n\nStockAnalysis reporta ingresos de **59.283 en FY 2022** y **65.011\
-    \ en FY 2025**. El paquete no especifica en esta comparación la unidad ni moneda,\
-    \ ni separa crecimiento orgánico de adquisiciones, divisas u otros factores. Tampoco\
-    \ atribuye el crecimiento a productos o segmentos específicos.  \nFuente: [StockAnalysis,\
-    \ financials](https://stockanalysis.com/stocks/mrk/financials/).\n\n### Moat y\
-    \ competencia\n\nEl análisis AOIF describe ventajas potenciales basadas en propiedad\
-    \ intelectual, escala global, capacidades de I+D, experiencia regulatoria, reputación\
-    \ y relaciones con sistemas sanitarios. También caracteriza la posición competitiva\
-    \ como líder y el moat como amplio. Estas valoraciones son **inferencias del análisis**,\
-    \ no hechos verificados por la evidencia entregada: no se incluyen métricas de\
-    \ cuota de mercado, duración de patentes, retornos incrementales de I+D ni comparaciones\
-    \ frente a competidores.\n\nLa industria combina largos ciclos de desarrollo,\
-    \ regulación estricta y competencia intensa por innovación y acceso al mercado.\
-    \ Por ello, la ventaja competitiva de un producto puede ser sensible a resultados\
-    \ clínicos, aprobaciones, competencia y vencimientos de exclusividad. Entre las\
-    \ compañías relacionadas del sector se encuentran [[ABBV]], [[AMGN]], [[AZN]],\
-    \ [[BMY]], [[GILD]], [[GSK]], [[JNJ]], [[LLY]], [[NVS]] y [[VRTX]].\n\n## 3. Perfil\
-    \ Financiero\n\n| Métrica | Valor reportado | Período / referencia | Fuente y\
-    \ limitaciones |\n|---|---:|---|---|\n| Ingresos | 59.283 | FY 2022 | [StockAnalysis](https://stockanalysis.com/stocks/mrk/financials/);\
-    \ unidad no especificada en el paquete |\n| Ingresos | 65.011 | FY 2025 | [StockAnalysis](https://stockanalysis.com/stocks/mrk/financials/);\
-    \ unidad no especificada en el paquete |\n| Margen bruto | 75,2% | TTM terminado\
-    \ el 2026-09-30 | [StockAnalysis, statistics](https://stockanalysis.com/stocks/MRK/statistics/)\
-    \ |\n| Flujo de caja libre (FCF) | 14.746 | TTM terminado el 2026-09-30 | Dato\
-    \ reportado en DDD; unidad y desglose no indicados |\n| Ingreso neto | 2.453 |\
-    \ TTM terminado el 2026-09-30 | Dato reportado en DDD; requiere reconciliación\
-    \ |\n| Ingreso neto | 18.254 | FY 2025 | Dato reportado en DDD; comparabilidad\
-    \ con el TTM no establecida |\n| Deuda total | 53.903 | 2026-09-30 | Dato reportado\
-    \ en DDD; unidad del proveedor no especificada |\n| Current ratio | 1,35x | TTM\
-    \ terminado el 2026-09-30 | [StockAnalysis, statistics](https://stockanalysis.com/stocks/MRK/statistics/);\
-    \ por encima del umbral de alerta configurado de 0,5x |\n| Crecimiento de ingresos\
-    \ | 4,89% | Período y metodología no especificados | AOIF; no comparable con la\
-    \ serie FY 2022–FY 2025 sin aclaraciones |\n| Margen operativo | 35,16% | Período\
-    \ y metodología no especificados | AOIF |\n| ROIC | 13,69% | Período y metodología\
-    \ no especificados | AOIF |\n| Cobertura de intereses | No validable | Dato reportado\
-    \ como 0 | DDD indica que el dato no permite validar cobertura EBIT/intereses\
-    \ |\n| Revenue CAGR a 3 años | No disponible | Período terminado el 2025-12-31\
-    \ | Cálculo descartado por falta de referencias explícitas a los inputs |\n| Crecimiento\
-    \ del FCF | No disponible | Período terminado el 2025-12-31 | Cálculo descartado\
-    \ por falta de referencias explícitas a los inputs |\n| Dilución interanual |\
-    \ No disponible | — | Falta un dato comparable de acciones diluidas o en circulación\
-    \ |\n\nEl aumento de ingresos entre FY 2022 y FY 2025 y el FCF positivo reportado\
-    \ son compatibles con capacidad de autofinanciación, pero no demuestran la sostenibilidad\
-    \ del crecimiento ni retornos incrementales atractivos. La diferencia entre el\
-    \ ingreso neto TTM y el de FY 2025 requiere reconciliar períodos, partidas y metodología\
-    \ antes de proyectar resultados.\n\n## 4. Management y Gobierno Corporativo\n\n\
-    AOIF califica la calidad del liderazgo como buena, la asignación de capital como\
-    \ neutral y el alineamiento de insiders como moderado. Su análisis señala que\
-    \ la asignación de capital combina I+D, colaboraciones y adquisiciones, pero no\
-    \ aporta datos concretos para evaluar la rentabilidad de esas decisiones.\n\n\
-    No se proporcionan nombres de ejecutivos, remuneración, tenencia accionaria de\
-    \ insiders, composición o independencia del consejo, comités, historial de gobierno\
-    \ corporativo ni votaciones de accionistas. Por tanto, las calificaciones de AOIF\
-    \ deben tratarse como evaluaciones cualitativas no verificadas, no como conclusiones\
-    \ sobre el gobierno corporativo.\n\n## 5. Tesis de Inversión\n\n### Caso alcista\
-    \ — condicionado\n\n- **Escala y cartera diversificada:** el negocio abarca medicamentos,\
-    \ vacunas y salud animal. La división veterinaria podría diversificar las fuentes\
-    \ de ingresos, aunque no se aportan cifras de contribución por segmento.\n- **Crecimiento\
-    \ histórico reportado:** StockAnalysis registra ingresos de 59.283 en FY 2022\
-    \ y 65.011 en FY 2025. Sin un desglose, no puede determinarse cuánto corresponde\
-    \ a crecimiento orgánico ni qué productos lo impulsaron.\n- **Generación de caja:**\
-    \ se reporta FCF positivo de 14.746 para el TTM terminado el 2026-09-30. La cifra\
-    \ respalda la posibilidad de generación de caja, pero no se acompaña de flujo\
-    \ operativo, capex, conciliación contable ni atribución por negocio.\n- **Capacidades\
-    \ de I+D y regulación:** AOIF identifica propiedad intelectual, escala, experiencia\
-    \ regulatoria y relaciones con sistemas sanitarios como posibles ventajas. Esta\
-    \ tesis requiere validar productividad de I+D, hitos clínicos y retornos por producto.\n\
-    - **Potencial de renovación de cartera:** el desarrollo y la comercialización\
-    \ de nuevos productos podrían compensar la presión de exclusividad sobre productos\
-    \ establecidos. El material disponible no identifica fechas verificables, hitos\
-    \ ni magnitud esperada de esa sustitución.\n\n**Conclusión provisional:** la información\
-    \ disponible permite formular una hipótesis de empresa farmacéutica de escala\
-    \ con crecimiento reportado y FCF positivo, pero no valida una tesis de crecimiento\
-    \ multibagger ni establece la sostenibilidad de los retornos.\n\n## 6. Riesgos\
-    \ y Contra-Tesis\n\n- **Pérdida de exclusividad de Keytruda:** AOIF la identifica\
-    \ como un riesgo de impacto alto y probabilidad alta. La evidencia entregada no\
-    \ incluye una fecha de vencimiento, jurisdicciones afectadas ni una estimación\
-    \ de exposición de ingresos.\n- **Riesgo de reemplazo de ingresos:** nuevos productos\
-    \ podrían no compensar oportunamente la erosión de productos maduros o expuestos\
-    \ a competencia.\n- **Riesgo clínico y regulatorio:** resultados adversos o retrasos\
-    \ en ensayos y aprobaciones pueden afectar el valor comercial de los candidatos.\
-    \ AOIF lo clasifica como de impacto alto y probabilidad media.\n- **Variabilidad\
-    \ del beneficio:** el ingreso neto TTM reportado de 2.453 contrasta con 18.254\
-    \ en FY 2025. Sin reconciliación de períodos y partidas, no se puede determinar\
-    \ si refleja elementos extraordinarios, cambios operativos u otra diferencia de\
-    \ medición.\n- **Deuda y costo financiero:** se reporta deuda total de 53.903;\
-    \ la cobertura de intereses aparece como 0 y no permite evaluar adecuadamente\
-    \ la capacidad de servicio de deuda.\n- **Concentración y composición de ingresos:**\
-    \ falta información por producto, geografía y negocio para evaluar exposición\
-    \ a productos individuales o la diversificación efectiva.\n- **Valoración no validada:**\
-    \ una cotización y un consenso de analistas no demuestran por sí solos infravaloración;\
-    \ faltan estimaciones de negocio y un método de valoración con supuestos verificables.\n\
-    \n### Falsadores de la tesis\n\n- Ingresos futuros estancados o decrecientes en\
-    \ períodos comparables, sin evidencia de sustitución por nuevos productos.\n-\
-    \ FCF persistentemente menor, o desacoplado de un beneficio neto débil sin una\
-    \ reconciliación clara de partidas y períodos.\n- Incapacidad de demostrar que\
-    \ los productos en desarrollo o lanzamientos comerciales pueden compensar la pérdida\
-    \ de exclusividad de productos relevantes.\n\n## 7. Catalizadores y Timeline\n\
-    \n| Catalizador | Fecha esperada | Impacto potencial | Estado de la evidencia\
-    \ |\n|---|---|---|---|\n| Crecimiento de ingresos reportado entre FY 2022 y FY\
-    \ 2025 | Histórico; FY 2025 | Potencialmente positivo si se confirma su sostenibilidad\
-    \ y origen orgánico | Sin desglose de motores; [StockAnalysis](https://stockanalysis.com/stocks/mrk/financials/)\
-    \ |\n| FCF positivo reportado | TTM terminado el 2026-09-30 | Potencialmente positivo\
-    \ para autofinanciación y flexibilidad financiera | Sin conciliación ni desglose;\
-    \ fecha reportada en DDD |\n| Resultados, aprobaciones y adopción comercial de\
-    \ nuevos productos y candidatos | No especificada | Potencialmente positivo si\
-    \ contribuyen a reemplazar ingresos y sostener el crecimiento | AOIF los identifica\
-    \ como puntos de monitoreo; no se incluyen hitos fechados |\n| Pérdida de exclusividad\
-    \ de Keytruda y preparación de alternativas | Fecha no proporcionada | Potencialmente\
-    \ negativo si la erosión precede al reemplazo de ingresos | Riesgo señalado por\
-    \ AOIF; calendario y exposición no verificados |\n\nDDD indica que no hay catalizadores\
-    \ corporativos fechados y verificables en la evidencia entregada. No debe interpretarse\
-    \ el consenso de analistas como un catalizador corporativo.\n\n## 8. Marco de\
-    \ Valoración\n\nNo es posible establecer un valor intrínseco fiable con la información\
-    \ disponible. AOIF reproduce un **EV/EBITDA de 12,68**, un **PER de 135,24** y\
-    \ una **rentabilidad FCF de 0**; el material no especifica cotización de referencia,\
-    \ período, metodología ni inputs, y advierte que el PER podría reflejar una base\
-    \ de beneficios atípica o una metodología distinta. Estos múltiplos no deben considerarse\
-    \ verificados ni suficientes para concluir que la acción está barata o cara.\n\
-    \nDDD registra una cotización de **USD 149,52 al 2026-10-30** y un consenso medio\
-    \ de objetivos de **USD 161,53 observado el 2026-11-21**, con Yahoo Finance como\
-    \ fuente para esos datos en el paquete. La diferencia entre ambos valores no demuestra\
-    \ un error de valoración ni una oportunidad de inversión. El momentum de 12 meses\
-    \ reportado de **73,9009%** tampoco permite inferir valor intrínseco.\n\nPara\
-    \ una valoración posterior convendría:\n\n1. Estimar ingresos, márgenes y FCF\
-    \ por producto y segmento, distinguiendo crecimiento orgánico de otros efectos.\n\
-    2. Modelar por separado la erosión asociada a vencimientos de exclusividad y la\
-    \ contribución de productos nuevos.\n3. Reconciliar el beneficio neto TTM con\
-    \ FY 2025 y verificar el flujo de caja operativo, capex y conversión a FCF.\n\
-    4. Contrastar un DCF por escenarios con múltiplos comparables, ajustando por deuda,\
-    \ concentración de productos y riesgo de desarrollo.\n5. Presentar sensibilidad\
-    \ a crecimiento, márgenes, tasa de descuento, duración de exclusividad y éxito\
-    \ comercial de nuevos productos.\n\nNo hay base suficiente para cuantificar un\
-    \ margen de seguridad; AOIF califica el margen de seguridad como insuficiente.\n\
-    \n## 9. Preguntas Abiertas y Agenda de Investigación\n\n- ¿Qué parte de los ingresos\
-    \ y del FCF corresponde a cada producto, geografía y negocio?\n- ¿Qué factores\
-    \ explican el aumento de ingresos entre FY 2022 y FY 2025, y cuánto fue crecimiento\
-    \ orgánico?\n- ¿Cómo se reconcilian el ingreso neto TTM de 2.453 y el ingreso\
-    \ neto FY 2025 de 18.254? ¿Qué períodos, partidas extraordinarias o diferencias\
-    \ metodológicas intervienen?\n- ¿Cuál es la composición de la deuda, su calendario\
-    \ de vencimientos y el gasto por intereses? ¿Cuál es la cobertura calculada a\
-    \ partir de EBIT e intereses verificables?\n- ¿Cuáles son las fechas de vencimiento\
-    \ de exclusividad relevantes, particularmente para Keytruda, por jurisdicción\
-    \ y tipo de protección?\n- ¿Qué candidatos, ensayos, aprobaciones e hitos comerciales\
-    \ podrían compensar la erosión de productos maduros, y en qué fechas se esperan?\n\
-    - ¿Qué evidencia cuantitativa respalda la productividad de I+D, el moat y las\
-    \ afirmaciones de liderazgo competitivo?\n- ¿Cuáles son la contribución, los márgenes\
-    \ y las necesidades de inversión de salud animal frente al negocio farmacéutico\
-    \ humano?\n- ¿Qué períodos y metodologías sustentan las cifras AOIF de crecimiento\
-    \ de ingresos, margen operativo, ROIC y múltiplos de valoración?\n- ¿Cómo se calculan\
-    \ el FCF, la rentabilidad FCF, el PER y el EV/EBITDA reportados?\n- ¿Qué datos\
-    \ verificables existen sobre remuneración ejecutiva, propiedad de insiders, composición\
-    \ del consejo y asignación histórica de capital?\n\n**Estado de investigación:**\
-    \ inconcluso. La clasificación DDD es “Investigación requerida”; AOIF deja la\
-    \ recomendación pendiente de decisión.\n\n---\n\n## Related Companies\n\n- **Same\
-    \ Sector**: [[ABBV|AbbVie Inc.]], [[ABT|Abbott Laboratories]], [[AMGN|Amgen Inc.]],\
-    \ [[AZN|AstraZeneca PLC]], [[BIIB|Biogen Inc.]], [[BMY|Bristol-Myers Squibb Company]],\
-    \ [[CAH|Cardinal Health, Inc.]], [[CVS|CVS Health Corporation]], [[DHR|Danaher\
-    \ Corporation]], [[GILD|Gilead Sciences, Inc.]], [[GSK|GSK plc]], [[JNJ|Johnson\
-    \ & Johnson]], [[LLY|Eli Lilly and Company]], [[MDT|Medtronic plc]], [[NVS|Novartis\
-    \ AG]], [[TMO|Thermo Fisher Scientific Inc.]], [[UNH|UnitedHealth Group Incorporated]],\
-    \ [[VRTX|Vertex Pharmaceuticals Incorporated]]\n- **Same Industry**: [[ABBV|AbbVie\
-    \ Inc.]], [[AMGN|Amgen Inc.]], [[AZN|AstraZeneca PLC]], [[BIIB|Biogen Inc.]],\
-    \ [[BMY|Bristol-Myers Squibb Company]], [[GILD|Gilead Sciences, Inc.]], [[GSK|GSK\
-    \ plc]], [[JNJ|Johnson & Johnson]], [[LLY|Eli Lilly and Company]], [[NVS|Novartis\
-    \ AG]]"
+  existing_wiki: '## 1. Visión General de la Compañía
+
+
+    Merck & Co., Inc. ([[MRK]]) es una compañía farmacéutica y de salud animal que
+    descubre, desarrolla, fabrica y comercializa medicamentos, vacunas y otras soluciones
+    de salud. Su cadena de valor abarca investigación propia y en colaboración, desarrollo
+    preclínico y clínico, autorizaciones regulatorias, fabricación y comercialización.
+    La información disponible describe capacidades globales de investigación y fabricación,
+    pero no ofrece un desglose geográfico de ingresos o activos. [AOIF, análisis del
+    negocio y de la posición competitiva]
+
+
+    Entre los productos y áreas mencionados en la investigación figuran:
+
+
+    - **Oncología e inmunología:** Keytruda, Keytruda Qlex, Welireg y productos ADC
+    en colaboración.
+
+    - **Vacunas humanas:** Gardasil, ProQuad, M-M-R II, Varivax, Vaxneuvance, Capvaxive,
+    RotaTeq y Pneumovax 23.
+
+    - **Salud animal:** el análisis describe una cartera complementaria, pero no identifica
+    productos concretos.
+
+
+    Sus clientes y canales incluyen pacientes y profesionales sanitarios —a través
+    de hospitales, clínicas, farmacias y sistemas de salud—, así como gobiernos y
+    organismos de salud pública vinculados a programas de vacunación. [AOIF, análisis
+    del negocio]
+
+
+    MRK opera en un sector intensivo en investigación, capital y regulación. Entre
+    las compañías relacionadas del sector figuran [[ABBV]], [[AMGN]], [[AZN]], [[BMY]],
+    [[GILD]], [[GSK]], [[JNJ]], [[LLY]], [[NVS]] y [[PFE]].
+
+
+    ## 2. Modelo de Negocio y Posición Competitiva
+
+
+    **Drivers de ingresos identificados:** medicamentos de oncología e inmunología,
+    vacunas humanas y productos de salud animal. La investigación destaca la posible
+    expansión de indicaciones de Keytruda y el crecimiento de la línea de vacunas
+    veterinarias como catalizadores, pero no proporciona un desglose de ventas por
+    producto o segmento. [DDD, catalizadores; AOIF, productos y modelo de negocio]
+
+
+    **Ventajas competitivas descritas:** marcas y patentes, evidencia clínica, escala
+    de I+D y fabricación, relaciones con sistemas sanitarios y una cartera diversificada
+    de medicamentos y vacunas. AOIF califica la amplitud del moat como «amplia» y
+    la posición competitiva como «líder». Estas evaluaciones son conclusiones del
+    análisis suministrado; no se aportan comparaciones cuantitativas frente a competidores.
+    [AOIF, análisis competitivo]
+
+
+    La industria depende de la innovación, los resultados clínicos, las autorizaciones
+    regulatorias y el acceso y reembolso. MRK compite con grandes farmacéuticas y
+    empresas de biotecnología, entre ellas [[ABBV]], [[AMGN]], [[AZN]], [[BMY]], [[GILD]],
+    [[GSK]], [[JNJ]], [[LLY]], [[NVS]] y [[PFE]]. La pérdida de exclusividad y la
+    entrada de genéricos o biosimilares pueden erosionar los ingresos y márgenes de
+    productos relevantes. [AOIF, dinámica de industria y riesgos]
+
+
+    ## 3. Perfil Financiero
+
+
+    Las cifras siguientes reproducen los datos de investigación recibidos. No todas
+    cuentan con fecha, metodología o series históricas suficientes para interpretarse
+    como tendencias verificadas.
+
+
+    | Métrica | Dato suministrado | Contexto y limitaciones |
+
+    |---|---:|---|
+
+    | Margen bruto | 75,2% | Dato citado en DDD; no se especifican fecha ni metodología.
+    |
+
+    | Crecimiento de ingresos | 4,89% | Métrica de AOIF; no se especifican periodo
+    ni metodología. |
+
+    | CAGR de ingresos a 3 años | 3,9% | Justificación de oportunidad en DDD; el cálculo
+    investigado figura como **no disponible** por falta de referencias explícitas
+    a sus inputs. No debe tratarse como una serie verificada. |
+
+    | Margen operativo | 35,16% | AOIF; no se especifican fecha ni metodología. |
+
+    | ROIC | 13,69% | AOIF; no se especifican fecha ni metodología. |
+
+    | Crecimiento de FCF TTM | 13% | Dato reportado en DDD para el periodo terminado
+    el 30-09-2026; se indica que es el único dato disponible y que no hay desglose
+    anual. |
+
+    | FCF y conversión de beneficios a FCF | No cuantificados de forma suficiente
+    | DDD describe FCF positivo; AOIF señala que no hay una serie ni una conversión
+    cuantificada. |
+
+    | Deuda y cobertura de intereses | Cobertura reportada: 0 | DDD marca cobertura
+    inferior al umbral de 2,0 como riesgo alto. La métrica requiere validación; no
+    se proporcionan deuda, gasto por intereses ni cálculo subyacente. |
+
+    | Dilución de acciones | No disponible | No puede evaluarse la variación interanual
+    de acciones. |
+
+    | PER | 135,24 | Dato de AOIF sin fecha ni metodología especificadas. |
+
+    | EV/EBITDA | 12,68 | Dato de AOIF sin fecha ni metodología especificadas. |
+
+    | FCF yield | 0 | Dato de AOIF; el propio análisis indica que debe verificarse
+    antes de interpretarlo. |
+
+
+    Fuentes financieras citadas en DDD: [Stock Analysis — estadísticas de MRK](https://stockanalysis.com/stocks/MRK/statistics/)
+    y [Stock Analysis — estados financieros de MRK](https://stockanalysis.com/stocks/mrk/financials/).
+    DDD marca el CAGR de ingresos a tres años como no disponible, aunque esas páginas
+    aparecen como referencias consultadas. La fecha 30-09-2026 corresponde al periodo
+    indicado para las métricas investigadas; el análisis de escenarios está fechado
+    el 22-11-2026. [DDD; AOIF]
+
+
+    **Lectura financiera:** AOIF caracteriza la tendencia como estable y destaca retornos
+    y márgenes sólidos, pero advierte que faltan series comparables, desglose por
+    segmento y datos suficientes sobre conversión de FCF, deuda y acciones. Por ello,
+    la calidad y la tendencia financieras deben considerarse provisionales hasta verificar
+    definiciones y periodos. [AOIF, análisis financiero]
+
+
+    ## 4. Management y Gobierno Corporativo
+
+
+    AOIF califica la calidad del management como buena, la asignación de capital como
+    neutral y el alineamiento de insiders como moderado. Como indicios favorables
+    menciona la escala operativa, la cartera de productos y las colaboraciones estratégicas.
+    También señala que la información disponible no permite evaluar los resultados
+    históricos de ejecución con detalle. [AOIF, evaluación del management]
+
+
+    No se aportan nombres de directivos o consejeros, composición del consejo, estructura
+    de incentivos, porcentajes de participación de insiders ni historial de compras
+    o ventas de acciones. Por tanto, no es posible realizar una evaluación independiente
+    del liderazgo, la supervisión del consejo o la alineación económica con accionistas.
+
+
+    ## 5. Tesis de Inversión
+
+
+    **Caso alcista planteado por la investigación:**
+
+
+    - La cartera de oncología, vacunas y salud animal, junto con capacidades de I+D
+    y fabricación, ofrece varias fuentes potenciales de ingresos. [AOIF, análisis
+    del negocio y competitivo]
+
+    - Los márgenes suministrados son elevados: DDD cita un margen bruto de 75,2% y
+    AOIF un margen operativo de 35,16%. La falta de fechas y metodologías comparables
+    limita la precisión de esa lectura. [DDD; AOIF]
+
+    - DDD informa un crecimiento de FCF TTM de 13%, aunque solo dispone de un dato
+    y no presenta desglose anual. El FCF positivo también se menciona en la clasificación
+    de oportunidad. [DDD]
+
+    - La aprobación de nuevas indicaciones de Keytruda podría ampliar su oportunidad
+    comercial; la investigación la identifica como catalizador, no como resultado
+    ya confirmado. [DDD]
+
+    - El escenario base de DDD supone un crecimiento de ingresos cercano al 3,9% y
+    crecimiento de FCF de 13%, con un precio objetivo de 161,53 USD a 12 meses desde
+    el 22-11-2026. Son supuestos de escenario, no una previsión verificada. [DDD,
+    análisis de escenarios]
+
+
+    DDD asigna una puntuación general de 78 y clasifica la oportunidad como *Growth*.
+    La tesis depende de que los productos clave mantengan su desempeño, que las nuevas
+    indicaciones obtengan aprobación y que la generación de efectivo sea sostenible.
+    La advertencia de cobertura de intereses y las limitaciones de los datos financieros
+    impiden tratar la tesis alcista como concluyente.
+
+
+    ## 6. Riesgos y Contra-Tesis
+
+
+    **Riesgos identificados:**
+
+
+    1. **Pérdida de exclusividad y biosimilares:** la competencia de genéricos o biosimilares
+    en mercados clave puede presionar ingresos y márgenes. AOIF califica como alto
+    el impacto y alta la probabilidad de este riesgo. [AOIF, riesgos]
+
+    2. **Riesgo clínico y regulatorio:** resultados desfavorables, retrasos de desarrollo
+    o falta de aprobación de candidatos o nuevas indicaciones pueden reducir el potencial
+    de crecimiento. [AOIF, riesgos]
+
+    3. **Cobertura de intereses:** DDD reporta un valor de 0 frente a un umbral de
+    2,0 y lo marca como riesgo alto. El cálculo y sus inputs no están disponibles
+    en el material, por lo que debe verificarse antes de inferir incapacidad de pago.
+    [DDD, flags de riesgo]
+
+    4. **Dilución:** no hay datos para medir la variación de acciones; el riesgo está
+    señalado, pero no cuantificado. [DDD, flags de riesgo]
+
+    5. **Calidad de datos financieros:** la discrepancia entre el crecimiento de ingresos
+    de 4,89% en AOIF y el 3,9% citado en DDD, junto con la falta de periodo para varias
+    métricas, limita la confianza en comparaciones y tendencias. [AOIF; DDD]
+
+
+    **Contra-tesis:** la valoración podría no ser atractiva si los riesgos regulatorios
+    o la competencia de biosimilares deterioran las ventas y los márgenes, o si la
+    generación de FCF no respalda las obligaciones financieras. El FCF yield de 0
+    y la cobertura de intereses reportada como 0 requieren reconciliación; no es posible
+    extraer conclusiones definitivas de ambos valores con la información disponible.
+    [AOIF; DDD]
+
+
+    **Triggers de falsación de la tesis favorable:** fallos regulatorios en nuevas
+    indicaciones de Keytruda, entrada de biosimilares en mercados clave, deterioro
+    significativo del margen bruto o incremento de deuda sin generación de efectivo.
+    [DDD, falsadores y escenarios]
+
+
+    ## 7. Catalizadores y Timeline
+
+
+    No se proporcionan fechas esperadas para eventos individuales. El horizonte explícito
+    de los escenarios de DDD va del **22-11-2026 al 22-11-2027**; los catalizadores
+    siguientes deben entenderse como eventos a vigilar, no como anuncios confirmados
+    con fecha.
+
+
+    | Evento | Fecha esperada disponible | Impacto potencial descrito |
+
+    |---|---|---|
+
+    | Aprobación de nuevas indicaciones de Keytruda | No especificada; horizonte de
+    escenarios hasta el 22-11-2027 | Posible ampliación de la cartera comercial y
+    apoyo al crecimiento. Un rechazo o retraso sería un riesgo para la tesis. |
+
+    | Avances y comercialización de productos de la cartera propia y colaborativa
+    | No especificada | Podrían contribuir al crecimiento; no se identifican candidatos,
+    hitos ni fechas concretas en los datos suministrados. |
+
+    | Crecimiento de la línea de vacunas veterinarias | No especificada | Catalizador
+    señalado por DDD; no se aportan cifras, productos ni calendario. |
+
+    | Evolución de ingresos, márgenes, productos principales y exposición a expiraciones
+    de patentes | Seguimiento periódico; calendario no especificado | Permite evaluar
+    la resiliencia del crecimiento y la presión competitiva. |
+
+    | Cambios en deuda y generación de efectivo | Seguimiento periódico; calendario
+    no especificado | Relevante para validar la alerta de cobertura de intereses y
+    la sostenibilidad financiera. |
+
+
+    Fuente: DDD, catalizadores y escenarios con fecha de análisis 22-11-2026; AOIF,
+    puntos de monitoreo.
+
+
+    ## 8. Marco de Valoración
+
+
+    La información disponible no permite estimar con rigor un valor intrínseco: faltan
+    una serie verificable de FCF, supuestos de descuento, datos de deuda y acciones,
+    y una fecha y metodología claras para varias métricas. AOIF declara expresamente
+    que el valor intrínseco no es determinable con los datos suministrados. [AOIF,
+    análisis de valoración]
+
+
+    Como referencia de escenarios —no como valoración independiente— DDD proporciona
+    los siguientes objetivos en USD para el horizonte que termina el 22-11-2027:
+
+
+    | Escenario | Objetivo | Supuestos o racional |
+
+    |---|---:|---|
+
+    | Bajista | 105,00 | CAGR de ingresos inferior a 0% y crecimiento de FCF negativo;
+    retrasos regulatorios y presión de biosimilares. |
+
+    | Base | 161,53 | CAGR de ingresos cercano a 3,9% y crecimiento de FCF de 13%;
+    crecimiento estable de ingresos y margen. |
+
+
+    DDD también cita un consenso de analistas con mínimo de 105,00 USD, media de 161,53
+    USD y máximo de 186,00 USD, y un precio actual de 149,52 USD. La fecha de referencia
+    del precio actual y del consenso no queda especificada de forma independiente,
+    por lo que no deben interpretarse como cotizaciones vigentes fuera del contexto
+    del análisis. [DDD, error de mercado y escenarios]
+
+
+    El escenario bajista y el base no incluyen un escenario alcista con objetivo propio.
+    DDD describe una posible subvaloración moderada frente al precio objetivo bajo
+    del consenso, pero esa conclusión es una hipótesis de valoración, no un hecho
+    confirmado. [DDD]
+
+
+    Para una valoración futura, sería necesario reconstruir FCF normalizado, vencimientos
+    y coste de deuda, número de acciones y supuestos por producto. El análisis de
+    sensibilidad debería probar, como mínimo, cambios en crecimiento, margen, duración
+    de exclusividad y presión de biosimilares; el material actual no proporciona parámetros
+    suficientes para cuantificar esas sensibilidades.
+
+
+    ## 9. Preguntas Abiertas y Agenda de Investigación
+
+
+    1. ¿Cuál es el periodo, la metodología y la fuente subyacente del crecimiento
+    de ingresos de 4,89% de AOIF y del CAGR aproximado de 3,9% citado por DDD? ¿Qué
+    explica la diferencia?
+
+    2. ¿Qué inputs producen la cobertura de intereses de 0 reportada por DDD? ¿Es
+    un valor real, una ausencia de datos o un problema de cálculo?
+
+    3. ¿Cuál es el FCF histórico anual y qué proporción del beneficio se convierte
+    en FCF? ¿Cómo evolucionan inversiones, adquisiciones y otras salidas de efectivo?
+
+    4. ¿Cuáles son la deuda neta, el calendario de vencimientos y el coste de financiación?
+
+    5. ¿Cuál es la evolución del número de acciones y existe dilución relevante? DDD
+    indica que no hay datos disponibles para evaluarla.
+
+    6. ¿Qué parte de los ingresos y beneficios corresponde a cada producto, área terapéutica
+    y geografía? ¿Cuál es la exposición cuantificada a expiraciones de patentes y
+    biosimilares?
+
+    7. ¿Qué indicaciones de Keytruda están en evaluación y cuáles son sus hitos y
+    fechas regulatorias esperadas? La investigación disponible identifica el catalizador,
+    pero no detalla el calendario.
+
+    8. ¿Qué productos y métricas sostienen la expectativa de crecimiento de vacunas
+    veterinarias?
+
+    9. ¿Cuáles son los datos de remuneración, propiedad accionaria de insiders, composición
+    del consejo y desempeño histórico de asignación de capital?
+
+    10. ¿Cuál es la fecha de referencia del precio de 149,52 USD, del consenso de
+    objetivos y de las métricas de valoración citadas por AOIF?
+
+    11. ¿Cómo se calculan el PER de 135,24, el EV/EBITDA de 12,68 y el FCF yield de
+    0? AOIF advierte que este último debe verificarse.
+
+    12. ¿Qué fuentes sustentan los objetivos de los escenarios? En los datos de DDD,
+    los campos de fuentes de los escenarios aparecen vacíos o nulos.
+
+
+    **Estado de decisión:** AOIF deja la recomendación como `PENDIENTE_DECISION_BOARD`.
+    La oportunidad y la tesis requieren validación adicional de las métricas financieras,
+    la cobertura de intereses, la valoración y el calendario de catalizadores.
+
+
+    ---
+
+
+    ## Related Companies
+
+
+    - **Same Sector**: [[ABBV|AbbVie Inc.]], [[ABT|Abbott Laboratories]], [[AMGN|Amgen
+    Inc.]], [[AZN|AstraZeneca PLC]], [[BIIB|Biogen Inc.]], [[BMY|Bristol-Myers Squibb
+    Company]], [[CAH|Cardinal Health, Inc.]], [[CVS|CVS Health Corporation]], [[DHR|Danaher
+    Corporation]], [[GILD|Gilead Sciences, Inc.]], [[GSK|GSK plc]], [[JNJ|Johnson
+    & Johnson]], [[LLY|Eli Lilly and Company]], [[MDT|Medtronic plc]], [[NVS|Novartis
+    AG]], [[PFE|Pfizer Inc.]], [[TMO|Thermo Fisher Scientific Inc.]], [[UNH|UnitedHealth
+    Group Incorporated]], [[VRTX|Vertex Pharmaceuticals Incorporated]]
+
+    - **Same Industry**: [[ABBV|AbbVie Inc.]], [[AMGN|Amgen Inc.]], [[AZN|AstraZeneca
+    PLC]], [[BIIB|Biogen Inc.]], [[BMY|Bristol-Myers Squibb Company]], [[GILD|Gilead
+    Sciences, Inc.]], [[GSK|GSK plc]], [[JNJ|Johnson & Johnson]], [[LLY|Eli Lilly
+    and Company]], [[NVS|Novartis AG]], [[PFE|Pfizer Inc.]]'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": null, "field_sources": {"analyst_consensus":
     ["stockanalysis.com"], "beta_5y": ["stockanalysis.com"], "capex_history": ["stockanalysis.com"],
@@ -444,7 +626,7 @@ research_input_snapshot:
     ["stockanalysis.com"], "shares_outstanding": ["stockanalysis.com"], "short_pct_of_float":
     ["stockanalysis.com"], "short_ratio": ["stockanalysis.com"], "total_debt_history":
     ["stockanalysis.com"], "volume_avg": ["stockanalysis.com"]}, "observations": {},
-    "observed_at": "2026-11-22T12:03:22.501693+00:00", "period_end": "2026-09-30",
+    "observed_at": "2026-12-02T14:14:50.777907+00:00", "period_end": "2026-09-30",
     "sources_used": ["stockanalysis.com"]}'
   geography: ''
   insider_ownership: 0
@@ -464,7 +646,7 @@ research_input_snapshot:
     and health manageme
   revenue: 67379999999.99999
   revenue_growth: 4.89
-  roic: 13.69
+  roic: 14.83
   scenario_financial_evidence:
     source_observations:
       cash_and_investments_history:
@@ -605,124 +787,100 @@ research_input_snapshot:
         unit: null
     validated_metric_observations: {}
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    186.0, "low": 105.0, "mean": 161.53, "median": 161.53, "observed_at": "2026-11-22T09:03:25.902683-03:00",
-    "sources": [{"as_of_date": "2026-11-22", "name": "stockanalysis", "observed_at":
-    "2026-11-22T09:03:25.902683-03:00", "observed_date": "2026-11-22", "target_price":
-    161.53, "url": "https://stockanalysis.com/stocks/mrk/forecast/"}, {"as_of_date":
-    "2026-11-22", "name": "yfinance", "observed_at": "2026-11-22T09:03:25.902683-03:00",
-    "observed_date": "2026-11-22", "target_price": 161.525, "url": "https://finance.yahoo.com/quote/MRK/"}]},
-    "current_quote": {"as_of_date": "2026-10-30", "currency": "USD", "price": 149.52000427246094,
-    "sources": [{"as_of_date": "2026-10-30", "name": "yfinance", "url": "https://finance.yahoo.com/quote/MRK/"}]}}'
+    186.0, "low": 105.0, "mean": 161.56, "median": 161.56, "observed_at": "2026-12-02T11:14:54.039322-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T11:14:54.039322-03:00", "observed_date": "2026-12-02", "target_price":
+    161.56, "url": "https://stockanalysis.com/stocks/mrk/forecast/"}, {"as_of_date":
+    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T11:14:54.039322-03:00",
+    "observed_date": "2026-12-02", "target_price": 161.56346, "url": "https://finance.yahoo.com/quote/MRK/"}]},
+    "current_quote": {"as_of_date": "2026-12-01", "currency": "USD", "price": 141.64999389648438,
+    "sources": [{"as_of_date": "2026-12-01", "name": "yfinance", "url": "https://finance.yahoo.com/quote/MRK/"}]}}'
   sector: Healthcare
   ticker: MRK
 research_trigger:
-  discovery_snapshot_hash: ca873be8065ab3ffd222c6b7fa7c3a3ee7f3980064a6c31d47552ae4c2cbcaa4
+  discovery_snapshot_hash: 0276684271e112da424fed84043a29493b95840f86c426c32b40762ca2bab1ff
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: 293f0f3975dab9f4ccf4e55a9607d3c07855921e565a3afc489b78fb46d0dde0
+    sha256: fe37e9135bcdb77a78313cab76868decfe0e4e829a5ac6ad8160129172fac64d
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   trigger_type: monthly
-  triggered_at: '2026-11-22T09:03:36.272914-03:00'
+  triggered_at: '2026-12-02T11:15:07.077923-03:00'
 resumen_ejecutivo: ''
 risk_flags:
-- description: Cobertura de intereses insuficiente (0 < 2.0).
-  flag: interest_coverage_below
-  observed_value: 0
-  threshold: 2.0
-- description: Datos de dilución no disponibles; no se puede evaluar.
-  flag: dilution_yoy_above_pct
-  observed_value: null
-  threshold: 10
+- 'Interest coverage ratio 0 below threshold 2.0 (source: stockanalysis)'
+- Dilution YoY unavailable; cannot assess threshold 10%.
 scenario_analysis:
-  as_of_date: '2026-11-22'
+  as_of_date: '2026-12-02'
   currency: USD
-  horizon_date: '2027-11-22'
+  horizon_date: '2027-12-02'
   scenarios:
   - falsifiers:
-    - Aprobación de nuevas indicaciones de Keytruda
-    - Incremento sostenido del margen bruto
+    - Keytruda logra resultados positivos en ensayo clínico
     id: BEAR
     key_assumptions:
-    - CAGR de ingresos < 0%
-    - FCF growth negativo
-    - Mantenimiento del bajo coverage de intereses
-    rationale: Desempeño inferior por retrasos regulatorios y presión de biosimilares,
-      reduciendo ingresos y márgenes.
+    - Crecimiento de ingresos se estanca en 0%
+    - FCF deja de crecer
+    - Keytruda falla en nueva indicación
+    rationale: El objetivo bajo refleja riesgos de ejecución, presión competitiva
+      y cobertura de intereses insuficiente.
     sources:
-    - as_of_date: '2026-11-22'
+    - as_of_date: '2026-12-02'
       name: stockanalysis
       url: https://stockanalysis.com/stocks/mrk/forecast/
-    - as_of_date: '2026-11-22'
+    - as_of_date: '2026-12-02'
       name: yfinance
       url: https://finance.yahoo.com/quote/MRK/
-    target_price: 105.0
+    target_price: 105
   - falsifiers:
-    - Deterioro significativo del margen bruto
-    - Incremento de deuda sin generación de efectivo
-    id: BASE
-    key_assumptions:
-    - CAGR de ingresos ~3.9%
-    - FCF growth 13%
-    - Cobertura de intereses mejora
-    rationale: Escenario medio alineado con el consenso medio, asumiendo crecimiento
-      estable de ingresos y margen.
-    sources:
-    - as_of_date: '2026-11-22'
-      name: stockanalysis
-      url: https://stockanalysis.com/stocks/mrk/forecast/
-    target_price: 161.53
-  - falsifiers:
-    - Fallos regulatorios en productos clave
-    - Competencia intensificada de biosimilares
+    - Obstáculos regulatorios retrasan lanzamientos
     id: BULL
     key_assumptions:
-    - CAGR de ingresos >5%
-    - FCF growth >20%
-    - Mejora de cobertura de intereses
-    rationale: Alto potencial por éxitos de pipeline y expansión de mercado, impulsando
-      ingresos y flujo de caja.
+    - CAGR de ingresos sostenido en 5%
+    - Conversión de FCF mejora
+    - Lanzamiento de nuevos productos
+    rationale: El objetivo alto se basa en un pipeline exitoso, generación de efectivo
+      robusta y expansión de cuota de mercado.
     sources:
-    - as_of_date: '2026-11-22'
+    - as_of_date: '2026-12-02'
       name: stockanalysis
       url: https://stockanalysis.com/stocks/mrk/forecast/
-    - as_of_date: '2026-11-22'
+    - as_of_date: '2026-12-02'
       name: yfinance
       url: https://finance.yahoo.com/quote/MRK/
-    target_price: 186.0
+    target_price: 186
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 78
+score_general: 76.75
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-11-22T09:03:25.902683-03:00'
+  calculado_at: '2026-12-02T11:14:54.039322-03:00'
   fuentes:
-    stockanalysis: 161.53
-    yfinance: 161.525
-  mediana: 161.53
+    stockanalysis: 161.56
+    yfinance: 161.56346
+  mediana: 161.56
   n_fuentes: 2
-  promedio: 161.53
+  promedio: 161.56
   source_references:
-  - as_of_date: '2026-11-22'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-11-22T09:03:25.902683-03:00'
-    observed_date: '2026-11-22'
-    target_price: 161.53
+    observed_at: '2026-12-02T11:14:54.039322-03:00'
+    observed_date: '2026-12-02'
+    target_price: 161.56
     url: https://stockanalysis.com/stocks/mrk/forecast/
-  - as_of_date: '2026-11-22'
+  - as_of_date: '2026-12-02'
     name: yfinance
-    observed_at: '2026-11-22T09:03:25.902683-03:00'
-    observed_date: '2026-11-22'
-    target_price: 161.525
+    observed_at: '2026-12-02T11:14:54.039322-03:00'
+    observed_date: '2026-12-02'
+    target_price: 161.56346
     url: https://finance.yahoo.com/quote/MRK/
   target_high: 186.0
   target_low: 105.0
-tesis_inversion: MRK está bien posicionada para capitalizar su robusto portafolio
-  oncológico y de vacunas, manteniendo márgenes sólidos y generación de flujo de caja
-  libre, aunque la cobertura de intereses limitada y la posible dilución de acciones
-  representan riesgos.
+tesis_inversion: Merck muestra crecimiento moderado de ingresos, fuerte generación
+  de efectivo y una posición de deuda manejable, respaldada por un pipeline robusto;
+  sin embargo, la cobertura de intereses es débil y la dilución accionaria es incierta.
 ticker: MRK
 version: '3.0'

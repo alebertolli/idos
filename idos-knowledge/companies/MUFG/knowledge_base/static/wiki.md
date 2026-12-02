@@ -1,125 +1,126 @@
 ## 1. Visión General de la Compañía
 
-**Mitsubishi UFJ Financial Group, Inc. (MUFG)** es un grupo financiero diversificado del sector bancario. La información disponible describe una franquicia relevante en Japón con presencia internacional, aunque no aporta un desglose geográfico cuantitativo.
+**Mitsubishi UFJ Financial Group, Inc. (MUFG)** es un grupo financiero diversificado. Según la información disponible, su actividad abarca banca minorista, comercial, corporativa, digital y de inversión, además de préstamos, depósitos, pagos y servicios de liquidación. Atiende a personas y hogares, así como a pequeñas y medianas empresas; el paquete también describe una presencia internacional, pero no aporta un desglose geográfico verificable.
 
-Su modelo comprende la captación de depósitos y otras fuentes de financiación, la evaluación y gestión de riesgos, la concesión de préstamos y la prestación de servicios de pagos, liquidación, liquidez, asesoría y banca de inversión. Atiende a personas y hogares, pequeñas y medianas empresas, y clientes corporativos.
+Su modelo consiste en captar depósitos y otras fuentes de financiación, evaluar crédito y riesgos, y originar préstamos e inversiones. Genera ingresos mediante intermediación bancaria y comisiones por servicios financieros.
 
-La banca opera en un entorno condicionado por los tipos de interés, los ciclos de crédito, la regulación y los requisitos de capital. Entre las entidades incluidas en la misma industria o sector en la wiki figuran [[HSBC]], [[JPM]], [[C]], [[ING]], [[MFG]], [[NMR]] y [[SAN]].
-
-> **Estado de la evidencia:** la descripción del negocio y las evaluaciones cualitativas proceden del análisis AOIF suministrado. No se proporcionaron estados financieros completos ni documentación corporativa primaria para verificarlas de manera independiente.
+Pertenece al sector financiero y comparte factores de riesgo y competencia con entidades como [[HSBC]], [[JPM]], [[C]], [[ING]], [[LYG]], [[IBN]], [[ITUB]] y [[BSBR]]. También aparece en la lista sectorial [[AEG]], [[AIG]], [[AXP]], [[BX]], [[KB]] y [[MA]]; la relación competitiva concreta depende de cada línea de negocio.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-**Fuentes de ingresos descritas:**
+### Fuentes de ingresos y drivers
 
-- Intermediación crediticia, incluidos préstamos financiados mediante depósitos y otras fuentes.
-- Servicios de pagos, liquidación y gestión de liquidez.
-- Comisiones, asesoría, banca de inversión y actividades de mercados.
-- Productos de banca minorista, comercial, corporativa y digital.
+- **Intermediación financiera:** captación de depósitos y financiación, seguida de préstamos e inversiones. La rentabilidad depende, entre otros factores, de los tipos de interés, la demanda de crédito y las pérdidas crediticias.
+- **Comisiones y servicios:** pagos, liquidación y otros servicios financieros. El paquete no cuantifica su contribución a los ingresos.
+- **Productos y canales:** banca minorista, comercial, corporativa, digital y de inversión.
 
-**Posición competitiva.** El análisis AOIF clasifica a MUFG como líder, con un moat estrecho. Atribuye sus posibles ventajas a la escala, la franquicia bancaria, las relaciones de largo plazo con clientes y empresas, la amplitud de productos y la presencia internacional. Estas son evaluaciones cualitativas; los materiales suministrados no incluyen cuotas de mercado ni comparaciones cuantitativas con competidores como [[HSBC]], [[JPM]] o [[C]].
+Los ingresos reportados aumentaron entre FY2023 y FY2026, y el dato TTM también fue superior al de FY2026. Esta evolución no identifica por sí sola los impulsores, ni demuestra crecimiento comparable o sostenible.
 
-**Dinámica competitiva.** Las relaciones bancarias establecidas y la escala podrían favorecer la retención de clientes y la prestación de servicios integrados. En sentido contrario, la digitalización y los nuevos proveedores de pagos pueden presionar las comisiones. La rentabilidad y el crecimiento también dependen de los tipos de interés, la calidad crediticia, la regulación y las necesidades de capital.
+### Moat y competencia
+
+Una evaluación de investigación caracteriza la posición competitiva como líder y el moat como **estrecho**. Las ventajas potenciales señaladas son la escala, la amplitud de productos, la franquicia bancaria y las relaciones de largo plazo. No se aportan datos comparables de cuota de mercado, retención de clientes, costes de financiación o rentabilidad por segmento que permitan validarlas.
+
+La industria se describe como madura, regulada e intensiva en capital. La rentabilidad está expuesta al ciclo económico, los tipos de interés, la demanda de crédito y la regulación. La comparación con [[HSBC]], [[JPM]], [[C]] y [[ING]] requiere métricas normalizadas por geografía, mix de negocio y criterios contables.
 
 ## 3. Perfil Financiero
 
-Los datos financieros disponibles son incompletos y no permiten construir una serie comparable de rentabilidad, capital, calidad de activos o márgenes.
+Las cifras de ingresos, beneficio neto y flujo de caja libre (FCF) proceden de la serie de [Stock Analysis](https://stockanalysis.com/stocks/mufg/financials/). El paquete no especifica aquí la unidad de reporte; por ello, las cifras se reproducen sin asignarles una moneda o escala adicional.
 
-| Métrica o evaluación | Dato disponible | Interpretación y limitaciones |
+| Métrica reportada | Periodo | Valor | Observación |
+|---|---:|---:|---|
+| Ingresos | FY2023 | 4.033.972 | Serie del proveedor |
+| Ingresos | FY2026 | 6.711.541 | Serie del proveedor |
+| Ingresos | TTM al 2026-09-30 | 7.716.973 | TTM reportado |
+| Beneficio neto | FY2023 | 381.798 | Serie del proveedor |
+| Beneficio neto | FY2026 | 1.729.359 | Serie del proveedor |
+| Beneficio neto | TTM al 2026-09-30 | 2.067.301 | TTM reportado |
+| FCF | FY2025 | 897.112 | Definición del proveedor |
+| FCF | FY2026 | -3.669.323 | Definición del proveedor |
+
+La serie reportada muestra aumentos de ingresos y beneficio neto entre los periodos indicados, pero no basta para establecer crecimiento comparable, su origen ni su sostenibilidad. El FCF alterna valores positivos y negativos; el FCF TTM se reporta negativo. Para una entidad bancaria, el FCF convencional es además menos informativo que para una empresa industrial. No se puede inferir una conversión estable de beneficios en caja con los datos disponibles.
+
+| Indicador adicional | Dato proporcionado | Limitación |
 |---|---:|---|
-| CAGR de ingresos FY2023–FY2026 | ~18,5% en la tesis DDD | **No validado.** El cálculo aparece como no disponible porque no se identificaron referencias explícitas para sus inputs. No debe tratarse como una métrica confirmada. |
-| Crecimiento de FCF FY2023 | 134,86% | Reportado para un solo ejercicio; no hay serie histórica para validar tendencia. El flujo de caja libre es menos directamente interpretable en bancos. |
-| Current ratio | 0 | Marcado por DDD como inferior al umbral de 0,5. No hay definición, desglose de inputs ni verificación. Su interpretación como señal de insolvencia es especialmente incierta para una entidad bancaria. |
-| Cobertura de intereses | 0 | Marcada por DDD como inferior al umbral de 2,0. No se proporcionan cálculo ni componentes. La métrica requiere validación antes de utilizarla para evaluar un banco. |
-| Tendencia financiera | Estable, según AOIF | Evaluación cualitativa; faltan estados financieros y periodo de comparación. |
-| Valor intrínseco | No estimable | AOIF señala que faltan datos verificables de precio, beneficios normalizados, valor contable y rentabilidad sobre capital, entre otros inputs. |
+| Crecimiento de ingresos | 36,82% | El paquete AOIF no especifica periodo, definición ni fuente; no se reconcilia con la serie histórica. |
+| Margen operativo | 46,22% | Definición y periodo no verificados; interpretación potencialmente limitada para un banco. |
+| ROIC | 9,15% | Periodo, metodología y fuente no especificados. |
+| PER | 18,03 | Dato no verificado; falta periodo y fuente. |
+| Crecimiento de ingresos a 3 años | No disponible | No hay observaciones en los extremos comparables exactos requeridos. |
+| Crecimiento de FCF | No disponible | FY2025 y FY2026 no son ambos positivos, por lo que no se cumple la definición indicada. |
 
-**Fuente cuantitativa indicada:** Stock Analysis, página de estados financieros de MUFG, consultada el **21 de noviembre de 2026**: [stockanalysis.com/stocks/mufg/financials](https://stockanalysis.com/stocks/mufg/financials/). El material suministrado no vincula esta página con todos los datos anteriores ni aporta una extracción verificable de las cifras.
+El proveedor reporta un *current ratio* de 0 al 2026-09-30; la investigación advierte que no se valida como métrica interpretable para una entidad bancaria. Tampoco se dispone de EBITDA válido para evaluar deuda/EBITDA ni de una serie comparable del número de acciones para medir dilución. No hay datos suficientes en el paquete para describir la estructura de capital, los ratios regulatorios de capital o la calidad de los activos.
 
-**Lectura financiera:** DDD señala crecimiento potencial, pero sus métricas de liquidez y cobertura no están suficientemente documentadas para sustentar una conclusión. AOIF también considera que, sin datos comparables de rentabilidad, capital, calidad de activos y márgenes, no se puede evaluar con rigor la generación de beneficios ni la fortaleza del balance.
+Fuentes de métricas de mercado y estadísticas: [financieros](https://stockanalysis.com/stocks/mufg/financials/) y [estadísticas](https://stockanalysis.com/stocks/MUFG/statistics/).
 
 ## 4. Management y Gobierno Corporativo
 
-AOIF califica la calidad del management como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **débil**. No se proporcionan nombres, datos de propiedad accionaria, remuneración, historial de decisiones de capital ni detalles sobre la composición del consejo.
+La información disponible no permite evaluar con solidez la ejecución estratégica, la calidad del liderazgo, la remuneración ni la composición del consejo de administración. La evaluación AOIF califica la calidad de management como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **débil**, pero no aporta datos de respaldo suficientes para verificar esas valoraciones.
 
-Por tanto, estas calificaciones deben considerarse **evaluaciones cualitativas no verificadas**, no conclusiones respaldadas por evidencia corporativa detallada. La agenda de investigación debería incluir la revisión de incentivos, propiedad de insiders, composición e independencia del consejo y resultados de la asignación de capital a lo largo del tiempo.
+No se proporcionan composición del board, propiedad de insiders, estructura de incentivos ni historial de decisiones de capital. Estas dimensiones quedan pendientes de investigación; no deben tratarse como conclusiones confirmadas.
 
 ## 5. Tesis de Inversión
 
-**Caso alcista, sujeto a validación:**
+**Hipótesis de inversión por investigar:** la expansión de los ingresos y el beneficio neto reportados podría sostenerse y traducirse en mayor capacidad de generación de beneficios. Si se confirma con cifras comparables, desglose por segmento y evidencia de calidad crediticia, podría respaldar una tesis de mejora financiera.
 
-- MUFG es descrito como un grupo bancario diversificado y de gran escala, con una franquicia relevante en Japón y presencia internacional.
-- La amplitud de productos —crédito, pagos, comisiones, banca de inversión y mercados— podría diversificar sus fuentes de ingresos.
-- La expansión de negocios digitales podría impulsar ingresos futuros; el análisis no aporta cifras que permitan cuantificar ese efecto.
-- Una mayor presencia internacional podría diversificar ingresos y ampliar las oportunidades de banca transfronteriza. También puede aumentar la exposición a divisas, riesgos geopolíticos y condiciones regulatorias de distintos mercados.
-- DDD plantea una posible infravaloración frente al consenso suministrado: precio de **USD 21,56** y objetivo medio de **USD 23,77**. El mismo bloque indica un rango de consenso de **USD 21,00–26,53**, pero no identifica una fuente verificable para el precio, los objetivos ni la fecha de su publicación.
-- El crecimiento de ingresos de aproximadamente 18,5% entre FY2023 y FY2026 aparece en la tesis DDD, pero el cálculo correspondiente figura como **no disponible** por falta de referencias explícitas a los inputs. No constituye evidencia confirmada.
+La evidencia disponible es:
 
-**Síntesis:** la oportunidad dependería de que la escala, la franquicia y posibles mejoras digitales se traduzcan en rentabilidad sostenible y de que las métricas de balance señaladas por DDD sean aclaradas. La recomendación del análisis AOIF permanece **pendiente de decisión del comité**.
+- Los ingresos reportados aumentaron de 4.033.972 en FY2023 a 6.711.541 en FY2026, y el TTM al 2026-09-30 fue 7.716.973. [Fuente](https://stockanalysis.com/stocks/mufg/financials/)
+- El beneficio neto reportado pasó de 381.798 en FY2023 a 1.729.359 en FY2026; el TTM al 2026-09-30 fue 2.067.301. [Fuente](https://stockanalysis.com/stocks/mufg/financials/)
+- La escala, la amplitud de servicios y las relaciones bancarias de largo plazo son ventajas potenciales descritas en la evaluación del negocio; su durabilidad no está demostrada con métricas comparables.
+
+**Estado de la tesis:** investigación requerida. Estos datos no demuestran crecimiento orgánico, retornos sobre capital sostenibles, mejora de rentabilidad por segmento ni creación de valor para el accionista. El paquete no valida una tesis multibagger ni un valor intrínseco.
 
 ## 6. Riesgos y Contra-Tesis
 
-**Riesgos principales identificados:**
+- **Riesgo crediticio:** pérdidas por deterioro de prestatarios, concentraciones sectoriales o desaceleración económica. La evaluación AOIF lo clasifica como impacto alto y probabilidad media.
+- **Riesgo macrofinanciero:** sensibilidad a tipos de interés, divisas, precios de activos y derivados. La evaluación AOIF lo clasifica como impacto alto y probabilidad alta.
+- **Calidad y comparabilidad de resultados:** el crecimiento reportado podría no sostenerse o podría reflejar factores que no se pueden identificar con la información disponible.
+- **Flujo de caja:** la serie histórica de FCF alterna entre positivo y negativo y el TTM reportado es negativo. No se puede concluir que exista una conversión estable de beneficios en FCF.
+- **Rentabilidad y moat:** faltan retornos sobre capital verificables, rentabilidad por segmento y comparaciones con competidores; la posición competitiva y la duración de las ventajas no están confirmadas.
+- **Capital y dilución:** no hay EBITDA válido ni serie comparable de acciones en los datos aportados. No puede medirse con ellos el apalancamiento mediante deuda/EBITDA ni la dilución.
+- **Riesgo de valoración:** los objetivos de analistas son referencias observadas, no una estimación intrínseca. No hay base suficiente para determinar si el mercado subestima o sobreestima el crecimiento sostenible.
 
-- **Crédito:** deterioro de la calidad crediticia y aumento de impagos durante una desaceleración económica. AOIF lo califica de impacto alto y probabilidad media.
-- **Macroeconomía y mercados:** exposición a variaciones de tipos de interés, divisas y precios de activos. AOIF lo califica de impacto medio y probabilidad alta.
-- **Regulación:** un endurecimiento regulatorio en Japón podría afectar las operaciones o la rentabilidad. Se identifica como falsador, sin estimación de impacto.
-- **Geopolítica y negocio transfronterizo:** tensiones geopolíticas podrían perjudicar las actividades internacionales. Se identifica como falsador, sin cuantificación.
-- **Transformación digital:** competidores digitales y nuevos proveedores de pagos podrían presionar las comisiones.
-- **Calidad de los datos:** las cifras de current ratio y cobertura de intereses reportadas como cero podrían ser señales de un problema, pero también podrían responder a limitaciones de definición, datos o aplicación de métricas no adecuadas para un banco. Deben verificarse antes de utilizarlas como evidencia de riesgo financiero.
-- **Valoración:** la posible infravaloración frente al consenso es incierta y podría revertirse si se materializan mayores pérdidas crediticias o una regulación más restrictiva.
+**Falsadores de la tesis:**
 
-**Falsadores explícitos de la tesis:**
-
-1. Endurecimiento regulatorio en Japón.
-2. Tensiones geopolíticas que afecten la banca transfronteriza.
-3. Deterioro crediticio.
-4. Falta de mejora en liquidez o cobertura, si las cifras reportadas se validan y resultan pertinentes.
+1. Datos posteriores muestran que el crecimiento reportado de ingresos o beneficio neto no se sostiene o se revierte.
+2. Información comparable y verificable revela deterioro de retornos sobre capital o una posición competitiva menos durable.
 
 ## 7. Catalizadores y Timeline
 
-No se proporcionaron fechas confirmadas para eventos corporativos, anuncios regulatorios o hitos de ejecución. Los catalizadores siguientes son **posibles**, no eventos calendarizados.
+No se identifican catalizadores corporativos fechados en el paquete. La evolución de ingresos y beneficio neto es un dato financiero observado, no un evento futuro con fecha esperada.
 
-| Catalizador | Fecha esperada disponible | Impacto potencial | Evidencia y condición |
+| Elemento de seguimiento | Fecha disponible | Impacto potencial | Estado |
 |---|---|---|---|
-| Inversión y expansión de negocios digitales | No indicada | Podría favorecer ingresos y servicios de pago; impacto no cuantificado. | Catalizador identificado por DDD; faltan objetivos, inversión y métricas de adopción. |
-| Mayor presencia internacional y banca transfronteriza | No indicada | Podría diversificar fuentes de ingresos, pero también elevar la exposición geopolítica, cambiaria y regulatoria. | Catalizador identificado por DDD y AOIF; faltan datos de contribución por región. |
-| Resultados superiores a lo esperado o mejora de rentabilidad neta | No indicada | DDD plantea que podría reducir la brecha frente al objetivo medio del consenso. | Hipótesis de DDD; no se aportan calendario de resultados ni expectativas verificables. |
-| Mejora de liquidez y cobertura de intereses | No indicada | Podría respaldar una revisión de la percepción de riesgo si las métricas iniciales se confirman y la mejora es económicamente pertinente. | Supuesto del escenario BASE de DDD; los valores iniciales requieren validación. |
+| Próximos resultados y evolución de ingresos y beneficio neto | Sin fecha aportada | Permitirían comprobar si continúa la tendencia reportada | Pendiente; no es un catalizador fechado en la evidencia |
+| Calidad crediticia, provisiones e ingresos por intereses y comisiones | Sin fecha aportada | Aclararían los motores de rentabilidad y los riesgos del ciclo | Variables de seguimiento |
+| Información por segmento y retornos sobre capital | Sin fecha aportada | Podría validar o refutar la calidad y sostenibilidad del crecimiento | Información no aportada |
 
 ## 8. Marco de Valoración
 
-**Metodología apropiada.** Para un banco, la valoración debería centrarse en métricas de capital contable y rentabilidad bancaria, como valor contable por acción, rentabilidad sobre patrimonio, beneficios normalizados y capacidad de distribuir capital, además de comparar múltiplos con entidades bancarias pertinentes. El material disponible no proporciona los inputs necesarios para aplicar estos métodos ni establecer un valor intrínseco defendible.
+No es posible estimar responsablemente un valor intrínseco con el paquete disponible. Faltan un precio y una fecha de referencia coherentes para el análisis fundamental, beneficio normalizado, datos segmentarios, supuestos de crecimiento y rentabilidad, y medidas comparables de capital y riesgo.
 
-EV/EBITDA, ROIC y flujo de caja libre requieren cautela en entidades bancarias, como señala AOIF: la estructura de financiación y el papel del capital regulatorio hacen que sean menos directamente interpretables que en empresas no financieras.
+Para una entidad bancaria, el análisis debería priorizar beneficios normalizados, rentabilidad sobre capital, calidad de activos, pérdidas crediticias, capital regulatorio y valoración frente a bancos comparables. Un FCF convencional o un múltiplo EV/EBITDA no deben interpretarse sin validar su pertinencia y definiciones para MUFG.
 
-**Referencias de precio y escenarios proporcionadas por DDD:**
+El PER de 18,03 aparece en AOIF como dato proporcionado, pero sin periodo ni fuente verificables; no basta para concluir que la acción está barata o cara. AOIF califica el margen de seguridad como insuficiente y no estima valor intrínseco.
 
-| Elemento | Valor (USD) | Naturaleza y limitaciones |
-|---|---:|---|
-| Precio indicado | 21,56 | Dato de DDD; no se incluye fuente verificable ni sello temporal asociado al precio. |
-| Objetivo bajo de consenso | 21,00 | Atribuido a DDD; fuente no indicada. |
-| Objetivo medio de consenso | 23,77 | Atribuido a DDD; fuente no indicada. |
-| Objetivo alto de consenso | 26,53 | Atribuido a DDD; fuente no indicada. |
-| Escenario BEAR, horizonte 21-11-2027 | 21,00 | Supone continuidad de current ratio y cobertura de intereses en cero; los supuestos requieren validación. |
-| Escenario BASE, horizonte 21-11-2027 | 23,77 | Supone current ratio superior a 0,5 y cobertura de intereses de 2,0; no es una proyección fundamentada en estados financieros aportados. |
+Como referencia de mercado, el paquete DDD reporta una cotización de **USD 20,415** al **2026-12-01** y un objetivo medio y mediano de analistas de **USD 23**, además de un rango entre **USD 21,00 y USD 26,53**. Las referencias de escenario bajista y alcista emplean, respectivamente, los extremos de ese rango; no son valoraciones intrínsecas independientes. El paquete no proporciona una metodología detallada ni los supuestos del consenso.
 
-El escenario BASE también identifica como falsadores el deterioro crediticio y regulaciones más estrictas; el BEAR, una mejora significativa de liquidez o de cobertura. No se proporcionó una valoración bull ni sensibilidades cuantificadas. Por tanto, los objetivos deben tratarse como **escenarios de DDD**, no como estimaciones independientes de valor razonable.
+La sensibilidad debería evaluarse, una vez obtenidos datos adecuados, frente a cambios en tipos de interés, pérdidas crediticias, crecimiento de ingresos, rentabilidad, coste de capital y valoración relativa. No hay cifras suficientes para cuantificar esos escenarios aquí.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cuál es la evolución verificable de ingresos, beneficios, márgenes y rentabilidad sobre capital para varios ejercicios?
-2. ¿Puede confirmarse el crecimiento de ingresos de ~18,5% entre FY2023 y FY2026? ¿Qué cifras y periodos lo componen?
-3. ¿Qué significan exactamente los valores de current ratio y cobertura de intereses iguales a cero? ¿Proceden de datos reportados, de una definición automatizada o de una aplicación inadecuada de métricas bancarias?
-4. ¿Cuáles son los niveles y tendencias de capital regulatorio, valor contable, calidad de activos, préstamos morosos, provisiones y pérdidas crediticias?
-5. ¿Cómo se distribuyen los ingresos y beneficios por segmento y geografía? ¿Qué contribución tienen Japón, la actividad internacional, los pagos y los negocios digitales?
-6. ¿Cuál es la exposición a tipos de interés, divisas, concentraciones sectoriales y riesgos transfronterizos?
-7. ¿Cuál es la evidencia que sustenta las calificaciones de liderazgo competitivo, moat estrecho, calidad regular del management y alineamiento débil de insiders?
-8. ¿Cuáles son la composición, independencia y experiencia del consejo, y cómo se vincula la remuneración ejecutiva con resultados de largo plazo?
-9. ¿Cuál es la fuente y fecha de los datos de precio y consenso citados por DDD? ¿Son comparables con el horizonte de los escenarios?
-10. ¿Qué inversiones, objetivos y métricas de retorno tiene la expansión digital? ¿Qué hitos concretos existen para la expansión internacional?
-11. ¿Qué marco de valoración refleja mejor los beneficios normalizados, el capital y la rentabilidad bancaria de MUFG?
-12. ¿Qué estados financieros comparables permiten resolver las limitaciones señaladas por AOIF y evaluar la tesis antes de una decisión de inversión?
+1. ¿Qué explica el crecimiento de ingresos y beneficio neto entre FY2023 y FY2026? ¿Cuánto procede de factores recurrentes, cambios de perímetro, tipos de interés, divisas u otros elementos?
+2. ¿Son comparables las cifras de Stock Analysis y las métricas de AOIF de crecimiento de ingresos, margen operativo, ROIC y PER? ¿Qué periodos, definiciones y unidades emplea cada una?
+3. ¿Cómo se distribuyen los ingresos, beneficios, provisiones y retornos sobre capital por segmento y geografía?
+4. ¿Cuál es la evolución de ingresos netos por intereses, comisiones, calidad crediticia, pérdidas y provisiones?
+5. ¿Qué medidas de rentabilidad y capital son más apropiadas para evaluar MUFG como entidad bancaria? ¿Qué muestran respecto de bancos comparables como [[HSBC]], [[JPM]], [[C]] e [[ING]]?
+6. ¿Qué explica la alternancia del FCF reportado y cuál es la calidad de los beneficios bajo métricas más adecuadas para un banco?
+7. ¿Cuál es la evolución del número de acciones y qué evidencia existe sobre dilución, recompras y dividendos?
+8. ¿Qué datos verificables permiten evaluar la asignación de capital, la remuneración, el alineamiento de insiders y la composición del consejo?
+9. ¿Qué supuestos sustentan el consenso de analistas y cómo se compara con una valoración independiente?
+10. ¿Qué eventos corporativos futuros tienen fechas confirmadas y podrían cambiar las expectativas de mercado?
+
+**Estado general:** pendiente de investigación y de decisión del comité. Los datos disponibles justifican profundizar en la tendencia de beneficios, pero no bastan para validar una tesis de inversión ni para estimar valor intrínseco.
 
 ---
 

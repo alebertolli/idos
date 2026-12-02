@@ -1,86 +1,109 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - El FCF negativo puede aumentar la dependencia de financiación externa para sostener
-    inversiones; no demuestra por sí solo que la inversión destruya valor.
-  - Los extremos de consenso se utilizan como anclas de escenarios, no como objetivos
-    propios ni como resultados garantizados.
-  - Al 2026-09-30, stockanalysis reportó ingresos TTM de 18.76 mil millones y FCF
-    TTM de -2.85 mil millones en su página financiera; la página de estadísticas reportó
-    FCF de -3.73 mil millones para TTM, una discrepancia que impide tratar ambas cifras
-    como reconciliadas.
-  - La serie FY 2023–FY 2026 de ingresos reportada en la página financiera permite
-    comparar cierres anuales fechados.
-  - El paquete reporta cotización USD 83.95 al 2026-10-30 y rango de objetivos de
-    analistas USD 73.40–100.00 observado el 2026-11-20.
+  - La intensidad de capital y el FCF negativo pueden hacer que la financiación sea
+    determinante para la tesis; el paquete no cuantifica la necesidad futura de financiación.
+  - La expansión de redes podría sostener el crecimiento si los activos generan retornos
+    adecuados, pero esa condición no está validada con los datos disponibles.
+  - El resumen financiero describe actividades de transmisión y distribución de electricidad
+    y gas en Reino Unido y Estados Unidos; no aporta fecha para esa descripción.
+  - La cotización fue USD 81,35 al 2026-12-01 y el momentum de precio a 12 meses fue
+    7,5347% para el período 2025-12-01/2026-12-01, según yfinance.
+  - StockAnalysis reportó FCF TTM de -3.710 millones y razón corriente de 0,62 al
+    2026-09-30; su historial informa FCF TTM de -2.850 millones para la misma fecha.
   preguntas_abiertas:
-  - ¿Cuáles son los retornos incrementales sobre capital y el rendimiento esperado
-    de los proyectos de redes?
-  - ¿Qué parte del gasto de inversión se financia con caja operativa, deuda o emisión
-    de acciones?
-  - ¿Cuál es la definición y el período subyacente de la cobertura de intereses reportada
-    como cero?
-catalizadores_previos: &id001 []
+  - ¿Cuáles son el plan de inversión, las fechas de entrada en servicio y los retornos
+    incrementales esperados por segmento?
+  - ¿Qué reglas tarifarias, incentivos y cambios regulatorios afectan la recuperación
+    de costes en cada jurisdicción?
+  - ¿Cuál es la unidad monetaria exacta de los historiales y cómo se reconcilian las
+    dos cifras de FCF TTM reportadas?
+catalizadores_previos: &id001
+- descripcion: ''
+  generated_at: '2026-11-20T17:26:21.000262-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-NGG
+  probabilidad_anterior: null
+- descripcion: ''
+  generated_at: '2026-11-20T17:26:21.000262-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-NGG
+  probabilidad_anterior: null
 clasificacion_oportunidad:
-  categoria: RESEARCH_REQUIRED
-  justificacion: El paquete clasifica NGG como RESEARCH_REQUIRED bajo el perfil multibaggers.
-    La evidencia disponible muestra inversión intensiva y FCF negativo, pero no aporta
-    retornos sobre capital ni datos suficientes para validar crecimiento compuesto.
+  categoria: Empresa regulada de redes eléctricas y gas; investigación fundamental
+    requerida
+  justificacion: El paquete identifica a National Grid como utility con operaciones
+    de transmisión y distribución en Reino Unido y el noreste de Estados Unidos. La
+    evidencia disponible describe crecimiento de inversión y presión de caja, pero
+    no permite validar retornos sobre capital, penetración del mercado ni una valoración
+    intrínseca.
 comparativa_catalizadores: []
 dominio_business_quality:
-  analisis: El resumen describe un operador de redes eléctricas y de gas con segmentos
-    regulados y de ventures en Reino Unido y Estados Unidos. No incluye evidencia
-    suficiente sobre retornos sobre capital, términos regulatorios, ejecución de management
-    o asignación de capital para calificar la calidad económica del negocio.
-  rating: Incompleto
+  analisis: El modelo descrito opera redes de transmisión y distribución en varios
+    segmentos de Reino Unido y Estados Unidos, lo que implica una base de activos
+    de infraestructura. No hay datos verificables en el paquete para medir moat, penetración,
+    retornos sobre capital, eficiencia de reinversión o sostenibilidad de ventajas
+    competitivas.
+  rating: Intermedia; calidad de negocio parcialmente evidenciada
 dominio_catalizadores:
-- catalizador: La evolución del FCF y de la deuda puede aportar evidencia sobre la
-    capacidad de financiar inversiones.
-  fuentes:
-  - name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/ngg/financials/
-  hito: Contrastar futuros estados financieros comparables con el FCF TTM de -2.85
-    mil millones reportado al 2026-09-30.
-- catalizador: El rango de objetivos de analistas ofrece anclas observadas para escenarios,
-    no una validación fundamental.
-  fuentes:
-  - name: stockanalysis
-    url: https://stockanalysis.com/stocks/ngg/forecast/
-  hito: Consenso y rango reportados el 2026-11-20.
+- analisis: La ejecución de proyectos y la entrada de activos en servicio podrían
+    aclarar el mecanismo de crecimiento; el paquete no incluye importes de inversión
+    ni fechas de hitos.
+  catalizador: Resultados de la inversión en redes
+- analisis: Una mejora verificable del FCF y una explicación de la financiación permitirían
+    evaluar la sostenibilidad de la reinversión. La evidencia actual no aporta una
+    guía futura.
+  catalizador: Evolución del FCF y financiación
+- analisis: El consenso observado de USD 91,77 y el rango de USD 73,40–100,00 son
+    referencias de mercado al 2026-12-02; cambios posteriores podrían reflejar nueva
+    información, pero no hay estimaciones operativas detalladas en el paquete.
+  catalizador: Actualización de expectativas de analistas
 dominio_esg_supply_chain: {}
 dominio_financial_health: {}
 dominio_growth: {}
 dominio_management: {}
 dominio_riesgos:
-- fuentes:
-  - name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/ngg/financials/
-  implicacion: La expansión puede requerir financiación externa; no se dispone de
-    desglose suficiente para evaluar coste, vencimientos o capacidad de autofinanciación.
-  riesgo: FCF TTM reportado negativo y deuda neta histórica negativa en la convención
-    de caja menos deuda.
-- implicacion: No se puede concluir que el crecimiento de redes se traduzca en retornos
-    incrementales sostenibles.
-  riesgo: La evidencia no contiene métricas verificables de retorno sobre capital,
-    penetración, mercado direccionable ni ventajas competitivas específicas.
-- implicacion: El paquete no aclara la definición ni la calidad de este dato; requiere
-    verificación antes de interpretarlo.
-  riesgo: La métrica reportada de cobertura de intereses es 0 para el período indicado.
+- analisis: StockAnalysis reporta FCF TTM negativo al 2026-09-30; su historial también
+    muestra valores negativos en FY 2025 y FY 2026. El paquete no detalla necesidades
+    de financiación ni calendario de vencimientos.
+  riesgo: Financiación e intensidad de capital
+- analisis: El historial de efectivo neto reporta -49.284 en el período terminado
+    el 2026-09-30, y la razón corriente reportada es 0,62 para ese período. Las unidades
+    del efectivo neto y de EBITDA no son compatibles en la evidencia suministrada
+    para calcular deuda neta/EBITDA.
+  riesgo: Apalancamiento y liquidez
+- analisis: No hay evidencia del paquete sobre retornos incrementales sobre capital,
+    tarifas reguladas, incentivos, límites de inversión o cambios regulatorios; por
+    tanto, la creación de valor de la reinversión no puede validarse.
+  riesgo: Retornos y marco regulatorio no verificados
+- analisis: La cifra de FCF TTM aparece como -3.710 millones en estadísticas y -2.850
+    en el historial financiero del mismo proveedor. No se reconcilian las cifras y
+    se excluyen cálculos que dependen de ellas.
+  riesgo: Calidad y comparabilidad de datos
 error_mercado:
-  catalizador_cambio: La evidencia no identifica un catalizador fechado; la evolución
-    de FCF y deuda sería relevante para contrastar la tesis.
-  conclusion_error_valoracion: 'No se valida un error de valoración: los precios objetivo
-    son observaciones de consenso, no una valoración intrínseca propia.'
-  consenso_actual: El consenso de analistas reportado es USD 91.77, con rango USD
-    73.40–100.00, observado el 2026-11-20; la cotización reportada fue USD 83.95 al
-    2026-10-30.
-  hipotesis_contraria: Las redes reguladas podrían sostener inversiones y crecimiento,
-    pero el FCF TTM negativo y el aumento reportado de deuda neta también podrían
-    limitar la creación de valor para accionistas.
-  razonamiento: El rango de consenso está en USD, igual que la cotización, pero las
-    fechas de observación difieren. No hay método de valoración ni datos fechados
-    suficientes para justificar una desviación de sus extremos.
-generated_at: '2026-11-20T17:26:21.000262-03:00'
+  catalizador_cambio: La actualización de resultados sobre inversión, financiación,
+    FCF y ejecución de redes podría aclarar si la expansión se traduce en crecimiento
+    sostenible y retornos adecuados; el paquete no aporta un calendario de eventos.
+  conclusion_error_valoracion: No se valida un error de valoración. Los objetivos
+    de analistas son referencias observadas, no una estimación intrínseca propia,
+    y faltan datos de retornos sobre capital y valoración.
+  consenso_actual: La cotización observada fue USD 81,35 al 2026-12-01; el consenso
+    de precio objetivo informado fue USD 91,77, con rango de USD 73,40 a USD 100,00
+    al 2026-12-02.
+  hipotesis_contraria: 'La evidencia financiera podría estar subestimando la presión
+    de financiación: el FCF reportado es negativo y la deuda neta implícita en el
+    historial de efectivo neto aumentó hasta el período terminado el 2026-09-30. No
+    hay datos suficientes para afirmar que el mercado esté valorando incorrectamente
+    estos factores.'
+  razonamiento: La cotización muestra momentum positivo a 12 meses, mientras que el
+    FCF TTM reportado es negativo. Esa combinación plantea una tensión entre expectativas
+    de expansión y necesidad de financiación, pero los datos proporcionados no identifican
+    las expectativas operativas implícitas ni permiten cuantificarlas.
+generated_at: '2026-12-02T11:26:24.072353-03:00'
 integridad_tesis: {}
 opinion_valoracion: ''
 opp_id: OPP-MB-NGG
@@ -105,7 +128,7 @@ prompt_inputs:
   insider_ownership: 0
   name: National Grid plc
   operating_margin: 31.02
-  pe_ratio: 15.54
+  pe_ratio: 15.78
   products: ''
   revenue: 24910000000.0
   revenue_growth: 6.07
@@ -118,64 +141,75 @@ ratios_investigados:
   metric: revenue_cagr_3y_pct
   period_end: '2026-03-31'
   sources:
-  - name: stockanalysis.com
+  - name: StockAnalysis
     url: https://stockanalysis.com/stocks/ngg/financials/
   status: unavailable
   unit: percent
   value: null
 - formula: (FCF_t / FCF_t-1) - 1; requiere FCF comparable y positivo en ambos períodos
   inputs:
-    fcf_growth_history: null
-    fcf_history: null
-  limitations: La serie disponible contiene FCF negativo en TTM, FY 2026 y FY 2025;
-    no hay dos períodos comparables positivos.
+    fcf_history:
+      FY 2023: 573.0
+      FY 2024: 35.0
+      FY 2025: -1972.0
+      FY 2026: -2160.0
+      TTM al 2026-09-30: -2850.0
+  limitations: No se cumplen los requisitos de FCF positivo en ambos períodos comparables
+    para el período más reciente; además, la cifra TTM del historial difiere de la
+    cifra TTM en estadísticas.
   metric: fcf_growth_pct
   period_end: '2026-09-30'
   sources:
-  - name: stockanalysis.com
+  - name: StockAnalysis
     url: https://stockanalysis.com/stocks/ngg/financials/
   status: unavailable
   unit: percent
   value: null
-- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
-    a sus inputs de evidencia.
+- formula: FCF / net_income * 100
+  inputs:
+    fcf: -3710000000.0
+    net_income_history:
+      TTM al 2026-09-30: 3967.0
+  limitations: La unidad monetaria de net_income_history no está especificada y no
+    es compatible de forma verificable con el FCF de estadísticas reportado en unidades
+    monetarias de proveedor; además, el historial de FCF TTM presenta una cifra distinta.
   metric: fcf_conversion_pct
   period_end: '2026-09-30'
   sources:
-  - name: stockanalysis.com
+  - name: StockAnalysis
+    url: https://stockanalysis.com/stocks/NGG/statistics/
+  - name: StockAnalysis
     url: https://stockanalysis.com/stocks/ngg/financials/
   status: unavailable
   unit: percent
   value: null
 - formula: (total_debt - cash_and_equivalents) / EBITDA
   inputs:
-    cash_and_investments_history_Current: 3323.0
+    cash_and_investments_history:
+      Current al 2026-09-30: 3323.0
     ebitda: 10360000000.0
-    total_debt_history_Current: 52607.0
-  limitations: No se puede verificar compatibilidad de unidades y escala entre los
-    importes de la página financiera y EBITDA reportado en la página de estadísticas;
-    no se deriva el ratio.
+    total_debt_history:
+      Current al 2026-09-30: 52607.0
+  limitations: Los historiales de deuda y efectivo usan unidades source_reported_amount
+    sin escala monetaria especificada, mientras EBITDA está reportado como 10.360.000.000;
+    no se puede verificar compatibilidad de unidades.
   metric: net_debt_ebitda
   period_end: '2026-09-30'
   sources:
-  - name: stockanalysis.com
+  - name: StockAnalysis
     url: https://stockanalysis.com/stocks/ngg/financials/
+  - name: StockAnalysis
+    url: https://stockanalysis.com/stocks/NGG/statistics/
   status: unavailable
   unit: x
   value: null
 - formula: (diluted_shares_t / diluted_shares_t-1) - 1
-  inputs:
-    diluted_shares: null
-    diluted_shares_history: null
-    shares_outstanding: 5000000000.0
-    shares_outstanding_history: null
-  limitations: Sólo se proporciona un dato de acciones en circulación actual; falta
-    una serie histórica compatible o el recuento diluido de períodos comparables.
+  inputs: {}
+  limitations: Faltan acciones diluidas o acciones en circulación históricas para
+    dos períodos comparables y una URL confiable que respalde esos datos.
   metric: dilution_yoy_pct
-  period_end: '2026-09-30'
-  sources:
-  - name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/NGG/statistics/
+  period_end: null
+  sources: []
   status: unavailable
   unit: percent
   value: null
@@ -210,7 +244,7 @@ ratios_investigados:
   unit: percent
   value: null
 research_input_snapshot:
-  analysis_as_of_date: '2026-11-20'
+  analysis_as_of_date: '2026-12-02'
   business_model: National Grid plc engages in the transmission and distribution of
     electricity and gas. It operates through UK Electricity Transmission, UK Electricity
     Distribution, New England, New York, National Grid Ventures, and Other segments.
@@ -227,13 +261,161 @@ research_input_snapshot:
     in 1990 and is headquartered in London, the United Kingdom.
   capital_allocation: N/A
   ceo_tenure: 0
-  current_price: 83.94999694824219
-  current_price_as_of_date: '2026-10-30'
+  current_price: 81.3499984741211
+  current_price_as_of_date: '2026-12-01'
   current_price_source: yfinance
   debt_maturity_profile: N/A
   debt_to_equity: 0.0132
   excess_return_roic_wacc: null
-  existing_wiki: ''
+  existing_wiki: "## 1. Visión General de la Compañía\n\nNational Grid plc (NGG) opera\
+    \ redes de transmisión y distribución de electricidad y gas en el Reino Unido\
+    \ y el noreste de Estados Unidos. Su actividad consiste en planificar, financiar,\
+    \ construir, operar y mantener infraestructura energética. Atiende a hogares,\
+    \ empresas e industrias.\n\nEl negocio combina activos de red regulados con actividades\
+    \ de ventures. La información disponible describe una industria intensiva en capital,\
+    \ en la que las inversiones pueden destinarse a renovar redes, conectar generación\
+    \ y responder a la electrificación. No se proporcionaron fuentes primarias ni\
+    \ fechas para verificar de forma independiente esta descripción.\n\nCompañías\
+    \ del mismo sector mencionadas en la información de entrada: [[CEG]] y [[NEE]].\n\
+    \n## 2. Modelo de Negocio y Posición Competitiva\n\n**Drivers de ingresos señalados\
+    \ en la investigación**\n- Operación de redes de transmisión y distribución de\
+    \ electricidad y gas.\n- Inversión y desarrollo de infraestructura energética.\n\
+    - Exposición a marcos regulatorios que determinan tarifas, incentivos y retornos\
+    \ permitidos.\n\n**Moat y posición competitiva — valoración provisional**\n\n\
+    La evaluación AOIF caracteriza el moat como amplio y la posición competitiva como\
+    \ líder. La justificación propuesta es que las redes son activos esenciales, costosos\
+    \ de duplicar y asociados a territorios definidos. Estas son evaluaciones de investigación,\
+    \ no hechos respaldados aquí por fuentes independientes.\n\nLa regulación puede\
+    \ proteger la posición de los operadores establecidos, pero también limita sus\
+    \ retornos y los expone a cambios en tarifas, incentivos, límites de rentabilidad\
+    \ y requisitos de calidad. No hay datos suficientes para evaluar la ventaja competitiva\
+    \ por segmento, la eficiencia relativa frente a pares o la rentabilidad de nuevas\
+    \ inversiones. [[CEG]] y [[NEE]] son referencias sectoriales para futuras comparaciones,\
+    \ no comparables analizados en esta entrada.\n\n## 3. Perfil Financiero\n\nLas\
+    \ cifras siguientes se reproducen de los outputs de investigación. Salvo donde\
+    \ se indica una fecha concreta, no se especifican fuente primaria, definición\
+    \ contable o periodo comparable; deben tratarse como datos reportados por esos\
+    \ outputs y no como cifras verificadas independientemente.\n\n| Métrica | Valor\
+    \ reportado | Periodo / fecha | Observación |\n|---|---:|---|---|\n| Crecimiento\
+    \ de ingresos | 6,07% | No especificado | AOIF no detalla la base de cálculo ni\
+    \ la serie de ingresos. |\n| Margen operativo | 31,02% | No especificado | Definición\
+    \ y periodo no especificados. |\n| ROIC | 4,12% | No especificado | Sin metodología,\
+    \ periodo ni coste de capital asociado. |\n| EV/EBITDA | 13,97× | No especificado\
+    \ | Sin fecha de precio ni definición de EBITDA. |\n| PER | 15,54× | No especificado\
+    \ | Sin fecha de referencia ni definición de beneficio. |\n| FCF yield | 0% |\
+    \ No especificado | No se aporta metodología. |\n| FCF TTM | −USD 2.850 millones\
+    \ | 30-09-2026 | Reportado en DDD; moneda y convención deben confirmarse. |\n\
+    | Current ratio | 0,62 | 30-09-2026 | No cruza el umbral configurado de 0,5. |\n\
+    | Crecimiento de FCF | No disponible | Hasta 30-09-2026 | No calculado: los periodos\
+    \ disponibles son negativos y no hay dos periodos positivos comparables. |\n|\
+    \ CAGR de ingresos a 3 años | No disponible | Periodo terminado el 31-03-2026\
+    \ | No calculado por falta de referencias explícitas a los inputs. |\n| Dilución\
+    \ interanual | No disponible | No especificado | Faltan series comparables de\
+    \ acciones diluidas o en circulación. |\n\nEl DDD también describe deuda neta\
+    \ histórica negativa bajo la convención de caja menos deuda y un aumento reportado\
+    \ de deuda, pero no ofrece importes, fechas comparables ni conciliación. Por tanto,\
+    \ no puede establecerse aquí la evolución de la deuda ni su relación con el FCF.\n\
+    \nEl FCF negativo puede aumentar la dependencia de financiación externa, pero\
+    \ por sí solo no demuestra una restricción financiera. No se dispone de un desglose\
+    \ del gasto de inversión financiado con caja operativa, deuda o emisión de acciones.\
+    \ La clasificación AOIF de tendencia financiera como “estable” debe interpretarse\
+    \ junto con el FCF TTM negativo y sin asumir que ambos outputs utilizan periodos\
+    \ o metodologías comparables.\n\n## 4. Management y Gobierno Corporativo\n\nLa\
+    \ evaluación AOIF califica provisionalmente la calidad del management como buena,\
+    \ la asignación de capital como neutral y el alineamiento de insiders como débil.\
+    \ El propio output señala que faltan datos sobre compensación, propiedad accionarial\
+    \ de directivos y resultados frente a objetivos.\n\nNo se proporcionaron nombres\
+    \ de ejecutivos, composición del board, historial de asignación de capital, estructura\
+    \ de incentivos ni datos de insider ownership. En consecuencia, estas calificaciones\
+    \ no bastan para concluir sobre la calidad del liderazgo o el alineamiento con\
+    \ accionistas.\n\n## 5. Tesis de Inversión\n\n**Caso alcista — hipótesis, no conclusión\
+    \ verificada**\n\n- La operación de redes esenciales y costosas de duplicar podría\
+    \ sostener una posición competitiva duradera en los territorios donde opera, según\
+    \ la evaluación cualitativa AOIF.\n- Los marcos regulados podrían proporcionar\
+    \ un mecanismo para recuperar inversiones y obtener retornos permitidos; la información\
+    \ disponible no cuantifica esos retornos ni confirma que sean suficientes.\n-\
+    \ La renovación de redes, la conexión de generación y la electrificación son áreas\
+    \ de inversión señaladas como relevantes para la industria.\n- AOIF reporta un\
+    \ margen operativo de 31,02% y un crecimiento de ingresos de 6,07%, aunque no\
+    \ aporta periodos, metodología ni fuentes que permitan evaluar su persistencia.\n\
+    - La exposición a Reino Unido y Estados Unidos ofrece presencia en más de una\
+    \ geografía, pero no se dispone de un desglose que permita evaluar la diversificación\
+    \ económica efectiva.\n\n**Límite de la tesis:** no hay evidencia suficiente para\
+    \ determinar los retornos incrementales sobre el capital, la rentabilidad de los\
+    \ proyectos o la capacidad de financiar el plan de inversión sin deteriorar el\
+    \ balance.\n\n## 6. Riesgos y Contra-Tesis\n\n- **Financiación y flujo de caja:**\
+    \ el FCF TTM reportado fue de −USD 2.850 millones al 30-09-2026. Si el déficit\
+    \ persiste, podría aumentar la dependencia de deuda, emisión de acciones u otras\
+    \ fuentes de financiación. No se conocen los vencimientos, el coste de financiación\
+    \ ni el plan de financiación del capex.\n- **Deuda:** DDD señala un aumento de\
+    \ deuda reportado, pero no aporta cifras comparables. Esto limita la evaluación\
+    \ del apalancamiento y de la capacidad de servicio de deuda.\n- **Regulación:**\
+    \ cambios en tarifas, incentivos, límites de retorno o requisitos de calidad podrían\
+    \ afectar los retornos de la red. AOIF evalúa este riesgo como de impacto alto\
+    \ y probabilidad media; es una estimación cualitativa no acompañada por evidencia\
+    \ cuantitativa.\n- **Retornos de inversión:** la evidencia no contiene métricas\
+    \ verificables de retorno sobre capital por proyecto o segmento. No puede concluirse\
+    \ que el crecimiento de la red vaya a producir retornos incrementales sostenibles.\n\
+    - **Deterioro de la tesis:** el FCF negativo y el aumento de deuda reportado podrían\
+    \ contrarrestar los beneficios potenciales de una base de activos esenciales.\n\
+    \n**Falsadores propuestos por DDD**\n1. Un FCF comparable positivo y sostenido,\
+    \ acompañado por una reducción de la deuda neta, debilitaría la hipótesis de financiación\
+    \ restrictiva.\n2. Evidencia de retornos sobre capital inferiores al coste de\
+    \ financiación, o de deterioro regulatorio, debilitaría la tesis de inversión.\n\
+    \n## 7. Catalizadores y Timeline\n\n| Fecha / hito | Catalizador o seguimiento\
+    \ | Impacto potencial |\n|---|---|---|\n| 30-09-2026 | Base de comparación para\
+    \ contrastar futuros estados financieros con el FCF TTM reportado de −USD 2.850\
+    \ millones. | Un FCF comparable positivo y sostenido, especialmente junto con\
+    \ menor deuda, podría reducir las preocupaciones de financiación. |\n| 20-11-2026\
+    \ | Consenso de analistas reportado: objetivo medio de USD 91,77 y rango de USD\
+    \ 73,40–100,00. | Proporciona referencias de consenso, no validación de valor\
+    \ intrínseco ni garantía de resultados. |\n| Sin fecha específica | Seguimiento\
+    \ del FCF, la deuda neta y el coste de financiación. | Permitiría evaluar la capacidad\
+    \ de financiar inversiones y sus implicaciones para el balance. |\n| Sin fecha\
+    \ específica | Seguimiento del avance, presupuesto y retornos regulatorios de\
+    \ proyectos de redes. | Permitiría contrastar si la inversión se convierte en\
+    \ retornos adecuados. |\n\nDDD no identifica un catalizador fechado. Los extremos\
+    \ del rango de objetivos se usan como anclas de escenarios, no como pronósticos\
+    \ propios ni resultados garantizados.\n\n## 8. Marco de Valoración\n\nAOIF informa\
+    \ PER de 15,54×, EV/EBITDA de 13,97× y FCF yield de 0%, pero no incluye fechas\
+    \ de referencia, metodología completa ni datos suficientes para recalcularlos.\
+    \ AOIF indica expresamente que no puede estimar con rigor el valor intrínseco\
+    \ por falta de precio y fecha de referencia, flujos de caja normalizados y otros\
+    \ supuestos.\n\nPara una empresa de redes intensiva en capital, una valoración\
+    \ útil debería considerar flujos de caja de largo plazo, inversión de mantenimiento\
+    \ y crecimiento, coste de financiación y retornos permitidos bajo los marcos regulatorios.\
+    \ Los datos disponibles no permiten fijar esos supuestos ni calcular un valor\
+    \ intrínseco o margen de seguridad.\n\n**Referencias de escenarios de analistas,\
+    \ no valoración intrínseca**  \nFecha de observación: 20-11-2026. Horizonte indicado:\
+    \ 20-11-2027. Moneda: USD.\n\n| Escenario | Precio objetivo observado | Interpretación\
+    \ |\n|---|---:|---|\n| Bajista | USD 73,40 | Extremo bajo del rango de objetivos\
+    \ de analistas. |\n| Alcista | USD 100,00 | Extremo alto del rango de objetivos\
+    \ de analistas. |\n| Consenso medio | USD 91,77 | Consenso reportado; no se proporciona\
+    \ método de valoración. |\n\nDDD advierte que las fechas de observación de cotización\
+    \ y objetivos difieren y que no se dispone de un método de valoración verificable.\
+    \ Por ello, no se puede inferir un retorno esperado fiable ni una oportunidad\
+    \ de valoración a partir de estas referencias.\n\n## 9. Preguntas Abiertas y Agenda\
+    \ de Investigación\n\n1. ¿Cuáles son los retornos incrementales sobre capital\
+    \ y el rendimiento esperado de los proyectos de redes?\n2. ¿Qué parte del gasto\
+    \ de inversión se financia con caja operativa, deuda o emisión de acciones?\n\
+    3. ¿Cuál es la evolución comparable del FCF por ejercicio y en los últimos periodos\
+    \ TTM, y qué parte responde a inversión discrecional, mantenimiento o movimientos\
+    \ de capital circulante?\n4. ¿Cuáles son los importes, vencimientos, tipos y costes\
+    \ efectivos de la deuda, y cómo se concilian con la deuda neta reportada?\n5.\
+    \ ¿Qué retornos están permitidos por segmento y marco regulatorio, y cómo se comparan\
+    \ con los retornos efectivamente obtenidos?\n6. ¿Cómo se distribuyen ingresos,\
+    \ beneficios, activos, inversión y deuda entre Reino Unido, Estados Unidos y ventures?\n\
+    7. ¿Cuál es la metodología y el periodo detrás del crecimiento de ingresos de\
+    \ 6,07%, margen operativo de 31,02%, ROIC de 4,12%, PER de 15,54× y EV/EBITDA\
+    \ de 13,97× reportados por AOIF?\n8. ¿Cuál es la cotización de referencia, su\
+    \ fecha y la metodología usada para el consenso de USD 91,77 y su rango?\n9. ¿Cómo\
+    \ han evolucionado el número de acciones, la dilución y la remuneración de los\
+    \ ejecutivos?\n10. ¿Qué composición tiene el board y qué métricas se usan para\
+    \ evaluar objetivos de management y asignación de capital?\n\n**Estado de investigación:**\
+    \ RESEARCH_REQUIRED según DDD. La recomendación AOIF permanece como `PENDIENTE_DECISION_BOARD`;\
+    \ no constituye una decisión de compra o venta.\n\n---\n\n## Related Companies\n\
+    \n- **Same Sector**: [[CEG|Constellation Energy Corporation]], [[NEE|NextEra Energy,\
+    \ Inc.]]\n- **Same Industry**: [[NEE|NextEra Energy, Inc.]]"
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": null, "field_sources": {"analyst_consensus":
     ["stockanalysis.com"], "beta_5y": ["stockanalysis.com"], "capex_history": ["stockanalysis.com"],
@@ -266,7 +448,7 @@ research_input_snapshot:
     ["stockanalysis.com"], "shares_outstanding": ["stockanalysis.com"], "short_pct_of_float":
     ["stockanalysis.com"], "short_ratio": ["stockanalysis.com"], "total_debt_history":
     ["stockanalysis.com"], "volume_avg": ["stockanalysis.com"]}, "observations": {},
-    "observed_at": "2026-11-20T20:25:49.016084+00:00", "period_end": "2026-09-30",
+    "observed_at": "2026-12-02T14:25:53.221396+00:00", "period_end": "2026-09-30",
     "sources_used": ["stockanalysis.com"]}'
   geography: ''
   insider_ownership: 0
@@ -411,107 +593,113 @@ research_input_snapshot:
         unit: null
     validated_metric_observations: {}
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    100.0, "low": 73.4, "mean": 91.77, "median": 91.77, "observed_at": "2026-11-20T17:25:52.130233-03:00",
-    "sources": [{"as_of_date": "2026-11-20", "name": "stockanalysis", "observed_at":
-    "2026-11-20T17:25:52.130233-03:00", "observed_date": "2026-11-20", "target_price":
+    100.0, "low": 73.4, "mean": 91.77, "median": 91.77, "observed_at": "2026-12-02T11:25:56.262449-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T11:25:56.262449-03:00", "observed_date": "2026-12-02", "target_price":
     91.77, "url": "https://stockanalysis.com/stocks/ngg/forecast/"}, {"as_of_date":
-    "2026-11-20", "name": "yfinance", "observed_at": "2026-11-20T17:25:52.130233-03:00",
-    "observed_date": "2026-11-20", "target_price": 91.77, "url": "https://finance.yahoo.com/quote/NGG/"}]},
-    "current_quote": {"as_of_date": "2026-10-30", "currency": "USD", "price": 83.94999694824219,
-    "sources": [{"as_of_date": "2026-10-30", "name": "yfinance", "url": "https://finance.yahoo.com/quote/NGG/"}]}}'
+    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T11:25:56.262449-03:00",
+    "observed_date": "2026-12-02", "target_price": 91.77, "url": "https://finance.yahoo.com/quote/NGG/"}]},
+    "current_quote": {"as_of_date": "2026-12-01", "currency": "USD", "price": 81.3499984741211,
+    "sources": [{"as_of_date": "2026-12-01", "name": "yfinance", "url": "https://finance.yahoo.com/quote/NGG/"}]}}'
   sector: Utilities
   ticker: NGG
 research_trigger:
-  discovery_snapshot_hash: 3875afdfd5251b1424f3e8f4445265aad8097d3c71bf1f66a21b3fb652518d90
+  discovery_snapshot_hash: 18b27b992c4accc9aab879f85b28de24e9be6997ab9ac32f905eb1b439819140
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: 01de9a5570a07c6102b115882d6022ab6a5e90d162245ec45f7bef334dfa77b4
+    sha256: 5cb9825036068b89083e818a2c55e63cf9d22b9b40b014f1e40f6f8cb64fd73b
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   trigger_type: monthly
-  triggered_at: '2026-11-20T17:26:21.000262-03:00'
+  triggered_at: '2026-12-02T11:26:24.072353-03:00'
 resumen_ejecutivo: ''
 risk_flags:
-- assessment_note: Observación para Assessment, no decisión de compra.
-  metric: current_ratio
-  observation: 0.62 al 2026-09-30; no cruza el umbral configurado.
+- metric: current_ratio
+  observation: 0,62 al 2026-09-30; no cruza el umbral configurado.
+  source:
+    name: StockAnalysis
+    url: https://stockanalysis.com/stocks/NGG/statistics/
   threshold: below 0.5
-- assessment_note: No se puede evaluar el umbral.
-  metric: dilution_yoy_pct
-  observation: No disponible; faltan acciones diluidas o acciones en circulación históricas
-    comparables.
-  threshold: above 10 percent
-- assessment_note: Verificar el dato antes de interpretarlo.
-  metric: interest_coverage
-  observation: 0 reportado al 2026-09-30; definición y datos subyacentes no aclarados.
-  threshold: below 2.0x
-- assessment_note: No se evalúa el umbral.
-  metric: negative_fcf_runway_months
-  observation: No calculable; faltan caja y FCF con unidades y períodos compatibles
-    para burn mensual.
+- metric: interest_coverage
+  observation: El proveedor reporta 0 al 2026-09-30; es una observación que requiere
+    validación, pues no se aportan EBIT e interés compatibles para recalcularla.
+  source:
+    name: StockAnalysis
+    url: https://stockanalysis.com/stocks/NGG/statistics/
+  threshold: below 2.0
+- metric: net_debt_ebitda
+  observation: 'No evaluable: las unidades de deuda y efectivo no son verificablemente
+    compatibles con EBITDA.'
+  source:
+    name: StockAnalysis
+    url: https://stockanalysis.com/stocks/ngg/financials/
+  threshold: above 4.0
+- metric: dilution_yoy_pct
+  observation: No evaluable por falta de historial de acciones diluidas o acciones
+    en circulación.
+  threshold: above 10%
+- metric: share_count_cagr_3y_pct
+  observation: No evaluable por falta de historial de acciones en períodos comparables.
+  threshold: above 5%
+- metric: negative_fcf_runway_months
+  observation: 'No evaluable: falta un saldo de caja con unidad compatible con el
+    FCF negativo y el cálculo requerido solo aplica con FCF negativo.'
   threshold: below 12 months
-- assessment_note: No se evalúa el umbral.
-  metric: net_debt_ebitda
-  observation: No disponible por incompatibilidad verificable de unidades y escala
-    entre inputs.
-  threshold: above 4.0x
-- assessment_note: No se evalúa el umbral.
-  metric: share_count_cagr_3y_pct
-  observation: No disponible; falta historial de acciones con fechas comparables.
-  threshold: above 5 percent
 scenario_analysis:
-  as_of_date: '2026-11-20'
+  as_of_date: '2026-12-02'
   currency: USD
-  horizon_date: '2027-11-20'
+  horizon_date: '2027-12-02'
   scenarios:
   - falsifiers:
-    - Una recuperación sostenida del FCF y una reducción de deuda neta debilitarían
-      esta lectura adversa.
+    - Evidencia posterior de mejora sostenida del FCF y financiación compatible con
+      la inversión.
+    - Actualización verificable que muestre retornos adecuados de los activos incorporados.
     id: BEAR
     key_assumptions:
-    - El desempeño financiero no mejora suficientemente para contrarrestar el FCF
-      TTM negativo reportado.
-    - El objetivo bajo observado sigue siendo una referencia relevante para el horizonte.
-    rationale: Ancla observada en el extremo bajo del rango de objetivos de analistas.
-      Es el resultado adverso plausible si el FCF negativo y el aumento de deuda neta
-      reportados pesan sobre la valoración; no es una estimación intrínseca propia.
+    - La cotización de escenario se mantiene anclada al extremo bajo observado, no
+      es una valoración intrínseca propia.
+    - El FCF negativo reportado y el apalancamiento siguen siendo preocupaciones relevantes
+      para el mercado.
+    rationale: 'Ancla observada: extremo bajo del rango de objetivos de analistas.
+      Es el resultado adverso plausible si persisten la presión de FCF y las necesidades
+      de financiación; el paquete no permite cuantificar ese efecto sobre el valor
+      intrínseco.'
     sources:
-    - as_of_date: '2026-11-20'
-      name: stockanalysis
+    - as_of_date: '2026-12-02'
+      name: StockAnalysis, consenso de objetivos
       url: https://stockanalysis.com/stocks/ngg/forecast/
     - as_of_date: '2026-09-30'
-      name: stockanalysis.com
-      url: https://stockanalysis.com/stocks/ngg/financials/
+      name: StockAnalysis, estadísticas financieras
+      url: https://stockanalysis.com/stocks/NGG/statistics/
     target_price: 73.4
   - falsifiers:
-    - La persistencia del FCF negativo junto con un mayor endeudamiento debilitaría
-      esta lectura favorable.
+    - Persistencia del FCF negativo sin una explicación convincente de financiación.
+    - Evidencia de que los proyectos no generan retornos adecuados o de que la deuda
+      continúa deteriorándose.
     id: BULL
     key_assumptions:
-    - La operación de redes descrita en el resumen sostiene el crecimiento y mejora
-      la generación de caja.
-    - El objetivo alto observado sigue siendo una referencia relevante para el horizonte.
-    rationale: Ancla observada en el extremo alto del rango de objetivos de analistas.
-      Representa el mejor resultado plausible dentro de ese rango si la inversión
-      en redes se traduce en mejores flujos y la deuda no impide capturar valor; no
-      es una estimación intrínseca propia.
+    - La cotización de escenario se mantiene anclada al extremo alto observado, no
+      es una valoración intrínseca propia.
+    - La inversión en redes se traduce en crecimiento y retornos adecuados, supuesto
+      aún no validado por la evidencia suministrada.
+    rationale: 'Ancla observada: extremo alto del rango de objetivos de analistas.
+      Es el resultado favorable plausible si el mercado reconoce una ejecución eficaz
+      de la expansión de redes y una trayectoria financiera más sólida; el paquete
+      no prueba que esos resultados vayan a ocurrir.'
     sources:
-    - as_of_date: '2026-11-20'
-      name: stockanalysis
+    - as_of_date: '2026-12-02'
+      name: StockAnalysis, consenso de objetivos
       url: https://stockanalysis.com/stocks/ngg/forecast/
-    - as_of_date: '2026-09-30'
-      name: stockanalysis.com
-      url: https://stockanalysis.com/stocks/ngg/financials/
     target_price: 100.0
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 58
+score_general: 52
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-11-20T17:25:52.130233-03:00'
+  calculado_at: '2026-12-02T11:25:56.262449-03:00'
   fuentes:
     stockanalysis: 91.77
     yfinance: 91.77
@@ -519,24 +707,27 @@ target_consensus:
   n_fuentes: 2
   promedio: 91.77
   source_references:
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-11-20T17:25:52.130233-03:00'
-    observed_date: '2026-11-20'
+    observed_at: '2026-12-02T11:25:56.262449-03:00'
+    observed_date: '2026-12-02'
     target_price: 91.77
     url: https://stockanalysis.com/stocks/ngg/forecast/
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: yfinance
-    observed_at: '2026-11-20T17:25:52.130233-03:00'
-    observed_date: '2026-11-20'
+    observed_at: '2026-12-02T11:25:56.262449-03:00'
+    observed_date: '2026-12-02'
     target_price: 91.77
     url: https://finance.yahoo.com/quote/NGG/
   target_high: 100.0
   target_low: 73.4
-tesis_inversion: National Grid opera redes de transmisión y distribución de electricidad
-  y gas en Reino Unido y Estados Unidos, según el resumen financiero. Una tesis favorable
-  depende de que la inversión en redes genere crecimiento y retornos adecuados; la
-  evidencia disponible no permite verificar retornos sobre capital, planes de inversión
-  ni penetración de mercado, mientras que el FCF TTM reportado es negativo.
+tesis_inversion: 'National Grid opera redes de transmisión y distribución en Reino
+  Unido y Estados Unidos, un modelo en el que la expansión de activos podría sostener
+  el crecimiento si la inversión se ejecuta y obtiene retornos adecuados. La evidencia
+  disponible no confirma esos retornos: el FCF reportado es negativo, la deuda neta
+  implícita es elevada y no se aportan datos de regulación, inversión prevista, coste
+  de capital ni retornos incrementales. La tesis depende de validar que la inversión
+  en redes produzca crecimiento financiable sin deteriorar la solvencia ni diluir
+  excesivamente a los accionistas.'
 ticker: NGG
 version: '3.0'

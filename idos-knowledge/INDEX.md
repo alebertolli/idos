@@ -7,7 +7,7 @@ aliases:
 
 # IDOS Company Index
 
-Total: 178 companies tracked
+Total: 179 companies tracked
 
 ## Basic Materials
 - 📄 [[AEM|Agnico Eagle Mines Limited]]
@@ -53,6 +53,7 @@ Total: 178 companies tracked
 - 📄 [[HD|The Home Depot, Inc.]]
 - 📄 [[HMC|Honda Motor Co., Ltd.]]
 - 📄 [[HOG|Harley-Davidson, Inc.]]
+- 📄 [[ORLY|O'Reilly Automotive, Inc.]]
 - 📄 [[RACE|Ferrari N.V.]]
 - 📄 [[ROST|Ross Stores, Inc.]]
 - 📄 [[SBUX|Starbucks Corporation]]

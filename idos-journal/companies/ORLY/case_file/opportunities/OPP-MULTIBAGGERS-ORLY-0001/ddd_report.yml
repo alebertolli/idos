@@ -1,106 +1,146 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - Ingresos crecientes y margen bruto estable son compatibles con continuidad operativa,
-    pero no prueban moat ni retornos atractivos sobre capital.
-  - La diferencia entre FCF FY 2025 y FCF TTM impide tratar la recuperación TTM como
-    una tendencia anual ya consolidada.
-  - StockAnalysis reporta ingresos TTM de USD 18,988 millones y margen bruto de 51.58%
-    al 2026-09-30.
-  - StockAnalysis reporta FCF TTM de USD 2,102 millones y deuda neta de USD 10,032
-    millones al 2026-09-30.
-  - YFinance reporta momentum de precio a 12 meses de -8.1045% y drawdown de 8.2224%
-    al 2026-12-01.
+  - La combinación de ingresos crecientes, margen bruto estable y FCF positivo es
+    compatible con una operación resiliente, pero no prueba moat ni retornos atractivos
+    sobre capital.
+  - El rango de objetivos de analistas ofrece anclas observadas para escenarios, pero
+    no valida por sí mismo el valor intrínseco.
+  - Ingresos TTM reportados de USD 18,988 millones, FCF TTM de 2,102 y margen bruto
+    TTM de 51.58%, todos al 2026-09-30; StockAnalysis, https://stockanalysis.com/stocks/orly/financials/.
+  - Cotización de USD 93.035 al 2026-12-01; Yahoo Finance, https://finance.yahoo.com/quote/ORLY/.
+  - Objetivo medio de analistas de USD 106.41 y rango USD 91–122 al 2026-12-02; StockAnalysis,
+    https://stockanalysis.com/stocks/orly/forecast/.
   preguntas_abiertas:
-  - ¿Cuál es el mercado direccionable, su penetración y la posición competitiva de
-    ORLY?
-  - ¿Qué retornos obtiene ORLY sobre el capital incremental y cómo se reinvierte el
-    flujo de caja?
-  - ¿Cómo se distribuye la deuda por vencimiento y cuál es el gasto por intereses
-    verificable?
-  - ¿Qué expectativas operativas están incorporadas en el precio y en los objetivos
-    de analistas?
-catalizadores_previos: &id001 []
+  - ¿Cuáles son los retornos sobre capital, el rendimiento de la reinversión y las
+    necesidades de capital de trabajo?
+  - ¿Cuál es el mercado direccionable, la penetración de ORLY y la dinámica competitiva
+    por geografía y canal?
+  - ¿Qué explica la cobertura de intereses reportada como 0 y cuáles son los términos
+    y vencimientos de la deuda?
+  - ¿Qué supuestos de beneficios y valoración respaldan los objetivos de analistas?
+catalizadores_previos: &id001
+- descripcion: ''
+  generated_at: '2026-12-01T18:20:28.978756-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MULTIBAGGERS-ORLY-0001
+  probabilidad_anterior: null
+- descripcion: ''
+  generated_at: '2026-12-01T18:20:28.978756-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MULTIBAGGERS-ORLY-0001
+  probabilidad_anterior: null
+- descripcion: ''
+  generated_at: '2026-12-01T18:20:28.978756-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MULTIBAGGERS-ORLY-0001
+  probabilidad_anterior: null
 clasificacion_oportunidad:
-  categoria: Investigación requerida; evidencia financiera parcial
-  justificacion: El paquete aporta métricas financieras y de mercado, pero no incluye
-    descripción del negocio, mercado direccionable, penetración, retornos sobre capital
-    ni datos de acciones históricas suficientes para evaluar toda la tesis.
+  categoria: Investigación requerida; calidad operativa aparente sólida, pero el paquete
+    no acredita el potencial multibagger.
+  justificacion: La puntuación de descubrimiento es 66.71 y el perfil es MULTIBAGGERS;
+    la evidencia financiera muestra crecimiento de ingresos y FCF positivo, pero no
+    aporta datos suficientes sobre retornos sobre capital, penetración del mercado
+    o valoración intrínseca.
 comparativa_catalizadores: []
 dominio_business_quality:
-  analisis: Los datos muestran margen bruto estable, ingresos crecientes y FCF positivo.
-    No hay evidencia suficiente en el paquete para juzgar el modelo de negocio, mercado
-    direccionable o penetración, moat, erosión competitiva, reinversión, retornos
-    sobre capital ni calidad del management y su asignación de capital.
-  rating: Incompleto
+  analisis: La compañía opera en repuestos y suministros automotrices en cuatro mercados
+    geográficos indicados en el resumen. Crecimiento de ingresos, margen bruto estable
+    y FCF positivo son evidencia favorable, pero no bastan para inferir moat, retornos
+    sobre capital, reinversión incremental rentable ni penetración del mercado; tampoco
+    se facilita información de gestión o asignación de capital.
+  rating: Calidad operativa potencialmente sólida; ventaja competitiva y retornos
+    sobre capital no validados.
 dominio_catalizadores:
-- catalizador: Crecimiento de ingresos
-  evidencia: Ingresos reportados de USD 18,988 millones TTM al 2026-09-30, frente
-    a USD 17,782 millones en FY 2025.
-  hito: Verificar si el crecimiento continúa en próximos períodos comparables.
-- catalizador: Margen bruto
-  evidencia: Margen bruto reportado de 51.58% TTM al 2026-09-30 y 51.59% en FY 2025.
-  hito: Comprobar su evolución con datos financieros posteriores.
-- catalizador: Flujo de caja libre
-  evidencia: FCF reportado de USD 2,102 millones TTM al 2026-09-30.
-  hito: Contrastar su conversión y crecimiento con períodos anuales comparables.
+- catalizador: Crecimiento de ingresos reciente.
+  evidencia: Ingresos TTM de USD 18,988 millones al 2026-09-30 frente a USD 17,782
+    millones en FY 2025.
+  fuente: StockAnalysis, estados financieros; URL de financieros.
+- catalizador: Recuperación del FCF TTM frente a FY 2025.
+  evidencia: FCF reportado de 2,102 en TTM al 2026-09-30 frente a 1,593 en FY 2025;
+    la comparación tiene distinta duración.
+  fuente: StockAnalysis, estados financieros; URL de financieros.
+- catalizador: La serie de margen bruto reportada ha sido estable en los períodos
+    proporcionados.
+  evidencia: Margen bruto de 51.58% TTM al 2026-09-30 y 51.59% en FY 2025.
+  fuente: StockAnalysis, estados financieros; URL de financieros.
 dominio_esg_supply_chain: {}
 dominio_financial_health: {}
 dominio_growth: {}
 dominio_management: {}
 dominio_riesgos:
-- evidencia: La deuda neta equivale aproximadamente a 2.35x EBITDA con datos al 2026-09-30;
-    el historial reportado muestra deuda neta creciente entre FY 2022 y el período
-    actual.
-  implicacion: La capacidad de servicio y la asignación futura de capital no pueden
-    evaluarse plenamente con la información suministrada.
-  riesgo: Apalancamiento
-- evidencia: El FCF reportado para FY 2025 cayó 21.37% frente al período anterior,
-    mientras el FCF TTM al 2026-09-30 creció 34.53% según la serie del proveedor.
-  implicacion: La variación entre períodos aconseja distinguir tendencia TTM de desempeño
-    anual.
-  riesgo: Conversión de resultados en caja
-- evidencia: El current ratio reportado al 2026-09-30 es 0.77x.
-  implicacion: El paquete no detalla vencimientos ni composición de activos y pasivos
-    corrientes.
-  riesgo: Liquidez corriente
-- evidencia: El proveedor reporta interest coverage de 0x al 2026-09-30.
-  implicacion: 'El valor requiere verificación: no se proporciona gasto por intereses
-    y no debe interpretarse como una medida validada de capacidad de pago.'
-  riesgo: Cobertura de intereses
+- evidencia: La serie de net cash fue negativa en USD 10,032 millones al 2026-09-30;
+    la cobertura de intereses reportada es 0.
+  fuente: StockAnalysis, estados financieros y estadísticas al 2026-09-30.
+  riesgo: El endeudamiento neto aumentó en la serie reportada y el paquete no explica
+    sus causas ni condiciones; la cobertura de intereses reportada requiere validación.
+- evidencia: Momentum de -8.10% para el período 2025-12-01/2026-12-01.
+  fuente: Yahoo Finance, historial de precios; período 2025-12-01/2026-12-01.
+  riesgo: El momentum de precio a 12 meses fue negativo, aunque el dato no demuestra
+    por sí mismo deterioro fundamental.
+- evidencia: No se proporcionan datos de participación, competencia, mix, elasticidad
+    o retornos sobre capital.
+  fuente: Limitación de cobertura del Research Intake Package y del resumen financiero.
+  riesgo: El paquete no permite evaluar la exposición a competencia, cambios tecnológicos,
+    sensibilidad cíclica ni erosión de márgenes.
 error_mercado:
-  catalizador_cambio: La evidencia financiera posterior al 2026-09-30 sobre ingresos,
-    márgenes y flujo de caja podría cambiar la lectura; el paquete no identifica fechas
-    de próximos eventos.
-  conclusion_error_valoracion: 'No se valida un error de valoración: faltan expectativas
-    operativas comparables y un método de valoración con inputs fechados.'
-  consenso_actual: El consenso de precio objetivo reportado es USD 106.41, con rango
-    USD 91–122; la cotización reportada es USD 93.035 al 2026-12-01. Son referencias
-    observadas, no valoraciones intrínsecas.
-  hipotesis_contraria: La cotización y el consenso pueden no reflejar una desaceleración
-    o deterioro del flujo de caja libre; el paquete no aporta estimaciones de crecimiento,
-    expectativas incorporadas ni valoración fundamental para comprobarlo.
-  razonamiento: El precio cayó 8.1045% en los 12 meses hasta 2026-12-01, mientras
-    el consenso medio reportado supera la cotización; ni ese movimiento ni el consenso
-    demuestran infravaloración.
-generated_at: '2026-12-01T18:20:28.978756-03:00'
+  catalizador_cambio: Resultados financieros posteriores que muestren continuidad
+    o deterioro del crecimiento de ingresos y del FCF podrían cambiar la lectura;
+    no se aportan fechas de próximos eventos.
+  conclusion_error_valoracion: 'No se puede validar un error de valoración: los objetivos
+    de analistas son anclas observadas, no una valoración intrínseca independiente.'
+  consenso_actual: La cotización observada fue USD 93.04 al 2026-12-01; el consenso
+    de precio objetivo observado fue USD 106.41, con rango USD 91–122 al 2026-12-02.
+  hipotesis_contraria: El precio objetivo bajo de USD 91 sugiere que el consenso contempla
+    un escenario menos favorable, pero el paquete no documenta qué expectativas de
+    ventas, márgenes o múltiplo lo sustentan.
+  razonamiento: La cotización está dentro del rango de objetivos observado. El paquete
+    no incluye estimaciones de consenso de beneficios, múltiplos ni un método de valoración
+    defendible para determinar si el mercado está equivocado.
+generated_at: '2026-12-02T11:33:22.676024-03:00'
 integridad_tesis: {}
 opinion_valoracion: ''
 opp_id: OPP-MULTIBAGGERS-ORLY-0001
 prompt_inputs:
-  business_model: ''
+  business_model: O'Reilly Automotive, Inc., together with its subsidiaries, operates
+    as a retailer and supplier of automotive aftermarket parts, tools, supplies, equipment,
+    and accessories in the United States, Puerto Rico, Mexico, and Canada. The company
+    offers new and remanufactured automotive hard parts and maintenance items, such
+    as alternators, batteries, brake system components, belts, chassis parts, driveline
+    parts, engine parts, fuel pumps, hoses, starters, temperature control, water pumps,
+    antifreeze, appearance products, engine additives, filters, fluids, lighting products,
+    and oil and wiper blades; and accessories, including floor mats, seat covers,
+    and truck accessories. It also provides auto body paint and related materials,
+    automotive tools, and professional service provider service equipment. In addition,
+    the company offers enhanced services and programs consisting of used oil, oil
+    filter, and battery recycling; battery, wiper, and bulb replacement; battery diagnostic
+    testing; electrical and module testing; check engine light code extraction; loaner
+    tool program; referrals to trusted local repair shops; drum and rotor resurfacing;
+    custom hydraulic hoses; and professional paint shop mixing and related materials.
+    It offers its products to do-it-yourself and professional service providers for
+    domestic and imported automobiles, vans, and trucks. It offers its products under
+    the BesTest, BrakeBest, Cartek, Import Direct, MasterPro, MicroGard, Murray, Omnispark,
+    O'Reilly Auto Parts, Precision, PowerTorque, SuperStart, Syntec, and Ultima brand
+    names. O'Reilly Automotive, Inc. was founded in 1957 and is headquartered in Springfield,
+    Missouri.
   ceo_tenure: 0
   debt_to_equity: 0
   fcf_adjusted: null
   insider_ownership: 0
-  name: ORLY
+  name: O'Reilly Automotive, Inc.
   operating_margin: 19.57
-  pe_ratio: 28.5
+  pe_ratio: 28.44
   products: ''
   revenue: 18990000000.0
   revenue_growth: 8.73
   roic: 36.38
-  sector: ''
+  sector: Consumer Cyclical
   ticker: ORLY
 ratios_investigados:
 - limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
@@ -108,33 +148,31 @@ ratios_investigados:
   metric: revenue_cagr_3y_pct
   period_end: '2025-12-31'
   sources:
-  - name: stockanalysis.com
+  - name: StockAnalysis
     url: https://stockanalysis.com/stocks/orly/financials/
   status: unavailable
   unit: percent
   value: null
-- formula: FCF growth reportado por el proveedor; no se recalcula
+- formula: FCF growth TTM reportado por la fuente; el paquete no especifica una fórmula
+    adicional para este dato reportado.
   inputs:
-    fcf_growth_history:
-      FY 2025: -21.37
-  limitations: Se reporta el crecimiento publicado para FY 2025; el paquete no especifica
-    en ese campo el período base usado por el proveedor.
+    fcf_growth_history: 34.53
+  limitations: Dato reportado para TTM al 2026-09-30; no se reconstruye la comparación
+    subyacente ni se trata como crecimiento FY interanual.
   metric: fcf_growth_pct
-  period_end: '2025-12-31'
+  period_end: '2026-09-30'
   sources:
-  - name: stockanalysis.com
+  - name: StockAnalysis
     url: https://stockanalysis.com/stocks/orly/financials/
   status: reported
   unit: percent
-  value: -21.37
+  value: 34.53
 - limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
     a sus inputs de evidencia.
   metric: fcf_conversion_pct
   period_end: '2026-09-30'
   sources:
-  - name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/ORLY/statistics/
-  - name: stockanalysis.com
+  - name: StockAnalysis
     url: https://stockanalysis.com/stocks/orly/financials/
   status: unavailable
   unit: percent
@@ -144,9 +182,9 @@ ratios_investigados:
   metric: net_debt_ebitda
   period_end: '2026-09-30'
   sources:
-  - name: stockanalysis.com
+  - name: StockAnalysis
     url: https://stockanalysis.com/stocks/orly/financials/
-  - name: stockanalysis.com
+  - name: StockAnalysis
     url: https://stockanalysis.com/stocks/ORLY/statistics/
   status: unavailable
   unit: x
@@ -154,12 +192,13 @@ ratios_investigados:
 - formula: (diluted_shares_t / diluted_shares_t-1) - 1
   inputs:
     shares_outstanding: 802050000
-  limitations: Sólo se proporciona shares outstanding para un período; falta el dato
-    comparable del período anterior o una serie histórica de acciones diluidas.
+  limitations: Sólo está disponible el conteo actual de acciones; faltan acciones
+    diluidas o en circulación de un período comparable anterior y una serie histórica
+    verificable.
   metric: dilution_yoy_pct
   period_end: '2026-09-30'
   sources:
-  - name: stockanalysis.com
+  - name: StockAnalysis
     url: https://stockanalysis.com/stocks/ORLY/statistics/
   status: unavailable
   unit: percent
@@ -195,8 +234,28 @@ ratios_investigados:
   unit: percent
   value: null
 research_input_snapshot:
-  analysis_as_of_date: '2026-12-01'
-  business_model: ''
+  analysis_as_of_date: '2026-12-02'
+  business_model: O'Reilly Automotive, Inc., together with its subsidiaries, operates
+    as a retailer and supplier of automotive aftermarket parts, tools, supplies, equipment,
+    and accessories in the United States, Puerto Rico, Mexico, and Canada. The company
+    offers new and remanufactured automotive hard parts and maintenance items, such
+    as alternators, batteries, brake system components, belts, chassis parts, driveline
+    parts, engine parts, fuel pumps, hoses, starters, temperature control, water pumps,
+    antifreeze, appearance products, engine additives, filters, fluids, lighting products,
+    and oil and wiper blades; and accessories, including floor mats, seat covers,
+    and truck accessories. It also provides auto body paint and related materials,
+    automotive tools, and professional service provider service equipment. In addition,
+    the company offers enhanced services and programs consisting of used oil, oil
+    filter, and battery recycling; battery, wiper, and bulb replacement; battery diagnostic
+    testing; electrical and module testing; check engine light code extraction; loaner
+    tool program; referrals to trusted local repair shops; drum and rotor resurfacing;
+    custom hydraulic hoses; and professional paint shop mixing and related materials.
+    It offers its products to do-it-yourself and professional service providers for
+    domestic and imported automobiles, vans, and trucks. It offers its products under
+    the BesTest, BrakeBest, Cartek, Import Direct, MasterPro, MicroGard, Murray, Omnispark,
+    O'Reilly Auto Parts, Precision, PowerTorque, SuperStart, Syntec, and Ultima brand
+    names. O'Reilly Automotive, Inc. was founded in 1957 and is headquartered in Springfield,
+    Missouri.
   capital_allocation: N/A
   ceo_tenure: 0
   current_price: 93.03500366210938
@@ -205,7 +264,328 @@ research_input_snapshot:
   debt_maturity_profile: N/A
   debt_to_equity: 0
   excess_return_roic_wacc: null
-  existing_wiki: ''
+  existing_wiki: '## 1. Visión General de la Compañía
+
+
+    O’Reilly Automotive, Inc. (ORLY) es una compañía minorista y distribuidora de
+    repuestos, herramientas y accesorios automotrices. Atiende tanto a clientes que
+    realizan reparaciones por cuenta propia (DIY) como a talleres y otros clientes
+    profesionales que requieren disponibilidad y suministro frecuente.
+
+
+    Su cadena de valor comprende la adquisición de productos de fabricantes y proveedores,
+    el almacenamiento y la distribución mediante centros de distribución y tiendas,
+    y la venta a sus clientes. La información disponible no especifica la geografía
+    de operación ni aporta detalles sobre su presencia por país o región.
+
+
+    | Aspecto | Descripción |
+
+    |---|---|
+
+    | Sector | Venta y distribución de repuestos automotrices |
+
+    | Clientes | Consumidores DIY y clientes profesionales |
+
+    | Productos principales | Repuestos y componentes; aceites, fluidos y productos
+    de mantenimiento |
+
+    | Canales e infraestructura | Tiendas y centros de distribución |
+
+    | Geografía | No especificada en la evidencia disponible |
+
+
+    ## 2. Modelo de Negocio y Posición Competitiva
+
+
+    Los ingresos dependen de la demanda de mantenimiento y reparación de vehículos,
+    el surtido disponible, la frecuencia de compra y la capacidad de servir con rapidez
+    a clientes DIY y profesionales. La evidencia describe una propuesta basada en
+    la escala de la red de tiendas y distribución, la disponibilidad de inventario
+    y la rapidez de entrega a talleres.
+
+
+    El análisis de investigación clasifica a ORLY como líder y estima un moat estrecho.
+    La posible ventaja competitiva se atribuye a escala, disponibilidad y servicio;
+    no se proporcionan datos comparativos de participación de mercado, costes, precios
+    o retención que permitan verificar la magnitud y durabilidad de esa ventaja.
+
+
+    La demanda del sector se apoya en un parque automotor amplio y envejecido, aunque
+    puede variar con las condiciones económicas y de uso de los vehículos. Entre los
+    riesgos competitivos señalados están la presión sobre precios, surtido y servicio
+    por parte de otros distribuidores y canales digitales. No se identificaron compañías
+    comparables concretas en la lista sectorial proporcionada; por ello, no se añaden
+    [[wikilinks]] a competidores.
+
+
+    ## 3. Perfil Financiero
+
+
+    Las métricas siguientes son las reportadas en los inputs de investigación. Las
+    cifras con fecha TTM corresponden al periodo terminado el 30 de septiembre de
+    2026. Los materiales no incluyen referencias primarias completas para todas las
+    métricas; deben tratarse como datos reportados por el proveedor, no como cifras
+    verificadas independientemente.
+
+
+    | Métrica | Valor reportado | Periodo / fecha | Observación |
+
+    |---|---:|---|---|
+
+    | Ingresos | USD 18.988 millones | TTM al 30-09-2026 | Frente a USD 17.782 millones
+    en FY 2025 |
+
+    | Crecimiento de ingresos | 8,73% | Periodo no precisado en el input AOIF | La
+    base y el intervalo de cálculo no están detallados |
+
+    | Margen bruto | 51,58% | TTM al 30-09-2026 | 51,59% en FY 2025 |
+
+    | Margen operativo | 19,57% | Periodo no precisado en el input AOIF | No se aporta
+    serie histórica |
+
+    | ROIC | 36,38% | Periodo no precisado en el input AOIF | No se especifica metodología
+    de cálculo |
+
+    | Crecimiento de FCF | −21,37% | FY 2025 | El periodo base de comparación no está
+    especificado |
+
+    | FCF | Positivo | TTM al 30-09-2026 | El paquete reporta un crecimiento TTM de
+    34,53% frente al periodo comparable, sin cifra absoluta |
+
+    | Deuda neta / EBITDA | Aproximadamente 2,35x | Al 30-09-2026 | Indicador reportado;
+    no se aporta desglose de deuda |
+
+    | Current ratio | 0,77x | Al 30-09-2026 | No alcanza el umbral de alerta indicado
+    de menos de 0,5x |
+
+    | PER | 28,5x | Fecha de valoración no detallada | Métrica reportada en AOIF |
+
+    | EV/EBITDA | 19,82x | Fecha de valoración no detallada | Métrica reportada en
+    AOIF |
+
+    | FCF yield | 0% | Fecha de valoración no detallada | No se aportan inputs para
+    validar el cálculo |
+
+
+    La lectura general de los inputs es de ingresos crecientes y margen bruto estable.
+    Sin embargo, el descenso del FCF reportado para FY 2025 y el crecimiento positivo
+    del FCF TTM no son periodos directamente intercambiables: con la evidencia disponible
+    no se puede concluir que la recuperación TTM constituya una tendencia anual consolidada.
+
+
+    El paquete señala apalancamiento neto de aproximadamente 2,35x EBITDA. No incluye
+    calendario de vencimientos, coste de financiación, efectivo disponible ni detalle
+    de la asignación de capital, por lo que no permite evaluar de forma completa la
+    flexibilidad financiera.
+
+
+    **Fuentes y fechas reportadas:** estadísticas de ORLY en [StockAnalysis](https://stockanalysis.com/stocks/ORLY/statistics/);
+    métricas financieras y de valoración suministradas en los análisis DDD y AOIF.
+    Los inputs no contienen enlaces específicos para todas las cifras ni documentación
+    de sus metodologías.
+
+
+    ## 4. Management y Gobierno Corporativo
+
+
+    El análisis AOIF califica la calidad del management como **buena**, la asignación
+    de capital como **creadora de valor** y el alineamiento de insiders como **moderado**.
+    Estas son valoraciones del análisis suministrado; no se acompañan de evidencia
+    detallada sobre resultados de decisiones concretas, remuneración, compras o ventas
+    de insiders.
+
+
+    No hay información suficiente sobre los integrantes del equipo directivo o del
+    consejo, su composición, independencia, experiencia, tenencia accionaria o estructura
+    de incentivos. Por tanto, esas dimensiones quedan pendientes de verificación.
+
+
+    ## 5. Tesis de Inversión
+
+
+    La tesis favorable se apoya en los siguientes elementos reportados:
+
+
+    - **Crecimiento de ingresos:** ingresos TTM de USD 18.988 millones al 30 de septiembre
+    de 2026, frente a USD 17.782 millones en FY 2025. La comparación sugiere crecimiento,
+    aunque enfrenta periodos distintos y requiere confirmación con cifras comparables
+    posteriores.
+
+    - **Estabilidad del margen bruto:** 51,58% en TTM al 30 de septiembre de 2026
+    y 51,59% en FY 2025.
+
+    - **Rentabilidad reportada:** el análisis AOIF indica margen operativo de 19,57%
+    y ROIC de 36,38%. No se especifican sus periodos ni los métodos de cálculo.
+
+    - **Propuesta operativa:** la red de tiendas y distribución, el inventario y la
+    rapidez de servicio podrían ser relevantes para atender tanto a clientes DIY como
+    a talleres profesionales.
+
+    - **Demanda de mantenimiento:** la investigación identifica como soporte estructural
+    la demanda asociada a un parque automotor amplio y envejecido. No se aportan datos
+    cuantitativos sobre edad del parque, crecimiento del mercado o participación de
+    ORLY.
+
+    - **Flujo de caja:** se reporta FCF positivo para el TTM terminado el 30 de septiembre
+    de 2026 y crecimiento interanual TTM de 34,53%, aunque el FCF FY 2025 había caído
+    21,37% según el proveedor.
+
+
+    En conjunto, la evidencia respalda una operación de escala con crecimiento reportado
+    y márgenes brutos estables. No demuestra por sí sola la durabilidad del moat,
+    la calidad de los retornos sobre capital incremental ni que la acción esté infravalorada.
+
+
+    ## 6. Riesgos y Contra-Tesis
+
+
+    - **Competencia:** la presión sobre precios, surtido y servicio, incluida la de
+    canales digitales y otros distribuidores, podría limitar el crecimiento o los
+    márgenes. El input no identifica competidores específicos ni cuantifica su impacto.
+
+    - **Cadena de suministro:** interrupciones o mayores costes podrían afectar la
+    disponibilidad de productos, los costes y los niveles de inventario.
+
+    - **Apalancamiento:** la deuda neta reportada de aproximadamente 2,35x EBITDA
+    puede restringir la flexibilidad financiera. Faltan datos para valorar la capacidad
+    de servicio de deuda en distintos escenarios.
+
+    - **Conversión de beneficios en caja:** el FCF FY 2025 cayó 21,37%, mientras el
+    FCF TTM reportado creció 34,53%. La diferencia entre periodos impide interpretar
+    el dato TTM como una recuperación anual ya confirmada.
+
+    - **Liquidez y acciones:** el current ratio reportado es 0,77x. La variación interanual
+    de acciones no está disponible; el paquete no permite evaluar dilución.
+
+    - **Valuación:** los múltiplos reportados no bastan para establecer valor intrínseco.
+    La conclusión suministrada es que el margen de seguridad es insuficiente y que
+    no hay una valoración independiente respaldada por inputs completos.
+
+    - **Consenso y cotización:** el paquete reporta un precio objetivo medio de USD
+    106,41, con rango de USD 91–122, y una cotización de USD 93,035 al 1 de diciembre
+    de 2026. También reporta una caída de 8,1045% durante los 12 meses hasta esa fecha.
+    Estos datos no prueban un error de valoración: faltan expectativas operativas
+    comparables y un método de valoración fundamentado.
+
+    - **Falsadores de la tesis:** ingresos o margen bruto posteriores que reviertan
+    sostenidamente las tendencias reportadas; o FCF comparable que permanezca débil
+    o negativo frente al FCF positivo reportado para el TTM terminado el 30 de septiembre
+    de 2026.
+
+
+    ## 7. Catalizadores y Timeline
+
+
+    | Catalizador o hito | Fecha esperada | Impacto potencial | Evidencia / condición
+    de seguimiento |
+
+    |---|---|---|---|
+
+    | Próximos resultados financieros comparables | No especificada | Podrían confirmar
+    o debilitar la tesis de crecimiento y estabilidad de márgenes | Comparar ingresos,
+    margen bruto y margen operativo con periodos equivalentes; el input no ofrece
+    una fecha de publicación |
+
+    | Evolución del flujo de caja libre | Próximo periodo financiero disponible; fecha
+    no especificada | Determinar si el crecimiento TTM reportado se sostiene y si
+    mejora la conversión de resultados en caja | Contrastar el FCF del periodo comparable
+    con la caída reportada de 21,37% en FY 2025 |
+
+    | Evolución de apalancamiento y liquidez | Próximo periodo financiero disponible;
+    fecha no especificada | Puede modificar la evaluación de flexibilidad financiera
+    | Actualizar deuda neta/EBITDA y current ratio con cifras comparables |
+
+    | Revisión de consenso y cotización | La referencia disponible está fechada al
+    01-12-2026 | Puede cambiar la percepción de valoración, pero no constituye por
+    sí sola un catalizador fundamental | Comparar nuevos objetivos con resultados
+    operativos y supuestos explícitos |
+
+
+    Los escenarios de USD 91 (bajista) y USD 122 (alcista) al 1 de diciembre de 2027
+    están anclados en los extremos del rango de consenso reportado, no en una valoración
+    intrínseca independiente. No se proporcionan fechas de eventos corporativos concretos.
+
+
+    ## 8. Marco de Valoración
+
+
+    La valoración debe combinar métodos apropiados para un minorista y distribuidor
+    con ventas recurrentes asociadas al mantenimiento automotriz:
+
+
+    1. **DCF basado en flujo de caja libre:** requiere estimaciones explícitas de
+    crecimiento de ventas, márgenes, impuestos, inversión, capital de trabajo, coste
+    de capital y valor terminal. Los datos disponibles no permiten construir una estimación
+    independiente confiable.
+
+    2. **Múltiplos comparables:** pueden utilizarse PER y EV/EBITDA, pero necesitan
+    un grupo de comparables coherente, periodos y definiciones consistentes, y supuestos
+    de crecimiento y riesgo. El input reporta PER de 28,5x y EV/EBITDA de 19,82x,
+    sin fecha precisa ni comparables.
+
+    3. **Rendimiento del flujo de caja:** el FCF yield reportado como 0% no puede
+    interpretarse sin conocer el numerador, el precio de referencia y el método de
+    cálculo. No se ofrece una cifra de FCF absoluta.
+
+
+    La principal incertidumbre de sensibilidad es si el crecimiento de ingresos, la
+    estabilidad de márgenes y el FCF TTM persisten en periodos comparables. También
+    deben modelarse los efectos de costes de suministro, presión de precios, inversión
+    en inventario y apalancamiento. No se dispone de supuestos cuantificados para
+    estimar una sensibilidad fiable.
+
+
+    El consenso reportado —USD 91–122, con media de USD 106,41— puede servir como
+    referencia de expectativas externas, pero no reemplaza una valoración intrínseca.
+    La investigación concluye que no se ha validado un error de valoración y que el
+    margen de seguridad es insuficiente con los datos suministrados.
+
+
+    ## 9. Preguntas Abiertas y Agenda de Investigación
+
+
+    - ¿Cuál es el mercado direccionable de ORLY, su penetración y su participación
+    de mercado por geografía y tipo de cliente?
+
+    - ¿Qué evidencia comparativa respalda la clasificación de ORLY como líder y la
+    estimación de un moat estrecho?
+
+    - ¿Cómo evolucionan las ventas comparables, el crecimiento por tienda y el mix
+    entre clientes DIY y profesionales?
+
+    - ¿Cuál es el FCF absoluto de cada periodo y cómo se reconcilian el descenso de
+    FY 2025 y el crecimiento TTM reportado?
+
+    - ¿Qué retornos obtiene ORLY sobre el capital incremental y cómo reinvierte su
+    flujo de caja?
+
+    - ¿Qué componentes explican el ROIC reportado de 36,38% y cuál es su tendencia
+    histórica?
+
+    - ¿Cuál es el calendario de vencimientos, el coste de la deuda y la capacidad
+    de servicio bajo distintos escenarios?
+
+    - ¿Cómo se distribuyen los ingresos, tiendas y centros de distribución por geografía?
+
+    - ¿Qué métricas comparativas permiten medir la presión de competidores y canales
+    digitales?
+
+    - ¿Cuál es la evolución de acciones en circulación y existe dilución material?
+
+    - ¿Quiénes integran el equipo directivo y el consejo, y qué muestran la remuneración,
+    la propiedad de insiders y las decisiones de asignación de capital?
+
+    - ¿Qué supuestos de crecimiento, márgenes y riesgo sustentan los objetivos de
+    consenso de USD 91–122?
+
+    - ¿Cuándo se publicarán los próximos resultados y qué indicadores serán comparables
+    con las cifras TTM al 30 de septiembre de 2026?
+
+
+    **Estado de la investigación:** evidencia financiera parcial. La tesis operativa
+    es plausible, pero la ventaja competitiva, los retornos incrementales y la valoración
+    requieren investigación adicional.'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": null, "field_sources": {"analyst_consensus":
     ["stockanalysis.com"], "beta_5y": ["stockanalysis.com"], "capex_history": ["stockanalysis.com"],
@@ -240,18 +620,24 @@ research_input_snapshot:
     ["stockanalysis.com"], "shares_outstanding": ["stockanalysis.com"], "short_pct_of_float":
     ["stockanalysis.com"], "short_ratio": ["stockanalysis.com"], "total_debt_history":
     ["stockanalysis.com"], "volume_avg": ["stockanalysis.com"]}, "observations": {},
-    "observed_at": "2026-12-01T21:20:01.170514+00:00", "period_end": "2026-09-30",
+    "observed_at": "2026-12-02T14:32:54.525425+00:00", "period_end": "2026-09-30",
     "sources_used": ["stockanalysis.com"]}'
   geography: ''
   insider_ownership: 0
   interest_coverage_ratio: N/D (sin dato verificado)
   moat_description: ''
-  name: ORLY
+  name: O'Reilly Automotive, Inc.
   operating_margin: 19.57
   prior_catalysts: *id001
   products: ''
   quote_currency: USD
-  recent_events: ''
+  recent_events: O'Reilly Automotive, Inc., together with its subsidiaries, operates
+    as a retailer and supplier of automotive aftermarket parts, tools, supplies, equipment,
+    and accessories in the United States, Puerto Rico, Mexico, and Canada. The company
+    offers new and remanufactured automotive hard parts and maintenance items, such
+    as alternators, batteries, brake system components, belts, chassis parts, driveline
+    parts, engine parts, fuel pumps, hoses, starters, temperature control, water pumps,
+    antifreeze, a
   revenue: 18990000000.0
   revenue_growth: 8.73
   roic: 36.38
@@ -395,101 +781,106 @@ research_input_snapshot:
         unit: null
     validated_metric_observations: {}
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    122.0, "low": 91.0, "mean": 106.41, "median": 106.41, "observed_at": "2026-12-01T18:20:04.437213-03:00",
-    "sources": [{"as_of_date": "2026-12-01", "name": "stockanalysis", "observed_at":
-    "2026-12-01T18:20:04.437213-03:00", "observed_date": "2026-12-01", "target_price":
+    122.0, "low": 91.0, "mean": 106.41, "median": 106.41, "observed_at": "2026-12-02T11:32:57.735807-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T11:32:57.735807-03:00", "observed_date": "2026-12-02", "target_price":
     106.41, "url": "https://stockanalysis.com/stocks/orly/forecast/"}, {"as_of_date":
-    "2026-12-01", "name": "yfinance", "observed_at": "2026-12-01T18:20:04.437213-03:00",
-    "observed_date": "2026-12-01", "target_price": 106.40741, "url": "https://finance.yahoo.com/quote/ORLY/"}]},
+    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T11:32:57.735807-03:00",
+    "observed_date": "2026-12-02", "target_price": 106.40741, "url": "https://finance.yahoo.com/quote/ORLY/"}]},
     "current_quote": {"as_of_date": "2026-12-01", "currency": "USD", "price": 93.03500366210938,
     "sources": [{"as_of_date": "2026-12-01", "name": "yfinance", "url": "https://finance.yahoo.com/quote/ORLY/"}]}}'
-  sector: ''
+  sector: Consumer Cyclical
   ticker: ORLY
 research_trigger:
   discovery_snapshot_hash: f3fa157bfd36b3404d82d9598d63f6fce5e6ee49193be9277e5a991f8f619975
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: 1862823dd177a45ea97ced7e038d3355c43bbeb4af5275b8a5f7ca5ebdb4b584
+    sha256: 43794f0c6b1ee28122b44abd27ab830772f28f90d9a252892ae24d95e38f62c0
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   trigger_type: monthly
-  triggered_at: '2026-12-01T18:20:28.978756-03:00'
+  triggered_at: '2026-12-02T11:33:22.676024-03:00'
 resumen_ejecutivo: ''
 risk_flags:
 - metric: current_ratio
-  observation: 0.77x al 2026-09-30; no cruza el umbral configurado.
-  source: https://stockanalysis.com/stocks/ORLY/statistics/
-  threshold: below 0.5x
-- metric: dilution_yoy_pct
-  observation: No disponible; faltan acciones comparables de dos períodos.
-  source: https://stockanalysis.com/stocks/ORLY/statistics/
-  threshold: above 10%
-- metric: interest_coverage
-  observation: El proveedor reporta 0x al 2026-09-30; requiere verificación por falta
-    de EBIT e interés verificables en escala compatible.
-  source: https://stockanalysis.com/stocks/ORLY/statistics/
-  threshold: below 2.0x
-- metric: negative_fcf_runway_months
-  observation: No aplica al FCF TTM reportado como positivo; no se estima runway.
-  source: https://stockanalysis.com/stocks/ORLY/statistics/
-  threshold: below 12 months
+  observation: 0.77x al 2026-09-30, superior al umbral configurado.
+  source:
+    name: StockAnalysis
+    url: https://stockanalysis.com/stocks/ORLY/statistics/
+  threshold: below 0.5
 - metric: net_debt_ebitda
-  observation: 'No validable: las escalas/unidades de los inputs no son verificablemente
-    compatibles.'
-  source: https://stockanalysis.com/stocks/orly/financials/
+  observation: 'No se puede validar de forma concluyente frente al umbral: las unidades
+    reportadas de net cash y EBITDA no están explícitamente normalizadas en el paquete.'
+  source:
+    name: StockAnalysis
+    url: https://stockanalysis.com/stocks/orly/financials/
   threshold: above 4.0x
-- metric: share_count_cagr_3y_pct
-  observation: No es uno de los ratios solicitados para esta revisión y el paquete
-    no aporta una serie histórica de acciones suficiente.
-  source: https://stockanalysis.com/stocks/ORLY/statistics/
-  threshold: above 5%
+- metric: interest_coverage
+  observation: La fuente reporta 0 al 2026-09-30; requiere validar definición y dato,
+    y no se sustituye EBIT por EBITDA.
+  source:
+    name: StockAnalysis
+    url: https://stockanalysis.com/stocks/ORLY/statistics/
+  threshold: below 2.0x
+- metric: dilution_yoy_pct y share_count_cagr_3y_pct
+  observation: 'No evaluables: faltan series históricas de acciones diluidas o en
+    circulación.'
+  source:
+    name: StockAnalysis
+    url: https://stockanalysis.com/stocks/ORLY/statistics/
+  threshold: dilution_yoy_pct above 10%; share_count_cagr_3y_pct above 5%
 scenario_analysis:
-  as_of_date: '2026-12-01'
+  as_of_date: '2026-12-02'
   currency: USD
-  horizon_date: '2027-12-01'
+  horizon_date: '2027-12-02'
   scenarios:
   - falsifiers:
-    - Evidencia posterior de deterioro operativo material podría hacer que el extremo
-      bajo no represente el peor resultado plausible.
+    - Un objetivo de consenso actualizado fuera del rango observado invalidaría esta
+      ancla como extremo bajo vigente.
+    - Datos futuros de negocio que justifiquen una valoración defendible diferente
+      exigirían recalcular el escenario.
     id: BEAR
     key_assumptions:
-    - El precio objetivo bajo reportado es comparable en USD.
-    - Los datos financieros disponibles no bastan para derivar una valoración independiente.
-    rationale: Ancla en el extremo inferior del rango de consenso observado, no en
-      una valoración intrínseca propia. Es el peor extremo observado; un deterioro
-      de ingresos, márgenes o FCF sería consistente con ese resultado, pero no hay
-      evidencia del paquete que cuantifique tal deterioro.
+    - Se utiliza el objetivo bajo observado de USD 91 como ancla del escenario.
+    - No se presume una trayectoria de ingresos, márgenes o múltiplos no publicada
+      en el paquete.
+    rationale: Ancla observada en el extremo bajo del rango de objetivos de analistas,
+      no valoración intrínseca propia. Representa el resultado menos favorable dentro
+      del rango publicado; el paquete no aporta supuestos de negocio específicos del
+      analista.
     sources:
-    - as_of_date: '2026-12-01'
-      name: stockanalysis
+    - as_of_date: '2026-12-02'
+      name: StockAnalysis, consenso de objetivos de analistas
       url: https://stockanalysis.com/stocks/orly/forecast/
     target_price: 91
   - falsifiers:
-    - Una reversión sostenida de ingresos, margen bruto o FCF refutaría la compatibilidad
-      de este resultado favorable con la evidencia operativa.
+    - Un objetivo de consenso actualizado fuera del rango observado invalidaría esta
+      ancla como extremo alto vigente.
+    - Un deterioro posterior de ingresos, márgenes o FCF debilitaría la interpretación
+      favorable, aunque no cambia la procedencia del objetivo observado.
     id: BULL
     key_assumptions:
-    - El precio objetivo alto reportado es comparable en USD.
-    - La continuidad de las tendencias financieras observadas es una condición, no
-      una previsión validada.
-    rationale: Ancla en el extremo superior del rango de consenso observado, no en
-      una valoración intrínseca propia. Es el mejor extremo observado; ingresos crecientes,
-      margen bruto estable y FCF TTM positivo son compatibles con un resultado favorable,
-      pero no demuestran que se alcance.
+    - Se utiliza el objetivo alto observado de USD 122 como ancla del escenario.
+    - No se presume que el crecimiento reciente o la estabilidad del margen bruto
+      se prolonguen más allá de lo observado.
+    rationale: Ancla observada en el extremo alto del rango de objetivos de analistas,
+      no valoración intrínseca propia. Es el resultado más favorable dentro del rango
+      publicado; la evidencia operativa disponible no permite atribuirlo a supuestos
+      específicos de crecimiento o múltiplo.
     sources:
-    - as_of_date: '2026-12-01'
-      name: stockanalysis
+    - as_of_date: '2026-12-02'
+      name: StockAnalysis, consenso de objetivos de analistas
       url: https://stockanalysis.com/stocks/orly/forecast/
     target_price: 122
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 58
+score_general: 67
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-12-01T18:20:04.437213-03:00'
+  calculado_at: '2026-12-02T11:32:57.735807-03:00'
   fuentes:
     stockanalysis: 106.41
     yfinance: 106.40741
@@ -497,24 +888,25 @@ target_consensus:
   n_fuentes: 2
   promedio: 106.41
   source_references:
-  - as_of_date: '2026-12-01'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-12-01T18:20:04.437213-03:00'
-    observed_date: '2026-12-01'
+    observed_at: '2026-12-02T11:32:57.735807-03:00'
+    observed_date: '2026-12-02'
     target_price: 106.41
     url: https://stockanalysis.com/stocks/orly/forecast/
-  - as_of_date: '2026-12-01'
+  - as_of_date: '2026-12-02'
     name: yfinance
-    observed_at: '2026-12-01T18:20:04.437213-03:00'
-    observed_date: '2026-12-01'
+    observed_at: '2026-12-02T11:32:57.735807-03:00'
+    observed_date: '2026-12-02'
     target_price: 106.40741
     url: https://finance.yahoo.com/quote/ORLY/
   target_high: 122.0
   target_low: 91.0
-tesis_inversion: La evidencia disponible muestra crecimiento de ingresos y margen
-  bruto estable, junto con flujo de caja libre positivo en el TTM terminado el 2026-09-30.
-  No permite validar mercado direccionable, penetración, ventaja competitiva, reinversión
-  productiva ni retornos sobre capital; la tesis de crecimiento de largo plazo permanece
-  incompleta.
+tesis_inversion: O'Reilly vende repuestos y suministros automotrices en Estados Unidos,
+  Puerto Rico, México y Canadá. La tesis a investigar es si el crecimiento de ingresos
+  y la generación de FCF pueden sostenerse y traducirse en retornos atractivos sobre
+  el capital; el paquete no aporta retornos sobre capital ni evidencia suficiente
+  para confirmar una ventaja competitiva duradera, la penetración del mercado o su
+  potencial de expansión.
 ticker: ORLY
 version: '3.0'

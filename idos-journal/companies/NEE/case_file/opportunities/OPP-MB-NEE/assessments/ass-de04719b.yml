@@ -1,0 +1,43 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación requerida; perfil multibaggers'
+- 'Market error: No se valida un error de valoración: el paquete aporta cotización
+  y objetivos de analistas, pero no una valoración propia con inputs suficientes.'
+- 'Thesis: La tesis depende de que la inversión en generación, almacenamiento, transmisión
+  y distribución sostenga el crecimiento económico de FPL y NEER sin que el FCF persistentemente
+  negativo y el aumento de '
+generated_at: '2026-12-02T11:24:00.772567-03:00'
+id: ass-de04719b
+recommendation: REVIEW
+risks:
+- detalle: El FCF reportado fue negativo tanto en TTM al 2026-09-30 como en FY2025;
+    la serie no permite calcular crecimiento bajo la definición configurada, que exige
+    FCF positivo en ambos períodos.
+  fuente: StockAnalysis, financials
+  periodo: TTM al 2026-09-30 y FY2025
+  riesgo: FCF negativo
+  url: https://stockanalysis.com/stocks/nee/financials/
+- detalle: La deuda reportada aumentó desde FY2025 hasta el 2026-09-30; el current
+    ratio reportado es 0.53x, apenas por encima del umbral de observación configurado.
+  fuente: StockAnalysis, financials y statistics
+  periodo: 2026-09-30; serie anual hasta FY2025
+  riesgo: Deuda y liquidez
+  url: https://stockanalysis.com/stocks/NEE/statistics/
+- detalle: La fuente muestra un interest coverage ratio de 0, pero no aporta aquí
+    sus componentes ni permite verificar que sea EBIT dividido por gasto por intereses;
+    no se interpreta como cobertura económica validada.
+  fuente: StockAnalysis, statistics
+  periodo: TTM al 2026-09-30
+  riesgo: Cobertura de intereses no utilizable
+  url: https://stockanalysis.com/stocks/NEE/statistics/
+- detalle: No se proporcionan datos comparables de capital invertido, retorno sobre
+    capital ni serie histórica de acciones para evaluar retornos de reinversión o
+    dilución.
+  fuente: Paquete financiero; StockAnalysis, statistics
+  periodo: Datos disponibles al 2026-09-30
+  riesgo: Evidencia insuficiente sobre retornos y dilución
+  url: https://stockanalysis.com/stocks/NEE/statistics/
+score: 69
+status: COMPLETED
+version: '3.0'
