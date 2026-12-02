@@ -1,152 +1,135 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Los ingresos de los doce meses terminados el 2027-09-30 crecen menos
-      de 10% interanual.
+  - condition: Los ingresos de FY 2027 crecen menos de 8% frente a FY 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La comparación interanual no es verificable con información financiera
-      publicada y conciliable para ambos períodos.
+  - condition: La empresa no publica cifras comparables de FY 2027 antes de la fecha
+      objetivo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Los ingresos de los doce meses terminados el 2027-09-30 crecen menos de 10% interanual.
-  - La comparación interanual no es verificable con información financiera publicada
-    y conciliable para ambos períodos.
+  - Los ingresos de FY 2027 crecen menos de 8% frente a FY 2026.
+  - La empresa no publica cifras comparables de FY 2027 antes de la fecha objetivo.
   horizon: medio
   id: H1-OPP-MB-XP
   opportunity_id: OPP-MB-XP
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-20'
-    expected: 10.0
+    deadline: '2028-03-31'
+    expected: 8.0
     met: null
-    metric: Crecimiento interanual de ingresos en doce meses
-    prediction: En los doce meses terminados el 2027-09-30, los ingresos aumentarán
-      al menos 10% frente a los doce meses terminados el 2026-09-30, usando la misma
-      definición contable y moneda en ambos períodos.
-    unit: '%'
+    metric: Crecimiento interanual de ingresos en FY 2027
+    prediction: Los ingresos reportados para FY 2027 serán al menos un 8% superiores
+      a los de FY 2026, medidos con la misma definición contable y moneda de reporte.
+    unit: porcentaje mínimo
   priority: important
   probability: 0.5
-  rationale: Los datos disponibles muestran crecimiento de ingresos en los períodos
-    reportados. Una mayor actividad de clientes y una oferta más amplia de productos
-    pueden elevar los ingresos recurrentes y las comisiones; sin embargo, el contexto
-    no aporta estimaciones operativas que permitan verificar cuánto crecimiento está
-    ya incorporado en las expectativas.
-  review_trigger: Dejar de creerla si un informe publicado antes del 2027-11-20 muestra
-    crecimiento interanual de ingresos inferior al 10% para un período móvil de doce
-    meses terminado el 2027-06-30 o después.
+  rationale: Los ingresos aumentaron entre FY 2022 y FY 2025, lo que ofrece evidencia
+    histórica de expansión, pero no basta para confirmar que la tendencia continúe.
+    La hipótesis se limita a una prueba de crecimiento futuro y no presupone que se
+    mantengan las tasas anteriores.
+  review_trigger: Dejar de creerla si los resultados oficiales de FY 2027 muestran
+    crecimiento interanual inferior al 8%, o si la compañía informa una revisión que
+    impida una comparación consistente.
   secondary_hypotheses: []
-  statement: XP mantendrá crecimiento de ingresos de doble dígito durante los próximos
-    doce meses, apoyado por la expansión y monetización de su plataforma financiera.
+  statement: XP mantendrá crecimiento de ingresos en el ejercicio 2027, aunque el
+    paquete disponible no permite determinar su ritmo ni su origen.
   status: ACTIVE
   ticker: XP
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El FCF TTM reportado al 2027-06-30 es igual o inferior a cero.
+  - condition: El FCF TTM del período terminado el 2027-12-31 es cero o negativo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: XP modifica la definición de FCF y no proporciona una conciliación
-      que permita compararla con la definición usada como referencia.
+  - condition: La empresa no divulga datos suficientes para calcular FCF TTM con una
+      metodología consistente.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El FCF TTM reportado al 2027-06-30 es igual o inferior a cero.
-  - XP modifica la definición de FCF y no proporciona una conciliación que permita
-    compararla con la definición usada como referencia.
+  - El FCF TTM del período terminado el 2027-12-31 es cero o negativo.
+  - La empresa no divulga datos suficientes para calcular FCF TTM con una metodología
+    consistente.
   horizon: medio
   id: H2-OPP-MB-XP
   opportunity_id: OPP-MB-XP
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-08-31'
+    deadline: '2028-03-31'
     expected: 0.0
     met: null
-    metric: FCF TTM reportado
-    prediction: El FCF TTM publicado para el período terminado el 2027-06-30 será
-      mayor que cero, calculado con la misma definición de FCF utilizada en los datos
-      de referencia.
-    unit: BRL millones, estrictamente mayor que 0
+    metric: FCF TTM
+    prediction: El FCF de los últimos doce meses será mayor que cero en el período
+      reportado que termine el 2027-12-31 o antes.
+    unit: mayor que cero en la moneda de reporte
   priority: critical
   probability: 0.5
-  rationale: El FCF TTM disponible es negativo, mientras que los ingresos y el ingreso
-    neto han aumentado. La hipótesis es que la generación de resultados y la normalización
-    de necesidades de capital de trabajo superarán las inversiones y salidas de caja;
-    los datos disponibles no permiten confirmar la conversión de beneficios en caja
-    ni el apalancamiento sobre EBITDA.
-  review_trigger: Dejar de creerla si un informe publicado antes del 2027-08-31 informa
-    FCF TTM igual o inferior a cero para un período terminado el 2027-03-31 o después,
-    sin una conciliación que demuestre que la cifra es temporal o no comparable.
-  secondary_hypotheses:
-  - H1-OPP-MB-XP
-  statement: El flujo de caja libre (FCF) reportado de XP pasará a terreno positivo
-    en términos de últimos doce meses, señal de que el crecimiento puede traducirse
-    en generación de caja.
+  rationale: El FCF TTM disponible es negativo, mientras que la información aportada
+    no permite identificar si ello responde a inversión, capital de trabajo u otros
+    factores, ni validar la sostenibilidad de la conversión de beneficios en caja.
+    Por tanto, la hipótesis es una prueba explícita de recuperación, no una atribución
+    causal ya demostrada.
+  review_trigger: Dejar de creerla si el reporte oficial correspondiente al período
+    terminado el 2027-12-31 muestra FCF TTM no positivo; también si, llegada la fecha
+    objetivo, no hay información verificable para comprobar la predicción.
+  secondary_hypotheses: []
+  statement: La generación de caja de XP se recuperará hasta alcanzar FCF TTM positivo
+    antes de finalizar 2027.
   status: ACTIVE
   ticker: XP
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: Si XP no cumple H1 o H2 al 2027-11-20, su rendimiento total en USD
-      no queda al menos 5 puntos porcentuales por debajo del Ibovespa convertido a
-      USD durante el período.
+  - condition: El rendimiento total de XP supera al del Ibovespa, o queda menos de
+      5 puntos porcentuales por debajo, durante el período definido.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: XP cumple H1 y H2, pero igualmente queda al menos 5 puntos porcentuales
-      por debajo del Ibovespa convertido a USD; esto falsaría el mecanismo condicional
-      planteado para la caída por incumplimiento operativo o financiero.
+  - condition: No se dispone de precios ajustados por dividendos comparables para
+      XP y el Ibovespa en las fechas de inicio y término.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Si XP no cumple H1 o H2 al 2027-11-20, su rendimiento total en USD no queda al
-    menos 5 puntos porcentuales por debajo del Ibovespa convertido a USD durante el
-    período.
-  - XP cumple H1 y H2, pero igualmente queda al menos 5 puntos porcentuales por debajo
-    del Ibovespa convertido a USD; esto falsaría el mecanismo condicional planteado
-    para la caída por incumplimiento operativo o financiero.
+  - El rendimiento total de XP supera al del Ibovespa, o queda menos de 5 puntos porcentuales
+    por debajo, durante el período definido.
+  - No se dispone de precios ajustados por dividendos comparables para XP y el Ibovespa
+    en las fechas de inicio y término.
   horizon: medio
   id: H3-OPP-MB-XP
   opportunity_id: OPP-MB-XP
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-20'
+    deadline: '2027-12-02'
     expected: -5.0
     met: null
-    metric: Rendimiento total de XP menos rendimiento total del Ibovespa convertido
-      a USD, si no se cumple H1 o H2
-    prediction: Entre el 2026-11-20 y el 2027-11-20, el rendimiento total de XP, incluidos
-      dividendos y medido en USD, quedará al menos 5 puntos porcentuales por debajo
-      del rendimiento total del Ibovespa convertido a USD si al cierre XP no cumple
-      H1 o H2.
+    metric: Rendimiento total de XP menos rendimiento total del Ibovespa
+    prediction: Entre el cierre del 2026-12-02 y el 2027-12-02, el rendimiento total
+      de XP, incluidos dividendos, será al menos 5 puntos porcentuales inferior al
+      rendimiento total del Ibovespa en el mismo intervalo.
     unit: puntos porcentuales o menos
-  priority: important
+  priority: informational
   probability: 0.5
-  rationale: La cotización está por encima del rango observado de objetivos, pero
-    el material disponible no contiene estimaciones operativas verificables que justifiquen
-    esa prima. Si el crecimiento y la conversión de caja no satisfacen las expectativas,
-    una revisión a la baja de la valoración podría pesar sobre la acción. La comparación
-    de rendimiento pone a prueba esta hipótesis de mercado, pero no supone que el
-    rango de objetivos sea por sí solo una valoración intrínseca.
-  review_trigger: Abandonar la hipótesis antes del 2027-11-20 si XP cumple H1 y H2
-    en la información publicada y el rendimiento total acumulado de la acción supera
-    al del Ibovespa convertido a USD en 5 puntos porcentuales o más. Evaluación definitiva
-    el 2027-11-20.
-  secondary_hypotheses:
-  - H1-OPP-MB-XP
-  - H2-OPP-MB-XP
-  statement: Si XP no demuestra crecimiento de ingresos de al menos 10% y FCF TTM
-    positivo, su acción tendrá un rendimiento total inferior al del mercado brasileño
-    durante los doce meses siguientes al corte.
+  rationale: La evidencia disponible no incluye valoración intrínseca, expectativas
+    operativas detalladas ni datos suficientes para validar retornos sobre capital,
+    penetración de mercado o ventaja competitiva. Esa falta de confirmación sustenta
+    una hipótesis prudente de desempeño relativo, pero no demuestra que la acción
+    esté sobrevalorada ni que el mercado esté equivocado.
+  review_trigger: Dejar de creerla el 2027-12-02 si XP no ha quedado rezagada frente
+    al Ibovespa por al menos 5 puntos porcentuales, usando rendimientos totales y
+    una fuente de datos consistente.
+  secondary_hypotheses: []
+  statement: La incertidumbre sobre la valoración y la sostenibilidad de la ventaja
+    competitiva limitará el rendimiento bursátil relativo de XP durante los próximos
+    doce meses.
   status: ACTIVE
   ticker: XP
   version: 1

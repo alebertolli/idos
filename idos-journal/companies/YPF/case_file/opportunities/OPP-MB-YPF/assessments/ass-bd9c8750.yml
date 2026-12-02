@@ -1,0 +1,39 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Research requerido; oportunidad ligada a energía y a la ejecución
+  operativa'
+- 'Market error: No se valida un error de valoración: el paquete aporta cotización
+  y objetivos de analistas, pero no una valoración intrínseca verificable.'
+- 'Thesis: La tesis a investigar es si la mejora reciente en ingresos, margen bruto
+  y flujo de caja libre puede sostenerse mediante crecimiento operativo y reinversión
+  rentable. La evidencia suministrada no perm'
+generated_at: '2026-12-02T13:45:19.543955-03:00'
+id: ass-bd9c8750
+recommendation: REVIEW
+risks:
+- fuente: https://finance.yahoo.com/quote/YPF/history/
+  observacion: La volatilidad a 90 días fue 33,8976% y el drawdown reportado fue 18,4169%
+    para los períodos indicados.
+  periodo: 2025-10-31/2026-10-30
+  riesgo: Volatilidad y riesgo de mercado
+- fuente: https://stockanalysis.com/stocks/ypf/financials/
+  observacion: La serie reportada muestra net cash de -11.136.224 al 2026-09-30; la
+    cobertura de intereses reportada es 0, pero el paquete no permite verificar su
+    definición o validez económica.
+  periodo: '2026-09-30'
+  riesgo: Deuda neta y servicio de deuda
+- fuente: https://stockanalysis.com/stocks/ypf/financials/
+  observacion: Los importes de distintas series del proveedor presentan escalas o
+    unidades no suficientemente especificadas para combinarlos con seguridad; no se
+    deben tratar como una base monetaria homogénea.
+  periodo: '2026-09-30'
+  riesgo: Comparabilidad de cifras financieras
+- fuente: https://stockanalysis.com/stocks/ypf/financials/
+  observacion: El paquete no informa costos de producción, retorno sobre capital,
+    proyectos, necesidades de inversión ni métricas de penetración de mercado.
+  periodo: '2026-09-30'
+  riesgo: Riesgos operativos y de asignación de capital no evaluables
+score: 60
+status: COMPLETED
+version: '3.0'
