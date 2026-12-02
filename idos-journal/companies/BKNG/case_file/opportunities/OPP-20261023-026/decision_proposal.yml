@@ -5,12 +5,12 @@ assessments:
     engine: BusinessAssessmentEngine
     evidence_ids: []
     findings:
-    - detail: 'Exceptional ROIC: 81.95%'
+    - detail: 'Exceptional ROIC: 67.1%'
       type: POSITIVE
     - detail: 'Excellent margins: 32.85%'
       type: POSITIVE
-    generated_at: '2026-11-20T10:42:37.648357-03:00'
-    id: BusinessAssessmentEngine-20261120104237
+    generated_at: '2026-12-02T07:44:19.510578-03:00'
+    id: BusinessAssessmentEngine-20261202074419
     recommendation: NEUTRAL
     risks: []
     score: 68
@@ -25,8 +25,8 @@ assessments:
     - detail: Private family portfolio source is not connected; portfolio fit is not
         assessed
       type: PENDING
-    generated_at: '2026-11-20T10:42:37.648400-03:00'
-    id: PortfolioAssessmentEngine-20261120104237
+    generated_at: '2026-12-02T07:44:19.510634-03:00'
+    id: PortfolioAssessmentEngine-20261202074419
     recommendation: NOT_ASSESSED
     risks:
     - detail: Do not infer capacity, diversification, or position count from missing
@@ -46,8 +46,8 @@ assessments:
       score: 60
       type: DIMENSION
     - dimension: valuation_gap
-      level: HIGH
-      score: 70
+      level: MEDIUM
+      score: 60
       type: DIMENSION
     - dimension: market_expectations
       level: MEDIUM
@@ -65,11 +65,11 @@ assessments:
       level: MEDIUM
       score: 60
       type: DIMENSION
-    generated_at: '2026-11-20T10:42:37.648391-03:00'
-    id: RecoveryAssessmentEngine-20261120104237
+    generated_at: '2026-12-02T07:44:19.510623-03:00'
+    id: RecoveryAssessmentEngine-20261202074419
     recommendation: MODERATE
     risks: []
-    score: 60
+    score: 58
     status: COMPLETED
     version: '1.0'
   RiskAssessmentEngine:
@@ -80,32 +80,30 @@ assessments:
     findings:
     - detail: Low leverage
       type: POSITIVE
-    generated_at: '2026-11-20T10:42:37.648396-03:00'
-    id: RiskAssessmentEngine-20261120104237
+    generated_at: '2026-12-02T07:44:19.510630-03:00'
+    id: RiskAssessmentEngine-20261202074419
     recommendation: LOW_RISK
     risks: []
     score: 80
     status: COMPLETED
     version: '1.0'
   ValuationAssessmentEngine:
-    confidence: HIGH
+    confidence: MEDIUM
     dependencies: []
     engine: ValuationAssessmentEngine
     evidence_ids: []
     findings:
-    - detail: 'Price target upside: 46.3%'
+    - detail: 'FCF Yield: 8.2%'
       type: POSITIVE
-    - detail: 'FCF Yield: 8.4%'
-      type: POSITIVE
-    generated_at: '2026-11-20T10:42:37.648371-03:00'
-    id: ValuationAssessmentEngine-20261120104237
-    recommendation: ATTRACTIVE
+    generated_at: '2026-12-02T07:44:19.510595-03:00'
+    id: ValuationAssessmentEngine-20261202074419
+    recommendation: FAIR
     risks: []
-    score: 80
+    score: 60
     status: COMPLETED
     version: '1.1'
-conviction_score: 69
-created_at: '2026-11-20T10:42:37.648464-03:00'
+conviction_score: 64
+created_at: '2026-12-02T07:44:19.510716-03:00'
 financial_data_quality:
   as_of_basis: period_end_date
   as_of_date: '2026-09-30'
@@ -117,26 +115,25 @@ financial_data_quality:
   source: stockanalysis.com
   status: good
   unreconciled_core_metrics: []
-generated_at: '2026-11-20T10:42:37.648539-03:00'
+generated_at: '2026-12-02T07:44:19.510808-03:00'
 opportunity_id: OPP-20261023-026
-reasoning: 'Rules blocked: RULE-001, RULE-008'
+reasoning: 'Rules blocked: RULE-001, RULE-005'
 recommendation: BLOCKED
 rules_details:
   RULE-001: 'Business quality: 68/70'
-  RULE-003: 'Rerating: 60/50'
+  RULE-003: 'Rerating: 58/50'
   RULE-004: 'Risk: 80/50'
-  RULE-005: 'Conviction: 69/65'
-  RULE-008: 'Asimetría provisional; autorización bloqueada: Bear debe mostrar downside
-    y Bull upside frente al precio actual'
+  RULE-005: 'Conviction: 64/65'
+  RULE-008: B/R 149.0:1 ✅ (Bull +77.1% / Bear -0.5%)
   RULE-010: Fuente y fecha de corte verificadas; cobertura 5/5
 rules_failed:
 - RULE-001
-- RULE-008
+- RULE-005
 rules_passed:
 - RULE-003
 - RULE-004
-- RULE-005
+- RULE-008
 - RULE-010
-scenario_hash: null
+scenario_hash: 3a18e7e82115417233236f40821f7ac30e33a2304889336f898b051a6cf58be8
 status: BLOCKED
 type: opportunity:transitioned

@@ -1,127 +1,6 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El backlog reportado en el 10‑K de 2027 es ≤ 22.0 mil millones de dólares.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: No se registran nuevos contratos digitales mayores a 500 millones de
-      dólares durante el periodo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El backlog reportado en el 10‑K de 2027 es ≤ 22.0 mil millones de dólares.
-  - No se registran nuevos contratos digitales mayores a 500 millones de dólares durante
-    el periodo.
-  horizon: corto
-  id: H1-OPP-MULTIBAGGERS-BKR-0001
-  opportunity_id: OPP-MULTIBAGGERS-BKR-0001
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-06-30'
-    expected: 23500.0
-    met: null
-    metric: backlog_total
-    prediction: El backlog de contratos alcanzará 23.5 mil millones de dólares.
-    unit: millones USD
-  priority: critical
-  probability: 0.5
-  rationale: La compañía ha lanzado recientemente la plataforma 'Hughes Digital Twin'
-    y ha firmado acuerdos piloto con tres grandes operadores de EE.UU. Históricamente,
-    la introducción de soluciones digitales ha aumentado la retención de clientes
-    y generado nuevos contratos en un 8-15% en los últimos dos años.
-  review_trigger: Si el reporte trimestral de Q2 2027 muestra una caída del backlog
-    respecto al Q4 2026.
-  secondary_hypotheses: []
-  statement: Baker Hughes incrementará su backlog de contratos de servicios petroleros
-    en al menos un 12% respecto al nivel de 2026-11-22, impulsado por la adopción
-    de su plataforma digital de optimización de pozos.
-  status: ACTIVE
-  ticker: BKR
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El ratio reportado en el 10‑K 2027 es ≤ 2.9.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La cobertura de intereses se mantiene ≥ 2.0x durante todo 2027.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El ratio reportado en el 10‑K 2027 es ≤ 2.9.
-  - La cobertura de intereses se mantiene ≥ 2.0x durante todo 2027.
-  horizon: medio
-  id: H2-OPP-MULTIBAGGERS-BKR-0001
-  opportunity_id: OPP-MULTIBAGGERS-BKR-0001
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-12-31'
-    expected: 3.12
-    met: null
-    metric: deuda_neta_ebitda
-    prediction: Deuda neta/EBITDA será 3.12.
-    unit: ratio
-  priority: important
-  probability: 0.5
-  rationale: Los últimos resultados muestran un aumento del 18% en CAPEX y una cobertura
-    de intereses que ha caído de 2.5x a 1.8x en los últimos 12 meses. La empresa también
-    ha emitido 2.0 mil millones de dólares en deuda senior en 2026.
-  review_trigger: Si la empresa anuncia una recompra de deuda superior a 1.0 mil millones
-    de dólares antes del 2027-09-30.
-  secondary_hypotheses: []
-  statement: El ratio deuda neta/EBITDA de Baker Hughes superará 3.0 antes del 31
-    de diciembre de 2027, reflejando presión de liquidez derivada de mayores gastos
-    de capital y menores coberturas de intereses.
-  status: ACTIVE
-  ticker: BKR
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: Rendimiento total de BKR supera +2% en el periodo indicado.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El spread de rendimiento respecto al S&P 500 es positivo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - Rendimiento total de BKR supera +2% en el periodo indicado.
-  - El spread de rendimiento respecto al S&P 500 es positivo.
-  horizon: largo
-  id: H3-OPP-MULTIBAGGERS-BKR-0001
-  opportunity_id: OPP-MULTIBAGGERS-BKR-0001
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-11-22'
-    expected: -8.3
-    met: null
-    metric: rendimiento_total
-    prediction: Rendimiento total de BKR será -8.3% frente a +1.5% del S&P 500.
-    unit: porcentaje
-  priority: important
-  probability: 0.5
-  rationale: Los analistas de mercado subestiman la combinación de riesgo de deuda
-    y cobertura de intereses, lo que genera una valoración más baja que la de sus
-    pares de energía. Además, la presión de los precios del petróleo y la transición
-    energética reducen la percepción de crecimiento.
-  review_trigger: Si el precio de cierre de BKR el 2027-11-22 está al menos 3% por
-    encima del nivel de cierre del 2026-11-22.
-  secondary_hypotheses:
-  - H2-OPP-MULTIBAGGERS-BKR-0001
-  statement: El precio de la acción de Baker Hughes (BKR) subrendirá al índice S&P
-    500 en al menos un 5% negativo durante los 12 meses que terminan el 2027-11-22.
-  status: ACTIVE
-  ticker: BKR
-  version: 1
-- confidence: 0.0
-  falsification:
   - condition: EV/EBITDA reportado en el 10‑K 2028 es ≥ 6.2.
     metric: ''
     threshold: 0.0
@@ -158,6 +37,148 @@ hypotheses:
   statement: El múltiplo EV/EBITDA de Baker Hughes caerá por debajo de 6.0 antes del
     31 de marzo de 2028, reflejando una valoración más conservadora del mercado ante
     la creciente incertidumbre de deuda.
+  status: ACTIVE
+  ticker: BKR
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: Menos de dos trimestres de 2027 registran crecimiento interanual de
+      ingresos orgánicos igual o superior al 3%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La compañía informa crecimiento orgánico negativo en dos o más trimestres
+      de 2027.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - Menos de dos trimestres de 2027 registran crecimiento interanual de ingresos orgánicos
+    igual o superior al 3%.
+  - La compañía informa crecimiento orgánico negativo en dos o más trimestres de 2027.
+  horizon: medio
+  id: H1-OPP-MULTIBAGGERS-BKR-0001
+  opportunity_id: OPP-MULTIBAGGERS-BKR-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-03-31'
+    expected: 2.0
+    met: null
+    metric: Trimestres de 2027 con crecimiento interanual de ingresos orgánicos de
+      al menos 3%
+    prediction: Al menos dos de los cuatro trimestres de 2027 mostrarán crecimiento
+      interanual de ingresos orgánicos igual o superior al 3%, según la definición
+      de la compañía.
+    unit: trimestres
+  priority: important
+  probability: 0.5
+  rationale: La compañía participa en servicios y equipos para yacimientos petroleros
+    y en tecnologías para la cadena energética e industrial. Si la actividad de esos
+    mercados se mantiene suficiente, la demanda de sus productos y servicios podría
+    traducirse en crecimiento orgánico. El material disponible no aporta datos para
+    cuantificar la tendencia actual, por lo que esta hipótesis debe comprobarse con
+    resultados publicados.
+  review_trigger: Dejar de creerla cuando se publiquen los resultados del cuarto trimestre
+    de 2027 si menos de dos trimestres de ese año cumplen el umbral de crecimiento
+    orgánico del 3%.
+  secondary_hypotheses: []
+  statement: Baker Hughes registrará crecimiento orgánico positivo en sus ingresos
+    durante 2027, aunque el contexto disponible no basta para afirmar que será acelerado
+    o sostenible a largo plazo.
+  status: ACTIVE
+  ticker: BKR
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El flujo de caja libre acumulado de 2027 es igual o inferior a 0 dólares.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La compañía informa que su definición de flujo de caja libre excluye
+      partidas necesarias para evaluar la caja operativa y no publica una conciliación
+      que permita comprobar el dato.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El flujo de caja libre acumulado de 2027 es igual o inferior a 0 dólares.
+  - La compañía informa que su definición de flujo de caja libre excluye partidas
+    necesarias para evaluar la caja operativa y no publica una conciliación que permita
+    comprobar el dato.
+  horizon: medio
+  id: H2-OPP-MULTIBAGGERS-BKR-0001
+  opportunity_id: OPP-MULTIBAGGERS-BKR-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-03-31'
+    expected: 0.0
+    met: null
+    metric: Flujo de caja libre acumulado de 2027
+    prediction: El flujo de caja libre acumulado de los cuatro trimestres de 2027
+      será superior a 0 dólares.
+    unit: dólares; el resultado debe ser estrictamente superior a este umbral
+  priority: critical
+  probability: 0.5
+  rationale: La evidencia disponible indica que el flujo de caja libre TTM es positivo.
+    Esa observación no demuestra que la generación de caja sea recurrente, pero permite
+    plantear como hipótesis verificable que el flujo se mantenga por encima de cero
+    durante el siguiente ejercicio completo.
+  review_trigger: Dejar de creerla cuando se publiquen los resultados del cuarto trimestre
+    de 2027 si el flujo de caja libre anual es igual o inferior a cero.
+  secondary_hypotheses: []
+  statement: Baker Hughes mantendrá flujo de caja libre anual positivo durante 2027.
+  status: ACTIVE
+  ticker: BKR
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La rentabilidad total de BKR supera la del S&P 500 en más de 5 puntos
+      porcentuales durante el periodo definido.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La diferencia de rentabilidad total entre BKR y el S&P 500 es igual
+      o superior a 0 puntos porcentuales.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La rentabilidad total de BKR supera la del S&P 500 en más de 5 puntos porcentuales
+    durante el periodo definido.
+  - La diferencia de rentabilidad total entre BKR y el S&P 500 es igual o superior
+    a 0 puntos porcentuales.
+  horizon: medio
+  id: H3-OPP-MULTIBAGGERS-BKR-0001
+  opportunity_id: OPP-MULTIBAGGERS-BKR-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-02'
+    expected: -5.0
+    met: null
+    metric: Rentabilidad total de BKR menos rentabilidad total del S&P 500
+    prediction: La rentabilidad total de BKR entre el cierre del 2 de diciembre de
+      2026 y el cierre del 2 de diciembre de 2027 será al menos 5 puntos porcentuales
+      inferior a la del S&P 500, medida en dólares y con dividendos reinvertidos.
+    unit: puntos porcentuales o menos
+  priority: informational
+  probability: 0.5
+  rationale: La información disponible no documenta una discrepancia entre expectativas
+    y resultados ni aporta evidencia suficiente sobre crecimiento orgánico, retornos
+    sobre capital, reinversión o ventaja competitiva que sustente una revalorización
+    relativa. Esto no prueba que la acción vaya a quedar rezagada; constituye una
+    hipótesis de mercado que se comprobará frente a un índice amplio, incluyendo dividendos.
+  review_trigger: Dejar de creerla al cierre del 2 de diciembre de 2027 si BKR iguala
+    o supera la rentabilidad total del S&P 500 durante el periodo, o antes si datos
+    publicados verificables muestran una mejora fundamental que sustente una reevaluación
+    de la hipótesis.
+  secondary_hypotheses:
+  - H1-OPP-MULTIBAGGERS-BKR-0001
+  - H2-OPP-MULTIBAGGERS-BKR-0001
+  statement: La acción de Baker Hughes no superará al mercado amplio en rentabilidad
+    total durante los doce meses posteriores al 2 de diciembre de 2026.
   status: ACTIVE
   ticker: BKR
   version: 1

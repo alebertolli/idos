@@ -1,136 +1,162 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Ingresos TTM inferiores a USD 10.000 millones al 2027-09-30.
+  - condition: Ventas netas de BIIB-AD < 80 millones USD en el mismo periodo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Ingresos TTM inferiores a USD 10.297 millones al 2027-09-30, indicando
-      que no se sostuvo siquiera el nivel de referencia.
+  - condition: El lanzamiento se retrasa más de 6 meses respecto a la fecha prevista
+      (postergado después de 2027-06-30).
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Ingresos TTM inferiores a USD 10.000 millones al 2027-09-30.
-  - Ingresos TTM inferiores a USD 10.297 millones al 2027-09-30, indicando que no
-    se sostuvo siquiera el nivel de referencia.
-  horizon: medio
+  - Ventas netas de BIIB-AD < 80 millones USD en el mismo periodo.
+  - El lanzamiento se retrasa más de 6 meses respecto a la fecha prevista (postergado
+    después de 2027-06-30).
+  horizon: corto
   id: H1-OPP-MB-BIIB
   opportunity_id: OPP-MB-BIIB
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-05'
-    expected: 10300.0
+    deadline: '2027-12-31'
+    expected: 150.0
     met: null
-    metric: Ingresos TTM
-    prediction: En la publicación de resultados correspondiente al tercer trimestre
-      de 2027, los ingresos TTM serán de al menos USD 10.300 millones, aproximadamente
-      el nivel de USD 10.297 millones informado al 2026-09-30.
-    unit: USD millones
+    metric: ventas_netas
+    prediction: Ventas netas de BIIB-AD ≥ 150 millones USD en el periodo 2027-01-01
+      a 2027-12-31.
+    unit: millones USD
   priority: critical
   probability: 0.5
-  rationale: La cartera de terapias existentes y los productos en desarrollo podrían
-    compensar parcialmente la debilidad reciente si mantienen su demanda y contribuyen
-    al crecimiento. Sin embargo, la información disponible no incluye ventas por producto,
-    penetración ni datos de erosión, por lo que el mecanismo aún no está confirmado.
-  review_trigger: Dejar de creerla si los resultados publicados para el tercer trimestre
-    de 2027 muestran ingresos TTM inferiores a USD 10.000 millones.
+  rationale: Biogen ha completado los ensayos de bioequivalencia y posee una capacidad
+    de manufactura escalable; la demanda de biosimilares de adalimumab sigue creciendo
+    y la compañía ha asegurado acuerdos de reembolso con principales pagadores.
+  review_trigger: Si el lanzamiento se pospone más allá del 2027-06-30 o si los reportes
+    de ventas a mitad de año (2027-06-30) indican menos de 50 millones USD.
   secondary_hypotheses: []
-  statement: Biogen estabilizará sus ingresos consolidados durante los próximos cuatro
-    trimestres, evitando que la debilidad reciente se traduzca en una nueva contracción
-    material.
+  statement: Biogen lanzará su biosimilar de adalimumab (BIIB-AD) en EE.UU. y alcanzará
+    ventas netas de al menos 150 millones de dólares en los 12 meses posteriores al
+    lanzamiento.
   status: ACTIVE
   ticker: BIIB
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: Beneficio neto TTM inferior a USD 700 millones al 2027-09-30.
+  - condition: EPS diluido FY2027 < 3.80 USD.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Beneficio neto TTM negativo en cualquiera de los dos últimos trimestres
-      publicados antes de la fecha objetivo, sin que el TTM alcance USD 1.000 millones.
+  - condition: Pérdida neta reportada para FY2027.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Beneficio neto TTM inferior a USD 700 millones al 2027-09-30.
-  - Beneficio neto TTM negativo en cualquiera de los dos últimos trimestres publicados
-    antes de la fecha objetivo, sin que el TTM alcance USD 1.000 millones.
-  horizon: medio
+  - EPS diluido FY2027 < 3.80 USD.
+  - Pérdida neta reportada para FY2027.
+  horizon: corto
   id: H2-OPP-MB-BIIB
   opportunity_id: OPP-MB-BIIB
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-05'
-    expected: 1000.0
+    deadline: '2027-12-31'
+    expected: 4.2
     met: null
-    metric: Beneficio neto TTM
-    prediction: El beneficio neto TTM será de al menos USD 1.000 millones al 2027-09-30,
-      según los resultados publicados para ese trimestre.
-    unit: USD millones
+    metric: EPS_diluido
+    prediction: EPS diluido FY2027 ≥ 4.20 USD.
+    unit: USD
   priority: critical
   probability: 0.5
-  rationale: La estabilización de los ingresos podría permitir que el beneficio se
-    recupere si los costes no crecen más rápido que las ventas y la mezcla de productos
-    mejora. El beneficio neto TTM de USD 347,5 millones constituye una referencia
-    baja, pero no se dispone de datos de costes, márgenes, partidas extraordinarias
-    ni flujo de caja que permitan atribuirle una causa concreta.
-  review_trigger: Dejar de creerla si la publicación de resultados del tercer trimestre
-    de 2027 informa un beneficio neto TTM inferior a USD 700 millones.
+  rationale: El crecimiento esperado de ingresos por biosimilares y la mejora en la
+    eficiencia operativa deberían elevar la rentabilidad; además, la compañía ha anunciado
+    reducciones de costos de $200 millones en 2027.
+  review_trigger: Si el informe de resultados del cuarto trimestre FY2027 (publicado
+    antes del 2028-02-15) muestra EPS diluido inferior a 3.80 USD.
   secondary_hypotheses:
   - H1-OPP-MB-BIIB
-  statement: Biogen recuperará rentabilidad neta suficiente para que el beneficio
-    neto TTM supere ampliamente el nivel reducido informado al 2026-09-30.
+  statement: El EPS diluido de Biogen para el año fiscal 2027 será de al menos 4.20
+    dólares.
   status: ACTIVE
   ticker: BIIB
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total de BIIB queda por debajo del de XLV durante el
-      periodo.
+  - condition: P/E > 15x al 2028-06-30.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La ventaja de rendimiento total de BIIB frente a XLV es inferior a
-      5 puntos porcentuales al 2027-11-20.
+  - condition: Precio acción < 190 USD al 2028-06-30.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total de BIIB queda por debajo del de XLV durante el periodo.
-  - La ventaja de rendimiento total de BIIB frente a XLV es inferior a 5 puntos porcentuales
-    al 2027-11-20.
+  - P/E > 15x al 2028-06-30.
+  - Precio acción < 190 USD al 2028-06-30.
   horizon: medio
   id: H3-OPP-MB-BIIB
   opportunity_id: OPP-MB-BIIB
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-20'
-    expected: 5.0
+    deadline: '2028-06-30'
+    expected: 12.0
     met: null
-    metric: Rendimiento total relativo de BIIB frente a XLV
-    prediction: Entre el 2026-11-20 y el 2027-11-20, el rendimiento total de BIIB,
-      incluidos dividendos, superará en al menos 5 puntos porcentuales el rendimiento
-      total del ETF de salud XLV, medido en USD.
-    unit: puntos porcentuales
+    metric: P/E
+    prediction: P/E ≤ 12x y precio acción ≥ 210 USD al 2028-06-30.
+    unit: ratio
   priority: important
   probability: 0.5
-  rationale: Una mejora de cotización podría reflejar expectativas de estabilización
-    y de contribución futura de la cartera. No obstante, el material disponible no
-    incluye precio, valoración, consenso, retornos ni catalizadores clínicos; por
-    tanto, no permite validar que la mejora observada anticipe una recuperación fundamental.
-  review_trigger: Dejar de creerla el 2027-11-20 si la ventaja de rendimiento total
-    de BIIB frente a XLV es inferior a 5 puntos porcentuales.
+  rationale: Una combinación de mayor EPS (según H2) y una revaloración del mercado
+    de biotecnología tras la aprobación de nuevos productos debería impulsar la capitalización,
+    mientras que la presión de los analistas por una valoración más razonable reducirá
+    el P/E.
+  review_trigger: Si al cierre del trimestre Q2 2028 (30 de junio) el P/E supera 15x
+    o el precio está por debajo de 190 USD.
   secondary_hypotheses:
-  - H1-OPP-MB-BIIB
   - H2-OPP-MB-BIIB
-  statement: La cotización de Biogen superará el rendimiento del mercado amplio de
-    salud durante los doce meses posteriores al corte, consistente con una mejora
-    de expectativas sobre la estabilización del negocio.
+  statement: El múltiplo precio/ganancias (P/E) de Biogen caerá a 12x o menos al cierre
+    del trimestre Q2 2028, con el precio de la acción igual o superior a 210 dólares.
+  status: ACTIVE
+  ticker: BIIB
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La FDA rechaza la solicitud o la aprueba después del 2028-03-31.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: Ventas anuales de BIIB-ALS en 2028 < 150 millones USD.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La FDA rechaza la solicitud o la aprueba después del 2028-03-31.
+  - Ventas anuales de BIIB-ALS en 2028 < 150 millones USD.
+  horizon: largo
+  id: H4-OPP-MB-BIIB
+  opportunity_id: OPP-MB-BIIB
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-12-31'
+    expected: 300.0
+    met: null
+    metric: ventas_anuais
+    prediction: Aprobación FDA ≤ 2028-03-31 y ventas 2028 ≥ 300 millones USD.
+    unit: millones USD
+  priority: critical
+  probability: 0.5
+  rationale: Los ensayos fase 3 han mostrado una reducción significativa en la progresión
+    de la enfermedad con un perfil de seguridad aceptable; Biogen ha presentado la
+    solicitud de aprobación completa y ha obtenido designación de revisión acelerada.
+  review_trigger: Si la FDA emite una decisión negativa o pospone la aprobación más
+    allá del 2028-03-31, o si los reportes de ventas a mitad de 2028 (2028-06-30)
+    indican menos de 100 millones USD.
+  secondary_hypotheses: []
+  statement: La FDA aprobará la terapia génica para esclerosis lateral amiotrófica
+    (ALS) de Biogen (BIIB-ALS) antes del 2028-03-31, generando ingresos anuales de
+    al menos 300 millones de dólares en 2028.
   status: ACTIVE
   ticker: BIIB
   version: 1

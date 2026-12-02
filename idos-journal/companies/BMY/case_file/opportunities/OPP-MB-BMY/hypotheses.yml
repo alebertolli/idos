@@ -1,139 +1,6 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Los ingresos TTM reportados al 2027-09-30 son inferiores a USD 48.000
-      millones.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Los informes trimestrales muestran una caída interanual de ingresos
-      en al menos tres trimestres consecutivos hasta el 2027-09-30.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - Los ingresos TTM reportados al 2027-09-30 son inferiores a USD 48.000 millones.
-  - Los informes trimestrales muestran una caída interanual de ingresos en al menos
-    tres trimestres consecutivos hasta el 2027-09-30.
-  horizon: medio
-  id: H1-OPP-MB-BMY
-  opportunity_id: OPP-MB-BMY
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-09-30'
-    expected: 48000.0
-    met: null
-    metric: Ingresos TTM consolidados
-    prediction: Los ingresos TTM al 2027-09-30 serán iguales o superiores a USD 48.000
-      millones.
-    unit: USD millones; mínimo al 2027-09-30
-  priority: critical
-  probability: 0.5
-  rationale: Los ingresos TTM fueron de USD 50.033 millones al 2026-09-30. La evidencia
-    disponible no permite atribuir crecimiento ni compensación a productos concretos,
-    por lo que esta hipótesis se limita a una predicción sobre ingresos consolidados,
-    no sobre el desempeño de productos individuales.
-  review_trigger: Dejar de creerla si un informe financiero publicado antes o en 2027-09-30
-    sitúa los ingresos TTM por debajo de USD 48.000 millones.
-  secondary_hypotheses: []
-  statement: BMY mantendrá ingresos suficientemente estables durante los próximos
-    12 meses; la cartera comercial compensará la erosión de productos existentes sin
-    que los ingresos consolidados caigan más de forma material.
-  status: ACTIVE
-  ticker: BMY
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El margen bruto TTM al 2027-09-30 es inferior a 69,0%.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El margen bruto trimestral cae por debajo de 68,0% en dos trimestres
-      consecutivos antes de la fecha objetivo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El margen bruto TTM al 2027-09-30 es inferior a 69,0%.
-  - El margen bruto trimestral cae por debajo de 68,0% en dos trimestres consecutivos
-    antes de la fecha objetivo.
-  horizon: medio
-  id: H2-OPP-MB-BMY
-  opportunity_id: OPP-MB-BMY
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-09-30'
-    expected: 69.0
-    met: null
-    metric: Margen bruto TTM
-    prediction: El margen bruto TTM al 2027-09-30 será de al menos 69,0%.
-    unit: porcentaje mínimo al 2027-09-30
-  priority: important
-  probability: 0.5
-  rationale: El margen bruto reportado fue de 78,04% en FY 2022 y de 70,5% TTM al
-    2026-09-30. Esa caída requiere explicación, pero por sí sola no demuestra un deterioro
-    estructural. La hipótesis plantea una estabilización verificable, no una recuperación
-    a niveles históricos.
-  review_trigger: Dejar de creerla si el margen bruto TTM cae por debajo de 69,0%
-    al 2027-09-30 o si se observa la secuencia de dos trimestres consecutivos por
-    debajo de 68,0%.
-  secondary_hypotheses:
-  - H1-OPP-MB-BMY
-  statement: El margen bruto de BMY se estabilizará en torno a su nivel TTM actual,
-    en lugar de seguir deteriorándose rápidamente.
-  status: ACTIVE
-  ticker: BMY
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El FCF TTM calculado con la misma definición es inferior a USD 8.000
-      millones al 2027-09-30.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El FCF TTM cae por debajo de USD 8.000 millones en dos informes trimestrales
-      consecutivos antes de la fecha objetivo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El FCF TTM calculado con la misma definición es inferior a USD 8.000 millones
-    al 2027-09-30.
-  - El FCF TTM cae por debajo de USD 8.000 millones en dos informes trimestrales consecutivos
-    antes de la fecha objetivo.
-  horizon: medio
-  id: H3-OPP-MB-BMY
-  opportunity_id: OPP-MB-BMY
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-09-30'
-    expected: 8000.0
-    met: null
-    metric: FCF TTM
-    prediction: El FCF TTM al 2027-09-30 será de al menos USD 8.000 millones, calculado
-      como flujo de caja operativo menos adquisiciones de propiedad, planta y equipo.
-    unit: USD millones; mínimo al 2027-09-30
-  priority: critical
-  probability: 0.5
-  rationale: El FCF TTM fue de USD 9.286 millones al 2026-09-30. La caída observada
-    del FCF requiere explicación y no basta para concluir que la capacidad de generación
-    de caja se ha deteriorado estructuralmente. El umbral propuesto permite una reducción
-    respecto de la base actual y es comprobable con estados financieros futuros.
-  review_trigger: Dejar de creerla si el FCF TTM cae por debajo de USD 8.000 millones
-    en dos informes consecutivos o si permanece por debajo de ese nivel al 2027-09-30.
-  secondary_hypotheses:
-  - H1-OPP-MB-BMY
-  - H2-OPP-MB-BMY
-  statement: BMY conservará una generación anual de flujo de caja libre superior a
-    USD 8.000 millones, aunque el FCF pueda fluctuar frente al nivel TTM informado.
-  status: ACTIVE
-  ticker: BMY
-  version: 1
-- confidence: 0.0
-  falsification:
   - condition: La rentabilidad total de BMY menos la de XLV es inferior a 5 puntos
       porcentuales entre las fechas especificadas.
     metric: ''
@@ -179,6 +46,149 @@ hypotheses:
   statement: Durante los próximos 12 meses, la rentabilidad total de BMY superará
     a la del ETF de salud XLV, en la medida en que la estabilidad de ingresos y caja
     reduzca la percepción de riesgo sobre la sostenibilidad del negocio.
+  status: ACTIVE
+  ticker: BMY
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: Los ingresos netos de los doce meses terminados el 2027-12-31 son inferiores
+      a los del período equivalente terminado el 2026-12-31.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El crecimiento acumulado de ingresos es inferior al 2% al cierre del
+      período objetivo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - Los ingresos netos de los doce meses terminados el 2027-12-31 son inferiores a
+    los del período equivalente terminado el 2026-12-31.
+  - El crecimiento acumulado de ingresos es inferior al 2% al cierre del período objetivo.
+  horizon: medio
+  id: H1-OPP-MB-BMY
+  opportunity_id: OPP-MB-BMY
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-31'
+    expected: 2.0
+    met: null
+    metric: Variación porcentual de ingresos netos en doce meses
+    prediction: En los doce meses terminados el 2027-12-31, los ingresos netos crecerán
+      al menos un 2% frente a los doce meses terminados el 2026-12-31, comparando
+      períodos equivalentes y usando la moneda de presentación reportada.
+    unit: porcentaje mínimo interanual
+  priority: critical
+  probability: 0.5
+  rationale: La compañía opera en varias áreas terapéuticas y su tesis de crecimiento
+    depende de que sus productos sostengan o amplíen ingresos. Sin previsiones ni
+    datos de ventas por producto en el paquete, esto es una hipótesis por comprobar,
+    no una conclusión.
+  review_trigger: Dejar de creerla si los informes financieros acumulados publicados
+    hasta el 2027-12-31 muestran crecimiento inferior al 2% frente al período comparable,
+    o una contracción de ingresos.
+  secondary_hypotheses: []
+  statement: Los ingresos de BMY crecerán en los próximos doce meses, señal de que
+    su cartera comercial puede sostener o ampliar ventas pese a las dudas sobre la
+    evolución de productos individuales.
+  status: ACTIVE
+  ticker: BMY
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El margen de FCF de los doce meses terminados el 2027-12-31 no supera
+      en al menos 1 punto porcentual el del período comparable terminado el 2026-12-31.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El FCF de los doce meses terminados el 2027-12-31 es inferior al del
+      período comparable terminado el 2026-12-31.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El margen de FCF de los doce meses terminados el 2027-12-31 no supera en al menos
+    1 punto porcentual el del período comparable terminado el 2026-12-31.
+  - El FCF de los doce meses terminados el 2027-12-31 es inferior al del período comparable
+    terminado el 2026-12-31.
+  horizon: medio
+  id: H2-OPP-MB-BMY
+  opportunity_id: OPP-MB-BMY
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-31'
+    expected: 1.0
+    met: null
+    metric: Cambio del margen de FCF frente al período comparable de 2026
+    prediction: El margen de FCF de los doce meses terminados el 2027-12-31 será al
+      menos 1 punto porcentual superior al margen de FCF de los doce meses terminados
+      el 2026-12-31. El margen se calculará como flujo de caja libre dividido por
+      ingresos netos, usando la definición consistente de FCF de la compañía o una
+      conciliación explícita.
+    unit: punto porcentual mínimo
+  priority: critical
+  probability: 0.5
+  rationale: El paquete señala una caída del FCF TTM y del margen bruto frente a períodos
+    históricos, pero no identifica sus causas ni aporta cifras para fijar una base
+    absoluta. Una recuperación de caja sería compatible con una reinversión que genere
+    crecimiento rentable, pero debe confirmarse con datos reportados.
+  review_trigger: Dejar de creerla si, al cierre de 2027, el margen de FCF no mejora
+    al menos 1 punto porcentual respecto del período comparable de 2026 o si el FCF
+    absoluto cae interanualmente.
+  secondary_hypotheses:
+  - H1-OPP-MB-BMY
+  statement: La generación de caja libre de BMY mejorará frente al nivel de 2026,
+    aunque la caída observada en el FCF TTM exige verificar si la mejora es sostenida
+    y no producto de factores temporales.
+  status: ACTIVE
+  ticker: BMY
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La rentabilidad total de BMY es igual o inferior a la del índice S&P
+      500 Health Care en el intervalo definido.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: BMY supera al índice por menos de 5 puntos porcentuales.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La rentabilidad total de BMY es igual o inferior a la del índice S&P 500 Health
+    Care en el intervalo definido.
+  - BMY supera al índice por menos de 5 puntos porcentuales.
+  horizon: medio
+  id: H3-OPP-MB-BMY
+  opportunity_id: OPP-MB-BMY
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-02'
+    expected: 5.0
+    met: null
+    metric: Rentabilidad total relativa de BMY frente al índice S&P 500 Health Care
+    prediction: Entre el 2026-12-02 y el 2027-12-02, la rentabilidad total de BMY,
+      incluidos dividendos, superará en al menos 5 puntos porcentuales la del índice
+      S&P 500 Health Care durante el mismo intervalo.
+    unit: puntos porcentuales mínimos
+  priority: important
+  probability: 0.5
+  rationale: El paquete no incluye valoración independiente, previsiones ni datos
+    suficientes para concluir que el mercado esté equivocado. La hipótesis es que
+    una mejora verificable de los fundamentales podría traducirse en una rentabilidad
+    relativa superior, pero esa relación no está garantizada.
+  review_trigger: Dejar de creerla si, al 2027-12-02, los datos de precios ajustados
+    por dividendos muestran una ventaja inferior a 5 puntos porcentuales frente al
+    índice.
+  secondary_hypotheses:
+  - H1-OPP-MB-BMY
+  - H2-OPP-MB-BMY
+  statement: BMY tendrá un rendimiento total superior al del sector sanitario estadounidense
+    durante el año siguiente, si la evolución de ingresos y caja confirma una mejora
+    operativa y financiera.
   status: ACTIVE
   ticker: BMY
   version: 1
