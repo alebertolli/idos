@@ -1,0 +1,27 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación requerida'
+- 'Market error: No se valida un error de valoración con la evidencia suministrada.'
+- 'Thesis: Airbnb opera una plataforma que conecta anfitriones y huéspedes para reservas
+  de alojamientos, experiencias y servicios. La evidencia financiera suministrada
+  muestra ingresos TTM de USD 13.933 mil mil'
+generated_at: '2026-12-02T05:46:39.613528-03:00'
+id: ass-fc0be83b
+recommendation: REVIEW
+risks:
+- evidencia: El modelo descrito depende de reservas en una plataforma de estancias,
+    experiencias y servicios.
+  riesgo: Sensibilidad del negocio a cambios en demanda de viajes y condiciones del
+    consumidor; el paquete no cuantifica esa exposición.
+- evidencia: El paquete no aporta medidas de cuota, ventaja competitiva ni exposición
+    regulatoria por mercado.
+  riesgo: La competencia o cambios regulatorios podrían afectar la oferta, la demanda
+    o la economía de la plataforma.
+- evidencia: La evidencia financiera señala stockanalysis.com como fuente; trusted_source_urls
+    está vacío.
+  riesgo: Las cifras financieras proceden de una sola fuente indicada para las series
+    y no hay URL autorizada en trusted_source_urls para validar los ratios solicitados.
+score: 58
+status: COMPLETED
+version: '3.0'

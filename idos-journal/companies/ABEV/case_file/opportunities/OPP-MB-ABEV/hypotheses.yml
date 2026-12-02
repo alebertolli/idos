@@ -1,161 +1,164 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Participación de mercado premium inferior al 10% en la encuesta de
-      Nielsen a la fecha objetivo.
+  - condition: La participación de mercado premium se mantiene por debajo del 9% al
+      cierre de 2027.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El lanzamiento del producto se retrasa más de 6 meses respecto al plan
-      anunciado.
+  - condition: El lanzamiento de la nueva marca se retrasa más de 12 meses o se cancela.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Participación de mercado premium inferior al 10% en la encuesta de Nielsen a la
-    fecha objetivo.
-  - El lanzamiento del producto se retrasa más de 6 meses respecto al plan anunciado.
+  - La participación de mercado premium se mantiene por debajo del 9% al cierre de
+    2027.
+  - El lanzamiento de la nueva marca se retrasa más de 12 meses o se cancela.
   horizon: medio
   id: H1-OPP-MB-ABEV
   opportunity_id: OPP-MB-ABEV
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-06-30'
+    deadline: '2027-12-31'
     expected: 12.0
     met: null
-    metric: participacion_mercado_premium
-    prediction: Participación de mercado premium en Brasil = 12% a 2027-06-30.
+    metric: participación de mercado premium en Brasil
+    prediction: La participación de mercado de Ambev en el segmento premium de cerveza
+      en Brasil será de 12% o superior.
     unit: porcentaje
   priority: critical
   probability: 0.5
-  rationale: La compañía ha anunciado inversiones en innovación de productos y ha
-    identificado una demanda creciente de cervezas premium en el mercado brasileño,
-    respaldado por estudios de consumo que muestran un crecimiento anual del 5% en
-    este segmento.
-  review_trigger: Si al 2027-04-30 la participación de mercado premium sigue por debajo
-    del 9% según datos de Euromonitor.
+  rationale: La compañía ha anunciado inversiones en innovación de productos y cuenta
+    con capacidad de producción ociosa. Estudios de consumo indican una tendencia
+    creciente hacia cervezas premium en el mercado brasileño, y Ambev posee la red
+    de distribución necesaria para escalar rápidamente.
+  review_trigger: Si al 30 de junio de 2027 la participación de mercado premium está
+    por debajo del 9% y no hay evidencia de lanzamiento de la nueva marca.
   secondary_hypotheses: []
-  statement: Ambev lanzará una nueva línea de cervezas premium en Brasil y aumentará
-    su participación de mercado en el segmento premium al 12% para mediados de 2027.
+  statement: Ambev lanzará una nueva marca premium de cerveza en Brasil y aumentará
+    su participación de mercado en el segmento premium en al menos 3 puntos porcentuales.
   status: ACTIVE
   ticker: ABEV
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: FCF reportado inferior a US$2.2 mil millones al cierre de 2027.
+  - condition: La razón FCF/EBITDA se sitúa por debajo de 0.70 al cierre del ejercicio
+      fiscal 2028.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Crecimiento interanual del FCF menor al 4%.
+  - condition: Ambev reporta un aumento sustancial del CAPEX que reduzca el FCF disponible.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - FCF reportado inferior a US$2.2 mil millones al cierre de 2027.
-  - Crecimiento interanual del FCF menor al 4%.
+  - La razón FCF/EBITDA se sitúa por debajo de 0.70 al cierre del ejercicio fiscal
+    2028.
+  - Ambev reporta un aumento sustancial del CAPEX que reduzca el FCF disponible.
   horizon: largo
   id: H2-OPP-MB-ABEV
   opportunity_id: OPP-MB-ABEV
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-31'
-    expected: 2500.0
+    deadline: '2028-06-30'
+    expected: 0.8
     met: null
-    metric: flujo_caja_libre
-    prediction: FCF 2027 = US$2.5 mil millones.
-    unit: millones_USD
+    metric: FCF/EBITDA
+    prediction: La razón FCF/EBITDA será ≥ 0.80.
+    unit: ratio
   priority: important
   probability: 0.5
-  rationale: El sólido margen bruto superior al 50% y la generación de efectivo neto,
-    combinados con la expansión de la línea premium y la optimización de costos operativos,
-    deberían impulsar la generación de efectivo.
-  review_trigger: Si el reporte financiero del Q4 2027 muestra un FCF acumulado menor
-    a US$2.0 mil millones.
+  rationale: La empresa ha mantenido históricamente una conversión de FCF a EBITDA
+    superior al 70% y ha reducido su CAPEX neto gracias a la optimización de la cadena
+    de suministro. La ausencia de deuda significativa permite destinar la mayor parte
+    del flujo a reinversión interna.
+  review_trigger: Si al 31 de marzo de 2028 la razón FCF/EBITDA está bajo 0.70.
   secondary_hypotheses:
-  - H1-OPP-MB-ABEV
-  statement: El flujo de caja libre (FCF) de Ambev crecerá un 8% interanual en 2027,
-    alcanzando US$2.5 mil millones al cierre del año fiscal 2027.
+  - H4-OPP-MB-ABEV
+  statement: Ambev convertirá al menos el 80% de su flujo de caja libre (FCF) en EBITDA,
+    demostrando una alta eficiencia operativa.
   status: ACTIVE
   ticker: ABEV
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: Precio de cierre superior a US$3.00 el 2027-09-30.
+  - condition: El EV/EBITDA se mantiene por debajo de 7.5 al cierre de 2028.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El consenso de analistas se mantiene por encima de US$3.30 sin ajuste
-      a la baja.
+  - condition: El precio de la acción cae más del 20% respecto a su nivel de diciembre
+      2026 sin justificación de deterioro operativo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Precio de cierre superior a US$3.00 el 2027-09-30.
-  - El consenso de analistas se mantiene por encima de US$3.30 sin ajuste a la baja.
-  horizon: corto
+  - El EV/EBITDA se mantiene por debajo de 7.5 al cierre de 2028.
+  - El precio de la acción cae más del 20% respecto a su nivel de diciembre 2026 sin
+    justificación de deterioro operativo.
+  horizon: largo
   id: H3-OPP-MB-ABEV
   opportunity_id: OPP-MB-ABEV
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-09-30'
-    expected: 2.97
+    deadline: '2028-12-31'
+    expected: 8.5
     met: null
-    metric: precio_accion
-    prediction: Precio acción ≤ US$2.97 a 2027-09-30.
-    unit: USD
-  priority: critical
+    metric: EV/EBITDA
+    prediction: El EV/EBITDA de Ambev será ≥ 8.5 al cierre del trimestre Q4 2028.
+    unit: veces
+  priority: important
   probability: 0.5
-  rationale: El precio actual supera ligeramente el consenso medio, lo que sugiere
-    una sobrevaloración que el mercado corregirá una vez que se publiquen los resultados
-    financieros de 2027 y se confirme la evolución de los márgenes.
-  review_trigger: Si el precio de la acción supera US$3.10 al 2027-08-31 y no hay
-    señales de corrección.
+  rationale: Los analistas subvaloran la capacidad de Ambev para generar flujo de
+    caja libre y reinvertirlo en crecimiento de marcas y eficiencia. Con la mejora
+    operativa esperada (H1 y H4) y la solidez financiera (H2), los inversionistas
+    ajustarán al alza la valoración.
+  review_trigger: Si al 30 de noviembre de 2028 el EV/EBITDA está bajo 7.5.
   secondary_hypotheses:
+  - H1-OPP-MB-ABEV
   - H2-OPP-MB-ABEV
-  statement: El precio de la acción de Ambev caerá al menos un 10% respecto al nivel
-    actual de US$3.305 antes del 30 de septiembre de 2027.
+  statement: El múltiplo EV/EBITDA de Ambev aumentará a 8.5x, reflejando una revaloración
+    del mercado basada en su capacidad de reinversión sin endeudamiento.
   status: ACTIVE
   ticker: ABEV
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: Margen bruto reportado inferior al 49% en el Q2 2027.
+  - condition: El ratio SG&A/Ventas se mantiene por encima del 22% al cierre de 2027.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Incremento del costo de materias primas superior al 15% sin compensación
-      de precios.
+  - condition: No se reportan ahorros significativos en los informes de gestión trimestrales.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Margen bruto reportado inferior al 49% en el Q2 2027.
-  - Incremento del costo de materias primas superior al 15% sin compensación de precios.
+  - El ratio SG&A/Ventas se mantiene por encima del 22% al cierre de 2027.
+  - No se reportan ahorros significativos en los informes de gestión trimestrales.
   horizon: corto
   id: H4-OPP-MB-ABEV
   opportunity_id: OPP-MB-ABEV
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-08-31'
-    expected: 51.0
+    deadline: '2027-09-30'
+    expected: 18.0
     met: null
-    metric: margen_bruto
-    prediction: Margen bruto Q2 2027 ≥ 51%.
+    metric: SG&A sobre ventas
+    prediction: El ratio SG&A/Ventas será ≤ 18% al cierre del ejercicio fiscal 2027.
     unit: porcentaje
-  priority: important
+  priority: critical
   probability: 0.5
-  rationale: Los márgenes históricos superiores al 50% y la mejora en la mezcla de
-    productos premium deberían sostener o elevar el margen bruto, a menos que haya
-    aumentos inesperados en costos de materias primas.
-  review_trigger: Si el reporte financiero del Q2 2027 muestra un margen bruto ≤ 48%
-    antes del 2027-08-15.
+  rationale: La compañía ha anunciado un programa de eficiencia operativa que incluye
+    inversión en tecnología de gestión de canales y reducción de personal administrativo.
+    La presión de márgenes en el sector defensivo obliga a optimizar costos.
+  review_trigger: Si al 30 de junio de 2027 el ratio SG&A/Ventas supera el 22%.
   secondary_hypotheses: []
-  statement: El margen bruto de Ambev se mantendrá por encima del 51% en el segundo
-    trimestre de 2027.
+  statement: Ambev reducirá su ratio de gastos SG&A sobre ventas en al menos 5 puntos
+    porcentuales, impulsado por iniciativas de automatización y racionalización de
+    la fuerza de ventas.
   status: ACTIVE
   ticker: ABEV
   version: 1

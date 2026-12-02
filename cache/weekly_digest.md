@@ -1,6 +1,6 @@
 # IDOS DDD Research Digest
 
-_Generado: 2026-12-02 03:22 AR _
+_Generado: 2026-12-02 05:46 AR _
 
 ## Resumen
 
@@ -12,34 +12,35 @@ _Generado: 2026-12-02 03:22 AR _
 
 ### STEP 2 - Research (DDD + AOIF + Hypothesis)
 
-- ✅ **AAPL** (OPP-20261023-002): score=85, class=?
-- ✅ **AAPL** (OPP-MB-AAPL): score=60, class=?
-- ✅ **ABBV** (OPP-20261023-001): score=66, class=?
+- ✅ **ABEV** (OPP-MB-ABEV): score=87, class=?
+- ✅ **ABNB** (OPP-20261023-003): score=67, class=?
+- ✅ **ABNB** (OPP-MB-ABNB): score=58, class=?
 
 ### STEP 3-7 - Assessment Pipeline
 
-- ⚠️ **AAPL**
-  - Opp: [OPP-20261023-002]
+- ⚠️ **ABEV**
+  - Opp: [OPP-MB-ABEV]
+  - Conviction: 64/100 | Rec: BLOCKED
+  - Scores: Business: 68 | Valuation: 60 | Recovery: 56 | Risk: 80 | Portfolio: 50
+  - Rules BLOCKED:
+    - 🚫 RULE-001: Business quality: 68/70
+    - 🚫 RULE-005: Conviction: 64/65
+- ⚠️ **ABNB**
+  - Opp: [OPP-20261023-003]
+  - Conviction: 63/100 | Rec: BLOCKED
+  - Scores: Business: 68 | Valuation: 50 | Recovery: 64 | Risk: 80 | Portfolio: 50
+  - Rules BLOCKED:
+    - 🚫 RULE-001: Business quality: 68/70
+    - 🚫 RULE-005: Conviction: 63/65
+    - 🚫 RULE-008: B/R 2.9:1 ❌ (Bull +32.8% / Bear -11.1%)
+- ⚠️ **ABNB**
+  - Opp: [OPP-MB-ABNB]
   - Conviction: 61/100 | Rec: BLOCKED
-  - Scores: Business: 72 | Valuation: 50 | Recovery: 59 | Risk: 70 | Portfolio: 50
+  - Scores: Business: 68 | Valuation: 50 | Recovery: 54 | Risk: 80 | Portfolio: 50
   - Rules BLOCKED:
+    - 🚫 RULE-001: Business quality: 68/70
     - 🚫 RULE-005: Conviction: 61/65
-    - 🚫 RULE-008: B/R 2.1:1 ❌ (Bull +31.0% / Bear -14.6%)
-- ⚠️ **AAPL**
-  - Opp: [OPP-MB-AAPL]
-  - Conviction: 60/100 | Rec: BLOCKED
-  - Scores: Business: 72 | Valuation: 50 | Recovery: 54 | Risk: 70 | Portfolio: 50
-  - Rules BLOCKED:
-    - 🚫 RULE-005: Conviction: 60/65
-    - 🚫 RULE-008: B/R 0.7:1 ❌ (Bull +21.0% / Bear -28.8%)
-- ⚠️ **ABBV**
-  - Opp: [OPP-20261023-001]
-  - Conviction: 60/100 | Rec: BLOCKED
-  - Scores: Business: 67 | Valuation: 50 | Recovery: 62 | Risk: 70 | Portfolio: 50
-  - Rules BLOCKED:
-    - 🚫 RULE-001: Business quality: 67/70
-    - 🚫 RULE-005: Conviction: 60/65
-    - 🚫 RULE-008: B/R 1.4:1 ❌ (Bull +22.9% / Bear -16.8%)
+    - 🚫 RULE-008: B/R 2.9:1 ❌ (Bull +32.8% / Bear -11.1%)
 
 ---
 

@@ -1,131 +1,6 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Los ingresos de Experiences representan menos del 12% de los ingresos
-      brutos en el reporte de Q4 2027.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La compañía elimina o reduce significativamente la oferta de Experiences
-      antes de esa fecha.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - Los ingresos de Experiences representan menos del 12% de los ingresos brutos en
-    el reporte de Q4 2027.
-  - La compañía elimina o reduce significativamente la oferta de Experiences antes
-    de esa fecha.
-  horizon: medio
-  id: H1-OPP-MB-ABNB
-  opportunity_id: OPP-MB-ABNB
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-12-31'
-    expected: 15.0
-    met: null
-    metric: participación de ingresos de Experiences
-    prediction: Para el trimestre terminado el 2027-12-31, los ingresos de Airbnb
-      Experiences representarán al menos el 15% de los ingresos brutos consolidados.
-    unit: porcentaje
-  priority: critical
-  probability: 0.5
-  rationale: La compañía ha anunciado una estrategia de diversificación de productos
-    y ha invertido en marketing y alianzas locales para experiencias, lo que históricamente
-    aumenta la proporción de ingresos de servicios complementarios.
-  review_trigger: Si en el reporte Q3 2027 los ingresos de Experiences caen por debajo
-    del 10% del total, reconsideraremos la hipótesis.
-  secondary_hypotheses: []
-  statement: Airbnb incrementará la participación de ingresos de Airbnb Experiences
-    al 15% del total de ingresos brutos para finales de 2027.
-  status: ACTIVE
-  ticker: ABNB
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El margen de FCF ajustado es inferior al 20% en el reporte de Q2 2028.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Se reporta un aumento inesperado de CAPEX que reduzca el FCF por debajo
-      del 22%.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El margen de FCF ajustado es inferior al 20% en el reporte de Q2 2028.
-  - Se reporta un aumento inesperado de CAPEX que reduzca el FCF por debajo del 22%.
-  horizon: largo
-  id: H2-OPP-MB-ABNB
-  opportunity_id: OPP-MB-ABNB
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-06-30'
-    expected: 25.0
-    met: null
-    metric: margen de flujo de caja libre ajustado
-    prediction: Al cierre del trimestre terminado el 2028-06-30, el margen de FCF
-      ajustado será ≥ 25%.
-    unit: porcentaje
-  priority: important
-  probability: 0.5
-  rationale: El crecimiento de ingresos de alto margen (Experiences) y la mejora en
-    la eficiencia operativa (optimización de costos de adquisición y mayor retención)
-    deberían impulsar la generación de efectivo sin requerir inversiones de capital
-    significativas.
-  review_trigger: Si en el reporte Q2 2028 el margen de FCF ajustado está por debajo
-    del 20%, la hipótesis se descartará.
-  secondary_hypotheses:
-  - H1-OPP-MB-ABNB
-  statement: El margen de flujo de caja libre ajustado (FCF/Ingresos) alcanzará el
-    25% para mediados de 2028.
-  status: ACTIVE
-  ticker: ABNB
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El precio de cierre el 2027-09-30 es inferior a 200 USD.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El múltiplo EV/EBITDA cae por debajo del promedio histórico de 20x.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El precio de cierre el 2027-09-30 es inferior a 200 USD.
-  - El múltiplo EV/EBITDA cae por debajo del promedio histórico de 20x.
-  horizon: corto
-  id: H3-OPP-MB-ABNB
-  opportunity_id: OPP-MB-ABNB
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-09-30'
-    expected: 210.0
-    met: null
-    metric: precio de la acción
-    prediction: El precio de cierre de la acción en la fecha de mercado 2027-09-30
-      será ≥ 210 USD.
-    unit: USD
-  priority: critical
-  probability: 0.5
-  rationale: La combinación de mayor rentabilidad bruta, flujo de caja libre robusto
-    y la percepción de subvaloración (precio actual 173.38 USD) debería impulsar la
-    revaluación del múltiplo EV/EBITDA por parte del mercado.
-  review_trigger: Si el precio de la acción no supera los 200 USD al cierre del trimestre
-    Q3 2027, la hipótesis será revisada.
-  secondary_hypotheses:
-  - H2-OPP-MB-ABNB
-  statement: El precio de la acción de Airbnb superará los 210 USD antes del 30 de
-    septiembre de 2027.
-  status: ACTIVE
-  ticker: ABNB
-  version: 1
-- confidence: 0.0
-  falsification:
   - condition: El crecimiento de listados activos es inferior al 15% YoY al cierre
       de 2027.
     metric: ''
@@ -161,6 +36,147 @@ hypotheses:
   secondary_hypotheses: []
   statement: El número total de listados activos crecerá un 20% interanual y generará
     al menos un 10% de incremento en noches reservadas para finales de 2027.
+  status: ACTIVE
+  ticker: ABNB
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El crecimiento interanual de noches y experiencias reservadas en el
+      ejercicio 2027 es inferior al 8%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: Airbnb informa una caída interanual de esa métrica en dos trimestres
+      consecutivos de 2027.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El crecimiento interanual de noches y experiencias reservadas en el ejercicio
+    2027 es inferior al 8%.
+  - Airbnb informa una caída interanual de esa métrica en dos trimestres consecutivos
+    de 2027.
+  horizon: medio
+  id: H1-OPP-MB-ABNB
+  opportunity_id: OPP-MB-ABNB
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-03-31'
+    expected: 8.0
+    met: null
+    metric: Crecimiento interanual de noches y experiencias reservadas en el ejercicio
+      fiscal 2027
+    prediction: En el ejercicio fiscal terminado el 2027-12-31, las noches y experiencias
+      reservadas crecerán al menos un 8% respecto del ejercicio fiscal 2026, según
+      la métrica publicada por Airbnb.
+    unit: porcentaje mínimo
+  priority: critical
+  probability: 0.5
+  rationale: La plataforma conecta anfitriones y huéspedes en varios tipos de oferta,
+    lo que podría sostener la actividad si continúa atrayendo demanda y ampliando
+    la oferta disponible. Sin embargo, la información aportada no demuestra la continuidad
+    del crecimiento; esta hipótesis depende de los resultados operativos futuros.
+  review_trigger: Dejar de creerla si la métrica publicada para cualquier trimestre
+    de 2027 cae interanualmente y el siguiente trimestre también registra una caída,
+    o si el resultado del ejercicio 2027 queda por debajo del 8%.
+  secondary_hypotheses: []
+  statement: Airbnb mantendrá crecimiento operativo positivo y aumentará las noches
+    y experiencias reservadas durante el ejercicio 2027.
+  status: ACTIVE
+  ticker: ABNB
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El margen FCF del ejercicio 2027 es inferior al 30%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El FCF anual de 2027 es negativo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El margen FCF del ejercicio 2027 es inferior al 30%.
+  - El FCF anual de 2027 es negativo.
+  horizon: medio
+  id: H2-OPP-MB-ABNB
+  opportunity_id: OPP-MB-ABNB
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-03-31'
+    expected: 30.0
+    met: null
+    metric: Margen de FCF del ejercicio fiscal 2027
+    prediction: El margen de flujo de caja libre del ejercicio fiscal 2027 será al
+      menos del 30%, calculado como FCF anual dividido por ingresos anuales.
+    unit: porcentaje mínimo de ingresos
+  priority: critical
+  probability: 0.5
+  rationale: La evidencia suministrada indica ingresos TTM de USD 13.933 mil millones
+    y FCF TTM de USD 5.012 mil millones al 2026-09-30, equivalentes a un margen FCF
+    aproximado del 36%. La hipótesis sostiene que la generación de caja no se deteriorará
+    materialmente, pero la información disponible no permite atribuir esa conversión
+    a factores recurrentes ni cuantificar las necesidades de reinversión.
+  review_trigger: Dejar de creerla si Airbnb reporta un margen FCF inferior al 30%
+    para el ejercicio 2027, o antes si informa FCF negativo en dos trimestres consecutivos
+    de 2027.
+  secondary_hypotheses:
+  - H1-OPP-MB-ABNB
+  statement: Airbnb conservará una conversión sólida de ingresos en flujo de caja
+    libre durante el ejercicio 2027.
+  status: ACTIVE
+  ticker: ABNB
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La rentabilidad total de ABNB desde el cierre del 2026-12-02 hasta
+      el cierre del 2027-12-02 no supera la de XLY en al menos 5 puntos porcentuales.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: ABNB registra una rentabilidad total inferior a la de XLY durante el
+      período de medición.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La rentabilidad total de ABNB desde el cierre del 2026-12-02 hasta el cierre del
+    2027-12-02 no supera la de XLY en al menos 5 puntos porcentuales.
+  - ABNB registra una rentabilidad total inferior a la de XLY durante el período de
+    medición.
+  horizon: medio
+  id: H3-OPP-MB-ABNB
+  opportunity_id: OPP-MB-ABNB
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-02'
+    expected: 5.0
+    met: null
+    metric: Rentabilidad total de ABNB menos rentabilidad total de XLY
+    prediction: Entre el cierre del 2026-12-02 y el cierre del 2027-12-02, la rentabilidad
+      total de ABNB, incluidos dividendos si los hubiera, superará la rentabilidad
+      total de XLY en al menos 5 puntos porcentuales.
+    unit: puntos porcentuales mínimos en 12 meses
+  priority: important
+  probability: 0.5
+  rationale: El crecimiento operativo y la conversión de caja podrían respaldar el
+    desempeño bursátil. No obstante, el rango amplio de objetivos de analistas no
+    prueba que el mercado esté equivocado y la información aportada no incluye cotización,
+    expectativas incorporadas ni un modelo de valoración; por ello, esta hipótesis
+    se plantea como una predicción relativa de rentabilidad, no como una afirmación
+    de infravaloración.
+  review_trigger: Dejar de creerla el 2027-12-02 si el diferencial de rentabilidad
+    total frente a XLY es inferior a 5 puntos porcentuales; no interpretar los objetivos
+    de analistas como confirmación independiente de la hipótesis.
+  secondary_hypotheses:
+  - H1-OPP-MB-ABNB
+  - H2-OPP-MB-ABNB
+  statement: Desde la fecha de corte, las acciones de Airbnb obtendrán una rentabilidad
+    total superior a la del ETF Consumer Discretionary Select Sector SPDR (XLY) en
+    los siguientes doce meses.
   status: ACTIVE
   ticker: ABNB
   version: 1
