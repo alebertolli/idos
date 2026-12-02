@@ -1,21 +1,21 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: AWS registra crecimiento interanual inferior al 18% en dos o más de
-      esos cuatro trimestres.
+  - condition: Los ingresos de AWS del trimestre terminado el 2027-09-30 crecen menos
+      del 15% interanual.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Amazon atribuye una desaceleración de AWS a menor demanda de nube o
-      de cargas de trabajo de IA, en vez de a restricciones temporales de capacidad.
+  - condition: Amazon deja de informar ingresos de AWS de forma que impida verificar
+      la comparación interanual.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - AWS registra crecimiento interanual inferior al 18% en dos o más de esos cuatro
-    trimestres.
-  - Amazon atribuye una desaceleración de AWS a menor demanda de nube o de cargas
-    de trabajo de IA, en vez de a restricciones temporales de capacidad.
+  - Los ingresos de AWS del trimestre terminado el 2027-09-30 crecen menos del 15%
+    interanual.
+  - Amazon deja de informar ingresos de AWS de forma que impida verificar la comparación
+    interanual.
   horizon: medio
   id: H1-OPP-MULTIBAGGERS-AMZN-0001
   opportunity_id: OPP-MULTIBAGGERS-AMZN-0001
@@ -23,47 +23,41 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2027-11-15'
-    expected: 18.0
+    expected: 15.0
     met: null
-    metric: Crecimiento interanual de ingresos de AWS
-    prediction: En al menos tres de los cuatro trimestres fiscales que terminen entre
-      2026-12-31 y 2027-09-30, los ingresos trimestrales de AWS crecerán al menos
-      18% interanual, según los informes de resultados publicados hasta 2027-11-15.
-    unit: porcentaje mínimo en al menos 3 de 4 trimestres
-  priority: critical
+    metric: crecimiento interanual de ingresos de AWS
+    prediction: En el informe del trimestre terminado el 2027-09-30, los ingresos
+      de AWS serán al menos un 15% superiores a los del mismo trimestre del año anterior,
+      medidos en dólares reportados.
+    unit: porcentaje mínimo
+  priority: important
   probability: 0.5
-  rationale: La expansión de cargas de trabajo de nube e IA puede impulsar el consumo
-    de infraestructura de AWS. Si esa demanda se traduce en ventas, AWS podría crecer
-    más rápido que el negocio consolidado; el contexto identifica esta capacidad como
-    un posible factor que el mercado subestima. No se proporcionaron datos de eventos
-    recientes, por lo que esta hipótesis deberá contrastarse con los próximos resultados
-    publicados.
-  review_trigger: Dejar de creerla si dos trimestres consecutivos del período muestran
-    crecimiento interanual de AWS inferior al 18%, según los resultados publicados
-    para esos trimestres.
+  rationale: Amazon opera en varios negocios, incluido AWS, y la escala de ingresos
+    consolidada informada —USD 797.455 millones en los últimos doce meses al 2026-09-30—
+    ofrece una base amplia. La hipótesis es que la demanda de servicios en la nube
+    permitirá que AWS siga creciendo con más rapidez que un negocio maduro.
+  review_trigger: Dejar de creerla si el informe del trimestre terminado el 2027-09-30
+    muestra crecimiento interanual de AWS inferior al 15%.
   secondary_hypotheses: []
-  statement: AWS mantendrá un crecimiento de ingresos de al menos 18% interanual en
-    la mayoría de los próximos cuatro trimestres reportados, reflejando una demanda
-    sostenida de servicios de nube e IA.
+  statement: AWS mantendrá un crecimiento de ingresos de dos dígitos, apoyando la
+    expansión del negocio más allá del comercio minorista.
   status: ACTIVE
   ticker: AMZN
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El margen operativo promedio de AWS en esos cuatro trimestres es inferior
-      al 30%.
+  - condition: El FCF TTM al 2027-09-30 es igual o inferior a USD 0.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El margen operativo de AWS cae por debajo del 27% en dos trimestres
-      consecutivos del período.
+  - condition: El FCF TTM continúa negativo y no mejora frente a -USD 46.892 millones
+      al 2026-09-30.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen operativo promedio de AWS en esos cuatro trimestres es inferior al 30%.
-  - El margen operativo de AWS cae por debajo del 27% en dos trimestres consecutivos
-    del período.
+  - El FCF TTM al 2027-09-30 es igual o inferior a USD 0.
+  - El FCF TTM continúa negativo y no mejora frente a -USD 46.892 millones al 2026-09-30.
   horizon: medio
   id: H2-OPP-MULTIBAGGERS-AMZN-0001
   opportunity_id: OPP-MULTIBAGGERS-AMZN-0001
@@ -71,127 +65,118 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2027-11-15'
-    expected: 30.0
+    expected: 0.0
     met: null
-    metric: Margen operativo promedio trimestral de AWS
-    prediction: El margen operativo de AWS será de al menos 30% en el promedio de
-      los cuatro trimestres fiscales que terminen entre 2026-12-31 y 2027-09-30, calculado
-      como ingreso operativo de AWS dividido por ingresos de AWS.
-    unit: porcentaje mínimo en cuatro trimestres
-  priority: important
+    metric: FCF TTM
+    prediction: El FCF TTM será superior a USD 0 al 2027-09-30, según la definición
+      de flujo de caja libre utilizada en los informes de Amazon.
+    unit: USD millones; superior a este valor
+  priority: critical
   probability: 0.5
-  rationale: Si AWS convierte el crecimiento de ventas en beneficios operativos, la
-    expansión del negocio puede aportar más valor que un aumento de ingresos sin rentabilidad.
-    Esta hipótesis complementa la de crecimiento, pero también depende de que el gasto
-    en centros de datos, capacidad y otros costos no erosione sustancialmente los
-    márgenes.
-  review_trigger: Dejar de creerla si dos trimestres consecutivos registran un margen
-    operativo de AWS inferior al 27%, o cuando se publique el cuarto trimestre del
-    período si el promedio de los cuatro trimestres queda por debajo del 30%.
+  rationale: Al 2026-09-30, Amazon registra FCF TTM de -USD 46.892 millones pese a
+    ingresos TTM de USD 797.455 millones y beneficio neto TTM de USD 134.779 millones.
+    Si la inversión reciente empieza a contribuir a la operación y se modera el gasto
+    de capital, la caja operativa podría superar las inversiones.
+  review_trigger: Dejar de creerla si el informe del tercer trimestre de 2027 confirma
+    FCF TTM igual o inferior a cero.
   secondary_hypotheses:
   - H1-OPP-MULTIBAGGERS-AMZN-0001
-  statement: AWS conservará una rentabilidad operativa elevada durante el próximo
-    ciclo de cuatro trimestres, de modo que el crecimiento de ingresos contribuya
-    a sostener o ampliar sus beneficios operativos.
+  statement: La conversión de las inversiones en generación de caja mejorará y el
+    flujo de caja libre TTM volverá a terreno positivo.
   status: ACTIVE
   ticker: AMZN
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El flujo de caja libre de los últimos doce meses al 2027-09-30 es inferior
-      a 10.000 millones de dólares.
+  - condition: La rentabilidad total de AMZN supera a la del S&P 500 en menos de 5
+      puntos porcentuales durante el periodo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El flujo de caja libre de los últimos doce meses continúa siendo negativo
-      al 2027-09-30.
+  - condition: La rentabilidad total de AMZN es igual o inferior a la del S&P 500
+      durante el periodo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El flujo de caja libre de los últimos doce meses al 2027-09-30 es inferior a 10.000
-    millones de dólares.
-  - El flujo de caja libre de los últimos doce meses continúa siendo negativo al 2027-09-30.
+  - La rentabilidad total de AMZN supera a la del S&P 500 en menos de 5 puntos porcentuales
+    durante el periodo.
+  - La rentabilidad total de AMZN es igual o inferior a la del S&P 500 durante el
+    periodo.
   horizon: medio
   id: H3-OPP-MULTIBAGGERS-AMZN-0001
   opportunity_id: OPP-MULTIBAGGERS-AMZN-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-15'
-    expected: 10000000000.0
+    deadline: '2027-12-02'
+    expected: 5.0
     met: null
-    metric: Flujo de caja libre de últimos doce meses al 2027-09-30
-    prediction: El flujo de caja libre de Amazon de los últimos doce meses será de
-      al menos 10.000 millones de dólares para el período terminado el 2027-09-30,
-      definido como flujo de caja operativo menos compras de propiedad y equipo, incluidos
-      los arrendamientos financieros cuando así se presenten en la conciliación oficial
-      de la compañía.
-    unit: dólares estadounidenses como mínimo
-  priority: critical
+    metric: rentabilidad total relativa de AMZN frente al S&P 500
+    prediction: Entre el cierre del 2026-12-02 y el cierre del 2027-12-02, la rentabilidad
+      total de AMZN superará la rentabilidad total del S&P 500 en al menos 5 puntos
+      porcentuales, con dividendos reinvertidos.
+    unit: puntos porcentuales de exceso mínimo
+  priority: informational
   probability: 0.5
-  rationale: El crecimiento de AWS y una asignación de capital disciplinada podrían
-    elevar el flujo de caja operativo más rápido que el gasto de capital. La tesis
-    de inversión, sin embargo, reconoce que el flujo de caja libre negativo es una
-    presión central; por ello, la recuperación debe comprobarse con una métrica de
-    caja observada, no inferirse del crecimiento de ingresos.
-  review_trigger: Dejar de creerla si la cifra de últimos doce meses publicada para
-    el 2027-06-30 es negativa, o si la cifra para el 2027-09-30 es inferior a 10.000
-    millones de dólares.
+  rationale: La combinación de comercio minorista, publicidad, suscripciones y AWS
+    puede ofrecer varias fuentes de crecimiento; si AWS mantiene su expansión y mejora
+    la conversión de caja, el mercado podría valorar favorablemente la diversificación
+    y la capacidad de reinversión. La rentabilidad relativa permitirá contrastar esta
+    tesis sin depender de un precio objetivo no sustentado por los datos disponibles.
+  review_trigger: Dejar de creerla al cierre del 2027-12-02 si la rentabilidad relativa
+    acumulada es inferior a 5 puntos porcentuales.
   secondary_hypotheses:
   - H1-OPP-MULTIBAGGERS-AMZN-0001
   - H2-OPP-MULTIBAGGERS-AMZN-0001
-  statement: Amazon recuperará flujo de caja libre positivo en términos de últimos
-    doce meses, pese a las necesidades de inversión de capital.
+  statement: La acción de AMZN obtendrá una rentabilidad total superior a la del S&P
+    500 durante los próximos doce meses.
   status: ACTIVE
   ticker: AMZN
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total de AMZN menos el rendimiento total del Nasdaq-100
-      durante el período es inferior a 5 puntos porcentuales.
+  - condition: La deuda neta al 2027-09-30 supera en más de un 10% el valor calculado
+      al 2026-09-30.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: AMZN obtiene un rendimiento total inferior al del Nasdaq-100 durante
-      el período.
+  - condition: La comparación no puede realizarse por cambios no conciliables en la
+      definición o presentación de deuda y efectivo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total de AMZN menos el rendimiento total del Nasdaq-100 durante
-    el período es inferior a 5 puntos porcentuales.
-  - AMZN obtiene un rendimiento total inferior al del Nasdaq-100 durante el período.
-  horizon: largo
+  - La deuda neta al 2027-09-30 supera en más de un 10% el valor calculado al 2026-09-30.
+  - La comparación no puede realizarse por cambios no conciliables en la definición
+    o presentación de deuda y efectivo.
+  horizon: medio
   id: H4-OPP-MULTIBAGGERS-AMZN-0001
   opportunity_id: OPP-MULTIBAGGERS-AMZN-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-01'
-    expected: 5.0
+    deadline: '2027-11-15'
+    expected: 10.0
     met: null
-    metric: Rendimiento total relativo de AMZN frente al Nasdaq-100
-    prediction: Entre el cierre del mercado del 2026-12-01 y el cierre del 2027-12-01,
-      el rendimiento total de AMZN, incluidos dividendos si los hubiera, superará
-      al del Nasdaq-100 en al menos 5 puntos porcentuales.
-    unit: puntos porcentuales como mínimo
+    metric: variación de deuda neta frente al 2026-09-30
+    prediction: La deuda neta al 2027-09-30 no será más de un 10% superior a la deuda
+      neta al 2026-09-30, calculada de manera consistente como deuda financiera menos
+      efectivo y equivalentes.
+    unit: porcentaje máximo de aumento
   priority: important
   probability: 0.5
-  rationale: Si AWS mantiene crecimiento y rentabilidad, y Amazon convierte ese desempeño
-    en flujo de caja libre positivo, el mercado podría reconocer una mayor capacidad
-    de generación de beneficios y caja. La predicción es relativa al Nasdaq-100 para
-    separar el desempeño de Amazon del movimiento general de grandes empresas tecnológicas.
-  review_trigger: Dejar de creerla al cierre del 2027-12-01 si la diferencia de rendimiento
-    total frente al Nasdaq-100 es inferior a 5 puntos porcentuales; antes de esa fecha,
-    reconsiderarla si se incumplen H1 y H3 en los términos definidos.
+  rationale: La evidencia disponible al 2026-09-30 identifica deuda neta positiva
+    y FCF TTM negativo. Si la conversión de caja mejora, Amazon podrá financiar inversiones
+    sin que la deuda neta aumente de forma sustancial; si la caja no se recupera,
+    la combinación de inversión y endeudamiento podría debilitar el balance.
+  review_trigger: Dejar de creerla si el informe del tercer trimestre de 2027 muestra
+    un aumento superior al 10% de la deuda neta frente al 2026-09-30, con definiciones
+    comparables.
   secondary_hypotheses:
-  - H1-OPP-MULTIBAGGERS-AMZN-0001
   - H2-OPP-MULTIBAGGERS-AMZN-0001
-  - H3-OPP-MULTIBAGGERS-AMZN-0001
-  statement: La acción de Amazon superará al Nasdaq-100 en rendimiento total durante
-    los doce meses posteriores a la fecha de corte, a medida que los resultados de
-    AWS y la generación de caja respalden la valoración.
+  statement: La posición de deuda neta positiva no se deteriorará materialmente mientras
+    Amazon ejecuta su programa de inversión.
   status: ACTIVE
   ticker: AMZN
   version: 1

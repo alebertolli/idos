@@ -1,157 +1,205 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Crecimiento de ventas omnicanal inferior al 8% YoY.
+  - condition: El crecimiento acumulado de ventas netas en esos cuatro trimestres
+      es inferior al 3% interanual.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Disminución de ventas omnicanal en cualquier trimestre del FY2027.
+  - condition: Una marca principal informada por la compañía registra una caída acumulada
+      de ventas superior al 5% interanual.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La compañía deja de divulgar información suficiente para evaluar ventas
+      por marca; en ese caso, la hipótesis no se confirma.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Crecimiento de ventas omnicanal inferior al 8% YoY.
-  - Disminución de ventas omnicanal en cualquier trimestre del FY2027.
+  - El crecimiento acumulado de ventas netas en esos cuatro trimestres es inferior
+    al 3% interanual.
+  - Una marca principal informada por la compañía registra una caída acumulada de
+    ventas superior al 5% interanual.
+  - La compañía deja de divulgar información suficiente para evaluar ventas por marca;
+    en ese caso, la hipótesis no se confirma.
   horizon: medio
   id: H1-OPP-20261023-014
   opportunity_id: OPP-20261023-014
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-06-30'
-    expected: 12.0
+    deadline: '2027-12-02'
+    expected: 3.0
     met: null
-    metric: Crecimiento ventas omnicanal
-    prediction: Las ventas netas omnicanal crecerán al menos un 12% respecto al FY2026.
+    metric: Crecimiento interanual de ventas netas acumuladas en cuatro trimestres
+    prediction: En los cuatro trimestres consecutivos más recientes publicados hasta
+      2027-12-02, las ventas netas acumuladas crecerán al menos 3% interanual y ninguna
+      marca principal informada por la compañía registrará una caída acumulada de
+      ventas superior al 5%.
     unit: '%'
   priority: critical
   probability: 0.5
-  rationale: La compañía ha invertido $250 M en plataformas digitales, mejoró la integración
-    de inventario entre tienda y e‑commerce y lanzó campañas de marketing dirigidas
-    a millennials, lo que históricamente impulsa ventas omnicanal en el sector.
-  review_trigger: Si el reporte del Q2 FY2027 muestra un crecimiento inferior al 5%
-    respecto al mismo período del año anterior.
+  rationale: 'La diversificación de marcas y la venta omnicanal podrían ampliar las
+    fuentes de demanda y amortiguar debilidades puntuales. Esta hipótesis es provisional:
+    el contexto no aporta resultados recientes desglosados por marca ni por canal.'
+  review_trigger: Dejar de creerla si dos informes trimestrales consecutivos publicados
+    antes del 2027-12-02 muestran ventas netas interanuales decrecientes, o si un
+    informe muestra una caída acumulada superior al 5% en una marca principal.
   secondary_hypotheses: []
-  statement: Abercrombie & Fitch logrará un crecimiento de ventas netas omnicanal
-    superior al 12% interanual en el FY2027.
+  statement: La combinación de marcas y canales de ANF sostendrá un crecimiento positivo
+    de ventas, sin depender únicamente de una sola marca o del canal digital.
   status: ACTIVE
   ticker: ANF
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: Ratio FCF/EBIT inferior al 70% al cierre del FY2027.
+  - condition: El flujo de caja libre del ejercicio fiscal 2028 equivale a menos del
+      70% del beneficio neto atribuible.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Generación de flujo de caja libre negativo en cualquier trimestre del
-      FY2027.
+  - condition: El flujo de caja libre del ejercicio fiscal 2028 es negativo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La conversión aparente depende de una reducción de inventarios que
+      no se sostiene en el siguiente informe trimestral disponible.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Ratio FCF/EBIT inferior al 70% al cierre del FY2027.
-  - Generación de flujo de caja libre negativo en cualquier trimestre del FY2027.
+  - El flujo de caja libre del ejercicio fiscal 2028 equivale a menos del 70% del
+    beneficio neto atribuible.
+  - El flujo de caja libre del ejercicio fiscal 2028 es negativo.
+  - La conversión aparente depende de una reducción de inventarios que no se sostiene
+    en el siguiente informe trimestral disponible.
   horizon: medio
   id: H2-OPP-20261023-014
   opportunity_id: OPP-20261023-014
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-31'
-    expected: 80.0
+    deadline: '2028-03-31'
+    expected: 70.0
     met: null
-    metric: Conversión FCF
-    prediction: El ratio FCF/EBIT será ≥ 80% al cierre del FY2027.
+    metric: Flujo de caja libre / beneficio neto atribuible
+    prediction: Para el ejercicio fiscal terminado en 2028, el flujo de caja libre
+      será al menos el 70% del beneficio neto atribuible a ANF, calculando flujo de
+      caja libre como flujo de caja de operaciones menos inversiones en propiedad
+      y equipo.
     unit: '%'
-  priority: important
+  priority: critical
   probability: 0.5
-  rationale: Con márgenes operativos estables y una gestión de capital de trabajo
-    más eficiente derivada del crecimiento omnicanal, la empresa podrá convertir la
-    mayor parte de su EBIT en efectivo disponible.
-  review_trigger: Si el informe Q3 FY2027 muestra un ratio FCF/EBIT del 60% o menos.
+  rationale: La tesis de inversión depende de que la generación de caja reportada
+    sea sostenible y no solo resultado de factores temporales de capital circulante.
+    La conversión efectiva debe verificarse en los estados de flujos de efectivo.
+  review_trigger: Dejar de creerla si los resultados del ejercicio fiscal 2028 muestran
+    conversión inferior al 70% o flujo de caja libre negativo; reevaluar antes si
+    dos trimestres consecutivos presentan flujo de caja operativo negativo.
   secondary_hypotheses:
   - H1-OPP-20261023-014
-  statement: El ratio de conversión de flujo de caja libre (FCF/EBIT) alcanzará al
-    menos el 80% en FY2027.
+  statement: ANF convertirá una proporción sustancial de sus beneficios contables
+    en flujo de caja libre, sin que inventarios o inversión de capital absorban la
+    mayor parte del efectivo generado.
   status: ACTIVE
   ticker: ANF
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: Precio de la acción permanece por debajo de 55 USD al 31‑12‑2027.
+  - condition: El margen operativo del ejercicio fiscal 2028 cae menos de 1,0 punto
+      porcentual frente al ejercicio fiscal anterior.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El múltiplo EV/EBITDA se mantiene por debajo del promedio histórico
-      de la industria.
+  - condition: El margen operativo aumenta interanualmente y la compañía no informa
+      de una dependencia material de promociones para sostener las ventas.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Precio de la acción permanece por debajo de 55 USD al 31‑12‑2027.
-  - El múltiplo EV/EBITDA se mantiene por debajo del promedio histórico de la industria.
-  horizon: largo
+  - El margen operativo del ejercicio fiscal 2028 cae menos de 1,0 punto porcentual
+    frente al ejercicio fiscal anterior.
+  - El margen operativo aumenta interanualmente y la compañía no informa de una dependencia
+    material de promociones para sostener las ventas.
+  horizon: medio
   id: H3-OPP-20261023-014
   opportunity_id: OPP-20261023-014
   parent_id: ''
   predictions:
   - actual: null
     deadline: '2028-03-31'
-    expected: 60.0
+    expected: -1.0
     met: null
-    metric: Precio acción
-    prediction: El precio de cierre de la acción será ≥ 60 USD antes del 2028-03-31.
-    unit: USD
+    metric: Variación interanual del margen operativo
+    prediction: En el ejercicio fiscal 2028, el margen operativo será al menos 1,0
+      punto porcentual inferior al margen operativo del ejercicio fiscal inmediatamente
+      anterior, según los estados financieros anuales de ANF.
+    unit: puntos porcentuales
   priority: important
   probability: 0.5
-  rationale: El cumplimiento de H1 y H2 mejorará la percepción de rentabilidad y generación
-    de efectivo, reduciendo el riesgo percibido y justificando una prima de valoración
-    frente al consenso de 55 USD.
-  review_trigger: Si el precio de cierre el 2027-12-31 es ≤ 55 USD y no muestra tendencia
-    alcista sostenida.
+  rationale: En el negocio minorista, descuentos más intensos, costes de producto
+    y logística o inventarios mal ajustados pueden reducir el margen incluso cuando
+    las ventas crecen. El contexto no permite determinar la evolución reciente de
+    estas variables, por lo que esta hipótesis debe contrastarse con resultados futuros.
+  review_trigger: Dejar de creerla si el informe anual del ejercicio fiscal 2028 muestra
+    una caída del margen operativo inferior a 1,0 punto porcentual respecto del ejercicio
+    anterior.
   secondary_hypotheses:
   - H1-OPP-20261023-014
-  - H2-OPP-20261023-014
-  statement: El precio de la acción superará los 60 USD antes del 31‑03‑2028, reflejando
-    una valoración superior al rango medio de los analistas.
+  statement: El crecimiento de ventas no bastará para sostener la rentabilidad si
+    ANF necesita elevar las promociones o asumir costes que erosionen el margen operativo.
   status: ACTIVE
   ticker: ANF
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: Rotación de inventario ≤ 0.45 al cierre del Q3 FY2027.
+  - condition: La rentabilidad total de ANF supera la de XLY por 5 puntos porcentuales
+      o más durante el periodo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Incremento del inventario promedio superior al 10% intertrimestral.
+  - condition: La compañía publica una mejora verificable de ventas y margen operativo
+      que coincide con una rentabilidad total de ANF superior a la de XLY.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Rotación de inventario ≤ 0.45 al cierre del Q3 FY2027.
-  - Incremento del inventario promedio superior al 10% intertrimestral.
-  horizon: corto
+  - La rentabilidad total de ANF supera la de XLY por 5 puntos porcentuales o más
+    durante el periodo.
+  - La compañía publica una mejora verificable de ventas y margen operativo que coincide
+    con una rentabilidad total de ANF superior a la de XLY.
+  horizon: medio
   id: H4-OPP-20261023-014
   opportunity_id: OPP-20261023-014
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-09-30'
-    expected: 0.55
+    deadline: '2027-12-02'
+    expected: -5.0
     met: null
-    metric: Rotación de inventario
-    prediction: Rotación de inventario será > 0.55 al 2027-09-30.
-    unit: veces
-  priority: informational
+    metric: Rentabilidad total de ANF menos rentabilidad total de XLY
+    prediction: Entre 2026-12-02 y 2027-12-02, la rentabilidad total de ANF, incluidos
+      dividendos, será al menos 5 puntos porcentuales inferior a la rentabilidad total
+      del ETF Consumer Discretionary Select Sector SPDR (XLY), medida en dólares estadounidenses.
+    unit: puntos porcentuales
+  priority: important
   probability: 0.5
-  rationale: La mejora en la precisión de pronósticos de demanda y la integración
-    omnicanal reducirán los niveles de inventario sin afectar la disponibilidad de
-    productos.
-  review_trigger: Si el reporte Q3 FY2027 muestra una rotación de 0.40 o menos.
+  rationale: El contexto sitúa la cotización cerca del consenso medio y no acredita
+    un descuento claro ni una valoración independiente. Si las expectativas ya reflejan
+    una ejecución razonable, el margen para una revalorización relativa podría ser
+    limitado; esta comparación es una hipótesis de mercado, no una afirmación de valor
+    intrínseco.
+  review_trigger: Dejar de creerla si, en cualquier cierre mensual hasta 2027-12-02,
+    la rentabilidad total acumulada de ANF supera a la de XLY en 5 puntos porcentuales
+    o más y la ventaja no se revierte en el cierre del periodo.
   secondary_hypotheses:
   - H1-OPP-20261023-014
-  statement: La rotación de inventario (ventas/ inventario promedio) superará 0.55
-    veces al cierre del Q3 FY2027.
+  - H2-OPP-20261023-014
+  - H3-OPP-20261023-014
+  statement: Sin evidencia de una mejora fundamental que supere las expectativas incorporadas
+    en la cotización, ANF no ofrecerá una rentabilidad total superior a la del sector
+    de consumo discrecional estadounidense durante los próximos doce meses.
   status: ACTIVE
   ticker: ANF
   version: 1

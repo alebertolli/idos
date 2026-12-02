@@ -1,139 +1,121 @@
 ## 1. Visión General de la Compañía
 
-Abercrombie & Fitch Co. (ANF) es una compañía minorista de ropa, accesorios y productos de cuidado personal. Opera mediante tiendas físicas y comercio electrónico, con una cartera de marcas. La información disponible describe productos para hombres y mujeres, y segmentos de clientes que incluyen hombres, mujeres y niños.
+Abercrombie & Fitch Co. (ANF) es un minorista omnicanal de ropa, accesorios y productos de cuidado personal. Según el perfil disponible, diseña y selecciona productos, coordina proveedores y abastecimiento, y distribuye inventario a través de tiendas físicas y canales digitales. Sus clientes incluyen consumidores de moda juvenil y adultos jóvenes, además de familias y compradores de ropa infantil.
 
-La cadena de valor comprende el diseño y desarrollo de productos y marcas, el abastecimiento y fabricación mediante proveedores, y la gestión de inventario y logística. La exposición geográfica, el desglose de ventas por región y la contribución de cada canal no están especificados en los materiales proporcionados.  
-*Fuente: AOIF, paso 1; el paquete no indica fecha para esta descripción.*
+La actividad se desarrolla en el sector minorista de moda, una industria competitiva y expuesta a cambios de preferencias y tendencias. El perfil describe una cartera de varias marcas y presencia internacional, pero los materiales suministrados no detallan la contribución de cada marca, geografía o canal a las ventas y utilidades.
 
-ANF se analiza dentro del sector de consumo discrecional y comercio minorista. Como referencias de compañías relacionadas en el sector figuran [[DECK]] y [[ROST]]; su inclusión no implica que tengan modelos de negocio idénticos.
+**Límite de evidencia:** no se aportan cifras segmentadas ni información geográfica suficientemente detallada para caracterizar la mezcla de ingresos o rentabilidad.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-**Fuentes de ingresos y drivers.** La compañía vende ropa y accesorios para hombres y mujeres, además de productos de cuidado personal. Sus ingresos dependen de la demanda de los consumidores, el desempeño de las marcas y los canales de tiendas y comercio electrónico. No se aportan datos desglosados por marca, canal, región ni categoría de producto.
+ANF genera ingresos principalmente mediante la venta de prendas de vestir, accesorios y productos de cuidado personal. Sus drivers potenciales incluyen ventas comparables, desempeño por marca y región, ventas digitales, volumen de clientes, mezcla de productos, precios y nivel de promociones. Los materiales no contienen series que permitan cuantificar la contribución de esos drivers.
 
-**Posición competitiva y moat.** AOIF caracteriza la amplitud del moat como **estrecha**. La diferenciación potencial se atribuye a marcas reconocibles, presencia omnicanal y operación en varios mercados. Sin datos comparativos de cuota de mercado, retención de clientes, poder de fijación de precios o resultados por marca, no es posible confirmar la durabilidad de esas ventajas.
+La diferenciación de marca, el conocimiento del cliente y la combinación de tiendas y canales digitales podrían aportar ventajas competitivas. Sin embargo, la evidencia disponible caracteriza el moat como **estrecho**: la industria es fragmentada y compite con minoristas especializados, marcas directas al consumidor y plataformas de comercio electrónico. La moda y las preferencias de los consumidores pueden cambiar con rapidez, lo que limita la durabilidad de cualquier ventaja.
 
-La industria se describe como cíclica y fragmentada, expuesta a cambios de moda, promociones, costos de inventario y competencia. AOIF clasifica a ANF como *retador*. Entre las compañías relacionadas de consumo discrecional pueden consultarse [[DECK]] y [[ROST]], sin asumir comparabilidad directa.
-
-*Fuente: AOIF, pasos 1 y 3; fecha no especificada en el material.*
+Como referencias de compañías relacionadas por sector o exposición a dinámicas de consumo y comercio, véanse [[DECK]], [[AMZN]] y [[EBAY]]. La inclusión en esta lista no implica que tengan modelos de negocio idénticos ni que sean comparables directos.
 
 ## 3. Perfil Financiero
 
-Las métricas siguientes proceden de los materiales de investigación. Salvo donde se indica una fecha, no se aportan período, definición o fuente primaria suficiente para asegurar su comparabilidad.
+Las métricas disponibles provienen de los inputs de investigación. No se proporcionaron estados financieros, definiciones de métricas ni series históricas suficientes para reconciliarlas o evaluar su evolución.
 
-| Métrica | Valor reportado | Fecha/período y cautela |
-|---|---:|---|
-| Crecimiento de ingresos | 4,73% | AOIF; período no especificado |
-| Margen operativo | 14,08% | AOIF; período no especificado |
-| ROIC | 26,66% | AOIF; período y metodología no especificados |
-| P/E | 11,94x | AOIF; fecha de referencia no especificada |
-| EV/EBITDA | 7,08x | AOIF; fecha de referencia no especificada |
-| FCF yield | 0% | AOIF; cálculo y período no especificados |
-| Deuda total | USD 1.287 millones | DDD, 2026-08-01 |
-| Caja e inversiones | USD 638 millones | DDD, 2026-08-01 |
-| Current ratio | 1,41x | DDD, 2026-08-01 |
-| Cobertura de intereses | 0x reportado | DDD, 2026-08-01; alerta de calidad de dato por verificar |
+| Métrica | Valor informado | Periodo / observación | Limitación |
+|---|---:|---|---|
+| Crecimiento de revenue | 5,87% | No especificado en el input | No se identifica la base temporal ni si es crecimiento anual, interanual o de otro periodo. |
+| Margen operativo | 12,05% | No especificado en el input | Sin serie histórica ni desglose por marca, canal o geografía. |
+| ROIC | 24,91% | No especificado en el input | No se aportan definición, cálculo ni datos para verificarlo. |
+| Flujo de caja libre (FCF) | USD 631,95 millones | TTM terminado el 31-oct-2026; atribuido en el input a StockAnalysis.com | Una observación TTM no demuestra sostenibilidad ni calidad de conversión de caja. |
+| Conversión de beneficios en FCF | No determinable | Sin datos de flujo operativo y capex en AOIF | AOIF indica que no puede calcularse ni validarse la conversión. |
+| PER | 14,62 | Periodo no especificado | No se aportan precio base, beneficio usado ni metodología. |
+| EV/EBITDA | 10,41 | Periodo no especificado | No se aportan componentes ni metodología. |
+| FCF yield | 0 | Periodo no especificado | El valor informado no es interpretable sin definición y datos de cálculo. |
+| Deuda y liquidez | No disponibles | — | No se suministran datos de deuda, caja, vencimientos o liquidez. |
 
-DDD señala FCF TTM positivo y un margen bruto TTM de 63,68%, pero no proporciona en el paquete la serie comparable ni las fuentes necesarias para verificar sostenibilidad o crecimiento. También advierte que el historial de FCF es variable. AOIF indica que los datos disponibles no bastan para evaluar la conversión de caja.
-
-DDD no pudo calcular el CAGR de ingresos a tres años ni el crecimiento de FCF: faltan fuentes verificables y períodos comparables. Por tanto, no deben extrapolarse las métricas puntuales como tendencias confirmadas.
-
-**Lectura de capital y liquidez.** Los datos reportados para 2026-08-01 muestran deuda total superior a la caja e inversiones. Sin información adicional sobre vencimientos, arrendamientos, necesidades de capital de trabajo y flujo de caja, no puede determinarse la holgura financiera. El valor de cobertura de intereses de 0x requiere comprobarse antes de interpretarlo como una medida económica válida.
-
-*Fuentes: DDD, datos al 2026-08-01 y análisis de evidencia; AOIF, paso 2 y paso 6.*
+DDD califica la salud financiera como “adecuada”, apoyándose en la observación de FCF señalada arriba, pero también advierte que una medición TTM aislada no prueba sostenibilidad. AOIF describe la tendencia financiera como estable, aunque los materiales no incluyen series que permitan comprobar esa caracterización.
 
 ## 4. Management y Gobierno Corporativo
 
-AOIF califica la calidad del management como **buena**, la asignación de capital como **neutral** y el alineamiento de insiders como **débil**. El material no incluye nombres, historial de ejecución, remuneración, porcentajes de propiedad de insiders ni detalles sobre composición o independencia del consejo de administración. Estas calificaciones son, por tanto, indicativas y no pueden verificarse con la evidencia incluida.
+La evaluación disponible de AOIF califica la calidad del management como **buena**, la asignación de capital como **neutral** y el alineamiento de insiders como **débil**. DDD, en cambio, señala que no se aportan datos verificables sobre dirección, remuneración, propiedad accionaria, recompras, adquisiciones o retornos de capital.
 
-La evaluación de la asignación de capital requiere información adicional sobre inversión, aperturas, retornos por canal o marca, recompras, dividendos y evolución del balance.
-
-*Fuente: AOIF, paso 4; fecha y evidencia específica no indicadas.*
+Por lo tanto, esas calificaciones deben tratarse como evaluaciones preliminares, no como conclusiones verificadas. No hay información suministrada sobre composición del consejo, independencia de sus miembros, incentivos ejecutivos, tenencia accionaria de insiders ni historial de decisiones de asignación de capital.
 
 ## 5. Tesis de Inversión
 
-**Caso alcista por investigar:** ANF combina una cartera de marcas, distribución omnicanal y métricas reportadas de margen operativo y ROIC que, si fueran sostenibles y comparables, podrían respaldar una operación rentable y una reinversión productiva. El paquete también reporta FCF TTM positivo y margen bruto TTM de 63,68% al 2026-08-01.
+**Caso potencialmente favorable, sujeto a confirmación:**
 
-Esta tesis todavía no está demostrada. No hay desglose suficiente para determinar qué marcas, canales o regiones impulsan el crecimiento ni para comprobar la persistencia de los márgenes, la conversión en caja o los retornos sobre la inversión. DDD clasifica la oportunidad como **RESEARCH_REQUIRED** y señala que no puede validarse un error de valoración con la evidencia disponible.
+- ANF combina varias marcas con distribución omnicanal. Esa estructura podría ofrecer vías de crecimiento mediante canales digitales, expansión internacional y desarrollo de marcas, aunque no se aportan resultados segmentados para medirlas.
+- AOIF informa crecimiento de revenue de 5,87%, margen operativo de 12,05% y ROIC de 24,91%. Son métricas potencialmente atractivas, pero faltan periodo, metodología y series históricas para verificar su nivel y persistencia.
+- DDD informa FCF de USD 631,95 millones para el periodo TTM terminado el 31-oct-2026. Es una señal favorable de generación de caja para ese periodo, pero no prueba que el FCF sea recurrente ni que se convierta consistentemente a partir de los beneficios.
+- Si resultados futuros confirmaran crecimiento rentable, márgenes resilientes y generación de caja sostenida sin depender materialmente de descuentos, la tesis de un minorista multimarcas con capacidad de creación de valor ganaría respaldo.
 
-**Observaciones de mercado, no estimaciones de valor intrínseco:**
-
-- Precio observado: **USD 139,67**, al 2026-11-20.
-- Consenso de precio objetivo: **USD 170,64**, con rango de **USD 150–200**; fecha reportada: 2026-11-20.
-- DDD registra momentum de precio de 12 meses de **126,6575%** y volatilidad de 90 días de **73,7069%**. Son datos de mercado y no prueban por sí mismos la calidad del negocio ni su valoración.
-
-El consenso y el rango de analistas son referencias observadas, no evidencia de valor intrínseco ni una recomendación.
-
-*Fuentes: DDD, paquete de investigación con datos de mercado al 2026-11-20 y análisis fechado 2026-11-21; AOIF, pasos 2 y 3.*
+La evaluación de la oportunidad en DDD es **quality at fair price**, con calidad de negocio calificada como regular y crecimiento como moderado. La evidencia disponible no basta para clasificar ANF como compounder ni para concluir que su ventaja competitiva sea durable.
 
 ## 6. Riesgos y Contra-Tesis
 
-**Caso bajista.** La demanda discrecional y las preferencias de moda pueden cambiar rápidamente. Errores de surtido, descuentos excesivos o inventario mal gestionado podrían presionar ventas y márgenes. La variabilidad histórica del FCF impide asumir que la generación de caja reciente sea sostenible. La deuda reportada también requiere análisis junto con vencimientos y necesidades de inversión.
+**Riesgos identificados en los inputs:**
 
-| Riesgo | Evidencia disponible | Implicación / límite de la evidencia |
+| Riesgo | Evaluación informada | Posible efecto |
 |---|---|---|
-| Ciclicidad y sensibilidad a la demanda | DDD identifica el riesgo; AOIF describe la industria como cíclica | No se aporta una estimación cuantitativa de sensibilidad |
-| Moda, surtido y descuentos | AOIF identifica cambios de preferencias, errores de surtido y descuentos excesivos | No hay datos de inventario, promociones o resultados por marca |
-| Apalancamiento y liquidez | Deuda total de USD 1.287 millones y caja e inversiones de USD 638 millones al 2026-08-01 | Faltan vencimientos, arrendamientos y proyecciones de caja |
-| Calidad de los datos financieros | Cobertura de intereses reportada como 0x al 2026-08-01 | Debe verificarse su definición y compatibilidad con EBIT e intereses |
-| Sostenibilidad del FCF y los márgenes | DDD observa FCF TTM positivo y margen bruto TTM de 63,68%, pero advierte sobre la variabilidad del FCF | No hay series comparables suficientes para confirmar la tendencia |
+| Cambios de preferencias y tendencias | AOIF: impacto alto, probabilidad alta | Menor demanda, inventario obsoleto y necesidad de rebajas. |
+| Competencia y presión promocional | AOIF: impacto medio, probabilidad alta | Compresión de márgenes y menor poder de fijación de precios. |
+| Márgenes e inventarios | DDD: impacto potencial alto; probabilidad media | Descuentos, costes de producto y logística, o errores de ejecución pueden deteriorar la rentabilidad. |
+| Generación de caja no sostenible | DDD: riesgo de inferencia por observación TTM | El FCF observado podría no repetirse; no se suministran series ni conciliaciones. |
+| Dependencia de proveedores y abastecimiento | DDD señala exposición a una cadena de suministro externa | Posibles vulnerabilidades operativas; no se aportan datos sobre concentración, auditorías o incidentes. |
 
-**Falsadores de la tesis:**
+**Contra-tesis:** la cartera de marcas y el canal omnicanal podrían no traducirse en una ventaja duradera si las tendencias cambian, la competencia obliga a aumentar promociones o la gestión de inventario falla. Las cifras financieras aisladas no descartan esa posibilidad.
 
-- Caída sostenida de ventas, margen bruto o FCF en períodos financieros comparables.
-- Evidencia de que el endeudamiento y las necesidades de inversión reducen materialmente la generación de caja.
-- Datos que muestren que el crecimiento depende de descuentos o de inversiones sin retornos adecuados.
+**Triggers de falsación o deterioro de la tesis:**
 
-*Fuentes: DDD, riesgos y falsadores; AOIF, pasos 3 y 5; datos de balance al 2026-08-01.*
+- Descenso persistente de ventas comparables o deterioro de ingresos digitales y desempeño por marca o región.
+- Contracción sostenida de márgenes, aumento de promociones o acumulación de inventario.
+- Debilitamiento recurrente del FCF o conversión de caja insuficiente frente a los beneficios.
+- Evidencia de que el crecimiento depende materialmente de descuentos, sin mejora rentable de la demanda.
+- Deterioro de indicadores de deuda o liquidez, que no pueden evaluarse con los datos disponibles.
 
 ## 7. Catalizadores y Timeline
 
-| Catalizador | Fecha esperada | Impacto potencial | Qué confirmar |
-|---|---|---|---|
-| Actualización de resultados financieros | Próximo período de resultados; fecha no proporcionada | Puede confirmar o debilitar la sostenibilidad de ventas, márgenes y FCF | Ventas comparables, margen bruto, margen operativo, FCF e inventario con períodos comparables |
-| Evidencia de reinversión productiva | Sin fecha especificada | Puede aclarar si la expansión omnicanal y multimarca crea valor | Desglose de inversión, aperturas, canales y retornos sobre capital |
-| Evolución por marca, canal y región | Sin fecha especificada | Puede identificar las fuentes del crecimiento o áreas de deterioro | Ingresos, penetración y rentabilidad con definiciones consistentes |
+Las probabilidades que siguen son estimaciones de DDD, no resultados observados. No se aportan fechas específicas de anuncios corporativos; los horizontes son indicativos.
 
-No se dispone de un calendario corporativo de eventos. Los catalizadores son hitos de información que DDD considera necesarios para evaluar la tesis, no anuncios confirmados de la compañía.
+| Catalizador | Horizonte / fecha esperada | Probabilidad informada | Impacto potencial | Evidencia y condición de seguimiento |
+|---|---|---:|---|---|
+| Confirmación de crecimiento rentable y generación sostenida de caja | Medio plazo; sin fecha concreta | 35% | Medio | DDD lo identifica como catalizador. Requiere resultados futuros que muestren ventas, márgenes y FCF sostenibles, sin dependencia material de promociones. |
+| Mejora de la experiencia digital mediante IA y personalización | Medio plazo; sin fecha concreta | 30% | Alto | DDD mantiene la probabilidad previa por falta de evidencia nueva. No se aportan datos de despliegue, adopción, ventas incrementales o retorno. |
+| Expansión de productos sostenibles | Sin fecha concreta | 25% | No cuantificado | DDD conserva provisionalmente la probabilidad anterior. No se aportan métricas de ventas, margen o adopción. |
 
-*Fuente: DDD, dominio de catalizadores; AOIF, puntos de monitoreo del paso 8.*
+Los catalizadores digitales y de productos sostenibles deben considerarse hipótesis pendientes de validación, no iniciativas con resultados confirmados.
 
 ## 8. Marco de Valoración
 
-AOIF reporta P/E de **11,94x**, EV/EBITDA de **7,08x** y FCF yield de **0%**, pero el material no especifica la fecha de referencia ni las definiciones y períodos usados. No se debe interpretar esos múltiplos como una conclusión de infravaloración. AOIF califica el margen de seguridad como **insuficiente** y señala que no puede determinar un valor intrínseco con la información disponible.
+La información disponible no permite calcular un valor intrínseco verificable: faltan supuestos sustentados sobre crecimiento, márgenes normalizados, conversión a caja, inversión necesaria, deuda y tasa de descuento.
 
-Para una valoración más robusta conviene utilizar métodos complementarios:
+DDD informa una cotización observada de **USD 191,37 al 01-dic-2026** y un consenso de objetivos de **USD 189,64 al 02-dic-2026**. El precio se describe como cercano al consenso y dentro del rango de objetivos informado. DDD concluye que el error de valoración es **incierto** y califica la opinión de valoración como **justa**. La proximidad al consenso no demuestra infravaloración ni sobrevaloración.
 
-1. **Flujo de caja descontado:** requiere FCF normalizado, inversión de capital, capital de trabajo, crecimiento, márgenes y costo de capital. Los datos disponibles no permiten construir supuestos defendibles.
-2. **Múltiplos de beneficios o EBITDA:** requiere confirmar período, ajustes, deuda neta y comparabilidad con compañías pertinentes. Las métricas reportadas por AOIF carecen de esos detalles.
-3. **Escenarios por marca y canal:** serían útiles si se obtienen ingresos, márgenes e inversión por segmento; hoy esos datos no están disponibles.
+AOIF informa PER de 14,62 y EV/EBITDA de 10,41, pero sin periodo ni metodología suficientes para verificarlos. También indica que el margen de seguridad es insuficiente y que el valor intrínseco no es determinable con la información disponible.
 
-DDD presenta para el horizonte **2027-11-21** dos anclas basadas en el rango de objetivos de analistas, no en una valoración intrínseca propia: **USD 150** para el escenario bajista y **USD 200** para el alcista. Son extremos del rango de analistas observado, no precios objetivo independientes. El escenario de AOIF no contiene valores utilizables.
+| Escenario de referencia | Fecha de horizonte | Precio objetivo | Interpretación |
+|---|---|---:|---|
+| Bajista (bear) | 02-dic-2027 | USD 165 | Anclado al límite inferior del rango de objetivos observado; no constituye una valoración independiente. |
+| Alcista (bull) | 02-dic-2027 | USD 220 | Anclado al límite superior del rango de objetivos observado; no constituye una valoración independiente. |
 
-La principal sensibilidad analítica es la sostenibilidad del crecimiento, los márgenes y el FCF, además de la inversión necesaria para mantenerlos. Sin series comparables y supuestos explícitos, no procede inferir un valor razonable ni un margen de seguridad.
-
-*Fuentes: AOIF, paso 6; DDD, análisis de valoración y escenarios al 2026-11-21.*
+Estos escenarios fueron proporcionados por DDD con fecha de análisis 02-dic-2026. No se suministró un escenario base con supuestos operativos verificables. Una valoración más sólida requeriría estimar ventas por marca, márgenes normalizados, necesidades de capital de trabajo y capex, FCF a través del ciclo y posición neta de deuda, y luego someter esos supuestos a sensibilidad.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cuál es el crecimiento orgánico por marca, canal y región, y qué definiciones y períodos se utilizan?
-2. ¿Qué penetración tiene cada marca y cuál es el mercado direccionable bajo una metodología explícita?
-3. ¿Qué parte del crecimiento proviene de tiendas, comercio electrónico, precios, volumen o adquisiciones?
-4. ¿Son sostenibles el margen bruto TTM de 63,68%, el FCF TTM positivo y las métricas de margen operativo y ROIC reportadas?
-5. ¿Qué inversión de capital y necesidades de capital de trabajo requiere el crecimiento, y qué retornos producen?
-6. ¿Cómo se desglosan inventarios, descuentos, ventas comparables y márgenes por marca o canal?
-7. ¿Cuál es el calendario de deuda, y cómo se concilian la deuda, caja e inversiones con arrendamientos y otras obligaciones?
-8. ¿Por qué se reporta cobertura de intereses de 0x y cuál es la definición y fuente del indicador?
-9. ¿Cuáles son la propiedad de insiders, la remuneración ejecutiva, la composición del consejo y las métricas que respaldan las evaluaciones de management?
-10. ¿Cómo se calculan y fechan el P/E, EV/EBITDA y FCF yield de AOIF?
-
-**Prioridad de investigación:** obtener estados financieros y series comparables con fuentes verificables; reconciliar deuda, cobertura de intereses y FCF; y buscar desgloses por marca, canal, región e inversión antes de actualizar la valoración o la tesis.
-
-*Fuentes de las preguntas abiertas: DDD, ratios investigados y preguntas abiertas; AOIF, pasos 2, 4, 6 y 8.*
+1. ¿Qué muestran los informes regulatorios y resultados corporativos más recientes sobre ventas, márgenes, inventarios, deuda y liquidez?
+2. ¿Cómo se distribuyen ventas, crecimiento y rentabilidad entre marcas, geografías y canales?
+3. ¿Cuál es la evolución histórica de ventas comparables, ingresos digitales, margen bruto, margen operativo y promociones?
+4. ¿El FCF TTM de USD 631,95 millones se mantiene en otros periodos y cómo se reconcilia con flujo de caja operativo, capex y cambios en capital de trabajo?
+5. ¿Cuáles son la deuda neta, los vencimientos, la liquidez disponible y las obligaciones fuera de balance?
+6. ¿Qué evidencia permite verificar los valores informados de crecimiento de revenue, margen operativo, ROIC, PER y EV/EBITDA, y a qué periodos corresponden?
+7. ¿Qué planes concretos existen para IA y personalización, y qué métricas muestran adopción, ventas incrementales o retorno sobre la inversión?
+8. ¿Qué volumen de ventas y qué márgenes generan los productos sostenibles? ¿Existe evidencia de adopción por parte de clientes?
+9. ¿Cuál es la concentración de proveedores y qué controles se aplican sobre condiciones laborales, cumplimiento y continuidad de abastecimiento?
+10. ¿Quiénes integran la dirección y el consejo, cómo se remunera a los ejecutivos y qué historial verificable existe de asignación de capital y propiedad de insiders?
+11. ¿Qué datos sostienen las calificaciones de calidad de management, alineamiento de insiders y moat estrecho?
+12. ¿Cómo se construyeron el consenso y el rango de objetivos observados, y qué supuestos operativos incorporan?
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[ABNB|Airbnb, Inc.]], [[AVY|Avery Dennison Corporation]], [[BKNG|Booking Holdings Inc.]], [[CCL|Carnival Corporation Ltd.]], [[DECK|Deckers Outdoor Corporation]], [[EBAY|eBay Inc.]], [[ETSY|Etsy, Inc.]], [[GM|General Motors Company]], [[HMC|Honda Motor Co., Ltd.]], [[HOG|Harley-Davidson, Inc.]], [[RACE|Ferrari N.V.]], [[ROST|Ross Stores, Inc.]], [[SBUX|Starbucks Corporation]], [[TJX|The TJX Companies, Inc.]], [[URBN|Urban Outfitters, Inc.]]
+- **Same Sector**: [[ABNB|Airbnb, Inc.]], [[AMZN|Amazon.com, Inc.]], [[AVY|Avery Dennison Corporation]], [[BKNG|Booking Holdings Inc.]], [[CCL|Carnival Corporation Ltd.]], [[DECK|Deckers Outdoor Corporation]], [[EBAY|eBay Inc.]], [[ETSY|Etsy, Inc.]], [[GM|General Motors Company]], [[HD|The Home Depot, Inc.]], [[HMC|Honda Motor Co., Ltd.]], [[HOG|Harley-Davidson, Inc.]], [[RACE|Ferrari N.V.]], [[ROST|Ross Stores, Inc.]], [[SBUX|Starbucks Corporation]], [[TJX|The TJX Companies, Inc.]], [[TM|Toyota Motor Corporation]], [[URBN|Urban Outfitters, Inc.]]
 - **Same Industry**: [[ROST|Ross Stores, Inc.]], [[TJX|The TJX Companies, Inc.]], [[URBN|Urban Outfitters, Inc.]]

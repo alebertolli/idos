@@ -1,150 +1,182 @@
 ## 1. Visión General de la Compañía
 
-Amazon.com, Inc. (AMZN) es una compañía diversificada que combina comercio minorista en línea y físico, un marketplace de terceros, suscripciones, publicidad y servicios de computación en la nube mediante AWS. Su actividad conecta a consumidores y vendedores con una infraestructura tecnológica, logística, de almacenamiento y distribución.
+Amazon.com, Inc. ([[AMZN]]) es una plataforma diversificada de comercio minorista, servicios para vendedores externos, publicidad, suscripciones y computación en la nube a través de AWS. Su modelo combina operaciones minoristas en línea y físicas con una plataforma tecnológica, una red logística y servicios digitales.
 
-El modelo opera en mercados competitivos y de gran escala, especialmente comercio electrónico y nube. El material disponible describe a Amazon como líder en nube y como una compañía con posición competitiva fuerte, pero no aporta datos segmentados verificados ni un desglose geográfico completo. La descripción existente de la wiki indica actividad minorista en Norteamérica; la expansión internacional de AWS aparece como catalizador potencial, no como resultado cuantificado.
+La cadena de valor incluye la adquisición y comercialización de productos propios y de terceros, la atracción de clientes mediante la plataforma y Prime, y la provisión de servicios de pago, logística y tecnología. Atiende principalmente a consumidores, vendedores y comerciantes externos. Los datos disponibles describen su negocio y sus segmentos, pero no detallan la distribución geográfica de ingresos ni las operaciones por país.
 
-Entre las compañías relacionadas por exposición al comercio o al sector de consumo se encuentran [[EBAY]], [[ETSY]], [[BKNG]], [[ABNB]], [[ROST]] y [[TJX]]. La relación es sectorial y no implica que todas sean competidores directos en los mismos segmentos.
+**Estado de la evidencia:** la descripción del negocio procede del análisis AOIF y de la síntesis DDD. Las métricas y observaciones financieras citadas más abajo corresponden a las fechas indicadas en los inputs; no se han añadido datos externos.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-**Fuentes de ingresos y drivers identificados:**
+### Fuentes de ingresos
 
-- Ventas minoristas de productos y contenido.
-- Comisiones y servicios asociados al marketplace de terceros.
-- Suscripciones.
-- Publicidad.
-- Servicios de nube, principalmente AWS.
+El modelo combina:
 
-Los drivers señalados incluyen el volumen de pedidos, la frecuencia de compra, el valor medio de las compras y la actividad de vendedores externos. Para AWS, el crecimiento y la rentabilidad dependen de la demanda de servicios de nube; el material también destaca la posible demanda asociada a inteligencia artificial, sin cuantificar su contribución.
+- Venta minorista de productos y contenido.
+- Servicios para vendedores externos.
+- Publicidad digital.
+- Suscripciones, incluida la propuesta asociada a Prime.
+- Servicios de nube mediante AWS.
 
-**Ventajas competitivas señaladas en el análisis:**
+La diversificación conecta comercio, logística, datos y servicios tecnológicos. Sin embargo, los materiales disponibles no ofrecen un desglose de ingresos, beneficios o inversión por segmento; por ello, no permiten determinar qué unidades explican los cambios recientes de márgenes o flujo de caja.
 
-- Escala y densidad de la red logística.
-- Amplitud de selección de productos y base de vendedores.
-- Reconocimiento de marca y ecosistema de suscripciones.
-- Datos e infraestructura tecnológica.
-- Costos de cambio en servicios empresariales de nube.
+### Ventajas competitivas
 
-El análisis AOIF califica el moat como amplio y la posición competitiva como líder. Son evaluaciones analíticas, no métricas independientes verificadas en el material disponible.
+El análisis AOIF identifica un moat amplio, apoyado en:
 
-**Dinámica competitiva:** comercio electrónico, nube y publicidad digital son mercados competitivos, con presión de precios, innovación rápida y necesidades elevadas de capital. La competencia en comercio electrónico y marketplace puede compararse sectorialmente con [[EBAY]] y [[ETSY]], aunque el material no incluye una comparación cuantitativa de cuota, márgenes o crecimiento.
+- Escala de operaciones y logística.
+- Marca y tráfico de la plataforma.
+- Red de vendedores y clientes.
+- Datos y costos de cambio.
+- Infraestructura tecnológica.
+
+AOIF caracteriza la posición competitiva de Amazon como líder. Esta evaluación es cualitativa y no viene acompañada de métricas comparativas de cuota de mercado, retención, costos o rentabilidad por unidad de negocio.
+
+### Dinámica competitiva
+
+El comercio electrónico, la nube y la publicidad digital compiten por precio, tráfico, atención y capacidades tecnológicas, y requieren inversión continua. Entre las compañías del universo sectorial de la wiki, [[EBAY]] y [[ETSY]] son referencias relevantes para el comercio en línea; [[HD]] y [[ANF]] operan en categorías minoristas relacionadas. Estas relaciones no implican que sus modelos o mercados sean directamente comparables en todos sus componentes.
 
 ## 3. Perfil Financiero
 
-Las cifras de esta tabla proceden de los inputs de investigación y no todas cuentan con fuente, fecha o definición suficientes para verificarlas de forma independiente.
+Las métricas siguientes provienen de los inputs de investigación. Las fuentes DDD citan Stock Analysis para algunos indicadores de riesgo, pero no incluyen enlaces verificables para todas las cifras financieras. No deben interpretarse como datos auditados o como una serie homogénea sin contrastarlos con documentos financieros de la compañía.
 
-| Métrica | Valor informado | Período / fuente | Estado y limitaciones |
+| Métrica | Valor reportado | Fecha o período | Lectura y limitaciones |
 |---|---:|---|---|
-| Crecimiento de ingresos | 15,35% | Período no especificado en AOIF | Dato indicativo aportado; no verificado aquí |
-| CAGR de ingresos a 3 años | No disponible | No hay ingresos del año base (t−3) en el paquete | No calculable con la evidencia disponible |
-| Margen operativo | 13,09% | Período no especificado en AOIF | Dato indicativo aportado; definición y fuente no incluidas |
-| ROIC | 13,06% | Período no especificado en AOIF | Dato indicativo aportado; definición y fuente no incluidas |
-| Margen bruto | 51,37% | DDD; período no indicado | Cifra reportada en el análisis; no se aporta fuente primaria |
-| Crecimiento del FCF | −76,59% | FY 2025, terminado el 31-12-2025 | Reportado por Stock Analysis: [financials](https://stockanalysis.com/stocks/amzn/financials/) |
-| FCF yield | 0 | AOIF; período no indicado | Valor aportado sin definición ni fuente; no debe interpretarse como serie de FCF verificada |
-| P/E | 20,73 | AOIF; fecha no indicada | Valor aportado sin precio de referencia ni fuente |
-| EV/EBITDA | 16,27 | AOIF; fecha no indicada | Valor aportado sin definición ni fuente |
-| Cobertura de intereses | 0; debajo del umbral indicado de 2,0 | Stock Analysis: [statistics](https://stockanalysis.com/stocks/AMZN/statistics/) | Señal de riesgo reportada; el paquete no explica fórmula ni período |
+| Ingresos | USD 513.983 millones | FY 2022 | Dato reportado en DDD. |
+| Ingresos | USD 716.924 millones | FY 2025 | Aumento frente a FY 2022; los datos disponibles no bastan para calcular con precisión un CAGR a tres años. |
+| Crecimiento de ingresos | 15,35% | Período no especificado en AOIF | La base temporal no está detallada en el input. |
+| Margen bruto | 43,80% | FY 2022 | Dato reportado en DDD. |
+| Margen bruto | 51,37% | TTM al 30-09-2026 | Aumento frente a FY 2022; no se proporciona desglose por segmento ni explicación causal. |
+| Beneficio neto | Positivo | TTM; fecha asociada al análisis financiero | No se incluye el importe en los datos aportados. |
+| FCF | USD 7.695 millones | FY 2025 | Flujo de caja libre positivo en el período fiscal reportado. |
+| FCF | -USD 46.892 millones | TTM al 30-09-2026 | Negativo; el período TTM no es directamente comparable con FY 2025 según DDD. |
+| Margen operativo | 13,09% | Período no especificado en AOIF | El input no identifica período ni cálculo. |
+| ROIC | 13,06% | Período no especificado en AOIF | El input no identifica período ni cálculo. |
+| Deuda neta | USD 190.615 millones | 30-09-2026 | Calculada por la fuente como *net cash* negativo; DDD indica que no pudo validar net debt/EBITDA por incompatibilidad de escala o unidad. |
+| Current ratio | 0,99 | 30-09-2026 | Stock Analysis; no queda por debajo del umbral de riesgo de 0,5 usado en DDD. |
+| PER | 21,21 | Sin fecha especificada | Métrica de AOIF; requiere validar precio y período de beneficios empleados. |
+| EV/EBITDA | 16,49 | Sin fecha especificada | Métrica de AOIF; requiere validar fecha y componentes. |
+| FCF yield | 0 | Sin fecha especificada | Métrica de AOIF; su interpretación es limitada ante el FCF TTM negativo reportado por DDD. |
 
-La evaluación describe una tendencia financiera “estable”, pero también señala que no se proporcionó una serie de FCF suficiente para evaluar de forma independiente su conversión. DDD reporta FCF negativo y una caída interanual de 76,59% para FY 2025; la interpretación de esta cifra y su comparabilidad requieren revisar la fuente y el cálculo.
+**Fuentes y fechas:**  
+- [Stock Analysis — estadísticas de AMZN](https://stockanalysis.com/stocks/AMZN/statistics/) — enlace citado en DDD para *current ratio* y disponibilidad de datos de dilución.  
+- DDD reporta ingresos, márgenes, FCF y deuda neta con los períodos indicados, pero el input no incluye enlaces directos a las fuentes primarias de esas cifras.
 
-No se proporcionan datos suficientes para caracterizar la estructura de capital, deuda neta, vencimientos, liquidez, dilución de acciones o evolución de acciones en circulación. La cobertura de intereses de 0 debe tratarse como una alerta pendiente de validación, no como diagnóstico concluyente sin revisar la metodología.
+### Tendencias y estructura de capital
+
+Los datos combinan señales favorables —crecimiento de ingresos entre FY 2022 y FY 2025, margen bruto TTM superior al de FY 2022 y beneficio neto TTM positivo— con señales que requieren atención: FCF TTM negativo y deuda neta positiva según la definición utilizada por la fuente.
+
+No se dispone de datos suficientes para evaluar la conversión de beneficios en caja, la trayectoria de deuda con métricas homogéneas, los retornos por segmento, la inversión de capital o la dilución. El crecimiento de ingresos no debe extrapolarse sin datos comparables y guía futura.
 
 ## 4. Management y Gobierno Corporativo
 
-El análisis AOIF califica la calidad de la dirección como buena, la asignación de capital como creadora de valor y el alineamiento de insiders como moderado. También señala que la dirección ha realizado inversiones relevantes en logística, nube e inteligencia artificial.
+El análisis AOIF califica la calidad del management como buena, la asignación de capital como creadora de valor y el alineamiento de insiders como moderado. Son evaluaciones cualitativas del input, no conclusiones verificadas mediante datos detallados de compensación, transacciones de insiders o decisiones de capital.
 
-Estas calificaciones son evaluaciones analíticas del input y no vienen acompañadas de una serie de retornos sobre inversiones, datos de incentivos o evidencia detallada sobre decisiones específicas. La evaluación de la asignación de capital debería contrastarse con la rentabilidad incremental de esas inversiones y su efecto en el FCF.
+Los materiales disponibles no incluyen información suficiente sobre:
 
-**Información no disponible:** nombres y cargos del equipo directivo, incentivos de corto y largo plazo, participación accionaria de insiders, composición e independencia del consejo, comités y antecedentes de gobierno corporativo. No se extraen conclusiones sobre estos aspectos.
+- Composición, independencia o experiencia del board.
+- Estructura de incentivos y métricas de remuneración.
+- Participación accionaria de directivos e insiders.
+- Historial de recompras, emisiones de acciones o dilución comparable.
+
+DDD señala que no se pudo calcular la dilución interanual por falta de datos comparables de acciones diluidas o en circulación. La evaluación de gobernanza y alineamiento queda, por tanto, incompleta.
 
 ## 5. Tesis de Inversión
 
-**Caso alcista — hipótesis, no hecho confirmado**
+### Caso alcista
 
-- La diversificación entre comercio, marketplace, suscripciones, publicidad y AWS puede ofrecer varias fuentes de ingresos y reducir la dependencia de un solo negocio.
-- La escala logística, la base de vendedores, la amplitud de selección y el ecosistema de servicios podrían reforzar la retención de clientes y vendedores. El análisis AOIF identifica estas características como componentes del moat.
-- AWS podría impulsar crecimiento y márgenes si la demanda de nube y los servicios asociados a IA superan las expectativas. El crecimiento acelerado de AWS y la expansión de publicidad y suscripciones figuran entre los catalizadores positivos propuestos.
-- DDD plantea que el mercado podría subestimar la contribución potencial de AWS y que el extremo bajo de los objetivos de precio podría ser demasiado pesimista. Esa interpretación es una hipótesis de valoración, no evidencia de infravaloración confirmada.
-- La evaluación AOIF aporta, como cifras indicativas no verificadas, crecimiento de ingresos de 15,35%, margen operativo de 13,09% y ROIC de 13,06%.
+La tesis favorable se apoya en la combinación de negocios de gran escala: comercio minorista, vendedores externos, publicidad, suscripciones y AWS. La diversificación puede permitir que distintas fuentes de ingresos contribuyan al crecimiento, aunque los inputs no permiten cuantificar sus contribuciones relativas.
 
-**Evidencia que limita el caso alcista:** DDD reporta FCF negativo y una caída interanual de 76,59% en FY 2025. El análisis reconoce que la conversión a FCF no puede evaluarse de manera independiente con la información disponible. Por tanto, el potencial de mejora depende de que el crecimiento de AWS y otros negocios se traduzca en rentabilidad y generación de caja, no solo en ingresos.
+La evidencia reportada también incluye:
+
+- Ingresos de USD 716.924 millones en FY 2025 frente a USD 513.983 millones en FY 2022.
+- Margen bruto de 51,37% TTM al 30-09-2026, frente a 43,80% en FY 2022.
+- Beneficio neto TTM positivo.
+- Evaluación AOIF de moat amplio, posición de liderazgo y ventajas basadas en escala, marca, logística, red de vendedores y clientes, datos y costos de cambio.
+
+Una mejora sostenida del FCF sería una señal relevante para confirmar que el crecimiento y las inversiones se convierten en caja. La subida reportada del margen bruto también merece seguimiento, pero la evidencia disponible no permite atribuirla a AWS, publicidad, comercio u otro factor concreto.
+
+### Alcance de la tesis
+
+El *discovery score* de 65,11 corresponde a una clasificación de investigación del perfil multibagger; no constituye una estimación de valor razonable ni una recomendación de inversión. La oportunidad queda clasificada como **RESEARCH_REQUIRED**, y AOIF registra **PENDIENTE_DECISION_BOARD**.
 
 ## 6. Riesgos y Contra-Tesis
 
-**Caso bajista — hipótesis, no hecho confirmado**
+### Caso bajista y riesgos principales
 
-La tesis podría deteriorarse si la competencia en nube, comercio electrónico, publicidad o IA reduce el crecimiento, fuerza precios menores o comprime márgenes. También existe el riesgo de que las inversiones elevadas en centros de datos, logística e IA no produzcan retornos suficientes y mantengan débil el FCF.
+1. **Conversión de beneficios en caja:** el FCF TTM reportado es de -USD 46.892 millones al 30-09-2026, pese a que el beneficio neto TTM es positivo. La causa y la duración de la divergencia no están identificadas.
+2. **Deuda neta:** DDD reporta USD 190.615 millones de deuda neta al 30-09-2026, calculada a partir de *net cash* negativo. La métrica net debt/EBITDA no pudo validarse por incompatibilidad de unidades o escalas.
+3. **Competencia e inversión continua:** AOIF identifica riesgo alto de competencia en comercio electrónico, nube, publicidad e inteligencia artificial, con posible presión sobre precios, crecimiento y necesidades de inversión.
+4. **Dependencia de inversiones:** logística, centros de datos e inteligencia artificial pueden requerir capital significativo. Los inputs no detallan importes, retornos esperados ni rentabilidad por segmento.
+5. **Dilución:** no se dispone de una comparación interanual válida de acciones diluidas o en circulación.
+6. **Riesgo de valoración:** los datos disponibles no permiten determinar un valor intrínseco con rigor. El FCF yield aportado por AOIF no sustituye un análisis de flujos normalizados.
 
-**Riesgos identificados en los inputs:**
+### Falsadores de la tesis favorable
 
-- **FCF:** DDD reporta FCF negativo y una contracción interanual de 76,59% en FY 2025, según [Stock Analysis](https://stockanalysis.com/stocks/amzn/financials/).
-- **Cobertura de intereses:** el valor reportado es 0, por debajo del umbral de 2,0 utilizado en el análisis; debe validarse la metodología en [Stock Analysis](https://stockanalysis.com/stocks/AMZN/statistics/).
-- **Inversión y capital:** el gasto elevado en logística, centros de datos e IA podría presionar la caja o generar retornos inferiores a lo esperado.
-- **Competencia:** presión sobre crecimiento, precios y márgenes en comercio electrónico, nube, publicidad e inteligencia artificial.
-- **Regulación:** DDD identifica posibles regulaciones antimonopolio que limiten operaciones.
-- **Entorno macroeconómico:** una recesión prolongada podría reducir el consumo en línea.
+La tesis alcista requeriría revisión si la evidencia posterior muestra:
 
-**Triggers de falsación propuestos por DDD:**
-
-- Para el escenario alcista, un crecimiento de AWS superior al 15% interanual y una mejora sostenida del margen bruto por encima del 52% se plantean como señales que debilitarían el escenario bajista.
-- También se señalan como señales contrarias al escenario alcista una caída de ingresos de AWS superior al 5% interanual o márgenes brutos por debajo del 45%. La redacción de este último umbral en el input es ambigua; conviene confirmar si se refiere a una caída por debajo del 45%.
-- El análisis identifica una recesión prolongada y restricciones antimonopolio como posibles falsadores de la tesis.
+- FCF persistentemente negativo, o sin mejora respecto al período reportado al 30-09-2026.
+- Deterioro de ingresos o del margen bruto frente a los niveles reportados.
+- Incapacidad de convertir las inversiones en FCF positivo y sostenible.
+- Aumento de deuda o dilución sin retornos suficientes sobre el capital invertido.
 
 ## 7. Catalizadores y Timeline
 
-| Catalizador | Fecha esperada | Impacto potencial | Estado de la evidencia |
+| Catalizador o evento | Fecha esperada | Impacto potencial | Evidencia y condición |
 |---|---|---|---|
-| Aceleración del crecimiento de AWS | Sin fecha específica; seguimiento continuo | Positivo si supera expectativas y mejora la contribución económica del segmento | Catalizador propuesto por DDD; no se aporta calendario ni previsión cuantificada verificada |
-| Lanzamiento de nuevos servicios de nube y expansión internacional de AWS | Sin fecha específica | Positivo potencial; podría ampliar la oferta y el mercado atendido | Hipótesis de cambio que podría modificar la valoración, según DDD |
-| Expansión de publicidad y servicios de suscripción | Sin fecha específica | Positivo potencial mediante diversificación de ingresos | Catalizador propuesto por DDD; sin datos de impacto |
-| Resultados de FY 2025 y evolución del FCF | Período informado: FY 2025, terminado el 31-12-2025 | La tendencia del FCF puede confirmar o debilitar la tesis de recuperación de caja | Stock Analysis reporta crecimiento del FCF de −76,59%; la serie y el detalle requieren revisión |
+| Próximos resultados financieros | No especificada en los inputs | Aclarar la evolución del FCF, la deuda y los márgenes; podría confirmar o debilitar la tesis. | Revisar períodos comparables y conciliar FCF, beneficio neto e inversión. |
+| Conversión de inversiones en FCF positivo y sostenible | Sin fecha estimada | Positivo si se observa una mejora duradera; negativo si persiste el FCF TTM negativo. | DDD identifica esta conversión como evidencia relevante para revisar la tesis. |
+| Continuidad del crecimiento de ingresos | Sin fecha estimada | Positivo si se mantiene; negativo si los ingresos se estancan o retroceden. | El input reporta USD 716.924 millones en FY 2025, pero no aporta guía futura. |
+| Evolución del margen bruto | Sin fecha estimada | La persistencia del nivel elevado reportado podría respaldar la tesis; una reversión podría debilitarla. | El 51,37% TTM al 30-09-2026 no viene acompañado de desglose ni explicación causal. |
+| Inversiones en logística, centros de datos e inteligencia artificial | Sin calendario ni importes disponibles | Podrían fortalecer capacidades o presionar el FCF, según sus retornos. | AOIF recomienda seguir su financiación y el FCF; faltan datos de inversión y rendimiento. |
 
-No se proporcionan fechas de anuncios, lanzamientos o resultados futuros. El horizonte de los escenarios de valoración suministrados es el 1 de diciembre de 2027, con fecha de análisis del 1 de diciembre de 2026; es un horizonte del modelo, no un calendario de eventos corporativos.
+### Referencia de escenarios de analistas
+
+DDD registra, al 02-12-2026, una cotización de USD 261 y un consenso de analistas de USD 326,50, con rango de USD 230 a USD 405. El análisis de escenarios usa USD 230 como ancla bajista y USD 405 como ancla alcista para el horizonte del 02-12-2027. Son referencias observadas de mercado, no objetivos propios ni estimaciones de valor intrínseco.
 
 ## 8. Marco de Valoración
 
-Con la información disponible no es posible determinar un valor intrínseco con suficiente rigor: faltan precio y fecha de referencia completos, número de acciones, deuda neta y estimaciones financieras verificables. AOIF califica el margen de seguridad como insuficiente, pero no aporta el cálculo que permita reproducir esa conclusión.
+El valor intrínseco no es determinable con rigor a partir de los datos disponibles. AOIF señala que faltan flujos normalizados y supuestos suficientes para construir una estimación robusta, y califica el margen de seguridad como insuficiente.
 
-DDD aporta un consenso de objetivos de precio en USD con fecha de referencia 1 de diciembre de 2026:
+### Metodología apropiada para investigación adicional
 
-| Referencia | Precio objetivo |
-|---|---:|
-| Bajo | 230,00 USD |
-| Medio | 326,34 USD |
-| Mediano | 326,34 USD |
-| Alto | 405,00 USD |
+- **Flujo de caja descontado:** requiere normalizar el FCF, separar inversión de mantenimiento y crecimiento, y estimar retornos por segmento.
+- **Suma de partes:** podría ayudar a analizar comercio, servicios para vendedores, publicidad, suscripciones y AWS, siempre que se obtengan datos de ingresos, márgenes, inversión y capital asignado por unidad.
+- **Múltiplos comparables:** PER y EV/EBITDA pueden servir como referencias, pero los valores aportados —21,21 y 16,49, respectivamente— no incluyen fecha ni base de cálculo. No deben tratarse como una valoración concluyente.
+- **Valoración por escenarios:** los anclajes de USD 230 y USD 405 son extremos del rango de objetivos de analistas reportado al 02-12-2026; no constituyen escenarios financieros derivados de supuestos operativos verificables.
 
-Son objetivos de analistas reportados por el input, no una estimación independiente de valor intrínseco. El paquete no incluye fuentes individuales ni método de agregación, por lo que el rango debe interpretarse con cautela.
+### Sensibilidades por investigar
 
-**Escenarios suministrados por DDD** — horizonte: 1 de diciembre de 2027; moneda: USD.
+La valoración sería especialmente sensible a:
 
-| Escenario | Precio objetivo | Supuestos principales | Interpretación |
-|---|---:|---|---|
-| Bajista | 230 USD | Crecimiento anual de ingresos inferior al 5%; margen bruto cercano al 48% | Desaceleración de AWS, mayor gasto de capital y presión de márgenes; posible deterioro del FCF |
-| Alcista | 405 USD | Crecimiento anual de ingresos superior al 12%; margen bruto superior al 52% | AWS supera expectativas, mejora el margen y la compañía vuelve a generar FCF positivo |
+- El nivel y la sostenibilidad del FCF normalizado.
+- El retorno sobre las inversiones en logística, centros de datos e inteligencia artificial.
+- El crecimiento y los márgenes por segmento.
+- La evolución de la deuda neta y el costo de financiación.
+- La dilución accionaria y el número de acciones utilizado.
+- Los supuestos de crecimiento terminal y tasa de descuento.
 
-Los supuestos de escenarios no son previsiones verificadas. La sensibilidad clave está en el crecimiento y los márgenes de AWS, la evolución del margen bruto y la capacidad de convertir inversiones en FCF positivo. DDD menciona un margen bruto de 51,37%, pero no especifica el período ni la fuente; no debe confundirse con los umbrales hipotéticos del modelo.
+El rango de analistas no prueba que exista un error de valoración ni demuestra expectativas implícitas de mercado.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cuál es el CAGR de ingresos a tres años, usando una serie comparable y verificable? El input DDD indica que falta el ingreso del año base.
-2. ¿Cuál es la dilución interanual de acciones y cómo ha evolucionado el número de acciones en circulación?
-3. ¿Cuál es la serie de FCF, qué períodos cubre y cómo se define el cálculo de crecimiento de −76,59% en FY 2025?
-4. ¿Qué explica el valor de cobertura de intereses igual a cero? Revisar la fórmula, el período y los componentes utilizados por Stock Analysis.
-5. ¿Qué períodos y fuentes sustentan las cifras de crecimiento de ingresos de 15,35%, margen operativo de 13,09%, ROIC de 13,06%, margen bruto de 51,37%, P/E de 20,73, EV/EBITDA de 16,27 y FCF yield de 0?
-6. ¿Cuál es la contribución de AWS a ingresos, beneficio operativo y FCF, y cómo evolucionan crecimiento, márgenes e intensidad de inversión?
-7. ¿Qué parte de la inversión en centros de datos e IA ya está comprometida y qué retornos incrementales se esperan?
-8. ¿Cuáles son los incentivos de la dirección, el ownership de insiders y la composición e independencia del consejo?
-9. ¿Qué fuentes y metodología originan el consenso de objetivos de precio y los escenarios de 230–405 USD?
-10. ¿Cómo afectan la competencia y las posibles medidas antimonopolio a la economía del marketplace, AWS y la publicidad?
+1. ¿Qué segmentos y partidas explican el FCF TTM de -USD 46.892 millones al 30-09-2026?
+2. ¿Qué explica el aumento reportado de deuda neta y cómo se reconcilia con caja, deuda bruta y arrendamientos?
+3. ¿Cuáles son los retornos sobre capital, la inversión y el FCF por segmento, en particular para AWS, publicidad, comercio y logística?
+4. ¿El margen bruto TTM de 51,37% se sostiene en períodos posteriores y qué factores explican su aumento frente a FY 2022?
+5. ¿Qué parte del FCF negativo corresponde a inversión de crecimiento, capital de trabajo u otros elementos?
+6. ¿Cuál es la trayectoria de acciones diluidas, compensación basada en acciones y dilución interanual?
+7. ¿Qué guía futura y objetivos operativos publica la compañía, y cómo se comparan con el crecimiento histórico reportado?
+8. ¿Cuáles son las fechas, unidades y definiciones exactas de PER, EV/EBITDA, ROIC y margen operativo aportados por AOIF?
+9. ¿Puede construirse una serie homogénea de ingresos y FCF para calcular crecimiento y conversión de caja comparables?
+10. ¿Qué evidencia primaria permite evaluar la independencia del board, la remuneración ejecutiva y la asignación de capital?
+11. ¿Qué supuestos de crecimiento, márgenes, inversión y riesgo respaldan los objetivos de analistas de USD 230 a USD 405?
 
-**Estado de decisión:** el análisis AOIF deja la recomendación como `PENDIENTE_DECISION_BOARD`. La prioridad de investigación es validar las métricas financieras, la generación de caja y la economía de AWS antes de adoptar una conclusión de valoración.
+Hasta responder estas preguntas, la clasificación más prudente es **investigación pendiente**, no una conclusión de compra o venta.
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[ABNB|Airbnb, Inc.]], [[ANF|Abercrombie & Fitch Co.]], [[AVY|Avery Dennison Corporation]], [[BKNG|Booking Holdings Inc.]], [[CCL|Carnival Corporation Ltd.]], [[DECK|Deckers Outdoor Corporation]], [[EBAY|eBay Inc.]], [[ETSY|Etsy, Inc.]], [[GM|General Motors Company]], [[HMC|Honda Motor Co., Ltd.]], [[HOG|Harley-Davidson, Inc.]], [[RACE|Ferrari N.V.]], [[ROST|Ross Stores, Inc.]], [[SBUX|Starbucks Corporation]], [[TJX|The TJX Companies, Inc.]], [[URBN|Urban Outfitters, Inc.]]
+- **Same Sector**: [[ABNB|Airbnb, Inc.]], [[ANF|Abercrombie & Fitch Co.]], [[AVY|Avery Dennison Corporation]], [[BKNG|Booking Holdings Inc.]], [[CCL|Carnival Corporation Ltd.]], [[DECK|Deckers Outdoor Corporation]], [[EBAY|eBay Inc.]], [[ETSY|Etsy, Inc.]], [[GM|General Motors Company]], [[HD|The Home Depot, Inc.]], [[HMC|Honda Motor Co., Ltd.]], [[HOG|Harley-Davidson, Inc.]], [[RACE|Ferrari N.V.]], [[ROST|Ross Stores, Inc.]], [[SBUX|Starbucks Corporation]], [[TJX|The TJX Companies, Inc.]], [[TM|Toyota Motor Corporation]], [[URBN|Urban Outfitters, Inc.]]
 - **Same Industry**: [[EBAY|eBay Inc.]], [[ETSY|Etsy, Inc.]]
