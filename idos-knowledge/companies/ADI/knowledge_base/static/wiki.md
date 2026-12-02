@@ -1,161 +1,137 @@
 # Analog Devices, Inc. (ADI)
 
-> **Estado de la información:** Los datos cuantitativos y las valoraciones de esta entrada provienen de los contextos de investigación DDD y AOIF. La mayoría carece de fuente primaria, periodo claramente especificado o metodología verificable; deben tratarse como datos reportados por esos análisis, no como cifras auditadas. No se agregan fuentes externas.
+> **Estado de la información:** Entrada elaborada únicamente con los contextos de investigación DDD y AOIF proporcionados. Los datos cuantitativos no incluyen una cadena de citas verificable, salvo una referencia a [Stock Analysis](https://stockanalysis.com/stocks/ADI/statistics/) cuyos cálculos fueron marcados como no disponibles. Se distinguen a continuación los datos reportados de las inferencias y los puntos no confirmados. Fecha de corte del análisis de escenarios: **2026-12-02**.
 
 ## 1. Visión General de la Compañía
 
-Analog Devices, Inc. diseña, fabrica, prueba y comercializa circuitos integrados, software y subsistemas que conectan señales del mundo real con sistemas electrónicos. Su actividad se concentra en semiconductores analógicos y de señal mixta, incluidos productos de conversión de datos, gestión de energía y sensores.
+Analog Devices diseña, fabrica, prueba y comercializa circuitos integrados, software y subsistemas. Sus productos conectan señales del mundo físico con sistemas electrónicos. La cartera mencionada incluye convertidores analógico-digitales y digital-analógicos, productos de gestión de energía, referencias y circuitos integrados de potencia.
 
-La compañía participa en varias etapas de la cadena de valor: diseño y desarrollo, fabricación y prueba, y comercialización de sus soluciones. Entre los mercados y aplicaciones señalados en la investigación figuran los sectores industrial y de instrumentación, automotriz, comunicaciones, electrificación y electrónica avanzada. La información disponible no proporciona un desglose geográfico de ingresos o instalaciones.
+Los mercados y segmentos de clientes identificados son industrial e instrumentación y automotriz. La demanda también puede estar vinculada a comunicaciones, electrificación, automatización y conectividad, aunque los materiales no aportan una desagregación de ingresos por mercado ni por geografía.
 
-ADI forma parte del sector de semiconductores, que es intensivo en I+D y capital, competitivo y cíclico. Su perfil de producto y sus mercados finales hacen relevantes las comparaciones con compañías del sector como [[ALAB]], [[AMAT]], [[AMD]], [[ARM]], [[ASML]] y [[AVGO]]. La lista disponible de empresas relacionadas también incluye [[AAPL]], [[ACN]], [[ADBE]], [[ADP]], [[BB]], [[CLS]] y [[CRM]], aunque los datos aportados no establecen una relación competitiva directa con todas ellas.
+ADI opera en el sector de semiconductores, con un modelo que combina desarrollo de tecnología y propiedad intelectual con fabricación, pruebas y comercialización. La información disponible no detalla su huella geográfica, la proporción de fabricación propia frente a terceros ni la distribución de ingresos por región.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-### Fuentes de ingresos y productos
+### Drivers de ingresos
 
-La compañía diseña y comercializa componentes y soluciones que procesan señales analógicas y digitales. Los productos mencionados en la investigación incluyen:
+Los principales factores de demanda señalados en la investigación son:
 
-- Convertidores analógico-digitales y digital-analógicos.
-- Productos de gestión de energía, referencias y circuitos integrados de potencia.
-- Software y subsistemas relacionados con la conexión entre señales del mundo real y sistemas electrónicos.
-
-Los impulsores de demanda potenciales son la actividad industrial y de instrumentación, la electrónica automotriz, las comunicaciones, la electrificación y otras aplicaciones que requieren conversión de datos, sensores o gestión de energía. No se aportan ingresos desglosados por producto o mercado, por lo que no puede determinarse la contribución relativa de cada impulsor.
+- Adopción de tecnologías para vehículos eléctricos y aumento del contenido electrónico en automóviles.
+- Demanda de soluciones de IoT industrial, automatización e instrumentación.
+- Necesidad de conectividad, conversión de señales y gestión de energía en sistemas electrónicos.
+- Lanzamiento de nuevos convertidores de datos y expansión en el sector automotriz, identificados como posibles catalizadores, pero sin fechas concretas.
 
 ### Moat y posición competitiva
 
-AOIF caracteriza la amplitud del moat como **amplia** y la posición competitiva como **líder**. La justificación propuesta —que requiere validación con evidencia primaria— es la combinación de experiencia acumulada en tecnologías analógicas y de señal mixta, propiedad intelectual, fiabilidad y productos especializados integrados en sistemas de clientes.
+AOIF caracteriza la posición de ADI como la de un **líder**, con una amplitud de moat **amplia**. La tesis cualitativa atribuye sus ventajas a décadas de experiencia en señales analógicas y mixtas, una cartera amplia de productos especializados, reputación de fiabilidad y costes de diseño, validación y sustitución para los clientes.
 
-Estas características podrían favorecer relaciones duraderas y costes de sustitución, pero los datos disponibles no cuantifican la retención de clientes, las barreras de diseño, la cuota de mercado ni la rentabilidad por línea de producto. Por tanto, la amplitud del moat debe considerarse una evaluación cualitativa preliminar, no una conclusión verificada.
-
-La dinámica competitiva está condicionada por la intensidad de I+D, la presión sobre precios, la innovación tecnológica y la ciclicidad de los mercados finales. La competencia y la posible pérdida de diseños frente a otros proveedores son riesgos relevantes. La lista sectorial incluye compañías como [[ALAB]], [[AMD]], [[ARM]] y [[AVGO]], pero la información recibida no identifica comparables directos para cada producto de ADI.
+La industria se considera cíclica y competitiva. Entre las presiones identificadas están la competencia tecnológica, la presión de precios y la posible sustitución de productos por rivales o soluciones integradas. La investigación no aporta comparaciones cuantitativas frente a competidores. Compañías del sector tecnológico y de semiconductores incluidas en el universo de la wiki son [[AVGO]], [[AMAT]], [[AMD]], [[ARM]], [[ASML]] y [[ALAB]]; no se confirma que todas sean competidores directos de ADI.
 
 ## 3. Perfil Financiero
 
-Los indicadores siguientes fueron reportados por AOIF sin estados financieros adjuntos, periodo de referencia o metodología suficiente para verificar su cálculo. DDD aporta, por separado, cifras TTM para el periodo terminado el **2026-10-31**.
+Las cifras siguientes son las reportadas en los inputs, no métricas recalculadas de forma independiente. Hay discrepancias y limitaciones de periodo que impiden tratarlas como una serie financiera consistente.
 
-| Métrica | Valor reportado | Contexto y limitaciones |
+| Métrica | Dato reportado | Limitación / interpretación |
 |---|---:|---|
-| Crecimiento de ingresos | 37,74% | AOIF no especifica periodo ni base de comparación. No puede confirmarse cuánto corresponde a crecimiento orgánico, precios, mix, adquisiciones o efectos de base. |
-| Margen operativo | 38,71% | AOIF no especifica periodo ni metodología. DDD también señala crecimiento del margen operativo TTM, sin aportar desglose por mercado. |
-| ROIC | 13,05% | AOIF no proporciona periodo, definición ni conciliación del cálculo. |
-| FCF TTM | USD 5.450 millones | DDD lo sitúa en el periodo terminado el 2026-10-31. No se incluyen aquí cifras de flujo operativo, capex ni conciliación. |
-| Conversión de FCF | No disponible | AOIF indica que faltan cifras de flujo de caja operativo, capex y FCF para calcularla. |
-| Deuda y estructura de capital | No disponible | La información aportada no incluye deuda, efectivo, vencimientos ni acciones en circulación. |
+| Crecimiento de ingresos | 37,74% | AOIF lo reporta sin periodo de comparación ni serie histórica; no debe interpretarse como CAGR. |
+| CAGR de ingresos | 7% | DDD lo describe como crecimiento interanual, sin aclarar el periodo de cálculo. No es directamente reconciliable con el 37,74% de AOIF. |
+| Margen bruto | 67% | Reportado por DDD; no se incluye una fuente verificable ni una serie temporal. |
+| Margen operativo | 38,71% | Reportado por AOIF; periodo y fuente primaria no especificados. |
+| ROIC | 13,05% | Reportado por AOIF; no se incluyen metodología ni serie histórica. |
+| Crecimiento del FCF | 27% | Reportado por DDD, pero AOIF indica que no dispone de cifras para verificar el FCF. |
+| Conversión de FCF | >100% | Reportada por DDD; no verificable con los datos disponibles. |
+| FCF yield | 0 | AOIF advierte que este valor no permite concluir que el rendimiento real sea cero; faltan datos para calcularlo. |
+| PER | 36,16 | Reportado por AOIF; no se indican fecha de referencia ni fuente. |
+| EV/EBITDA | 23,48 | Reportado por AOIF; no se indican fecha de referencia ni fuente. |
+| Consenso de precio | USD 441,34 | Reportado por DDD; no se aportan fuente, fecha de actualización ni distribución del consenso. |
 
-DDD describe los datos TTM disponibles como compatibles con crecimiento de ingresos y margen operativo, además de un FCF de USD 5.450 millones. Sin embargo, no hay información suficiente para establecer si la evolución es sostenible o atribuible a una recuperación cíclica, efectos de base, precios, mix u otros factores.
+DDD califica la calidad del negocio como **Strong** y reporta una puntuación general de **81,78**. Esa evaluación convive con limitaciones importantes: no hay series financieras homogéneas, los cálculos de CAGR a tres años y crecimiento del FCF aparecen como **no disponibles**, y no se aportan estados financieros ni referencias explícitas para validar los inputs. La referencia utilizada para esos ratios fue [Stock Analysis — ADI Statistics](https://stockanalysis.com/stocks/ADI/statistics/), pero DDD indica que descartó los cálculos por falta de referencias explícitas a los datos de entrada.
 
-AOIF reporta las siguientes métricas de valoración, también sin fuente, fecha de referencia o metodología verificable en el material recibido:
-
-| Métrica de valoración | Valor reportado | Limitación |
-|---|---:|---|
-| P/E | 36,16 | No se identifica el precio, el periodo de beneficios ni si se usan resultados GAAP o ajustados. |
-| EV/EBITDA | 23,48 | No se aportan componentes del valor empresa ni definición del EBITDA. |
-| FCF yield | 0% | AOIF advierte que no hay cifras suficientes para calcularlo. No debe interpretarse como rendimiento confirmado. |
+**Estructura de capital:** No se proporcionan cifras de deuda, efectivo, deuda neta, vencimientos ni acciones diluidas. DDD señala una cobertura de intereses de **0** como bandera de riesgo, pero no ofrece soporte verificable; debe tratarse como una señal por validar, no como un hecho confirmado. La dilución interanual tampoco está disponible.
 
 ## 4. Management y Gobierno Corporativo
 
-AOIF evalúa preliminarmente la calidad del management como **buena**, el alineamiento de insiders como **moderado** y la asignación de capital como **creadora de valor**. Estas valoraciones no vienen acompañadas de datos recientes sobre remuneración, propiedad accionarial, compras o ventas de insiders, adquisiciones, recompras, dividendos o rentabilidad de inversiones.
+AOIF evalúa provisionalmente la calidad del management como **buena**, la asignación de capital como **creadora de valor** y el alineamiento de insiders como **moderado**. La evaluación se basa en una lectura cualitativa del perfil del negocio y su capacidad para sostener inversión en I+D; los materiales reconocen que no se aportan datos suficientes para una evaluación completa.
 
-DDD, por su parte, señala que no se aportan datos primarios suficientes sobre incentivos, actividad de insiders ni decisiones recientes de asignación de capital. En consecuencia, las calificaciones de AOIF deben tratarse como hipótesis de trabajo, no como conclusiones verificadas.
-
-La información recibida no especifica la composición del consejo de administración, la independencia de sus miembros, la permanencia de directores ni sus comités. Es necesario consultar documentación corporativa primaria antes de evaluar el gobierno corporativo.
+No se proporcionan nombres de directivos, historial de resultados frente a objetivos, remuneración, propiedad accionaria de insiders, composición del consejo ni información sobre independencia de sus miembros. Por ello, las calificaciones de management y asignación de capital no pueden verificarse de forma independiente.
 
 ## 5. Tesis de Inversión
 
 ### Caso alcista
 
-La tesis favorable es que la especialización de ADI en semiconductores analógicos y de señal mixta le permite vender componentes y subsistemas esenciales para procesar señales, convertir datos y gestionar energía en una amplia variedad de sistemas electrónicos. La especialización, la propiedad intelectual, la fiabilidad y la experiencia acumulada podrían sostener ventajas competitivas y relaciones de largo plazo con clientes. **Esta caracterización del moat es cualitativa y no está respaldada en los materiales recibidos por datos de cuota, retención o rentabilidad por producto.**
+- **Posición especializada:** ADI participa en circuitos analógicos y de señal mixta, con productos que conectan señales físicas con sistemas electrónicos. AOIF considera que su experiencia, cartera especializada y costes de diseño y validación pueden favorecer la retención de clientes.
+- **Exposición a tendencias de largo plazo:** Electrificación, automatización, conectividad, instrumentación e IoT industrial podrían elevar la demanda de productos analógicos y de gestión de energía. La investigación también identifica oportunidades ligadas a vehículos eléctricos y al sector automotriz.
+- **Márgenes reportados elevados:** DDD informa un margen bruto del 67%; AOIF reporta margen operativo del 38,71% y ROIC del 13,05%. Si se confirman con datos comparables y a lo largo de un ciclo, respaldarían la calidad económica del negocio.
+- **Potencial de generación de caja:** DDD afirma que el crecimiento del FCF fue del 27% y que la conversión superó el 100%. AOIF no dispone de datos para verificar esas cifras, por lo que constituyen una hipótesis favorable pendiente de validación.
+- **Posible error de valoración:** DDD plantea que el mercado podría infravalorar la capacidad de generación de FCF de ADI y que el extremo bajo del consenso podría ser conservador frente a sus fundamentos. Esta interpretación no puede comprobarse sin precio de mercado de referencia, estimaciones de FCF y fuentes del consenso.
 
-La investigación aporta tres elementos compatibles con una tesis de compounder, aunque con limitaciones:
-
-1. **Perfil de negocio especializado:** AOIF describe a ADI como participante destacado en soluciones analógicas y de señal mixta y califica su posición competitiva como líder.
-2. **Indicadores financieros favorables reportados:** AOIF consigna crecimiento de ingresos del 37,74%, margen operativo del 38,71% y ROIC del 13,05%, pero no aporta periodos ni cálculos verificables. DDD reporta FCF TTM de USD 5.450 millones al 2026-10-31.
-3. **Opciones de crecimiento:** la recuperación de demanda en mercados finales y la adopción de productos de conversión de datos para centros de datos aparecen como catalizadores potenciales. No se aportan datos primarios que confirmen una contribución material de estos productos.
-
-DDD clasifica ADI cualitativamente como **compounder**, con tesis activa, y califica el negocio como de calidad **buena**. También considera que los datos disponibles no muestran pérdida del moat, destrucción de capital por la dirección ni fin del crecimiento estructural. La ausencia de evidencia de deterioro, sin embargo, no equivale a evidencia de que esas condiciones estén descartadas.
-
-### Lectura de la oportunidad
-
-DDD califica la valoración como **justa** y señala que la clasificación de “compounder castigado” no está sustentada por evidencia suficiente de una dislocación temporal. Su conclusión sobre si existe un error de valoración es **incierta**.
-
-**Cadena de evidencia:** DDD, datos TTM para el periodo terminado el 2026-10-31; precio observado el 2026-12-01; consenso de analistas observado el 2026-12-02. AOIF, métricas financieras y de valoración sin periodo ni fuente especificados.
+**Nivel de confianza:** La tesis cualitativa sobre la especialización y las tendencias de demanda está respaldada por los análisis descriptivos de AOIF y DDD. La tesis cuantitativa sobre crecimiento, FCF y valoración tiene confianza limitada debido a discrepancias entre los datos reportados y la falta de referencias verificables.
 
 ## 6. Riesgos y Contra-Tesis
 
-### Riesgos principales
+### Caso bajista y riesgos clave
 
-| Riesgo | Impacto indicado | Probabilidad indicada | Qué lo haría visible |
-|---|---|---|---|
-| Ciclo de semiconductores y ajuste de inventarios | Alto | Media | Debilidad de pedidos, caída de demanda o acumulación de inventarios en mercados industriales, automotrices y de comunicaciones. |
-| Crecimiento y mejora operativa no sostenibles | Alto | Media | Resultados futuros que muestren que el crecimiento TTM depende de efectos de base, precios o mix, o que no se sostienen los márgenes. |
-| Competencia tecnológica y presión sobre precios | Alto | Media | Pérdida de diseños, sustitución de productos o deterioro de precios frente a otros proveedores. |
-| Exposición a mercados finales cíclicos | Alto | Media | Caídas en la actividad industrial, automotriz o de comunicaciones que reduzcan la demanda de componentes. |
-| Valoración exigente | No cuantificado | No cuantificada | Los múltiplos reportados por AOIF podrían dejar menos margen de error si las expectativas de crecimiento o rentabilidad no se cumplen. |
+- **Ciclicidad:** Una caída de la demanda o una corrección de inventarios en los mercados industrial, automotriz o de comunicaciones podría reducir ventas y utilización de capacidad. AOIF califica este riesgo como de impacto alto y probabilidad media.
+- **Competencia y presión de precios:** Los rivales o soluciones integradas podrían desplazar productos, limitar precios o reducir márgenes. AOIF también califica este riesgo como de impacto alto y probabilidad media.
+- **Compresión de márgenes y menor crecimiento:** El escenario BEAR supone que el CAGR de ingresos cae al 3% y que el margen bruto baja al 60%. Son supuestos de escenario, no previsiones verificadas.
+- **Valoración exigente o margen de seguridad insuficiente:** AOIF califica el margen de seguridad como insuficiente y reporta múltiplos de PER 36,16 y EV/EBITDA 23,48. Sin precio de referencia, datos de deuda neta y proyecciones, no es posible determinar el grado de sobrevaloración.
+- **Calidad de los datos de FCF y cobertura de intereses:** El FCF yield de 0 no es interpretable con la información disponible. La cobertura de intereses de 0 señalada por DDD requiere validación antes de extraer conclusiones sobre solvencia.
+- **Dilución desconocida:** No hay datos de variación interanual de acciones, por lo que no puede evaluarse el impacto potencial de la remuneración en acciones o de emisiones.
 
-Las estimaciones de impacto y probabilidad son las valoraciones cualitativas proporcionadas por DDD y AOIF, no probabilidades observadas ni estimaciones estadísticas.
+### Falsadores y condiciones de revisión
 
-### Contra-tesis
+Los inputs ofrecen umbrales distintos que deben conservarse como criterios de seguimiento, no como reglas ya comprobadas:
 
-La contra-tesis es que la recuperación de ingresos y márgenes no se mantenga, que las cifras recientes estén influidas por efectos cíclicos o de comparación y que la competencia o la presión de precios debiliten la rentabilidad. También es posible que la cotización incorpore expectativas que no se justifiquen si los nuevos productos no alcanzan una contribución material.
+- DDD indica que un crecimiento sostenido de ingresos superior al **10%** invalidaría el escenario BEAR.
+- DDD indica que un margen bruto superior al **70%** invalidaría el escenario BEAR.
+- El escenario BEAR incluye como falsadores un crecimiento de ingresos superior al **5%** sostenido y una mejora del margen.
+- El escenario BULL incluye como falsadores el estancamiento del crecimiento de ingresos y una caída del margen.
 
-### Triggers de falsación de la tesis favorable
-
-- Varios reportes consecutivos con deterioro de demanda, márgenes o pedidos en los mercados finales relevantes.
-- Evidencia de acumulación de inventarios o recuperación que resulte transitoria.
-- Pérdida de diseños, sustitución tecnológica o presión de precios con efecto material sobre la rentabilidad.
-- Falta de adopción o contribución económica de los productos de conversión de datos para centros de datos.
-- Datos financieros verificados que contradigan de forma sostenida los indicadores de crecimiento, margen o generación de caja reportados.
+Las diferencias entre umbrales —por ejemplo, crecimiento superior al 5% frente al 10%— reflejan una falta de definición común de los escenarios. Deben revisarse junto con la metodología y el horizonte de las proyecciones.
 
 ## 7. Catalizadores y Timeline
 
-No se proporcionan fechas concretas para próximos resultados, lanzamientos o hitos comerciales. Los horizontes y probabilidades siguientes son las estimaciones de DDD a **2026-12-02**.
+| Catalizador | Fecha esperada | Impacto potencial | Estado de evidencia |
+|---|---|---|---|
+| Adopción de tecnologías de vehículos eléctricos | No especificada | Positivo si aumenta el contenido de señal analógica y gestión de energía por vehículo. | Tendencia identificada por DDD; sin calendario ni cuantificación. |
+| Mayor demanda de soluciones de IoT industrial | No especificada | Positivo si impulsa pedidos de componentes para instrumentación, automatización y conectividad. | Tendencia identificada por DDD; sin calendario ni cuantificación. |
+| Lanzamiento de nuevos convertidores de datos | No especificada | Potencialmente positivo para la cartera y las ventas de nuevos productos. | Catalizador mencionado por DDD; no se identifican productos ni fechas. |
+| Expansión en el sector automotriz | No especificada | Potencialmente positivo si se traduce en mayor contenido por vehículo o nuevos programas. | Catalizador mencionado por DDD; no se aportan hitos concretos. |
 
-| Catalizador | Horizonte | Probabilidad indicada | Impacto potencial | Evidencia necesaria |
-|---|---|---:|---|---|
-| Recuperación sostenida de la demanda y los márgenes | Medio | 45% | Alto | Resultados futuros con desglose por mercado, pedidos e inventarios que confirmen que la mejora es amplia y sostenible. |
-| Adopción y contribución material de productos de conversión de datos para centros de datos, incluida la familia ADI-AIX | Medio | 25% | Medio | Evidencia primaria de adopción, clientes, crecimiento o contribución a ingresos. |
-| Próximos resultados y comentarios de la dirección | Medio; sin fecha concreta | 45% | Alto | Confirmación de crecimiento de demanda y márgenes por mercado final, según el catalizador de cambio de valoración descrito por DDD. |
-
-Las probabilidades son estimaciones cualitativas de investigación, no datos de mercado. DDD indica que no aporta evidencia primaria nueva de adopción o contribución de los productos de conversión de datos para centros de datos.
+El único horizonte temporal fechado en los inputs es el de los escenarios de valoración: **2027-12-02**, calculados desde la fecha de corte **2026-12-02**. No se proporcionan fechas para resultados, lanzamientos, adjudicaciones ni otros eventos corporativos.
 
 ## 8. Marco de Valoración
 
-### Metodología apropiada
+### Datos y metodología
 
-La valoración debería combinar métodos que permitan separar la rentabilidad estructural de la ciclicidad:
+AOIF reporta PER de **36,16** y EV/EBITDA de **23,48**, pero no proporciona fechas de referencia ni componentes para reproducir los cálculos. También informa un FCF yield de **0**, y advierte que no debe interpretarse como un rendimiento real de cero.
 
-- **Flujo de caja descontado:** con flujo de caja libre normalizado, crecimiento a largo plazo, márgenes sostenibles, inversión necesaria y coste de capital explícitos.
-- **Múltiplos de beneficios y de empresa:** P/E y EV/EBITDA comparados con beneficios normalizados y con empresas de características realmente comparables.
-- **Análisis por escenarios:** sensibilidad a la demanda, márgenes y ritmo de recuperación, sin asumir que las cifras TTM actuales son automáticamente sostenibles.
+No es posible estimar un valor intrínseco independiente con rigor: faltan un precio de referencia fechado, acciones diluidas, deuda neta y proyecciones de FCF. Para una valoración futura serían pertinentes una valoración por flujo de caja descontado, junto con comparables por PER y EV/EBITDA, siempre que se obtengan datos consistentes y comparables a través del ciclo.
 
-Los datos recibidos no permiten estimar de forma responsable un valor intrínseco: faltan un precio de referencia verificable para el análisis de AOIF, FCF normalizado, coste de capital, supuestos de crecimiento, deuda neta y conciliación de las métricas financieras. AOIF califica el margen de seguridad como **insuficiente** y no estima valor intrínseco.
+### Escenarios recibidos
 
-### Referencias observadas y escenarios de DDD
-
-DDD registra una cotización de **USD 369,19 al 2026-12-01** y un consenso de objetivos de analistas observado el **2026-12-02**. El resumen de DDD no incluye el valor numérico del objetivo medio ni los extremos completos del rango; por ello, no es posible reproducirlos aquí. DDD señala que la cotización está por debajo del consenso medio observado, pero dentro del amplio rango de objetivos, y advierte que el consenso no demuestra infravaloración.
-
-| Escenario | Precio objetivo | Horizonte | Interpretación |
+| Escenario | Precio objetivo | Supuestos y racional reportados | Limitaciones |
 |---|---:|---|---|
-| Bear | USD 323 | 2027-12-02 | DDD utiliza el límite bajo del rango de objetivos de analistas como ancla; no es una valoración independiente. |
-| Bull | USD 575 | 2027-12-02 | DDD utiliza el límite alto del rango de objetivos de analistas como ancla; alcanzarlo requeriría que la recuperación y la persistencia del valor de los productos se materialicen. |
+| BEAR | USD 323 | CAGR de ingresos del 3% y margen bruto del 60%; refleja menor crecimiento y compresión de márgenes. | Sin modelo financiero, fuente de proyecciones ni desglose de los supuestos. |
+| BULL | USD 575 | CAGR de ingresos superior al 10% y margen bruto del 70%; supone demanda fuerte y expansión de márgenes. | Sin modelo financiero, fuente de proyecciones ni desglose de los supuestos. |
 
-Los objetivos anteriores son anclas derivadas de objetivos de analistas, no valores intrínsecos calculados. No se proporcionan los supuestos necesarios para construir una sensibilidad financiera independiente. DDD considera la valoración **justa** y la existencia de un error de valoración **incierta**.
+Los escenarios comparten fecha de corte **2026-12-02**, moneda **USD** y horizonte **2027-12-02**. DDD reporta un consenso de **USD 441,34**, pero no aporta su fuente ni fecha de actualización. No debe inferirse un rendimiento esperado frente a los precios objetivo sin confirmar el precio de mercado vigente y la metodología de los escenarios.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. **Resultados y segmentación:** ¿Qué muestran los reportes primarios más recientes sobre ingresos, márgenes, pedidos e inventarios, desglosados por mercado?
-2. **Calidad del crecimiento:** ¿Qué parte del crecimiento TTM es orgánica y sostenible, y qué parte refleja efectos de base, precios, mix o adquisiciones?
-3. **Generación de caja:** ¿Cómo se concilian el FCF TTM de USD 5.450 millones reportado por DDD y la ausencia de cifras de FCF utilizables señalada por AOIF? ¿Cuál es el flujo de caja normalizado después de capex?
-4. **Verificación de indicadores:** ¿Cuál es el periodo, la fuente y la metodología de crecimiento de ingresos del 37,74%, margen operativo del 38,71%, ROIC del 13,05%, P/E de 36,16 y EV/EBITDA de 23,48 reportados por AOIF?
-5. **Moat y posición competitiva:** ¿Qué evidencia cuantitativa existe sobre cuota de mercado, duración de los diseños, costes de sustitución, retención de clientes y rentabilidad por producto?
-6. **Productos para centros de datos:** ¿Qué evidencia primaria existe de adopción, clientes y contribución económica de ADI-AIX y de otros productos de conversión de datos para centros de datos?
-7. **Management y gobierno:** ¿Qué indican los documentos primarios sobre incentivos, remuneración, propiedad accionarial, operaciones de insiders, asignación de capital y composición del consejo?
-8. **Balance y estructura de capital:** ¿Cuáles son la deuda neta, los vencimientos, la liquidez y las obligaciones de capital relevantes?
-9. **Cadena de suministro y ESG:** La evidencia aportada no cubre emisiones, agua, seguridad laboral, minerales, proveedores ni concentración de fabricación. Estos aspectos necesitan revisión independiente.
-10. **Valoración:** ¿Cuál es el precio de referencia y qué supuestos de crecimiento, márgenes, coste de capital y FCF normalizado justificarían el valor intrínseco? ¿Cuánto depende la tesis de que continúe la recuperación cíclica?
+1. **Ingresos:** ¿Cuál es la serie histórica de ingresos y qué periodo sustentan el crecimiento del 37,74% y el CAGR del 7% reportados en fuentes distintas?
+2. **Márgenes y retornos:** ¿Cómo evolucionaron el margen bruto, el margen operativo y el ROIC durante un ciclo completo? ¿Son comparables los periodos de las cifras proporcionadas?
+3. **Flujo de caja:** ¿Cuáles son el flujo de caja operativo, capex, FCF y conversión de beneficios en caja por ejercicio? ¿Se verifican el crecimiento del FCF del 27% y la conversión superior al 100%?
+4. **Deuda y liquidez:** ¿Cuál es la deuda bruta, el efectivo, la deuda neta, el calendario de vencimientos y la cobertura de intereses calculada con estados financieros? ¿Qué explica la cifra de cobertura de intereses de 0 reportada por DDD?
+5. **Dilución:** ¿Cómo evolucionó el número de acciones diluidas y qué efecto tienen la compensación en acciones y otros instrumentos?
+6. **Segmentos y geografía:** ¿Qué proporción de ingresos y beneficios procede de industrial, automotriz, comunicaciones y otros mercados, y cómo se distribuye por regiones?
+7. **Competencia y clientes:** ¿Cuáles son los competidores directos por línea de producto, las cuotas de mercado y la concentración de clientes?
+8. **Management y gobierno:** ¿Quiénes integran el equipo directivo y el consejo? ¿Qué evidencia respalda las evaluaciones de alineamiento de insiders y asignación de capital?
+9. **Valoración:** ¿Cuál es el precio de referencia y la fecha del consenso de USD 441,34? ¿Cómo se obtuvieron los objetivos de USD 323 y USD 575 y qué supuestos detallados los sustentan?
+10. **Catalizadores:** ¿Qué productos, programas automotrices o hitos de IoT industrial tienen fechas y métricas observables que permitan medir su impacto?
+11. **Fuentes:** ¿Qué fuentes primarias y fechas respaldan las cifras financieras? La referencia a [Stock Analysis](https://stockanalysis.com/stocks/ADI/statistics/) está identificada en DDD, pero los ratios investigados fueron marcados como no disponibles por falta de referencias explícitas a sus datos de entrada.
 
-**Síntesis:** ADI presenta un perfil cualitativo compatible con un negocio especializado y una tesis de compounder, pero la evidencia disponible no basta para confirmar la sostenibilidad de sus tendencias financieras, la magnitud del moat ni una infravaloración. La prioridad de investigación es verificar datos primarios y separar la recuperación cíclica del crecimiento estructural.
+**Conclusión provisional:** ADI presenta una tesis cualitativa atractiva por su especialización en señales analógicas y mixtas y su exposición a tendencias de electrificación e industrialización. La evaluación de crecimiento, generación de caja y valoración sigue siendo provisional hasta reconciliar las métricas discrepantes y validar los datos financieros. AOIF deja la recomendación **pendiente de decisión del board**.
 
 ---
 

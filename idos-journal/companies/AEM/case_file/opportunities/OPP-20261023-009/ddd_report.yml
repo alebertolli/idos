@@ -1,109 +1,240 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - El precio actual está 24 % por debajo del consenso medio.
-  - Los márgenes operativos del 60,3 % y el FCF de 4,17 MM USD indican alta rentabilidad.
-  - El crecimiento de ingresos del 42,4 % TTM sugiere impulso de crecimiento orgánico.
-  - Los riesgos ESG son moderados dada la exposición a varias jurisdicciones mineras.
+  - La exposición al oro y a los costos de producción hace que la oportunidad sea
+    principalmente cíclica.
+  - La cartera de minas y capacidades operativas puede ofrecer ventajas relativas,
+    pero no elimina la exposición al precio de un commodity ni prueba poder de fijación
+    de precios.
+  - La diferencia entre la cotización observada y el consenso de objetivos no basta
+    para demostrar un error de valoración.
+  - Los catalizadores ligados a Kittila y a exploración son hipótesis del contexto
+    previo; su evolución no se pudo verificar con evidencia primaria en la información
+    entregada.
+  - La calificación de balance, dirección, crecimiento y ESG es provisional debido
+    a la falta de datos primarios específicos.
+  - 'Observación directa: FCF TTM de 4.170.000.000, período terminado 2026-09-30,
+    unidad registrada como provider_financial_currency, fuente seleccionada stockanalysis.com;
+    URL: https://stockanalysis.com/stocks/AEM/statistics/.'
+  - 'Observación directa: margen operativo de 60,32 puntos porcentuales, TTM terminado
+    2026-09-30, fuente seleccionada stockanalysis.com; URL: https://stockanalysis.com/stocks/AEM/statistics/.'
+  - 'Observación directa: crecimiento de ingresos de 42,42 puntos porcentuales, TTM
+    terminado 2026-09-30, fuente seleccionada stockanalysis.com; URL: https://stockanalysis.com/stocks/aem/financials/.'
   preguntas_abiertas:
-  - ¿Cuál es el nivel de endeudamiento neto y la relación deuda/EBITDA?
-  - ¿Qué planes específicos tiene la compañía para reducir su huella de carbono?
-  - ¿Existen acuerdos de suministro críticos que puedan afectar la producción?
-catalizadores_previos: &id001 []
-clasificacion_oportunidad:
-  categoria: compounder
-  categorias_descartadas: compounder_castigado (no hay evidencia de deterioro temporal),
-    turnaround (no hay señal de declive operativo), deep_value (el PER/EV no está
-    extremadamente bajo), ciclica (aunque el oro es cíclico, la empresa tiene ventajas
-    competitivas que amortiguan la ciclicidad), special_situation (no hay eventos
-    corporativos relevantes), distressed (balance sólido), hype (no hay crecimiento
-    explosivo sin earnings), value_trap (no hay destrucción de valor estructural).
-  justificacion: Agnico Eagle muestra márgenes operativos muy altos (60,3%), fuerte
-    generación de flujo de caja libre (4,17 MM USD) y crecimiento de ingresos del
-    42 % TTM, con una presencia geográfica diversificada y múltiples metales. El precio
-    actual (159,41 USD) está significativamente por debajo del consenso medio de los
-    analistas (209,85 USD), indicando potencial de apreciación sostenida sin necesidad
-    de cambios estructurales drásticos.
-comparativa_catalizadores: []
-dominio_business_quality:
-  analisis: Operaciones diversificadas en 4 países, exposición a varios metales, márgenes
-    operativos >60 % y capacidad de generar FCF de 4,17 MM USD. Estas características
-    confieren una ventaja competitiva sostenible.
-  rating: excepcional
-dominio_catalizadores:
+  - ¿Cuáles son la deuda bruta y neta, la caja disponible, los vencimientos y la liquidez
+    actuales, y en qué moneda y período están reportados?
+  - ¿Qué muestran los estados financieros y resultados trimestrales primarios más
+    recientes sobre producción, costos, capex y flujo de caja?
+  - ¿Qué reservas y recursos probados y probables existen por mina, con qué fecha
+    efectiva y supuestos de precio?
+  - ¿Cuál es el estado documentado, cronograma y presupuesto actualizado de la expansión
+    de Kittila?
+  - ¿Qué resultados de exploración y actualizaciones de reservas respaldan la expectativa
+    de nuevos descubrimientos en Canadá?
+  - ¿Qué supuestos de oro, costos, producción y acciones sustentan los objetivos de
+    analistas y la amplitud de USD 90 a USD 253?
+  - ¿Qué evidencia reciente existe sobre seguridad, relaves, agua, emisiones, permisos,
+    comunidades y concentración de proveedores?
+catalizadores_previos: &id001
 - descripcion: Rally del precio del oro >2.200 USD/oz
+  generated_at: '2026-11-19T17:57:05.465154-03:00'
   horizonte: medio
   impacto: alto
   nivel_confianza: alto
-  probabilidad_pct: 45
+  opp_id: OPP-20261023-009
+  probabilidad_anterior: 45
 - descripcion: Finalización de la expansión de la mina Kittila (Finlandia) con reducción
     de costos unitarios
+  generated_at: '2026-11-19T17:57:05.465154-03:00'
   horizonte: medio
   impacto: alto
   nivel_confianza: medio
-  probabilidad_pct: 35
+  opp_id: OPP-20261023-009
+  probabilidad_anterior: 35
 - descripcion: Descubrimiento de nuevas reservas en proyectos de exploración en Canadá
+  generated_at: '2026-11-19T17:57:05.465154-03:00'
   horizonte: largo
   impacto: medio
   nivel_confianza: bajo
-  probabilidad_pct: 30
+  opp_id: OPP-20261023-009
+  probabilidad_anterior: 30
+clasificacion_oportunidad:
+  categoria: ciclica
+  categorias_descartadas: 'Compounder y quality_at_fair_price: pueden describir atributos
+    de calidad, pero no se dispone de evidencia suficiente sobre la valoración relativa
+    ni sobre la persistencia del crecimiento para hacerlas la categoría principal.
+    Compounder_castigado: no se demuestra que el negocio esté fuera de favor. Deep_value:
+    no se aportan múltiplos comparables ni valoración de activos que acrediten descuento.
+    Turnaround: no hay evidencia de deterioro operativo y plan de recuperación. Special_situation:
+    no se identifica una operación corporativa material. Distressed: no hay evidencia
+    aportada de insolvencia o estrés de balance. Hype y value_trap: no hay evidencia
+    suficiente para sostener crecimiento especulativo sin beneficios ni destrucción
+    estructural de valor.'
+  justificacion: 'Agnico Eagle es una minera de oro: sus ingresos, márgenes y valoración
+    están expuestos al precio del oro, los costos de operación y la ejecución de sus
+    minas. La cartera de activos y la capacidad de operar minas pueden aportar resiliencia
+    relativa, pero no eliminan la exposición al ciclo de los metales. La evidencia
+    disponible no basta para concluir que la acción esté temporalmente castigada ni
+    que exista una infravaloración demostrada.'
+comparativa_catalizadores:
+- delta_pct: -5
+  descripcion: Rally del precio del oro >2.200 USD/oz
+  estado: vigente
+  nota_comparacion: No se aportó una serie del precio del oro ni una fuente primaria
+    que permita confirmar si el umbral fue alcanzado o si el rally continúa. Se conserva
+    como catalizador posible, no como evento verificado; la probabilidad actual es
+    una estimación del analista.
+  probabilidad_actual: 40
+  probabilidad_anterior: 45
+- delta_pct: 0
+  descripcion: Finalización de la expansión de la mina Kittila (Finlandia) con reducción
+    de costos unitarios
+  estado: vigente
+  nota_comparacion: Sin evidencia primaria nueva sobre finalización, costos o cronograma.
+    Se mantiene como posibilidad pendiente de verificación; la probabilidad no debe
+    interpretarse como evidencia de avance.
+  probabilidad_actual: 35
+  probabilidad_anterior: 35
+- delta_pct: -5
+  descripcion: Descubrimiento de nuevas reservas en proyectos de exploración en Canadá
+  estado: vigente
+  nota_comparacion: No se aportan resultados de perforación ni una actualización de
+    reservas que confirme el catalizador. Se reduce modestamente la estimación por
+    la falta de evidencia nueva, no porque se haya demostrado su fracaso.
+  probabilidad_actual: 25
+  probabilidad_anterior: 30
+dominio_business_quality:
+  analisis: El modelo integrado —exploración, permisos, desarrollo, extracción, procesamiento
+    y venta de metales— y una cartera de minas en varias jurisdicciones pueden generar
+    capacidades operativas y conocimiento difíciles de replicar rápidamente. Sin embargo,
+    la minería es intensiva en capital, está expuesta al agotamiento de reservas y
+    no posee poder de fijación de precios sobre el oro. La descripción corporativa
+    y geográfica procede del contexto suministrado; no se aporta evidencia primaria
+    reciente para evaluar la calidad comparativa de activos, costos o reservas. La
+    evaluación del moat es, por tanto, inferencial y relativa, no una constatación
+    de ventajas duraderas cuantificadas.
+  rating: buena
+dominio_catalizadores:
+- descripcion: Mejora sostenida del precio del oro que eleve los márgenes y la generación
+    de caja.
+  horizonte: medio
+  impacto: alto
+  nivel_confianza: bajo
+  probabilidad_pct: 40
+- descripcion: Finalización de la expansión de Kittila con reducción de costos unitarios;
+    el contexto previo la identifica como catalizador, pero no se aportó evidencia
+    primaria reciente para verificar avance, cronograma o cumplimiento.
+  horizonte: medio
+  impacto: alto
+  nivel_confianza: bajo
+  probabilidad_pct: 35
+- descripcion: Descubrimiento de nuevas reservas en proyectos de exploración en Canadá;
+    posibilidad no verificada con resultados de perforación o actualización de reservas
+    en la evidencia entregada.
+  horizonte: largo
+  impacto: medio
+  nivel_confianza: bajo
+  probabilidad_pct: 25
 dominio_esg_supply_chain:
-  analisis: La minería de oro está sujeta a riesgos ESG (impacto ambiental, derechos
-    de comunidades locales). Agnico Eagle ha publicado reportes de sostenibilidad,
-    pero la exposición a jurisdicciones como México y Finlandia mantiene un riesgo
-    medio.
+  analisis: La actividad minera implica riesgos ambientales, permisos, relaciones
+    con comunidades, seguridad laboral, gestión de relaves, agua y rehabilitación.
+    También depende de energía, combustibles, reactivos, equipos, transporte y disponibilidad
+    de mano de obra. No se aportan datos de incidentes, auditorías, concentración
+    de proveedores, exposición por mina ni métricas ESG recientes; la clasificación
+    es una valoración general del sector y no una constatación de incumplimientos
+    de AEM.
   rating: medio_riesgo
 dominio_financial_health:
-  analisis: FCF robusto (4,17 MM USD TTM) y margen operativo del 60,3 % indican excelente
-    generación de efectivo. La falta de datos de deuda impide una evaluación completa,
-    pero la liquidez parece adecuada.
-  rating: fuerte
+  analisis: La observación financiera disponible registra FCF TTM de 4.170.000.000
+    en moneda financiera del proveedor, con período terminado el 2026-09-30 y fuente
+    stockanalysis.com. No se especifica en la observación una unidad monetaria más
+    precisa ni si el FCF está ajustado, por lo que no debe interpretarse como FCF
+    ajustado ni usarse para deducir deuda, liquidez o cobertura. También se observan
+    margen operativo de 60,32 puntos porcentuales y crecimiento de ingresos de 42,42
+    puntos porcentuales, ambos TTM al 2026-09-30, como valores de una sola fuente.
+    Los valores de yfinance para esos dos campos están marcados como no comparables
+    por falta de período, unidad o corte suficiente; no se resuelve la discrepancia
+    por intuición. Sin datos directos de deuda, caja, vencimientos y capex, no puede
+    emitirse una conclusión firme sobre solvencia.
+  rating: adecuada
 dominio_growth:
-  analisis: Crecimiento de ingresos del 42,4 % TTM y expansión de reservas en Canadá,
-    Australia y Finlandia respaldan una visión de crecimiento orgánico continuo. No
-    hay anuncios de adquisiciones mayores, pero la exploración interna es prometedora.
-  rating: fuerte
+  analisis: Los vectores potenciales son exploración, extensiones de vida de mina
+    y expansión de capacidad. Su conversión en crecimiento rentable requiere resultados
+    geológicos, permisos, capital, ejecución y condiciones de costos favorables. No
+    se aportan cifras actuales de producción, reservas, proyectos ni cronogramas;
+    por ello, el crecimiento futuro tiene visibilidad limitada. El crecimiento de
+    ingresos TTM observado por stockanalysis.com al 2026-09-30 es un dato de proveedor,
+    no prueba por sí solo de crecimiento orgánico sostenible ni de mejora de volumen.
+  rating: moderado
 dominio_management:
-  analisis: El equipo directivo ha mantenido una política de dividendos estables y
-    ha ejecutado expansiones de minas con éxito. No se dispone de evidencia de desalinhación
-    de intereses con accionistas.
-  rating: bueno
+  analisis: No se aportan datos verificables sobre remuneración, participación accionaria,
+    decisiones recientes de asignación de capital, adquisiciones, retorno de inversiones
+    o cumplimiento de compromisos de la dirección. La experiencia operativa inherente
+    a una minera establecida no basta para calificar el track record actual. La calificación
+    refleja insuficiencia de evidencia, no una afirmación de mala gestión.
+  rating: regular
 dominio_riesgos:
 - impacto: alto
-  probabilidad: alta
-  riesgo: Volatilidad del precio del oro
+  probabilidad: media
+  riesgo: Descenso del precio del oro que reduzca ingresos, márgenes y valoración.
 - impacto: alto
   probabilidad: media
-  riesgo: Regulaciones ambientales y sociales
+  riesgo: Inflación de costos operativos o de capital, incluidas energía, mano de
+    obra y materiales.
+- impacto: alto
+  probabilidad: media
+  riesgo: Interrupciones operativas, incidentes de seguridad o menor desempeño geológico
+    en minas y proyectos.
 - impacto: medio
   probabilidad: media
-  riesgo: Costos operativos inesperados en minas de alta latitud
+  riesgo: Retrasos, sobrecostos o cambios de alcance en expansiones y proyectos sujetos
+    a permisos.
+- impacto: alto
+  probabilidad: media
+  riesgo: Cambios regulatorios, fiscales, ambientales o de relación comunitaria en
+    jurisdicciones mineras.
+- impacto: alto
+  probabilidad: media
+  riesgo: Agotamiento de reservas o reemplazo insuficiente mediante exploración y
+    desarrollo.
 error_mercado:
   catalizador_cambio:
-    descripcion: Rally sostenido del precio del oro por encima de 2.200 USD/oz combinado
-      con la puesta en marcha de la expansión de la mina Kittila (Finlandia) que reduciría
-      costos unitarios.
+    descripcion: Publicación de resultados operativos y financieros que confirme mejoras
+      sostenibles de producción o costos, junto con evidencia primaria de avance de
+      proyectos y una evolución favorable del oro. No se han aportado comunicados
+      o resultados primarios que permitan confirmar un evento concreto ya ocurrido.
     horizonte: medio
     impacto: alto
-    probabilidad_pct: 45
-  conclusion_error_valoracion: SI
-  consenso_actual: El precio cotiza 159,41 USD, mientras que el consenso medio de
-    los analistas es 209,85 USD (rango 90‑253 USD). El mercado parece descontar riesgos
-    de precios del oro, posibles aumentos de costos operativos y exposición a regulaciones
-    ESG.
-  hipotesis_contraria: Los analistas podrían estar subestimando la volatilidad del
-    precio del oro y los costos de extracción en regiones como México y Finlandia,
-    así como riesgos regulatorios y de ESG que podrían erosionar márgenes futuros.
-  razonamiento: La brecha entre precio y consenso medio sugiere un descuento que no
-    está plenamente justificado por los fundamentos actuales; la probabilidad de que
-    el mercado corrija al alza es razonable dado el fuerte desempeño financiero y
-    los catalizadores identificados.
-generated_at: '2026-11-19T17:57:05.465154-03:00'
+    probabilidad_pct: 40
+  conclusion_error_valoracion: INCIERTO
+  consenso_actual: La cotización observada es USD 169,61 al 2026-12-01. El consenso
+    de precio objetivo observado es USD 207,87, con referencias baja y alta de USD
+    90 y USD 253, respectivamente, observadas al 2026-12-02. Son referencias de proveedores,
+    no una valoración independiente ni evidencia de que el mercado descuente un escenario
+    operativo concreto. No se aportan múltiplos actuales comparables ni estimaciones
+    operativas para inferir con rigor el escenario implícito en la cotización.
+  hipotesis_contraria: El mercado podría estar infravalorando la resiliencia relativa
+    de una cartera minera operada en varias jurisdicciones y el potencial de exploración
+    o expansión; también podría estar sobreestimando la duración de precios altos
+    del oro o subestimando inflación de costos, riesgos operativos y necesidades de
+    capital. Sin datos actuales sobre reservas, costos, producción, capex y curva
+    de precios del oro, estas hipótesis son posibilidades, no hechos verificados.
+  razonamiento: El consenso de analistas está por encima de la cotización observada,
+    pero la dispersión de objetivos es amplia y no se acompaña de supuestos, estimaciones
+    ni una metodología de valoración verificable. La minería de oro está expuesta
+    a variables cíclicas capaces de producir tanto revalorización como contracción
+    de márgenes. Por ello, la diferencia entre cotización y consenso no acredita por
+    sí sola un error de mercado aprovechable.
+generated_at: '2026-12-02T06:14:54.710489-03:00'
 integridad_tesis:
   flags: []
-  reason: ''
+  reason: No se aporta evidencia de pérdida del moat, destrucción de capital por la
+    dirección, fin estructural del crecimiento, fraude, riesgo de insolvencia, riesgo
+    regulatorio extremo, posición inoperable, riesgo de exclusión de bolsa o disfunción
+    severa del mercado. La falta de evidencia sobre estos asuntos no equivale a confirmación
+    de ausencia de riesgo.
   thesis_active: true
-opinion_valoracion: infravalorado
+opinion_valoracion: justo
 opp_id: OPP-20261023-009
 prompt_inputs:
   business_model: Agnico Eagle Mines Limited, a gold mining company, engages in the
@@ -118,16 +249,16 @@ prompt_inputs:
   insider_ownership: 0
   name: Agnico Eagle Mines Limited
   operating_margin: 60.32
-  pe_ratio: 13.04
+  pe_ratio: 13.82
   products: ''
   revenue: 15050000000.0
   revenue_growth: 42.42
-  roic: 23.6
+  roic: 25.57
   sector: Basic Materials
   ticker: AEM
 ratios_investigados: []
 research_input_snapshot:
-  analysis_as_of_date: '2026-11-19'
+  analysis_as_of_date: '2026-12-02'
   business_model: Agnico Eagle Mines Limited, a gold mining company, engages in the
     exploration, development, and production of precious metals. It explores for gold,
     silver, copper, and zinc. The company's mines are located in Canada, Australia,
@@ -136,13 +267,368 @@ research_input_snapshot:
     was incorporated in 1953 and is headquartered in Toronto, Canada.
   capital_allocation: N/A
   ceo_tenure: 0
-  current_price: 159.41000366210938
-  current_price_as_of_date: '2026-11-19'
+  current_price: 169.61000061035156
+  current_price_as_of_date: '2026-12-01'
   current_price_source: yfinance
   debt_maturity_profile: N/A
   debt_to_equity: 0.01
   excess_return_roic_wacc: null
-  existing_wiki: ''
+  existing_wiki: '## 1. Visión General de la Compañía
+
+
+    Agnico Eagle Mines Limited (AEM) es una compañía minera integrada dedicada principalmente
+    a explorar, desarrollar y operar minas de oro; también produce plata. Su cadena
+    de valor abarca la exploración geológica, la obtención de permisos, el desarrollo
+    de proyectos e infraestructura, la extracción, el procesamiento y la venta de
+    metales. Sus clientes incluyen refinadores, comercializadores de metales, instituciones
+    financieras y compradores de lingotes. [AOIF, fecha de corte indicada en el análisis:
+    2026-11-19]
+
+
+    La información disponible describe operaciones diversificadas en varias jurisdicciones,
+    con referencias específicas a Canadá, Australia, Finlandia y México. Un análisis
+    señala presencia en cuatro países, aunque los datos proporcionados no detallan
+    activos, producción ni exposición por país. [DDD, 2026-11-19]
+
+
+    La compañía pertenece al sector minero de metales preciosos. Los resultados dependen,
+    entre otros factores, del precio realizado del oro, los volúmenes vendidos, las
+    leyes del mineral, las recuperaciones y los costos de operación. La lista de compañías
+    relacionadas suministrada incluye [[DOW]], pero la información disponible no permite
+    confirmar que sea un competidor directo de AEM.
+
+
+    ## 2. Modelo de Negocio y Posición Competitiva
+
+
+    ### Drivers de ingresos
+
+
+    - Precio realizado del oro y de otros metales.
+
+    - Volumen de producción y ventas.
+
+    - Leyes del mineral y tasas de recuperación.
+
+    - Costos de extracción, energía, mano de obra e insumos.
+
+
+    [AOIF, 2026-11-19]
+
+
+    ### Ventajas y moat
+
+
+    El análisis AOIF califica el moat como **estrecho**. Las posibles ventajas provienen
+    de activos mineros de larga vida, experiencia operativa, conocimiento geológico,
+    escala y diversificación geográfica. La calidad de estas ventajas depende de las
+    características y la productividad de cada activo; los datos disponibles no incluyen
+    información por mina para comprobarlas en detalle. [AOIF, 2026-11-19]
+
+
+    La posición competitiva está clasificada como **líder** en el análisis aportado,
+    pero no se acompañan datos comparativos de producción, costos o reservas frente
+    a competidores. La minería es intensiva en capital, cíclica y requiere largos
+    plazos de exploración y desarrollo. El precio del oro constituye un factor externo
+    determinante, mientras que los costos y la ejecución operativa afectan la rentabilidad.
+    [AOIF, 2026-11-19]
+
+
+    ## 3. Perfil Financiero
+
+
+    Las cifras se reproducen según los análisis aportados. No se incluyen estados
+    financieros ni enlaces a fuentes primarias; por tanto, deben tratarse como datos
+    de investigación pendientes de verificación.
+
+
+    | Métrica | Valor informado | Observaciones |
+
+    |---|---:|---|
+
+    | Crecimiento de ingresos TTM | 42,42 % | El análisis lo presenta como crecimiento
+    reciente; no se proporciona el periodo comparativo. [AOIF, 2026-11-19] |
+
+    | Margen operativo | 60,32 % | Informado también como 60,3 % en DDD. [DDD; AOIF,
+    2026-11-19] |
+
+    | ROIC | 23,6 % | No se aportan definición, cálculo ni serie histórica. [AOIF,
+    2026-11-19] |
+
+    | FCF TTM | 4,17 MM USD | Unidad reproducida tal como aparece en DDD; la escala
+    exacta no queda aclarada. [DDD, 2026-11-19] |
+
+    | PER | 13,04 | Múltiplo informado sin precio de mercado fechado en AOIF. [AOIF,
+    2026-11-19] |
+
+    | EV/EBITDA | 7,35 | No se incluyen componentes ni periodo de cálculo. [AOIF,
+    2026-11-19] |
+
+    | FCF yield | 0 % | Valor informado por AOIF; no se explica su cálculo. [AOIF,
+    2026-11-19] |
+
+
+    AOIF clasifica la tendencia financiera como **mejorando** y la salud financiera
+    como **fuerte**. Sin embargo, indica que no puede determinarse la conversión de
+    beneficio a FCF con los datos aportados. DDD considera robusta la generación de
+    caja, pero también señala que faltan datos de deuda. En consecuencia, el apalancamiento
+    y la relación deuda/EBITDA no pueden evaluarse con esta información. [DDD; AOIF,
+    2026-11-19]
+
+
+    ## 4. Management y Gobierno Corporativo
+
+
+    La calidad del management se califica como **buena** en AOIF y **buena** o **positiva**
+    en DDD. Los análisis atribuyen al equipo directivo una asignación de capital que
+    crea valor, una política de dividendos estable y ejecución de expansiones mineras.
+    No se facilitan métricas que permitan verificar estos juicios o comparar el desempeño
+    con objetivos históricos. [DDD; AOIF, 2026-11-19]
+
+
+    | Aspecto | Evaluación disponible | Información faltante |
+
+    |---|---|---|
+
+    | Calidad del equipo directivo | Buena | Historial cuantificado de cumplimiento
+    de objetivos. |
+
+    | Asignación de capital | Crea valor, según AOIF | Retornos por proyecto, adquisiciones
+    y recompras. |
+
+    | Alineamiento de insiders | Moderado | Porcentaje de propiedad y transacciones
+    de insiders. |
+
+    | Board | Sin datos suficientes | Composición, independencia, experiencia y comités.
+    |
+
+
+    DDD no identifica evidencia de desalineación, pero esto no sustituye un análisis
+    de propiedad accionarial, remuneraciones o gobierno del board.
+
+
+    ## 5. Tesis de Inversión
+
+
+    **Tesis resumida:** AEM podría ofrecer exposición rentable al oro mediante un
+    productor diversificado, con métricas operativas y financieras reportadas como
+    sólidas. La tesis depende de que los datos sean correctos, de la resiliencia de
+    costos y producción y de que el precio del oro no se deteriore de forma prolongada.
+
+
+    Elementos que respaldan el caso alcista:
+
+
+    - **Rentabilidad reportada elevada:** margen operativo de 60,32 % y ROIC de 23,6
+    %. [AOIF, 2026-11-19]
+
+    - **Crecimiento reciente:** crecimiento de ingresos TTM de 42,42 %. [AOIF, 2026-11-19]
+
+    - **Generación de caja:** DDD informa FCF TTM de 4,17 MM USD, aunque la unidad
+    exacta y el cálculo requieren verificación. [DDD, 2026-11-19]
+
+    - **Exposición diversificada:** los análisis describen operaciones en varias jurisdicciones
+    y expansión de reservas en Canadá, Australia y Finlandia. [DDD, 2026-11-19]
+
+    - **Posible catalizador operativo:** DDD identifica la expansión de la mina Kittila,
+    en Finlandia, como un posible impulsor de menores costos unitarios; el efecto
+    y el calendario no están respaldados por una fuente primaria en los datos suministrados.
+    [DDD, 2026-11-19]
+
+    - **Descuento frente al consenso aportado:** DDD indica un precio de 159,41 USD
+    frente a un consenso medio de 209,85 USD, una diferencia aproximada del 24 %.
+    Se trata de una comparación de valoración, no de una garantía de convergencia.
+    La fecha de cotización y las estimaciones individuales de analistas no están documentadas
+    por separado. [DDD, 2026-11-19]
+
+
+    La clasificación de oportunidad de DDD es **compounder**, pero esa etiqueta debe
+    interpretarse con cautela: la minería es cíclica y el crecimiento y la rentabilidad
+    dependen de precios de metales, reservas, costos y ejecución de proyectos.
+
+
+    ## 6. Riesgos y Contra-Tesis
+
+
+    ### Caso bajista y riesgos clave
+
+
+    - **Caída del oro:** menores precios realizados reducirían ingresos, márgenes
+    y flujo de caja. AOIF considera este riesgo de impacto alto y probabilidad media;
+    DDD también lo califica como riesgo de alto impacto y alta probabilidad. [DDD;
+    AOIF, 2026-11-19]
+
+    - **Inflación de costos o deterioro operativo:** mayores costos de energía, mano
+    de obra o insumos, así como menores leyes o recuperaciones, pueden erosionar la
+    rentabilidad. [AOIF, 2026-11-19]
+
+    - **Riesgos regulatorios y ESG:** permisos, exigencias ambientales y sociales
+    y relaciones con comunidades pueden afectar operaciones, costos o calendarios.
+    DDD califica la exposición ESG y de cadena de suministro como de riesgo medio,
+    y señala riesgos regulatorios de impacto alto y probabilidad media. [DDD, 2026-11-19]
+
+    - **Ejecución de proyectos:** retrasos o sobrecostos en Kittila podrían impedir
+    las reducciones de costos asumidas en el escenario alcista. [DDD, 2026-11-19]
+
+    - **Apalancamiento no evaluado:** faltan datos de deuda neta y deuda/EBITDA, por
+    lo que no se puede medir plenamente la resiliencia financiera. [DDD, 2026-11-19]
+
+    - **Riesgo de valoración:** la diferencia frente al consenso no demuestra que
+    la acción esté infravalorada; las previsiones de analistas pueden ser demasiado
+    optimistas o basarse en supuestos de oro y costos que no se materialicen.
+
+
+    ### Triggers de falsación
+
+
+    La tesis se debilitaría si se observa alguno de los siguientes factores:
+
+
+    1. Precio del oro por debajo de 1.800 USD/oz durante 12–24 meses, supuesto utilizado
+    en el escenario bajista de DDD. [DDD, escenario fechado 2026-11-19]
+
+    2. Aumento de costos operativos superior al 15 %, también supuesto del escenario
+    bajista. [DDD, escenario fechado 2026-11-19]
+
+    3. Retrasos o sobrecostos en la expansión de Kittila, o ausencia de las mejoras
+    de costos esperadas. [DDD, 2026-11-19]
+
+    4. Deterioro sostenido de producción, leyes del mineral o recuperaciones en las
+    operaciones. [AOIF, 2026-11-19]
+
+    5. Evidencia de que la deuda o las necesidades de capital restringen la generación
+    de caja o la asignación de capital.
+
+
+    ## 7. Catalizadores y Timeline
+
+
+    Las fechas exactas de los eventos no están disponibles. Los horizontes y probabilidades
+    siguientes son estimaciones consignadas en DDD, no hechos confirmados.
+
+
+    | Catalizador | Horizonte indicado | Impacto estimado | Probabilidad consignada
+    | Estado de la evidencia |
+
+    |---|---|---|---:|---|
+
+    | Precio del oro por encima de 2.200 USD/oz | Medio plazo | Alto | 45 % | Hipótesis
+    de mercado; sin fecha ni fuente externa adjunta. |
+
+    | Finalización de la expansión de Kittila y reducción de costos unitarios | Medio
+    plazo | Alto | 35 % | Catalizador propuesto; faltan calendario y confirmación
+    operativa. |
+
+
+    [DDD, 2026-11-19]
+
+
+    El escenario alcista a dos años, con horizonte al 2028-11-19, supone un precio
+    del oro superior a 2.200 USD/oz sostenido y una reducción del 10 % en costos unitarios
+    de Kittila. Son supuestos de escenario, no compromisos ni resultados confirmados.
+    [DDD, escenario fechado 2026-11-19]
+
+
+    ## 8. Marco de Valoración
+
+
+    ### Metodología apropiada
+
+
+    Para una minera de oro, resulta pertinente combinar:
+
+
+    - **Valoración por escenarios de flujo de caja**, con sensibilidad al precio realizado
+    del oro, producción, leyes, recuperaciones, costos, inversión de mantenimiento
+    y desarrollo, impuestos y cierre de minas.
+
+    - **Valoración relativa** mediante PER y EV/EBITDA frente a productores comparables,
+    controlando por crecimiento, vida de reservas, jurisdicción, costos y apalancamiento.
+
+    - **Valoración por activos**, con estimaciones por mina y reservas, si se dispone
+    de información suficientemente detallada.
+
+
+    La información proporcionada no incluye producción por mina, costos sostenibles,
+    reservas cuantificadas, inversión de capital, deuda neta ni supuestos completos
+    de flujo de caja. AOIF concluye que no es posible estimar de forma fiable el valor
+    intrínseco y califica el margen de seguridad como insuficiente. [AOIF, 2026-11-19]
+
+
+    ### Referencias de valoración y escenarios disponibles
+
+
+    | Referencia | Valor | Interpretación y límites |
+
+    |---|---:|---|
+
+    | Precio de mercado indicado por DDD | 159,41 USD | Fecha exacta de cotización
+    no documentada de forma independiente. |
+
+    | Consenso medio indicado por DDD | 209,85 USD | Rango informado: 90–253 USD;
+    metodología y número de analistas no aportados. |
+
+    | Escenario bajista | 90 USD | Supone oro por debajo de 1.800 USD/oz durante 12–24
+    meses y costos operativos +15 %. |
+
+    | Escenario alcista | 253 USD | Supone oro por encima de 2.200 USD/oz y reducción
+    de costos unitarios de Kittila del 10 %. |
+
+
+    [DDD, escenario con fecha de análisis 2026-11-19 y horizonte 2028-11-19]
+
+
+    El precio de 159,41 USD se encuentra aproximadamente un 24 % por debajo del consenso
+    medio informado de 209,85 USD. Esta diferencia representa una referencia de consenso,
+    no una estimación propia de valor razonable. La conclusión de DDD de que existe
+    un posible error de valoración es una hipótesis de investigación, no un hecho
+    verificado.
+
+
+    ## 9. Preguntas Abiertas y Agenda de Investigación
+
+
+    1. **Deuda y liquidez:** ¿Cuál es la deuda neta, la deuda/EBITDA, el calendario
+    de vencimientos y la liquidez disponible?
+
+    2. **Calidad del FCF:** ¿A qué periodo y unidad corresponde el FCF de 4,17 MM
+    USD? ¿Cuál es su conversión respecto al beneficio neto y cuánto corresponde a
+    inversión de mantenimiento?
+
+    3. **Resultados por activo:** ¿Cuáles son la producción, las leyes, las recuperaciones
+    y los costos unitarios por mina?
+
+    4. **Kittila:** ¿Cuál es el calendario confirmado de expansión, su costo, capacidad
+    incremental y objetivo de reducción de costos?
+
+    5. **Reservas y vida de minas:** ¿Qué reservas y recursos tiene la compañía y
+    cómo evolucionaron por jurisdicción?
+
+    6. **Sensibilidad al oro:** ¿Cuál es el impacto cuantificado de cambios en el
+    precio del oro sobre ingresos, margen operativo, FCF y balance?
+
+    7. **ESG y huella de carbono:** ¿Qué objetivos de reducción de emisiones existen,
+    qué avances se han logrado y cuáles son los riesgos materiales para comunidades,
+    permisos y biodiversidad? DDD plantea esta cuestión, pero no aporta planes específicos.
+
+    8. **Capital y gobierno:** ¿Cuál es la participación accionarial de insiders,
+    cómo se determina la remuneración directiva y qué composición tiene el board?
+
+    9. **Valoración:** ¿Qué fecha corresponde al precio de 159,41 USD y qué datos
+    sustentan el PER, EV/EBITDA y FCF yield informados?
+
+    10. **Comparables:** ¿Qué productores constituyen comparables apropiados? La lista
+    suministrada menciona [[DOW]], pero los datos disponibles no permiten validar
+    esa clasificación como compañía del mismo sector ni como competidor de AEM.
+
+
+    ---
+
+
+    ## Related Companies
+
+
+    - **Same Sector**: [[DOW|Dow Inc.]]'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": "USD", "field_sources":
     {"analyst_consensus": ["stockanalysis.com"], "asset_type": ["yfinance"], "avg_dollar_volume_usd":
@@ -188,14 +674,14 @@ research_input_snapshot:
     "total_debt_history": ["stockanalysis.com"], "url": ["stockanalysis.com"], "volume_avg":
     ["stockanalysis.com"], "volume_history": ["yfinance"]}, "observations": {"fcf":
     {"currency": null, "non_comparable_reason": null, "non_comparable_values": {},
-    "observed_at": "2026-11-01T10:16:48.674691+00:00", "period_end_date": "2026-09-30",
+    "observed_at": "2026-12-01T20:44:30.132918+00:00", "period_end_date": "2026-09-30",
     "period_status": "SINGLE_SOURCE", "period_type": "TTM", "provider_period_end_timestamp":
     null, "selected_source": "stockanalysis.com", "source_metadata": {"stockanalysis.com":
     {"currency": null, "period_end_date": "2026-09-30", "period_type": "TTM", "source_url":
     "https://stockanalysis.com/stocks/AEM/statistics/", "unit": "provider_financial_currency"}},
     "unit": "provider_financial_currency", "values": {"stockanalysis.com": 4170000000.0}},
     "operating_margin_pct": {"currency": null, "non_comparable_reason": "missing_period_unit_or_cutoff",
-    "non_comparable_values": {"yfinance": 55.48499999999999}, "observed_at": "2026-11-01T10:16:48.674691+00:00",
+    "non_comparable_values": {"yfinance": 60.318000000000005}, "observed_at": "2026-12-01T20:44:30.132918+00:00",
     "period_end_date": "2026-09-30", "period_status": "SINGLE_SOURCE", "period_type":
     "TTM", "provider_period_end_timestamp": null, "selected_source": "stockanalysis.com",
     "source_metadata": {"stockanalysis.com": {"currency": null, "period_end_date":
@@ -204,14 +690,14 @@ research_input_snapshot:
     "2026-09-30", "period_type": "PROVIDER_REPORTED_UNSPECIFIED", "unit": "percentage_points"}},
     "unit": "percentage_points", "values": {"stockanalysis.com": 60.32}}, "revenue_growth_pct":
     {"currency": null, "non_comparable_reason": "missing_period_unit_or_cutoff", "non_comparable_values":
-    {"yfinance": 17.1}, "observed_at": "2026-11-01T10:16:48.674691+00:00", "period_end_date":
+    {"yfinance": 17.1}, "observed_at": "2026-12-01T20:44:30.132918+00:00", "period_end_date":
     "2026-09-30", "period_status": "SINGLE_SOURCE", "period_type": "TTM", "provider_period_end_timestamp":
     null, "selected_source": "stockanalysis.com", "source_metadata": {"stockanalysis.com":
     {"currency": null, "period_end_date": "2026-09-30", "period_type": "TTM", "source_url":
     "https://stockanalysis.com/stocks/aem/financials/", "unit": "percentage_points"},
     "yfinance": {"currency": null, "period_end_date": "2026-09-30", "period_type":
     "PROVIDER_REPORTED_UNSPECIFIED", "unit": "percentage_points"}}, "unit": "percentage_points",
-    "values": {"stockanalysis.com": 42.42}}}, "observed_at": "2026-11-19T19:15:25.804647+00:00",
+    "values": {"stockanalysis.com": 42.42}}}, "observed_at": "2026-12-02T08:22:20.661187+00:00",
     "period_end": "2026-09-30", "sources_used": ["stockanalysis.com", "yfinance"]}'
   geography: ''
   insider_ownership: 0
@@ -230,16 +716,16 @@ research_input_snapshot:
     was incorporated in 1953 and is headquartered in Toronto, Canada.
   revenue: 15050000000.0
   revenue_growth: 42.42
-  roic: 23.6
+  roic: 25.57
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    253.0, "low": 90.0, "mean": 209.85, "median": 209.85, "observed_at": "2026-11-19T17:56:56.682671-03:00",
-    "sources": [{"as_of_date": "2026-11-19", "name": "stockanalysis", "observed_at":
-    "2026-11-19T17:56:56.682671-03:00", "observed_date": "2026-11-19", "target_price":
-    209.85, "url": "https://stockanalysis.com/stocks/aem/forecast/"}, {"as_of_date":
-    "2026-11-19", "name": "yfinance", "observed_at": "2026-11-19T17:56:56.682671-03:00",
-    "observed_date": "2026-11-19", "target_price": 209.85143, "url": "https://finance.yahoo.com/quote/AEM/"}]},
-    "current_quote": {"as_of_date": "2026-11-19", "currency": "USD", "price": 159.41000366210938,
-    "sources": [{"as_of_date": "2026-11-19", "name": "yfinance", "url": "https://finance.yahoo.com/quote/AEM/"}]}}'
+    253.0, "low": 90.0, "mean": 207.87, "median": 207.87, "observed_at": "2026-12-02T06:14:26.118486-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T06:14:26.118486-03:00", "observed_date": "2026-12-02", "target_price":
+    207.87, "url": "https://stockanalysis.com/stocks/aem/forecast/"}, {"as_of_date":
+    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T06:14:26.118486-03:00",
+    "observed_date": "2026-12-02", "target_price": 207.86858, "url": "https://finance.yahoo.com/quote/AEM/"}]},
+    "current_quote": {"as_of_date": "2026-12-01", "currency": "USD", "price": 169.61000061035156,
+    "sources": [{"as_of_date": "2026-12-01", "name": "yfinance", "url": "https://finance.yahoo.com/quote/AEM/"}]}}'
   sector: Basic Materials
   ticker: AEM
 research_trigger:
@@ -247,95 +733,119 @@ research_trigger:
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: faf98f1ce36a717ebe7942a10d346fe2a60469ad91fc9279499265c32c26c30e
+    sha256: 4862bc60d8bf2486ed7b161fbba122e97ddca85fc801b0a2b38d7825d32b1474
   strategy_id: COMPOUNDER
   strategy_version: positive_fundamentals_v1
   trigger_type: monthly
-  triggered_at: '2026-11-19T17:57:05.465154-03:00'
-resumen_ejecutivo: Agnico Eagle es una compañía minera de oro con alta rentabilidad,
-  sólido flujo de caja y crecimiento de ingresos. El precio actual está 24 % por debajo
-  del objetivo medio de los analistas, lo que indica un posible error de mercado.
-  Los principales riesgos son la volatilidad del precio del oro y cuestiones ESG,
-  pero los catalizadores de precios del oro y expansión de minas pueden impulsar una
-  revaluación al alza.
+  triggered_at: '2026-12-02T06:14:54.710489-03:00'
+resumen_ejecutivo: Agnico Eagle ofrece exposición a una cartera de activos de oro
+  y a la exploración, pero la tesis depende materialmente del precio del oro, los
+  costos, la ejecución minera y la conversión de recursos en producción rentable.
+  La información entregada permite constatar algunas observaciones financieras de
+  proveedor y referencias de precio, pero no evaluar de forma completa balance, deuda,
+  reservas, costos unitarios, producción o asignación de capital. La clasificación
+  principal es cíclica. La oportunidad de valoración queda incierta; los escenarios
+  de precio usan únicamente los extremos observados del consenso como anclas, no como
+  valoración independiente.
 risk_flags: []
 scenario_analysis:
-  as_of_date: '2026-11-19'
+  as_of_date: '2026-12-02'
   currency: USD
-  horizon_date: '2028-11-19'
+  horizon_date: '2027-12-02'
   scenarios:
   - falsifiers:
-    - Rally del oro >2.000 USD/oz
-    - Reducción de costos operativos mediante eficiencia de minas
-    - Aprobación de planes ESG sin costos adicionales
+    - Resultados operativos y financieros primarios que muestren producción y costos
+      mejores que los supuestos adversos.
+    - Evidencia de mejora sostenida de márgenes y generación de caja junto con avances
+      de proyectos dentro de presupuesto y cronograma.
     id: BEAR
     key_assumptions:
-    - Precio del oro <1.800 USD/oz durante 12‑24 meses
-    - Incremento de costos operativos >15 %
-    - Regulaciones ambientales aumentan CAPEX en 1 MM USD anuales
-    rationale: El precio del oro se mantiene bajo presión prolongada y la compañía
-      enfrenta mayores costos operativos y posibles sanciones ESG, reduciendo márgenes
-      y flujo de caja.
+    - El precio observado del oro o los márgenes mineros se deterioran, o aparecen
+      dificultades operativas o de ejecución que justifican una valoración en el extremo
+      bajo del rango de analistas.
+    - La referencia baja de USD 90 observada al 2026-12-02 sigue siendo una ancla
+      pertinente para el horizonte convencional de un año, aunque la entrada no proporciona
+      los supuestos del analista que la originó.
+    rationale: 'Caso adverso respaldado únicamente como ancla por el extremo bajo
+      observado del consenso de analistas. No es una valoración independiente ni una
+      predicción: representa un escenario de revisión sustancial a la baja, cuya plausibilidad
+      económica requeriría confirmar deterioro en oro, costos, producción o ejecución,
+      datos que no se aportan aquí.'
     sources:
-    - as_of_date: '2026-11-19'
-      name: stockanalysis.com
+    - as_of_date: '2026-12-01'
+      name: yfinance, cotización observada
+      url: https://finance.yahoo.com/quote/AEM/
+    - as_of_date: '2026-12-02'
+      name: stockanalysis, consenso y referencias de precio objetivo
       url: https://stockanalysis.com/stocks/aem/forecast/
-    - as_of_date: '2026-11-19'
-      name: yfinance
+    - as_of_date: '2026-12-02'
+      name: yfinance, consenso de precio objetivo
       url: https://finance.yahoo.com/quote/AEM/
     target_price: 90
   - falsifiers:
-    - Precio del oro cae bajo 1.800 USD/oz
-    - Retrasos o sobrecostos en la expansión de Kittila
-    - Problemas regulatorios que limiten la producción
+    - Descenso persistente del oro o deterioro de costos, producción o flujo de caja
+      que aleje a la compañía de los supuestos favorables.
+    - Retrasos, sobrecostos o resultados geológicos que debiliten los proyectos de
+      crecimiento y la valoración.
     id: BULL
     key_assumptions:
-    - Precio del oro >2.200 USD/oz sostenido
-    - Expansión Kittila reduce costos unitarios en 10 %
-    - Descubrimiento de reservas que aumentan la producción en 15 %
-    rationale: Un fuerte rally del oro combinado con la expansión de Kittila y mejoras
-      operativas eleva los márgenes y el flujo de caja, impulsando la valoración hacia
-      el extremo superior del rango de consenso.
+    - El desempeño operativo, los costos y el entorno del oro permiten sostener una
+      valoración en el extremo alto de las referencias observadas de analistas.
+    - La referencia alta de USD 253 observada al 2026-12-02 sigue siendo una ancla
+      pertinente para el horizonte convencional de un año; no se afirma que el objetivo
+      sea alcanzable ni se dispone de su metodología.
+    rationale: Caso favorable respaldado únicamente como ancla por el extremo alto
+      observado del consenso de analistas. No es una valoración independiente ni un
+      precio garantizado. Para alcanzarlo sería necesario que el desempeño de la compañía
+      y las condiciones del oro sostuvieran una valoración en el extremo superior;
+      la información entregada no incluye los supuestos que expliquen ese objetivo.
     sources:
-    - as_of_date: '2026-11-19'
-      name: stockanalysis.com
+    - as_of_date: '2026-12-01'
+      name: yfinance, cotización observada
+      url: https://finance.yahoo.com/quote/AEM/
+    - as_of_date: '2026-12-02'
+      name: stockanalysis, consenso y referencias de precio objetivo
       url: https://stockanalysis.com/stocks/aem/forecast/
-    - as_of_date: '2026-11-19'
-      name: yfinance
+    - as_of_date: '2026-12-02'
+      name: yfinance, consenso de precio objetivo
       url: https://finance.yahoo.com/quote/AEM/
     target_price: 253
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 84
+score_general: 61
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-11-19T17:56:56.682671-03:00'
+  calculado_at: '2026-12-02T06:14:26.118486-03:00'
   fuentes:
-    stockanalysis: 209.85
-    yfinance: 209.85143
-  mediana: 209.85
+    stockanalysis: 207.87
+    yfinance: 207.86858
+  mediana: 207.87
   n_fuentes: 2
-  promedio: 209.85
+  promedio: 207.87
   source_references:
-  - as_of_date: '2026-11-19'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-11-19T17:56:56.682671-03:00'
-    observed_date: '2026-11-19'
-    target_price: 209.85
+    observed_at: '2026-12-02T06:14:26.118486-03:00'
+    observed_date: '2026-12-02'
+    target_price: 207.87
     url: https://stockanalysis.com/stocks/aem/forecast/
-  - as_of_date: '2026-11-19'
+  - as_of_date: '2026-12-02'
     name: yfinance
-    observed_at: '2026-11-19T17:56:56.682671-03:00'
-    observed_date: '2026-11-19'
-    target_price: 209.85143
+    observed_at: '2026-12-02T06:14:26.118486-03:00'
+    observed_date: '2026-12-02'
+    target_price: 207.86858
     url: https://finance.yahoo.com/quote/AEM/
   target_high: 253.0
   target_low: 90.0
-tesis_inversion: Aprovechar la brecha entre el precio actual (159,41 USD) y el consenso
-  medio (209,85 USD) mediante exposición a una empresa con márgenes operativos superiores
-  al 60 % y fuerte generación de flujo de caja, respaldada por una diversificación
-  geográfica y de metales que mitiga riesgos cíclicos.
+tesis_inversion: La tesis favorable es que una cartera minera operada, la capacidad
+  de exploración y una eventual evolución favorable del oro pueden sostener generación
+  de caja y crear valor mediante expansiones y extensión de vida de mina. La tesis
+  adversa es que el oro, los costos y la ejecución pueden deteriorar rápidamente los
+  resultados, y la evidencia disponible no demuestra que la cotización actual ofrezca
+  margen de seguridad. La valoración se considera provisionalmente justa por falta
+  de datos suficientes para concluir infravaloración o sobrevaloración; no constituye
+  una estimación intrínseca independiente.
 ticker: AEM
 version: '3.0'

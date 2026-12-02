@@ -1,160 +1,191 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Margen EBITDA ajustado reportado < 58% en el Q2 2027
+  - condition: La producción atribuible de oro de 2027 resulta inferior al 95% de
+      la de 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Revisión de costos operativos que indique un aumento del 15% o más
-      respecto al Q4 2026
+  - condition: La empresa informa que una interrupción operativa, un problema de seguridad
+      o una demora de proyecto redujo materialmente la producción anual.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Margen EBITDA ajustado reportado < 58% en el Q2 2027
-  - Revisión de costos operativos que indique un aumento del 15% o más respecto al
-    Q4 2026
-  horizon: corto
+  - La producción atribuible de oro de 2027 resulta inferior al 95% de la de 2026.
+  - La empresa informa que una interrupción operativa, un problema de seguridad o
+    una demora de proyecto redujo materialmente la producción anual.
+  horizon: medio
   id: H1-OPP-20261023-009
   opportunity_id: OPP-20261023-009
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-07-31'
-    expected: 60.0
+    deadline: '2028-03-31'
+    expected: 95.0
     met: null
-    metric: Margen EBITDA ajustado
-    prediction: El margen EBITDA ajustado reportado en el Q2 2027 será ≥ 60%.
+    metric: Producción atribuible de oro de 2027 como porcentaje de la de 2026
+    prediction: La producción atribuible de oro de 2027 será al menos el 95% de la
+      producción atribuible de oro de 2026, según los resultados anuales publicados
+      por la empresa.
     unit: '%'
   priority: critical
   probability: 0.5
-  rationale: La empresa ha demostrado históricamente márgenes elevados gracias a su
-    bajo costo de extracción y alta calidad del mineral, y los proyectos en México
-    y Finlandia están operando cerca de su capacidad óptima sin interrupciones mayores.
-  review_trigger: Si el reporte del Q2 2027 muestra margen < 58% o si se publica una
-    alerta de costos operativos mayores al 15% antes del 2027-07-31.
+  rationale: Una cartera de operaciones en varias jurisdicciones podría amortiguar
+    interrupciones localizadas y sostener la producción agregada. Es una hipótesis
+    que debe contrastarse con los resultados y la guía publicados; el contexto disponible
+    no confirma niveles actuales de producción ni riesgos específicos por mina.
+  review_trigger: Dejar de creerla si los resultados anuales de 2027 muestran una
+    producción inferior al umbral del 95%, o si antes la empresa reduce su guía de
+    producción anual por una causa operativa material.
   secondary_hypotheses: []
-  statement: Agnico Eagle mantendrá un margen EBITDA ajustado superior al 60% en el
-    segundo trimestre de 2027.
+  statement: La cartera operativa de AEM mantendrá una producción de oro relativamente
+    estable durante 2027, pese a variaciones normales entre minas.
   status: ACTIVE
   ticker: AEM
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: Crecimiento del flujo de caja libre < 10% YoY en 2027
+  - condition: El margen medio anual por onza de 2027 aumenta menos del 10% frente
+      a 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Reducción del flujo de caja libre respecto a 2026
+  - condition: El AISC por onza de 2027 crece tanto o más que el precio realizado
+      por onza y no se compensa con una mejora de mezcla o productividad.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Crecimiento del flujo de caja libre < 10% YoY en 2027
-  - Reducción del flujo de caja libre respecto a 2026
+  - El margen medio anual por onza de 2027 aumenta menos del 10% frente a 2026.
+  - El AISC por onza de 2027 crece tanto o más que el precio realizado por onza y
+    no se compensa con una mejora de mezcla o productividad.
   horizon: medio
   id: H2-OPP-20261023-009
   opportunity_id: OPP-20261023-009
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-31'
-    expected: 15.0
+    deadline: '2028-03-31'
+    expected: 10.0
     met: null
-    metric: Crecimiento del flujo de caja libre
-    prediction: El flujo de caja libre reportado para el año fiscal 2027 será ≥ 15%
-      superior al de 2026.
+    metric: Variación del margen anual medio por onza frente a 2026
+    prediction: El margen medio anual por onza —precio realizado del oro menos AISC
+      por onza— aumentará al menos un 10% en 2027 frente a 2026, calculado con cifras
+      anuales comparables informadas por AEM.
     unit: '%'
-  priority: important
+  priority: critical
   probability: 0.5
-  rationale: Los márgenes operacionales superiores al 60% y la expansión de la producción
-    en la mina de La India (México) deberían traducirse en mayor generación de efectivo,
-    mientras que la disciplina de capital mantiene CAPEX bajo control.
-  review_trigger: Si el reporte anual 2027 muestra crecimiento < 10% antes del 2027-12-31.
+  rationale: Si los precios realizados del oro sostienen el ingreso por onza y la
+    inflación de costos, las leyes, la mezcla de producción y otros costos no absorben
+    ese beneficio, el margen por onza podría ampliarse. El contexto no proporciona
+    precios, AISC ni pronósticos verificables, por lo que esta es una predicción condicional,
+    no una afirmación sobre las cifras actuales.
+  review_trigger: Dejar de creerla cuando los resultados anuales de 2027 publiquen
+    cifras comparables que muestren un aumento del margen inferior al 10%, o antes
+    si la empresa revisa su guía de costos de forma incompatible con esa mejora.
   secondary_hypotheses:
   - H1-OPP-20261023-009
-  statement: El flujo de caja libre anual de Agnico Eagle crecerá al menos un 15%
-    respecto al 2026.
+  statement: AEM aumentará en 2027 el margen por onza entre el precio realizado del
+    oro y el costo sostenido total (AISC), comparado con 2026.
   status: ACTIVE
   ticker: AEM
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: Precio de cierre < 200 USD en la sesión del 2028-03-31
+  - condition: La deuda neta al cierre de 2027 supera en más del 10% la deuda neta
+      al cierre de 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Revisión a la baja del precio objetivo medio por más de 5% antes de
-      esa fecha
+  - condition: La empresa informa que financió inversiones o distribuciones mediante
+      un aumento material de deuda neta, sin una causa excepcional claramente identificada.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Precio de cierre < 200 USD en la sesión del 2028-03-31
-  - Revisión a la baja del precio objetivo medio por más de 5% antes de esa fecha
-  horizon: largo
+  - La deuda neta al cierre de 2027 supera en más del 10% la deuda neta al cierre
+    de 2026.
+  - La empresa informa que financió inversiones o distribuciones mediante un aumento
+    material de deuda neta, sin una causa excepcional claramente identificada.
+  horizon: medio
   id: H3-OPP-20261023-009
   opportunity_id: OPP-20261023-009
   parent_id: ''
   predictions:
   - actual: null
     deadline: '2028-03-31'
-    expected: 210.0
+    expected: 10.0
     met: null
-    metric: Precio de la acción
-    prediction: El precio de cierre de la acción será ≥ 210 USD en la sesión del 2028-03-31.
-    unit: USD
+    metric: Aumento máximo de deuda neta al cierre de 2027 frente al cierre de 2026
+    prediction: Al cierre de 2027, la deuda neta no será superior a la del cierre
+      de 2026 en más de un 10%, según los estados financieros anuales; si la empresa
+      informa caja neta, se tratará como deuda neta negativa para esta comparación.
+    unit: '%'
   priority: important
   probability: 0.5
-  rationale: El consenso de precio objetivo medio (209,85 USD) está cercano al nivel
-    actual (159,41 USD) y la combinación de márgenes robustos y flujo de caja creciente
-    debería impulsar revisiones al alza por parte de analistas, reduciendo la brecha
-    de valoración.
-  review_trigger: Si el precio de cierre el 2028-03-31 está por debajo de 200 USD
-    o si el consenso de analistas baja a menos de 200 USD antes de esa fecha.
+  rationale: Una producción estable y un margen por onza mayor podrían sostener la
+    caja disponible después de costos operativos e impuestos. Sin datos actuales de
+    flujo de caja, capex, dividendos o deuda, la hipótesis pone a prueba si la generación
+    de caja alcanza para las necesidades de capital y las distribuciones.
+  review_trigger: Dejar de creerla si los estados financieros de 2027 muestran un
+    aumento de deuda neta superior al 10% frente al cierre de 2026.
   secondary_hypotheses:
+  - H1-OPP-20261023-009
   - H2-OPP-20261023-009
-  statement: El precio de la acción de Agnico Eagle superará los 210 USD antes del
-    31 de marzo de 2028.
+  statement: La generación de caja operativa de AEM permitirá financiar inversiones
+    y distribuir capital sin que la deuda neta aumente de forma material en 2027.
   status: ACTIVE
   ticker: AEM
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: Multas o costos ESG reportados > 50 millones USD en 2027
+  - condition: El rendimiento total de AEM menos el rendimiento del oro es inferior
+      a 5 puntos porcentuales en el intervalo definido.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Publicación de sanciones regulatorias significativas que superen ese
-      umbral
+  - condition: AEM presenta rendimiento total negativo mientras el oro registra rendimiento
+      positivo en ese intervalo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Multas o costos ESG reportados > 50 millones USD en 2027
-  - Publicación de sanciones regulatorias significativas que superen ese umbral
-  horizon: corto
+  - El rendimiento total de AEM menos el rendimiento del oro es inferior a 5 puntos
+    porcentuales en el intervalo definido.
+  - AEM presenta rendimiento total negativo mientras el oro registra rendimiento positivo
+    en ese intervalo.
+  horizon: medio
   id: H4-OPP-20261023-009
   opportunity_id: OPP-20261023-009
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-31'
-    expected: 50.0
+    deadline: '2027-12-02'
+    expected: 5.0
     met: null
-    metric: Multas y costos ESG
-    prediction: Las multas y costos ESG reportados en 2027 serán ≤ 50 millones USD.
-    unit: USD
-  priority: informational
+    metric: Rendimiento total de AEM menos rendimiento del oro en 12 meses
+    prediction: Entre el cierre del 2026-12-02 y el cierre del 2027-12-02, el rendimiento
+      total de AEM, incluidos dividendos reinvertidos, superará en al menos 5 puntos
+      porcentuales el rendimiento del oro en dólares estadounidenses durante el mismo
+      intervalo.
+    unit: puntos porcentuales
+  priority: important
   probability: 0.5
-  rationale: La empresa ha implementado programas de cumplimiento y sostenibilidad
-    que han reducido incidentes en sus operaciones en México y Finlandia; además,
-    no se han anunciado cambios regulatorios mayores en esas jurisdicciones.
-  review_trigger: Si se publica una sanción o multa superior a 50 millones USD antes
-    del 2027-12-31.
-  secondary_hypotheses: []
-  statement: Agnico Eagle no incurrirá en multas regulatorias o costos ESG superiores
-    a 50 millones USD durante el año 2027.
+  rationale: Si la cartera operativa sostiene la producción y la mejora de márgenes
+    genera caja, el mercado podría reconocer valor adicional a la exposición al oro.
+    La tesis es falsable mediante rendimientos observados, pero no presupone que la
+    cotización actual esté infravalorada ni que el precio del oro vaya a subir.
+  review_trigger: Dejar de creerla al cierre del 2027-12-02 si la diferencia de rendimientos
+    es inferior a 5 puntos porcentuales; antes, si una reducción material de guía
+    o un deterioro operativo invalida el mecanismo de resiliencia planteado.
+  secondary_hypotheses:
+  - H1-OPP-20261023-009
+  - H2-OPP-20261023-009
+  - H3-OPP-20261023-009
+  statement: La acción de AEM obtendrá un rendimiento total superior al del oro durante
+    los 12 meses posteriores a la fecha de corte, si la resiliencia operativa y la
+    conversión de márgenes en caja se reflejan en la valoración de mercado.
   status: ACTIVE
   ticker: AEM
   version: 1
