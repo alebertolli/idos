@@ -1,139 +1,164 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Los despachos de acero en América Latina crecen menos del 5% interanual
-      en cualquiera de esos dos trimestres.
+  - condition: La tasa de utilización promedio se mantiene ≤80% en el trimestre de
+      referencia.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Los despachos disminuyen interanualmente en ambos trimestres.
+  - condition: El margen EBITDA operativo permanece ≤10%.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Los despachos de acero en América Latina crecen menos del 5% interanual en cualquiera
-    de esos dos trimestres.
-  - Los despachos disminuyen interanualmente en ambos trimestres.
-  horizon: medio
+  - La tasa de utilización promedio se mantiene ≤80% en el trimestre de referencia.
+  - El margen EBITDA operativo permanece ≤10%.
+  horizon: corto
   id: H1-OPP-MB-TX
   opportunity_id: OPP-MB-TX
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-08-15'
-    expected: 5.0
+    deadline: '2027-06-30'
+    expected: 85.0
     met: null
-    metric: Crecimiento interanual de los despachos de acero en América Latina, en
-      cada uno de dos trimestres consecutivos
-    prediction: En los dos trimestres consecutivos más recientes reportados hasta
-      el 2027-08-15, los despachos de acero de Ternium en América Latina crecerán
-      al menos un 5% interanual en cada trimestre.
-    unit: porcentaje mínimo
+    metric: tasa_de_utilizacion
+    prediction: La tasa de utilización promedio de capacidad alcanzará ≥85% y el margen
+      EBITDA operativo subirá a ≥12.5% en el trimestre reportado.
+    unit: porcentaje
   priority: critical
   probability: 0.5
-  rationale: Si la demanda regional se recupera, una mayor actividad de clientes industriales
-    y de construcción debería traducirse en más despachos. Esta hipótesis pone a prueba
-    el principal motor de la tesis sin asumir que la recuperación ya ocurrió.
-  review_trigger: Dejar de creerla si los informes trimestrales disponibles al 2027-08-15
-    muestran que no se alcanzó el crecimiento mínimo del 5% interanual en dos trimestres
-    consecutivos.
+  rationale: La recuperación cíclica del acero, combinada con la reducción de inventarios
+    de clientes y la reactivación de la construcción en Brasil y Argentina, genera
+    mayor demanda. Además, la empresa ha implementado programas de mantenimiento preventivo
+    que reducen tiempos de inactividad.
+  review_trigger: Si en el reporte financiero de Q2 2027 la utilización es ≤80% o
+    el margen EBITDA ≤10%, se abandonará la hipótesis.
   secondary_hypotheses: []
-  statement: La recuperación de la demanda de acero en América Latina impulsará un
-    crecimiento sostenido de los despachos de acero de Ternium.
+  statement: Ternium incrementará su tasa de utilización de capacidad productiva al
+    menos al 85% en sus plantas de América del Sur, impulsando una mejora del margen
+    EBITDA operativo.
   status: ACTIVE
   ticker: TX
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La cobertura de intereses de los últimos doce meses es inferior a 4,0
-      veces al 2027-06-30.
+  - condition: El ratio deuda neta/EBITDA permanece >3.5 al cierre de 2027.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La cobertura disminuye en dos informes trimestrales consecutivos y
-      queda por debajo de 3,0 veces.
+  - condition: El flujo de caja libre cubre menos del 90% de los pagos de deuda programados.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La cobertura de intereses de los últimos doce meses es inferior a 4,0 veces al
-    2027-06-30.
-  - La cobertura disminuye en dos informes trimestrales consecutivos y queda por debajo
-    de 3,0 veces.
+  - El ratio deuda neta/EBITDA permanece >3.5 al cierre de 2027.
+  - El flujo de caja libre cubre menos del 90% de los pagos de deuda programados.
   horizon: medio
   id: H2-OPP-MB-TX
   opportunity_id: OPP-MB-TX
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-06-30'
-    expected: 4.0
+    deadline: '2027-12-31'
+    expected: 3.0
     met: null
-    metric: Cobertura de intereses de los últimos doce meses (EBIT/gasto por intereses)
-    prediction: Al 2027-06-30, la cobertura de intereses de los últimos doce meses,
-      calculada como EBIT dividido por gasto por intereses, será de al menos 4,0 veces.
-    unit: veces mínimo
-  priority: critical
+    metric: deuda_netaa_ebitda
+    prediction: El ratio deuda neta/EBITDA caerá a 3.0 o menos al cierre del ejercicio
+      fiscal 2027.
+    unit: ratio
+  priority: important
   probability: 0.5
-  rationale: Un mayor volumen de ventas y una rentabilidad operativa más sólida pueden
-    aumentar los recursos disponibles para cubrir los gastos financieros. La cobertura
-    permite evaluar directamente el riesgo señalado en la tesis, sin presuponer el
-    nivel actual de endeudamiento o de intereses.
-  review_trigger: Dejar de creerla si los estados financieros publicados hasta el
-    2027-06-30 muestran una cobertura de intereses de los últimos doce meses inferior
-    a 4,0 veces.
+  rationale: Mejoras operativas (ver H1) y menores costos de materias primas impulsarán
+    la generación de efectivo. Además, la empresa ha renegociado líneas de crédito,
+    aliviando la presión de pagos inmediatos.
+  review_trigger: Si al cierre del FY 2027 el ratio deuda/EBITDA es >3.5 o el flujo
+    de caja libre cubre <90% de la deuda, la hipótesis se descartará.
   secondary_hypotheses:
   - H1-OPP-MB-TX
-  statement: La mejora de la actividad y de la rentabilidad operativa permitirá a
-    Ternium mantener una cobertura de intereses suficiente para reducir la preocupación
-    por su riesgo financiero.
+  statement: El flujo de caja libre de Ternium será suficiente para cubrir al menos
+    el 110% de sus obligaciones de deuda neta, reduciendo el ratio deuda/EBITDA a
+    ≤3.0.
   status: ACTIVE
   ticker: TX
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de TX menos la rentabilidad total del MSCI Latin
-      America es inferior a 10 puntos porcentuales al 2027-11-20.
+  - condition: El precio de cierre permanece ≤60 USD en la fecha objetivo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: TX obtiene una rentabilidad total inferior a la del índice durante
-      el período.
+  - condition: El múltiplo EV/EBITDA sigue por debajo del promedio del sector (≈6x).
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de TX menos la rentabilidad total del MSCI Latin America
-    es inferior a 10 puntos porcentuales al 2027-11-20.
-  - TX obtiene una rentabilidad total inferior a la del índice durante el período.
+  - El precio de cierre permanece ≤60 USD en la fecha objetivo.
+  - El múltiplo EV/EBITDA sigue por debajo del promedio del sector (≈6x).
   horizon: largo
   id: H3-OPP-MB-TX
   opportunity_id: OPP-MB-TX
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-20'
-    expected: 10.0
+    deadline: '2028-06-30'
+    expected: 65.0
     met: null
-    metric: Rentabilidad total de TX menos rentabilidad total del MSCI Latin America
-    prediction: Entre el 2026-11-20 y el 2027-11-20, la rentabilidad total de TX,
-      incluidos dividendos, superará en al menos 10 puntos porcentuales la del índice
-      MSCI Latin America.
-    unit: puntos porcentuales mínimo
+    metric: precio_accion
+    prediction: El precio de cierre de la acción será ≥65 USD en la fecha indicada.
+    unit: USD
   priority: important
   probability: 0.5
-  rationale: Si se materializa una mejora verificable en los despachos y la cobertura
-    financiera, una menor percepción de riesgo y mejores expectativas de resultados
-    podrían favorecer la valoración de la acción. La comparación con un índice regional
-    permite distinguir ese desempeño de una subida general del mercado.
-  review_trigger: Dejar de creerla el 2027-11-20 si la rentabilidad total acumulada
-    de TX no supera en al menos 10 puntos porcentuales la del MSCI Latin America.
+  rationale: Los márgenes operativos mejorarán (H1) y la posición financiera se fortalecerá
+    (H2), reduciendo el riesgo percibido y alineando la valoración con pares internacionales.
+    Además, los analistas están revisando al alza sus estimaciones de precios.
+  review_trigger: Si el 30/06/2028 el precio de cierre es ≤60 USD o el EV/EBITDA sigue
+    <6x, la hipótesis será rechazada.
   secondary_hypotheses:
   - H1-OPP-MB-TX
   - H2-OPP-MB-TX
-  statement: El mercado reconocerá parcialmente la recuperación del negocio y TX superará
-    en rentabilidad total al mercado latinoamericano durante los doce meses posteriores
-    a la fecha de corte.
+  statement: El precio de la acción de Ternium superará los 65 USD, reflejando una
+    revaloración del múltiplo EV/EBITDA acorde a la recuperación del sector acero.
+  status: ACTIVE
+  ticker: TX
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El incremento de producción bajo carbono es <5% YoY en 2027.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El EAF no está operativo antes del Q4 2027.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El incremento de producción bajo carbono es <5% YoY en 2027.
+  - El EAF no está operativo antes del Q4 2027.
+  horizon: medio
+  id: H4-OPP-MB-TX
+  opportunity_id: OPP-MB-TX
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-31'
+    expected: 12.0
+    met: null
+    metric: crecimiento_produccion_acero_bajo_carbono
+    prediction: La producción de acero bajo carbono crecerá 12% YoY en el reporte
+      de producción de 2027.
+    unit: porcentaje
+  priority: critical
+  probability: 0.5
+  rationale: El proyecto EAF, anunciado en 2025, está programado para entrar en operación
+    en el Q3 de 2027. Su tecnología permite mayor eficiencia energética y menores
+    emisiones, alineándose con la demanda creciente de acero verde.
+  review_trigger: Si en el reporte de producción 2027 el aumento es <5% o el EAF sigue
+    sin operar al 31/12/2027, la hipótesis será descartada.
+  secondary_hypotheses: []
+  statement: La puesta en marcha del nuevo horno de arco eléctrico (EAF) en la planta
+    de Río Grande aumentará la producción de acero de bajo carbono en un 12% respecto
+    al año anterior.
   status: ACTIVE
   ticker: TX
   version: 1

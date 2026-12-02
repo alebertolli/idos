@@ -1,68 +1,95 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - Interpretación de riesgo por cobertura de intereses
-  - Suposición de volatilidad como riesgo
-  - Precio actual 5.81 USD (yfinance, 2026-10-30)
-  - Current ratio 1.56 (stockanalysis, 2026-09-30)
-  - FCF growth 98.37% TTM (stockanalysis, 2026-09-30)
-  - Interest coverage 0x (stockanalysis, 2026-09-30)
+  - La variabilidad de FCF hace necesario comprobar su persistencia antes de atribuir
+    valor a la mejora reciente.
+  - La amplitud geográfica y de segmentos no constituye por sí sola evidencia de una
+    ventaja competitiva.
+  - 'La cotización reportada fue USD 5,81 al 2026-10-30; el historial de precios reporta
+    momentum de 12 meses de 46,7172% y drawdown de 27,1016% al 2026-10-30. Fuente:
+    Yahoo Finance, https://finance.yahoo.com/quote/UGP/history/.'
+  - 'El margen bruto reportado fue 9,96% TTM al 2026-09-30, frente a 6,57% en FY 2025.
+    Fuente: https://stockanalysis.com/stocks/ugp/financials/.'
+  - 'El resumen describe operaciones en energía, movilidad e infraestructura logística,
+    mediante Ultragaz, Ipiranga, Ultracargo e Hidrovias. Fuente: resumen financiero
+    de contexto, al 2026-12-02.'
   preguntas_abiertas:
-  - ¿Cuál es la composición exacta de la deuda (corto vs largo plazo)?
-  - ¿Hay planes de desinversión que reduzcan la deuda neta?
+  - ¿Cuál es el ROIC por segmento y cómo se compara con el costo de capital?
+  - ¿Qué mercados direccionables, cuotas y tasas de penetración sustentan el crecimiento?
+  - ¿Qué datos comparables permiten medir dilución, cobertura de intereses y conversión
+    de beneficio en FCF?
 catalizadores_previos: &id001
-- descripcion: ''
-  generated_at: '2026-11-22T09:32:23.573207-03:00'
+- descripcion: Momentum de precio 12m (+46.7%)
+  generated_at: '2026-11-26T13:21:35.897901-03:00'
   horizonte: ''
-  impacto: ''
+  impacto: positivo
   nivel_confianza: ''
   opp_id: OPP-MB-UGP
   probabilidad_anterior: null
-- descripcion: ''
-  generated_at: '2026-11-22T09:32:23.573207-03:00'
+- descripcion: Crecimiento de FCF (98.37% TTM)
+  generated_at: '2026-11-26T13:21:35.897901-03:00'
   horizonte: ''
-  impacto: ''
+  impacto: positivo
   nivel_confianza: ''
   opp_id: OPP-MB-UGP
   probabilidad_anterior: null
 clasificacion_oportunidad:
-  categoria: neutral
-  justificacion: La evidencia muestra fuerte impulso de precio (46.7% 12m) pero alta
-    volatilidad (43.7% 90d) y cobertura de intereses nula, lo que equilibra la valoración.
+  categoria: Investigación requerida; evidencia financiera incompleta para una tesis
+    de crecimiento de largo plazo.
+  justificacion: El paquete muestra crecimiento reciente de flujo de caja libre, pero
+    también variabilidad histórica y faltan datos comparables para varios ratios clave.
 comparativa_catalizadores: []
 dominio_business_quality:
-  analisis: Ratios de liquidez (CR 1.56) son sólidos, pero la falta de cobertura de
-    intereses y deuda neta alta generan incertidumbre.
-  rating: estable
+  analisis: La diversificación descrita entre energía, movilidad y logística ofrece
+    una base operativa amplia, pero el paquete no aporta evidencia sobre cuota de
+    mercado, ventajas sostenibles, ROIC o retornos marginales de reinversión. El aumento
+    reciente del margen bruto no basta para establecer una ventaja competitiva.
+  rating: No concluyente
 dominio_catalizadores:
-- descripcion: Momentum de precio 12m (+46.7%)
-  impacto: positivo
-- descripcion: Crecimiento de FCF (98.37% TTM)
-  impacto: positivo
+- analisis: Comprobar en próximos períodos si el margen bruto TTM reportado al 2026-09-30,
+    de 9,96%, se sostiene frente a los valores de ejercicios anteriores.
+  catalizador: Persistencia del margen bruto
+- analisis: Una serie comparable de FCF y beneficio neto permitiría comprobar si la
+    mejora de caja se traduce en conversión recurrente.
+  catalizador: Conversión de resultados en caja
+- analisis: Resultados segmentados de Ultragaz, Ipiranga, Ultracargo e Hidrovias permitirían
+    evaluar motores de crecimiento y necesidades de reinversión.
+  catalizador: Desglose por segmento
 dominio_esg_supply_chain: {}
 dominio_financial_health: {}
 dominio_growth: {}
 dominio_management: {}
 dominio_riesgos:
-- descripcion: Cobertura de intereses insuficiente (0x)
-  impacto: alto
-- descripcion: Elevada volatilidad de 90 días (43.7%)
-  impacto: moderado
+- analisis: El FCF reportado en la serie financiera cambia entre ejercicios; el crecimiento
+    TTM no se puede comparar directamente con un ejercicio fiscal completo.
+  riesgo: Variabilidad de generación de caja
+- analisis: La serie reporta net cash negativo al 2026-09-30, pero no se puede calcular
+    net debt/EBITDA con unidades y fuentes compatibles verificadas.
+  riesgo: Apalancamiento y cobertura
+- analisis: El modelo descrito incluye productos petroleros, combustibles y logística
+    en múltiples geografías; el paquete no aporta datos para cuantificar sensibilidad
+    a márgenes, regulación o demanda.
+  riesgo: Exposición operativa
+- analisis: No hay datos comparables suficientes de acciones diluidas, EBIT y gasto
+    por intereses para validar dilución o cobertura de intereses.
+  riesgo: Calidad de datos
 error_mercado:
-  catalizador_cambio: Mejora del margen bruto y generación de flujo de caja libre
-    positivo podrían elevar el consenso.
-  conclusion_error_valoracion: El mercado podría estar subestimando la capacidad de
-    recuperación operativa.
-  consenso_actual:
-    currency: USD
-    high: 9.0
-    low: 5.6
-    mean: 7.18
-  hipotesis_contraria: El precio actual (5.81 USD) está cercano al extremo bajo del
-    consenso, lo que sugiere posible sobrevaloración respecto al peor escenario.
-  razonamiento: El amplio rango de precios objetivo refleja incertidumbre; la cotización
-    actual se alinea con el límite inferior, indicando posible sesgo bajista.
-generated_at: '2026-11-26T13:21:35.897901-03:00'
+  catalizador_cambio: Una serie financiera segmentada y comparable que permita comprobar
+    crecimiento rentable, generación de caja y retorno sobre capital cambiaría la
+    evaluación de la tesis.
+  conclusion_error_valoracion: No se valida un error de valoración con la evidencia
+    disponible.
+  consenso_actual: La cotización reportada es USD 5,81 al 2026-10-30; el consenso
+    de precio objetivo reporta media y mediana de USD 7,18, con rango de USD 5,60
+    a USD 9,00 al 2026-12-02.
+  hipotesis_contraria: El rango de analistas no demuestra por sí solo que el mercado
+    esté subestimando o sobreestimando el negocio; faltan estimaciones de resultados
+    y supuestos de valoración verificables.
+  razonamiento: La empresa opera en energía, movilidad e infraestructura logística,
+    y el resumen presenta márgenes brutos y FCF variables. No hay datos suficientes
+    sobre mercado direccionable, participación, ROIC o estimaciones de beneficios
+    para atribuir el rango de analistas a una brecha fundamental.
+generated_at: '2026-12-02T13:09:54.169710-03:00'
 integridad_tesis: {}
 opinion_valoracion: ''
 opp_id: OPP-MB-UGP
@@ -92,7 +119,7 @@ prompt_inputs:
   insider_ownership: 0
   name: Ultrapar Participações S.A.
   operating_margin: 6.41
-  pe_ratio: 6.18
+  pe_ratio: 6.26
   products: ''
   revenue: 31020000000.0
   revenue_growth: 14.9
@@ -100,74 +127,94 @@ prompt_inputs:
   sector: Energy
   ticker: UGP
 ratios_investigados:
-- formula: (revenue_t / revenue_t-3)^(1/3) - 1
-  inputs:
-    revenue_history: TTM y FY 2023
-  limitations: Unidades de revenue TTM y FY 2023 no son comparables (USD vs millones),
-    impide cálculo fiable.
+- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
+    a sus inputs de evidencia.
   metric: revenue_cagr_3y_pct
-  period_end: '2026-09-30'
+  period_end: '2025-12-31'
   sources:
-  - as_of_date: '2026-11-26'
-    name: stockanalysis
+  - name: stockanalysis.com
     url: https://stockanalysis.com/stocks/ugp/financials/
   status: unavailable
   unit: percent
   value: null
-- formula: null
+- formula: (FCF_t / FCF_t-1) - 1; requiere FCF comparable y positivo en ambos períodos
   inputs:
-    fcf_growth_history: TTM
-  limitations: null
+    fcf_history:
+    - period: TTM
+      period_end: '2026-09-30'
+      unit: source_reported_amount
+      value: 6504.0
+    - period: FY 2025
+      period_end: '2025-12-31'
+      unit: source_reported_amount
+      value: 3447.0
+  limitations: 'No calculado: el dato TTM y el ejercicio FY 2025 no son períodos comparables.'
   metric: fcf_growth_pct
   period_end: '2026-09-30'
   sources:
-  - as_of_date: '2026-11-26'
-    name: stockanalysis
+  - name: stockanalysis.com
     url: https://stockanalysis.com/stocks/ugp/financials/
-  status: reported
-  unit: percent
-  value: 98.37
-- formula: FCF / net_income * 100
-  inputs:
-    fcf: TTM
-    net_income_history: TTM
-  limitations: FCF y net_income reportados en diferentes unidades monetarias, impide
-    cálculo preciso.
-  metric: fcf_conversion_pct
-  period_end: '2026-09-30'
-  sources:
-  - as_of_date: '2026-11-26'
-    name: stockanalysis
-    url: https://stockanalysis.com/stocks/ugp/statistics/
   status: unavailable
   unit: percent
   value: null
-- formula: (total_debt - cash_and_equivalents) / EBITDA
+- formula: FCF / net_income * 100
   inputs:
-    cash_and_investments_history: Current
-    ebitda: TTM
-    total_debt_history: Current
-  limitations: Deuda y efectivo reportados en millones, EBITDA en dólares, unidades
-    incompatibles.
+    fcf_history:
+    - period: TTM
+      period_end: '2026-09-30'
+      unit: source_reported_amount
+      value: 6504.0
+    net_income_history:
+    - period: TTM
+      period_end: '2026-09-30'
+      unit: source_reported_amount
+      value: 5368.0
+  limitations: La unidad monetaria de los importes no está especificada y no se puede
+    validar su compatibilidad con los valores TTM de estadísticas.
+  metric: fcf_conversion_pct
+  period_end: '2026-09-30'
+  sources:
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/ugp/financials/
+  status: unavailable
+  unit: percent
+  value: null
+- formula: (total_debt - cash_and_equivalents) / EBITDA; equivalent to -net_cash /
+    EBITDA when net_cash = cash - debt
+  inputs:
+    ebitda:
+      period: TTM
+      period_end: '2026-09-30'
+      value: 2280000000.0
+    net_cash_history:
+    - period: Current
+      period_end: '2026-09-30'
+      unit: source_reported_amount
+      value: -13629.0
+  limitations: 'No calculado: las unidades monetarias de net_cash y EBITDA no se pueden
+    reconciliar con la evidencia proporcionada.'
   metric: net_debt_ebitda
   period_end: '2026-09-30'
   sources:
-  - as_of_date: '2026-11-26'
-    name: stockanalysis
+  - name: stockanalysis.com
     url: https://stockanalysis.com/stocks/ugp/financials/
-  - as_of_date: '2026-11-26'
-    name: stockanalysis
+  - name: stockanalysis.com
     url: https://stockanalysis.com/stocks/UGP/statistics/
   status: unavailable
   unit: x
   value: null
 - formula: (diluted_shares_t / diluted_shares_t-1) - 1
   inputs:
-    diluted_shares_history: N/A
-  limitations: Datos de acciones diluidas no proporcionados en el paquete.
+    shares_outstanding:
+      period_end: '2026-09-30'
+      value: 1070000000.0000001
+  limitations: Falta un recuento de acciones comparable del período anterior; sólo
+    se proporciona el dato actual.
   metric: dilution_yoy_pct
   period_end: '2026-09-30'
-  sources: []
+  sources:
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/UGP/statistics/
   status: unavailable
   unit: percent
   value: null
@@ -202,7 +249,7 @@ ratios_investigados:
   unit: percent
   value: null
 research_input_snapshot:
-  analysis_as_of_date: '2026-11-26'
+  analysis_as_of_date: '2026-12-02'
   business_model: Ultrapar Participações S.A., through its subsidiaries, operates
     in the energy, mobility, and logistics infrastructure sectors in Brazil, the rest
     of Europe, the United States, Canada, other Latin American countries, Oceania,
@@ -233,303 +280,317 @@ research_input_snapshot:
   existing_wiki: '## 1. Visión General de la Compañía
 
 
-    Ultrapar Participações S.A. (UGP) es un conglomerado brasileño de energía, movilidad
-    e infraestructura logística. Sus actividades incluyen la distribución y comercialización
-    de combustibles y GLP, junto con operaciones asociadas a infraestructura energética
-    y logística. La información disponible describe una cadena de valor que abarca
-    abastecimiento o producción, distribución mediante infraestructura propia y de
-    terceros, y comercialización.
+    Ultrapar Participações S.A. (UGP) es un holding brasileño con actividades en distribución
+    y comercialización de energía y combustibles, movilidad e infraestructura logística.
+    Su cadena de valor comprende abastecimiento, distribución, almacenamiento y transporte,
+    incluidos activos terrestres y fluviales. La información disponible describe una
+    presencia principalmente en Brasil, aunque no aporta un desglose geográfico completo.
 
 
-    Entre los productos mencionados figuran combustibles líquidos y biocombustibles
-    —incluidos gasolina, etanol, diésel, fuel oil y queroseno—, además de GLP a granel
-    y envasado. Sus clientes incluyen transportistas, revendedores y minoristas de
-    combustibles, así como consumidores residenciales y comunidades. Las marcas identificadas
-    en el análisis son Ipiranga, Ultragaz y AmPm.
+    Sus actividades y productos incluyen combustibles derivados del petróleo, biocombustibles,
+    gasolina, etanol, diésel, fuel oil y queroseno; también gas natural vehicular,
+    gas natural, electricidad renovable y biometano. Entre sus clientes figuran transportistas,
+    distribuidores, minoristas de combustibles y consumidores residenciales y condominios.
+    La información de investigación caracteriza el negocio como diversificado, pero
+    no proporciona el peso de cada segmento en ingresos o beneficios.
 
 
-    La empresa opera en una industria madura, intensiva en capital y regulada, expuesta
-    a la competencia, a los precios internacionales de los combustibles, al tipo de
-    cambio y a las necesidades de capital de trabajo. Los materiales disponibles no
-    detallan los ingresos, activos o resultados por geografía y segmento; por ello,
-    no permiten describir con precisión la contribución de cada negocio.
+    Por su exposición a combustibles y activos logísticos, UGP comparte factores sectoriales
+    con compañías como [[BP]], [[PBR]], [[PSX]], [[SHEL]] y [[YPF]]. La comparación
+    no implica que sus modelos de negocio sean idénticos.
 
 
     ## 2. Modelo de Negocio y Posición Competitiva
 
 
-    Los ingresos provienen principalmente de la distribución y comercialización de
-    productos energéticos y combustibles. La escala, la red de distribución, las marcas
-    y la infraestructura logística pueden contribuir a la cobertura de mercado y a
-    las relaciones con clientes, aunque la evidencia disponible no cuantifica su efecto
-    en precios, retención o rentabilidad.
+    **Fuentes de ingresos y drivers.** Según la descripción del negocio disponible,
+    UGP genera ingresos mediante la distribución y venta de combustibles y GLP, la
+    operación de estaciones de servicio, el almacenamiento de líquidos a granel y
+    la prestación de servicios asociados. Los volúmenes vendidos, los precios de los
+    combustibles, los márgenes de distribución, el capital circulante y los desfases
+    entre costos y precios de venta son variables relevantes para el desempeño. La
+    información disponible no cuantifica la contribución de cada driver.
 
 
-    El análisis AOIF caracteriza a Ultrapar como líder en su mercado y califica su
-    moat como estrecho. Esta evaluación se apoya en la red de distribución, las marcas
-    Ipiranga, Ultragaz y AmPm, la infraestructura logística y la escala. Debe considerarse
-    una evaluación cualitativa: los materiales no aportan datos de cuota de mercado,
-    costes unitarios, rendimiento por segmento ni comparación cuantitativa con competidores.
+    **Ventajas competitivas potenciales.** La evaluación AOIF identifica como posibles
+    ventajas la escala, las marcas reconocidas y una red de distribución, estaciones
+    y activos logísticos difíciles de replicar. Sin embargo, califica el moat como
+    **estrecho**: la diferenciación de los productos energéticos es limitada y la
+    industria es intensiva en capital y competitiva. Estas ventajas deben tratarse
+    como evaluación cualitativa, no como una conclusión respaldada por datos comparativos.
 
 
-    La competencia y la presión sobre márgenes son riesgos importantes en la distribución
-    y comercialización de combustibles. Como referencias sectoriales disponibles en
-    la wiki figuran [[BP]], [[PBR]], [[PSX]], [[SHEL]], [[TTE]] y [[E]]; la información
-    suministrada no establece comparaciones operativas directas entre estas compañías
-    y UGP.
+    **Dinámica competitiva.** El sector es sensible a los precios internacionales,
+    al tipo de cambio, a la demanda económica y a la regulación. La transición energética
+    puede abrir oportunidades en biocombustibles, electricidad renovable y biometano,
+    pero la información aportada no cuantifica su contribución actual ni su potencial
+    financiero. Entre compañías del sector con exposiciones parcialmente comparables
+    se encuentran [[BP]], [[PBR]], [[PSX]], [[TTE]] y [[XOM]].
 
 
     ## 3. Perfil Financiero
 
 
-    Las cifras de esta sección reproducen los datos suministrados por los análisis;
-    salvo que se indique lo contrario, no se proporcionaron referencias de origen
-    o series comparables para verificarlas de forma independiente.
+    Los indicadores siguientes fueron proporcionados por la investigación. Salvo donde
+    se indica una fuente explícita, no se aportaron fecha de referencia, metodología
+    ni respaldo verificable; por ello, no deben interpretarse como métricas validadas
+    de manera independiente.
 
 
-    | Métrica | Valor reportado | Periodo / fecha | Observaciones |
+    | Métrica | Valor reportado | Periodo / estado | Comentario |
 
     |---|---:|---|---|
 
-    | Crecimiento de ingresos | 14,9% | Periodo no especificado | No se aportó la
-    base comparativa. |
+    | Crecimiento de ingresos | 14,9% | Periodo y metodología no especificados | Dato
+    suministrado por AOIF; tendencia no validada. |
 
-    | Margen operativo | 6,41% | Periodo no especificado | Periodo y referencia de
-    origen no especificados. |
+    | Margen operativo | 6,41% | Periodo y metodología no especificados | Dato suministrado
+    por AOIF; falta serie histórica. |
 
-    | ROIC | 21,41% | Periodo no especificado | Debe verificarse la metodología y
-    la comparabilidad. |
+    | ROIC | 20,54% | Periodo y metodología no especificados | Dato suministrado por
+    AOIF; no se aportó cálculo o fuente. |
 
-    | Margen bruto | 9,96% | TTM al 2026-09-30 | El análisis lo compara con 6,57%
-    en FY2025; no explica las causas ni la recurrencia de la mejora. |
+    | EV/EBITDA | 3,65x | Fecha de referencia no especificada | Múltiplo suministrado,
+    no validado independientemente. |
 
-    | Crecimiento de FCF | 98,37% | TTM al 2026-09-30 | Dato reportado por la fuente
-    de investigación; base comparativa exacta no detallada. |
+    | PER | 6,18x | Fecha de referencia no especificada | Múltiplo suministrado, no
+    validado independientemente. |
 
-    | FCF | Positivo, sin cifra aportada | TTM al 2026-09-30 | No se aportan cifras
-    conciliadas de flujo operativo, capex y FCF. |
+    | FCF yield | 0 | Periodo y metodología no especificados | No permite inferir
+    por sí solo la generación de caja ni su conversión. |
 
-    | Current ratio | 1,56 | Al 2026-09-30 | No cruza el umbral de alerta indicado
-    de 0,5. |
+    | Crecimiento de FCF | 98,37% | TTM; dato reportado | No se aportaron cifras absolutas
+    ni detalles de cálculo. Fuente: [Stock Analysis, financieros de UGP](https://stockanalysis.com/stocks/ugp/financials/),
+    consultado el 26-11-2026. |
 
-    | Net cash | Negativo en los periodos disponibles | Periodos no especificados
-    | Señala deuda neta reportada; no se aportó un cálculo verificable de deuda neta/EBITDA.
-    |
+    | CAGR de ingresos a 3 años | No disponible | Cálculo no fiable | La fuente consultada
+    presenta unidades no comparables entre TTM y FY 2023 (USD frente a millones);
+    no se calcula el CAGR. Fuente: [Stock Analysis, financieros de UGP](https://stockanalysis.com/stocks/ugp/financials/),
+    consultado el 26-11-2026. |
 
-    | Crecimiento de ingresos, CAGR a 3 años | No disponible | Al 2025-12-31 | No
-    se calculó por falta de referencias explícitas para los inputs. |
+    | Ratio de liquidez corriente | 1,56x | Periodo no especificado | Dato de DDD;
+    no se aportó fuente primaria ni fecha de cálculo. |
 
-    | Dilución interanual | No disponible | — | Falta una serie comparable de acciones.
-    |
-
-
-    El AOIF reporta además un PER de 6,12, un EV/EBITDA de 3,65 y un FCF yield de
-    0. No se especifican la fecha, las fuentes ni la metodología de cálculo de estos
-    múltiplos. No bastan por sí solos para concluir que la acción está infravalorada.
+    | Cobertura de intereses | 0x | Periodo y metodología no especificados | Indicador
+    reportado por DDD, no validado independientemente; sería una señal de riesgo si
+    se confirma. |
 
 
-    La evidencia financiera es incompleta para valorar la calidad de las tendencias.
-    El FCF puede variar por capital de trabajo, capex u otros factores, pero el material
-    suministrado no permite atribuirle causas. El riesgo de apalancamiento tampoco
-    puede cuantificarse sin datos conciliados de deuda, caja, EBITDA y gasto por intereses.
+    **Tendencia y flujo de caja.** AOIF caracteriza la calidad de la tendencia como
+    estable, pero señala que no se aportaron cifras de flujo de caja operativo, capex
+    ni FCF para evaluar la conversión. El crecimiento de FCF reportado por DDD es
+    positivo, aunque sin valores absolutos no permite medir su sostenibilidad o relevancia
+    frente a la deuda.
+
+
+    **Liquidez y deuda.** La liquidez corriente de 1,56x se describe como sólida en
+    DDD. A la vez, la investigación señala deuda neta alta y una cobertura de intereses
+    reportada de 0x, pero no proporciona importes de deuda, calendario de vencimientos
+    ni composición entre corto y largo plazo. La estructura de capital, por tanto,
+    no puede evaluarse con precisión.
 
 
     ## 4. Management y Gobierno Corporativo
 
 
-    El análisis disponible califica la calidad de management como regular, la asignación
-    de capital como neutral y el alineamiento de insiders como moderado. Estas valoraciones
-    tienen confianza limitada: no se aportaron datos suficientes sobre el historial
-    de asignación de capital, remuneración vinculada a resultados, participación accionaria
-    de insiders, composición del consejo o independencia de sus integrantes.
+    La evaluación AOIF califica la calidad del management como **regular**, la asignación
+    de capital como **neutral** y el alineamiento de insiders como **moderado**. No
+    se aportan datos que permitan comprobar esas valoraciones.
 
 
-    Por tanto, no es posible evaluar de forma fundamentada la estructura de incentivos,
-    la supervisión del consejo ni la rentabilidad de decisiones históricas de inversión
-    o desinversión. Estos aspectos requieren investigación adicional antes de utilizarlos
-    como factores determinantes de la tesis.
+    No hay información suficiente sobre historial de decisiones de inversión, remuneración
+    ejecutiva, propiedad de insiders, composición del consejo de administración o
+    resultados comparables de asignación de capital. En consecuencia, no es posible
+    emitir una evaluación independiente de liderazgo, incentivos o gobierno corporativo.
 
 
     ## 5. Tesis de Inversión
 
 
-    **Tesis por investigar, no conclusión de valoración.** UGP combina distribución
-    de combustibles y GLP con marcas reconocidas e infraestructura energética y logística.
-    Esa red y escala podrían respaldar su posición competitiva, aunque el análisis
-    disponible caracteriza el moat como estrecho y no cuantifica sus beneficios económicos.
+    **Caso alcista — hipótesis, no conclusión confirmada.**
 
 
-    Los principales elementos favorables que merecen seguimiento son:
+    - UGP combina actividades de distribución de energía, venta de combustibles, estaciones
+    de servicio y logística. La escala, las marcas y la red de activos podrían ofrecer
+    ventajas operativas, aunque la evaluación disponible limita el moat a estrecho.
 
+    - DDD reporta un crecimiento del FCF del **98,37% TTM**. Si el dato se confirma
+    y se mantiene, una mejora sostenida de la generación de caja podría respaldar
+    una recuperación operativa. La fuente indicada para el dato es [Stock Analysis](https://stockanalysis.com/stocks/ugp/financials/),
+    consultada el 26-11-2026.
 
-    - **Mejora reportada del margen bruto:** 9,96% TTM al 2026-09-30 frente a 6,57%
-    en FY2025. Si se mantiene en periodos comparables y se confirma que no depende
-    de factores temporales, podría mejorar la rentabilidad. La causa de la variación
-    no está identificada.
+    - AOIF proporciona un margen operativo de 6,41% y un crecimiento de ingresos de
+    14,9%, pero no especifica periodos ni metodología. Estos datos son indicativos
+    y requieren validación antes de utilizarlos para sostener la tesis.
 
-    - **FCF TTM positivo y crecimiento reportado:** se informa crecimiento de FCF
-    de 98,37% al 2026-09-30. El dato no viene acompañado de una base comparativa detallada
-    ni de conciliaciones de flujo operativo y capex, por lo que no demuestra por sí
-    solo una mejora recurrente.
+    - DDD señala que una mejora del margen bruto y la generación sostenida de FCF
+    podrían elevar el consenso. La hipótesis de que el mercado esté subestimando la
+    recuperación operativa depende, por tanto, de que esas mejoras se materialicen;
+    no está demostrada por la información disponible.
 
-    - **Indicadores de rentabilidad reportados:** el AOIF presenta un margen operativo
-    de 6,41% y un ROIC de 21,41%. Faltan periodo, metodología y referencias de origen
-    para confirmar su comparabilidad.
-
-
-    La hipótesis de inversión dependería de verificar que los márgenes y la generación
-    de caja mejoran de manera sostenible, sin deterioro relevante del balance ni necesidad
-    de reinversión que reduzca los retornos. El consenso de analistas no sustituye
-    esa comprobación: el precio objetivo reportado es USD 7,18, con un rango de USD
-    5,60–9,00, frente a una cotización reportada de USD 5,81 al 2026-11-22. Estos
-    datos describen referencias de mercado, no un valor intrínseco estimado.
+    - El consenso incluido en DDD, con fecha de análisis **26-11-2026**, presenta
+    un rango de **USD 5,60–9,00** y una media de **USD 7,18**. La cotización reportada
+    es **USD 5,81**. Estos valores son datos suministrados, sin fuente independiente
+    incluida en el input. La cercanía de la cotización al límite inferior también
+    puede interpretarse como señal de riesgo, no solo de potencial alcista.
 
 
     ## 6. Riesgos y Contra-Tesis
 
 
-    - **Presión competitiva y márgenes:** el análisis identifica competencia en la
-    distribución y comercialización de combustibles como riesgo de impacto y probabilidad
-    altos. La mejora de margen reportada podría revertirse.
-
-    - **Volatilidad macroeconómica:** variaciones en precios de combustibles, tipo
-    de cambio y capital de trabajo pueden afectar márgenes y caja. El análisis califica
-    este riesgo como de impacto y probabilidad altos.
-
-    - **Apalancamiento:** los datos disponibles señalan net cash negativo en los periodos
-    considerados. Sin una relación deuda neta/EBITDA conciliada ni información suficiente
-    sobre intereses y vencimientos, no se puede medir la capacidad de servicio de
-    la deuda.
-
-    - **Variabilidad del FCF:** el crecimiento de FCF reportado cambia de signo entre
-    ejercicios en la serie descrita por DDD. Un resultado TTM positivo no demuestra
-    por sí solo una tendencia duradera.
-
-    - **Reinversión y rentabilidad por segmento:** no se aportan retornos sobre capital,
-    capex ni necesidades de reinversión desglosados por segmento.
-
-    - **Limitaciones de información:** periodo, metodología y fuentes de varias métricas
-    financieras no están especificados. Esto reduce la confianza en inferencias sobre
-    tendencias o valoración.
+    **Caso bajista — hipótesis, no conclusión confirmada.**
 
 
-    **Falsadores de la tesis:**
+    - **Cobertura de intereses:** DDD reporta un ratio de 0x, por debajo del umbral
+    de 2,0 utilizado en su evaluación. Si se confirma, implicaría una capacidad insuficiente
+    para cubrir el gasto financiero con las ganancias consideradas por la métrica.
+    La cifra no está validada ni se acompaña de definición o periodo.
+
+    - **Deuda:** se describe como alta, pero no se aportan importes, vencimientos
+    ni composición de corto y largo plazo. Un aumento de la deuda neta o una refinanciación
+    desfavorable podría limitar la flexibilidad financiera.
+
+    - **Márgenes y precios:** la volatilidad del petróleo y los combustibles, junto
+    con desfases entre costos y precios de venta, puede presionar los márgenes. Este
+    riesgo es señalado por AOIF y es comparable, en términos generales, con la exposición
+    de compañías como [[PBR]], [[PSX]] y [[YPF]].
+
+    - **Exposición macroeconómica:** AOIF identifica riesgos por ciclo económico,
+    tipo de cambio y tasas de interés en Brasil y otros mercados. No se aporta una
+    cuantificación de la sensibilidad de UGP a esas variables.
+
+    - **Volatilidad de la acción:** DDD reporta volatilidad del **43,7% a 90 días**,
+    clasificada como riesgo moderado. El método de cálculo y la fuente no están especificados.
+
+    - **Calidad de la evidencia financiera:** faltan series históricas comparables
+    y definiciones para varias métricas. El CAGR de ingresos a tres años no pudo calcularse
+    de forma fiable debido a la incompatibilidad de unidades en los datos consultados.
 
 
-    1. La mejora del margen bruto y del FCF TTM se revierte en periodos posteriores
-    comparables.
+    **Falsadores de la tesis alcista identificados en DDD:**
 
-    2. Estados financieros conciliados muestran que la deuda o el costo de intereses
-    restringen materialmente la reinversión.
 
-    3. El análisis por segmento muestra retornos sobre capital insuficientes frente
-    a las necesidades de inversión, debilitando la hipótesis de creación de valor
-    mediante la red y la escala.
+    1. Deterioro de la cobertura de intereses.
+
+    2. Incremento de la deuda neta.
+
+
+    En sentido contrario, las hipótesis de mejora se debilitarían si no se observa
+    una mejora sostenida del margen bruto o si el crecimiento del FCF deja de continuar.
 
 
     ## 7. Catalizadores y Timeline
 
 
-    | Catalizador | Fecha esperada | Impacto potencial | Qué verificar |
+    No se aportan fechas específicas para resultados, anuncios corporativos, proyectos
+    o cambios regulatorios. Los elementos siguientes son condiciones o variables de
+    seguimiento, no eventos fechados confirmados.
+
+
+    | Catalizador o variable | Fecha esperada | Impacto potencial | Estado de evidencia
+    |
 
     |---|---|---|---|
 
-    | Confirmación de la mejora de margen | Próximos resultados financieros comparables;
-    fecha no especificada | Positivo si persiste; negativo si se revierte | Márgenes
-    por segmento y factores que explican el aumento desde 6,57% en FY2025 hasta 9,96%
-    TTM al 2026-09-30. |
+    | Mejora sostenida del margen bruto | Sin fecha disponible | Positivo si se traduce
+    en mayor rentabilidad y caja | Hipótesis de DDD; requiere datos por segmento y
+    periodos comparables. |
 
-    | Conversión sostenida de operaciones en caja | Próximos periodos de reporte;
-    fecha no especificada | Positivo si el FCF se mantiene y está respaldado por operaciones
-    | Conciliación de flujo operativo, capital de trabajo, capex y FCF; sostenibilidad
-    del crecimiento reportado de 98,37%. |
+    | Continuidad del crecimiento de FCF | Sin fecha disponible | Positivo si el crecimiento
+    se confirma y es sostenible | DDD reporta +98,37% TTM; falta información absoluta
+    y validación adicional. |
 
-    | Verificación del balance y del costo de financiación | Próximos estados financieros
-    disponibles; fecha no especificada | Positivo si mejora la flexibilidad financiera;
-    negativo si la deuda limita la reinversión | Caja, deuda bruta y neta, vencimientos,
-    gasto por intereses y deuda neta/EBITDA. |
+    | Reducción de deuda neta | Sin fecha disponible | Positivo para el riesgo financiero
+    y la capacidad de inversión | Variable de seguimiento; no se aportó un plan de
+    reducción o desinversión. |
+
+    | Presión sobre márgenes o interrupción del crecimiento de FCF | Sin fecha disponible
+    | Negativo para la tesis de recuperación | Escenario adverso contemplado en DDD;
+    no es una previsión confirmada. |
 
 
-    El análisis de escenarios de DDD utiliza como horizonte el 2027-11-22 y como fecha
-    de referencia el 2026-11-22. Sus valores de USD 5,60 (bear) y USD 9,00 (bull)
-    son los extremos del rango observado de objetivos de analistas, no estimaciones
-    intrínsecas propias ni catalizadores fechados.
+    DDD contiene escenarios a un horizonte de **26-11-2027**, elaborados con fecha
+    **26-11-2026**: un escenario bajista de **USD 5,60** y uno alcista de **USD 9,00**.
+    Son objetivos de escenario basados en supuestos —entre ellos, evolución de márgenes
+    y FCF—, no eventos corporativos ni estimaciones verificadas. Los escenarios no
+    incluyen fuentes asociadas en el input.
 
 
     ## 8. Marco de Valoración
 
 
-    El valor intrínseco no es determinable con rigor a partir de los datos disponibles.
-    Aunque el AOIF reporta PER de 6,12 y EV/EBITDA de 3,65, faltan fechas, fuentes
-    comparables, estados financieros conciliados y supuestos operativos suficientes
-    para interpretar esos múltiplos. El FCF yield reportado como 0 tampoco permite
-    una evaluación útil sin conocer su definición y los datos de cálculo.
+    Los datos proporcionados incluyen PER de 6,18x y EV/EBITDA de 3,65x, pero no indican
+    fecha de referencia, componentes del cálculo ni pares comparables. Deben tratarse
+    como múltiplos suministrados, no como valoración contrastada. El FCF yield indicado
+    como 0 no permite cuantificar el rendimiento de caja.
 
 
-    **Enfoques apropiados para una investigación adicional:**
+    Con la información disponible no es posible estimar con rigor un valor intrínseco.
+    AOIF identifica como faltantes el precio y la fecha de referencia verificables,
+    la deuda neta, las acciones diluidas, las proyecciones de FCF y los supuestos
+    de descuento. También faltan datos comparables de márgenes y resultados por segmento.
 
 
-    - **Valoración por segmentos:** estimar ingresos, márgenes, capital empleado,
-    capex y necesidades de capital de trabajo de cada actividad; aplicar supuestos
-    consistentes con el perfil y el riesgo de cada segmento.
-
-    - **Flujo de caja descontado:** partir de FCF normalizado, no de una sola observación
-    TTM. Separar los efectos de capital de trabajo, inversión y factores potencialmente
-    transitorios.
-
-    - **Múltiplos comparables:** contrastar PER y EV/EBITDA solo tras confirmar periodo,
-    tratamiento de deuda y comparabilidad de negocios y métricas.
+    El rango de consenso incluido en DDD es de **USD 5,60–9,00**, con media de **USD
+    7,18**, frente a una cotización reportada de **USD 5,81**. La amplitud del rango
+    evidencia incertidumbre en las expectativas, pero no establece por sí sola que
+    la acción esté infravalorada o sobrevalorada. La interpretación de que la cotización
+    cercana al extremo inferior refleja una posible sobrevaloración frente al escenario
+    más adverso es una hipótesis de DDD.
 
 
-    **Variables de sensibilidad prioritarias:** márgenes de distribución, volúmenes,
-    precios y tipo de cambio, capital de trabajo, capex, crecimiento del FCF, deuda
-    neta y costo de financiación. No hay información suficiente para fijar rangos
-    cuantitativos defendibles para estas variables.
+    La sensibilidad de cualquier valoración debería centrarse, como mínimo, en:
 
 
-    El rango de analistas reportado —USD 5,60–9,00, con consenso de USD 7,18 frente
-    a una cotización reportada de USD 5,81 al 2026-11-22— debe tratarse como referencia
-    observada de mercado, no como prueba de infravaloración o margen de seguridad.
-    La conclusión de la investigación es que la evidencia disponible no permite confirmar
-    un error de valoración.
+    - Márgenes brutos y operativos por segmento.
+
+    - Crecimiento y generación absoluta de FCF.
+
+    - Deuda neta, gasto financiero y vencimientos.
+
+    - Volúmenes, precios y capital circulante.
+
+    - Supuestos de descuento y valor terminal, una vez disponibles los datos necesarios.
 
 
     ## 9. Preguntas Abiertas y Agenda de Investigación
 
 
-    1. ¿Qué explica la mejora del margen bruto y del FCF TTM, y qué proporción corresponde
-    a factores recurrentes?
+    1. ¿Cuál es el importe de la deuda total y neta, y qué proporción vence a corto
+    y largo plazo?
 
-    2. ¿Cómo evolucionan ingresos, márgenes, volúmenes y participación de mercado
-    por segmento y geografía?
+    2. ¿Qué definición, periodo y cálculo sustentan la cobertura de intereses reportada
+    como 0x? ¿Coincide con los estados financieros?
 
-    3. ¿Cuáles son los retornos sobre capital y las necesidades de reinversión por
-    segmento?
+    3. ¿Hay planes anunciados de desinversión, reducción de deuda o reasignación de
+    capital?
 
-    4. ¿Qué cifras conciliadas de deuda neta, EBITDA, intereses y vencimientos permiten
-    evaluar el riesgo de balance?
+    4. ¿Cuáles son los valores absolutos de flujo de caja operativo, capex y FCF,
+    y cómo ha evolucionado su conversión a lo largo del tiempo?
 
-    5. ¿Cómo se reconcilian el FCF positivo y su crecimiento reportado con la variabilidad
-    observada entre ejercicios?
+    5. ¿Qué periodos y metodologías corresponden al crecimiento de ingresos del 14,9%,
+    margen operativo del 6,41%, ROIC del 20,54%, PER de 6,18x y EV/EBITDA de 3,65x?
 
-    6. ¿Cuál es la metodología, el periodo y la fuente de los indicadores de crecimiento
-    de ingresos, margen operativo, ROIC, PER y EV/EBITDA?
+    6. ¿Cuál es la composición de ingresos, márgenes y activos por segmento y geografía?
 
-    7. ¿Qué parte de los cambios de caja procede de capital de trabajo y qué parte
-    de la generación operativa subyacente?
+    7. ¿Cómo varían los márgenes y el capital circulante ante movimientos de precios
+    de combustibles, tipo de cambio y demanda?
 
-    8. ¿Cómo se vinculan la remuneración ejecutiva y los incentivos de insiders con
-    retornos sobre capital y generación de caja?
+    8. ¿Cuál es la exposición actual y prevista a biocombustibles, electricidad renovable
+    y biometano?
 
-    9. ¿Cuál es la composición del consejo, su grado de independencia y su supervisión
-    de la asignación de capital?
+    9. ¿Qué historial de inversión, remuneración, propiedad de insiders y composición
+    del consejo permitiría evaluar mejor el gobierno corporativo?
 
-    10. ¿Existe una serie comparable de acciones en circulación que permita evaluar
-    la dilución interanual?
+    10. ¿Cuál es la fuente y fecha de referencia de la cotización de USD 5,81 y del
+    consenso de USD 5,60–9,00?
+
+    11. ¿Puede reconstruirse el CAGR de ingresos con periodos y unidades homogéneos?
 
 
-    Hasta resolver estas preguntas, la oportunidad debe considerarse de **investigación
-    requerida**, con evidencia incompleta para una valoración fundamental concluyente.
+    **Estado de decisión:** AOIF deja la recomendación como **PENDIENTE_DECISION_BOARD**.
+    La prioridad de investigación es validar las métricas financieras y de deuda antes
+    de asignar una valoración o conclusión de inversión.
 
 
     ---
@@ -580,7 +641,7 @@ research_input_snapshot:
     ["stockanalysis.com"], "shares_outstanding": ["stockanalysis.com"], "short_pct_of_float":
     ["stockanalysis.com"], "short_ratio": ["stockanalysis.com"], "total_debt_history":
     ["stockanalysis.com"], "volume_avg": ["stockanalysis.com"]}, "observations": {},
-    "observed_at": "2026-11-26T16:21:23.211588+00:00", "period_end": "2026-09-30",
+    "observed_at": "2026-12-02T16:09:26.332269+00:00", "period_end": "2026-09-30",
     "sources_used": ["stockanalysis.com"]}'
   geography: ''
   insider_ownership: 0
@@ -741,12 +802,12 @@ research_input_snapshot:
         unit: null
     validated_metric_observations: {}
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    9.0, "low": 5.6, "mean": 7.18, "median": 7.18, "observed_at": "2026-11-26T13:21:26.499358-03:00",
-    "sources": [{"as_of_date": "2026-11-26", "name": "stockanalysis", "observed_at":
-    "2026-11-26T13:21:26.499358-03:00", "observed_date": "2026-11-26", "target_price":
+    9.0, "low": 5.6, "mean": 7.18, "median": 7.18, "observed_at": "2026-12-02T13:09:29.399886-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T13:09:29.399886-03:00", "observed_date": "2026-12-02", "target_price":
     7.18, "url": "https://stockanalysis.com/stocks/ugp/forecast/"}, {"as_of_date":
-    "2026-11-26", "name": "yfinance", "observed_at": "2026-11-26T13:21:26.499358-03:00",
-    "observed_date": "2026-11-26", "target_price": 7.1775, "url": "https://finance.yahoo.com/quote/UGP/"}]},
+    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T13:09:29.399886-03:00",
+    "observed_date": "2026-12-02", "target_price": 7.1775, "url": "https://finance.yahoo.com/quote/UGP/"}]},
     "current_quote": {"as_of_date": "2026-10-30", "currency": "USD", "price": 5.809999942779541,
     "sources": [{"as_of_date": "2026-10-30", "name": "yfinance", "url": "https://finance.yahoo.com/quote/UGP/"}]}}'
   sector: Energy
@@ -756,61 +817,92 @@ research_trigger:
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: bbd136d5e2256f28d26de2928a0af964deca35eb54a90dee8f824d39ce98c510
+    sha256: ad94ed07f8e961efcfe144402ab266a8b752b3535cfbc7fb7a9ed4fee76f84d9
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   trigger_type: monthly
-  triggered_at: '2026-11-26T13:21:35.897901-03:00'
+  triggered_at: '2026-12-02T13:09:54.169710-03:00'
 resumen_ejecutivo: ''
 risk_flags:
-- Interest coverage ratio 0x está por debajo del umbral de 2.0
+- metric: current_ratio
+  observation: 1.56 al 2026-09-30; no cruza el umbral configurado.
+  source:
+    name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/UGP/statistics/
+  threshold: below 0.5
+- metric: dilution_yoy_pct
+  observation: 'No evaluable: falta recuento comparable de acciones del período anterior.'
+  threshold: above 10 percent
+- metric: interest_coverage
+  observation: 'No evaluable: el dato reportado de cobertura es 0 y no se proporcionan
+    EBIT e interest expense verificables para validarlo.'
+  source:
+    name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/UGP/statistics/
+  threshold: below 2.0x
+- metric: negative_fcf_runway_months
+  observation: No aplica al dato FCF TTM reportado como positivo; no se calcula runway.
+  threshold: below 12 months
+- metric: net_debt_ebitda
+  observation: 'No evaluable: las unidades de net cash y EBITDA no son verificablemente
+    compatibles.'
+  threshold: above 4.0x
+- metric: share_count_cagr_3y_pct
+  observation: 'No evaluable: falta una serie de acciones comparable de tres años.'
+  threshold: above 5 percent
 scenario_analysis:
-  as_of_date: '2026-11-26'
+  as_of_date: '2026-12-02'
   currency: USD
-  horizon_date: '2027-11-26'
+  horizon_date: '2027-12-02'
   scenarios:
   - falsifiers:
-    - Mejora sostenida del margen bruto
-    - Reducción de deuda neta
+    - Resultados comparables posteriores que acrediten crecimiento rentable y generación
+      recurrente de caja.
     id: BEAR
     key_assumptions:
-    - Margen bruto se mantiene bajo 7%
-    - FCF deja de crecer
-    rationale: Se asume que el precio se mantiene cerca del extremo bajo del consenso,
-      reflejando presión de márgenes y falta de cobertura de intereses.
+    - El extremo bajo del rango de analistas es una referencia de escenario, no una
+      estimación propia.
+    - La evidencia disponible no confirma que la mejora reciente de margen bruto y
+      FCF sea sostenible.
+    rationale: Ancla observada en el extremo bajo del rango de analistas, no valoración
+      intrínseca propia. Es compatible con una lectura adversa en la que la volatilidad
+      histórica de FCF y la falta de evidencia sobre sostenibilidad de márgenes limitan
+      las expectativas.
     sources:
-    - as_of_date: '2026-11-26'
+    - as_of_date: '2026-12-02'
       name: stockanalysis
       url: https://stockanalysis.com/stocks/ugp/forecast/
-    - as_of_date: '2026-11-26'
-      name: yfinance
-      url: https://finance.yahoo.com/quote/UGP/
+    - as_of_date: '2026-09-30'
+      name: stockanalysis.com
+      url: https://stockanalysis.com/stocks/ugp/financials/
     target_price: 5.6
   - falsifiers:
-    - Deterioro de cobertura de intereses
-    - Aumento de deuda neta
+    - Deterioro de márgenes o de FCF en períodos posteriores comparables.
     id: BULL
     key_assumptions:
-    - Margen bruto supera 10%
-    - FCF crecimiento > 100% anual
-    rationale: Se asume que el precio alcanza el extremo alto del consenso, impulsado
-      por recuperación de márgenes y mayor generación de FCF.
+    - El extremo alto del rango de analistas es una referencia de escenario, no una
+      estimación propia.
+    - La mejora reciente de margen bruto y FCF se sostiene en períodos comparables.
+    rationale: Ancla observada en el extremo alto del rango de analistas, no valoración
+      intrínseca propia. Es compatible con una lectura favorable en la que se mantienen
+      el margen bruto TTM reportado y la mejora reciente de FCF; el paquete no demuestra
+      que esos resultados vayan a persistir.
     sources:
-    - as_of_date: '2026-11-26'
+    - as_of_date: '2026-12-02'
       name: stockanalysis
       url: https://stockanalysis.com/stocks/ugp/forecast/
-    - as_of_date: '2026-11-26'
-      name: yfinance
-      url: https://finance.yahoo.com/quote/UGP/
+    - as_of_date: '2026-09-30'
+      name: stockanalysis.com
+      url: https://stockanalysis.com/stocks/ugp/financials/
     target_price: 9.0
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 65.66
+score_general: 50
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-11-26T13:21:26.499358-03:00'
+  calculado_at: '2026-12-02T13:09:29.399886-03:00'
   fuentes:
     stockanalysis: 7.18
     yfinance: 7.1775
@@ -818,22 +910,24 @@ target_consensus:
   n_fuentes: 2
   promedio: 7.18
   source_references:
-  - as_of_date: '2026-11-26'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-11-26T13:21:26.499358-03:00'
-    observed_date: '2026-11-26'
+    observed_at: '2026-12-02T13:09:29.399886-03:00'
+    observed_date: '2026-12-02'
     target_price: 7.18
     url: https://stockanalysis.com/stocks/ugp/forecast/
-  - as_of_date: '2026-11-26'
+  - as_of_date: '2026-12-02'
     name: yfinance
-    observed_at: '2026-11-26T13:21:26.499358-03:00'
-    observed_date: '2026-11-26'
+    observed_at: '2026-12-02T13:09:29.399886-03:00'
+    observed_date: '2026-12-02'
     target_price: 7.1775
     url: https://finance.yahoo.com/quote/UGP/
   target_high: 9.0
   target_low: 5.6
-tesis_inversion: UGP presenta una combinación de crecimiento de ingresos y recuperación
-  de flujo de caja, pero enfrenta riesgos de cobertura de intereses y alta volatilidad
-  que limitan el upside.
+tesis_inversion: La tesis a investigar es si las operaciones de distribución y logística
+  de Ultrapar pueden convertir crecimiento de ingresos en flujo de caja sostenible
+  y mejores retornos sobre capital. Los datos disponibles muestran mejora reciente
+  en margen bruto y FCF, pero no permiten confirmar el mecanismo de crecimiento, la
+  reinversión necesaria ni la persistencia de esos avances.
 ticker: UGP
 version: '3.0'

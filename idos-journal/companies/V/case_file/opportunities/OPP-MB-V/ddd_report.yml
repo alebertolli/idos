@@ -1,85 +1,118 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - El crecimiento de ingresos y FCF es compatible con expansión del negocio, pero
-    no demuestra por sí solo retornos sobre capital ni reinversión rentable.
-  - La red y los servicios asociados podrían favorecer la continuidad del negocio;
-    la evidencia del paquete no mide la fuerza ni la duración de esa ventaja.
-  - StockAnalysis reportó ingresos de 45,903 para FY 2026 y 32,653 para FY 2023, con
-    períodos terminados el 2026-09-30 y 2023-09-30.
-  - StockAnalysis reportó FCF de 22,057 para FY 2026 y 21,577 para FY 2025, con períodos
-    terminados el 2026-09-30 y 2025-09-30.
-  - yfinance reportó momentum de precio a 12 meses de 21.3799% y volatilidad de 90
-    días de 19.9166%, hasta el 2026-10-30.
+  - Los ingresos crecieron entre FY 2023 y FY 2026, mientras que el crecimiento de
+    FCF entre FY 2025 y FY 2026 fue moderado según los datos del proveedor.
+  - El margen bruto reportado es alto, pero por sí solo no demuestra moat, retornos
+    sobre capital ni poder de fijación de precios.
+  - Sin previsiones operativas ni método de valoración con inputs fechados, no se
+    valida que el precio de mercado contenga un error de valoración.
+  - 'YFinance reportó momentum de precio a 12 meses de 28,7448% y drawdown de 2,5677%
+    para el período 2025-12-01/2026-12-01; fuente: https://finance.yahoo.com/quote/V/history/.'
+  - 'Stock Analysis reportó ingresos FY 2026 de 45.903 y FY 2023 de 32.653, ambos
+    con cierre fiscal 2026-09-30 y 2023-09-30 respectivamente; fuente: https://stockanalysis.com/stocks/v/financials/.'
+  - 'Stock Analysis reportó FCF FY 2026 de 22.057 y FY 2025 de 21.577, ambos con cierre
+    fiscal 2026-09-30 y 2025-09-30 respectivamente; fuente: https://stockanalysis.com/stocks/v/financials/.'
+  - El resumen financiero registra cotización USD 425,36 al 2026-12-01 y rango de
+    objetivos de analistas USD 330–500 observado el 2026-12-02.
   preguntas_abiertas:
-  - ¿Cuál es la penetración por mercado, el volumen procesado y la contribución económica
-    de los servicios de valor añadido?
-  - ¿Qué retornos obtiene Visa sobre el capital reinvertido y qué inversión requiere
-    el crecimiento?
-  - ¿Qué significan el valor reportado de cobertura de intereses igual a 0 y los importes
-    financieros en su unidad monetaria original?
-catalizadores_previos: &id001 []
+  - ¿Cuál es el mercado direccionable, la penetración y la cuota de Visa por producto
+    y geografía?
+  - ¿Qué evolución tienen retornos sobre capital, inversión incremental y productividad
+    de la reinversión?
+  - ¿Cuál es la evolución histórica verificable de acciones diluidas y el efecto de
+    la asignación de capital?
+  - ¿Qué expectativas de ingresos, beneficios y valoración están incorporadas en el
+    precio actual?
+catalizadores_previos: &id001
+- descripcion: ''
+  generated_at: '2026-11-20T20:37:30.249808-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-V
+  probabilidad_anterior: null
+- descripcion: ''
+  generated_at: '2026-11-20T20:37:30.249808-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-V
+  probabilidad_anterior: null
+- descripcion: ''
+  generated_at: '2026-11-20T20:37:30.249808-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-V
+  probabilidad_anterior: null
 clasificacion_oportunidad:
-  categoria: Investigación fundamental requerida; evidencia operativa favorable pero
-    incompleta para validar una tesis multibagger.
-  justificacion: El paquete muestra crecimiento histórico de ingresos y FCF, junto
-    con momentum de precio positivo a 12 meses. No aporta datos suficientes sobre
-    penetración, retornos sobre capital, dilución ni valoración fundamental para confirmar
-    la oportunidad.
+  categoria: Investigación fundamental requerida; calidad financiera observada sólida,
+    pero la evidencia del paquete es insuficiente para validar penetración, retorno
+    sobre capital y valoración intrínseca.
+  justificacion: El paquete reporta crecimiento de ingresos y FCF positivos, junto
+    con una cotización y un rango de objetivos de analistas. No aporta datos verificables
+    sobre mercado direccionable, penetración, retornos sobre capital ni múltiplos
+    que permitan concluir que la oportunidad cumple una tesis multibagger.
 comparativa_catalizadores: []
 dominio_business_quality:
-  analisis: 'Hecho: el modelo descrito combina procesamiento de pagos y servicios
-    asociados. Hechos reportados: margen bruto de 97.68% y crecimiento de ingresos
-    y FCF en FY 2026 frente a FY 2025. Inferencia: estos datos son compatibles con
-    una actividad de alto margen, pero no bastan para medir retornos sobre capital,
-    necesidades de reinversión o durabilidad de la ventaja competitiva.'
-  rating: Alta calidad operativa potencial; validación incompleta
+  analisis: El modelo descrito incluye VisaNet, procesamiento de transacciones, productos
+    de pago y servicios de movimiento de dinero. Para TTM terminado 2026-09-30, Stock
+    Analysis reporta margen bruto de 97,68%, FCF de 22.057 millones en la unidad reportada
+    por el proveedor e ingresos de 45.903 millones en esa misma serie; el paquete
+    no aporta una unidad explícita para todas las series financieras ni datos de capital
+    invertido, por lo que no se infieren retornos sobre capital. Tampoco hay evidencia
+    suficiente para evaluar reinversión, penetración o erosión del moat.
+  rating: Calidad financiera observada favorable; ventaja competitiva y retornos sobre
+    capital no evaluables con esta evidencia.
 dominio_catalizadores:
-- analisis: Los ingresos reportados aumentaron de 32,653 en FY 2023 a 45,903 en FY
-    2026; el paquete no proporciona guía futura.
-  catalizador: Crecimiento de ingresos
-- analisis: El FCF reportado subió de 21,577 en FY 2025 a 22,057 en FY 2026; su continuidad
-    es un hito a contrastar con próximos períodos.
-  catalizador: Generación de FCF
-- analisis: El resumen describe Visa Direct, tokenización y servicios de procesamiento;
-    no cuantifica su contribución actual ni su crecimiento.
-  catalizador: Ampliación de servicios
+- analisis: Los ingresos reportados aumentaron de 40.000 en FY 2025 a 45.903 en FY
+    2026; el paquete no proporciona orientación futura.
+  catalizador: Continuidad del crecimiento de ingresos
+- analisis: El FCF reportado aumentó de 21.577 en FY 2025 a 22.057 en FY 2026; la
+    tasa de crecimiento informada para TTM fue 2,23%.
+  catalizador: Evolución de la generación de FCF
+- analisis: Datos futuros sobre volúmenes, precios, cuota o retención podrían permitir
+    evaluar la resiliencia de la red, pero no están incluidos en el paquete.
+  catalizador: Validación futura de la ventaja competitiva
 dominio_esg_supply_chain: {}
 dominio_financial_health: {}
 dominio_growth: {}
 dominio_management: {}
 dominio_riesgos:
-- analisis: El modelo descrito depende de una red de pagos, pero el paquete no aporta
-    cuotas, tendencias de volumen ni evidencia cuantificada de sustitución por alternativas.
-  riesgo: Competencia y sustitución
-- analisis: El paquete no cuantifica exposición regulatoria, litigios ni su impacto
-    financiero; son preguntas abiertas para la diligencia.
-  riesgo: Regulación y litigios
-- analisis: La cobertura de intereses aparece como 0 en StockAnalysis para TTM al
-    2026-09-30, dato que requiere verificación antes de interpretarse económicamente.
-  riesgo: Calidad de algunas métricas
-- analisis: El current ratio reportado es 0.97 y el net cash reportado es negativo
-    en el período más reciente; faltan elementos para evaluar necesidades de capital
-    y vencimientos.
-  riesgo: Capital y liquidez
+- analisis: El paquete no contiene datos de cuota, penetración, alternativas competitivas
+    ni evolución de tarifas; no puede determinarse la intensidad ni la dirección de
+    este riesgo.
+  riesgo: Erosión competitiva o cambios en la estructura de pagos
+- analisis: El precio y el rango de objetivos de analistas son observaciones de mercado,
+    pero faltan múltiplos, previsiones y un método de valoración defendible.
+  riesgo: Riesgo de valoración
+- analisis: La cobertura de intereses aparece como 0 en Stock Analysis para TTM terminado
+    2026-09-30; el paquete no aporta EBIT e interés verificables por separado para
+    validar ese dato.
+  riesgo: Riesgo de calidad de datos de cobertura financiera
+- analisis: No se proporcionan historial de acciones diluidas ni datos suficientes
+    de recompras, adquisiciones o inversión para evaluar dilución y asignación de
+    capital.
+  riesgo: Asignación de capital y dilución no verificables
 error_mercado:
-  catalizador_cambio: La evidencia futura sobre ingresos, FCF y evolución de los riesgos
-    de regulación, competencia y pagos alternativos podría confirmar o debilitar esa
-    expectativa; el paquete no fecha hitos concretos.
-  conclusion_error_valoracion: 'No se valida un error de valoración: el rango de analistas
-    es una referencia observada, no una estimación intrínseca, y faltan múltiplos
+  catalizador_cambio: Una actualización verificable sobre crecimiento, FCF o resultados
+    de Visa podría cambiar la lectura, pero el paquete no identifica fechas de resultados
+    ni catalizadores corporativos concretos.
+  conclusion_error_valoracion: 'No validado: el precio y los objetivos observados
+    no bastan para establecer un error de valoración sin expectativas de negocio comparables
     y un método de valoración con inputs fechados.'
-  consenso_actual: El resumen recoge un precio de USD 413.59 al 2026-10-30 y un consenso
-    de precio objetivo de USD 450.96, con rango de USD 330 a USD 500 observado el
-    2026-11-20.
-  hipotesis_contraria: 'Inferencia: la expectativa de continuidad del crecimiento
-    podría estar incorporada en el precio, mientras que los datos disponibles no permiten
-    cuantificar la valoración ni probar cuánto crecimiento exige.'
-  razonamiento: La evidencia disponible combina crecimiento de ingresos y FCF con
-    objetivos de analistas superiores e inferiores a la cotización observada. No permite
-    determinar qué expectativas de negocio están implícitas ni comparar el precio
-    con valor intrínseco.
-generated_at: '2026-11-20T20:37:30.249808-03:00'
+  consenso_actual: El precio observado es USD 425,36 al 2026-12-01; el objetivo medio
+    y mediano de analistas es USD 454,10, con rango USD 330–500, observado el 2026-12-02.
+    Son referencias de mercado, no estimaciones de valor intrínseco.
+  hipotesis_contraria: La persistencia de crecimiento de ingresos y FCF podría respaldar
+    resultados mejores que los implícitos en el extremo bajo del rango; el paquete
+    no permite determinar si el consenso subestima ese potencial.
+  razonamiento: Los ingresos TTM reportados aumentaron frente a FY 2025 y el FCF TTM
+    fue positivo, pero el crecimiento de FCF informado fue 2,23%. No hay estimaciones
+    de consenso de ingresos o beneficios ni valoración intrínseca en la evidencia
+    financiera proporcionada.
+generated_at: '2026-12-02T13:19:29.685519-03:00'
 integridad_tesis: {}
 opinion_valoracion: ''
 opp_id: OPP-MB-V
@@ -105,11 +138,11 @@ prompt_inputs:
   insider_ownership: 0
   name: Visa Inc.
   operating_margin: 66.31
-  pe_ratio: 33.11
+  pe_ratio: 35.25
   products: ''
   revenue: 45900000000.0
   revenue_growth: 14.76
-  roic: 56.45
+  roic: 56.6
   sector: Financial Services
   ticker: V
 ratios_investigados:
@@ -118,7 +151,7 @@ ratios_investigados:
   metric: revenue_cagr_3y_pct
   period_end: '2026-09-30'
   sources:
-  - name: StockAnalysis
+  - name: Stock Analysis
     url: https://stockanalysis.com/stocks/v/financials/
   status: unavailable
   unit: percent
@@ -128,7 +161,7 @@ ratios_investigados:
   metric: fcf_growth_pct
   period_end: '2026-09-30'
   sources:
-  - name: StockAnalysis
+  - name: Stock Analysis
     url: https://stockanalysis.com/stocks/v/financials/
   status: unavailable
   unit: percent
@@ -138,39 +171,38 @@ ratios_investigados:
   metric: fcf_conversion_pct
   period_end: '2026-09-30'
   sources:
-  - name: StockAnalysis
+  - name: Stock Analysis
+    url: https://stockanalysis.com/stocks/V/statistics/
+  - name: Stock Analysis
     url: https://stockanalysis.com/stocks/v/financials/
   status: unavailable
   unit: percent
   value: null
-- formula: (total_debt - cash_and_equivalents) / EBITDA
-  inputs:
-    net_cash_history:
-      period: Current
-      period_end: '2026-09-30'
-      value: -8872.0
-  limitations: Falta EBITDA entre los campos permitidos para este ratio; no se deriva
-    un EBITDA ni se combina con cifras de unidad monetaria no verificada.
+- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
+    a sus inputs de evidencia.
   metric: net_debt_ebitda
   period_end: '2026-09-30'
   sources:
-  - name: StockAnalysis
+  - limitation: La observación de net_cash no especifica unidad.
+    name: Stock Analysis
     url: https://stockanalysis.com/stocks/v/financials/
+  - limitation: EBITDA está reportado para TTM, pero no se especifica su unidad en
+      la observación.
+    name: Stock Analysis
+    url: https://stockanalysis.com/stocks/V/statistics/
   status: unavailable
   unit: x
   value: null
 - formula: (diluted_shares_t / diluted_shares_t-1) - 1
   inputs:
-    shares_outstanding:
-      period: TTM
-      period_end: '2026-09-30'
-      value: 1890000000.0
-  limitations: Sólo hay un dato de acciones en circulación; falta una observación
-    comparable de un período anterior o una serie de acciones diluidas.
+    shares_outstanding: 1890000000
+  limitations: Sólo hay un dato de acciones en circulación para TTM terminado 2026-09-30;
+    falta el valor comparable del período anterior y no se proporciona historial de
+    acciones diluidas.
   metric: dilution_yoy_pct
   period_end: '2026-09-30'
   sources:
-  - name: StockAnalysis
+  - name: Stock Analysis
     url: https://stockanalysis.com/stocks/V/statistics/
   status: unavailable
   unit: percent
@@ -206,7 +238,7 @@ ratios_investigados:
   unit: percent
   value: null
 research_input_snapshot:
-  analysis_as_of_date: '2026-11-20'
+  analysis_as_of_date: '2026-12-02'
   business_model: Visa Inc. operates as a payments technology company in the United
     States and internationally. It operates VisaNet, a transaction processing network
     that enables authorization, clearing, and settlement of payment transactions.
@@ -224,13 +256,335 @@ research_input_snapshot:
     in 1958 and is headquartered in San Francisco, California.
   capital_allocation: N/A
   ceo_tenure: 0
-  current_price: 413.5899963378906
-  current_price_as_of_date: '2026-10-30'
+  current_price: 425.3599853515625
+  current_price_as_of_date: '2026-12-01'
   current_price_source: yfinance
   debt_maturity_profile: N/A
   debt_to_equity: 0.64
   excess_return_roic_wacc: null
-  existing_wiki: ''
+  existing_wiki: '## 1. Visión General de la Compañía
+
+
+    Visa Inc. (V) opera una red global de pagos que conecta titulares de tarjetas,
+    comercios, instituciones financieras y otras entidades. Su actividad incluye infraestructura,
+    estándares y herramientas de seguridad para pagos; entre sus productos figura
+    VisaNet, que facilita la autorización, compensación y liquidación de transacciones.
+
+
+    La compañía pertenece al sector de tecnología de pagos y servicios financieros.
+    Su modelo se basa en operar la red y ofrecer servicios de procesamiento y movimiento
+    de dinero. La información disponible describe una presencia internacional, pero
+    no detalla la distribución geográfica de ingresos, operaciones o exposición por
+    mercado.
+
+
+    Empresas relacionadas del sector y del ecosistema financiero incluyen [[MA]],
+    [[AXP]], [[JPM]], [[C]], [[HSBC]], [[IBN]], [[ING]], [[ITUB]], [[BSBR]], [[KB]]
+    y [[LYG]]. La evidencia suministrada no cuantifica directamente la competencia
+    entre Visa y cada una de estas compañías.
+
+
+    ## 2. Modelo de Negocio y Posición Competitiva
+
+
+    Visa conecta consumidores y titulares de tarjetas con comercios, vendedores e
+    instituciones financieras. Sus principales productos descritos son:
+
+
+    - **VisaNet:** autorización, compensación y liquidación de transacciones.
+
+    - **Redes y marcas de tarjetas:** tarjetas de crédito, débito y prepago.
+
+    - **Servicios asociados:** procesamiento, seguridad y movimiento de dinero.
+
+
+    Los principales drivers de ingresos que cabe investigar son la actividad y el
+    volumen de pagos procesados, la adopción de pagos electrónicos y la utilización
+    de servicios asociados. El paquete no incluye volúmenes, penetración por mercado
+    ni contribución económica por producto, por lo que no permite desglosar ni cuantificar
+    estos drivers.
+
+
+    **Moat y posición competitiva.** El análisis AOIF clasifica el moat como amplio
+    y la posición competitiva como líder. La explicación propuesta es la combinación
+    de efectos de red entre titulares, comercios e instituciones, aceptación internacional,
+    escala y servicios asociados. Estas valoraciones son conclusiones del análisis
+    recibido; el paquete no aporta datos de cuota de mercado, volúmenes relativos
+    ni tendencias de aceptación que permitan verificarlas de forma independiente.
+
+
+    **Dinámica de la industria.** La digitalización, el comercio electrónico y la
+    migración desde efectivo y cheques pueden favorecer la demanda de redes de pago.
+    En sentido contrario, redes alternativas, pagos instantáneos, billeteras y otras
+    soluciones podrían reducir la dependencia de la red tradicional. El impacto neto
+    y la exposición específica de Visa no están cuantificados.
+
+
+    ## 3. Perfil Financiero
+
+
+    Las cifras y métricas siguientes proceden de los inputs de investigación. No se
+    incluyen referencias explícitas a estados financieros o fuentes originales; deben
+    validarse el período, la definición y la comparabilidad antes de utilizarlas en
+    una valoración.
+
+
+    | Métrica | Dato reportado | Período / fecha | Observación |
+
+    |---|---:|---|---|
+
+    | Ingresos | 32,653 | FY 2023 | Unidad no especificada en el paquete |
+
+    | Ingresos | 45,903 | FY 2026 | Unidad no especificada en el paquete |
+
+    | Crecimiento de ingresos | 14.76% | Período no precisado en AOIF | Período y
+    cálculo pendientes de verificación |
+
+    | Margen bruto | 97.68% | Período no precisado en DDD | Definición, período y
+    fuente no identificados |
+
+    | Margen operativo | 66.31% | Período no precisado en AOIF | Período y comparabilidad
+    pendientes de validación |
+
+    | ROIC | 56.45% | Período no precisado en AOIF | Base de cálculo y período pendientes
+    de validación |
+
+    | FCF | 21,577 | FY 2025 | Unidad no especificada |
+
+    | FCF | 22,057 | FY 2026 | Unidad no especificada |
+
+    | Current ratio | 0.97x | 2026-09-30 | DDD indica que no queda por debajo del
+    umbral de 0.5x |
+
+    | PER | 33.11x | Sin fecha especificada | Métrica reportada por AOIF |
+
+    | EV/EBITDA | 24.31x | Sin fecha especificada | Métrica reportada por AOIF |
+
+    | FCF yield | 0 | Sin fecha especificada | No se aportan inputs que permitan verificar
+    el cálculo |
+
+
+    El DDD recoge crecimiento de ingresos entre FY 2023 y FY 2026 y un aumento de
+    FCF entre FY 2025 y FY 2026. Sin embargo, los cálculos de CAGR de ingresos y crecimiento
+    de FCF fueron marcados como no disponibles por falta de referencias explícitas
+    a sus inputs. Tampoco se aportan cifras de flujo de caja operativo, inversiones
+    ni una serie comparable de acciones para evaluar conversión a FCF, reinversión
+    o dilución.
+
+
+    **Estructura de capital:** la información disponible es insuficiente para describir
+    deuda, vencimientos, liquidez integral, recompras o evolución del número de acciones.
+    El current ratio reportado es 0.97x al 2026-09-30.
+
+
+    ## 4. Management y Gobierno Corporativo
+
+
+    El análisis AOIF califica la calidad del management como buena, la asignación
+    de capital como creadora de valor y la alineación de insiders como moderada. El
+    paquete no aporta nombres, historial de ejecución, remuneración, tenencia accionaria,
+    compras o ventas de insiders ni datos sobre la composición e independencia del
+    board.
+
+
+    Estas calificaciones deben tratarse como evaluaciones del análisis recibido, no
+    como hechos verificables con la evidencia disponible. Para evaluar la asignación
+    de capital hacen falta datos sobre adquisiciones, inversión orgánica, dividendos,
+    recompras y retornos obtenidos sobre el capital reinvertido.
+
+
+    ## 5. Tesis de Inversión
+
+
+    **Caso alcista — hipótesis sujeta a validación:**
+
+
+    - La red conecta múltiples grupos de usuarios y presta servicios de procesamiento
+    y seguridad. Si la escala y la aceptación generan efectos de red sostenibles,
+    podrían favorecer la continuidad del negocio y la posición competitiva.
+
+    - Los datos reportados muestran ingresos de 32,653 en FY 2023 y 45,903 en FY 2026,
+    así como FCF de 21,577 en FY 2025 y 22,057 en FY 2026. Estas cifras son compatibles
+    con expansión del negocio y generación de caja, pero no prueban por sí solas la
+    calidad del crecimiento ni los retornos sobre capital.
+
+    - La digitalización, el comercio electrónico y el desplazamiento del efectivo
+    y los cheques podrían respaldar la actividad de pagos electrónicos, según el análisis
+    AOIF.
+
+    - El análisis AOIF reporta margen operativo de 66.31% y ROIC de 56.45%. Si se
+    validan períodos, definiciones y fuentes, serían indicadores relevantes de rentabilidad;
+    el paquete actual no permite confirmarlos independientemente.
+
+
+    El DDD asigna un score general de 58 y califica la calidad operativa potencial
+    como alta, aunque con validación incompleta. También clasifica la oportunidad
+    como de investigación fundamental requerida, no como una tesis multibagger validada.
+    La evidencia disponible no demuestra retornos futuros ni establece un valor intrínseco.
+
+
+    ## 6. Riesgos y Contra-Tesis
+
+
+    - **Competencia y sustitución:** pagos instantáneos, billeteras, redes alternativas
+    u otras soluciones podrían reducir la dependencia de la red. El paquete no cuantifica
+    cuotas, volumen ni sustitución efectiva.
+
+    - **Regulación y litigios:** cambios regulatorios, límites a tarifas o intercambios,
+    y litigios podrían reducir ingresos o flexibilidad comercial. AOIF califica este
+    riesgo como de impacto alto y probabilidad media, sin aportar cuantificación financiera.
+
+    - **Crecimiento y FCF:** una caída sostenida de ingresos o FCF que contradiga
+    la expansión histórica reportada debilitaría la tesis.
+
+    - **Calidad de las métricas:** faltan fuentes, definiciones y períodos comparables
+    para varias métricas financieras. Un error de período o cálculo podría alterar
+    la evaluación de crecimiento, rentabilidad y valoración.
+
+    - **Retornos sobre reinversión:** el crecimiento de ingresos o FCF no demuestra
+    por sí mismo retornos atractivos sobre el capital reinvertido ni cuánto capital
+    exige el crecimiento.
+
+    - **Expectativas incorporadas en el precio:** el DDD plantea como hipótesis que
+    el mercado podría ya descontar la continuidad del crecimiento. No se aporta un
+    análisis independiente que pruebe que existe un error de valoración.
+
+
+    **Falsadores definidos en el DDD:**
+
+
+    1. Una caída sostenida de ingresos o FCF que contradiga la expansión histórica
+    reportada.
+
+    2. Evidencia verificable de pérdida de competitividad, deterioro de márgenes o
+    sustitución relevante de la red.
+
+
+    ## 7. Catalizadores y Timeline
+
+
+    | Fecha esperada | Evento o hito | Impacto potencial | Estado de evidencia |
+
+    |---|---|---|---|
+
+    | Próximos períodos de reporte; fecha no especificada | Evolución de ingresos
+    | Confirmar o debilitar la continuidad del crecimiento observado | DDD identifica
+    el crecimiento como catalizador, pero no incluye guía futura ni fechas de resultados
+    |
+
+    | Próximos períodos de reporte; fecha no especificada | Evolución del FCF | Evaluar
+    la continuidad de la generación de caja y contrastar su calidad con las inversiones
+    requeridas | DDD señala el FCF como hito a contrastar; no hay guía ni calendario
+    |
+
+    | Seguimiento continuo; sin fecha concreta | Regulación, litigios y límites a
+    tarifas o intercambios | Un deterioro podría presionar ingresos o flexibilidad
+    comercial | Riesgo identificado por AOIF; impacto financiero sin cuantificar |
+
+    | Seguimiento continuo; sin fecha concreta | Adopción de pagos alternativos, pagos
+    instantáneos y billeteras | Medir si complementan la red o sustituyen transacciones
+    relevantes | Riesgo identificado por AOIF y DDD; sin datos de penetración o volumen
+    |
+
+
+    **Referencias de mercado incluidas en el DDD:** precio de USD 413.59 al 2026-10-30
+    y consenso de precio objetivo de USD 450.96, con un rango cuyo detalle completo
+    no está disponible en el paquete. Estos datos son referencias observadas, no una
+    valoración intrínseca. El análisis de escenarios del DDD fija, al 2026-11-20 y
+    para el horizonte 2027-11-20, USD 330 en el escenario bajista y USD 500 en el
+    alcista; ambos se anclan a extremos del rango de objetivos de analistas y no a
+    una valoración propia.
+
+
+    ## 8. Marco de Valoración
+
+
+    No es posible estimar un valor intrínseco con la información facilitada. AOIF
+    indica que faltan precio de referencia, flujos de caja proyectados y supuestos
+    de crecimiento. Además, el FCF yield reportado como 0 no cuenta con inputs verificables
+    y las métricas financieras disponibles requieren validación.
+
+
+    **Metodología apropiada para una investigación posterior:**
+
+
+    - **DCF basado en FCF:** proyectar ingresos, márgenes, impuestos, inversión y
+    capital de trabajo, con supuestos explícitos de crecimiento y descuento.
+
+    - **Retorno sobre capital reinvertido:** evaluar cuánto capital requiere el crecimiento
+    y qué retornos genera, para distinguir expansión rentable de crecimiento sin creación
+    de valor.
+
+    - **Múltiplos comparables:** usar PER y EV/EBITDA solo después de confirmar período,
+    definiciones y comparabilidad. [[MA]] puede investigarse como referencia del sector,
+    sin asumir que sea directamente comparable.
+
+    - **Sensibilidad:** variar crecimiento de ingresos y FCF, márgenes, reinversión,
+    tasa de descuento y múltiplo terminal. No hay datos suficientes para asignar rangos
+    fundamentados a esos supuestos.
+
+
+    AOIF califica el margen de seguridad como insuficiente. El rango de objetivos
+    de analistas y los escenarios de USD 330–500 recogidos en el DDD no deben interpretarse
+    como estimaciones de valor intrínseco.
+
+
+    ## 9. Preguntas Abiertas y Agenda de Investigación
+
+
+    1. ¿Cuál es la penetración de Visa por mercado, el volumen procesado y la contribución
+    económica de los servicios de valor añadido?
+
+    2. ¿Qué retornos obtiene Visa sobre el capital reinvertido y qué nivel de inversión
+    requiere el crecimiento?
+
+    3. ¿Cuáles son las fuentes originales, unidades, períodos y definiciones de los
+    ingresos, FCF, margen bruto, margen operativo y ROIC reportados?
+
+    4. ¿Cómo se calculó el FCF y cuáles son el flujo de caja operativo y las inversiones
+    correspondientes?
+
+    5. ¿Qué evolución presentan la deuda, los vencimientos, las recompras, los dividendos
+    y el número de acciones?
+
+    6. ¿Qué tendencias muestran los volúmenes, cuotas y métricas de sustitución frente
+    a redes alternativas, pagos instantáneos y billeteras?
+
+    7. ¿Qué exposición concreta existe a regulación, litigios y límites a tarifas
+    o intercambios, y cuál sería su impacto financiero?
+
+    8. ¿Qué guía futura ha proporcionado la compañía y qué fechas corresponden a los
+    próximos resultados y eventos relevantes?
+
+    9. ¿Cuál es la remuneración del management, cuánto poseen los insiders y cómo
+    está compuesto el board?
+
+    10. ¿Qué supuestos explican las métricas de valoración reportadas —PER, EV/EBITDA
+    y FCF yield— y a qué fecha corresponden?
+
+
+    **Siguiente paso de investigación:** verificar los estados financieros y las métricas
+    operativas con fuentes primarias; después, construir una serie histórica comparable
+    de ingresos, volúmenes, márgenes, FCF, inversión y acciones para evaluar crecimiento,
+    retornos sobre reinversión y valoración.
+
+
+    ---
+
+
+    ## Related Companies
+
+
+    - **Same Sector**: [[AEG|Aegon Ltd.]], [[AIG|American International Group, Inc.]],
+    [[AXP|American Express Company]], [[BSBR|Banco Santander (Brasil) S.A.]], [[BX|Blackstone
+    Inc.]], [[C|Citigroup Inc.]], [[HSBC|HSBC Holdings plc]], [[IBN|ICICI Bank Limited]],
+    [[ING|ING Groep N.V.]], [[ITUB|Itaú Unibanco Holding S.A.]], [[JPM|JPMorgan Chase
+    & Co.]], [[KB|KB Financial Group Inc.]], [[LYG|Lloyds Banking Group plc]], [[MA|Mastercard
+    Incorporated]], [[MFG|Mizuho Financial Group, Inc.]], [[MUFG|Mitsubishi UFJ Financial
+    Group, Inc.]], [[NMR|Nomura Holdings, Inc.]], [[SAN|Banco Santander, S.A.]], [[SPGI|S&P
+    Global Inc.]], [[USB|U.S. Bancorp]]
+
+    - **Same Industry**: [[AXP|American Express Company]], [[MA|Mastercard Incorporated]]'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": null, "field_sources": {"analyst_consensus":
     ["stockanalysis.com"], "beta_5y": ["stockanalysis.com"], "capex_history": ["stockanalysis.com"],
@@ -265,7 +619,7 @@ research_input_snapshot:
     ["stockanalysis.com"], "shares_outstanding": ["stockanalysis.com"], "short_pct_of_float":
     ["stockanalysis.com"], "short_ratio": ["stockanalysis.com"], "total_debt_history":
     ["stockanalysis.com"], "volume_avg": ["stockanalysis.com"]}, "observations": {},
-    "observed_at": "2026-11-20T23:37:00.338641+00:00", "period_end": "2026-09-30",
+    "observed_at": "2026-12-02T16:18:59.843605+00:00", "period_end": "2026-09-30",
     "sources_used": ["stockanalysis.com"]}'
   geography: ''
   insider_ownership: 0
@@ -285,7 +639,7 @@ research_input_snapshot:
     its network; and issuing soluti
   revenue: 45900000000.0
   revenue_growth: 14.76
-  roic: 56.45
+  roic: 56.6
   scenario_financial_evidence:
     source_observations:
       cash_and_investments_history:
@@ -426,145 +780,148 @@ research_input_snapshot:
         unit: null
     validated_metric_observations: {}
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    500.0, "low": 330.0, "mean": 450.96, "median": 450.96, "observed_at": "2026-11-20T20:37:03.337945-03:00",
-    "sources": [{"as_of_date": "2026-11-20", "name": "stockanalysis", "observed_at":
-    "2026-11-20T20:37:03.337945-03:00", "observed_date": "2026-11-20", "target_price":
-    450.96, "url": "https://stockanalysis.com/stocks/v/forecast/"}, {"as_of_date":
-    "2026-11-20", "name": "yfinance", "observed_at": "2026-11-20T20:37:03.337945-03:00",
-    "observed_date": "2026-11-20", "target_price": 450.9562, "url": "https://finance.yahoo.com/quote/V/"}]},
-    "current_quote": {"as_of_date": "2026-10-30", "currency": "USD", "price": 413.5899963378906,
-    "sources": [{"as_of_date": "2026-10-30", "name": "yfinance", "url": "https://finance.yahoo.com/quote/V/"}]}}'
+    500.0, "low": 330.0, "mean": 454.1, "median": 454.1, "observed_at": "2026-12-02T13:19:02.824795-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T13:19:02.824795-03:00", "observed_date": "2026-12-02", "target_price":
+    454.1, "url": "https://stockanalysis.com/stocks/v/forecast/"}, {"as_of_date":
+    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T13:19:02.824795-03:00",
+    "observed_date": "2026-12-02", "target_price": 454.10422, "url": "https://finance.yahoo.com/quote/V/"}]},
+    "current_quote": {"as_of_date": "2026-12-01", "currency": "USD", "price": 425.3599853515625,
+    "sources": [{"as_of_date": "2026-12-01", "name": "yfinance", "url": "https://finance.yahoo.com/quote/V/"}]}}'
   sector: Financial Services
   ticker: V
 research_trigger:
-  discovery_snapshot_hash: 2dad84dfc6c51148d3dce178f6df80d09f297ff9ec06ab2222d093bd647657d5
+  discovery_snapshot_hash: fd1afebc672da80774cb709e68d23a07e6ef73f0741c85a207a096f42bffd653
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: 261273970b2f362f5cef315f3cf6d856d8440ae1e0d0c06a26017171f259b914
+    sha256: 62658c46d7ec02606ac5376cb6ba0f42d9309b05b2c95ce04908aee0969f1598
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   trigger_type: monthly
-  triggered_at: '2026-11-20T20:37:30.249808-03:00'
+  triggered_at: '2026-12-02T13:19:29.685519-03:00'
 resumen_ejecutivo: ''
 risk_flags:
 - metric: current_ratio
-  observation: 0.97x reportado al 2026-09-30; no queda por debajo del umbral.
-  sources:
-  - name: StockAnalysis
+  observation: 0.97 x, TTM terminado 2026-09-30; no está por debajo del umbral configurado.
+  source:
+    name: Stock Analysis
     url: https://stockanalysis.com/stocks/V/statistics/
   threshold: below 0.5
 - metric: dilution_yoy_pct
-  observation: 'No disponible: falta una serie comparable de acciones para calcular
-    la variación interanual.'
-  sources:
-  - name: StockAnalysis
+  observation: No disponible; no puede compararse con el umbral por falta de acciones
+    diluidas históricas.
+  source:
+    name: Stock Analysis
     url: https://stockanalysis.com/stocks/V/statistics/
-  threshold: above 10%
+  threshold: above 10 percent
 - metric: interest_coverage
-  observation: 0 reportado para TTM al 2026-09-30; requiere validación y no se interpreta
-    como cobertura económica confirmada.
-  sources:
-  - name: StockAnalysis
+  observation: El proveedor reporta 0 x para TTM terminado 2026-09-30; señal de datos
+    que requiere validación, no conclusión sobre cobertura real.
+  source:
+    name: Stock Analysis
     url: https://stockanalysis.com/stocks/V/statistics/
-  threshold: below 2.0x
-- metric: net_debt_ebitda
-  observation: 'No disponible: falta EBITDA compatible en los campos permitidos para
-    calcular el ratio.'
-  sources:
-  - name: StockAnalysis
-    url: https://stockanalysis.com/stocks/v/financials/
-  threshold: above 4.0x
-- metric: share_count_cagr_3y_pct
-  observation: 'No disponible: falta una serie histórica comparable de acciones en
-    circulación o acciones diluidas.'
-  sources:
-  - name: StockAnalysis
-    url: https://stockanalysis.com/stocks/V/statistics/
-  threshold: above 5%
+  threshold: below 2.0 x
 - metric: negative_fcf_runway_months
-  observation: 'No se activa el cálculo de runway: el FCF reportado para TTM al 2026-09-30
-    es positivo.'
-  sources:
-  - name: StockAnalysis
+  observation: 'No se activa: el FCF TTM reportado es positivo, aunque la unidad de
+    la observación no está especificada.'
+  source:
+    name: Stock Analysis
     url: https://stockanalysis.com/stocks/V/statistics/
-  threshold: below 12 months
+  threshold: below 12 months, sólo si FCF es negativo
+- metric: net_debt_ebitda
+  observation: Estimación condicional de 0,28 x a partir de net_cash y EBITDA; compatibilidad
+    de unidades no verificada.
+  source:
+    name: Stock Analysis
+    url: https://stockanalysis.com/stocks/v/financials/
+  threshold: above 4.0 x
+- metric: share_count_cagr_3y_pct
+  observation: No disponible; falta historial de acciones diluidas o acciones en circulación
+    para los períodos requeridos.
+  source:
+    name: Stock Analysis
+    url: https://stockanalysis.com/stocks/V/statistics/
+  threshold: above 5 percent
 scenario_analysis:
-  as_of_date: '2026-11-20'
+  as_of_date: '2026-12-02'
   currency: USD
-  horizon_date: '2027-11-20'
+  horizon_date: '2027-12-02'
   scenarios:
   - falsifiers:
-    - Un objetivo actualizado y verificable que cambie el rango observado.
-    - Evidencia financiera futura que permita valorar el negocio mediante un método
-      identificable.
+    - Un método de valoración con inputs fechados y defendibles que justifique otro
+      extremo.
+    - Evidencia financiera futura que permita sustituir la ancla observada por un
+      escenario de negocio cuantificado.
     id: BEAR
     key_assumptions:
-    - El precio objetivo bajo observado es una referencia de escenario, no una predicción
-      propia.
-    - No se dispone de supuestos publicados sobre ingresos, márgenes, múltiplos ni
-      horizonte del objetivo.
-    rationale: 'Ancla observada: extremo bajo del rango de objetivos de analistas,
-      no valoración intrínseca propia. Representa el resultado adverso relativo dentro
-      del rango publicado; la evidencia no explica qué supuestos de negocio originaron
-      ese objetivo.'
+    - Se usa el objetivo bajo de analistas como ancla de escenario, no como valor
+      intrínseco.
+    - No se dispone de previsiones operativas para justificar una valoración distinta
+      de esa ancla.
+    rationale: Ancla observada en el extremo bajo del rango de objetivos de analistas.
+      Representa el resultado desfavorable dentro del rango disponible; el paquete
+      no aporta supuestos cuantificados de negocio que permitan atribuir ese precio
+      a un deterioro específico.
     sources:
-    - as_of_date: '2026-11-20'
-      name: StockAnalysis, consenso de objetivos de analistas
+    - as_of_date: '2026-12-02'
+      name: Stock Analysis, objetivos de analistas
       url: https://stockanalysis.com/stocks/v/forecast/
-    target_price: 330.0
+    target_price: 330
   - falsifiers:
-    - Un objetivo actualizado y verificable que cambie el rango observado.
-    - Evidencia financiera futura que permita valorar el negocio mediante un método
-      identificable.
+    - Un método de valoración con inputs fechados y defendibles que justifique otro
+      extremo.
+    - Evidencia financiera futura que permita sustituir la ancla observada por un
+      escenario de negocio cuantificado.
     id: BULL
     key_assumptions:
-    - El precio objetivo alto observado es una referencia de escenario, no una predicción
-      propia.
-    - No se dispone de supuestos publicados sobre ingresos, márgenes, múltiplos ni
-      horizonte del objetivo.
-    rationale: 'Ancla observada: extremo alto del rango de objetivos de analistas,
-      no valoración intrínseca propia. Es el resultado favorable relativo dentro del
-      rango publicado; el paquete no expone los supuestos de negocio detrás de ese
-      objetivo.'
+    - Se usa el objetivo alto de analistas como ancla de escenario, no como valor
+      intrínseco.
+    - No se dispone de previsiones operativas para justificar una valoración distinta
+      de esa ancla.
+    rationale: Ancla observada en el extremo alto del rango de objetivos de analistas.
+      Representa el resultado favorable dentro del rango disponible; el paquete no
+      aporta supuestos cuantificados de negocio que permitan atribuir ese precio a
+      una expansión concreta.
     sources:
-    - as_of_date: '2026-11-20'
-      name: StockAnalysis, consenso de objetivos de analistas
+    - as_of_date: '2026-12-02'
+      name: Stock Analysis, objetivos de analistas
       url: https://stockanalysis.com/stocks/v/forecast/
-    target_price: 500.0
+    target_price: 500
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 58
+score_general: 67
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-11-20T20:37:03.337945-03:00'
+  calculado_at: '2026-12-02T13:19:02.824795-03:00'
   fuentes:
-    stockanalysis: 450.96
-    yfinance: 450.9562
-  mediana: 450.96
+    stockanalysis: 454.1
+    yfinance: 454.10422
+  mediana: 454.1
   n_fuentes: 2
-  promedio: 450.96
+  promedio: 454.1
   source_references:
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-11-20T20:37:03.337945-03:00'
-    observed_date: '2026-11-20'
-    target_price: 450.96
+    observed_at: '2026-12-02T13:19:02.824795-03:00'
+    observed_date: '2026-12-02'
+    target_price: 454.1
     url: https://stockanalysis.com/stocks/v/forecast/
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: yfinance
-    observed_at: '2026-11-20T20:37:03.337945-03:00'
-    observed_date: '2026-11-20'
-    target_price: 450.9562
+    observed_at: '2026-12-02T13:19:02.824795-03:00'
+    observed_date: '2026-12-02'
+    target_price: 454.10422
     url: https://finance.yahoo.com/quote/V/
   target_high: 500.0
   target_low: 330.0
-tesis_inversion: 'Visa opera una red de pagos y ofrece servicios de procesamiento
-  y movimiento de dinero. Inferencia: si mantiene crecimiento de ingresos y FCF, su
-  red y servicios podrían sostener la expansión del negocio; sin datos de volúmenes,
-  penetración, inversión, retornos sobre capital y competencia, la durabilidad de
-  esa expansión y su relación con la valoración siguen sin validarse.'
+tesis_inversion: Visa opera una red de procesamiento de pagos y ofrece productos y
+  servicios relacionados, según la descripción del modelo de negocio del resumen financiero.
+  La evidencia reporta crecimiento de ingresos y FCF positivo hasta 2026-09-30, pero
+  no permite medir el mercado direccionable, la penetración, el retorno sobre capital
+  ni la fortaleza o erosión de su ventaja competitiva; por ello, la tesis de crecimiento
+  de largo plazo y la valoración permanecen sin validar.
 ticker: V
 version: '3.0'

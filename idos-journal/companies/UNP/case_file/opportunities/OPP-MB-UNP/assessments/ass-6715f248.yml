@@ -1,0 +1,33 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación fundamental requerida'
+- 'Market error: No validado: el rango de analistas ofrece anclas observadas, pero
+  no demuestra por sí solo una discrepancia entre precio y valor intrínseco.'
+- 'Thesis: UNP opera un ferrocarril de carga en Estados Unidos y transporta productos
+  agrícolas, industriales, energéticos y de consumo. La evidencia disponible muestra
+  FCF TTM positivo y una mejora interanual r'
+generated_at: '2026-12-02T13:15:09.457407-03:00'
+id: ass-6715f248
+recommendation: REVIEW
+risks:
+- evidencia: El resumen describe productos y actividad ferroviaria, pero no incluye
+    cifras de mercado ni cuota.
+  riesgo: La evidencia del paquete no cuantifica mercado direccionable, participación
+    o penetración, por lo que no permite evaluar el espacio de crecimiento.
+- evidencia: El paquete incluye FCF, ingresos, deuda y EBITDA, pero no las métricas
+    operativas necesarias para vincular inversión con crecimiento.
+  riesgo: No hay datos sobre retornos sobre capital, inversión de mantenimiento o
+    crecimiento, ni resultados de iniciativas operativas; la capacidad de reinversión
+    no queda validada.
+- evidencia: StockAnalysis, período terminado el 2026-09-30; ver métricas y limitaciones
+    en ratios y risk_flags.
+  riesgo: La deuda neta reportada es negativa en la métrica net_cash y el indicador
+    de cobertura de intereses figura como cero, dato que requiere verificación antes
+    de interpretarse.
+- evidencia: El resumen y las métricas aportadas no incluyen esos datos.
+  riesgo: La evidencia no caracteriza la competencia, el poder de fijación de precios,
+    la calidad de gestión ni la asignación de capital.
+score: 68
+status: COMPLETED
+version: '3.0'

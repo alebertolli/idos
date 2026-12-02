@@ -1,0 +1,31 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación requerida; institución financiera establecida'
+- 'Market error: Hay una diferencia entre cotización y consenso observado, pero el
+  paquete no permite concluir que sea un error de valoración: faltan estimaciones
+  detalladas, valoración intrínseca e información de capital bancario.'
+- 'Thesis: La tesis a investigar es si U.S. Bancorp puede sostener crecimiento de
+  ingresos y beneficio mediante sus negocios bancarios, de pagos y servicios financieros,
+  manteniendo retornos adecuados sobre el c'
+generated_at: '2026-12-02T13:18:57.973964-03:00'
+id: ass-2d64e8ea
+recommendation: REVIEW
+risks:
+- fuente: StockAnalysis, estados financieros; FY2022–TTM al 2026-09-30.
+  riesgo: 'La serie de FCF disponible es irregular: el FCF reportado varía entre años
+    y la métrica no necesariamente describe de forma comparable la generación de caja
+    de un banco.'
+- fuente: StockAnalysis, estados financieros; Current al 2026-09-30.
+  riesgo: La deuda neta reportada es negativa en los períodos disponibles; sin EBITDA
+    válido ni métricas bancarias de capital y liquidez, no se puede interpretar mediante
+    un múltiplo convencional deuda/EBITDA.
+- fuente: No disponibles en el paquete de evidencia financiera.
+  riesgo: No hay datos suministrados sobre retornos sobre capital, calidad de activos,
+    pérdidas crediticias, capital regulatorio ni concentración de depósitos.
+- fuente: No disponibles en el paquete de evidencia financiera.
+  riesgo: Los datos entregados no permiten medir mercado direccionable, penetración,
+    cuota de mercado, moat ni erosión competitiva.
+score: 58
+status: COMPLETED
+version: '3.0'

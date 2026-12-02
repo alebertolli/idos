@@ -1,111 +1,142 @@
 ## 1. Visión General de la Compañía
 
-Vista Energy, S.A.B. de C.V. es una compañía latinoamericana de exploración y producción de petróleo y gas. Su modelo comprende la adquisición y desarrollo de derechos de exploración, perforación y terminación de pozos, producción y transporte o procesamiento de hidrocarburos mediante infraestructura propia. Sus productos principales son petróleo crudo y gas natural, vendidos a refinadoras, comercializadoras, empresas de servicios públicos y compradores industriales.
+Vista Energy, S.A.B. de C.V. es una compañía de exploración y producción de petróleo y gas, con foco principal en el desarrollo de recursos no convencionales en Vaca Muerta, Argentina. Su cadena de valor abarca la adquisición y evaluación de recursos, exploración, perforación y workover, producción, tratamiento y transporte.
 
-Opera activos productores en Argentina y México. Vaca Muerta, en la cuenca Neuquina argentina, es el principal eje de crecimiento identificado en la información disponible. La compañía está expuesta a factores comunes del sector, como los precios internacionales del crudo, los diferenciales regionales y la disponibilidad de infraestructura. Entre las compañías del sector pertinentes para comparar dinámicas y riesgos se encuentran [[YPF]], [[PBR]], [[E]], [[OXY]], [[COP]], [[CVX]] y [[XOM]].
+Sus productos principales son petróleo crudo y gas natural, vendidos a compradores y comercializadores de hidrocarburos, refinerías y otras empresas del sector energético. La actividad combina exposición al potencial de crecimiento de Vaca Muerta con riesgos propios de una operación intensiva en capital y del entorno argentino.
+
+La información disponible permite caracterizar el negocio, pero no ofrece datos suficientes sobre producción, reservas, volúmenes vendidos ni precios realizados para evaluar en detalle su desempeño operativo.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-Los ingresos dependen principalmente de los volúmenes producidos, los precios realizados del petróleo y el gas, los diferenciales regionales y la capacidad de transportar y comercializar la producción. La expansión de la producción en Vaca Muerta es un driver potencial, condicionado por la ejecución de proyectos, la productividad de los pozos y la infraestructura disponible.
+### Drivers de ingresos
 
-La evaluación recibida describe una ventaja potencial derivada de la calidad y escala de los recursos de Vaca Muerta, la experiencia operativa y la capacidad de desarrollar producción no convencional. Sin embargo, califica el moat como **estrecho** y la posición competitiva como **retadora**: la ventaja depende de la ejecución y puede verse limitada por la intensidad de capital, la ciclicidad del sector y la exposición a precios y condiciones locales. No se aportan datos comparativos suficientes para verificar la escala de esa ventaja frente a pares como [[YPF]].
+Los ingresos dependen principalmente de:
+
+- Volúmenes producidos y vendidos de petróleo y gas.
+- Precios realizados y diferenciales frente a referencias de mercado.
+- Mezcla de productos y destinos de venta.
+- Inversiones y capacidad para perforar, completar y conectar pozos.
+
+El paquete de investigación no incluye cifras desglosadas de producción, precios realizados o costos unitarios; por ello, no es posible atribuir el crecimiento de ingresos a cambios de volumen, precio o mezcla.
+
+### Moat y competencia
+
+La calidad de los recursos de Vaca Muerta y la experiencia operativa acumulada podrían generar ventajas de escala, conocimiento geológico y ejecución. La evaluación disponible caracteriza el moat como **estrecho** y la posición competitiva como **retadora**; estas valoraciones son cualitativas y no están acompañadas de comparaciones operativas con pares.
+
+La industria es intensiva en capital y está expuesta a ciclos de precios, declinación natural de los pozos y necesidades continuas de perforación e inversión. Entre las compañías del sector relevantes para comparación o análisis de riesgos se encuentran [[PBR]], [[BP]], [[COP]], [[CVX]], [[E]], [[EQNR]], [[OXY]] y [[SHEL]]. Las empresas de servicios y equipos, como [[BKR]], [[HAL]] y [[SLB]], pueden compartir exposición a la actividad de inversión, aunque sus modelos de negocio son distintos.
 
 ## 3. Perfil Financiero
 
-Los datos financieros suministrados no incluyen en todos los casos período, metodología o series históricas. Por ello, las cifras siguientes deben tratarse como indicadores reportados en el análisis, no como una serie financiera plenamente reconciliada.
+Las cifras siguientes proceden de StockAnalysis. El material disponible no especifica la moneda de los importes. El TTM al 30 de septiembre de 2026 y los ejercicios fiscales completos no son períodos directamente comparables.
 
-| Métrica | Valor informado | Período / limitación |
-|---|---:|---|
-| Crecimiento de ingresos | 84,78% | No se especifica período ni base de comparación en AOIF. |
-| CAGR de ingresos a 3 años | ≈51,4% | Inferencia del análisis DDD; no se verificó con referencias explícitas a los datos de origen. |
-| Margen operativo | 37,56% | Período no especificado. |
-| Margen bruto | >80% | Reportado en DDD; no se especifica período ni fuente directa. |
-| ROIC | 15,22% | Período y metodología no especificados. |
-| EV/EBITDA | 3,36x | Fecha y metodología no especificadas. |
-| PER | 7,37x | Fecha y metodología no especificadas. |
-| FCF yield | 0 | Período y metodología no especificados; AOIF advierte que no puede verificarse. |
-| Crecimiento de FCF FY2022–FY2023 | −88,8% | Según DDD: FCF de 210,75 en FY2022 y 23,6 en FY2023; unidad no especificada. |
-| FCF conversion | ≈83,45% | Inferencia de DDD; sin metodología o inputs explícitos suficientes para validarla. |
-| Cobertura de intereses | 0 | Indicador reportado en DDD; metodología y período no especificados. |
-| Deuda neta | Moderada / manejable | Descripción cualitativa; no se aportan saldo ni métricas detalladas. |
+| Métrica | Período | Valor reportado | Observación |
+|---|---:|---:|---|
+| Ingresos | TTM al 2026-09-30 | 4.114,0 | Período TTM; moneda no indicada en el paquete |
+| Ingresos | FY2025 | 2.474,0 | Ejercicio fiscal completo |
+| Margen bruto | TTM al 2026-09-30 | 82,46% | Reportado por el proveedor |
+| Margen bruto | FY2025 | 80,27% | Reportado por el proveedor |
+| Flujo de caja libre (FCF) | FY2024 y FY2025 | Negativo | No se incluyen importes en el paquete |
+| Flujo de caja libre (FCF) | TTM al 2026-09-30 | Positivo | No se incluye una serie comparable ni el importe |
+| Deuda total | FY2023 | 686,52 | Moneda no indicada |
+| Deuda total | 2026-09-30 | 3.725 | Dato de deuda actual reportado; moneda no indicada |
+| Razón corriente | 2026-09-30 | 0,72x | Por encima del umbral de riesgo configurado de 0,5x |
+| Cobertura de intereses | 2026-09-30 | 0x | Dato del proveedor; no se pudo verificar con EBIT y gasto por intereses |
 
-La evidencia suministrada no permite confirmar una tendencia histórica de FCF: DDD indica que años anteriores a FY2023 fueron negativos, lo que impide calcular un CAGR multianual. El crecimiento de ingresos y la rentabilidad operativa parecen positivos según los indicadores recibidos, pero su comparabilidad debe confirmarse antes de extraer conclusiones sobre la trayectoria financiera.
+**Lectura financiera:** Los datos reportados muestran ingresos y margen bruto mayores en el TTM al 30 de septiembre de 2026 que en FY2025, pero la diferencia entre períodos impide interpretar directamente esa variación como crecimiento anual comparable. El FCF fue negativo en FY2024 y FY2025 y positivo en el TTM reportado. La deuda total aumentó sustancialmente entre FY2023 y el dato al 30 de septiembre de 2026, aunque la falta de moneda, desglose y períodos comparables limita la interpretación.
 
-**Fuentes disponibles para las métricas de DDD:** Stock Analysis, sección financiera de VIST, consultada el 21 de noviembre de 2026: [stockanalysis.com/stocks/vist/financials](https://stockanalysis.com/stocks/vist/financials/). La fuente se identifica para algunas métricas, pero el material recibido no aporta referencias explícitas que permitan verificar todas las cifras ni sus períodos.
+No se dispone de información suficiente para calcular una CAGR de ingresos a tres años o una tasa de crecimiento comparable del FCF.
+
+**Fuente:** [StockAnalysis, financials](https://stockanalysis.com/stocks/vist/financials/), datos citados para FY2023, FY2024, FY2025 y TTM/actual al 2026-09-30. Indicadores de balance y cobertura: [StockAnalysis, statistics](https://stockanalysis.com/stocks/VIST/statistics/), al 2026-09-30.
 
 ## 4. Management y Gobierno Corporativo
 
-La evaluación de AOIF califica la calidad del management como **buena**, la asignación de capital como **neutral** y el alineamiento de insiders como **moderado**. Estas valoraciones son provisionales: la información disponible no incluye historial detallado de decisiones de inversión, retornos por proyecto, estructura de remuneración vinculada a resultados, tenencia accionaria de insiders ni composición del board.
+La evaluación disponible califica la calidad del management como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **moderado**. No se proporcionan nombres de ejecutivos, cifras de propiedad accionaria, esquemas de remuneración, composición del board ni información específica sobre derechos de accionistas.
 
-No hay evidencia suficiente para evaluar de manera independiente la calidad de la supervisión, los incentivos ejecutivos o la evolución de la propiedad accionaria.
+Por tanto, estas calificaciones deben considerarse preliminares y no sustituyen una revisión de los informes corporativos y de gobierno de la compañía. La información disponible tampoco permite evaluar si el crecimiento de la deuda ha financiado inversiones con retornos adecuados.
 
 ## 5. Tesis de Inversión
 
-**Caso alcista, sujeto a verificación:**
+**Tesis condicionada:** Vista podría beneficiarse del crecimiento de la producción de Vaca Muerta si convierte su expansión operativa y los márgenes reportados en generación de FCF positiva y sostenida, manteniendo controlada la deuda.
 
-- La expansión de producción en Vaca Muerta podría respaldar el crecimiento si Vista ejecuta sus planes de desarrollo y cuenta con capacidad de transporte y comercialización.
-- Los indicadores suministrados muestran crecimiento de ingresos elevado y márgenes operativos positivos; DDD también reporta un margen bruto superior al 80%. Sin período comparable ni series completas, estas cifras constituyen señales preliminares, no una tendencia confirmada.
-- El escenario base recibido contempla precios de crudo de USD 80–90 por barril, crecimiento de ingresos cercano al 50% anual y expansión de Vaca Muerta. Bajo esos supuestos, el precio objetivo de referencia es USD 94,64 a un año desde el 21 de noviembre de 2026. Se trata de un escenario aportado por el análisis, no de una valoración independiente.
-- DDD señala que un repunte sostenido del petróleo o nuevos contratos de suministro en México podrían actuar como catalizadores. No se proporcionan fechas ni evidencia de que dichos contratos estén aprobados.
+Elementos que respaldan el caso alcista, sujetos a confirmación:
 
-La tesis depende especialmente de los precios realizados, la ejecución de capital y proyectos, la conversión de resultados en FCF y la capacidad de atender los costos financieros.
+- La compañía está expuesta al desarrollo de recursos no convencionales de Vaca Muerta, y la evaluación de negocio identifica potencial de crecimiento asociado a esa actividad.
+- StockAnalysis reporta ingresos de 4.114,0 en TTM al 2026-09-30 y margen bruto de 82,46% para el mismo período. Estos datos son una señal de escala y margen reportados, pero no permiten atribuir su evolución a volumen, precio o mezcla, ni compararlos directamente con FY2025.
+- El FCF reportado pasó de negativo en FY2024 y FY2025 a positivo en el TTM al 2026-09-30. La tesis requiere que ese cambio se sostenga en períodos comparables.
+- La evaluación cualitativa señala que los recursos de Vaca Muerta y la experiencia operativa podrían aportar ventajas de escala y conocimiento geológico.
+
+La evidencia disponible no permite concluir que el crecimiento sea rentable en términos de retorno sobre capital, ni validar una ventaja competitiva durable.
 
 ## 6. Riesgos y Contra-Tesis
 
-- **Precios y diferenciales:** una caída sostenida del crudo o una ampliación de diferenciales regionales podría reducir ingresos y márgenes. Es un riesgo compartido con productores como [[YPF]], [[PBR]], [[CVX]] y [[XOM]].
-- **Cobertura de intereses:** DDD reporta un ratio de cobertura de intereses de 0, inferior al umbral de 2,0 usado en su análisis. Al no especificarse período ni metodología, el valor requiere comprobación; si se confirma, sería una señal de riesgo financiero relevante.
-- **Riesgo regulatorio y macroeconómico:** AOIF identifica como riesgo de impacto alto y probabilidad alta cambios regulatorios, restricciones a las exportaciones, controles de precios o inestabilidad macroeconómica en Argentina.
-- **Ejecución y capital:** el desarrollo de recursos no convencionales requiere inversión y depende de productividad, costos y disponibilidad de transporte. No se aportan planes de CAPEX para 2027–2029.
-- **Variabilidad del FCF:** el FCF informado cae de 210,75 en FY2022 a 23,6 en FY2023 (−88,8%, con unidad no especificada). DDD indica además que los años anteriores a FY2023 fueron negativos. Esto limita la confianza en una tesis basada en generación sostenida de caja.
-- **Dilución:** no hay datos de dilución interanual suficientes para evaluar el umbral del 10% señalado por DDD.
-- **Valoración no concluyente:** los múltiplos informados no demuestran por sí solos infravaloración, y AOIF califica el margen de seguridad como insuficiente.
+### Contra-tesis
 
-**Falsadores de la tesis:** precios del crudo sostenidamente bajos; cambios regulatorios adversos en Argentina o México; falta de crecimiento de producción frente a los supuestos del escenario; deterioro de márgenes por costos; o ausencia de mejora en la cobertura de intereses.
+El crecimiento de ingresos y los márgenes reportados podrían no traducirse en generación sostenible de caja. La deuda aumentó entre FY2023 y el dato al 2026-09-30, y el FCF fue negativo en FY2024 y FY2025. Además, la actividad depende de inversión continua y está expuesta a precios de hidrocarburos y condiciones regulatorias argentinas.
+
+El paquete no valida que la acción esté infravalorada. La cotización y los objetivos de analistas son referencias observadas, no estimaciones de valor intrínseco.
+
+### Riesgos principales
+
+- **Precios y diferenciales:** volatilidad de los precios del petróleo y el gas, y cambios en los precios realizados.
+- **Regulatorio y país:** cambios regulatorios, fiscales o de política energética en Argentina que afecten precios, exportaciones, costos o repatriación de fondos.
+- **Financiación y liquidez:** deuda reportada creciente y FCF anual negativo en FY2024 y FY2025. La razón corriente reportada fue 0,72x al 2026-09-30.
+- **Cobertura de intereses:** StockAnalysis reportó 0x al 2026-09-30, por debajo del umbral de 2x usado en el análisis; no se pudieron verificar los componentes de EBIT y gasto por intereses.
+- **Ejecución operativa:** necesidad de sostener perforación e inversión frente a la declinación natural de pozos.
+- **Calidad de la evidencia:** faltan cifras operativas y financieras desglosadas, comparables y con moneda identificada.
+
+### Falsadores de la tesis
+
+- El FCF positivo del TTM no se mantiene en períodos posteriores comparables.
+- La deuda continúa creciendo sin evidencia de retornos operativos suficientes.
+- Los datos de producción, precios realizados y costos muestran que la expansión no genera retornos adecuados sobre el capital invertido.
+- Cambios de mercado o regulatorios deterioran de forma persistente los precios realizados, la capacidad de exportación o la economía de los proyectos.
 
 ## 7. Catalizadores y Timeline
 
-No se proporcionaron fechas específicas para eventos corporativos o regulatorios. Los plazos y condiciones siguientes reflejan únicamente los escenarios recibidos; no son calendarios confirmados.
-
-| Catalizador o evento | Fecha esperada | Impacto potencial | Evidencia / condición |
+| Catalizador o evento | Fecha esperada | Impacto potencial | Estado de la evidencia |
 |---|---|---|---|
-| Expansión de producción en Vaca Muerta | Sin fecha especificada | Alto, si aumenta los volúmenes y se mantiene la economía de los pozos | Identificado como catalizador en DDD; depende de ejecución y capacidad de transporte. |
-| Repunte sostenido del precio del petróleo | Sin fecha especificada | Alto | Catalizador de DDD; el escenario base supone USD 80–90/bbl. |
-| Nuevos contratos de suministro en México | Sin fecha especificada; aprobación no confirmada | Potencialmente favorable | Mencionado como catalizador posible por DDD, sin detalles ni evidencia de aprobación. |
-| Mejora de la cobertura de intereses | Sin fecha especificada | Alto para reducir el riesgo financiero | El escenario bajista identifica una cobertura superior a 2,0 como condición que lo falsaría. |
-| Planes de CAPEX 2027–2029 | Desconocida | Determinaría el ritmo de crecimiento, necesidades de capital y perfil de caja | Pregunta abierta en DDD; no se aportaron planes. |
+| Confirmación de crecimiento de ingresos en períodos comparables | Próximos resultados financieros; fecha no proporcionada | Podría respaldar la tesis de expansión si se explica por volúmenes y se acompaña de retornos adecuados | No hay fecha de resultados ni desglose operativo en el paquete |
+| Continuidad del FCF positivo | Próximos períodos reportados; fecha no proporcionada | FCF positivo sostenido podría reducir la preocupación por la financiación y respaldar capacidad de reinversión | El último dato citado es TTM al 2026-09-30; no se aporta serie comparable |
+| Evolución de deuda y liquidez | Próximos estados financieros; fecha no proporcionada | Estabilización de deuda y mejora de liquidez reducirían el riesgo financiero | Deuda creciente según datos citados; moneda no indicada |
+| Datos verificables de producción, inversiones y retornos | Próximas divulgaciones operativas; fecha no proporcionada | Permitirían comprobar si el crecimiento de Vaca Muerta se traduce en valor económico | No se proporcionan producción, reservas, costos ni retornos |
+
+No se dispone de fechas de publicación específicas para estos eventos.
 
 ## 8. Marco de Valoración
 
-La valoración apropiada debería combinar escenarios de flujo de caja y métricas de mercado, teniendo en cuenta la ciclicidad de los precios de hidrocarburos, las necesidades de CAPEX, la deuda neta y el perfil de producción. Los múltiplos PER y EV/EBITDA pueden servir como referencias, pero no bastan para concluir que la acción está infravalorada sin comparables, fecha de corte y supuestos consistentes.
+La valoración intrínseca **no es estimable con rigor** a partir de los datos disponibles. La compañía es intensiva en capital y está expuesta a precios cíclicos, por lo que una valoración debería integrar producción, reservas, precios realizados, costos, inversión necesaria, impuestos, estructura de deuda y flujos de caja a lo largo del ciclo.
 
-AOIF informa PER de 7,37x y EV/EBITDA de 3,36x, pero no proporciona los insumos necesarios para verificar esos múltiplos o construir una valoración intrínseca independiente. También indica que el valor intrínseco no es estimable con la información disponible y que el margen de seguridad es insuficiente.
+En el análisis disponible se reportan los siguientes múltiplos: **EV/EBITDA de 3,44x**, **P/E de 8,07x** y **FCF yield de 0%**. No se indican fecha de observación, componentes ni detalles de cálculo para estos múltiplos en el material recibido. Aunque los múltiplos pueden parecer bajos, por sí solos no demuestran infravaloración ni incorporan necesariamente el riesgo de inversión, deuda, país o ciclo de precios. La evaluación disponible califica el margen de seguridad como **insuficiente**.
 
-**Escenarios recibidos (horizonte: 21 de noviembre de 2027; fecha de análisis: 21 de noviembre de 2026):**
+Como referencias de mercado, al 2026-12-02 el consenso de analistas reportaba un objetivo medio de **USD 90,86**, con rango de **USD 66,52–120,50**. Esos objetivos no constituyen una estimación independiente de valor intrínseco. En el análisis de escenarios al 2027-12-02 se utilizaron los extremos del rango como anclas:
 
-| Escenario | Precio objetivo | Supuestos principales | Limitaciones |
-|---|---:|---|---|
-| Bajista | USD 70,39 | Petróleo por debajo de USD 70/bbl durante 12 meses; producción neta no superior a 1,2 MMbbl/día; cobertura de intereses insuficiente | No se aportan fuentes para los supuestos ni se explica el método de cálculo del objetivo. |
-| Base | USD 94,64 | Petróleo entre USD 80–90/bbl; crecimiento de ingresos cercano al 50% anual; ejecución de la expansión en Vaca Muerta y FCF positivo | No se aportan fuentes para los supuestos; la persistencia del crecimiento y del FCF no está verificada. |
+| Escenario | Precio objetivo | Interpretación reportada |
+|---|---:|---|
+| Bajista | USD 66,52 | Extremo bajo de objetivos de analistas |
+| Alcista | USD 120,50 | Extremo alto de objetivos de analistas |
 
-DDD también informa un rango de precios objetivo de analistas de USD 70,39–126,58, con media de USD 94,64, frente a un precio actual indicado de USD 70,45. No se identifica la fecha o la fuente primaria de esos objetivos. La proximidad del precio actual al extremo inferior es una observación del análisis, pero por sí sola no demuestra infravaloración. Tampoco se proporcionó un escenario alcista detallado con supuestos y precio objetivo.
+No se proporcionan probabilidades ni supuestos operativos explícitos para estos escenarios. Por ello, no se debe interpretar el rango como un análisis de sensibilidad fundamental.
+
+**Metodología recomendada para una evaluación posterior:** valoración por flujo de caja descontado basada en volúmenes, precios realizados, costos, inversión de sostenimiento y crecimiento, impuestos y capital de trabajo; contrastada con múltiplos de empresas comparables como [[PBR]], [[COP]], [[CVX]] y [[OXY]], ajustando por geografía, mezcla de productos, apalancamiento y etapa de desarrollo.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cuál es la evolución histórica de las acciones diluidas y de la dilución interanual?
-2. ¿Cuáles son los planes de CAPEX para 2027–2029 y cómo se financiarán?
-3. ¿Qué período, fuente y metodología corresponden al crecimiento de ingresos de 84,78%, al margen operativo de 37,56%, al ROIC de 15,22% y a los múltiplos informados?
-4. ¿Cuál es la cobertura de intereses calculada a partir de estados financieros y cuál es su trayectoria?
-5. ¿Cuál es el saldo de deuda neta, su calendario de vencimientos, moneda, costo y exposición a tasas?
-6. ¿Qué parte del FCF de FY2022 y FY2023 es comparable y en qué unidad se reportó? ¿Cómo se reconcilian las cifras con el FCF yield informado como cero?
-7. ¿Cómo evolucionan producción, precios realizados, costos por barril, productividad de pozos y capacidad de transporte?
-8. ¿Qué hitos y calendarios sustentan la expansión de Vaca Muerta y los posibles contratos de suministro en México?
-9. ¿Qué evidencia respalda los precios objetivo de analistas y los escenarios de USD 70,39 y USD 94,64? ¿Cuál es el fundamento del extremo superior de USD 126,58?
-10. ¿Cuál es la composición del board, la tenencia de insiders y la estructura de incentivos de la dirección?
-11. ¿Cómo se compara la rentabilidad y el perfil de capital de Vista con productores regionales como [[YPF]] y [[PBR]], y con productores internacionales como [[OXY]] y [[COP]]?
+1. **Operaciones:** ¿Cuáles son la producción, las reservas, los volúmenes vendidos y su evolución por producto y mercado?
+2. **Precios y costos:** ¿Qué precios realizados y diferenciales obtiene Vista, y cuáles son sus costos unitarios de producción, transporte y tratamiento?
+3. **Inversión y retornos:** ¿Cuánto invierte en mantenimiento y crecimiento, y qué retornos operativos genera sobre el capital desplegado?
+4. **FCF:** ¿Cuáles son los importes de FCF para cada período y se mantiene positivo en períodos comparables? ¿Qué explica el cambio entre FY2025 y el TTM al 2026-09-30?
+5. **Deuda:** ¿En qué moneda están las cifras financieras? ¿Cuál es el calendario de vencimientos, costo de deuda, composición por moneda y capacidad de refinanciación?
+6. **Liquidez e intereses:** ¿Cómo se calculan la razón corriente de 0,72x y la cobertura de intereses reportada de 0x? ¿Qué muestran los componentes de EBIT y gasto financiero?
+7. **Comparabilidad:** ¿Cómo se comparan los datos TTM al 2026-09-30 con ejercicios fiscales completos y con el TTM del período anterior?
+8. **Gobierno corporativo:** ¿Quiénes integran el board y la alta dirección? ¿Qué propiedad tienen insiders y cómo se vincula la remuneración con la creación de valor?
+9. **Valoración:** ¿Cuáles son los supuestos operativos y financieros detrás de los múltiplos reportados y de los objetivos de analistas?
+10. **Entorno argentino:** ¿Qué exposición concreta tiene la compañía a cambios regulatorios, fiscales, de exportación y de repatriación de fondos?
+
+**Fuentes citadas en el material recibido:** [StockAnalysis, financials](https://stockanalysis.com/stocks/vist/financials/) y [StockAnalysis, statistics](https://stockanalysis.com/stocks/VIST/statistics/). Las evaluaciones cualitativas de negocio, moat, management y riesgos provienen del análisis de investigación proporcionado; no se adjuntaron fuentes externas adicionales para esas calificaciones.
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[BKR|Baker Hughes Company]], [[BP|BP p.l.c.]], [[COP|ConocoPhillips]], [[CVX|Chevron Corporation]], [[E|Eni S.p.A.]], [[EQNR|Equinor ASA]], [[HAL|Halliburton Company]], [[OXY|Occidental Petroleum Corporation]], [[PBR|Petróleo Brasileiro S.A. - Petrobras]], [[PSX|Phillips 66]], [[SHEL|Shell plc]], [[SLB|SLB N.V.]], [[TS|Tenaris S.A.]], [[TTE|TotalEnergies SE]], [[UGP|Ultrapar Participações S.A.]], [[XOM|ExxonMobil Holdings Corporation]], [[YPF|YPF Sociedad Anónima]]
+- **Same Sector**: [[BKR|Baker Hughes Company]], [[BP|BP p.l.c.]], [[COP|ConocoPhillips]], [[CVX|Chevron Corporation]], [[E|Eni S.p.A.]], [[EQNR|Equinor ASA]], [[GLNG|Golar LNG Limited]], [[HAL|Halliburton Company]], [[OXY|Occidental Petroleum Corporation]], [[PBR|Petróleo Brasileiro S.A. - Petrobras]], [[PSX|Phillips 66]], [[SHEL|Shell plc]], [[SLB|SLB N.V.]], [[TS|Tenaris S.A.]], [[TTE|TotalEnergies SE]], [[UGP|Ultrapar Participações S.A.]], [[XOM|ExxonMobil Holdings Corporation]], [[YPF|YPF Sociedad Anónima]]
 - **Same Industry**: [[COP|ConocoPhillips]], [[OXY|Occidental Petroleum Corporation]]

@@ -1,153 +1,109 @@
 ## 1. Visión General de la Compañía
 
-U.S. Bancorp (USB) es un holding de servicios financieros. Su actividad incluye banca de consumo, pagos y banca comercial. El modelo combina intermediación financiera —captar depósitos y financiación y asignar capital mediante préstamos— con ingresos por comisiones y otros servicios financieros.
+U.S. Bancorp (USB) es una sociedad holding de servicios financieros y una institución bancaria establecida. Su modelo combina captación de depósitos, concesión de crédito y prestación de servicios financieros. La información disponible describe actividades de banca de consumo y empresas, pagos, banca institucional, gestión de efectivo y servicios de patrimonio.
 
-Los clientes identificados incluyen consumidores, hogares y pequeñas y medianas empresas. La información disponible no especifica la distribución geográfica de las operaciones; por ello, no se describe aquí su alcance territorial.
+Sus clientes incluyen personas y hogares, pequeñas empresas y negocios. Entre los productos mencionados están cuentas corrientes, de ahorro y depósitos a plazo; préstamos tradicionales, tarjetas de crédito y financiación de arrendamientos. La geografía concreta de sus operaciones no queda detallada en los materiales de investigación.
 
-USB opera en una industria madura, intensamente regulada y competitiva. Entre las compañías del mismo sector incluidas en la wiki figuran [[JPM]], [[C]], [[HSBC]], [[ING]], [[IBN]] y [[ITUB]].
-
-**Estado de la evaluación:** investigación requerida. La información suministrada no basta para establecer una valoración intrínseca ni para verificar plenamente la calidad del negocio, la solvencia o la calidad de activos.
+El sector es maduro, regulado y expuesto a la competencia de bancos nacionales y regionales, cooperativas de crédito y proveedores de pagos. Entre las compañías relacionadas de la wiki figuran [[JPM]], [[C]], [[HSBC]], [[ING]] y [[IBN]]; en pagos, [[AXP]] y [[MA]].
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-### Actividades y fuentes de ingresos
+**Fuentes de ingresos y cadena de valor.** USB capta depósitos y obtiene otras fuentes de financiación, evalúa y origina préstamos y ofrece servicios de pagos y otros servicios financieros. La intermediación financiera y los servicios asociados son las principales fuentes de ingresos descritas. Los materiales no desglosan la contribución de cada segmento ni sus márgenes.
 
-La cadena de valor descrita comprende captación de depósitos y acceso a financiación, evaluación de crédito, asignación de capital y originación y administración de préstamos. Los productos mencionados incluyen:
+**Posición competitiva y moat.** La evaluación AOIF caracteriza a USB como líder y considera que su moat es estrecho. Entre las posibles ventajas identificadas están la franquicia bancaria, la base de depósitos, la escala operativa, las relaciones con clientes y la integración de servicios. Estas ventajas son una evaluación cualitativa del análisis recibido, no una medición independiente de cuota de mercado o rentabilidad relativa.
 
-- Cuentas corrientes, de ahorro y depósitos a plazo.
-- Préstamos tradicionales y tarjetas de crédito.
-- Financiación de arrendamientos.
-- Servicios de pagos y banca comercial.
-
-Una fuente principal de ingresos es el margen entre intereses cobrados por préstamos e intereses pagados por depósitos y otras formas de financiación. También se identifican ingresos por comisiones, aunque no se dispone de un desglose cuantitativo de sus componentes.
-
-### Posición competitiva y moat
-
-La evaluación suministrada clasifica a USB como líder, con un moat estrecho. Las ventajas potenciales descritas son escala, marca, red de distribución y relaciones con depositantes y empresas. No se aportan datos de cuota de mercado, retención de depósitos, rentabilidad por segmento ni comparación con competidores que permitan verificar esas ventajas de forma independiente.
-
-La competencia y rentabilidad dependen, entre otros factores, de las tasas de interés, el costo y la estabilidad de los depósitos y la calidad de la asignación de crédito. Los riesgos macrofinancieros y de financiación también son pertinentes para bancos comparables como [[JPM]], [[C]] y [[ING]].
+La competencia por depósitos y clientes, así como la regulación, limitan la capacidad de sostener ventajas amplias. Entre los comparables o competidores relevantes para seguimiento pueden considerarse [[JPM]], [[C]], [[KB]] y [[IBN]]. En pagos y tarjetas también son pertinentes [[AXP]] y [[MA]].
 
 ## 3. Perfil Financiero
 
-Las cifras siguientes proceden del paquete de investigación y deben interpretarse con sus limitaciones. En particular, la fuente y metodología de algunas métricas no están especificadas, y los datos TTM y de ejercicios fiscales no siempre corresponden a períodos comparables.
+Las cifras financieras se reproducen según los períodos y fuentes indicados en los materiales recibidos. No se proporcionó una serie completa que permita verificar definiciones, comparabilidad o cálculos independientes.
 
-| Métrica | Valor reportado | Período / fecha | Nota |
-|---|---:|---|---|
-| Ingresos | USD 27.886 millones | TTM terminado el 2026-09-30 | Reportado en DDD; no se incluye una serie comparable completa. |
-| Beneficio neto | USD 7.999 millones | TTM terminado el 2026-09-30 | Reportado en DDD. |
-| Ingresos | USD 25.738 millones | FY 2023 | La comparación con TTM a septiembre de 2026 no permite calcular directamente un CAGR de períodos homogéneos. |
-| Crecimiento de ingresos | 7,2% | Período no especificado | AOIF no proporciona fuente ni metodología; no se trata como una tasa verificada. |
-| Margen operativo | 39,27% | Período no especificado | AOIF; definición y adecuación al análisis bancario no especificadas. |
-| ROIC | 12,69% | Período no especificado | AOIF; metodología y comparabilidad no especificadas. |
-| PER | 10,89 | Fecha y metodología no especificadas | Dato de AOIF; no basta por sí solo para estimar valor intrínseco. |
-| Flujo de caja libre (FCF) | USD 12.938 millones | TTM terminado el 2026-09-30 | DDD advierte que la métrica y su aplicación a un banco requieren validación. |
-| FCF | USD 7.970 millones | FY 2025 | No es directamente comparable con el dato TTM anterior. |
-| Ratio corriente | 0 | TTM terminado el 2026-09-30 | Métrica corporativa genérica; no debe interpretarse como señal económica bancaria sin validar su aplicabilidad. |
-| Acciones diluidas | No disponible | — | No hay una serie comparable para medir dilución interanual. |
+| Métrica | Valor reportado | Período / observación |
+|---|---:|---|
+| Ingresos | USD 27.886 millones | TTM al 2026-09-30 |
+| Ingresos | USD 26.354 millones | FY2025 |
+| Beneficio neto | USD 7.999 millones | TTM al 2026-09-30 |
+| Beneficio neto | USD 7.194 millones | FY2025 |
+| Crecimiento de ingresos | 7,2% | Dato de entrada AOIF; período y metodología no especificados |
+| Margen operativo | 39,27% | Dato de entrada AOIF; definición y serie no proporcionadas |
+| ROIC | 12,69% | Dato de entrada AOIF; definición y serie no proporcionadas |
+| PER | 11,31 | Dato de entrada AOIF; fecha y precio de referencia no detallados |
+| Crecimiento de FCF | 31,51% | Reportado para 2026-09-30; no recalculado ni validado |
 
-**Tendencia y calidad de evidencia:** el paquete describe crecimiento de ingresos y beneficio neto, pero no incluye una serie homogénea suficiente para comprobar la tendencia ni atribuir sus causas. DDD marca como no disponibles tanto el CAGR de ingresos a tres años como el crecimiento de FCF comparable, debido a diferencias de períodos y falta de datos verificables.
+**Tendencia.** En la comparación suministrada, los ingresos y el beneficio neto TTM al 2026-09-30 superan los valores FY2025. Esto no demuestra por sí solo crecimiento estructural: son períodos de distinta duración y hace falta comprobar resultados posteriores y una comparación homogénea.
 
-**Capital y liquidez:** no se incluyen ratios de capital regulatorio, composición de financiación, liquidez ni vencimientos. El ratio corriente de cero no constituye por sí solo una medida adecuada de solvencia bancaria.
+**Flujo de caja y capital.** La fuente describe una serie de FCF irregular. AOIF advierte que el flujo de caja libre convencional puede ser poco representativo para un banco y que no es calculable con los datos proporcionados. La deuda neta aparece como negativa en los períodos mencionados, pero no se aportan datos suficientes para interpretarla junto con métricas bancarias de capital y liquidez. El current ratio reportado como 0 al 2026-09-30 no está respaldado por sus componentes y no debe interpretarse como una medida bancaria concluyente.
+
+**Fuentes:** StockAnalysis, estados financieros (FY2022–TTM al 2026-09-30, según el paquete de investigación); StockAnalysis, [estadísticas de USB](https://stockanalysis.com/stocks/USB/statistics/). AOIF, métricas de entrada sin serie de respaldo adjunta.
 
 ## 4. Management y Gobierno Corporativo
 
-La evaluación AOIF califica la calidad del management como regular, la asignación de capital como neutral y el alineamiento de insiders como débil. La información suministrada no incluye historial de resultados frente a objetivos, decisiones detalladas de capital, estructura de remuneración ni evidencia que permita auditar esas calificaciones.
+La información recibida no identifica a los integrantes del equipo directivo o del consejo, ni ofrece datos sobre su desempeño, compensación, tenencia accionaria de insiders o historial de asignación de capital. Por tanto, no es posible evaluar de manera independiente la calidad del liderazgo, los incentivos o la composición del board.
 
-No se proporcionan datos sobre insider ownership, composición del board, independencia de sus miembros, comités, sucesión ejecutiva ni remuneración. Estos aspectos permanecen sin verificar y no deben inferirse de las calificaciones cualitativas disponibles.
+AOIF califica la calidad del management como “regular”, el alineamiento de insiders como “débil” y la asignación de capital como “neutral”, pero señala que no aporta los datos necesarios para respaldar estas valoraciones. Deben tratarse como evaluaciones preliminares, no como hechos verificados.
 
 ## 5. Tesis de Inversión
 
-### Caso alcista —hipótesis por validar—
+**Hipótesis de trabajo:** USB podría sostener crecimiento de ingresos y beneficio mediante sus negocios bancarios y de servicios, apoyándose en una franquicia diversificada, relaciones con clientes, base de depósitos e integración de productos.
 
-- **Negocio diversificado:** la combinación descrita de banca de consumo, banca comercial, pagos, préstamos y comisiones podría diversificar las fuentes de ingresos. El paquete no cuantifica la contribución ni la estabilidad de cada línea.
-- **Escala y relaciones con clientes:** la escala, marca, distribución y relaciones con depositantes y empresas son ventajas potenciales identificadas por AOIF. No hay métricas comparativas que confirmen su magnitud o durabilidad.
-- **Crecimiento reportado:** DDD informa ingresos TTM de USD 27.886 millones y beneficio neto TTM de USD 7.999 millones a 2026-09-30, además de ingresos de USD 25.738 millones en FY 2023. Esto es compatible con una mejora histórica, pero la comparación no es homogénea y no demuestra por sí sola una tendencia sostenida.
-- **Expectativas de mercado:** al 2026-11-20, el rango observado de objetivos de analistas era USD 65–75, con media superior a la cotización observada de USD 59,45 al 2026-10-30. Esta diferencia es una observación de expectativas, no evidencia suficiente de infravaloración.
+**Evidencia disponible:**
 
-La tesis alcista necesitaría confirmación mediante resultados comparables, estabilidad de depósitos, control del costo de financiación, calidad de activos y capital regulatorio adecuados, y retornos sobre capital sostenibles.
+- StockAnalysis reporta ingresos TTM de USD 27.886 millones al 2026-09-30, frente a USD 26.354 millones en FY2025.
+- StockAnalysis reporta beneficio neto TTM de USD 7.999 millones al 2026-09-30, frente a USD 7.194 millones en FY2025.
+- AOIF describe una oferta que combina depósitos, préstamos, tarjetas, financiación de arrendamientos y servicios de pagos, además de banca institucional y servicios de patrimonio.
+
+Estas observaciones son consistentes con una franquicia de servicios financieros diversificada, pero no prueban que el crecimiento sea sostenible ni que genere retornos atractivos al precio de mercado. La clasificación recibida es **“investigación requerida; institución financiera establecida”** y la evaluación de calidad del negocio es **no concluyente**. La tesis sigue pendiente de validar la rentabilidad, la calidad del crédito, la estabilidad de los depósitos y el capital regulatorio.
 
 ## 6. Riesgos y Contra-Tesis
 
-### Riesgos principales
+- **Crédito:** un aumento de impagos o pérdidas en las carteras de préstamos podría reducir beneficios y capital. AOIF clasifica este riesgo como de impacto alto y probabilidad media.
+- **Margen de intereses y depósitos:** cambios en los tipos, competencia por depósitos o desajustes entre activos y pasivos podrían presionar el margen. AOIF clasifica el riesgo macro como de impacto alto y probabilidad alta.
+- **Sostenibilidad del crecimiento:** el avance observado al comparar TTM con FY2025 podría no continuar en períodos posteriores.
+- **Conversión de beneficios en caja:** el FCF reportado es irregular y su definición no está documentada. No sirve, con la información actual, como corroboración fiable de la generación de caja.
+- **Capital y liquidez:** no se proporcionan ratios regulatorios, composición de financiación ni métricas bancarias suficientes para interpretar la deuda neta o la liquidez.
+- **Competencia y regulación:** la industria madura y regulada enfrenta competencia de otros bancos, cooperativas y proveedores de pagos, incluidos actores relacionados como [[JPM]], [[C]] y [[MA]].
 
-- **Calidad crediticia:** un deterioro en préstamos de consumo, comerciales, inmobiliarios u otros segmentos podría elevar la morosidad, los castigos y las provisiones.
-- **Margen neto de intereses:** cambios en tasas, competencia por depósitos o descalces entre activos y pasivos podrían presionar la rentabilidad.
-- **Capital y solvencia:** no se aportan datos de capital regulatorio, por lo que no es posible evaluar la capacidad de absorción de pérdidas.
-- **Coste y estabilidad de la financiación:** la dependencia de depósitos y otras fuentes de financiación requiere evaluación de composición, sensibilidad a tasas y retención.
-- **Interpretación de métricas:** los ratios corporativos genéricos y el FCF no deben extrapolarse como medidas estables de solvencia, crecimiento o capacidad de reinversión de un banco.
-- **Gestión y gobierno:** las calificaciones cualitativas de management no están acompañadas de evidencia sobre incentivos, ejecución o alineamiento de largo plazo.
-
-### Contra-tesis
-
-Los datos disponibles no demuestran que el crecimiento reportado sea sostenible ni que las expectativas de analistas estén justificadas por los fundamentales. Tampoco permiten concluir que USB esté infravalorado: no se incluye una valoración fundamental independiente, información suficiente de capital regulatorio ni una evaluación de la calidad de activos.
-
-### Triggers de falsación de la tesis alcista
-
-- Resultados comparables que contradigan la continuidad del crecimiento de ingresos y beneficio neto descrito entre FY 2023 y TTM a septiembre de 2026.
-- Evidencia verificable de deterioro material de la calidad de activos o del capital regulatorio.
-- Debilitamiento sostenido del margen neto de intereses por presión sobre depósitos, financiación o rendimiento de activos.
-- Aumento material de morosidad, castigos o provisiones respecto de la evolución de la cartera, una vez obtenida una serie comparable.
+**Falsadores de la tesis:** que los períodos posteriores no confirmen la continuidad del crecimiento de ingresos y beneficio neto; o que el FCF no resulte comparable o persistente y, por tanto, no aporte respaldo a la conversión de beneficios en caja. También debilitarían la tesis un deterioro del crédito, presión persistente sobre el margen de intereses o una evolución desfavorable de depósitos y capital.
 
 ## 7. Catalizadores y Timeline
 
-| Fecha / ventana | Evento o elemento a observar | Impacto potencial | Calidad de evidencia |
-|---|---|---|---|
-| Próximos resultados financieros; fecha no proporcionada | Contrastar ingresos, beneficio neto y métricas crediticias con períodos comparables. | Podría confirmar o debilitar la hipótesis de continuidad del crecimiento. | No hay fecha concreta ni resultados futuros disponibles. |
-| Seguimiento continuo | Evolución del margen neto de intereses, costo de depósitos y composición de la financiación. | Aclararía la sensibilidad de la rentabilidad a tasas y competencia por depósitos. | Área de monitoreo identificada por AOIF; sin datos actuales detallados. |
-| Seguimiento continuo | Morosidad, castigos, provisiones y concentraciones de crédito por cartera. | Podría revelar deterioro o resiliencia de la calidad de activos. | Área de monitoreo identificada por AOIF; no se aportan series. |
-| Observación al 2026-11-20 | Objetivos de analistas entre USD 65 y USD 75. | Cambios posteriores podrían reflejar revisiones de expectativas; no constituyen un catalizador fundamental por sí solos. | Cotización comparativa reportada de USD 59,45 al 2026-10-30, en una fecha distinta. |
+| Fecha / horizonte | Evento a observar | Impacto potencial |
+|---|---|---|
+| Resultados posteriores al 2026-09-30; fecha no especificada | Verificar si continúan el crecimiento de ingresos y beneficio neto, con períodos comparables | Confirmaría o debilitaría la hipótesis de crecimiento; impacto potencial alto sobre la tesis |
+| Próximas publicaciones de resultados; fecha no especificada | Revisar calidad crediticia, impagos, pérdidas y evolución de las carteras | Aclararía el riesgo de crédito y la sostenibilidad de beneficios |
+| Próximas publicaciones de resultados; fecha no especificada | Examinar coste y composición de depósitos y margen de intereses | Determinaría si la competencia por financiación presiona la rentabilidad |
+| Próximas publicaciones regulatorias o financieras; fecha no especificada | Revisar capital regulatorio y liquidez | Ayudaría a evaluar resiliencia y capacidad de absorber pérdidas |
+| Seguimiento de la métrica de FCF; fecha no especificada | Confirmar definición, comparabilidad y persistencia del FCF publicado | Podría aclarar si aporta información útil sobre generación de caja |
 
-La diferencia entre la fecha de la cotización y la de los objetivos debe tenerse en cuenta. El paquete no identifica eventos corporativos futuros con fecha confirmada.
+No se proporcionaron fechas concretas de próximos anuncios o publicaciones. Las referencias a 2027-12-02 pertenecen al horizonte del marco de escenarios de analistas, no a un catalizador corporativo confirmado.
 
 ## 8. Marco de Valoración
 
-**Valor intrínseco:** no estimable con rigor a partir de la información disponible. AOIF informa un PER de 10,89, pero no especifica fecha, metodología ni base de beneficios; DDD señala que la evidencia no permite establecer un error de valoración.
+La información disponible no permite estimar con rigor un valor intrínseco. En particular, faltan precio de referencia explícito, beneficios normalizados, métricas bancarias de capital y rentabilidad, supuestos de pérdidas crediticias y una valoración propia sustentada.
 
-### Metodología apropiada
+Para un banco, el análisis debería priorizar beneficios normalizados y métricas bancarias pertinentes, además de la calidad del crédito, depósitos, capital y rentabilidad. No se debe tratar el FCF convencional como medida central sin aclarar su definición y utilidad para USB. EV/EBITDA y FCF yield no son interpretables con los datos recibidos; AOIF los presenta como 0, sin que ello constituya una estimación económica válida.
 
-Para una entidad bancaria, la evaluación debería priorizar métricas compatibles con el modelo financiero, por ejemplo:
+**Referencias de mercado suministradas:** el consenso de analistas reportado el 2026-12-02 es USD 68,8, con un rango de USD 65–75. El paquete también menciona una cotización observada ese día, pero no incluye aquí su valor numérico. La diferencia entre cotización y objetivos de analistas no demuestra infravaloración.
 
-- Valoración relativa mediante precio/beneficio y precio/valor contable, interpretados junto con la calidad de activos y los retornos sobre capital.
-- Análisis de rentabilidad sostenible y capital regulatorio, incluyendo la capacidad de generar retornos por encima del costo de capital.
-- Escenarios sobre margen neto de intereses, pérdidas crediticias, costo de financiación y crecimiento de préstamos y depósitos.
-
-Las métricas EV/EBITDA, FCF yield y ratio corriente no deben usarse de forma mecánica para inferir valor o solvencia bancaria; el paquete no valida su aplicabilidad en este caso.
-
-### Escenarios disponibles
-
-A 2026-11-20 se proporcionan los siguientes anclajes de escenarios para el horizonte 2027-11-20:
-
-| Escenario | Precio objetivo | Interpretación |
-|---|---:|---|
-| Bajista | USD 65 | Extremo bajo del rango de objetivos de analistas observado; no es una valoración intrínseca propia. |
-| Alcista | USD 75 | Extremo alto del rango de objetivos de analistas observado; no es una valoración intrínseca propia. |
-
-No se proporciona un escenario base ni supuestos financieros que permitan reconstruir estos objetivos. Por tanto, el rango no debe interpretarse como análisis fundamental independiente.
-
-### Sensibilidad pendiente
-
-La sensibilidad debería modelar, como mínimo, cambios en tasas, costo de depósitos, margen neto de intereses, pérdidas crediticias, crecimiento de activos y capital. Faltan los datos de entrada necesarios para cuantificarla.
+El escenario bajista de USD 65 y el alcista de USD 75 para el horizonte 2027-12-02 son extremos del rango de objetivos de analistas observados, no valores intrínsecos ni escenarios financieros propios. No permiten inferir un margen de seguridad; AOIF califica el margen de seguridad como insuficiente.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cómo evolucionan el capital regulatorio, la liquidez y la composición de financiación?
-2. ¿Cuál es la trayectoria de morosidad, castigos, provisiones y pérdidas por cartera?
-3. ¿Qué proporción de los ingresos y beneficios proviene de margen de intereses frente a comisiones y pagos?
-4. ¿Cómo evolucionan el margen neto de intereses y el costo de depósitos en períodos comparables?
-5. ¿Qué retornos sobre capital ha generado USB y qué oportunidades de reinversión sostienen el crecimiento?
-6. ¿Son comparables y verificables las cifras de ingresos y beneficio neto entre FY 2023 y TTM terminado el 2026-09-30?
-7. ¿Qué definición y metodología respaldan las métricas AOIF de crecimiento de ingresos, margen operativo, ROIC y PER?
-8. ¿Qué medidas de flujo de caja son apropiadas para evaluar a USB, y qué datos comparables las respaldan?
-9. ¿Cómo se comparan cuota de mercado, coste de financiación, calidad de activos y rentabilidad con [[JPM]], [[C]], [[HSBC]], [[ING]], [[IBN]] y [[ITUB]]?
-10. ¿Qué evidencia respalda las evaluaciones de calidad del management, asignación de capital y alineamiento de insiders? ¿Cuál es la composición del board y la estructura de incentivos?
-11. ¿Cuál es la cotización correspondiente a la fecha de los objetivos de analistas y cómo evolucionó posteriormente el consenso?
-12. ¿Qué supuestos financieros justifican los objetivos de USD 65 y USD 75 y existe una valoración independiente?
+1. ¿Qué muestran los resultados posteriores al 2026-09-30 sobre crédito, depósitos, capital regulatorio, rentabilidad y coste de financiación?
+2. ¿El crecimiento de ingresos y beneficio neto se mantiene al comparar períodos homogéneos y con una serie histórica suficiente?
+3. ¿Cómo se desglosan ingresos y beneficios entre banca de consumo, empresas, pagos, banca institucional y otros servicios?
+4. ¿Cuál es la definición de FCF usada por StockAnalysis y es comparable y económicamente informativa para un banco?
+5. ¿Qué explican la deuda neta negativa y el current ratio reportado como 0, y qué métricas bancarias resultan más adecuadas para evaluar liquidez y capital?
+6. ¿Cuál es la calidad de los activos, la evolución de impagos y la concentración de las carteras de préstamos?
+7. ¿Qué muestran los datos verificables sobre directivos, consejo, compensación, propiedad de insiders y decisiones de asignación de capital?
+8. ¿Cuál es el precio de referencia utilizado para el PER reportado de 11,31 y qué beneficios normalizados lo sustentan?
+9. ¿Cómo se compara la rentabilidad y la evolución de depósitos de USB con sus pares, incluidos [[JPM]], [[C]], [[KB]] y [[IBN]]?
 
-**Fuentes y límites:** síntesis del material de investigación DDD y AOIF proporcionado, con las fechas indicadas en cada dato. El paquete no incluye enlaces directos a fuentes primarias para la mayoría de las cifras ni citas verificables adicionales; no se han añadido datos externos.
+Hasta resolver estas preguntas, la evaluación de negocio y valoración permanece **no concluyente**, con investigación adicional necesaria antes de considerar confirmada la tesis de inversión.
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[AEG|Aegon Ltd.]], [[AIG|American International Group, Inc.]], [[AXP|American Express Company]], [[BSBR|Banco Santander (Brasil) S.A.]], [[BX|Blackstone Inc.]], [[C|Citigroup Inc.]], [[HSBC|HSBC Holdings plc]], [[IBN|ICICI Bank Limited]], [[ING|ING Groep N.V.]], [[ITUB|Itaú Unibanco Holding S.A.]], [[JPM|JPMorgan Chase & Co.]], [[KB|KB Financial Group Inc.]], [[LYG|Lloyds Banking Group plc]], [[MA|Mastercard Incorporated]], [[MFG|Mizuho Financial Group, Inc.]], [[MUFG|Mitsubishi UFJ Financial Group, Inc.]], [[NMR|Nomura Holdings, Inc.]], [[SAN|Banco Santander, S.A.]], [[SPGI|S&P Global Inc.]]
+- **Same Sector**: [[AEG|Aegon Ltd.]], [[AIG|American International Group, Inc.]], [[AXP|American Express Company]], [[BSBR|Banco Santander (Brasil) S.A.]], [[BX|Blackstone Inc.]], [[C|Citigroup Inc.]], [[HSBC|HSBC Holdings plc]], [[IBN|ICICI Bank Limited]], [[ING|ING Groep N.V.]], [[ITUB|Itaú Unibanco Holding S.A.]], [[JPM|JPMorgan Chase & Co.]], [[KB|KB Financial Group Inc.]], [[LYG|Lloyds Banking Group plc]], [[MA|Mastercard Incorporated]], [[MFG|Mizuho Financial Group, Inc.]], [[MUFG|Mitsubishi UFJ Financial Group, Inc.]], [[NMR|Nomura Holdings, Inc.]], [[SAN|Banco Santander, S.A.]], [[SPGI|S&P Global Inc.]], [[V|Visa Inc.]], [[XP|XP Inc.]]
 - **Same Industry**: [[BSBR|Banco Santander (Brasil) S.A.]], [[IBN|ICICI Bank Limited]], [[ITUB|Itaú Unibanco Holding S.A.]], [[KB|KB Financial Group Inc.]], [[LYG|Lloyds Banking Group plc]], [[MFG|Mizuho Financial Group, Inc.]]

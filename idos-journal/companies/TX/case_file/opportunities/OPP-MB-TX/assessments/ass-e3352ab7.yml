@@ -1,0 +1,26 @@
+confidence: HIGH
+engine: ResearchWorker
+findings:
+- 'Classification: moderada'
+- 'Market error: Existe una posible subvaloración al alza, aunque limitada por la
+  debilidad de la cobertura de intereses y la generación de caja.'
+- 'Thesis: Ternium podría beneficiarse de una recuperación cíclica del acero, pero
+  su capacidad de generar efectivo y cubrir sus obligaciones financieras es limitada,
+  creando una valoración sensible a la evoluci'
+generated_at: '2026-12-02T13:09:24.433408-03:00'
+id: ass-e3352ab7
+recommendation: REVIEW
+risks:
+- metric: interest_coverage
+  status: below
+  threshold: 2.0
+  value: 0
+- metric: dilution_yoy_pct
+  reason: Falta de datos de diluted shares
+  status: unavailable
+- metric: share_count_cagr_3y_pct
+  reason: No se dispone de series históricas de acciones
+  status: unavailable
+score: 79.95
+status: COMPLETED
+version: '3.0'

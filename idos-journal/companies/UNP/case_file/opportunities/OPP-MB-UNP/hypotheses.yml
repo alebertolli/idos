@@ -1,21 +1,19 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Los ingresos por transporte de mercancías del ejercicio fiscal 2027
-      crecen menos del 3% frente al ejercicio fiscal 2026.
+  - condition: El volumen anual comparable de 2027 crece menos de 2,0% frente a 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La empresa informa una caída interanual de esos ingresos para el ejercicio
-      fiscal 2027.
+  - condition: UNP no publica datos que permitan comparar los volúmenes de ambos años
+      con una metodología consistente.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Los ingresos por transporte de mercancías del ejercicio fiscal 2027 crecen menos
-    del 3% frente al ejercicio fiscal 2026.
-  - La empresa informa una caída interanual de esos ingresos para el ejercicio fiscal
-    2027.
+  - El volumen anual comparable de 2027 crece menos de 2,0% frente a 2026.
+  - UNP no publica datos que permitan comparar los volúmenes de ambos años con una
+    metodología consistente.
   horizon: medio
   id: H1-OPP-MB-UNP
   opportunity_id: OPP-MB-UNP
@@ -23,44 +21,45 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-03-31'
-    expected: 3.0
+    expected: 2.0
     met: null
-    metric: Crecimiento interanual de ingresos por transporte de mercancías
-    prediction: En los resultados del ejercicio fiscal 2027, los ingresos por transporte
-      de mercancías serán al menos un 3% superiores a los del ejercicio fiscal 2026,
-      comparados con la misma definición contable de la empresa.
-    unit: porcentaje mínimo
+    metric: Cambio interanual del volumen anual de transporte
+    prediction: El volumen anual de transporte de 2027, medido por la métrica de volumen
+      que UNP reporte de forma consistente, será al menos 2,0% superior al de 2026.
+    unit: '%'
   priority: important
   probability: 0.5
-  rationale: La operación transporta productos de varias categorías, lo que puede
-    amortiguar la debilidad de una categoría concreta. El crecimiento de ingresos
-    TTM señalado en el contexto es compatible con esta hipótesis, pero no demuestra
-    una tendencia estructural; por eso se contrasta con el ejercicio completo siguiente.
-  review_trigger: Dejar de creerla cuando UNP publique los resultados del ejercicio
-    fiscal 2027; también si una actualización de resultados de la empresa anticipa
-    que los ingresos anuales caerán frente a 2026.
+  rationale: Un ferrocarril puede elevar los volúmenes si gana tráfico, retiene clientes
+    y mantiene capacidad de servicio suficiente. La información disponible no confirma
+    que esto esté ocurriendo; la hipótesis debe contrastarse con los volúmenes reportados
+    y comparables del año base.
+  review_trigger: Dejar de creerla si los datos acumulados publicados al cierre de
+    2027 muestran que el volumen comparable no alcanza el crecimiento mínimo requerido
+    para terminar el año con un aumento de 2,0%, o si la compañía informa una ruptura
+    de comparabilidad que impida comprobarlo.
   secondary_hypotheses: []
-  statement: UNP aumentará los ingresos por transporte de mercancías en el ejercicio
-    fiscal 2027 frente a 2026, respaldado por mayor actividad y una mezcla de productos
-    diversificada.
+  statement: UNP aumentará el volumen de transporte en 2027, señal de que la demanda
+    de sus mercados y su capacidad comercial sostienen crecimiento operativo.
   status: ACTIVE
   ticker: UNP
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El índice operativo de 2027 supera al de 2026 en más de 1,0 punto porcentual.
+  - condition: El operating ratio comparable de 2027 disminuye menos de 0,5 puntos
+      porcentuales frente a 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Los ingresos aumentan, pero los gastos operativos crecen lo suficiente
-      para que el índice operativo incumpla el límite establecido.
+  - condition: La reducción observada se explica enteramente por partidas extraordinarias
+      o cambios de presentación, sin mejora comparable de los gastos operativos.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El índice operativo de 2027 supera al de 2026 en más de 1,0 punto porcentual.
-  - Los ingresos aumentan, pero los gastos operativos crecen lo suficiente para que
-    el índice operativo incumpla el límite establecido.
+  - El operating ratio comparable de 2027 disminuye menos de 0,5 puntos porcentuales
+    frente a 2026.
+  - La reducción observada se explica enteramente por partidas extraordinarias o cambios
+    de presentación, sin mejora comparable de los gastos operativos.
   horizon: medio
   id: H2-OPP-MB-UNP
   opportunity_id: OPP-MB-UNP
@@ -68,51 +67,51 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-03-31'
-    expected: 1.0
+    expected: 0.5
     met: null
-    metric: Deterioro máximo del índice operativo frente a 2026
-    prediction: El índice operativo del ejercicio fiscal 2027, calculado como gastos
-      operativos divididos por ingresos operativos y según la definición reportada
-      por UNP, no será más de 1,0 punto porcentual peor que el de 2026.
-    unit: punto porcentual
+    metric: Reducción del operating ratio anual frente a 2026
+    prediction: El operating ratio anual de 2027 será al menos 0,5 puntos porcentuales
+      inferior al de 2026, usando la definición reportada por UNP y conciliando ajustes
+      extraordinarios cuando corresponda.
+    unit: puntos porcentuales
   priority: important
   probability: 0.5
-  rationale: La conversión de ingresos en beneficios depende de controlar los costes
-    operativos. La diversificación de productos puede estabilizar la utilización de
-    la red, pero el contexto no aporta evidencia suficiente sobre eficiencia incremental;
-    la comparación del índice operativo anual permite someter esa parte de la tesis
-    a prueba.
-  review_trigger: Dejar de creerla cuando se publiquen los resultados auditados de
-    2027; antes, si UNP comunica una previsión anual que implique un deterioro superior
-    a 1,0 punto porcentual frente a 2026.
+  rationale: Una mejor utilización de locomotoras, trenes y personal puede reducir
+    los gastos operativos por dólar de ingresos. No hay información suficiente para
+    confirmar la tendencia ni para separar mejoras de productividad de efectos de
+    mezcla, por lo que se requiere verificar la métrica reportada y sus explicaciones.
+  review_trigger: Dejar de creerla si los resultados de 2027 muestran que el operating
+    ratio comparable empeora frente a 2026, o si al cierre del tercer trimestre de
+    2027 la mejora acumulada hace inalcanzable la reducción anual de 0,5 puntos porcentuales.
   secondary_hypotheses:
   - H1-OPP-MB-UNP
-  statement: 'UNP sostendrá la eficiencia de su operación mientras aumenta los ingresos
-    por transporte: el índice operativo de 2027 no se deteriorará de forma material
-    frente a 2026.'
+  statement: UNP mejorará su eficiencia operativa en 2027, reduciendo el operating
+    ratio frente a 2026 sin que el resultado dependa únicamente de cambios contables
+    o de la composición del tráfico.
   status: ACTIVE
   ticker: UNP
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El flujo de caja libre de 2027 es inferior al de 2026.
+  - condition: El FCF comparable de 2027 crece menos de 5,0% frente a 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El flujo de caja libre de 2027 crece menos del 5% frente a 2026.
+  - condition: El FCF aumenta solo por una reducción de gastos de capital que la compañía
+      identifique como temporal o insuficiente para mantener la red.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El resultado depende de una reclasificación contable que impida una
-      comparación homogénea.
+  - condition: La comparación no es verificable por cambios de definición o falta
+      de datos.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El flujo de caja libre de 2027 es inferior al de 2026.
-  - El flujo de caja libre de 2027 crece menos del 5% frente a 2026.
-  - El resultado depende de una reclasificación contable que impida una comparación
-    homogénea.
+  - El FCF comparable de 2027 crece menos de 5,0% frente a 2026.
+  - El FCF aumenta solo por una reducción de gastos de capital que la compañía identifique
+    como temporal o insuficiente para mantener la red.
+  - La comparación no es verificable por cambios de definición o falta de datos.
   horizon: medio
   id: H3-OPP-MB-UNP
   opportunity_id: OPP-MB-UNP
@@ -122,72 +121,79 @@ hypotheses:
     deadline: '2028-03-31'
     expected: 5.0
     met: null
-    metric: Crecimiento interanual del flujo de caja libre
-    prediction: 'El flujo de caja libre del ejercicio fiscal 2027 será al menos un
-      5% superior al de 2026, usando en ambos años la misma definición: flujo de caja
-      operativo menos inversiones de capital.'
-    unit: porcentaje mínimo
+    metric: Crecimiento interanual del FCF anual comparable
+    prediction: El flujo de caja libre de 2027, calculado como flujo de efectivo de
+      operaciones menos gastos de capital y con una metodología consistente, será
+      al menos 5,0% superior al de 2026.
+    unit: '%'
   priority: critical
   probability: 0.5
-  rationale: El contexto indica que el FCF TTM superó el de FY 2025 y que el FCF fue
-    positivo, pero esa comparación no prueba crecimiento sostenido ni rendimiento
-    de la reinversión. Comparar ejercicios completos consecutivos permite verificar
-    si la generación de caja se mantiene y mejora.
-  review_trigger: Dejar de creerla cuando UNP publique el flujo de caja operativo
-    y las inversiones de capital de 2027; también si una actualización corporativa
-    indica que el FCF anual de 2027 será inferior al de 2026.
+  rationale: El FCF TTM disponible al corte es positivo y su variación interanual
+    reportada es favorable, pero esos datos no demuestran que la mejora sea sostenible
+    ni aclaran las necesidades de reinversión. La hipótesis pone a prueba si la generación
+    de caja resiste un año completo y las inversiones requeridas.
+  review_trigger: Dejar de creerla si los resultados de los primeros nueve meses de
+    2027 implican que el FCF anual comparable no puede alcanzar un crecimiento de
+    5,0%, o si UNP revela necesidades de inversión diferida que invalidan la comparación.
   secondary_hypotheses:
   - H1-OPP-MB-UNP
   - H2-OPP-MB-UNP
-  statement: UNP convertirá el desempeño operativo en una generación de caja libre
-    mayor en 2027 que en 2026.
+  statement: UNP aumentará su flujo de caja libre en 2027 frente a 2026, manteniendo
+    una conversión de caja suficiente después de cubrir la inversión de capital necesaria
+    para operar y mantener la red.
   status: ACTIVE
   ticker: UNP
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de UNP iguala o queda por debajo de la del S&P
-      500 Industrials durante el periodo.
+  - condition: La rentabilidad total de UNP menos la del S&P 500 es inferior a 5 puntos
+      porcentuales en la fecha objetivo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La rentabilidad total de UNP supera la del índice por menos de 5 puntos
-      porcentuales.
+  - condition: La acción supera al índice únicamente por una ventana de comparación
+      distinta de la definida o usando precios que no correspondan al cierre del 2026-12-02
+      y del 2028-06-02.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de UNP iguala o queda por debajo de la del S&P 500 Industrials
-    durante el periodo.
-  - La rentabilidad total de UNP supera la del índice por menos de 5 puntos porcentuales.
+  - La rentabilidad total de UNP menos la del S&P 500 es inferior a 5 puntos porcentuales
+    en la fecha objetivo.
+  - La acción supera al índice únicamente por una ventana de comparación distinta
+    de la definida o usando precios que no correspondan al cierre del 2026-12-02 y
+    del 2028-06-02.
   horizon: medio
   id: H4-OPP-MB-UNP
   opportunity_id: OPP-MB-UNP
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-26'
+    deadline: '2028-06-02'
     expected: 5.0
     met: null
-    metric: Rentabilidad total relativa de UNP frente al S&P 500 Industrials
-    prediction: Desde el cierre del 2026-11-26 hasta el cierre del 2027-11-26, la
-      rentabilidad total de UNP, incluidos dividendos reinvertidos, superará la del
-      S&P 500 Industrials por al menos 5 puntos porcentuales.
-    unit: puntos porcentuales de exceso de rentabilidad
+    metric: Exceso de rentabilidad total de UNP frente al S&P 500
+    prediction: La rentabilidad total de UNP, incluidos los dividendos reinvertidos,
+      superará en al menos 5 puntos porcentuales la rentabilidad total del S&P 500
+      entre el cierre del 2026-12-02 y el cierre del 2028-06-02.
+    unit: puntos porcentuales
   priority: informational
   probability: 0.5
-  rationale: El avance de la acción a 12 meses y el FCF TTM superior al de FY 2025
-    no prueban que las expectativas del mercado subestimen el crecimiento futuro.
-    Una comparación de rentabilidad total con un índice sectorial ofrece una prueba
-    observable de desempeño relativo, aunque no demuestra por sí sola una infravaloración.
-  review_trigger: Dejar de creerla al cierre del 2027-11-26 o antes si un evento corporativo
-    material hace que la cotización deje de ser comparable con el índice durante el
-    periodo.
+  rationale: 'Una mejora verificable de volúmenes, eficiencia y FCF podría respaldar
+    expectativas de beneficios y valoración. Sin embargo, la evidencia disponible
+    no permite concluir que UNP esté infravalorada: esta es una hipótesis relativa
+    de mercado, no una afirmación de valor intrínseco, y también depende del precio
+    inicial y de las condiciones generales del mercado.'
+  review_trigger: Dejar de creerla antes de la fecha objetivo si UNP informa un deterioro
+    sostenido de volúmenes, operating ratio o FCF que invalide la tesis de mejora;
+    en todo caso, evaluar definitivamente la hipótesis el 2028-06-02.
   secondary_hypotheses:
+  - H1-OPP-MB-UNP
+  - H2-OPP-MB-UNP
   - H3-OPP-MB-UNP
-  statement: Durante los 12 meses posteriores al corte, la rentabilidad total de UNP
-    superará la del índice S&P 500 Industrials, señal de que el mercado reconocerá
-    mejor su capacidad de generar caja y sostener la operación.
+  statement: Desde el precio de cierre de UNP del 2026-12-02, la acción obtendrá una
+    rentabilidad total superior a la del S&P 500 durante los siguientes 18 meses,
+    si la mejora operativa y de caja se confirma.
   status: ACTIVE
   ticker: UNP
   version: 1
