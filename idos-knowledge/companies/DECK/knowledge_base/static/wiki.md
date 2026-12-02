@@ -1,109 +1,146 @@
 ## 1. Visión General de la Compañía
 
-Deckers Outdoor Corporation (DECK) diseña, comercializa y distribuye calzado, ropa y accesorios para uso casual y actividades de alto rendimiento. Sus marcas mencionadas en la investigación son UGG, HOKA y Teva; el análisis operativo de AOIF detalla productos de UGG y HOKA, pero no incluye información equivalente sobre Teva. [[DECK]]
+Deckers Outdoor Corporation (DECK) diseña, comercializa y distribuye calzado, ropa y accesorios para uso casual y actividades de alto rendimiento. Su cartera descrita en la investigación incluye UGG, enfocada en productos de estilo de vida, y HOKA, orientada al running, trail, senderismo, fitness y estilo de vida. También se menciona Teva, aunque no se aportan datos sobre su peso en el negocio. [AOIF; DDD]
 
-La compañía coordina el desarrollo de productos y la cadena de suministro, y fabrica principalmente mediante proveedores externos. Vende a través de canales mayoristas y de venta directa al consumidor (DTC). Atiende tanto a consumidores de productos de estilo de vida como a atletas y clientes orientados al rendimiento. La información disponible no precisa mercados geográficos actuales ni el desglose de ingresos por región. [AOIF, fecha de análisis no especificada; escenario fechado 2026-11-20]
+La cadena de valor comprende desarrollo de producto y gestión de marcas, abastecimiento y fabricación mediante proveedores externos, y distribución a través de canales mayoristas y directos al consumidor. La información disponible describe una cadena de suministro global, pero no especifica la distribución geográfica de ventas, producción ni proveedores. [AOIF; DDD]
 
-Deckers compite en categorías de consumo discrecional, donde la demanda puede variar con las tendencias, las preferencias de los consumidores y los ciclos de gasto. Para referencias de empresas relacionadas o comparables sectoriales incluidas en la wiki existente, véase [[ANF]] y [[AVY]]; estos enlaces no implican que tengan el mismo modelo de negocio.
+**Sector:** calzado, ropa y accesorios de consumo, con exposición tanto a productos de estilo de vida como a calzado de alto rendimiento. Es una industria sensible a cambios de moda, preferencias del consumidor, promociones y ciclos de demanda. [AOIF]
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-**Fuentes de ingresos y drivers.** Los ingresos proceden de la venta de calzado, ropa y accesorios, mediante canales mayoristas y DTC. El análisis identifica el desempeño de HOKA y UGG, la expansión internacional y el desarrollo del canal DTC como variables relevantes para el crecimiento. La posible expansión de HOKA en Asia-Pacífico y el crecimiento de ingresos por encima del 5% anual se presentan como hipótesis y catalizadores, no como resultados confirmados. [DDD; AOIF]
+### Drivers de ingresos
 
-**Moat y posición competitiva.** La investigación atribuye a las marcas reconocimiento, diferenciación y capacidad para generar fidelidad y apoyar la fijación de precios. AOIF caracteriza la amplitud del moat como **estrecha** y la posición competitiva como **líder**; DDD ofrece una valoración más favorable de la calidad del negocio y describe las marcas como poseedoras de un moat. Esta diferencia debe mantenerse como una evaluación cualitativa, no como un hecho establecido. [DDD; AOIF]
+- **Marcas y atractivo de producto:** UGG y HOKA son las marcas centrales descritas en la investigación. No se aportan ventas, crecimiento ni contribución al beneficio por marca; por tanto, no se puede determinar cuantitativamente qué parte del desempeño depende de cada una. [AOIF; DDD]
+- **HOKA:** su expansión internacional, incluida Asia-Pacífico, se plantea como posible motor de crecimiento, pero permanece como hipótesis sin evidencia aportada sobre avances, ventas o participación por región. [DDD]
+- **Canales:** el modelo combina distribución mayorista y canales directos. No se incluyen datos de mezcla de canales, crecimiento comparable, márgenes o rentabilidad por canal. [AOIF]
+- **Nuevos productos y categorías:** la oferta descrita abarca calzado, ropa y accesorios; no se aportan cifras para evaluar la penetración de estas categorías. [AOIF]
 
-La ventaja competitiva dependería de que las marcas conserven atractivo, de la innovación y de la ejecución en producto, marketing e inventario. La industria es sensible a tendencias y competitiva. Entre los competidores mencionados en DDD figuran [[Nike]] y [[Adidas]].
+### Moat y competencia
+
+La evaluación disponible identifica marcas reconocibles, diferenciación de producto y presencia en canales directos y mayoristas como posibles fuentes de ventaja competitiva. La amplitud del moat se califica como **estrecha**: la diferenciación de marca puede respaldar precios y demanda, pero no elimina la exposición a cambios de moda, competencia y promociones. La posición competitiva se describe como líder, sin datos de cuota de mercado que permitan verificar esa calificación de forma independiente. [AOIF]
+
+El sector es competitivo y sensible a tendencias y preferencias del consumidor. La documentación no identifica competidores directos concretos ni compara precios, cuota o márgenes. [[ANF]] forma parte del universo de compañías de consumo/sector incluido en la wiki, pero no se aporta evidencia suficiente para tratarla como competidor directo de DECK. [AOIF; Wiki existente]
 
 ## 3. Perfil Financiero
 
-Las cifras siguientes son las proporcionadas por los análisis. Como no se especifican periodos y fuentes primarias para todas las métricas, no deben interpretarse como una serie homogénea ni necesariamente comparable.
+Las métricas siguientes proceden de la investigación recibida. Salvo donde se indica una fecha, no se especifican periodo, base de cálculo ni fuente primaria; deben considerarse datos reportados en el expediente, no cifras verificadas independientemente.
 
-| Métrica | Dato reportado | Contexto y cautela |
-|---|---:|---|
-| Crecimiento de ingresos | 3,5% | TTM según DDD; la fecha exacta del periodo no está indicada. |
-| Crecimiento de ingresos | 6,34% | AOIF; periodo y fuente no especificados. Difiere del dato de DDD. |
-| Margen operativo | 26,3% | DDD; periodo exacto no especificado. |
-| Margen operativo | 23,59% | AOIF; periodo y fuente no especificados. Difiere del dato de DDD. |
-| ROIC | 71,94% | AOIF; metodología y periodo no especificados. |
-| Flujo de caja libre (FCF) | USD 1,12 mil millones | DDD lo identifica como TTM; no se aportan cálculo ni serie de flujo operativo y capex. AOIF indica que no puede validar la conversión a FCF. |
-| PER | 10,79× | AOIF; precio de referencia y fecha no especificados. |
-| EV/EBITDA | 7,49× | AOIF; fecha y componentes del cálculo no especificados. |
-| FCF yield | 0 | AOIF; AOIF aclara que no debe interpretarse como una medida validada de conversión de caja. |
+| Métrica | Valor reportado | Periodo / fecha | Observaciones |
+|---|---:|---|---|
+| Crecimiento de ingresos | 6,34% | No especificado | No se indica si es interanual, anualizado o correspondiente a otro periodo. [AOIF] |
+| Margen operativo | 23,59% | No especificado | Base temporal no especificada. [AOIF] |
+| ROIC | 71,94% | No especificado | La metodología y el periodo de cálculo no están disponibles. [AOIF] |
+| FCF | USD 1.120 millones | TTM terminado el 2026-09-30 | Dato informado por DDD; no se proporcionan flujo operativo, capex ni conciliación para comprobarlo. [DDD] |
+| Margen operativo | Descrito como observado, sin cifra adicional | No especificado | DDD no aporta el valor numérico asociado en el resumen recibido. [DDD] |
+| PER | 10,79x | No especificado | No se indica precio de referencia ni periodo de beneficios. [AOIF] |
+| EV/EBITDA | 7,49x | No especificado | No se indica fecha de cálculo ni componentes del valor empresarial. [AOIF] |
+| FCF yield | 0 | No especificado | No está claro si significa rendimiento calculado de 0% o ausencia de dato; debe verificarse antes de utilizarlo. [AOIF] |
 
-DDD califica la salud financiera como fuerte, apoyándose en el FCF y el margen operativo reportados. AOIF, en cambio, señala que faltan series para validar la conversión de caja. Por tanto, la cifra de FCF y sus implicaciones requieren verificación antes de usarse en una valoración. [DDD; AOIF]
+La tendencia financiera se califica como **estable** en AOIF, mientras que DDD caracteriza la salud financiera como **fuerte**. Sin series temporales de ingresos, márgenes, inventario, capital circulante y flujo de caja, no es posible confirmar la tendencia ni evaluar la conversión de beneficios en efectivo. AOIF señala explícitamente que faltan datos para calcular la conversión a FCF. [AOIF; DDD]
 
-**Estructura de capital:** no se aportan datos de deuda, efectivo, vencimientos ni ratios de apalancamiento. Tampoco se incluyen cifras verificables de capitalización bursátil, necesarias para reconstruir el valor empresa y comprobar el múltiplo EV/EBITDA. [DDD; AOIF]
+**Estructura de capital:** no se aportan datos de caja, deuda, vencimientos, acciones diluidas ni compromisos financieros. Tampoco se proporciona evidencia de recompras o cambios en dividendos.
 
 ## 4. Management y Gobierno Corporativo
 
-AOIF evalúa la calidad del management como **buena**, la asignación de capital como **creadora de valor** y el alineamiento de insiders como **débil**. DDD destaca la capacidad del equipo para desarrollar marcas —con HOKA como ejemplo— y mantener márgenes, sin identificar señales concretas de mala asignación de capital. Estas son valoraciones de los análisis aportados, no una revisión independiente de resultados o decisiones específicas. [DDD; AOIF]
+La evaluación de AOIF califica la calidad de management como **buena**, el alineamiento de insiders como **moderado** y la asignación de capital como **neutral**. DDD señala que no hay datos verificables suficientes sobre remuneración, participación accionaria, historial de asignación de capital, recompras o dividendos. [AOIF; DDD]
 
-No hay información sobre composición del consejo de administración, independencia de sus miembros, remuneración ejecutiva, participación accionarial de insiders ni mecanismos de incentivos. La posibilidad de recompras o aumentos de dividendos se plantea como catalizador potencial, pero no se aporta un anuncio corporativo que lo confirme. [DDD]
+No se incluyen nombres de ejecutivos, composición del consejo, independencia de los consejeros, estructura de incentivos ni métricas de remuneración. En consecuencia, la calificación de calidad no puede contrastarse aquí con información específica de gobierno corporativo.
+
+La posibilidad de que un FCF elevado financie recompras o aumentos de dividendos se presenta como hipótesis, no como una decisión anunciada o ejecutada. [DDD]
 
 ## 5. Tesis de Inversión
 
-**Caso alcista — hipótesis de inversión:** DECK podría combinar marcas reconocidas con una cartera que abarca productos de estilo de vida y rendimiento, apoyada por canales mayoristas y DTC. Si HOKA mantiene su crecimiento, la expansión internacional resulta exitosa y las marcas conservan su atractivo, los ingresos y la rentabilidad podrían sostenerse o crecer. DDD destaca márgenes operativos elevados y FCF robusto; AOIF reporta un ROIC alto. No obstante, las métricas financieras y sus periodos requieren validación. [DDD; AOIF]
+**Tesis potencial:** DECK podría combinar marcas reconocibles, diferenciación de producto y distribución mayorista/directa para sostener la demanda y generar rentabilidad. HOKA podría aportar crecimiento si mantiene su expansión y UGG podría contribuir como marca establecida de estilo de vida. La información disponible es compatible con esta tesis, pero no demuestra el desempeño relativo de cada marca ni la sostenibilidad de su crecimiento. [AOIF; DDD]
 
-La tesis contraria a la valoración de mercado propuesta por DDD es que el mercado podría estar descontando en exceso los riesgos de consumo, competencia e inventario, y subestimando la fortaleza de las marcas y la generación de caja. DDD clasifica la oportunidad como «compounder castigado» y considera que existe infravaloración. Esa conclusión es una **opinión de valoración**, no un hecho confirmado: los datos suministrados no incluyen el precio de referencia, una valoración intrínseca reproducible ni fuentes para el precio objetivo consensuado. [DDD]
+**Evidencia disponible y límites:**
 
-**Evidencia y límites:** AOIF caracteriza la posición competitiva como líder, pero el moat como estrecho; DDD considera la calidad del negocio excepcional. Las evaluaciones respaldan una hipótesis de calidad de marca, aunque no bastan por sí solas para confirmar una ventaja duradera o una infravaloración.
+- AOIF reporta crecimiento de ingresos de 6,34%, margen operativo de 23,59% y ROIC de 71,94%, pero no especifica periodos ni metodología. [AOIF]
+- DDD reporta FCF TTM de USD 1.120 millones para el periodo terminado el 2026-09-30; no se incluye conciliación financiera ni serie histórica. [DDD]
+- AOIF describe marcas diferenciadas y presencia en canales directos y mayoristas, pero califica el moat como estrecho. [AOIF]
+- La expansión de HOKA en Asia-Pacífico y el uso de caja para recompras o dividendos son catalizadores posibles, ambos con baja confianza y sin confirmación de avances concretos. [DDD]
+
+La oportunidad se clasificó como **compounder**, aunque el propio análisis advierte que la información aportada no basta para demostrar la durabilidad de la ventaja competitiva o el crecimiento compuesto. La tesis permanece activa, sin flags de deterioro irreversible identificados en el material recibido. [DDD]
 
 ## 6. Riesgos y Contra-Tesis
 
-**Caso bajista.** La demanda de productos discrecionales puede debilitarse, mientras que cambios en preferencias o tendencias pueden reducir el atractivo de UGG, HOKA u otras marcas. La competencia podría limitar el crecimiento, la capacidad de fijación de precios o los márgenes. AOIF asigna impacto alto y probabilidad media a la pérdida de atractivo de marcas y a la competencia intensa; DDD también identifica la desaceleración del gasto discrecional como riesgo de alto impacto. [DDD; AOIF]
+### Caso bajista
 
-Otros riesgos citados son la exposición de la cadena de suministro a proveedores en Asia y a materias primas como cuero y caucho. La investigación señala riesgos medioambientales y de suministro, pero no cuantifica su impacto ni describe medidas concretas de mitigación. [DDD]
+La tesis podría fallar si el atractivo de una marca o categoría disminuye, si la competencia obliga a aumentar promociones o reducir precios, o si el crecimiento de HOKA y la fortaleza de UGG no se sostienen. La exposición a tendencias de consumo y a fabricación mediante proveedores externos añade riesgos operativos y de cadena de suministro. [AOIF; DDD]
 
-**Triggers de falsación o deterioro de la tesis, según los escenarios aportados:**
+### Riesgos clave
 
-- Crecimiento de ingresos inferior a 0% durante 12–18 meses.
-- Margen operativo por debajo del 20%.
-- Estancamiento del crecimiento de HOKA o caída de sus ventas en EE. UU.
-- Aumento significativo de costes de materias primas que no pueda trasladarse a precios. [DDD]
+| Riesgo | Impacto / probabilidad reportados | Implicación |
+|---|---|---|
+| Desaceleración de demanda o cambio de preferencias | Impacto alto; probabilidad media | Menores ventas o deterioro del atractivo de una marca o línea. [DDD; AOIF] |
+| Presión competitiva y promocional | Impacto alto; probabilidad media | Menor poder de precios, participación o márgenes. [AOIF] |
+| Dependencia de marcas relevantes | No cuantificado | La falta de ventas y beneficios por marca impide medir la concentración de la tesis en UGG y HOKA. [DDD] |
+| Cadena de suministro externa y global | Riesgo señalado; magnitud no cuantificada | Posible exposición a concentración de proveedores e interrupciones. No se aportan datos de proveedores o contingencias. [DDD] |
+| Calidad y conversión del flujo de caja | Incertidumbre de datos | No se aportan flujo operativo, capex, capital circulante ni serie de FCF para comprobar su sostenibilidad. [AOIF; DDD] |
 
-DDD incluye también como señales favorables —no como resultados observados— ingresos positivos y márgenes estables durante los próximos dos trimestres, o un anuncio de recompra significativa. La materialización de estas señales no eliminaría por sí sola los riesgos competitivos o de demanda.
+**Triggers de falsación o revisión negativa:**
+
+- Desaceleración persistente de ingresos o deterioro del margen operativo en periodos posteriores.
+- Debilitamiento de la demanda o pérdida de atractivo de una marca relevante.
+- Aumento de descuentos/promociones que presione precios o percepción de marca.
+- Deterioro del ROIC o falta de conversión de beneficios en flujo de caja.
+- Evidencia de que las cifras actuales de FCF no son recurrentes o dependen de cambios temporales en capital circulante.
+
+No se aportan umbrales cuantitativos para estos triggers; deberán definirse cuando se obtengan series comparables.
 
 ## 7. Catalizadores y Timeline
 
-Las probabilidades e impactos de esta tabla son estimaciones del análisis DDD; no constituyen probabilidades objetivas ni eventos confirmados.
+No se incluyen fechas concretas de anuncios o eventos. Los horizontes siguientes son los indicados en la investigación y dependen de confirmación futura.
 
-| Catalizador | Horizonte indicado | Impacto / probabilidad reportados | Estado de la evidencia |
-|---|---|---|---|
-| Expansión de HOKA en mercados emergentes, especialmente Asia-Pacífico | Medio plazo | Impacto alto; 30% de probabilidad; confianza media | Oportunidad hipotética. No se aporta calendario ni anuncio corporativo. |
-| Crecimiento de ingresos superior al 5% anual, apoyado por nuevas líneas de HOKA y expansión DTC | Medio plazo | Impacto alto; 30% de probabilidad para el catalizador de cambio descrito | Condición hipotética para que cambie la percepción de valoración; sin fechas de lanzamiento. |
-| Recompras de acciones o aumento de dividendos con apoyo del FCF | Corto plazo | Impacto medio; 25% de probabilidad; confianza alta | Posibilidad planteada por DDD; no hay anuncio confirmado. |
+| Catalizador | Horizonte indicado | Probabilidad reportada | Impacto potencial | Estado de evidencia |
+|---|---|---:|---|---|
+| Crecimiento sostenido de HOKA y expansión internacional, incluida Asia-Pacífico | Medio plazo | 30% | Alto | Hipótesis vigente; no se aportan resultados regionales ni evidencia de avance. [DDD] |
+| Resultados sucesivos que confirmen crecimiento de ingresos y generación de caja, en especial vinculados a HOKA | Medio plazo | 30% | Alto | Catalizador condicionado a datos futuros; no hay una fecha de resultados especificada. [DDD] |
+| Recompras o aumento de dividendos respaldados por generación de caja | Corto plazo | 25% | Medio | Posibilidad no confirmada; no se aporta anuncio ni evidencia de ejecución. [DDD] |
 
-El análisis de escenarios fija como fecha de referencia el **2026-11-20** y horizonte al **2027-11-20**. Los escenarios incluyen objetivos de precio de USD 70 (bajista) y USD 137 (alcista), pero no se proporcionan fuentes ni detalle suficiente de los cálculos; deben considerarse estimaciones del análisis, no objetivos verificados. [DDD; AOIF]
+Las probabilidades son estimaciones de la investigación, no probabilidades derivadas de una metodología detallada. No deben interpretarse como fechas o compromisos de la compañía.
 
 ## 8. Marco de Valoración
 
-AOIF proporciona PER de 10,79× y EV/EBITDA de 7,49×, pero no identifica fecha, precio de referencia, capitalización bursátil ni los datos usados para construir esos múltiplos. DDD señala expresamente que faltan datos de capitalización para calcular múltiplos de valor empresa. Por ello, no es posible comprobar si las métricas son actuales o comparables. [DDD; AOIF]
+La opinión de valoración de DDD es **justa**, pero la conclusión sobre si existe un error de valoración es **incierta**. El análisis señala que las fechas de cotización y consenso no coinciden y que el rango de objetivos es amplio. [DDD]
 
-**Enfoques apropiados para una evaluación posterior:**
+| Referencia | Valor reportado | Fecha / base | Limitaciones |
+|---|---:|---|---|
+| Cotización disponible | USD 81,78 | 2026-10-30 | Fecha anterior al consenso citado. [DDD] |
+| Consenso de analistas | USD 96,98 | 2026-12-02 | No se aporta número de analistas ni metodología del consenso. [DDD] |
+| Rango de objetivos observado | USD 70–137 | No especificado | Utilizado como ancla de escenarios, no como valor intrínseco calculado. [DDD] |
+| Escenario bajista | USD 70 | Horizonte 2027-12-02 | Basado en el extremo bajo del rango de objetivos de analistas. [DDD] |
+| Escenario alcista | USD 137 | Horizonte 2027-12-02 | Basado en el extremo alto del rango de objetivos de analistas. [DDD] |
+| PER | 10,79x | Fecha y periodo no especificados | Requiere verificar precio y beneficios utilizados. [AOIF] |
+| EV/EBITDA | 7,49x | Fecha y periodo no especificados | Requiere verificar deuda, caja y EBITDA usados. [AOIF] |
 
-- **Valoración por beneficios o EBITDA:** contrastar PER y EV/EBITDA con resultados normalizados, incluyendo supuestos explícitos de crecimiento y márgenes.
-- **Flujo de caja descontado:** requiere validar flujo operativo, capex, conversión a FCF, reinversión, costo de capital y crecimiento terminal. AOIF indica que los datos disponibles no permiten estimar con rigor un valor intrínseco.
-- **Valoración por escenarios:** la investigación propone escenarios bajista y alcista a un año, pero no aporta los modelos ni fuentes que permitan reproducir sus precios objetivo.
+AOIF considera insuficiente el margen de seguridad y señala que no puede determinar un valor intrínseco con rigor por falta de precio de referencia fechado, FCF y otros datos necesarios. El FCF yield reportado como 0 tampoco es interpretable sin aclaración de su cálculo. [AOIF]
 
-DDD cita un precio objetivo medio de analistas de **USD 96,98**, sin especificar fecha o fuente. No se aporta el precio de mercado necesario para calcular el potencial implícito. AOIF califica el margen de seguridad como insuficiente, mientras DDD opina que la acción está infravalorada; la discrepancia no puede resolverse con la información suministrada. [DDD; AOIF]
+**Metodología apropiada para una evaluación posterior:**
+
+1. Contrastar valoración por múltiplos —PER y EV/EBITDA— usando periodos homogéneos y una fecha de precio común.
+2. Construir una valoración por flujo de caja descontado únicamente después de obtener FCF normalizado, inversión de capital, capital circulante, deuda, caja y número de acciones.
+3. Evaluar escenarios con supuestos explícitos de crecimiento, márgenes y conversión de beneficios en caja, en vez de tratar los objetivos de analistas como valor intrínseco.
+
+**Sensibilidad pendiente:** no es posible cuantificarla con rigor con los datos recibidos. Los factores principales a probar serían crecimiento por marca y región, evolución del margen operativo, conversión a FCF y múltiplo de salida.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cuál es la fecha, fuente y periodo exactos de las cifras de crecimiento de ingresos, margen operativo, ROIC y múltiplos?
-2. ¿Por qué difieren el crecimiento de ingresos de 3,5% (DDD) y 6,34% (AOIF), y el margen operativo de 26,3% y 23,59%?
-3. ¿Puede verificarse el FCF TTM de USD 1,12 mil millones con datos de flujo operativo y capex? ¿A qué periodo corresponde?
-4. ¿Cuál es la deuda, el efectivo, el apalancamiento y el calendario de vencimientos de DECK?
-5. ¿Cuál era el precio de referencia y la capitalización bursátil usados para los múltiplos? ¿Cómo se calcula el EV/EBITDA de 7,49×?
-6. ¿Cuál es el precio de mercado y la fecha detrás del objetivo consensuado de USD 96,98?
-7. ¿Qué parte de ingresos y beneficios corresponde a UGG, HOKA, Teva y otras marcas, y cómo evoluciona por región y canal?
-8. ¿Qué evidencia cuantitativa respalda el crecimiento de HOKA en Asia-Pacífico y el potencial de expansión DTC?
-9. ¿Qué datos respaldan las evaluaciones de amplitud del moat, liderazgo competitivo y asignación de capital?
-10. ¿Cuál es la participación accionarial de insiders, la estructura de incentivos y la composición del consejo?
-11. ¿Qué exposición concreta existe a proveedores y materias primas, y qué medidas de mitigación o continuidad de suministro están documentadas?
-12. ¿Qué supuestos financieros y de valoración generan los objetivos de USD 70 y USD 137, y cómo se reconcilian con la evaluación de margen de seguridad insuficiente?
+1. ¿Cuáles son las ventas, el crecimiento, el margen y la contribución al beneficio de UGG, HOKA y Teva?
+2. ¿Qué tendencias trimestrales y anuales muestran ingresos, márgenes, inventario, capital circulante y FCF?
+3. ¿Cuál es la mezcla de ingresos y margen entre canales mayoristas y directos al consumidor?
+4. ¿Qué proporción de ventas proviene de cada región y qué evidencia existe sobre la expansión de HOKA en Asia-Pacífico?
+5. ¿Cuáles son el flujo de caja operativo, capex y cambios en capital circulante que sustentan el FCF TTM de USD 1.120 millones reportado al 2026-09-30?
+6. ¿Cómo se calcularon el crecimiento de ingresos de 6,34%, el margen operativo de 23,59%, el ROIC de 71,94%, el PER de 10,79x y EV/EBITDA de 7,49x, y a qué periodos corresponden?
+7. ¿El FCF yield informado como 0 representa un valor calculado o un dato faltante?
+8. ¿Cuál es la exposición a proveedores, países de fabricación y concentraciones de abastecimiento? ¿Qué medidas de mitigación existen?
+9. ¿Qué historial verificable tienen management y el consejo en asignación de capital, remuneración, recompras y dividendos?
+10. ¿Cuál es la estructura de capital actual —caja, deuda, acciones diluidas y vencimientos— y cuál es la fecha común adecuada para comparar cotización, consenso y múltiplos?
+11. ¿Qué competidores directos compiten con DECK por categoría, canal y región, y cómo se comparan en crecimiento, precios y márgenes?
+
+**Fuentes del expediente:** DDD y AOIF, según los contextos de investigación suministrados. No se incluyeron enlaces a documentos primarios ni referencias externas; las cifras y valoraciones requieren verificación antes de usarse para una decisión de inversión.
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[ABNB|Airbnb, Inc.]], [[ANF|Abercrombie & Fitch Co.]], [[AVY|Avery Dennison Corporation]], [[BKNG|Booking Holdings Inc.]], [[CCL|Carnival Corporation Ltd.]]
+- **Same Sector**: [[ABNB|Airbnb, Inc.]], [[AMZN|Amazon.com, Inc.]], [[ANF|Abercrombie & Fitch Co.]], [[AVY|Avery Dennison Corporation]], [[BKNG|Booking Holdings Inc.]], [[CCL|Carnival Corporation Ltd.]], [[EBAY|eBay Inc.]], [[ETSY|Etsy, Inc.]], [[GM|General Motors Company]], [[HD|The Home Depot, Inc.]], [[HMC|Honda Motor Co., Ltd.]], [[HOG|Harley-Davidson, Inc.]], [[RACE|Ferrari N.V.]], [[ROST|Ross Stores, Inc.]], [[SBUX|Starbucks Corporation]], [[TJX|The TJX Companies, Inc.]], [[TM|Toyota Motor Corporation]], [[URBN|Urban Outfitters, Inc.]]

@@ -1,140 +1,178 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento orgánico del segmento es inferior a 5% interanual en
-      todos los trimestres publicados durante el periodo.
+  - condition: Los ingresos del segmento de Materiales Avanzados se reportan por debajo
+      de 4.5 mil millones de USD en el reporte financiero del trimestre Q2 2028.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La empresa informa de menor demanda o de pérdida de participación en
-      líneas relevantes de protección o filtración.
+  - condition: DuPont retrasa o cancela el lanzamiento del nuevo polímero antes de
+      junio 2028.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El crecimiento orgánico del segmento es inferior a 5% interanual en todos los
-    trimestres publicados durante el periodo.
-  - La empresa informa de menor demanda o de pérdida de participación en líneas relevantes
-    de protección o filtración.
+  - Los ingresos del segmento de Materiales Avanzados se reportan por debajo de 4.5
+    mil millones de USD en el reporte financiero del trimestre Q2 2028.
+  - DuPont retrasa o cancela el lanzamiento del nuevo polímero antes de junio 2028.
   horizon: medio
   id: H1-OPP-MB-DD
   opportunity_id: OPP-MB-DD
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-20'
+    deadline: '2028-06-30'
     expected: 5.0
     met: null
-    metric: Crecimiento interanual de ventas orgánicas de Water & Protection
-    prediction: En al menos dos trimestres consecutivos publicados hasta la fecha
-      objetivo, Water & Protection registrará un crecimiento de ventas orgánicas de
-      al menos 5% interanual.
-    unit: porcentaje o más en al menos dos trimestres consecutivos
+    metric: ingresos_materiales_avanzados
+    prediction: Los ingresos del segmento de Materiales Avanzados alcanzarán al menos
+      5.0 mil millones de USD.
+    unit: USD mil millones
   priority: critical
   probability: 0.5
-  rationale: La tesis plantea que el mercado subvalora el potencial de TYVEK y la
-    filtración. Si esas soluciones ganan adopción, deberían reflejarse en mayores
-    ventas orgánicas del segmento, aunque la información pública podría no desglosar
-    por separado los ingresos de cada producto.
-  review_trigger: Dejar de creerla si dos trimestres consecutivos publicados antes
-    del 2027-11-20 muestran crecimiento orgánico inferior a 5% interanual y la empresa
-    no atribuye el resultado a factores temporales identificables.
+  rationale: La creciente demanda de baterías de iones de litio y la escasez de materiales
+    de alta conductividad crean una oportunidad de mercado. DuPont ya posee la capacidad
+    de producción y ha anunciado inversiones en I+D para polímeros de alta tecnología,
+    lo que sugiere que puede capturar cuota de mercado rápidamente.
+  review_trigger: Si al cierre del Q2 2028 los ingresos del segmento están por debajo
+    de 4.5 mil millones de USD, la hipótesis se considerará refutada.
   secondary_hypotheses: []
-  statement: La demanda de materiales de protección y soluciones de filtración contribuirá
-    a acelerar el crecimiento orgánico del segmento Water & Protection de DuPont.
+  statement: DuPont incrementará significativamente sus ingresos en el segmento de
+    Materiales Avanzados gracias al lanzamiento de una nueva línea de polímeros de
+    alta conductividad para baterías de vehículos eléctricos.
   status: ACTIVE
   ticker: DD
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La cobertura de intereses de los últimos doce meses no aumenta al menos
-      0,3 veces respecto del nivel de referencia.
+  - condition: El ratio de cobertura de intereses reportado en el reporte financiero
+      del Q3 2027 es igual o inferior a 2.5.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La cobertura disminuye debido a menores beneficios operativos o mayores
-      gastos por intereses.
+  - condition: Un aumento inesperado de la carga de intereses supera el crecimiento
+      del EBITDA.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La cobertura de intereses de los últimos doce meses no aumenta al menos 0,3 veces
-    respecto del nivel de referencia.
-  - La cobertura disminuye debido a menores beneficios operativos o mayores gastos
-    por intereses.
-  horizon: medio
+  - El ratio de cobertura de intereses reportado en el reporte financiero del Q3 2027
+    es igual o inferior a 2.5.
+  - Un aumento inesperado de la carga de intereses supera el crecimiento del EBITDA.
+  horizon: corto
   id: H2-OPP-MB-DD
   opportunity_id: OPP-MB-DD
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-20'
-    expected: 0.3
+    deadline: '2027-09-30'
+    expected: 3.0
     met: null
-    metric: Variación de la cobertura de intereses de los últimos doce meses frente
-      al nivel de referencia
-    prediction: La cobertura de intereses de los últimos doce meses será al menos
-      0,3 veces superior a la reportada en la información financiera más reciente
-      disponible al 2026-11-20.
-    unit: veces o más
-  priority: critical
+    metric: ratio_cobertura_intereses
+    prediction: El ratio de cobertura de intereses será mayor a 3.0.
+    unit: ratio
+  priority: important
   probability: 0.5
-  rationale: La tesis identifica deuda y cobertura de intereses limitada como riesgos.
-    Una mejora sostenible del flujo de efectivo, junto con el control de deuda y gastos
-    financieros, debería elevar la capacidad de cubrir los intereses; la predicción
-    se mide contra el dato más reciente disponible al corte, sin presuponer su nivel.
-  review_trigger: Dejar de creerla si los resultados publicados que cubran los últimos
-    doce meses al 2027-11-20 muestran una mejora inferior a 0,3 veces respecto del
-    nivel de referencia.
-  secondary_hypotheses:
-  - H1-OPP-MB-DD
-  statement: DuPont mejorará su cobertura de intereses mediante mayor generación de
-    efectivo operativo y disciplina financiera.
+  rationale: La empresa cuenta con márgenes brutos estables y ha anunciado un plan
+    de desinversión de activos no estratégicos que liberará efectivo para amortizar
+    deuda. Además, la mejora operativa esperada en el segmento de Soluciones de Alta
+    Tecnología debería elevar el EBITDA.
+  review_trigger: Si al cierre del Q3 2027 el ratio de cobertura de intereses no supera
+    2.5, la hipótesis se considerará falsificada.
+  secondary_hypotheses: []
+  statement: DuPont mejorará su ratio de cobertura de intereses (EBITDA/Intereses)
+    a un nivel superior a 3.0 mediante la generación de flujo de caja operativo y
+    la reducción de deuda neta.
   status: ACTIVE
   ticker: DD
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El retorno total de DD menos el retorno total de XLB es inferior a
-      10 puntos porcentuales en el periodo.
+  - condition: El precio de cierre de la acción el 31 de marzo de 2028 es igual o
+      inferior a 150 USD.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: DD obtiene un retorno total inferior al de XLB en el periodo.
+  - condition: El mercado mantiene una valoración de múltiplos (EV/EBITDA) por debajo
+      del promedio del sector sin justificación de mejora operativa.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El retorno total de DD menos el retorno total de XLB es inferior a 10 puntos porcentuales
-    en el periodo.
-  - DD obtiene un retorno total inferior al de XLB en el periodo.
+  - El precio de cierre de la acción el 31 de marzo de 2028 es igual o inferior a
+    150 USD.
+  - El mercado mantiene una valoración de múltiplos (EV/EBITDA) por debajo del promedio
+    del sector sin justificación de mejora operativa.
   horizon: medio
   id: H3-OPP-MB-DD
   opportunity_id: OPP-MB-DD
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-20'
-    expected: 10.0
+    deadline: '2028-03-31'
+    expected: 155.0
     met: null
-    metric: Retorno total de DD menos retorno total de XLB
-    prediction: Entre el cierre del 2026-11-20 y el cierre del 2027-11-19, el retorno
-      total de DD superará al retorno total de XLB en al menos 10 puntos porcentuales.
-    unit: puntos porcentuales o más
+    metric: precio_accion
+    prediction: El precio de la acción cerrará por encima de 155 USD.
+    unit: USD
   priority: important
   probability: 0.5
-  rationale: Si el crecimiento de Water & Protection se materializa y mejora la cobertura
-    de intereses, ambos factores podrían reducir la percepción de riesgo y respaldar
-    una revaluación relativa. La comparación con XLB permite contrastar el desempeño
-    con una referencia sectorial observable.
-  review_trigger: Dejar de creerla al cierre del 2027-11-19 si DD no supera a XLB
-    en al menos 10 puntos porcentuales sobre una base de retorno total.
+  rationale: Los analistas han señalado que el precio actual de 139.68 USD subvalora
+    la empresa dado su potencial de crecimiento en soluciones de alta tecnología y
+    la mejora de métricas financieras. Un desempeño superior a las expectativas impulsará
+    la demanda de acciones.
+  review_trigger: Si el precio de cierre el 31/03/2028 no supera 150 USD, la hipótesis
+    se considerará refutada.
   secondary_hypotheses:
   - H1-OPP-MB-DD
   - H2-OPP-MB-DD
-  statement: La acción de DuPont superará al ETF Materials Select Sector SPDR (XLB)
-    durante los doce meses posteriores al corte, a medida que el mercado reconozca
-    el potencial de sus materiales de alta performance y las mejoras financieras.
+  statement: El precio de la acción de DuPont superará los 155 USD, reflejando una
+    revaloración del mercado tras la confirmación de crecimiento operativo y mejora
+    de la cobertura de intereses.
+  status: ACTIVE
+  ticker: DD
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: Los informes de integración publicados en 2028 indican sinergias de
+      costos inferiores a 150 millones de USD.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La adquisición se retrasa más de 12 meses o se cancela.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - Los informes de integración publicados en 2028 indican sinergias de costos inferiores
+    a 150 millones de USD.
+  - La adquisición se retrasa más de 12 meses o se cancela.
+  horizon: largo
+  id: H4-OPP-MB-DD
+  opportunity_id: OPP-MB-DD
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-12-31'
+    expected: 200.0
+    met: null
+    metric: sinergias_costos_anuales
+    prediction: Las sinergias de costos alcanzarán un ahorro anual de 200 millones
+      de USD o más.
+    unit: USD millones
+  priority: informational
+  probability: 0.5
+  rationale: La estrategia de DuPont de expandir su portafolio de alta tecnología
+    incluye la compra de compañías con capacidades complementarias. La adquisición
+    anunciada en 2026 está prevista para cerrarse en 2027 y los análisis internos
+    estiman sinergias de $200M por ahorro en materias primas y procesos.
+  review_trigger: Si al cierre del año fiscal 2028 (31/12/2028) las sinergias reportadas
+    son menores a 150 millones de USD, la hipótesis se considerará falsificada.
+  secondary_hypotheses:
+  - H1-OPP-MB-DD
+  statement: DuPont completará la adquisición de la empresa especializada en nanomateriales
+    para aplicaciones electrónicas, generando sinergias de costos de al menos 200
+    millones de USD anuales a partir de 2028-12-31.
   status: ACTIVE
   ticker: DD
   version: 1

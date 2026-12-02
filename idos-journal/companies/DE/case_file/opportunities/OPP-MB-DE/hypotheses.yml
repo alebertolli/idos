@@ -1,161 +1,201 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Crecimiento interanual del segmento inferior al 5%
+  - condition: Las ventas netas agregadas de los segmentos de equipos del ejercicio
+      fiscal 2027 crecen menos del 5% frente al ejercicio fiscal 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Disminución absoluta de los ingresos del segmento respecto a 2026
+  - condition: Deere informa una caída interanual de las ventas netas agregadas de
+      equipos en el ejercicio fiscal 2027.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Crecimiento interanual del segmento inferior al 5%
-  - Disminución absoluta de los ingresos del segmento respecto a 2026
+  - Las ventas netas agregadas de los segmentos de equipos del ejercicio fiscal 2027
+    crecen menos del 5% frente al ejercicio fiscal 2026.
+  - Deere informa una caída interanual de las ventas netas agregadas de equipos en
+    el ejercicio fiscal 2027.
   horizon: medio
   id: H1-OPP-MB-DE
   opportunity_id: OPP-MB-DE
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-31'
-    expected: 8.0
+    deadline: '2027-12-15'
+    expected: 5.0
     met: null
-    metric: Crecimiento interanual de ingresos de agricultura de precisión
-    prediction: Los ingresos del segmento de agricultura de precisión crecerán un
-      8% respecto al año fiscal 2026.
-    unit: '%'
-  priority: critical
+    metric: Variación interanual de ventas netas agregadas de los segmentos de equipos
+      en el ejercicio fiscal 2027
+    prediction: En el ejercicio fiscal 2027, las ventas netas agregadas de los segmentos
+      de equipos aumentarán al menos un 5% frente al ejercicio fiscal 2026, según
+      los estados financieros anuales publicados por Deere.
+    unit: porcentaje mínimo
+  priority: important
   probability: 0.5
-  rationale: La creciente demanda de equipos agrícolas de alta tecnología, impulsada
-    por la adopción de sensores IoT y software de gestión de cultivos, junto con el
-    lanzamiento de la nueva línea de sembradoras de precisión, generará mayor venta
-    y precios promedio más altos.
-  review_trigger: Si al cierre del segundo trimestre fiscal 2027 (2027-06-30) los
-    ingresos del segmento muestran una caída interanual.
+  rationale: La tesis de inversión plantea que la demanda de equipos agrícolas, de
+    construcción y forestales, junto con las capacidades de precisión, puede sostener
+    el negocio. Sin embargo, el paquete no aporta datos de pedidos, penetración de
+    precisión ni crecimiento por segmento; esta hipótesis somete esa posibilidad a
+    prueba frente a la debilidad financiera reciente.
+  review_trigger: Dejar de creerla si los resultados anuales del ejercicio fiscal
+    2027 muestran crecimiento de ventas de equipos inferior al 5%; también si, antes
+    de esa publicación, Deere revisa a la baja su previsión anual de ventas de equipos
+    por debajo de ese umbral.
   secondary_hypotheses: []
-  statement: Deere & Company incrementará los ingresos de su segmento de agricultura
-    de precisión al menos un 8% interanual en el ejercicio fiscal 2027.
+  statement: La recuperación de la demanda y la combinación de equipos y servicios
+    de precisión permitirán que las ventas netas de los segmentos de equipos de Deere
+    crezcan en el ejercicio fiscal 2027.
   status: ACTIVE
   ticker: DE
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: Razón Deuda Neta/EBITDA superior a 3.5x al cierre del FY2028
+  - condition: El FCF TTM al cierre del ejercicio fiscal 2027 es inferior a 1,15 veces
+      el FCF TTM de referencia.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Incremento de la deuda neta superior al 10% interanual sin aumento
-      proporcional del EBITDA
+  - condition: El FCF TTM al cierre del ejercicio fiscal 2027 es igual o inferior
+      al nivel de referencia.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Razón Deuda Neta/EBITDA superior a 3.5x al cierre del FY2028
-  - Incremento de la deuda neta superior al 10% interanual sin aumento proporcional
-    del EBITDA
-  horizon: largo
+  - El FCF TTM al cierre del ejercicio fiscal 2027 es inferior a 1,15 veces el FCF
+    TTM de referencia.
+  - El FCF TTM al cierre del ejercicio fiscal 2027 es igual o inferior al nivel de
+    referencia.
+  horizon: medio
   id: H2-OPP-MB-DE
   opportunity_id: OPP-MB-DE
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 3.0
+    deadline: '2027-12-15'
+    expected: 15.0
     met: null
-    metric: Deuda Neta/EBITDA
-    prediction: Deuda Neta/EBITDA ≤ 3.0x.
-    unit: x
-  priority: important
+    metric: Cambio del FCF TTM frente al FCF TTM de referencia al 2026-12-02
+    prediction: 'El FCF TTM al cierre del ejercicio fiscal 2027 será al menos un 15%
+      superior al FCF TTM correspondiente a la información disponible al 2026-12-02.
+      FCF se medirá con una definición uniforme: flujo de caja operativo menos gastos
+      de capital.'
+    unit: porcentaje mínimo
+  priority: critical
   probability: 0.5
-  rationale: El fuerte flujo de caja operativo, la disciplina en CAPEX y el programa
-    de recompra de deuda anunciado en 2026 permitirán amortizar deuda sin sacrificar
-    inversiones clave.
-  review_trigger: Si al cierre del tercer trimestre fiscal 2027 (2027-09-30) la razón
-    supera 3.8x.
+  rationale: El paquete indica que el FCF TTM es inferior al de los ejercicios fiscales
+    2024 y 2025. Si se normalizan la demanda y la conversión de beneficios en caja,
+    el FCF debería recuperarse; la comparación contra el TTM de corte evita asumir
+    un valor absoluto no proporcionado.
+  review_trigger: Dejar de creerla cuando Deere publique resultados anuales del ejercicio
+    fiscal 2027 si el FCF TTM no alcanza un aumento del 15% frente a la referencia;
+    abandonar antes si dos publicaciones trimestrales consecutivas muestran FCF TTM
+    por debajo de esa referencia.
   secondary_hypotheses:
   - H1-OPP-MB-DE
-  statement: La razón Deuda Neta/EBITDA de Deere caerá a 3.0x o menos al cierre del
-    ejercicio fiscal 2028.
+  statement: El flujo de caja libre de Deere aumentará respecto de su nivel TTM de
+    referencia al 2026-12-02, señal de que la debilidad reciente de generación de
+    caja será transitoria.
   status: ACTIVE
   ticker: DE
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: Precio de cierre inferior a 720 USD en la fecha objetivo
+  - condition: El margen bruto TTM al cierre del ejercicio fiscal 2027 mejora menos
+      de 100 puntos básicos frente a la referencia.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Ausencia de upgrades de rating o estimaciones de EPS en los 12 meses
-      previos
+  - condition: El margen bruto TTM al cierre del ejercicio fiscal 2027 es igual o
+      inferior a la referencia.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Precio de cierre inferior a 720 USD en la fecha objetivo
-  - Ausencia de upgrades de rating o estimaciones de EPS en los 12 meses previos
+  - El margen bruto TTM al cierre del ejercicio fiscal 2027 mejora menos de 100 puntos
+    básicos frente a la referencia.
+  - El margen bruto TTM al cierre del ejercicio fiscal 2027 es igual o inferior a
+    la referencia.
   horizon: medio
   id: H3-OPP-MB-DE
   opportunity_id: OPP-MB-DE
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-06-30'
-    expected: 750.0
+    deadline: '2027-12-15'
+    expected: 100.0
     met: null
-    metric: Precio de acción
-    prediction: Precio de cierre ≥ 750 USD.
-    unit: USD
+    metric: Mejora del margen bruto TTM frente al nivel de referencia al 2026-12-02
+    prediction: El margen bruto TTM al cierre del ejercicio fiscal 2027 superará en
+      al menos 100 puntos básicos el margen bruto TTM de referencia al 2026-12-02.
+      El margen se calculará como ventas menos costo de ventas, dividido por ventas,
+      con la misma definición en ambos períodos.
+    unit: puntos básicos mínimo
   priority: important
   probability: 0.5
-  rationale: La revaloración del consenso bajo, combinada con la mejora de márgenes
-    operativos y la reducción de apalancamiento, impulsará upgrades de analistas y
-    mayor demanda institucional.
-  review_trigger: Si al 31 de diciembre de 2027 el precio se mantiene bajo 680 USD
-    y no hay cambios de rating.
+  rationale: La evidencia del paquete muestra un margen bruto TTM inferior al reportado
+    en los ejercicios fiscales 2024 y 2025. Una mejora de volumen, mezcla de productos
+    o eficiencia de producción podría elevar el margen, pero el paquete no valida
+    cuál de esos mecanismos predomina.
+  review_trigger: Dejar de creerla si los resultados anuales del ejercicio fiscal
+    2027 muestran una mejora inferior a 100 puntos básicos; abandonar antes si dos
+    publicaciones trimestrales consecutivas reducen el margen bruto TTM frente a la
+    referencia.
   secondary_hypotheses:
-  - H2-OPP-MB-DE
-  statement: El precio de la acción de Deere superará los 750 USD antes del 30 de
-    junio de 2028.
+  - H1-OPP-MB-DE
+  statement: El margen bruto de Deere se recuperará desde su nivel TTM de referencia
+    al 2026-12-02, aunque la recuperación de ventas no se traduzca necesariamente
+    en una mejora inmediata del FCF.
   status: ACTIVE
   ticker: DE
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: Ventas acumuladas inferiores a 80 unidades al cierre del FY2027
+  - condition: El rendimiento total de DE menos el rendimiento total de XLI en el
+      período es inferior a 5 puntos porcentuales.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Cancelación o retraso significativo del programa de producción
+  - condition: DE obtiene un rendimiento total inferior al de XLI en el período.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Ventas acumuladas inferiores a 80 unidades al cierre del FY2027
-  - Cancelación o retraso significativo del programa de producción
-  horizon: corto
+  - El rendimiento total de DE menos el rendimiento total de XLI en el período es
+    inferior a 5 puntos porcentuales.
+  - DE obtiene un rendimiento total inferior al de XLI en el período.
+  horizon: medio
   id: H4-OPP-MB-DE
   opportunity_id: OPP-MB-DE
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-31'
-    expected: 150.0
+    deadline: '2027-12-02'
+    expected: 5.0
     met: null
-    metric: Unidades vendidas de tractores autónomos
-    prediction: Ventas acumuladas de tractores autónomos ≥ 150 unidades.
-    unit: unidades
-  priority: critical
+    metric: Rendimiento total relativo de DE frente a XLI entre 2026-12-02 y 2027-12-02
+    prediction: Entre el cierre del 2026-12-02 y el cierre del 2027-12-02, el rendimiento
+      total de DE, incluidos dividendos, superará el rendimiento total de XLI en al
+      menos 5 puntos porcentuales.
+    unit: puntos porcentuales mínimo
+  priority: informational
   probability: 0.5
-  rationale: Los acuerdos de colaboración con grandes productores agrícolas y la disponibilidad
-    de financiamiento especializado para tecnología de automatización impulsarán la
-    adopción temprana.
-  review_trigger: Si al cierre del tercer trimestre fiscal 2027 (2027-09-30) las ventas
-    acumuladas son menores a 50 unidades.
+  rationale: Una recuperación de ventas de equipos, FCF y margen bruto podría reducir
+    la percepción de deterioro cíclico y respaldar una revaloración relativa. No se
+    dispone de datos de valoración ni de una tesis de consenso contrastable, por lo
+    que esta hipótesis prueba directamente el resultado para el accionista frente
+    a un referente sectorial.
+  review_trigger: Dejar de creerla al cierre del 2027-12-02 si la diferencia de rendimientos
+    totales entre DE y XLI es inferior a 5 puntos porcentuales; abandonar antes si,
+    al cierre del 2027-06-02, DE acumula una rentabilidad total al menos 10 puntos
+    porcentuales inferior a XLI.
   secondary_hypotheses:
   - H1-OPP-MB-DE
-  statement: Deere venderá al menos 150 unidades de su nueva línea de tractores autónomos
-    para el 31 de diciembre de 2027.
+  - H2-OPP-MB-DE
+  - H3-OPP-MB-DE
+  statement: La acción de Deere tendrá un rendimiento total superior al del ETF Industrial
+    Select Sector SPDR (XLI) durante los doce meses posteriores a la fecha de corte,
+    si el mercado reconoce una mejora operativa y financiera.
   status: ACTIVE
   ticker: DE
   version: 1

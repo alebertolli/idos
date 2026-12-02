@@ -1,4 +1,5 @@
-> **Estado de la tesis:** provisional y activa; la evidencia disponible no confirma una invalidación.  
-> **Clasificación principal:** compañía industrial cíclica.  
-> **Evaluación actual:** investigación requerida. Los datos recibidos no bastan para validar una tesis de rentabilidad o valoración atractiva.  
-> **Fecha de corte de los datos de mercado citados:** 20 de noviembre de 2026, salvo que se indique otra fecha.
+> **Fecha de referencia:** 2 de diciembre de 2026.  
+> **Clasificación de oportunidad:** cíclica.  
+> **Estado de la tesis:** activa, pero sujeta a confirmación con información primaria reciente.  
+> **Valoración indicada por el análisis:** justa; no se establece un valor intrínseco independiente con los datos disponibles.  
+> **Calidad de evidencia:** los datos financieros y de mercado siguientes proceden de los inputs de investigación proporcionados; no se aportaron enlaces ni referencias primarias verificables.

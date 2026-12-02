@@ -1,177 +1,153 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Las ventas netas de los segmentos de equipos disminuyen un 10% o más
-      frente al ejercicio fiscal 2026.
+  - condition: El margen operativo de Production & Precision Agriculture en el ejercicio
+      fiscal 2027 es inferior a 15,0%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Si se divulgan por separado, los ingresos de posventa o tecnología
-      disminuyen más de un 5% interanual.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La empresa atribuye una parte material del descenso a una contracción
-      de repuestos, servicio o tecnología, y no principalmente a equipos nuevos.
+  - condition: Antes del cierre del ejercicio fiscal 2027, la empresa informa de una
+      caída interanual de al menos 20% en las ventas netas del segmento durante dos
+      trimestres consecutivos.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Las ventas netas de los segmentos de equipos disminuyen un 10% o más frente al
-    ejercicio fiscal 2026.
-  - Si se divulgan por separado, los ingresos de posventa o tecnología disminuyen
-    más de un 5% interanual.
-  - La empresa atribuye una parte material del descenso a una contracción de repuestos,
-    servicio o tecnología, y no principalmente a equipos nuevos.
+  - El margen operativo de Production & Precision Agriculture en el ejercicio fiscal
+    2027 es inferior a 15,0%.
+  - Antes del cierre del ejercicio fiscal 2027, la empresa informa de una caída interanual
+    de al menos 20% en las ventas netas del segmento durante dos trimestres consecutivos.
   horizon: medio
   id: H1-OPP-COMPOUNDER-DE-0001
   opportunity_id: OPP-COMPOUNDER-DE-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-20'
-    expected: -10.0
+    deadline: '2027-12-15'
+    expected: 15.0
     met: null
-    metric: Variación interanual de ventas netas de los segmentos de equipos en el
-      ejercicio fiscal 2027
-    prediction: En el ejercicio fiscal 2027, las ventas netas de los segmentos de
-      equipos de Deere disminuirán menos de un 10% frente al ejercicio fiscal 2026;
-      además, si la compañía informa por separado ingresos de posventa o tecnología,
-      estos no caerán más de un 5% interanual.
-    unit: porcentaje; la caída será menor que este umbral
-  priority: important
+    metric: Margen operativo de Production & Precision Agriculture en el ejercicio
+      fiscal 2027
+    prediction: En el ejercicio fiscal 2027, el margen operativo de Production & Precision
+      Agriculture será de al menos 15,0%. Se comprobará con las ventas netas y el
+      beneficio operativo del segmento publicados por Deere para ese ejercicio.
+    unit: '%'
+  priority: critical
   probability: 0.5
-  rationale: La base instalada puede sostener la demanda de repuestos, servicio y
-    soluciones tecnológicas incluso cuando los clientes retrasan la compra de maquinaria.
-    El contexto plantea este mecanismo como posible, pero no aporta datos que lo confirmen;
-    por tanto, se considera una hipótesis que debe verificarse con los resultados
-    por segmento y las divulgaciones de posventa.
-  review_trigger: Dejar de creerla si los resultados del ejercicio fiscal 2027 muestran
-    una caída de al menos el 10% en las ventas netas de los segmentos de equipos,
-    o si las divulgaciones disponibles evidencian una contracción superior al 5% en
-    posventa o tecnología.
+  rationale: Una base amplia de maquinaria en uso puede generar demanda de repuestos
+    y servicios incluso cuando los clientes posponen la compra de equipos nuevos.
+    La distribución propia y las capacidades de agricultura de precisión podrían reforzar
+    esa retención. El contexto disponible, sin embargo, no demuestra cuánto compensarán
+    esos ingresos la caída de equipos.
+  review_trigger: Dejar de creerla si Deere comunica dos trimestres consecutivos con
+    ventas netas de Production & Precision Agriculture al menos 20% inferiores interanualmente,
+    o si el margen del ejercicio fiscal 2027 resulta inferior a 15,0%.
   secondary_hypotheses: []
-  statement: La actividad de posventa y tecnología amortiguará la debilidad de equipos
-    nuevos y limitará la contracción de las ventas de Deere durante el ejercicio fiscal
-    2027.
+  statement: La base instalada, los repuestos y los servicios amortiguarán parte de
+    la debilidad cíclica de equipos y ayudarán a sostener la rentabilidad de Production
+    & Precision Agriculture.
   status: ACTIVE
   ticker: DE
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El flujo de caja libre de las operaciones de equipos es cero o negativo
-      en el ejercicio fiscal 2027.
+  - condition: El flujo de caja libre acumulado de las operaciones industriales para
+      los doce meses terminados el 2027-12-02 es igual o inferior a cero.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El flujo de caja libre equivale a menos del 70% del beneficio neto
-      atribuible a Deere.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La compañía informa que la debilidad de caja se debe a una caída persistente
-      de cobros o márgenes, y no principalmente a una variación transitoria del capital
-      circulante.
+  - condition: En dos periodos trimestrales consecutivos, el flujo de caja operativo
+      industrial es inferior a las inversiones de capital industriales.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El flujo de caja libre de las operaciones de equipos es cero o negativo en el
-    ejercicio fiscal 2027.
-  - El flujo de caja libre equivale a menos del 70% del beneficio neto atribuible
-    a Deere.
-  - La compañía informa que la debilidad de caja se debe a una caída persistente de
-    cobros o márgenes, y no principalmente a una variación transitoria del capital
-    circulante.
+  - El flujo de caja libre acumulado de las operaciones industriales para los doce
+    meses terminados el 2027-12-02 es igual o inferior a cero.
+  - En dos periodos trimestrales consecutivos, el flujo de caja operativo industrial
+    es inferior a las inversiones de capital industriales.
   horizon: medio
   id: H2-OPP-COMPOUNDER-DE-0001
   opportunity_id: OPP-COMPOUNDER-DE-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-20'
-    expected: 70.0
+    deadline: '2027-12-02'
+    expected: 0.0
     met: null
-    metric: Flujo de caja libre de las operaciones de equipos como porcentaje del
-      beneficio neto atribuible
-    prediction: En el ejercicio fiscal 2027, el flujo de caja libre de las operaciones
-      de equipos —flujo de caja operativo menos inversiones de capital— será positivo
-      y equivaldrá al menos al 70% del beneficio neto atribuible a Deere.
-    unit: porcentaje mínimo
+    metric: Flujo de caja libre acumulado de operaciones industriales en doce meses
+    prediction: Para los doce meses terminados el 2027-12-02, el flujo de caja libre
+      acumulado de las operaciones industriales será mayor que cero. Se calculará
+      como flujo de caja operativo de las operaciones industriales menos inversiones
+      de capital industriales, usando las cifras y conciliaciones publicadas por Deere.
+    unit: USD; estrictamente superior a 0
   priority: critical
   probability: 0.5
-  rationale: Una base instalada amplia y la generación de ingresos de posventa podrían
-    amortiguar el ciclo y sostener la caja. Sin embargo, el contexto no incluye datos
-    de flujo de caja, capital circulante ni inversión, por lo que la resiliencia financiera
-    debe comprobarse directamente.
-  review_trigger: Dejar de creerla al publicarse los resultados del ejercicio fiscal
-    2027 si el flujo de caja libre de las operaciones de equipos es negativo o su
-    conversión respecto al beneficio neto es inferior al 70%.
+  rationale: El FCF TTM observado es positivo, pero por sí solo no determina el valor
+    intrínseco ni acredita que el nivel sea normalizado. La hipótesis es que la disciplina
+    de capital y la contribución de la base instalada bastarán para evitar que la
+    contracción del negocio industrial convierta el flujo de caja en negativo.
+  review_trigger: Dejar de creerla al publicarse un periodo de doce meses con flujo
+    de caja libre industrial no positivo, o antes si se registran dos trimestres consecutivos
+    en los que el flujo de caja operativo industrial no cubre las inversiones de capital
+    industriales.
   secondary_hypotheses:
   - H1-OPP-COMPOUNDER-DE-0001
-  statement: Deere conservará una conversión suficiente de beneficios en caja durante
-    el ejercicio fiscal 2027, pese a la sensibilidad cíclica de sus operaciones.
+  statement: Deere conservará generación positiva de flujo de caja libre en sus operaciones
+    industriales durante los próximos doce meses, pese a la debilidad cíclica.
   status: ACTIVE
   ticker: DE
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total de DE supera al del S&P 500 en 10 puntos porcentuales
-      o más durante el periodo.
+  - condition: La rentabilidad total de DE desde el cierre del 2026-12-02 hasta el
+      cierre del 2027-12-02 no supera a la del S&P 500 por al menos 5 puntos porcentuales.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La diferencia entre los rendimientos totales de DE y del S&P 500 es
-      superior a -10 puntos porcentuales.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La acción obtiene un rendimiento total positivo y no registra una caída
-      máxima superior a la del S&P 500 durante el periodo.
+  - condition: La rentabilidad total de DE es inferior a la del S&P 500 y, al mismo
+      tiempo, el margen operativo de Production & Precision Agriculture cae por debajo
+      de 15,0% en el ejercicio fiscal 2027.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total de DE supera al del S&P 500 en 10 puntos porcentuales o más
-    durante el periodo.
-  - La diferencia entre los rendimientos totales de DE y del S&P 500 es superior a
-    -10 puntos porcentuales.
-  - La acción obtiene un rendimiento total positivo y no registra una caída máxima
-    superior a la del S&P 500 durante el periodo.
+  - La rentabilidad total de DE desde el cierre del 2026-12-02 hasta el cierre del
+    2027-12-02 no supera a la del S&P 500 por al menos 5 puntos porcentuales.
+  - La rentabilidad total de DE es inferior a la del S&P 500 y, al mismo tiempo, el
+    margen operativo de Production & Precision Agriculture cae por debajo de 15,0%
+    en el ejercicio fiscal 2027.
   horizon: medio
   id: H3-OPP-COMPOUNDER-DE-0001
   opportunity_id: OPP-COMPOUNDER-DE-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-20'
-    expected: -10.0
+    deadline: '2027-12-02'
+    expected: 5.0
     met: null
-    metric: Rendimiento total de DE menos rendimiento total del S&P 500 durante un
-      año
-    prediction: Entre el cierre del 20 de noviembre de 2026 y el cierre del 20 de
-      noviembre de 2027, el rendimiento total de DE, incluidos dividendos, será al
-      menos 10 puntos porcentuales inferior al rendimiento total del S&P 500.
-    unit: puntos porcentuales o menos
+    metric: Rentabilidad total de DE menos rentabilidad total del S&P 500
+    prediction: Entre el cierre del 2026-12-02 y el cierre del 2027-12-02, la rentabilidad
+      total de DE, incluidos dividendos, superará en al menos 5 puntos porcentuales
+      la rentabilidad total del S&P 500.
+    unit: puntos porcentuales; mínimo
   priority: important
   probability: 0.5
-  rationale: El contexto señala que la cotización está cerca del objetivo medio observado
-    por analistas y que no existe base suficiente para establecer valor intrínseco
-    ni margen de seguridad. Si los beneficios o las expectativas de recuperación se
-    deterioran, la acción podría quedar rezagada; la comparación futura con un índice
-    permite comprobar esta hipótesis sin asumir que el objetivo de analistas sea una
-    valoración fundamental.
-  review_trigger: Dejar de creerla si, en cualquier fecha de publicación de resultados
-    anterior al 20 de noviembre de 2027, Deere eleva sus previsiones de ventas y beneficios
-    para el ejercicio fiscal 2027 y mantiene o aumenta su previsión de flujo de caja
-    libre de equipos; la evaluación final se hará el 20 de noviembre de 2027.
+  rationale: La cotización está por debajo del consenso medio observado, pero dentro
+    de un rango amplio, por lo que esa comparación no prueba infravaloración. Una
+    mejora relativa exigiría que los resultados resistan el ciclo y que el mercado
+    deje de descontar un deterioro más persistente; también puede no ocurrir si las
+    expectativas ya incorporan esa resiliencia.
+  review_trigger: Dejar de creerla al cierre del 2027-12-02 si DE no supera al S&P
+    500 por al menos 5 puntos porcentuales; abandonar antes si se cumple el segundo
+    criterio de falsación.
   secondary_hypotheses:
   - H1-OPP-COMPOUNDER-DE-0001
   - H2-OPP-COMPOUNDER-DE-0001
-  statement: Desde la fecha de corte hasta el 20 de noviembre de 2027, la acción de
-    Deere tendrá un rendimiento inferior al del S&P 500, porque el precio cercano
-    al objetivo medio de analistas ofrece protección limitada si la debilidad cíclica
-    se prolonga.
+  statement: Si Deere sostiene la rentabilidad operativa y la generación de caja,
+    la cotización obtendrá una rentabilidad total superior a la del mercado amplio
+    durante los próximos doce meses; esto no implica por sí solo que exista margen
+    de seguridad.
   status: ACTIVE
   ticker: DE
   version: 1

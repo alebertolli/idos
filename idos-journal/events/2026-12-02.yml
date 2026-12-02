@@ -1563,3 +1563,234 @@ events:
   event_type: research:force_reprocess
   source: research_worker
   timestamp: '2026-12-02T08:54:43.630005'
+- data:
+    metrics:
+    - fcf_growth_pct
+    - fcf_conversion_pct
+    - net_debt_ebitda
+    opp_id: OPP-MB-DD
+    ticker: DD
+  event_type: research:ratio_calculation_discarded
+  source: research_worker
+  timestamp: '2026-12-02T09:01:44.026093'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MB-DD
+    ticker: DD
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2026-12-02T09:01:44.128791'
+- data:
+    classification: Multibagger
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 4
+    input_snapshot_sha256: 632a75a27bb0153bd693d41e051394e6df90769e6270baecea2635212f57f7c2
+    opp_id: OPP-MB-DD
+    original_status: UNDER_RESEARCH
+    score: 78
+    strategy_version: '1.5'
+    ticker: DD
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-02T09:03:04.241014'
+- data:
+    classification: ciclica
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 3
+    input_snapshot_sha256: bf406a496a629e2cd26a6651e7f59af58be31583fb9caf03ff4f40b776506905
+    opp_id: OPP-COMPOUNDER-DE-0001
+    original_status: UNDER_RESEARCH
+    score: 63
+    strategy_version: positive_fundamentals_v1
+    ticker: DE
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-02T09:04:55.620853'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MB-DE
+    ticker: DE
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2026-12-02T09:05:19.533452'
+- data:
+    classification: Investigación requerida; evidencia insuficiente para validar una
+      tesis de crecimiento multibagger
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 4
+    input_snapshot_sha256: 00233a89367fe18bdd709210e2ed9f64523556ce44d64acfb2ae59f8bc2bb51e
+    opp_id: OPP-MB-DE
+    original_status: UNDER_RESEARCH
+    score: 42
+    strategy_version: '1.5'
+    ticker: DE
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-02T09:06:37.237050'
+- data:
+    classification: compounder
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 3
+    input_snapshot_sha256: 55e6978a06dea23b6af89661e4825dad81066a9e49cf731551b30ba08d85f484
+    opp_id: OPP-COMPOUNDER-DECK-0001
+    original_status: UNDER_RESEARCH
+    score: 61
+    strategy_version: positive_fundamentals_v1
+    ticker: DECK
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-02T09:08:29.890949'
+- data:
+    metrics:
+    - revenue_cagr_3y_pct
+    - fcf_growth_pct
+    - fcf_conversion_pct
+    opp_id: OPP-MB-DEO
+    ticker: DEO
+  event_type: research:ratio_calculation_discarded
+  source: research_worker
+  timestamp: '2026-12-02T09:09:01.003180'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MB-DEO
+    ticker: DEO
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2026-12-02T09:09:01.109407'
+- data:
+    classification: Investigación requerida; evidencia financiera parcial
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 4
+    input_snapshot_sha256: b4bb5a42f32978264d5f1c958472c5331e0ada101f573a2ff15f353b07619b2d
+    opp_id: OPP-MB-DEO
+    original_status: UNDER_RESEARCH
+    score: 67
+    strategy_version: '1.5'
+    ticker: DEO
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-02T09:10:23.124655'
+- data:
+    classification: quality_at_fair_price
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 4
+    input_snapshot_sha256: 9d94da15f3d8ecfab3890a4098909694c03bf69b02b2378bd37e0a5b0fe0938d
+    opp_id: OPP-COMPOUNDER-DHR-0001
+    original_status: UNDER_RESEARCH
+    score: 68
+    strategy_version: positive_fundamentals_v1
+    ticker: DHR
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-02T09:12:21.369790'
+- data:
+    classification: quality_at_fair_price
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 4
+    input_snapshot_sha256: e7beaa486b03fa5b7417d6e2c8db1f15538e19efeea1db03df2cbc2d1c276d7b
+    opp_id: OPP-COMPOUNDER-DOCU-0001
+    original_status: UNDER_RESEARCH
+    score: 58
+    strategy_version: positive_fundamentals_v1
+    ticker: DOCU
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-02T09:14:20.297904'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MB-DOCU
+    ticker: DOCU
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2026-12-02T09:14:41.641167'
+- data:
+    classification: RESEARCH_REQUIRED
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 4
+    input_snapshot_sha256: fc89fe277e9fb9bc0eb867ebc06101b06f387ed821678d632e9b1f9525619fc5
+    opp_id: OPP-MB-DOCU
+    original_status: UNDER_RESEARCH
+    score: 68.1
+    strategy_version: '1.5'
+    ticker: DOCU
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-02T09:16:01.991882'
+- data:
+    classification: ciclica
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 4
+    input_snapshot_sha256: cccba9443e30626765c21649a8714e6ba9e249df833da935251360a576703cce
+    opp_id: OPP-COMPOUNDER-DOW-0001
+    original_status: UNDER_RESEARCH
+    score: 51
+    strategy_version: positive_fundamentals_v1
+    ticker: DOW
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-02T09:18:04.536986'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MB-DOW
+    ticker: DOW
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2026-12-02T09:18:27.774118'
+- data:
+    classification: Cíclica de materiales; investigación fundamental requerida
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 3
+    input_snapshot_sha256: 9a87253974a2ffb18f9f70921b3cb2ed2a53b5fa9df3cf6ec4143bfa02b70413
+    opp_id: OPP-MB-DOW
+    original_status: UNDER_RESEARCH
+    score: 60
+    strategy_version: '1.5'
+    ticker: DOW
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-02T09:19:48.103109'

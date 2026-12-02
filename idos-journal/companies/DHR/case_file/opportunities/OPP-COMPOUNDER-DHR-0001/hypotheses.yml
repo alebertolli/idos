@@ -1,195 +1,212 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento orgánico de ingresos de los últimos doce meses es inferior
-      al 1% interanual.
+  - condition: El crecimiento orgánico del ejercicio fiscal 2027 es inferior al 2%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Al menos dos segmentos reportan crecimiento orgánico negativo en el
-      último trimestre divulgado.
+  - condition: La compañía informa de contracción orgánica en dos o más de sus tres
+      segmentos durante el ejercicio fiscal 2027.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El crecimiento orgánico de ingresos de los últimos doce meses es inferior al 1%
-    interanual.
-  - Al menos dos segmentos reportan crecimiento orgánico negativo en el último trimestre
-    divulgado.
-  horizon: corto
+  - El crecimiento orgánico del ejercicio fiscal 2027 es inferior al 2%.
+  - La compañía informa de contracción orgánica en dos o más de sus tres segmentos
+    durante el ejercicio fiscal 2027.
+  horizon: medio
   id: H1-OPP-COMPOUNDER-DHR-0001
   opportunity_id: OPP-COMPOUNDER-DHR-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-03-31'
-    expected: 3.0
+    deadline: '2028-03-31'
+    expected: 4.0
     met: null
-    metric: Crecimiento orgánico de ingresos de los últimos doce meses
-    prediction: En los resultados publicados hasta el 2027-03-31, el crecimiento orgánico
-      de ingresos de los últimos doce meses será de al menos el 3% interanual.
-    unit: '% interanual mínimo'
+    metric: Crecimiento orgánico de ingresos en el ejercicio fiscal 2027
+    prediction: En el ejercicio fiscal 2027, los ingresos orgánicos de Danaher crecerán
+      al menos un 4% frente al ejercicio fiscal 2026, según la definición de crecimiento
+      orgánico que utilice la compañía.
+    unit: '% o más'
   priority: critical
   probability: 0.5
-  rationale: La diversificación entre herramientas, consumibles, servicios y diagnóstico
-    puede amortiguar la debilidad de una categoría concreta; además, una recuperación
-    de la utilización de equipos podría impulsar consumibles y servicios asociados.
-    El contexto disponible no confirma pedidos, utilización ni crecimiento orgánico
-    por segmento, por lo que esta recuperación sigue siendo una hipótesis.
-  review_trigger: Dejar de creerla si, en la publicación de resultados disponible
-    al 2027-03-31, el crecimiento orgánico de los últimos doce meses es inferior al
-    1% o si dos segmentos registran crecimiento orgánico negativo durante dos trimestres
-    consecutivos.
+  rationale: Los consumibles y servicios asociados a instrumentos instalados pueden
+    generar ingresos recurrentes y reducir la dependencia de ventas puntuales. El
+    contexto plantea que el mercado podría estar sobrerreaccionando a debilidad cíclica,
+    pero no aporta datos que confirmen esa persistencia; por ello, debe comprobarse
+    en resultados y comentarios segmentarios de la compañía.
+  review_trigger: Dejar de creerla si los resultados anuales de 2027 muestran crecimiento
+    orgánico inferior al 2%, o si la empresa revisa a la baja su previsión anual por
+    debilidad persistente de la demanda.
   secondary_hypotheses: []
-  statement: La demanda de los negocios de Danaher se normalizará lo suficiente para
-    que el crecimiento orgánico de ingresos vuelva a terreno claramente positivo.
+  statement: La demanda de consumibles, servicios y flujos de trabajo integrados permitirá
+    que Danaher retome un crecimiento orgánico positivo, aunque la recuperación de
+    la demanda de equipos sea gradual.
   status: ACTIVE
   ticker: DHR
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El margen de flujo de caja libre del ejercicio fiscal 2026 es inferior
-      al 15%.
+  - condition: Bioprocessing registra crecimiento orgánico inferior al 2% en el ejercicio
+      fiscal 2027.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El flujo de caja libre disminuye interanualmente mientras los ingresos
-      aumentan, y la compañía atribuye la diferencia principalmente a deterioro del
-      capital circulante o a mayores costes operativos.
+  - condition: Life Sciences registra contracción orgánica para el ejercicio fiscal
+      2027.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La dirección atribuye la debilidad de ambos negocios a aplazamientos
+      de demanda persistentes, en vez de a factores temporales, en dos comunicaciones
+      trimestrales consecutivas.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen de flujo de caja libre del ejercicio fiscal 2026 es inferior al 15%.
-  - El flujo de caja libre disminuye interanualmente mientras los ingresos aumentan,
-    y la compañía atribuye la diferencia principalmente a deterioro del capital circulante
-    o a mayores costes operativos.
+  - Bioprocessing registra crecimiento orgánico inferior al 2% en el ejercicio fiscal
+    2027.
+  - Life Sciences registra contracción orgánica para el ejercicio fiscal 2027.
+  - La dirección atribuye la debilidad de ambos negocios a aplazamientos de demanda
+    persistentes, en vez de a factores temporales, en dos comunicaciones trimestrales
+    consecutivas.
   horizon: medio
   id: H2-OPP-COMPOUNDER-DHR-0001
   opportunity_id: OPP-COMPOUNDER-DHR-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-03-31'
-    expected: 18.0
+    deadline: '2028-03-31'
+    expected: 5.0
     met: null
-    metric: Margen de flujo de caja libre
-    prediction: Para el ejercicio fiscal 2026, Danaher reportará un margen de flujo
-      de caja libre de al menos el 18%, calculado como flujo de caja libre dividido
-      por ingresos.
-    unit: '% de ingresos mínimo'
+    metric: Crecimiento orgánico de Bioprocessing en el ejercicio fiscal 2027
+    prediction: En el ejercicio fiscal 2027, el segmento de Bioprocessing crecerá
+      al menos un 5% orgánicamente y el segmento de Life Sciences registrará crecimiento
+      orgánico no negativo.
+    unit: '% o más'
   priority: critical
   probability: 0.5
-  rationale: Los consumibles y servicios recurrentes pueden favorecer la conversión
-    de ventas en caja, mientras que una recuperación del volumen podría mejorar la
-    absorción de costes. No hay datos aportados sobre capital circulante, inversión
-    de capital ni conversión reciente, por lo que la calidad de caja debe comprobarse
-    directamente.
-  review_trigger: Dejar de creerla si los resultados anuales disponibles al 2027-03-31
-    muestran un margen de flujo de caja libre inferior al 15%.
+  rationale: Una recuperación de pedidos y utilización de capacidad en bioprocesamiento
+    podría impulsar la venta de consumibles y equipos, mientras que la normalización
+    de inventarios de clientes puede aliviar una fuente de debilidad temporal. Sin
+    embargo, el contexto no verifica que la normalización haya ocurrido ni su ritmo;
+    la hipótesis exige confirmación en datos segmentarios y comentarios de clientes
+    o de la dirección.
+  review_trigger: Abandonar la hipótesis si, al publicarse los resultados anuales
+    de 2027, Bioprocessing crece menos del 2% orgánicamente o Life Sciences termina
+    el año en contracción orgánica.
   secondary_hypotheses:
   - H1-OPP-COMPOUNDER-DHR-0001
-  statement: La recuperación de ingresos se traducirá en una generación de caja operativa
-    robusta, sin una erosión material de la conversión de beneficios en caja.
+  statement: La recuperación de bioprocesamiento y ciencias de la vida será suficiente
+    para que esos negocios aporten crecimiento orgánico positivo en 2027, sin depender
+    exclusivamente de la fortaleza de otras actividades.
   status: ACTIVE
   ticker: DHR
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de DHR no supera la del índice de referencia
-      en al menos 5 puntos porcentuales al 2027-11-20.
+  - condition: La conversión de flujo de caja libre a beneficio neto ajustado es inferior
+      al 80% en el ejercicio fiscal 2027.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Al 2027-05-20, DHR acumula una rentabilidad inferior a la del índice
-      en 5 puntos porcentuales o más.
+  - condition: La conversión es inferior al 90% durante dos ejercicios trimestrales
+      consecutivos y la causa principal es un deterioro persistente del capital circulante,
+      no una partida identificable como excepcional.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de DHR no supera la del índice de referencia en al menos
-    5 puntos porcentuales al 2027-11-20.
-  - Al 2027-05-20, DHR acumula una rentabilidad inferior a la del índice en 5 puntos
-    porcentuales o más.
+  - La conversión de flujo de caja libre a beneficio neto ajustado es inferior al
+    80% en el ejercicio fiscal 2027.
+  - La conversión es inferior al 90% durante dos ejercicios trimestrales consecutivos
+    y la causa principal es un deterioro persistente del capital circulante, no una
+    partida identificable como excepcional.
   horizon: medio
   id: H3-OPP-COMPOUNDER-DHR-0001
   opportunity_id: OPP-COMPOUNDER-DHR-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-20'
-    expected: 5.0
+    deadline: '2028-03-31'
+    expected: 90.0
     met: null
-    metric: Rentabilidad total relativa frente al S&P 500 Health Care Index
-    prediction: Entre el 2026-11-20 y el 2027-11-20, la rentabilidad total de DHR,
-      incluidos dividendos, superará en al menos 5 puntos porcentuales la del S&P
-      500 Health Care Index de rentabilidad total.
-    unit: puntos porcentuales de exceso de rentabilidad
-  priority: important
+    metric: Flujo de caja libre como porcentaje del beneficio neto ajustado en el
+      ejercicio fiscal 2027
+    prediction: En el ejercicio fiscal 2027, el flujo de caja libre será al menos
+      el 90% del beneficio neto ajustado atribuible a Danaher, utilizando las definiciones
+      divulgadas por la compañía y comprobando su conciliación.
+    unit: '% o más'
+  priority: critical
   probability: 0.5
-  rationale: Una mejora verificable en crecimiento y caja podría reducir la incertidumbre
-    sobre la normalización del negocio y sostener la valoración relativa. Sin embargo,
-    no se dispone de una valoración independiente ni de datos suficientes para concluir
-    que la acción esté infravalorada; la predicción es de rentabilidad relativa, no
-    de un precio objetivo.
-  review_trigger: Dejar de creerla si al 2027-05-20 la rentabilidad total acumulada
-    de DHR queda 5 puntos porcentuales o más por debajo del índice; considerar la
-    predicción refutada al 2027-11-20 si no alcanza la ventaja prevista.
+  rationale: Un modelo con consumibles y servicios recurrentes podría producir flujos
+    de caja relativamente estables, pero esa posibilidad no demuestra por sí sola
+    una conversión efectiva. La conversión debe contrastarse con los estados financieros
+    y considerando capital circulante, gastos de capital y la conciliación entre cifras
+    ajustadas y contables.
+  review_trigger: Dejar de creerla si los resultados anuales de 2027 muestran conversión
+    inferior al 80%, o si la compañía reduce su previsión de flujo de caja por deterioro
+    estructural del capital circulante.
   secondary_hypotheses:
   - H1-OPP-COMPOUNDER-DHR-0001
-  - H2-OPP-COMPOUNDER-DHR-0001
-  statement: Si el crecimiento orgánico y la caja cumplen los umbrales planteados,
-    la acción ofrecerá una rentabilidad total superior a la del índice sectorial de
-    salud durante los doce meses siguientes al corte.
+  statement: Danaher conservará una conversión elevada de beneficios ajustados en
+    flujo de caja libre, lo que respaldará la financiación de inversión y la resiliencia
+    financiera durante la recuperación.
   status: ACTIVE
   ticker: DHR
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento orgánico consolidado es igual o superior al 1% en todos
-      los trimestres informados hasta la fecha objetivo.
+  - condition: La rentabilidad total de DHR queda por debajo de la de XLV en el periodo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Los segmentos principales muestran crecimiento orgánico positivo durante
-      al menos tres trimestres consecutivos.
+  - condition: DHR supera a XLV en menos de 5 puntos porcentuales.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El desempeño relativo positivo coincide con una caída de las previsiones
+      de crecimiento orgánico o de flujo de caja libre, lo que contradice el mecanismo
+      causal propuesto.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El crecimiento orgánico consolidado es igual o superior al 1% en todos los trimestres
-    informados hasta la fecha objetivo.
-  - Los segmentos principales muestran crecimiento orgánico positivo durante al menos
-    tres trimestres consecutivos.
-  horizon: largo
+  - La rentabilidad total de DHR queda por debajo de la de XLV en el periodo.
+  - DHR supera a XLV en menos de 5 puntos porcentuales.
+  - El desempeño relativo positivo coincide con una caída de las previsiones de crecimiento
+    orgánico o de flujo de caja libre, lo que contradice el mecanismo causal propuesto.
+  horizon: medio
   id: H4-OPP-COMPOUNDER-DHR-0001
   opportunity_id: OPP-COMPOUNDER-DHR-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-20'
-    expected: 2.0
+    deadline: '2027-12-02'
+    expected: 5.0
     met: null
-    metric: Número de trimestres con crecimiento orgánico consolidado inferior al
-      1%
-    prediction: En al menos dos de los cuatro trimestres informados hasta el 2027-11-20,
-      el crecimiento orgánico consolidado interanual será inferior al 1%.
-    unit: trimestres como mínimo
+    metric: Rentabilidad total de DHR menos rentabilidad total de XLV
+    prediction: Entre el 2026-12-02 y el 2027-12-02, la rentabilidad total de DHR,
+      incluidos dividendos, superará la rentabilidad total de XLV en al menos 5 puntos
+      porcentuales.
+    unit: puntos porcentuales o más
   priority: important
   probability: 0.5
-  rationale: La exposición a ciencias de la vida, biotecnología y diagnóstico puede
-    diversificar las fuentes de ingresos, pero no elimina el riesgo de contracción
-    simultánea de la demanda, menor utilización de equipos o presión competitiva.
-    La evidencia disponible no permite comprobar la evolución de pedidos ni la fortaleza
-    relativa por segmento.
-  review_trigger: Dejar de creerla si los informes publicados hasta el 2027-11-20
-    muestran crecimiento orgánico consolidado igual o superior al 1% en todos los
-    trimestres disponibles desde el corte.
+  rationale: 'La confirmación de crecimiento y caja podría reducir la percepción de
+    riesgo cíclico y sostener el desempeño relativo. En cambio, una cotización inferior
+    al consenso no prueba infravaloración: sin valoración intrínseca ni datos comparables
+    de múltiplos no puede inferirse un margen de seguridad. La comparación con XLV
+    ofrece un resultado de mercado observable sin asumir un valor razonable no calculado.'
+  review_trigger: Abandonar la hipótesis si, al 2027-12-02, DHR no supera a XLV en
+    al menos 5 puntos porcentuales; reconsiderarla antes si los resultados de 2027
+    refutan H1 o H3.
   secondary_hypotheses:
   - H1-OPP-COMPOUNDER-DHR-0001
-  statement: La diversificación de Danaher no evitará que una debilidad persistente
-    en la demanda de sus negocios reduzca el crecimiento orgánico consolidado por
-    debajo de un nivel compatible con una recuperación sostenida.
+  - H3-OPP-COMPOUNDER-DHR-0001
+  statement: Si la recuperación operativa se confirma, la rentabilidad bursátil de
+    DHR superará a la del ETF del sector sanitario XLV durante los siguientes doce
+    meses; el diferencial frente al consenso de analistas, por sí solo, no bastará
+    para producir esa superioridad.
   status: ACTIVE
   ticker: DHR
   version: 1

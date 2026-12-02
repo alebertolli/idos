@@ -1,146 +1,222 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El margen EBITDA ajustado de los últimos cuatro trimestres aumenta
-      menos de 100 puntos básicos frente al período de referencia.
+  - condition: El margen de EBITDA operativo de los últimos cuatro trimestres no aumenta
+      al menos 2 puntos porcentuales frente a la base definida.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El margen EBITDA ajustado se contrae frente al período de referencia.
+  - condition: Las ventas aumentan, pero el margen no mejora, lo que indicaría que
+      precios, costos o mezcla absorben los beneficios de volumen.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La mejora del margen se revierte en los dos últimos trimestres del
+      período objetivo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen EBITDA ajustado de los últimos cuatro trimestres aumenta menos de 100
-    puntos básicos frente al período de referencia.
-  - El margen EBITDA ajustado se contrae frente al período de referencia.
+  - El margen de EBITDA operativo de los últimos cuatro trimestres no aumenta al menos
+    2 puntos porcentuales frente a la base definida.
+  - Las ventas aumentan, pero el margen no mejora, lo que indicaría que precios, costos
+    o mezcla absorben los beneficios de volumen.
+  - La mejora del margen se revierte en los dos últimos trimestres del período objetivo.
   horizon: medio
   id: H1-OPP-COMPOUNDER-DOW-0001
   opportunity_id: OPP-COMPOUNDER-DOW-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-20'
-    expected: 200.0
+    deadline: '2027-12-31'
+    expected: 2.0
     met: null
-    metric: Cambio del margen EBITDA ajustado consolidado de los últimos cuatro trimestres
-      frente al período de referencia
-    prediction: Para el 2027-11-20, el margen EBITDA ajustado consolidado de los últimos
-      cuatro trimestres habrá aumentado al menos 200 puntos básicos frente al margen
-      de los cuatro trimestres inmediatamente anteriores a la fecha de corte, según
-      resultados publicados por la compañía.
-    unit: puntos básicos
+    metric: Cambio del margen de EBITDA operativo consolidado de últimos cuatro trimestres
+      frente a la base al 2026-12-02
+    prediction: Para el 2027-12-31, el margen de EBITDA operativo consolidado de Dow,
+      calculado sobre los últimos cuatro trimestres reportados, será al menos 2 puntos
+      porcentuales superior al margen de los cuatro trimestres reportados más recientes
+      disponibles al 2026-12-02.
+    unit: puntos porcentuales
   priority: critical
   probability: 0.5
-  rationale: La integración y la diversidad de aplicaciones pueden amortiguar la debilidad
-    de mercados individuales. Si la demanda absorbe más capacidad y mejora la disciplina
-    de oferta, una mayor utilización debería elevar los márgenes; sin embargo, el
-    exceso de capacidad y los costos pueden impedir esa recuperación.
-  review_trigger: Dejar de creerla si, al publicarse los resultados correspondientes
-    al tercer trimestre de 2027, el margen EBITDA ajustado de los últimos cuatro trimestres
-    no supera en al menos 100 puntos básicos el período de referencia.
+  rationale: Si aumentan los spreads de productos químicos y plásticos y la utilización
+    de las plantas, el mayor volumen y la absorción de costos fijos deberían elevar
+    el margen operativo. La tesis depende de que esa mejora no sea neutralizada por
+    materias primas más caras, nueva capacidad o descuentos competitivos.
+  review_trigger: Dejar de creerla si, al publicarse los resultados del segundo trimestre
+    de 2027, el margen de EBITDA operativo acumulado de los últimos cuatro trimestres
+    no ha mejorado al menos 1 punto porcentual frente a la base, o si la compañía
+    atribuye el deterioro a presión persistente de costos o competencia.
   secondary_hypotheses: []
-  statement: La recuperación de la utilización y de los márgenes de productos químicos
-    permitirá que mejore la rentabilidad operativa de Dow durante los próximos doce
-    meses.
+  statement: La mejora cíclica de spreads y utilización se traducirá en una expansión
+    verificable del margen operativo de Dow, no solo en mayores ingresos por precios
+    de venta.
   status: ACTIVE
   ticker: DOW
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El flujo de caja libre acumulado de los cuatro trimestres más recientes
-      es inferior a 500 millones de dólares.
+  - condition: El flujo de caja libre acumulado de los cuatro trimestres previos al
+      objetivo es cero o negativo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El flujo de caja libre acumulado es negativo.
+  - condition: La deuda neta no disminuye al menos 500 millones de dólares frente
+      a la base comparable.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La reducción de deuda neta depende principalmente de ventas de activos
+      o de cambios de perímetro, y no de caja generada por las operaciones.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El flujo de caja libre acumulado de los cuatro trimestres más recientes es inferior
-    a 500 millones de dólares.
-  - El flujo de caja libre acumulado es negativo.
+  - El flujo de caja libre acumulado de los cuatro trimestres previos al objetivo
+    es cero o negativo.
+  - La deuda neta no disminuye al menos 500 millones de dólares frente a la base comparable.
+  - La reducción de deuda neta depende principalmente de ventas de activos o de cambios
+    de perímetro, y no de caja generada por las operaciones.
   horizon: medio
   id: H2-OPP-COMPOUNDER-DOW-0001
   opportunity_id: OPP-COMPOUNDER-DOW-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-20'
+    deadline: '2027-12-31'
     expected: 500.0
     met: null
-    metric: Flujo de caja libre acumulado en los cuatro trimestres más recientes
-    prediction: Para el 2027-11-20, el flujo de caja libre acumulado de los cuatro
-      trimestres más recientes —flujo de efectivo de operaciones menos inversiones
-      de capital— será de al menos 500 millones de dólares.
+    metric: Reducción de deuda neta frente al último cierre trimestral reportado al
+      2026-12-02
+    prediction: Al 2027-12-31, Dow habrá generado flujo de caja libre acumulado positivo
+      durante los cuatro trimestres previos y habrá reducido su deuda neta en al menos
+      500 millones de dólares frente al cierre del último trimestre reportado al 2026-12-02.
+      La deuda neta se comparará sin ajustar por cambios de perímetro, salvo que la
+      compañía los cuantifique por separado.
     unit: millones de dólares
   priority: critical
   probability: 0.5
-  rationale: La mejora de márgenes y utilización prevista en H1 elevaría el efectivo
-    generado por las operaciones. La generación positiva también depende de que el
-    capital de trabajo no absorba de forma persistente el efectivo y de que la inversión
-    de capital se mantenga controlada.
-  review_trigger: Dejar de creerla si, con la publicación de los resultados del tercer
-    trimestre de 2027, el flujo de caja libre acumulado de los cuatro trimestres más
-    recientes es inferior a cero.
+  rationale: Una mejora de márgenes debería aumentar la generación de caja; sin embargo,
+    el capital de trabajo, el gasto de capital, los intereses y la asignación de capital
+    pueden impedir que el EBITDA adicional llegue al balance. Por ello, la caja y
+    la deuda son una prueba independiente de la calidad de la recuperación.
+  review_trigger: Dejar de creerla si, tras la publicación de los resultados del segundo
+    trimestre de 2027, el flujo de caja libre acumulado de los últimos cuatro trimestres
+    es negativo y la deuda neta no muestra una reducción frente a la base.
   secondary_hypotheses:
   - H1-OPP-COMPOUNDER-DOW-0001
-  statement: Una recuperación moderada de la generación operativa de efectivo permitirá
-    a Dow cubrir la inversión de capital y generar flujo de caja libre positivo durante
-    los próximos doce meses.
+  statement: La recuperación operativa, si se materializa, generará flujo de caja
+    libre positivo y reducirá la deuda neta, en vez de quedar absorbida por capital
+    de trabajo, inversión o distribuciones.
   status: ACTIVE
   ticker: DOW
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total de DOW iguala o supera el del índice de referencia
-      durante el período.
+  - condition: El rendimiento total de DOW iguala o queda por debajo del de XLB durante
+      el intervalo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El rendimiento total de DOW queda menos de 5 puntos porcentuales por
-      debajo del índice de referencia.
+  - condition: DOW supera a XLB, pero la ventaja es inferior a 5 puntos porcentuales.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La ventaja relativa se explica principalmente por cambios de composición
+      o distribuciones extraordinarias, sin mejora de márgenes o caja que la respalde.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total de DOW iguala o supera el del índice de referencia durante
-    el período.
-  - El rendimiento total de DOW queda menos de 5 puntos porcentuales por debajo del
-    índice de referencia.
+  - El rendimiento total de DOW iguala o queda por debajo del de XLB durante el intervalo.
+  - DOW supera a XLB, pero la ventaja es inferior a 5 puntos porcentuales.
+  - La ventaja relativa se explica principalmente por cambios de composición o distribuciones
+    extraordinarias, sin mejora de márgenes o caja que la respalde.
   horizon: medio
   id: H3-OPP-COMPOUNDER-DOW-0001
   opportunity_id: OPP-COMPOUNDER-DOW-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-20'
-    expected: -5.0
+    deadline: '2027-12-02'
+    expected: 5.0
     met: null
-    metric: Rendimiento total relativo de DOW frente al S&P 500 Materials Select Sector
-      Index
-    prediction: Entre el 2026-11-20 y el 2027-11-20, el rendimiento total de DOW,
-      incluidos dividendos, quedará al menos 5 puntos porcentuales por debajo del
-      rendimiento total del S&P 500 Materials Select Sector Index.
+    metric: Exceso de rendimiento total de DOW frente a XLB
+    prediction: Entre el 2026-12-02 y el 2027-12-02, el rendimiento total de DOW,
+      incluidos dividendos, superará en al menos 5 puntos porcentuales el rendimiento
+      total del ETF Materials Select Sector SPDR (XLB), calculado en la misma moneda
+      y durante el mismo intervalo.
     unit: puntos porcentuales
   priority: important
   probability: 0.5
-  rationale: La cotización y el consenso se consideran aproximadamente próximos, con
-    valoración provisionalmente justa y alta incertidumbre. Aunque una recuperación
-    operativa podría respaldar la acción, el exceso de capacidad, la demanda débil
-    y los riesgos de costos o regulación pueden evitar que el mercado anticipe una
-    mejora sostenida.
-  review_trigger: Dejar de creerla el 2027-11-20 si el rendimiento total de DOW no
-    queda al menos 5 puntos porcentuales por debajo del índice de referencia; también
-    reevaluarla si, antes de esa fecha, Dow reporta una mejora sostenida de márgenes
-    y flujo de caja que invalide la premisa de valoración justa sin recuperación demostrada.
+  rationale: 'Una expansión persistente de márgenes y generación de caja podría reducir
+    la percepción de que la mejora es transitoria y respaldar una revaloración relativa.
+    No se presupone que la cotización esté infravalorada: la prueba propuesta es el
+    rendimiento total relativo, no un múltiplo objetivo sin soporte suficiente.'
+  review_trigger: Dejar de creerla al cierre del 2027-06-02 si DOW acumula un rendimiento
+    total inferior al de XLB y los resultados publicados hasta esa fecha tampoco muestran
+    expansión de margen o generación de caja acorde con H1 y H2.
   secondary_hypotheses:
   - H1-OPP-COMPOUNDER-DOW-0001
   - H2-OPP-COMPOUNDER-DOW-0001
-  statement: La incertidumbre sobre la recuperación cíclica y la ausencia de evidencia
-    suficiente de ganancias normalizadas limitarán la revalorización de las acciones
-    de Dow frente al mercado durante los próximos doce meses.
+  statement: Si la mejora de márgenes y caja se confirma, el mercado reconocerá una
+    recuperación cíclica sostenible y la acción superará al sector; si no, la tesis
+    de revalorización no quedará validada.
+  status: ACTIVE
+  ticker: DOW
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El margen de EBITDA operativo de los últimos cuatro trimestres mejora
+      al menos 2 puntos porcentuales frente a la base y no retrocede 1 punto porcentual
+      desde el máximo intermedio.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La compañía reporta una mejora sostenida de volúmenes y márgenes, sin
+      evidencias de que descuentos o costos de insumos estén neutralizando la mejora.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El margen de EBITDA operativo de los últimos cuatro trimestres mejora al menos
+    2 puntos porcentuales frente a la base y no retrocede 1 punto porcentual desde
+    el máximo intermedio.
+  - La compañía reporta una mejora sostenida de volúmenes y márgenes, sin evidencias
+    de que descuentos o costos de insumos estén neutralizando la mejora.
+  horizon: medio
+  id: H4-OPP-COMPOUNDER-DOW-0001
+  opportunity_id: OPP-COMPOUNDER-DOW-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-31'
+    expected: 0.0
+    met: null
+    metric: Mejora del margen de EBITDA operativo consolidado de últimos cuatro trimestres
+      frente a la base al 2026-12-02
+    prediction: Para el 2027-12-31, el margen de EBITDA operativo consolidado de los
+      últimos cuatro trimestres no habrá mejorado al menos 2 puntos porcentuales frente
+      a la base de los cuatro trimestres más recientes reportados al 2026-12-02, o
+      habrá retrocedido en al menos 1 punto porcentual desde su máximo trimestral
+      observado entre el 2026-12-02 y el 2027-12-31.
+    unit: puntos porcentuales; la hipótesis prevé menos de 2
+  priority: important
+  probability: 0.5
+  rationale: La nueva capacidad, la presión competitiva y el encarecimiento de insumos
+    pueden limitar la disciplina de precios y reducir la absorción de costos fijos.
+    Así, un repunte inicial de demanda o ingresos podría no convertirse en una mejora
+    persistente de rentabilidad.
+  review_trigger: Dejar de creerla si, al publicarse los resultados del segundo trimestre
+    de 2027, el margen de EBITDA operativo de los últimos cuatro trimestres ya supera
+    en al menos 1 punto porcentual la base y los volúmenes de los segmentos relevantes
+    no muestran deterioro.
+  secondary_hypotheses:
+  - H1-OPP-COMPOUNDER-DOW-0001
+  statement: La recuperación cíclica no será duradera si la capacidad y la competencia
+    impiden que el aumento de utilización se sostenga; en ese escenario, el margen
+    operativo volverá a contraerse.
   status: ACTIVE
   ticker: DOW
   version: 1

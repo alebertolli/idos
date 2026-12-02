@@ -1,196 +1,201 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Churn anualizado igual o superior al 7% en la medición del 30 de septiembre
-      de 2027.
+  - condition: El crecimiento interanual de los ingresos de los últimos doce meses
+      es inferior al 5% en la información financiera más reciente disponible al 2027-12-02.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Incremento sostenido del churn durante dos trimestres consecutivos.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - Churn anualizado igual o superior al 7% en la medición del 30 de septiembre de
-    2027.
-  - Incremento sostenido del churn durante dos trimestres consecutivos.
-  horizon: corto
-  id: H4-OPP-MB-DOCU
-  opportunity_id: OPP-MB-DOCU
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-09-30'
-    expected: 5.0
-    met: null
-    metric: tasa_churn
-    prediction: La tasa de churn anualizada será ≤ 5% al 2027-09-30.
-    unit: '%'
-  priority: important
-  probability: 0.5
-  rationale: La incorporación de funcionalidades IA mejora la experiencia del usuario
-    y la retención, y la empresa ha lanzado un programa de fidelización basado en
-    precios escalonados que históricamente disminuye el churn en SaaS.
-  review_trigger: Si al 2027-10-01 la tasa de churn es ≥ 7%.
-  secondary_hypotheses:
-  - H1-OPP-MB-DOCU
-  statement: DocuSign reducirá su tasa de churn anualizada de clientes de suscripción
-    a 5% o menos para el 30 de septiembre de 2027.
-  status: ACTIVE
-  ticker: DOCU
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: Los ingresos de suscripción del ejercicio fiscal 2028 crecen menos
-      del 6% interanual.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La dirección atribuye la desaceleración a una adopción de IAM inferior
-      a la prevista o no comunica evidencia de expansión comercial de IAM en sus resultados
-      o presentaciones para inversores.
+  - condition: La empresa registra una contracción interanual de ingresos en dos trimestres
+      consecutivos antes de la fecha objetivo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Los ingresos de suscripción del ejercicio fiscal 2028 crecen menos del 6% interanual.
-  - La dirección atribuye la desaceleración a una adopción de IAM inferior a la prevista
-    o no comunica evidencia de expansión comercial de IAM en sus resultados o presentaciones
-    para inversores.
+  - El crecimiento interanual de los ingresos de los últimos doce meses es inferior
+    al 5% en la información financiera más reciente disponible al 2027-12-02.
+  - La empresa registra una contracción interanual de ingresos en dos trimestres consecutivos
+    antes de la fecha objetivo.
   horizon: medio
   id: H1-OPP-MB-DOCU
   opportunity_id: OPP-MB-DOCU
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 9.0
+    deadline: '2027-12-02'
+    expected: 5.0
     met: null
-    metric: Crecimiento interanual de los ingresos de suscripción en el ejercicio
-      fiscal 2028
-    prediction: En el ejercicio fiscal 2028, los ingresos de suscripción crecerán
-      al menos un 9% interanual, según los resultados anuales publicados hasta el
-      2028-03-31. La confirmación será más sólida si la empresa también informa de
-      nuevas implementaciones empresariales o ampliaciones de clientes vinculadas
-      a IAM o a funciones de IA.
+    metric: Crecimiento interanual de ingresos de los últimos doce meses
+    prediction: En el trimestre fiscal más próximo al 2027-12-02, los ingresos de
+      los últimos doce meses serán al menos un 5% superiores a los de los doce meses
+      comparables anteriores.
     unit: '%'
   priority: critical
   probability: 0.5
-  rationale: La tesis plantea que la plataforma de gestión de acuerdos digitales ofrece
-    una ventaja competitiva y que IAM puede ampliar el valor que DocuSign ofrece a
-    clientes existentes y nuevos. Una mayor adopción debería reflejarse en el crecimiento
-    de los ingresos recurrentes, aunque la empresa no divulgue una métrica independiente
-    de ingresos de IAM.
-  review_trigger: Dejar de creerla si los resultados del ejercicio fiscal 2028 publicados
-    hasta el 2028-03-31 muestran crecimiento de ingresos de suscripción inferior al
-    6% interanual, o si antes de esa fecha la empresa reconoce que la demanda de IAM
-    no está generando expansión comercial material.
+  rationale: La evidencia suministrada indica crecimiento histórico de ingresos, pero
+    no cuantifica la penetración de mercado ni permite atribuir el crecimiento a nuevos
+    clientes, expansión de uso o precios. La hipótesis propone un umbral futuro verificable,
+    no da por probada la durabilidad de la demanda.
+  review_trigger: Dejar de creerla si un informe trimestral publicado antes del 2027-12-02
+    muestra ingresos interanuales decrecientes y la guía de la empresa no anticipa
+    una recuperación que permita alcanzar el umbral al cierre del horizonte.
   secondary_hypotheses: []
-  statement: La adopción de Intelligent Agreement Management (IAM), incluidas sus
-    funciones de IA, contribuirá a acelerar el crecimiento del negocio de suscripción
-    de DocuSign.
+  statement: DocuSign mantendrá crecimiento positivo de ingresos, señal de que la
+    plataforma de gestión de acuerdos sigue generando demanda y expansión comercial.
   status: ACTIVE
   ticker: DOCU
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El margen de flujo de caja libre del ejercicio fiscal 2028 es inferior
-      al 22%.
+  - condition: El margen bruto de los últimos doce meses cae por debajo del 78% en
+      la información disponible al 2027-12-02.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El flujo de caja operativo no cubre al menos cinco veces el gasto por
-      intereses del ejercicio fiscal 2028, si la empresa informa un gasto por intereses
-      positivo y comparable.
+  - condition: El margen bruto disminuye al menos 2 puntos porcentuales interanuales
+      durante dos trimestres consecutivos antes de la fecha objetivo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen de flujo de caja libre del ejercicio fiscal 2028 es inferior al 22%.
-  - El flujo de caja operativo no cubre al menos cinco veces el gasto por intereses
-    del ejercicio fiscal 2028, si la empresa informa un gasto por intereses positivo
-    y comparable.
+  - El margen bruto de los últimos doce meses cae por debajo del 78% en la información
+    disponible al 2027-12-02.
+  - El margen bruto disminuye al menos 2 puntos porcentuales interanuales durante
+    dos trimestres consecutivos antes de la fecha objetivo.
   horizon: medio
   id: H2-OPP-MB-DOCU
   opportunity_id: OPP-MB-DOCU
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 25.0
+    deadline: '2027-12-02'
+    expected: 78.0
     met: null
-    metric: Margen de flujo de caja libre del ejercicio fiscal 2028
-    prediction: En el ejercicio fiscal 2028, el margen de flujo de caja libre será
-      de al menos el 25%. Se calculará como flujo de caja operativo menos compras
-      de propiedad y equipo, dividido por ingresos, usando cifras del informe anual.
+    metric: Margen bruto de los últimos doce meses
+    prediction: El margen bruto de los últimos doce meses será de al menos el 78%
+      al 2027-12-02.
     unit: '%'
   priority: critical
   probability: 0.5
-  rationale: Una plataforma de software con ingresos recurrentes puede convertir la
-    expansión de clientes y productos en caja si el crecimiento de ingresos supera
-    el aumento de los costes operativos y de infraestructura. La generación de caja
-    también es relevante frente al riesgo señalado de cobertura limitada de intereses.
-  review_trigger: Dejar de creerla si el informe anual del ejercicio fiscal 2028 publicado
-    hasta el 2028-03-31 muestra un margen de flujo de caja libre inferior al 22%,
-    o si la empresa revisa a la baja su perspectiva de caja por costes persistentes
-    de IA, retención de clientes o servicio de deuda.
+  rationale: La tesis exige que el crecimiento se sostenga conservando el margen bruto.
+    El material suministrado no incluye una serie cuantitativa de márgenes ni evidencia
+    sobre costos incrementales; por tanto, se plantea un umbral que deberá contrastarse
+    con los estados financieros futuros.
+  review_trigger: Dejar de creerla si un informe financiero sitúa el margen bruto
+    por debajo del 78% y la empresa no identifica un efecto temporal cuantificado
+    con una fecha concreta de reversión.
   secondary_hypotheses:
   - H1-OPP-MB-DOCU
-  statement: DocuSign mantendrá o mejorará la generación de caja a medida que invierte
-    en IAM, evitando que la expansión de productos de IA deteriore materialmente la
-    rentabilidad de caja.
+  statement: DocuSign conservará un margen bruto elevado mientras crecen los ingresos,
+    sin que el costo de prestar la plataforma deteriore sustancialmente su economía
+    unitaria.
   status: ACTIVE
   ticker: DOCU
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total de DOCU durante el periodo queda igual o por debajo
-      del del Nasdaq-100.
+  - condition: El margen de FCF de los últimos doce meses es inferior al 18% en la
+      información disponible al 2027-12-02.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Al 2028-11-22, el crecimiento de ingresos de suscripción del ejercicio
-      fiscal 2028 es inferior al 6% interanual o el margen de flujo de caja libre
-      es inferior al 22%.
+  - condition: El FCF de los últimos doce meses es negativo en cualquier fecha de
+      reporte anterior al objetivo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total de DOCU durante el periodo queda igual o por debajo del del
-    Nasdaq-100.
-  - Al 2028-11-22, el crecimiento de ingresos de suscripción del ejercicio fiscal
-    2028 es inferior al 6% interanual o el margen de flujo de caja libre es inferior
-    al 22%.
-  horizon: largo
+  - El margen de FCF de los últimos doce meses es inferior al 18% en la información
+    disponible al 2027-12-02.
+  - El FCF de los últimos doce meses es negativo en cualquier fecha de reporte anterior
+    al objetivo.
+  horizon: medio
   id: H3-OPP-MB-DOCU
   opportunity_id: OPP-MB-DOCU
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-11-22'
-    expected: 15.0
+    deadline: '2027-12-02'
+    expected: 18.0
     met: null
-    metric: Rendimiento total superior de DOCU frente al Nasdaq-100
-    prediction: Entre el 2026-11-22 y el 2028-11-22, el rendimiento total de DOCU,
-      incluidos dividendos si los hubiera, superará en al menos 15 puntos porcentuales
-      el rendimiento total del Nasdaq-100.
-    unit: puntos porcentuales
-  priority: important
+    metric: Margen de FCF de los últimos doce meses
+    prediction: El margen de flujo de caja libre de los últimos doce meses será de
+      al menos el 18% al 2027-12-02, calculado como FCF dividido por ingresos del
+      mismo periodo.
+    unit: '%'
+  priority: critical
   probability: 0.5
-  rationale: Si la adopción de IAM respalda el crecimiento de los ingresos y la caja,
-    los inversores podrían asignar a DocuSign una valoración relativa más favorable.
-    La elevada volatilidad de la acción hace que esta hipótesis sea menos segura que
-    las hipótesis operativas y financieras.
-  review_trigger: Dejar de creerla si, al cierre del 2027-11-22, DOCU acumula un rendimiento
-    total inferior al del Nasdaq-100 por 20 puntos porcentuales o más y los resultados
-    publicados no muestran crecimiento de ingresos de suscripción de al menos el 6%;
-    reevaluar definitivamente el 2028-11-22.
+  rationale: La evidencia suministrada señala crecimiento histórico del FCF, pero
+    no permite evaluar su conversión, su relación con ingresos ni la necesidad de
+    reinversión incremental. La hipótesis comprueba si la generación de caja acompaña
+    al negocio en un horizonte futuro.
+  review_trigger: Dejar de creerla si el margen de FCF queda por debajo del 18% en
+    dos informes trimestrales consecutivos y la empresa no ofrece una explicación
+    temporal respaldada por cifras.
   secondary_hypotheses:
   - H1-OPP-MB-DOCU
   - H2-OPP-MB-DOCU
-  statement: El mercado reconocerá parcialmente el potencial de crecimiento de IAM
-    y la capacidad de generación de caja de DocuSign, produciendo un rendimiento bursátil
-    superior al del mercado tecnológico de referencia.
+  statement: El crecimiento de ingresos se traducirá en generación sustancial de caja
+    libre, con un margen de FCF que se mantenga por encima de un umbral mínimo.
+  status: ACTIVE
+  ticker: DOCU
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La rentabilidad total de DOCU queda igual o por debajo de la del Nasdaq-100
+      en el periodo, ajustada por dividendos y acciones corporativas.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: DOCU supera al índice, pero no alcanza al menos 5 puntos porcentuales
+      de rentabilidad relativa.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: Al 2027-12-02 no se cumplen los umbrales de H1, H2 y H3; en ese caso,
+      no se valida el mecanismo fundamental propuesto, aunque la acción haya subido.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La rentabilidad total de DOCU queda igual o por debajo de la del Nasdaq-100 en
+    el periodo, ajustada por dividendos y acciones corporativas.
+  - DOCU supera al índice, pero no alcanza al menos 5 puntos porcentuales de rentabilidad
+    relativa.
+  - Al 2027-12-02 no se cumplen los umbrales de H1, H2 y H3; en ese caso, no se valida
+    el mecanismo fundamental propuesto, aunque la acción haya subido.
+  horizon: largo
+  id: H4-OPP-MB-DOCU
+  opportunity_id: OPP-MB-DOCU
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-12-02'
+    expected: 5.0
+    met: null
+    metric: Rentabilidad total acumulada de DOCU menos rentabilidad total acumulada
+      del Nasdaq-100
+    prediction: Entre el 2026-12-02 y el 2028-12-02, la rentabilidad total de DOCU
+      superará la del Nasdaq-100 en al menos 5 puntos porcentuales. La condición fundamental
+      se considerará cumplida si H1, H2 y H3 alcanzan sus umbrales en la fecha objetivo
+      de cada una.
+    unit: puntos porcentuales
+  priority: important
+  probability: 0.5
+  rationale: 'El material disponible señala dispersión entre objetivos de analistas,
+    pero no aporta las estimaciones que la explican ni permite derivar un valor razonable.
+    La hipótesis no supone que esa dispersión implique infravaloración: plantea una
+    prueba de mercado condicionada a la entrega de resultados operativos y financieros.'
+  review_trigger: Dejar de creerla si, al 2027-12-02, falla cualquiera de los umbrales
+    de H1, H2 o H3, o si antes de esa fecha la rentabilidad relativa acumulada de
+    DOCU es inferior en 15 puntos porcentuales o más a la del Nasdaq-100.
+  secondary_hypotheses:
+  - H1-OPP-MB-DOCU
+  - H2-OPP-MB-DOCU
+  - H3-OPP-MB-DOCU
+  statement: Si DocuSign cumple los umbrales de crecimiento, margen bruto y FCF, sus
+    acciones ofrecerán una rentabilidad total superior a la del Nasdaq-100 durante
+    el horizonte siguiente.
   status: ACTIVE
   ticker: DOCU
   version: 1
