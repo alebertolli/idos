@@ -1,0 +1,24 @@
+confidence: LOW
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación requerida'
+- 'Market error: No se valida un error de valoración con la evidencia disponible.'
+- 'Thesis: Chevron es una compañía integrada de energía y químicos, con actividades
+  Upstream y Downstream según el resumen financiero. El FCF TTM reportado a 2026-09-30
+  fue USD 34.074 millones, frente a USD 16.5'
+generated_at: '2026-12-02T08:48:52.898480-03:00'
+id: ass-c4aa4a5d
+recommendation: REVIEW
+risks:
+- fuente: StockAnalysis, estadísticas de CVX; TTM al 2026-09-30 y FY 2024.
+  riesgo: 'La serie de FCF muestra variaciones relevantes entre períodos: el proveedor
+    reporta crecimiento TTM de 120,91% a 2026-09-30 y crecimiento FY 2024 de -23,94%.'
+- fuente: StockAnalysis, estadísticas de CVX; período Current al 2026-09-30.
+  riesgo: 'El saldo reportado de net cash es negativo: -USD 28.545 millones al 2026-09-30;
+    el dato por sí solo no establece capacidad de servicio de deuda.'
+- fuente: Ausencia de esos campos en el Research Intake Package y el resumen financiero.
+  riesgo: No se aportan datos verificables del paquete sobre retornos sobre capital,
+    reservas, producción, inversión futura o desempeño por segmento.
+score: 42
+status: COMPLETED
+version: '3.0'

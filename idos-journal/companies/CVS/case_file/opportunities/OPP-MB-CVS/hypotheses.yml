@@ -1,145 +1,6 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Los ingresos comparables del segmento en el ejercicio fiscal 2027 crecen
-      menos de un 2% frente al ejercicio fiscal 2026.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: CVS deja de publicar datos que permitan calcular la variación comparable
-      del segmento.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - Los ingresos comparables del segmento en el ejercicio fiscal 2027 crecen menos
-    de un 2% frente al ejercicio fiscal 2026.
-  - CVS deja de publicar datos que permitan calcular la variación comparable del segmento.
-  horizon: medio
-  id: H1-OPP-MB-CVS
-  opportunity_id: OPP-MB-CVS
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-04-30'
-    expected: 2.0
-    met: null
-    metric: Crecimiento interanual de ingresos comparables de Pharmacy & Consumer
-      Wellness
-    prediction: En los resultados del ejercicio fiscal 2027, los ingresos del segmento
-      Pharmacy & Consumer Wellness serán al menos un 2% superiores a los del ejercicio
-      fiscal 2026, usando cifras comparables publicadas por CVS.
-    unit: porcentaje mínimo en el ejercicio fiscal 2027
-  priority: important
-  probability: 0.5
-  rationale: La diversificación entre farmacia minorista, servicios de beneficios
-    farmacéuticos y atención sanitaria puede sostener ingresos incluso si un segmento
-    afronta presión. Esta hipótesis se limita a una medida verificable y no presupone
-    que el crecimiento se traduzca en mayor rentabilidad.
-  review_trigger: Dejar de creerla cuando CVS publique sus resultados anuales de 2027
-    si el crecimiento comparable del segmento es inferior al 2%, o el 2028-04-30 si
-    para entonces no existe una medida verificable.
-  secondary_hypotheses: []
-  statement: El negocio de servicios farmacéuticos de CVS mantendrá crecimiento nominal
-    durante el ejercicio fiscal 2027.
-  status: ACTIVE
-  ticker: CVS
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: La razón entre beneficio operativo consolidado y gasto por intereses
-      consolidado es igual o superior a 1,0x en el ejercicio fiscal 2027.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Los estados financieros publicados no permiten identificar por separado
-      el beneficio operativo y el gasto por intereses.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - La razón entre beneficio operativo consolidado y gasto por intereses consolidado
-    es igual o superior a 1,0x en el ejercicio fiscal 2027.
-  - Los estados financieros publicados no permiten identificar por separado el beneficio
-    operativo y el gasto por intereses.
-  horizon: medio
-  id: H2-OPP-MB-CVS
-  opportunity_id: OPP-MB-CVS
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-04-30'
-    expected: 1.0
-    met: null
-    metric: Beneficio operativo consolidado dividido por gasto por intereses consolidado
-    prediction: Para el ejercicio fiscal 2027, la razón entre beneficio operativo
-      consolidado y gasto por intereses consolidado será inferior a 1,0x, calculada
-      con cifras anuales reportadas por CVS.
-    unit: veces, inferior a 1,0x
-  priority: critical
-  probability: 0.5
-  rationale: La tesis señala una cobertura de intereses de 0x y deuda neta elevada.
-    Si la generación operativa no mejora lo suficiente en relación con el coste de
-    la deuda, el beneficio operativo no cubrirá íntegramente los intereses. La predicción
-    define la cobertura con partidas contables observables para evitar depender de
-    una cifra de consenso.
-  review_trigger: Dejar de creerla cuando CVS publique sus resultados anuales de 2027
-    si la cobertura calculada es igual o superior a 1,0x; si no se publican datos
-    suficientes, reevaluarla el 2028-04-30.
-  secondary_hypotheses: []
-  statement: La capacidad de CVS para cubrir los intereses con beneficio operativo
-    seguirá siendo insuficiente durante el ejercicio fiscal 2027.
-  status: ACTIVE
-  ticker: CVS
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El flujo de caja libre calculado con flujo de caja operativo menos
-      inversiones de capital es inferior a 4.000 millones de dólares en el ejercicio
-      fiscal 2027.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: CVS no proporciona cifras que permitan calcular ambos componentes de
-      forma consistente.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El flujo de caja libre calculado con flujo de caja operativo menos inversiones
-    de capital es inferior a 4.000 millones de dólares en el ejercicio fiscal 2027.
-  - CVS no proporciona cifras que permitan calcular ambos componentes de forma consistente.
-  horizon: medio
-  id: H3-OPP-MB-CVS
-  opportunity_id: OPP-MB-CVS
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-04-30'
-    expected: 4000.0
-    met: null
-    metric: Flujo de caja operativo menos inversiones de capital
-    prediction: El flujo de caja libre del ejercicio fiscal 2027 será de al menos
-      4.000 millones de dólares, definido como flujo de caja operativo menos inversiones
-      de capital, usando cifras reportadas por CVS.
-    unit: millones de dólares, mínimo en el ejercicio fiscal 2027
-  priority: critical
-  probability: 0.5
-  rationale: La tesis atribuye al modelo diversificado una generación sólida de flujo
-    de caja libre. La generación positiva permitiría atender necesidades de liquidez
-    y potencialmente reducir deuda, pero no demostraría por sí sola que la cobertura
-    de intereses sea suficiente.
-  review_trigger: Dejar de creerla cuando CVS publique sus resultados anuales de 2027
-    si el flujo de caja libre es inferior a 4.000 millones de dólares; si la información
-    no es calculable, reevaluarla el 2028-04-30.
-  secondary_hypotheses: []
-  statement: CVS conservará generación positiva de flujo de caja libre en el ejercicio
-    fiscal 2027, aunque la deuda siga siendo un riesgo relevante.
-  status: ACTIVE
-  ticker: CVS
-  version: 1
-- confidence: 0.0
-  falsification:
   - condition: El rendimiento total de CVS es igual o superior al del S&P 500 menos
       10 puntos porcentuales durante el periodo definido.
     metric: ''
@@ -182,6 +43,149 @@ hypotheses:
   statement: La acción de CVS tendrá un rendimiento inferior al del S&P 500 durante
     los 12 meses posteriores a la fecha de corte, coherente con que el mercado no
     descuente plenamente el riesgo financiero descrito en la tesis.
+  status: ACTIVE
+  ticker: CVS
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El margen bruto consolidado TTM al 2027-06-30 cae más de 50 puntos
+      básicos frente al TTM del 2026-06-30.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: Dos informes trimestrales consecutivos muestran una caída interanual
+      del margen bruto consolidado superior a 50 puntos básicos.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El margen bruto consolidado TTM al 2027-06-30 cae más de 50 puntos básicos frente
+    al TTM del 2026-06-30.
+  - Dos informes trimestrales consecutivos muestran una caída interanual del margen
+    bruto consolidado superior a 50 puntos básicos.
+  horizon: medio
+  id: H1-OPP-MB-CVS
+  opportunity_id: OPP-MB-CVS
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-06-30'
+    expected: -50.0
+    met: null
+    metric: Variación del margen bruto consolidado TTM frente al 2026-06-30
+    prediction: El margen bruto consolidado TTM informado para el periodo terminado
+      el 2027-06-30 estará como máximo 50 puntos básicos por debajo del margen bruto
+      TTM del 2026-06-30.
+    unit: puntos básicos o mejor
+  priority: important
+  probability: 0.5
+  rationale: La tesis identifica una contracción histórica del margen bruto, pero
+    también una recuperación del FCF TTM hasta 2026-06-30. Si esa recuperación refleja
+    mejoras operativas sostenibles y no solo factores temporales, debería observarse
+    una estabilización del margen en los resultados posteriores.
+  review_trigger: Abandonar la hipótesis si un informe trimestral publicado antes
+    del 2027-06-30 muestra una caída interanual del margen bruto consolidado superior
+    a 100 puntos básicos y la dirección no atribuye el deterioro a un efecto puntual
+    cuantificado.
+  secondary_hypotheses: []
+  statement: La presión sobre el margen bruto consolidado de CVS se moderará durante
+    los próximos doce meses, en lugar de acelerarse.
+  status: ACTIVE
+  ticker: CVS
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El FCF TTM al 2027-06-30 es inferior al 90% del FCF TTM al 2026-06-30.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El FCF TTM cae por debajo del 90% de la referencia durante dos publicaciones
+      trimestrales consecutivas, sin que la diferencia se explique por estacionalidad
+      documentada.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El FCF TTM al 2027-06-30 es inferior al 90% del FCF TTM al 2026-06-30.
+  - El FCF TTM cae por debajo del 90% de la referencia durante dos publicaciones trimestrales
+    consecutivas, sin que la diferencia se explique por estacionalidad documentada.
+  horizon: medio
+  id: H2-OPP-MB-CVS
+  opportunity_id: OPP-MB-CVS
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-06-30'
+    expected: 90.0
+    met: null
+    metric: FCF TTM al 2027-06-30 como proporción del FCF TTM al 2026-06-30
+    prediction: El FCF TTM informado para el periodo terminado el 2027-06-30 será
+      al menos el 90% del FCF TTM informado para el 2026-06-30, usando la misma definición
+      y tratamiento de inversiones en capital.
+    unit: porcentaje mínimo
+  priority: critical
+  probability: 0.5
+  rationale: El contexto señala una recuperación del FCF TTM frente a ejercicios previos,
+    aunque no proporciona su cuantía ni confirma su composición. Si esa mejora se
+    sostiene mediante generación de caja operativa y no por factores transitorios,
+    el FCF TTM posterior debería mantenerse cerca del nivel de referencia.
+  review_trigger: Abandonar la hipótesis si CVS publica un FCF TTM inferior al 90%
+    de la referencia de 2026-06-30 en dos informes trimestrales consecutivos, o si
+    revisa materialmente a la baja la generación de caja esperada para los siguientes
+    doce meses.
+  secondary_hypotheses:
+  - H1-OPP-MB-CVS
+  statement: CVS conservará la mayor parte de la recuperación de flujo de caja libre
+    TTM observada hasta 2026-06-30 durante los doce meses siguientes.
+  status: ACTIVE
+  ticker: CVS
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El rendimiento total de CVS menos el rendimiento total del S&P 500
+      es inferior a 5 puntos porcentuales al 2027-12-02.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: CVS registra un rendimiento total negativo durante el periodo y el
+      S&P 500 no registra un rendimiento total negativo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El rendimiento total de CVS menos el rendimiento total del S&P 500 es inferior
+    a 5 puntos porcentuales al 2027-12-02.
+  - CVS registra un rendimiento total negativo durante el periodo y el S&P 500 no
+    registra un rendimiento total negativo.
+  horizon: medio
+  id: H3-OPP-MB-CVS
+  opportunity_id: OPP-MB-CVS
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-02'
+    expected: 5.0
+    met: null
+    metric: Rendimiento total de CVS menos rendimiento total del S&P 500
+    prediction: Entre 2026-12-02 y 2027-12-02, el rendimiento total de CVS, incluidos
+      dividendos reinvertidos, superará en al menos 5 puntos porcentuales el rendimiento
+      total del S&P 500 durante el mismo periodo.
+    unit: puntos porcentuales mínimo
+  priority: important
+  probability: 0.5
+  rationale: La combinación de una recuperación reciente del FCF y la posibilidad
+    de estabilización de márgenes puede reducir la percepción de riesgo financiero
+    y favorecer una revaloración relativa. Esta lectura queda invalidada si la presión
+    sobre márgenes o la caja persiste.
+  review_trigger: Abandonar la hipótesis si, antes del 2027-12-02, el rendimiento
+    total acumulado de CVS queda al menos 15 puntos porcentuales por debajo del S&P
+    500 y los resultados publicados muestran simultáneamente deterioro del FCF TTM
+    respecto de la referencia de 2026-06-30.
+  secondary_hypotheses:
+  - H2-OPP-MB-CVS
+  statement: La acción de CVS tendrá un rendimiento total superior al del S&P 500
+    durante el año posterior a la fecha de corte, si la generación de caja no se deteriora
+    materialmente.
   status: ACTIVE
   ticker: CVS
   version: 1

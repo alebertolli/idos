@@ -1,188 +1,278 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - La descripción suministrada de productos y mercados podría ser compatible con
-    diferenciación técnica y demanda recurrente, pero no verifica la existencia ni
-    la durabilidad de un moat.
-  - Las observaciones aisladas de FCF, margen operativo y crecimiento no bastan para
-    concluir que la generación de caja sea sostenible o que el crecimiento sea estructural.
-  - La brecha entre la cotización observada y los objetivos de analistas podría ser
-    una oportunidad o reflejar expectativas desalineadas; los datos no permiten resolverlo.
-  - La exposición sectorial a regulación ambiental, seguridad de producto y ciclos
-    industriales merece investigación, pero no demuestra un incidente específico.
-  - La observación financiera fcf registra valor 856000000.0, unidad provider_financial_currency,
-    período TTM terminado el 2026-06-30 y selected_source stockanalysis.com; observada
-    el 2026-10-30. La entrada no declara explícitamente la moneda de esa observación
-    individual.
-  - La observación financiera operating_margin_pct registra 14.238999999999999 percentage_points,
-    con fecha de período 2026-06-30, selected_source yfinance y período reportado
-    no especificado; observada el 2026-11-01.
-  - La observación financiera revenue_growth_pct registra 4.0 percentage_points, con
-    fecha de período 2026-06-30, selected_source yfinance y período reportado no especificado;
-    observada el 2026-11-01.
+  - Las actividades y marcas descritas en el contexto podrían ofrecer diferenciación
+    y costos de cambio, pero el moat no queda probado con los datos de esta entrada.
+  - La evidencia financiera aislada no permite concluir que la generación de caja
+    sea sostenible ni evaluar la solvencia.
+  - El consenso de objetivos podría reflejar expectativas optimistas compartidas;
+    no es una estimación independiente del valor intrínseco.
+  - La oportunidad de inversión no está suficientemente demostrada y la conclusión
+    sobre error de valoración es incierta.
+  - La observación fcf reporta 856000000 USD, TTM con period_end_date 2026-06-30,
+    seleccionada de stockanalysis.com; unidad registrada como provider_financial_currency.
+  - La observación revenue_growth_pct reporta 4.1000000000000005 puntos porcentuales,
+    con period_end_date 2026-09-30, seleccionada de yfinance; el período está indicado
+    como PROVIDER_REPORTED_UNSPECIFIED.
+  - La observación operating_margin_pct reporta 14.389 puntos porcentuales, con period_end_date
+    2026-09-30, seleccionada de yfinance; el período está indicado como PROVIDER_REPORTED_UNSPECIFIED.
+  - La cotización registrada es USD 139.67999267578125 con as_of_date 2026-10-30,
+    fuente yfinance.
+  - El consenso de objetivos registrado es USD 172.47, con rango USD 145 a USD 190
+    y observed_at 2026-12-02, fuentes stockanalysis y yfinance.
   preguntas_abiertas:
-  - ¿Cuáles son la deuda bruta y neta, los vencimientos, el coste de financiación,
-    la liquidez disponible y la cobertura de intereses?
-  - ¿Cómo han evolucionado ingresos, márgenes, FCF, capital de trabajo y capex en
-    varios ejercicios y trimestres comparables?
-  - ¿Qué proporción del crecimiento es orgánica, por precio y por volumen, y cómo
-    se desglosa por segmento y geografía?
-  - ¿Qué evidencia primaria existe sobre participación de mercado, poder de fijación
-    de precios, retención de clientes y costes de cambio?
-  - ¿Cuál es la trayectoria verificable de la dirección en adquisiciones, desinversiones,
-    recompras, dividendos e inversión de capital?
-  - ¿Existen litigios, contingencias ambientales, obligaciones de remediación o riesgos
-    de seguridad de producto materiales no incluidos en la evidencia aportada?
-  - ¿Qué período y definición utiliza el proveedor para las observaciones de margen
-    operativo y crecimiento de ingresos?
-catalizadores_previos: &id001 []
-clasificacion_oportunidad:
-  categoria: quality_at_fair_price
-  categorias_descartadas: Compounder y compounder_castigado requieren evidencia más
-    sólida sobre retornos, resiliencia, crecimiento y moat, además de una caída o
-    descuento demostrable. Turnaround no está sustentado por evidencia de deterioro
-    operativo ni de un plan de recuperación. Deep value no puede justificarse sin
-    múltiplos y valoración de activos observables. Cíclica puede ser una exposición
-    relevante para una empresa de materiales, pero la información disponible no permite
-    afirmar que sea la característica dominante. Special situation carece de un evento
-    corporativo verificado en la evidencia aportada. Distressed no está respaldada
-    por datos de solvencia. Hype no se sostiene sin indicios de valoración especulativa
-    o ausencia de beneficios. Value trap requiere evidencia de destrucción estructural
-    de valor que no está disponible.
-  justificacion: La descripción suministrada apunta a un negocio de materiales y soluciones
-    especializadas con aplicaciones en salud, agua y protección, características compatibles
-    con cierta diferenciación y demanda recurrente. Sin embargo, la evidencia disponible
-    no demuestra la fortaleza ni la duración del moat, y no aporta múltiplos actuales
-    suficientes para afirmar que exista una gran infravaloración. La cotización observada
-    es de USD 139,68 y el consenso de objetivos de analistas es USD 172,47; este último
-    es una referencia de terceros, no una valoración independiente. La categoría es
-    provisional y refleja calidad potencial a precio razonable, no una conclusión
-    de que el valor razonable esté probado.
-comparativa_catalizadores:
-- delta_pct: 40
-  descripcion: Resultados futuros que confirmen crecimiento de ingresos y generación
-    de caja sostenibles.
-  estado: nuevo
-  nota_comparacion: No se proporcionaron catalizadores históricos en el JSON previo;
-    se registra como nuevo y no puede evaluarse cumplimiento.
-  probabilidad_actual: 40
-  probabilidad_anterior: 0
-- delta_pct: 35
-  descripcion: Revisión de expectativas de valoración a partir de evidencia operativa
-    que contraste con los objetivos de analistas observados.
-  estado: nuevo
-  nota_comparacion: No se proporcionaron catalizadores históricos en el JSON previo;
-    se registra como nuevo. La probabilidad es una estimación analítica no calibrada.
-  probabilidad_actual: 35
-  probabilidad_anterior: 0
-dominio_business_quality:
-  analisis: La descripción del negocio sugiere productos y soluciones especializados,
-    incluidos TYVEK y tecnologías de filtración y separación. Esto podría aportar
-    costes de cambio, reputación y especificaciones técnicas; son inferencias, no
-    hechos corroborados por evidencia operativa o competitiva en esta entrada. No
-    se suministran participaciones de mercado, retención de clientes, retornos sobre
-    capital, concentración de clientes ni datos de precios para evaluar durabilidad
-    del moat y resiliencia.
-  rating: regular
-dominio_catalizadores:
+  - ¿Cuál es la cotización de DD al 2026-12-02 y cómo se comportó desde la observación
+    del 2026-10-30?
+  - ¿Qué deuda, vencimientos, liquidez y compromisos financieros presenta la compañía,
+    y cuál es su cobertura de intereses?
+  - ¿Cómo evolucionan ventas, márgenes, FCF y retornos sobre capital por segmento
+    y en una serie histórica comparable?
+  - ¿Qué evidencia primaria respalda la expansión de TYVEK, la expectativa de margen
+    bruto del 35% o posibles desinversiones?
+  - ¿Qué peso tienen precios, volumen, mezcla y adquisiciones en el crecimiento de
+    ingresos reportado?
+  - ¿Cuáles son la concentración de clientes y proveedores, las exposiciones regulatorias
+    y el historial verificable de incidentes ESG?
+  - ¿Qué supuestos y horizonte emplean los analistas para sus objetivos, y qué revisiones
+    recientes han realizado?
+catalizadores_previos: &id001
 - descripcion: Resultados futuros que confirmen crecimiento de ingresos y generación
     de caja sostenibles; catalizador condicional, sin calendario corporativo verificado
     en la entrada.
+  generated_at: '2026-11-20T13:08:34.055810-03:00'
+  horizonte: medio
+  impacto: medio
+  nivel_confianza: bajo
+  opp_id: OPP-COMPOUNDER-DD-0001
+  probabilidad_anterior: 40
+- descripcion: Revisión de expectativas de valoración si el mercado recibe evidencia
+    operativa que valide o refute la brecha frente a los objetivos de analistas observados.
+  generated_at: '2026-11-20T13:08:34.055810-03:00'
+  horizonte: medio
+  impacto: medio
+  nivel_confianza: bajo
+  opp_id: OPP-COMPOUNDER-DD-0001
+  probabilidad_anterior: 35
+- descripcion: Expansión de TYVEK en mercados de protección
+  generated_at: '2026-11-20T13:17:27.529218-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-DD
+  probabilidad_anterior: null
+- descripcion: Mejora de margen bruto esperado al 35%
+  generated_at: '2026-11-20T13:17:27.529218-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-DD
+  probabilidad_anterior: null
+- descripcion: Posibles desinversiones de activos no esenciales
+  generated_at: '2026-11-20T13:17:27.529218-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-DD
+  probabilidad_anterior: null
+- descripcion: Creciente demanda de soluciones de agua limpia
+  generated_at: '2026-11-20T13:17:27.529218-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-DD
+  probabilidad_anterior: null
+clasificacion_oportunidad:
+  categoria: compounder
+  categorias_descartadas: 'Compounder castigado: no hay evidencia suficiente de que
+    exista una dislocación temporal respecto de una calidad de negocio ya demostrada.
+    Quality at Fair Price: los objetivos de analistas son referencias de mercado,
+    no una valoración independiente. Turnaround y Value Trap: no se aportan pruebas
+    suficientes de declive operativo estructural ni de destrucción persistente de
+    valor. Deep Value y Cíclica: no hay datos de múltiplos comparables, activos infravalorados
+    o sensibilidad cuantificada al ciclo. Special Situation, Distressed e Hype: la
+    entrada no acredita una reestructuración material, riesgo de solvencia ni una
+    valoración especulativa.'
+  justificacion: La descripción de contexto identifica actividades de materiales especializados,
+    protección, componentes médicos y tecnologías de agua, compatibles con un negocio
+    de soluciones diferenciadas y potencialmente recurrentes. Sin embargo, la evidencia
+    disponible en esta entrada no basta para verificar la durabilidad del moat, la
+    estabilidad de los retornos ni una trayectoria de largo plazo de composición de
+    valor. La clasificación es provisional y no equivale a afirmar que el negocio
+    sea excepcional o que la acción esté barata.
+comparativa_catalizadores:
+- delta_pct: 0
+  descripcion: Resultados futuros que confirmen crecimiento de ingresos y generación
+    de caja sostenibles.
+  estado: vigente
+  nota_comparacion: Sigue siendo condicional. Las observaciones disponibles aportan
+    una lectura puntual de crecimiento de ingresos y FCF, pero no demuestran sostenibilidad
+    ni permiten confirmar cumplimiento.
+  probabilidad_actual: 40
+  probabilidad_anterior: 40
+- delta_pct: 0
+  descripcion: Revisión de expectativas de valoración ante evidencia operativa frente
+    a objetivos de analistas.
+  estado: vigente
+  nota_comparacion: Se conserva la probabilidad anterior. Hay objetivos observados
+    y datos operativos limitados, pero no una serie de revisiones ni evidencia suficiente
+    de que el mercado haya cambiado de expectativas.
+  probabilidad_actual: 35
+  probabilidad_anterior: 35
+- delta_pct: null
+  descripcion: Expansión de TYVEK en mercados de protección.
+  estado: vigente
+  nota_comparacion: La oportunidad permanece como hipótesis heredada. No había probabilidad
+    anterior cuantificada y la evidencia actual no confirma expansión efectiva.
+  probabilidad_actual: 30
+  probabilidad_anterior: null
+- delta_pct: null
+  descripcion: Mejora de margen bruto esperado al 35%.
+  estado: vigente
+  nota_comparacion: Expectativa heredada sin cifra anterior de probabilidad ni verificación
+    de objetivo, período o avance.
+  probabilidad_actual: 25
+  probabilidad_anterior: null
+- delta_pct: null
+  descripcion: Posibles desinversiones de activos no esenciales.
+  estado: vigente
+  nota_comparacion: Posibilidad heredada sin anuncio primario confirmado ni probabilidad
+    anterior cuantificada.
+  probabilidad_actual: 20
+  probabilidad_anterior: null
+dominio_business_quality:
+  analisis: El contexto describe marcas y soluciones en protección, componentes médicos
+    y filtración/separación de agua, actividades que pueden beneficiarse de certificaciones,
+    especificaciones técnicas y costos de cambio. Esto constituye una hipótesis de
+    moat, no una verificación de poder de fijación de precios, cuota, retención de
+    clientes o retornos sobre capital. Faltan datos por segmento, competencia y evolución
+    de márgenes para evaluar la durabilidad y resiliencia del modelo.
+  rating: buena
+dominio_catalizadores:
+- descripcion: Resultados futuros que confirmen crecimiento de ingresos y generación
+    de caja sostenibles; catalizador condicional sin calendario corporativo verificado.
   horizonte: medio
   impacto: medio
   nivel_confianza: bajo
   probabilidad_pct: 40
-- descripcion: Revisión de expectativas de valoración si el mercado recibe evidencia
-    operativa que valide o refute la brecha frente a los objetivos de analistas observados.
+- descripcion: Revisión de expectativas de valoración si nueva evidencia operativa
+    valida o refuta la brecha frente a los objetivos de analistas observados.
   horizonte: medio
   impacto: medio
   nivel_confianza: bajo
   probabilidad_pct: 35
+- descripcion: Expansión de TYVEK en mercados de protección; posibilidad heredada,
+    sin confirmación de avances o guía en la evidencia aportada.
+  horizonte: medio
+  impacto: medio
+  nivel_confianza: bajo
+  probabilidad_pct: 30
+- descripcion: Mejora del margen bruto hacia el 35%; objetivo o expectativa heredada
+    cuya base, calendario y materialización no están verificados.
+  horizonte: medio
+  impacto: medio
+  nivel_confianza: bajo
+  probabilidad_pct: 25
+- descripcion: Posibles desinversiones de activos no esenciales; hipótesis heredada
+    sin anuncio corporativo verificado en esta entrada.
+  horizonte: medio
+  impacto: medio
+  nivel_confianza: bajo
+  probabilidad_pct: 20
 dominio_esg_supply_chain:
-  analisis: No hay evidencia primaria en la entrada sobre emisiones, sustancias químicas,
-    litigios, remediación ambiental, seguridad laboral, trazabilidad o concentración
-    de proveedores. Dada la naturaleza de una empresa de materiales, la exposición
-    a regulación ambiental, seguridad de producto y disponibilidad de insumos merece
-    investigación; esto es una inferencia de riesgo sectorial, no evidencia de incumplimiento
-    específico de DuPont.
+  analisis: La información disponible no permite cuantificar emisiones, exposición
+    a sustancias reguladas, incidentes ambientales, trazabilidad de proveedores, concentración
+    de insumos ni planes de remediación. Como fabricante de materiales especializados,
+    la exposición regulatoria y a insumos es una línea de diligencia relevante, pero
+    no se afirma la existencia de un incidente concreto sin evidencia primaria.
   rating: medio_riesgo
 dominio_financial_health:
-  analisis: La observación de FCF de stockanalysis.com registra USD 856 millones para
-    TTM terminado el 2026-06-30. Yfinance reporta margen operativo de 14,239% y crecimiento
-    de ingresos de 4% para el 2026-06-30, pero con período no especificado. Estos
-    datos aislados no bastan para juzgar tendencias, conversión de caja o capacidad
-    de servicio de deuda. No se aportan aquí valores verificables de deuda, vencimientos,
-    liquidez o cobertura; su ausencia no implica que sean cero.
+  analisis: La observación seleccionada reporta FCF TTM de USD 856 millones, con período
+    terminado el 2026-06-30 y fuente stockanalysis.com. El proveedor reporta margen
+    operativo de 14,389% y crecimiento de ingresos de 4,1%, ambos con fecha de período
+    2026-09-30 y período no especificado. Estos datos aislados no permiten concluir
+    que la caja sea sostenible ni evaluar deuda, vencimientos, liquidez, capex, intereses
+    o cobertura. No se interpreta la ausencia de métricas como cero.
   rating: adecuada
 dominio_growth:
-  analisis: Yfinance reporta crecimiento de ingresos de 4% al 2026-06-30, con período
-    no especificado. Las aplicaciones descritas en agua, salud y protección podrían
-    ofrecer impulsores estructurales, pero no se aportan desglose de ventas, crecimiento
-    orgánico, cartera de pedidos, guía corporativa ni perspectivas por segmento. No
-    se puede atribuir crecimiento futuro a esos mercados como hecho.
+  analisis: La observación del proveedor informa crecimiento de ingresos de 4,1% al
+    2026-09-30, pero el período de medición no está especificado. El contexto identifica
+    mercados potenciales de protección, salud y agua, aunque no aporta crecimiento
+    por producto, cartera de pedidos, guía corporativa o contribución de precios y
+    volumen. La expansión de TYVEK y una mejora de margen bruto al 35% son catalizadores
+    heredados no confirmados en la evidencia actual.
   rating: moderado
 dominio_management:
-  analisis: No se suministran datos verificables sobre equipo directivo, remuneración,
-    compras o ventas de acciones, decisiones de inversión, adquisiciones, recompras,
-    dividendos ni resultados de asignación de capital. No es posible emitir un juicio
-    robusto sobre alineación o track record; la calificación refleja insuficiencia
-    de evidencia, no una acusación de mala gestión.
+  analisis: La entrada no contiene evidencia directa suficiente sobre asignación de
+    capital, incentivos, compras o ventas de acciones por insiders, retorno de adquisiciones
+    ni cumplimiento de objetivos de la dirección. Las posibles desinversiones mencionadas
+    en catalizadores históricos carecen aquí de confirmación primaria y deben tratarse
+    como una hipótesis, no como un plan anunciado.
   rating: regular
 dominio_riesgos:
 - impacto: medio
   probabilidad: media
-  riesgo: Riesgo de que el consenso de objetivos refleje expectativas de crecimiento
-    o valoración que no se materialicen.
-- impacto: medio
-  probabilidad: media
-  riesgo: Ciclicidad de la demanda industrial y exposición a condiciones macroeconómicas
-    en los mercados finales.
+  riesgo: Deterioro de demanda, presión de precios o menor utilización en mercados
+    industriales y de materiales especializados; la exposición cíclica no está cuantificada
+    en la entrada.
 - impacto: alto
   probabilidad: media
-  riesgo: Riesgos regulatorios, ambientales o de responsabilidad por productos propios
-    de la industria de materiales; no se aporta evidencia de un evento concreto.
-- impacto: medio
-  probabilidad: media
-  riesgo: La generación de caja observada podría no ser representativa de resultados
-    futuros si cambian márgenes, capital de trabajo o inversión.
+  riesgo: Que el crecimiento de ingresos reportado no se traduzca en generación de
+    caja sostenible o que se compriman los márgenes.
 - impacto: alto
+  probabilidad: media
+  riesgo: Riesgos regulatorios, ambientales o de producto asociados a materiales y
+    procesos; exposición concreta no verificada.
+- impacto: medio
   probabilidad: baja
-  riesgo: Falta de datos sobre deuda, vencimientos y liquidez impide descartar vulnerabilidad
-    financiera relevante.
+  riesgo: Asignación de capital deficiente o desinversiones que reduzcan la calidad
+    del portafolio; no hay evidencia suficiente para evaluar el historial.
+- impacto: medio
+  probabilidad: alta
+  riesgo: Información de precio desactualizada para la fecha del análisis y ausencia
+    de datos completos de deuda y valoración, que pueden llevar a una decisión con
+    margen de seguridad mal estimado.
 error_mercado:
   catalizador_cambio:
-    descripcion: 'Publicación de resultados que confirme de forma sostenida crecimiento
-      de ingresos y generación de caja, junto con comentarios verificables de la dirección
-      sobre demanda y márgenes. Es un catalizador condicional: no se aporta calendario
-      ni evidencia de que vaya a materializarse.'
+    descripcion: Resultados futuros que confirmen de forma repetida crecimiento de
+      ingresos y generación de caja, junto con divulgación que permita evaluar la
+      contribución de los segmentos y la conversión a caja. No se dispone aquí de
+      calendario corporativo verificado ni de evidencia de que el catalizador ya se
+      haya materializado.
     horizonte: medio
     impacto: medio
     probabilidad_pct: 40
   conclusion_error_valoracion: INCIERTO
-  consenso_actual: 'La cotización proporcionada es USD 139,68 al 2026-10-30. El consenso
-    de objetivos observado el 2026-11-20 es USD 172,47, con rango de USD 145 a USD
-    190. La diferencia entre cotización y consenso no prueba por sí sola una oportunidad:
-    los objetivos son referencias de analistas, no valoraciones independientes. No
-    se suministran múltiplos actuales, estimaciones de beneficios ni datos suficientes
-    para inferir qué escenario está descontando el precio.'
-  hipotesis_contraria: Una lectura contraria plausible es que el mercado pueda estar
-    subestimando la resiliencia de productos especializados y la conversión de ventas
-    en caja, si la demanda de sus negocios de salud, agua y protección se mantiene.
-    También es posible que el consenso de analistas sobreestime la capacidad de crecimiento
-    o la recuperación de márgenes. La evidencia suministrada no permite determinar
-    cuál de esas variables está siendo exagerada ni confirmar un error del mercado.
-  razonamiento: La cotización es inferior al consenso y al objetivo bajo observados,
-    pero esa comparación no es una valoración intrínseca y no hay múltiplos ni proyecciones
-    operativas suficientes para identificar un error aprovechable. En pensamiento
-    de segundo nivel, también debe considerarse que la aparente brecha puede reflejar
-    riesgos de ejecución, ciclo o expectativas demasiado optimistas de los analistas.
-    La evidencia disponible no permite separar esas explicaciones.
-generated_at: '2026-11-20T13:08:34.055810-03:00'
+  consenso_actual: La cotización disponible es USD 139,68 al 2026-10-30; es anterior
+    a la fecha de análisis, 2026-12-02, por lo que no debe tratarse como precio actual
+    de ese día. El consenso de objetivos observado el 2026-12-02 es USD 172,47, con
+    rango de USD 145 a USD 190. Esos objetivos son expectativas de analistas, no una
+    valoración independiente ni garantía de precio. Las observaciones financieras
+    disponibles muestran FCF TTM de USD 856 millones al 2026-06-30, crecimiento de
+    ingresos reportado de 4,1% y margen operativo reportado de 14,389% al 2026-09-30;
+    los dos últimos tienen período reportado no especificado por el proveedor. No
+    se proporcionan múltiplos actuales utilizables en las observaciones seleccionadas,
+    por lo que no es posible determinar qué escenario implícito descuentan los múltiplos.
+  hipotesis_contraria: 'El mercado podría estar subestimando la resiliencia de las
+    franquicias especializadas y el valor de la demanda ligada a protección, salud
+    y tratamiento de agua. En sentido contrario, podría estar sobreestimando la capacidad
+    de convertir crecimiento de ingresos en caja sostenible, o la persistencia de
+    márgenes. La evidencia aportada no permite resolver estas hipótesis: no incluye
+    series financieras completas, datos por segmento, márgenes comparables, deuda
+    cuantificada ni confirmación primaria de anuncios recientes. El segundo nivel
+    de lectura es que el consenso de analistas puede reflejar expectativas optimistas
+    compartidas y no constituye evidencia independiente de valor intrínseco.'
+  razonamiento: La cotización observada está por debajo del consenso medio de objetivos,
+    pero la comparación es entre fechas distintas y el consenso no es una valoración
+    independiente. Sin cotización al 2026-12-02, múltiplos seleccionados, balance
+    completo y evidencia suficiente de calidad y crecimiento, no puede afirmarse un
+    error de valoración aprovechable.
+generated_at: '2026-12-02T08:53:23.305902-03:00'
 integridad_tesis:
   flags: []
-  reason: No se aporta evidencia que demuestre una vulneración de las categorías de
-    integridad indicadas. La ausencia de datos suficientes sobre moat, gestión y solvencia
-    constituye una limitación de diligencia, no prueba de que la tesis se haya roto.
+  reason: No hay evidencia aportada que demuestre la vulneración de alguna de las
+    nueve categorías de integridad. La falta de información suficiente eleva la incertidumbre,
+    pero no constituye por sí sola evidencia de pérdida del moat, insolvencia, fraude
+    u otra ruptura de tesis.
   thesis_active: true
 opinion_valoracion: justo
 opp_id: OPP-COMPOUNDER-DD-0001
@@ -224,7 +314,7 @@ prompt_inputs:
   ticker: DD
 ratios_investigados: []
 research_input_snapshot:
-  analysis_as_of_date: '2026-11-20'
+  analysis_as_of_date: '2026-12-02'
   business_model: DuPont de Nemours, Inc. provides technology-based materials and
     solutions in the United States, Canada, the Asia Pacific, Latin America, Europe,
     the Middle East, and Africa. It operates through two segments, Healthcare & Water
@@ -255,7 +345,351 @@ research_input_snapshot:
   debt_maturity_profile: N/A
   debt_to_equity: 0.23
   excess_return_roic_wacc: null
-  existing_wiki: ''
+  existing_wiki: '## 1. Visión General de la Compañía
+
+
+    **DuPont de Nemours, Inc. (NYSE: DD)** desarrolla y comercializa materiales especializados,
+    componentes y soluciones tecnológicas. Su actividad descrita en la investigación
+    abarca materiales de protección y productos para dispositivos médicos y empaques,
+    además de soluciones de filtración y separación de agua.
+
+
+    Entre los productos mencionados figuran **TYVEK** y, para el tratamiento de agua,
+    las resinas **AMBERLITE**, los elementos **FILMTEC** y los módulos **INGE** e
+    **ITEGRATEC**. Sus clientes incluyen fabricantes de dispositivos médicos, empaques
+    y prendas, así como municipios, empresas de servicios de agua y operadores de
+    desalación y aguas residuales.
+
+
+    El modelo de negocio comprende investigación y desarrollo, adquisición de materias
+    primas, fabricación especializada, certificación y control de calidad, y comercialización
+    mediante marcas. Los materiales disponibles no detallan la distribución geográfica
+    de ingresos, plantas o clientes.
+
+
+    La compañía participa en industrias diversas y expuestas a ciclos de inversión
+    industrial. Entre las empresas identificadas como del mismo sector en la base
+    se encuentran [[DOW]], [[B]], [[AEM]], [[BHP]], [[CDE]] y [[CX]]; la información
+    suministrada no permite establecer cuáles son competidores directos en cada línea
+    de producto.
+
+
+    ## 2. Modelo de Negocio y Posición Competitiva
+
+
+    **Drivers de ingresos descritos:**
+
+    - Demanda de materiales de protección y productos para aplicaciones médicas y
+    de empaque, incluidos los productos TYVEK.
+
+    - Demanda de soluciones de filtración, separación y tratamiento de agua.
+
+    - Actividad industrial y de construcción, que puede influir en volúmenes y utilización
+    de capacidad.
+
+
+    La investigación atribuye posibles ventajas competitivas a marcas reconocidas,
+    certificaciones, especificaciones técnicas, costos de cambio y relaciones de largo
+    plazo en aplicaciones críticas. La evaluación de amplitud del moat es **estrecha**:
+    esos factores podrían respaldar la posición de la empresa, pero no se aportan
+    datos que cuantifiquen su durabilidad o impacto en precios y cuota de mercado.
+    La posición competitiva se describe como líder, aunque no se especifican mercado,
+    región ni fuente para esa clasificación.
+
+
+    La competencia y la sustitución tecnológica pueden presionar precios, participación
+    y márgenes. También existe exposición a ciclos en construcción, manufactura, automoción,
+    aeroespacial y empaques. [[DOW]] es una referencia del sector en la base de conocimiento,
+    pero los datos disponibles no prueban una relación competitiva directa producto
+    por producto.
+
+
+    ## 3. Perfil Financiero
+
+
+    Las cifras siguientes proceden de los inputs de investigación y **no deben tratarse
+    como estados financieros verificados** si no se indica periodo, definición o fuente.
+    En particular, AOIF advierte que varias métricas carecen de periodo o base contable
+    especificados.
+
+
+    | Métrica | Valor informado | Periodo / fuente y limitaciones |
+
+    |---|---:|---|
+
+    | Crecimiento de ingresos | 49,35% | AOIF; periodo y definición no especificados.
+    Contrasta con la descripción de DDD de crecimiento modesto. |
+
+    | Margen operativo | 13,64% | AOIF; periodo y base contable no especificados.
+    |
+
+    | ROIC | 4,22% | AOIF; periodo y definición no especificados. |
+
+    | Margen bruto | 35% esperado | Supuesto del escenario base de DDD; no es un resultado
+    confirmado. |
+
+    | Cobertura de intereses | 0x | DDD la marca como brecha frente al umbral de 2,0x;
+    periodo, cálculo y fuente primaria no especificados. |
+
+    | Deuda neta / EBITDA | <1 | Afirmación de DDD y supuesto del escenario base;
+    no se aportan cifras de respaldo. |
+
+    | Crecimiento del FCF TTM | −52,68% | Reportado por DDD para el 30-06-2026; fuente
+    indicada: [Stock Analysis](https://stockanalysis.com/stocks/DD/statistics/). |
+
+    | Rendimiento de FCF | 0% | AOIF; fecha, definición y fuente no especificadas.
+    |
+
+    | PER | 357,72x | AOIF; fecha, definición y fuente no especificadas. |
+
+    | EV/EBITDA | 12,9x | AOIF; fecha, definición y fuente no especificadas. |
+
+
+    DDD indica que el cálculo de CAGR de ingresos a tres años no estuvo disponible
+    porque la investigación no identificó referencias explícitas a los inputs de evidencia.
+    La caracterización de la deuda también es mixta: se señala deuda neta elevada,
+    pero ratio net_debt/EBITDA inferior a 1. La cobertura de intereses de 0x y la
+    caída informada del crecimiento del FCF requieren validación con estados financieros
+    y definiciones consistentes.
+
+
+    ## 4. Management y Gobierno Corporativo
+
+
+    La evaluación AOIF califica la calidad del management como **regular**, la asignación
+    de capital como **neutral** y el alineamiento de insiders como **débil**. Sin
+    embargo, la propia investigación indica que no cuenta con historial de ejecución
+    directiva, métricas de compensación, tenencia accionaria de insiders ni resultados
+    de adquisiciones que sustenten una evaluación detallada.
+
+
+    No se proporcionan composición del consejo, independencia de sus miembros, estructura
+    de comités ni historial de gobierno corporativo. Por tanto, estos aspectos quedan
+    **sin verificar** y no permiten una conclusión independiente sobre liderazgo o
+    gobierno.
+
+
+    ## 5. Tesis de Inversión
+
+
+    **Caso alcista — hipótesis sujeta a validación:**
+
+
+    - La compañía combina marcas y productos especializados para aplicaciones de protección,
+    salud, empaques y tratamiento de agua. La investigación identifica certificaciones,
+    especificaciones técnicas, costos de cambio y relaciones de largo plazo como posibles
+    fuentes de diferenciación.
+
+    - La expansión de TYVEK en mercados de protección podría apoyar el crecimiento
+    si se traduce en mayores volúmenes o mejor mezcla de productos. No se proporcionan
+    previsiones cuantificadas ni fechas.
+
+    - Nuevos productos en Healthcare & Water Technologies y el potencial de soluciones
+    de filtración podrían ser catalizadores. La afirmación de que el mercado subvalora
+    estas oportunidades es una **hipótesis de DDD**, no un hecho confirmado.
+
+    - DDD señala que un precio de **139,68 USD** estaría por debajo del rango bajo
+    de analistas de **145 USD**. La fecha y las fuentes del precio y del consenso
+    no se especifican; por ello, la diferencia no basta por sí sola para establecer
+    infravaloración.
+
+    - El escenario base de DDD contempla un precio objetivo de **172,47 USD** a 12
+    meses, suponiendo margen bruto de 35% y net debt/EBITDA inferior a 1. Es un escenario,
+    no una valoración verificada ni una recomendación.
+
+
+    La tesis depende especialmente de que los márgenes se estabilicen, la deuda sea
+    manejable y el flujo de caja mejore. La calificación de oportunidad «Growth» de
+    DDD debe interpretarse con cautela, dado que los datos de crecimiento disponibles
+    son inconsistentes y presentan limitaciones de periodo y fuente.
+
+
+    ## 6. Riesgos y Contra-Tesis
+
+
+    **Caso bajista y riesgos identificados:**
+
+
+    - **Cobertura de intereses:** DDD registra 0x y señala incumplimiento de su umbral
+    de 2,0x. Si la cifra se confirma, la capacidad para atender el costo financiero
+    sería una preocupación material.
+
+    - **Flujo de caja:** se informa una caída de 52,68% en el crecimiento del FCF
+    TTM y un rendimiento de FCF de 0% en AOIF. DDD plantea que el FCF podría seguir
+    negativo en su escenario bajista, pero no se suministra una serie de flujo de
+    caja que permita confirmarlo.
+
+    - **Deuda:** se describe deuda neta elevada, aunque también se afirma que net
+    debt/EBITDA es inferior a 1. La falta de importes, fechas y definiciones impide
+    resolver esta aparente tensión.
+
+    - **Ciclicidad:** una desaceleración en construcción, manufactura, automoción,
+    aeroespacial o empaques podría reducir volúmenes y utilización de capacidad. AOIF
+    califica este riesgo como de impacto alto y probabilidad media.
+
+    - **Competencia y sustitución:** presión sobre precios, participación o márgenes
+    por competidores o tecnologías alternativas; AOIF la califica como de impacto
+    y probabilidad medios.
+
+    - **Rentabilidad y valoración:** AOIF informa ROIC de 4,22%, PER de 357,72x y
+    rendimiento de FCF de 0%, pero sin periodo ni metodología. Si fueran comparables
+    y vigentes, podrían cuestionar la atractividad de la valoración; primero deben
+    validarse.
+
+    - **Consistencia de la información:** el crecimiento de ingresos de 49,35% informado
+    por AOIF contrasta con la descripción de DDD de crecimiento modesto, y AOIF advierte
+    que faltan periodo y definición para esa cifra.
+
+
+    **Falsadores y señales que cambiarían la tesis:**
+
+    - DDD identifica como falsadores una mejora de la cobertura de intereses y un
+    FCF positivo sostenido. En la tesis bajista, una mejora significativa de cobertura
+    y generación sostenida de FCF debilitarían la hipótesis negativa.
+
+    - Deterioro del margen o aumento de deuda neta invalidarían supuestos del escenario
+    base.
+
+    - La ausencia de mejoras verificables en cobertura y flujo de caja mantendría
+    vigentes los principales riesgos financieros.
+
+
+    ## 7. Catalizadores y Timeline
+
+
+    | Catalizador | Fecha esperada | Impacto potencial | Estado de la evidencia |
+
+    |---|---|---|---|
+
+    | Expansión de TYVEK en mercados de protección | No especificada | Positivo si
+    genera mayores ventas o mejora la mezcla | Catalizador de producto mencionado
+    por DDD; sin calendario ni cuantificación. |
+
+    | Nuevos productos en Healthcare & Water Technologies | No especificada | Potencialmente
+    positivo para crecimiento y valoración | Mencionado en la hipótesis de error de
+    mercado de DDD; no se identifican productos ni fechas de lanzamiento. |
+
+    | Mejora del margen bruto hacia 35% | Sin fecha confirmada | Positivo si se materializa
+    y sostiene | Supuesto operativo de DDD, no resultado observado. |
+
+    | Mejora de cobertura de intereses | Sin fecha confirmada | Reduciría el riesgo
+    financiero y debilitaría la tesis bajista | Señal de seguimiento y falsador identificado
+    por DDD. |
+
+    | FCF positivo sostenido | Sin fecha confirmada | Apoyaría la solvencia y la tesis
+    alcista | Falsador de la tesis bajista; no se proporciona una meta cuantificada.
+    |
+
+
+    El análisis de escenarios está fechado **20-11-2026** y usa horizonte **20-11-2027**.
+    DDD indica objetivos de **145 USD** para el escenario bajista y **172,47 USD**
+    para el escenario base. No se ofrecen fuentes para esos objetivos ni un escenario
+    alcista cuantificado; no deben interpretarse como precios observados o garantizados.
+
+
+    ## 8. Marco de Valoración
+
+
+    AOIF considera que el valor intrínseco no puede estimarse con rigor a partir de
+    los datos disponibles. Faltan precio y fecha de referencia consistentes, acciones
+    diluidas, deuda neta verificada, FCF normalizado y supuestos explícitos de crecimiento
+    y descuento. También califica el margen de seguridad como **insuficiente**.
+
+
+    Para una valoración posterior convendría contrastar:
+
+    - **Flujo de caja descontado**, usando FCF normalizado y supuestos transparentes
+    sobre crecimiento, márgenes, inversión y costo de capital.
+
+    - **Múltiplos de empresas comparables**, solo después de confirmar la composición
+    de los segmentos y la comparabilidad de compañías como [[DOW]] u otras referencias
+    sectoriales.
+
+    - **Escenarios de solvencia**, incorporando cobertura de intereses, deuda neta
+    y generación de caja.
+
+
+    | Referencia disponible | Valor | Interpretación y limitación |
+
+    |---|---:|---|
+
+    | PER informado por AOIF | 357,72x | Sin fecha, fuente ni definición especificadas;
+    no es suficiente para concluir sobre valoración. |
+
+    | EV/EBITDA informado por AOIF | 12,9x | Sin fecha ni metodología especificadas.
+    |
+
+    | FCF yield informado por AOIF | 0% | Periodo y fuente no especificados; requiere
+    conciliación con datos de caja. |
+
+    | Precio informado por DDD | 139,68 USD | Fecha y fuente no especificadas. |
+
+    | Rango bajo del consenso informado por DDD | 145 USD | Fuente y fecha no especificadas.
+    |
+
+    | Escenario bajista DDD | 145 USD | Horizonte 20-11-2027; supuestos de cobertura
+    en 0x y FCF negativo. |
+
+    | Escenario base DDD | 172,47 USD | Horizonte 20-11-2027; supone margen bruto
+    de 35% y net debt/EBITDA <1. |
+
+
+    El único enlace de fuente cuantitativa explícito en los materiales corresponde
+    a la estadística de crecimiento del FCF TTM publicada por [Stock Analysis](https://stockanalysis.com/stocks/DD/statistics/),
+    con fecha de referencia indicada como **30-06-2026** en DDD. Las demás cifras
+    requieren trazabilidad adicional antes de incorporarse a un modelo.
+
+
+    ## 9. Preguntas Abiertas y Agenda de Investigación
+
+
+    1. ¿Cuál es el periodo, la definición y la fuente primaria del crecimiento de
+    ingresos de 49,35% informado por AOIF, y cómo se reconcilia con la descripción
+    de crecimiento modesto de DDD?
+
+    2. ¿Qué cifras recientes y comparables confirman margen bruto, margen operativo,
+    ROIC y sus tendencias?
+
+    3. ¿Cómo se calcula la cobertura de intereses de 0x? ¿Qué periodo y definición
+    se utilizaron, y cuál es su evolución?
+
+    4. ¿Cuál es la deuda bruta, la deuda neta y el EBITDA correspondientes a un mismo
+    periodo? ¿Se confirma net debt/EBITDA inferior a 1?
+
+    5. ¿El FCF es positivo o negativo en términos absolutos? ¿Cómo se concilia el
+    crecimiento TTM de −52,68% con el rendimiento de FCF de 0% informado por AOIF?
+
+    6. ¿Qué ventas, márgenes y contribución económica corresponden a TYVEK y a las
+    líneas de filtración y agua? ¿Hay evidencia de expansión de mercado o de nuevos
+    productos?
+
+    7. ¿Qué parte del crecimiento informado es orgánica y qué parte corresponde a
+    adquisiciones, desinversiones, cambios de perímetro o divisas?
+
+    8. ¿Cuáles son la fecha y la fuente del precio de 139,68 USD y del rango bajo
+    de analistas de 145 USD? ¿Qué analistas y horizonte componen el consenso?
+
+    9. ¿Cuáles son la composición del consejo, la estructura de incentivos y la participación
+    accionaria de insiders? ¿Qué evidencia sustenta la evaluación de alineamiento
+    débil?
+
+    10. ¿Qué pares son comparables por segmento y geografía, y cuáles son los múltiplos
+    calculados sobre periodos y definiciones consistentes?
+
+
+    **Estado de decisión:** pendiente de validación financiera y de evidencia sobre
+    deuda, cobertura de intereses, flujo de caja, crecimiento por segmento y valoración.
+
+
+    ---
+
+
+    ## Related Companies
+
+
+    - **Same Sector**: [[AEM|Agnico Eagle Mines Limited]], [[B|Barrick Mining Corporation]],
+    [[BHP|BHP Group Limited]], [[CDE|Coeur Mining, Inc.]], [[CX|CEMEX, S.A.B. de C.V.]],
+    [[DOW|Dow Inc.]]'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": "USD", "field_sources":
     {"analyst_consensus": ["stockanalysis.com"], "asset_type": ["yfinance"], "avg_dollar_volume_usd":
@@ -307,20 +741,20 @@ research_input_snapshot:
     "unit": "provider_financial_currency"}}, "unit": "provider_financial_currency",
     "values": {"stockanalysis.com": 856000000.0}}, "operating_margin_pct": {"currency":
     null, "non_comparable_reason": null, "non_comparable_values": {}, "observed_at":
-    "2026-11-01T10:17:27.055069+00:00", "period_end_date": "2026-06-30", "period_status":
+    "2026-12-01T20:45:07.721859+00:00", "period_end_date": "2026-09-30", "period_status":
     "PERIOD_UNSPECIFIED", "period_type": "PROVIDER_REPORTED_UNSPECIFIED", "provider_period_end_timestamp":
-    1782777600, "selected_source": "yfinance", "source_metadata": {"yfinance": {"currency":
-    null, "period_end_date": "2026-06-30", "period_type": "PROVIDER_REPORTED_UNSPECIFIED",
+    1790726400, "selected_source": "yfinance", "source_metadata": {"yfinance": {"currency":
+    null, "period_end_date": "2026-09-30", "period_type": "PROVIDER_REPORTED_UNSPECIFIED",
     "unit": "percentage_points"}}, "unit": "percentage_points", "values": {"yfinance":
-    14.238999999999999}}, "revenue_growth_pct": {"currency": null, "non_comparable_reason":
-    null, "non_comparable_values": {}, "observed_at": "2026-11-01T10:17:27.055069+00:00",
-    "period_end_date": "2026-06-30", "period_status": "PERIOD_UNSPECIFIED", "period_type":
-    "PROVIDER_REPORTED_UNSPECIFIED", "provider_period_end_timestamp": 1782777600,
+    14.389}}, "revenue_growth_pct": {"currency": null, "non_comparable_reason": null,
+    "non_comparable_values": {}, "observed_at": "2026-12-01T20:45:07.721859+00:00",
+    "period_end_date": "2026-09-30", "period_status": "PERIOD_UNSPECIFIED", "period_type":
+    "PROVIDER_REPORTED_UNSPECIFIED", "provider_period_end_timestamp": 1790726400,
     "selected_source": "yfinance", "source_metadata": {"yfinance": {"currency": null,
-    "period_end_date": "2026-06-30", "period_type": "PROVIDER_REPORTED_UNSPECIFIED",
+    "period_end_date": "2026-09-30", "period_type": "PROVIDER_REPORTED_UNSPECIFIED",
     "unit": "percentage_points"}}, "unit": "percentage_points", "values": {"yfinance":
-    4.0}}}, "observed_at": "2026-10-30T16:53:23.986749+00:00", "period_end": "2026-06-30",
-    "sources_used": ["stockanalysis.com", "yfinance"]}'
+    4.1000000000000005}}}, "observed_at": "2026-10-30T16:53:23.986749+00:00", "period_end":
+    "2026-06-30", "sources_used": ["stockanalysis.com", "yfinance"]}'
   geography: ''
   insider_ownership: 0
   interest_coverage_ratio: N/D (sin dato verificado)
@@ -341,12 +775,12 @@ research_input_snapshot:
   revenue_growth: 49.35
   roic: 4.22
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    190.0, "low": 145.0, "mean": 172.47, "median": 172.47, "observed_at": "2026-11-20T13:07:58.118780-03:00",
-    "sources": [{"as_of_date": "2026-11-20", "name": "stockanalysis", "observed_at":
-    "2026-11-20T13:07:58.118780-03:00", "observed_date": "2026-11-20", "target_price":
+    190.0, "low": 145.0, "mean": 172.47, "median": 172.47, "observed_at": "2026-12-02T08:52:51.320111-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T08:52:51.320111-03:00", "observed_date": "2026-12-02", "target_price":
     172.47, "url": "https://stockanalysis.com/stocks/dd/forecast/"}, {"as_of_date":
-    "2026-11-20", "name": "yfinance", "observed_at": "2026-11-20T13:07:58.118780-03:00",
-    "observed_date": "2026-11-20", "target_price": 172.4706, "url": "https://finance.yahoo.com/quote/DD/"}]},
+    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T08:52:51.320111-03:00",
+    "observed_date": "2026-12-02", "target_price": 172.4706, "url": "https://finance.yahoo.com/quote/DD/"}]},
     "current_quote": {"as_of_date": "2026-10-30", "currency": "USD", "price": 139.67999267578125,
     "sources": [{"as_of_date": "2026-10-30", "name": "yfinance", "url": "https://finance.yahoo.com/quote/DD/"}]}}'
   sector: Basic Materials
@@ -356,83 +790,87 @@ research_trigger:
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: 9d62825db41b8eea4162f48cf783fa6b7843759626c47c33577be32be7de555e
+    sha256: 359ae703b2ad35687fdc14bda8a05e9226c889fd60c328c3582202c5687eb6f6
   strategy_id: COMPOUNDER
   strategy_version: positive_fundamentals_v1
   trigger_type: monthly
-  triggered_at: '2026-11-20T13:08:34.055810-03:00'
-resumen_ejecutivo: 'La información aportada describe actividades especializadas en
-  materiales, salud, agua y protección, pero no contiene evidencia suficiente para
-  validar la calidad del moat, la posición competitiva, la deuda, la asignación de
-  capital o la trayectoria histórica. Las observaciones financieras disponibles indican
-  FCF TTM de USD 856 millones al 2026-06-30, crecimiento de ingresos reportado de
-  4% y margen operativo reportado de 14,239%, ambos con período no especificado por
-  el proveedor. Son señales útiles, pero insuficientes para concluir sobre sostenibilidad
-  o valoración. La cotización de USD 139,68 y el consenso de objetivos de USD 145–190
-  permiten referencias de escenario, no demuestran infravaloración. Resultado: oportunidad
-  de calidad potencial a precio razonable, con convicción baja y diligencia pendiente.'
+  triggered_at: '2026-12-02T08:53:23.305902-03:00'
+resumen_ejecutivo: 'DuPont presenta, según el contexto proporcionado, una cartera
+  de materiales y soluciones especializadas que podría sustentar diferenciación competitiva.
+  La evidencia financiera estructurada es limitada: reporta FCF TTM de USD 856 millones
+  al 2026-06-30 y crecimiento de ingresos y margen operativo del proveedor al 2026-09-30,
+  ambos con período no especificado. No se puede evaluar de manera robusta apalancamiento,
+  conversión histórica de caja, retorno sobre capital ni desempeño por segmento. La
+  cotización disponible está fechada 2026-10-30 y no es una cotización del día de
+  análisis. Los objetivos de analistas observados son referencias, no valor intrínseco.
+  La conclusión de inversión permanece incierta y requiere diligencia adicional antes
+  de atribuir un margen de seguridad.'
 risk_flags: []
 scenario_analysis:
-  as_of_date: '2026-11-20'
+  as_of_date: '2026-12-02'
   currency: USD
-  horizon_date: '2027-11-20'
+  horizon_date: '2027-12-02'
   scenarios:
   - falsifiers:
-    - Evidencia verificable de crecimiento orgánico y generación de caja sostenidos
-      que respalde una valoración superior.
-    - Una revisión material de los objetivos de analistas o una valoración independiente
-      sustentada en información operativa nueva.
+    - Resultados futuros comparables muestran crecimiento y generación de caja sostenidos
+      por encima de lo que implicaría el caso conservador.
+    - El consenso publicado se desplaza materialmente por debajo o por encima del
+      rango observado, haciendo inadecuada esta ancla.
+    - Una cotización actual verificable difiere sustancialmente de la referencia de
+      octubre y altera la lectura del escenario.
     id: BEAR
     key_assumptions:
-    - Los objetivos observados son referencias de terceros y no precios garantizados.
-    - El crecimiento y la caja recientes no se aceleran o no demuestran ser sostenibles.
-    - No se dispone de una fuente independiente que respalde un objetivo inferior
-      al límite bajo observado.
-    rationale: Se utiliza el objetivo bajo observado como ancla del caso bajista,
-      no como valoración independiente. La referencia está por encima de la cotización
-      proporcionada, lo que muestra que el rango de objetivos disponible no permite
-      representar un caso de caída por debajo del precio actual sin inventar una referencia.
-      La ancla no prueba que USD 145 sea un suelo.
+    - La actividad especializada no produce una aceleración material de crecimiento
+      o mejora de márgenes.
+    - El mercado se mantiene cerca del extremo bajo del rango de objetivos observado.
+    - No se extrapolan las observaciones puntuales de crecimiento de ingresos y FCF
+      como tasas sostenibles.
+    rationale: Ancla conservadora en el extremo bajo del rango de objetivos de analistas
+      observado el 2026-12-02. No es una valoración independiente ni un pronóstico
+      garantizado. La cotización de referencia disponible es anterior, del 2026-10-30;
+      por ello, esta ancla no demuestra que USD 145 sea un resultado bajista frente
+      a una cotización vigente al día del análisis.
     sources:
-    - as_of_date: '2026-11-20'
-      name: stockanalysis
+    - as_of_date: '2026-12-02'
+      name: StockAnalysis, consenso de objetivos
       url: https://stockanalysis.com/stocks/dd/forecast/
     - as_of_date: '2026-10-30'
-      name: yfinance
+      name: yfinance, cotización de referencia
       url: https://finance.yahoo.com/quote/DD/
     target_price: 145
   - falsifiers:
-    - Descenso sostenido del crecimiento de ingresos o de la generación de caja en
-      datos comparables.
-    - Revisiones a la baja de objetivos o evidencia de riesgos financieros, regulatorios
-      u operativos que impida sostener la expectativa de valoración.
+    - Resultados posteriores muestran deterioro persistente de ingresos, márgenes
+      o caja.
+    - El extremo alto del consenso se revisa a la baja o deja de ser una referencia
+      vigente.
+    - La información segmentada revela menor calidad o durabilidad económica de las
+      actividades especializadas.
     id: BULL
     key_assumptions:
-    - El crecimiento de ingresos reportado se mantiene o mejora y se vuelve verificable
-      en períodos comparables.
-    - La generación de FCF reportada resulta sostenible y no depende de factores transitorios.
-    - El mercado acepta una valoración compatible con el extremo alto de los objetivos
-      observados.
-    rationale: Se utiliza el objetivo alto observado como ancla del caso alcista,
-      no como valoración independiente. Este escenario supone que la ejecución y la
-      generación de caja justifican que la acción alcance el extremo alto del consenso;
-      la información aportada no valida esa hipótesis.
+    - La cartera de soluciones especializadas mantiene demanda y capacidad de diferenciarse.
+    - La evolución operativa futura valida crecimiento y generación de caja, sin que
+      las observaciones puntuales se consideren por sí solas prueba suficiente.
+    - El mercado conserva o alcanza el extremo alto del rango de objetivos observado.
+    rationale: Ancla optimista en el extremo alto del rango de objetivos de analistas
+      observado el 2026-12-02. Se justifica únicamente como límite observado de referencia,
+      no como valor intrínseco ni como predicción. La evidencia disponible no permite
+      cuantificar la probabilidad de alcanzar ese precio.
     sources:
-    - as_of_date: '2026-11-20'
-      name: stockanalysis
+    - as_of_date: '2026-12-02'
+      name: StockAnalysis, consenso de objetivos
       url: https://stockanalysis.com/stocks/dd/forecast/
     - as_of_date: '2026-10-30'
-      name: yfinance
+      name: yfinance, cotización de referencia
       url: https://finance.yahoo.com/quote/DD/
     target_price: 190
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 52
+score_general: 56
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-11-20T13:07:58.118780-03:00'
+  calculado_at: '2026-12-02T08:52:51.320111-03:00'
   fuentes:
     stockanalysis: 172.47
     yfinance: 172.4706
@@ -440,28 +878,26 @@ target_consensus:
   n_fuentes: 2
   promedio: 172.47
   source_references:
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-11-20T13:07:58.118780-03:00'
-    observed_date: '2026-11-20'
+    observed_at: '2026-12-02T08:52:51.320111-03:00'
+    observed_date: '2026-12-02'
     target_price: 172.47
     url: https://stockanalysis.com/stocks/dd/forecast/
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: yfinance
-    observed_at: '2026-11-20T13:07:58.118780-03:00'
-    observed_date: '2026-11-20'
+    observed_at: '2026-12-02T08:52:51.320111-03:00'
+    observed_date: '2026-12-02'
     target_price: 172.4706
     url: https://finance.yahoo.com/quote/DD/
   target_high: 190.0
   target_low: 145.0
-tesis_inversion: 'Tesis provisional de calidad potencial a precio razonable: la descripción
-  del negocio sugiere exposición a soluciones especializadas, mientras que las observaciones
-  disponibles muestran FCF TTM positivo reportado y crecimiento de ingresos de 4%
-  en un período no especificado. No obstante, no hay base suficiente para afirmar
-  que el moat sea duradero, que la caja sea sostenible o que la acción esté infravalorada.
-  La diferencia entre cotización y objetivos de analistas es una referencia para investigar,
-  no una señal de compra por sí sola. La tesis mejoraría con evidencia de crecimiento
-  orgánico, márgenes resilientes, balance manejable y retornos de capital disciplinados;
-  se debilitaría si la caja o la rentabilidad observadas resultan transitorias.'
+tesis_inversion: La tesis potencial es la de un portafolio de materiales y soluciones
+  especializadas con marcas y aplicaciones que podrían ofrecer diferenciación y demanda
+  resiliente. La evidencia presentada no valida por sí sola un moat durable, la sostenibilidad
+  de la caja ni una infravaloración. La brecha entre cotización observada en octubre
+  y consenso de objetivos observado en diciembre no debe confundirse con margen de
+  seguridad. Mantener la tesis como provisional hasta revisar información primaria,
+  balance y resultados segmentados.
 ticker: DD
 version: '3.0'

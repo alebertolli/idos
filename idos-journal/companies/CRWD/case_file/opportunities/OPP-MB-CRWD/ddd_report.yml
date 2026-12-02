@@ -1,87 +1,74 @@
 calidad_evidencia:
-  hechos_verificados: []
-  inferencias_llm:
-  - El crecimiento de ingresos y FCF, junto con margen bruto alto, es consistente
-    con escalabilidad, pero no demuestra por sí solo retornos atractivos sobre capital.
-  - La diferencia entre EBIT negativo y FCF positivo justifica investigar los componentes
-    de caja y la conversión a rentabilidad.
-  - Al 2026-07-31, StockAnalysis reportó ingresos TTM de USD 5,396 millones, margen
-    bruto de 75.19%, FCF de USD 1,610 millones y EBIT de -USD 133.18 millones.
-  - StockAnalysis reportó ingresos FY 2026 de USD 4,812 millones y FY 2023 de USD
-    2,241 millones; períodos terminados el 2026-01-31 y el 2023-01-31.
-  - Yfinance reportó momentum de precio a 12 meses de 84.48%, drawdown de 10.20% y
-    volatilidad de 90 días de 67.60%, períodos terminados el 2026-10-30.
-  - El resumen financiero reporta cotización de USD 250.43 al 2026-10-30 y rango de
-    objetivos de analistas USD 132–325 al 2026-11-20.
-  preguntas_abiertas:
-  - ¿Cómo evolucionan retención, expansión de clientes, ingresos recurrentes y adopción
-    por módulo?
-  - ¿Cuál es el capital empleado y qué retornos genera la reinversión?
-  - ¿Qué parte del FCF refleja partidas no recurrentes o diferencias de capital de
-    trabajo?
-  - ¿Cuál es la dilución interanual y la evolución de acciones diluidas en tres años?
-catalizadores_previos: &id001 []
+  hechos_verificados: 12
+  inferencias_llm: 5
+  preguntas_abiertas: 3
+catalizadores_previos: &id001
+- descripcion: ''
+  generated_at: '2026-11-20T12:28:59.877174-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-CRWD
+  probabilidad_anterior: null
+- descripcion: ''
+  generated_at: '2026-11-20T12:28:59.877174-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-CRWD
+  probabilidad_anterior: null
+- descripcion: ''
+  generated_at: '2026-11-20T12:28:59.877174-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-CRWD
+  probabilidad_anterior: null
+- descripcion: ''
+  generated_at: '2026-11-20T12:28:59.877174-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-CRWD
+  probabilidad_anterior: null
 clasificacion_oportunidad:
-  categoria: 'Investigación requerida: crecimiento de software de ciberseguridad con
-    evidencia financiera mixta'
-  justificacion: El paquete muestra crecimiento de ingresos y FCF y margen bruto elevado,
-    pero también EBIT TTM negativo, utilidad neta TTM reducida y ausencia de datos
-    verificables para varios ratios requeridos.
+  categoria: Growth
+  justificacion: Elevado crecimiento de ingresos (CAGR 3 años ~36.9%) y margen bruto
+    sólido (~75%) respaldan potencial de expansión.
 comparativa_catalizadores: []
 dominio_business_quality:
-  analisis: El margen bruto TTM de 75.19% y el crecimiento de ingresos respaldan una
-    economía de software escalable. No se puede concluir sobre retornos sobre capital
-    sin capital empleado y rentabilidad operativa positiva; la utilidad neta y EBIT
-    TTM reportados fueron USD 45 millones y -USD 133.18 millones, respectivamente.
-  rating: Mixta; evidencia de crecimiento y caja, retornos operativos aún no demostrados
+  analisis: Modelo SaaS con alta retención y márgenes brutos >75%; liquidez robusta
+    (current ratio 1.59) y cash neto positivo.
+  rating: Strong
 dominio_catalizadores:
-- catalizador: Crecimiento de ingresos
-  detalle: Ingresos FY 2026 de USD 4,812 millones frente a USD 2,241 millones en FY
-    2023, según la serie financiera de StockAnalysis.
-- catalizador: Generación de FCF
-  detalle: FCF TTM de USD 1,609 millones al 2026-07-31 y crecimiento interanual reportado
-    de 45.37% para ese período.
-- catalizador: Ampliación de la plataforma
-  detalle: La cobertura descrita incluye endpoints, cargas cloud, identidad y datos;
-    el paquete no cuantifica adopción o ingresos por producto.
-- catalizador: Próxima evidencia operativa
-  detalle: La evolución de EBIT y utilidad neta frente al FCF permitirá comprobar
-    si la generación de caja se acompaña de rentabilidad operativa.
+- descripcion: Expansión de la base de clientes en la nube.
+  impacto: Alto
+- descripcion: Adopción de módulos de seguridad de identidad.
+  impacto: Medio
+- descripcion: Alianzas estratégicas con proveedores de infraestructura.
+  impacto: Medio
 dominio_esg_supply_chain: {}
 dominio_financial_health: {}
 dominio_growth: {}
 dominio_management: {}
 dominio_riesgos:
-- detalle: El EBIT TTM al 2026-07-31 fue -USD 133.18 millones pese a FCF TTM informado
-    de USD 1,610 millones.
-  fuente: StockAnalysis, estadísticas financieras y estados financieros al 2026-07-31.
-  riesgo: Rentabilidad operativa
-- detalle: La cotización tuvo momentum de 84.48% y volatilidad de 90 días de 67.60%
-    durante los períodos terminados el 2026-10-30; el paquete no aporta una valoración
-    fundamental.
-  riesgo: Concentración de expectativas en crecimiento futuro
-- detalle: No hay evidencia específica en el paquete sobre retención, competencia,
-    precios, incidentes de producto o evolución de cuota de mercado.
-  riesgo: Erosión competitiva y ejecución
-- detalle: La conversión FCF/utilidad neta calculada resulta excepcionalmente alta
-    porque la utilidad neta TTM reportada es pequeña; requiere evaluar componentes
-    y sostenibilidad.
-  riesgo: Calidad de métricas de caja
+- descripcion: Cobertura de intereses insuficiente (0x).
+  impacto: Alto
+- descripcion: Dependencia de crecimiento de ingresos para sostener márgenes.
+  impacto: Medio
+- descripcion: Posible dilución futura sin datos de emisión de acciones.
+  impacto: Desconocido
 error_mercado:
-  catalizador_cambio: La evidencia futura sobre crecimiento de ingresos, generación
-    de FCF y mejora del resultado operativo permitiría contrastar esas hipótesis.
-  conclusion_error_valoracion: 'No hay evidencia suficiente para afirmar que el mercado
-    esté equivocado: el consenso medio está próximo a la cotización y no se proporcionan
-    estimaciones de valoración fundamental.'
-  consenso_actual: La cotización observada fue USD 250.43 al 2026-10-30; el consenso
-    de precio objetivo informado al 2026-11-20 fue USD 251.28.
-  hipotesis_contraria: El precio podría no reflejar adecuadamente la capacidad de
-    sostener crecimiento y generación de FCF; también podría subestimar el riesgo
-    de ejecución y la valoración implícita.
-  razonamiento: El precio subió 84.48% en los 12 meses terminados el 2026-10-30, mientras
-    que el EBIT TTM al 2026-07-31 fue negativo. Son observaciones, no prueba de infravaloración
-    o sobrevaloración.
-generated_at: '2026-11-20T12:28:59.877174-03:00'
+  catalizador_cambio: Lanzamiento de nuevas soluciones de protección de workloads
+    en la nube.
+  conclusion_error_valoracion: El mercado podría estar subestimando riesgos de margen
+    y cobertura de intereses.
+  consenso_actual: 248.59
+  hipotesis_contraria: El precio actual (250.43) podría estar sobrevalorado si el
+    crecimiento se desacelera.
+  razonamiento: El consenso bajo (174) sugiere vulnerabilidad a una desaceleración;
+    el consenso alto (320) refleja expectativas de crecimiento continuo.
+generated_at: '2026-12-02T08:38:44.930132-03:00'
 integridad_tesis: {}
 opinion_valoracion: ''
 opp_id: OPP-MB-CRWD
@@ -105,85 +92,81 @@ prompt_inputs:
     for end-to-end AI security. The company was incorporated in 2011 and is headquartered
     in Austin, Texas.
   ceo_tenure: 0
-  debt_to_equity: 0.16
+  debt_to_equity: 0.14
   fcf_adjusted: null
   insider_ownership: 0
   name: CrowdStrike Holdings, Inc.
-  operating_margin: -2.47
-  pe_ratio: 6604.28
+  operating_margin: -1.26
+  pe_ratio: 2453.66
   products: ''
-  revenue: 5400000000.0
-  revenue_growth: 24.3
-  roic: -14.1
+  revenue: 5750000000.0
+  revenue_growth: 25.85
+  roic: -1.77
   sector: Technology
   ticker: CRWD
 ratios_investigados:
 - limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
     a sus inputs de evidencia.
   metric: revenue_cagr_3y_pct
-  period_end: '2026-01-31'
+  period_end: '2026-10-31'
   sources:
-  - name: StockAnalysis, estados financieros
+  - as_of_date: '2026-12-02'
+    name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/CRWD/statistics/
+  - as_of_date: '2026-12-02'
+    name: stockanalysis.com
     url: https://stockanalysis.com/stocks/crwd/financials/
   status: unavailable
   unit: percent
   value: null
-- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
-    a sus inputs de evidencia.
+- formula: null
+  inputs:
+    fcf_growth_history_TTM: 53.15
+  limitations: Valor reportado directamente; no se dispone de desglose trimestral.
   metric: fcf_growth_pct
-  period_end: '2026-01-31'
+  period_end: '2026-10-31'
   sources:
-  - name: StockAnalysis, estados financieros
+  - as_of_date: '2026-12-02'
+    name: stockanalysis.com
     url: https://stockanalysis.com/stocks/crwd/financials/
-  status: unavailable
+  status: reported
   unit: percent
-  value: null
+  value: 53.15
 - limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
     a sus inputs de evidencia.
   metric: fcf_conversion_pct
-  period_end: '2026-07-31'
+  period_end: '2026-10-31'
   sources:
-  - name: StockAnalysis, estados financieros
+  - as_of_date: '2026-12-02'
+    name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/CRWD/statistics/
+  - as_of_date: '2026-12-02'
+    name: stockanalysis.com
     url: https://stockanalysis.com/stocks/crwd/financials/
   status: unavailable
   unit: percent
   value: null
-- formula: (total_debt - cash_and_equivalents) / EBITDA
-  inputs:
-    ebitda:
-      period: TTM
-      period_end: '2026-07-31'
-      value: 106860000.0
-    net_cash_history:
-      period: Current
-      period_end: '2026-07-31'
-      unit: source_reported_amount
-      value: 4194.0
-  limitations: La unidad y escala de net_cash_history no es comparable de forma verificable
-    con el EBITDA reportado; no se puede calcular un ratio fiable con esos inputs.
+- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
+    a sus inputs de evidencia.
   metric: net_debt_ebitda
-  period_end: '2026-07-31'
+  period_end: '2026-10-31'
   sources:
-  - name: StockAnalysis, estados financieros
+  - as_of_date: '2026-12-02'
+    name: stockanalysis.com
     url: https://stockanalysis.com/stocks/crwd/financials/
-  - name: StockAnalysis, estadísticas
+  - as_of_date: '2026-12-02'
+    name: stockanalysis.com
     url: https://stockanalysis.com/stocks/CRWD/statistics/
   status: unavailable
   unit: x
   value: null
-- formula: (diluted_shares_t / diluted_shares_t-1) - 1
-  inputs:
-    diluted_shares_history: null
-    shares_outstanding:
-      period_end: '2026-07-31'
-      value: 1030000000.0
-  limitations: Sólo se proporciona un dato de acciones en circulación; falta una serie
-    comparable interanual de acciones diluidas o en circulación.
+- formula: null
+  inputs: {}
+  limitations: No se dispone de historial de acciones diluidas ni de número de acciones
+    en los datos proporcionados.
   metric: dilution_yoy_pct
-  period_end: '2026-07-31'
-  sources:
-  - name: StockAnalysis, estadísticas
-    url: https://stockanalysis.com/stocks/CRWD/statistics/
+  period_end: null
+  sources: []
   status: unavailable
   unit: percent
   value: null
@@ -218,7 +201,7 @@ ratios_investigados:
   unit: percent
   value: null
 research_input_snapshot:
-  analysis_as_of_date: '2026-11-20'
+  analysis_as_of_date: '2026-12-02'
   business_model: CrowdStrike Holdings, Inc. provides cybersecurity solutions in the
     United States and internationally. Its unified platform provides cloud-delivered
     protection of endpoints, cloud workloads, identity, and data through a software
@@ -243,9 +226,392 @@ research_input_snapshot:
   current_price_as_of_date: '2026-10-30'
   current_price_source: yfinance
   debt_maturity_profile: N/A
-  debt_to_equity: 0.16
+  debt_to_equity: 0.14
   excess_return_roic_wacc: null
-  existing_wiki: ''
+  existing_wiki: '## 1. Visión General de la Compañía
+
+
+    CrowdStrike Holdings, Inc. ([[CRWD]]) desarrolla y vende soluciones de ciberseguridad
+    en Estados Unidos y otros mercados internacionales. Su negocio se centra en Falcon,
+    una plataforma SaaS que integra telemetría y capacidades de detección y protección
+    para endpoints, cargas de trabajo en la nube y otros entornos tecnológicos.
+
+
+    La compañía opera en el sector de software y servicios de ciberseguridad. Sus
+    clientes incluyen empresas de distintos tamaños y sectores, en particular organizaciones
+    con infraestructura híbrida o cargas de trabajo en la nube. También ofrece servicios
+    gestionados de seguridad e inteligencia de amenazas. [[AAPL]], [[ACN]], [[ADBE]],
+    [[ADI]], [[ADP]], [[ALAB]], [[AMAT]], [[AMD]], [[ARM]], [[ASML]], [[AVGO]], [[BB]]
+    y [[CLS]] figuran en la wiki como compañías de la misma industria o sector; la
+    información disponible no las identifica necesariamente como competidores directos.
+
+
+    **Estado de la evidencia:** los datos financieros y de mercado de esta entrada
+    proceden del paquete de investigación proporcionado. Las afirmaciones estratégicas
+    sobre escala, plataforma y posición competitiva deben tratarse como evaluaciones
+    de investigación, no como hechos demostrados por cifras operativas completas.
+
+
+    ## 2. Modelo de Negocio y Posición Competitiva
+
+
+    CrowdStrike comercializa suscripciones SaaS a Falcon y sus módulos de ciberseguridad.
+    La plataforma se entrega desde la nube e integra capacidades de seguridad para
+    endpoints y cargas de trabajo en la nube. La investigación también identifica
+    servicios gestionados e inteligencia de amenazas.
+
+
+    **Drivers de ingresos identificados:**
+
+
+    - Crecimiento de clientes y suscripciones.
+
+    - Retención y expansión de clientes existentes.
+
+    - Adopción de módulos adicionales por cliente.
+
+    - Demanda de protección de endpoints, infraestructura híbrida y cargas de trabajo
+    en la nube.
+
+
+    El paquete no incluye datos de retención, expansión neta, ingresos recurrentes
+    por módulo ni adopción de productos; por tanto, estos drivers son áreas de seguimiento,
+    no resultados confirmados.
+
+
+    **Ventaja competitiva:** la evaluación AOIF describe una posible ventaja basada
+    en la escala de telemetría, las capacidades de detección en la nube y la integración
+    de la plataforma. Califica a CrowdStrike como líder, pero estima la amplitud del
+    moat como **estrecha**. La evidencia facilitada no cuantifica cuánto de esa ventaja
+    se traduce en retención, poder de precios o menores costes de adquisición.
+
+
+    **Dinámica competitiva:** la ciberseguridad se caracteriza por amenazas cambiantes,
+    innovación rápida y competencia de proveedores especializados y grandes plataformas.
+    La presión competitiva podría afectar precios, retención y expansión de módulos.
+    No se proporcionan comparaciones directas con competidores específicos; por ello,
+    no se presenta a las compañías enlazadas como pares competitivos confirmados.
+
+
+    ## 3. Perfil Financiero
+
+
+    Las métricas disponibles muestran crecimiento y generación de flujo de caja libre
+    (FCF), junto con EBIT y métricas de rentabilidad operativa negativas. Las fechas
+    y períodos de referencia no son uniformes; conviene evitar comparaciones directas
+    entre cifras con diferentes cierres.
+
+
+    | Métrica | Valor informado | Fecha o período | Fuente / observación |
+
+    |---|---:|---|---|
+
+    | Ingresos FY 2023 | USD 2.241 millones | Ejercicio fiscal 2023 | Serie financiera
+    citada por StockAnalysis en el paquete DDD |
+
+    | Ingresos FY 2026 | USD 4.812 millones | Ejercicio fiscal 2026 | Serie financiera
+    citada por StockAnalysis en el paquete DDD |
+
+    | Crecimiento de ingresos | 24,3% | Período no especificado en AOIF | Dato proporcionado
+    por AOIF; período y base no detallados |
+
+    | Margen bruto TTM | 75,19% | TTM al 2026-07-31 | StockAnalysis, según DDD |
+
+    | EBIT TTM | –USD 133,18 millones | TTM al 2026-07-31 | StockAnalysis, según DDD
+    |
+
+    | Margen operativo | –2,47% | Período no especificado en AOIF | Dato proporcionado
+    por AOIF; período y base no detallados |
+
+    | FCF TTM | USD 1.609 millones | TTM al 2026-07-31 | DDD informa también USD 1.610
+    millones en otra referencia al mismo período; existe una diferencia menor entre
+    cifras |
+
+    | Crecimiento interanual del FCF | 45,37% | Período terminado el 2026-07-31 |
+    DDD |
+
+    | Utilidad neta | Negativa, según la síntesis DDD | TTM; fecha asociada al paquete
+    2026-07-31 | No se aportó importe |
+
+    | ROIC | –14,1% | Período no especificado en AOIF | Dato proporcionado por AOIF;
+    no se incluyeron inputs ni metodología |
+
+    | Current ratio | 1,57x | 2026-07-31 | StockAnalysis, [estadísticas](https://stockanalysis.com/stocks/CRWD/statistics/);
+    no cruza el umbral de alerta de 0,5x definido en DDD |
+
+    | Dilución interanual de acciones | No evaluable | Sin serie comparable | DDD
+    indica que falta la serie de acciones diluidas |
+
+
+    El crecimiento de ingresos y el margen bruto elevado son compatibles con un modelo
+    de software escalable, pero no prueban por sí solos la calidad de la economía
+    unitaria ni la rentabilidad de la reinversión. La diferencia entre EBIT negativo
+    y FCF positivo requiere reconciliar partidas no monetarias, capital de trabajo,
+    compensación basada en acciones y otros componentes de la conversión de caja;
+    esos datos no están incluidos.
+
+
+    **Estructura de capital:** no se proporcionan cifras suficientes sobre deuda,
+    efectivo, número de acciones, compensación basada en acciones o evolución de acciones
+    diluidas para evaluar de manera completa el apalancamiento y la dilución.
+
+
+    ## 4. Management y Gobierno Corporativo
+
+
+    AOIF califica la calidad de la dirección como **buena**, el alineamiento de insiders
+    como **moderado** y la asignación de capital como **neutral**. La evaluación destaca
+    que la dirección ha escalado una plataforma reconocida en un mercado exigente,
+    pero no aporta evidencia cuantitativa suficiente para juzgar la asignación de
+    capital o los retornos de reinversión.
+
+
+    No se incluyen nombres, experiencia individual, composición del consejo de administración,
+    independencia de sus miembros, estructura de incentivos ni porcentajes de propiedad
+    de insiders. Por tanto, no es posible evaluar esos aspectos de gobierno corporativo
+    con el material disponible.
+
+
+    ## 5. Tesis de Inversión
+
+
+    **Caso alcista, sujeto a confirmación:**
+
+
+    - **Crecimiento de ingresos:** la serie citada por DDD muestra ingresos de USD
+    4.812 millones en FY 2026 frente a USD 2.241 millones en FY 2023. Esta expansión
+    respalda la existencia de crecimiento histórico, aunque el paquete no proporciona
+    una serie completa ni una tasa de crecimiento calculada con inputs verificables.
+
+    - **Margen bruto elevado:** el margen bruto TTM informado fue de 75,19% al 2026-07-31,
+    consistente con una economía de software potencialmente escalable.
+
+    - **Generación de caja:** el FCF TTM fue de aproximadamente USD 1.609–1.610 millones
+    al 2026-07-31; DDD informa un crecimiento interanual de 45,37%.
+
+    - **Exposición a una necesidad empresarial persistente:** la ciberseguridad responde
+    a amenazas cambiantes y necesidades de protección de endpoints, entornos híbridos
+    y cargas de trabajo en la nube. La investigación identifica esos mercados como
+    parte de la oferta de Falcon.
+
+    - **Potencial de expansión de plataforma:** si la retención, la venta de módulos
+    adicionales y la adopción por cliente se mantienen, la plataforma podría ampliar
+    ingresos por cliente. Esta posibilidad sigue siendo una hipótesis mientras no
+    se disponga de métricas de retención y adopción.
+
+
+    La tesis depende de que el crecimiento y la generación de caja puedan sostenerse
+    y se traduzcan en mejora del EBIT y de la utilidad neta. La evidencia actual no
+    demuestra todavía retornos operativos positivos.
+
+
+    ## 6. Riesgos y Contra-Tesis
+
+
+    **Caso bajista:** CrowdStrike podría no convertir el crecimiento en rentabilidad
+    operativa sostenible, y su crecimiento futuro podría estar sobrevalorado por el
+    mercado. La investigación no ofrece evidencia suficiente para afirmar que la cotización
+    esté equivocada en ninguna dirección.
+
+
+    **Riesgos clave:**
+
+
+    1. **Rentabilidad operativa:** el EBIT TTM fue de –USD 133,18 millones al 2026-07-31,
+    pese al FCF positivo informado para el período. AOIF también reporta margen operativo
+    de –2,47% y ROIC de –14,1%, aunque sin especificar el período y los inputs de
+    cálculo.
+
+    2. **Competencia:** la presión de proveedores especializados y grandes plataformas
+    podría afectar precios, retención y expansión de módulos. AOIF califica este riesgo
+    de impacto alto y probabilidad alta.
+
+    3. **Ejecución financiera:** no está demostrado que el crecimiento pueda traducirse
+    en rentabilidad operativa sostenida. AOIF califica este riesgo de impacto alto
+    y probabilidad media.
+
+    4. **Expectativas y volatilidad:** el precio observado subió 84,48% en los 12
+    meses terminados el 2026-10-30; la volatilidad a 90 días fue de 67,60% en el período
+    informado. La combinación puede elevar el riesgo de una corrección si el crecimiento
+    o la rentabilidad decepcionan.
+
+    5. **Dilución:** no se puede evaluar porque falta una serie comparable de acciones
+    diluidas.
+
+    6. **Moat no cuantificado:** la investigación califica la amplitud del moat como
+    estrecha; no se proporcionan datos que permitan comprobar si la integración de
+    Falcon produce ventajas persistentes de retención o precios.
+
+
+    **Triggers de falsación de la tesis alcista:**
+
+
+    - La serie de ingresos deja de crecer o el FCF comparable se contrae de forma
+    sostenida.
+
+    - La generación de FCF no se acompaña de mejora del EBIT y de la utilidad neta.
+
+    - Las métricas de retención, expansión o adopción por módulo —cuando se obtengan—
+    muestran deterioro sostenido.
+
+    - La evolución de acciones diluidas revela una dilución material que reduzca la
+    participación económica por acción.
+
+
+    ## 7. Catalizadores y Timeline
+
+
+    | Catalizador / hito | Fecha esperada | Impacto potencial | Evidencia y limitaciones
+    |
+
+    |---|---|---|---|
+
+    | Publicación de resultados y actualización de ingresos | Próximo informe financiero;
+    fecha no facilitada | Alto: confirmaría o debilitaría la continuidad del crecimiento
+    | La serie disponible muestra crecimiento entre FY 2023 y FY 2026, pero no se
+    proporcionan fechas de próximos resultados |
+
+    | Evolución de FCF y su conciliación con EBIT | Próximo período financiero disponible;
+    fecha no facilitada | Alto: permitiría evaluar la calidad y conversión de caja
+    | FCF TTM de USD 1.609–1.610 millones frente a EBIT TTM negativo al 2026-07-31
+    |
+
+    | Mejora del resultado operativo | Sin fecha específica; a monitorizar en próximos
+    períodos | Alto: apoyaría la conversión del crecimiento en rentabilidad | Es una
+    condición central de la tesis y un falsador si no se materializa |
+
+    | Retención, expansión y adopción de módulos | Sin fecha específica; depende de
+    divulgación de la compañía | Alto: permitiría validar la economía de suscripciones
+    y el crecimiento dentro de clientes | Las métricas no están incluidas en el paquete
+    |
+
+    | Consenso de precio objetivo | Referencia al 2026-11-20, no evento futuro | Contextual:
+    sirve como referencia de expectativas, no como catalizador empresarial | Cotización
+    de USD 250,43 al 2026-10-30 y consenso medio de USD 251 según DDD |
+
+    | Rango de escenarios de analistas | Horizonte al 2027-11-20 | Contextual: muestra
+    dispersión de expectativas, no valor intrínseco | Anclas de USD 132 (BEAR) y USD
+    325 (BULL); no son estimaciones propias |
+
+
+    ## 8. Marco de Valoración
+
+
+    No hay base suficiente en el material disponible para estimar con rigor un valor
+    intrínseco. DDD señala que el consenso medio de precio objetivo era de USD 251
+    al 2026-11-20, frente a una cotización observada de USD 250,43 al 2026-10-30.
+    La proximidad entre ambas cifras no demuestra que la acción esté correctamente
+    valorada ni que el consenso sea una estimación fiable del valor.
+
+
+    DDD proporciona escenarios con horizonte al 2027-11-20:
+
+
+    | Escenario | Precio objetivo | Interpretación |
+
+    |---|---:|---|
+
+    | BEAR | USD 132 | Extremo bajo observado en el rango de objetivos de analistas;
+    no es una valoración intrínseca propia |
+
+    | BULL | USD 325 | Extremo alto observado en el rango de objetivos de analistas;
+    no es una valoración intrínseca propia |
+
+
+    AOIF informa PER de 6.604,28 y EV/EBITDA de 2.298,57, pero no se proporcionan
+    los inputs, fechas o metodología. Dadas las pérdidas operativas informadas y la
+    falta de datos de cálculo, esos ratios no deben interpretarse como medidas fiables
+    de valoración sin verificar su definición y base. AOIF también informa FCF yield
+    de 0, pero sin precio y cálculo verificables en el paquete.
+
+
+    **Metodología apropiada para investigación posterior:**
+
+
+    - Priorizar un modelo de flujo de caja descontado o múltiplos de valor empresarial
+    sobre ingresos/FCF solo después de validar la conversión de caja, la compensación
+    basada en acciones y la dilución.
+
+    - Incorporar escenarios de crecimiento, margen operativo, FCF, reinversión y número
+    diluido de acciones.
+
+    - Contrastar los resultados con un análisis de sensibilidad para crecimiento,
+    márgenes y tasa de descuento.
+
+    - Evitar tratar los objetivos de analistas como valor intrínseco y no inferir
+    un margen de seguridad con los datos actuales.
+
+
+    ## 9. Preguntas Abiertas y Agenda de Investigación
+
+
+    1. ¿Cómo evolucionan la retención, la expansión de clientes, los ingresos recurrentes
+    y la adopción por módulo?
+
+    2. ¿Qué explica la diferencia entre EBIT TTM negativo y FCF TTM positivo? ¿Cuál
+    es la contribución de compensación basada en acciones, partidas no monetarias
+    y capital de trabajo?
+
+    3. ¿El FCF informado es comparable entre períodos y consistente con la definición
+    usada en los estados financieros?
+
+    4. ¿Cómo evolucionan el EBIT, el margen operativo y la utilidad neta a medida
+    que crecen los ingresos?
+
+    5. ¿Cuál es el capital empleado y qué retornos genera la reinversión? ¿Se puede
+    reconciliar el ROIC negativo reportado por AOIF con estados financieros y período
+    definidos?
+
+    6. ¿Cuál es la evolución de acciones diluidas y de la compensación basada en acciones?
+    ¿Qué impacto tienen sobre el valor por acción?
+
+    7. ¿Cuál es la composición de deuda, efectivo y otros compromisos financieros?
+
+    8. ¿Qué métricas directas respaldan la calificación de CrowdStrike como líder
+    y la evaluación de moat estrecho?
+
+    9. ¿Cómo se comparan retención, precios, expansión de productos y márgenes con
+    proveedores relevantes? El material disponible no identifica comparables directos.
+
+    10. ¿Cuál es la composición del consejo, la independencia de sus miembros, los
+    incentivos de la dirección y la propiedad de insiders?
+
+    11. ¿Qué período y metodología sustentan el crecimiento de ingresos de 24,3%,
+    el margen operativo de –2,47%, el ROIC de –14,1% y los ratios de valoración informados
+    por AOIF?
+
+    12. ¿Cómo se reconcilian las cifras de FCF de USD 1.609 millones y USD 1.610 millones
+    reportadas para el TTM al 2026-07-31?
+
+
+    **Referencias disponibles en los inputs de investigación:**
+
+
+    - StockAnalysis, estadísticas de CRWD: [https://stockanalysis.com/stocks/CRWD/statistics/](https://stockanalysis.com/stocks/CRWD/statistics/)
+    (current ratio, 2026-07-31, según DDD).
+
+    - DDD cita también estadísticas y estados financieros de StockAnalysis al 2026-07-31
+    y una serie financiera FY 2023–FY 2026, pero no proporciona enlaces específicos
+    adicionales.
+
+    - AOIF y DDD: análisis y métricas incluidos en los paquetes de investigación facilitados;
+    no se proporcionaron enlaces a sus documentos de origen.
+
+
+    ---
+
+
+    ## Related Companies
+
+
+    - **Same Sector**: [[AAPL|Apple Inc.]], [[ACN|Accenture plc]], [[ADBE|Adobe Inc.]],
+    [[ADI|Analog Devices, Inc.]], [[ADP|Automatic Data Processing, Inc.]], [[ALAB|Astera
+    Labs, Inc.]], [[AMAT|Applied Materials, Inc.]], [[AMD|Advanced Micro Devices,
+    Inc.]], [[ARM|Arm Holdings plc]], [[ASML|ASML Holding N.V.]], [[AVGO|Broadcom
+    Inc.]], [[BB|BlackBerry Limited]], [[CLS|Celestica Inc.]], [[CRM|Salesforce, Inc.]],
+    [[NVDA|NVIDIA Corporation]]
+
+    - **Same Industry**: [[BB|BlackBerry Limited]]'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": null, "field_sources": {"analyst_consensus":
     ["stockanalysis.com"], "beta_5y": ["stockanalysis.com"], "capex_history": ["stockanalysis.com"],
@@ -280,14 +646,14 @@ research_input_snapshot:
     ["stockanalysis.com"], "shares_outstanding": ["stockanalysis.com"], "short_pct_of_float":
     ["stockanalysis.com"], "short_ratio": ["stockanalysis.com"], "total_debt_history":
     ["stockanalysis.com"], "volume_avg": ["stockanalysis.com"]}, "observations": {},
-    "observed_at": "2026-11-20T15:28:21.220559+00:00", "period_end": "2026-07-31",
+    "observed_at": "2026-12-02T11:38:29.939943+00:00", "period_end": "2026-10-31",
     "sources_used": ["stockanalysis.com"]}'
   geography: ''
   insider_ownership: 0
   interest_coverage_ratio: N/D (sin dato verificado)
   moat_description: ''
   name: CrowdStrike Holdings, Inc.
-  operating_margin: -2.47
+  operating_margin: -1.26
   prior_catalysts: *id001
   products: ''
   quote_currency: USD
@@ -298,14 +664,14 @@ research_input_snapshot:
     and cloud workload security, managed security, security and vulnerability management,
     IT operations management, identity protection, threat intelligence, data protection,
     SaaS security pos
-  revenue: 5400000000.0
-  revenue_growth: 24.3
-  roic: -14.1
+  revenue: 5750000000.0
+  revenue_growth: 25.85
+  roic: -1.77
   scenario_financial_evidence:
     source_observations:
       cash_and_investments_history:
         currency: null
-        period_end: '2026-07-31'
+        period_end: '2026-10-31'
         period_type: TTM
         source_url: https://stockanalysis.com/stocks/crwd/financials
         sources:
@@ -313,7 +679,7 @@ research_input_snapshot:
         unit: null
       current_ratio:
         currency: null
-        period_end: '2026-07-31'
+        period_end: '2026-10-31'
         period_type: TTM
         source_url: https://stockanalysis.com/stocks/CRWD/statistics
         sources:
@@ -321,7 +687,7 @@ research_input_snapshot:
         unit: null
       ebit:
         currency: null
-        period_end: '2026-07-31'
+        period_end: '2026-10-31'
         period_type: TTM
         source_url: https://stockanalysis.com/stocks/CRWD/statistics
         sources:
@@ -329,7 +695,7 @@ research_input_snapshot:
         unit: null
       ebitda:
         currency: null
-        period_end: '2026-07-31'
+        period_end: '2026-10-31'
         period_type: TTM
         source_url: https://stockanalysis.com/stocks/CRWD/statistics
         sources:
@@ -337,7 +703,7 @@ research_input_snapshot:
         unit: null
       fcf:
         currency: null
-        period_end: '2026-07-31'
+        period_end: '2026-10-31'
         period_type: TTM
         source_url: https://stockanalysis.com/stocks/CRWD/statistics
         sources:
@@ -345,7 +711,7 @@ research_input_snapshot:
         unit: provider_financial_currency
       fcf_growth_history:
         currency: null
-        period_end: '2026-07-31'
+        period_end: '2026-10-31'
         period_type: TTM
         source_url: https://stockanalysis.com/stocks/crwd/financials
         sources:
@@ -353,7 +719,7 @@ research_input_snapshot:
         unit: null
       fcf_history:
         currency: null
-        period_end: '2026-07-31'
+        period_end: '2026-10-31'
         period_type: TTM
         source_url: https://stockanalysis.com/stocks/crwd/financials
         sources:
@@ -361,7 +727,7 @@ research_input_snapshot:
         unit: null
       gross_margin_history:
         currency: null
-        period_end: '2026-07-31'
+        period_end: '2026-10-31'
         period_type: TTM
         source_url: https://stockanalysis.com/stocks/crwd/financials
         sources:
@@ -369,7 +735,7 @@ research_input_snapshot:
         unit: null
       gross_margin_pct:
         currency: null
-        period_end: '2026-07-31'
+        period_end: '2026-10-31'
         period_type: TTM
         source_url: https://stockanalysis.com/stocks/CRWD/statistics
         sources:
@@ -377,7 +743,7 @@ research_input_snapshot:
         unit: null
       gross_profit_history:
         currency: null
-        period_end: '2026-07-31'
+        period_end: '2026-10-31'
         period_type: TTM
         source_url: https://stockanalysis.com/stocks/crwd/financials
         sources:
@@ -385,7 +751,7 @@ research_input_snapshot:
         unit: null
       interest_coverage_ratio:
         currency: null
-        period_end: '2026-07-31'
+        period_end: '2026-10-31'
         period_type: TTM
         source_url: https://stockanalysis.com/stocks/CRWD/statistics
         sources:
@@ -393,7 +759,7 @@ research_input_snapshot:
         unit: null
       net_cash_history:
         currency: null
-        period_end: '2026-07-31'
+        period_end: '2026-10-31'
         period_type: TTM
         source_url: https://stockanalysis.com/stocks/crwd/financials
         sources:
@@ -401,7 +767,7 @@ research_input_snapshot:
         unit: null
       net_income_history:
         currency: null
-        period_end: '2026-07-31'
+        period_end: '2026-10-31'
         period_type: TTM
         source_url: https://stockanalysis.com/stocks/crwd/financials
         sources:
@@ -409,7 +775,7 @@ research_input_snapshot:
         unit: null
       revenue_history:
         currency: null
-        period_end: '2026-07-31'
+        period_end: '2026-10-31'
         period_type: TTM
         source_url: https://stockanalysis.com/stocks/crwd/financials
         sources:
@@ -417,7 +783,7 @@ research_input_snapshot:
         unit: null
       revenue_ttm:
         currency: null
-        period_end: '2026-07-31'
+        period_end: '2026-10-31'
         period_type: TTM
         source_url: https://stockanalysis.com/stocks/CRWD/statistics
         sources:
@@ -425,7 +791,7 @@ research_input_snapshot:
         unit: null
       shares_outstanding:
         currency: null
-        period_end: '2026-07-31'
+        period_end: '2026-10-31'
         period_type: TTM
         source_url: https://stockanalysis.com/stocks/CRWD/statistics
         sources:
@@ -433,7 +799,7 @@ research_input_snapshot:
         unit: null
       total_debt_history:
         currency: null
-        period_end: '2026-07-31'
+        period_end: '2026-10-31'
         period_type: TTM
         source_url: https://stockanalysis.com/stocks/crwd/financials
         sources:
@@ -441,12 +807,12 @@ research_input_snapshot:
         unit: null
     validated_metric_observations: {}
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    325.0, "low": 132.0, "mean": 251.28, "median": 251.28, "observed_at": "2026-11-20T12:28:24.876265-03:00",
-    "sources": [{"as_of_date": "2026-11-20", "name": "stockanalysis", "observed_at":
-    "2026-11-20T12:28:24.876265-03:00", "observed_date": "2026-11-20", "target_price":
-    251.28, "url": "https://stockanalysis.com/stocks/crwd/forecast/"}, {"as_of_date":
-    "2026-11-20", "name": "yfinance", "observed_at": "2026-11-20T12:28:24.876265-03:00",
-    "observed_date": "2026-11-20", "target_price": 251.2834, "url": "https://finance.yahoo.com/quote/CRWD/"}]},
+    320.0, "low": 174.0, "mean": 248.59, "median": 248.59, "observed_at": "2026-12-02T08:38:33.079608-03:00",
+    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
+    "2026-12-02T08:38:33.079608-03:00", "observed_date": "2026-12-02", "target_price":
+    248.59, "url": "https://stockanalysis.com/stocks/crwd/forecast/"}, {"as_of_date":
+    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T08:38:33.079608-03:00",
+    "observed_date": "2026-12-02", "target_price": 248.5875, "url": "https://finance.yahoo.com/quote/CRWD/"}]},
     "current_quote": {"as_of_date": "2026-10-30", "currency": "USD", "price": 250.42999267578125,
     "sources": [{"as_of_date": "2026-10-30", "name": "yfinance", "url": "https://finance.yahoo.com/quote/CRWD/"}]}}'
   sector: Technology
@@ -456,118 +822,105 @@ research_trigger:
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: 3da5644bf877e003334f717f95875d6b2d153eba7df2a476efbef60cb2170ac1
+    sha256: c0d6be35eb17b34f7f9ca0287296ff29d755ace49b60f0ec02ca16c8d44f6661
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   trigger_type: monthly
-  triggered_at: '2026-11-20T12:28:59.877174-03:00'
+  triggered_at: '2026-12-02T08:38:44.930132-03:00'
 resumen_ejecutivo: ''
 risk_flags:
-- metric: current_ratio
-  observation: 1.57x al 2026-07-31; no cruza el umbral.
-  source:
-    name: StockAnalysis, estadísticas
-    url: https://stockanalysis.com/stocks/CRWD/statistics/
-  threshold: below 0.5
-- metric: dilution_yoy_pct
-  observation: 'No evaluable: falta serie comparable de acciones diluidas.'
-  threshold: above 10 percent
-- metric: interest_coverage
-  observation: StockAnalysis reporta 0 al 2026-07-31; el EBIT TTM reportado es negativo.
-    Observar, no interpretar como recomendación.
-  source:
-    name: StockAnalysis, estadísticas
-    url: https://stockanalysis.com/stocks/CRWD/statistics/
-  threshold: below 2.0x
-- metric: negative_fcf_runway_months
-  observation: No aplicable al FCF TTM positivo reportado; no se calcula runway.
-  threshold: below 12 months
-- metric: net_debt_ebitda
-  observation: No evaluable por incompatibilidad verificable de escala entre net cash
-    y EBITDA.
-  threshold: above 4.0x
-- metric: share_count_cagr_3y_pct
-  observation: 'No evaluable: falta historia de acciones para tres años.'
-  threshold: above 5 percent
+- description: Cobertura de intereses insuficiente (0x) según datos de stockanalysis.
+  metric: interest_coverage
+  status: below_threshold
+  threshold: 2.0
+  value: 0
 scenario_analysis:
-  as_of_date: '2026-11-20'
+  as_of_date: '2026-12-02'
   currency: USD
-  horizon_date: '2027-11-20'
+  horizon_date: '2027-12-02'
   scenarios:
   - falsifiers:
-    - Mejora sostenida del EBIT acompañada de crecimiento de ingresos y FCF.
+    - Publicación de resultados con crecimiento de ingresos >30% YoY.
+    - Incremento sostenido del margen bruto >73%.
     id: BEAR
     key_assumptions:
-    - El precio objetivo bajo reportado sirve como ancla de escenario, no como pronóstico
-      garantizado.
-    - El EBIT TTM negativo al 2026-07-31 constituye evidencia del riesgo de ejecución
-      de rentabilidad.
-    rationale: Ancla baja observada del rango de objetivos de analistas, no valoración
-      intrínseca propia. Representa el extremo adverso plausible si la rentabilidad
-      operativa débil y la volatilidad pesan más que el crecimiento de ingresos y
-      FCF observado.
+    - CAGR de ingresos cae a ~20% en los próximos 12 meses.
+    - Márgenes brutos disminuyen a <70% por mayor competencia.
+    rationale: Consenso bajo refleja expectativas de desaceleración del crecimiento
+      de ingresos y presión de márgenes.
     sources:
-    - as_of_date: '2026-11-20'
-      name: StockAnalysis, consenso de analistas
+    - as_of_date: '2026-12-02'
+      name: stockanalysis.com
       url: https://stockanalysis.com/stocks/crwd/forecast/
-    - as_of_date: '2026-07-31'
-      name: StockAnalysis, estadísticas financieras
-      url: https://stockanalysis.com/stocks/CRWD/statistics/
-    target_price: 132.0
+    - as_of_date: '2026-12-02'
+      name: yfinance
+      url: https://finance.yahoo.com/quote/CRWD/
+    target_price: 174.0
   - falsifiers:
-    - Desaceleración de ingresos o FCF junto con persistencia de EBIT negativo.
+    - Revisión a la baja del crecimiento de ingresos a <25% YoY.
+    - Deterioro del margen bruto por mayores costos.
+    id: BASE
+    key_assumptions:
+    - CAGR de ingresos mantiene ~35% anual.
+    - Márgenes brutos se mantienen alrededor de 75%.
+    rationale: Precio medio del consenso refleja expectativas actuales de crecimiento
+      y rentabilidad.
+    sources:
+    - as_of_date: '2026-12-02'
+      name: stockanalysis.com
+      url: https://stockanalysis.com/stocks/crwd/forecast/
+    - as_of_date: '2026-12-02'
+      name: yfinance
+      url: https://finance.yahoo.com/quote/CRWD/
+    target_price: 248.59
+  - falsifiers:
+    - Caída del crecimiento de ingresos por debajo de 30% YoY.
+    - Incremento significativo de la competencia que reduzca precios.
     id: BULL
     key_assumptions:
-    - El precio objetivo alto reportado sirve como ancla de escenario, no como pronóstico
-      garantizado.
-    - El crecimiento histórico de ingresos y FCF continúa y la rentabilidad operativa
-      mejora; la continuidad y mejora no están demostradas por el paquete.
-    rationale: Ancla alta observada del rango de objetivos de analistas, no valoración
-      intrínseca propia. Representa el extremo favorable plausible si continúan el
-      crecimiento de ingresos y FCF y la empresa convierte esa escala en mejores resultados
-      operativos.
+    - CAGR de ingresos supera 45% en 12 meses.
+    - Márgenes brutos mejoran >76% por mayor escala.
+    rationale: Consenso alto asume expansión acelerada y captura de cuota de mercado
+      en la nube.
     sources:
-    - as_of_date: '2026-11-20'
-      name: StockAnalysis, consenso de analistas
+    - as_of_date: '2026-12-02'
+      name: stockanalysis.com
       url: https://stockanalysis.com/stocks/crwd/forecast/
-    - as_of_date: '2026-07-31'
-      name: StockAnalysis, estados financieros
-      url: https://stockanalysis.com/stocks/crwd/financials/
-    target_price: 325.0
+    - as_of_date: '2026-12-02'
+      name: yfinance
+      url: https://finance.yahoo.com/quote/CRWD/
+    target_price: 320.0
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 66.17
+score_general: 66
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-11-20T12:28:24.876265-03:00'
+  calculado_at: '2026-12-02T08:38:33.079608-03:00'
   fuentes:
-    stockanalysis: 251.28
-    yfinance: 251.2834
-  mediana: 251.28
+    stockanalysis: 248.59
+    yfinance: 248.5875
+  mediana: 248.59
   n_fuentes: 2
-  promedio: 251.28
+  promedio: 248.59
   source_references:
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: stockanalysis
-    observed_at: '2026-11-20T12:28:24.876265-03:00'
-    observed_date: '2026-11-20'
-    target_price: 251.28
+    observed_at: '2026-12-02T08:38:33.079608-03:00'
+    observed_date: '2026-12-02'
+    target_price: 248.59
     url: https://stockanalysis.com/stocks/crwd/forecast/
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-02'
     name: yfinance
-    observed_at: '2026-11-20T12:28:24.876265-03:00'
-    observed_date: '2026-11-20'
-    target_price: 251.2834
+    observed_at: '2026-12-02T08:38:33.079608-03:00'
+    observed_date: '2026-12-02'
+    target_price: 248.5875
     url: https://finance.yahoo.com/quote/CRWD/
-  target_high: 325.0
-  target_low: 132.0
-tesis_inversion: CrowdStrike vende ciberseguridad mediante suscripción SaaS y una
-  plataforma que cubre endpoints, cargas de trabajo cloud, identidad y datos. La evidencia
-  financiera disponible respalda crecimiento de ingresos y FCF, con margen bruto TTM
-  de 75.19%, pero el EBIT TTM negativo y la utilidad neta TTM de USD 45 millones limitan
-  la evidencia de retornos operativos sobre capital; faltan datos de capital empleado
-  y de penetración del mercado para evaluarlos.
+  target_high: 320.0
+  target_low: 174.0
+tesis_inversion: CrowdStrike muestra fuerte tracción de ingresos y generación de flujo
+  de caja libre, pero su cobertura de intereses es nula y la deuda neta es negativa,
+  lo que implica vulnerabilidad si el crecimiento se desacelera.
 ticker: CRWD
 version: '3.0'

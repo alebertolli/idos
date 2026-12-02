@@ -1,160 +1,6 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Las ventas orgánicas acumuladas de los cuatro trimestres terminados
-      en la fecha objetivo crecen 0% o menos interanual.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Dos trimestres consecutivos dentro del período muestran contracción
-      orgánica interanual.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - Las ventas orgánicas acumuladas de los cuatro trimestres terminados en la fecha
-    objetivo crecen 0% o menos interanual.
-  - Dos trimestres consecutivos dentro del período muestran contracción orgánica interanual.
-  horizon: medio
-  id: H1-OPP-COMPOUNDER-DD-0001
-  opportunity_id: OPP-COMPOUNDER-DD-0001
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-11-20'
-    expected: 2.0
-    met: null
-    metric: Crecimiento interanual acumulado de ventas orgánicas en cuatro trimestres
-    prediction: En los cuatro trimestres consecutivos más recientes reportados hasta
-      2027-11-20, las ventas orgánicas acumuladas de DuPont crecerán al menos 2% interanual,
-      excluyendo adquisiciones, desinversiones y efecto cambiario según la definición
-      de la compañía.
-    unit: porcentaje mínimo
-  priority: important
-  probability: 0.5
-  rationale: La exposición descrita a productos para salud, agua y protección podría
-    sostener la demanda si esos productos son menos sensibles al ciclo que los materiales
-    más comoditizados. El crecimiento de ingresos de 4% mencionado en el contexto
-    es una señal preliminar, pero su período y composición no están especificados
-    y no demuestra crecimiento orgánico.
-  review_trigger: Dejar de creerla si dos trimestres consecutivos reportan ventas
-    orgánicas interanuales negativas, o si los datos publicados al 2027-11-20 muestran
-    crecimiento acumulado inferior al 2%.
-  secondary_hypotheses: []
-  statement: DuPont mantendrá crecimiento orgánico positivo en sus negocios de soluciones
-    especializadas durante los próximos cuatro trimestres reportados.
-  status: ACTIVE
-  ticker: DD
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El FCF acumulado de los cuatro trimestres es negativo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Con ingreso neto ajustado acumulado positivo, el cociente FCF/ingreso
-      neto ajustado es inferior al 70%.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La compañía atribuye la mayor parte del FCF positivo a liberaciones
-      no recurrentes de capital de trabajo o a reducciones de inversión que no sean
-      sostenibles.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El FCF acumulado de los cuatro trimestres es negativo.
-  - Con ingreso neto ajustado acumulado positivo, el cociente FCF/ingreso neto ajustado
-    es inferior al 70%.
-  - La compañía atribuye la mayor parte del FCF positivo a liberaciones no recurrentes
-    de capital de trabajo o a reducciones de inversión que no sean sostenibles.
-  horizon: medio
-  id: H2-OPP-COMPOUNDER-DD-0001
-  opportunity_id: OPP-COMPOUNDER-DD-0001
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-11-20'
-    expected: 70.0
-    met: null
-    metric: FCF como porcentaje del ingreso neto ajustado acumulado de cuatro trimestres
-    prediction: Para los cuatro trimestres terminados el 2027-11-20, el flujo de caja
-      libre acumulado será positivo y equivaldrá al menos al 70% del ingreso neto
-      ajustado acumulado, siempre que este último sea positivo. FCF se medirá como
-      flujo de caja operativo menos gastos de capital, usando cifras reportadas por
-      la compañía.
-    unit: porcentaje mínimo, con FCF positivo
-  priority: critical
-  probability: 0.5
-  rationale: El contexto indica FCF TTM positivo, pero no aporta su cuantía, composición
-    ni comparación con ganancias. La conversión sostenida sería evidencia más sólida
-    de calidad financiera que un dato aislado y ayudaría a distinguir caja operativa
-    recurrente de efectos temporales de capital de trabajo o inversión.
-  review_trigger: Dejar de creerla si el FCF móvil de cuatro trimestres se vuelve
-    negativo y permanece así en el siguiente informe, o si el cociente de conversión
-    queda por debajo del 70% al 2027-11-20.
-  secondary_hypotheses:
-  - H1-OPP-COMPOUNDER-DD-0001
-  statement: La generación de caja de DuPont será suficientemente recurrente para
-    convertir una proporción sustancial de sus ganancias ajustadas en flujo de caja
-    libre.
-  status: ACTIVE
-  ticker: DD
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El margen EBITDA ajustado móvil de cuatro trimestres cae más de 1,0
-      punto porcentual frente al período de comparación.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La compañía informa deterioro persistente de precios o costos que no
-      se compensa con productividad y mezcla, y que resulta en una caída del margen
-      superior al umbral.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El margen EBITDA ajustado móvil de cuatro trimestres cae más de 1,0 punto porcentual
-    frente al período de comparación.
-  - La compañía informa deterioro persistente de precios o costos que no se compensa
-    con productividad y mezcla, y que resulta en una caída del margen superior al
-    umbral.
-  horizon: medio
-  id: H3-OPP-COMPOUNDER-DD-0001
-  opportunity_id: OPP-COMPOUNDER-DD-0001
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-11-20'
-    expected: -1.0
-    met: null
-    metric: Variación interanual del margen EBITDA ajustado móvil de cuatro trimestres
-    prediction: El margen EBITDA ajustado de los cuatro trimestres terminados el 2027-11-20
-      será como máximo 1,0 punto porcentual inferior al margen EBITDA ajustado de
-      los cuatro trimestres terminados el 2026-11-20, calculados con la misma definición
-      y perímetro de reporte.
-    unit: punto porcentual mínimo respecto al margen de referencia
-  priority: important
-  probability: 0.5
-  rationale: Si los productos especializados conservan demanda y poder de fijación
-    de precios, la compañía podría sostener márgenes pese a la variabilidad de volúmenes
-    y costos. La información disponible no incluye márgenes ni permite confirmar esta
-    resiliencia; por ello, la hipótesis requiere una comparación verificable contra
-    el nivel reportado al corte.
-  review_trigger: Dejar de creerla si dos informes trimestrales consecutivos muestran
-    un margen móvil de cuatro trimestres más de 1,0 punto porcentual por debajo del
-    período de comparación, o si el resultado al 2027-11-20 confirma esa caída.
-  secondary_hypotheses:
-  - H1-OPP-COMPOUNDER-DD-0001
-  statement: La rentabilidad operativa ajustada de DuPont resistirá la evolución de
-    la demanda sin una contracción material de margen.
-  status: ACTIVE
-  ticker: DD
-  version: 1
-- confidence: 0.0
-  falsification:
   - condition: El rendimiento total de DD supera al del S&P 500 en menos de 5 puntos
       porcentuales durante el período.
     metric: ''
@@ -202,6 +48,151 @@ hypotheses:
   statement: Desde el precio de cierre del 2026-11-20, la acción de DuPont obtendrá
     un rendimiento total superior al del S&P 500 durante los siguientes doce meses,
     si el crecimiento y la conversión de caja de la compañía se materializan.
+  status: ACTIVE
+  ticker: DD
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: Menos de dos segmentos reportables registran crecimiento orgánico positivo
+      en dos de los tres primeros trimestres de 2027.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La compañía informa contracción orgánica de ventas en la mayoría de
+      sus segmentos durante al menos dos trimestres consecutivos.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - Menos de dos segmentos reportables registran crecimiento orgánico positivo en
+    dos de los tres primeros trimestres de 2027.
+  - La compañía informa contracción orgánica de ventas en la mayoría de sus segmentos
+    durante al menos dos trimestres consecutivos.
+  horizon: medio
+  id: H1-OPP-COMPOUNDER-DD-0001
+  opportunity_id: OPP-COMPOUNDER-DD-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-31'
+    expected: 2.0
+    met: null
+    metric: Número de segmentos con crecimiento orgánico positivo en al menos dos
+      de los tres primeros trimestres de 2027
+    prediction: En los informes de resultados de los tres primeros trimestres de 2027,
+      al menos dos segmentos reportables tendrán crecimiento orgánico de ventas superior
+      a 0% en al menos dos trimestres. Se utilizarán las cifras de la compañía excluyendo
+      efectos de divisas, adquisiciones y desinversiones cuando estén disponibles.
+    unit: segmentos
+  priority: important
+  probability: 0.5
+  rationale: La exposición a aplicaciones de protección, salud y tratamiento de agua
+    podría sostener la demanda frente a una desaceleración cíclica. La información
+    disponible no confirma esa resiliencia; debe verificarse con resultados segmentados
+    y definiciones comparables de crecimiento orgánico.
+  review_trigger: Dejar de creerla si los resultados publicados hasta el 2027-09-30
+    muestran que menos de dos segmentos reportables han logrado crecimiento orgánico
+    positivo en dos trimestres, o si la compañía deja de publicar datos comparables
+    que permitan evaluar la predicción.
+  secondary_hypotheses: []
+  statement: 'Las actividades especializadas de DuPont mostrarán demanda resiliente:
+    al menos dos segmentos reportables registrarán crecimiento orgánico positivo de
+    ventas en dos de los tres primeros trimestres de 2027.'
+  status: ACTIVE
+  ticker: DD
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La razón entre flujo de caja libre y EBITDA ajustado acumulados en
+      los cuatro trimestres terminados el 2027-12-31 es inferior al 35%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El flujo de caja libre acumulado de ese período es negativo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La razón entre flujo de caja libre y EBITDA ajustado acumulados en los cuatro
+    trimestres terminados el 2027-12-31 es inferior al 35%.
+  - El flujo de caja libre acumulado de ese período es negativo.
+  horizon: medio
+  id: H2-OPP-COMPOUNDER-DD-0001
+  opportunity_id: OPP-COMPOUNDER-DD-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-31'
+    expected: 50.0
+    met: null
+    metric: Flujo de caja libre acumulado dividido por EBITDA ajustado acumulado en
+      los cuatro trimestres terminados el 2027-12-31
+    prediction: Para los cuatro trimestres terminados el 2027-12-31, el flujo de caja
+      libre —flujo de caja operativo menos inversiones de capital— será al menos el
+      50% del EBITDA ajustado acumulado del mismo período, calculado con definiciones
+      consistentes de la compañía.
+    unit: porcentaje
+  priority: critical
+  probability: 0.5
+  rationale: La diferenciación de productos no demuestra por sí sola que el crecimiento
+    genere caja sostenible. La conversión dependerá de márgenes, capital de trabajo,
+    inversiones y partidas de efectivo; la información disponible no permite establecer
+    su nivel actual.
+  review_trigger: Dejar de creerla cuando una publicación de resultados permita calcular
+    la razón acumulada de los cuatro trimestres y esta sea inferior al 35%, o cuando
+    el flujo de caja libre acumulado sea negativo.
+  secondary_hypotheses:
+  - H1-OPP-COMPOUNDER-DD-0001
+  statement: DuPont convertirá una proporción material de sus resultados operativos
+    ajustados en flujo de caja libre durante los cuatro trimestres de 2027.
+  status: ACTIVE
+  ticker: DD
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El rendimiento total de DD queda por debajo del del índice de referencia
+      durante el período.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: DD no lo supera por al menos 5 puntos porcentuales al 2027-12-31.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El rendimiento total de DD queda por debajo del del índice de referencia durante
+    el período.
+  - DD no lo supera por al menos 5 puntos porcentuales al 2027-12-31.
+  horizon: medio
+  id: H3-OPP-COMPOUNDER-DD-0001
+  opportunity_id: OPP-COMPOUNDER-DD-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-31'
+    expected: 5.0
+    met: null
+    metric: Rendimiento total relativo de DD frente al índice de referencia
+    prediction: Entre el 2026-12-02 y el 2027-12-31, el rendimiento total de DD, incluidos
+      dividendos, superará en al menos 5 puntos porcentuales el rendimiento total
+      del índice S&P 500 Materials Select Sector Index, o de su índice sucesor equivalente
+      si deja de publicarse.
+    unit: puntos porcentuales de exceso de rendimiento
+  priority: important
+  probability: 0.5
+  rationale: Si el mercado está subestimando la resiliencia de las franquicias especializadas,
+    una evolución operativa favorable podría respaldar el rendimiento relativo. Sin
+    embargo, el consenso de analistas y la diferencia entre cotizaciones observadas
+    en fechas distintas no prueban valor intrínseco ni margen de seguridad.
+  review_trigger: Dejar de creerla al 2027-12-31 si DD no supera al índice de referencia
+    por al menos 5 puntos porcentuales; reevaluar antes si una comunicación de la
+    compañía reduce materialmente las perspectivas de los segmentos especializados.
+  secondary_hypotheses:
+  - H1-OPP-COMPOUNDER-DD-0001
+  - H2-OPP-COMPOUNDER-DD-0001
+  statement: La cotización de DD tendrá un rendimiento total superior al del índice
+    sectorial de materiales del S&P 500 entre la fecha de corte y el cierre de 2027,
+    aunque esta hipótesis no presupone que la acción esté infravalorada.
   status: ACTIVE
   ticker: DD
   version: 1
