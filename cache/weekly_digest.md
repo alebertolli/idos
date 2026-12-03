@@ -1,30 +1,14 @@
 # IDOS DDD Research Digest
 
-_Generado: 2026-12-03 10:03 AR _
+_Generado: 2026-12-03 14:54 AR _
 
 ## Resumen
 
-- 🟢 **Oportunidades procesadas:** 1
-- ✅ **Assessment completados:** 1
+- 🟢 **Oportunidades procesadas:** 0
+- ✅ **Assessment completados:** 0
 - 🔖 **Approved:** 0
 - 🔴 **Errores:** 0
-- 📊 **Total encontradas:** 1
-
-### STEP 2 - Research (DDD + AOIF + Hypothesis)
-
-- ✅ **WMT** (OPP-MB-WMT): score=73.89, class=?
-
-### STEP 3-7 - Assessment Pipeline
-
-- ⚠️ **WMT**
-  - Opp: [OPP-MB-WMT]
-  - Conviction: 50/100 | Rec: BLOCKED
-  - Scores: Business: 47 | Valuation: 50 | Recovery: 47 | Risk: 60 | Portfolio: 50
-  - Rules BLOCKED:
-    - 🚫 RULE-001: Business quality: 47/70
-    - 🚫 RULE-003: Rerating: 47/50
-    - 🚫 RULE-005: Conviction: 50/65
-    - 🚫 RULE-008: B/R 0.6:1 ❌ (Bull +22.4% / Bear -36.0%)
+- 📊 **Total encontradas:** 0
 
 ---
 
