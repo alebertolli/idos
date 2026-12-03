@@ -1,0 +1,30 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Research requerido; evidencia financiera y de mercado disponible,
+  pero insuficiente para validar una tesis de crecimiento multibagger.'
+- 'Market error: No se valida un error de valoración. El rango de analistas es una
+  referencia observada, no una estimación de valor intrínseco.'
+- 'Thesis: ExxonMobil presenta FCF y beneficio neto TTM positivos en la evidencia
+  disponible, además de una estructura de negocio integrada en exploración y producción,
+  combustibles, químicos y productos especia'
+generated_at: '2026-12-03T10:28:14.744717-03:00'
+id: ass-14b03ee7
+recommendation: REVIEW
+risks:
+- evidencia: El modelo de negocio descrito incluye exploración y producción de crudo
+    y gas; no se aportan escenarios de precios.
+  riesgo: 'Exposición económica a petróleo y gas: los datos entregados no cuantifican
+    la sensibilidad de ingresos, márgenes o FCF a precios de materias primas.'
+- evidencia: Stock Analysis reporta FCF FY 2022–FY 2025 y TTM al 2026-09-30.
+  riesgo: El FCF reportado varía considerablemente entre ejercicios y TTM; la comparación
+    TTM con ejercicio fiscal completo no establece una tendencia anual comparable.
+- evidencia: Campos ausentes en el paquete entregado.
+  riesgo: No se aportan reservas, producción, capex detallado, retornos sobre capital,
+    métricas de emisiones ni sensibilidad regulatoria.
+- evidencia: Stock Analysis Statistics reporta interest_coverage_ratio = 0 al 2026-09-30.
+  riesgo: El indicador de cobertura de intereses figura como cero, pero no se aportan
+    EBIT ni gasto por intereses en la evidencia por campo para verificarlo.
+score: 58
+status: COMPLETED
+version: '3.0'

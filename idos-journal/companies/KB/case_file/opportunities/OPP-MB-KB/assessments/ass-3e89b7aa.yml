@@ -1,0 +1,28 @@
+confidence: LOW
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación requerida'
+- 'Market error: No se valida un error de valoración: no hay rango de analistas utilizable
+  para ambos extremos ni inputs suficientes para construir una valoración propia.'
+- 'Thesis: KB Financial Group ofrece productos de depósito y crédito en Corea del
+  Sur y otros mercados, según el resumen financiero. Los datos reportados muestran
+  crecimiento de ingresos y beneficio neto entre F'
+generated_at: '2026-12-03T10:20:13.253235-03:00'
+id: ass-3e89b7aa
+recommendation: REVIEW
+risks:
+- evidencia: La serie histórica de FCF y la cifra TTM de estadísticas de proveedor
+    difieren; no se aporta conciliación ni una explicación de perímetro.
+  riesgo: Los datos de FCF y caja/deuda se presentan en unidades y magnitudes que
+    no permiten reconciliar con seguridad las distintas observaciones del paquete.
+- evidencia: EBIT y EBITDA aparecen como n/a, y las cifras de current_ratio y gross_margin_pct
+    son cero sin contexto que permita interpretarlas.
+  riesgo: No se pueden calcular cobertura de intereses, deuda neta/EBITDA ni ratios
+    de liquidez a partir de los campos reportados.
+- evidencia: Son cuestiones abiertas relevantes para evaluar una entidad financiera;
+    no se infieren cifras ausentes.
+  riesgo: El resumen no aporta datos sobre morosidad, provisiones, solvencia regulatoria,
+    concentración de financiación ni sensibilidad a tipos.
+score: 48
+status: COMPLETED
+version: '3.0'

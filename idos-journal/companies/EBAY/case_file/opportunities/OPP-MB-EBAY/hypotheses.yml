@@ -1,174 +1,6 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento interanual del GMV en los cuatro trimestres comparables
-      es inferior al 4%.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El GMV disminuye interanualmente durante dos trimestres consecutivos
-      dentro del periodo de evaluación.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La dirección atribuye el crecimiento reportado principalmente a cambios
-      de moneda o de perímetro que impiden sostener que hubo expansión comparable
-      del marketplace.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El crecimiento interanual del GMV en los cuatro trimestres comparables es inferior
-    al 4%.
-  - El GMV disminuye interanualmente durante dos trimestres consecutivos dentro del
-    periodo de evaluación.
-  - La dirección atribuye el crecimiento reportado principalmente a cambios de moneda
-    o de perímetro que impiden sostener que hubo expansión comparable del marketplace.
-  horizon: medio
-  id: H1-OPP-MB-EBAY
-  opportunity_id: OPP-MB-EBAY
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-11-21'
-    expected: 4.0
-    met: null
-    metric: Crecimiento interanual del GMV global comparable
-    prediction: El GMV global de los cuatro trimestres terminados a más tardar el
-      2027-11-21 será al menos un 4% superior al GMV de los cuatro trimestres comparables
-      más recientes disponibles al 2026-11-21, medido en dólares y sobre una base
-      comparable.
-    unit: porcentaje mínimo
-  priority: critical
-  probability: 0.5
-  rationale: La especialización de la plataforma puede atraer compradores y vendedores
-    con necesidades específicas, mientras que las mejoras en búsqueda, descubrimiento
-    y experiencia de compra pueden elevar la frecuencia de transacción. La evidencia
-    de márgenes brutos elevados y FCF positivo es compatible con un modelo de plataforma
-    escalable, pero no demuestra por sí sola que el marketplace conserve impulso.
-  review_trigger: Dejar de creerla si, al publicarse los resultados del trimestre
-    terminado más cerca del 2027-11-21, el crecimiento interanual comparable del GMV
-    es inferior al 4% y la empresa no presenta evidencia verificable de una recuperación
-    próxima.
-  secondary_hypotheses: []
-  statement: eBay mantendrá crecimiento del volumen de transacciones en su marketplace
-    durante los próximos doce meses, apoyado en la especialización de categorías y
-    mejoras de producto.
-  status: ACTIVE
-  ticker: EBAY
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El crecimiento interanual comparable de ingresos es inferior al 5%.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El crecimiento de ingresos no supera al crecimiento del GMV en al menos
-      1 punto porcentual.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La mejora de monetización coincide con una caída interanual del GMV
-      durante dos trimestres consecutivos.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El crecimiento interanual comparable de ingresos es inferior al 5%.
-  - El crecimiento de ingresos no supera al crecimiento del GMV en al menos 1 punto
-    porcentual.
-  - La mejora de monetización coincide con una caída interanual del GMV durante dos
-    trimestres consecutivos.
-  horizon: medio
-  id: H2-OPP-MB-EBAY
-  opportunity_id: OPP-MB-EBAY
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-11-21'
-    expected: 5.0
-    met: null
-    metric: Crecimiento interanual de ingresos y diferencia frente al crecimiento
-      del GMV
-    prediction: Los ingresos reportados de los cuatro trimestres terminados a más
-      tardar el 2027-11-21 crecerán al menos un 5% frente a los cuatro trimestres
-      comparables más recientes disponibles al 2026-11-21, y el crecimiento de ingresos
-      superará al del GMV en al menos 1 punto porcentual.
-    unit: porcentaje mínimo de crecimiento de ingresos; brecha mínima de 1 punto porcentual
-      frente al GMV
-  priority: critical
-  probability: 0.5
-  rationale: La publicidad, los pagos y otros servicios pueden aumentar los ingresos
-    por transacción si aportan valor medible a compradores y vendedores. La hipótesis
-    requiere comprobar que la monetización no erosiona la actividad del marketplace
-    ni se explica solo por cambios contables, de moneda o de perímetro.
-  review_trigger: Dejar de creerla si los resultados de los cuatro trimestres comparables
-    disponibles al 2027-11-21 incumplen cualquiera de los dos umbrales principales,
-    o si la monetización adicional coincide con deterioro sostenido del GMV.
-  secondary_hypotheses:
-  - H1-OPP-MB-EBAY
-  statement: Los ingresos de eBay crecerán más rápido que el GMV, gracias a una monetización
-    incremental que no dependa exclusivamente de elevar tarifas a vendedores.
-  status: ACTIVE
-  ticker: EBAY
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El FCF comparable crece menos del 8% o disminuye interanualmente.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El crecimiento del FCF se debe principalmente a una reducción de inversión
-      en inmovilizado o gasto operativo que la dirección identifique como temporal.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El FCF cae durante dos periodos consecutivos de doce meses comparables
-      mientras los ingresos crecen.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El FCF comparable crece menos del 8% o disminuye interanualmente.
-  - El crecimiento del FCF se debe principalmente a una reducción de inversión en
-    inmovilizado o gasto operativo que la dirección identifique como temporal.
-  - El FCF cae durante dos periodos consecutivos de doce meses comparables mientras
-    los ingresos crecen.
-  horizon: medio
-  id: H3-OPP-MB-EBAY
-  opportunity_id: OPP-MB-EBAY
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-11-21'
-    expected: 8.0
-    met: null
-    metric: Crecimiento interanual del FCF acumulado de doce meses
-    prediction: El flujo de caja libre acumulado de los cuatro trimestres terminados
-      a más tardar el 2027-11-21 será al menos un 8% superior al de los cuatro trimestres
-      comparables más recientes disponibles al 2026-11-21. El FCF se calculará como
-      flujo de caja operativo menos compras de inmovilizado.
-    unit: porcentaje mínimo
-  priority: critical
-  probability: 0.5
-  rationale: Un marketplace puede generar caja con necesidades de capital relativamente
-    contenidas, pero el FCF positivo observado no demuestra que su crecimiento sea
-    sostenible ni que la reinversión produzca retornos atractivos. La prueba es que
-    el FCF avance junto con los ingresos y que la empresa mantenga inversión operativa
-    suficiente.
-  review_trigger: Dejar de creerla si, en los resultados disponibles al 2027-11-21,
-    el FCF comparable no alcanza el crecimiento mínimo del 8% o si la mejora depende
-    de recortes de inversión que debiliten el crecimiento del GMV.
-  secondary_hypotheses:
-  - H1-OPP-MB-EBAY
-  - H2-OPP-MB-EBAY
-  statement: eBay convertirá el crecimiento del marketplace en mayor FCF sin sacrificar
-    de forma persistente la inversión necesaria para sostener el negocio.
-  status: ACTIVE
-  ticker: EBAY
-  version: 1
-- confidence: 0.0
-  falsification:
   - condition: La rentabilidad total de eBay no supera a la de XLY en al menos 10
       puntos porcentuales al cierre del periodo.
     metric: ''
@@ -223,6 +55,153 @@ hypotheses:
   statement: Si eBay sostiene crecimiento del marketplace y de su FCF, su acción ofrecerá
     una rentabilidad total superior a la del ETF de consumo discrecional de Estados
     Unidos durante los próximos dos años.
+  status: ACTIVE
+  ticker: EBAY
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El crecimiento interanual del GMV en moneda constante es inferior al
+      3% en dos o más de esos tres trimestres.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: eBay deja de divulgar datos comparables de GMV y no proporciona una
+      métrica equivalente que permita verificar la predicción.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El crecimiento interanual del GMV en moneda constante es inferior al 3% en dos
+    o más de esos tres trimestres.
+  - eBay deja de divulgar datos comparables de GMV y no proporciona una métrica equivalente
+    que permita verificar la predicción.
+  horizon: medio
+  id: H1-OPP-MB-EBAY
+  opportunity_id: OPP-MB-EBAY
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-11-15'
+    expected: 3.0
+    met: null
+    metric: Crecimiento interanual del GMV en moneda constante
+    prediction: En al menos dos de los tres trimestres terminados entre 2027-03-31
+      y 2027-09-30, el GMV crecerá al menos un 3% interanual en moneda constante,
+      según resultados publicados por eBay.
+    unit: porcentaje mínimo en al menos 2 de 3 trimestres
+  priority: critical
+  probability: 0.5
+  rationale: Un marketplace que conecta compradores y vendedores en varios países
+    y canales puede sostener su actividad si conserva suficiente oferta y demanda.
+    La información disponible confirma la presencia del marketplace, pero no demuestra
+    crecimiento; esta hipótesis pone a prueba esa posibilidad sin asumirla como un
+    hecho.
+  review_trigger: Dejar de creerla si los resultados publicados hasta 2027-11-15 muestran
+    crecimiento inferior al 3% en moneda constante en al menos dos de los tres trimestres
+    evaluados.
+  secondary_hypotheses: []
+  statement: eBay mantendrá crecimiento positivo de la actividad del marketplace,
+    medido por el valor bruto de mercancía (GMV), durante los próximos trimestres.
+  status: ACTIVE
+  ticker: EBAY
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El FCF TTM al 2027-12-31 es igual o inferior a cero.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El FCF TTM al 2027-12-31 representa menos del 90% del FCF TTM de los
+      doce meses terminados en 2026-12-03.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La comparación no puede reconciliarse por cambios en la definición
+      contable de FCF y eBay no publica una conciliación suficiente.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El FCF TTM al 2027-12-31 es igual o inferior a cero.
+  - El FCF TTM al 2027-12-31 representa menos del 90% del FCF TTM de los doce meses
+    terminados en 2026-12-03.
+  - La comparación no puede reconciliarse por cambios en la definición contable de
+    FCF y eBay no publica una conciliación suficiente.
+  horizon: medio
+  id: H2-OPP-MB-EBAY
+  opportunity_id: OPP-MB-EBAY
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-03-15'
+    expected: 90.0
+    met: null
+    metric: FCF TTM al cierre de 2027 como proporción del FCF TTM de referencia al
+      2026-12-03
+    prediction: El FCF TTM informado al 2027-12-31 será positivo y equivaldrá al menos
+      al 90% del FCF TTM de los doce meses terminados en la fecha de corte, calculado
+      con la misma definición de FCF y en dólares nominales.
+    unit: porcentaje mínimo, con FCF positivo
+  priority: critical
+  probability: 0.5
+  rationale: La evidencia disponible señala FCF TTM positivo, pero no permite concluir
+    si es sostenible. La hipótesis evalúa esa persistencia comparando periodos TTM
+    de forma relativa, sin suponer una cifra base no proporcionada.
+  review_trigger: Dejar de creerla cuando eBay publique resultados anuales que permitan
+    calcular el FCF TTM al 2027-12-31 y este incumpla cualquiera de los umbrales;
+    si no se divulgan datos comparables, suspender la hipótesis.
+  secondary_hypotheses: []
+  statement: eBay conservará su capacidad de generar flujo de caja libre (FCF) positivo
+    sin una contracción material respecto al nivel TTM existente en la fecha de corte.
+  status: ACTIVE
+  ticker: EBAY
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La diferencia entre el rendimiento total de EBAY y el del S&P 500 es
+      inferior a 5 puntos porcentuales en el periodo indicado.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: No se dispone de precios ajustados y datos de dividendos comparables
+      para calcular ambos rendimientos.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La diferencia entre el rendimiento total de EBAY y el del S&P 500 es inferior
+    a 5 puntos porcentuales en el periodo indicado.
+  - No se dispone de precios ajustados y datos de dividendos comparables para calcular
+    ambos rendimientos.
+  horizon: largo
+  id: H3-OPP-MB-EBAY
+  opportunity_id: OPP-MB-EBAY
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-12-03'
+    expected: 5.0
+    met: null
+    metric: Rendimiento total de EBAY menos rendimiento total del S&P 500
+    prediction: Entre el cierre del mercado del 2026-12-03 y el cierre del 2028-12-01,
+      el rendimiento total de EBAY, incluidos dividendos reinvertidos, superará en
+      al menos 5 puntos porcentuales al rendimiento total del S&P 500 en dólares estadounidenses.
+    unit: puntos porcentuales mínimos
+  priority: important
+  probability: 0.5
+  rationale: Si eBay sostiene la actividad del marketplace y la generación de caja,
+    esos resultados podrían respaldar el rendimiento de la acción. Sin datos de valoración,
+    crecimiento estructural ni expectativas del mercado en la información disponible,
+    esta es una hipótesis de rendimiento relativo comprobable, no una afirmación de
+    infravaloración.
+  review_trigger: Dejar de creerla el 2028-12-03 si la diferencia de rendimiento total
+    es inferior a 5 puntos porcentuales; no interpretar un resultado positivo como
+    prueba de infravaloración sin análisis adicional de valoración.
+  secondary_hypotheses:
+  - H1-OPP-MB-EBAY
+  - H2-OPP-MB-EBAY
+  statement: La acción de eBay ofrecerá un rendimiento total superior al del S&P 500
+    durante los próximos dos años.
   status: ACTIVE
   ticker: EBAY
   version: 1

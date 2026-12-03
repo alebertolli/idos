@@ -1,164 +1,203 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - La exposición a demanda discrecional y ciclos económicos justifica clasificar
-    la oportunidad principalmente como cíclica.
-  - Las marcas y la escala descritas en el perfil aportado podrían contribuir a la
-    competencia, pero no acreditan por sí solas un moat durable.
-  - El flujo de caja libre reportado es un dato favorable aislado, pero no basta para
-    concluir que la salud financiera sea fuerte sin evidencia de deuda, liquidez y
-    vencimientos.
-  - La cotización por debajo del objetivo medio de analistas no demuestra infravaloración
-    porque esos objetivos no son una valoración independiente.
-  - 'La observación seleccionada de stockanalysis.com reporta flujo de caja libre
-    TTM de 3.180.000.000 en la unidad de moneda financiera del proveedor, con período
-    terminado el 2026-08-31; fuente indicada: https://stockanalysis.com/stocks/CCL/statistics/.'
-  - 'La observación seleccionada de stockanalysis.com reporta margen operativo TTM
-    de 15,92 puntos porcentuales, con período terminado el 2026-08-31; fuente indicada:
-    https://stockanalysis.com/stocks/CCL/statistics/.'
-  - 'La observación seleccionada de stockanalysis.com reporta crecimiento de ingresos
-    TTM de 5,2 puntos porcentuales, con período terminado el 2026-08-31; fuente indicada:
-    https://stockanalysis.com/stocks/ccl/financials/.'
+  - La actividad es cíclica e intensiva en capital, según el modelo de negocio descrito
+    en el contexto recibido.
+  - La escala, las marcas y la combinación de pasajes con consumos a bordo pueden
+    contribuir a la competitividad, pero no demuestran por sí mismas un moat duradero.
+  - La observación seleccionada de stockanalysis.com reporta FCF TTM de USD 3.180
+    millones y margen operativo TTM de 15,92% para el periodo terminado el 2026-08-31;
+    esos datos no bastan para establecer la sostenibilidad de la caja o la solidez
+    del balance.
+  - La comparación entre precio y consenso de analistas no basta para determinar infravaloración.
+  - Los riesgos operativos, de costes, ambientales y de financiación identificados
+    son riesgos potenciales inherentes al sector y requieren cuantificación con información
+    primaria.
   preguntas_abiertas:
-  - ¿Cuáles son la deuda total, la deuda neta, el efectivo disponible, los vencimientos
-    y el coste de financiación, según los últimos documentos primarios?
-  - ¿Cómo se concilia el flujo de caja libre reportado con el flujo operativo, el
-    capex, partidas no recurrentes y las definiciones del proveedor?
-  - ¿Qué resultados, guía y métricas de ocupación, precio por pasajero y costos operativos
-    ha publicado la compañía en sus documentos más recientes?
-  - ¿Qué explica la diferencia entre el crecimiento de ingresos de 5,2% seleccionado
-    y el valor no comparable de 3,5% informado por otra fuente?
-  - ¿Qué evidencia cuantitativa existe sobre cuota de mercado, poder de precios, retornos
-    sobre capital y resiliencia a lo largo del ciclo?
-  - ¿Qué compromisos de inversión, descarbonización y cumplimiento ambiental son materiales
-    para la flota?
-catalizadores_previos: &id001 []
-clasificacion_oportunidad:
-  categoria: ciclica
-  categorias_descartadas: 'No se clasifica como compounder ni compounder_castigado
-    porque la evidencia disponible no demuestra una ventaja competitiva durable ni
-    una valoración atractiva frente a beneficios normalizados. No es posible sostener
-    turnaround: faltan datos comparables de balance, rentabilidad histórica y avance
-    de un plan de recuperación. Deep value no está probado porque no se aportan múltiplos
-    o valoración independiente suficientes. Distressed no puede afirmarse sin evidencia
-    actual de solvencia o riesgo de quiebra. Special situation, hype, quality at fair
-    price y value trap tampoco quedan demostradas con los datos disponibles.'
-  justificacion: 'La categoría principal es cíclica: el negocio de cruceros está expuesto
-    a cambios en la demanda de ocio, los precios, los costos operativos y las condiciones
-    económicas. La información disponible no permite concluir que la cotización represente
-    una oportunidad de valor independiente del ciclo. La descripción de la compañía
-    y sus marcas se toma del perfil aportado, no de una verificación externa en este
-    análisis.'
-comparativa_catalizadores: []
-dominio_business_quality:
-  analisis: El perfil aportado describe una compañía con múltiples marcas y actividades
-    relacionadas con cruceros y turismo. La escala y diversidad de marcas podrían
-    ayudar a distribuir la oferta y captar distintos segmentos, pero no se aportan
-    datos comparativos de cuota, rentabilidad por marca, poder de precios, retención
-    o costos que permitan verificar un moat durable. La exposición a demanda discrecional
-    hace que la resiliencia operativa deba evaluarse a lo largo de distintos ciclos.
-  rating: regular
-dominio_catalizadores:
+  - ¿Cuál es la deuda bruta y neta, su calendario de vencimientos, coste, proporción
+    fija o variable y situación de covenants?
+  - ¿Qué liquidez disponible y líneas comprometidas tiene la compañía, y qué condiciones
+    de acceso aplican?
+  - ¿Cuál ha sido la evolución multianual de FCF, capex, intereses, deuda y márgenes
+    en distintos puntos del ciclo?
+  - ¿Qué parte del FCF observado corresponde a capital de trabajo, partidas extraordinarias
+    o componentes no recurrentes?
+  - ¿Qué previsiones oficiales de capacidad, ocupación, precios y gasto a bordo sustentan
+    el crecimiento futuro?
+  - ¿Cuál es la exposición cuantificada a combustible, tipos de cambio, costes laborales,
+    seguros y regulación ambiental?
+  - ¿Qué métricas de remuneración, compras de activos, emisión de acciones y retorno
+    de capital permiten evaluar la asignación de capital?
+  - ¿Qué supuestos y metodología subyacen a los objetivos individuales incluidos en
+    el consenso observado?
+catalizadores_previos: &id001
 - descripcion: Confirmación en reportes futuros de crecimiento de ingresos y generación
     de flujo de caja libre, acompañada de estabilidad de márgenes.
+  generated_at: '2026-11-20T11:46:18.831342-03:00'
+  horizonte: medio
+  impacto: medio
+  nivel_confianza: bajo
+  opp_id: OPP-20261023-036
+  probabilidad_anterior: 45
+- descripcion: Revisión de expectativas del mercado hacia el extremo superior del
+    rango de objetivos observado si los resultados operativos superan las expectativas;
+    el rango de analistas es una referencia, no una garantía.
+  generated_at: '2026-11-20T11:46:18.831342-03:00'
+  horizonte: medio
+  impacto: alto
+  nivel_confianza: bajo
+  opp_id: OPP-20261023-036
+  probabilidad_anterior: 30
+clasificacion_oportunidad:
+  categoria: ciclica
+  categorias_descartadas: 'Turnaround: no se proporcionó evidencia suficiente de deterioro
+    operativo actual ni de un plan de recuperación verificable. Deep Value: los múltiplos
+    y activos no están suficientemente documentados para sostener esa clasificación.
+    Distressed: la ciclicidad y la intensidad de capital no prueban por sí solas riesgo
+    de insolvencia; faltan vencimientos, liquidez y covenants. Compounder castigado
+    y Quality at Fair Price: no se acredita una ventaja competitiva durable ni una
+    valoración independiente. Value Trap: no hay evidencia suficiente de destrucción
+    estructural de valor.'
+  justificacion: Carnival opera en ocio discrecional y depende de la demanda de viajes,
+    los precios, la ocupación, los costes operativos y el acceso a financiación. Es
+    una actividad intensiva en capital y expuesta a shocks que pueden afectar simultáneamente
+    la demanda y la operación. La evidencia disponible no basta para concluir que
+    exista un error de valoración claro ni para clasificarla como compounder de calidad
+    superior.
+comparativa_catalizadores:
+- delta_pct: 0
+  descripcion: Confirmación en reportes futuros de crecimiento de ingresos y generación
+    de flujo de caja libre, acompañada de estabilidad de márgenes.
+  estado: vigente
+  nota_comparacion: No se proporcionó evidencia de resultados posteriores que permita
+    marcarlo cumplido o desestimado. La observación TTM disponible no establece por
+    sí sola una tendencia futura ni estabilidad sostenida.
+  probabilidad_actual: 45
+  probabilidad_anterior: 45
+- delta_pct: 0
+  descripcion: Revisión de expectativas del mercado hacia el extremo superior del
+    rango de objetivos observado si los resultados operativos superan las expectativas;
+    el rango de analistas es una referencia, no una garantía.
+  estado: vigente
+  nota_comparacion: El rango observado al 2026-12-03 es USD 23–43, pero no se aportan
+    revisiones históricas de analistas ni resultados que acrediten convergencia hacia
+    el extremo superior.
+  probabilidad_actual: 30
+  probabilidad_anterior: 30
+dominio_business_quality:
+  analisis: La plataforma multimarca, la escala y la combinación de pasajes con consumos
+    y servicios a bordo pueden apoyar distribución, reconocimiento de marca y diversificación
+    de segmentos. El contexto previo describe además destinos y servicios turísticos
+    propios. Son atributos potenciales, no evidencia suficiente de poder de fijación
+    de precios o de un moat infranqueable. La demanda sigue expuesta a sustitutos
+    de ocio, percepción de valor y shocks que pueden interrumpir operaciones.
+  rating: buena
+dominio_catalizadores:
+- descripcion: Resultados futuros que confirmen crecimiento de ingresos y generación
+    de FCF con estabilidad de márgenes.
   horizonte: medio
   impacto: medio
   nivel_confianza: bajo
   probabilidad_pct: 45
-- descripcion: Revisión de expectativas del mercado hacia el extremo superior del
-    rango de objetivos observado si los resultados operativos superan las expectativas;
-    el rango de analistas es una referencia, no una garantía.
+- descripcion: Revisión de expectativas de mercado hacia la parte alta del rango observado
+    si los resultados operativos superan las expectativas.
   horizonte: medio
   impacto: alto
   nivel_confianza: bajo
   probabilidad_pct: 30
+- descripcion: Mayor visibilidad sobre deuda, vencimientos, capex y resiliencia de
+    caja que reduzca la incertidumbre financiera del mercado.
+  horizonte: medio
+  impacto: medio
+  nivel_confianza: bajo
+  probabilidad_pct: 40
 dominio_esg_supply_chain:
-  analisis: El modelo de cruceros implica, como inferencia sectorial, exposición a
-    regulación ambiental, consumo de combustible, emisiones, residuos, seguridad de
-    pasajeros y continuidad operativa. También puede depender de astilleros, combustible,
-    puertos y destinos, aunque la información aportada no cuantifica concentración
-    de proveedores ni exposición por jurisdicción. No se dispone de evidencia específica
-    de incidentes, métricas ESG o cumplimiento regulatorio de la compañía.
+  analisis: La operación de una flota y de destinos turísticos implica exposición
+    potencial a emisiones, regulación ambiental, consumo de combustible, gestión de
+    residuos, seguridad y condiciones laborales. También puede depender de puertos,
+    proveedores de combustible, alimentos, mantenimiento y transporte. Estos son riesgos
+    inherentes al modelo; no se aportó evidencia primaria suficiente para medir su
+    materialidad, concentración de proveedores o desempeño ESG actual.
   rating: medio_riesgo
 dominio_financial_health:
-  analisis: La única observación financiera directa seleccionada es flujo de caja
-    libre TTM de 3.180 millones en la moneda financiera del proveedor, con período
-    terminado el 2026-08-31. La entrada identifica la moneda global como USD, pero
-    no proporciona composición, conciliación ni serie comparable de este flujo. No
-    hay observaciones seleccionadas de deuda, efectivo, vencimientos, cobertura de
-    intereses o liquidez con las que concluir que el balance sea fuerte o débil. El
-    flujo reportado no se describe como ajustado.
+  analisis: La observación seleccionada de stockanalysis.com reporta FCF TTM de 3.180
+    millones de USD para el periodo terminado el 2026-08-31, sin documentar que sea
+    un flujo ajustado. La misma entrada reporta margen operativo TTM de 15,92% en
+    ese periodo. No se aportan aquí observaciones directas utilizables sobre deuda
+    absoluta, calendario de vencimientos, liquidez disponible, covenants o capex;
+    por ello no puede concluirse que el balance sea fuerte ni estimarse la resiliencia
+    de caja durante una caída de demanda.
   rating: adecuada
 dominio_growth:
-  analisis: El proveedor seleccionado reporta crecimiento de ingresos TTM de 5,2%
-    al 2026-08-31; existe un valor distinto de otra fuente, pero está marcado como
-    no comparable por falta de período, unidad o corte comparable, por lo que no se
-    resuelve el conflicto por intuición. La observación seleccionada permite describir
-    crecimiento positivo reportado, pero no proyectarlo ni atribuirlo a volumen, precio,
-    capacidad o adquisiciones. La visibilidad futura y el crecimiento de beneficios
-    no están suficientemente documentados.
+  analisis: El crecimiento potencial depende de demanda, precios, ocupación, mezcla
+    de itinerarios y gasto a bordo, además de capacidad y ejecución operativa. La
+    observación TTM de crecimiento de ingresos de stockanalysis.com es 5,2% para el
+    periodo terminado el 2026-08-31; la entrada señala que el dato de yfinance no
+    es comparable por falta de unidad, periodo o corte especificado, por lo que no
+    se deben reconciliar por intuición. No se aportan planes de capacidad ni previsiones
+    primarias para determinar la visibilidad de crecimiento.
   rating: moderado
 dominio_management:
-  analisis: No se aportan datos verificables sobre asignación de capital, remuneración,
-    compras de acciones, decisiones de inversión, reducción de deuda o cumplimiento
-    de objetivos de gestión. En consecuencia, no es posible valorar de forma fundamentada
-    el track record ni la alineación del equipo directivo.
+  analisis: La evidencia proporcionada no permite evaluar de manera suficiente la
+    asignación de capital, remuneración y alineación de directivos, decisiones de
+    financiación o cumplimiento de objetivos históricos. La ausencia de datos no implica
+    desempeño deficiente; justifica mantener una evaluación prudente y solicitar documentación
+    primaria.
   rating: regular
 dominio_riesgos:
 - impacto: alto
   probabilidad: media
-  riesgo: Caída de demanda de viajes discrecionales por desaceleración económica o
-    deterioro del gasto del consumidor.
+  riesgo: Contracción de demanda por deterioro económico, cambios en gasto discrecional
+    o pérdida de confianza del consumidor.
 - impacto: alto
   probabilidad: media
-  riesgo: Presión sobre costos operativos, incluidos combustible, mano de obra y operación
-    de buques, que reduzca márgenes o caja.
+  riesgo: Interrupción operacional, sanitaria, geopolítica o climática que afecte
+    itinerarios, destinos o capacidad de operar.
 - impacto: alto
   probabilidad: media
-  riesgo: Riesgo financiero por deuda, coste de refinanciación o necesidades de liquidez;
-    no cuantificable con las observaciones disponibles.
+  riesgo: Riesgo de financiación y refinanciación asociado a la intensidad de capital
+    y a una posible caída de caja; faltan datos de deuda y vencimientos para cuantificarlo.
 - impacto: medio
   probabilidad: media
-  riesgo: Cambios regulatorios o costos de cumplimiento ambiental y de seguridad que
-    afecten inversiones y operación.
-- impacto: alto
-  probabilidad: baja
-  riesgo: Interrupciones operativas por incidentes, condiciones meteorológicas, restricciones
-    portuarias o eventos sanitarios.
+  riesgo: Aumento de combustible, salarios, mantenimiento u otros costes que presione
+    márgenes.
+- impacto: medio
+  probabilidad: media
+  riesgo: Regulación ambiental más estricta o costes de cumplimiento que requieran
+    inversiones adicionales.
 error_mercado:
   catalizador_cambio:
-    descripcion: Una secuencia de reportes que confirme crecimiento de ingresos y
-      generación de flujo de caja libre, sin deterioro sustancial de márgenes, podría
-      mejorar la percepción del mercado; la información disponible no permite verificar
-      calendario, guía corporativa ni compromisos de gestión.
+    descripcion: Publicación de resultados futuros que confirme crecimiento de ingresos
+      y flujo de caja libre junto con márgenes estables, y que permita contrastar
+      la sostenibilidad de esos resultados con datos de deuda y necesidades de inversión.
     horizonte: medio
     impacto: medio
     probabilidad_pct: 45
   conclusion_error_valoracion: INCIERTO
-  consenso_actual: La cotización observada es USD 27,76 al 2026-11-19. El consenso
-    de objetivos observado al 2026-11-20 es USD 33,56, con rango de USD 23 a USD 43.
-    Esas referencias sugieren una expectativa media por encima de la cotización, pero
-    no revelan por sí solas qué supuestos operativos o múltiplos están descontados.
-    No se aportan múltiplos actuales seleccionados ni datos suficientes para inferir
-    el escenario implícito en ellos.
-  hipotesis_contraria: La lectura optimista sería que el precio no refleja plenamente
-    la capacidad de sostener crecimiento de ingresos y generación de caja. La lectura
-    contraria es que el consenso puede subestimar la sensibilidad del negocio a una
-    desaceleración de la demanda, costos y necesidades de financiación. Estas son
-    hipótesis, no hechos verificados con la evidencia suministrada.
-  razonamiento: La cotización está por debajo del objetivo medio observado, pero el
-    consenso de analistas no constituye valoración independiente ni evidencia de infravaloración.
-    Las observaciones financieras disponibles son escasas y no incluyen datos suficientes
-    sobre deuda, vencimientos, liquidez, beneficios normalizados o valoración relativa.
-    Por tanto, no se puede distinguir con confianza entre una oportunidad y una prima
-    de riesgo justificada.
-generated_at: '2026-11-20T11:46:18.831342-03:00'
+  consenso_actual: La cotización observada fue USD 29,20 al 2026-12-02. El consenso
+    de objetivos observado al 2026-12-03 es USD 33,53, con rango de USD 23 a USD 43.
+    Estas cifras describen referencias de proveedores, no una valoración propia ni
+    una garantía. No se aportan múltiplos actuales comparables suficientes para determinar
+    qué escenario implícito descuenta el mercado.
+  hipotesis_contraria: El mercado podría estar subestimando la capacidad de una plataforma
+    global de cruceros para sostener demanda, ocupación y gasto a bordo si esos factores
+    se mantienen favorables. En sentido contrario, podría estar infravalorando el
+    efecto de una recesión, shocks operativos, costes crecientes o necesidades de
+    financiación sobre un negocio intensivo en capital. Con la información suministrada
+    no puede determinarse cuál de esas variables está mal valorada.
+  razonamiento: La cotización está por debajo del objetivo medio observado, pero los
+    objetivos de analistas no son una valoración independiente. No se proporcionan
+    series completas y comparables de múltiplos, deuda, vencimientos, inversión ni
+    previsiones operativas. La diferencia entre precio y consenso, por sí sola, no
+    demuestra un error de mercado aprovechable.
+generated_at: '2026-12-03T10:13:09.981459-03:00'
 integridad_tesis:
   flags: []
-  reason: No hay evidencia en la entrada que permita afirmar que se haya vulnerado
-    una de las nueve categorías de integridad de tesis. La ausencia de información
-    suficiente sobre solvencia y moat es una limitación de diligencia, no prueba de
-    insolvencia ni de deterioro estructural.
+  reason: No se aportó evidencia nueva que demuestre pérdida del moat, destrucción
+    de capital por la dirección, fin del crecimiento estructural, fraude, insolvencia,
+    riesgo regulatorio extremo, posición inoperable, riesgo de exclusión o problemas
+    severos de mercado. La información disponible tampoco permite descartar plenamente
+    riesgos financieros.
   thesis_active: true
 opinion_valoracion: justo
 opp_id: OPP-20261023-036
@@ -179,16 +218,16 @@ prompt_inputs:
   insider_ownership: 0
   name: Carnival Corporation Ltd.
   operating_margin: 15.92
-  pe_ratio: 12.77
+  pe_ratio: 12.87
   products: ''
   revenue: 27590000000.0
   revenue_growth: 5.2
-  roic: 11.59
+  roic: 11.42
   sector: Consumer Cyclical
   ticker: CCL
 ratios_investigados: []
 research_input_snapshot:
-  analysis_as_of_date: '2026-11-20'
+  analysis_as_of_date: '2026-12-03'
   business_model: 'Carnival Corporation Ltd., a cruise company, provides leisure travel
     services. The company operates through four segments: North America Cruise Operations,
     Europe Cruise Operations, Cruise Support, and Tour and Other. It operates port
@@ -201,13 +240,295 @@ research_input_snapshot:
     1972 and is headquartered in Miami, Florida.'
   capital_allocation: N/A
   ceo_tenure: 0
-  current_price: 27.760000228881836
-  current_price_as_of_date: '2026-11-19'
+  current_price: 29.200000762939453
+  current_price_as_of_date: '2026-12-02'
   current_price_source: yfinance
   debt_maturity_profile: N/A
   debt_to_equity: 0.0177
   excess_return_roic_wacc: null
-  existing_wiki: ''
+  existing_wiki: '## 1. Visión General de la Compañía
+
+
+    Carnival Corporation Ltd. opera una plataforma global de cruceros y servicios
+    de ocio. Su oferta incluye viajes bajo distintas marcas y experiencias a bordo;
+    el modelo combina la venta de pasajes con ingresos por servicios y consumos durante
+    el crucero. Atiende a viajeros de ocio y familias con diferentes preferencias
+    y niveles de precio.
+
+
+    La compañía pertenece al sector de viajes y turismo discrecional. La industria
+    es cíclica e intensiva en capital: la demanda, los precios y la ocupación pueden
+    verse afectados por las condiciones económicas, mientras que la operación requiere
+    inversiones y gastos significativos en buques. Los datos aportados describen una
+    operación global, pero no detallan el desglose geográfico de ingresos o activos.
+
+
+    Entre las compañías relacionadas de la lista sectorial de la wiki están [[ABNB]]
+    y [[BKNG]], aunque sus modelos de negocio no son equivalentes al de Carnival.
+
+
+    ## 2. Modelo de Negocio y Posición Competitiva
+
+
+    **Fuentes de ingresos y cadena de valor.** Carnival diseña itinerarios y experiencias,
+    comercializa viajes mediante canales directos e intermediarios y opera los buques
+    y servicios asociados. Sus ingresos proceden principalmente de:
+
+
+    - La venta de pasajes.
+
+    - Servicios y experiencias a bordo.
+
+
+    La cartera descrita incluye AIDA Cruises, Carnival Cruise Line, Costa Cruises,
+    Cunard, Holland America Line y P&O Cruises, entre otras marcas.
+
+
+    **Posición competitiva y moat.** El análisis AOIF caracteriza a Carnival como
+    líder y atribuye su posición a la escala global, una cartera de marcas, la distribución
+    mediante canales propios y agencias, y una oferta amplia. Sin embargo, califica
+    el moat como **estrecho**. Estos atributos podrían favorecer la competencia, pero
+    la evidencia aportada no demuestra por sí sola una ventaja duradera, poder de
+    fijación de precios o retornos superiores sostenibles.
+
+
+    La industria es cíclica e intensiva en capital y está expuesta a la demanda discrecional,
+    las tarifas, la ocupación y los costes de operación. No se proporcionan datos
+    comparativos suficientes para evaluar cuota de mercado o ventajas relativas frente
+    a otros operadores.
+
+
+    ## 3. Perfil Financiero
+
+
+    Las cifras siguientes corresponden a los datos de investigación proporcionados.
+    No se incluyen estados financieros comparables ni series históricas que permitan
+    confirmar tendencias o conciliaciones.
+
+
+    | Métrica | Valor reportado | Fecha o contexto | Observaciones |
+
+    |---|---:|---|---|
+
+    | Crecimiento de ingresos TTM | 5,2% | Al 2026-08-31, según DDD | DDD señala que
+    otro proveedor reporta un valor distinto; la discrepancia no está resuelta. |
+
+    | Margen operativo | 15,92% | AOIF; periodo no especificado | Falta una serie
+    comparable para evaluar la tendencia. |
+
+    | ROIC | 11,59% | AOIF; periodo no especificado | Sin metodología ni serie histórica
+    en los datos aportados. |
+
+    | Flujo de caja libre TTM | USD 3.180 millones | DDD; periodo TTM, fecha de referencia
+    no especificada | No se proporciona conciliación con flujo operativo, capex y
+    partidas no recurrentes. |
+
+    | P/E | 12,77 | AOIF; fecha de referencia no especificada | No se aportan componentes
+    ni metodología. |
+
+    | EV/EBITDA | 8,63 | AOIF; fecha de referencia no especificada | No se aportan
+    componentes ni metodología. |
+
+    | FCF yield | 0 | AOIF; periodo y método no especificados | No debe interpretarse
+    como una medida confirmada de rendimiento de caja sin aclarar su cálculo. |
+
+
+    **Estructura de capital.** Los datos disponibles no cuantifican deuda total o
+    neta, efectivo, vencimientos, coste de financiación ni necesidades de refinanciación.
+    AOIF identifica el endeudamiento y el coste de financiación como riesgos relevantes,
+    pero no aporta cifras para medirlos. Por ello, la valoración de la liquidez y
+    el apalancamiento queda incompleta.
+
+
+    ## 4. Management y Gobierno Corporativo
+
+
+    La evaluación AOIF califica la calidad del management como **regular**, la asignación
+    de capital como **neutral** y el alineamiento de insiders como **débil**. Estas
+    valoraciones se presentan con limitaciones importantes: los datos aportados no
+    incluyen evidencia verificable sobre cumplimiento de objetivos, remuneración,
+    propiedad accionarial de insiders, compras o ventas de acciones, decisiones de
+    inversión ni resultados de asignación de capital.
+
+
+    Tampoco se proporciona información sobre la composición, independencia, experiencia
+    o funcionamiento del board. Por tanto, no es posible realizar una evaluación completa
+    del gobierno corporativo a partir de esta evidencia.
+
+
+    ## 5. Tesis de Inversión
+
+
+    **Caso alcista condicional.** Carnival podría beneficiarse si mantiene el crecimiento
+    de ingresos, sostiene sus márgenes y convierte la actividad en flujo de caja libre.
+    La escala global, la cartera de marcas y la diversidad de oferta podrían contribuir
+    a su posición competitiva, aunque los datos disponibles no prueban que esos atributos
+    constituyan un moat amplio o duradero.
+
+
+    La investigación aporta como señales operativas un crecimiento de ingresos TTM
+    de 5,2%, un margen operativo de 15,92%, un ROIC de 11,59% y un flujo de caja libre
+    TTM reportado de USD 3.180 millones. La interpretación favorable depende de validar
+    los periodos, las definiciones y la sostenibilidad de estas métricas, además de
+    entender la conversión de caja y la carga financiera.
+
+
+    DDD plantea como catalizador de confianza que futuros reportes confirmen crecimiento
+    de ingresos y generación de flujo de caja libre sin deterioro sustancial de la
+    operación. La estimación asignada por DDD a ese catalizador es de **45% de probabilidad**
+    e **impacto medio**, con horizonte medio y confianza baja. Es una estimación de
+    la investigación, no un hecho confirmado.
+
+
+    ## 6. Riesgos y Contra-Tesis
+
+
+    **Caso bajista.** La demanda de cruceros puede debilitarse si empeoran las condiciones
+    económicas o el gasto discrecional de los consumidores. En paralelo, los costes
+    de combustible, mano de obra y operación de buques podrían reducir márgenes y
+    caja. El endeudamiento, el coste de financiación y las necesidades de refinanciación
+    son riesgos identificados, pero no pueden cuantificarse con la información disponible.
+
+
+    | Riesgo | Evaluación aportada | Mecanismo de impacto |
+
+    |---|---|---|
+
+    | Menor demanda de ocio | Impacto alto; probabilidad media | Menores tarifas,
+    ocupación o ventas de servicios. |
+
+    | Presión sobre costes operativos | Impacto alto; probabilidad media | Reducción
+    de márgenes y flujo de caja. |
+
+    | Endeudamiento y financiación | Impacto alto; probabilidad media en AOIF | Mayor
+    carga financiera, menor flexibilidad o presión de liquidez; falta información
+    cuantitativa. |
+
+    | Exposición ambiental y regulatoria | Riesgo sectorial inferido; DDD lo califica
+    como medio | Posibles costes de cumplimiento e impactos asociados a combustible
+    y emisiones; faltan datos específicos de la compañía. |
+
+
+    La tesis alcista perdería respaldo si los reportes futuros mostraran deterioro
+    persistente de ingresos, márgenes o generación de caja; si el FCF reportado no
+    pudiera reconciliarse con los flujos operativos y el capex; o si la deuda, los
+    vencimientos o el coste de financiación limitaran la liquidez. No se aportan umbrales
+    numéricos para esos disparadores.
+
+
+    La clasificación de oportunidad es **cíclica**. DDD no considera demostrada, con
+    la evidencia disponible, una ventaja competitiva suficiente para clasificarla
+    como compounder o compounder castigado. La integridad de la tesis figura como
+    activa y sin flags en la evaluación recibida, pero eso no sustituye la validación
+    de los datos financieros.
+
+
+    ## 7. Catalizadores y Timeline
+
+
+    | Horizonte | Catalizador o evento | Impacto potencial | Probabilidad y confianza
+    reportadas |
+
+    |---|---|---|---|
+
+    | Medio plazo; fecha específica no indicada | Futuros reportes que confirmen crecimiento
+    de ingresos y generación de FCF, con estabilidad operativa | Medio | 45%; confianza
+    baja, según DDD |
+
+    | Medio plazo; fecha específica no indicada | Posible revisión de expectativas
+    del mercado hacia el extremo superior del rango de objetivos observado, condicionada
+    a resultados operativos | Alto | 30%; confianza baja, según DDD |
+
+
+    No se aportan fechas de publicación de resultados ni otros eventos corporativos
+    concretos. Las probabilidades y los impactos son estimaciones de la investigación
+    y no resultados observados.
+
+
+    ## 8. Marco de Valoración
+
+
+    DDD califica la valoración como **justa**, pero también indica que la conclusión
+    sobre un posible error de valoración es **incierta**. La cotización observada
+    fue de **USD 27,76 al 2026-11-19**; el consenso de objetivos observado al 2026-11-20
+    fue de **USD 33,56**, y la investigación menciona un rango de objetivos de **USD
+    23 a USD 43**. Los objetivos de analistas no equivalen a una valoración independiente
+    ni prueban valor intrínseco.
+
+
+    El escenario de DDD usa esos extremos como anclas para el horizonte hasta el **2027-11-20**:
+
+
+    | Escenario | Precio objetivo | Base indicada |
+
+    |---|---:|---|
+
+    | Bajista | USD 23 | Límite inferior observado del rango de objetivos de analistas;
+    no es una valoración independiente. |
+
+    | Alcista | USD 43 | Límite superior observado del rango de objetivos de analistas;
+    no es una valoración independiente. |
+
+
+    AOIF reporta P/E de 12,77 y EV/EBITDA de 8,63, pero no aporta fecha de referencia,
+    componentes ni comparables. También reporta FCF yield de 0, cuyo periodo y método
+    deben aclararse. AOIF concluye que el valor intrínseco no es estimable de forma
+    independiente con los datos disponibles y califica el margen de seguridad como
+    insuficiente.
+
+
+    Para una valoración más robusta sería necesario combinar una valoración basada
+    en flujo de caja —con supuestos explícitos de ingresos, márgenes, capex y conversión
+    a caja— con múltiplos comparables, teniendo en cuenta el carácter cíclico y la
+    intensidad de capital del negocio. La sensibilidad debería centrarse en demanda,
+    tarifas y ocupación, costes operativos, capex, deuda neta y coste de financiación.
+    No hay información suficiente para asignar valores fiables a esos supuestos.
+
+
+    ## 9. Preguntas Abiertas y Agenda de Investigación
+
+
+    1. ¿Cuáles son la deuda total y neta, el efectivo disponible, los vencimientos,
+    el coste de financiación y las necesidades de refinanciación?
+
+    2. ¿Cómo se reconcilia el FCF TTM reportado de USD 3.180 millones con flujo operativo,
+    capex y partidas no recurrentes?
+
+    3. ¿Qué periodos y metodologías sustentan las métricas de crecimiento de ingresos,
+    margen operativo, ROIC, P/E, EV/EBITDA y FCF yield?
+
+    4. ¿Cuál es el valor alternativo de crecimiento TTM señalado por otro proveedor
+    y por qué difiere del 5,2% reportado por DDD?
+
+    5. ¿Cómo han evolucionado históricamente ingresos, tarifas, ocupación, márgenes
+    y generación de caja a lo largo del ciclo?
+
+    6. ¿Qué porcentaje de ingresos y costes depende de combustible, mano de obra y
+    otros insumos sensibles, y qué medidas de cobertura o mitigación existen?
+
+    7. ¿Qué evidencia cuantitativa respalda la posición de liderazgo y el moat estrecho:
+    cuota de mercado, rendimiento frente a competidores o retención de clientes?
+
+    8. ¿Qué información verificable existe sobre objetivos del management, remuneración,
+    propiedad de insiders, asignación de capital y composición del board?
+
+    9. ¿Cuáles son las obligaciones ambientales y regulatorias específicas relevantes
+    para la flota, y qué inversiones implican?
+
+    10. ¿Cuáles son las fechas de próximos resultados y qué métricas permitirían confirmar
+    o refutar la tesis de crecimiento y generación sostenible de caja?
+
+
+    ---
+
+
+    ## Related Companies
+
+
+    - **Same Sector**: [[ABNB|Airbnb, Inc.]], [[ANF|Abercrombie & Fitch Co.]], [[AVY|Avery
+    Dennison Corporation]], [[BKNG|Booking Holdings Inc.]]
+
+    - **Same Industry**: [[ABNB|Airbnb, Inc.]], [[BKNG|Booking Holdings Inc.]]'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": "USD", "field_sources":
     {"analyst_consensus": ["stockanalysis.com"], "asset_type": ["yfinance"], "avg_dollar_volume_usd":
@@ -253,14 +574,14 @@ research_input_snapshot:
     "total_debt_history": ["stockanalysis.com"], "url": ["stockanalysis.com"], "volume_avg":
     ["stockanalysis.com"], "volume_history": ["yfinance"]}, "observations": {"fcf":
     {"currency": null, "non_comparable_reason": null, "non_comparable_values": {},
-    "observed_at": "2026-11-01T10:17:19.114085+00:00", "period_end_date": "2026-08-31",
+    "observed_at": "2026-12-01T20:44:59.865991+00:00", "period_end_date": "2026-08-31",
     "period_status": "SINGLE_SOURCE", "period_type": "TTM", "provider_period_end_timestamp":
     null, "selected_source": "stockanalysis.com", "source_metadata": {"stockanalysis.com":
     {"currency": null, "period_end_date": "2026-08-31", "period_type": "TTM", "source_url":
     "https://stockanalysis.com/stocks/CCL/statistics/", "unit": "provider_financial_currency"}},
     "unit": "provider_financial_currency", "values": {"stockanalysis.com": 3180000000.0}},
     "operating_margin_pct": {"currency": null, "non_comparable_reason": "missing_period_unit_or_cutoff",
-    "non_comparable_values": {"yfinance": 26.426}, "observed_at": "2026-11-01T10:17:19.114085+00:00",
+    "non_comparable_values": {"yfinance": 15.923999}, "observed_at": "2026-12-01T20:44:59.865991+00:00",
     "period_end_date": "2026-08-31", "period_status": "SINGLE_SOURCE", "period_type":
     "TTM", "provider_period_end_timestamp": null, "selected_source": "stockanalysis.com",
     "source_metadata": {"stockanalysis.com": {"currency": null, "period_end_date":
@@ -269,7 +590,7 @@ research_input_snapshot:
     "2026-08-31", "period_type": "PROVIDER_REPORTED_UNSPECIFIED", "unit": "percentage_points"}},
     "unit": "percentage_points", "values": {"stockanalysis.com": 15.92}}, "revenue_growth_pct":
     {"currency": null, "non_comparable_reason": "missing_period_unit_or_cutoff", "non_comparable_values":
-    {"yfinance": 3.5000000000000004}, "observed_at": "2026-11-01T10:17:19.114085+00:00",
+    {"yfinance": 3.5000000000000004}, "observed_at": "2026-12-01T20:44:59.865991+00:00",
     "period_end_date": "2026-08-31", "period_status": "SINGLE_SOURCE", "period_type":
     "TTM", "provider_period_end_timestamp": null, "selected_source": "stockanalysis.com",
     "source_metadata": {"stockanalysis.com": {"currency": null, "period_end_date":
@@ -277,7 +598,7 @@ research_input_snapshot:
     "unit": "percentage_points"}, "yfinance": {"currency": null, "period_end_date":
     "2026-08-31", "period_type": "PROVIDER_REPORTED_UNSPECIFIED", "unit": "percentage_points"}},
     "unit": "percentage_points", "values": {"stockanalysis.com": 5.2}}}, "observed_at":
-    "2026-11-19T19:16:08.419907+00:00", "period_end": "2026-08-31", "sources_used":
+    "2026-12-03T13:01:30.121782+00:00", "period_end": "2026-08-31", "sources_used":
     ["stockanalysis.com", "yfinance"]}'
   geography: ''
   insider_ownership: 0
@@ -297,16 +618,16 @@ research_input_snapshot:
     (Australia), P&O Cr'
   revenue: 27590000000.0
   revenue_growth: 5.2
-  roic: 11.59
+  roic: 11.42
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    43.0, "low": 23.0, "mean": 33.56, "median": 33.56, "observed_at": "2026-11-20T11:45:46.512032-03:00",
-    "sources": [{"as_of_date": "2026-11-20", "name": "stockanalysis", "observed_at":
-    "2026-11-20T11:45:46.512032-03:00", "observed_date": "2026-11-20", "target_price":
-    33.56, "url": "https://stockanalysis.com/stocks/ccl/forecast/"}, {"as_of_date":
-    "2026-11-20", "name": "yfinance", "observed_at": "2026-11-20T11:45:46.512032-03:00",
-    "observed_date": "2026-11-20", "target_price": 33.56296, "url": "https://finance.yahoo.com/quote/CCL/"}]},
-    "current_quote": {"as_of_date": "2026-11-19", "currency": "USD", "price": 27.760000228881836,
-    "sources": [{"as_of_date": "2026-11-19", "name": "yfinance", "url": "https://finance.yahoo.com/quote/CCL/"}]}}'
+    43.0, "low": 23.0, "mean": 33.53, "median": 33.53, "observed_at": "2026-12-03T10:12:42.976206-03:00",
+    "sources": [{"as_of_date": "2026-12-03", "name": "stockanalysis", "observed_at":
+    "2026-12-03T10:12:42.976206-03:00", "observed_date": "2026-12-03", "target_price":
+    33.53, "url": "https://stockanalysis.com/stocks/ccl/forecast/"}, {"as_of_date":
+    "2026-12-03", "name": "yfinance", "observed_at": "2026-12-03T10:12:42.976206-03:00",
+    "observed_date": "2026-12-03", "target_price": 33.52593, "url": "https://finance.yahoo.com/quote/CCL/"}]},
+    "current_quote": {"as_of_date": "2026-12-02", "currency": "USD", "price": 29.200000762939453,
+    "sources": [{"as_of_date": "2026-12-02", "name": "yfinance", "url": "https://finance.yahoo.com/quote/CCL/"}]}}'
   sector: Consumer Cyclical
   ticker: CCL
 research_trigger:
@@ -314,69 +635,68 @@ research_trigger:
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: d980576a078273c3ab13a10c80d38254e66f50b9aaafbcdf5b3057d94e79dd50
+    sha256: 67a0a0fe85a73a20307370d911c90fce2140752c00da22803458dd211a980b84
   strategy_id: COMPOUNDER
   strategy_version: positive_fundamentals_v1
   trigger_type: monthly
-  triggered_at: '2026-11-20T11:46:18.831342-03:00'
-resumen_ejecutivo: 'Clasificación: cíclica. La información aportada muestra una cotización
-  de USD 27,76 y objetivos de analistas entre USD 23 y USD 43, con media de USD 33,56;
-  esas referencias no bastan para establecer valor intrínseco. La observación financiera
-  seleccionada reporta flujo de caja libre TTM de USD 3.180 millones al 2026-08-31,
-  pero la evidencia no incluye el detalle del cálculo ni los datos de balance necesarios
-  para evaluar holgadamente la deuda. Tesis posible, pero con convicción limitada
-  y preguntas materiales abiertas. No se verificaron eventos corporativos o catalizadores
-  externos con fuentes primarias.'
+  triggered_at: '2026-12-03T10:13:09.981459-03:00'
+resumen_ejecutivo: Carnival combina marcas, escala y venta de servicios de ocio con
+  exposición cíclica, alta intensidad de capital y sensibilidad a shocks operativos
+  y financieros. La información recibida incluye una observación TTM de FCF de USD
+  3.180 millones y margen operativo de 15,92% para el periodo terminado el 2026-08-31,
+  pero no ofrece una serie suficiente para juzgar sostenibilidad, conversiones de
+  caja, deuda o necesidades futuras de capital. La cotización de USD 29,20 y el consenso
+  de objetivos de USD 23–43 ofrecen referencias, no prueban infravaloración. Tesis
+  activa, con convicción limitada y necesidad de diligencia adicional sobre balance,
+  vencimientos, capex y sensibilidad de la demanda.
 risk_flags: []
 scenario_analysis:
-  as_of_date: '2026-11-20'
+  as_of_date: '2026-12-03'
   currency: USD
-  horizon_date: '2027-11-20'
+  horizon_date: '2027-12-03'
   scenarios:
   - falsifiers:
-    - Resultados y guía corporativa muestran mejora sostenida de ingresos, márgenes
-      y flujo de caja libre.
-    - La documentación primaria demuestra una reducción significativa del riesgo financiero
-      y de vencimientos.
+    - Resultados posteriores muestran crecimiento sostenido de ingresos y FCF con
+      márgenes estables.
+    - Información primaria confirma vencimientos manejables, liquidez adecuada y menor
+      exposición financiera de la que supone este caso.
     id: BEAR
     key_assumptions:
-    - La demanda o los precios de los viajes se debilitan frente a las expectativas.
-    - Los costos o las necesidades de financiación presionan la generación de caja.
-    - El mercado asigna una valoración cercana al límite inferior del rango de analistas
-      observado.
-    rationale: Ancla bajista basada en el límite inferior observado del rango de objetivos
-      de analistas. No es una valoración independiente ni una predicción de precio;
-      representa una referencia condicional ante una lectura desfavorable del negocio.
+    - La demanda o los precios se debilitan frente a lo requerido para sostener resultados.
+    - Costes operativos, inversión o financiación limitan la conversión de caja.
+    - La incertidumbre sobre deuda y resiliencia financiera permanece sin resolver.
+    rationale: Usa el límite inferior del rango de objetivos observado como ancla,
+      no como valoración independiente. Representa un resultado adverso plausible
+      en el que la sensibilidad cíclica y la incertidumbre sobre financiación, costes
+      y operación prevalecen sobre la mejora de caja.
     sources:
-    - as_of_date: '2026-11-20'
+    - as_of_date: '2026-12-03'
       name: stockanalysis
       url: https://stockanalysis.com/stocks/ccl/forecast/
-    - as_of_date: '2026-11-19'
+    - as_of_date: '2026-12-02'
       name: yfinance
       url: https://finance.yahoo.com/quote/CCL/
     target_price: 23
   - falsifiers:
-    - Los reportes futuros muestran contracción de ingresos o deterioro material de
-      márgenes y caja.
-    - La información primaria evidencia mayor presión de deuda, liquidez o financiación
-      que la implícita en el escenario.
+    - Una caída persistente de demanda, precios o márgenes.
+    - Un deterioro de la caja o evidencia de necesidades de financiación que limiten
+      la capacidad de inversión.
+    - Interrupciones operativas o costes adicionales que impidan sostener resultados.
     id: BULL
     key_assumptions:
-    - La demanda y los precios se mantienen suficientemente sólidos para respaldar
-      crecimiento operativo.
-    - La generación de caja no se deteriora y los costos no erosionan materialmente
-      los márgenes.
-    - El mercado adopta una valoración correspondiente al extremo superior del rango
-      de objetivos observado.
-    rationale: Ancla alcista basada en el límite superior observado del rango de objetivos
-      de analistas. No constituye valoración independiente ni precio garantizado;
-      supone que la evolución del negocio permite justificar la referencia alta del
-      rango.
+    - La demanda, la ocupación y los precios permiten sostener o mejorar resultados.
+    - La generación de caja se mantiene y los márgenes no se deterioran materialmente.
+    - La información financiera futura reduce las dudas sobre deuda, vencimientos
+      y capex.
+    rationale: Usa el límite superior del rango de objetivos observado como ancla.
+      No es una valoración independiente ni una promesa de retorno; describe el extremo
+      favorable respaldado por el rango recibido si la ejecución operativa supera
+      expectativas y mejora la confianza del mercado.
     sources:
-    - as_of_date: '2026-11-20'
+    - as_of_date: '2026-12-03'
       name: stockanalysis
       url: https://stockanalysis.com/stocks/ccl/forecast/
-    - as_of_date: '2026-11-19'
+    - as_of_date: '2026-12-02'
       name: yfinance
       url: https://finance.yahoo.com/quote/CCL/
     target_price: 43
@@ -384,37 +704,37 @@ scenario_analysis:
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 52
+score_general: 53
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-11-20T11:45:46.512032-03:00'
+  calculado_at: '2026-12-03T10:12:42.976206-03:00'
   fuentes:
-    stockanalysis: 33.56
-    yfinance: 33.56296
-  mediana: 33.56
+    stockanalysis: 33.53
+    yfinance: 33.52593
+  mediana: 33.53
   n_fuentes: 2
-  promedio: 33.56
+  promedio: 33.53
   source_references:
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-03'
     name: stockanalysis
-    observed_at: '2026-11-20T11:45:46.512032-03:00'
-    observed_date: '2026-11-20'
-    target_price: 33.56
+    observed_at: '2026-12-03T10:12:42.976206-03:00'
+    observed_date: '2026-12-03'
+    target_price: 33.53
     url: https://stockanalysis.com/stocks/ccl/forecast/
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-03'
     name: yfinance
-    observed_at: '2026-11-20T11:45:46.512032-03:00'
-    observed_date: '2026-11-20'
-    target_price: 33.56296
+    observed_at: '2026-12-03T10:12:42.976206-03:00'
+    observed_date: '2026-12-03'
+    target_price: 33.52593
     url: https://finance.yahoo.com/quote/CCL/
   target_high: 43.0
   target_low: 23.0
-tesis_inversion: 'La tesis es condicional: una compañía de cruceros podría beneficiarse
-  de crecimiento de ingresos y conversión de ventas en caja, pero el carácter cíclico
-  y la falta de información suficiente sobre deuda y valoración normalizada impiden
-  sostener una compra por infravaloración. El precio observado está por debajo del
-  consenso medio de analistas, aunque esa diferencia no demuestra por sí misma un
-  error de mercado. La conclusión debe permanecer incierta hasta contrastar estados
-  financieros, vencimientos, guías y resultados operativos con fuentes primarias.'
+tesis_inversion: La tesis es la recuperación y generación sostenida de caja de una
+  plataforma global de cruceros, con escala y marcas que pueden respaldar su oferta,
+  pero dentro de un negocio cíclico e intensivo en capital. El precio está por debajo
+  del objetivo medio observado por proveedores, aunque esa diferencia no acredita
+  infravaloración. La tesis requiere confirmar con fuentes primarias la persistencia
+  de márgenes y caja, junto con una trayectoria de deuda y capex manejable. Sin esa
+  evidencia, la relación riesgo-retorno permanece incierta.
 ticker: CCL
 version: '3.0'
