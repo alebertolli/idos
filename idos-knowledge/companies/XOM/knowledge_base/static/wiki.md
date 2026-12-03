@@ -1,135 +1,137 @@
 ## 1. Visión General de la Compañía
 
-ExxonMobil Holdings Corporation (XOM) es una compañía energética integrada. Sus actividades abarcan la exploración y desarrollo de recursos, la producción de petróleo y gas, el transporte, comercio y almacenamiento de materias primas, la refinación y fabricación de combustibles, y la producción y comercialización de productos químicos y especializados.
+ExxonMobil Holdings Corporation (XOM) es una compañía energética integrada que participa en la exploración y producción de petróleo y gas, así como en el transporte, comercio y almacenamiento de hidrocarburos, la refinación y la fabricación de combustibles y productos químicos. Entre los productos descritos figuran petróleo crudo, gas natural, combustibles, aromáticos y catalizadores.
 
-El modelo integrado conecta actividades upstream con refinación, química y comercialización. Sus productos incluyen petróleo crudo, gas natural, combustibles y productos químicos como olefinas, poliolefinas e intermediarios. Atiende a distribuidores de combustibles, consumidores y empresas bajo las marcas Exxon, Esso y Mobil, así como a industrias químicas y fabricantes. La información disponible no especifica el desglose geográfico de ingresos o activos.
+Sus clientes incluyen refinadores, comercializadores y distribuidores de energía, además de empresas de transporte, aviación e industria. La información disponible no detalla la distribución geográfica de sus operaciones, ventas o activos; por ello, no se atribuyen aquí mercados o regiones concretos.
 
-La compañía opera en una industria global, intensiva en capital y cíclica. Sus resultados son sensibles a los precios del petróleo y el gas, a los márgenes de refinación y química, a la demanda y a la utilización de sus activos.
-
-**Empresas relacionadas del sector:** [[BKR]], [[BP]], [[COP]], [[CVX]], [[E]], [[EQNR]], [[GLNG]], [[HAL]], [[OXY]], [[PBR]], [[PSX]], [[SHEL]], [[SLB]], [[TS]], [[TTE]], [[UGP]], [[VIST]] y [[YPF]].
+XOM opera en una industria intensiva en capital y cíclica. Sus resultados pueden variar con los precios del crudo, el gas, los combustibles y los productos químicos. Entre las compañías del sector para comparación figuran [[CVX]], [[BP]], [[SHEL]], [[COP]], [[OXY]], [[E]], [[EQNR]] y [[PBR]].
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-### Drivers de ingresos y resultados
+### Fuentes de ingresos y cadena de valor
 
-- **Upstream:** precios de petróleo y gas, volúmenes producidos y costos de desarrollo.
-- **Refinación y productos energéticos:** márgenes de refinación, demanda y utilización de activos.
-- **Productos químicos y especializados:** márgenes, demanda industrial y utilización de capacidad.
-- **Comercialización e integración:** coordinación de la cadena de valor y venta de productos a clientes finales e industriales.
+El modelo integrado abarca actividades que van desde la producción de hidrocarburos hasta su transformación en combustibles y productos químicos, junto con transporte, comercio y almacenamiento. La integración puede conectar etapas de la cadena de valor, pero los datos disponibles no cuantifican cuánto reduce la volatilidad ni qué rentabilidad aporta cada segmento.
 
-La integración puede diversificar las fuentes de ingresos y ayudar a coordinar la cadena de valor, pero no elimina la exposición a los ciclos de materias primas ni a las variaciones de márgenes.
+Los principales drivers económicos identificados son:
 
-### Ventajas competitivas y límites
+- Precios de petróleo y gas.
+- Precios y márgenes de combustibles y productos químicos.
+- Volúmenes de producción y ventas.
+- Inversión de capital y costos operativos.
+- Mezcla de productos y condiciones de mercado.
 
-El análisis AOIF identifica ventajas asociadas con la escala, la integración vertical, los activos de larga duración, la infraestructura, las capacidades técnicas, el acceso a recursos y las marcas globales. La posición competitiva se clasifica como líder y la amplitud del moat como amplia. Estas caracterizaciones son evaluaciones cualitativas; los datos proporcionados no incluyen comparaciones detalladas con competidores como [[CVX]], [[BP]] o [[SHEL]].
+### Posición competitiva y moat
 
-La transición energética, las políticas climáticas, la competencia tecnológica y la disciplina de capital pueden afectar la economía de los activos y las decisiones de inversión. Las ventajas operativas no suprimen esos riesgos.
+El análisis AOIF caracteriza la posición competitiva como líder y propone como posibles fuentes de ventaja la escala, la integración vertical, los activos de larga vida, la experiencia técnica y la infraestructura global. Sin embargo, no aporta comparaciones cuantitativas con competidores ni evidencia suficiente para confirmar la magnitud o sostenibilidad de esas ventajas. El análisis DDD califica la calidad del negocio como **no concluyente** y advierte que la amplitud de los segmentos no demuestra por sí sola una ventaja competitiva.
+
+La industria es cíclica e intensiva en capital. Por tanto, la escala y la integración son hipótesis de ventaja que requieren contraste con retornos sobre capital, costos, resultados por segmento y resiliencia a través del ciclo. La comparación con [[CVX]], [[BP]] y [[SHEL]] sería relevante para analizar integración y escala; [[COP]] y [[OXY]] pueden servir de referencia para exposición a exploración y producción.
 
 ## 3. Perfil Financiero
 
-Las métricas siguientes proceden de los inputs de investigación. Cuando no se informó período, fuente específica o metodología, no deben interpretarse como series verificadas ni como medidas comparables sin validación adicional.
+Las cifras disponibles no conforman una serie homogénea: algunos indicadores no incluyen período, método de cálculo o fuente específica. El FCF TTM y el FCF anual, además, cubren períodos distintos y no deben interpretarse como una comparación directa de crecimiento.
 
-| Métrica | Valor informado | Período / limitación |
-|---|---:|---|
-| Crecimiento de ingresos | 19,48% | AOIF no proporciona período ni fuente asociados |
-| Margen operativo | 12,88% | AOIF no proporciona período ni fuente asociados |
-| ROIC | 12,76% | AOIF no proporciona período ni fuente asociados |
-| P/E | 16,88 | Período y fecha de referencia no especificados |
-| EV/EBITDA | 8,77 | Período y fecha de referencia no especificados |
-| Rendimiento FCF | 0 | AOIF advierte que no puede interpretarse como medición confirmada sin contexto |
-| Crecimiento de FCF | 80,71% | Reportado como TTM frente a FY 2025; ambos períodos positivos |
-| CAGR de ingresos a 3 años | No disponible | El cálculo se descartó por falta de referencias explícitas a los inputs |
-| Conversión de FCF | No disponible | No se proporcionó una serie verificable de flujo operativo, capex y FCF |
+| Métrica | Valor reportado | Período o fecha | Observaciones |
+|---|---:|---|---|
+| Crecimiento de ingresos | 19,48% | Período no especificado | Reportado por AOIF; no se proporcionan base de comparación ni desglose por volumen, precio y mezcla. |
+| Margen operativo | 12,88% | Período no especificado | Reportado por AOIF; falta detalle del cálculo y contexto temporal. |
+| ROIC | 12,76% | Período no especificado | Reportado por AOIF; no se aporta serie histórica ni comparación sectorial. |
+| PER | 16,81 | Período no especificado | Reportado por AOIF; no se especifican precio de referencia ni período de beneficios. |
+| EV/EBITDA | 8,82 | Período no especificado | Reportado por AOIF; no se especifican fecha y componentes de cálculo. |
+| FCF yield | 0 | Período no especificado | Reportado por AOIF; sin insumos que permitan verificar el cálculo. |
+| Crecimiento de FCF | −23,13% | FY 2025 | Dato reportado por Stock Analysis; el paquete no especifica la base exacta de comparación. |
+| FCF | Positivo; importe no disponible | TTM al 2026-09-30 | Stock Analysis; no se incluye la cifra. |
+| FCF | Positivo; importe no disponible | FY 2025 | Stock Analysis; no se incluye la cifra. |
+| Beneficio neto | Positivo; importe no disponible | TTM al 2026-09-30 | La cifra y su composición no están incluidas. |
+| Current ratio | 1,19 | 2026-09-30 | Observación reportada; no cruza el umbral de alerta configurado de menos de 0,5. |
+| Dilución interanual | No disponible | — | Falta una serie comparable de acciones. |
 
-**Lectura de la estructura financiera:** los inputs describen la deuda como manejable o moderada y la liquidez como adecuada, pero no incluyen cifras de deuda neta, vencimientos ni liquidez para validarlo. DDD también marca una cobertura de intereses por debajo del umbral de 2,0; la formulación recibida no permite determinar el valor preciso. No debe interpretarse como una medición confirmada de cero. La dilución interanual y la evolución del número de acciones tampoco están disponibles.
+Stock Analysis reporta FCF para FY 2022–FY 2025 y para TTM al 2026-09-30. El paquete señala variabilidad considerable entre períodos, pero no incluye los importes necesarios para cuantificarla. El FCF TTM superior al FCF de FY 2025 se presenta como una comparación entre ventanas temporales distintas; no confirma una tendencia de crecimiento.
 
-Fuentes citadas en los inputs: [estados financieros de XOM en Stock Analysis](https://stockanalysis.com/stocks/xom/financials/) y [estadísticas de XOM en Stock Analysis](https://stockanalysis.com/stocks/XOM/statistics/). Los inputs sitúan el análisis y la fecha de los escenarios en el **2 de diciembre de 2026**; las métricas concretas no siempre incluyen fecha o período propio.
+**Estructura de capital:** no se proporcionan deuda neta, vencimientos, liquidez detallada, capex ni flujo de caja operativo. No es posible evaluar con rigor el apalancamiento, la cobertura de obligaciones o la conversión de beneficios en caja.
 
 ## 4. Management y Gobierno Corporativo
 
-La evaluación AOIF califica la calidad de la dirección como **buena**, la asignación de capital como **creadora de valor** y el alineamiento de insiders como **moderado**. Son valoraciones cualitativas y no se acompañan de análisis de decisiones individuales, incentivos, tenencia accionaria o desempeño frente a objetivos.
+El análisis AOIF califica la calidad del management como **buena**, la asignación de capital como **neutral** y el alineamiento de insiders como **moderado**. Estas son valoraciones del análisis aportado, no conclusiones respaldadas aquí por métricas verificables: el paquete no contiene datos de remuneración, propiedad accionaria de insiders, resultados de asignación de capital ni evaluaciones del board.
 
-Los inputs no incluyen nombres ni trayectoria de los directivos, composición del consejo de administración, independencia de sus miembros, estructura de compensación o propiedad interna cuantificada. Por ello, no es posible evaluar esos aspectos con la evidencia disponible.
+Tampoco se aportan nombres de directivos o consejeros, composición del board, independencia de sus miembros ni información sobre incentivos. La calidad del liderazgo y el gobierno corporativo quedan, por tanto, pendientes de verificación.
 
 ## 5. Tesis de Inversión
 
-**Tesis:** ExxonMobil combina un negocio integrado y de gran escala con capacidad de generación de efectivo y ventajas operativas que podrían respaldar su posición competitiva a lo largo del ciclo. La tesis depende de que la compañía mantenga disciplina de capital y de que los precios de materias primas y los márgenes no se deterioren de forma persistente.
+### Caso alcista: hipótesis por comprobar
 
-Elementos que respaldan el caso:
+- **Integración y escala:** la presencia en distintas etapas de la cadena de valor podría aportar flexibilidad operativa o complementariedad entre segmentos. No se ofrecen datos para cuantificar esos beneficios.
+- **Rentabilidad reportada:** AOIF informa un margen operativo de 12,88% y un ROIC de 12,76%, pero sin período, serie histórica o metodología suficientemente detallados para evaluar persistencia.
+- **Generación de caja:** Stock Analysis reporta FCF positivo para FY 2025 y para TTM al 2026-09-30, y beneficio neto TTM positivo. Faltan los importes y la información de capex para juzgar la calidad y sostenibilidad de esa generación de caja.
+- **Referencia de mercado:** al 2026-12-03, el consenso de precio objetivo reportado es USD 184,41, con un rango de USD 162–213. El análisis señala que la cotización observada al 2026-12-01 estaba cerca del extremo bajo de ese rango. El consenso no equivale a una valoración intrínseca.
+- **Evolución de la cotización:** Yahoo Finance reporta una subida del 39,07% entre 2025-12-01 y 2026-12-01. El movimiento del precio, por sí solo, no acredita una mejora equivalente en beneficios o valor fundamental.
 
-- DDD describe la generación de efectivo como sólida, el margen como estable y la posición de deuda como moderada. Es una conclusión cualitativa que requiere validación con estados financieros y períodos definidos.
-- AOIF atribuye a la integración, escala, infraestructura, capacidades técnicas y marcas globales ventajas competitivas que pueden ayudar a coordinar actividades upstream, refinación, química y comercialización.
-- El crecimiento de FCF de **80,71%** se reporta como comparación TTM frente a FY 2025, con ambos períodos positivos. El dato no establece por sí solo una tendencia sostenible ni aclara la influencia del ciclo.
-- El análisis DDD plantea la hipótesis de que el mercado podría infravalorar la generación de efectivo. En ese input, el precio indicado era **162 USD** y el consenso medio **184,41 USD**; no se proporciona una fuente concreta para esas cifras ni una verificación independiente del precio o del consenso.
-- La recuperación de los precios del crudo y una mejora de los márgenes químicos se identifican como posibles catalizadores. La exposición a estos factores también puede operar en sentido contrario.
-
-La clasificación DDD de oportunidad es **core_energy**, con una puntuación general de **78** y una calificación de calidad del negocio de **A**. Son resultados del marco de investigación proporcionado, no una recomendación de inversión independiente.
+La evaluación DDD considera que hay señales financieras favorables, pero clasifica la oportunidad como **investigación requerida**: la evidencia disponible no valida una tesis de crecimiento ni un error de valoración.
 
 ## 6. Riesgos y Contra-Tesis
 
-### Caso bajista y riesgos principales
+- **Ciclo de materias primas:** caídas de precios de petróleo, gas y productos refinados pueden reducir ingresos, márgenes y flujo de caja. El análisis AOIF califica este riesgo macro como de impacto alto y probabilidad alta; el paquete no incluye sensibilidades cuantitativas.
+- **Riesgo regulatorio y legal:** cambios regulatorios, litigios o mayores costos asociados a emisiones y operaciones de hidrocarburos podrían afectar costos y rentabilidad. AOIF los califica como de impacto alto y probabilidad media.
+- **Volatilidad del FCF:** se reporta variación considerable entre FY 2022–FY 2025 y el período TTM al 2026-09-30. La falta de importes y la diferencia entre períodos impiden establecer una tendencia comparable.
+- **Intensidad de capital:** sin datos de capex, reservas, producción y costos, no se puede determinar si el FCF observado es sostenible ni cuánto reinversión requiere.
+- **Tesis de moat no demostrada:** la escala, la integración y los activos de larga vida son ventajas potenciales descritas por AOIF, pero DDD considera no concluyente la calidad del negocio por falta de evidencia sobre retornos y desempeño por segmento.
+- **Riesgo de interpretación de valoración:** los objetivos de analistas son referencias de consenso, no una estimación intrínseca. Los múltiplos y el FCF yield de AOIF carecen de datos suficientes para verificarlos o derivar un margen de seguridad.
 
-- **Caída de los precios del petróleo y el gas:** puede reducir ingresos, márgenes y generación de caja. AOIF lo clasifica como riesgo macro de impacto alto y probabilidad media.
-- **Volatilidad de márgenes industriales:** cambios en márgenes de refinación y química, demanda o utilización de activos pueden afectar los resultados. AOIF lo clasifica como riesgo de negocio de impacto alto y probabilidad media.
-- **Intensidad de capital y ejecución:** las grandes necesidades de inversión y los proyectos de larga duración pueden rendir menos de lo previsto. AOIF lo clasifica como riesgo financiero de impacto alto y probabilidad media.
-- **Regulación ambiental y transición energética:** restricciones regulatorias y cambios de política pueden afectar costos, permisos, demanda y economía de proyectos. DDD incluye las regulaciones ambientales restrictivas entre sus falsadores.
-- **Cobertura de intereses:** DDD marca el indicador como inferior al umbral de 2,0, pero no aporta un valor preciso que permita confirmar la magnitud del riesgo. Requiere comprobación.
-- **Datos de acciones incompletos:** no se dispone de dilución interanual ni de CAGR del número de acciones, por lo que no puede evaluarse el cambio en la participación económica por acción.
-- **Sensibilidad de la tesis a supuestos cíclicos:** los escenarios dependen de supuestos de precio del crudo, márgenes, capex y conversión de caja; no se aportan fuentes para todos ellos.
+**Falsadores que conviene vigilar:**
 
-### Falsadores y condiciones de deterioro
-
-La tesis quedaría debilitada por una caída persistente de los precios del crudo, por restricciones ambientales más severas, por márgenes operativos deteriorados o por inversiones elevadas que no generen retornos suficientes. DDD también identifica como falsador una caída pronunciada del petróleo frente al escenario alcista.
+1. Resultados operativos comparables que muestren deterioro persistente de ingresos, márgenes o FCF respecto de períodos anteriores.
+2. Datos de producción, reservas o capex que contradigan la sostenibilidad del FCF y del beneficio neto TTM.
+3. Una serie de varios períodos que revele una caída persistente del ROIC o de la conversión de caja, una vez obtenidas métricas comparables.
+4. Evidencia de que la integración y la escala no se traducen en mejores resultados o resiliencia frente a pares como [[CVX]], [[SHEL]] y [[BP]].
 
 ## 7. Catalizadores y Timeline
 
-No se proporcionan fechas esperadas para eventos corporativos específicos. Los catalizadores identificados son condiciones de mercado u operativas, no anuncios fechados.
-
-| Catalizador | Momento esperado | Impacto potencial | Evidencia / limitaciones |
+| Fecha o ventana | Evento o referencia | Impacto potencial | Estado de la evidencia |
 |---|---|---|---|
-| Recuperación sostenida del precio del crudo | Sin fecha especificada | Podría elevar ingresos y flujo de caja, sujeto a costos, volúmenes y otros segmentos | [Previsión de XOM en Stock Analysis](https://stockanalysis.com/stocks/xom/forecast/); DDD plantea un precio superior a 80 USD/barril como catalizador |
-| Mejora de márgenes operativos en productos químicos | Sin fecha especificada | Podría mejorar los resultados del segmento químico | [Financieros de XOM en Stock Analysis](https://stockanalysis.com/stocks/xom/financials/); no se aportan estimaciones cuantitativas verificables |
-| Disciplina de capex y expansión de márgenes | Horizonte de escenarios: 2 dic. 2026–2 dic. 2027 | Podría sostener el escenario alcista si se combina con mayores precios del petróleo | Supuestos del escenario DDD; no se proporcionan fuentes para todos los supuestos |
+| 2026-09-30 | FCF TTM y current ratio reportados para esa fecha | Permite revisar generación de caja y liquidez cuando se obtengan los importes y sus componentes. | Stock Analysis reporta FCF positivo; no se incluye el importe. |
+| 2026-12-01 | Cotización observada y cierre del período de rendimiento de 12 meses | Referencia para contextualizar la cotización frente al consenso y su evolución reciente. | Yahoo Finance; el paquete informa una subida del 39,07% entre 2025-12-01 y 2026-12-01, pero no el precio exacto. |
+| 2026-12-03 | Consenso de precio objetivo y fecha de análisis de escenarios | Puede orientar el seguimiento de expectativas de analistas, sin representar valor intrínseco. | Consenso reportado de USD 184,41; rango de USD 162–213. |
+| Sin fecha especificada | Próxima actualización de resultados, producción, reservas, capex y FCF | Podría aportar evidencia para confirmar o refutar la sostenibilidad de la rentabilidad y la caja. | El paquete no identifica un evento corporativo fechado ni una fecha esperada. |
 
-Las hipótesis de precios superiores a 80 o 90 USD/barril son supuestos de los inputs de investigación, no previsiones confirmadas.
+Los escenarios a 2027-12-03 usan USD 162 como ancla bajista y USD 213 como ancla alcista, correspondientes a los extremos del rango de consenso reportado al 2026-12-03. **No son estimaciones propias de valor intrínseco ni objetivos derivados de un modelo financiero.**
 
 ## 8. Marco de Valoración
 
-### Metodología apropiada
+La información disponible no permite estimar de forma robusta un valor intrínseco. AOIF clasifica el margen de seguridad como insuficiente y señala que faltan, entre otros insumos, un precio de mercado de referencia, series de beneficios y datos de flujo de caja.
 
-Por tratarse de una compañía integrada, intensiva en capital y expuesta al ciclo de materias primas, la valoración debería contrastar:
+Para una valoración más adecuada a una compañía cíclica e intensiva en capital, sería necesario:
 
-1. **Flujos de caja normalizados a través del ciclo**, con supuestos explícitos de precios de petróleo y gas, márgenes de refinación y química, volúmenes, capex e impuestos.
-2. **Múltiplos de beneficios y flujo de caja**, comparados con períodos y condiciones de mercado equivalentes.
-3. **Valoración por segmentos**, si se dispone de datos suficientes, para distinguir la contribución y sensibilidad de las actividades upstream, refinación y química.
-4. **Balance y retorno por acción**, incluyendo deuda neta, vencimientos, acciones diluidas y cambios en el número de acciones.
+- Normalizar beneficios y flujos de caja a lo largo del ciclo, evitando extrapolar un único período de precios o márgenes.
+- Separar resultados por segmento y distinguir efectos de precio, volumen, mezcla y costos.
+- Obtener flujo de caja operativo, capex de mantenimiento y crecimiento, reservas, producción y deuda neta.
+- Contrastar retornos sobre capital y múltiplos con pares integrados y de exploración y producción, incluidos [[CVX]], [[SHEL]], [[BP]], [[COP]] y [[OXY]].
+- Evaluar escenarios de precios de petróleo y gas y su efecto en márgenes, FCF y necesidades de inversión.
 
-Los múltiplos reportados por AOIF —P/E de **16,88** y EV/EBITDA de **8,77**— carecen de período y fuente específicos en los inputs. El FCF yield de **0** no debe emplearse como dato confirmado. El valor intrínseco no es determinable con la información disponible, que no incluye de forma verificable precio de referencia, deuda neta, acciones diluidas ni proyecciones de flujos.
+AOIF reporta PER de 16,81 y EV/EBITDA de 8,82, pero no aporta fecha, período de beneficios ni metodología detallada. El FCF yield reportado de 0 tampoco puede verificarse con la información incluida; no debe interpretarse como una medida concluyente de valoración.
 
-### Escenarios indicativos
+**Escenarios disponibles al 2026-12-03:**
 
-Los precios objetivo siguientes son escenarios del input DDD a un horizonte de un año desde el **2 de diciembre de 2026**. Son hipótesis, no objetivos validados por un modelo reproducible; el input no proporciona fuentes para todos los supuestos.
+| Escenario | Referencia | Precio objetivo | Interpretación |
+|---|---|---:|---|
+| Bajista | Extremo bajo del rango de consenso | USD 162 | Ancla de consenso; no es valoración intrínseca propia. |
+| Alcista | Extremo alto del rango de consenso | USD 213 | Ancla de consenso; no es valoración intrínseca propia. |
 
-| Escenario | Precio objetivo indicado | Supuestos principales |
-|---|---:|---|
-| Bajista | 162 USD | Petróleo por debajo de 70 USD/barril, capex superior a 30.000 millones USD y restricciones regulatorias |
-| Base | 184,41 USD | Petróleo a 80 USD/barril, conversión de FCF cercana al 105% y deuda neta manejable |
-| Alcista | 213 USD | Petróleo por encima de 90 USD/barril, margen bruto superior al 31% y capex disciplinado |
-
-La sensibilidad principal es al precio del petróleo, los márgenes industriales, el capex y la conversión de caja. AOIF califica el margen de seguridad como **insuficiente**, pero no aporta una valoración intrínseca reproducible que permita verificar esa conclusión.
+No hay datos suficientes para construir una sensibilidad financiera propia o calcular un margen de seguridad.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Qué períodos, definiciones y fuentes respaldan las métricas de crecimiento de ingresos, margen operativo, ROIC, P/E y EV/EBITDA?
-2. ¿Cuál es la cobertura de intereses exacta y cómo se calcula? ¿Qué evolución presenta respecto a la deuda y los gastos financieros?
-3. ¿Cuál es la deuda neta, su calendario de vencimientos y la liquidez disponible?
-4. ¿Qué nivel de FCF, capex y conversión de caja se observa en períodos comparables? ¿Es sostenible el crecimiento de FCF reportado frente a FY 2025?
-5. ¿Cuál es el desglose de ingresos, beneficios, activos y capex por segmento y geografía?
-6. ¿Cuál es el número de acciones diluidas y cómo ha cambiado por recompras, emisiones o compensación en acciones?
-7. ¿Qué supuestos y fuentes respaldan el precio actual de 162 USD, el consenso de 184,41 USD y los escenarios de 162, 184,41 y 213 USD?
-8. ¿Cómo se comparan los costos, retornos de capital y valoraciones de XOM con competidores como [[CVX]], [[BP]] y [[SHEL]] usando períodos consistentes?
-9. ¿Qué proyectos de larga duración explican el capex futuro y qué retornos se esperan bajo distintos escenarios de precios y regulación?
-10. ¿Qué información verificable permite evaluar la composición e independencia del consejo, los incentivos de los directivos y la tenencia de insiders?
+1. ¿Cuáles son los ingresos, márgenes, producción y resultados por segmento, y cómo evolucionan en períodos comparables?
+2. ¿Qué parte del crecimiento de ingresos reportado por AOIF corresponde a precio, volumen o mezcla?
+3. ¿Cuáles son el flujo de caja operativo, el capex de mantenimiento y crecimiento, el FCF absoluto y la conversión de beneficios en caja?
+4. ¿Cómo varían producción, reservas, márgenes y FCF bajo distintos escenarios de precios de petróleo y gas?
+5. ¿Qué retornos incrementales sobre capital respaldan el crecimiento y qué reinversión se requiere?
+6. ¿Cuál es la deuda neta, su calendario de vencimientos y la cobertura de obligaciones?
+7. ¿Qué explica la variación del FCF entre FY 2022–FY 2025 y TTM al 2026-09-30? ¿Se debe a precios, volúmenes, capital de trabajo, capex u otros factores?
+8. ¿Qué evidencia cuantitativa confirma que la escala, la integración y la infraestructura producen ventajas frente a [[CVX]], [[BP]] y [[SHEL]]?
+9. ¿Qué precios de mercado, períodos de beneficios y metodologías sustentan el PER, el EV/EBITDA y el FCF yield reportados por AOIF?
+10. ¿Cuáles son la propiedad accionaria de insiders, la estructura de incentivos, la composición e independencia del board y los resultados verificables de la asignación de capital?
+11. ¿Qué eventos corporativos fechados podrían actuar como catalizadores, y cuándo se publicará nueva información operativa y financiera comparable?
+
+**Estado de la evaluación:** investigación pendiente. La evidencia disponible describe un negocio integrado y reporta algunos indicadores positivos, pero no basta para confirmar la durabilidad de la ventaja competitiva, la sostenibilidad del FCF o una infravaloración.
 
 ---
 

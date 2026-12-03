@@ -1,0 +1,38 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación requerida; oportunidad de crecimiento no validada'
+- 'Market error: No puede validarse que el mercado esté equivocado: el consenso disponible
+  supera la cotización observada, pero faltan expectativas detalladas y evidencia
+  suficiente para estimar valor fundamental.'
+- 'Thesis: La hipótesis a investigar es que el crecimiento reportado de ingresos y
+  beneficio neto pueda sostenerse y traducirse en retornos adecuados sobre capital;
+  el paquete no acredita todavía el mecanismo de'
+generated_at: '2026-12-03T10:26:13.278407-03:00'
+id: ass-d98b41bd
+recommendation: REVIEW
+risks:
+- evidencia: StockAnalysis.com reporta FCF TTM de 49, FY 2025 de -20689 y FY 2024
+    de -32649; la unidad de la serie es source_reported_amount.
+  fuente: https://stockanalysis.com/stocks/san/financials/
+  riesgo: La serie reportada de FCF incluye cifras positivas y negativas, y el dato
+    TTM no es directamente comparable con los ejercicios anuales presentados.
+- evidencia: La deuda total reportada es 382751 en FY 2025 y 423243 al 2026-09-30;
+    EBITDA TTM figura como n/a.
+  fuente: https://stockanalysis.com/stocks/san/financials/
+  riesgo: La deuda total reportada aumenta entre FY 2025 y el período actual, mientras
+    el EBITDA TTM aparece como no disponible.
+- evidencia: El paquete financiero no contiene esos indicadores; el perfil de negocio
+    enumera segmentos, pero no cuantifica mercados ni retornos.
+  fuente: https://stockanalysis.com/stocks/san/financials/
+  riesgo: 'La cobertura de mercado observada no resuelve la incertidumbre fundamental:
+    las métricas financieras no aportan datos para medir ventaja competitiva, penetración
+    o retornos sobre capital.'
+- evidencia: Sólo se aporta acciones en circulación de 14170000000 para TTM al 2026-09-30,
+    sin serie histórica.
+  fuente: https://stockanalysis.com/stocks/SAN/statistics/
+  riesgo: La serie de acciones disponibles no permite evaluar dilución interanual
+    ni crecimiento del número de acciones a tres años.
+score: 52
+status: COMPLETED
+version: '3.0'

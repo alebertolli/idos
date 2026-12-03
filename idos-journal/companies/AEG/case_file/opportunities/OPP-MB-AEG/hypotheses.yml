@@ -1,153 +1,201 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: La cifra comparable de resultado operativo subyacente cae más de 5%
-      respecto de la base disponible al 2026-11-22.
+  - condition: El resultado operativo subyacente por acción de 2027 crece menos de
+      un 5% frente a 2026 en moneda constante.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Aegon deja de publicar información suficiente para construir una comparación
-      de doce meses con definición y perímetro consistentes.
+  - condition: Aegon informa de una caída interanual del resultado operativo subyacente
+      de 2027.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La cifra comparable de resultado operativo subyacente cae más de 5% respecto de
-    la base disponible al 2026-11-22.
-  - Aegon deja de publicar información suficiente para construir una comparación de
-    doce meses con definición y perímetro consistentes.
+  - El resultado operativo subyacente por acción de 2027 crece menos de un 5% frente
+    a 2026 en moneda constante.
+  - Aegon informa de una caída interanual del resultado operativo subyacente de 2027.
   horizon: medio
   id: H1-OPP-MB-AEG
   opportunity_id: OPP-MB-AEG
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-22'
-    expected: 0.0
+    deadline: '2028-03-31'
+    expected: 5.0
     met: null
-    metric: Variación porcentual interanual del resultado operativo subyacente comparable
-      de doce meses
-    prediction: A más tardar el 2027-11-22, la última cifra de doce meses de resultado
-      operativo subyacente publicada por Aegon estará dentro de un rango de -5% a
-      +5% respecto de la cifra comparable de doce meses más reciente disponible al
-      2026-11-22, usando la misma definición y perímetro.
-    unit: porcentaje; rango aceptable de -5% a +5%
+    metric: Crecimiento interanual del resultado operativo subyacente por acción en
+      moneda constante
+    prediction: En el ejercicio 2027, el resultado operativo subyacente por acción,
+      calculado en moneda constante y sobre una base comparable con 2026, aumentará
+      al menos un 5%. La cifra deberá constar en los resultados anuales de 2027.
+    unit: porcentaje mínimo
   priority: important
   probability: 0.5
-  rationale: La tesis requiere que la mejora reciente de FCF se acompañe de ingresos
-    operativos sostenidos. No hay evidencia suficiente para atribuir esa mejora a
-    crecimiento recurrente; por ello, esta hipótesis contrasta la estabilidad del
-    resultado operativo con la información más reciente disponible al corte.
-  review_trigger: Dejar de creerla si un reporte financiero publicado antes del 2027-11-22
-    muestra una caída interanual superior al 5% en el resultado operativo subyacente
-    comparable.
+  rationale: La tesis atribuye a AEG un margen bruto elevado, pero señala que la falta
+    de cobertura de intereses limita la reinversión. En una aseguradora, el crecimiento
+    del resultado operativo subyacente puede reflejar mejoras del negocio, aunque
+    no demuestra por sí solo una mejora del flujo de caja disponible para accionistas.
+  review_trigger: Dejar de creerla si los resultados de 2027 muestran una caída interanual
+    del resultado operativo subyacente por acción, o si antes de su publicación Aegon
+    retira sus objetivos de rentabilidad por deterioro del negocio.
   secondary_hypotheses: []
-  statement: Aegon estabilizará sus resultados operativos subyacentes durante los
-    próximos doce meses, sin que la mejora de caja dependa de una contracción significativa
-    del negocio.
+  statement: La rentabilidad operativa de Aegon mejorará durante 2027, pero el avance
+    será moderado y dependerá de que el crecimiento del negocio compense los costes
+    y las pérdidas por siniestros.
   status: ACTIVE
   ticker: AEG
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El FCF acumulado de los cuatro trimestres más recientes reportados
-      es cero o negativo.
+  - condition: La cobertura calculada con los estados de 2027 es inferior a 1,0 veces.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La deuda neta comparable al 2027-11-22 es igual o superior a la base
-      disponible al 2026-11-22.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Los cambios de definición o perímetro impiden comprobar ambos resultados
-      de forma comparable.
+  - condition: Aegon no publica datos suficientes para reconciliar resultado operativo,
+      gasto financiero bruto y deuda financiera, lo que impide verificar la mejora.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El FCF acumulado de los cuatro trimestres más recientes reportados es cero o negativo.
-  - La deuda neta comparable al 2027-11-22 es igual o superior a la base disponible
-    al 2026-11-22.
-  - Los cambios de definición o perímetro impiden comprobar ambos resultados de forma
-    comparable.
+  - La cobertura calculada con los estados de 2027 es inferior a 1,0 veces.
+  - Aegon no publica datos suficientes para reconciliar resultado operativo, gasto
+    financiero bruto y deuda financiera, lo que impide verificar la mejora.
   horizon: medio
   id: H2-OPP-MB-AEG
   opportunity_id: OPP-MB-AEG
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-22'
+    deadline: '2028-03-31'
     expected: 1.0
     met: null
-    metric: FCF acumulado de cuatro trimestres y variación de deuda neta comparable
-    prediction: A más tardar el 2027-11-22, la suma del FCF de los cuatro trimestres
-      más recientes reportados será superior a cero y la deuda neta, calculada con
-      una definición comparable a la última divulgada al 2026-11-22, será al menos
-      1% inferior a esa base.
-    unit: FCF superior a cero y reducción de deuda neta de al menos 1%
+    metric: Cobertura de intereses
+    prediction: Para el ejercicio 2027, la cobertura de intereses será de al menos
+      1,0 veces, calculada como resultado operativo antes de intereses e impuestos
+      dividido por gasto financiero bruto sobre deuda financiera. El cálculo excluirá
+      ingresos financieros y partidas extraordinarias.
+    unit: veces como mínimo
   priority: critical
   probability: 0.5
-  rationale: La tesis plantea que la mejora reciente de FCF y la reducción de deuda
-    podrían no ser duraderas. Un periodo futuro completo permite comprobar si la generación
-    de caja se repite y si se traduce en menor deuda, sin asumir que la tendencia
-    reciente continuará automáticamente.
-  review_trigger: Dejar de creerla si un reporte publicado antes del 2027-11-22 muestra
-    FCF acumulado de cuatro trimestres no positivo o deuda neta comparable que no
-    haya disminuido frente a la base del corte.
+  rationale: Si el endeudamiento elevado absorbe una parte importante del resultado
+    operativo, un aumento de beneficios o una reducción de deuda podría elevar la
+    cobertura. Sin embargo, la evidencia de partida indica que la cobertura es cero;
+    por ello, la mejora no debe darse por lograda hasta que se observe en estados
+    financieros comparables.
+  review_trigger: Dejar de creerla si la cobertura se mantiene por debajo de 1,0 veces
+    en dos publicaciones consecutivas que incluyan datos comparables, o si Aegon registra
+    un impago o una reestructuración de deuda antes del 2028-03-31.
   secondary_hypotheses:
   - H1-OPP-MB-AEG
-  statement: Aegon mantendrá generación positiva de FCF y reducirá deuda neta durante
-    los doce meses posteriores al corte, aunque la sostenibilidad de esa mejora seguirá
-    pendiente de confirmación.
+  statement: La cobertura de intereses de Aegon mejorará desde el nivel nulo señalado
+    en la tesis, pero seguirá siendo un punto de vulnerabilidad financiera.
   status: ACTIVE
   ticker: AEG
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de Aegon no supera la del índice en al menos
-      5 puntos porcentuales al 2027-11-22.
+  - condition: La deuda financiera neta al cierre de 2027 disminuye menos de un 5%
+      frente al cierre de 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: No se puede calcular una comparación consistente de rentabilidad total
-      en euros para ambas series.
+  - condition: La deuda financiera neta aumenta interanualmente.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La reducción aparente se explica principalmente por ventas de negocios
+      o cambios de perímetro, y no por amortización o generación de recursos.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de Aegon no supera la del índice en al menos 5 puntos porcentuales
-    al 2027-11-22.
-  - No se puede calcular una comparación consistente de rentabilidad total en euros
-    para ambas series.
+  - La deuda financiera neta al cierre de 2027 disminuye menos de un 5% frente al
+    cierre de 2026.
+  - La deuda financiera neta aumenta interanualmente.
+  - La reducción aparente se explica principalmente por ventas de negocios o cambios
+    de perímetro, y no por amortización o generación de recursos.
   horizon: medio
   id: H3-OPP-MB-AEG
   opportunity_id: OPP-MB-AEG
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-22'
+    deadline: '2028-03-31'
     expected: 5.0
     met: null
-    metric: Rentabilidad total relativa de Aegon frente al MSCI Europe Financials
-    prediction: Entre el 2026-11-22 y el 2027-11-22, la rentabilidad total de Aegon,
-      incluidos dividendos y medida en euros, superará en al menos 5 puntos porcentuales
-      la rentabilidad total del índice MSCI Europe Financials, también en euros.
-    unit: puntos porcentuales de exceso de rentabilidad
-  priority: informational
+    metric: Reducción interanual de la deuda financiera neta comparable
+    prediction: La deuda financiera neta al cierre de 2027 será al menos un 5% inferior
+      a la deuda financiera neta al cierre de 2026, comparando las mismas entidades,
+      definición de caja y tipos de cambio constantes. Si Aegon no publica esa métrica,
+      se utilizará deuda financiera bruta menos efectivo y equivalentes de libre disponibilidad.
+    unit: porcentaje mínimo
+  priority: important
   probability: 0.5
-  rationale: 'La estabilidad operativa y la menor deuda podrían reducir la percepción
-    de riesgo y respaldar la valoración. Sin embargo, no se presupone una revalorización:
-    la comparación futura de rentabilidad total permitirá comprobar si esos factores
-    se traducen en un resultado observable de mercado.'
-  review_trigger: Dejar de creerla al 2027-11-22 si la rentabilidad total de Aegon
-    queda por debajo del índice o lo supera por menos de 5 puntos porcentuales.
+  rationale: La tesis identifica un net cash negativo y restricciones para reinvertir.
+    Una generación operativa sostenida y la disciplina en distribuciones de capital
+    podrían destinar recursos a reducir deuda; en sentido contrario, recompras, dividendos
+    elevados o necesidades de capital podrían frenar esa reducción.
+  review_trigger: Dejar de creerla si Aegon anuncia una adquisición financiada con
+    deuda que eleve la deuda financiera neta, o si la cifra comparable de cierre de
+    2027 no alcanza una reducción del 5%.
   secondary_hypotheses:
   - H1-OPP-MB-AEG
+  statement: Aegon reducirá su endeudamiento financiero neto durante 2027, aunque
+    la reducción no será suficiente por sí sola para eliminar la vulnerabilidad señalada
+    por la tesis.
+  status: ACTIVE
+  ticker: AEG
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La rentabilidad total de Aegon supera la del índice de referencia por
+      menos de 5 puntos porcentuales.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La acción logra una rentabilidad superior a la del índice por 5 puntos
+      porcentuales o más.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La rentabilidad total de Aegon supera la del índice de referencia por menos de
+    5 puntos porcentuales.
+  - La acción logra una rentabilidad superior a la del índice por 5 puntos porcentuales
+    o más.
+  horizon: medio
+  id: H4-OPP-MB-AEG
+  opportunity_id: OPP-MB-AEG
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-03'
+    expected: -5.0
+    met: null
+    metric: Rendimiento total relativo de Aegon frente al STOXX Europe 600 Insurance
+      Net Return
+    prediction: Entre el cierre del 2026-12-03 y el cierre del 2027-12-03, la rentabilidad
+      total de la acción de Aegon, incluidos dividendos y expresada en dólares estadounidenses,
+      será al menos 5 puntos porcentuales inferior a la del índice STOXX Europe 600
+      Insurance Net Return, convertido a dólares estadounidenses.
+    unit: puntos porcentuales como máximo
+  priority: important
+  probability: 0.5
+  rationale: La tesis sostiene que el mercado podría sobrevalorar la capacidad de
+    AEG para mejorar la rentabilidad pese a la cobertura de intereses nula y al endeudamiento
+    elevado. Si esos riesgos persisten, los inversores podrían exigir una prima de
+    riesgo mayor y limitar la revalorización relativa, incluso con crecimiento del
+    resultado operativo.
+  review_trigger: Dejar de creerla si, antes del 2027-12-03, Aegon publica una cobertura
+    de intereses de al menos 1,0 veces en dos informes consecutivos y mantiene o reduce
+    su deuda financiera neta comparable.
+  secondary_hypotheses:
   - H2-OPP-MB-AEG
-  statement: Si Aegon sostiene resultados operativos y reduce deuda, su rentabilidad
-    para el accionista superará la de un índice amplio del sector financiero europeo
-    en el horizonte de doce meses.
+  - H3-OPP-MB-AEG
+  statement: La valoración de mercado de Aegon tendrá un rendimiento inferior al del
+    sector asegurador europeo durante los próximos doce meses si no se confirma una
+    mejora verificable de la cobertura de intereses.
   status: ACTIVE
   ticker: AEG
   version: 1

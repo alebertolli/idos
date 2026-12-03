@@ -1,150 +1,6 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento interanual de ingresos del ejercicio fiscal 2027 es
-      inferior al 5%.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La compañía reduce su guía de ingresos para 2027 y la guía revisada
-      implica un crecimiento inferior al 5% frente a 2026.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El crecimiento interanual de ingresos del ejercicio fiscal 2027 es inferior al
-    5%.
-  - La compañía reduce su guía de ingresos para 2027 y la guía revisada implica un
-    crecimiento inferior al 5% frente a 2026.
-  horizon: medio
-  id: H1-OPP-20261023-036
-  opportunity_id: OPP-20261023-036
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-11-30'
-    expected: 5.0
-    met: null
-    metric: Crecimiento interanual de ingresos del ejercicio fiscal 2027
-    prediction: En los estados financieros del ejercicio fiscal 2027, los ingresos
-      serán al menos un 5% superiores a los del ejercicio fiscal 2026, medidos sobre
-      la misma base contable.
-    unit: porcentaje mínimo
-  priority: important
-  probability: 0.5
-  rationale: La lectura optimista de la tesis es que la demanda y la conversión de
-    ventas en ingresos pueden sostener el crecimiento. El contexto no aporta resultados
-    ni guías verificadas que lo confirmen, por lo que debe contrastarse con los informes
-    y las guías de la compañía.
-  review_trigger: Dejar de creerla si una guía oficial revisada implica crecimiento
-    inferior al 5% o si dos trimestres consecutivos muestran ingresos interanuales
-    decrecientes.
-  secondary_hypotheses: []
-  statement: Los ingresos de Carnival crecerán al menos un 5% en el ejercicio fiscal
-    2027 frente al ejercicio fiscal 2026.
-  status: ACTIVE
-  ticker: CCL
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: La reducción de deuda neta entre los dos cierres comparables es inferior
-      a 1.000 millones de dólares.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La deuda neta aumenta durante el periodo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La reducción depende materialmente de una emisión de acciones.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - La reducción de deuda neta entre los dos cierres comparables es inferior a 1.000
-    millones de dólares.
-  - La deuda neta aumenta durante el periodo.
-  - La reducción depende materialmente de una emisión de acciones.
-  horizon: medio
-  id: H2-OPP-20261023-036
-  opportunity_id: OPP-20261023-036
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-11-20'
-    expected: 1000.0
-    met: null
-    metric: Reducción de deuda neta
-    prediction: La deuda neta al cierre del trimestre más cercano al 20 de noviembre
-      de 2027 será al menos 1.000 millones de dólares menor que la deuda neta del
-      trimestre más cercano al 20 de noviembre de 2026; no habrá una emisión de acciones
-      durante el periodo.
-    unit: millones de dólares
-  priority: critical
-  probability: 0.5
-  rationale: La tesis plantea que el crecimiento podría convertirse en caja, pero
-    señala que faltan datos suficientes sobre deuda y necesidades de financiación.
-    Una reducción de deuda neta financiada por la operación apoyaría esa lectura;
-    la comparación debe usar definiciones consistentes y estados financieros primarios.
-  review_trigger: Dejar de creerla si la guía oficial de deuda o caja implica que
-    no se alcanzará la reducción de 1.000 millones de dólares, o si una emisión de
-    acciones se utiliza para financiar el desapalancamiento.
-  secondary_hypotheses:
-  - H1-OPP-20261023-036
-  statement: Carnival reducirá su deuda neta en al menos 1.000 millones de dólares
-    durante los próximos doce meses, sin depender de una emisión de acciones.
-  status: ACTIVE
-  ticker: CCL
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El flujo de caja libre acumulado durante el periodo es negativo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La cobertura de inversiones de capital por flujo de caja operativo
-      es inferior a 1,0 veces.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El flujo de caja libre acumulado durante el periodo es negativo.
-  - La cobertura de inversiones de capital por flujo de caja operativo es inferior
-    a 1,0 veces.
-  horizon: medio
-  id: H3-OPP-20261023-036
-  opportunity_id: OPP-20261023-036
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-11-20'
-    expected: 0.0
-    met: null
-    metric: 'Flujo de caja libre acumulado: flujo operativo menos inversiones de capital'
-    prediction: Entre el trimestre más cercano al 20 de noviembre de 2026 y el trimestre
-      más cercano al 20 de noviembre de 2027, el flujo de caja operativo acumulado
-      será al menos igual a las inversiones de capital acumuladas, es decir, el flujo
-      de caja libre definido como flujo operativo menos inversiones de capital será
-      igual o superior a cero.
-    unit: millones de dólares, mínimo
-  priority: critical
-  probability: 0.5
-  rationale: La tesis optimista requiere que el crecimiento de ingresos se convierta
-    en caja, no solo en ventas contables. La tesis contraria contempla necesidades
-    de financiación y costes que podrían absorberla. El flujo de caja operativo y
-    las inversiones de capital reportados permitirán contrastar ambas posibilidades.
-  review_trigger: Dejar de creerla si, al cierre de cualquier periodo acumulado de
-    doce meses, el flujo de caja libre es negativo y la guía oficial no anticipa una
-    recuperación que permita alcanzar cero al 20 de noviembre de 2027.
-  secondary_hypotheses:
-  - H1-OPP-20261023-036
-  statement: La generación de caja operativa de Carnival cubrirá sus inversiones de
-    capital durante los doce meses posteriores a la fecha de corte.
-  status: ACTIVE
-  ticker: CCL
-  version: 1
-- confidence: 0.0
-  falsification:
   - condition: El rendimiento total de CCL menos el rendimiento total de XLY es inferior
       a 5 puntos porcentuales.
     metric: ''
@@ -190,6 +46,162 @@ hypotheses:
   statement: La acción de Carnival tendrá un rendimiento total superior al de un índice
     amplio del sector consumo cíclico durante los doce meses posteriores a la fecha
     de corte.
+  status: ACTIVE
+  ticker: CCL
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La ocupación media del ejercicio fiscal 2027 es inferior al 100,0%,
+      según el informe anual o la publicación de resultados de Carnival.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La compañía deja de divulgar una métrica comparable y los datos disponibles
+      no permiten verificar el umbral.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La ocupación media del ejercicio fiscal 2027 es inferior al 100,0%, según el informe
+    anual o la publicación de resultados de Carnival.
+  - La compañía deja de divulgar una métrica comparable y los datos disponibles no
+    permiten verificar el umbral.
+  horizon: medio
+  id: H1-OPP-20261023-036
+  opportunity_id: OPP-20261023-036
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-01-31'
+    expected: 100.0
+    met: null
+    metric: Ocupación media del ejercicio fiscal 2027
+    prediction: En el ejercicio fiscal 2027, la ocupación media, calculada como días-pasajero
+      divididos por días-cama inferior disponibles, será de al menos 100,0%.
+    unit: porcentaje
+  priority: critical
+  probability: 0.5
+  rationale: Una ocupación sostenida por encima del 100% indicaría que la demanda
+    supera la capacidad estándar medida por camas inferiores disponibles, lo que respaldaría
+    la utilización de la flota y la capacidad de generar ingresos. La tesis suministrada
+    identifica demanda y ocupación como factores clave, pero no aporta datos recientes
+    que confirmen su persistencia; por ello, esta hipótesis debe comprobarse con resultados
+    publicados por la compañía.
+  review_trigger: Dejar de creerla si la publicación de resultados del ejercicio fiscal
+    2027 informa una ocupación inferior al 100,0%, o si Carnival comunica antes del
+    cierre del ejercicio una reducción de su previsión de ocupación que haga improbable
+    alcanzar ese umbral.
+  secondary_hypotheses: []
+  statement: La demanda de cruceros de Carnival seguirá siendo suficiente para sostener
+    una ocupación superior a la capacidad de camas inferiores durante el ejercicio
+    fiscal 2027.
+  status: ACTIVE
+  ticker: CCL
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La reducción de deuda neta entre los cierres de los ejercicios fiscales
+      2026 y 2027 es inferior a 750 millones de dólares.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La deuda neta aumenta durante el ejercicio fiscal 2027.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La comparación no puede verificarse con cifras de deuda y efectivo
+      conciliables en las publicaciones de la compañía.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La reducción de deuda neta entre los cierres de los ejercicios fiscales 2026 y
+    2027 es inferior a 750 millones de dólares.
+  - La deuda neta aumenta durante el ejercicio fiscal 2027.
+  - La comparación no puede verificarse con cifras de deuda y efectivo conciliables
+    en las publicaciones de la compañía.
+  horizon: medio
+  id: H2-OPP-20261023-036
+  opportunity_id: OPP-20261023-036
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-01-31'
+    expected: 1500.0
+    met: null
+    metric: Reducción de deuda neta frente al cierre del ejercicio fiscal 2026
+    prediction: Al cierre del ejercicio fiscal 2027, la deuda neta —deuda total menos
+      efectivo y equivalentes de efectivo no restringidos— será al menos 1.500 millones
+      de dólares menor que al cierre del ejercicio fiscal 2026.
+    unit: millones de dólares
+  priority: critical
+  probability: 0.5
+  rationale: Una reducción material de la deuda neta sería evidencia observable de
+    que la caja operativa, después de inversiones y otros usos de efectivo, permite
+    fortalecer el balance. La tesis identifica la trayectoria de deuda, el capex y
+    la generación sostenida de caja como condiciones esenciales, pero la información
+    suministrada no permite confirmar que ya se estén cumpliendo.
+  review_trigger: Dejar de creerla si los resultados o una comunicación oficial de
+    Carnival indican que la deuda neta al cierre del ejercicio fiscal 2027 no podrá
+    reducirse en al menos 750 millones de dólares frente al cierre del ejercicio fiscal
+    2026, o cuando la publicación de resultados del ejercicio fiscal 2027 confirme
+    una reducción inferior a ese umbral.
+  secondary_hypotheses:
+  - H1-OPP-20261023-036
+  statement: Carnival reducirá su deuda neta durante el ejercicio fiscal 2027, demostrando
+    que la generación de caja puede avanzar pese a las necesidades de inversión de
+    una operación intensiva en capital.
+  status: ACTIVE
+  ticker: CCL
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La rentabilidad total de CCL menos la rentabilidad total del S&P 500
+      entre las fechas indicadas es inferior a 10 puntos porcentuales.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La rentabilidad total de CCL es igual o inferior a la del S&P 500 al
+      llegar la fecha objetivo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La rentabilidad total de CCL menos la rentabilidad total del S&P 500 entre las
+    fechas indicadas es inferior a 10 puntos porcentuales.
+  - La rentabilidad total de CCL es igual o inferior a la del S&P 500 al llegar la
+    fecha objetivo.
+  horizon: medio
+  id: H3-OPP-20261023-036
+  opportunity_id: OPP-20261023-036
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-03'
+    expected: 10.0
+    met: null
+    metric: Rentabilidad total de CCL menos rentabilidad total del S&P 500
+    prediction: Entre el 2026-12-03 y el 2027-12-03, la rentabilidad total de CCL,
+      incluidos dividendos, superará en al menos 10 puntos porcentuales la rentabilidad
+      total del S&P 500 en el mismo periodo.
+    unit: puntos porcentuales en 12 meses
+  priority: important
+  probability: 0.5
+  rationale: Una ocupación sólida y una reducción verificable de deuda podrían disminuir
+    la percepción de riesgo asociada al carácter cíclico e intensivo en capital del
+    negocio y respaldar una revaloración relativa. Sin embargo, la diferencia entre
+    el precio y los objetivos observados de proveedores no prueba infravaloración;
+    esta hipótesis se apoya en un resultado de mercado contrastable, no en esos objetivos.
+  review_trigger: Dejar de creerla si, al 2027-06-30, la rentabilidad total acumulada
+    de CCL queda al menos 15 puntos porcentuales por debajo de la del S&P 500, o si
+    la compañía comunica una revisión sustancial a la baja de sus perspectivas de
+    demanda o generación de caja antes de esa fecha.
+  secondary_hypotheses:
+  - H1-OPP-20261023-036
+  - H2-OPP-20261023-036
+  statement: La rentabilidad total de las acciones de Carnival superará a la del S&P
+    500 durante los 12 meses posteriores a la fecha de corte, si la demanda y el desapalancamiento
+    respaldan una mejora demostrable del perfil de riesgo.
   status: ACTIVE
   ticker: CCL
   version: 1

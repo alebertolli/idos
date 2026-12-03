@@ -1,136 +1,127 @@
 ## 1. Visión General de la Compañía
 
-eBay Inc. opera un marketplace digital que conecta compradores y vendedores mediante ebay.com y aplicaciones móviles. La plataforma facilita la publicación de productos, su búsqueda y descubrimiento, y las transacciones entre las partes. El modelo atiende a vendedores particulares, pequeñas y medianas empresas y comerciantes profesionales.
+eBay Inc. opera marketplaces digitales que conectan compradores y vendedores mediante su sitio web y aplicaciones móviles. La plataforma permite listar, descubrir, comprar y vender productos nuevos, usados, coleccionables y difíciles de encontrar. El modelo depende de la participación de ambos lados del marketplace y de facilitar la búsqueda y las transacciones.
 
-La información disponible describe a eBay como un marketplace establecido y de alcance internacional, pero no detalla sus mercados geográficos actuales ni la distribución de ingresos por región o categoría. Su sector es el comercio electrónico y los marketplaces digitales.
+El resumen de investigación describe presencia en varios países, pero no aporta un desglose geográfico ni cifras por región. eBay compite en el comercio electrónico con plataformas generalistas y especializadas, entre ellas [[AMZN]] y [[ETSY]]; también puede compartir exposición a cambios en el gasto discrecional con compañías como [[HD]].
 
-**Base de evidencia:** descripción del negocio en AOIF. Las valoraciones sobre calidad, crecimiento y oportunidad se consideran análisis de los inputs, no hechos corporativos verificados de forma independiente.
+**Calidad de la evidencia:** la descripción del modelo está presente en los análisis suministrados, pero faltan métricas operativas y fuentes autorizadas para verificar tendencias de actividad y crecimiento. El paquete clasifica la oportunidad como “Investigación requerida”; el *discovery_score* de 73.19 no mide por sí mismo la probabilidad de retorno.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-### Fuentes de ingresos y actividad
+### Modelo y drivers de ingresos
 
-eBay obtiene ingresos principalmente de comisiones y otros servicios asociados a las transacciones del marketplace. La cadena de valor comprende atraer compradores y vendedores mediante marca, tecnología y marketing, y facilitar la publicación, búsqueda, descubrimiento y compraventa de productos.
+eBay atrae compradores y vendedores mediante marca, tecnología y marketing; facilita la publicación, búsqueda y transacción de artículos. La monetización se describe principalmente mediante comisiones y tarifas asociadas a la actividad del marketplace. No se proporcionan cifras que permitan separar los ingresos por producto, tipo de vendedor, geografía o fuente de monetización.
 
-Los principales impulsores económicos a investigar son la actividad del marketplace, el volumen de transacciones, la monetización por transacción, la retención de compradores y vendedores y la capacidad de atraer oferta diferenciada. Los datos proporcionados no incluyen cifras actuales verificables de volumen bruto de mercancías (GMV), compradores activos, vendedores activos o retención.
+Los indicadores necesarios para evaluar los drivers del negocio incluyen compradores activos, vendedores activos, volumen bruto de mercancías (GMV), *take rate*, frecuencia de compra y retención. El material disponible no cuantifica estas variables.
 
 ### Moat y competencia
 
-AOIF caracteriza la posición competitiva como líder y el moat como estrecho. Los elementos potenciales de ventaja son la escala del marketplace, la marca, la base de compradores y vendedores, los datos y las herramientas de publicación. La interacción entre oferta y demanda podría producir efectos de red, aunque la intensidad y persistencia actuales de esos efectos no están demostradas en la evidencia disponible.
+El análisis identifica posibles ventajas basadas en efectos de red entre compradores y vendedores, reconocimiento de marca, reputación y amplitud de oferta. La amplitud del moat se califica como **estrecha**, y la posición competitiva como **retador**. Estas valoraciones son conclusiones analíticas; no vienen acompañadas de series comparables de cuota, retención o actividad que permitan medir su evolución.
 
-El comercio electrónico es competitivo y sensible al precio, la experiencia, la confianza y la conveniencia. eBay compite por actividad de compradores y vendedores con otros canales y marketplaces, entre ellos [[AMZN]] y [[ETSY]]. La lista sectorial también incluye [[ABNB]], aunque la información recibida no permite establecer una comparación operativa directa con eBay.
+La industria es competitiva y sensible a precios, experiencia de búsqueda, disponibilidad, publicidad y tiempos de entrega. Entre las referencias relevantes están [[AMZN]] en marketplaces generalistas y [[ETSY]] en comercio electrónico especializado. La amplitud y sostenibilidad de las ventajas de eBay deben validarse con métricas operativas y comparaciones entre plataformas.
 
 ## 3. Perfil Financiero
 
-Las métricas de AOIF se entregaron como valores de entrada sin fuente primaria, periodo de medición o metodología detallada. Deben verificarse antes de utilizarlas en una valoración. El DDD incluye una observación de flujo de caja libre (FCF), pero el periodo de cierre no está completo en el extracto recibido.
+Las cifras siguientes son las reportadas en los inputs de investigación. No se incluyen enlaces de fuente autorizada para la mayoría de las métricas, por lo que deben tratarse como **no verificadas independientemente**. Las comparaciones entre TTM y ejercicio fiscal (FY) no son directamente equivalentes.
 
-| Métrica | Valor informado | Estado y limitaciones |
-|---|---:|---|
-| Crecimiento de ingresos | 15,68% | Dato de entrada de AOIF; periodo y comparación no especificados. |
-| Margen operativo | 21,55% | Dato de entrada de AOIF; periodo y definición no especificados. |
-| ROIC | 24,68% | Dato de entrada de AOIF; periodo y metodología no especificados. |
-| FCF TTM | USD 2.410 millones | Observación indicada por DDD; el extracto no conserva completa la fecha de cierre del periodo. |
-| Conversión de FCF | No disponible | AOIF indica que faltan datos de flujo operativo y capex para calcularla. |
-| FCF yield | 0 | Valor suministrado por AOIF; no debe interpretarse como rendimiento financiero confirmado. |
-| PER | 26,42 | Valor suministrado por AOIF; fecha y base de cálculo no especificadas. |
-| EV/EBITDA | 18,56 | Valor suministrado por AOIF; fecha y base de cálculo no especificadas. |
+| Métrica | Valor reportado | Período / fecha | Observaciones |
+|---|---:|---|---|
+| Crecimiento de ingresos | 15,68% | Período no especificado en el resumen AOIF | No se aporta fórmula, base comparativa ni serie temporal. |
+| Margen operativo | 21,55% | Período no especificado en el resumen AOIF | No se aporta desglose ni fuente verificable. |
+| ROIC | 24,68% | Período no especificado en el resumen AOIF | No se aportan supuestos ni metodología. |
+| Margen bruto | 72,17% | TTM al 2026-09-30 | Reportado frente a 71,45% en FY 2025; períodos no equivalentes. |
+| Flujo de caja libre (FCF) | USD 2.412 millones | TTM al 2026-09-30 | Reportado frente a USD 1.434 millones en FY 2025; períodos no equivalentes. |
+| Efectivo e inversiones | USD 1.975 millones | Al 2026-09-30 | El resumen indica USD 2.919 millones en FY 2025. |
+| *Current ratio* | 0,78x | Al 2026-09-30 | Observación atribuida a Stock Analysis; supera el umbral de alerta configurado de 0,5x. |
+| PER | 26,42x | Fecha no especificada en el resumen AOIF | Métrica reportada sin precio de referencia o metodología detallada. |
+| EV/EBITDA | 18,56x | Fecha no especificada en el resumen AOIF | Métrica reportada sin componentes verificables. |
+| FCF yield | 0% | Fecha no especificada en el resumen AOIF | No se proporciona cálculo; no debe interpretarse como una medición validada. |
+| Deuda neta / EBITDA | No validado | — | No disponible por falta de URL autorizada en las fuentes del paquete. |
 
-AOIF califica la tendencia financiera como **estable** y la salud financiera como **adecuada**, pero no se proporcionan estados financieros, caja, deuda, vencimientos ni una serie histórica suficiente para comprobar esas conclusiones. Tampoco puede establecerse la estructura de capital actual con el material recibido.
+El análisis AOIF califica la tendencia financiera como estable, pero no incluye las series necesarias para corroborarla. Tampoco permite evaluar la conversión de beneficios en FCF. El DDD señala que el FCF fue positivo en el período TTM reportado, lo cual acredita generación de caja en ese período, pero no demuestra sostenibilidad ni retornos incrementales.
 
 ## 4. Management y Gobierno Corporativo
 
-AOIF califica la calidad del management como buena, el alineamiento de insiders como moderado y la asignación de capital como neutral. La propia evaluación es provisional: no incluye datos verificables sobre ejecución frente a objetivos, compensación, tenencia accionaria, compras o ventas de insiders, retornos de capital ni composición del consejo de administración.
+El análisis AOIF califica la calidad del management como **buena**, la asignación de capital como **neutral** y el alineamiento de insiders como **débil**. Estas evaluaciones no incluyen nombres, composición del equipo directivo o del *board*, porcentajes de propiedad accionaria, estructura de incentivos ni historial cuantificado de asignación de capital.
 
-DDD califica la evidencia disponible sobre management como regular y señala la ausencia de datos verificables sobre liderazgo, incentivos, transacciones de insiders y asignación de capital. Por tanto, las calificaciones de AOIF no bastan para concluir que existe alineamiento sólido con accionistas ni para evaluar el desempeño del consejo.
-
-**Conclusión:** evaluación de gobierno corporativo provisional, pendiente de fuentes primarias y datos actuales.
+Por tanto, no es posible evaluar con detalle la independencia del *board*, la alineación entre remuneración y creación de valor, las recompras, adquisiciones o inversiones de crecimiento. La asignación de capital y el alineamiento de insiders requieren investigación adicional antes de extraer conclusiones firmes.
 
 ## 5. Tesis de Inversión
 
-La tesis potencial es la de un marketplace establecido cuya escala, marca y base de compradores y vendedores pueden sostener actividad rentable. La plataforma puede mejorar su propuesta de valor mediante herramientas de producto y tecnología que faciliten la publicación, el descubrimiento y la conversión. La información recibida menciona la posibilidad de que herramientas de inteligencia artificial mejoren la creación de listados y la retención de vendedores, pero no aporta evidencia de adopción ni de resultados.
+El caso alcista se apoya en los siguientes elementos, sujetos a validación:
 
-Elementos favorables del expediente:
+- **Marketplace establecido:** eBay conecta compradores y vendedores mediante web y aplicaciones móviles, y ofrece un canal para productos nuevos, usados, coleccionables o difíciles de encontrar.
+- **Posibles efectos de red y reputación:** la amplitud de oferta, la marca y el historial de reputación pueden facilitar la participación de compradores y vendedores. La fuerza y durabilidad de estas ventajas no están cuantificadas.
+- **Rentabilidad reportada:** el AOIF presenta margen operativo de 21,55% y ROIC de 24,68%, aunque no aporta períodos, fuentes o series comparables.
+- **Generación de caja en el período informado:** el FCF TTM reportado fue de USD 2.412 millones al 2026-09-30. Esta observación respalda que hubo FCF positivo en ese período, pero no establece su sostenibilidad.
+- **Margen bruto reportado:** fue de 72,17% TTM al 2026-09-30, frente a 71,45% en FY 2025. La comparación debe tratarse con cautela porque los períodos no son equivalentes.
 
-- AOIF identifica una posición competitiva de liderazgo y un moat estrecho, apoyado en escala, marca y base de usuarios.
-- AOIF proporciona como inputs un margen operativo de 21,55% y un ROIC de 24,68%; ambos requieren validación de periodo y fuente.
-- DDD registra un FCF TTM de USD 2.410 millones, pero no se conserva completa la fecha de cierre del periodo.
-- La oportunidad se clasifica en DDD como **quality at fair price**, no como compounder: la evidencia recibida no demuestra crecimiento y reinversión de largo plazo suficientes para sostener esta última clasificación.
-
-La tesis no está respaldada todavía por datos actuales de GMV, usuarios activos, retención, crecimiento verificable ni resultados de iniciativas de IA. La integridad de la tesis aparece activa en DDD, sin flags reportados, pero esto refleja el análisis recibido y no una verificación independiente.
-
-**Fuentes del expediente:** AOIF, análisis financiero y competitivo; DDD, clasificación de oportunidad, calidad del negocio y síntesis de tesis. No se proporcionaron enlaces ni referencias a documentos primarios.
+No se valida un error de valoración con la información disponible. El precio observado y los objetivos de analistas tienen fechas distintas, y el material no aporta una metodología propia de valoración intrínseca ni métricas operativas suficientes para sustentar una conclusión de infravaloración.
 
 ## 6. Riesgos y Contra-Tesis
 
 ### Riesgos principales
 
-| Riesgo | Impacto | Probabilidad indicada | Posible efecto |
-|---|---|---|---|
-| Pérdida de compradores o vendedores frente a otros marketplaces y canales | Alto | Media | Menor liquidez, actividad y retención de la plataforma. |
-| Presión sobre tarifas o menor capacidad de monetización | Alto | Media | Menor crecimiento de ingresos y posible presión sobre márgenes. |
-| Competencia que debilite la liquidez del marketplace | Alto | Media | Deterioro de la utilidad para compradores y vendedores. |
-| Herramientas de IA sin adopción o mejoras observables | Medio | Media | Inversión en producto sin mejora demostrable de conversión o retención. |
-| Expansión en mercados emergentes sin rentabilidad demostrada | Medio | No especificada | Crecimiento con retorno insuficiente sobre la inversión. |
-| Dependencia de vendedores externos, pagos, logística y confianza en autenticidad | No cuantificado | No especificada | Riesgos operativos y de experiencia para compradores y vendedores. |
-
-### Contra-tesis
-
-El marketplace podría perder actividad o capacidad de fijación de tarifas ante la competencia; la escala histórica no garantiza que compradores y vendedores permanezcan en la plataforma. Asimismo, los datos financieros favorables de AOIF podrían no ser comparables o actuales, y la observación de FCF de DDD no basta por sí sola para establecer calidad o sostenibilidad del flujo de caja.
+- **Pérdida de actividad o cuota:** el AOIF identifica riesgo alto, de probabilidad media, frente a marketplaces generalistas, plataformas de venta directa y competidores especializados como [[AMZN]] y [[ETSY]].
+- **Debilitamiento macroeconómico:** una caída del gasto discrecional podría reducir el volumen de transacciones; el análisis lo califica como riesgo de impacto y probabilidad medios.
+- **Moat limitado:** los efectos de red y la reputación podrían no bastar para sostener actividad o cuota ante cambios en precio, búsqueda, disponibilidad, publicidad o tiempos de entrega.
+- **Sostenibilidad financiera no demostrada:** el FCF y el margen bruto reportados son observaciones de períodos concretos. No hay evidencia suficiente para confirmar que la mejora continúe en períodos comparables.
+- **Liquidez y estructura de capital incompletas:** el efectivo e inversiones reportados disminuyeron de USD 2.919 millones en FY 2025 a USD 1.975 millones al 2026-09-30. El DDD advierte que estas cifras proceden de una sola fuente indicada en el paquete; no se facilita una evaluación validada de deuda neta/EBITDA.
+- **Escala y crecimiento no cuantificados:** faltan métricas de mercado direccionable, penetración, actividad de compradores y vendedores y crecimiento orgánico.
 
 ### Triggers de falsación
 
-La tesis se debilitaría si los informes primarios mostraran deterioro persistente de actividad, retención o monetización; presión sostenida sobre márgenes; pérdida de participación frente a otros canales; o ausencia de beneficios medibles en las iniciativas de producto e IA. Estos triggers son criterios de seguimiento, no hechos ya observados en el expediente.
+- Ingresos comparables decrecientes en períodos posteriores debilitarían o refutarían la hipótesis de expansión sostenida.
+- Una caída persistente del FCF o del margen bruto debilitaría la tesis de generación de caja y calidad económica.
+- Una reducción sostenida de compradores, vendedores, GMV, *take rate* o retención debilitaría la tesis de efectos de red y posicionamiento.
+- La evidencia de deterioro competitivo frente a marketplaces generalistas o especializados reduciría la confianza en la capacidad de eBay para conservar actividad y cuota.
 
 ## 7. Catalizadores y Timeline
 
-Las probabilidades siguientes son estimaciones de DDD y no resultados observados. Los horizontes son relativos; no se proporcionan fechas concretas de implementación.
+| Fecha / período | Observación o hito | Impacto potencial |
+|---|---|---|
+| 2026-09-30 | FCF TTM reportado de USD 2.412 millones y margen bruto TTM de 72,17%. | Puede respaldar una lectura favorable si períodos posteriores confirman la generación de caja y los márgenes en comparaciones equivalentes. No es, por sí solo, evidencia de mejora sostenible. |
+| Períodos posteriores a 2026-09-30 | Verificar evolución comparable de ingresos, FCF, margen bruto y gastos operativos. | Confirmación podría mejorar la evaluación de la calidad y tendencia financiera; deterioro persistente debilitaría la tesis. |
+| Seguimiento continuo | Medir compradores y vendedores activos, GMV, *take rate*, retención y frecuencia de compra. | Permitirá evaluar la salud del marketplace, la monetización y la durabilidad de posibles efectos de red. |
+| 2026-12-03 | Fecha de referencia del análisis de escenarios del DDD. | El paquete utiliza extremos de objetivos de analistas como anclas de escenarios, no como estimaciones de valor intrínseco. |
 
-| Catalizador | Horizonte esperado | Probabilidad estimada | Impacto potencial | Evidencia pendiente |
-|---|---|---:|---|---|
-| Validación del impacto de herramientas de IA en la creación de listados, conversión o retención de vendedores | Medio plazo | 45% | Medio | Adopción, resultados medibles y efecto sobre actividad y retención. |
-| Expansión rentable en mercados emergentes de Asia y Latinoamérica | Largo plazo | 30% | Medio | Avance, indicadores de actividad y rentabilidad por mercado. |
-
-DDD mantiene en 45% la probabilidad asignada al catalizador de IA respecto a su estimación anterior. Reduce de 35% a 30% la probabilidad de expansión en mercados emergentes por falta de evidencia nueva de avance o rentabilidad. Ninguno de los dos catalizadores está validado en el material recibido.
+El paquete no identifica fechas de resultados, lanzamientos u otros eventos corporativos específicos. Las observaciones y hitos anteriores son puntos de seguimiento, no predicciones sobre eventos futuros.
 
 ## 8. Marco de Valoración
 
-La información disponible no permite calcular un valor intrínseco fiable. AOIF señala que faltan un precio y fecha de cotización contemporáneos, datos financieros completos y una serie consistente para modelar ingresos, márgenes, reinversión y flujo de caja.
+La valoración intrínseca no es estimable con solidez a partir de los datos aportados: faltan precio de referencia alineado con las métricas, series de FCF y supuestos explícitos de crecimiento, márgenes, reinversión y riesgo.
 
-DDD registra una cotización observada de **USD 121,33 al 30 de octubre de 2026** y un precio objetivo de consenso medio de **USD 127,11 al 2 de diciembre de 2026**. Las fechas de referencia son distintas, por lo que la diferencia no constituye una comparación simultánea ni prueba que el mercado esté infravalorando la acción. La conclusión de DDD sobre error de valoración es **incierta**, y la opinión de valoración se describe como **justa**.
+El análisis AOIF reporta PER de 26,42x y EV/EBITDA de 18,56x, pero no detalla fechas, componentes ni comparables. El FCF yield figura como 0%, sin metodología o cálculo verificable. Estas cifras no bastan para concluir si la acción está infravalorada o sobrevalorada.
 
-Los escenarios de DDD para el horizonte del **2 de diciembre de 2027**, con fecha de análisis del **2 de diciembre de 2026**, están anclados a extremos del rango de objetivos observado; no son valoraciones independientes ni predicciones:
+El DDD registra un precio observado de **USD 121,33 al 2026-10-30** y un consenso medio de objetivos de **USD 127,19 al 2026-12-03**. La diferencia entre ambos no demuestra por sí sola una mala valoración: son observaciones de fechas distintas y no se aporta el método de los analistas.
 
-| Escenario | Precio objetivo |
-|---|---:|
-| Bajista | USD 71 |
-| Alcista | USD 153 |
+Los escenarios del DDD, con horizonte al 2027-12-03, usan el extremo bajo y alto del rango de objetivos de analistas como anclas, no como valoración intrínseca:
 
-### Enfoque adecuado y supuestos a validar
+| Escenario | Precio objetivo | Interpretación |
+|---|---:|---|
+| Bajista | USD 75 | Extremo bajo observado del rango de objetivos; no representa una valoración propia. |
+| Alcista | USD 153 | Extremo alto observado del rango de objetivos; no representa una valoración propia. |
 
-Una valoración por flujo de caja descontado requeriría estimaciones verificables de ingresos, márgenes, impuestos, inversión, capital de trabajo y coste de capital. Como contraste podrían utilizarse múltiplos como PER o EV/EBITDA, siempre que se confirme la fecha, la base contable y la comparabilidad de los valores suministrados por AOIF.
-
-La sensibilidad debería centrarse en el crecimiento de ingresos y actividad del marketplace, la monetización por transacción, la evolución de márgenes, la retención de compradores y vendedores, la inversión en producto y la tasa de descuento. Con el expediente actual no se pueden cuantificar esos supuestos de manera fiable. AOIF califica el margen de seguridad como insuficiente.
+**Sensibilidades que faltan:** crecimiento comparable de ingresos y GMV, evolución del *take rate*, márgenes, conversión de resultados en FCF, reinversión requerida y costo de capital. Sin esos supuestos no se puede construir un análisis de sensibilidad fundamentado ni estimar un margen de seguridad.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cuál es la cotización vigente a la fecha de análisis, y cómo se compara en la misma fecha con la observación de USD 121,33 del 30 de octubre de 2026?
-2. ¿Qué ingresos, GMV, compradores activos, vendedores activos y métricas de retención reportó eBay en sus últimos resultados disponibles?
-3. ¿A qué periodos y definiciones corresponden el crecimiento de ingresos de 15,68%, el margen operativo de 21,55% y el ROIC de 24,68% suministrados por AOIF?
-4. ¿Cuál es la fecha exacta de cierre del periodo del FCF TTM de USD 2.410 millones, y cómo se reconcilia con flujo de caja operativo y capex?
-5. ¿Cuál es el FCF yield actual calculado con una cotización contemporánea? El valor 0 de AOIF no está confirmado como métrica financiera.
-6. ¿Cuál es la evolución de actividad y monetización por categoría, región y tipo de vendedor?
-7. ¿Qué evidencia existe de adopción y resultados de las herramientas de IA en calidad de listados, conversión, retención y costes?
-8. ¿La expansión en Asia y Latinoamérica está en curso? ¿Qué métricas muestran que es rentable?
-9. ¿Cómo han evolucionado las tarifas, la retención y la participación de compradores y vendedores frente a [[AMZN]], [[ETSY]] y otros canales?
-10. ¿Qué datos actuales permiten evaluar asignación de capital, compensación, propiedad accionaria de insiders, transacciones de insiders y composición del consejo?
-11. ¿Cuáles son la caja, deuda, vencimientos y políticas de retorno de capital actuales?
-12. ¿Qué metodología, periodo y universo sustentan los múltiplos de PER 26,42 y EV/EBITDA 18,56, así como el consenso de USD 127,11?
+1. ¿Cómo evolucionan compradores activos, vendedores, GMV, *take rate*, frecuencia de compra y retención?
+2. ¿Qué tendencias muestran los ingresos en períodos comparables y por geografía, categoría y tipo de vendedor?
+3. ¿Se mantiene el FCF positivo al comparar períodos equivalentes? ¿Cómo se reconcilia el FCF con el beneficio y el flujo de caja operativo?
+4. ¿Qué inversiones incrementales requiere la plataforma y qué retornos generan?
+5. ¿Cómo evolucionan los gastos operativos junto con los ingresos y el margen bruto?
+6. ¿Cuál es la deuda, la caja disponible y la deuda neta/EBITDA, calculadas con fuentes verificables?
+7. ¿Qué evidencia cuantitativa respalda la amplitud de los efectos de red y la posición competitiva frente a [[AMZN]], [[ETSY]] y otros marketplaces?
+8. ¿Cómo asigna capital el management y qué relación existe entre incentivos, propiedad de insiders y resultados para accionistas?
+9. ¿Qué metodología, fecha y supuestos respaldan las cifras de PER, EV/EBITDA y FCF yield reportadas?
+10. ¿Qué datos y supuestos permitirían construir una valoración intrínseca y evaluar un margen de seguridad?
 
-**Prioridad de investigación:** contrastar primero los indicadores financieros y operativos con informes primarios fechados; después actualizar la cotización y la valoración con datos contemporáneos.
+**Estado de la investigación:** pendiente de validar fuentes y series comparables. Los ratios de crecimiento de ingresos a tres años y crecimiento de FCF figuran como no disponibles en el DDD; no se aportaron fuentes autorizadas para verificarlos.
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[ABNB|Airbnb, Inc.]], [[AMZN|Amazon.com, Inc.]], [[ANF|Abercrombie & Fitch Co.]], [[AVY|Avery Dennison Corporation]], [[BKNG|Booking Holdings Inc.]], [[CCL|Carnival Corporation Ltd.]], [[DECK|Deckers Outdoor Corporation]], [[ETSY|Etsy, Inc.]], [[GM|General Motors Company]], [[HD|The Home Depot, Inc.]], [[HMC|Honda Motor Co., Ltd.]], [[HOG|Harley-Davidson, Inc.]], [[RACE|Ferrari N.V.]], [[ROST|Ross Stores, Inc.]], [[SBUX|Starbucks Corporation]], [[TJX|The TJX Companies, Inc.]], [[TM|Toyota Motor Corporation]], [[URBN|Urban Outfitters, Inc.]]
+- **Same Sector**: [[ABNB|Airbnb, Inc.]], [[AMZN|Amazon.com, Inc.]], [[ANF|Abercrombie & Fitch Co.]], [[AVY|Avery Dennison Corporation]], [[BKNG|Booking Holdings Inc.]], [[CCL|Carnival Corporation Ltd.]], [[DECK|Deckers Outdoor Corporation]], [[ETSY|Etsy, Inc.]], [[GM|General Motors Company]], [[HD|The Home Depot, Inc.]], [[HMC|Honda Motor Co., Ltd.]], [[HOG|Harley-Davidson, Inc.]], [[ORLY|O'Reilly Automotive, Inc.]], [[RACE|Ferrari N.V.]], [[ROST|Ross Stores, Inc.]], [[SBUX|Starbucks Corporation]], [[TJX|The TJX Companies, Inc.]], [[TM|Toyota Motor Corporation]], [[URBN|Urban Outfitters, Inc.]]
 - **Same Industry**: [[AMZN|Amazon.com, Inc.]], [[ETSY|Etsy, Inc.]]

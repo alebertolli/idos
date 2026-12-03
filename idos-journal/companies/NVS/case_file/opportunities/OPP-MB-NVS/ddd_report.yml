@@ -1,80 +1,98 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - El crecimiento de ingresos FY 2022–FY 2025 sugiere expansión histórica, pero no
-    demuestra crecimiento futuro ni retorno incremental sobre capital.
-  - La reducción de FCF TTM y el aumento de deuda neta reportada constituyen señales
-    para seguimiento, no una conclusión de insolvencia.
-  - 'Ingresos TTM de 57.364 millones y FCF TTM de 15.657 millones, período terminado
-    el 2026-09-30; fuente: Stock Analysis, https://stockanalysis.com/stocks/nvs/financials/.'
-  - 'Precio de USD 160,79 al 2026-10-30; fuente: yfinance, https://finance.yahoo.com/quote/NVS/.'
-  - 'Rango de objetivos de analistas USD 130–185 y media USD 157,10 observados al
-    2026-11-20; fuente: Stock Analysis, https://stockanalysis.com/stocks/nvs/forecast/.'
+  - El crecimiento histórico de ingresos y el margen bruto alto son compatibles con
+    una operación rentable, pero no prueban retornos sobre capital ni ventaja competitiva
+    durable.
+  - La caída del FCF TTM frente al FY 2025 y el aumento de deuda neta son señales
+    que justifican seguimiento, no conclusiones sobre sus causas.
+  - 'Ingresos reportados: 43.461 en FY 2022 y 56.674 en FY 2025; Stockanalysis, período
+    FY terminado el 2025-12-31.'
+  - 'FCF reportado: 15.657 TTM y 17.596 FY 2025; Stockanalysis, período terminado
+    el 2026-09-30 y FY 2025.'
+  - Precio observado USD 149,09 al 2026-12-01; objetivos de analistas USD 130–185
+    al 2026-12-03.
   preguntas_abiertas:
-  - ¿Qué productos, mercados y contribuciones explican el crecimiento de ingresos
-    y la caída reciente del FCF?
-  - ¿Cuál es la penetración y el mercado direccionable por producto, y cómo afectan
-    expiraciones de patentes y competencia?
-  - ¿Qué inversiones, retornos sobre capital y decisiones de asignación de capital
-    sustentan el crecimiento futuro?
-catalizadores_previos: &id001 []
+  - ¿Qué productos, geografías y mercados explican el crecimiento, y cuál es su penetración
+    y mercado direccionable?
+  - ¿Qué expiraciones de patentes, competencia, precios o resultados clínicos podrían
+    erosionar ventas?
+  - ¿Cuáles son el gasto por intereses, el historial de acciones diluidas y los retornos
+    sobre capital?
+  - ¿Qué explica el cambio de deuda neta y la disminución del FCF TTM?
+catalizadores_previos: &id001
+- descripcion: ''
+  generated_at: '2026-11-20T17:38:32.694646-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-NVS
+  probabilidad_anterior: null
+- descripcion: ''
+  generated_at: '2026-11-20T17:38:32.694646-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-NVS
+  probabilidad_anterior: null
 clasificacion_oportunidad:
-  categoria: Investigación requerida; evidencia incompleta para validar una tesis
-    de crecimiento de largo plazo
-  justificacion: El paquete muestra impulso de mercado positivo y métricas operativas
-    disponibles, pero no aporta evidencia suficiente sobre mercado direccionable,
-    penetración, cartera de productos, retornos sobre capital o asignación de capital.
+  categoria: Investigación fundamental requerida; evidencia insuficiente para clasificarla
+    como oportunidad multibagger
+  justificacion: El paquete aporta señales de crecimiento de ingresos y márgenes brutos
+    altos, pero el FCF TTM disminuyó y faltan datos para validar varios ratios y evaluar
+    adecuadamente mercado, productos, reinversión y retornos sobre capital.
 comparativa_catalizadores: []
 dominio_business_quality:
-  analisis: Novartis se describe como una farmacéutica internacional con investigación,
-    desarrollo, fabricación y comercialización de medicamentos. El margen bruto TTM
-    reportado es 75,21% y los ingresos TTM son 57.364 millones al 2026-09-30; faltan
-    datos de retornos sobre capital, inversión en I+D, ventaja competitiva, penetración
-    y asignación de capital para valorar la calidad del negocio.
-  rating: Mixta; evidencia insuficiente para una conclusión firme
+  analisis: El resumen describe un negocio farmacéutico internacional y menciona productos
+    como Entresto, Cosentyx y Kisqali, sin datos de ventas por producto, mercado direccionable,
+    penetración, expiraciones de patentes o resultados de ensayos. El margen bruto
+    TTM reportado fue 75,21% y los ingresos aumentaron entre FY 2022 y FY 2025; no
+    hay datos suficientes para concluir sobre moat, retornos sobre capital, reinversión
+    o calidad de la asignación de capital.
+  rating: Mixta; evidencia incompleta
 dominio_catalizadores:
-- observacion: Una recuperación del crecimiento de FCF frente a la cifra TTM reportada
-    sería una señal verificable en próximos períodos.
-  seguimiento: Comparar FCF y crecimiento reportados en períodos posteriores usando
-    períodos compatibles.
-- observacion: La continuidad del crecimiento de ingresos frente a FY 2025 puede comprobarse
-    con reportes financieros posteriores.
-  seguimiento: Verificar crecimiento orgánico y contribución por producto; esos datos
-    no están en el paquete.
+- catalizador: Confirmación o reversión de la caída del FCF TTM reportado.
+  fuente: https://stockanalysis.com/stocks/nvs/financials/
+  hito_observable: Próximos datos financieros comparables de FCF.
+- catalizador: Evolución del crecimiento de ingresos y del margen bruto.
+  fuente: https://stockanalysis.com/stocks/nvs/financials/
+  hito_observable: Próximos períodos reportados que permitan comparación consistente.
 dominio_esg_supply_chain: {}
 dominio_financial_health: {}
 dominio_growth: {}
 dominio_management: {}
 dominio_riesgos:
-- implicacion: La generación de caja sigue siendo positiva, pero la caída reciente
-    merece seguimiento; el paquete no explica sus causas.
-  observacion: El FCF reportado para TTM terminado el 2026-09-30 es USD 15.657 millones
-    y su crecimiento reportado es -20,02%.
-- implicacion: La posición de deuda neta reportada se deteriora frente a los períodos
-    fiscales previos; no se puede calcular deuda neta/EBITDA con los campos permitidos.
-  observacion: La caja e inversiones reportadas bajan a 8.872 millones al 2026-09-30,
-    mientras la deuda total reportada es 48.310 millones.
-- implicacion: No se puede evaluar cuantitativamente erosión competitiva ni la sostenibilidad
-    del mecanismo de crecimiento.
-  observacion: El paquete no incluye datos verificables de expiraciones de patentes,
-    concentración de productos, pipeline, mercado direccionable ni retornos sobre
-    capital.
+- fuente: https://stockanalysis.com/stocks/nvs/financials/
+  implicacion: Puede reflejar menor conversión de resultados en efectivo; la causa
+    no está identificada en el paquete.
+  periodo: TTM terminado el 2026-09-30
+  riesgo: El FCF TTM fue reportado 20,02% por debajo del período comparable indicado
+    por el proveedor.
+- fuente: https://stockanalysis.com/stocks/nvs/financials/
+  implicacion: La tendencia merece seguimiento; no se infiere aquí una métrica de
+    apalancamiento no validada.
+  periodo: FY 2025 y Current al 2026-09-30
+  riesgo: La deuda neta reportada aumentó de 23.924 a 39.438 en las unidades reportadas
+    entre FY 2025 y el período Current terminado el 2026-09-30.
+- fuente: https://stockanalysis.com/stocks/NVS/statistics/
+  implicacion: Dato que requiere verificación antes de usarlo para evaluar solvencia.
+  periodo: TTM terminado el 2026-09-30
+  riesgo: La cobertura de intereses reportada como 0x es anómala frente al EBIT TTM
+    reportado, pero el paquete no proporciona el gasto por intereses para comprobarla.
 error_mercado:
-  catalizador_cambio: Resultados financieros futuros que permitan contrastar crecimiento
-    de ingresos, FCF y desempeño de productos; el paquete no identifica fechas ni
-    hitos específicos.
-  conclusion_error_valoracion: No se valida un error de valoración. El precio observado
-    supera el objetivo medio del consenso, pero esa diferencia por sí sola no establece
-    valor intrínseco.
-  consenso_actual: El precio observado es USD 160,79 al 2026-10-30; el consenso de
-    objetivos es USD 157,10 al 2026-11-20, con rango USD 130–185.
-  hipotesis_contraria: Una posible lectura contraria es que los objetivos publicados
-    no reflejan adecuadamente la capacidad de sostener crecimiento y generación de
-    caja; el paquete no permite validar esa hipótesis.
-  razonamiento: El consenso observado y el precio son evidencia de mercado, no una
-    valoración propia. Faltan estimaciones de negocio, supuestos de valoración y datos
-    sobre vencimientos de patentes o pipeline.
-generated_at: '2026-11-20T17:38:32.694646-03:00'
+  catalizador_cambio: El paquete no identifica catalizadores corporativos fechados;
+    la evolución de ingresos y FCF en próximos reportes podría aclarar la tendencia.
+  conclusion_error_valoracion: No hay evidencia suficiente para afirmar que exista
+    un error de valoración. Los objetivos de analistas son anclas observadas, no una
+    valoración intrínseca independiente.
+  consenso_actual: El precio observado fue USD 149,09 el 2026-12-01; el consenso de
+    precio objetivo fue USD 157,10, con rango USD 130–185, observado el 2026-12-03.
+  hipotesis_contraria: La contracción reportada del FCF TTM y el aumento de deuda
+    neta reportada podrían contradecir una lectura de crecimiento financiero sostenido.
+  razonamiento: El precio está dentro del rango de objetivos observado. El momentum
+    de precio a 12 meses fue positivo, pero no sustituye evidencia sobre expectativas
+    de negocio ni valoración.
+generated_at: '2026-12-03T10:22:43.342305-03:00'
 integridad_tesis: {}
 opinion_valoracion: ''
 opp_id: OPP-MB-NVS
@@ -109,11 +127,11 @@ prompt_inputs:
   insider_ownership: 0
   name: Novartis AG
   operating_margin: 33.98
-  pe_ratio: 29.22
+  pe_ratio: 29.89
   products: ''
   revenue: 57360000000.0
   revenue_growth: 1.76
-  roic: 19.26
+  roic: 21.43
   sector: Healthcare
   ticker: NVS
 ratios_investigados:
@@ -122,21 +140,21 @@ ratios_investigados:
   metric: revenue_cagr_3y_pct
   period_end: '2025-12-31'
   sources:
-  - name: stockanalysis.com
+  - name: Stockanalysis
     url: https://stockanalysis.com/stocks/nvs/financials/
   status: unavailable
   unit: percent
   value: null
-- formula: FCF growth reportado por la fuente para TTM
+- formula: FCF growth TTM reportado por el proveedor; definición y período de comparación
+    subyacente no desglosados en el paquete.
   inputs:
-    fcf_growth_history:
-      TTM: -20.02
-  limitations: La fuente reporta la tasa de crecimiento, pero el paquete no especifica
-    el período base exacto ni el método de cálculo.
+    fcf_growth_history_TTM: -20.02
+  limitations: Se conserva la cifra reportada; el paquete no detalla los valores comparativos
+    usados por el proveedor para el crecimiento TTM.
   metric: fcf_growth_pct
   period_end: '2026-09-30'
   sources:
-  - name: stockanalysis.com
+  - name: Stockanalysis
     url: https://stockanalysis.com/stocks/nvs/financials/
   status: reported
   unit: percent
@@ -146,21 +164,22 @@ ratios_investigados:
   metric: fcf_conversion_pct
   period_end: '2026-09-30'
   sources:
-  - name: stockanalysis.com
+  - name: Stockanalysis
     url: https://stockanalysis.com/stocks/nvs/financials/
   status: unavailable
   unit: percent
   value: null
-- formula: (total_debt - cash_and_equivalents) / EBITDA
+- formula: (total_debt - cash_and_equivalents) / EBITDA; con net_cash reportado equivale
+    a -net_cash / EBITDA
   inputs:
-    net_cash_history:
-      Current: -39438
-  limitations: La fuente permite observar net_cash_history, pero la lista de inputs
-    configurados para este ratio no incluye EBITDA; no se calcula el múltiplo.
+    net_cash_history_Current: -39438
+  limitations: Falta un campo EBITDA entre los inputs configurados para esta métrica
+    y una URL trusted_source_urls citada que respalde ese denominador; no se calcula
+    el ratio.
   metric: net_debt_ebitda
   period_end: '2026-09-30'
   sources:
-  - name: stockanalysis.com
+  - name: Stockanalysis
     url: https://stockanalysis.com/stocks/nvs/financials/
   status: unavailable
   unit: x
@@ -168,12 +187,12 @@ ratios_investigados:
 - formula: (diluted_shares_t / diluted_shares_t-1) - 1
   inputs:
     shares_outstanding: 1890000000
-  limitations: Sólo hay una observación de shares_outstanding; faltan dos períodos
-    comparables de acciones diluidas o acciones en circulación.
+  limitations: Sólo hay un dato puntual de acciones en circulación; falta un dato
+    comparable del período anterior o una serie histórica de acciones diluidas.
   metric: dilution_yoy_pct
   period_end: '2026-09-30'
   sources:
-  - name: stockanalysis.com
+  - name: Stockanalysis
     url: https://stockanalysis.com/stocks/NVS/statistics/
   status: unavailable
   unit: percent
@@ -209,7 +228,7 @@ ratios_investigados:
   unit: percent
   value: null
 research_input_snapshot:
-  analysis_as_of_date: '2026-11-20'
+  analysis_as_of_date: '2026-12-03'
   business_model: Novartis AG researches, develops, manufactures, distributes, markets,
     and sells pharmaceutical medicines in Switzerland and internationally. The company
     offers Entresto, an angiotensin receptorneprilysin inhibitor to treat symptomatic
@@ -236,13 +255,201 @@ research_input_snapshot:
     Novartis AG was incorporated in 1996 and is headquartered in Basel, Switzerland.
   capital_allocation: N/A
   ceo_tenure: 0
-  current_price: 160.7899932861328
-  current_price_as_of_date: '2026-10-30'
+  current_price: 149.08999633789062
+  current_price_as_of_date: '2026-12-01'
   current_price_source: yfinance
   debt_maturity_profile: N/A
   debt_to_equity: 0.0129
   excess_return_roic_wacc: null
-  existing_wiki: ''
+  existing_wiki: "# NVS — Novartis AG\n\n> **Estado de la investigación:** preliminar;\
+    \ evidencia incompleta para validar una tesis de crecimiento de largo plazo. \
+    \ \n> **Corte del análisis:** 20 de noviembre de 2026, salvo indicación distinta.\
+    \  \n> **Nota de evidencia:** se usan únicamente los datos y referencias incluidos\
+    \ en los materiales de investigación. Las fuentes detalladas no están disponibles\
+    \ para la mayoría de las métricas; los valores reportados no se consideran verificados\
+    \ de forma independiente.\n\n## 1. Visión General de la Compañía\n\nNovartis AG\
+    \ es una compañía farmacéutica internacional que investiga, desarrolla, fabrica,\
+    \ distribuye y comercializa medicamentos especializados. Su cadena de valor abarca\
+    \ desde el descubrimiento y la investigación hasta el desarrollo clínico, la aprobación\
+    \ regulatoria, la fabricación y el control de calidad, y la comercialización.\n\
+    \nAtiende a pacientes en áreas como enfermedades cardiovasculares, renales y metabólicas,\
+    \ inmunológicas, neurológicas, oncológicas y hematológicas. Sus clientes y usuarios\
+    \ incluyen pacientes, hospitales, clínicas y centros de tratamiento. Entre los\
+    \ productos mencionados en la investigación se encuentran Entresto y Cosentyx;\
+    \ no se proporciona un desglose de ventas por producto, área terapéutica o geografía.\n\
+    \nLa actividad farmacéutica depende de la innovación, la evidencia clínica y las\
+    \ aprobaciones regulatorias. La compañía compite con otros participantes del sector,\
+    \ entre ellos [[ABBV]], [[AMGN]], [[AZN]], [[BIIB]], [[BMY]], [[GILD]], [[GSK]],\
+    \ [[JNJ]] y [[LLY]].\n\n## 2. Modelo de Negocio y Posición Competitiva\n\n###\
+    \ Drivers de ingresos\n\nLos ingresos dependen de la demanda, el acceso al mercado,\
+    \ la competencia y la protección comercial de los medicamentos de la compañía.\
+    \ La investigación disponible no cuantifica la contribución de cada producto,\
+    \ mercado o área terapéutica, por lo que no permite atribuir el crecimiento observado\
+    \ a drivers específicos.\n\nLos materiales reportan crecimiento de ingresos de\
+    \ **1,76%** para el período analizado por AOIF, pero no especifican en el extracto\
+    \ el período ni la definición exacta de la métrica. DDD indica que los ingresos\
+    \ aumentaron entre FY 2022 y FY 2025, sin aportar la serie numérica. Estos datos\
+    \ describen el desempeño histórico y no demuestran crecimiento futuro.\n\n###\
+    \ Moat y posición competitiva\n\nLas fuentes identifican ventajas potenciales\
+    \ asociadas con:\n\n- Patentes y exclusividades regulatorias.\n- Conocimiento\
+    \ clínico y regulatorio.\n- Marcas, escala internacional y capacidad de desarrollo\
+    \ y fabricación.\n- Una cartera de medicamentos especializados.\n\nAOIF caracteriza\
+    \ la amplitud del moat como **amplia** y la posición competitiva como **líder**.\
+    \ Son evaluaciones cualitativas; el paquete no aporta datos comparables de cuota\
+    \ de mercado, duración de exclusividades, rentabilidad por producto o rendimiento\
+    \ relativo frente a competidores para validarlas de forma independiente.\n\nLa\
+    \ industria es intensiva en I+D y regulación, con ciclos de desarrollo largos,\
+    \ incertidumbre en ensayos clínicos y presión de pagadores. La pérdida de exclusividad\
+    \ puede abrir paso a genéricos, biosimilares o terapias alternativas, como sucede\
+    \ también en compañías del sector como [[ABBV]], [[AMGN]], [[BMY]] y [[GILD]].\n\
+    \n## 3. Perfil Financiero\n\n| Métrica | Valor reportado | Período / fecha | Observaciones\
+    \ |\n|---|---:|---|---|\n| Crecimiento de ingresos | 1,76% | Período no especificado\
+    \ en el extracto AOIF | Definición y período base no disponibles. |\n| Margen\
+    \ operativo | 33,98% | Período no especificado en el extracto AOIF | AOIF lo describe\
+    \ como sólido. |\n| ROIC | 19,26% | Período no especificado en el extracto AOIF\
+    \ | No se proporcionan metodología ni serie histórica. |\n| FCF | USD 15.657 millones\
+    \ | TTM terminado el 30-09-2026 | FCF positivo según DDD. |\n| Crecimiento de\
+    \ FCF | -20,02% | TTM terminado el 30-09-2026 | La fuente reporta la tasa, pero\
+    \ no se especifican el período base ni el método. |\n| Caja e inversiones | USD\
+    \ 8.872 millones | 30-09-2026 | Dato reportado por DDD; fuente primaria no identificada\
+    \ en el paquete. |\n| Deuda total | USD 48.310 millones | 30-09-2026 | Dato reportado\
+    \ por DDD. |\n| Current ratio | 0,88 | 30-09-2026 | StockAnalysis; no cruza el\
+    \ umbral de alerta indicado de 0,5. |\n| Cobertura de intereses | 0 | 30-09-2026\
+    \ | StockAnalysis; dato potencialmente anómalo y no validable con la información\
+    \ disponible sobre gasto por intereses. |\n\nLa caída del FCF TTM y el aumento\
+    \ de la deuda neta reportada son señales para seguimiento, no conclusiones sobre\
+    \ solvencia o deterioro estructural. DDD no calcula deuda neta ni explica la variación\
+    \ de caja, deuda o FCF. AOIF indica que los datos suministrados son insuficientes\
+    \ para calcular la conversión de FCF sobre beneficio neto o EBITDA.\n\n| Ratio\
+    \ de valoración reportado | Valor | Observaciones |\n|---|---:|---|\n| P/E | 29,22\
+    \ | Fuente y fecha específica no identificadas en el extracto. |\n| EV/EBITDA\
+    \ | 13,47 | Fuente y fecha específica no identificadas en el extracto. |\n| FCF\
+    \ yield | 0% | AOIF; no se especifica metodología. |\n\nLa estructura de capital\
+    \ no puede evaluarse con rigor a partir del paquete: faltan el detalle de vencimientos,\
+    \ coste de la deuda, conciliación de caja y deuda, y explicación del movimiento\
+    \ reciente del FCF.\n\n**Fuentes citadas en los materiales:** StockAnalysis, [estadísticas\
+    \ de NVS](https://stockanalysis.com/stocks/NVS/statistics/) (referencia utilizada\
+    \ para current ratio y cobertura de intereses; los datos corresponden al 30-09-2026\
+    \ según DDD). No se incluyen enlaces específicos para las demás métricas financieras.\n\
+    \n## 4. Management y Gobierno Corporativo\n\nAOIF califica la calidad de management\
+    \ como **buena**, la asignación de capital como **neutral** y el alineamiento\
+    \ de insiders como **débil**. Sin embargo, el propio análisis señala que la información\
+    \ disponible no incluye un historial detallado de ejecución, remuneración ni tenencia\
+    \ accionarial de insiders. Por tanto, estas calificaciones deben tratarse como\
+    \ evaluaciones preliminares, no como conclusiones verificadas.\n\nEl paquete no\
+    \ aporta información sobre:\n\n- Composición, independencia o experiencia del\
+    \ consejo de administración.\n- Incentivos de la dirección y métricas de remuneración.\n\
+    - Participación accionarial de ejecutivos y directores.\n- Historial de decisiones\
+    \ de inversión, adquisiciones o retornos de capital.\n\nNo hay evidencia suficiente\
+    \ para formular una evaluación independiente de la calidad del gobierno corporativo.\n\
+    \n## 5. Tesis de Inversión\n\n### Caso alcista — hipótesis por validar\n\nNovartis\
+    \ combina una cartera diversificada de medicamentos especializados con capacidades\
+    \ integradas de investigación, desarrollo, fabricación y comercialización. Las\
+    \ ventajas potenciales derivadas de patentes, conocimiento clínico y regulatorio,\
+    \ marcas y escala global podrían respaldar la competitividad de su cartera.\n\n\
+    AOIF reporta un margen operativo de **33,98%** y un ROIC de **19,26%**, además\
+    \ de calificar la posición competitiva como líder y el moat como amplio. DDD reporta\
+    \ ingresos y FCF positivos, aunque con una caída reciente del FCF. Si la compañía\
+    \ mantiene el crecimiento de ingresos y recupera el crecimiento de FCF, los resultados\
+    \ futuros podrían respaldar la continuidad de la generación de caja.\n\nEstos\
+    \ elementos no bastan para estimar el crecimiento futuro, demostrar una ventaja\
+    \ competitiva sostenible ni determinar el retorno esperado. Faltan datos por producto,\
+    \ comparaciones sectoriales y una valoración propia sustentada en flujos de caja.\n\
+    \n## 6. Riesgos y Contra-Tesis\n\n### Caso bajista\n\nLa tesis podría debilitarse\
+    \ si los ingresos comparables disminuyen, si la caída del FCF continúa o si la\
+    \ pérdida de exclusividad reduce las ventas de productos relevantes sin que nuevos\
+    \ productos compensen el impacto. La industria también está expuesta a resultados\
+    \ clínicos desfavorables, retrasos de desarrollo, problemas de seguridad, presión\
+    \ de pagadores y cambios regulatorios.\n\n### Riesgos identificados\n\n- **Pérdida\
+    \ de exclusividad:** genéricos, biosimilares y terapias alternativas pueden reducir\
+    \ las ventas de productos establecidos. AOIF evalúa este riesgo como de impacto\
+    \ alto y probabilidad media.\n- **Riesgo clínico y de desarrollo:** resultados\
+    \ desfavorables, retrasos o problemas de seguridad pueden afectar el pipeline\
+    \ o productos comercializados. AOIF lo evalúa como de impacto alto y probabilidad\
+    \ media.\n- **Deterioro del FCF:** el FCF TTM reportado es positivo, pero su crecimiento\
+    \ fue de -20,02% al 30-09-2026. El paquete no explica las causas.\n- **Estructura\
+    \ de capital y liquidez:** la caja e inversiones reportadas disminuyeron mientras\
+    \ la deuda total era de USD 48.310 millones al 30-09-2026. No se proporciona una\
+    \ conciliación suficiente para calcular deuda neta o evaluar vencimientos.\n-\
+    \ **Dato de cobertura de intereses:** la cifra reportada de 0 es potencialmente\
+    \ anómala y no se valida con datos de gasto por intereses.\n- **Incertidumbre\
+    \ de valoración:** el análisis no estima valor intrínseco con rigor y no valida\
+    \ un error de valoración.\n\n### Falsadores de la tesis\n\nDDD identifica como\
+    \ señales de falsación:\n\n1. Ingresos comparables decrecientes en períodos futuros.\n\
+    2. FCF comparable persistentemente negativo o en descenso, sin explicación verificable.\n\
+    \n## 7. Catalizadores y Timeline\n\n| Evento / catalizador | Fecha esperada |\
+    \ Impacto potencial | Seguimiento |\n|---|---|---|---|\n| Próximos resultados\
+    \ financieros | No especificada | Permitirían contrastar la continuidad del crecimiento\
+    \ de ingresos y la evolución del FCF. | Comparar períodos compatibles y revisar\
+    \ crecimiento orgánico, sin asumir que la variación reportada es comparable si\
+    \ cambian las bases. |\n| Actualizaciones sobre productos y áreas terapéuticas\
+    \ | No especificada | Podrían aclarar la contribución de productos principales\
+    \ y la evolución competitiva. | Obtener desglose por producto, mercado y área\
+    \ terapéutica; esos datos no están en el paquete. |\n| Evolución del FCF frente\
+    \ al TTM terminado el 30-09-2026 | Próximos períodos reportados | Una recuperación\
+    \ sería una señal favorable; una caída persistente aumentaría la preocupación\
+    \ sobre generación de caja. | Comparar FCF y crecimiento en períodos compatibles\
+    \ y determinar las causas de la variación. |\n| Cambios en exclusividad, competencia\
+    \ o resultados clínicos | No especificada | Podrían afectar ventas, duración de\
+    \ ingresos y perspectivas del pipeline. | Revisar fechas de expiración de patentes,\
+    \ competencia y actualizaciones clínicas y regulatorias; no se proporcionan fechas\
+    \ concretas. |\n\nNo se dispone de un calendario de eventos corporativos con fechas\
+    \ específicas.\n\n## 8. Marco de Valoración\n\nEl valor intrínseco **no es estimable\
+    \ con rigor** a partir de los datos disponibles. AOIF señala que faltan una serie\
+    \ de flujos de caja normalizados y un precio de referencia suficiente para construir\
+    \ una valoración robusta. DDD concluye que no se valida un error de valoración\
+    \ con la evidencia aportada.\n\n### Referencias de mercado incluidas en la investigación\n\
+    \n- Precio observado: **USD 160,79** al 30-10-2026.\n- Objetivo medio de consenso:\
+    \ **USD 157,10** al 20-11-2026.\n- Rango de objetivos de analistas: **USD 130–185**\
+    \ al 20-11-2026.\n- Escenario bajista: **USD 130** al 20-11-2027.\n- Escenario\
+    \ alcista: **USD 185** al 20-11-2027.\n\nLos escenarios se anclan en los extremos\
+    \ del rango de objetivos de analistas y **no** constituyen una valoración intrínseca\
+    \ propia. El precio observado supera el objetivo medio del consenso en las fechas\
+    \ indicadas, pero esa diferencia no demuestra por sí sola sobrevaloración ni identifica\
+    \ un error de mercado.\n\nAOIF reporta P/E de **29,22**, EV/EBITDA de **13,47**\
+    \ y FCF yield de **0%**; el paquete no especifica la metodología ni ofrece los\
+    \ insumos necesarios para corroborar esos ratios o derivar una valoración propia.\n\
+    \n### Metodología apropiada para una investigación futura\n\nUna valoración más\
+    \ sólida requeriría:\n\n- Estimar flujos de caja normalizados y su conversión\
+    \ desde beneficios.\n- Modelar ingresos y márgenes por producto o área terapéutica.\n\
+    - Incorporar expiraciones de patentes, competencia y posibles productos sustitutos.\n\
+    - Evaluar escenarios de pipeline, aprobación y comercialización sin asumir éxito\
+    \ clínico.\n- Conciliar caja, deuda, vencimientos y coste de financiación.\n-\
+    \ Contrastar una valoración por flujos de caja con múltiplos comparables y escenarios\
+    \ de sensibilidad.\n\n## 9. Preguntas Abiertas y Agenda de Investigación\n\n1.\
+    \ ¿Qué productos, mercados y contribuciones explican el crecimiento de ingresos\
+    \ entre FY 2022 y FY 2025 y el crecimiento reportado más reciente?\n2. ¿Qué factores\
+    \ explican la caída del FCF TTM terminado el 30-09-2026?\n3. ¿Cuál es la contribución\
+    \ por producto de Entresto, Cosentyx y otros productos principales?\n4. ¿Cuál\
+    \ es la penetración y el mercado direccionable por producto, y cómo influyen las\
+    \ expiraciones de patentes, los biosimilares, los genéricos y las terapias alternativas?\n\
+    5. ¿Qué productos tienen exclusividades relevantes y cuándo vencen?\n6. ¿Cómo\
+    \ se compara la evolución de ingresos, márgenes, ROIC y generación de caja con\
+    \ la de competidores como [[ABBV]], [[AMGN]], [[AZN]], [[BMY]], [[GILD]] y [[LLY]]?\n\
+    7. ¿Cuál es la conversión de FCF sobre beneficio neto y EBITDA a lo largo del\
+    \ tiempo?\n8. ¿Cuál es la deuda neta, cómo se concilia con la caja reportada y\
+    \ cuál es el calendario de vencimientos?\n9. ¿Por qué StockAnalysis reporta una\
+    \ cobertura de intereses de 0 y qué valor resulta de verificar el cálculo con\
+    \ los estados financieros?\n10. ¿Qué evidencias respaldan la evaluación de management,\
+    \ su asignación de capital y el alineamiento de insiders?\n11. ¿Cuál es la composición\
+    \ del consejo y cómo se evalúan su independencia, experiencia e incentivos?\n\
+    12. ¿Qué supuestos y períodos sustentan el crecimiento de ingresos de 1,76%, el\
+    \ margen operativo de 33,98%, el ROIC de 19,26% y los múltiplos reportados?\n\
+    13. ¿Cuál es el precio de referencia coherente con la fecha de valoración y qué\
+    \ flujos de caja normalizados justificarían una estimación de valor intrínseco?\n\
+    \n**Conclusión de investigación:** clasificación preliminar de **investigación\
+    \ requerida**. Los datos disponibles muestran rentabilidad operativa y generación\
+    \ de FCF positivas, pero son insuficientes para validar una tesis de crecimiento\
+    \ de largo plazo o una conclusión de valoración.\n\n---\n\n## Related Companies\n\
+    \n- **Same Sector**: [[ABBV|AbbVie Inc.]], [[ABT|Abbott Laboratories]], [[AMGN|Amgen\
+    \ Inc.]], [[AZN|AstraZeneca PLC]], [[BIIB|Biogen Inc.]], [[BMY|Bristol-Myers Squibb\
+    \ Company]], [[CAH|Cardinal Health, Inc.]], [[CVS|CVS Health Corporation]], [[DHR|Danaher\
+    \ Corporation]], [[GILD|Gilead Sciences, Inc.]], [[GSK|GSK plc]], [[JNJ|Johnson\
+    \ & Johnson]], [[LLY|Eli Lilly and Company]], [[MDT|Medtronic plc]], [[MRK|Merck\
+    \ & Co., Inc.]]\n- **Same Industry**: [[ABBV|AbbVie Inc.]], [[AMGN|Amgen Inc.]],\
+    \ [[AZN|AstraZeneca PLC]], [[BIIB|Biogen Inc.]], [[BMY|Bristol-Myers Squibb Company]],\
+    \ [[GILD|Gilead Sciences, Inc.]], [[GSK|GSK plc]], [[JNJ|Johnson & Johnson]],\
+    \ [[LLY|Eli Lilly and Company]], [[MRK|Merck & Co., Inc.]]"
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": null, "field_sources": {"analyst_consensus":
     ["stockanalysis.com"], "beta_5y": ["stockanalysis.com"], "capex_history": ["stockanalysis.com"],
@@ -277,7 +484,7 @@ research_input_snapshot:
     ["stockanalysis.com"], "shares_outstanding": ["stockanalysis.com"], "short_pct_of_float":
     ["stockanalysis.com"], "short_ratio": ["stockanalysis.com"], "total_debt_history":
     ["stockanalysis.com"], "volume_avg": ["stockanalysis.com"]}, "observations": {},
-    "observed_at": "2026-11-20T20:38:02.726830+00:00", "period_end": "2026-09-30",
+    "observed_at": "2026-12-03T13:22:13.626895+00:00", "period_end": "2026-09-30",
     "sources_used": ["stockanalysis.com"]}'
   geography: ''
   insider_ownership: 0
@@ -297,7 +504,7 @@ research_input_snapshot:
     for immune thrombocytop
   revenue: 57360000000.0
   revenue_growth: 1.76
-  roic: 19.26
+  roic: 21.43
   scenario_financial_evidence:
     source_observations:
       cash_and_investments_history:
@@ -438,106 +645,105 @@ research_input_snapshot:
         unit: null
     validated_metric_observations: {}
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    185.0, "low": 130.0, "mean": 157.1, "median": 157.1, "observed_at": "2026-11-20T17:38:05.795671-03:00",
-    "sources": [{"as_of_date": "2026-11-20", "name": "stockanalysis", "observed_at":
-    "2026-11-20T17:38:05.795671-03:00", "observed_date": "2026-11-20", "target_price":
+    185.0, "low": 130.0, "mean": 157.1, "median": 157.1, "observed_at": "2026-12-03T10:22:16.805933-03:00",
+    "sources": [{"as_of_date": "2026-12-03", "name": "stockanalysis", "observed_at":
+    "2026-12-03T10:22:16.805933-03:00", "observed_date": "2026-12-03", "target_price":
     157.1, "url": "https://stockanalysis.com/stocks/nvs/forecast/"}, {"as_of_date":
-    "2026-11-20", "name": "yfinance", "observed_at": "2026-11-20T17:38:05.795671-03:00",
-    "observed_date": "2026-11-20", "target_price": 157.1, "url": "https://finance.yahoo.com/quote/NVS/"}]},
-    "current_quote": {"as_of_date": "2026-10-30", "currency": "USD", "price": 160.7899932861328,
-    "sources": [{"as_of_date": "2026-10-30", "name": "yfinance", "url": "https://finance.yahoo.com/quote/NVS/"}]}}'
+    "2026-12-03", "name": "yfinance", "observed_at": "2026-12-03T10:22:16.805933-03:00",
+    "observed_date": "2026-12-03", "target_price": 157.1, "url": "https://finance.yahoo.com/quote/NVS/"}]},
+    "current_quote": {"as_of_date": "2026-12-01", "currency": "USD", "price": 149.08999633789062,
+    "sources": [{"as_of_date": "2026-12-01", "name": "yfinance", "url": "https://finance.yahoo.com/quote/NVS/"}]}}'
   sector: Healthcare
   ticker: NVS
 research_trigger:
-  discovery_snapshot_hash: c4e2ca6254d1e0f754b211b7141a3a78a5c7e5bd0dab8aa0f7ce1455d58fb7d8
+  discovery_snapshot_hash: 2e44480c20fc5d94ab82d1faf12a21a0645e2080677fff1035e613f61b2c31b8
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: 7fe42241427e70d41bfe699dcb6562c2e495a60957c2e554de575848e2041663
+    sha256: d83374d0fdaf5e00bbff573d55e1dbb00dd0b5c6a3ec7df30fe795df85e09c83
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   trigger_type: monthly
-  triggered_at: '2026-11-20T17:38:32.694646-03:00'
+  triggered_at: '2026-12-03T10:22:43.342305-03:00'
 resumen_ejecutivo: ''
 risk_flags:
 - metric: current_ratio
-  observation: 0.88 al 2026-09-30; no cruza el umbral.
+  observation: 0,88x reportado al 2026-09-30; no está por debajo del umbral configurado.
   source: https://stockanalysis.com/stocks/NVS/statistics/
-  threshold: below 0.5
-- metric: interest_coverage
-  observation: La fuente reporta 0 al 2026-09-30; cifra potencialmente anómala y no
-    validable con el dato de gasto por intereses ausente.
-  source: https://stockanalysis.com/stocks/NVS/statistics/
-  threshold: below 2.0
-- metric: net_debt_ebitda
-  observation: No evaluable; falta EBITDA compatible entre los inputs permitidos.
-  source: https://stockanalysis.com/stocks/nvs/financials/
-  threshold: above 4.0
+  threshold: below 0.5x
 - metric: dilution_yoy_pct
-  observation: No evaluable; falta una serie comparable de acciones.
-  source: https://stockanalysis.com/stocks/NVS/statistics/
+  observation: 'No evaluable: falta historial comparable de acciones diluidas.'
   threshold: above 10%
-- metric: share_count_cagr_3y_pct
-  observation: No evaluable; el paquete no contiene una serie histórica de acciones
-    para tres años.
+- metric: interest_coverage
+  observation: 0x reportado al 2026-09-30, por debajo del umbral; requiere verificación
+    porque falta gasto por intereses.
   source: https://stockanalysis.com/stocks/NVS/statistics/
-  threshold: above 5%
+  threshold: below 2.0x
 - metric: negative_fcf_runway_months
-  observation: 'No aplica: el FCF TTM reportado es positivo al 2026-09-30.'
-  source: https://stockanalysis.com/stocks/NVS/statistics/
-  threshold: below 12 months
+  observation: No aplica al FCF TTM reportado positivo de 15.657 al 2026-09-30.
+  source: https://stockanalysis.com/stocks/NVS/financials/
+  threshold: below 12 months cuando FCF es negativo
+- metric: net_debt_ebitda
+  observation: No evaluable con los inputs y URL permitidos para calcular el ratio.
+  threshold: above 4.0x
+- metric: share_count_cagr_3y_pct
+  observation: 'No evaluable: falta historial de acciones comparable a tres años.'
+  threshold: above 5%
 scenario_analysis:
-  as_of_date: '2026-11-20'
+  as_of_date: '2026-12-03'
   currency: USD
-  horizon_date: '2027-11-20'
+  horizon_date: '2027-12-03'
   scenarios:
   - falsifiers:
-    - FCF comparable vuelve a crecer y se mantiene positivo en períodos posteriores.
-    - La deuda neta reportada deja de aumentar.
+    - Datos comparables posteriores muestran recuperación sostenida del FCF.
+    - El precio objetivo observado deja de ser una referencia comparable.
     id: BEAR
     key_assumptions:
-    - El crecimiento de FCF no se recupera desde la caída reportada de 20,02% en TTM
-      al 2026-09-30.
-    - Los ingresos no compensan el deterioro de caja y deuda observado.
-    rationale: Ancla en el extremo bajo del rango de objetivos de analistas observado
-      al 2026-11-20, no valoración intrínseca propia. Representa un resultado adverso
-      plausible si la caída del FCF TTM persiste y la deuda neta reportada continúa
-      aumentando.
+    - El FCF TTM reportado no recupera el nivel de FY 2025.
+    - El precio converge al extremo bajo del rango de analistas observado, no a una
+      valoración intrínseca calculada.
+    rationale: 'Ancla observada: extremo bajo del rango de objetivos de analistas.
+      Es un resultado adverso plausible si la caída reportada del FCF TTM persiste
+      y el mercado mantiene presión sobre las expectativas; el paquete no cuantifica
+      esos efectos.'
     sources:
-    - as_of_date: '2026-09-30'
-      name: stockanalysis
-      url: https://stockanalysis.com/stocks/nvs/financials/
-    - as_of_date: '2026-11-20'
+    - as_of_date: '2026-12-03'
       name: stockanalysis
       url: https://stockanalysis.com/stocks/nvs/forecast/
+    - as_of_date: '2026-12-03'
+      name: Stockanalysis financials
+      url: https://stockanalysis.com/stocks/nvs/financials/
     target_price: 130
   - falsifiers:
-    - Ingresos comparables se contraen en períodos posteriores.
-    - FCF continúa cayendo y la deuda neta reportada sigue aumentando.
+    - Datos comparables posteriores confirman deterioro sostenido de ingresos, margen
+      bruto o FCF.
+    - El precio objetivo observado deja de ser una referencia comparable.
     id: BULL
     key_assumptions:
-    - Los ingresos continúan creciendo desde los 56.674 millones de FY 2025.
-    - El FCF TTM se recupera desde los 15.657 millones reportados al 2026-09-30.
-    rationale: Ancla en el extremo alto del rango de objetivos de analistas observado
-      al 2026-11-20, no valoración intrínseca propia. Representa un resultado favorable
-      si el crecimiento de ingresos continúa y la generación de FCF se recupera, aunque
-      el paquete no acredita pipeline, penetración ni retornos sobre capital.
+    - Los ingresos y el margen bruto mantienen una evolución favorable en datos comparables
+      futuros.
+    - El precio converge al extremo alto del rango de analistas observado, no a una
+      valoración intrínseca calculada.
+    rationale: 'Ancla observada: extremo alto del rango de objetivos de analistas.
+      Es un resultado favorable plausible si se sostienen el crecimiento de ingresos
+      y el margen bruto reportados y mejora el FCF; el paquete no demuestra que esos
+      supuestos vayan a materializarse.'
     sources:
-    - as_of_date: '2026-09-30'
-      name: stockanalysis
-      url: https://stockanalysis.com/stocks/nvs/financials/
-    - as_of_date: '2026-11-20'
+    - as_of_date: '2026-12-03'
       name: stockanalysis
       url: https://stockanalysis.com/stocks/nvs/forecast/
+    - as_of_date: '2026-12-03'
+      name: Stockanalysis financials
+      url: https://stockanalysis.com/stocks/nvs/financials/
     target_price: 185
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 54
+score_general: 55
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-11-20T17:38:05.795671-03:00'
+  calculado_at: '2026-12-03T10:22:16.805933-03:00'
   fuentes:
     stockanalysis: 157.1
     yfinance: 157.1
@@ -545,25 +751,24 @@ target_consensus:
   n_fuentes: 2
   promedio: 157.1
   source_references:
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-03'
     name: stockanalysis
-    observed_at: '2026-11-20T17:38:05.795671-03:00'
-    observed_date: '2026-11-20'
+    observed_at: '2026-12-03T10:22:16.805933-03:00'
+    observed_date: '2026-12-03'
     target_price: 157.1
     url: https://stockanalysis.com/stocks/nvs/forecast/
-  - as_of_date: '2026-11-20'
+  - as_of_date: '2026-12-03'
     name: yfinance
-    observed_at: '2026-11-20T17:38:05.795671-03:00'
-    observed_date: '2026-11-20'
+    observed_at: '2026-12-03T10:22:16.805933-03:00'
+    observed_date: '2026-12-03'
     target_price: 157.1
     url: https://finance.yahoo.com/quote/NVS/
   target_high: 185.0
   target_low: 130.0
-tesis_inversion: La evidencia disponible muestra ingresos y FCF positivos, margen
-  bruto elevado y crecimiento de ingresos frente a FY 2022; sin embargo, el FCF TTM
-  cae frente al período comparable reportado y la deuda neta reportada aumenta. La
-  tesis de crecimiento depende de sostener el crecimiento de productos y reinversión
-  rentable, pero el paquete no permite medir penetración, retornos sobre capital ni
-  ventaja competitiva de forma concluyente.
+tesis_inversion: Novartis presenta crecimiento de ingresos entre FY 2022 y FY 2025
+  y un margen bruto TTM reportado superior al 75%; sin embargo, el FCF TTM reportado
+  disminuyó frente al FY 2025 y la deuda neta reportada aumentó. La evidencia disponible
+  no permite validar penetración de mercado, retornos sobre capital, persistencia
+  de crecimiento ni ventajas competitivas específicas.
 ticker: NVS
 version: '3.0'

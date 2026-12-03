@@ -1,0 +1,36 @@
+confidence: LOW
+engine: ResearchWorker
+findings:
+- 'Classification: Research requerida; evidencia fundamental incompleta para validar
+  una tesis de multibagger'
+- 'Market error: No validado con la evidencia disponible.'
+- 'Thesis: La hipótesis a investigar es que el crecimiento histórico de ingresos y
+  beneficio neto de Mizuho pueda sostenerse en sus negocios financieros; la evidencia
+  disponible no permite confirmar el mecanismo'
+generated_at: '2026-12-03T10:22:12.092057-03:00'
+id: ass-211fe572
+recommendation: REVIEW
+risks:
+- fuente:
+    name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/mfg/financials/
+  periodo: FY 2022–FY 2026, períodos terminados entre 2022-03-31 y 2026-03-31
+  riesgo: 'La historia de flujo de caja libre es volátil: StockAnalysis reporta FCF
+    negativo en FY 2024, FY 2025 y FY 2026, pero positivo en FY 2022 y FY 2023; no
+    se proporciona una serie comparable de capital regulatorio.'
+- fuente:
+    name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/MFG/statistics/
+  periodo: Período reportado al 2026-09-30
+  riesgo: Los indicadores de ratio corriente y cobertura de intereses aparecen como
+    0 en las estadísticas del proveedor; su significado y aplicabilidad a una entidad
+    bancaria no están aclarados en el paquete.
+- fuente:
+    name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/MFG/statistics/
+  periodo: Período reportado al 2026-09-30
+  riesgo: El paquete no proporciona series fechadas de acciones diluidas ni EBITDA
+    reportado; no se pueden validar dilución ni apalancamiento deuda/EBITDA.
+score: 45
+status: COMPLETED
+version: '3.0'

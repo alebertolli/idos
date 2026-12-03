@@ -7,7 +7,7 @@ calidad_evidencia:
   - ¿La señal persistirá hasta el próximo rebalanceo?
 catalizadores_previos: &id001
 - descripcion: Persistencia del ranking relativo hasta el próximo rebalanceo
-  generated_at: '2026-12-01T18:44:51.037093-03:00'
+  generated_at: '2026-12-02T05:32:49.660343-03:00'
   horizonte: corto
   impacto: alto
   nivel_confianza: ''
@@ -54,7 +54,7 @@ error_mercado:
   hipotesis_contraria: La persistencia del momentum puede romperse antes del próximo
     rebalanceo.
   razonamiento: La señal cuantitativa y sus límites son la evidencia primaria.
-generated_at: '2026-12-02T05:32:49.660343-03:00'
+generated_at: '2026-12-03T10:10:51.879837-03:00'
 integridad_tesis:
   reason: Señal dentro del rango configurado.
   thesis_active: true
@@ -82,7 +82,7 @@ prompt_inputs:
   ticker: XLE
 ratios_investigados: []
 research_input_snapshot:
-  analysis_as_of_date: '2026-12-02'
+  analysis_as_of_date: '2026-12-03'
   business_model: 'In seeking to track the performance of the index, the fund employs
     a replication strategy. It generally invests substantially all, but at least 95%,
     of its total assets in the securities comprising the index. The index includes
@@ -128,16 +128,16 @@ research_trigger:
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: 48e449a0b8cabbd6b926a0383b98b1cb9112b37f62702f57153fc19c8f3444ee
+    sha256: e38411475d631ed1dc9eb7c9debe8006cfc72d6de21a24f22ccccf7a70ca6ea7
   strategy_id: MOMENTUM_ETF
   strategy_version: '1.0'
   trigger_type: monthly
-  triggered_at: '2026-12-02T05:32:49.660343-03:00'
+  triggered_at: '2026-12-03T10:10:51.879837-03:00'
 resumen_ejecutivo: Momentum mensual 1.21; rango configurado 0.6–2.7; índice descriptivo
   45/100. Riesgo y probabilidad no evaluados.
 risk_flags: []
 scenario_analysis:
-  as_of_date: '2026-12-02'
+  as_of_date: '2026-12-03'
   currency: USD
   horizon_date: '2027-01-01'
   quantification_status: not_calibrated

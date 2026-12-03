@@ -1,214 +1,216 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: La ratio de eficiencia acumulada de 2027 no mejora frente al mismo
-      periodo de 2026.
+  - condition: Los ingresos totales reportados de 2027 crecen menos del 3% frente
+      a 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La ratio empeora en 1,0 punto porcentual o más.
+  - condition: Los ingresos a tipos de cambio constantes de 2027 no superan los de
+      2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La mejora depende principalmente de partidas extraordinarias y no de
-      ingresos recurrentes o control de costes.
+  - condition: El crecimiento reportado se explica principalmente por partidas extraordinarias
+      y no se observa crecimiento comparable en la actividad ordinaria.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La ratio de eficiencia acumulada de 2027 no mejora frente al mismo periodo de
-    2026.
-  - La ratio empeora en 1,0 punto porcentual o más.
-  - La mejora depende principalmente de partidas extraordinarias y no de ingresos
-    recurrentes o control de costes.
+  - Los ingresos totales reportados de 2027 crecen menos del 3% frente a 2026.
+  - Los ingresos a tipos de cambio constantes de 2027 no superan los de 2026.
+  - El crecimiento reportado se explica principalmente por partidas extraordinarias
+    y no se observa crecimiento comparable en la actividad ordinaria.
   horizon: medio
   id: H1-OPP-MB-SAN
   opportunity_id: OPP-MB-SAN
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-02-29'
-    expected: -1.0
+    deadline: '2028-02-28'
+    expected: 3.0
     met: null
-    metric: Variación interanual de la ratio de eficiencia
-    prediction: En los resultados acumulados publicados para el ejercicio 2027, la
-      ratio de eficiencia será al menos 1,0 punto porcentual inferior a la del mismo
-      periodo de 2026.
-    unit: puntos porcentuales como mínimo
-  priority: important
+    metric: Variación interanual de ingresos totales reportados en 2027 frente a 2026
+    prediction: En el ejercicio 2027, los ingresos totales reportados aumentarán al
+      menos un 3% frente a 2026, y los ingresos a tipos de cambio constantes también
+      crecerán frente a 2026.
+    unit: '% mínimo'
+  priority: critical
   probability: 0.5
-  rationale: Una mejora de ingresos recurrentes sin un crecimiento equivalente de
-    los gastos reduce la ratio de eficiencia y puede respaldar la rentabilidad. La
-    tesis requiere comprobar esta mejora frente a los últimos resultados publicados
-    disponibles al 2026-11-21; no se presupone un dato base no proporcionado.
-  review_trigger: Dejar de creerla si, en los resultados del primer semestre de 2027,
-    la ratio de eficiencia acumulada empeora al menos 1,0 punto porcentual interanual
-    y la dirección no identifica medidas cuantificadas que reviertan esa tendencia
-    antes del cierre de 2027.
+  rationale: El ingreso TTM supera el FY 2025 y la tesis plantea una trayectoria creciente
+    de ingresos y beneficio neto. Sin embargo, la información disponible no identifica
+    cuánto del crecimiento procede de volúmenes, precios, comisiones, divisas o elementos
+    no recurrentes. La hipótesis exige que las divulgaciones de 2027 permitan observar
+    crecimiento también en términos comparables.
+  review_trigger: Dejar de creerla si los resultados anuales de 2027, publicados previsiblemente
+    antes del 2028-02-28, muestran crecimiento de ingresos reportados inferior al
+    3% frente a 2026 o ausencia de crecimiento a tipos de cambio constantes.
   secondary_hypotheses: []
-  statement: Santander mejorará su eficiencia operativa si mantiene el crecimiento
-    de ingresos y contiene el aumento de costes.
+  statement: El crecimiento de los ingresos de Banco Santander continuará durante
+    2027, apoyado por la expansión de la actividad bancaria y no únicamente por efectos
+    de tipo de cambio o partidas extraordinarias.
   status: ACTIVE
   ticker: SAN
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: Los depósitos de clientes al cierre de 2027 crecen menos del 3,0% frente
-      al cierre de 2026 o disminuyen.
+  - condition: El beneficio neto atribuible de 2027 crece menos del 5% frente a 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El LCR informado cae por debajo del 100%.
+  - condition: El beneficio neto atribuible de 2027 disminuye frente a 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El crecimiento de depósitos se obtiene a costa de un aumento tal del
-      coste de financiación que la entidad informa de un deterioro material de su
-      margen de intereses.
+  - condition: El crecimiento del beneficio depende de ganancias extraordinarias que,
+      excluidas, dejan el beneficio subyacente sin crecimiento.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Los depósitos de clientes al cierre de 2027 crecen menos del 3,0% frente al cierre
-    de 2026 o disminuyen.
-  - El LCR informado cae por debajo del 100%.
-  - El crecimiento de depósitos se obtiene a costa de un aumento tal del coste de
-    financiación que la entidad informa de un deterioro material de su margen de intereses.
+  - El beneficio neto atribuible de 2027 crece menos del 5% frente a 2026.
+  - El beneficio neto atribuible de 2027 disminuye frente a 2026.
+  - El crecimiento del beneficio depende de ganancias extraordinarias que, excluidas,
+    dejan el beneficio subyacente sin crecimiento.
   horizon: medio
   id: H2-OPP-MB-SAN
   opportunity_id: OPP-MB-SAN
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-02-29'
-    expected: 3.0
+    deadline: '2028-02-28'
+    expected: 5.0
     met: null
-    metric: Crecimiento interanual de depósitos de clientes al cierre de 2027
-    prediction: En los resultados del ejercicio 2027, los depósitos de clientes serán
-      al menos un 3,0% superiores a los del ejercicio 2026 y el LCR informado será
-      igual o superior al 100%.
-    unit: porcentaje como mínimo; LCR igual o superior al 100%
+    metric: Variación interanual del beneficio neto atribuible en 2027 frente a 2026
+    prediction: El beneficio neto atribuible de 2027 será al menos un 5% superior
+      al de 2026, calculado sobre cifras publicadas comparables y excluyendo únicamente
+      ajustes de comparabilidad explícitamente identificados por el banco.
+    unit: '% mínimo'
   priority: critical
   probability: 0.5
-  rationale: Para un banco, la evolución de depósitos y los indicadores regulatorios
-    de liquidez son medidas más observables que el flujo de caja corporativo convencional.
-    Una base de depósitos creciente y un LCR holgadamente superior al mínimo reducirían
-    la percepción de riesgo de financiación, aunque no eliminarían los riesgos de
-    volatilidad.
-  review_trigger: Dejar de creerla si una publicación oficial informa un LCR inferior
-    al 100%, o si los depósitos de clientes registran una caída interanual en dos
-    publicaciones trimestrales consecutivas de 2027.
-  secondary_hypotheses: []
-  statement: La posición de liquidez de Santander se mantendrá por encima del mínimo
-    regulatorio mientras su base de depósitos de clientes crece.
+  rationale: La tesis identifica una trayectoria reportada de beneficio neto que podría
+    estar infravalorada si se sostiene, pero no acredita todavía la conversión de
+    ingresos en beneficios ni la persistencia de los factores que la impulsan. La
+    prueba relevante es el crecimiento interanual del beneficio neto atribuible, acompañado
+    de información sobre costes y coste del riesgo.
+  review_trigger: Dejar de creerla si la publicación de los resultados anuales de
+    2027 muestra un crecimiento del beneficio neto atribuible inferior al 5% frente
+    a 2026, o si el avance depende de partidas extraordinarias no recurrentes.
+  secondary_hypotheses:
+  - H1-OPP-MB-SAN
+  statement: El crecimiento de ingresos se traducirá en crecimiento del beneficio
+    neto atribuible durante 2027, en lugar de quedar absorbido por mayores costes,
+    provisiones o impuestos.
   status: ACTIVE
   ticker: SAN
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de SAN iguala o queda por debajo de la del EURO
-      STOXX Banks durante el periodo.
+  - condition: La RoTE de 2027 es inferior al 15%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La rentabilidad relativa de SAN es inferior en 8 puntos porcentuales
-      o más.
+  - condition: La RoTE de 2027 cae más de un punto porcentual frente a 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La supuesta mejora de valoración coincide con un deterioro material
-      de la liquidez o de la calidad crediticia.
+  - condition: El banco no ofrece información suficiente para reconciliar la RoTE
+      reportada con beneficio y capital tangible, impidiendo verificar la comparación.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de SAN iguala o queda por debajo de la del EURO STOXX Banks
-    durante el periodo.
-  - La rentabilidad relativa de SAN es inferior en 8 puntos porcentuales o más.
-  - La supuesta mejora de valoración coincide con un deterioro material de la liquidez
-    o de la calidad crediticia.
+  - La RoTE de 2027 es inferior al 15%.
+  - La RoTE de 2027 cae más de un punto porcentual frente a 2026.
+  - El banco no ofrece información suficiente para reconciliar la RoTE reportada con
+    beneficio y capital tangible, impidiendo verificar la comparación.
   horizon: medio
   id: H3-OPP-MB-SAN
   opportunity_id: OPP-MB-SAN
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-21'
-    expected: 8.0
+    deadline: '2028-02-28'
+    expected: 15.0
     met: null
-    metric: Rentabilidad total relativa de SAN frente al EURO STOXX Banks
-    prediction: Entre el 2026-11-21 y el 2027-11-21, la rentabilidad total de SAN,
-      incluidos dividendos, superará en al menos 8 puntos porcentuales la rentabilidad
-      total del índice EURO STOXX Banks.
-    unit: puntos porcentuales de exceso de rentabilidad
+    metric: RoTE reportada de 2027
+    prediction: La RoTE reportada para 2027 será de al menos el 15%, según la definición
+      del banco, y no quedará más de un punto porcentual por debajo de la RoTE reportada
+      para 2026.
+    unit: '% mínimo'
   priority: important
   probability: 0.5
-  rationale: Si los resultados confirman una mejora de eficiencia y se mantiene la
-    liquidez, los inversores podrían reducir el descuento asociado a la volatilidad
-    y al riesgo de financiación. Esta hipótesis se evalúa mediante rentabilidad relativa,
-    no mediante una afirmación no verificable sobre el valor intrínseco.
-  review_trigger: Dejar de creerla si, al 2027-06-30, SAN acumula una rentabilidad
-    total inferior a la del EURO STOXX Banks en al menos 8 puntos porcentuales y los
-    resultados publicados no muestran mejora en la ratio de eficiencia ni estabilidad
-    de depósitos.
+  rationale: La tesis señala que todavía no están verificados los retornos incrementales
+    ni la rentabilidad del crecimiento. La rentabilidad sobre capital tangible (RoTE),
+    junto con la evolución del capital tangible y las explicaciones sobre asignación
+    de capital, permite contrastar si los beneficios se convierten en una rentabilidad
+    adecuada para un banco y si esta se mantiene.
+  review_trigger: Dejar de creerla si los resultados anuales de 2027 muestran una
+    RoTE inferior al 15% o una caída superior a un punto porcentual frente a 2026.
   secondary_hypotheses:
   - H1-OPP-MB-SAN
   - H2-OPP-MB-SAN
-  statement: La cotización de Santander superará a la de los bancos europeos si los
-    avances operativos y de liquidez reducen la prima de riesgo que el mercado asigna
-    a la entidad.
+  statement: Santander sostendrá una rentabilidad sobre el capital tangible que indique
+    que el crecimiento de beneficios genera retornos adecuados, y no solo mayor escala.
   status: ACTIVE
   ticker: SAN
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La ratio CET1 fully loaded al cierre de 2027 es inferior a la del cierre
-      de 2026.
+  - condition: La rentabilidad total de SAN no supera la del STOXX Europe 600 Banks
+      en al menos 5 puntos porcentuales durante el periodo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El aumento es inferior a 20 puntos básicos.
+  - condition: La rentabilidad total de SAN es inferior a la del índice sectorial
+      durante el periodo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La ratio cae por debajo del requerimiento regulatorio aplicable comunicado
-      por la entidad o el supervisor.
+  - condition: No es posible calcular una comparación consistente incluyendo dividendos
+      para ambas inversiones.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La ratio CET1 fully loaded al cierre de 2027 es inferior a la del cierre de 2026.
-  - El aumento es inferior a 20 puntos básicos.
-  - La ratio cae por debajo del requerimiento regulatorio aplicable comunicado por
-    la entidad o el supervisor.
+  - La rentabilidad total de SAN no supera la del STOXX Europe 600 Banks en al menos
+    5 puntos porcentuales durante el periodo.
+  - La rentabilidad total de SAN es inferior a la del índice sectorial durante el
+    periodo.
+  - No es posible calcular una comparación consistente incluyendo dividendos para
+    ambas inversiones.
   horizon: medio
   id: H4-OPP-MB-SAN
   opportunity_id: OPP-MB-SAN
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-02-29'
-    expected: 20.0
+    deadline: '2027-12-03'
+    expected: 5.0
     met: null
-    metric: Variación de CET1 fully loaded entre cierre de 2026 y cierre de 2027
-    prediction: La ratio CET1 fully loaded al cierre de 2027 será al menos 20 puntos
-      básicos superior a la del cierre de 2026.
-    unit: puntos básicos como mínimo
+    metric: Rentabilidad total de SAN menos rentabilidad total del STOXX Europe 600
+      Banks
+    prediction: Entre el cierre del 2026-12-03 y el cierre del 2027-12-03, la rentabilidad
+      total de SAN, incluidos dividendos, superará en al menos 5 puntos porcentuales
+      la rentabilidad total del índice STOXX Europe 600 Banks.
+    unit: puntos porcentuales mínimo
   priority: important
   probability: 0.5
-  rationale: La generación orgánica de capital y una gestión disciplinada de activos
-    y distribuciones pueden aumentar el colchón de solvencia. La hipótesis se contrasta
-    con la ratio CET1 fully loaded, usando como referencia el último dato publicado
-    disponible al 2026-11-21.
-  review_trigger: Dejar de creerla si una publicación oficial de 2027 informa una
-    caída interanual de al menos 20 puntos básicos en CET1 fully loaded y la entidad
-    atribuye el descenso a pérdidas, deterioro crediticio o consumo de capital no
-    compensado.
+  rationale: 'El crecimiento sostenido de ingresos y beneficios, acompañado de una
+    RoTE estable, podría reducir la incertidumbre sobre la calidad del crecimiento
+    y respaldar una mejor valoración relativa. Esta hipótesis de mercado es independiente
+    de que el precio ya incorpore esas expectativas: se contrasta comparando la rentabilidad
+    total de SAN con la de un índice sectorial definido de antemano.'
+  review_trigger: Dejar de creerla el 2027-12-03 si la rentabilidad total acumulada
+    de SAN queda menos de 5 puntos porcentuales por encima de la del STOXX Europe
+    600 Banks.
   secondary_hypotheses:
+  - H1-OPP-MB-SAN
   - H2-OPP-MB-SAN
-  statement: Santander preservará su solvencia y aumentará moderadamente su ratio
-    CET1, reduciendo el riesgo de que las presiones de liquidez se traduzcan en una
-    necesidad de reforzar capital.
+  - H3-OPP-MB-SAN
+  statement: Si se cumplen las hipótesis de crecimiento y rentabilidad, la acción
+    SAN ofrecerá una rentabilidad total superior a la del sector bancario europeo
+    durante los doce meses siguientes al corte.
   status: ACTIVE
   ticker: SAN
   version: 1
