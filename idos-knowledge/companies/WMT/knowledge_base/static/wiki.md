@@ -2,161 +2,143 @@
 
 ## 1. Visión General de la Compañía
 
-Walmart Inc. es un operador global de comercio minorista y mayorista que combina tiendas físicas, clubes mayoristas y canales de comercio electrónico. Vende principalmente alimentos, productos de consumo diario y mercancías generales; complementa estas ventas con membresías, publicidad, servicios financieros y pagos.
+Walmart Inc. es un operador minorista y mayorista que combina tiendas físicas, clubes mayoristas y canales digitales. Su modelo consiste en adquirir productos de proveedores a escala, gestionar abastecimiento, logística, centros de distribución e inventario, y venderlos a hogares y clientes omnicanal.
 
-Su modelo utiliza la escala de compras y distribución para negociar con proveedores y abastecer tiendas, clubes, sitios web y aplicaciones. La información disponible describe una operación omnicanal, pero no especifica con suficiente detalle la distribución de ingresos por segmento o geografía.
+La oferta incluye comestibles y productos de consumo diario, así como productos y servicios de salud, farmacia, óptica y bienestar. Los datos disponibles describen a la compañía como operador global, pero no detallan sus mercados geográficos ni la contribución de cada uno.
 
-**Fuentes de esta entrada:** análisis de negocio y datos financieros suministrados en AOIF y DDD, fechados al 30 de noviembre de 2026 cuando se indica. Las métricas financieras y de valoración se presentan como cifras reportadas por esos análisis, no como verificación independiente.
+El comercio minorista es una industria madura y competitiva, caracterizada por márgenes estrechos y presión de precios. Entre sus comparables sectoriales se encuentran [[COST]] y [[TGT]]; otros vínculos relevantes dentro del sector de consumo incluyen [[PG]], [[KO]] y [[CL]].
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
 ### Drivers de ingresos
 
-- Venta de alimentos y productos básicos, que puede impulsar compras frecuentes.
-- Venta de artículos para el hogar, ropa, electrónica y productos de temporada.
-- Ventas en clubes mayoristas y membresías de Sam’s Club.
-- Comercio electrónico y servicios asociados, incluidos publicidad, servicios financieros y pagos.
+Los principales impulsores identificados son:
 
-### Ventajas competitivas y dinámica del sector
+- Tráfico de clientes y frecuencia de compra.
+- Ventas comparables y valor promedio de la cesta.
+- Crecimiento del comercio electrónico y de la integración entre canales físicos y digitales.
 
-El análisis AOIF caracteriza a Walmart como líder competitivo y atribuye su posible ventaja a la escala de compras y distribución, la densidad de tiendas, el reconocimiento de marca y una propuesta centrada en precios bajos. La integración de tiendas y canales digitales puede reforzar la conveniencia y el alcance, aunque exige inversión y ejecución continuas.
+### Ventajas competitivas
 
-La industria se describe como intensamente competitiva y de bajo margen. Walmart compite con discounters, supermercados, clubes mayoristas y plataformas de comercio electrónico. Entre los pares o compañías del sector presentes en la base de conocimiento figuran [[COST]] y [[TGT]]. La evidencia suministrada no compara cuantitativamente a Walmart con ellos.
+El análisis aportado describe una posición de liderazgo y un moat amplio, sustentados cualitativamente en:
 
-**Evaluación de la fuente:** AOIF califica el moat como «amplio», pero también advierte que sus ventajas no son incondicionales y dependen de la ejecución logística, los precios, la disponibilidad de inventario y la integración digital. Es una valoración analítica, no un hecho financiero verificable por sí mismo.
+- Escala de compra y distribución.
+- Densidad de la red de tiendas.
+- Reconocimiento de marca y amplitud de surtido.
+- Integración de tiendas y comercio electrónico.
+- Propuesta de precios competitiva.
+
+Estas ventajas no están cuantificadas con series comparables de participación de mercado, costos o retención de clientes. La amplitud del moat debe entenderse, por tanto, como una evaluación cualitativa del material de investigación.
+
+### Dinámica competitiva
+
+La compañía enfrenta competencia intensa en precios, además de presión por la expansión del comercio electrónico y por los costos laborales, logísticos, tecnológicos y de cumplimiento. La escala puede favorecer la eficiencia, pero no elimina el riesgo de que la competencia o los costos compriman los márgenes. [[COST]] y [[TGT]] son referencias de compañías relacionadas para comparar estrategias minoristas y presiones competitivas.
 
 ## 3. Perfil Financiero
 
-Las cifras siguientes proceden de los análisis facilitados. No se adjuntaron estados financieros completos ni series históricas comparables; por tanto, no permiten reconstruir de manera independiente las tendencias.
+Las cifras siguientes proceden de los análisis suministrados. No se aportan estados financieros detallados ni periodos comparables para todas las métricas; por ello, no deben interpretarse como una serie temporal completa.
 
-| Métrica | Valor reportado | Periodo / contexto | Fuente y limitación |
+| Métrica | Dato reportado | Periodo / referencia | Observación |
 |---|---:|---|---|
-| Crecimiento de ingresos | 5,99% | Sin periodo especificado en AOIF | AOIF; no se proporciona serie temporal |
-| CAGR de ingresos a 3 años | ~6,8% | Afirmación de DDD | DDD; la métrica aparece como no disponible en la sección de ratios por falta de referencias explícitas a los datos de entrada |
-| Margen operativo | 4,45% | Sin periodo especificado | AOIF |
-| ROIC | 15,29% | Sin periodo especificado | AOIF |
-| Crecimiento del FCF | -15,4% | TTM, cierre indicado 2026-10-31 | DDD; dato de StockAnalysis |
-| FCF / conversión de FCF | No establecido | — | AOIF indica que faltan flujo operativo y capex; DDD marca la conversión como no disponible |
-| FCF yield | 0 | Métrica presentada en el análisis de valoración | AOIF; no basta para evaluar conversión o calidad del flujo de caja |
-| P/E | 49,62 | Sin fecha de observación especificada | AOIF |
-| EV/EBITDA | 22,5 | Sin fecha de observación especificada | AOIF |
-| Cobertura de intereses | 0x | Reportada como señal de riesgo | DDD; no se aportan cálculo, componentes ni contexto para validarla |
-| Dilución interanual | No disponible | — | DDD indica que no se pudo evaluar |
+| Crecimiento de ingresos | 5,99% | Sin periodo precisado en el análisis AOIF | No se suministra una serie que permita confirmar la tendencia. |
+| CAGR de ingresos a 3 años | No disponible | Periodo terminado el 31-10-2026 | Se descartó su cálculo por falta de referencias explícitas a los inputs de evidencia. [StockAnalysis: estadísticas](https://stockanalysis.com/stocks/WMT/statistics/) · [financieros](https://stockanalysis.com/stocks/wmt/financials/) |
+| Margen operativo | 4,07% | Sin periodo precisado en el análisis AOIF | Dato reportado; sin serie comparativa. |
+| Margen bruto | 24,92% | Sin periodo precisado en el análisis DDD | Descrito como estable; requiere seguimiento. |
+| ROIC | 15,29% | Sin periodo precisado en el análisis AOIF | Dato reportado; no se aportan supuestos ni cálculo detallado. |
+| Crecimiento del FCF | −15,4% | TTM; periodo indicado hasta el 31-10-2026 | Descenso reportado por StockAnalysis. [Financieros de StockAnalysis](https://stockanalysis.com/stocks/wmt/financials/) |
+| Conversión de FCF | Aproximadamente 61,9% | Supuesto del escenario BASE | No se proporciona una serie temporal verificable. |
+| Current ratio | 0,81 | Sin periodo precisado | DDD lo califica como liquidez adecuada; la cifra por sí sola no permite corroborar esa conclusión. |
+| Cobertura de intereses | 0 | Sin periodo precisado | Señalada como inferior al umbral de 2,0; definición y cálculo no especificados. |
+| Volatilidad a 90 días | 27,13% | Sin fecha de medición adicional | Indicador de sensibilidad del precio, según DDD. |
+| PER | 48,35 | Fecha de referencia no precisada | Múltiplo reportado por AOIF; no se aporta cálculo independiente. |
+| EV/EBITDA | 23,37 | Fecha de referencia no precisada | Múltiplo reportado por AOIF. |
+| FCF yield | 0 | Fecha de referencia no precisada | Dato reportado por AOIF; su método de cálculo no se detalla. |
 
-**Fuente enlazada para las métricas de DDD:** [StockAnalysis — datos financieros de WMT](https://stockanalysis.com/stocks/wmt/financials/) y [StockAnalysis — estadísticas de WMT](https://stockanalysis.com/stocks/WMT/statistics/). DDD fecha sus ratios al 31 de octubre de 2026.
-
-### Tendencia y estructura financiera
-
-AOIF describe la tendencia como estable y señala crecimiento de ingresos junto con un margen operativo reducido, algo que atribuye al carácter del comercio minorista de gran escala. DDD caracteriza el balance como sólido, con alta liquidez y deuda manejable, pero también identifica una cobertura de intereses de 0x como alerta. La evidencia suministrada no permite conciliar estas dos observaciones ni verificar la cobertura.
-
-El FCF requiere especial seguimiento: DDD reporta una caída interanual TTM de 15,4%, mientras AOIF señala que no dispone de los datos necesarios para calcular la conversión ni estimar rigurosamente el valor intrínseco.
+**Estructura de capital:** DDD describe la deuda neta como alta, pero no aporta cifras de deuda bruta, efectivo, vencimientos ni deuda neta. También reporta cobertura de intereses igual a cero. Sin definición, desglose financiero y conciliación con los estados financieros, la magnitud de estos riesgos no puede verificarse de forma independiente.
 
 ## 4. Management y Gobierno Corporativo
 
-AOIF califica la calidad del management como buena y el alineamiento de insiders como fuerte. También observa ejecución sostenida en la escala operativa y el desarrollo de capacidades omnicanal.
+La evaluación cualitativa suministrada califica la calidad del management como buena y la asignación de capital como creadora de valor, con alineamiento de insiders moderado. El propio análisis advierte que no contiene datos detallados sobre compensación, compras de insiders ni retornos de decisiones individuales de inversión.
 
-La evaluación de asignación de capital es neutral: no se proporcionaron datos específicos sobre compensación, recompras, adquisiciones ni retornos de inversión suficientes para concluir si la asignación crea o destruye valor. AOIF menciona la participación de la familia Walton, pero el texto está truncado y no contiene una cifra de propiedad.
-
-| Aspecto | Información disponible | Limitación |
-|---|---|---|
-| Calidad del liderazgo | Calificada como buena por AOIF | No se aportan criterios ni métricas de ejecución detalladas |
-| Alineamiento de insiders | Calificado como fuerte por AOIF | Sin porcentaje de propiedad ni desglose |
-| Asignación de capital | Neutral según AOIF | Faltan datos sobre recompras, adquisiciones, compensación y retornos de inversión |
-| Composición del board | No informada | Requiere investigación adicional |
-| Compensación ejecutiva | No informada | Requiere investigación adicional |
+No se aportaron nombres o evaluación del equipo directivo, porcentaje de propiedad de insiders, estructura de incentivos ni composición del consejo de administración. Por ello, no es posible valorar de forma específica la independencia del board, la alineación económica de los directivos o la calidad de los mecanismos de supervisión.
 
 ## 5. Tesis de Inversión
 
-### Caso alcista
+La tesis favorable se apoya en la combinación de liderazgo minorista, escala de compra y distribución, una propuesta de precios competitiva y una red de canales físicos y digitales. Si estas ventajas permiten sostener tráfico, ventas comparables y crecimiento del comercio electrónico, Walmart podría mantener un crecimiento moderado y defender su posición competitiva.
 
-1. **Escala y propuesta de valor:** la escala de compras y distribución puede respaldar precios competitivos, eficiencia logística y disponibilidad de productos. AOIF identifica estas características como fuentes potenciales de ventaja.
-2. **Alcance omnicanal:** la combinación de tiendas, clubes, comercio electrónico, publicidad y servicios digitales ofrece varias vías de crecimiento. La mejora de la plataforma de e-commerce figura entre los catalizadores identificados por DDD.
-3. **Crecimiento de ingresos y retornos:** AOIF reporta crecimiento de ingresos de 5,99% y ROIC de 15,29%; DDD estima un CAGR de ingresos cercano al 6,8% en tres años. Estas cifras sugieren actividad de crecimiento, aunque no se dispone de series comparables para validar su persistencia.
-4. **Potencial de mejora operativa:** una mejor productividad logística y control de costos podrían contribuir a aliviar la presión sobre márgenes y FCF. DDD plantea esta posibilidad como parte de la hipótesis de revalorización, no como un resultado confirmado.
-5. **Balance:** DDD describe alta liquidez y deuda manejable. Esta caracterización es favorable, pero debe contrastarse con la alerta no conciliada de cobertura de intereses de 0x.
+La investigación reporta crecimiento de ingresos de 5,99%, margen operativo de 4,07% y ROIC de 15,29%, aunque no aporta periodos comparables ni suficientes detalles para verificar las tendencias. El margen bruto reportado es de 24,92%, descrito como estable.
 
-**Síntesis:** la tesis favorable depende de que Walmart mantenga el crecimiento y traduzca escala y capacidades digitales en mejores márgenes y generación de caja. El análisis suministrado no demuestra que esa mejora ya se haya producido.
+Los catalizadores potenciales identificados son la expansión del comercio electrónico y las eficiencias operativas. Estas últimas podrían contribuir a proteger o mejorar márgenes, pero no se detallan iniciativas concretas ni ahorros cuantificados.
+
+La evidencia disponible respalda una tesis de negocio defensivo y de posición competitiva fuerte, pero no demuestra por sí sola que la acción tenga un margen de seguridad adecuado. AOIF considera insuficiente ese margen con la información disponible, dados los múltiplos reportados y la ausencia de una estimación independiente del valor intrínseco.
 
 ## 6. Riesgos y Contra-Tesis
 
-### Caso bajista y riesgos principales
+La contra-tesis es que la valoración y las expectativas de crecimiento podrían no reflejar el deterioro del flujo de caja libre ni los riesgos financieros reportados. DDD señala una caída de 15,4% del FCF en el último TTM y una cobertura de intereses de cero; si esos datos fueran representativos y persistentes, podrían limitar la capacidad de generar valor y reducir el atractivo de los escenarios optimistas.
 
-- **Competencia y presión sobre precios:** AOIF considera que la competencia intensa puede limitar precios y márgenes; la presión se extiende a supermercados, discounters, clubes mayoristas y comercio electrónico.
-- **Márgenes reducidos:** el margen operativo reportado por AOIF es 4,45%. Costos laborales, logísticos y de cumplimiento de pedidos digitales podrían dificultar la expansión de rentabilidad.
-- **Debilidad del FCF:** DDD reporta crecimiento del FCF de -15,4% TTM. AOIF no dispone de datos suficientes para evaluar la conversión de beneficios en caja.
-- **Cobertura de intereses:** DDD reporta 0x y lo marca como riesgo alto. La cifra carece de detalle y entra en tensión con la caracterización de balance sólido; debe verificarse antes de extraer una conclusión sobre solvencia.
-- **Ejecución omnicanal y suministro:** interrupciones de suministro, mayores costos o dificultades para ejecutar pedidos digitales pueden afectar operaciones y márgenes.
-- **Consumo y mezcla de productos:** una debilidad del consumo o cambios en la mezcla de productos pueden reducir la rentabilidad.
-- **Dilución:** no hay datos interanuales disponibles para medirla; por ello, no se puede confirmar ni descartar un riesgo material.
-- **Riesgos externos señalados por DDD:** mayor inflación que reduzca el gasto del consumidor y regulaciones restrictivas en mercados internacionales.
+### Riesgos principales
 
-### Triggers de falsación
+- **Presión sobre márgenes:** competencia intensa en precios y posible aumento de costos laborales, logísticos, tecnológicos o de cumplimiento.
+- **Debilidad del flujo de caja:** el FCF TTM reportado disminuyó 15,4%; no se aportan componentes que expliquen la caída ni datos para determinar si es temporal.
+- **Riesgo de deuda y cobertura:** DDD describe la deuda neta como alta y la cobertura de intereses como nula. Faltan cifras y metodología para evaluar la solvencia con precisión.
+- **Valoración exigente:** AOIF reporta PER de 48,35 y EV/EBITDA de 23,37, además de calificar el margen de seguridad como insuficiente. No se aportan fecha de precio ni estimación independiente del valor intrínseco.
+- **Volatilidad:** se reporta volatilidad a 90 días de 27,13%, sin fecha de medición adicional.
 
-La tesis alcista se debilitaría si se observara:
+### Falsadores y señales de deterioro
 
-- Caída sostenida de ventas comparables o deterioro persistente de la actividad digital.
-- Compresión de márgenes brutos u operativos sin mejoras compensatorias de productividad.
-- FCF persistentemente negativo o en deterioro, en vez de recuperación.
-- Cobertura de intereses que permanezca en niveles bajos tras validar el cálculo.
-- Interrupciones de suministro, mayores costos o problemas regulatorios con efecto duradero.
-- Menor gasto del consumidor o inflación que afecte de manera sostenida la demanda.
+El análisis DDD propone como falsadores de su lectura favorable que el margen bruto no mejore y que la deuda neta aumente. Para la hipótesis de estabilización del escenario BASE, también serían señales adversas un deterioro mayor del FCF o un incremento abrupto de deuda.
 
-DDD también incluye como falsadores una mayor inflación que reduzca el consumo y regulaciones restrictivas en mercados internacionales.
+La hipótesis contraria de sobrevaloración perdería fuerza si hubiera una mejora verificable del margen bruto o una reducción significativa de la deuda neta, siempre que también mejorara o se estabilizara la generación de caja.
 
 ## 7. Catalizadores y Timeline
 
-No se proporcionaron fechas concretas para eventos corporativos. Los catalizadores siguientes son temas de seguimiento, no anuncios confirmados con calendario.
+No se suministran fechas concretas para eventos corporativos, resultados, iniciativas o hitos operativos. Los catalizadores siguientes son posibilidades identificadas en la investigación, no eventos confirmados con calendario.
 
-| Catalizador | Fecha esperada | Impacto potencial | Evidencia disponible |
+| Catalizador | Fecha esperada | Impacto potencial | Evidencia / condición a observar |
 |---|---|---|---|
-| Expansión y mejora de la plataforma de e-commerce | Sin fecha informada | Positivo si eleva ventas y productividad sin deteriorar márgenes | Identificado por DDD; AOIF también destaca capacidades omnicanal |
-| Optimización de cadena de suministro y reducción de costos | Sin fecha informada | Positivo si reduce costos y mejora margen o FCF | Identificado por DDD; consistente con la ventaja operativa descrita por AOIF |
-| Recuperación del FCF | Sin fecha informada | Positivo si revierte la caída reportada de 15,4% TTM | Hipótesis de DDD; no hay guía ni cronograma aportados |
-| Reducción de deuda y mejora de cobertura de intereses | Sin fecha informada | Positivo si se confirma mejora financiera | DDD lo plantea como catalizador; la cobertura reportada necesita validación |
+| Crecimiento del comercio electrónico | Sin fecha especificada | Podría impulsar ingresos y reforzar la propuesta omnicanal. | Evolución de ventas digitales y su contribución a ingresos; datos no suministrados. |
+| Eficiencias operativas | Sin fecha especificada | Podrían reducir costos y ayudar a proteger o mejorar márgenes. | Evidencia de mejora del margen bruto u operativo y de ahorros; no cuantificada. |
+| Estabilización del FCF | Horizonte del escenario: 03-12-2027 | Podría respaldar el escenario BASE y reducir la preocupación por la caída reciente del FCF. | El escenario supone que el FCF se estabiliza; no se aportan hitos intermedios. |
+| Mejora del margen bruto o reducción de deuda neta | Sin fecha especificada | Podría cerrar parte de la brecha de valoración planteada por DDD. | Mejora verificable del margen o reducción significativa de deuda neta. |
 
 ## 8. Marco de Valoración
 
-### Datos y referencias disponibles
+La valoración debería combinar métodos apropiados para un minorista de gran escala:
 
-- AOIF reporta P/E de **49,62**, EV/EBITDA de **22,5** y FCF yield de **0**. La fecha exacta de observación y la metodología de cálculo no se especifican.
-- DDD presenta un precio de referencia de **USD 123,51** y un rango de consenso de **USD 81–155**, con media de **USD 136,80**. No se incluye en el material una fuente enlazada para estas cifras; se tratan como datos del análisis, no como consenso verificado.
-- AOIF concluye que no puede estimar con rigor el valor intrínseco por falta de precio de referencia verificable, serie de FCF y supuestos explícitos de crecimiento, márgenes y tasa de descuento.
+1. **Flujo de caja descontado:** requiere una serie verificable de FCF, inversión, capital de trabajo, deuda neta y supuestos explícitos de crecimiento y descuento. Los datos aportados no permiten construir una estimación independiente.
+2. **Comparación de múltiplos:** puede contextualizar PER y EV/EBITDA frente a pares como [[COST]] y [[TGT]], siempre que las cifras tengan fechas y definiciones comparables. No se suministran múltiplos de esos pares.
+3. **Rendimiento del flujo de caja libre:** sería útil para relacionar precio y generación de caja, pero el FCF yield reportado como cero por AOIF carece de método y fecha de referencia detallados.
 
-### Escenarios suministrados
+DDD recoge un precio de referencia de **127,31 USD** y un consenso de analistas con rango de **81–155 USD** y mediana de **136,8 USD**, con fecha de referencia **03-12-2026**. El consenso no equivale a una valoración intrínseca independiente. Fuentes: [StockAnalysis — previsión de WMT](https://stockanalysis.com/stocks/wmt/forecast/) y [Yahoo Finance — WMT](https://finance.yahoo.com/quote/WMT/).
 
-El análisis DDD presenta un horizonte al **30 de noviembre de 2027** y fecha de análisis **30 de noviembre de 2026**. Los objetivos son escenarios de analistas, no una valoración propia validada.
+### Escenarios disponibles
 
-| Escenario | Objetivo indicado | Supuestos descritos |
-|---|---:|---|
-| Bajista | USD 81 | FCF sigue negativo, margen bruto por debajo de 24% y cobertura de intereses sin mejora |
-| Alcista | USD 155 | FCF vuelve a ser positivo, margen bruto supera 26% y la deuda neta disminuye significativamente |
+| Escenario | Precio objetivo | Horizonte | Supuestos principales |
+|---|---:|---|---|
+| BEAR | 81,00 USD | 03-12-2027 | FCF continúa cayendo más de 15% anual; margen bruto no supera 24%; presión sobre caja, márgenes y cobertura. |
+| BASE | 136,80 USD | 03-12-2027 | Crecimiento de ingresos de aproximadamente 6,75% CAGR a 3 años y conversión de FCF cercana a 61,9%; supone estabilización del FCF. |
 
-DDD vincula el escenario bajista a compresión de márgenes y presión financiera, y el alcista a recuperación de márgenes y generación de caja. No aporta fuentes específicas para los escenarios.
+Estos escenarios fueron suministrados con fecha de análisis 03-12-2026. No se proporcionó un escenario alcista separado ni fuentes detalladas para los supuestos de los escenarios; por tanto, el intervalo no debe tratarse como una distribución probabilística. El CAGR de ingresos a tres años tampoco pudo calcularse en la investigación DDD por falta de referencias explícitas a sus inputs.
 
-### Metodología y sensibilidad
-
-Para una valoración propia, serían necesarios estados financieros y supuestos explícitos sobre ingresos, márgenes, capex, FCF, deuda y tasa de descuento. Una sensibilidad útil debería variar, al menos, el crecimiento de ingresos, el margen operativo, la conversión de beneficios en caja y el costo de capital. Con los datos suministrados no es posible cuantificar esa sensibilidad de forma responsable.
-
-El rango de objetivos de DDD apunta a una dispersión amplia de resultados, mientras que los múltiplos reportados por AOIF se describen como exigentes. No hay suficiente evidencia para afirmar que la acción esté subvalorada o sobrevalorada con una estimación intrínseca independiente.
+La sensibilidad clave es la evolución del FCF, los márgenes y la deuda neta. Sin estados financieros detallados, precio de referencia fechado de manera consistente y supuestos verificables, no puede establecerse un valor intrínseco fiable ni concluirse que exista margen de seguridad.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cuáles son las cifras verificables de ventas comparables, crecimiento de comercio electrónico y contribución de cada segmento?
-2. ¿Cómo han evolucionado los márgenes brutos y operativos en varios ejercicios, y qué parte de los cambios proviene de precios, mezcla de productos, costos laborales o logística?
-3. ¿Cuál es el flujo de caja operativo, el capex y el FCF de varios periodos? ¿Cómo se concilian con la caída TTM de 15,4% y el FCF yield de 0 reportados?
-4. ¿Cómo se calcula la cobertura de intereses de 0x reportada por DDD? ¿Qué periodo y partidas la sustentan, y cómo se concilia con la descripción de balance sólido?
-5. ¿Cuál es la deuda bruta, la deuda neta, el calendario de vencimientos y la liquidez disponible?
-6. ¿Qué historial y nivel de dilución de acciones presenta Walmart? ¿Qué instrumentos explican la dilución, si la hay?
-7. ¿Cuál es la participación exacta de insiders y de la familia Walton? ¿Qué evidencia respalda la calificación de alineamiento fuerte?
-8. ¿Cómo se compone el board y qué información existe sobre independencia, experiencia y supervisión de riesgos?
-9. ¿Qué datos sustentan los múltiplos de valoración, el precio de referencia de USD 123,51 y el rango de objetivos de USD 81–155?
-10. ¿Qué planes, inversiones y resultados cuantificables respaldan los catalizadores de e-commerce, optimización logística y reducción de deuda?
-11. ¿Qué exposición geográfica y regulatoria tiene Walmart, y qué mercados podrían ser más relevantes para los riesgos señalados por DDD?
-12. ¿Qué evidencia comparativa permite evaluar su posición frente a [[COST]] y [[TGT]] en crecimiento, márgenes, FCF y valoración?
+- ¿Cuál es la serie histórica y más reciente de FCF, y qué factores explican la caída de 15,4% en el TTM?
+- ¿Cómo se calculó la cobertura de intereses igual a cero y qué periodo, definición de intereses y cifras de deuda se utilizaron?
+- ¿Cuál es la deuda neta exacta, su calendario de vencimientos y su evolución reciente?
+- ¿Qué periodo y metodología respaldan los datos de crecimiento de ingresos de 5,99%, margen operativo de 4,07% y ROIC de 15,29%?
+- ¿Cuál es la tendencia verificable de ventas comparables, tráfico, valor promedio de cesta y comercio electrónico?
+- ¿Qué iniciativas concretas de eficiencia están en marcha y cuál es su efecto cuantificado en márgenes y costos?
+- ¿Cómo se calcula el FCF yield de cero reportado por AOIF y a qué fecha corresponde?
+- ¿Qué supuestos y fuentes respaldan el CAGR de ingresos cercano a 6,75% y la conversión de FCF de 61,9% del escenario BASE?
+- ¿Cuál es la composición geográfica de ingresos y resultados, y cómo varían los riesgos competitivos y de costos por mercado?
+- ¿Qué información pública y cuantitativa permite evaluar compensación, incentivos, propiedad de insiders y composición e independencia del board?
+- ¿Cómo se comparan la valoración y los márgenes de Walmart con [[COST]] y [[TGT]] usando datos homogéneos y fechados?
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[ABEV|Ambev S.A.]], [[CL|Colgate-Palmolive Company]], [[COST|Costco Wholesale Corporation]], [[DEO|Diageo plc]], [[FMX|Fomento Económico Mexicano, S.A.B. de C.V.]], [[KO|The Coca-Cola Company]], [[MDLZ|Mondelez International, Inc.]], [[MO|Altria Group, Inc.]], [[PM|Philip Morris International Inc.]], [[SYY|Sysco Corporation]], [[TGT|Target Corporation]]
+- **Same Sector**: [[ABEV|Ambev S.A.]], [[CL|Colgate-Palmolive Company]], [[COST|Costco Wholesale Corporation]], [[DEO|Diageo plc]], [[FMX|Fomento Económico Mexicano, S.A.B. de C.V.]], [[KMB|Kimberly-Clark Corporation]], [[KO|The Coca-Cola Company]], [[MDLZ|Mondelez International, Inc.]], [[MO|Altria Group, Inc.]], [[PG|The Procter & Gamble Company]], [[PM|Philip Morris International Inc.]], [[SYY|Sysco Corporation]], [[TGT|Target Corporation]]
 - **Same Industry**: [[COST|Costco Wholesale Corporation]], [[TGT|Target Corporation]]
