@@ -1,0 +1,60 @@
+events:
+- data:
+    metrics:
+    - revenue_cagr_3y_pct
+    - fcf_conversion_pct
+    opp_id: OPP-MB-KB
+    ticker: KB
+  event_type: research:ratio_calculation_discarded
+  source: research_worker
+  timestamp: '2026-12-04T06:32:08.922633'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MB-KB
+    ticker: KB
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2026-12-04T06:32:08.930020'
+- data:
+    classification: Riesgo Moderado
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 4
+    input_snapshot_sha256: 137543ae0ffe4c59ecfcd67b99818a25adf747fabcf59aab685d79cdc363567e
+    opp_id: OPP-MB-KB
+    original_status: UNDER_RESEARCH
+    score: 73
+    strategy_version: '1.5'
+    ticker: KB
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-04T06:33:22.511480'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MB-SAN
+    ticker: SAN
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2026-12-04T06:33:49.918506'
+- data:
+    errors:
+    - 'H1: prediction or trigger references an expired year'
+    - 'H2: prediction or trigger references an expired year'
+    event_evidence: null
+    event_type: monthly
+    opp_id: OPP-MB-SAN
+    ticker: SAN
+  event_type: research:hypothesis_validation_failed
+  source: research_worker
+  timestamp: '2026-12-04T06:34:32.067090'
