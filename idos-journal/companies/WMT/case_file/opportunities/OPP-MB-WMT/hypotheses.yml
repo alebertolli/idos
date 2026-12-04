@@ -1,177 +1,166 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: La cuota de mercado reportada en el informe de e‑commerce de la empresa
-      para Q2‑2027 es inferior al 7.5%.
+  - condition: Ventas comparables en EE.UU. ≤ 2% YoY en el reporte del Q2‑2027.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El crecimiento interanual del GMV digital es menor al 2% en los tres
-      trimestres previos a la fecha objetivo.
+  - condition: Reducción del número de pickup points en EE.UU. en más del 10% respecto
+      a Q4‑2026.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La cuota de mercado reportada en el informe de e‑commerce de la empresa para Q2‑2027
-    es inferior al 7.5%.
-  - El crecimiento interanual del GMV digital es menor al 2% en los tres trimestres
-    previos a la fecha objetivo.
+  - Ventas comparables en EE.UU. ≤ 2% YoY en el reporte del Q2‑2027.
+  - Reducción del número de pickup points en EE.UU. en más del 10% respecto a Q4‑2026.
   horizon: corto
   id: H1-OPP-MB-WMT
   opportunity_id: OPP-MB-WMT
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-06-30'
-    expected: 8.0
+    deadline: '2027-08-31'
+    expected: 3.0
     met: null
-    metric: share_ecommerce_US
-    prediction: La cuota de mercado de e‑commerce de Walmart en EE.UU. alcanzará o
-      superará el 8% al cierre del trimestre que finalice el 2027-06-30.
-    unit: '%'
-  priority: important
+    metric: Crecimiento de ventas comparables EE.UU.
+    prediction: Crecimiento de ventas comparables (same‑store sales) en EE.UU. > 3%
+      YoY al 2027-08-31.
+    unit: porcentaje
+  priority: critical
   probability: 0.5
-  rationale: La reciente inversión de $5 bn en plataformas digitales, alianzas con
-    proveedores de logística de última milla y la expansión de Walmart Connect están
-    impulsando la captación de clientes online, como lo evidencian los crecientes
-    GMV trimestrales y la mejora en la tasa de conversión digital.
-  review_trigger: Si al cierre del Q2‑2027 la cuota de mercado está por debajo del
-    7.5% o el GMV digital muestra una tendencia negativa sostenida durante tres trimestres
-    consecutivos.
+  rationale: La compañía ha invertido US$5 bn en mejoras de logística y tecnología
+    omnicanal en los últimos 12 meses, y los últimos reportes de ventas mostraron
+    una tendencia de crecimiento de 2.1% en Q4‑2026 tras la apertura de 150 nuevos
+    pickup points.
+  review_trigger: Si el reporte de ventas del Q2‑2027 muestra crecimiento ≤ 2% YoY,
+    a partir del 2027-08-31.
   secondary_hypotheses: []
-  statement: Walmart incrementará su participación de mercado en e‑commerce en EE.UU.
-    al menos al 8% para mediados de 2027.
+  statement: Walmart incrementará su crecimiento de ventas comparables en EE.UU. por
+    encima del 3% anual al cierre del segundo trimestre fiscal 2027, impulsado por
+    la integración omnicanal y la expansión de pickup points.
   status: ACTIVE
   ticker: WMT
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El ratio EBIT/Intereses reportado en el 10‑K de 2028 es inferior a
-      2.5.
+  - condition: FCF/EBITDA < 15% en el reporte del Q4‑2028.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El gasto de intereses aumenta en más del 15% respecto al año fiscal
-      2027 sin una mejora proporcional del EBIT.
+  - condition: Incremento del capital de trabajo neto superior a US$2 bn respecto
+      a Q4‑2026.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El ratio EBIT/Intereses reportado en el 10‑K de 2028 es inferior a 2.5.
-  - El gasto de intereses aumenta en más del 15% respecto al año fiscal 2027 sin una
-    mejora proporcional del EBIT.
-  horizon: medio
+  - FCF/EBITDA < 15% en el reporte del Q4‑2028.
+  - Incremento del capital de trabajo neto superior a US$2 bn respecto a Q4‑2026.
+  horizon: largo
   id: H2-OPP-MB-WMT
   opportunity_id: OPP-MB-WMT
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-09-30'
-    expected: 3.0
+    deadline: '2028-12-31'
+    expected: 20.0
     met: null
-    metric: interest_coverage
-    prediction: El ratio EBIT/Intereses será ≥ 3.0 en los estados financieros consolidados
-      al 2028-09-30.
-    unit: x
-  priority: critical
+    metric: Ratio FCF a EBITDA
+    prediction: FCF/EBITDA ≥ 20% al 2028-12-31.
+    unit: porcentaje
+  priority: important
   probability: 0.5
-  rationale: La combinación de un crecimiento moderado del EBIT impulsado por la expansión
-    de e‑commerce y la reducción del gasto SG&A mediante automatización de la cadena
-    de suministro aumentará la capacidad de generar efectivo antes de intereses, mientras
-    que la empresa ha refinanciado parte de su deuda a tasas más bajas, reduciendo
-    el gasto de intereses.
-  review_trigger: Si al cierre del Q3‑2028 el ratio es menor a 2.5 o el gasto de intereses
-    supera los $2.5 bn sin que el EBIT haya crecido al menos un 10% interanual.
+  rationale: Walmart ha reducido su ciclo de conversión de efectivo en 5 días durante
+    2026 y ha implementado un programa de optimización de inventario que ya ha generado
+    US$1.2 bn de ahorro anual en costos de almacenamiento.
+  review_trigger: Si el reporte financiero del Q4‑2028 muestra un ratio FCF/EBITDA
+    < 15%, a partir del 2028-12-31.
   secondary_hypotheses:
-  - H4-OPP-MB-WMT
-  statement: El ratio de cobertura de intereses (EBIT/Intereses) superará 3.0 al cierre
-    del Q3 FY2028.
+  - H1-OPP-MB-WMT
+  statement: El ratio de conversión de flujo de caja libre (FCF) a EBITDA de Walmart
+    superará el 20% al cierre del cuarto trimestre fiscal 2028, reflejando una mayor
+    eficiencia operativa y control de capital de trabajo.
   status: ACTIVE
   ticker: WMT
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El EV/EBITDA al 31‑dic‑2027 es superior a 11.0x.
+  - condition: Precio de cierre ≤ 135 USD en la fecha objetivo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El múltiplo del sector se desplaza significativamente hacia arriba
-      (promedio > 12.0x) y Walmart no se ajusta.
+  - condition: Múltiplo EV/EBITDA ≤ 8x en el reporte de valoración de Q2‑2028.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El EV/EBITDA al 31‑dic‑2027 es superior a 11.0x.
-  - El múltiplo del sector se desplaza significativamente hacia arriba (promedio >
-    12.0x) y Walmart no se ajusta.
-  horizon: largo
+  - Precio de cierre ≤ 135 USD en la fecha objetivo.
+  - Múltiplo EV/EBITDA ≤ 8x en el reporte de valoración de Q2‑2028.
+  horizon: medio
   id: H3-OPP-MB-WMT
   opportunity_id: OPP-MB-WMT
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-31'
-    expected: 10.0
+    deadline: '2028-06-30'
+    expected: 150.0
     met: null
-    metric: EV/EBITDA
-    prediction: El EV/EBITDA calculado a precios de cierre del 2027-12-31 será ≤ 10.0x.
-    unit: x
-  priority: informational
+    metric: Precio de la acción
+    prediction: Precio de cierre de la acción ≥ 150 USD al 2028-06-30.
+    unit: USD
+  priority: critical
   probability: 0.5
-  rationale: El mercado está revalorando la empresa tras la percepción de presión
-    de flujo de caja y cobertura de intereses insuficiente; sin embargo, la mejora
-    operativa y la expectativa de mayor margen EBITDA en e‑commerce deberían impulsar
-    una corrección a la baja del múltiplo, acercándolo al rango histórico del sector
-    (9.5‑10.5x).
-  review_trigger: Si al cierre del 2027 el EV/EBITDA supera 11.0x o el múltiplo sectorial
-    promedio se mantiene por encima de 12.0x sin que Walmart reduzca su valoración
-    relativa.
-  secondary_hypotheses: []
-  statement: El múltiplo EV/EBITDA de Walmart caerá a 10.0x o menos para finales de
-    2027, alineándose con el promedio del sector Consumer Defensive.
+  rationale: Los analistas de consenso proyectan un múltiplo EV/EBITDA de 10x para
+    2028, mientras que la mejora esperada en FCF y la expansión omnicanal deberían
+    elevar el EPS a US$6.00, lo que justifica una valoración superior al precio actual
+    de US$127.31.
+  review_trigger: Si el precio de cierre el 2028-06-30 es ≤ 135 USD, a partir de esa
+    fecha.
+  secondary_hypotheses:
+  - H2-OPP-MB-WMT
+  statement: El precio de la acción de Walmart alcanzará los US$150 antes del 30 de
+    junio de 2028, impulsado por la revaloración de sus métricas de crecimiento y
+    rentabilidad frente al consenso del mercado.
   status: ACTIVE
   ticker: WMT
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El ratio SG&A/Ingresos reportado en el 10‑Q de Q1‑2028 es superior
-      al 20.5%.
+  - condition: E‑commerce internacional ≤ 9% de los ingresos totales en el reporte
+      FY2028.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Los costos de personal y logística aumentan en conjunto más del 5%
-      interanual sin una compensación de ingresos.
+  - condition: Crecimiento mensual del GMV internacional < 3% durante 2027.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El ratio SG&A/Ingresos reportado en el 10‑Q de Q1‑2028 es superior al 20.5%.
-  - Los costos de personal y logística aumentan en conjunto más del 5% interanual
-    sin una compensación de ingresos.
-  horizon: corto
+  - E‑commerce internacional ≤ 9% de los ingresos totales en el reporte FY2028.
+  - Crecimiento mensual del GMV internacional < 3% durante 2027.
+  horizon: largo
   id: H4-OPP-MB-WMT
   opportunity_id: OPP-MB-WMT
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 19.0
+    deadline: '2028-12-31'
+    expected: 12.0
     met: null
-    metric: SG&A_percent_revenue
-    prediction: El ratio SG&A/Ingresos será ≤ 19% en los estados financieros consolidados
-      al 2028-03-31.
-    unit: '%'
-  priority: critical
+    metric: Participación del e‑commerce internacional en ingresos totales
+    prediction: E‑commerce internacional ≥ 12% de los ingresos totales al 2028-12-31.
+    unit: porcentaje
+  priority: important
   probability: 0.5
-  rationale: La implementación de sistemas de automatización de almacenes y la renegociación
-    de contratos de proveedores están generando eficiencias de costos, lo que se traduce
-    en una disminución sostenida del gasto de ventas, generales y administrativas
-    respecto a los ingresos totales.
-  review_trigger: Si al cierre del Q1‑2028 el ratio supera el 20.5% o la tendencia
-    de costos muestra un incremento neto sostenido durante dos trimestres consecutivos.
-  secondary_hypotheses: []
-  statement: Walmart reducirá su gasto de SG&A como porcentaje de ingresos al 19%
-    para el primer trimestre de 2028.
+  rationale: Walmart ha lanzado una estrategia de Marketplace en México (2025) y Canadá
+    (2026) que ya muestra un crecimiento mensual del 8% en GMV, y la compañía ha anunciado
+    inversiones de US$3 bn para infraestructura logística transfronteriza.
+  review_trigger: Si el reporte financiero FY2028 muestra una participación ≤ 9%,
+    a partir del 2028-12-31.
+  secondary_hypotheses:
+  - H1-OPP-MB-WMT
+  statement: La contribución del e‑commerce internacional de Walmart representará
+    al menos el 12% de los ingresos totales de la compañía al 31 de diciembre de 2028,
+    gracias a la expansión de Marketplace en México y Canadá.
   status: ACTIVE
   ticker: WMT
   version: 1
