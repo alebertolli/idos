@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.1.6](https://github.com/alebertolli/idos/compare/v0.1.5...v0.1.6) (2026-12-06)
+
+
+### Bug Fixes
+
+* anchor scenario validation to run date ([c1aed03](https://github.com/alebertolli/idos/commit/c1aed03056436afab75dd89c4b07127a7d24330d))
+* pin lxml to wheel-supported versions ([6694732](https://github.com/alebertolli/idos/commit/6694732740353cd98212d01177cb84e2e8f3f91b))
+* prevent DDD scenario horizon from stalling research ([d197292](https://github.com/alebertolli/idos/commit/d19729231cab336f0962c0b2cd21c208ca1cf610))
+* stop analyst consensus from approving TXN ([fba3c98](https://github.com/alebertolli/idos/commit/fba3c9839d88abb0829f2f7ce4ad0de53f0e586f))
+* unblock DDD research resume and CI publication ([dd05e53](https://github.com/alebertolli/idos/commit/dd05e53dd8da5f2a3abc0a59ae8428be0cbfb0b3))
+
 ## [0.1.5](https://github.com/alebertolli/idos/compare/v0.1.4...v0.1.5) (2026-10-20)
 
 
