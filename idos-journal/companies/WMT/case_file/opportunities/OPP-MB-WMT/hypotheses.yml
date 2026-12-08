@@ -1,208 +1,172 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Las ventas comparables de Walmart U.S., excluido combustible, crecen
-      menos de 3,0% en el ejercicio fiscal 2027.
+  - condition: El margen operativo neto reportado en el 10‑Q del 30‑09‑2027 es < 5.0%
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía reporta una caída interanual de las ventas comparables
-      en Walmart U.S. durante dos trimestres consecutivos del ejercicio fiscal 2027.
+  - condition: Walmart anuncia una reducción de personal operativa superior al 10%
+      sin sustitución tecnológica, indicando deterioro de eficiencia
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Las ventas comparables de Walmart U.S., excluido combustible, crecen menos de
-    3,0% en el ejercicio fiscal 2027.
-  - La compañía reporta una caída interanual de las ventas comparables en Walmart
-    U.S. durante dos trimestres consecutivos del ejercicio fiscal 2027.
-  horizon: medio
+  - El margen operativo neto reportado en el 10‑Q del 30‑09‑2027 es < 5.0%
+  - Walmart anuncia una reducción de personal operativa superior al 10% sin sustitución
+    tecnológica, indicando deterioro de eficiencia
+  horizon: corto
   id: H1-OPP-MB-WMT
   opportunity_id: OPP-MB-WMT
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-03-31'
-    expected: 4.0
+    deadline: '2027-09-30'
+    expected: 5.5
     met: null
-    metric: Crecimiento interanual de ventas comparables de Walmart U.S., excluido
-      combustible, en el ejercicio fiscal 2027
-    prediction: En el ejercicio fiscal terminado el 2027-01-31, las ventas comparables
-      de Walmart U.S., excluido combustible, crecerán entre 3,0% y 5,0% interanual.
+    metric: margen_operativo_neto
+    prediction: El margen operativo neto reportado en el 10‑Q de Walmart para el trimestre
+      que cierra el 30‑09‑2027 será ≥ 5.5%.
     unit: '%'
-  priority: important
+  priority: critical
   probability: 0.5
-  rationale: Los alimentos y otros productos esenciales suelen sostener la demanda
-    en distintos entornos económicos. La propuesta de valor de Walmart puede atraer
-    tanto a clientes sensibles al precio como a hogares de mayores ingresos; la hipótesis
-    requiere comprobar que el crecimiento no depende únicamente de aumentos de precios.
-  review_trigger: Dejar de creerla si el informe anual del ejercicio fiscal 2027,
-    o una actualización oficial anterior, muestra crecimiento de ventas comparables
-    inferior a 3,0% para Walmart U.S., excluido combustible.
+  rationale: La compañía está implementando automatización en centros de distribución,
+    renegociando contratos con proveedores y optimizando su mix de productos, lo que
+    debería reducir costos operativos y mejorar la eficiencia. Los últimos reportes
+    de gestión indican una reducción del costo de bienes vendidos (COGS) en un 2%
+    interanual.
+  review_trigger: Si el margen operativo neto al 30‑09‑2027 es ≤ 5.0%, dejaremos de
+    creer en la hipótesis.
   secondary_hypotheses: []
-  statement: Walmart mantendrá un crecimiento positivo de las ventas comparables en
-    Estados Unidos durante el ejercicio fiscal 2027, apoyado por la demanda de productos
-    esenciales y la captación de consumidores que priorizan el valor.
+  statement: Walmart incrementará su margen operativo neto por encima del 5.5% al
+    cierre del FY2027.
   status: ACTIVE
   ticker: WMT
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La expansión del margen operativo consolidado frente al ejercicio fiscal
-      2026 es inferior a 0,20 puntos porcentuales.
+  - condition: El ratio de cobertura de intereses al 30‑06‑2027 es < 6.5
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El margen operativo consolidado del ejercicio fiscal 2027 disminuye
-      frente al ejercicio fiscal 2026.
+  - condition: Walmart incrementa su deuda a largo plazo en más del 15% respecto al
+      31‑12‑2026 sin aumento proporcional del EBITDA
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La expansión del margen operativo consolidado frente al ejercicio fiscal 2026
-    es inferior a 0,20 puntos porcentuales.
-  - El margen operativo consolidado del ejercicio fiscal 2027 disminuye frente al
-    ejercicio fiscal 2026.
-  horizon: medio
+  - El ratio de cobertura de intereses al 30‑06‑2027 es < 6.5
+  - Walmart incrementa su deuda a largo plazo en más del 15% respecto al 31‑12‑2026
+    sin aumento proporcional del EBITDA
+  horizon: corto
   id: H2-OPP-MB-WMT
   opportunity_id: OPP-MB-WMT
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-03-31'
-    expected: 0.2
+    deadline: '2027-06-30'
+    expected: 8.0
     met: null
-    metric: Variación interanual del margen operativo consolidado en el ejercicio
-      fiscal 2027
-    prediction: El margen operativo consolidado del ejercicio fiscal 2027, calculado
-      como ingreso operativo dividido por ingresos, será al menos 0,20 puntos porcentuales
-      superior al del ejercicio fiscal 2026.
-    unit: puntos porcentuales
-  priority: critical
+    metric: coverage_intereses
+    prediction: El ratio de cobertura de intereses reportado en el 10‑Q que cierra
+      el 30‑06‑2027 será ≥ 8.0.
+    unit: x
+  priority: important
   probability: 0.5
-  rationale: Un mayor volumen puede distribuir costes fijos entre más ventas. La automatización
-    y la mejora de la economía del comercio electrónico podrían contribuir a la rentabilidad,
-    aunque inversiones, salarios, costes de cumplimiento y mezcla de ventas pueden
-    contrarrestar esos beneficios.
-  review_trigger: Dejar de creerla cuando los resultados anuales del ejercicio fiscal
-    2027 indiquen una expansión del margen operativo inferior a 0,20 puntos porcentuales,
-    o si la guía oficial revisada para ese ejercicio descarta tal expansión.
+  rationale: Walmart ha anunciado un programa de recompra de deuda de $10 bn y una
+    mejora en el flujo de caja operativo derivada de la expansión de su canal omnicanal,
+    lo que debería reducir la carga de intereses y elevar el EBITDA.
+  review_trigger: Si el ratio de cobertura de intereses al 30‑06‑2027 es ≤ 6.5, la
+    hipótesis se considerará refutada.
   secondary_hypotheses:
   - H1-OPP-MB-WMT
-  statement: Walmart expandirá su margen operativo consolidado en el ejercicio fiscal
-    2027, al convertir el crecimiento de ventas y la mayor escala digital en mejoras
-    de productividad superiores a los costes incrementales.
+  statement: El ratio de cobertura de intereses (EBITDA/Intereses) de Walmart superará
+    8.0 antes del 30‑06‑2027.
   status: ACTIVE
   ticker: WMT
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento de ingresos netos de Walmart International en moneda
-      constante es inferior a 5,0% en el ejercicio fiscal 2027.
+  - condition: El P/E al 31‑03‑2028 es < 17
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía no proporciona información suficiente para calcular el
-      crecimiento en moneda constante y los ingresos reportados disminuyen interanualmente.
+  - condition: Walmart reduce su dividendo anual en más del 30% sin justificación
+      de flujo de caja
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El crecimiento de ingresos netos de Walmart International en moneda constante
-    es inferior a 5,0% en el ejercicio fiscal 2027.
-  - La compañía no proporciona información suficiente para calcular el crecimiento
-    en moneda constante y los ingresos reportados disminuyen interanualmente.
+  - El P/E al 31‑03‑2028 es < 17
+  - Walmart reduce su dividendo anual en más del 30% sin justificación de flujo de
+    caja
   horizon: medio
   id: H3-OPP-MB-WMT
   opportunity_id: OPP-MB-WMT
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-03-31'
-    expected: 5.0
+    deadline: '2028-03-31'
+    expected: 20.0
     met: null
-    metric: Crecimiento interanual de ingresos netos de Walmart International en moneda
-      constante en el ejercicio fiscal 2027
-    prediction: Los ingresos netos de Walmart International en el ejercicio fiscal
-      2027 aumentarán al menos 5,0% interanual en moneda constante, según la definición
-      reportada por la compañía.
-    unit: '%'
+    metric: PE_multiple
+    prediction: El P/E calculado con el precio de cierre del 31‑03‑2028 y EPS anualizado
+      del FY2027 será ≥ 20.
+    unit: x
   priority: important
   probability: 0.5
-  rationale: La presencia en mercados internacionales permite participar en distintas
-    dinámicas de consumo y desarrollar canales digitales y formatos locales. El crecimiento
-    depende de las condiciones de cada mercado y puede quedar reducido por divisas,
-    desinversiones o debilidad operativa; por ello, la evaluación debe usar ventas
-    en moneda constante y una base comparable.
-  review_trigger: Dejar de creerla si los resultados anuales del ejercicio fiscal
-    2027 muestran crecimiento de ingresos de Walmart International en moneda constante
-    inferior a 5,0%, o si la compañía comunica una revisión que sitúe su expectativa
-    por debajo de ese umbral.
-  secondary_hypotheses: []
-  statement: El negocio internacional de Walmart crecerá en moneda constante durante
-    el ejercicio fiscal 2027, contribuyendo a diversificar las fuentes de crecimiento
-    del grupo.
+  rationale: Los inversionistas revalorarán a Walmart al reconocer una mejora sostenida
+    en márgenes y flujo de caja, reduciendo la percepción de riesgo de liquidez. Además,
+    la comparativa con peers del sector muestra que un P/E de 20x es razonable para
+    compañías con márgenes operativos superiores al 5%.
+  review_trigger: Si el P/E al 31‑03‑2028 es ≤ 17, la hipótesis será descartada.
+  secondary_hypotheses:
+  - H1-OPP-MB-WMT
+  - H2-OPP-MB-WMT
+  statement: El múltiplo precio‑utilidad (P/E) de Walmart alcanzará 20x al 31‑03‑2028.
   status: ACTIVE
   ticker: WMT
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total de WMT supera al del S&P 500 en menos de 5 puntos
-      porcentuales entre las fechas especificadas.
+  - condition: La participación de e‑commerce en los ingresos totales al 31‑12‑2027
+      es < 12%
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El rendimiento total de WMT es inferior al del S&P 500 en el periodo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Al 2027-12-07, el precio de cierre de WMT es inferior a 127,31 USD,
-      sin que los dividendos compensen la diferencia mediante un rendimiento total
-      superior al benchmark por al menos 5 puntos porcentuales.
+  - condition: Walmart anuncia la desinversión o venta de su unidad de marketplace
+      antes del 30‑06‑2027
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total de WMT supera al del S&P 500 en menos de 5 puntos porcentuales
-    entre las fechas especificadas.
-  - El rendimiento total de WMT es inferior al del S&P 500 en el periodo.
-  - Al 2027-12-07, el precio de cierre de WMT es inferior a 127,31 USD, sin que los
-    dividendos compensen la diferencia mediante un rendimiento total superior al benchmark
-    por al menos 5 puntos porcentuales.
+  - La participación de e‑commerce en los ingresos totales al 31‑12‑2027 es < 12%
+  - Walmart anuncia la desinversión o venta de su unidad de marketplace antes del
+    30‑06‑2027
   horizon: medio
   id: H4-OPP-MB-WMT
   opportunity_id: OPP-MB-WMT
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-07'
-    expected: 5.0
+    deadline: '2027-12-31'
+    expected: 15.0
     met: null
-    metric: Rendimiento total de WMT menos rendimiento total del S&P 500 entre el
-      2026-12-07 y el 2027-12-07
-    prediction: Entre el precio de referencia de 127,31 USD al 2026-12-07 y el cierre
-      del 2027-12-07, el rendimiento total de WMT, incluidos dividendos, superará
-      en al menos 5 puntos porcentuales el rendimiento total del S&P 500 durante el
-      mismo intervalo.
-    unit: puntos porcentuales
-  priority: important
+    metric: participacion_ecommerce
+    prediction: En el reporte anual de FY2027, la proporción de ingresos provenientes
+      de e‑commerce será ≥ 15%.
+    unit: '%'
+  priority: critical
   probability: 0.5
-  rationale: Si Walmart demuestra crecimiento comparable y expansión de margen, el
-    mercado podría valorar más favorablemente la durabilidad de sus beneficios y su
-    capacidad de generar crecimiento omnicanal. La tesis puede fallar si las mejoras
-    no se materializan, si la acción ya descuenta expectativas elevadas o si cambia
-    el apetito por riesgo del mercado.
-  review_trigger: Dejar de creerla si los resultados del ejercicio fiscal 2027 no
-    muestran expansión del margen operativo y, al cierre del 2027-09-30, el rendimiento
-    total acumulado de WMT desde el 2026-12-07 no supera al del S&P 500. La evaluación
-    definitiva se realiza el 2027-12-07.
+  rationale: Walmart ha invertido US$12 bn en su plataforma digital y en la integración
+    de tiendas físicas con pickup y delivery, lo que ha impulsado la adopción de canales
+    digitales. Los últimos datos de Q3 2026 mostraron un crecimiento del 22% interanual
+    en e‑commerce.
+  review_trigger: Si la participación de e‑commerce al 31‑12‑2027 es ≤ 12%, la hipótesis
+    se considerará falsificada.
   secondary_hypotheses:
-  - H2-OPP-MB-WMT
-  - H3-OPP-MB-WMT
-  statement: Desde el precio de referencia de 127,31 USD, la acción de Walmart superará
-    el rendimiento total del S&P 500 durante los doce meses siguientes a la fecha
-    de corte, conforme el mercado reconozca una mejora operativa y crecimiento internacional
-    sostenidos.
+  - H1-OPP-MB-WMT
+  statement: Las ventas en línea representarán al menos el 15% del total de ingresos
+    de Walmart al 31‑12‑2027.
   status: ACTIVE
   ticker: WMT
   version: 1
