@@ -2,131 +2,130 @@
 
 ## 1. Visión General de la Compañía
 
-Walmart Inc. es una compañía minorista y mayorista que opera tiendas físicas, clubes de membresía y canales de comercio electrónico en Estados Unidos e internacionalmente. Su oferta incluye alimentos, bebidas, productos de consumo diario, salud, farmacia, cuidado personal y servicios ópticos y auditivos.
+Walmart Inc. es una compañía minorista y mayorista que opera tiendas físicas, clubes de membresía y canales de comercio electrónico. Su modelo combina la venta de mercancías y alimentos con servicios de salud, bienestar y farmacia.
 
-El modelo combina compras a proveedores globales con gestión de logística, centros de distribución e inventario, y ventas en tiendas y canales digitales. Atiende principalmente a consumidores sensibles al precio y a hogares que compran con frecuencia bienes esenciales.
+La cadena de valor incluye compras a proveedores globales y locales, negociación de precios y surtido, gestión de inventario, centros de distribución, logística de última milla, reposición de tiendas y ventas a consumidores. Sus clientes incluyen hogares sensibles al precio y miembros de Sam’s Club.
 
-**Base de evidencia:** descripción del negocio aportada por AOIF; el material no incluye una fecha ni fuentes externas para verificarla de forma independiente.
+La información proporcionada describe un operador global, pero no aporta un desglose verificable por país o región. Compite en una industria madura, de márgenes reducidos y alta competencia, junto con minoristas como [[COST]] y [[TGT]]. También comparte exposición a bienes de consumo básicos con compañías como [[PG]], [[CL]] y [[KO]].
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-### Drivers de ingresos
+### Fuentes de ingresos y drivers
 
-Los principales drivers identificados en la investigación son:
+- **Venta de mercancías y alimentos:** actividad principal, apoyada por una propuesta de precios competitivos.
+- **Clubes de membresía:** Sam’s Club atiende a clientes que buscan compras por volumen y una relación de membresía.
+- **Comercio electrónico:** la expansión de canales digitales y su integración con la red física se consideran posibles fuentes de crecimiento.
+- **Salud, bienestar y farmacia:** categorías complementarias a la oferta de consumo básico.
+- **Servicios y publicidad:** la monetización de servicios y publicidad aparece como una dinámica relevante de la industria, aunque los datos aportados no cuantifican su contribución para Walmart.
 
-- Venta de alimentos y otros productos esenciales, que favorece la recurrencia de las visitas.
-- Escala de compras, amplitud de surtido y precios competitivos.
-- Combinación de tiendas y comercio electrónico, incluidos servicios de entrega y recogida.
-- Clubes de membresía y servicios complementarios, mencionados como posibles apoyos al crecimiento, aunque no se aportan cifras desglosadas.
+### Ventajas competitivas
 
-### Moat y competencia
+El análisis AOIF califica el moat como amplio y la posición competitiva como líder. La valoración se apoya en:
 
-AOIF caracteriza la posición competitiva de Walmart como líder, con un moat de amplitud amplia. Los elementos señalados son la escala de compra y distribución, la densidad de tiendas, el reconocimiento de marca, la amplitud de surtido y la integración de tiendas con comercio electrónico. Estos elementos pueden contribuir a mantener precios competitivos y facilitar la atención omnicanal.
+- Escala de compra y distribución, que puede favorecer costos competitivos.
+- Densidad de tiendas y capacidad logística.
+- Reconocimiento de marca y propuesta de precios bajos.
+- Alcance omnicanal y conveniencia para los clientes.
 
-La industria de alimentos y bienes esenciales se describe como madura, competitiva y de márgenes estrechos. La competencia en precios puede presionar los márgenes; también son relevantes la ejecución y los costos de comercio electrónico, automatización y entrega. Entre las compañías relacionadas de la wiki están [[COST]] y [[TGT]].
-
-**Calificación de la evidencia:** el análisis competitivo es una evaluación de AOIF; el paquete no aporta datos comparativos de cuota de mercado, precios o costos que permitan comprobarla independientemente.
+Estas ventajas coexisten con una industria donde la competencia puede presionar precios y márgenes. Entre los competidores relevantes se encuentran [[COST]] y [[TGT]], además de plataformas digitales.
 
 ## 3. Perfil Financiero
 
-Los valores siguientes proceden de los inputs de investigación. Salvo donde se indica una fuente explícita, no se verificaron de forma independiente. Algunos indicadores presentan limitaciones o contradicciones que requieren aclaración.
+Las métricas proceden de los outputs de investigación suministrados; no se aportaron estados financieros primarios ni una conciliación entre fuentes. Los períodos y definiciones no están completos para todas las cifras.
 
-| Métrica | Valor reportado | Periodo / estado | Comentario |
-|---|---:|---|---|
-| Crecimiento de ingresos | 5,99% | Dato aportado por AOIF; periodo no especificado | AOIF advierte que no se verificó independientemente. |
-| CAGR de ingresos a 3 años | 6,8% | Afirmado en DDD | El registro de ratios correspondiente figura como **no disponible** por falta de referencias explícitas a sus datos de entrada. No tratarlo como verificado. |
-| Margen operativo | 4,07% | Dato aportado por AOIF; periodo no especificado | AOIF señala que no se verificó independientemente. |
-| ROIC | 15,29% | Dato aportado por AOIF; periodo no especificado | AOIF señala que no se verificó independientemente. |
-| Margen bruto | Alrededor del 25% | Descripción de DDD; periodo no especificado | Sin serie histórica o referencia independiente en los inputs. |
-| Crecimiento de FCF interanual | −15,4% | TTM; fecha final indicada: 2026-10-31 | Reportado por DDD; indica contracción del FCF. Fuente: [Stock Analysis](https://stockanalysis.com/stocks/wmt/financials/). |
-| Conversión de FCF | 61,9% en DDD; cerca del 60% en el escenario base | Periodo y método no especificados | DDD la presenta como métrica; AOIF indica que faltan series históricas y cifras de FCF para verificarla. |
-| Cobertura de intereses | 0, según una alerta de DDD | Periodo no especificado | DDD la marca por debajo del umbral de 2,0; los inputs no permiten validar el cálculo ni sus componentes. |
-| Datos de dilución interanual | No disponibles | No evaluable | La falta de datos impide valorar este riesgo. |
-
-DDD también registra una conversión de FCF de 61,9% como catalizador, mientras que el crecimiento del FCF TTM indicado es negativo. Son medidas distintas y no se proporcionan periodos o definiciones suficientes para conciliarlas.
-
-### Valoración y estructura de capital: datos reportados
-
-| Métrica | Valor reportado | Limitación |
+| Métrica | Valor reportado | Alcance y limitaciones |
 |---|---:|---|
-| PER | 48,12 | Dato de AOIF no verificado independientemente; periodo y precio de referencia no especificados. |
-| EV/EBITDA | 23,27 | Dato de AOIF no verificado independientemente. |
-| FCF yield | 0 | AOIF pide aclarar fuente o periodo; no debe interpretarse sin esa aclaración. |
-| Deuda neta | No indicada | No se incluyen importe, periodo ni fuente para contrastar la afirmación de que la deuda es manejable. |
+| Crecimiento de ingresos | 5,99% | AOIF lo reporta como crecimiento de revenue; el período y método de cálculo no se especifican. |
+| CAGR de ingresos a 3 años | 6,8% | DDD lo presenta como parte de la clasificación de oportunidad; el ratio investigado correspondiente figura como no disponible por falta de referencias explícitas a sus inputs. |
+| Margen operativo | 4,07% | Reportado por AOIF; no se indica período exacto. |
+| ROIC | 13,93% | Reportado por AOIF; no se especifican período ni metodología. |
+| Margen bruto | 24,92% | Reportado por DDD con referencia a Stock Analysis, consultado el 2026-12-01. |
+| FCF/NI | 61,9% | Reportado por DDD; no se proporciona una serie histórica ni el cálculo detallado. |
+| Crecimiento de FCF | No disponible | El cálculo fue descartado por falta de referencias explícitas a los inputs de evidencia. |
+| FCF yield | 0 | Valor reportado por AOIF; no se aportan los inputs ni la fecha de referencia necesarios para interpretarlo. |
+| PER | 48,0 | Reportado por AOIF; sin fecha de mercado verificable en el input. |
+| EV/EBITDA | 23,22 | Reportado por AOIF; sin fecha de mercado verificable en el input. |
+| Precio usado en la tesis de valoración | USD 127,31 | Precio indicado por DDD; la fecha de cotización no está especificada. |
+| Consenso de referencia | USD 136,80 | Dato reportado por DDD; no se indica fecha ni metodología del consenso. |
+
+El análisis AOIF describe la tendencia del negocio como estable y señala que la conversión a FCF no puede evaluarse adecuadamente sin cifras de flujo de caja operativo, capex y FCF. También califica la liquidez como moderada, pero no proporciona ratios o saldos que permitan verificarla.
+
+**Estructura de capital:** los datos disponibles no incluyen deuda neta, vencimientos, acciones diluidas ni una serie de cobertura de intereses reconciliada. DDD señala un ratio de cobertura de intereses de 0 y lo marca como señal de riesgo, pero no aporta los componentes del cálculo. Ese dato debe verificarse antes de extraer conclusiones sobre solvencia.
+
+**Fuentes financieras citadas:** [Stock Analysis — financieros](https://stockanalysis.com/stocks/WMT/financials/) y [Stock Analysis — estadísticas](https://stockanalysis.com/stocks/WMT/statistics/), ambas consultadas el 2026-12-01, según DDD.
 
 ## 4. Management y Gobierno Corporativo
 
-AOIF califica la calidad del management como buena, la asignación de capital como creadora de valor y el alineamiento de insiders como moderado. Su análisis destaca la importancia de la disciplina en precios, inventario, logística e inversión tecnológica, así como la coherencia de reinvertir en capacidades omnicanal.
+AOIF califica la calidad del management como buena, la asignación de capital como creadora de valor y el alineamiento de insiders como moderado. Sin embargo, los inputs no identifican a los directivos, detallan las decisiones de asignación de capital ni aportan cifras de propiedad accionaria de insiders.
 
-No se aportan nombres de ejecutivos o consejeros, métricas de compensación, porcentaje de propiedad de insiders, composición del board ni datos de votación. Por tanto, estas valoraciones son conclusiones del análisis aportado, no una revisión verificable de gobierno corporativo.
+No se proporcionó información sobre la composición del consejo de administración, independencia de sus miembros, comités, remuneración ejecutiva o mecanismos de supervisión. Por tanto, esas evaluaciones deben tratarse como valoraciones del análisis AOIF y no como conclusiones verificadas mediante documentación corporativa.
 
 ## 5. Tesis de Inversión
 
-### Caso alcista
+La tesis favorable sostiene que Walmart puede combinar su escala, logística y propuesta de precios con la demanda de productos esenciales y el crecimiento de los canales digitales. El análisis identifica como posibles motores la expansión del comercio electrónico y las alianzas internacionales, así como eficiencias de cadena de suministro que podrían apoyar el margen bruto.
 
-- **Escala y posición competitiva:** la combinación de compras, distribución, densidad de tiendas, marca y canales digitales puede sostener una propuesta de valor competitiva en bienes esenciales. AOIF describe a Walmart como líder y califica su moat como amplio.
-- **Crecimiento y expansión de escala:** DDD señala un crecimiento de ingresos de 6,8% CAGR a tres años y AOIF aporta un crecimiento de 5,99%. Sin embargo, no coinciden plenamente y no están verificados: el ratio CAGR de DDD figura como no disponible y AOIF no especifica el periodo.
-- **Generación de efectivo:** DDD informa conversión de FCF de 61,9%. Si se confirma y se mantiene, podría ofrecer capacidad para reinversión y recompras. AOIF, no obstante, indica que no hay datos históricos suficientes para verificar esa conversión; además, DDD reporta una caída interanual del FCF TTM de 15,4%.
-- **Omnicanalidad y servicios:** la inversión en comercio electrónico, entrega, recogida y capacidades relacionadas puede complementar la red física. La evidencia recibida no cuantifica la contribución de estos negocios.
-- **Valoración frente al consenso aportado:** DDD registra un precio actual de 127,31 USD y un objetivo medio de 136,8 USD, atribuido a Stock Analysis y Yahoo Finance. Es una comparación del snapshot recibido, no una estimación independiente del valor intrínseco; no se incluyen fecha de captura ni enlaces directos a esos objetivos.
+Elementos que respaldan la tesis en los datos suministrados:
 
-**Síntesis:** la tesis favorable depende de que Walmart conserve su ventaja de escala y precios, sostenga el crecimiento y convierta las inversiones omnicanal en resultados sin deteriorar márgenes o flujo de caja. La evidencia financiera disponible es insuficiente para confirmar plenamente esos supuestos.
+- AOIF reporta crecimiento de ingresos de 5,99%, margen operativo de 4,07% y ROIC de 13,93%, aunque sin detallar período o metodología.
+- DDD reporta margen bruto de 24,92% y FCF/NI de 61,9%; no se aportan los cálculos subyacentes.
+- La escala de compras, la red logística, la marca y la combinación de tiendas y canales digitales se consideran fuentes de ventaja competitiva.
+- DDD plantea que el precio indicado de USD 127,31 podría no reflejar plenamente la expansión de margen y el crecimiento internacional. También reporta un consenso de USD 136,80, sin fecha de referencia verificable.
+
+DDD clasifica la oportunidad como “Multibagger” y asigna un score general de 73. Esas son evaluaciones del modelo, no hechos financieros verificados. La evidencia disponible no basta para validar por sí sola esa clasificación, especialmente porque el crecimiento de revenue y FCF investigado aparece como no disponible por falta de referencias explícitas a sus inputs.
 
 ## 6. Riesgos y Contra-Tesis
 
-### Caso bajista y riesgos
+### Riesgos principales
 
-- **Presión de precios y márgenes:** AOIF identifica como riesgo de alta probabilidad e impacto alto la compresión de márgenes brutos y operativos por competencia en precios. Un margen bruto decreciente también figura entre los falsadores de DDD.
-- **Ejecución omnicanal:** AOIF señala riesgo medio tanto en probabilidad como en impacto si el comercio electrónico, la automatización o la entrega se ejecutan de forma insuficiente o con costos elevados.
-- **FCF débil:** el dato reportado de crecimiento del FCF TTM de −15,4% contradice una lectura simple de mejora sostenida de generación de efectivo. Deben comprobarse el periodo, las causas y la evolución posterior.
-- **Deuda y cobertura de intereses:** DDD marca una cobertura de intereses de 0, inferior a su umbral de 2,0, y contempla un aumento inesperado de la deuda neta como falsador. El cálculo de cobertura no está validado con los datos disponibles.
-- **Dilución:** no hay datos de variación interanual de acciones, por lo que no puede evaluarse el riesgo de emisión o dilución.
-- **Riesgo de valoración:** AOIF califica el margen de seguridad como insuficiente. Los múltiplos aportados y el FCF yield de 0 requieren validación antes de sustentar una conclusión de valoración.
-- **Riesgo de demanda o shocks:** el escenario base de DDD identifica como falsadores un shock macroeconómico significativo o una caída abrupta del tráfico en tiendas.
+- **Competencia y presión de precios:** la competencia de minoristas y plataformas digitales podría exigir precios más bajos o elevar los costos de servicio. AOIF lo clasifica como un riesgo de impacto alto y probabilidad alta.
+- **Compresión de márgenes:** salarios, transporte, merma, inversión tecnológica y cambios en la mezcla de ventas pueden reducir la rentabilidad. AOIF lo clasifica como de impacto alto y probabilidad media.
+- **Debilitamiento del consumo:** DDD identifica una caída significativa del consumo discrecional como falsador. Una desaceleración también podría limitar el crecimiento, aunque la exposición a necesidades básicas puede modificar su efecto.
+- **Costos de energía:** un incremento abrupto figura como falsador en DDD y podría presionar costos operativos y logísticos.
+- **Cobertura de intereses:** DDD señala un ratio de 0, inferior al umbral de 2,0 utilizado en su bandera de riesgo. Como no se aportan datos de cálculo, debe tratarse como señal pendiente de validación, no como medida confirmada de vulnerabilidad.
+- **Dilución:** DDD indica que los datos sobre dilución de acciones no están disponibles, por lo que no puede evaluarse ese riesgo con la información proporcionada.
 
-### Falsadores que deben seguirse
+### Contra-tesis
 
-1. Erosión sostenida del margen bruto o del margen operativo.
-2. Aumento inesperado de la deuda neta o deterioro confirmado de la cobertura de intereses.
-3. Contracción persistente del FCF que no pueda explicarse o revertirse con datos posteriores.
-4. Caída abrupta del tráfico en tiendas o deterioro material del crecimiento de ingresos.
-5. Evidencia de que las inversiones omnicanal aumentan los costos sin mejorar la ejecución o la rentabilidad.
+La hipótesis bajista es que la presión competitiva y de costos puede impedir que el crecimiento digital se traduzca en mayor rentabilidad. Si el margen bruto cae o el crecimiento de ingresos se desacelera, la generación de efectivo y la valoración podrían quedar por debajo de las expectativas.
+
+Los escenarios de DDD incluyen un caso bajista con caída del margen bruto de 1,5 puntos porcentuales y crecimiento de ingresos inferior al 2% CAGR. Sus falsadores asociados —un incremento inesperado de las ventas online o una reducción de costos operativos— serían señales contrarias a ese escenario.
 
 ## 7. Catalizadores y Timeline
 
-Los inputs no especifican fechas para eventos corporativos concretos. Los catalizadores y sus posibles ventanas deben considerarse pendientes de fechas verificables.
-
-| Catalizador / seguimiento | Fecha disponible | Impacto potencial | Estado de evidencia |
+| Catalizador | Fecha esperada | Impacto potencial | Evidencia y estado |
 |---|---|---|---|
-| Crecimiento de ingresos | Sin fecha específica | Ampliar la base de clientes y la escala, si el crecimiento se confirma. | DDD menciona 6,8% CAGR a 3 años; el ratio correspondiente está marcado como no disponible. AOIF aporta 5,99% sin periodo. |
-| Conversión y crecimiento del FCF | Dato de FCF con fecha final 2026-10-31; escenario con horizonte 2027-12-04 | Una mejora o estabilización del FCF podría respaldar reinversión y recompras; una contracción sostenida sería negativa. | Conversión cercana al 60–61,9% no verificada por AOIF; crecimiento TTM de FCF de −15,4% reportado por DDD. |
-| Márgenes brutos y operativos | Sin fecha específica | La mejora podría reforzar la tesis de generación de efectivo; la erosión sería un falsador. | Catalizador y riesgo señalados por DDD y AOIF, sin serie temporal adjunta. |
-| Escenarios de precio de DDD | Fecha de análisis 2026-12-04; horizonte 2027-12-04 | Escenario base: 136,8 USD; escenario bajista: 81 USD. | Son resultados de escenarios aportados, no objetivos independientes con supuestos verificables completos. |
+| Expansión del comercio electrónico | Sin fecha específica | Puede impulsar ventas y reforzar la propuesta omnicanal; el efecto sobre beneficios depende de la rentabilidad del canal. | Identificado por DDD como catalizador. [Stock Analysis — financieros](https://stockanalysis.com/stocks/WMT/financials/), consultado el 2026-12-01. |
+| Alianzas y expansión internacional | Sin fecha específica | Posible aporte al crecimiento; no se aportan objetivos, acuerdos concretos ni fechas. | Catalizador descrito por DDD; evidencia específica no incluida. |
+| Eficiencias de cadena de suministro | Sin fecha específica | Podrían mejorar el margen bruto y compensar presiones de costos. | Identificado por DDD. [Stock Analysis — estadísticas](https://stockanalysis.com/stocks/WMT/statistics/), consultado el 2026-12-01. |
+| Evaluación de escenarios DDD | Horizonte al 2027-12-01 | Escenario alcista: USD 155; escenario bajista: USD 81. Son resultados de escenarios, no objetivos confirmados por la compañía. | Análisis fechado el 2026-12-07; fuentes de los escenarios aparecen como nulas en el input. |
 
 ## 8. Marco de Valoración
 
-AOIF no estima un valor intrínseco riguroso: indica que faltan precio de referencia, FCF actual verificable, deuda neta, acciones diluidas y supuestos explícitos de descuento y crecimiento. También califica el margen de seguridad como insuficiente.
+La valoración debería considerar la naturaleza minorista del negocio, sus márgenes reducidos, la inversión continua en infraestructura y tecnología, y la importancia de la generación de efectivo. Un análisis adecuado podría triangular:
 
-### Enfoques apropiados para investigar
+1. **Valoración relativa:** PER y EV/EBITDA frente a comparables como [[COST]] y [[TGT]], con ajustes por crecimiento, rentabilidad, mezcla de canales y estructura de capital.
+2. **Flujo de caja descontado:** estimaciones de ventas, márgenes, capital de trabajo, capex y FCF, junto con supuestos explícitos de tasa de descuento y crecimiento terminal.
+3. **Sensibilidad operativa:** variaciones en crecimiento de ingresos y margen bruto/operativo, prestando atención a los costos de personal, logística y tecnología.
 
-- **Flujo de caja descontado:** requiere FCF normalizado, inversión en capital, deuda neta, acciones diluidas y supuestos explícitos de crecimiento y tasa de descuento. Los datos recibidos no bastan para construirlo.
-- **Múltiplos comparables:** PER y EV/EBITDA están disponibles únicamente como valores aportados por AOIF, sin verificación independiente ni detalle suficiente del periodo. Su uso requiere contrastarlos con métricas consistentes de compañías relacionadas, incluidas [[COST]] y [[TGT]].
-- **Escenarios:** DDD aporta un escenario bajista de 81 USD y uno base de 136,8 USD, ambos con horizonte 2027-12-04 y fecha de análisis 2026-12-04. El escenario base asume crecimiento de ingresos de aproximadamente 6–7% CAGR y conversión de FCF cercana al 60%; el bajista supone presión de precios sobre márgenes y mayores costos de deuda. No se proporcionan fuentes para los precios objetivo ni un escenario alcista independiente.
+AOIF reporta PER de 48,0 y EV/EBITDA de 23,22, pero advierte que no puede estimar de forma fiable el valor intrínseco con la información disponible. Faltan un precio de mercado y una fecha verificables, una serie de FCF, deuda neta, acciones diluidas y supuestos de valoración. AOIF también califica el margen de seguridad como insuficiente y reporta FCF yield de 0, sin proporcionar los inputs necesarios para validar esos resultados.
 
-La diferencia entre el precio de 127,31 USD y el objetivo medio de 136,8 USD mencionados por DDD no demuestra por sí sola subvaloración. Depende de que el consenso, el precio y las hipótesis de crecimiento y márgenes sean comparables y estén correctamente fechados.
+DDD presenta un escenario bajista de USD 81 y uno alcista de USD 155, ambos con horizonte al 2027-12-01. El escenario alcista supone un aumento de 1,0 punto porcentual en margen bruto y CAGR de ingresos de 8%; el bajista supone una caída de 1,5 puntos y crecimiento inferior al 2% CAGR. No se aportan fuentes específicas para esos precios objetivo, por lo que deben leerse como escenarios modelados y no como estimaciones verificadas.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Qué periodo, fórmula y datos de entrada sustentan el crecimiento de ingresos de AOIF de 5,99% y el CAGR de 6,8% de DDD? ¿Por qué el cálculo del CAGR figura como no disponible?
-2. ¿Cuál es la definición, el periodo y la serie histórica de la conversión de FCF de 61,9%? ¿Cómo se reconcilia con el crecimiento de FCF TTM de −15,4%?
-3. ¿Cuál es el FCF actual y normalizado, y qué partidas explican su variación interanual?
-4. ¿Qué datos y fórmula producen la cobertura de intereses de 0? ¿Cuál es la deuda neta y cómo ha evolucionado?
-5. ¿Cuál es el número de acciones diluidas y su variación interanual? ¿Existe dilución neta?
-6. ¿A qué periodos corresponden el PER de 48,12, EV/EBITDA de 23,27 y FCF yield de 0? ¿Cómo se calculó este último?
-7. ¿Cuál era la fecha de captura del precio de 127,31 USD y del consenso medio de 136,8 USD? ¿Qué fuentes concretas respaldan cada cifra?
-8. ¿Qué supuestos detallados generan los precios de escenario de 81 y 136,8 USD? Los inputs no incluyen fuentes asociadas a esos resultados.
-9. ¿Cómo evolucionan las ventas comparables, el tráfico, los márgenes brutos y operativos, y la rentabilidad de las operaciones omnicanal?
-10. ¿Qué composición tiene el board, cómo se estructura la compensación de la dirección y cuál es la propiedad accionaria de insiders? El material recibido no contiene estos datos.
+- ¿Cuál es el período y la metodología exactos de las cifras de crecimiento de ingresos, margen operativo y ROIC reportadas por AOIF?
+- ¿Puede reconciliarse el CAGR de ingresos a 3 años de 6,8% con el crecimiento de ingresos de 5,99% reportado por AOIF?
+- ¿Cuáles son los valores históricos y recientes de flujo de caja operativo, capex y FCF, y qué explica el FCF/NI de 61,9%?
+- ¿Qué fórmula e inputs producen el ratio de cobertura de intereses de 0 señalado por DDD? ¿Es un dato faltante, una convención de proveedor o un resultado calculado?
+- ¿Cuál es la deuda neta, el calendario de vencimientos y la evolución de acciones diluidas?
+- ¿Qué rentabilidad y contribución al crecimiento aportan el comercio electrónico, Sam’s Club, publicidad, servicios e iniciativas internacionales?
+- ¿Qué evidencia cuantifica las mejoras esperadas de margen por eficiencias de cadena de suministro?
+- ¿Qué sustenta el precio de USD 127,31 y el consenso de USD 136,80, y a qué fecha corresponden?
+- ¿Qué supuestos de tasa de descuento, crecimiento terminal y estructura de capital se usarían para valorar el negocio?
+- ¿Quiénes integran el equipo directivo y el consejo, cuáles son sus incentivos y qué evidencia respalda las evaluaciones de alineamiento y asignación de capital de AOIF?
+- ¿Cómo evolucionan ventas comparables, crecimiento digital, rentabilidad de las ventas online, merma, gastos laborales y costos logísticos?
+
+**Estado de evidencia:** DDD registra 12 hechos verificados, 4 inferencias de modelo y 2 preguntas abiertas. Las métricas que los propios análisis marcan como no disponibles o sin inputs explícitos no se consideran verificadas en esta entrada.
 
 ---
 
