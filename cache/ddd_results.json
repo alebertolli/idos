@@ -1,35 +1,10 @@
 {
-  "total": 1,
-  "processed": [
-    {
-      "opp_id": "OPP-MB-WMT",
-      "ticker": "WMT",
-      "status": "quality_failed",
-      "score": 73.89,
-      "reason": "configured event trigger: quarterly_results (status=UNDER_RESEARCH)",
-      "errors": [
-        "Scenario validation status: invalid_pending_revision"
-      ]
-    }
-  ],
+  "processed": [],
+  "errors": [],
+  "total": 0,
+  "status": "none",
+  "event_type": "monthly",
+  "force": false,
   "skipped": [],
-  "assessments": [],
-  "errors": [
-    {
-      "ticker": "WMT",
-      "opp_id": "OPP-MB-WMT",
-      "status": "quality_failed",
-      "error": "Scenario validation status: invalid_pending_revision",
-      "errors": [
-        "Scenario validation status: invalid_pending_revision"
-      ]
-    }
-  ],
-  "status": "failed",
-  "deferred_count": 1,
-  "quarantined_count": 17,
-  "capacity_failure": null,
-  "event_type": "quarterly-results",
-  "force": true,
-  "stale_days_threshold": 30
+  "assessments": []
 }
