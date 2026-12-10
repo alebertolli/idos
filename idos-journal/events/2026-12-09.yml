@@ -1,0 +1,48 @@
+events:
+- data:
+    metrics:
+    - revenue_cagr_3y_pct
+    - fcf_conversion_pct
+    - net_debt_ebitda
+    opp_id: OPP-MB-WMT
+    ticker: WMT
+  event_type: research:ratio_calculation_discarded
+  source: research_worker
+  timestamp: '2026-12-09T22:14:09.865717'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MB-WMT
+    ticker: WMT
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2026-12-09T22:14:09.867412'
+- data:
+    classification: Potential Multibagger
+    ddd_empty: false
+    event_evidence:
+      event_id: 3257dbd66e1a843e748a2cd18e5e3a62149c3095981bf7854e40ef3a52a46c21
+      event_type: quarterly_results
+      observed_at: '2026-12-10T01:13:26.912436+00:00'
+      occurred_at: '2026-11-19'
+      source_name: Yahoo Finance earnings calendar via yfinance
+      source_url: https://finance.yahoo.com/calendar/earnings/?symbol=WMT
+      summary: El calendario de resultados indica la fecha 2026-11-19. La fecha no
+        confirma por sí sola la publicación del reporte; Research debe verificar el
+        resultado en una fuente primaria.
+      ticker: WMT
+    event_type: quarterly_results
+    hypotheses: 4
+    input_snapshot_sha256: 7e07eabee9beb3d11b11805f77865d8c48bcd3aee2d808d22d48b4e569a10d35
+    opp_id: OPP-MB-WMT
+    original_status: UNDER_RESEARCH
+    score: 73.89
+    strategy_version: '1.5'
+    ticker: WMT
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-09T22:15:22.385522'
