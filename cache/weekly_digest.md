@@ -1,6 +1,6 @@
 # IDOS DDD Research Digest
 
-_Generado: 2026-12-11 01:03 AR _
+_Generado: 2026-12-11 01:12 AR _
 
 ## Resumen
 
@@ -12,17 +12,19 @@ _Generado: 2026-12-11 01:03 AR _
 
 ### STEP 2 - Research (DDD + AOIF + Hypothesis)
 
-- ✅ **ADBE** (OPP-20261023-006): score=78, class=?
+- ✅ **WMT** (OPP-MB-WMT): score=73.89, class=?
 
 ### STEP 3-7 - Assessment Pipeline
 
-- ⚠️ **ADBE**
-  - Opp: [OPP-20261023-006]
-  - Conviction: 63/100 | Rec: BLOCKED
-  - Scores: Business: 72 | Valuation: 60 | Recovery: 60 | Risk: 60 | Portfolio: 50
+- ⚠️ **WMT**
+  - Opp: [OPP-MB-WMT]
+  - Conviction: 48/100 | Rec: BLOCKED
+  - Scores: Business: 42 | Valuation: 50 | Recovery: 44 | Risk: 60 | Portfolio: 50
   - Rules BLOCKED:
-    - 🚫 RULE-005: Conviction: 63/65
-    - 🚫 RULE-008: B/R 2.5:1 ❌ (Bull +78.9% / Bear -31.4%)
+    - 🚫 RULE-001: Business quality: 42/70
+    - 🚫 RULE-003: Rerating: 44/50
+    - 🚫 RULE-005: Conviction: 48/65
+    - 🚫 RULE-008: B/R 0.7:1 ❌ (Bull +24.4% / Bear -35.0%)
 
 ---
 

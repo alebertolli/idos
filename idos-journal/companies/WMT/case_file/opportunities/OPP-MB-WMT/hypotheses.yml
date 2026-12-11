@@ -1,158 +1,185 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El margen bruto reportado en Q2 2027 es inferior al 25.0%
+  - condition: El crecimiento acumulado de ingresos de los cuatro trimestres comparables
+      es inferior al 4%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Walmart no completa la implementación del sistema de IA en al menos
-      el 80% de sus tiendas de EE.UU.
+  - condition: Los ingresos acumulados de los cuatro trimestres son inferiores a los
+      del período comparable anterior.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen bruto reportado en Q2 2027 es inferior al 25.0%
-  - Walmart no completa la implementación del sistema de IA en al menos el 80% de
-    sus tiendas de EE.UU.
+  - El crecimiento acumulado de ingresos de los cuatro trimestres comparables es inferior
+    al 4%.
+  - Los ingresos acumulados de los cuatro trimestres son inferiores a los del período
+    comparable anterior.
   horizon: medio
   id: H1-OPP-MB-WMT
   opportunity_id: OPP-MB-WMT
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-06-30'
-    expected: 25.5
+    deadline: '2027-12-11'
+    expected: 4.0
     met: null
-    metric: gross_margin_percent
-    prediction: El margen bruto de Walmart alcanzará el 25.5% en el reporte del segundo
-      trimestre de 2027.
-    unit: '%'
-  priority: critical
+    metric: crecimiento interanual de ingresos acumulados en cuatro trimestres
+    prediction: Al cierre de los cuatro trimestres consecutivos más recientes reportados
+      hasta el 2027-12-11, los ingresos acumulados de esos trimestres serán al menos
+      un 4% superiores a los de los cuatro trimestres comparables anteriores.
+    unit: porcentaje mínimo
+  priority: important
   probability: 0.5
-  rationale: La IA permite reducir pérdidas por exceso de inventario y mejorar la
-    disponibilidad de productos, lo que históricamente ha elevado márgenes en retailers
-    que adoptan tecnología similar. Walmart ya ha invertido en plataformas de datos
-    y tiene capacidad de despliegue a gran escala.
-  review_trigger: Si al 30 de junio de 2027 el margen bruto está por debajo del 25.0%
-    o la cobertura de la implementación es menor al 80%, abandonaremos la hipótesis.
+  rationale: La tesis plantea crecimiento moderado y el modelo de Walmart combina
+    ventas recurrentes de alimentación y productos de consumo básico con ventas digitales.
+    Esa combinación puede sostener el crecimiento, aunque no elimina la sensibilidad
+    a la competencia, los precios y el gasto del consumidor.
+  review_trigger: Dejar de creerla si un informe trimestral publicado antes del 2027-12-11
+    muestra que los ingresos de los últimos cuatro trimestres crecieron menos del
+    2% interanual.
   secondary_hypotheses: []
-  statement: Walmart implementará un sistema de optimización de inventario basado
-    en IA en sus tiendas de EE.UU., lo que incrementará su margen bruto.
+  statement: Walmart mantendrá un crecimiento positivo y moderado de sus ingresos
+    durante los próximos cuatro trimestres reportados.
   status: ACTIVE
   ticker: WMT
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: FCF reportado en 2027 sigue siendo negativo
+  - condition: La razón entre beneficio operativo y gasto por intereses de los últimos
+      cuatro trimestres es inferior a 8 veces.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La razón de cobertura de intereses es inferior a 1.0
+  - condition: La razón cae por debajo de 8 veces en dos informes trimestrales consecutivos
+      publicados antes de la fecha objetivo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - FCF reportado en 2027 sigue siendo negativo
-  - La razón de cobertura de intereses es inferior a 1.0
+  - La razón entre beneficio operativo y gasto por intereses de los últimos cuatro
+    trimestres es inferior a 8 veces.
+  - La razón cae por debajo de 8 veces en dos informes trimestrales consecutivos publicados
+    antes de la fecha objetivo.
   horizon: medio
   id: H2-OPP-MB-WMT
   opportunity_id: OPP-MB-WMT
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-31'
-    expected: 2.0
+    deadline: '2027-12-11'
+    expected: 8.0
     met: null
-    metric: free_cash_flow
-    prediction: Walmart reportará un FCF positivo de al menos 2.0 mil millones USD
-      y una razón de cobertura de intereses de 1.2 o superior en el reporte anual
-      de 2027.
-    unit: USD billions
-  priority: important
+    metric: beneficio operativo dividido por gasto por intereses
+    prediction: En los últimos cuatro trimestres reportados hasta el 2027-12-11, el
+      beneficio operativo dividido por el gasto por intereses será al menos 8 veces.
+    unit: veces como mínimo
+  priority: critical
   probability: 0.5
-  rationale: La mejora operativa esperada (ver H1) y la optimización del capital de
-    trabajo reducirán la salida de efectivo, mientras que la gestión de deuda está
-    enfocada en alargar vencimientos, lo que debería generar FCF positivo y cubrir
-    los gastos por intereses.
-  review_trigger: Si al 31 de diciembre de 2027 el FCF sigue negativo o la cobertura
-    de intereses está bajo 1.0, descartaremos la hipótesis.
-  secondary_hypotheses:
-  - H1-OPP-MB-WMT
-  statement: El flujo de caja libre (FCF) de Walmart volverá a ser positivo y la cobertura
-    de intereses superará 1.0 antes de fin de 2027.
+  rationale: La tesis identifica la cobertura de intereses como un riesgo. La hipótesis
+    es que el beneficio operativo continuará superando ampliamente los gastos por
+    intereses; se evalúa mediante una razón observable y no mediante una valoración
+    subjetiva del riesgo.
+  review_trigger: Dejar de creerla al publicarse un informe que sitúe la cobertura
+    de intereses de los últimos cuatro trimestres por debajo de 8 veces.
+  secondary_hypotheses: []
+  statement: Walmart conservará una cobertura de intereses suficiente para que los
+    gastos financieros no erosionen materialmente su capacidad de generar beneficios
+    operativos.
   status: ACTIVE
   ticker: WMT
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El precio de cierre el 30/06/2028 está por debajo de 150 USD
+  - condition: El promedio ponderado de acciones diluidas aumenta más del 1% interanual
+      en el período comparable de cuatro trimestres.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: Dos informes trimestrales consecutivos muestran un crecimiento interanual
+      superior al 1% en el promedio ponderado de acciones diluidas.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El precio de cierre el 30/06/2028 está por debajo de 150 USD
-  horizon: largo
+  - El promedio ponderado de acciones diluidas aumenta más del 1% interanual en el
+    período comparable de cuatro trimestres.
+  - Dos informes trimestrales consecutivos muestran un crecimiento interanual superior
+    al 1% en el promedio ponderado de acciones diluidas.
+  horizon: medio
   id: H3-OPP-MB-WMT
   opportunity_id: OPP-MB-WMT
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-06-30'
-    expected: 150.0
+    deadline: '2027-12-11'
+    expected: 1.0
     met: null
-    metric: stock_price
-    prediction: El precio de cierre de la acción de Walmart será igual o superior
-      a 150 USD el 30 de junio de 2028.
-    unit: USD
+    metric: crecimiento interanual del promedio ponderado de acciones diluidas
+    prediction: El promedio ponderado de acciones diluidas de los cuatro trimestres
+      reportados más recientes hasta el 2027-12-11 será como máximo un 1% superior
+      al promedio de los cuatro trimestres comparables anteriores.
+    unit: porcentaje máximo
   priority: important
   probability: 0.5
-  rationale: La combinación de un margen bruto más alto (H1) y un FCF positivo con
-    mejor cobertura de intereses (H2) reducirá la percepción de riesgo y aumentará
-    el múltiplo EV/EBITDA, impulsando el precio de la acción.
-  review_trigger: Si el precio de cierre el 30 de junio de 2028 es menor a 150 USD,
-    la hipótesis se considerará refutada.
-  secondary_hypotheses:
-  - H1-OPP-MB-WMT
-  - H2-OPP-MB-WMT
-  statement: El precio de la acción de Walmart superará los 150 USD antes del 30 de
-    junio de 2028, reflejando una revaloración basada en la mejora de métricas financieras
-    y operativas.
+  rationale: La tesis señala la posible dilución como riesgo. Si la emisión neta de
+    acciones se mantiene contenida, el aumento de acciones diluidas no debería absorber
+    una parte significativa del crecimiento económico de la empresa.
+  review_trigger: Dejar de creerla si un informe trimestral publicado antes del 2027-12-11
+    muestra un aumento interanual superior al 1% en el promedio ponderado de acciones
+    diluidas de los últimos cuatro trimestres.
+  secondary_hypotheses: []
+  statement: El crecimiento del número de acciones diluidas de Walmart será limitado
+    y no neutralizará materialmente el crecimiento del negocio por acción.
   status: ACTIVE
   ticker: WMT
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El ratio operativo/ingresos del segmento Internacional es superior
-      al 13.8% en Q1 2028
+  - condition: El precio de cierre de WMT el 2027-12-11 es igual o inferior a 140,04
+      USD.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El precio de cierre cae por debajo de 127,31 USD y permanece por debajo
+      de ese nivel durante 20 sesiones bursátiles consecutivas antes de la fecha objetivo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El ratio operativo/ingresos del segmento Internacional es superior al 13.8% en
-    Q1 2028
+  - El precio de cierre de WMT el 2027-12-11 es igual o inferior a 140,04 USD.
+  - El precio de cierre cae por debajo de 127,31 USD y permanece por debajo de ese
+    nivel durante 20 sesiones bursátiles consecutivas antes de la fecha objetivo.
   horizon: medio
   id: H4-OPP-MB-WMT
   opportunity_id: OPP-MB-WMT
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 13.5
+    deadline: '2027-12-11'
+    expected: 140.04
     met: null
-    metric: operating_expense_ratio
-    prediction: El ratio de gastos operativos/ingresos del segmento Internacional
-      será de 13.5% en el reporte del Q1 2028.
-    unit: '%'
-  priority: informational
+    metric: precio de cierre de la acción
+    prediction: El precio de cierre de WMT será superior a 140,04 USD en la fecha
+      objetivo, equivalente a una subida de al menos el 10% frente a 127,31 USD, sin
+      incluir dividendos.
+    unit: USD
+  priority: important
   probability: 0.5
-  rationale: Walmart está implementando iniciativas de eficiencia de costos y renegociación
-    de contratos en mercados internacionales, lo que históricamente reduce el gasto
-    operativo relativo a los ingresos.
-  review_trigger: Si al 31 de marzo de 2028 el ratio supera el 13.8%, la hipótesis
-    será descartada.
-  secondary_hypotheses: []
-  statement: El ratio de gastos operativos sobre ingresos del segmento Internacional
-    de Walmart disminuirá al 13.5% para el cierre del primer trimestre de 2028.
+  rationale: El precio de referencia indicado está por debajo del consenso medio,
+    lo que ofrece una posible fuente de convergencia de valoración. El crecimiento
+    de ingresos y la generación de caja que plantea la tesis podrían respaldar esa
+    convergencia, aunque un cambio en el consenso o una contracción del múltiplo podrían
+    impedirla.
+  review_trigger: Dejar de creerla si WMT cierra por debajo de 127,31 USD durante
+    20 sesiones bursátiles consecutivas, o si el consenso medio verificable deja de
+    superar ese precio antes del 2027-12-11.
+  secondary_hypotheses:
+  - H1-OPP-MB-WMT
+  - H2-OPP-MB-WMT
+  statement: La cotización de WMT superará los 140,04 USD antes del 2027-12-11, reflejando
+    una revaloración positiva desde el precio de referencia de 127,31 USD.
   status: ACTIVE
   ticker: WMT
   version: 1

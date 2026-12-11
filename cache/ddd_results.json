@@ -2,10 +2,10 @@
   "total": 1,
   "processed": [
     {
-      "opp_id": "OPP-20261023-006",
-      "ticker": "ADBE",
+      "opp_id": "OPP-MB-WMT",
+      "ticker": "WMT",
       "status": "completed",
-      "score": 78,
+      "score": 73.89,
       "reason": "configured event trigger: quarterly_results (status=UNDER_RESEARCH)",
       "errors": []
     }
@@ -13,38 +13,38 @@
   "skipped": [],
   "assessments": [
     {
-      "ticker": "ADBE",
-      "opp_id": "OPP-20261023-006",
+      "ticker": "WMT",
+      "opp_id": "OPP-MB-WMT",
       "status": "completed",
-      "conviction_score": 63,
+      "conviction_score": 48,
       "recommendation": "BLOCKED",
       "board_approved": false,
       "decision_type": null,
       "decision_id": null,
       "automatic_block_reason": "authorization_rules_not_all_passed",
       "assessments": {
-        "BusinessAssessmentEngine": 72,
-        "ValuationAssessmentEngine": 60,
-        "RecoveryAssessmentEngine": 60,
+        "BusinessAssessmentEngine": 42,
+        "ValuationAssessmentEngine": 50,
+        "RecoveryAssessmentEngine": 44,
         "RiskAssessmentEngine": 60,
         "PortfolioAssessmentEngine": 50
       },
       "rules_passed": [
-        "RULE-001",
-        "RULE-003",
         "RULE-004",
         "RULE-010"
       ],
       "rules_failed": [
+        "RULE-001",
+        "RULE-003",
         "RULE-005",
         "RULE-008"
       ],
       "rules_details": {
-        "RULE-001": "Business quality: 72/70",
-        "RULE-003": "Rerating: 60/50",
+        "RULE-001": "Business quality: 42/70",
+        "RULE-003": "Rerating: 44/50",
         "RULE-004": "Risk: 60/50",
-        "RULE-005": "Conviction: 63/65",
-        "RULE-008": "B/R 2.5:1 \u274c (Bull +78.9% / Bear -31.4%)",
+        "RULE-005": "Conviction: 48/65",
+        "RULE-008": "B/R 0.7:1 \u274c (Bull +24.4% / Bear -35.0%)",
         "RULE-010": "Fuente y fecha de corte verificadas; cobertura 5/5"
       },
       "data_quality": "good",
@@ -53,7 +53,7 @@
         "core_metric_coverage": "5/5",
         "missing_core_metrics": [],
         "source": "stockanalysis.com",
-        "as_of_date": "2026-11-27",
+        "as_of_date": "2026-10-31",
         "as_of_basis": "period_end_date",
         "as_of_date_source": "stockanalysis.com",
         "missing_provenance": [],
@@ -63,11 +63,11 @@
     }
   ],
   "errors": [],
-  "status": "partial_deferred",
-  "deferred_count": 1,
+  "status": "research_completed",
+  "deferred_count": 0,
   "quarantined_count": 17,
   "capacity_failure": null,
-  "event_type": "quarterly-results",
-  "force": true,
+  "event_type": "monthly",
+  "force": false,
   "stale_days_threshold": 30
 }
