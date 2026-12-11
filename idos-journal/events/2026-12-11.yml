@@ -1,0 +1,26 @@
+events:
+- data:
+    classification: compounder
+    ddd_empty: false
+    event_evidence:
+      event_id: 57ba3081f57e77c60d31638791c24aa94ce995642e3afb5f98efa0f5ab9a43b2
+      event_type: quarterly_results
+      observed_at: '2026-12-11T04:01:19.348461+00:00'
+      occurred_at: '2026-12-09'
+      source_name: Yahoo Finance earnings calendar via yfinance
+      source_url: https://finance.yahoo.com/calendar/earnings/?symbol=ADBE
+      summary: El calendario de resultados indica la fecha 2026-12-09. La fecha no
+        confirma por sí sola la publicación del reporte; Research debe verificar el
+        resultado en una fuente primaria.
+      ticker: ADBE
+    event_type: quarterly_results
+    hypotheses: 4
+    input_snapshot_sha256: 0acca0465d839bd8ba3e7137fefcf8863bc7ff42539b802d27a3c488f159eaf4
+    opp_id: OPP-20261023-006
+    original_status: UNDER_RESEARCH
+    score: 78
+    strategy_version: positive_fundamentals_v1
+    ticker: ADBE
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-11T01:03:29.121749'
