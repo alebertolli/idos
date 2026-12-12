@@ -1,0 +1,31 @@
+confidence: HIGH
+engine: ResearchWorker
+findings:
+- 'Classification: Defensiva de Crecimiento'
+- 'Market error: El mercado parece subestimar la capacidad de crecimiento de ingresos
+  y la solidez de caja.'
+- 'Thesis: Costco combina un modelo de membresía defensivo con crecimiento sostenido
+  de ingresos y generación de efectivo, lo que respalda una valoración superior al
+  precio actual.'
+generated_at: '2026-12-12T01:03:31.416087-03:00'
+id: ass-a5419cce
+recommendation: REVIEW
+risks:
+- descripcion: Cobertura de intereses insuficiente (interest_coverage = 0)
+  fuente:
+  - as_of_date: '2026-12-12'
+    name: stockanalysis
+    url: https://stockanalysis.com/stocks/COST/statistics/
+- descripcion: Falta de datos de dilución de acciones impide evaluar posible emisión
+    futura
+  fuente: []
+- descripcion: Dependencia de crecimiento de membresías en mercados saturados
+  fuente: []
+- descripcion: Volatilidad de 90 días alta (18.8%) indica sensibilidad a shocks macro
+  fuente:
+  - as_of_date: '2026-12-01'
+    name: yfinance
+    url: https://finance.yahoo.com/quote/COST/history/
+score: 79
+status: COMPLETED
+version: '3.0'

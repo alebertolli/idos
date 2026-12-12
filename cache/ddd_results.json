@@ -2,10 +2,10 @@
   "total": 1,
   "processed": [
     {
-      "opp_id": "OPP-20261023-042",
+      "opp_id": "OPP-MB-COST",
       "ticker": "COST",
       "status": "completed",
-      "score": 85,
+      "score": 79,
       "reason": "configured event trigger: quarterly_results (status=UNDER_RESEARCH)",
       "errors": []
     }
@@ -14,9 +14,9 @@
   "assessments": [
     {
       "ticker": "COST",
-      "opp_id": "OPP-20261023-042",
+      "opp_id": "OPP-MB-COST",
       "status": "completed",
-      "conviction_score": 54,
+      "conviction_score": 53,
       "recommendation": "BLOCKED",
       "board_approved": false,
       "decision_type": null,
@@ -25,7 +25,7 @@
       "assessments": {
         "BusinessAssessmentEngine": 56,
         "ValuationAssessmentEngine": 50,
-        "RecoveryAssessmentEngine": 54,
+        "RecoveryAssessmentEngine": 50,
         "RiskAssessmentEngine": 60,
         "PortfolioAssessmentEngine": 50
       },
@@ -41,9 +41,9 @@
       ],
       "rules_details": {
         "RULE-001": "Business quality: 56/70",
-        "RULE-003": "Rerating: 54/50",
+        "RULE-003": "Rerating: 50/50",
         "RULE-004": "Risk: 60/50",
-        "RULE-005": "Conviction: 54/65",
+        "RULE-005": "Conviction: 53/65",
         "RULE-008": "B/R 0.9:1 \u274c (Bull +25.4% / Bear -26.6%)",
         "RULE-010": "Fuente y fecha de corte verificadas; cobertura 5/5"
       },
@@ -63,11 +63,11 @@
     }
   ],
   "errors": [],
-  "status": "partial_deferred",
-  "deferred_count": 1,
+  "status": "research_completed",
+  "deferred_count": 0,
   "quarantined_count": 17,
   "capacity_failure": null,
-  "event_type": "quarterly-results",
-  "force": true,
+  "event_type": "monthly",
+  "force": false,
   "stale_days_threshold": 30
 }
