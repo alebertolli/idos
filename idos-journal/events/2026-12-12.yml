@@ -24,3 +24,50 @@ events:
   event_type: research:force_reprocess
   source: research_worker
   timestamp: '2026-12-12T00:55:11.944596'
+- data:
+    metrics:
+    - revenue_cagr_3y_pct
+    - fcf_conversion_pct
+    - net_debt_ebitda
+    opp_id: OPP-MB-COST
+    ticker: COST
+  event_type: research:ratio_calculation_discarded
+  source: research_worker
+  timestamp: '2026-12-12T01:02:20.929788'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MB-COST
+    ticker: COST
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2026-12-12T01:02:20.934293'
+- data:
+    classification: Defensiva de Crecimiento
+    ddd_empty: false
+    event_evidence:
+      event_id: f7ca87cb2f8185976f5309a50cc5d9f2a801002c2c24c11ab745e39b82af1a5f
+      event_type: quarterly_results
+      observed_at: '2026-12-12T03:53:10.104378+00:00'
+      occurred_at: '2026-12-10'
+      source_name: Yahoo Finance earnings calendar via yfinance
+      source_url: https://finance.yahoo.com/calendar/earnings/?symbol=COST
+      summary: El calendario de resultados indica la fecha 2026-12-10. La fecha no
+        confirma por sí sola la publicación del reporte; Research debe verificar el
+        resultado en una fuente primaria.
+      ticker: COST
+    event_type: quarterly_results
+    hypotheses: 4
+    input_snapshot_sha256: 6945e8637e88e76498cac3255b70113edf0c4537c1c07d1df0c45329e78ef733
+    opp_id: OPP-MB-COST
+    original_status: UNDER_RESEARCH
+    score: 79
+    strategy_version: '1.5'
+    ticker: COST
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-12T01:03:31.484570'
