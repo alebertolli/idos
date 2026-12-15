@@ -1,194 +1,220 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: La tasa de renovación publicada para Estados Unidos y Canadá es inferior
-      a 90,0%.
+  - condition: No se aplica ningún aumento de al menos 5 USD en la tarifa Gold Star
+      de Estados Unidos y Canadá antes de la fecha objetivo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La empresa deja de divulgar una métrica comparable y no ofrece datos
-      suficientes para estimar la retención.
+  - condition: La tasa de renovación de Estados Unidos y Canadá cae por debajo del
+      90,0% en el primer ejercicio fiscal completo posterior al aumento.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La empresa atribuye explícitamente una reducción de renovaciones al
+      incremento de tarifas.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La tasa de renovación publicada para Estados Unidos y Canadá es inferior a 90,0%.
-  - La empresa deja de divulgar una métrica comparable y no ofrece datos suficientes
-    para estimar la retención.
+  - No se aplica ningún aumento de al menos 5 USD en la tarifa Gold Star de Estados
+    Unidos y Canadá antes de la fecha objetivo.
+  - La tasa de renovación de Estados Unidos y Canadá cae por debajo del 90,0% en el
+    primer ejercicio fiscal completo posterior al aumento.
+  - La empresa atribuye explícitamente una reducción de renovaciones al incremento
+    de tarifas.
   horizon: medio
   id: H1-OPP-20261023-042
   opportunity_id: OPP-20261023-042
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-10-15'
+    deadline: '2028-10-15'
     expected: 90.0
     met: null
-    metric: Tasa de renovación de socios en Estados Unidos y Canadá
-    prediction: En el primer informe anual o trimestral publicado que incluya la tasa
-      de renovación correspondiente al cierre del ejercicio fiscal 2027, la tasa de
-      renovación en Estados Unidos y Canadá será de al menos 90,0%.
-    unit: '%'
+    metric: Aumento de la tarifa Gold Star en Estados Unidos y Canadá, y tasa de renovación
+      regional posterior
+    prediction: Antes del 2028-10-15, Costco anunciará y aplicará un aumento de al
+      menos 5 USD en la tarifa anual de la membresía Gold Star en Estados Unidos y
+      Canadá; en el primer ejercicio fiscal completo posterior al aumento, la tasa
+      de renovación de Estados Unidos y Canadá será al menos del 90,0%.
+    unit: USD de aumento mínimo; renovación mínima del 90,0%
   priority: critical
   probability: 0.5
-  rationale: La propuesta de valor de precios bajos, surtido limitado y beneficios
-    de membresía puede sostener la renovación y reducir la sensibilidad de los socios
-    al precio. La tesis de inversión identifica la retención como una fortaleza central,
-    pero debe verificarse con las cifras que Costco publique después de la fecha de
-    corte.
-  review_trigger: Dejar de creerla si una divulgación de Costco anterior o igual al
-    2027-10-15 informa una tasa de renovación inferior a 90,0% para Estados Unidos
-    y Canadá, o confirma un deterioro sostenido respecto de la métrica comparable
-    anterior.
+  rationale: La propuesta de valor basada en precios bajos, surtido limitado y alta
+    rotación de inventario puede hacer que la membresía siga siendo rentable para
+    los hogares incluso después de un aumento de tarifa. La elevada renovación histórica
+    es un indicio de resiliencia, aunque no garantiza que se mantenga tras futuros
+    incrementos.
+  review_trigger: Dejar de creerla si Costco no anuncia un aumento antes del 2028-10-15
+    o si, tras aplicarlo, la tasa de renovación de Estados Unidos y Canadá baja del
+    90,0% en el primer ejercicio fiscal completo posterior.
   secondary_hypotheses: []
-  statement: Costco mantendrá una alta retención de socios en Estados Unidos y Canadá
-    durante el próximo año, incluso sin depender de nuevos aumentos de tarifas.
+  statement: Costco podrá aumentar las tarifas de membresía en Estados Unidos y Canadá
+    sin provocar una caída material en la tasa de renovación.
   status: ACTIVE
   ticker: COST
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento interanual de ventas netas del ejercicio fiscal 2027
-      es inferior a 7,0%.
+  - condition: El crecimiento interanual de las ventas comparables digitales en el
+      ejercicio fiscal 2027 es inferior al 10%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Costco no publica datos que permitan comparar las ventas netas de ambos
-      ejercicios sobre una base consistente.
+  - condition: El crecimiento de las ventas comparables internacionales, excluyendo
+      Estados Unidos y medido en moneda constante, es inferior al 5%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La empresa deja de publicar métricas comparables que permitan verificar
+      estos umbrales y no ofrece una medida equivalente.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El crecimiento interanual de ventas netas del ejercicio fiscal 2027 es inferior
-    a 7,0%.
-  - Costco no publica datos que permitan comparar las ventas netas de ambos ejercicios
-    sobre una base consistente.
-  horizon: medio
+  - El crecimiento interanual de las ventas comparables digitales en el ejercicio
+    fiscal 2027 es inferior al 10%.
+  - El crecimiento de las ventas comparables internacionales, excluyendo Estados Unidos
+    y medido en moneda constante, es inferior al 5%.
+  - La empresa deja de publicar métricas comparables que permitan verificar estos
+    umbrales y no ofrece una medida equivalente.
+  horizon: corto
   id: H2-OPP-20261023-042
   opportunity_id: OPP-20261023-042
   parent_id: ''
   predictions:
   - actual: null
     deadline: '2027-10-15'
-    expected: 7.0
+    expected: 10.0
     met: null
-    metric: Crecimiento interanual de ventas netas en el ejercicio fiscal 2027
-    prediction: Las ventas netas consolidadas del ejercicio fiscal 2027 crecerán al
-      menos 7,0% frente al ejercicio fiscal 2026, según los estados financieros anuales
-      publicados hasta el 2027-10-15.
-    unit: '%'
+    metric: Crecimiento interanual de ventas comparables digitales en FY2027
+    prediction: En el ejercicio fiscal que termine en 2027, las ventas comparables
+      digitales crecerán al menos un 10% interanual y las ventas comparables internacionales,
+      excluyendo Estados Unidos, crecerán al menos un 5% en moneda constante.
+    unit: porcentaje mínimo; las ventas comparables internacionales deben crecer al
+      menos 5% en moneda constante
   priority: important
   probability: 0.5
-  rationale: El modelo de membresía puede impulsar visitas recurrentes y compras de
-    alto volumen; la apertura de nuevos almacenes añade capacidad de venta. La predicción
-    es falsable con las ventas netas reportadas, aunque la contribución de cada motor
-    deberá comprobarse con los datos de ventas comparables y aperturas.
-  review_trigger: Dejar de creerla cuando Costco publique las ventas netas anuales
-    del ejercicio fiscal 2027, o el 2027-10-15 si para entonces no se han publicado
-    datos comparables.
-  secondary_hypotheses:
-  - H1-OPP-20261023-042
-  statement: Costco aumentará sus ventas netas en el ejercicio fiscal 2027, apoyada
-    por la expansión de ventas comparables y el crecimiento de su red de almacenes.
+  rationale: La inversión en comercio electrónico, logística y canales digitales puede
+    ampliar las ocasiones de compra y mejorar la conveniencia; la apertura de almacenes
+    en mercados internacionales puede añadir ventas y miembros. La tesis requiere
+    que ese crecimiento se traduzca en ventas comparables, y no dependa exclusivamente
+    de nuevas aperturas o de inflación.
+  review_trigger: Dejar de creerla cuando se publiquen los resultados del ejercicio
+    fiscal 2027 si cualquiera de los dos indicadores queda por debajo de su umbral,
+    o si no existe información pública comparable para comprobarlos.
+  secondary_hypotheses: []
+  statement: La expansión de las ventas digitales y de los mercados internacionales
+    permitirá a Costco sostener un crecimiento de ventas comparable superior al de
+    una operación centrada únicamente en el mercado estadounidense.
   status: ACTIVE
   ticker: COST
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El flujo de caja libre calculado con los estados financieros anuales
-      es inferior a 6.000 millones de dólares.
+  - condition: El flujo de caja libre de FY2027 crece menos del 8% interanual o disminuye.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía no publica partidas suficientes para calcular el flujo
-      de caja operativo menos las compras de propiedades y equipo.
+  - condition: El margen operativo de FY2027 cae más de 0,20 puntos porcentuales frente
+      a FY2026.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El aumento del flujo de caja libre se debe principalmente a factores
+      temporales de capital circulante, sin mejora comparable del efectivo generado
+      por las operaciones.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El flujo de caja libre calculado con los estados financieros anuales es inferior
-    a 6.000 millones de dólares.
-  - La compañía no publica partidas suficientes para calcular el flujo de caja operativo
-    menos las compras de propiedades y equipo.
-  horizon: medio
+  - El flujo de caja libre de FY2027 crece menos del 8% interanual o disminuye.
+  - El margen operativo de FY2027 cae más de 0,20 puntos porcentuales frente a FY2026.
+  - El aumento del flujo de caja libre se debe principalmente a factores temporales
+    de capital circulante, sin mejora comparable del efectivo generado por las operaciones.
+  horizon: corto
   id: H3-OPP-20261023-042
   opportunity_id: OPP-20261023-042
   parent_id: ''
   predictions:
   - actual: null
     deadline: '2027-10-15'
-    expected: 6000.0
+    expected: 8.0
     met: null
-    metric: Flujo de caja libre del ejercicio fiscal 2027
-    prediction: El flujo de caja libre del ejercicio fiscal 2027 será de al menos
-      6.000 millones de dólares, calculado como flujo de caja neto de actividades
-      operativas menos compras de propiedades y equipo.
-    unit: millones de USD, mínimo
+    metric: Crecimiento interanual del flujo de caja libre en FY2027
+    prediction: En el ejercicio fiscal 2027, el flujo de caja libre, definido como
+      flujo de efectivo operativo menos compras de propiedad y equipo, será al menos
+      un 8% superior al del ejercicio fiscal 2026 y el margen operativo no caerá más
+      de 0,20 puntos porcentuales respecto al ejercicio fiscal 2026.
+    unit: porcentaje mínimo; el margen operativo no debe caer más de 0,20 puntos porcentuales
+      frente a FY2026
   priority: critical
   probability: 0.5
-  rationale: La tesis atribuye a Costco un nivel de CAPEX relativamente bajo frente
-    a su escala y una elevada capacidad de generar efectivo. Si las ventas y la operación
-    se mantienen sólidas, el flujo de caja operativo debería cubrir las inversiones
-    en almacenes y otros activos con un excedente material. El capital circulante
-    puede introducir volatilidad, por lo que la métrica debe calcularse con cifras
-    reportadas.
-  review_trigger: Dejar de creerla cuando se publiquen los estados financieros del
-    ejercicio fiscal 2027 o, si no están disponibles, el 2027-10-15.
+  rationale: Las cuotas de membresía son una fuente de ingresos recurrentes y, en
+    general, de alto margen; una mayor base de miembros o tarifas más altas puede
+    aportar efectivo adicional. La hipótesis también exige que los costes de expansión,
+    salarios, logística y comercio electrónico no absorban ese beneficio.
+  review_trigger: Dejar de creerla tras la publicación de los resultados de FY2027
+    si el flujo de caja libre crece menos del 8% o si el margen operativo cae más
+    de 0,20 puntos porcentuales frente a FY2026.
   secondary_hypotheses:
+  - H1-OPP-20261023-042
   - H2-OPP-20261023-042
-  statement: Costco generará flujo de caja libre positivo y superior a 6.000 millones
-    de dólares en el ejercicio fiscal 2027.
+  statement: El crecimiento de los ingresos por membresías y de las ventas permitirá
+    aumentar el flujo de caja libre anual de Costco sin deteriorar de forma significativa
+    el margen operativo.
   status: ACTIVE
   ticker: COST
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: Ningún precio de cierre entre el 2026-12-12 y el 2027-12-12 alcanza
-      el 90% del precio objetivo mediano fijado al 2026-12-12.
+  - condition: La rentabilidad total de COST desde el 2026-12-15 hasta el 2028-12-15
+      no supera la del S&P 500 por al menos 10 puntos porcentuales.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: No se puede verificar con una fuente archivada el precio objetivo mediano
-      de consenso correspondiente al 2026-12-12.
+  - condition: El rendimiento relativo inferior se produce pese a que el flujo de
+      caja libre cumple el umbral definido en H3, lo que indicaría que la prima de
+      valoración no se sostiene.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Ningún precio de cierre entre el 2026-12-12 y el 2027-12-12 alcanza el 90% del
-    precio objetivo mediano fijado al 2026-12-12.
-  - No se puede verificar con una fuente archivada el precio objetivo mediano de consenso
-    correspondiente al 2026-12-12.
+  - La rentabilidad total de COST desde el 2026-12-15 hasta el 2028-12-15 no supera
+    la del S&P 500 por al menos 10 puntos porcentuales.
+  - El rendimiento relativo inferior se produce pese a que el flujo de caja libre
+    cumple el umbral definido en H3, lo que indicaría que la prima de valoración no
+    se sostiene.
   horizon: medio
   id: H4-OPP-20261023-042
   opportunity_id: OPP-20261023-042
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-12'
-    expected: 90.0
+    deadline: '2028-12-15'
+    expected: 10.0
     met: null
-    metric: Precio de cierre como porcentaje del precio objetivo mediano de consenso
-      fijado al 2026-12-12
-    prediction: Antes del 2027-12-12, el precio de cierre de COST alcanzará al menos
-      el 90% del precio objetivo mediano de consenso publicado y archivado al 2026-12-12;
-      comparar el precio de cierre con ese objetivo fijo y excluir dividendos.
-    unit: '%'
+    metric: Exceso de rentabilidad total de COST frente al S&P 500
+    prediction: Entre el cierre del 2026-12-15 y el cierre del 2028-12-15, la rentabilidad
+      total de COST, incluidos dividendos, superará en al menos 10 puntos porcentuales
+      la rentabilidad total del S&P 500.
+    unit: puntos porcentuales acumulados
   priority: important
   probability: 0.5
-  rationale: Si se mantienen la retención de socios, el crecimiento de ventas y la
-    generación de efectivo, los resultados publicados podrían respaldar una convergencia
-    parcial hacia las valoraciones de los analistas. La tesis plantea que la cotización
-    está por debajo del consenso, pero esa relación debe comprobarse con una referencia
-    fijada en la fecha de corte para evitar que el objetivo cambie retrospectivamente.
-  review_trigger: Dejar de creerla el 2027-12-12 si COST no ha cerrado en ninguna
-    sesión a un precio igual o superior al 90% del objetivo mediano archivado al 2026-12-12;
-    descartarla antes si se demuestra que la referencia de consenso no es verificable.
+  rationale: Si las cuotas de membresía, las ventas digitales e internacionales y
+    el flujo de caja libre avanzan según lo previsto, el mercado podría reconocer
+    una mayor durabilidad del crecimiento y sostener una prima de valoración. La elevada
+    valoración inicial también constituye un riesgo y puede limitar el rendimiento
+    relativo incluso si el negocio cumple.
+  review_trigger: Dejar de creerla el 2028-12-15 si el exceso de rentabilidad total
+    de COST frente al S&P 500 es inferior a 10 puntos porcentuales; reconsiderarla
+    antes si los resultados de FY2027 invalidan H3.
   secondary_hypotheses:
-  - H1-OPP-20261023-042
-  - H2-OPP-20261023-042
   - H3-OPP-20261023-042
-  statement: La cotización de COST reducirá parte de su descuento frente al consenso
-    de analistas vigente en la fecha de corte.
+  statement: La generación de efectivo y el crecimiento del negocio permitirán que
+    la acción de Costco supere la rentabilidad total del índice S&P 500 durante los
+    próximos dos años.
   status: ACTIVE
   ticker: COST
   version: 1
