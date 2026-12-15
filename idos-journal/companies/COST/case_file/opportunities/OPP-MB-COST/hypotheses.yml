@@ -1,19 +1,18 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: La tasa de renovación se mantiene por debajo del 92% al cierre del
-      FY2027.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Una caída significativa (>5%) en la base de miembros activos durante
+  - condition: Crecimiento interanual de miembros inferior al 2% al cierre del Q3
       2027.
     metric: ''
     threshold: 0.0
     triggered: false
+  - condition: Reducción del número total de miembros respecto al Q4 2026.
+    metric: ''
+    threshold: 0.0
+    triggered: false
   falsification_conditions:
-  - La tasa de renovación se mantiene por debajo del 92% al cierre del FY2027.
-  - Una caída significativa (>5%) en la base de miembros activos durante 2027.
+  - Crecimiento interanual de miembros inferior al 2% al cierre del Q3 2027.
+  - Reducción del número total de miembros respecto al Q4 2026.
   horizon: corto
   id: H1-OPP-MB-COST
   opportunity_id: OPP-MB-COST
@@ -21,151 +20,144 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2027-12-31'
-    expected: 95.0
+    expected: 130.0
     met: null
-    metric: tasa_renovacion_membresias
-    prediction: La tasa de renovación de membresías alcanzará al menos el 95% al cierre
-      del FY2027.
-    unit: porcentaje
+    metric: miembros_totales
+    prediction: El total de miembros alcanzará 130 millones al cierre del ejercicio
+      fiscal 2027.
+    unit: millones
   priority: critical
   probability: 0.5
-  rationale: El modelo de membresía de Costco genera alta retención; la reciente mejora
-    en la oferta de servicios digitales y la expansión de la línea de productos premium
-    han aumentado la percepción de valor entre los miembros, como lo evidencian encuestas
-    de satisfacción del cliente del Q4 2026.
-  review_trigger: Si al 30 de junio de 2027 la tasa de renovación está por debajo
-    del 90%, reconsideraremos la hipótesis.
+  rationale: La alta tasa de renovación (>90%) combinada con la expansión internacional
+    y la estrategia de precios atractivos impulsa la captación de nuevos miembros,
+    como lo evidencian los últimos trimestres de crecimiento de membresías en EE.UU.
+    y Canadá.
+  review_trigger: Si el reporte de membresías del Q2 2027 muestra un crecimiento interanual
+    menor al 1%.
   secondary_hypotheses: []
-  statement: Costco incrementará su tasa de renovación de membresías al 95% en el
-    año fiscal 2027, impulsando un crecimiento sostenido de ingresos.
+  statement: El número total de miembros de Costco crecerá al menos un 5% anual hasta
+    finales de 2027.
   status: ACTIVE
   ticker: COST
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El FCF representa menos del 3% de los ingresos al cierre del FY2027.
+  - condition: Márgen operativo trimestral inferior al 2.0% en cualquier trimestre
+      de FY2028.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Una disminución sostenida del margen operativo en más de 2 puntos porcentuales
-      durante 2027.
+  - condition: Márgen operativo anual reportado para FY2028 menor al 2.4%.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El FCF representa menos del 3% de los ingresos al cierre del FY2027.
-  - Una disminución sostenida del margen operativo en más de 2 puntos porcentuales
-    durante 2027.
-  horizon: corto
+  - Márgen operativo trimestral inferior al 2.0% en cualquier trimestre de FY2028.
+  - Márgen operativo anual reportado para FY2028 menor al 2.4%.
+  horizon: medio
   id: H2-OPP-MB-COST
   opportunity_id: OPP-MB-COST
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-31'
-    expected: 5.0
+    deadline: '2028-12-31'
+    expected: 2.6
     met: null
-    metric: FCF_sobre_ingresos
-    prediction: El FCF representará al menos el 5% de los ingresos consolidados al
-      cierre del FY2027.
+    metric: margen_operativo
+    prediction: El margen operativo reportado para FY2028 será de al menos 2.6%.
     unit: porcentaje
   priority: important
   probability: 0.5
-  rationale: Costco ha implementado mejoras en la cadena de suministro y reducción
-    de costos logísticos, además de un crecimiento de ventas impulsado por la expansión
-    de tiendas internacionales, lo que históricamente ha elevado su conversión de
-    ingresos a FCF.
-  review_trigger: Si el reporte de resultados del Q3 2027 muestra un FCF inferior
-    al 4% de los ingresos, la hipótesis será revisada.
-  secondary_hypotheses:
-  - H1-OPP-MB-COST
-  statement: El flujo de caja libre (FCF) de Costco superará el 5% de sus ingresos
-    totales en el año fiscal 2027, reflejando una mayor eficiencia operativa.
+  rationale: La eficiencia de la cadena de suministro, el crecimiento de marcas propias
+    (Kirkland) y la disciplina de costos han permitido márgenes estables pese a la
+    inflación, como lo demuestran los últimos dos años de márgenes operativos entre
+    2.4% y 2.7%.
+  review_trigger: Si el informe del Q3 2027 muestra un margen operativo bajo 2.0%.
+  secondary_hypotheses: []
+  statement: El margen operativo de Costco se mantendrá por encima del 2.5% durante
+    todo el año fiscal 2028.
   status: ACTIVE
   ticker: COST
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El precio de la acción permanece por debajo de 1,050 USD al 30 de junio
-      de 2028.
+  - condition: EV/EBITDA superior a 14 en la fecha objetivo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El múltiplo EV/EBITDA se mantiene por debajo de 17x al cierre del Q2
-      2028.
+  - condition: Incremento sostenido del múltiplo por encima de 13 durante tres meses
+      consecutivos antes del 30/06/2028.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El precio de la acción permanece por debajo de 1,050 USD al 30 de junio de 2028.
-  - El múltiplo EV/EBITDA se mantiene por debajo de 17x al cierre del Q2 2028.
-  horizon: medio
+  - EV/EBITDA superior a 14 en la fecha objetivo.
+  - Incremento sostenido del múltiplo por encima de 13 durante tres meses consecutivos
+    antes del 30/06/2028.
+  horizon: largo
   id: H3-OPP-MB-COST
   opportunity_id: OPP-MB-COST
   parent_id: ''
   predictions:
   - actual: null
     deadline: '2028-06-30'
-    expected: 1150.0
+    expected: 11.8
     met: null
-    metric: precio_accion
-    prediction: El precio de la acción alcanzará al menos 1,150 USD antes del 2028-06-30.
-    unit: USD
+    metric: EV/EBITDA
+    prediction: El EV/EBITDA de Costco será de 11.8 al 30 de junio de 2028.
+    unit: ratio
   priority: important
   probability: 0.5
-  rationale: Los analistas están revalorando el sector de consumo defensivo tras la
-    estabilización de la inflación; Costco, con su modelo de membresía defensivo y
-    crecimiento de ventas, está bien posicionado para beneficiarse de una mayor disposición
-    a pagar múltiplos premium.
-  review_trigger: Si el EV/EBITDA promedio del sector se sitúa bajo 16x al 31 de diciembre
-    de 2027, la hipótesis será descartada.
+  rationale: El consenso de mercado sobrevalora el crecimiento de membresías y la
+    expansión internacional, mientras que los fundamentos (crecimiento de ingresos
+    y márgenes) se mantienen estables, lo que debería presionar a la baja el múltiplo
+    cuando los analistas ajusten sus expectativas.
+  review_trigger: Si el múltiplo EV/EBITDA supera 13 al cierre del Q4 2027.
   secondary_hypotheses:
-  - H2-OPP-MB-COST
-  statement: El precio de la acción de Costco superará los 1,150 USD antes del 30
-    de junio de 2028, impulsado por una expansión del múltiplo EV/EBITDA a 20x.
+  - H1-OPP-MB-COST
+  statement: El múltiplo EV/EBITDA de Costco caerá a 12 o menos para mediados de 2028,
+    indicando una valoración subyacente más atractiva que la del consenso actual.
   status: ACTIVE
   ticker: COST
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La participación de Kirkland se mantiene por debajo del 27% al cierre
-      de 2028.
+  - condition: Menos de dos almacenes abiertos en Asia para la fecha objetivo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Una caída de más del 5% en la venta de productos de marca propia durante
-      2028.
+  - condition: Participación de ingresos de Asia inferior al 1% en el reporte FY2028.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La participación de Kirkland se mantiene por debajo del 27% al cierre de 2028.
-  - Una caída de más del 5% en la venta de productos de marca propia durante 2028.
+  - Menos de dos almacenes abiertos en Asia para la fecha objetivo.
+  - Participación de ingresos de Asia inferior al 1% en el reporte FY2028.
   horizon: largo
   id: H4-OPP-MB-COST
   opportunity_id: OPP-MB-COST
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-12-31'
-    expected: 30.0
+    deadline: '2028-03-31'
+    expected: 3.0
     met: null
-    metric: participacion_kirkland
-    prediction: La participación de ventas de Kirkland alcanzará el 30% del total
-      de ingresos al cierre de 2028.
-    unit: porcentaje
-  priority: informational
+    metric: nuevos_almacenes_asia
+    prediction: Tres almacenes estarán operativos en Asia y la participación de ingresos
+      de la región será del 2% del total de ingresos de FY2028.
+    unit: unidades
+  priority: critical
   probability: 0.5
-  rationale: Kirkland ha experimentado una expansión de su portafolio de productos
-    premium y una mayor aceptación entre consumidores conscientes del precio; la estrategia
-    de aumentar la proporción de productos de marca propia ha mejorado los márgenes
-    brutos históricamente.
-  review_trigger: Si el reporte de ventas del Q2 2028 muestra una participación de
-    Kirkland inferior al 25%, reconsideraremos la hipótesis.
+  rationale: El pipeline de expansión internacional muestra permisos y terrenos adquiridos
+    en Japón, Corea del Sur y Taiwán; la estrategia de la compañía es replicar el
+    modelo de alta rotación y precios bajos, lo que históricamente genera ingresos
+    adicionales del 0.6% por nuevo almacén en los dos años posteriores a su apertura.
+  review_trigger: Si al 30 de septiembre de 2027 no se ha recibido ninguna autorización
+    de construcción para un nuevo almacén en Asia.
   secondary_hypotheses:
   - H1-OPP-MB-COST
-  statement: Las ventas de la marca propia Kirkland representarán el 30% del total
-    de ingresos de Costco al 31 de diciembre de 2028, impulsando márgenes superiores.
+  statement: Costco abrirá al menos tres nuevos almacenes en Asia antes del 31 de
+    marzo de 2028, contribuyendo con al menos el 2% de los ingresos totales en FY2028.
   status: ACTIVE
   ticker: COST
   version: 1
