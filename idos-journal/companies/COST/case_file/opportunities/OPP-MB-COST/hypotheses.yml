@@ -1,19 +1,19 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: No se anuncia ninguna nueva tienda en China después del 30 de junio
-      de 2027.
+  - condition: Menos de 5 tiendas abiertas en China para la fecha objetivo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El número total de tiendas Costco en China al 31/12/2027 es menor a
-      5.
+  - condition: Anuncio oficial de la cancelación del proyecto de expansión en China
+      antes de la fecha objetivo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - No se anuncia ninguna nueva tienda en China después del 30 de junio de 2027.
-  - El número total de tiendas Costco en China al 31/12/2027 es menor a 5.
+  - Menos de 5 tiendas abiertas en China para la fecha objetivo.
+  - Anuncio oficial de la cancelación del proyecto de expansión en China antes de
+    la fecha objetivo.
   horizon: medio
   id: H1-OPP-MB-COST
   opportunity_id: OPP-MB-COST
@@ -21,40 +21,40 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2027-12-31'
-    expected: 5.0
+    expected: 10.0
     met: null
-    metric: nuevas tiendas abiertas en China
-    prediction: Se contabilizarán 5 nuevas aperturas de tiendas Costco en China para
-      el 31 de diciembre de 2027.
+    metric: nuevas_tiendas_china
+    prediction: Número de nuevas tiendas inauguradas en China continental.
     unit: tiendas
   priority: critical
   probability: 0.5
-  rationale: El modelo de membresía de Costco ha demostrado alta retención en mercados
-    desarrollados; la reciente aprobación de permisos de construcción en ciudades
-    clave de China y la estrategia declarada de expansión en Asia sugieren que la
-    compañía está preparada para ejecutar rápidamente.
-  review_trigger: Si al 30 de junio de 2027 la compañía anuncia la cancelación definitiva
-    del proyecto de expansión en China.
+  rationale: Costco ha anunciado planes de expansión en Asia y ha invertido en infraestructura
+    logística en China; la demanda de membresía premium y la escasez de competidores
+    de formato club en ciudades de segundo y tercer nivel sugieren que la empresa
+    podrá ejecutar rápidamente nuevas aperturas.
+  review_trigger: Si Costco publica un informe trimestral antes del 2027-06-30 indicando
+    que la inversión en China ha sido suspendida por razones regulatorias o de mercado.
   secondary_hypotheses: []
-  statement: Costco abrirá al menos 5 nuevas tiendas físicas en China antes de fin
-    de 2027, impulsando su presencia internacional y generando ingresos adicionales.
+  statement: Costco abrirá al menos 10 nuevas tiendas en el mercado de China continental
+    antes del 31 de diciembre de 2027.
   status: ACTIVE
   ticker: COST
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El ratio FCF/Ingresos reportado en el Form 10‑K de FY2027 es inferior
-      al 11%.
+  - condition: Ratio ≤ 0.12 en el reporte financiero de FY2027.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El flujo de caja libre negativo o menor a 0.5% de los ingresos.
+  - condition: Reducción significativa del margen operativo que cause un deterioro
+      del flujo de caja operativo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El ratio FCF/Ingresos reportado en el Form 10‑K de FY2027 es inferior al 11%.
-  - El flujo de caja libre negativo o menor a 0.5% de los ingresos.
+  - Ratio ≤ 0.12 en el reporte financiero de FY2027.
+  - Reducción significativa del margen operativo que cause un deterioro del flujo
+    de caja operativo.
   horizon: medio
   id: H2-OPP-MB-COST
   opportunity_id: OPP-MB-COST
@@ -62,41 +62,39 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2027-12-31'
-    expected: 12.0
+    expected: 0.15
     met: null
-    metric: ratio FCF sobre ingresos
-    prediction: FCF/Ingresos = 12% al 31 de diciembre de 2027.
-    unit: porcentaje
+    metric: ratio_fcf_operating_cash_flow
+    prediction: FCF / Operating Cash Flow > 0.15
+    unit: decimal
   priority: important
   probability: 0.5
-  rationale: Históricamente, Costco mantiene un FCF/Ingresos entre 10‑11%; la mejora
-    esperada proviene de la expansión de membresías y de la optimización de la cadena
-    de suministro anunciada en 2026, que debería reducir costos operativos.
-  review_trigger: Si el reporte financiero de FY2027 muestra un ratio FCF/Ingresos
-    ≤ 10% antes del 30 de noviembre de 2027.
-  secondary_hypotheses:
-  - H1-OPP-MB-COST
-  statement: El ratio de conversión de flujo de caja libre (FCF) sobre ingresos alcanzará
-    al menos el 12% al cierre del FY2027, reflejando la capacidad de Costco para generar
-    efectivo a partir de su modelo de bajo margen.
+  rationale: El modelo de negocio de Costco genera márgenes operativos estables y
+    la reciente optimización de la cadena de suministro ha reducido gastos de capital,
+    lo que históricamente ha elevado la conversión de efectivo.
+  review_trigger: Si el informe anual de FY2027 muestra un aumento del CAPEX que supere
+    el crecimiento del flujo de caja operativo, reduciendo la conversión por debajo
+    del 12% antes del 2027-12-31.
+  secondary_hypotheses: []
+  statement: El ratio de conversión de flujo de caja libre (FCF) respecto al flujo
+    de caja operativo superará el 15% al cierre del FY2027.
   status: ACTIVE
   ticker: COST
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El precio de cierre el 30/06/2028 es ≤ $600 USD.
+  - condition: Precio de cierre por debajo de 1,050 USD en la fecha objetivo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El múltiplo EV/EBITDA se mantiene por debajo del 12x durante todo 2028,
-      indicando falta de revaloración.
+  - condition: Caída del EPS anual en FY2028 que haga que el P/E supere 30x, indicando
+      sobrevaloración.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El precio de cierre el 30/06/2028 es ≤ $600 USD.
-  - El múltiplo EV/EBITDA se mantiene por debajo del 12x durante todo 2028, indicando
-    falta de revaloración.
+  - Precio de cierre por debajo de 1,050 USD en la fecha objetivo.
+  - Caída del EPS anual en FY2028 que haga que el P/E supere 30x, indicando sobrevaloración.
   horizon: largo
   id: H3-OPP-MB-COST
   opportunity_id: OPP-MB-COST
@@ -104,65 +102,66 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-06-30'
-    expected: 600.0
+    expected: 1200.0
     met: null
-    metric: precio de la acción
-    prediction: Precio de cierre de la acción > $600 USD el 30 de junio de 2028.
+    metric: precio_accion
+    prediction: Precio de cierre de la acción ≥ 1,200 USD.
     unit: USD
   priority: important
   probability: 0.5
-  rationale: El múltiplo EV/EBITDA actual está ligeramente por debajo del promedio
-    del sector; la combinación de expansión internacional (H1) y mejora del FCF (H2)
-    debería impulsar el EPS y permitir una revaloración del múltiplo, llevando el
-    precio a niveles superiores a $600.
-  review_trigger: Si el precio de la acción cae por debajo de $540 USD y se mantiene
-    bajo $560 USD durante tres meses consecutivos antes del 30/06/2028.
+  rationale: Una combinación de mayor generación de efectivo (H2), expansión internacional
+    (H1) y una valoración de mercado que se ajusta a múltiplos históricos de empresas
+    defensivas impulsará la demanda de la acción.
+  review_trigger: Si el P/E de Costco supera 30x en el reporte de FY2028 y el precio
+    no supera los 1,050 USD antes del 2028-04-30.
   secondary_hypotheses:
-  - H1-OPP-MB-COST
   - H2-OPP-MB-COST
-  statement: El precio de la acción de Costco superará los $600 USD antes del 30 de
-    junio de 2028, reflejando una valoración que incorpora el crecimiento esperado
-    sin sobrevalorizar los márgenes.
+  - H1-OPP-MB-COST
+  statement: El precio de la acción de Costco alcanzará los 1,200 USD antes del 30
+    de junio de 2028.
   status: ACTIVE
   ticker: COST
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La tasa de renovación reportada en el Form 10‑K FY2027 es < 93%.
+  - condition: EV/EBITDA > 14 en el reporte de FY2028.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Una caída sostenida de la base de miembros activos superior al 5% año
-      a año.
+  - condition: Disminución del EBITDA anual que haga que el múltiplo suba pese a la
+      estabilidad del EV.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La tasa de renovación reportada en el Form 10‑K FY2027 es < 93%.
-  - Una caída sostenida de la base de miembros activos superior al 5% año a año.
-  horizon: corto
+  - EV/EBITDA > 14 en el reporte de FY2028.
+  - Disminución del EBITDA anual que haga que el múltiplo suba pese a la estabilidad
+    del EV.
+  horizon: largo
   id: H4-OPP-MB-COST
   opportunity_id: OPP-MB-COST
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-31'
-    expected: 95.0
+    deadline: '2028-12-31'
+    expected: 12.0
     met: null
-    metric: tasa de renovación de membresías
-    prediction: Tasa de renovación de membresías = 95% al 31 de diciembre de 2027.
-    unit: porcentaje
-  priority: critical
+    metric: EV_EBITDA_multiple
+    prediction: EV/EBITDA ≤ 12.
+    unit: ratio
+  priority: informational
   probability: 0.5
-  rationale: Los programas de recompensas y la ampliación de beneficios en la membresía
-    Gold Star han mostrado aumentos de retención en años anteriores; la empresa ha
-    invertido en mejoras digitales que facilitan la renovación automática, lo que
-    debería elevar la tasa de renovación.
-  review_trigger: Si el reporte de FY2027 indica una tasa de renovación ≤ 90% antes
-    del 30 de noviembre de 2027.
-  secondary_hypotheses: []
-  statement: La tasa de renovación de membresías de Costco alcanzará al menos el 95%
-    al cierre del FY2027, reforzando la estabilidad de ingresos recurrentes.
+  rationale: El aumento de la generación de efectivo y la expansión de ingresos internacionales
+    mejorarán el EBITDA, mientras que la valoración de mercado se ajustará a los múltiplos
+    de referencia de la industria defensiva, que se sitúan alrededor de 12x en entornos
+    de tasas de interés estables.
+  review_trigger: Si la tasa de interés de referencia de EE.UU. sube más del 2% anual
+    sostenido después de 2027, elevando los múltiplos de valoración y manteniendo
+    EV/EBITDA por encima de 14 antes del 2028-12-31.
+  secondary_hypotheses:
+  - H2-OPP-MB-COST
+  statement: El múltiplo EV/EBITDA de Costco se comprimirá a 12x o menos antes del
+    31 de diciembre de 2028.
   status: ACTIVE
   ticker: COST
   version: 1
