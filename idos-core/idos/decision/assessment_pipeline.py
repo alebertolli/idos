@@ -1,3 +1,4 @@
+from idos.valuation.independent import independent_intrinsic_value
 from pathlib import Path
 from typing import Any
 import math
@@ -376,17 +377,18 @@ def build_context(
 
 
 def _coerce_numeric(data: dict[str, Any], keys: set[str]) -> None:
-    for k in keys:
-        v = data.get(k)
-        if isinstance(v, str):
-            try:
-                data[k] = float(v)
-            except (ValueError, TypeError):
-                data[k] = 0
-        elif v is None:
-            data[k] = 0
-        elif not isinstance(v, (int, float)):
-            data[k] = 0
+    """Never turn missing, non-finite or invalid provider values into measured zero."""
+    for key in keys & data.keys():
+        value = data[key]
+        try:
+            parsed = float(value) if isinstance(value, str) else value
+        except (ValueError, TypeError):
+            parsed = None
+        if isinstance(parsed, bool) or not isinstance(parsed, (int, float)) or not math.isfinite(parsed):
+            data.pop(key, None)
+        else:
+            data[key] = parsed
+
 
 _NUMERIC_KEYS = {"pe_ratio", "pe_ratio_ttm", "pe_historical_avg", "peg_ratio", "peg_ratio_ttm", "ev_ebitda", "sector_avg_ev_ebitda",
     "debt_equity_ratio", "volatility_90d", "current_ratio", "relative_strength",
@@ -419,35 +421,14 @@ def _normalize_decimal_pcts(data: dict[str, Any]) -> dict[str, Any]:
     return data
 
 
-def _independent_intrinsic_value(opportunity: dict[str, Any]) -> float | None:
-    """Accept a target only when its persisted basis names an independent model.
-
-    Legacy values were sometimes copied from analyst consensus and cannot be
-    used as intrinsic value in Assessment or automatic Buy List authorization.
-    """
-    conviction = opportunity.get("conviction")
-    conviction = conviction if isinstance(conviction, dict) else {}
-    basis = opportunity.get("intrinsic_value_basis") or conviction.get("intrinsic_value_basis")
-    normalized_basis = basis.strip().lower().replace("-", "_") if isinstance(basis, str) else ""
-    if normalized_basis not in {"independent_dcf", "dcf_model", "discounted_cash_flow"}:
-        return None
-    value = conviction.get("intrinsic_value") or opportunity.get("intrinsic_value")
-    if isinstance(value, bool) or not isinstance(value, (int, float)) or not math.isfinite(value) or value <= 0:
-        return None
-    return float(value)
+_independent_intrinsic_value = independent_intrinsic_value
 
 
 def _enrich_roic(data: dict[str, Any]) -> dict[str, Any]:
-    roic = data.get("roic_pct")
-    if roic is not None and roic != 0:
-        return data
-    roe = data.get("roe_pct")
-    de = data.get("debt_equity_ratio")
-    if roe and isinstance(de, (int, float)):
-        data["roic_pct"] = round(roe / (1 + de), 2)
+    # ROE / (1 + D/E) is not ROIC: it lacks NOPAT and invested capital.
+    # Leave the field absent so the core-data authorization gate can block it.
     return data
 
-_CRITICAL_METRICS = ["roic_pct", "operating_margin_pct", "revenue_growth_pct", "pe_ratio", "debt_equity_ratio"]
 
 def _warn_missing_metrics(ticker: str, data: dict[str, Any], source: str = "financial") -> list[str]:
     warnings = []
@@ -956,7 +937,6 @@ def run_full_pipeline(opp_id: str, ticker: str, base_path: str | Path, force_rep
         now_iso = datetime.now(AR_TZ).isoformat()
         opp["status"] = new_status.value
         opp["updated_at"] = now_iso
-        opp["last_research_at"] = now_iso
         cp = context.get("current_price")
         iv = context.get("intrinsic_value")
         if cp:
@@ -985,7 +965,6 @@ def run_full_pipeline(opp_id: str, ticker: str, base_path: str | Path, force_rep
         yaml_opp["status"] = final_yaml_status
         now_iso = datetime.now(AR_TZ).isoformat()
         yaml_opp["updated_at"] = now_iso
-        yaml_opp["last_research_at"] = now_iso
         yaml_opp.setdefault("conviction", {})["overall"] = proposal.conviction_score
         cp = context.get("current_price")
         iv = context.get("intrinsic_value")

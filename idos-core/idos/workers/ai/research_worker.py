@@ -1,3 +1,4 @@
+from idos.research.quality import research_consistency_errors
 import time
 import math
 import re
@@ -621,6 +622,8 @@ class ResearchWorker(BaseWorker):
                 "key_drivers": market_error.get("hipotesis_contraria", ""),
                 "recent_events": financial_data.get("recent_events", ""),
                 "validation_feedback": "",
+                "current_price": ddd_inputs.get("current_price"),
+                "current_price_as_of_date": ddd_inputs.get("current_price_as_of_date"),
             }
             hypothesis_result = self._run_hypothesis_prompt_with_repair(
                 ticker, hypothesis_prompt_inputs
@@ -628,7 +631,7 @@ class ResearchWorker(BaseWorker):
 
         hypotheses = hypothesis_result.get("hipotesis", []) if isinstance(hypothesis_result, dict) else []
         if not is_systematic:
-            hypothesis_errors = self._validate_hypothesis_contract(hypotheses)
+            hypothesis_errors = self._validate_hypothesis_contract(hypotheses, current_price=ddd_inputs.get("current_price"))
             if hypothesis_errors:
                 print("[HYPOTHESIS] Contract validation failed: " + "; ".join(hypothesis_errors))
                 event_data = {
@@ -646,6 +649,11 @@ class ResearchWorker(BaseWorker):
                     "status": "hypothesis_validation_failed",
                     "errors": hypothesis_errors,
                 }
+
+        consistency_errors = research_consistency_errors(ddd_result, ddd_inputs) if not is_systematic else []
+        if consistency_errors:
+            return {"ticker": ticker, "opp_id": opp_id, "status": "ddd_failed",
+                    "error": "; ".join(consistency_errors), "quality_errors": consistency_errors}
 
         # Persist a complete report only after its hypothesis contract passes.
         # Otherwise a failed re-research would replace the last usable report.
@@ -1136,9 +1144,10 @@ class ResearchWorker(BaseWorker):
         self, ticker: str, prompt_inputs: dict[str, Any]
     ) -> dict[str, Any]:
         """Retry one invalid agent result with deterministic validation feedback."""
+        prompt_inputs = {"current_price": None, "current_price_as_of_date": None, **prompt_inputs}
         result = self._run_prompt("hypothesis", ticker, dict(prompt_inputs))
         hypotheses = result.get("hipotesis", []) if isinstance(result, dict) else []
-        errors = self._validate_hypothesis_contract(hypotheses)
+        errors = self._validate_hypothesis_contract(hypotheses, current_price=prompt_inputs.get("current_price"))
         if not errors:
             return result
 
@@ -1154,7 +1163,7 @@ class ResearchWorker(BaseWorker):
         return self._run_prompt("hypothesis", ticker, retry_inputs)
 
     @staticmethod
-    def _validate_hypothesis_contract(raw: Any, as_of_date: date | None = None) -> list[str]:
+    def _validate_hypothesis_contract(raw: Any, as_of_date: date | None = None, *, current_price: float | None = None) -> list[str]:
         """Validate the five HMF answers before a FULL_DDD result can advance."""
         if not isinstance(raw, list) or not raw:
             return ["hypotheses must be a non-empty list"]
@@ -1199,6 +1208,16 @@ class ResearchWorker(BaseWorker):
                 or not math.isfinite(expected)
             ):
                 errors.append(f"{prefix}: missing observable quantitative prediction")
+            if (
+                isinstance(current_price, (int, float)) and not isinstance(current_price, bool)
+                and math.isfinite(current_price) and current_price > 0
+                and isinstance(expected, (int, float)) and not isinstance(expected, bool)
+                and isinstance(metric, str) and re.search(r"precio|price|cotizaci[oó]n", metric, re.I)
+                and isinstance(prediction, str)
+                and re.search(r"superar|superará|por encima|above|at least|alcanzará", prediction, re.I)
+                and expected <= current_price
+            ):
+                errors.append(f"{prefix}: price prediction is already satisfied by the sourced current price")
             temporal_text = [value for value in (prediction, stop_condition) if isinstance(value, str)]
             if isinstance(falsification, str):
                 temporal_text.append(falsification)

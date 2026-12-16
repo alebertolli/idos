@@ -10,6 +10,7 @@ user_prompt: >
 
   Contexto:
   - Fecha de corte de Research: {as_of_date}
+  - Precio de referencia verificado: {current_price}, fecha {current_price_as_of_date}
   - Sector: {sector}
   - Tesis: {thesis_statement}
   - Drivers Clave: {key_drivers}
@@ -30,6 +31,10 @@ user_prompt: >
   fechas, ejercicios fiscales ni eventos vencidos; si una predicción ya venció, formula
   una predicción vigente y verificable a futuro. El campo plazo indica horizonte
   cualitativo (corto|medio|largo) y no sustituye la fecha_objetivo.
+
+  No propongas umbrales de precio que ya estén satisfechos por el precio de referencia.
+  No inventes nombres de productos, guidance o contratos; identifica como supuesto
+  lo que no tenga evidencia y mantén unidades y base de comparación consistentes.
 
   Genera 3-5 hipótesis cubriendo:
   - Al menos una operacional/de negocio

@@ -53,6 +53,7 @@ class LLMService:
         self.rate_limiters: dict[str, RateLimiter] = {}
         self.provider_limits: dict[str, dict] = {}
         self.blocked_providers: dict[str, dict[str, Any]] = {}
+        self.provider_errors: dict[str, dict[str, Any]] = {}
         self.capacity_exhausted = False
         self.capacity_failure: dict[str, Any] | None = None
 
@@ -215,6 +216,7 @@ class LLMService:
                     self.blocked_providers.setdefault(provider, block)
                     capacity_failures.append({"provider": provider, **block})
                 safe_error = redact_sensitive_text(resp.error)
+                self.provider_errors[provider] = {"status_code": resp.status_code, "error": safe_error[:500]}
                 if not first_error:
                     first_error = safe_error
                 print(f"[LLM] {provider}: FAILED - {safe_error[:150]}")
@@ -322,6 +324,7 @@ class LLMService:
                 "rpm_remaining": rl_rpm.remaining(name) if rl_rpm else "?",
                 "rpd_remaining": rl_rpd.remaining(name) if rl_rpd else "?",
                 "limits": limits,
+                "last_failure": getattr(self, "provider_errors", {}).get(name),
             }
         return status
 

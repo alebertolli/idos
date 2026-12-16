@@ -16,6 +16,7 @@ from idos.decision.scenarios import (
     validate_scenario_analysis,
 )
 from idos.timezone import AR_TZ
+from idos.valuation.independent import independent_intrinsic_value
 
 
 def authorize_buylist_if_eligible(
@@ -78,6 +79,8 @@ def authorize_buylist_if_eligible(
     price = conviction.get("current_price") or saved_opportunity.get("current_price")
     if _target_is_analyst_consensus(report, target, saved_opportunity):
         return {"approved": False, "reason": "analyst_consensus_is_not_intrinsic_value"}
+    if independent_intrinsic_value(saved_opportunity) is None:
+        return {"approved": False, "reason": "independent_valuation_required"}
     if not _positive_finite(target) or not _positive_finite(price):
         return {"approved": False, "reason": "current_and_target_prices_required"}
 
