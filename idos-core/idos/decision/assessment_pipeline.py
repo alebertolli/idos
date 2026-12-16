@@ -430,6 +430,9 @@ def _enrich_roic(data: dict[str, Any]) -> dict[str, Any]:
     return data
 
 
+_CRITICAL_METRICS = ["roic_pct", "operating_margin_pct", "revenue_growth_pct", "pe_ratio", "debt_equity_ratio"]
+
+
 def _warn_missing_metrics(ticker: str, data: dict[str, Any], source: str = "financial") -> list[str]:
     warnings = []
     for key in _CRITICAL_METRICS:

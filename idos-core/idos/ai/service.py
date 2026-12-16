@@ -216,6 +216,8 @@ class LLMService:
                     self.blocked_providers.setdefault(provider, block)
                     capacity_failures.append({"provider": provider, **block})
                 safe_error = redact_sensitive_text(resp.error)
+                if not hasattr(self, "provider_errors"):
+                    self.provider_errors = {}
                 self.provider_errors[provider] = {"status_code": resp.status_code, "error": safe_error[:500]}
                 if not first_error:
                     first_error = safe_error
