@@ -1,192 +1,170 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento acumulado de ventas comparables, excluidos gasolina
-      y efecto cambiario, es igual o inferior al 4,0%.
+  - condition: No se anuncia ninguna nueva tienda en Japón durante 2027.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Las ventas comparables ajustadas son negativas durante dos trimestres
-      fiscales consecutivos.
+  - condition: Se confirma que la empresa cancela o pospone los proyectos de expansión
+      en Japón antes de 2027-12-31.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El crecimiento acumulado de ventas comparables, excluidos gasolina y efecto cambiario,
-    es igual o inferior al 4,0%.
-  - Las ventas comparables ajustadas son negativas durante dos trimestres fiscales
-    consecutivos.
-  horizon: medio
+  - No se anuncia ninguna nueva tienda en Japón durante 2027.
+  - Se confirma que la empresa cancela o pospone los proyectos de expansión en Japón
+    antes de 2027-12-31.
+  horizon: corto
   id: H1-OPP-20261023-042
   opportunity_id: OPP-20261023-042
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-09-30'
-    expected: 4.0
+    deadline: '2027-12-31'
+    expected: 3.0
     met: null
-    metric: Crecimiento acumulado de ventas comparables, excluidos gasolina y efecto
-      cambiario
-    prediction: En el ejercicio fiscal 2027, el crecimiento acumulado de ventas comparables,
-      excluidos gasolina y efecto cambiario, será superior al 4,0% frente al ejercicio
-      fiscal anterior, según los resultados publicados antes del 2027-09-30.
-    unit: porcentaje mínimo en el ejercicio fiscal 2027
+    metric: numero_nuevas_tiendas_Japon
+    prediction: Se anunciará la apertura oficial de tres nuevos almacenes en Japón
+      y se reportará su puesta en marcha operativa.
+    unit: tiendas
   priority: critical
   probability: 0.5
-  rationale: La combinación de precios competitivos, surtido limitado y alto volumen
-    puede sostener el tráfico y las compras de los socios incluso si los consumidores
-    se vuelven más sensibles al precio. La presión de precios y la madurez de algunos
-    mercados son riesgos que podrían limitar el crecimiento.
-  review_trigger: Dejar de creerla si los resultados acumulados del ejercicio fiscal
-    2027 publicados hasta el 2027-09-30 muestran crecimiento de ventas comparables
-    ajustadas igual o inferior al 4,0%, o si se registran dos trimestres consecutivos
-    de contracción.
+  rationale: La empresa ha anunciado planes de expansión en Asia y posee una alta
+    tasa de ocupación en sus tiendas existentes; la demanda de consumo defensivo en
+    Japón sigue siendo robusta y la estrategia de Costco de ubicaciones de gran tamaño
+    se alinea con la disponibilidad de centros logísticos en el país.
+  review_trigger: Si a mediados de 2027 (2027-06-30) la gerencia comunica la cancelación
+    definitiva de los proyectos de expansión en Japón.
   secondary_hypotheses: []
-  statement: Costco mantendrá un crecimiento positivo de ventas comparables, apoyado
-    por la frecuencia de compra y la propuesta de valor de su modelo de almacenes.
+  statement: Costco abrirá al menos tres nuevos almacenes en Japón entre enero y diciembre
+    de 2027, impulsando su crecimiento internacional controlado.
   status: ACTIVE
   ticker: COST
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La tasa global de renovación divulgada para el ejercicio fiscal 2027
-      es igual o inferior al 90,5%.
+  - condition: El FCF margin reportado en FY2028 es ≤ 5.0%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La empresa informa una caída interanual de al menos 0,5 puntos porcentuales
-      en la tasa global de renovación.
+  - condition: La empresa revisa a la baja sus proyecciones de FCF en su guía para
+      FY2028.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La tasa global de renovación divulgada para el ejercicio fiscal 2027 es igual
-    o inferior al 90,5%.
-  - La empresa informa una caída interanual de al menos 0,5 puntos porcentuales en
-    la tasa global de renovación.
+  - El FCF margin reportado en FY2028 es ≤ 5.0%.
+  - La empresa revisa a la baja sus proyecciones de FCF en su guía para FY2028.
   horizon: medio
   id: H2-OPP-20261023-042
   opportunity_id: OPP-20261023-042
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-09-30'
-    expected: 90.5
+    deadline: '2028-03-31'
+    expected: 5.0
     met: null
-    metric: Tasa global de renovación de membresías
-    prediction: En la primera divulgación de la tasa global de renovación correspondiente
-      al ejercicio fiscal 2027, publicada a más tardar el 2027-09-30, la tasa será
-      superior al 90,5%.
-    unit: porcentaje mínimo
-  priority: critical
+    metric: FCF_margin
+    prediction: El FCF margin reportado en el 10‑K de FY2028 será mayor a 5.0%.
+    unit: porcentaje
+  priority: important
   probability: 0.5
-  rationale: La percepción de ahorro y el valor de la membresía favorecen la renovación
-    y generan ingresos recurrentes. Un aumento de tarifas podría reforzar los ingresos
-    por socio, aunque su efecto sobre la renovación dependerá de que los beneficios
-    percibidos sigan justificando el coste.
-  review_trigger: Dejar de creerla cuando Costco publique la tasa correspondiente
-    al ejercicio fiscal 2027 si esta es igual o inferior al 90,5%, o si la tasa cae
-    al menos 0,5 puntos porcentuales interanuales.
+  rationale: Costco ha incrementado su eficiencia operativa mediante automatización
+    de almacenes y negociaciones de tarifas logísticas; además, la estructura de membresía
+    genera ingresos recurrentes que amortizan los aumentos salariales.
+  review_trigger: Si el 10‑K de FY2028 (publicado antes del 2028-04-30) muestra un
+    margen de FCF ≤ 5.0%.
   secondary_hypotheses:
   - H1-OPP-20261023-042
-  statement: La fidelidad de los socios seguirá sosteniendo la renovación de membresías
-    por encima del 90,5% a escala global.
+  statement: El margen de flujo de caja libre (FCF) de Costco superará el 5% al cierre
+    del ejercicio fiscal 2028, reflejando una mejora en la generación de efectivo
+    pese a presiones de costos.
   status: ACTIVE
   ticker: COST
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El flujo de caja libre del ejercicio fiscal 2027 representa menos del
-      2,0% de las ventas netas.
+  - condition: La tasa de renovación reportada para Q2‑2028 es < 92.0%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El flujo de caja libre anual es negativo.
+  - condition: Costco anuncia una disminución significativa (>3 puntos porcentuales)
+      en la renovación en cualquier trimestre posterior a Q2‑2028.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El flujo de caja libre del ejercicio fiscal 2027 representa menos del 2,0% de
-    las ventas netas.
-  - El flujo de caja libre anual es negativo.
+  - La tasa de renovación reportada para Q2‑2028 es < 92.0%.
+  - Costco anuncia una disminución significativa (>3 puntos porcentuales) en la renovación
+    en cualquier trimestre posterior a Q2‑2028.
   horizon: medio
   id: H3-OPP-20261023-042
   opportunity_id: OPP-20261023-042
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-09-30'
-    expected: 2.0
+    deadline: '2028-06-30'
+    expected: 92.0
     met: null
-    metric: Flujo de caja libre dividido por ventas netas
-    prediction: El flujo de caja libre del ejercicio fiscal 2027, definido como flujo
-      de efectivo operativo menos compras de propiedad y equipo, será al menos el
-      2,0% de las ventas netas, según los resultados publicados antes del 2027-09-30.
-    unit: porcentaje mínimo en el ejercicio fiscal 2027
+    metric: tasa_renovacion_membresias
+    prediction: El reporte de renovación de membresías Q2‑2028 mostrará una tasa ≥
+      92.0%.
+    unit: porcentaje
   priority: critical
   probability: 0.5
-  rationale: La rotación elevada de inventario, las ventas por volumen y la disciplina
-    en gastos pueden convertir una proporción significativa de las ventas en efectivo.
-    La expansión de tiendas y las inversiones digitales pueden elevar el gasto de
-    capital, mientras que la competencia en comercio electrónico y los precios bajos
-    pueden limitar los márgenes.
-  review_trigger: Dejar de creerla cuando se publiquen los resultados anuales del
-    ejercicio fiscal 2027 si el flujo de caja libre es inferior al 2,0% de las ventas
-    netas o resulta negativo.
-  secondary_hypotheses:
-  - H1-OPP-20261023-042
-  statement: Costco conservará una generación de flujo de caja libre robusta durante
-    el ejercicio fiscal 2027, pese a las inversiones de expansión y a la presión competitiva
-    sobre márgenes.
+  rationale: Históricamente, la propuesta de valor de precios bajos y la experiencia
+    de compra generan alta lealtad; los últimos aumentos de cuota (2023, 2025) fueron
+    absorbidos sin caída significativa en renovaciones.
+  review_trigger: Si el informe de resultados Q2‑2028 (publicado antes del 2028-07-31)
+    indica una tasa de renovación < 92.0%.
+  secondary_hypotheses: []
+  statement: La tasa de renovación de membresías de Costco superará el 92% en el segundo
+    trimestre de 2028, indicando resistencia del consumidor a futuros aumentos de
+    cuotas.
   status: ACTIVE
   ticker: COST
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de COST supera a la del S&P 500 en menos de 5
-      puntos porcentuales durante el periodo.
+  - condition: El P/E al 31‑12‑2028 es ≤ 25.0.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La rentabilidad total de COST es inferior a la del S&P 500 durante
-      el periodo.
+  - condition: El precio de la acción se mantiene por debajo del nivel que implicaría
+      un P/E de 25, pese a los resultados financieros publicados.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de COST supera a la del S&P 500 en menos de 5 puntos porcentuales
-    durante el periodo.
-  - La rentabilidad total de COST es inferior a la del S&P 500 durante el periodo.
-  horizon: medio
+  - El P/E al 31‑12‑2028 es ≤ 25.0.
+  - El precio de la acción se mantiene por debajo del nivel que implicaría un P/E
+    de 25, pese a los resultados financieros publicados.
+  horizon: largo
   id: H4-OPP-20261023-042
   opportunity_id: OPP-20261023-042
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-16'
-    expected: 5.0
+    deadline: '2028-12-31'
+    expected: 25.0
     met: null
-    metric: Rentabilidad total relativa de COST frente al S&P 500
-    prediction: Entre el cierre del 2026-12-16 y el cierre del 2027-12-16, la rentabilidad
-      total de COST, incluidos dividendos, superará la rentabilidad total del S&P
-      500 en al menos 5 puntos porcentuales.
-    unit: puntos porcentuales de exceso mínimo en doce meses
+    metric: PE_ratio
+    prediction: El P/E calculado al 31‑12‑2028 será > 25.0.
+    unit: ratio
   priority: important
   probability: 0.5
-  rationale: La recurrencia de ingresos por membresías y la capacidad de generar efectivo
-    podrían respaldar la demanda por la acción frente a una desaceleración del consumo.
-    La hipótesis puede fallar si la valoración inicial es exigente, si el mercado
-    reduce el múltiplo asignado a la compañía o si el crecimiento operativo se debilita.
-  review_trigger: Evaluar la hipótesis al cierre del 2027-12-16 con precios ajustados
-    por dividendos; dejar de creerla si la ventaja de rentabilidad total frente al
-    S&P 500 es inferior a 5 puntos porcentuales.
+  rationale: Los analistas podrían subestimar la capacidad de Costco para mantener
+    crecimiento de ingresos mediante aumentos de cuotas y expansión internacional;
+    si la empresa supera esas expectativas, el precio de la acción debería reflejarlo
+    con un P/E más alto.
+  review_trigger: Si al cierre del 2028 el precio de la acción y EPS reportado resultan
+    en un P/E ≤ 25, según datos de Bloomberg o Reuters.
   secondary_hypotheses:
-  - H1-OPP-20261023-042
   - H2-OPP-20261023-042
   - H3-OPP-20261023-042
-  statement: Durante los doce meses siguientes al corte, COST obtendrá una rentabilidad
-    total superior a la del S&P 500, reflejando la resiliencia de su modelo de membresía
-    y su generación de caja.
+  statement: El múltiplo precio‑utilidad (P/E) de Costco superará 25 al cierre del
+    año calendario 2028, reflejando una revaloración del mercado basada en expectativas
+    de crecimiento de ingresos y margen.
   status: ACTIVE
   ticker: COST
   version: 1
