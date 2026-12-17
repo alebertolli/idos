@@ -43,3 +43,15 @@ def test_e2e_cannot_accept_private_payload_or_inconsistent_quotes():
         {"ticker": "TEST", "current_price": 110, "price_date": None},
     ]})
     assert len(errors) == 3
+
+
+def test_live_selection_covers_two_strategies_without_relaxing_discovery():
+    from scripts.validate_quality_e2e import select_quality_candidates
+    candidates = [
+        {"id": "c-aapl", "ticker": "AAPL", "strategy_id": "COMPOUNDER"},
+        {"id": "c-asml", "ticker": "ASML", "strategy_id": "COMPOUNDER"},
+        {"id": "m-aapl", "ticker": "AAPL", "strategy_id": "MULTIBAGGERS"},
+    ]
+    selected = select_quality_candidates(candidates)
+    assert {o["id"] for o in selected} == {"c-asml", "m-aapl"}
+    assert select_quality_candidates([]) == []

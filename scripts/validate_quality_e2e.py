@@ -12,6 +12,7 @@ import json
 import os
 from pathlib import Path
 import shutil
+from itertools import combinations
 
 import yaml
 
@@ -48,6 +49,22 @@ def check_public_integrity(data: dict) -> list[str]:
         if entry.get("valuation_review_required") and (entry.get("target_price") or entry.get("buy_zone_top")):
             errors.append(f"{entry['ticker']}: unverified Buy List valuation")
     return sorted(set(errors))
+
+
+def select_quality_candidates(candidates: list[dict]) -> list[dict]:
+    """Maximize strategy coverage, then ticker diversity, within two LLM cases."""
+    fundamental = sorted(
+        (o for o in candidates if o.get("research_profile") != "systematic"),
+        key=lambda o: (o.get("strategy_id", ""), o["ticker"], o["id"]),
+    )
+    choices = [combo for size in (1, 2) for combo in combinations(fundamental, size)]
+    chosen = max(choices, key=lambda combo: (
+        len({o.get("strategy_id") for o in combo}), len({o["ticker"] for o in combo}), len(combo),
+    ), default=())
+    return list(chosen) + sorted(
+        (o for o in candidates if o.get("research_profile") == "systematic"),
+        key=lambda o: o["id"],
+    )
 
 
 def main() -> int:
@@ -95,18 +112,8 @@ def main() -> int:
         candidates = [o for o in journal.list_all_opportunities() if o.get("status") in {"SCREENED", "UNDER_RESEARCH"}]
         service = LLMService(root / "idos-config/models.yml")
         worker = ResearchWorker({"llm_service": service, "prompts_path": str(root / "idos-config/prompts")})
-        selected = []
-        used_strategies, used_tickers = set(), set()
-        fundamental_count = 0
-        for opportunity in sorted(candidates, key=lambda o: (o.get("strategy_id", ""), o["ticker"])):
-            systematic_case = opportunity.get("research_profile") == "systematic"
-            if not systematic_case:
-                if fundamental_count >= 2 or opportunity.get("strategy_id") in used_strategies or opportunity["ticker"] in used_tickers:
-                    continue
-                fundamental_count += 1
-                used_strategies.add(opportunity.get("strategy_id"))
-                used_tickers.add(opportunity["ticker"])
-            selected.append(opportunity)
+        selected = select_quality_candidates(candidates)
+        fundamental_count = sum(o.get("research_profile") != "systematic" for o in selected)
         for opportunity in selected:
             ticker, opp_id = opportunity["ticker"], opportunity["id"]
             result = worker.run({"ticker": ticker, "opp_id": opp_id, "base_path": str(root), "force_reprocess": True})

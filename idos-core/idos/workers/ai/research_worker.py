@@ -340,12 +340,12 @@ class ResearchWorker(BaseWorker):
                 (system_prompt + "\n" + rendered_prompt).encode("utf-8")
             )
             print(f"[RESEARCH] {ticker}: MULTIBAGGERS rendered prompt={request_prompt_bytes} bytes")
-            ddd_result = self._run_prompt(
-                "multibaggers", ticker, prompt_kwargs, max_tokens=8192
+            ddd_result = self._run_ddd_prompt_with_repair(
+                "multibaggers", ticker, prompt_kwargs, ddd_inputs
             )
         else:
-            ddd_result = self._run_prompt(
-                "ddd", ticker, self._bounded_ddd_prompt_context(ddd_inputs), max_tokens=8192
+            ddd_result = self._run_ddd_prompt_with_repair(
+                "ddd", ticker, self._bounded_ddd_prompt_context(ddd_inputs), ddd_inputs
             )
 
         if not is_systematic:
@@ -2779,6 +2779,21 @@ class ResearchWorker(BaseWorker):
         data = raw.get("merged_data", raw)
         return data if isinstance(data, dict) else {}
 
+    def _run_ddd_prompt_with_repair(
+        self, prompt_name: str, ticker: str, prompt_inputs: dict[str, Any],
+        financial_inputs: dict[str, Any],
+    ) -> dict[str, Any]:
+        """Retry semantic contradictions once; never repair the investment claim in code."""
+        result = self._run_prompt(prompt_name, ticker, prompt_inputs, max_tokens=8192)
+        errors = research_consistency_errors(result, financial_inputs)
+        if not errors:
+            return result
+        print(f"[RESEARCH] {ticker}: bounded consistency repair: {'; '.join(errors)}")
+        return self._run_prompt(prompt_name, ticker, {
+            **prompt_inputs,
+            "_quality_feedback": "; ".join(errors),
+        }, max_tokens=8192)
+
     def _run_prompt(
         self,
         prompt_name: str,
@@ -2792,6 +2807,13 @@ class ResearchWorker(BaseWorker):
             return {}
         system = self.registry.get_system(prompt_name, category="research") or ""
         formatted = template.format(**kwargs) if isinstance(template, str) else template
+        if kwargs.get("_quality_feedback"):
+            formatted += (
+                "\nLa salida anterior fue rechazada por contradicciones: "
+                + str(kwargs["_quality_feedback"])
+                + ". Devuelve un análisis completo coherente con la evidencia. "
+                "No inventes evidencia ni cambies supuestos para superar controles."
+            )
         request = {
             "prompt": formatted,
             "system_prompt": system,

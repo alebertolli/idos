@@ -26,3 +26,18 @@ def test_hypothesis_price_prediction_must_not_already_be_satisfied():
     raw = [dict(hypothesis) for _ in range(3)]
     assert any("already satisfied" in e for e in ResearchWorker._validate_hypothesis_contract(raw, date(2026, 12, 16), current_price=1036.56))
     assert ResearchWorker._validate_hypothesis_contract(raw, date(2026, 12, 16), current_price=500) == []
+
+
+def test_ddd_semantic_repair_is_bounded_and_carries_rejection_reason(monkeypatch):
+    from idos.workers.ai.research_worker import ResearchWorker
+    worker = ResearchWorker.__new__(ResearchWorker)
+    requests = []
+    invalid = {"clasificacion_oportunidad": {"categoria": "quality_at_fair_price"}, "opinion_valoracion": "infravalorado"}
+    def respond(name, ticker, inputs, **kwargs):
+        requests.append(inputs)
+        return invalid
+    monkeypatch.setattr(worker, "_run_prompt", respond)
+    result = worker._run_ddd_prompt_with_repair("ddd", "AAPL", {}, {})
+    assert result == invalid
+    assert len(requests) == 2
+    assert "contradicts" in requests[1]["_quality_feedback"]

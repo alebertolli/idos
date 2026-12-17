@@ -38,3 +38,16 @@ Los cambios de lectura soportan caches históricos con NaN; Refresh reescribe lo
 ## Evidencia de validación
 
 Estado al implementar: 95 pruebas focalizadas de precios, sitio, escenarios, autorización, cache y proveedores pasaron; dos regresiones E2E cache → oportunidades → Buy List → sitio también pasaron. La suite completa, pruebas ampliadas de Research/recovery y ejecución remota quedan pendientes de registrar con sus SHAs y URLs. Esta sección se actualizará con los resultados observados antes de cerrar el trabajo.
+
+
+## Primera validación observada y corrección adicional — 2026-12-17
+
+- Commit de código: `848fab7b2b4162874dcf18f21e6adcf7aa6664bf`; PR #965.
+- CI remoto [49837526831](https://github.com/alebertolli/idos/actions/runs/49837526831): success en Python 3.11 y 3.12. Suite local: 953 passed, 1 skipped, 694.31 s; el skip corresponde al límite Windows ya documentado. Las regresiones finales de normalización/proveedores también pasaron (44 tests).
+- E2E live [49837529197](https://github.com/alebertolli/idos/actions/runs/49837529197): falló correctamente. Refresh obtuvo datos de AAPL/ASML/XLE; COMPOUNDER creó dos casos; MULTIBAGGERS admitió AAPL (75.13) y rechazó ASML (52.13) por umbral. XLE tuvo señal -0.8878 y CASH_FALLBACK. No se fuerza su selección.
+- Gemini respondió HTTP 400 INVALID_ARGUMENT: API key not valid. Esto identifica credencial/configuración, no inexistencia del modelo. Groq respondió DDD e hipótesis, pero el control rechazó categoría quality_at_fair_price junto a opinión infravalorado. No hubo Assessment ni aprobación nueva. Artifact 17016874932 conserva los resultados y fuentes.
+- Se detectó un defecto en el selector de la prueba: elegir primero AAPL/COMPOUNDER impedía cubrir MULTIBAGGERS porque ASML no había pasado ese filtro. La corrección elige la combinación que maximiza estrategias y luego tickers distintos, manteniendo dos investigaciones como máximo; con esa evidencia elige ASML/COMPOUNDER y AAPL/MULTIBAGGERS.
+- Research ahora comunica una contradicción semántica al modelo y permite exactamente un reintento DDD completo antes de generar hipótesis. Si persiste, el mismo control sigue bloqueando y conserva el reporte anterior. No se reetiqueta una opinión por código ni se relajan gates.
+- El replay de las 214 oportunidades no tiene precios numéricos sin fecha ni discrepancias por ticker. ASML usa 1271.57 al 2026-12-14 en ambos expedientes; intrínseco/target/zona no sustentados quedan ausentes. La vista Buy List renderizada muestra «Valoración independiente sin verificar» y «Target sin definir».
+
+La clave Gemini requiere corrección por el titular en la configuración del servicio; no se leyó ni se modificó su valor. Los fallback existentes permiten continuar validando. La segunda E2E se registrará a continuación.
