@@ -11,6 +11,7 @@ user_prompt: >
   Contexto:
   - Fecha de corte de Research: {as_of_date}
   - Precio de referencia verificado: {current_price}, fecha {current_price_as_of_date}
+  - Bases financieras verificadas, importes en moneda base sin abreviación: {financial_baselines}
   - Sector: {sector}
   - Tesis: {thesis_statement}
   - Drivers Clave: {key_drivers}
@@ -35,6 +36,14 @@ user_prompt: >
   No propongas umbrales de precio que ya estén satisfechos por el precio de referencia.
   No inventes nombres de productos, guidance o contratos; identifica como supuesto
   lo que no tenga evidencia y mantén unidades y base de comparación consistentes.
+  No inventes cifras de consenso. Para una predicción de importe absoluto de FCF,
+  ingresos o beneficio, copia EXACTAMENTE una base de la lista en base_financiera,
+  usa su moneda como magnitud.unidad y expresa valor_esperado en unidades de moneda,
+  nunca en millones o miles de millones. Explicita el período de comparación;
+  un importe menor que la base no es crecimiento. Si falta una base comparable,
+  formula una predicción relativa en porcentaje o margen e identifica el supuesto.
+  Los contratos, lanzamientos, cuotas de mercado y guidance no documentados son
+  supuestos a verificar y no hechos ni compromisos confirmados de la empresa.
 
   Genera 3-5 hipótesis cubriendo:
   - Al menos una operacional/de negocio
@@ -57,6 +66,7 @@ user_prompt: >
         "categoria": "operacional|financiera|mercado",
         "prioridad": "critical|important|informational",
         "magnitud": {{"metrica": "...", "valor_esperado": N, "unidad": "..."}},
+        "base_financiera": null,
         "depende_de": []
       }}
     ]
@@ -64,6 +74,6 @@ user_prompt: >
 
 category: research
 metadata:
-  version: "2.3"
+  version: "2.4"
   author: "FO Senior Analyst"
   description: "Hypothesis generation con prioridad, magnitud y dependencias"

@@ -93,6 +93,7 @@ class Hypothesis(BaseModel):
     statement: str = ""
     rationale: str = ""
     review_trigger: str = ""
+    financial_baseline: dict[str, Any] | None = None
     status: HypothesisStatus = HypothesisStatus.DRAFT
     priority: HypothesisPriority = HypothesisPriority.IMPORTANT
     version: int = 1
@@ -145,6 +146,7 @@ class Hypothesis(BaseModel):
             "statement": self.statement,
             "rationale": self.rationale,
             "review_trigger": self.review_trigger,
+            "financial_baseline": self.financial_baseline,
             "status": self.status.value,
             "priority": self.priority.value,
             "version": self.version,

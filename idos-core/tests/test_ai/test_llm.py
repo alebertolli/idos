@@ -396,3 +396,9 @@ def test_provider_http_error_reports_reason_without_exposing_active_key(monkeypa
     assert result.status_code == 400
     assert "INVALID_ARGUMENT" in result.error
     assert key not in result.error
+
+
+def test_provider_account_identifiers_are_redacted():
+    from idos.ai.llm import redact_sensitive_text
+    result = redact_sensitive_text("quota 429 org_123abc456 proj-test123456 acct_abcdefghi")
+    assert result == "quota 429 [REDACTED] [REDACTED] [REDACTED]"

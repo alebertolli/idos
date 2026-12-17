@@ -1,7 +1,22 @@
 """Normalize provider percentage units without guessing across mixed sources."""
 from __future__ import annotations
 
+import math
 from typing import Any
+
+
+def coerce_numeric(data: dict[str, Any], keys: set[str]) -> None:
+    """Preserve measured zero; remove missing, boolean and non-finite observations."""
+    for key in keys & data.keys():
+        value = data[key]
+        try:
+            parsed = float(value) if isinstance(value, str) else value
+        except (ValueError, TypeError):
+            parsed = None
+        if isinstance(parsed, bool) or not isinstance(parsed, (int, float)) or not math.isfinite(parsed):
+            data.pop(key, None)
+        else:
+            data[key] = parsed
 
 
 PERCENT_FIELDS = {

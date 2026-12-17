@@ -26,6 +26,10 @@ def test_hypothesis_price_prediction_must_not_already_be_satisfied():
     raw = [dict(hypothesis) for _ in range(3)]
     assert any("already satisfied" in e for e in ResearchWorker._validate_hypothesis_contract(raw, date(2026, 12, 16), current_price=1036.56))
     assert ResearchWorker._validate_hypothesis_contract(raw, date(2026, 12, 16), current_price=500) == []
+    for hypothesis in raw:
+        hypothesis["magnitud"] = {"metrica": "price_earnings_ratio", "valor_esperado": 35, "unidad": "x"}
+        hypothesis["prediccion"] = "El múltiplo superará 35 veces"
+    assert ResearchWorker._validate_hypothesis_contract(raw, date(2026, 12, 16), current_price=1036.56) == []
 
 
 def test_ddd_semantic_repair_is_bounded_and_carries_rejection_reason(monkeypatch):

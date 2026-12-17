@@ -38,7 +38,8 @@ def redact_sensitive_text(
         safe_message = safe_message.replace(secret, "[REDACTED]")
     safe_message = _SECRET_QUERY_PARAMETER.sub(r"\1[REDACTED]", safe_message)
     safe_message = _AUTHORIZATION_CREDENTIAL.sub(r"\1[REDACTED]", safe_message)
-    return _API_KEY_HEADER.sub(r"\1[REDACTED]", safe_message)
+    safe_message = _API_KEY_HEADER.sub(r"\1[REDACTED]", safe_message)
+    return re.sub(r"\b(?:org|proj|acct)[_-][A-Za-z0-9_-]{6,}\b", "[REDACTED]", safe_message)
 
 
 @dataclass

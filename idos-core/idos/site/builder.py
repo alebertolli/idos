@@ -533,6 +533,16 @@ class SiteBuilder:
 
         current_price = None
         intrinsic = independent_intrinsic_value(opp)
+        legacy_target = opp.get("intrinsic_value") or conv.get("intrinsic_value")
+        assessment_review_required = (
+            intrinsic is None and isinstance(legacy_target, (int, float))
+            and not isinstance(legacy_target, bool) and math.isfinite(legacy_target)
+            and legacy_target > 0
+        )
+        if assessment_review_required:
+            # Keep the persisted historical decision; do not rank its unsupported
+            # valuation contribution or the aggregate conviction as current.
+            final_scores.pop("ValuationAssessmentEngine", None)
         mkt = self._market_price(ticker)
         market_price = mkt["price"]
         price_date = mkt["date"]
@@ -772,6 +782,7 @@ class SiteBuilder:
                     "rationale": h.get("rationale"),
                     "horizon": h.get("horizon"),
                     "review_trigger": h.get("review_trigger"),
+                    "financial_baseline": h.get("financial_baseline"),
                     "predictions": h.get("predictions") or [],
                     "falsification_conditions": h.get("falsification_conditions") or [],
                 }
@@ -811,7 +822,8 @@ class SiteBuilder:
             "research_profile": opp.get("research_profile"),
             "origin": opp.get("origin", "legacy"),
             "signal": opp.get("signal", {}),
-            "conviction_overall": None if systematic_report else conv.get("overall"),
+            "conviction_overall": None if systematic_report or assessment_review_required else conv.get("overall"),
+            "assessment_review_required": assessment_review_required,
             "confidence": conv.get("confidence"),
             "trend": conv.get("trend"),
             "scores": final_scores,
@@ -934,7 +946,7 @@ class SiteBuilder:
                 ),
                 "entry_policy": entry_policy,
                 "strategy_signal": strategy_signal,
-                "conviction_score": e.get("conviction_score"),
+                "conviction_score": None if (opp or {}).get("assessment_review_required") else e.get("conviction_score"),
                 "target_price": target or None,
                 "valuation_review_required": not bool(intrinsic),
                 "buy_zone_top": buy_zone or None,
@@ -1891,6 +1903,7 @@ function showCase(oppId){
   const discovery = o.latest_discovery_evidence||{};
   let html = `<button class="tab" onclick="renderAll()">← Volver</button>`;
   html += `<h1>${esc(o.ticker)} <span class="tick">${esc(o.opp_id)}</span> <span class="badge" title="Estrategia que originó la oportunidad">${esc(o.strategy_id||'COMPOUNDER')}</span> ${badge(o.status)}</h1>`;
+  if(o.assessment_review_required) html += `<div class="card"><b class="neg">Evaluación histórica: requiere reevaluación.</b><p>La valoración anterior no tiene una base independiente admitida. Su aporte de valoración y convicción se excluye del ranking actual. Las reglas y decisiones siguientes describen el expediente histórico.</p></div>`;
   if(['PENDING_DATA','REJECTED'].includes(String(discovery.eligibility_status||'').toUpperCase())){
     html += `<div class="card" style="border-color:#5a2424"><b class="neg">Último Scout: ${esc(discovery.eligibility_status)}</b><p>${esc(discovery.reason||'Revisar la evidencia de Discovery antes de usar esta oportunidad.')}</p><p class="muted">Datos faltantes: ${esc((discovery.missing_metrics||[]).join(', ')||'ninguno')} · Conflictos: ${esc((discovery.conflicting_metrics||[]).join(', ')||'ninguno')}</p></div>`;
   }
@@ -1981,7 +1994,9 @@ function showCase(oppId){
     d.hipotesis.forEach(h=>{
       const predictions=(h.predictions||[]).map(p=>`${p.prediction?`${esc(p.prediction)} · `:''}${esc(p.metric||'')}: ${esc(p.expected??'—')}${p.unit?` ${esc(p.unit)}`:''} · ${esc(p.deadline||'sin plazo')}`).join('<br>')||'—';
       const falsification=(h.falsification_conditions||[]).map(esc).join('<br>')||'—';
-      html += `<tr><td>${esc(h.statement||'—')}</td><td>${esc(h.rationale||'—')}</td><td>${predictions}</td><td>${falsification}</td><td>${esc(h.review_trigger||'—')}</td></tr>`;
+      const base=h.financial_baseline;
+      const baseline=base?`<br><span class="muted">Base: ${esc(base.value)} ${esc(base.unit)} · ${esc(base.period)} al ${esc(base.period_end)}</span>`:'';
+      html += `<tr><td>${esc(h.statement||'—')}</td><td>${esc(h.rationale||'—')}</td><td>${predictions}${baseline}</td><td>${falsification}</td><td>${esc(h.review_trigger||'—')}</td></tr>`;
     });
     html += '</tbody></table>';
   }

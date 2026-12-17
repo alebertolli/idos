@@ -19,6 +19,7 @@ def test_cache_to_public_opportunities_and_buylist_preserves_evidence(tmp_path):
         (case / "opportunity.yml").write_text(yaml.safe_dump({
             "id": strategy, "ticker": "ASML", "status": "UNDER_RESEARCH",
             "strategy_id": strategy, "current_price": old_price, "intrinsic_value": 2112.82,
+            "conviction": {"overall": 70},
         }), encoding="utf-8")
     portfolio = tmp_path / "idos-journal/portfolio"
     portfolio.mkdir()
@@ -32,6 +33,8 @@ def test_cache_to_public_opportunities_and_buylist_preserves_evidence(tmp_path):
         assert (opportunity["current_price"], opportunity["price_date"]) == (1271.57, "2026-12-14")
         assert opportunity["intrinsic_value"] is None
         assert opportunity["upside_pct"] is None
+        assert opportunity["conviction_overall"] is None
+        assert opportunity["assessment_review_required"] is True
     assert data["buylist"][0]["target_price"] is None
     assert data["buylist"][0]["buy_zone_top"] is None
     assert check_public_integrity(data) == []

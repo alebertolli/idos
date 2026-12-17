@@ -1,4 +1,5 @@
 from idos.research.quality import research_consistency_errors
+from idos.research.financial_baselines import financial_baselines, financial_prediction_errors
 import time
 import math
 import re
@@ -15,7 +16,7 @@ from idos.ai.prompts import PromptRegistry
 from idos.data.journal import JournalRepository
 from idos.data.knowledge import KnowledgeRepository
 from idos.data.sqlite import SQLiteStore
-from idos.data.financial_metrics import normalize_percentage_units
+from idos.data.financial_metrics import coerce_numeric, normalize_percentage_units
 from idos.models.enums import OpportunityStatus, HypothesisStatus, HypothesisPriority
 from idos.models.knowledge import Hypothesis, Prediction, FalsificationCondition
 from idos.state.machine import OpportunityStateMachine
@@ -624,6 +625,7 @@ class ResearchWorker(BaseWorker):
                 "validation_feedback": "",
                 "current_price": ddd_inputs.get("current_price"),
                 "current_price_as_of_date": ddd_inputs.get("current_price_as_of_date"),
+                "financial_baselines": financial_baselines(financial_data),
             }
             hypothesis_result = self._run_hypothesis_prompt_with_repair(
                 ticker, hypothesis_prompt_inputs
@@ -631,7 +633,10 @@ class ResearchWorker(BaseWorker):
 
         hypotheses = hypothesis_result.get("hipotesis", []) if isinstance(hypothesis_result, dict) else []
         if not is_systematic:
-            hypothesis_errors = self._validate_hypothesis_contract(hypotheses, current_price=ddd_inputs.get("current_price"))
+            hypothesis_errors = self._validate_hypothesis_contract(
+                hypotheses, current_price=ddd_inputs.get("current_price"),
+                baselines=financial_baselines(financial_data),
+            )
             if hypothesis_errors:
                 print("[HYPOTHESIS] Contract validation failed: " + "; ".join(hypothesis_errors))
                 event_data = {
@@ -1133,6 +1138,7 @@ class ResearchWorker(BaseWorker):
                 falsification=falsification,
                 horizon=hyp_data.get("plazo") or hyp_data.get("horizon") or "24 months",
                 secondary_hypotheses=dependencies,
+                financial_baseline=hyp_data.get("base_financiera"),
             )
             journal.save_hypothesis(ticker.upper(), opp_id, hypothesis.to_dict())
             sqlite.save_hypothesis(hypothesis.to_dict())
@@ -1144,10 +1150,10 @@ class ResearchWorker(BaseWorker):
         self, ticker: str, prompt_inputs: dict[str, Any]
     ) -> dict[str, Any]:
         """Retry one invalid agent result with deterministic validation feedback."""
-        prompt_inputs = {"current_price": None, "current_price_as_of_date": None, **prompt_inputs}
+        prompt_inputs = {"current_price": None, "current_price_as_of_date": None, "financial_baselines": [], **prompt_inputs}
         result = self._run_prompt("hypothesis", ticker, dict(prompt_inputs))
         hypotheses = result.get("hipotesis", []) if isinstance(result, dict) else []
-        errors = self._validate_hypothesis_contract(hypotheses, current_price=prompt_inputs.get("current_price"))
+        errors = self._validate_hypothesis_contract(hypotheses, current_price=prompt_inputs.get("current_price"), baselines=prompt_inputs["financial_baselines"])
         if not errors:
             return result
 
@@ -1163,7 +1169,7 @@ class ResearchWorker(BaseWorker):
         return self._run_prompt("hypothesis", ticker, retry_inputs)
 
     @staticmethod
-    def _validate_hypothesis_contract(raw: Any, as_of_date: date | None = None, *, current_price: float | None = None) -> list[str]:
+    def _validate_hypothesis_contract(raw: Any, as_of_date: date | None = None, *, current_price: float | None = None, baselines: list[dict[str, Any]] | None = None) -> list[str]:
         """Validate the five HMF answers before a FULL_DDD result can advance."""
         if not isinstance(raw, list) or not raw:
             return ["hypotheses must be a non-empty list"]
@@ -1194,6 +1200,8 @@ class ResearchWorker(BaseWorker):
                 or item.get("when_to_stop_believing")
             )
             prefix = f"H{index}"
+            if baselines is not None:
+                errors.extend(f"{prefix}: {error}" for error in financial_prediction_errors(item, baselines))
             if not isinstance(statement, str) or not statement.strip():
                 errors.append(f"{prefix}: missing belief statement")
             if not isinstance(rationale, str) or not rationale.strip():
@@ -1213,6 +1221,8 @@ class ResearchWorker(BaseWorker):
                 and math.isfinite(current_price) and current_price > 0
                 and isinstance(expected, (int, float)) and not isinstance(expected, bool)
                 and isinstance(metric, str) and re.search(r"precio|price|cotizaci[oó]n", metric, re.I)
+                and not re.search(r"growth|crecimiento|return|rendimiento|ratio|multiple|earnings|beneficio|sales|ventas|pct", metric, re.I)
+                and str(magnitude.get("unidad", magnitude.get("unit", ""))).strip().lower() not in {"%", "percent", "percentage", "pct", "x", "veces"}
                 and isinstance(prediction, str)
                 and re.search(r"superar|superará|por encima|above|at least|alcanzará", prediction, re.I)
                 and expected <= current_price
@@ -1406,7 +1416,9 @@ class ResearchWorker(BaseWorker):
             "observed_at": data.get("financial_data_observed_at"),
             "period_end": data.get("financial_data_as_of_date")
             or data.get("financial_period_end"),
-            "currency": data.get("financial_currency") or data.get("currency"),
+            "currency": None,
+            "currency_policy": "Mixed providers: use per-field currency; an absent currency is unverified, never infer FX.",
+            "financial_baselines": financial_baselines(data),
             "sources_used": provenance.get("sources_used", []),
             "field_sources": provenance.get("field_sources", {}),
             "conflicts": (
@@ -1733,7 +1745,7 @@ class ResearchWorker(BaseWorker):
             evidence[field] = {
                 "value": value,
                 "unit": metadata.get("unit"),
-                "currency": metadata.get("currency") or data.get("financial_currency"),
+                "currency": metadata.get("currency"),
                 "period_type": metadata.get("period_type") or data.get("financial_period_type"),
                 "period_end": metadata.get("period_end_date") or data.get("period_end_date"),
                 "sources": sorted({str(source) for source in sources if source}),
@@ -1788,7 +1800,7 @@ class ResearchWorker(BaseWorker):
         return {
             "reporting_period_end": data.get("financial_data_as_of_date")
             or data.get("financial_period_end") or data.get("period_end_date"),
-            "currency": data.get("financial_currency") or data.get("currency"),
+            "currency": None,
             "trusted_source_urls": trusted_source_urls,
             "source_observations": evidence,
             "reconciled_observations": {
@@ -1830,7 +1842,7 @@ class ResearchWorker(BaseWorker):
                 value = [
                     {
                         key: point[key]
-                        for key in ("value", "unit", "currency", "period", "period_end", "reported_at")
+                        for key in ("value", "unit", "currency", "scale", "period", "period_end", "reported_at", "source_url")
                         if key in point
                     }
                     for point in value[:5]
@@ -2625,33 +2637,13 @@ class ResearchWorker(BaseWorker):
             "operating_margin_pct", "gross_margin_pct", "net_margin_pct",
             "fcf_yield_pct", "eps_growth", "fcf_growth", "revenue_growth",
             "operating_margin", "roic", "interest_coverage_ratio"}
-        for k in _coerce_keys:
-            v = data.get(k)
-            if isinstance(v, str):
-                try:
-                    data[k] = float(v)
-                except (ValueError, TypeError):
-                    data[k] = 0
-            elif v is None:
-                data[k] = 0
-            elif not isinstance(v, (int, float)):
-                data[k] = 0
+        coerce_numeric(data, _coerce_keys)
         data = normalize_percentage_units(data)
-        de = data.get("debt_equity_ratio")
-        if isinstance(de, (int, float)):
-            if de > 1:
-                data["debt_equity_ratio"] = de / 100
         return data
 
     @staticmethod
     def _enrich_roic(data: dict[str, Any]) -> dict[str, Any]:
-        roic = data.get("roic_pct")
-        if roic is not None and roic != 0:
-            return data
-        roe = data.get("roe_pct")
-        de = data.get("debt_equity_ratio")
-        if roe and isinstance(de, (int, float)):
-            data["roic_pct"] = round(roe / (1 + de), 2)
+        # ROIC requires NOPAT and invested capital, not a substitute ROE formula.
         return data
 
     @staticmethod

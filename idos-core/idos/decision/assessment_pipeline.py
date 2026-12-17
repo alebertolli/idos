@@ -6,7 +6,7 @@ import json
 import yaml
 
 from idos.data.sqlite import SQLiteStore
-from idos.data.financial_metrics import normalize_percentage_units
+from idos.data.financial_metrics import coerce_numeric as _coerce_numeric, normalize_percentage_units
 from idos.data.knowledge import KnowledgeRepository
 from idos.data.journal import JournalRepository
 from idos.decision.orchestrator import DecisionOrchestrator, DecisionProposal
@@ -376,20 +376,6 @@ def build_context(
     }
 
 
-def _coerce_numeric(data: dict[str, Any], keys: set[str]) -> None:
-    """Never turn missing, non-finite or invalid provider values into measured zero."""
-    for key in keys & data.keys():
-        value = data[key]
-        try:
-            parsed = float(value) if isinstance(value, str) else value
-        except (ValueError, TypeError):
-            parsed = None
-        if isinstance(parsed, bool) or not isinstance(parsed, (int, float)) or not math.isfinite(parsed):
-            data.pop(key, None)
-        else:
-            data[key] = parsed
-
-
 _NUMERIC_KEYS = {"pe_ratio", "pe_ratio_ttm", "pe_historical_avg", "peg_ratio", "peg_ratio_ttm", "ev_ebitda", "sector_avg_ev_ebitda",
     "debt_equity_ratio", "volatility_90d", "current_ratio", "relative_strength",
     "short_interest_pct", "analyst_consensus", "ceo_tenure", "insider_ownership",
@@ -397,7 +383,7 @@ _NUMERIC_KEYS = {"pe_ratio", "pe_ratio_ttm", "pe_historical_avg", "peg_ratio", "
     "roic_pct", "roe_pct", "roa_pct", "revenue_growth_pct",
     "operating_margin_pct", "gross_margin_pct", "net_margin_pct",
     "fcf_yield_pct", "eps_growth", "fcf_growth", "revenue_growth",
-    "operating_margin", "roic"}
+    "operating_margin", "roic", "interest_coverage_ratio"}
 
 def _normalize_decimal_pcts(data: dict[str, Any]) -> dict[str, Any]:
     _aliases = {"pe_ratio_ttm": "pe_ratio", "peg_ratio_ttm": "peg_ratio",
@@ -414,10 +400,7 @@ def _normalize_decimal_pcts(data: dict[str, Any]) -> dict[str, Any]:
         data["analyst_consensus"] = _consensus_map[ac.lower()]
     _coerce_numeric(data, _NUMERIC_KEYS)
     data = normalize_percentage_units(data)
-    de = data.get("debt_equity_ratio")
-    if isinstance(de, (int, float)):
-        if de > 1:
-            data["debt_equity_ratio"] = de / 100
+    # D/E is already a ratio at provider boundaries (Yahoo converts its percent).
     return data
 
 
