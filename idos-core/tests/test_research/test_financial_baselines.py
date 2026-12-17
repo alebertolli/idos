@@ -65,6 +65,17 @@ def test_unknown_statement_scale_cannot_be_promoted_from_global_currency():
     assert financial_baselines(data) == []
 
 
+def test_operational_sales_counts_are_not_monetary_revenue():
+    item = {"magnitud": {"metrica": "ventas_high_na", "valor_esperado": 12, "unidad": "unidades"}}
+    assert financial_prediction_errors(item, []) == []
+    item["magnitud"]["unidad"] = "unidades High-NA"
+    assert financial_prediction_errors(item, []) == []
+    item["magnitud"]["unidad"] = "EUR"
+    assert financial_prediction_errors(item, [])
+    item["magnitud"] = {"metrica": "fcf", "valor_esperado": 12, "unidad": "unidades"}
+    assert financial_prediction_errors(item, [])
+
+
 def test_research_and_assessment_preserve_missingness_and_debt_equity_ratio():
     for normalize, enrich in ((ResearchWorker._normalize_decimal_pcts, ResearchWorker._enrich_roic), (_normalize_decimal_pcts, _enrich_roic)):
         data = {"source": "stockanalysis.com", "debt_equity_ratio": 1.45, "roe_pct": 40,

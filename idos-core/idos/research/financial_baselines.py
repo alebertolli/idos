@@ -46,6 +46,12 @@ def financial_prediction_errors(item: dict[str, Any], baselines: list[dict[str, 
     relative_unit = re.fullmatch(r"%|percent|pct|percentage.points|puntos.porcentuales|bps|x|veces", unit, re.I)
     if relative_unit:
         return []
+    # Sales can mean machines/customers/contracts, rather than money. Do not
+    # compare such operational counts with a monetary statement baseline.
+    count_unit = re.search(r"\b(?:unidades|units|equipos|sistemas|machines|m[aá]quinas|clientes|customers|contratos|contracts)\b", unit, re.I)
+    currency_unit = re.search(r"USD|EUR|GBP|JPY|CNY|CHF|CAD|AUD|ARS|BRL|d[oó]lares|euros|[$€£¥]", unit, re.I)
+    if count_unit and not currency_unit and not re.search(r"fcf|free.cash.flow|flujo.*caja|net.income|beneficio|operating.income", metric, re.I):
+        return []
     if not re.search(r"fcf|free.cash.flow|flujo.*caja|revenue|ingresos|ventas|net.income|beneficio|operating.income", metric, re.I):
         return []
     baseline = item.get("base_financiera")

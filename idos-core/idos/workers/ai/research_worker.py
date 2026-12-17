@@ -643,6 +643,8 @@ class ResearchWorker(BaseWorker):
                     "opp_id": opp_id,
                     "ticker": ticker,
                     "errors": hypothesis_errors,
+                    "rejected_hypotheses": hypotheses,
+                    "financial_baselines": financial_baselines(financial_data),
                     "event_type": event_type,
                     "event_evidence": event_evidence,
                 }

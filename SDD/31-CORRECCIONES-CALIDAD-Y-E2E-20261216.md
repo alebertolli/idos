@@ -70,3 +70,22 @@ La clave Gemini requiere corrección por el titular en la configuración del ser
 Impacto: cambios en normalización compartida, evidencia del parser, contrato de hipótesis y lectura del sitio. Campo opcional `financial_baseline` compatible con expedientes anteriores; no hay cambio de tabla SQLite ni migración destructiva. Los datos previos sin moneda/escala requieren Refresh/Research para disponer de esa evidencia, no se completan por suposición. Fuente del caso de regresión: [ASML financials](https://stockanalysis.com/stocks/asml/financials/), encabezado «Financials in millions EUR»; los importes se usan como prueba de unidades del proveedor, no como certificación de su exactitud contable.
 
 Validación focalizada posterior: 70 passed en 6.73 s, incluyendo parser → base normalizada → persistencia YAML/SQLite, rechazo de escala/moneda/crecimiento incoherentes y conservación de D/E. La suite completa actualizada y una nueva ejecución live se registrarán con sus resultados antes del cierre. La repetición con Gemini, Groq y OpenAI y los datos públicos/contexto Research de AAPL, ASML y XLE fue autorizada expresamente por el gestor, con máximo dos investigaciones fundamentales y sin efectos en producción.
+
+### Contraste externo adicional de las bases
+
+Se contrastaron los caches de la segunda E2E con fuentes primarias, sin usar la tesis generada como evidencia de sus propios datos:
+
+| Dato | Reconstrucción independiente | Resultado |
+| --- | --- | --- |
+| Apple ingresos FY2026 | USD 478,834 millones en el estado oficial | Historia del proveedor 478,834 millones; scalar de estadísticas USD 478.83 mil millones, diferencia de redondeo. |
+| Apple FCF FY2026 | Cálculo CFO 145,097 − PPE 9,041 = USD 136,056 millones | Coincide con historia 136,056 millones y scalar redondeado 136.06 mil millones. |
+| ASML ingresos TTM al 2026-09-27 | Q4 2025 + nueve meses 2026 = EUR 39,473.5 millones | Historia del proveedor 39,474 millones; consistente por redondeo. El scalar de estadísticas 44.98 mil millones tiene denominación diferente/no reconciliada; no hereda EUR por mezclar proveedores. |
+| ASML FCF TTM | CFO 22,725.3 − PPE 1,563.0 = EUR 21,162.3 millones; incluyendo intangibles 162.9 adicionales, EUR 20,999.4 millones | La historia de StockAnalysis 21,162 corresponde a PPE. La definición de ASML incluye intangibles. No equiparar ambos FCF ni tratar la base del proveedor como FCF ajustado propio o valoración independiente. |
+
+Fuentes: [Apple FY2026 estados oficiales](https://www.apple.com/newsroom/pdfs/fy2026q4/FY26_Q4_Consolidated_Financial_Statements.pdf), [ASML Q3 2026 estados presentados en SEC](https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/financial_statementsxusx.htm) y [definición de FCF de ASML](https://ourbrand.asml.com/asset/9078cf4d-91fd-4dd9-a5d5-d1caab6dc046/2026_07_15_Presentation-Investor-Relations-Q2-2026.pdf). Los cálculos son reconstrucciones de esta auditoría; no se ejecutó conversión FX. ROIC del proveedor no se certifica por este contraste de ingresos/caja: exige definición NOPAT/capital invertido y reconciliación separadas. Tampoco se certifican todas las afirmaciones narrativas por pasar el contrato de hipótesis.
+
+## Tercera E2E y precisión del control de unidades
+
+Código `56ac9b2bef58444b4763e2b2d1fac87992e9bab6`: CI [50061165019](https://github.com/alebertolli/idos/actions/runs/50061165019) success en 3.11/3.12. E2E [50061225455](https://github.com/alebertolli/idos/actions/runs/50061225455) falló la aceptación integral: ASML terminó hypothesis_validation_failed por falta de base exacta en H1 después del único reintento; AAPL/MULTIBAGGERS completó y quedó BLOCKED (61, RULE_005/RULE_008). Refresh sin errores, 3 oportunidades, 0 Buy List y replay histórico sin errores de integridad. El sitio no presenta ASML como Research completado.
+
+Se reprodujo además un defecto del control mediante prueba determinista: «ventas High-NA» con unidad «unidades» es una cuenta operacional y no debe compararse con ingresos monetarios. Se corrige ese caso conservando la obligación de base para importes y para FCF/beneficios; no se cambia ningún umbral económico. La ejecución fallida no conservaba la hipótesis rechazada, por lo que no se atribuye su H1 a esa causa sin evidencia. Se añade el resultado rechazado y sus bases al evento de validación en YAML/SQLite, preservando el DDD anterior. Pruebas focalizadas tras la corrección: 12 passed; recovery/presentación: 73 passed. Una nueva ejecución acotada comprobará el caso real con esta observabilidad.
