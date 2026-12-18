@@ -49,7 +49,9 @@ def test_absolute_financial_target_cannot_invent_baseline_currency_or_growth():
             "period_end": "2026-09-30", "source_url": "https://example.com/statement"}
     item = {"prediccion": "El FCF crecerá a 2800000000 EUR", "base_financiera": base,
             "magnitud": {"metrica": "fcf", "valor_esperado": 2_800_000_000, "unidad": "EUR"}}
-    assert "does not exceed" in financial_prediction_errors(item, [base])[0]
+    assert "trivially above" in financial_prediction_errors(item, [base])[0]
+    item["magnitud"]["valor_esperado"] = base["value"] + 1
+    assert "trivially above" in financial_prediction_errors(item, [base])[0]
     item["magnitud"]["valor_esperado"] = 23_000_000_000
     item["magnitud"]["unidad"] = "USD"
     assert "unit/currency" in financial_prediction_errors(item, [base])[0]

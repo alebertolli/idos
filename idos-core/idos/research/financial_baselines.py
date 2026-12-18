@@ -69,6 +69,6 @@ def financial_prediction_errors(item: dict[str, Any], baselines: list[dict[str, 
     prediction = str(item.get("prediccion") or item.get("prediction") or "")
     if (isinstance(expected, (int, float)) and not isinstance(expected, bool)
             and re.search(r"crecer|crecerá|aument|growth|grow|superar|superará|expand", prediction, re.I)
-            and expected <= baseline["value"]):
-        return ["financial growth target does not exceed its sourced baseline"]
+            and expected - baseline["value"] <= 1):
+        return ["financial growth target is at or trivially above its sourced baseline"]
     return []
