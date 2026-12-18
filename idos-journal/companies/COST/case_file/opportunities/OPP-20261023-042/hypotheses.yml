@@ -1,172 +1,170 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: ARPM en EE.UU. reportado en el 10‑Q de Q2 2028 inferior a 145 USD.
+  - condition: La tasa de renovación reportada en el 10‑Q de Q2 2027 es < 90%
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Anuncio oficial de que la tarifa de membresía se mantendrá sin cambios
-      durante 2028.
+  - condition: Costco anuncia una reducción de beneficios de membresía antes de la
+      fecha objetivo
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - ARPM en EE.UU. reportado en el 10‑Q de Q2 2028 inferior a 145 USD.
-  - Anuncio oficial de que la tarifa de membresía se mantendrá sin cambios durante
-    2028.
+  - La tasa de renovación reportada en el 10‑Q de Q2 2027 es < 90%
+  - Costco anuncia una reducción de beneficios de membresía antes de la fecha objetivo
   horizon: corto
   id: H1-OPP-20261023-042
   opportunity_id: OPP-20261023-042
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-06-30'
-    expected: 150.0
+    deadline: '2027-06-30'
+    expected: 92.0
     met: null
-    metric: Ingreso medio por miembro (ARPM) EE.UU.
-    prediction: Para el 30 de junio de 2028, el ingreso medio por miembro (ARPM) en
-      EE.UU. será de al menos 150 USD.
-    unit: USD
+    metric: tasa_renovacion_membresias
+    prediction: La tasa de renovación de membresías en EE.UU. será ≥ 92% al cierre
+      del trimestre que termina el 30 de junio de 2027.
+    unit: porcentaje
   priority: critical
   probability: 0.5
-  rationale: Históricamente, Costco ha aumentado sus tarifas cada 3‑5 años con poca
-    resistencia de los consumidores, y la reciente presión inflacionaria ha mejorado
-    la disposición a pagar por beneficios exclusivos. Los datos de encuestas de satisfacción
-    de 2025 indican una aceptación del 78% a un aumento moderado.
-  review_trigger: Si el 10‑Q de Q2 2028 muestra ARPM < 145 USD, dejaremos de creer
-    en la hipótesis.
+  rationale: La empresa anunció en Q3 2026 la expansión de beneficios (p. ej., envío
+    gratuito ilimitado y descuentos en gasolina). Históricamente, mejoras de valor
+    percibido han elevado la retención en 3-5 puntos porcentuales en ciclos anteriores.
+  review_trigger: Si el 10‑Q de Q2 2027 muestra una tasa de renovación < 90%, dejaremos
+    de creer que la mejora alcanzará 92%.
   secondary_hypotheses: []
-  statement: Costco incrementará sus tarifas de membresía en EE.UU. en un 5% durante
-    el año fiscal 2028, impulsando el ingreso medio por miembro.
+  statement: Costco incrementará su tasa de renovación de membresías en EE.UU. al
+    menos al 92% para mediados de 2027, impulsado por la introducción de beneficios
+    adicionales en la membresía Gold.
   status: ACTIVE
   ticker: COST
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: FCF margin reportado en el 10‑K 2028 inferior al 4.5%.
+  - condition: El margen de FCF reportado en el 10‑K FY2028 es < 4.5%
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Incremento inesperado de costos operativos que reduzca el margen por
-      debajo del 4.5%.
+  - condition: Incrementos de costos de expansión internacional superan el 3% de los
+      ingresos totales
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - FCF margin reportado en el 10‑K 2028 inferior al 4.5%.
-  - Incremento inesperado de costos operativos que reduzca el margen por debajo del
-    4.5%.
+  - El margen de FCF reportado en el 10‑K FY2028 es < 4.5%
+  - Incrementos de costos de expansión internacional superan el 3% de los ingresos
+    totales
   horizon: medio
   id: H2-OPP-20261023-042
   opportunity_id: OPP-20261023-042
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-12-31'
+    deadline: '2028-03-31'
     expected: 5.0
     met: null
-    metric: Margen de flujo de caja libre ajustado
-    prediction: Al 31 de diciembre de 2028, el margen de FCF ajustado será ≥ 5.0%.
-    unit: '%'
+    metric: fcf_margin
+    prediction: El FCF margin será ≥ 5% al 31 de marzo de 2028.
+    unit: porcentaje
   priority: important
   probability: 0.5
-  rationale: Los aumentos de tarifas de membresía y la expansión del e‑commerce mejorarán
-    los ingresos sin un incremento proporcional de costos operativos, mientras que
-    la eficiencia logística sigue reduciendo el costo de ventas. Analistas de 2026
-    proyectan un FCF margin de 4.6% bajo supuestos actuales.
-  review_trigger: Si el 10‑K 2028 muestra un FCF margin < 4.5%, la hipótesis se considerará
-    refutada.
+  rationale: Costco ha incrementado sus tarifas de membresía en 5% en 2026 y ha implementado
+    sistemas de automatización en centros de distribución, reduciendo costos logísticos
+    en un 2% anual.
+  review_trigger: Si el 10‑K FY2028 muestra un margen de FCF < 4.5%, la hipótesis
+    se considerará falsificada.
   secondary_hypotheses:
   - H1-OPP-20261023-042
-  statement: El margen de flujo de caja libre ajustado (FCF margin) de Costco superará
-    el 5% al cierre del ejercicio fiscal 2028.
+  statement: El margen de flujo de caja libre (FCF) de Costco superará el 5% de los
+    ingresos consolidados al cierre del ejercicio fiscal 2028, reflejando eficiencias
+    operativas y mayores tarifas de membresía.
   status: ACTIVE
   ticker: COST
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: Precio de cierre el 30‑06‑2029 < 1080 USD (10% por debajo del objetivo).
+  - condition: El múltiplo EV/EBITDA calculado al cierre del día 31/12/2027 es ≤ 11.5
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Revisión de analistas que reduzca el objetivo medio a ≤ 1050 USD antes
-      de esa fecha.
+  - condition: Una caída significativa del precio de la acción (>15% desde la fecha
+      actual) sin justificación de fundamentals
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Precio de cierre el 30‑06‑2029 < 1080 USD (10% por debajo del objetivo).
-  - Revisión de analistas que reduzca el objetivo medio a ≤ 1050 USD antes de esa
-    fecha.
-  horizon: largo
+  - El múltiplo EV/EBITDA calculado al cierre del día 31/12/2027 es ≤ 11.5
+  - Una caída significativa del precio de la acción (>15% desde la fecha actual) sin
+    justificación de fundamentals
+  horizon: medio
   id: H3-OPP-20261023-042
   opportunity_id: OPP-20261023-042
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2029-06-30'
-    expected: 1150.0
+    deadline: '2027-12-31'
+    expected: 12.0
     met: null
-    metric: Precio de la acción
-    prediction: El cierre del día 30‑06‑2029 mostrará un precio de cierre ≥ 1150 USD.
-    unit: USD
+    metric: ev_ebitda
+    prediction: EV/EBITDA será > 12 al 31 de diciembre de 2027.
+    unit: veces
   priority: important
   probability: 0.5
-  rationale: Los múltiplos actuales (P/E ~ 13x) están por debajo del promedio histórico
-    del sector, y los incrementos esperados en ingresos por membresía y expansión
-    internacional deberían impulsar el EPS, reduciendo la brecha de valoración. Además,
-    la tendencia de mercado favorece a retailers con fuerte presencia en e‑commerce.
-  review_trigger: Si el precio de cierre el 30‑06‑2029 está por debajo de 1080 USD,
-    abandonaremos la hipótesis.
+  rationale: Los analistas subestiman el potencial de crecimiento de ingresos por
+    membresía y la expansión internacional; además, la mejora en márgenes operativos
+    aumentará el EBITDA, mientras que la capitalización de mercado se beneficiará
+    de la percepción de moat.
+  review_trigger: Si el múltiplo EV/EBITDA al 31‑12‑2027 es ≤ 11.5, la hipótesis se
+    descartará.
   secondary_hypotheses:
-  - H1-OPP-20261023-042
   - H2-OPP-20261023-042
-  statement: El precio de la acción de Costco alcanzará al menos 1150 USD antes del
-    30 de junio de 2029, reflejando la revalorización implícita por los drivers operacionales.
+  statement: El múltiplo EV/EBITDA de Costco superará 12x antes de fin de 2027, indicando
+    una revaloración del mercado frente al consenso actual de 10.5x.
   status: ACTIVE
   ticker: COST
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: Número de almacenes nuevos en Asia‑Pacífico reportado en el 10‑K 2029
-      < 12.
+  - condition: El reporte de ventas comparables en Asia‑Pacífico para Q3 2027 muestra
+      crecimiento < 5%
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Crecimiento de ventas comparables en la región ≤ 2% YoY en 2029.
+  - condition: Costco anuncia retraso o cancelación de nuevos proyectos de expansión
+      en la región antes de la fecha objetivo
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Número de almacenes nuevos en Asia‑Pacífico reportado en el 10‑K 2029 < 12.
-  - Crecimiento de ventas comparables en la región ≤ 2% YoY en 2029.
-  horizon: largo
+  - El reporte de ventas comparables en Asia‑Pacífico para Q3 2027 muestra crecimiento
+    < 5%
+  - Costco anuncia retraso o cancelación de nuevos proyectos de expansión en la región
+    antes de la fecha objetivo
+  horizon: corto
   id: H4-OPP-20261023-042
   opportunity_id: OPP-20261023-042
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2029-12-31'
-    expected: 15.0
+    deadline: '2027-09-30'
+    expected: 8.0
     met: null
-    metric: Nuevas aperturas en Asia‑Pacífico
-    prediction: Para el 31 de diciembre de 2029, el número total de almacenes nuevos
-      en Asia‑Pacífico será ≥ 15 y las ventas comparables en la región crecerán ≥
-      4% YoY en 2029.
-    unit: tiendas
-  priority: important
+    metric: crecimiento_ventas_asia_pacifico
+    prediction: CAGR de ventas comparables en Asia‑Pacífico será ≥ 8% al 30 de septiembre
+      de 2027.
+    unit: porcentaje
+  priority: informational
   probability: 0.5
-  rationale: La estrategia de expansión internacional de Costco se ha centrado en
-    Asia‑Pacífico, donde la penetración de membresías sigue siendo baja. Los últimos
-    comunicados de la compañía (2026) anunciaron planes de abrir 8 tiendas en China
-    y 4 en Corea del Sur en los próximos tres años, y la demanda de consumidores de
-    clase media está en aumento.
-  review_trigger: Si al cierre de 2029 el total de nuevas aperturas es < 12 o el crecimiento
-    de ventas comparables es ≤ 2%, la hipótesis será refutada.
+  rationale: Costco ha abierto tres nuevos almacenes en Japón y Corea del Sur en 2026
+    y está negociando ubicaciones en Vietnam, lo que debería impulsar el crecimiento
+    de ventas en la región, compensando la presión competitiva.
+  review_trigger: Si el crecimiento reportado en Q3 2027 es < 5%, la hipótesis será
+    rechazada.
   secondary_hypotheses: []
-  statement: Costco abrirá al menos 15 nuevos almacenes en la región Asia‑Pacífico
-    entre enero de 2027 y diciembre de 2029, generando un crecimiento de ventas comparables
-    (same‑store sales) superior al 4% anual en esa zona.
+  statement: Las ventas comparables en tiendas internacionales de Asia‑Pacífico crecerán
+    al menos un 8% YoY al cierre del tercer trimestre de 2027, pese a la mayor competencia
+    local.
   status: ACTIVE
   ticker: COST
   version: 1
