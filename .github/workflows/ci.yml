@@ -3,6 +3,14 @@ name: IDOS CI
 on:
   workflow_dispatch:
     inputs:
+      quality_e2e:
+        description: "Bounded live quality E2E; artifacts only, no production writes"
+        type: boolean
+        default: false
+      quality_tickers:
+        description: "One to three operable tickers for quality E2E"
+        type: string
+        default: "AAPL,ASML,XLE"
       openai_smoke:
         description: "One bounded real OpenAI request with synthetic data"
         type: boolean
@@ -13,6 +21,33 @@ on:
     branches: [main]
 
 jobs:
+  quality-e2e:
+    if: github.event_name == 'workflow_dispatch' && inputs.quality_e2e && !inputs.openai_smoke
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e idos-core
+      - name: Isolated live E2E
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          IDOS_LLM_TIMEOUT: "90"
+          QUALITY_TICKERS: ${{ inputs.quality_tickers }}
+        run: python scripts/validate_quality_e2e.py --tickers "$QUALITY_TICKERS" --output "$RUNNER_TEMP/idos-quality-e2e"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: quality-e2e-${{ github.run_id }}
+          path: ${{ runner.temp }}/idos-quality-e2e
+          if-no-files-found: error
+          retention-days: 14
   openai-smoke:
     if: github.event_name == 'workflow_dispatch' && inputs.openai_smoke
     runs-on: ubuntu-latest
@@ -37,7 +72,7 @@ jobs:
           path: /tmp/openai-smoke.json
           if-no-files-found: error
   test:
-    if: github.event_name != 'workflow_dispatch' || !inputs.openai_smoke
+    if: github.event_name != 'workflow_dispatch' || (!inputs.openai_smoke && !inputs.quality_e2e)
     runs-on: ubuntu-latest
     strategy:
       matrix:

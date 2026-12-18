@@ -381,3 +381,24 @@ def test_service_marks_exhausted_local_rate_window_as_capacity_failure(monkeypat
     assert service.capacity_exhausted is True
     assert service.capacity_failure["source"] == "local_rate_limit"
     assert service.capacity_failure["retry_after_seconds"] == 17.0
+
+
+def test_provider_http_error_reports_reason_without_exposing_active_key(monkeypatch):
+    import json
+    import requests
+    key = "test-secret-provider-key-123"
+    response = requests.Response()
+    response.status_code = 400
+    response._content = json.dumps({"error": {"status": "INVALID_ARGUMENT", "message": "API key " + key + " is invalid"}}).encode()
+    monkeypatch.setattr(requests, "request", lambda *a, **kw: response)
+    client = LLMClient(provider="gemini", api_key=key, model="test-model", fallback_model="")
+    result = client.generate("Synthetic public test")
+    assert result.status_code == 400
+    assert "INVALID_ARGUMENT" in result.error
+    assert key not in result.error
+
+
+def test_provider_account_identifiers_are_redacted():
+    from idos.ai.llm import redact_sensitive_text
+    result = redact_sensitive_text("quota 429 org_123abc456 proj-test123456 acct_abcdefghi")
+    assert result == "quota 429 [REDACTED] [REDACTED] [REDACTED]"

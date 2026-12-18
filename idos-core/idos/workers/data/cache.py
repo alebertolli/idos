@@ -5,6 +5,7 @@ from contextlib import contextmanager
 from datetime import datetime, timedelta
 from typing import Any, Optional
 from idos.timezone import AR_TZ
+from idos.market.quotes import json_safe
 
 class DataCacheError(Exception):
     pass
@@ -77,7 +78,7 @@ class DataCache:
             c.execute(
                 """INSERT OR REPLACE INTO data_cache (cache_key, data, created_at, expires_at, source)
                    VALUES (?, ?, ?, ?, ?)""",
-                (cache_key, json.dumps(data), now.isoformat(), expires.isoformat(), source),
+                (cache_key, json.dumps(json_safe(data), allow_nan=False), now.isoformat(), expires.isoformat(), source),
             )
 
     def clear_expired(self):

@@ -1,3 +1,4 @@
+from idos.market.quotes import json_safe
 from typing import Any, Optional
 from datetime import datetime, timezone
 import math
@@ -167,7 +168,7 @@ class YahooFinanceWorker(BaseWorker):
             data["provider_errors"] = provider_errors
 
         data = {k: v for k, v in data.items() if v is not None}
-        return data
+        return json_safe(data)
 
     @staticmethod
     def _period_end_date(value: Any) -> str | None:

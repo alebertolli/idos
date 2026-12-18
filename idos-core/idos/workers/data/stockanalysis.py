@@ -60,6 +60,9 @@ class StockAnalysisWorker(BaseWorker):
             source_urls.append(financials_url)
             financials_soup = BeautifulSoup(financials_response.text, "lxml")
             financials_data = self._parse_financials(financials_soup)
+            for points in financials_data.get("financial_history", {}).values():
+                for point in points:
+                    point["source_url"] = financials_url
             data.update(financials_data)
             financials_updated_date = self._parse_provider_updated_date(financials_soup)
             if financials_updated_date:
@@ -142,6 +145,11 @@ class StockAnalysisWorker(BaseWorker):
 
     def _parse_financials(self, soup: BeautifulSoup) -> dict[str, Any]:
         """Extract dated statement histories without treating retrieval time as a report date."""
+        denomination = re.search(
+            r"financials in\s+(thousands|millions|billions)\s+([A-Z]{3})\b",
+            soup.get_text(" ", strip=True), re.IGNORECASE,
+        )
+        scale = {"thousands": 1e3, "millions": 1e6, "billions": 1e9}
         history_fields = {
             "revenue": "revenue_history",
             "revenue growth": "revenue_growth_history",
@@ -202,6 +210,11 @@ class StockAnalysisWorker(BaseWorker):
                             "gross_margin_history", "operating_margin_history", "fcf_margin_history",
                         } else "source_reported_amount",
                     }
+                    if denomination and point["unit"] == "source_reported_amount":
+                        # Per-share values are not multiplied by the statement scale.
+                        point["currency"] = denomination.group(2).upper()
+                        point["scale"] = 1 if history_key == "eps_history" else scale[denomination.group(1).lower()]
+                        point["unit"] = "currency_per_share" if history_key == "eps_history" else "currency"
                     if point not in points:
                         points.append(point)
 

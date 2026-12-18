@@ -471,3 +471,11 @@ def test_reassessment_removes_only_the_stale_manager_approved_buylist_entry(tmp_
         {"ticker": "AAPL", "opp_id": "OPP-AAPL"},
     ]
 
+
+
+def test_numeric_normalization_preserves_missingness_and_measured_zero():
+    from idos.decision.assessment_pipeline import _coerce_numeric, _enrich_roic
+    values = {"operating_margin_pct": None, "debt_equity_ratio": 0, "pe_ratio": "N/A", "roa_pct": float("nan")}
+    _coerce_numeric(values, {"operating_margin_pct", "debt_equity_ratio", "pe_ratio", "roa_pct", "roic_pct"})
+    assert values == {"debt_equity_ratio": 0}
+    assert "roic_pct" not in _enrich_roic({"roe_pct": 40, "debt_equity_ratio": 1})

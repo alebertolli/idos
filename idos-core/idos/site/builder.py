@@ -29,7 +29,10 @@ from idos.decision.scenarios import (
     scenario_fingerprint,
     scenario_source_urls_from_report,
     validate_scenario_analysis,
+    validate_persisted_scenarios,
 )
+from idos.market.quotes import latest_dated_close
+from idos.valuation.independent import independent_intrinsic_value
 from idos.decision.proposal_review import decision_proposal_fingerprint
 from idos.research.thesis_schedule import schedule_for_opportunity
 from idos.strategy.catalog import StrategyCatalog
@@ -475,15 +478,7 @@ class SiteBuilder:
                     prices = raw["merged_data"].get("price_history", [])
                     volumes = raw["merged_data"].get("volume_history", [])
                     dates = raw["merged_data"].get("price_history_dates", [])
-            if prices and prices[-1] is not None:
-                try:
-                    v = float(prices[-1])
-                except (TypeError, ValueError):
-                    v = None
-                if v is not None and (v != v or v in (float("inf"), float("-inf"))):
-                    return {"price": None, "date": None}
-                if v is not None:
-                    return {"price": round(v, 2), "date": dates[-1] if dates else None}
+            return latest_dated_close({"price_history": prices, "price_history_dates": dates})
         except Exception:
             pass
         return {"price": None, "date": None}
@@ -536,8 +531,18 @@ class SiteBuilder:
         final_scores.update({k: v for k, v in scores.items() if k not in final_scores})
         final_scores = {k: v for k, v in final_scores.items() if v is not None and v != 0}
 
-        current_price = opp.get("current_price")
-        intrinsic = opp.get("intrinsic_value")
+        current_price = None
+        intrinsic = independent_intrinsic_value(opp)
+        legacy_target = opp.get("intrinsic_value") or conv.get("intrinsic_value")
+        assessment_review_required = (
+            intrinsic is None and isinstance(legacy_target, (int, float))
+            and not isinstance(legacy_target, bool) and math.isfinite(legacy_target)
+            and legacy_target > 0
+        )
+        if assessment_review_required:
+            # Keep the persisted historical decision; do not rank its unsupported
+            # valuation contribution or the aggregate conviction as current.
+            final_scores.pop("ValuationAssessmentEngine", None)
         mkt = self._market_price(ticker)
         market_price = mkt["price"]
         price_date = mkt["date"]
@@ -614,9 +619,7 @@ class SiteBuilder:
         scenario_analysis = ddd.get("scenario_analysis")
         trusted_scenario_sources = scenario_source_urls_from_report(ddd)
         scenario_validation_errors = (
-            validate_scenario_analysis(
-                scenario_analysis, trusted_source_urls=trusted_scenario_sources,
-            )
+            validate_persisted_scenarios(ddd)
             if scenario_analysis is not None else []
         )
         scenario_valid = scenario_analysis is not None and not scenario_validation_errors
@@ -779,6 +782,7 @@ class SiteBuilder:
                     "rationale": h.get("rationale"),
                     "horizon": h.get("horizon"),
                     "review_trigger": h.get("review_trigger"),
+                    "financial_baseline": h.get("financial_baseline"),
                     "predictions": h.get("predictions") or [],
                     "falsification_conditions": h.get("falsification_conditions") or [],
                 }
@@ -818,7 +822,8 @@ class SiteBuilder:
             "research_profile": opp.get("research_profile"),
             "origin": opp.get("origin", "legacy"),
             "signal": opp.get("signal", {}),
-            "conviction_overall": None if systematic_report else conv.get("overall"),
+            "conviction_overall": None if systematic_report or assessment_review_required else conv.get("overall"),
+            "assessment_review_required": assessment_review_required,
             "confidence": conv.get("confidence"),
             "trend": conv.get("trend"),
             "scores": final_scores,
@@ -920,11 +925,14 @@ class SiteBuilder:
             if not isinstance(discovery_evidence, dict):
                 discovery_evidence = {}
             discovery_status = str(discovery_evidence.get("eligibility_status") or "NOT_EVALUATED").upper()
-            intrinsic = e.get("target_price") or (opp or {}).get("intrinsic_value") or 0
-            current = mkt["price"] or price["price"] or (opp or {}).get("current_price")
+            intrinsic = (opp or {}).get("intrinsic_value")
+            current = mkt["price"] or price["price"]
             price_date = mkt["date"] or price["date"]
             buy_zone = e.get("buy_zone_top")
-            target = e.get("target_price") or intrinsic
+            target = intrinsic
+            if not intrinsic:
+                buy_zone = None
+                # Keep thesis freshness separate from valuation availability.
             entry_policy = e.get("entry_policy") or (opp or {}).get("entry_policy")
             strategy_signal = None
             if entry_policy == "SIGNAL_REBALANCE":
@@ -938,8 +946,9 @@ class SiteBuilder:
                 ),
                 "entry_policy": entry_policy,
                 "strategy_signal": strategy_signal,
-                "conviction_score": e.get("conviction_score"),
+                "conviction_score": None if (opp or {}).get("assessment_review_required") else e.get("conviction_score"),
                 "target_price": target or None,
+                "valuation_review_required": not bool(intrinsic),
                 "buy_zone_top": buy_zone or None,
                 "max_position_pct": e.get("max_position_pct"),
                 "horizon": e.get("horizon"),
@@ -1760,10 +1769,12 @@ function buylistEntryFails(r){
     UNLINKED:'Sin oportunidad vinculada',
     CONFIGURATION_ERROR:'Error en agenda de tesis',
     NOT_APPLICABLE:'Revisar vigencia de señal sistemática',
-    REVIEW_UNVERIFIED:'Vigencia de tesis sin verificar'
+    REVIEW_UNVERIFIED:'Vigencia de tesis sin verificar',
+    VALUATION_UNVERIFIED:'Valoración independiente sin verificar'
   };
   if(thesisState!=='CURRENT') fails.push(thesisMessages[thesisState]||'Revisión de tesis requerida');
   if(r.discovery_review_required) fails.push('Scout: datos requieren revisión');
+  if(r.valuation_review_required) fails.push('Valoración independiente sin verificar');
   if(!r.current_price || r.current_price<=0){
     fails.push('Precio sin datos');
   } else if(r.buy_zone_top && r.buy_zone_top>0){
@@ -1834,7 +1845,7 @@ function renderBuylist(){
       {key:'zone', label:'Zona compra (top)', value:r=>r.buy_zone_top??null, cell:r=>`<td>${money(r.buy_zone_top)}</td>`},
       {key:'target', label:'Target', value:r=>r.target_price??null, cell:r=>`<td>${money(r.target_price)}</td>`},
       {key:'margin', label:'Margen a target', value:r=>margin(r), cell:r=>{const m=margin(r); return `<td class="${m>=0?'pos':'neg'}">${pct(m,true)}</td>`;}},
-      {key:'thesis', label:'Vigencia de tesis', value:r=>r.recommendation_state||'REVIEW_UNVERIFIED', cell:r=>{const s=r.recommendation_state||'REVIEW_UNVERIFIED'; const labels={CURRENT:'Vigente',REVIEW_DUE:'Revisión vencida',INVALIDATED:'Invalidada',UNLINKED:'Sin vínculo',CONFIGURATION_ERROR:'Error de configuración',NOT_APPLICABLE:'No aplica',REVIEW_UNVERIFIED:'Sin verificar'}; return `<td><span class="badge" style="background:${s==='CURRENT'?'#12351f':'#2a1516'};color:${s==='CURRENT'?'#86efac':'#f87171'}">${labels[s]||'Revisión requerida'}</span><div class="muted">Próxima: ${dt(r.next_thesis_review_at)||'sin fecha'}</div></td>`;}},
+      {key:'thesis', label:'Vigencia de tesis', value:r=>r.recommendation_state||'REVIEW_UNVERIFIED', cell:r=>{const s=r.recommendation_state||'REVIEW_UNVERIFIED'; const labels={CURRENT:'Vigente',REVIEW_DUE:'Revisión vencida',INVALIDATED:'Invalidada',UNLINKED:'Sin vínculo',CONFIGURATION_ERROR:'Error de configuración',NOT_APPLICABLE:'No aplica',REVIEW_UNVERIFIED:'Sin verificar',VALUATION_UNVERIFIED:'Valoración sin verificar'}; return `<td><span class="badge" style="background:${s==='CURRENT'?'#12351f':'#2a1516'};color:${s==='CURRENT'?'#86efac':'#f87171'}">${labels[s]||'Revisión requerida'}</span><div class="muted">Próxima: ${dt(r.next_thesis_review_at)||'sin fecha'}</div></td>`;}},
       {key:'discovery', label:'Último Scout', value:r=>r.discovery_status||'NOT_EVALUATED', cell:r=>{const s=r.discovery_status||'NOT_EVALUATED'; const labels={PASSED:'Elegible',PENDING_DATA:'Datos pendientes',REJECTED:'No elegible',NOT_EVALUATED:'Sin evaluación'}; const bad=!!r.discovery_review_required; const title=r.discovery_reason?` title="${esc(r.discovery_reason)}"`:''; return `<td><span class="badge"${title} style="background:${bad?'#2a1516':'#12351f'};color:${bad?'#f87171':'#86efac'}">${labels[s]||'Revisar'}</span></td>`;}},
       {key:'wy', label:'Wyckoff', value:r=>r.wyckoff?.score??null, cell:r=>{const wy=r.wyckoff; return `<td>${wyPhase(wy?.phase)} ${wy?.score??''}</td>`;}},
       {key:'fails', label:'Cond. fallida', value:r=>buylistEntryFails(r).length, cell:r=>{const f=buylistEntryFails(r); return `<td>${f.length?f.map(x=>`<span class="badge" style="background:#2a1516;color:#f87171">${x}</span>`).join(' '):'<span class="pos">Listo</span>'}</td>`;}},
@@ -1892,6 +1903,7 @@ function showCase(oppId){
   const discovery = o.latest_discovery_evidence||{};
   let html = `<button class="tab" onclick="renderAll()">← Volver</button>`;
   html += `<h1>${esc(o.ticker)} <span class="tick">${esc(o.opp_id)}</span> <span class="badge" title="Estrategia que originó la oportunidad">${esc(o.strategy_id||'COMPOUNDER')}</span> ${badge(o.status)}</h1>`;
+  if(o.assessment_review_required) html += `<div class="card"><b class="neg">Evaluación histórica: requiere reevaluación.</b><p>La valoración anterior no tiene una base independiente admitida. Su aporte de valoración y convicción se excluye del ranking actual. Las reglas y decisiones siguientes describen el expediente histórico.</p></div>`;
   if(['PENDING_DATA','REJECTED'].includes(String(discovery.eligibility_status||'').toUpperCase())){
     html += `<div class="card" style="border-color:#5a2424"><b class="neg">Último Scout: ${esc(discovery.eligibility_status)}</b><p>${esc(discovery.reason||'Revisar la evidencia de Discovery antes de usar esta oportunidad.')}</p><p class="muted">Datos faltantes: ${esc((discovery.missing_metrics||[]).join(', ')||'ninguno')} · Conflictos: ${esc((discovery.conflicting_metrics||[]).join(', ')||'ninguno')}</p></div>`;
   }
@@ -1982,7 +1994,9 @@ function showCase(oppId){
     d.hipotesis.forEach(h=>{
       const predictions=(h.predictions||[]).map(p=>`${p.prediction?`${esc(p.prediction)} · `:''}${esc(p.metric||'')}: ${esc(p.expected??'—')}${p.unit?` ${esc(p.unit)}`:''} · ${esc(p.deadline||'sin plazo')}`).join('<br>')||'—';
       const falsification=(h.falsification_conditions||[]).map(esc).join('<br>')||'—';
-      html += `<tr><td>${esc(h.statement||'—')}</td><td>${esc(h.rationale||'—')}</td><td>${predictions}</td><td>${falsification}</td><td>${esc(h.review_trigger||'—')}</td></tr>`;
+      const base=h.financial_baseline;
+      const baseline=base?`<br><span class="muted">Base: ${esc(base.value)} ${esc(base.unit)} · ${esc(base.period)} al ${esc(base.period_end)}</span>`:'';
+      html += `<tr><td>${esc(h.statement||'—')}</td><td>${esc(h.rationale||'—')}</td><td>${predictions}${baseline}</td><td>${falsification}</td><td>${esc(h.review_trigger||'—')}</td></tr>`;
     });
     html += '</tbody></table>';
   }

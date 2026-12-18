@@ -824,3 +824,24 @@ def test_resume_queue_prunes_quarantined_candidates_and_keeps_other_work(tmp_pat
 
     assert eligible == [pending[1]]
     assert ddd_research._load_resume_queue() == [pending[1]]
+
+
+def test_resume_queue_keeps_previous_checkpoint_when_commit_is_interrupted(tmp_path, monkeypatch):
+    path = tmp_path / "cache/ddd_research_resume.json"
+    monkeypatch.setattr(ddd_research, "RESUME_QUEUE_PATH", path)
+    original = [{"ticker": "AAPL", "opp_id": "OPP-AAPL"}, {"ticker": "ASML", "opp_id": "OPP-ASML"}]
+    ddd_research._save_resume_queue(original)
+    replace = Path.replace
+    def interrupted_replace(self, target):
+        if self == path.with_suffix(".json.tmp"):
+            raise KeyboardInterrupt("simulated process interruption before atomic commit")
+        return replace(self, target)
+    with monkeypatch.context() as interruption:
+        interruption.setattr(Path, "replace", interrupted_replace)
+        with pytest.raises(KeyboardInterrupt):
+            ddd_research._save_resume_queue(original[1:])
+    # A restarted process sees the complete previous queue, never a partial JSON.
+    assert ddd_research._load_resume_queue() == original
+    ddd_research._save_resume_queue(original[1:])
+    assert ddd_research._load_resume_queue() == original[1:]
+    assert not path.with_suffix(".json.tmp").exists()

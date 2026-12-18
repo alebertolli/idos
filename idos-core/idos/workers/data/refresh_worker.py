@@ -1,3 +1,4 @@
+from idos.market.quotes import json_safe
 import math
 import re
 from datetime import date, datetime
@@ -228,7 +229,7 @@ class DataRefreshWorker(BaseWorker):
                     cache_dir.mkdir(parents=True, exist_ok=True)
                     cache_payload = self._cache_file_payload(validated)
                     (cache_dir / f"{ticker}.json").write_text(
-                        json.dumps(cache_payload, default=str, indent=2), encoding="utf-8"
+                        json.dumps(json_safe(cache_payload), allow_nan=False, default=str, indent=2), encoding="utf-8"
                     )
                     self._save_company_info(ticker, merged)
                 else:
