@@ -43,8 +43,10 @@ def financial_prediction_errors(item: dict[str, Any], baselines: list[dict[str, 
         return []  # The structural contract reports this separately.
     metric = str(magnitude.get("metrica") or magnitude.get("metric") or "")
     unit = str(magnitude.get("unidad") or magnitude.get("unit") or "").strip()
-    relative_unit = re.fullmatch(r"%|percent|percentage|porcentaje|pct|percentage.points|puntos.porcentuales|bps|x|veces", unit, re.I)
-    if relative_unit:
+    relative_unit = re.match(r"(?:%|percent|percentage|porcentaje|pct|percentage.points|puntos.porcentuales|bps|x|veces)(?:\W|$)", unit, re.I)
+    relative_metric = re.search(r"growth|crecimiento|margen|margin|yield|rentabilidad|ratio", metric, re.I)
+    monetary_unit = re.search(r"\b(?:USD|EUR|GBP|JPY|CNY|CHF|CAD|AUD|ARS|BRL)\b|[$€£¥]", unit, re.I)
+    if relative_unit and relative_metric and not monetary_unit:
         return []
     # Sales can mean machines/customers/contracts, rather than money. Do not
     # compare such operational counts with a monetary statement baseline.

@@ -60,6 +60,8 @@ def test_absolute_financial_target_cannot_invent_baseline_currency_or_growth():
     assert financial_prediction_errors({"magnitud": {"metrica": "fcf", "valor_esperado": 4e9, "unidad": "USD"}}, [])
     assert financial_prediction_errors({"magnitud": {"metrica": "fcf_growth", "valor_esperado": 10, "unidad": "%"}}, []) == []
     assert financial_prediction_errors({"magnitud": {"metrica": "crecimiento del FCF TTM frente a la base", "valor_esperado": 5, "unidad": "porcentaje"}}, []) == []
+    assert financial_prediction_errors({"magnitud": {"metrica": "Crecimiento interanual de ingresos TTM", "valor_esperado": 10, "unidad": "porcentaje; umbral estricto superior a 10 %"}}, []) == []
+    assert financial_prediction_errors({"magnitud": {"metrica": "Margen FCF TTM", "valor_esperado": 45, "unidad": "porcentaje; mínimo"}}, []) == []
     assert financial_prediction_errors({"magnitud": {"metrica": "fcf_growth_absolute", "valor_esperado": 4e9, "unidad": "USD"}}, [])
 
 
