@@ -43,7 +43,7 @@ def financial_prediction_errors(item: dict[str, Any], baselines: list[dict[str, 
         return []  # The structural contract reports this separately.
     metric = str(magnitude.get("metrica") or magnitude.get("metric") or "")
     unit = str(magnitude.get("unidad") or magnitude.get("unit") or "").strip()
-    relative_unit = re.fullmatch(r"%|percent|pct|percentage.points|puntos.porcentuales|bps|x|veces", unit, re.I)
+    relative_unit = re.fullmatch(r"%|percent|percentage|porcentaje|pct|percentage.points|puntos.porcentuales|bps|x|veces", unit, re.I)
     if relative_unit:
         return []
     # Sales can mean machines/customers/contracts, rather than money. Do not
