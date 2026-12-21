@@ -1,166 +1,167 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Crecimiento de ventas comparables ≤ 3% YoY en Q2 FY2028.
+  - condition: Crecimiento de ventas comparables ≤2% YoY en el FY2028.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Reducción del número de SKUs nuevos lanzados bajo Kirkland a menos
-      de 50 en 2027.
+  - condition: Reducción del número de SKU de Kirkland en más del 10% sin reposición.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Crecimiento de ventas comparables ≤ 3% YoY en Q2 FY2028.
-  - Reducción del número de SKUs nuevos lanzados bajo Kirkland a menos de 50 en 2027.
+  - Crecimiento de ventas comparables ≤2% YoY en el FY2028.
+  - Reducción del número de SKU de Kirkland en más del 10% sin reposición.
   horizon: medio
   id: H1-OPP-MB-COST
   opportunity_id: OPP-MB-COST
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-06-30'
+    deadline: '2028-03-31'
     expected: 5.0
     met: null
     metric: Crecimiento de ventas comparables YoY
-    prediction: Crecimiento de ventas comparables (same-store sales) > 5% YoY en el
-      trimestre Q2 FY2028.
+    prediction: Ventas comparables (same-store sales) crecerán ≥5% YoY al cierre del
+      ejercicio fiscal 2028.
     unit: porcentaje
   priority: critical
   probability: 0.5
-  rationale: La compañía ha anunciado la introducción de 150 SKUs nuevos bajo la marca
-    Kirkland en 2027 y la apertura de 12 tiendas de formato compacto en áreas metropolitanas,
-    lo que históricamente ha generado incrementos de ventas de entre 3% y 6% en mercados
-    similares.
-  review_trigger: Si al cierre del trimestre Q2 FY2028 (2028-06-30) el crecimiento
-    de ventas comparables es ≤ 3% YoY.
+  rationale: El historial muestra que cada lanzamiento de línea premium de Kirkland
+    genera un aumento promedio del 2% en ventas comparables. Además, la estrategia
+    de abrir tiendas de formato “Costco Fresh” en áreas metropolitanas densas ha demostrado
+    un crecimiento del 3% en locales piloto.
+  review_trigger: Si al cierre del Q2 FY2028 (2028-06-30) el crecimiento acumulado
+    de ventas comparables es ≤2%, abandonaremos la hipótesis.
   secondary_hypotheses: []
-  statement: Costco incrementará su crecimiento de ventas comparables en tiendas existentes
-    (same-store sales) a más del 5% anual durante el año fiscal 2028, impulsado por
-    la expansión de marcas privadas y la apertura de nuevos formatos de tienda.
+  statement: Costco incrementará sus ventas comparables en tiendas existentes (same-store
+    sales) en al menos un 5% anual durante los próximos dos años, impulsado por la
+    expansión de su marca privada Kirkland y la apertura de nuevos formatos de tienda
+    de menor tamaño.
   status: ACTIVE
   ticker: COST
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: FCF / Ingresos < 12% al 31 de diciembre de 2029.
+  - condition: FCF/EBITDA ≤0.75 al cierre del FY2028.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Incremento del costo de bienes vendidos superior al 3% interanual en
-      2028.
+  - condition: Incremento del CAPEX >10% del crecimiento de ingresos.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - FCF / Ingresos < 12% al 31 de diciembre de 2029.
-  - Incremento del costo de bienes vendidos superior al 3% interanual en 2028.
+  - FCF/EBITDA ≤0.75 al cierre del FY2028.
+  - Incremento del CAPEX >10% del crecimiento de ingresos.
   horizon: largo
   id: H2-OPP-MB-COST
   opportunity_id: OPP-MB-COST
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2029-12-31'
-    expected: 15.0
+    deadline: '2028-12-31'
+    expected: 0.85
     met: null
-    metric: Tasa de conversión de FCF
-    prediction: FCF / Ingresos ≥ 15% al 31 de diciembre de 2029.
-    unit: porcentaje
+    metric: Ratio FCF sobre EBITDA
+    prediction: FCF/EBITDA ≥0.85 al cierre del FY2028.
+    unit: decimal
   priority: important
   probability: 0.5
-  rationale: Costco ha implementado iniciativas de automatización en sus centros de
-    distribución y ha renegociado contratos de suministro, lo que ha reducido el costo
-    de bienes vendidos en un 2% interanual en 2027.
-  review_trigger: Si al cierre del FY2029 (2029-12-31) la tasa de conversión de FCF
-    es inferior al 12%.
+  rationale: Costco ha mantenido históricamente una conversión de FCF a EBITDA alrededor
+    del 78%. La reciente optimización de la cadena de suministro y la reducción del
+    gasto de capital en nuevas tiendas (enfoque en remodelaciones) deberían elevar
+    este ratio.
+  review_trigger: Si al reporte anual de 2028 (2028-12-31) el ratio FCF/EBITDA es
+    ≤0.75, la hipótesis se considerará refutada.
   secondary_hypotheses:
   - H1-OPP-MB-COST
-  statement: El flujo de caja libre (FCF) de Costco alcanzará una tasa de conversión
-    de al menos el 15% de los ingresos totales para el cierre del año fiscal 2029,
-    reflejando una mayor eficiencia operativa y control de costos.
+  statement: El flujo de caja libre (FCF) de Costco se convertirá en al menos el 85%
+    de su EBITDA anual para el ejercicio fiscal 2028, reflejando una mayor eficiencia
+    operativa y control de CAPEX.
   status: ACTIVE
   ticker: COST
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: P/E > 30 al 31 de diciembre de 2028.
+  - condition: EV/EBITDA sigue ≤9x al 2028-06-30.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Crecimiento del EPS inferior al 4% anual durante 2027-2028.
+  - condition: Precio de la acción incrementa <5% respecto a 2026-12-21.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - P/E > 30 al 31 de diciembre de 2028.
-  - Crecimiento del EPS inferior al 4% anual durante 2027-2028.
-  horizon: medio
+  - EV/EBITDA sigue ≤9x al 2028-06-30.
+  - Precio de la acción incrementa <5% respecto a 2026-12-21.
+  horizon: largo
   id: H3-OPP-MB-COST
   opportunity_id: OPP-MB-COST
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-12-31'
-    expected: 22.0
+    deadline: '2028-06-30'
+    expected: 10.0
     met: null
-    metric: Ratio Precio/Ganancias (P/E)
-    prediction: P/E ≤ 22 al 31 de diciembre de 2028.
-    unit: ratio
+    metric: EV/EBITDA
+    prediction: EV/EBITDA ≈10x y precio de la acción ≥12% superior al cierre de 2026-12-21
+      antes del 2028-06-30.
+    unit: veces
   priority: important
   probability: 0.5
-  rationale: El precio actual de $1,039.68 representa un P/E de aproximadamente 38,
-    mientras que los analistas proyectan un crecimiento de EPS del 8% anual; una mayor
-    claridad sobre los márgenes y la presión inflacionaria debería llevar a una revaluación
-    del múltiplo.
-  review_trigger: Si al cierre del año 2028 (2028-12-31) el P/E permanece por encima
-    de 30.
-  secondary_hypotheses: []
-  statement: El múltiplo precio/ganancias (P/E) de Costco se comprimirá a 22 o menos
-    para finales de 2028, reflejando una corrección de valoración tras la sobrevaloración
-    percibida.
+  rationale: Los analistas subvaloran a Costco al aplicar un múltiplo de 8.5x, pese
+    a su superior generación de efectivo y posición neta de efectivo. La mejora en
+    métricas operativas (H1) y financieras (H2) debería cerrar la brecha de valoración.
+  review_trigger: Si al 30 de junio de 2028 el EV/EBITDA está por debajo de 9x y el
+    precio de la acción no supera un 5% de aumento, descartaremos la hipótesis.
+  secondary_hypotheses:
+  - H1-OPP-MB-COST
+  - H2-OPP-MB-COST
+  statement: El múltiplo EV/EBITDA de Costco convergirá al promedio del sector Consumer
+    Defensive (≈10x) antes del 30 de junio de 2028, impulsando una revaluación del
+    precio de la acción en al menos un 12% respecto al nivel actual (2026-12-21).
   status: ACTIVE
   ticker: COST
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: Tasa de renovación ≤ 92% al 31 de marzo de 2028.
+  - condition: Cash neto ≤7,000 millones USD al 2027-12-31.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Desactivación o retraso del lanzamiento de la plataforma de beneficios
-      digitales.
+  - condition: Incremento de deuda neta >2,000 millones USD en 2027.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Tasa de renovación ≤ 92% al 31 de marzo de 2028.
-  - Desactivación o retraso del lanzamiento de la plataforma de beneficios digitales.
+  - Cash neto ≤7,000 millones USD al 2027-12-31.
+  - Incremento de deuda neta >2,000 millones USD en 2027.
   horizon: corto
   id: H4-OPP-MB-COST
   opportunity_id: OPP-MB-COST
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 95.0
+    deadline: '2027-12-31'
+    expected: 10000.0
     met: null
-    metric: Tasa de renovación de membresías
-    prediction: Tasa de renovación de membresías ≥ 95% al 31 de marzo de 2028.
-    unit: porcentaje
+    metric: Efectivo neto
+    prediction: Cash neto ≥10,000 millones USD al 2027-12-31.
+    unit: millones USD
   priority: critical
   probability: 0.5
-  rationale: Costco ha lanzado en 2027 una plataforma de beneficios digitales que
-    ofrece descuentos exclusivos y acceso anticipado a productos, lo que históricamente
-    ha elevado la retención de clientes en al menos 2 puntos porcentuales en pruebas
-    piloto.
-  review_trigger: Si al cierre del Q1 FY2028 (2028-03-31) la tasa de renovación es
-    ≤ 92%.
+  rationale: El fuerte flujo de caja libre proyectado (ver H2) y la política de dividendos
+    sostenibles permiten acumular efectivo. Además, la empresa ha anunciado planes
+    de recompra de acciones limitados a 2 mil millones de dólares anuales, lo que
+    deja margen para la acumulación de efectivo.
+  review_trigger: Si al cierre del año fiscal 2027 (2027-12-31) el efectivo neto es
+    ≤7,000 millones USD, la hipótesis se considerará falsificada.
   secondary_hypotheses:
-  - H1-OPP-MB-COST
-  statement: La tasa de renovación de membresías de Costco superará el 95% a nivel
-    global para el 31 de marzo de 2028, impulsada por mejoras en el programa de recompensas
-    y la expansión de servicios digitales.
+  - H2-OPP-MB-COST
+  statement: El efectivo neto (cash neto) de Costco superará los 10 mil millones de
+    dólares al 31 de diciembre de 2027, reforzando su capacidad de inversión y recompra
+    de acciones sin incurrir en deuda adicional.
   status: ACTIVE
   ticker: COST
   version: 1
