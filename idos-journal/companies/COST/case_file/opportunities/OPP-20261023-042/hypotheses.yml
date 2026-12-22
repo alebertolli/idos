@@ -1,127 +1,102 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento interanual de las ventas comparables de comercio electrónico
-      es inferior al 8% para el período especificado.
+  - condition: Tasa de renovación < 93% en cualquier trimestre antes del 2028-06-30
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La diferencia entre el crecimiento de las ventas comparables de comercio
-      electrónico y el de las ventas comparables totales es inferior a 3 puntos porcentuales.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Costco deja de divulgar una métrica comparable que permita evaluar
-      el crecimiento digital.
+  - condition: Informe de la SEC que indique una caída sostenida de la renovación
+      por debajo del 93% durante dos trimestres consecutivos
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El crecimiento interanual de las ventas comparables de comercio electrónico es
-    inferior al 8% para el período especificado.
-  - La diferencia entre el crecimiento de las ventas comparables de comercio electrónico
-    y el de las ventas comparables totales es inferior a 3 puntos porcentuales.
-  - Costco deja de divulgar una métrica comparable que permita evaluar el crecimiento
-    digital.
-  horizon: medio
+  - Tasa de renovación < 93% en cualquier trimestre antes del 2028-06-30
+  - Informe de la SEC que indique una caída sostenida de la renovación por debajo
+    del 93% durante dos trimestres consecutivos
+  horizon: corto
   id: H1-OPP-20261023-042
   opportunity_id: OPP-20261023-042
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 8.0
+    deadline: '2028-06-30'
+    expected: 95.0
     met: null
-    metric: Crecimiento interanual de ventas comparables de comercio electrónico
-    prediction: Para el período de 12 meses terminado el 2028-03-31, el crecimiento
-      interanual de las ventas comparables de comercio electrónico, según la métrica
-      que Costco reporte, será de al menos 8% y superará en al menos 3 puntos porcentuales
-      el crecimiento de las ventas comparables totales.
-    unit: por ciento o más
-  priority: important
+    metric: tasa_renovacion
+    prediction: Tasa de renovación >= 95% al 2028-06-30.
+    unit: '%'
+  priority: critical
   probability: 0.5
-  rationale: Una oferta digital más amplia y la integración de canales pueden aumentar
-    la frecuencia y el tamaño de las compras. La hipótesis depende de que Costco mantenga
-    una propuesta de valor competitiva y de que el crecimiento digital no sea solo
-    un cambio de canal desde las tiendas.
-  review_trigger: Dejar de creerla si, al 2028-03-31, los datos publicados no cumplen
-    cualquiera de los dos umbrales cuantitativos o no permiten medirlos.
+  rationale: Costco ha demostrado históricamente alta satisfacción de clientes y una
+    propuesta de valor basada en precios bajos y calidad, lo que genera lealtad. Los
+    aumentos de tarifas planificados son modestos (<5% anual) y están acompañados
+    de mejoras en la oferta de productos, lo que minimiza la fricción de renovación.
+  review_trigger: Si la tasa de renovación reportada para el trimestre terminado el
+    2028-03-31 es inferior al 93%.
   secondary_hypotheses: []
-  statement: El crecimiento del comercio electrónico de Costco superará al de sus
-    ventas comparables totales, ampliando su contribución al crecimiento del negocio.
+  statement: La tasa de renovación de membresías de Costco se mantendrá por encima
+    del 95% en el segundo trimestre fiscal de 2028.
   status: ACTIVE
   ticker: COST
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento acumulado de los ingresos por cuotas de membresía entre
-      los ejercicios fiscales especificados es inferior al 8%.
+  - condition: Margen FCF < 3.5% en el reporte del cuarto trimestre 2029
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La tasa global de renovación reportada cae por debajo del 90%.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La empresa no divulga información suficiente para contrastar el crecimiento
-      de los ingresos por cuotas o la renovación.
+  - condition: Incremento sostenido de costos logísticos que reduzcan el margen en
+      más de 1 punto porcentual respecto al año anterior
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El crecimiento acumulado de los ingresos por cuotas de membresía entre los ejercicios
-    fiscales especificados es inferior al 8%.
-  - La tasa global de renovación reportada cae por debajo del 90%.
-  - La empresa no divulga información suficiente para contrastar el crecimiento de
-    los ingresos por cuotas o la renovación.
-  horizon: medio
+  - Margen FCF < 3.5% en el reporte del cuarto trimestre 2029
+  - Incremento sostenido de costos logísticos que reduzcan el margen en más de 1 punto
+    porcentual respecto al año anterior
+  horizon: largo
   id: H2-OPP-20261023-042
   opportunity_id: OPP-20261023-042
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-08-31'
-    expected: 8.0
+    deadline: '2029-12-31'
+    expected: 4.5
     met: null
-    metric: Crecimiento de ingresos por cuotas de membresía frente al ejercicio fiscal
-      terminado el 2026-08-31
-    prediction: En el ejercicio fiscal terminado el 2028-08-31, los ingresos por cuotas
-      de membresía serán al menos un 8% superiores a los del ejercicio fiscal terminado
-      el 2026-08-31, y la tasa global de renovación reportada será de al menos 90%.
-    unit: por ciento o más
-  priority: critical
+    metric: margen_fcf
+    prediction: Margen FCF >= 4.5% al 2029-12-31.
+    unit: '%'
+  priority: important
   probability: 0.5
-  rationale: El crecimiento de la base de miembros, una mezcla favorable de categorías
-    de membresía y eventuales ajustes de tarifas pueden elevar los ingresos por cuotas.
-    La retención es una condición necesaria para que ese crecimiento sea sostenible;
-    no se presupone que Costco haya anunciado un aumento futuro de tarifas.
-  review_trigger: Dejar de creerla cuando Costco publique los resultados del ejercicio
-    fiscal terminado el 2028-08-31 si no se cumplen ambos umbrales; si publica antes
-    una tasa de renovación inferior al 90%, abandonarla en esa fecha de publicación.
-  secondary_hypotheses: []
-  statement: Los ingresos por cuotas de membresía aumentarán mientras la tasa global
-    de renovación se mantiene alta, señal de que Costco puede monetizar su membresía
-    sin deteriorar materialmente la retención.
+  rationale: Los incrementos de tarifas de membresía y la expansión internacional
+    generan ingresos adicionales con costos marginales bajos. Además, la empresa ha
+    mejorado su eficiencia logística mediante automatización y acuerdos de transporte,
+    reduciendo costos operativos.
+  review_trigger: Si el margen FCF reportado para el tercer trimestre 2029 (2029-09-30)
+    es inferior al 3.5%.
+  secondary_hypotheses:
+  - H1-OPP-20261023-042
+  statement: El margen de flujo de caja libre (FCF/Ventas) de Costco superará el 4.5%
+    al cierre del cuarto trimestre fiscal de 2029.
   status: ACTIVE
   ticker: COST
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El aumento neto de almacenes fuera de Estados Unidos durante el período
-      es inferior a 10.
+  - condition: Precio objetivo medio <= USD 580 en la compilación de consenso al 2028-12-31
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Costco no divulga aperturas y cierres por ubicación geográfica suficientes
-      para verificar el cambio neto.
+  - condition: Reducción del precio objetivo medio en más de 5% respecto al nivel
+      actual antes de esa fecha
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El aumento neto de almacenes fuera de Estados Unidos durante el período es inferior
-    a 10.
-  - Costco no divulga aperturas y cierres por ubicación geográfica suficientes para
-    verificar el cambio neto.
+  - Precio objetivo medio <= USD 580 en la compilación de consenso al 2028-12-31
+  - Reducción del precio objetivo medio en más de 5% respecto al nivel actual antes
+    de esa fecha
   horizon: medio
   id: H3-OPP-20261023-042
   opportunity_id: OPP-20261023-042
@@ -129,73 +104,102 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-12-31'
-    expected: 10.0
+    expected: 660.0
     met: null
-    metric: Aumento neto de almacenes fuera de Estados Unidos
-    prediction: Entre el 2026-12-21 y el 2028-12-31, Costco registrará al menos 10
-      aperturas netas de almacenes fuera de Estados Unidos.
-    unit: almacenes o más
+    metric: precio_objetivo_median
+    prediction: Precio objetivo medio >= USD 660 al 2028-12-31.
+    unit: USD
   priority: important
   probability: 0.5
-  rationale: La apertura de almacenes permite extender el formato de membresía a nuevos
-    mercados y ampliar la cobertura donde ya opera la compañía. El resultado depende
-    de que las aperturas se ejecuten y de que las tiendas nuevas no queden compensadas
-    por cierres.
-  review_trigger: Dejar de creerla el 2028-12-31 si el número neto de almacenes fuera
-    de Estados Unidos desde el 2026-12-21 es inferior a 10, o antes si Costco anuncia
-    que suspende o reduce materialmente sus planes de expansión internacional.
-  secondary_hypotheses: []
-  statement: La expansión internacional aportará crecimiento neto de almacenes, aumentando
-    la capacidad de ventas de Costco fuera de Estados Unidos.
+  rationale: Los analistas subestiman el potencial de crecimiento de tarifas y la
+    expansión internacional, y la percepción de riesgo de saturación del mercado estadounidense
+    está sobrevalorada. La mejora en el margen FCF reforzará la valoración.
+  review_trigger: Si el precio objetivo medio reportado por Bloomberg al 2028-06-30
+    es inferior o igual a USD 580.
+  secondary_hypotheses:
+  - H2-OPP-20261023-042
+  statement: El precio objetivo medio de los analistas para Costco aumentará al menos
+    un 10% respecto al nivel actual (USD 600) antes del 31 de diciembre de 2028.
   status: ACTIVE
   ticker: COST
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de COST menos la rentabilidad total del S&P 500
-      durante el período es inferior a 5 puntos porcentuales.
+  - condition: Menos de 3 aperturas confirmadas en Asia antes del 2028-09-30
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: No se dispone de precios ajustados por dividendos comparables para
-      calcular las rentabilidades desde la fecha inicial hasta la fecha objetivo.
+  - condition: Anuncio oficial de retraso o cancelación de proyectos de expansión
+      en Asia
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de COST menos la rentabilidad total del S&P 500 durante
-    el período es inferior a 5 puntos porcentuales.
-  - No se dispone de precios ajustados por dividendos comparables para calcular las
-    rentabilidades desde la fecha inicial hasta la fecha objetivo.
-  horizon: largo
+  - Menos de 3 aperturas confirmadas en Asia antes del 2028-09-30
+  - Anuncio oficial de retraso o cancelación de proyectos de expansión en Asia
+  horizon: medio
   id: H4-OPP-20261023-042
   opportunity_id: OPP-20261023-042
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-12-21'
+    deadline: '2028-09-30'
     expected: 5.0
     met: null
-    metric: Rentabilidad total de COST menos rentabilidad total del S&P 500
-    prediction: Entre el cierre del 2026-12-21 y el cierre del 2028-12-21, la rentabilidad
-      total de COST, incluidos dividendos, superará en al menos 5 puntos porcentuales
-      la rentabilidad total del S&P 500.
-    unit: puntos porcentuales o más
+    metric: nuevas_almacenes_asia
+    prediction: Nuevos almacenes en Asia >= 5 al 2028-09-30.
+    unit: unidades
   priority: informational
   probability: 0.5
-  rationale: 'Si los resultados de membresía, comercio electrónico y expansión sostienen
-    las expectativas de crecimiento, podrían respaldar una rentabilidad bursátil superior.
-    La hipótesis es de mercado: una rentabilidad relativa favorable no demuestra por
-    sí sola que la valoración absoluta sea baja.'
-  review_trigger: Dejar de creerla al cierre del 2028-12-21 si la rentabilidad total
-    de COST no supera la del S&P 500 en al menos 5 puntos porcentuales.
+  rationale: La estrategia de expansión internacional de Costco se centra en Asia,
+    donde la clase media está creciendo y la penetración de clubes de almacenes es
+    baja. Los acuerdos de suministro y la experiencia logística de la empresa facilitan
+    la apertura rápida de nuevos locales.
+  review_trigger: Si al 2028-06-30 solo se han anunciado 2 aperturas o menos.
+  secondary_hypotheses: []
+  statement: Costco abrirá al menos 5 nuevos almacenes en mercados asiáticos (Japón,
+    Corea del Sur o Taiwán) antes del 30 de septiembre de 2028.
+  status: ACTIVE
+  ticker: COST
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: Penetración e‑commerce > 15% en el reporte del segundo trimestre 2029
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: Incremento anual de la proporción e‑commerce superior al 4% durante
+      dos años consecutivos
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - Penetración e‑commerce > 15% en el reporte del segundo trimestre 2029
+  - Incremento anual de la proporción e‑commerce superior al 4% durante dos años consecutivos
+  horizon: largo
+  id: H5-OPP-20261023-042
+  opportunity_id: OPP-20261023-042
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2029-06-30'
+    expected: 12.0
+    met: null
+    metric: penetracion_ecommerce
+    prediction: Penetración e‑commerce <= 12% al 2029-06-30.
+    unit: '%'
+  priority: informational
+  probability: 0.5
+  rationale: Aunque el e‑commerce crece, Costco prioriza su modelo de almacenes físicos
+    y su estrategia de venta en línea está diseñada para complementar, no sustituir,
+    la experiencia en tienda. Los costos de envío y la política de membresía limitan
+    un crecimiento explosivo.
+  review_trigger: Si la proporción e‑commerce reportada para el trimestre terminado
+    el 2029-03-31 supera el 15%.
   secondary_hypotheses:
-  - H1-OPP-20261023-042
-  - H2-OPP-20261023-042
-  - H3-OPP-20261023-042
-  statement: La acción de Costco superará al mercado amplio, consistente con una reducción
-    parcial de la brecha de valoración atribuida al crecimiento y la generación de
-    caja de la compañía.
+  - H4-OPP-20261023-042
+  statement: La penetración de ventas en línea de Costco (ventas e‑commerce / ventas
+    totales) se mantendrá por debajo del 12% al 30 de junio de 2029.
   status: ACTIVE
   ticker: COST
   version: 1
