@@ -1,185 +1,165 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento acumulado de ventas comparables, excluyendo gasolina
-      y efectos cambiarios, es inferior a 5% para los 12 meses posteriores a la fecha
-      de corte.
+  - condition: Menos de 10 tiendas nuevas anunciadas o abiertas en ambos países para
+      esa fecha.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La empresa informa una contracción interanual de ventas comparables
-      en al menos dos trimestres consecutivos dentro del período.
+  - condition: Reducción oficial del plan de expansión internacional antes del 2027-06-30.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El crecimiento acumulado de ventas comparables, excluyendo gasolina y efectos
-    cambiarios, es inferior a 5% para los 12 meses posteriores a la fecha de corte.
-  - La empresa informa una contracción interanual de ventas comparables en al menos
-    dos trimestres consecutivos dentro del período.
-  horizon: medio
+  - Menos de 10 tiendas nuevas anunciadas o abiertas en ambos países para esa fecha.
+  - Reducción oficial del plan de expansión internacional antes del 2027-06-30.
+  horizon: corto
   id: H1-OPP-MB-COST
   opportunity_id: OPP-MB-COST
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-22'
-    expected: 5.0
+    deadline: '2027-12-31'
+    expected: 25.0
     met: null
-    metric: Crecimiento acumulado de ventas comparables, excluyendo gasolina y efectos
-      cambiarios
-    prediction: Al 2027-12-22, las ventas comparables acumuladas de los 12 meses posteriores
-      a la fecha de corte, excluyendo gasolina y efectos cambiarios, habrán crecido
-      al menos 5% interanual.
-    unit: '% interanual o superior'
-  priority: important
+    metric: numero_nuevas_tiendas
+    prediction: Se anunciará la apertura de 25 o más tiendas nuevas en China e India
+      antes del 2027-12-31.
+    unit: tiendas
+  priority: critical
   probability: 0.5
-  rationale: La propuesta de valor de precios competitivos y el modelo de membresía
-    pueden sostener el tráfico y el gasto de los socios. El crecimiento de ventas
-    comparables, excluyendo gasolina y efectos cambiarios, permite comprobar si el
-    avance proviene de la actividad del negocio y no solo de esos factores.
-  review_trigger: Dejar de creerla si los informes de Costco muestran crecimiento
-    acumulado inferior a 5% al cierre del período o contracción en dos trimestres
-    consecutivos.
+  rationale: El modelo de membresía de Costco ha demostrado alta retención y crecimiento
+    en mercados emergentes; la gerencia ha anunciado planes de expansión en Asia y
+    la demanda de consumo discrecional en China e India sigue fuerte, respaldada por
+    datos de crecimiento del PIB y de consumo per cápita.
+  review_trigger: Si la compañía publica una pausa o cancelación de la expansión en
+    Asia antes del 2027-06-30.
   secondary_hypotheses: []
-  statement: Costco mantendrá un crecimiento sólido de ventas comparables durante
-    los 12 meses posteriores a la fecha de corte.
+  statement: Costco abrirá al menos 25 nuevas tiendas en China e India antes de finales
+    de 2027, impulsando el crecimiento de membresías en Asia‑Pacífico en al menos
+    un 5% anual.
   status: ACTIVE
   ticker: COST
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El flujo de caja libre de los 12 meses terminados en la fecha objetivo
-      es cero o negativo.
+  - condition: Ratio FCF/EBITDA inferior al 12% en los estados financieros de FY2027.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El margen de flujo de caja libre sobre ingresos es inferior a 1,5%
-      en la fecha objetivo.
+  - condition: Disminución del gasto de capital en más del 30% YoY antes del 2027-03-31,
+      lo que indicaría una reducción de capacidad operativa.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El flujo de caja libre de los 12 meses terminados en la fecha objetivo es cero
-    o negativo.
-  - El margen de flujo de caja libre sobre ingresos es inferior a 1,5% en la fecha
-    objetivo.
-  horizon: medio
+  - Ratio FCF/EBITDA inferior al 12% en los estados financieros de FY2027.
+  - Disminución del gasto de capital en más del 30% YoY antes del 2027-03-31, lo que
+    indicaría una reducción de capacidad operativa.
+  horizon: corto
   id: H2-OPP-MB-COST
   opportunity_id: OPP-MB-COST
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-22'
-    expected: 1.5
+    deadline: '2027-12-31'
+    expected: 15.0
     met: null
-    metric: Margen de flujo de caja libre sobre ingresos de los últimos 12 meses
-    prediction: En los 12 meses terminados el 2027-12-22, el flujo de caja libre será
-      positivo y representará al menos 1,5% de los ingresos del mismo período.
-    unit: '% o superior, con flujo de caja libre positivo'
+    metric: conversion_fcf_ebitda
+    prediction: El ratio FCF/EBITDA será ≥15% al cierre del FY2027.
+    unit: '%'
   priority: critical
   probability: 0.5
-  rationale: La escala de Costco y su capacidad para financiar operaciones con flujo
-    de caja operativo pueden sostener una generación de efectivo recurrente. La tesis
-    requiere que el flujo de caja libre —flujo operativo menos gastos de capital—
-    no dependa únicamente del crecimiento de ventas.
-  review_trigger: Dejar de creerla si los estados financieros publicados para el período
-    muestran flujo de caja libre no positivo o margen inferior a 1,5%.
+  rationale: Costco ha mantenido márgenes operativos estables y ha mejorado la gestión
+    de inventario; la expansión de membresías y la disciplina de costos deberían traducirse
+    en mayor flujo de caja libre relativo al EBITDA.
+  review_trigger: Si la empresa anuncia una reducción significativa del CAPEX que
+    comprometa la generación de flujo de caja antes del 2027-03-31.
   secondary_hypotheses:
   - H1-OPP-MB-COST
-  statement: Costco generará flujo de caja libre positivo y conservará una conversión
-    significativa de ingresos en efectivo.
+  statement: El ratio de conversión de flujo de caja libre a EBITDA superará el 15%
+    en el ejercicio fiscal 2027, reflejando una generación de efectivo más eficiente.
   status: ACTIVE
   ticker: COST
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La deuda total iguala o supera el efectivo, los equivalentes de efectivo
-      y las inversiones de corto plazo en el balance más reciente publicado a la fecha
-      objetivo.
+  - condition: Precio de cierre ≤1,100 USD en la fecha objetivo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El consenso medio de analistas baja a ≤1,050 USD antes del 2028-01-01.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La deuda total iguala o supera el efectivo, los equivalentes de efectivo y las
-    inversiones de corto plazo en el balance más reciente publicado a la fecha objetivo.
+  - Precio de cierre ≤1,100 USD en la fecha objetivo.
+  - El consenso medio de analistas baja a ≤1,050 USD antes del 2028-01-01.
   horizon: medio
   id: H3-OPP-MB-COST
   opportunity_id: OPP-MB-COST
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-22'
-    expected: 0.0
+    deadline: '2028-06-30'
+    expected: 1150.0
     met: null
-    metric: Efectivo, equivalentes e inversiones de corto plazo menos deuda total
-    prediction: Al 2027-12-22, efectivo y equivalentes más inversiones de corto plazo
-      menos deuda total será superior a cero.
-    unit: USD, estrictamente superior a cero
+    metric: precio_accion
+    prediction: El precio de cierre de la acción será ≥1,150 USD el 2028-06-30.
+    unit: USD
   priority: important
   probability: 0.5
-  rationale: Una posición de efectivo e inversiones líquidas superior a la deuda reduce
-    la dependencia de financiación externa y puede dar flexibilidad para invertir
-    en el negocio y sostener la política de capital. La tesis de solidez financiera
-    se puede verificar directamente en el balance.
-  review_trigger: Dejar de creerla si un informe trimestral publicado antes o en la
-    fecha objetivo muestra deuda total igual o superior a efectivo, equivalentes e
-    inversiones de corto plazo.
-  secondary_hypotheses: []
-  statement: Costco conservará una posición de efectivo neto positiva, respaldando
-    su resiliencia financiera.
+  rationale: Una combinación de expansión internacional (H1), mejora en generación
+    de efectivo (H2) y una valoración de mercado subestimada respecto al múltiplo
+    EV/EBITDA histórico crea un impulso alcista que debería reflejarse en el precio.
+  review_trigger: Si el consenso de analistas reduce el objetivo medio por debajo
+    de 1,050 USD antes del 2028-01-01.
+  secondary_hypotheses:
+  - H1-OPP-MB-COST
+  - H2-OPP-MB-COST
+  statement: El precio de la acción de Costco superará los 1,150 USD (≈10% por encima
+    del nivel actual) antes del 30 de junio de 2028.
   status: ACTIVE
   ticker: COST
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total desde el precio de referencia es inferior a 10%
-      en la fecha objetivo.
+  - condition: Crecimiento de ventas comparables <2% YoY en ese trimestre.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El precio de cierre ajustado por dividendos en la fecha objetivo es
-      inferior a 1147.88 USD, equivalente a un retorno total menor al umbral, salvo
-      que los dividendos eleven el retorno total hasta 10%.
+  - condition: Retraso o cancelación del lanzamiento de 'Costco Organic Plus' antes
+      del 2027-04-01.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total desde el precio de referencia es inferior a 10% en la fecha
-    objetivo.
-  - El precio de cierre ajustado por dividendos en la fecha objetivo es inferior a
-    1147.88 USD, equivalente a un retorno total menor al umbral, salvo que los dividendos
-    eleven el retorno total hasta 10%.
-  horizon: medio
+  - Crecimiento de ventas comparables <2% YoY en ese trimestre.
+  - Retraso o cancelación del lanzamiento de 'Costco Organic Plus' antes del 2027-04-01.
+  horizon: corto
   id: H4-OPP-MB-COST
   opportunity_id: OPP-MB-COST
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-22'
-    expected: 10.0
+    deadline: '2027-06-30'
+    expected: 4.0
     met: null
-    metric: Rendimiento total de la acción desde 1043.53 USD
-    prediction: Al 2027-12-22, el rendimiento total de la acción desde 1043.53 USD
-      será de al menos 10%, incluidos los dividendos distribuidos durante el período.
-    unit: '% o superior, incluidos dividendos'
-  priority: important
+    metric: crecimiento_ventas_comparables
+    prediction: Las ventas comparables en EE.UU. crecerán ≥4% YoY en el trimestre
+      terminado el 2027-06-30.
+    unit: '%'
+  priority: informational
   probability: 0.5
-  rationale: El contexto indica que el precio de referencia de 1043.53 USD está por
-    debajo del promedio de consenso y que la empresa presenta crecimiento y generación
-    de efectivo. Si esos fundamentos se sostienen, podrían respaldar una reevaluación
-    del precio; la comparación con un umbral absoluto permite comprobar la tesis sin
-    depender de un consenso cuya cifra no se proporcionó.
-  review_trigger: Dejar de creerla si el rendimiento total acumulado desde 1043.53
-    USD cae por debajo de -10% en cualquier cierre mensual antes del 2027-12-22 o
-    resulta inferior a 10% en la fecha objetivo.
-  secondary_hypotheses:
-  - H1-OPP-MB-COST
-  - H2-OPP-MB-COST
-  - H3-OPP-MB-COST
-  statement: La acción de Costco tendrá una rentabilidad total positiva de al menos
-    10% desde el precio de referencia, en línea con una posible corrección al alza
-    de su valoración.
+  rationale: La tendencia de consumo hacia alimentos orgánicos está en alza; Costco
+    ha invertido en su marca privada y la introducción de una línea premium debería
+    captar mayor gasto de los miembros.
+  review_trigger: Si la compañía anuncia la postergación del lanzamiento de la línea
+    orgánica antes del 2027-04-01.
+  secondary_hypotheses: []
+  statement: El crecimiento de ventas comparables en EE.UU. superará el 4% YoY en
+    el trimestre Q2 FY2027 gracias al lanzamiento de la línea de productos orgánicos
+    'Costco Organic Plus'.
   status: ACTIVE
   ticker: COST
   version: 1
