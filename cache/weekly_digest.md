@@ -1,6 +1,6 @@
 # IDOS DDD Research Digest
 
-_Generado: 2026-12-23 14:44 AR _
+_Generado: 2026-12-23 14:52 AR _
 
 ## Resumen
 
@@ -12,18 +12,19 @@ _Generado: 2026-12-23 14:44 AR _
 
 ### STEP 2 - Research (DDD + AOIF + Hypothesis)
 
-- ✅ **COST** (OPP-20261023-042): score=82, class=?
+- ✅ **COST** (OPP-MB-COST): score=79.67, class=?
 
 ### STEP 3-7 - Assessment Pipeline
 
 - ⚠️ **COST**
-  - Opp: [OPP-20261023-042]
-  - Conviction: 55/100 | Rec: BLOCKED
-  - Scores: Business: 56 | Valuation: 50 | Recovery: 59 | Risk: 60 | Portfolio: 50
+  - Opp: [OPP-MB-COST]
+  - Conviction: 53/100 | Rec: BLOCKED
+  - Scores: Business: 56 | Valuation: 50 | Recovery: 48 | Risk: 60 | Portfolio: 50
   - Rules BLOCKED:
     - 🚫 RULE-001: Business quality: 56/70
-    - 🚫 RULE-005: Conviction: 55/65
-    - 🚫 RULE-008: B/R 1.0:1 ❌ (Bull +25.4% / Bear -26.6%)
+    - 🚫 RULE-003: Rerating: 48/50
+    - 🚫 RULE-005: Conviction: 53/65
+    - 🚫 RULE-008: B/R 1.0:1 ❌ (Bull +25.5% / Bear -26.5%)
 
 ---
 
