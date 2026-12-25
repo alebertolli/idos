@@ -42,190 +42,218 @@ hypotheses:
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento comparable internacional promedio de los cuatro trimestres
-      es inferior a 5%.
+  - condition: El crecimiento de los ingresos por membresías es inferior al 8% en
+      el ejercicio fiscal 2027.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Dos trimestres consecutivos registran crecimiento comparable internacional
-      inferior a 3%.
+  - condition: La tasa de renovación en Norteamérica cae más de 1 punto porcentual
+      frente al ejercicio fiscal 2026.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La compañía informa que no implementó ningún aumento de tarifas durante
+      el ejercicio fiscal 2027.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El crecimiento comparable internacional promedio de los cuatro trimestres es inferior
-    a 5%.
-  - Dos trimestres consecutivos registran crecimiento comparable internacional inferior
-    a 3%.
+  - El crecimiento de los ingresos por membresías es inferior al 8% en el ejercicio
+    fiscal 2027.
+  - La tasa de renovación en Norteamérica cae más de 1 punto porcentual frente al
+    ejercicio fiscal 2026.
+  - La compañía informa que no implementó ningún aumento de tarifas durante el ejercicio
+    fiscal 2027.
   horizon: medio
   id: H1-OPP-20261023-042
   opportunity_id: OPP-20261023-042
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-24'
-    expected: 5.0
+    deadline: '2027-10-15'
+    expected: 8.0
     met: null
-    metric: Crecimiento promedio de ventas comparables internacionales
-    prediction: En los cuatro trimestres fiscales que terminen el 2027-12-24, las
-      ventas comparables internacionales, excluyendo gasolina y efecto cambiario cuando
-      la compañía publique esa medida, crecerán al menos 5% interanual en promedio.
-    unit: '% interanual o más'
-  priority: important
+    metric: Crecimiento interanual de ingresos por membresías en el ejercicio fiscal
+      2027
+    prediction: En el ejercicio fiscal terminado en 2027-08-31, los ingresos por membresías
+      crecerán al menos un 8% frente al ejercicio fiscal anterior y la tasa de renovación
+      en Norteamérica no caerá más de 1 punto porcentual respecto de la tasa divulgada
+      para el ejercicio fiscal 2026.
+    unit: '%'
+  priority: critical
   probability: 0.5
-  rationale: La apertura de almacenes y la incorporación de nuevos miembros pueden
-    impulsar ventas comparables y crecimiento de unidades fuera de los mercados más
-    maduros. La escala de compras y el formato de membresía ofrecen un mecanismo para
-    trasladar el modelo a nuevos mercados; la hipótesis quedaría cuestionada si la
-    saturación o la competencia reducen la productividad de las tiendas.
-  review_trigger: Dejar de creerla si los resultados publicados para dos trimestres
-    consecutivos muestran crecimiento comparable internacional inferior a 3%, o, como
-    máximo, al revisar los resultados disponibles el 2027-12-24.
+  rationale: Las tarifas de membresía generan ingresos recurrentes y de alto margen.
+    Si la compañía eleva las tarifas y conserva una proporción alta de sus socios,
+    el aumento de precio y la expansión de la base de miembros deberían elevar los
+    ingresos por membresías.
+  review_trigger: Dejar de creerla si el informe anual del ejercicio fiscal 2027,
+    previsto para publicarse antes de 2027-10-15, muestra crecimiento de ingresos
+    por membresías inferior al 8% o una caída de renovación superior a 1 punto porcentual.
   secondary_hypotheses: []
-  statement: Costco mantendrá un crecimiento comparable sólido fuera de Norteamérica,
-    señal de que la expansión internacional todavía puede contribuir materialmente
-    al crecimiento del negocio.
+  statement: Costco incrementará los ingresos por membresías mediante ajustes de tarifas
+    y crecimiento de miembros, sin provocar un deterioro material en la retención.
   status: ACTIVE
   ticker: COST
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: Los ingresos por cuotas de membresía crecen menos de 7% interanual
-      en el ejercicio fiscal.
+  - condition: La compañía informa menos de 25 aperturas fuera de Estados Unidos y
+      Canadá durante el período.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El crecimiento de las cuotas no supera en al menos 2 puntos porcentuales
-      el crecimiento de las ventas netas.
+  - condition: La compañía anuncia aplazamientos o cancelaciones que reducen el total
+      esperado por debajo de 25 tiendas.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Los ingresos por cuotas de membresía crecen menos de 7% interanual en el ejercicio
-    fiscal.
-  - El crecimiento de las cuotas no supera en al menos 2 puntos porcentuales el crecimiento
-    de las ventas netas.
-  horizon: medio
+  - La compañía informa menos de 25 aperturas fuera de Estados Unidos y Canadá durante
+    el período.
+  - La compañía anuncia aplazamientos o cancelaciones que reducen el total esperado
+    por debajo de 25 tiendas.
+  horizon: largo
   id: H2-OPP-20261023-042
   opportunity_id: OPP-20261023-042
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-08-31'
-    expected: 7.0
+    deadline: '2028-12-31'
+    expected: 25.0
     met: null
-    metric: Crecimiento anual de ingresos por cuotas de membresía
-    prediction: En el ejercicio fiscal que termine el 2027-08-31, los ingresos por
-      cuotas de membresía crecerán al menos 7% interanual y su crecimiento superará
-      en al menos 2 puntos porcentuales el de las ventas netas.
-    unit: '% interanual o más'
-  priority: critical
+    metric: Nuevos almacenes abiertos fuera de Estados Unidos y Canadá entre 2026-12-26
+      y 2028-12-31
+    prediction: Entre 2026-12-26 y 2028-12-31, Costco abrirá al menos 25 almacenes
+      fuera de Estados Unidos y Canadá, según el recuento de aperturas informado por
+      la compañía.
+    unit: almacenes
+  priority: important
   probability: 0.5
-  rationale: Las cuotas generan ingresos recurrentes con una relación menos directa
-    con los costos de mercancía que las ventas de productos. Si la propuesta de valor
-    sostiene la renovación y la adquisición de miembros, esos ingresos pueden crecer
-    más rápido que las ventas, incluso si el entorno limita los aumentos de precios.
-  review_trigger: Dejar de creerla si un informe trimestral muestra que el crecimiento
-    acumulado de ingresos por cuotas está por debajo del crecimiento acumulado de
-    ventas netas y la dirección no atribuye la diferencia a un efecto temporal claramente
-    cuantificado; evaluación definitiva con los resultados del ejercicio fiscal 2027.
-  secondary_hypotheses:
-  - H1-OPP-20261023-042
-  statement: El crecimiento de los ingresos por cuotas de membresía superará al crecimiento
-    de las ventas netas, respaldado por la retención de miembros, nuevas altas y la
-    mezcla de niveles de membresía.
+  rationale: La apertura de almacenes en mercados internacionales amplía la base de
+    clientes potenciales y permite aprovechar el formato de membresía de Costco. La
+    contribución dependerá de que las nuevas tiendas abran según lo previsto y alcancen
+    una actividad comercial suficiente.
+  review_trigger: Dejar de creerla si, al 2028-06-30, la compañía ha abierto menos
+    de 12 almacenes fuera de Estados Unidos y Canadá desde 2026-12-26 y no ha confirmado
+    aperturas suficientes para alcanzar 25 antes de 2028-12-31.
+  secondary_hypotheses: []
+  statement: La expansión internacional de Costco aumentará su capacidad de ventas
+    y contribuirá al crecimiento de ingresos sin que el ritmo de aperturas se limite
+    sustancialmente.
   status: ACTIVE
   ticker: COST
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El margen operativo anual reportado es inferior a 3,2%.
+  - condition: El margen operativo del ejercicio fiscal 2028 es inferior al 3,9%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El margen operativo de dos trimestres consecutivos cae al menos 20
-      puntos básicos interanuales.
+  - condition: El margen mejora solo por factores no recurrentes y excluyendo esos
+      factores queda por debajo del 3,9%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: Las ventas de comercio electrónico de los doce meses terminados en
+      2028-08-31 crecen menos del 10% interanual.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen operativo anual reportado es inferior a 3,2%.
-  - El margen operativo de dos trimestres consecutivos cae al menos 20 puntos básicos
-    interanuales.
-  horizon: medio
+  - El margen operativo del ejercicio fiscal 2028 es inferior al 3,9%.
+  - El margen mejora solo por factores no recurrentes y excluyendo esos factores queda
+    por debajo del 3,9%.
+  - Las ventas de comercio electrónico de los doce meses terminados en 2028-08-31
+    crecen menos del 10% interanual.
+  horizon: largo
   id: H3-OPP-20261023-042
   opportunity_id: OPP-20261023-042
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-08-31'
-    expected: 3.2
+    deadline: '2028-10-15'
+    expected: 3.9
     met: null
-    metric: Margen operativo anual
-    prediction: El margen operativo del ejercicio fiscal que termine el 2027-08-31
-      será de al menos 3,2%, calculado como ingreso operativo dividido por ventas
-      netas.
-    unit: '% o más'
-  priority: critical
+    metric: Margen operativo del ejercicio fiscal 2028
+    prediction: El margen operativo del ejercicio fiscal terminado en 2028-08-31 será
+      de al menos 3,9%, calculado como resultado operativo dividido por ingresos totales
+      y usando la misma definición contable para el período comparativo.
+    unit: '%'
+  priority: important
   probability: 0.5
-  rationale: 'La escala de compras, la rotación de inventario y el modelo de almacenes
-    pueden contener costos unitarios y compensar parte de la presión logística. La
-    hipótesis reconoce que el margen puede ser vulnerable: un deterioro sostenido
-    de costos o descuentos competitivos debería aparecer en el margen operativo reportado.'
-  review_trigger: Dejar de creerla si dos trimestres consecutivos muestran una caída
-    interanual de al menos 20 puntos básicos en el margen operativo; confirmar o descartar
-    la hipótesis con los resultados del ejercicio fiscal 2027.
+  rationale: Un mayor volumen digital puede incrementar ventas y mejorar la escala
+    de las operaciones, mientras que mejoras en logística, automatización y gestión
+    de costes pueden reducir el gasto por unidad. El efecto combinado debería compensar,
+    al menos parcialmente, los costes de operar el canal digital.
+  review_trigger: Dejar de creerla si los resultados del segundo trimestre del ejercicio
+    fiscal 2028 muestran un margen operativo inferior al 3,7% y la dirección no mantiene
+    una previsión o explicación verificable de mejora hasta el cierre del ejercicio.
   secondary_hypotheses:
   - H1-OPP-20261023-042
   - H2-OPP-20261023-042
-  statement: La presión de costos logísticos no impedirá que Costco preserve una rentabilidad
-    operativa estable durante el próximo ejercicio fiscal.
+  statement: La mejora del comercio electrónico y la eficiencia operativa elevarán
+    el margen operativo de Costco por encima del 3,8% indicado como nivel actual en
+    el contexto.
   status: ACTIVE
   ticker: COST
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de COST supera a XLP por menos de 5 puntos porcentuales.
+  - condition: La relación entre el PER futuro de Costco y el PER futuro del S&P 500
+      aumenta menos del 10% frente a la medición de 2026-12-25.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La rentabilidad total de COST es inferior a la de XLP en el período.
+  - condition: El múltiplo relativo aumenta únicamente porque cae el PER futuro del
+      S&P 500, mientras el PER futuro de Costco no aumenta frente a su nivel de referencia.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La mejora de los beneficios esperados no se materializa y el PER futuro
+      de Costco disminuye frente al nivel de referencia.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de COST supera a XLP por menos de 5 puntos porcentuales.
-  - La rentabilidad total de COST es inferior a la de XLP en el período.
-  horizon: medio
+  - La relación entre el PER futuro de Costco y el PER futuro del S&P 500 aumenta
+    menos del 10% frente a la medición de 2026-12-25.
+  - El múltiplo relativo aumenta únicamente porque cae el PER futuro del S&P 500,
+    mientras el PER futuro de Costco no aumenta frente a su nivel de referencia.
+  - La mejora de los beneficios esperados no se materializa y el PER futuro de Costco
+    disminuye frente al nivel de referencia.
+  horizon: largo
   id: H4-OPP-20261023-042
   opportunity_id: OPP-20261023-042
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-24'
-    expected: 5.0
+    deadline: '2028-12-31'
+    expected: 10.0
     met: null
-    metric: Exceso de rendimiento total de COST frente a XLP
-    prediction: Entre el 2026-12-24 y el 2027-12-24, el rendimiento total de COST,
-      incluidos dividendos, superará en al menos 5 puntos porcentuales el rendimiento
-      total de XLP, medido en dólares estadounidenses.
-    unit: puntos porcentuales o más
-  priority: important
+    metric: Aumento relativo del cociente PER futuro de Costco / PER futuro del S&P
+      500 frente al 2026-12-25
+    prediction: Al cierre de 2028-12-31, la relación entre el PER futuro de Costco
+      y el PER futuro del S&P 500 será al menos un 10% mayor que la relación calculada
+      con datos de consenso disponibles al 2026-12-25, utilizando la misma fuente
+      y metodología en ambas mediciones.
+    unit: '%'
+  priority: informational
   probability: 0.5
-  rationale: La recurrencia de las cuotas, la retención de miembros y la expansión
-    internacional podrían respaldar las expectativas de crecimiento. Sin embargo,
-    el resultado depende de que el precio inicial no incorpore ya plenamente esos
-    atributos y de que la presión competitiva y de costos no decepcione al mercado.
-  review_trigger: Dejar de creerla si al cierre del 2027-06-24 COST acumula un rendimiento
-    total al menos 5 puntos porcentuales inferior al de XLP y los resultados publicados
-    no muestran una mejora de las tendencias de ventas comparables o márgenes; evaluación
-    final el 2027-12-24.
+  rationale: Si los ingresos por membresías, la expansión internacional y la rentabilidad
+    evolucionan favorablemente, los inversores podrían asignar una prima mayor a la
+    estabilidad y al crecimiento de los flujos de caja de Costco. La hipótesis requiere
+    que la mejora operativa se traduzca en expectativas de beneficios y no quede compensada
+    por una caída general de múltiplos.
+  review_trigger: Dejar de creerla si, al 2028-06-30, la relación entre ambos PER
+    futuros está por debajo de su nivel de 2026-12-25 y las estimaciones de beneficios
+    por acción de Costco para los siguientes doce meses no superan las estimaciones
+    de referencia.
   secondary_hypotheses:
+  - H1-OPP-20261023-042
   - H2-OPP-20261023-042
   - H3-OPP-20261023-042
-  statement: La acción de Costco superará el rendimiento total del ETF de consumo
-    básico estadounidense durante los próximos doce meses, a medida que los resultados
-    sostengan la percepción de calidad y crecimiento del negocio.
+  statement: El mercado reconocerá parcialmente el potencial de crecimiento de Costco
+    y elevará su múltiplo de valoración relativo.
   status: ACTIVE
   ticker: COST
   version: 1
