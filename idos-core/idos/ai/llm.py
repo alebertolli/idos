@@ -38,7 +38,8 @@ def redact_sensitive_text(
         safe_message = safe_message.replace(secret, "[REDACTED]")
     safe_message = _SECRET_QUERY_PARAMETER.sub(r"\1[REDACTED]", safe_message)
     safe_message = _AUTHORIZATION_CREDENTIAL.sub(r"\1[REDACTED]", safe_message)
-    return _API_KEY_HEADER.sub(r"\1[REDACTED]", safe_message)
+    safe_message = _API_KEY_HEADER.sub(r"\1[REDACTED]", safe_message)
+    return re.sub(r"\b(?:org|proj|acct)[_-][A-Za-z0-9_-]{6,}\b", "[REDACTED]", safe_message)
 
 
 @dataclass
@@ -184,6 +185,7 @@ class LLMClient:
                     resp = self._call_generic(prompt, system_prompt, temperature, max_tokens, akey, modl)
             except requests.HTTPError as e:
                 status_code = e.response.status_code if e.response is not None else None
+                last_failure = {"provider": prov, "status_code": status_code}
                 if status_code in (402, 429):
                     metadata = _rate_limit_metadata(e.response)
                     last_failure = {
@@ -285,6 +287,16 @@ class LLMClient:
         max_retries = 3
         for attempt in range(max_retries):
             resp = requests.request(method, url, **kwargs)
+            if resp.status_code >= 400:
+                try:
+                    error = resp.json().get("error", {})
+                    message = error.get("message", "") if isinstance(error, dict) else ""
+                    code = error.get("status", "") if isinstance(error, dict) else ""
+                except (ValueError, AttributeError):
+                    message, code = "", ""
+                if message or code:
+                    # The caller redacts the active credential before logging.
+                    raise requests.HTTPError(f"HTTP {resp.status_code} {code}: {message[:500]}", response=resp)
             if resp.status_code == 429:
                 # Let the provider router try another configured provider. Long waits
                 # would hold the Research worker and consume retries without progress.

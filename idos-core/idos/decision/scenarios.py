@@ -464,6 +464,30 @@ def validate_board_scenario_confirmation(
     return True, "escenarios y fuentes confirmados en Decision Board"
 
 
+def validate_persisted_scenarios(report: dict[str, Any], *, today: date | None = None) -> list[str]:
+    """Validate historical scenarios at generation time, with an unexpired horizon.
+
+    New Research and authorization retain strict current-day validation.
+    """
+    current = today or datetime.now(ZoneInfo("America/Argentina/Buenos_Aires")).date()
+    generated = report.get("generated_at")
+    try:
+        generated_date = datetime.fromisoformat(generated).date() if isinstance(generated, str) else current
+    except ValueError:
+        return ["generated_at inválido; no se puede verificar la fecha del análisis"]
+    if generated_date > current:
+        return ["generated_at no puede estar en el futuro"]
+    analysis = report.get("scenario_analysis")
+    errors = validate_scenario_analysis(
+        analysis, today=generated_date,
+        trusted_source_urls=scenario_source_urls_from_report(report),
+    )
+    horizon = _parse_date(analysis.get("horizon_date")) if isinstance(analysis, dict) else None
+    if horizon is not None and horizon <= current:
+        errors.append("horizon_date vencida; requiere nueva investigación")
+    return errors
+
+
 def calculate_scenario_asymmetry(
     analysis: dict[str, Any],
     *,

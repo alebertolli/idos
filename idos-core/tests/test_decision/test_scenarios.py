@@ -472,3 +472,17 @@ def test_rejected_or_unattributed_review_cannot_authorize():
     assert not approved
 
 
+
+
+def test_historical_render_does_not_rewrite_generation_validity():
+    from idos.decision.scenarios import validate_persisted_scenarios
+    analysis = scenario_set()
+    report = {"scenario_analysis": analysis, "generated_at": REVIEWED_AT,
+              "research_input_snapshot": {"scenario_market_evidence": {
+                  "current_quote": {"sources": [{"url": f"https://example.com/{name}"} for name in ("bear", "base", "bull")]}
+              }}}
+    assert validate_persisted_scenarios(report, today=TODAY + timedelta(days=1)) == []
+    assert validate_scenario_analysis(analysis, today=TODAY + timedelta(days=1))
+    assert validate_persisted_scenarios(report, today=TODAY + timedelta(days=366))
+    report["generated_at"] = (TODAY + timedelta(days=2)).isoformat()
+    assert validate_persisted_scenarios(report, today=TODAY + timedelta(days=1))
