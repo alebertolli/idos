@@ -1,20 +1,20 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - Precio actual 1051.81 USD (yfinance, 2026-12-24)
-  - Objetivo medio analista 1119.24 USD (stockanalysis, 2026-12-25)
-  - FCF TTM 9.38B USD (stockanalysis, 2026-08-30)
-  - Margen operativo 3.8% TTM (stockanalysis, 2026-08-30)
-  - Crecimiento de ingresos 10.14% TTM (stockanalysis, 2026-08-30)
+  - FCF de 9.38 B USD (TTM) indica generación de caja libre robusta.
+  - Margen operativo de 3.8% (TTM) muestra eficiencia operativa.
+  - Crecimiento de ingresos del 10.14% (TTM) respalda impulso de ventas.
+  - Precio actual 1055.9 USD proviene de yfinance (2026-12-29).
+  - Rango de precios objetivo (770‑1315 USD) proviene de stockanalysis y yfinance
+    (2026-12-29).
   preguntas_abiertas:
-  - ¿Cuál es el nivel exacto de deuda neta y ratios de apalancamiento de Costco al
-    cierre de 2026?
-  - ¿Cuál es la tasa de renovación de membresías en EE.UU. y en mercados internacionales?
-  - Detalles de la hoja de ruta de expansión internacional (ubicaciones específicas
-    y cronograma).
+  - Nivel exacto de deuda y ratios de apalancamiento.
+  - Tasa de renovación de membresías por región.
+  - Participación del e‑commerce en ingresos totales.
+  - Impacto de posibles regulaciones laborales en EE.UU.
 catalizadores_previos: &id001
 - descripcion: Aumento de la cuota de membresía en EE.UU.
-  generated_at: '2026-12-24T14:31:40.470830-03:00'
+  generated_at: '2026-12-28T18:17:55.857519-03:00'
   horizonte: medio
   impacto: alto
   nivel_confianza: medio
@@ -22,99 +22,98 @@ catalizadores_previos: &id001
   probabilidad_anterior: 45
 - descripcion: Apertura de 15‑20 nuevas tiendas internacionales en los próximos 24
     meses
-  generated_at: '2026-12-24T14:31:40.470830-03:00'
+  generated_at: '2026-12-28T18:17:55.857519-03:00'
   horizonte: largo
   impacto: medio
   nivel_confianza: medio
   opp_id: OPP-20261023-042
   probabilidad_anterior: 55
 - descripcion: Mejora de la oferta de comercio electrónico y servicios de entrega
-  generated_at: '2026-12-24T14:31:40.470830-03:00'
+  generated_at: '2026-12-28T18:17:55.857519-03:00'
   horizonte: corto
   impacto: medio
   nivel_confianza: medio
   opp_id: OPP-20261023-042
   probabilidad_anterior: 50
 - descripcion: Apertura de nuevas tiendas en Asia y Europa
-  generated_at: '2026-12-24T14:31:40.470830-03:00'
+  generated_at: '2026-12-28T18:17:55.857519-03:00'
   horizonte: largo
   impacto: medio
   nivel_confianza: bajo
   opp_id: OPP-20261023-042
   probabilidad_anterior: 50
 - descripcion: Incremento de tarifas de membresía
-  generated_at: '2026-12-24T14:31:40.470830-03:00'
+  generated_at: '2026-12-28T18:17:55.857519-03:00'
   horizonte: medio
   impacto: alto
   nivel_confianza: bajo
   opp_id: OPP-20261023-042
   probabilidad_anterior: 45
-- descripcion: ''
-  generated_at: '2026-12-24T14:40:13.343656-03:00'
+- descripcion: Apertura de nuevas membresías en mercados emergentes.
+  generated_at: '2026-12-28T23:12:37.300895-03:00'
   horizonte: ''
-  impacto: Nuevas aperturas en Asia y Europa podrían impulsar ingresos por encima
-    del CAGR histórico.
+  impacto: ''
   nivel_confianza: ''
   opp_id: OPP-MB-COST
   probabilidad_anterior: null
-- descripcion: ''
-  generated_at: '2026-12-24T14:40:13.343656-03:00'
+- descripcion: Incremento de margen bruto mediante eficiencias operativas.
+  generated_at: '2026-12-28T23:12:37.300895-03:00'
   horizonte: ''
-  impacto: Incrementos en la eficiencia de la cadena de suministro podrían elevar
-    el margen bruto del 12.64% actual.
+  impacto: ''
   nivel_confianza: ''
   opp_id: OPP-MB-COST
   probabilidad_anterior: null
 clasificacion_oportunidad:
   categoria: quality_at_fair_price
-  categorias_descartadas: Compounder (el precio ya refleja gran parte del potencial
-    de crecimiento), Compounder castigado (no está fuera de favor), Turnaround (no
-    hay declive operativo), Deep Value (no está infravalorado en términos de múltiplos),
-    Cíclica (no depende fuertemente del ciclo económico), Special Situation (no hay
-    eventos corporativos relevantes), Distressed (solvencia saludable), Hype (crecimiento
-    razonable y rentable), Value Trap (historial de creación de valor).
-  justificacion: Costco muestra un modelo de negocio de alta calidad con un moat sólido
-    basado en membresías, precios bajos y alta rotación. Genera flujo de caja libre
-    robusto (9.38 B USD TTM) y crecimiento de ingresos de doble dígito (10.14% TTM).
-    No presenta señales de sobrevaloración extrema (precio actual 1051 USD vs consenso
-    medio 1119 USD) ni de problemas estructurales. Por ello encaja mejor como un negocio
-    excelente a precio razonable.
+  categorias_descartadas: compounder (valoración ya razonable), compounder_castigado
+    (no hay castigo de mercado), turnaround (operaciones estables), deep_value (no
+    está infravalorado en múltiplos), ciclica (no depende fuertemente del ciclo),
+    special_situation (sin eventos corporativos especiales), distressed (solvencia
+    saludable), hype (crecimiento sustentado por fundamentals), value_trap (no muestra
+    destrucción de valor).
+  justificacion: Costco muestra un modelo de negocio con un moat sólido basado en
+    membresías de alta retención, precios bajos y escala operativa. Genera flujo de
+    caja libre robusto (9.38 B USD TTM) y mantiene crecimiento de ingresos de doble
+    dígito (10.1% TTM). La valoración actual (1055.9 USD) está ligeramente por debajo
+    del consenso medio de los analistas (1119.2 USD), indicando que el precio refleja
+    razonablemente su calidad sin una gran prima ni descuento profundo.
 comparativa_catalizadores:
 - delta_pct: 0
   descripcion: Aumento de la cuota de membresía en EE.UU.
   estado: vigente
-  nota_comparacion: Probabilidad sin cambio; sigue siendo relevante.
+  nota_comparacion: Sin cambios observados.
   probabilidad_actual: 45
   probabilidad_anterior: 45
 - delta_pct: 0
   descripcion: Apertura de 15‑20 nuevas tiendas internacionales en los próximos 24
     meses
   estado: vigente
-  nota_comparacion: Probabilidad sin cambio; aún se espera expansión.
+  nota_comparacion: Sin cambios observados.
   probabilidad_actual: 55
   probabilidad_anterior: 55
 - delta_pct: 0
   descripcion: Mejora de la oferta de comercio electrónico y servicios de entrega
   estado: vigente
-  nota_comparacion: Sin variación; sigue en agenda.
+  nota_comparacion: Sin cambios observados.
   probabilidad_actual: 50
   probabilidad_anterior: 50
 - delta_pct: 0
   descripcion: Apertura de nuevas tiendas en Asia y Europa
   estado: vigente
-  nota_comparacion: Mantiene su probabilidad, aunque la confianza es baja.
+  nota_comparacion: Sin cambios observados.
   probabilidad_actual: 50
   probabilidad_anterior: 50
 - delta_pct: 0
   descripcion: Incremento de tarifas de membresía
   estado: vigente
-  nota_comparacion: Probabilidad estable; sigue como catalizador clave.
+  nota_comparacion: Sin cambios observados.
   probabilidad_actual: 45
   probabilidad_anterior: 45
 dominio_business_quality:
   analisis: El modelo de membresía genera ingresos recurrentes y alta lealtad; la
-    estrategia de SKU limitado permite negociaciones de precios favorables con proveedores.
-    La red global y la capacidad logística proporcionan barreras de entrada significativas.
+    política de precios bajos y la limitada competencia directa en el segmento de
+    almacenes de gran escala refuerzan el moat. La red de proveedores y la capacidad
+    logística son barreras de entrada significativas.
   rating: excepcional
 dominio_catalizadores:
 - descripcion: Aumento de la cuota de membresía en EE.UU.
@@ -144,62 +143,65 @@ dominio_catalizadores:
   nivel_confianza: bajo
   probabilidad_pct: 45
 dominio_esg_supply_chain:
-  analisis: Costco mantiene políticas de abastecimiento responsable y tiene exposición
-    diversificada a proveedores. Los riesgos ESG son limitados y gestionados mediante
-    auditorías y compromisos con proveedores.
+  analisis: Costco mantiene prácticas ESG razonables, con foco en proveedores responsables
+    y políticas laborales estandarizadas. Los riesgos principales provienen de la
+    exposición a regulaciones de alimentos y bebidas, pero no se identifican problemas
+    críticos.
   rating: bajo_riesgo
 dominio_financial_health:
-  analisis: FCF TTM de 9.38 B USD, margen operativo del 3.8% y crecimiento de ingresos
-    del 10.14% TTM indican generación de caja robusta. No se dispone de datos de deuda,
-    pero históricamente Costco mantiene ratios de deuda modestos.
+  analisis: FCF de 9.38 B USD (TTM) y margen operativo de 3.8% (TTM) indican generación
+    de caja sólida. Históricamente Costco mantiene un balance con bajo apalancamiento
+    y alta liquidez, aunque los datos de deuda no están disponibles en la evidencia
+    proporcionada.
   rating: fuerte
 dominio_growth:
-  analisis: Crecimiento orgánico impulsado por aumentos de membresía, expansión internacional
-    (15‑20 nuevas tiendas en 24 meses) y mejora de la oferta de comercio electrónico.
-    La tasa de crecimiento de ingresos del 10% TTM sugiere continuidad.
+  analisis: Crecimiento de ingresos del 10.1% TTM, impulsado por expansión de tiendas,
+    aumento de tarifas y mejora del e‑commerce. Los planes de abrir 15‑20 nuevas tiendas
+    internacionales en los próximos 24 meses y la mejora de la oferta digital respaldan
+    la visibilidad de crecimiento.
   rating: fuerte
 dominio_management:
-  analisis: El equipo directivo ha demostrado disciplina en CAPEX, ha incrementado
-    tarifas de membresía de forma incremental sin erosionar renovaciones y mantiene
-    una política de recompra de acciones que alinea intereses con accionistas.
+  analisis: El equipo directivo ha demostrado consistencia en la asignación de capital
+    mediante expansión controlada, aumentos de tarifas de membresía y recompra de
+    acciones. La alineación con los accionistas es alta, reflejada en la política
+    de dividendos y recompra de acciones.
   rating: excepcional
 dominio_riesgos:
 - impacto: alto
   probabilidad: media
-  riesgo: Desaceleración del consumo discrecional
-- impacto: alto
+  riesgo: Inflación de costos laborales
+- impacto: medio
+  probabilidad: media
+  riesgo: Competencia de retailers online (Amazon, Walmart)
+- impacto: medio
   probabilidad: baja
-  riesgo: Pérdida de renovación de membresías
-- impacto: medio
+  riesgo: Saturación del mercado norteamericano
+- impacto: bajo
   probabilidad: media
-  riesgo: Competencia intensiva en e‑commerce
-- impacto: medio
-  probabilidad: media
-  riesgo: Disrupciones en la cadena de suministro global
+  riesgo: Exposición a tipos de cambio en mercados internacionales
 error_mercado:
   catalizador_cambio:
-    descripcion: Incremento de tarifas de membresía en EE.UU. y expansión de tiendas
-      internacionales en los próximos 12‑24 meses.
+    descripcion: Aumento de la cuota de membresía en EE.UU.
     horizonte: medio
     impacto: alto
     probabilidad_pct: 45
-  conclusion_error_valoracion: SI
-  consenso_actual: Los analistas promedian un objetivo de 1119 USD (rango 770‑1315),
-    lo que implica un descuento de ~6% respecto al precio de mercado (1051 USD). El
-    consenso asume que el crecimiento de ingresos y la generación de caja continuarán
-    en torno al 10% y que la membresía seguirá renovándose a niveles altos, pero no
-    incorpora plenamente la posibilidad de aumentos de tarifas de membresía ni la
-    expansión internacional acelerada.
-  hipotesis_contraria: El mercado subestima la capacidad de Costco para elevar sus
-    tarifas de membresía y abrir nuevas tiendas en mercados internacionales, lo que
-    impulsaría los ingresos por membresía y el flujo de caja libre. Además, la mejora
-    de la oferta de comercio electrónico y la eficiencia operativa podrían elevar
-    el margen operativo por encima del 3.8% actual.
-  razonamiento: El precio actual está por debajo del objetivo medio de los analistas
-    y no refleja plenamente los potenciales impulsores de ingresos (tarifas y expansión).
-    Dado el historial de aumentos de tarifas sin pérdida significativa de renovaciones,
-    existe una asimetría a favor del inversor.
-generated_at: '2026-12-25T14:28:59.316780-03:00'
+  conclusion_error_valoracion: INCIERTO
+  consenso_actual: Los analistas esperan un precio objetivo medio de 1119 USD, lo
+    que implica que el mercado está descontando aproximadamente un 6% respecto al
+    precio actual (1055.9 USD). El múltiplo implícito sugiere expectativas de crecimiento
+    moderado y de mejora de márgenes a través de aumentos de tarifas de membresía
+    y expansión internacional.
+  hipotesis_contraria: El consenso podría subestimar la capacidad de Costco para incrementar
+    sus tarifas de membresía sin erosionar la tasa de renovación, así como la velocidad
+    de expansión internacional y la mejora de la oferta de comercio electrónico. Además,
+    podría estar sobrestimando la presión de costos laborales y la saturación del
+    mercado norteamericano.
+  razonamiento: El descuento actual es modesto y podría reflejar incertidumbres sobre
+    la capacidad de replicar el crecimiento de ingresos y márgenes en nuevos mercados.
+    Si la empresa logra ejecutar aumentos de tarifas y expansión sin perder miembros,
+    el precio podría revalorizarse significativamente; sin embargo, riesgos de costos
+    y competencia mantienen la incertidumbre.
+generated_at: '2026-12-29T15:28:00.974066-03:00'
 integridad_tesis:
   flags: []
   reason: ''
@@ -230,7 +232,7 @@ prompt_inputs:
   insider_ownership: 0
   name: Costco Wholesale Corporation
   operating_margin: 3.75
-  pe_ratio: 47.98
+  pe_ratio: 48.18
   products: ''
   revenue: 311610000000.0
   revenue_growth: 11.14
@@ -239,7 +241,7 @@ prompt_inputs:
   ticker: COST
 ratios_investigados: []
 research_input_snapshot:
-  analysis_as_of_date: '2026-12-25'
+  analysis_as_of_date: '2026-12-29'
   business_model: Costco Wholesale Corporation, together with its subsidiaries, engages
     in the operation of membership warehouses in the United States, Puerto Rico, Canada,
     Mexico, Japan, the United Kingdom, Korea, Australia, Taiwan, China, Spain, France,
@@ -259,8 +261,8 @@ research_input_snapshot:
     in Issaquah, Washington.
   capital_allocation: N/A
   ceo_tenure: 0
-  current_price: 1051.81005859375
-  current_price_as_of_date: '2026-12-24'
+  current_price: 1055.9150390625
+  current_price_as_of_date: '2026-12-29'
   current_price_source: yfinance
   debt_maturity_profile: N/A
   debt_to_equity: 0.36
@@ -268,357 +270,368 @@ research_input_snapshot:
   existing_wiki: '# COST — Costco Wholesale Corporation
 
 
+    > **Alcance y calidad de evidencia:** Esta entrada consolida los datos suministrados
+    en DDD y AOIF. Las cifras y estimaciones no verificadas de forma independiente
+    se identifican como tales. Las referencias disponibles apuntan principalmente
+    a datos de mercado con fecha de consulta del 28 de diciembre de 2026.
+
+
     ## 1. Visión General de la Compañía
 
 
-    Costco Wholesale Corporation opera una red internacional de almacenes de membresía
-    y canales digitales. Su modelo combina un surtido concentrado de productos, ventas
-    de alto volumen y márgenes relativamente bajos. Atiende principalmente a hogares,
-    consumidores individuales y pequeñas empresas o clientes comerciales.
+    Costco Wholesale Corporation opera almacenes de membresía de gran escala y alto
+    volumen. Compra mercancías a fabricantes y proveedores en grandes volúmenes, mantiene
+    un surtido relativamente limitado y las distribuye a almacenes y canales digitales
+    para venderlas a sus miembros.
 
 
-    La compañía compra a gran escala directamente de fabricantes y proveedores, y
-    distribuye los productos a sus almacenes y canales digitales. Entre las categorías
-    identificadas en la investigación están los abarrotes y productos secos, así como
-    alimentos frescos, carne, productos agrícolas, panadería y deli. El contexto disponible
-    describe una operación internacional, pero no aporta un desglose geográfico de
-    ventas ni cifras por región.
+    Su oferta incluye comestibles secos, bebidas, productos refrigerados y congelados,
+    alimentos frescos, carnes, productos agrícolas, deli y panadería. Atiende principalmente
+    a hogares que buscan precios competitivos y compras de volumen, además de pequeñas
+    empresas y clientes comerciales.
 
 
-    Costco compite en comercio minorista de alimentos y mercancía general, un sector
-    sensible a los precios, los costos de suministro y los cambios en los hábitos
-    de consumo. Entre las compañías relacionadas del sector figuran [[WMT]], [[TGT]]
-    y [[SYY]]; también son relevantes empresas de consumo básico como [[PG]], [[CL]]
-    y [[KO]].
+    La compañía compite en el comercio minorista de alimentos y mercancías generales,
+    un sector caracterizado por competencia intensa y márgenes operativos estrechos.
+    Entre las compañías relacionadas del sector figuran [[WMT]], [[TGT]] y [[SYY]];
+    también comparte exposición a productos de consumo con [[PG]], [[KO]] y [[CL]].
 
 
     ## 2. Modelo de Negocio y Posición Competitiva
 
 
-    **Drivers de ingresos identificados**
+    ### Fuentes de valor e impulsores
 
 
-    - Ventas de mercancía en almacenes y canales digitales.
-
-    - Volumen de compras y gasto por socio.
-
-    - Número de almacenes, afluencia y ventas comparables.
-
-    - Cuotas de membresía y renovaciones. La investigación describe las cuotas como
-    un componente de la propuesta económica, pero no aporta su importe, tasa de renovación
-    ni contribución cuantitativa a los ingresos.
+    El modelo combina ventas de mercancías con ingresos asociados a membresías. La
+    escala de compra y distribución, la rotación rápida del inventario, el surtido
+    acotado y los precios competitivos respaldan la propuesta de valor para los miembros.
 
 
-    **Ventajas competitivas**
+    Los factores clave para seguir son:
 
 
-    La evaluación AOIF caracteriza el moat como amplio y la posición competitiva como
-    líder. Señala como fuentes de ventaja la escala de compra, la densidad de almacenes,
-    la propuesta de valor, la confianza de los socios y las cuotas de membresía. También
-    indica que la marca puede reforzar la posición de la compañía. La amplitud de
-    estas ventajas no viene acompañada de series comparativas o métricas que permitan
-    cuantificarlas de forma independiente.
+    - Evolución de membresías, renovaciones y gasto por miembro.
+
+    - Ventas comparables, tráfico y crecimiento de ingresos.
+
+    - Costos de mercancías, laborales y logísticos, que pueden afectar los ya estrechos
+    márgenes.
+
+    - Expansión de almacenes y capacidad para atraer miembros en nuevos mercados.
 
 
-    El formato de alto volumen y surtido concentrado puede respaldar eficiencia operativa
-    y una percepción de valor para el socio. Sin embargo, el comercio minorista sigue
-    expuesto a competencia intensa en precios, presión de costos, cambios de mezcla
-    de productos y crecimiento del comercio electrónico. [[WMT]] y [[TGT]] son referencias
-    pertinentes para comparar propuestas minoristas; [[SYY]] opera en una parte relacionada
-    de la distribución alimentaria.
+    ### Ventajas competitivas
+
+
+    El análisis AOIF califica el moat como amplio y la posición competitiva como líder.
+    Identifica como fuentes de ventaja la escala de compra y distribución, la propuesta
+    de bajo precio, la lealtad y renovación de miembros, el reconocimiento de marca
+    y los servicios complementarios. Estas valoraciones son conclusiones del análisis
+    proporcionado, no una verificación independiente.
+
+
+    La competencia en precio y experiencia de compra es relevante. [[WMT]] y [[TGT]]
+    son referencias de comercio minorista general; [[SYY]] comparte exposición a distribución
+    de alimentos.
 
 
     ## 3. Perfil Financiero
 
 
-    Las cifras siguientes proceden de los inputs de investigación. No se proporcionan
-    en todos los casos período contable, metodología o fuente primaria, por lo que
-    no deben interpretarse como estados financieros auditados ni como métricas directamente
-    comparables.
+    Las métricas disponibles proceden de los análisis suministrados y no se acompañan,
+    en todos los casos, de períodos, definiciones o series suficientes para verificarlas
+    de manera independiente.
 
 
-    | Métrica | Valor reportado | Contexto y limitaciones |
+    | Métrica | Valor informado | Contexto y limitaciones |
 
     |---|---:|---|
 
-    | Crecimiento de ingresos | 11,14% | AOIF; período de cálculo no especificado
-    en el input. |
+    | Crecimiento de ingresos | 11,14% | AOIF; no se especifica aquí el período de
+    medición. |
 
-    | CAGR de ingresos a 3 años | 8,7% | Afirmación de DDD utilizada en la tesis y
-    en el escenario base; la métrica fue marcada como no disponible en la revisión
-    de ratios. |
+    | CAGR de ingresos a 3 años | ~8,8% | DDD lo utiliza en su tesis y escenario base;
+    el cálculo del ratio figura como no disponible por falta de referencias explícitas
+    a sus inputs. |
 
-    | Margen operativo | 3,75% | AOIF; período y metodología no especificados. |
+    | Margen operativo | 3,75% | AOIF; coherente con un modelo minorista de márgenes
+    estrechos, pero no se identifica el período. |
 
-    | ROIC | 58,59% | AOIF; período y metodología no especificados. |
-
-    | Margen bruto | 12,64% | DDD lo identifica como valor actual; no se aporta fecha
-    ni fuente directa. |
-
-    | Crecimiento interanual de FCF | 5,14% | Stock Analysis, identificado como FCF
-    growth TTM; un punto faltaba en la serie histórica. |
-
-    | FCF | 9.500 millones USD | DDD lo caracteriza como robusto; AOIF indica que
-    no hay series de flujo operativo, capex y FCF para verificar conversión o tendencia.
+    | Margen bruto | ~12,6% | DDD; no se detalla el período ni la serie histórica.
     |
 
-    | PER | 47,98 | AOIF; fecha y base de cálculo no especificadas. |
+    | ROIC | 58,59% | AOIF; no se especifican período ni metodología. |
 
-    | EV/EBITDA | 31,2 | AOIF; fecha y metodología no especificadas. |
+    | Crecimiento de FCF | 5,14% | DDD; reportado con insumos identificados como `fcf_growth_history_TTM`.
+    |
 
-    | FCF yield | 0% | AOIF; no se aporta detalle de cálculo. |
+    | Conversión de FCF | ~97% o >95% | Supuesto de la tesis y del escenario base
+    de DDD. AOIF señala que no hay una serie de flujos para calcular o verificar la
+    conversión histórica. |
 
-    | Cobertura de intereses | 0 | Indicador de riesgo reportado por DDD, pero sin
-    componentes, período ni fuente verificable; requiere validación. |
+    | FCF yield | 0 | AOIF; sin detalle del cálculo, período ni cotización de referencia.
+    No debe interpretarse como una serie verificada. |
+
+    | PER | 48,04 | AOIF; faltan fecha y contexto de cálculo. |
+
+    | EV/EBITDA | 31,47 | AOIF; faltan fecha y contexto de cálculo. |
+
+    | Caja neta | Posición neta de efectivo | DDD; no se proporcionan importes ni
+    desglose del balance. |
+
+    | Cobertura de intereses | 0 | DDD señala una cobertura insuficiente; el indicador
+    y sus componentes requieren verificación. |
 
 
-    **Estructura de capital.** DDD describe el balance como de deuda neta negativa,
-    pero no incluye cifras de caja ni deuda bruta. AOIF no aporta un desglose de deuda,
-    liquidez o vencimientos. Por tanto, la solidez del balance es una conclusión reportada
-    en la investigación, no una evaluación reproducible con los datos disponibles.
+    DDD califica la calidad del negocio como **A-** y describe el flujo de caja libre
+    como sólido. AOIF califica la tendencia financiera como estable, pero advierte
+    que no hay datos suficientes para verificar la conversión histórica de FCF. Por
+    ello, las cifras de crecimiento, conversión de efectivo y balance deben leerse
+    con cautela.
 
 
-    **Fuentes disponibles.** Stock Analysis — [estadísticas de COST](https://stockanalysis.com/stocks/COST/statistics/),
-    consultado en el contexto de ratios con fecha de período indicada como **2026-11-22**.
-    AOIF no especifica fuentes ni fechas para sus métricas financieras.
+    No se proporcionan datos suficientes sobre deuda bruta, vencimientos, evolución
+    de acciones en circulación ni dilución histórica.
 
 
     ## 4. Management y Gobierno Corporativo
 
 
-    La evaluación AOIF califica la calidad del management como buena, la asignación
-    de capital como creadora de valor y el alineamiento de insiders como moderado.
-    No se aportan nombres de directivos, datos de remuneración, porcentaje de propiedad
-    de insiders, historial de decisiones de capital ni información sobre la composición
-    del board.
+    AOIF evalúa la calidad de la gestión como buena, la asignación de capital como
+    creadora de valor y el alineamiento de insiders como moderado. El comentario atribuye
+    consistencia al enfoque en el valor para el miembro y la eficiencia operativa.
 
 
-    Estas calificaciones deben tratarse como conclusiones de la evaluación recibida,
-    no como hechos verificados de forma independiente. Para analizar gobierno corporativo
-    y alineamiento económico se necesitan datos primarios sobre incentivos, participación
-    accionaria, composición del consejo y decisiones de inversión, recompra y emisión
-    de acciones.
+    No se incluyen datos específicos actuales sobre compensación, propiedad accionaria
+    de insiders, composición del consejo, independencia de sus miembros ni historial
+    de decisiones de asignación de capital. Estas valoraciones son cualitativas y
+    requieren corroboración antes de utilizarlas como evidencia concluyente.
 
 
     ## 5. Tesis de Inversión
 
 
-    La tesis favorable es que Costco combina una propuesta de membresía, escala de
-    compra y alta rotación con una posición competitiva de liderazgo. La fidelidad
-    de los socios y las cuotas de membresía podrían contribuir a la resiliencia del
-    modelo, mientras que el alto volumen puede sostener resultados incluso con márgenes
-    minoristas relativamente bajos.
+    El caso alcista se apoya en la combinación de crecimiento, escala, recurrencia
+    de membresías y generación de efectivo:
 
 
-    La investigación aporta los siguientes elementos favorables:
+    1. **Crecimiento y expansión:** DDD informa un CAGR de ingresos a tres años de
+    aproximadamente 8,8%, aunque el cálculo del ratio no pudo verificarse con referencias
+    explícitas a sus inputs. La expansión en mercados internacionales podría ampliar
+    la base de miembros.
+
+    2. **Propuesta de valor y recurrencia:** la membresía, los precios competitivos
+    y la escala pueden favorecer retención y frecuencia de compra. La fuerza de esta
+    ventaja depende de que las renovaciones y el gasto por miembro se mantengan.
+
+    3. **Eficiencia y efectivo:** DDD describe una conversión de FCF cercana al 97%
+    y una posición neta de efectivo. Sin embargo, AOIF señala que no se proporcionaron
+    series para verificar la conversión histórica.
+
+    4. **Potencial de mejora operativa:** eficiencias operativas podrían contribuir
+    a sostener o mejorar el margen bruto, aunque la competencia de precios limita
+    el margen de maniobra.
 
 
-    - AOIF reporta crecimiento de ingresos del 11,14%, margen operativo del 3,75%
-    y ROIC del 58,59%; faltan período y metodología para validar la comparación histórica.
-
-    - DDD afirma un CAGR de ingresos a tres años del 8,7%, un FCF de 9.500 millones
-    USD y deuda neta negativa. La serie de FCF y el cálculo de deuda neta no están
-    incluidos en los inputs.
-
-    - AOIF identifica un moat amplio y califica a Costco como líder competitivo.
-
-    - La expansión internacional y una mayor eficiencia de la cadena de suministro
-    podrían impulsar ingresos o mejorar el margen bruto. Son catalizadores potenciales,
-    no resultados asegurados.
+    DDD concluye que el mercado podría subestimar la capacidad de generación de efectivo
+    de Costco. La hipótesis contraria del propio análisis es que el precio de referencia
+    ya refleja una valoración próxima al punto medio del consenso. El precio de 1.053
+    USD y los objetivos de analistas citados son referencias fechadas al 28 de diciembre
+    de 2026, no precios actuales verificados de forma independiente.
 
 
-    **Evaluación de oportunidad recibida:** DDD clasifica la oportunidad como “Multibagger”
-    y asigna una puntuación general de 79,67. Esta clasificación es una opinión del
-    análisis suministrado; no constituye una estimación independiente ni garantiza
-    apreciación futura. La valoración exigente reportada por AOIF —PER 47,98 y EV/EBITDA
-    31,2— limita el margen de seguridad según esa misma evaluación.
+    **Fuentes de las cifras y referencias de mercado:**
+
+
+    - [Stock Analysis — estadísticas de COST](https://stockanalysis.com/stocks/COST/statistics/)
+    — fecha indicada en el input: 2026-12-28.
+
+    - [Stock Analysis — pronósticos de COST](https://stockanalysis.com/stocks/cost/forecast/)
+    — fecha indicada en el input: 2026-12-28.
+
+    - [Yahoo Finance — cotización de COST](https://finance.yahoo.com/quote/COST/)
+    — fecha indicada en el input: 2026-12-28.
 
 
     ## 6. Riesgos y Contra-Tesis
 
 
-    **Riesgos principales**
+    ### Riesgos principales
 
 
-    - **Compresión de márgenes:** inflación de costos, competencia de precios o cambios
-    en la mezcla de productos podrían reducir el margen. AOIF asigna impacto alto
-    y probabilidad media.
+    | Riesgo | Impacto/probabilidad en AOIF o DDD | Qué observar |
 
-    - **Desaceleración del negocio:** menor crecimiento de ventas comparables, afluencia
-    o gasto por socio, o una reducción en renovaciones, podría debilitar el crecimiento.
-    AOIF asigna impacto alto y probabilidad media.
+    |---|---|---|
 
-    - **Ejecución de la expansión:** retrasos en aperturas internacionales reducirían
-    una fuente potencial de crecimiento.
+    | Presión sobre márgenes por precios, costos laborales, logística o mercancías
+    | Impacto alto; probabilidad media, según AOIF | Margen bruto y operativo, costos
+    de distribución y evolución de precios. |
 
-    - **Gasto financiero y cobertura de intereses:** DDD reporta una cobertura de
-    intereses de 0, por debajo del umbral de 2, pero no proporciona datos que permitan
-    verificar el indicador. Debe tratarse como una alerta no confirmada hasta contrastarla
-    con estados financieros.
+    | Menor crecimiento de miembros o caída en renovaciones | Impacto alto; probabilidad
+    media, según AOIF | Membresías, tasas de renovación y gasto por miembro. |
 
-    - **Dilución:** no hay datos suficientes para determinar la tasa de dilución de
-    acciones de los últimos tres años ni si la emisión de acciones ha erosionado el
-    valor por acción.
+    | Interrupciones en la cadena de suministro | Falsador identificado por DDD |
+    Disponibilidad de productos, continuidad operativa y costos de reposición. |
 
-    - **Valoración:** AOIF indica margen de seguridad insuficiente. Con múltiplos
-    reportados elevados, una desaceleración o una revisión a la baja de expectativas
-    podría afectar la cotización.
+    | Cobertura de intereses insuficiente | DDD informa un valor de 0 y marca `interest_coverage_below
+    (0 < 2.0)` | Verificar definición, numerador, denominador y período antes de inferir
+    tensión financiera. |
 
-    - **Calidad de los datos de FCF:** DDD atribuye alta generación de efectivo a
-    Costco, pero AOIF no dispone de series de flujo operativo, capex y FCF para calcular
-    una conversión verificable.
+    | Dilución de acciones | Riesgo potencial señalado por DDD | Historial de acciones
+    en circulación, compensación en acciones y recompras. |
 
 
-    **Contra-tesis.** La cotización podría incorporar ya buena parte del crecimiento
-    esperado. El análisis DDD señala que el precio de referencia de 1.051,59 USD estaba
-    por encima del extremo bajo del consenso y dentro de un rango amplio, lo que refleja
-    incertidumbre sobre el crecimiento y los márgenes. Esa observación depende de
-    datos de cotización y consenso incluidos en el input, sin fuente ni fecha de captura
-    independiente.
+    ### Contra-tesis
 
 
-    **Falsadores e indicadores a vigilar**
+    El caso bajista sostiene que una desaceleración del crecimiento de ingresos o
+    de miembros, junto con presión sobre márgenes, podría hacer difícil justificar
+    múltiplos elevados. AOIF reporta PER de 48,04 y EV/EBITDA de 31,47, pero no facilita
+    fecha ni contexto suficientes para establecer una valoración actual. DDD plantea
+    un escenario bajista con crecimiento de ingresos inferior al 5% anual y margen
+    bruto estancado cerca del 12%.
 
 
-    - Crecimiento de ingresos inferior al 3% anual o margen bruto por debajo del 11,5%:
-    supuestos del escenario bajista DDD.
-
-    - Reducción del margen bruto por aumentos de costos superiores al 0,5% anual:
-    condición de falsación del escenario base DDD.
-
-    - Apertura de al menos 10 almacenes nuevos en mercados clave en 2027: condición
-    que, según DDD, falsaría el escenario bajista; no es una previsión confirmada.
-
-    - Evidencia de que el FCF normalizado es sustancialmente inferior al reportado
-    o de que el gasto de intereses está subestimado.
-
-    - Una dilución accionaria elevada una vez obtenida la serie histórica correspondiente.
+    Los principales falsadores del caso alcista son una disminución en la retención
+    de miembros y las interrupciones de suministro. DDD también incluye como falsador
+    del escenario bajista un incremento sostenido del CAGR de ingresos superior al
+    7%; esa condición debe interpretarse junto con la definición y el período de la
+    métrica.
 
 
     ## 7. Catalizadores y Timeline
 
 
-    | Catalizador | Fecha esperada | Impacto potencial | Estado de la evidencia |
+    Las fuentes disponibles no especifican fechas de ejecución para los catalizadores.
+    Por tanto, el calendario es indeterminado.
+
+
+    | Catalizador | Fecha esperada | Impacto potencial | Evidencia disponible |
 
     |---|---|---|---|
 
-    | Expansión internacional, especialmente en Asia y Europa | Sin fecha concreta;
-    DDD la plantea como catalizador. El escenario contempla aperturas en 2027. | Más
-    almacenes podrían ampliar ingresos y reducir la dependencia de mercados maduros.
-    | Hipótesis; no se aportan planes corporativos, ubicaciones ni calendario confirmado.
-    |
+    | Apertura o expansión de membresías en mercados emergentes e internacionales
+    | Sin fecha proporcionada | Puede ampliar la base de miembros y contribuir al
+    crecimiento si la expansión genera adopción y retención sostenibles. | Catalizador
+    señalado por DDD; [Stock Analysis — estadísticas](https://stockanalysis.com/stocks/COST/statistics/),
+    2026-12-28. |
 
-    | Mejora de eficiencia en cadena de suministro | Sin fecha concreta | Podría elevar
-    el margen bruto desde el 12,64% reportado por DDD. | Hipótesis; no se aportan
-    objetivos cuantificados ni iniciativas específicas. |
-
-    | Seguimiento de ventas comparables, afluencia y gasto por socio | Continuo |
-    Permitiría evaluar la fortaleza de demanda y el crecimiento orgánico. | Indicadores
-    recomendados por AOIF; no se incluyen series. |
-
-    | Renovaciones e ingresos por cuotas de membresía | Continuo | La evolución de
-    renovaciones y cuotas ayudaría a medir la resiliencia del modelo. | Indicadores
-    recomendados por AOIF; no se proporcionan cifras. |
+    | Eficiencias operativas con posible efecto en margen bruto | Sin fecha proporcionada
+    | Podría compensar parcialmente presiones de costos, sujeto a competencia y ejecución.
+    | Catalizador señalado por DDD; [Stock Analysis — estadísticas](https://stockanalysis.com/stocks/COST/statistics/),
+    2026-12-28. |
 
 
-    Los escenarios DDD tienen fecha de análisis **2026-12-24** y horizonte **2027-12-24**.
-    No se aportan anuncios corporativos que confirmen fechas específicas para aperturas
-    u otros eventos.
+    El horizonte de los escenarios de DDD termina el **28 de diciembre de 2027**.
+    No se aportan eventos corporativos concretos con fecha dentro de ese horizonte.
 
 
     ## 8. Marco de Valoración
 
 
-    AOIF no pudo estimar de forma independiente un valor intrínseco con los datos
-    financieros proporcionados y califica el margen de seguridad como insuficiente.
-    Los múltiplos reportados —PER de 47,98 y EV/EBITDA de 31,2— sugieren que la valoración
-    depende de que se mantengan el crecimiento y la calidad operativa, pero faltan
-    fecha, referencias comparables y metodología para evaluar estos múltiplos en contexto.
+    ### Referencias disponibles
 
 
-    DDD aporta referencias de consenso y escenarios en USD para el horizonte del **24
-    de diciembre de 2027**:
+    DDD incluye un consenso en USD con estos valores:
 
 
-    | Referencia o escenario | Precio objetivo | Supuestos o interpretación recibida
-    |
+    | Referencia | Precio por acción |
 
-    |---|---:|---|
+    |---|---:|
 
-    | Extremo bajo del consenso | 770 USD | El mercado reflejaría retrasos de expansión
-    y compresión de margen. |
+    | Rango bajo | 770 |
 
-    | Escenario base / media del consenso | 1.119 USD | CAGR de ingresos del 8,7%
-    a tres años y margen bruto estable en torno al 12,6%. |
+    | Media | 1.119 |
 
-    | Extremo alto del consenso | 1.315 USD | DDD lo asocia potencialmente con expansión
-    internacional acelerada o mejora sustancial del margen bruto. |
+    | Rango alto | 1.315 |
+
+    | Precio de referencia citado | 1.053 |
 
 
-    El rango de consenso DDD fue identificado como **770–1.315 USD**, con media de
-    **1.119 USD**. La cotización de referencia reportada por DDD es **1.051,59 USD**,
-    pero no se proporciona fuente ni fecha de esa cotización. Estos valores son escenarios
-    recibidos, no una valoración independiente ni objetivos confirmados por la compañía.
+    Fuentes: [Stock Analysis — pronósticos](https://stockanalysis.com/stocks/cost/forecast/)
+    y [Yahoo Finance — COST](https://finance.yahoo.com/quote/COST/), ambas con fecha
+    indicada de 2026-12-28. Estas cifras son referencias suministradas, no una valoración
+    independiente ni una cotización actual confirmada.
 
 
-    **Sensibilidad cualitativa**
+    DDD presenta un escenario bajista de **770 USD** y uno base de **1.119 USD** para
+    el 28 de diciembre de 2027. El escenario base presupone un CAGR de ingresos de
+    aproximadamente 8,8% y una conversión de FCF superior al 95%; la conversión no
+    está verificada con una serie histórica en los inputs. El escenario bajista asume
+    crecimiento de ingresos inferior al 5% anual y margen bruto cercano al 12%. No
+    se proporciona un escenario alcista cuantificado dentro del análisis entregado.
 
 
-    - Menor crecimiento de ingresos y margen bruto inferior al 11,5% acercarían el
-    resultado al escenario bajista.
+    AOIF señala que su margen de seguridad es insuficiente y que no puede estimar
+    de forma independiente el valor intrínseco con la información disponible. También
+    califica como elevados los múltiplos informados, pero faltan fecha, precio de
+    referencia y detalles de los flujos de caja.
 
-    - Crecimiento cercano al supuesto base y estabilidad del margen bruto en torno
-    al 12,6% serían coherentes con el escenario base recibido.
 
-    - Expansión internacional más rápida o mejora sustancial del margen podrían apoyar
-    un resultado superior, aunque no hay una estimación cuantificada del efecto.
+    ### Enfoque y sensibilidad
 
-    - La tesis sería más vulnerable si el gasto de intereses está subestimado o si
-    el FCF sostenible es inferior al indicado.
+
+    Para un minorista de membresía y márgenes estrechos, una valoración debería contrastar
+    generación normalizada de efectivo y crecimiento con los supuestos de retención
+    de miembros, ventas comparables, márgenes y necesidades de capital. Con la información
+    actual, no es posible construir una sensibilidad cuantitativa fiable.
+
+
+    Las variables que más podrían modificar la valoración son:
+
+
+    - **Crecimiento de ingresos y miembros:** una desaceleración acercaría el resultado
+    al escenario bajista; una expansión internacional rentable podría sostener un
+    resultado superior.
+
+    - **Márgenes:** costos laborales, logística y mercancías pueden reducirlos; eficiencias
+    pueden compensar parte de esa presión.
+
+    - **Conversión de FCF:** es un supuesto importante del escenario base, pero su
+    historial no está documentado en los inputs.
+
+    - **Múltiplos de valoración:** los valores de PER y EV/EBITDA facilitados carecen
+    de fecha y contexto suficientes para concluir si representan la valoración vigente.
 
 
     ## 9. Preguntas Abiertas y Agenda de Investigación
 
 
-    1. ¿Cuál ha sido la dilución neta de acciones en cada uno de los últimos tres
-    años, y cómo se compara con el crecimiento del beneficio y del FCF por acción?
+    1. ¿Cuál es la tasa histórica de dilución de acciones y cómo han evolucionado
+    las acciones en circulación?
 
-    2. ¿Qué nivel de gasto de intereses se espera en 2027 y cuál es la cobertura calculada
-    con datos financieros verificables? La cifra reportada de cobertura de 0 requiere
-    aclaración.
+    2. ¿Qué período y definición corresponden al crecimiento de ingresos de 11,14%,
+    al margen operativo de 3,75% y al ROIC de 58,59%?
 
-    3. ¿Cuál es el FCF normalizado, con series separadas de flujo de caja operativo
-    y capex? ¿Es reproducible la cifra de 9.500 millones USD atribuida por DDD?
+    3. ¿Cuál es la serie histórica de flujo de caja libre y cuál ha sido su conversión
+    respecto al ingreso neto o al flujo operativo?
 
-    4. ¿A qué períodos corresponden el crecimiento de ingresos del 11,14%, el margen
-    operativo del 3,75% y el ROIC del 58,59% reportados por AOIF?
+    4. ¿Cómo se calculó el FCF yield de 0 y qué período y cotización se usaron?
 
-    5. ¿Cuál es la tasa de renovación de membresías y cómo evolucionan las cuotas
-    como proporción de ingresos y beneficios?
+    5. ¿Qué datos sustentan la cobertura de intereses reportada como 0? ¿Se trata
+    de un problema de datos o de un indicador real?
 
-    6. ¿Qué crecimiento muestran las ventas comparables, la afluencia y el gasto por
-    socio, y cómo varían por geografía?
+    6. ¿Cuáles son la tasa de renovación de membresías, el crecimiento de miembros
+    y el gasto por miembro por geografía?
 
-    7. ¿Qué aperturas internacionales están planificadas, en qué mercados y con qué
-    calendario? ¿Existe respaldo para el supuesto de al menos 10 aperturas en mercados
-    clave en 2027?
+    7. ¿Qué inversión y retornos se esperan de la expansión internacional y de la
+    apertura de nuevos almacenes?
 
-    8. ¿Cuál es la composición de deuda bruta, caja y vencimientos, y cómo se calcula
-    la deuda neta negativa indicada por DDD?
+    8. ¿Cuál es la composición actual de deuda, caja y vencimientos? ¿Qué evidencia
+    respalda la posición neta de efectivo?
 
-    9. ¿Qué evidencia sustenta la mejora potencial del margen bruto y cuáles son sus
-    principales sensibilidades a inflación, mezcla de productos y costos logísticos?
+    9. ¿Cuáles son los datos actuales de propiedad de insiders, compensación ejecutiva,
+    composición e independencia del consejo?
 
-    10. ¿Qué datos de remuneración, propiedad de insiders y composición del board
-    respaldan las evaluaciones de alineamiento moderado y calidad de management buena?
+    10. ¿Qué fecha y metodología corresponden a los múltiplos PER 48,04 y EV/EBITDA
+    31,47?
 
+    11. ¿Qué evidencia primaria respalda el margen bruto aproximado de 12,6%, el CAGR
+    de ingresos de 8,8% y la conversión de FCF cercana al 97%?
 
-    **Fuentes y límites del material recibido:** el enlace explícito disponible es
-    [Stock Analysis — estadísticas de COST](https://stockanalysis.com/stocks/COST/statistics/),
-    con período de referencia indicado como **2026-11-22** en la investigación de
-    ratios. AOIF no incluye citas ni fechas para sus métricas; los escenarios DDD
-    consignan fecha de análisis **2026-12-24**, pero sus fuentes específicas aparecen
-    vacías. No se han añadido datos externos.
+    12. ¿Cómo se comparan la retención, los precios, los márgenes y la expansión de
+    Costco con competidores como [[WMT]] y [[TGT]]?
 
 
     ---
@@ -703,7 +716,7 @@ research_input_snapshot:
     "https://stockanalysis.com/stocks/cost/financials/", "unit": "percentage_points"},
     "yfinance": {"currency": null, "period_end_date": "2026-08-30", "period_type":
     "PROVIDER_REPORTED_UNSPECIFIED", "unit": "percentage_points"}}, "unit": "percentage_points",
-    "values": {"stockanalysis.com": 10.14}}}, "observed_at": "2026-12-25T17:27:58.176165+00:00",
+    "values": {"stockanalysis.com": 10.14}}}, "observed_at": "2026-12-29T18:27:01.038862+00:00",
     "period_end": "2026-11-22", "sources_used": ["stockanalysis.com", "yfinance"]}'
   geography: ''
   insider_ownership: 0
@@ -724,7 +737,7 @@ research_input_snapshot:
 
 
     Evento disparador validado para revisar: {"event_id": "f7ca87cb2f8185976f5309a50cc5d9f2a801002c2c24c11ab745e39b82af1a5f",
-    "event_type": "quarterly_results", "observed_at": "2026-12-25T17:28:06.508677+00:00",
+    "event_type": "quarterly_results", "observed_at": "2026-12-29T18:27:12.402200+00:00",
     "occurred_at": "2026-12-10", "source_name": "Yahoo Finance earnings calendar via
     yfinance", "source_url": "https://finance.yahoo.com/calendar/earnings/?symbol=COST",
     "summary": "El calendario de resultados indica la fecha 2026-12-10. La fecha no
@@ -734,14 +747,14 @@ research_input_snapshot:
   revenue_growth: 11.14
   roic: 58.59
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    1315.0, "low": 770.0, "mean": 1119.24, "median": 1119.24, "observed_at": "2026-12-25T14:28:51.320055-03:00",
-    "sources": [{"as_of_date": "2026-12-25", "name": "stockanalysis", "observed_at":
-    "2026-12-25T14:28:51.320055-03:00", "observed_date": "2026-12-25", "target_price":
+    1315.0, "low": 770.0, "mean": 1119.24, "median": 1119.24, "observed_at": "2026-12-29T15:27:53.314833-03:00",
+    "sources": [{"as_of_date": "2026-12-29", "name": "stockanalysis", "observed_at":
+    "2026-12-29T15:27:53.314833-03:00", "observed_date": "2026-12-29", "target_price":
     1119.0, "url": "https://stockanalysis.com/stocks/cost/forecast/"}, {"as_of_date":
-    "2026-12-25", "name": "yfinance", "observed_at": "2026-12-25T14:28:51.320055-03:00",
-    "observed_date": "2026-12-25", "target_price": 1119.4722, "url": "https://finance.yahoo.com/quote/COST/"}]},
-    "current_quote": {"as_of_date": "2026-12-24", "currency": "USD", "price": 1051.81005859375,
-    "sources": [{"as_of_date": "2026-12-24", "name": "yfinance", "url": "https://finance.yahoo.com/quote/COST/"}]}}'
+    "2026-12-29", "name": "yfinance", "observed_at": "2026-12-29T15:27:53.314833-03:00",
+    "observed_date": "2026-12-29", "target_price": 1119.4722, "url": "https://finance.yahoo.com/quote/COST/"}]},
+    "current_quote": {"as_of_date": "2026-12-29", "currency": "USD", "price": 1055.9150390625,
+    "sources": [{"as_of_date": "2026-12-29", "name": "yfinance", "url": "https://finance.yahoo.com/quote/COST/"}]}}'
   sector: Consumer Defensive
   ticker: COST
 research_trigger:
@@ -749,7 +762,7 @@ research_trigger:
   event_evidence:
     event_id: f7ca87cb2f8185976f5309a50cc5d9f2a801002c2c24c11ab745e39b82af1a5f
     event_type: quarterly_results
-    observed_at: '2026-12-25T17:28:06.508677+00:00'
+    observed_at: '2026-12-29T18:27:12.402200+00:00'
     occurred_at: '2026-12-10'
     source_name: Yahoo Finance earnings calendar via yfinance
     source_url: https://finance.yahoo.com/calendar/earnings/?symbol=COST
@@ -759,77 +772,72 @@ research_trigger:
     ticker: COST
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: ce722dc8d855cf777b9c181584f7812427163219570a013564ce8ee5727a59e1
+    sha256: 0b491bf40eb69f68e7534fbb60d9e819da89c681a348ee0dbecdc6cd06163a90
   strategy_id: COMPOUNDER
   strategy_version: positive_fundamentals_v1
   trigger_type: quarterly_results
-  triggered_at: '2026-12-25T14:28:59.316780-03:00'
-resumen_ejecutivo: Costco combina un modelo de membresía de alta retención con una
-  cadena de suministro eficiente y precios bajos, generando flujos de caja libres
-  consistentes y crecimiento de ingresos de doble dígito. El mercado parece descontar
-  parcialmente la capacidad de elevar tarifas y expandir la red internacional, creando
-  una oportunidad de upside moderado. Los riesgos principales son la desaceleración
-  del consumo y la competencia en e‑commerce, pero el moat y la disciplina de gestión
-  mitigan dichos riesgos.
+  triggered_at: '2026-12-29T15:28:00.974066-03:00'
+resumen_ejecutivo: Costco combina un modelo de membresía de alta retención, escala
+  operativa y disciplina de costos que le otorgan un moat durable. Genera fuerte flujo
+  de caja libre y mantiene crecimiento de ingresos de doble dígito. La valoración
+  actual está ligeramente por debajo del consenso, lo que sugiere una posible oportunidad
+  de upside moderado, especialmente si se materializan aumentos de tarifas y expansión
+  internacional.
 risk_flags: []
 scenario_analysis:
-  as_of_date: '2026-12-25'
+  as_of_date: '2026-12-29'
   currency: USD
-  horizon_date: '2027-12-25'
+  horizon_date: '2027-12-29'
   scenarios:
   - falsifiers:
-    - Renovación de membresías > 90% en EE.UU.
-    - Crecimiento de ingresos > 5% anual sostenido.
-    - Márgenes operativos se mantienen > 3.5%.
+    - Publicación de resultados con crecimiento de ingresos > 8% anual
+    - Anuncio de aumento de tarifas de membresía
+    - Mejora de márgenes operativos por encima del 4%
     id: BEAR
     key_assumptions:
-    - Crecimiento de ingresos < 3% anual durante 12 meses.
-    - Renovación de membresías EE.UU. < 85%.
-    - Márgenes operativos caen a 2%.
-    rationale: El mercado experimenta una desaceleración del consumo, la renovación
-      de membresías cae por debajo del 85% y la expansión internacional se retrasa.
-      Los márgenes operativos se comprimen al 2% y el crecimiento de ingresos se reduce
-      al 3% anual, limitando el flujo de caja libre.
+    - Crecimiento de ingresos < 5% anual
+    - Márgenes operativos se reducen por debajo del 3%
+    - No se implementan aumentos de tarifas de membresía
+    rationale: El precio cae al extremo inferior del rango de objetivos de analistas,
+      reflejando una posible desaceleración del crecimiento de ingresos y presión
+      de costos que reduzca los márgenes y limite la capacidad de aumentar tarifas
+      de membresía.
     sources:
-    - as_of_date: '2026-12-24'
+    - as_of_date: '2026-12-29'
+      name: stockanalysis.com
+      url: https://stockanalysis.com/stocks/cost/forecast/
+    - as_of_date: '2026-12-29'
       name: yfinance
       url: https://finance.yahoo.com/quote/COST/
-    - as_of_date: '2026-12-25'
-      name: stockanalysis
-      url: https://stockanalysis.com/stocks/cost/forecast
     target_price: 770
   - falsifiers:
-    - Tarifa de membresía no se incrementa o se retrasa >12 meses.
-    - Menos de 5 nuevas tiendas abiertas en 24 meses.
-    - Crecimiento de ingresos < 8% anual.
-    - Margen operativo se mantiene bajo 4%.
+    - Retraso o cancelación de aumentos de tarifas de membresía
+    - Resultados trimestrales con crecimiento de ingresos < 8% anual
+    - Problemas regulatorios que limiten la expansión internacional
     id: BULL
     key_assumptions:
-    - Incremento de tarifa de membresía del 5% en 2025.
-    - Apertura de al menos 12 nuevas tiendas internacionales en 24 meses.
-    - Crecimiento de ingresos del 12% anual.
-    - Margen operativo mejora a 5%.
-    rationale: Costco implementa un aumento del 5% en la tarifa de membresía en EE.UU.,
-      abre 12 nuevas tiendas internacionales y mejora su plataforma de comercio electrónico,
-      elevando el margen operativo al 5% y manteniendo un crecimiento de ingresos
-      del 12% anual. El flujo de caja libre supera los 12 B USD, impulsando una revaluación
-      múltiple.
+    - Incremento de tarifas de membresía en EE.UU. y Canadá en 2027
+    - Apertura de al menos 12 nuevas tiendas internacionales en 24 meses
+    - Crecimiento de ingresos > 12% anual
+    rationale: El precio alcanza el extremo superior del rango de objetivos, impulsado
+      por exitosos aumentos de tarifas de membresía, expansión internacional acelerada
+      y mayor participación de e‑commerce que eleve los márgenes.
     sources:
-    - as_of_date: '2026-12-24'
+    - as_of_date: '2026-12-29'
+      name: stockanalysis.com
+      url: https://stockanalysis.com/stocks/cost/forecast/
+    - as_of_date: '2026-12-29'
       name: yfinance
       url: https://finance.yahoo.com/quote/COST/
-    - as_of_date: '2026-12-25'
-      name: stockanalysis
-      url: https://stockanalysis.com/stocks/cost/forecast
     target_price: 1315
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 84
+score_general: 85
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-12-25T14:28:51.320055-03:00'
+  calculado_at: '2026-12-29T15:27:53.314833-03:00'
   fuentes:
     stockanalysis: 1119.0
     yfinance: 1119.4722
@@ -837,23 +845,22 @@ target_consensus:
   n_fuentes: 2
   promedio: 1119.24
   source_references:
-  - as_of_date: '2026-12-25'
+  - as_of_date: '2026-12-29'
     name: stockanalysis
-    observed_at: '2026-12-25T14:28:51.320055-03:00'
-    observed_date: '2026-12-25'
+    observed_at: '2026-12-29T15:27:53.314833-03:00'
+    observed_date: '2026-12-29'
     target_price: 1119.0
     url: https://stockanalysis.com/stocks/cost/forecast/
-  - as_of_date: '2026-12-25'
+  - as_of_date: '2026-12-29'
     name: yfinance
-    observed_at: '2026-12-25T14:28:51.320055-03:00'
-    observed_date: '2026-12-25'
+    observed_at: '2026-12-29T15:27:53.314833-03:00'
+    observed_date: '2026-12-29'
     target_price: 1119.4722
     url: https://finance.yahoo.com/quote/COST/
   target_high: 1315.0
   target_low: 770.0
-tesis_inversion: Costco está subvalorado porque el mercado no ha incorporado plenamente
-  el potencial de aumentos de tarifas de membresía y la expansión internacional, lo
-  que debería traducirse en mayor flujo de caja libre y múltiplos de valoración más
-  altos.
+tesis_inversion: Mantener posición y considerar aumento de exposición; la combinación
+  de flujo de caja libre robusto, crecimiento de ingresos y potencial de aumentos
+  de tarifas de membresía sugiere upside moderado frente al precio actual.
 ticker: COST
 version: '3.0'
