@@ -1,0 +1,1 @@
+> **Alcance y calidad de evidencia:** Esta entrada consolida los datos suministrados en DDD y AOIF. Las cifras y estimaciones no verificadas de forma independiente se identifican como tales. Las referencias disponibles apuntan principalmente a datos de mercado con fecha de consulta del 28 de diciembre de 2026.
