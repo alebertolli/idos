@@ -1,1 +1,3 @@
-> **Alcance y calidad de evidencia:** Esta entrada consolida los datos suministrados en DDD y AOIF. Las cifras y estimaciones no verificadas de forma independiente se identifican como tales. Las referencias disponibles apuntan principalmente a datos de mercado con fecha de consulta del 28 de diciembre de 2026.
+> **Alcance y calidad de evidencia:** Esta entrada sintetiza los datos incluidos en los análisis DDD y AOIF. No se proporcionaron fuentes primarias, enlaces ni fechas de referencia para la mayoría de las métricas; por ello, deben tratarse como cifras reportadas por los análisis, no como datos verificados independientemente. La fecha de escenario disponible es **29 de diciembre de 2026**, con horizonte al **29 de diciembre de 2027**. Se distinguen los datos aportados de las inferencias y preguntas pendientes.
+
+**Compañías relacionadas:** [[WMT]], [[TGT]], [[SYY]], [[PG]], [[CL]], [[KMB]], [[KO]], [[MDLZ]], [[FMX]], [[ABEV]], [[DEO]], [[MO]], [[PM]].
