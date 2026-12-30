@@ -2,72 +2,34 @@
   "total": 1,
   "processed": [
     {
-      "opp_id": "OPP-20261023-042",
+      "opp_id": "OPP-MB-COST",
       "ticker": "COST",
-      "status": "completed",
-      "score": 84,
+      "status": "quality_failed",
+      "score": 79,
       "reason": "configured event trigger: quarterly_results (status=UNDER_RESEARCH)",
-      "errors": []
+      "errors": [
+        "Scenario validation status: invalid_pending_revision"
+      ]
     }
   ],
   "skipped": [],
-  "assessments": [
+  "assessments": [],
+  "errors": [
     {
       "ticker": "COST",
-      "opp_id": "OPP-20261023-042",
-      "status": "completed",
-      "conviction_score": 55,
-      "recommendation": "BLOCKED",
-      "board_approved": false,
-      "decision_type": null,
-      "decision_id": null,
-      "automatic_block_reason": "authorization_rules_not_all_passed",
-      "assessments": {
-        "BusinessAssessmentEngine": 56,
-        "ValuationAssessmentEngine": 50,
-        "RecoveryAssessmentEngine": 59,
-        "RiskAssessmentEngine": 60,
-        "PortfolioAssessmentEngine": 50
-      },
-      "rules_passed": [
-        "RULE-003",
-        "RULE-004",
-        "RULE-010"
-      ],
-      "rules_failed": [
-        "RULE-001",
-        "RULE-005",
-        "RULE-008"
-      ],
-      "rules_details": {
-        "RULE-001": "Business quality: 56/70",
-        "RULE-003": "Rerating: 59/50",
-        "RULE-004": "Risk: 60/50",
-        "RULE-005": "Conviction: 55/65",
-        "RULE-008": "B/R 0.9:1 \u274c (Bull +25.2% / Bear -26.7%)",
-        "RULE-010": "Fuente y fecha de corte verificadas; cobertura 5/5"
-      },
-      "data_quality": "good",
-      "financial_data_quality": {
-        "status": "good",
-        "core_metric_coverage": "5/5",
-        "missing_core_metrics": [],
-        "source": "stockanalysis.com",
-        "as_of_date": "2026-11-22",
-        "as_of_basis": "period_end_date",
-        "as_of_date_source": "stockanalysis.com",
-        "missing_provenance": [],
-        "conflicting_core_metrics": [],
-        "unreconciled_core_metrics": []
-      }
+      "opp_id": "OPP-MB-COST",
+      "status": "quality_failed",
+      "error": "Scenario validation status: invalid_pending_revision",
+      "errors": [
+        "Scenario validation status: invalid_pending_revision"
+      ]
     }
   ],
-  "errors": [],
-  "status": "partial_deferred",
+  "status": "failed",
   "deferred_count": 1,
   "quarantined_count": 17,
   "capacity_failure": null,
-  "event_type": "quarterly-results",
-  "force": true,
+  "event_type": "monthly",
+  "force": false,
   "stale_days_threshold": 30
 }
