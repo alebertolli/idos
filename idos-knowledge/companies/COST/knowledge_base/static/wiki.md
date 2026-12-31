@@ -1,167 +1,141 @@
 # COST — Costco Wholesale Corporation
 
-> **Alcance y calidad de evidencia:** Entrada basada exclusivamente en los análisis DDD y AOIF proporcionados. Las cifras se presentan como datos reportados por esos análisis, no como verificación independiente. Cuando hay inconsistencias, datos incompletos o supuestos de escenario, se identifican explícitamente. La fuente cuantitativa citada en DDD es [Stock Analysis — estadísticas de COST](https://stockanalysis.com/stocks/COST/statistics/).
+> **Alcance y calidad de evidencia:** Esta entrada se basa exclusivamente en los paquetes de investigación DDD y AOIF proporcionados y en el contenido de la wiki existente. No se incorporan datos externos. Las cifras y evaluaciones se presentan como reportadas por esos paquetes, no como verificadas independientemente. DDD señala limitaciones de trazabilidad para algunas métricas: aunque menciona Stock Analysis, los registros de varios ratios no incluyen fuentes adjuntas. Las inferencias y preguntas pendientes se distinguen de los hechos reportados.
 
 ## 1. Visión General de la Compañía
 
-Costco opera almacenes minoristas de membresía con surtido amplio y alta rotación. Su propuesta combina precios competitivos, compras de volumen y una oferta dirigida tanto a hogares como a pequeñas empresas y otros clientes comerciales.
+Costco opera almacenes de membresía de alto volumen y bajo margen. Su modelo combina la venta de mercancía con el cobro de cuotas recurrentes a sus miembros. Según AOIF, compra mercancía directamente a proveedores y utiliza su escala de compra y su red de almacenes para vender una amplia selección de productos.
 
-La cadena de valor descrita en AOIF consiste en adquirir productos directamente de fabricantes y proveedores, concentrar compras para obtener escala y distribuirlos mediante una red internacional. El surtido mencionado incluye abarrotes y productos secos, bebidas, tabaco, electrónica, electrodomésticos, artículos para el hogar, ropa, muebles, juguetes y productos estacionales.
+Las categorías mencionadas en el paquete incluyen abarrotes secos, bebidas, licores y tabaco, además de productos frescos como carne, frutas, verduras, deli y panadería. Atiende a hogares y consumidores individuales, así como a pequeñas empresas y otros clientes comerciales.
 
-- **Sector:** comercio minorista de alimentos y mercancía general, con modelo de almacenes de membresía.
-- **Geografía:** opera una red internacional. El análisis DDD identifica la expansión en Asia-Pacífico como posible catalizador, sin aportar calendario ni detalle geográfico verificable.
-- **Clientes:** hogares que buscan precios competitivos y compras de volumen; pequeñas empresas y otros clientes comerciales.
-- **Modelo económico:** atraer y retener socios mediante valor percibido, escala, eficiencia operativa y una combinación de productos de alta rotación.
+El negocio se enmarca en el comercio minorista de alimentos y mercancía general. Los materiales describen una operación internacional, pero no aportan un desglose de ingresos, miembros o ubicaciones por geografía.
 
-Entre las compañías relacionadas por sector o exposición a consumo y comercio minorista figuran [[WMT]] y [[TGT]]. Otras compañías listadas en la misma industria o sector en la wiki existente incluyen [[SYY]], [[CL]], [[PG]] y [[KO]].
+**Compañías relacionadas:** por exposición a comercio minorista, productos de consumo o distribución de alimentos, la wiki identifica [[WMT]], [[TGT]] y [[SYY]], entre otras. La relación es sectorial; los paquetes no ofrecen una comparación financiera directa.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
 ### Drivers de ingresos
 
-Los análisis apuntan a los siguientes impulsores:
+El modelo descrito tiene dos componentes principales:
 
-1. **Ventas de mercancía:** volumen y mezcla de productos vendidos en los almacenes.
-2. **Membresías:** renovación y crecimiento de socios; el aumento de tarifas se plantea como posible catalizador, pero no se proporciona una fecha ni un importe.
-3. **Expansión de tiendas:** la apertura de almacenes, especialmente en mercados de Asia-Pacífico, se identifica como una oportunidad potencial.
-4. **Escala y rotación:** la concentración de compras y una elevada rotación pueden respaldar precios competitivos y eficiencia operativa.
+- **Venta de mercancía:** depende del volumen, la selección de productos, el tráfico, el gasto por visita y la productividad de los almacenes.
+- **Cuotas de membresía:** constituyen una fuente recurrente de ingresos, vinculada a la captación y retención de miembros.
 
-Los materiales no incluyen series verificables de ventas comparables, altas y bajas de miembros, tasas de renovación o aperturas por mercado. Esos datos son necesarios para atribuir el crecimiento a sus componentes.
+AOIF identifica como posibles fuentes de ventaja la escala de compra, la percepción de valor, la lealtad y recurrencia de los miembros, la rotación de inventario y la eficiencia de la red. El paquete, sin embargo, no cuantifica cuánto aporta cada factor al crecimiento ni cómo varían por mercado.
 
-### Moat y posición competitiva
+### Moat y competencia
 
-AOIF califica la amplitud del moat como **amplia** y la posición competitiva como **líder**. La ventaja descrita se apoya en:
+AOIF califica la amplitud del moat como **amplia** y la posición competitiva como **líder**. Son valoraciones cualitativas del análisis, no resultados demostrados por una serie de datos comparativos en los materiales disponibles.
 
-- escala de compra y distribución;
-- membresías recurrentes y fidelidad de los socios;
-- alta rotación de inventario;
-- reputación de valor y precios competitivos;
-- eficiencia logística y operativa.
-
-Estas son conclusiones del análisis AOIF; los inputs no aportan comparaciones cuantitativas con competidores que permitan medir la magnitud o durabilidad de cada ventaja. La dinámica de la industria se caracteriza en AOIF como competitiva y de márgenes estrechos. Entre los pares de consumo y comercio minorista incluidos en la wiki están [[WMT]], [[TGT]] y [[SYY]].
+La industria se describe como competitiva, sensible al precio y de márgenes reducidos. Costco podría competir mediante escala, propuesta de valor y recurrencia de membresías; también está expuesta a que otros operadores presionen precios, tráfico y renovaciones. Entre las compañías de la wiki con exposición relacionada figuran [[WMT]], [[TGT]] y [[SYY]].
 
 ## 3. Perfil Financiero
 
-Las métricas siguientes proceden de los análisis suministrados y no se han conciliado con estados financieros u otras fuentes independientes.
+Las cifras siguientes proceden de los paquetes proporcionados. No se aportaron estados financieros ni series comparables que permitan validarlas independientemente.
 
-| Métrica | Valor reportado | Contexto y limitaciones |
-|---|---:|---|
-| Crecimiento de ingresos | 11,14% | AOIF lo reporta, pero el input no especifica periodo ni metodología. |
-| CAGR de ingresos a 3 años | No disponible | DDD indica que no pudo calcularse por falta de referencias explícitas a los inputs de evidencia. |
-| CAGR de ingresos usado en el escenario base | 7,5%–8,0% | Supuesto del escenario, no métrica verificada. |
-| Margen bruto | ~12,6% | Descrito por DDD como estable; no se proporciona serie ni periodo. |
-| Margen operativo | 3,75% | Dato reportado por AOIF; periodo no indicado. |
-| ROIC | 58,59% | Dato reportado por AOIF; periodo y cálculo no especificados. |
-| Crecimiento de FCF | 5,14% | DDD lo marca como reportado para TTM. No se aporta la serie subyacente. |
-| Conversión de FCF | ~97% | Supuesto del escenario base; AOIF aclara que no hay cifras suficientes para calcularla. |
-| FCF yield | 0 | Valor aportado por AOIF; su significado y datos de cálculo no están aclarados. |
-| EV/EBITDA | 31,31 | Dato aportado por AOIF; fecha y base de cálculo no especificadas. |
-| PER | 47,93 | Dato aportado por AOIF; fecha y base de cálculo no especificadas. |
-| Cobertura de intereses | 0, señal de alerta DDD | DDD la clasifica como inferior al umbral de 2,0. Debe verificarse: no se aportan los componentes y podría reflejar datos incompletos o una anomalía. |
+| Métrica | Valor reportado | Período / referencia | Fuente y limitaciones |
+|---|---:|---|---|
+| Ingresos | USD 303,154 millones | FY 2026 | DDD; dato reportado, sin enlace de evidencia asociado en el registro de la métrica |
+| Ingresos | USD 275,235 millones | FY 2025 | DDD; dato reportado, sin enlace de evidencia asociado en el registro de la métrica |
+| FCF | USD 9,382 millones | FY 2026 | DDD; dato reportado, sin enlace de evidencia asociado en el registro de la métrica |
+| FCF | USD 7,837 millones | FY 2025 | DDD; dato reportado, sin enlace de evidencia asociado en el registro de la métrica |
+| Margen bruto | 12.77% | FY 2026 | DDD; el paquete también reporta 12.42% para FY 2023 |
+| Crecimiento de ingresos | 11.14% | Indicador proporcionado a AOIF | No se especifica en el paquete una metodología o período comparable |
+| Margen operativo | 3.75% | Indicador proporcionado a AOIF | Sin serie histórica adjunta |
+| ROIC | 58.59% | Indicador proporcionado a AOIF | Sin desglose de cálculo ni serie histórica adjunta |
+| Current ratio | 0.83 | TTM, cierre 2026-11-22 | DDD; supera el umbral configurado de 0.5. Fuente indicada: [Stock Analysis](https://stockanalysis.com/stocks/COST/statistics/) |
+| PER | 47.7 | Referencia indicada por AOIF | Fecha y precio de referencia no verificables en el paquete |
+| EV/EBITDA | 31.42 | Referencia indicada por AOIF | Fecha y metodología de cálculo no especificadas |
+| FCF yield | 0% | Referencia indicada por AOIF | Sin precio, fecha o cálculo verificable |
 
-### Tendencia y estructura de capital
+DDD informa que los ingresos y el FCF aumentaron entre FY 2025 y FY 2026. Esto describe el cambio histórico reportado, pero no demuestra que el crecimiento vaya a continuar. La serie de margen bruto citada varía de 12.42% en FY 2023 a 12.77% en FY 2026; por sí sola no prueba una mejora estructural de rentabilidad.
 
-- DDD describe el margen bruto como estable y la generación de efectivo como alta, además de señalar un balance neto positivo. No se incluyen cifras que permitan cuantificar el efectivo, la deuda o el FCF.
-- AOIF considera estable la tendencia financiera y observa que el margen operativo reducido es coherente con un modelo de precios bajos y alto volumen.
-- No se proporcionan datos verificables de deuda neta, vencimientos, flujo de caja operativo, capex ni número de acciones.
-- DDD marca la información de dilución interanual como no disponible; por tanto, no permite evaluar la evolución de las acciones en circulación.
+La conversión de utilidades a FCF no pudo evaluarse con AOIF. DDD tampoco pudo calcular el CAGR de ingresos a tres años ni el crecimiento porcentual del FCF con trazabilidad suficiente en sus registros de ratios.
+
+**Estructura de capital y dilución:** no se aportan datos suficientes para evaluar deuda, vencimientos, acciones diluidas o cambios en el número de acciones. DDD indica que la dilución interanual no es evaluable por falta de una serie comparable.
 
 ## 4. Management y Gobierno Corporativo
 
-AOIF califica la calidad del management como **buena**, la asignación de capital como **creadora de valor** y el alineamiento de insiders como **moderado**. La justificación disponible es cualitativa: la estrategia de precios y membresías se considera coherente con la propuesta de valor.
+AOIF asigna calificaciones cualitativas provisionales de **buena** para la calidad del management, **crea valor** para la asignación de capital y **moderado** para el alineamiento de insiders.
 
-Los inputs no incluyen nombres o trayectoria de ejecutivos, composición del consejo, independencia de sus miembros, remuneración, participación accionaria de insiders ni métricas de retorno sobre inversiones de capital. Estas valoraciones deben tratarse como conclusiones del análisis AOIF, no como una evaluación contrastada de gobierno corporativo.
+Estas valoraciones no vienen acompañadas de información sobre compensación, tenencia accionaria de insiders, transacciones de directivos, composición del board ni historial detallado de decisiones de capital. Por tanto, no es posible corroborar el alineamiento, la independencia del consejo o la calidad de la asignación de capital con los materiales disponibles.
 
 ## 5. Tesis de Inversión
 
-### Caso alcista
+La tesis a investigar es si la escala de compra, la propuesta de valor, la recurrencia de las membresías y la red de almacenes permiten sostener el crecimiento de ventas y caja sin deteriorar la rentabilidad.
 
-- **Propuesta de valor respaldada por escala:** la combinación de compras concentradas, eficiencia y precios competitivos podría sostener la preferencia de los socios en una industria de márgenes estrechos. (AOIF)
-- **Membresías y fidelidad:** los ingresos recurrentes por membresía y la retención de socios se señalan como elementos centrales del modelo. El input no proporciona tasas de renovación para medirlos.
-- **Crecimiento y efectivo:** AOIF reporta crecimiento de ingresos de 11,14%; DDD registra un crecimiento de FCF TTM de 5,14%. Son cifras con periodos y bases distintas o no especificadas, por lo que no deben interpretarse como una serie homogénea.
-- **Expansión internacional:** la expansión de almacenes en Asia-Pacífico podría ampliar la base de ventas y membresías, aunque no se detallan calendario, inversión ni rentabilidad esperada.
-- **Mejora potencial de ingresos por socio:** DDD identifica un aumento de tarifas de membresía como catalizador posible, sujeto a retención y percepción de valor.
+**Elementos de respaldo reportados:**
 
-La tesis depende de que Costco mantenga el crecimiento y la propuesta de precios sin deteriorar la fidelidad ni los márgenes. DDD sostiene que el consenso podría subestimar esa capacidad, pero esta interpretación no queda demostrada por los datos incluidos.
+- DDD reporta ingresos de USD 303,154 millones en FY 2026 frente a USD 275,235 millones en FY 2025.
+- DDD reporta FCF de USD 9,382 millones en FY 2026 frente a USD 7,837 millones en FY 2025.
+- AOIF describe un modelo que combina ventas de mercancía y cuotas recurrentes, con escala de compra y rotación de inventario como posibles fuentes de ventaja.
+- AOIF caracteriza la posición competitiva como líder y el moat como amplio. Estas son evaluaciones cualitativas y requieren validación con datos operativos y comparativos.
+
+**Lectura:** los datos reportados son compatibles con una operación de gran escala que ha aumentado ingresos y FCF en los períodos citados. No bastan para establecer la sostenibilidad del crecimiento, la rentabilidad incremental de la reinversión ni el valor intrínseco de la acción.
 
 ## 6. Riesgos y Contra-Tesis
 
 ### Riesgos principales
 
-| Riesgo | Descripción y evidencia |
-|---|---|
-| Competencia y presión sobre márgenes | AOIF identifica riesgo alto de que la competencia limite el crecimiento de ventas o erosione márgenes. |
-| Costos de operación y mercancía | AOIF señala que aumentos en mercancía, transporte, salarios o energía podrían no trasladarse íntegramente sin afectar la percepción de valor. |
-| Desaceleración económica | DDD señala una recesión prolongada que reduzca el gasto discrecional como falsador de la tesis. |
-| Expansión internacional | Regulaciones que limiten la expansión se identifican como posible falsador en DDD. |
-| Cobertura de intereses | DDD reporta un valor de 0 frente a un umbral de 2,0. Requiere verificación antes de tratarlo como riesgo financiero confirmado. |
-| Dilución | DDD indica que faltan datos de dilución interanual; no puede determinarse si existe dilución significativa. |
-| Valoración exigente | AOIF reporta PER de 47,93 y EV/EBITDA de 31,31, y califica el margen de seguridad como insuficiente. Los múltiplos carecen de fecha y metodología detalladas. |
+- **Competencia y precios:** presión sobre precios, tráfico y renovación de membresías. AOIF evalúa el impacto como alto y la probabilidad como media.
+- **Costos:** alzas de costos laborales, logísticos o de mercancía podrían presionar los márgenes operativos, que AOIF describe como estrechos. Impacto alto y probabilidad media según esa evaluación.
+- **Crecimiento no desglosado:** faltan datos de ventas comparables, penetración, aperturas, tráfico y membresías por mercado; no puede determinarse el origen ni la calidad del crecimiento.
+- **Persistencia de la rentabilidad:** el margen bruto reportado se mantiene dentro de un rango estrecho en los puntos citados, pero no se dispone de una serie suficiente para evaluar tendencias de margen operativo.
+- **Valoración:** AOIF considera elevados los múltiplos proporcionados y el margen de seguridad insuficiente. Como precio y fecha de referencia no son verificables en ese análisis, la conclusión debe tratarse como provisional.
+- **Liquidez y dilución:** el current ratio reportado es 0.83, por encima del umbral de alerta configurado en DDD, pero la información entregada no permite un análisis completo de liquidez. La dilución no es evaluable.
 
 ### Contra-tesis
 
-La tesis alcista puede fallar si el crecimiento se desacelera, los costos reducen los márgenes o la competencia obliga a sacrificar rentabilidad para sostener precios. También puede fallar si la expansión internacional o los aumentos de tarifas no generan retornos suficientes, o si la valoración ya incorpora expectativas de crecimiento difíciles de cumplir.
+El crecimiento histórico reportado podría no sostenerse si se desacelera el tráfico, se debilitan las ventas comparables o disminuyen la captación y renovación de miembros. Aun con crecimiento, el modelo de bajo margen podría ser sensible a costos o a una intensificación competitiva. Además, pagar múltiplos elevados podría dejar poco margen ante una desaceleración o una compresión de valoración.
 
-### Triggers de falsación aportados
+### Triggers de falsación
 
-- DDD identifica como falsadores una recesión prolongada y regulaciones que limiten la expansión internacional.
-- En el escenario bajista, se señalan crecimiento de ingresos superior al 5% anual y margen bruto superior al 12% como condiciones que lo falsarían. Son umbrales del escenario, no previsiones verificadas.
-- En el escenario base, se señalan como falsadores una reducción del margen bruto por debajo del 12% o un aumento significativo de deuda neta. No se define qué constituye un aumento «significativo».
+La tesis se debilitaría si aparecen resultados fechados que contradigan la continuidad del crecimiento de ingresos o FCF observado entre FY 2025 y FY 2026, o evidencia persistente de deterioro en márgenes, ventas comparables o membresías. El paquete DDD identifica estos ámbitos como falsadores potenciales, pero no aporta umbrales cuantitativos ni datos actuales para confirmarlos.
 
 ## 7. Catalizadores y Timeline
 
-| Catalizador | Fecha esperada | Impacto potencial | Estado de evidencia |
+| Evento o elemento | Fecha / período | Impacto potencial | Estado de la evidencia |
 |---|---|---|---|
-| Expansión de tiendas en Asia-Pacífico | No especificada | Posible crecimiento de ventas y membresías; el retorno dependería de la ejecución, inversión y adopción local. | Identificado por DDD; [Stock Analysis — estadísticas](https://stockanalysis.com/stocks/COST/statistics/). No se proporciona calendario de aperturas. |
-| Incremento de tarifas de membresía | No especificada | Podría elevar los ingresos por membresía; el efecto neto dependería de la retención y la percepción de valor. | Identificado por DDD; [Stock Analysis — estadísticas](https://stockanalysis.com/stocks/COST/statistics/). No se especifica fecha, tarifa ni decisión anunciada. |
-| Adopción de membresías en mercados emergentes | No especificada | DDD la plantea como posible acelerador de la tesis de crecimiento. | Hipótesis del análisis DDD; no se aportan datos por mercado. |
+| Ingresos reportados de USD 303,154 millones frente a USD 275,235 millones | FY 2026 frente a FY 2025 | Confirma crecimiento histórico en los períodos comparados; no establece el ritmo futuro | Reportado por DDD |
+| FCF reportado de USD 9,382 millones frente a USD 7,837 millones | FY 2026 frente a FY 2025 | Indica aumento histórico de generación de caja; no hay información sobre el uso previsto del FCF | Reportado por DDD |
+| Evolución de membresías, renovaciones, ventas comparables, tráfico y aperturas | Sin fecha disponible | Podría ayudar a validar los motores de crecimiento y la resiliencia del modelo | Pregunta abierta |
+| Posibles cambios en expectativas del mercado | Sin catalizador fechado | No se puede establecer un cambio de expectativas con la evidencia entregada | DDD no identifica un catalizador fechado |
 
-Los escenarios financieros suministrados tienen fecha de análisis **30 de diciembre de 2026** y horizonte al **30 de diciembre de 2027**. Ese horizonte corresponde a escenarios de precio, no a fechas confirmadas para los catalizadores.
+El escenario DDD utiliza como horizonte el **2027-12-31**, con fecha de análisis **2026-12-31**. Es un marco de escenario, no una fecha de evento operativo conocida.
 
 ## 8. Marco de Valoración
 
-### Datos y escenarios disponibles
+### Datos de mercado y escenarios reportados
 
-| Elemento | Valor | Interpretación y cautela |
+DDD informa, al **2026-12-31**, una cotización de **USD 1,045.55** y un consenso de precio objetivo de **USD 1,119.24**. El paquete señala que los valores de mercado y los objetivos de analistas son observaciones, no estimaciones de valor intrínseco. La metodología y los supuestos del consenso no están desglosados.
+
+| Escenario DDD | Precio objetivo | Referencia y limitación |
 |---|---:|---|
-| Precio de referencia mencionado | USD 1.050 | Aparece en la hipótesis contraria de DDD; no se especifica fecha de cotización. |
-| Precio objetivo de consenso indicado | USD 1.119,24 | DDD lo etiqueta como consenso actual, pero no incluye metodología ni fuente independiente de ese objetivo. |
-| Escenario bajista, horizonte 30-12-2027 | USD 770 | Supone CAGR de ingresos de 3% y conversión de FCF de 80%; inputs del escenario, no previsiones verificadas. |
-| Escenario base, horizonte 30-12-2027 | USD 1.119,24 | Supone CAGR de ingresos de 7,5%–8,0% y conversión de FCF cercana a 97%. |
-| Valoración AOIF | PER 47,93; EV/EBITDA 31,31; FCF yield 0 | Múltiplos reportados sin fecha o desglose de cálculo; AOIF considera insuficiente el margen de seguridad. |
+| Bear | USD 770 | Extremo bajo del rango de objetivos de analistas reportado; no es una valoración intrínseca propia |
+| Bull | USD 1,315 | Extremo alto del rango de objetivos de analistas reportado; no es una valoración intrínseca propia |
 
-DDD describe el escenario base como continuidad del desempeño histórico y el bajista como desaceleración y presión de márgenes. No se proporciona un escenario alcista con precio objetivo.
+AOIF reporta un PER de 47.7, EV/EBITDA de 31.42 y FCF yield de 0%, pero no proporciona referencias verificables de fecha, precio ni cálculos. No deben interpretarse como una valoración completa.
 
-### Enfoque apropiado y sensibilidades
+### Enfoque apropiado y limitaciones
 
-Con los datos disponibles, no es posible construir una estimación independiente del valor intrínseco: faltan precio fechado, estados financieros detallados, proyecciones de ventas y márgenes, flujo de caja y supuestos de descuento. Como marco de trabajo, una valoración por flujos de caja debería contrastarse con múltiplos, dado que AOIF señala un FCF yield reportado como 0 y múltiplos elevados.
+Para una evaluación de valor intrínseco, sería necesario contrastar métodos basados en flujos de caja —con estimaciones explícitas de crecimiento, márgenes, inversión y coste de capital— con múltiplos comparables. La evidencia actual no permite construir una valoración robusta: AOIF indica que faltan un precio y fecha de referencia verificables y una serie normalizada de FCF; DDD no aporta expectativas desglosadas ni un método propio de valoración.
 
-Las sensibilidades relevantes que deben investigarse son:
-
-- crecimiento de ingresos y ventas comparables;
-- evolución del margen bruto y operativo;
-- conversión de beneficio en FCF y necesidades de capex;
-- ritmo y rentabilidad de nuevas tiendas;
-- crecimiento, retención y tarifas de membresía;
-- tasa de descuento y múltiplo terminal.
-
-Los precios de USD 770 y USD 1.119,24 deben leerse exclusivamente como salidas del análisis de escenarios suministrado, no como valores objetivos validados.
+**Sensibilidad a investigar:** crecimiento de ventas comparables y membresías, conversión de ventas a FCF, evolución de márgenes, reinversión requerida, coste de capital y múltiplo terminal. No se asignan valores a estos supuestos porque los paquetes no los proporcionan.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. **Crecimiento:** ¿Cuál es el crecimiento de ingresos por ejercicio y el CAGR de tres años, calculados con estados financieros y fechas comparables? DDD dejó el CAGR sin calcular.
-2. **Composición del crecimiento:** ¿Cuánto proviene de ventas comparables, aperturas, inflación, mezcla de productos o membresías?
-3. **Membresías:** ¿Cuáles son la tasa de renovación, los socios por región, los ingresos por tarifas y la sensibilidad a futuros aumentos de precio?
-4. **Expansión:** ¿Qué aperturas en Asia-Pacífico están previstas, con qué inversión, calendario y retorno esperado?
-5. **Flujo de caja:** ¿Cuáles son el flujo operativo, capex y FCF por periodo? ¿Qué explica el 5,14% reportado por DDD y el FCF yield de 0 reportado por AOIF?
-6. **Márgenes:** ¿Qué evolución muestran los márgenes bruto y operativo por segmento o región? ¿Cómo interactúan con precios, salarios, transporte y costos de mercancía?
-7. **Cobertura de intereses:** ¿Es correcto el valor de 0 informado por DDD? Deben verificarse intereses, deuda y denominador utilizado.
-8. **Balance:** ¿Cuál es la deuda neta, la liquidez disponible y el calendario de vencimientos? DDD menciona balance neto positivo, pero no aporta cifras.
-9. **Dilución y gobierno corporativo:** ¿Cómo han cambiado las acciones en circulación? ¿Qué datos respaldan las valoraciones de alineamiento de insiders y calidad del management?
-10. **Valoración:** ¿A qué fecha corresponden el precio de USD 1.050, el objetivo de USD 1.119,24 y los múltiplos de AOIF? ¿Qué supuestos producen los objetivos de los escenarios?
-11. **Decisión:** AOIF deja la recomendación como **PENDIENTE_DECISION_BOARD**; los materiales no contienen una decisión final de inversión.
+1. ¿Cómo evolucionan las membresías, las tasas de renovación y los ingresos por cuotas por mercado?
+2. ¿Qué aportan el tráfico, el gasto por visita y las ventas comparables al crecimiento de ingresos?
+3. ¿Cuánto crecimiento procede de aperturas frente a productividad de ubicaciones existentes, y cuál es la economía de las nuevas ubicaciones?
+4. ¿Cuáles son los retornos sobre capital verificables y la rentabilidad incremental de la reinversión?
+5. ¿Cómo se convierten las utilidades en FCF a lo largo de varios períodos y qué explica sus variaciones?
+6. ¿Qué muestran las series históricas comparables de márgenes bruto y operativo ante cambios en costos y mezcla de ventas?
+7. ¿Cuál es la estructura de deuda, liquidez y vencimientos, y cómo se compara con las necesidades de inversión y distribuciones de capital?
+8. ¿Cómo han cambiado las acciones diluidas y cuál es el nivel de propiedad de insiders?
+9. ¿Qué información pública sustenta las evaluaciones cualitativas de management, asignación de capital y gobierno corporativo?
+10. ¿Qué supuestos de crecimiento y rentabilidad están incorporados en la valoración de mercado y en los objetivos de analistas?
 
-**Referencias disponibles:** [Stock Analysis — estadísticas de COST](https://stockanalysis.com/stocks/COST/statistics/) (citada en DDD para los indicadores y catalizadores; DDD sitúa los datos investigados en 22-11-2026 y el análisis de escenarios en 30-12-2026).
+**Agenda prioritaria:** obtener estados financieros y datos operativos comparables; verificar las cifras y cálculos citados en DDD y AOIF; completar las series de tráfico, membresías, renovaciones, ventas comparables y aperturas; y solo entonces construir escenarios de valor intrínseco con supuestos explícitos.
 
 ---
 
