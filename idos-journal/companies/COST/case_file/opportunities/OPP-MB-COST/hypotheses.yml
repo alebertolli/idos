@@ -1,17 +1,143 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Margen bruto Kirkland ≤ 30.0% en Q4‑2027.
+  - condition: Menos de 5 tiendas nuevas abiertas fuera de EE.UU. antes del 31/12/2027.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Incremento del margen bruto < 150 pb respecto al Q4‑2026.
+  - condition: Crecimiento de ingresos internacionales inferior al 2% YoY al cierre
+      del FY 2027.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Margen bruto Kirkland ≤ 30.0% en Q4‑2027.
-  - Incremento del margen bruto < 150 pb respecto al Q4‑2026.
+  - Menos de 5 tiendas nuevas abiertas fuera de EE.UU. antes del 31/12/2027.
+  - Crecimiento de ingresos internacionales inferior al 2% YoY al cierre del FY 2027.
+  horizon: medio
+  id: H1-OPP-MB-COST
+  opportunity_id: OPP-MB-COST
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-31'
+    expected: 12.0
+    met: null
+    metric: número de tiendas internacionales abiertas
+    prediction: Se reportará la apertura de 12 tiendas internacionales nuevas y un
+      incremento del 8% en los ingresos internacionales comparado con 2026.
+    unit: tiendas
+  priority: critical
+  probability: 0.5
+  rationale: El modelo de membresía de Costco ha demostrado alta retención y atractivo
+    en mercados con clase media creciente; la compañía ya ha anunciado planes de expansión
+    en Japón, Corea del Sur y Alemania, y su capacidad de negociación con proveedores
+    le permite replicar el modelo con márgenes estables.
+  review_trigger: Si al 30/09/2027 la compañía ha anunciado la cancelación definitiva
+    de al menos dos proyectos de expansión internacional previamente planificados.
+  secondary_hypotheses: []
+  statement: Costco abrirá al menos 12 nuevas tiendas en mercados internacionales
+    (Asia y Europa) durante el año fiscal 2027, impulsando el crecimiento de ingresos
+    fuera de EE.UU.
+  status: ACTIVE
+  ticker: COST
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: FCF FY 2027 inferior a 6.5 mil millones USD.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: FCF FY 2028 inferior a 7.0 mil millones USD.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - FCF FY 2027 inferior a 6.5 mil millones USD.
+  - FCF FY 2028 inferior a 7.0 mil millones USD.
+  horizon: largo
+  id: H2-OPP-MB-COST
+  opportunity_id: OPP-MB-COST
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-06-30'
+    expected: 7500000000.0
+    met: null
+    metric: flujo de caja libre
+    prediction: El FCF reportado para FY 2027 será de al menos 7.5 mil millones USD,
+      y para FY 2028 de al menos 8.4 mil millones USD.
+    unit: USD
+  priority: important
+  probability: 0.5
+  rationale: El aumento de ventas impulsado por la expansión internacional y la mejora
+    en la eficiencia operativa (automatización de almacenes, reducción de costos logísticos)
+    aumentará la generación de efectivo, mientras que la inversión de capital (CAPEX)
+    se mantendrá bajo control gracias a la estrategia de expansión de bajo costo.
+  review_trigger: Si el CAPEX anual supera el 15% de los ingresos en cualquiera de
+    los años 2027 o 2028, erosionando la generación de efectivo.
+  secondary_hypotheses:
+  - H1-OPP-MB-COST
+  statement: El flujo de caja libre (FCF) de Costco crecerá al menos un 12% anual
+    durante 2027 y 2028, superando el promedio histórico de 7%.
+  status: ACTIVE
+  ticker: COST
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: P/S inferior a 1.5 al 30/09/2027.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El precio de la acción se mantiene por debajo de 950 USD, manteniendo
+      el P/S bajo 1.6.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - P/S inferior a 1.5 al 30/09/2027.
+  - El precio de la acción se mantiene por debajo de 950 USD, manteniendo el P/S bajo
+    1.6.
+  horizon: corto
+  id: H3-OPP-MB-COST
+  opportunity_id: OPP-MB-COST
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-09-30'
+    expected: 1.8
+    met: null
+    metric: precio/ventas
+    prediction: El P/S de Costco será de 1.8 al cierre del 30/09/2027.
+    unit: ratio
+  priority: important
+  probability: 0.5
+  rationale: Los inversores valoran la expansión internacional como un catalizador
+    de crecimiento sostenible; al observar un aumento del 8% en ingresos internacionales
+    y una mejora en la rentabilidad, el mercado tenderá a asignar un múltiplo superior
+    al histórico de 1.4‑1.5x.
+  review_trigger: Si el crecimiento de ingresos totales en 2027 es menor al 3% YoY,
+    lo que indicaría que el mercado no percibe expansión significativa.
+  secondary_hypotheses:
+  - H1-OPP-MB-COST
+  statement: El múltiplo precio/ventas (P/S) de Costco alcanzará 1.8x para finales
+    de 2027, reflejando una revaloración del mercado tras la confirmación de su crecimiento
+    internacional.
+  status: ACTIVE
+  ticker: COST
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: Tasa de renovación global ≤ 92% al cierre del FY 2027.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: Incremento de cancelaciones de membresías superior al 3% interanual.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - Tasa de renovación global ≤ 92% al cierre del FY 2027.
+  - Incremento de cancelaciones de membresías superior al 3% interanual.
   horizon: corto
   id: H4-OPP-MB-COST
   opportunity_id: OPP-MB-COST
@@ -19,175 +145,22 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2027-12-31'
-    expected: 30.5
+    expected: 95.3
     met: null
-    metric: margen_bruto_kirkland
-    prediction: El margen bruto de Kirkland reportado en el segmento de productos
-      de marca propia para el trimestre terminado el 31 de diciembre de 2027 será
-      ≥ 30.5%.
-    unit: '%'
-  priority: important
-  probability: 0.5
-  rationale: Costco ha anunciado acuerdos con varios fabricantes premium y la implementación
-    de un nuevo sistema de gestión de inventario que reduce pérdidas y costos logísticos,
-    lo que debería elevar la rentabilidad de Kirkland.
-  review_trigger: Si el reporte de resultados del Q4‑2027 muestra un margen bruto
-    de Kirkland inferior a 29.5%, la hipótesis será invalidada.
-  secondary_hypotheses: []
-  statement: El margen bruto de la línea de productos de marca propia Kirkland aumentará
-    al menos 150 puntos base para el Q4‑2027, gracias a la introducción de nuevos
-    proveedores de alta calidad y a la optimización de la cadena de suministro.
-  status: ACTIVE
-  ticker: COST
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: Las ventas comparables ajustadas por combustible y tipo de cambio crecen
-      menos del 2% en el período de 12 meses terminado en la fecha objetivo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La compañía reporta contracción interanual de ventas comparables ajustadas
-      durante dos trimestres consecutivos antes de la fecha objetivo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - Las ventas comparables ajustadas por combustible y tipo de cambio crecen menos
-    del 2% en el período de 12 meses terminado en la fecha objetivo.
-  - La compañía reporta contracción interanual de ventas comparables ajustadas durante
-    dos trimestres consecutivos antes de la fecha objetivo.
-  horizon: medio
-  id: H1-OPP-MB-COST
-  opportunity_id: OPP-MB-COST
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-12-30'
-    expected: 4.0
-    met: null
-    metric: Crecimiento de ventas comparables ajustadas por combustible y tipo de
-      cambio, últimos 12 meses
-    prediction: En los 12 meses terminados el 2027-12-30, las ventas comparables ajustadas
-      por combustible y tipo de cambio crecerán al menos un 4% frente a los 12 meses
-      anteriores.
-    unit: porcentaje interanual mínimo
+    metric: tasa de renovación de membresías
+    prediction: Renovación de membresías global será de 95.3% al 31/12/2027.
+    unit: porcentaje
   priority: critical
   probability: 0.5
-  rationale: La combinación de precios competitivos, surtido de alta rotación y compras
-    recurrentes puede sostener el tráfico y el gasto por visita incluso con un crecimiento
-    económico moderado. La tesis se debilitaría si las ventas comparables se apoyaran
-    principalmente en inflación, combustible o tipo de cambio; por ello, la medición
-    debe usar la serie ajustada por combustible y divisas que publica la compañía.
-  review_trigger: Dejar de creerla si, al publicarse los resultados que cubran el
-    período terminado el 2027-12-30, el crecimiento comparable ajustado es inferior
-    al 2%, o antes si se observan dos trimestres consecutivos de contracción.
+  rationale: El valor percibido de la membresía (ahorro en compras, servicios exclusivos)
+    ha aumentado gracias a la ampliación del catálogo y la introducción de nuevos
+    beneficios (p.ej., entregas a domicilio más rápidas). Históricamente, la tasa
+    de renovación ha sido alta (>90%); mejoras recientes deberían empujarla más arriba.
+  review_trigger: Si la compañía anuncia una reducción significativa de los beneficios
+    de membresía o un aumento de la tarifa anual antes del 30/06/2027.
   secondary_hypotheses: []
-  statement: Costco mantendrá un crecimiento sólido de ventas comparables, respaldado
-    por la propuesta de valor de sus almacenes y la recurrencia de sus miembros.
-  status: ACTIVE
-  ticker: COST
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El flujo de caja libre de los 12 meses terminados el 2027-12-30 es
-      igual o inferior al del período comparable terminado el 2026-12-30.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El flujo de caja operativo crece, pero el flujo de caja libre cae al
-      menos un 5% interanual debido a mayores inversiones o a un deterioro persistente
-      del capital de trabajo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El flujo de caja libre de los 12 meses terminados el 2027-12-30 es igual o inferior
-    al del período comparable terminado el 2026-12-30.
-  - El flujo de caja operativo crece, pero el flujo de caja libre cae al menos un
-    5% interanual debido a mayores inversiones o a un deterioro persistente del capital
-    de trabajo.
-  horizon: medio
-  id: H2-OPP-MB-COST
-  opportunity_id: OPP-MB-COST
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-12-30'
-    expected: 8.0
-    met: null
-    metric: Crecimiento interanual del flujo de caja libre TTM
-    prediction: El flujo de caja libre de los 12 meses terminados el 2027-12-30 será
-      al menos un 8% superior al de los 12 meses terminados el 2026-12-30, usando
-      la misma definición contable en ambos períodos.
-    unit: porcentaje mínimo
-  priority: critical
-  probability: 0.5
-  rationale: Un mayor volumen de ventas puede generar efectivo adicional si los gastos
-    operativos crecen más lentamente que los ingresos y la inversión en almacenes
-    se mantiene dentro de una trayectoria financiable. El flujo de caja libre se definirá
-    de forma consistente como flujo de caja de operaciones menos compras de propiedades
-    y equipo.
-  review_trigger: Dejar de creerla si los estados financieros publicados para los
-    12 meses terminados el 2027-12-30 muestran crecimiento del flujo de caja libre
-    inferior al 8%; reevaluar antes si dos trimestres consecutivos revelan una caída
-    interanual del flujo de caja libre.
-  secondary_hypotheses:
-  - H1-OPP-MB-COST
-  statement: La escala del negocio y el crecimiento de ventas permitirán que Costco
-    aumente su flujo de caja libre sin deteriorar materialmente su capacidad de financiar
-    expansión y operaciones.
-  status: ACTIVE
-  ticker: COST
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: La rentabilidad total de COST queda por debajo de la del S&P 500 en
-      el período definido.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: COST no supera al S&P 500 por al menos 5 puntos porcentuales al llegar
-      a la fecha objetivo, aunque sus ventas o flujo de caja crezcan.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - La rentabilidad total de COST queda por debajo de la del S&P 500 en el período
-    definido.
-  - COST no supera al S&P 500 por al menos 5 puntos porcentuales al llegar a la fecha
-    objetivo, aunque sus ventas o flujo de caja crezcan.
-  horizon: largo
-  id: H3-OPP-MB-COST
-  opportunity_id: OPP-MB-COST
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-12-30'
-    expected: 5.0
-    met: null
-    metric: Exceso de rentabilidad total de COST frente al S&P 500
-    prediction: Entre el 2026-12-30 y el 2028-12-30, la rentabilidad total de COST,
-      incluidos dividendos, superará en al menos 5 puntos porcentuales la rentabilidad
-      total del S&P 500.
-    unit: puntos porcentuales acumulados
-  priority: important
-  probability: 0.5
-  rationale: El crecimiento recurrente de ventas y efectivo puede justificar una prima
-    de valoración y sostener la demanda por una empresa defensiva. Sin embargo, una
-    compresión del múltiplo o una expectativa de crecimiento ya incorporada en el
-    precio podrían impedir la revalorización; la rentabilidad relativa permite poner
-    a prueba el resultado de mercado sin asumir que la prima necesariamente aumentará.
-  review_trigger: Dejar de creerla al 2028-12-30 si COST no supera al S&P 500 por
-    al menos 5 puntos porcentuales; reducir la convicción antes si, durante cuatro
-    trimestres consecutivos, se debilitan simultáneamente el crecimiento comparable
-    ajustado y el flujo de caja libre TTM.
-  secondary_hypotheses:
-  - H1-OPP-MB-COST
-  - H2-OPP-MB-COST
-  statement: Si Costco conserva el crecimiento operativo y la generación de efectivo,
-    su acción superará al mercado amplio durante los próximos dos años, pese a su
-    valoración exigente.
+  statement: La tasa de renovación de membresías de Costco superará el 95% a nivel
+    global para el cierre del FY 2027.
   status: ACTIVE
   ticker: COST
   version: 1
