@@ -1,2 +1,2 @@
 > [!note] Alcance y calidad de la evidencia
-> Entrada basada exclusivamente en los inputs DDD y AOIF proporcionados. Los inputs no incluyen enlaces a documentos primarios ni fechas para todas las métricas; por ello, las cifras sin periodo explícito se identifican como tales. Las hipótesis se distinguen de los hechos reportados.
+> Entrada basada exclusivamente en los inputs DDD y AOIF proporcionados. No se aportaron enlaces, documentos corporativos primarios ni fechas de publicación que permitan verificar independientemente las cifras o afirmaciones. Las valoraciones y probabilidades que siguen son observaciones de esos inputs, no estimaciones confirmadas. Se distingue entre datos reportados por los inputs, interpretaciones e información pendiente de verificar.

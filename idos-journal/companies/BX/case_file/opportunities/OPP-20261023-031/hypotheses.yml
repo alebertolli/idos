@@ -1,198 +1,194 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: La captación neta acumulada de los cuatro trimestres finalizados el
-      2027-12-31 es inferior a 40.000 millones de dólares.
+  - condition: La captación neta acumulada de los cuatro trimestres es cero o negativa.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Los reembolsos superan las nuevas suscripciones en dos trimestres consecutivos
-      en los vehículos semilíquidos divulgados por la empresa.
+  - condition: Dos o más de los cuatro trimestres registran captación neta negativa.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La captación neta acumulada de los cuatro trimestres finalizados el 2027-12-31
-    es inferior a 40.000 millones de dólares.
-  - Los reembolsos superan las nuevas suscripciones en dos trimestres consecutivos
-    en los vehículos semilíquidos divulgados por la empresa.
+  - La captación neta acumulada de los cuatro trimestres es cero o negativa.
+  - Dos o más de los cuatro trimestres registran captación neta negativa.
   horizon: medio
   id: H1-OPP-20261023-031
   opportunity_id: OPP-20261023-031
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-02-28'
-    expected: 40000.0
+    deadline: '2027-12-31'
+    expected: 3.0
     met: null
-    metric: Captación neta acumulada en cuatro trimestres
-    prediction: En los cuatro trimestres finalizados el 2027-12-31, la captación neta
-      acumulada será de al menos 40.000 millones de dólares, calculada como capital
-      captado menos reembolsos en los fondos y vehículos incluidos en las divulgaciones
-      de Blackstone.
-    unit: millones de dólares
+    metric: Trimestres con captación neta positiva durante los cuatro trimestres terminados
+      en la fecha objetivo
+    prediction: En los cuatro trimestres terminados el 2027-12-31, Blackstone reportará
+      captación neta positiva en activos de clientes y al menos tres de esos cuatro
+      trimestres tendrán captación neta positiva.
+    unit: trimestres como mínimo
   priority: critical
   probability: 0.5
-  rationale: Una mejora de las condiciones de salida y realización puede facilitar
-    nuevas asignaciones de inversores y reducir la cautela ante compromisos ilíquidos.
-    La información disponible no confirma que este mecanismo ya esté operando; la
-    captación y los reembolsos deben verificarse en divulgaciones de la empresa.
-  review_trigger: Dejar de creerla si, al publicarse los resultados del cuarto trimestre
-    de 2027, la captación neta acumulada de los cuatro trimestres queda por debajo
-    de 40.000 millones de dólares o si los reembolsos superan las suscripciones durante
-    dos trimestres consecutivos.
+  rationale: La capacidad de captar capital es un motor central del crecimiento de
+    activos sujetos a comisiones. Una base diversificada de estrategias y canales
+    puede amortiguar la debilidad temporal de alguna categoría, aunque la información
+    disponible no permite afirmar que la captación vaya a acelerarse.
+  review_trigger: Dejar de creerla si un informe trimestral muestra captación neta
+    acumulada nula o negativa en los últimos cuatro trimestres, o si dos trimestres
+    consecutivos registran salidas netas.
   secondary_hypotheses: []
-  statement: La captación neta de Blackstone mejorará durante los próximos cuatro
-    trimestres, señal de que la demanda por sus estrategias alternativas no está limitada
-    estructuralmente.
+  statement: Blackstone mantendrá una captación neta positiva en sus fondos y no dependerá
+    de un solo trimestre para sostenerla.
   status: ACTIVE
   ticker: BX
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento interanual de los ingresos relacionados con comisiones
-      es inferior al 8%.
+  - condition: El crecimiento de activos sujetos a comisiones frente al último trimestre
+      reportado disponible al 2026-12-31 es inferior al 5%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Blackstone deja de divulgar una medida comparable y sus estados financieros
-      no permiten reconstruirla de manera consistente.
+  - condition: La compañía informa una caída interanual de esos activos en dos trimestres
+      consecutivos de 2027.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El crecimiento interanual de los ingresos relacionados con comisiones es inferior
-    al 8%.
-  - Blackstone deja de divulgar una medida comparable y sus estados financieros no
-    permiten reconstruirla de manera consistente.
+  - El crecimiento de activos sujetos a comisiones frente al último trimestre reportado
+    disponible al 2026-12-31 es inferior al 5%.
+  - La compañía informa una caída interanual de esos activos en dos trimestres consecutivos
+    de 2027.
   horizon: medio
   id: H2-OPP-20261023-031
   opportunity_id: OPP-20261023-031
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-02-28'
-    expected: 8.0
+    deadline: '2027-12-31'
+    expected: 5.0
     met: null
-    metric: Crecimiento interanual de ingresos relacionados con comisiones
-    prediction: Los ingresos relacionados con comisiones (fee-related revenue) de
-      los cuatro trimestres finalizados el 2027-12-31 serán al menos un 8% superiores
-      a los de los cuatro trimestres inmediatamente anteriores a la fecha de corte,
-      según las cifras comparables divulgadas por Blackstone.
-    unit: por ciento
-  priority: critical
+    metric: Crecimiento de activos sujetos a comisiones frente al último trimestre
+      reportado disponible al 2026-12-31
+    prediction: Los activos sujetos a comisiones de gestión al 2027-12-31 serán al
+      menos un 5% superiores a los activos sujetos a comisiones del último trimestre
+      reportado disponible al 2026-12-31.
+    unit: por ciento como mínimo
+  priority: important
   probability: 0.5
-  rationale: Una base de activos que genere comisiones y nuevos compromisos de capital
-    puede sostener los ingresos recurrentes. La hipótesis es vulnerable si la captación
-    se debilita, si cambian las bases sujetas a comisión o si las comisiones efectivas
-    se comprimen.
-  review_trigger: Dejar de creerla si los resultados del cuarto trimestre de 2027
-    muestran crecimiento inferior al 8% en la medida comparable, o si dos informes
-    consecutivos revelan una contracción interanual.
+  rationale: La captación neta, las inversiones y la evolución de las valoraciones
+    pueden aumentar los activos sujetos a comisiones; las realizaciones y distribuciones
+    pueden actuar en sentido contrario. El crecimiento de estos activos sería una
+    señal observable de que la base recurrente de comisiones se sostiene, pero no
+    garantiza por sí solo un aumento equivalente de beneficios.
+  review_trigger: Dejar de creerla si la variación interanual de activos sujetos a
+    comisiones es negativa durante dos trimestres consecutivos de 2027 o si la cifra
+    al 2027-12-31 no supera en al menos 5% la base indicada.
   secondary_hypotheses:
   - H1-OPP-20261023-031
-  statement: Los ingresos relacionados con comisiones crecerán, lo que indicaría que
-    la plataforma puede monetizar su base de activos gestionados sin depender exclusivamente
-    de realizaciones de inversiones.
+  statement: Los activos sujetos a comisiones de Blackstone crecerán durante 2027,
+    respaldando la persistencia de sus ingresos por comisiones de gestión.
   status: ACTIVE
   ticker: BX
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El margen acumulado de los cuatro trimestres finalizados el 2027-12-31
-      es inferior a 55%.
+  - condition: Las distribuciones agregadas de los cuatro trimestres terminados el
+      2027-12-31 crecen menos del 10% frente al periodo comparable.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El margen cae por debajo del 50% en dos trimestres consecutivos.
+  - condition: Las distribuciones acumuladas de 2027 son inferiores a las del periodo
+      comparable anterior.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen acumulado de los cuatro trimestres finalizados el 2027-12-31 es inferior
-    a 55%.
-  - El margen cae por debajo del 50% en dos trimestres consecutivos.
+  - Las distribuciones agregadas de los cuatro trimestres terminados el 2027-12-31
+    crecen menos del 10% frente al periodo comparable.
+  - Las distribuciones acumuladas de 2027 son inferiores a las del periodo comparable
+    anterior.
   horizon: medio
   id: H3-OPP-20261023-031
   opportunity_id: OPP-20261023-031
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-02-28'
-    expected: 55.0
+    deadline: '2027-12-31'
+    expected: 10.0
     met: null
-    metric: Margen de beneficios relacionados con comisiones
-    prediction: En los cuatro trimestres finalizados el 2027-12-31, el margen de beneficios
-      relacionados con comisiones será de al menos 55%, calculado como fee-related
-      earnings dividido por fee-related revenue, usando definiciones consistentes
-      de Blackstone.
-    unit: por ciento
+    metric: Crecimiento de distribuciones agregadas a inversores en periodos comparables
+      de cuatro trimestres
+    prediction: Las distribuciones agregadas a inversores reportadas para los cuatro
+      trimestres terminados el 2027-12-31 serán al menos un 10% superiores a las de
+      los cuatro trimestres anteriores comparables disponibles al 2026-12-31.
+    unit: por ciento como mínimo
   priority: important
   probability: 0.5
-  rationale: La conversión de ingresos relacionados con comisiones en beneficios relacionados
-    con comisiones (fee-related earnings) permite evaluar la economía del negocio
-    recurrente con menor dependencia de ganancias realizadas. La hipótesis se debilita
-    si los gastos crecen más rápido que los ingresos o si se deteriora la mezcla de
-    actividades.
-  review_trigger: Dejar de creerla si la publicación de resultados del cuarto trimestre
-    de 2027 muestra un margen de cuatro trimestres inferior al 55%, o antes si dos
-    trimestres consecutivos registran un margen inferior al 50%.
+  rationale: Una recuperación de las ventas y salidas de inversiones puede convertir
+    valor acumulado en efectivo distribuible, generar ingresos por desempeño y aliviar
+    la incertidumbre sobre la capacidad de monetización. La tesis también es vulnerable
+    a que las condiciones de salida sigan siendo desfavorables.
+  review_trigger: Dejar de creerla si, al cierre del tercer trimestre de 2027, las
+    distribuciones acumuladas de los últimos cuatro trimestres no superan en al menos
+    5% el periodo comparable previo, o si las distribuciones de 2027 terminan por
+    debajo de ese periodo.
   secondary_hypotheses:
-  - H2-OPP-20261023-031
-  statement: La rentabilidad recurrente de la plataforma conservará una conversión
-    sólida de ingresos en beneficios relacionados con comisiones, aunque las realizaciones
-    de inversiones puedan ser volátiles.
+  - H1-OPP-20261023-031
+  statement: Las realizaciones y monetizaciones de inversiones de los fondos de Blackstone
+    mejorarán lo suficiente para elevar las distribuciones a inversores durante 2027.
   status: ACTIVE
   ticker: BX
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total de BX menos el rendimiento total del S&P 500 Financials
-      es inferior a 5 puntos porcentuales durante el periodo.
+  - condition: BX supera al S&P 500 en rentabilidad total durante el periodo y las
+      distribuciones agregadas no crecen al menos 10%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: BX registra un rendimiento total inferior al índice de referencia durante
-      el periodo.
+  - condition: La comparación no puede calcularse con precios de cierre y dividendos
+      verificables para ambas referencias.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total de BX menos el rendimiento total del S&P 500 Financials es
-    inferior a 5 puntos porcentuales durante el periodo.
-  - BX registra un rendimiento total inferior al índice de referencia durante el periodo.
+  - BX supera al S&P 500 en rentabilidad total durante el periodo y las distribuciones
+    agregadas no crecen al menos 10%.
+  - La comparación no puede calcularse con precios de cierre y dividendos verificables
+    para ambas referencias.
   horizon: medio
   id: H4-OPP-20261023-031
   opportunity_id: OPP-20261023-031
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
-    expected: 5.0
+    deadline: '2027-12-31'
+    expected: 0.0
     met: null
-    metric: Rendimiento total relativo de BX frente al S&P 500 Financials
-    prediction: Entre el cierre del 2026-12-02 y el cierre del 2027-12-02, el rendimiento
-      total de BX, incluidos dividendos, superará en al menos 5 puntos porcentuales
-      el rendimiento total del índice S&P 500 Financials, medido en dólares.
-    unit: puntos porcentuales
-  priority: important
+    metric: Rentabilidad total de BX menos rentabilidad total del S&P 500 entre las
+      fechas especificadas
+    prediction: Entre el cierre del 2026-12-31 y el cierre del 2027-12-31, la rentabilidad
+      total de BX, incluidos dividendos, será como máximo igual a la del S&P 500,
+      salvo que las distribuciones agregadas de Blackstone crezcan al menos 10% en
+      los periodos comparables definidos en H3.
+    unit: puntos porcentuales como máximo, salvo cumplimiento de la condición de H3
+  priority: informational
   probability: 0.5
-  rationale: Una mejora verificable de los flujos y de los ingresos recurrentes podría
-    reducir la incertidumbre sobre la conversión de activos gestionados en beneficios
-    y respaldar la valoración. En sentido contrario, la liquidez limitada, los reembolsos,
-    la presión regulatoria o una valoración inicial exigente pueden impedir la revalorización.
-    La brecha frente al objetivo medio de analistas, por sí sola, no demuestra infravaloración.
-  review_trigger: Dejar de creerla el 2027-12-02 si BX no supera al S&P 500 Financials
-    por al menos 5 puntos porcentuales, o antes si los resultados publicados muestran
-    que la captación neta y el crecimiento de ingresos relacionados con comisiones
-    incumplen los umbrales de H1 y H2.
+  rationale: La cotización por debajo de objetivos de analistas no demuestra infravaloración
+    ni margen de seguridad. Si las realizaciones, los ingresos por desempeño o la
+    captación decepcionan, el mercado puede mantener un descuento pese a la base de
+    comisiones recurrentes; si mejoran de forma verificable, la valoración podría
+    recuperarse.
+  review_trigger: Dejar de creerla si BX supera al S&P 500 en rentabilidad total durante
+    el periodo sin que se cumpla la condición de mejora de distribuciones, o si los
+    datos publicados muestran una mejora sostenida de realizaciones acompañada de
+    resultados por encima de la expectativa que sustenta esta hipótesis.
   secondary_hypotheses:
-  - H1-OPP-20261023-031
-  - H2-OPP-20261023-031
   - H3-OPP-20261023-031
-  statement: La acción BX tendrá un rendimiento total superior al del sector financiero
-    estadounidense durante los próximos doce meses, si la captación y la monetización
-    respaldan la expectativa de recuperación de la plataforma.
+  statement: La cotización de BX no obtendrá una rentabilidad total superior a la
+    del S&P 500 durante 2027, salvo que la recuperación de realizaciones se traduzca
+    en una mejora verificable de los resultados.
   status: ACTIVE
   ticker: BX
   version: 1

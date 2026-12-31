@@ -1,170 +1,6 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: La producción subyacente media de 2028 es inferior a la media de 2026.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La producción crece menos del 3% entre ambos períodos.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: BP no publica datos comparables que permitan separar el crecimiento
-      orgánico de los cambios de perímetro.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - La producción subyacente media de 2028 es inferior a la media de 2026.
-  - La producción crece menos del 3% entre ambos períodos.
-  - BP no publica datos comparables que permitan separar el crecimiento orgánico de
-    los cambios de perímetro.
-  horizon: medio
-  id: H1-OPP-20261023-029
-  opportunity_id: OPP-20261023-029
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2029-02-28'
-    expected: 3.0
-    met: null
-    metric: Variación porcentual de la producción subyacente media de hidrocarburos
-      frente a 2026
-    prediction: En los resultados de 2028, BP reportará una producción subyacente
-      media de hidrocarburos al menos un 3% superior a la media reportada para 2026,
-      usando definiciones comparables y explicando el efecto de adquisiciones, desinversiones
-      y cambios de perímetro.
-    unit: '% mínimo'
-  priority: important
-  probability: 0.5
-  rationale: 'La inversión en proyectos de upstream y la gestión integrada de la cartera
-    podrían sostener o elevar la producción; la integración también podría ayudar
-    a amortiguar la volatilidad de los mercados. Esta hipótesis no presupone que la
-    producción o los costos actuales confirmen esa trayectoria: requiere contraste
-    con los informes operativos de BP.'
-  review_trigger: Dejar de creerla si un informe operativo publicado antes del 2028-12-31
-    revisa a la baja la guía de producción y sitúa el crecimiento orgánico previsto
-    para 2028 por debajo del 3% frente a 2026, o si BP confirma el cierre de activos
-    que impide alcanzar ese umbral.
-  secondary_hypotheses: []
-  statement: La producción subyacente de hidrocarburos de BP crecerá al menos un 3%
-    entre el promedio de 2026 y el promedio de 2028, sin deterioro material de la
-    eficiencia operativa.
-  status: ACTIVE
-  ticker: BP
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: La deuda neta de cierre de 2028 no es inferior a la de cierre de 2026.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La reducción es inferior al 10%.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La reducción se explica principalmente por ventas de activos y no por
-      generación de caja operativa después de inversión.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - La deuda neta de cierre de 2028 no es inferior a la de cierre de 2026.
-  - La reducción es inferior al 10%.
-  - La reducción se explica principalmente por ventas de activos y no por generación
-    de caja operativa después de inversión.
-  horizon: medio
-  id: H2-OPP-20261023-029
-  opportunity_id: OPP-20261023-029
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2029-02-28'
-    expected: 10.0
-    met: null
-    metric: Reducción porcentual de deuda neta desde el cierre de 2026 hasta el cierre
-      de 2028
-    prediction: La deuda neta reportada al 2028-12-31 será al menos un 10% inferior
-      a la deuda neta reportada al 2026-12-31, comparando cifras con criterios contables
-      consistentes y considerando cambios de perímetro.
-    unit: '% mínimo'
-  priority: critical
-  probability: 0.5
-  rationale: 'Una conversión de caja sostenida, junto con disciplina de inversión
-    y retornos al accionista ajustados a la caja disponible, podría permitir reducir
-    deuda. La hipótesis es condicional: la información proporcionada no confirma el
-    nivel actual de deuda, la conversión de caja ni la política de capital futura.'
-  review_trigger: Dejar de creerla si los resultados anuales de 2027 muestran que
-    la deuda neta aumentó frente al cierre de 2026 y BP no ofrece un plan cuantificado
-    y financiable para alcanzar una reducción de al menos el 10% al cierre de 2028.
-  secondary_hypotheses:
-  - H1-OPP-20261023-029
-  statement: BP reducirá su deuda neta al cierre de 2028 respecto del cierre de 2026,
-    siempre que mantenga una asignación de capital compatible con la generación de
-    caja y no se produzca una caída sostenida de los precios de hidrocarburos.
-  status: ACTIVE
-  ticker: BP
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: En 2027 o 2028, el flujo de caja operativo es inferior a la suma de
-      inversión orgánica y dividendos.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La deuda neta aumenta en alguno de esos años y BP atribuye el aumento
-      a financiar inversión o dividendos por insuficiencia de caja.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El cumplimiento de la cobertura requiere excluir partidas recurrentes
-      o reclasificar inversión orgánica como desinversión.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - En 2027 o 2028, el flujo de caja operativo es inferior a la suma de inversión
-    orgánica y dividendos.
-  - La deuda neta aumenta en alguno de esos años y BP atribuye el aumento a financiar
-    inversión o dividendos por insuficiencia de caja.
-  - El cumplimiento de la cobertura requiere excluir partidas recurrentes o reclasificar
-    inversión orgánica como desinversión.
-  horizon: medio
-  id: H3-OPP-20261023-029
-  opportunity_id: OPP-20261023-029
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2029-02-28'
-    expected: 1.0
-    met: null
-    metric: Cobertura anual de inversión orgánica y dividendos mediante flujo de caja
-      operativo
-    prediction: En cada uno de los años 2027 y 2028, el flujo de caja operativo reportado
-      será igual o superior a la suma de la inversión orgánica y los dividendos pagados;
-      además, la deuda neta no aumentará de un cierre anual al siguiente por financiación
-      de ese déficit.
-    unit: veces mínimo en cada año
-  priority: critical
-  probability: 0.5
-  rationale: Si la integración y la cartera de negocios generan caja a través del
-    ciclo, BP podría financiar sus compromisos de inversión y dividendos con recursos
-    internos. La prueba debe considerar los flujos efectivamente reportados, no solo
-    la guía de la empresa, y separar recompras y ventas de activos.
-  review_trigger: Dejar de creerla si los resultados de 2027 muestran un déficit de
-    cobertura superior al 5% de la suma de inversión orgánica y dividendos, o si BP
-    eleva la guía de deuda neta para financiar esos compromisos.
-  secondary_hypotheses:
-  - H1-OPP-20261023-029
-  - H2-OPP-20261023-029
-  statement: La generación de caja de BP será suficiente para cubrir la inversión
-    orgánica y los dividendos durante 2027 y 2028 sin depender de nuevas emisiones
-    de deuda neta.
-  status: ACTIVE
-  ticker: BP
-  version: 1
-- confidence: 0.0
-  falsification:
   - condition: La rentabilidad total de BP es igual o inferior a la mediana de los
       comparables.
     metric: ''
@@ -217,6 +53,181 @@ hypotheses:
     de un grupo comparable de grandes petroleras integradas hasta el cierre de 2028,
     señal de que el mercado reconocerá valor en su integración y capacidad de generación
     de caja.
+  status: ACTIVE
+  ticker: BP
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La producción media anual comparable de 2027 es inferior al 98% de
+      la media de 2026.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: BP atribuye la diferencia principalmente a declive no compensado por
+      proyectos nuevos o mejoras de recuperación.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La comparación no puede reconciliarse por cambios de perímetro con
+      información publicada por BP.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La producción media anual comparable de 2027 es inferior al 98% de la media de
+    2026.
+  - BP atribuye la diferencia principalmente a declive no compensado por proyectos
+    nuevos o mejoras de recuperación.
+  - La comparación no puede reconciliarse por cambios de perímetro con información
+    publicada por BP.
+  horizon: medio
+  id: H1-OPP-20261023-029
+  opportunity_id: OPP-20261023-029
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-03-31'
+    expected: 100.0
+    met: null
+    metric: Producción media anual comparable de hidrocarburos en 2027 respecto de
+      la media de 2026
+    prediction: En los resultados anuales de 2027, la producción media anual comparable
+      de hidrocarburos será al menos el 100% de la media anual de 2026. La comparación
+      deberá usar la misma definición publicada por BP y explicar el efecto de desinversiones,
+      adquisiciones y cambios de perímetro.
+    unit: '% mínimo'
+  priority: important
+  probability: 0.5
+  rationale: La tesis cíclica requiere comprobar que BP puede sostener su base operativa
+    a través del ciclo. Una producción estable respaldaría la capacidad de generar
+    caja, aunque por sí sola no demostraría que esa caja sea sostenible ni que los
+    costes sean competitivos. El contexto suministrado no confirma la trayectoria
+    de producción; debe verificarse con informes primarios.
+  review_trigger: Dejar de creerla si los resultados anuales de 2027 muestran una
+    producción comparable inferior al 98% de la media de 2026; comprobarlo a más tardar
+    el 2028-03-31.
+  secondary_hypotheses: []
+  statement: La producción de hidrocarburos de BP se mantendrá, en términos comparables,
+    al menos estable respecto de la media de 2026, lo que indicaría resiliencia operativa
+    y no solo una mejora de caja atribuible a precios.
+  status: ACTIVE
+  ticker: BP
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La deuda neta al 2028-12-31 es igual o superior a la del 2026-12-31
+      en una comparación de perímetro comparable.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La reducción aparente se explica principalmente por ventas de activos,
+      sin evidencia de generación de caja operativa suficiente.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: BP aumenta materialmente la deuda neta para financiar distribuciones
+      o inversiones sin que la empresa publique una trayectoria verificable de reducción
+      posterior.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La deuda neta al 2028-12-31 es igual o superior a la del 2026-12-31 en una comparación
+    de perímetro comparable.
+  - La reducción aparente se explica principalmente por ventas de activos, sin evidencia
+    de generación de caja operativa suficiente.
+  - BP aumenta materialmente la deuda neta para financiar distribuciones o inversiones
+    sin que la empresa publique una trayectoria verificable de reducción posterior.
+  horizon: medio
+  id: H2-OPP-20261023-029
+  opportunity_id: OPP-20261023-029
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-12-31'
+    expected: 3000.0
+    met: null
+    metric: Reducción de deuda neta comparable entre el 2026-12-31 y el 2028-12-31
+    prediction: La deuda neta reportada por BP al 2028-12-31 será al menos 3.000 millones
+      de dólares inferior a la deuda neta reportada al 2026-12-31, ajustando la comparación
+      por adquisiciones, desinversiones y cambios contables materiales cuando BP los
+      cuantifique.
+    unit: millones de dólares
+  priority: critical
+  probability: 0.5
+  rationale: La tesis plantea que la disciplina de asignación de capital podría estar
+    infravalorada, pero advierte que la sostenibilidad de la caja no está demostrada.
+    Una reducción observable de deuda neta aportaría evidencia financiera más directa
+    que el flujo de caja de un único trimestre. El resultado también dependerá de
+    precios, márgenes, capex, distribuciones y cambios de perímetro.
+  review_trigger: Dejar de creerla si la deuda neta comparable no disminuye en al
+    menos 1.000 millones de dólares al 2027-12-31 o si los resultados de 2028 descartan
+    que pueda alcanzarse el objetivo al 2028-12-31.
+  secondary_hypotheses:
+  - H1-OPP-20261023-029
+  statement: BP reducirá su deuda neta entre el cierre de 2026 y el cierre de 2028,
+    señal de que la caja generada supera las necesidades de inversión y las distribuciones
+    a accionistas sin depender únicamente de condiciones de mercado excepcionalmente
+    favorables.
+  status: ACTIVE
+  ticker: BP
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La ventaja de rendimiento total de BP frente al FTSE 100 al 2028-12-31
+      es inferior a 10 puntos porcentuales.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: BP obtiene un rendimiento total inferior al del FTSE 100 durante el
+      periodo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La acción solo supera al índice por un movimiento temporal de precio
+      que se revierte antes de la fecha objetivo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La ventaja de rendimiento total de BP frente al FTSE 100 al 2028-12-31 es inferior
+    a 10 puntos porcentuales.
+  - BP obtiene un rendimiento total inferior al del FTSE 100 durante el periodo.
+  - La acción solo supera al índice por un movimiento temporal de precio que se revierte
+    antes de la fecha objetivo.
+  horizon: medio
+  id: H3-OPP-20261023-029
+  opportunity_id: OPP-20261023-029
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-12-31'
+    expected: 10.0
+    met: null
+    metric: Rendimiento total acumulado de BP menos rendimiento total del FTSE 100
+    prediction: Entre el cierre del 2026-12-31 y el cierre del 2028-12-31, el rendimiento
+      total de la acción ordinaria de BP en GBP, con dividendos reinvertidos, superará
+      en al menos 10 puntos porcentuales el rendimiento total del FTSE 100 en GBP
+      durante el mismo periodo.
+    unit: puntos porcentuales de exceso mínimo
+  priority: important
+  probability: 0.5
+  rationale: El precio observado se sitúa entre los objetivos bajo y alto del consenso
+    y por debajo de su media, lo que justifica investigar pero no confirma infravaloración.
+    La predicción pone a prueba si la cotización ofrece rendimiento relativo positivo,
+    sin asumir que los objetivos de analistas sean valor razonable. Una mejora operativa
+    y una reducción de deuda podrían favorecer la revisión de expectativas; un ciclo
+    desfavorable o riesgos de transición y pasivos podrían impedirla.
+  review_trigger: Dejar de creerla si, al 2027-12-31, el rendimiento total acumulado
+    de BP queda al menos 10 puntos porcentuales por debajo del FTSE 100 y no existe
+    evidencia publicada de mejora en caja o reducción de deuda que revierta esa brecha;
+    la prueba final vence el 2028-12-31.
+  secondary_hypotheses:
+  - H1-OPP-20261023-029
+  - H2-OPP-20261023-029
+  statement: La acción ordinaria de BP obtendrá un rendimiento total superior al del
+    FTSE 100 durante los dos años siguientes al corte, si la mejora de caja y la disciplina
+    financiera son reconocidas por el mercado.
   status: ACTIVE
   ticker: BP
   version: 1

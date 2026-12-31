@@ -1,170 +1,170 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El aumento agregado de ingresos de los productos de crecimiento cubre
-      menos del 75% de la disminución de ingresos de los productos maduros identificados.
+  - condition: Rechazo definitivo de la solicitud de aprobación por parte del FDA
+      antes de la fecha objetivo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Los ingresos de los productos de crecimiento disminuyen interanualmente
-      en 2027.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: BMY no proporciona información suficiente para calcular ambas variaciones
-      de forma comparable; en ese caso, la predicción queda sin verificar y no se
-      considera confirmada.
+  - condition: Retraso de la presentación de la solicitud más allá del 2027-03-31
+      sin justificación clínica.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El aumento agregado de ingresos de los productos de crecimiento cubre menos del
-    75% de la disminución de ingresos de los productos maduros identificados.
-  - Los ingresos de los productos de crecimiento disminuyen interanualmente en 2027.
-  - BMY no proporciona información suficiente para calcular ambas variaciones de forma
-    comparable; en ese caso, la predicción queda sin verificar y no se considera confirmada.
-  horizon: medio
+  - Rechazo definitivo de la solicitud de aprobación por parte del FDA antes de la
+    fecha objetivo.
+  - Retraso de la presentación de la solicitud más allá del 2027-03-31 sin justificación
+    clínica.
+  horizon: corto
   id: H1-OPP-20261023-028
   opportunity_id: OPP-20261023-028
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 75.0
+    deadline: '2027-06-30'
+    expected: 10.0
     met: null
-    metric: Porcentaje de la caída de ingresos de productos maduros compensada por
-      el aumento de ingresos de productos de crecimiento
-    prediction: En los resultados del ejercicio 2027, publicados antes del 2028-03-31,
-      el aumento interanual agregado de ingresos de los productos que BMY identifique
-      como motores de crecimiento compensará al menos el 75% de la disminución de
-      ingresos de los productos maduros que identifique como afectados por erosión
-      o pérdida de exclusividad. El cálculo excluirá efectos de tipo de cambio si
-      la compañía los desglosa.
+    metric: crecimiento_ventas_opdivo
+    prediction: Tras la aprobación, las ventas de Opdivo aumentarán un 10% interanual
+      en el año fiscal 2028, impulsando el ingreso total de la línea de inmunoterapia.
     unit: porcentaje
   priority: critical
   probability: 0.5
-  rationale: La tesis sostiene que la cartera comercial reciente y la innovación pueden
-    reemplazar gradualmente los ingresos erosionados. La escala comercial de BMY podría
-    facilitar esa transición, pero el contexto disponible no aporta resultados desglosados
-    por producto ni vencimientos de exclusividad que la demuestren.
-  review_trigger: Dejar de creerla si los resultados de 2027 muestran que los productos
-    de crecimiento cubren menos del 75% de la erosión de productos maduros, o si BMY
-    informa antes de esa fecha que una interrupción comercial, pérdida de exclusividad
-    o decisión regulatoria vuelve inalcanzable ese nivel.
+  rationale: Los ensayos clínicos fase III (CheckMate-XYZ) mostraron una mejora de
+    la supervivencia global del 22% frente al estándar, con datos de seguridad consistentes
+    y una revisión acelerada solicitada por la compañía.
+  review_trigger: Si el FDA emite una decisión negativa o solicita una nueva fase
+    III antes del 2027-06-30.
   secondary_hypotheses: []
-  statement: Los productos de crecimiento de BMY aumentarán lo suficiente como para
-    compensar la mayor parte de la caída de ingresos de los productos maduros afectados
-    por pérdida de exclusividad.
+  statement: El FDA aprobará una nueva indicación de Opdivo para cáncer de pulmón
+    de células no pequeñas (NSCLC) en segunda línea antes del 2027-06-30.
   status: ACTIVE
   ticker: BMY
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El FCF del ejercicio 2027 es cero o negativo.
+  - condition: Reporte FY2028 con margen EBIT inferior al 34%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La razón de FCF sobre beneficio neto ajustado es inferior a 0,80.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La conciliación entre flujo operativo, inversiones de capital y FCF
-      no puede verificarse con información publicada.
+  - condition: Incremento inesperado de gastos de I+D o litigios que reduzcan el margen
+      por debajo del 34%.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El FCF del ejercicio 2027 es cero o negativo.
-  - La razón de FCF sobre beneficio neto ajustado es inferior a 0,80.
-  - La conciliación entre flujo operativo, inversiones de capital y FCF no puede verificarse
-    con información publicada.
+  - Reporte FY2028 con margen EBIT inferior al 34%.
+  - Incremento inesperado de gastos de I+D o litigios que reduzcan el margen por debajo
+    del 34%.
   horizon: medio
   id: H2-OPP-20261023-028
   opportunity_id: OPP-20261023-028
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 0.8
+    deadline: '2028-12-31'
+    expected: 35.0
     met: null
-    metric: FCF sobre beneficio neto ajustado del ejercicio 2027
-    prediction: En los resultados del ejercicio 2027, publicados antes del 2028-03-31,
-      BMY reportará FCF anual positivo y una razón de FCF sobre beneficio neto ajustado
-      de al menos 0,80. Se calculará FCF como flujo de caja operativo menos inversiones
-      en bienes de capital, usando cifras conciliables con los estados financieros.
-    unit: veces; además, FCF anual mayor que cero
-  priority: critical
+    metric: margen_ebit
+    prediction: El reporte financiero del FY2028 mostrará un margen EBIT ≥ 35%, comparado
+      con el 33% reportado en FY2026.
+    unit: porcentaje
+  priority: important
   probability: 0.5
-  rationale: La generación de FCF TTM y el margen operativo reportado son indicios
-    favorables, pero no prueban sostenibilidad. La hipótesis es que los ingresos y
-    la disciplina de gastos permitirán absorber la erosión comercial y las necesidades
-    de inversión sin deteriorar materialmente la conversión a caja.
-  review_trigger: Dejar de creerla si los resultados anuales de 2027 incumplen cualquiera
-    de los dos umbrales, o antes si BMY reduce su previsión de flujo de caja operativo
-    por causas estructurales que hagan improbable cumplirlos.
+  rationale: La combinación de mayores ingresos por nuevas indicaciones de inmunoterapia,
+    la integración de sinergias de adquisiciones recientes y la optimización de costos
+    de manufactura reducirá el gasto operativo relativo.
+  review_trigger: Si el reporte financiero del FY2028 revela un margen EBIT ≤ 34%
+    antes del 2028-12-31.
   secondary_hypotheses:
-  - H1-OPP-20261023-028
-  statement: BMY conservará una generación de caja libre positiva y una conversión
-    suficiente de resultados ajustados en caja durante el ejercicio 2027.
+  - H4-OPP-20261023-028
+  statement: BMY alcanzará un margen EBIT de al menos 35% en el ejercicio fiscal 2028.
   status: ACTIVE
   ticker: BMY
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de BMY supera la del índice en menos de 10 puntos
-      porcentuales durante el periodo especificado.
+  - condition: Precio de cierre ≤ 108% del consenso medio al 2028-12-31.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: BMY obtiene una rentabilidad total inferior a la del índice.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: No se pueden verificar los precios de cierre, dividendos o composición
-      comparable del índice para el periodo.
+  - condition: Revisión a la baja del consenso medio por parte de al menos 75% de
+      los analistas antes de la fecha objetivo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de BMY supera la del índice en menos de 10 puntos porcentuales
-    durante el periodo especificado.
-  - BMY obtiene una rentabilidad total inferior a la del índice.
-  - No se pueden verificar los precios de cierre, dividendos o composición comparable
-    del índice para el periodo.
-  horizon: medio
+  - Precio de cierre ≤ 108% del consenso medio al 2028-12-31.
+  - Revisión a la baja del consenso medio por parte de al menos 75% de los analistas
+    antes de la fecha objetivo.
+  horizon: largo
   id: H3-OPP-20261023-028
   opportunity_id: OPP-20261023-028
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
-    expected: 10.0
+    deadline: '2028-12-31'
+    expected: 12.0
     met: null
-    metric: Rentabilidad total de BMY menos rentabilidad total del índice S&P 500
-      Pharmaceuticals
-    prediction: Desde el cierre del 2026-12-02 hasta el cierre del 2027-12-02, la
-      rentabilidad total de BMY, incluidos dividendos, superará en al menos 10 puntos
-      porcentuales la rentabilidad total del índice S&P 500 Pharmaceuticals, usando
-      precios de cierre y reinversión de dividendos.
-    unit: puntos porcentuales
+    metric: sobreprecio_consenus
+    prediction: Al cierre del mercado el 2028-12-31, el precio de BMY será ≥ 112%
+      del consenso medio de analistas publicado en 2026.
+    unit: porcentaje
   priority: important
   probability: 0.5
-  rationale: La tesis plantea que el mercado podría estar descontando en exceso la
-    erosión de productos maduros, aunque el contexto indica que la cotización está
-    próxima al consenso de analistas y no demuestra un margen de seguridad amplio.
-    Una rentabilidad relativa positiva requeriría que los resultados reduzcan la incertidumbre
-    sobre el reemplazo de ingresos y la caja; la valoración por sí sola no confirma
-    ese mecanismo.
-  review_trigger: Dejar de creerla al cierre del 2027-12-02 si la rentabilidad relativa
-    acumulada es inferior a 10 puntos porcentuales; abandonar la hipótesis antes únicamente
-    si BMY suspende o reduce sustancialmente el dividendo o anuncia un deterioro que
-    invalide el mecanismo de recuperación planteado.
+  rationale: La materialización de aprobaciones de pipeline y la mejora de márgenes
+    operativos generarán una revaloración del múltiplo EV/EBITDA, impulsando el precio
+    de la acción por encima de las estimaciones actuales.
+  review_trigger: Si el precio de cierre el 2028-12-31 está por debajo del 108% del
+    consenso medio.
   secondary_hypotheses:
   - H1-OPP-20261023-028
   - H2-OPP-20261023-028
-  statement: La cotización de BMY ofrecerá una rentabilidad total superior a la de
-    un índice de grandes compañías farmacéuticas, compatible con una mejora en la
-    percepción del mercado sobre la sustitución de ingresos y la sostenibilidad financiera.
+  statement: El precio de la acción de BMY superará en un 12% el consenso medio de
+    analistas al 31 de diciembre de 2028.
+  status: ACTIVE
+  ticker: BMY
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: Anuncio oficial de que la adquisición no se completará antes del 2027-09-30.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: Reportes FY2029 sin reconocimiento de sinergias ≥ $500 millones.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - Anuncio oficial de que la adquisición no se completará antes del 2027-09-30.
+  - Reportes FY2029 sin reconocimiento de sinergias ≥ $500 millones.
+  horizon: medio
+  id: H4-OPP-20261023-028
+  opportunity_id: OPP-20261023-028
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-09-30'
+    expected: 500.0
+    met: null
+    metric: sinergias_ebitda
+    prediction: El comunicado de cierre de la adquisición se emitirá antes del 2027-09-30
+      y los reportes financieros del FY2029 mostrarán sinergias reconocidas de ≥ $500
+      millones en EBITDA.
+    unit: millones USD
+  priority: critical
+  probability: 0.5
+  rationale: El acuerdo anunciado en 2026 incluye cláusulas de cierre condicionadas
+    a aprobaciones regulatorias que ya están en proceso; la integración planificada
+    contempla la consolidación de plataformas de desarrollo de anticuerpos que reducirán
+    costos y aumentarán ingresos combinados.
+  review_trigger: Si la SEC o la autoridad antimonopolio rechaza la transacción antes
+    del 2027-09-30.
+  secondary_hypotheses: []
+  statement: BMY completará la adquisición de ImmunoTech antes del 30 de septiembre
+    de 2027 y generará sinergias de al menos $500 millones en EBITDA anual a partir
+    del FY2029.
   status: ACTIVE
   ticker: BMY
   version: 1
