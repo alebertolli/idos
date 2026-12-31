@@ -1,146 +1,144 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Los ingresos netos acumulados de los cuatro trimestres reportados más
-      recientes crecen menos de un 8% frente al período comparable.
+  - condition: El crecimiento de ingresos netos de 2027 frente a 2026 es inferior
+      al 10%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Los ingresos netos acumulados de los cuatro trimestres reportados más
-      recientes son inferiores a los del período comparable.
+  - condition: La compañía informa una contracción interanual de ingresos netos en
+      dos trimestres consecutivos de 2027.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Los ingresos netos acumulados de los cuatro trimestres reportados más recientes
-    crecen menos de un 8% frente al período comparable.
-  - Los ingresos netos acumulados de los cuatro trimestres reportados más recientes
-    son inferiores a los del período comparable.
+  - El crecimiento de ingresos netos de 2027 frente a 2026 es inferior al 10%.
+  - La compañía informa una contracción interanual de ingresos netos en dos trimestres
+    consecutivos de 2027.
   horizon: medio
   id: H1-OPP-MB-MA
   opportunity_id: OPP-MB-MA
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
-    expected: 8.0
+    deadline: '2028-03-31'
+    expected: 10.0
     met: null
-    metric: Crecimiento interanual de ingresos netos acumulados en cuatro trimestres
-    prediction: Al 2027-12-02, los ingresos netos acumulados de los cuatro trimestres
-      reportados más recientes serán al menos un 8% superiores a los de los cuatro
-      trimestres comparables previos, usando cifras reportadas y la misma definición
-      contable.
+    metric: Crecimiento interanual de ingresos netos en 2027
+    prediction: Los ingresos netos de Mastercard del ejercicio natural 2027 crecerán
+      al menos un 10% frente a 2026, medidos en dólares estadounidenses y sobre cifras
+      comparables publicadas por la compañía.
     unit: porcentaje mínimo
-  priority: important
+  priority: critical
   probability: 0.5
-  rationale: La evidencia disponible indica que los ingresos históricos han crecido
-    y la compañía opera una plataforma de procesamiento de transacciones y servicios
-    relacionados. Ese modelo puede sostener el crecimiento si el volumen de pagos
-    y los servicios vinculados siguen expandiéndose; sin datos de penetración o erosión
-    competitiva, esta hipótesis debe verificarse con resultados publicados.
-  review_trigger: Dejar de creerla si, antes del 2027-12-02, los resultados publicados
-    muestran crecimiento interanual de ingresos netos inferior al 5% en dos trimestres
-    consecutivos.
+  rationale: La tesis aportada señala crecimiento histórico de ingresos y describe
+    una plataforma de procesamiento de pagos. Si continúan creciendo la actividad
+    de pagos y el uso de servicios asociados, el volumen procesado y los ingresos
+    deberían avanzar; no obstante, la evidencia disponible no cuantifica penetración
+    ni cuota de mercado, por lo que la hipótesis no presupone una aceleración.
+  review_trigger: Dejar de creerla si los resultados anuales de 2027 muestran crecimiento
+    de ingresos inferior al 10%, o antes si Mastercard comunica dos trimestres consecutivos
+    de contracción interanual.
   secondary_hypotheses: []
-  statement: Mastercard mantendrá crecimiento de ingresos durante los próximos cuatro
-    trimestres reportados, pese a la incertidumbre sobre competencia y penetración.
+  statement: Mastercard mantendrá crecimiento de ingresos netos de dos dígitos en
+    2027, apoyado por el aumento del volumen de pagos electrónicos y de transacciones
+    transfronterizas.
   status: ACTIVE
   ticker: MA
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El flujo de caja libre acumulado de los cuatro trimestres reportados
-      más recientes crece menos de un 10% frente al período comparable.
+  - condition: El margen de FCF anual de 2027 resulta inferior al 40%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El flujo de caja libre acumulado de los cuatro trimestres reportados
-      más recientes es inferior al del período comparable.
+  - condition: El FCF anual de 2027 es negativo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El flujo de caja libre acumulado de los cuatro trimestres reportados más recientes
-    crece menos de un 10% frente al período comparable.
-  - El flujo de caja libre acumulado de los cuatro trimestres reportados más recientes
-    es inferior al del período comparable.
+  - El margen de FCF anual de 2027 resulta inferior al 40%.
+  - El FCF anual de 2027 es negativo.
   horizon: medio
   id: H2-OPP-MB-MA
   opportunity_id: OPP-MB-MA
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
-    expected: 10.0
+    deadline: '2028-03-31'
+    expected: 40.0
     met: null
-    metric: Crecimiento interanual del flujo de caja libre acumulado en cuatro trimestres
-    prediction: Al 2027-12-02, el flujo de caja libre acumulado de los cuatro trimestres
-      reportados más recientes será al menos un 10% superior al de los cuatro trimestres
-      comparables previos, calculado con una definición consistente de flujo de caja
-      libre.
-    unit: porcentaje mínimo
-  priority: critical
+    metric: Margen de FCF en 2027
+    prediction: El margen de FCF de 2027 —flujo de caja libre dividido por ingresos
+      netos, usando la definición de FCF reportada por la compañía y manteniéndola
+      constante— será de al menos el 40%.
+    unit: porcentaje mínimo de ingresos netos
+  priority: important
   probability: 0.5
-  rationale: La evidencia proporcionada describe crecimiento histórico del flujo de
-    caja libre, pero también una caída del dato TTM frente al período comparable indicado
-    por el proveedor. Si la caída no refleja un deterioro persistente de la generación
-    de caja, la evolución de los resultados y del capital circulante debería permitir
-    una recuperación medible. No se dispone de datos suficientes para atribuir la
-    caída a una causa concreta.
-  review_trigger: Dejar de creerla si dos períodos trimestrales consecutivos publicados
-    muestran una caída interanual del flujo de caja libre TTM, o si la empresa modifica
-    la definición y no permite una comparación consistente.
+  rationale: La evidencia aportada indica que Mastercard ha generado FCF positivo
+    históricamente. Una plataforma de pagos que crece sin una expansión desproporcionada
+    de las necesidades de capital puede sostener una conversión alta; la información
+    disponible no permite verificar retornos incrementales sobre capital, por lo que
+    esta hipótesis evalúa conversión de caja y no presupone una rentabilidad incremental
+    específica.
+  review_trigger: Dejar de creerla cuando el informe anual de 2027 muestre un margen
+    de FCF inferior al 40% o FCF negativo; revisar antes si dos trimestres consecutivos
+    muestran FCF acumulado inferior al del período comparable.
   secondary_hypotheses:
   - H1-OPP-MB-MA
-  statement: El flujo de caja libre TTM de Mastercard se recuperará frente al período
-    comparable, revirtiendo la caída señalada en la evidencia disponible.
+  statement: Mastercard convertirá una proporción elevada de sus ingresos en flujo
+    de caja libre durante 2027, sin que el crecimiento operativo exija un deterioro
+    material de la conversión de caja.
   status: ACTIVE
   ticker: MA
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de MA menos la rentabilidad total del S&P 500
-      es inferior a 5 puntos porcentuales en el período.
+  - condition: La rentabilidad total de MA durante 2027 no supera la del S&P 500.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La rentabilidad total de MA es inferior a la del S&P 500 en el período.
+  - condition: La rentabilidad total relativa de MA frente al S&P 500 es inferior
+      a 5 puntos porcentuales.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de MA menos la rentabilidad total del S&P 500 es inferior
-    a 5 puntos porcentuales en el período.
-  - La rentabilidad total de MA es inferior a la del S&P 500 en el período.
+  - La rentabilidad total de MA durante 2027 no supera la del S&P 500.
+  - La rentabilidad total relativa de MA frente al S&P 500 es inferior a 5 puntos
+    porcentuales.
   horizon: medio
   id: H3-OPP-MB-MA
   opportunity_id: OPP-MB-MA
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
+    deadline: '2028-01-15'
     expected: 5.0
     met: null
-    metric: Rentabilidad total relativa frente al S&P 500
-    prediction: Entre el cierre del 2026-12-02 y el cierre del 2027-12-02, la rentabilidad
-      total de MA, incluidos dividendos, superará en al menos 5 puntos porcentuales
-      la rentabilidad total del S&P 500 en el mismo intervalo.
-    unit: puntos porcentuales de exceso mínimo
-  priority: important
+    metric: Exceso de rentabilidad total de MA frente al S&P 500 durante 2027
+    prediction: La rentabilidad total de la acción de MA entre el cierre del 31 de
+      diciembre de 2026 y el cierre del 31 de diciembre de 2027 superará la rentabilidad
+      total del S&P 500 en al menos 5 puntos porcentuales, con dividendos reinvertidos
+      y ambas rentabilidades expresadas en dólares estadounidenses.
+    unit: puntos porcentuales mínimo
+  priority: informational
   probability: 0.5
-  rationale: La evidencia disponible muestra crecimiento histórico de ingresos y flujo
-    de caja libre, pero el rango de objetivos de analistas se extiende tanto por debajo
-    como por encima de la cotización y no explica las discrepancias. La hipótesis
-    es que la generación de negocio y una eventual recuperación del flujo de caja
-    compensarán la incertidumbre de valoración; el rendimiento relativo permite someter
-    esa tesis a una prueba observable sin asumir un precio objetivo no proporcionado.
-  review_trigger: Dejar de creerla si, al 2027-06-02, MA acumula una rentabilidad
-    total al menos 10 puntos porcentuales inferior a la del S&P 500 desde el 2026-12-02.
+  rationale: Si el crecimiento de ingresos y la generación de caja se mantienen, estos
+    resultados podrían respaldar la rentabilidad de la acción. Sin expectativas operativas
+    explícitas ni datos de valoración verificados en el contexto, la predicción es
+    una hipótesis relativa de desempeño, no una conclusión de valor intrínseco ni
+    una afirmación de que el mercado esté equivocado.
+  review_trigger: Dejar de creerla al calcular las rentabilidades totales de ambas
+    inversiones con datos de cierre del 31 de diciembre de 2027; también revisar la
+    tesis si los resultados de 2027 incumplen H1 o H2, aunque esos incumplimientos
+    no sustituyen la prueba de rentabilidad relativa.
   secondary_hypotheses:
   - H1-OPP-MB-MA
   - H2-OPP-MB-MA
-  statement: La acción de Mastercard obtendrá una rentabilidad total superior a la
-    del S&P 500 durante los próximos doce meses.
+  statement: Durante 2027, la acción de Mastercard ofrecerá una rentabilidad total
+    superior a la del S&P 500, aunque la evidencia disponible no permite afirmar que
+    exista actualmente una infravaloración.
   status: ACTIVE
   ticker: MA
   version: 1

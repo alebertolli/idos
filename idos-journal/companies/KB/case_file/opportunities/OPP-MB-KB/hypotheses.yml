@@ -1,130 +1,6 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Los gastos operativos totales al cierre del FY2027 son al menos un
-      2% superiores al nivel FY2026.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La empresa no publica evidencia de cierre de sucursales o reingeniería
-      de procesos.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - Los gastos operativos totales al cierre del FY2027 son al menos un 2% superiores
-    al nivel FY2026.
-  - La empresa no publica evidencia de cierre de sucursales o reingeniería de procesos.
-  horizon: corto
-  id: H1-OPP-MB-KB
-  opportunity_id: OPP-MB-KB
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-06-30'
-    expected: 5.0
-    met: null
-    metric: reducción_gastos_operativos
-    prediction: Los gastos operativos totales (excluyendo intereses) disminuirán un
-      5% o más en comparación con el nivel reportado en el FY2026.
-    unit: porcentaje
-  priority: critical
-  probability: 0.5
-  rationale: La gerencia ha anunciado un plan de reingeniería de procesos y cierre
-    de sucursales poco rentables, respaldado por precedentes de reducción de costos
-    en otros conglomerados financieros coreanos.
-  review_trigger: Si al 2027-06-30 los gastos operativos no muestran una reducción
-    mínima del 2% respecto a FY2026, la hipótesis se descartará.
-  secondary_hypotheses: []
-  statement: KB Financial Group implementará un programa de optimización de costos
-    que reducirá sus gastos operativos en al menos un 5% respecto al FY2026.
-  status: ACTIVE
-  ticker: KB
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El FCF reportado al cierre del FY2027 es negativo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La empresa incrementa significativamente su inversión de capital sin
-      compensar con mayores ingresos.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El FCF reportado al cierre del FY2027 es negativo.
-  - La empresa incrementa significativamente su inversión de capital sin compensar
-    con mayores ingresos.
-  horizon: medio
-  id: H2-OPP-MB-KB
-  opportunity_id: OPP-MB-KB
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-12-31'
-    expected: 0.0
-    met: null
-    metric: flujo_caja_libre
-    prediction: El FCF reportado para el FY2027 será mayor a 0 KRW.
-    unit: KRW
-  priority: important
-  probability: 0.5
-  rationale: La reducción de costos operativos (H1) y la venta de activos no estratégicos
-    anunciada en Q4 2026 deberían mejorar la generación de efectivo, mientras que
-    la deuda neta se mantendrá estable.
-  review_trigger: Si al 2027-12-31 el FCF sigue siendo negativo, la hipótesis se considerará
-    falsificada.
-  secondary_hypotheses:
-  - H1-OPP-MB-KB
-  statement: El flujo de caja libre (FCF) de KB Financial Group será positivo en el
-    FY2027.
-  status: ACTIVE
-  ticker: KB
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El P/B promedio de los últimos 10 días antes del 2028-03-31 se mantiene
-      > 0.9.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El precio de la acción sube de forma sostenida sin corrección significativa.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El P/B promedio de los últimos 10 días antes del 2028-03-31 se mantiene > 0.9.
-  - El precio de la acción sube de forma sostenida sin corrección significativa.
-  horizon: largo
-  id: H3-OPP-MB-KB
-  opportunity_id: OPP-MB-KB
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-03-31'
-    expected: 0.8
-    met: null
-    metric: P/B
-    prediction: El P/B promedio de los últimos 10 días de cotización será ≤ 0.8.
-    unit: ratio
-  priority: important
-  probability: 0.5
-  rationale: Los analistas han señalado que el mercado sobrevalora la acción; una
-    mejora en la rentabilidad y liquidez debería llevar a una corrección a la baja
-    del precio relativo al valor contable.
-  review_trigger: Si al 2028-03-31 el P/B no ha alcanzado 0.8, la hipótesis se considerará
-    rechazada.
-  secondary_hypotheses:
-  - H2-OPP-MB-KB
-  statement: El múltiplo precio/valor contable (P/B) de KB Financial Group caerá por
-    debajo de 0.8 antes del 31/03/2028, reflejando una revaloración del mercado tras
-    la mejora operativa.
-  status: ACTIVE
-  ticker: KB
-  version: 1
-- confidence: 0.0
-  falsification:
   - condition: La deuda neta al 31/12/2027 es > 95% de la deuda neta al 31/12/2026.
     metric: ''
     threshold: 0.0
@@ -161,6 +37,163 @@ hypotheses:
   secondary_hypotheses: []
   statement: KB Financial Group reducirá su deuda neta total en al menos un 10% para
     el cierre del FY2027 mediante amortizaciones y emisión de instrumentos de capital.
+  status: ACTIVE
+  ticker: KB
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El crecimiento interanual de los préstamos netos consolidados al 2027-12-31
+      es inferior al 3%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La entidad informa una contracción interanual de los préstamos netos
+      en su principal negocio bancario.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El crecimiento interanual de los préstamos netos consolidados al 2027-12-31 es
+    inferior al 3%.
+  - La entidad informa una contracción interanual de los préstamos netos en su principal
+    negocio bancario.
+  horizon: medio
+  id: H1-OPP-MB-KB
+  opportunity_id: OPP-MB-KB
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-03-31'
+    expected: 3.0
+    met: null
+    metric: Crecimiento interanual de préstamos netos consolidados
+    prediction: Los préstamos netos consolidados al 2027-12-31 serán al menos un 3%
+      superiores a los del 2026-12-31, medidos en moneda constante o con ajuste explícito
+      por efectos cambiarios y perímetro.
+    unit: '%'
+  priority: important
+  probability: 0.5
+  rationale: La información disponible indica crecimiento histórico de ingresos y
+    beneficio neto hasta el TTM terminado el 2026-09-30, lo que es compatible con
+    una actividad de intermediación en expansión. Sin datos sobre volúmenes, composición
+    o demanda futura, esta hipótesis debe tratarse como una expectativa verificable,
+    no como una tendencia ya confirmada.
+  review_trigger: Dejar de creerla si los resultados publicados para el ejercicio
+    2027 muestran crecimiento de préstamos inferior al 3%, o si una comunicación oficial
+    antes de esa publicación anticipa contracción anual en el negocio bancario principal.
+  secondary_hypotheses: []
+  statement: KB Financial Group mantendrá crecimiento en su negocio bancario principal
+    durante 2027, con expansión interanual de los préstamos netos al cierre del ejercicio.
+  status: ACTIVE
+  ticker: KB
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El ROE del ejercicio 2027 es inferior al 9%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La ratio de préstamos dudosos al cierre de 2027 es igual o superior
+      al 1,5%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La entidad cambia la definición de una métrica y no publica una conciliación
+      que permita compararla con el periodo anterior.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El ROE del ejercicio 2027 es inferior al 9%.
+  - La ratio de préstamos dudosos al cierre de 2027 es igual o superior al 1,5%.
+  - La entidad cambia la definición de una métrica y no publica una conciliación que
+    permita compararla con el periodo anterior.
+  horizon: medio
+  id: H2-OPP-MB-KB
+  opportunity_id: OPP-MB-KB
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-03-31'
+    expected: 9.0
+    met: null
+    metric: ROE del ejercicio 2027
+    prediction: Para el ejercicio terminado el 2027-12-31, KB reportará un ROE de
+      al menos el 9% y una ratio de préstamos dudosos inferior al 1,5%, usando las
+      definiciones divulgadas por la entidad y comparables con las del ejercicio anterior.
+    unit: '%'
+  priority: critical
+  probability: 0.5
+  rationale: 'El crecimiento histórico del beneficio neto es una señal favorable,
+    pero por sí solo no demuestra rentabilidad bancaria sostenible ni calidad de activos.
+    La hipótesis vincula la continuidad de la generación de beneficios con dos resultados
+    observables: ROE y morosidad, que permitirán evaluar si el desempeño resiste el
+    coste del riesgo.'
+  review_trigger: Dejar de creerla al publicarse los resultados auditados de 2027
+    si falla cualquiera de los umbrales de ROE o calidad de activos, o antes si KB
+    anuncia pérdidas crediticias que hagan inviable alcanzar ambos objetivos.
+  secondary_hypotheses:
+  - H1-OPP-MB-KB
+  statement: KB Financial Group sostendrá una rentabilidad sobre el capital ordinario
+    tangible de al menos el 9% en el ejercicio 2027 sin deterioro material de la calidad
+    de activos.
+  status: ACTIVE
+  ticker: KB
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La rentabilidad total acumulada de KB es igual o inferior a la del
+      índice financiero de referencia durante el periodo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La diferencia de rentabilidad total a favor de KB es inferior a 5 puntos
+      porcentuales.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: No se puede reconstruir una serie comparable de precios ajustados por
+      dividendos para KB y el índice.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La rentabilidad total acumulada de KB es igual o inferior a la del índice financiero
+    de referencia durante el periodo.
+  - La diferencia de rentabilidad total a favor de KB es inferior a 5 puntos porcentuales.
+  - No se puede reconstruir una serie comparable de precios ajustados por dividendos
+    para KB y el índice.
+  horizon: largo
+  id: H3-OPP-MB-KB
+  opportunity_id: OPP-MB-KB
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-12-31'
+    expected: 5.0
+    met: null
+    metric: Exceso de rentabilidad total acumulada frente al índice financiero surcoreano
+    prediction: Entre el 2026-12-31 y el 2028-12-31, la rentabilidad total de KB —incluidos
+      dividendos reinvertidos— superará en al menos 5 puntos porcentuales la del índice
+      financiero surcoreano de referencia seleccionado antes de iniciar la medición.
+    unit: puntos porcentuales
+  priority: important
+  probability: 0.5
+  rationale: El paquete disponible no incluye estimaciones futuras ni una valoración
+    intrínseca que permita afirmar que la acción está infravalorada. Por ello, la
+    hipótesis de mercado se formula como una comparación observable de rendimiento,
+    sin presuponer un múltiplo inicial ni una convergencia de valoración. La continuidad
+    del crecimiento y la rentabilidad bancaria podría favorecer el desempeño relativo,
+    pero esa relación debe comprobarse.
+  review_trigger: Dejar de creerla si al 2028-12-31 KB no supera al índice de referencia
+    por al menos 5 puntos porcentuales; también se suspende la evaluación si el índice
+    elegido deja de ser representativo o no dispone de datos comparables.
+  secondary_hypotheses:
+  - H1-OPP-MB-KB
+  - H2-OPP-MB-KB
+  statement: La rentabilidad total para el accionista de KB Financial Group superará
+    a la del índice de referencia del sector financiero surcoreano durante los dos
+    años posteriores a la fecha de corte.
   status: ACTIVE
   ticker: KB
   version: 1

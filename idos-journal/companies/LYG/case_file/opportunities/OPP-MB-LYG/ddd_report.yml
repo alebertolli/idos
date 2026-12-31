@@ -1,110 +1,120 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - La cobertura de segmentos sugiere exposición a varios negocios financieros, pero
-    no prueba diversificación económica efectiva ni ventaja competitiva.
-  - El FCF negativo reportado merece seguimiento, aunque el paquete no permite establecer
-    comparabilidad contable con la serie histórica.
-  - 'Ingresos TTM reportados de 20,152 y beneficio neto TTM de 5,736, ambos con período
-    terminado el 2026-09-30; fuente: https://stockanalysis.com/stocks/lyg/financials/.'
-  - 'FCF TTM reportado de -3,830,000,000 con período terminado el 2026-09-30; fuente:
-    https://stockanalysis.com/stocks/LYG/statistics/.'
-  - 'Cotización USD 5.415 al 2026-10-26; fuente: https://finance.yahoo.com/quote/LYG/.'
-  - 'Rango de objetivos USD 5.95–6.96 observado el 2026-12-02; fuente: https://stockanalysis.com/stocks/lyg/forecast/.'
+  - La descripción de varios segmentos sugiere una actividad diversificada, pero no
+    demuestra ventaja competitiva ni retornos superiores.
+  - Los objetivos de analistas permiten presentar anclas observadas para escenarios,
+    pero no validar una expectativa de valoración fundamental.
+  - La evidencia suministrada no basta para clasificar LYG como oportunidad multibagger.
+  - El resumen financiero describe a Lloyds Banking Group como proveedor de servicios
+    bancarios y financieros para clientes minoristas y comerciales del Reino Unido;
+    la descripción de segmentos incluye Retail, Commercial Banking e Insurance, Pensions
+    and Investments.
+  - StockAnalysis reporta ingresos TTM de 20.152 millones en la serie de estados financieros,
+    beneficio neto TTM de 5.736 millones y FCF TTM de -3.730 millones, todos con período
+    terminado el 2026-09-30; las unidades y escalas no están reconciliadas entre campos.
+  - La ficha de mercado registra precio de USD 5.415 al 2026-10-26; el rango de objetivos
+    de analistas es USD 5.95–6.96 al 2026-12-31.
+  - YFinance registra momentum de precio a 12 meses de 15.2128%, drawdown de 13.7739%
+    y volatilidad a 90 días de 26.4849%, con períodos terminados el 2026-10-26.
   preguntas_abiertas:
-  - ¿Qué explican el FCF negativo y la diferencia de unidades aparentes entre estadísticas
-    e históricos del proveedor?
-  - ¿Cuáles son los retornos sobre capital, la posición de capital regulatorio y la
-    calidad de activos en períodos comparables?
-  - ¿Qué supuestos, metodología y fecha de corte sustentan los objetivos de analistas?
-  - ¿Cómo evolucionan penetración de mercado, competencia, reinversión, dividendos
-    y recompras?
+  - ¿Qué definiciones, moneda y escala utiliza la fuente para cada cifra financiera,
+    y cómo se reconcilian con los estados publicados por la entidad?
+  - ¿Cuáles son los retornos sobre capital, necesidades de capital regulatorio, coste
+    del riesgo y resultados por segmento en períodos comparables?
+  - ¿Qué objetivos, supuestos y fecha de horizonte sustentan el rango de analistas,
+    más allá de los precios objetivo publicados?
+  - ¿Cuál ha sido la evolución histórica de acciones diluidas, recompras, dividendos
+    y reinversión?
 catalizadores_previos: &id001
 - descripcion: ''
-  generated_at: '2026-11-21T16:39:00.981256-03:00'
+  generated_at: '2026-12-02T10:55:10.117338-03:00'
   horizonte: ''
   impacto: ''
   nivel_confianza: ''
   opp_id: OPP-MB-LYG
   probabilidad_anterior: null
 - descripcion: ''
-  generated_at: '2026-11-21T16:39:00.981256-03:00'
+  generated_at: '2026-12-02T10:55:10.117338-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-LYG
+  probabilidad_anterior: null
+- descripcion: ''
+  generated_at: '2026-12-02T10:55:10.117338-03:00'
   horizonte: ''
   impacto: ''
   nivel_confianza: ''
   opp_id: OPP-MB-LYG
   probabilidad_anterior: null
 clasificacion_oportunidad:
-  categoria: RESEARCH_REQUIRED
-  justificacion: El paquete asigna a LYG el perfil MULTIBAGGERS y un discovery_score
-    de 69.71 al 2026-10-26; la evidencia disponible no basta para validar una tesis
-    de crecimiento compuesto.
+  categoria: Research requerido; evidencia insuficiente para validar una tesis de
+    crecimiento tipo multibagger
+  justificacion: El paquete registra momentum de precio positivo a 12 meses, pero
+    no aporta evidencia suficiente sobre retornos sobre capital, reinversión, ventaja
+    competitiva ni valoración fundamental. La entidad es un grupo bancario diversificado
+    del Reino Unido, según el resumen financiero.
 comparativa_catalizadores: []
 dominio_business_quality:
-  analisis: El grupo opera en Retail, Commercial Banking e Insurance, Pensions and
-    Investments, según el resumen financiero sin período indicado. No hay evidencia
-    suficiente en el paquete para valorar moat, penetración de mercado, calidad de
-    management, asignación de capital o retornos sobre capital.
-  rating: No validado
+  analisis: El resumen describe una franquicia bancaria con actividades de banca minorista,
+    comercial y seguros, pensiones e inversiones en el Reino Unido. No hay evidencia
+    suficiente en el paquete para medir cuota de mercado, costes de cambio, poder
+    de fijación de precios, persistencia de retornos sobre capital, calidad de gestión
+    o erosión competitiva.
+  rating: No concluyente
 dominio_catalizadores:
-- catalizador: Una mejora verificable de ingresos o beneficio neto podría aportar
-    evidencia sobre la evolución operativa; los datos disponibles incluyen ingresos
-    TTM de 20,152 y beneficio neto TTM de 5,736, ambos al 2026-09-30, en importes
-    reportados por el proveedor.
-  fuentes:
-  - name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/lyg/financials/
-- catalizador: Una publicación de resultados con datos comparables de márgenes, capital,
-    crédito y retorno sobre capital ayudaría a comprobar la tesis; el paquete no aporta
-    esas series verificables.
-  fuentes: []
-- catalizador: La actualización de objetivos de analistas podría cambiar la referencia
-    observada de mercado; el consenso actual del paquete fue observado el 2026-12-02.
-  fuentes:
-  - name: stockanalysis
-    url: https://stockanalysis.com/stocks/lyg/forecast/
-  - name: yfinance
-    url: https://finance.yahoo.com/quote/LYG/
+- catalizador: Una nueva publicación financiera con cifras comparables por segmento
+    podría aclarar la trayectoria de ingresos y beneficios.
+  hito: Obtener estados financieros y resultados por segmento para períodos comparables
+    posteriores al 2026-09-30.
+- catalizador: La conciliación del FCF con estados de flujo de caja y métricas bancarias
+    podría determinar si la serie agregada es informativa para evaluar la generación
+    económica.
+  hito: Verificar definición, moneda, escala y componentes de FCF para TTM y años
+    fiscales.
+- catalizador: Datos verificables de acciones diluidas y distribución de capital permitirían
+    evaluar dilución y asignación de capital.
+  hito: Obtener serie histórica de acciones diluidas, dividendos y recompras con períodos
+    y fuentes.
 dominio_esg_supply_chain: {}
 dominio_financial_health: {}
 dominio_growth: {}
 dominio_management: {}
 dominio_riesgos:
-- fuentes:
-  - name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/LYG/statistics/
-  riesgo: El FCF reportado para TTM al 2026-09-30 fue negativo en USD 3.83 mil millones;
-    su comparabilidad con los importes históricos de FCF del proveedor no está establecida
-    en el paquete.
-- fuentes: []
-  riesgo: No se proporcionan métricas verificables suficientes para evaluar retornos
-    sobre capital, solvencia bancaria regulatoria, calidad del crédito o pérdidas
-    crediticias.
-- fuentes: []
-  riesgo: Las series de acciones necesarias para medir dilución y crecimiento del
-    número de acciones no están incluidas en la evidencia financiera.
-- fuentes:
-  - name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/LYG/statistics/
-  - name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/lyg/financials/
-  riesgo: Los datos de deuda, efectivo y EBITDA suministrados no bastan para calcular
-    una razón deuda neta/EBITDA comparable; además, EBITDA figura como n/a.
+- evidencia: StockAnalysis, estados financieros; TTM terminado el 2026-09-30.
+  riesgo: La serie de FCF muestra valores negativos en FY2024 y FY2025, y el dato
+    TTM también es negativo; su interpretación como indicador de liquidez o generación
+    económica bancaria requiere conciliación con estados financieros del banco.
+- evidencia: StockAnalysis, estadísticas; período TTM terminado el 2026-09-30.
+  riesgo: No se aportan cifras verificables de EBIT, EBITDA o cobertura de intereses;
+    esas métricas no permiten evaluar el apalancamiento y la capacidad de servicio
+    de deuda con este paquete.
+- evidencia: Resumen financiero y StockAnalysis, estados financieros; datos hasta
+    TTM terminado el 2026-09-30.
+  riesgo: Los datos agregados de ingresos, beneficio neto y balances no separan desempeño
+    por segmento, evolución de márgenes ni calidad crediticia.
+- evidencia: StockAnalysis informa acciones en circulación actuales, pero no una historia
+    de acciones diluidas en el material suministrado.
+  riesgo: El paquete no aporta serie de acciones diluidas comparable; no se puede
+    validar la dilución reciente ni su tendencia de tres años.
 error_mercado:
-  catalizador_cambio: No hay en el paquete un catalizador fechado y verificable que
-    permita atribuir la diferencia entre cotización y objetivos a una revisión concreta
-    de expectativas.
-  conclusion_error_valoracion: 'No se valida un error de valoración: los objetivos
-    son referencias observadas, no una valoración intrínseca independiente.'
-  consenso_actual: La cotización observada fue USD 5.415 el 2026-10-26; el consenso
-    de precio objetivo reportado el 2026-12-02 fue USD 6.28, con rango USD 5.95–6.96.
-  hipotesis_contraria: El rango de objetivos sugiere una visión positiva frente a
-    la cotización observada, pero el paquete no aporta estimaciones de beneficios,
-    valoración ni supuestos de analistas que expliquen esa diferencia.
-  razonamiento: La cotización es de 2026-10-26 y los objetivos de analistas se observaron
-    el 2026-12-02; la diferencia temporal y la falta de metodología publicada en la
-    evidencia impiden tratarlos como una comparación simultánea.
-generated_at: '2026-12-02T10:55:10.117338-03:00'
+  catalizador_cambio: Resultados financieros posteriores con información comparable
+    sobre ingresos, rentabilidad, calidad crediticia y capital podrían permitir reevaluar
+    la brecha entre precio y expectativas.
+  conclusion_error_valoracion: No se valida un error de valoración. Los objetivos
+    de analistas son anclas observadas, no una valoración intrínseca ni prueba de
+    infravaloración.
+  consenso_actual: El resumen registra un precio de USD 5.415 al 2026-10-26 y un consenso
+    de precio objetivo medio de USD 6.28, con rango de USD 5.95–6.96, observado al
+    2026-12-31.
+  hipotesis_contraria: La evidencia disponible no permite establecer una expectativa
+    de mercado sobre beneficios, márgenes, coste del riesgo o retornos sobre capital
+    que pueda contrastarse con una hipótesis contraria.
+  razonamiento: El paquete contiene precio, objetivos de analistas y datos financieros
+    agregados, pero no estimaciones de beneficios, múltiplos, coste de capital ni
+    metodología de valoración verificable.
+generated_at: '2026-12-31T20:38:40.425869-03:00'
 integridad_tesis: {}
 opinion_valoracion: ''
 opp_id: OPP-MB-LYG
@@ -132,7 +142,7 @@ prompt_inputs:
   insider_ownership: 0
   name: Lloyds Banking Group plc
   operating_margin: 42.94
-  pe_ratio: 9.86
+  pe_ratio: 9.63
   products: ''
   revenue: 26750000000.0
   revenue_growth: 11.96
@@ -145,43 +155,44 @@ ratios_investigados:
   metric: revenue_cagr_3y_pct
   period_end: '2025-12-31'
   sources:
-  - name: stockanalysis.com
+  - name: StockAnalysis
     url: https://stockanalysis.com/stocks/lyg/financials/
   status: unavailable
   unit: percent
   value: null
 - formula: (FCF_t / FCF_t-1) - 1; requiere FCF comparable y positivo en ambos períodos
   inputs:
+    fcf: -3730000000.0
     fcf_history:
-      FY 2024: -20085
-      FY 2025: -12852
-  limitations: 'No hay dos períodos positivos comparables: los valores FY 2024 y FY
-    2025 son negativos; además, la unidad histórica está reportada como source_reported_amount.'
+      FY 2023: 7809.0
+      FY 2024: -20085.0
+      FY 2025: -12852.0
+  limitations: 'No hay dos períodos consecutivos con FCF positivo: FY2024 y FY2025
+    son negativos. Además, el FCF TTM de estadísticas y la serie histórica no tienen
+    escala/unidad conciliada.'
   metric: fcf_growth_pct
-  period_end: '2025-12-31'
+  period_end: '2026-09-30'
   sources:
-  - name: stockanalysis.com
+  - name: StockAnalysis
     url: https://stockanalysis.com/stocks/lyg/financials/
+  - name: StockAnalysis
+    url: https://stockanalysis.com/stocks/LYG/statistics/
   status: unavailable
   unit: percent
   value: null
-- formula: FCF / net_income * 100
+- formula: FCF / net_income * 100; informar no significativo si net_income <= 0
   inputs:
-    fcf:
-      period_end: '2026-09-30'
-      value: -3830000000
+    fcf: -3730000000.0
     net_income_history:
-      TTM: 5736
-      period_end: '2026-09-30'
-  limitations: No se calcula porque el FCF está reportado en USD y el net income como
-    source_reported_amount, sin moneda ni escala explícitas; no se puede validar compatibilidad
-    de unidades.
+      TTM: 5736.0
+  limitations: No puede validarse compatibilidad de moneda y escala entre FCF de estadísticas
+    y beneficio neto de la serie financiera; por ello no se calcula una conversión.
   metric: fcf_conversion_pct
   period_end: '2026-09-30'
   sources:
-  - name: stockanalysis.com
+  - name: StockAnalysis
     url: https://stockanalysis.com/stocks/LYG/statistics/
-  - name: stockanalysis.com
+  - name: StockAnalysis
     url: https://stockanalysis.com/stocks/lyg/financials/
   status: unavailable
   unit: percent
@@ -189,36 +200,32 @@ ratios_investigados:
 - formula: (total_debt - cash_and_equivalents) / EBITDA
   inputs:
     cash_and_investments_history:
-      Current: 334628
-      period_end: '2026-09-30'
+      Current: 334628.0
     ebitda: n/a
     total_debt_history:
-      Current: 168199
-      period_end: '2026-09-30'
-  limitations: EBITDA figura como n/a; además, los importes de deuda y efectivo no
-    especifican moneda o escala en el paquete. No se puede formar una razón validada.
+      Current: 168199.0
+  limitations: EBITDA aparece como n/a en estadísticas para TTM terminado el 2026-09-30.
+    No se calcula el ratio sin denominador; además, las cifras de balance no tienen
+    unidad monetaria/escala explícita.
   metric: net_debt_ebitda
   period_end: '2026-09-30'
   sources:
-  - name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/LYG/statistics/
-  - name: stockanalysis.com
+  - name: StockAnalysis
     url: https://stockanalysis.com/stocks/lyg/financials/
+  - name: StockAnalysis
+    url: https://stockanalysis.com/stocks/LYG/statistics/
   status: unavailable
   unit: x
   value: null
 - formula: (diluted_shares_t / diluted_shares_t-1) - 1
   inputs:
-    shares_outstanding:
-      period_end: '2026-09-30'
-      value: 57410000000
-  limitations: Se informa una cifra de acciones en un período, pero falta una serie
-    comparable del período anterior o acciones diluidas históricas para calcular variación
-    interanual.
+    shares_outstanding: 14350000000.0
+  limitations: Sólo se aporta acciones en circulación actuales; falta una cifra comparable
+    del período anterior y no se aporta serie de acciones diluidas.
   metric: dilution_yoy_pct
   period_end: '2026-09-30'
   sources:
-  - name: stockanalysis.com
+  - name: StockAnalysis
     url: https://stockanalysis.com/stocks/LYG/statistics/
   status: unavailable
   unit: percent
@@ -254,7 +261,7 @@ ratios_investigados:
   unit: percent
   value: null
 research_input_snapshot:
-  analysis_as_of_date: '2026-12-02'
+  analysis_as_of_date: '2026-12-31'
   business_model: 'Lloyds Banking Group plc, together with its subsidiaries, provides
     a range of banking and financial products and services for retail and commercial
     customers in the United Kingdom. It operates in three segments: Retail; Commercial
@@ -280,362 +287,164 @@ research_input_snapshot:
   debt_maturity_profile: N/A
   debt_to_equity: 0.0366
   excess_return_roic_wacc: null
-  existing_wiki: '## 1. Visión General de la Compañía
-
-
-    **Lloyds Banking Group plc (LYG)** es un grupo bancario diversificado con actividades
-    descritas en banca minorista, banca comercial, seguros, pensiones e inversiones.
-    Su foco geográfico indicado en la información disponible es el Reino Unido.
-
-
-    El modelo de negocio consiste principalmente en captar depósitos y otras formas
-    de financiación, originar crédito y obtener ingresos por intereses, comisiones
-    y servicios bancarios. Entre los productos mencionados figuran cuentas corrientes
-    y de ahorro e hipotecas. Sus clientes incluyen hogares, clientes minoristas y
-    pequeñas y medianas empresas.
-
-
-    La información de investigación disponible describe el negocio y sus fuentes de
-    ingresos, pero no incluye documentos primarios ni referencias verificables para
-    validar el alcance de cada segmento o la distribución geográfica de los ingresos.
-    La comparación sectorial puede considerar compañías vinculadas como [[HSBC]],
-    [[JPM]] e [[ING]], sin asumir que tengan modelos o mercados idénticos.
-
-
-    ## 2. Modelo de Negocio y Posición Competitiva
-
-
-    ### Drivers de ingresos
-
-
-    Los principales factores de ingresos señalados por la investigación son:
-
-
-    - Volumen, composición y calidad de los préstamos, especialmente hipotecas y crédito
-    al consumo.
-
-    - Margen de intereses neto y evolución de los tipos de interés.
-
-    - Coste y composición de los depósitos.
-
-    - Comisiones y servicios bancarios.
-
-
-    La cadena de valor descrita comprende captación de depósitos y financiación, evaluación
-    y originación de crédito, y distribución de productos mediante canales físicos
-    y digitales. La amplitud y relevancia de estos canales no están cuantificadas
-    en los materiales disponibles.
-
-
-    ### Ventajas competitivas y competencia
-
-
-    La investigación identifica como ventajas potenciales una marca reconocida, una
-    base amplia de clientes y depósitos y relaciones de largo plazo. También caracteriza
-    la posición competitiva como la de un líder y el moat como estrecho. Estas caracterizaciones
-    son evaluaciones del análisis aportado, no conclusiones respaldadas aquí por datos
-    comparativos de cuota de mercado, retención, coste de financiación o rentabilidad.
-
-
-    La banca minorista británica se describe como madura y competitiva, con presión
-    de bancos tradicionales y proveedores digitales. Compañías del sector financiero
-    como [[HSBC]], [[JPM]], [[ING]] y [[C]] pueden servir como referencias para estudiar
-    competencia y riesgos comunes, aunque la evidencia suministrada no ofrece comparaciones
-    directas entre ellas y LYG.
-
-
-    ## 3. Perfil Financiero
-
-
-    Las cifras siguientes se reproducen como datos proporcionados por la investigación.
-    No se aportaron fuentes, fechas o definiciones comparables para varias métricas;
-    por ello, no deben interpretarse como estados financieros verificados.
-
-
-    | Métrica | Dato proporcionado | Periodo / unidad | Estado y limitaciones |
-
-    |---|---:|---|---|
-
-    | Crecimiento de ingresos | 11,96 | No especificado | Reproducido en AOIF; faltan
-    fuente, periodo y unidad. |
-
-    | Margen operativo | 42,94 | No especificado | Reproducido en AOIF; definición
-    y comparabilidad no verificadas. |
-
-    | ROIC | 13,21 | No especificado | Reproducido en AOIF; metodología y periodo
-    no disponibles. |
-
-    | PER | 9,57 | No especificado | Reproducido en AOIF; faltan fecha, precio de
-    referencia y fuente. |
-
-    | FCF FY2024 | -20.085 | Unidad no indicada | Serie suministrada; definición y
-    conciliación no disponibles. |
-
-    | FCF FY2025 | -12.852 | Unidad no indicada | Serie suministrada; definición y
-    conciliación no disponibles. |
-
-    | FCF TTM | Negativo | Periodo TTM | Se informa como negativo; no se aportan cifras
-    comparables ni conciliación. |
-
-    | Consenso de analistas | USD 6,28; rango USD 5,95–6,96 | Fecha asociada a la
-    observación: no especificada | Referencia de mercado reportada, no valoración
-    intrínseca. |
-
-    | Cotización reportada | USD 5,415 | Fecha asociada a la observación: no especificada
-    | Referencia de mercado reportada; no se proporciona fuente. |
-
-    | Current ratio | 0 para 2026-09-30 | Ratio | No interpretable como umbral confirmado:
-    faltan los componentes y su fuente. |
-
-
-    La investigación clasifica la tendencia financiera como «estable», pero no aporta
-    series ni metodología que permitan comprobarlo. El cálculo de CAGR de ingresos
-    a tres años figura como no disponible. El crecimiento del FCF tampoco se calcula:
-    ambos valores FY2024 y FY2025 son negativos y no se ha validado que sean comparables.
-
-
-    En una entidad bancaria, el FCF convencional puede no ser una medida directamente
-    comparable con la de una empresa industrial. La investigación no ofrece una definición
-    alternativa conciliada con los estados financieros. Por tanto, no se puede inferir
-    a partir de estos datos una conversión estable de beneficios en caja ni la capacidad
-    de autofinanciar reinversión.
-
-
-    **Estructura de capital:** la información disponible no incluye datos suficientes
-    sobre deuda, capital regulatorio, liquidez o vencimientos para evaluar la estructura
-    de capital bancaria.
-
-
-    ## 4. Management y Gobierno Corporativo
-
-
-    La investigación califica la calidad de la dirección como «buena», la asignación
-    de capital como «neutral» y el alineamiento de insiders como «débil». Sin embargo,
-    señala que no dispone de información suficiente sobre remuneración, participación
-    accionarial de directivos ni historial de asignación de capital. Estas calificaciones
-    deben considerarse preliminares y no verificadas.
-
-
-    No se proporcionan datos sobre la composición, independencia, experiencia o diversidad
-    del consejo de administración, ni sobre comités, sucesión o estructura de incentivos.
-    No es posible extraer una conclusión firme sobre gobierno corporativo con la evidencia
-    disponible.
-
-
-    ## 5. Tesis de Inversión
-
-
-    ### Caso alcista — hipótesis por verificar
-
-
-    - LYG opera en banca minorista y comercial, con actividades adicionales descritas
-    en seguros, pensiones e inversiones; esta diversificación podría ampliar sus fuentes
-    de ingresos.
-
-    - Una base de clientes y depósitos amplia, una marca reconocida y relaciones de
-    largo plazo podrían respaldar la franquicia. La investigación los identifica como
-    ventajas potenciales, pero no aporta métricas que cuantifiquen su efecto.
-
-    - El volumen y la calidad de los préstamos, el margen de intereses neto y los
-    ingresos por comisiones son drivers identificables para seguir la evolución del
-    negocio.
-
-    - La investigación reporta cifras de crecimiento de ingresos, ROIC y margen operativo,
-    pero faltan referencias verificables, unidades y periodos comparables. No constituyen
-    por sí solas evidencia suficiente para validar una tesis de crecimiento compuesto.
-
-
-    La valoración como posible oportunidad de inversión sigue **pendiente de validación**.
-    El consenso de analistas observado no demuestra infravaloración, y no se presenta
-    una valoración intrínseca propia con método e inputs verificables.
-
-
-    ## 6. Riesgos y Contra-Tesis
-
-
-    ### Riesgos principales
-
-
-    | Riesgo | Posible impacto | Estado de evidencia |
-
-    |---|---|---|
-
-    | Deterioro de la economía británica | Más impagos, atrasos hipotecarios y pérdidas
-    en préstamos a empresas y consumidores. | Identificado en AOIF como riesgo de
-    impacto alto y probabilidad media; no se aportan tasas de morosidad ni pruebas
-    cuantitativas. |
-
-    | Cambios en tipos de interés y coste de depósitos | Compresión del margen de
-    intereses y menor rentabilidad. | Identificado en AOIF como riesgo de impacto
-    alto y probabilidad media; no se proporciona una sensibilidad cuantificada. |
-
-    | FCF reportado como negativo | No permite inferir generación de caja estable
-    ni autofinanciación. | FCF FY2024, FY2025 y TTM reportados como negativos; faltan
-    unidades y conciliaciones comparables. |
-
-    | Competencia y madurez del mercado | Presión sobre márgenes, precios y retención
-    de clientes. | Descripción cualitativa de la banca minorista británica; sin datos
-    de cuota o precios. |
-
-    | Calidad de los datos financieros | Puede distorsionar ratios y conclusiones
-    de tendencia. | Faltan fuentes, periodos, unidades y metodologías para varias
-    métricas. |
-
-
-    ### Contra-tesis y falsadores
-
-
-    La hipótesis favorable se debilitaría si:
-
-
-    - Estados financieros comparables contradijeran la tendencia de ingresos reportada
-    o mostrasen deterioro sostenido.
-
-    - El FCF negativo persistiera o empeorara sin explicación y conciliación de periodos
-    y unidades.
-
-    - Los datos de morosidad, provisiones, coste de riesgo o coste de depósitos evidenciaran
-    un deterioro material de la rentabilidad.
-
-    - La información verificable sobre cuota, captación de depósitos o retención no
-    respaldara las ventajas competitivas potenciales.
-
-
-    ## 7. Catalizadores y Timeline
-
-
-    No se proporcionan fechas confirmadas para resultados, anuncios corporativos u
-    otros eventos específicos. Los catalizadores identificados son hitos de divulgación,
-    no eventos con calendario conocido.
-
-
-    | Catalizador o hito | Fecha esperada | Impacto potencial |
-
-    |---|---|---|
-
-    | Publicación de estados financieros con unidades, periodos y definiciones comparables
-    para ingresos, FCF, deuda, caja y capital | No especificada | Permitiría recalcular
-    ratios y evaluar tendencias sin mezclar medidas de proveedores. |
-
-    | Divulgación de una serie fechada de acciones diluidas o en circulación | No
-    especificada | Permitiría evaluar la dilución interanual y el crecimiento de acciones
-    a tres años. |
-
-    | Datos sobre margen de intereses neto, coste de depósitos, morosidad, provisiones
-    y coste de riesgo | No especificada | Ayudarían a evaluar la rentabilidad bancaria
-    y los riesgos macroeconómicos. |
-
-
-    La fecha de horizonte de los escenarios suministrados es **2027-11-21**; no representa
-    una fecha confirmada para un catalizador corporativo.
-
-
-    ## 8. Marco de Valoración
-
-
-    No es posible estimar con rigor un valor intrínseco con la información disponible.
-    El material de investigación indica expresamente que faltan un precio y una fecha
-    de referencia verificables, beneficios normalizados, capital y supuestos de valoración.
-
-
-    Para un banco, el análisis debería priorizar métricas y métodos compatibles con
-    su estructura, como valor contable tangible y rentabilidad sobre capital, junto
-    con beneficios normalizados, capital regulatorio y coste del capital. El uso de
-    EV/EBITDA y FCF yield no se considera apropiado en la información aportada; AOIF
-    los registra como cero, no como resultados analíticos válidos.
-
-
-    ### Referencias de mercado y escenarios suministrados
-
-
-    El escenario de análisis está fechado el **2026-11-21**, denominado en USD y con
-    horizonte **2027-11-21**. Los valores son anclas derivadas del rango de objetivos
-    de analistas, no precios objetivo basados en una valoración intrínseca:
-
-
-    | Escenario | Precio de referencia | Interpretación |
-
-    |---|---:|---|
-
-    | Bajista | USD 5,95 | Extremo bajo del rango de objetivos de analistas reportado.
-    |
-
-    | Alcista | USD 6,96 | Extremo alto del rango de objetivos de analistas reportado.
-    |
-
-
-    El consenso reportado es USD 6,28 y la cotización reportada es USD 5,415, pero
-    no se indica la fecha de observación ni se aporta una fuente verificable. Estos
-    datos no bastan para demostrar un error de valoración.
-
-
-    ### Sensibilidad pendiente
-
-
-    No se puede cuantificar una sensibilidad fiable sin supuestos verificados para
-    margen de intereses, coste de depósitos, pérdidas crediticias, rentabilidad sobre
-    capital, crecimiento, capital y coste del capital. La evaluación de margen de
-    seguridad queda, por tanto, **insuficiente**.
-
-
-    ## 9. Preguntas Abiertas y Agenda de Investigación
-
-
-    1. ¿Cuáles son las fuentes primarias, unidades, periodos y definiciones de las
-    cifras de ingresos, FCF, PER, ROIC y margen operativo?
-
-    2. ¿Cómo se concilian las cifras de FCF suministradas con los estados financieros
-    y qué medida de generación de caja resulta apropiada para evaluar el banco?
-
-    3. ¿Cuál ha sido la evolución comparable del margen de intereses neto, el coste
-    de los depósitos, los volúmenes de préstamos y las comisiones?
-
-    4. ¿Qué muestran las series de morosidad, atrasos hipotecarios, provisiones, pérdidas
-    crediticias y coste de riesgo?
-
-    5. ¿Cuáles son la posición de capital, liquidez, financiación y estructura de
-    vencimientos de LYG?
-
-    6. ¿Cómo han evolucionado la cuota de mercado, la base de depósitos, la retención
-    de clientes y los costes de adquisición frente a competidores como [[HSBC]], [[JPM]]
-    e [[ING]]?
-
-    7. ¿Qué datos verificables existen sobre remuneración, participación accionarial
-    de directivos, resultados de asignación de capital y composición del consejo?
-
-    8. ¿Cuál es la serie fechada de acciones diluidas o en circulación, y qué dilución
-    interanual implica?
-
-    9. ¿Qué fecha corresponde a la cotización y al consenso de analistas reportados,
-    y qué metodología respalda esos objetivos?
-
-    10. ¿Qué beneficios normalizados, capital tangible y coste del capital deberían
-    usarse para construir una valoración intrínseca y una sensibilidad por escenarios?
-
-
-    **Estado de la tesis:** investigación requerida. La información disponible permite
-    describir el modelo de negocio y señalar riesgos y drivers relevantes, pero no
-    valida todavía una tesis de crecimiento compuesto ni una infravaloración.
-
-
-    ---
-
-
-    ## Related Companies
-
-
-    - **Same Sector**: [[AEG|Aegon Ltd.]], [[AIG|American International Group, Inc.]],
-    [[AXP|American Express Company]], [[BSBR|Banco Santander (Brasil) S.A.]], [[BX|Blackstone
-    Inc.]], [[C|Citigroup Inc.]], [[HSBC|HSBC Holdings plc]], [[IBN|ICICI Bank Limited]],
-    [[ING|ING Groep N.V.]], [[ITUB|Itaú Unibanco Holding S.A.]], [[JPM|JPMorgan Chase
-    & Co.]], [[KB|KB Financial Group Inc.]], [[MA|Mastercard Incorporated]], [[MFG|Mizuho
-    Financial Group, Inc.]], [[MUFG|Mitsubishi UFJ Financial Group, Inc.]], [[NMR|Nomura
-    Holdings, Inc.]], [[SAN|Banco Santander, S.A.]], [[SPGI|S&P Global Inc.]], [[USB|U.S.
-    Bancorp]], [[V|Visa Inc.]], [[XP|XP Inc.]]
-
-    - **Same Industry**: [[BSBR|Banco Santander (Brasil) S.A.]], [[IBN|ICICI Bank
-    Limited]], [[ITUB|Itaú Unibanco Holding S.A.]], [[KB|KB Financial Group Inc.]],
-    [[MFG|Mizuho Financial Group, Inc.]], [[USB|U.S. Bancorp]]'
+  existing_wiki: "## 1. Visión General de la Compañía\n\n**Lloyds Banking Group plc\
+    \ (LYG)** es un grupo bancario y financiero del Reino Unido. Según el paquete\
+    \ de investigación, opera en banca minorista, banca comercial y seguros, pensiones\
+    \ e inversiones. Su modelo comprende la captación de depósitos y financiación,\
+    \ la evaluación del crédito y la distribución de productos financieros.\n\nEntre\
+    \ los productos mencionados están las cuentas corrientes y de ahorro y las hipotecas;\
+    \ sus segmentos de clientes incluyen hogares y pequeñas y medianas empresas. La\
+    \ información disponible no permite precisar la distribución geográfica de los\
+    \ ingresos ni el peso relativo de cada segmento.  \n*Fuente: análisis AOIF, sin\
+    \ periodo ni referencias de datos identificados en el material recibido.*\n\n\
+    Compañías del mismo sector o con actividades financieras relacionadas: [[HSBC]],\
+    \ [[ING]], [[JPM]], [[C]], [[KB]], [[IBN]], [[ITUB]], [[BSBR]], [[AIG]], [[AXP]],\
+    \ [[MFG]], [[AEG]], [[BX]] y [[MA]]. La lista incluye compañías con modelos de\
+    \ negocio distintos; no implica que sean comparables directos.\n\n## 2. Modelo\
+    \ de Negocio y Posición Competitiva\n\nLa actividad bancaria descrita se basa\
+    \ en intermediar entre depositantes y prestatarios, asignar capital y distribuir\
+    \ productos financieros. Los principales drivers de ingresos identificados son:\n\
+    \n- Volumen de préstamos y depósitos.\n- Margen de intereses y evolución de los\
+    \ tipos de interés.\n- Comisiones y actividad en seguros, pensiones e inversiones;\
+    \ el paquete no cuantifica su contribución.\n\nEl análisis AOIF califica la posición\
+    \ competitiva como **líder** y el moat como **estrecho**, pero no aporta mediciones\
+    \ comparables que permitan verificar esas valoraciones. Como posibles ventajas,\
+    \ señala escala, marcas conocidas, relaciones con clientes y depósitos y distribución\
+    \ multicanal. No se ofrecen datos para determinar la durabilidad o magnitud de\
+    \ esas ventajas.\n\nLa banca británica se describe como madura y competitiva,\
+    \ con presión de bancos establecidos y proveedores digitales. Los riesgos de competencia\
+    \ por depósitos y de cambios en los tipos pueden afectar el margen de intereses.\
+    \  \n*Fuente: análisis AOIF, sin fecha de observación ni fuentes primarias identificadas.*\n\
+    \n## 3. Perfil Financiero\n\nLas cifras siguientes se reproducen del paquete de\
+    \ investigación y **no deben tratarse como datos validados**: no se identifican\
+    \ sus fuentes, metodología ni periodos comparables, salvo donde se indica expresamente.\n\
+    \n| Métrica | Valor reportado | Periodo / estado |\n|---|---:|---|\n| Crecimiento\
+    \ de ingresos | 11,96% | AOIF; periodo y metodología no especificados |\n| Margen\
+    \ operativo | 42,94% | AOIF; periodo y metodología no especificados |\n| ROIC\
+    \ | 13,21% | AOIF; periodo y metodología no especificados |\n| PER | 9,86 | AOIF;\
+    \ fecha y base de beneficios no especificadas |\n| FCF | –USD 3,83 mil millones\
+    \ | TTM terminado el 30-09-2026; comparabilidad y metodología no validadas |\n\
+    | Current ratio | 0 | TTM terminado el 30-09-2026; aplicabilidad e interpretación\
+    \ no validadas |\n| Cotización observada | USD 5,415 | 26-10-2026 |\n\nEl análisis\
+    \ AOIF indica que la conversión a FCF no está disponible y que el FCF convencional\
+    \ es menos informativo para un banco. El FCF negativo reportado requiere aclarar\
+    \ definición, unidad y comparabilidad con los históricos; no basta por sí solo\
+    \ para inferir deterioro operativo. Tampoco se proporcionan cifras verificables\
+    \ sobre capital regulatorio, calidad de activos, provisiones, retornos sobre capital\
+    \ en periodos comparables o estructura de financiación.\n\nLa investigación DDD\
+    \ no pudo calcular el crecimiento de ingresos a tres años por falta de referencias\
+    \ explícitas a los datos de entrada. Tampoco calculó crecimiento de FCF: los valores\
+    \ disponibles de FY 2024 y FY 2025 eran negativos y la unidad histórica no estaba\
+    \ suficientemente clara.  \n*Fuentes: DDD, métricas TTM al 30-09-2026 y cotización\
+    \ al 26-10-2026; AOIF, periodo no especificado.*\n\n## 4. Management y Gobierno\
+    \ Corporativo\n\nLa evaluación AOIF califica la calidad del management como **regular**,\
+    \ la asignación de capital como **neutral** y el alineamiento de insiders como\
+    \ **débil**. Sin embargo, el propio análisis señala que no hay información suficiente\
+    \ sobre resultados frente a objetivos, remuneración, participación accionaria\
+    \ de insiders o composición del consejo.\n\nPor tanto, esas calificaciones son\
+    \ orientativas y no permiten concluir sobre la calidad efectiva del liderazgo\
+    \ ni sobre la alineación de incentivos. Se requiere consultar información corporativa\
+    \ y regulatoria primaria antes de incorporarlas como hechos.\n\n## 5. Tesis de\
+    \ Inversión\n\n### Caso alcista — hipótesis por validar\n\n- Lloyds participa\
+    \ en varios negocios financieros —banca minorista y comercial, seguros, pensiones\
+    \ e inversiones—, lo que ofrece más de una fuente potencial de ingresos. La cobertura\
+    \ de varios segmentos **no demuestra por sí sola diversificación económica efectiva**.\
+    \  \n- El análisis AOIF señala escala, marcas, relaciones de depósito y distribución\
+    \ multicanal como posibles ventajas competitivas. Su contribución a la rentabilidad\
+    \ y la resistencia frente a competidores digitales no está cuantificada.\n- AOIF\
+    \ reporta crecimiento de ingresos de 11,96%, margen operativo de 42,94%, ROIC\
+    \ de 13,21% y PER de 9,86. Sin periodos, metodología y fuentes verificables, estas\
+    \ cifras son indicios para investigar, no evidencia suficiente para sostener una\
+    \ valoración.\n- Una mejora verificable de ingresos o beneficio neto, junto con\
+    \ datos comparables de márgenes, capital, crédito y retorno sobre capital, fortalecería\
+    \ la tesis. DDD no identifica un catalizador fechado que confirme esa mejora.\n\
+    \n### Referencias de mercado disponibles\n\nDDD reporta un consenso de precio\
+    \ objetivo de **USD 6,28** observado el **02-12-2026**, frente a una cotización\
+    \ de **USD 5,415** observada el **26-10-2026**. Las fechas no coinciden y el paquete\
+    \ no aporta una valoración intrínseca independiente. La diferencia no constituye,\
+    \ por sí sola, evidencia de infravaloración.\n\n## 6. Riesgos y Contra-Tesis\n\
+    \n- **Riesgo de crédito:** el aumento de impagos y provisiones en hogares o empresas\
+    \ podría deteriorar los resultados. AOIF lo clasifica como de impacto alto y probabilidad\
+    \ media; la evaluación no está respaldada por métricas de crédito en el material\
+    \ recibido.\n- **Tipos de interés y depósitos:** cambios en los tipos y mayor\
+    \ competencia por depósitos podrían reducir el margen de intereses. AOIF los califica\
+    \ como de impacto alto y probabilidad alta, sin cuantificar sensibilidad.\n- **Capital\
+    \ y solvencia:** no se aportan ratios regulatorios verificables, lo que impide\
+    \ evaluar la capacidad de absorber pérdidas o distribuir capital.\n- **Calidad\
+    \ de activos y retornos:** faltan datos comparables de morosidad, provisiones,\
+    \ coste del riesgo y retornos sobre capital.\n- **Calidad de los datos financieros:**\
+    \ el FCF TTM reportado es negativo y el proveedor presenta diferencias de unidad\
+    \ aparente entre estadísticas e históricos. El current ratio reportado como cero\
+    \ no está validado como métrica aplicable o interpretable para el banco.\n- **Competencia:**\
+    \ bancos tradicionales y proveedores digitales podrían presionar precios, depósitos\
+    \ y márgenes.\n- **Gobierno corporativo:** la información disponible no permite\
+    \ evaluar adecuadamente incentivos, participación de insiders ni supervisión del\
+    \ consejo.\n\n**Falsadores de la tesis:** resultados comparables que contradigan\
+    \ la evolución reportada de ingresos o beneficio neto; evidencia verificable de\
+    \ deterioro material en calidad de crédito, capital o retornos sobre capital.\n\
+    \n## 7. Catalizadores y Timeline\n\nNo se proporcionan fechas confirmadas para\
+    \ publicaciones de resultados u otros eventos corporativos. Por ello, no se asignan\
+    \ fechas esperadas específicas.\n\n| Evento a monitorear | Fecha disponible |\
+    \ Impacto potencial |\n|---|---|---|\n| Publicación de resultados con datos comparables\
+    \ de ingresos, márgenes y beneficio | No indicada | Confirmar o refutar la evolución\
+    \ operativa |\n| Datos de capital regulatorio, calidad crediticia y provisiones\
+    \ | No indicados | Aclarar solvencia y sensibilidad al deterioro de activos |\n\
+    | Información comparable sobre retornos sobre capital | No indicada | Evaluar\
+    \ rentabilidad y calidad del crecimiento |\n| Evolución del margen de intereses\
+    \ y competencia por depósitos | Continua; sin calendario aportado | Determinar\
+    \ la presión de tipos y financiación |\n\nDDD identifica como posibles catalizadores\
+    \ una mejora verificable de ingresos o beneficio neto y la publicación de resultados\
+    \ comparables. No los presenta como eventos fechados ni confirmados.\n\n## 8.\
+    \ Marco de Valoración\n\nPara un banco, la valoración debería centrarse en beneficios\
+    \ normalizados, retorno sobre capital, coste de capital, capital regulatorio y\
+    \ calidad de activos. El FCF convencional y métricas como EV/EBITDA pueden ser\
+    \ poco representativos para comparar entidades bancarias; el paquete AOIF reporta\
+    \ EV/EBITDA y FCF yield como cero, sin explicar la metodología, por lo que no\
+    \ se consideran estimaciones útiles.\n\nEl valor intrínseco no puede estimarse\
+    \ con la información disponible: faltan precio de referencia coherente, beneficios\
+    \ normalizados, coste de capital, supuestos de crecimiento y datos comparables\
+    \ de capital y riesgo. AOIF indica margen de seguridad **insuficiente** y no proporciona\
+    \ una valoración intrínseca.\n\nDDD presenta los siguientes escenarios a 12 meses,\
+    \ con fecha de referencia **02-12-2026** y horizonte **02-12-2027**. Son anclas\
+    \ del rango de objetivos de analistas, **no valores intrínsecos ni proyecciones\
+    \ fundamentadas en supuestos explícitos**:\n\n| Escenario | Precio objetivo (USD)\
+    \ | Interpretación |\n|---|---:|---|\n| Bajista | 5,95 | Ancla inferior observada\
+    \ del rango de objetivos |\n| Alcista | 6,96 | Ancla superior observada del rango\
+    \ de objetivos |\n\nEl consenso reportado por DDD fue USD 6,28 al 02-12-2026.\
+    \ Su comparación con la cotización de USD 5,415 del 26-10-2026 es temporalmente\
+    \ imperfecta; no valida un error de valoración. No se dispone de análisis de sensibilidad\
+    \ con supuestos financieros verificables.\n\n## 9. Preguntas Abiertas y Agenda\
+    \ de Investigación\n\n1. ¿Qué explica el FCF negativo de USD 3,83 mil millones\
+    \ reportado para TTM al 30-09-2026, y cómo se define para esta entidad bancaria?\n\
+    2. ¿A qué se deben las diferencias aparentes de unidades entre las estadísticas\
+    \ del proveedor y los históricos?\n3. ¿Qué periodos, fuentes y metodologías sustentan\
+    \ el crecimiento de ingresos, el margen operativo, el ROIC y el PER reportados\
+    \ por AOIF?\n4. ¿Cuáles son los niveles y la evolución de capital regulatorio,\
+    \ liquidez y financiación?\n5. ¿Cómo evolucionan los impagos, préstamos en etapas\
+    \ de riesgo, provisiones y coste del riesgo?\n6. ¿Qué retornos sobre capital son\
+    \ comparables entre periodos y cómo se relacionan con el coste de capital?\n7.\
+    \ ¿Cuál es la sensibilidad del margen de intereses a tipos, volúmenes y competencia\
+    \ por depósitos?\n8. ¿Qué proporción de ingresos y beneficios aporta cada segmento\
+    \ y hasta qué punto reduce la volatilidad del grupo?\n9. ¿Qué datos respaldan\
+    \ las evaluaciones de management, alineamiento de insiders y asignación de capital?\n\
+    10. ¿Cuál es la fecha de los próximos resultados y qué métricas comunicará la\
+    \ compañía para evaluar la tesis?\n11. ¿Qué fecha y conjunto de analistas corresponden\
+    \ al rango de objetivos de USD 5,95–6,96 y al consenso de USD 6,28?\n\n**Estado\
+    \ de investigación:** requiere investigación adicional. DDD reporta un discovery\
+    \ score de 69,71 y una puntuación general de 70 al 26-10-2026, pero la evidencia\
+    \ proporcionada no basta para validar una oportunidad de inversión ni una valoración\
+    \ independiente.\n\n---\n\n## Related Companies\n\n- **Same Sector**: [[AEG|Aegon\
+    \ Ltd.]], [[AIG|American International Group, Inc.]], [[AXP|American Express Company]],\
+    \ [[BSBR|Banco Santander (Brasil) S.A.]], [[BX|Blackstone Inc.]], [[C|Citigroup\
+    \ Inc.]], [[HSBC|HSBC Holdings plc]], [[IBN|ICICI Bank Limited]], [[ING|ING Groep\
+    \ N.V.]], [[ITUB|Itaú Unibanco Holding S.A.]], [[JPM|JPMorgan Chase & Co.]], [[KB|KB\
+    \ Financial Group Inc.]], [[MA|Mastercard Incorporated]], [[MFG|Mizuho Financial\
+    \ Group, Inc.]], [[MUFG|Mitsubishi UFJ Financial Group, Inc.]], [[NMR|Nomura Holdings,\
+    \ Inc.]], [[SAN|Banco Santander, S.A.]], [[SPGI|S&P Global Inc.]], [[USB|U.S.\
+    \ Bancorp]], [[V|Visa Inc.]], [[XP|XP Inc.]]\n- **Same Industry**: [[BSBR|Banco\
+    \ Santander (Brasil) S.A.]], [[IBN|ICICI Bank Limited]], [[ITUB|Itaú Unibanco\
+    \ Holding S.A.]], [[KB|KB Financial Group Inc.]], [[MFG|Mizuho Financial Group,\
+    \ Inc.]], [[USB|U.S. Bancorp]]"
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": null, "field_sources": {"analyst_consensus":
     ["stockanalysis.com"], "beta_5y": ["stockanalysis.com"], "capex_history": ["stockanalysis.com"],
@@ -668,7 +477,7 @@ research_input_snapshot:
     ["stockanalysis.com"], "shares_outstanding": ["stockanalysis.com"], "short_pct_of_float":
     ["stockanalysis.com"], "short_ratio": ["stockanalysis.com"], "total_debt_history":
     ["stockanalysis.com"], "volume_avg": ["stockanalysis.com"]}, "observations": {},
-    "observed_at": "2026-12-02T13:54:42.876599+00:00", "period_end": "2026-09-30",
+    "observed_at": "2026-12-31T23:38:13.018564+00:00", "period_end": "2026-09-30",
     "sources_used": ["stockanalysis.com"]}'
   geography: ''
   insider_ownership: 0
@@ -813,12 +622,12 @@ research_input_snapshot:
         unit: null
     validated_metric_observations: {}
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    6.96, "low": 5.95, "mean": 6.28, "median": 6.28, "observed_at": "2026-12-02T10:54:46.121941-03:00",
-    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
-    "2026-12-02T10:54:46.121941-03:00", "observed_date": "2026-12-02", "target_price":
+    6.96, "low": 5.95, "mean": 6.28, "median": 6.28, "observed_at": "2026-12-31T20:38:16.200461-03:00",
+    "sources": [{"as_of_date": "2026-12-31", "name": "stockanalysis", "observed_at":
+    "2026-12-31T20:38:16.200461-03:00", "observed_date": "2026-12-31", "target_price":
     6.28, "url": "https://stockanalysis.com/stocks/lyg/forecast/"}, {"as_of_date":
-    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T10:54:46.121941-03:00",
-    "observed_date": "2026-12-02", "target_price": 6.2775, "url": "https://finance.yahoo.com/quote/LYG/"}]},
+    "2026-12-31", "name": "yfinance", "observed_at": "2026-12-31T20:38:16.200461-03:00",
+    "observed_date": "2026-12-31", "target_price": 6.2775, "url": "https://finance.yahoo.com/quote/LYG/"}]},
     "current_quote": {"as_of_date": "2026-10-26", "currency": "USD", "price": 5.414999961853027,
     "sources": [{"as_of_date": "2026-10-26", "name": "yfinance", "url": "https://finance.yahoo.com/quote/LYG/"}]}}'
   sector: Financial Services
@@ -828,91 +637,98 @@ research_trigger:
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: ca1141ca8befac142f998ffcd7d14d662649e8cf647f11c27c7675b12acd4aae
+    sha256: 257bbb6785dcddaef0ac582ef1578d157651366ccc5e1e40b8803605cdb0d8a2
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   trigger_type: monthly
-  triggered_at: '2026-12-02T10:55:10.117338-03:00'
+  triggered_at: '2026-12-31T20:38:40.425869-03:00'
 resumen_ejecutivo: ''
 risk_flags:
-- metric: current_ratio
-  observation: El proveedor reporta 0 para TTM terminado el 2026-09-30; el paquete
-    no valida si la métrica es aplicable o interpretable para un banco.
-  sources:
-  - name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/LYG/statistics/
+- assessment_note: Umbral configurado presentado como observación; no es una decisión
+    de compra.
+  metric: current_ratio
+  observation: La fuente reporta 0 para TTM terminado el 2026-09-30, pero no se considera
+    interpretable sin validación de definiciones y aplicabilidad para un banco.
   threshold: below 0.5
-- metric: dilution_yoy_pct
-  observation: 'No evaluable: falta el dato comparable de acciones del período anterior.'
+- assessment_note: El umbral configurado no permite clasificar el riesgo sin el dato
+    faltante.
+  metric: dilution_yoy_pct
+  observation: 'No evaluable: falta el número de acciones del período comparable.'
   threshold: above 10 percent
-- metric: interest_coverage
-  observation: El proveedor reporta 0 para TTM terminado el 2026-09-30; el paquete
-    no aporta EBIT ni gasto por intereses verificables.
-  sources:
-  - name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/LYG/statistics/
+- assessment_note: Umbral configurado presentado como observación; no es una decisión
+    de compra.
+  metric: interest_coverage
+  observation: La fuente reporta 0 para TTM terminado el 2026-09-30; EBIT aparece
+    como n/a y no se valida una cobertura calculable.
   threshold: below 2.0x
-- metric: negative_fcf_runway_months
-  observation: 'No evaluable: falta un FCF mensual negativo comparable y no se valida
-    compatibilidad de unidades entre efectivo y FCF.'
+- assessment_note: El umbral configurado no permite clasificar el riesgo sin inputs
+    compatibles.
+  metric: negative_fcf_runway_months
+  observation: 'No calculable: no se proporciona FCF mensual comparable ni una definición
+    validada de caja utilizable para este cálculo.'
   threshold: below 12 months
-- metric: net_debt_ebitda
-  observation: 'No evaluable: EBITDA figura como n/a y los importes históricos carecen
-    de unidad monetaria explícita.'
-  sources:
-  - name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/LYG/statistics/
+- assessment_note: El umbral configurado no permite clasificar el riesgo sin denominador
+    válido.
+  metric: net_debt_ebitda
+  observation: 'No evaluable: EBITDA figura como n/a para TTM terminado el 2026-09-30.'
   threshold: above 4.0x
-- metric: share_count_cagr_3y_pct
-  observation: 'No evaluable: el paquete no incluye una serie de acciones para tres
-    años.'
+- assessment_note: El umbral configurado no permite clasificar el riesgo sin datos
+    históricos.
+  metric: share_count_cagr_3y_pct
+  observation: 'No evaluable: no hay serie histórica comparable de acciones.'
   threshold: above 5 percent
 scenario_analysis:
-  as_of_date: '2026-12-02'
+  as_of_date: '2026-12-31'
   currency: USD
-  horizon_date: '2027-12-02'
+  horizon_date: '2027-12-31'
   scenarios:
   - falsifiers:
-    - Una fuente verificable que documente un método de valoración y supuestos distintos
-      para el escenario.
-    - Una actualización verificable del rango de objetivos que cambie el ancla observada.
+    - Una fuente fechada que demuestre que el rango de objetivos no corresponde a
+      USD o no es comparable con la cotización.
+    - Resultados posteriores que permitan construir una valoración fundamentada distinta
+      de las anclas observadas.
     id: BEAR
     key_assumptions:
-    - Se usa el extremo bajo observado del consenso como ancla de escenario.
-    - No se asume una trayectoria de beneficios, crédito, capital o dividendos no
-      documentada.
-    rationale: Ancla inferior observada del rango de objetivos de analistas, no estimación
-      intrínseca. El paquete no aporta supuestos operativos que permitan demostrar
-      que este extremo corresponde a un resultado empresarial adverso.
+    - El precio objetivo bajo observado es una referencia de mercado comparable en
+      USD.
+    - No se extrapolan tasas de crecimiento ni márgenes, porque el paquete no aporta
+      supuestos empresariales de analistas.
+    rationale: 'Ancla de consenso observada: extremo bajo del rango de objetivos de
+      analistas. Se usa como caso adverso relativo al extremo alto, no como valoración
+      intrínseca; la evidencia financiera disponible no basta para justificar un objetivo
+      propio.'
     sources:
-    - as_of_date: '2026-12-02'
-      name: stockanalysis
+    - as_of_date: '2026-12-31'
+      name: StockAnalysis, consenso de objetivos de analistas
       url: https://stockanalysis.com/stocks/lyg/forecast/
     target_price: 5.95
   - falsifiers:
-    - Una fuente verificable que documente un método de valoración y supuestos distintos
-      para el escenario.
-    - Una actualización verificable del rango de objetivos que cambie el ancla observada.
+    - Una fuente fechada que demuestre que el rango de objetivos no corresponde a
+      USD o no es comparable con la cotización.
+    - Resultados posteriores que permitan construir una valoración fundamentada distinta
+      de las anclas observadas.
     id: BULL
     key_assumptions:
-    - Se usa el extremo alto observado del consenso como ancla de escenario.
-    - No se asume una mejora operativa no documentada.
-    rationale: Ancla superior observada del rango de objetivos de analistas, no estimación
-      intrínseca. La evidencia disponible no explica qué supuestos de negocio justificarían
-      alcanzar ese extremo.
+    - El precio objetivo alto observado es una referencia de mercado comparable en
+      USD.
+    - El paquete no permite atribuir ese extremo a supuestos específicos de beneficios,
+      capital o riesgo crediticio.
+    rationale: 'Ancla de consenso observada: extremo alto del rango de objetivos de
+      analistas. Se trata del mejor extremo del rango disponible, no de un resultado
+      garantizado ni de una valoración intrínseca propia.'
     sources:
-    - as_of_date: '2026-12-02'
-      name: stockanalysis
+    - as_of_date: '2026-12-31'
+      name: StockAnalysis, consenso de objetivos de analistas
       url: https://stockanalysis.com/stocks/lyg/forecast/
     target_price: 6.96
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 70
+score_general: 45
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-12-02T10:54:46.121941-03:00'
+  calculado_at: '2026-12-31T20:38:16.200461-03:00'
   fuentes:
     stockanalysis: 6.28
     yfinance: 6.2775
@@ -920,24 +736,26 @@ target_consensus:
   n_fuentes: 2
   promedio: 6.28
   source_references:
-  - as_of_date: '2026-12-02'
+  - as_of_date: '2026-12-31'
     name: stockanalysis
-    observed_at: '2026-12-02T10:54:46.121941-03:00'
-    observed_date: '2026-12-02'
+    observed_at: '2026-12-31T20:38:16.200461-03:00'
+    observed_date: '2026-12-31'
     target_price: 6.28
     url: https://stockanalysis.com/stocks/lyg/forecast/
-  - as_of_date: '2026-12-02'
+  - as_of_date: '2026-12-31'
     name: yfinance
-    observed_at: '2026-12-02T10:54:46.121941-03:00'
-    observed_date: '2026-12-02'
+    observed_at: '2026-12-31T20:38:16.200461-03:00'
+    observed_date: '2026-12-31'
     target_price: 6.2775
     url: https://finance.yahoo.com/quote/LYG/
   target_high: 6.96
   target_low: 5.95
-tesis_inversion: Lloyds es un grupo bancario del Reino Unido con negocios de banca
-  minorista y comercial, además de seguros, pensiones e inversiones. La evidencia
-  aportada muestra ingresos y beneficio neto reportados, pero no permite validar la
-  reinversión, los retornos sobre capital, la penetración de mercado ni una ventaja
-  competitiva duradera; la tesis de crecimiento y su posible erosión siguen abiertas.
+tesis_inversion: La tesis a investigar es si Lloyds puede sostener o ampliar su rentabilidad
+  bancaria mediante sus segmentos de Retail, Commercial Banking e Insurance, Pensions
+  and Investments, y convertir esa actividad en beneficios y retornos de capital duraderos.
+  La evidencia suministrada no permite validar el mecanismo de crecimiento, la reinversión,
+  el mercado direccionable, la penetración, la ventaja competitiva ni la calidad de
+  la asignación de capital; además, el FCF reportado es negativo en TTM al 2026-09-30
+  y no es suficiente por sí solo para caracterizar la generación de caja de un banco.
 ticker: LYG
 version: '3.0'

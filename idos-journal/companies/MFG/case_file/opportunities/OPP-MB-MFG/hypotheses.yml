@@ -1,20 +1,20 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Los ingresos consolidados del ejercicio fiscal 2028 son iguales o inferiores
-      a los del ejercicio fiscal 2026.
+  - condition: El ratio del ejercicio fiscal 2028 es igual o superior al del ejercicio
+      fiscal 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía cambia la presentación contable y no proporciona una conciliación
-      que permita comparar ambos ejercicios.
+  - condition: La compañía cambia la definición de ingresos o gastos y no publica
+      una conciliación que permita comparar ambos ejercicios.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Los ingresos consolidados del ejercicio fiscal 2028 son iguales o inferiores a
-    los del ejercicio fiscal 2026.
-  - La compañía cambia la presentación contable y no proporciona una conciliación
+  - El ratio del ejercicio fiscal 2028 es igual o superior al del ejercicio fiscal
+    2026.
+  - La compañía cambia la definición de ingresos o gastos y no publica una conciliación
     que permita comparar ambos ejercicios.
   horizon: medio
   id: H1-OPP-MB-MFG
@@ -23,55 +23,46 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-05-15'
-    expected: 3.0
+    expected: -1.0
     met: null
-    metric: Cambio porcentual acumulado de ingresos consolidados entre los ejercicios
-      fiscales 2026 y 2028
-    prediction: En los resultados del ejercicio fiscal 2028, publicados previsiblemente
-      en 2028, los ingresos consolidados serán al menos un 3% superiores a los del
-      ejercicio fiscal 2026, según cifras comparables de la compañía.
-    unit: porcentaje mínimo
+    metric: Cambio del ratio de gastos operativos sobre ingresos brutos frente a FY2026
+    prediction: El ratio de gastos operativos sobre ingresos brutos del ejercicio
+      fiscal 2028 será al menos 1 punto porcentual inferior al del ejercicio fiscal
+      2026, usando definiciones comparables en los informes de la compañía.
+    unit: puntos porcentuales o más
   priority: important
   probability: 0.5
-  rationale: El grupo opera en banca, servicios fiduciarios y valores en Japón y otros
-    mercados, lo que ofrece varias fuentes potenciales de ingresos. Sin datos segmentados
-    comparables ni evidencia sobre cuotas de mercado o motores de crecimiento, esta
-    hipótesis debe tratarse como una prueba, no como un hecho establecido.
-  review_trigger: Dejar de creerla si los resultados publicados para el ejercicio
-    fiscal 2027 muestran ingresos comparables inferiores a los del ejercicio fiscal
-    2026 y la dirección no identifica medidas verificables que permitan recuperar
-    el crecimiento antes del cierre de 2028.
+  rationale: La expansión de ingresos puede permitir que los ingresos crezcan más
+    rápido que los costes, mientras que la integración de banca, trust banking y valores
+    ofrece oportunidades de compartir infraestructura y procesos. La información disponible
+    no demuestra que esas eficiencias ya se hayan materializado, por lo que la predicción
+    se limita a un cambio cuantificable del ratio.
+  review_trigger: Dejar de creerla si los resultados anuales del ejercicio fiscal
+    2027, publicados antes del 2027-05-15, muestran que el ratio comparable aumentó
+    al menos 1 punto porcentual frente al ejercicio fiscal 2026 y la compañía no identifica
+    una causa transitoria con fecha de reversión.
   secondary_hypotheses: []
-  statement: Los ingresos consolidados de Mizuho crecerán de forma sostenida hasta
-    el ejercicio fiscal terminado el 31 de marzo de 2028, en vez de depender de un
-    único ejercicio excepcional.
+  statement: Mizuho mejorará su eficiencia operativa, reduciendo su ratio de gastos
+    operativos sobre ingresos brutos en el ejercicio fiscal que termina en marzo de
+    2028 frente al ejercicio fiscal 2026.
   status: ACTIVE
   ticker: MFG
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El beneficio neto atribuible del ejercicio fiscal 2028 es igual o inferior
-      al del ejercicio fiscal 2026.
+  - condition: El ROE de FY2028 es inferior al 8%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Más del 50% del incremento del beneficio entre ambos ejercicios procede
-      de partidas extraordinarias identificables.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La comparación no puede reconstruirse por falta de cifras comparables
-      o conciliación suficiente.
+  - condition: La compañía no publica datos suficientes para calcular el ROE de FY2028
+      y no proporciona una conciliación verificable con su definición de FY2026.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El beneficio neto atribuible del ejercicio fiscal 2028 es igual o inferior al
-    del ejercicio fiscal 2026.
-  - Más del 50% del incremento del beneficio entre ambos ejercicios procede de partidas
-    extraordinarias identificables.
-  - La comparación no puede reconstruirse por falta de cifras comparables o conciliación
-    suficiente.
+  - El ROE de FY2028 es inferior al 8%.
+  - La compañía no publica datos suficientes para calcular el ROE de FY2028 y no proporciona
+    una conciliación verificable con su definición de FY2026.
   horizon: medio
   id: H2-OPP-MB-MFG
   opportunity_id: OPP-MB-MFG
@@ -79,140 +70,126 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-05-15'
-    expected: 5.0
+    expected: 8.0
     met: null
-    metric: Cambio porcentual del beneficio neto atribuible entre los ejercicios fiscales
-      2026 y 2028
-    prediction: El beneficio neto atribuible al ejercicio fiscal 2028 será al menos
-      un 5% superior al del ejercicio fiscal 2026, y la compañía no atribuirá más
-      de la mitad del incremento acumulado a partidas extraordinarias identificables.
-    unit: porcentaje mínimo
+    metric: ROE de FY2028
+    prediction: El ROE reportado para FY2028 será igual o superior al 8%, calculado
+      con la definición publicada por Mizuho y comparado con la misma definición para
+      FY2026.
+    unit: porcentaje o más
   priority: critical
   probability: 0.5
-  rationale: El crecimiento histórico de ingresos y beneficio neto indicado en la
-    tesis podría continuar si los negocios financieros mantienen su contribución.
-    Sin información suficiente sobre la composición del beneficio, los márgenes, las
-    provisiones o la reinversión, no se puede confirmar todavía el mecanismo ni la
-    calidad de ese crecimiento.
-  review_trigger: Dejar de creerla si el beneficio neto atribuible del ejercicio fiscal
-    2027 cae por debajo del del ejercicio fiscal 2026 y la caída no se explica por
-    una partida extraordinaria claramente cuantificada como no recurrente.
+  rationale: El crecimiento de ingresos y del beneficio neto reportado hasta FY2026
+    podría traducirse en una mayor rentabilidad del capital si se mantiene el crecimiento
+    de beneficios y el capital no aumenta más rápidamente. La evidencia disponible
+    no confirma todavía esa conversión ni permite inferirla a partir del FCF, que
+    fue negativo en FY2025 y FY2026.
+  review_trigger: Dejar de creerla si los resultados anuales de FY2027 muestran un
+    ROE inferior al de FY2026 y la guía publicada para FY2028 no prevé una recuperación
+    hasta el 8% o más.
   secondary_hypotheses:
   - H1-OPP-MB-MFG
-  statement: El beneficio neto atribuible a los accionistas de Mizuho crecerá hasta
-    el ejercicio fiscal 2028 sin que el avance dependa exclusivamente de partidas
-    extraordinarias.
+  statement: Mizuho elevará su rentabilidad sobre el capital y alcanzará un ROE de
+    al menos el 8% en el ejercicio fiscal que termina en marzo de 2028.
   status: ACTIVE
   ticker: MFG
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad sobre el patrimonio atribuible del ejercicio fiscal
-      2028 es inferior al 8%.
+  - condition: El beneficio neto atribuible de FY2027 crece menos del 3% respecto
+      de FY2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía modifica la definición de la métrica y no publica una serie
-      comparable.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El objetivo se alcanza solo mediante una reducción del patrimonio atribuible
-      que no se corresponde con la generación de beneficios y que la compañía no explica
-      adecuadamente.
+  - condition: El beneficio aumenta únicamente por una partida extraordinaria identificada
+      por la compañía y, excluida esa partida, el crecimiento comparable es inferior
+      al 3%.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad sobre el patrimonio atribuible del ejercicio fiscal 2028 es inferior
-    al 8%.
-  - La compañía modifica la definición de la métrica y no publica una serie comparable.
-  - El objetivo se alcanza solo mediante una reducción del patrimonio atribuible que
-    no se corresponde con la generación de beneficios y que la compañía no explica
-    adecuadamente.
-  horizon: medio
+  - El beneficio neto atribuible de FY2027 crece menos del 3% respecto de FY2026.
+  - El beneficio aumenta únicamente por una partida extraordinaria identificada por
+    la compañía y, excluida esa partida, el crecimiento comparable es inferior al
+    3%.
+  horizon: corto
   id: H3-OPP-MB-MFG
   opportunity_id: OPP-MB-MFG
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-05-15'
-    expected: 8.0
+    deadline: '2027-05-15'
+    expected: 3.0
     met: null
-    metric: Rentabilidad sobre el patrimonio atribuible en el ejercicio fiscal 2028
-    prediction: La rentabilidad sobre el patrimonio atribuible del ejercicio fiscal
-      2028 será igual o superior al 8%, usando la definición publicada por Mizuho
-      y manteniendo esa misma definición para las comparaciones interanuales.
-    unit: porcentaje mínimo
+    metric: Crecimiento interanual del beneficio neto atribuible en FY2027
+    prediction: El beneficio neto atribuible de FY2027 será al menos un 3% superior
+      al de FY2026, comparando cifras reportadas con el mismo perímetro contable.
+    unit: porcentaje o más
   priority: important
   probability: 0.5
-  rationale: La tesis no aporta datos suficientes para evaluar los retornos sobre
-    capital ni la asignación de capital. Por ello, la rentabilidad sobre el patrimonio
-    es una prueba directa y observable de si el crecimiento del beneficio viene acompañado
-    de una mejora de la productividad del capital, en lugar de requerir una expansión
-    proporcional del patrimonio.
-  review_trigger: Dejar de creerla si la rentabilidad sobre el patrimonio del ejercicio
-    fiscal 2027 queda por debajo del 7% y la previsión o comunicación oficial para
-    2028 no establece una trayectoria cuantificada hacia el 8%.
-  secondary_hypotheses:
-  - H2-OPP-MB-MFG
-  statement: Mizuho alcanzará una rentabilidad sobre el patrimonio atribuible de al
-    menos el 8% en el ejercicio fiscal 2028, señal de que el crecimiento del beneficio
-    se traduce en retornos para el capital propio.
+  rationale: La evidencia entregada indica crecimiento de ingresos y beneficio neto
+    reportados hasta FY2026, lo que proporciona una base para probar si el impulso
+    continúa durante el siguiente ejercicio. Sin datos detallados sobre composición
+    de ingresos, costes, provisiones y capital, una variación positiva del beneficio
+    no demostraría por sí misma que el crecimiento sea rentable o sostenible.
+  review_trigger: Dejar de creerla si una revisión de la guía anual de FY2027 reduce
+    el beneficio neto previsto por debajo del nivel de FY2026, o si los resultados
+    anuales publicados hasta el 2027-05-15 incumplen el crecimiento mínimo del 3%.
+  secondary_hypotheses: []
+  statement: El beneficio neto atribuible de Mizuho crecerá en FY2027 respecto de
+    FY2026, pero el crecimiento no bastará por sí solo para confirmar una mejora estructural
+    de la rentabilidad del capital.
   status: ACTIVE
   ticker: MFG
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de Mizuho supera a la del TOPIX en más de 10
-      puntos porcentuales durante el periodo, calculada con dividendos reinvertidos.
+  - condition: La rentabilidad total de Mizuho menos la del TOPIX es inferior a 5
+      puntos porcentuales.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: No se puede calcular una comparación homogénea por falta de datos ajustados
-      por dividendos o por un cambio no conciliable en el índice.
+  - condition: No es posible calcular rendimientos totales comparables para ambas
+      inversiones por falta de datos verificables de precios, dividendos o ajustes
+      corporativos.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de Mizuho supera a la del TOPIX en más de 10 puntos porcentuales
-    durante el periodo, calculada con dividendos reinvertidos.
-  - No se puede calcular una comparación homogénea por falta de datos ajustados por
-    dividendos o por un cambio no conciliable en el índice.
+  - La rentabilidad total de Mizuho menos la del TOPIX es inferior a 5 puntos porcentuales.
+  - No es posible calcular rendimientos totales comparables para ambas inversiones
+    por falta de datos verificables de precios, dividendos o ajustes corporativos.
   horizon: medio
   id: H4-OPP-MB-MFG
   opportunity_id: OPP-MB-MFG
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-12-03'
-    expected: 10.0
+    deadline: '2027-12-31'
+    expected: 5.0
     met: null
-    metric: Exceso de rentabilidad total de Mizuho frente al TOPIX
-    prediction: Entre el cierre del 3 de diciembre de 2026 y el cierre del 3 de diciembre
-      de 2028, la rentabilidad total de Mizuho, incluidos dividendos, no superará
-      en más de 10 puntos porcentuales la rentabilidad total del TOPIX, con dividendos
-      reinvertidos y en la misma moneda.
-    unit: puntos porcentuales como límite superior
+    metric: Rentabilidad total de Mizuho menos rentabilidad total del TOPIX
+    prediction: La rentabilidad total de Mizuho, incluidos dividendos reinvertidos,
+      superará la rentabilidad total del TOPIX en al menos 5 puntos porcentuales durante
+      el periodo indicado.
+    unit: puntos porcentuales o más
   priority: informational
   probability: 0.5
-  rationale: El rango de analistas es una referencia observable, pero no constituye
-    una valoración intrínseca. Sin estimaciones operativas comparables, análisis de
-    valoración o evidencia suficiente sobre ventajas competitivas, no hay base para
-    afirmar un potencial de revalorización superior al mercado; esta hipótesis establece
-    un umbral verificable para revisar esa cautela.
-  review_trigger: Dejar de creerla si, antes del 3 de diciembre de 2028, la rentabilidad
-    total acumulada de Mizuho supera en más de 10 puntos porcentuales al TOPIX; investigar
-    entonces si el resultado refleja mejora operativa persistente o una expansión
-    temporal del múltiplo.
+  rationale: Si el crecimiento de beneficios se mantiene y el mercado reconoce una
+    mejora de la rentabilidad, la acción podría obtener una rentabilidad superior
+    a la del mercado japonés. No se dispone de estimaciones de analistas ni de una
+    metodología de valoración en la evidencia entregada; por eso esta hipótesis predice
+    rendimiento relativo y no afirma que la acción esté infravalorada.
+  review_trigger: Dejar de creerla si, al cierre de cualquier trimestre hasta el 2027-09-30,
+    la rentabilidad total acumulada de Mizuho queda al menos 10 puntos porcentuales
+    por debajo de la del TOPIX y no hay una explicación identificable como un ajuste
+    corporativo temporal.
   secondary_hypotheses:
-  - H1-OPP-MB-MFG
   - H2-OPP-MB-MFG
   - H3-OPP-MB-MFG
-  statement: La acción de Mizuho no obtendrá una rentabilidad total superior a la
-    del TOPIX por más de 10 puntos porcentuales entre la fecha de corte y el 3 de
-    diciembre de 2028, porque la información disponible no demuestra una infravaloración
-    ni una ventaja competitiva duradera que justifiquen esperar una prima de mercado.
+  statement: Desde el cierre del 2026-12-31 hasta el 2027-12-31, la rentabilidad total
+    de la acción de Mizuho superará la del índice TOPIX, aunque la información disponible
+    no permite sostener una conclusión de infravaloración basada en valoración fundamental.
   status: ACTIVE
   ticker: MFG
   version: 1

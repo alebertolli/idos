@@ -1,143 +1,6 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Las ventas orgánicas de 2027 crecen menos de 1,0%.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Las ventas orgánicas de 2027 superan 3,0%, lo que refutaría la expectativa
-      de crecimiento moderado sin aceleración.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - Las ventas orgánicas de 2027 crecen menos de 1,0%.
-  - Las ventas orgánicas de 2027 superan 3,0%, lo que refutaría la expectativa de
-    crecimiento moderado sin aceleración.
-  horizon: medio
-  id: H1-OPP-MB-MMM
-  opportunity_id: OPP-MB-MMM
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-02-15'
-    expected: 2.0
-    met: null
-    metric: Crecimiento anual de ventas orgánicas en el ejercicio fiscal 2027
-    prediction: En el ejercicio fiscal 2027, las ventas orgánicas crecerán entre 1,0%
-      y 3,0% interanual, excluyendo adquisiciones, desinversiones y efecto cambiario.
-    unit: '%'
-  priority: important
-  probability: 0.5
-  rationale: La amplitud de productos y mercados puede amortiguar debilidades de una
-    línea concreta y respaldar la estabilidad de ventas. Sin evidencia disponible
-    de expansión de mercado o de nuevos motores de crecimiento, la hipótesis base
-    es un avance limitado, no una aceleración estructural.
-  review_trigger: Dejar de creerla cuando 3M publique los resultados del ejercicio
-    2027 si el crecimiento orgánico queda fuera del intervalo de 1,0%-3,0%, o antes
-    si una revisión formal de previsiones reduce el crecimiento esperado de 2027 por
-    debajo de 1,0%.
-  secondary_hypotheses: []
-  statement: La diversificación de 3M sostendrá un crecimiento orgánico moderado de
-    ingresos, pero no producirá una aceleración amplia del negocio durante 2027.
-  status: ACTIVE
-  ticker: MMM
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El margen operativo ajustado de 2027 queda por debajo de 22,0%.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El margen operativo ajustado cae más de 0,5 puntos porcentuales frente
-      a 2026.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El margen operativo ajustado de 2027 queda por debajo de 22,0%.
-  - El margen operativo ajustado cae más de 0,5 puntos porcentuales frente a 2026.
-  horizon: medio
-  id: H2-OPP-MB-MMM
-  opportunity_id: OPP-MB-MMM
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-02-15'
-    expected: 22.0
-    met: null
-    metric: Margen operativo ajustado en el ejercicio fiscal 2027
-    prediction: El margen operativo ajustado del ejercicio fiscal 2027 será de al
-      menos 22,0% y no caerá más de 0,5 puntos porcentuales respecto de 2026.
-    unit: '%'
-  priority: important
-  probability: 0.5
-  rationale: La escala y diversificación pueden favorecer la absorción de costes y
-    la disciplina de precios. Sin embargo, la falta de evidencia de expansión de mercado
-    y la incertidumbre sobre la conversión de ingresos en caja hacen que la tesis
-    dependa de que el margen no se deteriore ante un crecimiento limitado.
-  review_trigger: Dejar de creerla si los resultados anuales de 2027 incumplen cualquiera
-    de los dos umbrales o si, antes de esa fecha, la empresa revisa a la baja su previsión
-    de margen para 2027 por debajo de 22,0%.
-  secondary_hypotheses:
-  - H1-OPP-MB-MMM
-  statement: La estabilidad operativa permitirá a 3M sostener su margen operativo
-    ajustado en 2027, aunque el crecimiento de ingresos siga siendo modesto.
-  status: ACTIVE
-  ticker: MMM
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El flujo de caja libre ajustado es inferior a 90% del beneficio neto
-      ajustado de 2027.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La deuda neta al cierre de 2027 no disminuye al menos 500 millones
-      de dólares frente al cierre de 2026.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El flujo de caja libre ajustado es inferior a 90% del beneficio neto ajustado
-    de 2027.
-  - La deuda neta al cierre de 2027 no disminuye al menos 500 millones de dólares
-    frente al cierre de 2026.
-  horizon: medio
-  id: H3-OPP-MB-MMM
-  opportunity_id: OPP-MB-MMM
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-02-15'
-    expected: 500.0
-    met: null
-    metric: Reducción de deuda neta durante el ejercicio fiscal 2027
-    prediction: En el ejercicio fiscal 2027, el flujo de caja libre ajustado será
-      al menos 90% del beneficio neto ajustado y la deuda neta al cierre disminuirá
-      al menos 500 millones de dólares frente al cierre de 2026.
-    unit: millones de dólares
-  priority: critical
-  probability: 0.5
-  rationale: La volatilidad del flujo de caja libre y la deuda neta son contrapesos
-    relevantes a la estabilidad de ingresos y márgenes. La hipótesis es que la disciplina
-    de capital de trabajo y el control de inversión permitirán una conversión de caja
-    adecuada, pero no presupone una reinversión rentable ni una mejora estructural
-    ya demostrada.
-  review_trigger: Dejar de creerla cuando se publiquen los resultados anuales de 2027
-    si falla cualquiera de los dos umbrales, o antes si la empresa reduce de manera
-    explícita su previsión de flujo de caja libre para 2027 por debajo del 90% del
-    beneficio neto ajustado previsto.
-  secondary_hypotheses:
-  - H1-OPP-MB-MMM
-  - H2-OPP-MB-MMM
-  statement: La generación de caja de 3M mejorará lo suficiente para cubrir la conversión
-    de beneficios en efectivo y permitir una reducción de deuda neta durante 2027.
-  status: ACTIVE
-  ticker: MMM
-  version: 1
-- confidence: 0.0
-  falsification:
   - condition: El rendimiento total de MMM iguala o supera al del S&P 500 durante
       el periodo.
     metric: ''
@@ -183,6 +46,156 @@ hypotheses:
   statement: La ausencia de evidencia de un nuevo motor de crecimiento y la incertidumbre
     sobre la conversión de caja limitarán el rendimiento bursátil de MMM frente al
     mercado amplio durante los próximos doce meses.
+  status: ACTIVE
+  ticker: MMM
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El crecimiento orgánico de ingresos de FY 2027 frente a FY 2026 es
+      inferior al 3%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La empresa no informa una cifra comparable de crecimiento orgánico
+      para ambos ejercicios antes de la fecha objetivo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El crecimiento orgánico de ingresos de FY 2027 frente a FY 2026 es inferior al
+    3%.
+  - La empresa no informa una cifra comparable de crecimiento orgánico para ambos
+    ejercicios antes de la fecha objetivo.
+  horizon: medio
+  id: H1-OPP-MB-MMM
+  opportunity_id: OPP-MB-MMM
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-03-31'
+    expected: 3.0
+    met: null
+    metric: crecimiento orgánico de ingresos de FY 2027 frente a FY 2026
+    prediction: Los ingresos orgánicos de FY 2027 aumentarán al menos un 3% frente
+      a FY 2026, según la cifra reportada por la empresa, con resultado verificable
+      antes de 2028-03-31.
+    unit: '%'
+  priority: important
+  probability: 0.5
+  rationale: Los ingresos TTM apenas superan los de FY 2025, por lo que todavía no
+    hay evidencia de una aceleración sostenida. La hipótesis plantea que la actividad
+    comercial y la demanda permitirán reanudar el crecimiento; es una expectativa
+    por comprobar, no un mecanismo de crecimiento validado.
+  review_trigger: Dejar de creerla si la publicación de resultados de FY 2027 muestra
+    crecimiento orgánico inferior al 3%; también abandonarla si, al 2028-03-31, no
+    existe información comparable para evaluar la predicción.
+  secondary_hypotheses: []
+  statement: MMM logrará crecimiento orgánico de ingresos en el ejercicio fiscal 2027,
+    lo que indicaría una mejora del negocio frente al crecimiento prácticamente estancado
+    descrito en la evidencia disponible.
+  status: ACTIVE
+  ticker: MMM
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El flujo de caja libre de FY 2027 es cero o negativo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El margen de flujo de caja libre de FY 2027 aumenta menos de 1 punto
+      porcentual frente a FY 2026 o disminuye.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La empresa no publica datos suficientes para calcular el flujo de caja
+      libre y los ingresos de ambos ejercicios.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El flujo de caja libre de FY 2027 es cero o negativo.
+  - El margen de flujo de caja libre de FY 2027 aumenta menos de 1 punto porcentual
+    frente a FY 2026 o disminuye.
+  - La empresa no publica datos suficientes para calcular el flujo de caja libre y
+    los ingresos de ambos ejercicios.
+  horizon: medio
+  id: H2-OPP-MB-MMM
+  opportunity_id: OPP-MB-MMM
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-03-31'
+    expected: 1.0
+    met: null
+    metric: variación del margen de flujo de caja libre de FY 2027 frente a FY 2026
+    prediction: El flujo de caja libre de FY 2027 será positivo y su margen —flujo
+      de caja libre dividido por ingresos— superará el de FY 2026 en al menos 1 punto
+      porcentual, con resultado verificable antes de 2028-03-31.
+    unit: puntos porcentuales
+  priority: critical
+  probability: 0.5
+  rationale: La evidencia aportada indica flujo de caja libre TTM positivo y una mejora
+    frente a FY 2025, pero no aporta una tendencia comparable de márgenes ni permite
+    determinar cuánto de la mejora es sostenible. La hipótesis pone a prueba si la
+    generación de caja mejora junto con los ingresos y no es solo un resultado transitorio.
+  review_trigger: Dejar de creerla si los resultados de FY 2027 muestran flujo de
+    caja libre no positivo o una mejora del margen inferior a 1 punto porcentual;
+    si los datos comparables no están disponibles al 2028-03-31, considerar la hipótesis
+    no confirmada y retirarla.
+  secondary_hypotheses:
+  - H1-OPP-MB-MMM
+  statement: MMM mantendrá el flujo de caja libre positivo y elevará su margen de
+    flujo de caja libre en FY 2027 respecto de FY 2026.
+  status: ACTIVE
+  ticker: MMM
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La rentabilidad total de MMM supera la de XLI en más de 5 puntos porcentuales
+      durante el periodo definido.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: No se pueden obtener precios ajustados por dividendos comparables de
+      MMM y XLI para las fechas inicial y final.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La rentabilidad total de MMM supera la de XLI en más de 5 puntos porcentuales
+    durante el periodo definido.
+  - No se pueden obtener precios ajustados por dividendos comparables de MMM y XLI
+    para las fechas inicial y final.
+  horizon: medio
+  id: H3-OPP-MB-MMM
+  opportunity_id: OPP-MB-MMM
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-31'
+    expected: 5.0
+    met: null
+    metric: rentabilidad total de MMM menos rentabilidad total de XLI
+    prediction: Entre el 2026-12-31 y el 2027-12-31, la rentabilidad total de MMM,
+      incluidos dividendos, quedará como máximo 5 puntos porcentuales por encima de
+      la rentabilidad total del ETF Industrial Select Sector SPDR (XLI).
+    unit: puntos porcentuales como máximo
+  priority: informational
+  probability: 0.5
+  rationale: El rango de objetivos observado es amplio y su precio medio informado
+    está próximo a la cotización. Además, la evidencia disponible no valida retorno
+    sobre capital, reinversión, moat ni asignación de capital. Esto no demuestra que
+    la acción esté correctamente valorada; plantea una predicción prudente y contrastable
+    frente a un índice sectorial.
+  review_trigger: Dejar de creerla si, al cierre de 2027-12-31, MMM supera a XLI por
+    más de 5 puntos porcentuales en rentabilidad total; si no hay datos ajustados
+    comparables, no considerar la hipótesis evaluable.
+  secondary_hypotheses:
+  - H1-OPP-MB-MMM
+  - H2-OPP-MB-MMM
+  statement: La acción de MMM no superará de forma material al sector industrial en
+    los próximos doce meses, dado que la información disponible no demuestra una brecha
+    de valoración ni una ventaja fundamental que justifique una revalorización relativa.
   status: ACTIVE
   ticker: MMM
   version: 1

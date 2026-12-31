@@ -1,0 +1,35 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Research requerido'
+- 'Market error: No validado. El rango de analistas es una referencia observada, no
+  una estimación intrínseca ni evidencia de infravaloración.'
+- 'Thesis: Mastercard opera una plataforma de procesamiento de transacciones y servicios
+  relacionados con pagos. La evidencia histórica aportada muestra crecimiento de ingresos
+  y FCF positivo, pero no permite cu'
+generated_at: '2026-12-31T20:41:58.443929-03:00'
+id: ass-fa15db41
+recommendation: REVIEW
+risks:
+- fuente: https://stockanalysis.com/stocks/ma/financials/
+  hecho: El FCF TTM al 2026-09-30 fue 16,082 millones en la unidad reportada por el
+    proveedor; su crecimiento TTM reportado fue -5.44%.
+  implicacion: La contracción reciente es un riesgo para la tesis de crecimiento;
+    no se dispone de explicación causal en el paquete.
+- fuente: https://stockanalysis.com/stocks/ma/financials/
+  hecho: La deuda total reportada aumentó de 19,833 al cierre FY 2025 a 23,938 al
+    2026-09-30.
+  implicacion: El aumento merece seguimiento; falta información suficiente para evaluar
+    su costo, vencimientos y capacidad de servicio.
+- fuente: https://stockanalysis.com/stocks/MA/statistics/
+  hecho: La cobertura de intereses figura como 0 para TTM al 2026-09-30 en las estadísticas
+    del proveedor.
+  implicacion: El dato parece requerir validación antes de interpretarse como riesgo
+    de solvencia; no se aporta gasto por intereses para recalcularlo.
+- hecho: El paquete no aporta historia de acciones diluidas ni datos de penetración
+    o retornos sobre capital.
+  implicacion: No se pueden comprobar dilución, profundidad del mercado direccionable
+    ni reinversión a retornos atractivos.
+score: 72
+status: COMPLETED
+version: '3.0'

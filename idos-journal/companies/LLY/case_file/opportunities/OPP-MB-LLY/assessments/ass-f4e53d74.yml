@@ -1,0 +1,43 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación fundamental requerida'
+- 'Market error: No se puede validar un error de valoración frente a fundamentales
+  con la evidencia disponible; los objetivos de analistas son anclas observadas, no
+  una valoración intrínseca.'
+- 'Thesis: La tesis a investigar es si el crecimiento de ingresos y FCF reportado
+  hasta el período TTM terminado el 2026-09-30 puede sostenerse y traducirse en retornos
+  atractivos sobre el capital reinvertido. L'
+generated_at: '2026-12-31T20:36:25.346491-03:00'
+id: ass-f4e53d74
+recommendation: REVIEW
+risks:
+- fuente:
+    name: stockanalysis.com
+    period_end: '2026-09-30'
+    url: https://stockanalysis.com/stocks/lly/financials/
+  riesgo: La deuda neta reportada aumentó de USD 36,374 millones al 2025-12-31 a USD
+    43,858 millones al 2026-09-30.
+- fuente:
+    name: stockanalysis.com
+    period_end: '2026-09-30'
+    url: https://stockanalysis.com/stocks/lly/financials/
+  riesgo: El crecimiento de FCF reportado varía marcadamente entre períodos fiscales;
+    la serie incluye cifras negativas y positivas, lo que limita extrapolar una tasa
+    estable.
+- fuente:
+    name: Paquete de investigación y resumen financiero proporcionados
+    period_end: '2026-09-30'
+    url: https://stockanalysis.com/stocks/lly/financials/
+  riesgo: El paquete no aporta datos verificables sobre concentración de productos,
+    competencia, precios, patentes, reembolsos ni capacidad de fabricación; esos factores
+    impiden evaluar erosión competitiva.
+- fuente:
+    name: stockanalysis.com
+    period_end: '2026-09-30'
+    url: https://stockanalysis.com/stocks/LLY/statistics/
+  riesgo: El dato de cobertura de intereses figura como 0 en el proveedor, pero no
+    hay desglose de gasto por intereses que permita validar o interpretar ese valor.
+score: 62
+status: COMPLETED
+version: '3.0'

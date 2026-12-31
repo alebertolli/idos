@@ -1,56 +1,92 @@
 calidad_evidencia:
-  hechos_verificados: 12
-  inferencias_llm: 5
-  preguntas_abiertas: 2
+  hechos_verificados: []
+  inferencias_llm:
+  - La serie de ingresos FY 2022–FY 2025 implica crecimiento anual compuesto positivo,
+    calculado con valores de la misma fuente y períodos anuales.
+  - La información suministrada no basta para concluir que el crecimiento histórico
+    se traduzca en retornos atractivos sobre el capital.
+  - 'Ingresos reportados: 12,085,842 para FY 2022 y 15,884,338 para FY 2025; fuente
+    StockAnalysis, período indicado en cada observación.'
+  - 'Beneficio neto reportado: 4,026,590 para FY 2022 y 6,174,465 para TTM terminado
+    el 2026-09-30; fuente StockAnalysis, período indicado en cada observación.'
+  - La cotización de USD 113.61499786376953 corresponde al 2026-12-01; fuente yfinance.
+  preguntas_abiertas:
+  - ¿Cuáles son los retornos sobre capital, calidad de activos, capital regulatorio
+    y evolución de provisiones en períodos comparables?
+  - ¿Qué evidencia documentada existe sobre moat, cuota y penetración por mercado,
+    y reinversión o distribución de capital?
+  - ¿Qué unidad y moneda subyacen a los valores financieros reportados y cómo se concilian
+    los campos de flujo de caja libre?
 catalizadores_previos: &id001
 - descripcion: ''
-  generated_at: '2026-12-03T10:18:53.826099-03:00'
+  generated_at: '2026-12-04T06:32:08.931672-03:00'
   horizonte: ''
   impacto: ''
   nivel_confianza: ''
   opp_id: OPP-MB-KB
   probabilidad_anterior: null
 - descripcion: ''
-  generated_at: '2026-12-03T10:18:53.826099-03:00'
+  generated_at: '2026-12-04T06:32:08.931672-03:00'
   horizonte: ''
   impacto: ''
   nivel_confianza: ''
   opp_id: OPP-MB-KB
   probabilidad_anterior: null
 clasificacion_oportunidad:
-  categoria: Riesgo Moderado
-  justificacion: Ratio de liquidez cero y flujo de caja libre negativo indican presión
-    financiera, aunque los ingresos se mantienen estables.
+  categoria: Investigación fundamental incompleta
+  justificacion: El paquete muestra crecimiento histórico de ingresos y beneficio
+    neto, pero no aporta evidencia suficiente para validar retornos sobre capital,
+    ventaja competitiva, mercado direccionable o escenarios de valoración.
 comparativa_catalizadores: []
 dominio_business_quality:
-  analisis: Modelo diversificado con exposición global, pero margen bajo y ratio de
-    liquidez crítico limitan la calidad del negocio.
-  rating: Media
+  analisis: El modelo descrito incluye depósitos, hipotecas y otros préstamos, con
+    actividad en Corea del Sur y varios mercados internacionales. La evidencia disponible
+    no permite medir retornos sobre capital, moat, penetración, retención, poder de
+    precios ni erosión competitiva.
+  rating: No concluyente
 dominio_catalizadores:
-- catalyst: Mejora de margen bruto
-  description: Incrementos en eficiencia de préstamos podrían elevar el margen y el
-    flujo de caja.
-- catalyst: Reducción de deuda neta
-  description: Recompras de deuda o aumento de efectivo mejorarían el net debt/EBITDA.
+- catalizador: Resultados financieros comparables
+  detalle: Estados publicados con períodos y unidades conciliables permitirían confirmar
+    la trayectoria de ingresos, beneficio y flujo de caja.
+- catalizador: Divulgación de rentabilidad y calidad crediticia
+  detalle: Datos verificables de retornos, capital, provisiones y desempeño de préstamos
+    ayudarían a evaluar la calidad del crecimiento.
+- catalizador: Evidencia de asignación de capital
+  detalle: Información documentada sobre distribuciones y reinversión permitiría evaluar
+    el uso del capital y la creación de valor.
 dominio_esg_supply_chain: {}
 dominio_financial_health: {}
 dominio_growth: {}
 dominio_management: {}
 dominio_riesgos:
-- description: Current ratio reportado es 0, indicando incapacidad para cubrir pasivos
-    corrientes.
-  risk: Liquidez
-- description: FCF negativo y margen bruto no reportado reducen la generación de valor.
-  risk: Rentabilidad
+- detalle: Los datos de flujo de caja libre aparecen en campos con valores y magnitudes
+    distintas; no se pueden conciliar con la información suministrada.
+  riesgo: Riesgo de medición y comparabilidad
+- detalle: El paquete no incluye morosidad, provisiones, exposición por cartera ni
+    capital regulatorio, por lo que no permite evaluar la calidad del balance.
+  riesgo: Riesgo de crédito y balance
+- detalle: La cotización observada y el objetivo medio de analistas no bastan para
+    validar expectativas implícitas ni un valor razonable.
+  riesgo: Riesgo de mercado y valoración
+- detalle: No hay evidencia específica sobre decisiones de capital, dividendos, recompras,
+    adquisiciones o historial de ejecución de la dirección.
+  riesgo: Riesgo de gobernanza y asignación
 error_mercado:
-  catalizador_cambio: Revisión a la baja de ingresos por mayor morosidad
-  conclusion_error_valoracion: Posible sobrevaloración
-  consenso_actual: 169.02
-  hipotesis_contraria: El mercado sobrevalora la acción
-  razonamiento: El precio actual (113.61 USD) está 33% por debajo del objetivo medio
-    de los analistas, lo que sugiere una discrepancia entre valoración de mercado
-    y expectativas.
-generated_at: '2026-12-04T06:32:08.931672-03:00'
+  catalizador_cambio: La publicación de resultados comparables y datos verificables
+    sobre rentabilidad bancaria, crédito y asignación de capital permitiría reevaluar
+    la brecha entre precio y fundamentos.
+  conclusion_error_valoracion: No validado con la evidencia disponible; el precio
+    objetivo medio no constituye por sí solo una medida de valor intrínseco.
+  consenso_actual: La evidencia de mercado registra una cotización de USD 113.615
+    al 2026-12-01 y un precio objetivo medio de analistas de USD 168.18 al 2026-12-31;
+    el rango bajo/alto figura como 0/0.
+  hipotesis_contraria: 'No puede validarse una discrepancia entre expectativas del
+    mercado y fundamentales: el paquete no incluye estimaciones operativas futuras
+    ni una valoración intrínseca sustentada.'
+  razonamiento: La cotización y el consenso están expresados en USD, pero el rango
+    de analistas no ofrece extremos utilizables y faltan supuestos financieros prospectivos
+    verificables.
+generated_at: '2026-12-31T20:29:41.399238-03:00'
 integridad_tesis: {}
 opinion_valoracion: ''
 opp_id: OPP-MB-KB
@@ -85,7 +121,7 @@ prompt_inputs:
   insider_ownership: 0
   name: KB Financial Group Inc.
   operating_margin: 57.08
-  pe_ratio: 8.65
+  pe_ratio: 8.22
   products: ''
   revenue: 12760000000.0
   revenue_growth: 16.07
@@ -96,21 +132,21 @@ ratios_investigados:
 - limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
     a sus inputs de evidencia.
   metric: revenue_cagr_3y_pct
-  period_end: '2026-09-30'
+  period_end: '2025-12-31'
   sources:
-  - name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/kb/financials/
   - name: stockanalysis.com
     url: https://stockanalysis.com/stocks/kb/financials/
   status: unavailable
   unit: percent
   value: null
-- formula: (FCF_t / FCF_t-1) - 1
+- formula: (FCF_t / FCF_t-1) - 1; requiere FCF comparable y positivo en ambos períodos
   inputs:
-    FCF_FY2025: -19257188.0
-    FCF_TTM: -18238001.0
-  limitations: FCF es negativo en ambos períodos, lo que impide aplicar la fórmula
-    según la definición.
+    fcf_history:
+      FY 2025: -19257188.0
+      TTM terminado 2026-09-30: -18238001.0
+  limitations: Los FCF informados son negativos en ambos períodos, así que la definición
+    del ratio no permite calcularlo; además, el campo fcf separado reporta otra magnitud
+    y no puede conciliarse.
   metric: fcf_growth_pct
   period_end: '2026-09-30'
   sources:
@@ -126,35 +162,39 @@ ratios_investigados:
   sources:
   - name: stockanalysis.com
     url: https://stockanalysis.com/stocks/kb/financials/
-  - name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/kb/financials/
   status: unavailable
   unit: percent
   value: null
-- formula: (Total_Debt - Cash_and_Equivalents) / EBITDA
+- formula: (total_debt - cash_and_equivalents) / EBITDA
   inputs:
-    Cash_and_Equivalents_Current: 156407881.0
-    EBITDA_TTM: null
-    Total_Debt_Current: 170766756.0
-  limitations: EBITDA no está reportado, impidiendo el cálculo del ratio.
+    ebitda: n/a
+    net_cash_history:
+      Current al 2026-09-30: -14358875.0
+    total_debt_history:
+      Current al 2026-09-30: 170766756.0
+  limitations: EBITDA figura como n/a; no puede calcularse el denominador. El paquete
+    tampoco especifica unidad o moneda de los importes.
   metric: net_debt_ebitda
   period_end: '2026-09-30'
   sources:
   - name: stockanalysis.com
     url: https://stockanalysis.com/stocks/kb/financials/
   - name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/kb/financials/
+    url: https://stockanalysis.com/stocks/KB/statistics/
   status: unavailable
   unit: x
   value: null
-- formula: (Diluted_Shares_t / Diluted_Shares_t-1) - 1
+- formula: (diluted_shares_t / diluted_shares_t-1) - 1
   inputs:
-    Diluted_Shares_Prior: null
-    Diluted_Shares_TTM: null
-  limitations: Datos de acciones diluidas no están disponibles en el paquete.
+    shares_outstanding: 348350000.0
+  limitations: Sólo se proporciona una observación de acciones en circulación; falta
+    una observación comparable del período anterior y no se informa una serie de acciones
+    diluidas.
   metric: dilution_yoy_pct
   period_end: '2026-09-30'
-  sources: []
+  sources:
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/KB/statistics/
   status: unavailable
   unit: percent
   value: null
@@ -189,7 +229,7 @@ ratios_investigados:
   unit: percent
   value: null
 research_input_snapshot:
-  analysis_as_of_date: '2026-12-04'
+  analysis_as_of_date: '2026-12-31'
   business_model: KB Financial Group Inc. provides financial products and services
     in South Korea, the United States, New Zealand, China, Cambodia, the United Kingdom,
     Indonesia, and internationally. The company offers deposit products, such as demand
@@ -226,289 +266,353 @@ research_input_snapshot:
 
 
     KB Financial Group Inc. (KB; ticker indicado en el paquete: **KB**) es un grupo
-    financiero diversificado con sede en Corea del Sur. Según el resumen de investigación,
-    sus actividades incluyen banca, valores, seguros y financiación; su negocio bancario
-    capta depósitos y concede préstamos. Los productos descritos incluyen depósitos
-    y ahorro, préstamos hipotecarios, de consumo, empresariales y para proyectos.
-    Los segmentos de clientes mencionados son personas, hogares y pequeñas y medianas
-    empresas. **El paquete no aporta fuentes primarias para confirmar la composición
-    del grupo, la distribución geográfica de sus operaciones ni el peso de cada actividad.**
+    financiero diversificado con núcleo bancario en Corea del Sur. Su actividad comprende
+    captación de depósitos, concesión y gestión de crédito, y distribución de productos
+    bancarios, de inversión y seguros. El material de investigación identifica como
+    clientes principales a particulares, hogares y pequeñas y medianas empresas.
 
 
-    La industria bancaria surcoreana se describe como madura, regulada y competitiva,
-    expuesta a las tasas de interés, al ciclo inmobiliario y empresarial y a la digitalización.
-    Esa caracterización procede del análisis suministrado, no de una fuente sectorial
-    citada.
+    El grupo obtiene ingresos principalmente del interés neto generado por préstamos
+    y activos financieros, además de comisiones por servicios. La información disponible
+    describe presencia internacional, pero no aporta detalles verificables sobre países,
+    ingresos por geografía o exposición por segmento.
 
 
-    Compañías del sector para comparación: [[MFG]], [[MUFG]], [[HSBC]], [[JPM]], [[C]],
-    [[ING]], [[IBN]], [[SAN]] y [[USB]]. Son referencias sectoriales, no necesariamente
-    competidores directos en todos los mercados.
+    La banca surcoreana se caracteriza, según el análisis proporcionado, por ser madura
+    y competitiva, y por estar expuesta a los tipos de interés, la regulación, la
+    digitalización, la evolución demográfica y la calidad crediticia.
+
+
+    **Base informativa y límites:** evaluación con fecha de referencia **4 de diciembre
+    de 2026**, basada exclusivamente en los paquetes DDD y AOIF. No se proporcionaron
+    estados financieros completos ni fuentes verificables para varias métricas y afirmaciones.
 
 
     ## 2. Modelo de Negocio y Posición Competitiva
 
 
-    **Fuentes de ingresos descritas:** intermediación bancaria —captación de depósitos
-    y concesión de crédito—, comisiones por servicios financieros y de valores, seguros
-    y otras actividades financieras. No se proporcionan datos que permitan determinar
-    la contribución de cada fuente, la rentabilidad por segmento o la exposición geográfica.
+    ### Actividades y fuentes de ingresos
 
 
-    **Posibles ventajas competitivas —hipótesis del análisis—:**
+    La cadena de valor descrita comprende:
 
 
-    - Escala, marca y amplitud de productos.
+    1. Captación de depósitos y otras fuentes de financiación.
 
-    - Base de depósitos y relaciones de largo plazo con clientes.
+    2. Evaluación, originación y gestión de crédito.
 
-    - Diversificación entre actividades bancarias, de valores, seguros y financiación.
+    3. Gestión del riesgo y del balance.
+
+    4. Distribución de productos bancarios, de inversión y seguros.
 
 
-    El análisis recibido califica el moat como **estrecho** y la posición competitiva
-    como **“líder”**, pero no aporta evidencia cuantitativa o comparativa que permita
-    verificar esas calificaciones. La sostenibilidad de las posibles ventajas dependería,
-    entre otros factores, del coste de financiación, la retención de clientes y la
-    capacidad de competir en servicios digitales; estos aspectos no están documentados
-    en el paquete.
+    Entre los productos identificados figuran depósitos a la vista, a plazo, en moneda
+    extranjera y de ahorro para vivienda; y préstamos hipotecarios, de consumo, con
+    garantía inmobiliaria, para capital de trabajo y para instalaciones. El paquete
+    menciona además actividades de valores, seguros y financiación, sin aportar desglose
+    de ingresos o resultados por actividad.
+
+
+    ### Posición competitiva y moat
+
+
+    AOIF califica a KB como **líder** y estima que su amplitud de moat es **estrecha**.
+    Las posibles ventajas señaladas son escala, marca, base de depósitos, red de distribución,
+    relaciones de largo plazo y diversificación de productos. Son ventajas potenciales
+    descritas por el análisis, no demostraciones cuantitativas aportadas con datos
+    de cuota de mercado o rentabilidad.
+
+
+    La competencia y la digitalización pueden presionar los costes y las comisiones.
+    La sensibilidad al ciclo de tipos y al deterioro crediticio limita la estabilidad
+    del negocio. Como referencias del sector financiero disponibles en la wiki pueden
+    consultarse [[HSBC]], [[MUFG]], [[JPM]], [[C]], [[ING]] y [[SAN]]; las entradas
+    se incluyen como enlaces sectoriales, no como comparables financieros validados
+    para esta evaluación.
 
 
     ## 3. Perfil Financiero
 
 
-    El material contiene referencias a una tendencia histórica de ingresos y beneficio
-    neto, pero no incluye una serie numérica verificable que permita evaluar su magnitud,
-    comparabilidad o sostenibilidad. La revisión tampoco permite calcular de forma
-    confiable crecimiento, retornos, solvencia, apalancamiento o valoración.
+    El paquete no contiene estados financieros comparables, periodo histórico suficiente
+    ni referencias verificables para establecer tendencias de ingresos, beneficios,
+    margen de interés neto, rentabilidad sobre patrimonio, capital regulatorio o calidad
+    de activos. Por tanto, el perfil financiero no puede evaluarse integralmente.
 
 
-    | Métrica o dato | Información disponible | Limitación |
+    | Métrica o indicador | Dato disponible | Lectura y limitación |
 
-    |---|---|---|
+    |---|---:|---|
 
-    | Ingresos y beneficio neto | Se menciona una tendencia histórica en series FY
-    2022–FY 2025 y TTM al 2026-09-30. | No se incluyen valores numéricos en el material
-    recibido ni una conciliación de períodos. La tendencia debe confirmarse en reportes
-    comparables. |
+    | Precio de referencia | **113,61 USD** | Valor incluido en DDD; no se indica
+    fecha de cotización ni fuente del precio. |
 
-    | Crecimiento de ingresos a 3 años | No calculable. | La investigación no identificó
-    referencias explícitas a los inputs necesarios. Se señala StockAnalysis como fuente
-    consultada: [Financials de KB](https://stockanalysis.com/stocks/kb/financials/).
-    |
+    | Objetivo medio de analistas | **169,02 USD** | Valor incluido en DDD; no se
+    identifica la fuente ni el horizonte de los analistas. No equivale a una estimación
+    independiente de valor intrínseco. |
 
-    | Flujo de caja libre (FCF) | No se obtiene una serie comparable. | El paquete
-    señala una discrepancia entre FCF histórico y TTM, sin conciliación. Los valores
-    FY 2025 y TTM disponibles se describen como negativos y no permiten calcular el
-    crecimiento configurado. |
+    | FCF FY2025 | **−19.257.188** | Unidad y definición no especificadas en el paquete.
+    DDD también informa FCF TTM de −18.238.001; no se debe interpretar la variación
+    como tasa de crecimiento convencional cuando ambos valores son negativos. |
 
-    | EBIT y EBITDA | Reportados como n/a en los datos resumidos. | No es posible
-    calcular cobertura de intereses ni deuda neta/EBITDA con la información suministrada.
-    |
+    | Crecimiento de ingresos a 3 años | No disponible | El cálculo se descartó por
+    falta de referencias explícitas a sus inputs de evidencia. |
 
-    | Liquidez | `current_ratio` reportado como 0 al 2026-09-30. | No se puede determinar
-    si es una medición válida o no aplicable a una entidad bancaria. No debe interpretarse
-    como señal concluyente de liquidez. |
+    | Current ratio | **0**, según DDD | Señal marcada por DDD como crítica. No se
+    aportan estados financieros para verificarla. La utilidad de este ratio convencional
+    puede ser limitada en un grupo bancario. |
 
-    | Dilución | No calculable. | Falta una cifra comparable de acciones del período
-    anterior. |
+    | Interest coverage ratio | **0**, según DDD | Señal marcada por DDD como inferior
+    al umbral. No se aportan definición, cálculo ni estados financieros que permitan
+    validarla. |
 
-    | Calidad de activos, provisiones y capital | No se aportan series comparables.
-    | Faltan morosidad, provisiones, coste del riesgo, capital regulatorio y datos
-    de financiación. |
+    | Tendencia de ingresos, márgenes y retornos | No evaluable | AOIF indica que
+    faltan estados financieros, periodos comparables y fuentes verificables. |
 
-    | Estructura de capital | No evaluable con rigor. | No se proporcionan saldos
-    comparables de deuda, depósitos, capital ni vencimientos. |
+    | Deuda neta/EBITDA | Sin dato verificable | DDD plantea una reducción de deuda
+    neta como posible catalizador, pero no facilita el ratio ni sus componentes. Su
+    pertinencia requiere cautela en una entidad bancaria. |
 
 
-    El análisis recibido califica la tendencia financiera como “estable”, pero también
-    indica que no hay datos fechados suficientes para determinar tendencias de ingresos,
-    rentabilidad, beneficios o flujo de caja. Por ello, esa calificación no se considera
-    confirmada.
+    DDD clasifica la oportunidad como **Riesgo Moderado** y asigna un **score general
+    de 73**. Estas son etiquetas del análisis suministrado; no se proporcionan metodología,
+    ponderaciones ni evidencia suficiente para interpretarlas como una conclusión
+    financiera independiente. En particular, las señales de liquidez y cobertura derivadas
+    de ratios convencionales deben contrastarse con métricas bancarias y capital regulatorio
+    antes de extraer conclusiones.
 
 
     ## 4. Management y Gobierno Corporativo
 
 
-    La información entregada no incluye nombres, historial de ejecución, incentivos,
-    propiedad accionarial, participación de insiders, composición del consejo ni resultados
-    detallados de asignación de capital.
+    AOIF califica la calidad del management como **regular**, la asignación de capital
+    como **neutral** y el alineamiento de insiders como **débil**. Sin embargo, el
+    propio análisis señala que no se aportaron datos sobre objetivos y resultados
+    de gestión, remuneración, incentivos, propiedad de insiders, dividendos, recompras,
+    adquisiciones ni rentabilidad de las inversiones.
 
 
-    El análisis recibido califica la calidad del management como “regular”, la alineación
-    de insiders como “débil” y la asignación de capital como “neutral”. No se aportan
-    hechos o métricas que sustenten esas calificaciones; deben tratarse como **evaluaciones
-    preliminares no verificadas**, no como conclusiones.
+    No hay información disponible sobre composición, independencia, experiencia o
+    funcionamiento del consejo de administración. Por ello, las calificaciones anteriores
+    deben tratarse como valoraciones preliminares, no como conclusiones respaldadas
+    por datos detallados de gobierno corporativo.
 
 
     ## 5. Tesis de Inversión
 
 
-    **Caso potencialmente alcista —pendiente de verificación:**
+    ### Caso alcista — hipótesis condicionada
 
 
-    - KB Financial Group opera, según el resumen recibido, un conjunto diversificado
-    de actividades financieras y ofrece productos de depósito y crédito, además de
-    servicios de valores, seguros y financiación. La amplitud de productos podría
-    facilitar relaciones con distintos segmentos de clientes, pero no se presentan
-    datos de retención, venta cruzada o rentabilidad por cliente.
+    - **Diversificación de actividades:** el núcleo bancario se complementa con actividades
+    de valores, seguros y financiación. La diversificación podría reducir la dependencia
+    de una sola línea de negocio, aunque no hay desglose de resultados que permita
+    comprobarlo.
 
-    - El paquete indica que StockAnalysis presenta series de ingresos y beneficio
-    neto para FY 2022–FY 2025 y TTM al 2026-09-30. La eventual continuación de esa
-    tendencia sería un punto favorable si se confirma con datos comparables; el material
-    no permite verificar aquí su magnitud ni sus causas.
+    - **Escala y base de depósitos:** AOIF identifica escala, marca, red de distribución
+    y base de depósitos como posibles ventajas competitivas. Su contribución efectiva
+    a la rentabilidad no está cuantificada.
 
-    - Escala, marca, base de depósitos y relaciones de largo plazo se señalan como
-    posibles ventajas. Son hipótesis competitivas: no hay evidencia suficiente sobre
-    coste de depósitos, cuota de mercado, poder de fijación de precios o retornos
-    sobre capital.
+    - **Posible mejora operativa:** DDD identifica como catalizadores una mejora de
+    márgenes y una conversión del flujo de caja libre a terreno positivo. La hipótesis
+    alcista del escenario al 4 de diciembre de 2027 supone crecimiento de ingresos
+    del 5% anual y FCF positivo; son supuestos del escenario, no resultados observados.
+
+    - **Discrepancia con el objetivo de analistas:** DDD presenta un objetivo medio
+    de **169,02 USD** frente a un precio de referencia de **113,61 USD**. Esta diferencia
+    sugiere una posible discrepancia entre precio y expectativas, pero no demuestra
+    infravaloración: faltan la fuente, el horizonte, la fecha del precio y la metodología
+    del consenso.
 
 
-    **Lectura de oportunidad:** la clasificación recibida es **“Investigación requerida”**.
-    El paquete también menciona un perfil MULTIBAGGERS y un `discovery_score` de 72.76,
-    pero aclara que ese indicador refleja confirmación de mercado y no demuestra por
-    sí mismo calidad fundamental o potencial de retorno. No se valida una tesis de
-    inversión ni un error de valoración con la información disponible.
+    **Síntesis:** la tesis favorable depende de que KB mantenga la calidad de sus
+    activos, mejore la rentabilidad y convierta sus posibles ventajas de escala y
+    diversificación en resultados verificables. Con la información disponible no puede
+    establecerse un valor intrínseco ni confirmarse un margen de seguridad.
 
 
     ## 6. Riesgos y Contra-Tesis
 
 
-    **Riesgos señalados en la investigación:**
+    ### Caso bajista
 
 
-    - **Crédito:** un deterioro de la calidad crediticia de hogares, empresas o préstamos
-    ligados a bienes raíces y construcción podría elevar las provisiones y reducir
-    los beneficios.
-
-    - **Tasas de interés:** los cambios de tasas podrían presionar el margen de intermediación
-    o afectar la capacidad de pago de los prestatarios.
-
-    - **Financiación y capital:** el paquete no aporta métricas suficientes para evaluar
-    estabilidad de depósitos, otras fuentes de financiación o capital regulatorio.
-
-    - **Calidad y comparabilidad de datos:** existe una discrepancia entre cifras
-    de FCF históricas y TTM sin conciliación; además, EBIT y EBITDA aparecen como
-    n/a y el `current_ratio` figura como cero sin contexto interpretativo.
-
-    - **Crecimiento:** no se conoce qué proporción de la evolución reportada procede
-    de volumen, precios, adquisiciones, divisas u otros factores. El crecimiento histórico
-    por sí solo no demuestra que sea orgánico, sostenible o acompañado de retornos
-    atractivos sobre capital.
-
-    - **Valoración:** no hay datos suficientes para estimar valor intrínseco ni contrastar
-    la cotización con beneficios normalizados, capital regulatorio y retornos.
+    La tesis adversa es que el deterioro de la calidad crediticia y la presión competitiva
+    reduzcan los resultados, mientras que las señales financieras no verificadas de
+    DDD reflejen —o exageren— restricciones de liquidez y generación de caja. El objetivo
+    bajista del escenario es **113,61 USD** al 4 de diciembre de 2027, aproximadamente
+    igual al precio de referencia utilizado en el paquete; no constituye una previsión
+    validada de forma independiente.
 
 
-    **Contra-tesis:** la cotización podría no reflejar una mejora sostenible de ingresos
-    y beneficios. Con el material disponible no puede determinarse si el mercado ya
-    incorpora los riesgos de crédito, financiación y capital, ni si las tendencias
-    históricas se mantendrán.
+    ### Riesgos identificados
 
 
-    **Triggers de falsación propuestos en el paquete:**
+    - **Morosidad y provisiones:** AOIF señala como riesgo de alto impacto y probabilidad
+    media el deterioro de la calidad crediticia de hogares o empresas, con incremento
+    de morosidad y provisiones.
+
+    - **Hipotecas e inmobiliario:** la exposición a hipotecas y actividades inmobiliarias
+    puede verse afectada por caídas de precios, menor actividad o dificultades de
+    refinanciación.
+
+    - **Tipos y competencia:** la banca surcoreana es sensible a los tipos de interés;
+    la competencia y la digitalización pueden presionar costes y comisiones.
+
+    - **Regulación:** DDD identifica regulaciones financieras más estrictas en Corea
+    del Sur como falsador de la tesis.
+
+    - **Riesgo de datos:** las señales de current ratio cero, cobertura de intereses
+    cero y FCF negativo no cuentan con suficiente detalle para determinar si reflejan
+    la situación económica de un banco o limitaciones de definición y datos.
+
+    - **Riesgo de valoración:** un objetivo de analistas superior al precio no basta
+    para demostrar que el mercado está equivocado. DDD plantea una posible sobrevaloración
+    y menciona como catalizador adverso una revisión a la baja de ingresos por mayor
+    morosidad.
 
 
-    1. Reportes comparables que muestren deterioro persistente de ingresos o beneficio
-    neto frente a la tendencia histórica referida.
+    ### Triggers de falsación
 
-    2. Información verificable que evidencie deterioro material de la calidad de activos,
-    el capital o la financiación.
+
+    La tesis favorable se debilitaría ante:
+
+
+    1. Aumento persistente de morosidad, préstamos problemáticos o coste del riesgo.
+
+    2. Deterioro de la exposición a hipotecas, promotores o construcción.
+
+    3. Nuevas restricciones regulatorias que reduzcan la rentabilidad o limiten la
+    actividad.
+
+    4. Ingresos estancados y persistencia de resultados operativos débiles, sin mejora
+    de márgenes o rentabilidad.
+
+    5. Evidencia de que las expectativas de recuperación incorporadas en el escenario
+    alcista no se materializan.
 
 
     ## 7. Catalizadores y Timeline
 
 
-    No se identifican eventos corporativos anunciados ni fechas futuras concretas
-    en la investigación recibida. Los siguientes son hitos de seguimiento, no catalizadores
-    confirmados:
-
-
-    | Hito | Fecha esperada | Impacto potencial |
-
-    |---|---|---|
-
-    | Próximos reportes financieros comparables | No especificada en el paquete |
-    Confirmar o contradecir la tendencia de ingresos y beneficio neto; permitir evaluar
-    su composición y sostenibilidad. |
-
-    | Divulgación de métricas bancarias comparables | No especificada | Aclarar calidad
-    de activos, morosidad, provisiones, coste del riesgo, capital regulatorio y financiación.
+    | Evento o catalizador | Fecha esperada | Impacto potencial | Estado de la evidencia
     |
 
-    | Conciliación de los datos de FCF y de los campos de liquidez | No especificada
-    | Determinar si las discrepancias reflejan diferencias de período, definición,
-    perímetro o aplicabilidad de las métricas. |
+    |---|---|---|---|
+
+    | Evolución de morosidad, préstamos problemáticos y provisiones | Seguimiento
+    continuo; no hay fecha de publicación especificada | Negativo si se deteriora
+    la calidad crediticia; potencialmente favorable si se estabiliza | Riesgo y punto
+    de monitoreo señalados por AOIF. |
+
+    | Mejora de eficiencia y márgenes | Sin fecha indicada | Potencialmente positivo
+    para la rentabilidad | Catalizador hipotético de DDD; faltan datos de márgenes
+    y medidas concretas. |
+
+    | Conversión del FCF a positivo | Horizonte del escenario alcista: **4 de diciembre
+    de 2027** | Positivo según DDD | Supuesto de escenario, no guía corporativa verificada.
+    La pertinencia del FCF debe evaluarse con cautela en un banco. |
+
+    | Crecimiento de ingresos del 5% anual | Horizonte del escenario: **4 de diciembre
+    de 2027** | Positivo si se cumple | Supuesto del escenario alcista de DDD, no
+    previsión corporativa documentada. |
+
+    | Reducción de deuda neta | Sin fecha indicada | Potencialmente positivo según
+    DDD | Catalizador propuesto sin ratio ni componentes verificables; su aplicación
+    a un grupo bancario requiere cautela. |
+
+    | Deterioro macroeconómico o regulación más restrictiva | Sin fecha indicada |
+    Negativo para crédito, márgenes o actividad | Riesgos y falsadores identificados
+    en los paquetes de investigación. |
+
+
+    DDD define escenarios al **4 de diciembre de 2026**, con horizonte al **4 de diciembre
+    de 2027**: escenario **BEAR** de **113,61 USD** y escenario **BULL** de **169,02
+    USD**. No se proporcionan probabilidades, fuentes de precio ni calendario de resultados
+    corporativos; por tanto, los importes no deben interpretarse como objetivos de
+    consenso confirmados.
 
 
     ## 8. Marco de Valoración
 
 
-    **Valor intrínseco:** no estimable con rigor a partir del material recibido. La
-    investigación AOIF indica que no se proporcionaron cotización, fecha de valoración
-    ni datos financieros verificados suficientes; la investigación DDD también concluye
-    que no se valida un error de valoración ni se dispone de inputs suficientes para
-    construir una valoración propia.
+    AOIF concluye que el valor intrínseco no puede estimarse con rigor a partir de
+    la información disponible y califica el margen de seguridad como **insuficiente**.
+    No hay datos verificables de precio y fecha de referencia, beneficios normalizados,
+    valor contable, capital regulatorio ni coste de capital.
 
 
-    **Referencias de mercado incluidas, no equivalentes a una valoración:**
+    Para un grupo bancario, un análisis posterior debería priorizar métricas apropiadas
+    para entidades financieras —por ejemplo, beneficios normalizados, valor contable,
+    rentabilidad sobre patrimonio y capital regulatorio— y contrastarlas con el crecimiento
+    y riesgo crediticio. El material recibido no incluye los datos necesarios para
+    aplicar estas métricas. EV/EBITDA y FCF yield tienen utilidad limitada para un
+    banco, según AOIF; el FCF convencional también requiere cautela.
 
 
-    - Precio de KB: **USD 113.615 al 2026-12-01**.
+    | Enfoque o referencia | Dato disponible | Interpretación |
 
-    - Precio objetivo medio de analistas: **USD 169.21 al 2026-12-03**.
+    |---|---|---|
+
+    | Objetivo medio de analistas reportado por DDD | 169,02 USD | No verificable
+    con la evidencia disponible; no sustituye un valor intrínseco. |
+
+    | Escenario BEAR de DDD | 113,61 USD al 4 dic. 2027 | Supone ingresos estancados
+    y persistencia de FCF negativo. |
+
+    | Escenario BULL de DDD | 169,02 USD al 4 dic. 2027 | Supone crecimiento de ingresos
+    del 5% anual y conversión de FCF positiva. |
+
+    | Valoración por métricas bancarias | No calculable | Faltan beneficios, valor
+    contable, capital regulatorio, coste de capital y datos de riesgo crediticio.
+    |
 
 
-    Estas cifras se atribuyen al resumen financiero del paquete. No se proporcionan
-    extremos utilizables del rango de analistas ni el detalle de su metodología. La
-    cotización y el consenso son referencias observadas, no estimaciones de valor
-    intrínseco.
-
-
-    Para una entidad bancaria, la investigación debería priorizar métricas coherentes
-    con su modelo —por ejemplo, beneficios normalizados, capital, retornos sobre capital
-    y calidad de activos— en lugar de depender de múltiplos empresariales basados
-    en EBITDA, que no está disponible en el paquete. No se proponen aquí supuestos
-    numéricos ni escenarios de sensibilidad porque faltan los datos de entrada.
+    La sensibilidad depende principalmente de la calidad crediticia, las provisiones,
+    la trayectoria de ingresos y márgenes, la evolución de los tipos y el marco regulatorio.
+    Hasta contar con estados financieros y supuestos verificables, los escenarios
+    deben tratarse como hipótesis ilustrativas, no como una valoración de inversión.
 
 
     ## 9. Preguntas Abiertas y Agenda de Investigación
 
 
-    1. ¿Cómo evolucionan, en períodos comparables, los préstamos morosos, las provisiones,
-    el coste del riesgo y las exposiciones a hogares, empresas, bienes raíces y construcción?
+    1. ¿Cuáles son los ingresos, beneficios, margen de interés neto y rentabilidad
+    sobre patrimonio más recientes, y cómo evolucionan frente a periodos comparables?
 
-    2. ¿Cuál es el nivel y la trayectoria del capital regulatorio, y cómo se compara
-    con los riesgos y el crecimiento del balance?
+    2. ¿Cuál es la composición de la cartera de préstamos por tipo de cliente, hipotecas,
+    empresas, promotores y construcción?
 
-    3. ¿Cómo se financia el grupo? ¿Qué evolución muestran los depósitos y otras fuentes
-    de financiación, incluidos sus costes y vencimientos?
+    3. ¿Cómo evolucionan morosidad, préstamos problemáticos, provisiones y coste del
+    riesgo?
 
-    4. ¿Qué parte del crecimiento reportado procede de volumen, precios, adquisiciones,
-    divisas u otros factores?
+    4. ¿Cuál es la exposición geográfica efectiva y qué proporción de ingresos y activos
+    procede de operaciones fuera de Corea del Sur?
 
-    5. ¿Cómo evolucionan los retornos sobre capital y los beneficios normalizados
-    a través del ciclo?
+    5. ¿Qué niveles de capital regulatorio mantiene KB y cómo se comparan con sus
+    objetivos y requisitos aplicables?
 
-    6. ¿Qué segmentos y geografías explican los ingresos, beneficios y riesgos del
-    grupo?
+    6. ¿Qué parte de los ingresos y beneficios corresponde a banca, valores, seguros
+    y financiación?
 
-    7. ¿Cuál es la conciliación entre las cifras de FCF históricas y TTM, y qué definiciones
-    y períodos utiliza el proveedor? Fuente señalada: [StockAnalysis — KB Financials](https://stockanalysis.com/stocks/kb/financials/).
+    7. ¿Qué respaldo documental tienen el precio de **113,61 USD**, el objetivo de
+    **169,02 USD** y el consenso de analistas citado por DDD?
 
-    8. ¿Es aplicable el `current_ratio` a la entidad y qué representan los campos
-    reportados como cero?
+    8. ¿Qué periodo, definición y unidad se utilizaron para calcular el FCF y los
+    ratios de liquidez y cobertura? ¿Son comparables con métricas apropiadas para
+    un banco?
 
-    9. ¿Cuáles son la estructura de incentivos, la propiedad de insiders, la composición
-    del consejo y el historial verificable de asignación de capital?
+    9. ¿Cuál es la política de dividendos, recompras y asignación de capital, y qué
+    evidencia existe sobre incentivos, propiedad de insiders y desempeño del consejo?
 
-    10. ¿Qué precio y capitalización bursátil corresponden a una fecha de valoración
-    común, y qué supuestos respaldan el precio objetivo medio citado?
+    10. ¿Qué supuestos y probabilidades respaldan los escenarios BEAR y BULL, y cómo
+    se construyeron sus precios objetivo?
 
 
-    **Conclusión de investigación:** la información disponible permite describir de
-    forma preliminar el modelo de negocio y formular riesgos e hipótesis competitivas,
-    pero no sustenta todavía una valoración, una conclusión sobre calidad financiera
-    ni una recomendación de inversión.
+    **Fuentes disponibles en el paquete:** DDD remite a [Stock Analysis — financials](https://stockanalysis.com/stocks/kb/financials/),
+    pero no aporta referencias explícitas para los datos empleados en los cálculos.
+    AOIF no incluye enlaces ni fechas de publicación para sus afirmaciones. Por ello,
+    los datos financieros y las conclusiones de valoración quedan pendientes de verificación.
 
 
     ---
@@ -561,7 +665,7 @@ research_input_snapshot:
     ["stockanalysis.com"], "shares_outstanding": ["stockanalysis.com"], "short_pct_of_float":
     ["stockanalysis.com"], "short_ratio": ["stockanalysis.com"], "total_debt_history":
     ["stockanalysis.com"], "volume_avg": ["stockanalysis.com"]}, "observations": {},
-    "observed_at": "2026-12-04T09:31:53.441603+00:00", "period_end": "2026-09-30",
+    "observed_at": "2026-12-31T23:29:21.739764+00:00", "period_end": "2026-09-30",
     "sources_used": ["stockanalysis.com"]}'
   geography: ''
   insider_ownership: 0
@@ -706,9 +810,9 @@ research_input_snapshot:
         unit: null
     validated_metric_observations: {}
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    0.0, "low": 0.0, "mean": 169.02, "median": 169.02, "observed_at": "2026-12-04T06:31:55.907187-03:00",
-    "sources": [{"as_of_date": "2026-12-04", "name": "yfinance", "observed_at": "2026-12-04T06:31:55.907187-03:00",
-    "observed_date": "2026-12-04", "target_price": 169.01738, "url": "https://finance.yahoo.com/quote/KB/"}]},
+    0.0, "low": 0.0, "mean": 168.18, "median": 168.18, "observed_at": "2026-12-31T20:29:23.784193-03:00",
+    "sources": [{"as_of_date": "2026-12-31", "name": "yfinance", "observed_at": "2026-12-31T20:29:23.784193-03:00",
+    "observed_date": "2026-12-31", "target_price": 168.17503, "url": "https://finance.yahoo.com/quote/KB/"}]},
     "current_quote": {"as_of_date": "2026-12-01", "currency": "USD", "price": 113.61499786376953,
     "sources": [{"as_of_date": "2026-12-01", "name": "yfinance", "url": "https://finance.yahoo.com/quote/KB/"}]}}'
   sector: Financial Services
@@ -718,74 +822,83 @@ research_trigger:
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: 137543ae0ffe4c59ecfcd67b99818a25adf747fabcf59aab685d79cdc363567e
+    sha256: c5e3b649d3c1b7da80ccc04c74063e480674f2dd7d2896ca347b529948622c6e
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   trigger_type: monthly
-  triggered_at: '2026-12-04T06:32:08.931672-03:00'
+  triggered_at: '2026-12-31T20:29:41.399238-03:00'
 resumen_ejecutivo: ''
 risk_flags:
-- Current ratio 0 below threshold 0.5
-- Interest coverage ratio 0 below threshold 2.0
-scenario_analysis:
-  as_of_date: '2026-12-04'
-  currency: USD
-  horizon_date: '2027-12-04'
-  scenarios:
-  - falsifiers:
-    - Mejora significativa de margen
-    - Reducción de deuda
-    id: BEAR
-    key_assumptions:
-    - Ingresos estancados
-    - FCF negativo persiste
-    - Deuda neta aumenta
-    rationale: El mercado mantiene una valoración conservadora reflejada en el precio
-      actual, sin mejoras operativas.
-    sources:
-    - as_of_date: '2026-12-01'
-      name: yfinance
-      url: https://finance.yahoo.com/quote/KB/
-    target_price: 113.61499786376953
-  - falsifiers:
-    - Deterioro macroeconómico
-    - Regulaciones restrictivas
-    id: BULL
-    key_assumptions:
-    - Crecimiento de ingresos del 5% anual
-    - Conversión de FCF positiva
-    - Reducción de deuda neta
-    rationale: Los analistas proyectan recuperación de ingresos y mejora de rentabilidad,
-      elevando el precio objetivo.
-    sources:
-    - as_of_date: '2026-12-04'
-      name: yfinance
-      url: https://finance.yahoo.com/quote/KB/
-    target_price: 169.02
-  schema_version: bear_bull_v2
+- metric: current_ratio
+  observation: El campo reporta 0 para TTM terminado el 2026-09-30, pero no se verifica
+    si es un valor económico o un dato ausente codificado como cero; no se marca como
+    incumplimiento confirmado.
+  source:
+    name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/KB/statistics/
+  threshold: below 0.5
+- metric: dilution_yoy_pct
+  observation: 'No evaluable: falta una serie comparable de acciones diluidas.'
+  source:
+    name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/KB/statistics/
+  threshold: above 10 percent
+- metric: interest_coverage
+  observation: 'No evaluable: EBIT figura como n/a y el campo de cobertura reporta
+    0 sin aclarar si representa un valor observado o dato ausente.'
+  source:
+    name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/KB/statistics/
+  threshold: below 2.0x
+- metric: negative_fcf_runway_months
+  observation: 'No evaluable: no hay una tasa mensual comparable de consumo de FCF;
+    los datos disponibles son importes de períodos y campos no conciliados.'
+  source:
+    name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/kb/financials/
+  threshold: below 12 months
+- metric: net_debt_ebitda
+  observation: 'No evaluable: EBITDA figura como n/a.'
+  source:
+    name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/KB/statistics/
+  threshold: above 4.0x
+- metric: share_count_cagr_3y_pct
+  observation: 'No evaluable: falta una serie histórica de acciones con observaciones
+    comparables a tres años.'
+  source:
+    name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/KB/statistics/
+  threshold: above 5 percent
+scenario_analysis: null
 scenario_validation:
-  errors: []
-  status: valid_pending_decision_board
-score_general: 73
+  errors:
+  - scenario_analysis ausente
+  status: invalid_pending_revision
+score_general: 38
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-12-04T06:31:55.907187-03:00'
+  calculado_at: '2026-12-31T20:29:23.784193-03:00'
   fuentes:
-    yfinance: 169.01738
-  mediana: 169.02
+    yfinance: 168.17503
+  mediana: 168.18
   n_fuentes: 1
-  promedio: 169.02
+  promedio: 168.18
   source_references:
-  - as_of_date: '2026-12-04'
+  - as_of_date: '2026-12-31'
     name: yfinance
-    observed_at: '2026-12-04T06:31:55.907187-03:00'
-    observed_date: '2026-12-04'
-    target_price: 169.01738
+    observed_at: '2026-12-31T20:29:23.784193-03:00'
+    observed_date: '2026-12-31'
+    target_price: 168.17503
     url: https://finance.yahoo.com/quote/KB/
   target_high: 0.0
   target_low: 0.0
-tesis_inversion: KB Financial Group muestra crecimiento marginal de ingresos y presencia
-  internacional, pero enfrenta liquidez limitada, flujo de caja libre negativo y alta
-  volatilidad; el upside depende de mejoras operativas y reducción de deuda.
+tesis_inversion: 'KB Financial Group ofrece productos de depósito y préstamo en Corea
+  del Sur y otros mercados, y los datos disponibles reflejan crecimiento histórico
+  de ingresos y beneficio neto hasta 2025 y TTM terminado el 2026-09-30. La tesis
+  de crecimiento, reinversión y retornos sobre capital no puede establecerse: faltan
+  métricas comparables de rentabilidad bancaria, calidad de activos, rendimiento de
+  capital y retornos de la reinversión; tampoco hay evidencia suficiente sobre penetración
+  de mercado, moat o erosión competitiva.'
 ticker: KB
 version: '3.0'
