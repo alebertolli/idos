@@ -1,21 +1,19 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento interanual del billed business en el cuarto trimestre
-      de 2027 es inferior al 7%.
+  - condition: El crecimiento de billed business en 2027 es inferior al 6% interanual.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía no divulga el dato con suficiente detalle para verificar
-      el crecimiento en dólares y sobre una base comparable.
+  - condition: AXP informa una contracción interanual de billed business en dos trimestres
+      consecutivos de 2027.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El crecimiento interanual del billed business en el cuarto trimestre de 2027 es
-    inferior al 7%.
-  - La compañía no divulga el dato con suficiente detalle para verificar el crecimiento
-    en dólares y sobre una base comparable.
+  - El crecimiento de billed business en 2027 es inferior al 6% interanual.
+  - AXP informa una contracción interanual de billed business en dos trimestres consecutivos
+    de 2027.
   horizon: medio
   id: H1-OPP-20261023-019
   opportunity_id: OPP-20261023-019
@@ -23,46 +21,44 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-03-31'
-    expected: 7.0
+    expected: 6.0
     met: null
-    metric: Crecimiento interanual del billed business en el cuarto trimestre de 2027
-    prediction: En el cuarto trimestre de 2027, el volumen de negocio facturado (billed
-      business) crecerá al menos un 7% interanual, medido en dólares y sobre una base
-      comparable.
+    metric: Crecimiento interanual de billed business en 2027
+    prediction: El volumen de negocio facturado (billed business) de 2027 aumentará
+      al menos un 6% frente a 2026, usando las cifras comparables publicadas por AXP.
     unit: porcentaje mínimo
-  priority: important
+  priority: critical
   probability: 0.5
-  rationale: La integración de emisión, aceptación y procesamiento podría favorecer
-    la captación y el uso de tarjetas, mientras que la marca y las recompensas pueden
-    sostener la actividad de los titulares. El contexto recibido plantea estos mecanismos
-    como hipótesis, pero no aporta datos que confirmen su magnitud o persistencia.
-  review_trigger: Dejar de creerla si el crecimiento del billed business es inferior
-    al 7% interanual en el cuarto trimestre de 2027, una vez publicados los resultados
-    correspondientes, o si la compañía deja de divulgar una métrica comparable.
+  rationale: La combinación de emisión, red de pagos y aceptación comercial puede
+    reforzar la relación con titulares y comercios. Sin datos aportados sobre tendencias
+    recientes, esta hipótesis es una predicción a contrastar, no una afirmación de
+    que el crecimiento ya esté acelerándose.
+  review_trigger: Dejar de creerla si la publicación de resultados de 2027 muestra
+    crecimiento anual de billed business inferior al 6%, o si antes de esa publicación
+    dos trimestres consecutivos registran contracción interanual.
   secondary_hypotheses: []
-  statement: El modelo integrado de American Express y la fortaleza de sus relaciones
-    con titulares de tarjetas y comercios permitirán que el volumen de negocio facturado
-    siga creciendo a un ritmo de un dígito alto.
+  statement: La franquicia integrada de AXP sostendrá el crecimiento del gasto procesado
+    durante 2027, señal de que sus productos y relaciones con titulares seguirán siendo
+    relevantes.
   status: ACTIVE
   ticker: AXP
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La tasa del cuarto trimestre de 2027 supera en más de 0,50 puntos porcentuales
-      la del cuarto trimestre de 2026.
+  - condition: La tasa de castigos netos de tarjetas de consumo de EE. UU. supera
+      el 3,5% en el cuarto trimestre de 2027.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La comparación no puede hacerse de forma consistente por cambios de
-      definición o de perímetro y AXP no proporciona una conciliación.
+  - condition: La tasa supera el 3,5% en dos trimestres consecutivos antes del cierre
+      de 2027.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La tasa del cuarto trimestre de 2027 supera en más de 0,50 puntos porcentuales
-    la del cuarto trimestre de 2026.
-  - La comparación no puede hacerse de forma consistente por cambios de definición
-    o de perímetro y AXP no proporciona una conciliación.
+  - La tasa de castigos netos de tarjetas de consumo de EE. UU. supera el 3,5% en
+    el cuarto trimestre de 2027.
+  - La tasa supera el 3,5% en dos trimestres consecutivos antes del cierre de 2027.
   horizon: medio
   id: H2-OPP-20261023-019
   opportunity_id: OPP-20261023-019
@@ -70,49 +66,46 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-03-31'
-    expected: 0.5
+    expected: 3.5
     met: null
-    metric: Aumento interanual de la tasa de pérdidas netas por castigos de préstamos
-      de tarjeta
-    prediction: La tasa de pérdidas netas por castigos de préstamos de tarjeta en
-      el cuarto trimestre de 2027 no superará en más de 0,50 puntos porcentuales la
-      tasa del cuarto trimestre de 2026, usando la misma definición divulgada por
-      AXP.
-    unit: puntos porcentuales máximo
+    metric: Tasa de castigos netos de tarjetas de consumo de EE. UU. en Q4 2027
+    prediction: La tasa de castigos netos (net write-off rate) de la cartera de tarjetas
+      de consumo de EE. UU. en el cuarto trimestre de 2027 será igual o inferior al
+      3,5%, según la definición y serie divulgadas por AXP.
+    unit: porcentaje máximo
   priority: critical
   probability: 0.5
-  rationale: 'La calidad crediticia es un contrapeso central a cualquier beneficio
-    derivado del crecimiento del gasto: una desaceleración económica o un deterioro
-    de los saldos de los titulares podría elevar las pérdidas y reducir la rentabilidad.
-    La información recibida no contiene cifras crediticias que permitan establecer
-    el nivel actual, por lo que la predicción se formula como cambio interanual.'
-  review_trigger: Dejar de creerla si la comparación publicada muestra un aumento
-    superior a 0,50 puntos porcentuales en el cuarto trimestre de 2027, o si un cambio
-    metodológico impide validar la métrica.
-  secondary_hypotheses: []
-  statement: American Express mantendrá controlada la morosidad crediticia, de modo
-    que el deterioro de las pérdidas netas por castigos no exceda moderadamente el
-    nivel comparable del año anterior.
+  rationale: La capacidad de financiar gasto y obtener ingresos depende de que las
+    pérdidas crediticias no aumenten lo suficiente como para absorber el crecimiento
+    de ingresos. Un deterioro del empleo, del crédito al consumo o de la cartera podría
+    invalidar esta premisa.
+  review_trigger: Dejar de creerla al publicarse una tasa superior al 3,5% para el
+    cuarto trimestre de 2027, o inmediatamente si dos trimestres consecutivos anteriores
+    superan ese umbral.
+  secondary_hypotheses:
+  - H1-OPP-20261023-019
+  statement: AXP mantendrá la calidad crediticia de su cartera de consumo en un nivel
+    compatible con crecimiento rentable durante 2027.
   status: ACTIVE
   ticker: AXP
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento interanual de la utilidad por acción diluida ajustada
-      acumulada en 2027 es inferior al 8%.
+  - condition: El crecimiento interanual del beneficio diluido por acción ajustado
+      de 2027 es inferior al 8%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía no divulga una conciliación que permita comparar la utilidad
-      por acción ajustada de ambos periodos.
+  - condition: AXP reporta una caída interanual del beneficio diluido por acción ajustado
+      en el cuarto trimestre de 2027.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El crecimiento interanual de la utilidad por acción diluida ajustada acumulada
-    en 2027 es inferior al 8%.
-  - La compañía no divulga una conciliación que permita comparar la utilidad por acción
-    ajustada de ambos periodos.
+  - El crecimiento interanual del beneficio diluido por acción ajustado de 2027 es
+    inferior al 8%.
+  - AXP reporta una caída interanual del beneficio diluido por acción ajustado en
+    el cuarto trimestre de 2027.
   horizon: medio
   id: H3-OPP-20261023-019
   opportunity_id: OPP-20261023-019
@@ -122,79 +115,76 @@ hypotheses:
     deadline: '2028-03-31'
     expected: 8.0
     met: null
-    metric: Crecimiento interanual de la utilidad por acción diluida ajustada acumulada
-      de 2027
-    prediction: La utilidad por acción diluida ajustada acumulada de los cuatro trimestres
-      de 2027 será al menos un 8% superior a la de los cuatro trimestres de 2026,
-      utilizando la misma definición de ajuste de AXP en ambos periodos.
+    metric: Crecimiento interanual del beneficio diluido por acción ajustado en 2027
+    prediction: El beneficio diluido por acción ajustado de 2027, según la definición
+      de AXP, será al menos un 8% superior al de 2026.
     unit: porcentaje mínimo
   priority: important
   probability: 0.5
-  rationale: La expansión del gasto de los titulares y de los ingresos asociados podría
-    impulsar los resultados, pero las recompensas, la competencia y los costes operativos
-    pueden absorber ese crecimiento. La tesis recibida no aporta una previsión verificada
-    de beneficios; esta hipótesis somete a prueba la conversión del crecimiento comercial
-    en beneficio por acción.
-  review_trigger: Dejar de creerla si, al publicarse los resultados del cuarto trimestre
-    de 2027, el crecimiento acumulado interanual de la utilidad por acción diluida
-    ajustada es inferior al 8%, o si no es posible construir una comparación consistente.
+  rationale: Si el gasto y los ingresos crecen y los costes y pérdidas crediticias
+    permanecen controlados, el beneficio por acción puede aumentar. La evidencia disponible
+    no incluye resultados de 2026 ni orientación que permita dar por establecido ese
+    mecanismo.
+  review_trigger: Dejar de creerla cuando los resultados de 2027 indiquen crecimiento
+    anual del beneficio diluido por acción ajustado inferior al 8%, o antes si el
+    cuarto trimestre muestra una caída interanual.
   secondary_hypotheses:
   - H1-OPP-20261023-019
   - H2-OPP-20261023-019
-  statement: El crecimiento de ingresos de AXP se traducirá en crecimiento positivo
-    de la utilidad por acción diluida, incluso después de considerar los costes de
-    recompensas y los gastos operativos.
+  statement: AXP convertirá el crecimiento de actividad en expansión de beneficios
+    por acción durante 2027, sin que las pérdidas crediticias eliminen ese avance.
   status: ACTIVE
   ticker: AXP
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de AXP menos la del S&P 500 en el periodo indicado
+  - condition: La rentabilidad total de AXP menos la del S&P 500 durante el periodo
       es inferior a 5 puntos porcentuales.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: No se puede calcular la comparación con precios ajustados por dividendos
-      y una metodología uniforme.
+  - condition: La rentabilidad total de AXP durante el periodo es negativa.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de AXP menos la del S&P 500 en el periodo indicado es inferior
+  - La rentabilidad total de AXP menos la del S&P 500 durante el periodo es inferior
     a 5 puntos porcentuales.
-  - No se puede calcular la comparación con precios ajustados por dividendos y una
-    metodología uniforme.
+  - La rentabilidad total de AXP durante el periodo es negativa.
   horizon: medio
   id: H4-OPP-20261023-019
   opportunity_id: OPP-20261023-019
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
+    deadline: '2028-03-31'
     expected: 5.0
     met: null
-    metric: Rentabilidad total de AXP menos rentabilidad total del S&P 500
-    prediction: Entre el cierre del 2026-12-02 y el cierre del 2027-12-02, la rentabilidad
-      total de AXP, incluidos dividendos reinvertidos, superará en al menos 5 puntos
-      porcentuales la rentabilidad total del S&P 500.
-    unit: puntos porcentuales mínimo
+    metric: Rentabilidad total de AXP menos rentabilidad total del S&P 500 entre 2027-03-31
+      y 2028-03-31
+    prediction: La rentabilidad total de AXP, incluidos dividendos, desde el cierre
+      del 31 de marzo de 2027 hasta el cierre del 31 de marzo de 2028 superará en
+      al menos 5 puntos porcentuales la rentabilidad total del S&P 500 durante el
+      mismo periodo.
+    unit: puntos porcentuales mínimos
   priority: informational
   probability: 0.5
-  rationale: La tesis plantea que el mercado podría estar subestimando la capacidad
-    del modelo integrado para sostener el crecimiento y la rentabilidad. Sin embargo,
-    no se dispone de una valoración intrínseca verificable ni de un margen de seguridad
-    demostrado; por eso, la hipótesis se limita a una comparación de rentabilidad
-    observable y no presupone que la acción esté infravalorada.
-  review_trigger: Dejar de creerla al cierre del 2027-12-02 si la rentabilidad total
-    de AXP no supera a la del S&P 500 por al menos 5 puntos porcentuales, calculada
-    con dividendos reinvertidos.
+  rationale: Un crecimiento de actividad acompañado de calidad crediticia controlada
+    y expansión del beneficio podría respaldar una rentabilidad relativa superior.
+    La información disponible no permite estimar valor intrínseco, múltiplos actuales
+    ni una rentabilidad esperada fundamentada; por ello, esta hipótesis prueba un
+    resultado de mercado, no una conclusión de valoración.
+  review_trigger: Dejar de creerla al cierre del 2028-03-31 si AXP no supera al S&P
+    500 por al menos 5 puntos porcentuales; no esperar a esa fecha si la hipótesis
+    se redefine por un cambio estructural de la franquicia o de la política de capital
+    de AXP.
   secondary_hypotheses:
   - H1-OPP-20261023-019
   - H2-OPP-20261023-019
   - H3-OPP-20261023-019
-  statement: Si se materializan el crecimiento operativo y la resiliencia crediticia,
-    la acción de AXP obtendrá una rentabilidad total superior a la del mercado estadounidense
-    durante los doce meses posteriores al corte.
+  statement: Durante los doce meses que terminan el 31 de marzo de 2028, el mercado
+    recompensará relativamente la capacidad de AXP para sostener crecimiento rentable,
+    aunque este resultado no demostraría por sí solo que la acción estuviera infravalorada.
   status: ACTIVE
   ticker: AXP
   version: 1
