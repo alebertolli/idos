@@ -42,147 +42,139 @@ hypotheses:
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: Los ingresos totales reportados de FY 2027 crecen menos del 5% respecto
-      de FY 2026.
+  - condition: Los ingresos netos consolidados de 2027 crecen menos del 5% frente
+      a 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Los ingresos de FY 2027 disminuyen interanualmente.
+  - condition: Los ingresos netos consolidados de 2027 disminuyen frente a 2026.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Los ingresos totales reportados de FY 2027 crecen menos del 5% respecto de FY
-    2026.
-  - Los ingresos de FY 2027 disminuyen interanualmente.
+  - Los ingresos netos consolidados de 2027 crecen menos del 5% frente a 2026.
+  - Los ingresos netos consolidados de 2027 disminuyen frente a 2026.
   horizon: medio
   id: H1-OPP-MB-ABBV
   opportunity_id: OPP-MB-ABBV
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-04-30'
+    deadline: '2028-03-31'
     expected: 5.0
     met: null
-    metric: Crecimiento interanual de ingresos totales de FY 2027 frente a FY 2026
-    prediction: Los ingresos totales de FY 2027 superarán en al menos un 5% los ingresos
-      totales reportados para FY 2026, según los estados financieros anuales de la
-      compañía.
+    metric: crecimiento interanual de ingresos netos consolidados en el ejercicio
+      2027
+    prediction: Los ingresos netos consolidados del ejercicio 2027 crecerán al menos
+      un 5% frente al ejercicio 2026, según los estados financieros anuales publicados
+      por AbbVie.
     unit: porcentaje mínimo
-  priority: critical
+  priority: important
   probability: 0.5
-  rationale: La información aportada muestra ventas TTM superiores a FY 2025 y presencia
-    comercial en inmunología y oncología. Sin embargo, no identifica cuánto contribuye
-    cada producto ni permite validar la persistencia del crecimiento; la hipótesis
-    pone a prueba si esas franquicias pueden sostenerlo durante el siguiente ejercicio
-    completo.
-  review_trigger: Dejar de creerla si los resultados anuales de FY 2027 muestran crecimiento
-    de ingresos inferior al 5% frente a FY 2026, o si la compañía revisa a la baja
-    su previsión de ingresos para 2027 por deterioro de ventas de sus productos comercializados.
+  rationale: La empresa presenta ingresos positivos y cuenta con una cartera de terapias,
+    según el contexto. Eso permite plantear crecimiento como hipótesis, pero no demuestra
+    que la expansión de productos compense la erosión competitiva; por ello, el umbral
+    es una predicción a contrastar, no una conclusión respaldada por datos desglosados.
+  review_trigger: Dejar de creerla si los resultados anuales de 2027 muestran crecimiento
+    interanual inferior al 5%, o antes si AbbVie revisa públicamente a la baja su
+    previsión de ingresos de 2027 por debajo de ese umbral.
   secondary_hypotheses: []
-  statement: El crecimiento de los productos comercializados de AbbVie se mantendrá
-    en 2027 y no dependerá únicamente de la comparación con FY 2025.
+  statement: AbbVie logrará crecimiento interanual de ingresos en el ejercicio 2027,
+    pese a que la información disponible no permite verificar qué productos o mercados
+    impulsarán ese avance.
   status: ACTIVE
   ticker: ABBV
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El FCF de FY 2027 crece menos del 10% frente a FY 2026.
+  - condition: El margen de flujo de caja libre de 2027 es inferior al 20%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El FCF de FY 2027 es inferior al de FY 2026.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La compañía no publica una conciliación que permita comparar el FCF
-      de ambos ejercicios con una definición consistente.
+  - condition: El flujo de caja libre de 2027 es negativo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El FCF de FY 2027 crece menos del 10% frente a FY 2026.
-  - El FCF de FY 2027 es inferior al de FY 2026.
-  - La compañía no publica una conciliación que permita comparar el FCF de ambos ejercicios
-    con una definición consistente.
+  - El margen de flujo de caja libre de 2027 es inferior al 20%.
+  - El flujo de caja libre de 2027 es negativo.
   horizon: medio
   id: H2-OPP-MB-ABBV
   opportunity_id: OPP-MB-ABBV
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-04-30'
-    expected: 10.0
+    deadline: '2028-03-31'
+    expected: 20.0
     met: null
-    metric: Crecimiento interanual del FCF de FY 2027 frente a FY 2026
-    prediction: El flujo de caja libre reportado para FY 2027 será al menos un 10%
-      superior al reportado para FY 2026.
-    unit: porcentaje mínimo
-  priority: critical
+    metric: margen de flujo de caja libre en el ejercicio 2027
+    prediction: El margen de flujo de caja libre de 2027 —flujo de caja operativo
+      menos inversiones en propiedades y equipo, dividido por ingresos netos— será
+      igual o superior al 20%.
+    unit: porcentaje mínimo de ingresos netos
+  priority: important
   probability: 0.5
-  rationale: La evidencia aportada indica que el FCF TTM es inferior al de FY 2023
-    y que la deuda reportada supera el efectivo y las inversiones actuales. Si el
-    crecimiento comercial se traduce en caja y la inversión no absorbe el incremento,
-    el FCF debería recuperarse; los datos disponibles no permiten confirmar hoy ese
-    mecanismo.
-  review_trigger: Dejar de creerla al publicarse los resultados de FY 2027 si el FCF
-    no alcanza un crecimiento interanual del 10%, o antes si la compañía anuncia una
-    revisión material a la baja de su previsión de FCF para 2027.
+  rationale: El contexto indica flujo de caja libre positivo en los períodos reportados,
+    pero no aporta importes, márgenes ni tendencias. La hipótesis extrapola esa capacidad
+    solo hasta un umbral cuantitativo que podrá verificarse con estados financieros;
+    no presupone que el nivel histórico se mantenga.
+  review_trigger: Dejar de creerla si los resultados anuales de 2027 muestran un margen
+    de flujo de caja libre inferior al 20%, o si una actualización pública de la compañía
+    indica que no espera alcanzar ese nivel en 2027.
   secondary_hypotheses:
   - H1-OPP-MB-ABBV
-  statement: La generación de caja de AbbVie mejorará en FY 2027 frente a FY 2026,
-    haciendo menos restrictiva la situación financiera descrita en la evidencia.
+  statement: AbbVie conservará una conversión de ingresos en flujo de caja libre suficiente
+    para sostener una generación positiva y una rentabilidad financiera material durante
+    2027.
   status: ACTIVE
   ticker: ABBV
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El retorno total de ABBV queda menos de 5 puntos porcentuales por debajo
-      del S&P 500 durante el periodo definido.
+  - condition: La rentabilidad total de ABBV menos la rentabilidad total de XLV es
+      inferior a 5 puntos porcentuales en el período indicado.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El retorno total de ABBV iguala o supera el del S&P 500 durante el
-      periodo definido.
+  - condition: La rentabilidad total de ABBV es inferior a la de XLV durante el período
+      indicado.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El retorno total de ABBV queda menos de 5 puntos porcentuales por debajo del S&P
-    500 durante el periodo definido.
-  - El retorno total de ABBV iguala o supera el del S&P 500 durante el periodo definido.
-  horizon: medio
+  - La rentabilidad total de ABBV menos la rentabilidad total de XLV es inferior a
+    5 puntos porcentuales en el período indicado.
+  - La rentabilidad total de ABBV es inferior a la de XLV durante el período indicado.
+  horizon: corto
   id: H3-OPP-MB-ABBV
   opportunity_id: OPP-MB-ABBV
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
-    expected: -5.0
+    deadline: '2027-12-31'
+    expected: 5.0
     met: null
-    metric: Rendimiento relativo de retorno total de ABBV frente al S&P 500 a doce
-      meses
-    prediction: Entre el cierre del 2026-12-02 y el cierre del 2027-12-02, el retorno
-      total de ABBV, incluidos dividendos reinvertidos, quedará al menos 5 puntos
-      porcentuales por debajo del retorno total del S&P 500 en dólares estadounidenses.
-    unit: puntos porcentuales o menos
-  priority: important
+    metric: rentabilidad total relativa de ABBV frente a XLV
+    prediction: Entre el cierre del 31 de diciembre de 2026 y el cierre del 31 de
+      diciembre de 2027, la rentabilidad total de ABBV, incluidos dividendos, superará
+      la de XLV en al menos 5 puntos porcentuales.
+    unit: puntos porcentuales de exceso de rentabilidad
+  priority: informational
   probability: 0.5
-  rationale: La información aportada señala un rango amplio de objetivos y no incluye
-    estimaciones verificables de consenso para ingresos, beneficios o flujo de caja.
-    Además, el FCF TTM está por debajo del de FY 2023 y la deuda reportada supera
-    el efectivo y las inversiones actuales. Estos factores plantean un riesgo de que
-    la valoración no reciba apoyo suficiente; no demuestran por sí solos que ABBV
-    vaya a infrarendir.
-  review_trigger: Dejar de creerla si, en cualquier fecha de cierre mensual posterior
-    al 2026-12-02, ABBV acumula un retorno total que iguala o supera el del S&P 500;
-    evaluar formalmente la hipótesis el 2027-12-02.
+  rationale: El contexto no aporta valoración, precio de entrada, expectativas del
+    mercado ni comparación con pares; por tanto, no permite afirmar que ABBV esté
+    infravalorada. Esta hipótesis limita la tesis de mercado a una prueba relativa
+    y observable, en vez de asumir una expansión de múltiplos o un precio objetivo
+    sin datos de valoración.
+  review_trigger: Dejar de creerla al cierre del 31 de diciembre de 2027 si ABBV no
+    supera a XLV por al menos 5 puntos porcentuales, o antes si los resultados publicados
+    muestran un deterioro material que invalide la premisa operativa de la hipótesis.
   secondary_hypotheses:
   - H1-OPP-MB-ABBV
   - H2-OPP-MB-ABBV
-  statement: Durante los siguientes doce meses, ABBV no superará al mercado amplio
-    en retorno total, porque la evidencia disponible no valida que el crecimiento
-    y la conversión en caja justifiquen una revaloración.
+  statement: La rentabilidad total de la acción de AbbVie superará la del ETF sectorial
+    de salud XLV durante 2027, siempre que la generación de ingresos y caja no se
+    deteriore de forma material.
   status: ACTIVE
   ticker: ABBV
   version: 1

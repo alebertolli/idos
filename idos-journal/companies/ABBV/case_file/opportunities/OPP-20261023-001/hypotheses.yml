@@ -1,139 +1,6 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Los ingresos netos reportados del ejercicio fiscal 2027 crecen menos
-      del 5% frente al ejercicio fiscal 2026.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La empresa informa una caída interanual de ingresos en el ejercicio
-      fiscal 2027.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - Los ingresos netos reportados del ejercicio fiscal 2027 crecen menos del 5% frente
-    al ejercicio fiscal 2026.
-  - La empresa informa una caída interanual de ingresos en el ejercicio fiscal 2027.
-  horizon: medio
-  id: H1-OPP-20261023-001
-  opportunity_id: OPP-20261023-001
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-03-31'
-    expected: 5.0
-    met: null
-    metric: Crecimiento interanual de ingresos netos reportados en el ejercicio fiscal
-      2027
-    prediction: Los ingresos netos reportados de AbbVie para el ejercicio fiscal 2027
-      serán al menos un 5% superiores a los del ejercicio fiscal 2026.
-    unit: '%'
-  priority: critical
-  probability: 0.5
-  rationale: La tesis supone que el crecimiento de la cartera y las nuevas fuentes
-    de ingresos compensarán la pérdida de exclusividad, la competencia y la presión
-    de precios. El expediente no aporta resultados primarios recientes que confirmen
-    que esa compensación ya esté ocurriendo, por lo que debe verificarse en los resultados
-    publicados.
-  review_trigger: Dejar de creerla cuando AbbVie publique los resultados anuales de
-    2027 si el crecimiento de ingresos reportados resulta inferior al 5%.
-  secondary_hypotheses:
-  - H2-OPP-20261023-001
-  statement: AbbVie mantendrá crecimiento de ingresos en el ejercicio fiscal 2027,
-    pese a la erosión de productos maduros.
-  status: ACTIVE
-  ticker: ABBV
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El crecimiento interanual combinado de las ventas de Skyrizi y Rinvoq
-      en 2027 es inferior al 15%.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Las ventas combinadas de ambos productos disminuyen frente a 2026.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El crecimiento interanual combinado de las ventas de Skyrizi y Rinvoq en 2027
-    es inferior al 15%.
-  - Las ventas combinadas de ambos productos disminuyen frente a 2026.
-  horizon: medio
-  id: H2-OPP-20261023-001
-  opportunity_id: OPP-20261023-001
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-03-31'
-    expected: 15.0
-    met: null
-    metric: Crecimiento interanual combinado de ventas de Skyrizi y Rinvoq en 2027
-    prediction: Las ventas combinadas reportadas de Skyrizi y Rinvoq en el ejercicio
-      fiscal 2027 aumentarán al menos un 15% frente al ejercicio fiscal 2026.
-    unit: '%'
-  priority: critical
-  probability: 0.5
-  rationale: La tesis identifica la adopción de medicamentos de crecimiento y la expansión
-    de la cartera como mecanismos para compensar productos maduros. La comprobación
-    requiere ventas reportadas por producto; el expediente no contiene evidencia primaria
-    nueva que permita dar por confirmada esta tendencia.
-  review_trigger: Dejar de creerla al publicarse los resultados anuales de 2027 si
-    las ventas combinadas crecen menos del 15% o disminuyen frente a 2026.
-  secondary_hypotheses:
-  - H1-OPP-20261023-001
-  statement: Las ventas combinadas de Skyrizi y Rinvoq seguirán creciendo con suficiente
-    fuerza para respaldar la renovación de la cartera de AbbVie.
-  status: ACTIVE
-  ticker: ABBV
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El flujo de caja libre de 2027 equivale a menos del 20% de los ingresos
-      netos reportados de 2027.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El flujo de caja libre reportado para 2027 es negativo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El flujo de caja libre de 2027 equivale a menos del 20% de los ingresos netos
-    reportados de 2027.
-  - El flujo de caja libre reportado para 2027 es negativo.
-  horizon: medio
-  id: H3-OPP-20261023-001
-  opportunity_id: OPP-20261023-001
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-03-31'
-    expected: 20.0
-    met: null
-    metric: Flujo de caja libre como porcentaje de ingresos netos en 2027
-    prediction: En el ejercicio fiscal 2027, el flujo de caja libre será al menos
-      el 20% de los ingresos netos reportados del mismo ejercicio.
-    unit: '%'
-  priority: critical
-  probability: 0.5
-  rationale: La tesis depende de que la compañía sostenga caja suficiente para absorber
-    la erosión de productos maduros y respaldar su cartera. El expediente no incluye
-    cifras de caja libre ni una base financiera que permita afirmar que ese nivel
-    ya está asegurado; la hipótesis se evaluará con resultados reportados.
-  review_trigger: Dejar de creerla cuando se publiquen los resultados anuales de 2027
-    si el flujo de caja libre representa menos del 20% de los ingresos netos o es
-    negativo.
-  secondary_hypotheses:
-  - H1-OPP-20261023-001
-  statement: AbbVie conservará una generación de caja libre robusta mientras financia
-    la transición de su cartera.
-  status: ACTIVE
-  ticker: ABBV
-  version: 1
-- confidence: 0.0
-  falsification:
   - condition: El precio de cierre de ABBV el 2027-12-02 es inferior a USD 317,15.
     metric: ''
     threshold: 0.0
@@ -177,6 +44,150 @@ hypotheses:
   - H3-OPP-20261023-001
   statement: La cotización de ABBV alcanzará o superará USD 317,15 antes del 2 de
     diciembre de 2027, si el mercado reconoce una continuidad de crecimiento y caja.
+  status: ACTIVE
+  ticker: ABBV
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: Los ingresos combinados de Skyrizi y Rinvoq crecen menos del 15% interanual
+      en el ejercicio fiscal 2027.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: Los ingresos totales de AbbVie crecen menos del 3% interanual en el
+      ejercicio fiscal 2027.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - Los ingresos combinados de Skyrizi y Rinvoq crecen menos del 15% interanual en
+    el ejercicio fiscal 2027.
+  - Los ingresos totales de AbbVie crecen menos del 3% interanual en el ejercicio
+    fiscal 2027.
+  horizon: medio
+  id: H1-OPP-20261023-001
+  opportunity_id: OPP-20261023-001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-03-31'
+    expected: 15.0
+    met: null
+    metric: Crecimiento interanual de ingresos combinados de Skyrizi y Rinvoq en el
+      ejercicio fiscal 2027
+    prediction: En el ejercicio fiscal 2027, los ingresos combinados de Skyrizi y
+      Rinvoq crecerán al menos un 15% interanual y los ingresos totales de AbbVie
+      crecerán al menos un 3% interanual.
+    unit: '%'
+  priority: critical
+  probability: 0.5
+  rationale: La tesis depende de que los productos de crecimiento reemplacen ventas
+    perdidas de productos maduros. La evidencia proporcionada plantea ese mecanismo,
+    pero no incluye cifras recientes por producto; por tanto, la hipótesis requiere
+    validación con resultados y divulgaciones primarias.
+  review_trigger: Dejar de creerla si los resultados publicados del ejercicio fiscal
+    2027 incumplen cualquiera de los dos umbrales, o si antes de esa fecha la empresa
+    informa una interrupción material de ventas, acceso o desarrollo que haga improbable
+    alcanzarlos.
+  secondary_hypotheses: []
+  statement: La cartera de crecimiento de AbbVie aumentará lo suficiente para compensar
+    la erosión de Humira y sostener el crecimiento de los ingresos totales.
+  status: ACTIVE
+  ticker: ABBV
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El flujo de caja libre del ejercicio fiscal 2027 representa menos del
+      20% de los ingresos netos.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La empresa no divulga datos suficientes para calcular de forma consistente
+      el flujo de caja libre y los ingresos netos del periodo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El flujo de caja libre del ejercicio fiscal 2027 representa menos del 20% de los
+    ingresos netos.
+  - La empresa no divulga datos suficientes para calcular de forma consistente el
+    flujo de caja libre y los ingresos netos del periodo.
+  horizon: medio
+  id: H2-OPP-20261023-001
+  opportunity_id: OPP-20261023-001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-03-31'
+    expected: 20.0
+    met: null
+    metric: Flujo de caja libre como porcentaje de ingresos netos en el ejercicio
+      fiscal 2027
+    prediction: En el ejercicio fiscal 2027, el flujo de caja libre —flujo de caja
+      operativo menos inversiones en propiedad y equipo— será al menos el 20% de los
+      ingresos netos.
+    unit: '%'
+  priority: important
+  probability: 0.5
+  rationale: La tesis identifica la generación de caja como una fortaleza, pero no
+    aporta cifras de flujo de caja, deuda ni compromisos de inversión. El margen de
+    flujo de caja libre permite comprobar si esa fortaleza persiste sin depender de
+    afirmaciones cualitativas.
+  review_trigger: Dejar de creerla si la información publicada del ejercicio fiscal
+    2027 sitúa el margen de flujo de caja libre por debajo del 20%, o si una reformulación
+    contable impide validar la comparación.
+  secondary_hypotheses:
+  - H1-OPP-20261023-001
+  statement: AbbVie conservará una elevada capacidad de generación de caja, pese a
+    las necesidades de inversión y a la posible presión sobre los márgenes.
+  status: ACTIVE
+  ticker: ABBV
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La rentabilidad total de ABBV durante el periodo no supera la de XLV
+      en al menos 5 puntos porcentuales.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La comparación no puede reproducirse con precios ajustados y distribuciones
+      de ambas inversiones para las fechas definidas.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La rentabilidad total de ABBV durante el periodo no supera la de XLV en al menos
+    5 puntos porcentuales.
+  - La comparación no puede reproducirse con precios ajustados y distribuciones de
+    ambas inversiones para las fechas definidas.
+  horizon: medio
+  id: H3-OPP-20261023-001
+  opportunity_id: OPP-20261023-001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-31'
+    expected: 5.0
+    met: null
+    metric: Exceso de rentabilidad total de ABBV frente a XLV
+    prediction: Entre el 31 de diciembre de 2026 y el 31 de diciembre de 2027, la
+      rentabilidad total de ABBV, incluidos dividendos, superará en al menos 5 puntos
+      porcentuales la del ETF XLV, medida en dólares y sobre precios ajustados.
+    unit: puntos porcentuales
+  priority: informational
+  probability: 0.5
+  rationale: La tesis contempla que el mercado podría subestimar la capacidad de crecimiento
+    de la cartera, pero no aporta una valoración independiente ni una estimación cuantificada
+    del descuento. Una comparación de rentabilidad total con un índice sectorial permite
+    someter a prueba el desempeño relativo sin confundirlo con valor intrínseco.
+  review_trigger: Dejar de creerla al cierre del 31 de diciembre de 2027 si la diferencia
+    de rentabilidad total frente a XLV es inferior a 5 puntos porcentuales.
+  secondary_hypotheses:
+  - H1-OPP-20261023-001
+  - H2-OPP-20261023-001
+  statement: Durante los doce meses posteriores al corte, la rentabilidad total de
+    ABBV superará la del sector sanitario estadounidense, aunque esa comparación no
+    demostrará por sí sola que la acción esté infravalorada.
   status: ACTIVE
   ticker: ABBV
   version: 1
