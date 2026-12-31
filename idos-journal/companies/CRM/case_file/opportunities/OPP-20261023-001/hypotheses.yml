@@ -1,208 +1,221 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento interanual de los ingresos por suscripciones y soporte
-      del ejercicio fiscal 2028 es inferior al 8%.
+  - condition: El ARR de Agentforce comunicado a 2027-12-31 es inferior a 2.000 millones
+      de dólares.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía informa una caída interanual de esos ingresos en cualquier
-      trimestre del segundo semestre del ejercicio fiscal 2028.
+  - condition: La compañía informa que una parte material de la adopción corresponde
+      a pruebas gratuitas o pilotos sin conversión a contratos pagados.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: Salesforce deja de divulgar una métrica atribuible de ARR de Agentforce
+      y no proporciona una medida comparable que permita verificar el umbral.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El crecimiento interanual de los ingresos por suscripciones y soporte del ejercicio
-    fiscal 2028 es inferior al 8%.
-  - La compañía informa una caída interanual de esos ingresos en cualquier trimestre
-    del segundo semestre del ejercicio fiscal 2028.
+  - El ARR de Agentforce comunicado a 2027-12-31 es inferior a 2.000 millones de dólares.
+  - La compañía informa que una parte material de la adopción corresponde a pruebas
+    gratuitas o pilotos sin conversión a contratos pagados.
+  - Salesforce deja de divulgar una métrica atribuible de ARR de Agentforce y no proporciona
+    una medida comparable que permita verificar el umbral.
   horizon: medio
   id: H1-OPP-20261023-001
   opportunity_id: OPP-20261023-001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 8.0
+    deadline: '2027-12-31'
+    expected: 2000000000.0
     met: null
-    metric: Crecimiento interanual de ingresos por suscripciones y soporte en el ejercicio
-      fiscal 2028
-    prediction: En los resultados del ejercicio fiscal 2028, Salesforce reportará
-      crecimiento interanual de al menos 8% en ingresos por suscripciones y soporte
-      frente al ejercicio fiscal 2027.
-    unit: porcentaje mínimo
+    metric: ARR de Agentforce
+    prediction: A 2027-12-31, Salesforce habrá comunicado un ARR de Agentforce de
+      al menos 2.000 millones de dólares, definido por la compañía como ingresos recurrentes
+      anualizados atribuibles a contratos pagados de Agentforce.
+    unit: USD
   priority: critical
   probability: 0.5
-  rationale: La integración de CRM con ventas, servicio y marketing puede elevar los
-    costos de cambio y favorecer renovaciones y ventas cruzadas. Sin embargo, la sustitución
-    de licencias o la presión sobre precios podría contrarrestar ese efecto; el expediente
-    no contiene evidencia primaria suficiente para resolverlo.
-  review_trigger: Dejar de creerla si los resultados del ejercicio fiscal 2028, publicados
-    a más tardar el 2028-03-31, muestran crecimiento de suscripciones y soporte inferior
-    al 8%, o antes si la compañía informa una caída interanual durante dos trimestres
-    consecutivos.
+  rationale: 'La integración de agentes de IA con datos, permisos y procesos ya implantados
+    puede reducir fricciones de adopción y facilitar ventas adicionales a clientes
+    existentes. La tesis aún no está confirmada: la información disponible no verifica
+    adopción pagada, expansión de contratos ni monetización incremental.'
+  review_trigger: Dejar de creerla si, en la comunicación de resultados más próxima
+    al 2027-12-31, Salesforce informa un ARR de Agentforce inferior a 1.000 millones
+    de dólares o confirma que no puede atribuir ingresos recurrentes significativos
+    al producto.
   secondary_hypotheses: []
-  statement: La base instalada de Salesforce seguirá generando crecimiento recurrente,
-    sin que la adopción de agentes de IA provoque una contracción material de las
-    suscripciones.
+  statement: Salesforce convertirá parte de su base instalada y sus flujos de trabajo
+    empresariales en ingresos recurrentes relevantes por Agentforce.
   status: ACTIVE
   ticker: CRM
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La compañía divulga un ARR de Agentforce inferior a 2.000 millones
-      de dólares en la fecha objetivo.
+  - condition: El crecimiento interanual de ingresos por suscripción y soporte en
+      moneda constante es inferior al 8% en el ejercicio fiscal terminado el 2028-01-31.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía no divulga una métrica de ARR de Agentforce verificable
-      antes de la fecha objetivo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La dirección atribuye el crecimiento de Agentforce principalmente a
-      sustitución de contratos o licencias existentes, sin evidenciar ingresos incrementales.
+  - condition: La compañía atribuye la desaceleración principalmente a menor renovación,
+      contracción de contratos o sustitución de productos, sin compensación suficiente
+      por nuevas ventas.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La compañía divulga un ARR de Agentforce inferior a 2.000 millones de dólares
-    en la fecha objetivo.
-  - La compañía no divulga una métrica de ARR de Agentforce verificable antes de la
-    fecha objetivo.
-  - La dirección atribuye el crecimiento de Agentforce principalmente a sustitución
-    de contratos o licencias existentes, sin evidenciar ingresos incrementales.
+  - El crecimiento interanual de ingresos por suscripción y soporte en moneda constante
+    es inferior al 8% en el ejercicio fiscal terminado el 2028-01-31.
+  - La compañía atribuye la desaceleración principalmente a menor renovación, contracción
+    de contratos o sustitución de productos, sin compensación suficiente por nuevas
+    ventas.
   horizon: medio
   id: H2-OPP-20261023-001
   opportunity_id: OPP-20261023-001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 2000.0
+    deadline: '2028-01-31'
+    expected: 8.0
     met: null
-    metric: ARR de Agentforce
-    prediction: Salesforce divulgará que Agentforce alcanza al menos 2.000 millones
-      de dólares de ingresos recurrentes anualizados (ARR) en una comunicación de
-      resultados o presentación oficial publicada antes de la fecha objetivo.
-    unit: millones de dólares
+    metric: Crecimiento interanual de ingresos por suscripción y soporte en moneda
+      constante
+    prediction: En el ejercicio fiscal de Salesforce que termina el 2028-01-31, los
+      ingresos por suscripción y soporte crecerán al menos un 8% interanual en moneda
+      constante, calculado con la métrica y conciliación que publique la compañía.
+    unit: '%'
   priority: critical
   probability: 0.5
-  rationale: La plataforma CRM instalada ofrece un canal potencial para distribuir
-    agentes a clientes actuales y conectar esos productos con sus datos y flujos de
-    trabajo. La hipótesis depende de que los clientes paguen por el uso o las capacidades
-    adicionales y de que Salesforce comunique métricas verificables; la evidencia
-    disponible al corte no confirma todavía ese resultado.
-  review_trigger: Dejar de creerla si Salesforce informa un ARR inferior a 2.000 millones
-    de dólares, confirma que no divulgará una métrica comparable o no publica evidencia
-    verificable a más tardar el 2028-03-31.
+  rationale: 'Los procesos críticos, las integraciones y los datos empresariales pueden
+    sostener renovaciones y ventas cruzadas. La predicción también pone a prueba el
+    riesgo contrario: que la sustitución de licencias tradicionales por IA o la competencia
+    deterioren el crecimiento.'
+  review_trigger: Dejar de creerla si Salesforce reduce su previsión de crecimiento
+    de suscripción y soporte en moneda constante por debajo del 8% para ese ejercicio,
+    o si los resultados publicados para el ejercicio terminado el 2028-01-31 quedan
+    por debajo del umbral.
   secondary_hypotheses:
   - H1-OPP-20261023-001
-  statement: Los productos de agentes de IA generarán ingresos incrementales cuantificables
-    para Salesforce, en lugar de limitarse a sustituir licencias existentes o a impulsar
-    pruebas sin conversión comercial.
+  statement: La demanda de suscripciones empresariales y la expansión de la base instalada
+    permitirán que Salesforce mantenga crecimiento de ingresos por encima de un umbral
+    de un dígito bajo.
   status: ACTIVE
   ticker: CRM
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El margen de flujo de caja libre del ejercicio fiscal 2028 es inferior
-      al 30%.
+  - condition: El margen operativo GAAP del ejercicio terminado el 2028-01-31 es inferior
+      al 20%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía presenta flujo de caja libre negativo en dos trimestres
-      consecutivos del ejercicio fiscal 2028.
+  - condition: El margen solo alcanza el umbral mediante ajustes no GAAP, mientras
+      que el margen GAAP permanece por debajo del 20%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La compañía reduce su previsión de margen operativo GAAP por debajo
+      del 20% antes del cierre del ejercicio.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen de flujo de caja libre del ejercicio fiscal 2028 es inferior al 30%.
-  - La compañía presenta flujo de caja libre negativo en dos trimestres consecutivos
-    del ejercicio fiscal 2028.
+  - El margen operativo GAAP del ejercicio terminado el 2028-01-31 es inferior al
+    20%.
+  - El margen solo alcanza el umbral mediante ajustes no GAAP, mientras que el margen
+    GAAP permanece por debajo del 20%.
+  - La compañía reduce su previsión de margen operativo GAAP por debajo del 20% antes
+    del cierre del ejercicio.
   horizon: medio
   id: H3-OPP-20261023-001
   opportunity_id: OPP-20261023-001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 30.0
+    deadline: '2028-01-31'
+    expected: 20.0
     met: null
-    metric: Margen de flujo de caja libre del ejercicio fiscal 2028
-    prediction: El margen de flujo de caja libre del ejercicio fiscal 2028 será de
-      al menos 30%, calculado como flujo de caja libre dividido por ingresos totales
-      del mismo ejercicio.
-    unit: porcentaje mínimo de ingresos
+    metric: Margen operativo GAAP
+    prediction: En el ejercicio fiscal terminado el 2028-01-31, el margen operativo
+      GAAP de Salesforce será de al menos el 20%, calculado como ingresos operativos
+      GAAP divididos por ingresos totales GAAP.
+    unit: '%'
   priority: important
   probability: 0.5
-  rationale: Un negocio de suscripciones con renovaciones y cobros recurrentes puede
-    sostener la generación de caja. La hipótesis se debilitaría si el costo de servir
-    productos de IA, la compensación en acciones o una menor retención reducen la
-    conversión de beneficios en efectivo.
-  review_trigger: Dejar de creerla si la información anual del ejercicio fiscal 2028
-    muestra un margen de flujo de caja libre inferior al 30%, o antes si se reporta
-    flujo de caja libre negativo durante dos trimestres consecutivos del ejercicio
-    fiscal 2028.
+  rationale: Si la compañía monetiza nuevas funciones sin que los costes de infraestructura,
+    desarrollo y ventas crezcan más rápido que los ingresos, el apalancamiento operativo
+    debería reflejarse en el margen. Un aumento persistente de inversión o una monetización
+    insuficiente refutaría ese mecanismo.
+  review_trigger: Dejar de creerla si Salesforce revisa a la baja su previsión de
+    margen operativo GAAP por debajo del 20% o si el informe anual del ejercicio terminado
+    el 2028-01-31 confirma un margen inferior a ese nivel.
   secondary_hypotheses:
   - H1-OPP-20261023-001
   - H2-OPP-20261023-001
-  statement: Salesforce conservará una elevada conversión de ingresos en caja, lo
-    que permitirá financiar inversiones en IA sin deteriorar sustancialmente la generación
-    de flujo de caja libre.
+  statement: La disciplina de costes permitirá que Salesforce convierta el crecimiento
+    de ingresos en una mejora sostenible del margen operativo GAAP.
   status: ACTIVE
   ticker: CRM
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total de CRM es igual o inferior al del Nasdaq Composite
-      en el periodo definido.
+  - condition: El rendimiento total de CRM menos el rendimiento total del Nasdaq-100
+      durante el periodo es inferior a 5 puntos porcentuales.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La diferencia entre los rendimientos totales de CRM y el Nasdaq Composite
-      es inferior a 5 puntos porcentuales en la fecha objetivo.
+  - condition: CRM obtiene un rendimiento total inferior al del Nasdaq-100, aunque
+      los objetivos de analistas facilitados impliquen potencial alcista.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La ventaja de CRM se debe a cambios de cotización no comparables, sin
+      usar precios ajustados por dividendos para ambos activos.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total de CRM es igual o inferior al del Nasdaq Composite en el
-    periodo definido.
-  - La diferencia entre los rendimientos totales de CRM y el Nasdaq Composite es inferior
-    a 5 puntos porcentuales en la fecha objetivo.
+  - El rendimiento total de CRM menos el rendimiento total del Nasdaq-100 durante
+    el periodo es inferior a 5 puntos porcentuales.
+  - CRM obtiene un rendimiento total inferior al del Nasdaq-100, aunque los objetivos
+    de analistas facilitados impliquen potencial alcista.
+  - La ventaja de CRM se debe a cambios de cotización no comparables, sin usar precios
+    ajustados por dividendos para ambos activos.
   horizon: medio
   id: H4-OPP-20261023-001
   opportunity_id: OPP-20261023-001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
+    deadline: '2027-12-31'
     expected: 5.0
     met: null
-    metric: Rendimiento total de CRM menos rendimiento total del Nasdaq Composite
-    prediction: Entre el 2026-12-02 y el 2027-12-02, el rendimiento total de CRM,
-      incluidos dividendos, superará en al menos 5 puntos porcentuales el rendimiento
-      total del Nasdaq Composite.
-    unit: puntos porcentuales mínimo
-  priority: informational
+    metric: Rendimiento total de CRM menos rendimiento total del Nasdaq-100
+    prediction: Entre el cierre del 2026-12-31 y el cierre del 2027-12-31, el rendimiento
+      total de CRM, incluidos dividendos, superará en al menos 5 puntos porcentuales
+      el rendimiento total del Nasdaq-100, medido en dólares y con precios de cierre
+      ajustados.
+    unit: puntos porcentuales
+  priority: important
   probability: 0.5
-  rationale: La confirmación de crecimiento de suscripciones, ingresos incrementales
-    de IA y generación de caja podría reducir la incertidumbre sobre la calidad y
-    duración del crecimiento, favoreciendo una revaloración relativa. En cambio, expectativas
-    ya reflejadas en el precio, una monetización decepcionante o una compresión de
-    múltiplos pueden impedirla.
-  review_trigger: Dejar de creerla el 2027-12-02 si CRM no supera al Nasdaq Composite
-    por al menos 5 puntos porcentuales, o antes si Salesforce retira su perspectiva
-    de crecimiento de suscripciones por deterioro de renovaciones o reconoce una contracción
-    material de ingresos atribuible a sustitución de licencias por IA.
+  rationale: Si la monetización de IA, el crecimiento de suscripciones y los márgenes
+    alcanzan los umbrales planteados, podrían reducir las dudas sobre la erosión de
+    licencias y respaldar una revaloración relativa. Los objetivos de analistas por
+    sí solos no prueban infravaloración, por lo que la prueba será el rendimiento
+    total observado frente a un índice definido.
+  review_trigger: Dejar de creerla si, al cierre del 2027-06-30, CRM acumula un rendimiento
+    total inferior al Nasdaq-100 por al menos 10 puntos porcentuales y los resultados
+    publicados no muestran avances verificables en ingresos, monetización de IA o
+    margen.
   secondary_hypotheses:
   - H1-OPP-20261023-001
   - H2-OPP-20261023-001
   - H3-OPP-20261023-001
-  statement: Si el crecimiento recurrente y la monetización de IA se confirman, la
-    cotización de CRM tendrá un rendimiento total superior al del Nasdaq Composite
-    durante los siguientes doce meses; esta hipótesis no presupone que la diferencia
-    entre cotización y objetivos de analistas demuestre infravaloración.
+  statement: La cotización de Salesforce superará al mercado tecnológico amplio durante
+    los siguientes doce meses, reflejando una mejora de expectativas operativas y
+    no solo el diferencial frente a objetivos de analistas.
   status: ACTIVE
   ticker: CRM
   version: 1

@@ -1,148 +1,6 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: La producción diaria promedio de los cuatro trimestres terminados el
-      2027-09-30 es igual o inferior a la del período comparable terminado el 2026-09-30.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: COP informa una reducción de producción atribuible a declinación de
-      activos, interrupciones o desinversiones que impide alcanzar el crecimiento
-      mínimo del 1,0%.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - La producción diaria promedio de los cuatro trimestres terminados el 2027-09-30
-    es igual o inferior a la del período comparable terminado el 2026-09-30.
-  - COP informa una reducción de producción atribuible a declinación de activos, interrupciones
-    o desinversiones que impide alcanzar el crecimiento mínimo del 1,0%.
-  horizon: medio
-  id: H1-OPP-MB-COP
-  opportunity_id: OPP-MB-COP
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-09-30'
-    expected: 1.0
-    met: null
-    metric: Cambio porcentual interanual de la producción diaria promedio en los últimos
-      cuatro trimestres
-    prediction: La producción total diaria promedio de los cuatro trimestres terminados
-      el 2027-09-30 será al menos 1,0% superior a la de los cuatro trimestres terminados
-      el 2026-09-30, según datos comparables publicados por COP.
-    unit: porcentaje mínimo
-  priority: important
-  probability: 0.5
-  rationale: COP opera activos de exploración y producción en cinco segmentos geográficos,
-    lo que puede sostener el volumen agregado. Sin embargo, no se dispone de producción
-    base, inversión, reservas ni retornos sobre capital; por ello, la hipótesis se
-    limita a un crecimiento modesto y verificable, sin atribuirle una ventaja competitiva.
-  review_trigger: Dejar de creerla si el informe de resultados del segundo trimestre
-    de 2027 muestra que la producción acumulada comparable está por debajo del nivel
-    del período equivalente de 2026 y COP no presenta una causa transitoria con fecha
-    de normalización verificable.
-  secondary_hypotheses: []
-  statement: La producción de COP crecerá moderadamente durante los próximos doce
-    meses, pero el contexto disponible no permite concluir que ese crecimiento proceda
-    de reinversión rentable.
-  status: ACTIVE
-  ticker: COP
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El FCF acumulado de los cuatro trimestres terminados el 2027-09-30
-      es inferior a USD 8.000 millones.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La compañía informa que cambios de capital de trabajo o de definición
-      contable explican una parte material del FCF y no ofrece una conciliación comparable
-      con el período base.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El FCF acumulado de los cuatro trimestres terminados el 2027-09-30 es inferior
-    a USD 8.000 millones.
-  - La compañía informa que cambios de capital de trabajo o de definición contable
-    explican una parte material del FCF y no ofrece una conciliación comparable con
-    el período base.
-  horizon: medio
-  id: H2-OPP-MB-COP
-  opportunity_id: OPP-MB-COP
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-09-30'
-    expected: 8000.0
-    met: null
-    metric: FCF acumulado en los últimos cuatro trimestres
-    prediction: El FCF acumulado de los cuatro trimestres terminados el 2027-09-30
-      será de al menos USD 8.000 millones, calculado con la misma definición utilizada
-      por la compañía.
-    unit: USD millones, mínimo
-  priority: critical
-  probability: 0.5
-  rationale: El FCF TTM informado es de USD 11.114 millones y el margen bruto TTM
-    es de 49,01%. Estas cifras muestran generación de caja y margen recientes, pero
-    la exposición a precios de petróleo, gas y LNG hace prudente prever una reducción
-    parcial y no extrapolar el nivel actual como permanente.
-  review_trigger: Dejar de creerla si un informe trimestral publicado antes del 2027-09-30
-    muestra que el FCF de los últimos cuatro trimestres cayó por debajo de USD 8.000
-    millones y la guía de COP no anticipa su recuperación antes de la fecha objetivo.
-  secondary_hypotheses: []
-  statement: COP conservará una generación anual de flujo de caja libre sustancial,
-    aunque por debajo de su nivel TTM reportado al 2026-09-30.
-  status: ACTIVE
-  ticker: COP
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El margen bruto TTM al 2027-09-30 es inferior al 40,0%.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: COP deja de publicar datos suficientes para reconstruir una métrica
-      comparable y no proporciona una conciliación verificable.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El margen bruto TTM al 2027-09-30 es inferior al 40,0%.
-  - COP deja de publicar datos suficientes para reconstruir una métrica comparable
-    y no proporciona una conciliación verificable.
-  horizon: medio
-  id: H3-OPP-MB-COP
-  opportunity_id: OPP-MB-COP
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-09-30'
-    expected: 40.0
-    met: null
-    metric: Margen bruto TTM
-    prediction: El margen bruto TTM reportado al 2027-09-30 será igual o superior
-      al 40,0%, aplicando una definición contable comparable con la utilizada al 2026-09-30.
-    unit: porcentaje mínimo
-  priority: important
-  probability: 0.5
-  rationale: El margen reciente constituye una base elevada, pero el negocio depende
-    de precios realizados, mezcla de productos, costos operativos y transporte. La
-    ausencia de datos sobre esos factores impide sostener que el margen actual sea
-    estructural; el umbral del 40% permite una compresión apreciable sin asumir su
-    desaparición.
-  review_trigger: Dejar de creerla si un informe trimestral muestra un margen bruto
-    TTM inferior al 40,0% o si la guía de costos y precios de COP implica que ese
-    umbral no podrá recuperarse antes del 2027-09-30.
-  secondary_hypotheses: []
-  statement: El margen bruto de COP se mantendrá por encima del 40% durante los próximos
-    doce meses, aunque podría comprimirse respecto del 49,01% TTM reportado al 2026-09-30.
-  status: ACTIVE
-  ticker: COP
-  version: 1
-- confidence: 0.0
-  falsification:
   - condition: El retorno total de COP supera el retorno total de XLE en más de 0,0
       puntos porcentuales entre las fechas de medición.
     metric: ''
@@ -187,6 +45,150 @@ hypotheses:
   - H2-OPP-MB-COP
   statement: Tras la subida de 55,4066% de los doce meses terminados el 2026-12-01,
     COP no superará al ETF XLE en retorno total durante los doce meses siguientes.
+  status: ACTIVE
+  ticker: COP
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La producción media diaria de 2027 resulta inferior al 97% de la cifra
+      comparable de 2026.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: Los informes de la compañía atribuyen una caída estructural de producción
+      a declive de activos, retrasos de proyectos o interrupciones operativas que
+      no se compensan durante 2027.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La producción media diaria de 2027 resulta inferior al 97% de la cifra comparable
+    de 2026.
+  - Los informes de la compañía atribuyen una caída estructural de producción a declive
+    de activos, retrasos de proyectos o interrupciones operativas que no se compensan
+    durante 2027.
+  horizon: medio
+  id: H1-OPP-MB-COP
+  opportunity_id: OPP-MB-COP
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-03-31'
+    expected: 97.0
+    met: null
+    metric: Producción media diaria de 2027 como porcentaje de la de 2026
+    prediction: La producción media diaria de 2027, medida en barriles equivalentes
+      de petróleo, será al menos el 97% de la producción media diaria reportada para
+      2026.
+    unit: '%'
+  priority: important
+  probability: 0.5
+  rationale: La compañía opera activos de exploración y producción en varias regiones,
+    lo que podría permitir compensar declives naturales entre activos. Sin datos operativos
+    comparables ni previsiones verificables en la evidencia disponible, esta es una
+    hipótesis de continuidad que debe contrastarse con los informes de producción.
+  review_trigger: Dejar de creerla si un informe trimestral de 2027 muestra producción
+    acumulada inferior al 95% de la cifra comparable del mismo periodo de 2026, sin
+    una interrupción temporal claramente identificada.
+  secondary_hypotheses: []
+  statement: La producción anual de ConocoPhillips se mantendrá prácticamente estable
+    en 2027, sin una contracción superior al 3% frente a 2026.
+  status: ACTIVE
+  ticker: COP
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El FCF reportado para 2027 es inferior a USD 5 mil millones.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El FCF de 2027 es negativo, o la compañía modifica la definición de
+      FCF de forma que impida una comparación consistente.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El FCF reportado para 2027 es inferior a USD 5 mil millones.
+  - El FCF de 2027 es negativo, o la compañía modifica la definición de FCF de forma
+    que impida una comparación consistente.
+  horizon: medio
+  id: H2-OPP-MB-COP
+  opportunity_id: OPP-MB-COP
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-03-31'
+    expected: 5.0
+    met: null
+    metric: FCF anual de 2027
+    prediction: El FCF de 2027 será de al menos USD 5 mil millones, calculado como
+      flujo de caja operativo menos inversiones de capital y con una metodología consistente
+      con la usada para el dato TTM disponible.
+    unit: USD mil millones
+  priority: critical
+  probability: 0.5
+  rationale: El FCF TTM reportado de USD 11,11 mil millones al 2026-09-30 constituye
+    un punto de partida favorable, pero los resultados de una productora de hidrocarburos
+    dependen de precios, producción, costes e inversión. La hipótesis se mantiene
+    solo si el FCF anual continúa siendo materialmente positivo.
+  review_trigger: Dejar de creerla si el FCF acumulado de los primeros tres trimestres
+    de 2027 es inferior a USD 2,5 mil millones o si la guía de inversión y flujo de
+    caja revisada por la compañía hace improbable alcanzar USD 5 mil millones en el
+    año.
+  secondary_hypotheses:
+  - H1-OPP-MB-COP
+  statement: ConocoPhillips generará flujo de caja libre anual positivo en 2027, aunque
+    el dato TTM disponible no basta por sí solo para demostrar que esa capacidad sea
+    sostenible.
+  status: ACTIVE
+  ticker: COP
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El rendimiento total de COP entre las fechas de comparación es igual
+      o inferior al de XLE.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La ventaja de rendimiento total de COP frente a XLE es inferior a 5
+      puntos porcentuales.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El rendimiento total de COP entre las fechas de comparación es igual o inferior
+    al de XLE.
+  - La ventaja de rendimiento total de COP frente a XLE es inferior a 5 puntos porcentuales.
+  horizon: medio
+  id: H3-OPP-MB-COP
+  opportunity_id: OPP-MB-COP
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-01-15'
+    expected: 5.0
+    met: null
+    metric: Rendimiento total relativo de COP frente a XLE
+    prediction: El rendimiento total de COP, incluidos dividendos, superará al rendimiento
+      total de XLE en al menos 5 puntos porcentuales entre el cierre del 2026-12-31
+      y el cierre del 2027-12-31.
+    unit: puntos porcentuales
+  priority: informational
+  probability: 0.5
+  rationale: El FCF TTM positivo y el margen bruto TTM de 49,01% al 2026-09-30 podrían
+    respaldar expectativas de resultados, pero la evidencia disponible no permite
+    verificar si el precio ya incorpora esas expectativas. La comparación con XLE
+    ofrece una prueba observable de rendimiento relativo, no una conclusión sobre
+    valor intrínseco.
+  review_trigger: Dejar de creerla si al cierre del 2027-06-30 COP acumula un rendimiento
+    total inferior al de XLE en 5 puntos porcentuales o más, salvo que se documente
+    una distorsión temporal de mercado con fecha de resolución verificable.
+  secondary_hypotheses:
+  - H1-OPP-MB-COP
+  - H2-OPP-MB-COP
+  statement: La acción de COP superará el rendimiento total del ETF Energy Select
+    Sector SPDR (XLE) durante 2027, pero la falta de datos de valoración actuales
+    impide atribuir de antemano esa posible diferencia a una infravaloración.
   status: ACTIVE
   ticker: COP
   version: 1

@@ -1,145 +1,155 @@
 # CEG — Constellation Energy Corporation
 
-> **Estado de la evidencia:** Los materiales disponibles contienen observaciones financieras y de valoración atribuidas a fuentes secundarias, pero no incluyen enlaces, documentos regulatorios ni estados financieros primarios que permitan verificarlas. Las inferencias se identifican como tales. No se incorporan datos externos.
+> **Estado de la evidencia:** Esta entrada resume los datos incluidos en los materiales DDD y AOIF, con fecha de referencia **2026-12-31** cuando se indica. No se aportaron informes regulatorios, estados financieros primarios ni enlaces a fuentes originales. Por tanto, las métricas y referencias de mercado que siguen deben tratarse como datos reportados por esos materiales, no como verificación independiente. Las inferencias y cuestiones pendientes se identifican por separado.
+
+**Compañías del mismo sector incluidas en la wiki:** [[NEE]], [[NGG]], [[SBS]].
 
 ## 1. Visión General de la Compañía
 
-Constellation Energy es descrita en los materiales como una compañía estadounidense de generación y comercialización de energía. Su cartera de generación comprende activos nucleares, eólicos, solares, de gas natural e hidroeléctricos. Comercializa y vende electricidad y gas natural a empresas de distribución de servicios públicos y municipios. La ubicación de sus clientes y activos se describe de forma general como Estados Unidos; no se aportó un desglose geográfico más detallado. [AOIF, fecha no indicada]
+Constellation Energy Corporation (CEG) genera y comercializa electricidad mediante una cartera descrita en los materiales como compuesta por activos **nucleares, eólicos, solares, de gas natural e hidroeléctricos**. También gestiona la producción y venta de productos energéticos, incluidos electricidad y gas natural. Entre sus segmentos de clientes se mencionan empresas de distribución eléctrica, municipios y cooperativas. [AOIF, paso 1; DDD, resumen ejecutivo]
 
-La compañía opera en un sector intensivo en capital, expuesto a la volatilidad de los precios de la electricidad y los combustibles, a la regulación y a cambios tecnológicos. La combinación de tecnologías podría diversificar las fuentes de generación y las exposiciones operativas, pero el alcance efectivo de esa diversificación no puede evaluarse sin datos sobre capacidad, producción, costes, contratos y distribución geográfica.
+El modelo combina la operación de activos de generación con la venta de energía. En consecuencia, sus resultados pueden depender tanto de la producción y disponibilidad de las plantas como de los precios mayoristas, los costes de combustible y las condiciones de comercialización. [AOIF, paso 1; DDD, riesgos]
 
-**Compañías del mismo sector según la wiki existente:** [[NEE]], [[NGG]] y [[SBS]]. La información disponible no incluye una comparación directa de sus operaciones o resultados con los de CEG.
+Los materiales no especifican la geografía de los activos, la distribución de ingresos por tecnología o región ni la estructura detallada de los segmentos. No se añaden datos geográficos externos.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
 ### Drivers de ingresos
 
-Los materiales no ofrecen un desglose de ingresos por producto, segmento, tipo de activo, cliente o región. Como factores potenciales del negocio se identifican:
+| Driver | Descripción según los materiales |
+|---|---|
+| Precios mayoristas | El precio de la electricidad y del gas puede afectar los ingresos y márgenes. |
+| Volumen producido y vendido | Depende de la generación, la demanda y la disponibilidad de los activos. |
+| Comercialización y contratos | La rentabilidad depende de los términos de venta y de la cobertura contractual; los materiales no detallan duración, precios ni condiciones. |
 
-- Producción y venta de electricidad.
-- Comercialización de electricidad y gas natural.
-- Precios de electricidad y combustibles.
-- Disponibilidad, eficiencia y costes de operación de las plantas.
-- Conversión de la demanda eléctrica en contratos rentables de largo plazo.
+[AOIF, paso 1; DDD, catalizadores y riesgos]
 
-Los dos últimos elementos aparecen como factores a verificar, no como resultados ya confirmados. [DDD, fecha de corte no indicada]
+### Ventajas y límites competitivos
 
-### Moat y competencia
+AOIF caracteriza a CEG como un **líder** y atribuye posibles ventajas a la escala operativa y a la combinación de tecnologías de generación. A la vez, califica el moat como **estrecho**: los materiales no demuestran que esas características produzcan retornos superiores sostenibles o una ventaja difícil de replicar. [AOIF, paso 3]
 
-AOIF caracteriza la posición competitiva como **líder** y el moat como **estrecho**. La escala de generación y la diversidad tecnológica y regional podrían aportar ventajas operativas y diversificación. Sin embargo, los materiales no aportan evidencia suficiente para confirmar la duración de esas ventajas, el poder de fijación de precios o su magnitud económica. [AOIF, fecha no indicada]
+La industria requiere capital, está sujeta a regulación y combina exposición a demanda eléctrica con volatilidad de precios y necesidades operativas. La cartera diversificada podría reducir la dependencia de una sola tecnología, pero no elimina los riesgos de indisponibilidad, costes imprevistos, combustible o mercado. [AOIF, pasos 3 y 5; DDD, riesgos]
 
-La evaluación DDD considera que la información disponible no permite verificar la duración del moat ni la capacidad de reinversión. La descripción de una cartera diversificada es, por tanto, un punto de partida para investigar, no una prueba concluyente de ventaja competitiva sostenible. [DDD, fecha de corte no indicada]
-
-La exposición a generación nuclear, fósil y renovable también comparte algunos temas sectoriales con [[NEE]] y [[NGG]], aunque no se aportó una comparación específica de activos, costes o estrategias. [[SBS]] figura en la wiki existente como compañía del mismo sector, sin más detalle comparativo.
+**Comparables sectoriales en esta wiki:** [[NEE]], [[NGG]] y [[SBS]]. Los materiales no incluyen una comparación cuantitativa de CEG con estas compañías.
 
 ## 3. Perfil Financiero
 
-Las siguientes cifras proceden de las observaciones recogidas en los inputs de investigación. No se proporcionaron enlaces ni fechas de publicación que permitan comprobarlas en fuentes primarias. Deben tratarse como datos pendientes de validación, no como una serie financiera auditada.
+Las cifras siguientes proceden de los materiales suministrados. No se aportaron periodos, definiciones completas ni conciliaciones para varias métricas; deben verificarse antes de usarlas en una valoración.
 
-| Métrica | Observación disponible | Fuente y limitación |
+| Métrica | Valor reportado | Observación |
 |---|---:|---|
-| Crecimiento de ingresos TTM | 37,88% | AOIF; periodo y base no especificados en el material |
-| Crecimiento de ingresos TTM | 37,88% al 2026-09-30 | DDD; observación de una sola fuente y sin serie histórica aportada |
-| Margen operativo | 17,94% | AOIF; fecha y metodología no especificadas |
-| ROIC | 9,58% | AOIF; fecha y metodología no especificadas |
-| FCF TTM | USD 1.320 millones | DDD atribuye la observación a StockAnalysis; no se incluye enlace |
-| Margen de FCF | No disponible | DDD no aporta la cifra |
-| FCF yield | 0 | AOIF; definición, periodo y denominador no especificados |
-| PER | 20,03 | AOIF; fecha y base del múltiplo no especificadas |
-| EV/EBITDA | 11,81 | AOIF; fecha y metodología no especificadas |
-| Cotización de cierre | USD 253,43 al 2026-12-01 | DDD; observación sin enlace primario |
-| Deuda, vencimientos, coste y liquidez | No disponibles | DDD identifica estas métricas como preguntas abiertas |
+| Crecimiento de ingresos | 37,88% | AOIF no especifica en el extracto el periodo ni la base de comparación. |
+| Margen operativo | 17,94% | Métrica reportada por AOIF; falta la conciliación con estados financieros. |
+| ROIC | 9,58% | AOIF señala que es positivo; no incluye metodología ni serie histórica. |
+| P/E | 21,08x | Múltiplo reportado por AOIF; fecha y base de cálculo no detalladas. |
+| EV/EBITDA | 12,46x | Múltiplo reportado por AOIF; fecha y definición no detalladas. |
+| FCF TTM | 1.320 millones | DDD indica que corresponde al periodo terminado en la referencia disponible; moneda y componentes deben confirmarse en la fuente primaria. |
+| FCF yield | 0 | AOIF lo reporta como 0; no se aporta definición ni conciliación. |
+| Deuda y vencimientos | No disponibles | Los materiales no incluyen deuda neta, calendario de vencimientos ni coste de financiación. |
 
-AOIF califica la tendencia financiera como **estable**, pero los datos proporcionados no incluyen series plurianuales para confirmar esa caracterización. AOIF también indica que la conversión a FCF no puede evaluarse por falta de datos sobre flujo de caja operativo, gastos de capital y flujo de caja libre. [AOIF, fecha no indicada]
-
-DDD califica la salud financiera como **adecuada** y el crecimiento como **moderado**, pero señala que la observación de crecimiento disponible procede de una sola fuente. No se aportan datos suficientes para reconciliar esas evaluaciones con las cifras de FCF y crecimiento resumidas arriba. [DDD, fecha de corte no indicada]
-
-**Estructura de capital:** no se dispone de deuda total, calendario de vencimientos, coste de la deuda, liquidez disponible ni cobertura de intereses. No es posible evaluar con rigor el apalancamiento o la capacidad de financiación sin esos datos. [DDD, preguntas abiertas]
+**Lectura de la evidencia:** AOIF describe crecimiento de ingresos elevado y margen operativo positivo, pero advierte que no puede evaluar con precisión la conversión a flujo de caja libre porque faltan cifras de flujo operativo, inversión y otras necesidades financieras. DDD califica la salud financiera como “adecuada” con base en la información limitada disponible. Estas valoraciones son provisionales, no una conclusión sustentada en estados financieros primarios. [AOIF, pasos 2 y 6; DDD, dominio financiero]
 
 ## 4. Management y Gobierno Corporativo
 
-AOIF evalúa la calidad de management como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **débil**. No se aportan datos verificables sobre remuneración, propiedad accionaria, transacciones de insiders, decisiones recientes de asignación de capital ni criterios de evaluación de esas calificaciones. [AOIF, fecha no indicada; DDD, fecha de corte no indicada]
+La evidencia disponible no permite una evaluación completa del liderazgo ni del gobierno corporativo.
 
-No hay información disponible sobre composición, independencia, experiencia o comités del consejo de administración. Estas dimensiones no pueden valorarse con el material recibido.
+| Aspecto | Información disponible |
+|---|---|
+| Calidad del management | AOIF la califica como “regular”; DDD también señala que no hay evidencia primaria suficiente. |
+| Asignación de capital | AOIF la califica como neutral, sin historial detallado de decisiones. |
+| Alineamiento de insiders | AOIF indica “moderado”, pero no aporta cifras ni metodología. |
+| Propiedad de insiders | Sin datos verificables en los materiales. |
+| Incentivos y compensación | Sin información sobre objetivos, métricas o diseño de incentivos. |
+| Board | No se incluyen composición, independencia, comités ni evaluación de gobierno. |
+| Compras y ventas de acciones | No se incluyen datos. |
+
+[AIOF, paso 4; DDD, dominio de management] La calificación de alineamiento de AOIF no debe interpretarse como evidencia cuantificada de propiedad directiva.
 
 ## 5. Tesis de Inversión
 
-### Caso alcista — hipótesis pendientes de verificación
+### Caso alcista — hipótesis por verificar
 
-1. **Cartera de generación diversificada.** La presencia descrita de activos nucleares, renovables, de gas e hidroeléctricos podría ofrecer diversidad tecnológica y operativa. No se proporcionan datos de capacidad, producción, rentabilidad por tecnología o distribución regional que permitan medir su contribución económica. [AOIF]
+1. **Cartera diversificada de generación.** La combinación reportada de activos nucleares, eólicos, solares, de gas e hidroeléctricos ofrece exposición a distintas tecnologías y fuentes de producción. Esto podría ayudar a atender demanda eléctrica mediante una cartera más amplia, aunque no se proporcionan datos de producción, costes ni rentabilidad por tecnología. [AOIF, paso 1; DDD, dominio de calidad del negocio]
 
-2. **Demanda eléctrica y contratos de largo plazo.** La tesis favorable depende de que la demanda se convierta en contratos rentables y en generación de caja. DDD identifica divulgaciones futuras sobre contratos y generación como una fuente de confirmación potencial, no como evidencia ya disponible. [DDD]
+2. **Exposición potencial a mayor demanda eléctrica.** Los materiales plantean que las necesidades crecientes de electricidad podrían favorecer a un operador con capacidad de generación. Sin embargo, no presentan contratos, previsiones de demanda ni evidencia de que esa demanda se convierta en ventas rentables para CEG. [DDD, dominio de crecimiento y catalizadores]
 
-3. **Disponibilidad y eficiencia de plantas.** Mejoras sostenidas podrían reducir costes y elevar la generación, pero la probabilidad estimada en DDD es baja y no se aportan métricas históricas de disponibilidad o costes. [DDD]
+3. **Posible mejora operativa.** Una mejora sostenida de disponibilidad y eficiencia podría reducir costes y aumentar la generación de caja. DDD identifica este punto como catalizador, pero indica que no hay datos primarios disponibles para confirmar progreso. [DDD, catalizadores]
 
-4. **Perfil financiero observado.** Los datos atribuidos a las fuentes disponibles muestran crecimiento de ingresos TTM de 37,88%, margen operativo de 17,94% y ROIC de 9,58%. Son observaciones sin validación primaria ni serie histórica en los materiales recibidos; por sí solas no demuestran que el crecimiento sea sostenible. [AOIF; DDD]
+4. **Métricas operativas y de crecimiento reportadas.** AOIF informa crecimiento de ingresos de 37,88%, margen operativo de 17,94% y ROIC de 9,58%. Sin periodo, definiciones y verificación primaria, estos indicadores son una señal inicial, no prueba suficiente de crecimiento rentable y duradero. [AOIF, paso 2]
 
-### Clasificación de la oportunidad y valoración
+### Valoración provisional
 
-DDD clasifica la oportunidad como **quality at fair price** y expresa una opinión de valoración de **justo**. La propia evaluación advierte que estar por debajo del promedio de los objetivos observados no demuestra infravaloración ni un error del mercado. La tesis permanece activa, pero no se aportó evidencia suficiente para verificar la duración del moat, la conversión de demanda en caja o la sostenibilidad de los márgenes. [DDD]
+DDD reporta, al **2026-12-31**, una cotización de **USD 266,62** y un consenso de objetivos de analistas de **USD 334,45**; también informa un rango observado de objetivos cuyo límite inferior y superior se usan como anclas de escenario. La diferencia entre cotización y consenso **no demuestra por sí sola** que exista infravaloración: los objetivos no equivalen a valor intrínseco y no se aportó metodología independiente. DDD concluye que el error de valoración es “incierto” y que la valoración es “justa”. [DDD, error de mercado y opinión de valoración]
 
 ## 6. Riesgos y Contra-Tesis
 
 ### Caso bajista
 
-- **Precios y coberturas:** la volatilidad de los precios de electricidad y combustibles, o un desajuste entre precios de mercado, coberturas y compromisos de suministro, podría afectar los márgenes y resultados. DDD y AOIF califican el impacto como alto y la probabilidad como media. [DDD; AOIF]
-- **Disponibilidad de activos:** fallas, interrupciones o menor disponibilidad de plantas —incluidas las nucleares— podrían reducir la generación o elevar costes. AOIF califica el impacto como alto y la probabilidad como media; DDD también destaca el riesgo operativo. [AOIF; DDD]
-- **Intensidad de capital y financiación:** sin datos de inversión, deuda, vencimientos y liquidez, no es posible determinar cuánto margen tendría la compañía para financiar mantenimiento, expansiones o compromisos financieros. [AOIF; DDD]
-- **Sostenibilidad del crecimiento:** el crecimiento TTM reportado es una observación de una sola fuente y no se acompaña de una serie histórica o explicación de sus impulsores. Una reversión del crecimiento o de los márgenes debilitaría la tesis. [DDD]
-- **Moat no demostrado:** la escala y diversidad podrían ser ventajas, pero no se ha confirmado que produzcan retornos superiores sostenibles o barreras duraderas. [AOIF; DDD]
-- **Riesgo de valoración:** los objetivos de analistas y los múltiplos aportados no son una valoración independiente. La diferencia entre cotización y consenso no demuestra infravaloración. [DDD; AOIF]
+La diversificación y la escala podrían no traducirse en retornos atractivos si los precios de venta, los costes operativos y las inversiones necesarias evolucionan de forma desfavorable. Además, la falta de información sobre contratos, deuda, inversión y conversión a caja impide determinar si el perfil financiero reportado es sostenible. [AOIF, pasos 2 y 6; DDD, preguntas abiertas]
 
-### Triggers de falsación a vigilar
+### Riesgos clave
 
-No se aportaron umbrales cuantitativos que permitan establecer triggers definitivos. La tesis se debilitaría si los informes futuros mostrasen, de forma sostenida, menor disponibilidad de plantas, deterioro de márgenes o retornos sobre el capital, incapacidad para convertir la demanda en contratos rentables o una conversión débil de beneficios a flujo de caja libre. Estos son criterios de seguimiento derivados de las incertidumbres señaladas, no hechos observados.
+| Riesgo | Impacto y probabilidad reportados | Implicación |
+|---|---|---|
+| Precios mayoristas, combustibles, congestión y reglas de mercado | Impacto alto; probabilidad media | Pueden reducir márgenes y aumentar la volatilidad de resultados y caja. |
+| Indisponibilidad, averías, mantenimiento o retrasos | Impacto alto; probabilidad media | Pueden reducir producción y elevar costes. |
+| Riesgo nuclear y operativo | Impacto alto en la clasificación general de riesgos operativos | Interrupciones o costes no previstos, incluidos los asociados a activos nucleares. |
+| Conversión de crecimiento a caja | No cuantificada | Sin datos de inversión y flujo operativo no puede evaluarse la generación de caja después de necesidades de capital. |
+| Riesgo de valoración | Incierto | Los múltiplos reportados no bastan para estimar valor intrínseco ni margen de seguridad. |
+
+[DDD, dominio de riesgos y financiero; AOIF, pasos 5 y 6]
+
+### Triggers de falsación o deterioro de la tesis
+
+- Evidencia de que la demanda incremental no se convierte en contratos rentables o de que los términos contractuales destruyen margen.
+- Deterioro persistente de disponibilidad, eficiencia o producción de las plantas.
+- Resultados primarios que muestren una conversión débil a flujo de caja después de inversiones y otras obligaciones.
+- Incremento de costes, riesgos operativos o exposición a precios de mercado que no pueda compensarse mediante contratos o la cartera de activos.
+- Datos financieros que contradigan de forma material las métricas reportadas por AOIF o DDD.
+
+Estos triggers son criterios de seguimiento derivados de la tesis; los materiales no indican que ya se hayan producido.
 
 ## 7. Catalizadores y Timeline
 
-Las probabilidades que siguen son estimaciones incluidas en DDD; no constituyen datos observados ni están acompañadas por una metodología o fecha de evento confirmada. En el material, “vigente” significa que el catalizador se mantiene como posibilidad no verificada.
+No se proporcionan fechas concretas de eventos corporativos. Los horizontes y probabilidades siguientes son los reportados por DDD; las probabilidades son estimaciones provisionales, no frecuencias observadas ni guía de la compañía.
 
-| Catalizador | Horizonte o fecha esperada | Impacto potencial | Probabilidad disponible | Estado y evidencia |
-|---|---|---|---:|---|
-| Resultados y divulgaciones que confirmen conversión de demanda eléctrica en contratos rentables y generación | Medio plazo; sin fecha concreta | Alto | 40% | Catalizador propuesto por DDD; no se incluyen divulgaciones que lo confirmen |
-| Mejoras sostenidas de disponibilidad y eficiencia de plantas que reduzcan costes y eleven la generación | Largo plazo; sin fecha concreta | Medio | 30% | Estimación DDD; no se aportan métricas históricas |
-| Aprobación de un plan regulatorio para aumentos de tarifas y expansión renovable | Sin fecha concreta | No especificado | 35% | Vigente, pero no se aportó evidencia primaria de aprobación o rechazo; probabilidad anterior: 45% |
-| Cierre de una adquisición estratégica de activos de generación renovable | Sin fecha concreta | No especificado | 20% | Vigente, pero no se identificó una adquisición concreta ni su estado; probabilidad anterior: 30% |
+| Catalizador | Horizonte | Probabilidad reportada | Impacto potencial | Estado de evidencia |
+|---|---|---:|---|---|
+| Divulgación de nuevos contratos de largo plazo para demanda eléctrica, con términos rentables verificables | Medio plazo | 40% | Alto | No se aportan divulgaciones primarias que confirmen contratos incrementales o su rentabilidad. |
+| Mejoras sostenidas de disponibilidad y eficiencia que reduzcan costes y eleven la generación de caja | Largo plazo | 30% | Medio | No se aportan datos primarios de disponibilidad, costes o generación de caja que permitan comprobar progreso. |
 
-DDD señala una publicación futura de resultados y divulgaciones corporativas como posible evento para evaluar la conversión de demanda en contratos y caja. No se proporcionó un calendario de resultados ni una fecha específica. [DDD]
+[DDD, dominio y comparativa de catalizadores; referencia: 2026-12-31]
+
+La agenda de seguimiento debe priorizar informes financieros y operativos que permitan comprobar tanto la conversión de demanda en contratos como el efecto de mejoras operativas sobre la caja.
 
 ## 8. Marco de Valoración
 
-**Valoración disponible, no independiente.** AOIF reporta PER de 20,03 y EV/EBITDA de 11,81, además de un FCF yield de 0. No se proporcionan fecha, definiciones ni supuestos suficientes para reconstruir esos múltiplos o evaluar el significado del FCF yield. AOIF concluye que no puede estimar un valor intrínseco de forma independiente con la información disponible y califica el margen de seguridad como **insuficiente**. [AOIF]
+Los materiales no permiten estimar un valor intrínseco robusto. AOIF señala que el FCF yield reportado es 0 y que faltan proyecciones de caja, deuda e inversión; también califica el margen de seguridad como insuficiente. [AOIF, paso 6]
 
-DDD registra una cotización de cierre de **USD 253,43 al 2026-12-01** y un consenso de objetivos para esa misma fecha, pero el valor del consenso no aparece en el material. DDD concluye que la comparación no basta para demostrar infravaloración y clasifica la conclusión sobre un posible error de valoración como **incierta**. [DDD]
+### Enfoques apropiados para una investigación posterior
 
-### Escenarios de referencia de DDD
+- **Flujo de caja descontado:** requiere proyecciones por periodo de flujo de caja libre, inversión de mantenimiento y crecimiento, deuda, coste de capital y supuestos terminales.
+- **Valoración por activos y segmentos:** podría ayudar a distinguir la economía de las distintas tecnologías de generación, siempre que se obtengan datos comparables de capacidad, producción, costes y contratos.
+- **Múltiplos de comparables:** P/E de 21,08x y EV/EBITDA de 12,46x son referencias reportadas, pero no bastan para determinar valor sin fecha comparable, definiciones consistentes, crecimiento, riesgo y estructura de capital. Una comparación con [[NEE]], [[NGG]] y [[SBS]] requeriría datos homogéneos que no se han suministrado.
+- **Escenarios de precio:** DDD presenta para el horizonte **2027-12-31** un escenario Bear de **USD 238** y Bull de **USD 400**, usando los extremos observados del rango de objetivos de analistas como anclas. El propio material aclara que no son estimaciones independientes de valor intrínseco ni previsiones fundamentadas en un modelo financiero detallado. [DDD, escenario bear/bull]
 
-Los precios siguientes son anclas fijadas en los extremos del rango de objetivos observado, no valoraciones independientes. El rango, sus fuentes y sus supuestos no se detallan en el material recibido.
+### Sensibilidad pendiente
 
-| Escenario | Precio de referencia | Horizonte | Interpretación |
-|---|---:|---|---|
-| Bajista | USD 240 | 2027-12-02 | Ancla en el límite inferior del rango de objetivos observado; no constituye valoración independiente |
-| Alcista | USD 399 | 2027-12-02 | Ancla en el límite superior del rango observado; depende de que se sostengan las expectativas reflejadas en ese rango |
-
-**Supuestos que requieren verificación:** crecimiento y duración de la demanda, precios de electricidad y combustibles, eficacia de coberturas, disponibilidad de activos, inversión necesaria, conversión a FCF, deuda y coste de financiación.
-
-**Enfoque apropiado para la investigación:** reconstruir flujo de caja operativo, gastos de capital de mantenimiento y expansión, FCF normalizado y deuda neta a partir de documentos primarios; contrastar el valor resultante con múltiplos y escenarios. Con los datos actuales no es posible realizar una sensibilidad numérica fiable.
+No es posible cuantificar una sensibilidad fiable con los datos disponibles. Las variables que deberían modelarse incluyen precios de electricidad y combustibles, producción y disponibilidad, porcentaje de ventas contratado, términos y duración de contratos, costes operativos, inversión, deuda y coste de capital. Para cada variable hacen falta datos primarios y supuestos explícitos.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Qué ingresos, márgenes, generación, flujo de caja e inversión constan en los informes regulatorios y estados financieros primarios más recientes?
-2. ¿Cómo se reconcilian el crecimiento TTM reportado de 37,88%, el FCF TTM de USD 1.320 millones y el FCF yield de 0?
-3. ¿Cuál es la deuda total, su calendario de vencimientos, coste, liquidez disponible y cobertura de intereses?
-4. ¿Cuál es la capacidad instalada y la generación efectiva por tecnología y región? ¿Qué parte está contratada, cubierta o expuesta a precios de mercado?
-5. ¿Qué datos históricos de disponibilidad, costes de operación y eficiencia existen para los activos, especialmente los nucleares?
-6. ¿Hay contratos de largo plazo que conviertan el crecimiento de la demanda eléctrica en ingresos y generación de caja previsibles? ¿Cuáles son sus términos y riesgos de contraparte?
-7. ¿Qué inversiones de mantenimiento y expansión se necesitan, y cómo afectan al FCF y a la financiación?
-8. ¿Qué respaldan las evaluaciones de moat estrecho, posición competitiva de liderazgo, calidad de management regular y alineamiento débil de insiders?
-9. ¿Existe una aprobación regulatoria o adquisición específica relacionada con los catalizadores mencionados? ¿Cuál es su calendario, alcance y estado verificable?
-10. ¿Qué analistas y objetivos forman el consenso citado, y cuál es el rango completo, la fecha y la metodología de esas estimaciones?
-11. ¿Qué composición, independencia y experiencia tiene el consejo de administración, y cómo se vincula la remuneración ejecutiva con resultados de largo plazo?
+1. **Estados financieros:** ¿Qué muestran los informes regulatorios y estados financieros primarios más recientes sobre ingresos, beneficios, flujo de caja libre, inversión, deuda y vencimientos?
+2. **Definición de métricas:** ¿A qué periodo y base de comparación corresponden el crecimiento de ingresos de 37,88%, el margen operativo de 17,94% y el ROIC de 9,58%?
+3. **Flujo de caja:** ¿Cómo se calcula el FCF TTM de 1.320 millones reportado por DDD y cómo se concilia con el FCF yield de 0 reportado por AOIF?
+4. **Contratos:** ¿Qué parte de la generación actual y de la demanda incremental está cubierta por contratos? ¿Cuáles son su duración, precios, cláusulas y riesgos de contraparte?
+5. **Activos y operaciones:** ¿Cuál es la composición por tecnología, capacidad, producción, disponibilidad, costes y geografía? ¿Cómo evolucionan esos indicadores?
+6. **Inversión y financiación:** ¿Cuánto capital se requiere para mantenimiento, mejoras o crecimiento, y cómo se financia? ¿Cuál es la estructura de deuda y su coste?
+7. **Management y gobierno:** ¿Cuál es el historial del equipo directivo en cumplimiento de objetivos y asignación de capital? ¿Qué muestran las divulgaciones sobre incentivos, propiedad de insiders y composición del board?
+8. **Valoración y consenso:** ¿Cuál es la fecha, cobertura y metodología detrás del consenso de USD 334,45 y del rango de objetivos reportado por DDD?
+9. **Competencia:** ¿Cómo se compara CEG con [[NEE]], [[NGG]] y [[SBS]] en escala, mix de generación, rentabilidad, balance, contratos y exposición regulatoria?
 
-**Fuentes disponibles en los inputs:** AOIF (sin fecha indicada en el material); DDD (sin fecha de corte general indicada; observaciones explícitas de cotización al 2026-12-01, crecimiento TTM al 2026-09-30 y escenarios fechados al 2026-12-02). No se incluyeron enlaces a las fuentes originales.
+**Estado de la tesis:** activa, pero provisional. DDD no identifica flags de integridad de tesis en la evidencia recibida; esto significa que no se documentó una vulneración, no que la tesis haya sido validada. La siguiente actualización debería priorizar fuentes primarias y resolver las preguntas sobre flujo de caja, contratos, inversiones y balance.
 
 ---
 

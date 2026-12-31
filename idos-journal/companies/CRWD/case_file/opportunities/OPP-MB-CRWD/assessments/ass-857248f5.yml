@@ -1,0 +1,29 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación requerida; calidad de evidencia financiera parcial'
+- 'Market error: No se valida un error de valoración: el consenso observado está cerca
+  de la cotización, pero el paquete no aporta un método de valoración ni suficientes
+  expectativas de negocio.'
+- 'Thesis: CrowdStrike ofrece protección de ciberseguridad mediante una plataforma
+  SaaS y presenta crecimiento documentado de ingresos y FCF junto con margen bruto
+  TTM elevado. La evidencia disponible no permite'
+generated_at: '2026-12-31T18:19:59.925569-03:00'
+id: ass-857248f5
+recommendation: REVIEW
+risks:
+- evidencia: No hay historial de acciones en circulación y los importes disponibles
+    para algunas métricas no especifican unidades compatibles.
+  riesgo: La calidad y comparabilidad de los datos limita la validación de conversión
+    de FCF, apalancamiento y dilución.
+- evidencia: El resumen describe productos y modelo SaaS, pero no cuantifica esos
+    factores.
+  riesgo: No se aportan datos de mercado direccionable, penetración, retención, competencia
+    ni retornos sobre capital.
+- evidencia: StockAnalysis reporta EBIT de -72.18 millones para TTM al 2026-10-31.
+  riesgo: El EBIT TTM reportado es negativo.
+- evidencia: Volatilidad a 90 días de 67.5985% al 2026-10-30, según yfinance.
+  riesgo: La volatilidad observada del precio fue alta durante el período informado.
+score: 56
+status: COMPLETED
+version: '3.0'

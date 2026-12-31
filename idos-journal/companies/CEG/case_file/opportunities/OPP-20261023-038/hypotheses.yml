@@ -1,173 +1,6 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: La capacidad total cubierta por contratos nuevos o ampliados de cinco
-      años o más es inferior a 1.000 MW.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Los acuerdos anunciados son memorandos, opciones u otros compromisos
-      no vinculantes que no se convierten en contratos ejecutados.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La compañía no divulga condiciones que permitan evaluar la duración,
-      el volumen y la rentabilidad económica de los acuerdos.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - La capacidad total cubierta por contratos nuevos o ampliados de cinco años o más
-    es inferior a 1.000 MW.
-  - Los acuerdos anunciados son memorandos, opciones u otros compromisos no vinculantes
-    que no se convierten en contratos ejecutados.
-  - La compañía no divulga condiciones que permitan evaluar la duración, el volumen
-    y la rentabilidad económica de los acuerdos.
-  horizon: medio
-  id: H1-OPP-20261023-038
-  opportunity_id: OPP-20261023-038
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-12-31'
-    expected: 1000.0
-    met: null
-    metric: Capacidad agregada bajo contratos nuevos o ampliados con duración mínima
-      de cinco años
-    prediction: A más tardar el 2028-12-31, CEG habrá comunicado contratos nuevos
-      o ampliaciones de contratos que cubran en conjunto al menos 1.000 MW de suministro
-      por cinco años o más, y habrá divulgado información suficiente para evaluar
-      sus condiciones económicas.
-    unit: MW
-  priority: critical
-  probability: 0.5
-  rationale: La escasez de generación firme podría aumentar el valor de la generación
-    nuclear de larga vida y motivar a clientes con necesidades estables de electricidad
-    a contratar suministro. La tesis requiere comprobar que esa demanda se materializa
-    en acuerdos ejecutados y no solo en anuncios o negociaciones.
-  review_trigger: Dejar de creerla si al 2028-12-31 no se han divulgado al menos 1.000
-    MW de contratos ejecutados de cinco años o más, o si los acuerdos no permiten
-    determinar que generan retornos económicamente adecuados.
-  secondary_hypotheses:
-  - H2-OPP-20261023-038
-  statement: CEG convertirá parte de la demanda de energía firme en nuevos contratos
-    de suministro de largo plazo con clientes, sin depender exclusivamente de ventas
-    expuestas a precios de mercado.
-  status: ACTIVE
-  ticker: CEG
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El flujo de caja operativo menos las adiciones a propiedad, planta
-      y equipo es igual o inferior a cero en los doce meses terminados en la fecha
-      objetivo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La métrica resulta positiva, pero inferior a 1.000 millones de USD.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La compañía solo logra el resultado mediante partidas extraordinarias
-      o cambios de capital circulante que no se sostienen en periodos posteriores.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El flujo de caja operativo menos las adiciones a propiedad, planta y equipo es
-    igual o inferior a cero en los doce meses terminados en la fecha objetivo.
-  - La métrica resulta positiva, pero inferior a 1.000 millones de USD.
-  - La compañía solo logra el resultado mediante partidas extraordinarias o cambios
-    de capital circulante que no se sostienen en periodos posteriores.
-  horizon: medio
-  id: H2-OPP-20261023-038
-  opportunity_id: OPP-20261023-038
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-12-31'
-    expected: 1000.0
-    met: null
-    metric: Flujo de caja operativo menos adiciones a propiedad, planta y equipo,
-      en los doce meses terminados en la fecha objetivo
-    prediction: Para los doce meses terminados el 2028-12-31, el flujo de caja operativo
-      acumulado menos las adiciones a propiedad, planta y equipo reportadas por CEG
-      será positivo y alcanzará al menos 1.000 millones de USD.
-    unit: millones de USD
-  priority: critical
-  probability: 0.5
-  rationale: La sostenibilidad de la tesis requiere que la cartera de generación convierta
-    sus ingresos en caja después de financiar el mantenimiento y las inversiones.
-    Una medición basada en flujo operativo menos capex permite contrastar esa conversión
-    con información reportada, aunque no sustituye un análisis de deuda, capital circulante
-    y necesidades futuras de inversión.
-  review_trigger: Dejar de creerla si los informes de los doce meses terminados el
-    2028-12-31 muestran flujo de caja libre, definido aquí como flujo de caja operativo
-    menos adiciones a propiedad, planta y equipo, inferior a 1.000 millones de USD.
-  secondary_hypotheses:
-  - H1-OPP-20261023-038
-  statement: CEG mantendrá generación de caja operativa suficiente para cubrir sus
-    inversiones de capital y conservar un flujo de caja libre positivo, sin que el
-    resultado dependa únicamente de precios excepcionalmente favorables.
-  status: ACTIVE
-  ticker: CEG
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: La disponibilidad promedio de la flota nuclear reportada para el año
-      calendario es inferior a 90%.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La compañía no publica una métrica de disponibilidad comparable que
-      permita verificar el umbral.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La disponibilidad agregada supera el umbral, pero una unidad presenta
-      indisponibilidad prolongada que afecta materialmente la producción o los resultados.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - La disponibilidad promedio de la flota nuclear reportada para el año calendario
-    es inferior a 90%.
-  - La compañía no publica una métrica de disponibilidad comparable que permita verificar
-    el umbral.
-  - La disponibilidad agregada supera el umbral, pero una unidad presenta indisponibilidad
-    prolongada que afecta materialmente la producción o los resultados.
-  horizon: corto
-  id: H3-OPP-20261023-038
-  opportunity_id: OPP-20261023-038
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-12-31'
-    expected: 90.0
-    met: null
-    metric: Disponibilidad promedio de la flota nuclear durante el año calendario
-    prediction: Para el año calendario terminado el 2027-12-31, la compañía reportará
-      una disponibilidad promedio de la flota nuclear de al menos 90%.
-    unit: '%'
-  priority: important
-  probability: 0.5
-  rationale: La tesis atribuye valor a activos nucleares de larga vida y a la generación
-    firme. Ese valor se reduce si paradas forzadas o indisponibilidad persistente
-    impiden producir y vender energía. La disponibilidad reportada es un indicador
-    operativo observable, aunque debe interpretarse junto con paradas programadas
-    y no programadas.
-  review_trigger: Dejar de creerla si el dato anual publicado para 2027 es inferior
-    a 90%, o si una indisponibilidad prolongada de una unidad reduce materialmente
-    la generación y no existe una recuperación documentada.
-  secondary_hypotheses:
-  - H2-OPP-20261023-038
-  statement: La disponibilidad de la flota nuclear de CEG se mantendrá en un nivel
-    compatible con la captura del valor económico de sus activos de generación.
-  status: ACTIVE
-  ticker: CEG
-  version: 1
-- confidence: 0.0
-  falsification:
   - condition: El rendimiento total acumulado de CEG menos el rendimiento total acumulado
       de XLU es inferior a 10 puntos porcentuales en la fecha objetivo.
     metric: ''
@@ -219,6 +52,171 @@ hypotheses:
   statement: Si CEG demuestra que convierte la demanda de energía firme en contratos
     rentables y mantiene una generación de caja positiva, su rentabilidad bursátil
     total superará a la de un índice amplio de utilities.
+  status: ACTIVE
+  ticker: CEG
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La métrica publicada de disponibilidad o utilización nuclear para 2027
+      es inferior al 90%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: CEG informa una parada prolongada o una restricción operativa que reduzca
+      de forma material la generación nuclear durante 2027.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La compañía deja de publicar una métrica comparable y no proporciona
+      datos suficientes para verificar el desempeño de la flota.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La métrica publicada de disponibilidad o utilización nuclear para 2027 es inferior
+    al 90%.
+  - CEG informa una parada prolongada o una restricción operativa que reduzca de forma
+    material la generación nuclear durante 2027.
+  - La compañía deja de publicar una métrica comparable y no proporciona datos suficientes
+    para verificar el desempeño de la flota.
+  horizon: medio
+  id: H1-OPP-20261023-038
+  opportunity_id: OPP-20261023-038
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-03-31'
+    expected: 92.0
+    met: null
+    metric: Disponibilidad o utilización nuclear de la flota en el ejercicio fiscal
+      2027
+    prediction: En el ejercicio fiscal 2027, la disponibilidad o métrica equivalente
+      de utilización de la flota nuclear, según la definición publicada por CEG, será
+      de al menos 92%. Se verificará con el informe anual o los resultados del ejercicio
+      publicados antes de la fecha objetivo.
+    unit: '%'
+  priority: important
+  probability: 0.5
+  rationale: Una flota disponible puede producir y vender energía de forma más consistente
+    cuando la demanda eléctrica aumenta. Sin embargo, el resultado depende de mantenimiento,
+    paradas no planificadas y restricciones operativas; la tesis no se considera confirmada
+    sin datos primarios de disponibilidad.
+  review_trigger: Dejar de creerla si CEG informa disponibilidad o utilización nuclear
+    inferior al 90% para 2027, o una restricción material persistente que impida verificar
+    o sostener el umbral previsto.
+  secondary_hypotheses: []
+  statement: La flota nuclear de CEG mantendrá una disponibilidad operativa elevada,
+    permitiéndole atender demanda firme sin que las interrupciones de generación erosionen
+    materialmente su capacidad de monetización.
+  status: ACTIVE
+  ticker: CEG
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El flujo de caja libre de 2027 es negativo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El flujo de caja libre de 2027 no supera en al menos un 10% el de 2026.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El aumento depende principalmente de ventas de activos u otros ingresos
+      no recurrentes, y no de caja generada por las operaciones.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El flujo de caja libre de 2027 es negativo.
+  - El flujo de caja libre de 2027 no supera en al menos un 10% el de 2026.
+  - El aumento depende principalmente de ventas de activos u otros ingresos no recurrentes,
+    y no de caja generada por las operaciones.
+  horizon: medio
+  id: H2-OPP-20261023-038
+  opportunity_id: OPP-20261023-038
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-03-31'
+    expected: 10.0
+    met: null
+    metric: Crecimiento del flujo de caja libre de 2027 frente a 2026
+    prediction: El flujo de caja libre de 2027, definido como flujo de efectivo operativo
+      menos inversiones de capital y calculado de forma consistente con las cifras
+      publicadas por CEG, será positivo y al menos un 10% superior al de 2026.
+    unit: '%'
+  priority: critical
+  probability: 0.5
+  rationale: La demanda de electricidad y la necesidad de suministro confiable pueden
+    favorecer ingresos y márgenes, pero el valor capturado depende de precios y términos
+    contractuales, costes, inversiones, capital de trabajo y disponibilidad de generación.
+    La conversión a caja es, por tanto, una prueba directa de la tesis económica.
+  review_trigger: Dejar de creerla si los resultados publicados de 2027 muestran flujo
+    de caja libre negativo o un crecimiento inferior al 10% frente a 2026, tras excluir
+    partidas no recurrentes identificables.
+  secondary_hypotheses:
+  - H1-OPP-20261023-038
+  statement: El crecimiento de la demanda y la gestión comercial de CEG se traducirán
+    en una mejora de caja operativa después de inversiones, no solo en mayores volúmenes
+    o precios de venta.
+  status: ACTIVE
+  ticker: CEG
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El rendimiento total de CEG no supera al de XLU en al menos 10 puntos
+      porcentuales al cierre del periodo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: CEG obtiene un rendimiento total inferior al de XLU durante el periodo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La mejora relativa del precio se produce sin evidencia de crecimiento
+      sostenible de caja o con deterioro material de deuda, inversión requerida o
+      exposición regulatoria.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El rendimiento total de CEG no supera al de XLU en al menos 10 puntos porcentuales
+    al cierre del periodo.
+  - CEG obtiene un rendimiento total inferior al de XLU durante el periodo.
+  - La mejora relativa del precio se produce sin evidencia de crecimiento sostenible
+    de caja o con deterioro material de deuda, inversión requerida o exposición regulatoria.
+  horizon: largo
+  id: H3-OPP-20261023-038
+  opportunity_id: OPP-20261023-038
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-12-31'
+    expected: 10.0
+    met: null
+    metric: Ventaja de rendimiento total de CEG frente a XLU
+    prediction: Desde el precio de referencia de USD 266,62 indicado para la fecha
+      de corte, el rendimiento total de CEG, incluidos dividendos, superará en al
+      menos 10 puntos porcentuales el rendimiento total del ETF Utilities Select Sector
+      SPDR (XLU) al 31 de diciembre de 2028.
+    unit: puntos porcentuales
+  priority: important
+  probability: 0.5
+  rationale: 'Los activos de generación firme podrían adquirir mayor valor ante una
+    demanda creciente y la necesidad de suministro confiable. No obstante, el precio
+    indicado de USD 266,62 y el consenso de USD 334,45 no prueban infravaloración:
+    contratos, inversiones, deuda y regulación pueden limitar el valor capturable.
+    La hipótesis se evaluará por rendimiento total relativo, no por el consenso de
+    analistas.'
+  review_trigger: Dejar de creerla si, al 31 de diciembre de 2028, CEG no aventaja
+    a XLU en al menos 10 puntos porcentuales de rendimiento total, o antes si un deterioro
+    material de caja, deuda o regulación invalida el mecanismo de revalorización.
+  secondary_hypotheses:
+  - H1-OPP-20261023-038
+  - H2-OPP-20261023-038
+  statement: El mercado reconocerá parcialmente el valor económico de la generación
+    firme de CEG y la acción superará a un referente del sector utilities, siempre
+    que esa opción de demanda se convierta en resultados y caja verificables.
   status: ACTIVE
   ticker: CEG
   version: 1

@@ -1,128 +1,146 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - La amplitud geográfica y de productos indica diversificación de activos, pero
-    el paquete no demuestra que reduzca la volatilidad económica del negocio.
-  - El FCF positivo es evidencia de generación de caja en el período reportado, no
-    una medida suficiente de crecimiento sostenible o retornos incrementales.
-  - 'El resumen describe cinco segmentos: Alaska; Lower 48; Canada; Europe, Middle
-    East and North Africa; y Asia Pacific.'
-  - StockAnalysis reporta FCF TTM de USD 11.114 millones, net income TTM de USD 11.521
-    millones y deuda total de USD 23.262 millones al 2026-09-30.
-  - Yahoo Finance reporta cotización de USD 140,00 al 2026-12-01; StockAnalysis reporta
-    objetivos de analistas de USD 122–185 al 2026-12-02.
+  - La combinación de FCF positivo y deuda neta indica generación de caja junto con
+    apalancamiento neto; no prueba sostenibilidad ni retorno atractivo.
+  - La exposición a hidrocarburos hace que la evaluación requiera sensibilidad a precios
+    y costos, datos no incluidos en el paquete.
+  - Precio observado de USD 138.68 al 2026-12-31, según yfinance.
+  - FCF TTM de USD 11.114 mil millones, margen bruto TTM de 49.01% y deuda neta reportada
+    de USD 13.333 mil millones al 2026-09-30, según stockanalysis.com.
+  - El rango de objetivos de analistas reportado al 2026-12-31 es USD 122–185.
   preguntas_abiertas:
-  - ¿Qué crecimiento de producción, precios realizados y costos sostienen los resultados
-    y los objetivos de analistas?
-  - ¿Cuáles son CAPEX, reservas, vida útil de activos y retornos sobre capital por
-    segmento?
-  - ¿Qué evidencia verificable existe sobre remuneración, recompras, dividendos y
-    disciplina de asignación de capital?
+  - ¿Cuáles son el costo de capital, el ROIC y los retornos incrementales por segmento?
+  - ¿Qué volumen de capital se reinvierte, y qué retornos y producción se esperan
+    de proyectos identificados?
+  - ¿Cuál es la trayectoria comparable de ingresos, acciones diluidas, FCF e intereses?
 catalizadores_previos: &id001
-- descripcion: Precios de crudo sostenidos por encima de USD 85 por barril. La entrada
-    no aporta una serie de precios que permita confirmar si se cumplió el umbral.
-  generated_at: '2026-12-02T08:23:14.216331-03:00'
-  horizonte: corto
-  impacto: alto
-  nivel_confianza: bajo
-  opp_id: OPP-20261023-041
-  probabilidad_anterior: 45
-- descripcion: Finalización exitosa y puesta en marcha de proyectos de LNG en Asia
-    Pacífico. Estado de avance y cumplimiento no verificables con la evidencia disponible.
-  generated_at: '2026-12-02T08:23:14.216331-03:00'
-  horizonte: medio
-  impacto: medio
-  nivel_confianza: bajo
-  opp_id: OPP-20261023-041
-  probabilidad_anterior: 35
-- descripcion: Reducción de costos operativos mediante iniciativas de eficiencia.
-    No se aportan métricas comparables para confirmar ahorros realizados.
-  generated_at: '2026-12-02T08:23:14.216331-03:00'
+- descripcion: Resultados futuros que confirmen generación de caja y disciplina de
+    capital con métricas comparables y evidencia primaria.
+  generated_at: '2026-12-31T18:13:33.897894-03:00'
   horizonte: medio
   impacto: medio
   nivel_confianza: bajo
   opp_id: OPP-20261023-041
   probabilidad_anterior: 40
-- descripcion: Confirmación en resultados de generación sostenible de caja y disciplina
-    de capital.
-  generated_at: '2026-12-02T08:23:14.216331-03:00'
+- descripcion: Sostenimiento de precios del crudo por encima de USD 85 por barril,
+    umbral propuesto en el historial, sin serie de precios aportada para verificarlo.
+  generated_at: '2026-12-31T18:13:33.897894-03:00'
+  horizonte: corto
+  impacto: alto
+  nivel_confianza: bajo
+  opp_id: OPP-20261023-041
+  probabilidad_anterior: 45
+- descripcion: Finalización y puesta en marcha exitosa de proyectos de LNG en Asia
+    Pacífico; no se aportó evidencia primaria sobre estado, calendario o cumplimiento.
+  generated_at: '2026-12-31T18:13:33.897894-03:00'
+  horizonte: medio
+  impacto: medio
+  nivel_confianza: bajo
+  opp_id: OPP-20261023-041
+  probabilidad_anterior: 35
+- descripcion: Reducción de costos operativos mediante iniciativas de eficiencia,
+    pendiente de métricas comparables de ahorro realizado.
+  generated_at: '2026-12-31T18:13:33.897894-03:00'
   horizonte: medio
   impacto: medio
   nivel_confianza: bajo
   opp_id: OPP-20261023-041
   probabilidad_anterior: 40
 - descripcion: ''
-  generated_at: '2026-11-20T12:13:51.694412-03:00'
+  generated_at: '2026-12-02T08:24:52.111207-03:00'
   horizonte: ''
   impacto: ''
   nivel_confianza: ''
   opp_id: OPP-MB-COP
   probabilidad_anterior: null
 - descripcion: ''
-  generated_at: '2026-11-20T12:13:51.694412-03:00'
+  generated_at: '2026-12-02T08:24:52.111207-03:00'
   horizonte: ''
   impacto: ''
   nivel_confianza: ''
   opp_id: OPP-MB-COP
   probabilidad_anterior: null
 clasificacion_oportunidad:
-  categoria: Research requerido; productor integrado en la cadena de hidrocarburos,
-    con resultados sensibles a condiciones de mercado.
-  justificacion: El paquete muestra momentum bursátil y flujo de caja libre positivo,
-    pero no aporta evidencia verificable en trusted_source_urls para validar los ratios
-    de crecimiento, conversión y apalancamiento solicitados.
+  categoria: Research requerido
+  justificacion: El paquete asigna a COP el perfil MULTIBAGGERS y una prioridad de
+    investigación de 82.05; esto identifica una oportunidad para investigación, no
+    acredita por sí solo crecimiento de largo plazo ni una valoración atractiva.
 comparativa_catalizadores: []
 dominio_business_quality:
-  analisis: El negocio abarca varias materias primas y regiones, y los datos reportados
-    muestran margen bruto TTM de 49,01% y FCF TTM de USD 11.114 millones al 2026-09-30.
-    No hay datos suficientes para evaluar ventaja competitiva, erosión, retornos sobre
-    capital, productividad de la reinversión ni calidad de la asignación de capital.
-  rating: Incompleta
+  analisis: El negocio tiene una cartera descrita de activos y productos diversificados
+    geográficamente, y presenta margen bruto TTM de 49.01% y FCF TTM positivo al 2026-09-30.
+    No se puede concluir sobre moat, retornos sobre capital, reinversión, penetración
+    de mercado ni calidad de la asignación de capital con los datos disponibles.
+  rating: Evidencia insuficiente para validar calidad duradera
 dominio_catalizadores:
-- catalizador: La publicación de nuevos resultados financieros podría aclarar generación
-    de caja, inversión y evolución del balance; no se proporciona una fecha de publicación.
-  evidencia: Evidencia financiera reportada hasta 2026-09-30.
-- catalizador: La cotización y los objetivos de analistas ofrecen referencias observadas
-    para seguimiento, pero no constituyen un catalizador operativo.
-  evidencia: Cotización al 2026-12-01 y consenso observado al 2026-12-02.
+- catalizador: Conversión de FCF TTM positiva.
+  evidencia: FCF reportado de USD 11.114 mil millones para TTM al 2026-09-30; no constituye
+    una previsión ni evidencia de persistencia.
+  fuentes:
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/COP/statistics/
+- catalizador: Objetivos de analistas superiores al precio observado en algunos casos.
+  evidencia: El objetivo medio reportado es USD 154.31 y el alto USD 185, ambos observados
+    al 2026-12-31; son estimaciones de terceros, no resultados garantizados.
+  fuentes:
+  - name: stockanalysis
+    url: https://stockanalysis.com/stocks/cop/forecast/
+- catalizador: Crecimiento de FCF TTM reportado frente al FY 2025.
+  evidencia: La serie informa crecimiento de FCF de 56.8% para TTM al 2026-09-30,
+    pero el período TTM y FY no son comparables directamente como crecimiento anual
+    interanual.
+  fuentes:
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/COP/statistics/
 dominio_esg_supply_chain: {}
 dominio_financial_health: {}
 dominio_growth: {}
 dominio_management: {}
 dominio_riesgos:
-- evidencia: Resumen financiero de contexto, análisis al 2026-12-02.
-  riesgo: 'Exposición a la economía de hidrocarburos: el paquete describe actividades
-    de exploración, producción, transporte y comercialización, pero no cuantifica
-    sensibilidad a precios o volúmenes.'
-- evidencia: Resumen financiero y evidencia financiera por campo, con período financiero
-    hasta 2026-09-30.
-  riesgo: 'Visibilidad insuficiente de reinversión y retornos sobre capital: no se
-    proporcionan CAPEX, producción, reservas ni retornos incrementales.'
-- evidencia: StockAnalysis, https://stockanalysis.com/stocks/COP/statistics/, período
-    terminado 2026-09-30.
-  riesgo: 'Apalancamiento neto reportado y flujo de caja sujeto a variación: net cash
-    history reporta -USD 13.333 millones al 2026-09-30 y el FCF TTM reportado es USD
-    11.114 millones.'
-- evidencia: Yahoo Finance, https://finance.yahoo.com/quote/COP/history/, período
-    informado 2025-12-01/2026-12-01.
-  riesgo: La cotización tuvo volatilidad a 90 días de 31,1759% y drawdown de 8,9333%
-    en el período anual informado.
+- evidencia: La descripción del negocio incluye producción y comercialización de petróleo,
+    gas y LNG; el paquete no aporta sensibilidades de resultados a precios de materias
+    primas.
+  fuentes:
+  - name: Resumen financiero de contexto
+    url: https://stockanalysis.com/stocks/COP/statistics/
+  riesgo: Exposición a materias primas y resultados cíclicos.
+- evidencia: El efectivo neto reportado es negativo en USD 13.333 mil millones al
+    2026-09-30; el paquete no permite validar el ratio deuda neta/EBITDA con una URL
+    admitida para ratios.
+  fuentes:
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/COP/statistics/
+  riesgo: Apalancamiento neto observado.
+- evidencia: El campo de cobertura de intereses figura como 0 al 2026-09-30, pero
+    no se proporcionan EBIT e interés pagado como inputs conciliables para comprobar
+    ese valor.
+  fuentes:
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/COP/statistics/
+  riesgo: La cobertura de intereses reportada requiere verificación.
+- evidencia: El resumen describe segmentos y tipos de activos, pero no aporta producción
+    por activo, costos, reservas o calendario de inversiones.
+  fuentes: []
+  riesgo: La evidencia no permite evaluar concentración, costos de producción ni riesgo
+    de ejecución de proyectos.
 error_mercado:
-  catalizador_cambio: La evidencia disponible no identifica un catalizador corporativo
-    fechado; los próximos resultados financieros y la evolución de los indicadores
-    operativos serían información a revisar, no catalizadores verificados.
-  conclusion_error_valoracion: No se valida un error de valoración frente al consenso
-    con la evidencia entregada.
-  consenso_actual: La cotización observada fue USD 140,00 al 2026-12-01; el consenso
-    de precio objetivo reportado al 2026-12-02 tiene media y mediana de USD 152,70,
-    con rango USD 122–185.
-  hipotesis_contraria: 'La diferencia entre cotización y objetivo medio no demuestra
-    por sí misma un error de valoración: el paquete no incluye expectativas de producción,
-    precios de materias primas ni un método de valoración propio.'
-  razonamiento: El precio y los objetivos de analistas son observaciones, no una valoración
-    intrínseca. El FCF TTM reportado aporta contexto, pero no basta para inferir expectativas
-    implícitas sin supuestos de negocio verificables.
-generated_at: '2026-12-02T08:24:52.111207-03:00'
+  catalizador_cambio: No hay en el paquete un calendario de proyectos, previsiones
+    de producción ni hitos operativos fechados que permitan identificar un catalizador
+    específico.
+  conclusion_error_valoracion: 'No se puede validar un error de valoración: el rango
+    de analistas aporta referencias de mercado, pero faltan estimaciones operativas
+    y un método de valoración con inputs fechados.'
+  consenso_actual: El resumen financiero recoge un precio de USD 138.68 al 2026-12-31
+    y un objetivo medio de analistas de USD 154.31, con rango de USD 122 a USD 185;
+    son referencias observadas, no una valoración intrínseca.
+  hipotesis_contraria: El precio puede reflejar expectativas de continuidad de resultados
+    y flujo de caja que no están demostradas por la evidencia disponible; los datos
+    financieros son históricos o TTM y no proporcionan previsiones.
+  razonamiento: La cotización y los objetivos de analistas son observaciones de mercado
+    en USD. La evidencia financiera muestra FCF TTM positivo y deuda neta, pero no
+    basta para deducir expectativas implícitas, valor intrínseco o crecimiento futuro.
+generated_at: '2026-12-31T18:15:16.508100-03:00'
 integridad_tesis: {}
 opinion_valoracion: ''
 opp_id: OPP-MB-COP
@@ -143,7 +161,7 @@ prompt_inputs:
   insider_ownership: 0
   name: ConocoPhillips
   operating_margin: 25.88
-  pe_ratio: 14.8
+  pe_ratio: 14.65
   products: ''
   revenue: 68970000000.0
   revenue_growth: 12.54
@@ -152,21 +170,22 @@ prompt_inputs:
   ticker: COP
 ratios_investigados:
 - formula: (revenue_t / revenue_t-3)^(1/3) - 1
-  inputs: {}
-  limitations: No hay URL incluida en trusted_source_urls. Además, revenue_history
-    presenta dos observaciones TTM y dos FY 2025 con el mismo cierre, y no incluye
-    una fila fechada FY 2023; no se puede validar una serie comparable de tres años.
+  inputs:
+    revenue_history: null
+  limitations: No hay una URL en trusted_source_urls que respalde el ratio; además,
+    revenue_history no incluye una fila fechada para t-3 que permita construir un
+    período comparable.
   metric: revenue_cagr_3y_pct
   period_end: null
   sources: []
   status: unavailable
   unit: percent
   value: null
-- formula: (FCF_t / FCF_t-1) - 1; requiere FCF comparable y positivo en ambos períodos
-  inputs: {}
-  limitations: No hay URL incluida en trusted_source_urls. El FCF y su historia tienen
-    observaciones financieras, pero la fuente no puede citarse conforme a la restricción
-    de URL del paquete.
+- formula: (FCF_t / FCF_t-1) - 1; FCF positivo y períodos comparables
+  inputs:
+    fcf_history: null
+  limitations: No hay URL en trusted_source_urls para citar el ratio. El FCF TTM al
+    2026-09-30 no es un período comparable con FY 2025.
   metric: fcf_growth_pct
   period_end: null
   sources: []
@@ -174,20 +193,23 @@ ratios_investigados:
   unit: percent
   value: null
 - formula: FCF / net_income * 100
-  inputs: {}
-  limitations: No hay URL incluida en trusted_source_urls que respalde los inputs
-    requeridos. No se calcula el ratio sin una URL verificable admisible.
+  inputs:
+    fcf_history: null
+    net_income_history: null
+  limitations: No hay URL en trusted_source_urls que respalde el ratio; no se puede
+    completar la fila conforme al requisito de fuente verificable.
   metric: fcf_conversion_pct
   period_end: null
   sources: []
   status: unavailable
   unit: percent
   value: null
-- formula: (total_debt - cash_and_equivalents) / EBITDA; si la fuente reporta net_cash
-    = cash - debt, equivale a -net_cash/EBITDA
-  inputs: {}
-  limitations: No hay URL incluida en trusted_source_urls. Aunque hay observaciones
-    de deuda, net cash y EBITDA, la fuente no puede citarse conforme a la restricción.
+- formula: (total_debt - cash_and_equivalents) / EBITDA
+  inputs:
+    net_cash_history: null
+    total_debt_history: null
+  limitations: No hay URL en trusted_source_urls que respalde el ratio; por ello no
+    se deriva un valor a partir de deuda, efectivo o EBITDA reportados.
   metric: net_debt_ebitda
   period_end: null
   sources: []
@@ -195,10 +217,11 @@ ratios_investigados:
   unit: x
   value: null
 - formula: (diluted_shares_t / diluted_shares_t-1) - 1
-  inputs: {}
-  limitations: No hay URL incluida en trusted_source_urls y el paquete sólo proporciona
-    shares_outstanding de un período, no una serie comparable de acciones diluidas
-    o en circulación.
+  inputs:
+    diluted_shares_history: null
+    shares_outstanding_history: null
+  limitations: No hay serie histórica de acciones diluidas o acciones en circulación
+    con dos períodos comparables, ni URL en trusted_source_urls que respalde el ratio.
   metric: dilution_yoy_pct
   period_end: null
   sources: []
@@ -236,7 +259,7 @@ ratios_investigados:
   unit: percent
   value: null
 research_input_snapshot:
-  analysis_as_of_date: '2026-12-02'
+  analysis_as_of_date: '2026-12-31'
   business_model: 'ConocoPhillips explores for, produces, transports, and markets
     crude oil, bitumen, natural gas, liquefied natural gas (LNG), and natural gas
     liquids. It operates in five segments: Alaska; Lower 48; Canada; Europe, Middle
@@ -249,8 +272,8 @@ research_input_snapshot:
     Texas.'
   capital_allocation: N/A
   ceo_tenure: 0
-  current_price: 140.0
-  current_price_as_of_date: '2026-12-01'
+  current_price: 138.67999267578125
+  current_price_as_of_date: '2026-12-31'
   current_price_source: yfinance
   debt_maturity_profile: N/A
   debt_to_equity: 0.35
@@ -258,326 +281,336 @@ research_input_snapshot:
   existing_wiki: '## 1. Visión General de la Compañía
 
 
-    ConocoPhillips ([[COP]]) es una compañía global de exploración y producción de
-    hidrocarburos. Su actividad comprende adquirir o desarrollar derechos y prospectos,
-    explorar y evaluar recursos, y desarrollar y operar yacimientos e infraestructura.
-    La información disponible identifica petróleo crudo y bitumen entre sus productos,
-    con refinerías, compradores de crudo, empresas de servicios públicos y comercializadores
-    de gas como clientes o contrapartes. [AOIF, paso 1]
+    ConocoPhillips ([[COP]]) es una compañía internacional de exploración y producción
+    (E&P) de hidrocarburos. Su actividad abarca la exploración y evaluación de prospectos,
+    adquisición y desarrollo de recursos, producción de petróleo y gas, y transporte
+    y comercialización de la producción.
 
 
-    La compañía debe analizarse principalmente como una empresa cíclica: sus ingresos,
-    generación de caja y valoración están expuestos a los precios del petróleo y el
-    gas. La cartera descrita abarca activos no convencionales, convencionales, arenas
-    petrolíferas y desarrollos de LNG, pero los datos aportados no detallan su distribución
-    geográfica, contribución a la producción ni rentabilidad por activo. [DDD, clasificación
-    de oportunidad y calidad de negocio]
+    El perfil recibido describe activos en Alaska, Lower 48, Canadá y Europa, además
+    de exposición a recursos no convencionales y proyectos de LNG en Asia-Pacífico.
+    La información disponible no incluye una lista completa de activos, su contribución
+    por región ni datos recientes de producción o reservas; la diversificación geográfica
+    debe considerarse una característica descrita, no una prueba de menor riesgo.
 
 
-    COP comparte exposición sectorial y algunos riesgos con [[BKR]], [[BP]], [[CVX]],
-    [[E]], [[EQNR]], [[HAL]], [[OXY]], [[PBR]], [[PSX]], [[SHEL]], [[SLB]], [[TS]],
-    [[TTE]] y [[UGP]]. No todos estos grupos empresariales tienen el mismo modelo
-    de negocio: la lista incluye productores, compañías integradas y proveedores de
-    servicios energéticos.
+    **Clasificación preliminar:** oportunidad cíclica. Los resultados de una empresa
+    E&P dependen materialmente de los precios del petróleo y el gas, los volúmenes
+    producidos y los costos de desarrollo. La clasificación no implica una conclusión
+    de infravaloración.
+
+
+    **Fuentes:** perfil de negocio AOIF, sin fecha especificada; análisis DDD con
+    corte indicado al 2026-12-31. No se aportaron documentos primarios ni enlaces
+    de evidencia.
 
 
     ## 2. Modelo de Negocio y Posición Competitiva
 
 
-    **Drivers de ingresos y caja**
+    ### Drivers de ingresos
 
 
-    - Producción y venta de hidrocarburos, especialmente petróleo y gas; la información
-    de AOIF también identifica bitumen como producto.
+    - Precios internacionales y regionales del petróleo y el gas.
 
-    - Precios realizados de petróleo y gas, volúmenes producidos, mezcla de productos
-    y costos de extracción.
+    - Volúmenes de producción y mezcla de productos.
 
-    - Ejecución de proyectos de desarrollo y, según la descripción disponible, proyectos
-    de LNG en Asia Pacífico. No se aportan datos para cuantificar su contribución
-    actual o futura. [AOIF, paso 1; DDD, catalizadores]
+    - En el perfil recibido se enumeran petróleo crudo y bitumen entre los productos;
+    también se describe comercialización de gas y líquidos de gas natural.
 
 
-    **Moat y competencia**
+    ### Posición competitiva y moat
 
 
-    AOIF califica a COP como líder competitivo y describe un moat estrecho, apoyado
-    potencialmente por escala, diversidad geográfica y de recursos, experiencia operativa
-    e infraestructura asociada. La industria es intensiva en capital y cíclica; estas
-    ventajas no eliminan la exposición común a los precios globales de petróleo y
-    gas, ni prueban por sí solas una ventaja duradera frente a competidores como [[CVX]],
-    [[OXY]], [[BP]] o [[EQNR]]. [AOIF, paso 3]
+    AOIF describe a COP como un productor independiente de gran escala y líder competitivo.
+    La escala, diversidad geográfica y de recursos, experiencia técnica e inventario
+    de proyectos podrían favorecer su posición. AOIF califica el moat como **estrecho**:
+    esas ventajas no eliminan la exposición a precios de mercado ni la necesidad de
+    invertir continuamente en una industria intensiva en capital.
 
 
-    La diversificación de activos y regiones podría reducir riesgos específicos de
-    un yacimiento o jurisdicción, pero no neutraliza el riesgo de una caída generalizada
-    de los precios de los hidrocarburos. Esta última valoración es una inferencia,
-    no un resultado demostrado por datos segmentados. [DDD, calidad de evidencia]
+    La dinámica del sector es cíclica, con precios determinados principalmente por
+    la oferta y la demanda globales y regionales. Para comparar posición de costos,
+    retornos y resiliencia a lo largo del ciclo harían falta datos segmentados y series
+    históricas verificables. Entre las compañías relacionadas del sector figuran [[BP]],
+    [[CVX]], [[E]], [[EQNR]], [[OXY]], [[PBR]] y [[SHEL]].
 
 
     ## 3. Perfil Financiero
 
 
-    Las cifras disponibles tienen diferencias de periodo, fuente y metodología. No
-    deben tratarse como una serie temporal homogénea ni como una valoración independiente.
+    Las métricas siguientes provienen de los inputs de investigación. Salvo que se
+    indique lo contrario, no se especifican período, fuente ni definición contable;
+    no deben tratarse como una serie financiera validada.
 
 
-    | Métrica | Dato disponible | Fecha / contexto | Observación |
+    | Métrica | Valor informado | Alcance y limitaciones |
 
-    |---|---:|---|---|
+    |---|---:|---|
 
-    | Crecimiento de ingresos | 12,54% | Periodo no especificado en AOIF | Falta el
-    periodo y la base de comparación. |
-
-    | Margen operativo | 25,88% | Periodo no especificado en AOIF | AOIF no especifica
-    fuente ni periodo. |
-
-    | Margen operativo TTM | 25% | Observación atribuida a Stock Analysis | DDD lo
-    sitúa al 2026-09-30. |
-
-    | ROIC | 14,46% | Periodo no especificado en AOIF | Metodología y periodo no indicados.
+    | Crecimiento de ingresos | 12,54% | AOIF; período y base de comparación no especificados.
     |
 
-    | FCF TTM | USD 11,11 mil millones | Observación atribuida a Stock Analysis al
-    2026-09-30 | No se proporcionan componentes, conciliación ni datos de capex. |
+    | Margen operativo | 25,88% | AOIF; período y definición no especificados. |
 
-    | FCF yield | 0 | Periodo y metodología no especificados en AOIF | No es posible
-    reconciliarlo con el FCF TTM reportado por DDD. |
+    | ROIC | 14,46% | AOIF; período y metodología no especificados. |
 
-    | PER | 14,8× | Fecha y precio de referencia no especificados en AOIF | Indicador
-    sin contexto suficiente para concluir si es atractivo. |
+    | P/E | 14,65x | AOIF; fecha y fuente no especificadas. |
 
-    | EV/EBITDA | 6,0× | Fecha y metodología no especificadas en AOIF | Indicador
-    sin contexto suficiente para concluir si es atractivo. |
+    | EV/EBITDA | 5,94x | AOIF; fecha y fuente no especificadas. |
 
-    | Deuda neta, vencimientos y liquidez | No disponible | — | No se aportan cifras.
-    |
+    | FCF yield | 0 | AOIF; no se especifica definición ni período. No es evidencia
+    suficiente para concluir que el flujo de caja libre sea literalmente cero. |
 
-    | Cobertura de intereses | No disponible | — | No se aportan cifras. |
+    | FCF TTM | USD 11.110 millones | DDD atribuye la observación a Stock Analysis
+    y la fecha al 2026-09-30. No se aportó enlace ni se verificó contra una fuente
+    primaria. |
+
+    | Deuda, deuda neta y liquidez | No disponible | No hay cifras suficientes para
+    evaluar estructura de capital o vencimientos. |
 
 
-    Fuentes: AOIF, pasos 2 y 6; DDD, salud financiera. AOIF caracteriza la tendencia
-    financiera como estable, pero señala que no hay datos de flujo de caja operativo
-    y capex suficientes para calcular la conversión a FCF. La calificación de salud
-    financiera de DDD es «adecuada»; no sustituye un análisis de deuda, liquidez o
-    vencimientos. [AOIF, pasos 2 y 6; DDD, dominio financiero]
+    AOIF califica la tendencia financiera como **estable**, pero advierte que faltan
+    período y fuente para las métricas. El FCF de DDD y el FCF yield de AOIF no son
+    directamente comparables sin conocer sus definiciones, fechas y denominadores.
+
+
+    DDD califica la salud financiera como **adecuada**; esta valoración es preliminar
+    y no reemplaza el análisis de deuda, liquidez y necesidades de inversión.
 
 
     ## 4. Management y Gobierno Corporativo
 
 
-    AOIF califica la calidad de la gestión como buena, el alineamiento de insiders
-    como moderado y la asignación de capital como neutral. DDD considera la evaluación
-    de management regular por falta de información verificable sobre remuneración,
-    transacciones de insiders y retornos de inversión. Estas valoraciones son cualitativas
-    y no vienen acompañadas de datos que permitan verificarlas de forma independiente.
-    [AOIF, paso 4; DDD, dominio management]
+    AOIF califica preliminarmente la calidad del management como **buena**, la asignación
+    de capital como **neutral** y el alineamiento de insiders como **moderado**. Sin
+    embargo, los inputs no incluyen evidencia detallada para respaldar esas evaluaciones:
+    faltan series históricas de retornos de capital, adquisiciones, inversión, remuneración,
+    propiedad de insiders y desempeño frente a objetivos.
 
 
-    La información disponible no identifica a los integrantes del equipo directivo
-    o del board, sus competencias, composición, independencia, estructura de remuneración
-    ni participación accionaria. Tampoco permite evaluar la evolución de las decisiones
-    de asignación de capital a lo largo del tiempo.
+    No se aportaron datos sobre composición, independencia, experiencia o estructura
+    de comités del board. Por tanto, la calidad de la asignación de capital y del
+    gobierno corporativo permanece **pendiente de verificación**.
 
 
     ## 5. Tesis de Inversión
 
 
-    **Caso alcista**
+    ### Caso alcista potencial
 
 
-    - COP proporciona exposición a una cartera global de exploración y producción
-    de hidrocarburos. La diversidad de activos y recursos podría aportar flexibilidad
-    operativa y reducir la dependencia de activos individuales, aunque no elimina
-    el riesgo de ciclo. [DDD, calidad de negocio]
+    1. **Exposición a recursos de hidrocarburos y a los precios de mercado.** Un entorno
+    favorable de precios podría elevar la generación de caja de una compañía E&P.
+    El impacto concreto depende de costos, volúmenes, cobertura y decisiones de inversión,
+    datos que no se suministraron.
 
-    - Los indicadores aportados por AOIF —crecimiento de ingresos de 12,54%, margen
-    operativo de 25,88% y ROIC de 14,46%— serían compatibles con una operación rentable
-    si se confirman su periodo, fuente y metodología. [AOIF, paso 2]
+    2. **Cartera descrita como diversificada.** La presencia mencionada de activos
+    en distintas geografías y tipos de recursos podría reducir la dependencia de activos
+    individuales. No hay datos comparables para medir cuánto diversifica realmente
+    la producción o el flujo de caja.
 
-    - DDD reporta FCF TTM de USD 11,11 mil millones y margen operativo TTM de 25%
-    a 2026-09-30, datos que, de ser comparables y verificables, respaldarían la capacidad
-    de generar caja. No se proporcionan los cálculos subyacentes ni una conciliación
-    con el FCF yield de AOIF. [DDD, dominio financiero; AOIF, paso 6]
+    3. **Escala y experiencia técnica.** AOIF identifica escala, diversidad de recursos
+    y experiencia como posibles ventajas competitivas. Califica a COP como líder,
+    pero el material no incluye comparaciones cuantitativas con pares como [[CVX]],
+    [[BP]] o [[OXY]].
 
-    - La culminación y puesta en marcha de proyectos de LNG en Asia Pacífico podría
-    ampliar la contribución de proyectos de desarrollo; su avance y rentabilidad no
-    están verificados en los materiales disponibles. [DDD, dominio catalizadores]
+    4. **Potencial de proyectos de LNG.** El perfil menciona proyectos en Asia-Pacífico;
+    su contribución dependerá de cronogramas, costos, permisos, puesta en marcha y
+    contratos. No se aportó evidencia primaria sobre su avance.
+
+    5. **Indicadores financieros favorables, pero no validados.** AOIF informa crecimiento
+    de ingresos de 12,54%, margen operativo de 25,88% y ROIC de 14,46%. Sin período
+    ni fuentes verificables, son señales por confirmar, no evidencia concluyente de
+    calidad sostenida.
 
 
-    La tesis activa que presenta DDD es, por tanto, la de una exposición cíclica a
-    hidrocarburos con potencial de generación de caja, condicionada a que producción,
-    costos, disciplina de capital y proyectos sostengan resultados a través del ciclo.
-    [DDD, tesis de inversión e integridad de tesis]
+    La tesis potencial es, por tanto, una exposición cíclica a una cartera de hidrocarburos
+    y a su capacidad de generar caja durante condiciones favorables. La información
+    recibida no permite demostrar que COP esté infravalorada ni establecer un valor
+    intrínseco.
 
 
     ## 6. Riesgos y Contra-Tesis
 
 
-    **Caso bajista y riesgos principales**
+    ### Riesgos principales
 
 
-    | Riesgo | Impacto / probabilidad indicados | Implicación |
+    | Riesgo | Evaluación indicada en los inputs | Posible efecto |
 
     |---|---|---|
 
-    | Caída sostenida de precios de petróleo y gas | Alto / media en DDD; alto / alta
-    en AOIF | Menores ingresos, márgenes, generación de caja, retornos de proyectos
-    y posible compresión de valoración. |
+    | Descenso sostenido de precios de petróleo, gas o LNG | DDD: impacto alto, probabilidad
+    media. AOIF: impacto alto, probabilidad alta para caída de petróleo y gas. | Menores
+    ingresos, márgenes, caja y valor económico de las reservas. |
 
-    | Interrupciones operativas, incidentes de seguridad o desempeño inferior al previsto
-    | Alto / media | Pérdida de producción, costos adicionales y posibles efectos
-    sobre permisos y reputación. |
+    | Volatilidad de producción, costos o infraestructura | AOIF: impacto alto, probabilidad
+    media. | Menores volúmenes o mayores costos y necesidades de capital. |
 
-    | Sobrecostos, retrasos o rentabilidad inferior en proyectos de desarrollo, incluidos
-    los de LNG | Medio / media | Menor contribución de crecimiento y posible deterioro
-    de retornos sobre el capital. |
+    | Ejecución de desarrollos y proyectos de LNG | DDD: impacto medio, probabilidad
+    media para ejecución, costos, permisos o cronograma. | Retrasos, sobrecostos o
+    menor retorno de inversión. |
 
-    | Exposición ESG, climática, regulatoria y de seguridad | Clasificada como «alto
-    riesgo» en DDD | Riesgo de emisiones, regulación, permisos, derrames y seguridad;
-    no se aportan métricas concretas de exposición o mitigación. |
-
-
-    Fuentes: AOIF, paso 5; DDD, dominios de riesgos y ESG. Las diferencias entre las
-    evaluaciones de probabilidad de caída de precios de DDD y AOIF reflejan valoraciones
-    cualitativas distintas, no una probabilidad cuantificada.
+    | Exposición ambiental y regulatoria | DDD la describe como riesgo general de
+    la actividad; calificación de riesgo ESG: medio. | Costos, restricciones operativas,
+    permisos, obligaciones ambientales y riesgos de transición. |
 
 
-    **Contra-tesis:** la diversificación de activos podría no compensar una caída
-    común de precios, mientras que los proyectos de crecimiento podrían requerir capital
-    sin generar los retornos previstos. Además, la falta de información sobre deuda,
-    liquidez, costos por activo y conversión de caja impide comprobar si COP podría
-    preservar retornos y flexibilidad durante una fase desfavorable del ciclo.
+    ### Contra-tesis
 
 
-    **Triggers de falsación de la tesis alcista**
+    La tesis alcista se debilitaría si COP no logra sostener volúmenes, costos y retornos
+    competitivos; si la generación de caja resulta insuficiente tras la inversión
+    necesaria; o si los proyectos requieren más capital o más tiempo del previsto.
+    También podría revisarse a la baja si el descenso de precios supera la resiliencia
+    de la cartera.
 
 
-    - Deterioro persistente de producción, costos unitarios o caja frente a lo necesario
-    para sostener inversiones y retornos.
-
-    - Evidencia de que los proyectos de desarrollo —incluidos los de LNG mencionados—
-    presentan retrasos, sobrecostos o retornos insuficientes.
-
-    - Deterioro material de la posición financiera una vez conocidos deuda neta, vencimientos,
-    liquidez y cobertura de intereses.
-
-    - Evidencia de que la caja reportada no se convierte en FCF sostenible después
-    del capex.
+    ### Triggers de falsación y seguimiento
 
 
-    Estos triggers son criterios de seguimiento; los materiales disponibles no confirman
-    que ya se hayan producido. [DDD, integridad de tesis; AOIF, puntos de monitoreo]
+    - Resultados que muestren deterioro persistente de producción, costos unitarios
+    o retornos de capital.
+
+    - Flujo de caja libre débil o negativo después de inversiones, una vez reconciliadas
+    las definiciones y períodos.
+
+    - Aumento de deuda neta o menor capacidad de cubrir compromisos financieros.
+
+    - Retrasos, sobrecostos o cambios de alcance materiales en los proyectos de LNG.
+
+    - Evidencia de que la diversificación descrita no reduce la exposición conjunta
+    a precios o a riesgos operativos correlacionados.
+
+
+    Los inputs no proporcionan umbrales cuantitativos verificables para estos triggers.
 
 
     ## 7. Catalizadores y Timeline
 
 
-    Las probabilidades siguientes son estimaciones de DDD, con nivel de confianza
-    bajo. No equivalen a resultados confirmados ni a pronósticos basados en una serie
-    de datos presentada en los materiales.
+    Las fechas siguientes reflejan únicamente los horizontes o cortes indicados en
+    los inputs; no son fechas confirmadas de eventos corporativos.
 
 
-    | Catalizador | Horizonte indicado | Probabilidad | Impacto potencial | Estado
-    y limitaciones |
+    | Catalizador | Horizonte indicado | Probabilidad indicada | Impacto | Estado
+    de evidencia |
 
     |---|---|---:|---|---|
 
-    | Precios del crudo sostenidos por encima de USD 85 por barril | Corto plazo |
-    45% | Alto | DDD lo mantiene vigente, pero no aporta una serie de precios que
-    confirme el cumplimiento. |
+    | Resultados que confirmen generación de caja y disciplina de capital con métricas
+    comparables | Medio plazo; sin fecha concreta | 40% | Medio | Probabilidad y evaluación
+    proceden de DDD; faltan métricas comparables y evidencia primaria. |
 
-    | Finalización exitosa y puesta en marcha de proyectos de LNG en Asia Pacífico
-    | Medio plazo | 35% | Medio | DDD no aporta estado de avance, calendario ni resultados
-    de los proyectos. |
+    | Precios del crudo sostenidos por encima de USD 85/barril | Corto plazo; sin
+    fecha concreta | 45% | Alto | Umbral propuesto en el historial de DDD; no se aportó
+    una serie de precios que confirme cumplimiento. |
 
-    | Evidencia de que producción y proyectos de crecimiento generan caja sostenible
-    sin deteriorar la disciplina de capital | Medio plazo | 40% | Medio | Catalizador
-    formulado por DDD; requiere datos de producción, capex, caja y retornos. |
+    | Finalización y puesta en marcha de proyectos de LNG en Asia-Pacífico | Sin fecha
+    concreta | 35% | No especificado | DDD no recibió datos nuevos de avance, cronograma
+    o puesta en marcha. |
 
 
-    Fuente: DDD, comparativa de catalizadores y sección de error de mercado. No se
-    proporciona una fecha concreta de anuncio o puesta en marcha para los proyectos.
+    Las probabilidades son estimaciones incluidas en el material de investigación,
+    no resultados de un modelo validado. DDD indica que las probabilidades de los
+    dos catalizadores con historial comparativo no cambiaron: 45% para el umbral de
+    crudo y 35% para LNG.
 
 
     ## 8. Marco de Valoración
 
 
-    La valoración debería usar métricas normalizadas a través del ciclo, dado el carácter
-    cíclico del negocio. Un análisis adecuado compararía flujo de caja libre y capacidad
-    de generación de caja bajo distintos supuestos de precios, producción, costos,
-    capex y retornos de proyectos. Los múltiplos PER y EV/EBITDA pueden servir como
-    referencias, pero no son concluyentes sin fecha, precio de referencia, metodología
-    y comparación homogénea. [AOIF, pasos 2 y 6; DDD, clasificación de oportunidad]
+    La valoración adecuada para una E&P debe considerar su sensibilidad al ciclo:
+    escenarios de precios de hidrocarburos, volúmenes, costos, inversiones, impuestos,
+    deuda y retornos de capital. Sería necesario contrastar flujos de caja normalizados
+    a través de distintos escenarios con una valoración de reservas y activos, evitando
+    extrapolar un único año favorable.
 
 
-    AOIF no estima un valor intrínseco independiente y califica el margen de seguridad
-    como insuficiente. DDD clasifica la valoración como «justa» y considera incierto
-    que el mercado esté cometiendo un error de valoración. [AOIF, paso 6; DDD, opinión
-    de valoración y error de mercado]
+    ### Referencias disponibles y límites
 
 
-    Como referencias de escenarios, DDD presenta objetivos de USD 122 en el caso bear
-    y USD 185 en el caso bull, con fecha de análisis 2026-12-02 y horizonte 2027-12-02.
-    El precio observado que DDD reporta es USD 140,00 al 2026-12-01. Los valores bear
-    y bull se basan en los límites inferior y superior observados del rango de objetivos
-    de analistas; no constituyen una valoración fundamental independiente ni incluyen
-    aquí las hipótesis detalladas que justifican esos extremos. [DDD, análisis de
-    escenarios y error de mercado]
+    - AOIF informa P/E de **14,65x** y EV/EBITDA de **5,94x**, sin fecha ni fuente
+    especificadas. Son referencias relativas, no valoraciones intrínsecas.
+
+    - AOIF informa FCF yield de **0**, pero no indica período o definición; no permite
+    inferir un rendimiento de caja utilizable.
+
+    - DDD registra una cotización de **USD 138,68** al **2026-12-31** y un objetivo
+    medio de **USD 154,31**. El rango de objetivos y la procedencia del consenso no
+    se detallan por completo en el input.
+
+    - DDD presenta un escenario a **2027-12-31** con anclas de objetivos de **USD
+    122** (bajista) y **USD 185** (alcista). El propio material aclara que los extremos
+    del rango de objetivos observados se usan como anclas y no constituyen una valoración
+    independiente.
 
 
-    **Sensibilidad cualitativa**
+    DDD califica la valoración como **justa** y la conclusión sobre posible error
+    de valoración como **incierta**. La diferencia entre cotización y objetivo medio,
+    por sí sola, no prueba infravaloración: los objetivos pueden tener supuestos,
+    dispersiones y calidad de evidencia distintos.
 
 
-    - **Precios de petróleo y gas:** principal variable de sensibilidad para ingresos,
-    márgenes, caja y valoración; una caída sostenida presionaría la tesis.
+    ### Sensibilidad que debe modelarse
 
-    - **Producción y costos unitarios:** determinan cuánto de un precio favorable
-    se convierte en caja y retornos.
 
-    - **Capex y ejecución de proyectos:** retrasos o sobrecostos reducirían los retornos
-    y podrían limitar la caja disponible.
+    1. Precios de petróleo y gas, incluidos escenarios sostenidos por debajo y por
+    encima del umbral de USD 85/barril mencionado en DDD.
 
-    - **Balance y costo financiero:** no es posible cuantificar su sensibilidad sin
-    deuda, vencimientos, liquidez y cobertura de intereses.
+    2. Producción, mezcla de productos, declinación y costos por activo o segmento.
+
+    3. Capex de mantenimiento y crecimiento, y fecha de entrada en operación de proyectos.
+
+    4. Deuda neta, liquidez y distribución de capital a accionistas.
+
+    5. Tasas de descuento y supuestos de largo plazo para reservas y activos.
+
+
+    No es posible calcular un valor intrínseco ni un margen de seguridad con la información
+    disponible. AOIF califica el margen de seguridad como **insuficiente** y deja
+    el valor intrínseco como **no determinable**.
 
 
     ## 9. Preguntas Abiertas y Agenda de Investigación
 
 
-    1. ¿Cuál es la deuda neta, el calendario de vencimientos, la liquidez disponible
-    y la cobertura de intereses a la fecha de análisis? [DDD, preguntas abiertas]
+    1. ¿Qué muestran los documentos primarios recientes sobre producción, reservas,
+    declinación, costos unitarios y vida económica de los principales activos?
 
-    2. ¿Cómo se distribuyen producción, reservas, costos de extracción y retornos
-    entre regiones, tipos de activo y productos? [DDD, preguntas abiertas]
+    2. ¿Qué proporción de ingresos, producción y caja corresponde a cada región y
+    producto? ¿Cómo se comporta cada área en diferentes precios?
 
-    3. ¿Qué periodos, fuentes y metodologías corresponden al crecimiento de ingresos,
-    margen operativo, ROIC, PER y EV/EBITDA reportados por AOIF?
+    3. ¿Cómo se comparan los costos, retornos sobre capital e intensidad de capital
+    de COP con pares como [[CVX]], [[BP]], [[OXY]] y [[EQNR]]?
 
-    4. ¿Cómo se reconcilian el FCF TTM de USD 11,11 mil millones reportado por DDD
-    y el FCF yield de cero indicado por AOIF?
+    4. ¿Cuál es la fuente, fecha, definición y período de las métricas AOIF de crecimiento
+    de ingresos, margen operativo, ROIC, P/E, EV/EBITDA y FCF yield?
 
-    5. ¿Cuáles son el flujo de caja operativo, el capex, las distribuciones a accionistas
-    y la conversión de beneficios en FCF durante varios puntos del ciclo?
+    5. ¿Cómo se reconcilia el FCF TTM de USD 11.110 millones atribuido a Stock Analysis
+    al 2026-09-30 con el FCF yield informado como 0?
 
-    6. ¿Cuál es el estado verificable, calendario, inversión pendiente y retorno esperado
-    de los proyectos de LNG en Asia Pacífico?
+    6. ¿Cuál es la deuda neta, el calendario de vencimientos, la liquidez disponible
+    y la sensibilidad financiera a distintos escenarios de precios?
 
-    7. ¿Qué incentivos y métricas de desempeño rigen la remuneración del management
-    y cómo han evolucionado las decisiones de asignación de capital?
+    7. ¿Qué planes de inversión y retornos de capital ha publicado COP, y qué evidencia
+    histórica existe sobre disciplina de capital a lo largo del ciclo?
 
-    8. ¿Qué información sobre board, independencia, competencias, propiedad de insiders
-    y transacciones de insiders permite evaluar el gobierno corporativo?
+    8. ¿Cuál es el estado de avance, presupuesto, cronograma, permisos y estructura
+    comercial de los proyectos de LNG en Asia-Pacífico?
 
-    9. ¿Qué métricas de emisiones, seguridad, permisos y exposición regulatoria permiten
-    precisar el riesgo ESG señalado por DDD?
+    9. ¿Qué evidencia respalda las evaluaciones de calidad del management, alineamiento
+    de insiders y gobierno corporativo?
 
-    10. ¿Qué supuestos y distribución de objetivos sustentan el consenso de analistas
-    citado por DDD y cómo se comparan con escenarios basados en caja y supuestos normalizados?
+    10. ¿Qué objetivos de emisiones y metano tiene COP, cómo se miden y qué riesgos
+    regulatorios o de transición podrían afectar sus activos?
 
+    11. ¿Cuál es la fuente y la fecha del consenso de objetivos utilizado por DDD,
+    cuál es el rango completo y qué supuestos contiene?
 
-    Hasta resolver estas preguntas, la evaluación de balance, valoración intrínseca,
-    retorno de proyectos y resiliencia a través del ciclo permanece incompleta.
+    12. ¿Qué métricas y umbrales medibles deberían activar una revisión de la tesis
+    ante deterioro operativo, financiero o de ejecución?
 
 
     ---
@@ -587,12 +620,12 @@ research_input_snapshot:
 
 
     - **Same Sector**: [[BKR|Baker Hughes Company]], [[BP|BP p.l.c.]], [[CVX|Chevron
-    Corporation]], [[E|Eni S.p.A.]], [[EQNR|Equinor ASA]], [[HAL|Halliburton Company]],
-    [[OXY|Occidental Petroleum Corporation]], [[PBR|Petróleo Brasileiro S.A. - Petrobras]],
-    [[PSX|Phillips 66]], [[SHEL|Shell plc]], [[SLB|SLB N.V.]], [[TS|Tenaris S.A.]],
-    [[TTE|TotalEnergies SE]], [[UGP|Ultrapar Participações S.A.]], [[VIST|Vista Energy,
-    S.A.B. de C.V.]], [[XOM|ExxonMobil Holdings Corporation]], [[YPF|YPF Sociedad
-    Anónima]]
+    Corporation]], [[E|Eni S.p.A.]], [[EQNR|Equinor ASA]], [[GLNG|Golar LNG Limited]],
+    [[HAL|Halliburton Company]], [[OXY|Occidental Petroleum Corporation]], [[PBR|Petróleo
+    Brasileiro S.A. - Petrobras]], [[PSX|Phillips 66]], [[SHEL|Shell plc]], [[SLB|SLB
+    N.V.]], [[TS|Tenaris S.A.]], [[TTE|TotalEnergies SE]], [[UGP|Ultrapar Participações
+    S.A.]], [[VIST|Vista Energy, S.A.B. de C.V.]], [[XOM|ExxonMobil Holdings Corporation]],
+    [[YPF|YPF Sociedad Anónima]]
 
     - **Same Industry**: [[OXY|Occidental Petroleum Corporation]], [[VIST|Vista Energy,
     S.A.B. de C.V.]]'
@@ -641,14 +674,14 @@ research_input_snapshot:
     "total_debt_history": ["stockanalysis.com"], "url": ["stockanalysis.com"], "volume_avg":
     ["stockanalysis.com"], "volume_history": ["yfinance"]}, "observations": {"fcf":
     {"currency": null, "non_comparable_reason": null, "non_comparable_values": {},
-    "observed_at": "2026-12-02T08:23:10.412377+00:00", "period_end_date": "2026-09-30",
+    "observed_at": "2026-12-31T18:20:36.906782+00:00", "period_end_date": "2026-09-30",
     "period_status": "SINGLE_SOURCE", "period_type": "TTM", "provider_period_end_timestamp":
     null, "selected_source": "stockanalysis.com", "source_metadata": {"stockanalysis.com":
     {"currency": null, "period_end_date": "2026-09-30", "period_type": "TTM", "source_url":
     "https://stockanalysis.com/stocks/COP/statistics/", "unit": "provider_financial_currency"}},
     "unit": "provider_financial_currency", "values": {"stockanalysis.com": 11110000000.0}},
     "operating_margin_pct": {"currency": null, "non_comparable_reason": "missing_period_unit_or_cutoff",
-    "non_comparable_values": {"yfinance": 25.877001999999997}, "observed_at": "2026-12-02T08:23:10.412377+00:00",
+    "non_comparable_values": {"yfinance": 25.877001999999997}, "observed_at": "2026-12-31T18:20:36.906782+00:00",
     "period_end_date": "2026-09-30", "period_status": "SINGLE_SOURCE", "period_type":
     "TTM", "provider_period_end_timestamp": null, "selected_source": "stockanalysis.com",
     "source_metadata": {"stockanalysis.com": {"currency": null, "period_end_date":
@@ -657,7 +690,7 @@ research_input_snapshot:
     "2026-09-30", "period_type": "PROVIDER_REPORTED_UNSPECIFIED", "unit": "percentage_points"}},
     "unit": "percentage_points", "values": {"stockanalysis.com": 25.88}}, "revenue_growth_pct":
     {"currency": null, "non_comparable_reason": "missing_period_unit_or_cutoff", "non_comparable_values":
-    {"yfinance": 29.299999999999997}, "observed_at": "2026-12-02T08:23:10.412377+00:00",
+    {"yfinance": 29.299999999999997}, "observed_at": "2026-12-31T18:20:36.906782+00:00",
     "period_end_date": "2026-09-30", "period_status": "SINGLE_SOURCE", "period_type":
     "TTM", "provider_period_end_timestamp": null, "selected_source": "stockanalysis.com",
     "source_metadata": {"stockanalysis.com": {"currency": null, "period_end_date":
@@ -665,7 +698,7 @@ research_input_snapshot:
     "unit": "percentage_points"}, "yfinance": {"currency": null, "period_end_date":
     "2026-09-30", "period_type": "PROVIDER_REPORTED_UNSPECIFIED", "unit": "percentage_points"}},
     "unit": "percentage_points", "values": {"stockanalysis.com": 12.54}}}, "observed_at":
-    "2026-12-02T08:23:10.412377+00:00", "period_end": "2026-09-30", "sources_used":
+    "2026-12-31T18:20:36.906782+00:00", "period_end": "2026-09-30", "sources_used":
     ["stockanalysis.com", "yfinance"]}'
   geography: ''
   insider_ownership: 0
@@ -826,14 +859,14 @@ research_input_snapshot:
         unit: null
     validated_metric_observations: {}
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    185.0, "low": 122.0, "mean": 152.7, "median": 152.7, "observed_at": "2026-12-02T08:22:49.104503-03:00",
-    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
-    "2026-12-02T08:22:49.104503-03:00", "observed_date": "2026-12-02", "target_price":
-    152.7, "url": "https://stockanalysis.com/stocks/cop/forecast/"}, {"as_of_date":
-    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T08:22:49.104503-03:00",
-    "observed_date": "2026-12-02", "target_price": 152.7037, "url": "https://finance.yahoo.com/quote/COP/"}]},
-    "current_quote": {"as_of_date": "2026-12-01", "currency": "USD", "price": 140.0,
-    "sources": [{"as_of_date": "2026-12-01", "name": "yfinance", "url": "https://finance.yahoo.com/quote/COP/"}]}}'
+    185.0, "low": 122.0, "mean": 154.31, "median": 154.31, "observed_at": "2026-12-31T18:13:04.533931-03:00",
+    "sources": [{"as_of_date": "2026-12-31", "name": "stockanalysis", "observed_at":
+    "2026-12-31T18:13:04.533931-03:00", "observed_date": "2026-12-31", "target_price":
+    154.31, "url": "https://stockanalysis.com/stocks/cop/forecast/"}, {"as_of_date":
+    "2026-12-31", "name": "yfinance", "observed_at": "2026-12-31T18:13:04.533931-03:00",
+    "observed_date": "2026-12-31", "target_price": 154.31033, "url": "https://finance.yahoo.com/quote/COP/"}]},
+    "current_quote": {"as_of_date": "2026-12-31", "currency": "USD", "price": 138.67999267578125,
+    "sources": [{"as_of_date": "2026-12-31", "name": "yfinance", "url": "https://finance.yahoo.com/quote/COP/"}]}}'
   sector: Energy
   ticker: COP
 research_trigger:
@@ -841,127 +874,126 @@ research_trigger:
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: e2defff8f00d42c923d664e3624f31ce52b6c1ab4c58a0ecff484700004cd708
+    sha256: 34ccb8a9685bed67b48c5229b89e088a4905cb8ffb9a3755632fed5a35a8ad54
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   trigger_type: monthly
-  triggered_at: '2026-12-02T08:24:52.111207-03:00'
+  triggered_at: '2026-12-31T18:15:16.508100-03:00'
 resumen_ejecutivo: ''
 risk_flags:
-- assessment_note: Observación para Assessment, no decisión de inversión.
-  metric: current_ratio
-  observation: 1.52x al 2026-09-30; no está por debajo del umbral configurado.
+- metric: current_ratio
+  observation: 1.52 al 2026-09-30; el valor reportado no está por debajo del umbral.
   source:
-    name: StockAnalysis
+    name: stockanalysis.com
     url: https://stockanalysis.com/stocks/COP/statistics/
   threshold: below 0.5
-- assessment_note: No se puede determinar si se supera el umbral.
-  metric: dilution_yoy_pct
-  observation: No disponible; no hay serie comparable de acciones ni URL permitida
-    para validar el ratio.
-  threshold: above 10%
-- assessment_note: Requiere verificación del dato y de los intereses utilizados.
-  metric: interest_coverage
-  observation: La fuente reporta 0 al 2026-09-30, pero el paquete no aclara su significado;
-    no se interpreta como cobertura económica validada.
+- metric: dilution_yoy_pct
+  observation: 'No evaluable: ratio unavailable por falta de serie comparable y URL
+    admitida para citarlo.'
+  source: null
+  threshold: above 10 percent
+- metric: interest_coverage
+  observation: El campo reporta 0 al 2026-09-30, pero falta evidencia verificable
+    de inputs compatibles para validar la cobertura; tratar como dato pendiente de
+    comprobación.
   source:
-    name: StockAnalysis
+    name: stockanalysis.com
     url: https://stockanalysis.com/stocks/COP/statistics/
   threshold: below 2.0x
-- assessment_note: El umbral se refiere a runway cuando FCF es negativo.
-  metric: negative_fcf_runway_months
-  observation: No aplica al FCF positivo reportado para TTM terminado 2026-09-30.
+- metric: negative_fcf_runway_months
+  observation: No aplica al FCF TTM positivo reportado al 2026-09-30; no se calcula
+    runway de quema de caja.
+  source:
+    name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/COP/statistics/
   threshold: below 12 months
-- assessment_note: No se puede determinar si se supera el umbral.
-  metric: net_debt_ebitda
-  observation: No disponible como ratio validado; las observaciones de deuda, net
-    cash y EBITDA no cuentan con URL admisible en trusted_source_urls.
+- metric: net_debt_ebitda
+  observation: 'No evaluable como ratio: unavailable por ausencia de URL admitida
+    para citarlo; deuda neta reportada negativa en efectivo neto de USD 13.333 mil
+    millones al 2026-09-30.'
+  source:
+    name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/COP/statistics/
   threshold: above 4.0x
-- assessment_note: No se puede determinar si se supera el umbral.
-  metric: share_count_cagr_3y_pct
-  observation: No disponible; no hay historia de acciones suficiente y comparable
-    ni URL permitida para validar el ratio.
-  threshold: above 5%
+- metric: share_count_cagr_3y_pct
+  observation: 'No evaluable: el paquete no aporta una serie histórica comparable
+    de acciones para tres años.'
+  source: null
+  threshold: above 5 percent
 scenario_analysis:
-  as_of_date: '2026-12-02'
+  as_of_date: '2026-12-31'
   currency: USD
-  horizon_date: '2027-12-02'
+  horizon_date: '2027-12-31'
   scenarios:
   - falsifiers:
-    - Una fuente verificable que muestre que el rango de objetivos dejó de ser comparable
-      o vigente.
-    - Resultados operativos y financieros posteriores que permitan sustentar una valoración
-      distinta mediante un método identificable.
+    - Un objetivo de analistas actualizado que invalide el rango observado.
+    - Previsiones operativas fechadas y verificables que permitan justificar una valoración
+      distinta.
     id: BEAR
     key_assumptions:
-    - El precio objetivo bajo reportado es una referencia de mercado comparable en
-      USD, no una estimación propia.
-    - No se dispone de supuestos fechados de producción, precios de hidrocarburos
-      o inversión para explicar el objetivo.
-    rationale: 'Ancla observada: extremo bajo del rango de objetivos de analistas.
-      Representa el resultado más débil de las dos anclas disponibles; la evidencia
-      no permite atribuirlo a un supuesto operativo específico ni presentarlo como
-      valoración intrínseca.'
+    - Se usa el objetivo bajo de analistas observado al 2026-12-31 como ancla.
+    - No se presume un resultado operativo futuro ni se extrapola el FCF TTM.
+    rationale: Ancla en el extremo bajo observado del rango de objetivos de analistas,
+      no valoración intrínseca propia. Es el resultado adverso de mercado dentro del
+      rango informado; la evidencia no permite atribuirlo a una previsión operativa
+      específica.
     sources:
-    - as_of_date: '2026-12-02'
-      name: StockAnalysis
+    - as_of_date: '2026-12-31'
+      name: stockanalysis
       url: https://stockanalysis.com/stocks/cop/forecast/
-    target_price: 122.0
+    target_price: 122
   - falsifiers:
-    - Una fuente verificable que muestre que el rango de objetivos dejó de ser comparable
-      o vigente.
-    - Resultados operativos y financieros posteriores que permitan sustentar una valoración
-      distinta mediante un método identificable.
+    - Un objetivo de analistas actualizado que invalide el rango observado.
+    - Previsiones operativas fechadas y verificables que contradigan esta ancla.
     id: BULL
     key_assumptions:
-    - El precio objetivo alto reportado es una referencia de mercado comparable en
-      USD, no una estimación propia.
-    - La evidencia financiera disponible no permite verificar qué supuestos operativos
-      o de valoración sostienen ese extremo.
-    rationale: 'Ancla observada: extremo alto del rango de objetivos de analistas.
-      Es el resultado más alto de las dos anclas disponibles, no una valoración intrínseca
-      ni una afirmación de que el mercado alcanzará ese precio.'
+    - Se usa el objetivo alto de analistas observado al 2026-12-31 como ancla.
+    - No se presume crecimiento, precios de materias primas ni ejecución futura.
+    rationale: Ancla en el extremo alto observado del rango de objetivos de analistas,
+      no valoración intrínseca propia. Es el resultado favorable de mercado dentro
+      del rango informado; el paquete no aporta supuestos operativos que expliquen
+      o validen ese extremo.
     sources:
-    - as_of_date: '2026-12-02'
-      name: StockAnalysis
+    - as_of_date: '2026-12-31'
+      name: stockanalysis
       url: https://stockanalysis.com/stocks/cop/forecast/
-    target_price: 185.0
+    target_price: 185
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 55
+score_general: 48
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-12-02T08:22:49.104503-03:00'
+  calculado_at: '2026-12-31T18:13:04.533931-03:00'
   fuentes:
-    stockanalysis: 152.7
-    yfinance: 152.7037
-  mediana: 152.7
+    stockanalysis: 154.31
+    yfinance: 154.31033
+  mediana: 154.31
   n_fuentes: 2
-  promedio: 152.7
+  promedio: 154.31
   source_references:
-  - as_of_date: '2026-12-02'
+  - as_of_date: '2026-12-31'
     name: stockanalysis
-    observed_at: '2026-12-02T08:22:49.104503-03:00'
-    observed_date: '2026-12-02'
-    target_price: 152.7
+    observed_at: '2026-12-31T18:13:04.533931-03:00'
+    observed_date: '2026-12-31'
+    target_price: 154.31
     url: https://stockanalysis.com/stocks/cop/forecast/
-  - as_of_date: '2026-12-02'
+  - as_of_date: '2026-12-31'
     name: yfinance
-    observed_at: '2026-12-02T08:22:49.104503-03:00'
-    observed_date: '2026-12-02'
-    target_price: 152.7037
+    observed_at: '2026-12-31T18:13:04.533931-03:00'
+    observed_date: '2026-12-31'
+    target_price: 154.31033
     url: https://finance.yahoo.com/quote/COP/
   target_high: 185.0
   target_low: 122.0
 tesis_inversion: COP explora, produce, transporta y comercializa petróleo crudo, bitumen,
-  gas natural, LNG y líquidos de gas natural, con activos en cinco segmentos geográficos.
-  La evidencia financiera reporta FCF TTM de USD 11.114 millones y margen bruto TTM
-  de 49,01% al 2026-09-30; sin información de producción, inversión, reservas, precios
-  realizados o retornos sobre capital, no se puede establecer cuánto crecimiento proviene
-  de reinversión ni su rentabilidad incremental. La cotización subió 55,4066% en los
-  doce meses terminados el 2026-12-01, pero ese dato de mercado no prueba crecimiento
-  fundamental ni ventaja competitiva duradera.
+  gas natural, LNG y líquidos de gas natural, con operaciones en cinco segmentos y
+  activos en varias regiones. La evidencia disponible muestra FCF TTM positivo de
+  USD 11.11 mil millones y margen bruto TTM de 49.01% al 2026-09-30, pero no incluye
+  datos suficientes para medir reinversión, retornos incrementales sobre capital,
+  penetración de mercado, ventajas competitivas sostenibles o asignación de capital.
+  La tesis queda sin validar hasta contar con información operativa, histórica comparable
+  y fuentes verificables para los ratios requeridos.
 ticker: COP
 version: '3.0'

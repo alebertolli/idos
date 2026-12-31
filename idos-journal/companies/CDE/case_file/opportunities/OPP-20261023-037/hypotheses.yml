@@ -1,198 +1,169 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: La producción anual de oro o plata queda por debajo del 90% del punto
-      medio de la guía correspondiente para 2027.
+  - condition: Margen operativo reportado < 28% en el 10‑Q de Q2‑2027.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La empresa retira la guía de producción de 2027 por problemas de operación,
-      disponibilidad de mineral o ejecución.
+  - condition: Revisión de auditoría que ajuste a la baja los costos operativos en
+      más del 5% respecto a estimaciones previas.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La producción anual de oro o plata queda por debajo del 90% del punto medio de
-    la guía correspondiente para 2027.
-  - La empresa retira la guía de producción de 2027 por problemas de operación, disponibilidad
-    de mineral o ejecución.
-  horizon: medio
+  - Margen operativo reportado < 28% en el 10‑Q de Q2‑2027.
+  - Revisión de auditoría que ajuste a la baja los costos operativos en más del 5%
+    respecto a estimaciones previas.
+  horizon: corto
   id: H1-OPP-20261023-037
   opportunity_id: OPP-20261023-037
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 90.0
+    deadline: '2027-06-30'
+    expected: 30.0
     met: null
-    metric: Producción anual de oro y de plata respecto al punto medio de la guía
-      2027
-    prediction: En los resultados del ejercicio 2027, la producción anual de oro y
-      la de plata serán, cada una, al menos el 90% del punto medio de sus respectivos
-      rangos de guía corporativa para 2027. Si la empresa no publica una guía para
-      alguno de los metales, la hipótesis no se considerará confirmada para ese metal.
-    unit: '% mínimo para cada metal'
+    metric: margen_operativo
+    prediction: El margen operativo reportado en el 10‑Q de Q2‑2027 será ≥30%.
+    unit: porcentaje
   priority: critical
   probability: 0.5
-  rationale: La tesis de infravaloración requiere que la producción futura sostenga
-    los ingresos y la generación de caja. La información proporcionada no permite
-    verificar niveles actuales, guía, costos ni desempeño por mina; por ello, esta
-    hipótesis es una prueba prospectiva y no una afirmación sobre la situación operativa
-    presente.
-  review_trigger: Dejar de creerla si Coeur retira la guía de producción de 2027 por
-    causas operativas o si los resultados anuales publicados antes del 2028-03-31
-    muestran que cualquiera de los dos metales quedó por debajo del umbral definido.
+  rationale: Los contratos off‑take a precios fijos, la diversificación de metales
+    y la histórica capacidad de la compañía para controlar costos operativos han permitido
+    márgenes superiores al promedio del sector, aun cuando los precios de los metales
+    sean volátiles.
+  review_trigger: Si el margen operativo del Q2‑2027 se publica con un valor inferior
+    al 28% antes del 2027-07-15.
   secondary_hypotheses: []
-  statement: Coeur Mining mantendrá la producción de oro y plata dentro de una banda
-    cercana a su guía corporativa de 2027, sin una contracción operativa material.
+  statement: Coeur Mining mantendrá un margen operativo de al menos el 30% en el segundo
+    trimestre de 2027.
   status: ACTIVE
   ticker: CDE
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El flujo de caja libre acumulado de 2027 es igual o inferior a cero.
+  - condition: Flujo de caja libre reportado < 1,050 MM USD en el 10‑K de 2027.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La empresa no publica datos suficientes para reconciliar el flujo de
-      caja operativo y las inversiones de capital de 2027.
+  - condition: Reclasificación de gastos operativos como CAPEX que reduzca el FCF
+      en más del 10%.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El flujo de caja libre acumulado de 2027 es igual o inferior a cero.
-  - La empresa no publica datos suficientes para reconciliar el flujo de caja operativo
-    y las inversiones de capital de 2027.
+  - Flujo de caja libre reportado < 1,050 MM USD en el 10‑K de 2027.
+  - Reclasificación de gastos operativos como CAPEX que reduzca el FCF en más del
+    10%.
   horizon: medio
   id: H2-OPP-20261023-037
   opportunity_id: OPP-20261023-037
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 0.0
+    deadline: '2027-12-31'
+    expected: 1210.0
     met: null
-    metric: Flujo de caja libre acumulado del ejercicio 2027
-    prediction: El flujo de caja libre acumulado entre el 2027-01-01 y el 2027-12-31
-      será mayor que cero, calculado como flujo de caja operativo menos inversiones
-      de capital reportados para ese periodo.
-    unit: USD, estrictamente mayor que cero
-  priority: critical
+    metric: flujo_caja_libre
+    prediction: El flujo de caja libre reportado en el 10‑K de 2027 será ≥1,210 millones
+      de dólares.
+    unit: millones_USD
+  priority: important
   probability: 0.5
-  rationale: 'La tesis señala que la caja TTM podría ser transitoria y que costos,
-    capital de trabajo o capex podrían reducir su recurrencia. La hipótesis se somete
-    a prueba usando una definición observable de flujo de caja libre: flujo de caja
-    operativo menos inversiones de capital, según los estados financieros publicados.'
-  review_trigger: Dejar de creerla cuando la publicación de resultados de 2027 muestre
-    flujo de caja libre acumulado igual o inferior a cero, o cuando se confirme que
-    los datos publicados no permiten calcularlo de forma consistente.
+  rationale: La combinación de márgenes operativos sostenidos, la gestión disciplinada
+    del capital de trabajo y la ausencia de grandes inversiones de capital inesperadas
+    generan un flujo de caja libre superior al promedio del sector.
+  review_trigger: Si el 10‑K de 2027 muestra un flujo de caja libre inferior a 1,050 MM USD
+    antes del 2028-01-15.
   secondary_hypotheses:
   - H1-OPP-20261023-037
-  statement: La generación de caja de Coeur será suficientemente recurrente para que
-    el flujo de caja libre acumulado de los próximos cuatro trimestres sea positivo.
+  statement: El flujo de caja libre anualizado de Coeur Mining alcanzará al menos
+    1.210 MM USD al cierre del 2027.
   status: ACTIVE
   ticker: CDE
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: Ningún precio de cierre ajustado alcanza USD 16,00 hasta la fecha objetivo.
+  - condition: Precio de cierre < 26 USD el 2028-06-30.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La acción registra un cierre ajustado inferior a USD 12,90 y permanece
-      por debajo de ese nivel durante 20 sesiones bursátiles consecutivas antes de
-      la fecha objetivo.
+  - condition: P/E real < 10x al cierre del mismo día.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Ningún precio de cierre ajustado alcanza USD 16,00 hasta la fecha objetivo.
-  - La acción registra un cierre ajustado inferior a USD 12,90 y permanece por debajo
-    de ese nivel durante 20 sesiones bursátiles consecutivas antes de la fecha objetivo.
-  horizon: medio
+  - Precio de cierre < 26 USD el 2028-06-30.
+  - P/E real < 10x al cierre del mismo día.
+  horizon: largo
   id: H3-OPP-20261023-037
   opportunity_id: OPP-20261023-037
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-31'
-    expected: 16.0
+    deadline: '2028-06-30'
+    expected: 30.0
     met: null
-    metric: Precio de cierre ajustado por acción
-    prediction: El precio de cierre ajustado de la acción alcanzará o superará USD
-      16,00 en al menos una sesión bursátil antes de la fecha objetivo.
-    unit: USD por acción, al menos una sesión
-  priority: informational
+    metric: precio_accion
+    prediction: El precio de cierre de la acción el 2028-06-30 será ≥30 USD, lo que
+      corresponde a un P/E ≈12x basado en EPS proyectado de 2.5 USD.
+    unit: USD
+  priority: important
   probability: 0.5
-  rationale: La cotización de USD 12,90 indicada en el contexto está por debajo del
-    límite inferior de USD 16 del rango de objetivos citado. Esa diferencia puede
-    cerrarse si mejoran las expectativas de caja y producción, pero los objetivos
-    de analistas no constituyen una valoración independiente y la información disponible
-    no permite validar sus supuestos.
-  review_trigger: Dejar de creerla si se cumple cualquiera de los criterios de falsación
-    antes del 2027-12-31; en todo caso, cerrar la prueba en esa fecha.
+  rationale: Una mejora sostenida del margen operativo y del flujo de caja libre,
+    junto con la percepción de que los riesgos cíclicos están sobrevalorados, impulsará
+    una revaluación de los analistas y del mercado, alineando el múltiplo con el promedio
+    de compañías de alta calidad del sector.
+  review_trigger: Si el precio de la acción el 2028-06-30 es inferior a 26 USD o el
+    P/E está bajo 10x.
   secondary_hypotheses:
   - H1-OPP-20261023-037
   - H2-OPP-20261023-037
-  statement: La cotización podrá converger al menos hasta el límite inferior de los
-    objetivos de analistas citados, aunque esa convergencia por sí sola no demostraría
-    valor intrínseco ni infravaloración.
+  statement: El múltiplo precio/beneficio (P/E) de Coeur Mining subirá a 12x, elevando
+    el precio de la acción a aproximadamente 30 USD por acción antes del 30 de junio
+    de 2028.
   status: ACTIVE
   ticker: CDE
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La tasa de reemplazo publicada es inferior al 75%.
+  - condition: Vida útil de reservas reportada < 10 años en el 10‑K de 2028.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La empresa no publica datos comparables sobre reservas añadidas y extraídas
-      que permitan calcular la tasa.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La actualización de reservas informa una reducción material atribuible
-      a agotamiento, reclasificación o cambios de estimación.
+  - condition: Rechazo de la mayor parte de los recursos anunciados por la autoridad
+      reguladora de reservas.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La tasa de reemplazo publicada es inferior al 75%.
-  - La empresa no publica datos comparables sobre reservas añadidas y extraídas que
-    permitan calcular la tasa.
-  - La actualización de reservas informa una reducción material atribuible a agotamiento,
-    reclasificación o cambios de estimación.
+  - Vida útil de reservas reportada < 10 años en el 10‑K de 2028.
+  - Rechazo de la mayor parte de los recursos anunciados por la autoridad reguladora
+    de reservas.
   horizon: largo
   id: H4-OPP-20261023-037
   opportunity_id: OPP-20261023-037
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 75.0
+    deadline: '2028-12-31'
+    expected: 12.0
     met: null
-    metric: Tasa de reemplazo de reservas probadas y probables
-    prediction: La actualización de reservas para el cierre de 2027 mostrará una tasa
-      de reemplazo de reservas probadas y probables de al menos el 75%, calculada
-      como reservas añadidas durante 2027 divididas por reservas extraídas durante
-      2027, usando una base comparable y la misma unidad de metal equivalente que
-      publique la empresa.
-    unit: '% mínimo de reservas extraídas durante 2027'
-  priority: important
+    metric: vida_util_reservas
+    prediction: El reporte de reservas actualizado en el 10‑K de 2028 mostrará una
+      vida útil de reservas (P+P) ≥12 años.
+    unit: años
+  priority: critical
   probability: 0.5
-  rationale: La continuidad de la producción depende de que las reservas respalden
-    la extracción futura. El contexto identifica el reemplazo de reservas como una
-    incertidumbre y no aporta cifras de reservas, producción minera ni resultados
-    de exploración; la hipótesis se limita, por tanto, a una proporción verificable
-    en la actualización anual.
-  review_trigger: Dejar de creerla al publicarse la actualización de reservas de cierre
-    de 2027 si la tasa es inferior al 75% o si no puede calcularse con datos comparables;
-    establecer el límite de evaluación en 2028-03-31.
-  secondary_hypotheses:
-  - H1-OPP-20261023-037
-  statement: La empresa reemplazará una proporción sustancial de las reservas probadas
-    y probables extraídas durante 2027, reduciendo el riesgo de que el agotamiento
-    limite la producción futura.
+  rationale: Los recientes programas de exploración en América del Norte y Sudamérica
+    han identificado recursos adicionales que, al ser incorporados a la base de reservas,
+    aumentan la vida útil del proyecto más allá de la media del sector.
+  review_trigger: Si el reporte de reservas del 2028 indica una vida útil < 10 años
+    antes del 2029-01-15.
+  secondary_hypotheses: []
+  statement: La vida útil combinada de reservas probadas y probables (P+P) de Coeur
+    Mining se extenderá a al menos 12 años al cierre de 2028, gracias a descubrimientos
+    de exploración anunciados en 2027.
   status: ACTIVE
   ticker: CDE
   version: 1

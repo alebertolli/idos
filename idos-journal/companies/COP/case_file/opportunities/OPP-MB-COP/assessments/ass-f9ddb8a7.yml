@@ -1,0 +1,43 @@
+confidence: LOW
+engine: ResearchWorker
+findings:
+- 'Classification: Research requerido'
+- 'Market error: No se puede validar un error de valoración: el rango de analistas
+  aporta referencias de mercado, pero faltan estimaciones operativas y un método de
+  valoración con inputs fechados.'
+- 'Thesis: COP explora, produce, transporta y comercializa petróleo crudo, bitumen,
+  gas natural, LNG y líquidos de gas natural, con operaciones en cinco segmentos y
+  activos en varias regiones. La evidencia dispo'
+generated_at: '2026-12-31T18:16:31.262347-03:00'
+id: ass-f9ddb8a7
+recommendation: REVIEW
+risks:
+- evidencia: La descripción del negocio incluye producción y comercialización de petróleo,
+    gas y LNG; el paquete no aporta sensibilidades de resultados a precios de materias
+    primas.
+  fuentes:
+  - name: Resumen financiero de contexto
+    url: https://stockanalysis.com/stocks/COP/statistics/
+  riesgo: Exposición a materias primas y resultados cíclicos.
+- evidencia: El efectivo neto reportado es negativo en USD 13.333 mil millones al
+    2026-09-30; el paquete no permite validar el ratio deuda neta/EBITDA con una URL
+    admitida para ratios.
+  fuentes:
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/COP/statistics/
+  riesgo: Apalancamiento neto observado.
+- evidencia: El campo de cobertura de intereses figura como 0 al 2026-09-30, pero
+    no se proporcionan EBIT e interés pagado como inputs conciliables para comprobar
+    ese valor.
+  fuentes:
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/COP/statistics/
+  riesgo: La cobertura de intereses reportada requiere verificación.
+- evidencia: El resumen describe segmentos y tipos de activos, pero no aporta producción
+    por activo, costos, reservas o calendario de inversiones.
+  fuentes: []
+  riesgo: La evidencia no permite evaluar concentración, costos de producción ni riesgo
+    de ejecución de proyectos.
+score: 48
+status: COMPLETED
+version: '3.0'
