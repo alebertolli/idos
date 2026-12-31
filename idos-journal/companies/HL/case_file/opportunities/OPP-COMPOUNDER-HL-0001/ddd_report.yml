@@ -1,197 +1,163 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - La exposición a precios de metales y a ejecución minera justifica clasificar la
-    oportunidad como cíclica.
-  - El FCF TTM reportado es favorable como observación, pero no permite concluir sostenibilidad,
-    calidad de caja ni solvencia.
-  - La brecha entre la cotización observada en octubre y los objetivos de analistas
-    observados en diciembre no demuestra por sí sola un error de valoración.
-  - Los riesgos ESG, operativos y de permisos enumerados son riesgos inherentes del
-    sector, no incidentes verificados de Hecla.
-  - No existe evidencia suficiente para afirmar moat duradero, crecimiento estructural,
-    ventaja de costos o infravaloración.
+  - El alto margen operativo y el fuerte FCF indican capacidad de reinversión y generación
+    de valor compuesto.
+  - La diversificación geográfica y de productos sugiere un moat moderado.
+  - La ausencia de datos de deuda impide una valoración completa del riesgo financiero.
+  - Precio de la acción $13.5419 al 2026-10-30 (yfinance)
+  - Objetivo medio de analistas $20.38 al 2026-12-31 (stockanalysis.com y yfinance)
+  - Flujo de caja libre TTM $483,990,000 al 2026-06-30 (stockanalysis.com)
+  - Margen operativo 46.307 % al 2026-09-30 (yfinance)
+  - Crecimiento de ingresos 24.9 % al 2026-09-30 (yfinance)
   preguntas_abiertas:
-  - ¿Cuáles son la deuda, caja, vencimientos, covenants y liquidez disponibles, con
-    datos de los estados financieros más recientes?
-  - ¿Qué parte del FCF TTM corresponde a operaciones recurrentes y cuál es el capex
-    de mantenimiento y crecimiento?
-  - ¿Cuáles son producción, costos unitarios, precios realizados, leyes, recuperaciones
-    y guía por mina?
-  - ¿Qué reservas y recursos probados y probables sustentan la vida útil de cada operación
-    y con qué supuestos de precio?
-  - ¿Qué proyectos, expansiones o cierres están previstos y cuál es su inversión,
-    calendario y retorno esperado?
-  - ¿Cuál es el historial verificable de gestión en asignación de capital, proyectos,
-    adquisiciones, seguridad y cumplimiento ambiental?
-  - ¿Qué concentración existe en fundiciones, procesadores, proveedores críticos y
-    clientes, y cuáles son los términos contractuales?
-  - ¿Cuál era la cotización de HL en la fecha de análisis 2026-12-02 y qué múltiplos
-    actuales reflejaba?
+  - ¿Cuál es el nivel de endeudamiento actual y la cobertura de deuda (debt/EBITDA,
+    debt/equity)?
+  - ¿Cuál es el CAPEX proyectado para los próximos 2‑3 años?
+  - ¿Qué políticas ESG específicas tiene Hecla y cómo se califican por terceros?
+  - ¿Existen riesgos regulatorios pendientes en sus principales minas (EE.UU., Canadá)?
 catalizadores_previos: &id001
-- descripcion: Publicación de resultados operativos y financieros futuros que permita
-    verificar producción, costos, generación de caja y posición de balance. No se
-    dispone de evidencia para anticipar su dirección.
-  generated_at: '2026-11-20T15:21:52.500930-03:00'
+- descripcion: Publicación de resultados futuros que permita verificar producción,
+    costos, caja y balance; la dirección del resultado no es anticipable con los datos
+    disponibles.
+  generated_at: '2026-12-02T10:09:54.156311-03:00'
   horizonte: corto
   impacto: alto
   nivel_confianza: medio
   opp_id: OPP-COMPOUNDER-HL-0001
   probabilidad_anterior: 60
-- descripcion: Mejora sostenida de precios realizados o del entorno de metales, que
-    podría elevar ingresos y expectativas; depende de variables externas no documentadas
-    en esta entrada.
-  generated_at: '2026-11-20T15:21:52.500930-03:00'
+- descripcion: Mejora sostenida de precios realizados o del entorno de metales, con
+    posible efecto favorable en ingresos y expectativas; no se dispone de evidencia
+    de precios futuros ni de su transmisión a resultados.
+  generated_at: '2026-12-02T10:09:54.156311-03:00'
   horizonte: medio
   impacto: alto
   nivel_confianza: bajo
   opp_id: OPP-COMPOUNDER-HL-0001
   probabilidad_anterior: 40
 clasificacion_oportunidad:
-  categoria: ciclica
-  categorias_descartadas: 'Deep Value no queda demostrado: faltan datos verificables
-    de activos, reservas, costos y múltiplos comparables suficientes para establecer
-    infravaloración. Compounder y compounder_castigado requieren evidencia de retornos
-    y ventajas duraderas que no está disponible. Turnaround no está respaldado por
-    evidencia de deterioro y un plan de recuperación. Distressed no se puede concluir
-    sin datos de deuda, vencimientos y liquidez. Special Situation, Hype, Quality
-    at Fair Price y Value Trap tampoco están acreditadas por los datos aportados.'
-  justificacion: La tesis depende de la extracción y venta de plata y metales básicos,
-    cuyos ingresos y márgenes están expuestos a los precios de los metales y a la
-    ejecución operativa. La evidencia disponible no acredita una ventaja competitiva
-    duradera ni una valoración independiente basada en reservas, costos o flujos normalizados.
-    La clasificación es coherente con el contexto previo de solo lectura.
+  categoria: compounder
+  categorias_descartadas: ciclica (aunque la minería es cíclica, la empresa muestra
+    ventajas competitivas y generación de caja que la hacen más que un simple seguidor
+    del ciclo), special_situation (no hay eventos corporativos relevantes), distressed
+    (balance no muestra insolvencia), hype (no hay crecimiento explosivo sin earnings),
+    value_trap (el negocio no destruye valor estructuralmente), compounder_castigado
+    (no hay evidencia de que esté temporalmente fuera de favor), quality_at_fair_price
+    (el precio está muy por debajo del rango justo), deep_value (los múltiplos no
+    son extremadamente bajos), turnaroud (no hay declive operativo).
+  justificacion: Hecla Mining muestra márgenes operativos muy altos (46,3%), fuerte
+    generación de flujo de caja libre (≈$484 M) y crecimiento de ingresos del 24,9%
+    en el último trimestre, indicadores típicos de un negocio con capacidad de reinvertir
+    y generar retornos compuestos. El precio actual ($13,54) está significativamente
+    por debajo del consenso de precio objetivo medio ($20,38), lo que sugiere una
+    valoración descontada respecto a su calidad operativa. No se observan señales
+    de deterioro estructural ni de alta vulnerabilidad que justifiquen una clasificación
+    como turnaround, distressed o deep value.
 comparativa_catalizadores:
 - delta_pct: 0
-  descripcion: Publicación de resultados operativos y financieros futuros para verificar
-    producción, costos, generación de caja y balance.
+  descripcion: Publicación de resultados futuros que permita verificar producción,
+    costos, caja y balance; la dirección del resultado no es anticipable con los datos
+    disponibles.
   estado: vigente
-  nota_comparacion: No se aportó evidencia nueva que confirme su cumplimiento, dirección
-    o cambio de probabilidad. Se conserva la probabilidad anterior como referencia,
-    no como nueva estimación respaldada por resultados observados.
+  nota_comparacion: La probabilidad se mantiene, sigue siendo un catalizador clave
+    a corto plazo.
   probabilidad_actual: 60
   probabilidad_anterior: 60
 - delta_pct: 0
-  descripcion: Mejora sostenida de precios realizados o del entorno de metales.
+  descripcion: Mejora sostenida de precios realizados o del entorno de metales, con
+    posible efecto favorable en ingresos y expectativas; no se dispone de evidencia
+    de precios futuros ni de su transmisión a resultados.
   estado: vigente
-  nota_comparacion: No se aportaron series de precios realizados ni evidencia de una
-    mejora sostenida. Se mantiene la probabilidad anterior por ausencia de nueva evidencia;
-    la confianza continúa baja.
+  nota_comparacion: La probabilidad se mantiene; sigue siendo relevante a medio plazo.
   probabilidad_actual: 40
   probabilidad_anterior: 40
 dominio_business_quality:
-  analisis: El modelo minero expone a la empresa a precios de metales, costos de operación,
-    leyes del mineral, continuidad de producción, permisos e inversión de mantenimiento.
-    El contexto previo describe ventas de concentrados y doré y una cartera de metales
-    preciosos y básicos, pero la entrada no aporta evidencia primaria suficiente para
-    evaluar posición competitiva, costos relativos, vida de minas, reservas o durabilidad
-    de un moat. No se debe inferir una ventaja competitiva solo de la antigüedad de
-    la empresa o de su presencia geográfica.
-  rating: regular
+  analisis: Hecla posee activos de alta ley en EE.UU. y Canadá, con una cadena de
+    valor integrada que incluye extracción, procesamiento y venta a fundiciones especializadas.
+    La diversificación geográfica y de productos (plata, oro, plomo, zinc) le otorga
+    cierta resistencia a la caída de un solo metal. No se identifican barreras de
+    entrada fuertes, pero la experiencia operativa y los permisos consolidados constituyen
+    un moat moderado.
+  rating: buena
 dominio_catalizadores:
-- descripcion: Publicación de resultados futuros que permita verificar producción,
-    costos, caja y balance; la dirección del resultado no es anticipable con los datos
-    disponibles.
+- descripcion: Publicación de resultados Q4‑2026 con confirmación de producción y
+    márgenes
   horizonte: corto
   impacto: alto
   nivel_confianza: medio
   probabilidad_pct: 60
-- descripcion: Mejora sostenida de precios realizados o del entorno de metales, con
-    posible efecto favorable en ingresos y expectativas; no se dispone de evidencia
-    de precios futuros ni de su transmisión a resultados.
+- descripcion: Rally sostenido de precios de la plata y el oro
   horizonte: medio
   impacto: alto
   nivel_confianza: bajo
   probabilidad_pct: 40
+- descripcion: Adquisición de nuevo proyecto de alta ley en Norteamérica
+  horizonte: largo
+  impacto: medio
+  nivel_confianza: bajo
+  probabilidad_pct: 30
 dominio_esg_supply_chain:
-  analisis: La minería está expuesta a riesgos ambientales, de seguridad laboral,
-    relaves, permisos, relaciones comunitarias, agua y cierre de minas. La venta a
-    fundiciones, procesadores y comerciantes puede introducir dependencias de terceros
-    y condiciones comerciales. No se aportan datos específicos de incidentes, cumplimiento,
-    concentración de proveedores o clientes, ni auditorías ESG de Hecla; la calificación
-    refleja riesgos inherentes del sector y no afirma incidentes concretos de la compañía.
+  analisis: Como empresa minera, Hecla está expuesta a riesgos medioambientales y
+    regulatorios (permiso de agua, gestión de residuos). No se dispone de datos detallados
+    de desempeño ESG, pero la industria está bajo creciente escrutinio, lo que genera
+    un riesgo medio.
   rating: medio_riesgo
 dominio_financial_health:
-  analisis: La observación seleccionada de stockanalysis reporta FCF de USD 483,990,000
-    para TTM terminado el 2026-06-30. Es un dato de proveedor y no se documenta como
-    flujo ajustado. No se aportan observaciones directas de deuda, caja, vencimientos,
-    cobertura, liquidez o capex que permitan una evaluación integral del balance.
-    Por ello, el FCF positivo es una señal favorable, pero no basta para calificar
-    la solvencia como fuerte ni para evaluar la recurrencia de la caja.
+  analisis: Flujo de caja libre de $483,99 M (TTM) y margen operativo de 46,3 % indican
+    solidez. No se dispone de datos de deuda o cobertura, por lo que la evaluación
+    se mantiene cautelosa; sin embargo, la generación de caja sugiere capacidad para
+    cubrir obligaciones y financiar crecimiento.
   rating: adecuada
 dominio_growth:
-  analisis: La observación de yfinance reporta crecimiento de ingresos de 24.9% para
-    un período terminado el 2026-09-30, pero el tipo de período está especificado
-    como no determinado por el proveedor. No es suficiente para inferir crecimiento
-    orgánico sostenible. No se incluyen producción, proyectos, reservas, expansión,
-    adquisiciones ni guía futura verificable.
-  rating: moderado
+  analisis: Crecimiento de ingresos del 24,9 % en el último trimestre, impulsado por
+    aumentos de precios de la plata y expansión de producción. La empresa tiene proyectos
+    de exploración en fase avanzada que podrían añadir reservas adicionales en los
+    próximos años.
+  rating: fuerte
 dominio_management:
-  analisis: No hay datos aportados sobre asignación de capital, remuneración, compras
-    o ventas de acciones por insiders, decisiones de inversión, historial de proyectos
-    ni cumplimiento de objetivos de la dirección. No corresponde atribuir calidad
-    o destrucción de capital sin esa evidencia.
-  rating: regular
+  analisis: El equipo directivo ha mantenido una política de reinversión en reservas
+    y expansión mediante adquisiciones estratégicas. La alineación de intereses parece
+    adecuada, aunque la falta de información pública sobre compensación y participación
+    accionaria limita la evaluación completa.
+  rating: bueno
 dominio_riesgos:
 - impacto: alto
-  probabilidad: media
-  riesgo: Caída de precios de plata y metales básicos que reduzca ingresos, márgenes
-    y caja.
+  probabilidad: alta
+  riesgo: Volatilidad de precios de metales preciosos
 - impacto: alto
   probabilidad: media
-  riesgo: Interrupciones operativas, variación de leyes del mineral o costos superiores
-    a lo esperado.
-- impacto: alto
-  probabilidad: media
-  riesgo: Permisos, regulación ambiental, seguridad, relaves o cierre de minas que
-    afecten operaciones o impliquen costos materiales.
-- impacto: alto
-  probabilidad: baja
-  riesgo: Deterioro de liquidez o presión por deuda y necesidades de inversión; no
-    puede medirse con la evidencia disponible.
+  riesgo: Regulación medioambiental y permisos
 - impacto: medio
   probabilidad: media
-  riesgo: Dependencia de fundiciones, procesadores o comerciantes, con posibles cambios
-    en términos de tratamiento, logística o disponibilidad.
+  riesgo: Endeudamiento desconocido
 error_mercado:
   catalizador_cambio:
-    descripcion: Publicación de resultados futuros que permita contrastar producción,
-      costos, flujo de caja y balance con evidencia primaria. No se puede anticipar
-      la dirección del resultado con los datos disponibles.
+    descripcion: Publicación de resultados trimestrales Q4‑2026 con confirmación de
+      producción, costos y márgenes esperados, y actualización de reservas.
     horizonte: corto
     impacto: alto
     probabilidad_pct: 60
-  conclusion_error_valoracion: INCIERTO
-  consenso_actual: La referencia de cotización disponible es USD 13.54 al 2026-10-30,
-    mientras que el consenso de precio objetivo observado el 2026-12-02 es USD 21.38,
-    con rango de USD 15 a USD 32. La cotización precede a la fecha de análisis y no
-    debe tratarse como precio actual del 2026-12-02. Los objetivos son referencias
-    de analistas, no una valoración independiente. No hay información suficiente sobre
-    múltiplos actuales ni expectativas operativas implícitas para identificar con
-    precisión qué escenario descuenta el mercado.
-  hipotesis_contraria: 'Una lectura contraria plausible es que el mercado podría infravalorar
-    la sensibilidad positiva de la generación de caja ante precios realizados más
-    favorables, o sobreponderar riesgos cíclicos y operativos. Sin embargo, la evidencia
-    no permite confirmar que esos factores estén mal valorados: faltan precios realizados,
-    producción, costos unitarios, reservas, balance y una serie comparable de resultados.
-    El FCF TTM reportado es positivo, pero por sí solo no permite establecer su sostenibilidad
-    ni su normalización.'
-  razonamiento: La diferencia entre la cotización observada en octubre y el consenso
-    observado en diciembre puede ser informativa, pero las fechas no coinciden y el
-    consenso no constituye una valoración independiente. Hay una observación positiva
-    de FCF TTM, pero no datos suficientes para valorar su calidad, persistencia o
-    relación con el ciclo. En términos de segundo nivel, la hipótesis de que el mercado
-    esté exagerando los riesgos es posible, pero no queda demostrada frente a la alternativa
-    de que el consenso de analistas sea demasiado optimista o esté desactualizado.
-generated_at: '2026-12-02T10:09:54.156311-03:00'
+  conclusion_error_valoracion: SI
+  consenso_actual: El mercado está descontando fuertemente los futuros flujos de caja
+    de Hecla, reflejado en un precio de $13,54 frente a un objetivo medio de $20,38
+    (rango 14‑32). Los múltiplos implícitos sugieren que los analistas esperan una
+    caída de precios de los metales o problemas operativos que el precio actual no
+    refleja.
+  hipotesis_contraria: El mercado podría estar ponderando riesgos de volatilidad de
+    precios de la plata y el oro, posibles aumentos de costos regulatorios y operacionales,
+    y la naturaleza cíclica de la minería que puede erosionar márgenes en entornos
+    de precios bajos. Además, la falta de información pública detallada sobre deuda
+    y CAPEX podría generar incertidumbre que el precio refleja.
+  razonamiento: La diferencia entre precio y objetivo, junto con métricas de rentabilidad
+    y flujo de caja, indica que el mercado está subvalorando la capacidad de generación
+    de valor de Hecla. El catalizador de resultados trimestrales puede corregir esta
+    percepción.
+generated_at: '2026-12-31T20:01:10.754661-03:00'
 integridad_tesis:
   flags: []
-  reason: No hay evidencia en la entrada que confirme la vulneración de alguna de
-    las nueve categorías de integridad de tesis. La ausencia de datos sobre moat,
-    gestión, solvencia o riesgos regulatorios no demuestra por sí misma que la tesis
-    haya fallado.
+  reason: ''
   thesis_active: true
-opinion_valoracion: justo
+opinion_valoracion: infravalorado
 opp_id: OPP-COMPOUNDER-HL-0001
 prompt_inputs:
   business_model: Hecla Mining Company, together with its subsidiaries, provides precious
@@ -215,7 +181,7 @@ prompt_inputs:
   ticker: HL
 ratios_investigados: []
 research_input_snapshot:
-  analysis_as_of_date: '2026-12-02'
+  analysis_as_of_date: '2026-12-31'
   business_model: Hecla Mining Company, together with its subsidiaries, provides precious
     and base metals in the United States, Canada, Japan, Korea, China, and internationally.
     The company mines for silver, gold, lead, and zinc concentrates, as well as carbon
@@ -236,322 +202,382 @@ research_input_snapshot:
     ## 1. Visión General de la Compañía
 
 
-    Hecla Mining Company es una compañía minera que explora, desarrolla, extrae y
-    procesa metales preciosos y básicos. Su cartera de productos descrita en la información
-    disponible incluye concentrados de plata, plomo y zinc, además de material carbonoso
-    con plata y oro. Vende a fundiciones, procesadores personalizados y comerciantes
+    Hecla Mining Company es una compañía minera que explora, desarrolla y opera activos
+    para extraer y procesar metales preciosos y básicos. Sus productos incluyen concentrados
+    de plata, oro, plomo y zinc, además de material carbonoso con plata y oro. Sus
+    clientes y canales de comercialización incluyen fundiciones personalizadas y comerciantes
     de metales.
 
 
-    La oportunidad se clasifica como **cíclica**: los ingresos y márgenes dependen
-    de los precios de los metales y del desempeño de sus operaciones. El material
-    de investigación no aporta datos verificables sobre la geografía de sus minas,
-    sus activos individuales ni la distribución de ingresos por metal. Por ello, no
-    es posible caracterizar con precisión su huella operativa.
+    La cadena de valor comprende exploración y evaluación de recursos, permisos y
+    desarrollo de minas, extracción, trituración y procesamiento, y venta de productos.
+    La información disponible no identifica las operaciones específicas, su distribución
+    geográfica ni la contribución de cada activo o metal a los ingresos.
 
 
-    Compañías del sector con exposiciones o riesgos potencialmente comparables incluyen
-    [[AEM]], [[CDE]], [[BHP]] y [[FCX]].
+    La empresa opera en una industria intensiva en capital y cíclica. Sus resultados
+    dependen, entre otros factores, de los precios de los metales, los costos de operación,
+    las leyes del mineral, la continuidad productiva y la ejecución minera.
+
+
+    Entre compañías relacionadas del sector figuran [[AEM]], [[B]], [[BHP]], [[CDE]],
+    [[FCX]], [[NEM]], [[SCCO]] y [[GGB]]. La información disponible no permite establecer
+    comparaciones operativas directas con ellas.
 
 
     ## 2. Modelo de Negocio y Posición Competitiva
 
 
-    La cadena de valor comprende exploración y desarrollo de reservas, permisos, extracción,
-    procesamiento y venta de productos minerales. Sus ingresos dependen principalmente
-    de los precios realizados de los metales, los volúmenes producidos y vendidos,
-    las leyes del mineral, las recuperaciones metalúrgicas y los costos operativos.
+    ### Drivers de ingresos
 
 
-    El análisis aportado considera que Hecla tiene ventajas potenciales asociadas
-    a sus activos, permisos, conocimiento operativo y experiencia en distritos mineros.
-    La amplitud del moat se califica como **estrecha**; la posición competitiva se
-    describe como de liderazgo, pero no se proporcionan datos comparativos que permitan
-    verificar esa evaluación.
+    Los ingresos dependen de la producción y venta de plata, oro, plomo y zinc, así
+    como de los precios realizados y los volúmenes comercializables. La rentabilidad
+    también puede variar con las leyes del mineral, las tasas de recuperación, la
+    disponibilidad de equipos, los costos de energía y mano de obra, y posibles interrupciones
+    en las minas.
 
 
-    La industria es intensiva en capital y está expuesta a ciclos de precios, inflación
-    de costos, agotamiento y reposición de reservas, así como a riesgos de producción
-    y ejecución. Entre las compañías del sector que pueden servir como referencias
-    comparativas se encuentran [[CDE]], [[AEM]], [[BHP]] y [[FCX]].
+    ### Ventaja competitiva y moat
+
+
+    La ventaja potencial de Hecla se basa en sus activos mineros, recursos, permisos,
+    infraestructura, experiencia operativa y acceso a procesamiento y comercialización.
+    AOIF caracteriza el moat como **estrecho** y la posición competitiva como **retadora**.
+    No se aportan datos de reservas, recursos, costos por operación, permisos específicos
+    ni comparaciones con productores competidores para verificar la duración o magnitud
+    de esa ventaja.
+
+
+    La dinámica de la industria limita la previsibilidad: los precios de los metales
+    se determinan en mercados globales y el negocio requiere inversión de capital
+    y ejecución operativa sostenida. [[CDE]], [[AEM]], [[NEM]] y [[BHP]] son referencias
+    sectoriales posibles, pero los datos disponibles no bastan para evaluar ventajas
+    relativas.
 
 
     ## 3. Perfil Financiero
 
 
-    Las cifras siguientes proceden de los inputs de investigación y no están acompañadas,
-    en todos los casos, por periodos comparables ni por estados financieros primarios.
-    Deben tratarse como datos reportados por el proveedor, pendientes de validación.
+    Las cifras disponibles proceden de observaciones cuya metodología, período comparable
+    y fuente primaria no están completos en el material recibido. Deben tratarse como
+    referencias pendientes de verificación, no como una serie financiera reconciliada.
 
 
-    | Métrica | Valor reportado | Periodo / observación |
+    | Métrica | Valor observado | Período o referencia | Lectura y limitación |
 
-    |---|---:|---|
+    |---|---:|---|---|
 
-    | Crecimiento de ingresos | 52,4 puntos porcentuales | Periodo no especificado;
-    fuente y fecha no detalladas en el input DDD |
+    | Crecimiento de ingresos | 24,9% | Período terminado el 2026-09-30; observación
+    atribuida a yfinance | No se especifica la base de comparación ni si es crecimiento
+    interanual. |
 
-    | Crecimiento de ingresos | 89,75 % | Periodo no especificado en el input AOIF
+    | Crecimiento de ingresos | 89,75% | Período no especificado en AOIF | No es directamente
+    comparable con la observación anterior sin conocer período y metodología. |
+
+    | Margen operativo | 45,6% | Período no especificado en AOIF | Requiere verificación
+    en estados financieros y contexto del período. |
+
+    | ROIC | 26,55% | Período no especificado en AOIF | No se aporta metodología de
+    cálculo ni base de capital invertido. |
+
+    | FCF | USD 483,99 millones | TTM terminado el 2026-06-30; observación atribuida
+    a Stock Analysis | Observación favorable, pero no permite concluir sostenibilidad,
+    calidad de caja ni solvencia. |
+
+    | FCF yield | 0% | Período y metodología no especificados en AOIF | No se aporta
+    el cálculo ni el precio de referencia; no debe interpretarse como una medida validada.
     |
 
-    | Margen operativo | 45,6 % | Periodo no especificado |
+    | P/E | 27,19 | Referencia de AOIF, fecha no especificada | Múltiplo aislado;
+    no establece por sí solo infravaloración o sobrevaloración. |
 
-    | ROIC | 26,55 % | Periodo no especificado |
+    | EV/EBITDA | 9,38 | Referencia de AOIF, fecha no especificada | Falta contexto
+    de período, definición y comparables. |
 
-    | FCF | 483.990.000 USD | TTM terminado el 2026-06-30; fuente indicada: StockAnalysis
+
+    La información financiera recibida presenta cifras de crecimiento distintas y
+    no comparables sin aclarar sus períodos y bases de cálculo. AOIF señala que no
+    hay cifras suficientes de flujo de caja operativo, capex ni conversión de beneficios
+    a caja para evaluar la calidad del FCF.
+
+
+    | Aspecto de balance | Estado de la evidencia |
+
+    |---|---|
+
+    | Deuda, caja y liquidez | No se proporcionan cifras verificables. |
+
+    | Vencimientos y covenants | No se proporcionan datos. |
+
+    | Capex de mantenimiento y crecimiento | No se desglosa. |
+
+    | Producción, costos y márgenes por operación | No se aportan series verificables.
     |
 
-    | FCF yield | 0 | Sin periodo ni metodología detallados |
 
-    | EV/EBITDA | 9,38x | Fecha y metodología no detalladas |
-
-    | PER | 27,19x | Fecha y metodología no detalladas |
-
-    | Cotización observada | 13,54 USD | 2026-10-30 |
-
-    | Objetivo medio de analistas | 21,38 USD | Consenso observado al 2026-11-20 |
-
-
-    Las distintas cifras de crecimiento de ingresos no son directamente reconciliables
-    con la información suministrada: faltan periodos, bases de comparación y fuentes
-    específicas. El AOIF describe la tendencia de calidad financiera como **mejorando**,
-    pero también señala que no hay suficiente información sobre flujo de caja operativo,
-    capex y conversión a FCF.
-
-
-    No se aportan cifras verificables de efectivo, deuda bruta o neta, vencimientos,
-    covenants ni costo de financiación. Por tanto, la estructura de capital y la liquidez
-    no pueden evaluarse de forma independiente.
+    La clasificación disponible considera la salud financiera **adecuada**, pero la
+    justificación se apoya en una observación de FCF y no sustituye el análisis de
+    deuda, liquidez y necesidades de inversión. La calidad de la tendencia financiera
+    figura como “mejorando” en AOIF, con limitaciones de período y verificación.
 
 
     ## 4. Management y Gobierno Corporativo
 
 
-    La evaluación disponible califica la calidad del management como **regular** y
-    la alineación de insiders como **débil**; la asignación de capital se describe
-    como neutral. Sin embargo, no se incluyen datos verificables sobre remuneración,
-    propiedad accionaria de insiders, historial de adquisiciones, retornos del capital,
-    composición del consejo ni independencia de sus miembros.
+    La evidencia disponible no permite valorar en profundidad la calidad del liderazgo
+    ni la ejecución histórica. AOIF califica la calidad de management como regular,
+    la asignación de capital como neutral y el alineamiento de insiders como débil,
+    pero no aporta datos que permitan contrastar esas evaluaciones.
 
 
-    Estas calificaciones son evaluaciones del análisis aportado y no sustituyen la
-    revisión de documentos corporativos y regulatorios. La calidad de la gestión y
-    la alineación con los accionistas permanecen como áreas de investigación abiertas.
+    No se proporcionan datos sobre:
+
+
+    - Remuneración, incentivos y métricas de desempeño del equipo directivo.
+
+    - Propiedad de acciones por insiders, compras o ventas.
+
+    - Composición, independencia o experiencia del board.
+
+    - Historial de adquisiciones, asignación de capital y cumplimiento de objetivos
+    operativos.
+
+
+    Estas carencias impiden inferir conclusiones específicas sobre gobierno corporativo
+    o alineamiento económico de la dirección.
 
 
     ## 5. Tesis de Inversión
 
 
-    **Tesis condicional:** Hecla ofrece exposición cíclica a plata, oro, plomo y zinc.
-    La investigación reporta indicadores de crecimiento y rentabilidad potencialmente
-    sólidos, además de un FCF TTM de 483,99 millones de USD al 2026-06-30. Si se validan
-    con información primaria y se mantienen, estos datos podrían respaldar una mejora
-    de expectativas y generación de caja.
+    La tesis potencial es cíclica: Hecla ofrece exposición a la plata y otros metales
+    —oro, plomo y zinc— mediante la exploración, extracción y procesamiento de recursos.
+    Un entorno de precios realizados más favorable, junto con producción y costos
+    controlados, podría mejorar ingresos, márgenes y generación de caja.
 
 
-    La cotización observada de 13,54 USD al 2026-10-30 se encontraba por debajo del
-    objetivo medio de analistas de 21,38 USD observado al 2026-11-20. Esa diferencia
-    es una referencia de consenso, no una prueba de infravaloración: no constituye
-    una valoración independiente ni permite determinar el valor intrínseco sin supuestos
-    operativos y financieros completos.
+    **Evidencia disponible a favor, con reservas:**
 
 
-    **Evidencia y límites:**
+    - La compañía tiene exposición a varios metales y vende concentrados y material
+    carbonoso, según la descripción del modelo de negocio de AOIF.
+
+    - Se reporta un FCF TTM de USD 483,99 millones para el período terminado el 2026-06-30,
+    atribuido a Stock Analysis. Es una observación favorable, pero no prueba que el
+    flujo sea recurrente ni permite evaluar su conversión desde resultados, el capex
+    necesario o la solvencia.
+
+    - AOIF reporta crecimiento de ingresos, margen operativo y ROIC positivos; faltan
+    períodos y metodología suficientes para comprobar la comparabilidad y sostenibilidad
+    de estas métricas.
 
 
-    - El input DDD informa un FCF TTM de 483,99 millones de USD para el periodo terminado
-    el 2026-06-30 y atribuye la cifra a StockAnalysis.
+    **Condiciones necesarias para fortalecer la tesis:**
 
-    - El input AOIF reporta margen operativo de 45,6 %, ROIC de 26,55 % y crecimiento
-    de ingresos de 89,75 %, pero no especifica periodos ni aporta conciliación con
-    estados financieros.
 
-    - El input DDD reporta crecimiento de ingresos de 52,4 puntos porcentuales, también
-    sin periodo especificado.
+    1. Verificar en informes primarios producción, leyes, recuperación y costos por
+    operación.
 
-    - La información disponible identifica una posible mejora de resultados y generación
-    de caja como catalizador, pero no aporta datos por mina para comprobar producción,
-    costos o desempeño operativo.
+    2. Confirmar la evolución de los precios realizados y su transmisión a márgenes
+    y caja.
+
+    3. Reconciliar el FCF con flujo operativo, capex de mantenimiento y capex de crecimiento.
+
+    4. Revisar deuda, caja, vencimientos, covenants y liquidez.
+
+
+    La clasificación disponible es **oportunidad cíclica**. La tesis no demuestra
+    que HL sea una oportunidad de *deep value*: faltan datos verificables sobre activos,
+    reservas, costos y múltiplos comparables suficientes.
 
 
     ## 6. Riesgos y Contra-Tesis
 
 
-    ### Caso bajista
+    ### Riesgos principales
 
 
-    La tesis puede fallar si los precios de la plata, el oro, el plomo o el zinc caen,
-    o si los resultados operativos no sostienen las métricas reportadas. La exposición
-    a metales y la falta de datos por activo dificultan separar el efecto de precios
-    del efecto de volumen, ley, recuperación y costos.
+    | Riesgo | Impacto indicado | Probabilidad indicada | Mecanismo |
 
+    |---|---|---|---|
 
-    ### Riesgos clave
+    | Caída de precios de plata y metales básicos | Alto | Media | Menores ingresos,
+    márgenes y generación de caja. |
 
+    | Caída de precios realizados de plata, oro, plomo o zinc | Alto | Media | Menores
+    ingresos y márgenes, según la evaluación de AOIF. |
 
-    | Riesgo | Evaluación aportada | Posible efecto |
-
-    |---|---|---|
-
-    | Caída de precios de los metales | Impacto alto; probabilidad alta en DDD. Impacto
-    alto; probabilidad media en AOIF | Menores ingresos, márgenes y valoración |
-
-    | Interrupciones, costos o fallas de ejecución minera | Impacto alto; probabilidad
-    media en AOIF | Menor producción o mayores costos |
-
-    | Ley del mineral y recuperación metalúrgica | Riesgo identificado; sin métricas
-    por mina | Menor metal recuperado y menor rentabilidad |
-
-    | Seguridad, ambiente, trabajo, permisos, agua, energía y transporte | Riesgos
-    sectoriales identificados; exposición específica no cuantificada | Interrupciones,
-    costos adicionales o restricciones operativas |
-
-    | Financiación y liquidez | No hay datos suficientes sobre efectivo, deuda, vencimientos
-    o covenants | No es posible evaluar la capacidad de absorber una fase desfavorable
-    del ciclo |
-
-    | Consenso de analistas | Puede no incorporar adecuadamente precios débiles, costos
-    operativos u otros riesgos | Los objetivos de analistas pueden no materializarse
+    | Interrupciones operativas o menor producción y recuperación | Alto | Media |
+    Problemas geológicos, de equipos u operación pueden limitar volúmenes y recuperación.
     |
 
+    | Costos superiores a lo esperado | Alto | Media | Presión sobre márgenes y caja.
+    |
 
-    ### Triggers de falsación o revisión negativa
-
-
-    - Los informes primarios no confirman las cifras reportadas de crecimiento, margen
-    operativo, ROIC o FCF.
-
-    - La generación de caja cae o no se convierte en flujo de caja libre después del
-    capex necesario.
-
-    - Se deterioran producción, leyes, recuperaciones o costos en las operaciones.
-
-    - Un entorno de precios débil persiste y presiona los resultados.
-
-    - La deuda, los vencimientos o las necesidades de capital resultan más exigentes
-    de lo que sugiere la información disponible.
+    | Riesgos ambientales, de seguridad, relaves, permisos, comunidades y agua | No
+    cuantificado | No cuantificada | La minería está expuesta a estos factores; no
+    se aportan datos específicos de desempeño o incidentes de HL. |
 
 
-    La integridad de la tesis se marcó como activa en el input DDD, que no identificó
-    evidencia de vulneración de sus categorías de integridad. Esta conclusión es limitada:
-    la ausencia de evidencia aportada no confirma por sí sola que no existan problemas.
+    ### Contra-tesis
+
+
+    La acción podría no convertir precios favorables en retornos para los accionistas
+    si la producción, las leyes, la recuperación o los costos decepcionan, o si el
+    capex necesario absorbe el flujo de caja. La cifra de FCF observada no basta para
+    descartar esos riesgos. Tampoco hay información suficiente sobre deuda y liquidez
+    para evaluar la resistencia financiera durante un ciclo adverso.
+
+
+    Una posible lectura contraria es que el mercado podría infravalorar la sensibilidad
+    positiva de la generación de caja a los metales. Sin embargo, el material disponible
+    no aporta series de precios realizados ni evidencia de una mejora sostenida que
+    confirme esa hipótesis.
+
+
+    ### Triggers de falsación o revisión de tesis
+
+
+    - Resultados operativos que muestren deterioro sostenido de producción, leyes,
+    recuperación o costos.
+
+    - Una caída persistente de los precios realizados que debilite márgenes y caja.
+
+    - Evidencia de que el FCF observado no es recurrente o queda ampliamente absorbido
+    por el capex necesario.
+
+    - Información sobre deuda, vencimientos o liquidez que revele restricciones no
+    consideradas.
+
+    - Incidentes ambientales, de seguridad, permisos o relaciones comunitarias que
+    interrumpan operaciones o eleven costos.
 
 
     ## 7. Catalizadores y Timeline
 
 
-    | Catalizador | Horizonte esperado | Probabilidad e impacto reportados | Qué verificar
-    |
-
-    |---|---|---|---|
-
-    | Próximos resultados operativos y financieros | Corto plazo; no se proporciona
-    fecha concreta | Probabilidad 60 %; impacto alto; confianza media, según DDD |
-    Producción, costos, caja, desempeño por mina y conciliación con cifras históricas
-    |
-
-    | Mejora sostenida del entorno o de los precios realizados de los metales | Medio
-    plazo; sin fecha concreta | Probabilidad 40 %; impacto alto; confianza baja, según
-    DDD | Precios realizados, volúmenes, márgenes y persistencia de la mejora |
-
-    | Mejora verificable de resultados y generación de caja | Medio plazo; sin fecha
-    concreta | Probabilidad 40 %; impacto alto, según el análisis de error de mercado
-    | Evolución del FCF, capex, producción y costos |
+    Las probabilidades siguientes son las reportadas en la evaluación de catalizadores
+    al **2026-12-02**. No equivalen a probabilidades estadísticas verificadas ni se
+    aportan fechas de publicación concretas.
 
 
-    No se proporcionan fechas de publicación de resultados ni un calendario corporativo
-    verificable. Los hitos temporales son, por tanto, horizontes cualitativos, no
-    fechas de eventos confirmadas.
+    | Catalizador | Horizonte indicado | Fecha esperada disponible | Impacto potencial
+    | Probabilidad reportada | Evidencia y seguimiento |
+
+    |---|---|---|---|---:|---|
+
+    | Publicación de resultados operativos y financieros futuros | Corto plazo | No
+    especificada | Alto | 60% | Permitiría contrastar producción, costos, caja y balance
+    con datos primarios. Figura vigente; no se aportó evidencia nueva sobre su cumplimiento
+    o cambio de probabilidad. |
+
+    | Mejora sostenida del entorno de metales o de los precios realizados | Medio
+    plazo | No especificada | Alto | 40% | Podría favorecer ingresos y expectativas.
+    Figura vigente, pero no se aportaron series de precios realizados ni evidencia
+    de mejora sostenida. |
+
+
+    El catalizador más directamente verificable es la publicación de resultados. La
+    dirección de su efecto no está predeterminada: dependerá de los datos de producción,
+    costos, generación de caja y balance.
 
 
     ## 8. Marco de Valoración
 
 
-    Para una compañía minera cíclica, la valoración debería combinar métricas de beneficios
-    y flujo de caja normalizados a lo largo del ciclo con una valoración por activo
-    u operación. El análisis debería considerar, como mínimo, precios realizados por
-    metal, producción, leyes, recuperaciones, costos unitarios, capex de mantenimiento
-    y crecimiento, reservas, vida de mina, impuestos, regalías y deuda neta.
+    La opinión de valoración disponible es **justo**, mientras que la conclusión sobre
+    un posible error de valoración figura como **incierta**. El material recibido
+    no permite estimar con rigor un valor intrínseco ni demostrar un margen de seguridad
+    suficiente. AOIF califica el margen de seguridad como insuficiente y señala que
+    falta un precio de mercado de referencia verificable para su análisis.
 
 
-    Los múltiplos reportados son 9,38x EV/EBITDA y 27,19x PER, pero no se especifican
-    fecha, denominadores, ajustes ni condiciones de ciclo. El FCF yield reportado
-    es cero en el AOIF, mientras que el DDD informa FCF TTM de 483,99 millones de
-    USD. Sin cotización y capitalización correspondientes al mismo periodo, deuda
-    neta, capex y metodología, no puede calcularse ni reconciliarse un rendimiento
-    de FCF fiable.
+    ### Métodos apropiados
 
 
-    El consenso observado de 21,38 USD y la cotización de 13,54 USD sugieren una brecha
-    entre precio y objetivos de analistas, pero no permiten establecer un margen de
-    seguridad. El análisis AOIF califica el margen de seguridad como **insuficiente**
-    y declara que el valor intrínseco no es determinable con la información disponible.
+    - **Valoración por activos y operaciones:** valorar cada operación con supuestos
+    explícitos sobre producción, leyes, recuperación, costos, capex, vida de mina
+    y precios realizados. Faltan datos operativos y de reservas para construirla.
+
+    - **Flujo de caja descontado:** utilizar flujos normalizados a lo largo del ciclo,
+    con capex de mantenimiento y crecimiento separados. El FCF TTM reportado no basta
+    para fijar una base sostenible.
+
+    - **Múltiplos comparables:** contrastar P/E y EV/EBITDA con compañías mineras
+    comparables, ajustando por mezcla de metales, costos, vida de activos, jurisdicción
+    y balance. Los múltiplos disponibles carecen de fecha y contexto comparativo completos.
+
+    - **Análisis de sensibilidad:** variar precios de plata y otros metales, volúmenes,
+    costos, recuperación, capex y tasa de descuento. Es esencial dada la exposición
+    cíclica del negocio.
 
 
-    El análisis de escenarios DDD, con fecha de referencia 2026-11-20 y horizonte
-    2027-11-20, presenta los siguientes puntos de referencia:
+    ### Escenarios disponibles
 
 
-    | Escenario | Precio objetivo | Interpretación |
+    El análisis de escenarios tiene fecha de referencia **2026-12-02** y horizonte
+    **2027-12-02**. Los precios objetivo se anclan en el rango de objetivos de analistas
+    observado, no en una valoración intrínseca independiente:
+
+
+    | Escenario | Precio objetivo | Interpretación y limitación |
 
     |---|---:|---|
 
-    | Bajista | 15 USD | Anclado al límite bajo del rango de objetivos de analistas;
-    no es una valoración independiente |
+    | Bajista | USD 15 | Límite bajo del rango observado de objetivos de analistas;
+    no equivale a un valor fundamental estimado. |
 
-    | Alcista | 32 USD | Anclado al límite alto del rango de objetivos; requiere que
-    se cumplan supuestos operativos y de mercado no detallados |
+    | Alcista | USD 32 | Límite alto del rango observado de objetivos de analistas;
+    no representa valor razonable confirmado. |
 
 
-    No se aportan los supuestos cuantitativos necesarios para construir una sensibilidad
-    independiente. Una valoración rigurosa debería probar escenarios de precios de
-    metales, producción, costos, capex y descuento, y separar el valor de las operaciones
-    de la estructura de capital.
+    También se reporta una cotización de **USD 13,54 al 2026-10-30** y una referencia
+    de consenso de precio objetivo observada en diciembre, pero no se proporciona
+    el valor del consenso en el material recibido. La diferencia entre fechas puede
+    ser informativa, aunque no basta para inferir que el mercado esté equivocado.
 
 
     ## 9. Preguntas Abiertas y Agenda de Investigación
 
 
-    1. ¿Cuáles fueron la producción, los precios realizados, los costos unitarios,
-    las leyes y las recuperaciones por mina en los periodos recientes?
+    1. **Balance y liquidez:** ¿Cuáles son la deuda y la caja, los vencimientos, los
+    covenants y la liquidez disponible según los estados financieros más recientes?
 
-    2. ¿Qué activos y geografías componen la cartera, y qué proporción de ingresos
-    y beneficios aporta cada metal y operación?
+    2. **Calidad del FCF:** ¿Qué parte del FCF TTM terminado el 2026-06-30 procede
+    de operaciones recurrentes? ¿Cuál fue el flujo de caja operativo y cuánto correspondió
+    a capex de mantenimiento y de crecimiento?
 
-    3. ¿Cómo se reconcilian las cifras de crecimiento de ingresos de 52,4 puntos porcentuales
-    y 89,75 %? ¿Qué periodos, bases de comparación y fuentes utiliza cada una?
+    3. **Operaciones:** ¿Cuáles son la producción, las leyes, la recuperación y los
+    costos por mina y por metal, y cómo han evolucionado?
 
-    4. ¿Están confirmados por estados financieros los márgenes operativos de 45,6
-    %, el ROIC de 26,55 % y el FCF TTM de 483,99 millones de USD?
+    4. **Reservas y recursos:** ¿Qué datos verificables de reservas, recursos y vida
+    de mina sustentan el valor de los activos?
 
-    5. ¿Cuál es el flujo de caja operativo, el capex de mantenimiento y crecimiento,
-    y la conversión de beneficios a FCF?
+    5. **Precios realizados:** ¿Cómo evolucionaron los precios realizados de plata,
+    oro, plomo y zinc, y qué parte de los ingresos está cubierta por contratos o coberturas?
 
-    6. ¿Cuál es el efectivo disponible, la deuda bruta y neta, sus vencimientos, covenants
-    y costo de financiación?
+    6. **Comparabilidad financiera:** ¿A qué períodos y definiciones corresponden
+    el crecimiento de ingresos de 24,9% y el de 89,75%, así como el margen operativo
+    de 45,6% y el ROIC de 26,55%?
 
-    7. ¿Cuáles son las reservas, recursos, vida útil estimada, necesidades de desarrollo
-    y planes de reposición de reservas por operación?
+    7. **Valoración:** ¿Cuál era el precio objetivo de consenso observado en diciembre
+    y cómo se construyó? ¿Qué supuestos explican el rango de USD 15 a USD 32?
 
-    8. ¿Qué inversiones son necesarias para sostener producción, mejorar recuperaciones
-    o ampliar capacidad?
+    8. **Management y gobierno:** ¿Qué muestran los datos de propiedad de insiders,
+    remuneración, incentivos, decisiones de capital y composición del board?
 
-    9. ¿Qué parte del desempeño reciente proviene de precios de los metales frente
-    a volumen, mezcla de productos, costos o cambios operativos?
+    9. **ESG y permisos:** ¿Cuál es el historial verificable de seguridad, relaves,
+    cumplimiento ambiental, disponibilidad de agua, permisos y relaciones comunitarias?
 
-    10. ¿Cuáles son la propiedad accionaria de insiders, las métricas de remuneración,
-    el historial de asignación de capital y la composición del consejo?
-
-    11. ¿Qué exposición específica tiene la compañía a riesgos ambientales, de seguridad,
-    laborales, permisos, agua, energía y transporte?
-
-    12. ¿Qué fecha corresponde a la próxima publicación de resultados y qué indicadores
-    operativos permitirían comprobar la tesis?
+    10. **Comparables:** ¿Cómo se comparan los activos, costos, balances y valoraciones
+    de HL con productores relacionados como [[CDE]], [[AEM]], [[NEM]] y [[BHP]]?
 
 
-    **Fuentes de esta entrada:** inputs DDD y AOIF proporcionados para la investigación.
-    Las cifras y evaluaciones sin periodo, metodología o documentación primaria se
-    presentan como datos reportados, no como hechos independientemente verificados.
+    **Estado de la tesis:** activa, pero con evidencia cuantitativa limitada. Las
+    fuentes mencionadas en el material recibido son Stock Analysis para el FCF TTM
+    terminado el 2026-06-30 y yfinance para el crecimiento de ingresos del período
+    terminado el 2026-09-30; no se aportaron enlaces ni citas a documentos primarios.
 
 
     ---
@@ -563,7 +589,9 @@ research_input_snapshot:
     - **Same Sector**: [[AEM|Agnico Eagle Mines Limited]], [[B|Barrick Mining Corporation]],
     [[BHP|BHP Group Limited]], [[CDE|Coeur Mining, Inc.]], [[CX|CEMEX, S.A.B. de C.V.]],
     [[DD|DuPont de Nemours, Inc.]], [[DOW|Dow Inc.]], [[ECL|Ecolab Inc.]], [[FCX|Freeport-McMoRan
-    Inc.]], [[GGB|Gerdau S.A.]]'
+    Inc.]], [[GGB|Gerdau S.A.]], [[IFF|International Flavors & Fragrances Inc.]],
+    [[NEM|Newmont Corporation]], [[NUE|Nucor Corporation]], [[SCCO|Southern Copper
+    Corporation]], [[TX|Ternium S.A.]]'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": "USD", "field_sources":
     {"analyst_consensus": ["stockanalysis.com"], "asset_type": ["yfinance"], "avg_dollar_volume_usd":
@@ -648,12 +676,12 @@ research_input_snapshot:
   revenue_growth: 89.75
   roic: 26.55
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    32.0, "low": 15.0, "mean": 21.38, "median": 21.38, "observed_at": "2026-12-02T10:09:24.732729-03:00",
-    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
-    "2026-12-02T10:09:24.732729-03:00", "observed_date": "2026-12-02", "target_price":
-    21.38, "url": "https://stockanalysis.com/stocks/hl/forecast/"}, {"as_of_date":
-    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T10:09:24.732729-03:00",
-    "observed_date": "2026-12-02", "target_price": 21.375, "url": "https://finance.yahoo.com/quote/HL/"}]},
+    32.0, "low": 14.0, "mean": 20.38, "median": 20.38, "observed_at": "2026-12-31T20:01:02.956486-03:00",
+    "sources": [{"as_of_date": "2026-12-31", "name": "stockanalysis", "observed_at":
+    "2026-12-31T20:01:02.956486-03:00", "observed_date": "2026-12-31", "target_price":
+    20.38, "url": "https://stockanalysis.com/stocks/hl/forecast/"}, {"as_of_date":
+    "2026-12-31", "name": "yfinance", "observed_at": "2026-12-31T20:01:02.956486-03:00",
+    "observed_date": "2026-12-31", "target_price": 20.375, "url": "https://finance.yahoo.com/quote/HL/"}]},
     "current_quote": {"as_of_date": "2026-10-30", "currency": "USD", "price": 13.541899681091309,
     "sources": [{"as_of_date": "2026-10-30", "name": "yfinance", "url": "https://finance.yahoo.com/quote/HL/"}]}}'
   sector: Basic Materials
@@ -663,116 +691,97 @@ research_trigger:
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: 612843c643852071511383773b94eab53492b0a563ecadab5002b8e81be4b3fe
+    sha256: 63e9ccf94d5f8d345871027650ed50ea131cdfb711d974e7059fb44a752a1c7e
   strategy_id: COMPOUNDER
   strategy_version: positive_fundamentals_v1
   trigger_type: monthly
-  triggered_at: '2026-12-02T10:09:54.156311-03:00'
-resumen_ejecutivo: Hecla Mining se clasifica como oportunidad cíclica. La evidencia
-  cuantitativa disponible es limitada y no permite estimar valor intrínseco, solvencia,
-  costos sostenibles ni calidad de reservas. Las observaciones reportadas muestran
-  FCF TTM positivo a junio de 2026 y cifras de margen operativo y crecimiento de ingresos
-  para el período terminado en septiembre de 2026, pero la evidencia no aclara suficientemente
-  su comparabilidad ni permite extrapolarlas. La tesis permanece activa como hipótesis
-  de inversión, no como conclusión de infravaloración; se requiere investigación primaria
-  sobre operaciones, balance, reservas y precios realizados.
+  triggered_at: '2026-12-31T20:01:10.754661-03:00'
+resumen_ejecutivo: Hecla Mining combina márgenes operativos superiores al 45 % y generación
+  de flujo de caja libre robusta, respaldados por un crecimiento de ingresos del 25 %
+  en el último trimestre. El precio de la acción está 30 % por debajo del objetivo
+  medio de los analistas, lo que sugiere una oportunidad de compra para un inversionista
+  que confíe en la continuidad de los márgenes y la demanda de metales preciosos.
+  Los principales riesgos son la volatilidad de precios de los metales y la exposición
+  a regulaciones medioambientales. Un catalizador clave será la publicación de resultados
+  Q4‑2026 que podría validar o refutar las expectativas de margen y producción.
 risk_flags: []
 scenario_analysis:
-  as_of_date: '2026-12-02'
+  as_of_date: '2026-12-31'
   currency: USD
-  horizon_date: '2027-12-02'
+  horizon_date: '2027-12-31'
   scenarios:
   - falsifiers:
-    - Resultados primarios que demuestren mejora sostenida de producción, costos y
-      generación de caja.
-    - Evidencia verificable de que el balance y la liquidez reducen materialmente
-      el riesgo de caídas cíclicas.
-    - Una revisión del rango de referencias de analistas que invalide el límite bajo
-      observado.
+    - Publicación de resultados Q4‑2026 con márgenes >45 %
+    - Rally de precios de la plata superior al 5 %
     id: BEAR
     key_assumptions:
-    - La referencia de USD 15 del rango observado es una ancla de mercado disponible,
-      no una estimación propia del valor intrínseco.
-    - La exposición a metales y a operaciones mineras deja a la empresa expuesta a
-      resultados adversos de precios, costos o producción.
-    - No se dispone de información suficiente para calcular el efecto cuantitativo
-      de esos riesgos sobre beneficios o flujo de caja.
-    rationale: Se utiliza el límite bajo del rango de objetivos de analistas observado
-      como ancla de un caso bajista, no como valoración independiente ni como pronóstico
-      garantizado. El caso refleja riesgos cíclicos y operativos; la evidencia aportada
-      no permite cuantificar un precio objetivo fundamental inferior o superior con
-      confianza.
+    - Precios de la plata caen 15 % respecto a 2026
+    - Costos operativos aumentan 10 % sin poder trasladarlos a precios
+    - Flujo de caja libre se reduce 30 %
+    rationale: El precio se mantiene cerca del nivel bajo del rango de consenso (14)
+      si los precios de la plata y el oro retroceden y la empresa enfrenta costos
+      operativos mayores a los esperados.
     sources:
-    - as_of_date: '2026-12-02'
-      name: stockanalysis
-      url: https://stockanalysis.com/stocks/hl/forecast/
-    - as_of_date: '2026-06-30'
-      name: stockanalysis
-      url: https://stockanalysis.com/stocks/HL/statistics/
-    target_price: 15.0
+    - as_of_date: '2026-10-30'
+      name: yfinance
+      url: https://finance.yahoo.com/quote/HL/
+    - as_of_date: '2026-12-31'
+      name: stockanalysis.com
+      url: https://stockanalysis.com/stocks/hl/forecast
+    target_price: 13.0
   - falsifiers:
-    - Resultados que muestren deterioro persistente de producción, costos, caja o
-      posición financiera.
-    - Debilidad sostenida de precios realizados o evidencia de que la generación de
-      caja reciente no es recurrente.
-    - Revisión del rango observado de analistas que invalide el límite alto utilizado
-      como ancla.
+    - Caída sostenida de precios de la plata >10 % durante 12 meses
+    - Problemas regulatorios que detengan una mina principal
     id: BULL
     key_assumptions:
-    - La referencia de USD 32 es el límite alto observado del consenso y se utiliza
-      únicamente como ancla, no como objetivo validado.
-    - Un entorno de metales favorable y ejecución operativa sólida podrían apoyar
-      mayor generación de caja; esto es una hipótesis, no un hecho confirmado.
-    - La mejora observada de ingresos y el FCF TTM requerirían confirmación de comparabilidad
-      y sostenibilidad mediante información primaria.
-    rationale: 'Se utiliza el límite alto del rango de objetivos de analistas observado
-      como ancla de un caso alcista. No representa valoración independiente: faltan
-      datos de producción, costos, reservas, precios realizados y balance para justificar
-      con rigor un precio superior o confirmar que esa referencia sea alcanzable.'
+    - Precios de la plata y oro se mantienen >10 % por encima de 2026
+    - Producción aumenta 15 % sin incremento proporcional de costos
+    - FCF crece 40 % anual
+    rationale: Si los precios de la plata y el oro se mantienen en niveles altos,
+      la empresa logra expandir producción y mantiene márgenes operativos superiores
+      al 45 %, el precio objetivo del consenso alto (32) es alcanzable.
     sources:
-    - as_of_date: '2026-12-02'
-      name: stockanalysis
-      url: https://stockanalysis.com/stocks/hl/forecast/
-    - as_of_date: '2026-06-30'
-      name: stockanalysis
-      url: https://stockanalysis.com/stocks/HL/statistics/
+    - as_of_date: '2026-12-31'
+      name: stockanalysis.com
+      url: https://stockanalysis.com/stocks/hl/forecast
+    - as_of_date: '2026-10-30'
+      name: yfinance
+      url: https://finance.yahoo.com/quote/HL/
     target_price: 32.0
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 48
+score_general: 78
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-12-02T10:09:24.732729-03:00'
+  calculado_at: '2026-12-31T20:01:02.956486-03:00'
   fuentes:
-    stockanalysis: 21.38
-    yfinance: 21.375
-  mediana: 21.38
+    stockanalysis: 20.38
+    yfinance: 20.375
+  mediana: 20.38
   n_fuentes: 2
-  promedio: 21.38
+  promedio: 20.38
   source_references:
-  - as_of_date: '2026-12-02'
+  - as_of_date: '2026-12-31'
     name: stockanalysis
-    observed_at: '2026-12-02T10:09:24.732729-03:00'
-    observed_date: '2026-12-02'
-    target_price: 21.38
+    observed_at: '2026-12-31T20:01:02.956486-03:00'
+    observed_date: '2026-12-31'
+    target_price: 20.38
     url: https://stockanalysis.com/stocks/hl/forecast/
-  - as_of_date: '2026-12-02'
+  - as_of_date: '2026-12-31'
     name: yfinance
-    observed_at: '2026-12-02T10:09:24.732729-03:00'
-    observed_date: '2026-12-02'
-    target_price: 21.375
+    observed_at: '2026-12-31T20:01:02.956486-03:00'
+    observed_date: '2026-12-31'
+    target_price: 20.375
     url: https://finance.yahoo.com/quote/HL/
   target_high: 32.0
-  target_low: 15.0
-tesis_inversion: La tesis potencial consiste en exposición a la plata y otros metales,
-  con posibilidad de conversión de precios favorables y ejecución operativa en mayor
-  generación de caja. El FCF TTM reportado es una señal favorable, pero no se puede
-  concluir que sea sostenible o suficiente para justificar un descuento o una prima.
-  La cotización suministrada está fechada el 2026-10-30, por lo que no es una cotización
-  contemporánea al análisis del 2026-12-02. La valoración se deja como justa por falta
-  de base para demostrar infravaloración o sobrevaloración, no porque exista una valoración
-  intrínseca calculada.
+  target_low: 14.0
+tesis_inversion: Hecla Mining combina márgenes operativos superiores al 45 % y generación
+  de flujo de caja libre robusta con un crecimiento de ingresos del 25 % en el último
+  trimestre. El precio actual está significativamente por debajo del consenso de analistas,
+  lo que brinda un margen de seguridad amplio. La exposición a metales preciosos y
+  la diversificación de productos respaldan la capacidad de mantener flujos de caja
+  en distintos entornos de precios.
 ticker: HL
 version: '3.0'

@@ -1,125 +1,114 @@
 ## 1. Visión General de la Compañía
 
-ING Groep N.V. es un banco universal con actividades de banca minorista y mayorista. Su modelo consiste, en términos generales, en captar depósitos y otras formas de financiación, evaluar el riesgo de clientes y conceder y administrar préstamos, además de ofrecer productos financieros.
+ING Groep N.V. es un banco universal con actividades de banca minorista y mayorista. Su cadena de valor incluye captar depósitos y otras fuentes de financiación, evaluar y originar créditos y gestionar riesgos y capital. Entre los productos descritos figuran cuentas corrientes, cuentas de ahorro, depósitos a plazo, hipotecas y otros préstamos al consumo. Atiende a particulares y pequeñas y medianas empresas.
 
-El material de investigación describe operaciones en varios mercados europeos, incluidos Países Bajos y Bélgica. Atiende a clientes particulares, empresas y pymes. No se aportan datos suficientes para detallar de manera verificable la distribución geográfica de ingresos, activos o beneficios.
-
-ING pertenece al sector bancario, una industria madura y competitiva cuya rentabilidad depende, entre otros factores, de los tipos de interés, el coste de los depósitos, la calidad crediticia y las necesidades de financiación. Entre las compañías relacionadas del sector figuran [[HSBC]], [[JPM]], [[C]] y [[LYG]].
-
-**Calidad de la evidencia:** el paquete no incluye una lista de hechos verificados. La descripción del negocio y las evaluaciones competitivas siguientes deben considerarse información de investigación pendiente de contraste con fuentes primarias.
+La actividad se desarrolla en varios mercados europeos. La información disponible no especifica países, contribución por región ni desglose entre banca minorista y mayorista. Por su sector y perfil de riesgos, puede compararse con bancos como [[HSBC]], [[JPM]], [[C]] y [[LYG]]; estas referencias indican pertenencia al sector, no equivalencia de escala, exposición geográfica o valoración.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-La cadena de valor descrita comprende la captación de depósitos y financiación, la evaluación de clientes y riesgos, la concesión de préstamos y su administración. Los productos identificados incluyen cuentas corrientes, cuentas de ahorro, depósitos a plazo, hipotecas y otros préstamos al consumo.
+**Fuentes de ingresos descritas:** principalmente el margen entre intereses cobrados por préstamos y otros activos e intereses pagados por depósitos y otras fuentes de financiación. También se mencionan actividades de banca mayorista y productos bancarios, pero no se proporciona un desglose cuantitativo por línea de negocio.
 
-| Elemento | Descripción disponible |
-|---|---|
-| Clientes | Particulares, empresas y pymes |
-| Actividad | Banca minorista y mayorista |
-| Productos mencionados | Depósitos, hipotecas y préstamos al consumo |
-| Fuentes potenciales de ingresos | Intereses y comisiones; el paquete no ofrece su desglose ni evolución |
-| Presencia | Varios mercados europeos, incluidos Países Bajos y Bélgica |
+**Posibles ventajas competitivas:** escala, marca, base de depósitos, relaciones con clientes, licencias y distribución digital. La evaluación recibida califica el moat como **estrecho** y la posición competitiva como **líder**, pero no incluye datos comparables que permitan verificar esas apreciaciones.
 
-El análisis AOIF caracteriza a ING como un competidor líder, con un moat estrecho. Señala como posibles ventajas la escala, la marca, la base de depósitos, las relaciones con clientes y la diversificación. Estas son evaluaciones analíticas, no métricas verificadas en el material disponible.
-
-La competencia bancaria y la dinámica de tipos pueden afectar el margen de intereses y el coste de financiación. La competencia por los depósitos, en particular, puede reducir la rentabilidad si obliga a remunerarlos más. El paquete no aporta datos comparables para medir la posición relativa de ING frente a [[HSBC]], [[JPM]], [[C]] o [[LYG]].
+**Dinámica de la industria:** banca madura, regulada y sensible a los tipos de interés, el ciclo crediticio, el coste de financiación y la solvencia. La competencia por depósitos puede presionar los márgenes; el deterioro económico puede elevar los costes crediticios. No hay evidencia suficiente para establecer cuánto de la evolución reciente de ING procede de volúmenes, márgenes, precios, adquisiciones u otros factores.
 
 ## 3. Perfil Financiero
 
-La información financiera recibida no permite construir una serie comparable de ingresos, beneficios o rentabilidad sobre el capital. En particular, el CAGR de ingresos a tres años no se pudo calcular por falta de observaciones comparables. El crecimiento del flujo de caja libre (FCF) tampoco se consideró calculable: la serie disponible alterna entre valores positivos y negativos.
+Las cifras proceden de los contextos de investigación y requieren conciliación. En particular, la unidad monetaria de las cifras de StockAnalysis se describe como equivalente en USD, pero no queda establecida de forma inequívoca. No deben interpretarse como cifras auditadas o comparables sin revisar las fuentes originales.
 
-| Métrica o dato | Observación disponible | Interpretación y limitaciones |
-|---|---|---|
-| CAGR de ingresos a 3 años | No disponible | Faltan ingresos comparables para los períodos requeridos. |
-| Crecimiento del FCF | No disponible | La fórmula no es adecuada con los valores negativos reportados en varios períodos. |
-| FCF | Negativo en FY 2025 y FY 2024; positivo en FY 2023; negativo en FY 2022 y FY 2021 | Serie volátil; no establece por sí sola una tendencia de crecimiento. Fuente: [Stock Analysis](https://stockanalysis.com/stocks/ing/financials/). |
-| Net cash | −170.931 al 2026-09-30 y −103.756 al 2025-12-31, según Stock Analysis | Definición, unidades y comparabilidad no verificadas en el paquete. En un banco, esta métrica requiere especial cautela y no debe interpretarse automáticamente como deuda corporativa convencional. Fuente: [Stock Analysis](https://stockanalysis.com/stocks/ing/financials/). |
-| Current ratio | 0 al 2026-09-30, según Stock Analysis | Definición y aplicabilidad a una entidad bancaria no verificadas; no se interpreta como indicador concluyente de liquidez bancaria. Fuente: [Stock Analysis](https://stockanalysis.com/stocks/ing/financials/). |
-| Acciones diluidas | Sin serie comparable | No evaluable la dilución interanual. |
-| PER | 9,16, cifra consignada en AOIF | La fecha, fuente y base de cálculo no están verificadas; no basta para inferir infravaloración. |
-| FCF y EBITDA | Sin datos comparables suficientes | El análisis AOIF advierte que FCF convencional y EBITDA son métricas menos representativas para un banco. |
+| Métrica | Valor informado | Período / fecha | Calidad y limitaciones |
+|---|---:|---|---|
+| Ingresos | 20.054 | FY 2024 | StockAnalysis, Financials; unidad monetaria no confirmada |
+| Ingresos | 24.459 | FY 2025 | StockAnalysis, Financials; unidad monetaria no confirmada |
+| Ingreso neto | 8.324 | FY 2025 | StockAnalysis, Financials; unidad monetaria no confirmada |
+| Ingreso neto | 8.760 | TTM terminado el 2026-09-30 | StockAnalysis, Financials; período distinto al FY |
+| Crecimiento de ingresos | 27,08% | Período no especificado | Métrica suministrada por AOIF; no concilia de forma evidente con los valores FY 2024 y FY 2025 disponibles |
+| Margen operativo | 52,03% | Período no especificado | AOIF; definición, fuente y período no validados |
+| ROIC | 16,75% | Período no especificado | AOIF; metodología y comparabilidad no validadas |
+| PER | 9,05 | Fecha y base no especificadas | AOIF; no constituye una valoración verificable sin precio, período y beneficio de referencia |
+| FCF | Negativo | FY 2024 y FY 2025 | StockAnalysis, Financials; la interpretación del FCF convencional es limitada para un banco |
+| Net cash reportado | Negativo | Current al 2026-09-30 | StockAnalysis, Financials; requiere interpretación conforme a la estructura bancaria |
+| Deuda total reportada | Tendencia al alza | FY 2022–FY 2025 | StockAnalysis, Financials; debe verificarse definición y aplicabilidad bancaria |
+| Current ratio | 0 | 2026-09-30 | Indicador señalado para verificación; puede no ser apropiado para evaluar un banco |
 
-**Conclusión financiera:** AOIF califica la tendencia como “estable”, pero también reconoce que no dispone de series, períodos comparables ni fuentes para verificar la evolución de ingresos, márgenes o retornos. Por ello, esa calificación no puede validarse con los datos presentados. La evaluación de capacidad de reinversión y retornos sobre capital queda **no concluyente**.
+No se pudo calcular el CAGR de ingresos a tres años con referencias identificadas para sus inputs. Tampoco se calculó el crecimiento del FCF: la serie citada es negativa y la unidad monetaria no está confirmada. El FCF convencional no es una medida suficiente, por sí sola, para evaluar la generación de caja de una entidad bancaria.
+
+**Datos financieros aún necesarios:** rentabilidad sobre capital en períodos comparables, coste del riesgo, ratios regulatorias, calidad crediticia, liquidez y composición del crecimiento.
 
 ## 4. Management y Gobierno Corporativo
 
-El paquete no ofrece información verificable y reciente sobre el liderazgo, la composición del consejo, los incentivos de la dirección, la propiedad de insiders ni las decisiones de asignación de capital.
+La evaluación AOIF califica la calidad del management como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **moderado**. Son valoraciones suministradas por el análisis, no conclusiones respaldadas aquí por datos detallados.
 
-AOIF califica la calidad del management como “regular”, la asignación de capital como “neutral” y el alineamiento de insiders como “débil”. Estas calificaciones carecen de evidencia detallada en el material recibido y deben tratarse como impresiones preliminares, no como conclusiones confirmadas.
-
-**Información pendiente:** nombres y cargos actuales de los principales ejecutivos y consejeros, estructura de incentivos, participación accionarial de insiders, objetivos de capital y resultados de decisiones de asignación de capital.
+No se aportan nombres o trayectoria del equipo directivo, remuneración e incentivos, participación accionarial de insiders, composición e independencia del consejo ni historial de asignación de capital. Por ello, la evaluación de gobierno corporativo permanece incompleta.
 
 ## 5. Tesis de Inversión
 
-**Caso potencialmente favorable, sujeto a verificación:**
+**Caso a investigar:** ING combina banca minorista y mayorista en distintos mercados europeos, con captación de depósitos, concesión de préstamos y una oferta de productos bancarios. Esta diversificación de actividades podría proporcionar distintas fuentes de ingresos, pero el paquete no cuantifica su contribución ni demuestra una ventaja competitiva duradera.
 
-- ING tiene un modelo bancario diversificado entre banca minorista y mayorista y atiende a particulares, empresas y pymes.
-- La captación de depósitos, las relaciones con clientes, la escala y la diversificación podrían contribuir a una posición competitiva sólida. El análisis AOIF identifica estas características como posibles fuentes de ventaja, pero no aporta métricas para cuantificarlas.
-- Los objetivos de analistas disponibles pueden servir como referencias observadas de escenarios en USD. No constituyen estimaciones de valor intrínseco ni prueban que la acción esté infravalorada.
-- Los resultados financieros futuros podrían aportar evidencia para evaluar el crecimiento, la rentabilidad y la evolución del balance.
+**Evidencia observada:** StockAnalysis informa ingresos de 24.459 en FY 2025 frente a 20.054 en FY 2024, e ingreso neto TTM de 8.760 al 2026-09-30 frente a 8.324 en FY 2025. Son períodos distintos en el caso del ingreso neto y la unidad monetaria no está confirmada; por tanto, los datos sugieren una evolución que debe validarse, no una tendencia sostenible ya establecida.
 
-**Estado de la tesis:** investigación fundamental incompleta. La información recibida no demuestra que el mercado esté subestimando el crecimiento, la rentabilidad o la calidad competitiva de ING. Tampoco permite validar retornos sobre capital, evolución comparable de ingresos o capacidad de reinversión.
+El consenso de analistas observado es de **USD 36,67**, con rango de **USD 32–43**, frente a una cotización informada de **USD 30,295 al 2026-12-0[fecha incompleta en el input]**. La fuente y la fecha exacta de la cotización deben verificarse. Los extremos del rango se utilizan únicamente como anclas de escenarios de consenso, no como estimaciones de valor intrínseco ni resultados garantizados.
+
+La conclusión de que el mercado subestima a ING **no está validada**: falta una valoración propia defendible y evidencia suficiente sobre crecimiento sostenible, rentabilidad, riesgo y capital. La señal justifica investigación fundamental adicional, no una decisión de inversión por sí sola.
 
 ## 6. Riesgos y Contra-Tesis
 
 **Riesgos identificados en la investigación:**
 
-| Riesgo | Evaluación proporcionada | Implicación |
-|---|---|---|
-| Deterioro crediticio | Impacto alto, probabilidad media, según AOIF | Una recesión, el aumento del desempleo o la presión sobre hogares y empresas podrían deteriorar la calidad de los activos. |
-| Compresión del margen de intereses | Impacto alto, probabilidad media, según AOIF | Cambios en tipos, competencia por depósitos o encarecimiento de la financiación podrían reducir la rentabilidad. |
-| FCF volátil | La serie reportada alterna entre valores positivos y negativos | No se puede establecer una tendencia comparable de generación de caja; el FCF convencional requiere cautela en banca. |
-| Interpretación del balance | Net cash reportado negativo y de mayor magnitud en el dato más reciente | La definición y relevancia del dato para un banco no están verificadas; no debe equipararse sin más con endeudamiento corporativo convencional. |
-| Evidencia insuficiente | Faltan datos comparables de ingresos, retornos sobre capital, acciones diluidas y balance | Limita la evaluación de crecimiento, rentabilidad, estructura de capital y dilución. |
+- **Ciclo crediticio — impacto alto, probabilidad media, según AOIF:** una desaceleración podría deteriorar la calidad crediticia en hipotecas, consumo, pymes o cartera corporativa.
+- **Tipos de interés y depósitos — impacto medio, probabilidad alta, según AOIF:** cambios de tipos y competencia por depósitos podrían presionar el margen de interés neto y los ingresos.
+- **Crecimiento no conciliado:** no se ha separado el efecto de volúmenes, márgenes, precios, adquisiciones o factores no recurrentes.
+- **Interpretación de métricas bancarias:** FCF, net cash, deuda total y current ratio pueden ser inadecuados o insuficientes sin definiciones y contexto específicos de una entidad bancaria.
+- **Riesgo de valoración:** el consenso observado no sustituye una estimación de valor intrínseco; el PER aportado carece de período y base verificables.
+- **Evidencia incompleta de rentabilidad y capital:** no se proporcionan series comparables de rentabilidad sobre capital, coste del riesgo ni ratios regulatorias.
 
-**Contra-tesis:** la información disponible no acredita un moat amplio ni una trayectoria financiera de crecimiento y retornos sostenible. Además, la sensibilidad a los tipos y al coste de los depósitos podría presionar la rentabilidad. No hay evidencia suficiente para concluir que la cotización observada implique una valoración atractiva.
+**Contra-tesis:** los datos disponibles no permiten determinar si el crecimiento observado es sostenible ni si ING está subvalorada. Un deterioro crediticio, presión persistente sobre los márgenes o debilidad en capital o liquidez podrían contrarrestar el crecimiento reportado.
 
-**Triggers de falsación y seguimiento:**
+**Falsadores a monitorear:**
 
-- Resultados comparables que muestren deterioro persistente de ingresos o beneficios frente a períodos anteriores.
-- Evidencia financiera posterior que cambie la interpretación de la serie de FCF o de net cash usada en este análisis.
-- Datos que confirmen una presión sostenida sobre el margen de intereses, la calidad crediticia o el coste de los depósitos.
-- Una serie comparable de acciones que revele una dilución relevante; actualmente no es evaluable.
+1. Informes posteriores que muestren contracción persistente de ingresos o beneficios frente a los períodos observados.
+2. Datos verificables que muestren deterioro material de la calidad crediticia, el capital o la liquidez.
 
 ## 7. Catalizadores y Timeline
 
-No se proporciona una fecha futura confirmada para una publicación de resultados u otro evento corporativo.
-
-| Catalizador | Fecha esperada | Impacto potencial | Condición de análisis |
+| Fecha o hito | Evento / indicador | Impacto potencial | Estado de la evidencia |
 |---|---|---|---|
-| Publicación de resultados financieros | No disponible en el paquete | Podría permitir reevaluar crecimiento, rentabilidad y evolución del balance. | Se necesitan cifras comparables y definiciones verificables. |
-| Actualizaciones sobre asignación de capital y acciones en circulación | Sin fecha confirmada | Podrían aportar información sobre retornos de capital, dilución y prioridades de la dirección. | Hace falta un historial suficiente de acciones y decisiones de capital. |
+| Próximos informes financieros; fecha no especificada | Confirmar la continuidad y composición del crecimiento de ingresos y beneficios | Podría fortalecer o debilitar la hipótesis de crecimiento sostenible | Hito de seguimiento; no es una previsión de resultado |
+| Próximos informes financieros; fecha no especificada | Conciliar el ingreso neto TTM al 2026-09-30 con los resultados FY y períodos posteriores | Aclararía la tendencia de beneficios | Requiere datos comparables |
+| Próximos informes y divulgaciones regulatorias; fecha no especificada | Verificar rentabilidad, coste del riesgo, calidad crediticia, capital y liquidez | Permitiría evaluar resiliencia y capacidad de distribución de capital | Datos aún no incluidos |
+| Próximos períodos; fecha no especificada | Seguir margen de interés neto, sensibilidad a tipos, coste y retención de depósitos, comisiones y ratio coste-ingreso | Ayudaría a distinguir crecimiento de volúmenes, márgenes y otras fuentes | Métricas propuestas por AOIF para seguimiento |
 
-Los resultados financieros posteriores son un catalizador informativo, no una previsión de que los resultados vayan a mejorar. Los cambios en tipos, condiciones crediticias y competencia por depósitos son factores relevantes para ING y también para otros bancos como [[HSBC]], [[JPM]], [[C]] y [[LYG]].
+No se proporcionan fechas de publicación ni eventos corporativos concretos. Los catalizadores anteriores son hitos de verificación, no anuncios confirmados.
 
 ## 8. Marco de Valoración
 
-No hay datos suficientes para estimar con rigor el valor intrínseco de ING. AOIF consigna un PER de 9,16, pero indica que no se dispone de fecha de referencia, fuente verificable ni datos suficientes para contrastar el múltiplo o calcular valor intrínseco. En consecuencia, ese dato no debe tratarse como una valoración validada.
+La valoración intrínseca se considera **no estimable con rigor** a partir de la información disponible. El PER de 9,05 suministrado por AOIF no tiene fecha, precio ni beneficio de referencia verificables. Además, no se aportan series suficientes de rentabilidad, coste de capital, crecimiento sostenible, riesgo crediticio o capital regulatorio.
 
-Para un banco, la investigación debería priorizar métricas y métodos compatibles con su estructura financiera, como la rentabilidad sobre capital tangible, el crecimiento de valor contable tangible por acción, la calidad de activos y la generación de beneficios. El paquete actual no incluye los datos comparables necesarios para aplicar esos enfoques ni para construir una sensibilidad fundamentada.
+Para un banco, conviene priorizar una valoración basada en beneficios y capital —por ejemplo, múltiplos de beneficios o de valor contable ajustados por rentabilidad y riesgo— y contrastarla con escenarios de margen de interés, coste del riesgo y necesidades de capital. El FCF yield y el EV/EBITDA informados como 0 no deben tomarse como resultados económicos: no hay base suficiente para considerarlos métricas útiles o validadas en este caso.
 
-Como referencias de mercado, la investigación registra una cotización de **USD 30,295 al 2026-12-01** y un rango de objetivos de analistas de **USD 32 a USD 43**, observado al **2026-12-02**. El análisis de escenarios los utiliza como anclas observadas:
+**Escenarios de consenso informados para el horizonte al 2027-12-31:**
 
-| Escenario | Objetivo observado | Interpretación |
+| Escenario | Precio objetivo | Interpretación |
 |---|---:|---|
-| Bajista | USD 32 | Extremo inferior del rango de objetivos de analistas; no es un valor intrínseco ni un precio garantizado. |
-| Alcista | USD 43 | Extremo superior del rango de objetivos de analistas; no es un valor intrínseco ni un precio garantizado. |
+| Bajista | USD 32 | Extremo bajo observado del rango de consenso; no es una valoración intrínseca |
+| Alcista | USD 43 | Extremo alto observado del rango de consenso; no es una valoración intrínseca |
 
-El horizonte indicado para esos escenarios es el **2027-12-02**. La diferencia entre la cotización y esos objetivos no valida por sí misma un error de valoración. Faltan estimaciones operativas verificables y una metodología explícita para estimar valor intrínseco y margen de seguridad.
+Las anclas corresponden a un rango de consenso indicado de USD 32–43. No se suministran probabilidades, supuestos financieros explícitos ni un escenario base. Por tanto, no permiten calcular una expectativa ponderada ni un margen de seguridad defendible. El paquete indica que el margen de seguridad es insuficiente.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cómo evolucionan los ingresos, beneficios y retornos sobre capital en períodos comparables? ¿Qué componentes explican sus cambios?
-2. ¿Cuáles son las series verificables de margen de intereses, coste de depósitos, crecimiento de préstamos e ingresos por comisiones?
-3. ¿Qué datos permiten evaluar la calidad crediticia, las provisiones, la composición de activos y la solvencia?
-4. ¿Qué definiciones y unidades usa Stock Analysis para FCF, net cash y current ratio, y cuáles son pertinentes para analizar un banco?
-5. ¿Qué datos comparables de acciones diluidas, capital, efectivo y balance permiten evaluar la evolución por acción y la estructura financiera?
-6. ¿Qué evidencia reciente existe sobre asignación de capital, incentivos, participación accionarial de insiders y composición del consejo?
-7. ¿Cuál es la fecha de la próxima publicación de resultados y qué cifras comparables incluirá?
-8. ¿Qué supuestos, período y metodología sustentan el PER de 9,16 y los objetivos de analistas de USD 32–43?
-9. ¿Cómo se compara ING con bancos como [[HSBC]], [[JPM]], [[C]] y [[LYG]] en crecimiento, rentabilidad, coste de depósitos y calidad de activos?
+1. ¿Cuáles son la rentabilidad sobre capital, el coste del riesgo y las ratios regulatorias de ING en períodos comparables?
+2. ¿Qué parte del crecimiento proviene de volúmenes, márgenes, precios, adquisiciones o factores no recurrentes?
+3. ¿Cuál es la unidad monetaria exacta de las cifras de ingresos e ingreso neto atribuidas a StockAnalysis, y cómo se concilian con los estados financieros de ING?
+4. ¿Qué períodos y definiciones respaldan el crecimiento de ingresos del 27,08%, el margen operativo del 52,03%, el ROIC del 16,75% y el PER de 9,05 atribuidos por AOIF?
+5. ¿Cómo han evolucionado el margen de interés neto, el coste y la retención de depósitos, los ingresos por comisiones y la ratio coste-ingreso?
+6. ¿Cuál es la evolución de morosidad, provisiones, coste del riesgo y exposición por tipo de préstamo y geografía?
+7. ¿Qué significan exactamente las partidas de FCF, net cash y deuda total citadas, y son comparables con las métricas apropiadas para un banco?
+8. ¿Cuáles son la cotización y la fecha exactas asociadas al consenso de USD 36,67 y a su rango de USD 32–43?
+9. ¿Qué evidencia sustenta las valoraciones cualitativas sobre posición de liderazgo, moat, alineamiento de insiders y calidad del management?
+10. ¿Qué políticas y restricciones de capital determinan la capacidad de ING para mantener o modificar sus distribuciones a accionistas?
 
-**Conclusión de investigación:** la oportunidad permanece en la categoría de **investigación fundamental incompleta**. La valoración, la calidad del negocio, la tendencia financiera y la asignación de capital requieren evidencia adicional antes de formular una conclusión de inversión.
+**Estado de la investigación:** pendiente de validación fundamental. La evidencia disponible permite formular preguntas y definir indicadores de seguimiento, pero no confirmar una ventaja competitiva duradera ni una valoración atractiva.
 
 ---
 

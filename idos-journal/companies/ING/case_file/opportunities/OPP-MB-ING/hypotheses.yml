@@ -1,215 +1,218 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El precio de cierre del 2027-11-20 es menos de un 15% superior al cierre
-      del 2026-11-20.
+  - condition: El promedio anual de préstamos o depósitos de clientes en FY2028 crece
+      menos del 3% frente a FY2027.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El precio de cierre del 2027-11-20 es igual o inferior al cierre del
-      2026-11-20.
+  - condition: Los ingresos por comisiones de FY2028 crecen menos del 5% frente a
+      FY2027.
     metric: ''
     threshold: 0.0
     triggered: false
-  falsification_conditions:
-  - El precio de cierre del 2027-11-20 es menos de un 15% superior al cierre del 2026-11-20.
-  - El precio de cierre del 2027-11-20 es igual o inferior al cierre del 2026-11-20.
-  horizon: medio
-  id: H4-OPP-MB-ING
-  opportunity_id: OPP-MB-ING
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-11-20'
-    expected: 15.0
-    met: null
-    metric: Rentabilidad de precio a doce meses, excluidos dividendos
-    prediction: El precio de cierre de la acción ordinaria de ING en su cotización
-      principal será al menos un 15% superior al cierre del 2026-11-20, sin incluir
-      dividendos, para el 2027-11-20.
-    unit: '%'
-  priority: important
-  probability: 0.5
-  rationale: La tesis indica que el precio está por debajo del límite inferior de
-    valoración de analistas, lo que podría ofrecer potencial de revalorización. Como
-    no se proporciona una cotización ni el rango de consenso verificable, la hipótesis
-    se formula contra el precio de cierre observable en la fecha de corte y no depende
-    de un precio objetivo no especificado.
-  review_trigger: Abandonar la hipótesis si, al cierre del 2027-11-20, la rentabilidad
-    de precio frente al cierre del 2026-11-20 es inferior al 15%; reevaluar antes
-    si ING publica una caída de CET1 por debajo del 13,0% o los ingresos netos por
-    intereses de 2027 apuntan a una contracción.
-  secondary_hypotheses:
-  - H1-OPP-MB-ING
-  - H2-OPP-MB-ING
-  statement: La acción de ING obtendrá una rentabilidad de precio positiva y material
-    a doce meses, si el mercado reconoce una mejora de ingresos y no se deteriora
-    la solvencia.
-  status: ACTIVE
-  ticker: ING
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El crecimiento de préstamos ajustado por divisas entre el cierre de
-      2026 y el de 2027 es inferior al 2%.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La ratio de préstamos dudosos aumenta más de 0,2 puntos porcentuales
-      frente al cierre de 2026.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: ING no publica datos comparables que permitan evaluar la cartera y
-      su calidad crediticia.
+  - condition: El crecimiento de ingresos totales de FY2028 es negativo frente a FY2027.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El crecimiento de préstamos ajustado por divisas entre el cierre de 2026 y el
-    de 2027 es inferior al 2%.
-  - La ratio de préstamos dudosos aumenta más de 0,2 puntos porcentuales frente al
-    cierre de 2026.
-  - ING no publica datos comparables que permitan evaluar la cartera y su calidad
-    crediticia.
+  - El promedio anual de préstamos o depósitos de clientes en FY2028 crece menos del
+    3% frente a FY2027.
+  - Los ingresos por comisiones de FY2028 crecen menos del 5% frente a FY2027.
+  - El crecimiento de ingresos totales de FY2028 es negativo frente a FY2027.
   horizon: medio
   id: H1-OPP-MB-ING
   opportunity_id: OPP-MB-ING
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 4.0
+    deadline: '2029-02-28'
+    expected: 3.0
     met: null
-    metric: Crecimiento de préstamos a clientes ajustado por divisas entre el cierre
-      de 2026 y el cierre de 2027
-    prediction: En los resultados del ejercicio 2027, el saldo de préstamos a clientes
-      de ING, excluido el efecto de divisas y comparado con el cierre de 2026, habrá
-      aumentado al menos un 4%, y la ratio de préstamos dudosos no habrá subido más
-      de 0,2 puntos porcentuales frente al cierre de 2026.
-    unit: porcentaje mínimo
+    metric: Crecimiento interanual de saldos promedio de préstamos y depósitos; crecimiento
+      de ingresos por comisiones
+    prediction: En FY2028, el promedio anual de préstamos a clientes y depósitos de
+      clientes será al menos un 3% superior al de FY2027, y los ingresos por comisiones
+      de FY2028 superarán a los de FY2027 en al menos un 5%.
+    unit: '% mínimo para préstamos y depósitos; 5% mínimo para comisiones'
   priority: important
   probability: 0.5
-  rationale: La presencia de ING en varios mercados europeos y su actividad minorista
-    y mayorista podrían permitirle atender demanda de crédito en distintos segmentos.
-    Sin embargo, la información disponible no demuestra que exista crecimiento de
-    demanda ni que ING pueda expandir la cartera manteniendo estándares de riesgo;
-    esta hipótesis se plantea como una prueba, no como una conclusión respaldada por
-    evidencia suficiente.
-  review_trigger: Dejar de creerla si los resultados del primer semestre de 2027 muestran
-    crecimiento de préstamos ajustado por divisas inferior al 2% interanual o un aumento
-    de más de 0,2 puntos porcentuales en la ratio de préstamos dudosos frente al cierre
-    de 2026.
+  rationale: Una franquicia diversificada entre países y clientes minoristas y mayoristas
+    puede ampliar saldos y generar ingresos por comisiones, compensando la normalización
+    del margen de intereses. La evidencia facilitada confirma crecimiento de ingresos
+    entre FY2022 y FY2025, pero no permite verificar su composición ni durabilidad;
+    por ello, esta hipótesis requiere contrastar saldos e ingresos por fuente.
+  review_trigger: Dejar de creerla si los resultados anuales de FY2028 muestran crecimiento
+    inferior al umbral en préstamos o depósitos, o si las comisiones no alcanzan el
+    crecimiento previsto.
   secondary_hypotheses: []
-  statement: ING aumentará su cartera de préstamos en 2027 sin que el deterioro de
-    la calidad crediticia anule el crecimiento.
+  statement: ING sostendrá el crecimiento de su negocio bancario mediante expansión
+    moderada de préstamos y depósitos, sin depender exclusivamente de subidas de tipos
+    de interés.
   status: ACTIVE
   ticker: ING
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El ROE reportado para el ejercicio 2027 es inferior al 11%.
+  - condition: El RoTE de FY2028 es inferior al 13%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El ROE alcanza el 12% solo por una ganancia extraordinaria identificada
-      por ING, excluida de su medida subyacente.
+  - condition: La diferencia entre el RoTE de FY2028 y el coste de capital estimado
+      al cierre de FY2028 es inferior a 2 puntos porcentuales.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: No es posible comparar el ROE de 2027 con el de 2026 por cambios metodológicos
-      no conciliados.
+  - condition: La entidad registra pérdidas netas en FY2028.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El ROE reportado para el ejercicio 2027 es inferior al 11%.
-  - El ROE alcanza el 12% solo por una ganancia extraordinaria identificada por ING,
-    excluida de su medida subyacente.
-  - No es posible comparar el ROE de 2027 con el de 2026 por cambios metodológicos
-    no conciliados.
+  - El RoTE de FY2028 es inferior al 13%.
+  - La diferencia entre el RoTE de FY2028 y el coste de capital estimado al cierre
+    de FY2028 es inferior a 2 puntos porcentuales.
+  - La entidad registra pérdidas netas en FY2028.
   horizon: medio
   id: H2-OPP-MB-ING
   opportunity_id: OPP-MB-ING
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 12.0
+    deadline: '2029-02-28'
+    expected: 13.0
     met: null
-    metric: ROE subyacente del ejercicio 2027
-    prediction: La rentabilidad sobre el capital (ROE) de ING para el ejercicio 2027
-      será igual o superior al 12%, según la definición reportada por la entidad.
-    unit: porcentaje mínimo
+    metric: RoTE FY2028 y diferencial frente al coste de capital
+    prediction: El RoTE reportado para FY2028 será igual o superior al 13% y superará
+      en al menos 2 puntos porcentuales la estimación de coste de capital de ING vigente
+      al cierre de FY2028.
+    unit: '% de RoTE mínimo; diferencial mínimo de 2 puntos porcentuales'
   priority: critical
   probability: 0.5
-  rationale: La diversificación entre banca minorista y mayorista y entre mercados
-    podría amortiguar la debilidad de un segmento concreto y sostener la rentabilidad.
-    El contexto disponible no permite verificar que esa diversificación se traduzca
-    en retornos superiores o sostenibles; la hipótesis se confirmaría únicamente si
-    la métrica publicada alcanza el umbral indicado.
-  review_trigger: Dejar de creerla si el ROE subyacente acumulado del primer semestre
-    de 2027 es inferior al 10% o si ING reduce explícitamente su expectativa de rentabilidad
-    para el conjunto de 2027 por debajo del 12%.
+  rationale: El crecimiento de ingresos solo crea valor para el accionista si se traduce
+    en beneficios y retornos adecuados después de costes, provisiones y pérdidas crediticias.
+    La información disponible no establece la trayectoria del RoTE ni el coste de
+    capital, por lo que la hipótesis se formula como un umbral verificable con resultados
+    publicados y una estimación de coste de capital definida antes de contrastarla.
+  review_trigger: Dejar de creerla cuando ING publique los resultados de FY2028 si
+    el RoTE es inferior al 13% o no supera el coste de capital en al menos 2 puntos
+    porcentuales.
   secondary_hypotheses:
   - H1-OPP-MB-ING
-  statement: ING mantendrá una rentabilidad sobre el capital elevada durante 2027,
-    pese a la incertidumbre sobre la evolución de ingresos, costes y riesgo de crédito.
+  statement: ING convertirá el crecimiento de su actividad en rentabilidad sobre el
+    capital sostenible, manteniendo una rentabilidad sobre el patrimonio tangible
+    superior al coste de capital estimado.
   status: ACTIVE
   ticker: ING
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de ING menos la del EURO STOXX Banks es inferior
-      a 5 puntos porcentuales en la fecha objetivo.
+  - condition: El coste del riesgo de FY2028 supera 35 puntos básicos.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La rentabilidad relativa es negativa en la fecha objetivo.
+  - condition: El ratio de préstamos dudosos al cierre de FY2028 es igual o superior
+      al 3%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: No se pueden verificar precios ajustados por dividendos y el rendimiento
-      total comparable de ambas inversiones.
+  - condition: ING comunica un deterioro material de la cobertura de préstamos dudosos
+      frente al cierre de FY2027 sin una explicación transitoria verificable.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de ING menos la del EURO STOXX Banks es inferior a 5 puntos
-    porcentuales en la fecha objetivo.
-  - La rentabilidad relativa es negativa en la fecha objetivo.
-  - No se pueden verificar precios ajustados por dividendos y el rendimiento total
-    comparable de ambas inversiones.
+  - El coste del riesgo de FY2028 supera 35 puntos básicos.
+  - El ratio de préstamos dudosos al cierre de FY2028 es igual o superior al 3%.
+  - ING comunica un deterioro material de la cobertura de préstamos dudosos frente
+    al cierre de FY2027 sin una explicación transitoria verificable.
   horizon: medio
   id: H3-OPP-MB-ING
   opportunity_id: OPP-MB-ING
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-12-02'
-    expected: 5.0
+    deadline: '2029-02-28'
+    expected: 35.0
     met: null
-    metric: Rentabilidad total de ING menos rentabilidad total del EURO STOXX Banks
-    prediction: Entre 2026-12-02 y 2028-12-02, la rentabilidad total de ING, incluidos
-      dividendos reinvertidos, superará la rentabilidad total del índice EURO STOXX
-      Banks en al menos 5 puntos porcentuales.
-    unit: puntos porcentuales acumulados
+    metric: Coste del riesgo y ratio de préstamos dudosos
+    prediction: El coste del riesgo acumulado de FY2028 será igual o inferior a 35
+      puntos básicos y el ratio de préstamos dudosos al cierre de FY2028 será inferior
+      al 3%.
+    unit: puntos básicos máximos de coste del riesgo; ratio de préstamos dudosos inferior
+      al 3%
   priority: important
   probability: 0.5
-  rationale: Si ING demuestra crecimiento de la cartera con riesgo controlado y sostiene
-    un ROE elevado, esos resultados podrían favorecer su valoración relativa. No hay
-    evidencia disponible que demuestre que el mercado esté infravalorando a ING ni
-    que sus acciones vayan a superar a las del sector; por ello, la hipótesis se basa
-    en una comparación futura verificable y no presupone una valoración atractiva
-    actual.
-  review_trigger: Dejar de creerla si, al cierre de 2027-12-02, ING acumula una rentabilidad
-    total al menos 10 puntos porcentuales inferior a la del EURO STOXX Banks y no
-    existe una mejora observable en ROE o calidad crediticia que revierta esa diferencia.
+  rationale: La expansión del crédito puede impulsar ingresos, pero también elevar
+    las pérdidas si se deteriora la capacidad de pago de los clientes. Sin datos suficientes
+    sobre morosidad, provisiones y pérdidas crediticias, la resiliencia debe evaluarse
+    directamente mediante el coste del riesgo publicado por la entidad.
+  review_trigger: Dejar de creerla si los resultados de FY2028 incumplen cualquiera
+    de los dos umbrales principales, o si antes de esa fecha ING informa de un deterioro
+    crediticio que hace probable su incumplimiento.
   secondary_hypotheses:
   - H1-OPP-MB-ING
+  statement: La calidad de los beneficios de ING resistirá un deterioro crediticio
+    moderado sin que las pérdidas por riesgo de crédito absorban una proporción excesiva
+    de los ingresos.
+  status: ACTIVE
+  ticker: ING
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La rentabilidad total de ING durante el periodo es igual o inferior
+      a la del índice Euro Stoxx Banks.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La rentabilidad total de ING supera la del índice, pero por menos de
+      5 puntos porcentuales.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El exceso de rentabilidad observado depende de un cambio metodológico
+      o de una serie de precios que no incluya dividendos reinvertidos para ambas
+      alternativas.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La rentabilidad total de ING durante el periodo es igual o inferior a la del índice
+    Euro Stoxx Banks.
+  - La rentabilidad total de ING supera la del índice, pero por menos de 5 puntos
+    porcentuales.
+  - El exceso de rentabilidad observado depende de un cambio metodológico o de una
+    serie de precios que no incluya dividendos reinvertidos para ambas alternativas.
+  horizon: medio
+  id: H4-OPP-MB-ING
+  opportunity_id: OPP-MB-ING
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-12-31'
+    expected: 5.0
+    met: null
+    metric: Exceso de rentabilidad total de ING frente al índice Euro Stoxx Banks
+    prediction: Entre el cierre del 31 de diciembre de 2026 y el cierre del 31 de
+      diciembre de 2028, la rentabilidad total de la acción de ING, incluidos dividendos
+      reinvertidos, superará en al menos 5 puntos porcentuales la rentabilidad total
+      del índice Euro Stoxx Banks.
+    unit: puntos porcentuales acumulados entre 2026-12-31 y 2028-12-31
+  priority: informational
+  probability: 0.5
+  rationale: 'Un crecimiento rentable y respaldado por pérdidas crediticias controladas
+    puede reducir la incertidumbre sobre la sostenibilidad de los beneficios y favorecer
+    una mejor valoración relativa. Esta es una hipótesis de mercado, no una consecuencia
+    automática: depende de que los resultados se traduzcan en expectativas y precios
+    superiores a los de sus comparables.'
+  review_trigger: Abandonar la hipótesis al cierre del 31 de diciembre de 2028 si
+    ING no supera al índice en al menos 5 puntos porcentuales; reducir la confianza
+    antes si H2 o H3 quedan falsadas en resultados publicados.
+  secondary_hypotheses:
   - H2-OPP-MB-ING
-  statement: La rentabilidad total para el accionista de ING superará a la del índice
-    EURO STOXX Banks entre la fecha de corte y diciembre de 2028.
+  - H3-OPP-MB-ING
+  statement: Si ING demuestra crecimiento de actividad, rentabilidad sobre el capital
+    y calidad crediticia dentro de los umbrales planteados, su acción ofrecerá una
+    rentabilidad total superior a la del índice Euro Stoxx Banks.
   status: ACTIVE
   ticker: ING
   version: 1

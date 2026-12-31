@@ -1,181 +1,211 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Los ingresos consolidados del ejercicio fiscal terminado el 2027-03-31
-      crecen menos de 3% interanual.
+  - condition: Las unidades vendidas de motocicletas en el ejercicio fiscal 2028 no
+      superan las del ejercicio fiscal 2027 en al menos un 5%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Honda informa una caída interanual de ingresos para ese ejercicio.
+  - condition: El margen operativo del segmento de motocicletas en el ejercicio fiscal
+      2028 es inferior al 10%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: Honda deja de divulgar datos segmentarios suficientes para verificar
+      ventas y beneficio operativo de motocicletas.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Los ingresos consolidados del ejercicio fiscal terminado el 2027-03-31 crecen
-    menos de 3% interanual.
-  - Honda informa una caída interanual de ingresos para ese ejercicio.
+  - Las unidades vendidas de motocicletas en el ejercicio fiscal 2028 no superan las
+    del ejercicio fiscal 2027 en al menos un 5%.
+  - El margen operativo del segmento de motocicletas en el ejercicio fiscal 2028 es
+    inferior al 10%.
+  - Honda deja de divulgar datos segmentarios suficientes para verificar ventas y
+    beneficio operativo de motocicletas.
   horizon: medio
   id: H1-OPP-MB-HMC
   opportunity_id: OPP-MB-HMC
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-06-30'
-    expected: 3.0
+    deadline: '2028-06-30'
+    expected: 5.0
     met: null
-    metric: Crecimiento interanual de ingresos consolidados
-    prediction: En los resultados del ejercicio fiscal terminado el 2027-03-31, Honda
-      informará un aumento de al menos 3% en los ingresos consolidados frente al ejercicio
-      anterior, medido en yenes y sin ajustar por tipo de cambio.
-    unit: porcentaje mínimo
+    metric: Crecimiento interanual de unidades de motocicletas vendidas en FY2028
+    prediction: En el ejercicio fiscal terminado el 31 de marzo de 2028, las unidades
+      de motocicletas vendidas por Honda superarán en al menos un 5% las del ejercicio
+      fiscal terminado el 31 de marzo de 2027 y el margen operativo del segmento de
+      motocicletas será de al menos el 10%.
+    unit: '%'
   priority: important
   probability: 0.5
-  rationale: El contexto indica potencial de crecimiento de ingresos. Si la demanda
-    y las entregas se mantienen, el aumento de ventas puede reflejarse en ingresos
-    consolidados, aunque no garantiza una mejora de rentabilidad.
-  review_trigger: Dejar de creerla si los resultados anuales publicados antes del
-    2027-06-30 muestran crecimiento de ingresos inferior al 3% interanual.
+  rationale: La escala de Honda en motocicletas puede sostener volumen y eficiencia
+    operativa, pero la información disponible no demuestra por sí sola que el crecimiento
+    se traduzca en retornos sostenibles. La hipótesis exige comprobar conjuntamente
+    expansión de ventas y margen en los informes segmentarios.
+  review_trigger: Dejar de creerla si los resultados anuales del ejercicio fiscal
+    terminado el 31 de marzo de 2028 muestran crecimiento de unidades inferior al
+    5% o margen operativo inferior al 10%.
   secondary_hypotheses: []
-  statement: Los ingresos consolidados de Honda crecerán en el ejercicio fiscal que
-    termina el 2027-03-31, impulsados por la demanda de sus negocios principales.
+  statement: Honda aumentará las ventas de motocicletas y conservará una rentabilidad
+    operativa sólida en ese negocio durante el ejercicio fiscal que termina el 31
+    de marzo de 2028.
   status: ACTIVE
   ticker: HMC
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El flujo de caja libre calculado con los estados anuales es igual o
-      inferior a cero.
+  - condition: El margen operativo consolidado del ejercicio fiscal 2028 es inferior
+      al 4%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El flujo de caja libre positivo es inferior a 100.000 millones de yenes.
+  - condition: El beneficio operativo consolidado del ejercicio fiscal 2028 es negativo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El margen mejora solo por partidas extraordinarias y, excluyéndolas
+      según la conciliación publicada por Honda, queda por debajo del 4%.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El flujo de caja libre calculado con los estados anuales es igual o inferior a
-    cero.
-  - El flujo de caja libre positivo es inferior a 100.000 millones de yenes.
+  - El margen operativo consolidado del ejercicio fiscal 2028 es inferior al 4%.
+  - El beneficio operativo consolidado del ejercicio fiscal 2028 es negativo.
+  - El margen mejora solo por partidas extraordinarias y, excluyéndolas según la conciliación
+    publicada por Honda, queda por debajo del 4%.
   horizon: medio
   id: H2-OPP-MB-HMC
   opportunity_id: OPP-MB-HMC
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-06-30'
-    expected: 100.0
+    deadline: '2028-06-30'
+    expected: 4.0
     met: null
-    metric: Flujo de caja libre consolidado
-    prediction: Para el ejercicio fiscal terminado el 2027-03-31, el flujo de caja
-      libre consolidado —flujo de efectivo de actividades operativas menos compras
-      de propiedades, planta y equipo— será positivo y alcanzará al menos 100.000
-      millones de yenes.
-    unit: miles de millones de yenes, mínimo
+    metric: Margen operativo consolidado en FY2028
+    prediction: El margen operativo consolidado de Honda será de al menos el 4% en
+      el ejercicio fiscal terminado el 31 de marzo de 2028.
+    unit: '%'
   priority: critical
   probability: 0.5
-  rationale: La tesis identifica la generación de efectivo como una limitación para
-    el atractivo de la acción. Un flujo de caja libre positivo indicaría que la caja
-    operativa alcanza para cubrir las inversiones de capital, aunque no demostraría
-    por sí solo una mejora duradera.
-  review_trigger: Dejar de creerla si los estados financieros anuales publicados antes
-    del 2027-06-30 muestran flujo de caja libre inferior a 100.000 millones de yenes.
+  rationale: El TTM al 30 de septiembre de 2026 reporta EBIT negativo, por lo que
+    la recuperación no debe darse por supuesta. La hipótesis es que una mejora de
+    la mezcla de productos, control de costes y contribución de los negocios de motocicletas,
+    automóviles, servicios financieros y productos de potencia permitirá convertir
+    ingresos en beneficio operativo.
+  review_trigger: Dejar de creerla si los resultados anuales del ejercicio fiscal
+    2028 muestran margen operativo inferior al 4% o EBIT negativo.
   secondary_hypotheses:
   - H1-OPP-MB-HMC
-  statement: Honda mejorará su generación de efectivo y registrará flujo de caja libre
-    consolidado positivo en el ejercicio fiscal terminado el 2027-03-31.
+  statement: Honda recuperará la rentabilidad operativa consolidada y alcanzará un
+    margen operativo positivo y significativo en el ejercicio fiscal 2028.
   status: ACTIVE
   ticker: HMC
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La cobertura de intereses calculada con las cuentas anuales es inferior
-      a 5,0 veces.
+  - condition: El ROIC del ejercicio fiscal 2029 es inferior al 8%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El resultado operativo cae interanualmente mientras los gastos por
-      intereses se mantienen o aumentan.
+  - condition: El ROIC no supera en al menos 2 puntos porcentuales el coste de capital
+      divulgado por Honda.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: Honda no publica datos suficientes para calcular de forma reproducible
+      el ROIC o para contrastarlo con su coste de capital.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La cobertura de intereses calculada con las cuentas anuales es inferior a 5,0
-    veces.
-  - El resultado operativo cae interanualmente mientras los gastos por intereses se
-    mantienen o aumentan.
-  horizon: medio
+  - El ROIC del ejercicio fiscal 2029 es inferior al 8%.
+  - El ROIC no supera en al menos 2 puntos porcentuales el coste de capital divulgado
+    por Honda.
+  - Honda no publica datos suficientes para calcular de forma reproducible el ROIC
+    o para contrastarlo con su coste de capital.
+  horizon: largo
   id: H3-OPP-MB-HMC
   opportunity_id: OPP-MB-HMC
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-06-30'
-    expected: 5.0
+    deadline: '2029-06-30'
+    expected: 8.0
     met: null
-    metric: Resultado operativo dividido por gastos por intereses
-    prediction: En el ejercicio fiscal terminado el 2027-03-31, la cobertura de intereses
-      consolidada, definida como resultado operativo dividido por gastos por intereses,
-      será de al menos 5,0 veces.
-    unit: veces, mínimo
-  priority: critical
+    metric: ROIC consolidado en FY2029
+    prediction: En el ejercicio fiscal terminado el 31 de marzo de 2029, el ROIC consolidado
+      de Honda será de al menos el 8% y superará en al menos 2 puntos porcentuales
+      el coste de capital medio ponderado que la compañía publique para ese ejercicio.
+    unit: '%'
+  priority: important
   probability: 0.5
-  rationale: El crecimiento de los ingresos podría contribuir a elevar el resultado
-    operativo; si este aumenta más que los gastos por intereses, mejorará la capacidad
-    de cubrirlos. La predicción depende de que los mayores ingresos no sean absorbidos
-    por costes o gastos financieros.
-  review_trigger: Dejar de creerla si los resultados anuales publicados antes del
-    2027-06-30 muestran una cobertura inferior a 5,0 veces.
+  rationale: La tesis de inversión requiere que la escala y la reinversión generen
+    valor económico. El EBIT y el beneficio neto TTM negativos al 30 de septiembre
+    de 2026 no validan esa conversión; por ello, la prueba debe basarse en un retorno
+    sobre el capital publicado y comparable con el coste de capital que Honda divulgue.
+  review_trigger: Dejar de creerla cuando se publiquen los resultados del ejercicio
+    fiscal 2029 si no se cumplen simultáneamente ambos umbrales de ROIC y coste de
+    capital, o si no hay información verificable para evaluarlos.
   secondary_hypotheses:
-  - H1-OPP-MB-HMC
-  statement: La cobertura de intereses de Honda mejorará, reduciendo una de las limitaciones
-    financieras señaladas en la tesis.
+  - H2-OPP-MB-HMC
+  statement: Honda demostrará que la recuperación de beneficios produce retornos sobre
+    el capital superiores al coste de capital, en lugar de depender únicamente del
+    crecimiento de ingresos.
   status: ACTIVE
   ticker: HMC
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El precio de cierre de HMC el 2027-12-02 es inferior a 36,96 USD.
+  - condition: La rentabilidad total de Honda en yenes es igual o inferior a la del
+      TOPIX durante el período definido.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El precio de cierre de HMC el 2027-12-02 es igual o inferior a 34,22
-      USD.
+  - condition: Honda supera al TOPIX, pero por menos de 5 puntos porcentuales.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: No es posible calcular ambas rentabilidades con precios de cierre y
+      dividendos verificables.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El precio de cierre de HMC el 2027-12-02 es inferior a 36,96 USD.
-  - El precio de cierre de HMC el 2027-12-02 es igual o inferior a 34,22 USD.
-  horizon: largo
+  - La rentabilidad total de Honda en yenes es igual o inferior a la del TOPIX durante
+    el período definido.
+  - Honda supera al TOPIX, pero por menos de 5 puntos porcentuales.
+  - No es posible calcular ambas rentabilidades con precios de cierre y dividendos
+    verificables.
+  horizon: corto
   id: H4-OPP-MB-HMC
   opportunity_id: OPP-MB-HMC
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
-    expected: 8.0
+    deadline: '2027-12-31'
+    expected: 5.0
     met: null
-    metric: Revalorización del precio de HMC respecto de 34,22 USD
-    prediction: El precio de HMC alcanzará o superará los 36,96 USD al cierre del
-      2027-12-02, equivalente a una subida mínima del 8% respecto de 34,22 USD; la
-      predicción se refiere al precio y excluye dividendos.
-    unit: porcentaje mínimo
-  priority: important
+    metric: Exceso de rentabilidad total de Honda frente al TOPIX
+    prediction: Entre el cierre del 31 de diciembre de 2026 y el cierre del 31 de
+      diciembre de 2027, la rentabilidad total de las acciones de Honda, incluidos
+      dividendos y medida en yenes, superará en al menos 5 puntos porcentuales la
+      rentabilidad total del índice TOPIX.
+    unit: puntos porcentuales
+  priority: informational
   probability: 0.5
-  rationale: El contexto señala que el precio de 34,22 USD queda ligeramente por debajo
-    de la expectativa media del consenso. Esa diferencia ofrece potencial de revalorización
-    si se materializan el crecimiento de ingresos y una mejora financiera, pero no
-    se aporta el valor numérico del consenso.
-  review_trigger: Dejar de creerla si, al cierre del 2027-12-02, HMC cotiza por debajo
-    de 36,96 USD; revisar antes si Honda reduce sus previsiones de resultados o publica
-    una revisión a la baja de sus perspectivas.
+  rationale: Si los inversores observan una recuperación verificable de la rentabilidad
+    y una mejor conversión de escala en beneficios, podrían revisar al alza sus expectativas
+    sobre Honda. La hipótesis es de mercado y puede fallar incluso si mejora el negocio,
+    por cambios de valoración, divisa o condiciones generales del mercado.
+  review_trigger: Dejar de creerla al cierre del 31 de diciembre de 2027 si la rentabilidad
+    total de Honda no supera la del TOPIX en al menos 5 puntos porcentuales.
   secondary_hypotheses:
-  - H1-OPP-MB-HMC
   - H2-OPP-MB-HMC
-  - H3-OPP-MB-HMC
-  statement: La acción de Honda tendrá una revalorización positiva durante los 12
-    meses posteriores al precio de referencia de 34,22 USD, compatible con una infravaloración
-    moderada frente a la expectativa media de consenso mencionada en el contexto.
+  statement: La acción de Honda ofrecerá una rentabilidad total superior a la del
+    mercado japonés durante el año siguiente al corte de análisis.
   status: ACTIVE
   ticker: HMC
   version: 1

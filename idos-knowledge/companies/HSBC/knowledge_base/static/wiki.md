@@ -1,170 +1,140 @@
 ## 1. Visión General de la Compañía
 
-HSBC Holdings plc es un grupo bancario internacional diversificado. Su actividad comprende captar depósitos y financiación, evaluar y originar créditos, y prestar servicios bancarios a personas, hogares, clientes de banca premier y patrimonial, empresas e instituciones.
+HSBC Holdings plc es un grupo bancario internacional diversificado. Opera en banca minorista y gestión patrimonial, banca comercial y servicios bancarios institucionales. Sus actividades incluyen la captación de depósitos y otras fuentes de financiación, la evaluación del riesgo y la originación de crédito, además de la provisión de cuentas, préstamos y otros servicios financieros.
 
-La información disponible identifica Hong Kong, Reino Unido y Corporate and Institutional Banking entre sus segmentos o áreas reportadas. No incluye una descripción completa de las geografías, la composición de ingresos por segmento ni los periodos de referencia de todas las métricas.
+La información disponible identifica franquicias relevantes en Hong Kong y el Reino Unido y clientes minoristas, de gestión patrimonial, pequeñas y medianas empresas y clientes comerciales. No incluye un desglose geográfico completo ni contribuciones por región.
 
-- **Sector:** banca y servicios financieros.
-- **Modelo:** ingresos principalmente por intereses sobre préstamos y activos financieros, junto con comisiones y otros servicios bancarios.
-- **Posición geográfica:** presencia internacional, con énfasis señalado en Hong Kong y Reino Unido.
-- **Fuente de la descripción:** análisis AOIF y DDD; no se aportan referencias documentales externas ni enlaces verificables.
+HSBC participa en una industria madura, intensamente regulada y sensible a los tipos de interés, el crecimiento económico, la calidad crediticia y los requisitos de capital. Entre compañías del mismo sector figuran [[C]], [[JPM]], [[ING]], [[LYG]], [[MFG]] y [[IBN]].
 
-Entre las compañías relacionadas del sector figuran [[C]], [[JPM]], [[ING]], [[LYG]], [[MFG]], [[IBN]], [[ITUB]], [[BSBR]] y [[KB]]. La lista identifica empresas del mismo sector, pero no demuestra por sí sola una relación competitiva directa en cada mercado de HSBC.
+**Estado de la evidencia:** la descripción del negocio y sus segmentos proviene de los materiales de análisis aportados. Las cifras financieras y referencias de mercado señaladas más abajo proceden de las páginas de Stock Analysis citadas en el paquete de investigación; no se proporcionó una conciliación con informes de la compañía.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-### Fuentes de ingresos y cadena de valor
+### Drivers de ingresos
 
-La cadena de valor descrita comprende captación de depósitos y financiación, evaluación y originación de créditos, y prestación de servicios bancarios. Los productos mencionados incluyen banca minorista, depósitos y préstamos personales, hipotecarios y comerciales.
+El modelo bancario obtiene ingresos principalmente de los intereses sobre préstamos y activos financieros, además de comisiones y otros servicios. Los drivers relevantes para evaluar el desempeño incluyen:
 
-Las fuentes de ingresos principales señaladas son:
+- Volumen, composición y coste de los depósitos y otras fuentes de financiación.
+- Demanda, precio y calidad crediticia de los préstamos.
+- Margen de intermediación y comportamiento de los depósitos ante cambios en los tipos de interés.
+- Ingresos por servicios de gestión patrimonial y banca comercial o institucional.
+- Pérdidas crediticias, costes operativos y requisitos de capital.
 
-- Intereses sobre préstamos y activos financieros.
-- Comisiones y otros ingresos por servicios bancarios.
+Los materiales no aportan una descomposición de ingresos por fuente ni explican cuánto de la evolución reportada responde a crecimiento orgánico, divisas o cambios de perímetro.
 
-No se proporcionan desgloses cuantitativos que permitan determinar la contribución de cada producto, cliente, segmento o región.
+### Posición competitiva y moat
 
-### Moat y posición competitiva
+El análisis AOIF caracteriza la posición competitiva como de **líder** y el moat como **estrecho**. Las ventajas potenciales identificadas son la marca, la escala, las relaciones de largo plazo con clientes, las licencias y las capacidades de cumplimiento regulatorio. Estas características podrían apoyar la captación y retención de clientes, pero la evidencia aportada no permite medir su durabilidad ni su impacto económico.
 
-El análisis AOIF califica la amplitud del moat como **estrecha** y la posición competitiva como **líder**, pero no aporta métricas o comparaciones que permitan verificar esas calificaciones. Como posibles ventajas se mencionan la escala internacional, la marca, las relaciones de largo plazo con clientes, la red transfronteriza y las capacidades de servicio.
+El material DDD considera la calidad del negocio **no concluyente**: faltan datos para acreditar una ventaja competitiva durable o retornos incrementales sobre capital. Por tanto, las calificaciones de liderazgo y moat deben tratarse como evaluaciones del análisis, no como hechos verificados independientemente.
 
-La banca está condicionada por los tipos de interés, la competencia por depósitos y clientes, la digitalización y las necesidades regulatorias. La amplitud geográfica y de segmentos podría diversificar las fuentes de ingresos, pero con la información disponible no se puede concluir que reduzca efectivamente la volatilidad ni que produzca retornos superiores.
-
-Los factores competitivos y riesgos macroeconómicos son relevantes también para otras entidades del sector, entre ellas [[JPM]], [[C]], [[ING]] y [[LYG]]; la información aportada no permite comparar sus ventajas o resultados con los de HSBC.
+La competencia incluye grandes bancos internacionales y regionales, entre ellos [[C]], [[JPM]], [[ING]], [[LYG]] y [[IBN]]. No se proporcionan comparaciones de cuota de mercado, costes, rentabilidad por segmento ni retención de clientes.
 
 ## 3. Perfil Financiero
 
-Las métricas siguientes se reproducen como fueron proporcionadas. Salvo donde se indica, no se aportan periodo, fuente, moneda o metodología suficientes para tratarlas como cifras comparables o verificadas.
+Las cifras disponibles muestran ingresos y beneficio neto positivos según el resumen de investigación, pero la evidencia no basta para establecer una tendencia comparable o evaluar la generación de caja bancaria. Los datos de Stock Analysis deben interpretarse con cautela y verificarse contra fuentes primarias, especialmente por las diferencias entre períodos y la ausencia de definiciones y conciliaciones.
 
-| Métrica | Valor informado | Periodo / unidad | Limitación |
+| Métrica | Valor reportado | Período / fecha | Fuente o limitación |
 |---|---:|---|---|
-| Crecimiento de ingresos | 16,35% | No especificado | AOIF no identifica periodo, fuente ni metodología. |
-| Margen operativo | 49,04% | No especificado | No se aclara metodología; la comparabilidad para un banco es incierta. |
-| ROIC | 13,63% | No especificado | AOIF indica que no se aportan periodo, fuente ni metodología; su interpretación en banca requiere cautela. |
-| PER | 11,11 | No especificado | Se proporciona sin fecha ni definición del denominador. |
-| EV/EBITDA | 0 | No especificado | No se justifica el valor; no debe interpretarse como múltiplo significativo para valorar un banco. |
-| FCF yield | 0 | No especificado | No se aportan inputs ni metodología; el FCF tradicional puede ser menos representativo para una entidad bancaria. |
-| FCF TTM | Negativo | TTM al 2026-09-30 | La unidad monetaria y la comparabilidad con la serie histórica no están especificadas. |
-| Current ratio | 0 | TTM al 2026-09-30 | Dato de proveedor no validado; no se considera una medida adecuada de liquidez bancaria sin verificar definición y contexto. |
-| Acciones en circulación / dilución | No disponible | — | Falta una serie comparable para evaluar dilución interanual. |
+| Ingresos | USD 67.440 | TTM al 2026-09-30 | Stock Analysis, [financieros](https://stockanalysis.com/stocks/hsbc/financials/); no se aporta conciliación de períodos |
+| Ingresos | USD 63.224 | FY 2025 | Stock Analysis, [financieros](https://stockanalysis.com/stocks/hsbc/financials/) |
+| Crecimiento de ingresos | 16,35% | Período y base no especificados en AOIF | Validar período, fuente y cálculo antes de usar |
+| Margen operativo | 50,1% | Período y definición no especificados en AOIF | No validado; la comparabilidad con métricas bancarias requiere revisión |
+| ROIC | 13,63% | Período y metodología no especificados en AOIF | No validado; requiere confirmar definición y datos de entrada |
+| PER | 10,54 | Período y fuente no especificados en AOIF | Referencia relativa; no determina por sí sola el valor intrínseco |
+| FCF TTM | Negativo, sin importe aportado | TTM al 2026-09-30 | Stock Analysis, [financieros](https://stockanalysis.com/stocks/hsbc/financials/); interpretación limitada para un banco |
+| Precio de referencia | USD 83,33 | 2026-12-01 | Resumen financiero incluido en DDD |
+| Consenso de precio objetivo | USD 103,02 | 2026-12-01, según el resumen de DDD | Fuente y método del consenso no especificados en el paquete |
 
-El análisis DDD indica que se reportan observaciones de ingresos de FY 2022 a FY 2025, pero no calcula el CAGR a tres años porque la moneda de la serie no está declarada. Tampoco calcula crecimiento de FCF: la serie contiene valores positivos y negativos, no cumple la condición de FCF positivo en ambos periodos consecutivos y presenta dudas de comparabilidad.
+El FCF reportado para el TTM terminado el 2026-09-30 es negativo, mientras que la serie anual FY 2022–FY 2025 presenta alternancia entre períodos. Sin detalle y conciliación, esto no permite inferir una tendencia estable de generación de caja. Además, el flujo de caja libre convencional puede ser menos informativo para un banco que para una compañía industrial.
 
-AOIF califica la tendencia financiera como **estable**, pero advierte que las métricas carecen de periodo, fuente y metodología suficientes. La conversión a FCF no es evaluable de forma fiable. No se aportan datos comparables de capital regulatorio, liquidez, calidad de activos, deuda o acciones en circulación.
+No se aportan valores utilizables de EBIT o EBITDA para el TTM al 2026-09-30; por ello, no puede evaluarse de forma fiable la cobertura de intereses ni el apalancamiento deuda/EBITDA con el paquete disponible. La razón corriente reportada como 0 en Stock Analysis no se trata aquí como una medición validada ni como indicador suficiente de liquidez bancaria. Tampoco hay una serie comparable de acciones para calcular dilución interanual.
+
+El crecimiento de ingresos a tres años y el crecimiento de FCF se clasificaron como **no disponibles**. En particular, no se calculó crecimiento de FCF porque el FCF de FY 2025 es negativo y no se cumplen los requisitos de comparabilidad y positividad establecidos en el análisis.
 
 ## 4. Management y Gobierno Corporativo
 
-La evaluación AOIF califica la calidad del management como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **débil**. Estas valoraciones no vienen acompañadas de evidencia detallada sobre desempeño directivo, incentivos, tenencia de acciones, decisiones de capital o evolución de resultados.
+El análisis AOIF califica la calidad del management como **buena**, la asignación de capital como **neutral** y el alineamiento de insiders como **débil**. Sin embargo, el mismo análisis indica que la información disponible no permite medir con precisión el historial de ejecución, la disciplina de costes ni la calidad de la asignación de capital.
 
-No se proporcionan datos verificables sobre:
-
-- Composición, independencia o experiencia del board.
-- Incentivos y remuneración de la dirección.
-- Participación accionaria de insiders.
-- Historial de recompras, dividendos u otras decisiones de asignación de capital.
-- Evolución de acciones en circulación.
-
-Por tanto, las calificaciones son observaciones del análisis aportado y no una conclusión independiente sobre la calidad del gobierno corporativo.
+No se proporcionan nombres de directivos, composición del consejo, estructura de incentivos, participación accionaria de insiders ni datos sobre operaciones de directivos. Por tanto, las evaluaciones anteriores son preliminares y no sustituyen una revisión del gobierno corporativo basada en documentación primaria.
 
 ## 5. Tesis de Inversión
 
-### Caso alcista sujeto a verificación
+### Caso alcista — hipótesis por verificar
 
-1. **Diversificación internacional y de actividades.** HSBC opera como grupo bancario internacional y cuenta con actividades vinculadas a Hong Kong, Reino Unido y banca corporativa e institucional. Una base diversificada podría ofrecer varios motores de ingresos, aunque la información disponible no permite medir su contribución o estabilidad.
+- **Franquicias diversificadas:** la actividad en banca minorista, patrimonial, comercial e institucional podría distribuir las fuentes de ingresos entre distintos tipos de cliente y producto.
+- **Escala y relaciones con clientes:** marca, escala, licencias y relaciones de largo plazo podrían favorecer la retención de clientes y apoyar la posición competitiva. El análisis AOIF describe a HSBC como líder, aunque califica el moat como estrecho.
+- **Rentabilidad y crecimiento reportados:** el paquete recoge ingresos de USD 67.440 TTM al 2026-09-30 y USD 63.224 en FY 2025, además de métricas de crecimiento e indicadores de rentabilidad en AOIF. Estas cifras requieren validación de período, fuente y definición antes de usarse para fundamentar una tesis.
+- **Referencia de mercado por encima de la cotización observada:** el precio objetivo de consenso informado de USD 103,02 supera el precio de USD 83,33 observado el 2026-12-01. Esto es una referencia de mercado, no evidencia suficiente de infravaloración: el paquete no contiene los supuestos, la metodología ni la dispersión del consenso.
 
-2. **Escala y relaciones con clientes.** El análisis AOIF identifica como posibles ventajas la escala internacional, la marca, las relaciones de largo plazo y la red transfronteriza. No se aportan datos que cuantifiquen el efecto de estas capacidades sobre retención, costes, crecimiento o rentabilidad.
-
-3. **Métricas financieras preliminares favorables, pero no verificadas.** AOIF reporta crecimiento de ingresos de 16,35%, margen operativo de 49,04% y ROIC de 13,63%. Al no especificarse fuente, periodo ni metodología, estas cifras requieren validación antes de sustentar una tesis.
-
-4. **Expectativa de revalorización reflejada en objetivos de analistas.** El precio observado fue de USD 83,33 al 2026-12-01. El consenso de precio objetivo informado fue de USD 103,02 al 2026-12-02, con un rango de USD 90,00 a USD 112,05. La diferencia entre cotización y consenso es observable, pero no constituye por sí sola evidencia de infravaloración.
-
-El DDD asigna una puntuación de descubrimiento de **65,06** y una puntuación general de **48**. Clasifica la oportunidad como investigación requerida y considera insuficiente la evidencia para validar una tesis de crecimiento multibagger. **Conclusión:** el caso alcista es una hipótesis que depende de confirmar retornos por segmento, calidad de activos, capacidad de generar capital y sostenibilidad de los ingresos; no queda validado por los datos aportados.
+En conjunto, estos elementos justifican investigación adicional, pero no acreditan por sí solos una ventaja competitiva durable, una rentabilidad sostenible sobre capital o un margen de seguridad.
 
 ## 6. Riesgos y Contra-Tesis
 
-### Riesgos principales
+### Caso bajista — riesgos identificados
 
-| Riesgo | Evaluación disponible | Implicación |
-|---|---|---|
-| Deterioro de la calidad crediticia | Impacto alto, probabilidad media según AOIF | Debilidad económica o estrés sectorial podrían elevar pérdidas por préstamos. |
-| Cambios en tipos de interés | Impacto medio, probabilidad alta según AOIF | Podrían afectar el margen de intereses, el coste de depósitos y el valor de activos y pasivos. |
-| Calidad y comparabilidad de la información financiera | Limitación identificada por DDD y AOIF | Impide validar tendencias, ratios y valoración con suficiente rigor. |
-| FCF negativo reportado | FCF TTM negativo al 2026-09-30, con unidad no especificada | Su interpretación y comparación histórica no son posibles sin definir alcance y metodología. |
-| Liquidez bancaria | El proveedor reporta current ratio de 0 para TTM al 2026-09-30 | El dato no se considera una medida bancaria válida sin verificar su definición; no permite concluir deterioro por sí solo. |
-| Dilución | No calculable por falta de serie de acciones | No se puede determinar el cambio en acciones en circulación ni su efecto para accionistas. |
-| Valoración | El consenso excede el precio observado | El rango de analistas podría no reflejar deterioro de beneficios, calidad del flujo de caja o riesgos específicos del banco. |
-
-### Contra-tesis
-
-La amplitud internacional puede no traducirse en crecimiento rentable, y la diversidad de segmentos no prueba que existan varios motores de ingresos sostenibles. El FCF reportado es negativo en el TTM al 2026-09-30, aunque faltan moneda, definición y comparabilidad. Las métricas de crecimiento, margen y ROIC carecen de trazabilidad suficiente. Por ello, ni la diferencia frente a los objetivos de analistas ni el momentum de mercado permiten concluir que existe un error de valoración.
-
-El DDD reporta momentum de 12 meses de **16,7741%** y drawdown de **22,7424%** en el periodo observado; no se aportan detalles metodológicos suficientes para interpretarlos como evidencia de valor fundamental.
+- **Ciclo crediticio:** una desaceleración económica, el aumento del desempleo o tensiones en mercados inmobiliarios podrían deteriorar la calidad crediticia y elevar las pérdidas. AOIF califica el impacto como alto y la probabilidad como media.
+- **Tipos de interés y depósitos:** cambios en los tipos podrían reducir el margen de intermediación o modificar el comportamiento de depósitos y clientes. AOIF califica el impacto como medio y la probabilidad como alta.
+- **Generación de caja difícil de interpretar:** Stock Analysis reporta FCF TTM negativo y alternancia en la serie anual FY 2022–FY 2025. Sin detalle comparable, no se puede determinar si la cifra refleja una tendencia persistente, diferencias de medición o la naturaleza de los flujos bancarios.
+- **Rentabilidad por segmento no disponible:** no hay datos suficientes sobre retornos por segmento, inversión, capital regulatorio o contribución de cada área.
+- **Apalancamiento y cobertura no evaluables con las métricas aportadas:** faltan valores utilizables de EBIT y EBITDA para el período TTM al 2026-09-30; las métricas convencionales podrían, además, no ser las más adecuadas para un banco.
+- **Riesgo de calidad de datos:** las cifras de crecimiento, margen, ROIC y PER de AOIF no incluyen período, definición o referencias de entrada suficientes para validarlas.
+- **Consenso no equivale a valor razonable:** el objetivo promedio informado por analistas no demuestra infravaloración; faltan sus supuestos y metodología.
 
 ### Triggers de falsación
 
-La tesis quedaría debilitada o falsada si información comparable y verificable mostrara:
+La tesis requeriría revisión a la baja si se confirma cualquiera de los siguientes elementos:
 
-- Deterioro persistente de ingresos, beneficios o calidad de activos frente a la tesis.
-- Deterioro de capital, liquidez o capacidad de absorber pérdidas.
-- Debilidad persistente en el margen de intereses, la retención de depósitos o la calidad crediticia, una vez que existan datos segmentados y fechados.
-- Que la diversificación o las capacidades transfronterizas no se traduzcan en retornos adecuados frente al coste de capital.
+1. Resultados comparables que muestren deterioro sostenido de ingresos o beneficio frente a los períodos reportados en el paquete.
+2. Información verificable que confirme que la generación de caja negativa persiste y no se explica por diferencias de comparabilidad o por la estructura de los flujos bancarios.
+3. Evidencia de deterioro sostenido en calidad crediticia, pérdidas, morosidad o concentración inmobiliaria o geográfica.
+4. Datos segmentados que muestren retornos decrecientes, consumo de capital elevado o debilidad estructural en franquicias clave.
+
+Los dos primeros puntos son falsadores señalados en DDD; los demás son áreas de seguimiento para contrastar la tesis.
 
 ## 7. Catalizadores y Timeline
 
-| Evento o catalizador | Fecha esperada | Impacto potencial | Estado de evidencia |
+| Evento | Fecha esperada | Impacto potencial | Estado |
 |---|---|---|---|
-| Próximos resultados financieros con desglose comparable por segmento | No especificada | Aclararía ingresos, rentabilidad, calidad de activos y mecanismos de crecimiento. | Hito por observar; el paquete no proporciona fecha de publicación. |
-| Información verificable sobre asignación de capital, dividendos, recompras y acciones en circulación | No especificada | Permitiría evaluar retornos al accionista, disciplina de capital y posible dilución. | Pendiente; no se aportan series ni datos suficientes. |
-| Datos sobre capital y calidad de activos | No especificada | Ayudarían a evaluar resiliencia, pérdidas crediticias y capacidad para absorber estrés. | No se proporciona calendario. |
+| Próxima publicación de resultados con datos comparables de ingresos, beneficio, caja y balance | No especificada en el paquete | Podría aclarar la trayectoria operativa y permitir cubrir métricas que hoy no pueden calcularse | Catalizador de investigación; fecha pendiente |
+| Actualización de objetivos de analistas o del consenso de precio objetivo | No especificada en el paquete | Permitiría observar cambios en la referencia de mercado; no valida por sí misma el valor intrínseco | Catalizador de mercado; fecha pendiente |
 
-No se identifican fechas de publicación confirmadas. Los catalizadores son hitos de información pendientes, no eventos con calendario conocido.
+No se aportaron fechas concretas para eventos futuros. La referencia de precio y consenso disponible corresponde al 2026-12-01. Los escenarios incluidos en DDD tienen fecha de análisis 2026-12-31 y horizonte 2027-12-31; son anclas relativas del rango de objetivos de analistas, no resultados garantizados.
 
 ## 8. Marco de Valoración
 
-### Enfoque apropiado
+La valoración debería partir de métricas específicas de una entidad bancaria y de información comparable por período y segmento. Con el paquete actual no puede estimarse rigurosamente el valor intrínseco; AOIF también señala que el PER disponible es solo una referencia relativa y que el margen de seguridad es insuficiente.
 
-Para un banco, la valoración debería centrarse en medidas compatibles con su estructura financiera y regulatoria. Los enfoques a considerar una vez disponibles los datos son:
+| Enfoque o dato | Aplicación posible | Limitación actual |
+|---|---|---|
+| PER | Referencia relativa frente a bancos comparables y a la propia trayectoria histórica | El PER 10,54 aportado no tiene período ni fuente detallados |
+| Valor contable y rentabilidad sobre capital | Evaluar la relación entre valoración, capital y capacidad de generar beneficios | No se aporta valor contable, rentabilidad segmentada ni serie verificable de retornos |
+| Dividendos y retornos al accionista | Analizar distribuciones frente a beneficios, capital y necesidades de inversión | No hay datos de dividendos ni política de distribución en el paquete |
+| Escenarios de beneficios, crédito y capital | Probar sensibilidad a tipos, calidad crediticia, costes y requerimientos de capital | Faltan supuestos cuantificados y datos comparables por segmento |
 
-- Valoración por beneficios y múltiplos como PER, con beneficios normalizados y periodos claramente definidos.
-- Valoración sobre patrimonio tangible y retornos sobre patrimonio, con datos comparables.
-- Análisis de dividendos o retornos de capital, respaldado por información de capital y política de distribución.
-- Evaluación de retornos por segmento frente al coste de capital, si se dispone de datos suficientes.
+DDD registra dos referencias de escenario para el horizonte 2027-12-31:
 
-El EV/EBITDA y el FCF yield informados como cero no se consideran bases utilizables para una valoración bancaria. Tampoco puede estimarse un valor intrínseco con rigor a partir de la información disponible.
-
-### Anclas de mercado y escenarios informados
-
-El análisis DDD presenta escenarios a un horizonte del **2027-12-02**, con fecha de análisis del **2026-12-02** y moneda USD. Los objetivos se anclan en los extremos del rango de analistas observado; no son estimaciones independientes basadas en proyecciones financieras.
-
-| Escenario | Precio objetivo | Base informada |
+| Escenario | Precio objetivo | Interpretación indicada |
 |---|---:|---|
-| Bajista | USD 90,00 | Extremo bajo del rango de objetivos observado. |
-| Alcista | USD 112,05 | Extremo alto del rango de objetivos observado. |
-| Consenso | USD 103,02 | Consenso reportado al 2026-12-02. |
-| Precio observado | USD 83,33 | Cotización reportada al 2026-12-01. |
+| Bear | USD 90,00 | Ancla inferior observada del rango de objetivos de analistas |
+| Bull | USD 112,05 | Ancla superior observada del rango de objetivos de analistas |
 
-La diferencia entre precio observado y objetivos de analistas no demuestra infravaloración. El DDD señala expresamente que no basta para concluir que existe un error de valoración.
-
-### Sensibilidad y datos necesarios
-
-No es posible construir una sensibilidad financiera fiable sin supuestos verificables sobre crecimiento, margen de intereses, coste de depósitos, pérdidas crediticias, beneficios normalizados, capital y retornos al accionista. El principal análisis de sensibilidad futuro debería centrarse en cambios en tipos de interés, calidad crediticia, coste de financiación y retornos por segmento.
+Estos valores no constituyen una valoración independiente: el paquete los define como anclas de objetivos de analistas y no proporciona supuestos de beneficios, capital, dividendos o múltiplos que permitan reconstruirlos. Tampoco se proporcionó una valoración central o un análisis de sensibilidad cuantitativo.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Qué retornos sobre capital obtiene cada segmento y cómo se comparan con su coste de capital?
-2. ¿Qué mercados direccionables y niveles de penetración corresponden a cada franquicia, y qué evidencia respalda su evolución?
-3. ¿Cuál es la contribución de cada segmento y geografía a ingresos, beneficios y capital?
-4. ¿Cómo evolucionan el margen de intereses, el coste y la retención de depósitos y el crecimiento de préstamos?
-5. ¿Cómo se comportan las pérdidas crediticias, los préstamos problemáticos y las exposiciones a sectores bajo estrés?
-6. ¿Qué capital regulatorio y liquidez mantiene el grupo, y cómo han variado en periodos comparables?
-7. ¿Cuál es la definición, moneda y composición del FCF reportado como negativo para TTM al 2026-09-30?
-8. ¿Cuáles son la fuente, periodo y metodología de las métricas AOIF de crecimiento de ingresos, margen operativo, ROIC y PER?
-9. ¿Cuál es la serie comparable de ingresos de FY 2022 a FY 2025 y en qué moneda está expresada?
-10. ¿Qué historial verificable de dividendos, recompras y otras decisiones de asignación de capital existe, y cómo ha evolucionado el número de acciones?
-11. ¿Qué fundamentos y supuestos sustentan los objetivos de analistas y su rango de USD 90,00 a USD 112,05?
-12. ¿Qué evidencia respalda las calificaciones de liderazgo, moat estrecho y posición competitiva de líder?
+1. ¿Qué parte de la evolución de ingresos y beneficios se explica por crecimiento orgánico, divisas o cambios de perímetro?
+2. ¿Cuál es la rentabilidad sobre capital por segmento, y cómo evolucionan la inversión y el capital regulatorio asociado?
+3. ¿Qué definiciones, períodos y fuentes sustentan las cifras AOIF de crecimiento de ingresos, margen operativo, ROIC y PER?
+4. ¿Cómo se comportan el margen de interés neto, el coste del riesgo, la morosidad y las pérdidas crediticias a lo largo del ciclo?
+5. ¿Cuál es la exposición por geografía, sector y tipo de crédito, en particular a mercados inmobiliarios y concentraciones relevantes?
+6. ¿Qué parte del FCF negativo reportado para el TTM al 2026-09-30 es comparable y qué explicación ofrece la conciliación de flujos?
+7. ¿Qué estructura de financiación, liquidez y capital regulatorio permiten evaluar mejor la resiliencia del balance?
+8. ¿Cómo se comparan HSBC y sus segmentos con bancos como [[C]], [[JPM]], [[ING]] y [[LYG]] en rentabilidad, eficiencia y calidad crediticia?
+9. ¿Qué datos verificables existen sobre ejecución del management, disciplina de costes, incentivos, propiedad de insiders y composición del consejo?
+10. ¿Qué supuestos y dispersión respaldan el consenso de precio objetivo de USD 103,02 y las referencias de escenarios de USD 90,00 y USD 112,05?
 
-**Próximos pasos de investigación:** obtener estados financieros fechados y comparables; verificar fuentes y metodologías de las métricas; revisar resultados por segmento, capital, calidad de activos y política de capital; y reevaluar la tesis y la valoración solo cuando esos datos estén disponibles.
+**Estado de investigación:** investigación requerida; evidencia fundamental incompleta. El paquete no permite validar un error de valoración ni estimar con rigor el valor intrínseco.
 
 ---
 
