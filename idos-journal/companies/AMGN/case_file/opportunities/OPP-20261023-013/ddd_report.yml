@@ -1,34 +1,64 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - El moat de Amgen se basa en su experiencia en biológicos y biosimilares.
-  - La gestión ha mantenido una política de dividendos crecientes.
-  - El riesgo de expiración de patentes es alto dada la edad de productos como Enbrel.
+  - La clasificación como calidad a precio razonable es una interpretación de la descripción
+    del negocio y de las referencias de cotización y consenso suministradas, no una
+    valoración intrínseca.
+  - La cotización observada de 469,39 USD supera el consenso medio de 445,71 USD y
+    permanece dentro del rango observado de 230 a 550 USD; esto no demuestra por sí
+    solo que la acción esté sobrevalorada.
+  - La capacidad integrada de investigación, fabricación y comercialización podría
+    contribuir a una ventaja competitiva, pero la durabilidad del moat no está demostrada
+    con datos de cuota, patentes o resultados comparables.
+  - La erosión de productos maduros y la capacidad de productos nuevos para compensarla
+    son factores centrales de la tesis, pero no se cuantifican con la evidencia suministrada.
+  - Los riesgos de fabricación, calidad, regulación, precios y desarrollo clínico
+    son riesgos sectoriales plausibles; no se afirma que se haya materializado un
+    evento concreto.
+  - Las probabilidades asignadas a catalizadores son estimaciones analíticas no calibradas,
+    no hechos ni probabilidades derivadas de un modelo.
   preguntas_abiertas:
-  - ¿Cuál es el nivel exacto de deuda neta y ratios de cobertura de Amgen?
-  - ¿Qué fechas específicas de presentación de datos de ensayos clínicos están programadas
-    para 2027?
-  - ¿Cuáles son los términos de los acuerdos de biosimilares en desarrollo y su potencial
-    de margen?
+  - ¿Qué muestran los informes SEC y comunicados corporativos primarios más recientes
+    sobre ingresos, volumen, precio y márgenes por producto y segmento?
+  - ¿Cuáles son las fechas verificadas de expiración de patentes y exclusividad por
+    producto y jurisdicción, y qué competencia biosimilar está efectivamente comercializada
+    o prevista?
+  - ¿Cuál es el estado regulatorio y clínico actual de Repatha y de los demás activos
+    que se consideran motores de crecimiento?
+  - ¿Qué proporción del crecimiento observado es orgánica, y cuánto corresponde a
+    adquisiciones, cambios de precio, divisa o elementos no recurrentes?
+  - ¿Cuáles son la deuda bruta y neta, vencimientos, coste de financiación, liquidez
+    y cobertura de intereses según estados financieros primarios?
+  - ¿Qué historial verificable presenta la dirección en asignación de capital, adquisiciones,
+    I+D, recompras y cumplimiento de objetivos?
+  - ¿Cuál es la concentración de proveedores y plantas críticas y qué redundancia
+    existe para fabricación, cadena de frío y materias primas?
+  - ¿Se cumplieron, siguen vigentes o fueron descartados los catalizadores históricos
+    de Repatha, biosimilares de Enbrel y asignación de capital? La entrada no aporta
+    evidencia primaria para establecer su evolución.
 catalizadores_previos: &id001
-- descripcion: Publicación de resultados futuros que permita contrastar la evolución
-    de ingresos y FCF con las expectativas. No se presenta como evento anunciado ni
-    como resultado anticipado.
-  generated_at: '2026-11-19T18:37:33.148139-03:00'
-  horizonte: corto
-  impacto: medio
-  nivel_confianza: bajo
-  opp_id: OPP-20261023-013
-  probabilidad_anterior: 50
-- descripcion: Actualizaciones de ensayos, decisiones regulatorias o lanzamientos
-    que alteren las expectativas sobre la cartera; no se han proporcionado eventos
-    concretos que puedan verificarse.
-  generated_at: '2026-11-19T18:37:33.148139-03:00'
+- descripcion: Aprobación FDA de una nueva indicación para Repatha
+  generated_at: '2026-12-02T06:37:45.550115-03:00'
   horizonte: medio
+  impacto: alto
+  nivel_confianza: medio
+  opp_id: OPP-20261023-013
+  probabilidad_anterior: 45
+- descripcion: Lanzamiento exitoso de biosimilar de Enbrel con márgenes superiores
+    a los estimados
+  generated_at: '2026-12-02T06:37:45.550115-03:00'
+  horizonte: corto
   impacto: alto
   nivel_confianza: bajo
   opp_id: OPP-20261023-013
   probabilidad_anterior: 40
+- descripcion: Dividendo incremental o recompra de acciones
+  generated_at: '2026-12-02T06:37:45.550115-03:00'
+  horizonte: corto
+  impacto: medio
+  nivel_confianza: alto
+  opp_id: OPP-20261023-013
+  probabilidad_anterior: 30
 - descripcion: ''
   generated_at: '2026-11-22T07:52:50.771851-03:00'
   horizonte: ''
@@ -45,118 +75,195 @@ catalizadores_previos: &id001
   probabilidad_anterior: null
 clasificacion_oportunidad:
   categoria: quality_at_fair_price
-  categorias_descartadas: Compounder (el precio está por encima del objetivo medio,
-    no hay gran descuento); Compounder_castigado (no hay evidencia de deterioro operativo);
-    Turnaround (no hay declive operativo); Deep_value (múltiplos no indican infravaloración);
-    Cíclica (el negocio no depende fuertemente del ciclo económico); Special_situation
-    (no hay eventos corporativos relevantes); Distressed (balance sólido); Hype (no
-    hay crecimiento explosivo sin earnings); Value_trap (el negocio sigue generando
-    cash y dividendos).
-  justificacion: Amgen muestra un negocio de alta calidad con flujos de caja libres
-    robustos (9.58 B USD) y márgenes operativos sólidos (34.12%). Posee un moat basado
-    en biológicos y biosimilares, y una gestión de capital históricamente disciplinada.
-    Sin embargo, el precio actual (466.63 USD) supera el consenso de objetivo medio
-    (440.78 USD), indicando que el mercado no está ofreciendo un descuento significativo.
-    Por tanto, la mejor descripción es un negocio excelente a precio razonable, sin
-    gran margen de seguridad ni sobrevaloración extrema.
+  categorias_descartadas: 'Compounder: la durabilidad de crecimiento y la reinversión
+    a largo plazo no están suficientemente verificadas aquí. Compounder castigado:
+    no hay evidencia de una caída temporal del precio o del sentimiento que haya creado
+    descuento. Turnaround: no se presenta un plan de recuperación ante deterioro operativo.
+    Deep Value: no hay evidencia suficiente de activos infravalorados o múltiplos
+    bajos. Cíclica: el negocio farmacéutico no se clasifica principalmente por ciclo
+    económico. Special Situation: no se documenta una operación corporativa concreta.
+    Distressed: no hay evidencia aportada de riesgo de solvencia. Hype: no se acredita
+    una valoración especulativa basada solo en crecimiento sin ganancias. Value Trap:
+    tampoco hay evidencia suficiente de destrucción estructural de valor.'
+  justificacion: Amgen es una biofarmacéutica integrada con activos comercializados,
+    capacidades de desarrollo y fabricación, y potencial de crecimiento por productos
+    e indicaciones. La evidencia aportada no demuestra que la acción esté temporalmente
+    castigada ni permite sostener una infravaloración independiente. La cotización
+    observada de 469,39 USD supera el consenso medio de analistas de 445,71 USD, aunque
+    permanece dentro del rango observado de 230 a 550 USD. La clasificación refleja
+    calidad potencial del negocio sin margen de seguridad demostrado; la evaluación
+    de calidad operativa se basa en el contexto suministrado y no en una revisión
+    independiente de fuentes primarias.
 comparativa_catalizadores:
 - delta_pct: 0
-  descripcion: Publicación de resultados futuros que permita contrastar la evolución
-    de ingresos y FCF con las expectativas.
+  descripcion: Aprobación FDA de una nueva indicación para Repatha
   estado: vigente
-  nota_comparacion: La probabilidad se mantiene, sin evidencia de cumplimiento o desestimación.
-  probabilidad_actual: 50
-  probabilidad_anterior: 50
+  nota_comparacion: Se conserva como hipótesis histórica no verificada. No se aportó
+    evidencia primaria sobre aprobación, rechazo, presentación o calendario; vigente
+    describe su estado en el registro comparativo, no confirma que el evento siga
+    efectivamente pendiente.
+  probabilidad_actual: 45
+  probabilidad_anterior: 45
 - delta_pct: 0
-  descripcion: Actualizaciones de ensayos, decisiones regulatorias o lanzamientos
-    que alteren las expectativas sobre la cartera.
+  descripcion: Lanzamiento exitoso de biosimilar de Enbrel con márgenes superiores
+    a los estimados
   estado: vigente
-  nota_comparacion: Sin eventos concretos confirmados; la probabilidad se mantiene.
+  nota_comparacion: Se conserva la probabilidad anterior por falta de evidencia nueva
+    verificable. No se puede confirmar que haya ocurrido un lanzamiento, ni evaluar
+    márgenes o cumplimiento.
   probabilidad_actual: 40
   probabilidad_anterior: 40
+- delta_pct: 0
+  descripcion: Dividendo incremental o recompra de acciones
+  estado: vigente
+  nota_comparacion: Sin anuncio corporativo primario aportado que permita marcarlo
+    como cumplido o desestimado; se mantiene la probabilidad histórica, sin afirmar
+    que exista una decisión actual.
+  probabilidad_actual: 30
+  probabilidad_anterior: 30
+- delta_pct: 0
+  descripcion: Registros históricos OPP-MB-AMGN sin descripción ni parámetros
+  estado: vigente
+  nota_comparacion: Los registros recibidos no incluyen descripción, probabilidad
+    anterior ni otros atributos utilizables; se retienen solo como entradas incompletas
+    y no se convierten en catalizadores sustantivos.
+  probabilidad_actual: 0
+  probabilidad_anterior: 0
 dominio_business_quality:
-  analisis: Amgen posee un moat sólido basado en su experiencia en biológicos, una
-    cartera diversificada de productos de alto margen (Enbrel, Otezla, Prolia, XGEVA,
-    Repatha) y una capacidad demostrada para desarrollar biosimilares rentables. La
-    barrera de entrada en biotecnología y la dependencia de patentes fuertes refuerzan
-    la durabilidad competitiva.
-  rating: excepcional
+  analisis: El contexto suministrado describe un modelo integrado que cubre descubrimiento,
+    desarrollo, fabricación y comercialización, y una cartera de productos de marca.
+    La integración y la experiencia regulatoria y manufacturera pueden constituir
+    ventajas competitivas, pero no se proporcionan datos comparables de cuota, retención,
+    precios, concentración de ventas, vencimientos de patentes o resultados por producto.
+    Por tanto, se reconoce una posible ventaja competitiva, no una conclusión verificada
+    sobre la amplitud o durabilidad del moat.
+  rating: buena
 dominio_catalizadores:
-- descripcion: Aprobación FDA de una nueva indicación para Repatha
+- descripcion: Resultados comerciales y guía que demuestren que los productos de crecimiento
+    compensan la erosión de productos maduros; catalizador condicional, sin anuncio
+    reciente verificado en la evidencia aportada.
   horizonte: medio
   impacto: alto
-  nivel_confianza: medio
+  nivel_confianza: bajo
+  probabilidad_pct: 40
+- descripcion: Aprobación o expansión regulatoria de una nueva indicación para Repatha.
+    El expediente no aporta documentación primaria que confirme aprobación, presentación
+    o calendario actual.
+  horizonte: medio
+  impacto: alto
+  nivel_confianza: bajo
   probabilidad_pct: 45
-- descripcion: Lanzamiento exitoso de biosimilar de Enbrel con márgenes superiores
-    a los estimados
+- descripcion: Desempeño comercial y económico de biosimilares vinculados al mercado
+    de Enbrel, incluyendo márgenes. La descripción histórica no se toma como confirmación
+    de lanzamiento ni de resultados.
   horizonte: corto
   impacto: alto
   nivel_confianza: bajo
   probabilidad_pct: 40
-- descripcion: Dividendo incremental o recompra de acciones
+- descripcion: Dividendo incremental o recompra de acciones. No se aportó evidencia
+    actual de una decisión o anuncio específico.
   horizonte: corto
   impacto: medio
-  nivel_confianza: alto
+  nivel_confianza: bajo
   probabilidad_pct: 30
 dominio_esg_supply_chain:
-  analisis: El sector biotecnológico enfrenta riesgos ESG moderados (ensayos clínicos,
-    acceso a medicamentos), pero Amgen ha publicado metas de sostenibilidad y no muestra
-    concentraciones críticas de proveedores que comprometan la cadena de suministro.
-  rating: bajo_riesgo
+  analisis: La fabricación de biológicos expone a riesgos de calidad, continuidad
+    de planta, cadena de frío, materias primas, cumplimiento ambiental y seguridad
+    de pacientes. No se incluyen datos sobre proveedores críticos, localización y
+    redundancia de plantas, incidentes de calidad, auditorías o métricas ESG. La clasificación
+    es prudencial por la naturaleza del sector; no se afirma que haya ocurrido un
+    incidente específico.
+  rating: medio_riesgo
 dominio_financial_health:
-  analisis: Genera 9.58 B USD de flujo de caja libre (TTM) y mantiene un margen operativo
-    del 34.12%. El crecimiento de ingresos del 8.15% TTM indica capacidad de expansión.
-    No se dispone de métricas de deuda en la evidencia, pero la generación de cash
-    sugiere una posición de liquidez cómoda.
-  rating: fuerte
+  analisis: La entrada registra FCF de 9.580 millones USD, TTM al 2026-09-30, y margen
+    operativo de 34,12% para el mismo período, ambos seleccionados de StockAnalysis.
+    Son cifras de proveedor único según la evidencia entregada; no se aportan aquí
+    series comparables, vencimientos de deuda, deuda neta, cobertura de intereses,
+    liquidez detallada ni conciliación con estados financieros primarios. No se califica
+    el FCF como ajustado y no se interpreta ningún campo ausente como cero.
+  rating: adecuada
 dominio_growth:
-  analisis: El crecimiento orgánico del 8.15% TTM es sólido para una empresa madura.
-    El impulso futuro dependerá de aprobaciones regulatorias (p.ej., nuevas indicaciones
-    de Repatha) y del éxito de biosimilares. El crecimiento inorgánico potencial está
-    limitado por la falta de grandes adquisiciones anunciadas.
+  analisis: El contexto menciona Repatha como posible fuente de crecimiento y productos
+    establecidos como Enbrel y Otezla; no se adjuntan resultados clínicos, decisiones
+    regulatorias, ventas segmentadas ni guías actuales que permitan confirmar su contribución
+    futura. La observación de crecimiento de ingresos TTM de 8,15% al 2026-09-30 procede
+    de StockAnalysis, pero la entrada advierte que el valor de yfinance no es comparable
+    por falta de especificación equivalente. Es una observación aislada, no una previsión
+    ni prueba de crecimiento orgánico duradero.
   rating: moderado
 dominio_management:
-  analisis: El equipo directivo ha demostrado disciplina en la asignación de capital,
-    manteniendo dividendos crecientes y reinvirtiendo en I+D. La historia reciente
-    muestra adquisiciones estratégicas y una gestión prudente del balance.
-  rating: bueno
+  analisis: No se aportan datos directos sobre remuneración, compras o ventas de insiders,
+    rentabilidad de adquisiciones, disciplina de I+D, retorno de recompras o cumplimiento
+    de objetivos de la dirección. No es posible emitir una evaluación probatoria del
+    equipo gestor. La calificación refleja insuficiencia de evidencia en este expediente,
+    no una afirmación de mala gestión.
+  rating: regular
 dominio_riesgos:
 - impacto: alto
-  probabilidad: alta
-  riesgo: Expiración de patentes clave (Enbrel, Otezla)
+  probabilidad: media
+  riesgo: Erosión de ingresos por expiración de exclusividad, competencia y presión
+    de precios en productos maduros; requiere verificación producto por producto de
+    patentes y biosimilares.
 - impacto: alto
   probabilidad: media
-  riesgo: Presión regulatoria y de precios en EE.UU. y Europa
+  riesgo: Resultados clínicos o decisiones regulatorias desfavorables que reduzcan
+    el valor de activos en desarrollo o de nuevas indicaciones.
+- impacto: alto
+  probabilidad: media
+  riesgo: Crecimiento de productos nuevos insuficiente para compensar la erosión de
+    productos establecidos.
+- impacto: alto
+  probabilidad: baja
+  riesgo: Incidentes de fabricación, calidad o suministro en productos biológicos.
 - impacto: medio
   probabilidad: media
-  riesgo: Fallos en ensayos clínicos de nuevos productos
+  riesgo: Presión sobre precios, reembolsos y acceso al mercado en Estados Unidos
+    u otros mercados.
+- impacto: alto
+  probabilidad: baja
+  riesgo: Destrucción permanente de valor por asignación de capital o adquisiciones
+    que no alcancen los retornos esperados; no hay evidencia suficiente en la entrada
+    para medir su probabilidad.
 error_mercado:
   catalizador_cambio:
-    descripcion: Aprobación FDA de una nueva indicación para Repatha o lanzamiento
-      exitoso de un biosimilar de Enbrel que genere ingresos superiores a los estimados.
+    descripcion: Evidencia verificable en resultados futuros de que el crecimiento
+      de productos clave y nuevas indicaciones compensa la erosión de productos maduros,
+      acompañada por una actualización favorable de la guía de la compañía. No se
+      aporta un anuncio o una guía primaria reciente que confirme que este catalizador
+      esté en curso.
     horizonte: medio
     impacto: alto
     probabilidad_pct: 40
-  conclusion_error_valoracion: SI
-  consenso_actual: Los analistas promedian un objetivo de 440.78 USD (rango 230‑550
-    USD), lo que implica que el mercado está descontando aproximadamente un 5.5% respecto
-    al precio actual de 466.63 USD. El múltiplo implícito sugiere que el mercado está
-    subestimando la capacidad de Amgen para mantener su margen operativo y crecimiento
-    de ingresos.
-  hipotesis_contraria: El consenso podría estar subestimando la fuerza del pipeline
-    de Amgen, la capacidad de lanzar biosimilares rentables y la resiliencia de sus
-    flujos de caja frente a la pérdida de patentes. Además, el análisis de los analistas
-    puede estar sobreponderando riesgos regulatorios y de precios, ignorando la diversificación
-    geográfica y la posición de liderazgo en terapias de alto valor.
-  razonamiento: El precio supera al objetivo medio, lo que indica que el mercado está
-    penalizando a Amgen más de lo justificado por sus fundamentos. La evidencia de
-    fuerte generación de cash y margen sugiere que el consenso es conservador y que
-    existe una oportunidad de revaluación al alza si los catalizadores de pipeline
-    se materializan.
-generated_at: '2026-12-02T06:37:45.550115-03:00'
+  conclusion_error_valoracion: INCIERTO
+  consenso_actual: 'La cotización observada es 469,39 USD al 2026-12-31; el consenso
+    observado de objetivos de analistas es 445,71 USD, con rango de 230 a 550 USD.
+    La cotización está aproximadamente 5,3% por encima del consenso medio. Esto sugiere
+    expectativas razonablemente exigentes, pero no permite inferir por sí solo los
+    múltiplos actuales ni el crecimiento implícito: no se aportaron valores concretos
+    de múltiplos ni una valoración independiente. Los objetivos son referencias observadas
+    de proveedores, no garantías ni estimaciones verificadas de valor intrínseco.'
+  hipotesis_contraria: El mercado podría estar penalizando en exceso la pérdida de
+    exclusividad y la erosión de productos maduros, si el crecimiento de productos
+    nuevos, nuevas indicaciones y lanzamientos compensa esas presiones. En sentido
+    contrario, el mercado podría subestimar la dificultad de sostener crecimiento
+    y márgenes ante competencia, regulación de precios, resultados clínicos inciertos
+    y dependencia de una cartera limitada de productos importantes. Son hipótesis
+    que requieren validación con resultados por producto, fechas de patente y documentación
+    primaria; los datos suministrados no resuelven cuál domina.
+  razonamiento: La cotización excede el consenso medio observado y no se dispone de
+    una valoración intrínseca ni de múltiplos con valores explícitos en la evidencia
+    incluida. Por ello no puede afirmarse un error aprovechable. Sí existe una hipótesis
+    potencialmente favorable —que el mercado descuente demasiado la erosión de productos
+    maduros—, pero la información aportada no permite medirla ni contrastarla frente
+    al riesgo de que el crecimiento futuro esté sobreestimado.
+generated_at: '2026-12-31T16:33:06.046806-03:00'
 integridad_tesis:
   flags: []
-  reason: ''
+  reason: No hay evidencia aportada de pérdida del moat, destrucción de capital, fin
+    estructural del crecimiento, fraude, insolvencia, riesgo regulatorio extremo,
+    imposibilidad de operar, riesgo de exclusión de cotización o disfunción grave
+    del mercado. La ausencia de evidencia en este expediente no equivale a prueba
+    de ausencia; la tesis permanece activa, pero varias premisas requieren verificación.
   thesis_active: true
 opinion_valoracion: justo
 opp_id: OPP-20261023-013
@@ -193,7 +300,7 @@ prompt_inputs:
   insider_ownership: 0
   name: Amgen Inc.
   operating_margin: 34.12
-  pe_ratio: 27.04
+  pe_ratio: 27.18
   products: ''
   revenue: 38900000000.0
   revenue_growth: 8.15
@@ -202,7 +309,7 @@ prompt_inputs:
   ticker: AMGN
 ratios_investigados: []
 research_input_snapshot:
-  analysis_as_of_date: '2026-12-02'
+  analysis_as_of_date: '2026-12-31'
   business_model: Amgen Inc. discovers, develops, manufactures, and delivers human
     therapeutics worldwide. The company's principal products include Enbrel for the
     treatment of rheumatoid arthritis, plaque psoriasis, and psoriatic arthritis;
@@ -231,8 +338,8 @@ research_input_snapshot:
     was incorporated in 1980 and is headquartered in Thousand Oaks, California.
   capital_allocation: N/A
   ceo_tenure: 0
-  current_price: 466.6300048828125
-  current_price_as_of_date: '2026-12-01'
+  current_price: 469.3900146484375
+  current_price_as_of_date: '2026-12-31'
   current_price_source: yfinance
   debt_maturity_profile: N/A
   debt_to_equity: 0.037599999999999995
@@ -240,288 +347,342 @@ research_input_snapshot:
   existing_wiki: '## 1. Visión General de la Compañía
 
 
-    Amgen Inc. ([[AMGN]]) es una compañía biofarmacéutica integrada dedicada a descubrir,
-    desarrollar, fabricar y comercializar terapias humanas. Su cadena de valor comprende
-    investigación y desarrollo, ensayos clínicos, gestión regulatoria, fabricación
-    y control de calidad, y comercialización.
+    Amgen Inc. ([[AMGN]]) es una compañía biofarmacéutica integrada que descubre,
+    desarrolla, fabrica y comercializa terapias humanas. Su cadena de valor comprende
+    investigación y desarrollo, ensayos clínicos, obtención de autorizaciones regulatorias,
+    fabricación biológica y comercialización. Los productos mencionados en los datos
+    de investigación incluyen Enbrel y Otezla; Repatha aparece como posible fuente
+    de crecimiento mediante nuevas indicaciones.
 
 
-    El paquete de investigación identifica a hospitales, médicos y clínicas entre
-    sus segmentos de clientes, y menciona [[Enbrel]] y [[Otezla]] entre sus productos.
-    No aporta un desglose geográfico de ingresos ni información suficiente para caracterizar
-    la exposición por país.
+    La información disponible identifica como clientes y usuarios del canal a hospitales,
+    médicos y clínicas, pero no detalla la distribución geográfica de los ingresos
+    ni la exposición de cada producto por región. La compañía opera en un sector caracterizado
+    por elevados costes y riesgos de I+D, ciclos clínicos largos y una regulación
+    estricta.
 
 
-    **Base de evidencia:** descripción del negocio y productos en AOIF; no se proporcionaron
-    fuentes externas autorizadas ni enlaces verificables para estos datos.
+    **Base documental:** registros de investigación DDD y AOIF, con fecha de análisis
+    indicada de 2026-12-02. No se proporcionaron enlaces a fuentes primarias ni documentos
+    regulatorios.
 
 
     ## 2. Modelo de Negocio y Posición Competitiva
 
 
-    Los principales drivers de ingresos identificados son:
+    ### Fuentes de ingresos y capacidades
 
 
-    - Volumen, precio y penetración de los productos existentes.
-
-    - Lanzamientos y expansión de indicaciones.
-
-
-    AOIF caracteriza a Amgen como líder competitivo y califica su moat como amplio.
-    Las ventajas potenciales señaladas incluyen propiedad intelectual, experiencia
-    en biológicos, escala de fabricación y capacidades de investigación y desarrollo.
-    Estas apreciaciones son evaluaciones del paquete de investigación, no conclusiones
-    verificadas con datos comparables sobre cuota de mercado, duración de exclusividad
-    o desempeño por producto.
+    El modelo depende de la venta de terapias comercializadas y, potencialmente, de
+    nuevos productos e indicaciones derivados de la I+D. La información recibida no
+    desglosa ingresos por producto, segmento ni geografía. Identifica los siguientes
+    elementos:
 
 
-    La industria requiere inversiones prolongadas en I+D, ensayos clínicos y cumplimiento
-    regulatorio. La protección de propiedad intelectual puede sostener la exclusividad,
-    pero la pérdida de patentes puede facilitar la entrada de biosimilares o genéricos.
-    Entre las compañías relacionadas del sector se encuentran [[ABBV]], [[BIIB]],
-    [[BMY]], [[GILD]], [[GSK]], [[JNJ]] y [[LLY]].
+    - **Productos mencionados:** Enbrel y Otezla.
+
+    - **Producto asociado a un posible catalizador:** Repatha, mediante la aprobación
+    de una nueva indicación.
+
+    - **Capacidades:** investigación, desarrollo clínico, fabricación biológica y
+    comercialización.
+
+
+    ### Moat y competencia
+
+
+    AOIF describe ventajas potenciales basadas en propiedad intelectual, conocimiento
+    especializado en biología y desarrollo clínico, y escala de fabricación. DDD caracteriza
+    el moat como apoyado en experiencia en biológicos y biosimilares. Estas evaluaciones
+    son análisis de los registros de investigación; no se aportan datos independientes
+    para cuantificar la duración o magnitud de esas ventajas.
+
+
+    AOIF califica la amplitud del moat como amplia y la posición competitiva como
+    de liderazgo. La industria presenta oportunidades por innovación y desarrollo
+    de terapias, pero también riesgo de resultados clínicos fallidos, retrasos regulatorios
+    y pérdida de exclusividad. Entre las compañías relacionadas del sector figuran
+    [[ABBV]], [[AZN]], [[BIIB]], [[BMY]], [[GILD]], [[GSK]], [[JNJ]] y [[LLY]]; los
+    datos disponibles no incluyen una comparación cuantitativa directa con ellas.
 
 
     ## 3. Perfil Financiero
 
 
-    Las cifras siguientes son las reportadas en los inputs de investigación. No se
-    proporcionaron URL autorizadas para verificar los datos financieros.
+    Las métricas que siguen se reproducen de los registros de investigación. No se
+    especifica la fuente primaria, el método de cálculo ni, salvo donde se indica,
+    el periodo de referencia exacto.
 
 
-    | Métrica | Valor reportado | Período / fecha | Fuente indicada | Observaciones
+    | Métrica | Valor informado | Periodo o limitación |
+
+    |---|---:|---|
+
+    | Crecimiento de ingresos | 8,15% | TTM según DDD; AOIF indica que es una referencia
+    proporcionada |
+
+    | Margen operativo | 34,12% | TTM según DDD; AOIF indica que es una referencia
+    proporcionada |
+
+    | Flujo de caja libre (FCF) | 9,58 B USD | TTM según DDD; no se aporta desglose
+    de cálculo |
+
+    | ROIC | 20,52% | Referencia indicada en AOIF; periodo no especificado |
+
+    | EV/EBITDA | 16,63 | Referencia de AOIF; fecha y componentes no especificados
     |
 
-    |---|---:|---|---|---|
-
-    | Ingresos | USD 38.903 millones | TTM al 2026-09-30 | StockAnalysis, según DDD
-    | Frente a USD 36.751 millones en FY 2025; los períodos no son directamente equivalentes.
+    | PER | 27,04 | Referencia de AOIF; fecha y base de beneficios no especificadas
     |
 
-    | FCF | USD 9.581 millones | TTM al 2026-09-30 | StockAnalysis, según DDD | No
-    se aportaron cifras comparables de flujo operativo e inversión de capital para
-    evaluar conversión o sostenibilidad. |
+    | FCF yield | 0 | Dato conservado por AOIF, no interpretable sin precio, fecha
+    y método de cálculo |
 
-    | Deuda total | USD 54.007 millones | Al 2026-09-30 | StockAnalysis, según DDD
-    | La URL de respaldo no está disponible en el paquete. |
-
-    | Net cash | –USD 40.817 millones | Al 2026-09-30 | StockAnalysis, según DDD |
-    Indica posición neta de deuda según la métrica reportada. |
-
-    | Current ratio | 1,48 | Al 2026-09-30 | StockAnalysis, según DDD | No activa
-    el umbral de riesgo configurado en el input. |
-
-    | Crecimiento de ingresos | 8,15% | Período no especificado | AOIF | La definición
-    y la serie subyacente no están disponibles. |
-
-    | Margen operativo | 34,12% | Período no especificado | AOIF | La fecha y base
-    de cálculo no están disponibles. |
-
-    | ROIC | 20,48% | Período no especificado | AOIF | No hay serie comparable ni
-    cálculo reproducible en el paquete. |
-
-    | Margen bruto | Alto, sin valor numérico | TTM; fecha no especificada | Síntesis
-    DDD | No cuantificado. |
+    | Tendencia financiera | Estable | Evaluación cualitativa de AOIF |
 
 
-    DDD describe una generación de FCF compatible con una operación generadora de
-    caja, pero la evidencia disponible no permite afirmar que el crecimiento sea sostenible.
-    AOIF no incluye los datos necesarios para comprobar la conversión a FCF. El paquete
-    tampoco ofrece una serie comparable de acciones diluidas para evaluar dilución.
+    DDD califica la salud financiera como fuerte y destaca la generación de FCF y
+    el margen operativo. Sin embargo, AOIF señala que no dispone de cifras de flujo
+    de caja operativo ni de inversión de capital para recalcular la conversión a FCF.
+    Tampoco hay información suficiente para determinar deuda neta, liquidez, vencimientos,
+    coste de deuda o ratios de cobertura. Por ello, no es posible evaluar la estructura
+    de capital con rigor.
 
 
     ## 4. Management y Gobierno Corporativo
 
 
-    La evaluación de AOIF califica la calidad del management como **regular**, la
-    asignación de capital como **neutral** y el alineamiento de insiders como **débil**.
-    Sin embargo, el propio análisis indica que no hay información suficiente sobre
-    el equipo directivo, la remuneración, la propiedad accionarial ni la asignación
-    de capital para respaldar una evaluación detallada.
+    DDD evalúa la gestión como buena y atribuye al equipo directivo disciplina en
+    la asignación de capital, mantenimiento de dividendos crecientes y reinversión
+    en el negocio. Estas afirmaciones aparecen como inferencias del análisis, no como
+    hechos documentados con historial de pagos o decisiones concretas.
 
 
-    No se suministraron datos sobre composición, independencia, comités o experiencia
-    del consejo de administración. Por tanto, las valoraciones anteriores deben considerarse
-    provisionales y no una evaluación verificada del gobierno corporativo.
+    AOIF califica la calidad del management como buena, la asignación de capital como
+    neutral y el alineamiento de insiders como moderado. No se proporcionan nombres
+    de ejecutivos, cifras de propiedad accionaria de insiders, paquetes de incentivos,
+    composición del consejo, independencia de sus miembros ni estructura de comités.
+    En consecuencia, no es posible hacer una evaluación detallada de gobierno corporativo.
 
 
     ## 5. Tesis de Inversión
 
 
-    **Caso alcista, sujeto a verificación:**
+    ### Caso alcista
 
 
-    - Amgen opera un modelo integrado que abarca investigación, desarrollo, fabricación
-    y comercialización de terapias humanas.
+    - **Escala y capacidades integradas:** la combinación de I+D, desarrollo clínico,
+    fabricación y comercialización puede apoyar el desarrollo y la venta de terapias
+    propias.
 
-    - La información aportada reporta ingresos TTM de USD 38.903 millones y FCF TTM
-    de USD 9.581 millones al 2026-09-30.
+    - **Generación de caja y márgenes:** DDD informa 9,58 B USD de FCF TTM y un margen
+    operativo de 34,12%. Son cifras potencialmente favorables para financiar I+D y
+    sostener la distribución de capital, aunque faltan los datos necesarios para verificarlas
+    de forma independiente.
 
-    - AOIF reporta un margen operativo de 34,12% y un ROIC de 20,48%, aunque no especifica
-    el período ni proporciona cálculos o fuentes que permitan validarlos.
+    - **Crecimiento informado:** el crecimiento de ingresos de 8,15% TTM se considera
+    sólido para una compañía madura en el análisis DDD.
 
-    - La experiencia en biológicos, la escala de fabricación, la propiedad intelectual
-    y las capacidades de desarrollo podrían constituir ventajas competitivas. La amplitud
-    y durabilidad de estas ventajas no están demostradas con evidencia de productos,
-    patentes o cuota de mercado.
+    - **Posibles catalizadores de cartera:** una nueva indicación de Repatha o un
+    lanzamiento exitoso de un biosimilar de Enbrel podrían mejorar las expectativas,
+    si se materializan comercial y regulatoriamente.
 
-    - El paquete describe la tendencia financiera como estable y señala crecimiento
-    positivo, pero no aporta series comparables suficientes para confirmar su duración
-    o composición.
+    - **Valoración relativa a escenarios:** el análisis DDD contempla un escenario
+    alcista de 560 USD a 2027-12-02. Es un resultado de escenario, no una previsión
+    confirmada ni una valoración verificable con los datos aportados.
 
 
-    **Conclusión provisional:** existe una base de ingresos y FCF reportados, pero
-    la calidad y sostenibilidad del crecimiento, el rendimiento incremental sobre
-    el capital y la durabilidad del moat requieren investigación adicional. DDD clasifica
-    la oportunidad como **“Investigación requerida; evidencia fundamental incompleta”**
-    y asigna un score general de 43; este score es una salida del análisis, no una
-    métrica financiera verificada.
+    **Síntesis:** la tesis depende de que Amgen mantenga la generación de caja, compense
+    la erosión de productos maduros con nuevas oportunidades y convierta su experiencia
+    biológica y capacidad de desarrollo en ingresos sostenibles. La tesis figura como
+    activa en DDD, pero la evidencia disponible es incompleta y no incluye fuentes
+    primarias enlazadas.
 
 
     ## 6. Riesgos y Contra-Tesis
 
 
-    - **Pérdida de exclusividad:** la expiración de patentes podría reducir ventas
-    de productos maduros por competencia de biosimilares o genéricos. AOIF la clasifica
-    como riesgo de impacto alto y probabilidad alta.
-
-    - **Riesgo clínico y regulatorio:** resultados desfavorables, retrasos o falta
-    de aprobación de productos en desarrollo podrían limitar el crecimiento. AOIF
-    lo clasifica como riesgo de impacto alto y probabilidad media.
-
-    - **Concentración y composición de ingresos:** no se proporcionan ventas por producto,
-    mercados, indicaciones ni grado de concentración; no puede evaluarse cuánto dependen
-    los resultados de productos concretos.
-
-    - **Deuda:** el paquete reporta deuda total de USD 54.007 millones y net cash
-    de –USD 40.817 millones al 2026-09-30. Sin vencimientos, coste de deuda y flujos
-    comparables, no puede evaluarse con precisión la flexibilidad financiera.
-
-    - **Sostenibilidad del FCF:** el FCF reportado no viene acompañado de flujo de
-    caja operativo, inversión de capital ni una serie comparable.
-
-    - **Valoración:** la proximidad entre cotización y consenso de analistas no permite
-    concluir si existe error de valoración o margen de seguridad.
+    ### Riesgos principales
 
 
-    **Triggers de falsación o revisión de la tesis:**
+    | Riesgo | Evaluación en los inputs | Posible consecuencia |
+
+    |---|---|---|
+
+    | Vencimiento de exclusividades, especialmente de Enbrel y Otezla | Alto impacto
+    y probabilidad alta en DDD para expiración de patentes; AOIF señala riesgo general
+    alto por vencimientos y pérdida de ventas | Competencia de biosimilares o genéricos,
+    presión sobre ventas y precios |
+
+    | Presión regulatoria y de precios en EE. UU. y Europa | Alto impacto, probabilidad
+    media en DDD | Menores precios o restricciones de acceso |
+
+    | Resultados clínicos desfavorables, retrasos o rechazo regulatorio | Alto impacto,
+    probabilidad media en AOIF | Retraso o pérdida de ingresos esperados de productos
+    e indicaciones en desarrollo |
+
+    | Dependencia de nuevos productos e indicaciones | Riesgo implícito en la tesis
+    de crecimiento de DDD y AOIF | El crecimiento podría no compensar la erosión de
+    productos maduros |
 
 
-    1. Datos verificables de ventas, crecimiento y concentración por producto que
-    muestren una trayectoria incompatible con la tesis de crecimiento.
-
-    2. Evidencia sobre vencimientos de patentes, competencia biosimilar o resultados
-    clínicos que altere materialmente las perspectivas.
-
-    3. Series comparables que indiquen deterioro persistente de márgenes, FCF o retornos
-    sobre capital.
+    ### Contra-tesis y falsación
 
 
-    El paquete no aporta suficiente información para formular una contra-tesis cuantificada
-    sobre el valor intrínseco.
+    La contra-tesis es que la pérdida de exclusividad y la presión de precios reduzcan
+    las ventas antes de que nuevos productos o indicaciones generen una contribución
+    suficiente. También podría fallar la tesis si los resultados clínicos, las decisiones
+    regulatorias o la ejecución comercial no respaldan las expectativas.
+
+
+    **Triggers para revisar o falsar la tesis:**
+
+
+    - Descenso sostenido de ventas de productos expuestos a pérdida de exclusividad
+    sin compensación de otras líneas.
+
+    - Deterioro material del margen operativo o del FCF frente a las cifras de referencia.
+
+    - Fracaso, retraso o rechazo de desarrollos e indicaciones considerados importantes.
+
+    - Evidencia de que la deuda, su coste o sus vencimientos limitan la inversión
+    o la distribución de capital. La situación actual de deuda no se puede determinar
+    con los inputs disponibles.
+
+
+    DDD señala que el precio supera el objetivo medio del consenso citado en su registro,
+    pero también contiene afirmaciones contradictorias sobre si el mercado penaliza
+    a la compañía más de lo justificado. Por tanto, no queda establecida una conclusión
+    fiable sobre un supuesto error de valoración.
 
 
     ## 7. Catalizadores y Timeline
 
 
-    | Catalizador | Fecha esperada | Impacto potencial | Estado de evidencia |
-
-    |---|---|---|---|
-
-    | Evolución de ingresos reportados | Observación al 2026-09-30 | Positivo si el
-    crecimiento resulta sostenible y se confirma en períodos comparables | Se reportan
-    USD 38.903 millones de ingresos TTM frente a USD 36.751 millones en FY 2025; no
-    se aporta una serie homogénea ni URL verificable. |
-
-    | Evolución del FCF | Observación al 2026-09-30 | Positivo si se confirma la conversión
-    y sostenibilidad de la generación de caja | FCF TTM reportado de USD 9.581 millones;
-    faltan flujo operativo, inversión de capital y comparables. |
-
-    | Hitos de ensayos, aprobaciones, lanzamientos o expansión de indicaciones | No
-    especificada | Podría afectar crecimiento y expectativas según los resultados
-    | El paquete no identifica eventos próximos verificables. |
+    La fecha de referencia de los escenarios es **2026-12-02**. Los horizontes de
+    esta tabla reproducen las categorías de los inputs; no equivalen a fechas de evento
+    confirmadas.
 
 
-    No hay fechas específicas confirmadas para catalizadores clínicos, regulatorios
-    o comerciales. No se debe interpretar la ausencia de esos datos como ausencia
-    de eventos; constituye una laguna de investigación.
+    | Catalizador | Horizonte informado | Probabilidad indicada | Impacto potencial
+    | Estado y límites de la evidencia |
+
+    |---|---|---:|---|---|
+
+    | Aprobación FDA de una nueva indicación para Repatha | Medio plazo | 45% en el
+    dominio de catalizadores; 40% en el resumen del supuesto error de valoración |
+    Alto | Evento posible, sin fecha ni decisión regulatoria confirmada en los inputs
+    |
+
+    | Lanzamiento exitoso de biosimilar de Enbrel con márgenes superiores a lo estimado
+    | Corto plazo | 40% | Alto | Confianza cualitativa baja; no se aporta fecha de
+    lanzamiento ni evidencia de márgenes |
+
+    | Publicación de resultados futuros | No especificado | 50% | Permitiría contrastar
+    ingresos y FCF con expectativas | Catalizador vigente en DDD; no se proporciona
+    fecha |
+
+    | Actualizaciones de ensayos, decisiones regulatorias o lanzamientos | No especificado
+    | 40% | Podrían modificar las expectativas sobre la cartera | Catalizador vigente
+    en DDD; no se identifican eventos concretos |
+
+
+    DDD indica que las probabilidades de los dos últimos catalizadores se mantuvieron
+    sin cambios frente a la evaluación anterior. No se proporcionan fechas específicas
+    de presentación de datos clínicos para 2027. Los escenarios financieros utilizan
+    un horizonte de **2027-12-02**, pero no deben interpretarse como un calendario
+    de eventos.
 
 
     ## 8. Marco de Valoración
 
 
-    No hay una estimación de valor intrínseco sustentada en el paquete. AOIF informa
-    los siguientes múltiplos, pero no incluye fecha, precio de referencia, denominadores
-    ni fuentes verificables:
+    AOIF informa un PER de 27,04 y un EV/EBITDA de 16,63, pero no aporta fecha de
+    mercado, precio de referencia, deuda neta ni metodología suficiente para verificar
+    los múltiplos. El FCF yield figura como 0 y AOIF advierte que no se puede interpretar
+    como rendimiento real sin conocer su base de cálculo.
 
 
-    | Indicador reportado | Valor | Limitación |
-
-    |---|---:|---|
-
-    | P/E | 25,46 | Fecha y base de beneficios no especificadas. |
-
-    | EV/EBITDA | 15,78 | Fecha y cálculo no especificados. |
-
-    | FCF yield | 0% | No se aporta cálculo ni precio de referencia; debe verificarse
-    antes de usarlo. |
+    AOIF concluye que no es posible estimar el valor intrínseco con rigor a partir
+    de la información disponible y califica el margen de seguridad como insuficiente.
+    DDD clasifica la oportunidad como **quality_at_fair_price** y califica la valoración
+    como justa. Estas conclusiones deben tratarse como juicios de los análisis aportados,
+    no como una valoración verificable.
 
 
-    La cotización observada al 2026-11-20 fue USD 438,xx y el consenso de precio objetivo
-    observado al 2026-11-22 fue USD 440,78, según DDD. La cotización aparece truncada
-    en el input, por lo que no puede compararse con precisión. La proximidad con el
-    consenso no constituye una valoración independiente.
+    ### Escenarios informados por DDD
 
 
-    DDD presenta escenarios de USD 230 en el caso bajista y USD 550 en el alcista.
-    Ambos se basan en extremos del rango de objetivos de analistas, no en una valoración
-    intrínseca propia; no deben interpretarse como estimaciones de valor fundamental.
+    | Escenario | Precio objetivo | Fecha de referencia / horizonte | Racional resumido
+    |
+
+    |---|---:|---|---|
+
+    | Bajista | 380 USD | Desde 2026-12-02 hasta 2027-12-02 | Presión por expiración
+    de patentes y competencia; la descripción completa del escenario está truncada
+    en el input |
+
+    | Alcista | 560 USD | Desde 2026-12-02 hasta 2027-12-02 | Posibles aprobaciones
+    para nuevas indicaciones de Repatha y lanzamiento de un biosimilar; la descripción
+    completa está truncada |
 
 
-    Para una valoración futura convendría contrastar métodos de flujo de caja descontado
-    con métricas comparables, usando supuestos explícitos sobre crecimiento por producto,
-    márgenes, inversión en I+D y capital, vencimientos de exclusividad, competencia,
-    deuda y conversión de FCF. No hay información suficiente para realizar un análisis
-    de sensibilidad fiable ni para afirmar que exista margen de seguridad.
+    No se proporciona un escenario base, precio actual verificable, probabilidades
+    de cada escenario ni supuestos explícitos de crecimiento, márgenes, tasa de descuento
+    o múltiplo terminal. El consenso de analistas citado por DDD tiene un objetivo
+    medio de 440,78 USD y un rango de 230–550 USD, pero no se incluye la fecha ni
+    la fuente del consenso. DDD afirma que el precio supera el objetivo medio, aunque
+    el contexto no contiene el precio necesario para comprobar esa comparación.
+
+
+    Para una valoración más sólida sería apropiado combinar flujos de caja descontados
+    con análisis de escenarios de ventas por producto, erosión por pérdida de exclusividad
+    y contribución de nuevos productos, contrastándolo con múltiplos comparables.
+    Con los datos actuales no se puede construir una sensibilidad cuantitativa fiable.
 
 
     ## 9. Preguntas Abiertas y Agenda de Investigación
 
 
-    1. ¿Qué productos, mercados, indicaciones y activos de pipeline explican el crecimiento
-    de ingresos y la exposición competitiva?
+    1. ¿Cuál es la deuda neta, la liquidez disponible, el calendario de vencimientos
+    y el coste medio de la deuda?
 
-    2. ¿Cuáles son las ventas, tasas de crecimiento y concentración por producto,
-    con series históricas y fuentes autorizadas?
+    2. ¿Cuáles son los ratios de cobertura de intereses y de servicio de deuda?
 
-    3. ¿Qué patentes y períodos de exclusividad son relevantes, y cuándo podrían afectar
-    las ventas la competencia de biosimilares o genéricos?
+    3. ¿Cómo se calculó el FCF de 9,58 B USD y cuál es su evolución histórica frente
+    al flujo operativo y el gasto de capital?
 
-    4. ¿Qué retornos sobre capital y reinversión incremental muestra la compañía en
-    series comparables?
+    4. ¿Qué proporción de ingresos y beneficios corresponde a Enbrel, Otezla, Repatha
+    y otros productos?
 
-    5. ¿Cómo se reconcilian los ingresos, el flujo operativo, la inversión de capital
-    y el FCF reportados?
+    5. ¿Cuáles son las fechas confirmadas para decisiones regulatorias, resultados
+    de ensayos o presentaciones de datos clínicos en 2027?
 
-    6. ¿Cuál es el calendario de vencimientos de deuda, su coste y el perfil de amortización?
+    6. ¿Qué exclusividades vencen, en qué mercados y en qué fechas? ¿Qué evidencia
+    concreta respalda la probabilidad alta asignada al riesgo de Enbrel y Otezla?
 
-    7. ¿Qué hitos clínicos, regulatorios, lanzamientos o expansiones de indicaciones
-    están previstos y en qué fechas?
+    7. ¿Existe un lanzamiento confirmado del biosimilar de Enbrel y qué supuestos
+    sustentan la expectativa de márgenes superiores?
 
-    8. ¿Qué información pública permite evaluar la experiencia y los incentivos del
-    equipo directivo, la propiedad de insiders y la composición del consejo?
+    8. ¿Cuál es el precio de mercado y la fecha de referencia de los múltiplos, del
+    FCF yield y de la comparación con el consenso de 440,78 USD?
 
-    9. ¿Cuál es la cotización exacta y qué fecha y metodología respaldan los múltiplos
-    reportados por AOIF?
+    9. ¿Qué hipótesis y probabilidades sustentan los escenarios de 380 y 560 USD?
 
-    10. ¿Puede construirse una comparación homogénea con compañías del sector como
-    [[ABBV]], [[BIIB]], [[BMY]], [[GILD]], [[GSK]], [[JNJ]] y [[LLY]]?
+    10. ¿Qué historial verificable respalda la afirmación de dividendos crecientes
+    y la evaluación de disciplina en asignación de capital?
+
+    11. ¿Quiénes integran el equipo directivo y el consejo, y cuáles son sus incentivos,
+    propiedad accionaria y nivel de independencia?
+
+    12. ¿Qué fuentes primarias —informes financieros, presentaciones corporativas
+    y documentos regulatorios— respaldan las cifras y los catalizadores citados?
 
 
-    **Estado de investigación:** incompleto. Los datos financieros y las evaluaciones
-    cualitativas provienen de los paquetes DDD y AOIF; faltan enlaces autorizados
-    y evidencia detallada para validar métricas, competencia, patentes, pipeline,
-    gobierno corporativo y valoración.
+    **Límite documental:** los registros DDD y AOIF están fechados o referidos a 2026-12-02,
+    pero no incluyen enlaces a evidencia externa. Algunas descripciones de riesgos,
+    catalizadores y escenarios están truncadas; las afirmaciones correspondientes
+    deben verificarse antes de utilizarlas como hechos confirmados.
 
 
     ---
@@ -535,8 +696,9 @@ research_input_snapshot:
     Health, Inc.]], [[CVS|CVS Health Corporation]], [[DHR|Danaher Corporation]], [[GILD|Gilead
     Sciences, Inc.]], [[GSK|GSK plc]], [[JNJ|Johnson & Johnson]], [[LLY|Eli Lilly
     and Company]], [[MDT|Medtronic plc]], [[MRK|Merck & Co., Inc.]], [[NVS|Novartis
-    AG]], [[PFE|Pfizer Inc.]], [[TMO|Thermo Fisher Scientific Inc.]], [[UNH|UnitedHealth
-    Group Incorporated]], [[VRTX|Vertex Pharmaceuticals Incorporated]]
+    AG]], [[PFE|Pfizer Inc.]], [[PHG|Koninklijke Philips N.V.]], [[TMO|Thermo Fisher
+    Scientific Inc.]], [[UNH|UnitedHealth Group Incorporated]], [[VRTX|Vertex Pharmaceuticals
+    Incorporated]]
 
     - **Same Industry**: [[ABBV|AbbVie Inc.]], [[AZN|AstraZeneca PLC]], [[BIIB|Biogen
     Inc.]], [[BMY|Bristol-Myers Squibb Company]], [[GILD|Gilead Sciences, Inc.]],
@@ -610,7 +772,7 @@ research_input_snapshot:
     "https://stockanalysis.com/stocks/amgn/financials/", "unit": "percentage_points"},
     "yfinance": {"currency": null, "period_end_date": "2026-09-30", "period_type":
     "PROVIDER_REPORTED_UNSPECIFIED", "unit": "percentage_points"}}, "unit": "percentage_points",
-    "values": {"stockanalysis.com": 8.15}}}, "observed_at": "2026-12-02T08:22:27.015027+00:00",
+    "values": {"stockanalysis.com": 8.15}}}, "observed_at": "2026-12-31T18:19:49.562214+00:00",
     "period_end": "2026-09-30", "sources_used": ["stockanalysis.com", "yfinance"]}'
   geography: ''
   insider_ownership: 0
@@ -632,14 +794,14 @@ research_input_snapshot:
   revenue_growth: 8.15
   roic: 20.52
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    550.0, "low": 230.0, "mean": 440.78, "median": 440.78, "observed_at": "2026-12-02T06:37:34.569755-03:00",
-    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
-    "2026-12-02T06:37:34.569755-03:00", "observed_date": "2026-12-02", "target_price":
-    440.78, "url": "https://stockanalysis.com/stocks/amgn/forecast/"}, {"as_of_date":
-    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T06:37:34.569755-03:00",
-    "observed_date": "2026-12-02", "target_price": 440.779, "url": "https://finance.yahoo.com/quote/AMGN/"}]},
-    "current_quote": {"as_of_date": "2026-12-01", "currency": "USD", "price": 466.6300048828125,
-    "sources": [{"as_of_date": "2026-12-01", "name": "yfinance", "url": "https://finance.yahoo.com/quote/AMGN/"}]}}'
+    550.0, "low": 230.0, "mean": 445.71, "median": 445.71, "observed_at": "2026-12-31T16:32:40.407055-03:00",
+    "sources": [{"as_of_date": "2026-12-31", "name": "stockanalysis", "observed_at":
+    "2026-12-31T16:32:40.407055-03:00", "observed_date": "2026-12-31", "target_price":
+    445.71, "url": "https://stockanalysis.com/stocks/amgn/forecast/"}, {"as_of_date":
+    "2026-12-31", "name": "yfinance", "observed_at": "2026-12-31T16:32:40.407055-03:00",
+    "observed_date": "2026-12-31", "target_price": 445.71234, "url": "https://finance.yahoo.com/quote/AMGN/"}]},
+    "current_quote": {"as_of_date": "2026-12-31", "currency": "USD", "price": 469.3900146484375,
+    "sources": [{"as_of_date": "2026-12-31", "name": "yfinance", "url": "https://finance.yahoo.com/quote/AMGN/"}]}}'
   sector: Healthcare
   ticker: AMGN
 research_trigger:
@@ -647,102 +809,121 @@ research_trigger:
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: 961a27fcad0ee8665bec6e5ce376c2395d80dd2ec0a0b102e567236d737e762d
+    sha256: 86d9e65ee07eaaacc76eff0ff6df320f74ee45b7062013a4918ec61150427e67
   strategy_id: COMPOUNDER
   strategy_version: positive_fundamentals_v1
   trigger_type: monthly
-  triggered_at: '2026-12-02T06:37:45.550115-03:00'
-resumen_ejecutivo: Amgen combina un negocio de alta calidad, generación de caja libre
-  robusta y un moat basado en biológicos y biosimilares. Los indicadores financieros
-  (FCF 9.58 B USD, margen operativo 34.12%, crecimiento de ingresos 8.15% TTM) respaldan
-  una posición fuerte. El precio actual está ligeramente por encima del consenso de
-  analistas, lo que sugiere que el mercado está subvalorando la capacidad de crecimiento
-  futuro. Los principales riesgos son la expiración de patentes clave y la presión
-  de precios, mientras que los catalizadores incluyen aprobaciones regulatorias y
-  lanzamientos de biosimilares. La valoración se considera justa con potencial de
-  upside si los catalizadores se confirman.
+  triggered_at: '2026-12-31T16:33:06.046806-03:00'
+resumen_ejecutivo: 'Amgen presenta el perfil de una biofarmacéutica integrada, con
+  productos establecidos y posibles motores de crecimiento, pero este expediente no
+  incluye evidencia primaria reciente suficiente para confirmar la evolución comercial,
+  regulatoria o competitiva de esos motores. Los datos financieros incluidos registran
+  FCF TTM de 9.580 millones USD y margen operativo TTM de 34,12% al 2026-09-30 según
+  StockAnalysis; son observaciones de proveedor único en esta entrada y no acreditan
+  por sí solas tendencias, calidad del flujo ni resiliencia futura. La acción cotiza
+  por encima del consenso medio observado y dentro de su rango. Resultado: negocio
+  potencialmente de calidad, valoración no demostrablemente barata y error de mercado
+  incierto. La decisión exige diligencia adicional sobre patentes, ventas por producto,
+  pipeline, deuda, guía y riesgos regulatorios.'
 risk_flags: []
 scenario_analysis:
-  as_of_date: '2026-12-02'
+  as_of_date: '2026-12-31'
   currency: USD
-  horizon_date: '2027-12-02'
+  horizon_date: '2027-12-31'
   scenarios:
   - falsifiers:
-    - Renovación de exclusividad o acuerdos de licencia que mantengan ingresos de
-      Enbrel
-    - Márgenes operativos permanecen >33% en 2027
+    - Crecimiento sostenido y documentado de productos clave que compense la erosión
+      de productos maduros.
+    - Resultados corporativos y guía verificables que superen las expectativas y mantengan
+      márgenes.
+    - Decisiones regulatorias o resultados clínicos positivos que mejoren de manera
+      material las perspectivas comerciales.
     id: BEAR
     key_assumptions:
-    - Pérdida de exclusividad de Enbrel antes de Q3 2027
-    - Competencia de biosimilares reduce ingresos de Enbrel en 30%
-    - Margen operativo cae a 28% en TTM
-    rationale: Escenario adverso donde la expiración de patentes de Enbrel y Otezla
-      genera fuerte presión de precios, los biosimilares capturan cuota de mercado
-      y la empresa enfrenta mayores costos regulatorios, reduciendo márgenes y flujo
-      de caja.
+    - Los productos de crecimiento no compensan la erosión de productos maduros.
+    - La incertidumbre sobre exclusividad, competencia, precios o resultados clínicos
+      conduce a una compresión de la valoración.
+    - El extremo inferior del consenso observado continúa siendo una referencia pertinente
+      para el horizonte de análisis.
+    rationale: Caso bajista anclado en el extremo inferior del rango de objetivos
+      observado de analistas, no en una valoración independiente. Representa un resultado
+      plausible de fuerte presión sobre expectativas si la erosión de productos maduros
+      supera el crecimiento de productos nuevos o si aparecen decepciones clínicas,
+      regulatorias o comerciales. El nivel es una referencia observada, no un precio
+      garantizado.
     sources:
-    - as_of_date: '2026-12-02'
-      name: stockanalysis
-      url: https://stockanalysis.com/stocks/AMGN/statistics/
-    - as_of_date: '2026-12-01'
-      name: yfinance
+    - as_of_date: '2026-12-31'
+      name: StockAnalysis, consenso de objetivos de analistas
+      url: https://stockanalysis.com/stocks/amgn/forecast/
+    - as_of_date: '2026-12-31'
+      name: yfinance, cotización AMGN
       url: https://finance.yahoo.com/quote/AMGN/
-    target_price: 380
+    target_price: 230
   - falsifiers:
-    - Rechazo de la indicación de Repatha por la FDA
-    - Biosimilar Enbrel genera margen <15% o retraso >12 meses
-    - Márgenes operativos caen por debajo de 33% en 2027
+    - Debilidad sostenida de ventas o márgenes en productos importantes.
+    - Guía corporativa que revele crecimiento insuficiente para compensar la erosión
+      de productos maduros.
+    - Resultados clínicos, decisiones regulatorias o problemas de calidad y suministro
+      que reduzcan el valor esperado de la cartera.
     id: BULL
     key_assumptions:
-    - Aprobación FDA de nueva indicación de Repatha antes de Q4 2027
-    - Lanzamiento de biosimilar Enbrel con margen >20% y contribución de $1.5B a ingresos
-    - Márgen operativo mejora a 36% en TTM
-    - Recompras de acciones equivalentes al 5% del capital flotante
-    rationale: Escenario optimista donde Amgen obtiene aprobaciones regulatorias para
-      nuevas indicaciones de Repatha y lanza un biosimilar de Enbrel con márgenes
-      superiores a los esperados, impulsando ingresos y manteniendo un margen operativo
-      del 36%+. Además, incrementa su recompra de acciones y dividendos.
+    - Los productos de crecimiento aportan expansión comercial suficiente para compensar
+      la presión competitiva sobre productos maduros.
+    - El desempeño operativo y las perspectivas futuras resultan compatibles con el
+      extremo superior del rango de consenso observado.
+    - No se materializan contratiempos clínicos, regulatorios, de fabricación o de
+      acceso al mercado que deterioren la tesis.
+    rationale: Caso alcista anclado en el extremo superior del rango de objetivos
+      observado de analistas, no en una valoración independiente. Requiere evidencia
+      de que la cartera de crecimiento y nuevas indicaciones compensa con holgura
+      la erosión de productos maduros y sostiene las expectativas de rentabilidad.
+      El nivel es una referencia observada, no un precio garantizado.
     sources:
-    - as_of_date: '2026-12-02'
-      name: stockanalysis
-      url: https://stockanalysis.com/stocks/AMGN/statistics/
-    - as_of_date: '2026-12-01'
-      name: yfinance
+    - as_of_date: '2026-12-31'
+      name: StockAnalysis, consenso de objetivos de analistas
+      url: https://stockanalysis.com/stocks/amgn/forecast/
+    - as_of_date: '2026-12-31'
+      name: yfinance, cotización AMGN
       url: https://finance.yahoo.com/quote/AMGN/
-    target_price: 560
+    target_price: 550
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 78
+score_general: 62
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-12-02T06:37:34.569755-03:00'
+  calculado_at: '2026-12-31T16:32:40.407055-03:00'
   fuentes:
-    stockanalysis: 440.78
-    yfinance: 440.779
-  mediana: 440.78
+    stockanalysis: 445.71
+    yfinance: 445.71234
+  mediana: 445.71
   n_fuentes: 2
-  promedio: 440.78
+  promedio: 445.71
   source_references:
-  - as_of_date: '2026-12-02'
+  - as_of_date: '2026-12-31'
     name: stockanalysis
-    observed_at: '2026-12-02T06:37:34.569755-03:00'
-    observed_date: '2026-12-02'
-    target_price: 440.78
+    observed_at: '2026-12-31T16:32:40.407055-03:00'
+    observed_date: '2026-12-31'
+    target_price: 445.71
     url: https://stockanalysis.com/stocks/amgn/forecast/
-  - as_of_date: '2026-12-02'
+  - as_of_date: '2026-12-31'
     name: yfinance
-    observed_at: '2026-12-02T06:37:34.569755-03:00'
-    observed_date: '2026-12-02'
-    target_price: 440.779
+    observed_at: '2026-12-31T16:32:40.407055-03:00'
+    observed_date: '2026-12-31'
+    target_price: 445.71234
     url: https://finance.yahoo.com/quote/AMGN/
   target_high: 550.0
   target_low: 230.0
-tesis_inversion: Amgen es un negocio de alta calidad con generación de caja libre
-  robusta y un moat defensivo. El precio actual está ligeramente por encima del consenso
-  de analistas, lo que sugiere que el mercado está subvalorando su potencial de crecimiento
-  futuro. Los catalizadores de pipeline y biosimilares pueden cerrar la brecha de
-  valoración, ofreciendo upside moderado.
+tesis_inversion: AMGN puede ofrecer una combinación de escala biofarmacéutica, capacidades
+  integradas y una cartera de productos con potencial de crecimiento. Sin embargo,
+  el expediente no confirma con fuentes primarias actuales la trayectoria de ventas
+  por producto, los calendarios de exclusividad ni los catalizadores regulatorios
+  históricos. A 469,39 USD, la cotización está por encima del consenso medio de 445,71
+  USD, aunque dentro del rango observado de 230 a 550 USD. No se demuestra un descuento
+  independiente ni un margen de seguridad; la tesis depende de que los productos de
+  crecimiento compensen la erosión de productos maduros sin deterioro de márgenes
+  o de la cartera futura. Mantener una visión neutral hasta completar la diligencia
+  primaria.
 ticker: AMGN
 version: '3.0'

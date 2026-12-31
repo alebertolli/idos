@@ -1,147 +1,6 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El lanzamiento se pospone más allá del 30‑06‑2027.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Los ingresos trimestrales en EU son < 125 millones de dólares en el
-      primer año.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Amgen anuncia la cancelación del proyecto antes de la fecha objetivo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El lanzamiento se pospone más allá del 30‑06‑2027.
-  - Los ingresos trimestrales en EU son < 125 millones de dólares en el primer año.
-  - Amgen anuncia la cancelación del proyecto antes de la fecha objetivo.
-  horizon: corto
-  id: H1-OPP-20261023-013
-  opportunity_id: OPP-20261023-013
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-06-30'
-    expected: 125.0
-    met: null
-    metric: Ingresos trimestrales EU
-    prediction: Ingresos trimestrales de Amjevita en EU ≥ 125 millones de dólares
-      dentro del primer año de comercialización.
-    unit: millones USD
-  priority: critical
-  probability: 0.5
-  rationale: El pipeline de biosimilares de Amgen está avanzado, con datos de fase
-    III positivos y una capacidad de manufactura ya establecida en Europa. La demanda
-    de biosimilares anti-TNF sigue creciendo y la presión de precios favorece la adopción
-    temprana.
-  review_trigger: Si antes del 30‑04‑2027 la EMA emite una decisión negativa o solicita
-    información adicional que retrase el lanzamiento > 6 meses.
-  secondary_hypotheses: []
-  statement: Amgen lanzará su biosimilar de adalimumab (Amjevita) en la Unión Europea
-    y alcanzará al menos un 5% de participación de mercado en el segmento de anti-TNF
-    dentro de los primeros 12 meses.
-  status: ACTIVE
-  ticker: AMGN
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: FCF reportado < 9.0 mil millones de dólares.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Amgen revisa a la baja su guía de FCF antes del 31‑12‑2027.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Se produce una caída significativa (>15%) en ingresos operativos sin
-      compensación de costos.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - FCF reportado < 9.0 mil millones de dólares.
-  - Amgen revisa a la baja su guía de FCF antes del 31‑12‑2027.
-  - Se produce una caída significativa (>15%) en ingresos operativos sin compensación
-    de costos.
-  horizon: medio
-  id: H2-OPP-20261023-013
-  opportunity_id: OPP-20261023-013
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-12-31'
-    expected: 9.5
-    met: null
-    metric: Flujo de caja libre
-    prediction: FCF reportado en el 10‑K FY2027 ≥ 9.5 mil millones de dólares.
-    unit: mil millones USD
-  priority: important
-  probability: 0.5
-  rationale: La combinación de nuevos lanzamientos de biosimilares, mayor eficiencia
-    operativa y la resiliencia de sus terapias de alto valor deberían impulsar la
-    generación de efectivo, mientras que la pérdida de patentes está siendo compensada
-    por ingresos de productos de próxima generación.
-  review_trigger: Si antes del 30‑09‑2027 la compañía anuncia una revisión a la baja
-    de su guía de FCF en más del 5%.
-  secondary_hypotheses:
-  - H1-OPP-20261023-013
-  statement: El flujo de caja libre (FCF) de Amgen crecerá un 12% interanual, alcanzando
-    9.5 mil millones de dólares en el ejercicio fiscal 2027.
-  status: ACTIVE
-  ticker: AMGN
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: Precio de cierre < 231 USD en la fecha objetivo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El consenso de precio objetivo sube a > 250 USD antes del 30‑06‑2028,
-      indicando que la hipótesis ya se cumplió parcialmente.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Amgen emite una guía de ingresos significativamente inferior a la esperada.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - Precio de cierre < 231 USD en la fecha objetivo.
-  - El consenso de precio objetivo sube a > 250 USD antes del 30‑06‑2028, indicando
-    que la hipótesis ya se cumplió parcialmente.
-  - Amgen emite una guía de ingresos significativamente inferior a la esperada.
-  horizon: largo
-  id: H3-OPP-20261023-013
-  opportunity_id: OPP-20261023-013
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-06-30'
-    expected: 231.0
-    met: null
-    metric: Precio de la acción
-    prediction: Precio de cierre de AMGN ≥ 231 USD el 30‑06‑2028.
-    unit: USD
-  priority: important
-  probability: 0.5
-  rationale: Los catalizadores operacionales (biosimilares y aprobaciones de oncología)
-    y el sólido FCF deberían reducir la prima de riesgo percibida, llevando a una
-    revaluación del múltiplo P/E por parte del mercado.
-  review_trigger: Si antes del 31‑03‑2028 la compañía anuncia una pérdida material
-    de ingresos clave o una multa regulatoria que impacte la rentabilidad.
-  secondary_hypotheses:
-  - H1-OPP-20261023-013
-  - H2-OPP-20261023-013
-  statement: El precio de la acción de Amgen cotizará al menos un 10% por encima del
-    consenso de precio objetivo de los analistas (actualmente 210 USD) para el 30‑06‑2028.
-  status: ACTIVE
-  ticker: AMGN
-  version: 1
-- confidence: 0.0
-  falsification:
   - condition: La FDA emite una decisión de no aprobación o solicita estudios adicionales
       que retrasen el lanzamiento > 12 meses.
     metric: ''
@@ -177,6 +36,173 @@ hypotheses:
   secondary_hypotheses: []
   statement: El bispecífico de Amgen dirigido a cáncer de pulmón (AMG 510) obtendrá
     la aprobación de la FDA antes del 31‑03‑2028.
+  status: ACTIVE
+  ticker: AMGN
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El crecimiento de ingresos totales a tipo de cambio constante en 2027
+      es inferior al 5%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: Los ingresos totales de 2027 disminuyen frente a 2026.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La empresa no proporciona una base comparable suficiente para calcular
+      el crecimiento a tipo de cambio constante.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El crecimiento de ingresos totales a tipo de cambio constante en 2027 es inferior
+    al 5%.
+  - Los ingresos totales de 2027 disminuyen frente a 2026.
+  - La empresa no proporciona una base comparable suficiente para calcular el crecimiento
+    a tipo de cambio constante.
+  horizon: medio
+  id: H1-OPP-20261023-013
+  opportunity_id: OPP-20261023-013
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-03-31'
+    expected: 5.0
+    met: null
+    metric: Crecimiento de ingresos totales a tipo de cambio constante en 2027 frente
+      a 2026
+    prediction: En los resultados del ejercicio 2027 publicados antes del 2028-03-31,
+      Amgen informará un crecimiento de ingresos totales a tipo de cambio constante
+      de al menos 5% frente a 2026. Se contrastará con la cifra comparable que la
+      empresa publique para ambos ejercicios.
+    unit: porcentaje mínimo
+  priority: critical
+  probability: 0.5
+  rationale: La escala biofarmacéutica y la amplitud de la cartera podrían permitir
+    que varios motores de crecimiento compensen descensos en productos maduros. Sin
+    embargo, la información disponible no confirma ventas recientes por producto ni
+    contribuciones concretas; esta hipótesis depende de validar esos datos en divulgaciones
+    primarias.
+  review_trigger: Dejar de creerla si la divulgación de resultados de 2027 muestra
+    crecimiento a tipo de cambio constante inferior al 5%, o si la empresa retira
+    la métrica comparable y no permite reconstruirla con datos publicados.
+  secondary_hypotheses: []
+  statement: Durante 2027, el crecimiento de productos en expansión, nuevas indicaciones
+    y lanzamientos compensará suficientemente la erosión de productos maduros para
+    que los ingresos totales de Amgen aumenten al menos un 5% a tipo de cambio constante
+    frente a 2026.
+  status: ACTIVE
+  ticker: AMGN
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El margen operativo no GAAP de 2027 es inferior al 40%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La empresa deja de publicar una medida comparable y sus estados financieros
+      no permiten calcularla con una reconciliación verificable.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La reducción del margen frente a 2026 supera 3 puntos porcentuales.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El margen operativo no GAAP de 2027 es inferior al 40%.
+  - La empresa deja de publicar una medida comparable y sus estados financieros no
+    permiten calcularla con una reconciliación verificable.
+  - La reducción del margen frente a 2026 supera 3 puntos porcentuales.
+  horizon: medio
+  id: H2-OPP-20261023-013
+  opportunity_id: OPP-20261023-013
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-03-31'
+    expected: 40.0
+    met: null
+    metric: Margen operativo no GAAP de 2027
+    prediction: El margen operativo no GAAP de 2027 será de al menos 40%, calculado
+      como ingreso operativo no GAAP dividido por ingresos, según las cifras comparables
+      publicadas por Amgen.
+    unit: porcentaje mínimo
+  priority: important
+  probability: 0.5
+  rationale: La integración y la escala podrían amortiguar costes de producción, comercialización
+    y desarrollo, mientras que una mezcla de productos favorable podría sostener la
+    rentabilidad. La tesis se debilitaría si la erosión de productos maduros o los
+    costes de crecimiento superan esos beneficios. El expediente no incluye una serie
+    primaria de márgenes que permita confirmar el punto de partida.
+  review_trigger: Dejar de creerla cuando se publiquen los resultados de 2027 si el
+    margen operativo no GAAP es inferior al 40% o cae más de 3 puntos porcentuales
+    frente a 2026; también si no puede verificarse una medida comparable.
+  secondary_hypotheses:
+  - H1-OPP-20261023-013
+  statement: Amgen conservará capacidad para financiar su cartera y absorber presiones
+    competitivas y de precios sin una contracción marcada de su margen operativo no
+    GAAP en 2027.
+  status: ACTIVE
+  ticker: AMGN
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La rentabilidad total de AMGN no supera la del índice S&P 500 Health
+      Care Total Return en al menos 5 puntos porcentuales al 2028-12-31.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La rentabilidad total acumulada de AMGN es negativa al 2028-12-31.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: Una acción corporativa o cambio metodológico impide comparar de forma
+      consistente los rendimientos ajustados por dividendos.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La rentabilidad total de AMGN no supera la del índice S&P 500 Health Care Total
+    Return en al menos 5 puntos porcentuales al 2028-12-31.
+  - La rentabilidad total acumulada de AMGN es negativa al 2028-12-31.
+  - Una acción corporativa o cambio metodológico impide comparar de forma consistente
+    los rendimientos ajustados por dividendos.
+  horizon: largo
+  id: H3-OPP-20261023-013
+  opportunity_id: OPP-20261023-013
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-12-31'
+    expected: 5.0
+    met: null
+    metric: Rendimiento total acumulado de AMGN menos rendimiento total del S&P 500
+      Health Care Total Return
+    prediction: Entre el cierre del 2026-12-31 y el cierre del 2028-12-31, la rentabilidad
+      total de AMGN, incluidos dividendos, superará en al menos 5 puntos porcentuales
+      la del índice S&P 500 Health Care Total Return en dólares estadounidenses, medida
+      desde cierres ajustados comparables.
+    unit: puntos porcentuales como mínimo
+  priority: important
+  probability: 0.5
+  rationale: A 469,39 USD, la cotización indicada supera el consenso medio suministrado
+    de 445,71 USD, pero permanece dentro del rango observado de 230 a 550 USD. Esos
+    datos no prueban infravaloración ni margen de seguridad. La hipótesis es que la
+    ejecución operativa reducirá la preocupación por erosión de productos maduros
+    y respaldará el rendimiento relativo; puede fallar si el mercado ya descuenta
+    el crecimiento o si aparecen riesgos clínicos, regulatorios o de precios.
+  review_trigger: Dejar de creerla al cierre del 2028-12-31 si la ventaja de rentabilidad
+    total frente al índice es inferior a 5 puntos porcentuales; revisar antes si se
+    materializa un deterioro persistente de la cartera o de las expectativas de ingresos
+    que invalide H1.
+  secondary_hypotheses:
+  - H1-OPP-20261023-013
+  - H2-OPP-20261023-013
+  statement: Si el crecimiento de ingresos y la rentabilidad se sostienen, la cotización
+    de Amgen ofrecerá una rentabilidad total superior a la del sector sanitario estadounidense
+    durante los dos años posteriores a la fecha de corte.
   status: ACTIVE
   ticker: AMGN
   version: 1

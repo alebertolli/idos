@@ -1,145 +1,6 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Los ingresos del segmento de centros de datos en el ejercicio fiscal
-      2027 crecen menos del 25% frente al ejercicio fiscal 2026.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La empresa atribuye el incumplimiento a adopción de aceleradores o
-      demanda de CPU para servidores inferior a lo esperado.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - Los ingresos del segmento de centros de datos en el ejercicio fiscal 2027 crecen
-    menos del 25% frente al ejercicio fiscal 2026.
-  - La empresa atribuye el incumplimiento a adopción de aceleradores o demanda de
-    CPU para servidores inferior a lo esperado.
-  horizon: medio
-  id: H1-OPP-20261023-012
-  opportunity_id: OPP-20261023-012
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-03-31'
-    expected: 25.0
-    met: null
-    metric: Crecimiento interanual de ingresos del segmento de centros de datos en
-      el ejercicio fiscal 2027 frente al ejercicio fiscal 2026
-    prediction: Los ingresos del segmento de centros de datos en el ejercicio fiscal
-      2027 crecerán al menos un 25% frente al ejercicio fiscal 2026, según los resultados
-      anuales publicados antes de la fecha objetivo.
-    unit: '%'
-  priority: critical
-  probability: 0.5
-  rationale: La combinación de aceleradores, CPU para servidores y una cartera amplia
-    podría permitir a AMD atender distintas necesidades de computación y convertir
-    la inversión en IA en ventas. Sin embargo, el contexto no aporta evidencia primaria
-    reciente sobre pedidos, adopción ni cuota, por lo que esta hipótesis requiere
-    confirmación con resultados y divulgaciones de la empresa.
-  review_trigger: Dejar de creerla si los resultados anuales del ejercicio fiscal
-    2027 muestran crecimiento de centros de datos inferior al 25%; como límite, reevaluarla
-    cuando se publiquen esos resultados y, en todo caso, antes del 2028-03-31.
-  secondary_hypotheses: []
-  statement: La adopción de aceleradores de AMD y la demanda de CPU para servidores
-    permitirán que el negocio de centros de datos crezca sustancialmente durante el
-    ejercicio fiscal 2027.
-  status: ACTIVE
-  ticker: AMD
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El margen de flujo de caja libre del ejercicio fiscal 2027 es inferior
-      al 10%.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El flujo de caja libre anual es negativo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El margen de flujo de caja libre del ejercicio fiscal 2027 es inferior al 10%.
-  - El flujo de caja libre anual es negativo.
-  horizon: medio
-  id: H2-OPP-20261023-012
-  opportunity_id: OPP-20261023-012
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-03-31'
-    expected: 10.0
-    met: null
-    metric: Margen de flujo de caja libre del ejercicio fiscal 2027
-    prediction: El margen de flujo de caja libre de AMD para el ejercicio fiscal 2027
-      será de al menos el 10%, calculado como flujo de caja libre dividido por ingresos,
-      usando cifras anuales reportadas.
-    unit: '%'
-  priority: critical
-  probability: 0.5
-  rationale: Si la expansión de centros de datos y aceleradores se traduce en ventas
-    rentables, la escala de la cartera de CPU, GPU e IP puede mejorar la generación
-    de caja. La tesis también depende de contener los costes de desarrollar software
-    y ecosistemas competitivos y de gestionar las necesidades de inversión y suministro.
-  review_trigger: 'Dejar de creerla si los resultados anuales del ejercicio fiscal
-    2027 muestran un margen de flujo de caja libre inferior al 10% o flujo negativo;
-    límite de reevaluación: publicación de esos resultados y, en todo caso, 2028-03-31.'
-  secondary_hypotheses:
-  - H1-OPP-20261023-012
-  statement: El crecimiento de AMD se convertirá en generación de caja material, sin
-    que los costes de inversión y desarrollo absorban la mayor parte del avance operativo.
-  status: ACTIVE
-  ticker: AMD
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El margen bruto GAAP anual del ejercicio fiscal 2027 es inferior al
-      52%.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La empresa informa de presión sostenida sobre el margen atribuida a
-      mezcla de aceleradores, costes de fabricación o restricciones de suministro.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El margen bruto GAAP anual del ejercicio fiscal 2027 es inferior al 52%.
-  - La empresa informa de presión sostenida sobre el margen atribuida a mezcla de
-    aceleradores, costes de fabricación o restricciones de suministro.
-  horizon: medio
-  id: H3-OPP-20261023-012
-  opportunity_id: OPP-20261023-012
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-03-31'
-    expected: 52.0
-    met: null
-    metric: Margen bruto GAAP del ejercicio fiscal 2027
-    prediction: El margen bruto GAAP de AMD para el ejercicio fiscal 2027 será de
-      al menos el 52%, según los resultados anuales.
-    unit: '%'
-  priority: important
-  probability: 0.5
-  rationale: La expansión puede aumentar la escala y el peso de productos de mayor
-    valor, pero la rentabilidad dependerá de la mezcla de productos, los costes de
-    fabricación externa, la disponibilidad de capacidad y los costes asociados a competir
-    en software y hardware. La tesis disponible no permite verificar la evolución
-    reciente de esos factores.
-  review_trigger: Dejar de creerla si el margen bruto GAAP reportado para el ejercicio
-    fiscal 2027 cae por debajo del 52%; reevaluar también antes si dos trimestres
-    consecutivos reportan margen bruto GAAP inferior al 52%.
-  secondary_hypotheses:
-  - H1-OPP-20261023-012
-  statement: El crecimiento de centros de datos y aceleradores no diluirá de forma
-    sustancial el margen bruto consolidado de AMD.
-  status: ACTIVE
-  ticker: AMD
-  version: 1
-- confidence: 0.0
-  falsification:
   - condition: La rentabilidad total de AMD menos la rentabilidad total del índice
       SOX es inferior a 5 puntos porcentuales en el periodo definido.
     metric: ''
@@ -188,6 +49,157 @@ hypotheses:
   statement: Si AMD confirma crecimiento de centros de datos y generación de caja,
     la acción superará al índice PHLX Semiconductor durante los siguientes doce meses;
     esta predicción no implica que la acción esté infravalorada.
+  status: ACTIVE
+  ticker: AMD
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El crecimiento interanual de los ingresos del segmento de centros de
+      datos del ejercicio fiscal 2027 es inferior al 35%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: AMD atribuye el incumplimiento principalmente a retrasos de disponibilidad,
+      menor demanda de aceleradores o pérdida de competitividad en CPU para servidores.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El crecimiento interanual de los ingresos del segmento de centros de datos del
+    ejercicio fiscal 2027 es inferior al 35%.
+  - AMD atribuye el incumplimiento principalmente a retrasos de disponibilidad, menor
+    demanda de aceleradores o pérdida de competitividad en CPU para servidores.
+  horizon: medio
+  id: H1-OPP-20261023-012
+  opportunity_id: OPP-20261023-012
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-02-15'
+    expected: 35.0
+    met: null
+    metric: Crecimiento interanual de ingresos del segmento de centros de datos en
+      el ejercicio fiscal 2027
+    prediction: Los ingresos del segmento de centros de datos del ejercicio fiscal
+      2027 superarán en al menos un 35% los del ejercicio fiscal 2026, según los resultados
+      anuales publicados por AMD.
+    unit: '%'
+  priority: critical
+  probability: 0.5
+  rationale: La combinación de aceleradores de IA y CPU EPYC permite a AMD competir
+    por distintos componentes del gasto en infraestructura de centros de datos. Si
+    la oferta de aceleradores se escala y los clientes amplían despliegues, ambos
+    productos pueden contribuir al crecimiento del segmento. La tesis de inversión
+    proporcionada identifica esta adopción y escalado como posibles elementos subestimados
+    por el mercado.
+  review_trigger: Dejar de creerla si AMD reduce su previsión de ingresos para centros
+    de datos de 2027 o informa de una caída interanual del segmento durante dos trimestres
+    consecutivos antes del 2028-02-15.
+  secondary_hypotheses: []
+  statement: AMD aumentará de forma sustancial los ingresos de su segmento de centros
+    de datos durante 2027, impulsada por la demanda de aceleradores de IA y la adopción
+    de procesadores EPYC.
+  status: ACTIVE
+  ticker: AMD
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El margen de flujo de caja libre de los últimos cuatro trimestres es
+      inferior al 12% al cierre del ejercicio fiscal 2027.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El flujo de caja libre de los últimos cuatro trimestres es negativo
+      al cierre del ejercicio fiscal 2027.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El margen de flujo de caja libre de los últimos cuatro trimestres es inferior
+    al 12% al cierre del ejercicio fiscal 2027.
+  - El flujo de caja libre de los últimos cuatro trimestres es negativo al cierre
+    del ejercicio fiscal 2027.
+  horizon: medio
+  id: H2-OPP-20261023-012
+  opportunity_id: OPP-20261023-012
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-02-15'
+    expected: 12.0
+    met: null
+    metric: Margen de flujo de caja libre de los últimos cuatro trimestres al cierre
+      del ejercicio fiscal 2027
+    prediction: El margen de flujo de caja libre de los últimos cuatro trimestres,
+      calculado como flujo de caja libre dividido por ingresos, será de al menos el
+      12% en los resultados del ejercicio fiscal 2027.
+    unit: '%'
+  priority: important
+  probability: 0.5
+  rationale: Un mayor peso de productos de centros de datos y aceleradores puede elevar
+    los ingresos y la contribución de productos de mayor valor. Si la inversión necesaria
+    para ampliar capacidad y sostener el desarrollo no absorbe ese incremento, el
+    flujo de caja libre debería crecer junto con el negocio. La tesis proporcionada
+    señala la generación robusta de efectivo como una fortaleza que debe verificarse
+    con resultados publicados.
+  review_trigger: Dejar de creerla si el margen de flujo de caja libre cae por debajo
+    del 8% durante dos trimestres consecutivos antes del cierre de 2027 y AMD no atribuye
+    la caída a partidas temporales identificables.
+  secondary_hypotheses:
+  - H1-OPP-20261023-012
+  statement: AMD convertirá el crecimiento del negocio en una mejora de la generación
+    de efectivo, manteniendo un margen de flujo de caja libre de dos dígitos durante
+    2027.
+  status: ACTIVE
+  ticker: AMD
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La rentabilidad total de AMD menos la rentabilidad total del índice
+      SOX es inferior a 10 puntos porcentuales en el intervalo definido.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: AMD obtiene una rentabilidad total negativa durante el intervalo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La rentabilidad total de AMD menos la rentabilidad total del índice SOX es inferior
+    a 10 puntos porcentuales en el intervalo definido.
+  - AMD obtiene una rentabilidad total negativa durante el intervalo.
+  horizon: medio
+  id: H3-OPP-20261023-012
+  opportunity_id: OPP-20261023-012
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-31'
+    expected: 10.0
+    met: null
+    metric: Rentabilidad total de AMD menos rentabilidad total del índice SOX entre
+      2026-12-31 y 2027-12-31
+    prediction: Entre el cierre del 2026-12-31 y el cierre del 2027-12-31, la rentabilidad
+      total de AMD, incluidos dividendos, superará en al menos 10 puntos porcentuales
+      la rentabilidad total del índice SOX en el mismo intervalo.
+    unit: puntos porcentuales
+  priority: important
+  probability: 0.5
+  rationale: Si los resultados confirman el escalado de aceleradores, la adopción
+    de EPYC y una conversión adecuada de beneficios en efectivo, el mercado podría
+    reducir el descuento que, según la tesis proporcionada, separa la cotización del
+    rango objetivo de los analistas. La rentabilidad relativa permite comprobar esta
+    hipótesis sin depender de que ese rango objetivo sea estable o esté calculado
+    con una metodología uniforme.
+  review_trigger: Dejar de creerla si AMD reduce de manera significativa sus previsiones
+    de crecimiento de centros de datos o registra dos trimestres consecutivos de descenso
+    interanual en ese segmento antes del 2027-12-31.
+  secondary_hypotheses:
+  - H1-OPP-20261023-012
+  - H2-OPP-20261023-012
+  statement: La cotización de AMD obtendrá una rentabilidad total superior a la del
+    índice PHLX Semiconductor (SOX) durante 2027, al materializarse parte de las expectativas
+    de crecimiento de centros de datos y generación de efectivo.
   status: ACTIVE
   ticker: AMD
   version: 1

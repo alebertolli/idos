@@ -1,0 +1,28 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: RESEARCH_REQUIRED'
+- 'Market error: No se valida un error de valoración: el rango de analistas es una
+  referencia observada, no una valoración intrínseca, y el paquete no proporciona
+  un método de valoración con inputs suficientes.'
+- 'Thesis: La tesis a contrastar es que ANF pueda sostener crecimiento y generación
+  de FCF mediante sus marcas y canales omnicanal, sin que la variabilidad del flujo
+  de caja, la deuda reportada o una posible nor'
+generated_at: '2026-12-31T16:43:29.328608-03:00'
+id: ass-7b2441dc
+recommendation: REVIEW
+risks:
+- fuente: StockAnalysis, historial de FCF, períodos FY 2023–TTM al 2026-10-31.
+  riesgo: 'La evidencia histórica de FCF es variable: el registro incluye FY 2023
+    negativo, FY 2026 menor que FY 2025 y TTM posterior mayor que FY 2026.'
+- fuente: StockAnalysis, historial de net cash, período Current terminado el 2026-10-31.
+  riesgo: El historial reporta net cash negativo en el período Current al 2026-10-31;
+    el paquete no permite validar una métrica net debt/EBITDA con la URL exigida.
+- fuente: yfinance, historial de ANF, período 2025-12-01/2026-12-01.
+  riesgo: La volatilidad a 90 días reportada fue 82.9719% para el período 2025-12-01/2026-12-01.
+- fuente: Research Intake Package y resumen financiero, al 2026-12-31.
+  riesgo: No hay datos aportados para evaluar penetración, competencia, concentración
+    por marca, retornos sobre capital ni decisiones de asignación de capital.
+score: 66.67
+status: COMPLETED
+version: '3.0'

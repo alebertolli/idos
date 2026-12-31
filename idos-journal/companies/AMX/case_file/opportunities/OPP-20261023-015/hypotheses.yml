@@ -1,229 +1,209 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento orgánico interanual de ingresos de servicios para los
-      cuatro trimestres acumulados es inferior a 3%.
+  - condition: Los ingresos por servicios de 2027 crecen menos de 4,0% a tipos de
+      cambio constantes frente a 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El crecimiento orgánico interanual del EBITDA comparable para el mismo
-      periodo es inferior a 3%.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Dos o más mercados principales reportan contracción orgánica de ingresos
-      de servicios en el periodo.
+  - condition: La compañía no divulga datos que permitan calcular de forma comparable
+      el crecimiento de ingresos por servicios.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El crecimiento orgánico interanual de ingresos de servicios para los cuatro trimestres
-    acumulados es inferior a 3%.
-  - El crecimiento orgánico interanual del EBITDA comparable para el mismo periodo
-    es inferior a 3%.
-  - Dos o más mercados principales reportan contracción orgánica de ingresos de servicios
-    en el periodo.
+  - Los ingresos por servicios de 2027 crecen menos de 4,0% a tipos de cambio constantes
+    frente a 2026.
+  - La compañía no divulga datos que permitan calcular de forma comparable el crecimiento
+    de ingresos por servicios.
   horizon: medio
   id: H1-OPP-20261023-015
   opportunity_id: OPP-20261023-015
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-06-30'
-    expected: 3.0
+    deadline: '2028-03-31'
+    expected: 4.0
     met: null
-    metric: Crecimiento orgánico interanual acumulado de ingresos de servicios y EBITDA
-      comparable
-    prediction: En los resultados acumulados de los cuatro trimestres que terminen
-      el 2027-06-30, los ingresos de servicios crecerán al menos 3% interanual en
-      términos orgánicos y el EBITDA comparable crecerá al menos 3% orgánico, usando
-      las definiciones de AMX y excluyendo efectos cambiarios.
-    unit: porcentaje mínimo para cada métrica
+    metric: Crecimiento interanual de ingresos por servicios a tipos de cambio constantes
+    prediction: Los ingresos por servicios consolidados de 2027 crecerán al menos
+      4,0% frente a 2026, calculados a tipos de cambio constantes y con una metodología
+      comparable divulgada por la compañía. La medición se verificará con el informe
+      anual de 2027.
+    unit: '%'
   priority: critical
   probability: 0.5
-  rationale: Una base amplia de clientes y la combinación de servicios móviles y fijos
-    podrían sostener demanda y venta cruzada. Es un mecanismo plausible, no un resultado
-    confirmado por la información proporcionada; debe comprobarse con resultados por
-    país y cifras orgánicas.
-  review_trigger: Dejar de creerla si, en los resultados publicados para el periodo
-    terminado el 2027-06-30, se incumple cualquiera de los dos umbrales principales
-    de crecimiento o si la contracción en dos o más mercados principales persiste
-    durante dos trimestres consecutivos.
+  rationale: Los servicios recurrentes y la infraestructura existente pueden favorecer
+    la continuidad de ingresos y la venta de más servicios a clientes actuales. Sin
+    datos recientes suficientes, esto es una hipótesis a verificar, no un hecho confirmado.
+  review_trigger: Dejar de creerla si los resultados acumulados de los primeros nueve
+    meses de 2027 muestran crecimiento de ingresos por servicios inferior a 2,0% a
+    tipos de cambio constantes, o si la compañía retira la guía que sustenta la trayectoria
+    de crecimiento.
   secondary_hypotheses: []
-  statement: La escala de red y la oferta integrada de servicios permitirán a AMX
-    mantener crecimiento orgánico de ingresos y expansión moderada de EBITDA durante
-    los próximos trimestres.
+  statement: Durante 2027, América Móvil mantendrá crecimiento orgánico de ingresos
+    por servicios, apoyado por la monetización de su base de clientes y sus redes
+    en varios mercados.
   status: ACTIVE
   ticker: AMX
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El flujo de caja libre definido en la predicción es negativo para los
-      doce meses acumulados.
+  - condition: El flujo de caja libre de 2027, según la definición indicada, es cero
+      o negativo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El flujo de caja libre representa menos del 10% del EBITDA comparable
-      acumulado.
+  - condition: La razón deuda neta/EBITDA al cierre de 2027 no disminuye al menos
+      0,2 veces frente al cierre de 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El resultado depende de excluir inversiones recurrentes que AMX clasifique
-      como inversión en activos fijos.
+  - condition: Un cambio de definición o perímetro impide comparar las métricas y
+      la compañía no proporciona una conciliación suficiente.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El flujo de caja libre definido en la predicción es negativo para los doce meses
-    acumulados.
-  - El flujo de caja libre representa menos del 10% del EBITDA comparable acumulado.
-  - El resultado depende de excluir inversiones recurrentes que AMX clasifique como
-    inversión en activos fijos.
+  - El flujo de caja libre de 2027, según la definición indicada, es cero o negativo.
+  - La razón deuda neta/EBITDA al cierre de 2027 no disminuye al menos 0,2 veces frente
+    al cierre de 2026.
+  - Un cambio de definición o perímetro impide comparar las métricas y la compañía
+    no proporciona una conciliación suficiente.
   horizon: medio
   id: H2-OPP-20261023-015
   opportunity_id: OPP-20261023-015
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-06-30'
-    expected: 10.0
+    deadline: '2028-03-31'
+    expected: 0.2
     met: null
-    metric: Flujo de caja libre dividido por EBITDA comparable, en doce meses acumulados
-    prediction: Para los doce meses terminados el 2027-06-30, el flujo de caja libre
-      antes de adquisiciones, dividendos y pagos extraordinarios de espectro será
-      positivo y equivaldrá al menos al 10% del EBITDA comparable del mismo periodo.
-      Para esta hipótesis, flujo de caja libre significa flujo de efectivo operativo
-      menos inversiones en activos fijos reportadas.
-    unit: porcentaje mínimo; flujo de caja libre además positivo
+    metric: Disminución de deuda neta/EBITDA frente al cierre de 2026
+    prediction: En el ejercicio 2027, el flujo de caja libre definido como flujo de
+      efectivo operativo menos adquisiciones de propiedad, planta y equipo será positivo,
+      y la deuda neta sobre EBITDA al cierre de 2027 será al menos 0,2 veces inferior
+      a la reportada al cierre de 2026, usando definiciones comparables.
+    unit: veces
   priority: critical
   probability: 0.5
-  rationale: La generación de caja es central para financiar redes, servicio de deuda
-    y retornos al accionista. La tesis favorable presupone que el retorno de la inversión
-    en red y clientes supera su costo, pero esa relación no está verificada con la
-    evidencia disponible.
-  review_trigger: Dejar de creerla si el flujo de caja libre acumulado resulta negativo
-    o inferior al 10% del EBITDA al 2027-06-30; también si AMX no proporciona datos
-    suficientes para reconciliar inversión en activos fijos y flujo operativo.
+  rationale: Si el crecimiento de los servicios se convierte en caja operativa y el
+    gasto de capital se mantiene financiable, la compañía podría invertir en sus redes
+    sin aumentar su dependencia de deuda. Esta relación debe comprobarse con cifras
+    reportadas y definiciones consistentes.
+  review_trigger: Dejar de creerla si, al cierre del tercer trimestre de 2027, el
+    flujo de caja libre acumulado es negativo y la deuda neta/EBITDA supera la cifra
+    comparable de cierre de 2026, sin una explicación temporal cuantificada por la
+    compañía.
   secondary_hypotheses:
   - H1-OPP-20261023-015
-  statement: AMX convertirá una proporción suficiente de su EBITDA en flujo de caja
-    libre después de inversión recurrente, sin que la intensidad de capital anule
-    el crecimiento operativo.
+  statement: La generación de caja de América Móvil cubrirá el gasto de capital y
+    permitirá mejorar moderadamente su apalancamiento durante 2027.
   status: ACTIVE
   ticker: AMX
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La razón deuda neta/EBITDA de los últimos doce meses supera 2,5 veces.
+  - condition: El margen EBITDA consolidado de 2027 queda más de 0,5 puntos porcentuales
+      por debajo del margen comparable de 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: AMX reporta un aumento de deuda neta que coincide con una reducción
-      de liquidez disponible y con recortes materiales de inversión en red.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La comparación no puede reproducirse por falta de conciliación entre
-      deuda neta y EBITDA.
+  - condition: La compañía modifica la definición de EBITDA y no proporciona cifras
+      comparables para ambos ejercicios.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La razón deuda neta/EBITDA de los últimos doce meses supera 2,5 veces.
-  - AMX reporta un aumento de deuda neta que coincide con una reducción de liquidez
-    disponible y con recortes materiales de inversión en red.
-  - La comparación no puede reproducirse por falta de conciliación entre deuda neta
-    y EBITDA.
+  - El margen EBITDA consolidado de 2027 queda más de 0,5 puntos porcentuales por
+    debajo del margen comparable de 2026.
+  - La compañía modifica la definición de EBITDA y no proporciona cifras comparables
+    para ambos ejercicios.
   horizon: medio
   id: H3-OPP-20261023-015
   opportunity_id: OPP-20261023-015
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-06-30'
-    expected: 2.5
+    deadline: '2028-03-31'
+    expected: -0.5
     met: null
-    metric: Deuda neta/EBITDA de los últimos doce meses
-    prediction: En el reporte del trimestre terminado el 2027-06-30, la deuda neta
-      dividida por EBITDA de los últimos doce meses será igual o inferior a 2,5 veces,
-      calculada con las definiciones publicadas por AMX y usando cifras comparables.
-    unit: veces como máximo
+    metric: Variación del margen EBITDA de 2027 frente a 2026
+    prediction: El margen EBITDA consolidado de 2027, calculado como EBITDA dividido
+      por ingresos y con la definición reportada por la compañía, no caerá más de
+      0,5 puntos porcentuales frente al margen comparable de 2026.
+    unit: puntos porcentuales como caída máxima
   priority: important
   probability: 0.5
-  rationale: La exposición a múltiples monedas y jurisdicciones puede generar volatilidad
-    en deuda y resultados. Una estructura financiera estable reduciría un foco de
-    incertidumbre, pero la información proporcionada no establece el nivel actual
-    de apalancamiento ni su trayectoria.
-  review_trigger: Dejar de creerla si la razón publicada supera 2,5 veces en el reporte
-    del trimestre terminado el 2027-06-30, o si supera ese nivel en dos reportes trimestrales
-    consecutivos antes de esa fecha.
+  rationale: La competencia, las promociones para retener clientes, los costos de
+    red y las obligaciones regulatorias podrían limitar la conversión del crecimiento
+    en EBITDA. La hipótesis plantea que la escala y la monetización de la infraestructura
+    compensarán esas presiones; requiere datos trimestrales para evaluarse.
+  review_trigger: Dejar de creerla si los resultados acumulados de los primeros nueve
+    meses de 2027 muestran una caída interanual superior a 0,5 puntos porcentuales
+    en el margen EBITDA y la compañía no identifica medidas concretas, cuantificables
+    y con plazo para revertirla.
   secondary_hypotheses:
-  - H2-OPP-20261023-015
-  statement: La evolución de la deuda y la liquidez no se deteriorará hasta el punto
-    de comprometer la inversión operativa o elevar materialmente el riesgo financiero
-    percibido por el mercado.
+  - H1-OPP-20261023-015
+  statement: El crecimiento de ingresos de América Móvil no se obtendrá a costa de
+    una pérdida material de rentabilidad operativa en 2027.
   status: ACTIVE
   ticker: AMX
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El descuento de AMX frente a la mediana del grupo comparable disminuye
-      menos de 5 puntos porcentuales respecto del 2026-12-02.
+  - condition: El precio de cierre está más de 10% por debajo del precio objetivo
+      mediano contemporáneo del consenso, siempre que existan al menos cinco estimaciones
+      vigentes y comparables.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La razón EV/EBITDA de AMX permanece igual o por debajo de su nivel
-      del 2026-12-02 mientras la mediana comparable no cae más que la de AMX.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La comparación cambia de forma material al modificar la composición
-      del grupo o las definiciones contables, impidiendo sostener el resultado con
-      una metodología consistente.
+  - condition: La mediana del consenso se reduce durante 2027 hasta eliminar la brecha
+      frente al precio, lo que indicaría deterioro de expectativas y no convergencia
+      alcista de la acción.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El descuento de AMX frente a la mediana del grupo comparable disminuye menos de
-    5 puntos porcentuales respecto del 2026-12-02.
-  - La razón EV/EBITDA de AMX permanece igual o por debajo de su nivel del 2026-12-02
-    mientras la mediana comparable no cae más que la de AMX.
-  - La comparación cambia de forma material al modificar la composición del grupo
-    o las definiciones contables, impidiendo sostener el resultado con una metodología
-    consistente.
-  horizon: largo
+  - El precio de cierre está más de 10% por debajo del precio objetivo mediano contemporáneo
+    del consenso, siempre que existan al menos cinco estimaciones vigentes y comparables.
+  - La mediana del consenso se reduce durante 2027 hasta eliminar la brecha frente
+    al precio, lo que indicaría deterioro de expectativas y no convergencia alcista
+    de la acción.
+  horizon: medio
   id: H4-OPP-20261023-015
   opportunity_id: OPP-20261023-015
   parent_id: ''
   predictions:
   - actual: null
     deadline: '2027-12-31'
-    expected: 5.0
+    expected: 10.0
     met: null
-    metric: Reducción del descuento de AMX frente a la mediana comparable en EV/EBITDA
-    prediction: Al 2027-12-31, el descuento porcentual de AMX frente a la mediana
-      de un grupo de comparables de telecomunicaciones previamente fijado será al
-      menos 5 puntos porcentuales menor que el observado el 2026-12-02, usando EV/EBITDA
-      de los últimos doce meses, el mismo conjunto de comparables y datos de mercado
-      y financieros disponibles en cada fecha.
-    unit: puntos porcentuales como mínimo
+    metric: Descuento del precio de cierre frente al precio objetivo mediano del consenso
+    prediction: Al 2027-12-31, el precio de la acción objeto de análisis estará como
+      máximo 10% por debajo del precio objetivo mediano a 12 meses del consenso disponible
+      en esa fecha, usando la misma clase de acción, moneda y mercado de cotización.
+      Si no hay al menos cinco estimaciones vigentes, la predicción se considerará
+      no verificable, no confirmada.
+    unit: '% máximo'
   priority: important
   probability: 0.5
-  rationale: La percepción de riesgo regulatorio, competencia e intensidad de capital
-    puede explicar parte del descuento. Una mejora operativa y financiera verificable
-    podría reducirlo; no hay evidencia suficiente para afirmar que el descuento actual
-    sea injustificado ni para asegurar una revaloración.
-  review_trigger: Dejar de creerla si, al 2027-12-31, el descuento calculado con la
-    metodología predefinida no se ha reducido al menos 5 puntos porcentuales, o si
-    H1 o H2 incumplen sus umbrales y no hay evidencia de una mejora regulatoria o
-    financiera que compense ese incumplimiento.
+  rationale: Un precio observado por debajo de la media y mediana del consenso puede
+    reflejar expectativas de crecimiento y caja que el mercado aún no reconoce, pero
+    también puede ser una señal de riesgos no incorporados en esas estimaciones. La
+    convergencia sólo sería evidencia favorable si se compara la misma clase de acción
+    y datos contemporáneos.
+  review_trigger: Dejar de creerla si, al publicarse los resultados del segundo trimestre
+    de 2027, la mediana del consenso para la misma clase de acción cae al nivel del
+    precio de mercado o por debajo, o si las estimaciones disponibles reducen de forma
+    material sus previsiones de ingresos o EBITDA.
   secondary_hypotheses:
   - H1-OPP-20261023-015
   - H2-OPP-20261023-015
   - H3-OPP-20261023-015
-  statement: Si AMX confirma crecimiento orgánico y generación de caja, el descuento
-    de valoración frente a empresas comparables se reducirá, aunque no necesariamente
-    desaparecerá.
+  statement: Si se materializan el crecimiento y la disciplina financiera previstos,
+    la brecha entre el precio de la acción de América Móvil y el consenso de analistas
+    se reducirá durante 2027.
   status: ACTIVE
   ticker: AMX
   version: 1

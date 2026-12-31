@@ -1,117 +1,149 @@
 ## 1. Visión General de la Compañía
 
-América Móvil, S.A.B. de C.V. ([[AMX]]) es un operador integrado de telecomunicaciones. Ofrece servicios inalámbricos y de línea fija, telefonía móvil y fija, internet móvil y banda ancha residencial, además de datos y servicios de valor agregado. Su modelo requiere invertir en espectro, redes de acceso y transporte, centros de datos y sistemas, y monetizar esa infraestructura mediante servicios recurrentes.
+**América Móvil, S.A.B. de C.V. ([[AMX]])** es un operador integrado de telecomunicaciones. Su modelo combina servicios móviles y de línea fija con conectividad, datos, hosting y servicios de valor añadido. La cadena de valor incluye adquirir espectro, equipos y tecnología; desplegar y mantener redes; y operar plataformas y sistemas de atención.
 
-El paquete de investigación describe una operación internacional y menciona las marcas Telcel, Telmex Infinitum y A1, pero no aporta cifras conciliadas de ingresos, clientes o resultados por país, segmento o marca. Por tanto, no permite caracterizar con precisión la distribución geográfica ni la contribución económica de cada mercado.  
-**Base:** AOIF, análisis del negocio; DDD, tesis de inversión. No se proporcionaron enlaces a fuentes primarias.
+Los segmentos de clientes mencionados en la información disponible son consumidores residenciales y pequeñas y medianas empresas. Los datos suministrados no detallan el desglose geográfico de ingresos, clientes o activos, por lo que no permiten caracterizar con precisión el peso de cada país.
+
+La empresa opera en una industria intensiva en capital, regulada y competitiva. Entre las compañías del sector o con riesgos competitivos comparables figuran [[TEO]], [[VOD]] y [[VZ]].
+
+> **Calidad de evidencia:** los datos financieros y las evaluaciones de los paquetes DDD y AOIF se consignan como reportados; no se proporcionaron fuentes primarias ni enlaces de respaldo para la mayoría de ellos. No deben tratarse como verificados de forma independiente.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
 ### Drivers de ingresos
 
-Los principales servicios identificados son telefonía móvil y fija, internet móvil, banda ancha residencial, datos y servicios de valor agregado. La demanda estructural de conectividad puede respaldar el uso de estos servicios; sin embargo, el paquete no incluye cifras de clientes, ingresos por servicio, precios, churn ni crecimiento por geografía para cuantificar esos drivers.
+- Servicios móviles de voz y datos.
+- Telefonía fija y servicios de interconexión.
+- Conectividad, datos, hosting y servicios de valor añadido.
+- Uso, cobertura y adopción de redes móviles y fijas.
+- Precios, ingreso medio por usuario (ARPU), altas, bajas y churn.
 
-### Ventajas competitivas y moat
+No se aportaron series por país o servicio para ARPU, churn, precios, clientes o participación de mercado. Por ello, no es posible atribuir el crecimiento reportado a volumen, precio, mezcla o adquisiciones.
 
-El análisis AOIF identifica como posibles fuentes de ventaja la escala de red, cobertura, marcas, relaciones con clientes y costos de cambio. A partir de la información disponible, califica la amplitud del moat como **estrecha** y la posición competitiva como **líder**. Estas apreciaciones son conclusiones del análisis suministrado, no una demostración independiente basada en cuotas de mercado o datos comparativos.
+### Ventajas competitivas y dinámica
 
-### Dinámica competitiva
+El análisis AOIF describe como ventajas potenciales la escala de la red, el espectro, la cobertura, la marca y los costos de despliegue. Estas características pueden crear barreras de entrada en telecomunicaciones, pero la evaluación suministrada califica el moat como **estrecho**. La posición competitiva se describe como de liderazgo, sin datos desglosados de cuota de mercado que permitan comprobarla.
 
-La industria se caracteriza en AOIF como madura y altamente competitiva, con presión sobre precios y necesidad de inversión continua en redes, espectro y tecnología. La competencia puede afectar precios, retención y costos de adquisición de clientes. No se proporcionan datos para medir la cuota de mercado, la penetración o la evolución competitiva por país.
-
-Como referencias de compañías del sector incluidas en la wiki: [[TEO]], [[VOD]] y [[VZ]]. La información entregada no establece comparaciones financieras directas con ellas.
+La demanda de conectividad y datos puede sostener el uso, pero la competencia en servicios móviles y banda ancha puede presionar precios y márgenes. La inversión recurrente en redes, espectro y tecnología también limita cuánto de los ingresos se convierte en flujo de caja libre.
 
 ## 3. Perfil Financiero
 
-Las cifras siguientes son las reportadas por los análisis suministrados. No se incluyeron estados financieros fuente ni enlaces admitidos para verificar y conciliar períodos, unidades, monedas o definiciones.
+Las cifras siguientes provienen de los paquetes de investigación suministrados. No se incluyeron enlaces verificables para la mayoría de los datos; además, los periodos y las monedas no siempre son comparables.
 
-| Métrica | Valor reportado | Período / referencia | Observaciones |
+| Métrica | Valor reportado | Periodo / fecha | Nota |
 |---|---:|---|---|
-| Crecimiento de ingresos | 4,04% | Período no especificado en el dato AOIF | No se proporciona serie comparable ni definición del cálculo. |
-| Margen operativo | 19,68% | Período no especificado en el dato AOIF | No se aporta conciliación con estados financieros. |
-| ROIC | 11,39% | Período no especificado en el dato AOIF | No se incluyen definición, inputs ni serie histórica. |
-| EV/EBITDA | 6,0x | Fecha no especificada en el dato AOIF | Referencia relativa; no basta para estimar valor intrínseco. |
-| P/E | 15,95x | Fecha no especificada en el dato AOIF | No se detallan precio, período de beneficio ni ajustes. |
-| FCF yield | 0 | Fecha no especificada en el dato AOIF | No se sabe si representa un rendimiento efectivamente nulo o falta de datos; AOIF lo considera no interpretable. |
-| Current ratio | 0,75x | TTM al 30-09-2026, según DDD | Reportado; no validado con una fuente enlazada. |
-| Ingresos, FCF y deuda neta | No conciliados | Series que el DDD describe como disponibles hasta FY 2025 y TTM al 30-09-2026 | El DDD advierte que faltan unidades, comparabilidad y fuentes verificables. |
+| Ingresos | MXN 816,013 millones | FY 2023 | Dato reportado por DDD |
+| Ingresos | MXN 943,638 millones | FY 2025 | Dato reportado por DDD |
+| Ingresos TTM | MXN 973,446 millones | Al 2026-09-30 | TTM; no equivale a un ejercicio fiscal completo |
+| Margen bruto | 61.22% | FY 2023 | Dato reportado por DDD |
+| Margen bruto | 62.73% | TTM al 2026-09-30 | Dato reportado por DDD |
+| Crecimiento de ingresos | 4.04% | Periodo no especificado | AOIF; metodología y periodo por validar |
+| Margen operativo | 19.68% | Periodo no especificado | AOIF; metodología y periodo por validar |
+| ROIC | 11.39% | Periodo no especificado | AOIF; definición y periodo por validar |
+| Deuda total | MXN 702,901 millones | Al 2026-09-30 | Dato reportado por DDD |
+| Efectivo e inversiones | MXN 85,520 millones | Al 2026-09-30 | Dato reportado por DDD |
+| Razón corriente | 0.75 | Al 2026-09-30 | Indicador reportado; no sustituye un análisis de vencimientos |
+| Cobertura de intereses | 0 | Al 2026-09-30 | Definición y cálculo no validados |
+| FCF yield | 0 | Periodo no especificado | AOIF; faltan cifras y metodología de flujo de caja |
+| P/E | 16.6 | Periodo no especificado | AOIF; fecha y base del múltiplo por validar |
+| EV/EBITDA | 6.09 | Periodo no especificado | AOIF; fecha y base del múltiplo por validar |
 
-AOIF califica la tendencia financiera como **estable**, pero señala que no se proporcionaron datos suficientes para evaluar la conversión de beneficios en caja. No es posible validar el flujo de caja operativo, el flujo de caja libre (FCF), el gasto de capital, la cobertura de intereses o el apalancamiento. El DDD también indica que el crecimiento de ingresos a tres años y el crecimiento interanual del FCF no pueden calcularse de forma fiable con la evidencia disponible.
+DDD indica que el crecimiento compuesto de ingresos a tres años y el crecimiento de FCF no pudieron calcularse con evidencia verificable y comparable. AOIF también señala que no se proporcionaron cifras de flujo de caja operativo, inversión de capital ni flujo de caja libre suficientes para evaluar la conversión de beneficios en caja.
+
+**Estructura de capital:** la deuda total reportada excede ampliamente el efectivo e inversiones reportados en la misma fecha, pero los datos suministrados no incluyen conciliación de deuda neta, calendario de vencimientos, tasas, monedas ni covenants. La cifra de cobertura de intereses igual a cero no debe interpretarse sin validar su definición.
+
+Fuente enlazada disponible para el indicador de razón corriente y otros datos estadísticos reportados: [Stock Analysis — AMX Statistics](https://stockanalysis.com/stocks/AMX/statistics/).
 
 ## 4. Management y Gobierno Corporativo
 
-La información suministrada no incluye nombres del equipo directivo, composición o independencia del consejo, remuneración, incentivos, operaciones con información privilegiada ni participación accionaria de insiders.
+AOIF califica la calidad del management como **buena**, el alineamiento de insiders como **moderado** y la asignación de capital como **neutral**. Son valoraciones cualitativas del paquete de investigación; no se proporcionaron datos que permitan verificarlas, como desempeño frente a objetivos, remuneración, participación accionaria detallada o historial de decisiones de capital.
 
-AOIF califica la calidad del management como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **moderado**. El propio análisis advierte que no dispone de información suficiente sobre resultados históricos de asignación de capital, incentivos, remuneración u operaciones de insiders. Estas calificaciones deben tratarse como preliminares, no como conclusiones verificadas.
+No hay información suministrada sobre la composición del board, independencia de sus miembros, comités, tenencia accionaria de insiders ni políticas específicas de incentivos. Tampoco se aportan datos sobre dividendos, recompras, adquisiciones o desinversiones.
 
 ## 5. Tesis de Inversión
 
-### Caso alcista — hipótesis por comprobar
+La tesis a investigar es si la escala de la red y la combinación de servicios móviles, fijos y de datos pueden sostener el crecimiento de ingresos y márgenes, al tiempo que generan suficiente caja para financiar inversiones y atender la deuda.
 
-- **Escala y presencia en varios servicios:** la combinación de redes móviles y fijas puede permitir atender necesidades de conectividad de clientes residenciales y empresariales. La evidencia suministrada describe este modelo, pero no cuantifica sus economías de escala.
-- **Posición competitiva:** AOIF describe a AMX como líder y señala su escala de red, cobertura y marcas Telcel, Telmex Infinitum y A1. La amplitud del moat se califica como estrecha; faltan datos de cuota, retención y rentabilidad por mercado para comprobar su durabilidad.
-- **Indicadores financieros reportados:** AOIF presenta crecimiento de ingresos de 4,04%, margen operativo de 19,68% y ROIC de 11,39%. Son posibles señales de operación rentable, pero sus períodos, definiciones y fuentes no están especificados en el paquete.
-- **Demanda de conectividad:** AOIF identifica una demanda estructural de conectividad y datos. No se aportan métricas de penetración, mercado direccionable o crecimiento por geografía que permitan estimar el potencial.
+**Elementos que respaldan la investigación de esa tesis:**
 
-Esta tesis es **provisional**: los datos no bastan para validar la calidad del FCF, los retornos sobre capital a lo largo del ciclo ni la capacidad de financiar reinversión y dividendos.
+- Los ingresos reportados aumentaron de MXN 816,013 millones en FY 2023 a MXN 943,638 millones en FY 2025; DDD no aporta una descomposición del crecimiento ni evidencia enlazada para validar la serie.
+- El margen bruto reportado pasó de 61.22% en FY 2023 a 62.73% TTM al 2026-09-30. La información disponible no explica los factores que impulsaron el cambio.
+- AOIF identifica escala, cobertura, espectro e infraestructura como ventajas potenciales, y describe a AMX como líder competitivo. No se proporcionan cuotas de mercado ni comparaciones cuantitativas.
+- La demanda de conectividad y datos podría sostener el uso de la red, aunque no hay datos de clientes, ARPU o churn para determinar la magnitud de ese efecto.
+
+Estos puntos son **observaciones e hipótesis de investigación**, no una conclusión de que el negocio tenga retornos superiores o de que la acción esté infravalorada. DDD clasifica la oportunidad como **“Investigación requerida”** y reporta un puntaje de descubrimiento de 70.54; el propio paquete advierte que ese puntaje no es una recomendación de inversión.
 
 ## 6. Riesgos y Contra-Tesis
 
-- **Competencia y presión de precios:** una rivalidad intensa podría reducir precios, aumentar la pérdida de clientes o elevar los costos de adquisición y retención. AOIF clasifica este riesgo como de impacto alto y probabilidad alta.
-- **Inversión recurrente:** las necesidades de capital para redes, espectro y tecnología podrían limitar el FCF. AOIF también asigna a este riesgo impacto alto y probabilidad alta; no se proporcionan cifras de inversión ni de conversión de caja.
-- **Apalancamiento y cobertura:** el DDD advierte que la deuda neta y el EBITDA TTM requieren conciliación. No es posible confirmar los ratios de deuda ni la cobertura de intereses.
-- **Evidencia de mercado insuficiente:** no hay datos verificables de cuota, penetración, competencia o evolución de ventajas por geografía.
-- **Gobierno corporativo poco documentado:** no se dispone de información suficiente para evaluar la asignación de capital, los incentivos y el alineamiento directivo.
+### Riesgos clave
 
-### Falsadores de la tesis
+- **Apalancamiento y liquidez:** deuda total reportada de MXN 702,901 millones frente a efectivo e inversiones de MXN 85,520 millones al 2026-09-30. Faltan vencimientos, costo de deuda y conciliación de deuda neta.
+- **Cobertura de intereses no validada:** el indicador reportado es cero al 2026-09-30, pero no se conoce su definición ni si representa una falta de cobertura o un dato incompleto.
+- **Inversión intensiva:** el despliegue y mantenimiento de redes, así como el espectro y la tecnología, requieren inversión recurrente. No hay cifras de capex o FCF para medir su efecto.
+- **Competencia y presión de precios:** AOIF señala competencia intensa en móvil y banda ancha. No se aportan series de precios, ARPU, churn o cuota que permitan estimar el impacto.
+- **Riesgo regulatorio y tecnológico:** el sector está regulado y exige inversión continua; no se suministran eventos regulatorios específicos ni estimaciones de costos.
+- **Calidad y comparabilidad de datos:** hay métricas con periodos no especificados y razones que no pudieron calcularse. Los múltiplos y ratios requieren verificación antes de usarse en una valoración.
 
-1. Estados financieros conciliados que cambien materialmente la lectura de ingresos, FCF, deuda o liquidez.
-2. Datos verificables de mercado y competencia que contradigan la oportunidad de crecimiento o la existencia de una ventaja competitiva.
-3. Evidencia de que las inversiones necesarias para sostener la red deterioran persistentemente la generación de caja, una vez disponibles series comparables de capex, FCF y deuda.
+### Contra-tesis
+
+La escala y los ingresos por sí solos no demuestran creación de valor para el accionista. Si la competencia limita precios, la inversión requerida absorbe la caja o el apalancamiento restringe la flexibilidad financiera, el crecimiento de ventas y del margen bruto podría no traducirse en mayor valor económico.
+
+### Falsadores propuestos
+
+- Estados financieros comparables que muestren que las series de ingresos, FCF o deuda reportadas corresponden a periodos o definiciones distintas y no sostienen las tendencias descritas.
+- Evidencia verificable de deterioro sostenido de ingresos o márgenes que contradiga la tendencia reportada por DDD.
+- Datos por país y servicio que indiquen pérdida persistente de cuota, deterioro de ARPU o aumento de churn.
+- Evidencia de que la inversión necesaria y el servicio de deuda impiden una conversión sostenible de utilidades en flujo de caja libre.
 
 ## 7. Catalizadores y Timeline
 
-No hay eventos corporativos específicos con fecha esperada documentados en la información suministrada. Los siguientes son **hitos de información potencialmente relevantes**, no eventos anunciados:
+No se suministraron fechas de resultados futuros, guías de management, eventos corporativos fechados ni hitos regulatorios concretos. Por tanto, no hay un calendario de catalizadores que pueda citarse con fecha e impacto potencial estimado.
 
-| Hito a monitorear | Fecha esperada | Impacto potencial |
-|---|---|---|
-| Publicación o recopilación de cifras conciliadas de ingresos, FCF, deuda y cobertura de intereses | Sin fecha disponible | Permitirá evaluar generación de caja, capacidad de reinversión y riesgo financiero. |
-| Datos comparables de penetración, cuota y tamaño de mercado por geografía | Sin fecha disponible | Permitirá comprobar la oportunidad de crecimiento y la posición competitiva. |
-| Desglose histórico de ingresos, márgenes, ROIC y retornos por segmento y geografía | Sin fecha disponible | Permitirá evaluar la calidad y consistencia del crecimiento. |
+| Catalizador potencial | Fecha esperada | Impacto potencial | Estado |
+|---|---|---|---|
+| Próximos resultados y guía de la compañía | No proporcionada | Podrían aclarar crecimiento, márgenes, inversión y deuda | Por verificar |
+| Evolución de ingresos reportados | Sin evento fechado | DDD observa aumento entre FY 2023 y FY 2025; sostenibilidad no demostrada | Observación histórica, no catalizador confirmado |
+| Evolución del margen bruto | Sin evento fechado | Podría ayudar a evaluar mezcla, costos y presión competitiva | Observación histórica/TTM; causas no desglosadas |
 
 ## 8. Marco de Valoración
 
-El valor intrínseco **no puede estimarse con rigor** a partir de la información suministrada. AOIF reporta EV/EBITDA de 6,0x y P/E de 15,95x, pero no especifica fecha de referencia, períodos de beneficios, definiciones ni inputs conciliados. El FCF yield reportado como cero es ambiguo y no debe interpretarse como un rendimiento observado sin aclaración.
+Con la información disponible no es posible estimar rigurosamente el valor intrínseco. AOIF también indica que el valor intrínseco no es estimable con rigor por falta, entre otros datos, de FCF normalizado y deuda detallada. El paquete reporta margen de seguridad **insuficiente**, pero no aporta el cálculo que lo sustenta.
 
-El DDD informa una cotización de **USD 24,58 al 2-12-2026** y un consenso de analistas de **USD 29,50**, con rango de **USD 20,80–35,00**. Estos objetivos son referencias de mercado reportadas, no estimaciones independientes de valor intrínseco ni prueba de que la acción esté mal valorada. El mismo DDD señala un momentum de 12 meses de 10,5523% y un drawdown de 11,2793%; estas métricas no sustituyen un análisis de valoración.
+### Referencias disponibles
 
-| Escenario reportado por DDD | Precio objetivo | Interpretación y limitación |
+Al 2026-12-31, DDD reporta un precio observado de **USD 25.25** y un consenso de precio objetivo con media y mediana de **USD 29.50**. También reporta un rango de objetivos de **USD 20.80–35.00**. No se proporcionan analistas, metodologías ni fechas individuales de esos objetivos; por tanto, son anclas de consenso reportadas y no estimaciones independientes de valor intrínseco.
+
+| Escenario DDD | Precio objetivo | Interpretación reportada |
 |---|---:|---|
-| Bajista | USD 20,80 | Extremo inferior del rango de objetivos de analistas; no es una valoración fundamental propia. |
-| Alcista | USD 35,00 | Extremo superior del rango de objetivos de analistas; no es una valoración fundamental propia. |
+| Bajista | USD 20.80 | Extremo inferior observado del rango de consenso; no es una valoración intrínseca propia |
+| Alcista | USD 35.00 | Extremo superior observado del rango de consenso; no es una valoración intrínseca propia |
 
-El horizonte indicado en el análisis de escenarios es el **2-12-2027**, con fecha de referencia **2-12-2026**. No se suministró un escenario base fundamentado.
+### Metodología y sensibilidad necesarias
 
-### Enfoque apropiado y datos necesarios
+Para una valoración propia sería necesario, como mínimo:
 
-Una valoración por flujo de caja descontado requeriría proyecciones verificables de ingresos, márgenes, capex, capital de trabajo y FCF, además de una tasa de descuento y un valor terminal sustentados. Como contraste, podrían emplearse múltiplos comparables, siempre que se normalicen moneda, período, deuda neta y definiciones contables.
+- Normalizar el FCF, separando inversión de mantenimiento, expansión y espectro.
+- Estimar crecimiento, márgenes y reinversión por país y servicio.
+- Conciliar deuda bruta, efectivo, vencimientos, monedas y costo de financiación.
+- Determinar el ROIC y compararlo con el costo de capital a lo largo del tiempo.
+- Contrastar un enfoque de flujos de caja descontados con múltiplos comparables y explicar las diferencias de periodos y monedas.
 
-No es posible realizar una sensibilidad cuantitativa fiable hasta conciliar esos inputs. El DDD clasifica la oportunidad como **“Research requerido”** y considera que el margen de seguridad es insuficiente o no demostrable con la información disponible.
+La sensibilidad debería mostrar el efecto de variaciones en crecimiento, margen, capex, costo de capital y deuda neta. Los datos suministrados no permiten cuantificarla. DDD concluye que no está validado que el mercado esté valorando erróneamente a AMX; la amplitud del rango de objetivos tampoco identifica por sí sola los supuestos del consenso.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cuáles son los ingresos, el FCF y el flujo de caja operativo comparables por período, con moneda, escala y definiciones claramente indicadas?
-2. ¿Cuál es el capex recurrente —incluido el asociado a redes, espectro y tecnología— y cómo se convierte el beneficio operativo en FCF?
-3. ¿Cuáles son la deuda neta, el EBITDA, los vencimientos, el costo de la deuda y la cobertura de intereses sobre una base conciliada?
-4. ¿Cómo evolucionan ingresos, márgenes, ROIC y retornos por segmento y geografía?
-5. ¿Qué cuota de mercado, penetración, churn, tendencias de precios y métricas de competencia reporta AMX en sus principales mercados?
-6. ¿Qué evidencia respalda la persistencia de las ventajas atribuidas a cobertura, escala de red, marcas y costos de cambio?
-7. ¿Cuál es la composición del consejo, la estructura de incentivos, la participación de insiders y el historial de asignación de capital?
-8. ¿Qué períodos y fuentes sustentan las métricas reportadas de crecimiento de ingresos, margen operativo, ROIC, EV/EBITDA y P/E?
-9. ¿Qué representa el FCF yield de cero informado por AOIF: un rendimiento calculado, una falta de datos o un valor por defecto?
-10. ¿Existe una serie comparable de acciones diluidas o en circulación que permita evaluar la dilución? El DDD indica que no puede evaluarse con el paquete actual.
-
-**Estado de investigación:** preliminar. Las evaluaciones financieras, competitivas y de valoración requieren verificación con fuentes fechadas y comparables.
+1. ¿Cuáles son el ROIC y el costo de capital, con series históricas comparables y fechas explícitas?
+2. ¿Qué parte del capex corresponde a mantenimiento, expansión y espectro? ¿Cuál es la reinversión incremental necesaria para crecer?
+3. ¿Cuál es el FCF normalizado y cómo se concilia con flujo de caja operativo, inversión de capital y resultados contables?
+4. ¿Cómo evolucionan ingresos, márgenes, clientes, ARPU, churn, precios y cuota de mercado por país y servicio?
+5. ¿Qué parte del crecimiento reportado entre FY 2023 y FY 2025 es orgánica y cuánto corresponde a cambios de perímetro, moneda o mezcla?
+6. ¿Cuál es la definición del indicador de cobertura de intereses reportado como cero, y cuál es la cobertura usando estados financieros comparables?
+7. ¿Cuál es el calendario de vencimientos de deuda, su costo y su composición por moneda? ¿Cómo se compara la deuda neta con la generación de caja?
+8. ¿Qué periodo, moneda y denominador utilizan el crecimiento de ingresos de 4.04%, el margen operativo de 19.68%, el ROIC de 11.39% y los múltiplos P/E de 16.6 y EV/EBITDA de 6.09?
+9. ¿Qué evidencia sustenta las calificaciones de calidad del management, alineamiento de insiders y asignación de capital? ¿Cuál es la composición e independencia del board?
+10. ¿Qué supuestos y metodologías explican el rango de objetivos de USD 20.80–35.00 y el consenso reportado de USD 29.50?
+11. ¿Qué eventos fechados, guías de management o hitos regulatorios podrían modificar materialmente la tesis?
+12. ¿Puede verificarse con estados financieros y fuentes primarias la comparabilidad de las cifras de ingresos, margen, deuda y efectivo reportadas en esta entrada?
 
 ---
 
