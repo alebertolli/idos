@@ -1,0 +1,38 @@
+confidence: LOW
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación requerida; compañía integrada de energía, con evidencia
+  insuficiente para validar una tesis de multibagger.'
+- 'Market error: No se valida un error de valoración: el paquete carece de método
+  de valoración propio y de supuestos de mercado suficientes.'
+- 'Thesis: BP es una compañía integrada de energía con exposición a producción de
+  petróleo y gas, gas y bajas emisiones, y productos y clientes. Los datos disponibles
+  muestran FCF TTM reportado de USD 23.393 mil'
+generated_at: '2026-12-31T17:35:06.048021-03:00'
+id: ass-ff1ff64e
+recommendation: REVIEW
+risks:
+- evidencia: StockAnalysis.com reporta ingreso neto de USD 54 millones en FY 2025,
+    USD 390 millones en FY 2024 y USD 8.961 millones TTM al 30-09-2026.
+  fuente: https://stockanalysis.com/stocks/BP/statistics/
+  riesgo: La serie reportada de ingreso neto varía notablemente entre ejercicios y
+    TTM; no debe extrapolarse el resultado TTM como nivel normalizado.
+- evidencia: Al 30-09-2026 se reportan deuda total de USD 69.616 millones y caja e
+    inversiones de USD 43.053 millones.
+  fuente: https://stockanalysis.com/stocks/BP/statistics/
+  riesgo: La deuda total reportada supera la caja e inversiones reportadas en el período
+    actual; la métrica net debt/EBITDA queda sin validar por las restricciones de
+    fuente verificable para ratios.
+- evidencia: Yfinance registra volatilidad de 90 días de 30,8091% y drawdown de 13,4158%
+    para el período 2025-12-01/2026-12-01.
+  fuente: https://finance.yahoo.com/quote/BP/history/
+  riesgo: La volatilidad de precio reportada puede amplificar la incertidumbre de
+    valoración.
+- evidencia: Esos campos no aparecen en la evidencia financiera entregada.
+  fuente: Paquete de investigación recibido; sin URL específica disponible
+  riesgo: No se suministran datos sobre reservas, costos unitarios, exposición a precios
+    de materias primas, retornos sobre capital, emisiones o compromisos de inversión
+    para contrastar resiliencia y transición.
+score: 45
+status: COMPLETED
+version: '3.0'

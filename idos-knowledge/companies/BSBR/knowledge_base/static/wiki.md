@@ -1,163 +1,109 @@
 ## 1. Visión General de la Compañía
 
-[[BSBR]] es Banco Santander (Brasil) S.A., un banco universal que opera en Brasil. Capta depósitos y otras fuentes de financiación, que utiliza para originar préstamos y ofrecer servicios financieros a personas, hogares, microempresas y pequeñas y medianas empresas.
+[[BSBR]] es Banco Santander (Brasil) S.A., un banco universal con operaciones principalmente en Brasil y actividades de banca comercial y banca mayorista. Su modelo consiste en captar depósitos y otras fuentes de financiación, originar crédito y distribuir productos bancarios, de pagos, inversión y seguros. Atiende a personas, pequeñas y medianas empresas y clientes corporativos. [AOIF, paso 1; DDD, resumen ejecutivo]
 
-Su actividad incluye préstamos personales, de nómina, hipotecarios y de consumo; tarjetas; pagos, cobros y transferencias. El análisis disponible caracteriza al banco como un competidor relevante del mercado brasileño, aunque no aporta una fuente independiente para esa evaluación. Comparte exposición sectorial y macroeconómica con [[ITUB]], [[IBN]], [[MFG]], [[C]], [[HSBC]], [[ING]] y otros bancos.
+La oportunidad se clasifica provisionalmente como **cíclica**: la actividad está expuesta a la calidad crediticia, las condiciones de financiación y las tasas de interés. Esta clasificación describe los riesgos inherentes al modelo bancario; no determina la fase actual del ciclo. [DDD, clasificación de oportunidad]
 
-**Fecha de corte del análisis:** 2 de diciembre de 2026.  
-**Calidad de evidencia:** los materiales proporcionados contienen métricas y conclusiones de análisis, pero no incluyen enlaces ni citas a fuentes primarias. Las cifras deben considerarse pendientes de validación.
+Entre las compañías listadas en la wiki como pertenecientes al mismo sector o industria figuran [[ITUB]], [[IBN]], [[SAN]], [[C]], [[JPM]], [[HSBC]] e [[ING]]. La información recibida no incluye una comparación operativa o de valoración entre ellas.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-### Drivers de ingresos
+### Actividades y fuentes potenciales de ingresos
 
-Los principales impulsores identificados son:
+La cadena de valor descrita comprende captación de financiación, evaluación y originación de crédito, distribución de productos y procesamiento de transacciones. Entre los productos mencionados están las cuentas y los depósitos, los préstamos personales y de nómina, el crédito inmobiliario y los productos de pagos y tarjetas. [AOIF, paso 1; DDD, análisis de calidad del negocio]
 
-- Volumen y composición de la cartera de crédito.
-- Margen financiero neto, coste de los depósitos y nivel de las tasas de interés.
-- Demanda de crédito de hogares, microempresas y pymes.
-- Uso de tarjetas, pagos, cobros y otros servicios transaccionales.
-
-El ciclo de tasas puede afectar tanto el coste de financiación y los márgenes como la demanda de préstamos y la capacidad de pago de los clientes.
+La intermediación financiera, las comisiones por servicios y la distribución de productos son fuentes potenciales de ingresos según el modelo descrito. La información disponible no desglosa cuánto aporta cada fuente ni su evolución.
 
 ### Posición competitiva y moat
 
-El análisis describe posibles ventajas asociadas a la escala, la marca, la presencia local, la base de depósitos y las relaciones e infraestructura con clientes. También señala la importancia de los canales móviles y los pagos digitales en la industria brasileña.
+AOIF caracteriza el moat como **estrecho** y la posición competitiva como **retador**. La marca, la base de clientes, la distribución física y digital, y las relaciones de depósitos y crédito podrían contribuir a ventajas de escala y coste de cambio. Sin embargo, los inputs no aportan evidencia suficiente para establecer la magnitud o durabilidad de esas ventajas. [AOIF, paso 3]
 
-La evaluación de moat es **estrecha**, no amplia: estas ventajas potenciales coexisten con competencia intensa, regulación prudencial y sensibilidad al ciclo crediticio y de tasas. La clasificación de Santander Brasil como competidor relevante y la evaluación del moat son conclusiones analíticas no acompañadas de evidencia independiente en los materiales recibidos.
-
-Entre los comparables sectoriales de la wiki figuran [[ITUB]], [[IBN]], [[MFG]], [[C]], [[HSBC]] e [[ING]]. La lista disponible también incluye compañías de servicios financieros y pagos como [[MA]] y [[AXP]], que no necesariamente tienen el mismo modelo bancario.
+La dinámica sectorial se describe como competitiva, con expansión de canales digitales y pagos instantáneos, cambios regulatorios y exposición a las condiciones económicas y a las tasas de interés. No se aportan datos comparativos de participación de mercado, costes de adquisición de clientes ni retención.
 
 ## 3. Perfil Financiero
 
-Las cifras siguientes proceden de los inputs de investigación y no incluyen fecha de medición precisa, metodología ni fuente primaria, salvo la fecha de corte general del análisis. No deben interpretarse como cifras auditadas o plenamente comparables.
+Las cifras siguientes son las reportadas por los inputs de investigación. Salvo donde se indica una fecha y una fuente, no se proporciona período, definición detallada ni referencia primaria para verificarlas.
 
-| Métrica | Valor informado | Observaciones |
+| Métrica | Valor informado | Período, fuente y limitaciones |
 |---|---:|---|
-| Crecimiento de ingresos TTM | 4,78 % | Periodo exacto y fuente no especificados. |
-| Margen operativo | 40,38 % | Definición y periodo no especificados. |
-| ROIC | 9,95 % | Metodología no especificada; la comparación puede ser limitada para un banco. |
-| Flujo de caja libre TTM | BRL 9,61 mil millones | La cifra se presenta como positiva, pero el FCF convencional puede no ser una medida adecuada para evaluar bancos. |
-| PER | 8,07 | Sin fecha, precio de referencia ni periodo de beneficios especificados. |
-| EV/EBITDA | 0 | No interpretable como múltiplo válido para un banco con la información disponible. |
-| FCF yield | 0 | No interpretable sin metodología y datos subyacentes. |
-| NPLs / morosidad | No informado | Dato prioritario pendiente de obtener y validar. |
-| Deuda neta / EBITDA | No informado | Indicador generalmente poco apropiado para analizar la estructura de financiación de un banco. |
+| Crecimiento de ingresos | 4,78% | AOIF; período no especificado en el input |
+| Margen operativo | 40,38% | DDD indica TTM al 2026-09-30 y atribuye el dato a Stock Analysis; la definición empleada no se detalla |
+| ROIC | 9,95% | AOIF; fecha y metodología no especificadas |
+| PER | 7,97 | AOIF; fecha y base de beneficios no especificadas |
+| Flujo de caja libre (FCF) | 9.610 millones | DDD lo identifica como TTM al 2026-09-30, en la moneda financiera del proveedor, y lo atribuye a Stock Analysis. La unidad y la comparabilidad no se precisan |
+| Calidad/tendencia financiera | Estable | Evaluación cualitativa de AOIF, sin serie de soporte |
+| Capital y liquidez | No disponibles | No se aportan CET1, capital regulatorio total, composición de depósitos ni métricas de liquidez |
 
-La evaluación cualitativa recibida califica la tendencia financiera como **estable** y la salud financiera como **adecuada**, pero reconoce que faltan datos para valorar rigurosamente la calidad de los activos, las provisiones y la estructura financiera. En bancos, es más útil investigar capital regulatorio, liquidez, composición de depósitos, cartera problemática, coste de riesgo y cobertura de provisiones que aplicar sin ajustes métricas industriales como deuda/EBITDA.
+En bancos, el FCF convencional puede ser poco representativo; AOIF considera que la conversión a FCF no puede evaluarse con los datos suministrados. Para juzgar la capacidad financiera conviene obtener información sobre generación de capital, calidad de activos, pérdidas crediticias y requisitos regulatorios. [AOIF, pasos 2 y 6]
 
 ## 4. Management y Gobierno Corporativo
 
-El análisis recibido califica la gestión como regular y la alineación con los insiders como moderada. Describe una estrategia alineada con el grupo Santander, enfocada en digitalización y eficiencia operativa, pero no aporta evidencia verificable sobre su ejecución.
+La evaluación disponible califica la calidad de gestión como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **moderado**. No se incluyen cifras, fuentes primarias ni metodología que permitan corroborar esas calificaciones. [AOIF, paso 4]
 
-No se proporcionaron datos sobre:
-
-- Cumplimiento histórico de objetivos por parte de la dirección.
-- Remuneración e incentivos, incluida su vinculación con rentabilidad y riesgo.
-- Participación accionaria de insiders.
-- Composición, independencia, experiencia o funcionamiento del consejo.
-- Asignación de capital y decisiones recientes de dividendos o recompras.
-
-Por ello, la calidad del liderazgo, la alineación de incentivos y la supervisión del consejo quedan **sin confirmar**. La evaluación de management no debe considerarse concluyente.
+No hay información suficiente en los inputs sobre remuneración ejecutiva, propiedad accionaria, composición del consejo, independencia de sus miembros, historial de decisiones de capital o resultados frente a objetivos. Por tanto, no es posible concluir si los incentivos del equipo directivo están alineados con los accionistas a largo plazo. [DDD, análisis de management]
 
 ## 5. Tesis de Inversión
 
-### Caso alcista (hipótesis)
+### Caso alcista — hipótesis por verificar
 
-La tesis alcista plantea que el mercado podría estar sobreestimando el riesgo crediticio y subestimando la resiliencia del modelo de negocio. Sus elementos principales son:
+- La combinación de banca comercial y mayorista y la oferta de productos para personas, empresas y clientes corporativos **podría** diversificar los canales de ingresos y profundizar las relaciones con clientes. El expediente no demuestra que esa diversificación haya sostenido resultados a través de distintos ciclos. [DDD, resumen ejecutivo; AOIF, paso 1]
+- La marca, la escala, la base de clientes y los canales de distribución **podrían** respaldar ventajas competitivas y relaciones de financiación. AOIF describe el moat como estrecho; su persistencia no está probada. [AOIF, paso 3]
+- Una mejora sostenida en calidad de activos y rentabilidad sería un catalizador potencial, siempre que se confirme con resultados y métricas verificables. [DDD, catalizadores]
 
-- Banco universal con una oferta diversificada y presencia en Brasil.
-- Posibles ventajas de escala, marca, base de depósitos y relaciones con clientes.
-- Crecimiento de ingresos TTM informado de 4,78 % y margen operativo de 40,38 %, sujetos a validación.
-- Generación de flujo de caja libre TTM informada como positiva, aunque su utilidad para evaluar un banco es limitada.
-- Potencial mejora de la percepción del riesgo si los resultados muestran una evolución favorable de la morosidad y los márgenes.
-- Posible apoyo a la demanda o al coste de financiación si disminuyen las tasas Selic, aunque el efecto neto dependerá del balance y de la velocidad de transmisión.
-
-La investigación clasifica la oportunidad como **compounder castigado** y considera la acción infravalorada. Estas son conclusiones analíticas, no hechos confirmados: los materiales no incluyen un modelo de valoración reproducible, fuentes primarias para las métricas ni suficiente información de calidad crediticia.
-
-**Referencias disponibles:** inputs DDD y AOIF, con fecha de corte del escenario al 2 de diciembre de 2026. No se proporcionaron enlaces, informes corporativos ni datos de mercado verificables.
+La tesis sigue siendo **provisional**: no hay evidencia suficiente para caracterizar a BSBR como compounder, demostrar un moat duradero o estimar con rigor su valor intrínseco. El score general informado por DDD es **48**, pero el input no describe la escala ni la metodología de puntuación. [DDD, clasificación de oportunidad e integridad de tesis]
 
 ## 6. Riesgos y Contra-Tesis
 
-### Caso bajista (hipótesis)
+| Riesgo | Evaluación recibida | Posible efecto |
+|---|---|---|
+| Deterioro de la calidad crediticia | Impacto alto; probabilidad media según DDD y AOIF | Más provisiones, pérdidas y presión sobre la rentabilidad durante una desaceleración |
+| Volatilidad de tasas, inflación y tipo de cambio | Impacto alto; probabilidad alta según AOIF | Cambios en el margen financiero, coste de financiación y demanda de crédito |
+| Financiación, depósitos y liquidez | Riesgo identificado como cuestión abierta, sin métricas suficientes | No puede evaluarse la capacidad de absorber tensiones de financiación |
+| Competencia y cambios regulatorios | Dinámica sectorial descrita por AOIF; sin cuantificación del efecto en BSBR | Presión potencial sobre márgenes, costes o posición competitiva |
+| Ciberseguridad, privacidad y conducta | Riesgos materiales que requieren investigación según DDD | Posibles costes, sanciones o daños a clientes y reputación; no se aportan incidentes concretos |
+| Exposición ambiental y social de cartera | Tema pendiente de análisis según DDD | No puede evaluarse sin datos de exposición y políticas de gestión |
 
-La tesis puede fallar si la morosidad y las pérdidas crediticias aumentan, o si las tasas y el coste de financiación presionan los márgenes y la demanda. El análisis recibido identifica los siguientes riesgos:
+La contra-tesis es que la amplitud del negocio no se traduzca en un moat, que el ciclo eleve pérdidas crediticias o costes de financiación y que las cifras disponibles no reflejen beneficios normalizados. No hay datos suficientes para medir hoy la severidad de esos escenarios. [DDD, riesgos y calidad de evidencia; AOIF, pasos 3 y 5]
 
-| Riesgo | Impacto indicado | Probabilidad indicada | Posible efecto |
-|---|---|---|---|
-| Deterioro de la calidad de cartera | Alto | Media | Más préstamos problemáticos, provisiones y pérdidas crediticias. |
-| Cambios o persistencia de tasas Selic elevadas | Alto en el análisis macro; medio-alto en la síntesis | Media / alta según la clasificación | Presión sobre coste de financiación, spreads, demanda y capacidad de pago. |
-| Competencia y presión regulatoria | No cuantificado | No cuantificada | Menor rentabilidad o mayores costes de cumplimiento e inversión. |
-| Debilidad de la evidencia financiera | Alto para la decisión de inversión | No aplica | Riesgo de basar la tesis en cifras no comparables o sin validar. |
+**Triggers de falsación o revisión negativa:**
+- Deterioro persistente de morosidad, castigos, provisiones o coste de riesgo.
+- Debilitamiento sostenido de rentabilidad o del margen de intermediación.
+- Deterioro de capital, liquidez o financiación que limite la capacidad de prestar.
+- Resultados que no confirmen una mejora verificable pese a condiciones operativas más favorables.
 
-La afirmación de que la diversificación hace resiliente al modelo es una **inferencia** del análisis, no una conclusión demostrada con datos segmentados. Tampoco se proporcionó el nivel actual de NPLs ni su evolución trimestral.
-
-### Triggers de falsación
-
-La tesis alcista se debilitaría si:
-
-- Los NPLs, las entradas en mora o el coste de riesgo aumentan de forma persistente.
-- Las provisiones crecen más rápido que los ingresos y deterioran la rentabilidad.
-- El margen financiero se contrae o los costes de depósitos aumentan sin compensación.
-- Los resultados no confirman los márgenes citados o muestran deterioro sostenido.
-- Las cifras de crecimiento, FCF o PER no se pueden reconciliar con estados financieros y datos de mercado.
-- La supuesta infravaloración depende de comparables o múltiplos que no sean apropiados para un banco.
+Estos triggers requieren establecer umbrales usando estados financieros y series históricas que no están incluidos en el expediente.
 
 ## 7. Catalizadores y Timeline
 
-Las probabilidades son estimaciones del análisis recibido, no probabilidades observadas ni previsiones verificadas. Las fechas específicas de publicación no se aportaron.
+| Evento | Horizonte indicado | Probabilidad indicada | Impacto indicado | Estado y cautela |
+|---|---|---:|---|---|
+| Resultados de Q4 2026 con NPL inferior a 2% y margen operativo superior a 40% | Corto plazo | 40% (antes: 45%) | Alto | Catalizador vigente en DDD, pero la referencia y el cumplimiento no están verificados con evidencia primaria. El input no precisa la fecha de publicación |
+| Reducción de la tasa Selic por el Banco Central de Brasil | Corto plazo | 35% (sin cambio) | Alto | Vigente en DDD; no se aportan decisiones o datos del banco central que confirmen el evento. El efecto neto sobre BSBR dependería de su transmisión al crédito, la financiación y los márgenes |
+| Mejora sostenida de calidad de activos y rentabilidad | Corto plazo | No indicada por separado | Alto | Catalizador general; requiere confirmación en resultados trimestrales y series comparables |
 
-| Catalizador | Fecha u horizonte esperado | Impacto potencial | Probabilidad informada | Estado y limitaciones |
-|---|---|---|---:|---|
-| Resultados Q4 2026: NPLs <2 % y margen operativo >40 % | Corto plazo; fecha de publicación no especificada | Alto | 45 % | Criterios de éxito propuestos por el análisis, pendientes de validar frente a definiciones y cifras oficiales. |
-| Reducción de la tasa Selic por el Banco Central de Brasil | Corto plazo; sin fecha concreta | Alto | 35 % | Catalizador macroeconómico hipotético; no se aportó calendario ni escenario de tasas. |
-| Resultados posteriores al 30 de septiembre de 2026 | Tras esa fecha; comparación con Q4 2026 mencionada en el análisis | Potencialmente alto | 45 % para el catalizador asociado a Q4 2026 | La probabilidad fue revisada de 55 % a 45 % en el material recibido. |
-| Revisión de expectativas de analistas | Tras nuevos resultados | Medio | 35 % | Probabilidad revisada de 40 % a 35 %; no se identifican analistas ni estimaciones. |
-
-Los catalizadores pueden afectar también a otros bancos expuestos a Brasil y al ciclo regional, como [[ITUB]], [[IBN]] y [[MFG]], aunque no se aportó un análisis comparativo de sensibilidad.
+Las probabilidades e impactos son estimaciones de DDD, no hechos confirmados. Un recorte de tasas no implica por sí mismo una mejora de resultados, ya que su efecto puede variar según la composición del balance y la transmisión a las tasas activas y pasivas. [DDD, comparación de catalizadores y dominio de catalizadores]
 
 ## 8. Marco de Valoración
 
-### Enfoque apropiado
+DDD califica la opinión de valoración como **justa**, pero también señala que la conclusión sobre un posible error de valoración es **incierta**. La cotización informada es **4,695 USD al 2026-12-31** y el precio objetivo de consenso informado es **5,40 USD**; la diferencia entre ambos registros no constituye por sí sola una valoración fundamental ni demuestra potencial de revalorización. La información recibida no especifica la distribución de objetivos ni la metodología de ese consenso. [DDD, error de mercado]
 
-Para un banco, el análisis debería priorizar métricas de rentabilidad, riesgo, capital y valoración patrimonial, como:
+AOIF informa un PER de **7,97**, sin fecha, base de beneficios ni comparables especificados, y califica el margen de seguridad como **insuficiente**. El valor intrínseco se considera no estimable con rigor debido a la falta de beneficios normalizados, coste de capital, crecimiento esperado, pérdidas crediticias y capital regulatorio. [AOIF, paso 6]
 
-- PER y precio/valor libro, interpretados junto con la rentabilidad sostenible.
-- ROE frente al coste de capital.
-- Evolución de margen financiero, coste de riesgo, provisiones y calidad de cartera.
-- Capital regulatorio, liquidez y composición de financiación.
-- Dividendos y generación de capital, si se dispone de datos fiables.
-
-EV/EBITDA, deuda neta/EBITDA y FCF yield no deben utilizarse como anclas de valoración sin una justificación específica: la estructura de pasivos y los flujos de un banco difieren de los de una empresa industrial.
-
-### Datos y escenarios disponibles
-
-El material DDD aporta un precio de referencia aproximado de **USD 4,95**, un consenso indicado en torno a **USD 5,65** y un rango de **USD 5,30–6,00**. También presenta escenarios a 12 meses, con horizonte al 2 de diciembre de 2027:
-
-| Escenario | Precio objetivo | Supuestos descritos |
-|---|---:|---|
-| Bajista | USD 4,50 | NPLs >3 % y presión de tasas que reduzca el margen financiero. |
-| Alcista | USD 6,50 | NPLs <2 %, margen operativo >42 % y reducción de la Selic que mejore el entorno. |
-
-Estos valores son **estimaciones del análisis**, no objetivos verificados. No se suministraron la fecha y fuente del precio de referencia, el método de cálculo, los múltiplos aplicados ni escenarios base. El consenso y el rango tampoco están documentados con fuentes.
-
-La conclusión de infravaloración queda, por tanto, **sin confirmar**. AOIF califica el margen de seguridad como insuficiente y señala que el valor intrínseco no se puede estimar responsablemente con los datos disponibles. Una valoración útil requiere validar beneficios, valor libro, rentabilidad, capital, calidad de activos y precio de mercado a la misma fecha.
+Para una entidad bancaria, el análisis debería priorizar beneficios normalizados, rentabilidad sobre capital, coste de capital, calidad de activos y solvencia. También debería contrastar la valoración con escenarios de tasas y pérdidas crediticias. No se proporcionan datos suficientes para realizar una valoración por escenarios o un análisis de sensibilidad cuantitativo; EV/EBITDA y FCF yield figuran como 0 en AOIF y no son utilizables como estimaciones válidas.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cuál es el nivel actual de NPLs, qué definición utiliza el banco y cómo ha evolucionado trimestre a trimestre?
-2. ¿Cómo se distribuyen los préstamos por producto, segmento, plazo y calidad crediticia?
-3. ¿Cuál es el coste de riesgo y cómo se comparan provisiones, pérdidas, recuperaciones y cobertura de cartera problemática?
-4. ¿Cómo han evolucionado el margen financiero neto, el coste de depósitos y los spreads ante cambios de la Selic?
-5. ¿Cuál es la composición de los depósitos y otras fuentes de financiación, y qué tan estable es su coste?
-6. ¿Qué muestran los últimos estados financieros sobre capital regulatorio, liquidez y capacidad de absorber pérdidas?
-7. ¿Qué periodo, definición y fuente corresponden a los datos de ingresos, margen operativo, ROIC, FCF y PER aportados?
-8. ¿Qué precio, fecha, metodología y consenso sustentan la referencia de USD 4,95, el consenso de USD 5,65 y el rango de USD 5,30–6,00?
-9. ¿Cuáles son los objetivos de gestión, su historial de cumplimiento, la política de remuneración y la participación de insiders?
-10. ¿Cómo se comparan la rentabilidad, la calidad crediticia y la valoración con [[ITUB]], [[IBN]] y [[MFG]] usando periodos y definiciones consistentes?
-11. ¿Cuál es el calendario oficial de resultados y qué indicadores reportará el banco para evaluar los catalizadores planteados?
+1. **Calidad de activos:** ¿Cuáles son los datos primarios más recientes de NPL por etapa, castigos, recuperaciones, cobertura, coste de riesgo y concentración por cliente, sector y producto?
+2. **Capital y liquidez:** ¿Cuál es el CET1, el capital regulatorio total y la posición de liquidez? ¿Cómo se financia el balance y cuál es la composición, estabilidad y concentración de los depósitos?
+3. **Sensibilidad a tasas:** ¿Cómo cambiarían el margen financiero y el coste de financiación bajo distintos escenarios de tasas?
+4. **Rentabilidad y crecimiento:** ¿Qué series históricas de ingresos, margen financiero, comisiones, costes y rentabilidad respaldan las cifras de crecimiento, margen operativo y ROIC?
+5. **Valoración:** ¿Cuál es la base temporal y la metodología del PER, el precio objetivo de consenso y la cotización informada? ¿Qué beneficios normalizados y coste de capital serían apropiados?
+6. **Moat y competencia:** ¿Qué evidencia existe sobre participación de mercado, retención, costes, depósitos, distribución y desempeño relativo frente a [[ITUB]], [[IBN]] y otros pares?
+7. **Management y gobierno:** ¿Cuáles son la estructura del consejo, los incentivos, la propiedad de insiders y el historial de asignación de capital?
+8. **Riesgos no financieros:** ¿Qué exposiciones y controles existen en privacidad, ciberseguridad, crédito y cobranza, inclusión financiera y riesgos ambientales y sociales de cartera?
+9. **Catalizadores:** ¿Se publicaron los resultados de Q4 2026 y qué cifras verificables muestran? ¿Qué decisiones sobre la Selic se han producido y cómo se transmiten al balance de BSBR?
 
-**Estado de la tesis:** activa en el input DDD, pero la recomendación de AOIF figura como pendiente de decisión. La tesis de infravaloración no está suficientemente sustentada hasta validar las métricas, las fuentes y el análisis de calidad crediticia.
+**Estado de la tesis:** activa únicamente de forma provisional, sin evidencia aportada de vulneración de las categorías de integridad indicadas por DDD. La recomendación de AOIF queda **pendiente de decisión del board** hasta completar la investigación financiera, competitiva y de valoración.
 
 ---
 

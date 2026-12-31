@@ -1,154 +1,239 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - El descuento del precio refleja temores de calidad crediticia y ciclo de tasas.
-  - El modelo de negocio es resiliente gracias a la diversificación de segmentos.
-  - El management está alineado con la estrategia global del grupo.
-  - El potencial de crecimiento proviene de la digitalización y posibles adquisiciones
-    fintech.
-  - Los riesgos principales son NPLs, tasa de interés y regulación.
+  - La exposición de un banco universal a crédito, financiación y tasas hace razonable
+    analizar BSBR como negocio sensible al ciclo; esto no establece la fase actual
+    del ciclo.
+  - La amplitud de segmentos y productos descrita podría contribuir a diversificación
+    y relaciones con clientes, pero no demuestra la existencia o durabilidad de un
+    moat.
+  - La divergencia registrada en capitalización bursátil reduce la confianza en comparaciones
+    de valoración hasta aclarar moneda, fecha, base y metodología.
+  - La cotización informada de 4,695 USD y el consenso medio informado de 5,40 USD
+    no bastan para concluir que exista infravaloración.
+  - La observación fcf reporta 9610000000 en la unidad provider_financial_currency,
+    tipo TTM, período terminado el 2026-09-30; fuente seleccionada stockanalysis.com,
+    URL https://stockanalysis.com/stocks/BSBR/statistics/.
+  - La observación operating_margin_pct reporta 40.38 percentage_points, tipo TTM,
+    período terminado el 2026-09-30; fuente seleccionada stockanalysis.com, URL https://stockanalysis.com/stocks/BSBR/statistics/.
+  - La observación revenue_growth_pct reporta 4.78 percentage_points, tipo TTM, período
+    terminado el 2026-09-30; fuente seleccionada stockanalysis.com, URL https://stockanalysis.com/stocks/bsbr/financials/.
+  - 'La entrada registra un conflicto de market_cap: promedio 27753676288.0; stockanalysis.com
+    18480000000.0 y yfinance 37027352576.0. La entrada no proporciona fechas y unidades
+    específicas por cada valor en ese registro de conflicto.'
   preguntas_abiertas:
-  - ¿Cuál es el nivel actual de NPLs y su evolución trimestral?
-  - ¿Cuál es la estructura de deuda (ratio deuda/EBITDA, deuda neta/EBITDA)?
-  - ¿Qué exposición tiene el banco a sectores cíclicos (agronegocios, construcción)?
-  - ¿Cuál es la política de dividendos y payout ratio reciente?
-  - ¿Existen iniciativas ESG específicas del banco en Brasil que puedan impactar la
-    valoración?
+  - ¿Cuáles son los últimos datos primarios de NPL por etapa, castigos, cobertura,
+    costo de riesgo y concentración de cartera?
+  - ¿Cuál es el CET1, el capital regulatorio total, la liquidez, la composición de
+    depósitos y la sensibilidad de margen a distintos escenarios de tasas?
+  - ¿Qué explican la diferencia entre las observaciones no comparables de crecimiento
+    de ingresos de stockanalysis.com y yfinance?
+  - ¿Cuál es la moneda, fecha de corte, base accionaria y metodología detrás de cada
+    cifra de capitalización bursátil?
+  - ¿Qué evidencia primaria reciente hay sobre resultados de Q4 2026, el objetivo
+    histórico de NPL inferior a 2% y el margen operativo superior a 40%?
+  - ¿Hay evidencia de una posible adquisición de fintech o de cambios efectivos en
+    la Selic relevantes para BSBR?
+  - ¿Qué métricas comparables permiten valorar la franquicia, incluidos P/B, ROE,
+    retornos sobre capital, costo de capital y desempeño frente a pares?
+  - ¿Qué historial verificable existe sobre gobierno corporativo, asignación de capital,
+    ciberincidentes, conducta y riesgos ESG de la cartera?
 catalizadores_previos: &id001
-- descripcion: Resultados posteriores al 2026-09-30 que aporten series comparables
-    y permitan evaluar ingresos, márgenes y calidad crediticia.
-  generated_at: '2026-11-20T11:08:28.410909-03:00'
+- descripcion: Resultados Q4 2026 con NPLs <2 % y margen operativo >40 %
+  generated_at: '2026-12-02T07:51:36.731805-03:00'
   horizonte: corto
-  impacto: medio
+  impacto: alto
+  nivel_confianza: medio
+  opp_id: OPP-20261023-030
+  probabilidad_anterior: 45
+- descripcion: Reducción de la tasa Selic por parte del Banco Central de Brasil
+  generated_at: '2026-12-02T07:51:36.731805-03:00'
+  horizonte: corto
+  impacto: alto
   nivel_confianza: bajo
   opp_id: OPP-20261023-030
-  probabilidad_anterior: 55
-- descripcion: Revisión de expectativas de analistas si nuevos resultados confirman
-    una mejora o un deterioro sostenido de la trayectoria operativa.
-  generated_at: '2026-11-20T11:08:28.410909-03:00'
+  probabilidad_anterior: 35
+- descripcion: Adquisición de fintech local que aumente la base de clientes digitales
+  generated_at: '2026-12-02T07:51:36.731805-03:00'
   horizonte: medio
   impacto: medio
   nivel_confianza: bajo
   opp_id: OPP-20261023-030
-  probabilidad_anterior: 40
+  probabilidad_anterior: 30
 clasificacion_oportunidad:
-  categoria: compounder_castigado
-  categorias_descartadas: compounder (el precio está descontado), cíclica (aunque
-    el negocio es cíclico, la calidad del negocio y los márgenes son altos), deep_value
-    (no hay indicadores de valoración extremadamente bajos ni activos subvalorados),
-    turnaround (no hay evidencia de declive operativo con plan de recuperación), distressed
-    (no hay señales de insolvencia), special_situation (no hay eventos corporativos
-    relevantes), hype (no hay crecimiento explosivo sin earnings), value_trap (el
-    descuento parece justificado por riesgos temporales).
-  justificacion: Banco Santander Brasil muestra un modelo de negocio sólido, márgenes
-    operativos altos (40,38%) y generación de flujo de caja libre positivo (9,61 MM).
-    Sin embargo, el precio cotiza 12% por debajo del consenso medio de analistas (5,65
-    USD) y bajo el rango bajo (5,30 USD), reflejando una penalización del mercado
-    por riesgos crediticios y cíclicos en Brasil. La empresa no presenta problemas
-    estructurales graves, por lo que se trata de un compounder temporalmente fuera
-    de favor, no de un deep value ni de una situación de distress.
+  categoria: ciclica
+  categorias_descartadas: 'Compounder y compounder castigado: no hay evidencia suficiente
+    de retornos sobre capital, persistencia del moat o valoración histórica que permita
+    sostener esas categorías. Quality at Fair Price: no hay una valoración independiente
+    suficiente para afirmar que el precio sea razonable. Deep Value: no hay múltiplos
+    verificables y comparables ni una tesis de activos infravalorados. Turnaround
+    y value trap: no se aportan datos operativos que demuestren recuperación creíble
+    o deterioro estructural. Special situation, distressed e hype: no hay evidencia
+    de reestructuración, riesgo de solvencia o valoración especulativa basada en crecimiento.'
+  justificacion: 'La categoría más prudente es cíclica: un banco universal está expuesto
+    al ciclo de crédito, al costo de financiación, a las tasas de interés y a la calidad
+    de sus préstamos. El material disponible describe el modelo de negocio, pero no
+    aporta evidencia suficiente para afirmar que BSBR sea un compounder de larga duración,
+    que esté temporalmente castigado o que exista un descuento verificable. Esta clasificación
+    describe la sensibilidad económica del negocio; no implica que se haya verificado
+    una fase cíclica concreta.'
 comparativa_catalizadores:
-- delta_pct: -10
-  descripcion: Resultados posteriores al 2026-09-30 que aporten series comparables
-    y permitan evaluar ingresos, márgenes y calidad crediticia.
-  estado: vigente
-  nota_comparacion: La probabilidad se reduce ligeramente al considerar la proximidad
-    de la publicación de resultados Q4 2026.
-  probabilidad_actual: 45
-  probabilidad_anterior: 55
 - delta_pct: -5
-  descripcion: Revisión de expectativas de analistas si nuevos resultados confirman
-    una mejora o un deterioro sostenido de la trayectoria operativa.
+  descripcion: Resultados Q4 2026 con NPLs <2% y margen operativo >40%.
   estado: vigente
-  nota_comparacion: Se mantiene la incertidumbre, con ligera disminución de probabilidad
-    de impacto positivo.
+  nota_comparacion: No se aporta evidencia primaria que confirme cumplimiento ni que
+    desestime el evento. Se conserva como catalizador pendiente, con menor probabilidad
+    actual por incertidumbre y falta de verificación; no se infiere que las métricas
+    se hayan alcanzado.
+  probabilidad_actual: 40
+  probabilidad_anterior: 45
+- delta_pct: 0
+  descripcion: Reducción de la tasa Selic por parte del Banco Central de Brasil.
+  estado: vigente
+  nota_comparacion: No se aportan decisiones o datos del Banco Central que permitan
+    confirmar, descartar o actualizar la expectativa. El impacto en BSBR sería dependiente
+    de la transmisión a crédito, depósitos y márgenes.
   probabilidad_actual: 35
-  probabilidad_anterior: 40
+  probabilidad_anterior: 35
+- delta_pct: -10
+  descripcion: Adquisición de fintech local que aumente la base de clientes digitales.
+  estado: vigente
+  nota_comparacion: No hay evidencia de anuncio, acuerdo o proceso en curso. Se reduce
+    la estimación por falta de respaldo específico; la ausencia de información en
+    el expediente no prueba que el evento haya sido descartado.
+  probabilidad_actual: 20
+  probabilidad_anterior: 30
 dominio_business_quality:
-  analisis: Santander Brasil se beneficia de la marca global del grupo, una red amplia
-    y diversificada en banca comercial y wholesale. Los márgenes operativos del 40,38 %
-    indican una alta eficiencia y capacidad de pricing. La exposición a múltiples
-    segmentos (consumo, pymes, corporativo) brinda resiliencia frente a choques sectoriales.
-  rating: buena
+  analisis: El perfil recibido describe una franquicia bancaria universal con segmentos
+    de Commercial Banking y Global Wholesale Banking, y productos de pagos, tarjetas,
+    crédito y servicios para hogares, pymes y corporaciones. Esa amplitud puede favorecer
+    relaciones con clientes y diversificación de ingresos, pero no prueba por sí misma
+    un moat durable. Faltan datos comparativos de cuota de mercado, retención, costo
+    de adquisición, rentabilidad por cliente, escala digital y retornos sobre capital.
+    No se puede verificar si la competencia, incluyendo bancos digitales, está erosionando
+    la posición.
+  rating: regular
 dominio_catalizadores:
-- descripcion: Resultados Q4 2026 con NPLs <2 % y margen operativo >40 %
+- descripcion: Resultados trimestrales con mejora verificable y sostenida de calidad
+    de activos y rentabilidad. La referencia histórica a Q4 2026 con NPL inferior
+    a 2% y margen operativo superior a 40% no está verificada con evidencia primaria
+    en el material recibido.
   horizonte: corto
   impacto: alto
-  nivel_confianza: medio
-  probabilidad_pct: 45
-- descripcion: Reducción de la tasa Selic por parte del Banco Central de Brasil
+  nivel_confianza: bajo
+  probabilidad_pct: 40
+- descripcion: Reducción de la Selic que favorezca la actividad crediticia o el costo
+    de financiación. La dirección y el efecto neto sobre márgenes no están verificados;
+    un recorte de tasas no implica automáticamente una mejora para el banco.
   horizonte: corto
   impacto: alto
   nivel_confianza: bajo
   probabilidad_pct: 35
-- descripcion: Adquisición de fintech local que aumente la base de clientes digitales
+- descripcion: Adquisición de una fintech local que amplíe la base de clientes digitales.
+    No se aporta evidencia de una operación anunciada o en curso.
   horizonte: medio
   impacto: medio
   nivel_confianza: bajo
-  probabilidad_pct: 30
+  probabilidad_pct: 20
 dominio_esg_supply_chain:
-  analisis: No se identifican controversias ESG significativas en la información disponible.
-    El banco opera bajo regulaciones brasileñas estrictas y cuenta con políticas de
-    inclusión financiera y sostenibilidad propias del grupo Santander.
-  rating: bajo_riesgo
+  analisis: Los riesgos materiales a investigar incluyen privacidad y ciberseguridad,
+    conducta en crédito y cobranza, inclusión financiera, gobernanza, exposición ambiental
+    y social de carteras de crédito, y continuidad de proveedores tecnológicos y de
+    pagos. No se aportan indicadores ESG, incidentes verificados, concentraciones
+    de proveedores ni políticas detalladas; por tanto, la calificación es provisional
+    y no equivale a constatar incumplimientos.
+  rating: medio_riesgo
 dominio_financial_health:
-  analisis: El flujo de caja libre TTM de 9,61 MM (BRL) es positivo y los márgenes
-    operativos son robustos. No se dispone de datos de deuda o ratios de liquidez,
-    por lo que la evaluación se basa en la generación de caja y rentabilidad. Sin
-    evidencia de deterioro de balance, la salud financiera se considera adecuada.
+  analisis: 'La evidencia estructurada selecciona un FCF de 9.610 millones en moneda
+    financiera del proveedor, TTM al 2026-09-30, de stockanalysis.com; informa margen
+    operativo de 40,38% TTM al 2026-09-30 y crecimiento de ingresos de 4,78% TTM al
+    2026-09-30, de la misma fuente. Son observaciones del proveedor y no bastan para
+    evaluar la salud financiera de un banco: no se aportan aquí capital regulatorio,
+    liquidez, composición de depósitos, vencimientos, morosidad o provisiones. El
+    FCF reportado no se califica como ajustado. Existe además un conflicto registrado
+    en capitalización bursátil: promedio de 27.753.676.288 frente a 18.480.000.000
+    de stockanalysis.com y 37.027.352.576 de yfinance; no se resuelve por intuición.'
   rating: adecuada
 dominio_growth:
-  analisis: El crecimiento de ingresos del 4,78 % (TTM) es razonable en un mercado
-    bancario maduro. Las oportunidades de crecimiento provienen de la expansión digital,
-    aumento de la penetración de tarjetas y productos de crédito al consumo, y potenciales
-    adquisiciones de fintechs locales.
+  analisis: La oferta descrita incluye banca comercial, mayorista, pagos y crédito,
+    lo que proporciona varias vías potenciales de crecimiento. El crecimiento de ingresos
+    TTM reportado por stockanalysis.com es 4,78% al 2026-09-30, pero la entrada también
+    registra un valor de yfinance no comparable (-14,6%) por diferencias de período,
+    unidad o corte no especificadas. No se resuelve esa discrepancia ni se extrapola.
+    No hay información suficiente para evaluar crecimiento orgánico por segmento,
+    expansión de clientes, adquisiciones o perspectivas.
   rating: moderado
 dominio_management:
-  analisis: El equipo directivo está alineado con la estrategia global de Santander,
-    enfocada en digitalización y eficiencia operativa. La política de asignación de
-    capital del grupo ha demostrado disciplina histórica, y no se observan señales
-    de desalineación de intereses con los accionistas.
-  rating: bueno
+  analisis: No hay evidencia primaria suficiente en el expediente sobre asignación
+    de capital, remuneración, propiedad, gobierno corporativo, historial de decisiones
+    o desempeño frente a objetivos. La pertenencia al grupo Santander no sustituye
+    el análisis de la administración y gobierno específicos de la entidad brasileña.
+    La calificación refleja falta de evidencia evaluable, no una conclusión de mala
+    gestión.
+  rating: regular
 dominio_riesgos:
 - impacto: alto
   probabilidad: media
-  riesgo: Calidad de cartera (NPLs)
+  riesgo: Deterioro de calidad crediticia y aumento de provisiones durante una desaceleración
+    económica.
+- impacto: alto
+  probabilidad: media
+  riesgo: Cambios en tasas y costo de financiación que presionen el margen de intermediación.
 - impacto: medio
-  probabilidad: alta
-  riesgo: Riesgo de tasa de interés
+  probabilidad: media
+  riesgo: Competencia de bancos tradicionales y plataformas digitales que reduzca
+    precios, retención o rentabilidad.
+- impacto: alto
+  probabilidad: media
+  riesgo: Fraude, ciberataques, interrupciones tecnológicas o fallos de terceros en
+    servicios financieros críticos.
+- impacto: alto
+  probabilidad: media
+  riesgo: Riesgo regulatorio, de conducta o de protección al consumidor en productos
+    de crédito y pagos.
 - impacto: alto
   probabilidad: baja
-  riesgo: Regulación bancaria brasileña
+  riesgo: Riesgo permanente de pérdida de valor si el deterioro de crédito, la competencia
+    o una asignación de capital deficiente reducen estructuralmente la rentabilidad;
+    el expediente no permite determinar si esto está ocurriendo.
 error_mercado:
   catalizador_cambio:
-    descripcion: Publicación de resultados Q4 2026 que muestren NPLs por debajo del
-      2 % y margen operativo sostenido >40 %, o anuncio de reducción de la tasa Selic
-      que mejore el spread neto.
+    descripcion: Publicación de resultados trimestrales verificables que muestre una
+      mejora sostenida en calidad de activos y rentabilidad, frente a la referencia
+      histórica no verificada sobre resultados Q4 2026. No se dispone aquí de evidencia
+      primaria de esos resultados ni de métricas de NPL.
     horizonte: corto
     impacto: alto
-    probabilidad_pct: 45
-  conclusion_error_valoracion: SI
-  consenso_actual: Los analistas valoran la acción en torno a 5,65 USD (rango 5,30‑6,00 USD),
-    lo que implica que el mercado está descontando riesgos de crédito, posible deterioro
-    de la calidad de cartera y presión sobre los márgenes por el ciclo de tasas de
-    interés brasileño.
-  hipotesis_contraria: 'El mercado podría estar sobrestimando el riesgo crediticio
-    y subestimando la resiliencia del modelo de negocio de Santander Brasil: alta
-    diversificación de segmentos, fuerte marca global, márgenes operativos robustos
-    y generación de flujo de caja libre positivo. Además, la reciente estabilización
-    de la inflación y la posible reducción de la tasa Selic podrían mejorar los márgenes
-    netos de interés.'
-  razonamiento: El precio está significativamente por debajo del rango de consenso
-    y de los múltiplos históricos de bancos brasileños con márgenes similares. La
-    evidencia de márgenes operativos fuertes y flujo de caja libre positivo sugiere
-    que el descuento está impulsado por temores cíclicos que pueden disiparse, creando
-    una oportunidad de valoración.
-generated_at: '2026-12-02T07:51:36.731805-03:00'
+    probabilidad_pct: 40
+  conclusion_error_valoracion: INCIERTO
+  consenso_actual: 'La cotización observada es 4,695 USD al 2026-12-31 y el consenso
+    de precio objetivo informado es 5,40 USD, también en USD. La diferencia entre
+    ambos registros no demuestra por sí sola infravaloración: el consenso es una referencia
+    observada, no una valoración independiente ni una garantía. Los extremos low y
+    high figuran como 0,0, por lo que no constituyen límites utilizables. No hay evidencia
+    suficiente para inferir qué escenario de beneficios, riesgo crediticio o tasas
+    está descontando el precio ni para evaluar múltiplos actuales.'
+  hipotesis_contraria: El mercado podría estar subestimando la resiliencia de la franquicia
+    y la capacidad de recuperar rentabilidad si mejoran las condiciones crediticias;
+    también podría estar subestimando el riesgo de pérdidas de crédito, competencia
+    y presión sobre márgenes. Con los datos aportados no es posible establecer cuál
+    de esas variables está exagerada ni que exista una discrepancia entre expectativas
+    y resultados fundamentales.
+  razonamiento: Hay una referencia de cotización y un objetivo medio de analistas,
+    pero no una distribución válida de objetivos, valoración fundamental verificable,
+    series comparables de múltiplos ni evidencia primaria actual sobre crédito y rentabilidad.
+    La diferencia entre 4,695 USD y 5,40 USD no basta para concluir que exista un
+    error aprovechable. El segundo nivel relevante es que una aparente oportunidad
+    puede reflejar riesgos bancarios que el registro disponible no permite medir.
+generated_at: '2026-12-31T17:35:31.725046-03:00'
 integridad_tesis:
   flags: []
-  reason: ''
+  reason: No hay evidencia aportada que demuestre vulneración de las categorías de
+    integridad enumeradas. La tesis permanece activa únicamente en sentido provisional;
+    la falta de datos no se interpreta como evidencia favorable ni como prueba de
+    que el moat esté intacto.
   thesis_active: true
-opinion_valoracion: infravalorado
+opinion_valoracion: justo
 opp_id: OPP-20261023-030
 prompt_inputs:
   business_model: Banco Santander (Brasil) S.A., together with its subsidiaries, provides
@@ -182,7 +267,7 @@ prompt_inputs:
   insider_ownership: 0
   name: Banco Santander (Brasil) S.A.
   operating_margin: 40.38
-  pe_ratio: 8.07
+  pe_ratio: 7.97
   products: ''
   revenue: 8980000000.0
   revenue_growth: 4.78
@@ -191,7 +276,7 @@ prompt_inputs:
   ticker: BSBR
 ratios_investigados: []
 research_input_snapshot:
-  analysis_as_of_date: '2026-12-02'
+  analysis_as_of_date: '2026-12-31'
   business_model: Banco Santander (Brasil) S.A., together with its subsidiaries, provides
     various banking products and services to individuals, small and medium enterprises,
     and corporate customers in Brazil and internationally. It operates in two segments,
@@ -219,329 +304,191 @@ research_input_snapshot:
     headquartered in São Paulo, Brazil.
   capital_allocation: N/A
   ceo_tenure: 0
-  current_price: 4.949999809265137
-  current_price_as_of_date: '2026-12-01'
+  current_price: 4.695000171661377
+  current_price_as_of_date: '2026-12-31'
   current_price_source: yfinance
   debt_maturity_profile: N/A
   debt_to_equity: 0.0255
   excess_return_roic_wacc: null
-  existing_wiki: '## 1. Visión General de la Compañía
-
-
-    Banco Santander (Brasil) S.A. (BSBR) es un banco universal con operaciones en
-    Brasil y actividad internacional. Ofrece productos y servicios bancarios a personas,
-    consumidores, emprendedores y microempresas. Su actividad incluye captar depósitos
-    y otras fuentes de financiación, originar crédito y prestar servicios bancarios.
-    [AOIF, paso 1; fecha de corte de los datos no especificada]
-
-
-    La acción está expuesta al ciclo de crédito brasileño, las tasas de interés, el
-    empleo y otras condiciones macroeconómicas. La investigación clasifica la oportunidad
-    principalmente como **cíclica**; la información disponible no basta para justificar
-    una clasificación como compounder. [DDD, 2026-11-20]
-
-
-    La wiki existente describe a la compañía y sus subsidiarias como proveedoras de
-    diversos productos bancarios. Entre compañías del sector financiero registradas
-    en la wiki figuran [[AEG]], [[AIG]] y [[AXP]]; son referencias relacionadas del
-    sector, no competidores directos identificados por la investigación.
-
-
-    ## 2. Modelo de Negocio y Posición Competitiva
-
-
-    ### Modelo y fuentes de ingresos
-
-
-    El modelo se basa en captar depósitos y otras fuentes de financiación, evaluar
-    y originar préstamos y ofrecer servicios bancarios. Los principales drivers de
-    ingresos identificados son:
-
-
-    - **Ingresos netos por intereses:** dependen del volumen y el precio de los préstamos
-    y depósitos.
-
-    - **Comisiones:** pueden provenir de tarjetas, pagos, gestión de efectivo, servicios
-    bancarios, custodia e inversiones.
-
-    - **Productos y servicios:** cuentas, depósitos, tarjetas de crédito y débito,
-    pagos, cobros y soluciones de gestión de efectivo. [AOIF, paso 1; fecha de corte
-    no especificada]
-
-
-    ### Posición competitiva y moat
-
-
-    La evaluación AOIF califica a BSBR como **líder** en su mercado y considera que
-    podría beneficiarse de escala, marca, base de clientes, red de distribución, datos
-    y relaciones de depósitos. Sin embargo, estas ventajas se presentan como potenciales
-    y el moat se califica como **estrecho**; no se aportan métricas que permitan medir
-    su magnitud o durabilidad. [AOIF, paso 3; fecha de corte no especificada]
-
-
-    La banca es una industria regulada y sensible a tasas de interés, actividad económica,
-    empleo, inflación, morosidad y coste de financiación. La competencia puede afectar
-    márgenes, originación y coste de los depósitos. [AOIF, paso 3; DDD, 2026-11-20]
-
-
-    ## 3. Perfil Financiero
-
-
-    Las métricas siguientes son las cifras seleccionadas en los inputs. No se especifican
-    de forma suficiente sus períodos, metodologías, monedas o bases de cálculo, por
-    lo que no deben interpretarse como una serie financiera comparable sin verificación.
-
-
-    | Métrica | Dato reportado | Observación |
-
-    |---|---:|---|
-
-    | Crecimiento de ingresos | 4,78% | Identificado como TTM hasta 2026-09-30 en
-    DDD. AOIF también lo reporta, pero señala que faltan período y metodología comparables.
-    |
-
-    | ROIC | 9,95% | Período y metodología no especificados; requiere verificación.
-    |
-
-    | Margen operativo | 40,38% | Período y metodología no especificados; su interpretación
-    para un banco requiere cautela. |
-
-    | PER | 8,14 | Dato proporcionado por AOIF; fecha y base de cálculo no especificadas.
-    |
-
-    | FCF | 9.820.000.000 | DDD lo atribuye al TTM terminado el 2026-09-30 y señala
-    que la unidad indicada por el proveedor debe verificarse. El FCF convencional
-    es menos informativo para bancos. |
-
-
-    **Lectura financiera:** AOIF califica la tendencia como estable y el crecimiento
-    como moderado. DDD califica la salud financiera como adecuada, pero también señala
-    que la evidencia es escasa. No se aportan series comparables de rentabilidad,
-    calidad crediticia, provisiones, capital regulatorio ni liquidez. En consecuencia,
-    no es posible evaluar con confianza la tendencia ni la solidez del balance. [AOIF,
-    pasos 2 y 8; DDD, 2026-11-20]
-
-
-    | Área del balance | Información disponible |
-
-    |---|---|
-
-    | Calidad crediticia | No se aportan cifras comparables de morosidad, coste de
-    riesgo, recuperaciones o cartera por segmento. |
-
-    | Provisiones y cobertura | No hay datos suficientes para evaluar provisiones,
-    cobertura o evolución temporal. |
-
-    | Capital regulatorio y liquidez | No se aportan métricas. |
-
-    | Estructura de capital | No hay detalle verificable de deuda, financiación o
-    composición del capital en los inputs. |
-
-
-    ## 4. Management y Gobierno Corporativo
-
-
-    La información disponible no permite evaluar de forma fundada la trayectoria del
-    equipo directivo, el cumplimiento de objetivos, la remuneración, las operaciones
-    con partes relacionadas ni la composición del consejo. Tampoco se aportan datos
-    sobre propiedad de insiders.
-
-
-    AOIF califica la calidad del management como **regular**, la asignación de capital
-    como **neutral** y el alineamiento de insiders como **débil**. Estas son valoraciones
-    del análisis recibido; no vienen acompañadas de datos específicos que permitan
-    verificarlas. [AOIF, paso 4; fecha de corte no especificada]
-
-
-    ## 5. Tesis de Inversión
-
-
-    ### Caso alcista
-
-
-    - BSBR opera como banco universal con productos para personas, consumidores, emprendedores
-    y microempresas, y con ingresos potenciales tanto por intermediación financiera
-    como por comisiones. [AOIF, paso 1]
-
-    - La evaluación recibida identifica una posición competitiva de liderazgo y posibles
-    ventajas de escala, marca, distribución y relaciones de depósitos. El moat, no
-    obstante, se califica como estrecho y esas ventajas no están cuantificadas. [AOIF,
-    paso 3]
-
-    - La observación de crecimiento de ingresos seleccionada es **4,78% TTM hasta
-    2026-09-30**, aunque su comparabilidad y definición deben verificarse. [DDD, 2026-11-20]
-
-    - La cotización observada fue **USD 4,745 al 2026-11-19**. DDD informa de referencias
-    de objetivos de analistas superiores a la cotización, pero los objetivos no son
-    una estimación de valor intrínseco y la brecha no demuestra por sí sola infravaloración.
-    [DDD, 2026-11-20]
-
-
-    ### Evaluación de la tesis
-
-
-    La tesis es **cíclica** y depende de la evolución del crédito, los márgenes y
-    la calidad de los activos en Brasil. DDD considera que el valor parece justo,
-    clasifica como incierto un posible error de valoración y mantiene la tesis activa;
-    esto no equivale a una conclusión de infravaloración ni a una validación fundamental
-    completa. [DDD, 2026-11-20]
-
-
-    ## 6. Riesgos y Contra-Tesis
-
-
-    | Riesgo | Impacto / probabilidad indicada | Posible efecto |
-
-    |---|---|---|
-
-    | Deterioro de la calidad crediticia y aumento de impagos o provisiones, especialmente
-    en segmentos de consumo y empresas | Alto / media en DDD; AOIF también identifica
-    riesgo alto | Menores beneficios, mayor coste del riesgo y deterioro del capital.
-    |
-
-    | Volatilidad macroeconómica brasileña —tasas, inflación, empleo y tipo de cambio—
-    | Alto / alta en AOIF | Cambios en demanda de crédito, capacidad de pago, financiación
-    y márgenes. |
-
-    | Variación de tasas y competencia | Medio / media en DDD | Presión sobre márgenes,
-    originación y coste de financiación. |
-
-    | Incertidumbre de las métricas financieras | No cuantificada | Puede conducir
-    a conclusiones erróneas si se comparan períodos, monedas o definiciones incompatibles.
-    |
-
-    | Riesgos ESG, protección al cliente y ciberseguridad | No cuantificados | DDD
-    señala que no se aportan datos específicos para evaluarlos. |
-
-
-    **Contra-tesis:** los objetivos de analistas podrían no reflejar adecuadamente
-    la sensibilidad del banco al ciclo de crédito y a la macroeconomía brasileña.
-    Además, las potenciales ventajas competitivas no están cuantificadas y la evidencia
-    financiera disponible no permite determinar la evolución de morosidad, provisiones,
-    capital o liquidez. [DDD, 2026-11-20; AOIF, pasos 3 y 5]
-
-
-    **Triggers de falsación o revisión de la tesis:**
-
-
-    - Empeoramiento sostenido de morosidad, coste de riesgo, provisiones o recuperaciones.
-
-    - Deterioro persistente de márgenes o ingresos en períodos comparables.
-
-    - Debilitamiento de capital regulatorio o liquidez una vez disponibles datos verificables.
-
-    - Evidencia de que las métricas seleccionadas no son comparables o no representan
-    adecuadamente la trayectoria subyacente.
-
-
-    Estos triggers son criterios de seguimiento; los inputs no fijan umbrales numéricos.
-
-
-    ## 7. Catalizadores y Timeline
-
-
-    | Evento | Fecha esperada | Horizonte | Impacto y confianza |
-
-    |---|---|---|---|
-
-    | Publicación de resultados posteriores al período terminado el 2026-09-30 | Fecha
-    concreta no aportada | Corto | Impacto medio; probabilidad estimada de 55% en
-    DDD. Permitirá evaluar ingresos, márgenes y calidad crediticia con datos posteriores,
-    si se publican en bases comparables. |
-
-    | Revisión de expectativas de analistas si los resultados confirman una mejora
-    o deterioro sostenido | Fecha no aportada; condicionada a nuevos resultados |
-    Medio | Impacto medio; probabilidad estimada de 40% en DDD. |
-
-
-    Las probabilidades son estimaciones incluidas en DDD, no frecuencias observadas
-    ni garantías de que los eventos ocurran. [DDD, 2026-11-20]
-
-
-    ## 8. Marco de Valoración
-
-
-    **Conclusión disponible:** el valor intrínseco no es estimable de forma responsable
-    con la información suministrada. AOIF considera insuficiente el margen de seguridad,
-    y DDD califica la opinión de valoración como **justo** y la conclusión sobre un
-    posible error de valoración como **incierta**. [AOIF, paso 6; DDD, 2026-11-20]
-
-
-    **Metodología apropiada:** para un banco, la evaluación debería centrarse en la
-    rentabilidad sobre el capital, el coste de capital, el crecimiento sostenible
-    y la calidad del balance. El FCF convencional es menos informativo debido a la
-    naturaleza de la intermediación financiera. La investigación recibida no aporta
-    suficientes datos comparables para construir una valoración independiente.
-
-
-    | Referencia | Dato | Limitación |
-
-    |---|---:|---|
-
-    | Cotización observada | USD 4,745 al 2026-11-19 | Precio observado; no constituye
-    por sí mismo una estimación de valor. |
-
-    | PER | 8,14 | Sin fecha, período de beneficios ni metodología especificados.
-    |
-
-    | Escenario BEAR | USD 5,30 al horizonte 2027-11-20 | Anclado por DDD en la referencia
-    baja observada del consenso; no es una valoración fundamental independiente. |
-
-    | Escenario BULL | USD 8,10 al horizonte 2027-11-20 | Anclado en el límite alto
-    observado del consenso; requiere que resultados y calidad crediticia respalden
-    el caso favorable. |
-
-
-    Los precios de los escenarios fueron proporcionados en DDD con fecha de análisis
-    **2026-11-20**. Que ambos estén por encima de la cotización observada no establece
-    un margen de seguridad: dependen de referencias de consenso y supuestos cuya derivación
-    completa no se incluye. DDD también informa de una media y una mediana de consenso,
-    pero no proporciona sus valores en el input recibido. [DDD, 2026-11-20]
-
-
-    ## 9. Preguntas Abiertas y Agenda de Investigación
-
-
-    1. ¿Cuáles son las cifras más recientes y comparables de morosidad, coste de riesgo,
-    provisiones, recuperaciones y cobertura?
-
-    2. ¿Cómo evolucionan esas métricas por segmento, especialmente en consumo y empresas?
-
-    3. ¿Cuáles son los niveles y tendencias de capital regulatorio y liquidez?
-
-    4. ¿Qué períodos, monedas y definiciones sustentan el crecimiento de ingresos
-    de 4,78%, el ROIC de 9,95% y el margen operativo de 40,38%?
-
-    5. ¿Cuál es la unidad del FCF reportado por DDD y qué definición utilizó el proveedor?
-
-    6. ¿A qué fecha y período corresponde el PER de 8,14, y cómo se calculó?
-
-    7. ¿Cuáles son los valores y la metodología de la media y mediana del consenso
-    de analistas? ¿Qué cobertura y fechas corresponden a los objetivos de precio?
-
-    8. ¿Qué datos verificables respaldan la calificación de liderazgo, el moat y las
-    ventajas de escala, marca y distribución?
-
-    9. ¿Qué evidencia hay sobre resultados de gestión, asignación de capital, remuneración,
-    propiedad de insiders, consejo y operaciones con partes relacionadas?
-
-    10. ¿Qué riesgos y políticas existen en ESG, financiación de actividades sensibles,
-    ciberseguridad y protección al cliente?
-
-
-    Hasta resolver estas preguntas, la lectura de las métricas financieras, la calidad
-    del balance y la valoración debe tratarse como provisional. [DDD, 2026-11-20;
-    AOIF, pasos 2, 4, 6 y 8]
-
-
-    ---
-
-
-    ## Related Companies
-
-
-    - **Same Sector**: [[AEG|Aegon Ltd.]], [[AIG|American International Group, Inc.]],
-    [[AXP|American Express Company]]'
+  existing_wiki: "## 1. Visión General de la Compañía\n\n[[BSBR]] es Banco Santander\
+    \ (Brasil) S.A., un banco universal que opera en Brasil. Capta depósitos y otras\
+    \ fuentes de financiación, que utiliza para originar préstamos y ofrecer servicios\
+    \ financieros a personas, hogares, microempresas y pequeñas y medianas empresas.\n\
+    \nSu actividad incluye préstamos personales, de nómina, hipotecarios y de consumo;\
+    \ tarjetas; pagos, cobros y transferencias. El análisis disponible caracteriza\
+    \ al banco como un competidor relevante del mercado brasileño, aunque no aporta\
+    \ una fuente independiente para esa evaluación. Comparte exposición sectorial\
+    \ y macroeconómica con [[ITUB]], [[IBN]], [[MFG]], [[C]], [[HSBC]], [[ING]] y\
+    \ otros bancos.\n\n**Fecha de corte del análisis:** 2 de diciembre de 2026.  \n\
+    **Calidad de evidencia:** los materiales proporcionados contienen métricas y conclusiones\
+    \ de análisis, pero no incluyen enlaces ni citas a fuentes primarias. Las cifras\
+    \ deben considerarse pendientes de validación.\n\n## 2. Modelo de Negocio y Posición\
+    \ Competitiva\n\n### Drivers de ingresos\n\nLos principales impulsores identificados\
+    \ son:\n\n- Volumen y composición de la cartera de crédito.\n- Margen financiero\
+    \ neto, coste de los depósitos y nivel de las tasas de interés.\n- Demanda de\
+    \ crédito de hogares, microempresas y pymes.\n- Uso de tarjetas, pagos, cobros\
+    \ y otros servicios transaccionales.\n\nEl ciclo de tasas puede afectar tanto\
+    \ el coste de financiación y los márgenes como la demanda de préstamos y la capacidad\
+    \ de pago de los clientes.\n\n### Posición competitiva y moat\n\nEl análisis describe\
+    \ posibles ventajas asociadas a la escala, la marca, la presencia local, la base\
+    \ de depósitos y las relaciones e infraestructura con clientes. También señala\
+    \ la importancia de los canales móviles y los pagos digitales en la industria\
+    \ brasileña.\n\nLa evaluación de moat es **estrecha**, no amplia: estas ventajas\
+    \ potenciales coexisten con competencia intensa, regulación prudencial y sensibilidad\
+    \ al ciclo crediticio y de tasas. La clasificación de Santander Brasil como competidor\
+    \ relevante y la evaluación del moat son conclusiones analíticas no acompañadas\
+    \ de evidencia independiente en los materiales recibidos.\n\nEntre los comparables\
+    \ sectoriales de la wiki figuran [[ITUB]], [[IBN]], [[MFG]], [[C]], [[HSBC]] e\
+    \ [[ING]]. La lista disponible también incluye compañías de servicios financieros\
+    \ y pagos como [[MA]] y [[AXP]], que no necesariamente tienen el mismo modelo\
+    \ bancario.\n\n## 3. Perfil Financiero\n\nLas cifras siguientes proceden de los\
+    \ inputs de investigación y no incluyen fecha de medición precisa, metodología\
+    \ ni fuente primaria, salvo la fecha de corte general del análisis. No deben interpretarse\
+    \ como cifras auditadas o plenamente comparables.\n\n| Métrica | Valor informado\
+    \ | Observaciones |\n|---|---:|---|\n| Crecimiento de ingresos TTM | 4,78 % |\
+    \ Periodo exacto y fuente no especificados. |\n| Margen operativo | 40,38 % |\
+    \ Definición y periodo no especificados. |\n| ROIC | 9,95 % | Metodología no especificada;\
+    \ la comparación puede ser limitada para un banco. |\n| Flujo de caja libre TTM\
+    \ | BRL 9,61 mil millones | La cifra se presenta como positiva, pero el FCF convencional\
+    \ puede no ser una medida adecuada para evaluar bancos. |\n| PER | 8,07 | Sin\
+    \ fecha, precio de referencia ni periodo de beneficios especificados. |\n| EV/EBITDA\
+    \ | 0 | No interpretable como múltiplo válido para un banco con la información\
+    \ disponible. |\n| FCF yield | 0 | No interpretable sin metodología y datos subyacentes.\
+    \ |\n| NPLs / morosidad | No informado | Dato prioritario pendiente de obtener\
+    \ y validar. |\n| Deuda neta / EBITDA | No informado | Indicador generalmente\
+    \ poco apropiado para analizar la estructura de financiación de un banco. |\n\n\
+    La evaluación cualitativa recibida califica la tendencia financiera como **estable**\
+    \ y la salud financiera como **adecuada**, pero reconoce que faltan datos para\
+    \ valorar rigurosamente la calidad de los activos, las provisiones y la estructura\
+    \ financiera. En bancos, es más útil investigar capital regulatorio, liquidez,\
+    \ composición de depósitos, cartera problemática, coste de riesgo y cobertura\
+    \ de provisiones que aplicar sin ajustes métricas industriales como deuda/EBITDA.\n\
+    \n## 4. Management y Gobierno Corporativo\n\nEl análisis recibido califica la\
+    \ gestión como regular y la alineación con los insiders como moderada. Describe\
+    \ una estrategia alineada con el grupo Santander, enfocada en digitalización y\
+    \ eficiencia operativa, pero no aporta evidencia verificable sobre su ejecución.\n\
+    \nNo se proporcionaron datos sobre:\n\n- Cumplimiento histórico de objetivos por\
+    \ parte de la dirección.\n- Remuneración e incentivos, incluida su vinculación\
+    \ con rentabilidad y riesgo.\n- Participación accionaria de insiders.\n- Composición,\
+    \ independencia, experiencia o funcionamiento del consejo.\n- Asignación de capital\
+    \ y decisiones recientes de dividendos o recompras.\n\nPor ello, la calidad del\
+    \ liderazgo, la alineación de incentivos y la supervisión del consejo quedan **sin\
+    \ confirmar**. La evaluación de management no debe considerarse concluyente.\n\
+    \n## 5. Tesis de Inversión\n\n### Caso alcista (hipótesis)\n\nLa tesis alcista\
+    \ plantea que el mercado podría estar sobreestimando el riesgo crediticio y subestimando\
+    \ la resiliencia del modelo de negocio. Sus elementos principales son:\n\n- Banco\
+    \ universal con una oferta diversificada y presencia en Brasil.\n- Posibles ventajas\
+    \ de escala, marca, base de depósitos y relaciones con clientes.\n- Crecimiento\
+    \ de ingresos TTM informado de 4,78 % y margen operativo de 40,38 %, sujetos a\
+    \ validación.\n- Generación de flujo de caja libre TTM informada como positiva,\
+    \ aunque su utilidad para evaluar un banco es limitada.\n- Potencial mejora de\
+    \ la percepción del riesgo si los resultados muestran una evolución favorable\
+    \ de la morosidad y los márgenes.\n- Posible apoyo a la demanda o al coste de\
+    \ financiación si disminuyen las tasas Selic, aunque el efecto neto dependerá\
+    \ del balance y de la velocidad de transmisión.\n\nLa investigación clasifica\
+    \ la oportunidad como **compounder castigado** y considera la acción infravalorada.\
+    \ Estas son conclusiones analíticas, no hechos confirmados: los materiales no\
+    \ incluyen un modelo de valoración reproducible, fuentes primarias para las métricas\
+    \ ni suficiente información de calidad crediticia.\n\n**Referencias disponibles:**\
+    \ inputs DDD y AOIF, con fecha de corte del escenario al 2 de diciembre de 2026.\
+    \ No se proporcionaron enlaces, informes corporativos ni datos de mercado verificables.\n\
+    \n## 6. Riesgos y Contra-Tesis\n\n### Caso bajista (hipótesis)\n\nLa tesis puede\
+    \ fallar si la morosidad y las pérdidas crediticias aumentan, o si las tasas y\
+    \ el coste de financiación presionan los márgenes y la demanda. El análisis recibido\
+    \ identifica los siguientes riesgos:\n\n| Riesgo | Impacto indicado | Probabilidad\
+    \ indicada | Posible efecto |\n|---|---|---|---|\n| Deterioro de la calidad de\
+    \ cartera | Alto | Media | Más préstamos problemáticos, provisiones y pérdidas\
+    \ crediticias. |\n| Cambios o persistencia de tasas Selic elevadas | Alto en el\
+    \ análisis macro; medio-alto en la síntesis | Media / alta según la clasificación\
+    \ | Presión sobre coste de financiación, spreads, demanda y capacidad de pago.\
+    \ |\n| Competencia y presión regulatoria | No cuantificado | No cuantificada |\
+    \ Menor rentabilidad o mayores costes de cumplimiento e inversión. |\n| Debilidad\
+    \ de la evidencia financiera | Alto para la decisión de inversión | No aplica\
+    \ | Riesgo de basar la tesis en cifras no comparables o sin validar. |\n\nLa afirmación\
+    \ de que la diversificación hace resiliente al modelo es una **inferencia** del\
+    \ análisis, no una conclusión demostrada con datos segmentados. Tampoco se proporcionó\
+    \ el nivel actual de NPLs ni su evolución trimestral.\n\n### Triggers de falsación\n\
+    \nLa tesis alcista se debilitaría si:\n\n- Los NPLs, las entradas en mora o el\
+    \ coste de riesgo aumentan de forma persistente.\n- Las provisiones crecen más\
+    \ rápido que los ingresos y deterioran la rentabilidad.\n- El margen financiero\
+    \ se contrae o los costes de depósitos aumentan sin compensación.\n- Los resultados\
+    \ no confirman los márgenes citados o muestran deterioro sostenido.\n- Las cifras\
+    \ de crecimiento, FCF o PER no se pueden reconciliar con estados financieros y\
+    \ datos de mercado.\n- La supuesta infravaloración depende de comparables o múltiplos\
+    \ que no sean apropiados para un banco.\n\n## 7. Catalizadores y Timeline\n\n\
+    Las probabilidades son estimaciones del análisis recibido, no probabilidades observadas\
+    \ ni previsiones verificadas. Las fechas específicas de publicación no se aportaron.\n\
+    \n| Catalizador | Fecha u horizonte esperado | Impacto potencial | Probabilidad\
+    \ informada | Estado y limitaciones |\n|---|---|---|---:|---|\n| Resultados Q4\
+    \ 2026: NPLs <2 % y margen operativo >40 % | Corto plazo; fecha de publicación\
+    \ no especificada | Alto | 45 % | Criterios de éxito propuestos por el análisis,\
+    \ pendientes de validar frente a definiciones y cifras oficiales. |\n| Reducción\
+    \ de la tasa Selic por el Banco Central de Brasil | Corto plazo; sin fecha concreta\
+    \ | Alto | 35 % | Catalizador macroeconómico hipotético; no se aportó calendario\
+    \ ni escenario de tasas. |\n| Resultados posteriores al 30 de septiembre de 2026\
+    \ | Tras esa fecha; comparación con Q4 2026 mencionada en el análisis | Potencialmente\
+    \ alto | 45 % para el catalizador asociado a Q4 2026 | La probabilidad fue revisada\
+    \ de 55 % a 45 % en el material recibido. |\n| Revisión de expectativas de analistas\
+    \ | Tras nuevos resultados | Medio | 35 % | Probabilidad revisada de 40 % a 35\
+    \ %; no se identifican analistas ni estimaciones. |\n\nLos catalizadores pueden\
+    \ afectar también a otros bancos expuestos a Brasil y al ciclo regional, como\
+    \ [[ITUB]], [[IBN]] y [[MFG]], aunque no se aportó un análisis comparativo de\
+    \ sensibilidad.\n\n## 8. Marco de Valoración\n\n### Enfoque apropiado\n\nPara\
+    \ un banco, el análisis debería priorizar métricas de rentabilidad, riesgo, capital\
+    \ y valoración patrimonial, como:\n\n- PER y precio/valor libro, interpretados\
+    \ junto con la rentabilidad sostenible.\n- ROE frente al coste de capital.\n-\
+    \ Evolución de margen financiero, coste de riesgo, provisiones y calidad de cartera.\n\
+    - Capital regulatorio, liquidez y composición de financiación.\n- Dividendos y\
+    \ generación de capital, si se dispone de datos fiables.\n\nEV/EBITDA, deuda neta/EBITDA\
+    \ y FCF yield no deben utilizarse como anclas de valoración sin una justificación\
+    \ específica: la estructura de pasivos y los flujos de un banco difieren de los\
+    \ de una empresa industrial.\n\n### Datos y escenarios disponibles\n\nEl material\
+    \ DDD aporta un precio de referencia aproximado de **USD 4,95**, un consenso indicado\
+    \ en torno a **USD 5,65** y un rango de **USD 5,30–6,00**. También presenta escenarios\
+    \ a 12 meses, con horizonte al 2 de diciembre de 2027:\n\n| Escenario | Precio\
+    \ objetivo | Supuestos descritos |\n|---|---:|---|\n| Bajista | USD 4,50 | NPLs\
+    \ >3 % y presión de tasas que reduzca el margen financiero. |\n| Alcista | USD\
+    \ 6,50 | NPLs <2 %, margen operativo >42 % y reducción de la Selic que mejore\
+    \ el entorno. |\n\nEstos valores son **estimaciones del análisis**, no objetivos\
+    \ verificados. No se suministraron la fecha y fuente del precio de referencia,\
+    \ el método de cálculo, los múltiplos aplicados ni escenarios base. El consenso\
+    \ y el rango tampoco están documentados con fuentes.\n\nLa conclusión de infravaloración\
+    \ queda, por tanto, **sin confirmar**. AOIF califica el margen de seguridad como\
+    \ insuficiente y señala que el valor intrínseco no se puede estimar responsablemente\
+    \ con los datos disponibles. Una valoración útil requiere validar beneficios,\
+    \ valor libro, rentabilidad, capital, calidad de activos y precio de mercado a\
+    \ la misma fecha.\n\n## 9. Preguntas Abiertas y Agenda de Investigación\n\n1.\
+    \ ¿Cuál es el nivel actual de NPLs, qué definición utiliza el banco y cómo ha\
+    \ evolucionado trimestre a trimestre?\n2. ¿Cómo se distribuyen los préstamos por\
+    \ producto, segmento, plazo y calidad crediticia?\n3. ¿Cuál es el coste de riesgo\
+    \ y cómo se comparan provisiones, pérdidas, recuperaciones y cobertura de cartera\
+    \ problemática?\n4. ¿Cómo han evolucionado el margen financiero neto, el coste\
+    \ de depósitos y los spreads ante cambios de la Selic?\n5. ¿Cuál es la composición\
+    \ de los depósitos y otras fuentes de financiación, y qué tan estable es su coste?\n\
+    6. ¿Qué muestran los últimos estados financieros sobre capital regulatorio, liquidez\
+    \ y capacidad de absorber pérdidas?\n7. ¿Qué periodo, definición y fuente corresponden\
+    \ a los datos de ingresos, margen operativo, ROIC, FCF y PER aportados?\n8. ¿Qué\
+    \ precio, fecha, metodología y consenso sustentan la referencia de USD 4,95, el\
+    \ consenso de USD 5,65 y el rango de USD 5,30–6,00?\n9. ¿Cuáles son los objetivos\
+    \ de gestión, su historial de cumplimiento, la política de remuneración y la participación\
+    \ de insiders?\n10. ¿Cómo se comparan la rentabilidad, la calidad crediticia y\
+    \ la valoración con [[ITUB]], [[IBN]] y [[MFG]] usando periodos y definiciones\
+    \ consistentes?\n11. ¿Cuál es el calendario oficial de resultados y qué indicadores\
+    \ reportará el banco para evaluar los catalizadores planteados?\n\n**Estado de\
+    \ la tesis:** activa en el input DDD, pero la recomendación de AOIF figura como\
+    \ pendiente de decisión. La tesis de infravaloración no está suficientemente sustentada\
+    \ hasta validar las métricas, las fuentes y el análisis de calidad crediticia.\n\
+    \n---\n\n## Related Companies\n\n- **Same Sector**: [[AEG|Aegon Ltd.]], [[AIG|American\
+    \ International Group, Inc.]], [[AXP|American Express Company]], [[BX|Blackstone\
+    \ Inc.]], [[C|Citigroup Inc.]], [[HSBC|HSBC Holdings plc]], [[IBN|ICICI Bank Limited]],\
+    \ [[ING|ING Groep N.V.]], [[ITUB|Itaú Unibanco Holding S.A.]], [[JPM|JPMorgan\
+    \ Chase & Co.]], [[KB|KB Financial Group Inc.]], [[LYG|Lloyds Banking Group plc]],\
+    \ [[MA|Mastercard Incorporated]], [[MFG|Mizuho Financial Group, Inc.]], [[MUFG|Mitsubishi\
+    \ UFJ Financial Group, Inc.]], [[NMR|Nomura Holdings, Inc.]], [[SAN|Banco Santander,\
+    \ S.A.]], [[SPGI|S&P Global Inc.]], [[USB|U.S. Bancorp]], [[V|Visa Inc.]], [[XP|XP\
+    \ Inc.]]\n- **Same Industry**: [[IBN|ICICI Bank Limited]], [[ITUB|Itaú Unibanco\
+    \ Holding S.A.]], [[KB|KB Financial Group Inc.]], [[LYG|Lloyds Banking Group plc]],\
+    \ [[MFG|Mizuho Financial Group, Inc.]], [[USB|U.S. Bancorp]]"
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [{"avg": 27753676288.0, "deviation_pct":
     66.8, "field": "market_cap", "sources": {"stockanalysis.com": 18480000000.0, "yfinance":
@@ -609,7 +556,7 @@ research_input_snapshot:
     "https://stockanalysis.com/stocks/bsbr/financials/", "unit": "percentage_points"},
     "yfinance": {"currency": null, "period_end_date": "2026-09-30", "period_type":
     "PROVIDER_REPORTED_UNSPECIFIED", "unit": "percentage_points"}}, "unit": "percentage_points",
-    "values": {"stockanalysis.com": 4.78}}}, "observed_at": "2026-12-02T08:22:53.937873+00:00",
+    "values": {"stockanalysis.com": 4.78}}}, "observed_at": "2026-12-31T18:20:18.735512+00:00",
     "period_end": "2026-09-30", "sources_used": ["stockanalysis.com", "yfinance"]}'
   geography: ''
   insider_ownership: 0
@@ -631,14 +578,11 @@ research_input_snapshot:
   revenue_growth: 4.78
   roic: 9.95
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    6.0, "low": 5.3, "mean": 5.65, "median": 5.65, "observed_at": "2026-12-02T07:51:25.281896-03:00",
-    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
-    "2026-12-02T07:51:25.281896-03:00", "observed_date": "2026-12-02", "target_price":
-    5.65, "url": "https://stockanalysis.com/stocks/bsbr/forecast/"}, {"as_of_date":
-    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T07:51:25.281896-03:00",
-    "observed_date": "2026-12-02", "target_price": 5.65, "url": "https://finance.yahoo.com/quote/BSBR/"}]},
-    "current_quote": {"as_of_date": "2026-12-01", "currency": "USD", "price": 4.949999809265137,
-    "sources": [{"as_of_date": "2026-12-01", "name": "yfinance", "url": "https://finance.yahoo.com/quote/BSBR/"}]}}'
+    0.0, "low": 0.0, "mean": 5.4, "median": 5.4, "observed_at": "2026-12-31T17:35:08.342778-03:00",
+    "sources": [{"as_of_date": "2026-12-31", "name": "yfinance", "observed_at": "2026-12-31T17:35:08.342778-03:00",
+    "observed_date": "2026-12-31", "target_price": 5.4, "url": "https://finance.yahoo.com/quote/BSBR/"}]},
+    "current_quote": {"as_of_date": "2026-12-31", "currency": "USD", "price": 4.695000171661377,
+    "sources": [{"as_of_date": "2026-12-31", "name": "yfinance", "url": "https://finance.yahoo.com/quote/BSBR/"}]}}'
   sector: Financial Services
   ticker: BSBR
 research_trigger:
@@ -646,96 +590,53 @@ research_trigger:
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: 520d678763503b3afb8099019d721e512b1d8ac120ffbec4b89eb5d3b6eb2834
+    sha256: f9eace608e22389bd33da42deb836c6f02bb43539e9c7d034aaa4fab516a0fb3
   strategy_id: COMPOUNDER
   strategy_version: positive_fundamentals_v1
   trigger_type: monthly
-  triggered_at: '2026-12-02T07:51:36.731805-03:00'
-resumen_ejecutivo: Banco Santander Brasil combina una posición competitiva sólida,
-  márgenes operativos elevados y generación de caja libre positiva, pero su cotización
-  está deprimida por temores cíclicos y de calidad crediticia. El consenso de analistas
-  indica un precio objetivo medio de 5,65 USD, mientras que la acción cotiza 4,95 USD,
-  ofreciendo un potencial upside del ~14 % si los riesgos percibidos se materializan
-  menos de lo esperado. La valoración parece subestimar la capacidad del banco para
-  mantener su rentabilidad y calidad de cartera en un entorno de tasas moderadas.
+  triggered_at: '2026-12-31T17:35:31.725046-03:00'
+resumen_ejecutivo: 'BSBR es descrito como un banco universal brasileño con banca comercial
+  y mayorista y oferta de productos para personas, pymes y clientes corporativos.
+  La oportunidad no puede confirmarse con el expediente disponible: la evidencia financiera
+  es parcial y las referencias de precio no bastan para producir una valoración independiente.
+  El flujo de caja libre TTM reportado es 9.610 millones en moneda financiera del
+  proveedor, con período terminado el 2026-09-30; el margen operativo TTM reportado
+  es 40,38% y el crecimiento de ingresos TTM es 4,78%, ambos según la fuente seleccionada
+  y sin conciliación con los valores no comparables de otro proveedor. No se aportan
+  métricas de crédito, capital regulatorio, liquidez bancaria, depósitos o pérdidas
+  esperadas. La tesis debe mantenerse como provisional, no como recomendación de compra.'
 risk_flags: []
-scenario_analysis:
-  as_of_date: '2026-12-02'
-  currency: USD
-  horizon_date: '2027-12-02'
-  scenarios:
-  - falsifiers:
-    - Publicación de NPLs <2 % en Q4 2026
-    - Márgenes operativos se mantienen >38 %
-    - Reducción de la Selic antes de fin de año
-    id: BEAR
-    key_assumptions:
-    - NPLs suben a >3 % en Q4 2026
-    - Márgenes operativos caen por debajo del 35 %
-    - El Banco Central mantiene la Selic alta
-    rationale: Supone deterioro de la calidad crediticia (NPLs >3 %) y presión de
-      tasas que reduzca el margen neto de interés, llevando a una caída del precio
-      por debajo del rango bajo de consenso.
-    sources:
-    - as_of_date: '2026-12-01'
-      name: yfinance
-      url: https://finance.yahoo.com/quote/BSBR/
-    - as_of_date: '2026-12-02'
-      name: stockanalysis
-      url: https://stockanalysis.com/stocks/bsbr/forecast
-    target_price: 4.5
-  - falsifiers:
-    - NPLs se mantienen >2,5 %
-    - Márgenes operativos caen bajo 38 %
-    - Selic se mantiene sin cambios o sube
-    id: BULL
-    key_assumptions:
-    - NPLs <2 % y tendencia a la baja
-    - Márgenes operativos >42 %
-    - Selic se reduce en 0,5 % p.p. antes de fin de 2026
-    rationale: Supone que los resultados Q4 2026 muestren NPLs <2 % y margen operativo
-      >42 %, junto con una reducción de la Selic que mejore los spreads, impulsando
-      un re‑rating al rango alto de consenso y un premium adicional.
-    sources:
-    - as_of_date: '2026-12-01'
-      name: yfinance
-      url: https://finance.yahoo.com/quote/BSBR/
-    - as_of_date: '2026-12-02'
-      name: stockanalysis
-      url: https://stockanalysis.com/stocks/bsbr/forecast
-    target_price: 6.5
-  schema_version: bear_bull_v2
+scenario_analysis: null
 scenario_validation:
-  errors: []
-  status: valid_pending_decision_board
-score_general: 71
+  errors:
+  - scenario_analysis ausente
+  status: invalid_pending_revision
+score_general: 48
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-12-02T07:51:25.281896-03:00'
+  calculado_at: '2026-12-31T17:35:08.342778-03:00'
   fuentes:
-    stockanalysis: 5.65
-    yfinance: 5.65
-  mediana: 5.65
-  n_fuentes: 2
-  promedio: 5.65
+    yfinance: 5.4
+  mediana: 5.4
+  n_fuentes: 1
+  promedio: 5.4
   source_references:
-  - as_of_date: '2026-12-02'
-    name: stockanalysis
-    observed_at: '2026-12-02T07:51:25.281896-03:00'
-    observed_date: '2026-12-02'
-    target_price: 5.65
-    url: https://stockanalysis.com/stocks/bsbr/forecast/
-  - as_of_date: '2026-12-02'
+  - as_of_date: '2026-12-31'
     name: yfinance
-    observed_at: '2026-12-02T07:51:25.281896-03:00'
-    observed_date: '2026-12-02'
-    target_price: 5.65
+    observed_at: '2026-12-31T17:35:08.342778-03:00'
+    observed_date: '2026-12-31'
+    target_price: 5.4
     url: https://finance.yahoo.com/quote/BSBR/
-  target_high: 6.0
-  target_low: 5.3
-tesis_inversion: Comprar acciones de BSBR a precios actuales (~4,95 USD) anticipando
-  que el mercado sobrevalora los riesgos crediticios y de tasa de interés. La solidez
-  operativa, márgenes altos y flujo de caja libre positivo respaldan un upside potencial
-  del 12‑20 % si los riesgos se materializan menos de lo esperado.
+  target_high: 0.0
+  target_low: 0.0
+tesis_inversion: 'La entidad cuenta, según el perfil proporcionado, con una franquicia
+  bancaria diversificada en Brasil y varios canales de ingresos. Sin evidencia suficiente
+  de capital, calidad de activos, retornos sostenibles y valoración comparable, no
+  se puede defender una tesis de infravaloración. La referencia de consenso de 5,40
+  USD frente a una cotización de 4,695 USD es indicativa y no constituye una valoración
+  independiente. La postura es neutral y provisional: la tesis mejoraría con evidencia
+  primaria de mejora crediticia, rentabilidad sostenible y solidez de capital; empeoraría
+  con deterioro persistente de préstamos, presión estructural sobre márgenes o debilidad
+  de capital.'
 ticker: BSBR
 version: '3.0'

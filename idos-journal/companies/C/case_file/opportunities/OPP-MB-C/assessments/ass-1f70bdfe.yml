@@ -1,0 +1,30 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación requerida; oportunidad de crecimiento no validada'
+- 'Market error: No se puede validar un error de valoración con la evidencia disponible.
+  El consenso observado es una referencia de mercado, no una valoración intrínseca.'
+- 'Thesis: La tesis a contrastar es que la diversificación de Citigroup en Services,
+  Markets, Banking, U.S. Personal Banking y Wealth puede sostener crecimiento de ingresos
+  y beneficios. Los datos aportados mues'
+generated_at: '2026-12-31T17:40:35.578287-03:00'
+id: ass-1f70bdfe
+recommendation: REVIEW
+risks:
+- evidencia: Stock Analysis reporta FCF TTM de -1.724 millones y beneficio neto TTM
+    de 17.859 millones al 2026-09-30; las unidades reportadas no son suficientemente
+    consistentes para calcular conversión.
+  riesgo: Conversión de beneficios en caja no validada.
+- evidencia: La fuente reporta EBITDA como n/a para TTM al 2026-09-30; no procede
+    sustituirlo por otra medida.
+  riesgo: Apalancamiento bancario no evaluable con net_debt_ebitda.
+- evidencia: Es una inferencia sectorial, no un riesgo cuantificado en la evidencia
+    del paquete; faltan métricas de calidad de activos y exposición.
+  riesgo: Posible sensibilidad del negocio a condiciones financieras y crediticias.
+- evidencia: Stock Analysis muestra 0 para ambas métricas al 2026-09-30; no se interpreta
+    ese valor como una medición económica válida.
+  riesgo: Las métricas de margen bruto y current ratio no son utilizables para esta
+    evaluación.
+score: 55
+status: COMPLETED
+version: '3.0'

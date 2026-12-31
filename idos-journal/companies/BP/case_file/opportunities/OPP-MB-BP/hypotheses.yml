@@ -1,20 +1,21 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: La producción upstream media de 2027 cae más de un 2% frente a la media
-      de 2026.
+  - condition: La producción media de 2027 es inferior al 97% del promedio de 2026
+      en las cifras comparables publicadas por BP.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: BP deja de publicar una métrica comparable y no proporciona una conciliación
-      que permita calcularla.
+  - condition: BP deja de publicar una métrica comparable y la información alternativa
+      disponible indica una caída superior al 3%.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La producción upstream media de 2027 cae más de un 2% frente a la media de 2026.
-  - BP deja de publicar una métrica comparable y no proporciona una conciliación que
-    permita calcularla.
+  - La producción media de 2027 es inferior al 97% del promedio de 2026 en las cifras
+    comparables publicadas por BP.
+  - BP deja de publicar una métrica comparable y la información alternativa disponible
+    indica una caída superior al 3%.
   horizon: medio
   id: H1-OPP-MB-BP
   opportunity_id: OPP-MB-BP
@@ -22,56 +23,47 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-03-31'
-    expected: 0.0
+    expected: 97.0
     met: null
-    metric: Variación porcentual de la producción upstream media de 2027 frente a
-      2026
-    prediction: En el ejercicio 2027, la producción upstream media de BP, medida en
-      miles de barriles equivalentes de petróleo diarios, quedará entre un 2% por
-      debajo y un 2% por encima de la media de 2026, según los resultados anuales
-      de 2027 publicados antes del 2028-03-31.
-    unit: porcentaje, con banda de tolerancia de ±2%
+    metric: Producción media anual de hidrocarburos de 2027 como porcentaje de la
+      de 2026
+    prediction: En el ejercicio 2027, la producción media anual reportada de hidrocarburos
+      será como mínimo el 97% del promedio anual reportado para 2026, comparando métricas
+      definidas de forma consistente.
+    unit: '%'
   priority: important
   probability: 0.5
-  rationale: La producción de hidrocarburos es una fuente relevante de caja para una
-    compañía energética integrada. Si BP conserva la capacidad de producción, podría
-    sostener su base operativa mientras se evalúa la evolución de sus otros segmentos.
-    La información disponible no permite confirmar tendencias recientes ni retornos
-    por segmento, por lo que esta hipótesis debe verificarse con datos reportados.
-  review_trigger: Dejar de creerla si BP informa, en resultados trimestrales de 2027,
-    de una caída acumulada de producción superior al 2% interanual que no atribuya
-    exclusivamente a interrupciones temporales con fecha de normalización verificable.
+  rationale: Una base de producción estable reduciría el riesgo de que la generación
+    de caja dependa de activos en declive. La información disponible no permite confirmar
+    el nivel de producción ni sus perspectivas; por ello, la hipótesis se evalúa frente
+    al promedio anual que BP reporte para 2026.
+  review_trigger: Dejar de creerla si BP comunica una revisión que implique una reducción
+    estructural superior al 3% de la producción anual de 2027 frente a 2026, o cuando
+    publique los resultados anuales de 2027 que incumplan el umbral.
   secondary_hypotheses: []
-  statement: BP mantendrá una producción upstream esencialmente estable durante 2027,
-    sin que el crecimiento de otros negocios dependa de una contracción material de
-    esta actividad.
+  statement: La producción de petróleo y gas de BP se mantendrá aproximadamente estable
+    durante 2027, pese a la volatilidad de los resultados y a los cambios en su cartera
+    de activos.
   status: ACTIVE
   ticker: BP
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El flujo de caja libre anual de 2027, calculado con la definición indicada,
-      es inferior a 5.000 millones de dólares.
+  - condition: El FCF de los 12 meses terminados el 31-12-2027 es inferior a USD 15.000
+      millones según la definición comparable de BP.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El flujo de caja libre es positivo únicamente al excluir inversiones
-      de capital o al incorporar ventas de activos como si fueran flujo operativo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: BP no publica datos suficientes para reconciliar flujo operativo, inversiones
-      de capital y flujo de caja libre.
+  - condition: BP no publica una cifra comparable y la reconstrucción a partir de
+      sus estados financieros auditados arroja un FCF inferior al umbral.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El flujo de caja libre anual de 2027, calculado con la definición indicada, es
-    inferior a 5.000 millones de dólares.
-  - El flujo de caja libre es positivo únicamente al excluir inversiones de capital
-    o al incorporar ventas de activos como si fueran flujo operativo.
-  - BP no publica datos suficientes para reconciliar flujo operativo, inversiones
-    de capital y flujo de caja libre.
+  - El FCF de los 12 meses terminados el 31-12-2027 es inferior a USD 15.000 millones
+    según la definición comparable de BP.
+  - BP no publica una cifra comparable y la reconstrucción a partir de sus estados
+    financieros auditados arroja un FCF inferior al umbral.
   horizon: medio
   id: H2-OPP-MB-BP
   opportunity_id: OPP-MB-BP
@@ -79,85 +71,80 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-03-31'
-    expected: 5000.0
+    expected: 15000.0
     met: null
-    metric: Flujo de caja libre de 2027, flujo operativo menos inversiones de capital
-    prediction: Para el periodo del 2027-01-01 al 2027-12-31, el flujo de caja libre
-      será de al menos 5.000 millones de dólares, calculado como flujo de caja de
-      actividades operativas menos inversiones de capital, y reconciliado con las
-      cifras reportadas por BP antes del 2028-03-31.
-    unit: millones de dólares
+    metric: FCF acumulado en los 12 meses terminados el 31-12-2027
+    prediction: El FCF acumulado en los 12 meses terminados el 31-12-2027 será de
+      al menos USD 15.000 millones, usando la definición de FCF publicada por BP y
+      señalando cualquier cambio metodológico.
+    unit: USD millones
   priority: critical
   probability: 0.5
-  rationale: La tesis indica que el FCF TTM a 2026-09-30 fue positivo, pero también
-    que el FCF anual reportado fue irregular y que el ingreso neto varió sustancialmente
-    entre ejercicios. La continuidad del flujo depende de que el efectivo de las operaciones
-    cubra las inversiones, sin apoyarse únicamente en desinversiones o movimientos
-    puntuales de capital circulante.
-  review_trigger: Dejar de creerla si BP informa antes del 2028-03-31 de flujo de
-    caja libre acumulado negativo para 2027 y no presenta una conciliación que demuestre
-    que el déficit se debió a un desembolso excepcional, identificable y no recurrente.
+  rationale: La escala del FCF TTM reportado ofrece un punto de partida elevado, pero
+    la volatilidad observada en el flujo de caja y el ingreso neto impide tratarlo
+    como nivel sostenible. Un umbral inferior al dato TTM permite comprobar si la
+    generación de caja se mantiene sin asumir que los precios de materias primas o
+    el rendimiento reciente persisten.
+  review_trigger: Dejar de creerla si los resultados anuales de 2027 muestran FCF
+    inferior a USD 15.000 millones o si BP reduce su perspectiva de caja de manera
+    que haga improbable alcanzar ese nivel antes del 31-12-2027.
   secondary_hypotheses:
   - H1-OPP-MB-BP
-  statement: BP generará flujo de caja libre positivo durante 2027, pero no se considerará
-    demostrada su sostenibilidad hasta observar una cifra anual material y verificable.
+  statement: BP conservará una capacidad material de generación de flujo de caja libre,
+    aunque el FCF TTM reportado de USD 23.393 millones al 30-09-2026 no se repita
+    íntegramente.
   status: ACTIVE
   ticker: BP
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de BP no supera a la de la cesta comparativa
-      en al menos 5 puntos porcentuales.
+  - condition: El rendimiento total de BP supera al grupo comparable en menos de 5
+      puntos porcentuales durante el período definido.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La cesta no puede calcularse de forma consistente por falta de precios
-      ajustados por dividendos o de datos de tipo de cambio verificables.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La hipótesis H2 queda falsada.
+  - condition: El resultado no puede confirmarse usando precios de cierre y dividendos
+      reinvertidos comparables para BP y las cuatro compañías.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de BP no supera a la de la cesta comparativa en al menos
-    5 puntos porcentuales.
-  - La cesta no puede calcularse de forma consistente por falta de precios ajustados
-    por dividendos o de datos de tipo de cambio verificables.
-  - La hipótesis H2 queda falsada.
+  - El rendimiento total de BP supera al grupo comparable en menos de 5 puntos porcentuales
+    durante el período definido.
+  - El resultado no puede confirmarse usando precios de cierre y dividendos reinvertidos
+    comparables para BP y las cuatro compañías.
   horizon: medio
   id: H3-OPP-MB-BP
   opportunity_id: OPP-MB-BP
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
+    deadline: '2027-12-31'
     expected: 5.0
     met: null
-    metric: Rentabilidad total de BP menos rentabilidad total de la cesta equiponderada
-    prediction: Entre el 2026-12-02 y el 2027-12-02, la rentabilidad total de BP,
-      incluidos dividendos y medida en dólares estadounidenses, superará en al menos
-      5 puntos porcentuales la rentabilidad total de una cesta equiponderada de Shell,
-      Exxon Mobil, Chevron y TotalEnergies. La comparación se hará con precios ajustados
-      por dividendos y tipo de cambio.
+    metric: Rendimiento total de BP menos rendimiento total medio del grupo comparable
+    prediction: Entre el cierre del 31-12-2026 y el cierre del 31-12-2027, el rendimiento
+      total de BP, incluidos dividendos y medido en la misma moneda, superará en al
+      menos 5 puntos porcentuales el rendimiento total medio de Shell, Exxon Mobil,
+      Chevron y TotalEnergies.
     unit: puntos porcentuales
   priority: important
   probability: 0.5
-  rationale: Una mejora verificable en la continuidad del FCF podría reducir la incertidumbre
-    sobre la capacidad de BP para financiar inversiones y retornos a accionistas,
-    favoreciendo una revisión relativa de la valoración. Sin embargo, la evidencia
-    disponible no permite establecer el descuento actual, la valoración intrínseca
-    ni el tamaño del posible reajuste; la predicción se limita por ello a una comparación
-    de rentabilidad observable.
-  review_trigger: Dejar de creerla si la rentabilidad total acumulada de BP queda
-    al menos 10 puntos porcentuales por debajo de la cesta durante 90 días consecutivos,
-    o si H2 se falsifica al publicarse los resultados anuales de 2027.
+  rationale: Una producción resiliente y un FCF que supere el umbral propuesto en
+    H1 y H2 podrían reducir la incertidumbre sobre la capacidad de BP para financiar
+    inversiones y distribuciones a accionistas. Esa mejora podría reflejarse en el
+    rendimiento de la acción, aunque también dependerá de precios de energía, tipos
+    de interés y valoración relativa.
+  review_trigger: Dejar de creerla al cierre del 31-12-2027 si BP no supera al grupo
+    comparable por al menos 5 puntos porcentuales, o antes si BP suspende o reduce
+    sustancialmente sus distribuciones y la tesis de rendimiento relativo dependía
+    de ellas.
   secondary_hypotheses:
+  - H1-OPP-MB-BP
   - H2-OPP-MB-BP
-  statement: En los próximos doce meses, la rentabilidad total de BP superará la de
-    una cesta de grandes compañías petroleras integradas, si la generación de FCF
-    de 2027 confirma la hipótesis financiera.
+  statement: La acción de BP ofrecerá un rendimiento total superior al de un grupo
+    comparable de grandes compañías petroleras integradas durante 2027, si la estabilidad
+    operativa y la generación de caja se sostienen.
   status: ACTIVE
   ticker: BP
   version: 1

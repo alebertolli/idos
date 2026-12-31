@@ -2,59 +2,61 @@
   "total": 7,
   "processed": [
     {
-      "opp_id": "OPP-20261023-024",
-      "ticker": "BHP",
-      "status": "ddd_failed",
-      "score": null,
+      "opp_id": "OPP-20261023-028",
+      "ticker": "BMY",
+      "status": "completed",
+      "score": 78,
       "reason": "FORCE re-research UNDER_RESEARCH (score=64)",
       "errors": []
     },
     {
-      "opp_id": "OPP-MB-BHP",
-      "ticker": "BHP",
+      "opp_id": "OPP-MB-BMY",
+      "ticker": "BMY",
       "status": "completed",
       "score": 55,
-      "reason": "FORCE re-research UNDER_RESEARCH (score=62)",
+      "reason": "FORCE re-research UNDER_RESEARCH (score=63)",
       "errors": []
     },
     {
-      "opp_id": "OPP-20261023-025",
-      "ticker": "BIIB",
+      "opp_id": "OPP-20261023-029",
+      "ticker": "BP",
       "status": "completed",
-      "score": 55,
+      "score": 53,
+      "reason": "FORCE re-research UNDER_RESEARCH (score=60)",
+      "errors": []
+    },
+    {
+      "opp_id": "OPP-MB-BP",
+      "ticker": "BP",
+      "status": "completed",
+      "score": 45,
       "reason": "FORCE re-research UNDER_RESEARCH (score=58)",
       "errors": []
     },
     {
-      "opp_id": "OPP-MB-BIIB",
-      "ticker": "BIIB",
+      "opp_id": "OPP-20261023-030",
+      "ticker": "BSBR",
+      "status": "quality_failed",
+      "score": 48,
+      "reason": "FORCE re-research UNDER_RESEARCH (score=60)",
+      "errors": [
+        "Scenario validation status: invalid_pending_revision"
+      ]
+    },
+    {
+      "opp_id": "OPP-20261023-031",
+      "ticker": "BX",
       "status": "completed",
-      "score": 43,
-      "reason": "FORCE re-research UNDER_RESEARCH (score=57)",
+      "score": 62,
+      "reason": "FORCE re-research UNDER_RESEARCH (score=60)",
       "errors": []
     },
     {
-      "opp_id": "OPP-20261023-026",
-      "ticker": "BKNG",
-      "status": "completed",
-      "score": 57,
-      "reason": "FORCE re-research UNDER_RESEARCH (score=64)",
-      "errors": []
-    },
-    {
-      "opp_id": "OPP-20261023-027",
-      "ticker": "BKR",
+      "opp_id": "OPP-MB-C",
+      "ticker": "C",
       "status": "completed",
       "score": 55,
-      "reason": "FORCE re-research UNDER_RESEARCH (score=57)",
-      "errors": []
-    },
-    {
-      "opp_id": "OPP-MULTIBAGGERS-BKR-0001",
-      "ticker": "BKR",
-      "status": "completed",
-      "score": 54,
-      "reason": "FORCE re-research UNDER_RESEARCH (score=55)",
+      "reason": "FORCE re-research UNDER_RESEARCH (score=54)",
       "errors": []
     }
   ],
@@ -62,15 +64,17 @@
   "assessments": [],
   "errors": [
     {
-      "ticker": "BHP",
-      "opp_id": "OPP-20261023-024",
-      "status": "ddd_failed",
-      "error": "Failed to parse JSON at line 147, column 3: Expecting ',' delimiter",
-      "errors": []
+      "ticker": "BSBR",
+      "opp_id": "OPP-20261023-030",
+      "status": "quality_failed",
+      "error": "Scenario validation status: invalid_pending_revision",
+      "errors": [
+        "Scenario validation status: invalid_pending_revision"
+      ]
     }
   ],
   "status": "failed",
-  "deferred_count": 148,
+  "deferred_count": 142,
   "quarantined_count": 17,
   "capacity_failure": null,
   "event_type": "monthly",
