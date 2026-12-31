@@ -1,168 +1,152 @@
 ## 1. Visión General de la Compañía
 
-Coeur Mining, Inc. (CDE) es un productor minero integrado que explora, desarrolla, extrae y procesa minerales para su venta. Sus productos principales son oro y plata; también produce zinc, plomo y otros metales. Entre sus clientes figuran refinerías y fundiciones. La cadena de valor abarca evaluación geológica, permisos y desarrollo de minas, extracción, trituración, procesamiento y venta de metales.
+Coeur Mining, Inc. (CDE) es una compañía minera dedicada a explorar, desarrollar y operar minas, con producción de oro, plata y metales asociados. La investigación disponible describe operaciones en Estados Unidos, Canadá y México, y un modelo integrado que abarca desde la extracción hasta el procesamiento del mineral. Sus productos se venden principalmente a refinadores y fundiciones. [AOIF, análisis del negocio; fecha no indicada]
 
-CDE opera en el sector minero, intensivo en capital y expuesto a los precios internacionales de los metales y a los costos de producción. La información disponible describe a la compañía como un productor con varios activos en Norteamérica, pero no incluye una lista verificada de minas, jurisdicciones ni su contribución individual.
+La compañía pertenece al sector de materiales y minería, intensivo en capital y expuesto a ciclos de precios de los metales. Entre las empresas relacionadas de la industria figuran [[AEM]], [[B]], [[BHP]], [[CX]], [[FCX]], [[HL]], [[NEM]] y [[SCCO]]. La información recibida no permite establecer una comparación cuantitativa directa con estas compañías.
 
-**Clasificación de la oportunidad:** cíclica. La generación de ingresos y caja depende, entre otros factores, de los precios del oro y la plata, la producción y los costos. No hay información suficiente para fundamentar una clasificación de *deep value* ni una valoración intrínseca rigurosa.  
-**Estado de la tesis:** activa, pero provisional y de baja convicción.  
-**Fuentes y alcance:** síntesis de los inputs DDD y AOIF proporcionados. DDD consigna observaciones financieras con fecha de periodo terminado el 30 de septiembre de 2026 y precio de cotización al 2 de diciembre de 2026; AOIF advierte que varias métricas no incluyen fuente, metodología o periodo verificables.
+**Alcance y calidad de la información:** esta entrada resume los outputs DDD y AOIF proporcionados. No se incluyeron enlaces, documentos primarios ni fechas para la mayoría de las métricas financieras. Por ello, las cifras y evaluaciones atribuidas a esos outputs deben tratarse como datos reportados por la investigación, no como hechos verificados de forma independiente.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-### Drivers de ingresos y caja
+La cadena de valor descrita es: exploración y desarrollo de yacimientos → permisos y construcción de minas → extracción → trituración y procesamiento → venta a refinadores o fundiciones. Los ingresos dependen principalmente de:
 
-Los principales factores económicos son:
+- Los precios realizados del oro y la plata.
+- El volumen producido y vendido.
+- En menor medida, el desempeño de los metales asociados, los costos de producción y la continuidad operativa.
 
-- Precios realizados del oro y la plata.
-- Volumen producido y recuperación metalúrgica.
-- Mezcla de metales y calidad de los activos.
-- Costos de energía, mano de obra, insumos, procesamiento y transporte.
-- Inversiones de desarrollo y sostenimiento, capital de trabajo y continuidad operativa.
+La cartera de minas en varias jurisdicciones norteamericanas y la exposición a más de un metal podrían diversificar parcialmente la producción. Sin embargo, los materiales recibidos no detallan el peso de cada mina o metal en ingresos, reservas ni flujo de caja, por lo que no se puede medir esa diversificación.
 
-La compañía vende a refinerías y fundiciones. Los datos disponibles no detallan ventas por metal, precios realizados, producción por activo ni estructura de contratos.
+**Moat y posición competitiva — evaluación preliminar:**
 
-### Moat y posición competitiva
+- AOIF califica el moat como **estrecho** y la posición competitiva como **retador**.
+- La ventaja potencial se atribuye a los activos mineros, permisos, infraestructura y experiencia operativa. La hipótesis de que los permisos y contratos *off-take* constituyen un moat moderado aparece en DDD, pero no viene acompañada de evidencia sobre contratos, duración, cobertura o condiciones.
+- Los largos plazos de exploración, permisos y desarrollo pueden limitar la entrada de nuevos proyectos. A la vez, la minería sigue siendo una industria cíclica e intensiva en capital; los activos existentes no eliminan los riesgos de agotamiento, costos o ejecución.
 
-La minería presenta barreras de entrada relacionadas con permisos, capital, geología e infraestructura. CDE podría beneficiarse de permisos existentes, activos en producción y experiencia operativa. Sin embargo, esas ventajas no eliminan la exposición a los ciclos de precios, los costos, la vida de las minas ni la necesidad de inversión continua.
-
-- **Amplitud del moat:** estrecha, según AOIF.
-- **Posición competitiva:** retador, según AOIF.
-- **Calidad del negocio:** regular, según DDD.
-- **Dinámica sectorial:** intensiva en capital, cíclica y sensible a precios internacionales, costos e interrupciones operativas.
-
-Como referencias del sector minero y de metales en la wiki, pueden ser relevantes [[AEM]], [[HL]], [[NEM]], [[B]], [[BHP]], [[FCX]] y [[SCCO]]. La información disponible no permite establecer comparaciones cuantitativas directas con estas compañías.
+**Conclusión:** la evidencia suministrada permite describir barreras operativas y regulatorias potenciales, pero no demuestra una ventaja competitiva duradera ni su magnitud. [[AEM]], [[HL]] y [[NEM]] son referencias del mismo sector para investigación comparativa, no comparables financieros validados en esta entrada.
 
 ## 3. Perfil Financiero
 
-Las métricas suministradas deben considerarse **no verificadas de forma independiente**. AOIF señala que faltan fuente, periodo o metodología para varias cifras; DDD también indica que la observación de FCF no contiene el desglose necesario para evaluar su sostenibilidad.
+Las cifras siguientes proceden de los outputs de investigación. No se proporcionaron períodos de referencia completos, estados financieros, fuentes originales ni metodologías de cálculo para validarlas.
 
-| Métrica | Valor observado | Periodo / alcance | Calidad de evidencia |
-|---|---:|---|---|
-| Crecimiento de ingresos TTM | 111,69% | TTM terminado el 30-09-2026, según DDD | Reportado por fuente seleccionada en DDD; sin desglose conciliable incluido |
-| FCF | 1.210.000.000 | TTM terminado el 30-09-2026, según DDD; moneda del proveedor | Observación de proveedor; no se aporta conciliación con estados financieros, capex ni capital de trabajo |
-| FCF yield | 0 | Periodo no especificado | Dato suministrado por AOIF; no validado y en tensión con la observación de FCF de DDD |
-| Margen operativo | 30,18% | Periodo y metodología no especificados | Dato suministrado por AOIF |
-| ROIC | 10,74% | Periodo y metodología no especificados | Dato suministrado por AOIF |
-| EV/EBITDA | 7,07× | Fecha y metodología no especificadas | Dato suministrado por AOIF |
-| PER | 15,84× | Fecha y metodología no especificadas | Dato suministrado por AOIF |
-| Cotización | USD 12,90 | 02-12-2026 | Observación indicada por DDD |
-| Objetivos de analistas | Rango observado: USD 16–27 | DDD, al 03-12-2026 | Referencia de consenso; no constituye valoración intrínseca |
+| Métrica reportada | Valor | Fuente y limitación |
+|---|---:|---|
+| Crecimiento de ingresos (TTM) | 111,69% | DDD y AOIF; AOIF señala que no se especifican el período comparativo ni el desglose que expliquen el crecimiento. |
+| Margen operativo | 30,18% | DDD y AOIF; no se incluyó conciliación con estados financieros. |
+| ROIC | 10,74% | AOIF; definición y período no indicados. |
+| Flujo de caja libre (TTM) | USD 1.210 millones | DDD; no se aportaron flujo operativo, capex ni conciliación para verificarlo. AOIF indica que no hay datos suficientes para evaluar conversión a FCF y reporta *FCF yield* de 0. |
+| PER | 14,34x | AOIF; fecha, precio de referencia y metodología no especificados. |
+| EV/EBITDA | 6,41x | AOIF; fecha y componentes de EV y EBITDA no especificados. |
+| Deuda neta y cobertura | No disponible | Pregunta abierta en DDD; AOIF tampoco aporta cifras. |
 
-AOIF califica la tendencia financiera como **mejorando**, pero la falta de datos primarios y de una conciliación impide confirmar la calidad de esa tendencia. En particular, el FCF yield de cero requiere aclaración antes de usarlo junto con el FCF absoluto reportado por DDD.
-
-| Elemento de balance | Situación con la información disponible |
-|---|---|
-| Deuda neta | No determinada |
-| Calendario de vencimientos | No disponible |
-| Liquidez disponible | No determinada |
-| Sensibilidad a tasas y divisas | No cuantificada |
-| Capex de sostenimiento y desarrollo | No desglosado |
-| Generación de caja por activo | No disponible |
+**Lectura financiera:** los márgenes y el crecimiento reportados sugerirían un período de resultados sólidos si las cifras se confirman. No obstante, la diferencia entre el FCF de USD 1.210 millones citado por DDD y la falta de datos de conversión a FCF/*FCF yield* señalada por AOIF impide tratar la generación de caja como verificada. Tampoco hay datos suficientes para evaluar liquidez, vencimientos, deuda neta, cobertura de intereses o necesidades de capital.
 
 ## 4. Management y Gobierno Corporativo
 
-La evidencia disponible no permite evaluar de forma concluyente la calidad del liderazgo, la asignación de capital a través del ciclo ni el alineamiento económico de la dirección.
+Los outputs no incluyen nombres de directivos o consejeros, composición del *board*, remuneración, participación accionaria de insiders ni indicadores de alineamiento. Por tanto, no es posible evaluar de forma independiente la calidad del liderazgo o el gobierno corporativo.
 
-- **Calidad de management:** regular, según AOIF y DDD.
-- **Asignación de capital:** neutral, según AOIF.
-- **Alineamiento de insiders:** débil, según AOIF; no se aporta la información subyacente para medirlo.
-- **Remuneración, participación accionaria y decisiones de capital:** sin datos suficientes.
-- **Composición e independencia del board:** no disponible.
+Hay una diferencia de evaluación entre los análisis:
 
-Estas calificaciones son señales preliminares, no conclusiones verificadas. Para evaluarlas se necesitan datos sobre tenencia accionaria de insiders, estructura de incentivos, adquisiciones y desinversiones, política de inversión y resultados de proyectos a lo largo del ciclo.
+- DDD plantea como inferencia que el management ha mantenido una generación consistente de *cash flow* y califica su desempeño como bueno.
+- AOIF califica la calidad del management como regular, la asignación de capital como neutral y el alineamiento de insiders como débil, indicando que no dispone de evidencia suficiente sobre historial de ejecución, remuneración o propiedad accionaria.
+
+Estas valoraciones son hipótesis de investigación, no conclusiones respaldadas aquí por registros de gestión o datos de propiedad. La evaluación debe permanecer **no resuelta** hasta revisar fuentes primarias y series históricas de resultados y asignación de capital.
 
 ## 5. Tesis de Inversión
 
-### Caso alcista
+### Caso alcista — hipótesis por verificar
 
-1. **Exposición a metales preciosos:** CDE puede beneficiarse de precios realizados favorables del oro y la plata, que elevarían ingresos y márgenes si la producción y los costos se mantienen bajo control.
-2. **Activos e infraestructura existentes:** permisos, infraestructura y experiencia operativa pueden constituir barreras de entrada y respaldar la continuidad de producción. La magnitud de esta ventaja no está cuantificada.
-3. **Indicadores financieros que justifican seguimiento:** DDD reporta crecimiento de ingresos TTM de 111,69% y FCF de 1.210.000.000 para el periodo terminado el 30-09-2026. Son señales potencialmente favorables, pero requieren verificación y conciliación.
-4. **Brecha respecto de referencias de analistas:** la cotización observada de USD 12,90 el 02-12-2026 está por debajo del rango de objetivos de USD 16–27 registrado por DDD al 03-12-2026. Esta diferencia es observable, pero por sí sola no prueba infravaloración ni un error de mercado aprovechable.
-5. **Catalizador informativo cercano:** resultados posteriores con desglose conciliable podrían aclarar la producción, los precios realizados, los costos, el capex y el capital de trabajo.
+1. **Exposición a metales preciosos y producción diversificada.** CDE participa en la producción de oro, plata y metales asociados, con operaciones descritas en Estados Unidos, Canadá y México. Una combinación de activos y metales podría reducir la dependencia de una sola mina o producto, pero no se proporcionó un desglose que permita comprobarlo. [AOIF, análisis del negocio; fecha no indicada]
+2. **Métricas operativas potencialmente sólidas.** DDD reporta un margen operativo de 30,18% y FCF TTM de USD 1.210 millones. Si ambas cifras se confirman y resultan sostenibles a través del ciclo, podrían respaldar una valoración mayor. La falta de conciliación financiera impide considerarlas evidencia concluyente. [DDD; fecha del escenario: 31-12-2026]
+3. **Posible mejora de visibilidad.** Una actualización verificable de reservas, vida de mina y planes de producción podría mejorar la estimación de flujos futuros. DDD asigna a este catalizador una probabilidad del 35%, sin explicar la metodología de probabilidad. [DDD; escenario fechado 31-12-2026]
+4. **Descuento frente a objetivos citados.** DDD indica un precio de referencia de USD 11,68 y un rango de objetivos de USD 16–27, pero no identifica autores, fechas ni metodología de esos objetivos. La diferencia no basta por sí sola para concluir que la acción está infravalorada.
 
-La opinión de infravaloración de DDD es **provisional y de baja convicción**. AOIF considera insuficiente el margen de seguridad con los datos disponibles y señala que no puede determinarse el valor intrínseco con rigor.
+**Síntesis:** la tesis favorable depende de confirmar la generación de caja, la persistencia de márgenes y la calidad/duración de las reservas. La etiqueta de “compounder castigado” y la opinión “infravalorado” son clasificaciones de DDD; AOIF, en cambio, considera insuficiente el margen de seguridad y señala que no puede determinar el valor intrínseco con los datos disponibles.
 
 ## 6. Riesgos y Contra-Tesis
 
 ### Riesgos principales
 
-| Riesgo | Impacto | Probabilidad indicada |
+| Riesgo | Evaluación reportada | Posible efecto |
 |---|---|---|
-| Descenso de los precios del oro o la plata, o menores precios realizados | Alto | Alta en DDD; media en AOIF |
-| Aumento de energía, mano de obra, insumos, procesamiento o transporte | Alto | Alta en DDD |
-| Interrupciones operativas, menor producción o recuperación | Alto | Media en AOIF |
-| Capex de sostenimiento o desarrollo que reduzca la caja disponible | Relevante, sin cuantificar | No determinada |
-| Riesgos de seguridad, agua, energía, relaves, emisiones, biodiversidad y permisos | Materiales para la operación minera | No cuantificada |
-| Vida de mina, reservas y planes de producción insuficientemente documentados | Puede reducir la visibilidad de flujos futuros | No determinada |
+| Caída de los precios del oro y la plata | Alto impacto; probabilidad alta según DDD. AOIF lo clasifica de alto impacto y probabilidad media. | Menores ingresos, márgenes y flujo de caja. |
+| Agotamiento de reservas sin reposición | Alto impacto y probabilidad media según DDD. | Reducción de vida de mina y de flujos futuros. |
+| Interrupciones y ejecución operativa | Alto impacto y probabilidad media según AOIF. Incluye menores leyes o recuperaciones, sobrecostos, fallas de equipos e incidentes de seguridad. | Menor producción, mayores costos o interrupciones. |
+| Riesgos ESG y regulatorios | DDD los califica como de riesgo medio, pero señala que la información disponible es incompleta. | Costos, retrasos, restricciones de permisos o afectación de relaciones comunitarias. |
+| Capital y apalancamiento | Sin evaluación concluyente por falta de datos de deuda neta, vencimientos y cobertura. | Un nivel elevado de deuda podría amplificar el impacto de una caída de precios o de la producción. |
 
 ### Contra-tesis
 
-El mercado podría estar descontando una normalización de los precios de los metales, el aumento de costos, mayores necesidades de capex de sostenimiento o riesgos operativos y de vida de mina. La brecha entre la cotización y los objetivos de analistas no descarta estas explicaciones.
+El crecimiento y la rentabilidad reportados podrían responder a precios favorables de los metales o a cambios de volumen no sostenibles. Si los costos aumentan, las minas enfrentan problemas operativos o las reservas no se reponen, el valor económico podría ser inferior al sugerido por los objetivos citados por DDD. La ausencia de datos conciliados de FCF, deuda neta y reservas hace prematuro concluir que el riesgo esté adecuadamente reflejado en el precio.
 
-### Triggers de falsación o revisión negativa
+### Triggers de falsación de la tesis alcista
 
-- Resultados que muestren deterioro sostenido de producción, recuperación o precios realizados.
-- Costos unitarios crecientes que no puedan compensarse con mejores precios o productividad.
-- FCF débil o negativo después de capex y capital de trabajo, una vez conciliadas las cifras.
-- Mayor deuda, vencimientos próximos o liquidez insuficiente.
-- Revisión adversa de reservas, vida de mina o planes de producción.
-- Evidencia de problemas operativos, ambientales, de seguridad o de permisos que afecten la continuidad de activos.
-
-DDD no identifica evidencia suministrada que demuestre pérdida del moat, destrucción de capital por la dirección o final estructural de la tesis; la ausencia de esa evidencia no equivale a descartar dichos riesgos.
+- Resultados publicados que no concilien producción, precios realizados, costos, capex y capital de trabajo, o que muestren deterioro persistente de márgenes.
+- FCF materialmente inferior a los USD 1.210 millones reportados por DDD, una vez verificada la definición y el período.
+- Actualización de reservas que no sostenga la vida de mina o el plan de producción.
+- Evidencia de aumento relevante de deuda, deterioro de coberturas o necesidades de financiación no consideradas en la tesis.
+- Interrupciones, sobrecostos o deterioro de leyes y recuperaciones que impidan alcanzar el plan operativo.
 
 ## 7. Catalizadores y Timeline
 
-Las fechas siguientes son horizontes de seguimiento, no fechas confirmadas de publicación.
+Las fechas y probabilidades de esta sección reflejan el output DDD con fecha de escenario 31-12-2026; no se proporcionó un calendario corporativo que confirme las fechas.
 
-| Horizonte esperado | Evento o catalizador | Impacto potencial | Probabilidad indicada | Qué verificar |
-|---|---|---|---:|---|
-| Corto plazo; fecha concreta no aportada | Resultados posteriores con conciliación de producción, precios realizados, costos unitarios, capex y capital de trabajo | Alto | 55% | Coherencia entre producción, ingresos, márgenes y generación de caja |
-| Medio plazo; fecha concreta no aportada | Actualización verificable de reservas, vida de mina y planes de producción | Medio | 35% | Reservas por activo, supuestos utilizados y efecto sobre los flujos futuros |
+| Evento | Fecha esperada / horizonte | Probabilidad reportada | Impacto potencial | Estado y limitaciones |
+|---|---|---:|---|---|
+| Publicación de resultados de Q1 2027, con desglose de producción, precios realizados, costos, capex y capital de trabajo | Corto plazo; Q1 2027 | 55% | Alto | Catalizador vigente según DDD. La probabilidad no tiene metodología indicada. |
+| Actualización verificable de reservas, vida de mina y planes de producción | Medio plazo; sin fecha concreta | 35% | Medio | Catalizador vigente según DDD. No se identifica una fecha anunciada por la compañía. |
 
-Las probabilidades son estimaciones del análisis DDD, no probabilidades estadísticas verificadas. DDD ajustó la probabilidad del primer catalizador de 45% a 55% tras observar el FCF TTM, pero señala que esa observación no incluye el desglose requerido. La probabilidad del segundo bajó de 40% a 35% al no aportarse una actualización de reservas o planes por activo.
+La publicación de resultados sería especialmente útil para comprobar si las métricas financieras reportadas se sostienen. La actualización de reservas podría aportar información sobre la duración de los activos y la reposición de producción. Ambos catalizadores son compartidos con los riesgos típicos de productores del sector, como [[AEM]], [[HL]] y [[NEM]], aunque los impactos específicos dependen de la cartera de cada compañía.
 
 ## 8. Marco de Valoración
 
-### Metodología apropiada
+**Enfoque apropiado:** valoración por escenarios de flujos de caja y activos mineros, complementada por múltiplos de EV/EBITDA y comparación con productores del sector. Para una compañía minera cíclica, una estimación de valor debería explicitar supuestos de precios de metales, producción, costos, capex, impuestos, vida de mina, reservas y deuda neta. Los datos disponibles no permiten construir una valoración intrínseca fiable.
 
-Para un productor minero cíclico, la valoración debería combinar:
+### Datos de valoración reportados
 
-- Flujos de caja normalizados a través del ciclo, con supuestos explícitos de precios realizados, producción, costos, impuestos y capex.
-- Evaluación por activo que incorpore reservas, vida de mina, inversiones requeridas y riesgos operativos.
-- Valor empresarial en relación con EBITDA normalizado como referencia comparativa, no como sustituto de un análisis de ciclo y balance.
-- Escenarios de sensibilidad a precios del oro y la plata, costos, producción, capex y tipo de cambio.
-
-No es posible estimar un valor intrínseco robusto con los inputs actuales: faltan estados financieros primarios conciliados, deuda neta, liquidez, calendario de vencimientos, flujos de caja y capex por activo, reservas verificables y supuestos de largo plazo.
-
-### Referencias disponibles y limitaciones
-
-| Referencia | Dato | Limitación |
+| Elemento | Dato | Interpretación y limitación |
 |---|---:|---|
-| Cotización | USD 12,90 al 02-12-2026 | Observación puntual |
-| Rango de objetivos de analistas | USD 16–27 al 03-12-2026 | No equivale a valor intrínseco; no se aporta metodología |
-| EV/EBITDA | 7,07× | Dato AOIF sin fecha ni metodología verificables |
-| PER | 15,84× | Dato AOIF sin fecha ni metodología verificables |
-| FCF yield | 0 | Dato AOIF no conciliado con el FCF reportado por DDD |
-| Escenarios DDD a 12 meses | Bajista: USD 16; alcista: USD 27, para el 03-12-2027 | Anclados a extremos del rango de objetivos observados; no son una valoración independiente |
+| Precio de referencia citado por DDD | USD 11,68 | Fecha exacta del precio no indicada. |
+| Rango de objetivos citado por DDD | USD 16–27 | No se identifican fuentes, fechas ni supuestos. |
+| PER | 14,34x | Reportado por AOIF; falta fecha y metodología. |
+| EV/EBITDA | 6,41x | Reportado por AOIF; falta fecha y componentes de cálculo. |
+| *FCF yield* | 0 | Reportado por AOIF; metodología no indicada y en tensión con el FCF TTM de USD 1.210 millones reportado por DDD. |
 
-La diferencia entre USD 12,90 y los objetivos de analistas no basta para concluir que existe un error de valoración. DDD clasifica esta conclusión como **incierta**. La sensibilidad no puede cuantificarse responsablemente sin supuestos de producción, precios, costos, capex y balance verificables.
+### Escenarios disponibles
+
+DDD presenta escenarios con horizonte al 31-12-2027, calculados desde una fecha de referencia del 31-12-2026:
+
+| Escenario | Precio objetivo | Racional resumido por DDD |
+|---|---:|---|
+| Bajista | USD 12 | Los precios de los metales permanecen cerca del nivel actual o retroceden y se comprimen los márgenes. |
+| Alcista | USD 27 | Se confirma la generación de caja, se mantienen márgenes cercanos al 30% y una actualización de reservas mejora la visibilidad. |
+
+Estos escenarios son **salidas de investigación**, no estimaciones independientes validadas. El escenario bajista no incorpora en la información recibida un conjunto cuantificado de supuestos; el alcista depende de confirmar métricas financieras y operativas.
+
+### Sensibilidades que deben modelarse
+
+- Precio realizado del oro y la plata, por separado.
+- Volumen de producción, leyes y tasas de recuperación.
+- Costos unitarios, inflación de insumos y capex de sostenimiento y crecimiento.
+- Vida de mina, reservas y ritmo de reposición.
+- Deuda neta, intereses, vencimientos y número de acciones diluidas.
+- Tipo de cambio y obligaciones fiscales por jurisdicción, si resultan materiales.
+
+Hasta contar con esos datos, el margen de seguridad se considera **no demostrado**; AOIF lo clasifica como insuficiente y señala que el valor intrínseco no puede determinarse.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Qué reportan los estados financieros y resultados trimestrales primarios sobre ingresos, producción, precios realizados, costos, capex y capital de trabajo?
-2. ¿Cómo se concilia el FCF de 1.210.000.000 reportado por DDD con el FCF yield de cero indicado por AOIF? ¿Cuál es la moneda, metodología y periodo de cada dato?
-3. ¿Cuál es la deuda neta, la liquidez disponible, el calendario de vencimientos y la sensibilidad a tasas y divisas?
-4. ¿Qué minas y jurisdicciones componen la cartera, y qué proporción de producción, reservas y caja aporta cada activo?
-5. ¿Cuáles son las reservas, recursos, vida de mina y planes de producción vigentes por activo?
-6. ¿Qué costos unitarios y necesidades de capex de sostenimiento y desarrollo se esperan por mina?
-7. ¿Qué supuestos respaldan el crecimiento de ingresos TTM de 111,69%, el margen operativo de 30,18% y el ROIC de 10,74%?
-8. ¿Qué fuentes, fechas y metodologías respaldan el EV/EBITDA de 7,07×, el PER de 15,84× y el FCF yield de cero?
-9. ¿Cuál es la propiedad accionaria de insiders, cómo se estructura su remuneración y qué evidencia existe sobre decisiones de asignación de capital?
-10. ¿Qué exposición cuantificada tiene CDE a riesgos de seguridad, agua, relaves, energía, emisiones, biodiversidad y permisos?
-11. ¿Qué supuestos, cobertura y dispersión sustentan el rango de objetivos de analistas de USD 16–27 observado por DDD al 03-12-2026?
-12. ¿Qué escenarios de precios de metales, costos, producción y capex harían que la tesis cíclica o la hipótesis de infravaloración dejara de ser válida?
+1. **Deuda y liquidez:** ¿Cuál es la deuda neta actual, su calendario de vencimientos, costo de financiación y cobertura de intereses?
+2. **Reservas y vida de mina:** ¿Cuáles son las reservas probadas y probables y los recursos medidos e indicados por activo? ¿Cuál es la vida de mina bajo supuestos explícitos de precio?
+3. **Conciliación financiera:** ¿Qué período, fuente y definición corresponden al FCF TTM de USD 1.210 millones y al margen operativo de 30,18%? ¿Cómo se relacionan con el *FCF yield* de 0 reportado por AOIF?
+4. **Crecimiento de ingresos:** ¿Cuál es el período comparativo del 111,69% reportado y qué proporción se explica por precios, volumen, adquisiciones u otros factores?
+5. **Producción y costos:** ¿Cuáles son la producción por mina y metal, los precios realizados, los costos unitarios, las recuperaciones y el capex de cada período?
+6. **Valoración:** ¿A qué fecha corresponden el precio de USD 11,68 y los múltiplos? ¿Qué supuestos sustentan el rango de objetivos de USD 16–27 y los escenarios de USD 12 y USD 27?
+7. **Management y gobierno:** ¿Cuál es el historial de cumplimiento de planes, el esquema de remuneración, la propiedad de insiders y la composición e independencia del *board*?
+8. **Contratos y moat:** ¿Existen contratos *off-take* relevantes? ¿Cuál es su duración y qué proporción de producción cubren? ¿Qué evidencia permite distinguir ventajas sostenibles de características habituales del sector?
+9. **ESG y permisos:** ¿Qué riesgos específicos existen por mina en materia de agua, relaves, seguridad, comunidades, rehabilitación y permisos?
+10. **Comparación sectorial:** ¿Cómo se compara CDE con [[AEM]], [[HL]] y [[NEM]] en costos, reservas, apalancamiento, duración de activos y sensibilidad a los precios de metales?
+
+**Estado de la tesis:** activa como hipótesis de investigación, pero pendiente de verificación financiera, operativa y de reservas. Las divergencias entre DDD y AOIF sobre FCF, management y valoración deben resolverse antes de adoptar una conclusión firme.
 
 ---
 

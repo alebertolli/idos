@@ -1,84 +1,91 @@
 # IDOS DDD Research Digest
 
-_Generado: 2026-12-31 17:59 AR _
+_Generado: 2026-12-31 18:20 AR _
 
 ## Resumen
 
-- 🟢 **Oportunidades procesadas:** 7
-- ✅ **Assessment completados:** 7
+- 🟢 **Oportunidades procesadas:** 8
+- ✅ **Assessment completados:** 8
 - 🔖 **Approved:** 0
 - 🔴 **Errores:** 0
-- 📊 **Total encontradas:** 7
+- 📊 **Total encontradas:** 8
 
 ### STEP 2 - Research (DDD + AOIF + Hypothesis)
 
-- ✅ **CAAP** (OPP-20261023-032): score=78, class=?
-- ✅ **CAAP** (OPP-MB-CAAP): score=50, class=?
-- ✅ **CAH** (OPP-20261023-033): score=58, class=?
-- ✅ **CAH** (OPP-MB-CAH): score=55, class=?
-- ✅ **CAR** (OPP-20261023-034): score=47, class=?
-- ✅ **CAT** (OPP-20261023-035): score=62, class=?
-- ✅ **CCL** (OPP-20261023-036): score=56, class=?
+- ✅ **CDE** (OPP-20261023-037): score=78, class=?
+- ✅ **CEG** (OPP-20261023-038): score=52, class=?
+- ✅ **CL** (OPP-20261023-039): score=59, class=?
+- ✅ **CLS** (OPP-20261023-040): score=58, class=?
+- ✅ **COP** (OPP-20261023-041): score=56, class=?
+- ✅ **COP** (OPP-MB-COP): score=48, class=?
+- ✅ **CRM** (OPP-20261023-001): score=58, class=?
+- ✅ **CRWD** (OPP-MB-CRWD): score=56, class=?
 
 ### STEP 3-7 - Assessment Pipeline
 
-- ⚠️ **CAAP**
-  - Opp: [OPP-20261023-032]
-  - Conviction: 62/100 | Rec: BLOCKED
-  - Scores: Business: 67 | Valuation: 60 | Recovery: 59 | Risk: 70 | Portfolio: 50
+- ⚠️ **CDE**
+  - Opp: [OPP-20261023-037]
+  - Conviction: 64/100 | Rec: BLOCKED
+  - Scores: Business: 66 | Valuation: 60 | Recovery: 60 | Risk: 80 | Portfolio: 50
   - Rules BLOCKED:
-    - 🚫 RULE-001: Business quality: 67/70
+    - 🚫 RULE-001: Business quality: 66/70
+    - 🚫 RULE-005: Conviction: 64/65
+    - 🚫 RULE-008: Asimetría provisional; autorización bloqueada: Bear debe mostrar downside y Bull upside frente al precio actual
+- ⚠️ **CEG**
+  - Opp: [OPP-20261023-038]
+  - Conviction: 58/100 | Rec: BLOCKED
+  - Scores: Business: 62 | Valuation: 50 | Recovery: 56 | Risk: 70 | Portfolio: 50
+  - Rules BLOCKED:
+    - 🚫 RULE-001: Business quality: 62/70
+    - 🚫 RULE-005: Conviction: 58/65
+- ⚠️ **CL**
+  - Opp: [OPP-20261023-039]
+  - Conviction: 61/100 | Rec: BLOCKED
+  - Scores: Business: 64 | Valuation: 60 | Recovery: 56 | Risk: 70 | Portfolio: 50
+  - Rules BLOCKED:
+    - 🚫 RULE-001: Business quality: 64/70
+    - 🚫 RULE-005: Conviction: 61/65
+    - 🚫 RULE-008: B/R 3.0:1 ❌ (Bull +19.1% / Bear -6.4%)
+- ⚠️ **CLS**
+  - Opp: [OPP-20261023-040]
+  - Conviction: 62/100 | Rec: BLOCKED
+  - Scores: Business: 68 | Valuation: 50 | Recovery: 62 | Risk: 80 | Portfolio: 50
+  - Rules BLOCKED:
+    - 🚫 RULE-001: Business quality: 68/70
     - 🚫 RULE-005: Conviction: 62/65
     - 🚫 RULE-008: Asimetría provisional; autorización bloqueada: Bear debe mostrar downside y Bull upside frente al precio actual
-- ⚠️ **CAAP**
-  - Opp: [OPP-MB-CAAP]
-  - Conviction: 62/100 | Rec: BLOCKED
-  - Scores: Business: 67 | Valuation: 60 | Recovery: 56 | Risk: 70 | Portfolio: 50
+- ⚠️ **COP**
+  - Opp: [OPP-20261023-041]
+  - Conviction: 61/100 | Rec: BLOCKED
+  - Scores: Business: 62 | Valuation: 60 | Recovery: 59 | Risk: 70 | Portfolio: 50
   - Rules BLOCKED:
-    - 🚫 RULE-001: Business quality: 67/70
-    - 🚫 RULE-005: Conviction: 62/65
-    - 🚫 RULE-008: Asimetría provisional; autorización bloqueada: Bear debe mostrar downside y Bull upside frente al precio actual
-- ⚠️ **CAH**
-  - Opp: [OPP-20261023-033]
-  - Conviction: 56/100 | Rec: BLOCKED
-  - Scores: Business: 51 | Valuation: 60 | Recovery: 53 | Risk: 70 | Portfolio: 50
+    - 🚫 RULE-001: Business quality: 62/70
+    - 🚫 RULE-005: Conviction: 61/65
+    - 🚫 RULE-008: B/R 2.6:1 ❌ (Bull +32.7% / Bear -12.5%)
+- ⚠️ **COP**
+  - Opp: [OPP-MB-COP]
+  - Conviction: 59/100 | Rec: BLOCKED
+  - Scores: Business: 62 | Valuation: 60 | Recovery: 52 | Risk: 70 | Portfolio: 50
   - Rules BLOCKED:
-    - 🚫 RULE-001: Business quality: 51/70
-    - 🚫 RULE-005: Conviction: 56/65
-    - 🚫 RULE-008: B/R 2.3:1 ❌ (Bull +17.4% / Bear -7.5%)
-- ⚠️ **CAH**
-  - Opp: [OPP-MB-CAH]
-  - Conviction: 56/100 | Rec: BLOCKED
-  - Scores: Business: 51 | Valuation: 60 | Recovery: 50 | Risk: 70 | Portfolio: 50
+    - 🚫 RULE-001: Business quality: 62/70
+    - 🚫 RULE-005: Conviction: 59/65
+    - 🚫 RULE-008: B/R 2.6:1 ❌ (Bull +32.7% / Bear -12.5%)
+- ⚠️ **CRM**
+  - Opp: [OPP-20261023-001]
+  - Conviction: 59/100 | Rec: BLOCKED
+  - Scores: Business: 58 | Valuation: 60 | Recovery: 57 | Risk: 70 | Portfolio: 50
   - Rules BLOCKED:
-    - 🚫 RULE-001: Business quality: 51/70
-    - 🚫 RULE-005: Conviction: 56/65
-    - 🚫 RULE-008: B/R 2.3:1 ❌ (Bull +17.4% / Bear -7.5%)
-- ⚠️ **CAR**
-  - Opp: [OPP-20261023-034]
-  - Conviction: 54/100 | Rec: BLOCKED
-  - Scores: Business: 40 | Valuation: 60 | Recovery: 60 | Risk: 70 | Portfolio: 50
+    - 🚫 RULE-001: Business quality: 58/70
+    - 🚫 RULE-005: Conviction: 59/65
+- ⚠️ **CRWD**
+  - Opp: [OPP-MB-CRWD]
+  - Conviction: 51/100 | Rec: BLOCKED
+  - Scores: Business: 40 | Valuation: 50 | Recovery: 49 | Risk: 80 | Portfolio: 50
   - Rules BLOCKED:
     - 🚫 RULE-001: Business quality: 40/70
-    - 🚫 RULE-005: Conviction: 54/65
-    - 🚫 RULE-008: Asimetría provisional; autorización bloqueada: Bear debe mostrar downside y Bull upside frente al precio actual
-- ⚠️ **CAT**
-  - Opp: [OPP-20261023-035]
-  - Conviction: 62/100 | Rec: BLOCKED
-  - Scores: Business: 67 | Valuation: 50 | Recovery: 60 | Risk: 80 | Portfolio: 50
-  - Rules BLOCKED:
-    - 🚫 RULE-001: Business quality: 67/70
-    - 🚫 RULE-005: Conviction: 62/65
-    - 🚫 RULE-008: Asimetría provisional; autorización bloqueada: Bear debe mostrar downside y Bull upside frente al precio actual
-- ⚠️ **CCL**
-  - Opp: [OPP-20261023-036]
-  - Conviction: 58/100 | Rec: BLOCKED
-  - Scores: Business: 54 | Valuation: 60 | Recovery: 56 | Risk: 70 | Portfolio: 50
-  - Rules BLOCKED:
-    - 🚫 RULE-001: Business quality: 54/70
-    - 🚫 RULE-005: Conviction: 58/65
-    - 🚫 RULE-008: B/R 2.7:1 ❌ (Bull +55.1% / Bear -20.7%)
-    - 🚫 RULE-010: periodo financiero no reconciliado en métricas core: revenue_growth_pct
+    - 🚫 RULE-003: Rerating: 49/50
+    - 🚫 RULE-005: Conviction: 51/65
+    - 🚫 RULE-008: B/R 0.5:1 ❌ (Bull +18.7% / Bear -35.5%)
 
 ---
 
