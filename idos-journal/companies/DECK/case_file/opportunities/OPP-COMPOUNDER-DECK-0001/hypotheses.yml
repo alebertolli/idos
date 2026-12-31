@@ -1,154 +1,189 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Los ingresos netos consolidados del ejercicio fiscal 2027 crecen menos
-      del 6% interanual.
+  - condition: Los ingresos netos de cualquiera de los ejercicios fiscales 2027 o
+      2028 son iguales o inferiores a los del ejercicio fiscal precedente.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Las ventas de HOKA del ejercicio fiscal 2027 crecen menos del 10% interanual.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La compañía deja de divulgar datos comparables por marca y la información
-      disponible no permite verificar la predicción.
+  - condition: El crecimiento anual compuesto de ingresos entre los ejercicios fiscales
+      2026 y 2028 es inferior al 5%.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Los ingresos netos consolidados del ejercicio fiscal 2027 crecen menos del 6%
-    interanual.
-  - Las ventas de HOKA del ejercicio fiscal 2027 crecen menos del 10% interanual.
-  - La compañía deja de divulgar datos comparables por marca y la información disponible
-    no permite verificar la predicción.
+  - Los ingresos netos de cualquiera de los ejercicios fiscales 2027 o 2028 son iguales
+    o inferiores a los del ejercicio fiscal precedente.
+  - El crecimiento anual compuesto de ingresos entre los ejercicios fiscales 2026
+    y 2028 es inferior al 5%.
   horizon: medio
   id: H1-OPP-COMPOUNDER-DECK-0001
   opportunity_id: OPP-COMPOUNDER-DECK-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-06-30'
-    expected: 6.0
+    deadline: '2028-06-30'
+    expected: 5.0
     met: null
-    metric: Crecimiento interanual de ingresos netos consolidados
-    prediction: En los resultados del ejercicio fiscal 2027, los ingresos netos consolidados
-      crecerán al menos un 6% interanual y las ventas de HOKA al menos un 10% interanual,
-      según las cifras reportadas por la compañía.
-    unit: '%'
-  priority: critical
+    metric: Crecimiento anual compuesto de ingresos netos, ejercicios fiscales 2026-2028
+    prediction: Los ingresos netos de cada uno de los ejercicios fiscales terminados
+      en 2027 y 2028 superarán los del ejercicio fiscal inmediatamente anterior; además,
+      el crecimiento anual compuesto de ingresos entre los ejercicios fiscales 2026
+      y 2028 será de al menos 5%.
+    unit: porcentaje mínimo
+  priority: important
   probability: 0.5
-  rationale: La diferenciación de marca y la distribución pueden sostener la demanda
-    incluso si el crecimiento se modera. HOKA y UGG son fuentes relevantes de crecimiento,
-    pero la información disponible no permite confirmar la trayectoria reciente por
-    marca; por eso esta hipótesis exige verificarla en los resultados publicados.
-  review_trigger: Dejar de creerla si los resultados del ejercicio fiscal 2027 publicados
-    antes del 2027-06-30 muestran crecimiento consolidado inferior al 6% o crecimiento
-    de HOKA inferior al 10%.
+  rationale: Una cartera de marcas diferenciadas y la expansión geográfica o de categorías
+    pueden sostener ventas; en sentido contrario, la moda, la competencia y el gasto
+    discrecional pueden limitar el crecimiento. El contexto disponible no aporta datos
+    suficientes para confirmar cuál mecanismo prevalecerá.
+  review_trigger: Dejar de creerla si la presentación anual correspondiente al ejercicio
+    fiscal 2027 informa una caída interanual de ingresos netos; esa publicación sería
+    la primera señal concreta de incumplimiento.
   secondary_hypotheses: []
-  statement: Deckers mantendrá crecimiento de ventas impulsado por sus marcas principales
-    durante el ejercicio fiscal 2027.
+  statement: Deckers mantendrá crecimiento de ingresos positivo durante los dos ejercicios
+    fiscales completos posteriores a la fecha de corte, aunque el crecimiento podría
+    moderarse respecto de periodos anteriores.
   status: ACTIVE
   ticker: DECK
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El margen operativo del ejercicio fiscal 2027 es inferior al 20%.
+  - condition: El FCF del ejercicio fiscal 2028 es negativo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El flujo de caja libre del ejercicio fiscal 2027 representa menos del
-      80% de la utilidad neta.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La conversión de caja se sostiene únicamente por una reducción no recurrente
-      del capital circulante o por aplazar pagos a proveedores.
+  - condition: El margen de FCF del ejercicio fiscal 2028 es inferior al 10%.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen operativo del ejercicio fiscal 2027 es inferior al 20%.
-  - El flujo de caja libre del ejercicio fiscal 2027 representa menos del 80% de la
-    utilidad neta.
-  - La conversión de caja se sostiene únicamente por una reducción no recurrente del
-    capital circulante o por aplazar pagos a proveedores.
+  - El FCF del ejercicio fiscal 2028 es negativo.
+  - El margen de FCF del ejercicio fiscal 2028 es inferior al 10%.
   horizon: medio
   id: H2-OPP-COMPOUNDER-DECK-0001
   opportunity_id: OPP-COMPOUNDER-DECK-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-06-30'
-    expected: 20.0
+    deadline: '2028-06-30'
+    expected: 10.0
     met: null
-    metric: Margen operativo del ejercicio fiscal 2027
-    prediction: En el ejercicio fiscal 2027, el margen operativo será de al menos
-      el 20% y el flujo de caja libre —flujo de caja operativo menos compras de propiedad
-      y equipo— será al menos el 80% de la utilidad neta.
-    unit: '%'
+    metric: Margen de FCF del ejercicio fiscal 2028
+    prediction: En el ejercicio fiscal terminado en 2028, el flujo de caja libre —flujo
+      de efectivo operativo menos adquisiciones de propiedad y equipo— será igual
+      o superior al 10% de los ingresos netos del mismo ejercicio.
+    unit: porcentaje mínimo de ingresos netos
   priority: critical
   probability: 0.5
-  rationale: La evidencia disponible indica que el margen operativo y el flujo de
-    caja libre han sido favorables, pero no basta para establecer su tendencia ni
-    la calidad de la conversión de caja. La disciplina de costes y una gestión eficaz
-    del capital circulante serían los mecanismos necesarios para sostenerlos.
-  review_trigger: Dejar de creerla cuando los resultados anuales del ejercicio fiscal
-    2027 publicados antes del 2027-06-30 incumplan cualquiera de los umbrales de margen
-    o conversión de caja, o atribuyan la conversión a factores claramente no recurrentes.
+  rationale: El FCF TTM reportado y los márgenes disponibles son señales favorables,
+    pero no demuestran por sí solos que la conversión de caja sea sostenible. La rentabilidad
+    puede deteriorarse por menores ventas, presión promocional, costos o mayores necesidades
+    de capital de trabajo.
+  review_trigger: Dejar de creerla si los resultados anuales del ejercicio fiscal
+    2027 muestran un margen de FCF inferior al 7%; ese resultado indicaría un deterioro
+    sustancial antes de la fecha objetivo.
   secondary_hypotheses:
   - H1-OPP-COMPOUNDER-DECK-0001
-  statement: Deckers conservará una rentabilidad operativa elevada y convertirá una
-    proporción sustancial de sus ganancias en flujo de caja libre.
+  statement: Deckers conservará una conversión significativa de ingresos en flujo
+    de caja libre, con un margen de FCF de al menos 10% en el ejercicio fiscal 2028.
   status: ACTIVE
   ticker: DECK
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de DECK menos la rentabilidad total del S&P 500
-      durante el periodo definido es inferior a 5 puntos porcentuales.
+  - condition: La razón entre EV/FCF de DECK y EV/FCF del S&P 500 supera 1,25 en la
+      fecha objetivo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La comparación no puede calcularse con precios y dividendos ajustados
-      comparables para ambas inversiones.
+  - condition: No puede calcularse un FCF TTM positivo y comparable para DECK en la
+      fecha objetivo; esto invalida la predicción operativa y se registrará como resultado
+      no confirmatorio, no como prueba de valoración favorable.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de DECK menos la rentabilidad total del S&P 500 durante
-    el periodo definido es inferior a 5 puntos porcentuales.
-  - La comparación no puede calcularse con precios y dividendos ajustados comparables
-    para ambas inversiones.
+  - La razón entre EV/FCF de DECK y EV/FCF del S&P 500 supera 1,25 en la fecha objetivo.
+  - No puede calcularse un FCF TTM positivo y comparable para DECK en la fecha objetivo;
+    esto invalida la predicción operativa y se registrará como resultado no confirmatorio,
+    no como prueba de valoración favorable.
   horizon: medio
   id: H3-OPP-COMPOUNDER-DECK-0001
   opportunity_id: OPP-COMPOUNDER-DECK-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
-    expected: 5.0
+    deadline: '2028-12-31'
+    expected: 1.25
     met: null
-    metric: Rentabilidad total relativa de DECK frente al S&P 500
-    prediction: Entre el cierre del mercado del 2026-12-02 y el cierre del 2027-12-02,
-      la rentabilidad total de DECK, incluidos dividendos reinvertidos, superará en
-      al menos 5 puntos porcentuales la rentabilidad total del S&P 500.
-    unit: puntos porcentuales
+    metric: EV/FCF de DECK dividido por EV/FCF del S&P 500
+    prediction: Al 31 de diciembre de 2028, la razón entre el múltiplo EV/FCF de DECK
+      y el múltiplo EV/FCF del S&P 500 será igual o inferior a 1,25. Para ambos se
+      utilizará capitalización y deuda neta disponibles en esa fecha divididas por
+      el FCF de los últimos doce meses, calculado con la misma definición.
+    unit: máximo
+  priority: informational
+  probability: 0.5
+  rationale: La falta de datos completos de valoración impide concluir si la acción
+    está barata o cara a la fecha de corte. Una comparación futura basada en métricas
+    de caja permite poner a prueba si el mercado mantiene una prima elevada; el resultado
+    dependerá tanto de las expectativas de crecimiento como del precio de la acción.
+  review_trigger: Dejar de creerla si, en dos cierres trimestrales consecutivos anteriores
+    al 31 de diciembre de 2028, la razón calculada con datos públicos supera 1,50
+    y el FCF TTM de DECK es positivo.
+  secondary_hypotheses:
+  - H2-OPP-COMPOUNDER-DECK-0001
+  statement: La valoración relativa de DECK no sostendrá una prima extrema frente
+    al mercado si el crecimiento y la caja se normalizan.
+  status: ACTIVE
+  ticker: DECK
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: Las ventas internacionales del ejercicio fiscal 2028 son iguales o
+      inferiores a las del ejercicio fiscal 2026.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La compañía deja de divulgar cifras geográficas comparables y no es
+      posible verificar el umbral con información pública.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - Las ventas internacionales del ejercicio fiscal 2028 son iguales o inferiores
+    a las del ejercicio fiscal 2026.
+  - La compañía deja de divulgar cifras geográficas comparables y no es posible verificar
+    el umbral con información pública.
+  horizon: medio
+  id: H4-OPP-COMPOUNDER-DECK-0001
+  opportunity_id: OPP-COMPOUNDER-DECK-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-06-30'
+    expected: 10.0
+    met: null
+    metric: Crecimiento acumulado de ventas internacionales, ejercicios fiscales 2026-2028
+    prediction: Las ventas internacionales del ejercicio fiscal 2028 serán al menos
+      un 10% superiores a las del ejercicio fiscal 2026, en términos reportados y
+      según la clasificación geográfica que use la compañía en ambos informes.
+    unit: porcentaje mínimo
   priority: important
   probability: 0.5
-  rationale: 'Si el crecimiento de las marcas se mantiene y la rentabilidad se conserva,
-    esos resultados podrían respaldar una revisión favorable de las expectativas sobre
-    DECK. Sin embargo, el expediente no demuestra que la acción esté infravalorada:
-    el precio disponible y el consenso corresponden a fechas distintas y no permiten
-    estimar por sí solos el valor intrínseco.'
-  review_trigger: Abandonar esta hipótesis el 2027-12-02 si la rentabilidad relativa
-    acumulada de DECK frente al S&P 500 es inferior a 5 puntos porcentuales; la falta
-    de datos comparables de cierre también impediría considerarla confirmada.
+  rationale: La extensión geográfica puede ampliar la demanda potencial de marcas
+    diferenciadas, pero las ventas internacionales también están expuestas a competencia,
+    tipos de cambio y distintas condiciones de consumo. El contexto no incluye datos
+    de ventas por región, por lo que esta hipótesis requiere validación con divulgaciones
+    futuras.
+  review_trigger: Dejar de creerla si el informe anual del ejercicio fiscal 2027 muestra
+    ventas internacionales inferiores a las del ejercicio fiscal 2026.
   secondary_hypotheses:
   - H1-OPP-COMPOUNDER-DECK-0001
-  - H2-OPP-COMPOUNDER-DECK-0001
-  statement: La rentabilidad total de DECK superará la del mercado durante los próximos
-    doce meses, compatible con que el mercado termine reconociendo la capacidad de
-    crecimiento y generación de caja del negocio.
+  statement: La expansión de las marcas y categorías de Deckers se reflejará en crecimiento
+    de ventas fuera de Estados Unidos, sin que la expansión geográfica por sí sola
+    garantice una mejora de rentabilidad.
   status: ACTIVE
   ticker: DECK
   version: 1

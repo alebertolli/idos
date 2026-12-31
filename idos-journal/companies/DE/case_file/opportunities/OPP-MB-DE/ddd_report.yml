@@ -1,24 +1,25 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - La caída del FCF TTM y del margen bruto frente a FY 2024 puede representar un
-    riesgo para la tesis, pero los datos no establecen causa ni tendencia futura.
-  - Los extremos de objetivos de analistas son anclas de escenario observadas y no
-    estimaciones independientes de valor intrínseco.
-  - El paquete reporta ingresos TTM de USD 47.930 mil millones, FCF TTM de USD 3.230
-    mil millones y utilidad neta TTM de USD 4.873 mil millones, al 2026-08-02; fuente
-    Stockanalysis.
-  - El precio objetivo de consenso reportado es USD 701.36, con rango USD 590–853.28,
-    observado el 2026-12-02 por Stockanalysis y Yahoo Finance.
-  - El movimiento de precio a 12 meses reportado es 40.1743% y el drawdown 7.514%,
-    para 2025-12-01 a 2026-12-01; fuente Yahoo Finance.
+  - La caída de margen bruto y FCF frente a los datos históricos suministrados justifica
+    tratar la recuperación como una hipótesis pendiente, no como un hecho.
+  - Los extremos del rango de analistas pueden presentarse como anclas observadas
+    de escenario, pero no demuestran valor intrínseco.
+  - 'La cotización suministrada fue USD 671.60 al 2026-10-30, según Yahoo Finance:
+    https://finance.yahoo.com/quote/DE/.'
+  - 'El consenso de objetivos al 2026-12-31 reportó media USD 704.05 y rango USD 590–891,
+    según StockAnalysis: https://stockanalysis.com/stocks/de/forecast/.'
+  - 'El FCF reportado fue USD 3.229 millones TTM al 2026-08-02; el margen bruto reportado
+    fue 25.18% en ese mismo período. Fuente: https://stockanalysis.com/stocks/DE/statistics/.'
   preguntas_abiertas:
-  - ¿Cuál es el crecimiento, margen y retorno sobre capital por segmento, y qué parte
-    corresponde a agricultura de precisión?
-  - ¿Qué indican los pedidos, inventarios, precios y guía de la compañía sobre el
-    ciclo de demanda?
-  - ¿Cómo se asignan capital y deuda entre operaciones industriales y servicios financieros,
-    y cuál es la dilución histórica?
+  - ¿Cuáles son los ROIC, retornos incrementales y necesidades de reinversión por
+    segmento, con períodos y fuentes verificables?
+  - ¿Cuál es el mercado direccionable y la penetración por producto y geografía, y
+    cómo evolucionan?
+  - ¿Qué expectativas operativas y supuestos sustentan los objetivos de analistas
+    y cuál es la guía de la compañía?
+  - ¿Cuál es la cobertura de intereses calculada con EBIT e interés expense comparables,
+    y cuál es la evolución de acciones diluidas?
 catalizadores_previos: &id001
 - descripcion: Confirmación en resultados y actualizaciones corporativas de estabilización
     sostenida de pedidos, ventas y márgenes.
@@ -53,81 +54,83 @@ catalizadores_previos: &id001
   opp_id: OPP-COMPOUNDER-DE-0001
   probabilidad_anterior: 35
 - descripcion: ''
-  generated_at: '2026-11-21T15:15:12.736721-03:00'
+  generated_at: '2026-12-02T09:05:19.571954-03:00'
   horizonte: ''
-  impacto: Impulsa la inversión en equipos de mayor productividad.
+  impacto: ''
   nivel_confianza: ''
   opp_id: OPP-MB-DE
   probabilidad_anterior: null
 - descripcion: ''
-  generated_at: '2026-11-21T15:15:12.736721-03:00'
+  generated_at: '2026-12-02T09:05:19.571954-03:00'
   horizonte: ''
-  impacto: Mejora flujos de caja y margen neto.
+  impacto: ''
   nivel_confianza: ''
   opp_id: OPP-MB-DE
   probabilidad_anterior: null
 clasificacion_oportunidad:
-  categoria: Investigación requerida; evidencia insuficiente para validar una tesis
-    de crecimiento multibagger
-  justificacion: El paquete muestra un avance de precio a 12 meses, pero no aporta
-    evidencia verificable suficiente sobre crecimiento estructural, retornos incrementales
-    sobre capital, penetración del mercado o asignación de capital.
+  categoria: Research requerido; evidencia insuficiente para validar una oportunidad
+    de crecimiento compuesto
+  justificacion: El paquete documenta caída reciente de márgenes y FCF, mientras que
+    el consenso de analistas ofrece un rango amplio. La calidad y disponibilidad de
+    datos no permiten validar crecimiento, retornos sobre capital ni valoración intrínseca.
 comparativa_catalizadores: []
 dominio_business_quality:
-  analisis: La descripción del negocio muestra exposición a equipos agrícolas, turf,
-    construcción, silvicultura y servicios financieros. No hay evidencia suficiente
-    en el paquete para validar moat, penetración de mercado, retornos sobre capital,
-    reinversión o calidad de la asignación de capital.
-  rating: Inconcluso
+  analisis: La descripción del resumen financiero identifica cuatro segmentos y una
+    actividad global de manufactura y distribución, pero no aporta datos para medir
+    moat, retornos sobre capital, reinversión o calidad de gestión. Las series suministradas
+    muestran presión reciente en margen bruto y FCF; no bastan para concluir sobre
+    la calidad estructural del negocio.
+  rating: Indeterminado
 dominio_catalizadores:
-- catalizador: Evolución del FCF y del margen bruto
-  evidencia: FCF TTM y margen bruto TTM reportados por Stockanalysis al 2026-08-02.
-  hito: Confirmar si los datos posteriores al período TTM terminado el 2026-08-02
-    revierten o prolongan las caídas frente a FY 2024–2025.
-- catalizador: Resultados y guía por segmento
-  evidencia: El resumen financiero identifica cuatro segmentos, pero no ofrece métricas
-    segmentadas.
-  hito: Obtener ventas, márgenes, pedidos y perspectivas separados para los segmentos
-    antes de atribuir crecimiento a agricultura de precisión u otros negocios.
+- catalizador: Recuperación de márgenes
+  detalle: Una mejora posterior al margen bruto TTM de 25.18% al 2026-08-02 sería
+    relevante para reevaluar la tendencia; el paquete no aporta guía ni un evento
+    fechado.
+- catalizador: Recuperación de FCF
+  detalle: 'El FCF TTM reportado al 2026-08-02 fue USD 3.229 millones, por debajo
+    de FY 2024; datos comparables futuros permitirían evaluar si se revierte la contracción.
+    Fuente: StockAnalysis, https://stockanalysis.com/stocks/DE/statistics/.'
+- catalizador: Revisión de expectativas
+  detalle: El rango de objetivos de analistas observado al 2026-12-31 es USD 590–891;
+    cambios en sus extremos podrían modificar la referencia de mercado, pero no constituyen
+    por sí solos evidencia operativa.
 dominio_esg_supply_chain: {}
 dominio_financial_health: {}
 dominio_growth: {}
 dominio_management: {}
 dominio_riesgos:
-- evidencia: Margen bruto TTM de 25.18% al 2026-08-02 frente a 26.96% en FY 2025 y
-    29.50% en FY 2024; FCF TTM de USD 3.229 mil millones frente a USD 4.429 mil millones
-    en FY 2024.
-  fuente: Stockanalysis, https://stockanalysis.com/stocks/DE/statistics/, períodos
-    indicados.
-  riesgo: Contracción de rentabilidad y flujo de caja
-- evidencia: El paquete describe segmentos y productos, pero no aporta pedidos, ventas
-    por segmento, inventarios, precios ni guía que permitan evaluar el ciclo.
-  fuente: Resumen financiero de contexto, fecha de análisis 2026-12-02.
-  riesgo: Ciclo de demanda no caracterizado
-- evidencia: La deuda total reportada es USD 64.578 mil millones y el efectivo e inversiones
-    USD 6.940 mil millones al 2026-08-02; el paquete incluye servicios financieros,
-    pero no desglosa deuda operativa y financiera.
-  fuente: Stockanalysis, https://stockanalysis.com/stocks/DE/statistics/, período
-    Current al 2026-08-02.
-  riesgo: Estructura financiera difícil de interpretar con ratios corporativos agregados
+- detalle: 'El margen bruto reportado bajó de 29.50% en FY 2024 al 2024-10-27 a 25.18%
+    TTM al 2026-08-02. Fuente: StockAnalysis, https://stockanalysis.com/stocks/DE/statistics/.'
+  riesgo: Debilidad reciente de rentabilidad bruta
+- detalle: 'El FCF reportado fue USD 3.229 millones TTM al 2026-08-02 y USD 4.429
+    millones en FY 2024 al 2024-10-27. Fuente: StockAnalysis, https://stockanalysis.com/stocks/DE/statistics/.'
+  riesgo: FCF reciente inferior al de FY 2024
+- detalle: 'La deuda total reportada fue USD 64.578 millones al 2026-08-02; el paquete
+    no permite evaluar su cobertura con la métrica de interés porque el dato reportado
+    de cobertura es 0 y no incluye interés expense. Fuente: StockAnalysis, https://stockanalysis.com/stocks/DE/statistics/.'
+  riesgo: Exposición financiera y deuda
+- detalle: No se suministran datos de mercado direccionable, penetración, ROIC, reinversión,
+    management o posición competitiva con fuentes y períodos verificables.
+  riesgo: Falta de evidencia para evaluar ventajas y retornos
 error_mercado:
-  catalizador_cambio: Una actualización verificable de resultados, guía de la compañía
-    o adopción de equipos de agricultura de precisión podría cambiar la evaluación,
-    pero el paquete no proporciona esos datos ni fechas.
-  conclusion_error_valoracion: No se puede establecer si existe un error de valoración
-    con la evidencia disponible; los objetivos de analistas son anclas observadas,
-    no una valoración intrínseca.
-  consenso_actual: 'El consenso de precio objetivo reportado es USD 701.36, con rango
-    USD 590–853.28; la cotización disponible es USD 671.60 al 2026-10-30. Fuentes:
-    Stockanalysis y Yahoo Finance, observadas el 2026-12-02.'
-  hipotesis_contraria: El paquete no contiene una tesis de consenso sobre el negocio
-    que pueda contrastarse. La evidencia financiera disponible muestra menor FCF TTM
-    y margen bruto frente a los FY 2024 y 2025 reportados.
-  razonamiento: El precio avanzó 40.1743% en el período 2025-12-01 a 2026-12-01 según
-    Yahoo Finance, mientras el FCF TTM reportado fue USD 3.229 mil millones al 2026-08-02,
-    frente a USD 4.429 mil millones en FY 2024. Los períodos y fuentes no bastan para
-    atribuir el movimiento a expectativas concretas.
-generated_at: '2026-12-02T09:05:19.571954-03:00'
+  catalizador_cambio: Una mejora verificable en ingresos, márgenes o FCF en períodos
+    posteriores podría cambiar la lectura; el paquete no identifica fechas de eventos
+    ni guía futura.
+  conclusion_error_valoracion: 'No se valida un error de valoración: el rango de analistas
+    es una referencia observada, no una valoración intrínseca, y no hay modelo con
+    inputs defendibles para contrastarlo.'
+  consenso_actual: 'El consenso de precio objetivo reportado al 2026-12-31 es USD
+    704.05, con rango USD 590–891; la cotización suministrada es USD 671.60 al 2026-10-30.
+    Fuentes: StockAnalysis y Yahoo Finance, paquete de resumen financiero.'
+  hipotesis_contraria: Una hipótesis contraria es que el mercado infravalora la recuperación
+    futura del negocio; otra es que el precio no refleja suficientemente la debilidad
+    que sugieren los márgenes y el FCF recientes. El paquete no aporta estimaciones
+    operativas que permitan validar ninguna.
+  razonamiento: La cotización y los objetivos no comparten fecha de observación. La
+    evidencia financiera disponible muestra FCF TTM de USD 3.229 millones al 2026-08-02
+    y margen bruto TTM de 25.18% al 2026-08-02, pero no aporta expectativas operativas
+    comparables.
+generated_at: '2026-12-31T18:49:58.510240-03:00'
 integridad_tesis: {}
 opinion_valoracion: ''
 opp_id: OPP-MB-DE
@@ -174,8 +177,9 @@ ratios_investigados:
 - formula: (revenue_t / revenue_t-3)^(1/3) - 1
   inputs:
     revenue_history: null
-  limitations: No hay URL de la observación en trusted_source_urls y la serie revenue_history
-    disponible no contiene una fila fechada FY 2023.
+  limitations: La serie disponible incluye ingresos TTM al 2026-08-02 y FY 2025 y
+    FY 2024, pero no incluye FY 2023; además, trusted_source_urls está vacío, por
+    lo que no hay URL autorizada para citar el ratio.
   metric: revenue_cagr_3y_pct
   period_end: null
   sources: []
@@ -185,8 +189,9 @@ ratios_investigados:
 - formula: (FCF_t / FCF_t-1) - 1; requiere FCF comparable y positivo en ambos períodos
   inputs:
     fcf_history: null
-  limitations: Aunque hay valores de FCF reportados, no existe URL verificable permitida
-    en trusted_source_urls para citar el cálculo.
+  limitations: Hay observaciones FY y TTM, pero no se valida comparabilidad del período
+    TTM contra FY; trusted_source_urls está vacío y no autoriza una URL para citar
+    el ratio.
   metric: fcf_growth_pct
   period_end: null
   sources: []
@@ -197,8 +202,8 @@ ratios_investigados:
   inputs:
     fcf_history: null
     net_income_history: null
-  limitations: Los valores TTM tienen el mismo período reportado, pero ninguna URL
-    está disponible en trusted_source_urls para respaldar la razón.
+  limitations: Aunque se reportan FCF y net income TTM al 2026-08-02, trusted_source_urls
+    está vacío; no hay URL autorizada para respaldar el ratio.
   metric: fcf_conversion_pct
   period_end: null
   sources: []
@@ -208,9 +213,10 @@ ratios_investigados:
 - formula: (total_debt - cash_and_equivalents) / EBITDA
   inputs:
     cash_and_investments_history: null
+    ebitda: null
     total_debt_history: null
-  limitations: No hay URL de fuente permitida en trusted_source_urls; además, el paquete
-    no desglosa deuda financiera y operativa.
+  limitations: El paquete reporta deuda, efectivo e inversiones y EBITDA al 2026-08-02,
+    pero trusted_source_urls está vacío y no hay URL autorizada para citar el cálculo.
   metric: net_debt_ebitda
   period_end: null
   sources: []
@@ -219,10 +225,12 @@ ratios_investigados:
   value: null
 - formula: (diluted_shares_t / diluted_shares_t-1) - 1
   inputs:
+    diluted_shares: null
     diluted_shares_history: null
+    shares_outstanding: null
     shares_outstanding_history: null
-  limitations: No se proporciona una serie histórica de acciones diluidas o en circulación,
-    ni URL verificable permitida para el ratio.
+  limitations: Sólo se proporciona shares_outstanding de 269.63 millones al 2026-08-02;
+    falta una observación comparable anterior y no hay URL autorizada en trusted_source_urls.
   metric: dilution_yoy_pct
   period_end: null
   sources: []
@@ -260,7 +268,7 @@ ratios_investigados:
   unit: percent
   value: null
 research_input_snapshot:
-  analysis_as_of_date: '2026-12-02'
+  analysis_as_of_date: '2026-12-31'
   business_model: 'Deere & Company manufactures and distributes various equipment
     worldwide. It operates through four segments: Production and Precision Agriculture,
     Small Agriculture and Turf, Construction and Forestry, and Financial Services.
@@ -630,12 +638,12 @@ research_input_snapshot:
         unit: null
     validated_metric_observations: {}
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    853.28, "low": 590.0, "mean": 701.36, "median": 701.36, "observed_at": "2026-12-02T09:03:07.237042-03:00",
-    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
-    "2026-12-02T09:03:07.237042-03:00", "observed_date": "2026-12-02", "target_price":
-    701.36, "url": "https://stockanalysis.com/stocks/de/forecast/"}, {"as_of_date":
-    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T09:03:07.237042-03:00",
-    "observed_date": "2026-12-02", "target_price": 701.36, "url": "https://finance.yahoo.com/quote/DE/"}]},
+    891.0, "low": 590.0, "mean": 704.05, "median": 704.05, "observed_at": "2026-12-31T18:49:26.579849-03:00",
+    "sources": [{"as_of_date": "2026-12-31", "name": "stockanalysis", "observed_at":
+    "2026-12-31T18:49:26.579849-03:00", "observed_date": "2026-12-31", "target_price":
+    704.05, "url": "https://stockanalysis.com/stocks/de/forecast/"}, {"as_of_date":
+    "2026-12-31", "name": "yfinance", "observed_at": "2026-12-31T18:49:26.579849-03:00",
+    "observed_date": "2026-12-31", "target_price": 704.05334, "url": "https://finance.yahoo.com/quote/DE/"}]},
     "current_quote": {"as_of_date": "2026-10-30", "currency": "USD", "price": 671.5999755859375,
     "sources": [{"as_of_date": "2026-10-30", "name": "yfinance", "url": "https://finance.yahoo.com/quote/DE/"}]}}'
   sector: Industrials
@@ -645,119 +653,121 @@ research_trigger:
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: 00233a89367fe18bdd709210e2ed9f64523556ce44d64acfb2ae59f8bc2bb51e
+    sha256: 014117d92ceca9a167fdddfdce441f904c0a2282875bbd977a74e42ae0cc67ce
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   trigger_type: monthly
-  triggered_at: '2026-12-02T09:05:19.571954-03:00'
+  triggered_at: '2026-12-31T18:49:58.510240-03:00'
 resumen_ejecutivo: ''
 risk_flags:
-- assessment_note: Observación para Assessment, no decisión de inversión.
-  metric: current_ratio
-  observation: 2.13x al 2026-08-02, según Stockanalysis; no cruza el umbral configurado.
-  threshold: below 0.5x
-- assessment_note: 'Umbral configurado: >10%; no se puede evaluar con el paquete.'
-  metric: dilution_yoy_pct
-  observation: No disponible; falta serie histórica de acciones diluidas o en circulación.
+- metric: current_ratio
+  observation: 2.13 al 2026-08-02; el valor reportado no está por debajo del umbral.
+  source: StockAnalysis, https://stockanalysis.com/stocks/DE/statistics/
+  threshold: below 0.5
+- metric: dilution_yoy_pct
+  observation: 'No evaluable: falta serie comparable de acciones diluidas.'
   threshold: above 10%
-- assessment_note: No tratar el valor reportado como ratio validado; umbral configurado
-    para Assessment.
-  metric: interest_coverage
-  observation: El paquete reporta 0 al 2026-08-02, pero no aporta gasto por intereses
-    que permita verificar EBIT / interest_expense.
+- metric: interest_coverage
+  observation: El paquete reporta 0 al 2026-08-02, pero falta interest expense y no
+    puede verificarse el cálculo EBIT / interest expense; requiere revisión de Assessment.
+  source: StockAnalysis, https://stockanalysis.com/stocks/DE/statistics/
   threshold: below 2.0x
-- assessment_note: El umbral sólo aplica cuando el FCF es negativo.
-  metric: negative_fcf_runway_months
-  observation: 'No aplicable al FCF TTM reportado, que es positivo: USD 3.230 mil
+- metric: negative_fcf_runway_months
+  observation: 'No aplica al dato TTM disponible: FCF reportado positivo, USD 3.229
     millones al 2026-08-02.'
   threshold: below 12 months
-- assessment_note: Umbral configurado para Assessment, no decisión de inversión.
-  metric: net_debt_ebitda
-  observation: No calculado ni validado por falta de URL permitida y de desglose de
-    deuda pertinente.
+- metric: net_debt_ebitda
+  observation: No evaluable como ratio validado; faltan URLs autorizadas en trusted_source_urls
+    para citar el cálculo.
   threshold: above 4.0x
-- assessment_note: Umbral configurado para Assessment; no forma parte de ratios_to_review.
-  metric: share_count_cagr_3y_pct
-  observation: No disponible; falta serie histórica de acciones.
+- metric: share_count_cagr_3y_pct
+  observation: 'No evaluable: no se proporciona serie de acciones para tres años.'
   threshold: above 5%
 scenario_analysis:
-  as_of_date: '2026-12-02'
+  as_of_date: '2026-12-31'
   currency: USD
-  horizon_date: '2027-12-02'
+  horizon_date: '2027-12-31'
   scenarios:
   - falsifiers:
-    - Evidencia posterior verificable de recuperación sostenida de FCF y margen bruto.
-    - Una revisión del rango de objetivos que invalide el ancla observada.
+    - Datos financieros posteriores muestran recuperación sostenida de margen bruto
+      y FCF.
+    - El consenso deja de incluir objetivos en torno al extremo bajo observado.
     id: BEAR
     key_assumptions:
-    - El FCF y el margen bruto no recuperan los niveles de FY 2024, sin que el paquete
-      permita proyectar magnitudes.
-    - El extremo bajo del consenso observado se utiliza como ancla, no como valoración
-      intrínseca.
-    rationale: 'Ancla observada: extremo bajo del rango de objetivos de analistas.
-      Es un resultado adverso plausible si la debilidad reciente de FCF y margen bruto
-      persiste; el paquete no permite cuantificar ese deterioro.'
+    - Se mantiene como referencia el extremo bajo observado del consenso, USD 590
+      al 2026-12-31.
+    - La debilidad del margen bruto y FCF reportados no se revierte de forma demostrable
+      con la evidencia disponible.
+    rationale: Ancla en el extremo bajo del rango de objetivos de analistas observado
+      al 2026-12-31, no valoración intrínseca propia. Es compatible con una lectura
+      desfavorable en la que persiste la presión reciente sobre margen bruto y FCF;
+      el paquete no proporciona estimaciones que cuantifiquen ese resultado.
     sources:
-    - as_of_date: '2026-12-02'
-      name: Stockanalysis
+    - as_of_date: '2026-12-31'
+      name: StockAnalysis
       url: https://stockanalysis.com/stocks/de/forecast/
     - as_of_date: '2026-08-02'
-      name: Stockanalysis
+      name: StockAnalysis
       url: https://stockanalysis.com/stocks/DE/statistics/
-    target_price: 590.0
+    target_price: 590
   - falsifiers:
-    - Persistencia de la contracción de FCF y margen bruto en períodos posteriores.
-    - Una revisión del rango de objetivos que invalide el ancla observada.
+    - Datos posteriores confirman una mayor contracción de margen bruto o FCF.
+    - El consenso deja de incluir objetivos en torno al extremo alto observado.
     id: BULL
     key_assumptions:
-    - La debilidad reciente de FCF y margen bruto resulta transitoria y se revierte;
-      esto es una condición de escenario, no un hecho.
-    - El extremo alto del consenso observado se utiliza como ancla, no como valoración
-      intrínseca.
-    rationale: 'Ancla observada: extremo alto del rango de objetivos de analistas.
-      Es un resultado favorable plausible si la rentabilidad y el FCF mejoran desde
-      los niveles TTM reportados; el paquete no aporta datos para estimar esa mejora.'
+    - Se mantiene como referencia el extremo alto observado del consenso, USD 891
+      al 2026-12-31.
+    - La evolución futura podría mejorar frente a los indicadores de margen bruto
+      y FCF reportados, pero el paquete no permite cuantificar esa mejora.
+    rationale: Ancla en el extremo alto del rango de objetivos de analistas observado
+      al 2026-12-31, no valoración intrínseca propia. Representa el resultado favorable
+      que ese extremo del consenso permite observar; el paquete no aporta supuestos
+      operativos ni modelo para justificarlo como valor fundamental.
     sources:
-    - as_of_date: '2026-12-02'
-      name: Stockanalysis
+    - as_of_date: '2026-12-31'
+      name: StockAnalysis
       url: https://stockanalysis.com/stocks/de/forecast/
     - as_of_date: '2026-08-02'
-      name: Stockanalysis
+      name: StockAnalysis
       url: https://stockanalysis.com/stocks/DE/statistics/
-    target_price: 853.28
+    target_price: 891
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 42
+score_general: 52
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-12-02T09:03:07.237042-03:00'
+  calculado_at: '2026-12-31T18:49:26.579849-03:00'
   fuentes:
-    stockanalysis: 701.36
-    yfinance: 701.36
-  mediana: 701.36
+    stockanalysis: 704.05
+    yfinance: 704.05334
+  mediana: 704.05
   n_fuentes: 2
-  promedio: 701.36
+  promedio: 704.05
   source_references:
-  - as_of_date: '2026-12-02'
+  - as_of_date: '2026-12-31'
     name: stockanalysis
-    observed_at: '2026-12-02T09:03:07.237042-03:00'
-    observed_date: '2026-12-02'
-    target_price: 701.36
+    observed_at: '2026-12-31T18:49:26.579849-03:00'
+    observed_date: '2026-12-31'
+    target_price: 704.05
     url: https://stockanalysis.com/stocks/de/forecast/
-  - as_of_date: '2026-12-02'
+  - as_of_date: '2026-12-31'
     name: yfinance
-    observed_at: '2026-12-02T09:03:07.237042-03:00'
-    observed_date: '2026-12-02'
-    target_price: 701.36
+    observed_at: '2026-12-31T18:49:26.579849-03:00'
+    observed_date: '2026-12-31'
+    target_price: 704.05334
     url: https://finance.yahoo.com/quote/DE/
-  target_high: 853.28
+  target_high: 891.0
   target_low: 590.0
-tesis_inversion: Deere fabrica y distribuye equipos para agricultura, construcción
-  y silvicultura, además de ofrecer servicios financieros. Una tesis favorable dependería
-  de que la compañía sostenga demanda y rentabilidad mediante sus equipos y capacidades
-  de precisión; el paquete no cuantifica crecimiento, penetración, retornos sobre
-  capital ni ventajas competitivas, por lo que esos mecanismos permanecen sin validar.
+tesis_inversion: Deere fabrica y distribuye maquinaria para agricultura, construcción
+  y silvicultura, además de operar Financial Services; la descripción del modelo está
+  en el resumen financiero, sin período especificado. La tesis favorable dependería
+  de que la actividad de equipo y la generación de caja se recuperen; la evidencia
+  financiera del paquete, en cambio, muestra FCF TTM de USD 3.229 millones al 2026-08-02
+  frente a USD 4.429 millones en FY 2024 al 2024-10-27 y compresión del margen bruto
+  desde 29.50% en FY 2024 hasta 25.18% TTM al 2026-08-02. El paquete no permite cuantificar
+  mercado direccionable, penetración, retornos sobre capital ni reinversión, ni evaluar
+  management o ventaja competitiva con evidencia específica.
 ticker: DE
 version: '3.0'

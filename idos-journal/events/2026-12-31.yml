@@ -1518,3 +1518,208 @@ events:
   event_type: research:force_reprocess
   source: research_worker
   timestamp: '2026-12-31T18:42:23.937554'
+- data:
+    error: 'Failed to parse JSON at line 149, column 3: Expecting '','' delimiter'
+    event_evidence: null
+    event_type: monthly
+    forced: true
+    opp_id: OPP-COMPOUNDER-DE-0001
+    ticker: DE
+  event_type: research:failed
+  source: research_worker
+  timestamp: '2026-12-31T18:49:34.238594'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MB-DE
+    ticker: DE
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2026-12-31T18:49:58.474219'
+- data:
+    classification: Research requerido; evidencia insuficiente para validar una oportunidad
+      de crecimiento compuesto
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 4
+    input_snapshot_sha256: 014117d92ceca9a167fdddfdce441f904c0a2282875bbd977a74e42ae0cc67ce
+    opp_id: OPP-MB-DE
+    original_status: UNDER_RESEARCH
+    score: 52
+    strategy_version: '1.5'
+    ticker: DE
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-31T18:51:20.120975'
+- data:
+    classification: compounder
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 4
+    input_snapshot_sha256: d9015d6c7fd243251b7942dd1d51499728cc841628507d735aebb4bd79bd3d33
+    opp_id: OPP-COMPOUNDER-DECK-0001
+    original_status: UNDER_RESEARCH
+    score: 61
+    strategy_version: positive_fundamentals_v1
+    ticker: DECK
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-31T18:53:11.680114'
+- data:
+    metrics:
+    - revenue_cagr_3y_pct
+    - fcf_growth_pct
+    - fcf_conversion_pct
+    opp_id: OPP-MB-DEO
+    ticker: DEO
+  event_type: research:ratio_calculation_discarded
+  source: research_worker
+  timestamp: '2026-12-31T18:53:35.065259'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MB-DEO
+    ticker: DEO
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2026-12-31T18:53:35.168090'
+- data:
+    classification: Investigación fundamental requerida
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 3
+    input_snapshot_sha256: 258ebc416b5da4cc53999efa3e0e40cb9cffc9b874e3a605a6d0d56fa8ad702e
+    opp_id: OPP-MB-DEO
+    original_status: UNDER_RESEARCH
+    score: 61
+    strategy_version: '1.5'
+    ticker: DEO
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-31T18:54:53.787998'
+- data:
+    classification: compounder
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 4
+    input_snapshot_sha256: f94cb8df1f8cc6f4392a99b0c1ddf0736513023a25fa334a9d09b7239f038803
+    opp_id: OPP-COMPOUNDER-DHR-0001
+    original_status: UNDER_RESEARCH
+    score: 67
+    strategy_version: positive_fundamentals_v1
+    ticker: DHR
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-31T18:56:49.827602'
+- data:
+    classification: quality_at_fair_price
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 4
+    input_snapshot_sha256: 30024b356f670929cbd244fd17d1eb6a2a3098b4a6ca5472b648b061d59cc346
+    opp_id: OPP-COMPOUNDER-DOCU-0001
+    original_status: UNDER_RESEARCH
+    score: 57
+    strategy_version: positive_fundamentals_v1
+    ticker: DOCU
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-31T18:58:41.094772'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MB-DOCU
+    ticker: DOCU
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2026-12-31T18:59:04.628264'
+- data:
+    classification: Investigación requerida; evidencia insuficiente para validar una
+      tesis de multibagger.
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 4
+    input_snapshot_sha256: 36cf8d36599b270248316a1463d9bb190fdf9f5940099370d5e7bc764f2bb112
+    opp_id: OPP-MB-DOCU
+    original_status: UNDER_RESEARCH
+    score: 48
+    strategy_version: '1.5'
+    ticker: DOCU
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-31T19:00:28.814932'
+- data:
+    classification: ciclica
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 3
+    input_snapshot_sha256: 4284c5471db205e52c64fc9e9b6b428f5e7671d7c9974c6c8e62a21afa502f23
+    opp_id: OPP-COMPOUNDER-DOW-0001
+    original_status: UNDER_RESEARCH
+    score: 54
+    strategy_version: positive_fundamentals_v1
+    ticker: DOW
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-31T19:02:17.573595'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MB-DOW
+    ticker: DOW
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2026-12-31T19:02:41.896880'
+- data:
+    classification: Research requerido; exposición cíclica a materiales básicos
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 4
+    input_snapshot_sha256: 6fc614331de5b771562e39e6b752c7240e1726d5e6289440c9090df30c7b923c
+    opp_id: OPP-MB-DOW
+    original_status: UNDER_RESEARCH
+    score: 55
+    strategy_version: '1.5'
+    ticker: DOW
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-31T19:04:05.985244'
+- data:
+    classification: ciclica
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 4
+    input_snapshot_sha256: b53b16f57dbe6c18c8268ec3ab35e488d0659cb4d4f73a3c4acf5d6ce02b92b9
+    opp_id: OPP-COMPOUNDER-E-0001
+    original_status: UNDER_RESEARCH
+    score: 57
+    strategy_version: positive_fundamentals_v1
+    ticker: E
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-31T19:05:52.231045'

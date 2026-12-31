@@ -1,135 +1,143 @@
 ## 1. Visión General de la Compañía
 
-DocuSign, Inc. ([[DOCU]]) desarrolla y opera software en la nube para preparar, enviar, firmar, identificar, almacenar y administrar acuerdos. Sus productos incluyen **eSignature** e **Intelligent Agreement Management (IAM)**. La compañía ofrece una plataforma de software por suscripción cuyos ingresos provienen principalmente de la venta de acceso a estas herramientas.
+DocuSign, Inc. ([[DOCU]]) desarrolla y opera software en la nube para preparar, firmar y gestionar acuerdos. Su oferta incluye **eSignature** y **Intelligent Agreement Management (IAM)**, con gestión del ciclo contractual (CLM), identidad, generación documental y automatización como áreas de expansión mencionadas en los materiales de investigación.
 
-Sus clientes incluyen empresas que digitalizan la firma y administración de acuerdos y agencias del gobierno federal de Estados Unidos. La información disponible no detalla la distribución geográfica de los ingresos ni la contribución de cada producto o segmento de clientes.
+Su modelo se basa principalmente en suscripciones. Atiende a pequeñas y medianas empresas y a grandes empresas. Los materiales disponibles no detallan la distribución geográfica de ingresos, clientes o adopción; por tanto, no se puede caracterizar con precisión su exposición regional.
+
+**Estado de la evidencia:** el modelo de suscripción y los productos principales se describen en el análisis AOIF. Las cifras financieras y de producto resumidas abajo proceden del paquete DDD; varias no incluyen una fuente primaria verificable en los datos recibidos.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
 ### Drivers de ingresos
 
-Los principales drivers potenciales son la incorporación de clientes, la retención y expansión de cuentas existentes, el uso de firma electrónica y la adopción de capacidades de gestión inteligente de acuerdos. La monetización de IAM, CLM y generación de documentos podría ampliar los casos de uso, pero los datos proporcionados no cuantifican su adopción, crecimiento ni contribución económica.
+- Nuevas suscripciones y expansión de clientes existentes.
+- Venta cruzada y adopción de IAM, CLM y productos adyacentes.
+- Ampliación del uso desde la firma electrónica hacia la gestión y automatización de acuerdos.
 
-### Moat y competencia
+### Posición competitiva y moat
 
-DocuSign es descrita en el análisis como un líder del segmento, con ventajas potenciales derivadas del reconocimiento de marca, facilidad de uso, integraciones y flujos de trabajo. La amplitud del moat se califica como **estrecha**: estos factores pueden favorecer la retención, pero no se aporta evidencia suficiente para medir su durabilidad o cuantificar costos de cambio.
+El análisis AOIF caracteriza a DocuSign como líder en firma electrónica, con un **moat estrecho**. Las fuentes de ventaja señaladas son la marca, la familiaridad de usuarios y contrapartes con la firma electrónica, las integraciones y la incorporación de flujos de trabajo en los procesos de los clientes. Estas observaciones son una evaluación cualitativa del material de investigación, no una medición independiente de cuota o poder de fijación de precios.
 
-La compañía compite con proveedores especializados y plataformas empresariales que incorporan funciones relacionadas. Entre las empresas del sector o con posibles solapamientos relevantes están [[ADBE]] y [[ACN]]. La información disponible no permite comparar directamente producto, precio, participación de mercado o retención frente a competidores.
+La industria se desplaza desde la firma electrónica aislada hacia plataformas más amplias de gestión y automatización del ciclo de acuerdos. Esa transición podría ampliar los casos de uso de DocuSign, pero también expone a la compañía a suites empresariales y proveedores que integren capacidades similares en plataformas existentes. Como contexto sectorial amplio, las compañías relacionadas proporcionadas incluyen [[ADBE]] y [[ACN]]; los materiales no ofrecen una comparación directa de productos, cuota o resultados con ellas.
 
 ## 3. Perfil Financiero
 
-Las métricas siguientes proceden de los análisis suministrados. No se incluye una fecha o definición metodológica para varias de ellas; deben tratarse como cifras reportadas por el paquete y no como series verificadas de forma independiente.
+Las cifras siguientes son las reportadas por los materiales de investigación. No todas incluyen una serie histórica, definición contable o fuente primaria que permita comprobar su comparabilidad.
 
-| Métrica | Valor reportado | Observaciones |
-|---|---:|---|
-| Crecimiento de ingresos | 8,59% | El paquete lo presenta como crecimiento, sin especificar período o fórmula. |
-| Margen operativo | 11,96% | Período y metodología no especificados. |
-| ROIC | 26,08% | Período y metodología no especificados. |
-| Margen bruto TTM | No indicado | DDD describe estabilidad, pero no proporciona el valor ni la serie. |
-| FCF y conversión de FCF | No cuantificables aquí | AOIF señala que no se aportan valores de FCF y beneficio neto necesarios para evaluar conversión. |
-| PER | 50,55 | Valor reportado; fecha y base de cálculo no especificadas. |
-| EV/EBITDA | 33,53 | Valor reportado; fecha y base de cálculo no especificadas. |
-| FCF yield | 0 | Valor reportado, sin metodología detallada. |
-| Current ratio | 0,64 | Al período terminado el 31-07-2026; la fuente citada es StockAnalysis. |
+| Métrica | Valor reportado | Periodo / fecha | Observación |
+|---|---:|---|---|
+| Ingresos | USD 2.516 millones | FY 2023 | Reportado en el resumen DDD |
+| Ingresos | USD 2.977 millones | FY 2025 | Reportado en el resumen DDD |
+| Ingresos | USD 3.220 millones | FY 2026 | Reportado en el resumen DDD |
+| Ingresos | USD 3.361 millones | TTM | Periodo terminado el 2026-10-30, según el resumen DDD |
+| Margen bruto | 79,61% | TTM al 2026-07-31 | Reportado en DDD; sin conciliación adicional |
+| FCF | USD 1.198 millones | TTM al 2026-07-31 | Reportado en DDD; falta conciliación y desglose |
+| Crecimiento de ingresos | 8,59% | Sin periodo especificado en AOIF | Dato proporcionado; no se incluye serie de cálculo |
+| Margen operativo | 11,96% | Sin periodo especificado en AOIF | Dato proporcionado |
+| ROIC | 26,08% | Sin periodo especificado en AOIF | Dato proporcionado; falta serie histórica |
+| P/E | 50,55x | Sin fecha especificada en AOIF | Dato proporcionado; denominador y fecha no detallados |
+| EV/EBITDA | 33,53x | Sin fecha especificada en AOIF | Dato proporcionado; metodología no detallada |
+| Current ratio | 0,64x | 2026-07-31 | No cruza el umbral de alerta de 0,5x indicado en DDD |
 
-DDD indica que los ingresos y el FCF muestran crecimiento en los períodos reportados, pero el material no ofrece cifras suficientes para reconstruir las tasas de crecimiento ni evaluar la reinversión. El cálculo del CAGR de ingresos a tres años y del crecimiento de FCF figura como **no disponible**, porque el paquete no incluye URLs de respaldo permitidas para esos cálculos.
+El resumen DDD reporta crecimiento de ingresos entre FY 2023 y FY 2026, pero no se validó un CAGR: el cálculo aparece como no disponible por falta de URL verificable en los campos de fuentes de ese análisis. También se informa crecimiento del FCF, pero no se validó la tasa de crecimiento ni su recurrencia sin una conciliación comparable entre periodos.
 
-| Aspecto de estructura de capital | Estado de la evidencia |
-|---|---|
-| Acciones diluidas y dilución interanual | No evaluable: no se proporciona una serie comparable. |
-| Deuda y caja | No detalladas en los datos suministrados. |
-| Retornos y reinversión incremental | Pendientes de investigación. |
-| Liquidez corriente | Current ratio reportado de 0,64; no está por debajo del umbral de 0,5 indicado en el análisis. |
+La disponibilidad de efectivo e inversiones se reporta en USD 866,53 millones para FY 2026 y USD 777,68 millones al 2026-10-30. El paquete no proporciona una conciliación del cambio ni un análisis completo de deuda, vencimientos, acciones diluidas o necesidades de capital. La dilución interanual tampoco pudo evaluarse por falta de historial comparable.
 
-**Fuente financiera citada en los datos de investigación:** [StockAnalysis — estadísticas de DOCU](https://stockanalysis.com/stocks/DOCU/statistics/). DDD atribuye las observaciones de ingresos y FCF a StockAnalysis, para períodos terminados entre el 31-01-2023 y el 31-07-2026, pero no proporciona en el paquete una URL específica de cada serie.
+**Fuente de datos financieros indicada en DDD:** [Stock Analysis — DOCU Statistics](https://stockanalysis.com/stocks/DOCU/statistics/). Las cifras y fechas reproducidas aquí son las consignadas en los materiales; no se dispone de una extracción independiente o conciliación con estados financieros primarios.
 
 ## 4. Management y Gobierno Corporativo
 
-AOIF califica la calidad del management como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **moderado**. No se incluyen nombres, trayectoria del equipo directivo, porcentaje de propiedad interna, transacciones de insiders ni información sobre composición o independencia del board.
+La evaluación AOIF califica la calidad del management como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **moderado**. Sin embargo, el material no incluye evidencia suficiente para sustentar esas calificaciones en detalle.
 
-Estas evaluaciones son valoraciones del análisis recibido, no hechos corporativos documentados en el material disponible.
+No se aportaron datos sobre:
+
+- resultados frente a objetivos de gestión;
+- estructura y métricas de compensación ejecutiva;
+- porcentaje de acciones de propiedad de insiders;
+- composición, independencia, experiencia o comités del board;
+- historial de recompras, adquisiciones u otras decisiones de asignación de capital.
+
+Por ello, la calidad del liderazgo y el gobierno corporativo permanecen **sin determinar de forma robusta**.
 
 ## 5. Tesis de Inversión
 
-La tesis a investigar es si la plataforma de gestión de acuerdos puede sostener el crecimiento de ingresos y convertir la expansión del negocio en generación de caja duradera.
+### Caso alcista
 
-**Elementos que respaldan la investigación:**
+1. **Plataforma de suscripción con margen bruto elevado.** El margen bruto reportado de 79,61% TTM al 2026-07-31 es compatible con un producto de software escalable, aunque por sí solo no demuestra crecimiento rentable, retención ni apalancamiento operativo.
+2. **Expansión de la oferta más allá de la firma electrónica.** La adopción de IAM, CLM, identidad y generación documental podría ampliar el gasto por cliente y los casos de uso. Esta oportunidad es una hipótesis; el paquete no cuantifica adopción, retención o contribución de esos productos.
+3. **Crecimiento reportado de ingresos y FCF.** Los materiales muestran ingresos mayores en FY 2026 que en FY 2023 y reportan FCF positivo de USD 1.198 millones para el TTM terminado el 2026-07-31. La comparabilidad y recurrencia del FCF requieren validación.
+4. **Posición establecida en firma electrónica.** La marca, las integraciones y la familiaridad de usuarios y contrapartes podrían favorecer la permanencia de flujos de trabajo. AOIF describe la posición competitiva como líder, pero no aporta cuota de mercado ni métricas de retención para cuantificar esa ventaja.
 
-- DocuSign opera una plataforma de suscripción para firma electrónica y gestión de acuerdos, con aplicaciones en empresas y agencias del gobierno federal de Estados Unidos.
-- AOIF reporta crecimiento de ingresos de 8,59%, margen operativo de 11,96% y ROIC de 26,08%; faltan período, definiciones y series comparables para valorar la persistencia de esas cifras.
-- DDD describe crecimiento histórico de ingresos y FCF y estabilidad del margen bruto. La evidencia suministrada no incluye los valores necesarios para verificar la magnitud, duración o causas de esas tendencias.
-- La adopción y monetización de IAM, CLM y generación de documentos podrían ampliar el crecimiento si se materializan. Esta posibilidad es una hipótesis, no un resultado confirmado.
-
-La combinación de crecimiento histórico y margen bruto estable es compatible con una oportunidad de crecimiento rentable, pero no basta para confirmar la calidad del negocio ni su atractivo de inversión. El paquete asigna un *discovery score* de 68,1 y el perfil **MULTIBAGGERS**; estas etiquetas son señales de selección para investigación, no evidencia de valor intrínseco ni una recomendación.
+**Conclusión de inversión:** la oportunidad de expansión es plausible, pero la evidencia disponible no basta para validar una tesis de multibagger ni para estimar un valor intrínseco robusto. La evaluación DDD clasifica el caso como **investigación requerida** y asigna una puntuación general de 48; esa puntuación es una salida del análisis, no una métrica financiera verificable.
 
 ## 6. Riesgos y Contra-Tesis
 
-### Riesgos principales
+- **Competencia e integración en plataformas mayores:** suites empresariales y otros proveedores podrían incorporar firma electrónica o gestión contractual en plataformas más amplias. AOIF evalúa este riesgo como de impacto alto y probabilidad alta.
+- **Ejecución de IAM y CLM:** si la adopción, retención o venta cruzada de estos productos es insuficiente, la compañía podría depender más de la firma electrónica y tener menos oportunidades de expansión. AOIF lo califica como riesgo de impacto alto y probabilidad media.
+- **Evidencia insuficiente sobre crecimiento de calidad:** no se proporcionaron métricas de retención bruta o neta, adopción por producto, crecimiento orgánico desglosado ni participación de mercado.
+- **Calidad y recurrencia del FCF:** el FCF reportado es favorable, pero faltan conciliaciones y series comparables que permitan determinar cuánto es recurrente.
+- **Liquidez y evolución de efectivo:** el saldo reportado de efectivo e inversiones disminuye entre FY 2026 y el 2026-10-30; el material no explica el movimiento. El current ratio de 0,64x no cruza el umbral de alerta de 0,5x usado por DDD, pero no sustituye un análisis de liquidez y vencimientos.
+- **Valoración:** los múltiplos proporcionados por AOIF son elevados, pero carecen de fecha y detalle metodológico; no bastan para determinar si el precio incorpora expectativas excesivas.
+- **Dilución y gobierno corporativo:** no hay datos comparables de acciones diluidas ni evidencia detallada para evaluar incentivos y asignación de capital.
 
-- **Competencia:** proveedores especializados y suites empresariales podrían limitar la diferenciación, retención o capacidad de fijación de precios.
-- **Adopción de nuevos productos:** IAM y CLM podrían no alcanzar la adopción o monetización esperadas, o no compensar la madurez del negocio de firma electrónica.
-- **Crecimiento no validado:** la serie reportada de ingresos no viene acompañada de datos sobre tamaño de mercado, penetración o retención.
-- **Calidad del FCF:** faltan detalles sobre sus impulsores, necesidades de reinversión y retornos incrementales. El FCF reportado depende de una sola fuente reconciliada en el paquete.
-- **Dilución:** no puede evaluarse la evolución de acciones diluidas por falta de una serie comparable.
-- **Moat limitado:** la evaluación recibida califica el moat como estrecho y no aporta métricas de retención, expansión o costos de cambio que demuestren su durabilidad.
+### Falsadores a monitorear
 
-### Triggers de falsación
-
-- Una reversión sostenida del crecimiento de ingresos reportado debilitaría la tesis de crecimiento.
-- Una caída sostenida del margen bruto frente a los niveles reportados cuestionaría la estabilidad económica del modelo.
-- La falta de adopción o contribución económica de IAM y CLM debilitaría la tesis de expansión de la plataforma.
-- Un deterioro sostenido de la generación de FCF, una vez que exista una serie comparable y verificable, cuestionaría la conversión del crecimiento en caja.
+- Los ingresos o el FCF dejan de crecer en periodos posteriores comparables.
+- No se demuestra adopción, retención o expansión de uso de IAM y CLM.
+- La venta cruzada no compensa la presión competitiva sobre la firma electrónica.
+- La conversión de ingresos a FCF se debilita al analizarla con conciliaciones y periodos comparables.
 
 ## 7. Catalizadores y Timeline
 
-No se identifican eventos fechados con una fecha esperada verificable. Los catalizadores siguientes son condicionales y no deben interpretarse como hitos confirmados.
-
-| Catalizador potencial | Fecha esperada | Impacto potencial | Evidencia disponible |
+| Catalizador | Fecha esperada | Impacto potencial | Estado de evidencia |
 |---|---|---|---|
-| Adopción y monetización de IAM, CLM y generación de documentos | No especificada | Podría respaldar el crecimiento si se traduce en uso e ingresos; también podría no alcanzar las expectativas. | Descripción del modelo de negocio en el paquete; sin métricas de adopción o contribución económica. |
-| Continuidad de la tendencia de ingresos y margen bruto | Próximos períodos de reporte; sin fecha especificada | Confirmaría o debilitaría la hipótesis de crecimiento con economía estable. | DDD describe tendencias históricas, sin cuantificar aquí la serie. |
-| Evolución de FCF | Próximos períodos de reporte; sin fecha especificada | Permitiría evaluar conversión de ingresos en caja, aunque sus impulsores aún no están desglosados. | DDD cita datos de FCF para períodos terminados entre el 31-01-2023 y el 31-07-2026. |
+| Confirmación de crecimiento de ingresos en nuevos periodos reportados | Próximos resultados; fecha no proporcionada | Positivo si se mantiene el crecimiento; negativo si se desacelera | El paquete muestra ingresos reportados mayores hasta FY 2026 y TTM, pero no aporta calendario de resultados |
+| Evidencia de adopción y venta cruzada de IAM, CLM y productos adyacentes | Por determinar | Positivo si mejora expansión y retención; negativo si no aparece tracción | Hipótesis; no se proporcionan métricas por producto |
+| Confirmación de crecimiento y recurrencia del FCF | Próximos periodos comparables; fecha no proporcionada | Positivo si el FCF es sostenible; negativo si el aumento depende de factores no recurrentes | FCF reportado, sin conciliación suficiente |
+| Evaluación del rango de objetivos de analistas registrado en DDD | Referencia al 2026-12-31 | No constituye un catalizador operativo ni una estimación de valor intrínseco | DDD reporta consenso de USD 85,80 y precio de USD 81,92 al 2026-10-30; rango de objetivos de USD 70 a USD 110 al 2026-12-31 |
+
+No se proporcionaron fechas confirmadas para lanzamientos, eventos corporativos o publicaciones de resultados. Los catalizadores operativos son, por tanto, hitos de seguimiento y no eventos calendarios confirmados.
 
 ## 8. Marco de Valoración
 
-Con la evidencia disponible no se puede estimar de forma robusta el valor intrínseco. AOIF califica el margen de seguridad como **insuficiente** y señala que faltan, entre otros datos, precio de referencia, deuda y caja, flujo de caja y supuestos necesarios para construir una valoración defendible.
+### Metodología apropiada
 
-Para una compañía de suscripción, un análisis posterior podría combinar:
+Para una compañía de software por suscripción, un análisis de valoración debería combinar:
 
-- valoración basada en flujo de caja descontado, con supuestos explícitos de crecimiento, márgenes, reinversión y conversión a FCF;
-- múltiplos de ingresos, EBITDA y FCF, contrastados con la evolución del crecimiento, la rentabilidad y la generación de caja;
-- análisis de sensibilidad a la retención, expansión de clientes, adopción y monetización de IAM/CLM, márgenes y dilución.
+- un modelo de flujo de caja descontado con escenarios explícitos de crecimiento, margen operativo, conversión a FCF e inversión necesaria;
+- múltiplos comparables de ingresos o beneficios, contextualizados por crecimiento, margen y retención;
+- análisis de sensibilidad a la adopción de IAM/CLM, expansión por cliente, competencia y evolución del FCF.
 
-Los múltiplos reportados —PER de 50,55 y EV/EBITDA de 33,53— son insuficientes sin fecha, método de cálculo y contexto de comparables. El FCF yield reportado de cero no puede interpretarse con confianza sin conocer su definición y los datos subyacentes.
+Los materiales no aportan datos suficientes para completar de forma robusta esas metodologías: faltan series financieras comparables y conciliadas, métricas de retención y expansión, acciones diluidas, fecha de referencia consistente y supuestos verificables para crecimiento y márgenes.
 
-### Referencias observadas de mercado y escenarios
+### Anclas disponibles y limitaciones
 
-DDD informa una cotización observada de **USD 81,92 al 30-10-2026** y un consenso observado de precio objetivo de **USD 73,90 al 02-12-2026**. Las fechas son distintas y el consenso es una referencia de mercado, no una valoración intrínseca.
+- AOIF reporta P/E de 50,55x y EV/EBITDA de 33,53x, sin fecha ni metodología detallada.
+- AOIF indica un FCF yield de 0 y señala que no se proporciona una serie de FCF ni la base de cálculo.
+- DDD reporta un precio de USD 81,92 al 2026-10-30 y un consenso de precio objetivo de USD 85,80; no se aportan aquí metodología ni distribución de estimaciones.
+- El análisis DDD presenta escenarios de USD 70 y USD 110 al 2026-12-31 con horizonte al 2027-12-31, explícitamente como referencias basadas en extremos de objetivos de analistas, **no como valoraciones intrínsecas**.
 
-| Escenario de referencia | Horizonte | Precio objetivo | Interpretación |
-|---|---|---:|---|
-| Bajo (bear) | 02-12-2027 | USD 60 | Ancla en el extremo bajo del rango de objetivos de analistas observado; no es una valoración intrínseca propia. |
-| Alto (bull) | 02-12-2027 | USD 90 | Ancla en el extremo alto del rango observado; no es una valoración intrínseca propia. |
-
-La dispersión de objetivos deja abierta una diferencia relevante entre escenarios, pero el material no incluye las estimaciones desglosadas ni los supuestos necesarios para analizarla. Por tanto, estos valores deben tratarse únicamente como anclas observadas y no como precios objetivo derivados de un modelo propio.
+En consecuencia, **no se valida un error de valoración ni se estima un valor intrínseco** con la evidencia disponible. El margen de seguridad se considera insuficiente en AOIF.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Qué retención, expansión de clientes y penetración de mercado sostienen el crecimiento de ingresos?
-2. ¿Cuál es la adopción de IAM y CLM, y qué contribución generan a ingresos y margen?
-3. ¿Cómo evolucionan el margen bruto, el margen operativo y el FCF en una serie comparable y con períodos definidos?
-4. ¿Qué explica la generación de FCF y cuánto requiere el negocio para reinversión?
-5. ¿Cuáles son los retornos sobre capital y la rentabilidad de la reinversión incremental?
-6. ¿Cómo han evolucionado las acciones diluidas y qué efecto tiene la compensación basada en acciones?
-7. ¿Cuál es la posición de liquidez neta, incluida la deuda y la caja?
-8. ¿Qué evidencia cuantitativa sustenta la calificación de liderazgo y la evaluación de un moat estrecho frente a [[ADBE]], [[ACN]] y otros competidores?
-9. ¿Cuáles son los incentivos del equipo directivo, la propiedad de insiders y la composición del board?
-10. ¿Qué supuestos de mercado, crecimiento y rentabilidad explican el consenso de analistas y su dispersión?
-11. ¿Qué período y metodología corresponden a las métricas de crecimiento, margen operativo, ROIC, PER, EV/EBITDA y FCF yield reportadas por AOIF?
+1. ¿Cuál es el mercado direccionable y qué penetración tiene DocuSign por producto, geografía y segmento de clientes?
+2. ¿Qué muestran la retención bruta y neta, la expansión de clientes y el comportamiento por cohortes?
+3. ¿Qué proporción de ingresos y crecimiento proviene de eSignature, IAM, CLM y productos adyacentes?
+4. ¿Hay evidencia de adopción y venta cruzada de IAM/CLM en clientes existentes, y cómo se compara con la adquisición de clientes nuevos?
+5. ¿Cuál es el crecimiento orgánico por producto y geografía, y cómo se reconcilia con los ingresos consolidados?
+6. ¿Cómo se concilia el FCF reportado con el flujo operativo, las inversiones, la compensación basada en acciones y otras partidas relevantes? ¿Es comparable entre periodos?
+7. ¿Qué explica la reducción reportada de efectivo e inversiones entre FY 2026 y el 2026-10-30?
+8. ¿Cuál es la evolución de acciones diluidas, deuda y obligaciones financieras?
+9. ¿Qué evidencia primaria respalda la evaluación de liderazgo, incentivos, alineamiento de insiders y asignación de capital?
+10. ¿Cómo se comparan el producto, la retención y la oferta de DocuSign con proveedores de firma y suites empresariales, incluidas compañías relacionadas como [[ADBE]] y [[ACN]]?
+11. ¿Qué supuestos sostienen los múltiplos reportados y los objetivos de analistas, y cómo cambiaría la valoración bajo escenarios distintos de crecimiento y margen?
+
+**Prioridad de investigación:** obtener series financieras y métricas operativas comparables, validar fuentes primarias y medir retención y adopción de IAM/CLM antes de actualizar la tesis o construir una valoración intrínseca.
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[AAPL|Apple Inc.]], [[ACN|Accenture plc]], [[ADBE|Adobe Inc.]], [[ADI|Analog Devices, Inc.]], [[ADP|Automatic Data Processing, Inc.]], [[ALAB|Astera Labs, Inc.]], [[AMAT|Applied Materials, Inc.]], [[AMD|Advanced Micro Devices, Inc.]], [[ARM|Arm Holdings plc]], [[ASML|ASML Holding N.V.]], [[AVGO|Broadcom Inc.]], [[BB|BlackBerry Limited]], [[CLS|Celestica Inc.]], [[CRM|Salesforce, Inc.]], [[CRWD|CrowdStrike Holdings, Inc.]], [[CSCO|Cisco Systems, Inc.]], [[GRMN|Garmin Ltd.]], [[HPQ|HP Inc.]], [[MSFT|Microsoft Corporation]], [[MSI|Motorola Solutions, Inc.]], [[NVDA|NVIDIA Corporation]], [[PANW|Palo Alto Networks, Inc.]], [[SNOW|Snowflake Inc.]], [[SONY|Sony Group Corporation]], [[SWKS|Skyworks Solutions, Inc.]], [[TSM|Taiwan Semiconductor Manufacturing Company Limited]], [[TWLO|Twilio Inc.]], [[TXN|Texas Instruments Incorporated]], [[VRSN|VeriSign, Inc.]], [[XYZ|Block, Inc.]]
+- **Same Sector**: [[AAPL|Apple Inc.]], [[ACN|Accenture plc]], [[ADBE|Adobe Inc.]], [[ADI|Analog Devices, Inc.]], [[ADP|Automatic Data Processing, Inc.]], [[ALAB|Astera Labs, Inc.]], [[AMAT|Applied Materials, Inc.]], [[AMD|Advanced Micro Devices, Inc.]], [[ARM|Arm Holdings plc]], [[ASML|ASML Holding N.V.]], [[AVGO|Broadcom Inc.]], [[BB|BlackBerry Limited]], [[CLS|Celestica Inc.]], [[CRM|Salesforce, Inc.]], [[CRWD|CrowdStrike Holdings, Inc.]], [[CSCO|Cisco Systems, Inc.]], [[GRMN|Garmin Ltd.]], [[HPQ|HP Inc.]], [[MSFT|Microsoft Corporation]], [[MSI|Motorola Solutions, Inc.]], [[NVDA|NVIDIA Corporation]], [[PAGS|PagSeguro Digital Ltd.]], [[PANW|Palo Alto Networks, Inc.]], [[SNOW|Snowflake Inc.]], [[SONY|Sony Group Corporation]], [[SWKS|Skyworks Solutions, Inc.]], [[TSM|Taiwan Semiconductor Manufacturing Company Limited]], [[TWLO|Twilio Inc.]], [[TXN|Texas Instruments Incorporated]], [[VRSN|VeriSign, Inc.]], [[XYZ|Block, Inc.]]
 - **Same Industry**: [[ADBE|Adobe Inc.]], [[ADP|Automatic Data Processing, Inc.]], [[CRM|Salesforce, Inc.]], [[SNOW|Snowflake Inc.]]

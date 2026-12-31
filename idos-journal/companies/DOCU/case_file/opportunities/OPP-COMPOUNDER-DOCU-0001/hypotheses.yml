@@ -1,220 +1,219 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: La compañía informa una tasa de retención neta de ingresos inferior
-      al 100%.
+  - condition: La métrica comparable de ingresos o valor contratado de IAM/CLM crece
+      menos de 10% interanual en el ejercicio fiscal terminado en enero de 2028.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La retención neta cae por debajo del 100% en dos informes trimestrales
-      consecutivos anteriores a la fecha objetivo.
+  - condition: La empresa informa una contracción interanual de esa métrica.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía deja de divulgar la métrica y no ofrece otra medida comparable
-      que permita verificar la retención y expansión de clientes.
+  - condition: La dirección atribuye el crecimiento de IAM/CLM principalmente a descuentos
+      que reducen el ingreso neto por cliente.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La compañía informa una tasa de retención neta de ingresos inferior al 100%.
-  - La retención neta cae por debajo del 100% en dos informes trimestrales consecutivos
-    anteriores a la fecha objetivo.
-  - La compañía deja de divulgar la métrica y no ofrece otra medida comparable que
-    permita verificar la retención y expansión de clientes.
+  - La métrica comparable de ingresos o valor contratado de IAM/CLM crece menos de
+    10% interanual en el ejercicio fiscal terminado en enero de 2028.
+  - La empresa informa una contracción interanual de esa métrica.
+  - La dirección atribuye el crecimiento de IAM/CLM principalmente a descuentos que
+    reducen el ingreso neto por cliente.
   horizon: medio
   id: H1-OPP-COMPOUNDER-DOCU-0001
   opportunity_id: OPP-COMPOUNDER-DOCU-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 100.0
+    deadline: '2028-04-30'
+    expected: 20.0
     met: null
-    metric: Tasa de retención neta de ingresos
-    prediction: En el informe anual correspondiente al ejercicio fiscal que termina
-      en enero de 2028, DocuSign reportará una tasa de retención neta de ingresos
-      de al menos el 100%.
-    unit: por ciento o más
+    metric: Crecimiento interanual de ingresos o valor contratado de IAM/CLM
+    prediction: En el ejercicio fiscal que termine en enero de 2028, DocuSign informará
+      que los ingresos o el valor contratado atribuible a IAM/CLM creció al menos
+      20% interanual. Si la empresa no divulga una métrica cuantificable y comparable,
+      la hipótesis se considerará no confirmada, no automáticamente falsada.
+    unit: porcentaje
   priority: critical
   probability: 0.5
-  rationale: La expansión desde la firma electrónica hacia automatización y gestión
-    del ciclo contractual puede elevar el gasto de clientes existentes. La hipótesis
-    depende de que la adopción se traduzca en compras incrementales y retención, no
-    solo en interés comercial. La evidencia disponible en el contexto no permite dar
-    por demostrada esa conversión.
-  review_trigger: Dejar de creerla si DocuSign informa retención neta inferior al
-    100% en dos trimestres consecutivos o confirma que la expansión de IAM y CLM no
-    está compensando las contracciones de clientes existentes.
+  rationale: La base recurrente de eSignature ofrece una vía de venta cruzada hacia
+    productos de mayor alcance en el ciclo de acuerdos. La tesis depende de que esos
+    productos generen adopción y ventas medibles; la información disponible no aporta
+    métricas suficientes para confirmarlo.
+  review_trigger: Dejar de creerla si, al publicarse los resultados del ejercicio
+    fiscal terminado en enero de 2028, la métrica comparable de IAM/CLM crece menos
+    de 10% interanual o se contrae. Si no se divulga una métrica verificable para
+    esa fecha, mantenerla como no demostrada y no usarla como soporte de valoración.
   secondary_hypotheses: []
-  statement: 'DocuSign ampliará el valor generado por su base instalada: la adopción
-    de IAM y de soluciones de gestión contractual ayudará a sostener la retención
-    neta de ingresos por encima del 100%.'
-  status: ACTIVE
-  ticker: DOCU
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: Los ingresos por suscripción del ejercicio fiscal terminado en enero
-      de 2028 crecen menos del 7% interanual.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Los ingresos por suscripción registran crecimiento interanual inferior
-      al 5% en dos trimestres consecutivos antes de la fecha objetivo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La compañía atribuye la desaceleración a menor expansión de clientes
-      o a una conversión insuficiente de IAM/CLM, sin revisar al alza su perspectiva
-      de crecimiento.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - Los ingresos por suscripción del ejercicio fiscal terminado en enero de 2028 crecen
-    menos del 7% interanual.
-  - Los ingresos por suscripción registran crecimiento interanual inferior al 5% en
-    dos trimestres consecutivos antes de la fecha objetivo.
-  - La compañía atribuye la desaceleración a menor expansión de clientes o a una conversión
-    insuficiente de IAM/CLM, sin revisar al alza su perspectiva de crecimiento.
-  horizon: medio
-  id: H2-OPP-COMPOUNDER-DOCU-0001
-  opportunity_id: OPP-COMPOUNDER-DOCU-0001
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-03-31'
-    expected: 7.0
-    met: null
-    metric: Crecimiento interanual de ingresos por suscripción en el ejercicio fiscal
-      terminado en enero de 2028
-    prediction: Los ingresos por suscripción del ejercicio fiscal que termina en enero
-      de 2028 crecerán al menos un 7% respecto al ejercicio fiscal anterior.
-    unit: por ciento o más
-  priority: critical
-  probability: 0.5
-  rationale: La tesis positiva supone que nuevos productos y mayores ventas a clientes
-    existentes sostienen los ingresos recurrentes. Si IAM no convierte adopción en
-    contratos e ingresos, la madurez de la firma electrónica y la competencia pueden
-    limitar el crecimiento. Esta hipótesis evalúa el resultado agregado sin asumir
-    que una categoría de producto atractiva ya constituye una ventaja defendible.
-  review_trigger: Dejar de creerla si la guía de ingresos por suscripción para el
-    ejercicio fiscal terminado en enero de 2028 implica crecimiento inferior al 7%,
-    o si dos trimestres consecutivos muestran crecimiento inferior al 5%.
-  secondary_hypotheses:
-  - H1-OPP-COMPOUNDER-DOCU-0001
-  statement: El crecimiento de DocuSign se estabilizará por encima del ritmo de una
-    actividad en contracción, porque la monetización de IAM y la gestión contractual
-    compensará parte de la madurez de eSignature.
+  statement: DocuSign ampliará la adopción de IAM/CLM y convertirá la gestión de acuerdos
+    en una fuente de crecimiento incremental, más allá de la firma electrónica.
   status: ACTIVE
   ticker: DOCU
   version: 1
 - confidence: 0.0
   falsification:
   - condition: El margen de flujo de caja libre del ejercicio fiscal terminado en
-      enero de 2028 es inferior al 20%.
+      enero de 2028 es inferior a 17%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El margen de flujo de caja libre cae por debajo del 18% durante dos
-      trimestres consecutivos, sin que la compañía identifique factores temporales
-      y acotados.
+  - condition: El flujo de caja libre anual es negativo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La generación de caja se sostiene únicamente mediante reducciones de
-      inversión o gastos que comprometen la capacidad de desarrollar y vender IAM/CLM.
+  - condition: La compañía reduce su margen de caja libre en al menos 5 puntos porcentuales
+      frente al ejercicio fiscal anterior y atribuye la caída a mayores costes recurrentes
+      de adquisición, soporte o desarrollo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
   - El margen de flujo de caja libre del ejercicio fiscal terminado en enero de 2028
-    es inferior al 20%.
-  - El margen de flujo de caja libre cae por debajo del 18% durante dos trimestres
-    consecutivos, sin que la compañía identifique factores temporales y acotados.
-  - La generación de caja se sostiene únicamente mediante reducciones de inversión
-    o gastos que comprometen la capacidad de desarrollar y vender IAM/CLM.
+    es inferior a 17%.
+  - El flujo de caja libre anual es negativo.
+  - La compañía reduce su margen de caja libre en al menos 5 puntos porcentuales frente
+    al ejercicio fiscal anterior y atribuye la caída a mayores costes recurrentes
+    de adquisición, soporte o desarrollo.
+  horizon: medio
+  id: H2-OPP-COMPOUNDER-DOCU-0001
+  opportunity_id: OPP-COMPOUNDER-DOCU-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-04-30'
+    expected: 20.0
+    met: null
+    metric: Margen de flujo de caja libre en el ejercicio fiscal terminado en enero
+      de 2028
+    prediction: En el ejercicio fiscal terminado en enero de 2028, el margen de flujo
+      de caja libre —flujo de caja libre dividido por ingresos— será de al menos 20%,
+      calculado con las cifras reportadas por la empresa.
+    unit: porcentaje de ingresos, mínimo
+  priority: critical
+  probability: 0.5
+  rationale: La evidencia entregada apunta a generación relevante de caja, aunque
+    no permite evaluar por sí sola su sostenibilidad ni la evolución del balance.
+    Una expansión de IAM/CLM que requiriera un deterioro persistente de caja debilitaría
+    la tesis de monetización rentable.
+  review_trigger: Dejar de creerla cuando se publiquen los resultados del ejercicio
+    fiscal terminado en enero de 2028 si el margen de flujo de caja libre es inferior
+    a 17% o el flujo de caja libre anual es negativo.
+  secondary_hypotheses:
+  - H1-OPP-COMPOUNDER-DOCU-0001
+  statement: DocuSign conservará una generación de caja libre robusta mientras financia
+    la expansión de productos, sin deterioro material de su margen de caja libre.
+  status: ACTIVE
+  ticker: DOCU
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: Los ingresos del ejercicio fiscal terminado en enero de 2028 crecen
+      menos de 3% interanual.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: Los ingresos anuales se contraen.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El crecimiento reportado depende de adquisiciones, cambios contables
+      o efectos de tipo de cambio que impidan observar crecimiento orgánico comparable.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - Los ingresos del ejercicio fiscal terminado en enero de 2028 crecen menos de 3%
+    interanual.
+  - Los ingresos anuales se contraen.
+  - El crecimiento reportado depende de adquisiciones, cambios contables o efectos
+    de tipo de cambio que impidan observar crecimiento orgánico comparable.
   horizon: medio
   id: H3-OPP-COMPOUNDER-DOCU-0001
   opportunity_id: OPP-COMPOUNDER-DOCU-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 20.0
+    deadline: '2028-04-30'
+    expected: 5.0
     met: null
-    metric: Margen de flujo de caja libre en el ejercicio fiscal terminado en enero
+    metric: Crecimiento interanual de ingresos del ejercicio fiscal terminado en enero
       de 2028
-    prediction: En el ejercicio fiscal que termina en enero de 2028, el margen de
-      flujo de caja libre de DocuSign será de al menos el 20% de los ingresos.
-    unit: por ciento de los ingresos o más
+    prediction: Los ingresos del ejercicio fiscal terminado en enero de 2028 serán
+      al menos 5% superiores a los del ejercicio fiscal terminado en enero de 2027,
+      según los estados financieros publicados.
+    unit: porcentaje, mínimo
   priority: important
   probability: 0.5
-  rationale: Una base instalada de firma electrónica y un modelo de suscripción pueden
-    sostener generación de caja aun cuando el crecimiento sea moderado. La hipótesis
-    se debilita si la expansión de producto exige gastos crecientes o si la menor
-    monetización deteriora la conversión de ingresos en caja.
-  review_trigger: Dejar de creerla si la guía anual implica un margen de flujo de
-    caja libre inferior al 20% o si el margen reportado queda por debajo del 18% durante
-    dos trimestres consecutivos.
+  rationale: La firma electrónica recurrente puede sostener ingresos, pero su madurez
+    y la falta de datos de adopción, retención y ventas por producto hacen incierta
+    una aceleración. La predicción exige crecimiento positivo y verificable, sin asumir
+    que la opción de IAM/CLM ya está probada.
+  review_trigger: Dejar de creerla al publicarse los resultados del ejercicio fiscal
+    terminado en enero de 2028 si el crecimiento interanual de ingresos es inferior
+    a 3% o si los ingresos se contraen.
   secondary_hypotheses:
-  - H2-OPP-COMPOUNDER-DOCU-0001
-  statement: DocuSign mantendrá una generación de caja libre elevada mientras financia
-    la transición hacia una plataforma más amplia de acuerdos.
+  - H1-OPP-COMPOUNDER-DOCU-0001
+  statement: La actividad de DocuSign crecerá a un ritmo compatible con una expansión
+    gradual de monetización, pero no con una aceleración suficiente para justificar
+    una prima de valoración basada únicamente en IAM/CLM.
   status: ACTIVE
   ticker: DOCU
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total de DOCU supera al de IGV en más de 5 puntos porcentuales
-      durante el periodo definido.
+  - condition: DOCU obtiene un rendimiento total igual o inferior al de IGV en el
+      periodo definido.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Antes de la fecha objetivo, DocuSign demuestra simultáneamente crecimiento
-      de ingresos por suscripción igual o superior al 7% y retención neta de ingresos
-      igual o superior al 100%, y la acción supera a IGV en más de 5 puntos porcentuales.
+  - condition: DOCU supera a IGV por menos de 10 puntos porcentuales.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La acción supera a IGV, pero durante el periodo la empresa no muestra
+      crecimiento verificable de IAM/CLM ni mantiene la generación de caja prevista
+      en H2.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total de DOCU supera al de IGV en más de 5 puntos porcentuales
-    durante el periodo definido.
-  - Antes de la fecha objetivo, DocuSign demuestra simultáneamente crecimiento de
-    ingresos por suscripción igual o superior al 7% y retención neta de ingresos igual
-    o superior al 100%, y la acción supera a IGV en más de 5 puntos porcentuales.
+  - DOCU obtiene un rendimiento total igual o inferior al de IGV en el periodo definido.
+  - DOCU supera a IGV por menos de 10 puntos porcentuales.
+  - La acción supera a IGV, pero durante el periodo la empresa no muestra crecimiento
+    verificable de IAM/CLM ni mantiene la generación de caja prevista en H2.
   horizon: medio
   id: H4-OPP-COMPOUNDER-DOCU-0001
   opportunity_id: OPP-COMPOUNDER-DOCU-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
-    expected: 5.0
+    deadline: '2028-06-30'
+    expected: 10.0
     met: null
-    metric: Rendimiento total de DOCU menos rendimiento total de IGV entre 2026-12-02
-      y 2027-12-02
-    prediction: Entre el cierre del 2 de diciembre de 2026 y el 2 de diciembre de
-      2027, el rendimiento total de la acción de DOCU, incluidos dividendos, no superará
-      en más de 5 puntos porcentuales el rendimiento total del ETF iShares Expanded
-      Tech-Software Sector (IGV).
-    unit: puntos porcentuales o menos
+    metric: Rendimiento total acumulado de DOCU frente a IGV
+    prediction: Entre el cierre del 31 de diciembre de 2026 y el cierre del 30 de
+      junio de 2028, el rendimiento total de DOCU, incluidos dividendos si los hubiera,
+      superará al rendimiento total de IGV en al menos 10 puntos porcentuales.
+    unit: puntos porcentuales de exceso de rendimiento
   priority: important
   probability: 0.5
-  rationale: Una oportunidad de producto no garantiza una ventaja competitiva ni una
-    expansión suficiente de ingresos y márgenes. Sin mejoras observables en métricas
-    de negocio, el mercado puede seguir valorando a DocuSign como una empresa expuesta
-    a la madurez de eSignature, en vez de como una plataforma de acuerdos en expansión.
-  review_trigger: Dejar de creerla el 2027-12-02 si DOCU supera a IGV en más de 5
-    puntos porcentuales en rendimiento total durante el periodo, o antes si se cumplen
-    los criterios conjuntos de mejora operativa y rendimiento relativo.
+  rationale: La valoración descrita parece aproximadamente razonable frente a las
+    referencias disponibles, no claramente infravalorada. Por ello, una rentabilidad
+    relativa superior requeriría que los resultados reduzcan el riesgo de que el mercado
+    esté anticipando una expansión de monetización todavía no demostrada.
+  review_trigger: Dejar de creerla al cierre del 2028-06-30 si la rentabilidad total
+    acumulada de DOCU desde el 2026-12-31 no supera la de IGV por al menos 10 puntos
+    porcentuales. Si no hay datos suficientes para verificar la adopción de IAM/CLM,
+    no atribuir un rendimiento superior a la confirmación de esta tesis.
   secondary_hypotheses:
   - H1-OPP-COMPOUNDER-DOCU-0001
   - H2-OPP-COMPOUNDER-DOCU-0001
-  statement: La acción de DocuSign no superará de forma significativa al sector de
-    software si no aparecen pruebas verificables de crecimiento, retención y monetización
-    incremental de IAM/CLM.
+  - H3-OPP-COMPOUNDER-DOCU-0001
+  statement: Durante los próximos 18 meses, DOCU superará el rendimiento total del
+    índice iShares Expanded Tech-Software Sector ETF (IGV) si el mercado reconoce
+    avances verificables en IAM/CLM y la resiliencia de su caja.
   status: ACTIVE
   ticker: DOCU
   version: 1

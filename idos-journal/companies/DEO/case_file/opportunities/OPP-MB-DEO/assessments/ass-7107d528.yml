@@ -1,0 +1,28 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación fundamental requerida'
+- 'Market error: No se puede validar un error de valoración con la evidencia disponible;
+  los precios objetivo son anclas observadas del consenso, no una valoración intrínseca
+  independiente.'
+- 'Thesis: La evidencia disponible muestra una empresa de bebidas alcohólicas con
+  flujo de caja libre positivo en FY 2022–FY 2026, pero ingresos y margen bruto inferiores
+  en FY 2026 a FY 2023 y beneficio neto de'
+generated_at: '2026-12-31T18:54:53.657183-03:00'
+id: ass-7107d528
+recommendation: REVIEW
+risks:
+- detalle: Los ingresos bajaron de 20,555 en FY 2023 a 19,643 en FY 2026; el beneficio
+    neto bajó de 4,445 a 1,737 en el mismo período.
+  riesgo: Tendencia financiera
+- detalle: El historial reporta deuda total de 22,196 y efectivo e inversiones de
+    1,781 para FY 2026; no se valida net_debt_ebitda por incompatibilidad de escala
+    en los datos de entrada.
+  riesgo: Apalancamiento
+- detalle: No se aportan series de acciones diluidas, intereses pagados, ni datos
+    suficientes para verificar penetración, retornos sobre capital o evolución por
+    marca y geografía.
+  riesgo: Calidad y cobertura de datos
+score: 61
+status: COMPLETED
+version: '3.0'

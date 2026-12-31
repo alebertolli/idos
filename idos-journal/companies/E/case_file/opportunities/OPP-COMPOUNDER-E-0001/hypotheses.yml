@@ -1,19 +1,22 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: La producción media de 2027 resulta inferior o igual a la de 2026.
+  - condition: El flujo de caja operativo ajustado cae más que el promedio de la variación
+      porcentual de los indicadores de Brent y márgenes de gas en 2027.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Eni informa de interrupciones o retrasos que impiden alcanzar un crecimiento
-      interanual del 3%.
+  - condition: La dirección atribuye una parte material del deterioro del flujo de
+      caja operativo a efectos de integración o compensación entre segmentos que no
+      se materializaron.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La producción media de 2027 resulta inferior o igual a la de 2026.
-  - Eni informa de interrupciones o retrasos que impiden alcanzar un crecimiento interanual
-    del 3%.
+  - El flujo de caja operativo ajustado cae más que el promedio de la variación porcentual
+    de los indicadores de Brent y márgenes de gas en 2027.
+  - La dirección atribuye una parte material del deterioro del flujo de caja operativo
+    a efectos de integración o compensación entre segmentos que no se materializaron.
   horizon: medio
   id: H1-OPP-COMPOUNDER-E-0001
   opportunity_id: OPP-COMPOUNDER-E-0001
@@ -21,50 +24,50 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-03-31'
-    expected: 3.0
+    expected: 0.0
     met: null
-    metric: Variación interanual de la producción media de hidrocarburos
-    prediction: En el ejercicio 2027, la producción media anual de hidrocarburos será
-      al menos un 3% superior a la media de 2026, según la métrica operativa comparable
-      que publique Eni.
-    unit: porcentaje mínimo
-  priority: important
+    metric: Variación del flujo de caja operativo ajustado frente al promedio de la
+      variación porcentual de Brent y del indicador de márgenes de gas
+    prediction: En el ejercicio 2027, el flujo de caja operativo ajustado publicado
+      por Eni disminuirá menos, en términos porcentuales, que el promedio de la variación
+      porcentual del Brent y del indicador de referencia de márgenes de gas que la
+      compañía utilice en sus resultados. Se calculará con datos anuales comparables
+      publicados por Eni.
+    unit: variación del flujo de caja menos variación promedio de los indicadores;
+      resultado superior a 0 puntos porcentuales
+  priority: critical
   probability: 0.5
-  rationale: La tesis sostiene que el mercado podría infravalorar el crecimiento del
-    negocio de gas y LNG y la capacidad de Eni para convertir su cartera de proyectos
-    en producción. La hipótesis se comprobará con los datos operativos publicados
-    por la compañía, sin presuponer volúmenes actuales no aportados.
-  review_trigger: Dejar de creerla si los resultados anuales de 2027, publicados hasta
-    2028-03-31, muestran crecimiento interanual inferior al 3%, o si antes de esa
-    fecha Eni reduce formalmente su previsión de producción para 2027 por debajo de
-    ese umbral.
-  secondary_hypotheses: []
-  statement: La producción de hidrocarburos de Eni crecerá en 2027, impulsada por
-    la puesta en marcha y la contribución de nuevos proyectos, pese a la volatilidad
-    de los precios de las materias primas.
+  rationale: La diversificación entre actividades puede compensar parcialmente el
+    deterioro de márgenes de un segmento con resultados más resistentes en otros.
+    La tesis plantea este mecanismo, pero la información disponible no demuestra todavía
+    que la compensación sea suficiente.
+  review_trigger: Dejaremos de creerla si los resultados anuales de 2027, publicados
+    a más tardar el 2028-03-31, muestran que el flujo de caja operativo ajustado cayó
+    más que el promedio de la variación porcentual de Brent y del indicador de márgenes
+    de gas usado por Eni.
+  secondary_hypotheses:
+  - H2-OPP-COMPOUNDER-E-0001
+  statement: La integración de las actividades de hidrocarburos, gas y energía amortiguará
+    parcialmente la volatilidad operativa de Eni durante 2027.
   status: ACTIVE
   ticker: E
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El flujo de caja libre anual de 2027 es cero o negativo.
+  - condition: El gasto de capital de 2027 supera el flujo de caja operativo ajustado
+      de 2027.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La razón deuda neta/EBITDA ajustado supera 1,5 veces al cierre de 2027.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La compañía no proporciona información suficiente para reconciliar
-      deuda neta y EBITDA ajustado, impidiendo verificar la métrica.
+  - condition: La compañía excluye del indicador de gasto de capital desembolsos relevantes
+      de proyectos o nuevas energías que impidan una comparación homogénea.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El flujo de caja libre anual de 2027 es cero o negativo.
-  - La razón deuda neta/EBITDA ajustado supera 1,5 veces al cierre de 2027.
-  - La compañía no proporciona información suficiente para reconciliar deuda neta
-    y EBITDA ajustado, impidiendo verificar la métrica.
+  - El gasto de capital de 2027 supera el flujo de caja operativo ajustado de 2027.
+  - La compañía excluye del indicador de gasto de capital desembolsos relevantes de
+    proyectos o nuevas energías que impidan una comparación homogénea.
   horizon: medio
   id: H2-OPP-COMPOUNDER-E-0001
   opportunity_id: OPP-COMPOUNDER-E-0001
@@ -72,81 +75,127 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-03-31'
-    expected: 1.5
+    expected: 1.0
     met: null
-    metric: Flujo de caja libre 2027 y deuda neta/EBITDA ajustado al cierre de 2027
-    prediction: En el ejercicio 2027, Eni reportará flujo de caja libre anual positivo
-      y una razón deuda neta/EBITDA ajustado no superior a 1,5 veces, usando las definiciones
-      comparables que publique la compañía.
-    unit: Flujo de caja libre superior a 0 EUR; apalancamiento máximo de 1,5 veces
+    metric: Gasto de capital dividido por flujo de caja operativo ajustado
+    prediction: La razón entre gasto de capital y flujo de caja operativo ajustado
+      de 2027 será igual o inferior a 1,00, usando las definiciones comparables que
+      Eni publique para ambas métricas.
+    unit: veces o menos
   priority: critical
   probability: 0.5
-  rationale: La tesis plantea que el mercado puede subestimar la capacidad de generación
-    de caja de Eni. La prueba requiere observar tanto el flujo de caja libre como
-    la deuda neta en las divulgaciones de la compañía; no se presupone una cifra de
-    deuda actual que no está disponible en el contexto.
-  review_trigger: Dejar de creerla si los resultados anuales de 2027 publicados hasta
-    2028-03-31 muestran flujo de caja libre no positivo o apalancamiento superior
-    a 1,5 veces; también si una actualización oficial anterior anticipa cualquiera
-    de esos resultados.
+  rationale: La resiliencia de la generación de caja solo sustenta retornos y solidez
+    financiera si el gasto de capital no excede de forma persistente los recursos
+    generados. La tesis identifica la disciplina de capital como condición clave,
+    pero los datos suministrados no permiten verificarla.
+  review_trigger: Dejaremos de creerla si los resultados anuales de 2027 publicados
+    antes del 2028-03-31 muestran una razón gasto de capital/flujo de caja operativo
+    ajustado superior a 1,00.
   secondary_hypotheses:
   - H1-OPP-COMPOUNDER-E-0001
-  statement: Eni generará flujo de caja libre positivo en 2027 y mantendrá su apalancamiento
-    neto ajustado por debajo de un umbral compatible con una estructura financiera
-    manejable.
+  statement: Eni mantendrá disciplina de capital en 2027, sin que el gasto de capital
+    supere el flujo de caja operativo ajustado del ejercicio.
   status: ACTIVE
   ticker: E
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de Eni no supera la del índice sectorial en al
-      menos 5 puntos porcentuales al 2027-12-02.
+  - condition: La deuda financiera neta comparable al cierre de 2027 supera en más
+      de un 10% la cifra de cierre de 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La rentabilidad total de Eni es inferior a la del índice sectorial
-      durante el periodo de medición.
+  - condition: Eni no publica datos suficientes para conciliar cambios de alcance,
+      adquisiciones y tipos de cambio; en ese caso, la predicción no podrá considerarse
+      confirmada.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de Eni no supera la del índice sectorial en al menos 5 puntos
-    porcentuales al 2027-12-02.
-  - La rentabilidad total de Eni es inferior a la del índice sectorial durante el
-    periodo de medición.
+  - La deuda financiera neta comparable al cierre de 2027 supera en más de un 10%
+    la cifra de cierre de 2026.
+  - Eni no publica datos suficientes para conciliar cambios de alcance, adquisiciones
+    y tipos de cambio; en ese caso, la predicción no podrá considerarse confirmada.
   horizon: medio
   id: H3-OPP-COMPOUNDER-E-0001
   opportunity_id: OPP-COMPOUNDER-E-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
-    expected: 5.0
+    deadline: '2028-03-31'
+    expected: 10.0
     met: null
-    metric: Rentabilidad total relativa de Eni frente al índice sectorial europeo
-      de energía
-    prediction: Entre el cierre del 2026-12-02 y el cierre del 2027-12-02, la rentabilidad
-      total de la acción de Eni, incluidos dividendos, superará en al menos 5 puntos
-      porcentuales la del índice sectorial europeo de energía seleccionado y mantenido
-      constante al inicio del periodo.
-    unit: puntos porcentuales de exceso de rentabilidad
+    metric: Aumento porcentual de deuda financiera neta comparable entre cierres de
+      2026 y 2027
+    prediction: La deuda financiera neta al cierre de 2027 no será más de un 10% superior
+      a la cifra comparable al cierre de 2026, según las definiciones de Eni y a tipos
+      de cambio constantes cuando la compañía publique esa conciliación.
+    unit: por ciento como máximo
   priority: important
   probability: 0.5
-  rationale: La tesis identifica una posible brecha entre los fundamentos de Eni y
-    la valoración de mercado, además de un posible exceso de descuento por el riesgo
-    cíclico. Una rentabilidad relativa positiva es una prueba observable de esa hipótesis
-    de revalorización, aunque no garantiza que la causa sea exclusivamente la mejora
-    fundamental.
-  review_trigger: Dejar de creerla si al cierre del 2027-12-02 la rentabilidad total
-    relativa acumulada es inferior a 5 puntos porcentuales, o si antes de esa fecha
-    Eni reduce materialmente su orientación de generación de caja o crecimiento para
-    2027.
+  rationale: Si la generación de caja es resiliente y la asignación de capital disciplinada,
+    la empresa debería poder evitar que el gasto financiado con deuda deteriore materialmente
+    su balance. La información disponible no proporciona una cifra de deuda inicial
+    ni permite cuantificar el riesgo actual.
+  review_trigger: Dejaremos de creerla si los resultados anuales de 2027, publicados
+    a más tardar el 2028-03-31, indican un aumento superior al 10% en deuda financiera
+    neta comparable frente al cierre de 2026.
   secondary_hypotheses:
   - H1-OPP-COMPOUNDER-E-0001
   - H2-OPP-COMPOUNDER-E-0001
-  statement: La acción de Eni superará al índice sectorial europeo de energía en rentabilidad
-    total durante los próximos doce meses, al reconocerse parcialmente su generación
-    de caja y sus perspectivas de crecimiento.
+  statement: Eni limitará el aumento de su deuda financiera neta durante 2027, incluso
+    si financia inversiones y distribuciones a accionistas.
+  status: ACTIVE
+  ticker: E
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La rentabilidad total de Eni menos la del índice de referencia es inferior
+      a 5 puntos porcentuales en el periodo definido.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La rentabilidad relativa no puede calcularse con precios de cierre
+      y dividendos verificables en euros para ambas inversiones.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La rentabilidad total de Eni menos la del índice de referencia es inferior a 5
+    puntos porcentuales en el periodo definido.
+  - La rentabilidad relativa no puede calcularse con precios de cierre y dividendos
+    verificables en euros para ambas inversiones.
+  horizon: medio
+  id: H4-OPP-COMPOUNDER-E-0001
+  opportunity_id: OPP-COMPOUNDER-E-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-01-15'
+    expected: 5.0
+    met: null
+    metric: Exceso de rentabilidad total de Eni frente al STOXX Europe 600 Oil & Gas
+    prediction: Entre el cierre del 2026-12-31 y el cierre del 2027-12-31, la rentabilidad
+      total de Eni, incluidos dividendos reinvertidos, superará en al menos 5 puntos
+      porcentuales la rentabilidad total del STOXX Europe 600 Oil & Gas, en euros
+      y sobre precios de cierre.
+    unit: puntos porcentuales como mínimo
+  priority: important
+  probability: 0.5
+  rationale: 'Si la integración reduce la sensibilidad de la caja y la dirección mantiene
+    disciplina de capital, el mercado podría reconocer una menor volatilidad financiera
+    relativa. Sin embargo, la información disponible no acredita infravaloración:
+    la cotización observada está ligeramente por encima del objetivo medio y mediano
+    del consenso, aunque dentro de su rango.'
+  review_trigger: Dejaremos de creerla si los datos de cierre del 2027-12-31 y los
+    dividendos devengados en el periodo, disponibles a más tardar el 2028-01-15, muestran
+    un exceso de rentabilidad inferior a 5 puntos porcentuales.
+  secondary_hypotheses:
+  - H1-OPP-COMPOUNDER-E-0001
+  - H2-OPP-COMPOUNDER-E-0001
+  - H3-OPP-COMPOUNDER-E-0001
+  statement: La acción de Eni obtendrá una rentabilidad total superior a la del índice
+    STOXX Europe 600 Oil & Gas durante 2027.
   status: ACTIVE
   ticker: E
   version: 1

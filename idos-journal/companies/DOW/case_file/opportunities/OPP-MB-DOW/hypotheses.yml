@@ -1,188 +1,192 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El retorno total de DOW menos el retorno total de XLB es inferior a
-      5 puntos porcentuales durante el periodo definido.
+  - condition: El margen bruto GAAP es inferior a 14% en cualquiera de los dos últimos
+      trimestres reportados antes de la fecha objetivo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La comparación no puede calcularse con precios ajustados por dividendos
-      disponibles públicamente.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El retorno total de DOW menos el retorno total de XLB es inferior a 5 puntos porcentuales
-    durante el periodo definido.
-  - La comparación no puede calcularse con precios ajustados por dividendos disponibles
-    públicamente.
-  horizon: medio
-  id: H4-OPP-MB-DOW
-  opportunity_id: OPP-MB-DOW
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-11-27'
-    expected: 5.0
-    met: null
-    metric: Retorno total de DOW menos retorno total de XLB
-    prediction: Entre el cierre del 2026-11-27 y el cierre del 2027-11-27, el retorno
-      total de DOW, incluidos dividendos, superará en al menos 5 puntos porcentuales
-      el retorno total de XLB, medidos en dólares y con dividendos reinvertidos.
-    unit: puntos porcentuales, al menos
-  priority: informational
-  probability: 0.5
-  rationale: Una mejora persistente del FCF y de la actividad podría reducir la percepción
-    de riesgo cíclico y favorecer el rendimiento relativo de la acción. No obstante,
-    la información disponible no cuantifica valoración, retornos sobre capital ni
-    ventaja competitiva, por lo que no permite afirmar que DOW esté mal valorada.
-  review_trigger: Dejar de creerla al cierre del 2027-11-27 si DOW no supera a XLB
-    por al menos 5 puntos porcentuales en retorno total desde el cierre del 2026-11-27.
-  secondary_hypotheses:
-  - H2-OPP-MB-DOW
-  statement: Si la recuperación de DOW es reconocida por el mercado, la acción superará
-    al ETF de materiales XLB durante los doce meses posteriores a la fecha de corte;
-    este resultado sería evidencia de revalorización relativa, no prueba por sí solo
-    de infravaloración.
-  status: ACTIVE
-  ticker: DOW
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El margen bruto TTM alcanza o supera 13% en un reporte publicado antes
-      o en la fecha objetivo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Dos trimestres consecutivos muestran una mejora del margen bruto que
-      sitúa el margen TTM en 13% o más.
+  - condition: La mejora del margen se debe principalmente a una partida contable
+      no recurrente y no a mayores volúmenes, mejor utilización o mejores márgenes
+      operativos.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen bruto TTM alcanza o supera 13% en un reporte publicado antes o en la
-    fecha objetivo.
-  - Dos trimestres consecutivos muestran una mejora del margen bruto que sitúa el
-    margen TTM en 13% o más.
+  - El margen bruto GAAP es inferior a 14% en cualquiera de los dos últimos trimestres
+    reportados antes de la fecha objetivo.
+  - La mejora del margen se debe principalmente a una partida contable no recurrente
+    y no a mayores volúmenes, mejor utilización o mejores márgenes operativos.
   horizon: medio
   id: H1-OPP-MB-DOW
   opportunity_id: OPP-MB-DOW
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-09-30'
-    expected: 13.0
+    deadline: '2027-12-31'
+    expected: 14.0
     met: null
-    metric: Margen bruto TTM
-    prediction: El margen bruto TTM reportado para el período terminado el 30 de septiembre
-      de 2027 será inferior a 13%.
-    unit: '%; se espera un resultado inferior al umbral'
+    metric: Margen bruto consolidado GAAP en cada uno de los dos últimos trimestres
+      reportados de 2027
+    prediction: El margen bruto consolidado GAAP será al menos 14% en cada uno de
+      los dos últimos trimestres reportados antes del 2027-12-31.
+    unit: '%'
   priority: critical
   probability: 0.5
-  rationale: Al 30 de septiembre de 2026, el margen bruto TTM era de 11,01% y el ingreso
-    neto TTM era negativo. Sin evidencia disponible de una mejora sostenida de precios,
-    volúmenes o costos, la hipótesis es que el avance de la rentabilidad será gradual
-    y seguirá expuesto a la ciclicidad de los mercados de materiales.
-  review_trigger: Dejar de creer esta hipótesis si un reporte trimestral publicado
-    antes del 30 de septiembre de 2027 muestra un margen bruto TTM de 13% o más.
+  rationale: Dow está expuesta a embalaje, infraestructura, movilidad y aplicaciones
+    de consumo; una mejora de volúmenes y utilización de capacidad puede absorber
+    mejor los costos fijos y favorecer los márgenes. Sin embargo, la pérdida neta
+    TTM y el margen bruto reducido hacen que la recuperación aún no esté demostrada.
+  review_trigger: Dejar de creerla si el informe del tercer trimestre de 2027 muestra
+    un margen bruto GAAP inferior a 12% y la dirección no identifica una mejora de
+    volúmenes o utilización para el cuarto trimestre.
   secondary_hypotheses: []
-  statement: La recuperación de la rentabilidad operativa de Dow será limitada durante
-    los próximos tres trimestres y no alcanzará un margen bruto TTM de 13% antes del
-    30 de septiembre de 2027.
+  statement: La recuperación cíclica de la demanda y de los márgenes en los negocios
+    de Dow elevará el margen bruto consolidado por encima del nivel TTM de 11,01%
+    observado al corte.
   status: ACTIVE
   ticker: DOW
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El FCF TTM es inferior a USD 1.500 millones en el reporte del período
-      terminado el 30 de septiembre de 2027.
+  - condition: El FCF de FY 2027 es inferior a 1.000 millones de dólares o negativo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Un reporte trimestral publicado antes de la fecha objetivo informa
-      FCF TTM negativo.
+  - condition: El FCF alcanza el umbral únicamente por una reducción de inversiones
+      de capital que deje esas inversiones más de 20% por debajo de FY 2026, sin mejora
+      del flujo de caja operativo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El FCF TTM es inferior a USD 1.500 millones en el reporte del período terminado
-    el 30 de septiembre de 2027.
-  - Un reporte trimestral publicado antes de la fecha objetivo informa FCF TTM negativo.
+  - El FCF de FY 2027 es inferior a 1.000 millones de dólares o negativo.
+  - El FCF alcanza el umbral únicamente por una reducción de inversiones de capital
+    que deje esas inversiones más de 20% por debajo de FY 2026, sin mejora del flujo
+    de caja operativo.
   horizon: medio
   id: H2-OPP-MB-DOW
   opportunity_id: OPP-MB-DOW
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-09-30'
-    expected: 1500.0
+    deadline: '2028-02-15'
+    expected: 1000.0
     met: null
-    metric: FCF TTM
-    prediction: El FCF TTM reportado para el período terminado el 30 de septiembre
-      de 2027 será de al menos USD 1.500 millones.
-    unit: USD millones o más
+    metric: FCF consolidado de FY 2027
+    prediction: El flujo de caja libre consolidado de FY 2027, definido como flujo
+      de caja operativo menos inversiones de capital, será de al menos 1.000 millones
+      de dólares.
+    unit: millones de dólares
   priority: critical
   probability: 0.5
-  rationale: El FCF TTM era aproximadamente USD 2.052 millones al 30 de septiembre
-    de 2026, mientras que el ingreso neto TTM era negativo en USD 905 millones. Esto
-    permite plantear que la caja podría mantenerse positiva, aunque la diferencia
-    entre ambas métricas requiere comprobar la evolución de capital de trabajo, inversión
-    y resultados operativos.
-  review_trigger: Dejar de creer esta hipótesis si Dow reporta FCF TTM negativo en
-    cualquier trimestre antes del 30 de septiembre de 2027.
-  secondary_hypotheses: []
-  statement: Dow conservará un flujo de caja libre TTM positivo hasta septiembre de
-    2027, pero la generación de caja por sí sola no será suficiente para demostrar
-    una recuperación integral de la rentabilidad.
+  rationale: El FCF TTM era positivo tras un FCF negativo en FY 2025, lo que ofrece
+    una señal inicial de recuperación. La pérdida neta TTM, el margen bruto bajo y
+    la deuda neta reportada son riesgos que pueden limitar la conversión de resultados
+    en caja.
+  review_trigger: Dejar de creerla si el reporte del tercer trimestre de 2027 muestra
+    FCF acumulado negativo y la empresa no eleva su guía de flujo de caja operativo
+    para el cierre del año.
+  secondary_hypotheses:
+  - H1-OPP-MB-DOW
+  statement: La mejora del flujo de caja será suficientemente amplia para que Dow
+    genere flujo de caja libre positivo en el ejercicio 2027, sin depender exclusivamente
+    de una reducción puntual de inversiones.
   status: ACTIVE
   ticker: DOW
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total de DOW supera al de XLB en más de 8 puntos porcentuales
-      durante el período.
+  - condition: La utilidad neta atribuible a accionistas comunes de FY 2027 es nula
+      o negativa.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La diferencia de rendimiento total entre DOW y XLB es igual o superior
-      a cero en la fecha objetivo.
+  - condition: La utilidad neta supera el umbral únicamente por ganancias extraordinarias
+      no recurrentes, mientras la utilidad operativa anual permanece negativa.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total de DOW supera al de XLB en más de 8 puntos porcentuales durante
-    el período.
-  - La diferencia de rendimiento total entre DOW y XLB es igual o superior a cero
-    en la fecha objetivo.
+  - La utilidad neta atribuible a accionistas comunes de FY 2027 es nula o negativa.
+  - La utilidad neta supera el umbral únicamente por ganancias extraordinarias no
+    recurrentes, mientras la utilidad operativa anual permanece negativa.
   horizon: medio
   id: H3-OPP-MB-DOW
   opportunity_id: OPP-MB-DOW
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
-    expected: -8.0
+    deadline: '2028-02-15'
+    expected: 300.0
     met: null
-    metric: Rendimiento total relativo de DOW frente a XLB
-    prediction: Entre el 2 de diciembre de 2026 y el 2 de diciembre de 2027, el rendimiento
-      total de DOW, incluidos dividendos, será al menos 8 puntos porcentuales inferior
-      al rendimiento total del ETF Materials Select Sector SPDR (XLB).
-    unit: puntos porcentuales o menos
+    metric: Utilidad neta atribuible a accionistas comunes de FY 2027
+    prediction: La utilidad neta atribuible a accionistas comunes de FY 2027 será
+      positiva y de al menos 300 millones de dólares.
+    unit: millones de dólares
   priority: important
   probability: 0.5
-  rationale: Al corte, Dow presentaba ingreso neto TTM negativo y margen bruto TTM
-    de 11,01%, pese a generar FCF TTM positivo. Si la rentabilidad no se recupera,
-    el mercado podría valorar menos favorablemente la acción que a sus pares sectoriales,
-    aunque la caja se mantenga positiva.
-  review_trigger: Dejar de creer esta hipótesis si, en cualquier fecha de cierre mensual
-    antes del 2 de diciembre de 2027, DOW supera a XLB en al menos 8 puntos porcentuales
-    de rendimiento total acumulado desde el 2 de diciembre de 2026.
+  rationale: La mejora del FCF TTM es compatible con una recuperación inicial, pero
+    no demuestra rentabilidad contable sostenible. Un aumento de márgenes y volúmenes
+    podría mejorar la absorción de costos y llevar el resultado neto por encima de
+    cero; cargos, costos financieros o debilidad de precios podrían impedirlo.
+  review_trigger: Dejar de creerla si el informe del tercer trimestre de 2027 reporta
+    pérdida neta acumulada y la dirección no prevé un cuarto trimestre rentable.
   secondary_hypotheses:
   - H1-OPP-MB-DOW
   - H2-OPP-MB-DOW
-  statement: La acción de Dow tendrá un rendimiento total inferior al de un índice
-    de materiales durante los próximos doce meses, reflejando la incertidumbre sobre
-    la recuperación de márgenes y beneficios.
+  statement: La recuperación operativa permitirá que Dow vuelva a generar utilidad
+    neta atribuible positiva en el conjunto de FY 2027.
+  status: ACTIVE
+  ticker: DOW
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El rendimiento total de DOW es igual o inferior al del S&P 500 Materials
+      Index durante el período.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: DOW supera al índice por menos de 10 puntos porcentuales al cierre
+      de la fecha objetivo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El rendimiento total de DOW es igual o inferior al del S&P 500 Materials Index
+    durante el período.
+  - DOW supera al índice por menos de 10 puntos porcentuales al cierre de la fecha
+    objetivo.
+  horizon: largo
+  id: H4-OPP-MB-DOW
+  opportunity_id: OPP-MB-DOW
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-12-31'
+    expected: 10.0
+    met: null
+    metric: Rendimiento total acumulado de DOW menos rendimiento total del S&P 500
+      Materials Index
+    prediction: Entre el cierre del 2026-12-31 y el 2028-12-31, el rendimiento total
+      de DOW, incluidos dividendos reinvertidos, superará en al menos 10 puntos porcentuales
+      el rendimiento total del S&P 500 Materials Index.
+    unit: puntos porcentuales
+  priority: important
+  probability: 0.5
+  rationale: Si la expansión de márgenes, el FCF positivo y la recuperación de utilidad
+    se confirman, podría reducirse el descuento asociado a la debilidad cíclica y
+    al riesgo financiero. Esta hipótesis depende de que la mejora fundamental sea
+    verificable y de que no quede ya reflejada en el precio.
+  review_trigger: Dejar de creerla si al 2028-06-30 el rendimiento total acumulado
+    de DOW está al menos 10 puntos porcentuales por debajo del índice y los resultados
+    publicados no muestran mejora de márgenes ni FCF positivo.
+  secondary_hypotheses:
+  - H1-OPP-MB-DOW
+  - H2-OPP-MB-DOW
+  - H3-OPP-MB-DOW
+  statement: La mejora de resultados será reconocida por el mercado y DOW obtendrá
+    un rendimiento total superior al de un índice amplio de materiales.
   status: ACTIVE
   ticker: DOW
   version: 1

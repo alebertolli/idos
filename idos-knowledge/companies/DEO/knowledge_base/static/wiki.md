@@ -1,132 +1,132 @@
 ## 1. Visión General de la Compañía
 
-Diageo plc ([[DEO]]) produce, comercializa y distribuye bebidas alcohólicas y una gama de bebidas listas para consumir y no alcohólicas. Su cadena de valor incluye desarrollo y adquisición de marcas, abastecimiento de materias primas, elaboración, añejamiento, embotellado y distribución.
+Diageo plc ([[DEO]]) produce, comercializa y distribuye bebidas alcohólicas y algunas bebidas listas para consumir y no alcohólicas. Su cartera incluye whisky, ginebra, vodka, ron, tequila, brandy, licores y otras bebidas espirituosas. La cadena de valor descrita abarca abastecimiento de materias primas, fermentación y destilación, producción, maduración e inventarios, comercialización y distribución.
 
-La cartera descrita en la investigación abarca distintas categorías de whisky —escocés, irlandés, canadiense, estadounidense, chino e indio— y cerveza. Sus clientes incluyen distribuidores, mayoristas, comercios minoristas y supermercados. La información disponible caracteriza su actividad como internacional y diversificada por categorías y regiones, pero no aporta un desglose geográfico verificable.
+El modelo atiende principalmente a distribuidores e importadores, minoristas y comercios de alimentación. La información disponible describe una operación multigeográfica, pero no aporta desglose por país, región o segmento.
 
-El sector combina productos de consumo y bebidas alcohólicas. Entre los riesgos sectoriales destacados están la regulación, los impuestos, las restricciones publicitarias y las políticas de salud pública. Como referencias de empresas relacionadas o de categorías de bebidas adyacentes figuran [[ABEV]], [[MO]], [[PM]] y [[KO]]; no todas son competidores directos en cada categoría o mercado.
+La empresa opera en bebidas de consumo, junto a compañías de perfiles diversos como [[ABEV]], [[KO]], [[FMX]] y [[MO]]. Estas compañías no necesariamente compiten directamente con Diageo en todas sus categorías o mercados.
+
+**Estado de la evidencia:** la descripción del negocio procede del análisis AOIF facilitado. El paquete no incluye enlaces a fuentes primarias para validar los detalles operativos.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
 ### Drivers de ingresos
 
-Los ingresos dependen de la demanda por categoría y mercado, la distribución y disponibilidad de productos, y la capacidad de comercializar las marcas. El material disponible no desglosa los cambios de ingresos por volumen, precio, mezcla, divisas, segmento o geografía; por tanto, no permite atribuir la contracción reportada a un factor específico.
+- Volumen vendido y mezcla de productos y marcas.
+- Precio y premiumización de la cartera.
+- Innovación y disponibilidad en canales de distribución.
+- Preferencias de consumidores entre categorías, marcas y alternativas con menor contenido o sin alcohol.
+- Presencia geográfica y acceso a distribuidores, importadores y minoristas.
 
-### Moat y competencia
+El análisis facilitado caracteriza la industria como madura y competitiva, con crecimiento influido por premiumización, innovación, canales y preferencias de consumo. No se proporciona una descomposición cuantitativa de ingresos por marca, categoría o geografía.
 
-La investigación evalúa como amplio el potencial moat de Diageo, principalmente por su cartera de marcas reconocidas, que podría favorecer diferenciación y acceso a canales de distribución. También la clasifica como líder. Estas son evaluaciones cualitativas del análisis recibido; no se aportan métricas de cuota de mercado, poder de fijación de precios ni fidelidad de clientes para validarlas de forma independiente.
+### Moat y posición
 
-La industria se describe como amplia y fragmentada por categorías y mercados, con competencia de grupos globales y productores locales. La competencia puede variar sustancialmente según el tipo de bebida y la región. [[ABEV]] es una referencia relacionada en bebidas, mientras que [[KO]] opera en bebidas no alcohólicas; esas compañías no deben considerarse comparables directos sin un análisis específico por segmento.
+AOIF califica la amplitud del moat como **amplia** y la posición competitiva como **líder**, atribuyéndolas a marcas reconocidas, escala de marketing y distribución, amplitud de cartera y presencia multigeográfica. Son valoraciones cualitativas del análisis; el paquete no aporta métricas de cuota de mercado, fidelidad, poder de fijación de precios o retornos por marca que permitan verificarlas de forma independiente.
+
+Entre las compañías del conjunto sectorial compartido figuran [[ABEV]], [[FMX]], [[KO]] y [[MO]]. La comparación debe hacerse con cautela: el conjunto incluye empresas de bebidas y consumo con exposiciones de producto y modelos distintos.
 
 ## 3. Perfil Financiero
 
-| Métrica | Dato reportado | Período / contexto | Limitaciones |
+### Métricas y tendencias reportadas
+
+| Métrica | Observación | Período / fecha | Comentario |
 |---|---:|---|---|
-| Ingresos | 20,555 | FY 2023 | Fuente: Stock Analysis |
-| Ingresos | 19,643 | FY 2026 | Fuente: Stock Analysis; inferior al dato de FY 2023 |
-| Beneficio neto | 4,445 | FY 2023 | Fuente: Stock Analysis |
-| Beneficio neto | 1,737 | FY 2026 | Fuente: Stock Analysis; inferior al dato de FY 2023 |
-| Crecimiento de ingresos | -0.81 | Sin período ni unidad aclarados en el input AOIF | No reconciliado con la serie FY 2023–FY 2026 |
-| Margen operativo | 29.3 | Sin período o unidad aclarados en el input AOIF | Métrica recibida; definición y fuente primaria no incluidas |
-| ROIC | 12.85 | Sin período o unidad aclarados en el input AOIF | Métrica recibida; no se aportan cálculos ni serie histórica |
-| EV/EBITDA | 12.11 | Sin fecha o fuente aclaradas en el input AOIF | Referencia recibida, no validada |
-| PER | 32.74 | Sin fecha o fuente aclaradas en el input AOIF | Referencia recibida, no validada |
-| Current ratio | 1.6 | 2026-06-30 | Stock Analysis; por encima del umbral de 0.5 citado en el análisis |
-| FCF yield | 0 | Sin período o fuente aclarados en el input AOIF | No debe interpretarse como evidencia de FCF nulo; el paquete no aporta datos suficientes para evaluarlo |
-| Dilución interanual | No evaluable | Sin historia comparable de acciones diluidas | La falta de dato no implica ausencia de dilución |
+| Ingresos | 20.555 | FY 2023 | Unidad y moneda no especificadas en el paquete |
+| Ingresos | 19.643 | FY 2026 | Descenso frente a FY 2023; unidad y moneda no especificadas |
+| Beneficio neto | 4.445 | FY 2023 | Unidad y moneda no especificadas |
+| Beneficio neto | 1.737 | FY 2026 | Descenso frente a FY 2023; unidad y moneda no especificadas |
+| Flujo de caja libre (FCF) | Positivo en FY 2022–FY 2026; 3.195 en FY 2026 | FY 2022–FY 2026 | El paquete no aclara unidad, moneda ni conciliación con el beneficio |
+| Margen operativo | 29,3% | Período no precisado | Valor informado por AOIF |
+| ROIC | 12,85% | Período no precisado | Valor informado por AOIF |
+| Deuda total | 22.196 | FY 2026 | Unidad y moneda no especificadas |
+| Efectivo e inversiones | 1.781 | FY 2026 | Unidad y moneda no especificadas |
+| Current ratio | 1,6 | 2026-06-30 | No está por debajo del umbral de 0,5 indicado en el análisis |
+| PER | 32,08 | Sin fecha de referencia especificada | Múltiplo informado por AOIF |
+| EV/EBITDA | 11,68 | Sin fecha de referencia especificada | Múltiplo informado por AOIF |
+| FCF yield | 0% | Sin fecha de referencia especificada | No se aporta metodología ni inputs verificables |
 
-**Fuentes para la serie de ingresos y beneficio neto:** [Stock Analysis — financieros de DEO](https://stockanalysis.com/stocks/deo/financials/). El material recibido presenta los valores de FY 2023 y FY 2026, pero no aporta explicación causal ni una serie intermedia.
+**Fuente y limitaciones:** cifras recogidas en los outputs DDD y AOIF proporcionados; no se incluyeron referencias directas a estados financieros para las cifras principales. DDD señala que no pudo calcular CAGR de ingresos a tres años ni crecimiento del FCF por falta de referencias explícitas a los inputs. Tampoco valida net debt/EBITDA. Por ello, no deben interpretarse los valores como una serie reconciliada o auditada desde este paquete.
 
-**Lectura financiera:** los valores reportados muestran contracción de ingresos y descenso del beneficio neto entre FY 2023 y FY 2026. La investigación califica la tendencia financiera como deteriorándose, pero no proporciona estado de flujos de efectivo, inversión de capital ni conversión de beneficios a FCF para comprobar la sostenibilidad de la generación de caja. Tampoco presenta datos suficientes para evaluar la estructura de capital en conjunto.
+La lectura cualitativa de AOIF es de **tendencia deteriorándose**, en línea con la caída reportada de ingresos y beneficio neto entre FY 2023 y FY 2026. La persistencia y calidad del FCF requieren investigación: no se dispone de conciliación con beneficio, inversión, capital circulante ni partidas no recurrentes.
 
 ## 4. Management y Gobierno Corporativo
 
-La evaluación recibida califica la calidad del management como regular, la asignación de capital como neutral y el alineamiento de insiders como débil. El paquete no incluye nombres, incentivos, tenencia accionaria de insiders, composición del consejo, trayectoria de directivos ni decisiones de asignación de capital que permitan verificar esas calificaciones.
+AOIF califica la calidad del management como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **débil**. El propio análisis advierte que la información facilitada no contiene evidencia específica suficiente sobre desempeño del equipo directivo, remuneración o gobierno corporativo.
 
-Por ello, estas valoraciones deben tratarse como señales preliminares de investigación, no como conclusiones confirmadas. La agenda de análisis debería incluir remuneración vinculada a resultados, evolución de la participación accionaria de insiders, política de dividendos y recompras, y retornos de inversiones y adquisiciones.
+No se incluyen nombres de directivos, composición del consejo, políticas de remuneración, participación accionarial de insiders ni historial detallado de asignación de capital. Estas calificaciones deben tratarse como preliminares, no como conclusiones verificadas.
 
 ## 5. Tesis de Inversión
 
-La tesis a investigar es si la cartera internacional de marcas de Diageo, su presencia en distintas categorías y canales, y una posible generación de flujo de caja libre (FCF) sostenible pueden compensar la debilidad reciente de ingresos y beneficios.
+**Caso alcista, condicionado a confirmación:**
 
-**Elementos que podrían respaldar el caso alcista:**
+- Diageo cuenta, según AOIF, con una cartera global de marcas, amplitud de productos y escala de marketing y distribución que podrían respaldar su posición competitiva.
+- El análisis AOIF informa un margen operativo de 29,3% y ROIC de 12,85%. Si se sostienen y pueden verificarse con datos comparables, serían indicios de rentabilidad operativa significativa.
+- DDD reporta FCF positivo durante FY 2022–FY 2026 y FCF de 3.195 en FY 2026. Su sostenibilidad podría ser un soporte para la tesis, pero todavía falta explicar por qué aumentó mientras descendían ingresos y beneficio neto.
+- La exposición a múltiples categorías y geografías podría ofrecer opciones de innovación y premiumización; el paquete no cuantifica su contribución ni demuestra que compensen el deterioro reciente.
 
-- La cartera de marcas reconocidas podría aportar diferenciación y facilitar el acceso a canales de distribución. La investigación considera amplio el moat, aunque no aporta datos de cuota, precios o fidelidad para corroborarlo.
-- El análisis reporta un margen operativo de 29.3 y un ROIC de 12.85. Faltan período, definiciones y referencias detalladas, por lo que requieren validación antes de usarse como evidencia concluyente.
-- El paquete plantea como hipótesis favorable que el crecimiento reciente del FCF pudiera ser positivo si fuera sostenible y comparable. Sin embargo, no incluye cifras de FCF ni una serie que permita confirmar ese crecimiento.
-
-**Conclusión provisional:** hay atributos de negocio que justifican investigación adicional, pero la evidencia disponible no permite confirmar que compensen el descenso reportado de ingresos y beneficio neto. La clasificación recibida es “investigación requerida; evidencia financiera parcial”, con una puntuación de descubrimiento de 73.39 y una puntuación general de 67; ninguna de ellas constituye por sí sola una decisión de inversión.
+**Conclusión provisional:** la tesis depende de comprobar la evolución de ingresos, márgenes y caja, y de entender el nivel de inversión requerido para mantener las marcas y la distribución. DDD clasifica la oportunidad como **“Investigación fundamental requerida”**. AOIF deja la recomendación pendiente de decisión del comité.
 
 ## 6. Riesgos y Contra-Tesis
 
-### Contra-tesis
+- **Deterioro financiero:** los ingresos reportados bajaron de 20.555 en FY 2023 a 19.643 en FY 2026, y el beneficio neto de 4.445 a 1.737. El paquete no explica las causas ni permite determinar cuánto es estructural o temporal.
+- **Calidad del FCF:** la generación positiva de caja no basta para demostrar resiliencia sin conciliación con beneficio, inversiones, capital circulante y otros componentes.
+- **Apalancamiento:** para FY 2026 se reportan deuda total de 22.196 y efectivo e inversiones de 1.781. No se valida net debt/EBITDA ni la capacidad de servicio de deuda con datos detallados.
+- **Cambios de preferencias y competencia:** AOIF identifica como riesgo un posible desplazamiento hacia menor consumo de alcohol o hacia categorías y marcas competidoras.
+- **Valoración y margen de seguridad:** AOIF considera insuficiente el margen de seguridad; no ofrece una estimación rigurosa de valor intrínseco.
+- **Evidencia incompleta:** las unidades, moneda y bases de algunos datos financieros no están especificadas, lo que limita comparaciones y cálculos de tendencia.
 
-Los ingresos y el beneficio neto reportados fueron inferiores en FY 2026 a los de FY 2023. Si la contracción refleja debilidad persistente de demanda, rentabilidad o ejecución —algo que el material no permite determinar—, podría debilitar la tesis de crecimiento y la capacidad de sostener retornos atractivos. Tampoco se ha demostrado que el FCF compense esa debilidad.
+**Falsadores propuestos en DDD:**
+1. Resultados comparables posteriores que confirmen deterioro sostenido de ingresos o FCF.
+2. Datos verificables que indiquen que la deuda o los costos financieros impiden sostener la generación de caja.
 
-El análisis recibido considera que los datos disponibles no bastan para identificar un error de valoración. El consenso de analistas es una referencia observada, no una estimación de valor intrínseco.
-
-### Riesgos principales
-
-| Riesgo | Evaluación del material recibido | Evidencia o limitación |
-|---|---|---|
-| Contracción de ingresos | Relevante | 20,555 en FY 2023 frente a 19,643 en FY 2026; [Stock Analysis](https://stockanalysis.com/stocks/deo/financials/) |
-| Descenso del beneficio neto | Relevante | 4,445 en FY 2023 frente a 1,737 en FY 2026; [Stock Analysis](https://stockanalysis.com/stocks/deo/financials/) |
-| Regulación | Impacto alto, probabilidad media según AOIF | Posibles cambios en impuestos, publicidad, normas de venta o políticas de salud pública; no se identifican medidas concretas fechadas |
-| Sostenibilidad del FCF | No resuelto | El paquete no aporta cifras comparables de flujo operativo, capex o conversión a FCF |
-| Dilución | No evaluable | Falta una historia comparable de acciones diluidas; ausencia de dato no equivale a ausencia de riesgo |
-
-### Falsadores de la tesis de recuperación
-
-- Que los ingresos comparables muestren crecimiento sostenido, lo que contradiría la señal de contracción entre FY 2023 y FY 2026.
-- Que el FCF deje de crecer o disminuya en períodos futuros comparables, si se confirma que había estado creciendo.
-- Que futuros reportes no muestren estabilización o recuperación de ingresos y beneficios.
+La sensibilidad a cambios de consumo, canales y competencia es pertinente para otras compañías de bebidas y consumo, entre ellas [[ABEV]], [[KO]], [[FMX]] y [[MO]], aunque la exposición concreta de cada empresa es diferente.
 
 ## 7. Catalizadores y Timeline
 
-El material no identifica un catalizador corporativo fechado que permita anticipar un cambio concreto en expectativas. Los hitos siguientes son puntos de seguimiento, no eventos con fecha confirmada:
+| Fecha esperada | Evento | Impacto potencial | Estado |
+|---|---|---|---|
+| Próximo período financiero comparable posterior a FY 2026; fecha no especificada | Publicación de resultados y actualización de ingresos, beneficio, márgenes y FCF | Permitiría comprobar si la caída financiera continúa y si el FCF de FY 2026 es sostenible | Catalizador de seguimiento identificado por DDD |
+| Próxima actualización de estimaciones de analistas; fecha no especificada | Revisión de objetivos y estimaciones de consenso | Mostraría si cambian las expectativas, pero no validaría por sí sola el valor intrínseco | Catalizador de seguimiento identificado por DDD |
 
-| Fecha esperada | Hito | Impacto potencial |
-|---|---|---|
-| Próximo reporte financiero disponible; fecha no especificada en el paquete | Revisar ingresos por segmento y geografía, y comparar períodos homogéneos | Permitiría evaluar si la contracción se estabiliza y separar, cuando se publiquen, los efectos de volumen, precio, mezcla y divisas |
-| Próximos reportes fiscales comparables; fechas no especificadas | Comparar FCF con definiciones y períodos homogéneos | Ayudaría a comprobar si el crecimiento reciente del FCF mencionado en la investigación es sostenible |
-| Próximos reportes y comunicaciones de la compañía; sin fecha confirmada | Revisar evolución de beneficios, inversión de capital y asignación de capital | Podría confirmar o debilitar la capacidad de convertir la cartera de marcas en retornos y caja |
-
-No se debe asignar un impacto financiero cuantitativo a estos hitos con la evidencia disponible.
+El paquete no especifica fechas de publicación futuras. No se deben asumir calendarios ni eventos corporativos adicionales.
 
 ## 8. Marco de Valoración
 
-El paquete no permite estimar con rigor el valor intrínseco: faltan, entre otros datos, una serie de FCF verificable, inversión de capital, supuestos de crecimiento, costo de capital y una fecha de referencia clara para las métricas de valoración recibidas.
+No hay una estimación independiente y rigurosa de valor intrínseco en los inputs. AOIF indica que faltan, entre otros elementos, precio de referencia, deuda neta y FCF normalizado; DDD señala que los objetivos de analistas son referencias de escenarios, no una valoración intrínseca.
 
-El AOIF informa un PER de 32.74 y EV/EBITDA de 12.11, pero no aclara sus fechas, fuentes ni metodología. También informa FCF yield de 0; dado que no se aportan los insumos necesarios para evaluar el FCF, esa cifra no debe tratarse como una medida validada de rendimiento de caja.
+### Referencias observadas en el paquete
 
-El 2 de diciembre de 2026, el consenso de precio objetivo reportado es **USD 110.71**, con un rango de **USD 83 a USD 133**. El análisis utiliza los extremos del rango como anclas de escenarios a un horizonte de 12 meses, hasta el 2 de diciembre de 2027:
+- Precio observado: **USD 100,15 al 2026-12-01**.
+- Consenso de objetivos: media y mediana de **USD 110**, con rango de **USD 83–128**. El paquete advierte que las fechas de observación de cotización y objetivos no coinciden; no aporta la fecha del consenso.
+- Escenarios DDD a horizonte **2027-12-31**, con fecha de análisis **2026-12-31**:
+  - **Bajista:** USD 83, ancla en el extremo bajo del rango de analistas.
+  - **Alcista:** USD 128, ancla en el extremo alto del rango de analistas.
 
-| Escenario | Precio objetivo de referencia | Interpretación |
-|---|---:|---|
-| Bajista | USD 83 | Extremo bajo del rango de objetivos de analistas reportado |
-| Alcista | USD 133 | Extremo alto del rango de objetivos de analistas reportado |
+Estos valores son referencias observadas del consenso, no precios objetivo propios ni resultados de un modelo de valoración.
 
-Estas cifras reflejan referencias de analistas observadas en el paquete; no son estimaciones independientes de valor razonable ni escenarios financieros construidos con supuestos operativos. El AOIF caracteriza el margen de seguridad como insuficiente, pero no proporciona el cálculo subyacente.
+### Metodología y sensibilidad recomendadas para investigación
 
-Para un análisis de valoración posterior convendría priorizar escenarios de ingresos por segmento, márgenes, conversión a FCF, reinversión y costo de capital. La sensibilidad debería mostrar cómo cambia el valor estimado con variaciones en crecimiento, márgenes y tasa de descuento; no es posible cuantificarla con los datos actuales.
+Para una valoración fundamental sería necesario normalizar FCF y beneficios, estimar necesidades de inversión y capital circulante, analizar deuda y costos financieros, y contrastar escenarios por crecimiento, márgenes y conversión de caja. Los múltiplos informados por AOIF —PER 32,08 y EV/EBITDA 11,68— pueden servir como referencias iniciales, pero el paquete no especifica fecha, comparables ni metodología. No es posible cuantificar con rigor una sensibilidad de valor intrínseco con la información disponible.
+
+La cotización y los objetivos están expresados en USD; las cifras financieras del paquete no especifican moneda ni unidad. No deben combinarse sin confirmar esas bases.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Qué explican los cambios de ingresos y beneficio neto por volumen, precio, mezcla, divisas y segmentos?
-2. ¿La evolución difiere por categoría y geografía? ¿Qué negocios explican la mayor parte de la contracción?
-3. ¿Cuáles son los retornos sobre capital y las necesidades de reinversión por negocio, y cómo han evolucionado?
-4. ¿Cuál es la serie comparable de flujo de caja operativo, capex y FCF? ¿Cómo se reconcilia con el beneficio neto?
-5. ¿El FCF ha crecido en períodos fiscales consecutivos bajo una definición homogénea, o la hipótesis de crecimiento proviene de datos parciales?
-6. ¿Qué fuentes y períodos respaldan las cifras de crecimiento de ingresos, margen operativo, ROIC, PER, EV/EBITDA y FCF yield del AOIF?
-7. ¿Cómo se financian las inversiones y distribuciones de capital, y cuál es la evolución de deuda, vencimientos e intereses?
-8. ¿Qué evidencia sustenta la evaluación de moat amplio y posición de líder: cuota de mercado, precios, crecimiento orgánico o resiliencia de marcas?
-9. ¿Cómo se estructuran la remuneración ejecutiva y los incentivos? ¿Cuál es la participación accionaria de insiders y cómo ha cambiado?
-10. ¿Qué riesgos regulatorios específicos afectan los mercados principales de Diageo y existen cambios normativos fechados?
-11. ¿Cuál es la historia comparable de acciones diluidas y el efecto de la dilución sobre el valor por acción?
-12. ¿Qué supuestos respaldan el consenso de USD 110.71 y el rango de USD 83–133, y cómo se relacionan con los resultados operativos esperados?
+1. ¿Qué explica la caída de ingresos y beneficio neto entre FY 2023 y FY 2026? ¿Qué parte corresponde a volumen, precio, mezcla, geografía, divisas o partidas extraordinarias?
+2. ¿Por qué aumentó el FCF de FY 2026 pese al descenso de ingresos y beneficio neto? ¿Cómo se reconcilia con beneficio, inversiones y capital circulante?
+3. ¿Cuáles son los retornos sobre capital, la inversión requerida y la trayectoria de reinversión por marca, categoría y geografía?
+4. ¿Cuál es la deuda neta y cuál es la trayectoria de vencimientos y costos financieros? ¿Qué nivel de FCF y cobertura de intereses permiten evaluar el apalancamiento?
+5. ¿Qué períodos y bases sustentan el margen operativo de 29,3%, el ROIC de 12,85%, el PER de 32,08 y EV/EBITDA de 11,68?
+6. ¿Qué evidencia cuantitativa respalda la calificación de moat amplio y posición de liderazgo?
+7. ¿Qué muestran los datos verificables sobre desempeño directivo, remuneración, propiedad de insiders y composición del consejo?
+8. ¿Cuál es la fecha del consenso de analistas y cómo se comparan sus supuestos con resultados y estimaciones actualizados?
+9. ¿Cuál es la unidad y moneda de las cifras de ingresos, beneficio, FCF, deuda y efectivo reportadas en los inputs?
+
+**Prioridad de seguimiento:** obtener estados financieros comparables y conciliaciones de caja y deuda posteriores a FY 2026; luego revisar la valoración con supuestos explícitos y evidencia por geografía, categoría y marca.
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[ABEV|Ambev S.A.]], [[CL|Colgate-Palmolive Company]], [[COST|Costco Wholesale Corporation]], [[FMX|Fomento Económico Mexicano, S.A.B. de C.V.]], [[KMB|Kimberly-Clark Corporation]], [[KO|The Coca-Cola Company]], [[MDLZ|Mondelez International, Inc.]], [[MO|Altria Group, Inc.]], [[PM|Philip Morris International Inc.]], [[SYY|Sysco Corporation]], [[TGT|Target Corporation]], [[WMT|Walmart Inc.]]
+- **Same Sector**: [[ABEV|Ambev S.A.]], [[CL|Colgate-Palmolive Company]], [[COST|Costco Wholesale Corporation]], [[FMX|Fomento Económico Mexicano, S.A.B. de C.V.]], [[KMB|Kimberly-Clark Corporation]], [[KO|The Coca-Cola Company]], [[MDLZ|Mondelez International, Inc.]], [[MO|Altria Group, Inc.]], [[PG|The Procter & Gamble Company]], [[PM|Philip Morris International Inc.]], [[SYY|Sysco Corporation]], [[TGT|Target Corporation]], [[WMT|Walmart Inc.]]
