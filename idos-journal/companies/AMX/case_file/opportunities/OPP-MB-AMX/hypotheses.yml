@@ -1,18 +1,163 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El churn promedio trimestral en Q4 2027 supera 2.0%.
+  - condition: Crecimiento anual de ingresos por servicios a moneda constante y excluyendo
+      adquisiciones inferior al 1%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: No se evidencia incremento en la adopción de los paquetes de valor
-      añadido.
+  - condition: Ingresos por servicios orgánicos en descenso interanual en dos trimestres
+      consecutivos de 2027.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El churn promedio trimestral en Q4 2027 supera 2.0%.
-  - No se evidencia incremento en la adopción de los paquetes de valor añadido.
+  - Crecimiento anual de ingresos por servicios a moneda constante y excluyendo adquisiciones
+    inferior al 1%.
+  - Ingresos por servicios orgánicos en descenso interanual en dos trimestres consecutivos
+    de 2027.
+  horizon: medio
+  id: H1-OPP-MB-AMX
+  opportunity_id: OPP-MB-AMX
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-31'
+    expected: 3.0
+    met: null
+    metric: Crecimiento interanual de ingresos por servicios orgánicos a moneda constante
+    prediction: En el ejercicio terminado el 2027-12-31, los ingresos por servicios
+      a moneda constante y excluyendo adquisiciones crecerán al menos un 3% interanual.
+    unit: porcentaje mínimo en el ejercicio 2027
+  priority: important
+  probability: 0.5
+  rationale: La escala de sus operaciones inalámbricas y fijas puede favorecer la
+    venta de servicios y la expansión de ingresos, aunque el contexto disponible no
+    confirma penetración, cuota de mercado ni ventaja competitiva sostenible. La hipótesis
+    se limita al crecimiento orgánico reportado a moneda constante y excluyendo adquisiciones.
+  review_trigger: Dejar de creerla si los resultados publicados para dos trimestres
+    consecutivos de 2027 muestran contracción interanual de ingresos por servicios
+    a moneda constante y excluyendo adquisiciones.
+  secondary_hypotheses: []
+  statement: América Móvil sostendrá crecimiento orgánico de ingresos por servicios
+    en 2027, apoyada por la demanda de conectividad móvil, banda ancha y datos.
+  status: ACTIVE
+  ticker: AMX
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El flujo de caja libre de 2027 es igual o inferior al de 2026.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El flujo de efectivo operativo de 2027 no cubre las inversiones de
+      capital del mismo ejercicio.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El flujo de caja libre de 2027 es igual o inferior al de 2026.
+  - El flujo de efectivo operativo de 2027 no cubre las inversiones de capital del
+    mismo ejercicio.
+  horizon: medio
+  id: H2-OPP-MB-AMX
+  opportunity_id: OPP-MB-AMX
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-31'
+    expected: 5.0
+    met: null
+    metric: Variación del flujo de caja libre frente a 2026
+    prediction: El flujo de caja libre de 2027, definido como flujo de efectivo de
+      actividades operativas menos inversiones de capital, será al menos un 5% superior
+      al de 2026.
+    unit: porcentaje mínimo
+  priority: critical
+  probability: 0.5
+  rationale: Una base amplia de servicios puede generar caja recurrente, pero las
+    necesidades de inversión en redes y equipos pueden limitar la conversión de ingresos
+    en efectivo. Los datos suministrados no permiten verificar el flujo de caja libre
+    ni su evolución; por eso la hipótesis exige una mejora cuantificable frente al
+    ejercicio 2026.
+  review_trigger: Dejar de creerla cuando los estados financieros anuales de 2027
+    muestren que el flujo de caja libre no supera el de 2026, o que el flujo operativo
+    es inferior a las inversiones de capital.
+  secondary_hypotheses:
+  - H1-OPP-MB-AMX
+  statement: La generación de caja operativa después de inversiones de capital crecerá
+    en 2027, señal de que la reinversión en redes no absorberá todo el avance del
+    negocio.
+  status: ACTIVE
+  ticker: AMX
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La deuda neta sobre EBITDA al cierre de 2027 no mejora al menos 0,2
+      veces frente al cierre de 2026.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La reducción de apalancamiento viene acompañada de una caída de inversiones
+      de capital superior al 10% frente a 2026.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La deuda neta sobre EBITDA al cierre de 2027 no mejora al menos 0,2 veces frente
+    al cierre de 2026.
+  - La reducción de apalancamiento viene acompañada de una caída de inversiones de
+    capital superior al 10% frente a 2026.
+  horizon: medio
+  id: H3-OPP-MB-AMX
+  opportunity_id: OPP-MB-AMX
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-31'
+    expected: -0.2
+    met: null
+    metric: Cambio de deuda neta sobre EBITDA al cierre del ejercicio
+    prediction: Al cierre de 2027, la deuda neta sobre EBITDA será al menos 0,2 veces
+      inferior a la cifra reportada al cierre de 2026, y las inversiones de capital
+      anuales no caerán más de un 10% frente a 2026.
+    unit: veces como máximo frente al cierre de 2026; inversión de capital no inferior
+      a -10% interanual
+  priority: critical
+  probability: 0.5
+  rationale: La generación de caja puede permitir amortizar deuda, pero el endeudamiento
+    reportado y las necesidades de reinversión plantean un riesgo para esa mejora.
+    La prueba combina una reducción explícita de deuda neta sobre EBITDA con un límite
+    a la caída de la inversión de capital, para no confundir desapalancamiento con
+    subinversión.
+  review_trigger: Dejar de creerla si una publicación trimestral de 2027 muestra un
+    aumento interanual de al menos 0,2 veces en deuda neta sobre EBITDA y la empresa
+    no reporta una causa transitoria identificable, o si al cierre de 2027 no se cumplen
+    ambos umbrales.
+  secondary_hypotheses:
+  - H2-OPP-MB-AMX
+  statement: América Móvil reducirá su apalancamiento neto durante 2027 sin depender
+    de una reducción material de la inversión de capital.
+  status: ACTIVE
+  ticker: AMX
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El rendimiento total de AMX no supera al del índice de referencia en
+      al menos 5 puntos porcentuales.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El rendimiento total de AMX es negativo mientras el índice de referencia
+      registra rendimiento no negativo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El rendimiento total de AMX no supera al del índice de referencia en al menos
+    5 puntos porcentuales.
+  - El rendimiento total de AMX es negativo mientras el índice de referencia registra
+    rendimiento no negativo.
   horizon: medio
   id: H4-OPP-MB-AMX
   opportunity_id: OPP-MB-AMX
@@ -20,167 +165,33 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2027-12-31'
-    expected: 0.5
-    met: null
-    metric: Churn promedio móvil LATAM
-    prediction: El churn promedio trimestral de clientes móviles en los principales
-      mercados latinoamericanos será de 1.5% o menos al Q4 2027.
-    unit: puntos porcentuales
-  priority: important
-  probability: 0.5
-  rationale: Los paquetes combinados de datos, contenido streaming y servicios financieros
-    aumentan la lealtad del cliente, reduciendo la propensión a cambiar de operador.
-    América Móvil ha lanzado recientemente varias ofertas integradas en México, Colombia
-    y Perú.
-  review_trigger: Si al 30 de septiembre de 2027 el churn promedio sigue siendo superior
-    a 1.9%, la hipótesis será rechazada.
-  secondary_hypotheses:
-  - H1-OPP-MB-AMX
-  statement: La tasa de churn de clientes de telefonía móvil en América Latina disminuirá
-    en 0.5 puntos porcentuales en promedio para finales de 2027, gracias a la introducción
-    de nuevos paquetes de servicios de valor añadido.
-  status: ACTIVE
-  ticker: AMX
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: Los ingresos TTM reportados al 2027-09-30 son inferiores a MXN 1002649
-      millones.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: No es posible reconciliar la cifra con los informes financieros publicados
-      o cambió la definición de ingresos de manera que invalida la comparación.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - Los ingresos TTM reportados al 2027-09-30 son inferiores a MXN 1002649 millones.
-  - No es posible reconciliar la cifra con los informes financieros publicados o cambió
-    la definición de ingresos de manera que invalida la comparación.
-  horizon: medio
-  id: H1-OPP-MB-AMX
-  opportunity_id: OPP-MB-AMX
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-09-30'
-    expected: 1002649.0
-    met: null
-    metric: Ingresos TTM reportados
-    prediction: Al 2027-09-30, los ingresos TTM reportados serán al menos 3,0% superiores
-      a MXN 973446 millones, es decir, al menos MXN 1002649 millones. La comparación
-      deberá usar cifras publicadas y una definición contable consistente.
-    unit: millones de MXN
-  priority: important
-  probability: 0.5
-  rationale: La compañía ofrece servicios inalámbricos, de línea fija, datos y valor
-    agregado, lo que proporciona varias fuentes de ingresos. El dato disponible de
-    ingresos TTM al 2026-09-30 sirve como base de comparación, pero no demuestra por
-    sí mismo crecimiento ni permite separar crecimiento orgánico, efectos cambiarios
-    o cambios de perímetro.
-  review_trigger: Dejar de creerla si un reporte financiero que cubra el periodo terminado
-    el 2027-09-30 muestra ingresos TTM inferiores a MXN 1002649 millones, o si una
-    corrección posterior invalida la base comparable.
-  secondary_hypotheses: []
-  statement: Los ingresos reportados de América Móvil crecerán en términos nominales
-    en pesos mexicanos durante los próximos doce meses.
-  status: ACTIVE
-  ticker: AMX
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El FCF TTM al 2027-09-30 es inferior a MXN 161493 millones bajo una
-      definición comparable.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La compañía no publica información suficiente para calcular o reconciliar
-      el FCF con la cifra de referencia.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El FCF TTM al 2027-09-30 es inferior a MXN 161493 millones bajo una definición
-    comparable.
-  - La compañía no publica información suficiente para calcular o reconciliar el FCF
-    con la cifra de referencia.
-  horizon: medio
-  id: H2-OPP-MB-AMX
-  opportunity_id: OPP-MB-AMX
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-09-30'
-    expected: 161493.0
-    met: null
-    metric: FCF TTM mínimo
-    prediction: Al 2027-09-30, el FCF TTM será de al menos MXN 161493 millones, equivalente
-      al 90% de MXN 179437 millones, usando una definición de FCF reconciliable con
-      la cifra de referencia.
-    unit: millones de MXN
-  priority: critical
-  probability: 0.5
-  rationale: El FCF TTM reportado al 2026-09-30 es MXN 179437 millones y constituye
-    una referencia cuantitativa para probar la resiliencia de la generación de caja.
-    La información disponible no permite atribuir esa cifra a márgenes, inversión,
-    capital de trabajo ni a una tendencia; por eso esta hipótesis evalúa únicamente
-    su mantenimiento.
-  review_trigger: Dejar de creerla si un informe financiero que cubra el periodo terminado
-    el 2027-09-30 muestra FCF TTM inferior a MXN 161493 millones, o si se confirma
-    que la cifra de referencia no es comparable por diferencias de definición.
-  secondary_hypotheses: []
-  statement: América Móvil conservará al menos el 90% de su FCF TTM de referencia
-    durante los próximos doce meses.
-  status: ACTIVE
-  ticker: AMX
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: La diferencia entre el rendimiento total de AMX y el del índice es
-      inferior a 5 puntos porcentuales al 2027-12-02.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: No se puede construir una comparación consistente por moneda, clase
-      de acción, dividendos o ajustes corporativos.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - La diferencia entre el rendimiento total de AMX y el del índice es inferior a
-    5 puntos porcentuales al 2027-12-02.
-  - No se puede construir una comparación consistente por moneda, clase de acción,
-    dividendos o ajustes corporativos.
-  horizon: medio
-  id: H3-OPP-MB-AMX
-  opportunity_id: OPP-MB-AMX
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-12-02'
     expected: 5.0
     met: null
-    metric: Exceso de rendimiento total frente al índice
-    prediction: Entre el cierre del 2026-12-02 y el cierre del 2027-12-02, el rendimiento
-      total de la clase de acción de AMX definida al inicio de la medición, incluyendo
-      dividendos y en la misma moneda, superará en al menos 5 puntos porcentuales
-      al rendimiento total del índice MSCI World Communication Services en esa moneda.
-    unit: puntos porcentuales
+    metric: Rendimiento total de AMX menos rendimiento total de MSCI World Communication
+      Services
+    prediction: Entre el 2026-12-31 y el 2027-12-31, el rendimiento total de AMX en
+      dólares, incluyendo distribuciones y ajustado por eventos corporativos, superará
+      en al menos 5 puntos porcentuales al del índice MSCI World Communication Services,
+      medido en dólares en el mismo intervalo.
+    unit: puntos porcentuales mínimos entre 2026-12-31 y 2027-12-31
   priority: informational
   probability: 0.5
-  rationale: El FCF TTM reportado aporta una referencia de generación de caja, pero
-    los datos disponibles no permiten establecer si la acción está barata, si el mercado
-    descuenta expectativas excesivas o si los objetivos de analistas son alcanzables.
-    Por ello, esta es una hipótesis de desempeño relativo que debe contrastarse directamente
-    con el mercado, no una conclusión de infravaloración.
-  review_trigger: Dejar de creerla al cierre del 2027-12-02 si AMX no supera al índice
-    por al menos 5 puntos porcentuales; abandonarla antes solo si una suspensión o
-    cambio de cotización impide una comparación válida.
+  rationale: 'El contexto indica una amplia dispersión en los objetivos de precio,
+    pero no aporta precios, supuestos de valoración ni evidencia de que exista un
+    error de mercado. Por tanto, no se afirma que la acción esté infravalorada: se
+    plantea una prueba relativa de desempeño, condicionada a resultados operativos
+    y financieros verificables.'
+  review_trigger: Dejar de creerla si, al cierre de cualquier trimestre de 2027, AMX
+    acumula un rendimiento total inferior al índice en 10 puntos porcentuales o más;
+    la evaluación definitiva se realiza el 2027-12-31.
   secondary_hypotheses:
+  - H1-OPP-MB-AMX
   - H2-OPP-MB-AMX
-  statement: La acción de América Móvil tendrá un rendimiento total superior al de
-    un índice amplio de servicios de comunicación durante los próximos doce meses.
+  - H3-OPP-MB-AMX
+  statement: La acción AMX obtendrá un rendimiento total superior al de un índice
+    amplio de servicios de comunicación durante los doce meses siguientes al corte,
+    si los resultados convierten la escala del negocio en crecimiento de caja y menor
+    apalancamiento.
   status: ACTIVE
   ticker: AMX
   version: 1

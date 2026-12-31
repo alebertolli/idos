@@ -5,10 +5,10 @@ assessments:
     engine: BusinessAssessmentEngine
     evidence_ids: []
     findings:
-    - detail: 'Exceptional ROIC: 24.91%'
+    - detail: 'Exceptional ROIC: 30.88%'
       type: POSITIVE
-    generated_at: '2026-12-02T07:04:09.027907-03:00'
-    id: BusinessAssessmentEngine-20261202070409
+    generated_at: '2026-12-31T16:43:32.031955-03:00'
+    id: BusinessAssessmentEngine-20261231164332
     recommendation: NEUTRAL
     risks: []
     score: 60
@@ -23,8 +23,8 @@ assessments:
     - detail: Private family portfolio source is not connected; portfolio fit is not
         assessed
       type: PENDING
-    generated_at: '2026-12-02T07:04:09.027981-03:00'
-    id: PortfolioAssessmentEngine-20261202070409
+    generated_at: '2026-12-31T16:43:32.031986-03:00'
+    id: PortfolioAssessmentEngine-20261231164332
     recommendation: NOT_ASSESSED
     risks:
     - detail: Do not infer capacity, diversification, or position count from missing
@@ -53,7 +53,7 @@ assessments:
       type: DIMENSION
     - dimension: catalysts
       level: MEDIUM
-      score: 40
+      score: 45
       type: DIMENSION
     - dimension: technical_confirmation
       level: MEDIUM
@@ -63,11 +63,11 @@ assessments:
       level: MEDIUM
       score: 50
       type: DIMENSION
-    generated_at: '2026-12-02T07:04:09.027965-03:00'
-    id: RecoveryAssessmentEngine-20261202070409
+    generated_at: '2026-12-31T16:43:32.031979-03:00'
+    id: RecoveryAssessmentEngine-20261231164332
     recommendation: MODERATE
     risks: []
-    score: 54
+    score: 55
     status: COMPLETED
     version: '1.0'
   RiskAssessmentEngine:
@@ -76,8 +76,8 @@ assessments:
     engine: RiskAssessmentEngine
     evidence_ids: []
     findings: []
-    generated_at: '2026-12-02T07:04:09.027974-03:00'
-    id: RiskAssessmentEngine-20261202070409
+    generated_at: '2026-12-31T16:43:32.031983-03:00'
+    id: RiskAssessmentEngine-20261231164332
     recommendation: LOW_RISK
     risks: []
     score: 70
@@ -89,17 +89,17 @@ assessments:
     engine: ValuationAssessmentEngine
     evidence_ids: []
     findings:
-    - detail: 'FCF Yield: 7.8%'
+    - detail: 'FCF Yield: 8.3%'
       type: POSITIVE
-    generated_at: '2026-12-02T07:04:09.027925-03:00'
-    id: ValuationAssessmentEngine-20261202070409
+    generated_at: '2026-12-31T16:43:32.031965-03:00'
+    id: ValuationAssessmentEngine-20261231164332
     recommendation: FAIR
     risks: []
     score: 60
     status: COMPLETED
     version: '1.1'
-conviction_score: 59
-created_at: '2026-12-02T07:04:09.028069-03:00'
+conviction_score: 60
+created_at: '2026-12-31T16:43:32.032023-03:00'
 financial_data_quality:
   as_of_basis: period_end_date
   as_of_date: '2026-10-31'
@@ -111,16 +111,16 @@ financial_data_quality:
   source: stockanalysis.com
   status: good
   unreconciled_core_metrics: []
-generated_at: '2026-12-02T07:04:09.028192-03:00'
+generated_at: '2026-12-31T16:43:32.032094-03:00'
 opportunity_id: OPP-MB-ANF
 reasoning: 'Rules blocked: RULE-001, RULE-005, RULE-008'
 recommendation: BLOCKED
 rules_details:
   RULE-001: 'Business quality: 60/70'
-  RULE-003: 'Rerating: 54/50'
+  RULE-003: 'Rerating: 55/50'
   RULE-004: 'Risk: 70/50'
-  RULE-005: 'Conviction: 59/65'
-  RULE-008: B/R 1.1:1 ❌ (Bull +15.0% / Bear -13.8%)
+  RULE-005: 'Conviction: 60/65'
+  RULE-008: B/R 1.8:1 ❌ (Bull +19.1% / Bear -10.7%)
   RULE-010: Fuente y fecha de corte verificadas; cobertura 5/5
 rules_failed:
 - RULE-001
@@ -130,6 +130,6 @@ rules_passed:
 - RULE-003
 - RULE-004
 - RULE-010
-scenario_hash: 19ef911c65917f8304ac6e4bf580a5ae327ffbae7a48cf18bd7dbeb659c0b049
+scenario_hash: 0e6982a7d4858cec29c71c58d6780f755e26b8f25e1b57f9d030311672cb53d1
 status: BLOCKED
 type: opportunity:transitioned

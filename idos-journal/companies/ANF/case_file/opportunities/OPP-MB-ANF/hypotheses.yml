@@ -1,139 +1,6 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Los ingresos acumulados de los cuatro trimestres reportados crecen
-      menos de 5% interanual.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El margen operativo acumulado de esos cuatro trimestres es inferior
-      a 10%.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - Los ingresos acumulados de los cuatro trimestres reportados crecen menos de 5%
-    interanual.
-  - El margen operativo acumulado de esos cuatro trimestres es inferior a 10%.
-  horizon: medio
-  id: H1-OPP-MB-ANF
-  opportunity_id: OPP-MB-ANF
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-12-02'
-    expected: 5.0
-    met: null
-    metric: Crecimiento interanual de ingresos acumulados de los cuatro trimestres
-      más recientes
-    prediction: En los cuatro trimestres reportados más recientes disponibles al 2027-12-02,
-      los ingresos acumulados crecerán al menos 5% interanual y el margen operativo
-      acumulado será de al menos 10%.
-    unit: '%'
-  priority: important
-  probability: 0.5
-  rationale: La tesis parte de un margen robusto. Si la demanda de sus marcas y la
-    disciplina de costos se mantienen, la empresa debería poder sostener crecimiento
-    de ingresos sin sacrificar la rentabilidad operativa.
-  review_trigger: Dejar de creerla si una presentación trimestral publicada antes
-    del 2027-12-02 muestra una caída interanual de ingresos y un margen operativo
-    inferior a 10% en los últimos doce meses.
-  secondary_hypotheses: []
-  statement: Abercrombie & Fitch mantendrá crecimiento de ventas y rentabilidad operativa
-    positiva durante los próximos cuatro trimestres reportados.
-  status: ACTIVE
-  ticker: ANF
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: La razón flujo de caja libre/ingreso neto acumulada es inferior a 1,10.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El flujo de caja libre acumulado es igual o inferior al ingreso neto
-      acumulado.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - La razón flujo de caja libre/ingreso neto acumulada es inferior a 1,10.
-  - El flujo de caja libre acumulado es igual o inferior al ingreso neto acumulado.
-  horizon: medio
-  id: H2-OPP-MB-ANF
-  opportunity_id: OPP-MB-ANF
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-12-02'
-    expected: 1.1
-    met: null
-    metric: Razón de flujo de caja libre a ingreso neto en los últimos doce meses
-    prediction: Para los cuatro trimestres reportados más recientes disponibles al
-      2027-12-02, el flujo de caja libre acumulado será al menos 10% superior al ingreso
-      neto acumulado, es decir, una razón flujo de caja libre/ingreso neto de al menos
-      1,10.
-    unit: veces
-  priority: critical
-  probability: 0.5
-  rationale: La tesis señala que el flujo de caja libre es superior al ingreso. La
-    conversión de beneficios en caja, si persiste, ofrece respaldo financiero; sin
-    embargo, debe comprobarse frente a cambios en capital de trabajo y gasto de capital.
-  review_trigger: Dejar de creerla si un informe trimestral publicado antes del 2027-12-02
-    reduce la razón acumulada de los últimos doce meses por debajo de 1,00.
-  secondary_hypotheses:
-  - H1-OPP-MB-ANF
-  statement: La generación de flujo de caja libre de ANF seguirá superando su ingreso
-    neto en los próximos doce meses reportados.
-  status: ACTIVE
-  ticker: ANF
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: La cobertura de intereses al objetivo es igual o superior a la cifra
-      de referencia del 2026-12-02.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La cobertura aumenta al menos 1,0 vez respecto de la cifra de referencia.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - La cobertura de intereses al objetivo es igual o superior a la cifra de referencia
-    del 2026-12-02.
-  - La cobertura aumenta al menos 1,0 vez respecto de la cifra de referencia.
-  horizon: medio
-  id: H3-OPP-MB-ANF
-  opportunity_id: OPP-MB-ANF
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-12-02'
-    expected: -1.0
-    met: null
-    metric: Cambio en la cobertura de intereses frente a la referencia del 2026-12-02
-    prediction: La cobertura de intereses de los últimos doce meses, calculada como
-      resultado operativo dividido por gasto por intereses, será al menos 1,0 vez
-      inferior a la cifra de los últimos doce meses disponible al 2026-12-02, según
-      los estados financieros publicados antes del 2027-12-02.
-    unit: veces
-  priority: critical
-  probability: 0.5
-  rationale: La tesis identifica presión sobre la cobertura de intereses. Si el gasto
-    financiero crece más rápido que el resultado operativo, o este último se contrae,
-    la cobertura disminuirá y aumentará el riesgo percibido por los inversores.
-  review_trigger: Dejar de creerla si dos informes trimestrales consecutivos publicados
-    antes del 2027-12-02 muestran una cobertura de intereses igual o superior a la
-    cifra de referencia del 2026-12-02.
-  secondary_hypotheses:
-  - H1-OPP-MB-ANF
-  statement: La cobertura de intereses de ANF se debilitará y limitará la capacidad
-    de la acción para sostener una valoración elevada.
-  status: ACTIVE
-  ticker: ANF
-  version: 1
-- confidence: 0.0
-  falsification:
   - condition: El precio de cierre el 2027-12-02 es superior a 162,66.
     metric: ''
     threshold: 0.0
@@ -169,6 +36,147 @@ hypotheses:
   - H3-OPP-MB-ANF
   statement: La acción tendrá un rendimiento de precio inferior al indicado por el
     precio de corte, al no sostenerse la prima de valoración implícita.
+  status: ACTIVE
+  ticker: ANF
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: Las ventas netas de los doce meses terminados el 2027-12-31 crecen
+      menos del 3% frente al período comparable.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La compañía informa una caída interanual de ventas netas en dos trimestres
+      consecutivos antes de la fecha objetivo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - Las ventas netas de los doce meses terminados el 2027-12-31 crecen menos del 3%
+    frente al período comparable.
+  - La compañía informa una caída interanual de ventas netas en dos trimestres consecutivos
+    antes de la fecha objetivo.
+  horizon: medio
+  id: H1-OPP-MB-ANF
+  opportunity_id: OPP-MB-ANF
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-31'
+    expected: 3.0
+    met: null
+    metric: crecimiento interanual de ventas netas de doce meses
+    prediction: Las ventas netas de los doce meses terminados el 2027-12-31 serán
+      al menos un 3% superiores a las de los doce meses terminados el 2026-12-31,
+      según estados financieros publicados por la compañía.
+    unit: '%'
+  priority: critical
+  probability: 0.5
+  rationale: La información disponible muestra crecimiento de ingresos frente al ejercicio
+    fiscal 2026, pero no demuestra que sea sostenible. La hipótesis se comprobará
+    observando si ese crecimiento continúa en ventas netas comparables por período;
+    no presupone penetración de mercado, ventaja competitiva ni retornos sobre capital
+    que no estén documentados.
+  review_trigger: Dejar de creerla si dos trimestres consecutivos publicados antes
+    del 2027-12-31 muestran descenso interanual de ventas netas, o si al 2027-12-31
+    el crecimiento acumulado de doce meses es inferior al 3%.
+  secondary_hypotheses: []
+  statement: ANF mantendrá crecimiento de ventas durante los próximos doce meses,
+    apoyado por la capacidad de sus marcas y canales omnicanal para sostener la demanda.
+  status: ACTIVE
+  ticker: ANF
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El FCF de los doce meses terminados el 2027-12-31 es cero o negativo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La deuda neta reportada al 2027-12-31 supera en más de un 10% el saldo
+      reportado al 2026-12-31.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El FCF de los doce meses terminados el 2027-12-31 es cero o negativo.
+  - La deuda neta reportada al 2027-12-31 supera en más de un 10% el saldo reportado
+    al 2026-12-31.
+  horizon: medio
+  id: H2-OPP-MB-ANF
+  opportunity_id: OPP-MB-ANF
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-31'
+    expected: 10.0
+    met: null
+    metric: FCF TTM positivo y variación máxima de deuda neta frente al 2026-12-31
+    prediction: El FCF de los doce meses terminados el 2027-12-31 será positivo y
+      la deuda neta reportada al 2027-12-31 no superará en más de un 10% la deuda
+      neta reportada al 2026-12-31.
+    unit: '% de aumento máximo de deuda neta; FCF mayor que 0'
+  priority: critical
+  probability: 0.5
+  rationale: 'El paquete indica crecimiento del FCF TTM frente a FY 2026, pero también
+    variabilidad histórica del FCF y deuda neta reportada. Por ello, la hipótesis
+    no trata el crecimiento reciente como tendencia garantizada: exige FCF positivo
+    y una evolución observable de la deuda neta.'
+  review_trigger: Dejar de creerla si un informe trimestral publicado antes del 2027-12-31
+    revela FCF TTM negativo y deuda neta superior al saldo de 2026-12-31, o si al
+    2027-12-31 se incumple cualquiera de los dos umbrales.
+  secondary_hypotheses:
+  - H1-OPP-MB-ANF
+  statement: ANF conservará una generación de flujo de caja libre positiva y suficiente
+    para evitar que la deuda neta reportada aumente de forma material durante 2027.
+  status: ACTIVE
+  ticker: ANF
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El rendimiento total de ANF menos el rendimiento total de XRT es inferior
+      a 5 puntos porcentuales durante el período definido.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: ANF registra un rendimiento total inferior al de XRT, aunque se cumplan
+      H1 y H2.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El rendimiento total de ANF menos el rendimiento total de XRT es inferior a 5
+    puntos porcentuales durante el período definido.
+  - ANF registra un rendimiento total inferior al de XRT, aunque se cumplan H1 y H2.
+  horizon: medio
+  id: H3-OPP-MB-ANF
+  opportunity_id: OPP-MB-ANF
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-31'
+    expected: 5.0
+    met: null
+    metric: exceso de rendimiento total de ANF frente a XRT
+    prediction: Entre el cierre del 2026-12-31 y el cierre del 2027-12-31, el rendimiento
+      total de ANF, incluidos dividendos, superará el rendimiento total de XRT en
+      al menos 5 puntos porcentuales.
+    unit: puntos porcentuales
+  priority: important
+  probability: 0.5
+  rationale: La continuidad del crecimiento y de la generación de caja podría respaldar
+    la valoración, pero la información disponible no aporta múltiplos actuales ni
+    evidencia para estimar una revalorización absoluta. Por eso, la prueba se formula
+    como rendimiento relativo observable frente a SPDR S&P Retail ETF (XRT), condicionada
+    a que se cumplan H1 y H2.
+  review_trigger: Dejar de creerla al cierre del 2027-12-31 si la diferencia de rendimiento
+    total frente a XRT es inferior a 5 puntos porcentuales; también si H1 o H2 quedan
+    falsadas, pues dejaría de cumplirse la condición operativa de la hipótesis.
+  secondary_hypotheses:
+  - H1-OPP-MB-ANF
+  - H2-OPP-MB-ANF
+  statement: Si ANF mantiene crecimiento de ventas y FCF positivo, su rendimiento
+    bursátil total superará el de un referente diversificado de comercio minorista
+    durante los doce meses posteriores al corte.
   status: ACTIVE
   ticker: ANF
   version: 1
