@@ -1,184 +1,199 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Los ingresos TTM al 2027-09-30 son inferiores a USD 265.485 millones.
+  - condition: El beneficio operativo ajustado del ejercicio fiscal 2027 crece menos
+      de un 5% frente al ejercicio fiscal 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía informa que la variación interanual de ingresos a esa fecha
-      es nula o negativa.
+  - condition: La compañía informa una caída interanual del beneficio operativo ajustado
+      en el ejercicio fiscal 2027.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Los ingresos TTM al 2027-09-30 son inferiores a USD 265.485 millones.
-  - La compañía informa que la variación interanual de ingresos a esa fecha es nula
-    o negativa.
+  - El beneficio operativo ajustado del ejercicio fiscal 2027 crece menos de un 5%
+    frente al ejercicio fiscal 2026.
+  - La compañía informa una caída interanual del beneficio operativo ajustado en el
+    ejercicio fiscal 2027.
   horizon: medio
   id: H1-OPP-MB-CAH
   opportunity_id: OPP-MB-CAH
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-09-30'
-    expected: 265485.0
+    deadline: '2027-08-31'
+    expected: 5.0
     met: null
-    metric: Ingresos TTM consolidados
-    prediction: Al 2027-09-30, los ingresos TTM serán al menos 3,0% superiores a los
-      USD 257.752 millones reportados al 2026-09-30, es decir, alcanzarán al menos
-      USD 265.485 millones.
-    unit: USD millones; mínimo, equivalente a un crecimiento interanual de 3,0%
+    metric: Crecimiento interanual del beneficio operativo ajustado consolidado
+    prediction: En los resultados del ejercicio fiscal 2027, el beneficio operativo
+      ajustado consolidado será al menos un 5% superior al del ejercicio fiscal 2026,
+      comparando cifras sobre una base contable y de perímetro equivalente.
+    unit: '%'
   priority: critical
   probability: 0.5
-  rationale: Los ingresos TTM reportados al 2026-09-30 fueron de USD 257.752 millones.
-    Esa escala y el crecimiento señalado en la tesis podrían continuar si la demanda
-    de distribución y servicios de salud se mantiene; sin embargo, la cifra disponible
-    no basta para demostrar que el crecimiento sea sostenible.
-  review_trigger: Dejar de creerla si el informe financiero más cercano al 2027-09-30
-    muestra ingresos TTM interanuales nulos o negativos, o si los ingresos TTM quedan
-    por debajo del umbral de USD 265.485 millones.
+  rationale: La distribución y los servicios sanitarios pueden sostener el crecimiento
+    mediante volumen, mezcla de productos y servicios de mayor valor. El contexto
+    disponible describe esas actividades, pero no aporta previsiones ni datos suficientes
+    para confirmar la trayectoria; por ello, esta hipótesis se somete a una prueba
+    de crecimiento publicado.
+  review_trigger: Dejar de creerla si la publicación de resultados del ejercicio fiscal
+    2027 muestra crecimiento inferior al 5% o una caída del beneficio operativo ajustado.
   secondary_hypotheses: []
-  statement: Cardinal Health mantendrá crecimiento de ingresos positivo durante los
-    próximos doce meses, sin depender de una contracción del negocio para sostener
-    el FCF.
+  statement: Cardinal Health mantendrá crecimiento del beneficio operativo ajustado
+    durante el ejercicio fiscal 2027, apoyado por la escala de su distribución farmacéutica
+    y la demanda de servicios sanitarios.
   status: ACTIVE
   ticker: CAH
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El FCF TTM al 2027-09-30 es inferior a USD 4.000 millones.
+  - condition: La caja libre del ejercicio fiscal 2027 es inferior a 1.000 millones
+      de dólares.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía reporta FCF TTM negativo en cualquiera de los trimestres
-      cuyo cierre permita calcular los cuatro trimestres terminados al 2027-09-30.
+  - condition: La caja libre del ejercicio fiscal 2027 es negativa.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El FCF TTM al 2027-09-30 es inferior a USD 4.000 millones.
-  - La compañía reporta FCF TTM negativo en cualquiera de los trimestres cuyo cierre
-    permita calcular los cuatro trimestres terminados al 2027-09-30.
+  - La caja libre del ejercicio fiscal 2027 es inferior a 1.000 millones de dólares.
+  - La caja libre del ejercicio fiscal 2027 es negativa.
   horizon: medio
   id: H2-OPP-MB-CAH
   opportunity_id: OPP-MB-CAH
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-09-30'
-    expected: 4000.0
+    deadline: '2027-08-31'
+    expected: 1000.0
     met: null
-    metric: FCF TTM
-    prediction: El FCF TTM al 2027-09-30 será de al menos USD 4.000 millones.
-    unit: USD millones; mínimo
+    metric: Caja libre anual
+    prediction: La caja libre del ejercicio fiscal 2027, definida como flujo de efectivo
+      de las operaciones menos inversiones de capital, será de al menos 1.000 millones
+      de dólares.
+    unit: millones de dólares
   priority: critical
   probability: 0.5
-  rationale: El FCF TTM disponible al 2026-09-30 fue de USD 4.901 millones. La tesis
-    plantea que ingresos y FCF podrían respaldar una visión más favorable, pero no
-    hay evidencia suficiente para establecer la durabilidad del efectivo generado
-    ni su relación con las necesidades de capital de trabajo e inversión.
-  review_trigger: Dejar de creerla si la publicación de resultados correspondiente
-    a los cuatro trimestres terminados el 2027-09-30 muestra FCF inferior a USD 4.000
-    millones, o si antes de esa fecha la compañía informa una caída persistente del
-    FCF atribuible a necesidades operativas recurrentes.
+  rationale: Un distribuidor sanitario que convierte sus beneficios en caja puede
+    financiar reinversión y atender sus obligaciones sin depender exclusivamente de
+    financiación externa. La información disponible no permite verificar la conversión
+    histórica ni proyectarla, por lo que se plantea un umbral absoluto comprobable
+    en los estados financieros.
+  review_trigger: Dejar de creerla cuando se publiquen los estados financieros del
+    ejercicio fiscal 2027 si la caja libre calculada con la definición indicada queda
+    por debajo de 1.000 millones de dólares.
   secondary_hypotheses:
   - H1-OPP-MB-CAH
-  statement: Cardinal Health conservará una generación de FCF anual elevada y convertirá
-    el crecimiento de ingresos en efectivo, en lugar de registrar una caída material
-    del FCF.
+  statement: El crecimiento operativo de Cardinal Health se traducirá en generación
+    de caja libre positiva y material durante el ejercicio fiscal 2027.
   status: ACTIVE
   ticker: CAH
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La deuda neta/EBITDA ajustado TTM supera 2,5x al 2027-09-30.
+  - condition: El rendimiento incremental calculado es inferior al 10%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La deuda neta aumenta interanualmente y el EBITDA ajustado TTM disminuye
-      interanualmente al 2027-09-30.
+  - condition: El capital invertido aumenta entre los cierres fiscales de 2026 y 2028
+      sin un aumento positivo del beneficio operativo ajustado después de impuestos.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La información publicada no permite conciliar capital invertido y beneficio
+      operativo ajustado sobre bases comparables; en ese caso la hipótesis queda sin
+      confirmar y no se considera validada.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La deuda neta/EBITDA ajustado TTM supera 2,5x al 2027-09-30.
-  - La deuda neta aumenta interanualmente y el EBITDA ajustado TTM disminuye interanualmente
-    al 2027-09-30.
-  horizon: medio
+  - El rendimiento incremental calculado es inferior al 10%.
+  - El capital invertido aumenta entre los cierres fiscales de 2026 y 2028 sin un
+    aumento positivo del beneficio operativo ajustado después de impuestos.
+  - La información publicada no permite conciliar capital invertido y beneficio operativo
+    ajustado sobre bases comparables; en ese caso la hipótesis queda sin confirmar
+    y no se considera validada.
+  horizon: largo
   id: H3-OPP-MB-CAH
   opportunity_id: OPP-MB-CAH
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-09-30'
-    expected: 2.5
+    deadline: '2028-08-31'
+    expected: 10.0
     met: null
-    metric: Deuda neta/EBITDA ajustado TTM
-    prediction: Al 2027-09-30, la deuda neta dividida por EBITDA ajustado de los últimos
-      doce meses será igual o inferior a 2,5x, usando definiciones consistentes con
-      las divulgaciones de la compañía.
-    unit: veces; máximo
-  priority: important
+    metric: Rendimiento incremental sobre el capital invertido entre los cierres fiscales
+      de 2026 y 2028
+    prediction: Para el periodo acumulado de los ejercicios fiscales 2027 y 2028,
+      el rendimiento incremental sobre el capital invertido será de al menos un 10%,
+      calculado como el aumento del beneficio operativo ajustado después de impuestos
+      dividido por el aumento del capital invertido entre el cierre fiscal de 2026
+      y el de 2028.
+    unit: '%'
+  priority: critical
   probability: 0.5
-  rationale: La tesis exige que el crecimiento y el FCF sean compatibles con un balance
-    controlado. El contexto disponible no aporta deuda, efectivo ni EBITDA, por lo
-    que no permite concluir que el apalancamiento actual sea bajo; la hipótesis se
-    plantea como una prueba futura con un umbral explícito.
-  review_trigger: Dejar de creerla si los estados financieros y la conciliación de
-    EBITDA ajustado correspondientes al 2027-09-30 arrojan deuda neta/EBITDA superior
-    a 2,5x, o si antes la compañía comunica una operación que eleve ese cociente por
-    encima del umbral.
+  rationale: La tesis depende de que la reinversión genere beneficios suficientes,
+    pero el contexto no incluye datos para validar retornos sobre el capital ni una
+    ventaja competitiva. Una medición incremental permite contrastar directamente
+    esa parte de la tesis con resultados y capital empleado publicados.
+  review_trigger: Dejar de creerla al publicarse los resultados del ejercicio fiscal
+    2028 si el rendimiento incremental es inferior al 10%; si no hay datos comparables,
+    suspender la conclusión y no atribuir un retorno positivo no demostrado.
   secondary_hypotheses:
+  - H1-OPP-MB-CAH
   - H2-OPP-MB-CAH
-  statement: Cardinal Health mantendrá el apalancamiento bajo control mientras financia
-    sus operaciones e inversiones, sin deterioro material de su balance.
+  statement: Cardinal Health obtendrá un rendimiento positivo sobre el capital incremental
+    reinvertido durante los ejercicios fiscales 2027 y 2028, en lugar de crecer únicamente
+    mediante expansión de activos de baja rentabilidad.
   status: ACTIVE
   ticker: CAH
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total de CAH menos el rendimiento total del S&P 500
-      es inferior a 3 puntos porcentuales en el periodo.
+  - condition: La rentabilidad total de CAH menos la del S&P 500 es inferior a 5 puntos
+      porcentuales en el periodo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: CAH registra un rendimiento total negativo en el periodo.
+  - condition: La rentabilidad total de CAH es negativa y no supera la del S&P 500.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total de CAH menos el rendimiento total del S&P 500 es inferior
-    a 3 puntos porcentuales en el periodo.
-  - CAH registra un rendimiento total negativo en el periodo.
-  horizon: medio
+  - La rentabilidad total de CAH menos la del S&P 500 es inferior a 5 puntos porcentuales
+    en el periodo.
+  - La rentabilidad total de CAH es negativa y no supera la del S&P 500.
+  horizon: corto
   id: H4-OPP-MB-CAH
   opportunity_id: OPP-MB-CAH
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
-    expected: 3.0
+    deadline: '2027-12-31'
+    expected: 5.0
     met: null
-    metric: Rendimiento total de CAH menos rendimiento total del S&P 500
-    prediction: Entre el cierre del 2026-12-02 y el cierre del 2027-12-02, el rendimiento
-      total de CAH, incluidos dividendos reinvertidos, superará en al menos 3 puntos
-      porcentuales el rendimiento total del S&P 500.
-    unit: puntos porcentuales; mínimo
-  priority: informational
+    metric: Rentabilidad total relativa de CAH frente al S&P 500
+    prediction: Entre el 31 de diciembre de 2026 y el 31 de diciembre de 2027, la
+      rentabilidad total de CAH, incluidos dividendos, superará en al menos 5 puntos
+      porcentuales la rentabilidad total del S&P 500.
+    unit: puntos porcentuales
+  priority: important
   probability: 0.5
-  rationale: Si el crecimiento de ingresos se acompaña de FCF sostenido y disciplina
-    financiera, el mercado podría premiar la visibilidad de la generación de efectivo.
-    No se dispone de valoración, precio de referencia ni estimación de retorno sobre
-    capital para justificar una previsión de revalorización absoluta; por ello, esta
-    hipótesis se limita a una comparación futura observable.
-  review_trigger: Dejar de creerla el 2027-12-02 si la diferencia de rendimiento total
-    frente al S&P 500 es inferior a 3 puntos porcentuales; antes de esa fecha, reevaluarla
-    si H2 se falsifica y la compañía reduce sus previsiones de FCF.
+  rationale: La tesis plantea que la cotización podría no reflejar adecuadamente los
+    resultados futuros, pero el contexto no aporta precio, valoración relativa ni
+    estimaciones que permitan demostrar una infravaloración. Por ello, la hipótesis
+    usa un resultado de mercado observable y no presupone un múltiplo o valor razonable
+    específico.
+  review_trigger: Dejar de creerla al cierre del 31 de diciembre de 2027 si la rentabilidad
+    total relativa de CAH es inferior a 5 puntos porcentuales.
   secondary_hypotheses:
+  - H1-OPP-MB-CAH
   - H2-OPP-MB-CAH
-  - H3-OPP-MB-CAH
-  statement: La acción de Cardinal Health obtendrá un rendimiento total superior al
-    del S&P 500 en el periodo de doce meses posterior a la fecha de corte.
+  statement: La rentabilidad total de la acción de Cardinal Health superará la del
+    mercado amplio durante los doce meses posteriores a la fecha de corte, consistente
+    con una revalorización si la empresa cumple sus objetivos operativos y financieros.
   status: ACTIVE
   ticker: CAH
   version: 1

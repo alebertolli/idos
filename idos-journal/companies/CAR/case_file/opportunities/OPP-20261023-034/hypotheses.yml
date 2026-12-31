@@ -1,200 +1,217 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Utilización inferior a 70% en el segundo trimestre de 2027.
+  - condition: Los ingresos por día de alquiler de 2027 crecen menos de un 2% interanual
+      en términos comparables.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Ingresos por día de alquiler con una caída interanual superior a 3%
-      en el segundo trimestre de 2027.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La compañía no publica datos suficientes para verificar ambas métricas
-      antes de la fecha objetivo.
+  - condition: Los ingresos por día de alquiler caen más de un 2% interanual durante
+      dos trimestres consecutivos de 2027.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Utilización inferior a 70% en el segundo trimestre de 2027.
-  - Ingresos por día de alquiler con una caída interanual superior a 3% en el segundo
-    trimestre de 2027.
-  - La compañía no publica datos suficientes para verificar ambas métricas antes de
-    la fecha objetivo.
+  - Los ingresos por día de alquiler de 2027 crecen menos de un 2% interanual en términos
+    comparables.
+  - Los ingresos por día de alquiler caen más de un 2% interanual durante dos trimestres
+    consecutivos de 2027.
   horizon: medio
   id: H1-OPP-20261023-034
   opportunity_id: OPP-20261023-034
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-08-15'
-    expected: 70.0
+    deadline: '2028-03-31'
+    expected: 2.0
     met: null
-    metric: Utilización de flota en el segundo trimestre de 2027
-    prediction: En el segundo trimestre de 2027, la utilización publicada será de
-      al menos 70% y los ingresos por día de alquiler no caerán más de 3% interanual.
-      La predicción se evaluará con las métricas reportadas para el trimestre, no
-      con datos de períodos anteriores.
+    metric: Variación interanual de ingresos por día de alquiler en el ejercicio 2027
+    prediction: Para el ejercicio fiscal 2027, los ingresos por día de alquiler (revenue
+      per day, según la definición reportada por la compañía) aumentarán al menos
+      un 2% interanual en términos comparables, excluyendo efectos cambiarios si la
+      compañía los desglosa.
     unit: porcentaje mínimo
   priority: critical
   probability: 0.5
-  rationale: La utilización y la disciplina de precios son mecanismos centrales para
-    convertir la flota en ingresos; la tesis plantea que la gestión de tamaño y composición
-    de la flota podría estar mejorando, pero la evidencia suministrada no confirma
-    esa mejora.
-  review_trigger: Dejar de creerla cuando se publiquen los resultados del segundo
-    trimestre de 2027 si la utilización queda por debajo de 70% o los ingresos por
-    día de alquiler caen más de 3% interanual.
+  rationale: La tesis identifica la persistencia de tarifas y utilización como la
+    principal incógnita operativa. Si la demanda y la disciplina comercial son suficientes
+    para compensar la normalización del ciclo, los ingresos por día de alquiler deberían
+    mantenerse o crecer; una mejora temporal de precios, en cambio, debería desaparecer
+    en comparaciones interanuales.
+  review_trigger: Dejar de creerla si dos informes trimestrales consecutivos de 2027
+    muestran una caída interanual superior al 2% en ingresos por día de alquiler y
+    la compañía no atribuye la caída principalmente a un efecto cambiario identificable.
   secondary_hypotheses: []
-  statement: Avis logrará sostener la utilización de su flota durante la temporada
-    alta de 2027 sin depender de una expansión que deteriore materialmente los precios
-    de alquiler.
+  statement: Avis sostendrá el poder de precios de alquiler durante 2027, pese a la
+    normalización cíclica, y no dependerá únicamente de una mayor utilización para
+    mantener los ingresos por día.
   status: ACTIVE
   ticker: CAR
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La depreciación neta mensual por vehículo cae menos de 5% interanual
-      o aumenta en el segundo trimestre de 2027.
+  - condition: La cobertura de intereses en efectivo queda por debajo de 2,0x en el
+      ejercicio 2027.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La mejora se explica por cambios de definición o clasificación que
-      impiden una comparación comparable con el segundo trimestre de 2026.
+  - condition: El FCF ajustado de 2027 es negativo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La compañía deja de proporcionar datos suficientes para calcular la
+      cobertura de intereses con una definición consistente.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La depreciación neta mensual por vehículo cae menos de 5% interanual o aumenta
-    en el segundo trimestre de 2027.
-  - La mejora se explica por cambios de definición o clasificación que impiden una
-    comparación comparable con el segundo trimestre de 2026.
+  - La cobertura de intereses en efectivo queda por debajo de 2,0x en el ejercicio
+    2027.
+  - El FCF ajustado de 2027 es negativo.
+  - La compañía deja de proporcionar datos suficientes para calcular la cobertura
+    de intereses con una definición consistente.
   horizon: medio
   id: H2-OPP-20261023-034
   opportunity_id: OPP-20261023-034
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-08-15'
-    expected: 5.0
+    deadline: '2028-03-31'
+    expected: 2.0
     met: null
-    metric: Reducción interanual de depreciación neta mensual por vehículo
-    prediction: La depreciación neta mensual por vehículo reportada para el segundo
-      trimestre de 2027 será al menos 5% inferior a la del segundo trimestre de 2026.
-    unit: porcentaje mínimo
+    metric: 'Cobertura de intereses en efectivo: EBITDA ajustado dividido por intereses
+      en efectivo'
+    prediction: En el ejercicio fiscal 2027, el EBITDA ajustado dividido por los intereses
+      en efectivo será de al menos 2,0x y el FCF ajustado reportado por la compañía
+      será positivo.
+    unit: veces mínimo
   priority: critical
   probability: 0.5
-  rationale: La depreciación de los vehículos y su valor de reventa afectan directamente
-    la economía de la flota. La tesis identifica la estabilidad del valor residual
-    como condición clave, pero no aporta evidencia que confirme una estabilización.
-  review_trigger: Dejar de creerla al publicarse los resultados del segundo trimestre
-    de 2027 si la métrica comparable no mejora al menos 5% interanual.
+  rationale: La generación de FCF observada es favorable, pero por sí sola no demuestra
+    capacidad sostenible de servicio de deuda. Una cobertura adecuada de intereses,
+    junto con FCF positivo después de las necesidades de flota, ofrecería evidencia
+    más directa de resiliencia financiera.
+  review_trigger: Dejar de creerla si los resultados anuales de 2027 muestran cobertura
+    inferior a 2,0x o FCF ajustado negativo; también si dos informes trimestrales
+    consecutivos muestran deterioro de cobertura y la empresa no identifica una causa
+    puntual que se revierta en el mismo ejercicio.
   secondary_hypotheses:
   - H1-OPP-20261023-034
-  statement: Una mejora de la gestión de flota reducirá la depreciación por vehículo
-    de Avis, limitando la sensibilidad de sus resultados a los valores residuales.
+  statement: La generación operativa de efectivo de Avis será suficiente para cubrir
+    el servicio de intereses en 2027, sin que la mejora dependa exclusivamente de
+    una reducción temporal de inversión en flota.
   status: ACTIVE
   ticker: CAR
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La razón EBITDA ajustado/gasto por intereses para 2027 es inferior
-      a 1,5 veces.
+  - condition: La depreciación promedio por vehículo por mes de 2027 aumenta más de
+      un 5% interanual.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El EBITDA ajustado anual es negativo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La compañía no divulga datos que permitan calcular la razón de forma
-      consistente.
+  - condition: La compañía reporta deterioros o pérdidas de flota que causan una caída
+      material del margen operativo y no son compensados por ingresos por día de alquiler.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La razón EBITDA ajustado/gasto por intereses para 2027 es inferior a 1,5 veces.
-  - El EBITDA ajustado anual es negativo.
-  - La compañía no divulga datos que permitan calcular la razón de forma consistente.
-  horizon: largo
+  - La depreciación promedio por vehículo por mes de 2027 aumenta más de un 5% interanual.
+  - La compañía reporta deterioros o pérdidas de flota que causan una caída material
+    del margen operativo y no son compensados por ingresos por día de alquiler.
+  horizon: medio
   id: H3-OPP-20261023-034
   opportunity_id: OPP-20261023-034
   parent_id: ''
   predictions:
   - actual: null
     deadline: '2028-03-31'
-    expected: 1.5
+    expected: 5.0
     met: null
-    metric: EBITDA ajustado dividido por gasto por intereses en 2027
-    prediction: Para el ejercicio terminado el 31 de diciembre de 2027, el EBITDA
-      ajustado anual dividido por el gasto por intereses anual será de al menos 1,5
-      veces, usando las definiciones comparables divulgadas por la compañía.
-    unit: veces mínimo
-  priority: critical
+    metric: Variación interanual de depreciación promedio por vehículo por mes en
+      2027
+    prediction: La depreciación promedio por vehículo por mes en el ejercicio fiscal
+      2027 aumentará como máximo un 5% interanual frente a 2026, usando la métrica
+      y la metodología que reporte Avis.
+    unit: porcentaje máximo
+  priority: important
   probability: 0.5
-  rationale: La capacidad de financiar la flota y atender la deuda es una condición
-    explícita de la tesis. Una mejora de utilización, precios y depreciación debería
-    reflejarse en una mayor capacidad de cubrir el costo financiero.
-  review_trigger: Dejar de creerla al publicarse los resultados anuales de 2027 si
-    la cobertura es inferior a 1,5 veces o el EBITDA ajustado es negativo.
+  rationale: Una mejora de tarifas puede quedar anulada si los costos de vehículos
+    usados o sus valores de reventa producen pérdidas de depreciación superiores.
+    La evolución de la depreciación por vehículo permite comprobar si la economía
+    de la flota acompaña a la generación de ingresos, aunque debe interpretarse junto
+    con las condiciones del mercado de usados.
+  review_trigger: Dejar de creerla si la depreciación por vehículo por mes supera
+    en más de un 5% el nivel de 2026 en los resultados anuales de 2027, o si la compañía
+    anuncia antes una revisión sustancial a la baja de los valores residuales de la
+    flota.
   secondary_hypotheses:
   - H1-OPP-20261023-034
-  - H2-OPP-20261023-034
-  statement: Avis generará suficiente rentabilidad operativa para cubrir sus gastos
-    por intereses en el ejercicio 2027, aunque la recuperación no necesariamente justifique
-    por sí sola la cotización observada.
+  statement: La depreciación por vehículo de Avis no se acelerará de forma material
+    durante 2027, lo que indicaría que la disciplina de flota y los valores residuales
+    están conteniendo el principal riesgo de margen identificado en la tesis.
   status: ACTIVE
   ticker: CAR
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El precio de cierre del 30 de junio de 2027 es igual o superior a USD
-      141,50.
+  - condition: CAR iguala o supera el rendimiento total del S&P 500 Industrials Index
+      durante el periodo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La acción cierra por encima de USD 136 en esa fecha y, antes de entonces,
-      la compañía publica resultados que muestran mejora interanual tanto en utilización
-      como en depreciación neta por vehículo; en ese caso, la hipótesis de corrección
-      por falta de confirmación operativa queda debilitada.
+  - condition: CAR queda menos de 10 puntos porcentuales por debajo del índice durante
+      el periodo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: Una valoración independiente con supuestos explícitos de ciclo, flota
+      y deuda identifica un margen de seguridad de al menos el 20% respecto al precio
+      de cierre inicial.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El precio de cierre del 30 de junio de 2027 es igual o superior a USD 141,50.
-  - La acción cierra por encima de USD 136 en esa fecha y, antes de entonces, la compañía
-    publica resultados que muestran mejora interanual tanto en utilización como en
-    depreciación neta por vehículo; en ese caso, la hipótesis de corrección por falta
-    de confirmación operativa queda debilitada.
+  - CAR iguala o supera el rendimiento total del S&P 500 Industrials Index durante
+    el periodo.
+  - CAR queda menos de 10 puntos porcentuales por debajo del índice durante el periodo.
+  - Una valoración independiente con supuestos explícitos de ciclo, flota y deuda
+    identifica un margen de seguridad de al menos el 20% respecto al precio de cierre
+    inicial.
   horizon: medio
   id: H4-OPP-20261023-034
   opportunity_id: OPP-20261023-034
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-06-30'
-    expected: 136.0
+    deadline: '2027-12-31'
+    expected: -10.0
     met: null
-    metric: Precio de cierre de CAR
-    prediction: Al cierre del 30 de junio de 2027, el precio de la acción será inferior
-      a USD 136 por acción. Se usará el precio de cierre sin ajustar por dividendos
-      y se comparará con la referencia de USD 141,50 indicada para la fecha de corte.
-    unit: USD por acción, inferior a
+    metric: Rendimiento total de CAR menos rendimiento total del S&P 500 Industrials
+      Index
+    prediction: Entre el cierre del 2026-12-31 y el cierre del 2027-12-31, el rendimiento
+      total de CAR será al menos 10 puntos porcentuales inferior al rendimiento total
+      del S&P 500 Industrials Index, con dividendos reinvertidos en ambos casos.
+    unit: puntos porcentuales o inferior
   priority: important
   probability: 0.5
-  rationale: El precio de USD 141,50 informado para la fecha de corte supera el máximo
-    de USD 136 del rango de objetivos observado. Esa diferencia no constituye una
-    valoración independiente, pero hace verificable la hipótesis de que el mercado
-    descuenta una recuperación que aún debe confirmarse.
-  review_trigger: Dejar de creerla si el cierre del 30 de junio de 2027 es igual o
-    superior a USD 141,50; revisar antes si los resultados publicados verifican simultáneamente
-    una mejora interanual de utilización y depreciación por vehículo.
+  rationale: La cotización indicada supera los objetivos de consenso observados, lo
+    que limita la evidencia a favor de una infravaloración, aunque esa comparación
+    no constituye una valoración independiente. Si las tarifas se normalizan o aumentan
+    los costos de flota y financiación, el perfil cíclico puede traducirse en un rendimiento
+    relativo débil; una mejora sostenida de operaciones y balance refutaría esta hipótesis.
+  review_trigger: Dejar de creerla si, al 2027-12-31, CAR ha igualado o superado el
+    rendimiento total del índice, o si antes de esa fecha los informes de 2027 confirman
+    simultáneamente crecimiento de ingresos por día de alquiler, cobertura de intereses
+    de al menos 2,0x y depreciación por vehículo dentro del límite de H3.
   secondary_hypotheses:
   - H1-OPP-20261023-034
   - H2-OPP-20261023-034
-  statement: La cotización de CAR corregirá parte de la prima implícita frente al
-    rango de objetivos observado en la fecha de corte, salvo que nuevos resultados
-    demuestren una recuperación operativa suficientemente sólida.
+  - H3-OPP-20261023-034
+  statement: Desde el precio de cierre del 2026-12-31, la acción de Avis tendrá un
+    rendimiento total inferior al del S&P 500 Industrials Index durante los siguientes
+    doce meses, porque la evidencia disponible no establece un margen de seguridad
+    suficiente para compensar la exposición cíclica y financiera.
   status: ACTIVE
   ticker: CAR
   version: 1

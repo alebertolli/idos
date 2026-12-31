@@ -5,8 +5,8 @@ assessments:
     engine: BusinessAssessmentEngine
     evidence_ids: []
     findings: []
-    generated_at: '2026-11-20T11:49:57.871441-03:00'
-    id: BusinessAssessmentEngine-20261120114957
+    generated_at: '2026-12-31T17:59:20.542305-03:00'
+    id: BusinessAssessmentEngine-20261231175920
     recommendation: NEUTRAL
     risks: []
     score: 54
@@ -21,8 +21,8 @@ assessments:
     - detail: Private family portfolio source is not connected; portfolio fit is not
         assessed
       type: PENDING
-    generated_at: '2026-11-20T11:49:57.871508-03:00'
-    id: PortfolioAssessmentEngine-20261120114957
+    generated_at: '2026-12-31T17:59:20.542355-03:00'
+    id: PortfolioAssessmentEngine-20261231175920
     recommendation: NOT_ASSESSED
     risks:
     - detail: Do not infer capacity, diversification, or position count from missing
@@ -42,8 +42,8 @@ assessments:
       score: 50
       type: DIMENSION
     - dimension: valuation_gap
-      level: HIGH
-      score: 70
+      level: MEDIUM
+      score: 60
       type: DIMENSION
     - dimension: market_expectations
       level: MEDIUM
@@ -51,7 +51,7 @@ assessments:
       type: DIMENSION
     - dimension: catalysts
       level: MEDIUM
-      score: 55
+      score: 65
       type: DIMENSION
     - dimension: technical_confirmation
       level: MEDIUM
@@ -61,8 +61,8 @@ assessments:
       level: MEDIUM
       score: 60
       type: DIMENSION
-    generated_at: '2026-11-20T11:49:57.871491-03:00'
-    id: RecoveryAssessmentEngine-20261120114957
+    generated_at: '2026-12-31T17:59:20.542343-03:00'
+    id: RecoveryAssessmentEngine-20261231175920
     recommendation: MODERATE
     risks: []
     score: 56
@@ -76,64 +76,63 @@ assessments:
     findings:
     - detail: Low leverage
       type: POSITIVE
-    generated_at: '2026-11-20T11:49:57.871501-03:00'
-    id: RiskAssessmentEngine-20261120114957
+    generated_at: '2026-12-31T17:59:20.542351-03:00'
+    id: RiskAssessmentEngine-20261231175920
     recommendation: LOW_RISK
     risks:
-    - detail: 'Current ratio below 1: 0.3x'
+    - detail: 'Current ratio below 1: 0.2x'
       type: LIQUIDITY
     score: 70
     status: COMPLETED
     version: '1.0'
   ValuationAssessmentEngine:
-    confidence: HIGH
+    confidence: MEDIUM
     dependencies: []
     engine: ValuationAssessmentEngine
     evidence_ids: []
     findings:
-    - detail: 'Price target upside: 21.3%'
+    - detail: 'FCF Yield: 7.9%'
       type: POSITIVE
-    - detail: 'FCF Yield: 8.2%'
-      type: POSITIVE
-    generated_at: '2026-11-20T11:49:57.871461-03:00'
-    id: ValuationAssessmentEngine-20261120114957
-    recommendation: ATTRACTIVE
+    generated_at: '2026-12-31T17:59:20.542321-03:00'
+    id: ValuationAssessmentEngine-20261231175920
+    recommendation: FAIR
     risks: []
-    score: 75
+    score: 60
     status: COMPLETED
     version: '1.1'
-conviction_score: 62
-created_at: '2026-11-20T11:49:57.871590-03:00'
+conviction_score: 58
+created_at: '2026-12-31T17:59:20.542423-03:00'
 financial_data_quality:
   as_of_basis: period_end_date
-  as_of_date: '2026-08-31'
+  as_of_date: '2026-11-30'
   as_of_date_source: stockanalysis.com
   conflicting_core_metrics: []
   core_metric_coverage: 5/5
   missing_core_metrics: []
   missing_provenance: []
   source: stockanalysis.com
-  status: good
-  unreconciled_core_metrics: []
-generated_at: '2026-11-20T11:49:57.871702-03:00'
+  status: poor
+  unreconciled_core_metrics:
+  - revenue_growth_pct
+generated_at: '2026-12-31T17:59:20.542521-03:00'
 opportunity_id: OPP-20261023-036
-reasoning: 'Rules blocked: RULE-001, RULE-005'
+reasoning: 'Rules blocked: RULE-001, RULE-005, RULE-008, RULE-010'
 recommendation: BLOCKED
 rules_details:
   RULE-001: 'Business quality: 54/70'
   RULE-003: 'Rerating: 56/50'
   RULE-004: 'Risk: 70/50'
-  RULE-005: 'Conviction: 62/65'
-  RULE-008: B/R 3.3:1 ✅ (Bull +55.4% / Bear -16.9%)
-  RULE-010: Fuente y fecha de corte verificadas; cobertura 5/5
+  RULE-005: 'Conviction: 58/65'
+  RULE-008: B/R 2.7:1 ❌ (Bull +55.1% / Bear -20.7%)
+  RULE-010: 'periodo financiero no reconciliado en métricas core: revenue_growth_pct'
 rules_failed:
 - RULE-001
 - RULE-005
+- RULE-008
+- RULE-010
 rules_passed:
 - RULE-003
 - RULE-004
-- RULE-008
-- RULE-010
-scenario_hash: cd84d2739e96cda6ed67cc7e6a81605a2fb4fa9200686486679f92308e0c7cad
+scenario_hash: 3196d11386c240c3b5eac9a5b28fe4412a3342aee734f3b5f6c7ad351eba7150
 status: BLOCKED
 type: opportunity:transitioned
