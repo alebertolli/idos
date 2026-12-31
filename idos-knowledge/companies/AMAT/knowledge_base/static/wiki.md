@@ -1,129 +1,163 @@
 ## 1. Visión General de la Compañía
 
-Applied Materials, Inc. ([[AMAT]]) desarrolla, fabrica y da soporte a equipos, software y soluciones de ingeniería de materiales utilizados en la producción de semiconductores y otros dispositivos electrónicos. Su cadena de valor abarca el diseño y suministro de equipos a fabricantes de obleas y chips, además de servicios y soporte posteriores a la venta. [AOIF, fecha de evaluación no especificada]
+Applied Materials, Inc. ([[AMAT]]) diseña, desarrolla, fabrica y comercializa equipos y software especializados para procesos de fabricación de semiconductores. También instala, mantiene y da soporte a sus equipos, y ofrece servicios asociados a la base instalada. [AOIF, pasos 1 y 2; DDD]
 
-Entre los productos descritos en la información disponible se encuentran equipos de grabado, deposición, procesamiento térmico rápido, planarización químico-mecánica, metrología e inspección, empaquetado de obleas e implantación iónica. [AOIF, fecha de evaluación no especificada]
+Sus clientes incluyen fabricantes de obleas semiconductoras y fabricantes de chips y dispositivos electrónicos. La información disponible describe un negocio integrado en la cadena global de semiconductores, pero no detalla la distribución geográfica de ingresos, centros operativos ni exposición por país. [AOIF, paso 1; DDD]
 
-La compañía opera en el sector de equipos de capital para semiconductores. La demanda depende, entre otros factores, de las decisiones de inversión de capital de sus clientes. Los datos proporcionados no detallan la distribución geográfica de ingresos, clientes ni instalaciones.
+La demanda depende en parte de las decisiones de inversión de capital de los clientes. Por tanto, el negocio combina oportunidades estructurales vinculadas a la fabricación avanzada con sensibilidad a los ciclos de gasto de la industria. [DDD; AOIF, pasos 2 y 3]
 
-**Límite de evidencia:** los materiales recibidos describen el negocio, pero no incluyen citas a informes corporativos ni fuentes primarias que permitan verificar datos operativos actuales.
+**Estado de la evidencia:** la descripción de productos y clientes está aportada por AOIF. No se incluyen informes regulatorios ni resultados primarios que permitan verificar cifras corporativas recientes.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-AMAT vende equipos especializados y ofrece servicios, repuestos, actualizaciones y software asociados a su base instalada. Este componente de servicios puede complementar los ingresos por venta de equipos; no se proporcionan cifras para cuantificar su proporción ni su recurrencia. [DDD y AOIF, 2026-12-02]
+### Fuentes de ingresos y productos
 
-Los principales impulsores potenciales de ingresos son:
+El modelo comprende la venta de equipos y software especializados, junto con instalación, soporte y servicios para equipos en operación. Los productos indicados en la investigación incluyen:
 
-- La inversión de capital de fabricantes de semiconductores.
-- La demanda de equipos para procesos de fabricación más complejos.
-- La actividad en segmentos como semiconductores avanzados, memoria y empaquetado.
-- La instalación y el soporte de equipos, incluidos repuestos y actualizaciones.
+- Equipos de deposición y grabado.
+- Procesamiento térmico rápido.
+- Planarización química-mecánica.
+- Metrología e inspección.
+- Equipos para empaquetado de obleas e implantación iónica.  
+  [AOIF, paso 1]
 
-AOIF caracteriza la posición competitiva de AMAT como líder y el moat como amplio. El análisis suministrado atribuye posibles ventajas a la complejidad tecnológica, el conocimiento de procesos, la base instalada y los costos de cambio. Estas explicaciones son evaluaciones analíticas, no hechos cuantificados con evidencia primaria en los inputs. [AOIF y DDD, 2026-12-02]
+La combinación de equipos, software y servicios **podría** aportar especialización y valor derivado de la base instalada. Esta es una inferencia de la investigación recibida, no una ventaja cuantificada con datos de retención, ventas de servicios o márgenes por línea. [DDD]
 
-La industria es estratégica e intensiva en tecnología, pero cíclica: los aplazamientos o recortes del gasto de capital de los clientes pueden afectar pedidos y utilización de capacidad. Entre compañías del sector o de industrias relacionadas incluidas en la wiki están [[ASML]], [[AMD]], [[ADI]], [[ARM]] y [[AVGO]]. La información recibida no aporta una comparación cuantitativa de cuota de mercado o competitividad frente a ellas.
+### Posición competitiva y moat
+
+AOIF caracteriza a AMAT como líder en una industria intensiva en capital, investigación y ciclos largos de cualificación. Describe su ventaja como apoyada en tecnología de proceso especializada, conocimiento acumulado e integración en procesos de clientes. Estas evaluaciones no vienen acompañadas de cuotas de mercado, comparativas de rendimiento ni datos de duración de contratos; deben tratarse como valoraciones cualitativas. [AOIF, paso 3]
+
+La dinámica competitiva se relaciona con proveedores de equipos y tecnología para fabricación de semiconductores, entre ellos [[ASML]]. La información disponible no permite comparar productos, cuotas o rentabilidad entre compañías.
+
+### Factores que impulsan el negocio
+
+- Gasto de capital de fabricantes de semiconductores.
+- Inversión en fabricación avanzada, memoria y empaquetado.
+- Demanda de equipos, servicios y software para procesos de fabricación.  
+  [DDD; AOIF, pasos 1 y 3]
 
 ## 3. Perfil Financiero
 
-Las métricas siguientes se reproducen tal como aparecen en los inputs. No se especifican periodo, fuente primaria, definiciones ni series históricas para las métricas AOIF; por tanto, no deben interpretarse como una tendencia verificada.
+Las métricas recibidas no especifican siempre el período, la fuente primaria o la metodología. No deben interpretarse como una serie histórica ni compararse entre sí sin validación.
 
-| Métrica | Valor reportado | Periodo / observación | Calidad y límites de la evidencia |
-|---|---:|---|---|
-| Crecimiento de ingresos | 21,43% | No especificado | Dato de AOIF; no se aporta periodo ni serie comparativa. |
-| Margen operativo | 32,94% | No especificado | Dato de AOIF; definición y periodo no especificados. |
-| ROIC | 47,04% | No especificado | Dato de AOIF; método de cálculo y periodo no especificados. |
-| Flujo de caja libre (FCF), TTM | 6.200 millones | Periodo terminado no detallado en el extracto de DDD | DDD lo registra en moneda del proveedor; la moneda y la fecha exacta de cierre no quedan identificadas en el material recibido. |
-| FCF yield | 0 | No especificado | Valor reportado por AOIF, pero no verificable con la información disponible. No debe interpretarse como FCF nulo. |
-| P/E | 27,38 | No especificado | Dato de AOIF; no se especifica fecha, base de beneficios ni proveedor. |
-| EV/EBITDA | 22,77 | No especificado | Dato de AOIF; no se especifica fecha ni metodología. |
+| Métrica | Dato recibido | Alcance y limitaciones |
+|---|---:|---|
+| Crecimiento de ingresos | 53,1% | AOIF; período, base de comparación y fuente no especificados. |
+| Margen operativo | 32,94% | AOIF; período y metodología no especificados. |
+| ROIC | 46,19% | AOIF; período y metodología no especificados. |
+| PER | 22,47x | AOIF; fecha, precio de referencia y período de beneficios no especificados. |
+| EV/EBITDA | 19,06x | AOIF; fecha y período no especificados. |
+| FCF yield | 0% | AOIF; faltan precio, FCF y período para validar el cálculo. |
+| FCF TTM | USD 6.200 millones | DDD atribuye el dato a una observación de StockAnalysis para un período terminado en 2026; no se aporta fecha exacta, enlace ni desglose de flujo operativo y capex. |
 
-No se proporcionan datos suficientes para evaluar deuda neta, vencimientos, liquidez, recompra de acciones, dividendos, capex, flujo de caja operativo o conversión de beneficios a caja. AOIF señala expresamente que el FCF yield reportado necesita validación con cifras de flujo operativo, capex y FCF. [AOIF, 2026-12-02]
+AOIF califica la tendencia financiera como estable, pero advierte que las métricas carecen de período y comparación histórica. DDD califica la salud financiera como fuerte, aunque el material recibido no incluye los estados financieros necesarios para verificar esa conclusión. [AOIF, paso 2; DDD]
+
+**Estructura de capital:** no se aportan cifras de deuda, efectivo, vencimientos, acciones diluidas, recompras ni capex. No es posible evaluar apalancamiento o conversión de beneficios en flujo de caja a través de un ciclo completo.
 
 ## 4. Management y Gobierno Corporativo
 
-AOIF califica la calidad de management como buena, el alineamiento de insiders como moderado y la asignación de capital como neutral. No aporta evidencia específica sobre remuneración, resultados operativos del equipo directivo, propiedad de insiders, recompras, adquisiciones o inversión. [AOIF, 2026-12-02]
+AOIF califica la calidad de management como buena, el alineamiento de insiders como moderado y la asignación de capital como neutral. Sin embargo, la evidencia recibida no incluye nombres, historial de ejecución frente a objetivos, remuneración, tenencia accionaria de ejecutivos, composición del board ni resultados de adquisiciones o recompras. [AOIF, paso 4; DDD]
 
-La información recibida tampoco identifica a los integrantes del equipo directivo o del consejo, ni describe la composición, independencia, competencias o estructura de comités del board. Estas valoraciones deben tratarse como preliminares, no como una evaluación respaldada por datos de gobierno corporativo verificables.
+DDD también señala que no se entregaron datos verificables sobre remuneración, propiedad accionaria, recompras, adquisiciones o rendimiento del capital. Por ello, las calificaciones anteriores son evaluaciones cualitativas no corroboradas en este expediente.
 
 ## 5. Tesis de Inversión
 
-**Caso alcista — hipótesis de inversión:** AMAT podría beneficiarse de la necesidad de equipos especializados y soporte técnico en procesos de fabricación de semiconductores. Una base instalada amplia, el conocimiento de proceso, los servicios, los repuestos y las actualizaciones podrían aportar persistencia a una parte de la actividad y reforzar los costos de cambio. La evidencia disponible no cuantifica estos efectos. [DDD y AOIF, 2026-12-02]
+### Caso alcista
 
-La tesis también contempla una posible aceleración de la inversión en fabricación avanzada, memoria o empaquetado, que se traduciría en pedidos para AMAT. DDD asigna a esta hipótesis una probabilidad del 40% y un horizonte medio, pero clasifica la confianza como baja. La confirmación requeriría datos corporativos verificables sobre pedidos, ingresos y guía. [DDD, 2026-12-02]
+- **Exposición a procesos esenciales de fabricación:** AMAT ofrece equipos y software para procesos de semiconductores, además de instalación y soporte. La investigación identifica productos para deposición, grabado, tratamiento térmico, planarización, metrología, inspección y empaquetado. [AOIF, paso 1]
+- **Posible ventaja por especialización y base instalada:** la combinación de equipos, servicios y software podría reforzar la relación con clientes y generar ingresos asociados a equipos instalados. Es una hipótesis; no se aportan cifras de ingresos recurrentes ni retención. [DDD]
+- **Crecimiento estructural potencial:** la expansión de la fabricación avanzada, la memoria y el empaquetado podría sostener inversión en equipos. La materialización de esta oportunidad depende de que los planes de inversión de clientes se conviertan en pedidos para AMAT. [DDD]
+- **Indicadores financieros potencialmente sólidos:** AOIF proporciona crecimiento de ingresos de 53,1%, margen operativo de 32,94% y ROIC de 46,19%; DDD informa FCF TTM de USD 6.200 millones. Estos datos requieren validación de período, fuente y comparabilidad antes de usarse como prueba de crecimiento o rentabilidad sostenibles. [AOIF, paso 2; DDD]
 
-AOIF reporta ROIC de 47,04%, margen operativo de 32,94% y crecimiento de ingresos de 21,43%. Si se validaran para periodos y definiciones comparables, podrían respaldar una evaluación favorable de rentabilidad y crecimiento; los inputs no aportan la información necesaria para confirmar esa interpretación. [AOIF, fecha de evaluación no especificada]
-
-**Estado de la tesis:** activa según DDD, sin evidencia aportada que demuestre deterioro del moat, destrucción de capital o fin del crecimiento estructural. La falta de evidencia de deterioro no equivale a una verificación de que la tesis esté intacta. [DDD, 2026-12-02]
+La clasificación recibida es **compounder**, con una evaluación cualitativa de calidad de negocio “buena”. La tesis depende de que la posición tecnológica y los servicios permitan capturar inversión de largo plazo sin que la ciclicidad, la competencia o las restricciones comerciales erosionen los retornos. [DDD]
 
 ## 6. Riesgos y Contra-Tesis
 
-| Riesgo o contra-tesis | Evaluación en los inputs | Qué podría implicar |
+### Riesgos principales
+
+| Riesgo | Evaluación recibida | Implicación |
 |---|---|---|
-| Caída o aplazamiento del gasto de capital de fabricantes de semiconductores | Impacto alto; probabilidad media | Menores pedidos de equipos y menor utilización de capacidad. |
-| Restricciones de exportación y tensiones geopolíticas | Impacto alto; probabilidad media | Reducción de ventas atendibles o mayor complejidad regulatoria. |
-| Ciclicidad de la industria | Riesgo señalado por DDD y AOIF | La demanda puede variar con las decisiones de inversión de los clientes. |
-| Dependencias de la cadena de suministro | Riesgo medio según DDD | La manufactura compleja puede depender de componentes especializados y proveedores cualificados; no se cuantifica la exposición. |
-| Persistencia de la demanda no confirmada | Hipótesis contraria | La demanda de equipos y servicios podría no sostenerse en los niveles necesarios para respaldar expectativas de crecimiento. |
+| Ciclo de inversión de capital | Impacto alto; probabilidad media en DDD y alta en AOIF | Retrasos o recortes de proyectos pueden reducir pedidos y utilización de equipos. |
+| Restricciones comerciales y controles de exportación | Impacto alto; probabilidad media | Cambios regulatorios pueden limitar ventas, soporte o acceso a mercados, incluida China. |
+| Dependencia de inversión en segmentos avanzados | Hipótesis de catalizador, sin pedidos verificables | La inversión anunciada en fabricación avanzada, memoria o empaquetado podría no convertirse en pedidos para AMAT. |
+| Evidencia financiera incompleta | Períodos y fuentes no especificados para varias métricas | Las cifras podrían no ser comparables o representar períodos no sostenibles. |
 
-[DDD y AOIF, 2026-12-02]
+Fuentes: [DDD; AOIF, pasos 2 y 5].
 
-**Triggers de falsación o revisión de la tesis:**
+### Contra-tesis
 
-- Resultados, pedidos, backlog o guía que muestren debilitamiento persistente de la demanda de equipos y servicios.
-- Evidencia de que la base de servicios no compensa la volatilidad de las ventas de equipos.
-- Cambios regulatorios que reduzcan materialmente las ventas atendibles; el impacto económico actual de las restricciones a China no está cuantificado en los inputs.
-- Datos financieros verificados que contradigan las métricas de rentabilidad y crecimiento reportadas por AOIF.
+El negocio podría estar más expuesto de lo que sugiere la tesis a recortes de gasto de clientes, restricciones de exportación o aplazamientos de proyectos. Además, la evaluación de moat y liderazgo no está respaldada aquí por comparativas cuantitativas. Sin evidencia sobre pedidos, cartera, guía y desempeño a través de un ciclo completo, no puede confirmarse que la oportunidad estructural se traduzca en crecimiento y retornos persistentes.
 
-La información recibida no permite determinar la exposición económica actual a China ni cuantificar el efecto de las restricciones de exportación vigentes. [DDD, pregunta abierta al 2026-12-02]
+### Triggers de falsación
+
+- Resultados, pedidos o guía corporativa que muestren deterioro sostenido de la demanda de equipos y servicios.
+- Evidencia de que la inversión en fabricación avanzada, memoria o empaquetado no se convierte en pedidos para AMAT.
+- Restricciones regulatorias que reduzcan de forma material ventas o soporte en mercados relevantes.
+- Datos comparables de varios años que contradigan la hipótesis de márgenes, FCF o retornos resistentes a través del ciclo.
+
+No se aportan umbrales cuantitativos para estos triggers; deben definirse al obtener datos históricos y reportes de la compañía.
 
 ## 7. Catalizadores y Timeline
 
-| Catalizador | Horizonte indicado | Probabilidad reportada | Impacto / confianza | Estado y condición de confirmación |
+Las fechas y probabilidades siguientes son las estimaciones incluidas en DDD, no calendarios corporativos confirmados. Los horizontes son relativos y el material no asigna fechas concretas a eventos individuales.
+
+| Catalizador | Horizonte indicado | Probabilidad recibida | Impacto potencial | Estado de evidencia |
 |---|---|---:|---|---|
-| Confirmación de demanda sostenida de equipos y servicios mediante resultados, pedidos y guía corporativa | Corto | 45% | Impacto alto; confianza baja | Requiere evidencia corporativa verificable. |
-| Aceleración de inversión en fabricación avanzada, memoria o empaquetado que genere pedidos para AMAT | Medio | 40% | Impacto alto; confianza baja | Hipótesis pendiente de corroboración mediante pedidos y comunicaciones corporativas. |
-| Levantamiento parcial de restricciones de exportación a China | No especificado | 30% | Sin impacto cuantificado | DDD mantiene la probabilidad anterior por falta de evidencia verificable de cambios regulatorios concretos. |
-| Aprobación de subsidios de la UE para construcción de fabs de IA | No especificado | 20% | Sin impacto cuantificado | DDD no recibió evidencia primaria de aprobación, desembolso o construcción atribuible al catalizador. |
+| Confirmación de demanda sostenida de equipos y servicios mediante resultados, pedidos y guía | Corto | 45% | Alto | Vigente; confianza baja. No se recibió evidencia primaria nueva que permita confirmar o descartar el catalizador. |
+| Aceleración de inversión en fabricación avanzada, memoria o empaquetado que se convierta en pedidos para AMAT | Medio | 40% | Alto | Vigente; confianza baja. No se aportó evidencia nueva de inversión de clientes vinculada a pedidos. |
 
-[DDD, 2026-12-02]
-
-Los inputs no indican fechas calendario concretas para estos eventos. El próximo paso de seguimiento es revisar los informes y comunicados corporativos pertinentes cuando estén disponibles; no se aportaron fechas de publicación.
+Fuente: [DDD]. Las probabilidades son estimaciones de la investigación recibida, no frecuencias observadas ni previsiones de la compañía. Como siguiente evento de verificación, corresponde revisar la próxima publicación corporativa disponible; no se proporcionó una fecha de resultados.
 
 ## 8. Marco de Valoración
 
-La valoración intrínseca no puede estimarse con rigor a partir de la información recibida. AOIF califica el margen de seguridad como insuficiente y señala que faltan un precio de referencia verificable, series financieras y proyecciones para sustentar el cálculo. También reporta un FCF yield de 0, dato que requiere validación. [AOIF, fecha de evaluación no especificada]
+### Datos de valoración recibidos
 
-DDD clasifica la opinión de valoración como **justa**, pero indica que una diferencia entre cotización y objetivos de analistas es una señal, no una prueba de error de mercado. El material no contiene el objetivo medio ni el rango completo de analistas al que alude el análisis. [DDD, 2026-12-02]
+| Referencia | Valor | Interpretación y limitación |
+|---|---:|---|
+| Precio observado | USD 283,54 al 31-12-2026 | Cotización informada por DDD; no se aporta fuente enlazada. |
+| Objetivo de consenso reportado | USD 539,69 | DDD; definición, fecha de recopilación y composición del consenso no especificadas. |
+| PER | 22,47x | AOIF; período de beneficios y fecha no especificados. |
+| EV/EBITDA | 19,06x | AOIF; período y metodología no especificados. |
+| FCF yield | 0% | AOIF; no verificable con el material recibido. |
 
-**Referencias de mercado y escenarios reportados por DDD:**
+DDD califica la valoración como **justa**, pero también concluye que no está demostrado un error de valoración y que la posible discrepancia entre cotización y objetivos es incierta. AOIF indica que el valor intrínseco no puede determinarse con rigor y que el margen de seguridad es insuficiente por falta de datos comparables de FCF, período y precio de referencia. [DDD; AOIF, paso 6]
 
-| Elemento | Valor | Fecha / horizonte | Interpretación y límites |
+### Escenarios recibidos
+
+| Escenario | Precio objetivo | Base indicada | Limitación |
 |---|---:|---|---|
-| Cotización disponible | USD 345,56 | 2026-12-01 | Valor reportado por DDD; no se incluye fuente primaria. |
-| Escenario bajista (BEAR) | USD 358 | Horizonte al 2027-12-02 | DDD lo presenta como anclado al límite inferior observado de objetivos de analistas, no como valoración independiente. |
-| Escenario alcista (BULL) | USD 700 | Horizonte al 2027-12-02 | DDD lo describe como un precio dentro del rango observado de objetivos y por encima del objetivo medio reportado; faltan el rango y el objetivo medio en el input. |
+| Bear | USD 370 | Límite inferior observado del rango de objetivos | Ancla de objetivos, no valoración independiente. |
+| Bull | USD 800 | Límite superior observado del rango de objetivos | Ancla de objetivos, no valoración independiente ni previsión. |
 
-[DDD, análisis fechado 2026-12-02]
+Los escenarios corresponden al horizonte indicado del 31-12-2027 y fueron preparados con fecha de referencia 31-12-2026. [DDD] No se proporcionaron supuestos de ingresos, márgenes, múltiplos, acciones diluidas o flujos de caja que permitan reconstruirlos.
 
-Las cifras de escenarios no sustituyen una valoración por flujos de caja. Para construir una sensibilidad rigurosa se necesitan, como mínimo, ingresos y márgenes normalizados, conversión a FCF, inversión de capital, supuestos de crecimiento y descuento, estructura de capital y un precio de referencia verificable. Los múltiplos P/E y EV/EBITDA reportados por AOIF no tienen fecha ni definiciones suficientes para derivar un valor objetivo.
+### Enfoque recomendado para validar la valoración
+
+- Normalizar ingresos, márgenes y FCF a través de un ciclo de semiconductores.
+- Verificar deuda neta, capex, acciones diluidas y flujo de caja operativo.
+- Contrastar múltiplos con su propio historial y con empresas comparables, incluyendo [[ASML]] cuando la comparación de productos y segmentos sea pertinente.
+- Modelar escenarios de gasto de clientes, restricciones comerciales y conversión de inversión sectorial en pedidos de AMAT.
+- No tratar el consenso ni los límites de objetivos recibidos como valor intrínseco.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. **Resultados y pedidos:** ¿Qué muestran los informes y comunicados primarios más recientes sobre ingresos, pedidos, backlog, guía y márgenes? DDD identifica esta información como una necesidad de verificación.
-2. **Exposición a China:** ¿Cuál es la exposición económica actual y qué efecto cuantificado tienen las restricciones de exportación vigentes? La información recibida no lo determina.
-3. **Servicios y base instalada:** ¿Qué proporción de ingresos y márgenes procede de servicios, repuestos, actualizaciones y software? ¿Cómo se comporta en distintas fases del ciclo?
-4. **Validación financiera:** ¿A qué periodos y definiciones corresponden el ROIC de 47,04%, el margen operativo de 32,94% y el crecimiento de ingresos de 21,43% reportados por AOIF?
-5. **Conversión a caja y balance:** ¿Cuáles son el flujo de caja operativo, capex, FCF, conversión de beneficios, deuda neta y vencimientos? ¿Cómo se explica el FCF yield reportado como 0?
-6. **Ciclo de inversión:** ¿Qué señales observables de gasto de capital de clientes permitirían distinguir una pausa temporal de una caída más prolongada?
-7. **Catalizadores regulatorios y subvenciones:** ¿Hay evidencia primaria de cambios en restricciones a China o de aprobación, desembolso y construcción de fabs vinculados a subsidios de la UE?
-8. **Management y gobierno corporativo:** ¿Cuáles son los incentivos, la remuneración, la propiedad de insiders, el historial de asignación de capital y la composición del consejo?
-9. **Valoración:** ¿Cuál es el precio de referencia verificable y cuáles son las estimaciones completas de consenso citadas por DDD? ¿Qué supuestos permiten construir escenarios propios y análisis de sensibilidad?
+1. ¿Qué muestran los informes regulatorios y resultados más recientes de AMAT sobre ingresos, pedidos, cartera, guía, segmentos y clientes?
+2. ¿A qué período y base de comparación corresponden el crecimiento de ingresos de 53,1%, el margen operativo de 32,94% y el ROIC de 46,19%?
+3. ¿Cómo evolucionan ingresos, márgenes, FCF, capex y retorno sobre capital a través de un ciclo completo?
+4. ¿Qué proporción de ingresos y beneficios proviene de equipos, servicios y software? ¿Cómo cambia la rentabilidad por línea?
+5. ¿Qué evidencia cuantitativa respalda la posición de liderazgo y el moat, incluida la participación de mercado y la competencia con [[ASML]]?
+6. ¿Qué exposición geográfica tiene AMAT y qué proporción de ventas o servicios está sujeta a controles de exportación?
+7. ¿Cuáles son la deuda neta, los vencimientos, las necesidades de capex y la política de asignación de capital?
+8. ¿Qué historial tienen los ejecutivos y el board en ejecución, remuneración, tenencia accionaria, recompras y adquisiciones?
+9. ¿Cuál es la fuente exacta, fecha y metodología del FCF TTM de USD 6.200 millones reportado por DDD?
+10. ¿Cómo se construyeron el objetivo de consenso de USD 539,69 y el rango empleado para los escenarios de USD 370 y USD 800?
+11. ¿Qué anuncios o datos de gasto de fabricantes de chips vinculan la inversión en fabricación avanzada, memoria y empaquetado con pedidos efectivos para AMAT?
 
-**Agenda prioritaria:** obtener fuentes corporativas primarias para los resultados y la guía; validar las métricas financieras de AOIF y el FCF; cuantificar la exposición geográfica y regulatoria; y, después, actualizar la valoración. Mientras falten esos datos, la decisión de inversión permanece pendiente de una revisión adicional. [AOIF y DDD, 2026-12-02]
+**Conclusión de evidencia:** la descripción del negocio y los riesgos cíclicos está razonablemente delineada en los materiales recibidos. La evaluación financiera, competitiva y de valoración sigue siendo provisional: faltan fuentes primarias enlazadas, períodos comparables y series históricas.
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[AAPL|Apple Inc.]], [[ACN|Accenture plc]], [[ADBE|Adobe Inc.]], [[ADI|Analog Devices, Inc.]], [[ADP|Automatic Data Processing, Inc.]], [[ALAB|Astera Labs, Inc.]], [[AMD|Advanced Micro Devices, Inc.]], [[ARM|Arm Holdings plc]], [[ASML|ASML Holding N.V.]], [[AVGO|Broadcom Inc.]], [[BB|BlackBerry Limited]], [[CLS|Celestica Inc.]], [[CRM|Salesforce, Inc.]], [[CRWD|CrowdStrike Holdings, Inc.]], [[CSCO|Cisco Systems, Inc.]], [[DOCU|DocuSign, Inc.]], [[GRMN|Garmin Ltd.]], [[HPQ|HP Inc.]], [[MSFT|Microsoft Corporation]], [[MSI|Motorola Solutions, Inc.]], [[NVDA|NVIDIA Corporation]], [[PANW|Palo Alto Networks, Inc.]], [[SNOW|Snowflake Inc.]], [[SONY|Sony Group Corporation]], [[SWKS|Skyworks Solutions, Inc.]], [[TSM|Taiwan Semiconductor Manufacturing Company Limited]], [[TWLO|Twilio Inc.]], [[TXN|Texas Instruments Incorporated]], [[VRSN|VeriSign, Inc.]], [[XYZ|Block, Inc.]]
+- **Same Sector**: [[AAPL|Apple Inc.]], [[ACN|Accenture plc]], [[ADBE|Adobe Inc.]], [[ADI|Analog Devices, Inc.]], [[ADP|Automatic Data Processing, Inc.]], [[ALAB|Astera Labs, Inc.]], [[AMD|Advanced Micro Devices, Inc.]], [[ARM|Arm Holdings plc]], [[ASML|ASML Holding N.V.]], [[AVGO|Broadcom Inc.]], [[BB|BlackBerry Limited]], [[CLS|Celestica Inc.]], [[CRM|Salesforce, Inc.]], [[CRWD|CrowdStrike Holdings, Inc.]], [[CSCO|Cisco Systems, Inc.]], [[DOCU|DocuSign, Inc.]], [[GRMN|Garmin Ltd.]], [[HPQ|HP Inc.]], [[MSFT|Microsoft Corporation]], [[MSI|Motorola Solutions, Inc.]], [[NVDA|NVIDIA Corporation]], [[PAGS|PagSeguro Digital Ltd.]], [[PANW|Palo Alto Networks, Inc.]], [[SNOW|Snowflake Inc.]], [[SONY|Sony Group Corporation]], [[SWKS|Skyworks Solutions, Inc.]], [[TSM|Taiwan Semiconductor Manufacturing Company Limited]], [[TWLO|Twilio Inc.]], [[TXN|Texas Instruments Incorporated]], [[VRSN|VeriSign, Inc.]], [[XYZ|Block, Inc.]]
 - **Same Industry**: [[ASML|ASML Holding N.V.]]

@@ -1,118 +1,133 @@
 ## 1. Visión General de la Compañía
 
-American International Group, Inc. (AIG) es una aseguradora global que suscribe y administra seguros comerciales, institucionales y personales en Norteamérica y mercados internacionales. Su actividad comprende el diseño y la fijación de precios de productos, la distribución a través de corredores, agentes y otros canales, la evaluación y suscripción de riesgos, el cobro de primas y la gestión de siniestros.
+American International Group, Inc. ([[AIG]]) es una aseguradora que suscribe y administra seguros comerciales y personales. Su modelo consiste principalmente en cobrar primas por asumir riesgos asegurados y obtener ingresos adicionales de sus inversiones.
 
-Entre sus productos se incluyen seguros de propiedad comercial e industrial, interrupción de negocio, responsabilidad civil, riesgos ambientales y de automóviles comerciales, compensación laboral y exceso de responsabilidad. Sus clientes incluyen empresas, multinacionales, instituciones, asociaciones y organizaciones.
+El material de investigación identifica como clientes a empresas comerciales e industriales y a grandes corporaciones y multinacionales. Entre los productos mencionados figuran seguros de propiedad, interrupción de negocio, responsabilidad civil, compensación laboral, automóvil comercial, responsabilidad profesional, responsabilidad ambiental y seguros de exceso.
 
-AIG opera en una industria madura y cíclica: la rentabilidad depende, entre otros factores, de los precios de las pólizas, las pérdidas aseguradas, los eventos catastróficos, el costo del reaseguro y la inflación de reclamaciones. La lista existente de compañías del mismo sector incluye [[AEG]], [[AXP]], [[BSBR]], [[BX]], [[C]], [[HSBC]], [[IBN]], [[ING]], [[ITUB]], [[JPM]], [[KB]], [[LYG]], [[MA]], [[MFG]], [[MUFG]], [[NMR]], [[SAN]], [[SPGI]], [[USB]] y [[V]]. Esta lista es heterogénea y no constituye por sí sola un grupo de comparables directos para una aseguradora.
+La cadena de valor descrita comprende diseño y tarificación de productos, distribución mediante intermediarios y canales asociados, evaluación y suscripción de riesgos, administración de pólizas y gestión de siniestros. El resumen identifica las áreas North America Commercial e International, pero no aporta resultados desglosados que permitan evaluar su desempeño.
+
+AIG opera en el sector asegurador, expuesto a ciclos de precios y capacidad, inflación de reclamaciones y eventos catastróficos. Para comparar riesgos o dinámicas del sector pueden ser relevantes otras compañías financieras de la wiki, como [[AEG]], aunque no se establece aquí una comparación directa de productos o resultados.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-AIG obtiene ingresos principalmente mediante primas de seguros. Sus resultados dependen de la selección y el precio de los riesgos suscritos, la evolución de los siniestros y gastos, las reservas y la cobertura de reaseguro.
+### Drivers de ingresos
 
-**Fortalezas competitivas descritas en la investigación:**
+Los principales mecanismos de generación de ingresos descritos en el paquete son:
 
-- Escala y diversificación geográfica y de productos.
-- Experiencia de suscripción y capacidad para atender riesgos complejos.
-- Relaciones con corredores y clientes corporativos.
+- Primas de seguros, condicionadas por el volumen de pólizas, las tarifas y la composición de los riesgos suscritos.
+- Ingresos de inversiones, asociados a la administración de los fondos procedentes de las primas.
+- Resultados técnicos, afectados por la frecuencia y gravedad de los siniestros, los gastos y el coste del reaseguro.
 
-La evaluación AOIF califica la posición competitiva como “líder”, pero también caracteriza el moat como **estrecho**. La escala y la experiencia pueden respaldar la distribución y la suscripción, aunque la información disponible no cuantifica la ventaja frente a competidores ni demuestra que sea duradera.
+La investigación AOIF califica la tendencia financiera como «estable» y la posición competitiva como «líder», pero el material no incluye series comparables de primas, ingresos ni resultados por segmento que permitan verificar esas caracterizaciones.
 
-La industria está expuesta a ciclos de precios y capacidad, catástrofes, inflación de reclamaciones, competencia, regulación y disponibilidad de reaseguro. Estas dinámicas son relevantes también para aseguradoras y entidades financieras de la lista de compañías relacionadas, aunque la información disponible no permite establecer comparaciones directas de rendimiento con ellas.
+### Moat y competencia
+
+El análisis AOIF describe un moat «estrecho». Señala como posibles fuentes de ventaja la escala, la diversificación de riesgos, la experiencia de suscripción y las relaciones con intermediarios y clientes. Estas son evaluaciones del análisis recibido, no hechos demostrados con métricas comparativas.
+
+La ventaja potencial de AIG dependería de mantener disciplina de suscripción, tarificar adecuadamente los riesgos y gestionar la exposición a pérdidas catastróficas. La competencia por precios y capacidad puede limitar la rentabilidad, especialmente si las tarifas no compensan la inflación de siniestros o el coste del reaseguro.
+
+La información disponible no incluye datos de cuota de mercado, retención de clientes, primas comparables ni rentabilidad técnica frente a competidores. Por ello, no permite establecer la amplitud o durabilidad de una ventaja competitiva.
 
 ## 3. Perfil Financiero
 
-Las cifras siguientes provienen de los inputs recibidos. Varias no incluyen periodo, fuente o metodología verificables; deben tratarse como datos por validar, no como una serie financiera confirmada.
+Las cifras siguientes se reproducen tal como aparecen en el material de investigación. Excepto donde se indica una fecha, el paquete no especifica período, definición o fuente primaria; no deben tratarse como una serie financiera homogénea.
 
-| Métrica | Valor reportado | Periodo / fuente | Observaciones |
-|---|---:|---|---|
-| Crecimiento de ingresos | 2,47% | No especificado | AOIF; periodo y metodología no indicados. |
-| Margen operativo | 18,21% | No especificado | AOIF; requiere verificación. |
-| ROIC | 8,29% | No especificado | AOIF; requiere verificación. |
-| Margen bruto | 34,97% | Referencia de DDD | DDD lo utiliza en su razonamiento, pero no aporta una fuente enlazada para la cifra. |
-| Crecimiento del FCF | 85,44% | TTM; periodo terminado el 30-09-2026 | Reportado por Stock Analysis; no se incluye valor absoluto de FCF. [Fuente](https://stockanalysis.com/stocks/aig/financials/). |
-| FCF yield | 0 | No especificado | AOIF; no permite concluir que el flujo de caja económico sea nulo. |
-| PER | 13,19 | No especificado | AOIF; fecha, fuente y metodología no indicadas. |
-| EV/EBITDA | 5,82 | No especificado | AOIF; fecha, fuente y metodología no indicadas. |
-| Deuda neta | 8.686 (interpretación) | No especificado | DDD presenta esta lectura como inferencia, no como hecho verificado. |
-| Deuda neta / EBITDA | ≈1,0 (cálculo) | No especificado | Inferencia de DDD basada en la interpretación anterior. |
-| Cobertura de intereses | 0 | Periodo terminado el 30-09-2026 | Indicada por DDD con referencia a Stock Analysis; requiere confirmar definición y comparabilidad con una aseguradora. |
+| Métrica | Valor reportado | Período / limitación |
+|---|---:|---|
+| Crecimiento de ingresos | 2,47% | AOIF; período y método no especificados |
+| Margen operativo | 18,21% | AOIF; período y definición no especificados |
+| ROIC | 8,29% | AOIF; período y metodología no especificados |
+| PER | 12,52x | AOIF; fecha de referencia no indicada |
+| EV/EBITDA | 5,57x | AOIF; fecha de referencia no indicada |
+| FCF yield | 0 | AOIF; no se aportan los datos de cálculo |
+| FCF TTM | 5.198 | Según unidades de la fuente; al 30-09-2026 |
+| FCF FY 2025 | 3.314 | Según unidades de la fuente; al 31-12-2025 |
+| Current ratio | 0,61x | Al 30-09-2026 |
+| Cobertura de intereses | 0x | Al 30-09-2026; dato pendiente de conciliación |
 
-DDD reporta un precio de **USD 80,85** al 02-12-2026. No se proporciona una serie de acciones diluidas ni datos suficientes para calcular dilución interanual. Tampoco hay datos de FCF absoluto que permitan calcular conversión de FCF. En una aseguradora, el FCF convencional puede ser menos representativo, por lo que su interpretación debe contrastarse con métricas del negocio asegurador.
+Fuente citada para los dos últimos indicadores de liquidez y cobertura: [Stock Analysis — AIG Statistics](https://stockanalysis.com/stocks/AIG/statistics/), observaciones reportadas al 30-09-2026.
+
+El paquete no permite calcular de forma fiable el crecimiento de ingresos a tres años: faltan períodos comparables, hay valores TTM duplicados y no se identifica una observación fechada para FY 2023. Tampoco permite calcular crecimiento comparable del FCF, porque el FCF TTM no es directamente comparable con el FCF del año fiscal 2025.
+
+No se proporcionan cifras suficientes para evaluar conversión de beneficios en caja, deuda, capital regulatorio, solvencia, recompras, dividendos o estructura de capital. La cobertura de intereses reportada como 0x requiere validación antes de extraer conclusiones sobre la capacidad de pago.
 
 ## 4. Management y Gobierno Corporativo
 
-La información disponible no permite evaluar de forma independiente el historial del equipo directivo, su ejecución frente a objetivos, la compensación, la propiedad accionaria de insiders ni las decisiones de asignación de capital. AOIF asigna valoraciones cualitativas de **calidad regular**, **alineamiento de insiders débil** y **asignación de capital neutral**, pero señala que faltan datos verificables para sostenerlas.
+El análisis AOIF califica la calidad del management como «regular», la asignación de capital como «neutral» y el alineamiento de insiders como «débil». El paquete no incluye métricas, períodos, transacciones de insiders ni ejemplos de decisiones de asignación de capital que permitan verificar esas evaluaciones.
 
-No se proporcionan nombres de directivos, composición del consejo, estructura de comités, tenencia accionaria de insiders ni información sobre incentivos. Estas valoraciones deben considerarse provisionales y no como conclusiones verificadas sobre la gobernanza de AIG.
+No se aportan nombres o antecedentes del equipo directivo, composición del consejo, independencia de sus miembros, estructura de comités, remuneración ejecutiva ni participación accionaria de insiders. Por tanto, no es posible evaluar de manera independiente la calidad del liderazgo ni la supervisión corporativa.
 
 ## 5. Tesis de Inversión
 
-**Caso alcista — hipótesis, no conclusión confirmada:**
+La tesis a investigar es si AIG puede sostener crecimiento rentable en sus negocios aseguradores y convertirlo en retornos adecuados sobre el capital. El material describe una plataforma diversificada, con exposición comercial y personal, escala, capacidades de suscripción y relaciones con intermediarios y clientes. Si estas capacidades se traducen en selección de riesgos y tarificación disciplinadas, podrían respaldar resultados técnicos consistentes.
 
-- La investigación describe crecimiento de ingresos modestamente positivo y una recuperación de ingresos; AOIF reporta crecimiento de 2,47%, aunque sin periodo ni metodología especificados.
-- La escala, la diversificación y la experiencia en suscripción podrían ayudar a AIG a atender riesgos comerciales complejos.
-- Una reducción de la siniestralidad en seguros comerciales podría mejorar la rentabilidad de suscripción.
-- DDD plantea que el mercado podría subestimar la capacidad de generación de caja de AIG. Esta hipótesis no queda demostrada por los inputs, porque faltan el FCF absoluto, su conversión y datos verificables de flujo de caja.
-- El consenso citado por DDD tiene un rango de **USD 80–103** y una media de **USD 88,95** al 02-12-2026. La fuente indicada es [Stock Analysis](https://stockanalysis.com/stocks/aig/forecast/). El precio reportado de USD 80,85 está cerca del límite inferior del rango, pero esa comparación no demuestra por sí sola una infravaloración.
+El análisis AOIF reporta crecimiento de ingresos de 2,47% y ROIC de 8,29%, pero no especifica períodos ni metodología; por ello, son indicios para investigar, no evidencia suficiente de crecimiento persistente o creación de valor. Tampoco hay datos de segmento para comprobar si las primas, la rentabilidad técnica y los retornos mejoran o se deterioran.
 
-La oportunidad fue clasificada como **neutral** en DDD debido a evidencia limitada en métricas clave y a preocupaciones sobre cobertura de intereses. AOIF deja la recomendación pendiente de decisión del board.
+**Estado de la tesis:** investigación requerida. La clasificación recibida indica `RESEARCH_REQUIRED`; el discovery score de 73,22 citado en el paquete no sustituye la falta de evidencia financiera segmentaria. El score general reportado es 45, pero el paquete no proporciona una metodología que permita interpretarlo como valoración o recomendación.
 
 ## 6. Riesgos y Contra-Tesis
 
-**Caso bajista — hipótesis y riesgos identificados:**
+### Riesgos principales
 
-- **Catástrofes y acumulación de siniestros:** pérdidas que superen los precios, las reservas o la cobertura de reaseguro. AOIF las califica de alto impacto y probabilidad media.
-- **Riesgo de suscripción:** deterioro de la siniestralidad, errores de tarificación o inflación de los costos de reclamaciones. AOIF las califica de alto impacto y probabilidad media.
-- **Cobertura de intereses:** DDD reporta un ratio de 0 al 30-09-2026, inferior al umbral de 2,0 que emplea en su análisis. Deben verificarse el dato y su definición antes de interpretarlo.
-- **Endeudamiento:** la deuda neta de 8.686 y la ratio deuda neta/EBITDA de aproximadamente 1,0 son inferencias de DDD, no cifras verificadas en los inputs.
-- **Regulación:** cambios que restrinjan la suscripción de seguros comerciales podrían limitar las oportunidades de crecimiento.
-- **Datos financieros incompletos:** no se dispone de FCF absoluto, evolución de acciones diluidas ni series suficientes para calcular el crecimiento de ingresos a tres años.
+- **Pérdidas catastróficas:** eventos naturales o acumulaciones de siniestros podrían exceder las estimaciones y afectar los resultados.
+- **Tarificación insuficiente:** tarifas inadecuadas o inflación de los costes de reclamaciones podrían reducir la rentabilidad técnica.
+- **Ciclicidad del mercado:** cambios en precios y capacidad de seguros pueden presionar primas y márgenes.
+- **Reaseguro:** cambios en disponibilidad o coste podrían afectar la economía de los riesgos retenidos.
+- **Crecimiento no demostrado:** la serie de ingresos disponible no permite validar una trayectoria comparable.
+- **Calidad de caja no evaluada:** faltan datos homogéneos para evaluar conversión de beneficios en FCF.
+- **Indicadores financieros por conciliar:** el current ratio de 0,61x supera el umbral configurado de 0,5x, mientras que la cobertura de intereses de 0x cae bajo el umbral de 2,0x. Esta última observación requiere conciliación con la definición de la métrica y los estados financieros.
+- **Valoración no validada:** la diferencia entre precio observado y consenso no demuestra por sí misma un error de valoración.
 
-**Falsadores de la tesis alcista señalados en DDD:**
+### Contra-tesis
 
-- Incremento inesperado de pérdidas por catástrofes naturales.
-- Regulaciones que limiten la suscripción de seguros comerciales.
-- Aumento sostenido de la siniestralidad o deterioro de la rentabilidad operativa, según los escenarios recibidos.
+La diversificación y la escala no garantizan rentabilidad. Si la competencia fuerza precios insuficientes, si los costes de siniestros aumentan más rápido que las tarifas o si las pérdidas catastróficas superan las reservas, los resultados podrían deteriorarse. La evidencia disponible no permite determinar si AIG compensa esos riesgos con retornos adecuados sobre el capital.
+
+### Falsadores de la tesis
+
+- Una serie homogénea que muestre contracción persistente de ingresos o FCF.
+- Resultados por segmento que evidencien deterioro sostenido de rentabilidad o de calidad de suscripción.
+- Evidencia de que las tarifas no compensan la inflación de reclamaciones, los siniestros o el coste del reaseguro.
+- Retornos sobre capital persistentemente inferiores a su coste, si una serie comparable confirmara esa condición.
 
 ## 7. Catalizadores y Timeline
 
-| Catalizador o evento | Fecha esperada | Impacto potencial | Estado de la evidencia |
+| Catalizador | Fecha esperada | Impacto potencial | Estado de la evidencia |
 |---|---|---|---|
-| Mejoras en la rentabilidad de seguros comerciales | Sin fecha especificada | Positivo: podrían favorecer la rentabilidad y acercar la valoración al extremo superior del consenso. | Hipótesis de DDD; no se aporta calendario ni indicadores cuantificados. |
-| Reducción de siniestralidad en seguros comerciales | Sin fecha especificada | Positivo: podría elevar el resultado de suscripción. | Catalizador identificado por DDD; pendiente de verificar en resultados por segmento. |
-| Aumento de tasas de interés y costos de deuda | Sin fecha especificada | Negativo, según DDD. | Riesgo identificado; no se aportan supuestos de deuda, vencimientos o sensibilidad. |
-| Evolución de resultados, reservas y reaseguro | Próximas publicaciones, sin fecha indicada | Puede confirmar o debilitar la tesis de disciplina de suscripción. | Punto de monitoreo AOIF; no se proporcionan fechas concretas. |
+| Publicación de resultados comparables por segmento | Sin fecha aportada | Permitiría evaluar crecimiento, rentabilidad y disciplina de suscripción | Hito de investigación; no se aportan calendario ni cifras |
+| Serie homogénea de ingresos y FCF | Sin fecha aportada | Permitiría comprobar conversión y persistencia del crecimiento | El paquete incluye cifras de FCF TTM y FY 2025, pero no una comparación homogénea |
+| Evolución de primas, ratio combinado, reclamaciones y reaseguro | Próximas publicaciones; sin fecha aportada | Aclararía la calidad de los resultados técnicos y la adecuación de las tarifas | Métricas señaladas por AOIF para seguimiento; no se incluyen valores |
 
-DDD incluye escenarios con horizonte al **02-12-2027**: un objetivo bajista de USD 80 y uno alcista de USD 103. Son escenarios basados en supuestos, no fechas de eventos corporativos ni pronósticos validados.
+El paquete incluye un horizonte de escenarios al 31-12-2027, pero no identifica eventos corporativos concretos asociados a esa fecha.
 
 ## 8. Marco de Valoración
 
-La valoración debe adaptarse a una aseguradora y priorizar la rentabilidad de suscripción, la adecuación de reservas, el rendimiento de inversiones, la solvencia y la generación de capital. El PER y EV/EBITDA reportados por AOIF pueden servir como referencias iniciales, pero requieren fecha, fuente y definiciones verificables. El FCF yield reportado como cero no debe interpretarse como prueba de ausencia de valor económico.
+La valoración intrínseca no es estimable de forma fiable con la información disponible. El análisis AOIF reporta PER de 12,52x y EV/EBITDA de 5,57x, pero no especifica fecha, período de beneficios, definiciones ni datos de referencia para reconstruir los múltiplos. También reporta FCF yield de 0, sin cifras de cálculo.
 
-| Enfoque o dato | Información disponible | Limitación principal |
-|---|---|---|
-| Consenso de analistas | USD 80–103; media USD 88,95 al 02-12-2026. [Stock Analysis](https://stockanalysis.com/stocks/aig/forecast/) | Consenso externo, no valoración intrínseca propia. |
-| Precio de referencia | USD 80,85, reportado por DDD | El input no incluye un enlace ni una metodología de fijación del precio. |
-| PER | 13,19 | Sin fecha, fuente ni definición especificadas. |
-| EV/EBITDA | 5,82 | Sin fecha, fuente ni definición especificadas. |
-| Escenario bajista | USD 80 al 02-12-2027 | Supone que la cobertura de intereses sigue en 0 y que aumenta la siniestralidad. |
-| Escenario alcista | USD 103 al 02-12-2027 | Supone cobertura de intereses superior a 2 y disminución anual de la siniestralidad del 5%. |
+El consenso incluido en el paquete señala un precio observado de **USD 80,85 al 01-12-2026** y un precio objetivo de consenso de **USD 88,21 al 31-12-2026**, con un rango reportado de **USD 80 a USD 103**. Estos valores se emplean únicamente como anclas observadas de escenarios, no como estimación de valor intrínseco.
 
-Los escenarios bajista y alcista proceden del análisis DDD y no tienen fuentes específicas enlazadas en el input. Sus supuestos deben tratarse como hipótesis ilustrativas. Para una valoración intrínseca faltan estados financieros comparables, precio y acciones diluidas verificadas, datos de capital y solvencia, supuestos de crecimiento y una metodología explícita. Por ello, AOIF considera que no es posible estimar rigurosamente el valor intrínseco con la información disponible.
+| Escenario | Precio objetivo | Interpretación en el paquete |
+|---|---:|---|
+| Bajista | USD 80 | Ancla observada en el extremo bajo del rango de consenso |
+| Alcista | USD 103 | Ancla observada en el extremo alto del rango de consenso |
+
+Los escenarios están fechados al 31-12-2026 y tienen horizonte al 31-12-2027. No se aportan probabilidades, supuestos operativos detallados ni un caso central. La distancia entre la cotización y el consenso no prueba que exista un error de valoración.
+
+Para una valoración futura sería necesario definir escenarios con primas, resultados técnicos, ingresos de inversiones, costes de siniestros y reaseguro, capital requerido y retornos sobre capital. La conclusión actual sobre la tesis de error de valoración es: **no validada con la evidencia proporcionada**.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cuál es la fuente, el periodo y la metodología de las cifras de crecimiento de ingresos, margen operativo, ROIC, PER y EV/EBITDA?
-2. ¿Cuál es la cobertura de intereses verificable y cómo se define para AIG? ¿Es comparable con el umbral de 2,0 utilizado por DDD?
-3. ¿Qué significan exactamente la deuda neta de 8.686 y la ratio deuda neta/EBITDA aproximada de 1,0? ¿Qué periodo y componentes se utilizaron?
-4. ¿Cuál es el FCF absoluto y qué evolución muestran el capital generado, los flujos de inversión y las métricas más pertinentes para una aseguradora?
-5. ¿Cómo han evolucionado las acciones diluidas para calcular la dilución interanual?
-6. ¿Cuáles son las tendencias por segmento de primas, precios, siniestralidad, gastos, reservas y reaseguro?
-7. ¿Qué historial verificable tiene la dirección en suscripción, asignación de capital y cumplimiento de objetivos?
-8. ¿Cuál es la composición del consejo, cómo se determinan los incentivos y qué participación accionaria mantienen los insiders?
-9. ¿Qué supuestos y fuentes respaldan los escenarios de USD 80 y USD 103, más allá de su alineación con el rango de consenso?
-10. ¿Qué indicadores observables permitirían confirmar una mejora duradera en la rentabilidad de seguros comerciales y una reducción de la siniestralidad?
+1. ¿Cuál es la trayectoria comparable de primas, ingresos y resultados de AIG por segmento?
+2. ¿Qué retornos sobre capital genera cada segmento y cómo evolucionan frente al coste de capital?
+3. ¿Cómo se han comportado el ratio combinado, la frecuencia y severidad de siniestros, y las reservas?
+4. ¿Qué parte de los resultados procede de la suscripción y qué parte de los ingresos de inversiones?
+5. ¿Cómo se distribuyen los riesgos catastróficos y cuáles son los límites, costes y condiciones del reaseguro?
+6. ¿Cuál es la serie comparable de FCF y cómo convierte beneficios en caja?
+7. ¿Cuál es la explicación de la cobertura de intereses reportada como 0x al 30-09-2026?
+8. ¿Qué niveles de capital y solvencia mantiene AIG y cómo se relacionan con dividendos, recompras e inversión?
+9. ¿Qué métricas y transacciones sustentan las calificaciones de management, asignación de capital y alineamiento de insiders?
+10. ¿Qué períodos y definiciones respaldan el crecimiento de ingresos, margen operativo, ROIC y múltiplos reportados por AOIF?
+
+**Agenda prioritaria:** obtener estados financieros y datos segmentarios comparables; conciliar las métricas de liquidez y cobertura; reconstruir una serie histórica de primas, resultados técnicos y FCF; y evaluar la valoración con supuestos explícitos y verificables.
 
 ---
 

@@ -50,19 +50,21 @@ hypotheses:
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: Ingresos TTM inferiores a USD 23.154 millones al 2027-09-30.
+  - condition: Los ingresos de Employer Services disminuyen interanualmente en dos
+      trimestres consecutivos.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Ingresos TTM sin crecimiento interanual en dos reportes consecutivos
-      anteriores a la fecha objetivo.
+  - condition: El crecimiento interanual en moneda constante es inferior al 2% en
+      dos de los tres informes trimestrales considerados.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Ingresos TTM inferiores a USD 23.154 millones al 2027-09-30.
-  - Ingresos TTM sin crecimiento interanual en dos reportes consecutivos anteriores
-    a la fecha objetivo.
+  - Los ingresos de Employer Services disminuyen interanualmente en dos trimestres
+    consecutivos.
+  - El crecimiento interanual en moneda constante es inferior al 2% en dos de los
+    tres informes trimestrales considerados.
   horizon: medio
   id: H1-OPP-MB-ADP
   opportunity_id: OPP-MB-ADP
@@ -70,40 +72,45 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2027-09-30'
-    expected: 23154.0
+    expected: 2.0
     met: null
-    metric: Ingresos TTM
-    prediction: Al 2027-09-30, los ingresos TTM serán al menos un 4% superiores a
-      USD 22.263 millones, es decir, iguales o superiores a USD 23.154 millones.
-    unit: USD millones, mínimo al 2027-09-30
+    metric: Crecimiento interanual de ingresos de Employer Services en moneda constante
+    prediction: En cada uno de los tres informes trimestrales de ADP publicados hasta
+      2027-09-30, los ingresos de Employer Services crecerán al menos 2% interanual
+      en moneda constante.
+    unit: porcentaje mínimo en cada uno de tres trimestres
   priority: important
   probability: 0.5
-  rationale: Los ingresos TTM informados fueron de USD 22.263 millones al 2026-09-30.
-    La prestación recurrente de nómina y servicios de capital humano podría sostener
-    el crecimiento, pero no se proporcionaron tasas históricas detalladas ni evidencia
-    suficiente sobre mercado direccionable o penetración.
-  review_trigger: Dejar de creerla si un reporte trimestral publicado antes del 2027-09-30
-    muestra ingresos TTM interanuales decrecientes y el siguiente reporte tampoco
-    recupera el crecimiento.
+  rationale: La oferta de nómina y gestión de capital humano basada en la nube genera
+    ingresos recurrentes vinculados a servicios continuos para empleadores. Esa recurrencia
+    puede sostener el crecimiento a corto plazo; no obstante, una menor actividad
+    laboral podría moderar los ingresos asociados al procesamiento de nómina.
+  review_trigger: Dejar de creerla si, antes del 2027-09-30, dos informes trimestrales
+    consecutivos muestran una caída interanual de los ingresos de Employer Services.
   secondary_hypotheses: []
-  statement: ADP continuará expandiendo sus ingresos durante los próximos doce meses,
-    aunque la información disponible no permite determinar cuánto durará esa expansión.
+  statement: La actividad de servicios para empleadores de ADP mantendrá crecimiento
+    positivo durante los próximos tres trimestres reportados, aunque la estabilidad
+    de sus ingresos no eliminará la exposición a una desaceleración del empleo.
   status: ACTIVE
   ticker: ADP
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: Margen de FCF TTM inferior al 23,0% al 2027-09-30.
+  - condition: La cobertura calculada para el ejercicio fiscal 2027 es igual o superior
+      al 90% de la cobertura calculada para el ejercicio fiscal 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: FCF TTM inferior a USD 5.340 millones al 2027-09-30.
+  - condition: El resultado operativo crece al menos al mismo ritmo que el gasto por
+      intereses entre ambos ejercicios fiscales.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Margen de FCF TTM inferior al 23,0% al 2027-09-30.
-  - FCF TTM inferior a USD 5.340 millones al 2027-09-30.
+  - La cobertura calculada para el ejercicio fiscal 2027 es igual o superior al 90%
+    de la cobertura calculada para el ejercicio fiscal 2026.
+  - El resultado operativo crece al menos al mismo ritmo que el gasto por intereses
+    entre ambos ejercicios fiscales.
   horizon: medio
   id: H2-OPP-MB-ADP
   opportunity_id: OPP-MB-ADP
@@ -111,76 +118,73 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2027-09-30'
-    expected: 23.0
+    expected: -10.0
     met: null
-    metric: Margen de FCF TTM
-    prediction: Al 2027-09-30, el margen de FCF TTM será igual o superior al 23,0%
-      y el FCF TTM será de al menos USD 5.340 millones, suponiendo ingresos TTM de
-      al menos USD 23.214 millones.
-    unit: porcentaje mínimo; FCF mínimo de USD 5340 millones
-  priority: important
+    metric: Cambio interanual de la cobertura de intereses
+    prediction: La cobertura de intereses, calculada como resultado operativo dividido
+      por gasto por intereses, para el ejercicio fiscal 2027 será al menos 10% inferior
+      a la del ejercicio fiscal 2026.
+    unit: porcentaje mínimo de deterioro frente al ejercicio fiscal 2026
+  priority: critical
   probability: 0.5
-  rationale: El FCF TTM informado fue de USD 5.247 millones frente a ingresos TTM
-    de USD 22.263 millones, equivalente a un margen aproximado del 23,6%. No se aportaron
-    datos suficientes sobre inversión, capital de trabajo o retornos sobre capital
-    para explicar la sostenibilidad de esa conversión.
-  review_trigger: Dejar de creerla si un reporte trimestral muestra un margen de FCF
-    TTM inferior al 22,0% y el siguiente reporte no muestra una recuperación por encima
-    del 23,0%.
+  rationale: Una carga de deuda elevada en relación con la capacidad de generar beneficios
+    puede reducir la cobertura de intereses. Si el gasto por intereses aumenta más
+    deprisa que el resultado operativo, la estabilidad de los ingresos no bastaría
+    para evitar un deterioro de esta métrica.
+  review_trigger: Dejar de creerla cuando ADP publique su informe anual del ejercicio
+    fiscal 2027 si la cobertura resultante no es al menos 10% inferior a la del ejercicio
+    fiscal 2026.
   secondary_hypotheses:
   - H1-OPP-MB-ADP
-  statement: ADP conservará una conversión de ingresos a flujo de caja libre cercana
-    a la observada al 2026-09-30, sin una contracción material durante los próximos
-    doce meses.
+  statement: La cobertura de intereses de ADP se deteriorará frente al ejercicio fiscal
+    2026, lo que hará más visible el riesgo financiero señalado por la tesis.
   status: ACTIVE
   ticker: ADP
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total de ADP supera al del S&P 500 en 5 puntos porcentuales
-      o más durante el período.
+  - condition: El rendimiento total de ADP iguala o supera el rendimiento total del
+      S&P 500 en el periodo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El rendimiento total de ADP iguala o supera al del S&P 500 durante
-      el período.
+  - condition: La diferencia de rendimiento total de ADP menos la del S&P 500 es superior
+      a -5 puntos porcentuales.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total de ADP supera al del S&P 500 en 5 puntos porcentuales o más
-    durante el período.
-  - El rendimiento total de ADP iguala o supera al del S&P 500 durante el período.
+  - El rendimiento total de ADP iguala o supera el rendimiento total del S&P 500 en
+    el periodo.
+  - La diferencia de rendimiento total de ADP menos la del S&P 500 es superior a -5
+    puntos porcentuales.
   horizon: medio
   id: H3-OPP-MB-ADP
   opportunity_id: OPP-MB-ADP
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
+    deadline: '2027-12-31'
     expected: -5.0
     met: null
-    metric: Rendimiento total relativo de ADP frente al S&P 500
-    prediction: Entre el 2026-12-02 y el 2027-12-02, el rendimiento total de ADP,
-      incluidos dividendos, será al menos 5 puntos porcentuales inferior al rendimiento
-      total del S&P 500.
-    unit: puntos porcentuales o peor durante doce meses
-  priority: informational
+    metric: Rendimiento total de ADP menos rendimiento total del S&P 500
+    prediction: Entre el cierre del 2026-12-31 y el cierre del 2027-12-31, el rendimiento
+      total de ADP será al menos 5 puntos porcentuales inferior al rendimiento total
+      del S&P 500, incluyendo dividendos y usando la misma moneda y fechas de medición.
+    unit: puntos porcentuales como máximo
+  priority: important
   probability: 0.5
-  rationale: Los datos aportados muestran crecimiento de ingresos y FCF, pero no incluyen
-    cotización, múltiplos comparables, estimaciones de consenso ni una valoración
-    intrínseca. Por ello, no permiten concluir que ADP esté infravalorada; la predicción
-    es una hipótesis de rendimiento relativo, no una estimación de valor razonable.
-  review_trigger: Abandonar la hipótesis si, en cualquier fecha de cierre mensual
-    anterior al 2027-12-02, ADP supera al S&P 500 en rendimiento total acumulado por
-    al menos 5 puntos porcentuales.
+  rationale: Si la valoración prima la recurrencia de los ingresos de HCM y nómina
+    sin reflejar plenamente un posible deterioro de la cobertura de intereses, una
+    revisión de expectativas sobre el riesgo financiero podría limitar el rendimiento
+    relativo de la acción.
+  review_trigger: Dejar de creerla al cierre del 2027-12-31 si ADP no ha quedado rezagada
+    frente al S&P 500 por al menos 5 puntos porcentuales en rendimiento total.
   secondary_hypotheses:
-  - H1-OPP-MB-ADP
   - H2-OPP-MB-ADP
-  statement: Durante los próximos doce meses, la acción de ADP tendrá un rendimiento
-    total inferior al del S&P 500, porque la evidencia operativa disponible no demuestra
-    que exista una brecha de valoración favorable que compense las expectativas ya
-    incorporadas en el precio.
+  statement: El mercado descontará insuficientemente el riesgo de cobertura de intereses
+    y las acciones de ADP tendrán un rendimiento total inferior al del S&P 500 durante
+    2027.
   status: ACTIVE
   ticker: ADP
   version: 1

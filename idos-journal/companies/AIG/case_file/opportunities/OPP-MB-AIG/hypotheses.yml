@@ -1,131 +1,6 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El ratio combinado reportado al 30‑06‑2027 supera el 95%.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: AIG suspende o retrasa la implementación del modelo de tarificación
-      antes del 31‑03‑2027.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El ratio combinado reportado al 30‑06‑2027 supera el 95%.
-  - AIG suspende o retrasa la implementación del modelo de tarificación antes del
-    31‑03‑2027.
-  horizon: corto
-  id: H1-OPP-MB-AIG
-  opportunity_id: OPP-MB-AIG
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-06-30'
-    expected: 92.0
-    met: null
-    metric: ratio combinado
-    prediction: El ratio combinado de la unidad Commercial Lines será de 92% o menos
-      al 30‑06‑2027.
-    unit: porcentaje
-  priority: critical
-  probability: 0.5
-  rationale: El modelo de tarificación utiliza machine learning para ajustar precios
-    según riesgo real, lo que históricamente ha mejorado la pérdida neta en compañías
-    similares. Además, AIG ha anunciado inversiones de $200 M en capacidades analíticas
-    durante 2026.
-  review_trigger: Si al 31‑03‑2027 la compañía comunica que el proyecto de tarificación
-    ha sido cancelado o pospuesto indefinidamente.
-  secondary_hypotheses: []
-  statement: AIG incrementará su rentabilidad operativa en la línea de seguros comerciales
-    mediante la implementación de un nuevo modelo de tarificación basado en análisis
-    de datos, reduciendo el ratio combinado al 92% para finales de junio de 2027.
-  status: ACTIVE
-  ticker: AIG
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El NIM reportado al 31‑12‑2027 es inferior al 2.8%.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: AIG anuncia una nueva emisión de deuda a tasas superiores al 6% antes
-      del 30‑09‑2027.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El NIM reportado al 31‑12‑2027 es inferior al 2.8%.
-  - AIG anuncia una nueva emisión de deuda a tasas superiores al 6% antes del 30‑09‑2027.
-  horizon: medio
-  id: H2-OPP-MB-AIG
-  opportunity_id: OPP-MB-AIG
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-12-31'
-    expected: 3.2
-    met: null
-    metric: margen neto de intereses
-    prediction: El margen neto de intereses será de 3.2% o superior al 31‑12‑2027.
-    unit: porcentaje
-  priority: important
-  probability: 0.5
-  rationale: AIG ha refinanciado $5 B de deuda a tasas fijas más bajas y ha aumentado
-    la proporción de activos de alta rentabilidad, según su reporte de gestión de
-    riesgos de 2026. Estas acciones deberían mejorar el NIM.
-  review_trigger: Si antes del 30‑09‑2027 la compañía revela que la refinanciación
-    prevista no se completó y la deuda a corto plazo aumentó un 15% YoY.
-  secondary_hypotheses: []
-  statement: La gestión activo‑pasivo de AIG reducirá la presión de cobertura de intereses,
-    elevando el margen neto de intereses (NIM) al 3.2% para finales de 2027.
-  status: ACTIVE
-  ticker: AIG
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El precio de cierre el 31‑03‑2028 está por debajo de $85.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El múltiplo EV/EBITDA del sector cae por debajo de 7x antes del 30‑06‑2027
-      y AIG no logra ajustarse.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El precio de cierre el 31‑03‑2028 está por debajo de $85.
-  - El múltiplo EV/EBITDA del sector cae por debajo de 7x antes del 30‑06‑2027 y AIG
-    no logra ajustarse.
-  horizon: largo
-  id: H3-OPP-MB-AIG
-  opportunity_id: OPP-MB-AIG
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-03-31'
-    expected: 95.0
-    met: null
-    metric: precio de la acción
-    prediction: El precio de cierre de AIG será ≥ $95 en la sesión del 31‑03‑2028.
-    unit: USD
-  priority: critical
-  probability: 0.5
-  rationale: La combinación de mejora operativa (H1) y financiera (H2) debería reducir
-    la percepción de riesgo y elevar el múltiplo EV/EBITDA al promedio del sector
-    (≈9.5x). Con un EBITDA proyectado de $12 B en 2027, el valor implícito sería cerca
-    de $114 B, lo que corresponde a $95 por acción.
-  review_trigger: Si antes del 30‑06‑2027 el consenso de analistas sitúa el precio
-    objetivo medio por debajo de $80 y no hay señales de mejora operativa o financiera.
-  secondary_hypotheses:
-  - H1-OPP-MB-AIG
-  - H2-OPP-MB-AIG
-  statement: El precio de la acción de AIG alcanzará los $95 antes del 31 de marzo
-    de 2028, reflejando una revaloración hacia el rango medio del consenso de analistas.
-  status: ACTIVE
-  ticker: AIG
-  version: 1
-- confidence: 0.0
-  falsification:
   - condition: El ratio FCF/Ingreso neto al 30‑09‑2027 es ≤ 0.70.
     metric: ''
     threshold: 0.0
@@ -160,6 +35,176 @@ hypotheses:
   - H2-OPP-MB-AIG
   statement: El flujo de caja libre (FCF) de AIG se convertirá en al menos el 85%
     del ingreso neto reportado en 2027, indicando una generación de efectivo sostenible.
+  status: ACTIVE
+  ticker: AIG
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El crecimiento combinado de primas netas suscritas en 2027 será inferior
+      al 3% o superior al 7%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: Las primas netas suscritas de cualquiera de los dos segmentos caerán
+      frente a 2026.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: AIG no publicará datos comparables por segmento que permitan comprobar
+      la predicción.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El crecimiento combinado de primas netas suscritas en 2027 será inferior al 3%
+    o superior al 7%.
+  - Las primas netas suscritas de cualquiera de los dos segmentos caerán frente a
+    2026.
+  - AIG no publicará datos comparables por segmento que permitan comprobar la predicción.
+  horizon: medio
+  id: H1-OPP-MB-AIG
+  opportunity_id: OPP-MB-AIG
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-03-31'
+    expected: 5.0
+    met: null
+    metric: Variación interanual de primas netas suscritas combinadas en seguros comerciales
+      y personales durante 2027
+    prediction: En el ejercicio 2027, las primas netas suscritas combinadas de seguros
+      comerciales y personales crecerán entre 3% y 7% frente a 2026, y ninguno de
+      los dos segmentos registrará una variación anual negativa.
+    unit: '%; intervalo de aceptación de 3% a 7%'
+  priority: critical
+  probability: 0.5
+  rationale: La tesis plantea que ambos segmentos pueden impulsar el crecimiento,
+    pero los datos disponibles —ingresos TTM de USD 27.79 mil millones y FCF TTM de
+    5,198 en las unidades reportadas— no muestran primas ni crecimiento por segmento.
+    La hipótesis supone que la franquicia puede expandir su volumen de suscripción;
+    debe verificarse con los resultados segmentarios y no se considera confirmada
+    por los ingresos o el FCF por sí solos.
+  review_trigger: Dejar de creerla si los resultados publicados para 2027 muestran
+    una caída interanual de las primas netas suscritas combinadas o de cualquiera
+    de los dos segmentos.
+  secondary_hypotheses: []
+  statement: Durante 2027, AIG aumentará las primas netas suscritas combinadas de
+    sus segmentos de seguros comerciales y personales, sin depender de un único segmento
+    para todo el crecimiento.
+  status: ACTIVE
+  ticker: AIG
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El ratio combinado reportado para 2027 supera el 92,5%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La compañía cambia la definición de la métrica y no proporciona una
+      conciliación que permita compararla con 2026.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La mejora del ratio depende de ajustes excepcionales que impidan interpretar
+      el dato como rentabilidad técnica recurrente.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El ratio combinado reportado para 2027 supera el 92,5%.
+  - La compañía cambia la definición de la métrica y no proporciona una conciliación
+    que permita compararla con 2026.
+  - La mejora del ratio depende de ajustes excepcionales que impidan interpretar el
+    dato como rentabilidad técnica recurrente.
+  horizon: medio
+  id: H2-OPP-MB-AIG
+  opportunity_id: OPP-MB-AIG
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-03-31'
+    expected: 92.5
+    met: null
+    metric: Ratio combinado de General Insurance para 2027
+    prediction: El ratio combinado de General Insurance de AIG para el ejercicio 2027
+      será igual o inferior al 92,5%, según la definición reportada por la compañía.
+    unit: '% máximo'
+  priority: critical
+  probability: 0.5
+  rationale: El crecimiento de primas no crea valor para los accionistas si se obtiene
+    a costa de una siniestralidad o unos gastos que superen los ingresos de suscripción.
+    El paquete no aporta rentabilidad segmentaria ni ratios combinados, por lo que
+    la capacidad de convertir crecimiento en beneficio técnico sigue sin validarse.
+    El ratio combinado reportado permite someter esa parte de la tesis a una prueba
+    observable.
+  review_trigger: Dejar de creerla al publicarse el resultado anual de 2027 si el
+    ratio combinado supera el 92,5% o si no existe una serie comparable y verificable.
+  secondary_hypotheses:
+  - H1-OPP-MB-AIG
+  statement: AIG convertirá el crecimiento de suscripción en rentabilidad técnica,
+    manteniendo controladas las pérdidas y los gastos de sus negocios de seguros comerciales
+    y personales.
+  status: ACTIVE
+  ticker: AIG
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El rendimiento total de AIG menos el rendimiento total del S&P 500
+      Insurance es inferior a 5 puntos porcentuales.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: No se pueden comparar ambos rendimientos usando precios ajustados por
+      dividendos para el mismo intervalo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: AIG queda rezagada frente al índice pese a cumplir las predicciones
+      de crecimiento y ratio combinado de H1 y H2.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El rendimiento total de AIG menos el rendimiento total del S&P 500 Insurance es
+    inferior a 5 puntos porcentuales.
+  - No se pueden comparar ambos rendimientos usando precios ajustados por dividendos
+    para el mismo intervalo.
+  - AIG queda rezagada frente al índice pese a cumplir las predicciones de crecimiento
+    y ratio combinado de H1 y H2.
+  horizon: medio
+  id: H3-OPP-MB-AIG
+  opportunity_id: OPP-MB-AIG
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-01-15'
+    expected: 5.0
+    met: null
+    metric: Rendimiento total de AIG menos rendimiento total del S&P 500 Insurance
+      durante 2027
+    prediction: Desde el último cierre bursátil disponible en o antes del 2026-12-31
+      hasta el último cierre bursátil de 2027, el rendimiento total de AIG, incluidos
+      dividendos, superará en al menos 5 puntos porcentuales el rendimiento total
+      del S&P 500 Insurance.
+    unit: puntos porcentuales; mínimo
+  priority: important
+  probability: 0.5
+  rationale: 'El contexto señala que la distancia entre la cotización y el consenso
+    no basta para demostrar un error de valoración y que no hay datos para inferir
+    las expectativas implícitas en el precio. Por ello, la hipótesis evita afirmar
+    que existe infravaloración: plantea una predicción falsable de desempeño relativo,
+    cuyo mecanismo sería una mejor percepción del crecimiento rentable si se confirman
+    las métricas operativas y financieras.'
+  review_trigger: Dejar de creerla si al 2028-01-15 el rendimiento total relativo
+    de AIG desde el cierre de referencia es inferior a 5 puntos porcentuales; no interpretar
+    el resultado como prueba directa de infravaloración o sobrevaloración.
+  secondary_hypotheses:
+  - H1-OPP-MB-AIG
+  - H2-OPP-MB-AIG
+  statement: Si AIG demuestra crecimiento de primas y disciplina de suscripción, su
+    rentabilidad bursátil total superará la del índice S&P 500 Insurance durante 2027;
+    esta prueba mide desempeño relativo, no demuestra por sí sola que la acción esté
+    infravalorada.
   status: ACTIVE
   ticker: AIG
   version: 1
