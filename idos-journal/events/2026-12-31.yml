@@ -1,0 +1,24 @@
+events:
+- data:
+    classification: quality_at_fair_price
+    ddd_empty: false
+    event_evidence: null
+    event_type: re-research-30d
+    hypotheses: 4
+    input_snapshot_sha256: 3727ffee82a88cf611e205748994e2178e59dfcdfea5753752bbe01d508ed855
+    opp_id: OPP-20261023-002
+    original_status: UNDER_RESEARCH
+    score: 85
+    strategy_version: positive_fundamentals_v1
+    ticker: AAPL
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-31T13:53:22.926190'
+- data:
+    from: 70
+    opp_id: OPP-20261022-001
+    ticker: ASML
+    to: 100
+  event_type: conviction:recalibrated
+  source: monthly_reassessment_worker
+  timestamp: '2026-12-31T13:53:24.450777'
