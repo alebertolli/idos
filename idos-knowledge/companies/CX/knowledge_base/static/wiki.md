@@ -1,138 +1,136 @@
 ## 1. Visión General de la Compañía
 
-**CEMEX, S.A.B. de C.V. (CX)** es un productor integrado de materiales para la construcción. Su cadena de valor comprende la obtención y procesamiento de materias primas, la fabricación de cemento y productos relacionados, y la producción y comercialización de concreto y otros materiales.
+**CEMEX, S.A.B. de C.V. (NYSE: CX)** es un productor y comercializador integrado de materiales de construcción. Su cadena de valor abarca la obtención y procesamiento de materias primas, la fabricación de cemento y productos derivados, y la producción y distribución de concreto y agregados. Entre los productos identificados en la información disponible están el cemento gris, blanco y mezclado, además de productos de mampostería y mortero. *(AOIF, paso 1; fecha de análisis: 2026-12-31).*
 
-- **Sector:** materiales de construcción.
-- **Productos identificados:** cementos Portland gris, blanco y mezclado; productos de mampostería y mortero.
-- **Clientes identificados:** constructoras, contratistas y desarrolladores inmobiliarios y de infraestructura.
-- **Modelo de negocio:** producción, distribución y venta de materiales de construcción. La información disponible describe una operación integrada y de escala internacional, pero no detalla regiones, ingresos por geografía ni la composición completa de productos.
-- **Clasificación de inversión:** cíclica, por la exposición de la demanda a la actividad de construcción, vivienda e infraestructura y por la intensidad de capital del negocio. Esta clasificación es una inferencia sectorial, no una conclusión basada en una serie histórica completa de resultados.
+Sus clientes incluyen empresas constructoras, contratistas y desarrolladores inmobiliarios y de infraestructura. La exposición económica de la compañía está ligada a la actividad de construcción residencial, comercial y de infraestructura. La información recibida describe una presencia internacional, pero no detalla los países, la distribución de ingresos por región ni el peso de cada segmento. *(DDD y AOIF, fecha de análisis: 2026-12-31).*
 
-Se relaciona con otras compañías expuestas a materiales, construcción o ciclos industriales, aunque no todas son competidores directos: [[NUE]], [[BHP]], [[FCX]] y [[SCCO]].
+**Clasificación de la oportunidad:** cíclica. El negocio es intensivo en activos y sensible al ciclo de construcción, los costos de energía y transporte y la regulación ambiental. La clasificación como *compounder* o *compounder castigado* no está respaldada por series financieras comparables ni por evidencia suficiente de crecimiento sostenido. *(DDD, fecha de análisis: 2026-12-31).*
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-### Drivers de ingresos
+### Fuentes de ingresos y drivers
 
-Los principales factores que podrían influir en los ingresos y márgenes son:
+Los ingresos provienen principalmente de la venta de cemento y otros materiales de construcción; la descripción del negocio también incluye concreto y agregados. Los principales factores que pueden afectar ventas y márgenes son:
 
-- Volúmenes de construcción, vivienda e infraestructura en los mercados relevantes.
-- Precios y mezcla de productos.
-- Costos de energía, combustibles, transporte y materias primas.
-- Utilización de la capacidad productiva y eficiencia de la red de plantas.
-- Composición geográfica de las ventas.
+- Volúmenes de construcción residencial, comercial y de infraestructura.
+- Precios, mezcla de productos y desempeño de los mercados atendidos.
+- Utilización de capacidad de producción.
+- Costos de energía, combustibles, transporte y otros insumos.
+- Capacidad de trasladar aumentos de costos a los precios.
 
-La información recibida no incluye series comparables de volúmenes, precios, mezcla o márgenes por mercado; por tanto, estos drivers no pueden cuantificarse aquí.
+Estos factores se desprenden del modelo descrito y de los riesgos señalados; no se proporcionó un desglose cuantitativo de su contribución a ingresos o beneficios. *(DDD y AOIF, fecha de análisis: 2026-12-31).*
 
 ### Moat y competencia
 
-El análisis de investigación caracteriza a CEMEX como un **líder** con un moat **estrecho**, sustentado potencialmente por escala, integración vertical, proximidad de plantas y canteras a los mercados y costos de transporte de los materiales. Son ventajas principalmente locales: su relevancia depende de la ubicación de activos, la logística y la competencia en cada mercado.
+La evaluación disponible identifica ventajas potenciales derivadas de activos físicos difíciles de replicar, escala, redes locales de producción y distribución e integración entre cemento, concreto y agregados. La logística de materiales pesados podría favorecer a productores con infraestructura local. Sin embargo, estos factores se presentan como **ventajas potenciales**, no como evidencia concluyente de un moat duradero.
 
-La industria es intensiva en capital, energía y transporte, y la demanda es cíclica. La información disponible no aporta participaciones de mercado, comparaciones de costos ni evidencia cuantitativa para medir la durabilidad de estas ventajas.
+El AOIF califica la amplitud del moat como **estrecha** y la posición competitiva como **líder**, sin aportar cuota de mercado, datos de precios relativos ni comparaciones operativas que permitan verificar esas apreciaciones. La industria se describe como intensiva en capital, energía y logística, con demanda vinculada al ciclo de construcción. *(DDD y AOIF, fecha de análisis: 2026-12-31).*
 
-Como referencias de compañías relacionadas por exposición industrial o a ciclos de materiales, pueden consultarse [[NUE]], [[BHP]], [[FCX]] y [[SCCO]]; no se presupone que sean competidores directos en todos los productos o mercados.
+Como referencias de compañías relacionadas en sectores industriales o de materiales —no necesariamente competidores directos de CEMEX— pueden consultarse [[NUE]], [[BHP]], [[GGB]] y [[DOW]].
 
 ## 3. Perfil Financiero
 
-Las cifras siguientes se reproducen tal como fueron aportadas. Salvo donde se indica, no se especifican período, moneda, metodología ni series históricas comparables; no deben interpretarse como una tendencia confirmada.
+| Métrica | Dato disponible | Fecha / alcance | Observaciones |
+|---|---:|---|---|
+| Crecimiento de ingresos | 10,49% | Período no especificado en AOIF | No hay serie comparable ni definición del período. |
+| Margen operativo | 13,29% | Período no especificado en AOIF | La información recibida no especifica metodología ni período. |
+| ROIC | 7,06% | Período no especificado en AOIF | No se aportan componentes ni serie histórica. |
+| FCF TTM | USD 1.960 millones | TTM terminado el 2026-09-30 | Dato atribuido a StockAnalysis en DDD; no se adjuntó enlace ni detalle de cálculo. |
+| PER | 26,25× | Observación de valoración en AOIF | Fecha y base de cálculo no precisadas. |
+| EV/EBITDA | 6,25× | Observación de valoración en AOIF | Fecha y base de cálculo no precisadas. |
+| FCF yield | 0 | Observación de valoración en AOIF | No se aclara si representa cero, dato ausente o convención del análisis. |
+| Deuda bruta y neta | No disponible | — | Sin cifras ni conciliación. |
+| Vencimientos y costo de financiación | No disponible | — | Sin calendario ni tasas. |
+| Cobertura de intereses | No disponible | — | No puede evaluarse con los datos aportados. |
 
-| Métrica | Valor reportado | Contexto y limitaciones |
-|---|---:|---|
-| Crecimiento de ingresos | 10,49 % | AOIF; período, moneda y metodología no especificados. |
-| Margen operativo | 13,29 % | AOIF; período y metodología no especificados. |
-| ROIC | 7,06 % | AOIF; período y metodología no especificados. |
-| EV/EBITDA | 6,25× | AOIF; fecha y metodología no especificadas. |
-| PER | 26,25× | AOIF; fecha y metodología no especificadas. |
-| FCF yield | 0 | AOIF; se advierte que su definición requiere verificación. No se toma como una medida confirmada de generación de caja. |
-| FCF TTM | USD 1.960 millones | Observación atribuida a stockanalysis.com; el período aparece truncado como terminado en “2026-09-…”. |
-| Cotización | USD 10,705 | Observación atribuida a yfinance, con fecha 2026-10-30. La notación y la unidad deben verificarse antes de usarla en un cálculo. |
+**Lectura financiera:** el AOIF califica la tendencia financiera como **estable**, pero no proporciona una serie que permita comprobarla. También indica que no hay cifras comparables para evaluar la conversión de beneficios a flujo de caja libre; por tanto, el FCF TTM aislado no basta para establecer una tendencia o evaluar su sostenibilidad. La salud financiera fue calificada como **adecuada** en DDD, pero la falta de información de deuda limita la validación independiente de esa evaluación. *(AOIF, paso 2 y paso 6; DDD, fecha de análisis: 2026-12-31).*
 
-El análisis de AOIF califica la tendencia financiera como **estable**, pero aclara que faltan períodos y series comparables. El dato de FCF TTM y el FCF yield reportado no se reconcilian con la información proporcionada; no es posible extraer una conclusión robusta sobre conversión de EBITDA a caja o rentabilidad de flujo de caja.
-
-**Estructura de capital:** no se aportan deuda neta, vencimientos, costo efectivo de financiación ni cobertura de intereses. Por ello, no puede evaluarse de forma concluyente el apalancamiento ni la resiliencia financiera.
+La cotización consignada en DDD es **USD 10,705**, observada el **2026-10-30**. El formato y la unidad no están aclarados, y la observación antecede en dos meses a la fecha del análisis (**2026-12-31**); no debe tratarse como una cotización verificada o contemporánea al cierre de ese análisis. *(DDD, fecha de análisis: 2026-12-31).*
 
 ## 4. Management y Gobierno Corporativo
 
-La evaluación disponible califica la calidad del management como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **débil**. Estas valoraciones tienen una limitación importante: la investigación indica que no se aportó evidencia suficiente sobre resultados frente a objetivos, remuneración, propiedad accionaria, retorno de adquisiciones o disciplina en desinversiones.
+La evaluación del AOIF califica la calidad de management como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **moderado**. No se aportan datos para verificar estas calificaciones ni información concreta sobre el historial de adquisiciones y desinversiones, remuneración, propiedad accionaria de insiders, composición del consejo o independencia de sus miembros. DDD señala explícitamente que la información disponible no permite evaluar directamente el historial de asignación de capital. *(AOIF, paso 4; DDD, fecha de análisis: 2026-12-31).*
 
-No hay información disponible sobre la composición del consejo, independencia de sus miembros, experiencia, comités, estructura de incentivos ni participación accionaria de insiders. Por tanto, las calificaciones deben considerarse provisionales y no una evaluación exhaustiva del gobierno corporativo.
+Por ello, no es posible concluir si los incentivos del equipo directivo están alineados con la creación de valor por acción ni evaluar la supervisión del consejo.
 
 ## 5. Tesis de Inversión
 
-La tesis es **cíclica**: CEMEX podría crear valor si la actividad de construcción y las condiciones operativas permiten sostener márgenes y convertir la operación en flujo de caja, mientras sus ventajas locales de escala, integración y proximidad a los mercados respaldan su posición competitiva.
+**Tesis:** CEMEX ofrece exposición integrada a materiales de construcción. La escala, la integración entre cemento, concreto y agregados, y la red de activos y distribución podrían aportar ventajas operativas y logísticas. El FCF TTM reportado de USD 1.960 millones al 2026-09-30 constituye un dato favorable, aunque aislado: no demuestra por sí mismo crecimiento sostenido, conversión recurrente de caja ni capacidad de servicio de deuda.
 
-**Elementos que respaldan el caso alcista, con sus límites:**
+Elementos que respaldan el caso alcista, con sus limitaciones:
 
-- El modelo integrado puede ofrecer ventajas logísticas y de escala, aunque la evidencia aportada es cualitativa y no cuantifica su efecto en costos o retornos.
-- La demanda de infraestructura, vivienda, urbanización y soluciones de construcción puede sostener el crecimiento a largo plazo; no se proporciona una proyección cuantificada.
-- La observación atribuida a stockanalysis.com reporta FCF TTM de USD 1.960 millones, aunque el período está truncado y la cifra no cuenta aquí con una serie de contraste.
-- El análisis de AOIF reporta crecimiento de ingresos de 10,49 %, margen operativo de 13,29 % y ROIC de 7,06 %, pero sin período, método ni historial especificados. No constituyen evidencia suficiente de mejora sostenida.
+- **Integración y activos locales:** pueden facilitar producción y distribución de materiales pesados; la magnitud de la ventaja no está cuantificada. *(DDD y AOIF, fecha de análisis: 2026-12-31).*
+- **Exposición a infraestructura y construcción:** la inversión en infraestructura, la urbanización y la actividad residencial y comercial son impulsores potenciales de demanda; no se aportan estimaciones de su contribución al crecimiento. *(DDD, fecha de análisis: 2026-12-31).*
+- **Generación de caja reportada:** se informa FCF TTM de USD 1.960 millones con término el 2026-09-30. Falta una serie histórica comparable y una fuente enlazada para validar su composición. *(DDD, atribuido a StockAnalysis; fecha de análisis: 2026-12-31).*
+- **Continuidad de la tesis:** DDD no identifica evidencia nueva de pérdida del moat, destrucción de capital o fin del crecimiento estructural y marca la tesis como activa. Esto refleja ausencia de evidencia de refutación en los insumos recibidos, no confirmación de que esos riesgos no existan. *(DDD, fecha de análisis: 2026-12-31).*
 
-La tesis permanece activa en la evaluación recibida, pero la evidencia disponible no permite confirmar una recuperación operativa duradera ni estimar con rigor el valor intrínseco.
+La valoración de DDD es **“justo”**, mientras que el análisis AOIF considera insuficiente el margen de seguridad y no estima valor intrínseco por falta de flujos normalizados, supuestos de crecimiento y costo de capital. En consecuencia, la tesis es cíclica y potencialmente atractiva, pero no hay base suficiente en los datos disponibles para afirmar que la acción esté infravalorada.
 
 ## 6. Riesgos y Contra-Tesis
 
-### Riesgos principales
+| Riesgo | Impacto / probabilidad según insumos | Posible efecto |
+|---|---|---|
+| Contracción del ciclo de construcción y reducción de volúmenes | Alto / media | Menor utilización de activos y presión sobre ingresos y márgenes. |
+| Alza de energía, combustibles, transporte u otros insumos sin traslado oportuno a precios | Alto / media | Compresión de márgenes y menor generación de caja. |
+| Intensidad de capital y sensibilidad logística | Riesgo estructural; sin probabilidad cuantificada | Necesidad de inversión y exposición a costos de producción y distribución. |
+| Emisiones, canteras y regulación ambiental | Riesgo señalado; sin probabilidad cuantificada | Potenciales costos de cumplimiento, restricciones operativas o inversión adicional. |
+| Endeudamiento y financiación | No evaluable con los datos disponibles | No puede determinarse la sensibilidad a tasas, vencimientos o cobertura de intereses. |
 
-| Riesgo | Impacto estimado | Probabilidad estimada | Mecanismo |
-|---|---|---|---|
-| Contracción de construcción, vivienda o infraestructura | Alto | Media | Menores volúmenes y utilización de capacidad en mercados relevantes. |
-| Aumento o volatilidad de costos de energía, combustibles, transporte y materias primas | Alto en la evaluación DDD; medio en AOIF | Media en DDD; alta en AOIF | Presión sobre márgenes si los costos no se trasladan a precios. |
-| Intensidad de capital y exposición climática | Riesgo estructural; sin cuantificación | No especificada | La fabricación de cemento requiere energía y genera emisiones de proceso; la transición climática puede implicar presión regulatoria, de costos o de inversión. |
+La contra-tesis es que el carácter cíclico e intensivo en capital de la compañía puede limitar la calidad de sus beneficios a través del ciclo. Un dato puntual de FCF no elimina el riesgo de que volúmenes, utilización de capacidad o costos deterioren la generación de caja en un entorno adverso. *(DDD y AOIF, fecha de análisis: 2026-12-31).*
 
-Las probabilidades e impactos son valoraciones cualitativas de los análisis recibidos, no estimaciones estadísticas.
+**Triggers de falsación o deterioro de la tesis:**
 
-### Contra-tesis
+- Caída persistente de volúmenes o utilización de activos en varios períodos comparables.
+- Incapacidad sostenida para trasladar los aumentos de energía, transporte u otros insumos.
+- Deterioro de márgenes o flujo de caja en períodos sucesivos.
+- Evidencia verificable de deterioro competitivo o de asignación de capital destructiva.
+- Información de deuda que revele una carga financiera o un calendario de vencimientos que la generación de caja no pueda sostener.
 
-El mercado podría estar reconociendo correctamente la ciclicidad, la intensidad de capital y la sensibilidad de márgenes a energía y transporte. La tesis alcista perdería fuerza si los resultados comparables no muestran mejora de ingresos, márgenes y caja, o si la generación de caja observada no se mantiene al verificarse el período y la metodología.
-
-### Triggers de falsación o deterioro
-
-- Resultados sucesivos que muestren deterioro de volúmenes, precios o márgenes en mercados relevantes.
-- Costos de energía, combustibles, transporte o materias primas que presionen los márgenes sin compensación suficiente.
-- FCF normalizado débil o persistentemente inferior a las necesidades de inversión y financiación.
-- Evidencia de deterioro de la posición competitiva o de retornos de capital inferiores a lo que requiere el negocio.
-
-No se aporta evidencia que confirme pérdida del moat, destrucción de capital, fraude o fin del crecimiento estructural.
+Estos son criterios de seguimiento; los insumos recibidos no confirman que ya se hayan producido.
 
 ## 7. Catalizadores y Timeline
 
-No se proporcionan fechas concretas para próximos anuncios. Los horizontes y probabilidades siguientes son los indicados por DDD y deben leerse como estimaciones de baja confianza, no como eventos confirmados.
-
-| Catalizador | Horizonte esperado | Probabilidad indicada | Impacto indicado | Estado y evidencia |
+| Catalizador | Horizonte | Probabilidad indicada | Impacto / confianza | Evidencia y condición |
 |---|---|---:|---|---|
-| Publicación de resultados sucesivos comparables que confirme crecimiento de ingresos y generación de caja sostenida | Medio plazo | 40 % | Medio | Vigente. La evidencia recibida contiene observaciones de un solo corte y no confirma una tendencia sucesiva. |
-| Revisión al alza de expectativas u objetivos de analistas tras una mejora operativa verificable | Medio plazo | 25 % | Medio | Vigente. Se informa un consenso de objetivos al 2026-12-02, pero no una serie de revisiones. |
+| Resultados comparables que confirmen crecimiento y generación sostenida de caja | Medio plazo; sin fecha concreta | 35% | Impacto medio; confianza baja | Se requieren varios períodos con desglose de volúmenes, precios y mezcla. La probabilidad bajó de 40% a 35%. |
+| Revisión al alza de expectativas de analistas tras una mejora operativa verificable | Medio plazo; sin fecha concreta | 15% | Impacto medio; confianza baja | Hay un consenso de objetivos observado, pero no una serie temporal que demuestre revisiones al alza. La probabilidad bajó de 25% a 15%. |
 
-El catalizador más relevante para validar la tesis es la publicación de resultados comparables con divulgación suficiente para seguir ingresos, volúmenes, precios, márgenes y generación de caja.
+*(DDD, fecha de análisis: 2026-12-31).*
+
+No se proporcionan fechas de publicación de resultados ni un calendario de eventos corporativos. El catalizador más verificable sería la publicación de varios períodos comparables con datos operativos y financieros desglosados.
 
 ## 8. Marco de Valoración
 
-La valoración apropiada debe considerar la naturaleza cíclica e intensiva en capital del negocio. Conviene contrastar métodos basados en flujos de caja normalizados a través del ciclo con múltiplos sobre EBITDA y beneficios, utilizando períodos comparables y definiendo con claridad deuda neta, inversión de capital y caja disponible.
+El AOIF informa **PER de 26,25×** y **EV/EBITDA de 6,25×**, pero no especifica fecha de observación, metodología ni base de cálculo. Reporta **FCF yield de 0**, sin aclarar si es un valor observado o un dato no disponible. Por estas limitaciones, las métricas no bastan para concluir que el precio sea atractivo.
 
-**Limitación central:** con la información disponible no puede estimarse rigurosamente el valor intrínseco. Faltan precio y fecha de referencia consistentes, deuda neta, flujos de caja históricos comparables, inversión de capital y supuestos explícitos de normalización.
+El valor intrínseco se considera **no estimable con los datos aportados**: faltan flujos de caja libre normalizados, supuestos de crecimiento y costo de capital. Para un productor cíclico e intensivo en activos, sería apropiado complementar los múltiplos con una valoración de flujo de caja a través del ciclo y contrastarla con escenarios de volumen, precios, costos, inversión y deuda. Esos supuestos no están disponibles aquí. *(AOIF, paso 6).*
 
-- AOIF reporta **EV/EBITDA de 6,25×**, **PER de 26,25×** y **FCF yield de 0**, sin fecha ni metodología suficientes para validarlos.
-- DDD califica la opinión de valoración como **justa**, pero también señala que la conclusión sobre el error de valoración es **incierta**.
-- La cotización atribuida a yfinance es **USD 10,705** al **2026-10-30**. El consenso de objetivos se describe al **2026-12-02**, sin que se proporcionen sus valores en el resumen textual.
-- El análisis de escenarios usa **USD 12** en el escenario bajista y **USD 20** en el alcista, con horizonte al **2027-12-02** y fecha de análisis **2026-12-02**. Según DDD, son límites observados de objetivos de analistas usados como anclas; **no son valoraciones propias ni objetivos derivados de un modelo independiente**. La cotización y los objetivos deben verificarse antes de cualquier comparación.
+DDD presenta los siguientes escenarios de precio objetivo en USD para el horizonte **2027-12-31**, con fecha de análisis **2026-12-31**:
 
-En consecuencia, el margen de seguridad se considera **insuficiente o no demostrable** con los datos disponibles. No corresponde derivar un precio objetivo propio de estas cifras.
+| Escenario | Precio objetivo | Racional disponible |
+|---|---:|---|
+| Adverso (BEAR) | USD 12 | Anclado al límite bajo del rango de objetivos observado; refleja deterioro de expectativas o actividad. |
+| Favorable (BULL) | USD 20 | Anclado al límite alto del rango de objetivos observado; requiere que la caja reportada y la mejora operativa se confirmen. |
+
+Estos escenarios no son una valoración independiente. La cotización consignada por DDD —USD 10,705 al 2026-10-30— no es contemporánea al análisis y presenta una ambigüedad de formato o unidad; por ello, no se calcula aquí un retorno implícito. *(DDD, fecha de análisis: 2026-12-31).*
+
+**Conclusión de valoración:** DDD califica la valoración como **justa** y la posibilidad de error de valoración como **incierta**. AOIF considera insuficiente el margen de seguridad. Sin una cotización verificable a 2026-12-31 y sin información financiera normalizada, no puede determinarse una conclusión más firme.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cuál es la deuda neta, el calendario de vencimientos, el costo efectivo de financiación y la cobertura de intereses?
-2. ¿Cómo evolucionan ingresos, volúmenes, precios, mezcla, márgenes y FCF en períodos comparables y a lo largo de un ciclo completo?
-3. ¿Cuál es el período, moneda y metodología de las cifras de crecimiento de ingresos, margen operativo, ROIC, PER, EV/EBITDA y FCF yield?
-4. ¿Cuál es el período exacto de la observación de FCF TTM atribuida a stockanalysis.com y cómo se reconcilia con el FCF yield reportado por AOIF?
-5. ¿Qué proporción de ingresos y resultados proviene de cada región y producto, y cuáles son los mercados con mayor exposición a vivienda, infraestructura y construcción comercial?
-6. ¿Qué evidencia cuantitativa existe sobre utilización de capacidad, costos unitarios, traslado de costos y ventajas logísticas frente a competidores?
-7. ¿Cuál es el plan de inversión de capital y qué retornos históricos han producido adquisiciones, desinversiones y otros usos de caja?
-8. ¿Qué composición tiene el consejo y qué datos verificables existen sobre remuneración, propiedad accionaria e incentivos del management?
-9. ¿Qué metas, inversiones y costos asociados tiene la compañía para gestionar emisiones de proceso, consumo energético y riesgos de transición climática?
-10. ¿Cuál es el valor y la fecha exactos del consenso de objetivos de analistas al 2026-12-02, y cómo se han revisado esos objetivos con el tiempo?
+1. ¿Cuál fue la cotización verificable de CX al 2026-12-31 y qué formato o unidad corresponde a la cifra “USD 10,705” observada el 2026-10-30?
+2. ¿Cuál es la deuda bruta y neta, y cuál es el calendario de vencimientos, costo de financiación y cobertura de intereses?
+3. ¿Qué períodos y definiciones respaldan el crecimiento de ingresos de 10,49%, el margen operativo de 13,29% y el ROIC de 7,06%?
+4. ¿Cómo evolucionaron volúmenes, precios y mezcla de productos por mercado durante varios períodos comparables?
+5. ¿Qué parte del FCF TTM de USD 1.960 millones provino de operaciones recurrentes y cómo se reconcilia con inversión de capital y capital de trabajo?
+6. ¿Cuál es la exposición por país, segmento y tipo de cliente, y cómo se distribuyen los ingresos entre cemento, concreto y agregados?
+7. ¿Qué evidencia cuantitativa sustenta la calificación de CEMEX como líder y la ventaja potencial asociada a sus activos y redes locales?
+8. ¿Cuál es el historial de asignación de capital, adquisiciones y desinversiones, y qué políticas de remuneración e incentivos utiliza la compañía?
+9. ¿Quiénes integran el consejo, cuál es su nivel de independencia y qué participación accionaria mantienen los insiders?
+10. ¿Qué costos, inversiones y obligaciones regulatorias relacionadas con emisiones, energía y canteras son relevantes para la generación futura de caja?
+11. ¿Qué serie de estimaciones de analistas permite verificar si hubo revisiones al alza y cuál es el rango y la fecha del consenso utilizado para los escenarios?
 
-**Agenda prioritaria:** validar períodos y unidades de todas las métricas; obtener estados financieros comparables y datos de deuda y caja; y seguir resultados sucesivos para comprobar si la mejora operativa y la generación de FCF son sostenibles.
+**Fuentes consignadas en los insumos:** DDD y AOIF, ambos con fecha de análisis **2026-12-31**; DDD atribuye el FCF TTM terminado el **2026-09-30** a StockAnalysis. No se proporcionaron enlaces directos ni documentos primarios verificables.
 
 ---
 

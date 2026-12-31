@@ -1,0 +1,31 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación requerida'
+- 'Market error: No se valida un error de valoración; el rango de analistas es una
+  referencia observada, no una estimación intrínseca.'
+- 'Thesis: Chevron opera en actividades integradas de energía y químicos, con segmentos
+  upstream y downstream. La evidencia entregada no permite establecer si la reinversión
+  genera retornos incrementales atracti'
+generated_at: '2026-12-31T18:35:20.956092-03:00'
+id: ass-a4fbc89d
+recommendation: REVIEW
+risks:
+- evidencia: El FCF reportado varía entre los ejercicios FY 2022–FY 2025 y el TTM
+    terminado el 2026-09-30; una sola observación TTM no establece persistencia.
+  fuente: https://stockanalysis.com/stocks/CVX/statistics/
+  riesgo: Exposición a la variabilidad de resultados y flujos de caja en un negocio
+    integrado de energía.
+- evidencia: El paquete incluye observaciones de esos campos, pero trusted_source_urls
+    está vacío.
+  fuente: https://stockanalysis.com/stocks/CVX/statistics/
+  riesgo: La evidencia sobre deuda neta, cobertura de intereses y liquidez no está
+    validada mediante una URL de trusted_source_urls.
+- evidencia: El resumen identifica segmentos, pero no ofrece métricas operativas ni
+    evaluación de esos factores.
+  fuente: Paquete de contexto financiero; sin URL verificable para estos datos.
+  riesgo: No hay datos aportados sobre concentración de activos, costes de producción,
+    reservas, transición energética o riesgos regulatorios.
+score: 55
+status: COMPLETED
+version: '3.0'

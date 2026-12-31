@@ -53,19 +53,21 @@ hypotheses:
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La HCBR reportada para el ejercicio fiscal 2027 supera el 90,5%.
+  - condition: La suma del resultado operativo ajustado de Aetna y Health Services
+      en el ejercicio fiscal 2027 crece menos de 10% frente al ejercicio fiscal 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: CVS deja de divulgar una métrica comparable y no proporciona una conciliación
-      que permita evaluar el umbral.
+  - condition: La compañía deja de presentar resultados comparables por segmento y
+      no publica una conciliación que permita verificar el crecimiento.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La HCBR reportada para el ejercicio fiscal 2027 supera el 90,5%.
-  - CVS deja de divulgar una métrica comparable y no proporciona una conciliación
-    que permita evaluar el umbral.
+  - La suma del resultado operativo ajustado de Aetna y Health Services en el ejercicio
+    fiscal 2027 crece menos de 10% frente al ejercicio fiscal 2026.
+  - La compañía deja de presentar resultados comparables por segmento y no publica
+    una conciliación que permita verificar el crecimiento.
   horizon: medio
   id: H1-OPP-COMPOUNDER-CVS-0001
   opportunity_id: OPP-COMPOUNDER-CVS-0001
@@ -73,47 +75,56 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-03-31'
-    expected: 90.5
+    expected: 10.0
     met: null
-    metric: HCBR del ejercicio fiscal 2027
-    prediction: La razón de beneficios de salud (Health Care Benefits Ratio, HCBR)
-      reportada para el ejercicio fiscal 2027 será igual o inferior al 90,5%. La comparación
-      debe usar la métrica divulgada por CVS y considerar cualquier cambio relevante
-      de definición o perímetro.
-    unit: porcentaje máximo
+    metric: Crecimiento interanual de la suma del resultado operativo ajustado de
+      Aetna y Health Services en el ejercicio fiscal 2027
+    prediction: En el ejercicio fiscal 2027, la suma del resultado operativo ajustado
+      de Aetna y Health Services crecerá al menos 10% frente al ejercicio fiscal 2026,
+      según los estados y conciliaciones por segmento publicados por CVS.
+    unit: '%'
   priority: critical
   probability: 0.5
-  rationale: Una mejor gestión de costos médicos, precios y beneficios podría reducir
-    la presión sobre los márgenes de Aetna. La tesis plantea esa posibilidad, pero
-    la información proporcionada no demuestra que la mejora ya haya ocurrido; por
-    eso debe verificarse en los resultados publicados.
-  review_trigger: Dejar de creerla cuando CVS publique los resultados del ejercicio
-    fiscal 2027; también si, antes de esa fecha, retira la métrica sin ofrecer información
-    comparable o anuncia que no espera cumplir el umbral.
+  rationale: Si la presión sobre costos médicos y los problemas de ejecución se moderan,
+    la mejora del resultado operativo de Aetna y Health Services debería reflejarse
+    en los resultados por segmento. El contexto disponible no confirma que esa mejora
+    ya esté ocurriendo; esta hipótesis requiere comprobarla en información primaria.
+  review_trigger: Abandonar la hipótesis si el informe anual del ejercicio fiscal
+    2027 muestra un crecimiento inferior a 10% en esa suma, o si CVS retira la métrica
+    y no ofrece datos comparables antes del 2028-03-31.
   secondary_hypotheses: []
-  statement: CVS reducirá y estabilizará el costo de atender a los afiliados de su
-    negocio de seguros de salud durante 2027, señal de que la rentabilidad operativa
-    de la plataforma integrada está mejorando.
+  statement: CVS mejorará de forma sostenida el resultado operativo de sus negocios
+    de seguro y servicios de salud, en vez de depender únicamente de recortes de costos
+    corporativos.
   status: ACTIVE
   ticker: CVS
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El flujo de caja libre calculado con las cifras anuales reportadas
-      por CVS es inferior a 5.000 millones de dólares.
+  - condition: El flujo de caja libre del ejercicio fiscal 2027 es inferior a 5.000
+      millones de dólares.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía no divulga los componentes necesarios para calcular la
-      métrica de forma verificable.
+  - condition: La deuda financiera total al cierre del ejercicio fiscal 2027 es igual
+      o superior a la del cierre del ejercicio fiscal 2026.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La cifra de flujo de caja libre solo alcanza el umbral por ventas extraordinarias
+      de activos o cambios puntuales de capital de trabajo que la compañía identifique
+      como no recurrentes.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El flujo de caja libre calculado con las cifras anuales reportadas por CVS es
-    inferior a 5.000 millones de dólares.
-  - La compañía no divulga los componentes necesarios para calcular la métrica de
-    forma verificable.
+  - El flujo de caja libre del ejercicio fiscal 2027 es inferior a 5.000 millones
+    de dólares.
+  - La deuda financiera total al cierre del ejercicio fiscal 2027 es igual o superior
+    a la del cierre del ejercicio fiscal 2026.
+  - La cifra de flujo de caja libre solo alcanza el umbral por ventas extraordinarias
+    de activos o cambios puntuales de capital de trabajo que la compañía identifique
+    como no recurrentes.
   horizon: medio
   id: H2-OPP-COMPOUNDER-CVS-0001
   opportunity_id: OPP-COMPOUNDER-CVS-0001
@@ -124,75 +135,83 @@ hypotheses:
     expected: 5000.0
     met: null
     metric: Flujo de caja libre del ejercicio fiscal 2027
-    prediction: El flujo de caja libre del ejercicio fiscal 2027 —definido aquí como
-      flujo de caja de operaciones menos compras de propiedad y equipo— será de al
-      menos 5.000 millones de dólares, usando las cifras reportadas por CVS y la misma
-      definición en ambos componentes.
-    unit: millones de dólares, mínimo
+    prediction: En el ejercicio fiscal 2027, el flujo de caja libre —definido como
+      flujo de caja operativo menos compras de propiedad y equipo— será de al menos
+      5.000 millones de dólares y la deuda financiera total al cierre del ejercicio
+      será inferior a la del cierre del ejercicio fiscal 2026.
+    unit: millones de dólares
   priority: critical
   probability: 0.5
-  rationale: La escala de CVS y la posible mejora de sus operaciones pueden respaldar
-    la generación de caja, pero las presiones de costos, las necesidades de inversión
-    y la complejidad de sus negocios pueden limitarla. El flujo de caja libre permite
-    contrastar la capacidad efectiva de financiar deuda, inversión y otras obligaciones.
-  review_trigger: Dejar de creerla cuando CVS publique los resultados anuales del
-    ejercicio fiscal 2027; antes, si la compañía retira su perspectiva de generación
-    de caja para ese ejercicio o informa de un deterioro que haga inalcanzable el
-    umbral.
-  secondary_hypotheses: []
-  statement: CVS convertirá sus operaciones en un flujo de caja libre positivo y material
-    durante el ejercicio fiscal 2027, aportando evidencia de generación de caja sostenible.
+  rationale: Una recuperación que no se convierta en caja difícilmente respaldaría
+    una mejora duradera del balance o de la confianza del mercado. La tesis exige
+    evaluar flujo de caja, inversiones, adquisiciones y otros usos de efectivo con
+    cifras reportadas por la compañía.
+  review_trigger: Abandonar la hipótesis al publicarse el informe anual del ejercicio
+    fiscal 2027 si no se cumplen simultáneamente el umbral de flujo de caja libre
+    y la reducción de deuda, o si CVS no permite reconciliar ambas métricas.
+  secondary_hypotheses:
+  - H1-OPP-COMPOUNDER-CVS-0001
+  statement: La mejora de resultados de CVS se traducirá en generación de caja operativa
+    suficiente para reducir deuda, y no solo en beneficios contables ajustados.
   status: ACTIVE
   ticker: CVS
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total de CVS menos el rendimiento total de XLV es inferior
-      a 5 puntos porcentuales en el período definido.
+  - condition: El rendimiento total de CVS supera al índice por menos de 10 puntos
+      porcentuales en el periodo definido.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: No es posible obtener precios y distribuciones comparables para calcular
-      el rendimiento total de ambos activos.
+  - condition: CVS obtiene un rendimiento total inferior al índice, aunque mejore
+      algún resultado contable ajustado.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: Se produce un cambio estructural que impide comparar la acción o el
+      índice durante todo el periodo sin una serie ajustada verificable.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total de CVS menos el rendimiento total de XLV es inferior a 5
-    puntos porcentuales en el período definido.
-  - No es posible obtener precios y distribuciones comparables para calcular el rendimiento
-    total de ambos activos.
-  horizon: medio
+  - El rendimiento total de CVS supera al índice por menos de 10 puntos porcentuales
+    en el periodo definido.
+  - CVS obtiene un rendimiento total inferior al índice, aunque mejore algún resultado
+    contable ajustado.
+  - Se produce un cambio estructural que impide comparar la acción o el índice durante
+    todo el periodo sin una serie ajustada verificable.
+  horizon: largo
   id: H3-OPP-COMPOUNDER-CVS-0001
   opportunity_id: OPP-COMPOUNDER-CVS-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
-    expected: 5.0
+    deadline: '2028-12-31'
+    expected: 10.0
     met: null
-    metric: Rendimiento total de CVS menos rendimiento total de XLV
-    prediction: Entre el cierre del 2026-12-02 y el cierre del 2027-12-02, el rendimiento
-      total de CVS, incluidos dividendos, superará en al menos 5 puntos porcentuales
-      el rendimiento total del ETF Health Care Select Sector SPDR (XLV), calculado
+    metric: Exceso de rendimiento total de CVS frente al S&P 500 Health Care Sector
+      entre 2026-12-31 y 2028-12-31
+    prediction: Desde el cierre del 2026-12-31 hasta el cierre del 2028-12-31, el
+      rendimiento total de CVS, incluidos dividendos, superará en al menos 10 puntos
+      porcentuales el rendimiento total del índice S&P 500 Health Care Sector, medido
       en dólares y con dividendos reinvertidos.
-    unit: puntos porcentuales, mínimo
+    unit: puntos porcentuales
   priority: important
   probability: 0.5
-  rationale: Si los resultados futuros muestran una mejora operativa y una conversión
-    de caja suficiente, el mercado podría revisar al alza sus expectativas sobre la
-    resiliencia del negocio. Esta hipótesis es relativa al mercado y no supone que
-    el consenso de analistas o un descuento de cotización demuestren por sí solos
-    el valor intrínseco de CVS.
-  review_trigger: Dejar de creerla al cierre del 2027-12-02 si la ventaja relativa
-    acumulada de CVS es inferior a 5 puntos porcentuales; revisar antes si CVS suspende
-    el dividendo o anuncia un cambio material que invalide la comparación.
+  rationale: La percepción de que persisten problemas operativos puede limitar la
+    valoración. Una mejora reportada en segmentos y caja podría reducir esa incertidumbre.
+    Sin embargo, el contexto disponible no determina si el mercado está penalizando
+    en exceso a CVS, ni proporciona una valoración independiente; por eso la hipótesis
+    se formula como rendimiento relativo observable, no como precio objetivo.
+  review_trigger: Abandonar la hipótesis el 2028-12-31 si la diferencia de rendimiento
+    total frente al índice es inferior a 10 puntos porcentuales; revisar antes si
+    CVS informa un deterioro material que invalide la expectativa de mejora operativa.
   secondary_hypotheses:
   - H1-OPP-COMPOUNDER-CVS-0001
   - H2-OPP-COMPOUNDER-CVS-0001
-  statement: La acción de CVS obtendrá un rendimiento total superior al de un índice
-    amplio del sector sanitario durante los próximos 12 meses, al reducirse parte
-    de la incertidumbre percibida sobre su ejecución.
+  statement: Si CVS convierte la mejora operativa y de caja en resultados verificables,
+    la acción superará al sector sanitario durante los dos años siguientes; si no
+    lo hace, la tesis de recuperación de valoración perderá respaldo.
   status: ACTIVE
   ticker: CVS
   version: 1

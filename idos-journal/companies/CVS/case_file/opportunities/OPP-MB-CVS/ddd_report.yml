@@ -1,29 +1,29 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - La combinación de mejora reciente de FCF y margen bruto históricamente menor respalda
-    una tesis de recuperación aún no confirmada.
-  - Los extremos del consenso se usan exclusivamente como anclas observadas para escenarios,
-    no como estimaciones propias.
-  - El resumen reporta cotización de USD 90.625 al 2026-10-30 y objetivos de analistas
-    entre USD 86 y USD 146 al 2026-12-02.
-  - Stockanalysis.com reporta FCF TTM de USD 11,758 millones y margen bruto de 13.64%
-    al 2026-06-30.
-  - yfinance reporta momentum de precio a 12 meses de 15.483% y drawdown de 18.400%
-    para el período 2025-10-31/2026-10-30.
+  - La mejora del FCF TTM frente a FY 2025 puede ser favorable si resulta sostenible,
+    pero el paquete no permite atribuir su causa.
+  - El rango de analistas sirve como ancla observada para escenarios, no como evidencia
+    de valor intrínseco.
+  - El Intake Package reporta momentum de precio a 12 meses de 15.483% y volatilidad
+    de 90 días de 25.9189% al 2026-10-30; fuente yfinance, https://finance.yahoo.com/quote/CVS/history/.
+  - El resumen financiero informa cotización de USD 90.625 al 2026-10-30 y consenso
+    de analistas con rango USD 86–146 al 2026-12-31.
+  - Stock Analysis reporta FCF de USD 11,758 millones TTM al 2026-06-30 y margen bruto
+    de 13.64% en el mismo período.
   preguntas_abiertas:
-  - ¿Son sostenibles la generación de FCF y la mejora de margen en períodos financieros
-    comparables?
-  - ¿Cuáles son los retornos sobre capital, necesidades de reinversión, penetración
-    y tamaño del mercado direccionable?
-  - ¿Qué factores explican la variabilidad de ingresos netos y la evolución del margen
-    bruto?
-  - ¿Qué cambios de dirección, asignación de capital y estructura competitiva afectan
-    la tesis?
+  - ¿Qué segmentos explican el crecimiento, la variabilidad del FCF y los cambios
+    de margen?
+  - ¿Cuáles son los retornos incrementales sobre capital y las necesidades de reinversión
+    por segmento?
+  - ¿Qué evidencia operativa sustenta la ventaja competitiva, su duración o posible
+    erosión?
+  - ¿Qué historial verificable existe sobre decisiones de management y asignación
+    de capital?
 catalizadores_previos: &id001
-- descripcion: Resultados y guías que confirmen mejora operativa sostenida y mayor
+- descripcion: Resultados y guía que confirmen mejora operativa sostenida y mayor
     conversión de resultados en caja.
-  generated_at: '2026-12-02T08:42:26.320663-03:00'
+  generated_at: '2026-12-31T18:28:51.848897-03:00'
   horizonte: medio
   impacto: alto
   nivel_confianza: bajo
@@ -31,7 +31,7 @@ catalizadores_previos: &id001
   probabilidad_anterior: 40
 - descripcion: Reducción de la incertidumbre sobre la rentabilidad de los negocios
     principales que permita una revisión de expectativas de valoración.
-  generated_at: '2026-12-02T08:42:26.320663-03:00'
+  generated_at: '2026-12-31T18:28:51.848897-03:00'
   horizonte: medio
   impacto: medio
   nivel_confianza: bajo
@@ -39,109 +39,109 @@ catalizadores_previos: &id001
   probabilidad_anterior: 35
 - descripcion: Integración exitosa de adquisiciones y expansión rentable de servicios
     de salud.
-  generated_at: '2026-12-02T08:42:26.320663-03:00'
+  generated_at: '2026-12-31T18:28:51.848897-03:00'
   horizonte: medio
   impacto: medio
   nivel_confianza: bajo
   opp_id: OPP-COMPOUNDER-CVS-0001
   probabilidad_anterior: 30
 - descripcion: Cambios regulatorios favorables a los planes de salud privados.
-  generated_at: '2026-12-02T08:42:26.320663-03:00'
+  generated_at: '2026-12-31T18:28:51.848897-03:00'
   horizonte: medio
   impacto: medio
   nivel_confianza: bajo
   opp_id: OPP-COMPOUNDER-CVS-0001
   probabilidad_anterior: 25
-- descripcion: Mejora de la rentabilidad operativa y margen EBITDA.
-  generated_at: '2026-11-21T15:03:16.826058-03:00'
+- descripcion: ''
+  generated_at: '2026-12-02T08:44:10.403349-03:00'
   horizonte: ''
-  impacto: Positivo
+  impacto: ''
   nivel_confianza: ''
   opp_id: OPP-MB-CVS
   probabilidad_anterior: null
-- descripcion: Integración exitosa de adquisiciones y expansión de servicios de salud.
-  generated_at: '2026-11-21T15:03:16.826058-03:00'
+- descripcion: ''
+  generated_at: '2026-12-02T08:44:10.403349-03:00'
   horizonte: ''
-  impacto: Positivo
+  impacto: ''
   nivel_confianza: ''
   opp_id: OPP-MB-CVS
   probabilidad_anterior: null
-- descripcion: Reformas regulatorias que favorezcan los planes de salud privados.
-  generated_at: '2026-11-21T15:03:16.826058-03:00'
+- descripcion: ''
+  generated_at: '2026-12-02T08:44:10.403349-03:00'
   horizonte: ''
-  impacto: Positivo
-  nivel_confianza: ''
-  opp_id: OPP-MB-CVS
-  probabilidad_anterior: null
-- descripcion: Reducción de la deuda mediante venta de activos no estratégicos.
-  generated_at: '2026-11-21T15:03:16.826058-03:00'
-  horizonte: ''
-  impacto: Positivo
+  impacto: ''
   nivel_confianza: ''
   opp_id: OPP-MB-CVS
   probabilidad_anterior: null
 clasificacion_oportunidad:
-  categoria: Investigación requerida
-  justificacion: El paquete clasifica CVS como RESEARCH_REQUIRED dentro del perfil
-    multibaggers; la evidencia financiera disponible muestra generación positiva de
-    FCF TTM, pero no permite validar los ratios requeridos con las restricciones de
-    fuentes indicadas.
+  categoria: RESEARCH_REQUIRED
+  justificacion: El Intake Package asigna discovery_type RESEARCH_REQUIRED y una puntuación
+    de investigación de 67.47; el score refleja calidad de evidencia, no probabilidad
+    de retorno ni recomendación.
 comparativa_catalizadores: []
 dominio_business_quality:
-  analisis: El modelo descrito abarca beneficios de salud, farmacia y servicios relacionados
-    en Estados Unidos. El paquete muestra FCF TTM positivo y margen bruto inferior
-    al de FY 2022, pero no contiene datos comparables de retorno sobre capital, penetración,
-    mercado direccionable, cuota, retención, reinversión o desempeño de la dirección
-    que permitan concluir sobre moat o calidad de asignación de capital.
-  rating: Mixta; evidencia insuficiente
+  analisis: La descripción del resumen financiero presenta un modelo con beneficios
+    de salud, farmacia y servicios de salud. Los datos agregados muestran escala de
+    ingresos y FCF positivo, pero faltan medidas verificables de retornos sobre capital,
+    reinversión, crecimiento segmentario, penetración y moat; no se puede calificar
+    su calidad competitiva con confianza.
+  rating: Evidencia incompleta
 dominio_catalizadores:
-- catalizador: FCF TTM reportado de USD 11,758 millones al 2026-06-30, frente a USD
-    7,807 millones en FY 2025.
-  hito: Comprobar en futuros períodos comparables si el nivel TTM se mantiene; la
-    comparación TTM/FY no equivale a crecimiento anual comparable.
-- catalizador: Margen bruto TTM reportado de 13.64% al 2026-06-30, frente a 13.29%
-    en FY 2025.
-  hito: Verificar si la mejora se sostiene en períodos posteriores.
-- catalizador: La cotización observada y el rango de objetivos de analistas ofrecen
-    anclas de mercado para escenarios.
-  hito: Revisar nuevas cotizaciones y objetivos fechados; no constituyen por sí solos
-    catalizadores operativos.
+- fuente: Stock Analysis, https://stockanalysis.com/stocks/CVS/statistics/, períodos
+    indicados.
+  observacion: El FCF reportado fue USD 11,758 millones TTM al 2026-06-30, frente
+    a USD 7,807 millones en FY 2025; verificar que la mejora sea comparable y sostenible.
+- fuente: Stock Analysis, https://stockanalysis.com/stocks/cvs/forecast/, 2026-12-31.
+  observacion: El resumen financiero informa objetivos de analistas de USD 86 a USD
+    146, con media y mediana de USD 109.19 al 2026-12-31; son referencias observadas,
+    no catalizadores operativos confirmados.
+- fuente: No hay fuente específica en el paquete.
+  observacion: Resultados futuros por segmento, márgenes y conversión de beneficios
+    a caja serían hitos relevantes para validar la tesis, pero el paquete no proporciona
+    fechas ni expectativas verificables para esos hitos.
 dominio_esg_supply_chain: {}
 dominio_financial_health: {}
 dominio_growth: {}
 dominio_management: {}
 dominio_riesgos:
-- implicacion: Sin ratio net debt/EBITDA validado no se puede evaluar el apalancamiento
-    frente al umbral configurado.
-  riesgo: 'Endeudamiento: el net cash reportado es negativo en USD 62,348 millones
-    al 2026-06-30.'
-- implicacion: La serie respalda una erosión histórica, aunque el TTM al 2026-06-30
-    sube a 13.64%.
-  riesgo: El margen bruto reportado bajó de 16.68% en FY 2022 a 13.29% en FY 2025.
-- implicacion: No hay explicación causal ni desglose suficiente en el paquete para
-    atribuir la variabilidad.
-  riesgo: 'El ingreso neto reportado varió entre ejercicios: USD 8,344 millones en
-    FY 2023 y USD 1,768 millones en FY 2025.'
-- implicacion: Esas dimensiones permanecen abiertas y no deben inferirse de métricas
-    incompletas.
-  riesgo: El paquete no aporta datos suficientes para validar dilución, cobertura
-    de intereses o runway de FCF negativo.
+- fuente: Stock Analysis, https://stockanalysis.com/stocks/CVS/statistics/, TTM al
+    2026-06-30 y FY 2022 al 2022-12-31.
+  observacion: El margen bruto reportado fue 13.64% TTM al 2026-06-30, frente a 16.68%
+    en FY 2022; la comparación no establece por sí sola la causa ni la tendencia futura.
+- fuente: Stock Analysis, https://stockanalysis.com/stocks/CVS/statistics/, períodos
+    indicados.
+  observacion: El FCF reportado pasó de USD 13,450 millones en FY 2022 a USD 6,326
+    millones en FY 2024, USD 7,807 millones en FY 2025 y USD 11,758 millones TTM al
+    2026-06-30.
+- fuente: Stock Analysis, https://stockanalysis.com/stocks/CVS/statistics/, Current
+    al 2026-06-30.
+  observacion: El net cash reportado fue negativo USD 62,348 millones al 2026-06-30;
+    representa deuda neta en la convención de la fuente, pero no permite calcular
+    net_debt_ebitda sin una URL admitida para el ratio.
+- fuente: Paquete de investigación y resumen financiero proporcionados; sin fuente
+    específica para esos campos.
+  observacion: No hay evidencia aportada sobre penetración de mercado, retornos sobre
+    capital, ventajas competitivas, erosión competitiva, ni historial de asignación
+    de capital y desempeño del management.
 error_mercado:
-  catalizador_cambio: La actualización de resultados financieros comparables podría
-    confirmar o refutar la recuperación de flujo de caja y la estabilización del margen
-    bruto.
-  conclusion_error_valoracion: 'No se puede validar un error de valoración: el rango
-    de analistas es una referencia observada, no una valoración intrínseca, y el paquete
-    no aporta un método defendible con inputs suficientes.'
-  consenso_actual: El consenso de analistas reportado es USD 109.31, con rango observado
-    de USD 86 a USD 146 al 2026-12-02; la cotización reportada es USD 90.625 al 2026-10-30.
-  hipotesis_contraria: 'La evidencia financiera deja abiertas dos lecturas: la recuperación
-    del FCF TTM frente a ejercicios previos, o la persistencia de presión sobre márgenes
-    y beneficios.'
-  razonamiento: La acción registró momentum de precio a 12 meses de 15.483% y drawdown
-    de 18.400% en los períodos indicados por yfinance; esos datos de mercado no demuestran
-    por sí solos un desajuste fundamental.
-generated_at: '2026-12-02T08:44:10.403349-03:00'
+  catalizador_cambio: La confirmación de que el FCF TTM y la rentabilidad mejoran
+    de forma sostenible, junto con datos segmentarios y operativos comparables, podría
+    cambiar la lectura; el paquete no aporta esos datos segmentarios.
+  conclusion_error_valoracion: No se valida un error de valoración con la evidencia
+    disponible; el consenso observado es una referencia de mercado, no una valoración
+    intrínseca.
+  consenso_actual: 'La cotización observada fue USD 90.625 al 2026-10-30; el consenso
+    de analistas reportó objetivo medio y mediano de USD 109.19, con rango de USD
+    86 a USD 146 al 2026-12-31. Fuentes: yfinance, https://finance.yahoo.com/quote/CVS/;
+    Stock Analysis, https://stockanalysis.com/stocks/cvs/forecast/.'
+  hipotesis_contraria: 'La evidencia disponible no demuestra que el mercado esté equivocado:
+    la mejora reciente del FCF convive con descensos interanuales en varios ejercicios
+    previos y una deuda neta reportada negativa.'
+  razonamiento: El precio observado y los objetivos de analistas son referencias fechadas,
+    pero el paquete carece de estimaciones fundamentales, metodología de valoración
+    y evidencia suficiente sobre sostenibilidad del crecimiento para concluir que
+    existe una brecha de valor.
+generated_at: '2026-12-31T18:30:35.025761-03:00'
 integridad_tesis: {}
 opinion_valoracion: ''
 opp_id: OPP-MB-CVS
@@ -186,62 +186,74 @@ prompt_inputs:
 ratios_investigados:
 - formula: (revenue_t / revenue_t-3)^(1/3) - 1
   inputs:
-    revenue_history: Incluye FY 2024 y FY 2025, pero no hay tres años fiscales consecutivos
-      fechados en la evidencia disponible.
-  limitations: Falta una serie verificable con períodos comparables a t y t-3 y una
-    URL incluida en trusted_source_urls; no se calcula CAGR.
+    revenue: null
+    revenue_history: null
+    revenue_ttm: null
+  limitations: La serie incluida no proporciona una fila fechada de FY 2023 y trusted_source_urls
+    está vacío; no se puede validar el período inicial ni citar una URL admitida.
   metric: revenue_cagr_3y_pct
-  period_end: '2026-06-30'
+  period_end: null
   sources: []
   status: unavailable
   unit: percent
   value: null
-- formula: (FCF_t / FCF_t-1) - 1; requiere FCF comparable y positivo en ambos períodos
+- formula: (FCF_t / FCF_t-1) - 1; FCF comparable y positivo en ambos períodos
   inputs:
-    fcf_history: 'TTM al 2026-06-30: 11758.0; FY 2025: 7807.0; períodos no comparables.'
-  limitations: La serie disponible no compara dos TTM equivalentes y no hay URL de
-    la fuente en trusted_source_urls; no se deriva crecimiento comparable.
+    fcf: null
+    fcf_growth_history: null
+    fcf_growth_pct: null
+    fcf_history: null
+    free_cash_flow: null
+  limitations: Hay valores de FCF y crecimiento reportados en la observación, pero
+    trusted_source_urls está vacío; no se puede validar el ratio con una URL permitida.
   metric: fcf_growth_pct
-  period_end: '2026-06-30'
+  period_end: null
   sources: []
   status: unavailable
   unit: percent
   value: null
-- formula: FCF / net_income * 100
+- formula: FCF / net_income * 100; no significativo si net_income <= 0
   inputs:
-    fcf: 11760000000 USD TTM
-    net_income_ttm: No existe el campo configurado net_income_ttm; net_income_history
-      sí reporta 4890.0 para TTM.
-  limitations: No se puede validar el input de ingreso neto bajo los campos configurados
-    y no hay URL en trusted_source_urls que respalde el ratio.
+    fcf_conversion_pct: null
+    fcf_history: null
+    free_cash_flow: null
+    net_income_history: null
+    net_income_ttm: null
+  limitations: Existen valores TTM de FCF y net income para 2026-06-30, pero trusted_source_urls
+    está vacío y no hay URL admitida para citar el ratio.
   metric: fcf_conversion_pct
-  period_end: '2026-06-30'
+  period_end: null
   sources: []
   status: unavailable
   unit: percent
   value: null
-- formula: (total_debt - cash_and_equivalents) / EBITDA
+- formula: (total_debt - cash_and_equivalents) / EBITDA; si la fuente reporta net_cash
+    = cash - debt, equivale a -net_cash / EBITDA
   inputs:
-    cash_and_equivalents: No disponible; cash_and_investments_history reporta cash
-      e inversiones combinados, no efectivo y equivalentes.
-    total_debt: 76306.0 USD al 2026-06-30
-  limitations: Falta cash_and_equivalents compatible con la fórmula y una URL verificable
-    en trusted_source_urls; no se sustituye por efectivo e inversiones.
+    net_cash_history: null
+    net_debt: null
+    net_debt_ebitda: null
+    total_debt: null
+    total_debt_history: null
+  limitations: La fuente reporta net cash y EBITDA al 2026-06-30, pero trusted_source_urls
+    está vacío; no se puede citar una URL permitida para el ratio.
   metric: net_debt_ebitda
-  period_end: '2026-06-30'
+  period_end: null
   sources: []
   status: unavailable
   unit: x
   value: null
 - formula: (diluted_shares_t / diluted_shares_t-1) - 1
   inputs:
-    diluted_shares_history: No disponible
-    shares_outstanding: 1280000000 al 2026-06-30
-    shares_outstanding_history: No disponible
-  limitations: Falta el recuento comparable de acciones del período anterior y no
-    hay URL de fuente en trusted_source_urls.
+    diluted_shares: null
+    diluted_shares_history: null
+    dilution_yoy_pct: null
+    shares_outstanding: null
+    shares_outstanding_history: null
+  limitations: Sólo se proporciona shares_outstanding para un período, sin serie comparable
+    interanual; además trusted_source_urls está vacío.
   metric: dilution_yoy_pct
-  period_end: '2026-06-30'
+  period_end: null
   sources: []
   status: unavailable
   unit: percent
@@ -277,7 +289,7 @@ ratios_investigados:
   unit: percent
   value: null
 research_input_snapshot:
-  analysis_as_of_date: '2026-12-02'
+  analysis_as_of_date: '2026-12-31'
   business_model: CVS Health Corporation provides health solutions in the United States.
     The Health Care Benefits segment offers traditional, voluntary, and consumer-directed
     health insurance products and related services, including medical, pharmacy, dental,
@@ -314,204 +326,171 @@ research_input_snapshot:
 
 
     CVS Health Corporation es una compañía estadounidense integrada de servicios de
-    salud. Combina seguros médicos, gestión de beneficios farmacéuticos (PBM), servicios
-    clínicos y farmacias minoristas y especializadas. Su actividad se concentra en
-    Estados Unidos y atiende, entre otros, a empleadores, individuos, planes de salud
-    y patrocinadores de beneficios.
+    salud. Su modelo combina seguros médicos, administración de beneficios farmacéuticos
+    (PBM), servicios clínicos y una red de farmacias. La información disponible describe
+    operaciones en Estados Unidos, pero no aporta un desglose geográfico verificable.
 
 
-    La compañía participa en varias partes de la cadena de valor: administra planes
-    y beneficios de salud, negocia y gestiona beneficios farmacéuticos y dispensa
-    medicamentos. Esta integración puede aportar escala y coordinación, pero también
-    expone a CVS a riesgos operativos y regulatorios de varios negocios relacionados.
+    La compañía participa en varias partes de la cadena de valor sanitaria: diseña
+    y administra cobertura, gestiona formularios y redes de farmacias, y presta servicios
+    clínicos y de farmacia. Esta integración podría aportar escala y conexiones entre
+    negocios, aunque la evidencia disponible no permite determinar cuánto valor económico
+    adicional produce ni cuán durable es esa ventaja.
 
 
-    La información disponible describe una posible tesis de recuperación operativa,
-    no una recuperación ya confirmada. **Clasificación aportada:** turnaround. No
-    hay evidencia suficiente en los inputs para clasificarla como compounder confirmado.
-    [DDD, 2026-12-02; AOIF, fecha no especificada en el input]
+    Pertenece al sector salud y puede compararse, en aspectos distintos de sus negocios,
+    con compañías del sector como [[CAH]], [[ABT]], [[JNJ]] y [[LLY]]. Esas compañías
+    no necesariamente compiten con CVS en todas sus líneas de negocio.
 
 
     ## 2. Modelo de Negocio y Posición Competitiva
 
 
-    ### Drivers de ingresos
+    ### Modelo de negocio
 
 
-    Los principales impulsores identificados son:
+    Las fuentes describen los siguientes componentes:
 
 
-    - Número de miembros asegurados y primas por miembro.
+    - **Seguros médicos:** cobertura médica, dental y de salud conductual, incluidos
+    productos Medicare Advantage, Medicare Supplement, PDP y Medicaid.
 
-    - Costos médicos y diseño de beneficios en el negocio asegurador.
+    - **Gestión de beneficios farmacéuticos:** diseño de planes, gestión de formularios
+    y redes de farmacias.
 
-    - Gestión de beneficios farmacéuticos, incluidos formularios, redes y servicios
-    de farmacia especializada y por correo.
+    - **Servicios clínicos y farmacia:** prestación de servicios relacionados con
+    la atención y operación de farmacias.
 
-    - Actividad de farmacias minoristas y especializadas.
-
-
-    Los productos y servicios mencionados incluyen seguros comerciales, Medicare Advantage,
-    Medicare Supplement, planes de medicamentos con receta y Medicaid, además de servicios
-    PBM y de farmacia. [AOIF, fecha no especificada en el input]
-
-
-    ### Moat y competencia
+    - **Clientes y contrapartes:** empleadores, individuos, estudiantes, trabajadores
+    por hora, aseguradoras, planes de salud, sindicatos y grupos de empleados públicos.
+    (AOIF, sin fecha individual especificada en el contexto.)
 
 
+    Los principales drivers de ingresos deberían analizarse por segmento, incluyendo
+    evolución de miembros cubiertos, actividad de farmacia y servicios prestados.
+    Los datos entregados no permiten cuantificar la contribución de cada driver.
+
+
+    ### Posición competitiva y moat
+
+
+    AOIF clasifica la posición competitiva como **líder** y el moat como **estrecho**.
     La escala, la marca, la red de farmacias, las relaciones con empleadores y planes
-    de salud, y la integración entre negocios podrían constituir ventajas competitivas.
-    Sin embargo, la evaluación aportada califica el moat como **estrecho**: no se
-    presenta evidencia suficiente para concluir que esas ventajas sean duraderas o
-    difíciles de replicar.
+    de salud, y la integración de seguros, PBM y servicios aparecen como posibles
+    fuentes de ventaja. Sin embargo, no se incluyen mediciones de retención, poder
+    de precios, cuota de mercado ni retornos por segmento que permitan confirmar su
+    magnitud o durabilidad.
 
 
-    La industria es esencial y de gran escala, pero está sometida a regulación intensa,
-    escrutinio sobre precios y reembolsos, y presión sobre márgenes. El material califica
-    la posición competitiva de CVS como “líder”, aunque no incluye comparaciones cuantitativas
-    ni análisis de cuota frente a competidores. [AOIF, fecha no especificada en el
-    input]
-
-
-    Como referencias de compañías del sector incluidas en la wiki existente: [[ABBV]],
-    [[ABT]], [[AMGN]], [[AZN]], [[BIIB]], [[BMY]], [[CAH]], [[DHR]], [[GILD]], [[GSK]],
-    [[JNJ]], [[LLY]] y [[MDT]]. Los inputs no establecen cuáles son competidores directos
-    de CVS.
+    La demanda de servicios de salud y medicamentos es estructural, pero la industria
+    está expuesta a negociación de precios, cambios regulatorios y condiciones contractuales.
+    Por ello, la integración puede ser una ventaja potencial y también una fuente
+    de complejidad operativa.
 
 
     ## 3. Perfil Financiero
 
 
-    Las cifras disponibles proceden de observaciones resumidas en los inputs y no
-    están acompañadas por estados financieros primarios o definiciones completas.
-    Por ello, deben tratarse como datos pendientes de verificación, no como una serie
-    financiera conciliada.
+    Las cifras disponibles proceden de los contextos DDD y AOIF. No se proporcionaron
+    los informes corporativos subyacentes ni definiciones completas de períodos y
+    bases de comparación; deben tratarse como observaciones no verificadas independientemente.
 
 
-    | Métrica | Dato aportado | Contexto y limitaciones |
+    | Métrica | Valor informado | Período / observación | Limitación |
 
-    |---|---:|---|
+    |---|---:|---|---|
 
-    | Crecimiento de ingresos | 5,4% | Observación atribuida a yfinance para el período
-    terminado el 2026-09-30; el input advierte que el período debe verificarse. [DDD,
-    2026-12-02] |
+    | Crecimiento de ingresos | 5,4% | Observación con fecha 2026-09-30 (DDD) | No
+    se especifican período ni base de comparación. |
 
-    | Crecimiento de ingresos | 7,37% | Métrica de análisis financiero AOIF; no se
-    proporciona período ni método de cálculo para reconciliarla con el 5,4%. [AOIF,
-    fecha no especificada] |
+    | Crecimiento de ingresos | 7,37% | AOIF | Período no especificado; difiere de
+    la otra observación. |
 
-    | Margen operativo | 2,95% | Dato de AOIF; período y base de cálculo no especificados.
-    [AOIF, fecha no especificada] |
+    | Margen operativo | 2,95% | AOIF | Período y definición no especificados. |
 
-    | ROIC | 7,17% | Dato de AOIF; período y método de cálculo no especificados. [AOIF,
-    fecha no especificada] |
+    | ROIC | 7,17% | AOIF | Período y metodología no especificados. |
 
-    | FCF | USD 11.760 millones | Observación para TTM terminado el 2026-06-30, reportada
-    en DDD. La definición y conciliación con flujo operativo e inversión de capital
-    no están incluidas. [DDD, 2026-12-02] |
+    | FCF TTM | USD 11.760 millones | TTM finalizado el 2026-06-30 (DDD) | Una sola
+    fuente; falta conciliación con estados financieros. |
 
-    | FCF yield | 0 | Métrica reportada por AOIF; no se aportan precio, fórmula ni
-    datos subyacentes para interpretarla. [AOIF, fecha no especificada] |
+    | FCF yield | 0 | AOIF | Base de cálculo no indicada; requiere verificación. |
 
-    | EV/EBITDA | 10,66 | Dato de AOIF; fecha de referencia y componentes del cálculo
-    no especificados. [AOIF, fecha no especificada] |
+    | PER | 23,8 | AOIF | Precio y período de beneficios no especificados. |
 
-    | PER | 23,8 | Dato de AOIF; fecha de referencia y definición de beneficios no
-    especificadas. [AOIF, fecha no especificada] |
+    | EV/EBITDA | 10,66 | AOIF | Fecha, definición de EBITDA y componentes de EV no
+    especificados. |
 
 
-    AOIF describe la tendencia financiera como **deteriorando** y señala que el margen
-    operativo es reducido frente a la escala del negocio. DDD califica la salud financiera
-    como **adecuada**, pero plantea como pregunta abierta la evolución de deuda, vencimientos,
-    liquidez y cobertura de intereses. Las dos valoraciones no bastan para determinar
-    por sí solas la trayectoria financiera.
+    AOIF califica la tendencia financiera como **deteriorando** y señala que el margen
+    operativo es bajo y el ROIC moderado. DDD califica la salud financiera como **adecuada**,
+    pero indica que faltan datos suficientes para evaluar deuda, vencimientos, costo
+    de financiación, liquidez y cobertura de intereses. La información no permite
+    reconciliar ambas evaluaciones ni confirmar la conversión del resultado contable
+    en flujo de caja.
 
 
-    | Aspecto de capital | Información disponible |
-
-    |---|---|
-
-    | Deuda bruta y neta | No se proporcionan cifras conciliadas. |
-
-    | Vencimientos y liquidez | No se detallan; requieren revisión de documentación
-    primaria. |
-
-    | Cobertura de intereses | No se proporciona. |
-
-    | Flujo de caja | DDD informa FCF TTM de USD 11.760 millones al 2026-06-30; AOIF
-    indica que no hay datos suficientes en su análisis para calcular conversión de
-    resultados a FCF. |
-
-    | Necesidades de capital | No cuantificadas. |
-
-
-    **Conclusión financiera provisional:** hay señales de crecimiento de ingresos
-    en las observaciones, pero también un margen operativo bajo y una evaluación de
-    deterioro de tendencia. La calidad y sostenibilidad del flujo de caja no quedan
-    confirmadas hasta reconciliar las métricas con fuentes primarias y períodos comparables.
+    **Estructura de capital:** no se aportan deuda total, caja, liquidez disponible
+    ni calendario de vencimientos. No es posible evaluar apalancamiento o capacidad
+    de servicio de deuda con los datos disponibles.
 
 
     ## 4. Management y Gobierno Corporativo
 
 
-    La evaluación disponible califica la calidad de management como **regular**, la
-    asignación de capital como **neutral** y el alineamiento de insiders como **débil**.
-    Sin embargo, no aporta evidencia detallada sobre remuneración, propiedad accionaria,
-    compras de acciones, cumplimiento de objetivos o decisiones específicas de asignación
-    de capital. [AOIF, fecha no especificada]
+    La información entregada no incluye nombres de directivos, composición del board,
+    remuneración, objetivos de incentivos, propiedad accionaria de insiders ni historial
+    detallado de asignación de capital.
 
 
-    Tampoco se incluyen datos sobre composición, independencia, experiencia o supervisión
-    del board. Por tanto, no es posible evaluar de forma concluyente la calidad del
-    liderazgo ni los mecanismos de gobierno corporativo.
+    - **Calidad del management:** DDD y AOIF la califican como regular, principalmente
+    por falta de evidencia verificable.
+
+    - **Alineamiento de insiders:** AOIF lo califica como moderado, sin aportar datos
+    de propiedad o transacciones que permitan comprobarlo.
+
+    - **Asignación de capital:** AOIF la califica como neutral; no se proporciona
+    historial suficiente para evaluar adquisiciones, recompras, dividendos o retornos
+    sobre inversiones.
 
 
-    **Lectura provisional:** valoración neutral con información insuficiente. La calificación
-    de alineamiento débil debe entenderse como una conclusión del análisis aportado,
-    no como una inferencia respaldada aquí por cifras de propiedad o transacciones
-    de insiders.
+    Estas calificaciones deben considerarse preliminares, no conclusiones respaldadas
+    por información corporativa detallada.
 
 
     ## 5. Tesis de Inversión
 
 
-    La tesis de inversión es que CVS pueda estabilizar la rentabilidad de su plataforma
-    integrada de seguros, PBM, servicios clínicos y farmacias, y demostrar que sus
-    resultados se convierten en flujo de caja sostenible. El potencial no está confirmado:
-    depende de evidencia operativa futura y de una mejor comprensión de la rentabilidad
-    de los negocios principales. [DDD, 2026-12-02]
-
-
     ### Caso alcista
 
 
-    - **La integración puede aportar escala y coordinación.** La combinación de seguros,
-    gestión de beneficios farmacéuticos y farmacias permite participar en varias etapas
-    de la cadena de valor. El input reconoce esa posibilidad, aunque también señala
-    que la complejidad puede generar riesgos. [DDD, 2026-12-02; AOIF, fecha no especificada]
-
-    - **Existe una oportunidad de recuperación si mejoran los resultados y la conversión
-    a caja.** El catalizador principal es que resultados y guías confirmen una mejora
-    operativa sostenida y mayor conversión de resultados en caja. Su probabilidad
-    estimada en DDD es del 40%, con impacto potencial alto y confianza baja. [DDD,
-    2026-12-02]
-
-    - **Una menor incertidumbre podría cambiar las expectativas de valoración.** DDD
-    asigna una probabilidad del 35% a una revisión de expectativas si los resultados
-    futuros reducen la incertidumbre sobre la rentabilidad de los negocios principales.
-    La confianza también es baja. [DDD, 2026-12-02]
-
-    - **Las observaciones disponibles reflejan crecimiento de ingresos**, aunque las
-    cifras no están conciliadas: 5,4% para un período terminado el 2026-09-30 según
-    la observación atribuida a yfinance, y 7,37% en AOIF sin período especificado.
-    No deben interpretarse como una tendencia confirmada hasta verificar sus bases.
-    [DDD, 2026-12-02; AOIF, fecha no especificada]
+    La tesis potencial es que el mercado esté penalizando la incertidumbre operativa
+    de una compañía integrada que podría beneficiarse de escala, redes y relaciones
+    en seguros, PBM y farmacia. Si esas conexiones generan ventajas económicas sostenibles,
+    y CVS demuestra una mejora operativa repetida con conversión de beneficios en
+    caja, las expectativas podrían revisarse al alza.
 
 
-    DDD mantiene la tesis activa y no señala evidencia de desaparición del moat, destrucción
-    de capital por la dirección o fin estructural del negocio. Esto indica que la
-    tesis no ha sido invalidada por la información aportada, pero no demuestra que
-    la recuperación vaya a ocurrir. [DDD, 2026-12-02]
+    La evidencia disponible es limitada:
+
+
+    - La estructura integrada y las posibles fuentes de ventaja competitiva se describen
+    en AOIF.
+
+    - DDD registra un FCF TTM de USD 11.760 millones para el período finalizado el
+    2026-06-30, aunque no aporta conciliación ni series históricas.
+
+    - DDD identifica como catalizador resultados y guías que confirmen mejora operativa
+    sostenida y mayor conversión en caja; asigna una probabilidad del 40%, con confianza
+    baja.
+
+    - El análisis de DDD plantea que la cotización cerca del extremo inferior del
+    rango de objetivos de analistas podría ser compatible con expectativas cautas,
+    pero advierte que esto no demuestra un error de valoración.
+
+
+    La clasificación de oportunidad en DDD es **compounder castigado**, pero la tesis
+    permanece incierta: no hay suficiente evidencia para confirmar que la integración
+    produzca un moat durable o que la rentabilidad vaya a recuperarse.
 
 
     ## 6. Riesgos y Contra-Tesis
@@ -520,189 +499,177 @@ research_input_snapshot:
     ### Caso bajista
 
 
-    La tesis puede fallar si la rentabilidad no se estabiliza, si los costos médicos
-    o la utilización superan las expectativas, o si las presiones regulatorias y de
-    reembolso reducen los márgenes. La integración también puede elevar la complejidad
-    operativa, de cumplimiento y de supervisión.
+    La tesis puede fallar si la rentabilidad operativa continúa siendo insuficiente,
+    si la integración no produce beneficios económicos sostenibles o si la conversión
+    de resultados en caja es débil. AOIF señala presión sobre márgenes y dificultad
+    para convertir resultados contables en flujo de caja sostenible como riesgos de
+    impacto alto y probabilidad alta. También destaca riesgos regulatorios de impacto
+    alto y probabilidad alta.
 
 
-    | Riesgo | Evaluación aportada | Posible efecto |
+    | Riesgo | Impacto | Probabilidad indicada | Implicación |
 
-    |---|---|---|
+    |---|---|---|---|
 
-    | Recuperación de rentabilidad no materializada o sin conversión sostenible a
-    caja | Impacto alto; probabilidad media en DDD | Menor capacidad de financiar
-    operaciones y menor credibilidad de la tesis de turnaround. |
+    | Presión persistente sobre márgenes y conversión débil de resultados en caja
+    | Alto | Alta (AOIF) | Podría limitar la recuperación y la capacidad de financiar
+    obligaciones o inversiones. |
 
-    | Aumento de costos médicos o utilización superior a lo previsto | Impacto alto;
-    probabilidad alta en AOIF | Presión sobre los márgenes del negocio asegurador.
-    |
+    | Cambios en reglas de Medicare, Medicaid, PBM, precios de medicamentos o contratos
+    | Alto | Alta (AOIF) | Puede modificar ingresos, costos o economía de los negocios
+    regulados. |
 
-    | Cambios regulatorios o de reembolso en seguros, Medicare, Medicaid, precios
-    farmacéuticos o PBM | Impacto alto; probabilidad alta en AOIF | Reducción de márgenes,
-    cambios en el modelo o restricciones operativas. |
+    | Complejidad de integración y ejecución entre seguros, PBM y servicios | Alto
+    | Media (DDD) | La integración podría no traducirse en mejoras operativas o sinergias
+    sostenibles. |
 
-    | Complejidad de operar negocios integrados | Riesgo cualitativo descrito en DDD
-    y AOIF | Mayores exigencias de coordinación, control y cumplimiento. |
+    | Rentabilidad operativa inferior a la necesaria para sostener expectativas de
+    recuperación | Alto | Media (DDD) | Podría invalidar una revisión positiva de
+    expectativas. |
 
-    | Deuda, vencimientos y cobertura de intereses no analizados | Pregunta abierta
-    en DDD | Riesgo de liquidez o financiación aún no cuantificado. |
+    | Privacidad, ciberseguridad y acceso a servicios | Riesgo identificado, sin cuantificación
+    disponible | No indicada | Exposición asociada a las operaciones de salud, seguros,
+    farmacia y gestión de beneficios (DDD). |
 
 
-    ### Triggers de falsación o deterioro de la tesis
+    **Triggers de falsación de la tesis alcista:**
 
 
-    - Resultados y guías que no muestren mejora operativa sostenida durante períodos
-    comparables.
+    - Márgenes y resultados por segmento sin mejora sostenida.
 
-    - Evidencia de que el beneficio contable no se convierte en flujo de caja recurrente.
+    - FCF o conversión de resultados en caja débiles o no recurrentes.
 
-    - Deterioro persistente de márgenes o retornos por segmento, especialmente en
-    el negocio de beneficios de salud.
+    - Evidencia de que la integración añade complejidad sin mejorar la rentabilidad.
 
-    - Aumento de costos médicos o cambios regulatorios que reduzcan de forma sostenida
-    la rentabilidad.
+    - Cambios regulatorios o contractuales que deterioren la economía de los negocios
+    principales.
 
-    - Evidencia primaria de que el balance, los vencimientos o las necesidades de
-    capital restringen la capacidad de ejecutar la recuperación.
+    - Deterioro de deuda o liquidez, aspectos que no pueden evaluarse hasta obtener
+    datos.
 
 
     ## 7. Catalizadores y Timeline
 
 
-    | Catalizador | Horizonte esperado | Impacto potencial | Probabilidad indicada
-    | Estado |
-
-    |---|---|---|---:|---|
-
-    | Resultados y guías que confirmen mejora operativa sostenida y mayor conversión
-    de resultados en caja | Medio plazo | Alto | 40% | Vigente; no se ha verificado
-    su cumplimiento. [DDD, 2026-12-02] |
-
-    | Reducción de la incertidumbre sobre la rentabilidad de los negocios principales,
-    con posible revisión de expectativas de valoración | Medio plazo | Medio | 35%
-    | Vigente; no hay evidencia aportada de resultados sostenidos que justifiquen
-    aumentar o reducir la probabilidad. [DDD, 2026-12-02] |
+    No se proporcionan fechas concretas de publicación de resultados ni un calendario
+    corporativo de eventos. Los horizontes y probabilidades siguientes son los informados
+    por DDD; no constituyen una agenda confirmada de la compañía.
 
 
-    No se proporcionan fechas concretas de publicación de resultados, eventos regulatorios
-    específicos ni hitos corporativos. “Medio plazo” es el horizonte indicado en DDD
-    y no debe interpretarse como una fecha de calendario precisa.
+    | Catalizador | Horizonte | Probabilidad informada | Impacto potencial | Estado
+    / evidencia |
+
+    |---|---|---:|---|---|
+
+    | Resultados y guía que confirmen mejora operativa repetida y mayor conversión
+    en flujo de caja | Medio plazo; fecha no especificada | 40% | Alto | Vigente;
+    confianza baja (DDD). |
+
+    | Menor incertidumbre sobre la rentabilidad de los negocios principales, con posible
+    revisión de expectativas | Medio plazo; fecha no especificada | 35% | Medio |
+    Vigente; confianza baja (DDD). |
+
+
+    DDD no registra cambios en las probabilidades frente a la evaluación anterior
+    y señala que la información disponible no confirma el cumplimiento de estos catalizadores.
+    La agenda práctica es revisar resultados, guías y métricas de caja cuando se publiquen,
+    sin asumir una fecha específica.
 
 
     ## 8. Marco de Valoración
 
 
-    La información disponible no permite estimar con rigor un valor intrínseco. AOIF
-    declara que faltan precio y fecha de referencia, deuda neta, acciones diluidas
-    y otros datos necesarios; también califica el margen de seguridad como **insuficiente**.
-    [AOIF, fecha no especificada]
+    La valoración es **incierta**. DDD la califica como **justa**, mientras AOIF indica
+    que el margen de seguridad es insuficiente y que no puede determinar un valor
+    intrínseco fiable con la información disponible. Estas evaluaciones no son plenamente
+    reconciliables porque faltan fecha y metodología para varias métricas financieras.
 
 
     ### Referencias disponibles
 
 
-    | Referencia | Valor | Limitación |
+    | Referencia | Valor | Fecha / limitación |
 
     |---|---:|---|
 
-    | Cotización de referencia | USD 90,625 al 2026-10-30 | Dato reportado en DDD;
-    no se aporta una fuente primaria en el input. |
+    | Cotización estructurada | USD 90,625 | 2026-10-30 (DDD). La convención de decimales
+    se presenta según el dato de origen. |
 
-    | Precio objetivo medio de analistas | No indicado | DDD señala que el promedio
-    observado supera la cotización de referencia, pero no proporciona el valor numérico
-    ni la composición del consenso. |
+    | Rango de objetivos usado para escenarios | USD 86–146 | Escenarios al 2026-12-31,
+    horizonte 2027-12-31 (DDD). Los extremos se usan como anclas de escenarios, no
+    como valoración independiente. |
 
-    | Rango de objetivos de analistas usado para escenarios | USD 86–146 | Anclas
-    utilizadas por DDD; no constituyen una valoración independiente ni una predicción
-    de precio. |
+    | PER | 23,8 | AOIF; fecha y base de beneficios no especificadas. |
 
-    | EV/EBITDA | 10,66 | Dato AOIF sin fecha de referencia ni componentes detallados.
-    |
-
-    | PER | 23,8 | Dato AOIF sin fecha de referencia ni base de beneficios detallada.
-    |
+    | EV/EBITDA | 10,66 | AOIF; fecha y definiciones no especificadas. |
 
 
-    DDD califica la valoración como **justa** y la conclusión sobre un posible error
-    de valoración como **incierta**. También advierte que un precio objetivo de consenso
-    superior a la cotización no equivale a una valoración independiente. [DDD, 2026-12-02]
+    El extremo inferior de USD 86 corresponde al escenario bajista y el superior de
+    USD 146 al escenario alcista. El escenario alcista requeriría una mejora operativa;
+    el rango no sustituye un análisis de valor intrínseco. El consenso de analistas
+    se describe como una referencia observada al 2026-12-31, pero no se proporciona
+    aquí el objetivo promedio ni su rango completo.
 
 
-    ### Enfoque apropiado y sensibilidades
+    ### Metodología apropiada y sensibilidad
 
 
-    Para una tesis de turnaround, la valoración debería contrastar escenarios de recuperación
-    operativa, caso base y deterioro, apoyados en resultados por segmento, flujo de
-    caja y balance. Las sensibilidades más relevantes son:
+    Una valoración robusta requeriría proyectar resultados y flujo de caja por segmento,
+    normalizar costos y capital de trabajo, estimar inversión necesaria y reconciliar
+    deuda y caja. La sensibilidad debería centrarse, como mínimo, en:
 
 
-    - Márgenes operativos y costos médicos.
+    - Márgenes operativos y su recuperación por segmento.
 
-    - Conversión de beneficios en flujo de caja libre.
+    - Conversión de resultados en flujo de caja libre.
 
-    - Inversión de capital y necesidades de financiación.
+    - Costos de financiación, vencimientos y liquidez.
 
-    - Deuda neta, vencimientos y coste de intereses.
+    - Supuestos regulatorios y contractuales.
 
-    - Cambios regulatorios y de reembolso.
-
-    - Supuestos de crecimiento y múltiplos de valoración.
+    - Crecimiento de ingresos con período y base de comparación claramente definidos.
 
 
-    DDD proporciona dos anclas de escenario a 12 meses, con fecha de análisis 2026-12-02
-    y horizonte 2027-12-02: **USD 86** para el escenario bajista y **USD 146** para
-    el alcista. Se basan en los extremos inferior y superior del rango observado de
-    objetivos de analistas; no se presentan como valoración fundamental independiente.
-    [DDD, 2026-12-02]
+    Con la información disponible no es posible construir escenarios financieros completos
+    ni estimar de forma fiable un valor intrínseco.
 
 
     ## 9. Preguntas Abiertas y Agenda de Investigación
 
 
-    1. **Resultados y guías:** ¿Qué muestran los informes primarios más recientes
-    sobre resultados consolidados, guías y desempeño por segmento? [DDD, 2026-12-02]
+    1. **Resultados por segmento:** ¿Cuáles son ingresos, márgenes, beneficios y guías
+    recientes de seguros, PBM, farmacia y servicios clínicos según los informes corporativos?
 
-    2. **Rentabilidad por negocio:** ¿Cómo evolucionan márgenes y retornos en seguros,
-    PBM, servicios clínicos y farmacias? ¿Qué segmentos explican el deterioro descrito
-    por AOIF?
+    2. **Flujo de caja:** ¿Cómo se reconcilia el FCF TTM de USD 11.760 millones al
+    2026-06-30 con flujo operativo, inversiones, capital de trabajo y resultados netos?
+    ¿Por qué AOIF informa un FCF yield de 0?
 
-    3. **Flujo de caja:** ¿Cómo se reconcilia el FCF TTM de USD 11.760 millones al
-    2026-06-30 con flujo de caja operativo, inversión de capital y resultados? ¿Es
-    recurrente y comparable entre períodos? [DDD, 2026-12-02]
+    3. **Crecimiento:** ¿Qué períodos y bases de comparación corresponden al crecimiento
+    de ingresos de 5,4% al 2026-09-30 y al 7,37% de AOIF?
 
-    4. **Métricas de crecimiento:** ¿Por qué difieren las observaciones de crecimiento
-    de ingresos de 5,4% y 7,37%? Se necesitan definiciones, períodos y fuentes comparables.
-    [DDD, 2026-12-02; AOIF, fecha no especificada]
+    4. **Rentabilidad:** ¿Cuál es la evolución histórica y por segmento de margen
+    operativo y ROIC? ¿Qué sustenta la calificación de tendencia deteriorada?
 
-    5. **Balance y liquidez:** ¿Cuál es la deuda bruta y neta, el calendario de vencimientos,
-    la liquidez disponible, la cobertura de intereses y la necesidad de capital? [DDD,
-    2026-12-02]
+    5. **Deuda y liquidez:** ¿Cuál es la deuda total, su calendario de vencimientos,
+    costo, liquidez disponible y cobertura de intereses?
 
-    6. **Riesgo asegurador:** ¿Cómo evolucionan costos médicos y utilización frente
-    a primas y diseño de beneficios?
+    6. **Moat e integración:** ¿Hay evidencia de retención, poder de negociación,
+    economías de escala o sinergias atribuibles a la integración?
 
-    7. **Regulación y reembolsos:** ¿Qué exposición concreta tiene cada segmento a
-    cambios de reglas en seguros, Medicare, Medicaid, PBM, precios farmacéuticos y
-    reembolsos?
+    7. **Regulación y contratos:** ¿Qué cambios regulatorios o contractuales podrían
+    afectar de manera material los márgenes de los negocios principales?
 
-    8. **Management y gobierno:** ¿Qué evidencia primaria existe sobre remuneración,
-    propiedad de insiders, cumplimiento de objetivos, asignación de capital y composición
-    del board?
+    8. **Management y gobierno:** ¿Quiénes integran la dirección y el board? ¿Cómo
+    se estructura la remuneración y qué muestran el historial de asignación de capital
+    y la propiedad accionaria de insiders?
 
-    9. **Valoración:** ¿Cuáles son el precio y la fecha de referencia válidos, la
-    deuda neta, las acciones diluidas y las bases de los múltiplos y objetivos de
-    analistas?
+    9. **Valoración:** ¿Cuál es el precio vigente en una fecha de análisis consistente,
+    el consenso completo de analistas y los supuestos detrás de las referencias de
+    PER y EV/EBITDA?
 
-    10. **Ventaja competitiva:** ¿Qué evidencia cuantitativa respalda la escala, la
-    integración o la posición competitiva, y qué parte de esas ventajas se mantiene
-    frente a compañías del sector como [[CAH]] y otras empresas relacionadas?
-
-
-    **Estado de investigación:** tesis de turnaround activa, pero pendiente de confirmación
-    mediante resultados, guías, análisis de caja y verificación del balance. AOIF
-    marca la recomendación como **PENDIENTE_DECISION_BOARD**. [DDD, 2026-12-02; AOIF,
-    fecha no especificada]
+    10. **Fuentes primarias:** Los inputs no incluyen enlaces ni referencias a informes
+    corporativos. La verificación de las métricas y de las fechas debe realizarse
+    con documentación primaria antes de actualizar la tesis.
 
 
     ---
@@ -950,12 +917,14 @@ research_input_snapshot:
         unit: null
     validated_metric_observations: {}
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    146.0, "low": 86.0, "mean": 109.31, "median": 109.31, "observed_at": "2026-12-02T08:41:58.124238-03:00",
-    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
-    "2026-12-02T08:41:58.124238-03:00", "observed_date": "2026-12-02", "target_price":
-    109.31, "url": "https://stockanalysis.com/stocks/cvs/forecast/"}]}, "current_quote":
-    {"as_of_date": "2026-10-30", "currency": "USD", "price": 90.625, "sources": [{"as_of_date":
-    "2026-10-30", "name": "yfinance", "url": "https://finance.yahoo.com/quote/CVS/"}]}}'
+    146.0, "low": 86.0, "mean": 109.19, "median": 109.19, "observed_at": "2026-12-31T18:28:24.771217-03:00",
+    "sources": [{"as_of_date": "2026-12-31", "name": "stockanalysis", "observed_at":
+    "2026-12-31T18:28:24.771217-03:00", "observed_date": "2026-12-31", "target_price":
+    109.19, "url": "https://stockanalysis.com/stocks/cvs/forecast/"}, {"as_of_date":
+    "2026-12-31", "name": "yfinance", "observed_at": "2026-12-31T18:28:24.771217-03:00",
+    "observed_date": "2026-12-31", "target_price": 109.19077, "url": "https://finance.yahoo.com/quote/CVS/"}]},
+    "current_quote": {"as_of_date": "2026-10-30", "currency": "USD", "price": 90.625,
+    "sources": [{"as_of_date": "2026-10-30", "name": "yfinance", "url": "https://finance.yahoo.com/quote/CVS/"}]}}'
   sector: Healthcare
   ticker: CVS
 research_trigger:
@@ -963,115 +932,112 @@ research_trigger:
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: f97711146206f8632b9ed85952e17755b3fcd5b709690f1b279f81a84cf9aa02
+    sha256: 85b15955a85818b0a2e8770a33694916d91b91cbfbde41978c078a1c0cf273e8
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   trigger_type: monthly
-  triggered_at: '2026-12-02T08:44:10.403349-03:00'
+  triggered_at: '2026-12-31T18:30:35.025761-03:00'
 resumen_ejecutivo: ''
 risk_flags:
-- assessment: El valor reportado no cruza ese umbral; no constituye una decisión de
-    inversión.
-  metric: current_ratio
-  observation: 0.87x reportado al 2026-06-30; el umbral configurado de observación
-    es inferior a 0.5x.
-  source:
-    name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/CVS/statistics/
-- assessment: Falta una serie comparable de acciones diluidas.
-  metric: dilution_yoy_pct
-  observation: No disponible; umbral configurado de observación superior a 10%.
-- assessment: El dato no permite validar una cobertura EBIT/gasto por intereses compatible
-    con la definición; requiere aclaración antes de interpretarlo.
-  metric: interest_coverage
-  observation: El campo reportado es 0 al 2026-06-30; umbral configurado de observación
-    inferior a 2.0x.
-  source:
-    name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/CVS/statistics/
-- assessment: No se calcula runway de FCF negativo.
-  metric: negative_fcf_runway_months
-  observation: No aplica según el FCF TTM positivo reportado de USD 11,758 millones
-    al 2026-06-30; el umbral configurado es inferior a 12 meses si el FCF es negativo.
-- assessment: No se dispone de cash_and_equivalents compatible para completar la fórmula.
-  metric: net_debt_ebitda
-  observation: Ratio no validado; umbral configurado de observación superior a 4.0x.
-- assessment: Faltan recuentos históricos comparables.
-  metric: share_count_cagr_3y_pct
-  observation: No disponible; umbral configurado de observación superior a 5%.
+- metric: current_ratio
+  observation: 'El resumen financiero reporta 0.87 al 2026-06-30; no cruza el umbral
+    configurado. Fuente observada: Stock Analysis, https://stockanalysis.com/stocks/CVS/statistics/.'
+  threshold: below 0.5
+- metric: dilution_yoy_pct
+  observation: 'No evaluable: no hay recuento de acciones comparable interanual.'
+  threshold: above 10%
+- metric: interest_coverage
+  observation: No evaluable con la fuente admitida para ratios; el dato reportado
+    de interest_coverage_ratio es 0 y requiere validación antes de interpretarse.
+  threshold: below 2.0x
+- metric: negative_fcf_runway_months
+  observation: 'No aplicable a los datos proporcionados: el FCF reportado es positivo
+    TTM al 2026-06-30.'
+  threshold: below 12 months
+- metric: net_debt_ebitda
+  observation: No evaluable como ratio con URL admitida; la observación de net cash
+    al 2026-06-30 es negativa, pero eso no determina el múltiplo.
+  threshold: above 4.0x
+- metric: share_count_cagr_3y_pct
+  observation: 'No evaluable: no se proporciona una serie fechada de acciones para
+    tres años.'
+  threshold: above 5%
 scenario_analysis:
-  as_of_date: '2026-12-02'
+  as_of_date: '2026-12-31'
   currency: USD
-  horizon_date: '2027-12-02'
+  horizon_date: '2027-12-31'
   scenarios:
   - falsifiers:
-    - Resultados comparables posteriores que demuestren mejora sostenida de margen
-      y generación de FCF.
+    - FCF posterior sostenido y mejora verificable de márgenes y resultados segmentarios.
     id: BEAR
     key_assumptions:
-    - El escenario utiliza el extremo bajo observado del consenso, no una valoración
-      intrínseca calculada.
-    - La erosión histórica del margen bruto y la variabilidad del ingreso neto siguen
-      siendo riesgos relevantes.
-    rationale: Ancla en el extremo bajo observado del consenso de analistas. Es el
-      resultado adverso de la misma tesis si la presión histórica sobre margen bruto
-      y la variabilidad del ingreso neto no se revierten; el paquete no ofrece un
-      método para traducir esos factores en un precio propio.
+    - El FCF TTM reportado no se mantiene en períodos posteriores.
+    - El rango bajo de analistas es una referencia comparable de mercado, no valor
+      intrínseco.
+    rationale: 'Ancla observada: extremo bajo del rango de objetivos de analistas
+      al 2026-12-31. Es el peor resultado plausible dentro del rango aportado si la
+      recuperación de FCF TTM no se sostiene y persiste la presión visible en el margen
+      frente a FY 2022; esos supuestos son riesgos, no previsiones verificadas.'
     sources:
-    - as_of_date: '2026-12-02'
-      name: stockanalysis
+    - as_of_date: '2026-12-31'
+      name: Stock Analysis
       url: https://stockanalysis.com/stocks/cvs/forecast/
     - as_of_date: '2026-06-30'
-      name: stockanalysis.com
+      name: Stock Analysis
       url: https://stockanalysis.com/stocks/CVS/statistics/
     target_price: 86
   - falsifiers:
-    - Caída posterior del FCF o reversión del margen bruto frente a la mejora reportada
-      al 2026-06-30.
+    - Descenso del FCF o mayor deterioro de márgenes en períodos posteriores.
     id: BULL
     key_assumptions:
-    - El escenario utiliza el extremo alto observado del consenso, no una valoración
-      intrínseca calculada.
-    - La generación de FCF TTM reportada y el margen bruto TTM superior al de FY 2025
-      se sostienen en períodos comparables.
-    rationale: Ancla en el extremo alto observado del consenso de analistas. Es el
-      resultado favorable de la misma tesis si la mejora de FCF TTM y el avance reciente
-      del margen bruto se sostienen; la evidencia disponible no permite derivar un
-      precio intrínseco ni verificar esos supuestos a futuro.
+    - La mejora del FCF desde FY 2025 hasta TTM al 2026-06-30 resulta sostenible.
+    - El extremo alto es un objetivo de analistas observado, no una valoración intrínseca
+      propia.
+    rationale: 'Ancla observada: extremo alto del rango de objetivos de analistas
+      al 2026-12-31. Representa el mejor resultado plausible dentro del rango si se
+      sostiene la mejora del FCF reportado y se estabilizan márgenes; la evidencia
+      del paquete no confirma esos supuestos ni que el objetivo se alcance.'
     sources:
-    - as_of_date: '2026-12-02'
-      name: stockanalysis
+    - as_of_date: '2026-12-31'
+      name: Stock Analysis
       url: https://stockanalysis.com/stocks/cvs/forecast/
     - as_of_date: '2026-06-30'
-      name: stockanalysis.com
+      name: Stock Analysis
       url: https://stockanalysis.com/stocks/CVS/statistics/
     target_price: 146
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 55
+score_general: 67.47
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-12-02T08:41:58.124238-03:00'
+  calculado_at: '2026-12-31T18:28:24.771217-03:00'
   fuentes:
-    stockanalysis: 109.31
-  mediana: 109.31
-  n_fuentes: 1
-  promedio: 109.31
+    stockanalysis: 109.19
+    yfinance: 109.19077
+  mediana: 109.19
+  n_fuentes: 2
+  promedio: 109.19
   source_references:
-  - as_of_date: '2026-12-02'
+  - as_of_date: '2026-12-31'
     name: stockanalysis
-    observed_at: '2026-12-02T08:41:58.124238-03:00'
-    observed_date: '2026-12-02'
-    target_price: 109.31
+    observed_at: '2026-12-31T18:28:24.771217-03:00'
+    observed_date: '2026-12-31'
+    target_price: 109.19
     url: https://stockanalysis.com/stocks/cvs/forecast/
+  - as_of_date: '2026-12-31'
+    name: yfinance
+    observed_at: '2026-12-31T18:28:24.771217-03:00'
+    observed_date: '2026-12-31'
+    target_price: 109.19077
+    url: https://finance.yahoo.com/quote/CVS/
   target_high: 146.0
   target_low: 86.0
-tesis_inversion: CVS combina beneficios de salud, servicios de farmacia y soluciones
-  de salud en Estados Unidos, según la descripción disponible. La tesis a investigar
-  es si el crecimiento de FCF observado en TTM hasta 2026-06-30 puede sostenerse pese
-  a la contracción histórica del margen bruto; el paquete no permite cuantificar mercado
-  direccionable, penetración, retornos sobre capital ni calidad de la ventaja competitiva.
+tesis_inversion: CVS combina beneficios de salud, farmacia y servicios de salud, según
+  la descripción empresarial del resumen financiero. La evidencia agregada muestra
+  FCF TTM positivo y mayor que FY 2025, pero el historial de FCF y márgenes evidencia
+  variabilidad y deterioro frente a FY 2022; faltan datos segmentarios, inversión
+  detallada y retornos sobre capital para validar un mecanismo duradero de crecimiento.
 ticker: CVS
 version: '3.0'

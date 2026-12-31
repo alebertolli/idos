@@ -1,151 +1,152 @@
 ## 1. Visión General de la Compañía
 
-**DuPont de Nemours, Inc. (NYSE: DD)** desarrolla y comercializa materiales, componentes y soluciones tecnológicas especializadas. Su negocio abarca materiales de protección, filtración y separación de agua, construcción y aplicaciones industriales. Entre los productos citados en la investigación figuran los materiales de protección **TYVEK**, las membranas **FILMTEC** y las resinas **AMBERLITE**. [AOIF, paso 1; fecha no indicada]
+**DuPont de Nemours, Inc. (NYSE: DD)** desarrolla y comercializa materiales especializados, componentes y soluciones tecnológicas. La información disponible describe dos segmentos: **Healthcare & Water Technologies** y **Diversified Industrials**. Su cartera incluye materiales de protección y componentes para dispositivos médicos, empaques y prendas, además de tecnologías de filtración, separación y tratamiento de agua, como las líneas AMBERLITE y FILMTEC. **La composición de los segmentos, los mercados finales y la cartera requieren validación con información primaria de la compañía.**
 
-La compañía investiga y desarrolla tecnologías, obtiene materias primas, fabrica productos especializados y los vende mediante canales comerciales y relaciones con clientes industriales. Atiende, entre otros, a fabricantes de dispositivos médicos, salud y embalaje, así como a empresas de tratamiento de agua, energía, aguas residuales, desalación y ciencias de la vida. [AOIF, paso 1; fecha no indicada]
+La cadena de valor comprende investigación y desarrollo de materiales y procesos, abastecimiento de materias primas, fabricación y control de calidad. El modelo combina innovación y venta de productos especializados; sus ingresos dependen, entre otros factores, del volumen y la mezcla de ventas y de la demanda industrial, de construcción, salud e infraestructura de agua.
 
-La evidencia disponible no especifica la distribución geográfica de ingresos ni el peso relativo de cada segmento. DuPont opera en mercados diversos y cíclicos, algunos expuestos a la actividad industrial y de construcción. Sus pares sectoriales indicados en la wiki incluyen [[DOW]], [[ECL]] y [[IFF]]; la lista completa de compañías relacionadas se encuentra al final de esta entrada.
+**Cobertura geográfica:** los datos proporcionados no permiten caracterizar la distribución geográfica de ingresos, activos o fabricación.
+
+**Calidad de evidencia:** la información de investigación contiene datos financieros atribuidos a Stock Analysis, pero no aporta fuentes primarias ni una lista de fuentes autorizadas. Las métricas de crecimiento y valoración del análisis AOIF carecen de fecha, metodología y conciliación suficientes. Por tanto, esta entrada distingue los datos reportados de las conclusiones que aún necesitan verificación.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-### Fuentes potenciales de demanda
+### Drivers de ingresos identificados
 
-- Materiales TYVEK para aplicaciones médicas, embalaje, prendas y construcción.
-- Soluciones de filtración y separación de agua, incluidas membranas FILMTEC y resinas AMBERLITE.
-- Componentes y materiales especializados para clientes industriales y otros mercados de aplicación.
+- Volumen y mezcla de productos vendidos.
+- Demanda industrial y de construcción.
+- Inversión en agua y tratamiento de efluentes.
+- Penetración de soluciones en mercados médicos, de empaques, prendas, energía, desalación y ciencias de la vida.
 
-La investigación identifica como impulsores generales la demanda industrial y de construcción, y como oportunidades específicas la expansión de la filtración de agua y el aumento de la demanda de TYVEK. No aporta desglose de ingresos por producto ni tasas de crecimiento por mercado. [AOIF, pasos 1 y 2; DDD, catalizadores; fechas no indicadas]
+Estos drivers proceden del análisis AOIF y **no están cuantificados por producto, segmento o geografía** en la información disponible.
 
-### Ventajas competitivas y límites
+### Moat y competencia
 
-El análisis AOIF describe una posición de liderazgo y un **moat estrecho**, sustentado potencialmente en especialización técnica, marcas reconocidas, exigencias de calificación en aplicaciones críticas e integración de los productos en procesos de clientes. Estos factores podrían generar costos de cambio o favorecer relaciones duraderas, pero la información recibida no aporta pruebas cuantitativas sobre retención de clientes, participación de mercado o poder de fijación de precios. [AOIF, paso 3; fecha no indicada]
+El análisis AOIF caracteriza el moat como **estrecho**. Las posibles fuentes de ventaja señaladas son marcas, conocimiento técnico de materiales, especificaciones, certificaciones y costos o riesgos de sustitución asociados con productos integrados en aplicaciones especializadas. Son hipótesis de ventaja competitiva: no se aportan datos de retención de clientes, poder de fijación de precios, cuota de mercado ni retornos históricos que las corroboren.
 
-La diversidad de mercados reduce la dependencia de una única aplicación, pero también expone a DuPont a distintos ciclos industriales y a competencia en múltiples categorías. El análisis califica la amplitud del moat como estrecha; por tanto, el liderazgo reportado no debe interpretarse como protección amplia frente a la competencia. [AOIF, paso 3; fecha no indicada]
+La cartera expone a DuPont a mercados diversos y cíclicos, incluidos construcción, salud, infraestructura de agua y sectores industriales. El material disponible la califica como líder competitiva, pero no incluye una comparación de cuota de mercado ni una definición del mercado relevante. Por ello, esa caracterización no debe tomarse como un hecho verificado.
 
-Entre las compañías relacionadas por sector incluidas en la wiki figuran [[DOW]], [[ECL]], [[IFF]], [[BHP]], [[NUE]] y [[GGB]]. La información disponible no confirma que todas compitan directamente con DuPont en sus productos específicos.
+Como referencias de compañías relacionadas dentro del conjunto sectorial proporcionado, pueden consultarse [[DOW]], [[ECL]] e [[IFF]]; no hay datos comparables en este paquete para establecer una comparación de valoración, calidad o posicionamiento.
 
 ## 3. Perfil Financiero
 
-Las cifras de esta sección proceden de los inputs de investigación. Salvo cuando se indica expresamente, no se proporcionaron periodo, base de comparación o metodología; no deben tratarse como series históricas verificadas.
+Las cifras siguientes se reproducen según los períodos y fuentes indicados en los materiales de investigación. No todas tienen una fecha o metodología conciliable.
 
-| Métrica | Valor informado | Periodo / limitación |
-|---|---:|---|
-| Crecimiento de ingresos | 49,35% | AOIF no indica periodo, comparativo ni metodología. |
-| Margen operativo | 13,64% | AOIF no indica periodo ni metodología. |
-| ROIC | 4,22% | AOIF no indica periodo ni metodología. |
-| Margen bruto | 35,13% | DDD; periodo y metodología no especificados. |
-| Current ratio | 2,43 | DDD; fecha y metodología no especificadas. |
-| Cobertura de intereses | 0 | DDD señala valor observado por debajo del umbral 2,0, atribuido a StockAnalysis al 2026-06-30. |
-| PER | 357,72 | AOIF; fecha y base de beneficios no especificadas. |
-| EV/EBITDA | 12,9 | AOIF; fecha y metodología no especificadas. |
-| FCF yield | 0 | AOIF; no se suministra flujo de caja ni metodología para corroborar el dato. |
-| Precio de referencia | USD 139,68 | DDD; no se proporciona fecha asociada. |
+| Métrica | Valor reportado | Período / referencia | Observación |
+|---|---:|---|---|
+| Ingresos | USD 6.988 millones | TTM terminado el 2026-06-30 | Stock Analysis; existe una discrepancia no resuelta en la serie TTM. |
+| Beneficio neto | USD 55 millones | TTM terminado el 2026-06-30 | Equivale a una rentabilidad neta aproximada de 0,8% sobre los ingresos reportados; cálculo derivado de las cifras anteriores. |
+| Margen bruto | 33,41% | FY 2024 | Stock Analysis. |
+| Margen bruto | 34,50% | FY 2025 | Stock Analysis. |
+| Margen bruto | 35,13% | TTM al 2026-06-30 | Stock Analysis; la secuencia sugiere mejora, pero requiere confirmación con períodos comparables. |
+| Flujo de caja libre (FCF) | USD 1.079 millones | FY 2025 | Stock Analysis. |
+| Flujo de caja libre (FCF) | USD 856 millones | TTM al 2026-06-30 | Stock Analysis; período distinto del FY 2025. |
+| Current ratio | 2,43x | TTM al 2026-06-30 | No cruza el umbral de alerta configurado (<0,5x); es una observación, no una evaluación completa de liquidez. |
+| Margen operativo | 13,64% | Sin período indicado | Métrica del análisis AOIF; falta fecha y fuente verificable. |
+| ROIC | 4,22% | Sin período indicado | Métrica del análisis AOIF; su comparación con el costo de capital no puede verificarse con estos datos. |
+| Crecimiento de ingresos | 49,35% | Sin período ni metodología indicados | No debe interpretarse como crecimiento orgánico o CAGR validado. |
+| PER | 357,72x | Sin precio ni fecha de referencia indicados | No verificable con el paquete. |
+| EV/EBITDA | 12,9x | Sin fecha de referencia indicada | No verificable con el paquete. |
+| FCF yield | 0 | Sin fecha ni metodología indicadas | Requiere revisar si el dato es cero, nulo o un error de cálculo. |
 
-AOIF califica la tendencia financiera como estable, pero advierte que no se indican periodos ni metodologías para las métricas suministradas. También indica que no hay datos de flujo de caja operativo ni de gastos de capital para calcular la conversión de FCF. Por ello, no se puede confirmar la generación de caja ni establecer una tendencia financiera histórica. [AOIF, paso 2 y paso 6; fecha no indicada]
+**Fuentes de las métricas de Stock Analysis:** [estadísticas de DD](https://stockanalysis.com/stocks/DD/statistics/). Las métricas del análisis AOIF no incluyen enlaces de respaldo en los materiales proporcionados.
 
-DDD señala FCF negativo en años anteriores como riesgo, pero no aporta años ni cifras. También indica que no se pudo calcular el crecimiento de FCF por falta de referencias explícitas a los inputs de evidencia. El CAGR de ingresos a tres años tampoco está disponible porque faltan datos de ingresos para FY 2022. [DDD, calidad de evidencia y ratios investigados; fecha de corte indicada para los ratios: 2026-06-30]
+### Tendencias y estructura de capital
 
-**Lectura de capital y liquidez:** el current ratio informado de 2,43 sugiere liquidez corriente, pero no se proporcionan componentes, fecha o vencimientos de deuda para evaluar la liquidez en detalle. La cobertura de intereses reportada como 0 es una señal de riesgo que requiere validación; la investigación también identifica la cobertura insuficiente y un posible aumento de deuda neta como preocupaciones. [DDD, risk flags y dominio de riesgos; AOIF, paso 6]
+El margen bruto reportado aumenta desde FY 2024 hasta TTM al 2026-06-30. En cambio, el FCF TTM reportado es inferior al FCF de FY 2025, pero **no se puede calcular una tasa de crecimiento comparable** porque se están comparando períodos distintos. El beneficio neto TTM es reducido en relación con los ingresos reportados.
+
+No se aportan series verificables de deuda, vencimientos, efectivo, acciones diluidas, recompras, dividendos o flujo de caja operativo y capex. Por tanto, la estructura de capital, la conversión de beneficios en caja y la dilución no pueden evaluarse de forma suficiente.
 
 ## 4. Management y Gobierno Corporativo
 
-La evaluación AOIF califica la calidad de gestión como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **débil**. Sin embargo, la propia evaluación indica que no se aportaron resultados detallados de gestión, historial de asignación de capital, estructura de incentivos ni tenencia accionaria de insiders. Estas calificaciones son, por tanto, preliminares y no están respaldadas por evidencia específica en los inputs. [AOIF, paso 4; fecha no indicada]
+El análisis AOIF asigna a la dirección una calificación de calidad **“regular”**, a la asignación de capital una valoración **“neutral”** y al alineamiento de insiders **“moderado”**. Estas son evaluaciones del análisis suministrado, no conclusiones respaldadas aquí por datos sobre remuneración, propiedad accionaria, desempeño relativo o decisiones de capital.
 
-No se suministraron datos sobre la composición, independencia, experiencia o estructura del consejo de administración. Tampoco hay información sobre remuneración ejecutiva, objetivos de desempeño o evolución de acciones diluidas. La investigación identifica como pregunta abierta la evolución histórica de las acciones diluidas. [DDD, calidad de evidencia; AOIF, paso 4]
+No se proporcionan nombres o trayectoria de ejecutivos, composición del consejo, independencia de sus miembros, estructura de comités, tenencia accionaria de insiders ni objetivos de incentivos. La calidad de la supervisión y la alineación con accionistas quedan, por tanto, **indeterminadas**.
 
 ## 5. Tesis de Inversión
 
-### Caso alcista
+### Caso alcista por investigar
 
-La tesis favorable es que DuPont podría beneficiarse de la demanda de materiales y soluciones especializadas en aplicaciones de protección, salud y filtración de agua. TYVEK, FILMTEC y AMBERLITE se describen como productos presentes en mercados especializados, y la investigación identifica la expansión de la filtración de agua como un catalizador de impacto potencial alto, y el crecimiento de la demanda de TYVEK como uno de impacto medio. [AOIF, paso 1; DDD, dominio de catalizadores; fechas no indicadas]
+- **Cartera de soluciones especializadas:** las aplicaciones descritas en salud, agua, filtración y materiales podrían combinar conocimiento técnico, especificaciones y certificaciones, factores que potencialmente contribuyen a la diferenciación.
+- **Exposición a varios mercados finales:** la actividad incluye productos para salud, tratamiento de agua, industria y construcción. La diversificación podría amortiguar debilidades en un mercado concreto, aunque no hay datos segmentados para medir ese efecto.
+- **Mejora reciente del margen bruto reportado:** Stock Analysis muestra un aumento de 33,41% en FY 2024 a 34,50% en FY 2025 y 35,13% TTM al 2026-06-30. Es una señal a investigar, no evidencia suficiente de una mejora estructural.
+- **Posible estabilización del FCF:** el FCF TTM reportado de USD 856 millones merece seguimiento para determinar si se recupera o se estabiliza en períodos comparables.
 
-La especialización técnica, las marcas y las exigencias de calificación en aplicaciones críticas pueden respaldar la posición competitiva y la integración de los productos en procesos de clientes. La liquidez corriente informada de 2,43 también podría facilitar inversiones, aunque la fecha y la composición de la métrica no están disponibles. [AOIF, paso 3; DDD, clasificación de oportunidad; fechas no indicadas]
-
-DDD plantea que una mejora de márgenes y una ejecución favorable en iniciativas de agua y salud podrían reducir la brecha frente a las expectativas de consenso. Su hipótesis contraria sostiene que el mercado podría estar subvalorando la acción, aunque esta conclusión depende de referencias de consenso y precios cuya fecha no se especifica. [DDD, error de mercado; fecha de referencia no indicada]
-
-**Limitación de la tesis:** el crecimiento de ingresos, los márgenes y el ROIC informados no están acompañados de periodos o metodologías verificables. Además, la cobertura de intereses reportada como 0 y la falta de evidencia sobre generación de FCF impiden considerar demostrada la capacidad de financiar crecimiento con caja interna. [AOIF, pasos 2 y 6; DDD, risk flags]
+La tesis central pendiente es si Healthcare & Water Technologies y Diversified Industrials pueden sostener diferenciación, márgenes y generación de caja a través de los ciclos. El momentum de precio positivo informado en la investigación no demuestra por sí mismo crecimiento fundamental ni valida una valoración.
 
 ## 6. Riesgos y Contra-Tesis
 
-### Riesgos principales
+### Riesgos identificados
 
-- **Cobertura de intereses:** DDD reporta un valor observado de 0, por debajo de un umbral de 2,0, con referencia a StockAnalysis al 2026-06-30. El dato requiere validación de definición y periodo, pero representa una señal de riesgo material si es comparable y correcto. [DDD, risk flags]
-- **Costos y márgenes:** un aumento de materias primas o presión competitiva podría deteriorar el margen bruto y reducir la capacidad de trasladar costos a clientes. AOIF califica este riesgo como de impacto alto y probabilidad media. [AOIF, paso 5; DDD, falsadores]
-- **Ciclicidad:** la debilidad en construcción, automoción, aeroespacial u otros mercados industriales podría reducir volúmenes. AOIF caracteriza este riesgo como de impacto alto y probabilidad media. [AOIF, paso 5]
-- **Flujo de caja:** DDD menciona FCF negativo en años anteriores, sin identificar los ejercicios, mientras AOIF indica que faltan datos de flujo de caja operativo y capex. No puede establecerse la recurrencia ni la magnitud del problema. [DDD, dominio de riesgos; AOIF, pasos 2 y 6]
-- **Apalancamiento:** un incremento inesperado de deuda neta figura entre los falsadores de la tesis. No se proporcionaron saldos de deuda, vencimientos ni planes detallados de reducción de deuda. [DDD, falsadores y preguntas abiertas]
-- **Valoración:** AOIF considera insuficiente el margen de seguridad según las métricas suministradas, dado el PER informado de 357,72 y el FCF yield de 0. La conclusión es provisional porque faltan fecha, beneficios normalizados, deuda neta y datos verificables de caja. [AOIF, paso 6]
+- **Ciclicidad:** una desaceleración en construcción u otros mercados industriales —incluidos los mencionados en el análisis AOIF, como automoción, aeroespacial e impresión— podría reducir volúmenes.
+- **Competencia y sustitución:** presión sobre precios, pérdida de diferenciación o sustitución de materiales podrían afectar márgenes y participación.
+- **Rentabilidad TTM limitada:** el beneficio neto reportado de USD 55 millones sobre ingresos TTM de USD 6.988 millones apunta a una rentabilidad neta baja en ese período.
+- **FCF inferior en la comparación reportada:** USD 856 millones TTM al 2026-06-30 frente a USD 1.079 millones en FY 2025. Los períodos no son comparables directamente, por lo que la diferencia no establece por sí sola una tendencia de deterioro.
+- **Calidad e integridad de los datos:** la serie de ingresos TTM contiene dos valores distintos para la misma fecha según el material de investigación. Esto impide calcular de forma fiable un CAGR de ingresos y debilita otras conclusiones que dependan de esa serie.
+- **ROIC potencialmente bajo:** AOIF reporta 4,22%, pero faltan fecha, metodología y costo de capital verificable para determinar su importancia económica.
 
 ### Contra-tesis
 
-La tesis puede fallar si el crecimiento de los mercados finales no se traduce en ventas y caja, si la presión de costos erosiona márgenes o si el nivel de deuda y la cobertura de intereses limitan la capacidad de invertir. La evidencia disponible no permite confirmar que el crecimiento reportado de 49,35% sea orgánico, recurrente o comparable con años anteriores. [AOIF, pasos 2, 5 y 6]
+La combinación de beneficio neto TTM limitado, datos de ingresos no conciliados y ausencia de series comparables de FCF, ROIC y acciones diluidas no permite demostrar que el negocio esté creciendo o generando retornos atractivos sobre el capital. Las ventajas competitivas descritas son plausibles, pero no están cuantificadas.
 
-**Falsadores a vigilar según DDD:**
+### Triggers de falsación
 
-1. Deterioro del margen bruto por aumento de costos de materias primas.
-2. Incremento inesperado de deuda neta.
-3. En el escenario base, crecimiento de ingresos negativo o deterioro del margen bruto.
-4. En el escenario bajista, crecimiento sostenido del margen bruto o crecimiento de ingresos superior al 3% anual invalidaría los supuestos de debilidad utilizados en ese escenario. [DDD, falsadores y análisis de escenarios]
+- Una serie financiera comparable confirma deterioro sostenido del margen bruto o del FCF.
+- La conciliación de los ingresos TTM muestra que los valores utilizados no son comparables o fiables.
+- Datos segmentados muestran que los mercados principales pierden volumen, margen o posición competitiva de forma persistente.
+- Información sobre retornos de capital confirma que el ROIC se mantiene por debajo del costo de capital, una vez comparados períodos y metodologías equivalentes.
 
 ## 7. Catalizadores y Timeline
 
-| Catalizador o hito | Fecha esperada | Impacto potencial | Evidencia y condición |
+| Catalizador o evento | Fecha esperada | Impacto potencial | Estado de evidencia |
 |---|---|---|---|
-| Expansión del mercado de filtración de agua | Sin fecha proporcionada | Alto | Identificado por DDD; no se aportan metas de ventas, calendario ni proyectos concretos. |
-| Mayor demanda de materiales TYVEK | Sin fecha proporcionada | Medio | Identificado por DDD; requiere seguimiento de volúmenes y aplicaciones finales. |
-| Mejora de márgenes y ejecución de iniciativas de agua y salud | Sin fecha proporcionada | No cuantificado | Propuesto como catalizador para reducir la brecha de valoración; no se proporcionan hitos operativos. |
-| Escenarios de precio a 12 meses | Horizonte: 2027-12-02; análisis al 2026-12-02 | Variable | DDD plantea escenario bajista a USD 145 y base a USD 172,47. Son objetivos de escenario, no resultados observados ni estimaciones verificadas. |
+| Publicación de resultados financieros futuros | Sin fecha aportada | Permitirá evaluar ventas, márgenes, beneficios y perspectivas; impacto positivo o negativo según los resultados. | Evento genérico; el paquete no identifica una fecha concreta. |
+| Seguimiento del margen bruto | Próxima actualización financiera; sin fecha aportada | Confirmar si la mejora reportada continúa, se estabiliza o revierte. | Datos reportados para FY 2024, FY 2025 y TTM al 2026-06-30. |
+| Seguimiento del FCF TTM | Próxima actualización financiera; sin fecha aportada | Determinar si el FCF se estabiliza o recupera en períodos comparables. | La comparación disponible entre FY 2025 y TTM no es directamente equivalente. |
+| Reconciliación de ingresos TTM | Sin fecha aportada | Puede modificar las conclusiones sobre crecimiento y comparabilidad financiera. | Pregunta abierta; hay valores TTM duplicados para la misma fecha. |
 
-Los escenarios recibidos no incluyen un escenario alcista separado, pese a que el esquema de análisis se identifica como bear/bull. No se han aportado fechas de resultados, lanzamientos, inversiones o decisiones regulatorias para completar un calendario de eventos. [DDD, análisis de escenarios; AOIF, paso 7]
+No se identifica en el paquete un catalizador corporativo fechado, como una decisión estratégica, lanzamiento de producto o transacción. Los escenarios proporcionados están anclados en objetivos de analistas, no en eventos operativos.
 
 ## 8. Marco de Valoración
 
-### Referencias disponibles
+### Estado de la valoración
 
-DDD proporciona un consenso de analistas en USD con mínimo de **145**, media de **172,47** y máximo de **190**. El precio de referencia comunicado es **USD 139,68**, pero no se indica la fecha asociada a ese precio ni la fecha de actualización del consenso. La diferencia frente al mínimo del consenso se presenta como posible subvaloración; por la falta de fechas y metodología, no constituye una conclusión independiente sobre valor intrínseco. [DDD, error de mercado]
+El análisis AOIF indica que no puede estimarse de manera robusta un valor intrínseco con los datos disponibles: faltan, entre otros elementos, precio de referencia fechado, número de acciones y deuda. También informa PER de 357,72x, EV/EBITDA de 12,9x y FCF yield de 0, pero no aporta fechas ni metodología suficientes para verificar esas métricas. No se debe tratar el valor de FCF yield como una medida validada.
 
-AOIF informa PER de 357,72, EV/EBITDA de 12,9 y FCF yield de 0, pero considera que no es posible estimar valor intrínseco de manera independiente con la información disponible. Faltan, entre otros elementos, un precio y fecha de referencia verificables, beneficios normalizados, deuda neta y datos de flujo de caja. [AOIF, paso 6]
+La investigación reporta un **precio objetivo medio de USD 176**, con rango de **USD 153 a USD 206**. La fecha exacta de observación y las estimaciones que sustentan esos objetivos no están disponibles. Esos valores describen un consenso reportado y **no equivalen a una valoración intrínseca independiente**.
 
-### Escenarios suministrados
+| Escenario proporcionado | Precio objetivo | Interpretación |
+|---|---:|---|
+| Bajista | USD 153 | Ancla inferior del rango de objetivos de analistas observado; no es una valoración intrínseca propia. |
+| Alcista | USD 206 | Ancla superior del rango observado; no es una valoración intrínseca propia. |
 
-| Escenario | Supuestos informados | Objetivo | Observaciones |
-|---|---|---:|---|
-| BEAR | CAGR de ingresos inferior al 1%; margen bruto por debajo del 33%. | USD 145 | Racional: crecimiento limitado y presión de costos mantendrían el precio cerca del extremo bajo del consenso. |
-| BASE | CAGR de ingresos cercano al 2%; margen bruto alrededor del 35%. | USD 172,47 | Racional: ejecución de iniciativas de crecimiento y estabilización de márgenes, alineadas con la media del consenso. |
+Los escenarios indican fecha base **2026-12-31** y horizonte **2027-12-31**, pero no incluyen probabilidades, supuestos operativos ni una metodología de valoración. No son estimaciones propias de valor razonable.
 
-Los escenarios están fechados al **2026-12-02** y usan un horizonte al **2027-12-02**. No incluyen fuentes verificables para los supuestos. No se proporcionó un objetivo para un escenario alcista explícito. [DDD, análisis de escenarios; AOIF, paso 7]
+### Metodología apropiada para una evaluación posterior
 
-### Método de análisis recomendado
+Una valoración fundamentada requeriría primero conciliar ingresos, períodos y datos por segmento. Con esa base, sería pertinente contrastar:
 
-Para actualizar la valoración, conviene priorizar una valoración por flujo de caja descontado y una triangulación con múltiplos comparables, solo después de validar los datos operativos y financieros. Las sensibilidades deberían centrarse en:
+1. Un flujo de caja descontado con supuestos explícitos de crecimiento, márgenes, reinversión y costo de capital.
+2. Múltiplos comparables, asegurando que las métricas de DD y de las compañías de referencia correspondan a la misma fecha y metodología.
+3. Sensibilidades a ventas orgánicas, margen operativo, conversión de caja y costo de capital.
 
-- crecimiento orgánico y mezcla de productos;
-- margen bruto y operativo;
-- conversión de beneficios en FCF;
-- inversión de capital y capital de trabajo;
-- deuda neta y costo de financiación;
-- beneficios normalizados y acciones diluidas.
-
-Hasta validar esos inputs, los objetivos de consenso y los escenarios recibidos deben tratarse como referencias condicionadas, no como estimaciones independientes de valor razonable.
+**No hay información suficiente para calcular una sensibilidad cuantitativa fiable.** Tampoco se puede concluir, con el paquete, que el mercado esté mal valorando la compañía. La valoración se mantiene **no validada**.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cuál es la evolución histórica de las acciones diluidas y el efecto de recompras, emisiones o compensación en acciones?
-2. ¿Cuáles son los saldos de deuda, vencimientos, tasas y métricas de cobertura de intereses, y existen planes concretos de reducción de deuda?
-3. ¿Qué definición y periodo corresponden al crecimiento de ingresos de 49,35%, al margen operativo de 13,64% y al ROIC de 4,22%?
-4. ¿Qué ingresos, márgenes y crecimiento corresponden a TYVEK, FILMTEC y AMBERLITE, y qué parte del crecimiento sería orgánica?
-5. ¿Cuál ha sido la evolución de margen bruto, margen operativo, FCF y capex, incluyendo los años en que el FCF habría sido negativo?
-6. ¿Qué explica el valor de cobertura de intereses de 0 reportado al 2026-06-30 y qué definición utiliza la fuente?
-7. ¿Cuáles son la geografía, concentración de clientes y exposición por mercado final?
-8. ¿Qué evidencia cuantitativa respalda el liderazgo, la participación de mercado y los costos de cambio atribuidos al moat?
-9. ¿Qué historial de asignación de capital, incentivos ejecutivos, propiedad de insiders y composición del consejo permite evaluar la calidad de gobierno corporativo?
-10. ¿Cuáles son la fecha y metodología del precio de referencia de USD 139,68 y del consenso de USD 145–190?
-11. ¿Qué datos de beneficios normalizados, deuda neta y flujo de caja permitirían establecer una valoración independiente?
-12. ¿Cómo se comparan los productos y mercados específicos de DuPont con los de compañías relacionadas como [[DOW]], [[ECL]] e [[IFF]]?
+1. ¿Cuál es la serie correcta de ingresos TTM y cómo se explica la duplicidad para la misma fecha?
+2. ¿Qué resultados financieros auditados o presentaciones de la compañía confirman las métricas de margen, beneficio y FCF atribuidas a Stock Analysis?
+3. ¿Cómo se distribuyen ingresos, márgenes, crecimiento y capital empleado entre Healthcare & Water Technologies y Diversified Industrials?
+4. ¿Qué parte del crecimiento reportado corresponde a ventas orgánicas, adquisiciones, desinversiones, divisas o cambios de cartera?
+5. ¿Cuál es la evolución de FCF en períodos comparables y cómo se relaciona con flujo operativo y capex?
+6. ¿Qué deuda, efectivo, vencimientos y número de acciones diluidas tiene la compañía, y cuál ha sido su evolución?
+7. ¿Qué metodología, período y precio de referencia sustentan las métricas de PER, EV/EBITDA, FCF yield y crecimiento del análisis AOIF?
+8. ¿Cuál es el ROIC calculado sobre una base verificable y cómo se compara con un costo de capital apropiadamente estimado?
+9. ¿Qué evidencia cuantitativa respalda las afirmaciones de liderazgo, cuota de mercado y amplitud del moat?
+10. ¿Cómo se comparan la rentabilidad y las perspectivas de DD con compañías relacionadas como [[DOW]], [[ECL]] e [[IFF]], usando métricas comparables?
+11. ¿Qué información permite evaluar remuneración, incentivos, propiedad de insiders, asignación de capital y composición del consejo?
+12. ¿Hay estimaciones de beneficios y flujos de caja que permitan juzgar si el rango de objetivos de USD 153–206 representa expectativas razonables?
 
-**Fuentes disponibles en los inputs:** AOIF, análisis de negocio, finanzas, competencia, gestión, riesgos y valoración (sin fecha indicada); DDD, análisis de catalizadores, riesgos y escenarios (fecha de escenarios 2026-12-02; horizonte 2027-12-02). La referencia de StockAnalysis aportada para estadísticas es https://stockanalysis.com/stocks/DD/statistics/ y se vincula al dato de cobertura de intereses al 2026-06-30.
-
-**Compañías relacionadas indicadas en la wiki:** [[AEM]], [[B]], [[BHP]], [[CDE]], [[CX]], [[DOW]], [[ECL]], [[FCX]], [[GGB]], [[HL]], [[IFF]], [[NEM]], [[NUE]], [[SCCO]] y [[TX]].
+**Estado de la evaluación:** investigación fundamental incompleta. La recomendación del proceso AOIF permanece **PENDIENTE_DECISION_BOARD**; el score general de 40 incluido en el material no viene acompañado de metodología suficiente para interpretarlo como una conclusión de inversión.
 
 ---
 

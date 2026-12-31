@@ -1,62 +1,21 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Los ingresos CCS en 2028 son < $0.9 bn.
+  - condition: La producción de 2027 resulta inferior al 103% de la producción reportada
+      para 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Chevron anuncia la cancelación o retraso > 12 meses de una de sus instalaciones
-      CCS previstas para 2028.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - Los ingresos CCS en 2028 son < $0.9 bn.
-  - Chevron anuncia la cancelación o retraso > 12 meses de una de sus instalaciones
-    CCS previstas para 2028.
-  horizon: largo
-  id: H4-OPP-COMPOUNDER-CVX-0001
-  opportunity_id: OPP-COMPOUNDER-CVX-0001
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-12-31'
-    expected: 1.2
-    met: null
-    metric: ingresos_CCS
-    prediction: Los ingresos reportados bajo la línea 'CCS y créditos de carbono'
-      en el 10‑K de 2028 serán ≥ $1.2 bn.
-    unit: miles_de_millones_USD
-  priority: informational
-  probability: 0.5
-  rationale: Chevron ha firmado acuerdos de venta de créditos de carbono y está construyendo
-    dos instalaciones CCS en Texas y Louisiana, con capacidad combinada de 2 MtCO₂/año,
-    lo que debería generar ingresos significativos una vez operativas.
-  review_trigger: Si al 31‑12‑2028 los ingresos CCS son < $0.9 bn o si la compañía
-    declara que ninguna instalación CCS estará operativa antes de 2029.
-  secondary_hypotheses:
-  - H1-OPP-COMPOUNDER-CVX-0001
-  statement: Los ingresos de Chevron provenientes de proyectos de captura y almacenamiento
-    de carbono (CCS) superarán los $1.2 bn anuales a partir de 2028.
-  status: ACTIVE
-  ticker: CVX
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: La producción media de 2027 resulta menos de un 3% superior al promedio
-      de 2026.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Chevron informa de interrupciones, retrasos o declives que impiden
-      alcanzar el crecimiento previsto.
+  - condition: La comparación publicada no permite aplicar una definición homogénea
+      y la compañía no proporciona una conciliación suficiente para evaluar el umbral.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La producción media de 2027 resulta menos de un 3% superior al promedio de 2026.
-  - Chevron informa de interrupciones, retrasos o declives que impiden alcanzar el
-    crecimiento previsto.
+  - La producción de 2027 resulta inferior al 103% de la producción reportada para
+    2026.
+  - La comparación publicada no permite aplicar una definición homogénea y la compañía
+    no proporciona una conciliación suficiente para evaluar el umbral.
   horizon: medio
   id: H1-OPP-COMPOUNDER-CVX-0001
   opportunity_id: OPP-COMPOUNDER-CVX-0001
@@ -66,46 +25,49 @@ hypotheses:
     deadline: '2028-03-31'
     expected: 3.0
     met: null
-    metric: Variación de la producción media diaria de 2027 frente al promedio de
-      2026
-    prediction: El promedio diario de producción de 2027, medido en barriles equivalentes
-      de petróleo y con el mismo perímetro de consolidación que en 2026, será al menos
-      un 3% superior al promedio de 2026.
-    unit: '% mínimo'
+    metric: Crecimiento interanual de la producción anual de hidrocarburos
+    prediction: La producción anual de hidrocarburos reportada por Chevron para 2027
+      será al menos un 3% superior a la reportada para 2026, usando la misma definición
+      de producción en ambos años.
+    unit: porcentaje mínimo frente a 2026
   priority: important
   probability: 0.5
-  rationale: La escala y diversificación de la cartera de producción pueden sostener
-    el volumen si los proyectos en desarrollo entran en operación según lo previsto
-    y compensan el declive natural de los campos. La información disponible en el
-    contexto no permite confirmar el ritmo de crecimiento ni cuantificar esa compensación;
-    por tanto, esta hipótesis es provisional.
-  review_trigger: Dejar de creerla si el informe anual de 2027 muestra un crecimiento
-    de producción inferior al 3% frente al promedio de 2026, o si Chevron retira o
-    reduce sustancialmente sus objetivos de producción antes de esa fecha.
+  rationale: Una mayor producción de activos existentes y proyectos en puesta en marcha
+    puede elevar los volúmenes vendidos y repartir los costes fijos entre más unidades.
+    La evidencia suministrada identifica la ejecución de proyectos como un factor
+    central, pero no aporta una guía cuantitativa validada; por ello, la hipótesis
+    se contrasta con un umbral explícito y no se presenta como hecho.
+  review_trigger: Dejar de creerla si, al cierre del cuarto trimestre de 2027, la
+    producción acumulada comunicada por la compañía implica un crecimiento inferior
+    al 3% frente a 2026 y la guía o las actualizaciones operativas no identifican
+    una recuperación suficiente antes del cierre del año.
   secondary_hypotheses: []
-  statement: La producción de Chevron crecerá en 2027 respecto al promedio anual de
-    2026, reflejando la contribución de nuevos proyectos y activos incorporados.
+  statement: Chevron aumentará la producción anual de hidrocarburos en 2027 respecto
+    de 2026, apoyada por la incorporación y ejecución de proyectos, aunque la magnitud
+    dependerá de la disponibilidad operativa y de las condiciones de los activos.
   status: ACTIVE
   ticker: CVX
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El flujo de caja libre acumulado de 2027 es inferior a 10.000 millones
-      de dólares.
+  - condition: Se cumple la condición de Brent promedio de al menos 65 USD por barril
+      y el flujo de caja operativo menos inversión de capital queda por debajo de
+      los dividendos pagados.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El flujo de caja libre acumulado resulta negativo en dos o más trimestres
-      de 2027 y la compañía no explica esos déficits como movimientos temporales de
-      capital circulante.
+  - condition: La compañía no publica información suficiente para separar flujo de
+      caja operativo, inversión de capital y dividendos, o la metodología cambia sin
+      conciliación.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El flujo de caja libre acumulado de 2027 es inferior a 10.000 millones de dólares.
-  - El flujo de caja libre acumulado resulta negativo en dos o más trimestres de 2027
-    y la compañía no explica esos déficits como movimientos temporales de capital
-    circulante.
+  - Se cumple la condición de Brent promedio de al menos 65 USD por barril y el flujo
+    de caja operativo menos inversión de capital queda por debajo de los dividendos
+    pagados.
+  - La compañía no publica información suficiente para separar flujo de caja operativo,
+    inversión de capital y dividendos, o la metodología cambia sin conciliación.
   horizon: medio
   id: H2-OPP-COMPOUNDER-CVX-0001
   opportunity_id: OPP-COMPOUNDER-CVX-0001
@@ -113,78 +75,141 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-03-31'
-    expected: 10000.0
+    expected: 1.0
     met: null
-    metric: Flujo de caja libre acumulado en 2027
-    prediction: El flujo de caja libre acumulado de los cuatro trimestres de 2027
-      será de al menos 10.000 millones de dólares, calculado como flujo de caja operativo
-      menos inversiones de capital y usando las cifras reportadas por Chevron.
-    unit: millones de dólares, mínimo
+    metric: Cobertura de dividendos por flujo de caja operativo después de inversión
+      de capital
+    prediction: Si el Brent promedia al menos 65 USD por barril en 2027, el flujo
+      de caja operativo anual de Chevron, menos inversión de capital, será igual o
+      superior a los dividendos pagados en efectivo durante 2027. Se utilizarán las
+      cifras reportadas por la compañía, sin incluir ventas de activos ni nueva financiación
+      como flujo operativo.
+    unit: veces como mínimo, condicionada a Brent promedio de al menos 65 USD/barril
   priority: critical
   probability: 0.5
-  rationale: La integración entre actividades de producción, refino y comercialización
-    puede amortiguar parcialmente la volatilidad entre segmentos. Sin embargo, el
-    FCF TTM señalado en el contexto no demuestra recurrencia, y no se dispone de datos
-    suficientes sobre precios realizados, gastos de capital o capital circulante.
-    La predicción pone a prueba la persistencia de la generación de caja sin asumir
-    que un dato TTM sea representativo.
-  review_trigger: Dejar de creerla cuando los resultados del cuarto trimestre y del
-    ejercicio 2027 muestren un FCF inferior a 10.000 millones de dólares, o si Chevron
-    revisa a la baja sus previsiones de caja y capex de forma incompatible con el
-    umbral antes del 2028-03-31.
+  rationale: La tesis identifica los precios realizados como determinantes de la caja
+    y los retornos de capital. La integración podría amortiguar parcialmente los movimientos
+    entre segmentos, pero no elimina la exposición a hidrocarburos ni las necesidades
+    de inversión. La condición de precio permite evaluar la resiliencia financiera
+    en un entorno definido, sin atribuir a Chevron datos de caja que no se han suministrado.
+  review_trigger: Dejar de creerla si, una vez disponibles los resultados de 2027,
+    la condición de precio se cumple y la cobertura de dividendos por flujo de caja
+    operativo después de inversión de capital es inferior a 1,0 veces.
   secondary_hypotheses:
   - H1-OPP-COMPOUNDER-CVX-0001
-  statement: Chevron generará flujo de caja libre positivo y material en 2027, aunque
-    los resultados seguirán expuestos al ciclo de hidrocarburos.
+  statement: En un entorno de Brent promedio de al menos 65 USD por barril durante
+    2027, Chevron generará caja operativa suficiente para cubrir inversión de capital
+    y dividendos con flujo de caja libre.
   status: ACTIVE
   ticker: CVX
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de CVX menos la de XLE es inferior a 5 puntos
-      porcentuales en la fecha objetivo.
+  - condition: La diferencia entre el rendimiento total de CVX y el promedio de los
+      tres comparables es inferior a 5 puntos porcentuales.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: CVX registra una rentabilidad total negativa y XLE obtiene una rentabilidad
-      total superior durante el mismo periodo.
+  - condition: No se pueden obtener precios ajustados por dividendos comparables para
+      CVX y los tres pares en las fechas de inicio y fin definidas.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de CVX menos la de XLE es inferior a 5 puntos porcentuales
-    en la fecha objetivo.
-  - CVX registra una rentabilidad total negativa y XLE obtiene una rentabilidad total
-    superior durante el mismo periodo.
+  - La diferencia entre el rendimiento total de CVX y el promedio de los tres comparables
+    es inferior a 5 puntos porcentuales.
+  - No se pueden obtener precios ajustados por dividendos comparables para CVX y los
+    tres pares en las fechas de inicio y fin definidas.
   horizon: medio
   id: H3-OPP-COMPOUNDER-CVX-0001
   opportunity_id: OPP-COMPOUNDER-CVX-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
+    deadline: '2028-01-15'
     expected: 5.0
     met: null
-    metric: Exceso de rentabilidad total de CVX frente a XLE
-    prediction: Entre el 2026-12-02 y el 2027-12-02, la rentabilidad total de CVX,
-      incluidos dividendos reinvertidos, superará la de XLE en al menos 5 puntos porcentuales.
-    unit: puntos porcentuales, mínimo
+    metric: Rendimiento total relativo de CVX frente al promedio de tres comparables
+    prediction: Desde el cierre del 2026-12-31 hasta el cierre del 2027-12-31, el
+      rendimiento total de CVX, con dividendos reinvertidos, superará en al menos
+      5 puntos porcentuales el promedio aritmético del rendimiento total de Exxon
+      Mobil, Shell y TotalEnergies, calculado en USD y con la misma ventana temporal.
+    unit: puntos porcentuales de exceso de rendimiento en 2027
   priority: important
   probability: 0.5
-  rationale: La integración puede amortiguar parcialmente el impacto de movimientos
-    adversos en un segmento, lo que podría favorecer a Chevron frente a una cesta
-    sectorial. No obstante, esa ventaja puede quedar anulada por los precios de las
-    materias primas, la valoración inicial o el desempeño de otros componentes del
-    ETF. La tesis es de rendimiento relativo y no presupone que la acción esté infravalorada.
-  review_trigger: Abandonar la hipótesis si, antes del 2027-12-02, la diferencia de
-    rentabilidad total frente a XLE cae por debajo de -5 puntos porcentuales y persiste
-    al cierre del mes calendario siguiente; evaluarla definitivamente el 2027-12-02.
+  rationale: 'La tesis no permite afirmar que CVX esté barata: la cotización disponible
+    antecede a la fecha de corte y faltan múltiplos y datos completos de balance.
+    Por tanto, la hipótesis de mercado se formula como una prueba relativa de rendimiento,
+    no como una conclusión sobre infravaloración absoluta. Una mejora operativa y
+    una caja resistente podrían favorecer el rendimiento relativo; la exposición cíclica,
+    la inversión y los riesgos regulatorios pueden actuar en contra.'
+  review_trigger: Dejar de creerla si, al 2027-09-30, el rendimiento total acumulado
+    de CVX está al menos 5 puntos porcentuales por debajo del promedio de los comparables
+    y no hay evidencia publicada de una recuperación operativa o financiera que permita
+    cerrar esa brecha antes de fin de año.
   secondary_hypotheses:
   - H1-OPP-COMPOUNDER-CVX-0001
   - H2-OPP-COMPOUNDER-CVX-0001
-  statement: Durante los próximos doce meses, la acción de Chevron ofrecerá una rentabilidad
-    total superior a la del ETF Energy Select Sector SPDR (XLE), apoyada por la resiliencia
-    relativa de su negocio integrado.
+  statement: La acción de Chevron tendrá un rendimiento total superior al promedio
+    de Exxon Mobil, Shell y TotalEnergies durante 2027 si la generación de caja y
+    la ejecución operativa respaldan la confianza del mercado en sus retornos de capital.
+  status: ACTIVE
+  ticker: CVX
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La deuda neta aumenta en más de 5.000 millones de USD entre las fechas
+      definidas.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El flujo de caja operativo de 2027 es inferior a la suma de inversión
+      de capital y dividendos pagados.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La compañía deja de reportar deuda neta o flujo de caja operativo con
+      una definición conciliable para ambos periodos.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La deuda neta aumenta en más de 5.000 millones de USD entre las fechas definidas.
+  - El flujo de caja operativo de 2027 es inferior a la suma de inversión de capital
+    y dividendos pagados.
+  - La compañía deja de reportar deuda neta o flujo de caja operativo con una definición
+    conciliable para ambos periodos.
+  horizon: medio
+  id: H4-OPP-COMPOUNDER-CVX-0001
+  opportunity_id: OPP-COMPOUNDER-CVX-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-03-31'
+    expected: 5000.0
+    met: null
+    metric: Aumento máximo de deuda neta entre cierre de 2026 y cierre de 2027
+    prediction: Entre el 2026-12-31 y el 2027-12-31, la deuda neta reportada por Chevron
+      aumentará como máximo 5.000 millones de USD, y el flujo de caja operativo de
+      2027 será igual o superior a la suma de inversión de capital y dividendos pagados,
+      excluyendo recompras de acciones.
+    unit: millones de USD
+  priority: important
+  probability: 0.5
+  rationale: La tesis señala que las necesidades de inversión pueden reducir la resiliencia
+    de caja y que no hay datos completos de balance para concluir sobre la valoración
+    o el apalancamiento. La hipótesis somete a prueba si la disciplina de capital
+    y la caja del negocio bastan para sostener inversión y dividendos sin un deterioro
+    material de la deuda neta.
+  review_trigger: Dejar de creerla si una actualización trimestral de 2027 muestra
+    que la deuda neta ya aumentó más de 5.000 millones de USD frente al cierre de
+    2026, o si la compañía revisa su plan de inversión de forma que la cobertura prevista
+    por caja operativa quede por debajo de 1,0 veces.
+  secondary_hypotheses:
+  - H2-OPP-COMPOUNDER-CVX-0001
+  statement: Chevron mantendrá una escala de inversión compatible con financiarla
+    mayoritariamente mediante caja operativa en 2027, sin recurrir a un aumento neto
+    material de deuda para cubrir inversión de capital y dividendos.
   status: ACTIVE
   ticker: CVX
   version: 1

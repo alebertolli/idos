@@ -1,198 +1,205 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total de DD supera al del S&P 500 en menos de 5 puntos
-      porcentuales durante el período.
+  - condition: El crecimiento orgánico de las ventas de 2027 es inferior al 2%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: DD obtiene un rendimiento total inferior al del S&P 500 y, al mismo
-      tiempo, no cumple H1 ni H2.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El rendimiento total de DD supera al del S&P 500 en menos de 5 puntos porcentuales
-    durante el período.
-  - DD obtiene un rendimiento total inferior al del S&P 500 y, al mismo tiempo, no
-    cumple H1 ni H2.
-  horizon: medio
-  id: H4-OPP-COMPOUNDER-DD-0001
-  opportunity_id: OPP-COMPOUNDER-DD-0001
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-11-20'
-    expected: 5.0
-    met: null
-    metric: Rendimiento total de DD menos rendimiento total del S&P 500
-    prediction: El rendimiento total de DD, incluidos dividendos y medido desde el
-      cierre del 2026-11-20 hasta el cierre del 2027-11-20, superará en al menos 5
-      puntos porcentuales el rendimiento total del S&P 500 en el mismo intervalo.
-    unit: puntos porcentuales
-  priority: informational
-  probability: 0.5
-  rationale: Una mejora verificable en crecimiento orgánico y generación de caja podría
-    reducir la incertidumbre sobre la calidad de las ganancias y favorecer una reevaluación
-    de la acción. Sin embargo, la diferencia entre cotización y objetivos de analistas
-    no demuestra infravaloración; esta hipótesis se prueba mediante rendimiento relativo,
-    no mediante esos objetivos.
-  review_trigger: Dejar de creerla al 2027-11-20 si la rentabilidad relativa acumulada
-    es inferior a 5 puntos porcentuales; antes de esa fecha, revisarla si la empresa
-    incumple de forma persistente las condiciones de crecimiento orgánico y conversión
-    de caja de H1 o H2.
-  secondary_hypotheses:
-  - H1-OPP-COMPOUNDER-DD-0001
-  - H2-OPP-COMPOUNDER-DD-0001
-  - H3-OPP-COMPOUNDER-DD-0001
-  statement: Desde el precio de cierre del 2026-11-20, la acción de DuPont obtendrá
-    un rendimiento total superior al del S&P 500 durante los siguientes doce meses,
-    si el crecimiento y la conversión de caja de la compañía se materializan.
-  status: ACTIVE
-  ticker: DD
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: Menos de dos segmentos reportables registran crecimiento orgánico positivo
-      en dos de los tres primeros trimestres de 2027.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La compañía informa contracción orgánica de ventas en la mayoría de
-      sus segmentos durante al menos dos trimestres consecutivos.
+  - condition: La compañía atribuye la mayor parte del crecimiento a precios o a un
+      repunte cíclico, sin contribución observable de volúmenes o demanda en soluciones
+      especializadas.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Menos de dos segmentos reportables registran crecimiento orgánico positivo en
-    dos de los tres primeros trimestres de 2027.
-  - La compañía informa contracción orgánica de ventas en la mayoría de sus segmentos
-    durante al menos dos trimestres consecutivos.
+  - El crecimiento orgánico de las ventas de 2027 es inferior al 2%.
+  - La compañía atribuye la mayor parte del crecimiento a precios o a un repunte cíclico,
+    sin contribución observable de volúmenes o demanda en soluciones especializadas.
   horizon: medio
   id: H1-OPP-COMPOUNDER-DD-0001
   opportunity_id: OPP-COMPOUNDER-DD-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-31'
-    expected: 2.0
+    deadline: '2028-03-31'
+    expected: 4.0
     met: null
-    metric: Número de segmentos con crecimiento orgánico positivo en al menos dos
-      de los tres primeros trimestres de 2027
-    prediction: En los informes de resultados de los tres primeros trimestres de 2027,
-      al menos dos segmentos reportables tendrán crecimiento orgánico de ventas superior
-      a 0% en al menos dos trimestres. Se utilizarán las cifras de la compañía excluyendo
-      efectos de divisas, adquisiciones y desinversiones cuando estén disponibles.
-    unit: segmentos
-  priority: important
+    metric: crecimiento interanual de ventas orgánicas en el ejercicio fiscal 2027
+    prediction: En el ejercicio fiscal 2027, las ventas orgánicas de DuPont crecerán
+      al menos un 4% interanual, excluyendo efectos de divisa y adquisiciones o desinversiones,
+      según la metodología que la compañía publique.
+    unit: '%'
+  priority: critical
   probability: 0.5
-  rationale: La exposición a aplicaciones de protección, salud y tratamiento de agua
-    podría sostener la demanda frente a una desaceleración cíclica. La información
-    disponible no confirma esa resiliencia; debe verificarse con resultados segmentados
-    y definiciones comparables de crecimiento orgánico.
-  review_trigger: Dejar de creerla si los resultados publicados hasta el 2027-09-30
-    muestran que menos de dos segmentos reportables han logrado crecimiento orgánico
-    positivo en dos trimestres, o si la compañía deja de publicar datos comparables
-    que permitan evaluar la predicción.
+  rationale: 'La diferenciación de producto y la presencia en aplicaciones especializadas
+    podrían sostener demanda y precios frente a alternativas menos diferenciadas.
+    Esta es una hipótesis por comprobar: la información suministrada no demuestra
+    que esas características ya estén generando crecimiento orgánico.'
+  review_trigger: Dejar de creerla si los resultados anuales de 2027 publicados por
+    la compañía muestran crecimiento orgánico inferior al 2%, o si dos trimestres
+    consecutivos de 2027 registran contracción orgánica.
   secondary_hypotheses: []
-  statement: 'Las actividades especializadas de DuPont mostrarán demanda resiliente:
-    al menos dos segmentos reportables registrarán crecimiento orgánico positivo de
-    ventas en dos de los tres primeros trimestres de 2027.'
+  statement: La demanda de soluciones especializadas de DuPont, incluidas las asociadas
+    con TYVEK y filtración y separación, permitirá que el crecimiento orgánico supere
+    el de una recuperación meramente cíclica.
   status: ACTIVE
   ticker: DD
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La razón entre flujo de caja libre y EBITDA ajustado acumulados en
-      los cuatro trimestres terminados el 2027-12-31 es inferior al 35%.
+  - condition: El margen EBITDA ajustado de 2027 aumenta menos de 50 puntos básicos
+      frente a 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El flujo de caja libre acumulado de ese período es negativo.
+  - condition: El margen disminuye interanualmente pese a que las ventas orgánicas
+      crecen al menos un 2%.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La razón entre flujo de caja libre y EBITDA ajustado acumulados en los cuatro
-    trimestres terminados el 2027-12-31 es inferior al 35%.
-  - El flujo de caja libre acumulado de ese período es negativo.
+  - El margen EBITDA ajustado de 2027 aumenta menos de 50 puntos básicos frente a
+    2026.
+  - El margen disminuye interanualmente pese a que las ventas orgánicas crecen al
+    menos un 2%.
   horizon: medio
   id: H2-OPP-COMPOUNDER-DD-0001
   opportunity_id: OPP-COMPOUNDER-DD-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-31'
-    expected: 50.0
+    deadline: '2028-03-31'
+    expected: 100.0
     met: null
-    metric: Flujo de caja libre acumulado dividido por EBITDA ajustado acumulado en
-      los cuatro trimestres terminados el 2027-12-31
-    prediction: Para los cuatro trimestres terminados el 2027-12-31, el flujo de caja
-      libre —flujo de caja operativo menos inversiones de capital— será al menos el
-      50% del EBITDA ajustado acumulado del mismo período, calculado con definiciones
-      consistentes de la compañía.
-    unit: porcentaje
+    metric: variación del margen EBITDA ajustado frente al ejercicio fiscal 2026
+    prediction: El margen EBITDA ajustado del ejercicio fiscal 2027 será al menos
+      100 puntos básicos superior al del ejercicio fiscal 2026, utilizando una definición
+      comparable de la compañía.
+    unit: puntos básicos
   priority: critical
   probability: 0.5
-  rationale: La diferenciación de productos no demuestra por sí sola que el crecimiento
-    genere caja sostenible. La conversión dependerá de márgenes, capital de trabajo,
-    inversiones y partidas de efectivo; la información disponible no permite establecer
-    su nivel actual.
-  review_trigger: Dejar de creerla cuando una publicación de resultados permita calcular
-    la razón acumulada de los cuatro trimestres y esta sea inferior al 35%, o cuando
-    el flujo de caja libre acumulado sea negativo.
+  rationale: Si los productos diferenciados sostienen una combinación favorable de
+    volumen, precio y mezcla, y la ejecución controla costes, el crecimiento podría
+    generar apalancamiento operativo. La tesis quedaría debilitada si los costes o
+    la presión competitiva absorben ese beneficio.
+  review_trigger: Dejar de creerla si los resultados anuales de 2027 muestran una
+    expansión inferior a 50 puntos básicos o si la compañía modifica la definición
+    de EBITDA ajustado de modo que impida una comparación verificable.
   secondary_hypotheses:
   - H1-OPP-COMPOUNDER-DD-0001
-  statement: DuPont convertirá una proporción material de sus resultados operativos
-    ajustados en flujo de caja libre durante los cuatro trimestres de 2027.
+  statement: El crecimiento de la demanda especializada se traducirá en mejora de
+    rentabilidad, y no solo en mayores ventas.
   status: ACTIVE
   ticker: DD
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total de DD queda por debajo del del índice de referencia
-      durante el período.
+  - condition: El flujo de caja libre es inferior al 40% del EBITDA ajustado de 2027.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: DD no lo supera por al menos 5 puntos porcentuales al 2027-12-31.
+  - condition: La deuda neta/EBITDA ajustado supera 3,0 veces al cierre de 2027.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La mejora aparente depende de excluir partidas recurrentes que la compañía
+      no excluía en períodos comparables.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total de DD queda por debajo del del índice de referencia durante
-    el período.
-  - DD no lo supera por al menos 5 puntos porcentuales al 2027-12-31.
+  - El flujo de caja libre es inferior al 40% del EBITDA ajustado de 2027.
+  - La deuda neta/EBITDA ajustado supera 3,0 veces al cierre de 2027.
+  - La mejora aparente depende de excluir partidas recurrentes que la compañía no
+    excluía en períodos comparables.
   horizon: medio
   id: H3-OPP-COMPOUNDER-DD-0001
   opportunity_id: OPP-COMPOUNDER-DD-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-31'
-    expected: 5.0
+    deadline: '2028-03-31'
+    expected: 50.0
     met: null
-    metric: Rendimiento total relativo de DD frente al índice de referencia
-    prediction: Entre el 2026-12-02 y el 2027-12-31, el rendimiento total de DD, incluidos
-      dividendos, superará en al menos 5 puntos porcentuales el rendimiento total
-      del índice S&P 500 Materials Select Sector Index, o de su índice sucesor equivalente
-      si deja de publicarse.
-    unit: puntos porcentuales de exceso de rendimiento
+    metric: flujo de caja libre como porcentaje del EBITDA ajustado de 2027
+    prediction: En el ejercicio fiscal 2027, el flujo de caja libre será al menos
+      el 50% del EBITDA ajustado y la deuda neta/EBITDA ajustado al cierre del ejercicio
+      no superará 2,5 veces, con definiciones comparables y conciliadas con las divulgadas
+      por DuPont.
+    unit: '%'
   priority: important
   probability: 0.5
-  rationale: Si el mercado está subestimando la resiliencia de las franquicias especializadas,
-    una evolución operativa favorable podría respaldar el rendimiento relativo. Sin
-    embargo, el consenso de analistas y la diferencia entre cotizaciones observadas
-    en fechas distintas no prueban valor intrínseco ni margen de seguridad.
-  review_trigger: Dejar de creerla al 2027-12-31 si DD no supera al índice de referencia
-    por al menos 5 puntos porcentuales; reevaluar antes si una comunicación de la
-    compañía reduce materialmente las perspectivas de los segmentos especializados.
+  rationale: Una demanda recurrente y una ejecución disciplinada pueden respaldar
+    la generación de caja; sin embargo, capital circulante, inversión, costes de reestructuración
+    y asignación de capital pueden impedir que el EBITDA se convierta en flujo de
+    caja libre. La salud del balance debe verificarse con resultados y deuda publicados.
+  review_trigger: Dejar de creerla si los resultados anuales de 2027 muestran conversión
+    de caja inferior al 40% o apalancamiento superior a 3,0 veces, o si la comparabilidad
+    de las métricas no puede verificarse con la información publicada.
   secondary_hypotheses:
   - H1-OPP-COMPOUNDER-DD-0001
   - H2-OPP-COMPOUNDER-DD-0001
-  statement: La cotización de DD tendrá un rendimiento total superior al del índice
-    sectorial de materiales del S&P 500 entre la fecha de corte y el cierre de 2027,
-    aunque esta hipótesis no presupone que la acción esté infravalorada.
+  statement: DuPont sostendrá una conversión suficiente de beneficios operativos en
+    caja, sin deteriorar materialmente su apalancamiento neto.
+  status: ACTIVE
+  ticker: DD
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La rentabilidad total de DD queda por debajo de la del S&P 500 Materials
+      durante el período.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: DD supera al índice por menos de 5 puntos porcentuales, aun cuando
+      H1 y H2 se cumplen.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La comparación no puede reproducirse con precios de cierre y dividendos
+      verificables para ambas inversiones.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La rentabilidad total de DD queda por debajo de la del S&P 500 Materials durante
+    el período.
+  - DD supera al índice por menos de 5 puntos porcentuales, aun cuando H1 y H2 se
+    cumplen.
+  - La comparación no puede reproducirse con precios de cierre y dividendos verificables
+    para ambas inversiones.
+  horizon: medio
+  id: H4-OPP-COMPOUNDER-DD-0001
+  opportunity_id: OPP-COMPOUNDER-DD-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-31'
+    expected: 10.0
+    met: null
+    metric: exceso de rentabilidad total de DD frente al S&P 500 Materials
+    prediction: Desde el cierre del 31 de diciembre de 2026 hasta el cierre del 31
+      de diciembre de 2027, la rentabilidad total de DD, incluidos dividendos, superará
+      en al menos 10 puntos porcentuales la del S&P 500 Materials en el mismo intervalo.
+    unit: puntos porcentuales
+  priority: important
+  probability: 0.5
+  rationale: La diferenciación de productos y una ejecución que mejore crecimiento,
+    márgenes y caja podrían reducir el descuento aplicado por el mercado. La comparación
+    debe hacerse con rendimientos observados y contra un índice sectorial, porque
+    los objetivos de analistas aportados pueden corresponder a fechas distintas y
+    no constituyen una valoración independiente.
+  review_trigger: Dejar de creerla al cierre del 31 de diciembre de 2027 si DD no
+    supera al índice por al menos 5 puntos porcentuales, o antes si los resultados
+    de 2027 invalidan H1 y H2.
+  secondary_hypotheses:
+  - H1-OPP-COMPOUNDER-DD-0001
+  - H2-OPP-COMPOUNDER-DD-0001
+  - H3-OPP-COMPOUNDER-DD-0001
+  statement: Si DuPont confirma crecimiento orgánico y mejora de caja, su rentabilidad
+    bursátil total superará la del índice S&P 500 Materials durante los siguientes
+    12 meses; el objetivo de analistas citado no basta por sí solo para establecer
+    que la acción esté infravalorada.
   status: ACTIVE
   ticker: DD
   version: 1
