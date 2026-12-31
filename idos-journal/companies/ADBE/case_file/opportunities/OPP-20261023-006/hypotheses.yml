@@ -1,21 +1,21 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento interanual del ARR de Digital Media al cierre del ejercicio
-      fiscal 2027 es inferior al 8%.
+  - condition: El crecimiento de ingresos de Digital Media en el ejercicio fiscal
+      2027 es inferior al 8% interanual en dólares constantes.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Adobe informa de menor demanda, retención o monetización de sus ofertas
-      de IA y esa debilidad coincide con una desaceleración del ARR de Digital Media.
+  - condition: La empresa informa una contracción interanual de los ingresos de Digital
+      Media durante dos trimestres consecutivos del ejercicio fiscal 2027.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El crecimiento interanual del ARR de Digital Media al cierre del ejercicio fiscal
-    2027 es inferior al 8%.
-  - Adobe informa de menor demanda, retención o monetización de sus ofertas de IA
-    y esa debilidad coincide con una desaceleración del ARR de Digital Media.
+  - El crecimiento de ingresos de Digital Media en el ejercicio fiscal 2027 es inferior
+    al 8% interanual en dólares constantes.
+  - La empresa informa una contracción interanual de los ingresos de Digital Media
+    durante dos trimestres consecutivos del ejercicio fiscal 2027.
   horizon: medio
   id: H1-OPP-20261023-006
   opportunity_id: OPP-20261023-006
@@ -23,95 +23,102 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2027-12-31'
-    expected: 10.0
+    expected: 8.0
     met: null
-    metric: Crecimiento interanual del ARR de Digital Media al cierre del ejercicio
-      fiscal 2027
-    prediction: En los resultados del ejercicio fiscal 2027, Adobe reportará un crecimiento
-      interanual de al menos 10% en el ARR de Digital Media al cierre del ejercicio.
-    unit: '%'
+    metric: Crecimiento interanual de ingresos de Digital Media en dólares constantes
+    prediction: En los resultados del ejercicio fiscal 2027, los ingresos de Digital
+      Media crecerán al menos un 8% interanual en dólares constantes.
+    unit: porcentaje mínimo en el ejercicio fiscal 2027
   priority: critical
   probability: 0.5
-  rationale: La integración de Firefly y funciones de IA en Creative Cloud y Acrobat
-    puede aumentar el valor percibido de las suscripciones, estimular actualizaciones
-    de planes y mejorar la retención. La hipótesis requiere que esos efectos compensen
-    la presión competitiva de Canva y Microsoft.
-  review_trigger: Dejar de creerla si Adobe informa, en dos trimestres consecutivos
-    antes del 2027-12-31, que el crecimiento del ARR de Digital Media se sitúa por
-    debajo del 8% interanual o que la adopción de IA no está contribuyendo a la monetización.
+  rationale: La integración de herramientas creativas y de productividad en flujos
+    de trabajo existentes podría sostener la retención y facilitar ventas cruzadas.
+    Es una hipótesis sobre la persistencia del ecosistema, no un hecho demostrado
+    por la información suministrada.
+  review_trigger: Dejar de creerla si los resultados de dos trimestres consecutivos
+    de 2027 muestran contracción interanual de Digital Media, o si el informe anual
+    del ejercicio fiscal 2027 confirma un crecimiento inferior al 8%.
   secondary_hypotheses: []
-  statement: La adopción de IA generativa y la capacidad de Adobe para monetizarla
-    sostendrán el crecimiento de Digital Media, sin que la competencia erosione materialmente
-    la demanda.
+  statement: Adobe mantendrá el crecimiento de su negocio creativo y empresarial durante
+    el próximo año, pese a la presión competitiva de herramientas de IA de menor coste.
   status: ACTIVE
   ticker: ADBE
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El margen de flujo de caja libre del ejercicio fiscal 2027 es inferior
-      al 35%.
+  - condition: Adobe no divulga hasta la fecha objetivo una métrica cuantitativa de
+      ingresos, ARR o ventas de créditos atribuible a IA generativa.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El margen cae por debajo del 35% durante dos ejercicios trimestrales
-      consecutivos y Adobe atribuye la caída a costes estructurales de IA, menor eficiencia
-      o presión competitiva.
+  - condition: La métrica divulgada de monetización de IA generativa es inferior al
+      3% de los ingresos de Digital Media de los últimos doce meses.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: Digital Media registra un crecimiento inferior al 6% en dólares constantes
+      durante dos trimestres consecutivos antes de la fecha objetivo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen de flujo de caja libre del ejercicio fiscal 2027 es inferior al 35%.
-  - El margen cae por debajo del 35% durante dos ejercicios trimestrales consecutivos
-    y Adobe atribuye la caída a costes estructurales de IA, menor eficiencia o presión
-    competitiva.
+  - Adobe no divulga hasta la fecha objetivo una métrica cuantitativa de ingresos,
+    ARR o ventas de créditos atribuible a IA generativa.
+  - La métrica divulgada de monetización de IA generativa es inferior al 3% de los
+    ingresos de Digital Media de los últimos doce meses.
+  - Digital Media registra un crecimiento inferior al 6% en dólares constantes durante
+    dos trimestres consecutivos antes de la fecha objetivo.
   horizon: medio
   id: H2-OPP-20261023-006
   opportunity_id: OPP-20261023-006
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-31'
-    expected: 38.0
+    deadline: '2028-06-30'
+    expected: 3.0
     met: null
-    metric: Margen de flujo de caja libre del ejercicio fiscal 2027
-    prediction: En el ejercicio fiscal 2027, el flujo de caja libre será al menos
-      el 38% de los ingresos, calculado como flujo de caja operativo menos gastos
-      de capital, dividido por ingresos.
-    unit: '%'
+    metric: Ingresos, ARR o ventas de créditos atribuibles a IA generativa como proporción
+      de ingresos de Digital Media de los últimos doce meses
+    prediction: A más tardar el 2028-06-30, Adobe habrá divulgado una métrica atribuible
+      a IA generativa —por ejemplo, ingresos, ARR o ventas de créditos— que represente
+      al menos el 3% de los ingresos de Digital Media de los últimos doce meses, sin
+      que la tasa de crecimiento de Digital Media en dólares constantes caiga por
+      debajo del 6% durante dos trimestres consecutivos.
+    unit: porcentaje mínimo
   priority: critical
   probability: 0.5
-  rationale: El modelo de suscripción y la escala de sus productos pueden sostener
-    una generación de caja sólida. La hipótesis supone que el crecimiento de costes
-    de cómputo, desarrollo y comercialización no supera las eficiencias operativas
-    y el flujo de ingresos recurrentes.
-  review_trigger: Dejar de creerla si, antes del 2027-12-31, los resultados acumulados
-    del ejercicio fiscal apuntan a un margen de flujo de caja libre inferior al 35%
-    para el año, o si Adobe reduce sus perspectivas de generación de caja por causas
-    estructurales.
+  rationale: Si las funciones de IA se incorporan a productos y flujos de trabajo
+    que clientes ya utilizan, podrían impulsar mejoras de plan, consumo de créditos
+    o ventas cruzadas. La evidencia disponible en el contexto no confirma aún la magnitud
+    de esa monetización, por lo que esta hipótesis exige señales cuantificables de
+    ingresos y retención.
+  review_trigger: Dejar de creerla si al 2028-06-30 no existe una métrica cuantitativa
+    atribuible a IA generativa que alcance el umbral indicado, o antes si Digital
+    Media crece menos del 6% durante dos trimestres consecutivos.
   secondary_hypotheses:
   - H1-OPP-20261023-006
-  statement: Adobe mantendrá una conversión elevada de ingresos en caja libre, incluso
-    mientras invierte en IA generativa y en el crecimiento de sus negocios.
+  statement: La adopción de funciones de IA generativa de Adobe se traducirá en monetización
+    observable, sin deteriorar de forma material la retención de sus suscripciones
+    creativas.
   status: ACTIVE
   ticker: ADBE
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento interanual de los ingresos de Digital Experience en
-      el ejercicio fiscal 2027 es inferior al 5%.
+  - condition: El margen de flujo de caja libre del ejercicio fiscal 2027 es inferior
+      al 30%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Adobe informa de cancelaciones, menor gasto de clientes o impacto regulatorio
-      que provoque una desaceleración sostenida del segmento.
+  - condition: El flujo de caja libre anual del ejercicio fiscal 2027 es inferior
+      al del ejercicio fiscal 2026.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El crecimiento interanual de los ingresos de Digital Experience en el ejercicio
-    fiscal 2027 es inferior al 5%.
-  - Adobe informa de cancelaciones, menor gasto de clientes o impacto regulatorio
-    que provoque una desaceleración sostenida del segmento.
+  - El margen de flujo de caja libre del ejercicio fiscal 2027 es inferior al 30%.
+  - El flujo de caja libre anual del ejercicio fiscal 2027 es inferior al del ejercicio
+    fiscal 2026.
   horizon: medio
   id: H3-OPP-20261023-006
   opportunity_id: OPP-20261023-006
@@ -119,81 +126,80 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2027-12-31'
-    expected: 8.0
+    expected: 30.0
     met: null
-    metric: Crecimiento interanual de ingresos de Digital Experience en el ejercicio
-      fiscal 2027
-    prediction: Los ingresos de Digital Experience crecerán al menos un 8% interanual
-      en el ejercicio fiscal 2027, según la cifra reportada por Adobe para ese segmento.
-    unit: '%'
+    metric: Margen de flujo de caja libre
+    prediction: En el ejercicio fiscal 2027, el margen de flujo de caja libre de Adobe
+      será al menos del 30%, calculado como flujo de caja operativo menos inversiones
+      en propiedad y equipo, dividido por ingresos.
+    unit: porcentaje mínimo de los ingresos del ejercicio fiscal 2027
   priority: important
   probability: 0.5
-  rationale: La demanda de herramientas integradas de marketing, analítica y personalización
-    puede favorecer las soluciones de Experience Cloud, especialmente si Adobe logra
-    vincularlas con sus capacidades de IA. La hipótesis depende de que los clientes
-    mantengan el gasto y de que las exigencias regulatorias no limiten de forma sustancial
-    la utilidad de los productos basados en datos.
-  review_trigger: Dejar de creerla si Adobe reporta crecimiento interanual de Digital
-    Experience inferior al 5% durante dos trimestres consecutivos antes del 2027-12-31,
-    o cuantifica un impacto regulatorio material y persistente en el segmento.
+  rationale: Un modelo basado en suscripciones podría sostener flujos de caja recurrentes;
+    sin embargo, el contexto no aporta estados financieros completos ni evidencia
+    suficiente sobre la evolución futura de márgenes. La hipótesis se comprobará mediante
+    flujo de caja libre y su conversión respecto a los ingresos.
+  review_trigger: Dejar de creerla cuando Adobe publique sus resultados anuales del
+    ejercicio fiscal 2027 si el margen de flujo de caja libre es inferior al 30% o
+    el flujo de caja libre anual cae frente al ejercicio fiscal 2026.
   secondary_hypotheses:
   - H1-OPP-20261023-006
-  statement: Experience Cloud crecerá a un ritmo suficiente para contribuir de forma
-    material al crecimiento de Adobe, pese a la competencia y a posibles restricciones
-    regulatorias sobre el uso de datos.
+  statement: Adobe conservará una elevada capacidad de generación de caja mientras
+    financia el desarrollo y la comercialización de productos con IA.
   status: ACTIVE
   ticker: ADBE
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de ADBE durante el período es igual o inferior
-      a la del Nasdaq-100.
+  - condition: La rentabilidad total acumulada de ADBE desde el cierre del 2026-12-31
+      hasta el cierre del 2028-12-31 supera a la del S&P 500 en menos de 10 puntos
+      porcentuales.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Adobe reduce sus perspectivas de crecimiento o de flujo de caja libre
-      y la acción registra una rentabilidad inferior al índice durante el período.
+  - condition: La rentabilidad total acumulada de ADBE en ese periodo es inferior
+      a la del S&P 500.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de ADBE durante el período es igual o inferior a la del
-    Nasdaq-100.
-  - Adobe reduce sus perspectivas de crecimiento o de flujo de caja libre y la acción
-    registra una rentabilidad inferior al índice durante el período.
-  horizon: medio
+  - La rentabilidad total acumulada de ADBE desde el cierre del 2026-12-31 hasta el
+    cierre del 2028-12-31 supera a la del S&P 500 en menos de 10 puntos porcentuales.
+  - La rentabilidad total acumulada de ADBE en ese periodo es inferior a la del S&P
+    500.
+  horizon: largo
   id: H4-OPP-20261023-006
   opportunity_id: OPP-20261023-006
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-11'
-    expected: 8.0
+    deadline: '2028-12-31'
+    expected: 10.0
     met: null
-    metric: Exceso de rentabilidad total de ADBE frente al Nasdaq-100 entre 2026-12-11
-      y 2027-12-11
-    prediction: Entre el 2026-12-11 y el 2027-12-11, la rentabilidad total de ADBE
-      en dólares, incluidos dividendos, superará en al menos 8 puntos porcentuales
-      la rentabilidad total del Nasdaq-100.
-    unit: puntos porcentuales
+    metric: Rentabilidad total acumulada de ADBE menos rentabilidad total acumulada
+      del S&P 500
+    prediction: Entre el cierre del 2026-12-31 y el cierre del 2028-12-31, la rentabilidad
+      total de ADBE, incluidos dividendos y ajustada por desdoblamientos, superará
+      en al menos 10 puntos porcentuales la rentabilidad total del S&P 500.
+    unit: puntos porcentuales mínimos entre 2026-12-31 y 2028-12-31
   priority: important
   probability: 0.5
-  rationale: Si los resultados confirman crecimiento resiliente y caja libre robusta,
-    el mercado podría elevar sus expectativas sobre la durabilidad de los ingresos
-    y la rentabilidad de Adobe. La hipótesis quedaría debilitada si la competencia,
-    la regulación o una adopción de IA inferior a la esperada comprimen las perspectivas
-    y la valoración.
-  review_trigger: Dejar de creerla si, al cierre del 2027-06-11, ADBE acumula una
-    rentabilidad total inferior al Nasdaq-100 en al menos 10 puntos porcentuales y
-    los resultados disponibles muestran desaceleración del ARR de Digital Media o
-    deterioro del margen de caja libre.
+  rationale: 'Si Adobe mantiene el crecimiento de su negocio y demuestra que la IA
+    aporta ingresos sin deteriorar materialmente la caja, el mercado podría reducir
+    parte de la incertidumbre sobre competencia y monetización. La valoración de partida
+    se considera indeterminada: la hipótesis no presupone un múltiplo objetivo ni
+    trata el consenso como valor intrínseco.'
+  review_trigger: Dejar de creerla al cierre del 2028-12-31 si la rentabilidad total
+    relativa de ADBE frente al S&P 500 es inferior a 10 puntos porcentuales; reconsiderarla
+    antes si Adobe revisa a la baja sus perspectivas de crecimiento o reporta deterioro
+    persistente de caja.
   secondary_hypotheses:
   - H1-OPP-20261023-006
   - H2-OPP-20261023-006
   - H3-OPP-20261023-006
-  statement: La combinación de crecimiento, generación de caja y monetización de IA
-    permitirá que la acción de Adobe supere al Nasdaq-100 en rentabilidad total durante
-    los próximos doce meses.
+  statement: La rentabilidad total de la acción de Adobe superará a la del S&P 500
+    en los próximos dos años, aunque la cotización por debajo del consenso objetivo
+    no demuestra por sí sola infravaloración.
   status: ACTIVE
   ticker: ADBE
   version: 1

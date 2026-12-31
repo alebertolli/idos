@@ -1,146 +1,111 @@
 ## 1. Visión General de la Compañía
 
-**Accenture plc (ACN)** ofrece servicios profesionales y gestionados a empresas y organismos públicos. Su actividad combina consultoría estratégica y tecnológica, diseño e integración de soluciones, ingeniería digital y operación de servicios.
+**Accenture plc (ACN)** es una compañía de servicios profesionales que presta consultoría, servicios tecnológicos y operaciones gestionadas a empresas y organismos públicos. Su oferta abarca desde la identificación de necesidades y el diseño de soluciones hasta su implementación e integración. Entre los servicios mencionados en los análisis figuran consultoría de estrategia, finanzas, riesgos y operaciones, así como servicios de inteligencia artificial, datos y analítica. [AOIF, sin fecha indicada]
 
-La cadena de valor descrita en la investigación abarca la identificación de oportunidades de transformación, el diseño de estrategias y arquitecturas, la integración tecnológica y la prestación de servicios gestionados. Las áreas de servicio mencionadas incluyen inteligencia artificial (IA), datos, nube, ciberseguridad, ingeniería digital, fabricación, cadena de suministro e infraestructura. Entre los sectores de clientes identificados figuran industria y defensa, automoción, banca, mercados de capitales, seguros y capital privado. **La información suministrada no cuantifica la distribución geográfica de ingresos ni de clientes.** (AOIF, análisis del negocio; sin fecha ni fuente primaria especificadas).
+La compañía atiende principalmente a grandes empresas y multinacionales, además de clientes del sector público. Los materiales describen una plataforma global y una oferta diversificada, pero no aportan desglose geográfico de ingresos ni de clientes. [DDD y AOIF, sin fecha indicada]
 
-Accenture opera en el sector de servicios profesionales y tecnológicos. Como compañías relacionadas del universo sectorial existente en la wiki pueden consultarse [[CRM]], [[ADBE]] y [[ADP]]; los datos disponibles no establecen que todas compitan directamente con Accenture en los mismos servicios.
+**Estado de la evidencia:** las métricas financieras y las evaluaciones de esta entrada proceden de los inputs suministrados; no se verificaron de manera independiente. Cuando un análisis identifica una fuente y una fecha, se indican explícitamente.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-### Fuentes de ingresos y drivers
+Accenture genera ingresos al asesorar a clientes, diseñar soluciones, integrarlas en sus operaciones y prestar servicios continuos. Según AOIF, los factores de demanda de la industria incluyen migración a la nube, modernización tecnológica, ciberseguridad y adopción de inteligencia artificial. [AOIF, sin fecha indicada]
 
-Los ingresos provienen de proyectos de consultoría y transformación, integración tecnológica, ingeniería y servicios gestionados. Los principales impulsores estructurales señalados son:
+La ventaja competitiva descrita se basa en la escala global, la reputación, las relaciones con grandes clientes y la experiencia en múltiples disciplinas. AOIF clasifica a Accenture como líder, pero califica su moat como **estrecho**: la posición competitiva no elimina la presión de precios ni la posibilidad de que competidores reduzcan la diferenciación. [AOIF, sin fecha indicada]
 
-- Demanda de servicios de IA y datos.
-- Migración y operación de soluciones en la nube.
-- Ciberseguridad.
-- Ingeniería digital y modernización tecnológica.
-- Transformación de operaciones, fabricación y cadenas de suministro.
-
-La demanda de estas áreas podría sostener proyectos nuevos y relaciones de largo plazo. Sin embargo, los datos suministrados no desglosan los ingresos por servicio ni permiten establecer qué proporción del crecimiento reciente procede de IA.
-
-### Ventajas competitivas
-
-La evaluación AOIF caracteriza la posición competitiva como **líder** y el moat como **amplio**. Los factores propuestos son la escala global, las relaciones de largo plazo con clientes, la experiencia sectorial y la capacidad de integrar múltiples tecnologías y servicios. Esta evaluación es una conclusión del análisis recibido; no se aportan métricas independientes de retención, cuota de mercado o concentración de clientes que permitan verificarla.
-
-El modelo integrado puede facilitar la venta cruzada y la continuidad de contratos. Esa posibilidad es una inferencia del modelo de negocio, no un resultado cuantificado en los materiales disponibles.
-
-### Dinámica competitiva
-
-La oportunidad de crecimiento depende de que la demanda de nube, ciberseguridad, datos e IA se traduzca en proyectos e ingresos incrementales. La IA también puede automatizar tareas que actualmente generan horas facturables. Por tanto, su efecto económico neto dependerá de si la nueva demanda y los servicios de mayor valor compensan la reducción de trabajo facturable y cualquier presión sobre tarifas.
+Los análisis destacan competencia en servicios de nube e IA, con AWS, Microsoft y Google citados como ejemplos, y competencia más amplia por contratos de consultoría y tecnología. Entre las compañías relacionadas de la lista sectorial están [[CRM]] y [[ADP]]; los materiales no ofrecen una comparación financiera directa con ellas.
 
 ## 3. Perfil Financiero
 
-| Métrica | Valor reportado | Fecha/base y limitaciones |
+Las cifras siguientes son datos de entrada de los análisis, no cálculos independientes. Las fuentes indicadas para las métricas financieras no vienen acompañadas de enlaces verificables en los materiales recibidos.
+
+| Métrica | Valor informado | Fuente y estado |
 |---|---:|---|
-| Crecimiento de ingresos | 6,47 % | Dato facilitado por AOIF; no se especifican período, fuente primaria ni definición de crecimiento orgánico. |
-| Margen operativo | 16,42 % | Dato facilitado por AOIF; no se especifican período ni fuente primaria. |
-| ROIC | 29,09 % | Dato facilitado por AOIF; no se especifican período, metodología ni fuente primaria. |
-| Flujo de caja libre (FCF) TTM | USD 11.620 millones | Para el período terminado el 31-ago-2026, según DDD. |
-| PER | 16,79x | Dato facilitado por AOIF; sin fecha, precio de referencia ni fuente verificable. |
-| EV/EBITDA | 10,06x | Dato facilitado por AOIF; sin fecha ni fuente verificable. |
-| FCF yield | 0 | Dato reproducido por AOIF, pero no verificable con la información suministrada y potencialmente no interpretable como una métrica económica válida. |
+| Margen operativo | 16,42% | Inferencia del DDD atribuida a StockAnalysis, 2026-08-31 |
+| Margen operativo | 16,48% | Dato de entrada utilizado por AOIF; no recalculado |
+| Flujo de caja libre (TTM) | 11,62 mil millones USD | Inferencia del DDD atribuida a StockAnalysis, 2026-08-31 |
+| Crecimiento de ingresos | 5,87% | Dato de entrada utilizado por AOIF; no recalculado |
+| Crecimiento orgánico | 6,5% TTM | Afirmación del análisis DDD; no se indica fuente primaria |
+| ROIC | 26,05% | Dato de entrada utilizado por AOIF; no recalculado |
+| PER | 16,47 | Dato de entrada utilizado por AOIF; múltiplo no verificado |
+| EV/EBITDA | 10,54 | Dato de entrada utilizado por AOIF; múltiplo no verificado |
+| Rendimiento de FCF | 0 | Dato de entrada de AOIF; no se especifica metodología ni período |
 
-AOIF califica la tendencia financiera como **estable**. La valoración depende de datos financieros facilitados sin período o fuente claramente identificados; no deben tratarse como una serie histórica confirmada. DDD califica la salud financiera como **adecuada**, basándose principalmente en el FCF TTM citado.
+AOIF califica la tendencia financiera como estable y la salud financiera como fuerte, apoyándose en los márgenes y la generación de caja informados. Sin embargo, AOIF advierte que no cuenta con cifras de flujo de caja operativo para calcular una tasa de conversión del FCF. Los inputs tampoco permiten evaluar de forma completa la estructura de capital.
 
-No se proporcionan cifras de deuda, caja, vencimientos, recompras ejecutadas ni otros elementos suficientes para describir la estructura de capital. Tampoco se incluyen datos comparables para analizar crecimiento y márgenes a lo largo del tiempo.
+| Aspecto de capital | Información disponible |
+|---|---|
+| Deuda neta | No informada |
+| Deuda/EBITDA | No informada |
+| Liquidez y vencimientos | No informados |
+| Devolución de capital | El análisis DDD describe una política estable de dividendos y recompras, pero no aporta anuncios corporativos recientes verificables |
 
 ## 4. Management y Gobierno Corporativo
 
-AOIF evalúa la calidad del management como **buena**, la asignación de capital como **neutral** y el alineamiento de insiders como **moderado**. No obstante, el propio análisis indica que no incluye datos específicos sobre remuneración, participación accionaria de insiders o recompras. DDD también señala que falta evidencia primaria suficiente sobre decisiones recientes de asignación de capital, incentivos y gobierno corporativo.
+AOIF califica la calidad del management como **buena**, la asignación de capital como creadora de valor y el alineamiento de insiders como moderado. DDD también describe una política de retorno de capital estable. Estas son evaluaciones cualitativas de los análisis recibidos, no una revisión independiente del historial de decisiones o de los incentivos. [DDD y AOIF, sin fecha indicada]
 
-No se dispone de información suministrada sobre composición, independencia, experiencia o comités del consejo de administración. Por tanto, las valoraciones de management deben considerarse preliminares y no una evaluación verificable del gobierno corporativo.
+Los materiales no incluyen información sobre composición del board, propiedad accionaria de insiders, remuneración ejecutiva, objetivos de incentivos ni cambios recientes en el equipo directivo. Por tanto, no es posible evaluar esos elementos con la evidencia disponible.
 
 ## 5. Tesis de Inversión
 
-**Tesis:** Accenture podría ser un compounder de servicios profesionales y tecnológicos si su escala, relaciones con clientes y amplitud de capacidades le permiten capturar una parte creciente de la inversión empresarial en transformación tecnológica, al tiempo que mantiene márgenes y generación de caja.
+**Caso alcista — hipótesis de inversión:** Accenture podría beneficiarse de la demanda empresarial de modernización tecnológica, nube e IA, aprovechando su escala, relaciones con grandes clientes y capacidad para combinar asesoramiento, implementación y operaciones gestionadas. La amplitud de la oferta puede facilitar proyectos de ciclo completo y contratos recurrentes. [AOIF, sin fecha indicada]
 
-### Elementos favorables
+El caso también se apoya en los márgenes operativos y el flujo de caja libre informados por DDD y en el ROIC utilizado por AOIF. Si esas cifras se confirman y se mantienen, sugerirían capacidad de generar efectivo y rentabilidad sobre el capital. **No constituyen verificación independiente de los resultados financieros.**
 
-- **Exposición a áreas de demanda tecnológica:** IA, datos, nube, ciberseguridad e ingeniería digital aparecen entre los servicios y posibles impulsores estructurales descritos en AOIF.
-- **Modelo integrado:** la combinación de consultoría, implementación y operación puede favorecer relaciones duraderas y oportunidades de venta cruzada. Es una hipótesis coherente con el modelo descrito, no un efecto cuantificado en los datos disponibles.
-- **Escala y amplitud:** AOIF identifica la escala global, la experiencia sectorial y la integración de múltiples tecnologías como componentes del moat, y clasifica a la compañía como líder.
-- **Generación de caja:** DDD reporta FCF TTM de USD 11.620 millones para el período terminado el 31-ago-2026. La información no incluye una serie histórica que permita evaluar su estabilidad.
-- **Rentabilidad reportada:** AOIF proporciona un ROIC de 29,09 % y un margen operativo de 16,42 %, aunque faltan fecha, período y fuente primaria para verificarlos.
+El catalizador de IA y transformación tecnológica depende de convertir la demanda en contratos cerrados, crecimiento orgánico y rentabilidad demostrables. DDD redujo su estimación de probabilidad de este catalizador del 35% al 30%, señalando falta de evidencia de contratos recientes. [DDD, sin fecha indicada]
 
-### Condición necesaria para validar la tesis
-
-La tesis requiere comprobar en resultados y comunicaciones corporativas que la demanda de IA y transformación tecnológica se convierte en crecimiento orgánico, ingresos incrementales y rentabilidad. También requiere que ese crecimiento compense cualquier reducción de horas facturables o presión sobre tarifas causada por automatización.
-
-DDD clasifica la oportunidad como **compounder castigado**, pero considera **incierto** que exista un error de valoración. Esa clasificación no constituye por sí misma evidencia de infravaloración.
+La clasificación de oportunidad del DDD es **quality at fair price** y su opinión de valoración es «infravalorado». AOIF, en cambio, considera insuficiente el margen de seguridad y deja la recomendación **pendiente de decisión del board**. La tesis requiere resolver esa discrepancia con datos verificados.
 
 ## 6. Riesgos y Contra-Tesis
 
-| Riesgo | Impacto / probabilidad indicados | Mecanismo |
-|---|---|---|
-| Automatización de tareas facturables por IA | Alto / media | La IA podría reducir horas facturables o presionar tarifas antes de generar suficiente demanda de nuevos servicios de mayor valor. |
-| Debilidad macroeconómica y recortes presupuestarios | Alto / media | Los clientes podrían retrasar proyectos de consultoría, transformación o tecnología. |
-| Conversión insuficiente de demanda tecnológica en ingresos | No cuantificada | El interés por IA, nube y otras áreas podría no traducirse en crecimiento orgánico o rentabilidad demostrables. |
-| Incertidumbre sobre asignación de capital y gobierno | No cuantificada | La falta de información sobre decisiones recientes, incentivos e intereses de insiders limita la evaluación de la gestión. |
+- **Menor gasto corporativo:** una desaceleración macroeconómica podría llevar a clientes a aplazar o reducir proyectos de transformación. DDD califica el impacto como alto y la probabilidad como media; AOIF identifica un riesgo similar. [DDD y AOIF, sin fecha indicada]
+- **Competencia y presión de precios:** la competencia por contratos de nube, IA, consultoría y tecnología podría limitar el crecimiento o comprimir márgenes. DDD describe alta probabilidad e impacto medio para la competencia en nube e IA; AOIF también señala presión de precios y pérdida de diferenciación. [DDD y AOIF, sin fecha indicada]
+- **Monetización incierta de IA:** el crecimiento de la demanda no garantiza adjudicaciones, reconocimiento de ingresos ni rentabilidad. La falta de evidencia de contratos cerrados fue motivo para reducir la probabilidad estimada del catalizador. [DDD, sin fecha indicada]
+- **Valoración no concluyente:** AOIF no pudo estimar responsablemente el valor intrínseco ni determinar un margen de seguridad suficiente con la información disponible. [AOIF, sin fecha indicada]
+- **Riesgo ESG y de cadena de suministro:** DDD califica el dominio como riesgo medio y señala que la empresa incorpora objetivos de sostenibilidad y ofrece consultoría ESG. No se proporcionan métricas ni detalles suficientes para evaluar el desempeño. [DDD, sin fecha indicada]
 
-### Contra-tesis
-
-Una hipótesis contraria es que el mercado esté descontando correctamente la presión competitiva y la incertidumbre sobre el efecto económico de la IA. En ese escenario, la automatización reduce el trabajo facturable más rápido de lo que aparecen nuevos proyectos rentables, mientras que una menor demanda empresarial frena consultoría y transformación.
-
-### Triggers de falsación o revisión negativa
-
-- Resultados que muestren que la adopción de IA y otras áreas tecnológicas no se traduce en crecimiento orgánico o rentabilidad.
-- Evidencia de presión persistente sobre márgenes, tarifas u horas facturables asociada a automatización.
-- Debilidad prolongada en los presupuestos de transformación de clientes.
-- Deterioro de la generación de caja frente a lo esperado; la información disponible no establece un umbral de referencia.
+**Triggers de falsación de la tesis:** deterioro sostenido del crecimiento orgánico o de las reservas; contracción de márgenes por presión salarial, mezcla de proyectos o precios; evidencia de menor gasto de clientes; y ausencia de conversión de la demanda de IA y nube en ingresos y rentabilidad. Son variables de seguimiento, no hechos observados en los materiales recibidos.
 
 ## 7. Catalizadores y Timeline
 
-Las probabilidades siguientes son estimaciones consignadas en DDD, no eventos confirmados ni probabilidades verificadas mediante fuentes primarias.
+Las probabilidades indicadas son estimaciones del DDD, no probabilidades derivadas de anuncios confirmados. Los materiales no proporcionan fechas de eventos corporativos concretos.
 
-| Catalizador | Horizonte | Probabilidad indicada | Impacto potencial | Estado y evidencia disponible |
+| Catalizador | Horizonte indicado | Probabilidad estimada | Impacto potencial | Estado y evidencia |
 |---|---|---:|---|---|
-| Conversión de la demanda de IA y transformación tecnológica en crecimiento orgánico y rentabilidad demostrables | Medio | 35 % | Alto | Catalizador vigente en DDD; confianza baja. Debe verificarse en resultados y comunicaciones corporativas. |
-| Actualización de dividendos o recompras que incremente la devolución de capital | Corto | 40 % | Medio | DDD no aporta anuncio corporativo reciente; confianza baja. |
-| Firma de contrato multianual de IA con una gran empresa tecnológica | Sin fecha específica | 35 % | No cuantificado | DDD registra una probabilidad actual de 35 %, frente a 30 % anterior. No se aporta evidencia que confirme o descarte la firma. |
-| Adquisición de una boutique de ciberseguridad con potencial de aumentar el margen operativo | Sin fecha específica | 20 % | No cuantificado | Probabilidad sin cambio en DDD. No se aporta evidencia de adquisición anunciada o completada ni de su impacto en márgenes. |
-
-No se suministra un calendario corporativo de resultados o eventos. El escenario financiero de DDD tiene fecha de referencia 02-dic-2026 y horizonte al 02-dic-2027; no implica que los catalizadores anteriores tengan fechas concretas de materialización.
+| Cierre de contratos multimillonarios de IA y nube | Medio plazo | 30% | Alto | Vigente; la estimación bajó del 35% por falta de evidencia de contratos cerrados recientes. No se identifica un contrato concreto. [DDD, sin fecha indicada] |
+| Conversión de la demanda de IA y transformación tecnológica en crecimiento orgánico y rentabilidad | Medio plazo | 30% | Alto | Depende de resultados demostrables; no se aporta una fecha de conversión. [DDD, sin fecha indicada] |
+| Incremento de dividendo o anuncio de recompra | Corto plazo | 40% | Medio | No se suministra anuncio corporativo reciente; la probabilidad se mantuvo sin cambios. [DDD, sin fecha indicada] |
 
 ## 8. Marco de Valoración
 
-La valoración debería contrastar la capacidad de generar FCF con el crecimiento orgánico, la evolución de márgenes, la intensidad de capital y los riesgos de automatización y ciclo económico. Con los datos disponibles no es posible estimar independientemente un valor intrínseco: faltan una serie financiera completa, fecha y base verificables para varios múltiplos, supuestos explícitos de crecimiento y márgenes, y datos suficientes para modelar escenarios de caja.
+La valoración debe considerarse **no resuelta**. DDD recoge un precio objetivo medio de analistas de **244,76 USD**, con un rango de **205–300 USD**, y escenarios al horizonte del **2027-12-31**: **205 USD** en el caso bajista y **300 USD** en el alcista. El análisis no proporciona la fecha de referencia del precio de mercado ni permite verificar independientemente esos objetivos. [DDD, fecha de análisis de escenarios: 2026-12-31]
 
-| Referencia | Valor | Interpretación y limitación |
-|---|---:|---|
-| Precio observado | USD 227,66 al 01-dic-2026 | Dato consignado en DDD. |
-| Objetivo medio de analistas | No disponible | DDD indica que se observó un consenso al 02-dic-2026, pero el valor está truncado en el material recibido. |
-| Rango de escenarios a 02-dic-2027 | USD 163–300 | Extremos de escenarios bear/bull de DDD, anclados a extremos observados de objetivos de analistas; no son estimaciones independientes de valor intrínseco. |
-| PER | 16,79x | Dato AOIF sin fecha, precio de referencia ni fuente verificable. |
-| EV/EBITDA | 10,06x | Dato AOIF sin fecha ni fuente verificable. |
-| FCF yield | 0 | Dato AOIF no verificable; no se emplea como base de valoración. |
+AOIF informa un PER de 16,47 y EV/EBITDA de 10,54 como datos de entrada, pero indica que no fueron verificados. No estima valor intrínseco y considera insuficiente el margen de seguridad. El rendimiento de FCF informado como cero no se puede interpretar con confianza sin conocer su definición y los datos subyacentes. [AOIF, sin fecha indicada]
 
-DDD califica la opinión de valoración como **justa** y concluye que un error de mercado es **incierto**. También indica que la cotización observada está por debajo del objetivo medio, pero el objetivo numérico no está disponible en el expediente y la diferencia no demuestra por sí sola infravaloración.
-
-Los principales supuestos que deberían someterse a sensibilidad son:
-
-1. Crecimiento orgánico de servicios de IA, nube, ciberseguridad y transformación.
-2. Capacidad de sostener o mejorar márgenes pese a la automatización y la presión sobre tarifas.
-3. Evolución del FCF y conversión de ingresos en caja.
-4. Sensibilidad de la demanda a presupuestos empresariales y condiciones macroeconómicas.
+| Elemento | Lectura |
+|---|---|
+| Enfoque posible | Contrastar múltiplos con pares y estimar valor mediante flujos de caja, una vez verificados precio, FCF, deuda neta y supuestos operativos. |
+| Escenario bajista | 205 USD al 2027-12-31; asociado en DDD a desaceleración de demanda de IA y compresión de márgenes. |
+| Escenario alcista | 300 USD al 2027-12-31; asociado a contratos de transformación digital basados en IA. |
+| Sensibilidades clave | Crecimiento orgánico, conversión de demanda de IA en ingresos, margen operativo, presión de precios, FCF y deuda neta. |
+| Conclusión | El DDD considera la acción infravalorada; AOIF no encuentra margen de seguridad suficiente. No hay base para resolver la diferencia sin datos adicionales. |
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-- ¿Qué muestran los últimos resultados y comunicaciones primarias sobre crecimiento orgánico, reservas, cartera de proyectos y márgenes?
-- ¿Qué proporción del crecimiento reciente procede de IA y cuánto corresponde a ingresos incrementales frente a servicios existentes?
-- ¿Qué evidencia existe de que los ingresos asociados a IA producen márgenes y FCF, y no solo sustituyen tareas u horas facturables?
-- ¿Cómo han evolucionado ingresos, margen operativo, ROIC y FCF en varios períodos comparables? Los valores de AOIF carecen de período y fuente especificados.
-- ¿Cuál es la deuda neta, la estructura de vencimientos y la política de asignación de capital?
-- ¿Qué remuneración e incentivos tiene la dirección, qué participación mantienen los insiders y cómo se compone el consejo?
-- ¿Se anunciaron o completaron el contrato multianual de IA o la adquisición de ciberseguridad mencionados como catalizadores? ¿Cuál sería su impacto económico?
-- ¿Cuál es el objetivo medio de analistas citado en DDD y cuál es su rango completo? El dato recibido está truncado.
-- ¿Qué base, fecha y metodología sustentan el PER, EV/EBITDA y FCF yield consignados por AOIF?
-- ¿Cómo se distribuyen los ingresos por geografía, industria, tipo de servicio y concentración de clientes?
-- ¿Qué indicadores permitirían distinguir una desaceleración temporal de un deterioro persistente de la demanda de transformación tecnológica?
+1. ¿Cuál es la deuda neta, la liquidez disponible y la relación deuda/EBITDA?
+2. ¿Cuáles son el flujo de caja operativo, el FCF calculado con una definición explícita y la conversión de FCF a beneficio?
+3. ¿Qué crecimiento orgánico, reservas y demanda reporta la compañía por industria y geografía? ¿Cómo evolucionan los márgenes?
+4. ¿Qué contratos recientes de IA, nube o transformación digital se han anunciado y qué ingresos o márgenes se espera que generen?
+5. ¿Hay anuncios oficiales de aumentos de dividendos o recompras, y qué magnitudes tienen?
+6. ¿Cuál es el historial de compensación e incentivos ejecutivos, la propiedad de insiders y la composición del board?
+7. ¿Qué evidencia cuantitativa sustenta la evaluación de sostenibilidad y los riesgos de cadena de suministro?
+8. ¿Cuál era el precio de cotización y la fecha de referencia usados para los objetivos de 205–300 USD? ¿Cómo se justifican esos escenarios?
+9. ¿Cómo se comparan valoración, crecimiento, márgenes y retorno de capital con empresas relacionadas como [[CRM]] y [[ADP]]?
+10. ¿Qué evolución de crecimiento orgánico y margen operativo invalidaría la tesis de inversión?
+
+**Decisión:** AOIF deja la recomendación pendiente de decisión del board. La evidencia disponible permite formular una tesis de calidad y crecimiento potencial, pero no confirmar la valoración ni el margen de seguridad.
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[AAPL|Apple Inc.]], [[ADBE|Adobe Inc.]], [[ADI|Analog Devices, Inc.]], [[ADP|Automatic Data Processing, Inc.]], [[ALAB|Astera Labs, Inc.]], [[AMAT|Applied Materials, Inc.]], [[AMD|Advanced Micro Devices, Inc.]], [[ARM|Arm Holdings plc]], [[ASML|ASML Holding N.V.]], [[AVGO|Broadcom Inc.]], [[BB|BlackBerry Limited]], [[CLS|Celestica Inc.]], [[CRM|Salesforce, Inc.]], [[CRWD|CrowdStrike Holdings, Inc.]], [[CSCO|Cisco Systems, Inc.]], [[DOCU|DocuSign, Inc.]], [[GRMN|Garmin Ltd.]], [[HPQ|HP Inc.]], [[MSFT|Microsoft Corporation]], [[MSI|Motorola Solutions, Inc.]], [[NVDA|NVIDIA Corporation]], [[PANW|Palo Alto Networks, Inc.]], [[SNOW|Snowflake Inc.]], [[SONY|Sony Group Corporation]], [[SWKS|Skyworks Solutions, Inc.]], [[TSM|Taiwan Semiconductor Manufacturing Company Limited]], [[TWLO|Twilio Inc.]], [[TXN|Texas Instruments Incorporated]], [[VRSN|VeriSign, Inc.]], [[XYZ|Block, Inc.]]
+- **Same Sector**: [[AAPL|Apple Inc.]], [[ADBE|Adobe Inc.]], [[ADI|Analog Devices, Inc.]], [[ADP|Automatic Data Processing, Inc.]], [[ALAB|Astera Labs, Inc.]], [[AMAT|Applied Materials, Inc.]], [[AMD|Advanced Micro Devices, Inc.]], [[ARM|Arm Holdings plc]], [[ASML|ASML Holding N.V.]], [[AVGO|Broadcom Inc.]], [[BB|BlackBerry Limited]], [[CLS|Celestica Inc.]], [[CRM|Salesforce, Inc.]], [[CRWD|CrowdStrike Holdings, Inc.]], [[CSCO|Cisco Systems, Inc.]], [[DOCU|DocuSign, Inc.]], [[GRMN|Garmin Ltd.]], [[HPQ|HP Inc.]], [[MSFT|Microsoft Corporation]], [[MSI|Motorola Solutions, Inc.]], [[NVDA|NVIDIA Corporation]], [[PAGS|PagSeguro Digital Ltd.]], [[PANW|Palo Alto Networks, Inc.]], [[SNOW|Snowflake Inc.]], [[SONY|Sony Group Corporation]], [[SWKS|Skyworks Solutions, Inc.]], [[TSM|Taiwan Semiconductor Manufacturing Company Limited]], [[TWLO|Twilio Inc.]], [[TXN|Texas Instruments Incorporated]], [[VRSN|VeriSign, Inc.]], [[XYZ|Block, Inc.]]
