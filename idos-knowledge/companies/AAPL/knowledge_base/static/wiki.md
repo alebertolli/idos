@@ -1,154 +1,119 @@
 ## 1. Visión General de la Compañía
 
-**Apple Inc. ([[AAPL]])** diseña, comercializa y mantiene un ecosistema de hardware, software y servicios. Sus productos identificados en la información disponible incluyen iPhone y Mac; también se mencionan iPad, wearables y accesorios como categorías de negocio. Sus clientes incluyen consumidores y pequeñas y medianas empresas. [[AOIF, pasos 1 y 2; DDD, resumen ejecutivo]]
+**Apple Inc. ([[AAPL]])** diseña y comercializa dispositivos, sistemas operativos y servicios digitales. Su oferta combina hardware —entre los productos identificados están iPhone, Mac, iPad y wearables— con plataformas, soporte, pagos y servicios recurrentes. La empresa atiende a consumidores y pequeñas y medianas empresas.
 
-Apple participa en mercados globales de dispositivos electrónicos, plataformas digitales y servicios. Coordina fabricación y ensamblaje mediante una cadena de suministro concentrada en Asia; los datos proporcionados señalan dependencia de China como riesgo, pero no detallan la distribución geográfica de proveedores o ventas. [[AOIF, paso 1; DDD, dominio ESG y cadena de suministro; DDD, dominio de riesgos]]
+El modelo integra diseño de productos y experiencia de usuario, gestión de marca y propiedad intelectual, abastecimiento global y fabricación mayoritariamente mediada por terceros. La investigación describe a Apple como líder en una industria tecnológica madura y competitiva.
 
-La información de investigación describe un modelo que combina ventas de dispositivos de marca propia con monetización del ecosistema mediante servicios y plataformas. El análisis incluye iCloud, Apple Music, Apple TV+ y App Store como ejemplos de servicios. [[DDD, catalizadores; AOIF, paso 1]]
-
-**Base temporal:** las cifras y escenarios citados abajo proceden de los inputs de investigación disponibles. El análisis de escenarios indica fecha de referencia **31 de diciembre de 2026** y horizonte al **31 de diciembre de 2027**. No se proporcionaron enlaces a fuentes primarias ni documentación para verificar independientemente las métricas.
+**Base de evidencia:** análisis AOIF proporcionado, sin fecha ni fuentes primarias especificadas para la descripción del negocio.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-### Drivers de ingresos
+### Drivers de ingresos identificados
 
-- Volumen, precio y mezcla de modelos de iPhone.
-- Ventas de Mac, iPad, wearables y accesorios.
-- Crecimiento y monetización de servicios, entre ellos iCloud, Apple Music, Apple TV+ y App Store. [[AOIF, paso 1; DDD, catalizadores]]
+- Volumen, mezcla de modelos y precio promedio del iPhone.
+- Ventas de Mac, iPad y wearables.
+- Monetización de servicios y suscripciones, incluidos iCloud y Apple TV+.
 
-### Posición competitiva y moat
+### Ventajas competitivas
 
-AOIF clasifica el moat como **amplio** y la posición competitiva como **líder**. La justificación proporcionada destaca el reconocimiento de marca y la integración de hardware, software y servicios, que pueden aumentar la retención y los costes de cambio. DDD también califica la calidad del negocio como excepcional. Estas calificaciones son conclusiones de los análisis recibidos, no hechos verificados de forma independiente en los inputs. [[AOIF, paso 3; DDD, dominio de calidad del negocio]]
+La investigación identifica como elementos del moat la integración de hardware, software y servicios, el reconocimiento de marca, la base instalada, los costos de cambio para algunos usuarios, la distribución propia y la escala de compra. También señala una amplia retención de clientes y un modelo diversificado, aunque no aporta métricas específicas para cuantificar esos factores.
 
-La industria se describe como competitiva y con mercados maduros, ciclos de renovación de dispositivos y presión sobre precios. La competencia se extiende a smartphones, computadoras, servicios y nuevas categorías de producto. No se incluyeron comparativas cuantitativas con competidores. [[AOIF, pasos 3 y 5]]
-
-Entre las compañías de la lista sectorial de la wiki, [[ADI]], [[AMD]], [[ARM]], [[ASML]], [[AVGO]] y [[AMAT]] pueden ser relevantes como participantes o proveedores de la cadena tecnológica, pero los inputs no especifican relaciones comerciales concretas ni permiten tratarlas como competidores directos de Apple. [[ACN]], [[ADBE]] y [[CRM]] operan en ámbitos de software o servicios tecnológicos; tampoco se proporcionó un análisis comparativo directo.
+La competencia se desarrolla en mercados expuestos a ciclos de renovación, presión sobre precios y necesidad continua de innovación. Entre las compañías del sector que podrían servir como referencias comparativas figuran [[MSFT]], [[ADBE]], [[CRM]], [[AMD]] y [[AVGO]]. La información disponible no ofrece comparaciones cuantitativas frente a ellas.
 
 ## 3. Perfil Financiero
 
-Las métricas siguientes son cifras reportadas por los inputs de investigación. No se aportaron fechas de periodo específicas para todas ellas, definiciones metodológicas ni estados financieros de respaldo.
-
-| Métrica | Dato recibido | Observación |
+| Métrica | Dato reportado | Estado y limitaciones |
 |---|---:|---|
-| Flujo de caja libre (FCF) TTM | 136,06 mil millones USD | Informado por DDD; AOIF indica que no dispone de cifras de flujo operativo, capex y FCF para calcular la conversión. |
-| Margen operativo | 33,01% | DDD y AOIF reportan el mismo valor. |
-| Crecimiento de ingresos | 15,06% TTM / 11,7% | DDD informa 15,06% TTM; AOIF reporta 11,7% sin especificar periodo. No son directamente conciliables con los datos disponibles. |
-| ROIC | 93,29% | Valor reportado por AOIF; no se incluye fórmula, periodo ni base de capital invertido. |
-| PER | 37,77 | Reportado por AOIF; fecha y metodología no indicadas. |
-| EV/EBITDA | 28,49 | Reportado por AOIF; fecha y metodología no indicadas. |
-| FCF yield | 0 | Valor conservado por AOIF, que advierte que no puede interpretarse sin metodología ni fecha. |
-| Deuda neta y cobertura | No disponible | DDD identifica estas métricas como pregunta abierta. |
+| Crecimiento de ingresos | 11,7% | AOIF lo reproduce, pero no especifica período ni fuente; no permite confirmar tendencia. |
+| CAGR de ingresos a 3 años | 7,7% | Afirmación de DDD; el ratio investigado figura como no disponible porque no se identificaron referencias explícitas a sus inputs. |
+| Margen operativo | 33,01% | Dato de AOIF sin período ni fuente especificados. |
+| ROIC | 93,29% | Dato de AOIF sin período ni fuente. AOIF advierte que podría estar elevado por la estructura de capital. |
+| Crecimiento de FCF | 37,76% en FY2026 | Reportado directamente por Stock Analysis. La investigación no aporta el cálculo ni contexto adicional. [Stock Analysis — estadísticas de AAPL](https://stockanalysis.com/stocks/AAPL/statistics/) |
+| Conversión de FCF | 102,9% | Afirmación de DDD. AOIF indica que no hay cifras de flujo operativo, capex o FCF suficientes para calcular una conversión verificable. |
+| PER | 37,41 | Dato proporcionado por AOIF; no verificado contra una cotización actual. |
+| EV/EBITDA | 28,17 | Dato proporcionado por AOIF; no verificado contra una cotización actual. |
+| Cobertura de intereses | 0; umbral de referencia 2,0 | Señal de riesgo de DDD cuya base no está documentada. Requiere validación antes de interpretarse como situación financiera confirmada. |
 
-**Lectura provisional:** DDD califica la salud financiera como fuerte y destaca el FCF y margen operativo reportados. Sin cifras verificables de deuda, efectivo, vencimientos y cobertura, no es posible completar una evaluación de balance o estructura de capital. AOIF también señala que faltan los datos necesarios para evaluar la conversión de ingresos y beneficios en FCF. [[DDD, dominios de salud financiera y calidad de evidencia; AOIF, pasos 2 y 6]]
+La tendencia financiera se clasificó como **estable** en AOIF, pero no se proporcionaron series temporales que permitan verificar esa conclusión. DDD también describe una posición de efectivo neto positiva; no se incluyen cifras de efectivo o deuda para comprobarla. No hay datos suficientes para evaluar dilución de acciones.
 
 ## 4. Management y Gobierno Corporativo
 
-La investigación evalúa la calidad de gestión como buena a excepcional. DDD atribuye a Tim Cook disciplina de asignación de capital mediante recompras, dividendos y expansión de servicios; AOIF también valora la ejecución y la asignación de capital como creadora de valor. Son valoraciones cualitativas de los inputs, sin series de retornos de capital o análisis comparativo que permitan verificarlas aquí. [[DDD, dominio de management; AOIF, paso 4]]
+AOIF califica la calidad del management como **buena**, la asignación de capital como **creadora de valor** y el alineamiento de insiders como **moderado**. La evaluación cita capacidad de ejecución, inversión sostenida en producto y ecosistema, recompras y dividendos.
 
-| Aspecto | Información disponible |
-|---|---|
-| Liderazgo | Se identifica a Tim Cook como principal referente de gestión en el análisis DDD. |
-| Asignación de capital | Se mencionan recompras, dividendos e inversión; no se incluyen importes ni rendimientos históricos. |
-| Alineamiento de insiders | AOIF lo califica como moderado, sin datos de propiedad o transacciones. |
-| Board y gobierno corporativo | No se proporcionan composición, independencia, comités, mandato ni métricas de diversidad del board. |
-| Incentivos | No hay detalles sobre remuneración, objetivos o incentivos de largo plazo. |
+No se proporcionan nombres de ejecutivos o directores, composición del board, porcentajes de propiedad de insiders, estructura de incentivos ni evidencia detallada sobre la asignación de capital. Por tanto, esas valoraciones deben considerarse preliminares y no una evaluación independiente del gobierno corporativo.
 
 ## 5. Tesis de Inversión
 
-**Caso alcista —tesis de investigación, no conclusión verificada:**
+### Caso alcista
 
-1. **Ecosistema y retención.** La integración de hardware, software y servicios puede sostener costes de cambio y fidelidad de clientes. AOIF califica el moat como amplio; DDD considera excepcional la calidad del negocio. [[AOIF, paso 3; DDD, dominio de calidad del negocio]]
-2. **Rentabilidad y generación de caja.** DDD reporta FCF TTM de 136,06 mil millones USD y margen operativo de 33,01%. AOIF reporta el mismo margen operativo y un ROIC de 93,29%, aunque faltan definiciones y respaldo para validar estos valores. [[DDD, dominio de salud financiera; AOIF, paso 2]]
-3. **Servicios como fuente adicional de crecimiento.** La tesis contempla expansión de servicios, pero el objetivo de crecimiento superior al 20% anual es un catalizador planteado por DDD, no una previsión comprobada en los datos presentados. [[DDD, catalizadores]]
-4. **Opcionalidad de nuevas categorías.** DDD plantea que una mayor adopción de Apple Vision Pro y suscripciones AR/VR podría contribuir al crecimiento. La probabilidad asignada por ese análisis es del 30%; no se incluyen datos de ventas, usuarios, ingresos actuales ni evidencia que confirme la adopción masiva. [[DDD, catalizadores y análisis del error de valoración]]
-5. **Asignación de capital.** Los análisis recibidos valoran favorablemente recompras, dividendos e inversión, aunque no ofrecen datos suficientes para cuantificar su impacto por acción. [[DDD, dominio de management; AOIF, paso 4]]
+- **Ecosistema y retención:** la integración de hardware, software y servicios, junto con la base instalada y los costos de cambio para algunos usuarios, podría facilitar ventas repetidas y monetización de servicios. Esta es una evaluación cualitativa de AOIF, sin métricas de retención adjuntas.
+- **Generación de efectivo:** DDD atribuye a Apple una conversión de FCF de 102,9% y una posición de efectivo neto positiva. Sin embargo, AOIF indica que no cuenta con datos suficientes para verificar la conversión de FCF; ambas afirmaciones requieren conciliación con estados financieros.
+- **Crecimiento y rentabilidad:** AOIF reporta crecimiento de ingresos de 11,7%, margen operativo de 33,01% y ROIC de 93,29%, pero sin período ni fuente. DDD cita un CAGR de ingresos a tres años de 7,7%, aunque el ratio investigado quedó como no disponible. No deben tratarse como una serie coherente o confirmada.
+- **Servicios y nuevos productos:** el crecimiento de suscripciones y la adopción de Apple Vision Pro se plantean como catalizadores potenciales, no como resultados demostrados.
+- **Escenario alcista:** DDD propone un precio objetivo de **USD 425** al 31 de diciembre de 2026, con horizonte al 31 de diciembre de 2027. Supone un CAGR de ingresos de 7% y márgenes brutos de 49%. Es un escenario hipotético; no se proporcionan las fuentes de los supuestos.
 
-DDD clasifica la oportunidad como **quality at fair price** y califica la acción como infravalorada. AOIF, en cambio, considera insuficiente el margen de seguridad y señala que no puede estimar responsablemente el valor intrínseco con los datos disponibles. Esta divergencia debe mantenerse abierta hasta validar precio, métricas y supuestos. [[DDD, clasificación y opinión de valoración; AOIF, paso 6]]
+DDD asigna un score general de 80 y clasifica la oportunidad como “Multibagger”. Esa clasificación depende de datos y supuestos cuya trazabilidad es incompleta, por lo que no constituye evidencia independiente de potencial de rentabilidad.
 
 ## 6. Riesgos y Contra-Tesis
 
-### Riesgos identificados
+### Riesgos principales
 
-| Riesgo | Impacto / probabilidad reportados | Posible efecto |
-|---|---|---|
-| Dependencia de la cadena de suministro en China | Alto / media | Interrupciones de fabricación, costes adicionales o dificultades de suministro. |
-| Regulación de privacidad y antimonopolio en EE. UU. y la UE | Alto; probabilidad no especificada | Cambios operativos o restricciones a determinadas prácticas y servicios. |
-| Dependencia de iPhone y ciclos de renovación | Alto / media | Sensibilidad de ingresos a la demanda de dispositivos premium y al momento de renovación. |
-| Presión competitiva | Impacto medio / probabilidad alta en AOIF | Presión sobre precios, cuota o crecimiento en dispositivos, servicios y nuevas categorías. |
-| Adopción lenta de Vision Pro y AR/VR | Escenario adverso contemplado por DDD | Menor contribución de una oportunidad cuyo potencial todavía no está demostrado en los inputs. |
+- **Dependencia del iPhone:** exposición a ciclos de renovación, competencia y cambios en preferencias de los consumidores; AOIF lo clasifica con impacto alto y probabilidad media.
+- **Competencia y cambios tecnológicos:** presión en hardware, servicios digitales e inteligencia artificial; impacto alto y probabilidad media según AOIF. La evolución del sector puede compararse con [[MSFT]], [[AMD]] y [[AVGO]], sin que el material aporte datos comparativos.
+- **Regulación:** restricciones antimonopolio que limiten la App Store aparecen como falsador en DDD.
+- **Cadena de suministro:** una disrupción prolongada de semiconductores también se identifica como falsador. Es un riesgo sectorial compartido con compañías como [[ASML]], [[AMAT]] y [[ADI]], aunque el material no cuantifica la exposición de Apple.
+- **Presión sobre márgenes:** competencia y costos de componentes podrían reducir los márgenes brutos.
+- **Datos financieros incompletos:** la cobertura de intereses de 0 reportada por DDD contradice la caracterización cualitativa de liquidez y requiere verificación. La falta de datos de dilución impide evaluar el riesgo de emisión de acciones.
 
-[[DDD, dominios ESG y riesgos; AOIF, paso 5; DDD, análisis de escenarios]]
+### Escenario bajista y falsadores
 
-### Contra-tesis
+DDD propone un escenario bajista de **USD 250** al 31 de diciembre de 2027, basado en CAGR de ingresos de 2% y margen bruto de 44%. Es una estimación hipotética sin fuentes citadas para el precio objetivo.
 
-La tesis podría ser demasiado optimista si el crecimiento de servicios se desacelera, la demanda de hardware se debilita o la concentración de proveedores genera interrupciones. También existe incertidumbre de valoración: las métricas reportadas por AOIF sugieren múltiplos elevados, pero carecen de fecha y método; el mismo análisis considera insuficiente el margen de seguridad. La falta de datos de deuda, conversión de caja y composición de ingresos limita la evaluación de resiliencia. [[AOIF, pasos 2, 5 y 6; DDD, preguntas abiertas]]
+Los escenarios de DDD incluyen estos indicadores de invalidación:
 
-### Triggers de falsación que conviene vigilar
+- Para el escenario bajista: ingresos trimestrales superiores a 5% interanual o márgenes brutos sostenidos por encima de 47%.
+- Para el escenario alcista: caída de ingresos superior a 5% interanual o márgenes brutos por debajo de 45%.
 
-- Desaceleración persistente de ingresos o deterioro de la mezcla entre hardware y servicios.
-- Debilitamiento de ventas, precio medio o ciclos de renovación del iPhone.
-- Menor crecimiento de servicios que el supuesto de la tesis, verificando primero la definición y el periodo de comparación.
-- Evidencia de que la adopción de Vision Pro no genera demanda o ingresos recurrentes relevantes.
-- Deterioro del margen operativo o del FCF frente a una base financiera validada.
-- Aumento del riesgo de suministro, medidas regulatorias materiales o pérdida de competitividad.
-
-Estos son criterios de seguimiento derivados de la tesis; los inputs no aportan umbrales cuantitativos para declararlos activados.
+Estos umbrales deben interpretarse como condiciones del modelo proporcionado, no como umbrales empresariales verificados.
 
 ## 7. Catalizadores y Timeline
 
-Las fechas exactas de eventos no se especifican. Los horizontes son los asignados por DDD; las probabilidades representan estimaciones de ese análisis, no probabilidades verificadas.
-
-| Catalizador | Horizonte indicado | Probabilidad / impacto | Evidencia y seguimiento |
+| Catalizador | Fecha esperada | Impacto potencial | Estado de evidencia |
 |---|---|---|---|
-| Adopción de Apple Vision Pro y posibles ingresos recurrentes por contenido o suscripciones AR/VR | Medio plazo | 30%; impacto alto; confianza media | DDD lo mantiene vigente. Verificar ventas, base de usuarios y contribución a ingresos; no se proporcionan datos actuales de esas variables. |
-| Crecimiento sostenido de servicios superior al 20% anual | Largo plazo | 45%; impacto medio; confianza alta | DDD lo mantiene vigente. La tasa superior al 20% es el supuesto del catalizador, no un resultado demostrado por los inputs. |
+| Crecimiento de servicios y suscripciones, incluidos iCloud y Apple TV+ | Sin fecha especificada | Podría ampliar la monetización recurrente y diversificar ingresos | Hipótesis de DDD; no se aportan métricas o calendario. |
+| Adopción de Apple Vision Pro y expansión de realidad aumentada | Sin fecha especificada | Podría abrir una fuente adicional de crecimiento si la adopción resulta significativa | Hipótesis de DDD; no se incluyen datos de ventas o adopción. |
+| Seguimiento de ingresos y márgenes brutos | Trimestral; fechas no especificadas | Permite evaluar los supuestos de los escenarios y la evolución competitiva | DDD propone umbrales de falsación, pero no aporta calendario de publicaciones. |
 
-[[DDD, dominio de catalizadores y comparativa de catalizadores]]
-
-Los escenarios DDD usan el **31 de diciembre de 2026** como fecha de referencia y el **31 de diciembre de 2027** como horizonte, pero no especifican eventos concretos asociados a esas fechas. [[DDD, análisis de escenarios]]
+El horizonte de los escenarios financieros es el **31 de diciembre de 2027**, con fecha de análisis **31 de diciembre de 2026**.
 
 ## 8. Marco de Valoración
 
-### Datos y limitaciones disponibles
+AOIF señala que el valor intrínseco no puede estimarse responsablemente con la información disponible: faltan precio y fecha de mercado verificables, FCF actual, supuestos de crecimiento y tasa de descuento. También indica que el margen de seguridad es insuficiente y que el FCF yield no es calculable.
 
-DDD informa un precio de mercado de **339,02 USD** y un objetivo promedio de analistas de **350,33 USD**, con rango de **250–425 USD**. No se incluye fecha de cotización, metodología del consenso ni lista de analistas. AOIF reporta PER de **37,77**, EV/EBITDA de **28,49** y FCF yield de **0**, pero advierte que este último carece de metodología y fecha. Por tanto, estas cifras no bastan para validar valor intrínseco ni margen de seguridad. [[DDD, análisis del error de valoración; AOIF, paso 6]]
+DDD presenta un valor objetivo medio de **USD 350,33**, en un rango de **USD 250–425**, frente a un precio actual de **USD 335,90**. Estos valores se reproducen como datos del input, pero no se aporta una fuente ni una metodología que permita validarlos. La fecha de análisis indicada para el escenario es el 31 de diciembre de 2026.
 
-### Escenarios recibidos
-
-| Escenario | Precio objetivo | Racional resumido |
+| Escenario DDD | Precio objetivo | Supuestos principales |
 |---|---:|---|
-| Bajista | 250 USD | Retraso en la adopción de Vision Pro, crecimiento de servicios del 10% anual y entorno macroeconómico adverso. |
-| Alcista | 425 USD | Adopción rápida de Vision Pro, crecimiento de servicios superior al 20% anual y desempeño favorable de la compañía. |
+| Bajista | USD 250 | CAGR de ingresos de 2%; margen bruto de 44%. |
+| Alcista | USD 425 | CAGR de ingresos de 7%; margen bruto de 49%. |
 
-Los racionales son supuestos de escenario de DDD, no previsiones verificadas. AOIF no completó sus escenarios financieros. [[DDD, análisis de escenarios; AOIF, paso 7]]
-
-### Enfoque apropiado y sensibilidad
-
-Un análisis responsable debería combinar flujos de caja descontados con valoración por múltiplos, respaldados por estados financieros y supuestos explícitos. La sensibilidad debería incluir, como mínimo:
-
-- crecimiento de ingresos y margen por hardware y servicios;
-- márgenes operativos, impuestos, inversión y conversión a FCF;
-- tasa de descuento y crecimiento terminal;
-- deuda neta, efectivo y dilución o reducción de acciones;
-- escenarios de adopción de Vision Pro y de crecimiento de servicios.
-
-Sin esos datos, no corresponde producir una estimación propia de valor intrínseco. La conclusión de DDD de infravaloración y la evaluación de AOIF de margen de seguridad insuficiente deben tratarse como opiniones distintas y pendientes de reconciliación.
+DDD afirma que el mercado podría subestimar la capacidad de mantener márgenes brutos superiores al 48% y generar FCF creciente. La propia evidencia disponible no permite verificar esa hipótesis. Para una valoración más sólida se requieren FCF normalizado, proyecciones explícitas, tasa de descuento, evolución de acciones diluidas y datos de mercado fechados. Los múltiplos PER de 37,41 y EV/EBITDA de 28,17 son referencias aportadas, no una valoración independiente.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. **Balance y cobertura:** ¿Cuál es la deuda neta, el efectivo disponible, el calendario de vencimientos y la cobertura de intereses? DDD identifica esta información como pendiente.
-2. **Calidad de las métricas financieras:** ¿Qué periodos y definiciones respaldan el FCF TTM de 136,06 mil millones USD, el ROIC de 93,29%, el margen operativo del 33,01% y los múltiplos reportados?
-3. **Diferencia en crecimiento:** ¿A qué periodo y definición corresponden el crecimiento de ingresos de 15,06% TTM de DDD y el 11,7% de AOIF?
-4. **Conversión de caja:** ¿Cuáles son el flujo operativo, capex y FCF por periodo, y cómo se reconcilian con el FCF TTM citado por DDD?
-5. **Servicios:** ¿Cuál es el crecimiento histórico por servicio y qué evidencia respalda el supuesto de crecimiento superior al 20% anual?
-6. **Vision Pro y AR/VR:** ¿Cuál es el pronóstico detallado de ingresos para los próximos tres años, y qué métricas de ventas, usuarios y recurrencia sustentan el catalizador?
-7. **Valoración:** ¿Cuál era la fecha del precio de 339,02 USD, del consenso de 350,33 USD y de los múltiplos de AOIF? ¿Qué supuestos sustentan el rango de objetivos?
-8. **Riesgo de suministro:** ¿Qué proporción de fabricación o componentes depende de China y qué medidas de diversificación existen?
-9. **Regulación:** ¿Qué procedimientos o cambios regulatorios concretos sustentan la evaluación de riesgo en EE. UU. y la UE?
-10. **Gobierno corporativo:** ¿Quiénes integran el board, qué independencia tienen y cómo se estructuran remuneración, propiedad insider e incentivos?
-11. **Composición del crecimiento:** ¿Cómo evolucionan ventas, mezcla y ciclos de renovación de iPhone, Mac, iPad y wearables frente a los servicios?
+1. ¿Cuál es la fuente, fecha y período de los datos de crecimiento de ingresos de 11,7%, margen operativo de 33,01% y ROIC de 93,29%?
+2. ¿Cómo se reconcilian el CAGR de ingresos de 7,7% citado por DDD, el crecimiento de 11,7% de AOIF y el estado “no disponible” del ratio de CAGR?
+3. ¿Cuál es el cálculo y período de la conversión de FCF de 102,9%? ¿Cómo se reconcilia con la falta de datos de flujo operativo y capex señalada por AOIF?
+4. ¿Qué métrica origina la cobertura de intereses de 0 y qué fuente respalda ese dato?
+5. ¿Cuál es la posición neta de efectivo y deuda, y cómo ha evolucionado?
+6. ¿Qué porcentaje de ingresos y beneficios proviene del iPhone frente a servicios, Mac, iPad y wearables?
+7. ¿Qué evidencia cuantitativa respalda la retención de clientes, los costos de cambio y la amplitud del moat?
+8. ¿Qué datos de adopción, ventas y margen están disponibles para Apple Vision Pro y los servicios de suscripción?
+9. ¿Cuál es la dilución neta de acciones y cómo se comparan recompras y emisión de acciones?
+10. ¿Qué metodología, supuestos y fecha de mercado sustentan el rango de valoración de USD 250–425 y el objetivo medio de USD 350,33?
+11. ¿Cómo se compone el board y qué información verificable existe sobre incentivos, propiedad de insiders y supervisión de riesgos?
 
-[[AOIF, puntos de monitoreo y pasos 2, 4, 6 y 7; DDD, calidad de evidencia, preguntas abiertas y catalizadores]]
+**Fuentes disponibles en los inputs:** AOIF, sin fecha ni referencias primarias detalladas; DDD, con análisis de escenarios fechado al 31 de diciembre de 2026; y [Stock Analysis — estadísticas de AAPL](https://stockanalysis.com/stocks/AAPL/statistics/), citado por DDD para el crecimiento de FCF reportado.
 
 ---
 

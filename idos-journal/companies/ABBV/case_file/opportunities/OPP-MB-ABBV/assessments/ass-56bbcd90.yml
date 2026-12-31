@@ -1,0 +1,28 @@
+confidence: LOW
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación requerida; evidencia fundamental incompleta'
+- 'Market error: No se valida un error de valoración. Los extremos de analistas sirven
+  únicamente como anclas observadas para escenarios, no como valor intrínseco.'
+- 'Thesis: AbbVie presenta ingresos y FCF positivos en los períodos reportados, junto
+  con una cartera de terapias descrita en el resumen financiero. Sin evidencia suficiente
+  sobre crecimiento por producto, venci'
+generated_at: '2026-12-31T15:36:47.261065-03:00'
+id: ass-56bbcd90
+recommendation: REVIEW
+risks:
+- observacion: El paquete reporta deuda total de USD 81,317 millones y efectivo e
+    inversiones de USD 10,774 millones al 2026-09-30; el current ratio reportado es
+    0.87x en ese período. No se pudo validar un ratio net debt/EBITDA con una URL
+    autorizada.
+  riesgo: Apalancamiento y liquidez
+- observacion: El FCF reportado fue USD 18,872 millones TTM al 2026-09-30; la serie
+    proporcionada registra variaciones negativas para FY 2023, FY 2024, FY 2025 y
+    TTM, sin que esto por sí solo establezca causa o tendencia futura.
+  riesgo: Trayectoria de FCF
+- observacion: El resumen enumera productos, pero no ofrece ventas por producto, concentración,
+    vencimientos, competencia ni datos de penetración; la exposición no puede cuantificarse.
+  riesgo: Dependencia de productos y erosión competitiva
+score: 45
+status: COMPLETED
+version: '3.0'
