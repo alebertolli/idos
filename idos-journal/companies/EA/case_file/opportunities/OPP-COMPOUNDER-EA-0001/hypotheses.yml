@@ -1,68 +1,23 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Dos o más de los cuatro trimestres comparables registran net bookings
-      inferiores al 90% interanual.
+  - condition: Las reservas netas del ejercicio fiscal 2027 crecen menos de un 5%
+      frente al ejercicio fiscal 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La empresa atribuye una parte sustancial de la debilidad a menor participación
-      o monetización de servicios recurrentes, no solo al calendario de lanzamientos.
+  - condition: EA reduce su previsión de reservas netas para el ejercicio fiscal 2027
+      por debajo de ese umbral y no la recupera antes de publicar los resultados anuales.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Dos o más de los cuatro trimestres comparables registran net bookings inferiores
-    al 90% interanual.
-  - La empresa atribuye una parte sustancial de la debilidad a menor participación
-    o monetización de servicios recurrentes, no solo al calendario de lanzamientos.
+  - Las reservas netas del ejercicio fiscal 2027 crecen menos de un 5% frente al ejercicio
+    fiscal 2026.
+  - EA reduce su previsión de reservas netas para el ejercicio fiscal 2027 por debajo
+    de ese umbral y no la recupera antes de publicar los resultados anuales.
   horizon: medio
   id: H1-OPP-COMPOUNDER-EA-0001
-  opportunity_id: OPP-COMPOUNDER-EA-0001
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-12-02'
-    expected: 3.0
-    met: null
-    metric: Trimestres con net bookings iguales o superiores al 90% interanual
-    prediction: En al menos tres de los cuatro próximos trimestres reportados hasta
-      2027-12-02, los net bookings trimestrales publicados por EA serán iguales o
-      superiores al 90% de los del trimestre comparable del año anterior.
-    unit: de los próximos 4 trimestres reportados
-  priority: critical
-  probability: 0.5
-  rationale: 'Las franquicias establecidas y los servicios asociados pueden generar
-    compras y participación recurrentes, reduciendo la dependencia de un único lanzamiento.
-    Esta es una hipótesis causal, no un hecho demostrado por los datos aportados:
-    faltan cifras actuales de retención, usuarios y net bookings por título.'
-  review_trigger: Dejar de creerla si, antes de 2027-12-02, dos trimestres comparables
-    consecutivos muestran una caída interanual de net bookings superior al 10% y la
-    dirección señala deterioro de la actividad recurrente como causa.
-  secondary_hypotheses: []
-  statement: 'La monetización recurrente de las franquicias deportivas y otros servicios
-    de EA sostendrá la actividad entre lanzamientos: los net bookings trimestrales
-    no mostrarán una caída interanual superior al 10% en al menos tres de los próximos
-    cuatro trimestres reportados.'
-  status: ACTIVE
-  ticker: EA
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: Los net bookings de FY2027 crecen menos del 5% frente a FY2026.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Los resultados de FY2027 muestran una contracción interanual de net
-      bookings.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - Los net bookings de FY2027 crecen menos del 5% frente a FY2026.
-  - Los resultados de FY2027 muestran una contracción interanual de net bookings.
-  horizon: medio
-  id: H2-OPP-COMPOUNDER-EA-0001
   opportunity_id: OPP-COMPOUNDER-EA-0001
   parent_id: ''
   predictions:
@@ -70,75 +25,124 @@ hypotheses:
     deadline: '2027-06-30'
     expected: 5.0
     met: null
-    metric: Crecimiento interanual de net bookings de FY2027
-    prediction: Los net bookings del ejercicio fiscal 2027 serán al menos un 5% superiores
-      a los del ejercicio fiscal 2026, según los resultados anuales publicados antes
-      del 2027-06-30.
-    unit: porcentaje mínimo
+    metric: Crecimiento interanual de reservas netas del ejercicio fiscal 2027
+    prediction: Las reservas netas (net bookings) del ejercicio fiscal 2027 serán
+      al menos un 5% superiores a las del ejercicio fiscal 2026, según los resultados
+      anuales publicados por EA.
+    unit: porcentaje
   priority: critical
   probability: 0.5
-  rationale: Una cartera de franquicias reconocidas y la monetización posterior al
-    lanzamiento pueden sostener las reservas netas. Sin embargo, el contexto no proporciona
-    cifras base, previsiones de la empresa ni desglose por título; el umbral es una
-    predicción contrastable, no una estimación de consenso.
-  review_trigger: Dejar de creerla cuando EA publique los resultados de FY2027 si
-    el crecimiento interanual de net bookings es inferior al 5%, o antes si la empresa
-    revisa su previsión anual por debajo de ese umbral.
-  secondary_hypotheses:
-  - H1-OPP-COMPOUNDER-EA-0001
-  statement: La actividad combinada de lanzamientos y servicios recurrentes permitirá
-    que los net bookings del ejercicio fiscal 2027 superen los del ejercicio fiscal
-    2026.
+  rationale: La tesis favorable atribuye valor a la actividad y monetización persistentes
+    de franquicias establecidas. Si esas fuentes de gasto compensan la volatilidad
+    de los lanzamientos, las reservas anuales deberían crecer. La información disponible
+    no cuantifica retención ni gasto por jugador, por lo que las reservas son una
+    prueba agregada, no una confirmación directa de esos mecanismos.
+  review_trigger: Dejar de creerla si EA comunica una previsión de reservas netas
+    para el ejercicio fiscal 2027 inferior al nivel del ejercicio fiscal 2026, o si
+    los resultados anuales publicados antes del 2027-06-30 muestran crecimiento inferior
+    al 5%.
+  secondary_hypotheses: []
+  statement: Las franquicias y servicios asociados de EA sostendrán el crecimiento
+    de las reservas durante el ejercicio fiscal 2027, pese a la dependencia de lanzamientos
+    y a los cambios en las preferencias de los jugadores.
   status: ACTIVE
   ticker: EA
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de EA no supera la del S&P 500 por al menos 5
-      puntos porcentuales al cierre del horizonte.
+  - condition: El beneficio neto atribuible del ejercicio fiscal 2027 es positivo
+      y el flujo de caja operativo dividido por ese beneficio es inferior a 0,9 veces.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: EA queda por detrás del S&P 500 durante el periodo y sus resultados
-      publicados no confirman crecimiento de net bookings.
+  - condition: EA registra flujo de caja operativo negativo en el ejercicio fiscal
+      2027.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de EA no supera la del S&P 500 por al menos 5 puntos porcentuales
-    al cierre del horizonte.
-  - EA queda por detrás del S&P 500 durante el periodo y sus resultados publicados
-    no confirman crecimiento de net bookings.
+  - El beneficio neto atribuible del ejercicio fiscal 2027 es positivo y el flujo
+    de caja operativo dividido por ese beneficio es inferior a 0,9 veces.
+  - EA registra flujo de caja operativo negativo en el ejercicio fiscal 2027.
+  horizon: medio
+  id: H2-OPP-COMPOUNDER-EA-0001
+  opportunity_id: OPP-COMPOUNDER-EA-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-06-30'
+    expected: 0.9
+    met: null
+    metric: Flujo de caja operativo / beneficio neto atribuible
+    prediction: Para el ejercicio fiscal 2027, el flujo de caja operativo dividido
+      por el beneficio neto atribuible será de al menos 0,9 veces, siempre que el
+      beneficio neto atribuible sea positivo.
+    unit: veces
+  priority: important
+  probability: 0.5
+  rationale: La tesis señala que los datos financieros aportados son compatibles con
+    generación de caja, pero advierte que su período y cobertura son limitados. Comprobar
+    la conversión de beneficios en efectivo con cifras de un ejercicio completo permite
+    evaluar esa señal sin asumir que los datos parciales demuestran durabilidad.
+  review_trigger: Dejar de creerla cuando los resultados anuales del ejercicio fiscal
+    2027 muestren flujo de caja operativo negativo o una conversión inferior a 0,9
+    veces con beneficio neto atribuible positivo; si el beneficio es cero o negativo,
+    revisar la hipótesis mediante el flujo de caja operativo y sus componentes, sin
+    aplicar el cociente.
+  secondary_hypotheses: []
+  statement: EA convertirá sus beneficios contables en efectivo operativo durante
+    el ejercicio fiscal 2027, lo que respaldaría la calidad financiera de la tesis
+    de crecimiento.
+  status: ACTIVE
+  ticker: EA
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La rentabilidad total de la acción de EA durante el período definido
+      es inferior al 10%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La acción obtiene una rentabilidad total negativa en ese período.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La rentabilidad total de la acción de EA durante el período definido es inferior
+    al 10%.
+  - La acción obtiene una rentabilidad total negativa en ese período.
   horizon: medio
   id: H3-OPP-COMPOUNDER-EA-0001
   opportunity_id: OPP-COMPOUNDER-EA-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
-    expected: 5.0
+    deadline: '2027-12-31'
+    expected: 10.0
     met: null
-    metric: Rentabilidad total de EA menos rentabilidad total del S&P 500
-    prediction: Entre 2026-12-02 y 2027-12-02, la rentabilidad total de EA, incluidos
-      dividendos, superará en al menos 5 puntos porcentuales la rentabilidad total
-      del S&P 500.
-    unit: puntos porcentuales
+    metric: Rentabilidad total de la acción de EA, con dividendos reinvertidos
+    prediction: La rentabilidad total de la acción de EA entre el cierre del 2026-12-31
+      y el cierre del 2027-12-31 será igual o superior al 10%, incluidos los dividendos
+      reinvertidos.
+    unit: porcentaje
   priority: important
   probability: 0.5
-  rationale: La generación recurrente de caja y la resiliencia de marcas reconocidas
-    podrían respaldar una revaloración relativa. No hay datos suficientes en el contexto
-    para establecer que EA esté infravalorada ni para calcular valor intrínseco; por
-    ello, esta hipótesis solo plantea una prueba de rendimiento relativo, no afirma
-    que el precio actual sea incorrecto.
-  review_trigger: Dejar de creerla al 2027-12-02 si la ventaja de rentabilidad total
-    frente al S&P 500 es inferior a 5 puntos porcentuales; reconsiderarla antes si
-    se produce una revisión material a la baja de la previsión de net bookings.
+  rationale: 'La cotización suministrada corresponde a agosto y el consenso citado
+    a diciembre; por tanto, no permite concluir que EA esté barata ni que el mercado
+    se equivoque. Esta hipótesis plantea una prueba futura de la valoración: una revalorización
+    con dividendos requeriría que los resultados y las expectativas actualizadas sostuvieran
+    la confianza de los inversores, no solo que franquicias conocidas sigan siendo
+    valiosas.'
+  review_trigger: Dejar de creerla el 2027-12-31 si la rentabilidad total desde el
+    cierre del 2026-12-31 es inferior al 10%; reconsiderarla antes si EA reduce sustancialmente
+    sus previsiones de reservas o de flujo de caja y la valoración deja de estar respaldada
+    por sus resultados.
   secondary_hypotheses:
   - H1-OPP-COMPOUNDER-EA-0001
   - H2-OPP-COMPOUNDER-EA-0001
-  statement: Si el mercado acaba reconociendo la persistencia de la monetización de
-    sus franquicias, EA obtendrá una rentabilidad total superior a la del S&P 500
-    durante los próximos doce meses.
+  statement: La acción de EA ofrecerá una rentabilidad total positiva y de al menos
+    un 10% durante los doce meses posteriores al 2026-12-31, si la ejecución operativa
+    y la generación de caja respaldan las expectativas implícitas del mercado.
   status: ACTIVE
   ticker: EA
   version: 1

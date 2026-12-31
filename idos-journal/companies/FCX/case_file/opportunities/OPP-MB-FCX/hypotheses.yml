@@ -1,147 +1,193 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: La producción de cobre reportada para 2027 será igual o inferior a
-      la de 2026.
+  - condition: La producción minera de cobre de 2027 aumenta menos de un 5% frente
+      a 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La empresa no divulgará una cifra anual comparable para alguno de los
-      dos años antes de la fecha objetivo.
+  - condition: El aumento reportado proviene principalmente de compras de concentrado
+      a terceros y no de mayor producción propia.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La producción de cobre reportada para 2027 será igual o inferior a la de 2026.
-  - La empresa no divulgará una cifra anual comparable para alguno de los dos años
-    antes de la fecha objetivo.
+  - La producción minera de cobre de 2027 aumenta menos de un 5% frente a 2026.
+  - El aumento reportado proviene principalmente de compras de concentrado a terceros
+    y no de mayor producción propia.
   horizon: medio
   id: H1-OPP-MB-FCX
   opportunity_id: OPP-MB-FCX
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 3.0
+    deadline: '2028-02-15'
+    expected: 5.0
     met: null
-    metric: Variación interanual de la producción anual de cobre
-    prediction: En los resultados anuales de 2027, FCX reportará una producción de
-      cobre al menos un 3% superior a la reportada para 2026, medida en toneladas
-      métricas de cobre producido.
+    metric: crecimiento de producción minera propia de cobre frente a 2026
+    prediction: La producción minera de cobre reportada para el ejercicio 2027 será
+      al menos un 5% superior a la de 2026, según las cifras anuales de producción
+      de FCX.
     unit: porcentaje
   priority: important
   probability: 0.5
-  rationale: La tesis depende de que la cartera minera convierta sus activos e inversiones
-    en producción rentable. El contexto disponible no aporta datos de producción,
-    proyectos ni costos para confirmar esa capacidad; por ello, el crecimiento interanual
-    debe comprobarse directamente en los resultados publicados por la empresa.
-  review_trigger: Dejar de creerla si los resultados anuales de 2027 muestran que
-    la producción de cobre no supera en al menos un 3% la de 2026, o si una actualización
-    operativa de FCX antes de la fecha objetivo anuncia una reducción de producción
-    que haga improbable alcanzar ese umbral.
+  rationale: Una mayor producción propia puede elevar los ingresos y distribuir los
+    costos fijos entre más unidades. La tesis de inversión depende de que los activos
+    mineros conviertan la expansión del negocio en resultados sostenibles, pero la
+    información disponible no desglosa el desempeño por volumen, por lo que esta hipótesis
+    requiere confirmación directa en los reportes operativos.
+  review_trigger: Dejar de creerla si FCX comunica una interrupción operativa o una
+    revisión de guía que haga improbable el aumento del 5%, o si los resultados anuales
+    de 2027 muestran un crecimiento inferior a ese umbral.
   secondary_hypotheses: []
-  statement: FCX aumentará su producción anual de cobre en 2027 frente a 2026, señal
-    de que sus activos pueden sostener o ampliar el volumen producido.
+  statement: La producción minera de cobre de FCX crecerá al menos un 5% en 2027 frente
+    a 2026, sin que el crecimiento dependa exclusivamente de compras de concentrado
+    a terceros.
   status: ACTIVE
   ticker: FCX
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El FCF acumulado de 2027, calculado como flujo de caja operativo menos
-      inversiones de capital, será cero o negativo.
+  - condition: El FCF TTM reportado al 2027-12-31 es inferior a USD 2.000 millones.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Las divulgaciones de FCX no permitirán calcular una cifra anual comparable
-      de flujo de caja operativo e inversiones de capital.
+  - condition: El margen FCF TTM es inferior al 7,0% de los ingresos TTM.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El cumplimiento depende de una reducción no recurrente de inversión
+      que FCX identifique como temporal.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El FCF acumulado de 2027, calculado como flujo de caja operativo menos inversiones
-    de capital, será cero o negativo.
-  - Las divulgaciones de FCX no permitirán calcular una cifra anual comparable de
-    flujo de caja operativo e inversiones de capital.
+  - El FCF TTM reportado al 2027-12-31 es inferior a USD 2.000 millones.
+  - El margen FCF TTM es inferior al 7,0% de los ingresos TTM.
+  - El cumplimiento depende de una reducción no recurrente de inversión que FCX identifique
+    como temporal.
   horizon: medio
   id: H2-OPP-MB-FCX
   opportunity_id: OPP-MB-FCX
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 0.0
+    deadline: '2028-02-15'
+    expected: 2000.0
     met: null
-    metric: FCF acumulado de los cuatro trimestres de 2027
-    prediction: La suma del flujo de caja operativo menos las inversiones de capital
-      reportadas para los cuatro trimestres de 2027 será superior a cero.
-    unit: USD; valor estrictamente superior a cero
+    metric: FCF TTM
+    prediction: Al 2027-12-31, el FCF de los últimos doce meses será de al menos USD
+      2.000 millones y su margen sobre ingresos TTM será de al menos 7,0%.
+    unit: millones de USD
   priority: critical
   probability: 0.5
-  rationale: 'La variabilidad observada en el FCF anual cuestiona que la continuidad
-    de caja esté asegurada. La producción por sí sola no valida la tesis: también
-    importan los costos, las inversiones y la caja operativa. Un FCF positivo durante
-    el año completo sería una prueba observable de conversión neta de caja, aunque
-    no demostraría por sí solo retornos incrementales atractivos sobre el capital.'
-  review_trigger: Dejar de creerla cuando FCX publique resultados suficientes para
-    calcular el FCF de 2027 y la cifra sea igual o inferior a cero; si los datos no
-    se publican antes del 2028-03-31, considerar la hipótesis no confirmada.
+  rationale: El FCF TTM era de USD 1.976 millones y el margen bruto TTM de 38,86%
+    al 2026-09-30. Si FCX sostiene una parte sustancial de ese margen y convierte
+    los ingresos en caja después de inversiones, puede financiar crecimiento y fortalecer
+    el balance. La evidencia disponible no permite atribuir el FCF a precios, volúmenes,
+    costos o inversiones, por lo que la conversión efectiva debe verificarse.
+  review_trigger: Dejar de creerla si dos trimestres consecutivos muestran FCF TTM
+    inferior a USD 2.000 millones y la dirección no atribuye la brecha a un desfase
+    temporal identificable, o si la guía de inversión hace improbable alcanzar el
+    objetivo al cierre de 2027.
   secondary_hypotheses:
   - H1-OPP-MB-FCX
-  statement: FCX generará flujo de caja libre acumulado positivo durante los cuatro
-    trimestres de 2027, mostrando que puede convertir sus operaciones en caja a lo
-    largo de un ciclo anual.
+  statement: FCX mantendrá una generación de flujo de caja libre superior a la observada
+    en el TTM terminado el 2026-09-30, respaldada por márgenes que no se deterioren
+    significativamente.
   status: ACTIVE
   ticker: FCX
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total de FCX supera al de XME o queda menos de 5 puntos
-      porcentuales por debajo en el período definido.
+  - condition: El margen bruto TTM al 2027-12-31 es inferior al 35,0%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: No se pueden obtener precios ajustados por distribuciones para ambos
-      instrumentos en las fechas de inicio y término.
+  - condition: El margen bruto cae por debajo del 35,0% durante dos trimestres consecutivos
+      y la dirección no identifica un factor temporal con reversión verificable.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total de FCX supera al de XME o queda menos de 5 puntos porcentuales
-    por debajo en el período definido.
-  - No se pueden obtener precios ajustados por distribuciones para ambos instrumentos
-    en las fechas de inicio y término.
+  - El margen bruto TTM al 2027-12-31 es inferior al 35,0%.
+  - El margen bruto cae por debajo del 35,0% durante dos trimestres consecutivos y
+    la dirección no identifica un factor temporal con reversión verificable.
   horizon: medio
   id: H3-OPP-MB-FCX
   opportunity_id: OPP-MB-FCX
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
-    expected: -5.0
+    deadline: '2028-02-15'
+    expected: 35.0
     met: null
-    metric: Rendimiento total de FCX menos rendimiento total de XME
-    prediction: Entre el 2026-12-02 y el 2027-12-02, el rendimiento total de FCX,
-      incluidos dividendos, será al menos 5 puntos porcentuales inferior al rendimiento
-      total del ETF SPDR S&P Metals & Mining (XME), medido en dólares estadounidenses.
-    unit: puntos porcentuales o menos
+    metric: margen bruto TTM
+    prediction: El margen bruto TTM reportado al 2027-12-31 será de al menos 35,0%.
+    unit: porcentaje
+  priority: important
+  probability: 0.5
+  rationale: El margen bruto TTM de 38,86% ofrece una base observable, aunque no identifica
+    cuánto corresponde a precios, volúmenes o costos. Si el margen se mantiene, la
+    generación de caja puede resistir variaciones moderadas del negocio; si cae de
+    forma persistente, la resiliencia de la tesis queda cuestionada.
+  review_trigger: Dejar de creerla al observar dos trimestres consecutivos con margen
+    bruto inferior al 35,0%, o inmediatamente si FCX reduce su guía por costos estructuralmente
+    mayores o menor rendimiento de sus activos.
+  secondary_hypotheses:
+  - H1-OPP-MB-FCX
+  statement: El margen bruto de FCX se mantendrá en niveles compatibles con una conversión
+    sostenible de ingresos en caja, en lugar de revertir de forma marcada desde el
+    nivel observado al 2026-09-30.
+  status: ACTIVE
+  ticker: FCX
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El rendimiento total acumulado de FCX queda por debajo del de XME en
+      10 puntos porcentuales o más.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: FCX no supera a XME en rendimiento total acumulado al cierre del horizonte.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El rendimiento total acumulado de FCX queda por debajo del de XME en 10 puntos
+    porcentuales o más.
+  - FCX no supera a XME en rendimiento total acumulado al cierre del horizonte.
+  horizon: largo
+  id: H4-OPP-MB-FCX
+  opportunity_id: OPP-MB-FCX
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-12-31'
+    expected: 10.0
+    met: null
+    metric: rendimiento total acumulado de FCX menos rendimiento total de XME
+    prediction: Entre el cierre del 2026-12-31 y el cierre del 2028-12-31, el rendimiento
+      total de FCX, incluidos dividendos, superará en al menos 10 puntos porcentuales
+      el rendimiento total del ETF SPDR S&P Metals & Mining (XME).
+    unit: puntos porcentuales
   priority: informational
   probability: 0.5
-  rationale: El contexto señala que el precio podría incorporar continuidad de resultados
-    que no está respaldada por los datos aportados, mientras el FCF anual ha sido
-    variable. Si esa expectativa no se valida con resultados, la incertidumbre sobre
-    la conversión de inversión en caja puede limitar el rendimiento relativo de la
-    acción. Esta hipótesis es de mercado y no implica que la acción deba caer en términos
-    absolutos.
-  review_trigger: Dejar de creerla el 2027-12-02 si la diferencia de rendimiento total
-    de FCX frente a XME es superior a -5 puntos porcentuales; revisar la hipótesis
-    antes si FCX publica resultados que validen de forma sostenida la conversión de
-    caja y la valoración reacciona en consecuencia.
+  rationale: Una generación de caja persistente puede reducir la percepción de riesgo
+    y respaldar la valoración de largo plazo. Sin embargo, el resultado depende también
+    de expectativas ya incorporadas en el precio, del ciclo de materias primas y de
+    la evolución del sector; por ello, la comparación con un índice sectorial hace
+    la predicción contrastable sin asumir un precio objetivo no sustentado por los
+    datos disponibles.
+  review_trigger: Dejar de creerla si, al cierre de 2027-12-31, FCX acumula un rendimiento
+    total inferior al de XME en al menos 10 puntos porcentuales y no hay evidencia
+    de mejora en FCF o márgenes que permita una recuperación antes del objetivo.
   secondary_hypotheses:
   - H2-OPP-MB-FCX
-  statement: Durante los doce meses posteriores al corte, FCX tendrá un rendimiento
-    total inferior al de un ETF diversificado de materiales básicos, consistente con
-    que el mercado exija evidencia de caja sostenible antes de sostener una prima
-    de valoración.
+  - H3-OPP-MB-FCX
+  statement: Si FCX sostiene su generación de caja, la acción ofrecerá un rendimiento
+    total superior al de un índice comparable de materiales mineros durante los dos
+    años siguientes al corte de investigación.
   status: ACTIVE
   ticker: FCX
   version: 1

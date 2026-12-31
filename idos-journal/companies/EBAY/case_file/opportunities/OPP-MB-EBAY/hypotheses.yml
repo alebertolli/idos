@@ -1,207 +1,190 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de eBay no supera a la de XLY en al menos 10
-      puntos porcentuales al cierre del periodo.
+  - condition: El crecimiento interanual de ingresos para los cuatro trimestres de
+      2027 es inferior a 3%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La acción de eBay obtiene una rentabilidad total inferior a la de XLY
-      durante el periodo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El desempeño relativo positivo depende de una expansión de múltiplo
-      sin crecimiento verificable de ingresos o FCF.
+  - condition: La compañía reporta contracción de ingresos en dos trimestres consecutivos
+      de 2027.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de eBay no supera a la de XLY en al menos 10 puntos porcentuales
-    al cierre del periodo.
-  - La acción de eBay obtiene una rentabilidad total inferior a la de XLY durante
-    el periodo.
-  - El desempeño relativo positivo depende de una expansión de múltiplo sin crecimiento
-    verificable de ingresos o FCF.
-  horizon: largo
-  id: H4-OPP-MB-EBAY
-  opportunity_id: OPP-MB-EBAY
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-11-21'
-    expected: 10.0
-    met: null
-    metric: Rentabilidad total relativa de EBAY frente a XLY
-    prediction: La rentabilidad total de la acción de eBay, incluidos dividendos y
-      reinversión, superará en al menos 10 puntos porcentuales la rentabilidad total
-      de XLY entre el cierre del 2026-11-21 y el cierre del 2028-11-21.
-    unit: puntos porcentuales de exceso de rentabilidad
-  priority: important
-  probability: 0.5
-  rationale: El crecimiento de ingresos y caja puede mejorar la percepción de durabilidad
-    del negocio y respaldar una valoración más favorable. Sin embargo, la cotización
-    y el consenso actuales no prueban que el mercado infravalore eBay; por ello, esta
-    hipótesis se juzga por rendimiento relativo observable, no por una afirmación
-    de infravaloración.
-  review_trigger: Dejar de creerla antes de la fecha objetivo si, al 2027-11-21, eBay
-    ha quedado al menos 10 puntos porcentuales por detrás de XLY y los datos financieros
-    disponibles también incumplen las hipótesis de crecimiento de ingresos o FCF;
-    la evaluación final se hará el 2028-11-21.
-  secondary_hypotheses:
-  - H1-OPP-MB-EBAY
-  - H2-OPP-MB-EBAY
-  - H3-OPP-MB-EBAY
-  statement: Si eBay sostiene crecimiento del marketplace y de su FCF, su acción ofrecerá
-    una rentabilidad total superior a la del ETF de consumo discrecional de Estados
-    Unidos durante los próximos dos años.
-  status: ACTIVE
-  ticker: EBAY
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El crecimiento interanual del GMV en moneda constante es inferior al
-      3% en dos o más de esos tres trimestres.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: eBay deja de divulgar datos comparables de GMV y no proporciona una
-      métrica equivalente que permita verificar la predicción.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El crecimiento interanual del GMV en moneda constante es inferior al 3% en dos
-    o más de esos tres trimestres.
-  - eBay deja de divulgar datos comparables de GMV y no proporciona una métrica equivalente
-    que permita verificar la predicción.
+  - El crecimiento interanual de ingresos para los cuatro trimestres de 2027 es inferior
+    a 3%.
+  - La compañía reporta contracción de ingresos en dos trimestres consecutivos de
+    2027.
   horizon: medio
   id: H1-OPP-MB-EBAY
   opportunity_id: OPP-MB-EBAY
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-15'
+    deadline: '2028-03-31'
     expected: 3.0
     met: null
-    metric: Crecimiento interanual del GMV en moneda constante
-    prediction: En al menos dos de los tres trimestres terminados entre 2027-03-31
-      y 2027-09-30, el GMV crecerá al menos un 3% interanual en moneda constante,
-      según resultados publicados por eBay.
-    unit: porcentaje mínimo en al menos 2 de 3 trimestres
+    metric: Crecimiento interanual de ingresos acumulados de cuatro trimestres en
+      2027
+    prediction: Los ingresos de los cuatro trimestres de 2027 superarán en al menos
+      3% los ingresos de los cuatro trimestres de 2026, usando las cifras reportadas
+      por eBay y excluyendo cambios de perímetro si la compañía los identifica por
+      separado.
+    unit: '%'
   priority: critical
   probability: 0.5
-  rationale: Un marketplace que conecta compradores y vendedores en varios países
-    y canales puede sostener su actividad si conserva suficiente oferta y demanda.
-    La información disponible confirma la presencia del marketplace, pero no demuestra
-    crecimiento; esta hipótesis pone a prueba esa posibilidad sin asumirla como un
-    hecho.
-  review_trigger: Dejar de creerla si los resultados publicados hasta 2027-11-15 muestran
-    crecimiento inferior al 3% en moneda constante en al menos dos de los tres trimestres
-    evaluados.
+  rationale: La compañía reportó ingresos TTM de USD 12.394 millones al 2026-09-30,
+    pero la información disponible no confirma una trayectoria de crecimiento a tres
+    años. La hipótesis pone a prueba si la actividad del marketplace y la monetización
+    pueden producir crecimiento en los próximos doce meses.
+  review_trigger: Dejar de creerla si los resultados publicados para el segundo trimestre
+    de 2027 muestran ingresos interanuales en descenso y la dirección reduce su perspectiva
+    de ingresos para el año.
   secondary_hypotheses: []
-  statement: eBay mantendrá crecimiento positivo de la actividad del marketplace,
-    medido por el valor bruto de mercancía (GMV), durante los próximos trimestres.
+  statement: eBay sostendrá crecimiento de ingresos durante 2027, señal de que el
+    marketplace puede expandirse sin depender únicamente de mantener su escala actual.
   status: ACTIVE
   ticker: EBAY
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El FCF TTM al 2027-12-31 es igual o inferior a cero.
+  - condition: El margen bruto cae por debajo de 70% en dos trimestres de 2027.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El FCF TTM al 2027-12-31 representa menos del 90% del FCF TTM de los
-      doce meses terminados en 2026-12-03.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La comparación no puede reconciliarse por cambios en la definición
-      contable de FCF y eBay no publica una conciliación suficiente.
+  - condition: El margen bruto del cuarto trimestre de 2027 es inferior a 70%.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El FCF TTM al 2027-12-31 es igual o inferior a cero.
-  - El FCF TTM al 2027-12-31 representa menos del 90% del FCF TTM de los doce meses
-    terminados en 2026-12-03.
-  - La comparación no puede reconciliarse por cambios en la definición contable de
-    FCF y eBay no publica una conciliación suficiente.
+  - El margen bruto cae por debajo de 70% en dos trimestres de 2027.
+  - El margen bruto del cuarto trimestre de 2027 es inferior a 70%.
   horizon: medio
   id: H2-OPP-MB-EBAY
   opportunity_id: OPP-MB-EBAY
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-15'
-    expected: 90.0
+    deadline: '2028-03-31'
+    expected: 70.0
     met: null
-    metric: FCF TTM al cierre de 2027 como proporción del FCF TTM de referencia al
-      2026-12-03
-    prediction: El FCF TTM informado al 2027-12-31 será positivo y equivaldrá al menos
-      al 90% del FCF TTM de los doce meses terminados en la fecha de corte, calculado
-      con la misma definición de FCF y en dólares nominales.
-    unit: porcentaje mínimo, con FCF positivo
-  priority: critical
+    metric: Margen bruto trimestral
+    prediction: El margen bruto de cada trimestre de 2027 será igual o superior a
+      70%, calculado como utilidad bruta dividida por ingresos reportados.
+    unit: '%'
+  priority: important
   probability: 0.5
-  rationale: La evidencia disponible señala FCF TTM positivo, pero no permite concluir
-    si es sostenible. La hipótesis evalúa esa persistencia comparando periodos TTM
-    de forma relativa, sin suponer una cifra base no proporcionada.
-  review_trigger: Dejar de creerla cuando eBay publique resultados anuales que permitan
-    calcular el FCF TTM al 2027-12-31 y este incumpla cualquiera de los umbrales;
-    si no se divulgan datos comparables, suspender la hipótesis.
-  secondary_hypotheses: []
-  statement: eBay conservará su capacidad de generar flujo de caja libre (FCF) positivo
-    sin una contracción material respecto al nivel TTM existente en la fecha de corte.
+  rationale: El margen bruto TTM era de 72,17% al 2026-09-30. Mantenerlo cerca de
+    ese nivel sería compatible con una plataforma que monetiza su escala sin sufrir
+    una presión importante de costos directos; una caída persistente sería una señal
+    contraria.
+  review_trigger: Dejar de creerla cuando un reporte trimestral de 2027 muestre margen
+    bruto inferior a 70% y la compañía atribuya la caída a costos recurrentes del
+    marketplace, no a un efecto temporal claramente cuantificado.
+  secondary_hypotheses:
+  - H1-OPP-MB-EBAY
+  statement: eBay conservará la mayor parte de su margen bruto actual durante 2027,
+    sin que el crecimiento o las inversiones del marketplace exijan un deterioro material
+    de la economía del negocio.
   status: ACTIVE
   ticker: EBAY
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La diferencia entre el rendimiento total de EBAY y el del S&P 500 es
-      inferior a 5 puntos porcentuales en el periodo indicado.
+  - condition: El margen de flujo de caja libre acumulado para los cuatro trimestres
+      de 2027 es inferior a 15%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: No se dispone de precios ajustados y datos de dividendos comparables
-      para calcular ambos rendimientos.
+  - condition: Dos trimestres consecutivos de 2027 registran flujo de caja libre negativo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La diferencia entre el rendimiento total de EBAY y el del S&P 500 es inferior
-    a 5 puntos porcentuales en el periodo indicado.
-  - No se dispone de precios ajustados y datos de dividendos comparables para calcular
-    ambos rendimientos.
-  horizon: largo
+  - El margen de flujo de caja libre acumulado para los cuatro trimestres de 2027
+    es inferior a 15%.
+  - Dos trimestres consecutivos de 2027 registran flujo de caja libre negativo.
+  horizon: medio
   id: H3-OPP-MB-EBAY
   opportunity_id: OPP-MB-EBAY
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-12-03'
-    expected: 5.0
+    deadline: '2028-03-31'
+    expected: 15.0
     met: null
-    metric: Rendimiento total de EBAY menos rendimiento total del S&P 500
-    prediction: Entre el cierre del mercado del 2026-12-03 y el cierre del 2028-12-01,
-      el rendimiento total de EBAY, incluidos dividendos reinvertidos, superará en
-      al menos 5 puntos porcentuales al rendimiento total del S&P 500 en dólares estadounidenses.
-    unit: puntos porcentuales mínimos
-  priority: important
+    metric: Flujo de caja libre como porcentaje de ingresos, últimos cuatro trimestres
+      de 2027
+    prediction: El flujo de caja libre acumulado de los cuatro trimestres de 2027
+      representará al menos 15% de los ingresos acumulados de esos mismos trimestres,
+      usando la definición de flujo de caja libre publicada por la compañía.
+    unit: '%'
+  priority: critical
   probability: 0.5
-  rationale: Si eBay sostiene la actividad del marketplace y la generación de caja,
-    esos resultados podrían respaldar el rendimiento de la acción. Sin datos de valoración,
-    crecimiento estructural ni expectativas del mercado en la información disponible,
-    esta es una hipótesis de rendimiento relativo comprobable, no una afirmación de
-    infravaloración.
-  review_trigger: Dejar de creerla el 2028-12-03 si la diferencia de rendimiento total
-    es inferior a 5 puntos porcentuales; no interpretar un resultado positivo como
-    prueba de infravaloración sin análisis adicional de valoración.
+  rationale: La información disponible no incluye flujo de caja libre ni retornos
+    sobre capital, por lo que la capacidad de convertir ingresos en caja aún debe
+    comprobarse. La caja libre relativa a ingresos permite evaluar esa conversión
+    con una medida observable y comparable entre trimestres.
+  review_trigger: Dejar de creerla si, al publicarse los resultados del segundo trimestre
+    de 2027, el margen de flujo de caja libre de los últimos doce meses es inferior
+    a 15% y la dirección no identifica una causa temporal cuantificada.
   secondary_hypotheses:
   - H1-OPP-MB-EBAY
-  - H2-OPP-MB-EBAY
+  statement: eBay mantendrá una generación de caja libre suficiente respecto de sus
+    ingresos durante 2027, lo que indicaría que el crecimiento no requiere una carga
+    desproporcionada de capital.
+  status: ACTIVE
+  ticker: EBAY
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El rendimiento total de eBay no supera el del S&P 500 en al menos 5
+      puntos porcentuales durante el periodo definido.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El rendimiento total de eBay es inferior al del S&P 500 y, al mismo
+      tiempo, los ingresos de 2027 crecen menos de 3% interanual.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El rendimiento total de eBay no supera el del S&P 500 en al menos 5 puntos porcentuales
+    durante el periodo definido.
+  - El rendimiento total de eBay es inferior al del S&P 500 y, al mismo tiempo, los
+    ingresos de 2027 crecen menos de 3% interanual.
+  horizon: corto
+  id: H4-OPP-MB-EBAY
+  opportunity_id: OPP-MB-EBAY
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-31'
+    expected: 5.0
+    met: null
+    metric: Rendimiento total relativo de eBay frente al S&P 500
+    prediction: El rendimiento total de la acción de eBay entre el cierre del 2026-12-31
+      y el cierre del 2027-12-31, incluidos dividendos reinvertidos, superará en al
+      menos 5 puntos porcentuales el rendimiento total del S&P 500 durante el mismo
+      periodo.
+    unit: puntos porcentuales
+  priority: informational
+  probability: 0.5
+  rationale: El contexto no aporta precio, valoración actual, consenso ni estimaciones
+    de mercado direccionable; por ello no permite fundamentar un objetivo de precio
+    o múltiplo. Una comparación de rendimiento total con un índice amplio ofrece una
+    prueba observable de si la evolución operativa basta para generar desempeño relativo
+    favorable.
+  review_trigger: Dejar de creerla al cierre del 2027-06-30 si eBay acumula un rendimiento
+    total inferior al del S&P 500 en al menos 10 puntos porcentuales y la compañía
+    reduce su perspectiva de ingresos o de caja para 2027.
+  secondary_hypotheses:
+  - H1-OPP-MB-EBAY
+  - H3-OPP-MB-EBAY
   statement: La acción de eBay ofrecerá un rendimiento total superior al del S&P 500
-    durante los próximos dos años.
+    durante 2027 si la compañía demuestra crecimiento de ingresos y conserva una sólida
+    conversión de caja.
   status: ACTIVE
   ticker: EBAY
   version: 1

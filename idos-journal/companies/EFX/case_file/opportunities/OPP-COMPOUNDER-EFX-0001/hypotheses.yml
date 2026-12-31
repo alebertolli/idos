@@ -1,21 +1,21 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento interanual de ingresos reportados en el ejercicio fiscal
-      2027 es inferior al 6%.
+  - condition: El crecimiento orgánico reportado para el ejercicio fiscal 2027 es
+      inferior a 7%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La empresa informa una contracción anual de ingresos en dos trimestres
-      consecutivos de 2027.
+  - condition: La compañía no proporciona información suficiente para distinguir crecimiento
+      orgánico de efectos de tipo de cambio o adquisiciones.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El crecimiento interanual de ingresos reportados en el ejercicio fiscal 2027 es
-    inferior al 6%.
-  - La empresa informa una contracción anual de ingresos en dos trimestres consecutivos
-    de 2027.
+  - El crecimiento orgánico reportado para el ejercicio fiscal 2027 es inferior a
+    7%.
+  - La compañía no proporciona información suficiente para distinguir crecimiento
+    orgánico de efectos de tipo de cambio o adquisiciones.
   horizon: medio
   id: H1-OPP-COMPOUNDER-EFX-0001
   opportunity_id: OPP-COMPOUNDER-EFX-0001
@@ -23,44 +23,45 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-03-31'
-    expected: 6.0
+    expected: 7.0
     met: null
-    metric: crecimiento de ingresos reportados del ejercicio fiscal 2027 frente al
-      ejercicio fiscal 2026
-    prediction: En el ejercicio fiscal 2027, los ingresos reportados crecerán al menos
-      6% frente al ejercicio fiscal 2026, según los estados financieros anuales publicados
-      a más tardar en esta fecha.
-    unit: porcentaje mínimo
+    metric: Crecimiento orgánico de ingresos del ejercicio fiscal 2027
+    prediction: En los resultados del ejercicio fiscal 2027, publicados a más tardar
+      el 2028-03-31, Equifax reportará crecimiento de ingresos orgánicos de al menos
+      7% frente al ejercicio fiscal 2026, excluyendo efectos de tipo de cambio y adquisiciones
+      cuando la compañía los desglose.
+    unit: porcentaje interanual mínimo
   priority: critical
   probability: 0.5
-  rationale: La utilidad de los datos y plataformas integradas puede sostener la demanda
-    de clientes incluso cuando se modera la actividad crediticia. Sin embargo, la
-    información disponible no demuestra la tendencia reciente ni permite separar el
-    crecimiento estructural del efecto de los ciclos de crédito, vivienda y empleo.
-  review_trigger: Dejar de creerla si la publicación de resultados del ejercicio fiscal
-    2027 muestra crecimiento de ingresos inferior al 6%, o antes si la empresa anuncia
-    una reducción de su previsión anual por deterioro persistente de la demanda.
+  rationale: La monetización de datos y plataformas puede sostener la demanda de clientes
+    de distintos sectores, aunque el expediente no aporta resultados por segmento
+    ni evidencia suficiente para confirmar la resiliencia del crecimiento.
+  review_trigger: Dejar de creerla si los resultados del ejercicio fiscal 2027, o
+    una revisión de resultados publicada antes del 2028-03-31, muestran crecimiento
+    orgánico inferior a 7%.
   secondary_hypotheses: []
-  statement: Equifax mantendrá crecimiento de ingresos durante 2027, apoyado por la
-    demanda de verificación de ingresos y empleo y por sus datos crediticios.
+  statement: Equifax mantendrá crecimiento orgánico de ingresos durante el ejercicio
+    fiscal 2027, pese a la exposición de su negocio a los ciclos de crédito e hipotecas.
   status: ACTIVE
   ticker: EFX
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La razón entre flujo de caja libre e ingreso neto de los doce meses
-      terminados el 31 de diciembre de 2027 es inferior al 80%.
+  - condition: La razón entre FCF y beneficio neto GAAP del ejercicio fiscal 2027
+      es inferior a 0,80.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El flujo de caja libre de 2027 es negativo.
+  - condition: La conciliación de caja revela partidas extraordinarias que expliquen
+      la mayor parte del FCF y que no se repitan razonablemente.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La razón entre flujo de caja libre e ingreso neto de los doce meses terminados
-    el 31 de diciembre de 2027 es inferior al 80%.
-  - El flujo de caja libre de 2027 es negativo.
+  - La razón entre FCF y beneficio neto GAAP del ejercicio fiscal 2027 es inferior
+    a 0,80.
+  - La conciliación de caja revela partidas extraordinarias que expliquen la mayor
+    parte del FCF y que no se repitan razonablemente.
   horizon: medio
   id: H2-OPP-COMPOUNDER-EFX-0001
   opportunity_id: OPP-COMPOUNDER-EFX-0001
@@ -68,29 +69,25 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-03-31'
-    expected: 80.0
+    expected: 0.8
     met: null
-    metric: flujo de caja libre dividido por ingreso neto, doce meses terminados el
-      31 de diciembre de 2027
-    prediction: Para los doce meses terminados el 31 de diciembre de 2027, el flujo
-      de caja libre será al menos el 80% del ingreso neto atribuible a Equifax. Se
-      calculará como flujo de caja operativo menos inversiones en propiedad, planta
-      y equipo, dividido por ingreso neto.
-    unit: porcentaje mínimo
-  priority: important
+    metric: FCF dividido por beneficio neto GAAP del ejercicio fiscal 2027
+    prediction: Para el ejercicio fiscal 2027, el flujo de caja libre reportado —flujo
+      de caja operativo menos inversiones de capital— será al menos 80% del beneficio
+      neto GAAP del mismo ejercicio.
+    unit: veces mínimo
+  priority: critical
   probability: 0.5
-  rationale: Un modelo basado en datos y plataformas puede generar caja si los ingresos
-    crecen sin requerir aumentos proporcionales de inversión y capital de trabajo.
-    La evidencia proporcionada indica generación de caja, pero no incluye series comparables,
-    cifras ni detalles suficientes sobre inversiones o capital de trabajo.
-  review_trigger: Dejar de creerla cuando se publiquen los resultados anuales de 2027
-    si la razón calculada es inferior al 80%; reconsiderarla antes si la empresa reduce
-    sustancialmente su previsión de flujo de caja libre.
+  rationale: El FCF TTM descrito en el expediente es significativo en términos absolutos,
+    pero faltan comparables y datos para juzgar su conversión. Una conversión robusta
+    respaldaría la capacidad de financiar inversiones tecnológicas y sostener la tesis
+    de compounder.
+  review_trigger: Dejar de creerla cuando se publiquen los resultados del ejercicio
+    fiscal 2027 si la razón FCF/beneficio neto GAAP es inferior a 0,80.
   secondary_hypotheses:
   - H1-OPP-COMPOUNDER-EFX-0001
-  statement: Equifax convertirá una proporción alta de sus ganancias contables en
-    flujo de caja libre, señal de que su rentabilidad se traduce en capacidad financiera
-    efectiva.
+  statement: Equifax convertirá una proporción sustancial de sus ganancias contables
+    en flujo de caja libre durante el ejercicio fiscal 2027.
   status: ACTIVE
   ticker: EFX
   version: 1
@@ -101,64 +98,63 @@ hypotheses:
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La rentabilidad total de EFX es negativa durante el periodo.
+  - condition: No se dispone de precios de cierre ajustados por dividendos para calcular
+      el rendimiento relativo del periodo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
   - La rentabilidad total de EFX menos la rentabilidad total del S&P 500 durante el
     periodo es inferior a 5 puntos porcentuales.
-  - La rentabilidad total de EFX es negativa durante el periodo.
+  - No se dispone de precios de cierre ajustados por dividendos para calcular el rendimiento
+    relativo del periodo.
   horizon: medio
   id: H3-OPP-COMPOUNDER-EFX-0001
   opportunity_id: OPP-COMPOUNDER-EFX-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
+    deadline: '2027-12-31'
     expected: 5.0
     met: null
-    metric: rentabilidad total de EFX menos rentabilidad total del S&P 500
-    prediction: Entre el cierre del 2 de diciembre de 2026 y el cierre del 2 de diciembre
-      de 2027, la rentabilidad total de EFX, incluidos dividendos, superará en al
-      menos 5 puntos porcentuales la rentabilidad total del S&P 500.
-    unit: puntos porcentuales mínimos
-  priority: informational
+    metric: Exceso de rentabilidad total de EFX frente al S&P 500
+    prediction: Entre el cierre del 2026-12-31 y el cierre del 2027-12-31, la rentabilidad
+      total de EFX, incluidos dividendos, superará en al menos 5 puntos porcentuales
+      la rentabilidad total del S&P 500.
+    unit: puntos porcentuales mínimo
+  priority: important
   probability: 0.5
-  rationale: La demanda persistente por verificación y datos podría reducir la percepción
-    de exposición exclusiva a los ciclos de crédito y vivienda. No obstante, el precio
-    observado y los objetivos de analistas disponibles no bastan para establecer infravaloración,
-    y también pesan riesgos de valoración, privacidad, ciberseguridad y regulación.
-  review_trigger: Dejar de creerla al cierre del 2 de diciembre de 2027 si la rentabilidad
-    relativa acumulada es inferior a 5 puntos porcentuales; no interpretar la comparación
-    como evidencia de infravaloración si la diferencia resulta de una expansión de
-    múltiplos sin respaldo de resultados.
+  rationale: Si el crecimiento orgánico y la conversión de caja resultan sólidos,
+    el mercado podría reconocer la durabilidad del negocio. Sin datos de valoración
+    comparables en el expediente, la hipótesis se limita a una predicción relativa
+    de rentabilidad, no a una estimación de valor intrínseco.
+  review_trigger: Dejar de creerla al cierre del 2027-12-31 si EFX no supera al S&P
+    500 por al menos 5 puntos porcentuales durante el periodo definido.
   secondary_hypotheses:
   - H1-OPP-COMPOUNDER-EFX-0001
   - H2-OPP-COMPOUNDER-EFX-0001
-  statement: Si Equifax conserva el crecimiento y la generación de caja previstos,
-    el mercado reconocerá parte de esa resiliencia y la acción superará al mercado
-    amplio en rentabilidad total.
+  statement: La acción de Equifax superará al mercado amplio en los 12 meses posteriores
+    a la fecha de corte, sin que esta predicción implique que la acción esté infravalorada.
   status: ACTIVE
   ticker: EFX
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: Un segmento representa más del 60% de los ingresos consolidados del
-      ejercicio fiscal 2027.
+  - condition: El margen EBITDA ajustado del ejercicio fiscal 2027 cae más de 1 punto
+      porcentual frente al ejercicio fiscal 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La empresa deja de divulgar información segmentada suficiente para
-      verificar la predicción.
+  - condition: La compañía cambia la definición de EBITDA ajustado de forma que impida
+      una comparación razonable entre ambos ejercicios.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Un segmento representa más del 60% de los ingresos consolidados del ejercicio
-    fiscal 2027.
-  - La empresa deja de divulgar información segmentada suficiente para verificar la
-    predicción.
+  - El margen EBITDA ajustado del ejercicio fiscal 2027 cae más de 1 punto porcentual
+    frente al ejercicio fiscal 2026.
+  - La compañía cambia la definición de EBITDA ajustado de forma que impida una comparación
+    razonable entre ambos ejercicios.
   horizon: medio
   id: H4-OPP-COMPOUNDER-EFX-0001
   opportunity_id: OPP-COMPOUNDER-EFX-0001
@@ -166,28 +162,25 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-03-31'
-    expected: 60.0
+    expected: -1.0
     met: null
-    metric: participación del segmento de mayor tamaño en los ingresos consolidados
-      del ejercicio fiscal 2027
-    prediction: En el ejercicio fiscal 2027, ningún segmento reportado aportará más
-      del 60% de los ingresos consolidados, según la segmentación divulgada por Equifax
-      en su informe anual.
-    unit: porcentaje máximo
+    metric: Variación interanual del margen EBITDA ajustado consolidado
+    prediction: El margen EBITDA ajustado consolidado del ejercicio fiscal 2027 no
+      será más de 1 punto porcentual inferior al margen EBITDA ajustado del ejercicio
+      fiscal 2026, según las definiciones y conciliaciones de la compañía.
+    unit: puntos porcentuales mínimo
   priority: important
   probability: 0.5
-  rationale: La tesis atribuye valor a la integración de información y plataformas
-    para distintos usos comerciales. Esa diversificación podría amortiguar ciclos
-    específicos, pero el contexto disponible no aporta ingresos segmentados ni demuestra
-    que los segmentos evolucionen de forma independiente.
-  review_trigger: Dejar de creerla si el informe anual del ejercicio fiscal 2027 muestra
-    que un segmento supera el 60% de los ingresos; si cambia la definición de segmentos,
-    exigir una conciliación comparable antes de evaluar la hipótesis.
+  rationale: Las plataformas tecnológicas pueden mejorar la escalabilidad y monetización
+    de los datos, pero el gasto de transformación también puede presionar márgenes.
+    El expediente no incluye resultados segmentados ni una serie de márgenes para
+    resolver esa tensión.
+  review_trigger: Dejar de creerla cuando se publiquen los resultados del ejercicio
+    fiscal 2027 si la caída comparable del margen EBITDA ajustado supera 1 punto porcentual.
   secondary_hypotheses:
   - H1-OPP-COMPOUNDER-EFX-0001
-  statement: La actividad de Equifax mantendrá una base de ingresos suficientemente
-    diversificada entre sus segmentos para que el crecimiento consolidado no dependa
-    exclusivamente de un único motor de negocio.
+  statement: El aumento de inversión tecnológica no impedirá que Equifax preserve
+    aproximadamente su margen EBITDA ajustado durante el ejercicio fiscal 2027.
   status: ACTIVE
   ticker: EFX
   version: 1

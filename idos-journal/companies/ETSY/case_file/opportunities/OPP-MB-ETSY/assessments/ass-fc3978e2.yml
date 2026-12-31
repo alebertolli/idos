@@ -1,0 +1,30 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación fundamental requerida'
+- 'Market error: No se puede validar un error de valoración con el paquete: el consenso
+  es una referencia observada, no una estimación intrínseca.'
+- 'Thesis: Etsy opera marketplaces de dos lados Etsy y Depop y obtiene ingresos de
+  actividades como transacciones, publicidad externa, procesamiento de pagos y tarifas
+  de publicación. La tesis favorable depende '
+generated_at: '2026-12-31T19:25:14.755885-03:00'
+id: ass-fc3978e2
+recommendation: REVIEW
+risks:
+- fuente: Stockanalysis, financials, período TTM al 2026-09-30 y FY 2025.
+  riesgo: La serie de FCF muestra USD 592,49 millones TTM al 2026-09-30 frente a USD
+    678,03 millones FY 2025; los períodos no son idénticos, aunque el proveedor reporta
+    crecimiento FCF TTM de -12,01%.
+- fuente: Stockanalysis, financials, período Current al 2026-09-30.
+  riesgo: La deuda total reportada al 2026-09-30 fue 3.079,0 y el net cash reportado
+    fue -768,57; el paquete no especifica moneda ni aporta una serie EBITDA compatible
+    para calcular deuda neta/EBITDA.
+- fuente: Yahoo Finance, historial de ETSY, período 2025-12-01/2026-12-01.
+  riesgo: La volatilidad a 90 días fue 48,82% al 2026-12-01, junto con un drawdown
+    de 15,03% en el período anual informado.
+- fuente: No disponibles en el paquete.
+  riesgo: No hay datos verificados de penetración, retención, compradores activos,
+    vendedores activos, CAC, cohortes ni retornos incrementales de inversión.
+score: 58
+status: COMPLETED
+version: '3.0'

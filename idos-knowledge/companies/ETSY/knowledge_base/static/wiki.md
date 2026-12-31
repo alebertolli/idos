@@ -2,133 +2,133 @@
 
 ## 1. Visión General de la Compañía
 
-Etsy, Inc. opera marketplaces en línea de dos lados que conectan compradores con vendedores independientes. La oferta descrita incluye el mercado Etsy, orientado a productos hechos a mano, vintage y artículos creativos, y Depop, enfocado en la compraventa de moda de segunda mano.
+Etsy, Inc. opera marketplaces digitales de dos lados que conectan compradores con vendedores. Sus marketplaces incluyen Etsy, centrado en artículos hechos a mano, vintage y productos creativos, y Depop, centrado en moda de segunda mano y reventa. La compañía atrae usuarios mediante su marca, búsqueda, descubrimiento y marketing, y facilita la publicación, compra y venta de productos.
 
-La propuesta de negocio consiste en atraer y retener usuarios mediante marcas, búsqueda y descubrimiento, y ofrecer infraestructura de catálogo, pagos y publicidad. Los segmentos de clientes descritos son compradores que buscan artículos distintivos y vendedores independientes, artesanos y pequeños negocios. La información disponible no permite precisar aquí la distribución geográfica de los ingresos ni la exposición por país.
+Su modelo se apoya en vendedores que ofrecen productos diferenciados y compradores que buscan artículos creativos, vintage o de reventa. La información disponible no detalla la distribución geográfica de ingresos, usuarios o vendedores; por ello, no se caracteriza aquí su exposición por región.
 
-Etsy participa en el sector de marketplaces y comercio digital. Entre las compañías relacionadas por actividad o sector figuran [[EBAY]] y [[AMZN]]; la lista sectorial disponible también incluye [[ABNB]] y [[BKNG]], aunque la información proporcionada no establece que sus modelos sean directamente comparables.
+**Fuentes:** descripción del negocio suministrada en AOIF; tesis de inversión y cifras financieras atribuidas a Stockanalysis en DDD.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
 ### Drivers de ingresos
 
-Los ingresos proceden principalmente de tarifas asociadas a las transacciones, publicidad, procesamiento de pagos y otras tarifas de marketplace, según la descripción disponible. El paquete no aporta un desglose verificable por fuente de ingresos, marketplace o tipo de usuario.
+La compañía monetiza principalmente las actividades realizadas en sus marketplaces, incluidas transacciones y publicidad externa. La evidencia suministrada no ofrece el desglose de ingresos por actividad o por marketplace, ni series comparables de compradores, vendedores, volumen bruto de mercancías (GMS) o monetización.
 
-Las métricas operativas relevantes para evaluar el modelo incluyen la evolución de compradores y vendedores, el volumen de mercancía, la actividad transaccional y la monetización de cada marketplace. No se proporcionan series verificables de estas métricas.
+### Ventajas competitivas y moat
 
-### Moat y dinámica competitiva
+- **Marca y diferenciación:** Etsy se asocia con productos creativos, hechos a mano y vintage; Depop se concentra en moda de segunda mano.
+- **Efectos de red y escala:** una base de compradores puede atraer vendedores y una oferta amplia puede mejorar el descubrimiento para los compradores. El material identifica estos elementos como posibles fuentes de ventaja, pero no aporta mediciones que demuestren su magnitud o durabilidad.
+- **Datos y descubrimiento:** la búsqueda y los datos de transacción podrían favorecer la selección y el encuentro entre oferta y demanda. No se proporcionan pruebas cuantitativas de su impacto.
 
-La marca Etsy, la concentración de oferta diferenciada y los posibles efectos de red entre compradores y vendedores podrían favorecer la retención y el descubrimiento de productos. Esta es una caracterización cualitativa; los datos aportados no cuantifican la fortaleza del moat ni permiten medir sus efectos sobre la retención, los costes de adquisición o los retornos sobre capital.
-
-La evaluación disponible caracteriza la amplitud del moat como **estrecha** y la posición competitiva como **líder**, pero no incluye métricas comparativas que permitan verificar esas calificaciones. Los marketplaces compiten por atención, tráfico, vendedores y confianza. Las plataformas generalistas y especializadas pueden presionar el tráfico, la conversión, las tarifas y la retención. [[EBAY]] y [[AMZN]] son referencias sectoriales relacionadas, no comparaciones cuantitativas en este análisis.
+AOIF caracteriza el moat como **estrecho** y la posición competitiva como **líder**, pero no incluye evidencia verificable que permita validar esas calificaciones. La competencia incluye marketplaces generalistas, redes sociales y plataformas especializadas. Entre las compañías relacionadas por industria o exposición a marketplaces y comercio minorista están [[EBAY]], [[AMZN]] y [[ANF]]; esta relación no implica equivalencia de modelos de negocio.
 
 ## 3. Perfil Financiero
 
-### Métricas disponibles
+Las cifras de esta tabla corresponden a períodos y definiciones reportados en los materiales recibidos. No deben mezclarse sin ajustar períodos ni metodologías.
 
-| Métrica | Dato reportado | Fecha / base | Limitaciones |
+| Métrica | Valor reportado | Período / fecha | Fuente y observaciones |
 |---|---:|---|---|
-| Margen bruto | 71,42% TTM | 30-09-2026 | Serie reportada en el paquete DDD; la fuente no está enlazada allí. |
-| Margen bruto | 71,64% FY | 2025 | La comparación con TTM no establece por sí sola una tendencia futura. |
-| Crecimiento del FCF | −12,01% | TTM al 30-09-2026 | Reportado por StockAnalysis según DDD; el paquete no detalla la definición ni el período comparativo subyacente. |
-| Deuda total | 3.079,0 | 30-09-2026 | La moneda y la escala de las cifras no están indicadas en el material recibido. |
-| Efectivo e inversiones | 2.311,0 | 30-09-2026 | La moneda y la escala no están indicadas; no se calcula aquí deuda neta/EBITDA. |
-| Current ratio | 1,36 | 30-09-2026 | No cruza el umbral de alerta de 0,5 usado en el análisis DDD. |
-| CAGR de ingresos a 3 años | No disponible | — | La serie disponible no ofrece períodos comparables separados exactamente por tres años. |
-| Dilución interanual | No disponible | — | Faltan cifras históricas comparables de acciones. |
+| Margen bruto | 71,42% | TTM al 2026-09-30 | Stockanalysis, según DDD |
+| Flujo de caja libre (FCF) | USD 592,49 millones | TTM al 2026-09-30 | Stockanalysis, según DDD |
+| FCF | USD 678,03 millones | FY 2025 | Stockanalysis, según DDD; período distinto del TTM |
+| Crecimiento del FCF | -12,01% | Reportado al 2026-09-30 | Stockanalysis, según DDD; el paquete no especifica la base temporal exacta |
+| Deuda total | 3.079,0 | Current al 2026-09-30 | Stockanalysis, según DDD; no se especifica moneda en el paquete |
+| Net cash | -768,57 | Current al 2026-09-30 | Stockanalysis, según DDD; no se especifica moneda en el paquete |
+| Current ratio | 1,36 | Al 2026-09-30 | Stockanalysis, [estadísticas de ETSY](https://stockanalysis.com/stocks/ETSY/statistics/) |
+| Crecimiento de ingresos | 10,76% | Período y metodología no especificados | Valor suministrado en AOIF; requiere verificación |
+| Margen operativo | 15,13% | Período y metodología no especificados | Valor suministrado en AOIF; requiere verificación |
+| ROIC | 22,31% | Período y metodología no especificados | Valor suministrado en AOIF; requiere verificación |
+| PER | 6,81 | Período y metodología no especificados | Valor suministrado en AOIF; requiere verificación |
+| EV/EBITDA | 13,4 | Período y metodología no especificados | Valor suministrado en AOIF; requiere verificación |
+| FCF yield | 0 | Período y metodología no especificados | Valor suministrado en AOIF; no se aporta definición ni cálculo |
 
-Fuente indicada para el current ratio y la observación de dilución: [StockAnalysis — estadísticas de ETSY](https://stockanalysis.com/stocks/ETSY/statistics/). DDD atribuye a StockAnalysis la caída del FCF, pero no proporciona un enlace específico para ese dato.
+El crecimiento compuesto de ingresos a tres años no pudo calcularse con los períodos disponibles: falta un ingreso de fecha comparable exacta. AOIF califica la tendencia como estable, pero advierte que no especifica períodos ni metodologías para sus indicadores.
 
-### Datos no verificados
-
-AOIF recoge cifras de crecimiento de ingresos de **10,76%**, margen operativo de **15,13%** y ROIC de **22,31%**, pero señala que el período y la fuente no fueron especificados y que no se verificaron independientemente. No deben tratarse como una serie financiera confirmada. También aparecen EV/EBITDA de **15,38**, PER de **7,89** y FCF yield de **0**, sin fecha, definición o convención verificables; no se usan como base de valoración.
-
-La evaluación de AOIF califica la tendencia como “estable”, pero reconoce que los datos puntuales disponibles no bastan para establecer tendencias de ingresos, márgenes, retornos o flujo de caja.
+La comparación entre FCF TTM de USD 592,49 millones y FCF de FY 2025 de USD 678,03 millones es una señal para investigar, no una comparación de períodos equivalentes. La información suministrada tampoco permite evaluar conversión de FCF con series comparables de flujo operativo, inversión de capital y FCF.
 
 ## 4. Management y Gobierno Corporativo
 
-La información recibida no incluye datos recientes sobre cumplimiento de objetivos, remuneración, tenencia accionaria de insiders ni composición del consejo de administración. Por tanto, no es posible evaluar de manera verificable la alineación de incentivos, la propiedad interna o la calidad del gobierno corporativo.
+La información disponible no contiene datos verificables sobre desempeño de la dirección, remuneración, propiedad accionaria de insiders ni composición del consejo de administración.
 
-AOIF caracteriza la calidad del management como **regular**, la asignación de capital como **neutral** y la alineación de insiders como **débil**. Son valoraciones cualitativas del análisis recibido y no están acompañadas de evidencia detallada suficiente para confirmarlas.
+AOIF califica la calidad del management como **regular**, el alineamiento de insiders como **moderado** y la asignación de capital como **neutral**, pero señala que no cuenta con datos verificables suficientes para respaldar estas evaluaciones. Por tanto, deben tratarse como apreciaciones preliminares, no como conclusiones confirmadas.
 
 ## 5. Tesis de Inversión
 
-### Caso alcista — hipótesis por verificar
+**Tesis preliminar:** Etsy combina marketplaces diferenciados, marca reconocible y una estructura digital que puede monetizar distintas actividades de compradores y vendedores. La amplitud de oferta, el descubrimiento y los posibles efectos de red podrían sostener su atractivo para usuarios que buscan productos creativos, vintage o de reventa.
 
-- Etsy y Depop operan marketplaces que conectan compradores y vendedores en categorías diferenciadas: artículos creativos, hechos a mano o vintage, y moda de segunda mano.
-- La marca Etsy, la oferta diferenciada y los posibles efectos de red podrían respaldar la atracción y retención de usuarios. La información disponible no cuantifica estos efectos.
-- El margen bruto reportado fue de 71,42% TTM al 30-09-2026, frente a 71,64% en FY 2025. La relativa proximidad de esos datos es compatible con estabilidad en esa métrica durante los períodos indicados, pero no demuestra su evolución futura ni la rentabilidad del negocio en conjunto.
-- Una mejora verificable en actividad, monetización y generación de FCF podría fortalecer la tesis. El paquete no aporta evidencia de que esa mejora ya esté ocurriendo.
+**Evidencia disponible:**
 
-### Evidencia de mercado disponible
+- El margen bruto TTM reportado fue de **71,42% al 2026-09-30** (Stockanalysis, según DDD). Este nivel es compatible con un modelo de marketplace, pero por sí solo no prueba una ventaja competitiva.
+- El FCF reportado fue positivo: **USD 592,49 millones TTM al 2026-09-30** (Stockanalysis, según DDD).
+- AOIF identifica la marca, la escala de compradores y vendedores, los datos de búsqueda y transacción y los efectos de red como posibles componentes del moat. El material no cuantifica su contribución ni confirma su persistencia.
+- La compañía opera Etsy y Depop, marketplaces con posicionamientos distintos: productos creativos y vintage, por un lado, y moda de segunda mano, por otro (AOIF).
 
-Al 02-12-2026, DDD registra un consenso de analistas de **USD 98,48** y un rango de **USD 78–115**. También indica que la cotización observada estaba dentro del rango, pero el valor exacto de la cotización aparece truncado en el material recibido. Estas referencias describen expectativas observadas; no validan el valor intrínseco ni demuestran que la acción esté infravalorada.
+El paquete registra una puntuación de descubrimiento de **71,04** para un perfil multibaggers, pero no aporta evidencia suficiente para convertirla en una conclusión fundamental. La clasificación indicada es **“Investigación fundamental requerida”**; AOIF deja la recomendación como **“PENDIENTE_DECISION_BOARD”**.
 
 ## 6. Riesgos y Contra-Tesis
 
-### Caso bajista
+### Caso bajista y riesgos principales
 
-- **Deterioro del FCF:** el FCF TTM reportado cayó 12,01% al 30-09-2026. Si la contracción persiste o se acelera, podría reducir la flexibilidad para financiar inversión y retornos de capital.
-- **Menor actividad o monetización:** una caída de compradores, vendedores, frecuencia de compra, gasto por comprador o volumen de mercancía podría perjudicar los ingresos por transacción y otras fuentes de monetización. No se aportan series verificables para medir estas variables.
-- **Competencia:** plataformas generalistas y especializadas pueden presionar el tráfico, la conversión, las tarifas y la retención de vendedores.
-- **Apalancamiento y liquidez:** se reportan deuda total de 3.079,0 y efectivo e inversiones de 2.311,0 al 30-09-2026, pero la moneda y la escala no están claras. No es posible validar una razón comparable de deuda neta/EBITDA.
-- **Valoración no demostrada:** los extremos del consenso no equivalen a una estimación de valor intrínseco. No se ha validado un error de valoración a partir del material disponible.
+- **Menor actividad del marketplace:** una reducción de compradores o vendedores y la debilidad del gasto discrecional podrían afectar transacciones y monetización. AOIF califica el impacto como alto y la probabilidad como media.
+- **Competencia:** marketplaces generalistas, redes sociales y plataformas especializadas pueden competir por tráfico, oferta y demanda. AOIF califica este riesgo como de impacto medio y probabilidad alta. Entre las compañías relacionadas figuran [[EBAY]] y [[AMZN]]; la exposición competitiva específica debe analizarse por categoría y geografía.
+- **FCF:** el FCF TTM reportado de USD 592,49 millones al 2026-09-30 es inferior a los USD 678,03 millones de FY 2025. Los períodos no son equivalentes, pero el dato justifica investigar la tendencia y las inversiones que la expliquen (Stockanalysis, según DDD).
+- **Estructura de capital:** Stockanalysis reportó deuda total de 3.079,0 y net cash de -768,57 al 2026-09-30. El paquete no especifica moneda ni aporta una reconciliación de deuda, caja y otros componentes.
+- **Moat no demostrado:** la calificación de moat estrecho y los posibles efectos de red no están respaldados por series comparables de usuarios, GMS, retención o monetización.
 
-### Triggers de falsación
+### Falsadores indicados
 
-- La caída del FCF TTM persiste o se acelera en períodos posteriores.
-- La evidencia futura muestra deterioro de actividad o monetización en Etsy o Depop.
-- Los reportes verificables muestran presión persistente sobre los márgenes o sobre la capacidad de financiar inversión y retornos de capital.
+1. Caída sostenida de ingresos en períodos financieros comparables.
+2. Deterioro persistente del FCF sin explicación o sin evidencia de reinversión productiva.
+
+**Hipótesis contraria:** el avance de precio de 12 meses reportado por DDD coexistió con un FCF TTM inferior al de FY 2025 y con net cash negativo según las cifras disponibles. Esto plantea una tensión entre el comportamiento del precio y la evidencia financiera, pero no determina por sí mismo que la acción esté sobrevalorada.
 
 ## 7. Catalizadores y Timeline
 
-| Evento o catalizador | Fecha esperada | Impacto potencial | Estado de la evidencia |
-|---|---|---|---|
-| Evolución de actividad, monetización y contribución de Etsy y Depop | Sin fecha indicada | Una mejora sostenida podría apoyar la tesis; un deterioro la debilitaría. | No se aportan hitos operativos futuros fechados ni series verificables. |
-| Evolución del margen bruto | Sin fecha indicada; dato de referencia al 30-09-2026 y FY 2025 | La estabilidad futura sería relevante para evaluar la economía del marketplace. | 71,42% TTM frente a 71,64% FY 2025, según DDD. |
-| Evolución del FCF | Sin fecha indicada; dato de referencia TTM al 30-09-2026 | La recuperación podría mejorar la flexibilidad financiera; una contracción persistente aumentaría el riesgo. | DDD reporta crecimiento de FCF de −12,01%. |
-| Revisión de anclas de consenso | Observación al 02-12-2026 | Cambios en expectativas de analistas pueden alterar las referencias de mercado, pero no determinan valor intrínseco. | Consenso de USD 98,48; rango de USD 78–115. |
+No se identificaron eventos corporativos fechados en los materiales recibidos. Los elementos siguientes son hitos de seguimiento, no anuncios confirmados.
 
-El paquete no identifica un catalizador corporativo fechado. Los eventos de la tabla son áreas de seguimiento, no anuncios confirmados.
+| Hito de seguimiento | Fecha esperada | Impacto potencial | Evidencia a observar |
+|---|---|---|---|
+| Próximos reportes financieros | No especificada | Permitirían comprobar la continuidad del crecimiento y la evolución del FCF | Ingresos y FCF en períodos comparables; explicaciones de inversión y variaciones |
+| Seguimiento de compradores, vendedores y GMS | No especificada | Aclararía si el crecimiento depende de mayor actividad, mejor monetización o ambas | Series por marketplace y definiciones consistentes |
+| Evolución del FCF | No especificada | Estabilización o recuperación frente al dato TTM reportado podría respaldar la generación de caja | FCF comparable, flujo operativo, inversión de capital y conciliación con períodos previos |
+
+La referencia a la continuidad de ingresos y a la estabilización del FCF procede de DDD, que cita Stockanalysis para datos TTM al 2026-09-30.
 
 ## 8. Marco de Valoración
 
-No hay información suficiente para estimar con rigor un valor intrínseco o un margen de seguridad. AOIF también concluye que no puede estimarse el valor intrínseco con los datos recibidos.
+No es posible validar una valoración intrínseca con la información recibida. AOIF indica que no puede determinarla sin datos conciliados de precio, acciones diluidas, deuda y caja, y que los indicadores de valoración proporcionados requieren verificación de período y metodología.
 
-Un análisis futuro podría combinar:
+### Metodologías pertinentes para investigar
 
-1. **Valoración por flujos de caja**, una vez disponibles series comparables y verificadas de ingresos, márgenes, impuestos, inversión y FCF.
-2. **Escenarios de actividad y monetización** para Etsy y Depop, sustentados en métricas reportadas de compradores, vendedores, transacciones y volumen de mercancía.
-3. **Comparables de mercado**, únicamente después de verificar fecha, definición y comparabilidad de los múltiplos y de las empresas seleccionadas.
+- **Flujo de caja descontado (DCF):** requiere FCF normalizado, supuestos explícitos de crecimiento, márgenes, reinversión, tasa de descuento y valor terminal.
+- **Múltiplos de FCF o EV/EBITDA:** útiles como referencias comparativas si se validan las definiciones, el período, la deuda neta y las compañías comparables.
+- **Escenarios de ingresos y monetización:** deberían separar actividad del marketplace, monetización por transacción y publicidad, y desempeño de Etsy y Depop cuando los datos estén disponibles.
 
-### Anclas y límites actuales
+### Referencias de mercado proporcionadas
 
-| Referencia | Valor | Interpretación y límite |
-|---|---:|---|
-| Consenso de analistas al 02-12-2026 | USD 98,48 | Expectativa observada, no valor intrínseco. |
-| Rango observado de analistas | USD 78–115 | El escenario BEAR de USD 78 y el BULL de USD 115 reproducen los extremos del rango; no son resultados derivados de un modelo fundamental. |
-| Múltiplos recogidos por AOIF | PER 7,89; EV/EBITDA 15,38; FCF yield 0 | No verificados: faltan fecha, definición y base de cálculo. No se usan para concluir valoración. |
+- Cotización registrada: **USD 81,775 al 2026-12-01**.
+- Consenso de precio objetivo reportado: **USD 97** al 2026-12-31.
+- Escenario bajista a horizonte **2027-12-31**: **USD 78**.
+- Escenario alcista a horizonte **2027-12-31**: **USD 115**.
 
-La hipótesis contraria recogida en DDD considera más plausible el extremo bajo del consenso si el FCF continúa debilitándose o si se deteriora la actividad del marketplace. Es una hipótesis, no un resultado demostrado. No se ha calculado sensibilidad de valor intrínseco porque faltan supuestos y datos verificables.
+Los escenarios son anclas en extremos observados del consenso de analistas, no estimaciones propias de valor intrínseco, según DDD. El consenso no demuestra que exista un error de valoración. DDD también reporta una variación de precio de **49,20% en los 12 meses hasta el 2026-12-01**, sin que ese desempeño determine el valor fundamental.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cómo evolucionan compradores, vendedores, transacciones, volumen de mercancía y monetización por marketplace?
-2. ¿Qué parte de los ingresos y del FCF corresponde a Etsy y a Depop, respectivamente?
-3. ¿Cuál es la trayectoria comparable de ingresos, márgenes, inversión y FCF, y cuál es la conversión de beneficio neto a FCF?
-4. ¿Qué evidencias permiten evaluar la penetración del mercado direccionable y los retornos sobre capital?
-5. ¿Cuál es la composición exacta de deuda, efectivo e inversiones, y qué métricas comparables permiten evaluar apalancamiento y liquidez?
-6. ¿Cómo evolucionan las acciones en circulación y la dilución interanual?
-7. ¿Cuáles son los objetivos del management, la remuneración, la propiedad de insiders y la composición del consejo?
-8. ¿Qué fecha, fuente y definiciones respaldan las cifras financieras y múltiplos no verificados mencionados por AOIF?
-9. ¿Qué eventos operativos o corporativos concretos podrían actuar como catalizadores, y cuándo se esperan?
-10. ¿Qué metodología y supuestos permiten valorar Etsy con suficiente rigor y contrastar esa estimación con el consenso?
-
-**Conclusión de investigación:** evidencia mixta e incompleta. El material disponible no permite establecer una conclusión de valoración intrínseca; se requiere investigación adicional sobre desempeño operativo, generación de FCF, estructura de capital y gobierno corporativo.
+1. ¿Cuál es el crecimiento comparable de compradores, vendedores y GMS, tanto consolidado como por marketplace?
+2. ¿Cómo evolucionan la monetización por comprador, vendedor y transacción, y los ingresos por actividad?
+3. ¿Qué parte del crecimiento y de la generación de caja corresponde a Etsy frente a Depop?
+4. ¿Qué inversiones incrementales explican la evolución del FCF y qué retornos generan?
+5. ¿Cuál es la tendencia de FCF usando períodos comparables y una definición consistente del proveedor?
+6. ¿Cuál es la conciliación de deuda, caja y net cash reportados al 2026-09-30, incluida su moneda y composición?
+7. ¿Qué metodología y período sustentan los valores de crecimiento de ingresos, margen operativo, ROIC, PER y EV/EBITDA consignados en AOIF?
+8. ¿Hay evidencia de retención, frecuencia de compra, adquisición de vendedores o eficiencia de marketing que respalde los efectos de red?
+9. ¿Qué datos verificables existen sobre dirección, incentivos, remuneración, tenencia de insiders y composición del consejo?
+10. ¿Cómo se comporta la demanda ante cambios en gasto discrecional y competencia de marketplaces generalistas, redes sociales y plataformas especializadas, incluidas [[EBAY]], [[AMZN]] y [[ANF]]?
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[ABNB|Airbnb, Inc.]], [[AMZN|Amazon.com, Inc.]], [[ANF|Abercrombie & Fitch Co.]], [[AVY|Avery Dennison Corporation]], [[BKNG|Booking Holdings Inc.]], [[CCL|Carnival Corporation Ltd.]], [[DECK|Deckers Outdoor Corporation]], [[EBAY|eBay Inc.]], [[GM|General Motors Company]], [[HD|The Home Depot, Inc.]], [[HMC|Honda Motor Co., Ltd.]], [[HOG|Harley-Davidson, Inc.]], [[RACE|Ferrari N.V.]], [[ROST|Ross Stores, Inc.]], [[SBUX|Starbucks Corporation]], [[TJX|The TJX Companies, Inc.]], [[TM|Toyota Motor Corporation]], [[URBN|Urban Outfitters, Inc.]]
+- **Same Sector**: [[ABNB|Airbnb, Inc.]], [[AMZN|Amazon.com, Inc.]], [[ANF|Abercrombie & Fitch Co.]], [[AVY|Avery Dennison Corporation]], [[BKNG|Booking Holdings Inc.]], [[CCL|Carnival Corporation Ltd.]], [[DECK|Deckers Outdoor Corporation]], [[EBAY|eBay Inc.]], [[GM|General Motors Company]], [[HD|The Home Depot, Inc.]], [[HMC|Honda Motor Co., Ltd.]], [[HOG|Harley-Davidson, Inc.]], [[ORLY|O'Reilly Automotive, Inc.]], [[RACE|Ferrari N.V.]], [[ROST|Ross Stores, Inc.]], [[SBUX|Starbucks Corporation]], [[TJX|The TJX Companies, Inc.]], [[TM|Toyota Motor Corporation]], [[URBN|Urban Outfitters, Inc.]]
 - **Same Industry**: [[AMZN|Amazon.com, Inc.]], [[EBAY|eBay Inc.]]

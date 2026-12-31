@@ -1,134 +1,110 @@
 ## 1. Visión General de la Compañía
 
-Ecolab Inc. (ECL) desarrolla, fabrica y distribuye productos, equipos y soluciones técnicas, y presta servicios relacionados con agua, higiene, limpieza, control de contaminación y prevención de infecciones. Su oferta combina productos y consumibles con asistencia técnica y soluciones aplicadas a las operaciones de sus clientes. [AOIF, paso 1; DDD, resumen ejecutivo]
+Ecolab Inc. (ECL) desarrolla, comercializa y presta servicios relacionados con soluciones de agua, higiene, limpieza, prevención de infecciones y control de procesos. Su oferta combina productos y equipos especializados con consumibles y asistencia técnica para operaciones de clientes.
 
-La empresa atiende mercados industriales —como alimentos y bebidas, transporte, químicos, metales, minería, generación eléctrica, refinería y petroquímica— y sectores de servicios, entre ellos restaurantes, salud, hotelería, gobierno, educación y comercio minorista. [AOIF, paso 1]
+La información disponible menciona clientes de manufactura, alimentos y bebidas, transporte, química, metales y minería, energía, refinación, petroquímica y papel; también de restaurantes y servicios de alimentos, salud, hotelería, gobierno, educación y comercio minorista. Los datos aportados no detallan la distribución geográfica de los ingresos.
 
-La información recibida no especifica el desglose geográfico de ingresos ni la exposición por región. En esta entrada, por tanto, no se atribuye a Ecolab una distribución geográfica concreta.
+El modelo se apoya en ventas de campo y de cuentas, además de servicios vinculados a las soluciones comercializadas. Por atender necesidades operativas recurrentes, el negocio podría generar relaciones duraderas con clientes; la evidencia proporcionada, sin embargo, no cuantifica retención ni recurrencia.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-**Drivers de ingresos identificados:**
+### Fuentes de ingresos y drivers
 
-- Volumen y nivel de actividad de los clientes en las industrias atendidas.
-- Precios y mezcla de productos y servicios.
-- Renovación de contratos. [AOIF, paso 1]
+Las actividades descritas incluyen tratamiento de agua y soluciones para procesos industriales, así como productos de limpieza y sanitización. Los ingresos podrían depender de la actividad de los clientes, el volumen de productos y consumibles, los precios, la mezcla de soluciones, las adquisiciones y las divisas. No se proporcionó un desglose cuantitativo de esos componentes.
 
-La cadena de valor comprende el desarrollo de formulaciones, equipos y soluciones técnicas; el abastecimiento de materias primas y componentes; y la fabricación y distribución de productos. [AOIF, paso 1]
+### Moat y competencia
 
-El análisis recibido identifica una **ventaja competitiva potencial** basada en relaciones de largo plazo, conocimiento técnico aplicado en las instalaciones de los clientes, y una combinación de productos y servicios. Esa integración podría fomentar recurrencia y costes de cambio, aunque las fuentes no cuantifican esos efectos ni demuestran su magnitud. [AOIF, paso 3; DDD, inferencias y dominio de calidad]
+La evaluación disponible señala posibles ventajas derivadas de relaciones de largo plazo, conocimiento técnico especializado y costos de cambio operativo. Integrar productos, consumibles y asistencia puede favorecer la continuidad de la relación comercial; esta ventaja es una hipótesis, no una conclusión respaldada aquí por datos de retención, cuota de mercado o resultados comparativos.
 
-La evaluación AOIF califica el moat como «amplio» y la posición competitiva como «líder». Son conclusiones analíticas aportadas, no hechos respaldados aquí por cuota de mercado, datos comparativos de competidores o medidas verificables de retención. La dinámica descrita para los mercados atendidos incluye demanda asociada a requisitos sanitarios y regulatorios, eficiencia hídrica y otros factores operativos. [AOIF, paso 3]
+El análisis AOIF califica la amplitud del moat como **estrecha** y describe a Ecolab como líder en una industria fragmentada y diversa. La demanda se vincula con necesidades persistentes de higiene, seguridad y eficiencia, pero la posición competitiva puede verse limitada por la competencia, la pérdida de clientes y la capacidad de trasladar precios.
 
-Entre las compañías relacionadas de la lista sectorial, [[DD]] y [[DOW]] pueden servir como referencias de empresas expuestas a productos químicos e insumos industriales. La información disponible no establece comparaciones directas de productos, cuota de mercado o competencia con Ecolab.
+Como referencias de compañías relacionadas por sector o exposición industrial —no necesariamente competidores directos— pueden consultarse [[DD]], [[DOW]], [[IFF]], [[BHP]] y [[NUE]].
 
 ## 3. Perfil Financiero
 
-Las métricas siguientes proceden de los análisis aportados. Sus períodos y bases de cálculo no están especificados, salvo donde se indica expresamente.
+Las métricas de AOIF no incluyen fuente, fecha de medición ni metodología en el material recibido. Deben tratarse como observaciones pendientes de validación y no asumirse comparables con las cifras de DDD.
 
-| Métrica | Valor informado | Fecha o período | Observaciones |
+| Métrica | Observación disponible | Fuente y período | Limitación |
 |---|---:|---|---|
-| Crecimiento de ingresos | 12,7% | Observación al 2026-09-30; período no especificado | Dato citado en DDD. |
-| Crecimiento de ingresos | 9,33% | No especificado | Dato citado en AOIF; no es directamente reconciliable con el 12,7%. |
-| Margen operativo | 18,54% | No especificado | Dato de AOIF; no se aportan estados financieros ni período comparable. |
-| ROIC | 12,24% | No especificado | Dato de AOIF; método de cálculo no informado. |
-| Flujo de caja libre (FCF) | USD 1.870 millones | TTM al 2026-09-30 | Dato informado por DDD; no se adjunta cálculo ni conciliación. |
-| PER | 41,11x | Fecha de referencia no especificada | Dato de AOIF; no verificado. |
-| EV/EBITDA | 22,74x | Fecha de referencia no especificada | Dato de AOIF; no verificado. |
-| Rendimiento de FCF | 0 | Fecha de referencia no especificada | AOIF indica 0; no está claro si representa un valor calculado o falta de datos. No debe interpretarse como rendimiento efectivamente nulo sin validación. |
+| Crecimiento de ingresos | 9,33% | AOIF; fecha y fuente no indicadas | No se especifica si es crecimiento orgánico, nominal o interanual. |
+| Margen operativo | 18,54% | AOIF; fecha y fuente no indicadas | Período y base de cálculo no indicados. |
+| ROIC | 12,24% | AOIF; fecha y fuente no indicadas | No se aporta serie histórica ni metodología. |
+| Crecimiento de ingresos | 12,7% | DDD; período terminado el 30-09-2026 | Proveedor y desglose de crecimiento no especificados en el material. |
+| FCF TTM | 1.870 millones USD | StockAnalysis, citado por DDD; período terminado el 30-09-2026 | Observación puntual; no se aporta serie ni conciliación. |
+| PER | 41,11 | AOIF; fecha y fuente no indicadas | Precio de referencia y período de beneficios no indicados. |
+| EV/EBITDA | 22,74 | AOIF; fecha y fuente no indicadas | Fecha, definición y datos subyacentes no indicados. |
+| FCF yield | 0% | AOIF; fecha y fuente no indicadas | No se especifica el método de cálculo; requiere verificación. |
 
-AOIF describe la tendencia financiera como «estable», pero advierte que las métricas no incluyen períodos de referencia y que no se proporcionan estados financieros para verificarlas. DDD también señala que el período exacto de las observaciones de crecimiento y margen no está especificado. Por estas limitaciones, las cifras no permiten establecer una tendencia comparable ni evaluar con seguridad la conversión de beneficios en caja.
-
-**Estructura de capital:** no se proporcionan datos de deuda, caja, deuda neta, vencimientos, intereses ni necesidades de capital. La salud financiera fue calificada como «adecuada» en DDD, pero la evidencia explícita reseñada allí se limita principalmente al FCF TTM informado.
+AOIF describe la tendencia financiera como **estable**, pero indica que no es posible evaluar la conversión a FCF por falta de series de flujo de caja libre, beneficio neto y capital invertido. La información disponible tampoco permite caracterizar la estructura de capital, la deuda neta, vencimientos o liquidez.
 
 ## 4. Management y Gobierno Corporativo
 
-La evaluación recibida califica la calidad del management como «buena» y la asignación de capital como «neutral», pero indica que falta información suficiente para evaluar resultados frente a objetivos, remuneración y otras dimensiones de gobierno. AOIF también califica como «débil» la alineación de insiders, sin aportar cifras que permitan comprobarla. [AOIF, paso 4; DDD, dominio de management]
+La evidencia recibida es insuficiente para una evaluación completa de la dirección y el gobierno corporativo. AOIF califica la calidad del management como **regular**, el alineamiento de insiders como **débil** y la asignación de capital como **neutral**; no aporta métricas ni detalles que expliquen esas calificaciones.
 
-No se incluyen datos verificables sobre:
-
-- Participación accionaria de ejecutivos o consejeros.
-- Remuneración e incentivos, incluida su relación con objetivos de largo plazo.
-- Composición, independencia, experiencia o funcionamiento del consejo.
-- Historial de adquisiciones, recompras, dividendos o retorno sobre capital.
-- Cumplimiento de objetivos financieros comunicados por la dirección.
-
-Por tanto, las calificaciones cualitativas deben considerarse preliminares, no una evaluación completa del gobierno corporativo.
+No se proporcionaron datos sobre la composición del consejo, remuneración ejecutiva, propiedad accionaria de insiders, recompras, adquisiciones, retornos sobre inversiones ni historial de decisiones de capital. Estas dimensiones requieren investigación primaria antes de formar una conclusión firme.
 
 ## 5. Tesis de Inversión
 
-**Caso alcista — hipótesis respaldada parcialmente por la información disponible:**
+### Caso alcista
 
-- Ecolab combina productos, consumibles, equipos y servicios técnicos en ámbitos operativos relevantes para sus clientes. Ese modelo podría favorecer ingresos recurrentes y relaciones duraderas, aunque las fuentes no cuantifican la recurrencia ni los costes de cambio. [AOIF, paso 1; DDD, inferencias]
-- Sus mercados abarcan industrias y servicios diversos. La demanda descrita está vinculada, entre otros factores, a requisitos sanitarios y regulatorios y a la eficiencia hídrica. [AOIF, pasos 1 y 3]
-- Los datos aportados incluyen un margen operativo de 18,54% y un ROIC de 12,24%, ambos sin período ni metodología especificados. Si se confirmaran con información financiera comparable, apoyarían la tesis de rentabilidad operativa y retorno sobre capital. [AOIF, paso 2]
-- DDD informa FCF TTM de USD 1.870 millones al 2026-09-30. La cifra es relevante para la tesis, pero necesita validación con estados financieros y conciliación de flujo de caja. [DDD, dominio financiero]
+- Ecolab combina productos, consumibles y asistencia técnica destinados a procesos operativos esenciales de sus clientes. Esa integración podría reforzar la recurrencia y elevar los costos de cambio, aunque la evidencia disponible no mide esos efectos. [DDD, síntesis de tesis; hipótesis]
+- La exposición a necesidades de agua, higiene, sanitización y seguridad operacional puede aportar demanda persistente en diversos sectores y tipos de clientes. [AOIF, descripción del negocio]
+- La observación de crecimiento de ingresos de **12,7%** y FCF TTM de **1.870 millones USD** al período terminado el **30-09-2026** es favorable como señal puntual, pero no demuestra por sí sola crecimiento orgánico rentable ni conversión sostenida de beneficios a caja. [DDD; FCF atribuido a StockAnalysis]
+- AOIF informa un margen operativo de **18,54%** y un ROIC de **12,24%**, pendientes de validar en cuanto a período, fuente y comparabilidad. Si fueran representativos y sostenibles, contribuirían a respaldar la calidad económica del negocio. [AOIF]
 
-La hipótesis de inversión planteada en los análisis es que Ecolab puede tener características de negocio de calidad o de *compounder*. La clasificación propuesta en DDD es **quality at fair price**. Ambas son interpretaciones: no constituyen evidencia independiente de crecimiento futuro, durabilidad del moat o valor razonable.
+La clasificación de oportunidad de DDD es **quality at fair price** y la opinión de valoración es **justo**. No obstante, el propio expediente considera incierto que exista un error de valoración y señala que los datos no bastan para demostrar una oportunidad con margen de seguridad.
 
 ## 6. Riesgos y Contra-Tesis
 
-**Caso bajista y riesgos principales:**
+### Caso bajista y riesgos principales
 
-- **Desaceleración del crecimiento o presión de márgenes:** una actualización de resultados o guía podría mostrar deterioro y conducir a revisiones de expectativas. DDD lo identifica como riesgo/catalizador, pero no aporta evidencia de que ya esté ocurriendo. [DDD, riesgos y catalizadores]
-- **Costes de insumos:** materias primas, energía, transporte y otros costes podrían reducir márgenes si Ecolab no logra compensarlos mediante precios, mezcla o productividad. [AOIF, paso 5]
-- **Menor actividad de clientes:** una contracción en mercados industriales, hoteleros, de servicios alimentarios u otros sectores atendidos podría afectar volumen e ingresos. [AOIF, paso 5]
-- **Riesgo de valoración:** los múltiplos informados por AOIF son elevados en términos absolutos —PER 41,11x y EV/EBITDA 22,74x—, pero carecen de fecha de referencia verificable. AOIF caracteriza el margen de seguridad como insuficiente y no estima un valor intrínseco independiente. [AOIF, paso 6]
-- **Comparabilidad de datos:** las observaciones de crecimiento de 12,7% y 9,33% no coinciden y no especifican períodos comparables. Esto limita la confianza en la lectura de crecimiento. [DDD, dominio de crecimiento; AOIF, paso 2]
-- **Riesgo ESG y cadena de suministro:** el análisis recibido señala exposición a temas de agua, higiene y prevención de infecciones, pero no aporta métricas suficientes para evaluar impactos, riesgos o resultados ESG. La clasificación de DDD es «medio_riesgo» y debe leerse con esa limitación. [DDD, dominio ESG]
+- **Crecimiento menos rentable de lo que sugieren los ingresos:** el crecimiento observado podría provenir de adquisiciones, divisas, precios o mezcla, y no traducirse en crecimiento orgánico rentable ni en mayor caja. [DDD]
+- **Presión competitiva y pérdida de clientes:** una menor capacidad para retener clientes o trasladar precios podría afectar ingresos y márgenes. AOIF clasifica este riesgo de negocio como de impacto alto y probabilidad media.
+- **Costos de insumos y operación:** aumentos en materias primas, energía, transporte o mano de obra que no puedan compensarse oportunamente podrían presionar los márgenes. AOIF los clasifica como riesgo macro de impacto medio y probabilidad media.
+- **Expectativas y valoración:** si el crecimiento o la expansión de márgenes quedan por debajo de las expectativas del mercado, podría comprimirse la valoración. DDD lo señala como riesgo de impacto medio y probabilidad media.
+- **Riesgo de ejecución:** el crecimiento de ingresos puede no traducirse en crecimiento de FCF, especialmente si influyen adquisiciones, mezcla o necesidades de capital.
 
-**Triggers de falsación de la tesis:**
+### Triggers de falsación
 
-1. Resultados comparables que confirmen una desaceleración sostenida o presión de márgenes sin compensación suficiente mediante precios, mezcla o eficiencia.
-2. Evidencia de deterioro de la generación de caja o de una conversión persistentemente débil de beneficios a FCF.
-3. Datos que contradigan la recurrencia, la retención de clientes o la relevancia económica de los servicios y soluciones integradas.
-4. Evidencia de que el crecimiento o los retornos sobre capital informados no se sostienen al validarlos con estados financieros y períodos comparables.
+La tesis favorable perdería fuerza si resultados futuros muestran desaceleración persistente, presión de márgenes, deterioro de retención o una conversión débil de beneficios a caja. También sería necesario revisar la tesis si los datos verificables contradicen la recurrencia esperada o muestran que los costos de cambio no sostienen la relación con los clientes.
 
-DDD indica que no se ha aportado evidencia nueva que demuestre pérdida del moat, destrucción de capital por la dirección o fin del crecimiento, y mantiene la tesis activa. Esta conclusión describe el estado de la evidencia recibida; no descarta esos riesgos.
+No se aportó evidencia que confirme que el moat haya desaparecido o que la dirección esté destruyendo capital. La integridad de tesis de DDD permanece activa, sin flags señalados, pero esto no elimina los riesgos anteriores.
 
 ## 7. Catalizadores y Timeline
 
-| Evento o catalizador | Fecha / horizonte | Impacto potencial | Probabilidad informada | Estado y limitaciones |
-|---|---|---|---:|---|
-| Resultados futuros con desglose de crecimiento orgánico, precio, adquisiciones y divisas, y datos de conversión de caja | Medio plazo; fecha concreta no indicada | Medio | 45% | Catalizador vigente según DDD. Podría ayudar a confirmar o cuestionar el crecimiento rentable; la confianza se califica como baja. |
-| Resultados o actualización de guía que revelen desaceleración o presión de márgenes | Corto plazo; fecha concreta no indicada | Medio | 35% | Riesgo/catalizador vigente según DDD. No se aporta una actualización que confirme que el deterioro ya se haya producido; la confianza se califica como baja. |
-| Consenso de objetivos de analistas observado | 2026-12-02 | Referencia de valoración; no es un evento operativo | No indicada | Media: USD 342,95; mínimo: USD 310; máximo: USD 385, según DDD. |
+| Catalizador o evento | Fecha esperada | Impacto potencial | Estado y evidencia |
+|---|---|---|---|
+| Próximos resultados y guía con desglose de crecimiento orgánico, precio, adquisiciones y divisas | Corto plazo; fecha no especificada | Medio | DDD asigna probabilidad de 50% a un catalizador favorable. Confianza baja; falta el calendario de resultados y evidencia primaria. |
+| Evidencia de conversión de beneficios a caja y evolución de márgenes | Corto plazo; fecha no especificada | Medio | Parte de la revisión de resultados prevista por DDD; se requieren series comparables de FCF y beneficios. |
+| Actualización de resultados o guía que revele desaceleración o presión de márgenes | Corto plazo; fecha no especificada | Medio, negativo | DDD asigna probabilidad de 30%; confianza baja. No se aportó evidencia de una revisión de guía ya confirmada. |
 
-Las probabilidades son estimaciones incluidas en DDD, no frecuencias observadas ni pronósticos respaldados por datos primarios. No se especifican fechas de publicación de resultados ni otros eventos corporativos concretos.
+Las probabilidades son estimaciones del análisis recibido, no resultados observados ni previsiones verificadas. No hay fechas de publicación concretas en los materiales.
 
 ## 8. Marco de Valoración
 
-AOIF informa PER de 41,11x y EV/EBITDA de 22,74x, y clasifica el margen de seguridad como «insuficiente». Los múltiplos se reproducen tal como fueron aportados, pero no se dispone de una fecha de cotización que permita interpretarlos como múltiplos actuales o compararlos de forma fiable. AOIF señala que no puede estimar independientemente el valor intrínseco con la información recibida. [AOIF, paso 6]
+AOIF informa un PER de **41,11**, EV/EBITDA de **22,74** y margen de seguridad **insuficiente**, pero no aporta precio verificable, fecha de referencia ni datos subyacentes que permitan reproducir las métricas. También informa un FCF yield de **0%**, cifra que requiere aclarar su cálculo y período.
 
-DDD informa, con fecha 2026-12-02, un consenso observado de objetivos de analistas de USD 342,95, con un rango de USD 310 a USD 385. DDD advierte que la cotización disponible y esos objetivos tienen fechas distintas; por ello, la comparación no constituye una estimación independiente del valor razonable. La conclusión sobre error de valoración en DDD es **incierta**. [DDD, error de valoración]
+DDD recoge una cotización de **303,01 USD** observada el **30-10-2026** y un consenso de objetivos de analistas de **347,33 USD** observado el **31-12-2026**. La diferencia entre precio y objetivo no constituye por sí sola una valoración intrínseca ni prueba una infravaloración.
 
-El análisis de escenarios de DDD utiliza como referencias el límite inferior y superior de ese rango de objetivos:
+Como anclas de escenario a **31-12-2026**, con horizonte al **31-12-2027**, DDD presenta **310 USD** para el escenario bajista y **385 USD** para el alcista. Según la descripción del análisis, son referencias limitadas a los extremos del rango de objetivos observado, no estimaciones independientes de valor razonable. El escenario alcista requiere que el negocio sostenga su desempeño; no se aporta un modelo financiero que cuantifique esos supuestos.
 
-| Escenario | Referencia de precio | Interpretación |
-|---|---:|---|
-| Bajista | USD 310 | Límite inferior de los objetivos observados; no es una valoración fundamental independiente. |
-| Alcista | USD 385 | Límite superior de los objetivos observados; no es una valoración fundamental independiente. |
-
-No se proporciona un precio actual con fecha comparable, por lo que no se calcula potencial de retorno ni sensibilidad porcentual. La clasificación «justo» de DDD debe entenderse como opinión del análisis recibido, no como conclusión sustentada aquí por una valoración independiente.
-
-**Metodología apropiada para una actualización futura:** contrastar múltiplos con crecimiento y márgenes normalizados; valorar el FCF con supuestos explícitos de crecimiento, conversión de caja, inversión, deuda y coste de capital; y comparar resultados con compañías relevantes, incluidas [[DD]] y [[DOW]], sin asumir equivalencia de negocios. Para una sensibilidad útil hacen falta, como mínimo, precio contemporáneo, estados financieros comparables, deuda neta y supuestos explícitos de valoración.
+Para una valoración más robusta convendría contrastar múltiplos con crecimiento orgánico, márgenes y conversión de caja normalizados, y desarrollar escenarios con inversión, capital de trabajo y estructura de capital explícitos. Los materiales disponibles no permiten realizar una sensibilidad fiable ni calcular un valor intrínseco independiente. La conclusión de DDD es **incierta** respecto a un posible error de valoración; la opinión indicada es **justo**, no una recomendación formal.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cuál era la cotización de ECL al 2026-12-02 y cuál es la fecha exacta de los múltiplos PER, EV/EBITDA y rendimiento de FCF informados?
-2. ¿Qué períodos cubren las cifras de crecimiento de ingresos de 12,7% y 9,33%, y por qué difieren?
-3. ¿A qué período corresponde el margen operativo de 18,54%? ¿Cómo se compara con períodos anteriores usando la misma definición?
-4. ¿Cómo se calcula el ROIC de 12,24% y cómo evoluciona frente a su coste de capital?
-5. ¿Se puede reconciliar el FCF TTM de USD 1.870 millones al 2026-09-30 con flujo de caja operativo y capex reportados?
-6. ¿Cuál es la deuda neta, el calendario de vencimientos y la cobertura de intereses?
-7. ¿Qué proporción de ingresos proviene de contratos, consumibles, servicios, productos y ventas puntuales? ¿Qué indicadores disponibles describen renovaciones, retención o costes de cambio?
-8. ¿Cómo se distribuyen ingresos y rentabilidad por segmento y geografía?
-9. ¿Qué evidencia respalda las calificaciones de posición de liderazgo y moat amplio: cuota de mercado, retención, duración de relaciones o resultados frente a competidores?
-10. ¿Qué métricas ESG y de cadena de suministro permiten evaluar impactos y riesgos relacionados con agua, productos, proveedores y operaciones?
-11. ¿Cómo se relacionan la remuneración ejecutiva y la propiedad de insiders con el desempeño de largo plazo? ¿Cuál es la composición y el nivel de independencia del consejo?
-12. ¿Qué cotización y supuestos sustentan la clasificación de valoración «justa» y cómo se compara con un valor intrínseco calculado de forma independiente?
+1. ¿Cuál es el crecimiento orgánico, y qué parte corresponde a precio, volumen, adquisiciones y divisas?
+2. ¿A qué períodos, fuentes y metodologías corresponden el crecimiento de ingresos, el margen operativo y el ROIC informados por AOIF?
+3. ¿Cómo evolucionan por segmento los ingresos, márgenes, ROIC y FCF a lo largo de varios ejercicios?
+4. ¿Cuál es la conversión de beneficios en caja, y cómo varía con capital de trabajo, inversión y adquisiciones?
+5. ¿Qué evidencia cuantitativa hay de retención de clientes, ingresos recurrentes, duración de contratos y costos de cambio?
+6. ¿Cómo se distribuyen los ingresos por geografía y por mercados finales?
+7. ¿Cuál es la deuda neta, su calendario de vencimientos y la liquidez disponible?
+8. ¿Qué historial de asignación de capital, compras de acciones, adquisiciones y retornos a accionistas respalda la evaluación del management?
+9. ¿Cuáles son la estructura de propiedad de insiders, sus incentivos y la composición del consejo?
+10. ¿Cuál es la fecha de los próximos resultados y qué guía ofrece la compañía sobre crecimiento orgánico, precios, márgenes y caja?
+11. ¿Cómo se calculan el PER, EV/EBITDA y FCF yield reportados por AOIF, y cuál es su fecha de referencia verificable?
 
-**Agenda prioritaria:** validar las métricas con estados financieros y períodos comparables; obtener precio y múltiplos con una fecha común; revisar caja, deuda y conversión de beneficios en FCF; y documentar indicadores verificables de recurrencia, competencia, management y riesgos ESG.
+**Fuentes del expediente:** DDD, con observaciones fechadas al 30-10-2026, 30-09-2026 y 31-12-2026 según se indica; FCF TTM atribuido a StockAnalysis por DDD. AOIF, métricas sin fecha ni fuente especificadas en el material recibido.
 
 ---
 
