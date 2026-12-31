@@ -1,143 +1,6 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento interanual comparable de los ingresos por comisiones
-      del segmento en 2027 es inferior al 5%.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: HSBC no publica datos segmentarios suficientes para calcular la variación
-      frente a 2026.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El crecimiento interanual comparable de los ingresos por comisiones del segmento
-    en 2027 es inferior al 5%.
-  - HSBC no publica datos segmentarios suficientes para calcular la variación frente
-    a 2026.
-  horizon: medio
-  id: H1-OPP-MB-HSBC
-  opportunity_id: OPP-MB-HSBC
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-03-31'
-    expected: 5.0
-    met: null
-    metric: Crecimiento interanual comparable de los ingresos por comisiones de International
-      Wealth and Premier Banking
-    prediction: En los resultados de HSBC para el ejercicio 2027, los ingresos por
-      comisiones de International Wealth and Premier Banking crecerán al menos un
-      5% interanual en términos comparables frente a 2026.
-    unit: '%'
-  priority: important
-  probability: 0.5
-  rationale: La escala internacional y la oferta de gestión patrimonial y banca premier
-    podrían permitir crecer en ingresos recurrentes por comisiones. El contexto no
-    aporta datos de crecimiento ni de rentabilidad por segmento, por lo que esta hipótesis
-    debe validarse con resultados publicados y cifras comparables.
-  review_trigger: Dejar de creerla si los resultados anuales de 2027 muestran crecimiento
-    comparable inferior al 5%, o si HSBC deja de divulgar datos que permitan verificar
-    la métrica.
-  secondary_hypotheses: []
-  statement: El negocio International Wealth and Premier Banking aumentará sus ingresos
-    por comisiones en 2027, apoyado por la captación y monetización de clientes patrimoniales.
-  status: ACTIVE
-  ticker: HSBC
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El coste del riesgo de crédito de 2027 alcanza o supera 50 puntos básicos.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Las definiciones divulgadas impiden calcular el coste del riesgo de
-      forma comparable con la fórmula especificada.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El coste del riesgo de crédito de 2027 alcanza o supera 50 puntos básicos.
-  - Las definiciones divulgadas impiden calcular el coste del riesgo de forma comparable
-    con la fórmula especificada.
-  horizon: medio
-  id: H2-OPP-MB-HSBC
-  opportunity_id: OPP-MB-HSBC
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-03-31'
-    expected: 50.0
-    met: null
-    metric: Coste del riesgo de crédito
-    prediction: El coste del riesgo de crédito de HSBC para el ejercicio 2027 será
-      inferior a 50 puntos básicos, calculado como cargo por deterioro de préstamos
-      dividido por préstamos brutos promedio.
-    unit: puntos básicos, máximo
-  priority: critical
-  probability: 0.5
-  rationale: La calidad de activos condiciona la sostenibilidad de los beneficios
-    y la capacidad de reinvertir capital en un banco internacional. El material proporcionado
-    no incluye pérdidas crediticias, morosidad ni provisiones; por ello, el umbral
-    es una predicción que debe contrastarse con las divulgaciones futuras, no un dato
-    observado.
-  review_trigger: Dejar de creerla cuando los resultados anuales de 2027 indiquen
-    un coste del riesgo igual o superior a 50 puntos básicos, o cuando una actualización
-    de la metodología de HSBC impida una comparación válida.
-  secondary_hypotheses: []
-  statement: HSBC mantendrá un coste del riesgo crediticio inferior a 50 puntos básicos
-    durante 2027, sin que el crecimiento rentable dependa de una relajación sustancial
-    de los estándares de crédito.
-  status: ACTIVE
-  ticker: HSBC
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El ratio CET1 reportado al 31 de diciembre de 2027 es inferior al 13,5%.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: HSBC no publica el ratio CET1 correspondiente a esa fecha o una medida
-      reconciliable.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El ratio CET1 reportado al 31 de diciembre de 2027 es inferior al 13,5%.
-  - HSBC no publica el ratio CET1 correspondiente a esa fecha o una medida reconciliable.
-  horizon: medio
-  id: H3-OPP-MB-HSBC
-  opportunity_id: OPP-MB-HSBC
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-02-28'
-    expected: 13.5
-    met: null
-    metric: Ratio CET1 al cierre del ejercicio
-    prediction: El ratio CET1 reportado por HSBC al 31 de diciembre de 2027 será igual
-      o superior al 13,5%.
-    unit: '%'
-  priority: critical
-  probability: 0.5
-  rationale: El capital regulatorio es una restricción directa a la distribución de
-    capital y al crecimiento de los activos ponderados por riesgo. El contexto no
-    proporciona el nivel actual de CET1, las exigencias regulatorias ni una trayectoria
-    de capital; la hipótesis propone un umbral futuro verificable y no presupone que
-    el banco ya lo cumpla.
-  review_trigger: Dejar de creerla si la divulgación de resultados de 2027 muestra
-    un CET1 inferior al 13,5%, o si una revisión regulatoria publicada antes de esa
-    fecha vuelve no comparable el indicador.
-  secondary_hypotheses:
-  - H2-OPP-MB-HSBC
-  statement: HSBC conservará un colchón de capital CET1 de al menos 13,5% al cierre
-    de 2027, manteniendo capacidad para absorber pérdidas y financiar su actividad.
-  status: ACTIVE
-  ticker: HSBC
-  version: 1
-- confidence: 0.0
-  falsification:
   - condition: La rentabilidad total de HSBC menos la del índice de referencia es
       inferior a 5 puntos porcentuales durante el periodo definido.
     metric: ''
@@ -185,6 +48,150 @@ hypotheses:
   statement: La rentabilidad total de la acción ordinaria de HSBC cotizada en Londres
     superará la del índice STOXX Europe 600 Banks durante los doce meses posteriores
     al corte.
+  status: ACTIVE
+  ticker: HSBC
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El crecimiento de ingresos por comisiones de Wealth and Personal Banking
+      en moneda constante es inferior al 8% interanual.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La entidad no publica datos que permitan comparar esos ingresos con
+      los del ejercicio 2026.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El crecimiento de ingresos por comisiones de Wealth and Personal Banking en moneda
+    constante es inferior al 8% interanual.
+  - La entidad no publica datos que permitan comparar esos ingresos con los del ejercicio
+    2026.
+  horizon: medio
+  id: H1-OPP-MB-HSBC
+  opportunity_id: OPP-MB-HSBC
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-03-31'
+    expected: 8.0
+    met: null
+    metric: Crecimiento interanual de ingresos por comisiones de Wealth and Personal
+      Banking en moneda constante
+    prediction: En los resultados del ejercicio 2027 publicados hasta 2028-03-31,
+      los ingresos por comisiones de Wealth and Personal Banking serán al menos un
+      8% superiores a los del ejercicio 2026, en moneda constante.
+    unit: porcentaje mínimo
+  priority: important
+  probability: 0.5
+  rationale: La presencia del grupo en Hong Kong y otros mercados asiáticos, junto
+    con su actividad de banca patrimonial y Premier, ofrece un mecanismo plausible
+    para elevar comisiones mediante captación de activos y mayor actividad de clientes.
+    La información disponible no confirma que ese crecimiento ya esté ocurriendo;
+    la hipótesis se comprobará con resultados segmentados y conciliaciones de moneda
+    constante.
+  review_trigger: Dejar de creerla si los resultados del ejercicio 2027, o una actualización
+    oficial anterior, muestran crecimiento interanual inferior al 8% en moneda constante.
+  secondary_hypotheses: []
+  statement: El negocio de Wealth and Personal Banking de HSBC aumentará sus ingresos
+    por comisiones en el ejercicio 2027, en moneda constante, frente a 2026.
+  status: ACTIVE
+  ticker: HSBC
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La RoTE reportada para el ejercicio 2027 es inferior al 15%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: HSBC no publica una medida de RoTE comparable para el ejercicio 2027.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La RoTE reportada para el ejercicio 2027 es inferior al 15%.
+  - HSBC no publica una medida de RoTE comparable para el ejercicio 2027.
+  horizon: medio
+  id: H2-OPP-MB-HSBC
+  opportunity_id: OPP-MB-HSBC
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-03-31'
+    expected: 15.0
+    met: null
+    metric: RoTE del ejercicio 2027
+    prediction: La RoTE de HSBC para el ejercicio 2027 será igual o superior al 15%,
+      usando la definición y el tratamiento de partidas significativas que la entidad
+      aplique en sus resultados anuales.
+    unit: porcentaje mínimo
+  priority: critical
+  probability: 0.5
+  rationale: La rentabilidad consolidada depende de la combinación de ingresos por
+    intereses y comisiones, gastos, deterioros crediticios y capital empleado. Una
+    RoTE sostenida por encima del umbral propuesto respaldaría la conversión de ingresos
+    en beneficios, pero la evidencia disponible no permite inferirlo a partir de los
+    ingresos TTM por sí solos.
+  review_trigger: Dejar de creerla cuando la publicación anual del ejercicio 2027
+    indique una RoTE inferior al 15%, o cuando una actualización oficial del grupo
+    anticipe ese resultado.
+  secondary_hypotheses:
+  - H1-OPP-MB-HSBC
+  statement: HSBC mantendrá una rentabilidad sobre el capital tangible (RoTE) de al
+    menos el 15% en el ejercicio 2027, antes de partidas significativas según la definición
+    reportada por la entidad.
+  status: ACTIVE
+  ticker: HSBC
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La rentabilidad total de HSBC menos la del MSCI World Banks es inferior
+      a 5 puntos porcentuales en el periodo definido.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: No se pueden obtener precios ajustados por dividendos comparables para
+      HSBC y el índice durante todo el periodo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La rentabilidad total de HSBC menos la del MSCI World Banks es inferior a 5 puntos
+    porcentuales en el periodo definido.
+  - No se pueden obtener precios ajustados por dividendos comparables para HSBC y
+    el índice durante todo el periodo.
+  horizon: medio
+  id: H3-OPP-MB-HSBC
+  opportunity_id: OPP-MB-HSBC
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-31'
+    expected: 5.0
+    met: null
+    metric: Rentabilidad total relativa de HSBC frente al MSCI World Banks
+    prediction: Entre el cierre del 2026-12-31 y el cierre del 2027-12-31, la rentabilidad
+      total de HSBC, incluidos dividendos y medida en dólares estadounidenses, superará
+      en al menos 5 puntos porcentuales la rentabilidad total del índice MSCI World
+      Banks en dólares estadounidenses.
+    unit: puntos porcentuales mínimos
+  priority: important
+  probability: 0.5
+  rationale: Si el crecimiento de comisiones se convierte en rentabilidad y el grupo
+    mantiene una RoTE elevada, el mercado podría valorar favorablemente su capacidad
+    de generar beneficios. Sin embargo, la información disponible no demuestra infravaloración;
+    esta hipótesis evalúa rendimiento relativo observable y no presupone un precio
+    objetivo ni una brecha concreta frente al consenso.
+  review_trigger: Dejar de creerla al cierre del 2027-12-31 si la rentabilidad relativa
+    acumulada es inferior a 5 puntos porcentuales; una caída relativa superior a 5
+    puntos porcentuales antes de esa fecha también invalida la hipótesis como tesis
+    de seguimiento.
+  secondary_hypotheses:
+  - H1-OPP-MB-HSBC
+  - H2-OPP-MB-HSBC
+  statement: Las acciones de HSBC obtendrán una rentabilidad total superior a la de
+    un índice amplio de bancos globales durante los doce meses siguientes al 2026-12-31.
   status: ACTIVE
   ticker: HSBC
   version: 1

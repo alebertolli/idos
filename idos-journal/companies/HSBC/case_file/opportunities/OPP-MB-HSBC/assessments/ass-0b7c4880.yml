@@ -1,0 +1,37 @@
+confidence: LOW
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación requerida; evidencia fundamental incompleta'
+- 'Market error: No se puede validar un error de valoración con la evidencia del paquete;
+  el consenso es una referencia observada, no una valoración intrínseca propia.'
+- 'Thesis: HSBC opera en banca minorista, patrimonial, comercial e institucional,
+  con segmentos reportados en Hong Kong, Reino Unido, Corporate and Institutional
+  Banking e International Wealth and Premier Bankin'
+generated_at: '2026-12-31T20:11:24.939007-03:00'
+id: ass-0b7c4880
+recommendation: REVIEW
+risks:
+- fuente: stockanalysis.com, financieros de HSBC
+  implicacion: La serie no permite inferir una tendencia estable de generación de
+    caja sin mayor detalle y conciliación de períodos.
+  observacion: El flujo de caja libre reportado para TTM al 2026-09-30 es negativo,
+    mientras que la serie anual muestra alternancia entre valores positivos y negativos.
+  periodo: TTM al 2026-09-30 y ejercicios FY 2022–FY 2025
+  url: https://stockanalysis.com/stocks/hsbc/financials/
+- fuente: stockanalysis.com, estadísticas de HSBC
+  implicacion: No se puede evaluar con estos datos la cobertura de intereses ni el
+    apalancamiento deuda/EBITDA.
+  observacion: El paquete no aporta valores utilizables de EBITDA ni EBIT para el
+    período TTM al 2026-09-30.
+  periodo: TTM al 2026-09-30
+  url: https://stockanalysis.com/stocks/HSBC/statistics/
+- fuente: stockanalysis.com, estadísticas de HSBC
+  implicacion: No se puede medir dilución interanual ni crecimiento del número de
+    acciones.
+  observacion: La serie de acciones diluidas u ordinarias no contiene observaciones
+    históricas comparables en el paquete.
+  periodo: Dato de acciones informado al 2026-09-30; sin serie histórica
+  url: https://stockanalysis.com/stocks/HSBC/statistics/
+score: 45
+status: COMPLETED
+version: '3.0'

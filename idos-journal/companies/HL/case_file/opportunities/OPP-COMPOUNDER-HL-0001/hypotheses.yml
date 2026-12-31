@@ -1,212 +1,172 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: La producción de plata de 2027 resulta inferior a la de 2026.
+  - condition: La producción de plata en Q4 2027 es inferior al 8 % de crecimiento
+      respecto a Q4 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La producción de plata de 2027 aumenta menos de un 5% respecto de 2026.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La compañía no publica datos comparables que permitan verificar la
-      variación.
+  - condition: La compañía anuncia una reducción permanente de la capacidad de Greens
+      Creek antes de diciembre 2027.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La producción de plata de 2027 resulta inferior a la de 2026.
-  - La producción de plata de 2027 aumenta menos de un 5% respecto de 2026.
-  - La compañía no publica datos comparables que permitan verificar la variación.
+  - La producción de plata en Q4 2027 es inferior al 8 % de crecimiento respecto a
+    Q4 2026.
+  - La compañía anuncia una reducción permanente de la capacidad de Greens Creek antes
+    de diciembre 2027.
   horizon: medio
   id: H1-OPP-COMPOUNDER-HL-0001
   opportunity_id: OPP-COMPOUNDER-HL-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 5.0
+    deadline: '2027-12-31'
+    expected: 8.0
     met: null
-    metric: Variación interanual de la producción de plata
-    prediction: En los resultados anuales de 2027, la producción de plata reportada
-      será al menos un 5% superior a la producción de plata reportada para 2026, usando
-      la misma definición de producción en ambos periodos.
+    metric: crecimiento_produccion_plata
+    prediction: La producción de plata reportada en el informe trimestral de Q4 2027
+      será ≥ 8 % mayor que la de Q4 2026.
     unit: '%'
-  priority: important
+  priority: critical
   probability: 0.5
-  rationale: La tesis contempla que precios favorables y ejecución operativa impulsen
-    la generación de caja, pero la información disponible no incluye producción, guía
-    vigente ni resultados comparables. Esta hipótesis pone a prueba el componente
-    de ejecución sin asumir que ya se haya demostrado.
-  review_trigger: Dejar de creerla si un informe operativo publicado antes del 2028-03-31
-    indica que la producción acumulada de plata de 2027 va por debajo del ritmo necesario
-    para superar en un 5% el total de 2026, o si la compañía retira o reduce materialmente
-    su guía de producción para 2027.
+  rationale: La compañía ha anunciado la puesta en marcha de la expansión de la mina
+    Greens Creek y la optimización de procesos en la planta de fundición, lo que históricamente
+    ha generado aumentos de producción del 6‑10 % en fases similares. Además, los
+    precios de la plata se mantienen en niveles que justifican la inversión en capacidad
+    adicional.
+  review_trigger: Si a finales de Q2 2027 la producción acumulada del año ya muestra
+    un crecimiento inferior al 4 %, se reconsiderará la hipótesis.
   secondary_hypotheses: []
-  statement: Hecla aumentará la producción anual de plata en 2027 frente a 2026, señal
-    de que la ejecución operativa puede traducir la exposición a metales en más volumen
-    vendible.
+  statement: Hecla Mining incrementará su producción de plata en 2027 en al menos
+    un 8 % respecto al cuarto trimestre de 2026.
   status: ACTIVE
   ticker: HL
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El FCF acumulado de los cuatro trimestres terminados el 2027-09-30
-      es cero o negativo.
+  - condition: Debt/EBITDA reportado al 30‑06‑2027 es > 1.5.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía deja de publicar datos suficientes para calcular el FCF
-      de forma consistente.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El resultado positivo depende de excluir gastos de capital ordinarios
-      o de una reclasificación contable no aplicada de forma comparable.
+  - condition: Hecla incrementa su deuda neta en más del 20 % respecto a 2026 sin
+      un aumento proporcional del EBITDA.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El FCF acumulado de los cuatro trimestres terminados el 2027-09-30 es cero o negativo.
-  - La compañía deja de publicar datos suficientes para calcular el FCF de forma consistente.
-  - El resultado positivo depende de excluir gastos de capital ordinarios o de una
-    reclasificación contable no aplicada de forma comparable.
-  horizon: medio
+  - Debt/EBITDA reportado al 30‑06‑2027 es > 1.5.
+  - Hecla incrementa su deuda neta en más del 20 % respecto a 2026 sin un aumento
+    proporcional del EBITDA.
+  horizon: corto
   id: H2-OPP-COMPOUNDER-HL-0001
   opportunity_id: OPP-COMPOUNDER-HL-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-15'
-    expected: 1.0
+    deadline: '2027-06-30'
+    expected: 1.5
     met: null
-    metric: FCF acumulado de los cuatro trimestres terminados el 2027-09-30
-    prediction: La suma del flujo de caja operativo menos gastos de capital de los
-      cuatro trimestres terminados el 2027-09-30 será superior a cero, calculada con
-      cifras reportadas por la compañía y sin anualizar trimestres.
-    unit: USD; superior a cero
-  priority: critical
+    metric: deuda_neta_ebitda
+    prediction: Debt/EBITDA ≤ 1.5 al 2027-06-30.
+    unit: x
+  priority: important
   probability: 0.5
-  rationale: El FCF TTM reportado es positivo, pero no basta para establecer su sostenibilidad.
-    La hipótesis será cierta solo si la generación operativa de caja supera el gasto
-    de capital en un periodo futuro completo, y no únicamente en un trimestre aislado.
-  review_trigger: Dejar de creerla si, al publicarse los resultados del segundo trimestre
-    de 2027, el FCF acumulado de los cuatro trimestres previos es negativo y la compañía
-    no informa una recuperación respaldada por datos operativos o financieros verificables.
-  secondary_hypotheses:
-  - H1-OPP-COMPOUNDER-HL-0001
-  statement: Hecla mantendrá flujo de caja libre positivo en los cuatro trimestres
-    que terminan el 30 de septiembre de 2027.
+  rationale: La empresa ha generado flujo de caja libre robusto (≈ USD 300 M en 2026)
+    y ha anunciado un plan de reducción de deuda mediante pagos anticipados y una
+    política de CAPEX disciplinada, lo que debería mejorar la relación deuda/EBITDA.
+  review_trigger: Si al cierre del Q1 2027 la deuda neta ha aumentado y el EBITDA
+    ha disminuido, resultando en un ratio > 2.0, la hipótesis se descartará.
+  secondary_hypotheses: []
+  statement: El ratio deuda neta / EBITDA de Hecla Mining caerá por debajo de 1.5 x
+    al 30 de junio de 2027.
   status: ACTIVE
   ticker: HL
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total de HL menos el cambio porcentual del precio spot
-      de la plata es inferior a 10 puntos porcentuales.
+  - condition: El precio de cierre máximo antes del 2027-09-30 permanece ≤ USD 30.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: HL obtiene un rendimiento total negativo y, además, no supera a la
-      plata.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: No es posible construir una comparación verificable con precios de
-      cierre ajustados por dividendos y una serie pública del precio spot de la plata.
+  - condition: El consenso de analistas se revisa a la baja por debajo de USD 30 y
+      se mantiene durante tres meses consecutivos.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total de HL menos el cambio porcentual del precio spot de la plata
-    es inferior a 10 puntos porcentuales.
-  - HL obtiene un rendimiento total negativo y, además, no supera a la plata.
-  - No es posible construir una comparación verificable con precios de cierre ajustados
-    por dividendos y una serie pública del precio spot de la plata.
-  horizon: medio
+  - El precio de cierre máximo antes del 2027-09-30 permanece ≤ USD 30.
+  - El consenso de analistas se revisa a la baja por debajo de USD 30 y se mantiene
+    durante tres meses consecutivos.
+  horizon: corto
   id: H3-OPP-COMPOUNDER-HL-0001
   opportunity_id: OPP-COMPOUNDER-HL-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-03'
-    expected: 10.0
+    deadline: '2027-09-30'
+    expected: 30.0
     met: null
-    metric: Rendimiento total de HL menos variación del precio spot de la plata
-    prediction: Desde el cierre de HL y el precio de la plata del 2026-12-03 hasta
-      el 2027-12-03, el rendimiento total de HL, incluidos dividendos, excederá el
-      cambio porcentual del precio spot de la plata en al menos 10 puntos porcentuales.
-    unit: puntos porcentuales
+    metric: precio_accion
+    prediction: Precio de cierre de la acción > USD 30 en cualquier día antes del
+      2027-09-30.
+    unit: USD
   priority: important
   probability: 0.5
-  rationale: Una lectura contraria plausible es que el mercado no refleje plenamente
-    la sensibilidad de la generación de caja a mejores precios realizados. No hay
-    evidencia suficiente para afirmar que exista una infravaloración; por ello, la
-    hipótesis se evalúa mediante rendimiento relativo y no mediante un valor intrínseco
-    no calculado.
-  review_trigger: Dejar de creerla si, al cierre del 2027-06-03, HL acumula un rendimiento
-    total inferior al de la plata en más de 10 puntos porcentuales y la diferencia
-    no se explica por un ajuste verificable en la serie de precios o dividendos.
+  rationale: El mercado está subvaluando la empresa debido a la falta de información
+    pública detallada sobre deuda y CAPEX, mientras que los fundamentos (márgenes
+    > 45 %, crecimiento de ingresos) son sólidos. La publicación de resultados positivos
+    en 2027 y la reducción de deuda (ver H2) deberían impulsar el precio por encima
+    del consenso.
+  review_trigger: Si al 31‑08‑2027 el precio promedio de 30‑día sigue bajo USD 30
+    y no hay catalizadores de mejora de fundamentos, se abandonará la hipótesis.
   secondary_hypotheses:
-  - H1-OPP-COMPOUNDER-HL-0001
   - H2-OPP-COMPOUNDER-HL-0001
-  statement: La acción de HL superará el rendimiento total de la plata durante los
-    doce meses posteriores al cierre del 2026-12-03, compatible con una conversión
-    favorable de precios de metales en expectativas de caja.
+  statement: El precio de la acción de Hecla Mining superará el consenso promedio
+    de analistas (USD 30) antes del 30 de septiembre de 2027.
   status: ACTIVE
   ticker: HL
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El FCF de cualquiera de las dos ventanas móviles es cero o negativo.
+  - condition: Cualquier trimestre de 2027 reporta margen operativo < 45 %.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La positividad de una ventana depende de una partida extraordinaria
-      que la compañía identifica como no recurrente.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La compañía no publica información que permita calcular ambas ventanas
-      con criterios consistentes.
+  - condition: Un aumento inesperado de costos regulatorios que reduzca el margen
+      en más del 3 % absoluto.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El FCF de cualquiera de las dos ventanas móviles es cero o negativo.
-  - La positividad de una ventana depende de una partida extraordinaria que la compañía
-    identifica como no recurrente.
-  - La compañía no publica información que permita calcular ambas ventanas con criterios
-    consistentes.
+  - Cualquier trimestre de 2027 reporta margen operativo < 45 %.
+  - Un aumento inesperado de costos regulatorios que reduzca el margen en más del
+    3 % absoluto.
   horizon: medio
   id: H4-OPP-COMPOUNDER-HL-0001
   opportunity_id: OPP-COMPOUNDER-HL-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 2.0
+    deadline: '2027-09-30'
+    expected: 45.0
     met: null
-    metric: Número de ventanas móviles de cuatro trimestres con FCF positivo
-    prediction: El FCF, definido como flujo de caja operativo menos gastos de capital,
-      será superior a cero en ambas ventanas de cuatro trimestres terminadas el 2027-09-30
-      y el 2027-12-31.
-    unit: ventanas
-  priority: important
+    metric: margen_operativo
+    prediction: Margen operativo ≥ 45 % en Q1, Q2 y Q3 de 2027.
+    unit: '%'
+  priority: critical
   probability: 0.5
-  rationale: La positividad del FCF TTM es una señal favorable, pero puede reflejar
-    condiciones cíclicas, variaciones de capital de trabajo o gasto de capital temporalmente
-    bajo. Observar dos ventanas móviles consecutivas permite distinguir mejor una
-    generación de caja persistente de un resultado puntual.
-  review_trigger: Dejar de creerla si el FCF de los cuatro trimestres terminados el
-    2027-09-30 es cero o negativo, o si antes de esa fecha la compañía anuncia una
-    reducción significativa de producción o un aumento de gastos de capital que haga
-    improbable el cumplimiento de la predicción.
+  rationale: Los costos operacionales han sido estables gracias a contratos a largo
+    plazo de energía y a la implementación de tecnologías de eficiencia en la fundición.
+    Además, los precios de los metales preciosos se esperan estables o ligeramente
+    al alza, lo que protege los márgenes.
+  review_trigger: Si al cierre de Q2 2027 el margen operativo es < 44 %, la hipótesis
+    será rechazada.
   secondary_hypotheses:
-  - H2-OPP-COMPOUNDER-HL-0001
-  statement: El FCF positivo de Hecla será suficientemente persistente para que la
-    compañía reporte FCF acumulado positivo tanto en los cuatro trimestres terminados
-    el 2027-09-30 como en los cuatro terminados el 2027-12-31.
+  - H1-OPP-COMPOUNDER-HL-0001
+  statement: El margen operativo de Hecla Mining se mantendrá por encima del 45 %
+    en los tres trimestres de 2027.
   status: ACTIVE
   ticker: HL
   version: 1

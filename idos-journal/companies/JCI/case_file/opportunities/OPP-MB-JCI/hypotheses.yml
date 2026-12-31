@@ -1,220 +1,192 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total de JCI menos el rendimiento total de XLI durante
-      el periodo es inferior a 5 puntos porcentuales.
+  - condition: El crecimiento orgánico de ventas del ejercicio fiscal 2028 es inferior
+      a 3%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: No se dispone de datos de precios ajustados por dividendos para comparar
-      ambos instrumentos de forma consistente.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El rendimiento total de JCI menos el rendimiento total de XLI durante el periodo
-    es inferior a 5 puntos porcentuales.
-  - No se dispone de datos de precios ajustados por dividendos para comparar ambos
-    instrumentos de forma consistente.
-  horizon: medio
-  id: H4-OPP-MB-JCI
-  opportunity_id: OPP-MB-JCI
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-11-22'
-    expected: 5.0
-    met: null
-    metric: Rendimiento total de JCI menos rendimiento total de XLI
-    prediction: Entre el 2026-11-22 y el 2027-11-22, el rendimiento total de JCI,
-      incluidos dividendos, superará en al menos 5 puntos porcentuales el rendimiento
-      total de XLI, en dólares estadounidenses.
-    unit: puntos porcentuales o más
-  priority: informational
-  probability: 0.5
-  rationale: Si el crecimiento operativo se acompaña de expansión del margen bruto
-    y conversión recurrente de flujo de caja libre, podría mejorar la confianza del
-    mercado en la calidad de las ganancias y respaldar una valoración relativa más
-    alta. El contexto no permite establecer la valoración actual ni confirmar una
-    ventaja competitiva, por lo que esta hipótesis se limita a un resultado observable
-    de mercado.
-  review_trigger: Dejar de creerla el 2027-11-22 si JCI no supera a XLI por al menos
-    5 puntos porcentuales en rendimiento total; antes de esa fecha, reconsiderarla
-    si JCI comunica que no espera cumplir sus perspectivas de crecimiento o flujo
-    de caja libre para el ejercicio fiscal 2027.
-  secondary_hypotheses:
-  - H1-OPP-MB-JCI
-  - H2-OPP-MB-JCI
-  - H3-OPP-MB-JCI
-  statement: La evidencia de crecimiento y conversión de caja permitirá que la acción
-    de JCI supere el rendimiento total del ETF Industrial Select Sector SPDR (XLI)
-    durante los siguientes doce meses.
-  status: ACTIVE
-  ticker: JCI
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El crecimiento interanual de ingresos del periodo es inferior al 5%.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El margen bruto acumulado cae más de 0,5 puntos porcentuales frente
-      al periodo comparable.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La compañía informa que el crecimiento se debe principalmente a adquisiciones
-      o efectos de conversión de divisas, sin crecimiento orgánico positivo.
+  - condition: Las ventas orgánicas caen interanualmente en dos trimestres consecutivos
+      antes de la fecha objetivo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El crecimiento interanual de ingresos del periodo es inferior al 5%.
-  - El margen bruto acumulado cae más de 0,5 puntos porcentuales frente al periodo
-    comparable.
-  - La compañía informa que el crecimiento se debe principalmente a adquisiciones
-    o efectos de conversión de divisas, sin crecimiento orgánico positivo.
+  - El crecimiento orgánico de ventas del ejercicio fiscal 2028 es inferior a 3%.
+  - Las ventas orgánicas caen interanualmente en dos trimestres consecutivos antes
+    de la fecha objetivo.
   horizon: medio
   id: H1-OPP-MB-JCI
   opportunity_id: OPP-MB-JCI
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
+    deadline: '2028-11-30'
     expected: 5.0
     met: null
-    metric: Crecimiento interanual de ingresos en cuatro trimestres y variación del
-      margen bruto
-    prediction: En el periodo de cuatro trimestres consecutivos que termine el 2027-12-02,
-      los ingresos reportados de JCI crecerán al menos un 5% interanual y el margen
-      bruto acumulado no caerá más de 0,5 puntos porcentuales frente al periodo comparable.
-    unit: '% de crecimiento mínimo; caída máxima del margen bruto de 0,5 puntos porcentuales'
+    metric: crecimiento orgánico de ventas del ejercicio fiscal 2028 frente al ejercicio
+      fiscal 2027
+    prediction: En el ejercicio fiscal 2028, el crecimiento orgánico de ventas será
+      de al menos 5% frente al ejercicio fiscal 2027.
+    unit: '%'
   priority: important
   probability: 0.5
-  rationale: La información disponible indica que los ingresos y el margen bruto crecieron
-    entre FY 2023 y FY 2026. La combinación de venta, instalación y servicio de sistemas
-    de climatización, controles, gestión de edificios, refrigeración, seguridad y
-    protección contra incendios puede sostener la demanda; sin embargo, no se dispone
-    de datos por línea que permitan verificar qué actividades impulsan el crecimiento.
-  review_trigger: Dejar de creerla si dos informes trimestrales consecutivos publicados
-    antes del 2027-12-02 muestran crecimiento orgánico interanual nulo o negativo,
-    o si el margen bruto cae más de 0,5 puntos porcentuales en ambos periodos.
+  rationale: La combinación de HVAC, controles, seguridad y protección contra incendios
+    puede generar demanda recurrente de mantenimiento y proyectos de actualización.
+    Sin datos aportados sobre cartera de pedidos o penetración, la hipótesis requiere
+    confirmación en resultados futuros.
+  review_trigger: Dejar de creerla si JCI informa crecimiento orgánico inferior a
+    3% para el ejercicio fiscal 2028 o emite una revisión que anticipe una caída orgánica
+    anual.
   secondary_hypotheses: []
-  statement: JCI mantendrá crecimiento de ingresos en sus operaciones durante los
-    próximos cuatro trimestres, sin sacrificar de forma material el margen bruto.
+  statement: JCI sostendrá el crecimiento orgánico de ventas mediante demanda de modernización,
+    instalación y servicio de sistemas para edificios.
   status: ACTIVE
   ticker: JCI
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El FCF TTM al 2027-12-02 es inferior al FCF TTM al 2026-12-02.
+  - condition: El margen operativo ajustado del ejercicio fiscal 2028 mejora menos
+      de 50 puntos básicos frente al ejercicio fiscal 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El FCF TTM crece menos del 10% y la compañía atribuye la diferencia
-      a una reducción temporal de inversión o a una liberación extraordinaria de capital
-      circulante.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La compañía cambia la definición de FCF de modo que impida una comparación
-      homogénea y no publica una conciliación suficiente.
+  - condition: El FCF ajustado representa menos de 80% del beneficio neto ajustado
+      del ejercicio fiscal 2028.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El FCF TTM al 2027-12-02 es inferior al FCF TTM al 2026-12-02.
-  - El FCF TTM crece menos del 10% y la compañía atribuye la diferencia a una reducción
-    temporal de inversión o a una liberación extraordinaria de capital circulante.
-  - La compañía cambia la definición de FCF de modo que impida una comparación homogénea
-    y no publica una conciliación suficiente.
+  - El margen operativo ajustado del ejercicio fiscal 2028 mejora menos de 50 puntos
+    básicos frente al ejercicio fiscal 2026.
+  - El FCF ajustado representa menos de 80% del beneficio neto ajustado del ejercicio
+    fiscal 2028.
   horizon: medio
   id: H2-OPP-MB-JCI
   opportunity_id: OPP-MB-JCI
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
-    expected: 10.0
+    deadline: '2028-11-30'
+    expected: 100.0
     met: null
-    metric: Variación interanual del FCF TTM
-    prediction: El FCF de los últimos doce meses reportado al 2027-12-02 será al menos
-      un 10% superior al FCF TTM correspondiente al 2026-12-02, calculado con la misma
-      definición y sobre la base de los informes de JCI.
-    unit: '% mínimo'
+    metric: variación del margen operativo ajustado frente al ejercicio fiscal 2026
+    prediction: En el ejercicio fiscal 2028, el margen operativo ajustado será al
+      menos 100 puntos básicos superior al del ejercicio fiscal 2026 y el FCF ajustado
+      será al menos 90% del beneficio neto ajustado.
+    unit: puntos básicos; con conversión de FCF ajustado igual o superior a 90% del
+      beneficio neto ajustado
   priority: critical
   probability: 0.5
-  rationale: El contexto disponible señala una recuperación del FCF TTM frente a FY
-    2025, pero no permite confirmar su sostenibilidad ni evaluar plenamente la reinversión,
-    las adquisiciones o los retornos sobre capital. La hipótesis requiere que la generación
-    de caja operativa supere las necesidades de inversión y no dependa de factores
-    transitorios de capital circulante.
-  review_trigger: Dejar de creerla si el FCF TTM publicado cae interanualmente en
-    dos informes trimestrales consecutivos antes del 2027-12-02, o si el informe anual
-    disponible para esa fecha muestra que el aumento depende principalmente de una
-    liberación no recurrente de capital circulante.
+  rationale: Un mayor peso de servicios, disciplina de precios y eficiencia de ejecución
+    podrían elevar la rentabilidad y la conversión de caja. El contexto no proporciona
+    series de márgenes ni FCF que permitan confirmar que esos factores ya estén actuando.
+  review_trigger: Abandonar la hipótesis si los resultados auditados del ejercicio
+    fiscal 2028 incumplen cualquiera de los dos umbrales de falsación.
   secondary_hypotheses:
   - H1-OPP-MB-JCI
-  statement: La recuperación del flujo de caja libre de JCI será sostenible y se traducirá
-    en un aumento del FCF de los últimos doce meses.
+  statement: La mejora operativa se traducirá en expansión de margen y una conversión
+    de flujo de caja libre sostenida, no solo en un repunte transitorio del FCF.
   status: ACTIVE
   ticker: JCI
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de JCI no supera la del índice S&P 500 Industrials
-      por al menos 5 puntos porcentuales al 2027-12-02.
+  - condition: El ROIC incremental calculado para los ejercicios fiscales 2027-2029
+      es inferior a 8%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: JCI registra una rentabilidad total inferior a la del índice durante
-      el periodo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La ventaja relativa de JCI se produce pese a una caída interanual del
-      FCF TTM o una contracción del margen bruto, lo que debilita el mecanismo propuesto.
+  - condition: JCI no revela datos suficientes para reconciliar NOPAT ajustado y capital
+      invertido, y el análisis con estados financieros disponibles tampoco permite
+      verificar un retorno de al menos 10%.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de JCI no supera la del índice S&P 500 Industrials por al
-    menos 5 puntos porcentuales al 2027-12-02.
-  - JCI registra una rentabilidad total inferior a la del índice durante el periodo.
-  - La ventaja relativa de JCI se produce pese a una caída interanual del FCF TTM
-    o una contracción del margen bruto, lo que debilita el mecanismo propuesto.
-  horizon: medio
+  - El ROIC incremental calculado para los ejercicios fiscales 2027-2029 es inferior
+    a 8%.
+  - JCI no revela datos suficientes para reconciliar NOPAT ajustado y capital invertido,
+    y el análisis con estados financieros disponibles tampoco permite verificar un
+    retorno de al menos 10%.
+  horizon: largo
   id: H3-OPP-MB-JCI
   opportunity_id: OPP-MB-JCI
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
-    expected: 5.0
+    deadline: '2029-11-30'
+    expected: 10.0
     met: null
-    metric: Rentabilidad total relativa de JCI frente al índice S&P 500 Industrials
-    prediction: Desde el cierre del 2026-12-02 hasta el cierre del 2027-12-02, la
-      rentabilidad total de JCI, incluidos dividendos, superará en al menos 5 puntos
-      porcentuales la rentabilidad total del índice S&P 500 Industrials en el mismo
-      periodo.
-    unit: puntos porcentuales de exceso de rentabilidad
-  priority: informational
+    metric: ROIC incremental acumulado de los ejercicios fiscales 2027-2029
+    prediction: Para el ejercicio fiscal 2029, el ROIC incremental acumulado de los
+      ejercicios fiscales 2027-2029 será al menos 10%, calculado como cambio en NOPAT
+      ajustado dividido por el cambio en capital invertido promedio, usando definiciones
+      consistentes.
+    unit: '%'
+  priority: critical
   probability: 0.5
-  rationale: El crecimiento de ingresos y margen bruto hasta FY 2026 y la recuperación
-    señalada del FCF TTM podrían respaldar la percepción del mercado si se mantienen.
-    No hay en el paquete estimaciones de beneficios, múltiplos ni objetivos de analistas,
-    por lo que la hipótesis se limita a una predicción relativa de rentabilidad y
-    no a una conclusión de valoración intrínseca.
-  review_trigger: Abandonar la hipótesis antes de la fecha objetivo si, al cierre
-    de cualquier trimestre posterior al 2026-12-02, JCI acumula una rentabilidad total
-    al menos 10 puntos porcentuales inferior a la del índice y, simultáneamente, el
-    FCF TTM cae interanualmente.
+  rationale: El mecanismo central de la tesis exige que la reinversión en capacidad,
+    tecnología y servicios produzca retornos económicos positivos. No se aportan datos
+    de ROIC, gasto de capital ni retornos incrementales, por lo que esta es una hipótesis
+    pendiente de validación y no una conclusión.
+  review_trigger: Dejar de creerla si el cálculo del ejercicio fiscal 2029 arroja
+    un ROIC incremental inferior a 8%, o si la dirección confirma que las inversiones
+    de crecimiento no alcanzan sus umbrales de retorno.
   secondary_hypotheses:
   - H1-OPP-MB-JCI
   - H2-OPP-MB-JCI
-  statement: JCI ofrecerá una rentabilidad total superior a la del índice S&P 500
-    Industrials en los próximos doce meses, aunque la información disponible no permite
-    afirmar que la acción esté infravalorada.
+  statement: La expansión de ventas y las inversiones de crecimiento generarán retornos
+    incrementales superiores al costo de capital, respaldando la sostenibilidad de
+    la mejora financiera.
+  status: ACTIVE
+  ticker: JCI
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La rentabilidad total acumulada de JCI queda por debajo de la del S&P
+      500 en la fecha objetivo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La rentabilidad total relativa de JCI frente al S&P 500 es inferior
+      a 10 puntos porcentuales al alcanzar la fecha objetivo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La rentabilidad total acumulada de JCI queda por debajo de la del S&P 500 en la
+    fecha objetivo.
+  - La rentabilidad total relativa de JCI frente al S&P 500 es inferior a 10 puntos
+    porcentuales al alcanzar la fecha objetivo.
+  horizon: largo
+  id: H4-OPP-MB-JCI
+  opportunity_id: OPP-MB-JCI
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2029-12-31'
+    expected: 10.0
+    met: null
+    metric: rentabilidad total acumulada relativa frente al S&P 500
+    prediction: Entre el 2026-12-31 y el 2029-12-31, la rentabilidad total de JCI,
+      incluidos dividendos reinvertidos, superará en al menos 10 puntos porcentuales
+      la rentabilidad total del S&P 500.
+    unit: puntos porcentuales
+  priority: important
+  probability: 0.5
+  rationale: 'La tesis plantea que el precio podría infravalorar la capacidad de crecimiento
+    y generación de caja; una mejora operativa verificable podría corregir esa brecha.
+    Sin datos de valoración actuales, esta hipótesis no presupone que JCI esté barata:
+    contrasta directamente el resultado bursátil con un índice de referencia.'
+  review_trigger: Abandonar la hipótesis en la fecha objetivo si JCI no supera al
+    S&P 500 por al menos 10 puntos porcentuales; revisarla antes si se incumplen H1
+    y H2 simultáneamente.
+  secondary_hypotheses:
+  - H1-OPP-MB-JCI
+  - H2-OPP-MB-JCI
+  statement: Si se confirman el crecimiento y la conversión de caja, la rentabilidad
+    total de la acción superará a la del mercado amplio en el horizonte de la hipótesis.
   status: ACTIVE
   ticker: JCI
   version: 1

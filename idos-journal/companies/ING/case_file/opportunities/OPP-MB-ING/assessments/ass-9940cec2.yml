@@ -1,0 +1,30 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación fundamental requerida'
+- 'Market error: No validado: el paquete no contiene una valoración propia defendible
+  ni datos suficientes para contrastarla con el precio.'
+- 'Thesis: La tesis a investigar es si ING puede sostener crecimiento de ingresos
+  y beneficios mediante su negocio bancario diversificado y convertirlo en retornos
+  atractivos para el capital. La evidencia dispon'
+generated_at: '2026-12-31T20:17:00.809259-03:00'
+id: ass-9940cec2
+recommendation: REVIEW
+risks:
+- fuente: StockAnalysis, Financials; FY 2024 y FY 2025.
+  riesgo: Los datos de FCF reportados son negativos en FY 2024 y FY 2025, pero la
+    métrica no se interpreta aquí como caja disponible para un banco y no permite
+    inferir por sí sola tensión de liquidez.
+- fuente: StockAnalysis, Financials; Current al 2026-09-30 y FY 2022–FY 2025.
+  riesgo: El net cash reportado es negativo y el total de deuda aumenta en la serie
+    disponible; estas partidas requieren interpretación bancaria y no sustituyen métricas
+    regulatorias de capital o liquidez.
+- fuente: Campos financieros disponibles al 2026-09-30.
+  riesgo: No hay evidencia en el paquete sobre morosidad, coste del riesgo, solvencia
+    regulatoria, concentración de cartera o sensibilidad a tipos.
+- fuente: yfinance, historial de ING; período 2025-12-01/2026-12-01.
+  riesgo: La cotización observó drawdown de 18.7148% y volatilidad de 28.6454% durante
+    el período de 12 meses terminado el 2026-12-01.
+score: 57
+status: COMPLETED
+version: '3.0'

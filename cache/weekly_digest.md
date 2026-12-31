@@ -1,105 +1,118 @@
 # IDOS DDD Research Digest
 
-_Generado: 2026-12-31 19:53 AR _
+_Generado: 2026-12-31 20:20 AR _
 
 ## Resumen
 
-- 🟢 **Oportunidades procesadas:** 10
-- ✅ **Assessment completados:** 10
+- 🟢 **Oportunidades procesadas:** 11
+- ✅ **Assessment completados:** 11
 - 🔖 **Approved:** 0
 - 🔴 **Errores:** 0
-- 📊 **Total encontradas:** 10
+- 📊 **Total encontradas:** 11
 
 ### STEP 2 - Research (DDD + AOIF + Hypothesis)
 
-- ✅ **FMX** (OPP-MB-FMX): score=80.39, class=?
-- ✅ **GE** (OPP-MULTIBAGGERS-GE-0001): score=69.01, class=?
-- ✅ **GGB** (OPP-MB-GGB): score=71.13, class=?
-- ✅ **GILD** (OPP-MB-GILD): score=62, class=?
-- ✅ **GLNG** (OPP-MB-GLNG): score=62, class=?
-- ✅ **GM** (OPP-MB-GM): score=70.01, class=?
-- ✅ **GRMN** (OPP-MB-GRMN): score=71, class=?
-- ✅ **GSK** (OPP-MB-GSK): score=68.84, class=?
-- ✅ **HAL** (OPP-MB-HAL): score=65.12, class=?
-- ✅ **HD** (OPP-MULTIBAGGERS-HD-0001): score=58, class=?
+- ✅ **HL** (OPP-COMPOUNDER-HL-0001): score=78, class=?
+- ✅ **HMC** (OPP-MB-HMC): score=42, class=?
+- ✅ **HOG** (OPP-MB-HOG): score=62, class=?
+- ✅ **HON** (OPP-MULTIBAGGERS-HON-0001): score=55, class=?
+- ✅ **HPQ** (OPP-MB-HPQ): score=68.18, class=?
+- ✅ **HSBC** (OPP-MB-HSBC): score=45, class=?
+- ✅ **IBN** (OPP-MB-IBN): score=80.15, class=?
+- ✅ **IFF** (OPP-MB-IFF): score=48, class=?
+- ✅ **ING** (OPP-MB-ING): score=57, class=?
+- ✅ **JCI** (OPP-MB-JCI): score=68, class=?
+- ✅ **JNJ** (OPP-MB-JNJ): score=58, class=?
 
 ### STEP 3-7 - Assessment Pipeline
 
-- ⚠️ **FMX**
-  - Opp: [OPP-MB-FMX]
-  - Conviction: 56/100 | Rec: BLOCKED
-  - Scores: Business: 50 | Valuation: 60 | Recovery: 50 | Risk: 70 | Portfolio: 50
+- ⚠️ **HL**
+  - Opp: [OPP-COMPOUNDER-HL-0001]
+  - Conviction: 64/100 | Rec: BLOCKED
+  - Scores: Business: 76 | Valuation: 50 | Recovery: 61 | Risk: 80 | Portfolio: 50
   - Rules BLOCKED:
-    - 🚫 RULE-001: Business quality: 50/70
-    - 🚫 RULE-005: Conviction: 56/65
-- ⚠️ **GE**
-  - Opp: [OPP-MULTIBAGGERS-GE-0001]
+    - 🚫 RULE-005: Conviction: 64/65
+    - 🚫 RULE-008: Asimetría provisional; autorización bloqueada: Bear debe mostrar downside y Bull upside frente al precio actual
+- ⚠️ **HMC**
+  - Opp: [OPP-MB-HMC]
+  - Conviction: 48/100 | Rec: BLOCKED
+  - Scores: Business: 32 | Valuation: 50 | Recovery: 46 | Risk: 80 | Portfolio: 50
+  - Rules BLOCKED:
+    - 🚫 RULE-001: Business quality: 32/70
+    - 🚫 RULE-003: Rerating: 46/50
+    - 🚫 RULE-005: Conviction: 48/65
+    - 🚫 RULE-008: B/R 0.5:1 ❌ (Bull +2.1% / Bear -4.2%)
+- ⚠️ **HOG**
+  - Opp: [OPP-MB-HOG]
+  - Conviction: 50/100 | Rec: BLOCKED
+  - Scores: Business: 32 | Valuation: 60 | Recovery: 48 | Risk: 70 | Portfolio: 50
+  - Rules BLOCKED:
+    - 🚫 RULE-001: Business quality: 32/70
+    - 🚫 RULE-003: Rerating: 48/50
+    - 🚫 RULE-005: Conviction: 50/65
+    - 🚫 RULE-008: B/R 1.3:1 ❌ (Bull +37.3% / Bear -27.9%)
+- ⚠️ **HON**
+  - Opp: [OPP-MULTIBAGGERS-HON-0001]
+  - Conviction: 57/100 | Rec: BLOCKED
+  - Scores: Business: 67 | Valuation: 50 | Recovery: 53 | Risk: 60 | Portfolio: 50
+  - Rules BLOCKED:
+    - 🚫 RULE-001: Business quality: 67/70
+    - 🚫 RULE-005: Conviction: 57/65
+    - 🚫 RULE-008: B/R 1.5:1 ❌ (Bull +27.6% / Bear -18.2%)
+- ⚠️ **HPQ**
+  - Opp: [OPP-MB-HPQ]
   - Conviction: 59/100 | Rec: BLOCKED
-  - Scores: Business: 68 | Valuation: 50 | Recovery: 54 | Risk: 70 | Portfolio: 50
+  - Scores: Business: 60 | Valuation: 60 | Recovery: 54 | Risk: 70 | Portfolio: 50
+  - Rules BLOCKED:
+    - 🚫 RULE-001: Business quality: 60/70
+    - 🚫 RULE-005: Conviction: 59/65
+    - 🚫 RULE-008: B/R 0.1:1 ❌ (Bull +3.7% / Bear -37.2%)
+- ⚠️ **HSBC**
+  - Opp: [OPP-MB-HSBC]
+  - Conviction: 54/100 | Rec: BLOCKED
+  - Scores: Business: 62 | Valuation: 40 | Recovery: 52 | Risk: 70 | Portfolio: 50
+  - Rules BLOCKED:
+    - 🚫 RULE-001: Business quality: 62/70
+    - 🚫 RULE-005: Conviction: 54/65
+    - 🚫 RULE-008: Asimetría provisional; autorización bloqueada: Bear debe mostrar downside y Bull upside frente al precio actual
+- ⚠️ **IBN**
+  - Opp: [OPP-MB-IBN]
+  - Conviction: 53/100 | Rec: BLOCKED
+  - Scores: Business: 62 | Valuation: 40 | Recovery: 50 | Risk: 60 | Portfolio: 50
+  - Rules BLOCKED:
+    - 🚫 RULE-001: Business quality: 62/70
+    - 🚫 RULE-005: Conviction: 53/65
+- ⚠️ **IFF**
+  - Opp: [OPP-MB-IFF]
+  - Conviction: 53/100 | Rec: BLOCKED
+  - Scores: Business: 48 | Valuation: 50 | Recovery: 52 | Risk: 70 | Portfolio: 50
+  - Rules BLOCKED:
+    - 🚫 RULE-001: Business quality: 48/70
+    - 🚫 RULE-005: Conviction: 53/65
+    - 🚫 RULE-008: Asimetría provisional; autorización bloqueada: Bear debe mostrar downside y Bull upside frente al precio actual
+- ⚠️ **ING**
+  - Opp: [OPP-MB-ING]
+  - Conviction: 58/100 | Rec: BLOCKED
+  - Scores: Business: 71 | Valuation: 40 | Recovery: 54 | Risk: 70 | Portfolio: 50
+  - Rules BLOCKED:
+    - 🚫 RULE-005: Conviction: 58/65
+    - 🚫 RULE-008: Asimetría provisional; autorización bloqueada: Bear debe mostrar downside y Bull upside frente al precio actual
+- ⚠️ **JCI**
+  - Opp: [OPP-MB-JCI]
+  - Conviction: 52/100 | Rec: BLOCKED
+  - Scores: Business: 54 | Valuation: 50 | Recovery: 49 | Risk: 60 | Portfolio: 50
+  - Rules BLOCKED:
+    - 🚫 RULE-001: Business quality: 54/70
+    - 🚫 RULE-003: Rerating: 49/50
+    - 🚫 RULE-005: Conviction: 52/65
+- ⚠️ **JNJ**
+  - Opp: [OPP-MB-JNJ]
+  - Conviction: 59/100 | Rec: BLOCKED
+  - Scores: Business: 68 | Valuation: 50 | Recovery: 52 | Risk: 70 | Portfolio: 50
   - Rules BLOCKED:
     - 🚫 RULE-001: Business quality: 68/70
     - 🚫 RULE-005: Conviction: 59/65
-    - 🚫 RULE-008: B/R 0.9:1 ❌ (Bull +26.4% / Bear -28.1%)
-- ⚠️ **GGB**
-  - Opp: [OPP-MB-GGB]
-  - Conviction: 57/100 | Rec: BLOCKED
-  - Scores: Business: 50 | Valuation: 60 | Recovery: 52 | Risk: 80 | Portfolio: 50
-  - Rules BLOCKED:
-    - 🚫 RULE-001: Business quality: 50/70
-    - 🚫 RULE-005: Conviction: 57/65
-    - 🚫 RULE-008: Asimetría provisional; autorización bloqueada: Bear debe mostrar downside y Bull upside frente al precio actual
-- ⚠️ **GILD**
-  - Opp: [OPP-MB-GILD]
-  - Conviction: 63/100 | Rec: BLOCKED
-  - Scores: Business: 68 | Valuation: 60 | Recovery: 54 | Risk: 80 | Portfolio: 50
-  - Rules BLOCKED:
-    - 🚫 RULE-001: Business quality: 68/70
-    - 🚫 RULE-005: Conviction: 63/65
-    - 🚫 RULE-008: B/R 1.1:1 ❌ (Bull +22.1% / Bear -20.0%)
-- ⚠️ **GLNG**
-  - Opp: [OPP-MB-GLNG]
-  - Conviction: 58/100 | Rec: BLOCKED
-  - Scores: Business: 66 | Valuation: 40 | Recovery: 54 | Risk: 80 | Portfolio: 50
-  - Rules BLOCKED:
-    - 🚫 RULE-001: Business quality: 66/70
-    - 🚫 RULE-005: Conviction: 58/65
-- ⚠️ **GM**
-  - Opp: [OPP-MB-GM]
-  - Conviction: 57/100 | Rec: BLOCKED
-  - Scores: Business: 50 | Valuation: 60 | Recovery: 51 | Risk: 80 | Portfolio: 50
-  - Rules BLOCKED:
-    - 🚫 RULE-001: Business quality: 50/70
-    - 🚫 RULE-005: Conviction: 57/65
-    - 🚫 RULE-008: B/R 2.9:1 ❌ (Bull +46.2% / Bear -15.8%)
-- ⚠️ **GRMN**
-  - Opp: [OPP-MB-GRMN]
-  - Conviction: 61/100 | Rec: BLOCKED
-  - Scores: Business: 72 | Valuation: 50 | Recovery: 52 | Risk: 80 | Portfolio: 50
-  - Rules BLOCKED:
-    - 🚫 RULE-005: Conviction: 61/65
-    - 🚫 RULE-008: B/R 1.5:1 ❌ (Bull +29.6% / Bear -19.4%)
-- ⚠️ **GSK**
-  - Opp: [OPP-MB-GSK]
-  - Conviction: 62/100 | Rec: BLOCKED
-  - Scores: Business: 68 | Valuation: 60 | Recovery: 54 | Risk: 70 | Portfolio: 50
-  - Rules BLOCKED:
-    - 🚫 RULE-001: Business quality: 68/70
-    - 🚫 RULE-005: Conviction: 62/65
-    - 🚫 RULE-008: Asimetría provisional; autorización bloqueada: Bear debe mostrar downside y Bull upside frente al precio actual
-- ⚠️ **HAL**
-  - Opp: [OPP-MB-HAL]
-  - Conviction: 56/100 | Rec: BLOCKED
-  - Scores: Business: 50 | Valuation: 60 | Recovery: 50 | Risk: 70 | Portfolio: 50
-  - Rules BLOCKED:
-    - 🚫 RULE-001: Business quality: 50/70
-    - 🚫 RULE-005: Conviction: 56/65
-- ⚠️ **HD**
-  - Opp: [OPP-MULTIBAGGERS-HD-0001]
-  - Conviction: 56/100 | Rec: BLOCKED
-  - Scores: Business: 55 | Valuation: 50 | Recovery: 52 | Risk: 80 | Portfolio: 50
-  - Rules BLOCKED:
-    - 🚫 RULE-001: Business quality: 55/70
-    - 🚫 RULE-005: Conviction: 56/65
+    - 🚫 RULE-008: B/R 1.7:1 ❌ (Bull +24.5% / Bear -14.4%)
 
 ---
 

@@ -1,0 +1,31 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación fundamental requerida'
+- 'Market error: No validado: los objetivos de analistas son referencias observadas,
+  no una valoración intrínseca, y no hay datos suficientes para demostrar un error
+  de precio.'
+- 'Thesis: JCI vende, instala y da servicio a sistemas para edificios, incluidos HVAC,
+  controles, gestión de edificios, seguridad y protección contra incendios, además
+  de soluciones digitales. La tesis a investi'
+generated_at: '2026-12-31T20:18:57.100767-03:00'
+id: ass-31d4f705
+recommendation: REVIEW
+risks:
+- fuente: StockAnalysis, FY 2026 terminado el 2026-09-30.
+  riesgo: 'Endeudamiento: deuda neta/EBITDA calculada en 2.23x para FY 2026; el paquete
+    no permite evaluar vencimientos ni coste de deuda.'
+- fuente: StockAnalysis, estados financieros FY 2025 y FY 2026.
+  riesgo: El ingreso neto reportado disminuyó de 3291 en FY 2025 a 2853 en FY 2026,
+    aunque el FCF reportado aumentó.
+- fuente: StockAnalysis, estadísticas al 2026-09-30; se reportan acciones en circulación
+    sólo para ese período.
+  riesgo: El paquete no contiene historial de acciones diluidas/outstanding; no permite
+    medir dilución ni su tendencia.
+- fuente: StockAnalysis, estadísticas al 2026-09-30.
+  riesgo: La cobertura de intereses aparece como 0 en las estadísticas, valor que
+    requiere validación antes de interpretarse; no se proporcionan EBIT e interés
+    expense conciliados para recalcularla.
+score: 68
+status: COMPLETED
+version: '3.0'

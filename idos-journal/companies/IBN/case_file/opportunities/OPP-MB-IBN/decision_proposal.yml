@@ -7,8 +7,8 @@ assessments:
     findings:
     - detail: 'Excellent margins: 29.95%'
       type: POSITIVE
-    generated_at: '2026-12-02T10:38:06.590370-03:00'
-    id: BusinessAssessmentEngine-20261202103806
+    generated_at: '2026-12-31T20:20:49.762311-03:00'
+    id: BusinessAssessmentEngine-20261231202049
     recommendation: NEUTRAL
     risks: []
     score: 62
@@ -23,8 +23,8 @@ assessments:
     - detail: Private family portfolio source is not connected; portfolio fit is not
         assessed
       type: PENDING
-    generated_at: '2026-12-02T10:38:06.590417-03:00'
-    id: PortfolioAssessmentEngine-20261202103806
+    generated_at: '2026-12-31T20:20:49.762353-03:00'
+    id: PortfolioAssessmentEngine-20261231202049
     recommendation: NOT_ASSESSED
     risks:
     - detail: Do not infer capacity, diversification, or position count from missing
@@ -53,7 +53,7 @@ assessments:
       type: DIMENSION
     - dimension: catalysts
       level: MEDIUM
-      score: 40
+      score: 45
       type: DIMENSION
     - dimension: technical_confirmation
       level: MEDIUM
@@ -63,8 +63,8 @@ assessments:
       level: MEDIUM
       score: 50
       type: DIMENSION
-    generated_at: '2026-12-02T10:38:06.590403-03:00'
-    id: RecoveryAssessmentEngine-20261202103806
+    generated_at: '2026-12-31T20:20:49.762340-03:00'
+    id: RecoveryAssessmentEngine-20261231202049
     recommendation: MODERATE
     risks: []
     score: 50
@@ -76,8 +76,8 @@ assessments:
     engine: RiskAssessmentEngine
     evidence_ids: []
     findings: []
-    generated_at: '2026-12-02T10:38:06.590413-03:00'
-    id: RiskAssessmentEngine-20261202103806
+    generated_at: '2026-12-31T20:20:49.762348-03:00'
+    id: RiskAssessmentEngine-20261231202049
     recommendation: MODERATE_RISK
     risks:
     - detail: 'Current ratio below 1: 0.0x'
@@ -91,8 +91,8 @@ assessments:
     engine: ValuationAssessmentEngine
     evidence_ids: []
     findings: []
-    generated_at: '2026-12-02T10:38:06.590382-03:00'
-    id: ValuationAssessmentEngine-20261202103806
+    generated_at: '2026-12-31T20:20:49.762320-03:00'
+    id: ValuationAssessmentEngine-20261231202049
     recommendation: FAIR
     risks:
     - detail: Negative free cash flow yield
@@ -101,7 +101,7 @@ assessments:
     status: COMPLETED
     version: '1.1'
 conviction_score: 53
-created_at: '2026-12-02T10:38:06.590469-03:00'
+created_at: '2026-12-31T20:20:49.762415-03:00'
 financial_data_quality:
   as_of_basis: period_end_date
   as_of_date: '2026-09-30'
@@ -113,7 +113,7 @@ financial_data_quality:
   source: stockanalysis.com
   status: good
   unreconciled_core_metrics: []
-generated_at: '2026-12-02T10:38:06.590562-03:00'
+generated_at: '2026-12-31T20:20:49.762499-03:00'
 opportunity_id: OPP-MB-IBN
 reasoning: 'Rules blocked: RULE-001, RULE-005'
 recommendation: BLOCKED
@@ -122,7 +122,7 @@ rules_details:
   RULE-003: 'Rerating: 50/50'
   RULE-004: 'Risk: 60/50'
   RULE-005: 'Conviction: 53/65'
-  RULE-008: B/R 16.1:1 ✅ (Bull +15.5% / Bear -1.0%)
+  RULE-008: B/R 8.5:1 ✅ (Bull +21.8% / Bear -2.6%)
   RULE-010: Fuente y fecha de corte verificadas; cobertura 5/5
 rules_failed:
 - RULE-001
@@ -132,6 +132,6 @@ rules_passed:
 - RULE-004
 - RULE-008
 - RULE-010
-scenario_hash: 3da592257fb2f5cbbfd2fc26c984406d196f9f29697b9bbf31006c791dd79e33
+scenario_hash: 343a95d50e3077f3ca756fa31ca88c23d6e090d7c0b5560586ec867876a4cc89
 status: BLOCKED
 type: opportunity:transitioned

@@ -2,137 +2,143 @@
 
 ## 1. Visión General de la Compañía
 
-Johnson & Johnson es una compañía global del sector sanitario que investiga, desarrolla, fabrica y comercializa medicamentos de prescripción y productos y tecnologías médicas. La información disponible describe dos segmentos: **Innovative Medicine** y **MedTech**. Sus áreas incluyen medicamentos para oncología, inmunología, neurociencia, hipertensión pulmonar y enfermedades infecciosas, además de tecnologías para cirugía, ortopedia, cardiología y visión.
+Johnson & Johnson (JNJ) es una compañía global de atención sanitaria que investiga, desarrolla, fabrica y comercializa medicamentos de prescripción y productos de tecnología médica. Su actividad se organiza en dos segmentos: **Innovative Medicine** y **MedTech**. (AOIF; fecha de referencia no indicada)
 
-La cadena de valor comprende investigación y desarrollo, ensayos clínicos y validación de dispositivos, fabricación y comercialización. Entre sus clientes y canales figuran mayoristas, distribuidores, minoristas, hospitales, clínicas y profesionales sanitarios.
+La cadena de valor comprende investigación y desarrollo, ensayos clínicos y autorizaciones regulatorias, fabricación y control de calidad, distribución y comercialización. Entre sus clientes se encuentran mayoristas, distribuidores y minoristas farmacéuticos, así como hospitales, clínicas y profesionales sanitarios. (AOIF; fecha de referencia no indicada)
 
-La información proporcionada describe una actividad a escala mundial, pero no detalla los ingresos por región ni la exposición geográfica. Tampoco confirma la distribución de ventas, beneficios o capital entre los dos segmentos.
+Sus productos incluyen medicamentos para distintas áreas terapéuticas y tecnologías para cirugía, ortopedia, cardiovascular y visión, entre ellas sistemas quirúrgicos, robóticos y digitales. El paquete no detalla la distribución de ingresos por producto, segmento o geografía. (AOIF; fecha de referencia no indicada)
 
-Compañías del mismo sector en la wiki: [[ABBV]], [[ABT]], [[AMGN]], [[AZN]], [[BIIB]], [[BMY]], [[CAH]], [[CVS]], [[DHR]], [[GILD]], [[GSK]], [[LLY]] y [[MDT]].
+En el contexto sectorial, JNJ comparte exposición a la atención sanitaria con compañías como [[ABBV]], [[ABT]], [[AMGN]], [[AZN]], [[BIIB]], [[BMY]], [[DHR]], [[GILD]], [[GSK]], [[LLY]] y [[MDT]]. La inclusión en esta lista indica afinidad sectorial, no necesariamente competencia directa en cada producto o mercado.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
 ### Drivers de ingresos
 
-Los principales drivers señalados son:
+Los ingresos dependen de la comercialización de medicamentos y productos MedTech, así como de la introducción y adopción de productos nuevos. En medicamentos, el resultado puede depender de la demanda, la competencia y la protección de exclusividad. En MedTech, intervienen la adopción de productos y sistemas por hospitales y profesionales sanitarios. El material disponible no cuantifica estos drivers por separado. (AOIF; fecha de referencia no indicada)
 
-- El crecimiento del volumen y la adopción de nuevos medicamentos y dispositivos.
-- Los lanzamientos de medicamentos, la ampliación de indicaciones y los resultados clínicos de la cartera farmacéutica.
-- La demanda de tecnologías y productos para procedimientos médicos y atención de la visión.
+### Moat y dinámica competitiva
 
-### Posición competitiva y moat
+El análisis AOIF caracteriza como amplias las ventajas competitivas de JNJ y la posición de la compañía como líder. Atribuye esas ventajas a su escala global, marcas reconocidas, capacidades de I+D, experiencia regulatoria y relaciones con profesionales sanitarios. Se trata de una evaluación cualitativa; el paquete no aporta métricas comparativas que permitan verificar la amplitud o durabilidad del moat. (AOIF; fecha de referencia no indicada)
 
-El análisis AOIF caracteriza a JNJ como líder competitivo y atribuye su posible moat a la escala global, la reputación, las relaciones con profesionales e instituciones sanitarias, la propiedad intelectual y las capacidades de investigación, desarrollo y fabricación. Califica la amplitud del moat como «amplio». Estas valoraciones son conclusiones del análisis recibido, no hechos verificados de forma independiente en el paquete.
+La industria está regulada y es intensiva en I+D, con ciclos largos de desarrollo y aprobación. La innovación puede sostener el crecimiento, pero los resultados clínicos, regulatorios y comerciales son inciertos. La competencia de genéricos y biosimilares puede presionar los productos que pierden exclusividad. (AOIF; fecha de referencia no indicada)
 
-La industria combina innovación científica y tecnológica con regulación estricta y presión de pagadores y sistemas sanitarios. En consecuencia, la posición competitiva depende de la renovación de la cartera, los resultados clínicos, la protección de la propiedad intelectual, la ejecución comercial y la capacidad de mantener la adopción de productos.
-
-La evidencia disponible no cuantifica la cuota de mercado, el crecimiento por producto, la duración de las ventajas competitivas ni los retornos del capital incremental. Por ello, la existencia y durabilidad del moat no quedan confirmadas. Compañías del sector relevantes para futuras comparaciones incluyen [[ABBV]], [[ABT]], [[AMGN]], [[AZN]], [[BMY]], [[GILD]], [[GSK]] y [[LLY]].
+**Evaluación prudente:** las capacidades descritas son compatibles con una posición competitiva sólida, pero la evidencia aportada no establece los retornos incrementales de la inversión, la contribución de cada segmento ni la ventaja frente a competidores concretos como [[ABBV]], [[AMGN]], [[BMY]], [[LLY]] o [[MDT]].
 
 ## 3. Perfil Financiero
 
-Las cifras que siguen proceden de los inputs de investigación. Salvo indicación contraria, no se proporcionan unidades para los importes financieros. Los datos TTM tienen como fecha de corte el **27 de septiembre de 2026**; la referencia de estados financieros Current y FY 2025 se fecha al **28 de diciembre de 2025** para FY 2025 y al **27 de septiembre de 2026** para Current.
+Las cifras siguientes provienen de los inputs de investigación. Cuando no se proporciona una fecha o base comparable, se señala expresamente.
 
-| Métrica | Valor | Periodo / referencia | Observaciones |
+| Métrica | Valor reportado | Período o fecha | Observaciones |
 |---|---:|---|---|
-| Ingresos | 99.335 | TTM, 2026-09-27 | Fuente indicada: StockAnalysis; unidades no especificadas en el paquete. |
-| Flujo de caja libre (FCF) | 20.590 | TTM, 2026-09-27 | Fuente indicada: StockAnalysis; unidades no especificadas. |
-| Crecimiento de FCF | 5,07 % | TTM, 2026-09-27 | Cifra reportada; no se detalla la base comparativa. |
-| Margen bruto | 67,77 % | TTM, 2026-09-27 | Fuente indicada: StockAnalysis. |
-| Ratio corriente | 1,02x | TTM, 2026-09-27 | No cruza el umbral de alerta definido en la investigación (<0,5x). |
-| Efectivo e inversiones | 20.102 → 17.228 | FY 2025 a Current | Descenso observado entre 2025-12-28 y 2026-09-27; el paquete no explica sus causas. |
-| Crecimiento de ingresos | 7,8 % | Periodo no especificado en AOIF | La base temporal y el cálculo no están documentados en el input. |
-| Margen operativo | 26,59 % | Periodo no especificado en AOIF | La fecha de referencia no está documentada en el input. |
-| ROIC | 22,25 % | Periodo no especificado en AOIF | La fecha y metodología no están documentadas en el input. |
-| PER | 40,37x | Sin fecha verificable | Dato aportado por AOIF; falta una referencia de precio y periodo verificable. |
-| EV/EBITDA | 19,34x | Sin fecha verificable | Dato aportado por AOIF; no constituye por sí solo una valoración intrínseca. |
-| FCF yield | 0 % | Sin fecha verificable | Dato aportado por AOIF; su base no está especificada. |
+| Ingresos | USD 99.335 mil millones | TTM; fecha de corte no especificada en el input | DDD reporta crecimiento frente a FY 2025, pero advierte que los períodos no son equivalentes. |
+| Margen bruto | 67,77% | TTM; fecha de corte no especificada | Métrica reportada por DDD. |
+| Flujo de caja libre (FCF) | Positivo; importe no incluido en el input | TTM; fecha de corte no especificada | DDD indica que el FCF TTM supera al de FY 2025; falta una comparación en períodos equivalentes. |
+| Crecimiento de ingresos | 7,8% | Fecha y metodología no especificadas | Dato de AOIF; no se especifica si coincide con la base TTM de DDD. |
+| Margen operativo | 26,59% | Fecha y metodología no especificadas | Dato de AOIF. |
+| ROIC | 22,25% | Fecha y metodología no especificadas | Dato de AOIF; no se aporta cálculo ni serie histórica. |
+| PER | 39,04x | Fecha de cálculo no especificada | Dato de AOIF. |
+| EV/EBITDA | 18,73x | Fecha de cálculo no especificada | Dato de AOIF. |
+| FCF yield | 0% | Fecha y metodología no especificadas | Dato de AOIF. No se proporciona detalle para reconciliarlo con el FCF TTM positivo reportado por DDD. |
+| Current ratio | 1,02x | 2026-09-27 | No está por debajo del umbral de 0,5 señalado por DDD. |
+| Consenso de analistas | USD 285,76; rango USD 220–320 | 2026-12-31 | Anclas de consenso, no estimación de valor intrínseco. |
+| Cotización observada | USD 266,65 | 2026-12-31 | Dentro del rango de objetivos de analistas informado. |
 
-El paquete también señala que no hay datos suficientes para calcular de forma independiente la conversión de FCF ni el CAGR de ingresos a tres años. El análisis de dilución interanual tampoco está disponible por falta de datos históricos comparables de acciones diluidas o en circulación.
+**Estructura de capital:** DDD señala que el net cash reportado es negativo y que la deuda total supera al efectivo e inversiones. No se incluyen importes ni métricas suficientes para evaluar vencimientos, costo de deuda o cobertura de intereses. El input indica que la cobertura de intereses requiere evaluación, pero no aporta un valor. (DDD; 2026-12-31)
 
-**Fuentes incluidas en los inputs:** StockAnalysis, estados financieros, periodos TTM terminado el 2026-09-27 y FY 2025 / Current; y StockAnalysis, [estadísticas de JNJ](https://stockanalysis.com/stocks/JNJ/statistics/). La fecha de análisis indicada es el 2026-12-02.
+**Tendencia y calidad de los datos:** AOIF califica la tendencia financiera como estable, mientras que DDD registra ingresos y FCF positivos. No se aportan series históricas comparables para verificar persistencia. Los cálculos de CAGR de ingresos a tres años y crecimiento de FCF fueron marcados como no disponibles por falta de referencias explícitas a sus inputs. (AOIF; fecha de referencia no indicada; DDD; 2026-12-31)
 
 ## 4. Management y Gobierno Corporativo
 
-El análisis AOIF califica la calidad del management como «buena» y la asignación de capital como «neutral». También califica el alineamiento de insiders como «débil». Sin embargo, el propio input indica que no se aportan métricas de ejecución del equipo directivo, compensación, tenencia accionarial ni retornos de asignación de capital que permitan verificar esas evaluaciones.
+AOIF califica la calidad del management como buena, la asignación de capital como neutral y el alineamiento de insiders como débil. Estas valoraciones son cualitativas y no vienen acompañadas de métricas, criterios detallados o fuentes fechadas en el paquete. (AOIF; fecha de referencia no indicada)
 
-No se incluye información sobre composición, independencia, experiencia o estructura del consejo de administración. Tampoco se facilitan datos sobre incentivos, propiedad de insiders o decisiones específicas de asignación de capital. Por tanto, la valoración del liderazgo y del gobierno corporativo es provisional y no concluyente.
+No se proporcionan nombres del equipo directivo, composición del board, porcentajes de propiedad de insiders, estructura de remuneración ni objetivos de incentivos. Por tanto, no es posible evaluar de forma independiente la supervisión del consejo, la alineación económica o la ejecución histórica de la asignación de capital.
 
 ## 5. Tesis de Inversión
 
 ### Caso alcista
 
-- **Cartera diversificada dentro del sector sanitario:** JNJ opera en Innovative Medicine y MedTech, con productos farmacéuticos y tecnologías médicas. Esta combinación podría diversificar los motores de ingresos, aunque el paquete no cuantifica la contribución relativa de cada segmento.
-- **Escala y capacidades:** AOIF identifica escala global, reputación, relaciones sanitarias, propiedad intelectual y capacidades de I+D y fabricación como elementos de su posición competitiva.
-- **Métricas financieras favorables reportadas:** el paquete informa ingresos TTM de 99.335, FCF TTM de 20.590 y crecimiento TTM de FCF de 5,07 %, además de un margen bruto TTM de 67,77 % (StockAnalysis, TTM terminado el 2026-09-27). AOIF también reporta margen operativo de 26,59 % y ROIC de 22,25 %, pero sin fecha o metodología verificable.
-- **Potencial de renovación de la cartera:** lanzamientos, ampliaciones de indicación y resultados clínicos podrían impulsar los ingresos, según los drivers identificados en AOIF. No se proporcionan productos o eventos concretos con fechas verificadas.
+- **Diversificación de actividades:** JNJ opera en Innovative Medicine y MedTech, lo que ofrece exposición a dos áreas de atención sanitaria. El paquete no permite medir la diversificación efectiva de ingresos y beneficios entre ellas. (AOIF; fecha de referencia no indicada)
+- **Escala y capacidades:** la evaluación de AOIF atribuye a la compañía escala global, marcas reconocidas, capacidades de I+D y experiencia regulatoria. Estas capacidades podrían respaldar el desarrollo y comercialización de productos, aunque el material no cuantifica su rendimiento incremental. (AOIF; fecha de referencia no indicada)
+- **Rentabilidad financiera reportada:** AOIF presenta margen operativo de 26,59% y ROIC de 22,25%; DDD informa margen bruto TTM de 67,77%. Las fechas y metodologías no están suficientemente especificadas para una comparación temporal o entre fuentes.
+- **Generación de caja:** DDD reporta ingresos y FCF TTM positivos. Esto es compatible con capacidad de autofinanciar inversión, pero no demuestra que la reinversión produzca retornos incrementales atractivos. (DDD; 2026-12-31)
+- **Crecimiento observado:** DDD señala que los ingresos TTM superan los de FY 2025 y que el FCF TTM supera el de FY 2025. Como los períodos no son equivalentes y no se aportan importes comparables, esta observación requiere confirmación en reportes con períodos homogéneos. (DDD; 2026-12-31)
 
-### Grado de convicción
-
-La tesis de una compañía de calidad y con ventajas competitivas duraderas **no queda validada** por la evidencia disponible. El paquete muestra indicadores financieros positivos reportados, pero no aporta datos suficientes sobre mercados direccionables, penetración, crecimiento por producto, reinversión o retornos del capital incremental. La clasificación de oportunidad recibida es **«Investigación requerida; evidencia insuficiente para validar una tesis multibagger»**. El score general reportado es 55, sin metodología detallada en los inputs.
+**Síntesis:** la evidencia respalda una empresa establecida con actividades diversificadas y métricas financieras reportadas como positivas. No demuestra por sí sola una oportunidad multibagger ni permite concluir que la acción esté infravalorada. DDD clasifica la oportunidad como empresa de calidad establecida, con encaje multibagger no demostrado por la evidencia disponible. El score general informado por DDD es 58; no se proporciona la escala ni la metodología del score. (DDD; 2026-12-31)
 
 ## 6. Riesgos y Contra-Tesis
 
 ### Riesgos principales
 
-- **Patentes y exclusividad:** el AOIF identifica como riesgo de alto impacto y alta probabilidad el vencimiento de patentes de medicamentos relevantes y la posible entrada de genéricos o biosimilares.
-- **Riesgo clínico y regulatorio:** resultados adversos, problemas de seguridad o retrasos en desarrollo y aprobación podrían afectar productos y proyectos. AOIF asigna a este riesgo impacto alto y probabilidad media.
-- **Presión competitiva y deterioro de segmentos:** la información no permite evaluar la competencia, la concentración por producto ni la capacidad de compensar una pérdida de exclusividad.
-- **Liquidez y evolución del efectivo:** efectivo e inversiones reportados disminuyeron de 20.102 en FY 2025 a 17.228 en Current, al 2026-09-27. El paquete no explica la variación ni permite concluir que implique deterioro financiero.
-- **Riesgos legales:** no se aportan datos suficientes para evaluar litigios ni otros riesgos legales relevantes.
+| Riesgo | Posible impacto | Evidencia disponible |
+|---|---|---|
+| Pérdida de exclusividad | Presión sobre ingresos y rentabilidad por competencia de genéricos o biosimilares. | AOIF lo califica como riesgo de impacto alto y probabilidad alta; no identifica productos ni fechas concretas. |
+| Resultados de I+D inferiores a lo esperado | Menor crecimiento o rentabilidad si los productos nuevos no alcanzan resultados clínicos, regulatorios o comerciales suficientes. | AOIF lo califica como riesgo de impacto alto y probabilidad media. |
+| Conversión de inversión en crecimiento rentable no demostrada | La actividad de I+D y la reinversión podrían no generar retornos incrementales suficientes. | DDD señala que no se documentan mercados, resultados de I+D ni retornos sobre capital por segmento. |
+| Endeudamiento neto | Menor flexibilidad financiera frente a obligaciones o necesidades de inversión. | DDD reporta net cash negativo y deuda total superior al efectivo e inversiones; faltan importes y análisis de cobertura. |
+| Comparabilidad incompleta de métricas | Puede llevar a conclusiones erróneas sobre crecimiento o evolución del FCF. | DDD advierte que las comparaciones TTM con FY 2025 no son equivalentes y que faltan referencias para algunos ratios. |
 
 ### Contra-tesis
 
-Los datos positivos de ingresos y FCF no bastan para demostrar que el crecimiento sea sostenible o que el capital se reinvierta a retornos atractivos. La pérdida de exclusividad, los resultados clínicos adversos, la presión de pagadores o la erosión competitiva podrían deteriorar el desempeño y reducir la capacidad de compensar productos en declive con nuevos lanzamientos.
+Los ingresos y el FCF positivos no bastan para probar crecimiento rentable futuro ni valor intrínseco superior a la cotización. La tesis también puede debilitarse si productos nuevos o en desarrollo no compensan la erosión de productos maduros, o si las métricas financieras recientes no persisten en períodos comparables.
 
-### Falsadores propuestos en la investigación
+### Falsadores propuestos
 
-- Estados financieros comparables que muestren que el crecimiento de ingresos o FCF reportado no se sostiene.
-- Evidencia de erosión competitiva, pérdida de exclusividad o deterioro de segmentos que no pueda compensarse mediante el resto de la cartera.
+DDD identifica como señales que invalidarían o debilitarían la tesis:
+
+1. Caída persistente de ingresos o FCF en períodos comparables, confirmada por reportes financieros fechados.
+2. Evidencia de que los productos, el pipeline o los segmentos no convierten I+D y reinversión en crecimiento rentable. (DDD; 2026-12-31)
+
+Además, DDD no pudo calcular la dilución interanual por falta de una serie comparable de acciones diluidas; por tanto, la evolución de la participación por acción queda sin evaluar. (DDD; 2026-12-31)
 
 ## 7. Catalizadores y Timeline
 
-| Catalizador o evento | Fecha esperada | Impacto potencial | Estado de la evidencia |
-|---|---|---|---|
-| Evolución de ingresos y FCF TTM | Dato disponible al 2026-09-27 | Puede confirmar o refutar la continuidad del crecimiento financiero reportado. | No se aportan proyecciones ni un catalizador corporativo fechado. |
-| Nuevos lanzamientos, ampliaciones de indicación y resultados clínicos | Sin fecha proporcionada | Podrían impulsar adopción e ingresos; resultados desfavorables podrían afectar la cartera. | Drivers generales identificados por AOIF; no se especifican productos o hitos concretos. |
-| Próximos vencimientos de patentes y competencia de genéricos o biosimilares | Sin fechas proporcionadas | Riesgo potencial para ingresos y exclusividad de medicamentos relevantes. | Riesgo identificado por AOIF; no se aporta calendario de patentes. |
-| Nuevas publicaciones financieras o clínicas | Sin fecha proporcionada | Podrían modificar las expectativas y el consenso de mercado. | No se incluyen eventos concretos. |
+El paquete no identifica catalizadores clínicos, regulatorios o comerciales con fechas específicas. Los elementos siguientes son puntos de seguimiento, no eventos confirmados con calendario.
 
-La investigación DDD indica que no hay catalizadores corporativos fechados en la evidencia proporcionada. Los hitos anteriores son áreas de seguimiento, no anuncios confirmados con calendario.
+| Catalizador o punto de seguimiento | Fecha esperada | Impacto potencial | Estado de evidencia |
+|---|---|---|---|
+| Confirmación del crecimiento de ingresos en períodos comparables | Sin fecha indicada | Positivo si el crecimiento persiste; negativo si se revierte. | DDD observa ingresos TTM superiores a FY 2025, pero advierte que los períodos no son equivalentes. |
+| Confirmación de la persistencia del FCF | Sin fecha indicada | Positivo si el FCF TTM se mantiene en comparaciones homogéneas; negativo si cae de forma persistente. | DDD informa FCF TTM superior a FY 2025, sin períodos equivalentes ni cifras detalladas. |
+| Evolución de productos nuevos y en desarrollo | Sin hitos identificados | Puede afectar el crecimiento y la capacidad de compensar pérdidas de exclusividad. | No se suministran hitos clínicos, regulatorios o comerciales fechados. |
+| Vencimientos de exclusividad y erosión competitiva | Sin productos ni fechas identificados | Riesgo potencial de presión sobre ingresos por genéricos o biosimilares. | Riesgo señalado por AOIF; falta calendario específico. |
 
 ## 8. Marco de Valoración
 
-No es posible estimar un valor intrínseco con rigor a partir del paquete recibido. Faltan una referencia verificable de precio y fecha para las métricas de valoración, FCF normalizado, proyecciones de crecimiento, supuestos de margen y estimaciones de retorno sobre el capital incremental.
+### Evidencia de mercado disponible
 
-AOIF informa un PER de 40,37x y un EV/EBITDA de 19,34x, pero no documenta su fecha ni permite derivar de ellos un valor razonable independiente. También reporta FCF yield de 0 %, sin explicar la base. AOIF considera insuficiente el margen de seguridad y declara que el valor intrínseco no es estimable con la información disponible.
+A 2026-12-31, DDD informa una cotización de USD 266,65 y un consenso de analistas de USD 285,76, con un rango de USD 220–320. La cotización está dentro del rango observado. Estos objetivos son referencias de consenso y no establecen por sí mismos el valor intrínseco. (DDD; 2026-12-31)
 
-DDD informa una cotización de **USD 266,65** y un precio objetivo de consenso de **USD 279,85**, con rango de **USD 190–320**. La fecha de referencia de esos datos no queda detallada en el resumen. Deben tratarse como referencias observadas de mercado y consenso, no como una valoración intrínseca ni una demostración de infravaloración o sobrevaloración.
+El análisis de escenarios de DDD utiliza como ancla el extremo bajo del rango para el escenario bajista (USD 220) y el extremo alto para el escenario alcista (USD 320), con horizonte al 2027-12-31. Son escenarios anclados en objetivos de analistas, no resultados derivados de una valoración fundamental independiente. (DDD; 2026-12-31)
 
-| Escenario | Ancla de precio | Horizonte | Interpretación |
-|---|---:|---|---|
-| Bajista | USD 190 | 2027-12-02 | Extremo bajo del rango de objetivos de analistas; no es una valoración intrínseca. |
-| Alcista | USD 320 | 2027-12-02 | Extremo alto del rango de objetivos de analistas; no es una valoración intrínseca. |
+AOIF reporta PER de 39,04x y EV/EBITDA de 18,73x, pero no especifica la fecha de cálculo, los inputs ni la metodología. También informa FCF yield de 0%, sin detalle que permita reconciliarlo con el FCF TTM positivo señalado por DDD. El valor intrínseco no pudo estimarse con rigor por falta de un precio y capitalización fechados y de datos normalizados de FCF. (AOIF; fecha de referencia no indicada)
 
-El análisis de error de valoración concluye que no se valida ninguno: el precio indicado está dentro del rango de objetivos observado y no se aportan estimaciones independientes de beneficios, múltiplos o flujo de caja para contrastar el consenso.
+### Metodología apropiada y limitaciones
 
-Para una valoración futura sería apropiado normalizar el FCF y construir escenarios basados en crecimiento por segmento, márgenes, inversión, vencimientos de patentes, lanzamientos y una tasa de descuento explícita. La sensibilidad debería mostrar cómo varía el valor ante cambios en crecimiento, margen, duración de exclusividad y tasa de descuento. El paquete actual no permite asignar supuestos cuantitativos confiables a esas variables.
+Para una evaluación fundamental sería necesario normalizar los resultados por segmento y construir escenarios de crecimiento, márgenes, inversión y FCF. Una valoración por flujo de caja descontado podría servir como marco, pero el paquete no proporciona los datos de FCF normalizado, reinversión, crecimiento de largo plazo y demás supuestos necesarios para producir una estimación defendible. Los múltiplos pueden utilizarse como referencias, no como sustitutos de esos datos.
+
+DDD concluye que la tesis de error de valoración no está validada: el rango de analistas ofrece anclas observadas, pero la evidencia disponible no permite medir las expectativas de crecimiento ni calcular valor intrínseco. (DDD; 2026-12-31)
+
+### Sensibilidad pendiente
+
+No es posible cuantificar una sensibilidad fiable con los datos recibidos. La valoración debería someterse, como mínimo, a variaciones en:
+
+- Crecimiento de ingresos y contribución de Innovative Medicine y MedTech.
+- Márgenes y conversión de ingresos en FCF.
+- Resultados de I+D y retornos incrementales del capital.
+- Efecto de vencimientos de exclusividad y competencia de genéricos o biosimilares.
+- Endeudamiento neto y costo de financiación.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cuál es el mercado direccionable, la penetración y el crecimiento esperado por producto y segmento?
-2. ¿Qué retornos obtiene JNJ sobre el capital incremental y cuánto reinvierte?
-3. ¿Qué productos explican la concentración de ingresos y beneficios, y cuáles son sus vencimientos de patentes y exclusividad?
-4. ¿Qué lanzamientos, ampliaciones de indicación y resultados clínicos se esperan, y en qué fechas?
-5. ¿Cómo evolucionan los ingresos, márgenes, ROIC, FCF y conversión de FCF en estados financieros comparables y fechados?
-6. ¿Qué explica la disminución reportada del efectivo e inversiones entre FY 2025 y Current?
-7. ¿Cuáles son la metodología, el periodo y la fecha de referencia de las métricas PER, EV/EBITDA, FCF yield, crecimiento de ingresos, margen operativo y ROIC?
-8. ¿Qué métricas de ejecución, remuneración e incentivos respaldan las evaluaciones del management, la asignación de capital y el alineamiento de insiders?
-9. ¿Cómo están compuesto el consejo de administración y sus comités, y qué evidencia hay sobre independencia y supervisión?
-10. ¿Qué exposición tiene la compañía a litigios, presión de pagadores y competencia, y cómo varía por producto o segmento?
-11. ¿Puede verificarse el consenso de precio objetivo de USD 279,85 y su rango de USD 190–320 con una fecha de referencia precisa?
-12. ¿Qué datos permitirían sostener o refutar una ventaja competitiva duradera y una tesis de inversión de largo plazo?
-
-**Agenda de seguimiento:** validar las métricas con estados financieros fechados; seguir ingresos, márgenes, ROIC, FCF y conversión de FCF; investigar crecimiento, competencia y vencimientos de patentes de los principales medicamentos; y actualizar la valoración solo cuando existan proyecciones y supuestos trazables. La recomendación del proceso AOIF permanece **PENDIENTE_DECISION_BOARD**.
+1. ¿Cuáles son el crecimiento, los márgenes y los retornos incrementales de Innovative Medicine y MedTech por separado? (DDD; 2026-12-31)
+2. ¿Cuál es el tamaño de mercado, penetración, pipeline y calendario de hitos clínicos y comerciales para los productos relevantes? (DDD; 2026-12-31)
+3. ¿Qué productos están expuestos a pérdida de exclusividad y cuándo se esperan vencimientos o competencia de genéricos y biosimilares? El paquete identifica el riesgo, pero no productos ni fechas. (AOIF; fecha de referencia no indicada)
+4. ¿Cómo se reconcilian el FCF TTM positivo informado por DDD y el FCF yield de 0% de AOIF? Se requieren datos fechados y definiciones comparables.
+5. ¿Cuál es la tendencia de ingresos, FCF, capex y conversión de FCF usando períodos homogéneos? (DDD; 2026-12-31; AOIF; fecha de referencia no indicada)
+6. ¿Cuáles son el importe, vencimientos y costo de la deuda, y qué cobertura ofrecen los flujos de caja? DDD informa deuda total superior al efectivo e inversiones, pero no aporta cifras suficientes.
+7. ¿Qué serie de acciones diluidas permite calcular la dilución interanual? DDD no pudo calcularla por falta de datos comparables. (DDD; 2026-12-31)
+8. ¿Qué datos respaldan las calificaciones de calidad del management, asignación de capital y alineamiento de insiders? AOIF las presenta de forma cualitativa, sin evidencia detallada.
+9. ¿Cuáles son la composición del board, las prácticas de remuneración y los porcentajes de propiedad de insiders? No se suministran esos datos.
+10. ¿Qué fechas de publicación y métricas comparables deben utilizarse para actualizar los datos de ingresos, márgenes, FCF, deuda y valoración? La ausencia de fechas y metodologías comunes limita la comparación de las cifras disponibles.
 
 ---
 
