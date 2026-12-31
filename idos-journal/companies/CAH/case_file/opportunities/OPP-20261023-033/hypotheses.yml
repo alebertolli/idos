@@ -1,162 +1,6 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Ambos segmentos informan crecimiento comparable inferior a 3% interanual
-      en los cuatro trimestres más recientes disponibles.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La compañía deja de divulgar una base comparable y los ingresos de
-      ambos segmentos, excluidos cambios de perímetro cuando sean identificables,
-      crecen menos de 3% interanual.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - Ambos segmentos informan crecimiento comparable inferior a 3% interanual en los
-    cuatro trimestres más recientes disponibles.
-  - La compañía deja de divulgar una base comparable y los ingresos de ambos segmentos,
-    excluidos cambios de perímetro cuando sean identificables, crecen menos de 3%
-    interanual.
-  horizon: medio
-  id: H1-OPP-20261023-033
-  opportunity_id: OPP-20261023-033
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-12-02'
-    expected: 3.0
-    met: null
-    metric: Crecimiento interanual de ventas comparables de al menos uno de los dos
-      segmentos principales
-    prediction: En los resultados publicados hasta 2027-12-02, al menos uno de los
-      segmentos principales —Pharmaceutical and Specialty Solutions o Global Medical
-      Products and Distribution— registrará crecimiento de ventas comparable de al
-      menos 3% interanual en los cuatro trimestres más recientes para los que la compañía
-      divulgue esa métrica.
-    unit: porcentaje mínimo
-  priority: important
-  probability: 0.5
-  rationale: La distribución farmacéutica y de productos médicos responde a necesidades
-    recurrentes de clientes sanitarios. El crecimiento de ingresos TTM reportado de
-    10,01% es compatible con una demanda sólida, pero no permite distinguir crecimiento
-    orgánico de efectos de precios, adquisiciones u otros factores; por ello, la hipótesis
-    exige verificar la evolución comparable de los segmentos.
-  review_trigger: Dejar de creerla si dos informes trimestrales consecutivos disponibles
-    antes de 2027-12-02 muestran crecimiento comparable inferior a 3% en ambos segmentos
-    principales.
-  secondary_hypotheses: []
-  statement: La escala y la recurrencia de la distribución permitirán a Cardinal Health
-    mantener crecimiento orgánico de ingresos en sus negocios principales durante
-    los próximos doce meses.
-  status: ACTIVE
-  ticker: CAH
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El margen operativo GAAP TTM al 2027-12-02 es inferior a 1,45%.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El margen operativo GAAP TTM cae por debajo de 1,33% en dos cierres
-      trimestrales consecutivos disponibles antes de la fecha objetivo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El margen operativo GAAP TTM al 2027-12-02 es inferior a 1,45%.
-  - El margen operativo GAAP TTM cae por debajo de 1,33% en dos cierres trimestrales
-    consecutivos disponibles antes de la fecha objetivo.
-  horizon: medio
-  id: H2-OPP-20261023-033
-  opportunity_id: OPP-20261023-033
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-12-02'
-    expected: 1.45
-    met: null
-    metric: Margen operativo GAAP TTM
-    prediction: El margen operativo GAAP de los doce meses terminados en la fecha
-      objetivo será al menos 1,45%, calculado como ingresos operativos GAAP acumulados
-      divididos por ingresos acumulados del mismo periodo.
-    unit: porcentaje mínimo
-  priority: critical
-  probability: 0.5
-  rationale: La escala y la recurrencia pueden favorecer eficiencia y absorción de
-    costes, pero no garantizan poder de precios. El margen operativo TTM reportado
-    de 1,33% constituye una base reducida y hace que costes, competencia y mezcla
-    de ventas puedan anular las ganancias de escala.
-  review_trigger: Dejar de creerla si dos informes trimestrales consecutivos muestran
-    un margen operativo GAAP TTM inferior a 1,33%, o si la compañía comunica una reducción
-    estructural de rentabilidad que haga inalcanzable el umbral de 1,45% antes del
-    2027-12-02.
-  secondary_hypotheses:
-  - H1-OPP-20261023-033
-  statement: Cardinal Health convertirá parte del crecimiento de ingresos en una mejora
-    verificable del margen operativo, pese a la baja rentabilidad estructural de la
-    distribución.
-  status: ACTIVE
-  ticker: CAH
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El flujo de caja libre TTM al 2027-12-02 es inferior a USD 4.000 millones.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El flujo de caja libre TTM cae por debajo de USD 4.000 millones en
-      dos informes trimestrales consecutivos disponibles antes de la fecha objetivo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La cifra reportada depende de una liberación extraordinaria de capital
-      circulante que la compañía identifique como no recurrente y que no se mantenga
-      en los periodos posteriores.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El flujo de caja libre TTM al 2027-12-02 es inferior a USD 4.000 millones.
-  - El flujo de caja libre TTM cae por debajo de USD 4.000 millones en dos informes
-    trimestrales consecutivos disponibles antes de la fecha objetivo.
-  - La cifra reportada depende de una liberación extraordinaria de capital circulante
-    que la compañía identifique como no recurrente y que no se mantenga en los periodos
-    posteriores.
-  horizon: medio
-  id: H3-OPP-20261023-033
-  opportunity_id: OPP-20261023-033
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-12-02'
-    expected: 4000.0
-    met: null
-    metric: Flujo de caja libre acumulado de doce meses
-    prediction: El flujo de caja libre acumulado de los doce meses terminados en la
-      fecha objetivo será de al menos USD 4.000 millones, usando la definición de
-      flujo de caja libre de la compañía y verificando su conciliación con el flujo
-      operativo y el gasto de capital.
-    unit: millones de USD mínimo
-  priority: critical
-  probability: 0.5
-  rationale: El flujo de caja libre TTM reportado de USD 4.900 millones sugiere capacidad
-    actual de generación de caja, pero una cifra aislada no demuestra sostenibilidad.
-    En un distribuidor de márgenes reducidos, inventarios, cuentas por cobrar y cuentas
-    por pagar pueden causar grandes variaciones de caja.
-  review_trigger: Dejar de creerla si el flujo de caja libre TTM cae por debajo de
-    USD 4.000 millones en dos cierres trimestrales consecutivos, o si una revisión
-    de la compañía invalida la cifra de referencia usada para comparar.
-  secondary_hypotheses:
-  - H1-OPP-20261023-033
-  - H2-OPP-20261023-033
-  statement: La generación de caja de Cardinal Health se mantendrá material, aunque
-    el capital circulante limite la conversión del crecimiento contable en efectivo.
-  status: ACTIVE
-  ticker: CAH
-  version: 1
-- confidence: 0.0
-  falsification:
   - condition: El rendimiento total de CAH menos el rendimiento total del S&P 500
       durante el periodo es inferior a 5 puntos porcentuales.
     metric: ''
@@ -205,6 +49,148 @@ hypotheses:
     tendrá un rendimiento total superior al del mercado amplio durante los próximos
     doce meses; esa diferencia sería evidencia de validación de la tesis, no prueba
     aislada de infravaloración.
+  status: ACTIVE
+  ticker: CAH
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El beneficio operativo ajustado consolidado del ejercicio fiscal 2027
+      crece menos del 5% frente al ejercicio fiscal 2026.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La compañía informa una caída interanual del beneficio operativo ajustado
+      consolidado en el ejercicio fiscal 2027.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El beneficio operativo ajustado consolidado del ejercicio fiscal 2027 crece menos
+    del 5% frente al ejercicio fiscal 2026.
+  - La compañía informa una caída interanual del beneficio operativo ajustado consolidado
+    en el ejercicio fiscal 2027.
+  horizon: medio
+  id: H1-OPP-20261023-033
+  opportunity_id: OPP-20261023-033
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-08-31'
+    expected: 5.0
+    met: null
+    metric: Variación interanual del beneficio operativo ajustado consolidado
+    prediction: En los resultados del ejercicio fiscal 2027, el beneficio operativo
+      ajustado consolidado será al menos un 5% superior al del ejercicio fiscal 2026,
+      según las cifras comparables publicadas por la compañía.
+    unit: '% mínimo'
+  priority: critical
+  probability: 0.5
+  rationale: La función logística crítica y la amplitud de las relaciones con farmacias
+    y proveedores pueden sostener la demanda y la utilización de la red. La hipótesis
+    requiere comprobar que el crecimiento no se limite a mayores ingresos de bajo
+    margen, sino que también eleve el beneficio operativo.
+  review_trigger: Dejar de creerla si los resultados anuales del ejercicio fiscal
+    2027 publicados hasta 2027-08-31 muestran crecimiento del beneficio operativo
+    ajustado inferior al 5% frente al ejercicio fiscal 2026.
+  secondary_hypotheses: []
+  statement: La escala de distribución de Cardinal Health permitirá que el crecimiento
+    del negocio se traduzca en una mejora de la rentabilidad operativa ajustada durante
+    el ejercicio fiscal 2027.
+  status: ACTIVE
+  ticker: CAH
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El flujo de caja operativo menos las inversiones en propiedad, planta
+      y equipo del ejercicio fiscal 2027 es negativo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: Ese flujo es positivo, pero inferior al del ejercicio fiscal 2026.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El flujo de caja operativo menos las inversiones en propiedad, planta y equipo
+    del ejercicio fiscal 2027 es negativo.
+  - Ese flujo es positivo, pero inferior al del ejercicio fiscal 2026.
+  horizon: medio
+  id: H2-OPP-20261023-033
+  opportunity_id: OPP-20261023-033
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-08-31'
+    expected: 0.0
+    met: null
+    metric: Flujo de caja operativo menos inversiones en propiedad, planta y equipo
+      del ejercicio fiscal 2027 frente al ejercicio fiscal 2026
+    prediction: En el ejercicio fiscal 2027, el flujo de caja operativo menos las
+      inversiones en propiedad, planta y equipo será positivo y no inferior al importe
+      registrado en el ejercicio fiscal 2026.
+    unit: variación interanual mínima, en USD
+  priority: critical
+  probability: 0.5
+  rationale: La distribución sanitaria exige capital circulante y puede presentar
+    volatilidad de caja; por ello, la resiliencia de la demanda solo respalda la tesis
+    si la generación de caja después de inversiones se conserva. La comparación con
+    el ejercicio fiscal 2026 permite evaluar ese resultado sin asumir una conversión
+    estructural no demostrada.
+  review_trigger: Dejar de creerla cuando la publicación anual del ejercicio fiscal
+    2027 confirme un flujo de caja operativo menos inversiones en propiedad, planta
+    y equipo inferior al del ejercicio fiscal 2026, o negativo.
+  secondary_hypotheses:
+  - H1-OPP-20261023-033
+  statement: Cardinal Health mantendrá una conversión de caja suficiente para que
+    el crecimiento del negocio no dependa de forma persistente de financiación externa.
+  status: ACTIVE
+  ticker: CAH
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La rentabilidad total de CAH supera la del índice por menos de 5 puntos
+      porcentuales.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La rentabilidad total de CAH es igual o inferior a la del índice durante
+      el periodo definido.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La rentabilidad total de CAH supera la del índice por menos de 5 puntos porcentuales.
+  - La rentabilidad total de CAH es igual o inferior a la del índice durante el periodo
+    definido.
+  horizon: medio
+  id: H3-OPP-20261023-033
+  opportunity_id: OPP-20261023-033
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-31'
+    expected: 5.0
+    met: null
+    metric: Ventaja de rentabilidad total de CAH frente al S&P 500 Health Care
+    prediction: Entre el cierre del 2026-12-31 y el cierre del 2027-12-31, la rentabilidad
+      total de CAH, incluidos dividendos, superará en al menos 5 puntos porcentuales
+      la rentabilidad total del índice S&P 500 Health Care, usando precios de cierre
+      y la misma convención de reinversión de dividendos.
+    unit: puntos porcentuales mínimo
+  priority: important
+  probability: 0.5
+  rationale: 'La escala logística y el carácter esencial de la distribución podrían
+    recibir mayor reconocimiento del mercado si se traducen en resultados y caja observables.
+    Esta hipótesis no presupone que la acción esté infravalorada: plantea una prueba
+    relativa de mercado y queda condicionada a la validación financiera y operacional.'
+  review_trigger: Dejar de creerla al cierre del 2027-12-31 si la ventaja de rentabilidad
+    total frente al S&P 500 Health Care es inferior a 5 puntos porcentuales.
+  secondary_hypotheses:
+  - H1-OPP-20261023-033
+  - H2-OPP-20261023-033
+  statement: Si Cardinal Health confirma crecimiento rentable y generación de caja,
+    su rentabilidad total bursátil superará la del sector sanitario amplio durante
+    los 12 meses posteriores a la fecha de corte.
   status: ACTIVE
   ticker: CAH
   version: 1

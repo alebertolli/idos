@@ -1,0 +1,31 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación requerida'
+- 'Market error: No validado con la evidencia disponible; los objetivos de analistas
+  son referencias observadas, no una estimación intrínseca propia.'
+- 'Thesis: CAAP opera concesiones aeroportuarias y el paquete describe una red de
+  52 aeropuertos en América Latina, Europa y Eurasia. La serie financiera aportada
+  muestra mayores ingresos, FCF y efectivo/inversi'
+generated_at: '2026-12-31T17:50:44.767060-03:00'
+id: ass-3819254a
+recommendation: REVIEW
+risks:
+- fuente: Paquete de resumen financiero, análisis_as_of_date 2026-12-31; sin desglose
+    operativo aportado.
+  riesgo: La evidencia no permite evaluar la concentración geográfica, contractual
+    ni por aeropuerto, ni la exposición a renovaciones o cambios regulatorios.
+- fuente: Evidencia financiera por campo, período TTM terminado 2026-09-30; StockAnalysis,
+    https://stockanalysis.com/stocks/CAAP/statistics/.
+  riesgo: La razón de cobertura de intereses aparece como 0 en la evidencia financiera,
+    pero no se aportan EBIT y gasto por intereses conciliados que permitan interpretarla.
+- fuente: Evidencia financiera por campo, período terminado 2026-09-30; StockAnalysis,
+    https://stockanalysis.com/stocks/CAAP/statistics/.
+  riesgo: No hay historia de acciones diluidas ni acciones en circulación en varios
+    períodos para medir dilución.
+- fuente: Paquete de resumen financiero, análisis_as_of_date 2026-12-31.
+  riesgo: No se aportan datos de tráfico, capacidad, tarifas, calidad de servicio
+    ni mercado direccionable para evaluar erosión competitiva o penetración.
+score: 50
+status: COMPLETED
+version: '3.0'

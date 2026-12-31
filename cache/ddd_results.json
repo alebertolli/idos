@@ -2,79 +2,413 @@
   "total": 7,
   "processed": [
     {
-      "opp_id": "OPP-20261023-028",
-      "ticker": "BMY",
+      "opp_id": "OPP-20261023-032",
+      "ticker": "CAAP",
       "status": "completed",
       "score": 78,
-      "reason": "FORCE re-research UNDER_RESEARCH (score=64)",
+      "reason": "FORCE re-research UNDER_RESEARCH (score=62)",
       "errors": []
     },
     {
-      "opp_id": "OPP-MB-BMY",
-      "ticker": "BMY",
+      "opp_id": "OPP-MB-CAAP",
+      "ticker": "CAAP",
+      "status": "completed",
+      "score": 50,
+      "reason": "FORCE re-research UNDER_RESEARCH (score=62)",
+      "errors": []
+    },
+    {
+      "opp_id": "OPP-20261023-033",
+      "ticker": "CAH",
+      "status": "completed",
+      "score": 58,
+      "reason": "FORCE re-research UNDER_RESEARCH (score=56)",
+      "errors": []
+    },
+    {
+      "opp_id": "OPP-MB-CAH",
+      "ticker": "CAH",
       "status": "completed",
       "score": 55,
-      "reason": "FORCE re-research UNDER_RESEARCH (score=63)",
+      "reason": "FORCE re-research UNDER_RESEARCH (score=56)",
       "errors": []
     },
     {
-      "opp_id": "OPP-20261023-029",
-      "ticker": "BP",
+      "opp_id": "OPP-20261023-034",
+      "ticker": "CAR",
       "status": "completed",
-      "score": 53,
-      "reason": "FORCE re-research UNDER_RESEARCH (score=60)",
+      "score": 47,
+      "reason": "FORCE re-research UNDER_RESEARCH (score=54)",
       "errors": []
     },
     {
-      "opp_id": "OPP-MB-BP",
-      "ticker": "BP",
-      "status": "completed",
-      "score": 45,
-      "reason": "FORCE re-research UNDER_RESEARCH (score=58)",
-      "errors": []
-    },
-    {
-      "opp_id": "OPP-20261023-030",
-      "ticker": "BSBR",
-      "status": "quality_failed",
-      "score": 48,
-      "reason": "FORCE re-research UNDER_RESEARCH (score=60)",
-      "errors": [
-        "Scenario validation status: invalid_pending_revision"
-      ]
-    },
-    {
-      "opp_id": "OPP-20261023-031",
-      "ticker": "BX",
+      "opp_id": "OPP-20261023-035",
+      "ticker": "CAT",
       "status": "completed",
       "score": 62,
-      "reason": "FORCE re-research UNDER_RESEARCH (score=60)",
+      "reason": "FORCE re-research UNDER_RESEARCH (score=62)",
       "errors": []
     },
     {
-      "opp_id": "OPP-MB-C",
-      "ticker": "C",
+      "opp_id": "OPP-20261023-036",
+      "ticker": "CCL",
       "status": "completed",
-      "score": 55,
-      "reason": "FORCE re-research UNDER_RESEARCH (score=54)",
+      "score": 56,
+      "reason": "FORCE re-research UNDER_RESEARCH (score=62)",
       "errors": []
     }
   ],
   "skipped": [],
-  "assessments": [],
-  "errors": [
+  "assessments": [
     {
-      "ticker": "BSBR",
-      "opp_id": "OPP-20261023-030",
-      "status": "quality_failed",
-      "error": "Scenario validation status: invalid_pending_revision",
-      "errors": [
-        "Scenario validation status: invalid_pending_revision"
-      ]
+      "ticker": "CAAP",
+      "opp_id": "OPP-20261023-032",
+      "status": "completed",
+      "conviction_score": 62,
+      "recommendation": "BLOCKED",
+      "board_approved": false,
+      "decision_type": null,
+      "decision_id": null,
+      "automatic_block_reason": "authorization_rules_not_all_passed",
+      "assessments": {
+        "BusinessAssessmentEngine": 67,
+        "ValuationAssessmentEngine": 60,
+        "RecoveryAssessmentEngine": 59,
+        "RiskAssessmentEngine": 70,
+        "PortfolioAssessmentEngine": 50
+      },
+      "rules_passed": [
+        "RULE-003",
+        "RULE-004",
+        "RULE-010"
+      ],
+      "rules_failed": [
+        "RULE-001",
+        "RULE-005",
+        "RULE-008"
+      ],
+      "rules_details": {
+        "RULE-001": "Business quality: 67/70",
+        "RULE-003": "Rerating: 59/50",
+        "RULE-004": "Risk: 70/50",
+        "RULE-005": "Conviction: 62/65",
+        "RULE-008": "Asimetr\u00eda provisional; autorizaci\u00f3n bloqueada: Bear debe mostrar downside y Bull upside frente al precio actual",
+        "RULE-010": "Fuente y fecha de corte verificadas; cobertura 5/5"
+      },
+      "data_quality": "good",
+      "financial_data_quality": {
+        "status": "good",
+        "core_metric_coverage": "5/5",
+        "missing_core_metrics": [],
+        "source": "stockanalysis.com",
+        "as_of_date": "2026-09-30",
+        "as_of_basis": "period_end_date",
+        "as_of_date_source": "stockanalysis.com",
+        "missing_provenance": [],
+        "conflicting_core_metrics": [],
+        "unreconciled_core_metrics": []
+      }
+    },
+    {
+      "ticker": "CAAP",
+      "opp_id": "OPP-MB-CAAP",
+      "status": "completed",
+      "conviction_score": 62,
+      "recommendation": "BLOCKED",
+      "board_approved": false,
+      "decision_type": null,
+      "decision_id": null,
+      "automatic_block_reason": "authorization_rules_not_all_passed",
+      "assessments": {
+        "BusinessAssessmentEngine": 67,
+        "ValuationAssessmentEngine": 60,
+        "RecoveryAssessmentEngine": 56,
+        "RiskAssessmentEngine": 70,
+        "PortfolioAssessmentEngine": 50
+      },
+      "rules_passed": [
+        "RULE-003",
+        "RULE-004",
+        "RULE-010"
+      ],
+      "rules_failed": [
+        "RULE-001",
+        "RULE-005",
+        "RULE-008"
+      ],
+      "rules_details": {
+        "RULE-001": "Business quality: 67/70",
+        "RULE-003": "Rerating: 56/50",
+        "RULE-004": "Risk: 70/50",
+        "RULE-005": "Conviction: 62/65",
+        "RULE-008": "Asimetr\u00eda provisional; autorizaci\u00f3n bloqueada: Bear debe mostrar downside y Bull upside frente al precio actual",
+        "RULE-010": "Fuente y fecha de corte verificadas; cobertura 5/5"
+      },
+      "data_quality": "good",
+      "financial_data_quality": {
+        "status": "good",
+        "core_metric_coverage": "5/5",
+        "missing_core_metrics": [],
+        "source": "stockanalysis.com",
+        "as_of_date": "2026-09-30",
+        "as_of_basis": "period_end_date",
+        "as_of_date_source": "stockanalysis.com",
+        "missing_provenance": [],
+        "conflicting_core_metrics": [],
+        "unreconciled_core_metrics": []
+      }
+    },
+    {
+      "ticker": "CAH",
+      "opp_id": "OPP-20261023-033",
+      "status": "completed",
+      "conviction_score": 56,
+      "recommendation": "BLOCKED",
+      "board_approved": false,
+      "decision_type": null,
+      "decision_id": null,
+      "automatic_block_reason": "authorization_rules_not_all_passed",
+      "assessments": {
+        "BusinessAssessmentEngine": 51,
+        "ValuationAssessmentEngine": 60,
+        "RecoveryAssessmentEngine": 53,
+        "RiskAssessmentEngine": 70,
+        "PortfolioAssessmentEngine": 50
+      },
+      "rules_passed": [
+        "RULE-003",
+        "RULE-004",
+        "RULE-010"
+      ],
+      "rules_failed": [
+        "RULE-001",
+        "RULE-005",
+        "RULE-008"
+      ],
+      "rules_details": {
+        "RULE-001": "Business quality: 51/70",
+        "RULE-003": "Rerating: 53/50",
+        "RULE-004": "Risk: 70/50",
+        "RULE-005": "Conviction: 56/65",
+        "RULE-008": "B/R 2.3:1 \u274c (Bull +17.4% / Bear -7.5%)",
+        "RULE-010": "Fuente y fecha de corte verificadas; cobertura 5/5"
+      },
+      "data_quality": "good",
+      "financial_data_quality": {
+        "status": "good",
+        "core_metric_coverage": "5/5",
+        "missing_core_metrics": [],
+        "source": "stockanalysis.com",
+        "as_of_date": "2026-09-30",
+        "as_of_basis": "period_end_date",
+        "as_of_date_source": "stockanalysis.com",
+        "missing_provenance": [],
+        "conflicting_core_metrics": [],
+        "unreconciled_core_metrics": []
+      }
+    },
+    {
+      "ticker": "CAH",
+      "opp_id": "OPP-MB-CAH",
+      "status": "completed",
+      "conviction_score": 56,
+      "recommendation": "BLOCKED",
+      "board_approved": false,
+      "decision_type": null,
+      "decision_id": null,
+      "automatic_block_reason": "authorization_rules_not_all_passed",
+      "assessments": {
+        "BusinessAssessmentEngine": 51,
+        "ValuationAssessmentEngine": 60,
+        "RecoveryAssessmentEngine": 50,
+        "RiskAssessmentEngine": 70,
+        "PortfolioAssessmentEngine": 50
+      },
+      "rules_passed": [
+        "RULE-003",
+        "RULE-004",
+        "RULE-010"
+      ],
+      "rules_failed": [
+        "RULE-001",
+        "RULE-005",
+        "RULE-008"
+      ],
+      "rules_details": {
+        "RULE-001": "Business quality: 51/70",
+        "RULE-003": "Rerating: 50/50",
+        "RULE-004": "Risk: 70/50",
+        "RULE-005": "Conviction: 56/65",
+        "RULE-008": "B/R 2.3:1 \u274c (Bull +17.4% / Bear -7.5%)",
+        "RULE-010": "Fuente y fecha de corte verificadas; cobertura 5/5"
+      },
+      "data_quality": "good",
+      "financial_data_quality": {
+        "status": "good",
+        "core_metric_coverage": "5/5",
+        "missing_core_metrics": [],
+        "source": "stockanalysis.com",
+        "as_of_date": "2026-09-30",
+        "as_of_basis": "period_end_date",
+        "as_of_date_source": "stockanalysis.com",
+        "missing_provenance": [],
+        "conflicting_core_metrics": [],
+        "unreconciled_core_metrics": []
+      }
+    },
+    {
+      "ticker": "CAR",
+      "opp_id": "OPP-20261023-034",
+      "status": "completed",
+      "conviction_score": 54,
+      "recommendation": "BLOCKED",
+      "board_approved": false,
+      "decision_type": null,
+      "decision_id": null,
+      "automatic_block_reason": "authorization_rules_not_all_passed",
+      "assessments": {
+        "BusinessAssessmentEngine": 40,
+        "ValuationAssessmentEngine": 60,
+        "RecoveryAssessmentEngine": 60,
+        "RiskAssessmentEngine": 70,
+        "PortfolioAssessmentEngine": 50
+      },
+      "rules_passed": [
+        "RULE-003",
+        "RULE-004",
+        "RULE-010"
+      ],
+      "rules_failed": [
+        "RULE-001",
+        "RULE-005",
+        "RULE-008"
+      ],
+      "rules_details": {
+        "RULE-001": "Business quality: 40/70",
+        "RULE-003": "Rerating: 60/50",
+        "RULE-004": "Risk: 70/50",
+        "RULE-005": "Conviction: 54/65",
+        "RULE-008": "Asimetr\u00eda provisional; autorizaci\u00f3n bloqueada: Bear debe mostrar downside y Bull upside frente al precio actual",
+        "RULE-010": "Fuente y fecha de corte verificadas; cobertura 5/5"
+      },
+      "data_quality": "good",
+      "financial_data_quality": {
+        "status": "good",
+        "core_metric_coverage": "5/5",
+        "missing_core_metrics": [],
+        "source": "stockanalysis.com",
+        "as_of_date": "2026-09-30",
+        "as_of_basis": "period_end_date",
+        "as_of_date_source": "stockanalysis.com",
+        "missing_provenance": [],
+        "conflicting_core_metrics": [],
+        "unreconciled_core_metrics": []
+      }
+    },
+    {
+      "ticker": "CAT",
+      "opp_id": "OPP-20261023-035",
+      "status": "completed",
+      "conviction_score": 62,
+      "recommendation": "BLOCKED",
+      "board_approved": false,
+      "decision_type": null,
+      "decision_id": null,
+      "automatic_block_reason": "authorization_rules_not_all_passed",
+      "assessments": {
+        "BusinessAssessmentEngine": 67,
+        "ValuationAssessmentEngine": 50,
+        "RecoveryAssessmentEngine": 60,
+        "RiskAssessmentEngine": 80,
+        "PortfolioAssessmentEngine": 50
+      },
+      "rules_passed": [
+        "RULE-003",
+        "RULE-004",
+        "RULE-010"
+      ],
+      "rules_failed": [
+        "RULE-001",
+        "RULE-005",
+        "RULE-008"
+      ],
+      "rules_details": {
+        "RULE-001": "Business quality: 67/70",
+        "RULE-003": "Rerating: 60/50",
+        "RULE-004": "Risk: 80/50",
+        "RULE-005": "Conviction: 62/65",
+        "RULE-008": "Asimetr\u00eda provisional; autorizaci\u00f3n bloqueada: Bear debe mostrar downside y Bull upside frente al precio actual",
+        "RULE-010": "Fuente y fecha de corte verificadas; cobertura 5/5"
+      },
+      "data_quality": "good",
+      "financial_data_quality": {
+        "status": "good",
+        "core_metric_coverage": "5/5",
+        "missing_core_metrics": [],
+        "source": "stockanalysis.com",
+        "as_of_date": "2026-09-30",
+        "as_of_basis": "period_end_date",
+        "as_of_date_source": "stockanalysis.com",
+        "missing_provenance": [],
+        "conflicting_core_metrics": [],
+        "unreconciled_core_metrics": []
+      }
+    },
+    {
+      "ticker": "CCL",
+      "opp_id": "OPP-20261023-036",
+      "status": "completed",
+      "conviction_score": 58,
+      "recommendation": "BLOCKED",
+      "board_approved": false,
+      "decision_type": null,
+      "decision_id": null,
+      "automatic_block_reason": "authorization_rules_not_all_passed",
+      "assessments": {
+        "BusinessAssessmentEngine": 54,
+        "ValuationAssessmentEngine": 60,
+        "RecoveryAssessmentEngine": 56,
+        "RiskAssessmentEngine": 70,
+        "PortfolioAssessmentEngine": 50
+      },
+      "rules_passed": [
+        "RULE-003",
+        "RULE-004"
+      ],
+      "rules_failed": [
+        "RULE-001",
+        "RULE-005",
+        "RULE-008",
+        "RULE-010"
+      ],
+      "rules_details": {
+        "RULE-001": "Business quality: 54/70",
+        "RULE-003": "Rerating: 56/50",
+        "RULE-004": "Risk: 70/50",
+        "RULE-005": "Conviction: 58/65",
+        "RULE-008": "B/R 2.7:1 \u274c (Bull +55.1% / Bear -20.7%)",
+        "RULE-010": "periodo financiero no reconciliado en m\u00e9tricas core: revenue_growth_pct"
+      },
+      "data_quality": "poor",
+      "financial_data_quality": {
+        "status": "poor",
+        "core_metric_coverage": "5/5",
+        "missing_core_metrics": [],
+        "source": "stockanalysis.com",
+        "as_of_date": "2026-11-30",
+        "as_of_basis": "period_end_date",
+        "as_of_date_source": "stockanalysis.com",
+        "missing_provenance": [],
+        "conflicting_core_metrics": [],
+        "unreconciled_core_metrics": [
+          "revenue_growth_pct"
+        ]
+      }
     }
   ],
-  "status": "failed",
-  "deferred_count": 142,
+  "errors": [],
+  "status": "partial_deferred",
+  "deferred_count": 135,
   "quarantined_count": 17,
   "capacity_failure": null,
   "event_type": "monthly",

@@ -1,63 +1,19 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Participación ≤ 2% en el mix de unidades vendidas al cierre de FY2029.
+  - condition: El crecimiento interanual de ventas de 2027 es inferior al 3%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Retraso o cancelación del programa DualFuel anunciada antes del Q3
-      FY2029.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - Participación ≤ 2% en el mix de unidades vendidas al cierre de FY2029.
-  - Retraso o cancelación del programa DualFuel anunciada antes del Q3 FY2029.
-  horizon: largo
-  id: H4-OPP-20261023-035
-  opportunity_id: OPP-20261023-035
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2029-12-31'
-    expected: 5.0
-    met: null
-    metric: participacion_motores_limpios
-    prediction: La participación de motores de gas natural o eléctricos será ≥ 5%
-      del total de unidades vendidas en el trimestre terminado el 31 de diciembre
-      de 2029.
-    unit: porcentaje
-  priority: informational
-  probability: 0.5
-  rationale: La presión regulatoria sobre emisiones y la demanda de soluciones de
-    energía limpia están impulsando la adopción de tecnologías de gas natural y electrificación;
-    Caterpillar ya ha anunciado la línea de motores DualFuel y los prototipos eléctricos,
-    lo que debería traducirse en ventas tangibles.
-  review_trigger: Si en el reporte Q3 FY2029 la participación de estos motores es
-    ≤ 2%, la hipótesis será invalidada.
-  secondary_hypotheses: []
-  statement: Para finales de 2029, al menos el 5% de las unidades vendidas por Caterpillar
-    serán motores alimentados con gas natural o electrificados.
-  status: ACTIVE
-  ticker: CAT
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El backlog consolidado del 31 de diciembre de 2027 es más de un 5%
-      inferior al del 31 de diciembre de 2026.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Caterpillar informa que las cancelaciones o una caída de pedidos explican
-      la reducción del backlog.
+  - condition: Las ventas de 2027 disminuyen frente a 2026 y la empresa atribuye la
+      caída principalmente a menores volúmenes o pedidos.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El backlog consolidado del 31 de diciembre de 2027 es más de un 5% inferior al
-    del 31 de diciembre de 2026.
-  - Caterpillar informa que las cancelaciones o una caída de pedidos explican la reducción
-    del backlog.
+  - El crecimiento interanual de ventas de 2027 es inferior al 3%.
+  - Las ventas de 2027 disminuyen frente a 2026 y la empresa atribuye la caída principalmente
+    a menores volúmenes o pedidos.
   horizon: medio
   id: H1-OPP-20261023-035
   opportunity_id: OPP-20261023-035
@@ -65,46 +21,46 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-02-15'
-    expected: 0.0
+    expected: 3.0
     met: null
-    metric: Cambio porcentual del backlog consolidado entre cierre de 2026 y cierre
-      de 2027
-    prediction: En la divulgación de resultados del cuarto trimestre de 2027, el backlog
-      consolidado reportado para el 31 de diciembre de 2027 será al menos igual al
-      backlog reportado para el 31 de diciembre de 2026.
-    unit: porcentaje, mínimo
-  priority: important
+    metric: Crecimiento interanual de ventas e ingresos consolidados en 2027
+    prediction: Las ventas e ingresos de Caterpillar para el ejercicio 2027 serán
+      al menos un 3% superiores a los del ejercicio 2026, según los estados financieros
+      anuales publicados.
+    unit: porcentaje mínimo
+  priority: critical
   probability: 0.5
-  rationale: La exposición a construcción, minería e infraestructura puede sostener
-    pedidos, mientras que la red de distribuidores y los plazos de entrega pueden
-    trasladar pedidos existentes a ingresos futuros. La información disponible no
-    confirma que esos factores estén compensando una posible desaceleración cíclica,
-    por lo que la hipótesis debe contrastarse con el backlog publicado.
-  review_trigger: Dejar de creerla si, en cualquier publicación trimestral disponible
-    hasta el 2028-02-15, Caterpillar informa que el backlog ha caído más de un 5%
-    interanual y atribuye la caída a menor demanda o cancelaciones.
+  rationale: La diversificación entre industrias y la demanda estructural de infraestructura,
+    minería y energía podrían amortiguar una desaceleración en una sola línea de negocio.
+    Sin embargo, la información proporcionada no incluye pedidos, backlog ni ventas
+    recientes que permitan confirmar que esos factores ya están sosteniendo el crecimiento.
+  review_trigger: Dejar de creerla si la publicación de resultados del tercer trimestre
+    de 2027 muestra ventas acumuladas con caída interanual superior al 3% y la dirección
+    no mantiene una previsión de recuperación para el cuarto trimestre.
   secondary_hypotheses: []
-  statement: La demanda de equipos de Caterpillar se mantendrá suficientemente firme
-    para que el backlog consolidado al cierre de 2027 no sea inferior al del cierre
-    de 2026.
+  statement: La demanda de infraestructura, minería y energía, junto con la actividad
+    de la base instalada, permitirá que Caterpillar registre crecimiento de ventas
+    en 2027 pese a la exposición cíclica.
   status: ACTIVE
   ticker: CAT
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El FCF de 2027 es inferior al 8% de las ventas consolidadas de 2027.
+  - condition: El flujo de caja libre de 2027 es inferior a 7.000 millones de dólares.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La empresa no divulga datos suficientes para calcular el FCF y las
-      ventas sobre una base comparable.
+  - condition: La cifra reportada depende de una reducción de capital circulante que
+      la empresa identifica como no recurrente y el flujo de caja operativo antes
+      de ese efecto queda por debajo del umbral.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El FCF de 2027 es inferior al 8% de las ventas consolidadas de 2027.
-  - La empresa no divulga datos suficientes para calcular el FCF y las ventas sobre
-    una base comparable.
+  - El flujo de caja libre de 2027 es inferior a 7.000 millones de dólares.
+  - La cifra reportada depende de una reducción de capital circulante que la empresa
+    identifica como no recurrente y el flujo de caja operativo antes de ese efecto
+    queda por debajo del umbral.
   horizon: medio
   id: H2-OPP-20261023-035
   opportunity_id: OPP-20261023-035
@@ -112,76 +68,129 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-02-15'
-    expected: 8.0
+    expected: 7000.0
     met: null
-    metric: FCF de 2027 como porcentaje de ventas consolidadas de 2027
-    prediction: Para el ejercicio fiscal 2027, el FCF reportado por Caterpillar equivaldrá
-      al menos al 8% de las ventas consolidadas de ese ejercicio, usando la definición
-      de FCF de la compañía.
-    unit: porcentaje
+    metric: Flujo de caja libre del ejercicio 2027
+    prediction: Caterpillar reportará flujo de caja libre de al menos 7.000 millones
+      de dólares para el ejercicio 2027, de acuerdo con la definición usada por la
+      compañía o, si cambia, con una conciliación explícita a esa definición.
+    unit: millones de dólares, mínimo
   priority: critical
   probability: 0.5
-  rationale: La rentabilidad operativa y la generación de FCF observadas son compatibles
-    con una buena conversión de beneficios en caja, pero no prueban que esta sea sostenible.
-    La conversión dependerá de capital de trabajo, inversión y desempeño operativo
-    durante el periodo.
-  review_trigger: Dejar de creerla cuando la publicación de resultados del ejercicio
-    2027 muestre un margen de FCF inferior al 8%, o cuando una revisión posterior
-    de los datos publicados lo sitúe por debajo de ese umbral.
+  rationale: La base instalada y los repuestos y servicios pueden generar ingresos
+    menos dependientes de nuevas ventas de equipos. La tesis recibida menciona una
+    generación de caja reportada relevante, pero no aporta cifras recientes de flujo
+    de caja libre, balance ni necesidades de capital; por ello, el umbral debe verificarse
+    con divulgaciones futuras.
+  review_trigger: Dejar de creerla si, al cierre del tercer trimestre de 2027, el
+    flujo de caja libre acumulado y la guía actualizada de la empresa implican menos
+    de 7.000 millones de dólares para el ejercicio completo.
   secondary_hypotheses:
   - H1-OPP-20261023-035
-  statement: Caterpillar convertirá una proporción sustancial de sus ventas de 2027
-    en flujo de caja libre, pese a la naturaleza cíclica de su negocio.
+  statement: La franquicia de Caterpillar conservará una generación de caja suficiente
+    para sostener su flexibilidad financiera durante 2027, incluso si los pedidos
+    de equipos se normalizan.
   status: ACTIVE
   ticker: CAT
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total de CAT supera al del S&P 500 en más de 5 puntos
-      porcentuales durante el periodo.
+  - condition: El rendimiento total de CAT queda por debajo del rendimiento total
+      del S&P 500 en el periodo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La comparación no puede calcularse con precios ajustados por dividendos
-      en fechas coincidentes.
+  - condition: CAT supera al S&P 500 por menos de 5 puntos porcentuales al cierre
+      del periodo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total de CAT supera al del S&P 500 en más de 5 puntos porcentuales
-    durante el periodo.
-  - La comparación no puede calcularse con precios ajustados por dividendos en fechas
-    coincidentes.
+  - El rendimiento total de CAT queda por debajo del rendimiento total del S&P 500
+    en el periodo.
+  - CAT supera al S&P 500 por menos de 5 puntos porcentuales al cierre del periodo.
   horizon: medio
   id: H3-OPP-20261023-035
   opportunity_id: OPP-20261023-035
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
-    expected: -5.0
+    deadline: '2027-12-31'
+    expected: 5.0
     met: null
     metric: Rendimiento total de CAT menos rendimiento total del S&P 500
-    prediction: Entre el cierre del 2 de diciembre de 2026 y el cierre del 2 de diciembre
-      de 2027, el rendimiento total de CAT, incluidos dividendos, será al menos 5
-      puntos porcentuales inferior al del S&P 500, medido en dólares estadounidenses.
-    unit: puntos porcentuales, máximo
+    prediction: Entre el cierre del 31 de diciembre de 2026 y el cierre del 31 de
+      diciembre de 2027, el rendimiento total de CAT, incluidos dividendos, superará
+      en al menos 5 puntos porcentuales al rendimiento total del S&P 500.
+    unit: puntos porcentuales, mínimo
   priority: important
   probability: 0.5
-  rationale: El precio de la acción y los objetivos de analistas, incluida su media
-    de USD 807,26, no demuestran infravaloración. Si las expectativas incorporan una
-    duración excesiva del ciclo favorable o una conversión de demanda en caja superior
-    a la que finalmente se materializa, la acción podría rendir menos que el mercado;
-    esta es una predicción de mercado, no una conclusión de valoración intrínseca.
-  review_trigger: Dejar de creerla el 2027-12-02 si el rendimiento total de CAT no
-    queda al menos 5 puntos porcentuales por debajo del rendimiento total del S&P
-    500.
+  rationale: La diversificación, la base instalada y las oportunidades en infraestructura,
+    minería y energía podrían reducir la sensibilidad de los resultados a una desaceleración
+    puntual. La tesis recibida señala que la cotización está por debajo del consenso
+    de objetivos, pero faltan valoración fundamental, datos de balance y evolución
+    de pedidos; por eso la predicción se formula como rendimiento relativo observable,
+    no como conclusión de valor intrínseco.
+  review_trigger: Dejar de creerla si al cierre del segundo trimestre de 2027 CAT
+    acumula un rendimiento total inferior al del S&P 500 por 10 puntos porcentuales
+    o más y sus resultados publicados no muestran una mejora de ventas o flujo de
+    caja que justifique una recuperación.
   secondary_hypotheses:
   - H1-OPP-20261023-035
   - H2-OPP-20261023-035
-  statement: Desde el precio de referencia de USD 590,01, la acción de Caterpillar
-    tendrá un rendimiento total inferior al del mercado amplio de acciones estadounidenses
-    durante los siguientes doce meses.
+  statement: La resiliencia de la franquicia y la demanda estructural permitirán que
+    la acción de CAT supere al mercado amplio durante los próximos doce meses, aunque
+    la comparación con objetivos de analistas no constituya por sí sola evidencia
+    de infravaloración.
+  status: ACTIVE
+  ticker: CAT
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El margen operativo consolidado de 2027 es igual o superior al 18%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La empresa reporta crecimiento de ventas en 2027 y mantiene o amplía
+      el margen operativo frente a 2026, sin identificar efectos extraordinarios que
+      expliquen la mejora.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El margen operativo consolidado de 2027 es igual o superior al 18%.
+  - La empresa reporta crecimiento de ventas en 2027 y mantiene o amplía el margen
+    operativo frente a 2026, sin identificar efectos extraordinarios que expliquen
+    la mejora.
+  horizon: medio
+  id: H4-OPP-20261023-035
+  opportunity_id: OPP-20261023-035
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-02-15'
+    expected: 18.0
+    met: null
+    metric: Margen operativo consolidado del ejercicio 2027
+    prediction: El margen operativo consolidado de Caterpillar para el ejercicio 2027
+      será inferior al 18%, calculado como beneficio operativo dividido por ventas
+      e ingresos consolidados, usando cifras anuales reportadas.
+    unit: porcentaje, umbral inferior
+  priority: important
+  probability: 0.5
+  rationale: La exposición cíclica de Caterpillar hace que una desaceleración de pedidos
+    pueda reducir la absorción de costes y presionar márgenes. Los tipos de interés,
+    la financiación de clientes y el gasto de capital pueden amplificar ese efecto.
+    La información disponible no incluye márgenes, pedidos ni guía reciente, de modo
+    que esta hipótesis plantea un umbral verificable y alternativo a la tesis de resiliencia.
+  review_trigger: Dejar de creerla si los resultados del segundo trimestre de 2027
+    muestran margen operativo acumulado igual o superior al 19% y la dirección mantiene
+    una guía anual de margen igual o superior al 18%.
+  secondary_hypotheses:
+  - H1-OPP-20261023-035
+  statement: La normalización de la demanda de equipos y la presión sobre volúmenes
+    limitarán el margen operativo consolidado de Caterpillar en 2027, aun si el flujo
+    de caja se mantiene positivo.
   status: ACTIVE
   ticker: CAT
   version: 1
