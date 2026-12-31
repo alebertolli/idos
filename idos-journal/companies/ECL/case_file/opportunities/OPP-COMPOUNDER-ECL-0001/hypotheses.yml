@@ -1,20 +1,19 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento orgánico de ventas del ejercicio fiscal 2027 es inferior
-      al 4%.
+  - condition: El crecimiento orgánico de ventas de 2027 es inferior al 4%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía informa una contracción orgánica de ventas en dos trimestres
-      consecutivos de 2027.
+  - condition: La compañía no proporciona una conciliación que permita separar crecimiento
+      orgánico, adquisiciones y divisas.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El crecimiento orgánico de ventas del ejercicio fiscal 2027 es inferior al 4%.
-  - La compañía informa una contracción orgánica de ventas en dos trimestres consecutivos
-    de 2027.
+  - El crecimiento orgánico de ventas de 2027 es inferior al 4%.
+  - La compañía no proporciona una conciliación que permita separar crecimiento orgánico,
+    adquisiciones y divisas.
   horizon: medio
   id: H1-OPP-COMPOUNDER-ECL-0001
   opportunity_id: OPP-COMPOUNDER-ECL-0001
@@ -24,42 +23,41 @@ hypotheses:
     deadline: '2028-03-31'
     expected: 4.0
     met: null
-    metric: Crecimiento orgánico de ventas del ejercicio fiscal 2027 frente al ejercicio
-      fiscal 2026
+    metric: Crecimiento orgánico de ventas del ejercicio fiscal 2027
     prediction: En el ejercicio fiscal 2027, Ecolab reportará crecimiento orgánico
-      de ventas de al menos 4% frente al ejercicio fiscal 2026, usando la definición
-      de crecimiento orgánico de la compañía y excluyendo efectos de divisas y adquisiciones.
-    unit: '% mínimo'
+      de ventas de al menos 4% frente a 2026, usando la definición de la compañía
+      y excluyendo adquisiciones y efecto cambiario.
+    unit: '% mínimo interanual'
   priority: critical
   probability: 0.5
-  rationale: La combinación de productos de uso recurrente y asistencia técnica puede
-    favorecer la retención de clientes y la continuidad de la demanda. Sin una serie
-    financiera completa, esta hipótesis debe verificarse mediante resultados futuros
-    y no darse por probada.
-  review_trigger: Dejar de creerla si la publicación de resultados del ejercicio fiscal
-    2027 muestra crecimiento orgánico inferior al 4%, o antes si dos informes trimestrales
-    consecutivos de 2027 muestran contracción orgánica.
+  rationale: La combinación de productos, consumibles y servicio técnico puede favorecer
+    la continuidad de las compras y la permanencia en procesos operativos críticos.
+    La demanda de agua, higiene y control de procesos ofrece un mecanismo de crecimiento,
+    pero debe comprobarse en resultados orgánicos reportados.
+  review_trigger: Dejar de creerla si los resultados del ejercicio 2027 muestran crecimiento
+    orgánico inferior al 4%, o si al 2028-03-31 no hay datos suficientes para verificarlo.
   secondary_hypotheses: []
-  statement: Ecolab mantendrá crecimiento orgánico de ventas positivo, apoyado por
-    la demanda recurrente de consumibles, servicios y soluciones para agua e higiene.
+  statement: La oferta integrada de Ecolab sostendrá crecimiento orgánico de ventas
+    en 2027, aun excluyendo el efecto de adquisiciones y divisas.
   status: ACTIVE
   ticker: ECL
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La razón entre flujo de caja libre y beneficio neto atribuible del
-      ejercicio fiscal 2027 es inferior al 80%.
+  - condition: La expansión del margen operativo ajustado de 2027 frente a 2026 es
+      inferior a 30 puntos básicos.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El flujo de caja libre del ejercicio fiscal 2027 es negativo.
+  - condition: La comparación requiere ajustes distintos que impiden medir una mejora
+      comparable.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La razón entre flujo de caja libre y beneficio neto atribuible del ejercicio fiscal
-    2027 es inferior al 80%.
-  - El flujo de caja libre del ejercicio fiscal 2027 es negativo.
+  - La expansión del margen operativo ajustado de 2027 frente a 2026 es inferior a
+    30 puntos básicos.
+  - La comparación requiere ajustes distintos que impiden medir una mejora comparable.
   horizon: medio
   id: H2-OPP-COMPOUNDER-ECL-0001
   opportunity_id: OPP-COMPOUNDER-ECL-0001
@@ -67,44 +65,50 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-03-31'
-    expected: 80.0
+    expected: 30.0
     met: null
-    metric: Flujo de caja libre dividido por beneficio neto atribuible
-    prediction: En el ejercicio fiscal 2027, el flujo de caja libre será al menos
-      el 80% del beneficio neto atribuible a los accionistas, calculado como flujo
-      de caja operativo menos inversiones de capital, dividido por beneficio neto
-      atribuible.
-    unit: '% mínimo'
+    metric: Variación del margen operativo ajustado de 2027 frente a 2026
+    prediction: El margen operativo ajustado del ejercicio fiscal 2027 será al menos
+      30 puntos básicos superior al margen operativo ajustado de 2026, según una definición
+      comparable de la compañía.
+    unit: puntos básicos mínimos
   priority: critical
   probability: 0.5
-  rationale: Un modelo que combina consumibles y servicios recurrentes podría generar
-    caja de manera sostenida, pero la tesis requiere comprobarlo con flujo de caja
-    publicado y no solo con métricas ajustadas de beneficios.
-  review_trigger: Dejar de creerla cuando los estados financieros anuales del ejercicio
-    fiscal 2027 indiquen una conversión inferior al 80% o flujo de caja libre negativo.
-  secondary_hypotheses: []
-  statement: Ecolab convertirá una proporción elevada de sus beneficios en flujo de
-    caja libre, sin que el crecimiento consuma de forma persistente el efectivo generado.
+  rationale: Si la oferta integrada permite fijación de precios y aprovecha relaciones
+    operativas existentes, el crecimiento puede aportar apalancamiento operativo.
+    La hipótesis queda refutada si los costes o la mezcla de ventas absorben ese beneficio
+    y el margen no mejora.
+  review_trigger: Dejar de creerla si los resultados de 2027 muestran expansión inferior
+    a 30 puntos básicos o si la compañía no publica una base comparable antes del
+    2028-03-31.
+  secondary_hypotheses:
+  - H1-OPP-COMPOUNDER-ECL-0001
+  statement: Ecolab convertirá el crecimiento en mejora de rentabilidad, sin depender
+    únicamente de aumentos de ventas para sostener el resultado operativo.
   status: ACTIVE
   ticker: ECL
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El margen operativo ajustado del ejercicio fiscal 2027 queda por debajo
-      del correspondiente al ejercicio fiscal 2026.
+  - condition: La razón entre flujo de caja libre y beneficio neto atribuible de 2027
+      es inferior al 90%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía deja de publicar una conciliación que permita comparar
-      de forma consistente el margen ajustado entre ambos ejercicios.
+  - condition: El flujo de caja libre es negativo en 2027.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: No se publican datos que permitan calcular ambas magnitudes de forma
+      comparable.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen operativo ajustado del ejercicio fiscal 2027 queda por debajo del correspondiente
-    al ejercicio fiscal 2026.
-  - La compañía deja de publicar una conciliación que permita comparar de forma consistente
-    el margen ajustado entre ambos ejercicios.
+  - La razón entre flujo de caja libre y beneficio neto atribuible de 2027 es inferior
+    al 90%.
+  - El flujo de caja libre es negativo en 2027.
+  - No se publican datos que permitan calcular ambas magnitudes de forma comparable.
   horizon: medio
   id: H3-OPP-COMPOUNDER-ECL-0001
   opportunity_id: OPP-COMPOUNDER-ECL-0001
@@ -112,77 +116,73 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-03-31'
-    expected: 0.0
+    expected: 90.0
     met: null
-    metric: Variación del margen operativo ajustado de 2027 frente a 2026
-    prediction: El margen operativo ajustado del ejercicio fiscal 2027 será igual
-      o superior al del ejercicio fiscal 2026, comparando ambos según la misma definición
-      de la compañía.
-    unit: puntos básicos como mínimo
-  priority: important
+    metric: Flujo de caja libre dividido por beneficio neto atribuible de 2027
+    prediction: En el ejercicio fiscal 2027, el flujo de caja libre —flujo de caja
+      operativo menos inversiones de capital— será al menos el 90% del beneficio neto
+      atribuible.
+    unit: '% mínimo'
+  priority: critical
   probability: 0.5
-  rationale: La integración de productos, tecnología y servicio técnico puede reforzar
-    la retención y el valor aportado al cliente, lo que sería compatible con resiliencia
-    de márgenes. Sin embargo, costes, mezcla de negocio y precios pueden contrarrestar
-    ese mecanismo; la evolución debe contrastarse con resultados publicados.
-  review_trigger: Dejar de creerla si los resultados anuales del ejercicio fiscal
-    2027 muestran una disminución del margen operativo ajustado frente a 2026; si
-    cambia la definición, suspender la evaluación hasta obtener una conciliación comparable.
+  rationale: La recurrencia de consumibles y servicios podría sostener flujos de caja,
+    pero el crecimiento solo sería financieramente atractivo si se convierte en efectivo
+    después de inversiones de capital. La conversión debe comprobarse con cifras del
+    mismo ejercicio y una definición explícita de flujo de caja libre.
+  review_trigger: Dejar de creerla si la conversión de flujo de caja libre a beneficio
+    neto atribuible es inferior al 90% en 2027, o si no puede verificarse antes del
+    2028-03-31.
   secondary_hypotheses:
   - H1-OPP-COMPOUNDER-ECL-0001
-  statement: La combinación de ventas recurrentes, servicios y soluciones especializadas
-    permitirá a Ecolab proteger su margen operativo ajustado mientras crece.
+  statement: La generación de caja de Ecolab será suficiente para respaldar la reinversión
+    y el retorno de capital sin deteriorar la conversión de beneficios en efectivo.
   status: ACTIVE
   ticker: ECL
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total de ECL menos el rendimiento total del S&P 500
-      en el periodo es inferior a 5 puntos porcentuales.
+  - condition: El rendimiento total de ECL supera al del S&P 500 por menos de 5 puntos
+      porcentuales.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: ECL registra un rendimiento total negativo en el periodo, aunque supere
-      al S&P 500.
+  - condition: El rendimiento total de ECL es igual o inferior al del S&P 500.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total de ECL menos el rendimiento total del S&P 500 en el periodo
-    es inferior a 5 puntos porcentuales.
-  - ECL registra un rendimiento total negativo en el periodo, aunque supere al S&P
-    500.
-  horizon: medio
+  - El rendimiento total de ECL supera al del S&P 500 por menos de 5 puntos porcentuales.
+  - El rendimiento total de ECL es igual o inferior al del S&P 500.
+  horizon: largo
   id: H4-OPP-COMPOUNDER-ECL-0001
   opportunity_id: OPP-COMPOUNDER-ECL-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
+    deadline: '2028-12-31'
     expected: 5.0
     met: null
-    metric: Rendimiento total de ECL menos rendimiento total del S&P 500
-    prediction: Entre el cierre del 2026-12-02 y el cierre del 2027-12-02, el rendimiento
-      total de ECL, incluidos dividendos reinvertidos, superará en al menos 5 puntos
-      porcentuales el rendimiento total del S&P 500 durante el mismo periodo.
-    unit: puntos porcentuales como mínimo
+    metric: Rendimiento total acumulado de ECL menos rendimiento total acumulado del
+      S&P 500
+    prediction: Entre el 2026-12-31 y el 2028-12-31, el rendimiento total de ECL,
+      incluidos dividendos reinvertidos, superará en al menos 5 puntos porcentuales
+      el rendimiento total del S&P 500 en dólares estadounidenses.
+    unit: puntos porcentuales mínimos
   priority: important
   probability: 0.5
-  rationale: La recurrencia potencial de la demanda y la combinación de consumibles
-    y servicios podrían sostener las expectativas del negocio. No hay información
-    suficiente para concluir que la acción esté infravalorada; por eso, esta hipótesis
-    se plantea como una predicción relativa de mercado y no como una afirmación de
-    margen de seguridad.
-  review_trigger: Dejar de creerla al cierre del 2027-12-02 si la diferencia de rendimiento
-    total frente al S&P 500 es inferior a 5 puntos porcentuales; revisar antes si
-    una guía oficial implica un deterioro persistente de crecimiento o rentabilidad.
+  rationale: La tesis sostiene que el mercado podría no reconocer plenamente la durabilidad
+    de la oferta integrada. Una entrega verificable de crecimiento y rentabilidad
+    podría favorecer la revisión de expectativas; aun así, el resultado bursátil también
+    depende de la valoración inicial y de factores de mercado, por lo que esta hipótesis
+    no presupone que la acción esté infravalorada.
+  review_trigger: Dejar de creerla el 2028-12-31 si la diferencia de rendimiento total
+    acumulado entre ECL y el S&P 500 es inferior a 5 puntos porcentuales.
   secondary_hypotheses:
   - H1-OPP-COMPOUNDER-ECL-0001
   - H2-OPP-COMPOUNDER-ECL-0001
-  - H3-OPP-COMPOUNDER-ECL-0001
-  statement: La cotización de Ecolab ofrecerá un rendimiento total superior al del
-    mercado amplio durante los próximos doce meses, si los resultados respaldan la
-    percepción de resiliencia y crecimiento del negocio.
+  statement: Si Ecolab confirma crecimiento orgánico y mejora de margen, su rentabilidad
+    bursátil total superará a la del mercado amplio durante los dos años siguientes
+    al corte.
   status: ACTIVE
   ticker: ECL
   version: 1

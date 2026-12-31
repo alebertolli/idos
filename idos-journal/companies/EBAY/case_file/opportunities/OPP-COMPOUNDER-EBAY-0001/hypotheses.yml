@@ -1,22 +1,26 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El GMV de FY2027 crece menos de 3% interanual en moneda constante.
+  - condition: La métrica comparable de anuncios nuevos crece menos de un 5% frente
+      al ejercicio fiscal 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Los compradores activos de FY2027 disminuyen interanualmente.
+  - condition: La métrica disminuye frente al ejercicio fiscal 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: eBay deja de divulgar una base comparable para evaluar ambas métricas.
+  - condition: No se divulga una métrica comparable que permita verificar la predicción
+      antes de la fecha objetivo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El GMV de FY2027 crece menos de 3% interanual en moneda constante.
-  - Los compradores activos de FY2027 disminuyen interanualmente.
-  - eBay deja de divulgar una base comparable para evaluar ambas métricas.
+  - La métrica comparable de anuncios nuevos crece menos de un 5% frente al ejercicio
+    fiscal 2026.
+  - La métrica disminuye frente al ejercicio fiscal 2026.
+  - No se divulga una métrica comparable que permita verificar la predicción antes
+    de la fecha objetivo.
   horizon: medio
   id: H1-OPP-COMPOUNDER-EBAY-0001
   opportunity_id: OPP-COMPOUNDER-EBAY-0001
@@ -24,52 +28,51 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-03-31'
-    expected: 3.0
+    expected: 5.0
     met: null
-    metric: Crecimiento interanual de GMV de FY2027 en moneda constante
-    prediction: En el ejercicio fiscal 2027, el GMV crecerá al menos 3% interanual
-      en moneda constante y los compradores activos al menos 1% interanual, según
-      las definiciones que eBay publique para esos periodos.
+    metric: Crecimiento interanual de anuncios nuevos creados
+    prediction: En el ejercicio fiscal 2027, el número de anuncios nuevos creados
+      en eBay aumentará al menos un 5% frente al ejercicio fiscal 2026, según una
+      métrica comparable divulgada por la empresa. Si la empresa no publica esa métrica,
+      la predicción no se considerará confirmada.
     unit: porcentaje mínimo
-  priority: critical
+  priority: important
   probability: 0.5
-  rationale: La oferta fragmentada puede hacer valioso un marketplace establecido
-    para encontrar productos difíciles de comparar o disponibles de forma dispersa.
-    Mejoras de publicación y descubrimiento podrían reducir fricciones para vendedores
-    y compradores; sin embargo, el contexto no aporta métricas que confirmen ya una
-    mejora de retención o crecimiento.
-  review_trigger: Dejar de creerla cuando eBay publique los resultados de FY2027 si
-    el GMV en moneda constante crece menos de 3% o los compradores activos caen frente
-    a FY2026.
-  secondary_hypotheses:
-  - H2-OPP-COMPOUNDER-EBAY-0001
-  statement: eBay conservará utilidad como marketplace y sostendrá crecimiento de
-    actividad, sin depender de una aceleración excepcional del gasto promocional.
+  rationale: Si las herramientas reducen el tiempo o el esfuerzo necesarios para publicar
+    artículos, más vendedores podrán incorporar inventario y mantener sus anuncios
+    actualizados. La tesis identifica esta mejora como una posibilidad, pero el expediente
+    no confirma que ya haya producido un aumento de actividad.
+  review_trigger: Dejar de creerla si el informe anual del ejercicio fiscal 2027 muestra
+    un crecimiento inferior al 5% en anuncios nuevos o si, al 2028-03-31, no existe
+    divulgación comparable que permita comprobarlo.
+  secondary_hypotheses: []
+  statement: La reducción de fricción al crear publicaciones, incluida la asistencia
+    mediante herramientas digitales, contribuirá a que la actividad de vendedores
+    en eBay crezca durante 2027.
   status: ACTIVE
   ticker: EBAY
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: Los compradores activos de FY2027 no superan los de FY2026.
+  - condition: La razón ingresos/GMV del ejercicio fiscal 2027 es inferior a la del
+      ejercicio fiscal 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El margen de flujo de caja libre de FY2027 cae más de 1 punto porcentual
-      frente al de FY2026.
+  - condition: El aumento interanual de la razón ingresos/GMV es inferior al 1%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Un cambio de definición o de presentación impide comparar las métricas
-      sin una conciliación fiable.
+  - condition: Cambios de definición o perímetro impiden una comparación válida entre
+      ambos ejercicios.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Los compradores activos de FY2027 no superan los de FY2026.
-  - El margen de flujo de caja libre de FY2027 cae más de 1 punto porcentual frente
-    al de FY2026.
-  - Un cambio de definición o de presentación impide comparar las métricas sin una
-    conciliación fiable.
+  - La razón ingresos/GMV del ejercicio fiscal 2027 es inferior a la del ejercicio
+    fiscal 2026.
+  - El aumento interanual de la razón ingresos/GMV es inferior al 1%.
+  - Cambios de definición o perímetro impiden una comparación válida entre ambos ejercicios.
   horizon: medio
   id: H2-OPP-COMPOUNDER-EBAY-0001
   opportunity_id: OPP-COMPOUNDER-EBAY-0001
@@ -79,128 +82,131 @@ hypotheses:
     deadline: '2028-03-31'
     expected: 1.0
     met: null
-    metric: Variación interanual de compradores activos en FY2027
-    prediction: Los compradores activos al cierre de FY2027 serán al menos 1% más
-      que al cierre de FY2026, y el margen de flujo de caja libre de FY2027 no será
-      inferior al de FY2026. Se calculará como flujo de caja operativo menos compras
-      de propiedades y equipo, dividido por ingresos, usando cifras reportadas y comparables.
+    metric: Variación de ingresos/GMV frente al ejercicio fiscal 2026
+    prediction: La razón entre ingresos del marketplace y GMV del ejercicio fiscal
+      2027 será al menos un 1% superior a la del ejercicio fiscal 2026, calculada
+      con definiciones y perímetros comparables divulgados por eBay.
     unit: porcentaje mínimo
   priority: critical
   probability: 0.5
-  rationale: Una experiencia de publicación y descubrimiento más sencilla puede reducir
-    fricciones y favorecer la recurrencia. La tesis requiere comprobar que esa mejora
-    llega a las métricas de actividad y no se limita a inversión o cambios de producto
-    sin efecto observable.
-  review_trigger: Dejar de creerla al publicarse los resultados de FY2027 si los compradores
-    activos no aumentan o si el margen de flujo de caja libre cae más de 1 punto porcentual
-    frente a FY2026.
+  rationale: Un marketplace puede sostener ingresos por unidad de volumen si conserva
+    capacidad de monetizar transacciones mediante comisiones y servicios relacionados.
+    La escala y el reconocimiento de marca podrían ayudar, pero no prueban por sí
+    solos que la monetización o la actividad sean duraderas.
+  review_trigger: Dejar de creerla si el informe anual del ejercicio fiscal 2027 muestra
+    un aumento inferior al 1% o una caída de la razón ingresos/GMV frente al ejercicio
+    fiscal 2026.
   secondary_hypotheses:
   - H1-OPP-COMPOUNDER-EBAY-0001
-  statement: Las mejoras de producto y tecnología permitirán mantener o aumentar la
-    participación de compradores activos sin que el crecimiento dependa de sacrificar
-    la economía del negocio.
+  statement: eBay mantendrá o aumentará su monetización del volumen transaccionado
+    durante el ejercicio fiscal 2027, pese a la competencia y a posibles cambios en
+    la actividad de compradores y vendedores.
   status: ACTIVE
   ticker: EBAY
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total de eBay supera al del S&P 500 por más de 5 puntos
-      porcentuales en el periodo definido.
+  - condition: El GMV del ejercicio fiscal 2027 crece menos de un 3% frente al ejercicio
+      fiscal 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: No se puede determinar el rendimiento comparable por falta de datos
-      fiables de cotización, dividendos o ajustes corporativos.
+  - condition: El GMV del ejercicio fiscal 2027 disminuye frente al ejercicio fiscal
+      2026.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La comparación no puede ajustarse para cambios de perímetro o moneda
+      con información pública suficiente.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total de eBay supera al del S&P 500 por más de 5 puntos porcentuales
-    en el periodo definido.
-  - No se puede determinar el rendimiento comparable por falta de datos fiables de
-    cotización, dividendos o ajustes corporativos.
+  - El GMV del ejercicio fiscal 2027 crece menos de un 3% frente al ejercicio fiscal
+    2026.
+  - El GMV del ejercicio fiscal 2027 disminuye frente al ejercicio fiscal 2026.
+  - La comparación no puede ajustarse para cambios de perímetro o moneda con información
+    pública suficiente.
   horizon: medio
   id: H3-OPP-COMPOUNDER-EBAY-0001
   opportunity_id: OPP-COMPOUNDER-EBAY-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
-    expected: 5.0
+    deadline: '2028-03-31'
+    expected: 3.0
     met: null
-    metric: Exceso de rendimiento total de eBay frente al S&P 500
-    prediction: Entre el cierre del 2026-12-02 y el cierre del 2027-12-02, el rendimiento
-      total de la acción de eBay, incluidos dividendos, no superará en más de 5 puntos
-      porcentuales el rendimiento total del S&P 500 en dólares.
-    unit: puntos porcentuales como límite superior
-  priority: important
+    metric: Crecimiento interanual del GMV
+    prediction: El GMV del ejercicio fiscal 2027 crecerá al menos un 3% frente al
+      ejercicio fiscal 2026, usando una serie comparable y la misma base de moneda
+      que eBay divulgue para ambos ejercicios.
+    unit: porcentaje mínimo
+  priority: critical
   probability: 0.5
-  rationale: El contexto describe un consenso medio solo modestamente superior a una
-    cotización observada anterior, pero no aporta cotización actual, estimaciones
-    detalladas ni una valoración intrínseca verificable. Por ello, la hipótesis prudente
-    es que el potencial relativo inmediato es limitado hasta que se confirmen los
-    impulsores operativos.
-  review_trigger: Dejar de creerla el 2027-12-02 si el rendimiento total de eBay supera
-    al del S&P 500 por más de 5 puntos porcentuales desde el cierre del 2026-12-02.
-  secondary_hypotheses:
-  - H1-OPP-COMPOUNDER-EBAY-0001
-  - H2-OPP-COMPOUNDER-EBAY-0001
-  statement: 'La cotización observada al corte no ofrece un margen de seguridad evidente:
-    salvo una mejora operativa verificable, eBay no superará de forma material al
-    mercado general durante los siguientes doce meses.'
+  rationale: La agregación de oferta y demanda y la especialización potencial en artículos
+    usados, coleccionables y difíciles de encontrar podrían favorecer la retención
+    y el descubrimiento. En sentido contrario, la competencia, los cambios de preferencias
+    y la fricción de uso podrían erosionar la actividad; la tesis requiere medir ese
+    balance con datos primarios.
+  review_trigger: Dejar de creerla si los resultados del ejercicio fiscal 2027 muestran
+    crecimiento de GMV inferior al 3% o una contracción frente al ejercicio fiscal
+    2026.
+  secondary_hypotheses: []
+  statement: La actividad del marketplace será suficientemente resistente para que
+    el GMV de eBay crezca en el ejercicio fiscal 2027, en lugar de deteriorarse por
+    pérdida de compradores o vendedores.
   status: ACTIVE
   ticker: EBAY
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El margen calculado para FY2027 es inferior a 15%.
+  - condition: El rendimiento total de EBAY supera al de XLY en menos de 5 puntos
+      porcentuales.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El flujo de caja operativo o las compras de propiedades y equipo no
-      permiten reconciliar el flujo de caja libre divulgado.
+  - condition: El rendimiento total de EBAY es igual o inferior al de XLY.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El resultado depende de una partida no recurrente material que eBay
-      no cuantifica o no permite separar.
+  - condition: No se dispone de datos públicos de precios ajustados y dividendos que
+      permitan calcular ambos rendimientos de forma comparable.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen calculado para FY2027 es inferior a 15%.
-  - El flujo de caja operativo o las compras de propiedades y equipo no permiten reconciliar
-    el flujo de caja libre divulgado.
-  - El resultado depende de una partida no recurrente material que eBay no cuantifica
-    o no permite separar.
+  - El rendimiento total de EBAY supera al de XLY en menos de 5 puntos porcentuales.
+  - El rendimiento total de EBAY es igual o inferior al de XLY.
+  - No se dispone de datos públicos de precios ajustados y dividendos que permitan
+    calcular ambos rendimientos de forma comparable.
   horizon: medio
   id: H4-OPP-COMPOUNDER-EBAY-0001
   opportunity_id: OPP-COMPOUNDER-EBAY-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 15.0
+    deadline: '2027-12-31'
+    expected: 5.0
     met: null
-    metric: Margen de flujo de caja libre de FY2027
-    prediction: El margen de flujo de caja libre de FY2027 será de al menos 15%, calculado
-      como flujo de caja operativo menos compras de propiedades y equipo, dividido
-      por ingresos, con cifras reportadas en el informe anual.
-    unit: porcentaje mínimo de ingresos
-  priority: important
+    metric: Rendimiento total relativo de EBAY frente a XLY
+    prediction: Entre el cierre del 2026-12-31 y el cierre del 2027-12-31, el rendimiento
+      total de EBAY, incluidos dividendos, superará al rendimiento total de XLY en
+      al menos 5 puntos porcentuales, usando precios ajustados y la misma moneda.
+    unit: puntos porcentuales de exceso mínimo
+  priority: informational
   probability: 0.5
-  rationale: El contexto identifica flujo de caja libre reportado positivo, pero advierte
-    que no basta para confirmar crecimiento sostenible ni calidad del balance. La
-    prueba relevante es si el flujo se mantiene respecto de los ingresos y puede corroborarse
-    con los estados financieros.
-  review_trigger: Dejar de creerla cuando eBay publique el informe anual de FY2027
-    si el margen comparable es inferior a 15% o no puede reconciliarse con los estados
-    financieros.
+  rationale: 'Si el mercado reconoce una actividad estable, monetización resiliente
+    y valor en las categorías de difícil descubrimiento, la acción podría obtener
+    un rendimiento relativo superior. La tesis no demuestra una infravaloración: esta
+    hipótesis contrasta el desempeño bursátil futuro sin tratar el consenso ni una
+    cotización histórica como valoración independiente.'
+  review_trigger: Dejar de creerla al 2027-12-31 si la diferencia de rendimiento total
+    entre EBAY y XLY es inferior a 5 puntos porcentuales.
   secondary_hypotheses:
-  - H1-OPP-COMPOUNDER-EBAY-0001
-  statement: eBay preservará una conversión significativa de ingresos en flujo de
-    caja libre durante FY2027, lo que respaldaría la calidad financiera de la tesis,
-    aunque por sí solo no demostraría infravaloración.
+  - H2-OPP-COMPOUNDER-EBAY-0001
+  - H3-OPP-COMPOUNDER-EBAY-0001
+  statement: La acción de eBay superará el rendimiento total del ETF de consumo discrecional
+    estadounidense XLY durante los doce meses siguientes al cierre de 2026.
   status: ACTIVE
   ticker: EBAY
   version: 1

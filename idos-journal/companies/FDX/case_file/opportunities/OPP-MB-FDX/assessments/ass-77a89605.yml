@@ -1,0 +1,29 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación requerida; calidad y crecimiento financiero mixtos'
+- 'Market error: No se valida un error de valoración. El consenso y la cotización
+  son referencias observadas, no una estimación de valor intrínseco.'
+- 'Thesis: La tesis a contrastar es que una mejora del FCF pueda sostener la generación
+  de caja de FedEx, cuya actividad incluye transporte, comercio electrónico y servicios
+  empresariales en EE. UU. e internacio'
+generated_at: '2026-12-31T19:28:54.726405-03:00'
+id: ass-77a89605
+recommendation: REVIEW
+risks:
+- evidencia: StockAnalysis, historial financiero; FY 2025 y FY 2026.
+  riesgo: 'La serie de FCF presenta variaciones interanuales: el crecimiento reportado
+    fue negativo en FY 2025 y positivo en FY 2026.'
+- evidencia: La deuda y el efectivo están en series FY; el EBITDA informado tiene
+    período de fin 2026-09-30 y no se especifica unidad comparable.
+  riesgo: No se puede validar net debt/EBITDA con períodos y unidades comparables
+    a partir de los campos aportados.
+- evidencia: El paquete aporta sólo shares outstanding en un período.
+  riesgo: No hay historial de acciones diluidas o acciones en circulación con el que
+    calcular cambios interanuales o CAGR.
+- evidencia: No se aportan métricas operativas suficientes para evaluar esos aspectos.
+  riesgo: El paquete no contiene datos sobre retornos sobre capital, utilización de
+    activos, cuota de mercado, penetración ni economía unitaria.
+score: 66
+status: COMPLETED
+version: '3.0'

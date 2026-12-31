@@ -1,138 +1,127 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El GMV consolidado del segundo trimestre de 2027 crece un 2% interanual
-      o más.
+  - condition: El GMS consolidado de 2027 crece menos de un 2% frente a 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El GMV crece al menos un 2% interanual en dos trimestres consecutivos
-      publicados antes de la fecha objetivo.
+  - condition: El GMS consolidado de 2027 disminuye frente a 2026.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El GMV consolidado del segundo trimestre de 2027 crece un 2% interanual o más.
-  - El GMV crece al menos un 2% interanual en dos trimestres consecutivos publicados
-    antes de la fecha objetivo.
+  - El GMS consolidado de 2027 crece menos de un 2% frente a 2026.
+  - El GMS consolidado de 2027 disminuye frente a 2026.
   horizon: medio
   id: H1-OPP-MB-ETSY
   opportunity_id: OPP-MB-ETSY
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-08-05'
-    expected: 2.0
+    deadline: '2028-03-31'
+    expected: 5.0
     met: null
-    metric: Crecimiento interanual del GMV consolidado en el segundo trimestre de
-      2027
-    prediction: En el segundo trimestre de 2027, el GMV consolidado de Etsy crecerá
-      menos de un 2% interanual, en dólares reportados.
-    unit: porcentaje; resultado esperado inferior a este umbral
-  priority: critical
+    metric: Crecimiento interanual del GMS consolidado en el ejercicio fiscal 2027
+    prediction: El GMS consolidado del ejercicio fiscal 2027 será al menos un 5% superior
+      al del ejercicio fiscal 2026, según los resultados anuales publicados por la
+      empresa.
+    unit: porcentaje mínimo
+  priority: important
   probability: 0.5
-  rationale: La tesis señala que la actividad del marketplace podría no recuperarse.
-    Si la demanda de compradores y vendedores continúa débil, el volumen de transacciones
-    —y, por tanto, los ingresos ligados a transacciones y pagos— tendrá dificultades
-    para crecer.
-  review_trigger: Dejar de creerla si el informe del segundo trimestre de 2027, previsto
-    para publicarse antes del 2027-08-05, muestra crecimiento interanual del GMV consolidado
-    de al menos el 2%.
+  rationale: La tesis favorable atribuye valor a la escala y a la propuesta de valor
+    de los marketplaces Etsy y Depop. Una mejora de la actividad de compradores y
+    vendedores debería reflejarse en el GMS, aunque la información disponible no confirma
+    crecimiento compuesto ni mayor penetración de mercado.
+  review_trigger: Dejar de creerla si los resultados de 2027 muestran crecimiento
+    interanual del GMS inferior al 2%, o si la empresa informa una caída del GMS durante
+    dos trimestres consecutivos de 2027.
   secondary_hypotheses: []
-  statement: La actividad del marketplace principal de Etsy seguirá débil y el GMV
-    consolidado no volverá a crecer de forma sostenida durante el primer semestre
-    de 2027.
+  statement: Durante 2027, Etsy estabilizará la actividad de sus marketplaces y el
+    GMS consolidado volverá a crecer a un ritmo moderado.
   status: ACTIVE
   ticker: ETSY
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El FCF TTM al 30 de junio de 2027 es igual o superior al FCF TTM al
-      30 de junio de 2026.
+  - condition: El FCF de 2027 es igual o superior al de 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La caída interanual del FCF TTM es inferior al 10%.
+  - condition: El FCF de 2027 supera el de 2026 en al menos un 10%.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El FCF TTM al 30 de junio de 2027 es igual o superior al FCF TTM al 30 de junio
-    de 2026.
-  - La caída interanual del FCF TTM es inferior al 10%.
+  - El FCF de 2027 es igual o superior al de 2026.
+  - El FCF de 2027 supera el de 2026 en al menos un 10%.
   horizon: medio
   id: H2-OPP-MB-ETSY
   opportunity_id: OPP-MB-ETSY
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-08-05'
+    deadline: '2028-03-31'
     expected: -10.0
     met: null
-    metric: Variación interanual del FCF TTM al 30 de junio de 2027
-    prediction: El FCF de los doce meses terminados el 30 de junio de 2027 será al
-      menos un 10% inferior al FCF de los doce meses terminados el 30 de junio de
-      2026.
-    unit: porcentaje o menor
+    metric: Cambio porcentual del FCF del ejercicio fiscal 2027 frente a 2026
+    prediction: El FCF del ejercicio fiscal 2027 será al menos un 10% inferior al
+      FCF del ejercicio fiscal 2026, usando la definición de FCF y las cifras comparables
+      divulgadas por Etsy.
+    unit: porcentaje o menos
   priority: critical
   probability: 0.5
-  rationale: La evidencia disponible indica que el FCF TTM es inferior al del ejercicio
-    fiscal 2025. Si la actividad transaccional no se recupera, la menor contribución
-    de ingresos por transacciones, publicidad y pagos puede limitar la conversión
-    de ingresos en caja.
-  review_trigger: Dejar de creerla si los resultados del segundo trimestre de 2027
-    muestran que el FCF TTM cae menos del 10% interanual o aumenta.
-  secondary_hypotheses:
-  - H1-OPP-MB-ETSY
-  statement: La generación de caja libre de Etsy se debilitará frente al año anterior,
-    incluso si el margen bruto permanece elevado.
+  rationale: El contexto indica que el FCF TTM reportado disminuyó respecto de FY
+    2025. Si esa debilidad continúa, el aumento de ingresos o la estabilidad del marketplace
+    podrían no traducirse en una recuperación proporcional de caja, especialmente
+    mientras persistan necesidades de inversión y deuda neta.
+  review_trigger: Dejar de creerla si los resultados anuales de 2027 muestran FCF
+    igual o superior al de 2026, o si dos trimestres consecutivos de 2027 presentan
+    crecimiento interanual del FCF.
+  secondary_hypotheses: []
+  statement: La conversión de ingresos en caja seguirá bajo presión en 2027 y el flujo
+    de caja libre anual no recuperará el nivel de 2026.
   status: ACTIVE
   ticker: ETSY
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de ETSY iguala o supera la de XLY durante el
-      período.
+  - condition: ETSY iguala o supera el rendimiento total de XLY en el periodo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La rentabilidad total de ETSY queda menos de 15 puntos porcentuales
-      por debajo de XLY.
+  - condition: ETSY queda por detrás de XLY en menos de 10 puntos porcentuales.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de ETSY iguala o supera la de XLY durante el período.
-  - La rentabilidad total de ETSY queda menos de 15 puntos porcentuales por debajo
-    de XLY.
-  horizon: largo
+  - ETSY iguala o supera el rendimiento total de XLY en el periodo.
+  - ETSY queda por detrás de XLY en menos de 10 puntos porcentuales.
+  horizon: medio
   id: H3-OPP-MB-ETSY
   opportunity_id: OPP-MB-ETSY
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
-    expected: -15.0
+    deadline: '2027-12-31'
+    expected: -10.0
     met: null
-    metric: Rentabilidad total relativa de ETSY frente a XLY
-    prediction: Entre el cierre del 2 de diciembre de 2026 y el cierre del 2 de diciembre
-      de 2027, la rentabilidad total de ETSY quedará al menos 15 puntos porcentuales
-      por debajo de la rentabilidad total de XLY, con dividendos reinvertidos.
-    unit: puntos porcentuales o menor
+    metric: Rendimiento total de ETSY menos rendimiento total de XLY
+    prediction: Entre 2026-12-31 y 2027-12-31, el rendimiento total de ETSY, incluidos
+      dividendos si los hubiera, será al menos 10 puntos porcentuales inferior al
+      rendimiento total de XLY en el mismo periodo.
+    unit: puntos porcentuales o menos
   priority: important
   probability: 0.5
-  rationale: Una actividad del marketplace débil y una menor generación de FCF pueden
-    reducir las expectativas de crecimiento y la valoración que el mercado asigna
-    a la compañía, pese a su margen bruto elevado.
-  review_trigger: Dejar de creerla el 2027-12-02 si la brecha de rentabilidad total
-    de ETSY frente a XLY es superior a -15 puntos porcentuales; también revisarla
-    antes si se observa una recuperación sostenida del GMV y del FCF.
+  rationale: El avance de precio a doce meses coexistió con FCF TTM decreciente frente
+    a FY 2025 y deuda neta reportada. Si el mercado exige mayor evidencia de crecimiento
+    y conversión en caja, esos riesgos pueden limitar el rendimiento relativo de la
+    acción.
+  review_trigger: Dejar de creerla al cierre de 2027-12-31 si la brecha de rendimiento
+    total de ETSY frente a XLY es superior a -10 puntos porcentuales.
   secondary_hypotheses:
-  - H1-OPP-MB-ETSY
   - H2-OPP-MB-ETSY
-  statement: La acción de Etsy tendrá una rentabilidad total inferior a la del ETF
-    de consumo discrecional de Estados Unidos durante los doce meses posteriores a
-    la fecha de corte.
+  statement: La acción de Etsy tendrá un rendimiento total inferior al del ETF Consumer
+    Discretionary Select Sector SPDR (XLY) durante los doce meses posteriores al corte.
   status: ACTIVE
   ticker: ETSY
   version: 1

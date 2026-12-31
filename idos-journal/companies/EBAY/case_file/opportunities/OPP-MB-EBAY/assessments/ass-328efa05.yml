@@ -1,0 +1,31 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Research requerido'
+- 'Market error: No se valida un error de valoración con la evidencia disponible.'
+- 'Thesis: eBay opera un mercado en línea que conecta compradores y vendedores en
+  varios países. La evidencia financiera disponible muestra ingresos TTM de USD 12,394
+  millones y margen bruto TTM de 72.17% al 202'
+generated_at: '2026-12-31T19:19:45.360080-03:00'
+id: ass-328efa05
+recommendation: REVIEW
+risks:
+- fuente: Resumen financiero de contexto y Research Intake Package; ambos sin esos
+    indicadores.
+  riesgo: La evidencia suministrada no contiene datos de mercado direccionable, penetración,
+    retención de usuarios o cuota que permitan medir crecimiento potencial o erosión
+    competitiva.
+- fuente: stockanalysis.com, período Current al 2026-09-30, URL incluida en el paquete.
+  riesgo: La deuda neta reportada fue USD 5,101 millones al 2026-09-30; el ratio net
+    debt/EBITDA no se valida por las limitaciones de fuente indicadas en ratios_investigados.
+- fuente: Evidencia financiera por campo, período TTM al 2026-09-30.
+  riesgo: La conversión y tendencia de FCF no se pueden verificar como ratios conforme
+    a los requisitos de fuentes del encargo, aunque el paquete contiene observaciones
+    financieras relacionadas.
+- fuente: Resumen financiero de contexto y Research Intake Package.
+  riesgo: No hay evidencia del paquete sobre la trayectoria del equipo directivo,
+    incentivos, adquisiciones o política de asignación de capital que permita evaluar
+    su calidad.
+score: 55
+status: COMPLETED
+version: '3.0'

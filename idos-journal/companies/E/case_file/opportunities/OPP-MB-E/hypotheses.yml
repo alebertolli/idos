@@ -43,145 +43,137 @@ hypotheses:
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La producción media anual de 2027 aumenta menos de un 3% frente a 2026.
+  - condition: La capacidad renovable instalada al 2027-12-31 aumenta menos del 10%
+      frente a la cifra comparable al 2026-12-31.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La producción media anual de 2027 disminuye frente a 2026.
+  - condition: Eni no publica cifras comparables que permitan verificar la variación.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La producción media anual de 2027 aumenta menos de un 3% frente a 2026.
-  - La producción media anual de 2027 disminuye frente a 2026.
+  - La capacidad renovable instalada al 2027-12-31 aumenta menos del 10% frente a
+    la cifra comparable al 2026-12-31.
+  - Eni no publica cifras comparables que permitan verificar la variación.
   horizon: medio
   id: H1-OPP-MB-E
   opportunity_id: OPP-MB-E
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 3.0
+    deadline: '2027-12-31'
+    expected: 10.0
     met: null
-    metric: Crecimiento interanual de la producción media anual de hidrocarburos
-    prediction: En el ejercicio 2027, la producción media anual de hidrocarburos reportada
-      por Eni aumentará al menos un 3% frente a la media anual de 2026.
-    unit: '%'
+    metric: Variación porcentual de la capacidad renovable instalada frente al cierre
+      de 2026
+    prediction: La capacidad renovable instalada comunicada por Eni al 2027-12-31
+      será al menos un 10% superior a la cifra comparable publicada para el 2026-12-31.
+    unit: porcentaje mínimo
   priority: important
   probability: 0.5
-  rationale: La actividad integrada de Eni incluye exploración y producción, pero
-    la información disponible no permite verificar el ritmo de crecimiento ni la contribución
-    de proyectos concretos. La hipótesis se basa en que las nuevas incorporaciones
-    compensarán el declive natural de los activos existentes; deberá contrastarse
-    con los datos operativos publicados por la compañía.
-  review_trigger: Dejar de creerla si los resultados anuales de 2027 muestran un crecimiento
-    interanual inferior al 3%, o si antes de la publicación anual Eni comunica una
-    reducción de su previsión de producción que haga improbable alcanzar ese umbral.
+  rationale: La tesis combina exposición a renovables con riesgos financieros. La
+    expansión de capacidad es un indicador operativo observable, aunque su efecto
+    sobre resultados depende de la puesta en marcha y utilización de los activos.
+  review_trigger: Dejar de creerla si un informe oficial publicado antes del 2027-12-31
+    informa que la capacidad instalada comparable ha crecido menos del 5% frente al
+    cierre de 2026.
   secondary_hypotheses: []
-  statement: La producción de hidrocarburos de Eni crecerá en 2027, apoyada por la
-    puesta en marcha y la contribución de nuevos proyectos.
+  statement: La capacidad renovable instalada de Eni aumentará durante 2027, pero
+    el crecimiento no será suficiente por sí solo para eliminar la presión financiera
+    de la compañía.
   status: ACTIVE
   ticker: E
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El flujo de caja libre acumulado de 2027 es cero o negativo bajo la
-      definición indicada.
+  - condition: La razón entre EBIT consolidado y gasto financiero bruto por intereses
+      es igual o superior a 3,0 veces para 2027.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía no publica datos suficientes para reconstruir de forma
-      comparable el flujo de caja operativo y las inversiones de capital.
+  - condition: Los estados financieros no permiten identificar de forma consistente
+      el EBIT o el gasto por intereses para aplicar la definición establecida.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El flujo de caja libre acumulado de 2027 es cero o negativo bajo la definición
-    indicada.
-  - La compañía no publica datos suficientes para reconstruir de forma comparable
-    el flujo de caja operativo y las inversiones de capital.
+  - La razón entre EBIT consolidado y gasto financiero bruto por intereses es igual
+    o superior a 3,0 veces para 2027.
+  - Los estados financieros no permiten identificar de forma consistente el EBIT o
+    el gasto por intereses para aplicar la definición establecida.
   horizon: medio
   id: H2-OPP-MB-E
   opportunity_id: OPP-MB-E
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 0.0
+    deadline: '2027-12-31'
+    expected: 3.0
     met: null
-    metric: Flujo de caja libre acumulado de 2027
-    prediction: El flujo de caja libre acumulado de 2027 será positivo, calculado
-      como flujo de caja operativo menos inversiones de capital, usando las cifras
-      reportadas por Eni y una definición consistente entre periodos.
-    unit: EUR; superior a cero
+    metric: EBIT consolidado dividido por gasto financiero bruto por intereses
+    prediction: Para el ejercicio terminado el 2027-12-31, el EBIT consolidado dividido
+      por el gasto financiero bruto por intereses será inferior a 3,0 veces, usando
+      partidas reportadas por Eni y excluyendo ganancias o pérdidas cambiarias del
+      denominador.
+    unit: veces, inferior a
   priority: critical
   probability: 0.5
-  rationale: El FCF TTM y la caja e inversiones comunicados en el paquete son referencias
-    iniciales, pero no bastan para establecer la sostenibilidad de la generación de
-    caja. La hipótesis plantea que el flujo operativo cubrirá las inversiones de capital
-    durante el ejercicio; la conclusión depende de cifras comparables y de la definición
-    de FCF empleada por Eni.
-  review_trigger: Dejar de creerla si los resultados anuales de 2027 muestran FCF
-    negativo según la definición indicada, o si una revisión de cifras publicada por
-    Eni convierte en negativo el saldo anual.
-  secondary_hypotheses:
-  - H1-OPP-MB-E
-  statement: Eni conservará una generación de flujo de caja libre positiva en 2027,
-    aun cuando los resultados estén expuestos a la volatilidad del sector energético.
+  rationale: La tesis identifica presión de deuda y cobertura de intereses como limitaciones.
+    Si el resultado operativo no crece lo suficiente respecto del gasto por intereses,
+    la cobertura permanecerá acotada. Esta hipótesis se contrasta con una definición
+    explícita para evitar depender de etiquetas contables distintas.
+  review_trigger: Dejar de creerla si los resultados anuales de 2027 muestran una
+    cobertura igual o superior a 3,0 veces conforme a la definición indicada.
+  secondary_hypotheses: []
+  statement: La cobertura de intereses de Eni seguirá siendo inferior a 3,0 veces
+    durante el ejercicio 2027, manteniendo vigente el riesgo financiero planteado
+    en la tesis.
   status: ACTIVE
   ticker: E
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de Eni supera la del índice STOXX Europe 600
-      Oil & Gas en 5 puntos porcentuales o más durante el periodo.
+  - condition: El precio de cierre del ADR el 2027-06-30 es igual o superior a 60,78
+      USD.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Eni registra un rendimiento superior al índice y publica, durante el
-      periodo, evidencia de mejora sostenida en FCF o retornos sobre capital que explique
-      ese desempeño.
+  - condition: El ADR deja de cotizar en Nueva York antes de la fecha objetivo y no
+      existe una cotización sucesora directamente comparable.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de Eni supera la del índice STOXX Europe 600 Oil & Gas en
-    5 puntos porcentuales o más durante el periodo.
-  - Eni registra un rendimiento superior al índice y publica, durante el periodo,
-    evidencia de mejora sostenida en FCF o retornos sobre capital que explique ese
-    desempeño.
-  horizon: medio
+  - El precio de cierre del ADR el 2027-06-30 es igual o superior a 60,78 USD.
+  - El ADR deja de cotizar en Nueva York antes de la fecha objetivo y no existe una
+    cotización sucesora directamente comparable.
+  horizon: corto
   id: H3-OPP-MB-E
   opportunity_id: OPP-MB-E
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
-    expected: -5.0
+    deadline: '2027-06-30'
+    expected: 60.78
     met: null
-    metric: Rentabilidad total relativa de Eni frente al STOXX Europe 600 Oil & Gas
-    prediction: Entre el 2026-12-02 y el 2027-12-02, la rentabilidad total de Eni,
-      incluidos dividendos, quedará al menos 5 puntos porcentuales por debajo de la
-      rentabilidad total del índice STOXX Europe 600 Oil & Gas.
-    unit: puntos porcentuales
+    metric: Precio de cierre del ADR de Eni en Nueva York
+    prediction: El precio de cierre del ADR de Eni en Nueva York el 2027-06-30 será
+      inferior a 60,78 USD.
+    unit: USD, inferior a
   priority: important
   probability: 0.5
-  rationale: La cotización observada está por encima de la media del consenso, pero
-    la evidencia disponible no permite determinar si el mercado infravalora o sobrevalora
-    la capacidad de generación de caja. Sin pruebas de crecimiento compuesto sostenible,
-    reinversión de alto retorno o ventaja competitiva resistente, no está justificado
-    asumir que Eni mantendrá un rendimiento superior. La comparación con un índice
-    de pares permite comprobar la hipótesis sin depender de un precio objetivo no
-    validado.
-  review_trigger: Dejar de creerla el 2027-12-02 si Eni iguala o supera al índice
-    en rentabilidad total, o antes si una mejora operativa y financiera sostenida
-    lleva a revisar explícitamente la tesis de ausencia de catalizadores verificables.
+  rationale: El contexto señala que el precio de 60,78 USD supera el promedio de consenso
+    y que persisten riesgos de cobertura de intereses. Si esos riesgos pesan más que
+    las expectativas favorables del mercado, el precio podría retroceder. La comparación
+    se limita al precio de cierre del ADR y no presupone un rendimiento total que
+    incluya dividendos.
+  review_trigger: Dejar de creerla si el ADR cierra en 60,78 USD o más el 2027-06-30.
   secondary_hypotheses:
   - H2-OPP-MB-E
-  statement: La cotización de Eni no superará de forma sostenida a sus comparables
-    europeos de energía durante los próximos doce meses, salvo que los resultados
-    demuestren una mejora verificable en la generación de caja o en los retornos sobre
-    capital.
+  statement: El ADR de Eni en Nueva York cotizará por debajo de 60,78 USD al cierre
+    del primer semestre de 2027, reflejando una corrección frente al precio de referencia
+    y los riesgos de valoración y cobertura de intereses.
   status: ACTIVE
   ticker: E
   version: 1
