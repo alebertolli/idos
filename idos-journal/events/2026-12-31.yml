@@ -640,3 +640,142 @@ events:
   event_type: research:force_reprocess
   source: research_worker
   timestamp: '2026-12-31T16:43:29.404208'
+- data:
+    error: 'Failed to parse JSON at line 156, column 3: Expecting '','' delimiter'
+    event_evidence: null
+    event_type: monthly
+    forced: true
+    opp_id: OPP-20261023-016
+    ticker: ARM
+  event_type: research:failed
+  source: research_worker
+  timestamp: '2026-12-31T16:50:37.576774'
+- data:
+    classification: quality_at_fair_price
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 3
+    input_snapshot_sha256: ba2091f4af5ade11fc0dd4c96323a652f7446b9aa82b5692ec46e900f3849791
+    opp_id: OPP-20261023-017
+    original_status: UNDER_RESEARCH
+    score: 57
+    strategy_version: positive_fundamentals_v1
+    ticker: ASR
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-31T16:52:24.309045'
+- data:
+    classification: quality_at_fair_price
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 4
+    input_snapshot_sha256: b043a2527591c4f5d665402e03734975f9cfcd6b8464ddb6c6acb884ea196ba0
+    opp_id: OPP-20261023-020
+    original_status: UNDER_RESEARCH
+    score: 61
+    strategy_version: positive_fundamentals_v1
+    ticker: AVY
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-31T16:54:21.413843'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MB-AVY
+    ticker: AVY
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2026-12-31T16:54:37.923692'
+- data:
+    classification: Investigación requerida
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 4
+    input_snapshot_sha256: baeb8236566560acbef5391b072505242c282cbb049fa916127cf879172c9153
+    opp_id: OPP-MB-AVY
+    original_status: UNDER_RESEARCH
+    score: 48
+    strategy_version: '1.5'
+    ticker: AVY
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-31T16:56:02.972783'
+- data:
+    classification: compounder
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 4
+    input_snapshot_sha256: 5a071c6d6c3fbb23fd1ff4bc1468772b062799789a9761a9e6b1d60b0012900e
+    opp_id: OPP-20261023-019
+    original_status: UNDER_RESEARCH
+    score: 61
+    strategy_version: positive_fundamentals_v1
+    ticker: AXP
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-31T16:57:53.886832'
+- data:
+    classification: quality_at_fair_price
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 4
+    input_snapshot_sha256: 46102fa0bc8ecea5e56432a2cd0f90beae30ab37168bdc07afbc7f611d15b0d4
+    opp_id: OPP-20261023-021
+    original_status: UNDER_RESEARCH
+    score: 66
+    strategy_version: positive_fundamentals_v1
+    ticker: AZN
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-31T16:59:51.489608'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MULTIBAGGERS-AZN-0001
+    ticker: AZN
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2026-12-31T17:00:14.599755'
+- data:
+    classification: Investigación requerida
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 3
+    input_snapshot_sha256: 9f89dd8d7bf0984d60143fc2bc7d58aefcfe3b81805aedfedee809fe7bc84997
+    opp_id: OPP-MULTIBAGGERS-AZN-0001
+    original_status: UNDER_RESEARCH
+    score: 55
+    strategy_version: '1.5'
+    ticker: AZN
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-31T17:01:39.336213'
+- data:
+    classification: quality_at_fair_price
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 4
+    input_snapshot_sha256: 53c0ded83fb2f43c742ebc03c2db65d6e2df333ad6c840283758e101bc0da04a
+    opp_id: OPP-20261023-023
+    original_status: UNDER_RESEARCH
+    score: 53
+    strategy_version: positive_fundamentals_v1
+    ticker: BB
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-31T17:03:28.888427'

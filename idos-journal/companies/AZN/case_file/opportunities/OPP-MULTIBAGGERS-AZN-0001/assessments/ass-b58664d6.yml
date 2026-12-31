@@ -1,0 +1,31 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación requerida'
+- 'Market error: No validado: el rango de analistas es evidencia de expectativas observadas,
+  no prueba de error de valoración.'
+- 'Thesis: La tesis a investigar es si la expansión de ingresos y la reinversión en
+  medicamentos pueden sostener crecimiento y generación de caja, pese a la deuda y
+  a la reciente contracción del FCF TTM. El paqu'
+generated_at: '2026-12-31T17:01:39.216283-03:00'
+id: ass-b58664d6
+recommendation: REVIEW
+risks:
+- implicacion: El paquete no permite validar un ratio net_debt_ebitda con fuente admitida
+    para su cita; revisar vencimientos, costo y composición de deuda.
+  riesgo: 'Apalancamiento: net cash reportado de -USD 26.159 mil millones y deuda
+    total de USD 34.325 mil millones al 2026-09-30.'
+- implicacion: La causa, recurrencia y comparabilidad del descenso no están explicadas
+    en la evidencia recibida.
+  riesgo: El FCF reportado disminuyó 19.34% en TTM terminado el 2026-09-30, aunque
+    fue positivo en USD 10.210 mil millones.
+- implicacion: El valor es atípico y no se aportan EBIT y gasto por intereses compatibles
+    que permitan verificarlo; no debe interpretarse como cobertura económica cero.
+  riesgo: La cobertura de intereses aparece como 0 al 2026-09-30 en StockAnalysis.
+- implicacion: La ausencia impide cuantificar riesgos de erosión competitiva y de
+    ingresos.
+  riesgo: El resumen no contiene información sobre expiraciones de patentes, resultados
+    de ensayos, concentración de productos ni litigios.
+score: 55
+status: COMPLETED
+version: '3.0'

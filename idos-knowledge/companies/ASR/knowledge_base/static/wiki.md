@@ -1,137 +1,116 @@
 ## 1. Visión General de la Compañía
 
-**Grupo Aeroportuario del Sureste, S. A. B. de C. V. (ASR)** opera, mantiene y desarrolla aeropuertos mediante concesiones y un arrendamiento de largo plazo. Pertenece al sector de infraestructura de transporte y servicios aeroportuarios.
+**Grupo Aeroportuario del Sureste, S. A. B. de C. V. (ASR)** opera, mantiene y desarrolla aeropuertos mediante concesiones y un contrato de arrendamiento. Pertenece al sector de infraestructura aeroportuaria y transporte aéreo. La información disponible identifica operaciones en México, Colombia y Puerto Rico, pero no detalla la composición de la cartera por país ni la contribución de cada aeropuerto.
 
-Su actividad conecta pasajeros, aerolíneas y operadores de aeronaves con infraestructura aeroportuaria. La información disponible describe una cartera diversificada geográficamente, pero no especifica los aeropuertos, países ni la distribución de ingresos por ubicación.
+La compañía obtiene ingresos principalmente de servicios aeronáuticos y no aeronáuticos. Su actividad depende del tráfico de pasajeros y carga, de la conectividad aérea y de la capacidad de sus aeropuertos. La evidencia disponible describe un negocio de infraestructura concesionada, pero no especifica las condiciones, duración o vencimientos de los contratos.
 
-Los ingresos proceden de dos grupos de servicios:
-
-- **Aeronáuticos:** uso de terminales, aterrizaje y estacionamiento de aeronaves, pasarelas de pasajeros y seguridad.
-- **No aeronáuticos:** arrendamiento de espacios comerciales, estacionamientos y actividades de apoyo en tierra.
-
-**Fuentes:** análisis del modelo de negocio de AOIF, sin fecha indicada en el material recibido; datos financieros y de valoración atribuidos a una fuente no identificada, con fecha de cotización indicada al 30 de noviembre de 2026.
+**Base de evidencia:** AOIF, pasos 1 y 2; DDD, resumen ejecutivo y preguntas abiertas. La fecha de corte de los datos financieros y operativos no está especificada, salvo donde se indica expresamente.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-ASR obtiene derechos para operar infraestructura aeroportuaria, invierte en ella y la mantiene; los ingresos dependen del tráfico, los servicios prestados y la explotación comercial de los aeropuertos. Las tarifas, las inversiones requeridas y otros términos están sujetos a las condiciones de las concesiones y a la regulación correspondiente. Los detalles contractuales no se proporcionaron.
+ASR obtiene derechos de concesión o arrendamiento, invierte en infraestructura y capacidad aeroportuaria, y opera terminales. Sus fuentes de ingresos identificadas son:
 
-Las concesiones y la ubicación de los activos pueden crear barreras de entrada: replicar un aeropuerto requiere acceso a terrenos, capital, permisos y autorización para operar. Estas barreras son una hipótesis razonable sobre el modelo, pero la evidencia recibida no permite medir su fuerza ni determinar si se traduce en retornos superiores sostenibles.
+- **Servicios aeronáuticos:** uso de instalaciones por pasajeros y aerolíneas, aterrizaje y estacionamiento de aeronaves, entre otros servicios.
+- **Servicios no aeronáuticos:** arrendamiento de espacios comerciales, restaurantes y tiendas, estacionamiento y otros servicios.
 
-AOIF clasifica la posición competitiva como **líder**, con un **moat estrecho**. La evaluación de calidad de negocio de DDD es **buena**, aunque ambas valoraciones deben considerarse preliminares: no se aportaron comparaciones por aeropuerto, cuotas de mercado ni términos concesionales verificables.
+Los principales clientes y usuarios son pasajeros nacionales e internacionales, aerolíneas y operadores de aeronaves. El tráfico, la capacidad disponible, las tarifas y la actividad comercial pueden impulsar los ingresos; no se aportan datos para cuantificar su contribución relativa.
 
-La demanda combina ingresos de infraestructura de larga vida con sensibilidad al volumen de pasajeros, operaciones aéreas y condiciones económicas. Para contrastar la dinámica del sector pueden ser relevantes otros operadores aeroportuarios, como [[CAAP]] y [[CAR]]. Las aerolíneas, entre ellas [[DAL]], son clientes y participantes de la cadena de valor, no comparables directos.
+El análisis AOIF caracteriza el moat como **amplio** y la posición competitiva como **líder**, atribuyéndolos a la intensidad de capital, la ubicación de la infraestructura y las barreras para construir u operar aeropuertos alternativos. DDD considera plausible que las concesiones y los activos existentes creen barreras de entrada, pero señala que la durabilidad de esa ventaja no está verificada. La fortaleza del moat depende, entre otros factores, de los términos concesionales, la regulación, las necesidades de inversión y la evolución de la demanda.
+
+Como referencias del mismo sector incluidas en el contexto, pueden consultarse [[CAAP]] y [[CAR]]. La información disponible no establece una comparación operativa directa ni confirma la relación competitiva específica de cada compañía con ASR.
 
 ## 3. Perfil Financiero
 
-Las métricas siguientes se reportaron en los materiales de investigación, pero no se especifican el período de observación, la fuente primaria ni la metodología de cálculo, salvo cuando se indica TTM. Deben verificarse antes de utilizarlas en una valoración.
+Las métricas siguientes proceden de los inputs de investigación. No se proporcionan periodo, metodología, moneda o unidad para la mayoría de ellas; deben tratarse como observaciones sin validar de forma independiente.
 
-| Métrica | Valor reportado | Período / contexto | Observaciones |
-|---|---:|---|---|
-| Crecimiento de ingresos | 12,69% | TTM | No se detallan base de comparación ni crecimiento por aeropuerto. |
-| Margen operativo | 40,87% | TTM | Reportado por la fuente seleccionada; falta validar definición y período exacto. |
-| ROIC | 15,24% | Período no especificado | AOIF señala que no se especifican período ni fuente. |
-| Flujo de caja libre (FCF) | 492,91 millones | TTM | Moneda y componentes del cálculo no identificados en el material recibido. |
-| FCF yield | 0% | Período no especificado | AOIF advierte que no permite valorar el negocio con la información disponible. |
-| EV/EBITDA | 10,31x | Fecha no especificada | Múltiplo suministrado sin fuente ni fecha. |
-| P/E | 16,06x | Fecha no especificada | Múltiplo suministrado sin fuente ni fecha. |
+| Métrica | Dato disponible | Alcance y limitaciones |
+|---|---:|---|
+| Crecimiento de ingresos | 12,69 % | AOIF; periodo no especificado. |
+| Margen operativo | 40,87 % | AOIF; periodo no especificado. |
+| ROIC | 15,24 % | AOIF; periodo y metodología no especificados. |
+| Tendencia de calidad financiera | Estable | Evaluación cualitativa de AOIF; sin serie histórica adjunta. |
+| Flujo de caja libre (FCF) TTM | 492.910.000 | DDD lo identifica como observación de proveedor financiero; unidad, moneda y fecha de referencia no aclaradas. |
+| Conversión de FCF | No evaluable | AOIF indica que no se aportan datos de FCF, inversión de capital ni periodo de medición para analizar la conversión. |
+| PER | 16,06 | AOIF; fecha y base de cálculo no especificadas. |
+| EV/EBITDA | 10,31 | AOIF; fecha y base de cálculo no especificadas. |
+| FCF yield | 0 | AOIF; definición y fecha no especificadas. No debe interpretarse como una medición confirmada de rendimiento. |
 
-AOIF califica la tendencia financiera como **estable** y la salud financiera como **adecuada**, pero indica que no se puede evaluar la conversión a FCF de forma completa sin series de flujo operativo, capex y FCF. Tampoco se aportaron datos sobre deuda, vencimientos, liquidez, dividendos o estructura de capital.
+No se aporta información suficiente para describir deuda neta, vencimientos, liquidez, estructura de capital, inversión de capital o cobertura de intereses. La observación de FCF de DDD no elimina esa limitación, pues faltan unidad, periodo y conciliación con los datos de AOIF.
 
 ## 4. Management y Gobierno Corporativo
 
-La evaluación disponible califica la calidad de la dirección como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **débil**. Estas calificaciones reflejan falta de evidencia suficiente, no una conclusión documentada sobre desempeño deficiente.
+La evaluación de AOIF califica la calidad del management como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **débil**. DDD señala que no se proporcionó evidencia primaria suficiente para evaluar asignación de capital, remuneración, propiedad, transacciones con partes relacionadas o composición del consejo.
 
-No se proporcionaron datos verificables sobre:
-
-- Historial de decisiones de asignación de capital.
-- Remuneración ejecutiva y métricas de incentivos.
-- Propiedad accionaria de insiders o transacciones relacionadas.
-- Composición, independencia y experiencia del consejo de administración.
-- Política de dividendos, recompras o inversiones en capacidad.
-
-La calidad de la gestión y el gobierno corporativo requieren investigación primaria antes de sostener una evaluación más firme.
+Por tanto, estas valoraciones son señales preliminares, no conclusiones verificadas sobre personas o prácticas específicas. No se dispone de nombres, historial de decisiones de capital, datos de remuneración, participación accionaria de insiders ni información sobre independencia y composición del board.
 
 ## 5. Tesis de Inversión
 
-La tesis de ASR depende de que sus aeropuertos concesionados sostengan el tráfico y generen caja, al tiempo que las obligaciones regulatorias y de inversión permitan obtener retornos adecuados.
+La tesis potencial es que una cartera de aeropuertos concesionados pueda sostener ventajas competitivas por la infraestructura intensiva en capital, la ubicación de los activos y las barreras para desarrollar capacidad aeroportuaria alternativa. El modelo combina ingresos aeronáuticos ligados al uso del aeropuerto con ingresos comerciales no aeronáuticos, lo que podría diversificar las fuentes de facturación dentro de cada activo.
 
-**Elementos favorables reportados:**
+AOIF reporta crecimiento de ingresos de 12,69 %, margen operativo de 40,87 % y ROIC de 15,24 %, aunque no especifica periodos ni ofrece series que permitan confirmar persistencia o comparabilidad. DDD clasifica la calidad del negocio como **buena**, pero subraya que la durabilidad de la ventaja y la conversión del crecimiento en caja requieren evidencia adicional.
 
-- El modelo de concesiones puede proteger activos ubicados en emplazamientos difíciles de replicar y limitar la entrada de nuevos operadores.
-- La fuente seleccionada reporta un margen operativo TTM de **40,87%**, crecimiento de ingresos TTM de **12,69%** y FCF TTM de **492,91 millones**. La fuente, moneda y comparabilidad de estas cifras no están identificadas.
-- El ROIC reportado de **15,24%** podría ser consistente con una rentabilidad atractiva, pero falta validar su definición, período y relación con la inversión concesional.
-- La cotización indicada es **USD 271,32 al 30 de noviembre de 2026**. El objetivo medio observado de analistas es **USD 331,87**; el rango incluye valores por debajo y por encima de la cotización. No se identifican los analistas, la fecha de sus estimaciones ni la metodología de los objetivos.
-
-El material clasifica la oportunidad como **“quality at fair price”**, pero califica la conclusión sobre error de valoración como **incierta** y la opinión de valoración como **justa**. Por tanto, el precio frente a objetivos de analistas no constituye evidencia independiente de infravaloración.
+La oportunidad se clasifica como **quality_at_fair_price** y la opinión de valoración como **justa** en DDD. No obstante, el propio análisis considera **incierto** que exista un error de valoración: una diferencia entre cotización y consenso no demuestra infravaloración. La tesis permanece activa, sin que los inputs aporten evidencia de ruptura del moat o de deterioro irreversible del negocio.
 
 ## 6. Riesgos y Contra-Tesis
 
-| Riesgo | Impacto indicado | Probabilidad indicada | Posible consecuencia |
-|---|---|---|---|
-| Cambios regulatorios, tarifarios o en términos de concesión | Alto | Media | Menores retornos, restricciones tarifarias o mayor inversión obligatoria. |
-| Debilidad del tráfico | Alto | Media | Menores ingresos por pasajeros, operaciones aéreas y actividad comercial. |
-| Cambios en rutas o conectividad | No especificado | No especificada | Menor tráfico en aeropuertos afectados. |
-| Perturbaciones externas —por ejemplo, eventos sanitarios o menor demanda turística— | No especificado | No especificada | Caída o desaceleración de pasajeros y actividad aeroportuaria. |
-| Aumento de capex u obligaciones de capacidad | No cuantificado | No especificada | Menor conversión de resultados operativos en caja disponible. |
-| Riesgos ambientales y operativos | No cuantificado | No especificada | Costes, restricciones o necesidades de adaptación; faltan datos específicos de ASR. |
+| Riesgo | Evaluación disponible | Posible efecto |
+|---|---|---|
+| Cambios regulatorios, tarifarios o en obligaciones de inversión de las concesiones | Impacto alto; probabilidad media, según DDD | Menores retornos, mayores desembolsos o restricciones sobre la operación. |
+| Caída del tráfico por recesión, eventos sanitarios, interrupciones de viaje o deterioro del turismo | Impacto alto; probabilidad media, según DDD | Menor utilización de los aeropuertos y presión sobre ingresos aeronáuticos y comerciales. |
+| Inversión y mantenimiento superiores a lo previsto | Impacto alto; probabilidad media, según AOIF | Menor generación de caja o retornos sobre el capital. |
+| Concentración o dependencia de determinados aeropuertos, segmentos o rutas | No cuantificada | La exposición de ingresos y caja a interrupciones o cambios de conectividad podría ser mayor de lo que sugiere una visión agregada. |
 
-**Contra-tesis:** el tráfico puede ser volátil, mientras que la regulación y las obligaciones concesionales podrían limitar la capacidad de trasladar costes o monetizar el crecimiento. Los resultados agregados no bastan para saber si el FCF se mantiene después del capex requerido.
+La contra-tesis es que las barreras de entrada no garanticen rentabilidad durable: las condiciones concesionales, la regulación y las obligaciones de inversión podrían limitar los retornos, mientras que la demanda depende del tráfico y de factores económicos y externos. También falta evidencia para comprobar que el crecimiento reportado se convierte en flujo de caja libre.
 
-**Triggers de falsación o deterioro de la tesis:**
+**Triggers de falsación o revisión de la tesis:**
 
-- Caída persistente de pasajeros u operaciones en los aeropuertos relevantes.
-- Deterioro del margen o del flujo de caja libre, especialmente si el capex aumenta sin una expansión proporcional de capacidad o ingresos.
-- Cambios en tarifas, concesiones u obligaciones de inversión que reduzcan materialmente los retornos.
-- Evidencia de que las métricas agregadas ocultan debilidad en activos importantes o deterioro de la posición competitiva.
+- Evidencia de deterioro sostenido del tráfico, los márgenes o la generación de caja.
+- Términos regulatorios o concesionales que reduzcan materialmente la rentabilidad o eleven las obligaciones de inversión.
+- Inversión de mantenimiento o expansión que exceda la capacidad de generar retornos adecuados.
+- Datos que contradigan la persistencia del crecimiento o del ROIC reportados.
+- Evidencia de problemas de asignación de capital o de gobierno corporativo que afecten materialmente el valor para los accionistas.
 
 ## 7. Catalizadores y Timeline
 
-Las probabilidades son estimaciones de DDD y no están respaldadas en el material por un modelo o una serie histórica. El horizonte “medio” no se traduce en una fecha concreta.
+Los horizontes y probabilidades son los indicados en DDD. No se aportan fechas concretas de publicación o implementación.
 
-| Catalizador | Horizonte esperado | Impacto | Probabilidad estimada | Estado / evidencia necesaria |
-|---|---|---|---:|---|
-| Publicación de resultados y estadísticas de tráfico que confirmen crecimiento de pasajeros y conversión a caja sin presión material de capex | Medio; fecha no especificada | Medio | 45% | Vigente. No se aportaron nuevas estadísticas ni resultados comparables. |
-| Divulgación verificable de términos concesionales, planes de capacidad e inversión | Medio; fecha no especificada | Medio | 35% | Vigente. No se aportaron contratos ni planes verificables. |
+| Catalizador | Horizonte esperado | Probabilidad | Impacto | Evidencia que lo confirmaría |
+|---|---|---:|---|---|
+| Resultados y estadísticas de tráfico que confirmen crecimiento de pasajeros y conversión a caja sin presión material de costos | Medio | 45 % | Medio | Tráfico, resultados, márgenes e información de caja desglosados y comparables. |
+| Divulgación verificable de términos concesionales, planes de capacidad e inversión | Medio | 35 % | Medio | Contratos y obligaciones identificados, duración restante, planes de inversión y capacidad. |
 
-La fecha de referencia del análisis de escenarios es **2 de diciembre de 2026**. No se proporcionó un calendario de publicaciones corporativas u otros eventos con fecha confirmada.
+DDD no registra nueva evidencia verificable que justifique modificar las probabilidades respecto de la evaluación anterior. Ambos catalizadores tienen **confianza baja** y permanecen vigentes.
 
 ## 8. Marco de Valoración
 
-La valoración independiente **no es estimable con la información recibida**: faltan series verificables de ingresos, márgenes, capex, capital de trabajo, deuda y flujo de caja libre, además de los términos económicos de cada concesión. El FCF yield reportado como 0% no constituye una base fiable para proyectar valor intrínseco.
+AOIF reporta PER de 16,06 y EV/EBITDA de 10,31, pero no proporciona fecha, comparables, metodología ni datos suficientes para estimar valor intrínseco. También califica el margen de seguridad como **insuficiente** y señala que no puede estimar el valor intrínseco sin precio y fecha de referencia, proyecciones operativas y flujos de caja futuros.
 
-Para un operador aeroportuario concesionado, el análisis debería combinar:
+DDD recoge una cotización de **USD 271,32 al 30 de noviembre de 2026** y un consenso observado de **USD 323,24 al 31 de diciembre de 2026**. La diferencia entre ambas referencias puede justificar investigación, pero los objetivos de analistas no constituyen por sí mismos una valoración independiente ni demuestran infravaloración.
 
-1. **Flujos de caja descontados por aeropuerto o concesión**, incorporando tráfico, tarifas, vencimientos, obligaciones de inversión y costes operativos.
-2. **Escenarios de tráfico y capex**, para medir sensibilidad a pasajeros, operaciones aéreas, expansión de capacidad y mantenimiento.
-3. **Múltiplos comparables**, como EV/EBITDA, con definiciones y fechas consistentes entre operadores como [[CAAP]] y [[CAR]].
+Los escenarios de DDD, fechados el 31 de diciembre de 2026 y con horizonte al 31 de diciembre de 2027, utilizan los límites del consenso observado como anclas; no son valoraciones independientes:
 
-Los múltiplos reportados son **EV/EBITDA de 10,31x** y **P/E de 16,06x**, pero carecen de fuente y fecha y no permiten concluir si ASR está barata o cara. AOIF considera **insuficiente** el margen de seguridad con los datos disponibles.
-
-DDD aporta escenarios de referencia para el horizonte **2 de diciembre de 2027**, no valoraciones intrínsecas independientes:
-
-| Escenario | Precio objetivo | Base declarada |
+| Escenario | Precio objetivo | Interpretación |
 |---|---:|---|
-| Bajista | USD 265,00 | Extremo inferior observado del rango de objetivos de analistas. |
-| Alcista | USD 392,27 | Extremo superior observado del rango de objetivos de analistas. |
+| Bajista (BEAR) | USD 265 | Ancla basada en el límite bajo del consenso observado; no equivale a valor intrínseco. |
+| Alcista (BULL) | USD 360 | Ancla basada en el límite alto del consenso observado; no equivale a valor intrínseco. |
 
-Estos valores son anclas basadas en objetivos externos, no resultados de un modelo financiero propio. El escenario base no fue especificado.
+Para una valoración más sólida, el marco apropiado sería estimar flujos de caja por aeropuerto o segmento y contrastarlos con múltiplos comparables. Los supuestos críticos incluyen tráfico, tarifas, ingresos comerciales, márgenes, inversión de mantenimiento y expansión, obligaciones concesionales y duración restante de los contratos. No hay datos suficientes para cuantificar sensibilidades a esas variables.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cuáles son los aeropuertos operados, su distribución geográfica y la contribución de cada uno a ingresos y caja?
-2. ¿Cuáles son los términos, vencimientos, obligaciones de inversión y mecanismos tarifarios de cada concesión o arrendamiento?
-3. ¿Qué muestran los datos primarios recientes de pasajeros, carga, tarifas y movimientos por aeropuerto? ¿Cómo se comparan con períodos anteriores?
-4. ¿Cuál es la mezcla de ingresos aeronáuticos y no aeronáuticos, y cómo varía por aeropuerto?
-5. ¿Cuál es la serie histórica de ingresos, margen operativo, flujo operativo, capex y FCF? ¿Qué metodología y moneda sustentan las cifras reportadas?
-6. ¿Cómo se concilian el FCF TTM de 492,91 millones y el FCF yield reportado de 0%?
-7. ¿Cuál es la deuda neta, su calendario de vencimientos, coste y moneda? ¿Qué restricciones financieras o concesionales aplican?
-8. ¿Qué capacidad adicional requiere el crecimiento del tráfico y cuál es el retorno esperado del capex asociado?
-9. ¿Qué evidencia respalda las clasificaciones de moat estrecho y posición competitiva de líder?
-10. ¿Cuál es el historial de asignación de capital, remuneración, propiedad de insiders y transacciones relacionadas?
-11. ¿Qué impactos ambientales y riesgos asociados al uso de agua y suelo, emisiones, resiliencia climática y operación aeroportuaria son materiales para ASR?
-12. ¿Cuál es la fuente, fecha y metodología del precio, los múltiplos y el consenso de objetivos de analistas?
-
-Hasta resolver estas preguntas, la tesis debe considerarse activa pero provisional: no se aportó evidencia nueva que demuestre pérdida del moat o destrucción de capital, aunque tampoco hay información suficiente para validar de forma independiente el crecimiento, la conversión a caja o el margen de seguridad.
+- ¿Cuáles son los contratos de concesión y arrendamiento vigentes, cuánto tiempo resta en cada uno y qué condiciones regulan renovación, tarifas, obligaciones de inversión y terminación?
+- ¿Qué aeropuertos y segmentos explican el tráfico, los ingresos, los márgenes y la generación de caja?
+- ¿Cómo se distribuyen los resultados entre México, Colombia y Puerto Rico, y qué definiciones usa la compañía para esos segmentos?
+- ¿Cuál es la tendencia histórica de pasajeros y carga por aeropuerto, ruta y tipo de cliente?
+- ¿Qué proporción de ingresos y rentabilidad procede de servicios aeronáuticos frente a los no aeronáuticos?
+- ¿Cuál es la inversión de mantenimiento y expansión requerida, y cómo afecta la conversión de beneficios en FCF?
+- ¿Qué unidad, moneda y periodo corresponden a la observación de FCF TTM de 492.910.000 reportada por DDD?
+- ¿Cuál es la estructura de deuda, liquidez y vencimientos, y cómo se compara con la generación de caja?
+- ¿Qué evidencia primaria sustenta las evaluaciones de moat amplio, posición de liderazgo, alineamiento débil de insiders y calidad regular del management?
+- ¿Cuáles son la composición, independencia y experiencia del consejo, y qué políticas rigen remuneración y operaciones con partes relacionadas?
+- ¿Qué exposiciones existen a consumo de agua y energía, emisiones, ruido, biodiversidad y expansión de infraestructura? DDD identifica estos temas para investigación, pero no aporta mediciones.
+- ¿Qué datos y supuestos respaldan el consenso observado al 31 de diciembre de 2026 y los escenarios de USD 265 y USD 360?
+- ¿Qué comparables resultan adecuados para valorar ASR frente a otras operadoras aeroportuarias, incluida [[CAAP]], y bajo qué diferencias de geografía, concesiones y estructura financiera?
 
 ---
 

@@ -1,53 +1,34 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - Las concesiones aeroportuarias pueden crear barreras de entrada por regulación,
-    localización y requerimientos de capital; no se verificaron aquí los términos
-    particulares de cada concesión.
-  - El crecimiento de ingresos y el margen operativo reportados son compatibles con
-    un negocio rentable, pero por sí solos no prueban crecimiento orgánico, calidad
-    de caja ni retornos sobre capital.
-  - La diferencia entre la cotización y el consenso medio puede reflejar expectativas
-    alcistas, pero no demuestra infravaloración ni un catalizador inminente.
-  - La categoría quality_at_fair_price es provisional y expresa que no hay evidencia
-    suficiente para sostener un descuento o una tesis de compounder con alta convicción.
-  - 'La observación seleccionada de stockanalysis.com reporta FCF TTM de 492910000
-    en la moneda financiera del proveedor, periodo terminado el 2026-09-30; fuente
-    indicada: https://stockanalysis.com/stocks/ASR/statistics/.'
-  - 'La observación seleccionada de stockanalysis.com reporta margen operativo TTM
-    de 40.87 puntos porcentuales, periodo terminado el 2026-09-30; fuente indicada:
-    https://stockanalysis.com/stocks/ASR/statistics/.'
-  - 'La observación seleccionada de stockanalysis.com reporta crecimiento de ingresos
-    TTM de 12.69 puntos porcentuales, periodo terminado el 2026-09-30; fuente indicada:
-    https://stockanalysis.com/stocks/asr/financials/.'
-  - 'La cotización suministrada registra USD 271.32000732421875 al 2026-11-30; fuente:
-    https://finance.yahoo.com/quote/ASR/.'
-  - 'El consenso suministrado registra objetivo medio de USD 331.87 y rango de USD
-    265.00 a USD 392.27, observado el 2026-12-02; fuentes: https://stockanalysis.com/stocks/asr/forecast/
-    y https://finance.yahoo.com/quote/ASR/.'
+  - Las concesiones aeroportuarias y la infraestructura existente pueden crear barreras
+    de entrada, pero la durabilidad económica concreta no queda demostrada.
+  - La divergencia entre cotización y consenso no demuestra infravaloración, pues
+    los targets no son una valoración independiente.
+  - Los datos financieros seleccionados por una sola fuente y con limitaciones de
+    comparabilidad no permiten concluir que el crecimiento o la generación de caja
+    sean sostenibles.
+  - Los riesgos regulatorios, de tráfico, inversión, clima y dependencia de proveedores
+    son áreas pertinentes para diligencia adicional, no eventos confirmados.
   preguntas_abiertas:
-  - ¿Cuáles son los términos, vencimientos, obligaciones de inversión y mecanismos
-    tarifarios de cada concesión relevante?
-  - ¿Qué muestran los datos primarios recientes de pasajeros, carga, tarifas y tráfico
-    por aeropuerto, y cómo se comparan con capacidad disponible?
-  - ¿Qué parte del crecimiento de ingresos procede de tráfico orgánico, tarifas, adquisiciones,
-    tipo de cambio u otros efectos?
-  - ¿Cómo se concilia el FCF reportado con flujo operativo, capex de mantenimiento
-    y expansión, capital de trabajo y dividendos?
-  - ¿Cuál es la deuda neta, su calendario de vencimientos, moneda, costo y cobertura
-    de intereses?
-  - ¿Qué inversiones están comprometidas, cuáles son los retornos esperados y qué
-    riesgos de sobrecostos existen?
+  - ¿Cuáles son los contratos vigentes, su duración restante, condiciones de renovación,
+    tarifas, obligaciones de inversión y mecanismos de ajuste?
+  - ¿Qué aeropuertos y segmentos explican el tráfico, los ingresos, los márgenes y
+    la generación de caja?
+  - ¿Cuál es la serie histórica de pasajeros, tráfico internacional y doméstico, ingresos
+    comerciales y rendimiento por pasajero?
+  - ¿Cuál es el capex requerido, comprometido y discrecional, y qué retornos se esperan
+    de las ampliaciones?
+  - ¿Cuál es la deuda por moneda, tasa, vencimiento y entidad, y cuál es la liquidez
+    disponible?
   - ¿Qué información primaria reciente existe sobre gobierno corporativo, asignación
-    de capital, remuneración y partes relacionadas?
-  - ¿Qué supuestos, horizonte y metodología sustentan los objetivos de analistas,
-    y cuál es la moneda o estructura económica exacta del valor cotizado?
-  - ¿Hay evidencia primaria reciente de incidentes operativos, ambientales, de seguridad,
-    climáticos o regulatorios?
+    de capital, ESG, incidentes y proveedores críticos?
+  - ¿Qué múltiplos y previsiones operativas actuales son comparables y qué supuestos
+    incorporan los analistas?
 catalizadores_previos: &id001
 - descripcion: Resultados y estadísticas de tráfico que confirmen crecimiento de pasajeros
     y conversión a caja sin presión material de márgenes o capex.
-  generated_at: '2026-11-19T19:10:55.732006-03:00'
+  generated_at: '2026-12-02T06:57:17.640520-03:00'
   horizonte: medio
   impacto: medio
   nivel_confianza: bajo
@@ -55,7 +36,7 @@ catalizadores_previos: &id001
   probabilidad_anterior: 45
 - descripcion: Divulgación verificable de términos concesionales, planes de capacidad
     e inversión que reduzca la incertidumbre sobre retornos de largo plazo.
-  generated_at: '2026-11-19T19:10:55.732006-03:00'
+  generated_at: '2026-12-02T06:57:17.640520-03:00'
   horizonte: medio
   impacto: medio
   nivel_confianza: bajo
@@ -63,43 +44,47 @@ catalizadores_previos: &id001
   probabilidad_anterior: 35
 clasificacion_oportunidad:
   categoria: quality_at_fair_price
-  categorias_descartadas: Compounder y compounder_castigado requieren evidencia más
-    completa sobre crecimiento, reinversión y retornos de largo plazo. Deep value
-    no está sustentada por métricas de valoración suficientes. Cíclica no es la categoría
-    principal porque el modelo concesional y la demanda aeroportuaria no equivalen
-    por sí solos a un negocio intrínsecamente cíclico. Turnaround, special_situation,
-    distressed, hype y value_trap carecen de evidencia específica que las respalde.
-  justificacion: ASR opera infraestructura aeroportuaria bajo concesiones, un modelo
-    que puede ofrecer barreras de entrada y flujos recurrentes, pero la evidencia
-    financiera y operativa disponible aquí es demasiado limitada para confirmar la
-    durabilidad de retornos, la valoración intrínseca o un descuento amplio. La cotización
-    observada está por debajo del consenso medio de analistas, pero ese consenso no
-    constituye una valoración independiente.
+  categorias_descartadas: Compounder y compounder_castigado requieren evidencia suficiente
+    de retornos y crecimiento persistentes, así como de una discrepancia entre calidad
+    y precio; no está disponible aquí. Cíclica puede ser una exposición relevante
+    por la sensibilidad del tráfico a la economía, pero no hay evidencia suficiente
+    para concluir que el ciclo sea la característica dominante de la oportunidad.
+    Deep Value, turnaround, special situation, distressed, hype y value trap no están
+    respaldadas por los datos suministrados.
+  justificacion: La descripción disponible corresponde a un operador de infraestructura
+    aeroportuaria con concesiones y activos aeroportuarios, un modelo que puede ofrecer
+    barreras de entrada y duración económica. Sin embargo, la evidencia proporcionada
+    no permite verificar en detalle los términos concesionales, la rentabilidad por
+    aeropuerto, la evolución del tráfico ni los múltiplos actuales. La cotización
+    observada y el consenso de analistas son referencias, no una valoración independiente.
+    Por ello, Quality at Fair Price es una clasificación provisional basada en el
+    tipo de negocio, no una conclusión de que el precio sea efectivamente justo.
 comparativa_catalizadores:
 - delta_pct: 0
   descripcion: Resultados y estadísticas de tráfico que confirmen crecimiento de pasajeros
     y conversión a caja sin presión material de márgenes o capex.
   estado: vigente
-  nota_comparacion: No se aportan nuevas estadísticas de tráfico ni resultados comparables
-    que permitan actualizar la probabilidad o marcar el catalizador como cumplido.
+  nota_comparacion: No se aportó evidencia nueva verificable que confirme o descarte
+    el catalizador. Se conserva la probabilidad anterior; esto no implica que el resultado
+    operativo se haya producido.
   probabilidad_actual: 45
   probabilidad_anterior: 45
 - delta_pct: 0
   descripcion: Divulgación verificable de términos concesionales, planes de capacidad
     e inversión que reduzca la incertidumbre sobre retornos de largo plazo.
   estado: vigente
-  nota_comparacion: No se aportan nuevos contratos, términos concesionales o planes
-    de inversión verificables; se mantiene la estimación previa sin cambio.
+  nota_comparacion: La información proporcionada no incluye divulgación primaria nueva
+    sobre contratos, capacidad o inversión. Se conserva la probabilidad anterior por
+    falta de evidencia para actualizarla.
   probabilidad_actual: 35
   probabilidad_anterior: 35
 dominio_business_quality:
-  analisis: Las concesiones aeroportuarias pueden generar ventajas competitivas por
-    barreras regulatorias, ubicación y elevada inversión requerida para replicar infraestructura.
-    Es una inferencia sobre el modelo, no una verificación de la duración o rentabilidad
-    de cada concesión. La información recibida describe operaciones en México y segmentos
-    asociados a Aerostar y Airplan, pero no aporta contratos, vencimientos, términos
-    tarifarios, participación de mercado ni datos recientes de tráfico para medir
-    la fortaleza efectiva del moat.
+  analisis: La actividad descrita —operar, mantener y desarrollar aeropuertos bajo
+    concesión— sugiere barreras de entrada asociadas a infraestructura, regulación
+    y ubicación. La duración y protección económica del moat no pueden evaluarse sin
+    los contratos, obligaciones de inversión, mecanismos tarifarios, competencia efectiva
+    y desempeño por aeropuerto. La lista de segmentos y aeropuertos procede del perfil
+    entregado, no de una verificación primaria independiente en esta revisión.
   rating: buena
 dominio_catalizadores:
 - descripcion: Resultados y estadísticas de tráfico que confirmen crecimiento de pasajeros
@@ -115,91 +100,93 @@ dominio_catalizadores:
   nivel_confianza: bajo
   probabilidad_pct: 35
 dominio_esg_supply_chain:
-  analisis: Los riesgos a investigar incluyen impacto ambiental y uso de agua y suelo,
-    emisiones asociadas al tráfico aéreo, resiliencia climática de activos costeros,
-    seguridad operacional, relación con comunidades y cumplimiento de permisos. Las
-    dependencias relevantes pueden incluir aerolíneas, proveedores de seguridad, tecnología
-    y mantenimiento, así como disponibilidad de energía y agua. No se aportan indicadores
-    ESG, incidentes ni concentración de proveedores que permitan medir su materialidad
-    actual.
+  analisis: Los riesgos a investigar incluyen consumo de agua y energía, emisiones,
+    ruido, biodiversidad, expansión de infraestructura, seguridad operacional y relación
+    con comunidades. La operación depende además de aerolíneas, contratistas, servicios
+    públicos, sistemas tecnológicos y proveedores de seguridad. No se suministraron
+    datos ESG, auditorías, incidentes ni métricas de concentración de proveedores
+    para confirmar la magnitud de estos riesgos.
   rating: medio_riesgo
 dominio_financial_health:
-  analisis: La fuente seleccionada reporta FCF TTM de 492.91 millones, margen operativo
-    TTM de 40.87% y crecimiento de ingresos TTM de 12.69%, con periodo terminado el
-    2026-09-30. Son observaciones de una sola fuente; el campo de moneda del FCF es
-    la moneda financiera del proveedor y no se aportan aquí cifras suficientes sobre
-    deuda, vencimientos, liquidez, capex o conciliación del flujo. No se concluye
-    que el balance sea fuerte ni se califica el FCF como ajustado.
+  analisis: La evidencia estructurada incluye una observación de flujo de caja libre
+    TTM de 492.910.000 en unidad provider_financial_currency, al 2026-09-30, seleccionada
+    de stockanalysis.com. La unidad no identifica explícitamente la moneda en esa
+    observación, por lo que no se interpreta como MXN ni se compara con otras cifras.
+    También se reporta margen operativo TTM de 40,87% y crecimiento de ingresos TTM
+    de 12,69% para el mismo corte, seleccionados de stockanalysis.com; la propia entrada
+    marca la comparación con yfinance como no comparable por diferencias de período,
+    unidad o corte. No hay observaciones financieras explícitas de deuda, vencimientos,
+    liquidez o capex para sustentar una evaluación robusta del balance.
   rating: adecuada
 dominio_growth:
-  analisis: El crecimiento de ingresos TTM de 12.69% reportado por la fuente seleccionada
-    es una señal positiva, pero no identifica la contribución de tráfico, tarifas,
-    adquisiciones, tipo de cambio o consolidación. La visibilidad futura depende de
-    capacidad, inversiones, regulación, conectividad aérea y evolución de la demanda;
-    no se aportan planes de expansión verificables ni retornos previstos sobre nuevas
-    inversiones.
+  analisis: El tráfico, la capacidad aeroportuaria, las tarifas y los ingresos comerciales
+    podrían impulsar crecimiento, pero no se aportaron series verificables de pasajeros,
+    capacidad, ingresos por pasajero ni planes de inversión. El dato reportado de
+    crecimiento de ingresos TTM de 12,69% procede de una única fuente seleccionada
+    y no basta para establecer crecimiento estructural ni atribuir sus causas.
   rating: moderado
 dominio_management:
-  analisis: No se aportan datos verificables sobre asignación de capital, remuneración,
-    propiedad de insiders, transacciones con partes relacionadas, cumplimiento de
-    compromisos ni historial de decisiones de la dirección. La calificación refleja
-    insuficiencia de evidencia, no una acusación de mala gestión.
+  analisis: No se proporcionó evidencia primaria suficiente sobre asignación de capital,
+    remuneración, propiedad, transacciones con partes relacionadas, historial de adquisiciones
+    o cumplimiento de compromisos de inversión. La calificación refleja falta de información
+    evaluable, no una conclusión de mala gestión.
   rating: regular
 dominio_riesgos:
 - impacto: alto
   probabilidad: media
-  riesgo: Cambios regulatorios, tarifarios o en términos de concesión que reduzcan
-    retornos o capacidad de distribuir caja.
+  riesgo: Cambios regulatorios, tarifarios o en obligaciones de inversión de las concesiones.
 - impacto: alto
   probabilidad: media
-  riesgo: Menor tráfico por debilidad económica, cambios en rutas, problemas de conectividad
-    o perturbaciones externas.
+  riesgo: Caída de tráfico por recesión, eventos sanitarios, interrupciones de viaje
+    o deterioro del turismo.
+- impacto: medio
+  probabilidad: media
+  riesgo: Capex obligatorio o expansión de capacidad que reduzca retornos y conversión
+    de caja.
 - impacto: alto
   probabilidad: media
-  riesgo: Capex obligatorio o ampliaciones que excedan lo previsto y reduzcan la conversión
-    de resultados en caja.
-- impacto: alto
+  riesgo: Eventos climáticos extremos, interrupciones operativas o incidentes de seguridad.
+- impacto: medio
   probabilidad: media
-  riesgo: Exposición a eventos climáticos y otros riesgos físicos que afecten continuidad
-    operativa o requieran inversión adicional.
-- impacto: alto
-  probabilidad: baja
-  riesgo: Riesgo financiero por deuda, refinanciación o exposición cambiaria; no es
-    cuantificable con la evidencia suministrada.
+  riesgo: Riesgo de moneda, financiación y sensibilidad de demanda a condiciones macroeconómicas.
+- impacto: medio
+  probabilidad: media
+  riesgo: Dependencia de aerolíneas, proveedores críticos y sistemas tecnológicos.
 error_mercado:
   catalizador_cambio:
-    descripcion: Publicación de resultados y estadísticas de tráfico que permitan
-      comprobar crecimiento de pasajeros, conversión a caja y evolución de márgenes
-      y capex.
+    descripcion: Publicación de estadísticas de tráfico y resultados periódicos que
+      permitan verificar crecimiento de pasajeros y conversión a caja, junto con información
+      primaria sobre inversión, capacidad y términos concesionales.
     horizonte: medio
     impacto: medio
     probabilidad_pct: 45
   conclusion_error_valoracion: INCIERTO
-  consenso_actual: 'La cotización disponible es USD 271.32 al 2026-11-30. El consenso
-    observado de objetivos es USD 331.87, con rango de USD 265.00 a USD 392.27, registrado
-    el 2026-12-02. La distancia entre cotización y consenso no demuestra infravaloración:
-    no se proporcionan metodología, horizonte, dispersión de estimaciones ni supuestos
-    de los analistas. No hay múltiplos actuales utilizables en las observaciones financieras
-    aportadas, por lo que no puede inferirse qué escenario reflejan.'
-  hipotesis_contraria: El mercado podría estar infravalorando la resiliencia de activos
-    concesionados y el valor de la capacidad aeroportuaria, o podría estar incorporando
-    correctamente riesgos de regulación, inversión obligatoria, capacidad, tráfico
-    y exposición geográfica. Sin datos verificables sobre términos concesionales,
-    tráfico reciente, capex, estructura de deuda y retornos incrementales, no es posible
-    afirmar cuál variable está mal calibrada.
-  razonamiento: La cotización está bajo el objetivo medio observado, pero el rango
-    de analistas incluye precios por debajo y por encima de la cotización. No se dispone
-    de evidencia primaria sobre los supuestos del consenso ni de múltiplos o flujos
-    proyectados que permitan construir una valoración independiente. La diferencia
-    de precio es una señal para investigar, no evidencia suficiente de un error aprovechable.
-generated_at: '2026-12-02T06:57:17.640520-03:00'
+  consenso_actual: La cotización disponible es USD 271,32 al 2026-11-30. El consenso
+    observado al 2026-12-31 es USD 323,24, con referencias baja y alta de USD 265
+    y USD 360. Estas cifras implican una diferencia entre el precio observado y el
+    consenso, pero no permiten inferir por sí solas qué crecimiento, márgenes, capex
+    o riesgo regulatorio están descontados. No se proporcionaron múltiplos actuales
+    comparables para determinar el escenario implícito del mercado.
+  hipotesis_contraria: El mercado podría infravalorar la duración de los activos concesionados,
+    la escasez de infraestructura aeroportuaria y la capacidad de convertir el tráfico
+    en caja; también podría sobrestimar riesgos transitorios de demanda. En sentido
+    contrario, el consenso podría estar equivocado al no incorporar suficientemente
+    riesgos de regulación, inversión obligatoria, capacidad, concentración de destinos
+    o sensibilidad del turismo. Son hipótesis, no hechos verificados con la evidencia
+    suministrada.
+  razonamiento: La diferencia entre la cotización y el consenso puede justificar investigación
+    adicional, pero los targets de analistas no son una valoración independiente y
+    no se dispone de múltiplos, previsiones operativas verificables ni evidencia primaria
+    suficiente para demostrar un error de mercado aprovechable. La tesis dependería
+    de validar crecimiento, caja, capex y exposición concesional.
+generated_at: '2026-12-31T16:51:05.195155-03:00'
 integridad_tesis:
   flags: []
-  reason: No se ha aportado evidencia nueva que demuestre pérdida del moat, destrucción
-    de capital, fin del crecimiento estructural, fraude, insolvencia, riesgo regulatorio
-    extremo, inoperabilidad de la posición, riesgo de exclusión bursátil o problemas
-    severos de mercado. La falta de información sobre esos aspectos no equivale a
-    evidencia de ausencia de riesgo.
+  reason: No se aportó evidencia que demuestre la ruptura del moat, destrucción de
+    capital por la dirección, fin del crecimiento estructural, fraude, insolvencia,
+    riesgo regulatorio extremo, posición inoperable, riesgo de exclusión bursátil
+    o problemas severos de mercado. La ausencia de evidencia no equivale a descartar
+    esos riesgos.
   thesis_active: true
 opinion_valoracion: justo
 opp_id: OPP-20261023-017
@@ -239,7 +226,7 @@ prompt_inputs:
   ticker: ASR
 ratios_investigados: []
 research_input_snapshot:
-  analysis_as_of_date: '2026-12-02'
+  analysis_as_of_date: '2026-12-31'
   business_model: Grupo Aeroportuario del Sureste, S. A. B. de C. V., together with
     its subsidiaries, holds concessions to operate, maintain, and develop airports
     in the southeast region of Mexico. The company operates through Cancún, Aerostar,
@@ -272,323 +259,346 @@ research_input_snapshot:
 
 
     **Grupo Aeroportuario del Sureste, S. A. B. de C. V. (ASR)** opera, mantiene y
-    desarrolla infraestructura aeroportuaria mediante concesiones y contratos. Según
-    la información de investigación recibida, sus operaciones abarcan México y Colombia,
-    además de un contrato de arrendamiento aeroportuario cuyo mercado no está especificado
-    en los inputs. La descripción previa de la compañía también la presenta como operadora
-    de aeropuertos mediante concesiones en México y otros segmentos, pero no detalla
-    la composición de estos últimos.
+    desarrolla aeropuertos mediante concesiones y un arrendamiento de largo plazo.
+    Pertenece al sector de infraestructura de transporte y servicios aeroportuarios.
 
 
-    El modelo combina servicios aeronáuticos —como atención a pasajeros, aterrizaje
-    y estacionamiento de aeronaves, pasarelas y seguridad aeroportuaria— con ingresos
-    no aeronáuticos, entre ellos arrendamiento de espacios comerciales y estacionamiento.
-    Sus clientes incluyen pasajeros, acompañantes, aerolíneas y operadores de aeronaves.
-    [Fuente: AOIF, paso 1; descripción de negocio de la Wiki existente.]
+    Su actividad conecta pasajeros, aerolíneas y operadores de aeronaves con infraestructura
+    aeroportuaria. La información disponible describe una cartera diversificada geográficamente,
+    pero no especifica los aeropuertos, países ni la distribución de ingresos por
+    ubicación.
 
 
-    Los aeropuertos son activos de infraestructura sujetos a concesiones y regulación.
-    Las condiciones económicas dependen, entre otros factores, del tráfico, las tarifas
-    autorizadas, las obligaciones de inversión y los términos de cada concesión. Los
-    inputs disponibles no incluyen el detalle de esos términos.
+    Los ingresos proceden de dos grupos de servicios:
+
+
+    - **Aeronáuticos:** uso de terminales, aterrizaje y estacionamiento de aeronaves,
+    pasarelas de pasajeros y seguridad.
+
+    - **No aeronáuticos:** arrendamiento de espacios comerciales, estacionamientos
+    y actividades de apoyo en tierra.
+
+
+    **Fuentes:** análisis del modelo de negocio de AOIF, sin fecha indicada en el
+    material recibido; datos financieros y de valoración atribuidos a una fuente no
+    identificada, con fecha de cotización indicada al 30 de noviembre de 2026.
 
 
     ## 2. Modelo de Negocio y Posición Competitiva
 
 
-    ### Drivers de ingresos
+    ASR obtiene derechos para operar infraestructura aeroportuaria, invierte en ella
+    y la mantiene; los ingresos dependen del tráfico, los servicios prestados y la
+    explotación comercial de los aeropuertos. Las tarifas, las inversiones requeridas
+    y otros términos están sujetos a las condiciones de las concesiones y a la regulación
+    correspondiente. Los detalles contractuales no se proporcionaron.
 
 
-    Los principales impulsores identificados son:
+    Las concesiones y la ubicación de los activos pueden crear barreras de entrada:
+    replicar un aeropuerto requiere acceso a terrenos, capital, permisos y autorización
+    para operar. Estas barreras son una hipótesis razonable sobre el modelo, pero
+    la evidencia recibida no permite medir su fuerza ni determinar si se traduce en
+    retornos superiores sostenibles.
 
 
-    - **Tráfico de pasajeros y actividad de las aerolíneas**, que inciden en el uso
-    de servicios aeronáuticos.
-
-    - **Ingresos comerciales y no aeronáuticos**, vinculados a la actividad de pasajeros
-    y al arrendamiento de espacios.
-
-    - **Tarifas y regulación**, sujetas al marco aplicable a cada concesión o contrato.
-
-    - **Capacidad e inversión**, que pueden influir en el volumen de tráfico atendible
-    y en los costos de desarrollo y mantenimiento.
+    AOIF clasifica la posición competitiva como **líder**, con un **moat estrecho**.
+    La evaluación de calidad de negocio de DDD es **buena**, aunque ambas valoraciones
+    deben considerarse preliminares: no se aportaron comparaciones por aeropuerto,
+    cuotas de mercado ni términos concesionales verificables.
 
 
-    Los inputs no desglosan ingresos por aeropuerto, segmento, pasajero o tarifa,
-    por lo que no es posible atribuir el crecimiento observado a un driver específico.
-
-
-    ### Moat y dinámica competitiva
-
-
-    El análisis AOIF califica la amplitud del moat como **amplia** y la posición competitiva
-    como **líder**. Su razonamiento es que las concesiones y la infraestructura aeroportuaria,
-    difícil de replicar, pueden crear barreras de entrada y posiciones locales protegidas.
-    Estas calificaciones son evaluaciones del análisis recibido, no hechos verificados
-    de forma independiente.
-
-
-    La demanda depende de los viajes, la actividad económica, la capacidad aeroportuaria
-    y la conectividad de las aerolíneas. La propiedad de activos difíciles de replicar
-    no elimina los riesgos de regulación, inversión obligatoria, cambios en conectividad
-    o shocks de demanda.
-
-
-    **Comparables y compañías relacionadas:** los inputs no identifican competidores
-    ni compañías del mismo sector para enlazar; la Wiki existente también indica “Ninguna”.
-    No se añaden comparables externos.
+    La demanda combina ingresos de infraestructura de larga vida con sensibilidad
+    al volumen de pasajeros, operaciones aéreas y condiciones económicas. Para contrastar
+    la dinámica del sector pueden ser relevantes otros operadores aeroportuarios,
+    como [[CAAP]] y [[CAR]]. Las aerolíneas, entre ellas [[DAL]], son clientes y participantes
+    de la cadena de valor, no comparables directos.
 
 
     ## 3. Perfil Financiero
 
 
-    Las métricas siguientes proceden de los inputs suministrados y no incluyen enlaces
-    directos a los documentos fuente. Deben tratarse como datos reportados por la
-    investigación, pendientes de contrastación con estados financieros y divulgaciones
-    de la compañía.
+    Las métricas siguientes se reportaron en los materiales de investigación, pero
+    no se especifican el período de observación, la fuente primaria ni la metodología
+    de cálculo, salvo cuando se indica TTM. Deben verificarse antes de utilizarlas
+    en una valoración.
 
 
-    | Métrica | Valor reportado | Período / observación |
+    | Métrica | Valor reportado | Período / contexto | Observaciones |
 
-    |---|---:|---|
+    |---|---:|---|---|
 
-    | Crecimiento de ingresos TTM | 12,69% | Período terminado el 30-09-2026, según
-    DDD y AOIF |
+    | Crecimiento de ingresos | 12,69% | TTM | No se detallan base de comparación
+    ni crecimiento por aeropuerto. |
 
-    | Margen operativo | 40,87% | Período y metodología no especificados en el input
+    | Margen operativo | 40,87% | TTM | Reportado por la fuente seleccionada; falta
+    validar definición y período exacto. |
+
+    | ROIC | 15,24% | Período no especificado | AOIF señala que no se especifican
+    período ni fuente. |
+
+    | Flujo de caja libre (FCF) | 492,91 millones | TTM | Moneda y componentes del
+    cálculo no identificados en el material recibido. |
+
+    | FCF yield | 0% | Período no especificado | AOIF advierte que no permite valorar
+    el negocio con la información disponible. |
+
+    | EV/EBITDA | 10,31x | Fecha no especificada | Múltiplo suministrado sin fuente
+    ni fecha. |
+
+    | P/E | 16,06x | Fecha no especificada | Múltiplo suministrado sin fuente ni fecha.
     |
 
-    | ROIC | 13,37% | Período y metodología no especificados en el input |
 
-    | PER | 15,32x | Fecha de referencia no especificada en AOIF |
-
-    | EV/EBITDA | 10,3x | Fecha de referencia no especificada en AOIF |
-
-    | FCF TTM | 515.730.000 | Moneda financiera del proveedor no especificada; período
-    TTM asociado en DDD |
-
-    | FCF yield | 0 | Valor reportado en AOIF; metodología y fecha no especificadas
-    |
-
-
-    AOIF describe la tendencia financiera como **estable**, pero señala que no se
-    proporcionaron cifras de flujo de caja operativo, capex ni una serie de FCF suficiente
-    para evaluar la conversión a caja. Existe una discrepancia aparente entre el FCF
-    TTM positivo reportado por DDD y el FCF yield igual a cero en AOIF. Los inputs
-    no permiten reconciliarla; no debe interpretarse como una conclusión sobre la
-    caja disponible.
-
-
-    **Estructura de capital:** no se proporcionan datos sobre deuda, caja, vencimientos,
-    cobertura de intereses, número de acciones ni compromisos de inversión. Por ello,
-    no es posible evaluar apalancamiento o flexibilidad financiera.
+    AOIF califica la tendencia financiera como **estable** y la salud financiera como
+    **adecuada**, pero indica que no se puede evaluar la conversión a FCF de forma
+    completa sin series de flujo operativo, capex y FCF. Tampoco se aportaron datos
+    sobre deuda, vencimientos, liquidez, dividendos o estructura de capital.
 
 
     ## 4. Management y Gobierno Corporativo
 
 
-    La evaluación recibida califica la calidad de gestión como **regular**, la asignación
-    de capital como **neutral** y el alineamiento de insiders como **moderado**. DDD
-    indica que la evidencia disponible no permite revisar el historial de ejecución,
-    la remuneración, la alineación accionarial ni las decisiones de inversión.
+    La evaluación disponible califica la calidad de la dirección como **regular**,
+    la asignación de capital como **neutral** y el alineamiento de insiders como **débil**.
+    Estas calificaciones reflejan falta de evidencia suficiente, no una conclusión
+    documentada sobre desempeño deficiente.
 
 
-    No se aportan nombres de ejecutivos o consejeros, composición del consejo, porcentajes
-    de propiedad interna, políticas de remuneración ni votaciones de accionistas.
-    Las calificaciones anteriores deben considerarse provisionales y no una evaluación
-    documental del gobierno corporativo.
+    No se proporcionaron datos verificables sobre:
+
+
+    - Historial de decisiones de asignación de capital.
+
+    - Remuneración ejecutiva y métricas de incentivos.
+
+    - Propiedad accionaria de insiders o transacciones relacionadas.
+
+    - Composición, independencia y experiencia del consejo de administración.
+
+    - Política de dividendos, recompras o inversiones en capacidad.
+
+
+    La calidad de la gestión y el gobierno corporativo requieren investigación primaria
+    antes de sostener una evaluación más firme.
 
 
     ## 5. Tesis de Inversión
 
 
-    **Tesis provisional:** ASR puede ofrecer exposición a infraestructura aeroportuaria
-    con barreras de entrada, a través de concesiones y contratos. Si las condiciones
-    concesionales se mantienen económicamente atractivas y el tráfico crece sin exigir
-    inversiones que deterioren la rentabilidad, el aumento de pasajeros y de actividad
-    comercial podría respaldar los ingresos y la generación de caja.
+    La tesis de ASR depende de que sus aeropuertos concesionados sostengan el tráfico
+    y generen caja, al tiempo que las obligaciones regulatorias y de inversión permitan
+    obtener retornos adecuados.
 
 
-    Elementos de respaldo disponibles:
+    **Elementos favorables reportados:**
 
 
-    - El modelo incluye servicios aeronáuticos y comerciales, lo que ofrece más de
-    una fuente potencial de ingresos. [AOIF, paso 1.]
+    - El modelo de concesiones puede proteger activos ubicados en emplazamientos difíciles
+    de replicar y limitar la entrada de nuevos operadores.
 
-    - AOIF identifica las concesiones y la infraestructura difícil de replicar como
-    posibles barreras de entrada y califica la posición competitiva como líder. [AOIF,
-    paso 3.]
+    - La fuente seleccionada reporta un margen operativo TTM de **40,87%**, crecimiento
+    de ingresos TTM de **12,69%** y FCF TTM de **492,91 millones**. La fuente, moneda
+    y comparabilidad de estas cifras no están identificadas.
 
-    - El crecimiento de ingresos TTM reportado fue de **12,69%** al 30-09-2026. Este
-    dato no revela por sí mismo cuánto provino de volumen, tarifas, mezcla o efectos
-    extraordinarios. [DDD y AOIF, paso 2.]
+    - El ROIC reportado de **15,24%** podría ser consistente con una rentabilidad
+    atractiva, pero falta validar su definición, período y relación con la inversión
+    concesional.
 
-    - La operación de aeropuertos puede beneficiarse de economías asociadas a activos
-    existentes, pero los inputs no cuantifican esas economías ni demuestran su duración.
+    - La cotización indicada es **USD 271,32 al 30 de noviembre de 2026**. El objetivo
+    medio observado de analistas es **USD 331,87**; el rango incluye valores por debajo
+    y por encima de la cotización. No se identifican los analistas, la fecha de sus
+    estimaciones ni la metodología de los objetivos.
 
 
-    La tesis continúa siendo provisional porque no están documentados los términos
-    de las concesiones, el crecimiento de tráfico por aeropuerto, el capex requerido
-    ni la conversión de ingresos en caja libre.
+    El material clasifica la oportunidad como **“quality at fair price”**, pero califica
+    la conclusión sobre error de valoración como **incierta** y la opinión de valoración
+    como **justa**. Por tanto, el precio frente a objetivos de analistas no constituye
+    evidencia independiente de infravaloración.
 
 
     ## 6. Riesgos y Contra-Tesis
 
 
-    ### Riesgos principales
+    | Riesgo | Impacto indicado | Probabilidad indicada | Posible consecuencia |
+
+    |---|---|---|---|
+
+    | Cambios regulatorios, tarifarios o en términos de concesión | Alto | Media |
+    Menores retornos, restricciones tarifarias o mayor inversión obligatoria. |
+
+    | Debilidad del tráfico | Alto | Media | Menores ingresos por pasajeros, operaciones
+    aéreas y actividad comercial. |
+
+    | Cambios en rutas o conectividad | No especificado | No especificada | Menor
+    tráfico en aeropuertos afectados. |
+
+    | Perturbaciones externas —por ejemplo, eventos sanitarios o menor demanda turística—
+    | No especificado | No especificada | Caída o desaceleración de pasajeros y actividad
+    aeroportuaria. |
+
+    | Aumento de capex u obligaciones de capacidad | No cuantificado | No especificada
+    | Menor conversión de resultados operativos en caja disponible. |
+
+    | Riesgos ambientales y operativos | No cuantificado | No especificada | Costes,
+    restricciones o necesidades de adaptación; faltan datos específicos de ASR. |
 
 
-    | Riesgo | Impacto / probabilidad indicados | Posible consecuencia |
-
-    |---|---|---|
-
-    | Cambios regulatorios o concesionales, incluidos límites tarifarios, obligaciones
-    de inversión o condiciones de renovación | Alto / medio | Menores ingresos permitidos,
-    mayor capex o cambios en la rentabilidad de las concesiones |
-
-    | Caída del tráfico por recesión, shocks sanitarios, restricciones de viaje o
-    deterioro de la demanda turística | Alto / medio | Menor actividad aeronáutica
-    y comercial |
-
-    | Cambios en conectividad o disrupciones del transporte aéreo | Alto / medio en
-    la evaluación AOIF | Menor utilización de los aeropuertos o cambios en el mix
-    de pasajeros |
-
-    | Exigencias de mantenimiento, capacidad e inversión | No cuantificado | Menor
-    FCF si el capex crece más rápido que los ingresos |
-
-    | Riesgos ambientales y sociales de la operación aeroportuaria | Evaluación sectorial
-    de riesgo medio | Posibles costos o restricciones relacionados con emisiones,
-    ruido, uso de suelo y agua |
+    **Contra-tesis:** el tráfico puede ser volátil, mientras que la regulación y las
+    obligaciones concesionales podrían limitar la capacidad de trasladar costes o
+    monetizar el crecimiento. Los resultados agregados no bastan para saber si el
+    FCF se mantiene después del capex requerido.
 
 
-    Los dos primeros riesgos están señalados tanto en DDD como en AOIF; las probabilidades
-    son valoraciones analíticas de los inputs, no frecuencias estimadas con un modelo.
+    **Triggers de falsación o deterioro de la tesis:**
 
 
-    ### Contra-tesis y falsación
+    - Caída persistente de pasajeros u operaciones en los aeropuertos relevantes.
 
+    - Deterioro del margen o del flujo de caja libre, especialmente si el capex aumenta
+    sin una expansión proporcional de capacidad o ingresos.
 
-    La tesis se debilitaría si los datos publicados mostrasen una caída persistente
-    del tráfico o de los ingresos por pasajero, deterioro de márgenes, inversiones
-    elevadas sin retorno adecuado o conversión débil de resultados contables a caja.
-    También sería negativa una modificación de concesiones que redujera de forma material
-    la rentabilidad o aumentara las obligaciones de inversión.
+    - Cambios en tarifas, concesiones u obligaciones de inversión que reduzcan materialmente
+    los retornos.
 
-
-    No se aportan series históricas ni umbrales cuantitativos para definir cuándo
-    esos cambios se considerarían persistentes o materiales.
+    - Evidencia de que las métricas agregadas ocultan debilidad en activos importantes
+    o deterioro de la posición competitiva.
 
 
     ## 7. Catalizadores y Timeline
 
 
-    Las probabilidades indicadas son estimaciones analíticas de DDD, con confianza
-    baja; no representan anuncios confirmados ni previsiones calibradas.
+    Las probabilidades son estimaciones de DDD y no están respaldadas en el material
+    por un modelo o una serie histórica. El horizonte “medio” no se traduce en una
+    fecha concreta.
 
 
-    | Catalizador | Horizonte esperado | Probabilidad | Impacto potencial | Estado
-    y evidencia |
+    | Catalizador | Horizonte esperado | Impacto | Probabilidad estimada | Estado
+    / evidencia necesaria |
 
-    |---|---|---:|---|---|
+    |---|---|---|---:|---|
 
     | Publicación de resultados y estadísticas de tráfico que confirmen crecimiento
-    de pasajeros y conversión a caja sin presión material de capex | Medio plazo;
-    sin fecha concreta | 45% | Medio | Catalizador analítico nuevo; no se identifica
-    un evento anunciado |
+    de pasajeros y conversión a caja sin presión material de capex | Medio; fecha
+    no especificada | Medio | 45% | Vigente. No se aportaron nuevas estadísticas ni
+    resultados comparables. |
 
     | Divulgación verificable de términos concesionales, planes de capacidad e inversión
-    | Medio plazo; sin fecha concreta | 35% | Medio | Catalizador analítico nuevo;
-    orientado a reducir incertidumbre sobre retornos |
+    | Medio; fecha no especificada | Medio | 35% | Vigente. No se aportaron contratos
+    ni planes verificables. |
 
 
-    El seguimiento indicado en AOIF es revisar tráfico, ingresos por pasajero, actividad
-    comercial y resultados por segmento, y contrastarlos con flujo operativo, capex,
-    FCF y retorno de las inversiones. No se proporcionan fechas específicas para próximas
-    publicaciones o decisiones concesionales.
+    La fecha de referencia del análisis de escenarios es **2 de diciembre de 2026**.
+    No se proporcionó un calendario de publicaciones corporativas u otros eventos
+    con fecha confirmada.
 
 
     ## 8. Marco de Valoración
 
 
-    AOIF reporta PER de **15,32x** y EV/EBITDA de **10,3x**, pero no especifica la
-    fecha de referencia ni aporta los datos necesarios para construir una valoración
-    independiente. El FCF yield reportado como cero tampoco puede usarse sin aclarar
-    su cálculo y reconciliarlo con el FCF TTM positivo indicado por DDD.
+    La valoración independiente **no es estimable con la información recibida**: faltan
+    series verificables de ingresos, márgenes, capex, capital de trabajo, deuda y
+    flujo de caja libre, además de los términos económicos de cada concesión. El FCF
+    yield reportado como 0% no constituye una base fiable para proyectar valor intrínseco.
 
 
-    DDD recoge una cotización de **267,36 USD** y un consenso de objetivos de **324,22
-    USD**. También reporta un rango de objetivos observado de **240 a 392,27 USD**.
-    Estos valores proceden de los inputs y no se acompañan de fuente, fecha de consulta
-    ni composición del consenso; el consenso no equivale a una valoración independiente.
+    Para un operador aeroportuario concesionado, el análisis debería combinar:
 
 
-    El escenario de DDD, con fecha de análisis **19-11-2026** y horizonte **19-11-2027**,
-    usa los extremos de ese rango como anclas:
+    1. **Flujos de caja descontados por aeropuerto o concesión**, incorporando tráfico,
+    tarifas, vencimientos, obligaciones de inversión y costes operativos.
+
+    2. **Escenarios de tráfico y capex**, para medir sensibilidad a pasajeros, operaciones
+    aéreas, expansión de capacidad y mantenimiento.
+
+    3. **Múltiplos comparables**, como EV/EBITDA, con definiciones y fechas consistentes
+    entre operadores como [[CAAP]] y [[CAR]].
 
 
-    | Escenario | Objetivo a 19-11-2027 | Interpretación en el input |
+    Los múltiplos reportados son **EV/EBITDA de 10,31x** y **P/E de 16,06x**, pero
+    carecen de fuente y fecha y no permiten concluir si ASR está barata o cara. AOIF
+    considera **insuficiente** el margen de seguridad con los datos disponibles.
+
+
+    DDD aporta escenarios de referencia para el horizonte **2 de diciembre de 2027**,
+    no valoraciones intrínsecas independientes:
+
+
+    | Escenario | Precio objetivo | Base declarada |
 
     |---|---:|---|
 
-    | Bajista | 240 USD | Límite bajo del rango de objetivos observado; no es una
-    valoración independiente |
+    | Bajista | USD 265,00 | Extremo inferior observado del rango de objetivos de
+    analistas. |
 
-    | Alcista | 392,27 USD | Límite alto del rango observado; no es una valoración
-    independiente |
-
-
-    No se proporcionó un escenario central calculado con supuestos operativos. AOIF
-    califica el margen de seguridad como **insuficiente** y señala que no es posible
-    estimar un valor intrínseco de manera independiente con la información disponible.
+    | Alcista | USD 392,27 | Extremo superior observado del rango de objetivos de
+    analistas. |
 
 
-    Para una valoración propia sería necesario modelar, por aeropuerto, tráfico, ingresos
-    aeronáuticos y comerciales, tarifas, costos operativos, capex de mantenimiento
-    y expansión, impuestos, deuda y duración de las concesiones. La sensibilidad debería
-    concentrarse en crecimiento de pasajeros, ingresos por pasajero, márgenes, inversión
-    requerida, condiciones concesionales y tasa de descuento. Con los inputs actuales
-    no es posible cuantificar esos efectos con rigor.
+    Estos valores son anclas basadas en objetivos externos, no resultados de un modelo
+    financiero propio. El escenario base no fue especificado.
 
 
     ## 9. Preguntas Abiertas y Agenda de Investigación
 
 
-    1. ¿Cuáles son los términos, vencimientos, obligaciones de inversión, límites
-    tarifarios y mecanismos de renovación de cada concesión o contrato?
+    1. ¿Cuáles son los aeropuertos operados, su distribución geográfica y la contribución
+    de cada uno a ingresos y caja?
 
-    2. ¿Qué aeropuertos y geografías integran cada segmento, y cuál es la contribución
-    de cada uno a ingresos, EBITDA y FCF?
+    2. ¿Cuáles son los términos, vencimientos, obligaciones de inversión y mecanismos
+    tarifarios de cada concesión o arrendamiento?
 
-    3. ¿Cómo han evolucionado pasajeros, carga, tarifas e ingresos por pasajero en
-    cada aeropuerto? ¿Qué parte del crecimiento es volumen, tarifa, mezcla o efecto
-    cambiario?
+    3. ¿Qué muestran los datos primarios recientes de pasajeros, carga, tarifas y
+    movimientos por aeropuerto? ¿Cómo se comparan con períodos anteriores?
 
-    4. ¿Cuál es el capex de mantenimiento y expansión previsto, y qué retornos han
-    generado las inversiones recientes?
+    4. ¿Cuál es la mezcla de ingresos aeronáuticos y no aeronáuticos, y cómo varía
+    por aeropuerto?
 
-    5. ¿Cuáles son el flujo de caja operativo, el FCF calculado de manera consistente,
-    la deuda, la caja y el calendario de vencimientos?
+    5. ¿Cuál es la serie histórica de ingresos, margen operativo, flujo operativo,
+    capex y FCF? ¿Qué metodología y moneda sustentan las cifras reportadas?
 
-    6. ¿Cómo se reconcilian el FCF TTM de 515.730.000 reportado por DDD y el FCF yield
-    de cero reportado por AOIF? ¿Cuál es la moneda y la fecha exacta de cada cifra?
+    6. ¿Cómo se concilian el FCF TTM de 492,91 millones y el FCF yield reportado de
+    0%?
 
-    7. ¿Cuáles son el precio de referencia y la metodología detrás del PER, EV/EBITDA,
-    cotización y consenso de objetivos recogidos en los inputs?
+    7. ¿Cuál es la deuda neta, su calendario de vencimientos, coste y moneda? ¿Qué
+    restricciones financieras o concesionales aplican?
 
-    8. ¿Qué historial tienen la dirección y el consejo en asignación de capital, cumplimiento
-    de planes de inversión y remuneración ejecutiva?
+    8. ¿Qué capacidad adicional requiere el crecimiento del tráfico y cuál es el retorno
+    esperado del capex asociado?
 
-    9. ¿Qué medidas y costos existen para gestionar riesgos de emisiones, ruido, agua,
-    suelo y resiliencia operativa?
+    9. ¿Qué evidencia respalda las clasificaciones de moat estrecho y posición competitiva
+    de líder?
+
+    10. ¿Cuál es el historial de asignación de capital, remuneración, propiedad de
+    insiders y transacciones relacionadas?
+
+    11. ¿Qué impactos ambientales y riesgos asociados al uso de agua y suelo, emisiones,
+    resiliencia climática y operación aeroportuaria son materiales para ASR?
+
+    12. ¿Cuál es la fuente, fecha y metodología del precio, los múltiplos y el consenso
+    de objetivos de analistas?
 
 
-    **Estado de la tesis:** activa, pero provisional. DDD no identifica evidencia
-    nueva que demuestre deterioro del moat, destrucción de capital o final del crecimiento
-    estructural; tampoco aporta información suficiente para confirmar esos elementos
-    positivos. La categoría de oportunidad indicada en DDD es **quality at fair price**,
-    con valoración calificada como **justa**, aunque la falta de datos concesionales,
-    de caja y de valoración independiente limita la conclusión.'
+    Hasta resolver estas preguntas, la tesis debe considerarse activa pero provisional:
+    no se aportó evidencia nueva que demuestre pérdida del moat o destrucción de capital,
+    aunque tampoco hay información suficiente para validar de forma independiente
+    el crecimiento, la conversión a caja o el margen de seguridad.
+
+
+    ---
+
+
+    ## Related Companies
+
+
+    - **Same Sector**: [[CAAP|Corporación América Airports S.A.]], [[CAR|Avis Budget
+    Group, Inc.]], [[CAT|Caterpillar Inc.]], [[DAL|Delta Air Lines, Inc.]], [[DE|Deere
+    & Company]], [[EFX|Equifax Inc.]], [[FDX|FedEx Corporation]], [[GE|GE Aerospace]],
+    [[HON|Honeywell International Inc.]], [[JCI|Johnson Controls International plc]],
+    [[LMT|Lockheed Martin Corporation]], [[MMM|3M Company]], [[PAM|Pampa Energía S.A.]],
+    [[PBI|Pitney Bowes Inc.]], [[RTX|RTX Corporation]], [[SIEGY|Siemens Aktiengesellschaft]],
+    [[SNA|Snap-on Incorporated]], [[UNP|Union Pacific Corporation]]
+
+    - **Same Industry**: [[CAAP|Corporación América Airports S.A.]]'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": "MXN", "field_sources":
     {"analyst_consensus": ["stockanalysis.com"], "asset_type": ["yfinance"], "avg_dollar_volume_usd":
@@ -679,12 +689,12 @@ research_input_snapshot:
   revenue_growth: 12.69
   roic: 15.24
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    392.27, "low": 265.0, "mean": 331.87, "median": 331.87, "observed_at": "2026-12-02T06:56:48.285745-03:00",
-    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
-    "2026-12-02T06:56:48.285745-03:00", "observed_date": "2026-12-02", "target_price":
-    331.87, "url": "https://stockanalysis.com/stocks/asr/forecast/"}, {"as_of_date":
-    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T06:56:48.285745-03:00",
-    "observed_date": "2026-12-02", "target_price": 331.87125, "url": "https://finance.yahoo.com/quote/ASR/"}]},
+    360.0, "low": 265.0, "mean": 323.24, "median": 323.24, "observed_at": "2026-12-31T16:50:40.628407-03:00",
+    "sources": [{"as_of_date": "2026-12-31", "name": "stockanalysis", "observed_at":
+    "2026-12-31T16:50:40.628407-03:00", "observed_date": "2026-12-31", "target_price":
+    323.24, "url": "https://stockanalysis.com/stocks/asr/forecast/"}, {"as_of_date":
+    "2026-12-31", "name": "yfinance", "observed_at": "2026-12-31T16:50:40.628407-03:00",
+    "observed_date": "2026-12-31", "target_price": 323.24286, "url": "https://finance.yahoo.com/quote/ASR/"}]},
     "current_quote": {"as_of_date": "2026-11-30", "currency": "USD", "price": 271.32000732421875,
     "sources": [{"as_of_date": "2026-11-30", "name": "yfinance", "url": "https://finance.yahoo.com/quote/ASR/"}]}}'
   sector: Industrials
@@ -694,117 +704,112 @@ research_trigger:
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: 37c077d513a1e55452cb8f97ce33369b4709d2dcc72a956739363cae229dcf51
+    sha256: ba2091f4af5ade11fc0dd4c96323a652f7446b9aa82b5692ec46e900f3849791
   strategy_id: COMPOUNDER
   strategy_version: positive_fundamentals_v1
   trigger_type: monthly
-  triggered_at: '2026-12-02T06:57:17.640520-03:00'
-resumen_ejecutivo: ASR presenta un modelo de infraestructura aeroportuaria concesionada
-  que, en principio, puede ofrecer barreras de entrada y activos difíciles de replicar.
-  La evidencia financiera estructurada informa margen operativo TTM de 40.87%, crecimiento
-  de ingresos TTM de 12.69% y FCF TTM de 492.91 millones en la moneda financiera del
-  proveedor; estas cifras proceden de una sola fuente y no bastan para evaluar calidad
-  de caja, deuda o retornos sobre el capex. El consenso de analistas supera la cotización
-  disponible, pero no equivale a valor razonable independiente. La tesis merece seguimiento,
-  con convicción moderada-baja hasta verificar tráfico, concesiones, inversión, deuda
-  y gobierno corporativo.
+  triggered_at: '2026-12-31T16:51:05.195155-03:00'
+resumen_ejecutivo: 'ASR parece corresponder a un modelo de infraestructura aeroportuaria
+  con activos concesionados, potencialmente difícil de replicar. La evidencia disponible
+  es insuficiente para confirmar la evolución operativa, la calidad de la conversión
+  a caja, la deuda, los retornos de inversión o la valoración relativa. La cotización
+  observada y el consenso permiten construir referencias de escenarios, pero no validan
+  una tesis de infravaloración. Conclusión: oportunidad de calidad potencial, valoración
+  y error de mercado inciertos; se requiere diligencia primaria adicional.'
 risk_flags: []
 scenario_analysis:
-  as_of_date: '2026-12-02'
+  as_of_date: '2026-12-31'
   currency: USD
-  horizon_date: '2027-12-02'
+  horizon_date: '2027-12-31'
   scenarios:
   - falsifiers:
-    - Datos primarios que confirmen crecimiento sostenido de tráfico y conversión
-      a caja sin deterioro material de márgenes.
-    - Divulgación de concesiones e inversiones que reduzca sustancialmente la incertidumbre
-      sobre retornos.
-    - Evidencia de que el objetivo bajo observado quedó obsoleto o no corresponde
-      a la misma clase de valor cotizado.
+    - Estadísticas de tráfico y resultados publicados muestran crecimiento sostenido
+      y conversión a caja sin deterioro material.
+    - Divulgación verificable de concesiones y planes de inversión reduce la incertidumbre
+      sobre los retornos.
+    - El consenso observado cambia de forma material y documentada fuera de la referencia
+      empleada.
     id: BEAR
     key_assumptions:
-    - La demanda o la conversión de ingresos en caja decepciona frente a las expectativas
-      del mercado.
-    - El capex, las obligaciones concesionales o la incertidumbre regulatoria limitan
-      la generación de caja distribuible.
-    - El objetivo bajo observado sigue siendo una referencia pertinente para el horizonte,
-      aunque no se conoce su metodología.
-    rationale: Se usa el extremo inferior observado del rango de objetivos de analistas
-      como ancla conservadora, no como valoración independiente ni como predicción.
-      El escenario representa una reevaluación adversa compatible con el rango disponible;
-      los datos aportados no permiten cuantificar un objetivo fundamental por debajo
-      de ese ancla.
+    - La demanda o el crecimiento de tráfico no cumplen las expectativas incorporadas
+      en las referencias de analistas.
+    - La inversión requerida, la regulación o el riesgo macroeconómico presionan la
+      percepción de valor.
+    - El límite bajo del consenso observado sirve únicamente como ancla cuantitativa
+      disponible.
+    rationale: Se usa el límite bajo del consenso observado como ancla de un caso
+      bajista, no como valoración independiente. El precio objetivo es una referencia
+      de escenario, no una predicción garantizada; la evidencia disponible no permite
+      derivar una valoración fundamental propia.
     sources:
-    - as_of_date: '2026-12-02'
+    - as_of_date: '2026-12-31'
       name: stockanalysis
       url: https://stockanalysis.com/stocks/asr/forecast/
     - as_of_date: '2026-11-30'
       name: yfinance
       url: https://finance.yahoo.com/quote/ASR/
-    target_price: 265.0
+    target_price: 265
   - falsifiers:
-    - Desaceleración material del tráfico o deterioro persistente de márgenes y flujo
-      de caja.
-    - Capex obligatorio, cambios concesionales o riesgos regulatorios que reduzcan
-      los retornos esperados.
-    - Evidencia de que el extremo alto observado usa un horizonte, moneda o clase
-      de valor no comparable.
+    - Resultados publicados muestran deterioro persistente de tráfico, márgenes o
+      generación de caja.
+    - Se revela capex obligatorio o riesgo concesional que reduzca significativamente
+      la rentabilidad.
+    - El consenso observado se revisa a la baja o el precio no responde a evidencia
+      operativa favorable.
     id: BULL
     key_assumptions:
-    - El crecimiento de ingresos reportado se mantiene y se refleja en tráfico y generación
-      de caja.
-    - Los márgenes y la inversión requerida no se deterioran materialmente.
-    - El extremo superior observado del consenso continúa siendo una referencia comparable
-      para el valor cotizado.
-    rationale: Se usa el extremo superior observado del rango de objetivos de analistas
-      como ancla alcista, no como valoración independiente ni como precio garantizado.
-      Alcanzarlo requiere que la operación y la conversión a caja sostengan expectativas
-      favorables; la información suministrada no permite construir una valoración
-      fundamental independiente ni justificar un objetivo superior al rango observado.
+    - El tráfico y los ingresos se mantienen resilientes y los resultados confirman
+      una conversión adecuada a caja.
+    - La inversión y las obligaciones concesionales no reducen materialmente los retornos
+      percibidos.
+    - El límite alto del consenso observado sirve únicamente como ancla cuantitativa
+      disponible.
+    rationale: Se usa el límite alto del consenso observado como ancla de un caso
+      alcista, no como valoración independiente. El precio objetivo es una referencia
+      de escenario, no una predicción garantizada; la evidencia suministrada no justifica
+      un objetivo por encima de ese rango.
     sources:
-    - as_of_date: '2026-12-02'
+    - as_of_date: '2026-12-31'
       name: stockanalysis
       url: https://stockanalysis.com/stocks/asr/forecast/
     - as_of_date: '2026-11-30'
       name: yfinance
       url: https://finance.yahoo.com/quote/ASR/
-    target_price: 392.27
+    target_price: 360
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 59
+score_general: 57
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-12-02T06:56:48.285745-03:00'
+  calculado_at: '2026-12-31T16:50:40.628407-03:00'
   fuentes:
-    stockanalysis: 331.87
-    yfinance: 331.87125
-  mediana: 331.87
+    stockanalysis: 323.24
+    yfinance: 323.24286
+  mediana: 323.24
   n_fuentes: 2
-  promedio: 331.87
+  promedio: 323.24
   source_references:
-  - as_of_date: '2026-12-02'
+  - as_of_date: '2026-12-31'
     name: stockanalysis
-    observed_at: '2026-12-02T06:56:48.285745-03:00'
-    observed_date: '2026-12-02'
-    target_price: 331.87
+    observed_at: '2026-12-31T16:50:40.628407-03:00'
+    observed_date: '2026-12-31'
+    target_price: 323.24
     url: https://stockanalysis.com/stocks/asr/forecast/
-  - as_of_date: '2026-12-02'
+  - as_of_date: '2026-12-31'
     name: yfinance
-    observed_at: '2026-12-02T06:56:48.285745-03:00'
-    observed_date: '2026-12-02'
-    target_price: 331.87125
+    observed_at: '2026-12-31T16:50:40.628407-03:00'
+    observed_date: '2026-12-31'
+    target_price: 323.24286
     url: https://finance.yahoo.com/quote/ASR/
-  target_high: 392.27
+  target_high: 360.0
   target_low: 265.0
-tesis_inversion: La tesis depende de que los activos aeroportuarios concesionados
-  sostengan tráfico y generación de caja, y de que las inversiones necesarias produzcan
-  retornos adecuados sin deterioro regulatorio ni financiero. Las observaciones disponibles
-  respaldan márgenes operativos y crecimiento positivos, pero son insuficientes para
-  estimar valor intrínseco. La cotización inferior al consenso medio es una referencia,
-  no una prueba de infravaloración. La tesis se mantiene activa, con confianza limitada
-  y necesidad de diligencia adicional sobre contratos, tráfico, capex, deuda y asignación
-  de capital.
+tesis_inversion: 'La tesis potencial es que una cartera de infraestructura aeroportuaria
+  concesionada pueda sostener ventajas competitivas y generar caja a largo plazo.
+  Aun así, no se puede afirmar que el precio actual sea atractivo frente al valor
+  intrínseco: faltan datos primarios sobre concesiones, tráfico, capex, deuda y retornos.
+  El consenso observado ofrece referencias de mercado, no una validación independiente
+  de valor. La decisión debe permanecer condicionada a esa diligencia.'
 ticker: ASR
 version: '3.0'

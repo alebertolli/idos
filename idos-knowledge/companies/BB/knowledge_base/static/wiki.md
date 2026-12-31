@@ -1,170 +1,137 @@
 ## 1. Visión General de la Compañía
 
-BlackBerry Limited (BB) es una empresa de software y servicios enfocada en comunicaciones seguras, seguridad empresarial y software integrado. Sus actividades incluyen Secure Communications y QNX, según los análisis proporcionados. La compañía comercializa soluciones para empresas y organismos gubernamentales, además de software destinado a fabricantes de automóviles y otros sistemas integrados.
+BlackBerry Limited (BB) es una empresa tecnológica que desarrolla y comercializa software, servicios y propiedad intelectual. Sus actividades descritas en la información disponible abarcan dos áreas principales: comunicaciones seguras para empresas y gobiernos, y software integrado QNX utilizado en vehículos y otros sistemas.
 
-El modelo combina la venta de software, plataformas y servicios con la monetización de tecnología y propiedad intelectual. Los materiales recibidos no detallan la distribución geográfica de ingresos ni aportan información suficiente para caracterizar la exposición por región.
+El modelo combina ventas y servicios de software con posibles ingresos asociados a licencias y regalías de QNX. La información recibida no permite confirmar la distribución geográfica de los ingresos ni la mezcla actual entre segmentos.
 
-**Clasificación de inversión:** turnaround o transición operativa por validar. Esta clasificación no implica que la recuperación ya esté confirmada. La evidencia disponible tampoco permite clasificar a BB como compounder.
+**Base de evidencia:** inputs DDD y AOIF con fecha de corte indicada del **31 de diciembre de 2026**. No se proporcionaron informes regulatorios, resultados primarios ni enlaces a fuentes externas para corroborar las cifras o actualizar la descripción.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-### Actividades y drivers de ingresos
+### Drivers de ingresos identificados
 
-| Área | Productos o actividad mencionados | Clientes / driver de ingresos |
-|---|---|---|
-| Comunicaciones y seguridad | BlackBerry Dynamics, BlackBerry Workspaces, BBM Enterprise y BlackBerry SecuSUITE | Empresas y organismos gubernamentales; adopción, renovaciones y ampliaciones de contratos |
-| Software integrado | QNX | Fabricantes de automóviles y proveedores de sistemas integrados; demanda de software QNX en sistemas embebidos y automoción |
+- Adopción, renovaciones y ampliaciones de contratos de comunicaciones seguras y gestión de endpoints.
+- Implementación de QNX en vehículos y otros sistemas integrados, además de las regalías asociadas.
+- Comercialización de productos y soluciones como BlackBerry Dynamics, BlackBerry Workspaces, BBM Enterprise y BlackBerry SecuSUITE.
 
-La cadena de valor descrita comprende el desarrollo de software, plataformas criptográficas y propiedad intelectual, así como la integración y comercialización de soluciones directamente a clientes.
+### Posición competitiva y moat
 
-### Moat y competencia
+La posible diferenciación de BlackBerry se basa en su experiencia en seguridad, propiedad intelectual y presencia de QNX en sistemas integrados. Estas capacidades podrían contribuir a costes de cambio o a una posición especializada en ciertos clientes y aplicaciones. Sin embargo, los materiales disponibles no aportan evidencia suficiente sobre retención de clientes, renovaciones, cuota de mercado, ventajas de costes o poder de fijación de precios.
 
-El análisis disponible identifica posibles ventajas derivadas de la seguridad, la reputación en entornos regulados, la propiedad intelectual y la integración de QNX en sistemas embebidos. Sin embargo, califica la amplitud del moat como **estrecha** y la posición competitiva como **retadora**. Estas características sugieren ventajas potenciales, pero no prueban que sean duraderas ni que produzcan retornos superiores de manera sostenida.
+La evaluación AOIF clasifica el moat como **estrecho** y la posición competitiva como **retador**. Los mercados descritos evolucionan con rapidez y presentan competencia de empresas especializadas y de gran escala. [[AAPL]], [[ACN]], [[ADBE]] y [[CRM]] son referencias de compañías del mismo universo sectorial facilitado; su inclusión no implica que todas compitan directamente en cada producto de BlackBerry.
 
-La empresa compite en mercados tecnológicos dinámicos, expuestos a proveedores de ciberseguridad, grandes plataformas de software y alternativas de software integrado. Entre compañías del mismo sector o con exposición tecnológica relacionada figuran [[ACN]], [[CRM]], [[ADBE]], [[AAPL]] y [[ARM]]. La información disponible no presenta una comparación cuantitativa de productos, cuota de mercado o precios frente a estos actores; no deben interpretarse como una lista exhaustiva de competidores directos.
+**Evaluación provisional:** la especialización puede ser valiosa, pero la amplitud y durabilidad de la ventaja competitiva no están verificadas.
 
 ## 3. Perfil Financiero
 
-Las cifras siguientes proceden de los análisis proporcionados y no incluyen, en el material recibido, referencias completas a estados financieros primarios, períodos comparables o metodología de cálculo. Por ello, deben tratarse como datos reportados por esos análisis, no como una serie verificada de manera independiente.
+Las entradas contienen cifras financieras y de mercado, pero no incluyen estados financieros primarios ni una metodología verificable. Por ello, se conservan como **observaciones proporcionadas**, no como datos confirmados.
 
-| Métrica | Valor reportado | Observaciones |
+| Métrica u observación | Valor proporcionado | Fecha / limitación |
 |---|---:|---|
-| Crecimiento de ingresos | 14,42% | Período y base de cálculo no especificados en el material |
-| Margen operativo | 16,03% | Período y definición no especificados |
-| ROIC | 13,15% | Período y metodología no especificados |
-| FCF TTM | USD 92,1 millones | Observación atribuida a stockanalysis.com; no se aporta fecha de observación ni conciliación con estados financieros |
-| FCF yield | 0% | Métrica reportada por AOIF; no se aportan precio, fecha ni metodología para reconciliarla con el FCF TTM indicado |
-| PER | 79,21 | Fecha de referencia y metodología no especificadas |
-| EV/EBITDA | 50,32 | Fecha de referencia y metodología no especificadas |
+| Flujo de caja libre TTM | USD 92,1 millones | Mencionado en DDD; falta fuente primaria, definición y período exacto |
+| Precio observado | USD 14,2865 | DDD, corte al 31-12-2026; no se proporcionó fuente |
+| Consenso observado de objetivos | USD 11,50 | DDD; rango y metodología no verificables |
+| Rango de objetivos observado | USD 8–15 | DDD; no equivale a una valoración independiente |
+| PER | 103,16 | AOIF; fecha, metodología y consistencia no verificables |
+| EV/EBITDA | 61,89 | AOIF; fecha, metodología y consistencia no verificables |
+| FCF yield | 0 | AOIF; no verificable y no reconciliado con el FCF TTM indicado en DDD |
 
-AOIF caracteriza la tendencia financiera como **estable**, pero señala que no dispone de cifras suficientes de flujo de caja operativo, capex y FCF para verificar la conversión de beneficios en caja. DDD califica la salud financiera como **adecuada**, basándose, entre otros elementos, en el FCF TTM mencionado; esa calificación no sustituye un análisis de liquidez y deuda.
+AOIF señala que no hay series históricas de ingresos, flujo de caja operativo, inversión de capital, FCF o beneficio operativo comparables para evaluar tendencias, conversión de caja o ROIC. Por tanto, no puede establecerse la calidad del crecimiento, la rentabilidad sobre el capital ni la estructura de capital con rigor a partir de estos inputs.
 
-| Aspecto de balance | Estado de la evidencia |
-|---|---|
-| Deuda bruta y neta | No proporcionadas |
-| Vencimientos | No proporcionados |
-| Liquidez disponible | No detallada |
-| Restricciones financieras | No detalladas |
-| Tendencia comparable de ingresos, márgenes y FCF | Pendiente de verificar con documentación primaria |
-
-Las métricas de valoración reportadas por AOIF no bastan para estimar valor intrínseco ni para evaluar la estructura de capital sin conocer sus fechas, definiciones y componentes.
+**Lectura provisional:** DDD califica la salud financiera como adecuada basándose, entre otros elementos, en el FCF TTM indicado. AOIF considera que la tendencia y la conversión de FCF no son determinables con la información disponible. Esta diferencia debe resolverse con divulgaciones primarias.
 
 ## 4. Management y Gobierno Corporativo
 
-La evidencia recibida no incluye nombres o trayectoria del equipo directivo, composición del consejo, remuneración, propiedad accionaria de insiders, compras o ventas de acciones, ni resultados de votaciones de accionistas.
+La información disponible no identifica datos verificables sobre el equipo directivo, el historial de decisiones de asignación de capital, la remuneración, la propiedad accionarial de insiders ni la composición del consejo.
 
-Las evaluaciones disponibles son:
+- **Calidad de gestión:** evaluación provisional regular en DDD y AOIF, por insuficiencia de evidencia.
+- **Asignación de capital:** AOIF la califica como neutral, pero no aporta un historial que permita comprobar esa valoración.
+- **Alineación de insiders:** AOIF la califica como débil; no se proporcionan cifras de propiedad ni transacciones que permitan verificarlo.
+- **Consejo de administración:** composición, independencia y competencias no documentadas en los inputs.
 
-- **Calidad del management:** regular.
-- **Asignación de capital:** neutral en AOIF; DDD considera que no hay datos verificables suficientes para evaluarla.
-- **Alineamiento de insiders:** débil según AOIF, sin métricas o documentación de respaldo en el material.
-- **Gobierno corporativo y composición del consejo:** no evaluables con la información disponible.
-
-Estas calificaciones deben considerarse provisionales hasta contrastarlas con documentos corporativos y regulatorios primarios.
+Estas calificaciones deben tratarse como evaluaciones preliminares, no como hechos confirmados.
 
 ## 5. Tesis de Inversión
 
-**Tesis:** BB puede ser una oportunidad de transición si logra sostener el crecimiento de sus negocios de comunicaciones seguras y software integrado, renovar o ampliar contratos y convertir ese crecimiento en flujo de caja recurrente. La tesis continúa sin validar como compounder.
+La tesis de inversión depende de que BlackBerry convierta su especialización en comunicaciones seguras y software integrado en crecimiento sostenible y generación recurrente de caja.
 
-### Elementos favorables reportados
+**Elementos potencialmente favorables:**
 
-1. **Exposición a mercados con requisitos especializados.** Los productos de comunicaciones seguras se dirigen a empresas y organismos gubernamentales que pueden requerir controles de seguridad y gestión específicos.
-2. **Opción de crecimiento en software integrado.** La demanda de QNX en sistemas embebidos y automoción se identifica como un driver potencial de ingresos.
-3. **Indicadores financieros favorables, aún por verificar.** AOIF reporta crecimiento de ingresos de 14,42%, margen operativo de 16,03% y ROIC de 13,15%. El material no especifica períodos, métodos ni fuentes primarias suficientes para confirmar su comparabilidad.
-4. **FCF TTM positivo en una observación seleccionada.** DDD cita un FCF TTM de USD 92,1 millones atribuido a stockanalysis.com. La cifra requiere reconciliación con estados financieros primarios y con la métrica de FCF yield de AOIF, reportada como 0%.
-5. **Valoración no necesariamente exigente frente al consenso observado, pero sin conclusión independiente.** DDD señala que la cotización observada de USD 10,04 al 1 de diciembre de 2026 se encontraba aproximadamente alineada con la media del consenso disponible al 2 de diciembre de 2026. El consenso no constituye una valoración independiente ni confirma el valor intrínseco.
+- Las comunicaciones seguras para empresas y gobiernos podrían atender necesidades especializadas de protección de información y gestión de dispositivos.
+- QNX podría beneficiarse de una mayor integración de software en vehículos y otros sistemas, si se traducen en nuevas implementaciones y regalías.
+- El FCF TTM de USD 92,1 millones indicado en DDD es una señal favorable para el período observado, aunque no está respaldado por estados financieros primarios en los materiales recibidos.
+- El valor opcional de QNX podría estar subestimado si aumentan su adopción y monetización; esta posibilidad es una **hipótesis**, no un resultado confirmado.
 
-**Estado de la tesis:** activa según DDD, sin flags de invalidación identificados en el material recibido. Esto no equivale a demostrar que la tesis esté confirmada: faltan datos primarios sobre crecimiento, márgenes, caja, deuda y desempeño por segmento.
+DDD clasifica la oportunidad como **quality at fair price**, pero también señala que no hay evidencia suficiente para describir a BlackBerry como compounder o compounder castigado. La valoración se considera **justa** en esa evaluación, con una conclusión explícitamente incierta sobre el posible error de valoración.
 
 ## 6. Riesgos y Contra-Tesis
 
-### Caso bajista
+### Riesgos principales
 
-BB podría no sostener el crecimiento previsto, no convertir ventas en caja recurrente o enfrentar presión competitiva que reduzca la retención, los precios o la participación de sus productos. En ese escenario, la exposición a comunicaciones seguras y QNX no sería suficiente para justificar la valoración observada.
+| Riesgo | Evaluación proporcionada | Evidencia pendiente |
+|---|---|---|
+| El crecimiento TTM no se mantiene o no se convierte en caja recurrente | Impacto alto; probabilidad media | Series comparables de ingresos, márgenes y FCF |
+| Competencia, alternativas internas o cambio tecnológico reducen la diferenciación de comunicaciones seguras o QNX | Impacto alto; probabilidad media | Retención de clientes, cuota, precios y evolución de contratos |
+| Adopción de QNX inferior a lo esperado o cambios en programas de fabricantes | Impacto alto; probabilidad media en AOIF | Datos de despliegues, programas y regalías |
+| Presión competitiva o pérdida de clientes en comunicaciones seguras | Impacto alto; probabilidad media en AOIF | Renovaciones, ampliaciones y concentración de clientes |
 
-| Riesgo | Probabilidad reportada | Impacto reportado | Implicación |
-|---|---|---|---|
-| Crecimiento no sostenible o baja conversión de ingresos en caja recurrente | Media; AOIF también lo señala como riesgo de impacto alto y probabilidad media | Alto | Debilitaría la tesis de transición y la capacidad de financiar inversiones o generar valor |
-| Presión competitiva o sustitución de productos | Media en DDD; alta en AOIF para la presión competitiva | Alto | Podría reducir retención, precios, ampliaciones de contratos o participación |
-| Falta de evidencia primaria suficiente | No cuantificada | Alto para la evaluación | Impide validar tendencias, deuda, liquidez y calidad de los resultados |
-| Riesgos de gobierno, ciberseguridad, litigios y proveedores | No cuantificados | No evaluable | Los datos disponibles no permiten medir estos factores |
+### Contra-tesis
 
-### Triggers de falsación o revisión negativa
+El crecimiento observado podría ser puntual, no orgánico o no recurrente. QNX y las comunicaciones seguras podrían afrontar competencia, alternativas desarrolladas por clientes o cambios tecnológicos que limiten su diferenciación. Además, las cifras de valoración disponibles no están suficientemente documentadas para concluir que la acción ofrezca un margen de seguridad.
 
-La tesis debería revisarse si la evidencia primaria muestra, de manera sostenida:
+### Triggers de falsación de la tesis
 
-- desaceleración o contracción de ingresos en Secure Communications o QNX;
-- deterioro de márgenes o ROIC;
-- ausencia de conversión de resultados en flujo de caja operativo y FCF;
-- pérdida de clientes, renovaciones o ampliaciones relevantes;
-- presión de precios o sustitución que afecte la retención;
-- deterioro material de liquidez, aumento de deuda o restricciones financieras.
-
-No se aportan umbrales cuantitativos ni series históricas para definir estos triggers con mayor precisión.
+- Divulgaciones primarias que muestren deterioro sostenido de ingresos, márgenes o conversión de caja.
+- Evidencia de pérdida de contratos, bajas renovaciones o falta de ampliación de soluciones de comunicaciones seguras.
+- Menor adopción de QNX, cancelaciones o cambios en programas de fabricantes que afecten su potencial de regalías.
+- Confirmación de que el FCF TTM indicado no es recurrente o no es comparable con períodos anteriores.
 
 ## 7. Catalizadores y Timeline
 
-Las probabilidades son estimaciones reportadas por DDD, no frecuencias observadas ni resultados garantizados. No se proporcionan fechas concretas de anuncio para los eventos descritos.
+Las probabilidades siguientes son las proporcionadas por DDD al **31 de diciembre de 2026**. No se especifican fechas concretas de anuncios o eventos; el horizonte se describe como medio.
 
-| Horizonte / fecha esperada | Evento | Probabilidad reportada | Impacto potencial | Estado de la evidencia |
-|---|---|---:|---|---|
-| Medio plazo; fecha no especificada | Resultados y divulgaciones primarias que confirmen crecimiento sostenido, margen y conversión en caja | 35% | Alto | Catalizador identificado por DDD; requiere publicaciones verificables |
-| Medio plazo; fecha no especificada | Renovaciones o ampliaciones verificables de contratos gubernamentales de BlackBerry Dynamics | 20% | Alto | DDD señala que no recibió evidencia primaria que confirme o descarte el evento |
-| Fecha no especificada | Firma de contrato multi-año con una agencia gubernamental de EE. UU. para BlackBerry Dynamics | 20% actual, frente a 30% anterior | Potencialmente alto; no cuantificado | No verificado según DDD |
-| Fecha no especificada | Ampliación de licencia de QNX con un OEM automotriz líder | 20% actual, frente a 25% anterior | Potencialmente alto; no cuantificado | No verificada según DDD |
+| Catalizador | Horizonte indicado | Impacto potencial | Probabilidad proporcionada | Estado y evidencia necesaria |
+|---|---|---|---:|---|
+| Resultados y divulgaciones primarias que confirmen crecimiento sostenido, márgenes y conversión en caja | Medio | Alto | 35% | Vigente; requiere resultados comparables y verificables |
+| Renovaciones o ampliaciones verificables de contratos gubernamentales de BlackBerry Dynamics | Medio | Alto | 20% | Vigente; DDD indica que no se aportó evidencia primaria nueva |
 
-Los resultados primarios son el catalizador más útil para determinar si la transición progresa: deberían permitir evaluar ingresos, márgenes, caja y desempeño por área. Los contratos específicos deben mantenerse como eventos no confirmados mientras no exista evidencia primaria.
+El catalizador financiero también podría ayudar a determinar si la posible discrepancia entre precio y objetivos observados refleja una oportunidad o si el consenso no está respaldado por los fundamentales.
 
 ## 8. Marco de Valoración
 
-### Estado de la valoración
+No es posible estimar un valor intrínseco con rigor a partir de los inputs disponibles. Faltan series financieras, fechas verificables y detalles metodológicos para validar las métricas proporcionadas.
 
-- **Opinión de DDD:** “justo”.
-- **Conclusión sobre error de valoración:** incierta.
-- **Margen de seguridad:** insuficiente según AOIF.
-- **Valor intrínseco independiente:** no estimable con la información disponible.
-- **Precio observado citado:** USD 10,04 al 1 de diciembre de 2026, según DDD.
-- **Consenso:** descrito como aproximadamente alineado con la cotización; no es una valoración independiente.
+**Anclas disponibles, no valoraciones independientes:**
 
-DDD proporciona escenarios de consenso a doce meses, con horizonte al 2 de diciembre de 2027. Se presentan como anclas observadas del consenso, no como precios objetivo propios ni garantizados.
+- Precio observado en DDD: **USD 14,2865** al 31-12-2026.
+- Objetivo de consenso observado: **USD 11,50**, con rango de **USD 8–15**; fuente y metodología no incluidas.
+- Escenarios DDD a 31-12-2027:
+  - **Bajista: USD 8**, anclado al límite inferior del rango de objetivos observado.
+  - **Alcista: USD 15**, anclado al límite superior del rango observado.
+- AOIF informa **PER 103,16**, **EV/EBITDA 61,89** y **FCF yield 0**, pero indica que no se pueden verificar fecha, metodología o consistencia. El FCF yield proporcionado tampoco se reconcilia en los materiales con el FCF TTM indicado por DDD.
 
-| Escenario | Precio de referencia | Interpretación reportada |
-|---|---:|---|
-| Bajista (bear) | USD 6,60 | Límite bajo observado del consenso; representa un desenlace adverso |
-| Alcista (bull) | USD 13,00 | Límite alto observado del consenso; no constituye una valoración propia |
+Los escenarios de USD 8 y USD 15 no deben interpretarse como valores fundamentales calculados: DDD aclara que utilizan extremos de objetivos observados como anclas. AOIF califica el margen de seguridad como **insuficiente** y el valor intrínseco como **no determinable**.
 
-### Metodología adecuada para profundizar
-
-Una valoración independiente requeriría, como mínimo:
-
-1. Construir proyecciones por área para Secure Communications y QNX, con supuestos explícitos de crecimiento, retención, renovaciones, márgenes y necesidades de inversión.
-2. Contrastar las proyecciones con ingresos, márgenes y flujo de caja históricos verificados en documentos primarios.
-3. Estimar flujo de caja libre normalizado y emplear un modelo de flujo de caja descontado, con sensibilidades sobre crecimiento, márgenes, conversión de caja y tasa de descuento.
-4. Revisar deuda, liquidez, obligaciones y posibles partidas no operativas para llegar a un valor del capital.
-5. Usar múltiplos comparables como contraste, no como sustituto del análisis fundamental, y verificar períodos y definiciones de PER, EV/EBITDA y FCF yield.
-
-No se pueden cuantificar sensibilidades fiables con los datos proporcionados. Los múltiplos reportados por AOIF (PER 79,21 y EV/EBITDA 50,32) requieren fecha y metodología antes de poder interpretarse.
+**Sensibilidades que deben analizarse cuando haya datos primarios:** crecimiento y margen de cada negocio, conversión de FCF, persistencia de regalías de QNX, renovaciones y ampliaciones contractuales, y tasa de descuento. Hasta entonces, la conclusión de valoración debe permanecer **incierta**.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Qué muestran los estados financieros y presentaciones regulatorias primarias más recientes sobre ingresos, márgenes, crecimiento por segmento y conversión en caja?
-2. ¿Cómo se reconcilia el FCF TTM de USD 92,1 millones citado por DDD con el FCF yield de 0% reportado por AOIF? ¿Coinciden período, definición y fecha de referencia?
-3. ¿Cuál es la deuda bruta y neta, el calendario de vencimientos, la liquidez disponible y cualquier restricción financiera?
-4. ¿Qué proporción de ingresos corresponde a Secure Communications, QNX y otras actividades, y cómo ha evolucionado cada área?
-5. ¿Qué datos de renovaciones, retención, duración de contratos y ampliaciones respaldan la demanda de BlackBerry Dynamics y productos relacionados?
-6. ¿Existe evidencia primaria de un contrato multi-año con una agencia gubernamental de EE. UU. o de una ampliación de licencia de QNX con un OEM automotriz líder?
-7. ¿Cómo se calculan las métricas de crecimiento de ingresos, margen operativo y ROIC reportadas por AOIF? ¿Qué períodos y bases de comparación utilizan?
-8. ¿Qué información pública permite evaluar la remuneración, la asignación de capital, la propiedad de insiders, las transacciones de acciones y la composición del consejo?
-9. ¿Qué evidencia existe sobre competencia, sustitución, precios y retención de clientes en comunicaciones seguras y software integrado?
-10. ¿Cuáles son los riesgos materiales relacionados con privacidad, ciberseguridad, seguridad de producto, litigios, auditorías de proveedores y cadena de suministro? Los materiales recibidos no aportan datos específicos para evaluarlos.
-11. ¿Qué supuestos y componentes se utilizaron para calcular PER, EV/EBITDA y FCF yield, y son comparables con las cifras financieras reportadas?
-12. ¿Qué condiciones cuantitativas definirían el éxito o el fracaso de la transición en crecimiento, margen, ROIC y FCF?
+1. ¿Qué muestran los informes regulatorios y resultados primarios más recientes sobre ingresos, márgenes, caja, deuda y evolución por segmento?
+2. ¿El crecimiento TTM observado es orgánico y recurrente, y puede atribuirse a QNX, Secure Communications u otros factores puntuales?
+3. ¿Cuál es la evolución histórica comparable de ingresos, beneficio operativo, flujo de caja operativo, inversión de capital y FCF?
+4. ¿Qué evidencia existe de renovaciones, ampliaciones y retención de contratos gubernamentales de BlackBerry Dynamics?
+5. ¿Cómo evolucionan las implementaciones de QNX, las regalías asociadas y la exposición a cambios en programas de fabricantes?
+6. ¿Qué métricas verificables respaldan la diferenciación, los costes de cambio y la posición competitiva de cada área?
+7. ¿Cuál es la fecha, fuente y metodología de los valores de PER, EV/EBITDA, FCF yield, precio y consenso de objetivos proporcionados?
+8. ¿Cómo se reconcilia el FCF TTM de USD 92,1 millones indicado por DDD con el FCF yield de 0 informado por AOIF?
+9. ¿Qué historial verificable existe sobre asignación de capital, remuneración ejecutiva, propiedad de insiders y composición del consejo?
+10. ¿Hay datos suficientes sobre privacidad, ciberseguridad, emisiones, proveedores, auditorías o controversias para evaluar riesgos ESG y de cadena de suministro?
 
-**Fuentes y alcance:** Síntesis de los outputs DDD y AOIF incluidos en el material de investigación. DDD cita una observación de stockanalysis.com para el FCF TTM, pero no se proporcionó un enlace ni la fecha de esa observación. No se añadieron fuentes externas ni se verificaron aquí los datos contra documentos primarios.
+**Agenda prioritaria:** obtener divulgaciones financieras primarias y series comparables; verificar los datos de valoración; y recopilar evidencia de renovaciones, adopción de QNX y conversión de caja antes de elevar la confianza en la tesis.
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[AAPL|Apple Inc.]], [[ACN|Accenture plc]], [[ADBE|Adobe Inc.]], [[ADI|Analog Devices, Inc.]], [[ADP|Automatic Data Processing, Inc.]], [[ALAB|Astera Labs, Inc.]], [[AMAT|Applied Materials, Inc.]], [[AMD|Advanced Micro Devices, Inc.]], [[ARM|Arm Holdings plc]], [[ASML|ASML Holding N.V.]], [[AVGO|Broadcom Inc.]], [[CLS|Celestica Inc.]], [[CRM|Salesforce, Inc.]], [[CRWD|CrowdStrike Holdings, Inc.]], [[CSCO|Cisco Systems, Inc.]], [[DOCU|DocuSign, Inc.]], [[GRMN|Garmin Ltd.]], [[HPQ|HP Inc.]], [[MSFT|Microsoft Corporation]], [[MSI|Motorola Solutions, Inc.]], [[NVDA|NVIDIA Corporation]], [[PANW|Palo Alto Networks, Inc.]], [[SNOW|Snowflake Inc.]], [[SONY|Sony Group Corporation]], [[SWKS|Skyworks Solutions, Inc.]], [[TSM|Taiwan Semiconductor Manufacturing Company Limited]], [[TWLO|Twilio Inc.]], [[TXN|Texas Instruments Incorporated]], [[VRSN|VeriSign, Inc.]], [[XYZ|Block, Inc.]]
-- **Same Industry**: [[CRWD|CrowdStrike Holdings, Inc.]], [[MSFT|Microsoft Corporation]], [[PANW|Palo Alto Networks, Inc.]], [[TWLO|Twilio Inc.]], [[VRSN|VeriSign, Inc.]], [[XYZ|Block, Inc.]]
+- **Same Sector**: [[AAPL|Apple Inc.]], [[ACN|Accenture plc]], [[ADBE|Adobe Inc.]], [[ADI|Analog Devices, Inc.]], [[ADP|Automatic Data Processing, Inc.]], [[ALAB|Astera Labs, Inc.]], [[AMAT|Applied Materials, Inc.]], [[AMD|Advanced Micro Devices, Inc.]], [[ARM|Arm Holdings plc]], [[ASML|ASML Holding N.V.]], [[AVGO|Broadcom Inc.]], [[CLS|Celestica Inc.]], [[CRM|Salesforce, Inc.]], [[CRWD|CrowdStrike Holdings, Inc.]], [[CSCO|Cisco Systems, Inc.]], [[DOCU|DocuSign, Inc.]], [[GRMN|Garmin Ltd.]], [[HPQ|HP Inc.]], [[MSFT|Microsoft Corporation]], [[MSI|Motorola Solutions, Inc.]], [[NVDA|NVIDIA Corporation]], [[PAGS|PagSeguro Digital Ltd.]], [[PANW|Palo Alto Networks, Inc.]], [[SNOW|Snowflake Inc.]], [[SONY|Sony Group Corporation]], [[SWKS|Skyworks Solutions, Inc.]], [[TSM|Taiwan Semiconductor Manufacturing Company Limited]], [[TWLO|Twilio Inc.]], [[TXN|Texas Instruments Incorporated]], [[VRSN|VeriSign, Inc.]], [[XYZ|Block, Inc.]]
+- **Same Industry**: [[CRWD|CrowdStrike Holdings, Inc.]], [[MSFT|Microsoft Corporation]], [[PAGS|PagSeguro Digital Ltd.]], [[PANW|Palo Alto Networks, Inc.]], [[TWLO|Twilio Inc.]], [[VRSN|VeriSign, Inc.]], [[XYZ|Block, Inc.]]

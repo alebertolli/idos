@@ -60,144 +60,148 @@ hypotheses:
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El tráfico de pasajeros de los 12 meses terminados el 2027-06-30 crece
-      menos de 3% frente a los 12 meses anteriores.
+  - condition: El tráfico consolidado de 2027 crece menos de 3% frente a 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El tráfico acumulado de 12 meses registra una contracción interanual
-      en dos publicaciones mensuales consecutivas antes de la fecha objetivo.
+  - condition: La empresa cambia la definición o el perímetro de reporte y no publica
+      una conciliación que permita comparar ambos años.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El tráfico de pasajeros de los 12 meses terminados el 2027-06-30 crece menos de
-    3% frente a los 12 meses anteriores.
-  - El tráfico acumulado de 12 meses registra una contracción interanual en dos publicaciones
-    mensuales consecutivas antes de la fecha objetivo.
-  horizon: medio
+  - El tráfico consolidado de 2027 crece menos de 3% frente a 2026.
+  - La empresa cambia la definición o el perímetro de reporte y no publica una conciliación
+    que permita comparar ambos años.
+  horizon: corto
   id: H1-OPP-20261023-017
   opportunity_id: OPP-20261023-017
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-06-30'
+    deadline: '2028-03-31'
     expected: 3.0
     met: null
-    metric: Crecimiento interanual del tráfico de pasajeros acumulado en 12 meses
-    prediction: Al 2027-06-30, el tráfico acumulado de pasajeros de los 12 meses anteriores
-      será al menos 3% superior al de los 12 meses precedentes, calculado con la misma
-      cobertura de aeropuertos y metodología.
+    metric: Crecimiento interanual del tráfico consolidado de pasajeros en 2027 frente
+      a 2026
+    prediction: El número de pasajeros reportado para el año calendario 2027 será
+      al menos 3% superior al de 2026, comparando la misma definición de tráfico consolidado.
     unit: porcentaje mínimo
   priority: critical
   probability: 0.5
-  rationale: La tesis atribuye valor a la resiliencia de los activos aeroportuarios,
-    pero la información disponible no permite confirmar la tendencia reciente. El
-    tráfico mensual publicado por ASUR permite comprobar directamente si esa resiliencia
-    se traduce en crecimiento.
-  review_trigger: Dejar de creerla si los datos mensuales oficiales muestran una caída
-    interanual del tráfico acumulado de 12 meses en dos publicaciones consecutivas,
-    o si al 2027-06-30 el crecimiento es inferior a 3%.
+  rationale: Una cartera de aeropuertos concesionados puede beneficiarse de la demanda
+    de viajes y de la limitada disponibilidad de infraestructura alternativa. Sin
+    embargo, la información proporcionada no incluye series de tráfico ni permite
+    verificar esta ventaja; la hipótesis debe contrastarse con los reportes operativos
+    de ASR.
+  review_trigger: Dejar de creerla si el reporte anual u operativo de 2027, publicado
+    a más tardar el 2028-03-31, muestra crecimiento inferior a 3% en una base comparable.
   secondary_hypotheses: []
-  statement: El tráfico de pasajeros de ASUR mantendrá crecimiento positivo, señal
-    de que la demanda de sus aeropuertos concesionados sigue sosteniendo el negocio.
+  statement: El tráfico de pasajeros consolidado de ASR crecerá en 2027, señal de
+    que la demanda de sus aeropuertos seguirá expandiéndose pese a posibles episodios
+    de debilidad turística.
   status: ACTIVE
   ticker: ASR
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El margen EBITDA consolidado del semestre terminado el 2027-06-30 es
-      inferior a 60%.
+  - condition: El margen EBITDA de 2027 cae más de 2 puntos porcentuales frente a
+      2026 en una base comparable.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía reporta que un cambio de definición o perímetro impide
-      comparar el margen sin una conciliación verificable.
+  - condition: La compañía no proporciona datos suficientes para calcular el margen
+      de ambos años con una definición consistente.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen EBITDA consolidado del semestre terminado el 2027-06-30 es inferior
-    a 60%.
-  - La compañía reporta que un cambio de definición o perímetro impide comparar el
-    margen sin una conciliación verificable.
-  horizon: medio
+  - El margen EBITDA de 2027 cae más de 2 puntos porcentuales frente a 2026 en una
+    base comparable.
+  - La compañía no proporciona datos suficientes para calcular el margen de ambos
+    años con una definición consistente.
+  horizon: corto
   id: H2-OPP-20261023-017
   opportunity_id: OPP-20261023-017
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-06-30'
-    expected: 60.0
+    deadline: '2028-03-31'
+    expected: -2.0
     met: null
-    metric: Margen EBITDA consolidado semestral
-    prediction: En los estados financieros correspondientes al semestre terminado
-      el 2027-06-30, el margen EBITDA consolidado será de al menos 60%, calculado
-      como EBITDA dividido por ingresos y usando definiciones consistentes con las
-      de ASUR.
-    unit: porcentaje mínimo
+    metric: Variación del margen EBITDA consolidado de 2027 frente a 2026
+    prediction: El margen EBITDA consolidado de 2027, calculado con la definición
+      reportada por ASR y de forma comparable, no será más de 2 puntos porcentuales
+      inferior al margen de 2026.
+    unit: puntos porcentuales como caída máxima
   priority: critical
   probability: 0.5
-  rationale: La información disponible respalda márgenes operativos positivos, pero
-    no basta para establecer su nivel futuro ni para determinar el impacto del capex.
-    Un margen EBITDA consolidado permite comprobar si la generación operativa soporta
-    esas exigencias.
-  review_trigger: Dejar de creerla si los estados financieros semestrales publicados
-    para el período terminado el 2027-06-30 muestran un margen EBITDA inferior a 60%,
-    una vez conciliados cambios de definición y perímetro.
+  rationale: La capacidad de convertir el uso de infraestructura concesionada en ingresos
+    y caja podría sostener márgenes operativos. En sentido contrario, regulación,
+    costos, inversión obligatoria y mezcla de ingresos podrían erosionarlos. No se
+    proporcionaron estados financieros ni datos que permitan validar el nivel actual
+    de rentabilidad.
+  review_trigger: Dejar de creerla si los estados financieros o el reporte anual de
+    2027, disponibles a más tardar el 2028-03-31, muestran una caída superior a 2
+    puntos porcentuales frente a 2026.
   secondary_hypotheses:
   - H1-OPP-20261023-017
-  statement: ASUR conservará una rentabilidad operativa elevada pese a las necesidades
-    de inversión y los costos de operar sus concesiones.
+  statement: ASR conservará una rentabilidad operativa consolidada resiliente en 2027,
+    aun si el crecimiento del tráfico es moderado.
   status: ACTIVE
   ticker: ASR
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total de ASUR menos el rendimiento total del S&P/BMV
-      IPC entre las fechas indicadas es inferior a 5 puntos porcentuales.
+  - condition: El rendimiento total de ASR en dólares queda por debajo del rendimiento
+      del MSCI Emerging Markets o lo supera por menos de 10 puntos porcentuales en
+      el periodo definido.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La serie de precios o dividendos no permite calcular un rendimiento
-      total comparable y verificable para ambas inversiones.
+  - condition: No es posible construir una serie comparable de rendimiento total,
+      ajustada por dividendos y eventos corporativos.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total de ASUR menos el rendimiento total del S&P/BMV IPC entre
-    las fechas indicadas es inferior a 5 puntos porcentuales.
-  - La serie de precios o dividendos no permite calcular un rendimiento total comparable
-    y verificable para ambas inversiones.
+  - El rendimiento total de ASR en dólares queda por debajo del rendimiento del MSCI
+    Emerging Markets o lo supera por menos de 10 puntos porcentuales en el periodo
+    definido.
+  - No es posible construir una serie comparable de rendimiento total, ajustada por
+    dividendos y eventos corporativos.
   horizon: medio
   id: H3-OPP-20261023-017
   opportunity_id: OPP-20261023-017
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
-    expected: 5.0
+    deadline: '2028-12-31'
+    expected: 10.0
     met: null
-    metric: Rendimiento total de ASUR menos rendimiento total del S&P/BMV IPC
-    prediction: Entre el 2026-12-02 y el 2027-12-02, el rendimiento total de la acción
-      de ASUR, incluidos dividendos, superará en al menos 5 puntos porcentuales el
-      rendimiento total del S&P/BMV IPC en el mismo período.
-    unit: puntos porcentuales mínimos
+    metric: Rendimiento total acumulado de ASR menos rendimiento total del MSCI Emerging
+      Markets
+    prediction: Entre el cierre del 2026-12-31 y el 2028-12-31, el rendimiento total
+      de ASR en dólares estadounidenses, incluidos dividendos y medido con precios
+      ajustados, superará en al menos 10 puntos porcentuales el rendimiento total
+      del índice MSCI Emerging Markets en dólares.
+    unit: puntos porcentuales mínimos al 2028-12-31
   priority: important
   probability: 0.5
-  rationale: Una revaloración podría producirse si el mercado reconoce la resiliencia
-    del negocio y la capacidad de generar caja. Sin embargo, la cotización inferior
-    al consenso no demuestra infravaloración; por eso la hipótesis se plantea como
-    rendimiento relativo observable, no como afirmación de valor intrínseco.
-  review_trigger: Dejar de creerla el 2027-12-02 si el rendimiento total de ASUR no
-    supera al del S&P/BMV IPC por al menos 5 puntos porcentuales; revisar antes si
-    se anuncia una modificación material de concesiones o una suspensión de cotización.
+  rationale: La escasez de infraestructura aeroportuaria y la duración de las concesiones
+    podrían justificar una valoración más favorable si se traducen en resultados y
+    caja verificables. La información proporcionada no contiene precio, valoración
+    intrínseca, términos de concesión ni consenso suficiente para afirmar que la acción
+    esté infravalorada; por ello, esta hipótesis prueba una posible respuesta relativa
+    del mercado, no el valor intrínseco.
+  review_trigger: Dejar de creerla el 2028-12-31 si la diferencia de rendimiento total
+    acumulado frente al MSCI Emerging Markets es inferior a 10 puntos porcentuales.
   secondary_hypotheses:
   - H1-OPP-20261023-017
   - H2-OPP-20261023-017
-  statement: Si el crecimiento del tráfico y la rentabilidad operativa se sostienen,
-    la acción de ASUR ofrecerá un rendimiento total superior al del mercado mexicano
-    durante los siguientes 12 meses.
+  statement: Si ASR mantiene crecimiento operativo y rentabilidad resiliente, el mercado
+    reconocerá parcialmente la duración y la generación de caja potencial de sus activos
+    mediante un desempeño bursátil superior al de mercados emergentes.
   status: ACTIVE
   ticker: ASR
   version: 1
