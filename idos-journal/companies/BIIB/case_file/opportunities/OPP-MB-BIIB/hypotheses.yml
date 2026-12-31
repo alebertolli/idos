@@ -1,127 +1,6 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Ventas netas de BIIB-AD < 80 millones USD en el mismo periodo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El lanzamiento se retrasa más de 6 meses respecto a la fecha prevista
-      (postergado después de 2027-06-30).
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - Ventas netas de BIIB-AD < 80 millones USD en el mismo periodo.
-  - El lanzamiento se retrasa más de 6 meses respecto a la fecha prevista (postergado
-    después de 2027-06-30).
-  horizon: corto
-  id: H1-OPP-MB-BIIB
-  opportunity_id: OPP-MB-BIIB
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-12-31'
-    expected: 150.0
-    met: null
-    metric: ventas_netas
-    prediction: Ventas netas de BIIB-AD ≥ 150 millones USD en el periodo 2027-01-01
-      a 2027-12-31.
-    unit: millones USD
-  priority: critical
-  probability: 0.5
-  rationale: Biogen ha completado los ensayos de bioequivalencia y posee una capacidad
-    de manufactura escalable; la demanda de biosimilares de adalimumab sigue creciendo
-    y la compañía ha asegurado acuerdos de reembolso con principales pagadores.
-  review_trigger: Si el lanzamiento se pospone más allá del 2027-06-30 o si los reportes
-    de ventas a mitad de año (2027-06-30) indican menos de 50 millones USD.
-  secondary_hypotheses: []
-  statement: Biogen lanzará su biosimilar de adalimumab (BIIB-AD) en EE.UU. y alcanzará
-    ventas netas de al menos 150 millones de dólares en los 12 meses posteriores al
-    lanzamiento.
-  status: ACTIVE
-  ticker: BIIB
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: EPS diluido FY2027 < 3.80 USD.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Pérdida neta reportada para FY2027.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - EPS diluido FY2027 < 3.80 USD.
-  - Pérdida neta reportada para FY2027.
-  horizon: corto
-  id: H2-OPP-MB-BIIB
-  opportunity_id: OPP-MB-BIIB
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-12-31'
-    expected: 4.2
-    met: null
-    metric: EPS_diluido
-    prediction: EPS diluido FY2027 ≥ 4.20 USD.
-    unit: USD
-  priority: critical
-  probability: 0.5
-  rationale: El crecimiento esperado de ingresos por biosimilares y la mejora en la
-    eficiencia operativa deberían elevar la rentabilidad; además, la compañía ha anunciado
-    reducciones de costos de $200 millones en 2027.
-  review_trigger: Si el informe de resultados del cuarto trimestre FY2027 (publicado
-    antes del 2028-02-15) muestra EPS diluido inferior a 3.80 USD.
-  secondary_hypotheses:
-  - H1-OPP-MB-BIIB
-  statement: El EPS diluido de Biogen para el año fiscal 2027 será de al menos 4.20
-    dólares.
-  status: ACTIVE
-  ticker: BIIB
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: P/E > 15x al 2028-06-30.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Precio acción < 190 USD al 2028-06-30.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - P/E > 15x al 2028-06-30.
-  - Precio acción < 190 USD al 2028-06-30.
-  horizon: medio
-  id: H3-OPP-MB-BIIB
-  opportunity_id: OPP-MB-BIIB
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-06-30'
-    expected: 12.0
-    met: null
-    metric: P/E
-    prediction: P/E ≤ 12x y precio acción ≥ 210 USD al 2028-06-30.
-    unit: ratio
-  priority: important
-  probability: 0.5
-  rationale: Una combinación de mayor EPS (según H2) y una revaloración del mercado
-    de biotecnología tras la aprobación de nuevos productos debería impulsar la capitalización,
-    mientras que la presión de los analistas por una valoración más razonable reducirá
-    el P/E.
-  review_trigger: Si al cierre del trimestre Q2 2028 (30 de junio) el P/E supera 15x
-    o el precio está por debajo de 190 USD.
-  secondary_hypotheses:
-  - H2-OPP-MB-BIIB
-  statement: El múltiplo precio/ganancias (P/E) de Biogen caerá a 12x o menos al cierre
-    del trimestre Q2 2028, con el precio de la acción igual o superior a 210 dólares.
-  status: ACTIVE
-  ticker: BIIB
-  version: 1
-- confidence: 0.0
-  falsification:
   - condition: La FDA rechaza la solicitud o la aprueba después del 2028-03-31.
     metric: ''
     threshold: 0.0
@@ -157,6 +36,143 @@ hypotheses:
   statement: La FDA aprobará la terapia génica para esclerosis lateral amiotrófica
     (ALS) de Biogen (BIIB-ALS) antes del 2028-03-31, generando ingresos anuales de
     al menos 300 millones de dólares en 2028.
+  status: ACTIVE
+  ticker: BIIB
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: Los ingresos TTM publicados al 2027-12-31 son inferiores a USD 9.782
+      millones.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La caída se explica por contracción simultánea en varias áreas de negocio,
+      en lugar de una variación temporal o concentrada en una sola franquicia.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - Los ingresos TTM publicados al 2027-12-31 son inferiores a USD 9.782 millones.
+  - La caída se explica por contracción simultánea en varias áreas de negocio, en
+    lugar de una variación temporal o concentrada en una sola franquicia.
+  horizon: medio
+  id: H1-OPP-MB-BIIB
+  opportunity_id: OPP-MB-BIIB
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-31'
+    expected: 9782.0
+    met: null
+    metric: Ingresos TTM
+    prediction: Al 2027-12-31, los ingresos TTM serán de al menos USD 9.782 millones,
+      equivalente a una caída no superior al 5% frente a la base de USD 10.297 millones.
+    unit: USD millones; umbral mínimo
+  priority: important
+  probability: 0.5
+  rationale: Los ingresos TTM disponibles son de USD 10.297 millones y la compañía
+    comercializa terapias en varias áreas. Esa amplitud podría amortiguar cambios
+    adversos en una franquicia individual, pero no se dispone de datos por producto,
+    penetración ni estimaciones operativas que confirmen la magnitud del efecto.
+  review_trigger: Dejar de creerla si un reporte trimestral publicado antes del 2027-12-31
+    muestra ingresos TTM inferiores a USD 9.782 millones y la dirección no identifica
+    una causa temporal con recuperación cuantificada.
+  secondary_hypotheses: []
+  statement: La diversificación de Biogen entre esclerosis múltiple, atrofia muscular
+    espinal y otras áreas neurológicas permitirá sostener aproximadamente sus ingresos
+    durante los próximos doce meses, aunque el crecimiento no está demostrado.
+  status: ACTIVE
+  ticker: BIIB
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El FCF TTM publicado al 2027-12-31 es inferior a USD 1.500 millones.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: Dos reportes trimestrales consecutivos muestran FCF TTM inferior a
+      USD 1.500 millones sin una explicación temporal cuantificada.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El FCF TTM publicado al 2027-12-31 es inferior a USD 1.500 millones.
+  - Dos reportes trimestrales consecutivos muestran FCF TTM inferior a USD 1.500 millones
+    sin una explicación temporal cuantificada.
+  horizon: medio
+  id: H2-OPP-MB-BIIB
+  opportunity_id: OPP-MB-BIIB
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-31'
+    expected: 1500.0
+    met: null
+    metric: FCF TTM
+    prediction: Al 2027-12-31, el FCF TTM será de al menos USD 1.500 millones.
+    unit: USD millones; umbral mínimo
+  priority: critical
+  probability: 0.5
+  rationale: El FCF TTM de USD 2.071 millones contrasta con un ingreso neto TTM de
+    USD 347,5 millones. La diferencia muestra que el FCF reciente no se puede inferir
+    directamente del ingreso neto y hace razonable probar si la generación de caja
+    se mantiene al normalizarse partidas no monetarias, capital de trabajo e inversión.
+    El paquete no permite identificar cuál de esos factores explica la brecha.
+  review_trigger: Dejar de creerla al publicarse un segundo reporte trimestral consecutivo
+    con FCF TTM inferior a USD 1.500 millones, o de inmediato si la compañía comunica
+    una reducción estructural de la generación de caja.
+  secondary_hypotheses:
+  - H1-OPP-MB-BIIB
+  statement: Biogen conservará una generación de flujo de caja libre (FCF) materialmente
+    positiva, aunque inferior a la cifra TTM reportada al 2026-09-30.
+  status: ACTIVE
+  ticker: BIIB
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La capitalización bursátil supera 15 veces el FCF TTM en dos cierres
+      mensuales consecutivos antes o al 2027-12-31.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La valoración supera 15 veces el FCF TTM y la empresa publica evidencia
+      de crecimiento operativo sostenido que permita contrastar una prima de valoración.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La capitalización bursátil supera 15 veces el FCF TTM en dos cierres mensuales
+    consecutivos antes o al 2027-12-31.
+  - La valoración supera 15 veces el FCF TTM y la empresa publica evidencia de crecimiento
+    operativo sostenido que permita contrastar una prima de valoración.
+  horizon: medio
+  id: H3-OPP-MB-BIIB
+  opportunity_id: OPP-MB-BIIB
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-31'
+    expected: 15.0
+    met: null
+    metric: Capitalización bursátil / FCF TTM
+    prediction: Al 2027-12-31, la capitalización bursátil dividida por el FCF TTM
+      será igual o inferior a 15 veces.
+    unit: veces; umbral máximo
+  priority: important
+  probability: 0.5
+  rationale: La información disponible registra FCF TTM de USD 2.071 millones e ingreso
+    neto TTM de USD 347,5 millones, pero no aporta evidencia verificable de crecimiento,
+    reinversión o retornos sobre capital que justifique una prima de valoración. Esto
+    sustenta una hipótesis de valoración prudente, no una estimación del precio objetivo.
+  review_trigger: Dejar de creerla si se registran dos cierres mensuales consecutivos
+    por encima de 15 veces FCF TTM y esos niveles se mantienen junto con evidencia
+    publicada de crecimiento operativo sostenido.
+  secondary_hypotheses:
+  - H1-OPP-MB-BIIB
+  - H2-OPP-MB-BIIB
+  statement: Mientras no se valide un crecimiento operativo sostenible y persista
+    una brecha amplia entre FCF e ingreso neto, el mercado no sostendrá una valoración
+    superior a 15 veces el FCF TTM.
   status: ACTIVE
   ticker: BIIB
   version: 1

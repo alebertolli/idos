@@ -1,124 +1,125 @@
 ## 1. Visión General de la Compañía
 
-Baker Hughes Company (BKR) vende equipos, tecnologías, software y servicios para mercados energéticos e industriales. Su actividad cubre distintas etapas de la cadena de valor energética: desde exploración y perforación hasta producción, intervención y desmantelamiento. Entre los productos y servicios descritos en la información disponible figuran servicios de perforación, brocas, fluidos de perforación y completación, servicios de completación, intervención, medición, presión y wireline.
+Baker Hughes Company (BKR) es una compañía de tecnologías y servicios energéticos e industriales. Su negocio combina equipos, tecnologías y servicios para operaciones de petróleo y gas con soluciones para aplicaciones industriales y energéticas. La información disponible describe una cadena de valor que incluye diseño y fabricación de equipos, servicios de campo y soluciones integradas para actividades de exploración, desarrollo y producción.
 
-Sus clientes incluyen compañías de petróleo y gas —independientes y nacionales o estatales— y contratistas de ingeniería, adquisiciones y construcción. El modelo combina la venta de equipos y tecnologías con servicios asociados. La información recibida no especifica la distribución geográfica de ingresos ni permite medir la exposición por región.
-
-BKR opera en un entorno relacionado con el de [[HAL]] y [[SLB]], y comparte exposición sectorial a ciclos de inversión energética con compañías como [[BP]], [[COP]], [[CVX]], [[E]], [[EQNR]], [[OXY]], [[PBR]], [[SHEL]] y [[TTE]]. Estas relaciones describen exposición sectorial; no implican que todas sean competidores directos en cada línea de negocio.
-
-**Base de evidencia:** análisis AOIF e información financiera agregada suministrados, consultados al 2 de diciembre de 2026. No se proporcionaron enlaces verificables a fuentes primarias.
+Sus clientes incluyen compañías petroleras independientes, empresas nacionales o estatales de petróleo y gas y contratistas de ingeniería, compras y construcción. La exposición a distintos segmentos energéticos e industriales aporta diversificación respecto de un proveedor exclusivamente centrado en servicios petroleros, aunque los materiales recibidos no cuantifican la composición de ingresos por segmento ni geografía. [AOIF, análisis de negocio]
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
 ### Drivers de ingresos
 
-Los ingresos dependen de la venta de equipos y tecnologías, de la demanda de servicios durante el ciclo de vida de los activos y de la actividad de los clientes en exploración, perforación, completación y producción. La demanda puede variar con los presupuestos de capital de los operadores y las condiciones del sector energético.
+La cartera descrita incluye:
 
-La combinación de equipos, servicios, software y posventa podría diversificar las fuentes de ingresos. Sin embargo, la información disponible no incluye ingresos, márgenes ni crecimiento desglosados por segmento, producto o geografía.
+- Servicios y equipos para perforación, completación, intervención, producción y abandono de pozos.
+- Brocas, fluidos de perforación y completación, wireline, bombeo a presión y sistemas de levantamiento artificial.
+- Tecnologías y soluciones para aplicaciones industriales y energéticas.
 
-### Moat y posición competitiva
+Los ingresos pueden depender de la actividad de exploración y producción de los clientes, de los precios y presupuestos de inversión en petróleo y gas, de la adjudicación de contratos y de la demanda por soluciones industriales. La información recibida no desglosa las ventas entre equipos, servicios, contratos recurrentes y otras líneas.
 
-El análisis AOIF caracteriza la posición competitiva como la de un líder y califica el moat como estrecho. La amplitud de la oferta, la experiencia técnica, la base instalada y las relaciones de servicio podrían favorecer la retención de clientes y la venta de servicios relacionados. Estas son evaluaciones cualitativas del análisis suministrado, no una ventaja competitiva demostrada mediante datos segmentados o series históricas.
+### Ventajas competitivas y dinámica
 
-La industria es cíclica y competitiva. La presión en servicios o equipos más estandarizados podría limitar márgenes. [[HAL]] y [[SLB]] son referencias pertinentes para comparar actividades de servicios petroleros; la información recibida no ofrece una comparación cuantitativa con ellas.
+AOIF caracteriza a BKR como un líder competitivo, con un moat estrecho. La escala global, la experiencia técnica, la base instalada y las capacidades de ingeniería y servicio podrían favorecer relaciones con clientes y generar costes de cambio o ventajas en contratos integrados. Esta evaluación es cualitativa: no se proporcionan métricas comparables de cuota de mercado, retención de clientes, precios o rentabilidad por producto.
+
+La industria combina competencia intensa, ciclos de inversión de petróleo y gas, contratos de largo plazo y demanda de tecnología. BKR compite, entre otros, con [[HAL]] y [[SLB]] en servicios y equipos para petróleo y gas. Los movimientos en presupuestos de inversión de productores como [[BP]], [[COP]], [[CVX]], [[E]], [[EQNR]], [[OXY]], [[PBR]] y [[SHEL]] podrían afectar la actividad de sus clientes. La exposición específica de BKR frente a cada compañía no está cuantificada en la información disponible. [AOIF, análisis competitivo y de riesgos]
 
 ## 3. Perfil Financiero
 
-Las cifras siguientes son las reportadas en los análisis recibidos. Salvo cuando se indica una fecha, no se especifican período, metodología ni fuente primaria verificable.
-
-| Métrica | Valor reportado | Período / fecha | Limitación |
+| Métrica | Valor informado | Período / referencia | Observaciones |
 |---|---:|---|---|
-| ROIC | 11,59% | No especificado | Sin serie histórica ni metodología detallada |
-| Margen operativo | 12,2% | No especificado | Sin desglose por segmento |
-| Crecimiento de ingresos | 3,71% | No especificado | No se indica período de comparación |
-| FCF | Positivo según una inferencia sobre el período TTM | TTM reportado; fecha no precisada en ese resumen | No hay cifras ni fuentes verificables para evaluar sostenibilidad |
-| Current ratio | 1,24 | 30-sep-2026 | Dato del resumen financiero; sin URL verificable |
-| PER | 17,02 | Fecha de referencia no especificada | No se proporcionan precio y beneficios subyacentes |
-| EV/EBITDA | 12,36 | Fecha de referencia no especificada | No se proporcionan componentes ni metodología |
-| FCF yield | 0 | Fecha de referencia no especificada | No se puede determinar si representa un valor real o falta de datos |
-| Precio observado | USD 49,52 | 1-dic-2026 | Observación de mercado reportada |
-| Consenso de precio objetivo | USD 69,29 | 2-dic-2026 | Consenso reportado; no equivale a valor intrínseco |
+| Ingresos | USD 28.740 millones | TTM terminado el 30-09-2026 | Dato atribuido a StockAnalysis en el paquete; no se proporcionó URL verificable. |
+| FCF | USD 3.230 millones | TTM terminado el 30-09-2026 | Dato atribuido a StockAnalysis en el paquete; falta URL y detalle de cálculo. |
+| Deuda total | USD 18.264 millones | 30-09-2026 | Dato atribuido a StockAnalysis; no equivale necesariamente a deuda neta. |
+| Deuda total | USD 6.702 millones | 31-12-2025, FY 2025 | Comparabilidad con la cifra de septiembre de 2026 pendiente de conciliación. |
+| Current ratio | 1,24 | Período terminado el 30-09-2026 | Observación frente a un umbral de 0,5; el umbral es una alerta configurada, no una decisión de inversión. |
+| Crecimiento de ingresos | 3,71% | Período no especificado | Métrica suministrada por AOIF; no se indica metodología ni serie de cálculo. |
+| Margen operativo | 12,2% | Período no especificado | Métrica suministrada por AOIF; requiere verificación en estados financieros comparables. |
+| ROIC | 11,59% | Período no especificado | Métrica suministrada por AOIF; faltan definición y metodología. |
+| P/E | 16,43 | Referencia no especificada | Dato de AOIF; no se proporcionan precio, fecha ni base de beneficios verificables. |
+| EV/EBITDA | 12,05 | Referencia no especificada | Dato de AOIF; faltan fecha, componentes del cálculo y fuente primaria. |
+| FCF yield | 0% | Referencia no especificada | Dato de AOIF; no se proporcionan cálculo ni supuestos. |
 
-El análisis AOIF califica la tendencia financiera como estable, pero la evidencia proporcionada no incluye series suficientes para verificar esa caracterización a través del ciclo. No se suministraron deuda neta, deuda/EBITDA ni una serie interanual de acciones diluidas; por tanto, la estructura de capital y la dilución no pueden evaluarse de forma concluyente.
+Los ingresos y el FCF TTM informados muestran actividad y generación de caja positivas, pero por sí solos no prueban que el crecimiento o el nivel de FCF sean sostenibles. AOIF también reporta rentabilidad operativa y ROIC positivos, aunque no aporta períodos ni una serie comparable. Los cálculos de CAGR de ingresos a tres años y crecimiento interanual de FCF figuran como no disponibles en DDD por falta de fuentes verificables y datos comparables. [DDD, datos atribuidos a StockAnalysis para el período terminado el 30-09-2026; AOIF, análisis financiero]
 
-Los cálculos de CAGR de ingresos a tres años y crecimiento interanual del FCF se marcaron como **no disponibles** por falta de insumos comparables y verificables.
+**Estructura de capital:** la diferencia entre la deuda total informada para el 30-09-2026 y el cierre de FY 2025 requiere conciliación. No se dispone de deuda neta, efectivo, vencimientos, cambios por adquisiciones o arrendamientos, ni una explicación del aumento. Por tanto, no es posible concluir a partir de esos dos valores, sin reconciliación, cuál es la evolución comparable del apalancamiento.
 
 ## 4. Management y Gobierno Corporativo
 
-La información recibida no identifica a los integrantes del equipo directivo ni del consejo, sus antecedentes, la composición del board, las políticas de remuneración o la participación accionaria de insiders.
+La evidencia recibida no incluye nombres ni trayectoria de los directivos, métricas de ejecución, estructura de remuneración, propiedad accionaria de insiders, composición del consejo, independencia de sus miembros ni historial de asignación de capital.
 
-El análisis AOIF califica la calidad del management como regular, la asignación de capital como neutral y el alineamiento de insiders como débil. No aporta evidencia detallada —por ejemplo, historial de adquisiciones, retornos de inversiones, incentivos o tenencia accionaria— para validar esas evaluaciones. Deben tratarse como valoraciones preliminares, no como hechos confirmados.
+AOIF califica la calidad del management como buena, la asignación de capital como neutral y el alineamiento de insiders como débil. Estas son evaluaciones del análisis suministrado y no están respaldadas en el paquete por métricas, documentos corporativos o datos de propiedad que permitan verificarlas. La evaluación de gobierno corporativo queda, por tanto, incompleta.
 
 ## 5. Tesis de Inversión
 
-### Caso alcista — hipótesis por verificar
+**Tesis por investigar:** BKR combina servicios y equipos para petróleo y gas con tecnologías industriales y energéticas. La cuestión central es si la diversificación, la base instalada y las capacidades técnicas pueden sostener el crecimiento y convertirlo en generación de caja duradera.
 
-- BKR combina equipos, tecnologías y servicios para distintas etapas de la cadena energética. La oferta amplia y la actividad de posventa podrían aportar diversificación y relaciones recurrentes con clientes.
-- La base instalada, la experiencia técnica y las relaciones de servicio podrían constituir ventajas competitivas estrechas, según la evaluación cualitativa del análisis AOIF.
-- Las métricas facilitadas —ROIC de 11,59% y margen operativo de 12,2%— ofrecen una base inicial para investigar la rentabilidad, aunque faltan períodos, metodología y evolución histórica.
-- El precio objetivo de consenso reportado fue USD 69,29 al 2 de diciembre de 2026, frente a un precio observado de USD 49,52 el día anterior. Esta diferencia es una observación sobre expectativas de analistas; por sí sola no demuestra infravaloración.
+Evidencia y elementos favorables disponibles:
 
-**Lectura de la evidencia:** el paquete no permite validar una oportunidad de multibagger ni determinar si las expectativas incorporadas en el precio son inferiores a las perspectivas operativas. La tesis requiere confirmar tendencias por segmento, generación de caja y retorno sobre capital con información fechada y verificable.
+- DDD informa ingresos TTM de USD 28.740 millones y FCF TTM de USD 3.230 millones para el período terminado el 30-09-2026, atribuidos a StockAnalysis. Estos datos son una señal para investigar la generación de caja, pero no demuestran su sostenibilidad. [DDD; StockAnalysis, período terminado el 30-09-2026, según el paquete]
+- AOIF reporta margen operativo de 12,2%, ROIC de 11,59% y crecimiento de ingresos de 3,71%. El paquete no especifica períodos ni metodología, por lo que son indicadores preliminares que requieren validación. [AOIF, análisis financiero]
+- La escala global, la experiencia técnica, la base instalada y las capacidades de ingeniería y servicio podrían contribuir a una posición competitiva diferenciada. AOIF califica la amplitud del moat como estrecha y la posición como líder, sin aportar métricas comparativas. [AOIF, análisis competitivo]
+- La cotización informada de USD 47,82 está por debajo del consenso de precio objetivo de USD 68,35, cuyo rango publicado en el paquete es USD 50–85. La comparación refleja expectativas divergentes; no demuestra infravaloración ni incorpora una valoración independiente. [DDD, referencia de mercado incluida en el paquete; fecha de cotización no especificada]
+
+La puntuación general de DDD es 54 y la puntuación de descubrimiento es 66,18. Son métricas del marco de análisis, no pruebas de calidad empresarial ni señales suficientes para tomar una decisión de inversión. La recomendación de AOIF permanece pendiente de decisión por el board.
 
 ## 6. Riesgos y Contra-Tesis
 
-- **Ciclicidad:** una caída en precios o expectativas de materias primas podría reducir la inversión y actividad de los clientes. El análisis AOIF califica el impacto como alto y la probabilidad como media.
-- **Presión sobre márgenes:** la competencia y la posible estandarización de ciertos equipos y servicios podrían comprimir los márgenes. El análisis AOIF califica el impacto y la probabilidad como medios.
-- **Conversión de beneficios en caja:** no hay una serie verificable de FCF, conversión de caja ni capital circulante. La afirmación de FCF positivo en TTM es una inferencia del material recibido, no una evaluación de sostenibilidad.
-- **Riesgo de balance y dilución:** no se dispone de deuda relativa a EBITDA ni de una serie de acciones diluidas. El current ratio reportado fue 1,24 al 30 de septiembre de 2026, pero carece de enlace verificable en el paquete.
-- **Limitaciones de valoración:** los múltiplos suministrados no incluyen fecha de referencia, componentes ni metodología suficientemente detallados.
-- **Exposición sectorial:** BKR comparte sensibilidad a inversión energética y actividad de clientes con compañías como [[HAL]], [[SLB]] y diversos productores de petróleo y gas, entre ellos [[COP]], [[CVX]] y [[EQNR]].
+- **Ciclo de inversión:** una caída de precios o un cambio en las prioridades de los clientes podría reducir o aplazar el gasto de exploración y producción. AOIF lo clasifica como riesgo de impacto alto y probabilidad media. [AOIF, análisis de riesgos]
+- **Competencia:** la competencia intensa podría presionar precios, márgenes y adjudicación de contratos en servicios petroleros y tecnología industrial. AOIF lo clasifica como riesgo de impacto medio y probabilidad media. [AOIF, análisis de riesgos]
+- **Sostenibilidad financiera:** los ingresos y el FCF TTM informados podrían no mantenerse en períodos posteriores. Los datos disponibles no incluyen una serie comparable suficiente para calcular crecimiento de ingresos a tres años o crecimiento de FCF con fuentes verificables. [DDD]
+- **Deuda y comparabilidad:** la deuda total informada para el 30-09-2026 es considerablemente superior a la cifra de cierre de FY 2025, pero falta una conciliación verificable. No se puede determinar si la diferencia refleja cambios de perímetro, definiciones contables u otros factores. [DDD; cifras atribuidas a StockAnalysis]
+- **Liquidez y dilución:** el current ratio informado es 1,24; el umbral configurado de 0,5 es solo una observación. La dilución interanual no está disponible por falta de una serie comparable y una URL verificable. [DDD]
+- **Limitación de evidencia:** el paquete no contiene URLs en `trusted_source_urls` para validar los datos fundamentales citados. Las cifras de mercado, deuda, ingresos y FCF deben contrastarse con informes y fuentes primarias antes de usarse en una valoración.
 
-**Falsadores que deben vigilarse:**
-1. Estados financieros con períodos y fuentes verificables que contradigan las métricas agregadas aquí recogidas.
-2. Evidencia de deterioro sostenido de ingresos, FCF o margen bruto.
-3. Datos por segmento que muestren retornos sobre capital o crecimiento estructuralmente inferiores a lo que presupone la tesis.
+**Falsadores de la tesis**
+
+1. Resultados posteriores que muestren que no se sostienen el crecimiento de ingresos o el FCF observados hasta el 30-09-2026.
+2. Una conciliación verificable de la deuda que muestre que el aumento informado responde a factores que deterioran materialmente la posición financiera.
+3. Evidencia de deterioro sostenido de márgenes, ROIC, actividad de clientes, pedidos o posición competitiva.
 
 ## 7. Catalizadores y Timeline
 
-| Fecha esperada | Evento | Impacto potencial | Estado de evidencia |
+| Evento o catalizador | Fecha esperada | Impacto potencial | Estado de la evidencia |
 |---|---|---|---|
-| No disponible | Publicaciones financieras futuras y evolución de resultados por segmento | Podrían confirmar o refutar la estabilidad de márgenes, el crecimiento y la conversión de caja | No se aportó un calendario de eventos |
-| No disponible | Cambios en presupuestos de capital y actividad de clientes | Podrían afectar demanda de equipos y servicios | Riesgo sectorial descrito; sin hito fechado |
-| No disponible | Evolución de deuda, capital circulante y acciones diluidas | Permitiría evaluar resiliencia financiera y dilución | Faltan series verificables |
-
-El paquete de investigación no identifica catalizadores corporativos fechados que puedan verificarse. No se atribuye impacto a eventos específicos sin evidencia y calendario.
+| Próxima actualización de resultados y flujo de caja | No especificada | Confirmaría o refutaría la continuidad de ingresos y FCF observados hasta el 30-09-2026. | Catalizador de seguimiento; el paquete no indica fecha de publicación. |
+| Conciliación de la deuda total de 2026 frente a FY 2025 | No especificada | Aclararía la evolución comparable del apalancamiento y la composición de la deuda. | Pendiente; no se aporta explicación verificable. |
+| Evolución de pedidos, cartera y actividad de clientes por segmento | No especificada | Ayudaría a evaluar demanda, visibilidad de ingresos y exposición a ciclos de inversión. | AOIF lo señala como punto de monitoreo; faltan cifras por segmento. |
+| Comparación de cotización con el rango de consenso | Horizonte de escenario: 31-12-2027 | El rango de consenso informado es USD 50–85; los extremos pueden servir como referencias de escenario, no como predicciones independientes. | DDD fija una fecha de análisis de 31-12-2026 y un horizonte de 31-12-2027; no especifica la fecha de cotización. |
 
 ## 8. Marco de Valoración
 
-Con la información disponible no es posible estimar responsablemente un valor intrínseco. El FCF yield reportado como 0 no debe interpretarse como un rendimiento efectivamente nulo: el análisis AOIF indica que no se proporcionó una cifra o serie histórica de FCF suficiente para distinguir entre un cero real y una métrica incompleta.
+La información suministrada no permite estimar con rigor un valor intrínseco. AOIF indica que no puede estimarlo sin previsiones financieras, un precio y una fecha de referencia verificables y otros supuestos necesarios. El FCF yield informado como 0% y los múltiplos P/E de 16,43 y EV/EBITDA de 12,05 no incluyen detalle suficiente para tratarlos como una valoración validada.
 
-### Datos de mercado y escenarios reportados
+Como marco de análisis, conviene complementar una valoración por flujo de caja descontado con múltiplos de empresas comparables del sector, incluidos [[HAL]] y [[SLB]], teniendo en cuenta diferencias de mezcla de negocio, márgenes, crecimiento, ciclo y estructura de capital. La información disponible no permite ejecutar esa comparación de forma fiable.
 
-| Referencia | Valor | Interpretación y limitación |
-|---|---:|---|
-| Precio observado al 1-dic-2026 | USD 49,52 | Precio de mercado reportado |
-| Consenso de precio objetivo al 2-dic-2026 | USD 69,29 | Consenso reportado, no valoración intrínseca |
-| Escenario bajista al 2-dic-2027 | USD 51 | Ancla en el extremo bajo del rango de objetivos de analistas; no es una valoración propia |
-| Escenario alcista al 2-dic-2027 | USD 85 | Ancla en el extremo alto del rango de objetivos de analistas; no es una valoración propia |
+### Escenarios indicativos incluidos en DDD
 
-Los escenarios se presentan como referencias de analistas proporcionadas por el paquete, no como resultados derivados de un modelo de flujos de caja o de supuestos operativos independientes. El análisis AOIF califica el margen de seguridad como insuficiente y no estima valor intrínseco.
+| Escenario | Precio objetivo | Base utilizada | Limitación |
+|---|---:|---|---|
+| Bajista | USD 50 | Extremo inferior del rango de consenso informado | Ancla observada; no es un valor intrínseco ni un escenario modelado con supuestos operativos. |
+| Alcista | USD 85 | Extremo superior del rango de consenso informado | Ancla observada; no es una proyección independiente. |
 
-Una valoración posterior debería explicitar, como mínimo, supuestos de ingresos, márgenes, inversión, capital circulante y FCF por segmento; normalizar resultados a través del ciclo; y comparar múltiplos y retornos con pares pertinentes como [[HAL]] y [[SLB]]. La sensibilidad debería variar actividad de clientes, márgenes y conversión de caja, una vez que existan series verificables.
+El consenso indicado es USD 68,35, con rango de USD 50–85, frente a una cotización informada de USD 47,82. La diferencia entre cotización y consenso solo evidencia expectativas distintas; no prueba que exista un error de valoración. [DDD, referencia de mercado del paquete]
+
+**Sensibilidades que deberían modelarse:** crecimiento de ingresos por segmento, márgenes operativos, conversión a FCF, necesidades de inversión, tasa de descuento, deuda neta y duración del ciclo de inversión de clientes. El paquete no proporciona supuestos para cuantificarlas.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cuáles son los ingresos, márgenes, retornos sobre capital e inversión por segmento, con series fechadas y fuentes primarias?
-2. ¿Cuál es la evolución del FCF, su conversión desde beneficios, el capital circulante y la deuda neta?
-3. ¿Qué parte de los ingresos procede de equipos, servicios, software y posventa, y cómo varía por región y tipo de cliente?
-4. ¿Cuál es la evolución comparable de ingresos y márgenes a través del ciclo de inversión energética?
-5. ¿Cómo se compara la posición competitiva de BKR con [[HAL]] y [[SLB]] en cada línea de producto o servicio relevante?
-6. ¿Qué deuda y vencimientos tiene la compañía, y cuál es su deuda neta/EBITDA sobre una base verificable?
-7. ¿Cómo han evolucionado las acciones diluidas, la remuneración basada en acciones y la participación de insiders?
-8. ¿Qué resultados de gestión, adquisiciones y retornos de inversión respaldan las evaluaciones preliminares sobre calidad directiva y asignación de capital?
-9. ¿Qué expectativas de ingresos, márgenes y FCF están incorporadas en el precio, y cómo se comparan con evidencia operativa y expectativas documentadas?
-10. ¿Qué eventos corporativos y publicaciones financieras tienen fechas confirmadas?
-
-**Estado general:** investigación fundamental pendiente. La información permite describir el negocio y formular riesgos e hipótesis, pero no sustenta una conclusión firme sobre ventaja competitiva, valor intrínseco ni oportunidad de inversión.
+1. ¿Qué informes y fuentes primarias verifican los ingresos, el FCF, el current ratio y la deuda total para los períodos citados?
+2. ¿Cómo se concilian los USD 18.264 millones de deuda total al 30-09-2026 con los USD 6.702 millones informados para el 31-12-2025? ¿Qué parte corresponde a deuda financiera, arrendamientos u otros componentes?
+3. ¿Cuál es la deuda neta, el efectivo disponible, el calendario de vencimientos y el coste medio de financiación?
+4. ¿Qué explican el crecimiento de ingresos de 3,71%, el margen operativo de 12,2% y el ROIC de 11,59% citados por AOIF? ¿A qué períodos, definiciones y fuentes corresponden?
+5. ¿Cuál ha sido la evolución comparable de ingresos, márgenes, FCF, capex y capital de trabajo durante al menos tres años?
+6. ¿Qué proporción de los ingresos es recurrente o proviene de servicios, equipos, contratos de largo plazo y actividades industriales? ¿Cómo varían los márgenes entre segmentos?
+7. ¿Cómo evolucionan pedidos, cartera, cancelaciones, utilización de equipos y actividad de clientes?
+8. ¿Qué métricas comparables respaldan las evaluaciones de AOIF sobre liderazgo competitivo y moat estrecho frente a [[HAL]] y [[SLB]]?
+9. ¿Qué trayectoria, objetivos, remuneración y métricas de ejecución tiene el equipo directivo? ¿Cuál es la propiedad accionaria de insiders y la composición del consejo?
+10. ¿Cuál es la fecha exacta de la cotización de USD 47,82 y qué metodología, fecha y supuestos sustentan el consenso de USD 68,35?
+11. ¿Puede calcularse una valoración con supuestos explícitos de crecimiento, márgenes, conversión de caja, reinversión y coste de capital?
+12. ¿Qué datos verificables de acciones en circulación y dilución permiten evaluar el cambio interanual de la participación accionaria?
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[BP|BP p.l.c.]], [[COP|ConocoPhillips]], [[CVX|Chevron Corporation]], [[E|Eni S.p.A.]], [[EQNR|Equinor ASA]], [[HAL|Halliburton Company]], [[OXY|Occidental Petroleum Corporation]], [[PBR|Petróleo Brasileiro S.A. - Petrobras]], [[PSX|Phillips 66]], [[SHEL|Shell plc]], [[SLB|SLB N.V.]], [[TS|Tenaris S.A.]], [[TTE|TotalEnergies SE]], [[UGP|Ultrapar Participações S.A.]], [[VIST|Vista Energy, S.A.B. de C.V.]], [[XOM|ExxonMobil Holdings Corporation]], [[YPF|YPF Sociedad Anónima]]
+- **Same Sector**: [[BP|BP p.l.c.]], [[COP|ConocoPhillips]], [[CVX|Chevron Corporation]], [[E|Eni S.p.A.]], [[EQNR|Equinor ASA]], [[GLNG|Golar LNG Limited]], [[HAL|Halliburton Company]], [[OXY|Occidental Petroleum Corporation]], [[PBR|Petróleo Brasileiro S.A. - Petrobras]], [[PSX|Phillips 66]], [[SHEL|Shell plc]], [[SLB|SLB N.V.]], [[TS|Tenaris S.A.]], [[TTE|TotalEnergies SE]], [[UGP|Ultrapar Participações S.A.]], [[VIST|Vista Energy, S.A.B. de C.V.]], [[XOM|ExxonMobil Holdings Corporation]], [[YPF|YPF Sociedad Anónima]]
 - **Same Industry**: [[HAL|Halliburton Company]], [[SLB|SLB N.V.]], [[TS|Tenaris S.A.]]

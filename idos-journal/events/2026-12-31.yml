@@ -779,3 +779,139 @@ events:
   event_type: research:force_reprocess
   source: research_worker
   timestamp: '2026-12-31T17:03:28.888427'
+- data:
+    error: 'Failed to parse JSON at line 147, column 3: Expecting '','' delimiter'
+    event_evidence: null
+    event_type: monthly
+    forced: true
+    opp_id: OPP-20261023-024
+    ticker: BHP
+  event_type: research:failed
+  source: research_worker
+  timestamp: '2026-12-31T17:10:30.548571'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MB-BHP
+    ticker: BHP
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2026-12-31T17:10:50.638154'
+- data:
+    classification: research_required
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 4
+    input_snapshot_sha256: 9fedc87be1a62808398588e7ed0957868f5e8ec5d4934d45d7d1c5de9cf2d718
+    opp_id: OPP-MB-BHP
+    original_status: UNDER_RESEARCH
+    score: 55
+    strategy_version: '1.5'
+    ticker: BHP
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-31T17:12:21.976036'
+- data:
+    classification: compounder_castigado
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 3
+    input_snapshot_sha256: 4fe5ce0ca4e2a683894839b8b353424701f1d484c845cd1afb9058af4f98b7bd
+    opp_id: OPP-20261023-025
+    original_status: UNDER_RESEARCH
+    score: 55
+    strategy_version: positive_fundamentals_v1
+    ticker: BIIB
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-31T17:14:06.508906'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MB-BIIB
+    ticker: BIIB
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2026-12-31T17:14:23.013633'
+- data:
+    classification: Investigación requerida; evidencia fundamental incompleta
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 3
+    input_snapshot_sha256: 2f59dcb899b3b09c51ff40db5fcc0bc589a34e3f735cdc9acbd80bd7829e0fd0
+    opp_id: OPP-MB-BIIB
+    original_status: UNDER_RESEARCH
+    score: 43
+    strategy_version: '1.5'
+    ticker: BIIB
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-31T17:15:47.597340'
+- data:
+    classification: quality_at_fair_price
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 3
+    input_snapshot_sha256: ebf349f3c8b71719d1da1ae99c58c061bba740907d3acf1ff8b2afde58ce7600
+    opp_id: OPP-20261023-026
+    original_status: UNDER_RESEARCH
+    score: 57
+    strategy_version: positive_fundamentals_v1
+    ticker: BKNG
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-31T17:17:33.761755'
+- data:
+    classification: ciclica
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 3
+    input_snapshot_sha256: 3e9aa77a87e6d8616657637e0dd60b9704274ca290f52301924d62551c517a9f
+    opp_id: OPP-20261023-027
+    original_status: UNDER_RESEARCH
+    score: 55
+    strategy_version: positive_fundamentals_v1
+    ticker: BKR
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-31T17:19:22.009622'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MULTIBAGGERS-BKR-0001
+    ticker: BKR
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2026-12-31T17:19:42.514516'
+- data:
+    classification: Investigación requerida — perfil multibagger
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 4
+    input_snapshot_sha256: 47bba156f65a3d5afdb683b2a6b6973fe4112e396d10d791cf134e464d6cd7ed
+    opp_id: OPP-MULTIBAGGERS-BKR-0001
+    original_status: UNDER_RESEARCH
+    score: 54
+    strategy_version: '1.5'
+    ticker: BKR
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-31T17:21:05.936113'

@@ -1,162 +1,6 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento interanual de noches reservadas en el ejercicio 2027
-      es inferior al 5%.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La compañía no publica una cifra comparable para ambos ejercicios y
-      no es posible verificar la predicción.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El crecimiento interanual de noches reservadas en el ejercicio 2027 es inferior
-    al 5%.
-  - La compañía no publica una cifra comparable para ambos ejercicios y no es posible
-    verificar la predicción.
-  horizon: medio
-  id: H1-OPP-20261023-026
-  opportunity_id: OPP-20261023-026
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-03-15'
-    expected: 5.0
-    met: null
-    metric: Crecimiento interanual de noches reservadas en el ejercicio 2027
-    prediction: En los resultados del ejercicio 2027, Booking Holdings reportará un
-      aumento interanual de al menos el 5% en noches reservadas frente al ejercicio
-      2026, usando la definición comparable de la compañía.
-    unit: porcentaje mínimo
-  priority: critical
-  probability: 0.5
-  rationale: Una plataforma global con múltiples marcas y una oferta amplia puede
-    atraer viajeros y alojamientos, sosteniendo el volumen de transacciones. El contexto
-    respalda la plausibilidad de resiliencia, pero no aporta evidencia suficiente
-    para dar por probado el crecimiento futuro; por eso la tesis debe contrastarse
-    con métricas operativas reportadas por la compañía.
-  review_trigger: Dejar de creerla si la compañía informa crecimiento de noches reservadas
-    inferior al 5% para el ejercicio 2027; si antes de la publicación comunica una
-    caída interanual en dos trimestres consecutivos, reducir la confianza y reevaluarla
-    con esos informes.
-  secondary_hypotheses: []
-  statement: La escala y amplitud de oferta de Booking Holdings permitirán que el
-    volumen de noches reservadas siga creciendo durante 2027, pese a la exposición
-    al ciclo de viajes y a la competencia.
-  status: ACTIVE
-  ticker: BKNG
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: La razón entre flujo de caja libre y beneficio neto atribuible es inferior
-      al 90% en el ejercicio 2027.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El flujo de caja libre del ejercicio 2027 es negativo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Las cifras publicadas no permiten calcular una razón comparable.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - La razón entre flujo de caja libre y beneficio neto atribuible es inferior al
-    90% en el ejercicio 2027.
-  - El flujo de caja libre del ejercicio 2027 es negativo.
-  - Las cifras publicadas no permiten calcular una razón comparable.
-  horizon: medio
-  id: H2-OPP-20261023-026
-  opportunity_id: OPP-20261023-026
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-03-15'
-    expected: 90.0
-    met: null
-    metric: Flujo de caja libre dividido por beneficio neto atribuible, ejercicio
-      2027
-    prediction: Para el ejercicio 2027, el flujo de caja libre reportado será al menos
-      el 90% del beneficio neto atribuible a la compañía, usando las cifras del mismo
-      ejercicio y la definición de flujo de caja libre divulgada por la empresa.
-    unit: porcentaje mínimo
-  priority: critical
-  probability: 0.5
-  rationale: La generación de caja resiliente es un componente central de la tesis
-    favorable y puede financiar inversiones, servicio de deuda y retornos a accionistas.
-    Sin embargo, la información disponible no demuestra su sostenibilidad futura;
-    hay que contrastar flujo de caja libre y beneficio neto con datos publicados y
-    definiciones comparables.
-  review_trigger: Dejar de creerla si los resultados anuales de 2027 muestran una
-    conversión inferior al 90% o flujo de caja libre negativo; si un informe trimestral
-    identifica un deterioro material atribuible a capital de trabajo o mayores costes
-    estructurales, reevaluarla al publicarse el siguiente trimestre.
-  secondary_hypotheses:
-  - H1-OPP-20261023-026
-  statement: Booking Holdings mantendrá una conversión sólida de beneficios en caja
-    durante el ejercicio 2027, señal de que el crecimiento no dependerá de deteriorar
-    sustancialmente la generación de efectivo.
-  status: ACTIVE
-  ticker: BKNG
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: La rentabilidad total de BKNG menos la de XLY durante el período es
-      inferior a 5 puntos porcentuales.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: BKNG registra una rentabilidad total negativa en el período.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - La rentabilidad total de BKNG menos la de XLY durante el período es inferior a
-    5 puntos porcentuales.
-  - BKNG registra una rentabilidad total negativa en el período.
-  horizon: medio
-  id: H3-OPP-20261023-026
-  opportunity_id: OPP-20261023-026
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-12-02'
-    expected: 5.0
-    met: null
-    metric: Rentabilidad total de BKNG menos rentabilidad total de XLY, del 2026-12-02
-      al 2027-12-02
-    prediction: Entre el cierre del 2 de diciembre de 2026 y el cierre del 2 de diciembre
-      de 2027, la rentabilidad total de BKNG, incluidos dividendos, superará en al
-      menos 5 puntos porcentuales la rentabilidad total del ETF Consumer Discretionary
-      Select Sector SPDR (XLY), calculadas en dólares y con distribuciones reinvertidas.
-    unit: puntos porcentuales mínimos
-  priority: important
-  probability: 0.5
-  rationale: El contexto sitúa la cotización por debajo del consenso medio y cerca
-    del objetivo bajo, pero no proporciona una valoración independiente ni explica
-    la discrepancia. La hipótesis favorable es que resultados verificables reduzcan
-    la incertidumbre y respalden una rentabilidad relativa positiva; la alternativa
-    es que los objetivos reflejen supuestos demasiado optimistas o que el mercado
-    descuente riesgos no resueltos.
-  review_trigger: Dejar de creerla al cierre del 2 de diciembre de 2027 si la ventaja
-    de rentabilidad total frente a XLY es inferior a 5 puntos porcentuales; antes
-    de esa fecha, reevaluar si una revisión de resultados reduce de manera material
-    las expectativas de generación de caja o crecimiento.
-  secondary_hypotheses:
-  - H1-OPP-20261023-026
-  - H2-OPP-20261023-026
-  statement: La cotización de BKNG ofrecerá una rentabilidad total superior a la del
-    mercado de consumo discrecional si la generación de caja y el crecimiento operativo
-    se sostienen, aunque la diferencia actual frente a objetivos de analistas no constituye
-    por sí misma prueba de infravaloración.
-  status: ACTIVE
-  ticker: BKNG
-  version: 1
-- confidence: 0.0
-  falsification:
   - condition: La compañía no publica ingresos comparables para los ejercicios 2026
       y 2027 y no se puede obtener una cifra homogénea de sus estados financieros.
     metric: ''
@@ -205,6 +49,168 @@ hypotheses:
     podrá resolverse mediante una comparación homogénea de resultados reportados,
     sin tratar tasas calculadas para períodos distintos como evidencia de aceleración
     o deterioro.
+  status: ACTIVE
+  ticker: BKNG
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El crecimiento de reservas brutas de 2027 en moneda constante es inferior
+      al 8%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La empresa no publica una cifra comparable ni información suficiente
+      para calcularla de forma consistente.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El crecimiento se debe principalmente a cambios de perímetro o a efectos
+      de divisas, y no a una expansión orgánica de las reservas.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El crecimiento de reservas brutas de 2027 en moneda constante es inferior al 8%.
+  - La empresa no publica una cifra comparable ni información suficiente para calcularla
+    de forma consistente.
+  - El crecimiento se debe principalmente a cambios de perímetro o a efectos de divisas,
+    y no a una expansión orgánica de las reservas.
+  horizon: medio
+  id: H1-OPP-20261023-026
+  opportunity_id: OPP-20261023-026
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-04-30'
+    expected: 8.0
+    met: null
+    metric: Crecimiento interanual de reservas brutas de 2027 en moneda constante
+    prediction: En los resultados de 2027 publicados a más tardar el 2028-04-30, las
+      reservas brutas de todo 2027, medidas en moneda constante y comparadas con 2026
+      sobre una base coherente, crecerán al menos un 8%.
+    unit: porcentaje mínimo
+  priority: critical
+  probability: 0.5
+  rationale: La escala global y la amplitud de la oferta podrían ayudar a retener
+    y captar viajeros. Sin datos recientes verificados de reservas, canales y costes
+    de adquisición, esta hipótesis debe probarse con resultados publicados y no inferirse
+    de la escala por sí sola.
+  review_trigger: Dejar de creerla si los resultados de 2027 muestran crecimiento
+    orgánico de reservas brutas inferior al 8%, o si al 2028-04-30 no existe información
+    comparable suficiente para verificar la métrica.
+  secondary_hypotheses: []
+  statement: BKNG mantendrá un crecimiento de reservas brutas en 2027 que indique
+    que su plataforma sigue captando demanda de viajes pese a la competencia y a la
+    posible moderación económica.
+  status: ACTIVE
+  ticker: BKNG
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La razón flujo de caja libre/beneficio neto de 2027 es inferior a 0,90.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La conversión supera 0,90 solo por partidas extraordinarias identificables
+      o por una reducción no sostenible del capital circulante.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La empresa modifica las definiciones de la métrica sin proporcionar
+      una conciliación que permita compararla.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La razón flujo de caja libre/beneficio neto de 2027 es inferior a 0,90.
+  - La conversión supera 0,90 solo por partidas extraordinarias identificables o por
+    una reducción no sostenible del capital circulante.
+  - La empresa modifica las definiciones de la métrica sin proporcionar una conciliación
+    que permita compararla.
+  horizon: medio
+  id: H2-OPP-20261023-026
+  opportunity_id: OPP-20261023-026
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-04-30'
+    expected: 0.9
+    met: null
+    metric: Flujo de caja libre dividido por beneficio neto de 2027
+    prediction: Para el ejercicio 2027, la razón entre flujo de caja libre y beneficio
+      neto será de al menos 0,90, usando definiciones reportadas por la empresa y
+      comparables entre ambos períodos; el resultado deberá poder calcularse con información
+      publicada a más tardar el 2028-04-30.
+    unit: veces
+  priority: critical
+  probability: 0.5
+  rationale: La tesis señala capacidad reportada de generar caja, pero no aporta cifras
+    comparables ni una conciliación verificable entre beneficio neto y flujo de caja
+    libre. Una conversión elevada durante un ejercicio completo apoyaría la calidad
+    de las ganancias; una conversión débil podría revelar necesidades de inversión,
+    capital circulante u otros factores.
+  review_trigger: Dejar de creerla si los resultados anuales de 2027 muestran una
+    conversión inferior a 0,90, o si al 2028-04-30 no puede calcularse con datos conciliados
+    y comparables.
+  secondary_hypotheses:
+  - H1-OPP-20261023-026
+  statement: BKNG convertirá de forma consistente sus beneficios reportados en flujo
+    de caja libre, lo que respaldaría la calidad financiera de su modelo de plataforma.
+  status: ACTIVE
+  ticker: BKNG
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La rentabilidad total acumulada de BKNG entre las fechas indicadas
+      es inferior al 10%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La cotización sube, pero la rentabilidad total queda por debajo del
+      umbral al incorporar distribuciones y ajustes corporativos.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: Los datos de precios no pueden ajustarse de manera fiable por eventos
+      corporativos durante el período.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La rentabilidad total acumulada de BKNG entre las fechas indicadas es inferior
+    al 10%.
+  - La cotización sube, pero la rentabilidad total queda por debajo del umbral al
+    incorporar distribuciones y ajustes corporativos.
+  - Los datos de precios no pueden ajustarse de manera fiable por eventos corporativos
+    durante el período.
+  horizon: medio
+  id: H3-OPP-20261023-026
+  opportunity_id: OPP-20261023-026
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-31'
+    expected: 10.0
+    met: null
+    metric: Rentabilidad total de BKNG durante 2027 en dólares estadounidenses
+    prediction: Desde el cierre ajustado por distribuciones del 2026-12-31 hasta el
+      cierre ajustado por distribuciones del 2027-12-31, la rentabilidad total de
+      BKNG será de al menos el 10%, medida en dólares estadounidenses.
+    unit: porcentaje mínimo
+  priority: informational
+  probability: 0.5
+  rationale: Una plataforma que conserva demanda y convierte reservas en caja podría
+    sostener la confianza de los inversores. No obstante, la información disponible
+    no permite establecer valor intrínseco, y los objetivos de analistas son referencias
+    de mercado, no una estimación independiente del valor de la acción.
+  review_trigger: Dejar de creerla el 2027-12-31 si la rentabilidad total desde el
+    cierre ajustado del 2026-12-31 es inferior al 10%; no interpretar el resultado
+    como validación de valor intrínseco.
+  secondary_hypotheses:
+  - H1-OPP-20261023-026
+  - H2-OPP-20261023-026
+  statement: La cotización de BKNG tendrá un rendimiento total positivo durante 2027,
+    pero esta hipótesis de mercado no se considerará prueba de infravaloración intrínseca.
   status: ACTIVE
   ticker: BKNG
   version: 1

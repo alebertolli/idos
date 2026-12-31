@@ -1,138 +1,109 @@
 ## 1. Visión General de la Compañía
 
-Booking Holdings Inc. ([[BKNG]]) opera una plataforma global de viajes que conecta a viajeros con alojamientos y otros proveedores de servicios turísticos. Entre sus marcas se encuentran Booking.com, Priceline y Agoda. La oferta descrita también incluye reservas de vuelos, alquiler de vehículos, paquetes vacacionales, cruceros y actividades.
+Booking Holdings Inc. ([[BKNG]]) opera una plataforma global de viajes y reservas que conecta viajeros con proveedores de alojamiento y otros servicios turísticos. Según el análisis del negocio proporcionado, su oferta incluye reservas de alojamiento a través de Booking.com, Priceline y Agoda, además de vuelos, alquiler de automóviles, transporte terrestre, paquetes vacacionales, cruceros y actividades. También se menciona la posibilidad de reservar restaurantes.
 
-- **Sector:** plataformas de viajes y reservas en línea.
-- **Clientes:** viajeros de ocio y de negocios; alojamientos y otros proveedores de servicios de viaje.
-- **Modelo:** agrega oferta, atrae demanda a través de sus marcas, sitios web, aplicaciones y canales de marketing, y facilita reservas. La información disponible no especifica en detalle la estructura de comisiones ni la distribución de ingresos por producto o región.
-- **Ámbito geográfico:** se describe como una plataforma global; no se aportan datos de ingresos o reservas por región.
+El modelo es de intermediación digital: la compañía atrae tráfico mediante sus marcas, marketing y canales directos, y permite buscar, comparar y reservar servicios de terceros. Sus clientes incluyen viajeros de ocio y de negocios, así como hoteles, alojamientos y otros proveedores de viajes.
 
-Entre las compañías relacionadas por sector o exposición a viajes y consumo están [[ABNB]] y [[CCL]]. La lista sectorial existente también incluye [[AMZN]], [[ANF]], [[AVY]], [[DECK]], [[EBAY]], [[ETSY]], [[GM]], [[HD]], [[HMC]], [[HOG]] y [[RACE]], aunque la evidencia suministrada no detalla vínculos competitivos directos con BKNG.
-
-**Base de evidencia:** el contexto de investigación describe la plataforma, las marcas y la oferta de productos, pero no incluye referencias a informes primarios concretos. Las métricas citadas más adelante se presentan como datos reportados por las fuentes señaladas en la investigación y requieren verificación independiente.
+**Alcance de la evidencia:** los inputs describen alcance global, marcas y categorías de producto, pero no aportan desglose geográfico, participación de mercado ni datos operativos primarios. Estas descripciones deben tratarse como información de contexto proporcionada, no como hechos verificados de manera independiente. (AOIF, fecha no indicada; DDD, fecha de evaluación 2026-12-31)
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-### Drivers de ingresos
+Los principales drivers de ingresos señalados en los análisis son el volumen de reservas, la amplitud de la oferta y la capacidad de atraer viajeros y proveedores a la plataforma. La intermediación puede facilitar la comparación y reserva de servicios, mientras que la escala, el reconocimiento de marca y el alcance internacional podrían favorecer la conveniencia para los usuarios y la visibilidad para los proveedores.
 
-Los posibles impulsores de ingresos incluyen el volumen de reservas y la amplitud de servicios ofrecidos. La investigación no aporta series detalladas de reservas, noches reservadas, ingresos por producto, comisiones o mezcla geográfica; por tanto, no permite cuantificar la contribución de cada driver.
+El análisis AOIF califica la posición competitiva como líder y describe un moat amplio, basado en marcas, escala internacional, amplitud de oferta, tráfico y experiencia acumulada. Sin embargo, estas conclusiones son evaluaciones del análisis aportado y no están acompañadas de métricas de retención, reservas directas, cuota de mercado, costes de adquisición o economía por reserva que permitan comprobar su magnitud y durabilidad.
 
-### Ventajas competitivas
-
-La investigación identifica como posibles fuentes de ventaja:
-
-- Reconocimiento de marca y escala global.
-- Amplitud de oferta de alojamientos y otros servicios de viaje.
-- Datos y posibles efectos de red entre viajeros y proveedores.
-- Capacidad de atraer demanda mediante marcas, aplicaciones, sitios web y canales de marketing.
-
-AOIF clasifica el moat como «amplio» y la posición competitiva como «líder». Son evaluaciones cualitativas del análisis aportado, no métricas independientes que demuestren la magnitud o durabilidad de esas ventajas. DDD también considera que la escala, las marcas y la amplitud de oferta podrían contribuir a un moat, pero señala que faltan métricas para validar su tamaño y duración.
-
-### Dinámica competitiva
-
-La distribución en línea está expuesta a competencia por tráfico y reservas, costes de marketing y alternativas directas de los proveedores. Entre los comparables o compañías relacionadas del sector figuran [[ABNB]] y [[CCL]]; la información disponible no ofrece una comparación directa de cuota, márgenes, costes de adquisición ni reservas frente a ellas.
+La industria se describe como competitiva, apoyada por la digitalización y la demanda de viajes, pero sensible al ciclo económico. Entre los competidores o compañías del mismo ámbito de inversión incluidas en el universo existente están [[ABNB]] y, en sentido más amplio, [[AMZN]]. La lista de compañías relacionadas también incluye [[CCL]], vinculada a la industria de viajes. Los inputs no ofrecen comparaciones operativas directas entre estas empresas.
 
 ## 3. Perfil Financiero
 
-Las cifras siguientes se reproducen tal como aparecen en los inputs de investigación. No se proporcionan estados financieros primarios, definiciones de métricas ni series comparables, por lo que no deben interpretarse como una validación independiente.
+Las cifras siguientes se reproducen de los análisis recibidos. Salvo donde se indica un periodo, no se proporcionaron fecha, definición detallada ni fuente financiera primaria; por tanto, no deben interpretarse como verificadas de manera independiente.
 
-| Métrica | Valor reportado | Fecha / alcance | Fuente indicada en la investigación |
-|---|---:|---|---|
-| Crecimiento de ingresos | 8,02% | Periodo no especificado | AOIF |
-| Margen operativo | 32,85% | TTM al 2026-09-30 | StockAnalysis, según DDD |
-| Flujo de caja libre (FCF) | USD 9,24 mil millones | TTM al 2026-09-30 | StockAnalysis, según DDD |
-| ROIC | 67,1% | Periodo no especificado | AOIF |
-| P/E | 16,41x | Fecha y base no especificadas | AOIF |
-| EV/EBITDA | 11,88x | Fecha y base no especificadas | AOIF |
+| Métrica | Cifra reportada | Periodo o limitación |
+|---|---:|---|
+| Flujo de caja libre (FCF) | USD 9.240 millones | TTM terminado el 2026-09-30, según DDD |
+| Crecimiento de ingresos | 8,02% | AOIF no especifica periodo ni fuente |
+| Margen operativo | 32,85% | AOIF no especifica periodo ni fuente |
+| ROIC | 67,1% | AOIF no especifica periodo ni fuente |
+| PER | 15,71x | AOIF no especifica fecha ni base de cálculo |
+| EV/EBITDA | 11,58x | AOIF no especifica fecha ni definición |
+| Rendimiento de FCF | 0% | Cifra de referencia de AOIF; metodología no especificada |
+| Conversión de beneficio a FCF | No verificable | AOIF señala que faltan datos para evaluarla |
 
-AOIF califica la tendencia financiera como estable. DDD considera favorables el FCF y el margen operativo reportados, pero advierte que no bastan por sí solos para validar la calidad o persistencia de la rentabilidad. AOIF indica que la conversión de FCF frente al beneficio neto no es cuantificable con la información disponible.
-
-**Estructura de capital:** no se aportan datos sobre efectivo, deuda, vencimientos, recompras, dividendos ni necesidades de capital. No es posible evaluar aquí la solvencia ni la política de distribución.
-
-**Discrepancia de crecimiento:** DDD identifica una discrepancia entre observaciones de crecimiento de ingresos de StockAnalysis y yfinance, pero no incluye las cifras ni su explicación. El 8,02% de AOIF no permite resolverla porque no se especifica el periodo o la base de cálculo.
+DDD califica la salud financiera como «adecuada» y la tendencia financiera como «estable» según AOIF, pero los inputs no incluyen series históricas comparables, balance, deuda, vencimientos, efectivo, recompras, dividendos ni conciliación entre beneficio y FCF. La cifra de FCF por sí sola no permite establecer su recurrencia o conversión.
 
 ## 4. Management y Gobierno Corporativo
 
-La evidencia disponible es insuficiente para valorar en detalle el liderazgo, la composición del consejo o la calidad de la supervisión corporativa.
+La evidencia disponible es insuficiente para evaluar de forma sustentada la calidad del liderazgo, la asignación de capital, la remuneración, la participación accionaria de insiders o la composición del consejo de administración.
 
-- AOIF califica la calidad del management como buena, el alineamiento de insiders como moderado y la asignación de capital como creadora de valor. No aporta datos o ejemplos que permitan verificar esas evaluaciones.
-- DDD señala que no se proporcionan datos verificables sobre remuneración, participación accionaria, recompras, adquisiciones o decisiones de asignación de capital.
-- No se incluyen composición del consejo, independencia de sus miembros, experiencia, comités, estructura de incentivos ni historial de sucesión.
+Los análisis presentan valoraciones no plenamente coincidentes: AOIF califica la calidad del management como «buena», la alineación de insiders como «moderada» y la asignación de capital como creadora de valor; DDD considera que la información no permite evaluar adecuadamente estas dimensiones y asigna una valoración más cautelosa. AOIF también advierte que sus conclusiones son provisionales y que sería necesario revisar resultados y documentos corporativos.
 
-Estas valoraciones deben considerarse provisionales hasta contrastarlas con documentación corporativa primaria.
+**Conclusión:** no hay datos de gobierno corporativo suficientes en los inputs para resolver esta diferencia ni para formular una conclusión independiente.
 
 ## 5. Tesis de Inversión
 
-**Tesis favorable:** BKNG podría beneficiarse de operar una plataforma global con marcas reconocidas y una oferta amplia de servicios de viaje. La escala, el reconocimiento de marca, la agregación de oferta y los posibles efectos de red pueden favorecer la atracción de viajeros y proveedores. La evidencia financiera aportada —margen operativo TTM de 32,85% y FCF TTM de USD 9,24 mil millones al 2026-09-30, ambos atribuidos a StockAnalysis por DDD— es compatible con una operación rentable, aunque requiere verificación y no prueba por sí sola la sostenibilidad de los resultados.
+### Caso alcista
 
-AOIF reporta además crecimiento de ingresos de 8,02% y ROIC de 67,1%, sin especificar periodos o metodología. Por ello, estas métricas son indicios preliminares, no una base suficiente para proyectar crecimiento o retornos futuros.
+- **Escala y amplitud de oferta:** la plataforma descrita conecta viajeros con una variedad de servicios y proveedores. Si esa amplitud mejora la conveniencia y la conversión de reservas, podría reforzar el valor de la plataforma para usuarios y proveedores. (AOIF, fecha no indicada)
+- **Marcas y alcance internacional:** Booking.com, Priceline y Agoda son identificadas en los inputs como marcas operadas por la compañía. El análisis plantea que su reconocimiento y alcance podrían apoyar la atracción de tráfico y la intermediación. (AOIF, fecha no indicada)
+- **Generación de caja reportada:** DDD registra FCF de USD 9.240 millones para los doce meses terminados el 2026-09-30. Si la cifra es correcta, comparable y sostenible, indicaría una capacidad relevante de generación de caja; los inputs no aportan una serie que permita comprobarlo.
+- **Indicadores operativos favorables, sujetos a verificación:** AOIF proporciona como referencias un crecimiento de ingresos del 8,02%, margen operativo del 32,85% y ROIC del 67,1%. No especifica sus periodos o fuentes, por lo que no deben tomarse como una tendencia confirmada.
+- **Posible expansión de reservas directas y eficiencia comercial:** DDD identifica como hipótesis de catalizador una mejora de eficiencia en adquisición de clientes o mayor expansión de reservas directas sin deterioro de la economía por reserva. La evidencia suministrada no confirma que esto ya esté ocurriendo.
 
-**Condición para confirmar la tesis:** resultados primarios que corroboren crecimiento, reservas, generación de caja y sostenibilidad de márgenes; además de evidencia de adquisición eficiente de clientes o mayor peso de reservas directas sin deterioro de la economía por reserva.
+**Síntesis:** la tesis potencial depende de que la escala y las marcas se traduzcan en crecimiento rentable y generación de caja sostenida. La clasificación de oportunidad de DDD es «quality at fair price», pero el propio análisis reconoce que la durabilidad del moat no está verificada con evidencia operativa suficiente.
 
 ## 6. Riesgos y Contra-Tesis
 
-1. **Competencia y costes de adquisición:** la competencia por tráfico y reservas podría elevar los gastos de marketing, reducir comisiones o presionar márgenes. Los proveedores también podrían captar más reservas en sus propios canales. AOIF califica este riesgo como de impacto alto y probabilidad alta; DDD lo considera de impacto alto y probabilidad media.
-2. **Ciclo económico y demanda de viajes:** una desaceleración, una disrupción o cambios en preferencias podrían reducir viajes y gasto discrecional. AOIF lo clasifica como de impacto alto y probabilidad media.
-3. **Durabilidad del moat no demostrada:** no se aportan métricas de cuota, retención, tráfico directo, costes de adquisición ni rentabilidad por reserva para comprobar que escala y marcas protejan la economía del negocio.
-4. **Calidad y comparabilidad de los datos:** la discrepancia de crecimiento identificada entre fuentes y la ausencia de periodos definidos para varias métricas limitan la confianza en el diagnóstico financiero.
-5. **Exposición ESG y cadena de suministro:** no se aportan auditorías, métricas de incidentes ni datos ESG. DDD califica el dominio como de riesgo medio, pero esa valoración no está respaldada por evidencia específica en los inputs.
+- **Adquisición de clientes y dependencia de canales externos:** cambios en algoritmos, costes o políticas de buscadores, publicidad y otros canales podrían encarecer la captación y presionar márgenes. DDD lo clasifica como riesgo de alto impacto y probabilidad media.
+- **Competencia y desintermediación:** plataformas rivales o proveedores que impulsen reservas directas podrían reducir reservas, comisiones o márgenes. DDD y AOIF identifican competencia intensa y presión potencial sobre el coste de adquisición. [[ABNB]] es una compañía relacionada para el seguimiento de competencia en plataformas de viajes.
+- **Sensibilidad macroeconómica:** una desaceleración económica u otros eventos que reduzcan la demanda de viajes y alojamiento podrían afectar los volúmenes de reservas. AOIF lo clasifica como riesgo de alto impacto y probabilidad media.
+- **Debilidad de la evidencia financiera:** las métricas de crecimiento, margen, ROIC y múltiplos carecen de fuente, definición o periodo en los inputs. La cifra de FCF TTM tampoco viene acompañada de una serie histórica o conciliación.
+- **Valoración y consenso no validados:** el precio, los objetivos y los múltiplos aportados podrían no ser comparables entre sí. DDD plantea expresamente que la cotización reportada y los objetivos deben contrastarse sobre la misma base.
+- **Riesgos ESG y de consumidores:** se señalan como áreas a investigar los impactos ambientales asociados al turismo y el transporte, la protección de datos y la protección del consumidor. Los inputs no cuantifican estos riesgos.
 
-**Triggers de falsación o deterioro de la tesis:**
-
-- Resultados primarios que muestren debilitamiento persistente de ingresos, reservas, márgenes o FCF.
-- Aumento de costes de adquisición o mayor dependencia de tráfico pagado sin mejora compensatoria en reservas o rentabilidad.
-- Evidencia de que el crecimiento de reservas directas o la eficiencia de marketing se deterioran.
-- Deterioro material de la demanda de viajes que afecte de forma persistente a los resultados.
-
-No se aportan umbrales cuantitativos para estos triggers.
+**Triggers de falsación de la tesis:** datos primarios que mostrasen deterioro persistente de ingresos, reservas, márgenes o FCF; evidencia de mayor coste de adquisición sin compensación en reservas o economía por reserva; o señales de que proveedores y viajeros se desplazan de forma material hacia canales alternativos. Los inputs no establecen umbrales cuantitativos para estas condiciones.
 
 ## 7. Catalizadores y Timeline
 
-Los catalizadores identificados son condicionales y de horizonte medio; no se proporcionan fechas concretas de resultados ni eventos corporativos.
+Los catalizadores identificados son condicionales: no se aporta un calendario de publicación ni una fecha específica para los eventos, salvo las fechas de corte indicadas para ciertos datos.
 
-| Catalizador | Fecha esperada | Impacto potencial | Probabilidad indicada | Estado de la evidencia |
-|---|---|---|---:|---|
-| Resultados que confirmen crecimiento de ingresos, generación de caja y sostenibilidad de márgenes | Medio plazo; sin fecha específica | Medio | 50% | Vigente; DDD no aporta evidencia de cumplimiento |
-| Evidencia de adquisición más eficiente de clientes o expansión de reservas directas sin deteriorar la economía por reserva | Medio plazo; sin fecha específica | Medio | 40% | Vigente; faltan métricas de adquisición, mezcla de tráfico y economía por reserva |
-
-Las probabilidades proceden de DDD y no se acompañan de una metodología cuantitativa. AOIF recomienda seguir reservas, noches reservadas, ingresos, márgenes, flujo de caja, costes de adquisición, mezcla de tráfico directo y pagado, y dependencia de motores de búsqueda.
+| Catalizador | Fecha esperada | Horizonte | Impacto / confianza | Estado y evidencia disponible |
+|---|---|---|---|---|
+| Resultados que confirmen crecimiento de ingresos, generación de caja y sostenibilidad de márgenes | Sin fecha específica en los inputs | Medio | Impacto medio; confianza baja; probabilidad indicada: 50% | Vigente según DDD. Los datos suministrados son referencias puntuales, no una serie temporal. |
+| Evidencia de mayor eficiencia de adquisición o expansión de reservas directas sin deterioro de la economía por reserva | Sin fecha específica en los inputs | Medio | Impacto medio; confianza baja; probabilidad indicada: 40% | Vigente según DDD. No se aportan métricas de adquisición, reservas directas o economía por reserva. |
+| Verificación de los indicadores financieros reportados | Sin fecha específica en los inputs | No especificado | No cuantificado | Requiere contrastar periodos, definiciones y fuentes primarias de las cifras de AOIF y DDD. |
 
 ## 8. Marco de Valoración
 
-No se proporciona una valoración intrínseca independiente. AOIF reporta múltiplos de P/E de 16,41x y EV/EBITDA de 11,88x, pero no especifica fecha, periodo de beneficios, cotización utilizada ni metodología. AOIF considera insuficiente el margen de seguridad y señala que no es posible estimar el valor intrínseco con los datos aportados.
+Los inputs no permiten estimar un valor intrínseco robusto. AOIF presenta PER de 15,71x y EV/EBITDA de 11,58x como referencias, pero no indica fecha, definición ni base financiera. También asigna un rendimiento de FCF de 0%, cifra cuya metodología no está explicada. Estos datos no bastan para derivar un precio objetivo independiente.
 
-DDD clasifica la opinión de valoración como «justo» y califica como «incierta» la hipótesis de error de mercado. Según ese análisis, la cotización observada fue de **USD 150,78 al 2026-12-01** y el consenso de objetivos de analistas se observó el **2026-12-02**, pero el input no incluye el valor del objetivo medio ni el rango completo. Por ello, no es posible reconstruir ni evaluar independientemente esa comparación.
+DDD informa, a fecha de evaluación **2026-12-31**, una cotización de **USD 144,42** y un objetivo medio de consenso de **USD 212,57**. También plantea escenarios a **2027-12-31**: **USD 150** en el caso bajista y **USD 267** en el alcista. Los escenarios se describen como anclas basadas en extremos observados del consenso, no como valoraciones independientes ni como garantía de resultados. DDD califica la valoración como «justa», pero considera incierto que exista un error de mercado.
 
-Los escenarios proporcionados por DDD usan extremos de objetivos observados como anclas, no como valoraciones fundamentales:
+**Limitaciones y supuestos clave:**
 
-| Escenario | Precio objetivo | Interpretación indicada |
-|---|---:|---|
-| Bajista | USD 150 | Mínimo del rango de objetivos observado; no es una valoración independiente |
-| Alcista | USD 267 | Máximo del rango de objetivos observado; requeriría respaldo del mercado |
+- La comparabilidad de cotización y objetivos no está confirmada; DDD señala expresamente esta pregunta abierta.
+- No se dispone de proyecciones de ingresos, márgenes, reservas, inversión, impuestos, deuda o acciones diluidas para construir una valoración por flujos de caja.
+- Los escenarios no incluyen supuestos operativos detallados ni un análisis de sensibilidad.
+- La diferencia entre la cotización reportada y los objetivos no demuestra por sí sola infravaloración.
 
-- **Horizonte del escenario:** 2027-12-02.
-- **Fecha de referencia del análisis:** 2026-12-02.
-- **Sensibilidad:** no se aportan supuestos de crecimiento, margen, descuento, múltiplos terminales, escenarios de reservas ni flujos de caja que permitan una sensibilidad propia.
-- **Conclusión:** los datos disponibles no permiten determinar un valor intrínseco ni concluir que exista un margen de seguridad adecuado. Los objetivos de analistas no sustituyen una valoración independiente.
+Para una valoración propia sería necesario verificar las cifras financieras, construir escenarios de crecimiento y márgenes, estimar la conversión a FCF y contrastar múltiplos comparables con periodos y definiciones homogéneos. Hasta entonces, el margen de seguridad no puede establecerse con confianza; AOIF lo califica como insuficiente.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Qué muestran los estados financieros, informes y presentaciones primarios más recientes sobre ingresos, reservas, noches reservadas, márgenes y flujo de caja?
-2. ¿Cuál es la explicación de la discrepancia entre las observaciones de crecimiento de ingresos de StockAnalysis y yfinance identificada por DDD? ¿Qué periodos, definiciones y monedas utiliza cada fuente?
-3. ¿Cómo se distribuyen ingresos, reservas y rentabilidad por región, marca y producto?
-4. ¿Qué proporción de las reservas procede de tráfico directo frente a canales pagados y motores de búsqueda? ¿Cómo evolucionan los costes de adquisición?
-5. ¿Cómo cambian la comisión efectiva, la economía por reserva y los márgenes según el canal y el producto?
-6. ¿Qué evidencia cuantitativa existe sobre cuota de mercado, retención de proveedores, efectos de red y durabilidad del moat frente a alternativas como [[ABNB]] y otros canales?
-7. ¿Cómo se reconcilian el FCF reportado, el beneficio neto y las necesidades de inversión, y qué factores explican la conversión de caja?
-8. ¿Cuál es la estructura de deuda y efectivo, y cuáles son las políticas recientes de dividendos y recompras?
-9. ¿Qué datos sustentan las evaluaciones de management y asignación de capital de AOIF? Revisar incentivos, propiedad de insiders, recompras, adquisiciones y gobierno corporativo.
-10. ¿Qué riesgos ESG o de cadena de suministro son materiales para la plataforma y qué controles o métricas los respaldan?
+1. ¿Son correctos y comparables la cotización de USD 144,42 al 2026-12-31 y los objetivos de consenso citados para esa fecha? ¿Qué representan exactamente el promedio y los extremos del rango?
+2. ¿Qué muestran los estados financieros y presentaciones primarias más recientes sobre ingresos, reservas, noches reservadas, precio medio, márgenes y FCF?
+3. ¿Cuál es la tendencia histórica del FCF y qué proporción del beneficio se convierte en caja? ¿Cómo se concilia el FCF TTM de USD 9.240 millones reportado por DDD con las métricas financieras auditadas?
+4. ¿A qué periodos y definiciones corresponden el crecimiento de ingresos de 8,02%, margen operativo de 32,85% y ROIC de 67,1% de AOIF?
+5. ¿Qué participación tienen las reservas directas y las originadas mediante canales de terceros? ¿Cómo evolucionan el coste de adquisición, la conversión y la economía por reserva?
+6. ¿Qué evidencia cuantitativa respalda la evaluación de moat amplio y liderazgo competitivo frente a plataformas y canales alternativos, incluidas compañías relacionadas como [[ABNB]]?
+7. ¿Cuál es la estructura de capital, el nivel de deuda y la política de asignación de capital? ¿Qué muestran los documentos corporativos sobre remuneración, participación de insiders y composición del consejo?
+8. ¿Qué exposición existe a cambios en costes o políticas de buscadores y publicidad, y cómo se ha comportado históricamente el gasto de adquisición de clientes?
+9. ¿Qué métricas y políticas permiten evaluar riesgos de protección de datos, consumidores e impactos ambientales relacionados con el turismo y el transporte?
 
-**Estado de la tesis:** activa, pero con validación incompleta. DDD no identifica evidencia de vulneración de las categorías de integridad evaluadas; también advierte que la falta de datos no equivale a ausencia de riesgos. La decisión final queda pendiente de confirmación con fuentes primarias y de una valoración independiente.
+**Fuentes disponibles en los inputs:** análisis DDD, con referencias fechadas al 2026-09-30 y al 2026-12-31; análisis AOIF, sin fecha de elaboración indicada. No se proporcionaron enlaces ni citas a documentos primarios.
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[ABNB|Airbnb, Inc.]], [[AMZN|Amazon.com, Inc.]], [[ANF|Abercrombie & Fitch Co.]], [[AVY|Avery Dennison Corporation]], [[CCL|Carnival Corporation Ltd.]], [[DECK|Deckers Outdoor Corporation]], [[EBAY|eBay Inc.]], [[ETSY|Etsy, Inc.]], [[GM|General Motors Company]], [[HD|The Home Depot, Inc.]], [[HMC|Honda Motor Co., Ltd.]], [[HOG|Harley-Davidson, Inc.]], [[RACE|Ferrari N.V.]], [[ROST|Ross Stores, Inc.]], [[SBUX|Starbucks Corporation]], [[TJX|The TJX Companies, Inc.]], [[TM|Toyota Motor Corporation]], [[URBN|Urban Outfitters, Inc.]]
+- **Same Sector**: [[ABNB|Airbnb, Inc.]], [[AMZN|Amazon.com, Inc.]], [[ANF|Abercrombie & Fitch Co.]], [[AVY|Avery Dennison Corporation]], [[CCL|Carnival Corporation Ltd.]], [[DECK|Deckers Outdoor Corporation]], [[EBAY|eBay Inc.]], [[ETSY|Etsy, Inc.]], [[GM|General Motors Company]], [[HD|The Home Depot, Inc.]], [[HMC|Honda Motor Co., Ltd.]], [[HOG|Harley-Davidson, Inc.]], [[ORLY|O'Reilly Automotive, Inc.]], [[RACE|Ferrari N.V.]], [[ROST|Ross Stores, Inc.]], [[SBUX|Starbucks Corporation]], [[TJX|The TJX Companies, Inc.]], [[TM|Toyota Motor Corporation]], [[URBN|Urban Outfitters, Inc.]]
 - **Same Industry**: [[ABNB|Airbnb, Inc.]], [[CCL|Carnival Corporation Ltd.]]
