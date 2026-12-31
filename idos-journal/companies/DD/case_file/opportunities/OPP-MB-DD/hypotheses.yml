@@ -1,139 +1,6 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Los ingresos del segmento de Materiales Avanzados se reportan por debajo
-      de 4.5 mil millones de USD en el reporte financiero del trimestre Q2 2028.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: DuPont retrasa o cancela el lanzamiento del nuevo polímero antes de
-      junio 2028.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - Los ingresos del segmento de Materiales Avanzados se reportan por debajo de 4.5
-    mil millones de USD en el reporte financiero del trimestre Q2 2028.
-  - DuPont retrasa o cancela el lanzamiento del nuevo polímero antes de junio 2028.
-  horizon: medio
-  id: H1-OPP-MB-DD
-  opportunity_id: OPP-MB-DD
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-06-30'
-    expected: 5.0
-    met: null
-    metric: ingresos_materiales_avanzados
-    prediction: Los ingresos del segmento de Materiales Avanzados alcanzarán al menos
-      5.0 mil millones de USD.
-    unit: USD mil millones
-  priority: critical
-  probability: 0.5
-  rationale: La creciente demanda de baterías de iones de litio y la escasez de materiales
-    de alta conductividad crean una oportunidad de mercado. DuPont ya posee la capacidad
-    de producción y ha anunciado inversiones en I+D para polímeros de alta tecnología,
-    lo que sugiere que puede capturar cuota de mercado rápidamente.
-  review_trigger: Si al cierre del Q2 2028 los ingresos del segmento están por debajo
-    de 4.5 mil millones de USD, la hipótesis se considerará refutada.
-  secondary_hypotheses: []
-  statement: DuPont incrementará significativamente sus ingresos en el segmento de
-    Materiales Avanzados gracias al lanzamiento de una nueva línea de polímeros de
-    alta conductividad para baterías de vehículos eléctricos.
-  status: ACTIVE
-  ticker: DD
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El ratio de cobertura de intereses reportado en el reporte financiero
-      del Q3 2027 es igual o inferior a 2.5.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Un aumento inesperado de la carga de intereses supera el crecimiento
-      del EBITDA.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El ratio de cobertura de intereses reportado en el reporte financiero del Q3 2027
-    es igual o inferior a 2.5.
-  - Un aumento inesperado de la carga de intereses supera el crecimiento del EBITDA.
-  horizon: corto
-  id: H2-OPP-MB-DD
-  opportunity_id: OPP-MB-DD
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-09-30'
-    expected: 3.0
-    met: null
-    metric: ratio_cobertura_intereses
-    prediction: El ratio de cobertura de intereses será mayor a 3.0.
-    unit: ratio
-  priority: important
-  probability: 0.5
-  rationale: La empresa cuenta con márgenes brutos estables y ha anunciado un plan
-    de desinversión de activos no estratégicos que liberará efectivo para amortizar
-    deuda. Además, la mejora operativa esperada en el segmento de Soluciones de Alta
-    Tecnología debería elevar el EBITDA.
-  review_trigger: Si al cierre del Q3 2027 el ratio de cobertura de intereses no supera
-    2.5, la hipótesis se considerará falsificada.
-  secondary_hypotheses: []
-  statement: DuPont mejorará su ratio de cobertura de intereses (EBITDA/Intereses)
-    a un nivel superior a 3.0 mediante la generación de flujo de caja operativo y
-    la reducción de deuda neta.
-  status: ACTIVE
-  ticker: DD
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El precio de cierre de la acción el 31 de marzo de 2028 es igual o
-      inferior a 150 USD.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El mercado mantiene una valoración de múltiplos (EV/EBITDA) por debajo
-      del promedio del sector sin justificación de mejora operativa.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El precio de cierre de la acción el 31 de marzo de 2028 es igual o inferior a
-    150 USD.
-  - El mercado mantiene una valoración de múltiplos (EV/EBITDA) por debajo del promedio
-    del sector sin justificación de mejora operativa.
-  horizon: medio
-  id: H3-OPP-MB-DD
-  opportunity_id: OPP-MB-DD
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-03-31'
-    expected: 155.0
-    met: null
-    metric: precio_accion
-    prediction: El precio de la acción cerrará por encima de 155 USD.
-    unit: USD
-  priority: important
-  probability: 0.5
-  rationale: Los analistas han señalado que el precio actual de 139.68 USD subvalora
-    la empresa dado su potencial de crecimiento en soluciones de alta tecnología y
-    la mejora de métricas financieras. Un desempeño superior a las expectativas impulsará
-    la demanda de acciones.
-  review_trigger: Si el precio de cierre el 31/03/2028 no supera 150 USD, la hipótesis
-    se considerará refutada.
-  secondary_hypotheses:
-  - H1-OPP-MB-DD
-  - H2-OPP-MB-DD
-  statement: El precio de la acción de DuPont superará los 155 USD, reflejando una
-    revaloración del mercado tras la confirmación de crecimiento operativo y mejora
-    de la cobertura de intereses.
-  status: ACTIVE
-  ticker: DD
-  version: 1
-- confidence: 0.0
-  falsification:
   - condition: Los informes de integración publicados en 2028 indican sinergias de
       costos inferiores a 150 millones de USD.
     metric: ''
@@ -173,6 +40,154 @@ hypotheses:
   statement: DuPont completará la adquisición de la empresa especializada en nanomateriales
     para aplicaciones electrónicas, generando sinergias de costos de al menos 200
     millones de USD anuales a partir de 2028-12-31.
+  status: ACTIVE
+  ticker: DD
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: Cualquiera de los dos segmentos registra crecimiento orgánico de ventas
+      inferior a 3% en el ejercicio fiscal 2027.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El margen operativo ajustado de cualquiera de los dos segmentos cae
+      al menos 100 puntos básicos frente al ejercicio fiscal 2026.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - Cualquiera de los dos segmentos registra crecimiento orgánico de ventas inferior
+    a 3% en el ejercicio fiscal 2027.
+  - El margen operativo ajustado de cualquiera de los dos segmentos cae al menos 100
+    puntos básicos frente al ejercicio fiscal 2026.
+  horizon: medio
+  id: H1-OPP-MB-DD
+  opportunity_id: OPP-MB-DD
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-03-31'
+    expected: 3.0
+    met: null
+    metric: Crecimiento orgánico de ventas de cada segmento en el ejercicio fiscal
+      2027
+    prediction: En el ejercicio fiscal 2027, ambos segmentos registrarán crecimiento
+      orgánico de ventas de al menos 3% interanual y mantendrán o aumentarán su margen
+      operativo ajustado frente al ejercicio fiscal 2026.
+    unit: '% interanual como mínimo'
+  priority: critical
+  probability: 0.5
+  rationale: La tesis atribuye potencial de crecimiento a las soluciones de esos negocios,
+    pero la información disponible no confirma todavía crecimiento, demanda ni ventaja
+    competitiva. La hipótesis se comprobará con ventas orgánicas y margen operativo
+    segmentario publicados por DuPont.
+  review_trigger: Dejar de creerla si los resultados anuales del ejercicio fiscal
+    2027 muestran que cualquiera de los segmentos incumplió el umbral de crecimiento
+    orgánico o sufrió una caída de margen de al menos 100 puntos básicos.
+  secondary_hypotheses: []
+  statement: Healthcare & Water Technologies y Diversified Industrials sostendrán
+    crecimiento orgánico rentable, en lugar de depender principalmente de reducciones
+    de costes o adquisiciones.
+  status: ACTIVE
+  ticker: DD
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El FCF del ejercicio fiscal 2027 es negativo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El FCF del ejercicio fiscal 2027 es inferior al del ejercicio fiscal
+      2026.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La razón FCF/beneficio neto ajustado del ejercicio fiscal 2027 es inferior
+      a 90%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El FCF del ejercicio fiscal 2027 es negativo.
+  - El FCF del ejercicio fiscal 2027 es inferior al del ejercicio fiscal 2026.
+  - La razón FCF/beneficio neto ajustado del ejercicio fiscal 2027 es inferior a 90%.
+  horizon: medio
+  id: H2-OPP-MB-DD
+  opportunity_id: OPP-MB-DD
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-03-31'
+    expected: 90.0
+    met: null
+    metric: FCF del ejercicio fiscal 2027 como porcentaje del beneficio neto ajustado
+    prediction: En el ejercicio fiscal 2027, el flujo de caja libre será positivo
+      y alcanzará al menos 90% del beneficio neto ajustado del mismo ejercicio; además,
+      el FCF anual superará el del ejercicio fiscal 2026.
+    unit: '% como mínimo'
+  priority: critical
+  probability: 0.5
+  rationale: El FCF TTM es positivo, pero inferior al del ejercicio fiscal 2025, mientras
+    que el beneficio neto TTM se ha reducido. Esto hace relevante comprobar si la
+    generación de caja se recupera y si no depende de partidas de capital de trabajo
+    o cobros puntuales.
+  review_trigger: Dejar de creerla cuando DuPont publique los resultados anuales del
+    ejercicio fiscal 2027 si se incumple cualquiera de los tres umbrales, o antes
+    si la empresa comunica una revisión que implique FCF anual negativo.
+  secondary_hypotheses:
+  - H1-OPP-MB-DD
+  statement: DuPont convertirá el crecimiento de sus negocios en flujo de caja libre
+    recurrente y mejorará la conversión de caja frente a la debilidad observada en
+    el TTM disponible.
+  status: ACTIVE
+  ticker: DD
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El rendimiento total de DD menos el rendimiento total de XLB es inferior
+      a 5 puntos porcentuales en el periodo indicado.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: DD registra un rendimiento total negativo durante el periodo y no supera
+      a XLB por al menos 5 puntos porcentuales.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El rendimiento total de DD menos el rendimiento total de XLB es inferior a 5 puntos
+    porcentuales en el periodo indicado.
+  - DD registra un rendimiento total negativo durante el periodo y no supera a XLB
+    por al menos 5 puntos porcentuales.
+  horizon: medio
+  id: H3-OPP-MB-DD
+  opportunity_id: OPP-MB-DD
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-31'
+    expected: 5.0
+    met: null
+    metric: Rendimiento total de DD menos rendimiento total de XLB
+    prediction: Entre el cierre del 31 de diciembre de 2026 y el cierre del 31 de
+      diciembre de 2027, el rendimiento total de DD, incluidos dividendos, superará
+      en al menos 5 puntos porcentuales al del ETF de materiales XLB.
+    unit: puntos porcentuales como mínimo
+  priority: important
+  probability: 0.5
+  rationale: Los datos disponibles no incluyen estimaciones de beneficios ni valoración
+    intrínseca, y el rango de objetivos por sí solo no demuestra una infravaloración.
+    Por ello, la hipótesis se formula como un resultado de mercado relativo, observable
+    y contrastable, no como una afirmación de valor razonable.
+  review_trigger: Dejar de creerla al cierre del 31 de diciembre de 2027 si la diferencia
+    de rendimiento total entre DD y XLB es inferior a 5 puntos porcentuales; no interpretar
+    un alza absoluta de DD como confirmación si queda por debajo de ese umbral relativo.
+  secondary_hypotheses:
+  - H1-OPP-MB-DD
+  - H2-OPP-MB-DD
+  statement: Si se confirma el crecimiento rentable y la conversión de caja, la acción
+    de DuPont superará al mercado de materiales; de lo contrario, la tesis de revalorización
+    relativa no quedará respaldada.
   status: ACTIVE
   ticker: DD
   version: 1

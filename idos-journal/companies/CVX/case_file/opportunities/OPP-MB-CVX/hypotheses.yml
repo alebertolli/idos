@@ -43,19 +43,17 @@ hypotheses:
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La producción neta total de 2027 es igual o inferior a la de 2026.
+  - condition: La producción promedio de 2027 resulta inferior a la de 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía no publica datos comparables que permitan calcular la variación
-      interanual antes de la fecha objetivo.
+  - condition: La producción promedio de 2027 aumenta menos de 2% frente a 2026.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La producción neta total de 2027 es igual o inferior a la de 2026.
-  - La compañía no publica datos comparables que permitan calcular la variación interanual
-    antes de la fecha objetivo.
+  - La producción promedio de 2027 resulta inferior a la de 2026.
+  - La producción promedio de 2027 aumenta menos de 2% frente a 2026.
   horizon: medio
   id: H1-OPP-MB-CVX
   opportunity_id: OPP-MB-CVX
@@ -63,51 +61,43 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-03-31'
-    expected: 3.0
+    expected: 2.0
     met: null
-    metric: Variación interanual de producción neta total
-    prediction: La producción neta total reportada para el ejercicio 2027 será al
-      menos un 3% superior a la producción neta total reportada para 2026, usando
-      la misma definición y unidad de medida.
-    unit: '% mínimo'
+    metric: Variación interanual de la producción promedio de hidrocarburos
+    prediction: La producción promedio anual de hidrocarburos reportada por Chevron
+      para 2027 será al menos 2% superior a la de 2026.
+    unit: porcentaje mínimo
   priority: important
   probability: 0.5
-  rationale: La integración de actividades Upstream y Downstream ofrece una base empresarial
-    diversificada, pero el contexto no aporta datos de producción, proyectos, declinación
-    de activos ni objetivos operativos. Por ello, esta es una hipótesis provisional
-    que debe contrastarse con los informes de la compañía, no una conclusión respaldada
-    por la información disponible.
-  review_trigger: Dejar de creerla si Chevron informa que la producción neta total
-    de 2027 no superó la de 2026, o si una revisión oficial reduce la variación calculada
-    a 0% o menos.
+  rationale: La escala y diversificación de sus operaciones upstream pueden permitir
+    que nuevos proyectos y mejoras de producción compensen los descensos naturales
+    de los campos existentes. La información disponible no confirma ese crecimiento,
+    por lo que la hipótesis depende de los volúmenes efectivamente reportados.
+  review_trigger: Dejar de creerla si los resultados oficiales de 2027 muestran crecimiento
+    inferior al 2% frente a 2026, o si Chevron reduce antes de finalizar 2027 su previsión
+    anual de producción por debajo de ese umbral.
   secondary_hypotheses: []
-  statement: Chevron aumentará su producción neta total en 2027 frente a 2026, lo
-    que indicaría crecimiento operativo pese a la falta de datos de producción en
-    el contexto disponible.
+  statement: Chevron aumentará su producción promedio de hidrocarburos en 2027 frente
+    a 2026, reflejando crecimiento operativo neto en sus activos.
   status: ACTIVE
   ticker: CVX
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El FCF de FY 2027 es igual o inferior a USD 16.592 millones.
+  - condition: El flujo de caja libre de 2027 es inferior al 90% del de 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El FCF de FY 2027 es igual o superior a USD 34.074 millones, por lo
-      que no se cumple la predicción de normalización parcial.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La compañía modifica la definición de FCF de modo que las cifras no
-      sean comparables.
+  - condition: Chevron no publica información suficiente para reconciliar flujo de
+      caja operativo e inversiones de capital con una definición comparable para ambos
+      años.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El FCF de FY 2027 es igual o inferior a USD 16.592 millones.
-  - El FCF de FY 2027 es igual o superior a USD 34.074 millones, por lo que no se
-    cumple la predicción de normalización parcial.
-  - La compañía modifica la definición de FCF de modo que las cifras no sean comparables.
+  - El flujo de caja libre de 2027 es inferior al 90% del de 2026.
+  - Chevron no publica información suficiente para reconciliar flujo de caja operativo
+    e inversiones de capital con una definición comparable para ambos años.
   horizon: medio
   id: H2-OPP-MB-CVX
   opportunity_id: OPP-MB-CVX
@@ -115,80 +105,74 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-03-31'
-    expected: 25000.0
+    expected: 90.0
     met: null
-    metric: FCF de FY 2027
-    prediction: El FCF de FY 2027 será superior a USD 16.592 millones e inferior a
-      USD 34.074 millones, calculado con la misma definición contable utilizada para
-      las cifras de referencia.
-    unit: USD millones; intervalo previsto superior a 16592 e inferior a 34074
+    metric: FCF 2027 como proporción del FCF 2026
+    prediction: El flujo de caja libre de 2027, calculado como flujo de caja operativo
+      menos inversiones de capital, será al menos 90% del flujo de caja libre reportado
+      para 2026, usando la misma definición contable y cifras publicadas por la compañía.
+    unit: porcentaje mínimo
   priority: critical
   probability: 0.5
-  rationale: El FCF TTM reportado al 2026-09-30 fue USD 34.074 millones, frente a
-    USD 16.592 millones en FY 2025. La diferencia no está explicada en el contexto
-    y no permite atribuirla a mejoras estructurales; la hipótesis plantea, de forma
-    conservadora, que el FCF anual de 2027 conservará parte de ese nivel, pero no
-    todo. Los precios de materias primas, el capital de trabajo, las inversiones y
-    los gastos de capital pueden alterar el resultado.
-  review_trigger: Dejar de creerla cuando Chevron publique el FCF anual de 2027 o,
-    como señal anticipada, si los resultados acumulados y la guía oficial hacen imposible
-    que el FCF anual quede dentro del intervalo previsto.
+  rationale: 'La evidencia disponible advierte que el avance del FCF TTM necesita
+    validación y no prueba una tendencia sostenible. La hipótesis plantea una prueba
+    concreta de persistencia: que el flujo de caja libre anual no se deteriore sustancialmente
+    frente al año de referencia, pese a la variabilidad del negocio energético.'
+  review_trigger: Dejar de creerla cuando el Form 10-K de 2027 muestre una caída superior
+    al 10% frente a 2026 bajo una definición comparable, o si Chevron modifica la
+    presentación de las métricas de modo que no permita una comparación verificable.
   secondary_hypotheses:
   - H1-OPP-MB-CVX
-  statement: El flujo de caja libre de Chevron se mantendrá en 2027 por encima de
-    su nivel de FY 2025, aunque será inferior al dato TTM reportado al 2026-09-30.
+  statement: La generación de flujo de caja libre de Chevron se mantendrá en 2027
+    cerca de su nivel de 2026, en vez de que el avance del FCF TTM reportado resulte
+    ser un pico transitorio.
   status: ACTIVE
   ticker: CVX
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total de CVX supera al de XLE por más de 5 puntos porcentuales
-      en el intervalo indicado.
+  - condition: El rendimiento total de CVX supera al de XLE por menos de 5 puntos
+      porcentuales.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La diferencia entre los rendimientos totales de CVX y XLE es igual
-      o superior a 0 puntos porcentuales.
+  - condition: CVX obtiene un rendimiento total inferior al de XLE durante el período.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total de CVX supera al de XLE por más de 5 puntos porcentuales
-    en el intervalo indicado.
-  - La diferencia entre los rendimientos totales de CVX y XLE es igual o superior
-    a 0 puntos porcentuales.
+  - El rendimiento total de CVX supera al de XLE por menos de 5 puntos porcentuales.
+  - CVX obtiene un rendimiento total inferior al de XLE durante el período.
   horizon: medio
   id: H3-OPP-MB-CVX
   opportunity_id: OPP-MB-CVX
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
-    expected: -5.0
+    deadline: '2027-12-31'
+    expected: 5.0
     met: null
-    metric: Rendimiento total de CVX menos rendimiento total de XLE
-    prediction: El rendimiento total de CVX, incluidos dividendos, entre el cierre
-      del 2026-12-02 y el cierre del 2027-12-02 será al menos 5 puntos porcentuales
-      inferior al rendimiento total de XLE durante el mismo intervalo.
-    unit: puntos porcentuales o menos
-  priority: informational
+    metric: Exceso de rendimiento total de CVX frente a XLE
+    prediction: Desde el cierre del 2026-12-31 hasta el cierre del 2027-12-31, el
+      rendimiento total de CVX superará al rendimiento total de XLE en al menos 5
+      puntos porcentuales.
+    unit: puntos porcentuales
+  priority: important
   probability: 0.5
-  rationale: El contexto señala que el FCF TTM aumentó frente a FY 2025, pero no explica
-    los factores del cambio ni proporciona supuestos verificables de valoración, retornos
-    sobre capital, reinversión o expectativas operativas. Por tanto, no demuestra
-    que el mercado esté equivocado ni que Chevron merezca una revaloración relativa.
-    La hipótesis es una prueba comparativa de mercado, no una estimación de valor
-    intrínseco.
-  review_trigger: Dejar de creerla al cierre del 2027-12-02 si CVX iguala o supera
-    el rendimiento total de XLE; también revisar la hipótesis antes si se publican
-    datos verificables que muestren una mejora sostenida de FCF, retornos sobre capital
-    y crecimiento operativo no reflejada en las expectativas de mercado.
+  rationale: La evidencia disponible no permite determinar si el mercado está subestimando
+    la calidad de los activos o la sostenibilidad de los flujos de caja. Esta hipótesis
+    convierte esa posible brecha de percepción en una prueba relativa frente a un
+    referente sectorial, incluyendo dividendos y otros componentes del rendimiento
+    total.
+  review_trigger: Dejar de creerla si, al cierre del 2027-06-30, CVX acumula un rendimiento
+    total inferior al de XLE por más de 10 puntos porcentuales y no hay evidencia
+    publicada de mejora operativa o financiera que justifique mantener la tesis hasta
+    el vencimiento.
   secondary_hypotheses:
   - H2-OPP-MB-CVX
-  statement: Durante los doce meses posteriores al 2026-12-02, la acción de Chevron
-    tendrá un rendimiento total inferior al de un fondo cotizado diversificado del
-    sector energético estadounidense, al no existir en la información disponible evidencia
-    suficiente para justificar una prima de valoración o una ventaja de crecimiento.
+  statement: En los próximos doce meses, la acción de Chevron superará el rendimiento
+    total del ETF Energy Select Sector SPDR (XLE), porque el mercado terminará reconociendo
+    una mayor resiliencia de sus flujos de caja y de su cartera integrada.
   status: ACTIVE
   ticker: CVX
   version: 1

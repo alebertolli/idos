@@ -1,177 +1,6 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El volumen consolidado de cemento de 2027 cae más de 1% frente a 2026.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El margen EBITDA comparable de 2027 queda más de 100 puntos básicos
-      por debajo del de 2026.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La compañía atribuye la caída del margen principalmente a una incapacidad
-      persistente para trasladar precios o controlar costos, y no a un factor temporal
-      claramente delimitado.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El volumen consolidado de cemento de 2027 cae más de 1% frente a 2026.
-  - El margen EBITDA comparable de 2027 queda más de 100 puntos básicos por debajo
-    del de 2026.
-  - La compañía atribuye la caída del margen principalmente a una incapacidad persistente
-    para trasladar precios o controlar costos, y no a un factor temporal claramente
-    delimitado.
-  horizon: medio
-  id: H1-OPP-COMPOUNDER-CX-0001
-  opportunity_id: OPP-COMPOUNDER-CX-0001
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-03-31'
-    expected: 1.0
-    met: null
-    metric: Crecimiento anual del volumen consolidado de cemento en 2027
-    prediction: En el ejercicio 2027, el volumen consolidado de cemento crecerá al
-      menos 1% frente a 2026 y el margen EBITDA comparable anual no caerá más de 100
-      puntos básicos frente al reportado para 2026.
-    unit: porcentaje mínimo frente a 2026
-  priority: critical
-  probability: 0.5
-  rationale: La tesis atribuye valor a la escala y a las ventajas logísticas locales
-    de CEMEX. Si estas permiten trasladar costos y sostener la eficiencia, los volúmenes
-    y el margen EBITDA comparable deberían resistir aun con condiciones cíclicas.
-    El contexto disponible no demuestra que esto ya esté ocurriendo; debe comprobarse
-    con resultados futuros.
-  review_trigger: Dejar de creerla si los resultados anuales de 2027, publicados antes
-    del 2028-03-31, muestran una caída de volumen superior a 1% o una contracción
-    del margen EBITDA comparable superior a 100 puntos básicos frente a 2026.
-  secondary_hypotheses: []
-  statement: CEMEX mantendrá crecimiento de volúmenes y protegerá sus márgenes operativos
-    durante 2027, señal de que la demanda y las mejoras operativas pueden compensar
-    la ciclicidad y las presiones de costos.
-  status: ACTIVE
-  ticker: CX
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El flujo de efectivo de operación menos inversiones de capital es igual
-      o inferior a cero en los cuatro trimestres acumulados hasta el 2027-12-31.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La métrica resulta inferior al 5% de los ingresos del período.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El umbral solo se alcanza al incluir ingresos por desinversiones u
-      otras entradas no operativas.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El flujo de efectivo de operación menos inversiones de capital es igual o inferior
-    a cero en los cuatro trimestres acumulados hasta el 2027-12-31.
-  - La métrica resulta inferior al 5% de los ingresos del período.
-  - El umbral solo se alcanza al incluir ingresos por desinversiones u otras entradas
-    no operativas.
-  horizon: medio
-  id: H2-OPP-COMPOUNDER-CX-0001
-  opportunity_id: OPP-COMPOUNDER-CX-0001
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-03-31'
-    expected: 5.0
-    met: null
-    metric: Flujo de efectivo de operación menos inversiones de capital como porcentaje
-      de ingresos, cuatro trimestres acumulados
-    prediction: Para los cuatro trimestres acumulados hasta el 2027-12-31, el flujo
-      de caja libre calculado como flujo de efectivo de operación menos inversiones
-      de capital será positivo y equivaldrá al menos al 5% de los ingresos del mismo
-      período, excluyendo ingresos por desinversiones de la medición.
-    unit: porcentaje mínimo
-  priority: critical
-  probability: 0.5
-  rationale: El FCF TTM mencionado en el contexto es una señal que requiere validación,
-    no evidencia de generación normalizada. La hipótesis es que una operación rentable,
-    junto con una inversión y un capital de trabajo disciplinados, sostendrá la conversión
-    de caja. Debe distinguirse el flujo recurrente de entradas extraordinarias.
-  review_trigger: Dejar de creerla si los estados financieros publicados hasta el
-    2028-03-31 muestran que el flujo de efectivo de operación menos inversiones de
-    capital de los cuatro trimestres terminados el 2027-12-31 fue inferior al 5% de
-    los ingresos, o no fue positivo.
-  secondary_hypotheses:
-  - H1-OPP-COMPOUNDER-CX-0001
-  statement: CEMEX convertirá una parte sustancial de su actividad en caja durante
-    los próximos cuatro trimestres, sin depender principalmente de desinversiones
-    para alcanzar el umbral previsto.
-  status: ACTIVE
-  ticker: CX
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: La razón deuda neta/EBITDA al cierre de 2027 es igual o superior a
-      la de cierre de 2026.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La reducción observada depende de reclasificaciones o cambios de definición
-      no comparables, en vez de una disminución de deuda neta o un aumento operativo
-      del EBITDA.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La deuda neta aumenta frente al cierre de 2026 sin que la compañía
-      identifique una inversión estratégica cuantificada y financiable que explique
-      el incremento.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - La razón deuda neta/EBITDA al cierre de 2027 es igual o superior a la de cierre
-    de 2026.
-  - La reducción observada depende de reclasificaciones o cambios de definición no
-    comparables, en vez de una disminución de deuda neta o un aumento operativo del
-    EBITDA.
-  - La deuda neta aumenta frente al cierre de 2026 sin que la compañía identifique
-    una inversión estratégica cuantificada y financiable que explique el incremento.
-  horizon: medio
-  id: H3-OPP-COMPOUNDER-CX-0001
-  opportunity_id: OPP-COMPOUNDER-CX-0001
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-03-31'
-    expected: -0.2
-    met: null
-    metric: Variación de deuda neta/EBITDA comparable entre cierre de 2026 y cierre
-      de 2027
-    prediction: Al cierre de 2027, la razón deuda neta/EBITDA comparable será al menos
-      0,2 veces menor que la reportada al cierre de 2026, usando definiciones consistentes
-      y excluyendo ajustes que impidan la comparación.
-    unit: veces como máximo
-  priority: important
-  probability: 0.5
-  rationale: La tesis depende de que la caja sea sostenible y de que exista disciplina
-    de capital. Una reducción de deuda neta relativa al EBITDA, medida con una definición
-    comparable, sería evidencia observable de que la generación de caja mejora el
-    balance. El contexto no aporta una serie de deuda y EBITDA suficiente para establecer
-    el nivel actual.
-  review_trigger: Dejar de creerla si los resultados de cierre de 2027 publicados
-    antes del 2028-03-31 muestran una reducción inferior a 0,2 veces o una razón de
-    deuda neta/EBITDA superior a la de cierre de 2026 bajo criterios comparables.
-  secondary_hypotheses:
-  - H2-OPP-COMPOUNDER-CX-0001
-  statement: CEMEX reducirá su apalancamiento neto durante 2027, de modo que la generación
-    de caja se traduzca en mayor resiliencia financiera y no sea absorbida por un
-    aumento de deuda.
-  status: ACTIVE
-  ticker: CX
-  version: 1
-- confidence: 0.0
-  falsification:
   - condition: El rendimiento total de CX menos el rendimiento total del S&P 500 es
       inferior a 5 puntos porcentuales en el período definido.
     metric: ''
@@ -226,6 +55,169 @@ hypotheses:
   statement: Si CEMEX confirma la resiliencia operativa y la conversión de caja previstas,
     su acción tendrá un rendimiento total superior al de un referente amplio de renta
     variable durante los siguientes doce meses.
+  status: ACTIVE
+  ticker: CX
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El margen de EBITDA ajustado comparable de 2027 mejora menos de 0,5
+      puntos porcentuales frente a 2026.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El margen disminuye frente a 2026.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La mejora comunicada depende principalmente de cambios de perímetro
+      o divisas y desaparece al comparar operaciones equivalentes.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El margen de EBITDA ajustado comparable de 2027 mejora menos de 0,5 puntos porcentuales
+    frente a 2026.
+  - El margen disminuye frente a 2026.
+  - La mejora comunicada depende principalmente de cambios de perímetro o divisas
+    y desaparece al comparar operaciones equivalentes.
+  horizon: medio
+  id: H1-OPP-COMPOUNDER-CX-0001
+  opportunity_id: OPP-COMPOUNDER-CX-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-03-31'
+    expected: 0.5
+    met: null
+    metric: Variación del margen de EBITDA ajustado comparable frente al ejercicio
+      2026
+    prediction: En el ejercicio 2027, el margen de EBITDA ajustado reportado por CEMEX,
+      calculado sobre ventas netas y en base comparable, será al menos 0,5 puntos
+      porcentuales superior al del ejercicio 2026.
+    unit: puntos porcentuales
+  priority: critical
+  probability: 0.5
+  rationale: La integración puede coordinar producción, logística y distribución,
+    sostener precios y mezcla, y amortiguar variaciones de volumen. El contexto disponible
+    plantea esta capacidad como posible fuente de resiliencia, pero no aporta resultados
+    comparables que la confirmen; por eso la hipótesis exige una mejora medible frente
+    a 2026.
+  review_trigger: Dejar de creerla si los resultados anuales de 2027 muestran una
+    mejora comparable inferior a 0,5 puntos porcentuales, o si dos trimestres consecutivos
+    de 2027 registran una caída interanual del margen comparable.
+  secondary_hypotheses: []
+  statement: La red integrada de producción y distribución de CEMEX permitirá mejorar
+    la rentabilidad operativa comparable durante 2027, aun en un entorno cíclico.
+  status: ACTIVE
+  ticker: CX
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El flujo de caja libre anual de 2027 es inferior a 500 millones de
+      dólares.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El flujo de caja libre es positivo solo antes de inversión en activos
+      o de pagos financieros que la definición publicada excluya.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La conciliación muestra que la cifra depende de una liberación de capital
+      de trabajo no recurrente que no se sostiene en el resto del año.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El flujo de caja libre anual de 2027 es inferior a 500 millones de dólares.
+  - El flujo de caja libre es positivo solo antes de inversión en activos o de pagos
+    financieros que la definición publicada excluya.
+  - La conciliación muestra que la cifra depende de una liberación de capital de trabajo
+    no recurrente que no se sostiene en el resto del año.
+  horizon: medio
+  id: H2-OPP-COMPOUNDER-CX-0001
+  opportunity_id: OPP-COMPOUNDER-CX-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-03-31'
+    expected: 500.0
+    met: null
+    metric: Flujo de caja libre del ejercicio 2027
+    prediction: El flujo de caja libre acumulado de CEMEX para el ejercicio 2027 será
+      de al menos 500 millones de dólares, usando la definición publicada por la compañía
+      y conciliando cambios de capital de trabajo, intereses, impuestos e inversión.
+    unit: millones de dólares
+  priority: critical
+  probability: 0.5
+  rationale: La integración operativa podría sostener caja a través del ciclo, pero
+    la información disponible no permite evaluar la conversión de EBITDA en efectivo
+    ni separar inversión de mantenimiento y crecimiento. Una cifra positiva de flujo
+    de caja libre, medida con una definición consistente, pondría a prueba directamente
+    esa parte de la tesis.
+  review_trigger: Dejar de creerla si el flujo de caja libre acumulado reportado al
+    cierre de 2027 queda por debajo de 500 millones de dólares, o si la compañía deja
+    de publicar datos suficientes para reconciliarlo de forma consistente.
+  secondary_hypotheses:
+  - H1-OPP-COMPOUNDER-CX-0001
+  statement: CEMEX convertirá su actividad en flujo de caja libre positivo y suficiente
+    para respaldar su resiliencia financiera durante 2027.
+  status: ACTIVE
+  ticker: CX
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La diferencia entre el rendimiento total de CX y el de XLB es inferior
+      a 5 puntos porcentuales.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: CX registra un rendimiento total inferior al de XLB.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La aparente superación se explica por un cambio de instrumento, moneda
+      o periodo de medición, y no por rendimientos totales comparables.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La diferencia entre el rendimiento total de CX y el de XLB es inferior a 5 puntos
+    porcentuales.
+  - CX registra un rendimiento total inferior al de XLB.
+  - La aparente superación se explica por un cambio de instrumento, moneda o periodo
+    de medición, y no por rendimientos totales comparables.
+  horizon: medio
+  id: H3-OPP-COMPOUNDER-CX-0001
+  opportunity_id: OPP-COMPOUNDER-CX-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-31'
+    expected: 5.0
+    met: null
+    metric: Rendimiento total de CX menos rendimiento total de XLB
+    prediction: 'Entre el cierre del 2026-12-31 y el cierre del 2027-12-31, el rendimiento
+      total en dólares del ADR de CEMEX (NYSE: CX), con dividendos reinvertidos, superará
+      en al menos 5 puntos porcentuales al rendimiento total del ETF Materials Select
+      Sector SPDR Fund (XLB).'
+    unit: puntos porcentuales
+  priority: important
+  probability: 0.5
+  rationale: 'La tesis plantea que el mercado podría descontar en exceso la ciclicidad
+    y la intensidad de capital. Una mejora verificable de márgenes y caja podría reducir
+    esa percepción y favorecer una revaluación relativa. No se presupone que la valoración
+    actual sea barata: la prueba es el rendimiento observable frente a un referente
+    sectorial.'
+  review_trigger: Dejar de creerla al cierre del 2027-12-31 si CX no supera a XLB
+    por al menos 5 puntos porcentuales, o antes si la empresa revisa a la baja de
+    forma material su perspectiva anual de flujo de caja libre.
+  secondary_hypotheses:
+  - H1-OPP-COMPOUNDER-CX-0001
+  - H2-OPP-COMPOUNDER-CX-0001
+  statement: Si CEMEX demuestra mejora operativa y generación de caja, el mercado
+    reconocerá esa resiliencia y su acción superará el rendimiento total del sector
+    de materiales durante 2027.
   status: ACTIVE
   ticker: CX
   version: 1

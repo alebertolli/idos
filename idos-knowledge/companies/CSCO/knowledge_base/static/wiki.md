@@ -1,150 +1,126 @@
 ## 1. Visión General de la Compañía
 
-Cisco Systems, Inc. ([[CSCO]]) diseña, desarrolla y vende infraestructura de redes, seguridad, colaboración y software. También ofrece soporte y servicios asociados. Sus soluciones se dirigen, entre otros, a empresas e instituciones públicas y gobiernos. La información disponible describe una compañía tecnológica establecida, con una amplia base instalada y actividades que combinan hardware, software, suscripciones y servicios.
+Cisco Systems, Inc. ([[CSCO]]) diseña, desarrolla y vende equipos, software y servicios de redes, seguridad y colaboración. Su oferta incluye conmutación para centros de datos, campus, sucursales y proveedores, además de productos de redes cableadas e inalámbricas. Atiende principalmente a empresas, instituciones públicas y gobiernos.
 
-La cadena de valor incluye el desarrollo de tecnología y software, la integración de componentes y hardware y la comercialización mediante canales de distribución. Los datos aportados no detallan la distribución geográfica de ingresos ni la contribución de cada línea de negocio.
-
-**Base de evidencia:** descripción del negocio y de la cadena de valor aportada en AOIF; no se proporcionan referencias a informes corporativos primarios.
+La compañía opera en tecnología de redes, infraestructura de centros de datos, seguridad y software empresarial. Combina la venta de hardware con software, servicios y suscripciones. La información disponible no detalla la distribución de ingresos por geografía ni la mezcla exacta entre productos, software y servicios. [AOIF, 2026-12-31]
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
 ### Fuentes de ingresos y drivers
 
-Las actividades descritas abarcan:
+Los principales factores de demanda identificados son:
 
-- Conmutación y conectividad para centros de datos, campus, sucursales y operadores.
-- Redes inalámbricas.
-- Seguridad, colaboración y software.
-- Soporte, servicios y suscripciones.
+- Inversión empresarial y de proveedores en redes y centros de datos.
+- Necesidades de seguridad, identidad, SASE y observabilidad.
+- Renovación y expansión de redes de campus, sucursales y entornos inalámbricos.
+- Potencial adopción de soluciones de redes relacionadas con IA.
 
-La diversidad de productos y servicios podría facilitar ventas cruzadas y generar ingresos recurrentes. Esto es una **hipótesis**, no una conclusión demostrada: no se aportan datos sobre mezcla de ingresos, renovaciones, tasas de retención ni contribución de suscripciones.
+Cisco diseña e integra hardware, software y servicios. La tesis contempla una mayor contribución de suscripciones, aunque los datos entregados no cuantifican ingresos recurrentes, retención ni expansión de clientes. [AOIF, 2026-12-31; DDD, corte 2026-12-31]
 
 ### Moat y competencia
 
-AOIF caracteriza la posición de Cisco como de liderazgo y su moat como amplio, apoyado en marca, base instalada, relaciones empresariales de largo plazo y experiencia técnica. Son evaluaciones suministradas, pero no se incluyen métricas comparativas ni fuentes primarias para verificarlas.
+El análisis recibido describe un moat basado en la base instalada, compatibilidad con redes existentes, reputación, alcance comercial y ecosistema de soporte. La clasificación de AOIF considera amplio el moat y posiciona a Cisco como líder; DDD califica la calidad del negocio como buena. Estas valoraciones son análisis, no métricas verificadas independientemente. [AOIF, 2026-12-31; DDD, corte 2026-12-31]
 
-La industria combina demanda de conectividad, centros de datos, seguridad y operación de redes con ciclos de compra. Entre los riesgos competitivos se encuentran la presión sobre precios y la obsolescencia de hardware y soluciones. Por exposición a tecnología y servicios empresariales, pueden ser relevantes comparaciones con [[AVGO]], [[ADI]], [[ALAB]], [[ACN]] y [[BB]], aunque los datos proporcionados no cuantifican la competencia directa entre estas compañías.
+La industria cambia con la nube, la automatización, la ciberseguridad, la IA y la capacidad de los centros de datos. Entre las presiones competitivas figuran alternativas de nube, proveedores especializados y soluciones de menor coste. En el conjunto sectorial de la wiki aparecen [[AVGO]], [[ADI]], [[ALAB]] y [[ANET no disponible en la lista]]; no se aportan comparaciones de producto o cuota de mercado que permitan establecer una clasificación relativa frente a esas compañías. También son relevantes los riesgos tecnológicos compartidos con compañías del sector como [[AMD]], [[ARM]] y [[ASML]], aunque los materiales no describen una relación competitiva directa con ellas.
 
 ## 3. Perfil Financiero
 
-Las cifras de la tabla proceden de los análisis aportados. Salvo cuando se indica una fecha concreta, no se especifican período, fuente primaria ni metodología; por ello deben tratarse como datos indicativos pendientes de verificación.
+Las cifras entregadas presentan diferencias entre fuentes y no incluyen una serie temporal ni metodología suficiente para conciliarlas. Deben tratarse como datos reportados por los inputs, no como cifras verificadas de forma independiente.
 
-| Métrica | Valor aportado | Lectura y limitaciones |
-|---|---:|---|
-| Crecimiento de ingresos | 11,77% | AOIF lo presenta como cifra indicativa; no se especifican período ni base de comparación. |
-| Margen operativo | 25,39% | AOIF; período y metodología no indicados. |
-| ROIC | 20,38% | AOIF; período y metodología no indicados. |
-| Flujo de caja libre (FCF) TTM | USD 12.770 millones | DDD aporta la cifra, pero el período de cierre no queda especificado en el material disponible. |
-| PER | 31,58 | AOIF; fecha y base del múltiplo no especificadas. |
-| EV/EBITDA | 23,78 | AOIF; fecha y metodología no especificadas. |
-| FCF yield | 0% | AOIF; cálculo no explicado y posiblemente no interpretable sin los datos subyacentes. |
+| Métrica | DDD | AOIF | Observación |
+|---|---:|---:|---|
+| Crecimiento de ingresos | 24,4% en el análisis financiero; 24% citado en una nota de catalizador | 11,77% | Métricas discrepantes; no se especifican periodo ni método comparables. |
+| Margen operativo | 27,2% | 25,39% | No se proporciona conciliación ni periodo uniforme. |
+| FCF | 12.770 M USD, TTM | No se proporciona serie de FCF, flujo operativo o capex | La cifra de DDD no viene acompañada de fuente primaria o metodología. |
+| ROIC | No informado | 20,38% | Dato de AOIF, no verificado independientemente. |
+| PER | No informado | 31,58 | Sin fecha de precio o definición de beneficio. |
+| EV/EBITDA | No informado | 23,78 | Sin fecha de referencia ni metodología detallada. |
+| FCF yield | No informado | 0 | AOIF lo consigna, pero no proporciona datos para interpretarlo o validarlo. |
 
-AOIF califica la tendencia financiera como estable, pero señala que no puede calcularse con precisión la conversión de beneficios en FCF sin cifras comparables de beneficio y flujo de caja. Tampoco se aportan datos sobre deuda, efectivo, vencimientos, recompra de acciones o estructura de capital.
-
-**Lectura provisional:** los múltiplos aportados apuntan a una valoración exigente según AOIF, pero la falta de fechas y bases comparables impide una conclusión independiente.
+Fuentes: [DDD, corte 2026-12-31; AOIF, 2026-12-31]. AOIF señala que no se proporcionaron series de flujo de caja operativo, capex y FCF para verificar la conversión de beneficios en caja. Tampoco se incluyen datos sobre deuda, caja, vencimientos, dividendos o recompras; por tanto, no es posible describir aquí la estructura de capital.
 
 ## 4. Management y Gobierno Corporativo
 
-AOIF califica la calidad del management como buena, el alineamiento de insiders como moderado y la asignación de capital como neutral. La información aportada no identifica directivos, remuneración, participación accionaria de insiders, composición del board, historial detallado de adquisiciones, recompras o dividendos.
+AOIF califica la calidad del management como buena, la alineación de insiders como moderada y la asignación de capital como neutral. DDD atribuye al equipo directivo capacidad para avanzar hacia suscripciones y mantener disciplina financiera, pero esas afirmaciones no vienen acompañadas de indicadores de retención, remuneración o rendimientos de capital detallados. [AOIF, 2026-12-31; DDD, corte 2026-12-31]
 
-Por tanto, estas valoraciones son **evaluaciones suministradas sin evidencia primaria adjunta**, no conclusiones verificadas. La evaluación del gobierno corporativo requiere revisar información corporativa y regulatoria que no está incluida en la cadena de evidencia disponible.
+No se aportan datos sobre propiedad accionaria de insiders, composición o independencia del consejo, comités, remuneración ejecutiva ni historial cuantificado de asignación de capital. No se pueden extraer conclusiones adicionales sobre gobierno corporativo con la evidencia disponible.
 
 ## 5. Tesis de Inversión
 
-### Caso alcista
+La tesis favorable sostiene que Cisco podría combinar una base instalada amplia y relaciones existentes con clientes con una transición hacia software, suscripciones, seguridad e infraestructura para centros de datos e IA.
 
-La tesis favorable es que Cisco mantenga la relevancia de su infraestructura instalada y aproveche su amplitud de oferta para vender conjuntamente redes, seguridad, software y servicios. Si esas ventas se traducen en ingresos recurrentes y crecimiento rentable, podrían sostener la calidad del negocio y compensar la madurez de algunas categorías tradicionales.
+Elementos que respaldan esta tesis, con las limitaciones señaladas:
 
-Los posibles motores identificados en los inputs son:
+- **Posición competitiva:** AOIF describe a Cisco como líder y considera amplio su moat, apoyado en la compatibilidad con redes existentes, la reputación y el ecosistema. Es una evaluación cualitativa, no una medición independiente de cuota o retención. [AOIF, 2026-12-31]
+- **Rentabilidad y caja:** DDD reporta FCF TTM de 12.770 M USD y un margen operativo de 27,2%; AOIF reporta un margen operativo de 25,39% y ROIC de 20,38%. Las diferencias y la falta de metodología exigen validación antes de usar estas cifras en una valoración. [DDD; AOIF, 2026-12-31]
+- **Crecimiento potencial:** DDD identifica redes para centros de datos, IA, seguridad y suscripciones como vectores de expansión. También informa un crecimiento de ingresos de 24,4%, pero AOIF consigna 11,77%; no se conoce si se refieren al mismo periodo o base. [DDD; AOIF, 2026-12-31]
+- **Catalizadores posibles:** DDD asigna una probabilidad de 45% a la adopción de IA integrada en switches y routers y de 50% al aumento de retención y expansión de suscripciones. Son estimaciones analíticas, no resultados confirmados. [DDD, corte 2026-12-31]
 
-- Redes de centros de datos.
-- Seguridad y SASE.
-- Software, observabilidad y analítica vinculada a IA.
-- Ventas cruzadas entre redes, seguridad, software y suscripciones.
-
-Estos motores son **oportunidades potenciales**, no resultados confirmados por la evidencia aportada. No se proporcionan cifras de adopción, crecimiento por producto ni rentabilidad por segmento.
-
-La evaluación suministrada describe a Cisco como una compañía de calidad madura y clasifica la oportunidad como **quality at fair price**. También considera plausible una ventaja competitiva basada en la base instalada, las relaciones empresariales y el portafolio, aunque no aporta métricas para verificar su durabilidad.
-
-**Referencias de la cadena de evidencia:** AOIF, análisis del negocio, moat y posición competitiva (sin fecha o fuente primaria indicada); DDD, evaluación de calidad, crecimiento y tesis de inversión con fecha de análisis 2026-12-02.
+DDD clasifica la oportunidad como *quality at fair price* en un campo, pero también registra una opinión de valoración «infravalorado» y una conclusión de error de valoración positiva. Esta tensión interna, junto con la falta de precio de referencia y de valoración intrínseca reproducible, impide considerar que la infravaloración esté demostrada. La tesis permanece activa en DDD, mientras que AOIF deja la recomendación pendiente de decisión. [DDD; AOIF, 2026-12-31]
 
 ## 6. Riesgos y Contra-Tesis
 
-### Caso bajista
+### Riesgos principales
 
-La contra-tesis es que la amplitud del portafolio no se convierta en crecimiento rentable: la madurez de categorías tradicionales, la competencia y la presión de precios podrían limitar el crecimiento o los márgenes. También existe el riesgo de que las oportunidades en seguridad, SASE, observabilidad y soluciones vinculadas a IA se moneticen lentamente.
-
-| Riesgo | Evaluación aportada | Posible consecuencia |
+| Riesgo | Impacto / probabilidad indicados | Implicación para la tesis |
 |---|---|---|
-| Madurez o desaceleración del hardware tradicional de redes | Impacto alto; probabilidad media | Menor crecimiento y posible presión sobre márgenes. |
-| Competencia y presión de precios en redes, seguridad y servicios cloud | Impacto alto; probabilidad media | Menor diferenciación, ventas cruzadas o rentabilidad. |
-| Monetización lenta de suscripciones, SASE, seguridad, observabilidad e IA | Riesgo señalado por AOIF | La oportunidad de crecimiento podría no materializarse. |
-| Riesgo de cadena de suministro | DDD lo identifica como exposición posible, sin cuantificación | Posibles interrupciones o costes adicionales. |
-| Valoración exigente | AOIF señala múltiplos elevados y margen de seguridad insuficiente | El rendimiento futuro podría ser vulnerable si el crecimiento decepciona. |
+| Competencia intensiva en hardware y software de red | Alto / media en el análisis de DDD | Puede limitar precios, márgenes y retención frente a alternativas especializadas o de menor coste. |
+| Desaceleración o aplazamiento de inversión empresarial, redes y centros de datos | Alto / media | Puede retrasar pedidos y reducir el crecimiento de ingresos. |
+| Sustitución por alternativas de nube o proveedores especializados | Alto / media en AOIF | Podría debilitar la ventaja de la base instalada si los clientes migran a arquitecturas distintas. |
+| Menor adopción de IA en redes y centros de datos | No se cuantifica separadamente; escenario bajista de DDD | Reduciría el potencial de crecimiento atribuido a switches y routers vinculados con IA. |
+| Retención insuficiente de suscripciones | Pregunta abierta de DDD | Debilitaría la tesis de ingresos recurrentes y venta cruzada. |
 
-**Triggers de falsación de la tesis alcista:**
+Fuentes: [DDD; AOIF, corte 2026-12-31]. DDD califica el riesgo ESG y de cadena de suministro como bajo, pero no aporta evidencia concreta para evaluar esa conclusión.
 
-- Resultados futuros que no muestren crecimiento rentable y sostenido en centros de datos, seguridad o software.
-- Evidencia de que suscripciones y ventas cruzadas no sostienen ingresos recurrentes.
-- Deterioro persistente de márgenes o de la capacidad de convertir beneficios en FCF.
-- Señales verificables de pérdida de relevancia de la base instalada o de debilitamiento competitivo.
+### Contra-tesis y falsación
 
-No se aportan datos que confirmen que estos triggers ya se hayan producido. DDD indica que la tesis permanece activa y que no hay evidencia suministrada de pérdida del moat o destrucción de capital por la dirección.
+La contra-tesis es que Cisco podría seguir siendo una empresa madura de crecimiento moderado, mientras la competencia y los cambios de arquitectura limitan la expansión de hardware y software. La oportunidad de IA podría no traducirse en adopción rentable, y la transición a suscripciones podría no generar la retención o expansión esperadas.
+
+La tesis debería revisarse si los informes futuros muestran, de manera sostenida, deterioro de ingresos, márgenes o generación de caja; pérdida de pedidos en redes y centros de datos; o evidencia de baja retención y escasa expansión de suscripciones. No se aportan umbrales cuantitativos para estos triggers.
 
 ## 7. Catalizadores y Timeline
 
-No se proporcionan fechas confirmadas para lanzamientos, acuerdos, resultados por segmento ni eventos corporativos. Los siguientes elementos son **catalizadores hipotéticos que requieren verificación**, no eventos anunciados:
+No se proporcionan fechas de anuncios, lanzamientos o publicaciones de resultados. El análisis está fechado el **31 de diciembre de 2026** y los catalizadores se expresan por horizonte, no como eventos con fecha confirmada.
 
-| Catalizador | Horizonte indicado | Impacto potencial | Estado de evidencia |
-|---|---|---|---|
-| Demostrar crecimiento rentable y sostenido en redes de centros de datos | Medio | Medio | Hipótesis; probabilidad aportada: 40%, confianza baja. |
-| Convertir ventas cruzadas entre redes, seguridad, software y suscripciones en crecimiento recurrente | Medio | Medio | Hipótesis; probabilidad aportada: 45%, confianza baja. |
-| Lanzamiento de analítica de redes impulsada por IA y expansión de SASE | No se especifica fecha | Potencialmente medio | DDD reduce la probabilidad de 45% a 40%; no aporta evidencia primaria de lanzamiento o adopción. |
-| Acuerdo para adquirir una empresa de seguridad cloud | No se especifica fecha | Potencialmente medio | DDD reduce la probabilidad de 30% a 15%; no se aporta evidencia de un acuerdo vigente o su cierre. |
+| Catalizador | Horizonte indicado | Probabilidad estimada | Impacto potencial | Estado de evidencia |
+|---|---|---:|---|---|
+| Adopción de la plataforma de IA integrada en switches y routers | Medio | 45% | Alto | Catalizador hipotético; DDD menciona crecimiento de ingresos de 24% en una nota, pero no proporciona fuente primaria ni demuestra causalidad con IA. |
+| Mayor retención y expansión de suscripciones de software | Corto | 50% | Medio | Catalizador hipotético; DDD afirma que algunos indicadores sugieren mayor probabilidad, pero no los identifica ni cuantifica. |
+| Conversión de ventas cruzadas entre redes, seguridad, software y suscripciones en crecimiento recurrente | Sin fecha específica | 50% | No especificado | Probabilidad según DDD; requiere datos de ingresos recurrentes y retención para confirmarse. |
 
-Las probabilidades y evaluaciones anteriores son estimaciones del input DDD, no probabilidades derivadas de evidencia verificable.
+Fuente: [DDD, corte 2026-12-31]. No se debe interpretar el crecimiento citado como evidencia suficiente de adopción de IA o de expansión recurrente sin desglose verificable.
 
 ## 8. Marco de Valoración
 
-### Enfoque apropiado
+AOIF reporta PER de 31,58 y EV/EBITDA de 23,78, pero indica que no pudo verificar independientemente los múltiplos y que faltan el precio y la fecha de referencia para estimar un valor intrínseco fiable. También consigna un FCF yield de 0, sin una explicación que permita reconciliarlo con el FCF TTM de 12.770 M USD informado por DDD. [AOIF; DDD, 2026-12-31]
 
-Para una compañía que combina hardware, software, suscripciones y servicios, conviene contrastar:
+Para una compañía que combina hardware y software, sería útil contrastar una valoración por múltiplos con un modelo de flujo de caja descontado. La valoración debería separar, en lo posible, las hipótesis sobre hardware, suscripciones y servicios, y probar escenarios para crecimiento, márgenes, conversión de caja y coste de capital. Los datos actuales no bastan para estimar esos parámetros de forma confiable.
 
-1. Valoración por flujo de caja, con supuestos explícitos sobre crecimiento, márgenes, conversión a FCF e inversión.
-2. Múltiplos comparables, separados por la contribución de hardware, software y servicios recurrentes cuando existan datos suficientes.
-3. Escenarios de crecimiento y márgenes para reflejar la incertidumbre sobre centros de datos, seguridad, SASE y ventas cruzadas.
+DDD proporciona escenarios de precio a horizonte del **31 de diciembre de 2027**:
 
-Los datos aportados no permiten construir responsablemente una valoración intrínseca: faltan períodos comparables, proyecciones financieras, mezcla de ingresos, datos de deuda y efectivo y supuestos de valoración.
+| Escenario | Precio objetivo | Racional resumido |
+|---|---:|---|
+| Bajista | 100 USD | Menor demanda de centros de datos y adopción de IA, con márgenes operativos mantenidos. |
+| Alcista | 160 USD | Mayor adopción de IA y seguridad, conversión a suscripciones y crecimiento de ingresos superior al 3%. |
 
-### Referencias de precio y escenarios aportados
-
-DDD registra una cotización de **USD 104,87 al 2026-10-30** y menciona un consenso de objetivos observado el **2026-12-02**. No se proporcionan los objetivos individuales ni el número de analistas. Los escenarios siguientes utilizan límites de ese consenso como anclas, no como valoraciones independientes:
-
-| Escenario | Precio objetivo aportado | Fecha horizonte | Interpretación |
-|---|---:|---|---|
-| Bear | USD 109 | 2027-12-02 | Ancla del límite bajo del consenso, según DDD. |
-| Bull | USD 160 | 2027-12-02 | Ancla del límite alto del consenso; requeriría evidencia de crecimiento y monetización. |
-
-DDD califica la conclusión sobre el error de valoración como **incierta** y la opinión de valoración como **justa**. AOIF señala que los múltiplos aportados son exigentes y que el margen de seguridad es insuficiente. Estas conclusiones no pueden reconciliarse plenamente sin precios, fechas y supuestos homogéneos.
+Fuente: [DDD, análisis fechado 2026-12-31; horizonte 2027-12-31]. No se proporciona escenario base, precio actual, probabilidad por escenario ni cálculo de valor esperado. Los objetivos no constituyen una valoración reproducible ni permiten calcular margen de seguridad. AOIF califica el margen de seguridad como insuficiente; DDD contiene evaluaciones de valoración no plenamente consistentes. La clasificación de valoración debe permanecer abierta hasta reconciliar datos y supuestos.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-- ¿Cuáles son los resultados más recientes publicados por Cisco y qué crecimiento, márgenes y guía reporta cada segmento?
-- ¿Qué proporción de los ingresos procede de hardware, software, soporte, servicios y suscripciones, y cómo cambia con el tiempo?
-- ¿Cuáles son las tasas de renovación, retención y expansión de clientes para suscripciones y software?
-- ¿Qué crecimiento y rentabilidad muestran redes de centros de datos, seguridad, SASE, observabilidad y soluciones vinculadas a IA?
-- ¿Son comparables y verificables las cifras de crecimiento de ingresos, margen operativo y ROIC aportadas por AOIF?
-- ¿Cuál es el período exacto del FCF TTM de USD 12.770 millones y cómo se compara con beneficio neto y flujo operativo?
-- ¿Cuál es la deuda neta, la liquidez disponible y el calendario de vencimientos?
-- ¿Qué evidencia primaria respalda las evaluaciones de moat, liderazgo, calidad del management y asignación de capital?
-- ¿Qué fuentes sustentan la cotización del 2026-10-30, el consenso de objetivos del 2026-12-02 y sus límites?
-- ¿Se han anunciado formalmente los catalizadores de analítica de redes con IA, expansión de SASE o adquisición de una compañía de seguridad cloud?
-- ¿Qué exposición concreta tiene Cisco a riesgos de cadena de suministro y cómo se distribuyen por proveedor, producto o geografía?
-- ¿Cómo se comparan sus productos y posición competitiva con los de [[AVGO]], [[ADI]], [[ALAB]], [[ACN]] y [[BB]] en los mercados relevantes?
+1. **Retención de suscripciones:** ¿Cuál es la tasa de retención y expansión de software durante los próximos tres años? ¿Cómo se define y qué segmentos incluye?
+2. **Infraestructura de IA:** ¿Qué inversión de capital requiere ampliar la infraestructura y qué retorno obtiene Cisco de esa inversión?
+3. **Desglose de crecimiento:** ¿A qué periodos y bases corresponden el crecimiento de ingresos de 24,4%, 24% y 11,77%? ¿Cuál es el crecimiento orgánico frente al atribuible a adquisiciones u otros factores?
+4. **Calidad de resultados:** ¿Cómo se concilian los márgenes operativos de 27,2% y 25,39%, y el FCF TTM de 12.770 M USD con el FCF yield reportado como cero?
+5. **Demanda y competencia:** ¿Qué muestran los pedidos, la cartera de proyectos y la participación de mercado en redes, centros de datos, seguridad y productos asociados con IA?
+6. **Conversión a ingresos recurrentes:** ¿Qué porcentaje de ingresos corresponde a suscripciones y servicios, y cuál es su crecimiento, margen y tasa de renovación?
+7. **Valoración:** ¿Cuál es el precio de referencia y la fecha de los múltiplos? ¿Qué supuestos originan los escenarios de 100 y 160 USD y cuál sería el escenario base?
+8. **Finanzas y capital:** ¿Cuáles son la deuda neta, los vencimientos, el capex, los dividendos y las recompras? No se proporcionan datos para evaluar estas partidas.
+9. **Management y gobierno:** ¿Qué participación poseen los insiders, cómo se remunera a los ejecutivos y cuál es la composición del consejo?
+10. **Fuentes primarias:** Verificar las cifras, los catalizadores y las afirmaciones sobre ESG y cadena de suministro en informes corporativos y comunicaciones fechadas. Los inputs DDD y AOIF no incluyen enlaces a esas evidencias.
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[AAPL|Apple Inc.]], [[ACN|Accenture plc]], [[ADBE|Adobe Inc.]], [[ADI|Analog Devices, Inc.]], [[ADP|Automatic Data Processing, Inc.]], [[ALAB|Astera Labs, Inc.]], [[AMAT|Applied Materials, Inc.]], [[AMD|Advanced Micro Devices, Inc.]], [[ARM|Arm Holdings plc]], [[ASML|ASML Holding N.V.]], [[AVGO|Broadcom Inc.]], [[BB|BlackBerry Limited]], [[CLS|Celestica Inc.]], [[CRM|Salesforce, Inc.]], [[CRWD|CrowdStrike Holdings, Inc.]], [[DOCU|DocuSign, Inc.]], [[GRMN|Garmin Ltd.]], [[HPQ|HP Inc.]], [[MSFT|Microsoft Corporation]], [[MSI|Motorola Solutions, Inc.]], [[NVDA|NVIDIA Corporation]], [[PANW|Palo Alto Networks, Inc.]], [[SNOW|Snowflake Inc.]], [[SONY|Sony Group Corporation]], [[SWKS|Skyworks Solutions, Inc.]], [[TSM|Taiwan Semiconductor Manufacturing Company Limited]], [[TWLO|Twilio Inc.]], [[TXN|Texas Instruments Incorporated]], [[VRSN|VeriSign, Inc.]], [[XYZ|Block, Inc.]]
+- **Same Sector**: [[AAPL|Apple Inc.]], [[ACN|Accenture plc]], [[ADBE|Adobe Inc.]], [[ADI|Analog Devices, Inc.]], [[ADP|Automatic Data Processing, Inc.]], [[ALAB|Astera Labs, Inc.]], [[AMAT|Applied Materials, Inc.]], [[AMD|Advanced Micro Devices, Inc.]], [[ARM|Arm Holdings plc]], [[ASML|ASML Holding N.V.]], [[AVGO|Broadcom Inc.]], [[BB|BlackBerry Limited]], [[CLS|Celestica Inc.]], [[CRM|Salesforce, Inc.]], [[CRWD|CrowdStrike Holdings, Inc.]], [[DOCU|DocuSign, Inc.]], [[GRMN|Garmin Ltd.]], [[HPQ|HP Inc.]], [[MSFT|Microsoft Corporation]], [[MSI|Motorola Solutions, Inc.]], [[NVDA|NVIDIA Corporation]], [[PAGS|PagSeguro Digital Ltd.]], [[PANW|Palo Alto Networks, Inc.]], [[SNOW|Snowflake Inc.]], [[SONY|Sony Group Corporation]], [[SWKS|Skyworks Solutions, Inc.]], [[TSM|Taiwan Semiconductor Manufacturing Company Limited]], [[TWLO|Twilio Inc.]], [[TXN|Texas Instruments Incorporated]], [[VRSN|VeriSign, Inc.]], [[XYZ|Block, Inc.]]
 - **Same Industry**: [[MSI|Motorola Solutions, Inc.]]

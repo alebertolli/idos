@@ -1,19 +1,20 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: La diferencia entre el crecimiento de ingresos de cabina premium y
-      el de ingresos totales de pasajeros es inferior a 3 puntos porcentuales.
+  - condition: La diferencia entre el crecimiento interanual de ingresos premium y
+      el de cabina principal es inferior a 3 puntos porcentuales.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Los ingresos de cabina premium disminuyen interanualmente en 2027.
+  - condition: Los ingresos premium disminuyen interanualmente en el ejercicio fiscal
+      2027.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La diferencia entre el crecimiento de ingresos de cabina premium y el de ingresos
-    totales de pasajeros es inferior a 3 puntos porcentuales.
-  - Los ingresos de cabina premium disminuyen interanualmente en 2027.
+  - La diferencia entre el crecimiento interanual de ingresos premium y el de cabina
+    principal es inferior a 3 puntos porcentuales.
+  - Los ingresos premium disminuyen interanualmente en el ejercicio fiscal 2027.
   horizon: medio
   id: H1-OPP-COMPOUNDER-DAL-0001
   opportunity_id: OPP-COMPOUNDER-DAL-0001
@@ -23,42 +24,46 @@ hypotheses:
     deadline: '2028-02-15'
     expected: 3.0
     met: null
-    metric: Diferencial entre el crecimiento interanual de ingresos de cabina premium
-      y el de ingresos totales de pasajeros en 2027
-    prediction: En los resultados de 2027 publicados no más tarde del 2028-02-15,
-      el crecimiento interanual de los ingresos de cabina premium superará en al menos
-      3 puntos porcentuales el crecimiento interanual de los ingresos totales de pasajeros.
-    unit: puntos porcentuales, como mínimo
-  priority: critical
+    metric: Ventaja de crecimiento interanual de ingresos premium frente a ingresos
+      de cabina principal
+    prediction: En los resultados del ejercicio fiscal 2027, Delta informará un crecimiento
+      interanual de ingresos premium al menos 3 puntos porcentuales superior al crecimiento
+      interanual de ingresos de cabina principal.
+    unit: puntos porcentuales
+  priority: important
   probability: 0.5
-  rationale: Una red amplia, una marca reconocida y los programas de fidelidad pueden
-    ayudar a Delta a atraer pasajeros dispuestos a pagar por productos de mayor valor.
-    La tesis depende de que esas ventajas se traduzcan en resultados, pero la información
-    disponible no confirma que ya lo estén haciendo.
-  review_trigger: Dejar de creerla si los resultados de 2027 muestran que el crecimiento
-    de ingresos premium no supera el crecimiento de ingresos totales de pasajeros,
-    o si Delta deja de divulgar datos comparables por cabina.
+  rationale: La tesis atribuye una ventaja a la fidelidad, la red y la oferta premium.
+    Si esa combinación sostiene una demanda relativamente más fuerte, debería reflejarse
+    en un crecimiento superior de los ingresos premium frente a los de cabina principal.
+    El contexto disponible no aporta una serie reciente suficiente para validar esa
+    ventaja, por lo que la hipótesis requiere comprobarse con divulgaciones de Delta.
+  review_trigger: Dejar de creerla cuando Delta publique los resultados del ejercicio
+    fiscal 2027 si la brecha de crecimiento no alcanza 3 puntos porcentuales o si
+    los ingresos premium caen interanualmente.
   secondary_hypotheses: []
-  statement: 'Delta sostendrá una mezcla de ingresos de mayor calidad: durante 2027,
-    los ingresos de cabina premium crecerán más que los ingresos totales de pasajeros.'
+  statement: Durante el ejercicio fiscal 2027, los ingresos de productos premium de
+    Delta crecerán más deprisa que los ingresos de cabina principal, señal de que
+    la mezcla de productos diferenciados sigue aportando resiliencia al negocio.
   status: ACTIVE
   ticker: DAL
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El margen operativo ajustado de 2027 es inferior al 9,5 %.
+  - condition: El flujo de caja libre de 2027, calculado con la definición indicada,
+      es inferior a 2.000 millones de dólares.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Delta no publica una conciliación que permita calcular el margen con
-      una definición comparable.
+  - condition: El flujo de caja neto de actividades operativas de 2027 no cubre las
+      inversiones de capital del mismo ejercicio.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen operativo ajustado de 2027 es inferior al 9,5 %.
-  - Delta no publica una conciliación que permita calcular el margen con una definición
-    comparable.
+  - El flujo de caja libre de 2027, calculado con la definición indicada, es inferior
+    a 2.000 millones de dólares.
+  - El flujo de caja neto de actividades operativas de 2027 no cubre las inversiones
+    de capital del mismo ejercicio.
   horizon: medio
   id: H2-OPP-COMPOUNDER-DAL-0001
   opportunity_id: OPP-COMPOUNDER-DAL-0001
@@ -66,125 +71,127 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-02-15'
-    expected: 9.5
+    expected: 2000.0
     met: null
-    metric: Margen operativo ajustado del ejercicio 2027
-    prediction: El margen operativo ajustado de Delta para el ejercicio 2027, calculado
-      como beneficio operativo ajustado dividido por ingresos, será de al menos el
-      9,5 %, según los resultados publicados no más tarde del 2028-02-15.
-    unit: porcentaje de los ingresos, como mínimo
+    metric: Flujo de caja libre anual
+    prediction: Para el ejercicio fiscal 2027, el flujo de caja libre será de al menos
+      2.000 millones de dólares, calculado como flujo de caja neto de actividades
+      operativas menos inversiones de capital, con partidas y conciliaciones reportadas
+      por Delta.
+    unit: millones de dólares
   priority: critical
   probability: 0.5
-  rationale: La red, la marca y la fidelidad podrían sostener tarifas e ingresos por
-    pasajero, mientras que una gestión disciplinada de capacidad y costes podría amortiguar
-    presiones externas. La hipótesis no presupone que esos factores hayan compensado
-    ya los costes.
-  review_trigger: Dejar de creerla cuando Delta informe un margen operativo ajustado
-    de 2027 inferior al 9,5 %, o si modifica la definición de beneficio ajustado sin
-    ofrecer una conciliación comparable.
+  rationale: La tesis plantea que escala, red, fidelidad y productos premium podrían
+    favorecer la generación de caja. Sin embargo, el FCF TTM disponible no permite
+    establecer su persistencia, y la inversión, el ciclo de demanda y otros usos de
+    efectivo pueden cambiar el resultado. Por ello, un umbral anual verificable es
+    más informativo que extrapolar el dato TTM.
+  review_trigger: Dejar de creerla al publicarse el informe anual de 2027 si el FCF
+    calculado con la definición indicada queda por debajo de 2.000 millones de dólares;
+    también revisar la hipótesis si Delta modifica la presentación de inversiones
+    o de flujo operativo de forma que impida una comparación consistente.
   secondary_hypotheses:
   - H1-OPP-COMPOUNDER-DAL-0001
-  statement: Delta conservará una rentabilidad operativa ajustada significativa en
-    2027 pese a las presiones de combustible, salarios y capacidad.
+  statement: Delta generará flujo de caja libre positivo y material en el ejercicio
+    fiscal 2027, lo que respaldaría —sin demostrar por sí solo su sostenibilidad—
+    la capacidad de la compañía para financiar inversión y reducir deuda.
   status: ACTIVE
   ticker: DAL
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de DAL menos la rentabilidad total del XAL es
-      inferior a 5 puntos porcentuales en la fecha objetivo.
+  - condition: El margen operativo ajustado anual de 2027 es inferior al 10%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: DAL obtiene una rentabilidad total negativa durante el periodo, aunque
-      supere al XAL.
+  - condition: Delta reporta margen operativo ajustado negativo en dos trimestres
+      consecutivos de 2027.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de DAL menos la rentabilidad total del XAL es inferior a
-    5 puntos porcentuales en la fecha objetivo.
-  - DAL obtiene una rentabilidad total negativa durante el periodo, aunque supere
-    al XAL.
-  horizon: largo
+  - El margen operativo ajustado anual de 2027 es inferior al 10%.
+  - Delta reporta margen operativo ajustado negativo en dos trimestres consecutivos
+    de 2027.
+  horizon: medio
   id: H3-OPP-COMPOUNDER-DAL-0001
   opportunity_id: OPP-COMPOUNDER-DAL-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-12-01'
-    expected: 5.0
+    deadline: '2028-02-15'
+    expected: 10.0
     met: null
-    metric: Rentabilidad total acumulada de DAL menos rentabilidad total acumulada
-      del XAL
-    prediction: Entre el 2026-12-02 y el 2028-12-01, la rentabilidad total de DAL,
-      incluidos dividendos, superará en al menos 5 puntos porcentuales la rentabilidad
-      total del XAL.
-    unit: puntos porcentuales, como mínimo
+    metric: Margen operativo ajustado del ejercicio fiscal
+    prediction: El margen operativo ajustado de Delta para el ejercicio fiscal 2027
+      será igual o superior al 10%, según la definición reportada por la compañía.
+    unit: porcentaje
   priority: important
   probability: 0.5
-  rationale: El mercado podría estar descontando con exceso las presiones cíclicas
-    y no reconocer plenamente la capacidad de Delta para monetizar su red, marca y
-    fidelidad. Sin embargo, la valoración se considera justa de forma provisional
-    y con baja convicción; la rentabilidad relativa no demostraría por sí sola que
-    las acciones estén infravaloradas.
-  review_trigger: Dejar de creerla el 2028-12-01 si DAL no supera al XAL por al menos
-    5 puntos porcentuales, o antes si deja de cotizar o el índice XAL deja de ser
-    un referente calculable.
+  rationale: La escala y la diferenciación podrían amortiguar la presión competitiva,
+    pero la observación de margen disponible no especifica período y no permite inferir
+    una tendencia. La hipótesis somete a prueba la resiliencia en un horizonte anual
+    mediante una métrica que Delta divulga, reconociendo que combustible, tarifas,
+    demanda y capacidad pueden invalidar el mecanismo.
+  review_trigger: Dejar de creerla si dos trimestres consecutivos de 2027 muestran
+    margen operativo ajustado negativo o, como límite definitivo, si el resultado
+    anual publicado es inferior al 10%.
   secondary_hypotheses:
   - H1-OPP-COMPOUNDER-DAL-0001
-  - H2-OPP-COMPOUNDER-DAL-0001
-  statement: Si Delta sostiene el crecimiento de ingresos premium y el margen operativo
-    ajustado, sus acciones superarán al índice NYSE Arca Airline (XAL) en rentabilidad
-    total durante los próximos 24 meses.
+  statement: La mejora operativa de Delta se mantendrá durante 2027 pese a la posibilidad
+    de que costes y capacidad de la industria limiten la rentabilidad; la compañía
+    alcanzará un margen operativo ajustado anual de al menos el 10%.
   status: ACTIVE
   ticker: DAL
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La diferencia entre el crecimiento interanual del RASM y el del CASM-Ex
-      es inferior a 1 punto porcentual.
+  - condition: La rentabilidad total de DAL menos la de JETS durante el período es
+      inferior a 10 puntos porcentuales.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El CASM-Ex crece más que el RASM en 2027.
+  - condition: DAL registra un rendimiento total negativo durante el período.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La diferencia entre el crecimiento interanual del RASM y el del CASM-Ex es inferior
-    a 1 punto porcentual.
-  - El CASM-Ex crece más que el RASM en 2027.
+  - La rentabilidad total de DAL menos la de JETS durante el período es inferior a
+    10 puntos porcentuales.
+  - DAL registra un rendimiento total negativo durante el período.
   horizon: medio
   id: H4-OPP-COMPOUNDER-DAL-0001
   opportunity_id: OPP-COMPOUNDER-DAL-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-02-15'
-    expected: 1.0
+    deadline: '2027-12-31'
+    expected: 10.0
     met: null
-    metric: Crecimiento interanual del RASM menos crecimiento interanual del CASM-Ex
-      en 2027
-    prediction: En el ejercicio 2027, el crecimiento interanual del RASM de Delta
-      —ingresos por asiento-milla disponible— superará en al menos 1 punto porcentual
-      el crecimiento del CASM-Ex —coste por asiento-milla disponible excluido combustible—,
-      según resultados publicados no más tarde del 2028-02-15.
-    unit: punto porcentual, como mínimo
-  priority: important
+    metric: Rendimiento total de DAL menos rendimiento total de JETS
+    prediction: Entre el cierre del 31 de diciembre de 2026 y el cierre del 31 de
+      diciembre de 2027, el rendimiento total de DAL, con dividendos reinvertidos,
+      superará el rendimiento total de JETS en al menos 10 puntos porcentuales.
+    unit: puntos porcentuales
+  priority: informational
   probability: 0.5
-  rationale: Los costes laborales y otros costes operativos pueden persistir, y una
-    expansión de capacidad de la industria puede limitar las tarifas. La hipótesis
-    favorable requiere que los ingresos por unidad de capacidad crezcan más que los
-    costes unitarios excluido el combustible; no presupone que el combustible sea
-    estable.
-  review_trigger: Dejar de creerla al conocerse los resultados de 2027 si el diferencial
-    RASM menos CASM-Ex es inferior a 1 punto porcentual, o si Delta deja de divulgar
-    métricas comparables.
+  rationale: La posible lectura contraria es que el mercado no reconozca plenamente
+    la contribución de los productos premium, la fidelidad y la red. No obstante,
+    los datos disponibles no permiten estimar valor intrínseco ni múltiplos justificables,
+    y una ventaja operativa puede ser cíclica. Se usa una comparación relativa observable
+    para evitar afirmar un valor razonable no sustentado.
+  review_trigger: Dejar de creerla al cierre del 31 de diciembre de 2027 si DAL no
+    supera a JETS por al menos 10 puntos porcentuales; abandonar antes la interpretación
+    de infravaloración si la ventaja operativa prevista en H3 se invalida y no aparece
+    evidencia alternativa de mejora estructural.
   secondary_hypotheses:
   - H1-OPP-COMPOUNDER-DAL-0001
-  statement: La expansión de costes unitarios excluido el combustible no absorberá
-    por completo el crecimiento de los ingresos unitarios de Delta en 2027.
+  - H2-OPP-COMPOUNDER-DAL-0001
+  - H3-OPP-COMPOUNDER-DAL-0001
+  statement: Si la diferenciación de Delta se traduce en resultados verificables durante
+    2027, su rendimiento bursátil total superará al del ETF de aerolíneas U.S. Global
+    Jets (JETS) en un horizonte de doce meses; la comparación pondrá a prueba, pero
+    no probará por sí sola, una posible infravaloración.
   status: ACTIVE
   ticker: DAL
   version: 1

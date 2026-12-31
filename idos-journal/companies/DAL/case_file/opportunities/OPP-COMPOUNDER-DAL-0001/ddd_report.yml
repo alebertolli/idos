@@ -1,52 +1,49 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - La clasificación cíclica se deriva de la sensibilidad estructural de una aerolínea
-    a demanda, tarifas, combustible, salarios y capacidad.
-  - La red, hubs, marca y fidelidad pueden contribuir a una ventaja competitiva, pero
-    la evidencia recibida no cuantifica su durabilidad.
-  - La distancia entre cotización y consenso de analistas no demuestra infravaloración,
-    en especial por la diferencia de fechas y la amplitud del rango.
-  - Las calificaciones de calidad de negocio, crecimiento, ESG y riesgos son evaluaciones
-    analíticas provisionales, no hechos corporativos verificados.
+  - La exposición a demanda, combustible, tarifas y capacidad justifica clasificar
+    la oportunidad principalmente como cíclica.
+  - La red, la escala, la fidelidad y los productos premium pueden aportar diferenciación,
+    pero la evidencia suministrada no cuantifica su durabilidad.
+  - El FCF positivo es favorable, pero sin deuda, liquidez, capex y vencimientos no
+    permite concluir que el balance sea fuerte.
+  - Las referencias de precio de los analistas pueden orientar escenarios de mercado,
+    pero no equivalen a una valoración independiente.
   preguntas_abiertas:
-  - ¿Cuál es la evolución de ingresos, márgenes, caja y rentabilidad por segmento
-    en varios ejercicios y ciclos, según informes regulatorios?
-  - ¿Cuál es la deuda bruta y neta, calendario de vencimientos, liquidez, cobertura
-    de intereses y sensibilidad a tipos?
-  - ¿Qué definición y composición utiliza la fuente para el FCF TTM y cómo concilia
-    con estados financieros auditados?
-  - ¿A qué período corresponde exactamente el margen operativo y el crecimiento de
-    ingresos informados por YFinance?
-  - ¿Qué planes de cobertura de combustible existen, con qué instrumentos, vencimientos,
-    precios y riesgos de contraparte?
-  - ¿Cuáles son los términos de los acuerdos laborales, su vencimiento y la evolución
-    observada de salarios y productividad?
-  - ¿Se verificaron una expansión de rutas Amsterdam-Lima o rutas internacionales
-    de rentabilidad equivalente y sus retornos?
-  - ¿Cuál es la rentabilidad del programa de fidelidad, los ingresos premium, la concentración
-    de socios y la evolución de cuotas?
-  - ¿Qué decisiones recientes de flota, capex, deuda y retorno a accionistas respaldan
-    una evaluación del equipo directivo?
-  - ¿Qué evidencia primaria reciente explica el consenso de analistas y su dispersión?
+  - ¿Qué muestran los informes regulatorios y resultados más recientes sobre deuda
+    total, vencimientos, liquidez, covenants, caja y cobertura de intereses?
+  - ¿Cuál es la definición exacta, composición y comparabilidad interanual de las
+    observaciones de crecimiento de ingresos y margen operativo?
+  - ¿Cómo evolucionan tarifas, ingresos por unidad de capacidad, factor de ocupación,
+    capacidad y costos unitarios, excluido el combustible?
+  - ¿Qué parte del FCF TTM responde a operaciones recurrentes y qué parte a capital
+    de trabajo, inversiones o factores transitorios?
+  - ¿Qué proporción de ingresos y beneficios procede de productos premium, fidelidad,
+    carga, alianzas y operaciones internacionales?
+  - ¿Qué supuestos operativos y de valoración sustentan los objetivos de analistas,
+    y cuándo se publicaron originalmente?
+  - ¿Cuál es la posición competitiva y la rentabilidad de Delta frente a sus principales
+    competidores en cada hub y mercado relevante?
 catalizadores_previos: &id001
-- descripcion: Cobertura de combustible a precios fijados por debajo del spot durante
-    12‑24 meses
-  generated_at: '2026-11-20T13:04:33.350814-03:00'
+- descripcion: Publicación de resultados que confirme crecimiento rentable, resiliencia
+    de márgenes y generación de caja.
+  generated_at: '2026-12-02T08:51:25.175464-03:00'
   horizonte: corto
   impacto: alto
-  nivel_confianza: medio
+  nivel_confianza: bajo
   opp_id: OPP-COMPOUNDER-DAL-0001
   probabilidad_anterior: 45
-- descripcion: Acuerdo laboral que limite aumentos salariales a <3 % anual
-  generated_at: '2026-11-20T13:04:33.350814-03:00'
+- descripcion: Disciplina de capacidad de la industria que permita sostener tarifas
+    y rendimientos.
+  generated_at: '2026-12-02T08:51:25.175464-03:00'
   horizonte: medio
   impacto: alto
-  nivel_confianza: medio
+  nivel_confianza: bajo
   opp_id: OPP-COMPOUNDER-DAL-0001
-  probabilidad_anterior: 40
-- descripcion: Expansión de rutas internacionales de alta rentabilidad (p.ej., Amsterdam‑Lima)
-  generated_at: '2026-11-20T13:04:33.350814-03:00'
+  probabilidad_anterior: 35
+- descripcion: Mayor contribución de productos premium, fidelidad y red internacional
+    a ingresos y rentabilidad.
+  generated_at: '2026-12-02T08:51:25.175464-03:00'
   horizonte: medio
   impacto: medio
   nivel_confianza: bajo
@@ -75,181 +72,160 @@ catalizadores_previos: &id001
   probabilidad_anterior: null
 clasificacion_oportunidad:
   categoria: ciclica
-  categorias_descartadas: 'Compounder y quality_at_fair_price: la información disponible
-    no acredita rentabilidad superior y sostenida a través de ciclos ni permite establecer
-    valor razonable. Compounder_castigado: no se acredita un deterioro temporal de
-    cotización frente a fundamentales. Turnaround: no se aportan evidencia de declive
-    operativo ni un plan de recuperación verificable. Deep_value: no hay múltiplos
-    comparables ni valoración de activos suficiente. Special_situation: no se identifica
-    una operación corporativa material. Distressed: no hay evidencia disponible que
-    permita afirmar insolvencia o descartarla mediante un análisis completo de balance.
-    Value_trap: tampoco hay evidencia suficiente para concluir destrucción estructural
-    de valor. Hype: no es la categoría que mejor describe un negocio aéreo maduro
-    y cíclico.'
-  justificacion: 'Delta es una aerolínea: sus resultados dependen de la demanda de
-    viajes, las tarifas, el combustible, los salarios, la utilización de flota y la
-    capacidad de la industria. La marca, la red de hubs, los programas de fidelidad
-    y las alianzas pueden ofrecer ventajas competitivas, pero no eliminan la sensibilidad
-    cíclica ni la intensidad de capital. La evidencia entregada no permite sostener
-    una clasificación basada en múltiplos o una valoración independiente.'
+  categorias_descartadas: 'Compounder y quality_at_fair_price: no hay evidencia suficiente
+    aquí para determinar la durabilidad de retornos y una valoración justa. Compounder_castigado:
+    no se demuestra que el precio refleje un revés temporal de una empresa compounder.
+    Turnaround: no se aportan pruebas de declive operativo ni un plan de recuperación.
+    Deep_value: no se incluyen múltiplos y datos completos para acreditarlo. Special_situation:
+    no se identifica un evento corporativo concreto. Distressed: el FCF TTM positivo
+    no acredita solvencia, pero tampoco se aportan señales suficientes para clasificarla
+    como distressed. Hype y value_trap: no hay evidencia para sostener esas etiquetas.'
+  justificacion: Delta opera en un sector intensivo en capital y expuesto a demanda,
+    tarifas, combustible y capacidad; por ello, la ciclicidad es la característica
+    principal para clasificar la oportunidad con la evidencia disponible. La información
+    financiera suministrada muestra FCF TTM positivo, pero no basta para demostrar
+    que los beneficios sean sosteniblemente crecientes ni que la acción esté temporalmente
+    castigada.
 comparativa_catalizadores:
-- delta_pct: -20
-  descripcion: Cobertura de combustible a precios fijados por debajo del spot durante
-    12-24 meses.
+- delta_pct: 0
+  descripcion: Publicación de resultados que confirme crecimiento rentable, resiliencia
+    de márgenes y generación de caja.
   estado: vigente
-  nota_comparacion: No se proporcionó evidencia primaria de cobertura, precio contratado,
-    vencimiento ni diferencial frente al spot. Se conserva como posibilidad no verificada
-    y se reduce la probabilidad analítica; no se afirma que exista una cobertura vigente.
-  probabilidad_actual: 25
+  nota_comparacion: Las observaciones disponibles incluyen crecimiento de ingresos
+    de 21,1%, margen operativo de 7,294% y FCF TTM positivo, pero dos métricas tienen
+    período reportado no especificado y no se aporta evidencia primaria comparable.
+    No se puede declarar cumplido el catalizador.
+  probabilidad_actual: 45
   probabilidad_anterior: 45
-- delta_pct: -20
-  descripcion: Acuerdo laboral que limite aumentos salariales a menos de 3% anual.
+- delta_pct: 0
+  descripcion: Disciplina de capacidad de la industria que permita sostener tarifas
+    y rendimientos.
   estado: vigente
-  nota_comparacion: No se recibió contrato, fecha de negociación ni evidencia de aumentos
-    efectivos. La hipótesis sigue sin verificación y su probabilidad se reduce; no
-    se presenta el límite salarial como un hecho.
-  probabilidad_actual: 20
-  probabilidad_anterior: 40
-- delta_pct: -15
-  descripcion: Expansión de rutas internacionales de alta rentabilidad, por ejemplo
-    Amsterdam-Lima.
+  nota_comparacion: No hay datos de capacidad, tarifas o rendimientos de la industria
+    para verificar avance o cumplimiento; se conserva la estimación anterior sin actualizarla.
+  probabilidad_actual: 35
+  probabilidad_anterior: 35
+- delta_pct: 0
+  descripcion: Mayor contribución de productos premium, fidelidad y red internacional
+    a ingresos y rentabilidad.
   estado: vigente
-  nota_comparacion: El perfil suministrado menciona presencia en Amsterdam y Lima,
-    pero no confirma esa ruta, su lanzamiento ni rentabilidad. La oportunidad queda
-    como hipótesis no verificada y se reduce su probabilidad.
-  probabilidad_actual: 20
+  nota_comparacion: No se proporcionan resultados segmentados que permitan verificar
+    la contribución de estos motores; se conserva la estimación anterior.
+  probabilidad_actual: 35
   probabilidad_anterior: 35
 dominio_business_quality:
-  analisis: 'Inferencia basada en el perfil de negocio proporcionado: una red de hubs
-    y presencia nacional e internacional, junto con marca, fidelidad y alianzas, puede
-    crear ventajas de conectividad, distribución y retención. El moat es relativo,
-    no absoluto: los clientes pueden comparar tarifas, la capacidad puede crecer con
-    rapidez y la rentabilidad depende de ejecución operacional y factores externos.
-    No se proporcionaron datos cuantitativos de cuota, fidelidad, rentabilidad por
-    segmento o desempeño durante varios ciclos para confirmar la durabilidad.'
+  analisis: La red de hubs, la escala operativa, la marca, la fidelidad y la oferta
+    premium son fuentes plausibles de diferenciación y resiliencia relativa. El perfil
+    suministrado describe una red doméstica e internacional amplia y un negocio de
+    pasajeros y carga. No se aportan datos comparativos sobre participación, rentabilidad
+    por ruta, retención de clientes o retornos sobre capital que permitan verificar
+    la fortaleza y durabilidad del moat. Las aerolíneas siguen expuestas a competencia
+    de precios, costos operativos y ciclos de capacidad.
   rating: buena
 dominio_catalizadores:
-- descripcion: Publicación de resultados que confirme crecimiento rentable, resiliencia
-    de márgenes y generación de caja.
+- descripcion: Resultados posteriores que confirmen crecimiento rentable, resiliencia
+    de márgenes y generación de caja en períodos comparables.
   horizonte: corto
   impacto: alto
   nivel_confianza: bajo
   probabilidad_pct: 45
-- descripcion: Disciplina de capacidad de la industria que permita sostener tarifas
+- descripcion: Disciplina de capacidad de la industria que contribuya a sostener tarifas
     y rendimientos.
   horizonte: medio
   impacto: alto
   nivel_confianza: bajo
   probabilidad_pct: 35
 - descripcion: Mayor contribución de productos premium, fidelidad y red internacional
-    a ingresos y rentabilidad.
+    a ingresos y rentabilidad, respaldada por divulgación segmentada.
   horizonte: medio
   impacto: medio
   nivel_confianza: bajo
   probabilidad_pct: 35
 dominio_esg_supply_chain:
-  analisis: 'Evaluación estructural del sector, no afirmación de un incidente específico
-    en Delta: aviación implica intensidad de emisiones, exposición a normas climáticas,
-    ruido y dependencia de combustible; además requiere aeronaves, motores, repuestos,
-    aeropuertos, sistemas de reservas y personal especializado. Una disrupción de
-    proveedores, mantenimiento, infraestructura o disponibilidad de combustible puede
-    afectar capacidad y costes. No se entregaron datos de emisiones, seguridad, objetivos
-    climáticos, concentración de proveedores ni historial de incidentes de Delta para
-    medir desempeño relativo.'
-  rating: alto_riesgo
+  analisis: La actividad conlleva exposición material a emisiones, ruido, seguridad
+    operacional, derechos laborales, clima extremo y regulación. Depende de combustible,
+    aeronaves, motores, repuestos, aeropuertos, control de tráfico aéreo y personal
+    especializado; una interrupción en cualquiera de esos recursos puede afectar capacidad
+    y costos. No se proporcionan datos de emisiones, incidentes, concentración de
+    proveedores, contratos ni planes de mitigación para graduar mejor estos riesgos.
+  rating: medio_riesgo
 dominio_financial_health:
-  analisis: La evidencia financiera seleccionada informa FCF TTM de USD 3.020 millones
-    para el período terminado el 2026-09-30, fuente StockAnalysis; es flujo de caja
-    libre reportado, sin evidencia de que esté ajustado. YFinance informa margen operativo
-    de 7,294% e ingreso con crecimiento de 21,1% al 2026-09-30, pero con período reportado
-    no especificado, por lo que no deben interpretarse como comparaciones anuales
-    verificadas. No hay observaciones utilizables aquí de deuda, vencimientos, liquidez,
-    cobertura de intereses, capex o efectivo. La calificación es provisional y no
-    equivale a confirmar fortaleza de balance.
+  analisis: La evidencia seleccionada registra FCF TTM de USD 3.020 millones, fuente
+    stockanalysis.com, período terminado 2026-09-30. No se documenta que sea un FCF
+    ajustado. No se proporcionan observaciones utilizables de deuda, vencimientos,
+    liquidez, caja, cobertura de intereses o capex para evaluar solvencia y flexibilidad
+    financiera. El dato de caja positiva es favorable, pero no sustituye un análisis
+    del balance.
   rating: adecuada
 dominio_growth:
-  analisis: La red internacional, los hubs y la monetización de productos premium
-    y fidelidad son potenciales vías de crecimiento inferidas del modelo descrito.
-    El crecimiento de ingresos reportado por YFinance es 21,1% al 2026-09-30, pero
-    el período no está especificado en la observación y no permite extrapolar tendencia
-    ni crecimiento orgánico. No se verificaron rutas nuevas, capacidad incremental,
-    rentabilidad por ruta o retorno sobre inversión.
+  analisis: La observación de crecimiento de ingresos es 21,1% para el período terminado
+    2026-09-30, pero el proveedor no especifica el período comparable; por tanto,
+    no debe interpretarse como una tasa anual o sostenible. Los motores plausibles
+    mencionados en el perfil son mayor contribución de productos premium, fidelidad
+    y red internacional. No hay desglose de crecimiento, rendimiento por unidad de
+    capacidad ni guía verificable para medir su visibilidad.
   rating: moderado
 dominio_management:
-  analisis: No se aportó evidencia primaria sobre asignación de capital, remuneración,
-    operaciones con partes relacionadas, objetivos de retorno, cumplimiento de previsiones
-    o desempeño del equipo directivo a través de ciclos. La calificación expresa falta
-    de base para una evaluación positiva o negativa, no un hallazgo de mala gestión.
-    Requiere revisar informes anuales, proxy statements, transcripciones y decisiones
-    de flota, deuda y retornos al accionista.
+  analisis: No se aportan datos verificables sobre incentivos, remuneración, compras
+    o ventas de acciones, decisiones de capital, rendimiento de inversiones ni cumplimiento
+    de guías. Sin esos elementos no es posible emitir una evaluación sólida del track
+    record o de la alineación de la dirección.
   rating: regular
 dominio_riesgos:
 - impacto: alto
   probabilidad: media
-  riesgo: Recesión o debilitamiento de la demanda de viajes que reduzca factores de
-    carga, tarifas o ingresos.
-- impacto: alto
-  probabilidad: alta
-  riesgo: Aumento o volatilidad del combustible que comprima márgenes; la evidencia
-    recibida no verifica coberturas ni precios fijados.
+  riesgo: Recesión o debilitamiento de la demanda que presione tarifas, factores de
+    ocupación e ingresos.
 - impacto: alto
   probabilidad: media
-  riesgo: Aumentos salariales, escasez de personal o interrupciones laborales que
-    eleven costes o reduzcan capacidad.
+  riesgo: Aumento o volatilidad del combustible y otros costos operativos.
 - impacto: alto
   probabilidad: media
-  riesgo: Exceso de capacidad y competencia tarifaria en rutas relevantes que reduzcan
-    rendimientos.
-- impacto: alto
-  probabilidad: media
-  riesgo: Averías, eventos meteorológicos, ciberincidentes o interrupciones de aeropuertos
-    y proveedores que deterioren la operación.
-- impacto: alto
-  probabilidad: media
-  riesgo: Intensidad de capital, financiación y necesidad de renovar flota que reduzcan
-    caja disponible o eleven apalancamiento.
+  riesgo: Exceso de capacidad en la industria que deteriore tarifas y rendimientos.
 - impacto: medio
   probabilidad: media
-  riesgo: Regulación climática y coste de descarbonización que presionen costes a
-    largo plazo.
+  riesgo: Interrupciones operativas por clima, sistemas, seguridad, personal, aeropuertos
+    o control de tráfico aéreo.
+- impacto: alto
+  probabilidad: media
+  riesgo: Obligaciones de deuda y necesidades de inversión que reduzcan flexibilidad
+    en una fase desfavorable del ciclo.
+- impacto: alto
+  probabilidad: baja
+  riesgo: Cambios regulatorios, laborales o ambientales que eleven costos o limiten
+    operaciones.
 error_mercado:
   catalizador_cambio:
-    descripcion: Resultados trimestrales que demuestren simultáneamente crecimiento
-      rentable de ingresos, márgenes resilientes y generación de caja pese a combustible,
-      salarios y capacidad competitiva; la evidencia disponible no permite afirmar
-      que esa mejora ya se haya producido.
+    descripcion: Publicación de resultados posteriores que permita verificar conjuntamente
+      crecimiento rentable, resiliencia del margen y generación recurrente de caja,
+      con métricas comparables y una guía empresarial verificable.
     horizonte: corto
     impacto: alto
     probabilidad_pct: 45
   conclusion_error_valoracion: INCIERTO
-  consenso_actual: La cotización de referencia proporcionada es USD 78,95 al 2026-10-30;
-    el consenso de analistas observado el 2026-12-02 tiene media y mediana de USD
-    101,86, con rango de USD 53 a USD 125. La media supera la cotización de referencia
-    en aproximadamente 29%, pero ambas observaciones no son contemporáneas. El rango
-    amplio sugiere desacuerdo relevante y no constituye una valoración independiente
-    ni una garantía de retorno. No se entregaron observaciones de múltiplos para inferir
-    qué escenario descuentan estos.
-  hipotesis_contraria: El mercado podría subestimar la capacidad de Delta para sostener
-    ingresos de mayor calidad mediante su red, marca, lealtad y productos premium;
-    también podría sobrerreaccionar a presiones cíclicas de combustible, costes laborales
-    o capacidad de la industria. En sentido contrario, los alcistas podrían infravalorar
-    la persistencia de costes, la volatilidad del combustible, la necesidad de capital
-    y la facilidad con que una expansión de capacidad comprime tarifas. Son hipótesis
-    de negocio, no eventos comprobados en la evidencia recibida.
-  razonamiento: La diferencia entre la cotización de referencia y el consenso de analistas
-    es llamativa, pero el precio está fechado más de un mes antes que el consenso
-    y este último no es una valoración independiente. Faltan múltiplos, series históricas
-    comparables, balance detallado y métricas financieras suficientes para determinar
-    si existe un error aprovechable. La tesis depende de variables cíclicas y de ejecución
-    que no pueden resolverse con las observaciones disponibles.
-generated_at: '2026-12-02T08:51:25.175464-03:00'
+  consenso_actual: La cotización observada es USD 78,95 al 2026-10-30. El consenso
+    de precio objetivo observado al 2026-12-31 es USD 101,90, con rango de USD 53
+    a USD 125. Esas cifras expresan referencias de analistas, no una valoración independiente
+    ni una predicción garantizada. La evidencia aportada no contiene múltiplos actuales
+    ni suficiente información operativa para inferir con rigor qué escenario implícito
+    descuenta el precio.
+  hipotesis_contraria: La posible lectura contraria es que el mercado podría no reconocer
+    por completo la capacidad de generación de caja y la contribución de productos
+    premium, fidelidad y red internacional. Sin embargo, el FCF TTM disponible no
+    informa por sí solo sobre su sostenibilidad, y la observación de margen operativo
+    tiene período no especificado. También es posible que el mercado esté valorando
+    correctamente la exposición a ciclos de demanda, combustible, tarifas y capacidad.
+  razonamiento: La cotización y el consenso muestran una diferencia observable, pero
+    no prueban una discrepancia entre precio y valor intrínseco. Faltan datos comparables
+    de valoración, balance, deuda, capacidad y resultados para medir expectativas
+    implícitas. La naturaleza cíclica de la aerolínea hace especialmente arriesgado
+    extrapolar una observación puntual de caja o crecimiento.
+generated_at: '2026-12-31T18:37:37.177902-03:00'
 integridad_tesis:
   flags: []
-  reason: No se recibió evidencia que demuestre pérdida del moat, destrucción de capital
-    por la dirección, fin del crecimiento estructural, fraude, insolvencia, riesgo
-    regulatorio extremo, posición inoperable, riesgo de exclusión bursátil o disfunción
-    grave del mercado. La ausencia de evidencia no equivale a descartar esos riesgos;
-    el análisis de balance y gestión es incompleto.
+  reason: No se aporta evidencia que active una de las nueve categorías de invalidación.
+    La tesis sigue activa, pero su valoración y la durabilidad de sus ventajas competitivas
+    no están demostradas por este expediente.
   thesis_active: true
 opinion_valoracion: justo
 opp_id: OPP-COMPOUNDER-DAL-0001
@@ -280,7 +256,7 @@ prompt_inputs:
   ticker: DAL
 ratios_investigados: []
 research_input_snapshot:
-  analysis_as_of_date: '2026-12-02'
+  analysis_as_of_date: '2026-12-31'
   business_model: Delta Air Lines, Inc. provides scheduled air transportation for
     passengers and cargo in the United States and internationally. The company operates
     through two segments, Airline and Refinery. Its domestic network centered on core
@@ -300,403 +276,187 @@ research_input_snapshot:
   debt_maturity_profile: N/A
   debt_to_equity: 0.89
   excess_return_roic_wacc: null
-  existing_wiki: '## 1. Visión General de la Compañía
-
-
-    **Delta Air Lines, Inc. (DAL)** es una aerolínea estadounidense que transporta
-    pasajeros y carga en rutas nacionales e internacionales. Según los materiales
-    de investigación, sus actividades se organizan en los segmentos **Airline** y
-    **Refinery**. La compañía planifica rutas y capacidad, comercializa billetes y
-    servicios complementarios, y opera aeronaves, tripulaciones y hubs.
-
-
-    Su negocio está expuesto a la demanda de viajes, los precios del combustible,
-    los costes laborales, la disponibilidad de capacidad y las condiciones económicas.
-    La industria es intensiva en capital y cíclica. La información disponible describe
-    una red doméstica e internacional, pero no aporta datos verificables suficientes
-    para evaluar por sí solos su cobertura geográfica o el valor competitivo de cada
-    hub.
-
-
-    En el grupo de compañías relacionadas de la wiki figuran [[ASR]], [[CAAP]] y [[PAM]];
-    [[FDX]] puede servir como referencia sectorial para ciertos riesgos y dinámicas
-    vinculados al transporte de carga. La información proporcionada no demuestra que
-    todas sean competidores directos de Delta.
-
-
-    ## 2. Modelo de Negocio y Posición Competitiva
-
-
-    ### Fuentes de ingresos y operación
-
-
-    Los ingresos principales provienen del transporte aéreo de pasajeros y carga.
-    Los materiales también identifican actividades complementarias asociadas a la
-    refinería, el mantenimiento, la fidelización y los servicios adicionales. No se
-    aporta un desglose cuantitativo de ingresos o beneficios por actividad.
-
-
-    Los clientes incluyen pasajeros de ocio y viajeros de negocios. La demanda y los
-    ingresos pueden variar con el ciclo económico, la mezcla de viajeros, la capacidad
-    ofrecida y las condiciones de precios.
-
-
-    ### Posición competitiva y moat
-
-
-    El análisis AOIF caracteriza a Delta como **líder** en su posición competitiva
-    y describe un moat **estrecho**. Identifica como posibles fuentes de ventaja la
-    red de hubs, los horarios y frecuencias, la escala operativa, la marca, el programa
-    de fidelización y las alianzas. Estas características podrían apoyar la retención
-    de clientes y la eficiencia en mercados clave, pero los materiales no aportan
-    pruebas suficientes para cuantificar sus efectos ni para confirmar poder de fijación
-    de precios.
-
-
-    La competencia y los riesgos operativos deben analizarse junto con otras compañías
-    relacionadas, como [[ASR]], [[CAAP]] y [[PAM]], sin asumir que su modelo o posición
-    competitiva sean equivalentes.
-
-
-    ### Dinámica de la industria
-
-
-    El sector es intensivo en capital y sensible al combustible, los salarios, la
-    demanda económica y la capacidad disponible. La regulación, la congestión aeroportuaria
-    y las restricciones de capacidad también pueden afectar las operaciones y la rentabilidad.
-
-
-    ## 3. Perfil Financiero
-
-
-    Las cifras siguientes proceden de los materiales de investigación. Salvo donde
-    se especifica una fuente pública, **no se acompañan de enlaces o documentación
-    que permita verificarlas de forma independiente**. Los datos de distintos periodos
-    y metodologías no deben tratarse como directamente comparables sin revisar sus
-    definiciones.
-
-
-    | Métrica | Valor reportado | Periodo o referencia | Observación |
-
-    |---|---:|---|---|
-
-    | Precio de la acción | USD 78,95 | 30-oct-2026 | Dato del paquete DDD; no se
-    incluye una URL de cotización. |
-
-    | Variación del precio | +39,6828% | 12 meses hasta 30-oct-2026 | Dato reportado
-    por DDD; no se aportan detalles metodológicos. |
-
-    | Consenso de analistas | USD 101,65 | Observado en octubre de 2026 | Rango reportado:
-    USD 53–125. El paquete menciona StockAnalysis y Yahoo Finance, pero no proporciona
-    enlaces directos para esta observación. El consenso no es una valoración intrínseca.
-    |
-
-    | Ingresos | Crecimiento de 14,11% | Periodo no especificado | Dato AOIF sin fuente
-    ni periodo identificables. |
-
-    | Margen operativo | 7,29% | Periodo no especificado | Dato AOIF sin fuente ni
-    periodo identificables. |
-
-    | ROIC | 10,23% | Periodo no especificado | Dato AOIF sin fuente ni metodología
-    identificables. |
-
-    | PER | 15,86 | Periodo no especificado | Dato AOIF sin precio y fecha de referencia
-    verificables. |
-
-    | EV/EBITDA | 9,27 | Periodo no especificado | Dato AOIF sin inputs ni metodología
-    verificables. |
-
-    | FCF | USD 3.843 millones | FY 2025 | Dato reportado por DDD; falta una URL de
-    respaldo en `trusted_source_urls`. |
-
-    | FCF | USD 3.022 millones | TTM al 30-sep-2026 | Dato reportado por DDD; la metodología
-    y fuente no pueden validarse con los materiales disponibles. |
-
-    | Margen bruto TTM | Inferior al de FY 2024 y FY 2025 | TTM hasta 30-sep-2026
-    | Comparación reportada por DDD; no se proporcionan los valores. |
-
-    | Deuda total | USD 21.374 millones | FY 2025 | Dato reportado por DDD; falta
-    una URL de respaldo. |
-
-    | Deuda total | USD 19.935 millones | 30-sep-2026 | Dato reportado por DDD; falta
-    una URL de respaldo. |
-
-    | Efectivo e inversiones | USD 3.787 millones | 30-sep-2026 | Dato reportado por
-    DDD; falta una URL de respaldo. |
-
-    | Current ratio | 0,4 | 30-sep-2026 | Inferior al umbral de 0,5 definido en el
-    análisis DDD. Fuente indicada: [StockAnalysis — DAL Statistics](https://stockanalysis.com/stocks/DAL/statistics/).
-    |
-
-    | Cobertura de intereses | 0 | Periodo no especificado | Dato reportado por DDD;
-    no puede verificarse ni interpretarse sin definición y fuente. |
-
-    | FCF yield | 0 | Periodo no especificado | Dato AOIF; metodología y periodo no
-    especificados, por lo que no se considera una medida validada. |
-
-
-    El FCF TTM reportado es inferior al valor de FY 2025, aunque los periodos no son
-    directamente equivalentes. El análisis debe comprobar si se trata de una reducción
-    sostenida o de un efecto de periodo. El descenso reportado de la deuda entre FY
-    2025 y el 30 de septiembre de 2026 es una señal favorable potencial, pero no basta
-    para concluir que el desapalancamiento sea sostenible.
-
-
-    El análisis AOIF clasifica la tendencia financiera como **estable**, pero no aporta
-    periodos ni fuentes suficientes para reconciliar esa conclusión con la reducción
-    del FCF observada por DDD. Tampoco hay series comparables verificables para calcular
-    crecimiento de ingresos, crecimiento de FCF o evolución de acciones diluidas.
-
-
-    ## 4. Management y Gobierno Corporativo
-
-
-    El análisis AOIF califica la calidad del management como **buena** y la asignación
-    de capital como **neutral**, pero señala que la evaluación es provisional. Los
-    materiales no incluyen información reciente sobre compensación, propiedad accionarial,
-    decisiones de inversión, recompras, dividendos, endeudamiento o compromisos de
-    flota.
-
-
-    La alineación de insiders aparece calificada como **débil** en AOIF, sin datos
-    que permitan comprobar esa valoración. No se proporcionan la composición del board,
-    la independencia de sus miembros ni información sobre incentivos de largo plazo.
-    Por ello, no es posible llegar a una conclusión independiente sobre gobierno corporativo
-    o alineación entre directivos y accionistas.
-
-
-    ## 5. Tesis de Inversión
-
-
-    **Hipótesis de inversión por investigar:** Delta podría beneficiarse de su red
-    de hubs, la escala operativa, la marca, el programa de fidelización y la conectividad.
-    La diversificación entre pasajeros, carga y actividades complementarias también
-    podría contribuir a la economía del negocio. Sin embargo, los materiales disponibles
-    no cuantifican la contribución de esos elementos ni verifican que produzcan una
-    ventaja competitiva sostenible.
-
-
-    Elementos que respaldan el caso alcista, sujetos a verificación:
-
-
-    - El AOIF describe a Delta como líder competitivo y atribuye posibles ventajas
-    a su escala, hubs, marca, frecuencias, fidelización y alianzas.
-
-    - La deuda total reportada bajó de USD 21.374 millones en FY 2025 a USD 19.935
-    millones al 30-sep-2026. Si las cifras y definiciones son comparables, podría
-    indicar desapalancamiento.
-
-    - El precio reportado subió 39,6828% en los 12 meses hasta el 30-oct-2026. Esta
-    evolución muestra impulso de mercado, pero no demuestra por sí sola una mejora
-    de los fundamentales.
-
-    - El consenso reportado de USD 101,65, con un rango de USD 53–125, está por encima
-    del precio de USD 78,95 observado el 30-oct-2026. Es una referencia de expectativas
-    de analistas, no una estimación independiente del valor intrínseco.
-
-
-    La tesis requeriría confirmación mediante recuperación sostenida de FCF y márgenes,
-    evidencia de retornos sobre el capital, y una revisión de la estructura de deuda
-    y las necesidades de reinversión.
-
-
-    ## 6. Riesgos y Contra-Tesis
-
-
-    ### Caso bajista
-
-
-    La mejora del precio no garantiza crecimiento sostenible. DDD reporta un FCF TTM
-    de USD 3.022 millones al 30-sep-2026, inferior a los USD 3.843 millones de FY
-    2025, y señala que el margen bruto TTM está por debajo de los de FY 2024 y FY
-    2025. Sin series comparables y fuentes verificables, no es posible determinar
-    si esta diferencia representa un deterioro sostenido o un efecto de periodo.
-
-
-    ### Riesgos principales
-
-
-    | Riesgo | Evidencia o señal disponible | Implicación |
-
-    |---|---|---|
-
-    | Liquidez de corto plazo | Current ratio reportado de 0,4 al 30-sep-2026, por
-    debajo del umbral de 0,5. [Fuente indicada: StockAnalysis](https://stockanalysis.com/stocks/DAL/statistics/)
-    | Requiere revisar vencimientos, obligaciones corrientes y generación de caja.
-    |
-
-    | Deuda y cobertura | Deuda total reportada de USD 19.935 millones y efectivo
-    e inversiones de USD 3.787 millones al 30-sep-2026; la cobertura de intereses
-    reportada como 0 no es verificable. | No permite concluir sobre solvencia ni servicio
-    de deuda sin vencimientos, costes financieros y metodología. |
-
-    | Combustible y márgenes de refinería | AOIF identifica el aumento del precio
-    del combustible o la volatilidad de los márgenes de refinación como riesgo de
-    impacto alto y probabilidad alta. | Puede presionar los costes y la rentabilidad;
-    no se cuantifica la sensibilidad. |
-
-    | Demanda cíclica | AOIF considera de impacto alto y probabilidad media el riesgo
-    de recesión o caída de la demanda de viajes, incluidos viajes de negocios y ocio
-    prémium. | Puede afectar ingresos, utilización de capacidad y márgenes. |
-
-    | Costes y operación | La actividad es intensiva en capital y sensible a salarios,
-    capacidad disponible, congestión y regulación. | Puede limitar la flexibilidad
-    operativa y la rentabilidad. |
-
-    | Calidad de los datos | Los materiales carecen de fuentes verificables para varias
-    métricas financieras y de valoración. | Reduce la confianza en las conclusiones
-    cuantitativas y en las comparaciones entre periodos. |
-
-
-    ### Triggers de falsación
-
-
-    - Los periodos posteriores no muestran recuperación sostenida del FCF o del margen
-    bruto.
-
-    - La deuda total deja de disminuir o aumenta sin una mejora compensatoria del
-    flujo de caja.
-
-    - La revisión de estados financieros comparables invalida el descenso de deuda
-    o el nivel de FCF reportado.
-
-    - La evidencia sobre retornos, reinversión y generación de caja no respalda una
-    ventaja sostenible derivada de la red o de la escala.
-
-
-    ## 7. Catalizadores y Timeline
-
-
-    | Catalizador o dato a observar | Fecha esperada | Impacto potencial | Estado
-    de la evidencia |
-
-    |---|---|---|---|
-
-    | Próximos resultados y actualización de FCF y márgenes | Sin fecha proporcionada
-    | Una recuperación sostenida podría respaldar la tesis; un nuevo deterioro la
-    debilitaría. | No se proporciona calendario de resultados ni guía financiera.
-    |
-
-    | Evolución de la deuda total | Próximos periodos de reporte; fechas no proporcionadas
-    | Una reducción sostenida reforzaría la lectura de desapalancamiento; un aumento
-    sin más caja sería negativo. | DDD reporta una caída entre FY 2025 y 30-sep-2026,
-    sin proyecciones. |
-
-    | Revisión de liquidez y cobertura de intereses | Próximos estados financieros;
-    fechas no proporcionadas | Podría aclarar el riesgo de liquidez señalado por el
-    current ratio de 0,4 y la cobertura reportada como 0. | Los datos actuales no
-    están suficientemente documentados. |
-
-    | Demanda de viajes y exposición a combustible | Continuo; no se indican hitos
-    concretos | Cambios en demanda, costes de combustible o márgenes de refinería
-    pueden afectar materialmente los resultados. | Riesgos cualitativos identificados
-    por AOIF; sin sensibilidades cuantificadas. |
-
-
-    No hay en los materiales fechas esperadas verificables para próximos eventos corporativos
-    ni proyecciones de la compañía. Por ello, los catalizadores deben actualizarse
-    cuando se incorporen fuentes primarias y un calendario confirmado.
-
-
-    ## 8. Marco de Valoración
-
-
-    No puede validarse una conclusión de infravaloración o sobrevaloración con la
-    información disponible. El precio observado y el consenso de analistas son referencias
-    de mercado, no una valoración intrínseca. La valoración intrínseca no es estimable
-    con rigor sin flujos de caja normalizados, deuda neta, acciones diluidas, precio
-    y fecha de referencia coherentes, y supuestos explícitos de crecimiento y reinversión.
-
-
-    ### Metodologías apropiadas para investigar
-
-
-    1. **DCF basado en flujo de caja libre normalizado:** estimar flujos a través
-    de un ciclo, con supuestos explícitos de crecimiento, márgenes, inversión, capital
-    circulante y coste de capital.
-
-    2. **Valoración por múltiplos:** contrastar PER y EV/EBITDA con empresas y periodos
-    comparables, ajustando por ciclo, deuda y estructura de negocio. Los valores de
-    15,86 y 9,27 del AOIF no son utilizables como conclusión hasta validar sus inputs
-    y fechas.
-
-    3. **Análisis de balance y liquidez:** integrar deuda, efectivo, vencimientos
-    y compromisos de flota en la valoración y en el análisis de solvencia.
-
-
-    ### Sensibilidad y límites
-
-
-    La valoración debería presentar escenarios bajo, base y alto, variando al menos
-    demanda, precios de combustible, márgenes, FCF normalizado, inversión y coste
-    de capital. No se asignan valores a esos escenarios porque los materiales no proporcionan
-    inputs suficientes.
-
-
-    El FCF yield reportado como 0 no tiene metodología especificada y no debe utilizarse
-    para inferir rentabilidad de caja. Asimismo, el consenso reportado de USD 101,65
-    y su rango de USD 53–125 deben tratarse únicamente como expectativas observadas
-    por DDD, no como margen de seguridad.
-
-
-    ## 9. Preguntas Abiertas y Agenda de Investigación
-
-
-    1. ¿Qué explica la diferencia entre el FCF de FY 2025 y el FCF TTM al 30-sep-2026?
-    ¿Son periodos y definiciones comparables?
-
-    2. ¿Cuáles son los valores y la evolución del margen bruto y operativo en varios
-    periodos, y qué parte se debe a combustible, salarios, mezcla de rutas o utilización?
-
-    3. ¿Cuál es el FCF después de inversión en aeronaves, mantenimiento y otros gastos
-    de capital? ¿Cómo se calcula el FCF yield reportado como 0?
-
-    4. ¿Qué retornos sobre capital puede sostener Delta a través de un ciclo y cuál
-    es su relación con el gasto de reinversión?
-
-    5. ¿Cómo evolucionan las acciones diluidas, la compensación basada en acciones
-    y la propiedad de insiders? No hay una serie comparable para medir dilución.
-
-    6. ¿Cuál es la deuda neta, su calendario de vencimientos, coste medio, obligaciones
-    de arrendamiento y cobertura de intereses calculada con una definición verificable?
-
-    7. ¿Qué explica el current ratio de 0,4 y qué obligaciones corrientes o fuentes
-    de liquidez deben considerarse junto con ese indicador?
-
-    8. ¿Qué parte de ingresos y beneficios proviene de pasajeros, carga, refinería,
-    mantenimiento, fidelización y servicios complementarios?
-
-    9. ¿Qué evidencia cuantitativa respalda el moat atribuido a hubs, marca, escala,
-    frecuencias y fidelización? ¿Varía por mercado o tipo de cliente?
-
-    10. ¿Qué información reciente permite evaluar compensación ejecutiva, propiedad
-    accionarial, decisiones de asignación de capital y composición del board?
-
-    11. ¿Cuáles son los supuestos, fechas y metodologías detrás de las métricas de
-    valoración AOIF y del consenso reportado por DDD?
-
-    12. ¿Cuáles son las fechas confirmadas de próximos resultados y qué métricas o
-    guías permitirían evaluar los falsadores de la tesis?
-
-
-    La clasificación de oportunidad de DDD es **RESEARCH_REQUIRED** y la recomendación
-    de AOIF es **PENDIENTE_DECISION_BOARD**. Ambas son coherentes con la falta de
-    evidencia verificable para resolver estas preguntas y validar la valoración.
-
-
-    ---
-
-
-    ## Related Companies
-
-
-    - **Same Sector**: [[ASR|Grupo Aeroportuario del Sureste, S. A. B. de C. V.]],
-    [[CAAP|Corporación América Airports S.A.]], [[CAR|Avis Budget Group, Inc.]], [[CAT|Caterpillar
-    Inc.]], [[DE|Deere & Company]], [[EFX|Equifax Inc.]], [[FDX|FedEx Corporation]],
-    [[JCI|Johnson Controls International plc]], [[LMT|Lockheed Martin Corporation]],
-    [[MMM|3M Company]], [[PAM|Pampa Energía S.A.]], [[PBI|Pitney Bowes Inc.]], [[RTX|RTX
-    Corporation]], [[SIEGY|Siemens Aktiengesellschaft]], [[SNA|Snap-on Incorporated]],
-    [[UNP|Union Pacific Corporation]]'
+  existing_wiki: "## 1. Visión General de la Compañía\n\n**Delta Air Lines, Inc. (DAL)**\
+    \ es una aerolínea que transporta pasajeros y carga en rutas nacionales e internacionales.\
+    \ Su actividad incluye planificar rutas y capacidad, disponer de aeronaves, combustible\
+    \ y tripulaciones, y vender servicios de transporte a viajeros de ocio, viajeros\
+    \ de negocios y clientes corporativos. [AOIF, paso 1]\n\nDelta opera en una industria\
+    \ cíclica e intensiva en capital, expuesta a la demanda de viajes, las tarifas,\
+    \ el combustible, los salarios y otros costes operativos. La clasificación de\
+    \ la oportunidad como **cíclica** refleja esa sensibilidad; no constituye una\
+    \ predicción de resultados futuros. [DDD, clasificación de oportunidad; AOIF,\
+    \ paso 3]\n\nPara comparar riesgos y dinámicas del sector, pueden consultarse\
+    \ [[ASR]] y [[CAAP]]. [[FDX]] es relevante por su actividad de transporte de carga.\n\
+    \n## 2. Modelo de Negocio y Posición Competitiva\n\n### Fuentes de ingresos y\
+    \ drivers\n\nLos ingresos proceden principalmente del transporte aéreo de pasajeros\
+    \ y, en menor medida según la descripción disponible, del transporte de carga.\
+    \ Los principales factores que pueden influir en la actividad son:\n\n- Demanda\
+    \ de viajes, tarifas y rendimientos.\n- Capacidad, utilización de aeronaves y\
+    \ factores de carga.\n- Mezcla de clientes y clases de cabina, incluidos productos\
+    \ premium.\n- Tráfico corporativo y de ocio.\n- Ingresos vinculados a la fidelidad\
+    \ y las alianzas.\n- Costes de combustible, salarios y operación.  \n  [AOIF,\
+    \ pasos 1 y 8; DDD, riesgos y tesis de inversión]\n\n### Posición competitiva\
+    \ y moat\n\nLa investigación describe a Delta como un operador de gran escala\
+    \ y líder, con una red de hubs y frecuencias, presencia nacional e internacional,\
+    \ marca, alianzas y programa de fidelidad. Estos atributos **podrían** favorecer\
+    \ la captación de clientes y la generación de ingresos de mayor calidad, pero\
+    \ las fuentes recibidas no cuantifican su contribución a los retornos ni demuestran\
+    \ que constituyan una ventaja duradera. [AOIF, paso 3; DDD, dominio de calidad\
+    \ del negocio]\n\nAOIF califica la amplitud del moat como **estrecha**. La valoración\
+    \ favorable de la red, marca y fidelidad debe entenderse como una hipótesis de\
+    \ ventaja competitiva, no como evidencia cuantificada de rentabilidad superior\
+    \ sostenida. [AOIF, paso 3; DDD, calidad de evidencia]\n\nLa industria presenta\
+    \ altos costes fijos, intensidad de capital, demanda cíclica y exposición a combustible,\
+    \ salarios y congestión. La disciplina de capacidad podría ayudar a sostener tarifas,\
+    \ aunque su probabilidad e impacto no están respaldados por evidencia primaria\
+    \ en los materiales disponibles. [AOIF, paso 3; DDD, catalizadores]\n\n## 3. Perfil\
+    \ Financiero\n\nLa información financiera recibida es incompleta y no permite\
+    \ evaluar tendencias plurianuales, rentabilidad por segmento ni conversión del\
+    \ beneficio en caja. Las cifras de la tabla deben interpretarse de acuerdo con\
+    \ sus limitaciones de fecha y contexto.\n\n| Métrica o aspecto | Información disponible\
+    \ | Limitación |\n|---|---:|---|\n| FCF TTM | USD 3.020 millones, para el periodo\
+    \ terminado el 30 de septiembre de 2026 | Cifra informada por DDD; no se adjunta\
+    \ serie histórica ni conciliación. |\n| P/E | 15,86 | AOIF conserva la cifra proporcionada;\
+    \ no se especifican fecha, fuente ni definición. |\n| EV/EBITDA | 9,27 | AOIF\
+    \ conserva la cifra proporcionada; no se especifican fecha, fuente ni definición.\
+    \ |\n| FCF yield | 0 | AOIF conserva la cifra proporcionada, pero no se aclara\
+    \ el cálculo ni su fecha. |\n| Deuda, liquidez y vencimientos | No disponibles\
+    \ | No se recibió desglose de deuda bruta o neta, calendario de vencimientos,\
+    \ liquidez o cobertura de intereses. |\n| Tendencias de ingresos y márgenes |\
+    \ No disponibles en serie comparable | AOIF indica que no se proporcionaron estados\
+    \ financieros ni periodos de comparación. |\n\n**Lectura financiera:** DDD califica\
+    \ la salud financiera como **adecuada**, basándose en el FCF TTM informado. Sin\
+    \ embargo, sin series comparables de flujo de caja operativo, inversión de capital,\
+    \ beneficio y deuda, no puede establecerse la sostenibilidad de esa generación\
+    \ de caja ni la conversión del beneficio a FCF. [DDD, dominio de salud financiera;\
+    \ AOIF, paso 2]\n\nLa exposición a inversiones en flota y a costes operativos\
+    \ hace especialmente relevante seguir la deuda, la liquidez y el flujo de caja\
+    \ a través de distintos puntos del ciclo. La información recibida no basta para\
+    \ caracterizar la estructura de capital de Delta.\n\n## 4. Management y Gobierno\
+    \ Corporativo\n\nAOIF describe el liderazgo como experimentado y califica la calidad\
+    \ del management como **buena**, con alineamiento de insiders **moderado** y asignación\
+    \ de capital **neutral**. DDD, en cambio, asigna una valoración **regular** al\
+    \ dominio de management debido a la falta de evidencia primaria sobre asignación\
+    \ de capital, remuneración, operaciones con partes relacionadas y objetivos. [AOIF,\
+    \ paso 4; DDD, dominio de management]\n\nEstas calificaciones son evaluaciones\
+    \ cualitativas de los análisis recibidos, no conclusiones verificadas con datos\
+    \ detallados. No se proporcionaron:\n\n- Porcentaje de propiedad de insiders ni\
+    \ transacciones recientes.\n- Remuneración ejecutiva y métricas vinculadas a ella.\n\
+    - Composición, independencia y competencias del consejo.\n- Historial cuantificado\
+    \ de asignación de capital y retornos asociados.\n- Información detallada sobre\
+    \ operaciones con partes relacionadas.\n\n## 5. Tesis de Inversión\n\n**Tesis\
+    \ favorable — oportunidad cíclica, aún no demostrada como compounder:** Delta\
+    \ podría beneficiarse de su red nacional e internacional, hubs, marca, alianzas,\
+    \ fidelidad y productos premium si estos atributos permiten sostener rendimientos,\
+    \ márgenes y generación de caja a lo largo del ciclo. [AOIF, pasos 1 y 3; DDD,\
+    \ tesis de inversión]\n\nElementos que podrían respaldar el caso alcista:\n\n\
+    1. **Escala y red:** una red de hubs y frecuencias puede ofrecer conectividad\
+    \ y apoyar la actividad comercial. La investigación no cuantifica el efecto sobre\
+    \ tarifas, ocupación o retornos. [AOIF, paso 3; DDD, dominio de calidad del negocio]\n\
+    2. **Mezcla de ingresos:** la monetización de productos premium, fidelidad y alianzas\
+    \ se identifica como posible vía de crecimiento, pero no se aportan series que\
+    \ confirmen su contribución. [DDD, dominio de crecimiento]\n3. **Generación de\
+    \ caja:** DDD informa un FCF TTM de USD 3.020 millones al 30 de septiembre de\
+    \ 2026. Una sola cifra no demuestra estabilidad o crecimiento sostenido. [DDD,\
+    \ dominio de salud financiera]\n4. **Mejora de la industria:** una disciplina\
+    \ de capacidad que sostenga tarifas y rendimientos sería favorable, aunque el\
+    \ análisis recibido asigna a esta posibilidad una probabilidad baja de confianza.\
+    \ [DDD, dominio de catalizadores]\n\nLa hipótesis de que el mercado subestima\
+    \ la capacidad de Delta para sostener ingresos de mayor calidad mediante su red,\
+    \ marca y fidelidad permanece **incierta**: no se dispone de evidencia suficiente\
+    \ para confirmar que exista un error de valoración. [DDD, error de mercado]\n\n\
+    ## 6. Riesgos y Contra-Tesis\n\n### Caso bajista y riesgos clave\n\n| Riesgo |\
+    \ Evaluación recibida | Posible efecto |\n|---|---|---|\n| Recesión o debilitamiento\
+    \ de la demanda | Impacto alto; probabilidad media | Menores factores de carga,\
+    \ tarifas, rendimientos o ingresos. |\n| Aumento o volatilidad del combustible\
+    \ | Impacto alto; probabilidad alta en DDD; media en AOIF | Compresión de márgenes;\
+    \ no se verificaron coberturas ni precios fijados. |\n| Presión salarial y otros\
+    \ costes operativos | Riesgo identificado por DDD y AOIF | Incremento de costes\
+    \ y presión sobre la rentabilidad. |\n| Exceso de capacidad o presión sobre tarifas\
+    \ | Impacto alto; probabilidad media según AOIF | Menores rendimientos y márgenes.\
+    \ |\n| Intensidad de capital y exposición sectorial | Riesgo estructural | Necesidad\
+    \ de inversión y sensibilidad a demanda, costes y congestión. |\n| Riesgos ESG\
+    \ y de cadena de suministro | DDD lo califica como alto riesgo sectorial | La\
+    \ evaluación es estructural; no afirma que haya ocurrido un incidente específico\
+    \ en Delta. |\n\n[DDD, dominio de riesgos y ESG; AOIF, paso 5]\n\n### Contra-tesis\n\
+    \nLa escala y la marca podrían no bastar para proteger márgenes si cae la demanda,\
+    \ aumentan los costes o la industria añade capacidad. La evidencia disponible\
+    \ tampoco demuestra rentabilidad superior sostenida, ventajas cuantificadas por\
+    \ fidelidad o premium, ni resiliencia financiera durante varios ciclos.\n\n###\
+    \ Triggers de falsación\n\nLa tesis favorable perdería apoyo si los resultados\
+    \ mostraran deterioro persistente de rendimientos, márgenes o generación de caja;\
+    \ si la capacidad de la industria presionara las tarifas; o si los costes de combustible\
+    \ y laborales comprimieran la rentabilidad sin compensación. Estos son criterios\
+    \ de seguimiento, no hechos ya observados. La investigación recibida no aporta\
+    \ umbrales cuantitativos para definirlos.\n\n## 7. Catalizadores y Timeline\n\n\
+    Las fechas siguientes son horizontes estimados en los análisis recibidos, no fechas\
+    \ confirmadas de eventos.\n\n| Catalizador | Horizonte | Probabilidad indicada\
+    \ | Impacto potencial | Estado de evidencia |\n|---|---|---:|---|---|\n| Resultados\
+    \ que confirmen crecimiento rentable, resiliencia de márgenes y generación de\
+    \ caja | Corto plazo | 45% | Alto | Catalizador identificado por DDD; confianza\
+    \ baja. No se proporciona una fecha de publicación. |\n| Disciplina de capacidad\
+    \ de la industria que sostenga tarifas y rendimientos | Medio plazo | 35% | Alto\
+    \ | Hipótesis sectorial; confianza baja. |\n| Cobertura de combustible a precios\
+    \ por debajo del spot durante 12–24 meses | Sin fecha confirmada | 25% actual,\
+    \ frente a 45% anterior | Potencialmente favorable | No hay evidencia primaria\
+    \ de cobertura, precio contratado, vencimiento o diferencial frente al spot. |\n\
+    | Acuerdo laboral que limite aumentos salariales a menos del 3% anual | Sin fecha\
+    \ confirmada | 20% actual, frente a 40% anterior | Potencialmente favorable |\
+    \ No se proporcionaron contrato, fecha de negociación ni evidencia de aumentos\
+    \ efectivos. |\n\n[DDD, catalizadores y comparación de probabilidades]\n\n## 8.\
+    \ Marco de Valoración\n\nLa valoración de una aerolínea cíclica debería considerar\
+    \ resultados y generación de caja a través de distintos puntos del ciclo, junto\
+    \ con deuda, necesidades de inversión y sensibilidad a demanda, tarifas y combustible.\
+    \ Los materiales recibidos no incluyen suficientes series financieras para construir\
+    \ una valoración independiente o normalizada.\n\n### Referencias disponibles\n\
+    \n| Referencia | Valor | Observación |\n|---|---:|---|\n| Cotización de referencia\
+    \ | USD 78,95 al 30 de octubre de 2026 | Fecha anterior a la fecha de análisis\
+    \ del 2 de diciembre de 2026. |\n| P/E | 15,86 | Cifra recibida sin fecha, fuente\
+    \ o metodología especificadas. |\n| EV/EBITDA | 9,27 | Cifra recibida sin fecha,\
+    \ fuente o metodología especificadas. |\n| FCF yield | 0 | Cifra recibida sin\
+    \ explicación de cálculo. |\n| Escenario bajista | USD 53 al 2 de diciembre de\
+    \ 2027 | Usa el límite bajo observado del consenso como ancla; no es una valoración\
+    \ independiente. |\n| Escenario alcista | USD 125 al 2 de diciembre de 2027 |\
+    \ Usa el límite alto observado del consenso como ancla; no es una valoración independiente\
+    \ ni un precio garantizado. |\n\n[AOIF, pasos 6 y 7; DDD, escenario de valoración\
+    \ y error de mercado]\n\nDDD califica la valoración como **justa**, pero también\
+    \ describe como llamativa la diferencia entre la cotización de referencia y el\
+    \ consenso observado el 2 de diciembre de 2026. La información recibida no incluye\
+    \ los valores del consenso ni el detalle de la comparación; además, la cotización\
+    \ citada es del 30 de octubre. Por ello, el error de valoración se clasifica como\
+    \ **incierto**. [DDD, opinión de valoración; DDD, error de mercado]\n\nAOIF considera\
+    \ insuficiente el margen de seguridad. Sus múltiplos se presentan sin fecha ni\
+    \ procedencia y no deben interpretarse como una valoración validada. Los escenarios\
+    \ de USD 53 y USD 125 son anclas basadas en límites del consenso, no objetivos\
+    \ derivados de supuestos explícitos sobre beneficios, caja o múltiplos normalizados.\n\
+    \n## 9. Preguntas Abiertas y Agenda de Investigación\n\n1. ¿Cómo han evolucionado\
+    \ ingresos, márgenes, beneficio y FCF en varios ejercicios y fases del ciclo?\n\
+    2. ¿Qué rentabilidad e ingresos genera cada segmento y cómo se comparan con periodos\
+    \ anteriores?\n3. ¿Cuál es la deuda bruta y neta, el calendario de vencimientos,\
+    \ la liquidez disponible y la cobertura de intereses?\n4. ¿Qué inversión de capital\
+    \ requiere la flota y cómo se relaciona con el flujo de caja operativo y el FCF?\n\
+    5. ¿Qué proporción de ingresos, rendimientos o retornos puede atribuirse a productos\
+    \ premium, fidelidad, alianzas y clientes corporativos?\n6. ¿Hay coberturas de\
+    \ combustible vigentes? Si las hay, ¿qué volumen, precio, vencimiento y diferencial\
+    \ frente al spot tienen?\n7. ¿Qué contratos laborales están vigentes y cuál es\
+    \ la trayectoria observada de los costes salariales?\n8. ¿Qué datos respaldan\
+    \ la disciplina de capacidad de la industria y su efecto en tarifas y rendimientos?\n\
+    9. ¿Cuál es el consenso de analistas citado al 2 de diciembre de 2026, cómo se\
+    \ calcula y qué resultados incorpora?\n10. ¿Cuál es la fecha y fuente de los múltiplos\
+    \ P/E, EV/EBITDA y FCF yield, y cómo se calculó este último?\n11. ¿Qué datos verificables\
+    \ sustentan las evaluaciones de liderazgo, alineamiento de insiders, remuneración\
+    \ y asignación de capital?\n12. ¿Qué indicadores permiten evaluar los riesgos\
+    \ ESG y de cadena de suministro específicos de Delta, más allá de la exposición\
+    \ estructural del sector?\n\n**Fuentes utilizadas:** análisis DDD y AOIF proporcionados.\
+    \ No se añadieron datos externos.\n\n---\n\n## Related Companies\n\n- **Same Sector**:\
+    \ [[ASR|Grupo Aeroportuario del Sureste, S. A. B. de C. V.]], [[CAAP|Corporación\
+    \ América Airports S.A.]], [[CAR|Avis Budget Group, Inc.]], [[CAT|Caterpillar\
+    \ Inc.]], [[DE|Deere & Company]], [[EFX|Equifax Inc.]], [[FDX|FedEx Corporation]],\
+    \ [[GE|GE Aerospace]], [[HON|Honeywell International Inc.]], [[JCI|Johnson Controls\
+    \ International plc]], [[LMT|Lockheed Martin Corporation]], [[MMM|3M Company]],\
+    \ [[PAM|Pampa Energía S.A.]], [[PBI|Pitney Bowes Inc.]], [[RTX|RTX Corporation]],\
+    \ [[SIEGY|Siemens Aktiengesellschaft]], [[SNA|Snap-on Incorporated]], [[UNP|Union\
+    \ Pacific Corporation]]"
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": "USD", "field_sources":
     {"analyst_consensus": ["stockanalysis.com"], "asset_type": ["yfinance"], "avg_dollar_volume_usd":
@@ -782,12 +542,14 @@ research_input_snapshot:
   revenue_growth: 14.11
   roic: 10.23
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    125.0, "low": 53.0, "mean": 101.86, "median": 101.86, "observed_at": "2026-12-02T08:50:53.980024-03:00",
-    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
-    "2026-12-02T08:50:53.980024-03:00", "observed_date": "2026-12-02", "target_price":
-    101.86, "url": "https://stockanalysis.com/stocks/dal/forecast/"}]}, "current_quote":
-    {"as_of_date": "2026-10-30", "currency": "USD", "price": 78.94999694824219, "sources":
-    [{"as_of_date": "2026-10-30", "name": "yfinance", "url": "https://finance.yahoo.com/quote/DAL/"}]}}'
+    125.0, "low": 53.0, "mean": 101.9, "median": 101.9, "observed_at": "2026-12-31T18:37:13.070865-03:00",
+    "sources": [{"as_of_date": "2026-12-31", "name": "stockanalysis", "observed_at":
+    "2026-12-31T18:37:13.070865-03:00", "observed_date": "2026-12-31", "target_price":
+    101.9, "url": "https://stockanalysis.com/stocks/dal/forecast/"}, {"as_of_date":
+    "2026-12-31", "name": "yfinance", "observed_at": "2026-12-31T18:37:13.070865-03:00",
+    "observed_date": "2026-12-31", "target_price": 101.9, "url": "https://finance.yahoo.com/quote/DAL/"}]},
+    "current_quote": {"as_of_date": "2026-10-30", "currency": "USD", "price": 78.94999694824219,
+    "sources": [{"as_of_date": "2026-10-30", "name": "yfinance", "url": "https://finance.yahoo.com/quote/DAL/"}]}}'
   sector: Industrials
   ticker: DAL
 research_trigger:
@@ -795,113 +557,119 @@ research_trigger:
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: b751f8b9378611b5a66e96bdf72d1de660edca0c9aed327c7168e2a04aae894a
+    sha256: bc06a542104fb8473c6a1e6221e260347e140973f457f37bed585b7ca6865a01
   strategy_id: COMPOUNDER
   strategy_version: positive_fundamentals_v1
   trigger_type: monthly
-  triggered_at: '2026-12-02T08:51:25.175464-03:00'
-resumen_ejecutivo: 'Delta presenta una oportunidad cíclica, no una conclusión de compounder
-  demostrada. Su red, hubs, marca y fidelidad pueden favorecer la posición competitiva,
-  pero coexisten con exposición a tarifas, combustible, trabajo, flota y capital.
-  Las observaciones financieras disponibles son escasas: TTM de FCF reportado de USD
-  3.020 millones al 2026-09-30 según StockAnalysis, y datos de margen operativo e
-  ingresos de YFinance cuyo período no está especificado por el proveedor. No basta
-  para juzgar solvencia, calidad de caja o tendencias. El consenso de analistas es
-  superior a la cotización de referencia, pero la diferencia temporal y el amplio
-  rango impiden tratarla como señal concluyente. Resultado: error de valoración incierto;
-  requiere diligencia financiera y operativa adicional.'
+  triggered_at: '2026-12-31T18:37:37.177902-03:00'
+resumen_ejecutivo: Delta debe analizarse principalmente como una aerolínea cíclica,
+  no como un compounder probado por los datos de este expediente. La observación financiera
+  disponible registra FCF TTM de USD 3.020 millones hasta 2026-09-30; otras dos observaciones,
+  con período reportado no especificado, indican crecimiento de ingresos de 21,1%
+  y margen operativo de 7,294% para el período terminado en esa fecha. Estas cifras
+  aisladas no establecen sostenibilidad, comparabilidad ni solvencia. La cotización
+  de USD 78,95 y los objetivos de analistas de USD 53–125 permiten describir referencias
+  de mercado, pero no concluir que exista una oportunidad de valoración. La tesis
+  permanece activa, con convicción limitada por la falta de información primaria y
+  financiera esencial.
 risk_flags: []
 scenario_analysis:
-  as_of_date: '2026-12-02'
+  as_of_date: '2026-12-31'
   currency: USD
-  horizon_date: '2027-12-02'
+  horizon_date: '2027-12-31'
   scenarios:
   - falsifiers:
-    - Resultados publicados muestran mejora sostenida de márgenes y caja frente a
-      las presiones de costes.
-    - Demanda y tarifas permanecen resilientes y la capacidad de la industria no genera
-      erosión material de rendimientos.
-    - Evidencia financiera posterior demuestra una mejora estructural de rentabilidad
-      y balance incompatible con el caso adverso.
+    - Resultados comparables que muestren generación recurrente de caja y resiliencia
+      de márgenes pese a condiciones menos favorables.
+    - Evidencia verificable de mejora sostenida de tarifas y rendimientos junto con
+      disciplina de capacidad.
     id: BEAR
     key_assumptions:
-    - Persisten presiones cíclicas sobre tarifas o demanda durante el horizonte.
-    - Los costes de combustible, trabajo u operación reducen la rentabilidad frente
-      a lo esperado por el mercado.
-    - La ancla de USD 53 del consenso sigue siendo una referencia pertinente, aunque
-      no es un precio garantizado.
-    rationale: El objetivo usa el límite bajo observado del consenso como ancla, no
-      como valoración independiente. Representa un caso adverso plausible de presión
-      sobre tarifas y márgenes por demanda más débil, combustible o costes laborales,
-      con deterioro de expectativas. No se dispone de datos suficientes para construir
-      una valoración propia; la referencia de cotización es del 2026-10-30 y el consenso
-      fue observado el 2026-12-02.
+    - La referencia baja observada de USD 53 sirve como ancla de escenario adverso,
+      no como precio garantizado.
+    - La demanda, las tarifas o la disciplina de capacidad podrían deteriorarse y
+      reducir la rentabilidad.
+    - El FCF TTM observado no necesariamente se mantiene si las condiciones operativas
+      empeoran.
+    rationale: Se usa el límite bajo del rango de objetivos de analistas como ancla
+      de un caso adverso, no como estimación independiente de valor. La cotización
+      suministrada y el rango observado tienen moneda USD. La falta de datos de balance
+      y de métricas operativas comparables impide justificar una extrapolación cuantitativa
+      propia.
     sources:
-    - as_of_date: '2026-12-02'
-      name: StockAnalysis, consenso de precio objetivo
-      url: https://stockanalysis.com/stocks/dal/forecast/
     - as_of_date: '2026-10-30'
-      name: YFinance, cotización de DAL
+      name: yfinance — cotización histórica indicada en la entrada
       url: https://finance.yahoo.com/quote/DAL/
+    - as_of_date: '2026-12-31'
+      name: stockanalysis — consenso y rango de objetivos indicado en la entrada
+      url: https://stockanalysis.com/stocks/dal/forecast/
     target_price: 53
   - falsifiers:
-    - Debilitamiento material de demanda o tarifas, o exceso de capacidad que deteriore
-      rendimientos.
-    - Aumento persistente de costes que comprima márgenes y generación de caja.
-    - Resultados o datos de balance que contradigan la capacidad de financiar flota,
-      operaciones y obligaciones.
+    - Caída sostenida de tarifas o rendimientos y debilitamiento de la demanda.
+    - Deterioro de márgenes o de caja en períodos comparables.
+    - Aumento de deuda o necesidades de inversión que reduzcan significativamente
+      la flexibilidad financiera.
     id: BULL
     key_assumptions:
-    - La demanda de viajes y los rendimientos se mantienen robustos durante el horizonte.
-    - La compañía convierte ingresos en caja y sostiene márgenes pese a costes laborales
-      y de combustible.
-    - Las ventajas de red, fidelidad y productos premium respaldan resultados mejores
-      que el caso central del mercado.
-    - La referencia de USD 125 del consenso es alcanzable bajo una ejecución favorable,
-      sin asumir que sea una estimación fundamental validada.
-    rationale: El objetivo utiliza el límite alto observado del consenso como ancla,
-      no como valoración independiente ni precio garantizado. Requiere que Delta sostenga
-      demanda y tarifas, traduzca ingresos en caja y controle costes, de modo que
-      las expectativas más optimistas del rango ganen credibilidad. No se propone
-      un objetivo fuera del rango observado porque no se recibió una valoración independiente
-      que lo respalde.
+    - La referencia alta observada de USD 125 sirve como ancla de escenario favorable,
+      no como precio garantizado.
+    - El crecimiento de ingresos observado se acompaña de rentabilidad y conversión
+      recurrente en caja.
+    - La contribución de productos premium, fidelidad y red internacional mejora sin
+      que un exceso de capacidad erosione tarifas.
+    rationale: Se usa el límite alto del rango de objetivos de analistas como ancla
+      de un caso favorable, no como valoración propia. El precio objetivo medio observado
+      de USD 101,90 es una referencia de consenso, no una garantía. No se aportan
+      supuestos publicados de los analistas ni evidencia operativa suficiente para
+      sostener un objetivo fuera del rango.
     sources:
-    - as_of_date: '2026-12-02'
-      name: StockAnalysis, consenso de precio objetivo
-      url: https://stockanalysis.com/stocks/dal/forecast/
     - as_of_date: '2026-10-30'
-      name: YFinance, cotización de DAL
+      name: yfinance — cotización histórica indicada en la entrada
+      url: https://finance.yahoo.com/quote/DAL/
+    - as_of_date: '2026-12-31'
+      name: stockanalysis — consenso y rango de objetivos indicado en la entrada
+      url: https://stockanalysis.com/stocks/dal/forecast/
+    - as_of_date: '2026-12-31'
+      name: yfinance — referencia de consenso indicada en la entrada
       url: https://finance.yahoo.com/quote/DAL/
     target_price: 125
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 54
+score_general: 53
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-12-02T08:50:53.980024-03:00'
+  calculado_at: '2026-12-31T18:37:13.070865-03:00'
   fuentes:
-    stockanalysis: 101.86
-  mediana: 101.86
-  n_fuentes: 1
-  promedio: 101.86
+    stockanalysis: 101.9
+    yfinance: 101.9
+  mediana: 101.9
+  n_fuentes: 2
+  promedio: 101.9
   source_references:
-  - as_of_date: '2026-12-02'
+  - as_of_date: '2026-12-31'
     name: stockanalysis
-    observed_at: '2026-12-02T08:50:53.980024-03:00'
-    observed_date: '2026-12-02'
-    target_price: 101.86
+    observed_at: '2026-12-31T18:37:13.070865-03:00'
+    observed_date: '2026-12-31'
+    target_price: 101.9
     url: https://stockanalysis.com/stocks/dal/forecast/
+  - as_of_date: '2026-12-31'
+    name: yfinance
+    observed_at: '2026-12-31T18:37:13.070865-03:00'
+    observed_date: '2026-12-31'
+    target_price: 101.9
+    url: https://finance.yahoo.com/quote/DAL/
   target_high: 125.0
   target_low: 53.0
-tesis_inversion: La tesis favorable depende de que Delta convierta sus ventajas de
-  red, marca y fidelidad en rendimientos y caja resistentes durante un ciclo completo,
-  mientras gestiona combustible, trabajo, capacidad y capital. La tesis adversa es
-  que la cotización refleje una normalización de rentabilidad más optimista de lo
-  sostenible y que costes o exceso de oferta reduzcan la caja. La información disponible
-  no acredita descuento intrínseco ni sobrevaloración; por prudencia, la valoración
-  se clasifica como justa de forma provisional, con convicción baja. No confundir
-  el consenso de analistas con valor fundamental.
+tesis_inversion: 'La tesis potencial es que la escala, la red, la fidelidad y una
+  combinación de productos premium permitan a Delta generar caja y resistir mejor
+  que operadores menos diferenciados a través del ciclo. La tesis no está validada
+  como oportunidad de infravaloración: los datos disponibles son insuficientes para
+  estimar valor intrínseco, sostenibilidad del FCF o fortaleza del balance. El segundo
+  nivel de análisis exige considerar que una mejora operativa puede ser cíclica y
+  que la capacidad de la industria puede neutralizar parte de los beneficios. Mantener
+  la conclusión en incertidumbre hasta contrastar resultados, deuda, inversión y guía
+  con documentos primarios.'
 ticker: DAL
 version: '3.0'
