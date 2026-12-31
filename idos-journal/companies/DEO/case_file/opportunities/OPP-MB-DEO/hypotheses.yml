@@ -1,140 +1,6 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento de ventas orgánicas del ejercicio fiscal 2027 es inferior
-      al 2,0%.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Las ventas orgánicas disminuyen respecto del ejercicio fiscal 2026.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El crecimiento de ventas orgánicas del ejercicio fiscal 2027 es inferior al 2,0%.
-  - Las ventas orgánicas disminuyen respecto del ejercicio fiscal 2026.
-  horizon: medio
-  id: H1-OPP-MB-DEO
-  opportunity_id: OPP-MB-DEO
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-08-31'
-    expected: 2.0
-    met: null
-    metric: Crecimiento de ventas orgánicas en el ejercicio fiscal 2027
-    prediction: En los resultados del ejercicio fiscal terminado el 30 de junio de
-      2027, Diageo informará un crecimiento de ventas orgánicas de al menos el 2,0%
-      frente al ejercicio fiscal 2026.
-    unit: porcentaje interanual o superior
-  priority: critical
-  probability: 0.5
-  rationale: La tesis depende de que sus marcas de bebidas mantengan capacidad de
-    generar demanda. La estabilización de las ventas orgánicas sería una señal observable
-    de que esa capacidad compensa la contracción reciente; el contexto disponible
-    no permite dar por demostrada una recuperación.
-  review_trigger: Dejar de creerla si la publicación de resultados del ejercicio fiscal
-    2027 muestra crecimiento de ventas orgánicas inferior al 2,0%, o si la compañía
-    retira o deja de reportar una métrica comparable que permita verificar la predicción.
-  secondary_hypotheses: []
-  statement: Diageo estabilizará sus ventas orgánicas en el ejercicio fiscal 2027,
-    pese a la debilidad reciente de los ingresos reportados.
-  status: ACTIVE
-  ticker: DEO
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El flujo de caja libre dividido por el beneficio operativo ajustado
-      es inferior al 80%.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El flujo de caja libre del ejercicio fiscal 2027 es negativo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El flujo de caja libre dividido por el beneficio operativo ajustado es inferior
-    al 80%.
-  - El flujo de caja libre del ejercicio fiscal 2027 es negativo.
-  horizon: medio
-  id: H2-OPP-MB-DEO
-  opportunity_id: OPP-MB-DEO
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-08-31'
-    expected: 80.0
-    met: null
-    metric: Flujo de caja libre / beneficio operativo ajustado
-    prediction: En los resultados del ejercicio fiscal terminado el 30 de junio de
-      2027, el flujo de caja libre será al menos el 80% del beneficio operativo ajustado
-      del mismo ejercicio.
-    unit: porcentaje o superior
-  priority: critical
-  probability: 0.5
-  rationale: Una conversión robusta mostraría que el beneficio se traduce en caja
-    disponible, un elemento central para evaluar si la generación de FCF puede contrarrestar
-    la caída reciente del beneficio neto. La información proporcionada no especifica
-    el nivel reciente de conversión, por lo que esta hipótesis se plantea como umbral
-    verificable y no como tendencia ya confirmada.
-  review_trigger: Dejar de creerla cuando los resultados anuales del ejercicio fiscal
-    2027 muestren una conversión inferior al 80%, o flujo de caja libre negativo.
-  secondary_hypotheses: []
-  statement: La generación de caja de Diageo será suficiente para sostener una conversión
-    elevada del beneficio operativo ajustado en flujo de caja libre durante el ejercicio
-    fiscal 2027.
-  status: ACTIVE
-  ticker: DEO
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El margen operativo ajustado del ejercicio fiscal 2027 cae más de 0,5
-      puntos porcentuales frente al ejercicio fiscal 2026.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La compañía deja de reportar una métrica comparable y no publica una
-      conciliación que permita calcularla.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El margen operativo ajustado del ejercicio fiscal 2027 cae más de 0,5 puntos porcentuales
-    frente al ejercicio fiscal 2026.
-  - La compañía deja de reportar una métrica comparable y no publica una conciliación
-    que permita calcularla.
-  horizon: medio
-  id: H3-OPP-MB-DEO
-  opportunity_id: OPP-MB-DEO
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-08-31'
-    expected: -0.5
-    met: null
-    metric: Variación interanual del margen operativo ajustado
-    prediction: El margen operativo ajustado del ejercicio fiscal 2027 no caerá más
-      de 0,5 puntos porcentuales respecto del ejercicio fiscal 2026, según la misma
-      definición contable reportada por Diageo.
-    unit: puntos porcentuales como caída máxima
-  priority: important
-  probability: 0.5
-  rationale: La defensa de marcas puede favorecer la capacidad de sostener precios
-    y limitar la erosión de márgenes, pero el contexto no aporta datos suficientes
-    para confirmar poder de fijación de precios, costes ni reinversión. La predicción
-    permite comprobar directamente si la rentabilidad operativa resiste.
-  review_trigger: Dejar de creerla al publicarse los resultados del ejercicio fiscal
-    2027 si la caída interanual del margen operativo ajustado supera 0,5 puntos porcentuales.
-  secondary_hypotheses:
-  - H1-OPP-MB-DEO
-  statement: Diageo mantendrá su margen operativo ajustado sin una contracción material
-    en el ejercicio fiscal 2027, aun si el crecimiento de ingresos sigue siendo moderado.
-  status: ACTIVE
-  ticker: DEO
-  version: 1
-- confidence: 0.0
-  falsification:
   - condition: La rentabilidad total de DEO menos la del FTSE 100 es inferior a 5
       puntos porcentuales al cierre del 2 de diciembre de 2027.
     metric: ''
@@ -179,6 +45,139 @@ hypotheses:
   statement: La acción de Diageo superará la rentabilidad total del índice FTSE 100
     durante los doce meses posteriores a la fecha de corte, a medida que los resultados
     permitan evaluar la sostenibilidad de su generación de caja.
+  status: ACTIVE
+  ticker: DEO
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El crecimiento orgánico de las ventas de FY 2027 es inferior a 2,0%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: Las ventas orgánicas disminuyen interanualmente en dos trimestres consecutivos
+      de FY 2027.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El crecimiento orgánico de las ventas de FY 2027 es inferior a 2,0%.
+  - Las ventas orgánicas disminuyen interanualmente en dos trimestres consecutivos
+    de FY 2027.
+  horizon: medio
+  id: H1-OPP-MB-DEO
+  opportunity_id: OPP-MB-DEO
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-08-31'
+    expected: 2.0
+    met: null
+    metric: Crecimiento orgánico de ventas en FY 2027
+    prediction: En los resultados de FY 2027, el crecimiento orgánico de las ventas
+      será de al menos 2,0% frente a FY 2026.
+    unit: '% interanual o superior'
+  priority: critical
+  probability: 0.5
+  rationale: La continuidad de marcas consolidadas podría sostener la demanda y compensar
+    parcialmente la debilidad reciente. Sin datos sobre penetración, marcas individuales
+    o perspectivas de demanda, esta hipótesis debe comprobarse con los resultados
+    futuros, no darse por validada.
+  review_trigger: Dejar de creerla si los resultados de FY 2027 publicados hasta 2027-08-31
+    muestran crecimiento orgánico inferior a 2,0%, o si antes la empresa informa dos
+    trimestres consecutivos de caída orgánica.
+  secondary_hypotheses: []
+  statement: Diageo estabilizará sus ventas orgánicas durante FY 2027, pese al deterioro
+    reciente de ingresos.
+  status: ACTIVE
+  ticker: DEO
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El flujo de caja libre de FY 2027 es inferior a 1.000 millones de USD.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La empresa reporta flujo de caja libre negativo para FY 2027.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El flujo de caja libre de FY 2027 es inferior a 1.000 millones de USD.
+  - La empresa reporta flujo de caja libre negativo para FY 2027.
+  horizon: medio
+  id: H2-OPP-MB-DEO
+  opportunity_id: OPP-MB-DEO
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-08-31'
+    expected: 1000.0
+    met: null
+    metric: Flujo de caja libre de FY 2027
+    prediction: El flujo de caja libre de FY 2027 será positivo y alcanzará al menos
+      1.000 millones de USD.
+    unit: millones de USD o superior
+  priority: critical
+  probability: 0.5
+  rationale: La evidencia disponible señala flujo de caja libre positivo en cada ejercicio
+    de FY 2022 a FY 2026. La generación de caja podría seguir respaldada por la conversión
+    de beneficios en efectivo y la gestión del capital circulante, pero el paquete
+    no proporciona cifras futuras ni datos suficientes para verificar esos mecanismos.
+  review_trigger: Dejar de creerla cuando Diageo publique sus resultados de FY 2027,
+    a más tardar el 2027-08-31, si el flujo de caja libre reportado es inferior a
+    1.000 millones de USD.
+  secondary_hypotheses:
+  - H1-OPP-MB-DEO
+  statement: Diageo mantendrá flujo de caja libre positivo en FY 2027, aunque sus
+    ingresos y beneficio neto sigan bajo presión.
+  status: ACTIVE
+  ticker: DEO
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El rendimiento total de DEO queda por debajo del índice en el período
+      indicado.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La ventaja de rendimiento total de DEO sobre el índice es inferior
+      a 5 puntos porcentuales.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El rendimiento total de DEO queda por debajo del índice en el período indicado.
+  - La ventaja de rendimiento total de DEO sobre el índice es inferior a 5 puntos
+    porcentuales.
+  horizon: medio
+  id: H3-OPP-MB-DEO
+  opportunity_id: OPP-MB-DEO
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-31'
+    expected: 5.0
+    met: null
+    metric: Rendimiento total relativo de DEO frente al MSCI World Consumer Staples
+    prediction: Entre 2026-12-31 y 2027-12-31, el rendimiento total de DEO, incluidos
+      dividendos y convertido a USD, superará en al menos 5 puntos porcentuales el
+      rendimiento total del MSCI World Consumer Staples en USD.
+    unit: puntos porcentuales o superior en 12 meses
+  priority: important
+  probability: 0.5
+  rationale: Una recuperación verificable de ventas y la continuidad de la generación
+    de caja podrían mejorar la percepción del riesgo y respaldar el rendimiento relativo
+    de la acción. Sin estimaciones de consenso, precio objetivo ni datos de valoración
+    en el paquete, esta es una hipótesis de mercado independiente que debe evaluarse
+    contra un índice definido.
+  review_trigger: Dejar de creerla el 2027-12-31 si la diferencia entre el rendimiento
+    total de DEO y el del índice es inferior a 5 puntos porcentuales.
+  secondary_hypotheses:
+  - H1-OPP-MB-DEO
+  - H2-OPP-MB-DEO
+  statement: Durante los próximos doce meses, la acción de Diageo superará el rendimiento
+    total del índice MSCI World Consumer Staples, señal de que el mercado empieza
+    a reconocer una estabilización del negocio.
   status: ACTIVE
   ticker: DEO
   version: 1
