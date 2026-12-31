@@ -1,27 +1,19 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento orgánico de Diabetes Care en el ejercicio fiscal 2027
-      es inferior a 10%.
+  - condition: El crecimiento orgánico de ventas de 2027 es inferior a 3%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Diabetes Care crece igual o menos que las ventas orgánicas totales
-      de Abbott.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Abbott atribuye una desaceleración significativa del segmento a pérdida
-      de acceso, problemas de suministro o menor adopción.
+  - condition: La compañía reporta una caída interanual de ventas orgánicas en dos
+      trimestres consecutivos de 2027.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El crecimiento orgánico de Diabetes Care en el ejercicio fiscal 2027 es inferior
-    a 10%.
-  - Diabetes Care crece igual o menos que las ventas orgánicas totales de Abbott.
-  - Abbott atribuye una desaceleración significativa del segmento a pérdida de acceso,
-    problemas de suministro o menor adopción.
+  - El crecimiento orgánico de ventas de 2027 es inferior a 3%.
+  - La compañía reporta una caída interanual de ventas orgánicas en dos trimestres
+    consecutivos de 2027.
   horizon: medio
   id: H1-OPP-20261023-004
   opportunity_id: OPP-20261023-004
@@ -29,54 +21,46 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-02-15'
-    expected: 15.0
+    expected: 3.0
     met: null
-    metric: Crecimiento orgánico de ventas de Diabetes Care en el ejercicio fiscal
-      2027
-    prediction: En los resultados del ejercicio fiscal 2027, Abbott reportará crecimiento
-      orgánico de ventas de Diabetes Care de al menos 15% frente a 2026 y superior
-      al crecimiento orgánico total de la compañía.
-    unit: porcentaje interanual mínimo
+    metric: Crecimiento orgánico de ventas en el ejercicio fiscal 2027
+    prediction: En el ejercicio fiscal 2027, Abbott reportará crecimiento orgánico
+      de ventas de al menos 3% frente a 2026, según la definición de crecimiento orgánico
+      publicada por la compañía.
+    unit: '%'
   priority: critical
   probability: 0.5
-  rationale: La ampliación de la base de usuarios y de los canales de distribución
-    de monitoreo continuo de glucosa puede elevar el volumen y la recurrencia de ventas.
-    Si las nuevas tecnologías se integran sin interrupciones materiales, el crecimiento
-    del segmento podría compensar debilidad en negocios más expuestos a ciclos o presión
-    de precios.
-  review_trigger: Dejar de creerla si un informe trimestral publicado antes del 2027-12-31
-    muestra crecimiento orgánico de Diabetes Care inferior a 10% durante dos trimestres
-    consecutivos, o si Abbott reduce explícitamente su perspectiva de crecimiento
-    del segmento por deterioro estructural de la demanda.
+  rationale: La diversificación y las capacidades operativas podrían amortiguar debilidades
+    puntuales entre negocios; sin embargo, la información disponible no permite cuantificar
+    su contribución ni confirma un catalizador específico. Por ello, la hipótesis
+    se plantea como una predicción comprobable de crecimiento agregado, no como una
+    afirmación de desempeño superior por segmento.
+  review_trigger: Dejar de creerla si un informe trimestral oficial de 2027 muestra
+    dos trimestres consecutivos de contracción orgánica o si los resultados anuales
+    de 2027 quedan por debajo del umbral del 3%.
   secondary_hypotheses: []
-  statement: La adopción de FreeStyle Libre y la expansión del negocio de dispositivos
-    médicos permitirán que Diabetes Care mantenga un crecimiento superior al del conjunto
-    de Abbott durante el ejercicio fiscal 2027.
+  statement: Abbott mantendrá crecimiento orgánico positivo en 2027, apoyado por la
+    diversificación de sus negocios sanitarios y su capacidad de desarrollar, fabricar
+    y comercializar productos regulados.
   status: ACTIVE
   ticker: ABT
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El margen operativo ajustado de 2027 se mantiene sin cambios o disminuye
-      frente a 2026.
+  - condition: La razón entre flujo de caja libre y beneficio neto atribuible de 2027
+      es inferior a 0,90.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La expansión del margen es inferior a 25 puntos básicos.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Abbott atribuye el resultado a presión de precios, costos regulatorios
-      o inversiones que persisten más allá de un impacto temporal.
+  - condition: La compañía reporta flujo de caja libre negativo para el ejercicio
+      fiscal 2027.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen operativo ajustado de 2027 se mantiene sin cambios o disminuye frente
-    a 2026.
-  - La expansión del margen es inferior a 25 puntos básicos.
-  - Abbott atribuye el resultado a presión de precios, costos regulatorios o inversiones
-    que persisten más allá de un impacto temporal.
+  - La razón entre flujo de caja libre y beneficio neto atribuible de 2027 es inferior
+    a 0,90.
+  - La compañía reporta flujo de caja libre negativo para el ejercicio fiscal 2027.
   horizon: medio
   id: H2-OPP-20261023-004
   opportunity_id: OPP-20261023-004
@@ -84,54 +68,45 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-02-15'
-    expected: 50.0
+    expected: 0.9
     met: null
-    metric: Variación del margen operativo ajustado de 2027 frente a 2026
-    prediction: El margen operativo ajustado consolidado del ejercicio fiscal 2027
-      será al menos 50 puntos básicos superior al margen operativo ajustado de 2026,
-      calculado con la misma definición de Abbott.
-    unit: puntos básicos de expansión mínima
+    metric: Flujo de caja libre dividido por beneficio neto atribuible, ejercicio
+      fiscal 2027
+    prediction: Para el ejercicio fiscal 2027, el flujo de caja libre acumulado será
+      al menos el 90% del beneficio neto atribuible acumulado del mismo ejercicio.
+    unit: veces
   priority: critical
   probability: 0.5
-  rationale: Un mayor peso de dispositivos y productos de crecimiento, junto con eficiencias
-    operativas y apalancamiento de costos fijos, puede elevar la rentabilidad. La
-    hipótesis supone que la presión regulatoria y de precios no se traducirá en un
-    deterioro suficiente para neutralizar esas palancas.
-  review_trigger: Dejar de creerla si Abbott reduce su perspectiva de margen ajustado
-    para 2027 por debajo del margen ajustado de 2026, o si los resultados de dos trimestres
-    consecutivos muestran contracción interanual del margen ajustado.
-  secondary_hypotheses:
-  - H1-OPP-20261023-004
-  statement: La combinación de crecimiento de ventas y disciplina de costos permitirá
-    a Abbott expandir su margen operativo ajustado en el ejercicio fiscal 2027, pese
-    a la presión de precios y regulación en Estados Unidos.
+  rationale: La observación financiera disponible de flujo de caja libre y margen
+    operativo es compatible con una operación rentable, pero no demuestra por sí sola
+    la calidad ni la recurrencia de la caja. Comparar el flujo de caja libre con el
+    beneficio neto permite someter a prueba esa conversión.
+  review_trigger: Dejar de creerla cuando la publicación de resultados anuales de
+    2027 muestre una conversión inferior a 0,90 o flujo de caja libre negativo.
+  secondary_hypotheses: []
+  statement: Abbott convertirá sus beneficios en flujo de caja libre de forma suficiente
+    para respaldar la tesis de rentabilidad, sin que el crecimiento de ventas dependa
+    de una conversión de caja persistentemente débil.
   status: ACTIVE
   ticker: ABT
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La razón entre flujo de caja libre y utilidad neta ajustada es inferior
-      a 80% en 2027.
+  - condition: El margen operativo GAAP de 2027 cae más de 1,0 punto porcentual frente
+      al de 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El flujo de caja libre disminuye frente a 2026 pese a un aumento de
-      la utilidad neta ajustada.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La caída se debe a deterioro persistente del capital de trabajo o a
-      inversiones de capital recurrentemente superiores a lo previsto.
+  - condition: Abbott registra una disminución interanual del margen operativo GAAP
+      en tres trimestres consecutivos de 2027.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La razón entre flujo de caja libre y utilidad neta ajustada es inferior a 80%
-    en 2027.
-  - El flujo de caja libre disminuye frente a 2026 pese a un aumento de la utilidad
-    neta ajustada.
-  - La caída se debe a deterioro persistente del capital de trabajo o a inversiones
-    de capital recurrentemente superiores a lo previsto.
+  - El margen operativo GAAP de 2027 cae más de 1,0 punto porcentual frente al de
+    2026.
+  - Abbott registra una disminución interanual del margen operativo GAAP en tres trimestres
+    consecutivos de 2027.
   horizon: medio
   id: H3-OPP-20261023-004
   opportunity_id: OPP-20261023-004
@@ -139,85 +114,74 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-02-15'
-    expected: 90.0
+    expected: -1.0
     met: null
-    metric: Flujo de caja libre dividido por utilidad neta ajustada en 2027
-    prediction: En el ejercicio fiscal 2027, el flujo de caja libre será como mínimo
-      el 90% de la utilidad neta ajustada del mismo ejercicio, usando flujo de caja
-      libre definido como flujo de efectivo operativo menos inversiones de capital.
-    unit: porcentaje mínimo
+    metric: Variación del margen operativo GAAP de 2027 frente a 2026
+    prediction: El margen operativo GAAP del ejercicio fiscal 2027 no será más de
+      1,0 punto porcentual inferior al margen operativo GAAP de 2026, calculando ambos
+      como beneficio operativo dividido por ventas netas.
+    unit: puntos porcentuales o superior
   priority: important
   probability: 0.5
-  rationale: La diversificación del negocio y la generación de efectivo de sus operaciones
-    pueden amortiguar la volatilidad de segmentos individuales. Una conversión elevada
-    de beneficios en flujo de caja libre confirmaría la calidad financiera de la tesis,
-    aunque no garantiza por sí sola una revalorización de la acción.
-  review_trigger: Dejar de creerla si la razón de conversión acumulada de los primeros
-    nueve meses de 2027 es inferior a 80% y la dirección no identifica una causa temporal
-    con reversión cuantificada para el cuarto trimestre.
-  secondary_hypotheses: []
-  statement: Abbott convertirá de forma consistente sus beneficios en efectivo, sosteniendo
-    una generación de flujo de caja libre suficiente para financiar inversión y retornos
-    al accionista sin depender de un aumento relevante de deuda.
+  rationale: La tesis favorable requiere que las capacidades comerciales, de fabricación
+    y desarrollo sostengan crecimiento rentable. La información disponible indica
+    que existe un margen operativo compatible con una operación rentable, aunque no
+    basta para confirmar su trayectoria. Un umbral de estabilidad permite evaluar
+    la tesis con resultados publicados.
+  review_trigger: Dejar de creerla si los resultados anuales publicados para 2027
+    muestran una contracción superior a 1,0 punto porcentual frente a 2026 o si se
+    cumple el criterio de tres trimestres consecutivos.
+  secondary_hypotheses:
+  - H1-OPP-20261023-004
+  statement: El margen operativo de Abbott se mantendrá relativamente estable durante
+    2027, señal de que el crecimiento y la diversificación no exigirán un deterioro
+    material de la rentabilidad operativa.
   status: ACTIVE
   ticker: ABT
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de ABT no supera la del índice de referencia
-      en al menos 8 puntos porcentuales.
+  - condition: El precio de cierre de ABT se mantiene por debajo de 119,35 USD durante
+      todo 2027.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: ABT obtiene una rentabilidad total inferior a la del índice de referencia
-      durante el periodo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El crecimiento o los márgenes publicados se deterioran y la acción
-      aun así no registra una mejora relativa, lo que contradice el mecanismo de revaloración
-      propuesto.
+  - condition: El precio de cierre es inferior a 110,54 USD el 2027-12-31.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de ABT no supera la del índice de referencia en al menos
-    8 puntos porcentuales.
-  - ABT obtiene una rentabilidad total inferior a la del índice de referencia durante
-    el periodo.
-  - El crecimiento o los márgenes publicados se deterioran y la acción aun así no
-    registra una mejora relativa, lo que contradice el mecanismo de revaloración propuesto.
+  - El precio de cierre de ABT se mantiene por debajo de 119,35 USD durante todo 2027.
+  - El precio de cierre es inferior a 110,54 USD el 2027-12-31.
   horizon: medio
   id: H4-OPP-20261023-004
   opportunity_id: OPP-20261023-004
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
-    expected: 8.0
+    deadline: '2027-12-31'
+    expected: 119.35
     met: null
-    metric: Rendimiento total de ABT menos rendimiento total del índice de referencia
-    prediction: Entre el cierre del 2026-12-02 y el cierre del 2027-12-02, el rendimiento
-      total de ABT, incluidos dividendos, superará en al menos 8 puntos porcentuales
-      al rendimiento total del S&P 500 Health Care Select Sector Index.
-    unit: puntos porcentuales de exceso de rentabilidad
+    metric: Precio de cierre de ABT
+    prediction: El precio de cierre de ABT alcanzará al menos 119,35 USD en una sesión
+      bursátil no posterior al 2027-12-31.
+    unit: USD por acción
   priority: important
   probability: 0.5
-  rationale: El mercado podría no estar reflejando plenamente el crecimiento de dispositivos
-    y diagnóstico ni la posibilidad de expansión de márgenes. La confirmación de ejecución
-    podría reducir la prima de incertidumbre y favorecer una revalorización relativa;
-    esta hipótesis depende también de que la valoración inicial y las condiciones
-    generales del mercado no se deterioren de forma extraordinaria.
-  review_trigger: Dejar de creerla antes de la fecha objetivo si Abbott reduce su
-    perspectiva de crecimiento orgánico o de margen para 2027 en dos actualizaciones
-    consecutivas, o si la rentabilidad total relativa de ABT queda más de 10 puntos
-    porcentuales por debajo del índice al cierre de un trimestre posterior al 2026-12-02.
+  rationale: La cotización de referencia de 110,54 USD está por debajo del consenso
+    medio observado de 119,35 USD, pero dentro del rango de 100 a 130 USD. Esa diferencia
+    sugiere una posible revalorización, aunque el rango y la posibilidad de que el
+    consenso sobrestime los resultados hacen que la señal sea ambigua.
+  review_trigger: Dejar de creerla si el precio no ha alcanzado 119,35 USD al cierre
+    de la sesión del 2027-12-31; reducir la confianza antes si los resultados publicados
+    invalidan las hipótesis H1 o H2.
   secondary_hypotheses:
   - H1-OPP-20261023-004
   - H2-OPP-20261023-004
-  statement: Si Abbott cumple sus objetivos de crecimiento y margen, la acción ofrecerá
-    un rendimiento total superior al de un índice de referencia del sector salud durante
-    los siguientes doce meses.
+  - H3-OPP-20261023-004
+  statement: La cotización de ABT superará el consenso medio observado de 119,35 USD
+    antes de finalizar 2027, aunque esa evolución por sí sola no demostrará que la
+    acción tenga un margen de seguridad.
   status: ACTIVE
   ticker: ABT
   version: 1

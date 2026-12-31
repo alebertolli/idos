@@ -1,272 +1,268 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - La escala del marketplace podría producir efectos de red y contribuir a la resiliencia
-    competitiva, pero su magnitud y durabilidad no están demostradas por los datos
-    entregados.
-  - La diferencia entre cotización y consenso de analistas no demuestra por sí sola
-    una oportunidad de infravaloración.
-  - La generación de caja reportada es una señal favorable, pero no permite concluir
-    sobre deuda, liquidez total ni sostenibilidad futura sin información adicional.
-  - Regulación, demanda discrecional, competencia y confianza de usuarios son riesgos
-    materiales plausibles para el modelo descrito.
-  - La observación financiera de stockanalysis.com reporta FCF TTM de 5010000000 USD
-    para el periodo terminado el 2026-09-30; fuente y periodo constan en la observación
-    suministrada.
-  - La observación financiera de stockanalysis.com reporta margen operativo TTM de
-    22.49 puntos porcentuales para el periodo terminado el 2026-09-30; fuente y periodo
-    constan en la observación suministrada.
-  - La observación financiera de stockanalysis.com reporta crecimiento de ingresos
-    de 16.66 puntos porcentuales para el periodo terminado el 2026-09-30; la entrada
-    advierte que la comparación con yfinance no es comparable.
-  - La cotización proporcionada por yfinance es 184.5399932861328 USD con fecha 2026-12-01.
-  - El consenso de objetivos proporcionado tiene mínimo de 164 USD, media y mediana
-    de 207.18 USD y máximo de 245 USD, observado el 2026-12-02.
+  - La plataforma puede beneficiarse de efectos de red, marca y densidad de oferta,
+    pero su magnitud y durabilidad no están cuantificadas en la evidencia.
+  - La generación de FCF y el margen operativo observados son señales financieras
+    favorables, pero no prueban por sí mismos la sostenibilidad de los resultados
+    ni la solidez integral del balance.
+  - La cotización inferior al consenso observado sugiere una posible discrepancia
+    de expectativas, pero no demuestra infravaloración.
+  - Los riesgos regulatorios, cíclicos, competitivos, de confianza y ESG son mecanismos
+    plausibles para el modelo descrito; su probabilidad e impacto no están confirmados
+    mediante evidencia primaria en el expediente.
+  - La observación financiera de fcf selecciona stockanalysis.com, indica período
+    TTM con fecha de cierre 2026-09-30, unidad provider_financial_currency y valor
+    5010000000.0.
+  - La observación financiera de operating_margin_pct selecciona stockanalysis.com,
+    indica período TTM con fecha de cierre 2026-09-30, unidad percentage_points y
+    valor 22.49.
+  - La observación financiera de revenue_growth_pct selecciona stockanalysis.com,
+    indica período TTM con fecha de cierre 2026-09-30, unidad percentage_points y
+    valor 16.66.
   preguntas_abiertas:
-  - ¿Cómo evolucionaron ingresos, noches reservadas, valor bruto de reservas, margen
-    y FCF en periodos comparables y con documentación primaria?
-  - ¿Cuál es el efectivo, la deuda, el calendario de vencimientos y la liquidez disponible,
-    con fecha y fuente verificables?
-  - ¿Qué proporción de la oferta, las reservas y los ingresos está expuesta a restricciones
-    regulatorias por ciudad o país?
-  - ¿Qué evidencia cuantitativa existe de retención, adquisición de usuarios, densidad
-    de oferta y efectos de red frente a competidores?
-  - ¿Qué impacto económico han tenido experiencias, servicios y herramientas basadas
-    en IA?
-  - ¿Qué resultados de asignación de capital, incentivos y transacciones de insiders
-    respaldan una evaluación de management?
-  - ¿Qué supuestos operativos explican los objetivos de analistas y su dispersión
-    entre 164 y 245 USD?
+  - ¿Cuáles son las noches y experiencias reservadas, el valor bruto de reservas,
+    la tasa de repetición, el ingreso por reserva y su evolución por región?
+  - ¿Qué parte del crecimiento y la rentabilidad es orgánica, y cómo evolucionan costos
+    de adquisición, marketing, retención y conversión?
+  - ¿Cuáles son el efectivo, las inversiones, la deuda, los vencimientos, los compromisos
+    y la liquidez disponibles al último período?
+  - ¿Qué múltiplos actuales completos y comparables sustentan el precio, y qué supuestos
+    de crecimiento y márgenes incorporan?
+  - ¿Qué restricciones regulatorias, licencias o litigios materiales afectan mercados
+    concretos y cuál es su impacto económico verificable?
+  - ¿Qué evidencia primaria existe sobre asignación de capital, incentivos y desempeño
+    del equipo directivo?
+  - ¿Qué resultados medibles han producido las experiencias, servicios integrados
+    y mejoras basadas en IA?
+  - ¿Cómo se concilian el dato de crecimiento de ingresos de stockanalysis.com y el
+    de yfinance, que se marca como no comparable en la entrada?
 catalizadores_previos: &id001
-- descripcion: Aprobación de marcos regulatorios favorables en EE.UU. y Europa
-  generated_at: '2026-11-19T13:29:13.690485-03:00'
-  horizonte: medio
-  impacto: alto
-  nivel_confianza: medio
-  opp_id: OPP-20261023-003
-  probabilidad_anterior: 30
-- descripcion: Lanzamiento y adopción masiva de nuevas experiencias y servicios de
-    viajes integrados
-  generated_at: '2026-11-19T13:29:13.690485-03:00'
-  horizonte: corto
-  impacto: medio
-  nivel_confianza: alto
-  opp_id: OPP-20261023-003
-  probabilidad_anterior: 45
-- descripcion: Implementación de IA para optimizar precios y matching host‑guest
-  generated_at: '2026-11-19T13:29:13.690485-03:00'
+- descripcion: Resultados futuros que confirmen crecimiento sostenido de la actividad
+    y generación de caja.
+  generated_at: '2026-12-02T05:43:43.284544-03:00'
   horizonte: corto
   impacto: medio
   nivel_confianza: medio
   opp_id: OPP-20261023-003
   probabilidad_anterior: 40
-- descripcion: Expansión de la oferta de experiencias
-  generated_at: '2026-11-21T06:18:03.544478-03:00'
+- descripcion: Evolución regulatoria favorable en mercados relevantes. No se aporta
+    evidencia primaria de nuevas aprobaciones o cambios ya materializados.
+  generated_at: '2026-12-02T05:43:43.284544-03:00'
+  horizonte: medio
+  impacto: alto
+  nivel_confianza: bajo
+  opp_id: OPP-20261023-003
+  probabilidad_anterior: 25
+- descripcion: Adopción de experiencias y servicios integrados que contribuya de manera
+    material al negocio. No se aportan datos de adopción o ingresos atribuibles.
+  generated_at: '2026-12-02T05:43:43.284544-03:00'
+  horizonte: corto
+  impacto: medio
+  nivel_confianza: bajo
+  opp_id: OPP-20261023-003
+  probabilidad_anterior: 35
+- descripcion: Mejoras de producto o uso de IA que eleven la conversión, el matching
+    o la eficiencia. No se aporta evidencia primaria de impacto económico realizado.
+  generated_at: '2026-12-02T05:43:43.284544-03:00'
+  horizonte: corto
+  impacto: medio
+  nivel_confianza: bajo
+  opp_id: OPP-20261023-003
+  probabilidad_anterior: 35
+- descripcion: ''
+  generated_at: '2026-12-02T05:45:24.427436-03:00'
   horizonte: ''
-  impacto: Impulso adicional a ingresos.
+  impacto: ''
   nivel_confianza: ''
   opp_id: OPP-MB-ABNB
   probabilidad_anterior: null
-- descripcion: Rebote del turismo internacional
-  generated_at: '2026-11-21T06:18:03.544478-03:00'
+- descripcion: ''
+  generated_at: '2026-12-02T05:45:24.427436-03:00'
   horizonte: ''
-  impacto: Incremento de reservas y ocupación.
+  impacto: ''
   nivel_confianza: ''
   opp_id: OPP-MB-ABNB
   probabilidad_anterior: null
 clasificacion_oportunidad:
   categoria: quality_at_fair_price
-  categorias_descartadas: 'Compounder: la calidad potencial del marketplace es plausible,
-    pero la evidencia disponible no demuestra un historial suficiente de crecimiento
-    y reinversión a largo plazo para clasificarlo con confianza como compounder. Compounder
-    castigado: no hay evidencia nueva de que la acción esté temporalmente fuera de
-    favor. Cíclica: la demanda de viajes es sensible al ciclo, pero no describe por
-    sí sola la principal oportunidad. Turnaround, deep_value, special_situation, distressed,
-    hype y value_trap: no hay evidencia aportada que sustente sus condiciones definitorias.'
-  justificacion: Airbnb presenta características de una plataforma de marketplace
-    global con potencial de efectos de red y generación de caja. La información proporcionada
-    muestra FCF TTM reportado de 5.010 millones de USD y margen operativo reportado
-    de 22,49%, pero no basta para demostrar por sí sola la durabilidad futura del
-    crecimiento ni para establecer una valoración intrínseca. La cotización observada
-    de 184,54 USD está dentro del rango de objetivos de analistas observado, de 164
-    a 245 USD, y por debajo del consenso de 207,18 USD. Esto sugiere una oportunidad
-    de calidad a precio razonable, no un descuento claramente probado.
+  categorias_descartadas: 'Compounder: plausible como descripción del modelo, pero
+    no hay evidencia suficiente aquí sobre la durabilidad del crecimiento y del moat
+    a largo plazo. Compounder castigado: no se aporta evidencia de que el mercado
+    haya castigado temporalmente una calidad duradera. Cíclica: viajes son sensibles
+    al ciclo, pero no hay datos que permitan clasificar el negocio como intrínsecamente
+    dominado por el ciclo. Deep Value: no hay evidencia de activos infravalorados
+    o múltiplos suficientemente bajos. Turnaround, distressed y value trap: no se
+    documenta deterioro operativo estructural, riesgo de solvencia ni destrucción
+    persistente de valor. Special situation e hype: no hay evidencia de una reestructuración
+    o de una tesis especulativa sin negocio subyacente.'
+  justificacion: Airbnb parece reunir atributos de un marketplace escalable y de marca
+    reconocida, pero la evidencia disponible aquí no basta para confirmar cuantitativamente
+    la durabilidad del moat ni para demostrar un descuento significativo. La cotización
+    observada de USD 176,82 está por debajo del consenso de analistas de USD 208,25,
+    aunque ese consenso no es una valoración independiente ni garantiza un rendimiento.
+    La clasificación expresa calidad potencial a un precio que no puede declararse
+    claramente barato con los datos disponibles.
 comparativa_catalizadores:
-- delta_pct: -5
-  descripcion: Aprobación de marcos regulatorios favorables en EE.UU. y Europa
+- delta_pct: 0
+  descripcion: Resultados futuros que confirmen crecimiento sostenido de la actividad
+    y generación de caja.
   estado: vigente
-  nota_comparacion: No se aporta evidencia primaria que confirme aprobación o rechazo
-    de marcos favorables. Se mantiene como posibilidad abierta y se reduce moderadamente
-    la estimación por falta de verificación del avance.
-  probabilidad_actual: 25
-  probabilidad_anterior: 30
-- delta_pct: -10
-  descripcion: Lanzamiento y adopción masiva de nuevas experiencias y servicios de
-    viajes integrados
-  estado: vigente
-  nota_comparacion: No hay evidencia aportada que confirme adopción masiva ni contribución
-    material a ingresos. Se conserva como posibilidad, con menor probabilidad por
-    falta de datos verificables.
-  probabilidad_actual: 35
-  probabilidad_anterior: 45
-- delta_pct: -5
-  descripcion: Implementación de IA para optimizar precios y matching host-guest
-  estado: vigente
-  nota_comparacion: No se aportan métricas de implementación, adopción o impacto financiero.
-    Se mantiene como hipótesis estratégica, no como resultado cumplido.
-  probabilidad_actual: 35
+  nota_comparacion: La observación financiera disponible registra FCF TTM y crecimiento
+    de ingresos TTM, pero no demuestra una secuencia de resultados ni el cumplimiento
+    sostenido del catalizador. Se mantiene la probabilidad anterior.
+  probabilidad_actual: 40
   probabilidad_anterior: 40
-- delta_pct: null
-  descripcion: Expansión de la oferta de experiencias
+- delta_pct: 0
+  descripcion: Evolución regulatoria favorable en mercados relevantes.
   estado: vigente
-  nota_comparacion: El registro anterior no contiene probabilidad numérica, horizonte
-    ni confianza. No se puede calcular variación ni verificar avance con la evidencia
-    actual.
+  nota_comparacion: No se aporta evidencia primaria de nuevas aprobaciones o cambios
+    regulatorios materializados. Se mantiene la probabilidad anterior.
+  probabilidad_actual: 25
+  probabilidad_anterior: 25
+- delta_pct: 0
+  descripcion: Adopción de experiencias y servicios integrados que contribuya de manera
+    material al negocio.
+  estado: vigente
+  nota_comparacion: No se aportan datos de adopción o ingresos atribuibles que permitan
+    verificar progreso o descartar el catalizador. Se mantiene la probabilidad anterior.
   probabilidad_actual: 35
-  probabilidad_anterior: null
-- delta_pct: null
-  descripcion: Rebote del turismo internacional
+  probabilidad_anterior: 35
+- delta_pct: 0
+  descripcion: Mejoras de producto o uso de IA que eleven conversión, matching o eficiencia.
   estado: vigente
-  nota_comparacion: El registro anterior no contiene probabilidad numérica, horizonte
-    ni confianza. La información actual no aporta series de turismo que permitan declarar
-    el catalizador cumplido.
-  probabilidad_actual: 40
-  probabilidad_anterior: null
-- delta_pct: null
-  descripcion: Resultados que confirmen crecimiento sostenido de actividad y generación
-    de caja
-  estado: nuevo
-  nota_comparacion: Catalizador formulado para esta evaluación; no había un registro
-    anterior equivalente en la lista proporcionada.
-  probabilidad_actual: 40
-  probabilidad_anterior: null
+  nota_comparacion: No se aporta evidencia primaria de impacto económico realizado.
+    Se mantiene la probabilidad anterior.
+  probabilidad_actual: 35
+  probabilidad_anterior: 35
 dominio_business_quality:
-  analisis: El modelo descrito conecta anfitriones y huéspedes y facilita descubrimiento,
-    reserva, pago y comunicación. La escala y la utilidad del marketplace pueden generar
-    efectos de red, pero su intensidad y durabilidad no están cuantificadas en la
-    evidencia suministrada. La oferta depende de que anfitriones mantengan disponibilidad
-    y de que los huéspedes confíen en la plataforma. La competencia y la regulación
-    local limitan la posibilidad de tratar el moat como inexpugnable.
+  analisis: 'El modelo descrito conecta huéspedes y anfitriones a través de una plataforma
+    digital y puede beneficiarse de efectos de red, marca y densidad de oferta. Es
+    una inferencia de calidad, no una medición directa del moat: la evidencia aportada
+    no cuantifica retención, reservas repetidas, costos de adquisición, concentración
+    de oferta, participación de mercado ni sensibilidad a canales externos. El moat
+    parece plausible, pero su durabilidad y poder de fijación de precios quedan por
+    verificar.'
   rating: buena
 dominio_catalizadores:
 - descripcion: Resultados futuros que confirmen crecimiento sostenido de la actividad
-    y generación de caja.
+    y generación de caja. La evidencia actual muestra métricas positivas para un período
+    TTM, pero no permite concluir que la tendencia sea sostenida.
   horizonte: corto
   impacto: medio
   nivel_confianza: medio
   probabilidad_pct: 40
 - descripcion: Evolución regulatoria favorable en mercados relevantes. No se aporta
-    evidencia primaria de nuevas aprobaciones o cambios ya materializados.
+    evidencia primaria de nuevas aprobaciones o cambios materializados.
   horizonte: medio
   impacto: alto
   nivel_confianza: bajo
   probabilidad_pct: 25
-- descripcion: Adopción de experiencias y servicios integrados que contribuya de manera
-    material al negocio. No se aportan datos de adopción o ingresos atribuibles.
+- descripcion: Adopción de experiencias y servicios integrados que contribuya materialmente
+    al negocio. No hay datos de adopción ni ingresos atribuibles en la evidencia suministrada.
   horizonte: corto
   impacto: medio
   nivel_confianza: bajo
   probabilidad_pct: 35
-- descripcion: Mejoras de producto o uso de IA que eleven la conversión, el matching
-    o la eficiencia. No se aporta evidencia primaria de impacto económico realizado.
+- descripcion: Mejoras de producto o uso de IA que eleven conversión, matching o eficiencia
+    operativa. No se aporta evidencia de impacto económico realizado.
   horizonte: corto
   impacto: medio
   nivel_confianza: bajo
   probabilidad_pct: 35
 dominio_esg_supply_chain:
-  analisis: La plataforma depende de una oferta distribuida de anfitriones y de la
-    confianza de huéspedes, con riesgos de seguridad, calidad, privacidad y resolución
-    de disputas. La regulación de alquileres de corta duración puede afectar la disponibilidad
-    de oferta en ciudades concretas. No se proporcionan métricas ESG, datos de incidentes,
-    auditorías de proveedores ni desglose geográfico para medir estos riesgos. La
-    dependencia de anfitriones es una característica estructural del modelo, no una
-    cadena de suministro convencional.
+  analisis: Riesgos plausibles incluyen efectos del alquiler de corto plazo sobre
+    disponibilidad y asequibilidad de vivienda, cumplimiento de reglas locales, seguridad
+    de huéspedes, accesibilidad y huella ambiental de los viajes. La dependencia de
+    anfitriones y proveedores de experiencias es una característica estructural del
+    marketplace y puede afectar la calidad y consistencia del servicio. No se aportan
+    datos primarios para medir incidentes, emisiones, auditorías, concentración de
+    oferta o desempeño ESG; por ello, la evaluación es preliminar.
   rating: medio_riesgo
 dominio_financial_health:
-  analisis: La observación seleccionada de stockanalysis.com reporta FCF TTM de 5.010
-    millones de USD para el periodo terminado el 2026-09-30. También reporta margen
-    operativo TTM de 22,49% para ese periodo. Son datos de una sola fuente dentro
-    de la evidencia entregada; no deben interpretarse como flujo ajustado ni bastan
-    para evaluar por completo liquidez, deuda, vencimientos o evolución histórica.
-    La observación de crecimiento de ingresos es 16,66%, pero la entrada la marca
-    como no comparable con el dato de yfinance por diferencias de periodo, unidad
-    o corte.
+  analisis: 'La observación de stockanalysis.com registra FCF TTM de USD 5.010 millones
+    al 2026-09-30, sin que la evidencia documente que se trate de FCF ajustado. La
+    misma fuente registra margen operativo TTM de 22,49% en esa fecha. Estos datos
+    respaldan generación de caja y rentabilidad operativa, pero no bastan para caracterizar
+    el balance: faltan en las observaciones seleccionadas cifras de efectivo, deuda,
+    vencimientos, liquidez y evolución histórica. La calificación es provisional y
+    no equivale a una conclusión completa sobre solvencia.'
   rating: fuerte
 dominio_growth:
-  analisis: La observación financiera seleccionada reporta crecimiento de ingresos
-    de 16,66% para el periodo TTM terminado el 2026-09-30, según stockanalysis.com;
-    la misma entrada advierte que no es comparable con la lectura de yfinance, por
-    lo que no se debe tratar esa diferencia como confirmación independiente. Las oportunidades
-    de ampliar servicios, experiencias, mercados y uso de tecnología son hipótesis
-    estratégicas, no resultados verificados en la evidencia aportada. La visibilidad
-    depende de demanda de viajes y restricciones regulatorias.
+  analisis: 'La fuente seleccionada reporta crecimiento de ingresos TTM de 16,66%
+    al 2026-09-30. La lectura de crecimiento debe tratarse con cautela: la observación
+    identifica una diferencia de comparabilidad con el dato de yfinance por falta
+    de período, unidad o corte concordante. No hay evidencia aquí sobre noches y experiencias
+    reservadas, valor bruto de reservas, crecimiento por región, experiencias, servicios
+    o adopción de IA. La continuidad del crecimiento no está demostrada.'
   rating: moderado
 dominio_management:
-  analisis: No se aportan datos verificables sobre incentivos, compras o ventas de
-    insiders, remuneración, decisiones concretas de asignación de capital ni resultados
-    de iniciativas estratégicas. Por ello no es posible emitir una evaluación sólida
-    del track record del equipo directivo. La ejecución de la estrategia de marketplace,
-    la gestión de relaciones con anfitriones y el cumplimiento regulatorio son áreas
-    relevantes para revisar.
+  analisis: La información suministrada no incluye evidencia primaria sobre asignación
+    de capital, remuneración, incentivos, decisiones de recompra, adquisiciones, sucesión
+    o cumplimiento de objetivos de dirección. No es posible emitir una evaluación
+    favorable o desfavorable bien sustentada del equipo directivo; la calificación
+    refleja esa limitación probatoria.
   rating: regular
 dominio_riesgos:
 - impacto: alto
   probabilidad: media
-  riesgo: Cambios regulatorios locales que limiten alquileres de corta duración, licencias
-    o disponibilidad de anuncios.
-- impacto: alto
-  probabilidad: media
-  riesgo: Debilitamiento del gasto discrecional o de la demanda de viajes que reduzca
-    reservas y crecimiento.
+  riesgo: Cambios regulatorios locales que restrinjan o encarezcan alquileres de corto
+    plazo, licencias o disponibilidad de alojamientos.
 - impacto: medio
   probabilidad: media
-  riesgo: Competencia de hoteles, plataformas alternativas y reservas directas que
-    presione conversión, precios o retención.
-- impacto: alto
-  probabilidad: media
-  riesgo: Incidentes de seguridad, fraude, calidad o privacidad que dañen la confianza
-    en el marketplace.
+  riesgo: Debilidad de la demanda de viajes o cambios en el gasto discrecional que
+    reduzcan reservas o duración de estadías.
 - impacto: medio
   probabilidad: media
-  riesgo: Dependencia de anfitriones y disponibilidad de alojamientos en destinos
-    atractivos.
+  riesgo: Competencia de otras plataformas, canales directos y alojamientos tradicionales
+    que presione conversión, precios o costos de adquisición.
+- impacto: alto
+  probabilidad: baja
+  riesgo: Incidentes de seguridad, fraude, calidad o confianza que perjudiquen la
+    marca y la participación de huéspedes o anfitriones.
+- impacto: alto
+  probabilidad: media
+  riesgo: La generación de caja observada no se sostenga si cambian crecimiento, márgenes,
+    impuestos, capital circulante o inversión.
 error_mercado:
   catalizador_cambio:
-    descripcion: Una secuencia de resultados y comunicaciones corporativas que confirme
-      crecimiento sostenido de la actividad junto con mantenimiento de márgenes y
-      generación de caja podría hacer que el mercado revise al alza sus expectativas.
-      No se dispone aquí de resultados futuros ni de evidencia primaria que permita
-      afirmar que ese cambio ya ocurrió.
+    descripcion: Resultados posteriores que confirmen crecimiento de ingresos y generación
+      de caja, junto con evidencia cuantificable de que mejoras de producto aumentan
+      conversión o reservas sin deteriorar la economía de adquisición. No se dispone
+      de resultados futuros verificados.
     horizonte: corto
     impacto: medio
     probabilidad_pct: 40
   conclusion_error_valoracion: INCIERTO
-  consenso_actual: La cotización observada es 184,54 USD al 2026-12-01. El consenso
-    de objetivos observado al 2026-12-02 es 207,18 USD, con rango de 164 a 245 USD.
-    La diferencia entre el consenso y la cotización equivale aproximadamente a un
-    12% de potencial indicativo, pero los objetivos son referencias de analistas,
-    no una valoración independiente ni una promesa de rendimiento. No se proporcionan
-    múltiplos actuales suficientes para inferir cuantitativamente qué crecimiento
-    o rentabilidad descuenta el precio.
-  hipotesis_contraria: El mercado podría estar subestimando la persistencia de la
-    demanda por alojamientos alternativos, la escala de la plataforma y la capacidad
-    de convertir mayor volumen de reservas en caja. En sentido contrario, el optimismo
-    podría sobreestimar la estabilidad del crecimiento y subestimar la sensibilidad
-    a viajes discrecionales, la competencia de hoteles y otras plataformas, y las
-    restricciones regulatorias locales. No hay evidencia aportada que permita determinar
-    cuál de esos factores está actualmente mal valorado.
-  razonamiento: 'El precio está por debajo del consenso de analistas, pero sigue dentro
-    del rango observado. Esa comparación no demuestra infravaloración: faltan una
-    valoración independiente, múltiplos verificables y evidencia suficiente sobre
-    crecimiento, regulación y competencia. Existe una posible asimetría favorable,
-    pero no puede afirmarse que haya un error de mercado aprovechable con la información
-    disponible.'
-generated_at: '2026-12-02T05:43:43.284544-03:00'
+  consenso_actual: La cotización observada el 2026-12-31 fue USD 176,82. El consenso
+    de analistas observado en la misma fecha tiene media y mediana de USD 208,25,
+    con rango de USD 164 a USD 245. El rango y el consenso son referencias de terceros,
+    no una valoración independiente. La evidencia financiera aportada muestra FCF
+    TTM de USD 5.010 millones y margen operativo TTM de 22,49% al 2026-09-30; el crecimiento
+    de ingresos TTM reportado es 16,66%, aunque los datos comparables entre proveedores
+    son insuficientes. Sin múltiplos actuales completos y comparables en la evidencia,
+    no puede precisarse qué escenario de crecimiento está implícito en la valoración.
+  hipotesis_contraria: El mercado podría subestimar la capacidad de un marketplace
+    de marca global para convertir tráfico, confianza y oferta de anfitriones en reservas
+    y caja, así como la posibilidad de que mejoras de producto eleven la conversión.
+    En sentido contrario, el consenso podría sobreestimar la persistencia del crecimiento
+    y la resiliencia de márgenes frente a regulación, competencia, costos de adquisición
+    y menor demanda de viajes. Estos son mecanismos plausibles, no hechos demostrados
+    por la evidencia disponible.
+  razonamiento: La cotización está por debajo del promedio de objetivos observados,
+    lo que ofrece una señal de posible discrepancia, pero los objetivos de analistas
+    no prueban infravaloración. Faltan múltiplos completos, comparables, historial
+    financiero suficiente, métricas operativas de reservas y una valoración independiente
+    basada en supuestos explícitos. Por tanto, no se puede confirmar un error de mercado
+    explotable.
+generated_at: '2026-12-31T15:45:37.293918-03:00'
 integridad_tesis:
   flags: []
-  reason: La evidencia entregada no demuestra que se haya vulnerado ninguna de las
-    nueve categorías de integridad. La ausencia de evidencia de un problema no equivale
-    a prueba de que ese problema no exista.
+  reason: No se aporta evidencia de que haya desaparecido el moat, de destrucción
+    de capital por parte de la dirección, de fin estructural del crecimiento, fraude,
+    insolvencia, riesgo extremo regulatorio, posición inoperable, riesgo de exclusión
+    bursátil o disfunción severa del mercado. La falta de evidencia suficiente para
+    verificar esos riesgos no demuestra que estén ausentes.
   thesis_active: true
 opinion_valoracion: justo
 opp_id: OPP-20261023-003
@@ -283,7 +279,7 @@ prompt_inputs:
   insider_ownership: 0
   name: Airbnb, Inc.
   operating_margin: 22.49
-  pe_ratio: 34.72
+  pe_ratio: 33.29
   products: ''
   revenue: 13930000000.0
   revenue_growth: 16.66
@@ -292,7 +288,7 @@ prompt_inputs:
   ticker: ABNB
 ratios_investigados: []
 research_input_snapshot:
-  analysis_as_of_date: '2026-12-02'
+  analysis_as_of_date: '2026-12-31'
   business_model: Airbnb, Inc., together with its subsidiaries, operates a platform
     for stays, experiences, and services worldwide. The company's marketplace connects
     hosts and guests online or through mobile devices to book spaces, experiences,
@@ -301,8 +297,8 @@ research_input_snapshot:
     Inc. was founded in 2007 and is headquartered in San Francisco, California.
   capital_allocation: N/A
   ceo_tenure: 0
-  current_price: 184.5399932861328
-  current_price_as_of_date: '2026-12-01'
+  current_price: 176.8249969482422
+  current_price_as_of_date: '2026-12-31'
   current_price_source: yfinance
   debt_maturity_profile: N/A
   debt_to_equity: 0.27
@@ -310,301 +306,376 @@ research_input_snapshot:
   existing_wiki: '## 1. Visión General de la Compañía
 
 
-    **Airbnb, Inc. (ABNB)** opera un marketplace digital que conecta a anfitriones
-    con huéspedes y facilita el descubrimiento, la reserva, el pago y la comunicación.
-    La oferta descrita incluye alojamientos y experiencias; los usuarios abarcan anfitriones
-    y viajeros de ocio o de negocios.
+    **Airbnb, Inc. (ABNB)** opera un marketplace digital que conecta a huéspedes con
+    anfitriones y facilita reservas de alojamientos y experiencias. La plataforma
+    ofrece herramientas para publicar y buscar opciones, y utiliza su marca, tecnología
+    y marketing para atraer a ambas partes.
 
 
-    La compañía participa en el sector de viajes y alojamiento, donde la demanda está
-    vinculada, entre otros factores, al turismo y al gasto discrecional. Su modelo
-    de plataforma conecta oferta y demanda sin que la información disponible aquí
-    detalle la distribución geográfica de ingresos o actividad.
+    - **Sector:** viajes, alojamiento y marketplaces digitales.
+
+    - **Clientes:** huéspedes que buscan alojamiento o actividades, y anfitriones
+    particulares y profesionales.
+
+    - **Modelo:** plataforma que facilita transacciones entre huéspedes y anfitriones.
+
+    - **Geografía:** se describe como una plataforma global; la información disponible
+    no detalla ingresos, penetración ni exposición por región.
+
+
+    La industria es competitiva y sensible a las condiciones económicas, las tendencias
+    de viaje, los precios y los cambios regulatorios. Entre las compañías relacionadas
+    por exposición sectorial o a dinámicas de viajes figuran [[BKNG]] y [[CCL]]. Otras
+    compañías de la lista sectorial, como [[AMZN]], [[EBAY]] y [[ETSY]], ofrecen referencias
+    generales de modelos de marketplace, aunque no necesariamente compiten directamente
+    con Airbnb.
 
 
     ## 2. Modelo de Negocio y Posición Competitiva
 
 
-    Airbnb obtiene ingresos principalmente al facilitar reservas en su marketplace.
-    Los drivers identificados son el número de noches y experiencias reservadas y
-    el valor bruto de las reservas. La plataforma aporta herramientas de búsqueda,
-    confianza, pagos y atención.
+    ### Fuentes de valor y drivers
 
 
-    El análisis disponible caracteriza la posición competitiva como líder y el moat
-    como estrecho. Los elementos que podrían sostenerlo son la marca global, la escala
-    del marketplace y los posibles efectos de red locales: una mayor oferta puede
-    atraer viajeros, y una demanda elevada puede hacer más atractiva la plataforma
-    para anfitriones. No se proporcionan métricas que permitan cuantificar la fortaleza
-    o persistencia de estos efectos.
+    El marketplace crea valor al reunir oferta de anfitriones y demanda de huéspedes.
+    Los posibles drivers de desempeño incluyen:
 
 
-    La industria se describe como fragmentada y competitiva. Airbnb compite con hoteles,
-    plataformas de viajes y operadores locales; [[BKNG]] es una compañía relacionada
-    del sector de viajes. La competencia puede afectar el crecimiento, los precios
-    o las comisiones.
+    - El número, variedad y disponibilidad de alojamientos y experiencias.
+
+    - La demanda de viajes y actividades.
+
+    - La conversión de búsquedas en reservas y la frecuencia de uso.
+
+    - La tarifa efectiva y la mezcla de productos y mercados.
+
+    - La adquisición y retención de huéspedes y anfitriones.
+
+
+    Los inputs describen alojamientos y experiencias como productos de la plataforma.
+    La información disponible no proporciona cifras verificables de noches reservadas,
+    valor bruto de reservas, tarifa efectiva, retención o coste de adquisición.
+
+
+    ### Ventaja competitiva
+
+
+    El análisis AOIF identifica como posibles fuentes de ventaja la marca global,
+    los efectos de red entre anfitriones y huéspedes, la amplitud de la oferta y los
+    datos y herramientas de la plataforma. Clasifica la amplitud del moat como **estrecha**
+    y la posición competitiva como **líder**. Estas son evaluaciones del análisis
+    suministrado, no medidas independientes de cuota de mercado.
+
+
+    La existencia de una plataforma y de márgenes brutos elevados es compatible con
+    un modelo ligero en activos, pero no demuestra por sí sola la durabilidad de la
+    ventaja competitiva ni la rentabilidad por cliente.
+
+
+    ### Dinámica competitiva
+
+
+    La industria de viajes y alojamiento online está expuesta a competencia por huéspedes
+    y anfitriones, cambios en preferencias y sensibilidad macroeconómica. [[BKNG]]
+    es una referencia relevante dentro de viajes y reservas; [[CCL]] comparte exposición
+    a la demanda de viajes, aunque su modelo de cruceros es distinto. La lista sectorial
+    incluye también [[ANF]], [[DECK]] y [[HOG]], con posibles exposiciones más amplias
+    al gasto discrecional, pero no se establece que compitan directamente con Airbnb.
 
 
     ## 3. Perfil Financiero
 
 
-    Las cifras siguientes proceden de los inputs de investigación. Cuando no se indicó
-    período, metodología o fuente verificable, se presentan como datos comunicados,
-    no como hechos financieros confirmados.
+    Las métricas siguientes proceden de los inputs de investigación. No se proporcionan
+    enlaces verificables ni metodología completa para todas las observaciones; deben
+    tratarse como cifras reportadas en el paquete y validarse antes de utilizarlas
+    en una valoración.
 
 
-    | Métrica | Valor informado | Período / fuente y limitaciones |
+    | Métrica | Valor reportado | Período / fecha | Observaciones |
 
-    |---|---:|---|
+    |---|---:|---|---|
 
-    | Crecimiento de ingresos | 16,66% | AOIF; no se especifican período ni fuente.
-    No es directamente comparable con la CAGR de tres años inferida en DDD. |
+    | Ingresos | USD 8.399 mil millones | FY 2022 | Fuente indicada: Stock Analysis;
+    URL no incluida en la evidencia disponible. |
 
-    | CAGR de ingresos a 3 años | ≈12% (inferencia) | Inferencia de DDD, no verificada.
-    La métrica investigada figura como no disponible por falta de referencias explícitas
-    a sus inputs. |
+    | Ingresos | USD 12.241 mil millones | FY 2025 | Fuente indicada: Stock Analysis;
+    URL no incluida en la evidencia disponible. |
 
-    | Margen operativo | 22,49% | AOIF; período y fuente no especificados. |
+    | Crecimiento de ingresos | 16,66% | Período y metodología no especificados |
+    AOIF; requiere validar definición y período. |
 
-    | ROIC | 17,25% | AOIF; período y fuente no especificados. |
+    | Margen operativo | 22,49% | Período no especificado | AOIF; requiere validar
+    fuente y metodología. |
 
-    | Crecimiento del FCF | 9,29% | Stock Analysis; reportado para TTM, con fecha
-    de corte indicada como 2026-09-30 y fuente fechada 2026-11-20. [Stock Analysis
-    — estadísticas de ABNB](https://stockanalysis.com/stocks/ABNB/statistics/) |
+    | ROIC | 25,3% | Período no especificado | AOIF; requiere validar cálculo y período.
+    |
 
-    | Conversión / rendimiento del FCF | No concluyente | DDD señala alta conversión
-    de FCF como inferencia. AOIF describe una generación favorecida por el modelo
-    ligero en capital, pero no aporta cifras completas de FCF. |
+    | Margen bruto TTM | 83,12% | TTM terminado el 2026-09-30 | Fuente indicada: Stock
+    Analysis; URL no incluida en la evidencia disponible. |
 
-    | Margen bruto | No confirmado | DDD plantea como falsador una caída sostenida
-    por debajo del 80%; no se aporta una serie histórica verificable. |
+    | FCF TTM | USD 5.012 mil millones | TTM terminado el 2026-09-30 | Fuente indicada:
+    Stock Analysis; URL no incluida en la evidencia disponible. |
 
-    | Deuda / posición de caja | No cuantificado | DDD describe una posición neta
-    de efectivo, pero no aporta cifras de caja y deuda. |
+    | Current ratio | 1,73 | 2026-09-30 | Observación reportada; no constituye por
+    sí sola un diagnóstico de liquidez. |
 
-    | Cobertura de intereses | Por debajo del umbral usado | DDD informa un ratio
-    inferior a 2,0, con fuente Stock Analysis; también señala cobertura insuficiente.
-    No se aportan aquí los componentes del cálculo. |
+    | Crecimiento de ingresos a 3 años | No disponible | — | No validado por falta
+    de fuentes enlazadas y entradas verificables. |
 
-    | EV/EBITDA | 29,04x | AOIF; dato proporcionado, no verificado, sin fecha ni metodología
-    especificadas. |
-
-    | PER | 32,87x | AOIF; dato proporcionado, no verificado, sin fecha ni metodología
-    especificadas. |
-
-    | FCF yield | 0% | AOIF; dato proporcionado, no verificado. La definición y los
-    inputs no están disponibles. |
+    | Crecimiento interanual del FCF | No disponible | — | No validado por falta de
+    una serie comparable y fuentes enlazadas. |
 
 
-    La generación de efectivo se considera potencialmente favorecida por la baja intensidad
-    de capital y el cobro asociado a las reservas, pero no hay información suficiente
-    para contrastar montos, conversión o evolución histórica. La evaluación financiera
-    general se califica como estable en AOIF, aunque las métricas aportadas carecen
-    de período y fuente.
+    El paquete describe una tendencia financiera como “estable”, pero no ofrece series
+    completas para confirmar la trayectoria. Tampoco permite calcular de forma responsable
+    la conversión de beneficio en FCF, pues no incluye los datos de flujo de caja
+    operativo e inversión de capital utilizados en ese cálculo.
+
+
+    No se dispone de una serie validada de acciones diluidas, deuda, caja o recompras.
+    Por tanto, la evolución de la dilución y la estructura de capital no puede evaluarse
+    con rigor a partir de estos inputs.
 
 
     ## 4. Management y Gobierno Corporativo
 
 
-    La evaluación disponible califica la calidad del management como buena, la asignación
-    de capital como creadora de valor y la alineación de insiders como moderada. Se
-    trata de apreciaciones cualitativas: no se aportan nombres, datos de remuneración,
-    propiedad accionaria de insiders, composición del consejo ni información sobre
-    independencia de sus miembros.
+    El análisis AOIF califica la calidad del management como **buena**, el alineamiento
+    de insiders como **moderado** y la asignación de capital como **neutral**. Sin
+    embargo, los inputs no incluyen información sobre compensación, tenencia accionaria,
+    decisiones de recompras, adquisiciones ni resultados de asignación de capital
+    que permita comprobar esas calificaciones.
 
 
-    Por tanto, no es posible evaluar con rigor la estructura de incentivos, la evolución
-    de la participación accionaria de insiders o la supervisión del consejo. Estos
-    aspectos requieren investigación adicional antes de extraer conclusiones sobre
-    gobierno corporativo.
+    Tampoco se proporcionan datos sobre composición, independencia, experiencia o
+    comités del board. No es posible evaluar de manera informada el gobierno corporativo
+    ni el grado de alineamiento económico entre directivos y accionistas.
+
+
+    **Conclusión:** evaluación preliminar, con validación incompleta por falta de
+    evidencia específica sobre liderazgo, incentivos, propiedad accionaria y supervisión
+    del board.
 
 
     ## 5. Tesis de Inversión
 
 
-    La tesis de inversión es que Airbnb podría aprovechar su marca, la escala de su
-    marketplace y los efectos de red locales para conectar una oferta amplia de anfitriones
-    con viajeros. El modelo, relativamente ligero en capital según AOIF, podría respaldar
-    una generación significativa de caja si se mantienen la demanda y la actividad
-    de reservas.
+    La tesis favorable es que Airbnb puede aprovechar una plataforma global para conectar
+    oferta y demanda de alojamientos y experiencias. La marca, la amplitud de la oferta,
+    las herramientas digitales y los efectos de red potenciales podrían respaldar
+    la participación de anfitriones y huéspedes. El análisis suministrado describe
+    a Airbnb como líder competitivo, aunque estima su moat como estrecho.
 
 
-    Elementos que respaldan la tesis, con sus límites:
+    Hay señales financieras compatibles con una operación escalable, pero no son concluyentes:
 
 
-    - **Modelo escalable y generación de efectivo:** DDD identifica una alta conversión
-    de FCF como inferencia; AOIF atribuye la generación potencial de caja a la baja
-    intensidad de capital. No se aportan cifras completas que permitan verificar el
-    nivel de FCF o su conversión.
+    - Los ingresos reportados aumentan de USD 8.399 mil millones en FY 2022 a USD
+    12.241 mil millones en FY 2025.
 
-    - **Crecimiento y expansión de la actividad:** AOIF informa un crecimiento de
-    ingresos de 16,66%, pero no especifica período ni fuente. La CAGR de ingresos
-    a tres años de aproximadamente 12% es una inferencia de DDD y la métrica investigada
-    se marcó como no disponible.
+    - Se reporta un margen bruto TTM de 83,12% y FCF TTM de USD 5.012 mil millones
+    al 2026-09-30.
 
-    - **Experiencias:** una expansión de la oferta de experiencias podría aportar
-    ingresos adicionales. La capacidad de sostener ese crecimiento sigue siendo una
-    pregunta abierta.
-
-    - **Turismo internacional:** un rebote del turismo internacional podría aumentar
-    reservas y ocupación, aunque los inputs no proporcionan una fecha ni una estimación
-    cuantitativa del impacto.
-
-    - **Valoración frente al consenso:** DDD registra un rango de analistas de 147–245
-    USD y una media de 205,88 USD, con fuentes declaradas Stock Analysis y Yahoo Finance
-    y fecha 2026-11-21. El precio de 173,38 USD indicado en el mismo análisis está
-    por debajo de esa media, pero la comparación no demuestra por sí sola que la acción
-    esté infravalorada. La tesis depende de que se materialicen los supuestos de crecimiento
-    asociados a las estimaciones más altas.
+    - AOIF reporta crecimiento de ingresos de 16,66%, margen operativo de 22,49% y
+    ROIC de 25,3%; faltan período, metodología y validación independiente.
 
 
-    La oportunidad se clasifica como **Growth** en DDD. El score general aportado
-    es 68; no se especifica la escala ni la metodología completa, por lo que no debe
-    interpretarse como una recomendación independiente.
+    La combinación de crecimiento, margen bruto y FCF podría permitir invertir en
+    la plataforma si se mantiene, pero no prueba por sí misma la escalabilidad futura
+    ni la calidad de la economía unitaria. El paquete clasifica la oportunidad como
+    **“Investigación requerida”**, con puntuación general de 58 y prioridad de investigación
+    de 77,77; estos puntajes dependen del marco usado y no son medidas independientes
+    de valor intrínseco.
 
 
     ## 6. Riesgos y Contra-Tesis
 
 
-    - **Regulación local — impacto alto, probabilidad alta según AOIF:** restricciones
-    o cambios regulatorios sobre alquileres de corta duración podrían reducir la oferta
-    disponible o elevar los costes de cumplimiento.
+    ### Riesgos principales
 
-    - **Competencia — impacto medio, probabilidad alta según AOIF:** hoteles, plataformas
-    de viajes y operadores locales pueden presionar el crecimiento, los precios, las
-    comisiones o los márgenes. [[BKNG]] es un competidor relacionado del sector.
 
-    - **Presión sobre el margen bruto:** DDD identifica como pregunta abierta si la
-    competencia erosiona el margen. Un descenso sostenido por debajo del 80% figura
-    como falsador de la tesis.
+    1. **Regulación:** restricciones a alquileres de corta duración, licencias, impuestos
+    y requisitos operativos podrían reducir la oferta o elevar los costes. AOIF asigna
+    a este riesgo impacto alto y probabilidad alta.
 
-    - **Cobertura de intereses:** DDD informa un ratio por debajo del umbral de 2,0
-    y considera insuficiente la cobertura de intereses. A la vez, describe una posición
-    neta de efectivo. Sin cifras de deuda, caja, EBIT y gastos por intereses, no es
-    posible reconciliar plenamente ambos elementos ni cuantificar el riesgo de liquidez.
+    2. **Demanda macroeconómica:** una desaceleración, inflación o eventos geopolíticos
+    podrían debilitar el gasto discrecional y los viajes. AOIF asigna impacto alto
+    y probabilidad media.
 
-    - **Desaceleración del crecimiento:** el escenario bajista plantea una CAGR de
-    ingresos cercana al 5% y un margen bruto del 80%. Son supuestos de escenario,
-    no previsiones confirmadas.
+    3. **Competencia:** otros canales de reserva y alternativas de alojamiento podrían
+    presionar la oferta, la demanda o la economía de la plataforma. Los inputs no
+    cuantifican la cuota de mercado ni la intensidad competitiva.
 
-    - **Riesgo asociado a experiencias:** no está demostrado que la expansión de esta
-    línea pueda sostenerse ni que produzca una contribución significativa.
+    4. **Dependencia de viajes:** el modelo depende de reservas de estancias, experiencias
+    y servicios y puede verse afectado por cambios en la demanda de viajes y en las
+    condiciones del consumidor.
 
-    - **Deuda y dilución:** un aumento significativo de la deuda por encima de 5.000
-    millones de USD figura como falsador en DDD. No se proporcionan cifras actuales
-    de deuda. La dilución interanual no pudo evaluarse porque faltaban datos.
+    5. **Evidencia financiera incompleta:** la falta de series con fuentes enlazadas
+    impide validar el crecimiento de largo plazo, el FCF comparable y la evolución
+    de márgenes.
+
+    6. **Dilución:** no hay una serie interanual validada de acciones diluidas; su
+    evolución no se puede evaluar.
+
+
+    ### Contra-tesis
+
+
+    El crecimiento y los márgenes reportados podrían no persistir si se debilita la
+    demanda, aumenta la competencia, se contrae la oferta por regulación o suben los
+    costes de adquisición y retención. Además, no se aportan datos suficientes para
+    confirmar cuota, ventaja competitiva duradera ni economía unitaria.
+
+
+    ### Triggers de falsación
+
+
+    - Deterioro sostenido de ingresos o FCF frente a los períodos reportados.
+
+    - Erosión persistente del margen bruto respecto del 83,12% TTM reportado al 2026-09-30.
+
+    - Evidencia de debilitamiento en oferta de anfitriones, retención, reservas o
+    economía unitaria.
+
+    - Cambios regulatorios que reduzcan materialmente la oferta o la viabilidad de
+    operar en mercados relevantes.
 
 
     ## 7. Catalizadores y Timeline
 
 
-    Los inputs no incluyen fechas específicas para estos eventos. El impacto es cualitativo
-    y no constituye una previsión cuantificada.
+    Los inputs no identifican eventos corporativos fechados —como lanzamientos, cambios
+    regulatorios concretos o anuncios programados— que puedan tratarse como catalizadores
+    con una fecha esperada determinada.
 
 
-    | Catalizador | Fecha esperada | Impacto potencial | Estado de evidencia |
+    | Catalizador potencial | Fecha esperada | Impacto potencial | Estado de la evidencia
+    |
 
     |---|---|---|---|
 
-    | Expansión de la oferta de experiencias | No especificada | Podría aportar ingresos
-    adicionales. | Catalizador identificado por DDD; sostenibilidad del crecimiento
-    pendiente de comprobar. |
+    | Continuación del crecimiento de ingresos | Sin fecha específica; seguimiento
+    de próximos resultados | Podría respaldar la expansión de la plataforma si se
+    mantiene | Ingresos reportados de FY 2022 y FY 2025; fuente indicada: Stock Analysis,
+    sin URL verificable en el paquete. |
 
-    | Rebote del turismo internacional | No especificada | Podría aumentar las reservas
-    y la ocupación. | Catalizador identificado por DDD; no se aporta una estimación
-    cuantitativa. |
+    | Mantenimiento de la generación de FCF y del margen bruto | Sin fecha específica;
+    seguimiento de próximos resultados | Podría sostener la capacidad de inversión
+    si las métricas se mantienen | FCF TTM de USD 5.012 mil millones y margen bruto
+    TTM de 83,12% al 2026-09-30; fuente indicada: Stock Analysis, sin URL verificable.
+    |
 
-    | Recuperación de la ocupación | No especificada | Podría contribuir a cerrar
-    la brecha entre el precio indicado y la valoración de consenso. | Hipótesis de
-    DDD; no se incluyen datos de ocupación. |
+    | Evolución regulatoria por mercado | No especificada | Puede afectar oferta,
+    costes y acceso a mercados | Riesgo identificado por AOIF; no se enumeran medidas
+    o fechas concretas. |
+
+
+    No debe interpretarse la evolución de estas métricas como un catalizador fechado
+    sin evidencia adicional.
 
 
     ## 8. Marco de Valoración
 
 
-    Con la información disponible no se puede establecer un valor intrínseco con rigor.
-    AOIF indica que faltan cifras completas y fechadas de beneficios, caja, deuda,
-    dilución y supuestos de valoración. También señala que el margen de seguridad
-    es insuficiente, pero esa conclusión depende de datos de valoración no verificados.
+    No puede estimarse de forma responsable un valor intrínseco con la información
+    disponible. Faltan, entre otros elementos, una serie financiera normalizada, la
+    definición y el período de las métricas de rentabilidad, supuestos de crecimiento
+    y margen, y una base de valoración completamente documentada.
 
 
-    **Metodología apropiada para una revisión posterior:** contrastar una valoración
-    por flujos de caja descontados con múltiplos de mercado, usando períodos y definiciones
-    consistentes. La valoración debería explicitar, como mínimo, supuestos de crecimiento
-    de reservas e ingresos, margen bruto, gastos operativos, conversión a FCF, necesidades
-    de capital, caja, deuda y dilución.
+    ### Datos de mercado reportados
 
 
-    Los múltiplos informados —EV/EBITDA de 29,04x y PER de 32,87x— y el FCF yield
-    de 0% proceden de AOIF, pero no cuentan con fuente, fecha ni metodología especificadas;
-    no son suficientes para fundamentar una conclusión.
+    | Observación | Valor | Fecha |
+
+    |---|---:|---|
+
+    | Precio observado | USD 184,54 | 2026-12-01 |
+
+    | Consenso de precio objetivo informado | USD 207,18 | 2026-12-02 |
+
+    | Escenario bajista: objetivo de analistas usado como ancla | USD 164 | Horizonte
+    2027-12-02 |
+
+    | Escenario alcista: objetivo de analistas usado como ancla | USD 245 | Horizonte
+    2027-12-02 |
 
 
-    **Escenarios disponibles a 2026-11-21, con horizonte al 2027-11-21:**
+    Los extremos de los objetivos de analistas representan una dispersión de opiniones
+    reportadas; no son una estimación independiente de valor intrínseco. La evidencia
+    suministrada concluye que **no valida un error de valoración**.
 
 
-    | Escenario | Precio objetivo | Supuestos comunicados | Lectura y limitaciones
-    |
-
-    |---|---:|---|---|
-
-    | Bajista | 147 USD | CAGR de ingresos cercana al 5%; margen bruto del 80%. |
-    DDD lo vincula a menor crecimiento y mayor competencia. No se proporcionan fuentes
-    para los supuestos. |
-
-    | Alcista | 245 USD | CAGR de ingresos cercana al 15%; margen bruto del 85%. |
-    DDD lo vincula a captura de cuota y poder de precios. No se proporcionan fuentes
-    para los supuestos. |
+    AOIF reporta un PER de 34,72, EV/EBITDA de 31,23, FCF yield de 0% y margen de
+    seguridad “insuficiente”. No se especifican fecha de referencia, período, definiciones
+    ni fuentes de estos múltiplos, por lo que no deben tratarse como cifras verificadas
+    ni comparables sin validación.
 
 
-    Estos precios corresponden a los extremos del rango de consenso de analistas consignado
-    por DDD, no a una valoración independiente derivada en los inputs. El mismo análisis
-    informa una media de 205,88 USD y un precio de referencia de 173,38 USD al 2026-11-21;
-    las fuentes declaradas para el consenso son [Stock Analysis](https://stockanalysis.com/stocks/ABNB/statistics/)
-    y Yahoo Finance. La hipótesis de infravaloración frente a la media depende de
-    que se cumplan los supuestos de crecimiento y no debe confundirse con un valor
-    intrínseco verificado.
+    ### Enfoque y sensibilidad pendientes
+
+
+    Una valoración posterior debería contrastar un enfoque de flujo de caja descontado
+    con múltiplos comparables, una vez verificados los estados financieros y las definiciones.
+    Las sensibilidades relevantes incluirían:
+
+
+    - Crecimiento de ingresos y reservas.
+
+    - Retención de huéspedes y anfitriones, coste de adquisición y economía unitaria.
+
+    - Evolución del margen operativo y del FCF.
+
+    - Efectos de cambios regulatorios sobre oferta y costes.
+
+    - Múltiplos de salida y tasa de descuento.
+
+
+    Los escenarios reportados están anclados a objetivos de analistas y no contienen
+    supuestos financieros explícitos; por ello, no permiten un análisis fundamental
+    de sensibilidad.
 
 
     ## 9. Preguntas Abiertas y Agenda de Investigación
 
 
-    1. **Ingresos:** ¿Cuál es la CAGR real de ingresos a tres años con períodos y
-    estados financieros comparables? Resolver la discrepancia entre la inferencia
-    de aproximadamente 12% y el 16,66% informado por AOIF, cuyo período y fuente no
-    están especificados.
+    1. ¿Cuál es el mercado direccionable y cuál es la penetración por geografía, producto
+    y segmento?
 
-    2. **FCF:** ¿Cuáles son el FCF absoluto, la conversión de beneficio a caja y su
-    evolución histórica? ¿Qué definición respalda el crecimiento TTM de 9,29% informado
-    por Stock Analysis?
+    2. ¿Cómo evolucionan el coste de adquisición, la retención, la oferta de anfitriones
+    y la economía unitaria?
 
-    3. **Márgenes:** ¿Cómo han evolucionado el margen bruto y el margen operativo?
-    ¿La competencia está presionando precios, comisiones o costes?
+    3. ¿Qué tendencia muestran las noches y experiencias reservadas, el valor bruto
+    de reservas, la tarifa efectiva y la mezcla de mercados?
 
-    4. **Intereses y capital:** ¿Cuáles son la caja, la deuda, los gastos por intereses
-    y el EBIT usados para calcular la cobertura? ¿Cómo se reconcilia el ratio inferior
-    a 2,0 con la posición neta de efectivo descrita?
+    4. ¿Qué proporción del crecimiento reportado corresponde a volumen, precios, mezcla
+    u otros factores?
 
-    5. **Experiencias:** ¿Qué peso tienen actualmente en reservas e ingresos y qué
-    evidencia existe de que su crecimiento sea sostenible?
+    5. ¿Cuál es la serie comparable y documentada de ingresos, margen operativo, FCF,
+    caja, deuda y acciones diluidas?
 
-    6. **Regulación:** ¿Qué jurisdicciones y cambios regulatorios representan la mayor
-    exposición para la oferta de alojamientos?
+    6. ¿Cómo se calculan y a qué períodos corresponden el ROIC del 25,3%, el margen
+    operativo del 22,49% y el crecimiento de ingresos del 16,66%?
 
-    7. **Gobierno corporativo:** ¿Quiénes integran el consejo? ¿Qué proporción es
-    independiente y cómo se vinculan remuneración e incentivos con resultados de largo
-    plazo?
+    7. ¿Cuál es la exposición regulatoria por mercado y qué restricciones concretas
+    están vigentes o previstas?
 
-    8. **Propiedad de insiders y dilución:** ¿Cuál es la participación actual de insiders
-    y cómo ha cambiado la dilución interanual?
+    8. ¿Cómo se compara la posición competitiva con plataformas como [[BKNG]] y otras
+    alternativas de alojamiento? ¿Qué evidencia cuantitativa respalda la calificación
+    de líder y la evaluación de moat estrecho?
 
-    9. **Valoración:** ¿Qué precio de referencia, fechas y definiciones sustentan
-    los múltiplos y el FCF yield informados por AOIF? ¿Qué supuestos detallados justifican
-    los escenarios de 147 y 245 USD?
+    9. ¿Qué datos de compensación, propiedad de insiders, recompras, adquisiciones
+    y composición del board permiten evaluar el gobierno corporativo?
 
-    10. **Seguimiento operativo:** monitorear noches y experiencias reservadas, valor
-    bruto de reservas, tasa de comisión y repetición de usuarios, métricas señaladas
-    por AOIF como relevantes.
+    10. ¿Cuál es la base temporal y metodológica de los múltiplos reportados y de
+    los objetivos de analistas?
+
+
+    **Estado de la tesis:** investigación requerida. Las métricas reportadas sugieren
+    aspectos que merecen seguimiento, pero la evidencia disponible no basta para confirmar
+    la durabilidad de la ventaja competitiva, validar la economía unitaria o concluir
+    que la cotización contiene un error de valoración.
 
 
     ---
@@ -613,12 +684,13 @@ research_input_snapshot:
     ## Related Companies
 
 
-    - **Same Sector**: [[ANF|Abercrombie & Fitch Co.]], [[AVY|Avery Dennison Corporation]],
-    [[BKNG|Booking Holdings Inc.]], [[CCL|Carnival Corporation Ltd.]], [[DECK|Deckers
-    Outdoor Corporation]], [[EBAY|eBay Inc.]], [[ETSY|Etsy, Inc.]], [[GM|General Motors
-    Company]], [[HMC|Honda Motor Co., Ltd.]], [[HOG|Harley-Davidson, Inc.]], [[RACE|Ferrari
-    N.V.]], [[ROST|Ross Stores, Inc.]], [[SBUX|Starbucks Corporation]], [[TJX|The
-    TJX Companies, Inc.]], [[URBN|Urban Outfitters, Inc.]]
+    - **Same Sector**: [[AMZN|Amazon.com, Inc.]], [[ANF|Abercrombie & Fitch Co.]],
+    [[AVY|Avery Dennison Corporation]], [[BKNG|Booking Holdings Inc.]], [[CCL|Carnival
+    Corporation Ltd.]], [[DECK|Deckers Outdoor Corporation]], [[EBAY|eBay Inc.]],
+    [[ETSY|Etsy, Inc.]], [[GM|General Motors Company]], [[HD|The Home Depot, Inc.]],
+    [[HMC|Honda Motor Co., Ltd.]], [[HOG|Harley-Davidson, Inc.]], [[RACE|Ferrari N.V.]],
+    [[ROST|Ross Stores, Inc.]], [[SBUX|Starbucks Corporation]], [[TJX|The TJX Companies,
+    Inc.]], [[TM|Toyota Motor Corporation]], [[URBN|Urban Outfitters, Inc.]]
 
     - **Same Industry**: [[BKNG|Booking Holdings Inc.]], [[CCL|Carnival Corporation
     Ltd.]]'
@@ -690,7 +762,7 @@ research_input_snapshot:
     "https://stockanalysis.com/stocks/abnb/financials/", "unit": "percentage_points"},
     "yfinance": {"currency": null, "period_end_date": "2026-09-30", "period_type":
     "PROVIDER_REPORTED_UNSPECIFIED", "unit": "percentage_points"}}, "unit": "percentage_points",
-    "values": {"stockanalysis.com": 16.66}}}, "observed_at": "2026-12-02T08:22:10.875527+00:00",
+    "values": {"stockanalysis.com": 16.66}}}, "observed_at": "2026-12-31T18:19:31.602385+00:00",
     "period_end": "2026-09-30", "sources_used": ["stockanalysis.com", "yfinance"]}'
   geography: ''
   insider_ownership: 0
@@ -711,14 +783,14 @@ research_input_snapshot:
   revenue_growth: 16.66
   roic: 25.3
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    245.0, "low": 164.0, "mean": 207.18, "median": 207.18, "observed_at": "2026-12-02T05:43:13.430405-03:00",
-    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
-    "2026-12-02T05:43:13.430405-03:00", "observed_date": "2026-12-02", "target_price":
-    207.18, "url": "https://stockanalysis.com/stocks/abnb/forecast/"}, {"as_of_date":
-    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T05:43:13.430405-03:00",
-    "observed_date": "2026-12-02", "target_price": 207.1841, "url": "https://finance.yahoo.com/quote/ABNB/"}]},
-    "current_quote": {"as_of_date": "2026-12-01", "currency": "USD", "price": 184.5399932861328,
-    "sources": [{"as_of_date": "2026-12-01", "name": "yfinance", "url": "https://finance.yahoo.com/quote/ABNB/"}]}}'
+    245.0, "low": 164.0, "mean": 208.25, "median": 208.25, "observed_at": "2026-12-31T15:45:12.646747-03:00",
+    "sources": [{"as_of_date": "2026-12-31", "name": "stockanalysis", "observed_at":
+    "2026-12-31T15:45:12.646747-03:00", "observed_date": "2026-12-31", "target_price":
+    208.25, "url": "https://stockanalysis.com/stocks/abnb/forecast/"}, {"as_of_date":
+    "2026-12-31", "name": "yfinance", "observed_at": "2026-12-31T15:45:12.646747-03:00",
+    "observed_date": "2026-12-31", "target_price": 208.2545, "url": "https://finance.yahoo.com/quote/ABNB/"}]},
+    "current_quote": {"as_of_date": "2026-12-31", "currency": "USD", "price": 176.8249969482422,
+    "sources": [{"as_of_date": "2026-12-31", "name": "yfinance", "url": "https://finance.yahoo.com/quote/ABNB/"}]}}'
   sector: Consumer Cyclical
   ticker: ABNB
 research_trigger:
@@ -726,114 +798,113 @@ research_trigger:
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: 610980875a91606c27f1777ccc9877eecfd8e652d9a87375415699e9635a83c2
+    sha256: 2cdaf5828041d132d18bb056e07de63903d87f8bdca8af28c1afd57ea4ce062a
   strategy_id: COMPOUNDER
   strategy_version: positive_fundamentals_v1
   trigger_type: monthly
-  triggered_at: '2026-12-02T05:43:43.284544-03:00'
-resumen_ejecutivo: Airbnb es un marketplace de viajes con una propuesta de valor escalable
-  y señales financieras reportadas favorables en la evidencia estructurada disponible.
-  La tesis depende de la continuidad de la demanda, la diferenciación de la plataforma
-  y su capacidad de operar frente a regulación local cambiante. La cotización observada
-  es inferior al consenso de objetivos aportado, pero esta diferencia no constituye
-  por sí misma una valoración independiente. La conclusión es de calidad empresarial
-  potencialmente alta y valoración no concluyente; conviene mantener abiertas preguntas
-  sobre tendencia operativa, regulación, asignación de capital y supuestos incorporados
-  en el precio.
+  triggered_at: '2026-12-31T15:45:37.293918-03:00'
+resumen_ejecutivo: Airbnb presenta un modelo de marketplace potencialmente escalable
+  y los datos aportados registran generación de FCF y margen operativo positivos en
+  el TTM finalizado el 2026-09-30. Sin embargo, la evidencia es limitada para juzgar
+  la calidad a través del ciclo, la evolución del negocio, la deuda y el valor intrínseco.
+  La cotización de USD 176,82 queda por debajo del consenso observado de USD 208,25,
+  pero esa referencia no es una valoración independiente. La conclusión es de calidad
+  potencial a precio no demostrado como barato; el posible error de mercado sigue
+  siendo incierto. Las restricciones regulatorias locales, la confianza de huéspedes
+  y anfitriones y la competencia son riesgos relevantes que requieren investigación
+  primaria adicional.
 risk_flags: []
 scenario_analysis:
-  as_of_date: '2026-12-02'
+  as_of_date: '2026-12-31'
   currency: USD
-  horizon_date: '2027-12-02'
+  horizon_date: '2027-12-31'
   scenarios:
   - falsifiers:
-    - Evidencia financiera futura comparable que muestre crecimiento y generación
-      de caja superiores a lo que justificaría el límite inferior.
-    - Una mejora verificable de perspectivas operativas o regulatorias acompañada
-      de una revisión sostenida de estimaciones.
+    - Resultados publicados que demuestren crecimiento sostenido de actividad y caja
+      junto con métricas de reservas y conversión favorables.
+    - Evidencia verificable de mejora de demanda, regulación favorable en mercados
+      relevantes o mayor rentabilidad que haga inadecuada la ancla baja.
+    - Revisión de las referencias de analistas o datos de mercado con fecha posterior
+      que cambie el rango disponible.
     id: BEAR
     key_assumptions:
-    - El mercado continúa asignando a la acción una referencia cercana al límite inferior
-      observado de analistas.
-    - La demanda o la disponibilidad de oferta no justifican una valoración próxima
-      a la media o al límite superior del rango.
-    - No se presupone una crisis de solvencia ni un evento corporativo no documentado.
-    rationale: Caso bajista anclado en el límite inferior del rango de objetivos de
-      analistas observado. Representa un escenario de menor valoración relativa si
-      demanda, regulación o competencia evolucionan desfavorablemente. No es una valoración
-      independiente; se utiliza el límite observado porque la evidencia no sustenta
-      un precio objetivo externo al rango.
+    - Las referencias de precio de analistas de la fecha indicada siguen siendo utilizables
+      como ancla comparativa al horizonte convencional de 365 días.
+    - La falta de evidencia de crecimiento operativo sostenido, junto con riesgos
+      de regulación, competencia o demanda, impide justificar una referencia superior
+      dentro del rango observado.
+    - No se extrapolan los resultados TTM como si fueran pronósticos.
+    rationale: Se usa como ancla el límite bajo observado del rango de objetivos de
+      analistas; no es una valoración independiente ni una estimación del valor intrínseco.
+      Representa el caso adverso dentro de las referencias de precio suministradas,
+      sin afirmar que el mercado necesariamente alcanzará ese nivel.
     sources:
-    - as_of_date: '2026-12-02'
+    - as_of_date: '2026-12-31'
       name: stockanalysis
       url: https://stockanalysis.com/stocks/abnb/forecast/
-    - as_of_date: '2026-12-01'
-      name: yfinance
-      url: https://finance.yahoo.com/quote/ABNB/
     target_price: 164
   - falsifiers:
-    - Contracción persistente de la actividad o deterioro verificable de márgenes
+    - Desaceleración material de la actividad o deterioro persistente de márgenes
       y generación de caja.
-    - Restricciones regulatorias materiales que reduzcan de forma sostenida la oferta
-      disponible.
-    - Evidencia de pérdida significativa de competitividad, retención o confianza
-      de usuarios.
+    - Restricciones regulatorias, incidentes de confianza o pérdida de oferta que
+      perjudiquen materialmente la actividad.
+    - Revisión de las referencias de analistas o datos de mercado con fecha posterior
+      que cambie el rango disponible.
     id: BULL
     key_assumptions:
-    - La demanda de viajes y la disponibilidad de anfitriones sostienen el crecimiento
-      de la plataforma.
-    - La generación de caja y los márgenes reportados se mantienen o mejoran en periodos
-      futuros comparables.
-    - No aparece un cambio regulatorio adverso material en mercados clave.
-    rationale: Caso alcista anclado en el límite superior del rango de objetivos de
-      analistas observado. Requiere que los resultados y las perspectivas justifiquen
-      una referencia más favorable. No se extrapola por encima del máximo observado
-      ni se presenta el objetivo como valoración independiente.
+    - Las referencias de precio de analistas de la fecha indicada siguen siendo utilizables
+      como ancla comparativa al horizonte convencional de 365 días.
+    - El caso favorable requeriría que el crecimiento rentable y la generación de
+      caja se sostengan y que la confianza y la oferta del marketplace se mantengan,
+      condiciones no demostradas por completo en la evidencia aportada.
+    - No se atribuye un valor cuantificado a experiencias, servicios integrados o
+      IA, pues no se aportan datos de adopción ni impacto.
+    rationale: Se usa como ancla el límite alto observado del rango de objetivos de
+      analistas. No es una valoración independiente ni una promesa de rendimiento.
+      La evidencia disponible no permite justificar un objetivo por encima de ese
+      límite ni cuantificar los supuestos necesarios para alcanzarlo.
     sources:
-    - as_of_date: '2026-12-02'
+    - as_of_date: '2026-12-31'
       name: stockanalysis
       url: https://stockanalysis.com/stocks/abnb/forecast/
-    - as_of_date: '2026-12-01'
-      name: yfinance
-      url: https://finance.yahoo.com/quote/ABNB/
     target_price: 245
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 67
+score_general: 66
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-12-02T05:43:13.430405-03:00'
+  calculado_at: '2026-12-31T15:45:12.646747-03:00'
   fuentes:
-    stockanalysis: 207.18
-    yfinance: 207.1841
-  mediana: 207.18
+    stockanalysis: 208.25
+    yfinance: 208.2545
+  mediana: 208.25
   n_fuentes: 2
-  promedio: 207.18
+  promedio: 208.25
   source_references:
-  - as_of_date: '2026-12-02'
+  - as_of_date: '2026-12-31'
     name: stockanalysis
-    observed_at: '2026-12-02T05:43:13.430405-03:00'
-    observed_date: '2026-12-02'
-    target_price: 207.18
+    observed_at: '2026-12-31T15:45:12.646747-03:00'
+    observed_date: '2026-12-31'
+    target_price: 208.25
     url: https://stockanalysis.com/stocks/abnb/forecast/
-  - as_of_date: '2026-12-02'
+  - as_of_date: '2026-12-31'
     name: yfinance
-    observed_at: '2026-12-02T05:43:13.430405-03:00'
-    observed_date: '2026-12-02'
-    target_price: 207.1841
+    observed_at: '2026-12-31T15:45:12.646747-03:00'
+    observed_date: '2026-12-31'
+    target_price: 208.2545
     url: https://finance.yahoo.com/quote/ABNB/
   target_high: 245.0
   target_low: 164.0
-tesis_inversion: La tesis favorable se basa en que un marketplace global de alojamientos
-  puede sostener una propuesta útil para anfitriones y viajeros y convertir escala
-  en generación de caja. La evidencia financiera proporcionada es positiva, pero limitada
-  a observaciones seleccionadas y no verifica por sí sola la persistencia del crecimiento.
-  A 184,54 USD la cotización está por debajo del consenso observado de 207,18 USD,
-  aunque dentro del rango de 164 a 245 USD; esto apoya una lectura de valoración razonable,
-  no una conclusión robusta de infravaloración. La tesis se debilitaría si regulación,
-  competencia o demanda redujeran estructuralmente la oferta disponible, el crecimiento
-  o la confianza.
+tesis_inversion: La tesis favorable depende de que el marketplace conserve confianza
+  y densidad de oferta, mantenga crecimiento rentable y convierta mejoras de producto
+  en más reservas o mejor eficiencia. La caja y el margen operativo observados son
+  señales favorables, pero no bastan para probar crecimiento sostenible ni valor intrínseco.
+  El precio está por debajo del consenso observado, aunque los objetivos de analistas
+  no sustituyen una valoración independiente. Sin evidencia adicional sobre métricas
+  operativas, balance, regulación y múltiplos comparables, la tesis es de calidad
+  potencial con valoración no demostrada como atractiva; el error de mercado permanece
+  incierto.
 ticker: ABNB
 version: '3.0'
