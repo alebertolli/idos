@@ -1,169 +1,191 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El backlog se mantiene por debajo de 10,500 unidades al 31‑12‑2027.
+  - condition: Los ingresos comparables de servicios y repuestos de 2027 crecen menos
+      del 5% frente a 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Una caída del tráfico aéreo superior al 20% respecto a 2026 persiste
-      durante todo 2027.
+  - condition: GE Aerospace informa una contracción de esos ingresos en 2027.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El backlog se mantiene por debajo de 10,500 unidades al 31‑12‑2027.
-  - Una caída del tráfico aéreo superior al 20% respecto a 2026 persiste durante todo
-    2027.
-  horizon: corto
+  - Los ingresos comparables de servicios y repuestos de 2027 crecen menos del 5%
+    frente a 2026.
+  - GE Aerospace informa una contracción de esos ingresos en 2027.
+  horizon: medio
   id: H1-OPP-MULTIBAGGERS-GE-0001
   opportunity_id: OPP-MULTIBAGGERS-GE-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-31'
-    expected: 12300.0
+    deadline: '2028-03-31'
+    expected: 5.0
     met: null
-    metric: backlog_unidades
-    prediction: El backlog total de motores comerciales alcanzará 12,300 unidades
-      para la fecha objetivo.
-    unit: unidades
+    metric: Crecimiento comparable de ingresos de servicios y repuestos
+    prediction: En los resultados del ejercicio 2027, publicados a más tardar el 2028-03-31,
+      los ingresos de servicios y repuestos aumentarán al menos un 5% frente al ejercicio
+      2026, usando una base comparable y excluyendo efectos cambiarios si la empresa
+      los informa.
+    unit: porcentaje interanual mínimo
   priority: critical
   probability: 0.5
-  rationale: La recuperación sostenida del tráfico aéreo post‑pandemia, combinada
-    con la ventaja tecnológica de los motores GEnx y LEAP, está impulsando la demanda
-    de repuestos y nuevas entregas. Además, los recientes acuerdos de mantenimiento
-    a largo plazo con grandes aerolíneas aumentan la visibilidad de pedidos futuros.
-  review_trigger: Si el backlog se sitúa bajo 10,500 unidades al 30‑06‑2027, la hipótesis
-    se descartará.
+  rationale: La tesis identifica los servicios MRO y la venta de repuestos como mecanismos
+    potenciales de crecimiento. Una base instalada de motores puede generar demanda
+    recurrente de mantenimiento, pero el paquete no aporta datos para cuantificar
+    su durabilidad ni su evolución reciente; por tanto, esta hipótesis debe contrastarse
+    con los resultados publicados.
+  review_trigger: Dejar de creerla si los resultados de 2027 muestran crecimiento
+    comparable inferior al 5%, o si antes del 2028-03-31 GE Aerospace comunica una
+    reducción material de la demanda de servicios o repuestos que haga improbable
+    alcanzar ese umbral.
   secondary_hypotheses: []
-  statement: El backlog de motores comerciales de GE Aerospace crecerá al menos un
-    15% respecto al nivel de 2026-12-02.
+  statement: Los ingresos de servicios y repuestos de GE Aerospace crecerán en 2027,
+    apoyados por la demanda de mantenimiento de la flota instalada.
   status: ACTIVE
   ticker: GE
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El margen EBITDA ajustado reportado para FY2028 sea inferior al 16%.
+  - condition: El FCF de 2027 es inferior al de 2026 o crece menos del 5%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Incrementos de costos de materias primas superiores al 10% anual que
-      no sean compensados por precios de venta.
+  - condition: La razón FCF/ingresos cae más de 2 puntos porcentuales frente a 2026.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen EBITDA ajustado reportado para FY2028 sea inferior al 16%.
-  - Incrementos de costos de materias primas superiores al 10% anual que no sean compensados
-    por precios de venta.
+  - El FCF de 2027 es inferior al de 2026 o crece menos del 5%.
+  - La razón FCF/ingresos cae más de 2 puntos porcentuales frente a 2026.
   horizon: medio
   id: H2-OPP-MULTIBAGGERS-GE-0001
   opportunity_id: OPP-MULTIBAGGERS-GE-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-06-30'
-    expected: 18.5
+    deadline: '2028-03-31'
+    expected: 5.0
     met: null
-    metric: margen_EBITDA_ajustado
-    prediction: El EBITDA ajustado alcanzará un margen del 18.5% en el reporte FY2028.
-    unit: porcentaje
-  priority: important
+    metric: Crecimiento interanual del FCF
+    prediction: El FCF reportado para 2027 será al menos un 5% superior al de 2026
+      y la razón FCF/ingresos de 2027 no quedará más de 2 puntos porcentuales por
+      debajo de la de 2026, con definiciones comparables.
+    unit: porcentaje mínimo
+  priority: critical
   probability: 0.5
-  rationale: La mejora en la eficiencia de producción, la reducción de costos de materiales
-    gracias a acuerdos de suministro a largo plazo y la mayor participación de motores
-    de alta rentabilidad (LEAP‑1A/1B) impulsarán la rentabilidad operativa.
-  review_trigger: Si el margen EBITDA ajustado reportado al 30‑06‑2028 es menor al
-    16%, la hipótesis se invalidará.
+  rationale: La tesis señala que se han observado ingresos y FCF crecientes y plantea
+    que servicios y repuestos pueden sostener el crecimiento. Sin datos cuantitativos
+    sobre reinversión, capital circulante o conversión de caja, la continuidad de
+    esa generación debe verificarse directamente en los resultados futuros.
+  review_trigger: Dejar de creerla si los resultados de 2027 incumplen cualquiera
+    de los dos umbrales, o si antes de su publicación GE Aerospace revisa a la baja
+    su perspectiva de FCF de forma que haga improbable cumplirlos.
   secondary_hypotheses:
   - H1-OPP-MULTIBAGGERS-GE-0001
-  statement: El margen EBITDA ajustado de GE Aerospace superará el 18% al cierre del
-    ejercicio fiscal 2028.
+  statement: GE Aerospace incrementará su flujo de caja libre en 2027 sin que el crecimiento
+    de ingresos se traduzca en un deterioro significativo de la conversión de caja.
   status: ACTIVE
   ticker: GE
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El P/E se mantiene igual o superior a 14 al 31‑12‑2028.
+  - condition: El margen operativo ajustado de 2027 cae más de 1 punto porcentual
+      frente a 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Una caída del precio de la acción superior al 30% respecto a 2026‑12‑02
-      sin compensación en ganancias.
+  - condition: La empresa no proporciona cifras comparables suficientes para verificar
+      el margen; en ese caso, la hipótesis queda sin confirmar.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El P/E se mantiene igual o superior a 14 al 31‑12‑2028.
-  - Una caída del precio de la acción superior al 30% respecto a 2026‑12‑02 sin compensación
-    en ganancias.
-  horizon: largo
+  - El margen operativo ajustado de 2027 cae más de 1 punto porcentual frente a 2026.
+  - La empresa no proporciona cifras comparables suficientes para verificar el margen;
+    en ese caso, la hipótesis queda sin confirmar.
+  horizon: medio
   id: H3-OPP-MULTIBAGGERS-GE-0001
   opportunity_id: OPP-MULTIBAGGERS-GE-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-12-31'
-    expected: 11.8
+    deadline: '2028-03-31'
+    expected: -1.0
     met: null
-    metric: ratio_PE
-    prediction: El P/E de GE Aerospace será 11.8 al cierre del 2028‑12‑31.
-    unit: ratio
+    metric: Variación interanual del margen operativo ajustado
+    prediction: En 2027, el margen operativo ajustado de GE Aerospace será como mínimo
+      igual al de 2026 menos 1 punto porcentual, siempre que ambas cifras se presenten
+      con una definición comparable.
+    unit: puntos porcentuales como caída máxima
   priority: important
   probability: 0.5
-  rationale: El crecimiento de ingresos y EBITDA proyectado, junto con una revaluación
-    del riesgo de la división aeroespacial, impulsará el precio de la acción mientras
-    que las ganancias aumentarán, reduciendo el múltiplo P/E. Además, la percepción
-    de margen de seguridad en la valoración actual (P/E ~15) sugiere una corrección
-    al alza del precio.
-  review_trigger: Si el P/E está por encima de 14 al 31‑12‑2028, la hipótesis se descartará.
+  rationale: La tesis atribuye potencial de crecimiento a servicios y repuestos, pero
+    no incluye evidencia sobre rentabilidad, costes operativos ni presión competitiva.
+    Si el crecimiento exige descuentos, costes de garantía elevados o inversiones
+    de soporte crecientes, podría no traducirse en una operación económicamente sostenible.
+  review_trigger: Dejar de creerla si los resultados de 2027 muestran una caída del
+    margen superior a 1 punto porcentual, o si antes del 2028-03-31 la empresa atribuye
+    una compresión estructural del margen a competencia, costes de garantía o costes
+    de servicio.
   secondary_hypotheses:
+  - H1-OPP-MULTIBAGGERS-GE-0001
   - H2-OPP-MULTIBAGGERS-GE-0001
-  statement: El ratio precio/ganancias (P/E) de GE Aerospace caerá por debajo de 12
-    antes del 31‑12‑2028.
+  statement: El crecimiento de servicios y repuestos se sostendrá sin una caída marcada
+    del margen operativo de GE Aerospace.
   status: ACTIVE
   ticker: GE
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: No se anuncia ningún contrato nuevo de motores de nueva generación
-      en la región antes de la fecha objetivo.
+  - condition: La rentabilidad total acumulada de GE Aerospace no supera a la del
+      S&P 500 en al menos 5 puntos porcentuales al 2028-12-31.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Los contratos anunciados son menores a 100 motores cada uno.
+  - condition: La comparación no puede reproducirse con precios de cierre y datos
+      de dividendos verificables.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - No se anuncia ningún contrato nuevo de motores de nueva generación en la región
-    antes de la fecha objetivo.
-  - Los contratos anunciados son menores a 100 motores cada uno.
-  horizon: corto
+  - La rentabilidad total acumulada de GE Aerospace no supera a la del S&P 500 en
+    al menos 5 puntos porcentuales al 2028-12-31.
+  - La comparación no puede reproducirse con precios de cierre y datos de dividendos
+    verificables.
+  horizon: largo
   id: H4-OPP-MULTIBAGGERS-GE-0001
   opportunity_id: OPP-MULTIBAGGERS-GE-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-09-30'
-    expected: 2.0
+    deadline: '2028-12-31'
+    expected: 5.0
     met: null
-    metric: numero_contratos_nuevos
-    prediction: Se anunciarán públicamente dos acuerdos firmes de suministro de al
-      menos 200 motores cada uno antes del 2027‑09‑30.
-    unit: contratos
-  priority: critical
+    metric: Rentabilidad total acumulada relativa al S&P 500
+    prediction: Entre el cierre del 2026-12-31 y el cierre del 2028-12-31, la rentabilidad
+      total de GE Aerospace, incluidos dividendos reinvertidos, superará en al menos
+      5 puntos porcentuales la del S&P 500, usando precios de cierre y el mismo tratamiento
+      de dividendos.
+    unit: puntos porcentuales de exceso mínimo
+  priority: informational
   probability: 0.5
-  rationale: El crecimiento del tráfico aéreo en la región Asia‑Pacífico y la necesidad
-    de renovar flotas con motores más eficientes crean una oportunidad para que GE
-    Aerospace capitalice su liderazgo tecnológico. Las negociaciones en curso con
-    airlines como Singapore Airlines y Cathay Pacific ya están avanzadas.
-  review_trigger: Si al 30‑09‑2027 no se ha comunicado ningún contrato de la magnitud
-    descrita, la hipótesis será rechazada.
+  rationale: La tesis plantea crecimiento de ingresos y FCF, pero el paquete no aporta
+    valoración, expectativas incorporadas en el precio ni evidencia de que el mercado
+    esté infravalorando esos motores. Esta hipótesis permite comprobar si la evolución
+    fundamental se traduce en un resultado de mercado superior, sin asumir que la
+    valoración actual sea atractiva.
+  review_trigger: Dejar de creerla al cierre del 2028-12-31 si la rentabilidad total
+    relativa frente al S&P 500 es inferior a 5 puntos porcentuales; antes de esa fecha,
+    revisar la hipótesis si una caída prolongada de las perspectivas de FCF o del
+    negocio de servicios invalida las hipótesis H1 o H2.
   secondary_hypotheses:
   - H1-OPP-MULTIBAGGERS-GE-0001
-  statement: GE Aerospace firmará al menos dos contratos de suministro de motores
-    de nueva generación con aerolíneas de Asia‑Pacífico antes del 30‑09‑2027.
+  - H2-OPP-MULTIBAGGERS-GE-0001
+  - H3-OPP-MULTIBAGGERS-GE-0001
+  statement: La rentabilidad total para el accionista de GE Aerospace superará a la
+    del S&P 500 durante los dos años posteriores al corte de análisis.
   status: ACTIVE
   ticker: GE
   version: 1

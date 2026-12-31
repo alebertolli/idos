@@ -1,20 +1,20 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Las ventas de productos del ejercicio fiscal 2027 crecen menos de un
-      3% interanual.
+  - condition: Los ingresos TTM reportados para el período terminado el 2027-12-31
+      son inferiores a 30.000 millones USD.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Las ventas de productos disminuyen interanualmente en dos trimestres
-      consecutivos de 2027.
+  - condition: La empresa reporta una caída interanual de ingresos superior al 5%
+      para ese período.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Las ventas de productos del ejercicio fiscal 2027 crecen menos de un 3% interanual.
-  - Las ventas de productos disminuyen interanualmente en dos trimestres consecutivos
-    de 2027.
+  - Los ingresos TTM reportados para el período terminado el 2027-12-31 son inferiores
+    a 30.000 millones USD.
+  - La empresa reporta una caída interanual de ingresos superior al 5% para ese período.
   horizon: medio
   id: H1-OPP-MB-GILD
   opportunity_id: OPP-MB-GILD
@@ -22,45 +22,43 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-03-31'
-    expected: 3.0
+    expected: 31000.0
     met: null
-    metric: Crecimiento interanual de ventas de productos en el ejercicio fiscal 2027
-    prediction: En el ejercicio fiscal 2027, las ventas de productos aumentarán al
-      menos un 3% interanual en términos reportados, según los estados financieros
-      anuales de la compañía.
-    unit: porcentaje mínimo
+    metric: Ingresos TTM
+    prediction: Los ingresos TTM reportados para el período terminado el 2027-12-31
+      serán iguales o superiores a 31.000 millones USD, aproximadamente el nivel de
+      referencia disponible.
+    unit: millones USD
   priority: critical
   probability: 0.5
-  rationale: Los datos aportados indican que los ingresos TTM superan los de ciertos
-    períodos fiscales anteriores, pero no identifican los productos que impulsan esa
-    tendencia ni permiten separar crecimiento orgánico, precios y otros efectos. La
-    hipótesis plantea que la expansión comercial continuará, sujeta a validación mediante
-    resultados desglosados por producto.
-  review_trigger: Dejar de creerla si los resultados anuales de 2027 muestran crecimiento
-    de ventas de productos inferior al 3%, o antes si la compañía revisa a la baja
-    su previsión anual por deterioro de demanda o pérdida de exclusividad.
+  rationale: La base de ingresos TTM de 30.988 millones USD muestra escala comercial,
+    pero la información disponible no permite atribuirla a productos concretos ni
+    confirmar crecimiento clínico o comercial. La hipótesis plantea resiliencia, no
+    presupone qué productos la impulsarían.
+  review_trigger: Dejar de creerla si los resultados publicados para el período terminado
+    el 2027-12-31 muestran ingresos inferiores a 30.000 millones USD o una caída interanual
+    superior al 5%.
   secondary_hypotheses: []
-  statement: El crecimiento de ventas de productos de Gilead se mantendrá positivo
-    en el ejercicio fiscal 2027, señal de que el negocio biofarmacéutico puede sostener
-    crecimiento comercial.
+  statement: Los ingresos de Gilead se mantendrán estables o crecerán modestamente
+    durante los próximos doce meses, en vez de contraerse de forma material.
   status: ACTIVE
   ticker: GILD
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El FCF anual de 2027 es inferior a 8.000 millones de dólares.
+  - condition: El flujo de caja libre TTM al 2027-12-31 es cero o negativo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El flujo de caja operativo menos inversiones de capital resulta negativo
-      en dos trimestres consecutivos de 2027.
+  - condition: Los estados financieros publicados muestran flujo de caja operativo
+      inferior a las inversiones de capital durante ese período.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El FCF anual de 2027 es inferior a 8.000 millones de dólares.
-  - El flujo de caja operativo menos inversiones de capital resulta negativo en dos
-    trimestres consecutivos de 2027.
+  - El flujo de caja libre TTM al 2027-12-31 es cero o negativo.
+  - Los estados financieros publicados muestran flujo de caja operativo inferior a
+    las inversiones de capital durante ese período.
   horizon: medio
   id: H2-OPP-MB-GILD
   opportunity_id: OPP-MB-GILD
@@ -68,123 +66,120 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-03-31'
-    expected: 8000.0
+    expected: 0.0
     met: null
-    metric: Flujo de caja libre del ejercicio fiscal 2027
-    prediction: El flujo de caja libre del ejercicio fiscal 2027 será de al menos
-      8.000 millones de dólares, calculado como flujo de caja operativo menos inversiones
-      de capital.
-    unit: millones de dólares, mínimo
+    metric: Flujo de caja libre TTM
+    prediction: El flujo de caja libre acumulado en los doce meses terminados el 2027-12-31
+      será superior a cero.
+    unit: millones USD, estrictamente superior a cero
   priority: critical
   probability: 0.5
-  rationale: La información aportada señala que el FCF TTM supera el de ciertos períodos
-    fiscales anteriores, mientras que la utilidad neta TTM es negativa. Esa divergencia
-    hace importante comprobar si la generación de caja se sostiene y no depende de
-    factores transitorios. No se dispone de datos suficientes para inferir retornos
-    sobre el capital.
-  review_trigger: Dejar de creerla si el informe anual de 2027 reporta FCF inferior
-    a 8.000 millones de dólares, o si durante 2027 la compañía reduce sustancialmente
-    su previsión de flujo de caja por debilidad operativa.
-  secondary_hypotheses:
-  - H1-OPP-MB-GILD
-  statement: Gilead mantendrá una generación de flujo de caja libre suficiente para
-    financiar reinversión y otras asignaciones de capital, pese a que la utilidad
-    neta TTM indicada es negativa.
+  rationale: La evidencia disponible muestra FCF TTM positivo y un margen bruto TTM
+    de 79,95%, condiciones compatibles con generación de caja. Sin embargo, el ingreso
+    neto TTM negativo de 3.862 millones USD y la ausencia de información sobre sus
+    causas impiden inferir que esa generación de caja se mantendrá o que se traducirá
+    en retornos incrementales sobre el capital.
+  review_trigger: Dejar de creerla cuando los resultados publicados para el período
+    terminado el 2027-12-31 indiquen FCF TTM igual o inferior a cero.
+  secondary_hypotheses: []
+  statement: Gilead conservará una capacidad positiva de generación de flujo de caja
+    libre durante el período de doce meses terminado el 2027-12-31.
   status: ACTIVE
   ticker: GILD
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El promedio ponderado de acciones diluidas de 2027 aumenta más de un
-      0,5% frente a 2026.
+  - condition: El rendimiento total de GILD desde el cierre del 2026-12-31 hasta el
+      cierre del 2027-12-31 iguala o supera el del S&P 500.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía emite acciones o instrumentos convertibles que elevan materialmente
-      las acciones diluidas sin recompras compensatorias.
+  - condition: GILD supera al S&P 500 por más de 5 puntos porcentuales en ese intervalo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El promedio ponderado de acciones diluidas de 2027 aumenta más de un 0,5% frente
-    a 2026.
-  - La compañía emite acciones o instrumentos convertibles que elevan materialmente
-    las acciones diluidas sin recompras compensatorias.
+  - El rendimiento total de GILD desde el cierre del 2026-12-31 hasta el cierre del
+    2027-12-31 iguala o supera el del S&P 500.
+  - GILD supera al S&P 500 por más de 5 puntos porcentuales en ese intervalo.
   horizon: medio
   id: H3-OPP-MB-GILD
   opportunity_id: OPP-MB-GILD
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 0.5
+    deadline: '2027-12-31'
+    expected: -5.0
     met: null
-    metric: Variación interanual del promedio ponderado de acciones diluidas en 2027
-    prediction: El promedio ponderado de acciones diluidas del ejercicio fiscal 2027
-      no superará en más de un 0,5% el promedio del ejercicio fiscal 2026.
-    unit: porcentaje máximo
+    metric: Rendimiento total relativo de GILD frente al S&P 500
+    prediction: Entre el cierre del 2026-12-31 y el cierre del 2027-12-31, el rendimiento
+      total de GILD, incluidos dividendos, quedará al menos 5 puntos porcentuales
+      por debajo del rendimiento total del S&P 500.
+    unit: puntos porcentuales o menos
   priority: important
   probability: 0.5
-  rationale: El contexto no incluye datos sobre la trayectoria del número de acciones
-    ni sobre compensación en acciones, recompras o adquisiciones. Si la caja operativa
-    se sostiene, la compañía podría cubrir necesidades de reinversión y asignación
-    de capital sin aumentar materialmente las acciones en circulación; esto debe verificarse
-    en los informes financieros.
-  review_trigger: Dejar de creerla si el informe anual de 2027 muestra un aumento
-    superior al 0,5% en el promedio de acciones diluidas respecto de 2026.
+  rationale: La evidencia disponible acredita ingresos de escala, margen bruto alto
+    y FCF TTM positivo, pero no crecimiento clínico o comercial atribuible ni eficacia
+    de la reinversión; además, el ingreso neto TTM es negativo. Esta combinación podría
+    limitar una reevaluación positiva de la acción frente a un índice amplio, aunque
+    la hipótesis es una predicción de mercado y no una conclusión derivada de datos
+    de valoración disponibles.
+  review_trigger: Abandonar la hipótesis al cierre del 2027-12-31 si GILD iguala o
+    supera el rendimiento total del S&P 500 durante el período, o antes si la empresa
+    publica evidencia verificable de crecimiento comercial atribuible y retornos incrementales
+    sobre capital que invalide la premisa de falta de confirmación.
   secondary_hypotheses:
+  - H1-OPP-MB-GILD
   - H2-OPP-MB-GILD
-  statement: La generación de caja permitirá a Gilead evitar una dilución neta relevante
-    del accionista durante 2027.
+  statement: La acción de Gilead tendrá un rendimiento total inferior al del S&P 500
+    en los doce meses siguientes al corte, si el mercado no obtiene evidencia verificable
+    de crecimiento atribuible a productos o de retornos incrementales sobre el capital.
   status: ACTIVE
   ticker: GILD
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de GILD supera a XLV por menos de 5 puntos porcentuales
-      en el período definido.
+  - condition: El margen bruto TTM reportado o calculado para el período terminado
+      el 2027-12-31 es igual o inferior al 75%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La rentabilidad total de GILD es inferior a la de XLV en el período
-      definido.
+  - condition: La empresa reporta una contracción del margen bruto de al menos 5 puntos
+      porcentuales frente al nivel de referencia de 79,95%.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de GILD supera a XLV por menos de 5 puntos porcentuales
-    en el período definido.
-  - La rentabilidad total de GILD es inferior a la de XLV en el período definido.
+  - El margen bruto TTM reportado o calculado para el período terminado el 2027-12-31
+    es igual o inferior al 75%.
+  - La empresa reporta una contracción del margen bruto de al menos 5 puntos porcentuales
+    frente al nivel de referencia de 79,95%.
   horizon: medio
   id: H4-OPP-MB-GILD
   opportunity_id: OPP-MB-GILD
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-31'
-    expected: 5.0
+    deadline: '2028-03-31'
+    expected: 75.0
     met: null
-    metric: Ventaja de rentabilidad total de GILD frente a XLV
-    prediction: Entre el cierre del 2 de diciembre de 2026 y el 31 de diciembre de
-      2027, la rentabilidad total de GILD, incluidos dividendos, superará en al menos
-      5 puntos porcentuales la rentabilidad total del ETF Health Care Select Sector
-      SPDR (XLV).
-    unit: puntos porcentuales, mínimo
-  priority: informational
+    metric: Margen bruto TTM
+    prediction: El margen bruto calculado sobre ingresos TTM para el período terminado
+      el 2027-12-31 será superior al 75%.
+    unit: porcentaje, estrictamente superior
+  priority: important
   probability: 0.5
-  rationale: La información disponible no identifica qué expectativas de crecimiento,
-    riesgos clínicos o riesgos comerciales están incorporados en la cotización, por
-    lo que no permite afirmar que la acción esté infravalorada. Esta hipótesis formula
-    una comparación futura verificable y no presupone un múltiplo de valoración concreto.
-  review_trigger: Dejar de creerla al cierre del 31 de diciembre de 2027 si GILD no
-    aventaja a XLV en al menos 5 puntos porcentuales; reevaluar antes si un cambio
-    clínico, regulatorio o comercial material altera las perspectivas de la cartera.
+  rationale: El margen bruto TTM disponible es 79,95%, lo que ofrece un colchón de
+    casi cinco puntos porcentuales frente al umbral de la hipótesis. Ese dato no demuestra
+    por sí solo que la mezcla de productos, los precios o los costos futuros sostengan
+    el margen, por lo que la predicción requiere verificación en los resultados posteriores.
+  review_trigger: Dejar de creerla cuando los estados financieros publicados para
+    el período terminado el 2027-12-31 muestren un margen bruto TTM igual o inferior
+    al 75%.
   secondary_hypotheses:
   - H1-OPP-MB-GILD
-  - H2-OPP-MB-GILD
-  statement: La rentabilidad total de Gilead superará a la del sector farmacéutico
-    amplio durante 2027, lo que sería compatible con una mejora de las expectativas
-    del mercado sobre crecimiento rentable y reinversión.
+  statement: El margen bruto TTM de Gilead se mantendrá por encima del 75% hasta el
+    período terminado el 2027-12-31.
   status: ACTIVE
   ticker: GILD
   version: 1

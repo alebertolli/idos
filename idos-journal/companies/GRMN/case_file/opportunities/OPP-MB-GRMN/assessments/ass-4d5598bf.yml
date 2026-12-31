@@ -1,0 +1,39 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Research requerido; perfil multibaggers'
+- 'Market error: No se valida un error de valoración. Los objetivos de analistas sirven
+  como anclas observadas para escenarios, no como estimación intrínseca.'
+- 'Thesis: Garmin presenta crecimiento reciente de ingresos y FCF, margen bruto creciente
+  en los períodos reportados y caja neta positiva según StockAnalysis. La evidencia
+  del paquete no basta para validar el ta'
+generated_at: '2026-12-31T19:48:32.281973-03:00'
+id: ass-4d5598bf
+recommendation: REVIEW
+risks:
+- fuentes:
+  - name: StockAnalysis
+    url: https://stockanalysis.com/stocks/grmn/financials/
+  riesgo: La evidencia no incluye desglose por segmento, geografía, mercado direccionable,
+    penetración, retornos sobre capital ni rentabilidad de la reinversión.
+- fuentes:
+  - name: StockAnalysis
+    url: https://stockanalysis.com/stocks/grmn/financials/
+  - name: StockAnalysis
+    url: https://stockanalysis.com/stocks/GRMN/statistics/
+  riesgo: Los datos disponibles no permiten calcular crecimiento comparable de FCF
+    TTM frente a períodos anuales ni ratios de apalancamiento y dilución con inputs
+    homogéneos.
+- fuentes: []
+  riesgo: El paquete no documenta amenazas competitivas, sustitución tecnológica,
+    concentración de clientes ni capacidad de fijación de precios; la erosión de la
+    ventaja competitiva no puede evaluarse con esta evidencia.
+- fuentes:
+  - name: StockAnalysis
+    url: https://stockanalysis.com/stocks/GRMN/statistics/
+  riesgo: La cobertura de intereses reportada como cero requiere validación antes
+    de interpretarse como una medida económica; el paquete no aporta EBIT e interés
+    con detalle comparable para reconciliarla.
+score: 71
+status: COMPLETED
+version: '3.0'

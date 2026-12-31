@@ -1,112 +1,114 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - El historial de FCF e ingreso neto suministrado muestra variabilidad; no permite
-    establecer por sí solo la causa ni la sostenibilidad.
-  - La deuda consolidada puede no ser directamente interpretable como apalancamiento
-    del negocio industrial porque el paquete identifica GM Financial y no desglosa
-    la deuda por segmento.
-  - StockAnalysis reporta ingresos TTM de 186,952 y margen bruto de 11.44% al 2026-09-30;
-    la URL suministrada para datos financieros es la página de estados financieros.
-  - StockAnalysis reporta FCF TTM de 14,395 e ingreso neto TTM de 3,875, ambos al
-    2026-09-30.
-  - El resumen registra cotización USD 85.96 al 2026-12-01 y objetivos de analistas
-    USD 75–132 observados al 2026-12-02.
+  - La escala de ingresos y el FCF positivo respaldan investigar la capacidad de autofinanciar
+    el negocio, pero no establecen retornos futuros sobre capital.
+  - El rango de analistas permite usar anclas de escenario observadas, pero no determina
+    valor intrínseco ni expectativas incorporadas en la cotización.
+  - 'Snapshot al 2026-12-01: precio USD 85.96, momentum de 12 meses 17.8341% y volatilidad
+    de 90 días 36.908%; fuente y período constan en el paquete.'
+  - 'Ingresos TTM 186,952, FCF TTM 14,395, margen bruto TTM 11.44% y utilidad neta
+    TTM 3,875 al 2026-09-30; fuente: StockAnalysis, financieros de GM.'
+  - 'Consenso de precio objetivo USD 103.33, rango USD 76–132, observado al 2026-12-31;
+    fuentes: StockAnalysis y Yahoo Finance.'
   preguntas_abiertas:
-  - ¿Cuál es el ROIC por segmento y cómo se compara con el costo de capital?
-  - ¿Qué parte del crecimiento, margen y FCF proviene de volumen, precio, mezcla,
-    financiamiento u otros factores?
-  - ¿Cuál es la deuda y liquidez de GM Financial separada de las operaciones automotrices?
-  - ¿Qué mercado direccionable, penetración y ventajas competitivas pueden documentarse
-    con fuentes verificables?
+  - ¿Cuáles son los retornos sobre capital y las necesidades de reinversión por segmento
+    y en qué períodos comparables?
+  - ¿Qué tamaño y penetración tienen los mercados relevantes, y qué datos sustentan
+    una ventaja competitiva o su erosión?
+  - ¿Cuál es el historial de acciones diluidas y cómo se separa la deuda de GM Financial
+    de la deuda operativa?
 catalizadores_previos: &id001
 - descripcion: ''
-  generated_at: '2026-11-20T15:04:57.614175-03:00'
+  generated_at: '2026-12-02T10:00:42.551113-03:00'
   horizonte: ''
-  impacto: Potencial de aumento de márgenes y cuota de mercado.
+  impacto: ''
   nivel_confianza: ''
   opp_id: OPP-MB-GM
   probabilidad_anterior: null
 - descripcion: ''
-  generated_at: '2026-11-20T15:04:57.614175-03:00'
+  generated_at: '2026-12-02T10:00:42.551113-03:00'
   horizonte: ''
-  impacto: Reducción de pérdidas crediticias y generación de ingresos netos.
+  impacto: ''
   nivel_confianza: ''
   opp_id: OPP-MB-GM
   probabilidad_anterior: null
 - descripcion: ''
-  generated_at: '2026-11-20T15:04:57.614175-03:00'
+  generated_at: '2026-12-02T10:00:42.551113-03:00'
   horizonte: ''
-  impacto: Incremento del gross margin.
+  impacto: ''
   nivel_confianza: ''
   opp_id: OPP-MB-GM
   probabilidad_anterior: null
 - descripcion: ''
-  generated_at: '2026-11-20T15:04:57.614175-03:00'
+  generated_at: '2026-12-02T10:00:42.551113-03:00'
   horizonte: ''
-  impacto: Apoyo a la demanda de modelos eléctricos.
+  impacto: ''
   nivel_confianza: ''
   opp_id: OPP-MB-GM
   probabilidad_anterior: null
 clasificacion_oportunidad:
-  categoria: Investigación requerida
-  justificacion: El paquete asigna a GM el perfil MULTIBAGGERS y un score de descubrimiento
-    de 70.01; esa señal de mercado no demuestra por sí sola crecimiento estructural
-    ni retornos sobre capital.
+  categoria: Investigación fundamental requerida
+  justificacion: El paquete registra una señal de mercado de 70.01 y cobertura completa
+    de sus tres métricas críticas, pero no proporciona evidencia suficiente para validar
+    una valoración intrínseca o varios ratios de capital y dilución.
 comparativa_catalizadores: []
 dominio_business_quality:
-  analisis: GM diseña, fabrica y vende vehículos y repuestos y opera en tres segmentos
-    descritos en el resumen financiero. No se incluyen datos verificables sobre mercado
-    direccionable, penetración, cuota, moat, retención, retornos sobre capital o reinversión;
-    por ello no puede concluirse que su escala se traduzca en ventaja sostenible.
-  rating: Evidencia insuficiente para una calificación concluyente
+  analisis: El resumen describe un fabricante global de vehículos y autopartes con
+    segmentos GM North America, GM International y GM Financial. La evidencia financiera
+    muestra escala de ingresos y FCF positivo, pero no permite calcular retornos sobre
+    capital ni atribuir rentabilidad, reinversión, moat o erosión competitiva a cada
+    segmento.
+  rating: Mixto; evidencia incompleta
 dominio_catalizadores:
-- catalizador: Persistencia del FCF positivo.
-  evidencia: StockAnalysis reporta FCF de 14,395 TTM al 2026-09-30; no se suministra
-    guía corporativa que permita anticipar su continuidad.
-- catalizador: Evolución de márgenes.
-  evidencia: Margen bruto TTM de 11.44% al 2026-09-30 frente a 10.72% en FY 2025;
-    el paquete no establece qué explica la variación.
-- catalizador: Desempeño de GM Financial y de los segmentos automotrices.
-  evidencia: El resumen identifica GM North America, GM International y GM Financial,
-    pero no incluye resultados desglosados por segmento.
-- catalizador: Actualización de expectativas de mercado.
-  evidencia: El consenso observado el 2026-12-02 tiene rango de USD 75–132; el paquete
-    no aporta revisiones históricas ni fechas de eventos corporativos.
+- fuente: https://finance.yahoo.com/quote/GM/history/
+  hecho: La cotización registró momentum de 12 meses de 17.8341% y volatilidad de
+    90 días de 36.908%, según el snapshot al 2026-12-01.
+  implicacion: Son señales de mercado observadas, no catalizadores fundamentales identificados.
+- fuente: https://stockanalysis.com/stocks/gm/financials/
+  hecho: El FCF reportado fue positivo, 14,395 TTM al 2026-09-30.
+  implicacion: La persistencia de caja positiva sería un hito relevante para verificar,
+    pero el paquete no presenta guía futura.
 dominio_esg_supply_chain: {}
 dominio_financial_health: {}
 dominio_growth: {}
 dominio_management: {}
 dominio_riesgos:
-- evidencia: El paquete clasifica a GM en Consumer Cyclical; no proporciona una serie
-    de unidades, precios o demanda para cuantificar la sensibilidad.
-  riesgo: Sensibilidad cíclica de la demanda y de los resultados automotrices.
-- evidencia: 'FCF reportado: 9,299 en FY 2024, 17,564 en FY 2025 y 14,395 TTM al 2026-09-30;
-    ingreso neto TTM: 3,875, según StockAnalysis.'
-  riesgo: Variabilidad de caja y beneficios.
-- evidencia: La serie reporta net_cash de -102,903 al 2026-09-30 y EBITDA TTM de 18,820;
-    el paquete no separa deuda industrial de deuda de GM Financial.
-  riesgo: Apalancamiento consolidado potencialmente difícil de interpretar.
-- evidencia: No se aportan ROIC, costo de capital, inversión por segmento ni retornos
-    de proyectos o productos.
-  riesgo: Evidencia insuficiente sobre retornos incrementales de reinversión.
+- fuente: https://stockanalysis.com/stocks/gm/financials/
+  hecho: El FCF reportado pasó de 17,564 en FY 2025 a 14,395 TTM al 2026-09-30; esos
+    períodos no son equivalentes y no prueban por sí solos una caída anual comparable.
+  implicacion: La conversión de caja futura requiere seguimiento de períodos comparables
+    y de las necesidades de inversión.
+- fuente: https://stockanalysis.com/stocks/gm/financials/
+  hecho: El historial reporta margen bruto de 11.44% TTM al 2026-09-30 y 10.72% en
+    FY 2025, frente a 12.35% en FY 2024.
+  implicacion: La variación observada deja abierta la sostenibilidad de márgenes;
+    el paquete no desglosa causas ni resultados por segmento.
+- fuente: https://stockanalysis.com/stocks/gm/financials/
+  hecho: La deuda total reportada fue 130,708 al 2026-09-30 y el efectivo e inversiones
+    27,805 en el mismo corte.
+  implicacion: No se debe equiparar la deuda consolidada de una compañía con GM Financial
+    a deuda operativa neta sin desglose y definición compatibles.
+- fuente: https://stockanalysis.com/stocks/GM/statistics/
+  hecho: El paquete no contiene historial de acciones diluidas ni métricas de mercado
+    direccionable o penetración.
+  implicacion: No es posible evaluar con estos datos la dilución histórica ni cuantificar
+    el espacio de crecimiento.
 error_mercado:
-  catalizador_cambio: Una mejora sostenida y verificable en ingresos, FCF y márgenes
-    podría cambiar la lectura; el paquete no aporta un calendario de catalizadores
-    corporativos.
-  conclusion_error_valoracion: 'No validado: el rango de analistas es una referencia
-    observada, no una estimación de valor intrínseco, y la evidencia disponible no
-    establece un error de valoración.'
-  consenso_actual: A 2026-12-02, el consenso de precio objetivo reportado es USD 101.38,
-    con rango USD 75–132; la cotización observada es USD 85.96 al 2026-12-01.
-  hipotesis_contraria: La cotización puede reflejar riesgos cíclicos y de ejecución;
-    los datos disponibles no permiten establecer que el mercado los esté sobrestimando
-    o subestimando.
-  razonamiento: El momentum de precio a 12 meses fue 17.8341% y la volatilidad a 90
-    días 36.908% al 2026-12-01 (yfinance, historial de GM). Los datos financieros
-    muestran ingresos TTM de USD 186.952bn y FCF TTM reportado de 14.4bn al 2026-09-30,
-    pero no bastan para atribuir una valoración justa.
-generated_at: '2026-12-02T10:00:42.551113-03:00'
+  catalizador_cambio: La actualización de resultados y de expectativas de analistas
+    podría cambiar la lectura; el paquete no identifica catalizadores corporativos
+    fechados.
+  conclusion_error_valoracion: No validado. El consenso y la cotización son referencias
+    observadas, no una estimación propia de valor intrínseco.
+  consenso_actual: La cotización observada fue USD 85.96 al 2026-12-01; el consenso
+    de precio objetivo fue USD 103.33 al 2026-12-31, con rango de USD 76 a USD 132.
+  hipotesis_contraria: 'La evidencia disponible no permite determinar si el mercado
+    subestima o sobreestima el negocio: faltan expectativas operativas comparables,
+    detalle de segmentos y una valoración sustentada en inputs financieros completos.'
+  razonamiento: Los ingresos TTM al 2026-09-30 fueron USD 186,952 millones y el FCF
+    TTM USD 14,395 millones según StockAnalysis; estas cifras por sí solas no establecen
+    qué expectativas están incorporadas en el precio.
+generated_at: '2026-12-31T19:45:19.728701-03:00'
 integridad_tesis: {}
 opinion_valoracion: ''
 opp_id: OPP-MB-GM
@@ -129,7 +131,7 @@ prompt_inputs:
   insider_ownership: 0
   name: General Motors Company
   operating_margin: 6.83
-  pe_ratio: 20.26
+  pe_ratio: 21.37
   products: ''
   revenue: 186950000000.0
   revenue_growth: -0.26
@@ -142,56 +144,68 @@ ratios_investigados:
   metric: revenue_cagr_3y_pct
   period_end: '2025-12-31'
   sources:
-  - name: StockAnalysis, estados financieros
+  - name: StockAnalysis
     url: https://stockanalysis.com/stocks/gm/financials/
   status: unavailable
   unit: percent
   value: null
-- formula: FCF growth reportado por la fuente para TTM
-  inputs:
-    fcf_growth_history_TTM: -3.36
-  limitations: Se conserva el valor reportado para TTM; no se recalcula comparando
-    períodos de distinta duración.
+- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
+    a sus inputs de evidencia.
   metric: fcf_growth_pct
-  period_end: '2026-09-30'
+  period_end: '2025-12-31'
   sources:
-  - name: StockAnalysis, estados financieros
+  - name: StockAnalysis
     url: https://stockanalysis.com/stocks/gm/financials/
-  status: reported
+  status: unavailable
   unit: percent
-  value: -3.36
+  value: null
 - limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
     a sus inputs de evidencia.
   metric: fcf_conversion_pct
   period_end: '2026-09-30'
   sources:
-  - name: StockAnalysis, estados financieros
+  - name: StockAnalysis
     url: https://stockanalysis.com/stocks/gm/financials/
   status: unavailable
   unit: percent
   value: null
-- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
-    a sus inputs de evidencia.
+- formula: (total_debt - cash_and_equivalents) / EBITDA
+  inputs:
+    cash_and_investments_history:
+      Current: 27805.0
+      period_end: '2026-09-30'
+      unit: source_reported_amount
+    ebitda:
+      period_end: '2026-09-30'
+      value: 18820000000.0
+    total_debt_history:
+      Current: 130708.0
+      period_end: '2026-09-30'
+      unit: source_reported_amount
+  limitations: No se valida la unidad/escala compatible entre deuda y efectivo reportados
+    como source_reported_amount y EBITDA reportado en dólares; además, el efectivo
+    e inversiones no está identificado como cash_and_equivalents.
   metric: net_debt_ebitda
   period_end: '2026-09-30'
   sources:
-  - name: StockAnalysis, estadísticas financieras
-    url: https://stockanalysis.com/stocks/GM/statistics/
-  - name: StockAnalysis, estados financieros
+  - name: StockAnalysis
     url: https://stockanalysis.com/stocks/gm/financials/
+  - name: StockAnalysis
+    url: https://stockanalysis.com/stocks/GM/statistics/
   status: unavailable
   unit: x
   value: null
 - formula: (diluted_shares_t / diluted_shares_t-1) - 1
   inputs:
-    shares_outstanding: 843550000
-  limitations: El paquete aporta acciones en circulación de un solo período, pero
-    no una observación comparable del período anterior ni historial de acciones diluidas;
-    no puede calcularse dilución interanual.
+    shares_outstanding:
+      period_end: '2026-09-30'
+      value: 843550000.0
+  limitations: Falta el número de acciones diluidas o acciones en circulación de un
+    período comparable anterior; el dato puntual no permite calcular variación interanual.
   metric: dilution_yoy_pct
   period_end: '2026-09-30'
   sources:
-  - name: StockAnalysis, estadísticas financieras
+  - name: StockAnalysis
     url: https://stockanalysis.com/stocks/GM/statistics/
   status: unavailable
   unit: percent
@@ -227,7 +241,7 @@ ratios_investigados:
   unit: percent
   value: null
 research_input_snapshot:
-  analysis_as_of_date: '2026-12-02'
+  analysis_as_of_date: '2026-12-31'
   business_model: General Motors Company designs, builds, and sells trucks, crossovers,
     cars, and automobile parts worldwide. It operates through GM North America, GM
     International, and GM Financial segments. The company markets its vehicles primarily
@@ -251,23 +265,22 @@ research_input_snapshot:
   existing_wiki: '## 1. Visión General de la Compañía
 
 
-    General Motors Company (GM) es un fabricante automotriz global que diseña, produce
-    y vende vehículos y repuestos. Su negocio también incluye financiación automotriz,
-    servicios posventa y suscripciones habilitadas por software. La información corporativa
-    disponible identifica los segmentos GM North America, GM International y GM Financial;
-    no se aportan datos segmentados suficientes para evaluar su contribución financiera.
+    General Motors Company (GM) es un fabricante automotriz global que diseña, fabrica
+    y vende camionetas, crossovers, automóviles, repuestos y accesorios. Su cadena
+    de valor comprende investigación y diseño, adquisición de materias primas, componentes
+    y tecnología, fabricación y ensamblaje, y distribución.
 
 
-    Sus productos incluyen camionetas, crossovers, automóviles, repuestos y accesorios.
-    Atiende a compradores minoristas, empresas, flotas comerciales y compañías de
-    alquiler de vehículos. La cadena de valor abarca diseño e ingeniería, aprovisionamiento,
-    fabricación y ensamblaje, distribución mediante concesionarios y otros canales,
-    financiación y servicios posventa.
+    La compañía atiende a compradores minoristas y a empresas y clientes de flotas
+    comerciales. La información disponible describe tres segmentos en el resumen financiero,
+    pero no identifica sus nombres ni aporta cifras desglosadas por segmento.
 
 
-    La industria es cíclica e intensiva en capital. Está expuesta a cambios en la
-    demanda, precios y costes de materiales, competencia, regulación y transición
-    tecnológica.
+    **Sector y dinámica:** automoción, una industria madura, cíclica e intensiva en
+    capital. GM compite con fabricantes establecidos y nuevos participantes. Entre
+    las compañías relacionadas de la lista sectorial se encuentran [[HMC]] y [[HOG]];
+    los datos disponibles no permiten precisar el posicionamiento de GM frente a cada
+    una.
 
 
     ## 2. Modelo de Negocio y Posición Competitiva
@@ -276,283 +289,302 @@ research_input_snapshot:
     ### Fuentes de ingresos y drivers
 
 
-    Los principales drivers identificados son:
+    - Venta de vehículos —camionetas, crossovers y automóviles—, repuestos y accesorios.
+
+    - La demanda, los precios, la mezcla de productos y el volumen pueden influir
+    en ingresos y márgenes, pero la evidencia suministrada no cuantifica su contribución.
+
+    - El paquete menciona un negocio de financiación asociado a GM, sin aportar información
+    suficiente para describir su tamaño, rentabilidad o estructura.
 
 
-    - Volumen y mezcla de vehículos vendidos.
-
-    - Precios y composición de productos.
-
-    - Venta de repuestos y prestación de servicios posventa.
-
-    - Actividad de financiación automotriz.
-
-    - Desarrollo de servicios y suscripciones habilitados por software.
+    ### Moat y competencia
 
 
-    ### Posición competitiva y moat
+    Los atributos que podrían respaldar una ventaja competitiva son la escala de fabricación,
+    las marcas reconocidas, la red de concesionarios y servicio, la distribución y
+    la capacidad de producción. AOIF caracteriza la amplitud del moat como **estrecha**
+    y la posición competitiva como **líder**, pero no incluye comparaciones cuantitativas
+    que permitan validar esas evaluaciones de forma independiente.
 
 
-    El análisis AOIF clasifica a GM como líder competitivo y su moat como estrecho.
-    Las fuentes potenciales de ventaja son la escala de fabricación, las marcas, la
-    red de concesionarios y servicios, las relaciones con proveedores y la capacidad
-    de financiación.
-
-
-    La durabilidad de estas ventajas está limitada por la intensidad de capital, la
-    ciclicidad, la competencia en precio y producto, y la incertidumbre sobre la transición
-    a vehículos eléctricos, software y nuevas arquitecturas. No se aportan comparaciones
-    cuantitativas con competidores.
+    La competencia de fabricantes tradicionales y nuevos participantes puede presionar
+    precios y márgenes. [[HMC]] es una compañía relacionada de la industria en el
+    universo proporcionado; no se dispone de evidencia comparativa específica entre
+    ambas.
 
 
     ## 3. Perfil Financiero
 
 
-    Las métricas siguientes son las reportadas en los inputs; sus períodos, definiciones
-    y comparabilidad no siempre están especificados.
+    Las cifras siguientes proceden de los paquetes de investigación. Salvo donde se
+    identifica una fuente y un periodo, faltan referencias explícitas, definiciones
+    o fechas; por ello, no deben tratarse como una serie financiera homogénea.
 
 
-    | Métrica | Valor reportado | Período / observaciones |
+    | Métrica | Valor reportado | Periodo / fecha | Fuente o limitación |
 
-    |---|---:|---|
+    |---|---:|---|---|
 
-    | Ingresos | 186.95B USD | TTM; referencia indicada como 2026-09-30 |
+    | Ingreso neto TTM | USD 3,875 millones | Al 2026-09-30 | StockAnalysis, según
+    DDD |
 
-    | Margen bruto | 11.44% | Referencia indicada como 2026-09-30 |
+    | FCF | USD 9,299 millones | FY 2024 | StockAnalysis, según DDD |
 
-    | Crecimiento de ingresos | -0.26 | AOIF; unidad, período y definición no especificados
+    | FCF | USD 17,564 millones | FY 2025 | StockAnalysis, según DDD |
+
+    | FCF TTM | USD 14,395 millones | Al 2026-09-30 | StockAnalysis, según DDD |
+
+    | Crecimiento de FCF TTM | -3.36% | Al 2026-09-30 | Valor reportado; DDD no lo
+    recalcula entre periodos de distinta duración |
+
+    | Margen bruto TTM | 11.44% | Al 2026-09-30 | StockAnalysis, según DDD |
+
+    | Margen bruto FY | 10.72% | FY 2025 | StockAnalysis, según DDD |
+
+    | Margen operativo | 6.83% | Periodo no especificado | AOIF; fuente y definición
+    no identificadas |
+
+    | ROIC | 6.66% | Periodo no especificado | AOIF; fuente y definición no identificadas
     |
 
-    | Margen operativo | 6.83 | AOIF; unidad y período no especificados |
+    | Crecimiento de ingresos | -0.26 | Periodo y unidad no especificados | AOIF;
+    no interpretar como porcentaje sin verificar |
 
-    | ROIC | 6.9 | AOIF; unidad y período no especificados |
+    | EV/EBITDA | 9.31x | Fecha no especificada | AOIF; base y fuente no identificadas
+    |
 
-    | Crecimiento de FCF | -3.36% | TTM, valor reportado |
+    | PER | 20.26x | Fecha no especificada | AOIF; base y fuente no identificadas
+    |
 
-    | Cobertura de intereses | 0 | Referencia indicada como 2026-09-30 |
+    | FCF yield | 0 | Fecha no especificada | AOIF; metodología y datos de entrada
+    no identificados |
 
-    | Deuda neta / EBITDA | 5.47x | Referencia indicada como 2026-09-30 |
-
-    | PER | 19.34 | Sin fecha ni definición especificadas |
-
-    | EV/EBITDA | 9.13 | Sin fecha ni definición especificadas |
-
-    | FCF yield | 0 | Sin unidad, período o metodología especificados |
-
-
-    **Tendencia y calidad financiera.** DDD describe ingresos crecientes y margen
-    bruto estable, pero AOIF reporta una calidad de tendencia deteriorándose y crecimiento
-    de ingresos de -0.26. Los períodos y las definiciones no están suficientemente
-    documentados para reconciliar estas observaciones. La conversión de FCF no puede
-    validarse porque faltan datos de flujo de caja operativo, capex y FCF normalizado.
+    | Current ratio | 1.09x | Al 2026-09-30 | DDD; umbral configurado de alerta: menos
+    de 0.5x |
 
 
-    **Estructura de capital y dilución.** DDD señala deuda neta/EBITDA de 5.47x, por
-    encima del umbral interno de 4.0x, y cobertura de intereses de 0, por debajo del
-    umbral de 2.0x. Los inputs no incluyen deuda absoluta ni detalle de vencimientos.
-    Tampoco hay datos de dilución interanual, por lo que no puede evaluarse el umbral
-    del 10%.
+    DDD reporta FCF positivo en los periodos indicados, aunque variable: aumenta de
+    FY 2024 a FY 2025 y luego el FCF TTM al 2026-09-30 es inferior al FY 2025. La
+    comparación directa entre un año fiscal y un periodo TTM requiere cautela. DDD
+    también señala que el ingreso neto TTM fue de USD 3,875 millones; estos datos,
+    por sí solos, no explican las causas de la variabilidad ni prueban la sostenibilidad
+    de la generación de caja.
 
 
-    **Fuentes financieras:** [Stock Analysis — estados financieros](https://stockanalysis.com/stocks/gm/financials/)
-    y [estadísticas](https://stockanalysis.com/stocks/GM/statistics/), ambas citadas
-    en DDD con fecha de referencia 2026-09-30. No se proporciona verificación independiente
-    de las cifras.
+    **Estructura de capital:** no se proporciona un desglose suficiente de deuda industrial
+    y deuda asociada a financiación. DDD advierte que la deuda consolidada puede no
+    representar directamente el apalancamiento del negocio industrial. No se aportan
+    datos verificables de dilución accionaria; DDD marca esa métrica como no evaluable
+    con el historial disponible.
 
 
     ## 4. Management y Gobierno Corporativo
 
 
-    La evaluación AOIF califica la calidad del management como regular, la asignación
-    de capital como neutral y el alineamiento de insiders como moderado. No se aportan
-    nombres, historial de ejecución ni métricas que permitan profundizar en estas
-    valoraciones.
+    AOIF califica provisionalmente la calidad del management como buena, el alineamiento
+    de insiders como moderado y la asignación de capital como neutral. Estas evaluaciones
+    no están respaldadas por datos detallados en los materiales recibidos.
 
 
-    No hay información disponible en los inputs sobre remuneración e incentivos, porcentaje
-    de propiedad de insiders, composición o independencia del board, ni políticas
-    de gobierno corporativo. Estos aspectos quedan pendientes de verificación.
+    No se proporcionan cifras de propiedad accionaria de insiders, compensación, recompras,
+    dividendos, adquisiciones ni composición del board. Por tanto, no es posible evaluar
+    de manera independiente los incentivos, la alineación con accionistas o la calidad
+    de la supervisión del consejo.
 
 
     ## 5. Tesis de Inversión
 
 
-    **Caso alcista — hipótesis, no hecho confirmado.** GM podría mejorar rentabilidad
-    y generación de caja si la transición a vehículos eléctricos aumenta su cuota
-    de mercado o permite elevar márgenes, y si reduce costes de materias primas y
-    pérdidas en GM Financial. La escala de fabricación, las marcas, la red de distribución
-    y la capacidad de financiación son activos que podrían apoyar esa ejecución.
+    **Tesis provisional:** GM combina escala de ingresos automotrices, marcas y capacidades
+    de distribución y posventa con FCF TTM positivo. Si logra sostener la generación
+    de caja y mejorar sus márgenes a través del ciclo, podría respaldar una lectura
+    más favorable de su desempeño operativo.
 
 
-    DDD plantea que el mercado podría estar subvalorando la capacidad de GM para generar
-    FCF positivo. Como indicio de posible pesimismo, el precio de referencia de 87.40
-    USD está por debajo del promedio de analistas reportado de 101.17 USD. Sin embargo,
-    no se proporciona fecha para ese precio ni evidencia suficiente para confirmar
-    que exista una infravaloración.
+    Evidencia y matices:
 
 
-    ### Escenarios suministrados
+    - DDD reporta FCF TTM de USD 14,395 millones al 2026-09-30. Es un dato favorable
+    de generación de caja, pero no establece por sí mismo cuánto es sostenible ni
+    qué factores lo impulsan.
+
+    - El margen bruto TTM reportado fue de 11.44%, frente a 10.72% en FY 2025. El
+    paquete no identifica la causa de la variación ni confirma que sea persistente.
+
+    - AOIF describe escala de fabricación, marcas, red de concesionarios y servicio,
+    distribución y capacidad productiva como posibles fuentes de ventaja. Su propia
+    valoración del moat es estrecha y no aporta comparaciones cuantitativas.
+
+    - El precio objetivo de consenso reportado al 2026-12-02 es USD 101.38, con un
+    rango de USD 75–132; la cotización observada en esa fecha aparece truncada en
+    la evidencia disponible. El rango de analistas es una referencia de mercado, no
+    una estimación independiente de valor intrínseco.
 
 
-    Precios objetivo para el horizonte 2027-11-20; son escenarios del análisis, no
-    resultados garantizados:
-
-
-    | Escenario | Precio objetivo (USD) | Supuestos principales |
-
-    |---|---:|---|
-
-    | Bajista | 75.00 | Crecimiento de ingresos inferior al 4%, margen bruto por debajo
-    del 10% y FCF negativo |
-
-    | Base | 101.17 | Ingresos estables, margen bruto de 11–12% y FCF positivo moderado
-    |
-
-    | Alcista | 132.00 | Crecimiento de ingresos superior al 8%, margen bruto superior
-    al 13% y crecimiento del FCF superior al 10% anual |
-
-
-    El rango de consenso citado es de 75 a 132 USD, con media de 101.17 USD; no se
-    incluyen fecha ni fuentes de las estimaciones de analistas en el input.
+    El score de descubrimiento de 70.01 y la clasificación «MULTIBAGGERS» son etiquetas
+    del paquete DDD, no evidencia de potencial de retorno ni una recomendación de
+    inversión. La clasificación general de oportunidad en DDD es **Investigación requerida**.
 
 
     ## 6. Riesgos y Contra-Tesis
 
 
-    **Caso bajista — hipótesis.** La combinación de deuda elevada, cobertura de intereses
-    reportada como nula, ciclicidad y transición tecnológica podría limitar la capacidad
-    de inversión y presionar la rentabilidad. El análisis AOIF también señala que
-    una caída de la demanda, menor asequibilidad, presión competitiva sobre precios,
-    interrupciones de suministro o baja utilización de plantas podrían perjudicar
-    los márgenes.
+    ### Riesgos principales
 
 
-    | Riesgo | Evidencia o fundamento disponible |
+    - **Ciclicidad:** una recesión o el deterioro de la demanda podrían reducir ventas,
+    precios y utilización de plantas. AOIF evalúa el impacto potencial como alto y
+    la probabilidad como media.
 
-    |---|---|
+    - **Competencia y presión sobre márgenes:** fabricantes establecidos y nuevos
+    participantes podrían intensificar la presión en precios y rentabilidad. AOIF
+    evalúa este riesgo de impacto alto y probabilidad alta.
 
-    | Apalancamiento | Deuda neta/EBITDA reportada de 5.47x, superior al umbral de
-    4.0x |
+    - **Variabilidad de caja y beneficios:** DDD reporta diferencias entre FCF de
+    FY 2024, FY 2025 y TTM al 2026-09-30, además de ingreso neto TTM de USD 3,875
+    millones. Los datos disponibles no determinan si las variaciones responden a factores
+    recurrentes, cíclicos o transitorios.
 
-    | Cobertura de intereses | Valor reportado de 0, inferior al umbral de 2.0x; definición
-    y cálculo no validados |
+    - **Conversión de beneficios a caja:** AOIF indica que los datos recibidos no
+    permiten medirla.
 
-    | FCF | Crecimiento TTM reportado de -3.36%; FCF yield reportado como 0 y conversión
-    no verificable |
+    - **Deuda y financiación:** la deuda consolidada puede mezclar obligaciones industriales
+    y de financiación; falta un desglose para evaluar el apalancamiento del negocio
+    industrial.
 
-    | Ciclo y demanda | Riesgo de menor demanda por ciclo económico, asequibilidad
-    o presión de precios; impacto alto y probabilidad media según AOIF |
-
-    | Costes y operaciones | Materias primas, interrupciones de suministro y baja
-    utilización de plantas; impacto alto y probabilidad media según AOIF |
-
-    | Transición tecnológica | Costes de desarrollo y adopción de EV y software inferiores
-    a lo previsto; impacto alto y probabilidad media según AOIF |
-
-    | Dilución | Datos interanuales no disponibles; no puede evaluarse frente al umbral
-    del 10% |
+    - **Valoración y volatilidad:** DDD reporta volatilidad a 90 días de 36.908% y
+    momentum de precio a 12 meses de 17.8341% al 2026-12-01, según yfinance. Estas
+    métricas describen el comportamiento de mercado y no resuelven la valoración fundamental.
 
 
-    **Falsadores de la tesis y señales de deterioro:** cobertura de intereses persistentemente
-    en 0, incremento de deuda neta y falta de datos de dilución que impida evaluar
-    el riesgo. En sentido contrario, una mejora del margen bruto y una reducción de
-    deuda neta debilitarían algunos supuestos del escenario bajista.
+    ### Contra-tesis
+
+
+    La cotización podría reflejar riesgos cíclicos y de ejecución que los datos disponibles
+    no permiten cuantificar. La evidencia no demuestra que la generación de FCF sea
+    estable, que la mejora del margen bruto sea estructural ni que GM esté infravalorada.
+    DDD concluye que un supuesto «error de valoración» no está validado: el rango
+    de analistas no sustituye una estimación de valor intrínseco.
+
+
+    ### Triggers de falsación
+
+
+    - Deterioro persistente de ingresos o FCF frente a periodos comparables.
+
+    - Evidencia de que la generación de caja depende de factores no sostenibles o
+    de partidas que no son comparables entre periodos.
+
+    - Falta de persistencia o reversión de la evolución favorable de márgenes, una
+    vez verificados periodo y definiciones.
+
+    - Datos de volumen, precios o demanda que confirmen un deterioro estructural mayor
+    que el considerado en la tesis.
 
 
     ## 7. Catalizadores y Timeline
 
 
-    No se proporcionan fechas específicas para eventos corporativos o hitos de ejecución.
-    Los catalizadores identificados son condicionales y su calendario queda por investigar.
-
-
-    | Catalizador | Fecha esperada | Impacto potencial | Estado |
+    | Catalizador | Fecha esperada | Evidencia disponible | Impacto potencial |
 
     |---|---|---|---|
 
-    | Progreso en la transición a vehículos eléctricos | No especificada | Aumento
-    potencial de márgenes y cuota de mercado | Hipótesis; depende de adopción, costes
-    y ejecución |
+    | Persistencia del FCF positivo | Sin fecha específica; seguimiento periódico
+    | FCF TTM de USD 14,395 millones al 2026-09-30, según StockAnalysis vía DDD |
+    Favorable si se confirma en periodos comparables; el paquete no incluye guía corporativa
+    para anticipar su continuidad |
 
-    | Mejora operativa en GM Financial | No especificada | Reducción de pérdidas crediticias
-    y mayor generación de ingresos netos | Hipótesis; faltan métricas segmentadas
+    | Evolución de márgenes | Sin fecha específica; seguimiento periódico | Margen
+    bruto TTM de 11.44% al 2026-09-30 frente a 10.72% en FY 2025, según StockAnalysis
+    vía DDD | Podría mejorar la lectura operativa si la evolución se sostiene; no
+    se conocen sus causas |
+
+    | Próxima revisión de ingresos, márgenes y caja | No indicada | DDD identifica
+    estos factores como necesarios para evaluar cambios en la tesis; no aporta calendario
+    de eventos | Permitiría comprobar la continuidad o el deterioro de la tendencia
     |
 
-    | Reducción de costes de materias primas | No especificada | Mejora potencial
-    del margen bruto | Hipótesis; no se aporta pronóstico de costes |
 
-    | Reducción de deuda neta y mejora de cobertura | No especificada | Menor riesgo
-    financiero y mayor flexibilidad | Hito a monitorizar; no es un evento fechado
-    |
+    DDD presenta escenarios con horizonte al **2027-12-02**, usando objetivos de analistas
+    como anclas: **USD 75** en el escenario bajista y **USD 132** en el alcista. Son
+    referencias de escenarios, no previsiones propias ni valores intrínsecos estimados.
 
 
     ## 8. Marco de Valoración
 
 
-    La información no permite determinar un valor intrínseco fiable. AOIF califica
-    el margen de seguridad como insuficiente y señala que faltan fecha y precio de
-    referencia para los múltiplos, definiciones y períodos de las métricas, y datos
-    suficientes de FCF normalizado, deuda y perspectivas. Por ello, PER 19.34, EV/EBITDA
-    9.13 y FCF yield 0 deben tratarse como datos suministrados, no como cifras verificadas
-    o directamente comparables.
+    No hay información suficiente para estimar con rigor un valor intrínseco o un
+    margen de seguridad. AOIF clasifica el margen de seguridad como insuficiente y
+    señala la falta de una estimación independiente sustentada.
 
 
-    Para una valoración posterior convendría utilizar un enfoque combinado:
+    Para una valoración posterior, convendría:
 
 
-    - **Flujo de caja descontado:** cuando se disponga de FCF normalizado, capex,
-    capital de trabajo, deuda y supuestos explícitos de crecimiento y márgenes.
+    1. Separar las operaciones automotrices de las actividades de financiación, incluyendo
+    deuda y efectivo por segmento.
 
-    - **Múltiplos de comparables y valoración histórica:** una vez definidos períodos,
-    bases contables y grupos comparables.
+    2. Normalizar márgenes, inversión de capital, necesidades de capital de trabajo
+    y FCF a través del ciclo.
 
-    - **Escenarios:** mantener separados los supuestos operativos y financieros, en
-    particular ingresos, margen bruto, FCF y evolución de deuda.
+    3. Verificar definiciones, periodos y fuentes de ingresos, margen operativo, ROIC
+    y múltiplos.
+
+    4. Contrastar métodos apropiados para un fabricante cíclico, como una valoración
+    basada en FCF normalizado y una valoración por segmentos, sin asumir que las cifras
+    actuales representan un nivel sostenible.
+
+    5. Analizar sensibilidades a volumen, precios, mezcla, márgenes, inversión de
+    capital, coste de financiación y condiciones macroeconómicas.
 
 
-    El análisis recibido ofrece sensibilidades por escenario mediante precios objetivo
-    de 75.00, 101.17 y 132.00 USD. No aporta una metodología de valoración verificable
-    para esos objetivos ni sensibilidades detalladas de valor ante cambios individuales
-    en márgenes, crecimiento o coste de capital.
+    El precio objetivo de consenso reportado al 2026-12-02 (USD 101.38; rango USD
+    75–132) y los escenarios DDD de USD 75 y USD 132 pueden usarse solo como referencias
+    externas para contextualizar expectativas. No son sustitutos de un modelo de valoración
+    fundamentado. Los múltiplos de 9.31x EV/EBITDA y 20.26x PER reportados por AOIF
+    no son interpretables sin fecha, fuente, definición y datos de base verificados.
 
 
     ## 9. Preguntas Abiertas y Agenda de Investigación
 
 
-    1. ¿A qué períodos, unidades y definiciones corresponden el crecimiento de ingresos
-    de -0.26, el margen operativo de 6.83 y el ROIC de 6.9?
+    - ¿Cuál es el ROIC por segmento y cómo se compara con el costo de capital?
 
-    2. ¿Cómo se reconcilian esos datos con los ingresos TTM de 186.95B USD y la descripción
-    de ingresos crecientes?
+    - ¿Qué parte del crecimiento, los márgenes y el FCF proviene de volumen, precio,
+    mezcla, financiación u otros factores?
 
-    3. ¿Cuál es la definición, fuente y cálculo de la cobertura de intereses reportada
-    como 0?
+    - ¿Qué periodos, definiciones y fuentes corresponden al crecimiento de ingresos,
+    margen operativo, ROIC y múltiplos reportados por AOIF?
 
-    4. ¿Cuál es la deuda neta absoluta, su calendario de vencimientos y la sensibilidad
-    del apalancamiento a una caída de EBITDA?
+    - ¿Cuál es el FCF normalizado a través del ciclo y cómo se concilia con los datos
+    de FY y TTM reportados?
 
-    5. ¿Cuáles son el flujo de caja operativo, capex, FCF normalizado y conversión
-    de FCF por período?
+    - ¿Qué parte de la deuda consolidada corresponde al negocio industrial y cuál
+    a financiación?
 
-    6. ¿Qué proporción de ingresos y rentabilidad corresponde a cada segmento, en
-    particular GM Financial?
+    - ¿Cómo se distribuyen ingresos, márgenes, inversión de capital y FCF entre los
+    segmentos mencionados en el resumen financiero?
 
-    7. ¿Qué datos de ventas, márgenes, costes y adopción respaldan la hipótesis de
-    mejora por vehículos eléctricos?
+    - ¿Qué datos de demanda, unidades, precios, mezcla y utilización de plantas permiten
+    cuantificar la exposición cíclica y la presión competitiva?
 
-    8. ¿Cuáles son la dilución de acciones interanual, las recompras y la evolución
-    del número de acciones?
+    - ¿Qué evidencia respalda las evaluaciones provisionales de calidad del management,
+    alineamiento de insiders y asignación de capital?
 
-    9. ¿Qué fundamentos, fecha y metodología respaldan el consenso de analistas y
-    los tres precios objetivo?
+    - ¿Cuál es la estructura del board, la propiedad accionaria de insiders y la política
+    de compensación y retornos de capital?
 
-    10. ¿Qué información pública permite evaluar incentivos, propiedad de insiders,
-    composición del board y asignación de capital?
+    - ¿Cuál era la cotización observada al 2026-12-02? El dato aparece incompleto
+    en el paquete DDD.
+
+    - ¿Qué calendario de resultados, presentaciones corporativas u otros eventos permitiría
+    verificar los catalizadores? No se proporciona un calendario en la evidencia recibida.
 
 
-    La recomendación del proceso AOIF figura como **PENDIENTE_DECISION_BOARD**. La
-    evaluación debe revisarse cuando se validen los períodos y las métricas financieras,
-    especialmente FCF, deuda neta y cobertura de intereses.
+    **Estado de investigación:** pendiente de validación de fuentes, periodos y definiciones
+    financieras; no hay base suficiente para una conclusión independiente sobre valor
+    intrínseco.
 
 
     ---
@@ -561,10 +593,16 @@ research_input_snapshot:
     ## Related Companies
 
 
-    - **Same Sector**: [[ABNB|Airbnb, Inc.]], [[ANF|Abercrombie & Fitch Co.]], [[AVY|Avery
-    Dennison Corporation]], [[BKNG|Booking Holdings Inc.]], [[CCL|Carnival Corporation
-    Ltd.]], [[DECK|Deckers Outdoor Corporation]], [[EBAY|eBay Inc.]], [[ETSY|Etsy,
-    Inc.]]'
+    - **Same Sector**: [[ABNB|Airbnb, Inc.]], [[AMZN|Amazon.com, Inc.]], [[ANF|Abercrombie
+    & Fitch Co.]], [[AVY|Avery Dennison Corporation]], [[BKNG|Booking Holdings Inc.]],
+    [[CCL|Carnival Corporation Ltd.]], [[DECK|Deckers Outdoor Corporation]], [[EBAY|eBay
+    Inc.]], [[ETSY|Etsy, Inc.]], [[HD|The Home Depot, Inc.]], [[HMC|Honda Motor Co.,
+    Ltd.]], [[HOG|Harley-Davidson, Inc.]], [[RACE|Ferrari N.V.]], [[ROST|Ross Stores,
+    Inc.]], [[SBUX|Starbucks Corporation]], [[TJX|The TJX Companies, Inc.]], [[TM|Toyota
+    Motor Corporation]], [[URBN|Urban Outfitters, Inc.]]
+
+    - **Same Industry**: [[HMC|Honda Motor Co., Ltd.]], [[RACE|Ferrari N.V.]], [[TM|Toyota
+    Motor Corporation]]'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": null, "field_sources": {"analyst_consensus":
     ["stockanalysis.com"], "beta_5y": ["stockanalysis.com"], "capex_history": ["stockanalysis.com"],
@@ -599,7 +637,7 @@ research_input_snapshot:
     ["stockanalysis.com"], "shares_outstanding": ["stockanalysis.com"], "short_pct_of_float":
     ["stockanalysis.com"], "short_ratio": ["stockanalysis.com"], "total_debt_history":
     ["stockanalysis.com"], "volume_avg": ["stockanalysis.com"]}, "observations": {},
-    "observed_at": "2026-12-02T13:00:13.476390+00:00", "period_end": "2026-09-30",
+    "observed_at": "2026-12-31T22:44:53.370844+00:00", "period_end": "2026-09-30",
     "sources_used": ["stockanalysis.com"]}'
   geography: ''
   insider_ownership: 0
@@ -760,12 +798,12 @@ research_input_snapshot:
         unit: null
     validated_metric_observations: {}
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    132.0, "low": 75.0, "mean": 101.38, "median": 101.38, "observed_at": "2026-12-02T10:00:16.660767-03:00",
-    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
-    "2026-12-02T10:00:16.660767-03:00", "observed_date": "2026-12-02", "target_price":
-    101.38, "url": "https://stockanalysis.com/stocks/gm/forecast/"}, {"as_of_date":
-    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T10:00:16.660767-03:00",
-    "observed_date": "2026-12-02", "target_price": 101.375, "url": "https://finance.yahoo.com/quote/GM/"}]},
+    132.0, "low": 76.0, "mean": 103.33, "median": 103.33, "observed_at": "2026-12-31T19:44:56.446902-03:00",
+    "sources": [{"as_of_date": "2026-12-31", "name": "stockanalysis", "observed_at":
+    "2026-12-31T19:44:56.446902-03:00", "observed_date": "2026-12-31", "target_price":
+    103.33, "url": "https://stockanalysis.com/stocks/gm/forecast/"}, {"as_of_date":
+    "2026-12-31", "name": "yfinance", "observed_at": "2026-12-31T19:44:56.446902-03:00",
+    "observed_date": "2026-12-31", "target_price": 103.33333, "url": "https://finance.yahoo.com/quote/GM/"}]},
     "current_quote": {"as_of_date": "2026-12-01", "currency": "USD", "price": 85.95999908447266,
     "sources": [{"as_of_date": "2026-12-01", "name": "yfinance", "url": "https://finance.yahoo.com/quote/GM/"}]}}'
   sector: Consumer Cyclical
@@ -775,104 +813,84 @@ research_trigger:
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: 178af30962f8ae57f16b17963a37c230058b86c4dea0d903336f9edb381a038c
+    sha256: 20f140aa6d9ebf327013a2d8d4fd65fbcd71fd5655d106f0600c7ff5db315689
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   trigger_type: monthly
-  triggered_at: '2026-12-02T10:00:42.551113-03:00'
+  triggered_at: '2026-12-31T19:45:19.728701-03:00'
 resumen_ejecutivo: ''
 risk_flags:
-- assessment_note: Observación para Assessment; no constituye decisión de inversión.
+- assessment_note: El dato no cruza el umbral configurado.
   metric: current_ratio
-  observed_value: 1.09
-  period_end: '2026-09-30'
-  sources:
-  - name: StockAnalysis, estadísticas financieras
-    url: https://stockanalysis.com/stocks/GM/statistics/
-  threshold_observation: 'Umbral configurado: below 0.5.'
-  unit: x
-- assessment_note: No evaluable con el historial de acciones disponible.
-  metric: dilution_yoy_pct
-  observed_value: null
-  period_end: null
-  sources: []
-  threshold_observation: 'Umbral configurado: above 10%.'
-  unit: percent
-- assessment_note: El valor reportado es cero y requiere verificación de definición
-    y datos subyacentes; no se sustituye EBIT por EBITDA.
+  observation: '1.09x al 2026-09-30; umbral configurado: señal si es inferior a 0.5x.'
+- assessment_note: 'Dato anómalo que requiere validación: no se suministra gasto por
+    intereses y no debe sustituirse EBIT por EBITDA.'
   metric: interest_coverage
-  observed_value: 0
-  period_end: '2026-09-30'
-  sources:
-  - name: StockAnalysis, estadísticas financieras
-    url: https://stockanalysis.com/stocks/GM/statistics/
-  threshold_observation: 'Umbral configurado: below 2.0.'
-  unit: x
-- assessment_note: No aplica como cálculo de runway con el FCF TTM positivo reportado;
-    no se infiere un burn mensual.
-  metric: negative_fcf_runway_months
-  observed_value: null
-  period_end: null
-  sources: []
-  threshold_observation: 'Umbral configurado: below 12 meses, sólo cuando FCF es negativo.'
-  unit: months
-- assessment_note: 'No evaluable como ratio validado: el paquete no permite verificar
-    que net_cash y EBITDA estén expresados en unidades compatibles.'
+  observation: 'La fuente reporta 0x TTM al 2026-09-30; umbral configurado: señal
+    si es inferior a 2.0x.'
+- assessment_note: No concluir si cruza el umbral.
   metric: net_debt_ebitda
-  observed_value: null
-  period_end: '2026-09-30'
-  sources:
-  - name: StockAnalysis, estadísticas financieras
-    url: https://stockanalysis.com/stocks/GM/statistics/
-  - name: StockAnalysis, estados financieros
-    url: https://stockanalysis.com/stocks/gm/financials/
-  threshold_observation: 'Umbral configurado: above 4.0x.'
-  unit: x
-- assessment_note: No hay serie de acciones fechada suficiente para calcular CAGR
-    de tres años.
+  observation: 'Umbral configurado: señal si supera 4.0x; ratio no disponible por
+    incompatibilidad de escala/unidad.'
+- assessment_note: No concluir si cruza el umbral.
+  metric: dilution_yoy_pct
+  observation: 'Umbral configurado: señal si supera 10%; ratio no disponible por falta
+    de acciones comparables.'
+- assessment_note: No concluir si cruza el umbral.
   metric: share_count_cagr_3y_pct
-  observed_value: null
-  period_end: null
-  sources: []
-  threshold_observation: 'Umbral configurado: above 5%.'
-  unit: percent
+  observation: 'Umbral configurado: señal si supera 5%; no hay historial de acciones
+    para calcularlo.'
+- assessment_note: No aplica calcular runway de quema con la evidencia disponible.
+  metric: negative_fcf_runway_months
+  observation: 'Umbral configurado: señal si runway de FCF negativo es inferior a
+    12 meses; FCF TTM reportado positivo al 2026-09-30.'
 scenario_analysis:
-  as_of_date: '2026-12-02'
+  as_of_date: '2026-12-31'
   currency: USD
-  horizon_date: '2027-12-02'
+  horizon_date: '2027-12-31'
   scenarios:
   - falsifiers:
-    - Un método de valoración con inputs fechados que justifique un resultado inferior
-      o superior reemplazaría esta ancla observada.
+    - Evidencia futura comparable de mejora sostenida en margen y FCF.
+    - Un rango de consenso actualizado que ya no contenga esta ancla.
     id: BEAR
     key_assumptions:
-    - Se utiliza USD 75 como extremo bajo del consenso observado al 2026-12-02.
-    - La evidencia financiera disponible no permite atribuir ese extremo a una causa
-      específica ni proyectar resultados.
-    rationale: Ancla en el extremo bajo del rango de objetivos de analistas observado;
-      es un resultado adverso plausible frente a la cotización, pero no una valoración
-      intrínseca propia.
+    - El precio objetivo bajo del consenso se mantiene como ancla para el horizonte,
+      sin extrapolarlo como pronóstico propio.
+    - La variación histórica de márgenes y FCF no se resuelve favorablemente; el paquete
+      no aporta guía para cuantificarla.
+    rationale: Ancla baja observada del rango de consenso de analistas, no valoración
+      intrínseca propia. Como resultado adverso plausible dentro de ese rango, representa
+      una lectura menos favorable de la sostenibilidad de caja y márgenes, que la
+      evidencia histórica disponible no permite descartar.
     sources:
-    - as_of_date: '2026-12-02'
-      name: StockAnalysis, consenso de objetivos de analistas
+    - as_of_date: '2026-12-31'
+      name: StockAnalysis, consenso de precio objetivo
       url: https://stockanalysis.com/stocks/gm/forecast/
-    target_price: 75
+    - as_of_date: '2026-09-30'
+      name: StockAnalysis, financieros de GM
+      url: https://stockanalysis.com/stocks/gm/financials/
+    target_price: 76.0
   - falsifiers:
-    - Un método de valoración con inputs fechados que justifique un resultado fuera
-      de este rango reemplazaría esta ancla observada.
+    - Deterioro comparable y sostenido de ingresos, márgenes o FCF.
+    - Un rango de consenso actualizado que ya no contenga esta ancla.
     id: BULL
     key_assumptions:
-    - Se utiliza USD 132 como extremo alto del consenso observado al 2026-12-02.
-    - Los datos disponibles no justifican una extrapolación propia de crecimiento,
-      márgenes o múltiplos hasta ese precio.
-    rationale: Ancla en el extremo alto del rango de objetivos de analistas observado;
-      representa el resultado favorable del rango publicado, no una valoración intrínseca
-      ni un resultado garantizado.
+    - El precio objetivo alto del consenso se mantiene como ancla para el horizonte,
+      sin extrapolarlo como pronóstico propio.
+    - La generación de FCF observada al 2026-09-30 se considera sostenible; no hay
+      guía suministrada que lo confirme.
+    rationale: Ancla alta observada del rango de consenso de analistas, no valoración
+      intrínseca propia. Como resultado favorable plausible dentro de ese rango, presupone
+      una lectura más favorable de la escala de ingresos y del FCF positivo; el paquete
+      no demuestra que esa mejora vaya a ocurrir.
     sources:
-    - as_of_date: '2026-12-02'
-      name: StockAnalysis, consenso de objetivos de analistas
+    - as_of_date: '2026-12-31'
+      name: StockAnalysis, consenso de precio objetivo
       url: https://stockanalysis.com/stocks/gm/forecast/
-    target_price: 132
+    - as_of_date: '2026-09-30'
+      name: StockAnalysis, financieros de GM
+      url: https://stockanalysis.com/stocks/gm/financials/
+    target_price: 132.0
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
@@ -880,33 +898,34 @@ scenario_validation:
 score_general: 70.01
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-12-02T10:00:16.660767-03:00'
+  calculado_at: '2026-12-31T19:44:56.446902-03:00'
   fuentes:
-    stockanalysis: 101.38
-    yfinance: 101.375
-  mediana: 101.38
+    stockanalysis: 103.33
+    yfinance: 103.33333
+  mediana: 103.33
   n_fuentes: 2
-  promedio: 101.38
+  promedio: 103.33
   source_references:
-  - as_of_date: '2026-12-02'
+  - as_of_date: '2026-12-31'
     name: stockanalysis
-    observed_at: '2026-12-02T10:00:16.660767-03:00'
-    observed_date: '2026-12-02'
-    target_price: 101.38
+    observed_at: '2026-12-31T19:44:56.446902-03:00'
+    observed_date: '2026-12-31'
+    target_price: 103.33
     url: https://stockanalysis.com/stocks/gm/forecast/
-  - as_of_date: '2026-12-02'
+  - as_of_date: '2026-12-31'
     name: yfinance
-    observed_at: '2026-12-02T10:00:16.660767-03:00'
-    observed_date: '2026-12-02'
-    target_price: 101.375
+    observed_at: '2026-12-31T19:44:56.446902-03:00'
+    observed_date: '2026-12-31'
+    target_price: 103.33333
     url: https://finance.yahoo.com/quote/GM/
   target_high: 132.0
-  target_low: 75.0
-tesis_inversion: GM combina una escala de ingresos elevada con FCF TTM positivo, pero
-  la evidencia disponible no demuestra una trayectoria de crecimiento de largo plazo
-  ni una ventaja competitiva duradera. La tesis depende de que la generación de caja
-  y los márgenes resistan riesgos cíclicos y de ejecución; el historial de ingresos
-  y FCF es variable y la deuda consolidada reportada requiere interpretación cuidadosa
-  por la presencia de GM Financial.
+  target_low: 76.0
+tesis_inversion: La tesis a investigar es si GM puede sostener generación de caja
+  y rentabilidad en su negocio automotor y financiero mientras desarrolla oportunidades
+  de crecimiento. La evidencia suministrada muestra ingresos TTM de USD 186,952 millones
+  y FCF TTM de USD 14,395 millones al 2026-09-30, pero no aporta datos de mercado
+  direccionable, penetración, retornos sobre capital, planes de reinversión ni desempeño
+  detallado por segmento para validar el mecanismo de crecimiento o una ventaja competitiva
+  duradera.
 ticker: GM
 version: '3.0'

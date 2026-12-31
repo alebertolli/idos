@@ -1,0 +1,29 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación requerida'
+- 'Market error: No validado con la evidencia disponible.'
+- 'Thesis: GSK comercializa vacunas y medicamentos especializados y generales, y mantiene
+  actividad de I+D; los datos suministrados muestran crecimiento de ingresos en los
+  ejercicios FY 2022–FY 2025 y FCF TTM po'
+generated_at: '2026-12-31T19:50:19.790427-03:00'
+id: ass-34d31aa7
+recommendation: REVIEW
+risks:
+- analisis: La deuda neta reportada fue negativa en efectivo por 20,840 unidades de
+    importe reportado al 2026-09-30, y el ratio corriente reportado fue 0.86x en esa
+    fecha. La unidad monetaria de algunas series no está especificada en el paquete.
+  riesgo: Apalancamiento y liquidez
+- analisis: FCF TTM aparece como 7,422 en la serie financiera y como 9,410,000,000
+    en estadísticas; el paquete no reconcilia las cifras ni sus unidades.
+  riesgo: Calidad y comparabilidad de métricas
+- analisis: La actividad de I+D y la comercialización farmacéutica están expuestas
+    a resultados de desarrollo y evolución de productos, pero no se proporcionan datos
+    de cartera, patentes ni hitos concretos.
+  riesgo: Riesgo de producto e I+D
+- analisis: No hay observaciones suficientes para calcular dilución a tres años ni
+    deuda neta/EBITDA de forma compatible y verificable.
+  riesgo: Cobertura de evidencia
+score: 68.84
+status: COMPLETED
+version: '3.0'
