@@ -163,3 +163,97 @@ events:
   event_type: research:force_reprocess
   source: research_worker
   timestamp: '2026-12-31T15:36:47.362302'
+- data:
+    metrics:
+    - revenue_cagr_3y_pct
+    - fcf_conversion_pct
+    - net_debt_ebitda
+    opp_id: OPP-MB-ABEV
+    ticker: ABEV
+  event_type: research:ratio_calculation_discarded
+  source: research_worker
+  timestamp: '2026-12-31T15:43:56.111233'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MB-ABEV
+    ticker: ABEV
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2026-12-31T15:43:56.130243'
+- data:
+    classification: Consumer Defensive - Growth
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 4
+    input_snapshot_sha256: aa18994d30290f43f216c4470d61c01462f026b73295e1a31a0b5e59d9d4a06a
+    opp_id: OPP-MB-ABEV
+    original_status: UNDER_RESEARCH
+    score: 87
+    strategy_version: '1.5'
+    ticker: ABEV
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-31T15:45:09.312176'
+- data:
+    classification: quality_at_fair_price
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 3
+    input_snapshot_sha256: 2cdaf5828041d132d18bb056e07de63903d87f8bdca8af28c1afd57ea4ce062a
+    opp_id: OPP-20261023-003
+    original_status: UNDER_RESEARCH
+    score: 66
+    strategy_version: positive_fundamentals_v1
+    ticker: ABNB
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-31T15:46:59.974154'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MB-ABNB
+    ticker: ABNB
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2026-12-31T15:47:16.339634'
+- data:
+    classification: Investigación requerida
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 3
+    input_snapshot_sha256: d693b76acc498d76637ea6d7466a5a67d1fb4d1faef436c0f5063facfb384f2d
+    opp_id: OPP-MB-ABNB
+    original_status: UNDER_RESEARCH
+    score: 55
+    strategy_version: '1.5'
+    ticker: ABNB
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-31T15:48:28.622991'
+- data:
+    classification: quality_at_fair_price
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 4
+    input_snapshot_sha256: 274b896364f8050c6f3a4917022c4c26810be49568f57c4d21f1fdf08c0389ef
+    opp_id: OPP-20261023-004
+    original_status: UNDER_RESEARCH
+    score: 59
+    strategy_version: positive_fundamentals_v1
+    ticker: ABT
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2026-12-31T15:50:19.441235'

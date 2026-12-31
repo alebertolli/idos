@@ -1,0 +1,28 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación requerida'
+- 'Market error: No se puede establecer un error de valoración con la evidencia entregada.
+  Los extremos del consenso se usan únicamente como anclas observadas de escenarios.'
+- 'Thesis: Airbnb opera un marketplace mundial de alojamientos, experiencias y servicios,
+  según el resumen financiero. La evidencia financiera reportada muestra FCF positivo
+  y margen bruto estable en los período'
+generated_at: '2026-12-31T15:48:28.519665-03:00'
+id: ass-a77859b5
+recommendation: REVIEW
+risks:
+- fuente: Research Intake Package y evidencia financiera por campo; trusted_source_urls
+    está vacío.
+  impacto: Limita la evaluación de crecimiento orgánico, calidad del beneficio y retornos
+    para accionistas.
+  riesgo: La evidencia entregada no permite cuantificar crecimiento de ingresos a
+    tres años, crecimiento de FCF con la fórmula configurada, conversión de FCF a
+    beneficio ni evolución del número de acciones.
+- fuente: Resumen financiero de contexto; sin evidencia específica para estas dimensiones.
+  impacto: No se puede validar la duración de la ventaja competitiva ni la resiliencia
+    ante cambios del mercado.
+  riesgo: La competencia, regulación, sensibilidad del consumidor y potencial erosión
+    de la plataforma no están cuantificados en el paquete.
+score: 55
+status: COMPLETED
+version: '3.0'

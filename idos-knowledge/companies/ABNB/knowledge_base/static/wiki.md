@@ -1,160 +1,132 @@
 ## 1. Visión General de la Compañía
 
-**Airbnb, Inc. (ABNB)** opera un marketplace digital que conecta a huéspedes con anfitriones y facilita reservas de alojamientos y experiencias. La plataforma ofrece herramientas para publicar y buscar opciones, y utiliza su marca, tecnología y marketing para atraer a ambas partes.
+**Airbnb, Inc. (ABNB)** opera un marketplace digital global que conecta a huéspedes con anfitriones que ofrecen alojamientos. La plataforma también incluye experiencias y servicios. Su cadena de valor comprende atraer huéspedes y anfitriones mediante marca, producto y marketing; facilitar la búsqueda, comparación y reserva; y procesar los pagos.
 
 - **Sector:** viajes, alojamiento y marketplaces digitales.
-- **Clientes:** huéspedes que buscan alojamiento o actividades, y anfitriones particulares y profesionales.
-- **Modelo:** plataforma que facilita transacciones entre huéspedes y anfitriones.
-- **Geografía:** se describe como una plataforma global; la información disponible no detalla ingresos, penetración ni exposición por región.
+- **Geografía:** global; la información disponible no detalla ingresos ni actividad por región.
+- **Modelo de negocio:** marketplace que facilita transacciones entre oferta y demanda. Los materiales no especifican las tarifas, comisiones ni su distribución.
+- **Fecha de referencia de los datos de mercado:** 2026-12-31.
 
-La industria es competitiva y sensible a las condiciones económicas, las tendencias de viaje, los precios y los cambios regulatorios. Entre las compañías relacionadas por exposición sectorial o a dinámicas de viajes figuran [[BKNG]] y [[CCL]]. Otras compañías de la lista sectorial, como [[AMZN]], [[EBAY]] y [[ETSY]], ofrecen referencias generales de modelos de marketplace, aunque no necesariamente compiten directamente con Airbnb.
+La empresa participa en una industria con competidores como [[BKNG]] y [[CCL]], además de hoteles, plataformas alternativas y canales de reserva directos. La lista sectorial disponible también incluye [[AMZN]], [[ANF]], [[AVY]], [[DECK]], [[EBAY]] y [[ETSY]], aunque los datos aportados no establecen que todos compitan directamente con Airbnb.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-### Fuentes de valor y drivers
+### Drivers de ingresos
 
-El marketplace crea valor al reunir oferta de anfitriones y demanda de huéspedes. Los posibles drivers de desempeño incluyen:
+Los principales drivers identificables son la actividad del marketplace y las reservas de alojamientos, junto con las experiencias. Para evaluar su contribución y evolución hacen falta series comparables de noches reservadas, valor bruto de reservas, ingresos por región y actividad de experiencias. Estos datos no se incluyen en los materiales disponibles.
 
-- El número, variedad y disponibilidad de alojamientos y experiencias.
-- La demanda de viajes y actividades.
-- La conversión de búsquedas en reservas y la frecuencia de uso.
-- La tarifa efectiva y la mezcla de productos y mercados.
-- La adquisición y retención de huéspedes y anfitriones.
+### Posición competitiva y moat
 
-Los inputs describen alojamientos y experiencias como productos de la plataforma. La información disponible no proporciona cifras verificables de noches reservadas, valor bruto de reservas, tarifa efectiva, retención o coste de adquisición.
+La evaluación AOIF describe a Airbnb como líder y atribuye posibles ventajas a su marca global, la escala del marketplace y los efectos de red locales. Estos factores podrían aumentar la liquidez —la disponibilidad de oferta para huéspedes y de demanda para anfitriones—, pero la amplitud del moat se calificó como **estrecha** y no se aportaron métricas que cuantifiquen su duración o magnitud. (AOIF, análisis competitivo; fecha de referencia del paquete: 2026-12-31.)
 
-### Ventaja competitiva
-
-El análisis AOIF identifica como posibles fuentes de ventaja la marca global, los efectos de red entre anfitriones y huéspedes, la amplitud de la oferta y los datos y herramientas de la plataforma. Clasifica la amplitud del moat como **estrecha** y la posición competitiva como **líder**. Estas son evaluaciones del análisis suministrado, no medidas independientes de cuota de mercado.
-
-La existencia de una plataforma y de márgenes brutos elevados es compatible con un modelo ligero en activos, pero no demuestra por sí sola la durabilidad de la ventaja competitiva ni la rentabilidad por cliente.
-
-### Dinámica competitiva
-
-La industria de viajes y alojamiento online está expuesta a competencia por huéspedes y anfitriones, cambios en preferencias y sensibilidad macroeconómica. [[BKNG]] es una referencia relevante dentro de viajes y reservas; [[CCL]] comparte exposición a la demanda de viajes, aunque su modelo de cruceros es distinto. La lista sectorial incluye también [[ANF]], [[DECK]] y [[HOG]], con posibles exposiciones más amplias al gasto discrecional, pero no se establece que compitan directamente con Airbnb.
+La competencia incluye hoteles, plataformas alternativas y canales directos. El desempeño también puede verse afectado por los ciclos de viaje, los ingresos disponibles y las preferencias de los consumidores. [[BKNG]] y [[CCL]] son referencias relacionadas del sector turístico; los materiales no proporcionan una comparación financiera directa.
 
 ## 3. Perfil Financiero
 
-Las métricas siguientes proceden de los inputs de investigación. No se proporcionan enlaces verificables ni metodología completa para todas las observaciones; deben tratarse como cifras reportadas en el paquete y validarse antes de utilizarlas en una valoración.
+Las cifras siguientes proceden del análisis AOIF. El paquete no incluye URLs de fuentes financieras verificables ni una serie histórica suficiente para reconstruir tendencias; deben tratarse como métricas reportadas en la investigación, no como una serie auditada o independientemente validada.
 
-| Métrica | Valor reportado | Período / fecha | Observaciones |
-|---|---:|---|---|
-| Ingresos | USD 8.399 mil millones | FY 2022 | Fuente indicada: Stock Analysis; URL no incluida en la evidencia disponible. |
-| Ingresos | USD 12.241 mil millones | FY 2025 | Fuente indicada: Stock Analysis; URL no incluida en la evidencia disponible. |
-| Crecimiento de ingresos | 16,66% | Período y metodología no especificados | AOIF; requiere validar definición y período. |
-| Margen operativo | 22,49% | Período no especificado | AOIF; requiere validar fuente y metodología. |
-| ROIC | 25,3% | Período no especificado | AOIF; requiere validar cálculo y período. |
-| Margen bruto TTM | 83,12% | TTM terminado el 2026-09-30 | Fuente indicada: Stock Analysis; URL no incluida en la evidencia disponible. |
-| FCF TTM | USD 5.012 mil millones | TTM terminado el 2026-09-30 | Fuente indicada: Stock Analysis; URL no incluida en la evidencia disponible. |
-| Current ratio | 1,73 | 2026-09-30 | Observación reportada; no constituye por sí sola un diagnóstico de liquidez. |
-| Crecimiento de ingresos a 3 años | No disponible | — | No validado por falta de fuentes enlazadas y entradas verificables. |
-| Crecimiento interanual del FCF | No disponible | — | No validado por falta de una serie comparable y fuentes enlazadas. |
+| Métrica | Valor reportado | Unidad / observación |
+|---|---:|---|
+| Crecimiento de ingresos | 16,66 | Porcentaje; período de comparación no especificado |
+| Margen operativo | 22,49 | Porcentaje; período no especificado |
+| ROIC | 25,3 | Porcentaje; período y método no especificados |
+| PER | 33,29 | Múltiplo; fecha y precio de referencia no detallados |
+| EV/EBITDA | 29,84 | Múltiplo; fecha y base de cálculo no detalladas |
+| FCF yield | 0 | Valor reportado; fórmula y período no especificados |
 
-El paquete describe una tendencia financiera como “estable”, pero no ofrece series completas para confirmar la trayectoria. Tampoco permite calcular de forma responsable la conversión de beneficio en FCF, pues no incluye los datos de flujo de caja operativo e inversión de capital utilizados en ese cálculo.
+### Tendencias y calidad financiera
 
-No se dispone de una serie validada de acciones diluidas, deuda, caja o recompras. Por tanto, la evolución de la dilución y la estructura de capital no puede evaluarse con rigor a partir de estos inputs.
+- AOIF calificó la tendencia financiera como **estable**, pero no aportó períodos comparables que permitan comprobar esa evaluación.
+- DDD no pudo calcular el CAGR de ingresos a tres años ni el crecimiento comparable del flujo de caja libre (FCF), porque faltaban fuentes verificables para los ratios.
+- No se proporcionan flujo de caja operativo, capex ni períodos comparables para calcular conversión de caja.
+- No hay una serie histórica de acciones diluidas que permita medir dilución o evolución de la asignación de capital.
+- La deuda neta/EBITDA no es evaluable con la evidencia disponible. No se incluye una estructura de capital detallada.
 
 ## 4. Management y Gobierno Corporativo
 
-El análisis AOIF califica la calidad del management como **buena**, el alineamiento de insiders como **moderado** y la asignación de capital como **neutral**. Sin embargo, los inputs no incluyen información sobre compensación, tenencia accionaria, decisiones de recompras, adquisiciones ni resultados de asignación de capital que permita comprobar esas calificaciones.
+AOIF calificó la calidad del management como **buena**, el alineamiento de insiders como **moderado** y la asignación de capital como **neutral**. No se aportan métricas, criterios detallados ni fuentes que permitan validar estas valoraciones.
 
-Tampoco se proporcionan datos sobre composición, independencia, experiencia o comités del board. No es posible evaluar de manera informada el gobierno corporativo ni el grado de alineamiento económico entre directivos y accionistas.
-
-**Conclusión:** evaluación preliminar, con validación incompleta por falta de evidencia específica sobre liderazgo, incentivos, propiedad accionaria y supervisión del board.
+Los materiales no incluyen información sobre propiedad accionaria de insiders, remuneración ejecutiva, composición del consejo de administración, independencia de sus miembros ni historial de decisiones de capital. Estas dimensiones quedan pendientes de verificación.
 
 ## 5. Tesis de Inversión
 
-La tesis favorable es que Airbnb puede aprovechar una plataforma global para conectar oferta y demanda de alojamientos y experiencias. La marca, la amplitud de la oferta, las herramientas digitales y los efectos de red potenciales podrían respaldar la participación de anfitriones y huéspedes. El análisis suministrado describe a Airbnb como líder competitivo, aunque estima su moat como estrecho.
+### Caso alcista, sujeto a validación
 
-Hay señales financieras compatibles con una operación escalable, pero no son concluyentes:
+1. **Marketplace global con marca y escala.** Airbnb conecta anfitriones y huéspedes en múltiples mercados; la marca y la escala podrían favorecer la liquidez local de la plataforma. (AOIF, análisis competitivo.)
+2. **Posible ventaja de red.** Una oferta amplia puede mejorar la utilidad para huéspedes y una demanda amplia puede atraer anfitriones. La evidencia disponible describe este mecanismo como potencial, pero no cuantifica su impacto ni persistencia.
+3. **Métricas financieras reportadas favorables.** AOIF reporta crecimiento de ingresos de 16,66%, margen operativo de 22,49% y ROIC de 25,3%. Como no se especifican períodos ni fuentes verificables, no deben interpretarse como prueba de una tendencia sostenible.
+4. **Potencial de generación de caja.** El FCF positivo y un margen bruto elevado se mencionan como señales compatibles con capacidad de generar caja; no bastan, por sí solos, para establecer calidad o crecimiento sostenible del FCF. (DDD, inferencias y limitaciones de evidencia.)
 
-- Los ingresos reportados aumentan de USD 8.399 mil millones en FY 2022 a USD 12.241 mil millones en FY 2025.
-- Se reporta un margen bruto TTM de 83,12% y FCF TTM de USD 5.012 mil millones al 2026-09-30.
-- AOIF reporta crecimiento de ingresos de 16,66%, margen operativo de 22,49% y ROIC de 25,3%; faltan período, metodología y validación independiente.
-
-La combinación de crecimiento, margen bruto y FCF podría permitir invertir en la plataforma si se mantiene, pero no prueba por sí misma la escalabilidad futura ni la calidad de la economía unitaria. El paquete clasifica la oportunidad como **“Investigación requerida”**, con puntuación general de 58 y prioridad de investigación de 77,77; estos puntajes dependen del marco usado y no son medidas independientes de valor intrínseco.
+**Conclusión provisional:** el negocio tiene características que justifican investigación adicional, pero la información disponible no permite demostrar la sostenibilidad del crecimiento, la conversión de caja ni una ventaja competitiva duradera. DDD clasifica la oportunidad como **“Investigación requerida”** y reporta una puntuación de descubrimiento de 77,77. AOIF deja la recomendación pendiente del comité de decisión.
 
 ## 6. Riesgos y Contra-Tesis
 
 ### Riesgos principales
 
-1. **Regulación:** restricciones a alquileres de corta duración, licencias, impuestos y requisitos operativos podrían reducir la oferta o elevar los costes. AOIF asigna a este riesgo impacto alto y probabilidad alta.
-2. **Demanda macroeconómica:** una desaceleración, inflación o eventos geopolíticos podrían debilitar el gasto discrecional y los viajes. AOIF asigna impacto alto y probabilidad media.
-3. **Competencia:** otros canales de reserva y alternativas de alojamiento podrían presionar la oferta, la demanda o la economía de la plataforma. Los inputs no cuantifican la cuota de mercado ni la intensidad competitiva.
-4. **Dependencia de viajes:** el modelo depende de reservas de estancias, experiencias y servicios y puede verse afectado por cambios en la demanda de viajes y en las condiciones del consumidor.
-5. **Evidencia financiera incompleta:** la falta de series con fuentes enlazadas impide validar el crecimiento de largo plazo, el FCF comparable y la evolución de márgenes.
-6. **Dilución:** no hay una serie interanual validada de acciones diluidas; su evolución no se puede evaluar.
+| Riesgo | Evaluación reportada | Implicación |
+|---|---|---|
+| Regulación local | Impacto alto; probabilidad alta (AOIF) | Restricciones, licencias, límites de noches o cambios regulatorios podrían reducir la oferta disponible. |
+| Competencia | Impacto medio; probabilidad alta (AOIF) | Hoteles, plataformas alternativas y canales directos podrían presionar el crecimiento, los precios o las comisiones. |
+| Ciclo y preferencias del consumidor | Riesgo cualitativo reportado por AOIF | La demanda puede variar con los ciclos de viaje, los ingresos disponibles y las preferencias. |
+| Evidencia financiera incompleta | Riesgo identificado por DDD | No se puede validar crecimiento comparable, calidad del beneficio, conversión de FCF ni evolución de acciones diluidas. |
+| Duración del moat | Evidencia insuficiente | No se cuantifica la resiliencia de los efectos de red ni la posibilidad de erosión competitiva o regulatoria. |
 
 ### Contra-tesis
 
-El crecimiento y los márgenes reportados podrían no persistir si se debilita la demanda, aumenta la competencia, se contrae la oferta por regulación o suben los costes de adquisición y retención. Además, no se aportan datos suficientes para confirmar cuota, ventaja competitiva duradera ni economía unitaria.
+La escala y la marca no garantizan que Airbnb mantenga su posición o su rentabilidad. La regulación puede limitar la oferta en mercados locales, mientras que la competencia y los canales directos pueden reducir la capacidad de la plataforma para atraer usuarios o sostener sus condiciones económicas. Además, las métricas financieras aportadas carecen de períodos y referencias verificables.
 
-### Triggers de falsación
+### Falsadores definidos en DDD
 
-- Deterioro sostenido de ingresos o FCF frente a los períodos reportados.
-- Erosión persistente del margen bruto respecto del 83,12% TTM reportado al 2026-09-30.
-- Evidencia de debilitamiento en oferta de anfitriones, retención, reservas o economía unitaria.
-- Cambios regulatorios que reduzcan materialmente la oferta o la viabilidad de operar en mercados relevantes.
+- Una serie verificable de ingresos que muestre una trayectoria incompatible con crecimiento sostenible.
+- Una serie comparable de FCF que evidencie deterioro persistente frente a los períodos reportados.
 
 ## 7. Catalizadores y Timeline
 
-Los inputs no identifican eventos corporativos fechados —como lanzamientos, cambios regulatorios concretos o anuncios programados— que puedan tratarse como catalizadores con una fecha esperada determinada.
+No se proporcionan fechas de resultados, calendario corporativo, guía futura ni eventos regulatorios específicos. Por tanto, no es posible asignar fechas esperadas concretas.
 
-| Catalizador potencial | Fecha esperada | Impacto potencial | Estado de la evidencia |
+| Catalizador de seguimiento | Fecha esperada | Impacto potencial | Condición para evaluarlo |
 |---|---|---|---|
-| Continuación del crecimiento de ingresos | Sin fecha específica; seguimiento de próximos resultados | Podría respaldar la expansión de la plataforma si se mantiene | Ingresos reportados de FY 2022 y FY 2025; fuente indicada: Stock Analysis, sin URL verificable en el paquete. |
-| Mantenimiento de la generación de FCF y del margen bruto | Sin fecha específica; seguimiento de próximos resultados | Podría sostener la capacidad de inversión si las métricas se mantienen | FCF TTM de USD 5.012 mil millones y margen bruto TTM de 83,12% al 2026-09-30; fuente indicada: Stock Analysis, sin URL verificable. |
-| Evolución regulatoria por mercado | No especificada | Puede afectar oferta, costes y acceso a mercados | Riesgo identificado por AOIF; no se enumeran medidas o fechas concretas. |
-
-No debe interpretarse la evolución de estas métricas como un catalizador fechado sin evidencia adicional.
+| Próxima actualización de resultados | No indicada | Podría aclarar la trayectoria de ingresos y FCF | Obtener períodos comparables y contrastar crecimiento, conversión de caja y márgenes. |
+| Evolución de acciones en circulación y asignación de capital | No indicada | Podría modificar la evaluación de retornos por acción y dilución | Obtener una serie histórica comparable de acciones diluidas y datos de asignación de capital. |
+| Cambios regulatorios locales | Sin evento concreto identificado | Podrían afectar la oferta disponible | Identificar mercados, medidas, fechas y exposición financiera específica. |
 
 ## 8. Marco de Valoración
 
-No puede estimarse de forma responsable un valor intrínseco con la información disponible. Faltan, entre otros elementos, una serie financiera normalizada, la definición y el período de las métricas de rentabilidad, supuestos de crecimiento y margen, y una base de valoración completamente documentada.
+No hay base suficiente para estimar un valor intrínseco independiente con rigor. AOIF señala que faltan, entre otros elementos, un precio de referencia y supuestos suficientes; DDD concluye que no se puede establecer un error de valoración con la evidencia disponible.
 
-### Datos de mercado reportados
+### Referencias observadas en el paquete
 
-| Observación | Valor | Fecha |
+| Referencia | Valor | Fecha / alcance |
 |---|---:|---|
-| Precio observado | USD 184,54 | 2026-12-01 |
-| Consenso de precio objetivo informado | USD 207,18 | 2026-12-02 |
-| Escenario bajista: objetivo de analistas usado como ancla | USD 164 | Horizonte 2027-12-02 |
-| Escenario alcista: objetivo de analistas usado como ancla | USD 245 | Horizonte 2027-12-02 |
+| Cotización observada | USD 176,82 | 2026-12-31 |
+| Consenso de precio objetivo reportado | USD 208,25 | 2026-12-31 |
+| Escenario bajista | USD 164 | Horizonte 2027-12-31; ancla en el extremo bajo observado del consenso, no valoración intrínseca |
+| Escenario alcista | USD 245 | Horizonte 2027-12-31; ancla en el extremo alto observado del consenso, no valoración intrínseca |
 
-Los extremos de los objetivos de analistas representan una dispersión de opiniones reportadas; no son una estimación independiente de valor intrínseco. La evidencia suministrada concluye que **no valida un error de valoración**.
+Los objetivos de analistas son referencias de escenario, no garantías ni estimaciones propias de valor. DDD advierte que no demuestran que el precio actual incorpore incorrectamente el crecimiento o los riesgos.
 
-AOIF reporta un PER de 34,72, EV/EBITDA de 31,23, FCF yield de 0% y margen de seguridad “insuficiente”. No se especifican fecha de referencia, período, definiciones ni fuentes de estos múltiplos, por lo que no deben tratarse como cifras verificadas ni comparables sin validación.
+### Enfoque de valoración pendiente
 
-### Enfoque y sensibilidad pendientes
-
-Una valoración posterior debería contrastar un enfoque de flujo de caja descontado con múltiplos comparables, una vez verificados los estados financieros y las definiciones. Las sensibilidades relevantes incluirían:
-
-- Crecimiento de ingresos y reservas.
-- Retención de huéspedes y anfitriones, coste de adquisición y economía unitaria.
-- Evolución del margen operativo y del FCF.
-- Efectos de cambios regulatorios sobre oferta y costes.
-- Múltiplos de salida y tasa de descuento.
-
-Los escenarios reportados están anclados a objetivos de analistas y no contienen supuestos financieros explícitos; por ello, no permiten un análisis fundamental de sensibilidad.
+Una valoración futura debería vincular los supuestos operativos —ingresos, márgenes, FCF, reinversión y acciones diluidas— con períodos comparables y fuentes verificables. El análisis de sensibilidad debería mostrar cómo cambia el resultado ante variaciones en crecimiento, márgenes, conversión de caja y dilución. Con la evidencia actual, no corresponde asignar una estimación de valor intrínseco ni concluir que existe margen de seguridad.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cuál es el mercado direccionable y cuál es la penetración por geografía, producto y segmento?
-2. ¿Cómo evolucionan el coste de adquisición, la retención, la oferta de anfitriones y la economía unitaria?
-3. ¿Qué tendencia muestran las noches y experiencias reservadas, el valor bruto de reservas, la tarifa efectiva y la mezcla de mercados?
-4. ¿Qué proporción del crecimiento reportado corresponde a volumen, precios, mezcla u otros factores?
-5. ¿Cuál es la serie comparable y documentada de ingresos, margen operativo, FCF, caja, deuda y acciones diluidas?
-6. ¿Cómo se calculan y a qué períodos corresponden el ROIC del 25,3%, el margen operativo del 22,49% y el crecimiento de ingresos del 16,66%?
-7. ¿Cuál es la exposición regulatoria por mercado y qué restricciones concretas están vigentes o previstas?
-8. ¿Cómo se compara la posición competitiva con plataformas como [[BKNG]] y otras alternativas de alojamiento? ¿Qué evidencia cuantitativa respalda la calificación de líder y la evaluación de moat estrecho?
-9. ¿Qué datos de compensación, propiedad de insiders, recompras, adquisiciones y composición del board permiten evaluar el gobierno corporativo?
-10. ¿Cuál es la base temporal y metodológica de los múltiplos reportados y de los objetivos de analistas?
+1. ¿Cuál es el crecimiento de ingresos comparable a tres años y cómo evoluciona frente a la reinversión?
+2. ¿Cómo han evolucionado el FCF y su conversión en períodos comparables, con definiciones consistentes de flujo de caja operativo y capex?
+3. ¿Qué proporción de la actividad y de los ingresos procede de alojamientos, experiencias y servicios?
+4. ¿Cómo evolucionan noches reservadas, valor bruto de reservas y resultados por región?
+5. ¿Cuál es la serie histórica de acciones diluidas y cómo se relaciona con la asignación de capital?
+6. ¿Cuál es la exposición de la oferta y de los resultados a restricciones regulatorias locales?
+7. ¿Qué evidencia cuantitativa respalda la persistencia de los efectos de red frente a hoteles, plataformas alternativas y reservas directas?
+8. ¿Cuál es la estructura de deuda y cuál es la deuda neta/EBITDA en períodos comparables?
+9. ¿Qué períodos, fuentes y metodologías respaldan las métricas reportadas de crecimiento, margen operativo, ROIC, PER, EV/EBITDA y FCF yield?
+10. ¿Qué calendario corporativo y de resultados permite fijar fechas para los catalizadores de seguimiento?
 
-**Estado de la tesis:** investigación requerida. Las métricas reportadas sugieren aspectos que merecen seguimiento, pero la evidencia disponible no basta para confirmar la durabilidad de la ventaja competitiva, validar la economía unitaria o concluir que la cotización contiene un error de valoración.
+**Estado de investigación:** investigación requerida; decisión de inversión pendiente.
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[AMZN|Amazon.com, Inc.]], [[ANF|Abercrombie & Fitch Co.]], [[AVY|Avery Dennison Corporation]], [[BKNG|Booking Holdings Inc.]], [[CCL|Carnival Corporation Ltd.]], [[DECK|Deckers Outdoor Corporation]], [[EBAY|eBay Inc.]], [[ETSY|Etsy, Inc.]], [[GM|General Motors Company]], [[HD|The Home Depot, Inc.]], [[HMC|Honda Motor Co., Ltd.]], [[HOG|Harley-Davidson, Inc.]], [[RACE|Ferrari N.V.]], [[ROST|Ross Stores, Inc.]], [[SBUX|Starbucks Corporation]], [[TJX|The TJX Companies, Inc.]], [[TM|Toyota Motor Corporation]], [[URBN|Urban Outfitters, Inc.]]
+- **Same Sector**: [[AMZN|Amazon.com, Inc.]], [[ANF|Abercrombie & Fitch Co.]], [[AVY|Avery Dennison Corporation]], [[BKNG|Booking Holdings Inc.]], [[CCL|Carnival Corporation Ltd.]], [[DECK|Deckers Outdoor Corporation]], [[EBAY|eBay Inc.]], [[ETSY|Etsy, Inc.]], [[GM|General Motors Company]], [[HD|The Home Depot, Inc.]], [[HMC|Honda Motor Co., Ltd.]], [[HOG|Harley-Davidson, Inc.]], [[ORLY|O'Reilly Automotive, Inc.]], [[RACE|Ferrari N.V.]], [[ROST|Ross Stores, Inc.]], [[SBUX|Starbucks Corporation]], [[TJX|The TJX Companies, Inc.]], [[TM|Toyota Motor Corporation]], [[URBN|Urban Outfitters, Inc.]]
 - **Same Industry**: [[BKNG|Booking Holdings Inc.]], [[CCL|Carnival Corporation Ltd.]]
