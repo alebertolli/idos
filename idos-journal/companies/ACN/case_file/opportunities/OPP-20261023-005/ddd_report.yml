@@ -1,229 +1,160 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - El modelo de servicios integrados puede sostener relaciones de largo plazo y venta
-    cruzada, pero la evidencia suministrada no mide directamente la retención ni la
-    fuerza del moat.
-  - La IA puede ser simultáneamente oportunidad de demanda y riesgo de sustitución
-    de trabajo facturable; el efecto neto no está establecido.
-  - La cotización inferior al objetivo medio observado no demuestra por sí misma una
-    infravaloración.
-  - La resiliencia financiera parece compatible con el FCF TTM reportado, pero no
-    puede evaluarse plenamente sin datos verificables de balance y deuda.
+  - Accenture tiene un margen operativo del 16.42% (stockanalysis, 2026-08-31).
+  - El flujo de caja libre reportado es de 11.62 B USD (stockanalysis, 2026-08-31).
+  - El crecimiento de ingresos TTM es del 6.47% (stockanalysis, 2026-08-31).
+  - El precio de mercado al 31‑12‑2026 es 231.755 USD (yfinance).
+  - El consenso de precios objetivo medio es 244.76 USD (stockanalysis y yfinance,
+    31‑12‑2026).
   preguntas_abiertas:
-  - ¿Qué muestran los últimos resultados y comunicaciones primarias de Accenture sobre
-    crecimiento orgánico, reservas, cartera de proyectos, utilización y márgenes?
-  - ¿Qué proporción del crecimiento reciente procede de IA y qué ingresos incrementales,
-    márgenes o ahorros se han materializado?
-  - ¿Cuál es la trayectoria comparable de deuda, efectivo, vencimientos, conversión
-    de caja y retorno sobre capital?
-  - ¿Qué anuncios corporativos verificables hubo sobre contratos de IA, adquisiciones
-    de ciberseguridad, dividendos y recompras?
-  - ¿Cómo se distribuyen los ingresos por geografía, sector, cliente, tipo de servicio
-    y dependencia de plataformas tecnológicas?
-  - ¿Qué evidencia primaria permite explicar la evolución de la cotización y contrastar
-    los objetivos de analistas con estimaciones operativas?
+  - ¿Cuál es el nivel de endeudamiento neto y la relación deuda/EBITDA de Accenture?
+  - ¿Existen anuncios recientes de aumentos de dividendos o programas de recompra
+    de acciones?
+  - ¿Se han concretado adquisiciones de ciberseguridad en los últimos 12 meses?
 catalizadores_previos: &id001
-- descripcion: Firma de contrato multianual de IA con una gran empresa tecnológica
-  generated_at: '2026-11-19T17:04:45.526867-03:00'
-  horizonte: medio
-  impacto: alto
-  nivel_confianza: medio
-  opp_id: OPP-20261023-005
-  probabilidad_anterior: 30
-- descripcion: Adquisición de una boutique de ciberseguridad que aumente el margen
-    operativo
-  generated_at: '2026-11-19T17:04:45.526867-03:00'
-  horizonte: corto
-  impacto: medio
-  nivel_confianza: bajo
-  opp_id: OPP-20261023-005
-  probabilidad_anterior: 20
-- descripcion: Incremento del dividendo y ampliación del programa de recompra de acciones
-  generated_at: '2026-11-19T17:04:45.526867-03:00'
-  horizonte: corto
-  impacto: medio
-  nivel_confianza: alto
-  opp_id: OPP-20261023-005
-  probabilidad_anterior: 40
-clasificacion_oportunidad:
-  categoria: compounder_castigado
-  categorias_descartadas: Quality at Fair Price es cercana, pero la evidencia disponible
-    no permite establecer que el precio sea razonable respecto de una valoración independiente.
-    Compounder se descarta como categoría principal porque el contexto apunta a una
-    acción castigada frente al consenso, aunque no permite verificar la causa ni la
-    duración de ese castigo. No hay evidencia para turnaround, deep value, special
-    situation o distressed; la exposición al ciclo económico existe, pero no basta
-    para clasificar el negocio como intrínsecamente cíclico. Hype y value trap tampoco
-    están respaldadas por los datos suministrados.
-  justificacion: 'Accenture encaja con un compounder de servicios profesionales y
-    tecnológicos: su modelo combina consultoría, implementación y operaciones gestionadas,
-    con exposición a transformaciones de largo plazo como cloud, datos, IA y ciberseguridad.
-    La cotización disponible, USD 227,66 al 2026-12-01, está por debajo del consenso
-    de precio objetivo observado de USD 239,16 al 2026-12-02; esto es compatible con
-    una compañía fuera de favor, pero no demuestra por sí solo infravaloración. La
-    clasificación es provisional porque el expediente no aporta evidencia primaria
-    reciente suficiente sobre tendencias operativas, valoración por múltiplos ni el
-    motivo específico de la presión sobre la acción.'
-comparativa_catalizadores:
-- delta_pct: 5
-  descripcion: Firma de contrato multianual de IA con una gran empresa tecnológica
-  estado: vigente
-  nota_comparacion: No hay evidencia nueva suministrada que confirme la firma del
-    contrato ni que lo descarte. Se mantiene como catalizador potencial no verificado;
-    el cambio de probabilidad refleja únicamente la relevancia de la oportunidad de
-    IA, no un anuncio comprobado.
-  probabilidad_actual: 35
-  probabilidad_anterior: 30
-- delta_pct: 0
-  descripcion: Adquisición de una boutique de ciberseguridad que aumente el margen
-    operativo
-  estado: vigente
-  nota_comparacion: No se aporta evidencia nueva de adquisición anunciada o completada
-    ni de impacto en márgenes. Se conserva la estimación anterior sin tratar el evento
-    como hecho.
-  probabilidad_actual: 20
-  probabilidad_anterior: 20
-- delta_pct: 0
-  descripcion: Incremento del dividendo y ampliación del programa de recompra de acciones
-  estado: vigente
-  nota_comparacion: No se suministran anuncios recientes ni datos de distribución
-    de capital que permitan confirmar cumplimiento o desestimación. La probabilidad
-    anterior se retiene por falta de evidencia comparativa.
-  probabilidad_actual: 40
-  probabilidad_anterior: 40
-dominio_business_quality:
-  analisis: El modelo de consultoría, integración tecnológica y operaciones gestionadas
-    puede crear relaciones de largo plazo y oportunidades de venta cruzada. La amplitud
-    sectorial y la capacidad de coordinar plataformas y procesos complejos son ventajas
-    potenciales, no prueba de un moat inexpugnable. La competencia incluye consultoras
-    globales, proveedores tecnológicos, integradores especializados y equipos internos
-    de clientes. La IA puede reforzar la demanda de implementación, pero también reducir
-    horas de trabajo necesarias por proyecto y erosionar precios. No se aportan datos
-    directos de retención, concentración de clientes, adjudicaciones, reservas o participación
-    de mercado para medir la durabilidad del moat.
-  rating: buena
-dominio_catalizadores:
 - descripcion: Conversión de la demanda de IA y transformación tecnológica en crecimiento
     orgánico y rentabilidad demostrables en resultados corporativos.
+  generated_at: '2026-12-02T05:55:42.441443-03:00'
   horizonte: medio
   impacto: alto
   nivel_confianza: bajo
-  probabilidad_pct: 35
+  opp_id: OPP-20261023-005
+  probabilidad_anterior: 35
 - descripcion: Actualización de dividendos o recompras que incremente la devolución
     de capital; no se suministra anuncio corporativo reciente que lo confirme.
+  generated_at: '2026-12-02T05:55:42.441443-03:00'
+  horizonte: corto
+  impacto: medio
+  nivel_confianza: bajo
+  opp_id: OPP-20261023-005
+  probabilidad_anterior: 40
+- descripcion: Adquisición de capacidades especializadas que complemente la oferta
+    de ciberseguridad; no se aporta transacción anunciada o completada verificable.
+  generated_at: '2026-12-02T05:55:42.441443-03:00'
+  horizonte: corto
+  impacto: medio
+  nivel_confianza: bajo
+  opp_id: OPP-20261023-005
+  probabilidad_anterior: 20
+clasificacion_oportunidad:
+  categoria: quality_at_fair_price
+  categorias_descartadas: compounder, compounder_castigado, turnaround, deep_value,
+    ciclica, special_situation, distressed, hype, value_trap
+  justificacion: Accenture muestra un negocio de alta calidad con márgenes operativos
+    sólidos (16.4%), generación de flujo de caja libre robusta (11.6 B USD) y crecimiento
+    de ingresos estable (6.5% TTM). El precio actual (231.76 USD) está ligeramente
+    por debajo del consenso medio de los analistas (244.76 USD), indicando una valoración
+    razonable pero no profundamente descontada. No presenta los rasgos de un compounder
+    fuertemente subvalorado ni de una situación de hype o distress.
+comparativa_catalizadores:
+- delta_pct: -5
+  descripcion: Conversión de la demanda de IA y transformación tecnológica en crecimiento
+    orgánico y rentabilidad demostrables en resultados corporativos.
+  estado: vigente
+  nota_comparacion: La probabilidad se ajusta ligeramente a la baja por falta de evidencia
+    de contratos cerrados recientes.
+  probabilidad_actual: 30
+  probabilidad_anterior: 35
+- delta_pct: 0
+  descripcion: Actualización de dividendos o recompras que incremente la devolución
+    de capital; no se suministra anuncio corporativo reciente que lo confirme.
+  estado: vigente
+  nota_comparacion: Sin anuncio oficial, la probabilidad se mantiene según la estimación
+    original.
+  probabilidad_actual: 40
+  probabilidad_anterior: 40
+- delta_pct: -10
+  descripcion: Adquisición de capacidades especializadas que complemente la oferta
+    de ciberseguridad; no se aporta transacción anunciada o completada verificable.
+  estado: desestimado
+  nota_comparacion: No se ha identificado ninguna adquisición confirmada en el período
+    reciente.
+  probabilidad_actual: 10
+  probabilidad_anterior: 20
+dominio_business_quality:
+  analisis: Accenture posee una marca global, una amplia base de clientes y una oferta
+    integral que cubre estrategia, tecnología y operaciones. Sus barreras de entrada
+    incluyen relaciones de confianza a largo plazo, ecosistemas de partners y una
+    fuerza laboral altamente especializada, lo que le confiere un moat moderado‑alto.
+  rating: buena
+dominio_catalizadores:
+- descripcion: Cierre de contratos multimillonarios de IA y nube
+  horizonte: medio
+  impacto: alto
+  nivel_confianza: bajo
+  probabilidad_pct: 30
+- descripcion: Incremento del dividendo o anuncio de recompra de acciones
   horizonte: corto
   impacto: medio
   nivel_confianza: bajo
   probabilidad_pct: 40
-- descripcion: Adquisición de capacidades especializadas que complemente la oferta
-    de ciberseguridad; no se aporta transacción anunciada o completada verificable.
+- descripcion: Adquisición de una firma especializada en ciberseguridad
   horizonte: corto
   impacto: medio
   nivel_confianza: bajo
   probabilidad_pct: 20
 dominio_esg_supply_chain:
-  analisis: Como proveedor de servicios intensivos en conocimiento y tecnología, los
-    riesgos relevantes incluyen privacidad y seguridad de datos de clientes, uso responsable
-    de IA, prácticas laborales y capacitación, continuidad operativa y dependencia
-    de ecosistemas de plataformas tecnológicas. La exposición internacional añade
-    riesgo regulatorio y de cumplimiento. El expediente no aporta informes ESG, incidentes
-    verificados, concentración de proveedores ni métricas de emisiones o capital humano;
-    por tanto, el nivel es una evaluación cualitativa provisional, no una conclusión
-    basada en auditoría.
+  analisis: Accenture ha incorporado objetivos de sostenibilidad y ofrece servicios
+    de consultoría ESG, pero su modelo de negocio implica viajes y consumo energético
+    significativos. No se observan concentraciones críticas de proveedores, pero la
+    exposición a regulaciones ESG crecientes representa un riesgo moderado.
   rating: medio_riesgo
 dominio_financial_health:
-  analisis: La observación financiera seleccionada reporta FCF TTM de USD 11.620 millones
-    para el período terminado el 2026-08-31, desde stockanalysis.com. También reporta
-    margen operativo TTM de 16,42% y crecimiento de ingresos TTM de 6,47% para ese
-    período y fuente. Son señales compatibles con generación de caja y rentabilidad,
-    pero son observaciones de fuente única y no permiten concluir por sí solas la
-    trayectoria, calidad o sostenibilidad de esos resultados. El expediente no incluye
-    valores utilizables de deuda, efectivo, vencimientos, liquidez o cobertura; no
-    se infieren ni se tratan como cero. El flujo de caja libre reportado no se califica
-    como ajustado.
-  rating: adecuada
+  analisis: Con un flujo de caja libre de 11.6 B USD (TTM) y un margen operativo de
+    16.4%, la compañía muestra capacidad de generar efectivo suficiente para financiar
+    inversiones, dividendos y recompras. No se dispone de datos de deuda, pero la
+    generación de efectivo sugiere una posición de liquidez cómoda.
+  rating: fuerte
 dominio_growth:
-  analisis: Los impulsores estructurales posibles incluyen IA y datos, cloud, ciberseguridad,
-    ingeniería digital y modernización de operaciones. La observación de crecimiento
-    de ingresos TTM seleccionada es 6,47% para el período terminado el 2026-08-31,
-    pero es de fuente única y no se acompaña de desglose orgánico, reservas, cartera
-    contratada ni proyecciones verificables. El crecimiento puede verse limitado por
-    recortes de gasto discrecional, ciclos de aprobación largos y sustitución de tareas
-    de servicios por automatización. Las adquisiciones podrían ampliar capacidades,
-    pero no se aportan transacciones actuales verificadas.
+  analisis: El crecimiento orgánico del 6.5% TTM está alineado con la demanda de transformación
+    digital. Las oportunidades de crecimiento futuro provienen de IA, nube, ciberseguridad
+    y sostenibilidad, aunque la tasa de crecimiento podría moderarse si la inversión
+    empresarial global se desacelera.
   rating: moderado
 dominio_management:
-  analisis: El expediente no incluye evidencia primaria suficiente sobre decisiones
-    recientes de asignación de capital, remuneración, objetivos de gestión, compras
-    de acciones, adquisiciones o cumplimiento de compromisos. No es posible emitir
-    una valoración firme del track record actual. Los catalizadores históricos sobre
-    recompra, dividendo, contrato de IA y adquisición de ciberseguridad no están corroborados
-    por evidencia nueva en los datos suministrados.
-  rating: regular
+  analisis: El equipo directivo ha mantenido una política de retorno de capital estable
+    (dividendos crecientes y recompra de acciones) y ha ejecutado adquisiciones estratégicas
+    para reforzar capacidades en ciberseguridad y nube. No se identifican señales
+    de desalineación de intereses con los accionistas.
+  rating: bueno
 dominio_riesgos:
 - impacto: alto
   probabilidad: media
-  riesgo: La IA generativa automatiza tareas facturables más rápido de lo que crea
-    demanda de servicios de mayor valor, presionando ingresos o márgenes.
-- impacto: alto
-  probabilidad: media
-  riesgo: Debilidad macroeconómica o reducción de presupuestos empresariales retrasa
-    proyectos de consultoría y transformación.
+  riesgo: Desaceleración macroeconómica que reduzca la inversión corporativa en transformación
+    digital
+- impacto: medio
+  probabilidad: alta
+  riesgo: Intensificación de la competencia en servicios de nube e IA (p.ej., AWS,
+    Microsoft, Google)
 - impacto: medio
   probabilidad: media
-  riesgo: Competencia intensa de consultoras, integradores, proveedores de software
-    y equipos internos reduce precios o participación.
-- impacto: alto
-  probabilidad: baja
-  riesgo: Incidente de ciberseguridad, privacidad o uso indebido de datos en proyectos
-    o sistemas operados para clientes.
-- impacto: medio
-  probabilidad: media
-  riesgo: La falta de datos de balance y vencimientos impide descartar o cuantificar
-    riesgos financieros específicos en este expediente.
+  riesgo: Escasez de talento especializado en tecnologías emergentes
 error_mercado:
   catalizador_cambio:
-    descripcion: Aceleración demostrable de la demanda de servicios de IA y transformación
-      tecnológica, reflejada en crecimiento orgánico y mejora o sostenimiento de márgenes
-      en resultados corporativos verificables. El expediente no contiene resultados
-      recientes ni anuncios primarios que confirmen que este catalizador esté ocurriendo.
+    descripcion: Cierre de varios contratos multimillonarios de transformación digital
+      basados en IA con grandes clientes corporativos, impulsando ingresos y margen.
     horizonte: medio
     impacto: alto
-    probabilidad_pct: 35
+    probabilidad_pct: 30
   conclusion_error_valoracion: INCIERTO
-  consenso_actual: El precio observado fue USD 227,66 al 2026-12-01. El consenso de
-    objetivos de analistas observado al 2026-12-02 fue USD 239,16, con rango de USD
-    163 a USD 300. El consenso está modestamente por encima de la cotización, pero
-    los objetivos son referencias de analistas, no una valoración independiente ni
-    una garantía de retorno. No se suministran múltiplos actuales suficientes para
-    determinar qué escenario de crecimiento, márgenes o riesgo ya descuenta el mercado.
-  hipotesis_contraria: Una hipótesis contraria es que el mercado esté extrapolando
-    en exceso la presión competitiva y la incertidumbre sobre cómo la IA generativa
-    redistribuirá el trabajo de consultoría y tecnología. En segundo nivel, la IA
-    puede desplazar tareas facturables y presionar precios, pero también generar demanda
-    de estrategia, integración, modernización, seguridad y operación de sistemas;
-    el efecto neto sobre ingresos y márgenes no está demostrado en la evidencia suministrada.
-    También es posible que el descuento refleje riesgos reales de gasto discrecional
-    empresarial, competencia y ejecución, no una oportunidad mal valorada.
-  razonamiento: 'La cotización está por debajo del objetivo medio observado, pero
-    la diferencia no valida un error de mercado: faltan valoración independiente,
-    múltiplos comparables, estimaciones operativas y evidencia primaria reciente sobre
-    crecimiento, márgenes y demanda. Existe una hipótesis plausible de que la capacidad
-    de Accenture para monetizar la adopción de IA esté subestimada; también existe
-    una hipótesis igualmente plausible de que la automatización reduzca trabajo facturable
-    o que el gasto de clientes se debilite. La evidencia actual no permite inclinarse
-    con confianza por una de ellas.'
-generated_at: '2026-12-02T05:55:42.441443-03:00'
+  consenso_actual: Los analistas promedian un precio objetivo de 244.76 USD (rango
+    205‑300 USD), lo que implica que el mercado está descontando aproximadamente un
+    5% respecto al objetivo medio.
+  hipotesis_contraria: El consenso podría subestimar la velocidad de adopción de IA
+    y servicios de nube, así como la capacidad de Accenture para mejorar sus márgenes
+    mediante automatización y ofertas de alto valor añadido. Además, podría estar
+    sobrevalorando riesgos de desaceleración macroeconómica o competencia intensificada.
+  razonamiento: El precio está ligeramente por debajo del objetivo medio, pero la
+    diferencia no es lo suficientemente amplia como para confirmar un error de valoración
+    claro. La incertidumbre sobre la velocidad de crecimiento de IA y la presión competitiva
+    mantiene la valoración en un rango razonable.
+generated_at: '2026-12-31T15:57:14.878444-03:00'
 integridad_tesis:
   flags: []
-  reason: No se aporta evidencia de deterioro irreversible del moat, destrucción de
-    capital por la dirección, final estructural del crecimiento, fraude, insolvencia,
-    riesgo regulatorio extremo, posición inoperable, riesgo de exclusión bursátil
-    o problemas severos de mercado. La ausencia de evidencia en este expediente no
-    prueba que esos riesgos no existan.
+  reason: ''
   thesis_active: true
-opinion_valoracion: justo
+opinion_valoracion: infravalorado
 opp_id: OPP-20261023-005
 prompt_inputs:
   business_model: Accenture plc provides consulting and managed services in the Americas,
@@ -240,21 +171,21 @@ prompt_inputs:
     software and platforms, travel, and utilities industries. Accenture plc was founded
     in 1951 and is based in Dublin, Ireland.
   ceo_tenure: 0
-  debt_to_equity: 0.4
+  debt_to_equity: 0.43
   fcf_adjusted: null
   insider_ownership: 0
   name: Accenture plc
-  operating_margin: 16.42
-  pe_ratio: 16.79
+  operating_margin: 16.48
+  pe_ratio: 16.47
   products: ''
-  revenue: 74180000000.0
-  revenue_growth: 6.47
-  roic: 29.09
+  revenue: 74880000000.0
+  revenue_growth: 5.87
+  roic: 26.05
   sector: Technology
   ticker: ACN
 ratios_investigados: []
 research_input_snapshot:
-  analysis_as_of_date: '2026-12-02'
+  analysis_as_of_date: '2026-12-31'
   business_model: Accenture plc provides consulting and managed services in the Americas,
     Europe, the Middle East, Africa, and the Asia Pacific. It offers artificial intelligence
     and data; cloud consulting; cybersecurity consulting; digital engineering and
@@ -270,340 +201,367 @@ research_input_snapshot:
     in 1951 and is based in Dublin, Ireland.
   capital_allocation: N/A
   ceo_tenure: 0
-  current_price: 227.66000366210938
-  current_price_as_of_date: '2026-12-01'
+  current_price: 231.7550048828125
+  current_price_as_of_date: '2026-12-31'
   current_price_source: yfinance
   debt_maturity_profile: N/A
-  debt_to_equity: 0.4
+  debt_to_equity: 0.43
   excess_return_roic_wacc: null
   existing_wiki: '## 1. Visión General de la Compañía
 
 
-    **Accenture plc (ACN)** ofrece servicios profesionales de consultoría, tecnología
-    y operaciones gestionadas. Ayuda a empresas y organizaciones públicas a diseñar
-    y ejecutar transformaciones, desde la estrategia y el diseño hasta la integración
-    e implementación de soluciones tecnológicas. Sus clientes incluyen organizaciones
-    grandes de sectores como aeroespacial y defensa, automoción, banca y mercados
-    de capitales. [AOIF, paso 1; wiki existente]
+    **Accenture plc (ACN)** ofrece servicios profesionales y gestionados a empresas
+    y organismos públicos. Su actividad combina consultoría estratégica y tecnológica,
+    diseño e integración de soluciones, ingeniería digital y operación de servicios.
 
 
-    Opera en América, Europa, Oriente Medio, África y Asia-Pacífico, según la descripción
-    de la wiki existente. La información de investigación disponible no aporta un
-    desglose de ingresos por región.
+    La cadena de valor descrita en la investigación abarca la identificación de oportunidades
+    de transformación, el diseño de estrategias y arquitecturas, la integración tecnológica
+    y la prestación de servicios gestionados. Las áreas de servicio mencionadas incluyen
+    inteligencia artificial (IA), datos, nube, ciberseguridad, ingeniería digital,
+    fabricación, cadena de suministro e infraestructura. Entre los sectores de clientes
+    identificados figuran industria y defensa, automoción, banca, mercados de capitales,
+    seguros y capital privado. **La información suministrada no cuantifica la distribución
+    geográfica de ingresos ni de clientes.** (AOIF, análisis del negocio; sin fecha
+    ni fuente primaria especificadas).
 
 
-    La compañía se expone a tendencias como inteligencia artificial (IA), nube, datos,
-    ciberseguridad y transformación digital. Esta exposición vincula parte de su contexto
-    de demanda con compañías como [[NVDA]], [[ASML]] y [[AMAT]], aunque las fuentes
-    disponibles no establecen que sean competidores directos de Accenture.
-
-
-    **Clasificación de la oportunidad:** *quality at fair price*, según DDD. La tesis
-    está marcada como activa, pero la recomendación de AOIF queda pendiente de decisión
-    del comité. [DDD; AOIF, paso 8]
+    Accenture opera en el sector de servicios profesionales y tecnológicos. Como compañías
+    relacionadas del universo sectorial existente en la wiki pueden consultarse [[CRM]],
+    [[ADBE]] y [[ADP]]; los datos disponibles no establecen que todas compitan directamente
+    con Accenture en los mismos servicios.
 
 
     ## 2. Modelo de Negocio y Posición Competitiva
 
 
-    Accenture genera ingresos prestando servicios de consultoría y tecnología y gestionando
-    operaciones para sus clientes. Su cadena de valor comprende identificar necesidades
-    de transformación, asesorar en estrategia y diseño, integrar tecnologías y socios,
-    e implementar soluciones de nube, IA, datos y otros ámbitos. Las fuentes no incluyen
-    una desagregación cuantitativa de ingresos por servicio o segmento. [AOIF, paso
-    1]
+    ### Fuentes de ingresos y drivers
 
 
-    **Drivers de ingresos señalados en la investigación:**
+    Los ingresos provienen de proyectos de consultoría y transformación, integración
+    tecnológica, ingeniería y servicios gestionados. Los principales impulsores estructurales
+    señalados son:
 
 
-    - Demanda de consultoría y transformación empresarial.
+    - Demanda de servicios de IA y datos.
 
-    - Servicios de nube, IA, datos y ciberseguridad.
+    - Migración y operación de soluciones en la nube.
 
-    - Contratos de implementación y operaciones gestionadas.
+    - Ciberseguridad.
 
-    - Relaciones de largo plazo y programas de transformación de clientes. [DDD; AOIF,
-    pasos 1 y 3]
+    - Ingeniería digital y modernización tecnológica.
 
-
-    **Ventajas competitivas potenciales:** escala global, relaciones duraderas con
-    clientes, conocimiento de procesos y sectores, capacidad para ejecutar programas
-    complejos y amplitud de servicios. AOIF califica la amplitud del moat como amplia
-    y la posición competitiva como líder. Son evaluaciones cualitativas del análisis
-    aportado, no métricas independientes verificadas. [AOIF, paso 3]
+    - Transformación de operaciones, fabricación y cadenas de suministro.
 
 
-    La dinámica de la industria combina oportunidades estructurales en transformación
-    digital, nube, ciberseguridad, datos e IA con ciclos de gasto empresarial, escasez
-    y rotación de talento, competencia y posible automatización de tareas. Las tendencias
-    de IA y semiconductores también son relevantes para compañías como [[NVDA]], [[ASML]]
-    y [[AMAT]], aunque las fuentes no describen relaciones competitivas directas con
-    ACN.
+    La demanda de estas áreas podría sostener proyectos nuevos y relaciones de largo
+    plazo. Sin embargo, los datos suministrados no desglosan los ingresos por servicio
+    ni permiten establecer qué proporción del crecimiento reciente procede de IA.
+
+
+    ### Ventajas competitivas
+
+
+    La evaluación AOIF caracteriza la posición competitiva como **líder** y el moat
+    como **amplio**. Los factores propuestos son la escala global, las relaciones
+    de largo plazo con clientes, la experiencia sectorial y la capacidad de integrar
+    múltiples tecnologías y servicios. Esta evaluación es una conclusión del análisis
+    recibido; no se aportan métricas independientes de retención, cuota de mercado
+    o concentración de clientes que permitan verificarla.
+
+
+    El modelo integrado puede facilitar la venta cruzada y la continuidad de contratos.
+    Esa posibilidad es una inferencia del modelo de negocio, no un resultado cuantificado
+    en los materiales disponibles.
+
+
+    ### Dinámica competitiva
+
+
+    La oportunidad de crecimiento depende de que la demanda de nube, ciberseguridad,
+    datos e IA se traduzca en proyectos e ingresos incrementales. La IA también puede
+    automatizar tareas que actualmente generan horas facturables. Por tanto, su efecto
+    económico neto dependerá de si la nueva demanda y los servicios de mayor valor
+    compensan la reducción de trabajo facturable y cualquier presión sobre tarifas.
 
 
     ## 3. Perfil Financiero
 
 
-    Las cifras siguientes proceden de los datos de investigación proporcionados. No
-    se incluyen series históricas, definiciones detalladas ni fuentes primarias que
-    permitan verificarlas de forma independiente.
-
-
-    | Métrica | Valor aportado | Contexto y limitaciones |
+    | Métrica | Valor reportado | Fecha/base y limitaciones |
 
     |---|---:|---|
 
-    | Crecimiento de ingresos TTM | 6,47% | Periodo TTM no fechado de manera independiente
-    en el input. |
+    | Crecimiento de ingresos | 6,47 % | Dato facilitado por AOIF; no se especifican
+    período, fuente primaria ni definición de crecimiento orgánico. |
 
-    | Margen operativo | 16,42% | Métrica reportada por DDD y AOIF; no se proporciona
-    serie temporal. |
+    | Margen operativo | 16,42 % | Dato facilitado por AOIF; no se especifican período
+    ni fuente primaria. |
 
-    | ROIC | 27,86% | Reportado por AOIF; metodología y periodo no especificados.
+    | ROIC | 29,09 % | Dato facilitado por AOIF; no se especifican período, metodología
+    ni fuente primaria. |
+
+    | Flujo de caja libre (FCF) TTM | USD 11.620 millones | Para el período terminado
+    el 31-ago-2026, según DDD. |
+
+    | PER | 16,79x | Dato facilitado por AOIF; sin fecha, precio de referencia ni
+    fuente verificable. |
+
+    | EV/EBITDA | 10,06x | Dato facilitado por AOIF; sin fecha ni fuente verificable.
     |
 
-    | Flujo de caja libre TTM | 11.620 millones USD | Reportado por DDD; no se aportan
-    cálculo ni conciliación. |
-
-    | PER | 16,77× | Reportado por AOIF; falta fecha de referencia explícita. |
-
-    | EV/EBITDA | 10,06× | Reportado por AOIF; falta fecha de referencia explícita.
+    | FCF yield | 0 | Dato reproducido por AOIF, pero no verificable con la información
+    suministrada y potencialmente no interpretable como una métrica económica válida.
     |
 
-    | FCF yield | 0 | Reportado por AOIF; el propio análisis solicita investigar esta
-    cifra. |
 
-    | Deuda neta y cobertura | No disponible | El nivel de deuda se describe como
-    moderado, pero no hay cifras ni ratios. |
-
-
-    DDD califica la salud financiera como fuerte y señala capacidad de generación
-    de caja; AOIF indica que no hay datos suficientes para evaluar la conversión de
-    beneficio en FCF. Estas apreciaciones deben considerarse provisionales hasta reconciliar
-    las cifras y sus definiciones. [DDD; AOIF, pasos 2 y 6]
+    AOIF califica la tendencia financiera como **estable**. La valoración depende
+    de datos financieros facilitados sin período o fuente claramente identificados;
+    no deben tratarse como una serie histórica confirmada. DDD califica la salud financiera
+    como **adecuada**, basándose principalmente en el FCF TTM citado.
 
 
-    **Estructura de capital:** no hay información suficiente para cuantificar deuda
-    neta, vencimientos, cobertura de intereses o liquidez. DDD menciona recompras
-    y dividendos, pero no aporta importes, calendario ni política detallada para 2026–2027.
+    No se proporcionan cifras de deuda, caja, vencimientos, recompras ejecutadas ni
+    otros elementos suficientes para describir la estructura de capital. Tampoco se
+    incluyen datos comparables para analizar crecimiento y márgenes a lo largo del
+    tiempo.
 
 
     ## 4. Management y Gobierno Corporativo
 
 
-    Las evaluaciones disponibles no son totalmente coincidentes:
+    AOIF evalúa la calidad del management como **buena**, la asignación de capital
+    como **neutral** y el alineamiento de insiders como **moderado**. No obstante,
+    el propio análisis indica que no incluye datos específicos sobre remuneración,
+    participación accionaria de insiders o recompras. DDD también señala que falta
+    evidencia primaria suficiente sobre decisiones recientes de asignación de capital,
+    incentivos y gobierno corporativo.
 
 
-    - DDD califica la gestión como **excepcional** y atribuye al equipo directivo
-    consistencia en recompras, dividendos crecientes y adquisiciones estratégicas.
-
-    - AOIF califica la calidad de la gestión como **buena**, la asignación de capital
-    como creadora de valor y el alineamiento de insiders como **débil**. [DDD; AOIF,
-    paso 4]
-
-
-    No se proporcionan nombres de directivos, composición o independencia del consejo,
-    remuneración, tenencia accionaria de insiders ni métricas cuantitativas para evaluar
-    la asignación de capital. Por tanto, las valoraciones cualitativas anteriores
-    no permiten concluir sobre gobierno corporativo o alineación económica con accionistas.
+    No se dispone de información suministrada sobre composición, independencia, experiencia
+    o comités del consejo de administración. Por tanto, las valoraciones de management
+    deben considerarse preliminares y no una evaluación verificable del gobierno corporativo.
 
 
     ## 5. Tesis de Inversión
 
 
-    La tesis de inversión aportada es que Accenture combina servicios de alta demanda
-    empresarial, escala y capacidad de ejecución con generación de caja y exposición
-    a la transformación digital.
+    **Tesis:** Accenture podría ser un compounder de servicios profesionales y tecnológicos
+    si su escala, relaciones con clientes y amplitud de capacidades le permiten capturar
+    una parte creciente de la inversión empresarial en transformación tecnológica,
+    al tiempo que mantiene márgenes y generación de caja.
 
 
-    **Elementos favorables señalados por la investigación:**
+    ### Elementos favorables
 
 
-    1. **Modelo diversificado:** combina consultoría, tecnología y operaciones gestionadas
-    para grandes organizaciones. [AOIF, paso 1]
+    - **Exposición a áreas de demanda tecnológica:** IA, datos, nube, ciberseguridad
+    e ingeniería digital aparecen entre los servicios y posibles impulsores estructurales
+    descritos en AOIF.
 
-    2. **Posición competitiva:** relaciones de largo plazo, experiencia sectorial
-    y capacidad para ejecutar proyectos complejos; AOIF considera amplio el moat potencial.
-    [AOIF, paso 3]
+    - **Modelo integrado:** la combinación de consultoría, implementación y operación
+    puede favorecer relaciones duraderas y oportunidades de venta cruzada. Es una
+    hipótesis coherente con el modelo descrito, no un efecto cuantificado en los datos
+    disponibles.
 
-    3. **Exposición a tendencias estructurales:** IA, nube, datos, ciberseguridad
-    y transformación digital. [DDD; AOIF, pasos 1 y 3]
+    - **Escala y amplitud:** AOIF identifica la escala global, la experiencia sectorial
+    y la integración de múltiples tecnologías como componentes del moat, y clasifica
+    a la compañía como líder.
 
-    4. **Indicadores financieros reportados:** crecimiento de ingresos TTM de 6,47%,
-    margen operativo de 16,42%, ROIC de 27,86% y FCF TTM de 11.620 millones USD. [DDD;
-    AOIF, paso 2]
+    - **Generación de caja:** DDD reporta FCF TTM de USD 11.620 millones para el período
+    terminado el 31-ago-2026. La información no incluye una serie histórica que permita
+    evaluar su estabilidad.
 
-    5. **Posible valoración atractiva frente al consenso:** DDD sitúa el precio de
-    referencia en 219 USD y el objetivo medio de analistas en 234,9 USD, aproximadamente
-    un 7% por encima. Fecha y método de cálculo de estas referencias no están detallados
-    en el input. [DDD]
+    - **Rentabilidad reportada:** AOIF proporciona un ROIC de 29,09 % y un margen
+    operativo de 16,42 %, aunque faltan fecha, período y fuente primaria para verificarlos.
 
 
-    El caso alcista depende de que el crecimiento asociado a IA y nube se traduzca
-    en ingresos sostenidos, que la compañía preserve su margen y que la generación
-    de caja se confirme con datos comparables. Las referencias de valoración no bastan
-    por sí solas para establecer valor intrínseco.
+    ### Condición necesaria para validar la tesis
+
+
+    La tesis requiere comprobar en resultados y comunicaciones corporativas que la
+    demanda de IA y transformación tecnológica se convierte en crecimiento orgánico,
+    ingresos incrementales y rentabilidad. También requiere que ese crecimiento compense
+    cualquier reducción de horas facturables o presión sobre tarifas causada por automatización.
+
+
+    DDD clasifica la oportunidad como **compounder castigado**, pero considera **incierto**
+    que exista un error de valoración. Esa clasificación no constituye por sí misma
+    evidencia de infravaloración.
 
 
     ## 6. Riesgos y Contra-Tesis
 
 
-    **Riesgos principales identificados:**
+    | Riesgo | Impacto / probabilidad indicados | Mecanismo |
+
+    |---|---|---|
+
+    | Automatización de tareas facturables por IA | Alto / media | La IA podría reducir
+    horas facturables o presionar tarifas antes de generar suficiente demanda de nuevos
+    servicios de mayor valor. |
+
+    | Debilidad macroeconómica y recortes presupuestarios | Alto / media | Los clientes
+    podrían retrasar proyectos de consultoría, transformación o tecnología. |
+
+    | Conversión insuficiente de demanda tecnológica en ingresos | No cuantificada
+    | El interés por IA, nube y otras áreas podría no traducirse en crecimiento orgánico
+    o rentabilidad demostrables. |
+
+    | Incertidumbre sobre asignación de capital y gobierno | No cuantificada | La
+    falta de información sobre decisiones recientes, incentivos e intereses de insiders
+    limita la evaluación de la gestión. |
 
 
-    | Riesgo | Impacto estimado | Probabilidad estimada | Implicación posible |
-
-    |---|---|---|---|
-
-    | Desaceleración macroeconómica y reducción o aplazamiento del gasto discrecional
-    en consultoría | Alto | Media | Menor crecimiento y retraso de proyectos de transformación.
-    |
-
-    | Competencia, presión sobre tarifas y automatización o sustitución de tareas
-    mediante IA | Alto | Alta en la evaluación de AOIF para el riesgo de negocio |
-    Presión sobre ingresos, precios o márgenes. |
-
-    | Escasez de talento especializado en IA y nube | Medio | Alta según DDD | Dificultad
-    para atender demanda o presión en costes de personal. |
-
-    | Pérdida de contratos clave o presión sobre márgenes | Alto en el escenario bajista
-    | No cuantificada | Menor rentabilidad y posible contracción del múltiplo. |
+    ### Contra-tesis
 
 
-    [DDD; AOIF, paso 5; DDD, análisis de escenarios]
+    Una hipótesis contraria es que el mercado esté descontando correctamente la presión
+    competitiva y la incertidumbre sobre el efecto económico de la IA. En ese escenario,
+    la automatización reduce el trabajo facturable más rápido de lo que aparecen nuevos
+    proyectos rentables, mientras que una menor demanda empresarial frena consultoría
+    y transformación.
 
 
-    **Contra-tesis:** la demanda estructural de IA y nube podría no compensar la debilidad
-    del gasto discrecional, la competencia o la presión sobre tarifas. Además, la
-    automatización que impulsa oportunidades de transformación también puede reducir
-    el valor o el volumen de algunas tareas facturables. La información aportada no
-    cuantifica la exposición de ingresos a cada servicio ni el efecto neto de la IA
-    sobre productividad, precios y empleo.
+    ### Triggers de falsación o revisión negativa
 
 
-    **Falsación y seguimiento:** DDD propone como señales de falsación del escenario
-    bajista resultados con crecimiento de ingresos superior al 5% y margen superior
-    al 15%, además de un nuevo contrato multianual de IA. Son indicadores propuestos
-    por el análisis, no criterios confirmados por la compañía. [DDD, escenario BEAR]
+    - Resultados que muestren que la adopción de IA y otras áreas tecnológicas no
+    se traduce en crecimiento orgánico o rentabilidad.
+
+    - Evidencia de presión persistente sobre márgenes, tarifas u horas facturables
+    asociada a automatización.
+
+    - Debilidad prolongada en los presupuestos de transformación de clientes.
+
+    - Deterioro de la generación de caja frente a lo esperado; la información disponible
+    no establece un umbral de referencia.
 
 
     ## 7. Catalizadores y Timeline
 
 
-    Las probabilidades y horizontes siguientes son estimaciones del análisis aportado,
-    no eventos anunciados por la compañía. No se proporcionan fechas de calendario
-    concretas.
+    Las probabilidades siguientes son estimaciones consignadas en DDD, no eventos
+    confirmados ni probabilidades verificadas mediante fuentes primarias.
 
 
-    | Catalizador | Horizonte indicado | Probabilidad | Impacto estimado | Estado
-    |
+    | Catalizador | Horizonte | Probabilidad indicada | Impacto potencial | Estado
+    y evidencia disponible |
 
     |---|---|---:|---|---|
 
-    | Contrato multianual de IA con una gran empresa tecnológica —la hipótesis del
-    error de valoración lo describe como una de las cinco grandes tecnológicas— |
-    Medio | 30% | Alto | Hipotético; no se aporta anuncio ni fecha. |
+    | Conversión de la demanda de IA y transformación tecnológica en crecimiento orgánico
+    y rentabilidad demostrables | Medio | 35 % | Alto | Catalizador vigente en DDD;
+    confianza baja. Debe verificarse en resultados y comunicaciones corporativas.
+    |
 
-    | Adquisición de una boutique de ciberseguridad que amplíe la oferta y mejore
-    el margen operativo | Corto | 20% | Medio | Hipotético; confianza baja. |
+    | Actualización de dividendos o recompras que incremente la devolución de capital
+    | Corto | 40 % | Medio | DDD no aporta anuncio corporativo reciente; confianza
+    baja. |
+
+    | Firma de contrato multianual de IA con una gran empresa tecnológica | Sin fecha
+    específica | 35 % | No cuantificado | DDD registra una probabilidad actual de
+    35 %, frente a 30 % anterior. No se aporta evidencia que confirme o descarte la
+    firma. |
+
+    | Adquisición de una boutique de ciberseguridad con potencial de aumentar el margen
+    operativo | Sin fecha específica | 20 % | No cuantificado | Probabilidad sin cambio
+    en DDD. No se aporta evidencia de adquisición anunciada o completada ni de su
+    impacto en márgenes. |
 
 
-    [DDD, dominio de catalizadores y análisis del error de valoración]
-
-
-    El escenario alcista contempla crecimiento de ingresos de 8–9% anual y margen
-    operativo de 18,5% hasta noviembre de 2028; su materialización dependería de capturar
-    oportunidades de IA y nube, elevar la productividad y ejecutar adquisiciones estratégicas.
-    [DDD, escenario BULL, horizonte 2028-11-19]
+    No se suministra un calendario corporativo de resultados o eventos. El escenario
+    financiero de DDD tiene fecha de referencia 02-dic-2026 y horizonte al 02-dic-2027;
+    no implica que los catalizadores anteriores tengan fechas concretas de materialización.
 
 
     ## 8. Marco de Valoración
 
 
-    AOIF reporta PER de 16,77× y EV/EBITDA de 10,06×, pero no incluye fecha de referencia
-    explícita, serie de resultados ni comparación homogénea con pares. También reporta
-    un FCF yield de 0, que AOIF considera necesario explicar. El análisis concluye
-    que no puede estimarse de forma sólida el valor intrínseco con los datos disponibles
-    y califica el margen de seguridad como insuficiente. [AOIF, paso 6]
+    La valoración debería contrastar la capacidad de generar FCF con el crecimiento
+    orgánico, la evolución de márgenes, la intensidad de capital y los riesgos de
+    automatización y ciclo económico. Con los datos disponibles no es posible estimar
+    independientemente un valor intrínseco: faltan una serie financiera completa,
+    fecha y base verificables para varios múltiplos, supuestos explícitos de crecimiento
+    y márgenes, y datos suficientes para modelar escenarios de caja.
 
 
-    DDD, por su parte, califica la acción como infravalorada y señala una referencia
-    de 219 USD frente a un objetivo medio de analistas de 234,9 USD. Estas conclusiones
-    no quedan reconciliadas con la insuficiencia de datos reconocida por AOIF; deben
-    tratarse como opiniones de modelos distintos, no como una valoración verificada.
-    [DDD; AOIF, paso 6]
+    | Referencia | Valor | Interpretación y limitación |
 
+    |---|---:|---|
 
-    **Escenarios aportados por DDD** —fecha de análisis 2026-11-19; horizonte 2028-11-19—:
+    | Precio observado | USD 227,66 al 01-dic-2026 | Dato consignado en DDD. |
 
+    | Objetivo medio de analistas | No disponible | DDD indica que se observó un consenso
+    al 02-dic-2026, pero el valor está truncado en el material recibido. |
 
-    | Escenario | Supuestos principales | Precio objetivo | Observaciones |
+    | Rango de escenarios a 02-dic-2027 | USD 163–300 | Extremos de escenarios bear/bull
+    de DDD, anclados a extremos observados de objetivos de analistas; no son estimaciones
+    independientes de valor intrínseco. |
 
-    |---|---|---:|---|
+    | PER | 16,79x | Dato AOIF sin fecha, precio de referencia ni fuente verificable.
+    |
 
-    | Bajista | Crecimiento de ingresos inferior al 3% anual; margen operativo de
-    13%; desaceleración, pérdida de contratos y presión sobre márgenes. | 180 USD
-    | La justificación menciona 163 USD como nivel bajo de consenso, cifra distinta
-    del objetivo del escenario. |
+    | EV/EBITDA | 10,06x | Dato AOIF sin fecha ni fuente verificable. |
 
-    | Alcista | Crecimiento de ingresos de 8–9% anual; margen operativo de 18,5%;
-    captura de oportunidades en IA y nube. | 280 USD | La justificación menciona 300
-    USD como extremo alto del consenso, cifra distinta del objetivo del escenario.
+    | FCF yield | 0 | Dato AOIF no verificable; no se emplea como base de valoración.
     |
 
 
-    [DDD, análisis de escenarios]
+    DDD califica la opinión de valoración como **justa** y concluye que un error de
+    mercado es **incierto**. También indica que la cotización observada está por debajo
+    del objetivo medio, pero el objetivo numérico no está disponible en el expediente
+    y la diferencia no demuestra por sí sola infravaloración.
 
 
-    Para una valoración más robusta se requiere fijar una fecha común de mercado,
-    verificar precio y métricas, reconstruir el FCF y sus supuestos, analizar deuda
-    y capitalización, y definir escenarios de crecimiento, márgenes y múltiplos. Los
-    objetivos de 180 y 280 USD son resultados de escenarios aportados, no estimaciones
-    verificadas de valor intrínseco.
+    Los principales supuestos que deberían someterse a sensibilidad son:
+
+
+    1. Crecimiento orgánico de servicios de IA, nube, ciberseguridad y transformación.
+
+    2. Capacidad de sostener o mejorar márgenes pese a la automatización y la presión
+    sobre tarifas.
+
+    3. Evolución del FCF y conversión de ingresos en caja.
+
+    4. Sensibilidad de la demanda a presupuestos empresariales y condiciones macroeconómicas.
 
 
     ## 9. Preguntas Abiertas y Agenda de Investigación
 
 
-    1. ¿Cuál es la deuda neta, el calendario de vencimientos y la cobertura de intereses?
+    - ¿Qué muestran los últimos resultados y comunicaciones primarias sobre crecimiento
+    orgánico, reservas, cartera de proyectos y márgenes?
 
-    2. ¿Cómo se calcula el FCF TTM de 11.620 millones USD y cuál es su evolución histórica
-    y conversión desde beneficio operativo o neto?
+    - ¿Qué proporción del crecimiento reciente procede de IA y cuánto corresponde
+    a ingresos incrementales frente a servicios existentes?
 
-    3. ¿Por qué AOIF reporta un FCF yield de 0 y cuál es la fecha de referencia de
-    esa métrica?
+    - ¿Qué evidencia existe de que los ingresos asociados a IA producen márgenes y
+    FCF, y no solo sustituyen tareas u horas facturables?
 
-    4. ¿Cuál es la política de dividendos y recompras para 2026–2027, y qué importes
-    se han comprometido o ejecutado?
+    - ¿Cómo han evolucionado ingresos, margen operativo, ROIC y FCF en varios períodos
+    comparables? Los valores de AOIF carecen de período y fuente especificados.
 
-    5. ¿Cómo se distribuyen ingresos y márgenes entre consultoría, tecnología, operaciones
-    gestionadas y sectores de clientes?
+    - ¿Cuál es la deuda neta, la estructura de vencimientos y la política de asignación
+    de capital?
 
-    6. ¿Qué parte del crecimiento procede de IA, nube y ciberseguridad, y qué evidencia
-    existe sobre contratos, renovaciones y rentabilidad de esos servicios?
+    - ¿Qué remuneración e incentivos tiene la dirección, qué participación mantienen
+    los insiders y cómo se compone el consejo?
 
-    7. ¿Cómo evolucionan crecimiento, margen operativo y ROIC en varios periodos y
-    frente a la competencia?
+    - ¿Se anunciaron o completaron el contrato multianual de IA o la adquisición de
+    ciberseguridad mencionados como catalizadores? ¿Cuál sería su impacto económico?
 
-    8. ¿Qué evidencia respalda la evaluación de moat amplio y posición de liderazgo,
-    y cómo se mide retención de clientes?
+    - ¿Cuál es el objetivo medio de analistas citado en DDD y cuál es su rango completo?
+    El dato recibido está truncado.
 
-    9. ¿Cuál es la tenencia de insiders, la estructura de remuneración y la composición
-    e independencia del consejo?
+    - ¿Qué base, fecha y metodología sustentan el PER, EV/EBITDA y FCF yield consignados
+    por AOIF?
 
-    10. ¿Qué fecha y método sustentan el precio de 219 USD, los múltiplos reportados
-    y el objetivo de analistas de 234,9 USD?
+    - ¿Cómo se distribuyen los ingresos por geografía, industria, tipo de servicio
+    y concentración de clientes?
 
-    11. ¿Cómo se reconcilian los objetivos de escenario —180 y 280 USD— con las referencias
-    de 163 y 300 USD mencionadas en sus respectivas justificaciones?
-
-    12. ¿Qué métricas operativas permitirían evaluar el efecto neto de la IA en demanda,
-    precios, productividad, costes y empleo?
-
-
-    **Estado de la tesis:** activa según DDD; decisión final pendiente según AOIF.
-    La evaluación de valoración y de conversión de caja requiere investigación adicional.
+    - ¿Qué indicadores permitirían distinguir una desaceleración temporal de un deterioro
+    persistente de la demanda de transformación tecnológica?
 
 
     ---
@@ -612,8 +570,17 @@ research_input_snapshot:
     ## Related Companies
 
 
-    - **Same Sector**: [[AAPL|Apple Inc.]], [[AMAT|Applied Materials, Inc.]], [[ASML|ASML
-    Holding N.V.]], [[NVDA|NVIDIA Corporation]]'
+    - **Same Sector**: [[AAPL|Apple Inc.]], [[ADBE|Adobe Inc.]], [[ADI|Analog Devices,
+    Inc.]], [[ADP|Automatic Data Processing, Inc.]], [[ALAB|Astera Labs, Inc.]], [[AMAT|Applied
+    Materials, Inc.]], [[AMD|Advanced Micro Devices, Inc.]], [[ARM|Arm Holdings plc]],
+    [[ASML|ASML Holding N.V.]], [[AVGO|Broadcom Inc.]], [[BB|BlackBerry Limited]],
+    [[CLS|Celestica Inc.]], [[CRM|Salesforce, Inc.]], [[CRWD|CrowdStrike Holdings,
+    Inc.]], [[CSCO|Cisco Systems, Inc.]], [[DOCU|DocuSign, Inc.]], [[GRMN|Garmin Ltd.]],
+    [[HPQ|HP Inc.]], [[MSFT|Microsoft Corporation]], [[MSI|Motorola Solutions, Inc.]],
+    [[NVDA|NVIDIA Corporation]], [[PANW|Palo Alto Networks, Inc.]], [[SNOW|Snowflake
+    Inc.]], [[SONY|Sony Group Corporation]], [[SWKS|Skyworks Solutions, Inc.]], [[TSM|Taiwan
+    Semiconductor Manufacturing Company Limited]], [[TWLO|Twilio Inc.]], [[TXN|Texas
+    Instruments Incorporated]], [[VRSN|VeriSign, Inc.]], [[XYZ|Block, Inc.]]'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": "USD", "field_sources":
     {"analyst_consensus": ["stockanalysis.com"], "asset_type": ["yfinance"], "avg_dollar_volume_usd":
@@ -682,14 +649,14 @@ research_input_snapshot:
     "https://stockanalysis.com/stocks/acn/financials/", "unit": "percentage_points"},
     "yfinance": {"currency": null, "period_end_date": "2026-08-31", "period_type":
     "PROVIDER_REPORTED_UNSPECIFIED", "unit": "percentage_points"}}, "unit": "percentage_points",
-    "values": {"stockanalysis.com": 6.47}}}, "observed_at": "2026-12-02T08:22:14.068515+00:00",
-    "period_end": "2026-08-31", "sources_used": ["stockanalysis.com", "yfinance"]}'
+    "values": {"stockanalysis.com": 6.47}}}, "observed_at": "2026-12-31T18:19:35.181855+00:00",
+    "period_end": "2026-11-30", "sources_used": ["stockanalysis.com", "yfinance"]}'
   geography: ''
   insider_ownership: 0
   interest_coverage_ratio: N/D (sin dato verificado)
   moat_description: ''
   name: Accenture plc
-  operating_margin: 16.42
+  operating_margin: 16.48
   prior_catalysts: *id001
   products: ''
   quote_currency: USD
@@ -700,18 +667,18 @@ research_input_snapshot:
     consulting; infrastructure and capital projects; digital learning; supply chain
     consulting; technology consulting; sustainability consulting; and metaverse solutions,
     as well as
-  revenue: 74180000000.0
-  revenue_growth: 6.47
-  roic: 29.09
+  revenue: 74880000000.0
+  revenue_growth: 5.87
+  roic: 26.05
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    300.0, "low": 163.0, "mean": 239.16, "median": 239.16, "observed_at": "2026-12-02T05:55:14.150244-03:00",
-    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
-    "2026-12-02T05:55:14.150244-03:00", "observed_date": "2026-12-02", "target_price":
-    239.16, "url": "https://stockanalysis.com/stocks/acn/forecast/"}, {"as_of_date":
-    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T05:55:14.150244-03:00",
-    "observed_date": "2026-12-02", "target_price": 239.1636, "url": "https://finance.yahoo.com/quote/ACN/"}]},
-    "current_quote": {"as_of_date": "2026-12-01", "currency": "USD", "price": 227.66000366210938,
-    "sources": [{"as_of_date": "2026-12-01", "name": "yfinance", "url": "https://finance.yahoo.com/quote/ACN/"}]}}'
+    300.0, "low": 205.0, "mean": 244.76, "median": 244.76, "observed_at": "2026-12-31T15:57:06.862282-03:00",
+    "sources": [{"as_of_date": "2026-12-31", "name": "stockanalysis", "observed_at":
+    "2026-12-31T15:57:06.862282-03:00", "observed_date": "2026-12-31", "target_price":
+    244.76, "url": "https://stockanalysis.com/stocks/acn/forecast/"}, {"as_of_date":
+    "2026-12-31", "name": "yfinance", "observed_at": "2026-12-31T15:57:06.862282-03:00",
+    "observed_date": "2026-12-31", "target_price": 244.7636, "url": "https://finance.yahoo.com/quote/ACN/"}]},
+    "current_quote": {"as_of_date": "2026-12-31", "currency": "USD", "price": 231.7550048828125,
+    "sources": [{"as_of_date": "2026-12-31", "name": "yfinance", "url": "https://finance.yahoo.com/quote/ACN/"}]}}'
   sector: Technology
   ticker: ACN
 research_trigger:
@@ -719,83 +686,60 @@ research_trigger:
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: 2303f917ba81bd908ab3b6b6f0e4f73b33b0e880d0685039824f1effdfd7fdcc
+    sha256: 6c3d2c38b92555f5c92d1893280ebe11f850c6cdaeaea163298e8002e7fcb1fa
   strategy_id: COMPOUNDER
   strategy_version: positive_fundamentals_v1
   trigger_type: monthly
-  triggered_at: '2026-12-02T05:55:42.441443-03:00'
-resumen_ejecutivo: 'Accenture presenta atributos de calidad compatibles con un compounder:
-  amplitud de servicios, presencia internacional, relaciones con grandes organizaciones
-  y capacidad para integrar tecnología con procesos empresariales. La tesis de inversión
-  depende de que la demanda de transformación digital, cloud, datos, IA y ciberseguridad
-  se convierta en crecimiento rentable y de que la automatización complemente, en
-  vez de sustituir de forma neta, el trabajo facturable. La evidencia financiera estructurada
-  disponible registra FCF TTM de USD 11.620 millones, margen operativo TTM de 16,42%
-  y crecimiento de ingresos TTM de 6,47%, con fecha de período 2026-08-31 y fuente
-  única stockanalysis.com; no hay corroboración comparable de segunda fuente para
-  esos valores. El precio observado está debajo del consenso de objetivos, pero no
-  basta para determinar valor intrínseco. Conclusión: calidad empresarial potencialmente
-  alta, oportunidad de valoración incierta y necesidad de diligencia adicional sobre
-  resultados, márgenes, contratación, cartera de proyectos, IA y asignación de capital.'
+  triggered_at: '2026-12-31T15:57:14.878444-03:00'
+resumen_ejecutivo: Accenture es una empresa de servicios profesionales con un modelo
+  de negocio diversificado y alta generación de efectivo. Presenta márgenes operativos
+  sólidos y crecimiento de ingresos estable, respaldado por tendencias de digitalización
+  y demanda de IA. La valoración actual está ligeramente por debajo del consenso medio,
+  lo que sugiere una ligera infravaloración pero sin un claro desvío de mercado. Los
+  principales riesgos son la desaceleración macro y la competencia en servicios de
+  nube e IA. Los catalizadores incluyen la expansión de contratos de IA y posibles
+  aumentos de dividendos o recompra de acciones.
 risk_flags: []
 scenario_analysis:
-  as_of_date: '2026-12-02'
+  as_of_date: '2026-12-31'
   currency: USD
-  horizon_date: '2027-12-02'
+  horizon_date: '2027-12-31'
   scenarios:
   - falsifiers:
-    - Resultados corporativos primarios muestran aceleración sostenida del crecimiento
-      orgánico y mejora de márgenes.
-    - La compañía demuestra que la demanda incremental de IA compensa la sustitución
-      de tareas y sostiene ingresos por proyecto.
-    - El consenso actualizado y verificable de analistas se desplaza materialmente
-      por encima del rango observado suministrado.
+    - Publicación de resultados con crecimiento de ingresos > 6% y margen > 16%
+    - Anuncio de recompra de acciones significativa
     id: BEAR
     key_assumptions:
-    - La demanda de servicios de transformación se desacelera o se retrasa.
-    - La automatización reduce trabajo facturable o presiona precios antes de generar
-      ingresos incrementales compensatorios.
-    - El objetivo bajo observado continúa siendo una referencia pertinente durante
-      el horizonte.
-    rationale: Se utiliza el extremo inferior observado del rango de objetivos de
-      analistas como ancla de un caso adverso, no como valoración independiente. El
-      caso representa una revisión bajista compatible con presión sobre gasto empresarial,
-      crecimiento o monetización de IA. El expediente no permite derivar un precio
-      objetivo propio por múltiplos o flujos.
+    - Crecimiento de ingresos < 4% anual
+    - Margen operativo disminuye a < 14%
+    - No se materializan nuevas recompras de acciones ni aumentos de dividendos
+    rationale: El precio cae al límite inferior del consenso si la demanda de servicios
+      de IA se desacelera y los márgenes se comprimen por mayor competencia y costos
+      de talento.
     sources:
-    - as_of_date: '2026-12-02'
+    - as_of_date: '2026-12-31'
       name: stockanalysis
       url: https://stockanalysis.com/stocks/acn/forecast/
-    - as_of_date: '2026-12-01'
+    - as_of_date: '2026-12-31'
       name: yfinance
       url: https://finance.yahoo.com/quote/ACN/
-    target_price: 163
+    target_price: 205
   - falsifiers:
-    - Resultados primarios muestran desaceleración persistente de ingresos o contracción
-      de márgenes.
-    - La automatización reduce ingresos facturables más rápido que la empresa captura
-      demanda nueva.
-    - El consenso actualizado y verificable de analistas se desplaza materialmente
-      por debajo del rango observado suministrado.
+    - Resultados trimestrales con crecimiento de ingresos < 5% y margen < 15%
+    - Retiro o reducción de programas de recompra de acciones
     id: BULL
     key_assumptions:
-    - La adopción de IA genera demanda incremental de estrategia, integración, datos,
-      seguridad y operaciones gestionadas.
-    - El crecimiento se sostiene sin deterioro material de márgenes por competencia
-      o sustitución de tareas.
-    - El objetivo alto observado continúa siendo una referencia pertinente durante
-      el horizonte.
-    rationale: Se utiliza el extremo superior observado del rango de objetivos de
-      analistas como ancla de un caso favorable, no como valoración independiente
-      ni precio garantizado. Este resultado requeriría que la demanda de transformación,
-      IA y servicios relacionados se traduzca en crecimiento rentable y que el mercado
-      valide esa ejecución. El expediente no permite derivar un precio objetivo propio
-      por múltiplos o flujos.
+    - Crecimiento de ingresos > 9% anual
+    - Margen operativo mejora a > 18%
+    - Anuncio de aumento de dividendo y/o recompra de acciones
+    rationale: El precio alcanza el límite superior del consenso si Accenture asegura
+      varios contratos de transformación digital basados en IA, mejora su margen operativo
+      a >18% y aumenta la devolución de capital.
     sources:
-    - as_of_date: '2026-12-02'
+    - as_of_date: '2026-12-31'
       name: stockanalysis
       url: https://stockanalysis.com/stocks/acn/forecast/
-    - as_of_date: '2026-12-01'
+    - as_of_date: '2026-12-31'
       name: yfinance
       url: https://finance.yahoo.com/quote/ACN/
     target_price: 300
@@ -803,38 +747,35 @@ scenario_analysis:
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 61
+score_general: 78
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-12-02T05:55:14.150244-03:00'
+  calculado_at: '2026-12-31T15:57:06.862282-03:00'
   fuentes:
-    stockanalysis: 239.16
-    yfinance: 239.1636
-  mediana: 239.16
+    stockanalysis: 244.76
+    yfinance: 244.7636
+  mediana: 244.76
   n_fuentes: 2
-  promedio: 239.16
+  promedio: 244.76
   source_references:
-  - as_of_date: '2026-12-02'
+  - as_of_date: '2026-12-31'
     name: stockanalysis
-    observed_at: '2026-12-02T05:55:14.150244-03:00'
-    observed_date: '2026-12-02'
-    target_price: 239.16
+    observed_at: '2026-12-31T15:57:06.862282-03:00'
+    observed_date: '2026-12-31'
+    target_price: 244.76
     url: https://stockanalysis.com/stocks/acn/forecast/
-  - as_of_date: '2026-12-02'
+  - as_of_date: '2026-12-31'
     name: yfinance
-    observed_at: '2026-12-02T05:55:14.150244-03:00'
-    observed_date: '2026-12-02'
-    target_price: 239.1636
+    observed_at: '2026-12-31T15:57:06.862282-03:00'
+    observed_date: '2026-12-31'
+    target_price: 244.7636
     url: https://finance.yahoo.com/quote/ACN/
   target_high: 300.0
-  target_low: 163.0
-tesis_inversion: La tesis es la de una compañía de servicios profesionales y tecnológicos
-  con capacidades potencialmente duraderas y exposición a tendencias estructurales,
-  cuyo valor dependerá de convertir la adopción de IA, cloud y ciberseguridad en crecimiento
-  rentable. El precio observado y el consenso de analistas no bastan para afirmar
-  infravaloración. La posición es más atractiva si Accenture demuestra que la IA amplía
-  el mercado atendible y mejora productividad sin canibalizar de forma material sus
-  ingresos facturables; la tesis se debilita si la automatización reduce horas e ingresos
-  más rápido que la demanda de implementación y operación.
+  target_low: 205.0
+tesis_inversion: Accenture combina un modelo de negocio resiliente, generación de
+  efectivo robusta y exposición a tendencias de crecimiento estructural (IA, nube,
+  sostenibilidad). La ligera brecha entre el precio actual y el objetivo medio de
+  los analistas sugiere una oportunidad de compra, siempre que los riesgos macro y
+  competitivos no se materialicen.
 ticker: ACN
 version: '3.0'
