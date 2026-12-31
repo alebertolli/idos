@@ -42,169 +42,139 @@ hypotheses:
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento comparable de esas ventas en el ejercicio 2027 es inferior
-      al 15%.
+  - condition: Los ingresos totales de 2027 caen un 5% o más frente a 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía no divulga datos suficientes para calcular ventas agregadas
-      comparables; en ese caso, la hipótesis no queda confirmada y no se tratará como
-      evidencia favorable.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El crecimiento se debe principalmente a cambios de perímetro o tipo
-      de cambio y desaparece al ajustar por esos factores.
+  - condition: La compañía informa que la contracción de productos maduros supera
+      el crecimiento agregado de los productos de expansión y lanzamientos, sin una
+      mejora suficiente de otros ingresos para mantener la predicción.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El crecimiento comparable de esas ventas en el ejercicio 2027 es inferior al 15%.
-  - La compañía no divulga datos suficientes para calcular ventas agregadas comparables;
-    en ese caso, la hipótesis no queda confirmada y no se tratará como evidencia favorable.
-  - El crecimiento se debe principalmente a cambios de perímetro o tipo de cambio
-    y desaparece al ajustar por esos factores.
+  - Los ingresos totales de 2027 caen un 5% o más frente a 2026.
+  - La compañía informa que la contracción de productos maduros supera el crecimiento
+    agregado de los productos de expansión y lanzamientos, sin una mejora suficiente
+    de otros ingresos para mantener la predicción.
   horizon: medio
   id: H1-OPP-20261023-025
   opportunity_id: OPP-20261023-025
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-04-30'
-    expected: 15.0
+    deadline: '2028-03-31'
+    expected: -5.0
     met: null
-    metric: Crecimiento interanual de ventas agregadas de productos recientes o motores
-      de crecimiento, en base comparable
-    prediction: En los resultados del ejercicio 2027, publicados a más tardar el 2028-04-30,
-      las ventas agregadas de los productos que Biogen identifique como lanzamientos
-      recientes o motores de crecimiento no maduros serán al menos un 15% superiores
-      a las del ejercicio 2026, usando categorías comparables y cifras reportadas
-      por la compañía.
-    unit: porcentaje mínimo en el ejercicio 2027 frente al ejercicio 2026
+    metric: Variación interanual de ingresos totales en 2027
+    prediction: En el ejercicio natural 2027, los ingresos totales de Biogen disminuirán
+      menos del 5% frente a 2026, según los estados financieros anuales publicados
+      antes del 2028-03-31.
+    unit: porcentaje mínimo; la predicción exige una caída menor al 5%
   priority: critical
   probability: 0.5
-  rationale: La tesis atribuye valor a la innovación y a la expansión comercial, pero
-    la información disponible no demuestra todavía que estas actividades estén creciendo
-    lo suficiente para reemplazar productos maduros. El crecimiento agregado de los
-    productos más nuevos permite comprobar esa parte de la tesis sin asumir que el
-    avance de un producto aislado se traduce en crecimiento de toda la cartera.
-  review_trigger: Dejar de creerla si los resultados del ejercicio 2027 publicados
-    antes del 2028-04-30 muestran crecimiento comparable inferior al 15%, o si la
-    compañía deja de informar datos que permitan verificar la métrica.
+  rationale: La tesis favorable depende de que la cartera especializada y la innovación
+    compensen la disminución de productos maduros. Sin datos actuales desglosados
+    por producto no puede afirmarse que esa compensación ya esté ocurriendo; esta
+    hipótesis plantea una prueba prospectiva de su resultado agregado.
+  review_trigger: Dejar de creerla si los resultados acumulados de los tres primeros
+    trimestres de 2027 muestran una caída interanual de ingresos igual o superior
+    al 5% y la guía anual no anticipa una recuperación suficiente.
   secondary_hypotheses: []
-  statement: 'Los productos y negocios de Biogen distintos de sus productos maduros
-    compensarán parte de la erosión de estos: sus ventas agregadas crecerán al menos
-    un 15% en el ejercicio 2027 frente al ejercicio 2026.'
+  statement: Durante 2027, el crecimiento de los productos de expansión y de las nuevas
+    oportunidades comerciales limitará la erosión de los productos maduros, evitando
+    una contracción pronunciada de los ingresos totales de Biogen.
   status: ACTIVE
   ticker: BIIB
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El flujo de caja libre del ejercicio 2027 es cero o negativo según
-      los estados financieros anuales.
+  - condition: La caja libre de 2027 es inferior a 1.000 millones de dólares.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La cifra positiva depende de reclasificaciones o ajustes no conciliables
-      con los estados financieros reportados.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El flujo de caja libre positivo se obtiene mediante una reducción de
-      inversión que la compañía identifique como temporal y no sostenible.
+  - condition: La caja libre es negativa en el conjunto del ejercicio 2027.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El flujo de caja libre del ejercicio 2027 es cero o negativo según los estados
-    financieros anuales.
-  - La cifra positiva depende de reclasificaciones o ajustes no conciliables con los
-    estados financieros reportados.
-  - El flujo de caja libre positivo se obtiene mediante una reducción de inversión
-    que la compañía identifique como temporal y no sostenible.
+  - La caja libre de 2027 es inferior a 1.000 millones de dólares.
+  - La caja libre es negativa en el conjunto del ejercicio 2027.
   horizon: medio
   id: H2-OPP-20261023-025
   opportunity_id: OPP-20261023-025
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-04-30'
-    expected: 0.0
+    deadline: '2028-03-31'
+    expected: 1000.0
     met: null
-    metric: Flujo de caja libre anual del ejercicio 2027
-    prediction: El flujo de caja libre del ejercicio 2027, definido como flujo de
-      caja operativo menos inversiones en propiedades y equipo, será superior a cero
-      en los resultados anuales publicados a más tardar el 2028-04-30.
-    unit: USD; estrictamente superior a cero
+    metric: Caja libre del ejercicio natural 2027
+    prediction: La caja libre acumulada del ejercicio natural 2027 será de al menos
+      1.000 millones de dólares, calculada como flujo de caja operativo menos compras
+      de propiedad, planta y equipo, según los estados anuales publicados antes del
+      2028-03-31.
+    unit: millones de dólares
   priority: critical
   probability: 0.5
-  rationale: La información entregada indica que existe flujo de caja libre TTM reportado,
-    pero no aporta su importe, tendencia, conversión de beneficios ni suficiencia
-    frente a deuda y necesidades de inversión. Mantener flujo de caja libre positivo
-    sería una señal verificable de que la actividad actual financia operaciones e
-    inversión sin depender necesariamente de financiación externa.
-  review_trigger: Dejar de creerla cuando los resultados anuales del ejercicio 2027
-    publiquen flujo de caja libre cero o negativo, o cuando una revisión posterior
-    de los estados financieros invalide la cifra positiva.
+  rationale: La capacidad de financiar investigación, obligaciones financieras y asignación
+    de capital sin depender de financiación externa es central para la tesis. La información
+    disponible no aporta cifras de caja, deuda ni inversión, por lo que la hipótesis
+    se limita a una métrica observable y no presupone una mejora de balance.
+  review_trigger: Dejar de creerla si, al cierre del segundo trimestre de 2027, la
+    caja libre acumulada es negativa y la guía o los resultados disponibles no muestran
+    una trayectoria plausible para superar 1.000 millones en el año.
   secondary_hypotheses:
   - H1-OPP-20261023-025
-  statement: Biogen conservará capacidad de generación de caja durante la transición
-    de su cartera y reportará flujo de caja libre positivo en el ejercicio 2027.
+  statement: Biogen conservará una generación de caja libre positiva y material durante
+    2027 pese a la presión sobre los productos maduros y a las inversiones en su cartera.
   status: ACTIVE
   ticker: BIIB
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de BIIB no supera la de XLV en al menos 5 puntos
-      porcentuales.
+  - condition: La rentabilidad total de BIIB queda por debajo de la de XBI en el periodo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: BIIB registra una rentabilidad total negativa durante el periodo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La comparación no puede calcularse con precios y dividendos ajustados
-      disponibles para ambas inversiones.
+  - condition: La rentabilidad total de BIIB supera la de XBI, pero por menos de 5
+      puntos porcentuales.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de BIIB no supera la de XLV en al menos 5 puntos porcentuales.
-  - BIIB registra una rentabilidad total negativa durante el periodo.
-  - La comparación no puede calcularse con precios y dividendos ajustados disponibles
-    para ambas inversiones.
+  - La rentabilidad total de BIIB queda por debajo de la de XBI en el periodo.
+  - La rentabilidad total de BIIB supera la de XBI, pero por menos de 5 puntos porcentuales.
   horizon: medio
   id: H3-OPP-20261023-025
   opportunity_id: OPP-20261023-025
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
+    deadline: '2027-12-31'
     expected: 5.0
     met: null
-    metric: Rentabilidad total de BIIB menos rentabilidad total de XLV
-    prediction: Entre el cierre del 2026-12-02 y el cierre del 2027-12-02, la rentabilidad
-      total de BIIB, incluidos dividendos y ajustada por desdoblamientos, superará
-      en al menos 5 puntos porcentuales la rentabilidad total de XLV.
-    unit: puntos porcentuales como mínimo entre 2026-12-02 y 2027-12-02
+    metric: Rendimiento total de BIIB menos rendimiento total de XBI
+    prediction: Desde el cierre del 2026-12-31 hasta el 2027-12-31, la rentabilidad
+      total de BIIB superará en al menos 5 puntos porcentuales la del ETF de healthcare
+      XBI, usando precios ajustados por distribuciones y una fuente de mercado consistente.
+    unit: puntos porcentuales
   priority: important
   probability: 0.5
-  rationale: La cotización por debajo del consenso medio observado no demuestra infravaloración.
-    Sin embargo, una mejora verificable de ventas de productos recientes y la conservación
-    de flujo de caja podrían reducir la incertidumbre sobre la transición de cartera
-    y favorecer una revalorización relativa. Esta hipótesis evalúa el resultado de
-    mercado, no afirma que el precio actual sea objetivamente inferior al valor intrínseco.
-  review_trigger: Evaluar y, si corresponde, abandonar la hipótesis al cierre del
-    2027-12-02 si BIIB no supera a XLV por al menos 5 puntos porcentuales; abandonar
-    antes si se retira la guía o se produce un evento que invalide materialmente la
-    expectativa de progreso de cartera.
+  rationale: La tesis plantea que el mercado podría subestimar la capacidad de renovación
+    del crecimiento, pero la evidencia suministrada no permite determinar si existe
+    infravaloración. Por ello, la prueba se formula como rendimiento relativo observable,
+    no como afirmación de valor razonable ni de margen de seguridad.
+  review_trigger: Dejar de creerla si, al 2027-06-30, BIIB acumula un rendimiento
+    total inferior al de XBI por 10 puntos porcentuales o más y no hay evidencia de
+    mejora en ventas, caja o perspectivas de la cartera.
   secondary_hypotheses:
   - H1-OPP-20261023-025
   - H2-OPP-20261023-025
-  statement: Si la transición de cartera muestra progreso operativo, el mercado reconocerá
-    parte de ese avance y BIIB superará la rentabilidad total del ETF sectorial XLV
-    durante los próximos doce meses.
+  statement: Aunque la cotización parte prácticamente alineada con el consenso proporcionado
+    y este no equivale a una valoración intrínseca, el mercado reconocerá durante
+    2027 una mejora relativa en las expectativas de Biogen si la cartera limita la
+    erosión y sostiene la caja.
   status: ACTIVE
   ticker: BIIB
   version: 1

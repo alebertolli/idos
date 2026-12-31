@@ -1,0 +1,29 @@
+confidence: LOW
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación requerida; evidencia fundamental incompleta'
+- 'Market error: No se valida un error de valoración. Los objetivos de analistas son
+  referencias observadas, no una valoración intrínseca calculada.'
+- 'Thesis: Biogen comercializa terapias en varias áreas, incluidas esclerosis múltiple,
+  atrofia muscular espinal y otras enfermedades neurológicas, según el resumen financiero.
+  Los datos disponibles muestran ing'
+generated_at: '2026-12-31T17:15:47.530959-03:00'
+id: ass-3e19d938
+recommendation: REVIEW
+risks:
+- detalle: trusted_source_urls está vacío, por lo que no se pueden citar URLs verificables
+    para los ratios exigidos; estos se reportan como unavailable.
+  riesgo: Calidad de evidencia fundamental
+- detalle: El resumen financiero reporta ingreso neto TTM de USD 347,5 millones frente
+    a FCF TTM de USD 2.071 millones al 2026-09-30; el paquete no explica la diferencia.
+  riesgo: Rentabilidad neta
+- detalle: El resumen financiero reporta deuda total de USD 7.801 millones y caja
+    e inversiones de USD 1.304 millones al 2026-09-30; el contexto no basta para concluir
+    sobre vencimientos o capacidad de servicio.
+  riesgo: Deuda y liquidez
+- detalle: El paquete enumera productos, pero no entrega ventas por producto, datos
+    de penetración, exclusividad ni información verificable sobre erosión competitiva.
+  riesgo: Dependencia de productos y competencia
+score: 43
+status: COMPLETED
+version: '3.0'

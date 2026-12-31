@@ -1,3 +1,1 @@
-> **Estado de la evidencia:** Esta entrada sintetiza los análisis DDD y AOIF proporcionados. Los datos y conclusiones cuantitativos se presentan como **reportados por esos análisis**, no como verificados de forma independiente: el paquete no incluye enlaces a fuentes primarias admitidas. Se distinguen observaciones, inferencias y asuntos pendientes.
-
-Compañías relacionadas del mismo sector o con exposiciones potencialmente comparables: [[AEM]], [[B]], [[CDE]], [[CX]], [[DD]], [[DOW]], [[ECL]], [[FCX]], [[GGB]], [[HL]], [[IFF]], [[NEM]], [[NUE]], [[SCCO]].
+> **Estado de la evidencia:** Entrada basada exclusivamente en los análisis DDD y AOIF proporcionados. La mayoría de las métricas no incluye URL, fecha de publicación ni definición de periodo; deben tratarse como datos reportados en esos análisis, no como cifras verificadas independientemente. Las referencias a DDD y AOIF identifican los inputs de investigación, no fuentes primarias.
