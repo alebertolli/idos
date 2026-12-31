@@ -1,130 +1,113 @@
 # LMT — Lockheed Martin Corporation
 
-> **Estado de la evaluación:** investigación en curso. La información disponible respalda la posición de Lockheed Martin como contratista aeroespacial y de defensa con barreras de entrada relevantes, pero no basta para validar una valoración intrínseca ni la sostenibilidad de las mejoras financieras recientes. La evaluación de AOIF quedó **pendiente de decisión**.
+> **Estado de la evaluación:** investigación fundamental en curso. La evidencia disponible ofrece una descripción del negocio y algunos indicadores financieros, pero no permite validar de forma independiente varios datos, calcular una valoración intrínseca defendible ni cerrar una recomendación de inversión. Las cifras y conclusiones siguientes conservan las limitaciones de sus fuentes y períodos.
 
 ## 1. Visión General de la Compañía
 
-Lockheed Martin diseña, desarrolla, fabrica, integra y mantiene plataformas y sistemas aeroespaciales y de defensa. Su actividad comprende aeronáutica; misiles y control de fuego; sistemas rotatorios y de misión; y espacio. Entre los productos descritos en la investigación figuran aeronaves de combate y movilidad, vehículos aéreos no tripulados, sistemas de defensa aérea y antimisiles, misiles tácticos y armas de precisión.
+Lockheed Martin es un contratista de defensa y aeroespacial. Participa en investigación y desarrollo, diseño, ingeniería, fabricación, integración, pruebas, entrega y sostenimiento de sistemas complejos. Sus productos descritos incluyen aeronaves de combate y movilidad, vehículos aéreos no tripulados, sistemas de defensa aérea y antimisiles, misiles tácticos y armas de precisión.
 
-Su modelo depende principalmente de contratos gubernamentales, con el Gobierno de Estados Unidos —incluidos organismos de defensa y seguridad nacional— como cliente destacado, además de gobiernos y fuerzas armadas internacionales. La geografía de ingresos no está cuantificada en la información disponible.
+Sus clientes incluyen al Gobierno de Estados Unidos y a gobiernos y fuerzas armadas internacionales. El modelo depende de contratos públicos y de programas que pueden abarcar desarrollo, producción y mantenimiento a lo largo de períodos prolongados. La información disponible describe cuatro segmentos, pero no aporta sus nombres, ingresos ni rentabilidad individual.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-La compañía desarrolla tecnología y diseños, integra componentes y sistemas, fabrica plataformas y equipos, y entrega y mantiene soluciones bajo contratos gubernamentales. La investigación caracteriza la industria como concentrada, regulada y de ciclos largos, con demanda influida por presupuestos de defensa, amenazas geopolíticas y prioridades gubernamentales.
+**Drivers potenciales de ingresos:** volumen de entregas, precios y mix de productos, hitos de desarrollo, integración de sistemas y actividades de sostenimiento. La evidencia disponible no cuantifica la contribución de cada driver ni distingue crecimiento orgánico de cambios en mix o calendario de contratos.
 
-**Ventajas competitivas descritas por AOIF:**
+**Posición competitiva:** el análisis AOIF caracteriza a la compañía como líder, con un moat amplio asociado a capacidades técnicas y de integración difíciles de replicar, experiencia en programas y relaciones gubernamentales. Esta valoración es una conclusión del análisis recibido, no una medición independiente del poder de mercado o de la rentabilidad económica.
 
-- Barreras de entrada elevadas, asociadas al conocimiento técnico y regulatorio.
-- Experiencia e historial de ejecución en programas complejos.
-- Propiedad intelectual y capacidades de integración de sistemas.
-- Contratos plurianuales que pueden dar visibilidad a la actividad.
-
-AOIF califica la amplitud del moat como **amplia** y la posición competitiva como **líder**. Son evaluaciones cualitativas; los materiales no incluyen datos de cuota de mercado, comparaciones directas con competidores ni evidencia cuantitativa para medir su evolución. Las compañías [[GE]] y [[HON]] aparecen en la lista existente de empresas del mismo sector o industria, pero la información disponible no establece que sean competidores directos de LMT en sus principales programas.
+**Dinámica de la industria:** sector estratégico, intensivo en capital y tecnología, sujeto a ciclos largos de contratación y a la influencia de presupuestos, prioridades y calendarios públicos. [[GE]] y [[HON]] pueden servir como referencias del sector aeroespacial, aunque la información suministrada no establece que sean competidores directos de LMT. No se recibieron comparaciones cuantitativas con competidores.
 
 ## 3. Perfil Financiero
 
-| Métrica | Valor reportado | Período / contexto | Fuente y limitaciones |
+| Métrica | Valor reportado | Período / fecha | Fuente y limitaciones |
 |---|---:|---|---|
-| Ingresos | USD 65.984 M | FY 2022 | StockAnalysis, según DDD |
-| Ingresos | USD 67.571 M | FY 2023 | StockAnalysis, según DDD |
-| Ingresos | USD 71.043 M | FY 2024 | StockAnalysis, según DDD |
-| Ingresos | USD 75.048 M | FY 2025 | StockAnalysis, según DDD |
-| FCF | USD 6.908 M | FY 2025 | StockAnalysis, según DDD |
-| FCF | USD 8.381 M | TTM terminado el 27-09-2026 | StockAnalysis, según DDD; período distinto de FY 2025 |
-| Deuda total | USD 20.498 M | 27-09-2026 | StockAnalysis, según DDD |
-| Efectivo e inversiones | USD 5.960 M | 27-09-2026 | StockAnalysis, según DDD |
-| Current ratio | 1,26x | 27-09-2026 | StockAnalysis: https://stockanalysis.com/stocks/LMT/statistics/ |
-| Cobertura de intereses | 0x, según proveedor | 27-09-2026 | StockAnalysis, según DDD; no se aportan EBIT ni gasto por intereses para verificar el dato |
-| Crecimiento de ingresos | 7,86% | Período no especificado | AOIF; no se proporcionan datos de respaldo ni período comparable |
-| Margen operativo | 10,83% | Período no especificado | AOIF; período y cálculo no especificados |
-| ROIC | 29,44% | Período no especificado | AOIF; período y metodología no especificados |
-| PER | 21,28x | Fecha de referencia no especificada | AOIF |
-| EV/EBITDA | 15,52x | Fecha de referencia no especificada | AOIF |
-| FCF yield | 0% | Fecha de referencia no especificada | AOIF; no se proporciona cálculo |
-| Acciones diluidas | No disponible | — | No hay observaciones comparables para medir dilución interanual |
+| Crecimiento de ingresos | 7,86% | No especificado | AOIF; no se aporta período, fórmula ni fuente primaria. |
+| Margen operativo | 10,83% | No especificado | AOIF; metodología y período no especificados. |
+| ROIC | 29,44% | No especificado | AOIF; faltan referencias de origen, metodología y comparación con el costo de capital. |
+| P/E | 22,33x | No especificado | AOIF; no se especifican fecha, tipo de beneficio ni proveedor. |
+| EV/EBITDA | 16,17x | No especificado | AOIF; faltan fecha y metodología. |
+| FCF yield | 0 | No especificado | AOIF; no se aclara si el valor es cero o si representa un dato no disponible. No debe interpretarse como una medición validada. |
+| FCF | USD 8.381 millones | TTM al 2026-09-27 | DDD cita historial financiero de StockAnalysis, pero no proporciona enlace directo a la serie ni metodología. |
+| FCF | USD 6.908 millones | FY2025 | DDD; la comparación con TTM mezcla períodos de distinta duración. |
+| Margen bruto | 11,73% | TTM al 2026-09-27 | DDD; StockAnalysis, [estadísticas de LMT](https://stockanalysis.com/stocks/LMT/statistics/). |
+| Margen bruto | 10,24% | FY2025 | DDD; comparación con TTM no equivale a una comparación entre períodos anuales homogéneos. |
+| Current ratio | 1,26x | 2026-09-27 | DDD; [StockAnalysis, estadísticas de LMT](https://stockanalysis.com/stocks/LMT/statistics/). No está por debajo del umbral de 0,5 indicado en el análisis. |
+| Dilución interanual | No evaluable | 2026-09-27 | Falta una serie comparable de acciones diluidas o en circulación. |
 
-Los ingresos reportados aumentaron en cada ejercicio de FY 2022 a FY 2025. El FCF TTM comunicado para el período terminado el 27-09-2026 supera el FCF de FY 2025, pero los períodos no son directamente comparables y no demuestran por sí solos una mejora sostenida.
-
-DDD no pudo validar los cálculos de CAGR de ingresos a tres años ni de crecimiento del FCF por falta de referencias explícitas a sus inputs. AOIF califica la tendencia financiera como estable, pero indica que no puede evaluar la conversión a FCF con los datos facilitados. La cobertura de intereses reportada como 0x requiere verificación antes de extraer conclusiones sobre solvencia.
+DDD describe crecimiento de ingresos y FCF en los períodos disponibles, pero los datos no bastan para calcular de forma fiable el crecimiento compuesto de ingresos a tres años ni el crecimiento de FCF. El análisis AOIF califica la tendencia como estable, pero no presenta la serie que permita comprobarlo. Tampoco se aportan cifras de flujo de caja operativo, conversión de beneficio a caja, deuda neta o vencimientos.
 
 ## 4. Management y Gobierno Corporativo
 
-AOIF califica la calidad del management como **buena**, la asignación de capital como **neutral** y el alineamiento de insiders como **moderado**. No se proporcionan nombres, trayectoria individual de ejecutivos, composición del consejo, remuneración, propiedad accionaria de insiders ni votaciones de accionistas. Por tanto, no es posible evaluar de forma independiente la gobernanza, los incentivos o el grado de alineamiento económico.
+El análisis AOIF califica la calidad de la gestión como buena, el alineamiento de insiders como moderado y la asignación de capital como neutral. No se incluyen nombres, trayectoria, remuneración, tenencia accionaria, composición del consejo ni políticas de incentivos; por tanto, esas valoraciones no pueden verificarse con la evidencia recibida.
+
+**Agenda de gobierno corporativo:** revisar composición e independencia del consejo, métricas de remuneración, propiedad de insiders y decisiones de asignación de capital —incluidos dividendos, recompras, inversión y adquisiciones— antes de emitir una conclusión más firme.
 
 ## 5. Tesis de Inversión
 
-**Caso alcista sujeto a verificación:**
+**Caso alcista a contrastar:** la escala, las capacidades técnicas y de integración, la experiencia en programas y la participación en desarrollo, fabricación y sostenimiento podrían respaldar relaciones duraderas con clientes gubernamentales. La tesis también contempla que el crecimiento de ingresos y FCF observado, junto con la mejora reciente del margen bruto reportado, pueda continuar.
 
-- **Demanda y escala:** la compañía opera en mercados vinculados a defensa y seguridad nacional, con clientes gubernamentales y programas de ciclo largo.
-- **Barreras de entrada:** AOIF identifica requisitos técnicos y regulatorios elevados, historial de ejecución y propiedad intelectual como fuentes de ventaja competitiva.
-- **Crecimiento observado:** los ingresos reportados por StockAnalysis aumentaron de USD 65.984 M en FY 2022 a USD 75.048 M en FY 2025. Esta serie muestra crecimiento histórico, pero no permite determinar por sí sola su continuidad ni su rentabilidad incremental.
-- **FCF reciente:** StockAnalysis reporta USD 8.381 M de FCF TTM al 27-09-2026, frente a USD 6.908 M en FY 2025. Los períodos difieren, por lo que se requiere una comparación homogénea.
-- **Evaluación cualitativa:** AOIF considera que la posición competitiva es de liderazgo y que el moat es amplio; ambas conclusiones requieren contraste con datos de contratos, cuota y rentabilidad por programa.
+**Evidencia disponible:**
 
-La tesis depende de que el crecimiento de ingresos y la generación de caja sean sostenibles, y de que los principales programas se ejecuten con costes y plazos controlados. La evidencia reunida no permite establecer una estimación robusta de valor intrínseco.
+- DDD reporta FCF de USD 8.381 millones TTM al 2026-09-27, frente a USD 6.908 millones en FY2025. La comparación no es homogénea y, por sí sola, no demuestra una tendencia de crecimiento sostenida.
+- DDD reporta un margen bruto de 11,73% TTM al 2026-09-27 frente a 10,24% en FY2025. El paquete no identifica las causas de la variación.
+- AOIF describe capacidades que abarcan investigación y desarrollo, diseño, fabricación, integración y sostenimiento, además de clientes gubernamentales en Estados Unidos y otros países.
+
+**Lectura:** estos elementos justifican continuar la investigación, pero no validan por sí solos el crecimiento futuro, la durabilidad del moat ni la creación de valor por encima del costo de capital. DDD califica la oportunidad como de «investigación fundamental requerida; evidencia mixta» y señala que los retornos sobre capital no están validados.
 
 ## 6. Riesgos y Contra-Tesis
 
-- **Dependencia gubernamental:** cambios de prioridades, retrasos presupuestarios o modificaciones en adjudicaciones podrían afectar el calendario y volumen de contratos. AOIF asigna impacto alto y probabilidad media a este riesgo.
-- **Ejecución de programas:** sobrecostes, demoras o dificultades técnicas en programas de desarrollo y producción podrían reducir la rentabilidad o generar pérdidas contractuales. AOIF asigna impacto alto y probabilidad media.
-- **Sostenibilidad financiera:** la mejora de ingresos, margen bruto y FCF podría no persistir. DDD señala que el paquete no permite verificar cuánto de la mejora corresponde a factores recurrentes.
-- **Endeudamiento y cobertura:** la deuda total reportada fue USD 20.498 M frente a USD 5.960 M de efectivo e inversiones al 27-09-2026. La cobertura de intereses de 0x no puede interpretarse sin conocer su cálculo y los datos subyacentes.
-- **Valoración:** la cotización y los objetivos de analistas son referencias observadas, no una estimación intrínseca. DDD no valida un error de valoración.
-- **Dilución:** no hay datos comparables para evaluar la evolución de las acciones diluidas.
+- **Ejecución de programas:** sobrecostos, retrasos o dificultades de rendimiento en desarrollo y producción. AOIF los clasifica con impacto alto y probabilidad media.
+- **Dependencia de contratación pública:** cambios en presupuestos, prioridades y calendarios del Gobierno de Estados Unidos pueden afectar contratos y entregas. AOIF los clasifica como riesgo regulatorio de impacto alto y probabilidad media.
+- **Rentabilidad no explicada:** el margen bruto reciente es superior al de FY2025 según los datos suministrados, pero no se identifican sus impulsores ni la sostenibilidad de la mejora.
+- **Crecimiento difícil de atribuir:** no hay desglose que permita separar volumen, precio, mix, sostenimiento o nuevos programas.
+- **Liquidez de información limitada:** no se aportan deuda neta, vencimientos, conversión de FCF ni datos suficientes para evaluar la estructura de capital.
+- **Riesgo de valoración:** el paquete no incluye una estimación defendible de valor intrínseco ni evidencia suficiente para concluir que el mercado esté valorando mal la compañía.
 
-**Falsadores a vigilar:**
+**Falsadores identificados en DDD:**
 
-1. Ingresos comparables que se estanquen o retrocedan frente a la serie FY 2022–FY 2025.
-2. Descenso sostenido del margen bruto o del FCF respecto de los datos reportados al 27-09-2026.
-3. Evidencia de sobrecostes, demoras o menor rentabilidad en programas importantes.
-4. Deterioro de la financiación o confirmación de una cobertura de intereses insuficiente.
+1. Períodos financieros posteriores y comparables muestran contracción sostenida de ingresos o FCF.
+2. La mejora reciente del margen bruto se revierte en períodos posteriores.
 
 ## 7. Catalizadores y Timeline
 
-| Catalizador o evento | Fecha esperada | Impacto potencial | Estado de la evidencia |
+| Evento o comprobación | Fecha esperada | Impacto potencial | Estado de la evidencia |
 |---|---|---|---|
-| Próxima publicación financiera comparable de ingresos, márgenes y FCF | No especificada | Confirmar o refutar la sostenibilidad de la trayectoria financiera | Catalizador de seguimiento identificado por DDD; no se aportó calendario |
-| Evolución de entregas, costes y rentabilidad de programas principales | No especificada | Puede afectar ingresos, márgenes, FCF y riesgos contractuales | Prioridad de monitoreo indicada por AOIF |
-| Cambios en requisitos, calendarios o adjudicaciones gubernamentales | No especificada | Pueden modificar el ritmo y la composición de la actividad | Riesgo y punto de seguimiento identificados por AOIF |
+| Resultados financieros posteriores al período terminado el 2026-09-27 | Fecha no especificada en el paquete | Permitirían comprobar si continúan el crecimiento y la generación de FCF y si se sostiene el margen bruto. | Catalizador de seguimiento identificado por DDD; no se proporciona calendario de publicación. |
+| Desglose de ingresos y rentabilidad por segmento y programa | Sin fecha | Ayudaría a atribuir crecimiento y márgenes a volumen, precios, mix, sostenimiento o nuevos programas. | Información pendiente; no consta un evento fechado. |
+| Información comparable sobre ROIC y costo de capital | Sin fecha | Permitiría evaluar si la rentabilidad económica compensa el capital invertido. | Pregunta abierta de DDD; no se suministran datos suficientes. |
 
-La información disponible no contiene fechas confirmadas de resultados, adjudicaciones u otros hitos específicos. No se asigna una fecha de evento donde no fue proporcionada.
+No se proporciona un calendario de eventos corporativos con fechas concretas adicionales.
 
 ## 8. Marco de Valoración
 
-El contratista combina programas plurianuales con riesgos de ejecución y dependencia de presupuestos públicos. Un análisis adecuado debería contrastar múltiplos de beneficios y flujo de caja con escenarios operativos y necesidades de capital, sin tratar los objetivos de analistas como valor intrínseco.
+**Enfoques apropiados para investigar:** valoración por flujo de caja descontado, múltiplos de compañías comparables y valoración por segmentos o programas cuando haya datos suficientes. La información suministrada no permite implementar estos métodos de manera defendible: faltan series financieras homogéneas, flujo de caja operativo, deuda neta, costo de capital, precio y capitalización con fecha coherente, además de supuestos explícitos de crecimiento y márgenes.
 
-**Datos de referencia disponibles:**
+AOIF informa P/E de 22,33x y EV/EBITDA de 16,17x, pero no especifica fecha, metodología ni fuentes de los inputs. También indica margen de seguridad insuficiente y que el valor intrínseco no es estimable de forma defendible con la información recibida.
 
-- AOIF reporta PER de 21,28x y EV/EBITDA de 15,52x, pero no especifica fecha, metodología ni inputs.
-- AOIF reporta FCF yield de 0%; no se incluye el cálculo ni el precio de referencia.
-- DDD indica una cotización observada de **USD 600,18 al 01-12-2026** y consenso de precio objetivo de **USD 660,86**, con un rango observado cuyos extremos se reflejan en los escenarios siguientes. El consenso es una referencia de mercado, no una valoración propia.
-- El precio habría subido 36,66% en los doce meses terminados el 01-12-2026, según DDD.
+DDD incluye dos referencias de escenarios a horizonte 2027-12-31, fechadas 2026-12-31:
 
-**Escenarios de precio aportados por DDD:**
-
-| Escenario a 12 meses desde el 02-12-2026 | Precio objetivo | Ancla y limitación |
+| Escenario | Precio objetivo | Interpretación reportada |
 |---|---:|---|
-| Bajista | USD 498 | Extremo bajo del rango de objetivos de analistas; no es una valoración fundamental independiente |
-| Alcista | USD 835 | Extremo alto del rango de objetivos de analistas; no es una valoración fundamental independiente |
+| Bajista | USD 498 | Ancla baja del rango observado de objetivos de analistas; no es una valoración intrínseca propia. |
+| Alcista | USD 765 | Ancla alta del rango observado de objetivos de analistas; no es una valoración intrínseca propia. |
 
-El horizonte indicado es el **02-12-2027**. No se proporcionan supuestos de ingresos, márgenes, FCF, deuda neta o múltiplos por escenario. AOIF concluye que el valor intrínseco no puede estimarse robustamente con la información disponible y califica el margen de seguridad como insuficiente.
+Estas cifras deben tratarse como referencias de consenso, no como valor razonable calculado. DDD también recoge un precio de USD 600,18 al 2026-12-01 y objetivos medio y mediano de analistas, pero el paquete no incluye sus valores numéricos. Señala además una subida de 36,66% en los doce meses terminados el 2026-12-01, un drawdown informado de 11,31% y volatilidad a 90 días, sin proporcionar en el input el valor de esta última. El rango de objetivos refleja dispersión de expectativas; no demuestra un error de valoración.
+
+**Sensibilidades a modelar cuando haya datos:** ritmo de entregas y nuevos contratos, precios y mix, evolución del margen bruto y operativo, capital circulante, conversión de beneficios a FCF, costo de capital y necesidades de inversión.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cuál es el mercado direccionable y la penetración por segmento? ¿Cómo evolucionan las cuotas y la posición competitiva frente a rivales relevantes?
-2. ¿Qué programas explican el crecimiento de ingresos y cuál es la contribución de cada uno a márgenes y flujo de caja?
-3. ¿Son comparables las cifras de FCF FY 2025 y FCF TTM terminado el 27-09-2026? ¿Qué explica la diferencia entre períodos?
-4. ¿Cuáles son los retornos sobre capital, las necesidades de reinversión y la conversión de beneficio neto a FCF a lo largo de varios ejercicios?
-5. ¿Cuál es la metodología detrás del ROIC de 29,44%, el margen operativo de 10,83%, el crecimiento de ingresos de 7,86%, el PER de 21,28x, el EV/EBITDA de 15,52x y el FCF yield de 0% reportados por AOIF?
-6. ¿Qué componentes y supuestos explican la cobertura de intereses reportada como 0x? ¿Es un dato válido o una limitación del proveedor?
-7. ¿Cómo evolucionan la deuda, los vencimientos, el gasto financiero y la liquidez en períodos comparables?
-8. ¿Cuál ha sido la dilución histórica y cómo se relacionan la remuneración y los incentivos del management con la creación de valor?
-9. ¿Quiénes integran el consejo, qué independencia tiene y cuáles son sus mecanismos de supervisión?
-10. ¿Qué riesgos específicos de sobrecostes, demoras y modificaciones contractuales existen en los programas principales, y qué impacto financiero podrían tener?
-11. ¿Qué competidores son comparables por segmento y programa? La lista de compañías relacionada con la wiki existente no permite identificar por sí sola competidores directos.
-12. ¿Qué resultados financieros y operativos posteriores al 27-09-2026 confirman o contradicen la trayectoria de ingresos, márgenes y FCF?
+1. ¿Cuál es el ROIC en una serie histórica verificable y cómo se compara con el costo de capital?
+2. ¿Qué parte del crecimiento proviene de volumen, precios, mix, sostenimiento o incorporación de nuevos programas?
+3. ¿Cómo evolucionan los ingresos, márgenes y FCF por segmento, y qué factores explican la mejora reciente del margen bruto?
+4. ¿Cuál es la conversión de beneficio neto y flujo de caja operativo a FCF en períodos comparables?
+5. ¿Qué deuda neta, vencimientos y compromisos de inversión condicionan la generación de caja y la estructura de capital?
+6. ¿Cuál es la cartera de pedidos, su duración y conversión esperada a ingresos? ¿Qué proporción depende de contratos sujetos a presupuestos públicos?
+7. ¿Qué evidencia primaria respalda las métricas AOIF de crecimiento de ingresos, margen operativo, ROIC y múltiplos de valoración?
+8. ¿Cuál es la evolución de acciones diluidas y la compensación basada en acciones?
+9. ¿Qué antecedentes verificables existen sobre desempeño de programas, sobrecostos y cumplimiento de plazos?
+10. ¿Qué composición tiene el consejo y cómo se vinculan los incentivos de la dirección con rentabilidad, caja y ejecución de programas?
 
-**Referencias de evidencia disponibles:** StockAnalysis, estados financieros FY 2022–FY 2025 y datos citados al 27-09-2026 en DDD; estadísticas de LMT en [StockAnalysis](https://stockanalysis.com/stocks/LMT/statistics/); síntesis cualitativa AOIF.
+**Fuentes citadas en los inputs:** DDD, historial financiero referido a StockAnalysis y [estadísticas de LMT](https://stockanalysis.com/stocks/LMT/statistics/). AOIF aporta cifras y evaluaciones, pero el paquete recibido no incluye referencias primarias, fechas o metodologías para varias de ellas.
 
 ---
 

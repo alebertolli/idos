@@ -1,0 +1,29 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación requerida'
+- 'Market error: No se puede establecer un error de valoración con la evidencia disponible.'
+- 'Thesis: La evidencia muestra flujo de caja libre TTM positivo y una mejora frente
+  a FY 2025, pero también ingresos TTM apenas superiores a FY 2025 y margen bruto
+  TTM inferior al de FY 2025. No hay datos aport'
+generated_at: '2026-12-31T20:49:18.455611-03:00'
+id: ass-89f57570
+recommendation: REVIEW
+risks:
+- implicacion: El paquete no permite calcular de forma fiable deuda neta/EBITDA por
+    diferencias de unidades entre campos.
+  riesgo: La deuda total reportada para 2026-09-30 supera el efectivo e inversiones
+    reportados para la misma fecha.
+- implicacion: El dato requiere verificación antes de interpretarlo; no se proporciona
+    el gasto por intereses que permitiría recalcularlo.
+  riesgo: La cobertura de intereses figura como 0 para TTM terminado el 2026-09-30.
+- implicacion: El crecimiento de FCF depende del período de comparación y no demuestra
+    por sí solo una tendencia sostenible.
+  riesgo: La serie de flujo de caja libre muestra variaciones grandes entre años fiscales.
+- implicacion: Estas exposiciones quedan como preguntas abiertas, no como riesgos
+    cuantificados.
+  riesgo: El paquete no aporta datos de litigios, pasivos contingentes, concentración
+    de clientes ni vencimientos de deuda.
+score: 60
+status: COMPLETED
+version: '3.0'

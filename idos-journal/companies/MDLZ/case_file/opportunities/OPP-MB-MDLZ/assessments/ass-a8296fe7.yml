@@ -1,0 +1,32 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: RESEARCH_REQUIRED'
+- 'Market error: No se valida un error de valoración: el rango de analistas es una
+  referencia observada, no una valoración intrínseca, y faltan expectativas de mercado
+  desglosadas y un método de valoración con inputs suficientes.'
+- 'Thesis: Mondelez vende snacks y productos de alimentación en varias regiones y
+  cuenta con marcas como Oreo, Ritz y LU (resumen financiero, análisis al 2026-12-31).
+  Los ingresos reportados aumentaron de USD 31'
+generated_at: '2026-12-31T20:43:46.133158-03:00'
+id: ass-a8296fe7
+recommendation: REVIEW
+risks:
+- observacion: La deuda total reportada fue 22,334 millones y net_cash fue -20,706
+    millones al 2026-09-30; no se calcula net_debt_ebitda por incompatibilidad de
+    escala/unidad entre los inputs suministrados. La cobertura de intereses aparece
+    como 0, dato que requiere validación.
+  riesgo: Deuda y cobertura
+- observacion: El margen bruto reportado fue 34.26% TTM al 2026-09-30 frente a 28.38%
+    FY 2025; FCF reportado fue 3,658 millones TTM frente a 3,235 millones FY 2025,
+    períodos no equivalentes.
+  riesgo: Márgenes y FCF
+- observacion: El current ratio reportado fue 0.62 al 2026-09-30, por encima del umbral
+    configurado de 0.5; no se aportan activos y pasivos corrientes para recalcularlo.
+  riesgo: Liquidez
+- observacion: No hay datos sobre penetración, participación, precios/volúmenes, reinversión,
+    retornos sobre capital, dilución histórica ni guía de management en el paquete.
+  riesgo: Alcance de evidencia
+score: 52
+status: COMPLETED
+version: '3.0'

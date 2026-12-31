@@ -1,118 +1,137 @@
+# LYG — Lloyds Banking Group plc
+
+> **Estado de la investigación:** preliminar. La información disponible describe el negocio y aporta algunas cifras, pero varias métricas carecen de período, moneda, metodología o referencias verificables. No constituye una valoración intrínseca ni una recomendación de inversión.
+
 ## 1. Visión General de la Compañía
 
-**Lloyds Banking Group plc (LYG)** es un grupo bancario y financiero del Reino Unido. Según el paquete de investigación, opera en banca minorista, banca comercial y seguros, pensiones e inversiones. Su modelo comprende la captación de depósitos y financiación, la evaluación del crédito y la distribución de productos financieros.
+Lloyds Banking Group plc es un grupo bancario y financiero centrado en el Reino Unido. Su modelo consiste en captar depósitos y financiación mayorista, evaluar riesgos y conceder préstamos, además de distribuir productos y servicios financieros.
 
-Entre los productos mencionados están las cuentas corrientes y de ahorro y las hipotecas; sus segmentos de clientes incluyen hogares y pequeñas y medianas empresas. La información disponible no permite precisar la distribución geográfica de los ingresos ni el peso relativo de cada segmento.  
-*Fuente: análisis AOIF, sin periodo ni referencias de datos identificados en el material recibido.*
+La descripción disponible identifica actividades de banca minorista y comercial, así como seguros, pensiones e inversiones. Entre los productos mencionados figuran cuentas corrientes, cuentas de ahorro e hipotecas; sus clientes incluyen personas, hogares y pequeñas y medianas empresas. La información no detalla la contribución de cada actividad a los ingresos o beneficios.
 
-Compañías del mismo sector o con actividades financieras relacionadas: [[HSBC]], [[ING]], [[JPM]], [[C]], [[KB]], [[IBN]], [[ITUB]], [[BSBR]], [[AIG]], [[AXP]], [[MFG]], [[AEG]], [[BX]] y [[MA]]. La lista incluye compañías con modelos de negocio distintos; no implica que sean comparables directos.
+La entidad opera en un sector bancario maduro y regulado. Entre las compañías de la misma industria o sectores relacionados incluidas en la wiki están [[HSBC]], [[ING]], [[JPM]], [[C]], [[KB]], [[MFG]] y [[IBN]].
+
+**Fuente:** resumen AOIF proporcionado; no incluye fecha ni referencias documentales para la descripción del negocio.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-La actividad bancaria descrita se basa en intermediar entre depositantes y prestatarios, asignar capital y distribuir productos financieros. Los principales drivers de ingresos identificados son:
+### Drivers de ingresos
 
-- Volumen de préstamos y depósitos.
-- Margen de intereses y evolución de los tipos de interés.
-- Comisiones y actividad en seguros, pensiones e inversiones; el paquete no cuantifica su contribución.
+Los principales motores económicos descritos son:
 
-El análisis AOIF califica la posición competitiva como **líder** y el moat como **estrecho**, pero no aporta mediciones comparables que permitan verificar esas valoraciones. Como posibles ventajas, señala escala, marcas conocidas, relaciones con clientes y depósitos y distribución multicanal. No se ofrecen datos para determinar la durabilidad o magnitud de esas ventajas.
+- **Intermediación bancaria:** captación de depósitos y financiación para respaldar la concesión de crédito.
+- **Cartera de préstamos:** actividad minorista, hipotecaria y comercial; los ingresos y el riesgo dependen de la demanda de crédito y la calidad de los prestatarios.
+- **Margen de interés neto:** puede variar con las tasas de interés, el coste de los depósitos y la competencia por financiación.
+- **Servicios financieros complementarios:** seguros, pensiones e inversiones, aunque no se proporcionan datos para medir su peso o rentabilidad.
 
-La banca británica se describe como madura y competitiva, con presión de bancos establecidos y proveedores digitales. Los riesgos de competencia por depósitos y de cambios en los tipos pueden afectar el margen de intereses.  
-*Fuente: análisis AOIF, sin fecha de observación ni fuentes primarias identificadas.*
+### Moat y competencia
+
+El análisis AOIF califica el moat como **estrecho** y la posición competitiva como **líder**. Atribuye posibles ventajas a marcas reconocidas, escala, base de depósitos, relaciones con clientes, datos y distribución. Son caracterizaciones del análisis, no evidencia cuantitativa de retornos superiores o persistentes.
+
+La competencia y la rentabilidad están condicionadas por la regulación, el ciclo económico, las tasas y la competencia por depósitos. Estas dinámicas también son relevantes para pares como [[HSBC]], [[ING]] y [[JPM]].
+
+**Fuente:** resumen AOIF proporcionado; sin fecha ni evidencia cuantitativa de cuota de mercado, persistencia del moat o rentabilidad relativa.
 
 ## 3. Perfil Financiero
 
-Las cifras siguientes se reproducen del paquete de investigación y **no deben tratarse como datos validados**: no se identifican sus fuentes, metodología ni periodos comparables, salvo donde se indica expresamente.
+| Métrica | Dato disponible | Período / estado | Limitaciones |
+|---|---:|---|---|
+| Crecimiento de ingresos | 11,96 % | Período no especificado | Dato AOIF sin fuente, moneda ni metodología; no debe interpretarse como tendencia confirmada. |
+| Margen operativo | 42,94 % | Período no especificado | Dato AOIF sin definición ni fuente; comparabilidad no verificada. |
+| ROIC | 13,21 % | Período no especificado | Dato AOIF sin definición ni fuente; su interpretación para un banco requiere contexto. |
+| PER | 9,63 | Período no especificado | Dato AOIF sin fuente ni fecha; no es una estimación de valor intrínseco. |
+| Precio de la acción | USD 5,415 | 26-oct-2026 | Dato del resumen DDD; referencia y mercado de cotización no detallados. |
+| Precio objetivo medio de analistas | USD 6,28 | Resumen DDD | No se indica fecha de corte independiente ni metodología de las estimaciones. |
+| Rango de objetivos de analistas | USD 5,95–6,96 | Resumen DDD | Anclas de consenso observadas; no equivalen a una valoración propia. |
+| Flujo de caja libre (FCF) | Negativo en FY2024, FY2025 y TTM | TTM terminado el 30-sep-2026 | StockAnalysis, según DDD. Definición y conciliación no verificadas; el FCF convencional puede ser poco representativo para bancos. |
+| Current ratio | 0 | TTM terminado el 30-sep-2026 | StockAnalysis, según DDD. El indicador no se considera interpretable sin validar sus definiciones para un banco. |
 
-| Métrica | Valor reportado | Periodo / estado |
-|---|---:|---|
-| Crecimiento de ingresos | 11,96% | AOIF; periodo y metodología no especificados |
-| Margen operativo | 42,94% | AOIF; periodo y metodología no especificados |
-| ROIC | 13,21% | AOIF; periodo y metodología no especificados |
-| PER | 9,86 | AOIF; fecha y base de beneficios no especificadas |
-| FCF | –USD 3,83 mil millones | TTM terminado el 30-09-2026; comparabilidad y metodología no validadas |
-| Current ratio | 0 | TTM terminado el 30-09-2026; aplicabilidad e interpretación no validadas |
-| Cotización observada | USD 5,415 | 26-10-2026 |
+El paquete DDD no aporta cifras verificables de EBIT, EBITDA, cobertura de intereses, capital regulatorio, coste del riesgo ni resultados por segmento. Tampoco incluye datos suficientes para evaluar la evolución comparable del beneficio o la estructura de capital. El crecimiento de ingresos a tres años y el crecimiento del FCF se clasificaron como **no disponibles** en DDD por falta de inputs comparables y referencias adecuadas.
 
-El análisis AOIF indica que la conversión a FCF no está disponible y que el FCF convencional es menos informativo para un banco. El FCF negativo reportado requiere aclarar definición, unidad y comparabilidad con los históricos; no basta por sí solo para inferir deterioro operativo. Tampoco se proporcionan cifras verificables sobre capital regulatorio, calidad de activos, provisiones, retornos sobre capital en periodos comparables o estructura de financiación.
-
-La investigación DDD no pudo calcular el crecimiento de ingresos a tres años por falta de referencias explícitas a los datos de entrada. Tampoco calculó crecimiento de FCF: los valores disponibles de FY 2024 y FY 2025 eran negativos y la unidad histórica no estaba suficientemente clara.  
-*Fuentes: DDD, métricas TTM al 30-09-2026 y cotización al 26-10-2026; AOIF, periodo no especificado.*
+**Fuentes:** resumen AOIF, sin período, moneda, metodología ni fuente declarados para sus cifras; StockAnalysis, estados financieros y estadísticas según el resumen DDD, con TTM terminado el 30-sep-2026.
 
 ## 4. Management y Gobierno Corporativo
 
-La evaluación AOIF califica la calidad del management como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **débil**. Sin embargo, el propio análisis señala que no hay información suficiente sobre resultados frente a objetivos, remuneración, participación accionaria de insiders o composición del consejo.
+El análisis AOIF califica la calidad del management como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **débil**. Sin embargo, el mismo análisis indica que no dispone de métricas verificables sobre ejecución, remuneración o tenencia accionaria. Por tanto, estas calificaciones deben tratarse como evaluaciones preliminares, no como conclusiones respaldadas por datos.
 
-Por tanto, esas calificaciones son orientativas y no permiten concluir sobre la calidad efectiva del liderazgo ni sobre la alineación de incentivos. Se requiere consultar información corporativa y regulatoria primaria antes de incorporarlas como hechos.
+La información proporcionada no identifica a los integrantes del equipo directivo o del consejo, su composición, independencia, experiencia, remuneración ni participación accionaria. No es posible formular una evaluación independiente del gobierno corporativo.
+
+**Fuente:** resumen AOIF proporcionado; no incluye referencias, fecha ni datos específicos de directivos o consejeros.
 
 ## 5. Tesis de Inversión
 
-### Caso alcista — hipótesis por validar
+### Caso alcista sujeto a verificación
 
-- Lloyds participa en varios negocios financieros —banca minorista y comercial, seguros, pensiones e inversiones—, lo que ofrece más de una fuente potencial de ingresos. La cobertura de varios segmentos **no demuestra por sí sola diversificación económica efectiva**.  
-- El análisis AOIF señala escala, marcas, relaciones de depósito y distribución multicanal como posibles ventajas competitivas. Su contribución a la rentabilidad y la resistencia frente a competidores digitales no está cuantificada.
-- AOIF reporta crecimiento de ingresos de 11,96%, margen operativo de 42,94%, ROIC de 13,21% y PER de 9,86. Sin periodos, metodología y fuentes verificables, estas cifras son indicios para investigar, no evidencia suficiente para sostener una valoración.
-- Una mejora verificable de ingresos o beneficio neto, junto con datos comparables de márgenes, capital, crédito y retorno sobre capital, fortalecería la tesis. DDD no identifica un catalizador fechado que confirme esa mejora.
+- **Franquicia bancaria de escala en el Reino Unido:** el negocio descrito abarca banca minorista y comercial, con productos como depósitos e hipotecas y clientes particulares y pymes. La amplitud de la franquicia podría respaldar relaciones duraderas y distribución, pero no hay datos por segmento que confirmen el efecto económico.
+- **Activos potenciales de distribución y financiación:** el análisis AOIF señala marcas, escala y base de depósitos como posibles ventajas competitivas. Su relevancia para la rentabilidad sostenida aún debe demostrarse.
+- **Diversificación de actividades:** la descripción incluye seguros, pensiones e inversiones además de banca. No se aportan resultados segmentados para determinar si estas actividades reducen la volatilidad o mejoran los retornos.
+- **Referencias de mercado por encima del precio observado:** DDD registra un precio de USD 5,415 al 26-oct-2026 y un objetivo medio de USD 6,28, con rango de USD 5,95–6,96. Esas cifras ofrecen un punto de comparación observado, pero no validan una expectativa de retorno ni una infravaloración.
 
-### Referencias de mercado disponibles
+**Tesis a investigar:** si Lloyds puede sostener o ampliar su rentabilidad mediante sus actividades de banca minorista y comercial y sus negocios complementarios, manteniendo controlados el coste de los depósitos, el riesgo de crédito y las necesidades de capital. La información actual no permite confirmar esa tesis.
 
-DDD reporta un consenso de precio objetivo de **USD 6,28** observado el **02-12-2026**, frente a una cotización de **USD 5,415** observada el **26-10-2026**. Las fechas no coinciden y el paquete no aporta una valoración intrínseca independiente. La diferencia no constituye, por sí sola, evidencia de infravaloración.
+**Fuentes:** resumen AOIF; StockAnalysis y datos de consenso recogidos en el resumen DDD, con fechas y limitaciones indicadas en el perfil financiero.
 
 ## 6. Riesgos y Contra-Tesis
 
-- **Riesgo de crédito:** el aumento de impagos y provisiones en hogares o empresas podría deteriorar los resultados. AOIF lo clasifica como de impacto alto y probabilidad media; la evaluación no está respaldada por métricas de crédito en el material recibido.
-- **Tipos de interés y depósitos:** cambios en los tipos y mayor competencia por depósitos podrían reducir el margen de intereses. AOIF los califica como de impacto alto y probabilidad alta, sin cuantificar sensibilidad.
-- **Capital y solvencia:** no se aportan ratios regulatorios verificables, lo que impide evaluar la capacidad de absorber pérdidas o distribuir capital.
-- **Calidad de activos y retornos:** faltan datos comparables de morosidad, provisiones, coste del riesgo y retornos sobre capital.
-- **Calidad de los datos financieros:** el FCF TTM reportado es negativo y el proveedor presenta diferencias de unidad aparente entre estadísticas e históricos. El current ratio reportado como cero no está validado como métrica aplicable o interpretable para el banco.
-- **Competencia:** bancos tradicionales y proveedores digitales podrían presionar precios, depósitos y márgenes.
-- **Gobierno corporativo:** la información disponible no permite evaluar adecuadamente incentivos, participación de insiders ni supervisión del consejo.
+| Riesgo | Evidencia o contexto disponible | Implicación |
+|---|---|---|
+| Deterioro de la economía británica | AOIF lo clasifica como riesgo macroeconómico de impacto alto y probabilidad media. | Podría elevar los impagos en hipotecas, préstamos personales y cartera comercial. |
+| Presión sobre el margen de interés neto | AOIF señala impacto medio y probabilidad alta por cambios en tasas y competencia por depósitos. | Puede reducir la rentabilidad de la intermediación bancaria. |
+| Calidad de activos y coste del riesgo | No se aportan cifras verificables de impagos, provisiones o coste del riesgo. | La exposición efectiva al ciclo crediticio no se puede cuantificar con este material. |
+| Rentabilidad y capital | Faltan retornos sobre capital comparables, capital regulatorio y resultados por segmento. | No es posible determinar si la rentabilidad compensa los riesgos y las necesidades de capital. |
+| Interpretación del FCF | StockAnalysis, según DDD, muestra FCF negativo en FY2024, FY2025 y TTM al 30-sep-2026; la serie no está conciliada. | El dato puede ser poco informativo o estar definido de forma no comparable para un banco. |
+| Apalancamiento y liquidez | No hay cifras verificables de cobertura de intereses; el current ratio reportado como 0 no se considera interpretable sin validar la definición. | No se puede extraer una conclusión fiable sobre solvencia o liquidez con esos indicadores. |
+| Dilución | DDD indica que falta el número de acciones del período comparable. | No puede evaluarse la variación interanual de acciones. |
+| Validez de métricas de rentabilidad | Las cifras AOIF de crecimiento de ingresos, margen operativo, ROIC y PER carecen de período, fuente o metodología. | Podrían no ser comparables o no describir correctamente el desempeño financiero. |
 
-**Falsadores de la tesis:** resultados comparables que contradigan la evolución reportada de ingresos o beneficio neto; evidencia verificable de deterioro material en calidad de crédito, capital o retornos sobre capital.
+### Contra-tesis
+
+La franquicia podría no convertir escala y depósitos en retornos sostenibles si la competencia encarece la financiación, el margen de interés se comprime o aumentan las pérdidas crediticias. La información disponible no permite establecer expectativas de beneficios, márgenes o coste del riesgo que respalden una valoración propia. Por ello, **no se valida un error de valoración**.
+
+### Triggers de falsación o revisión
+
+- Estados financieros comparables que contradigan la evolución de ingresos o beneficio neto atribuida en el paquete de investigación.
+- Evidencia verificable de deterioro persistente de rentabilidad, capital o calidad de activos.
+- Resultados por segmento que no respalden la hipótesis de que la escala y la diversificación contribuyen a sostener los retornos.
+- Conciliación de la serie de FCF que confirme que su interpretación actual es inadecuada o revele una tendencia económica más desfavorable.
+
+**Fuentes:** resumen DDD y resumen AOIF proporcionados; no se aportan estados financieros primarios ni series detalladas de riesgo crediticio.
 
 ## 7. Catalizadores y Timeline
 
-No se proporcionan fechas confirmadas para publicaciones de resultados u otros eventos corporativos. Por ello, no se asignan fechas esperadas específicas.
+| Evento o hito | Fecha esperada | Impacto potencial | Estado |
+|---|---|---|---|
+| Obtener estados financieros y resultados por segmento para períodos comparables posteriores al 30-sep-2026 | Posterior al 30-sep-2026; fecha de publicación no indicada | Aclarar trayectoria de ingresos, rentabilidad y contribución de los segmentos. | Investigación pendiente, según DDD. |
+| Verificar definición, moneda, escala y componentes del FCF para TTM y años fiscales | Fecha no especificada | Determinar si la serie de FCF es comparable y útil para analizar el desempeño del banco. | Investigación pendiente, según DDD. |
+| Revisar resultados financieros posteriores con información comparable sobre ingresos, rentabilidad, calidad crediticia y capital | Fecha no especificada | Confirmar o debilitar la hipótesis de rentabilidad sostenible y evaluar riesgos de crédito y capital. | Catalizador de investigación identificado en DDD. |
 
-| Evento a monitorear | Fecha disponible | Impacto potencial |
-|---|---|---|
-| Publicación de resultados con datos comparables de ingresos, márgenes y beneficio | No indicada | Confirmar o refutar la evolución operativa |
-| Datos de capital regulatorio, calidad crediticia y provisiones | No indicados | Aclarar solvencia y sensibilidad al deterioro de activos |
-| Información comparable sobre retornos sobre capital | No indicada | Evaluar rentabilidad y calidad del crecimiento |
-| Evolución del margen de intereses y competencia por depósitos | Continua; sin calendario aportado | Determinar la presión de tipos y financiación |
-
-DDD identifica como posibles catalizadores una mejora verificable de ingresos o beneficio neto y la publicación de resultados comparables. No los presenta como eventos fechados ni confirmados.
+No se proporcionan fechas confirmadas de publicación de resultados ni otros eventos corporativos. El escenario DDD usa un horizonte del 31-dic-2027, pero no identifica un evento fechado que actúe como catalizador en ese período.
 
 ## 8. Marco de Valoración
 
-Para un banco, la valoración debería centrarse en beneficios normalizados, retorno sobre capital, coste de capital, capital regulatorio y calidad de activos. El FCF convencional y métricas como EV/EBITDA pueden ser poco representativos para comparar entidades bancarias; el paquete AOIF reporta EV/EBITDA y FCF yield como cero, sin explicar la metodología, por lo que no se consideran estimaciones útiles.
+Para un banco, la evaluación debería priorizar métricas coherentes con la actividad financiera: rentabilidad sobre capital, generación y retención de capital, calidad de activos, coste del riesgo, evolución del margen de interés y resultados por segmento. El paquete actual no contiene suficientes datos para aplicar ese marco de forma rigurosa.
 
-El valor intrínseco no puede estimarse con la información disponible: faltan precio de referencia coherente, beneficios normalizados, coste de capital, supuestos de crecimiento y datos comparables de capital y riesgo. AOIF indica margen de seguridad **insuficiente** y no proporciona una valoración intrínseca.
+- **PER:** AOIF aporta un valor de 9,63, pero no especifica fecha, período, fuente ni metodología. Debe tratarse como un dato no verificado, no como una base suficiente para valorar.
+- **FCF yield y EV/EBITDA:** AOIF muestra ambos como 0, sin respaldo de cálculo. No deben interpretarse como métricas económicas confirmadas; además, el FCF convencional puede ser poco representativo para una entidad bancaria.
+- **Valor intrínseco:** AOIF indica que no puede estimarse con rigor con los datos disponibles. La conclusión es consistente con la falta de información sobre beneficios comparables, coste del riesgo, capital y retornos.
+- **Objetivos de analistas:** DDD registra USD 5,95 como extremo bajo, USD 6,96 como extremo alto y USD 6,28 como objetivo medio. El escenario bajista y el alcista del resumen usan, respectivamente, los extremos observados. Son referencias de consenso, no una valoración intrínseca ni supuestos financieros independientes.
+- **Precio de referencia:** USD 5,415 al 26-oct-2026, según DDD. La comparación con objetivos de analistas no demuestra por sí sola margen de seguridad.
 
-DDD presenta los siguientes escenarios a 12 meses, con fecha de referencia **02-12-2026** y horizonte **02-12-2027**. Son anclas del rango de objetivos de analistas, **no valores intrínsecos ni proyecciones fundamentadas en supuestos explícitos**:
-
-| Escenario | Precio objetivo (USD) | Interpretación |
-|---|---:|---|
-| Bajista | 5,95 | Ancla inferior observada del rango de objetivos |
-| Alcista | 6,96 | Ancla superior observada del rango de objetivos |
-
-El consenso reportado por DDD fue USD 6,28 al 02-12-2026. Su comparación con la cotización de USD 5,415 del 26-10-2026 es temporalmente imperfecta; no valida un error de valoración. No se dispone de análisis de sensibilidad con supuestos financieros verificables.
+**Sensibilidad:** sin beneficios normalizados, estimaciones comparables de riesgo crediticio o datos de capital, no es posible cuantificar de forma defendible cómo cambiaría el valor ante variaciones en tasas, margen de interés, impagos o coste de capital.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Qué explica el FCF negativo de USD 3,83 mil millones reportado para TTM al 30-09-2026, y cómo se define para esta entidad bancaria?
-2. ¿A qué se deben las diferencias aparentes de unidades entre las estadísticas del proveedor y los históricos?
-3. ¿Qué periodos, fuentes y metodologías sustentan el crecimiento de ingresos, el margen operativo, el ROIC y el PER reportados por AOIF?
-4. ¿Cuáles son los niveles y la evolución de capital regulatorio, liquidez y financiación?
-5. ¿Cómo evolucionan los impagos, préstamos en etapas de riesgo, provisiones y coste del riesgo?
-6. ¿Qué retornos sobre capital son comparables entre periodos y cómo se relacionan con el coste de capital?
-7. ¿Cuál es la sensibilidad del margen de intereses a tipos, volúmenes y competencia por depósitos?
-8. ¿Qué proporción de ingresos y beneficios aporta cada segmento y hasta qué punto reduce la volatilidad del grupo?
-9. ¿Qué datos respaldan las evaluaciones de management, alineamiento de insiders y asignación de capital?
-10. ¿Cuál es la fecha de los próximos resultados y qué métricas comunicará la compañía para evaluar la tesis?
-11. ¿Qué fecha y conjunto de analistas corresponden al rango de objetivos de USD 5,95–6,96 y al consenso de USD 6,28?
+1. ¿Qué período, moneda, escala, fuente y metodología corresponden a las cifras AOIF de crecimiento de ingresos, margen operativo, ROIC y PER?
+2. ¿Cómo se reconcilian las cifras financieras de StockAnalysis con los estados financieros publicados por la compañía, y cuál es la definición y escala empleada para el FCF?
+3. ¿Cuáles son los retornos sobre capital, el capital regulatorio, el coste del riesgo y los resultados comparables por segmento?
+4. ¿Cómo han evolucionado el margen de interés neto, el coste de los depósitos y los volúmenes de préstamos y depósitos?
+5. ¿Qué datos comparables existen sobre morosidad, provisiones y pérdidas en hipotecas, préstamos personales y cartera comercial?
+6. ¿Qué parte de los ingresos y beneficios procede de banca minorista, banca comercial, seguros, pensiones e inversiones?
+7. ¿Qué métricas de solvencia, liquidez y apalancamiento son apropiadas para evaluar la entidad, en lugar de ratios no validados como el current ratio?
+8. ¿Cuál es la evolución del número de acciones y de la participación accionaria de insiders?
+9. ¿Qué información permite verificar la evaluación del equipo directivo, la remuneración, la ejecución y la asignación de capital?
+10. ¿Cuáles son la fecha de corte, cobertura y metodología de los objetivos de analistas recopilados por DDD?
 
-**Estado de investigación:** requiere investigación adicional. DDD reporta un discovery score de 69,71 y una puntuación general de 70 al 26-10-2026, pero la evidencia proporcionada no basta para validar una oportunidad de inversión ni una valoración independiente.
+**Prioridad de investigación:** obtener estados financieros y resultados por segmento comparables; conciliar las cifras de FCF; verificar moneda, período y metodología de las métricas agregadas; y recopilar datos de capital, calidad crediticia y margen de interés antes de construir una valoración propia.
 
 ---
 

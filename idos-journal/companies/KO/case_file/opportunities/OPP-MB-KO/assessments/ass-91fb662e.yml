@@ -1,0 +1,31 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación requerida; la evidencia disponible no valida una
+  oportunidad tipo multibagger.'
+- 'Market error: No se puede validar un error de valoración con los datos disponibles:
+  el consenso es una referencia observada, no una valoración intrínseca.'
+- 'Thesis: KO vende bebidas no alcohólicas mediante marcas, concentrados, jarabes
+  y canales de consumo fuera del hogar, según la descripción del modelo de negocio
+  del resumen financiero. La evidencia reportada m'
+generated_at: '2026-12-31T20:34:33.009108-03:00'
+id: ass-91fb662e
+recommendation: REVIEW
+risks:
+- evidencia: 'FCF: 5,296 millones FY 2025 y 14,282 millones TTM al 2026-10-02. Fuente:
+    https://stockanalysis.com/stocks/ko/financials/.'
+  riesgo: La serie reportada de FCF fluctúa entre años fiscales, y el dato TTM no
+    es directamente comparable con el FY 2025.
+- evidencia: 'Fuente: https://stockanalysis.com/stocks/ko/financials/.'
+  riesgo: El historial reporta deuda total de 42,478 millones y net cash de -25,883
+    millones al 2026-10-02.
+- evidencia: Esos campos no están presentes en la evidencia financiera suministrada.
+  riesgo: No se proporcionan datos de acciones diluidas por períodos ni una medida
+    de mercado direccionable y penetración.
+- evidencia: 'El campo interest_coverage_ratio figura como 0 para TTM terminado el
+    2026-10-02. Fuente: https://stockanalysis.com/stocks/KO/statistics/.'
+  riesgo: La cobertura de intereses reportada como cero no permite interpretar de
+    forma fiable el riesgo de servicio de deuda sin aclarar definición y dato subyacente.
+score: 54
+status: COMPLETED
+version: '3.0'

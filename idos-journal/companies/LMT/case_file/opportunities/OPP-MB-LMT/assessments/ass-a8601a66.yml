@@ -1,0 +1,33 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación fundamental requerida; evidencia mixta'
+- 'Market error: No se valida un error de valoración: los objetivos de analistas son
+  anclas de consenso observadas, no una valoración intrínseca independiente.'
+- 'Thesis: La tesis a contrastar es que el crecimiento de ingresos y FCF, junto con
+  la recuperación reciente del margen bruto, pueda sostener la generación de caja
+  de una empresa con cuatro segmentos de defensa '
+generated_at: '2026-12-31T20:38:11.274865-03:00'
+id: ass-a8601a66
+recommendation: REVIEW
+risks:
+- evidencia: El resumen describe cuatro segmentos y actividades de diseño, fabricación,
+    integración y sostenimiento, pero no presenta métricas de mercado o pedidos.
+  riesgo: La evidencia no ofrece datos de mercado direccionable, penetración o cartera
+    de pedidos para medir el crecimiento potencial por segmento.
+- evidencia: Margen bruto 11.73% TTM al 2026-09-27 frente a 10.24% FY2025; StockAnalysis,
+    historial financiero.
+  riesgo: El margen bruto TTM mejoró frente a FY2025, pero el historial muestra variación
+    entre períodos y no identifica sus causas.
+- evidencia: Net cash de -USD 14,538 millones al 2026-09-27, según StockAnalysis,
+    historial financiero.
+  riesgo: La deuda neta reportada es negativa en efectivo neto, es decir, deuda neta
+    positiva; no se dispone de un múltiplo validado deuda neta/EBITDA bajo los campos
+    permitidos para ese ratio.
+- evidencia: El paquete sólo aporta acciones en circulación de 231 millones al 2026-09-27,
+    sin historia comparable.
+  riesgo: No hay serie de acciones diluidas o acciones en circulación que permita
+    medir dilución interanual o CAGR de acciones.
+score: 62
+status: COMPLETED
+version: '3.0'

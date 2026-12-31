@@ -1,0 +1,1 @@
+> **Estado de la investigación:** preliminar. La información disponible describe el negocio y aporta algunas cifras, pero varias métricas carecen de período, moneda, metodología o referencias verificables. No constituye una valoración intrínseca ni una recomendación de inversión.

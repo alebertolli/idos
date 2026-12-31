@@ -1,128 +1,145 @@
 ## 1. Visión General de la Compañía
 
-Eli Lilly and Company ([[LLY]]) es una compañía farmacéutica integrada que descubre, desarrolla, fabrica y comercializa medicamentos humanos. Su cadena de valor abarca investigación y descubrimiento, desarrollo preclínico y ensayos clínicos, aprobación regulatoria, fabricación y comercialización.
+Eli Lilly and Company ([[LLY]]) es una compañía farmacéutica integrada que descubre, desarrolla, fabrica y comercializa medicamentos propios y productos desarrollados en colaboración. Opera en un sector intensivo en investigación, capital y regulación, donde el desarrollo clínico y la aprobación de productos pueden requerir ciclos largos.
 
-La empresa atiende a pacientes y profesionales sanitarios en áreas como diabetes, obesidad, oncología, enfermedades inmunológicas, migraña y Alzheimer. Los productos mencionados en la información de investigación incluyen Mounjaro, Zepbound, Trulicity, Jardiance, Humalog, Humulin y Basaglar en cardiometabolismo y diabetes, además de Cyramza, Erbitux, Inluriyo, Jaypirca, Retevmo, TYVYT y Verzenio en oncología. La información disponible no detalla la distribución de ingresos por producto, geografía o segmento.
+Las áreas de producto mencionadas en la investigación incluyen tratamientos cardiometabólicos y para diabetes —entre ellos Mounjaro, Trulicity, Jardiance, en colaboración, e insulinas—, obesidad —Zepbound— y medicamentos para cáncer, enfermedades inmunológicas, migraña y Alzheimer. Sus clientes y usuarios incluyen pacientes, profesionales sanitarios y hospitales. La información suministrada no detalla el desglose geográfico de ingresos o actividades.
 
-La compañía pertenece al sector farmacéutico, caracterizado por ciclos de I+D prolongados, ensayos clínicos, aprobación regulatoria, inversión significativa y competencia de medicamentos protegidos por propiedad intelectual y de alternativas competidoras. Entre las compañías relacionadas del sector figuran [[ABBV]], [[AMGN]], [[AZN]], [[BMY]], [[GILD]], [[GSK]] y [[JNJ]].
+**Alcance de la evidencia:** las cifras y evaluaciones de esta entrada se limitan a los materiales de investigación proporcionados. Las métricas financieras citadas proceden de Stock Analysis; las evaluaciones de posición competitiva, management y ratios sin fuente explícita se presentan como conclusiones del análisis aportado, no como hechos verificados independientemente.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-Lilly monetiza medicamentos mediante su desarrollo, fabricación y comercialización. Sus principales drivers de ingresos son el volumen y precio de los medicamentos, la adopción de nuevos tratamientos, la expansión de indicaciones y mercados, y la duración de la exclusividad comercial.
+### Cadena de valor y drivers de ingresos
 
-La información de investigación caracteriza la posición competitiva como líder y el moat como amplio. Las fuentes potenciales de ventaja descritas son la propiedad intelectual, la evidencia clínica, las aprobaciones regulatorias, la escala de investigación y la capacidad de fabricación. Estas caracterizaciones son evaluaciones del análisis suministrado; no se acompañan de métricas comparativas o datos por producto que permitan verificarlas independientemente.
+La cadena de valor descrita comprende investigación y descubrimiento, desarrollo preclínico y ensayos clínicos, aprobación regulatoria, fabricación y comercialización. La capacidad de convertir descubrimientos en medicamentos aprobados y comercialmente viables es central para el modelo.
 
-La competencia puede provenir de medicamentos existentes, nuevos tratamientos y alternativas genéricas o biosimilares cuando expira la exclusividad. La industria también está expuesta a resultados clínicos, decisiones regulatorias y cambios en la adopción de tratamientos. Compañías del mismo sector incluidas en la wiki son [[ABBV]], [[AMGN]], [[AZN]], [[BIIB]], [[BMY]], [[GILD]], [[GSK]] y [[JNJ]].
+Drivers que conviene seguir:
+
+- Ventas, volumen y mezcla de productos en diabetes y obesidad.
+- Acceso geográfico, cobertura y reembolsos de los principales tratamientos.
+- Evolución de precios y cuota frente a competidores.
+- Aprobaciones, resultados de ensayos y lanzamientos de productos.
+- Capacidad de fabricación para responder a la demanda.
+
+### Moat y competencia
+
+El análisis AOIF califica la amplitud potencial del moat como **amplia** y la posición competitiva como **líder**. Atribuye ventajas potenciales a la propiedad intelectual, el conocimiento clínico, la escala de I+D y fabricación, y las relaciones comerciales. Estas son evaluaciones del análisis aportado; no se acompañan aquí de datos independientes sobre cuota, duración de patentes, precios o retornos incrementales.
+
+La competencia en diabetes y obesidad constituye un riesgo directo, especialmente por nuevos tratamientos, alternativas y presión sobre precios o participación. Entre las compañías del mismo sector incluidas en la base de conocimiento están [[ABBV]], [[AMGN]], [[AZN]], [[BIIB]], [[BMY]], [[GILD]], [[GSK]] y [[JNJ]]. La investigación suministrada no cuantifica la posición relativa de LLY frente a ellas.
 
 ## 3. Perfil Financiero
 
-Las cifras disponibles proceden de fuentes y períodos distintos dentro del paquete de investigación. No deben interpretarse como una serie homogénea sin verificar definiciones, fechas y metodologías.
+Las cifras siguientes son las comunicadas en los materiales disponibles. No todas tienen períodos o metodologías comparables; por ello, no deben interpretarse como una serie financiera plenamente reconciliada.
 
-| Métrica | Valor reportado | Período / fecha | Fuente o limitación |
+| Métrica | Valor reportado | Período / fecha | Fuente y limitación |
 |---|---:|---|---|
-| Ingresos TTM | USD 86.462 millones | TTM terminado el 2026-09-30 | Stock Analysis, según DDD |
-| FCF TTM | USD 19.661 millones | TTM terminado el 2026-09-30 | Stock Analysis, según DDD |
-| Margen bruto | 83,63% | TTM terminado el 2026-09-30 | Stock Analysis, según DDD |
-| FCF FY 2023 | USD 792 millones | FY 2023 | Stock Analysis, según DDD |
-| FCF FY 2024 | No especificado en el material recibido | FY 2024 | La fuente citada en DDD indica variabilidad, pero el dato no aparece completo |
-| FCF FY 2025 | No especificado en el material recibido | FY 2025 | La fuente citada en DDD indica variabilidad, pero el dato no aparece completo |
-| Crecimiento de FCF reportado | 112,05% | Al 2026-09-30 | El período comparativo y la definición subyacente no están especificados |
-| Crecimiento de ingresos | 45,51% | Período no especificado | Métrica suministrada por AOIF; no incluye serie comparable ni fuente explícita |
-| Margen operativo | 51,25% | Período no especificado | Métrica suministrada por AOIF |
-| ROIC | 49,72% | Período no especificado | Métrica suministrada por AOIF; no se aportan metodología ni serie histórica |
-| Deuda neta | USD 43.858 millones | Al 2026-09-30 | Stock Analysis, según DDD; falta desglose de vencimientos |
-| Current ratio | 1,39 | Al 2026-09-30 | Stock Analysis, estadísticas |
-| PER | 44,69 | Período no especificado | AOIF; la base de cálculo no se detalla |
-| EV/EBITDA | 27,33 | Período no especificado | AOIF; la base de cálculo no se detalla |
-| FCF yield | 0% | Período no especificado | AOIF; sin metodología ni datos de cálculo aportados |
+| Ingresos | USD 86.462 millones | TTM al 2026-09-30 | [Stock Analysis — Financials](https://stockanalysis.com/stocks/lly/financials/). Comparación reportada con USD 65.179 millones en FY 2025; TTM y año fiscal no son períodos equivalentes. |
+| FCF | USD 19.661 millones | TTM al 2026-09-30 | [Stock Analysis — Financials](https://stockanalysis.com/stocks/lly/financials/). Frente a USD 8.972 millones en FY 2025; la sostenibilidad y comparabilidad no están verificadas. |
+| Crecimiento de FCF | 112,05% | Reportado al 2026-09-30 | El paquete conserva la tasa publicada, pero no especifica los dos períodos base usados. |
+| Margen bruto | 83,63% | TTM al 2026-09-30 | [Stock Analysis — Financials](https://stockanalysis.com/stocks/lly/financials/). La serie citada lo compara con 76,77% en FY 2022. |
+| Deuda neta | USD 43.858 millones | 2026-09-30 | [Stock Analysis — Financials](https://stockanalysis.com/stocks/lly/financials/). Reportada frente a USD 36.374 millones al 2025-12-31. |
+| Current ratio | 1,39x | 2026-09-30 | [Stock Analysis — Statistics](https://stockanalysis.com/stocks/LLY/statistics/). No cruza el umbral de alerta configurado de 0,5x; dicho umbral no constituye por sí mismo un diagnóstico de liquidez. |
+| Revenue CAGR a 3 años | No disponible | — | El cálculo se descartó porque no se identificaron referencias explícitas a sus inputs. |
+| Dilución interanual | No evaluable | — | No se aportaron dos períodos comparables de acciones. |
 
-DDD reporta ingresos y FCF TTM elevados y un margen bruto alto, pero advierte que la información no demuestra que el crecimiento sea sostenible. El FCF histórico se describe como variable. AOIF califica la tendencia como mejorando, aunque no aporta en el paquete una serie histórica comparable ni cifras suficientes para verificar conversión de beneficios en caja.
+El AOIF incluye las cifras de crecimiento de ingresos de **45,51%**, margen operativo de **51,25%** y ROIC de **49,72%**, y califica la tendencia de calidad como “mejorando”. El material no proporciona períodos comparables ni un desglose de ingresos que permita verificar esos indicadores. También señala que no se aportó una serie de FCF para medir la conversión de beneficios en caja. Por tanto, estas métricas deben tratarse como datos del análisis suministrado, pendientes de validación y contextualización.
 
-**Estructura de capital y liquidez:** se reporta deuda neta de USD 43.858 millones al 2026-09-30. El current ratio de 1,39 no cruza el umbral de riesgo configurado en la fuente. No se incluyen vencimientos de deuda, costo de financiación ni acciones comparables de dos períodos; por tanto, no se puede evaluar adecuadamente el perfil de refinanciación ni la dilución.
+En valoración relativa, el AOIF reporta PER de **43,06x** y EV/EBITDA de **26,36x**, sin aportar en el material una fecha o metodología de cálculo. El FCF yield aparece como **0**, pero el propio análisis indica que no puede determinarse si representa un rendimiento real o un dato no calculado.
 
 ## 4. Management y Gobierno Corporativo
 
-AOIF califica la calidad del management como buena y la asignación de capital como creadora de valor. El análisis suministrado considera que la amplitud de la cartera, las colaboraciones y los indicadores financieros son compatibles con una ejecución efectiva. Estas conclusiones son evaluaciones del análisis, no una verificación independiente de resultados atribuibles al equipo directivo.
+El AOIF califica la calidad del management como **buena**, la asignación de capital como **neutral** y el alineamiento de insiders como **moderado**. Estas calificaciones no vienen acompañadas de un historial detallado de decisiones de capital, métricas de incentivos, compras y ventas de insiders, ni datos sobre propiedad accionarial.
 
-La alineación de insiders se califica como débil en AOIF. No se proporcionan datos de propiedad accionaria de insiders, remuneración, incentivos, composición del consejo de administración, independencia de sus miembros o historial de decisiones de asignación de capital. Estos aspectos requieren investigación adicional antes de llegar a una conclusión completa sobre gobierno corporativo.
+La información suministrada tampoco incluye la composición del consejo, independencia de sus miembros, duración de mandatos o estructura de comités. Por tanto, no es posible evaluar de forma fundamentada la gobernanza ni confirmar las valoraciones del AOIF.
+
+**Conclusión:** evidencia insuficiente para formar una opinión independiente sobre liderazgo, incentivos, ownership de insiders o supervisión del consejo.
 
 ## 5. Tesis de Inversión
 
-La tesis alcista es que Lilly podría continuar expandiendo ingresos y generación de caja gracias a su cartera farmacéutica, la adopción de nuevos tratamientos y la expansión de indicaciones o mercados.
+### Caso alcista a investigar
 
-**Evidencia disponible:**
+La hipótesis central es que el crecimiento de ingresos en áreas como diabetes y obesidad pueda sostener una expansión del negocio y convertirse en flujo de caja libre. La evidencia proporcionada muestra:
 
-- Stock Analysis reporta ingresos TTM de USD 86.462 millones y FCF TTM de USD 19.661 millones al 2026-09-30.
-- Stock Analysis reporta un margen bruto TTM de 83,63% al 2026-09-30.
-- AOIF aporta, sin período explícito en el material, crecimiento de ingresos de 45,51%, margen operativo de 51,25% y ROIC de 49,72%.
-- La cartera incluye productos de áreas cardiometabólicas, diabetes y oncología, entre otras.
+- Ingresos TTM reportados de USD 86.462 millones al 2026-09-30, frente a USD 65.179 millones en FY 2025.
+- FCF TTM reportado de USD 19.661 millones al 2026-09-30, frente a USD 8.972 millones en FY 2025.
+- Expansión del margen bruto reportado desde 76,77% en FY 2022 hasta 83,63% TTM al 2026-09-30.
+- Un análisis AOIF que identifica como ventajas potenciales la propiedad intelectual, la escala de I+D y fabricación y el conocimiento clínico.
 
-Estos datos son compatibles con una hipótesis de expansión y con capacidad para financiar actividad de desarrollo y comercialización, pero no demuestran sostenibilidad del crecimiento ni retornos incrementales de la reinversión. La interpretación dependerá de los resultados por producto, la evolución de márgenes, la conversión de beneficios en caja y la capacidad de sostener la adopción frente a competidores.
+Las cifras financieras provienen de [Stock Analysis — Financials](https://stockanalysis.com/stocks/lly/financials/). Las comparaciones entre FY y TTM no son directamente equivalentes y no prueban por sí solas que la tendencia vaya a continuar. El análisis suministrado tampoco establece el tamaño del mercado direccionable, la penetración por producto ni la evolución de precios, volúmenes y cuota.
 
-La calificación de oportunidad del análisis es **“investigación requerida: crecimiento elevado con evidencia financiera incompleta para una valoración fundamental integral”**. El score general reportado por DDD es 62, pero no se aporta metodología suficiente para interpretarlo como una estimación independiente de valor o calidad.
+**Estado de la tesis:** investigación fundamental requerida. El paquete asigna un discovery score de 77,81 y un score general de 62, pero estos resultados son puntuaciones del proceso de análisis, no medidas verificables de valor intrínseco.
 
 ## 6. Riesgos y Contra-Tesis
 
-La contra-tesis es que el crecimiento financiero reciente podría no sostener las expectativas si se desaceleran los productos clave, se presionan los márgenes o aparecen restricciones competitivas, regulatorias o comerciales. El material no valida que el precio observado sea incorrecto ni establece un valor intrínseco independiente.
+### Riesgos principales
 
-**Riesgos identificados:**
+- **Competencia:** nuevos tratamientos, alternativas y presión sobre precios o cuota en diabetes y obesidad. El AOIF la clasifica como riesgo de impacto alto y probabilidad alta.
+- **Riesgo clínico y regulatorio:** resultados adversos de ensayos, retrasos regulatorios o incapacidad para demostrar beneficios clínicos y de seguridad. El AOIF lo clasifica como de impacto alto y probabilidad media.
+- **Sostenibilidad del crecimiento:** las cifras TTM y FY citadas no bastan para probar que el crecimiento de ingresos o FCF sea estructural.
+- **Conversión en caja:** el FCF reportado cambia entre períodos, y el material señala que la serie incluye cifras negativas y positivas.
+- **Balance:** la deuda neta reportada aumentó de USD 36.374 millones al 2025-12-31 a USD 43.858 millones al 2026-09-30. Fuente: [Stock Analysis — Financials](https://stockanalysis.com/stocks/lly/financials/).
+- **Valoración:** no se aportan proyecciones detalladas ni un cálculo de valor intrínseco que permita confirmar un margen de seguridad.
 
-- **Pérdida de exclusividad:** expiración de protección de productos importantes y erosión por genéricos, biosimilares o terapias competidoras. AOIF la clasifica como de impacto alto y probabilidad media.
-- **Dependencia de productos clave:** la continuidad del crecimiento puede depender de la trayectoria comercial de tratamientos cardiometabólicos y otros productos relevantes. AOIF la clasifica como de impacto alto y probabilidad media.
-- **Variabilidad del FCF:** DDD indica que el FCF histórico varía considerablemente entre ejercicios; el paquete solo especifica USD 792 millones para FY 2023 y USD 19.661 millones para el TTM terminado el 2026-09-30.
-- **Deuda neta:** se reportan USD 43.858 millones al 2026-09-30, sin detalle suficiente de vencimientos o composición.
-- **Riesgo de valoración:** AOIF reporta PER de 44,69 y EV/EBITDA de 27,33, y califica el margen de seguridad como insuficiente. No se aportan previsiones ni metodología para estimar valor intrínseco.
-- **Riesgo de evidencia incompleta:** las métricas financieras de AOIF no incluyen períodos o metodologías comparables en el material recibido. Tampoco hay datos suficientes sobre acciones en circulación para evaluar dilución.
+### Contra-tesis
 
-**Falsadores de la tesis:**
+El crecimiento y la expansión de márgenes observados podrían no persistir si aumentan la competencia, la presión sobre precios o las limitaciones de acceso y fabricación. Además, un aumento del FCF entre cifras de períodos no equivalentes no demuestra por sí mismo una mejora estructural en la generación de caja.
 
-1. Resultados posteriores que muestren desaceleración sostenida de ingresos o FCF frente a períodos comparables.
-2. Evidencia verificable de erosión de márgenes.
-3. Presión competitiva o restricciones de mercado que contradigan la hipótesis de expansión.
-4. Datos de adopción, exclusividad o desempeño por producto que indiquen que los motores de crecimiento no sostienen las expectativas.
+La información disponible no permite validar un error de valoración frente a fundamentales. Los objetivos de analistas y los escenarios aportados no sustituyen una valoración propia.
+
+### Falsadores propuestos
+
+- Ingresos comparables que dejen de crecer o se contraigan en períodos posteriores.
+- FCF comparable persistentemente inferior o negativo.
+- Evidencia de pérdida de cuota o deterioro de precios, volúmenes o acceso para los productos principales.
+- Resultados clínicos, regulatorios o de seguridad que reduzcan las perspectivas comerciales.
 
 ## 7. Catalizadores y Timeline
 
-El material no incluye un calendario fechado de eventos clínicos, regulatorios o comerciales. Por ello, no se asignan fechas esperadas específicas ni se presenta un cronograma de hitos no sustentados por las fuentes recibidas.
-
-| Catalizador potencial | Fecha esperada | Impacto potencial | Evidencia disponible |
+| Evento o catalizador | Fecha esperada | Impacto potencial | Evidencia disponible |
 |---|---|---|---|
-| Continuación del crecimiento de ingresos y FCF | Sin fecha específica; seguimiento en próximos resultados | Podría respaldar la tesis de expansión si se mantiene en períodos comparables | Ingresos TTM de USD 86.462 millones y FCF TTM de USD 19.661 millones al 2026-09-30, según Stock Analysis |
-| Evolución del margen bruto | Sin fecha específica; seguimiento en próximos resultados | Puede aportar evidencia sobre escala, mezcla de productos y capacidad de sostener rentabilidad | Margen bruto TTM de 83,63% al 2026-09-30, según Stock Analysis |
-| Hitos clínicos, regulatorios o comerciales | No especificada | Potencialmente relevante, pero no evaluable con el calendario proporcionado | El paquete no incluye hitos fechados |
+| Próximos resultados financieros y actualizaciones corporativas | Fecha no especificada | Podrían aclarar el crecimiento de ingresos, la conversión en caja y la sostenibilidad de las tendencias reportadas. | El paquete identifica estos eventos como catalizadores, pero no proporciona calendario. |
+| Actualizaciones sobre ventas, cobertura, reembolsos y acceso de productos principales | Fecha no especificada | Aportarían evidencia sobre adopción y monetización en diabetes y obesidad. | Punto de monitoreo indicado por AOIF; sin fechas o cifras futuras. |
+| Actualizaciones clínicas y regulatorias | No especificada | Podrían modificar las perspectivas de desarrollo y comercialización. | Riesgo clínico-regulatorio identificado por AOIF; no se especifican eventos concretos. |
+
+No se proporciona un calendario corporativo con fechas verificables. Las fechas de 2026-09-30 asociadas a cifras financieras son fechas de período, no fechas de eventos futuros.
 
 ## 8. Marco de Valoración
 
-No se puede estimar rigurosamente el valor intrínseco con la información disponible. Faltan previsiones verificables de ventas, márgenes y flujo de caja, una serie comparable de FCF, supuestos de reinversión y retornos incrementales, así como una metodología detallada para los múltiplos reportados.
+### Enfoque apropiado para investigación adicional
 
-Un marco apropiado para continuar el análisis sería combinar:
+Por tratarse de una farmacéutica con productos protegidos por propiedad intelectual, inversión en I+D y riesgos clínicos y regulatorios, la investigación futura debería combinar:
 
-- **Flujo de caja descontado:** proyectar ingresos, márgenes operativos, impuestos, reinversión y FCF, con escenarios explícitos de crecimiento, competencia y pérdida de exclusividad.
-- **Valoración por segmentos o productos:** cuando se disponga de datos de ventas, indicaciones, geografía, exclusividad y cronología de los productos relevantes.
-- **Comparables farmacéuticos:** emplear múltiplos consistentes y períodos comparables, incluyendo compañías como [[ABBV]], [[AMGN]], [[AZN]], [[BMY]] y [[JNJ]], ajustando por crecimiento, cartera y perfil de exclusividad.
+1. **Valoración por flujos de caja**, con proyecciones explícitas de ingresos, márgenes, inversión, impuestos y conversión en FCF.
+2. **Análisis por producto o área terapéutica**, separando crecimiento, acceso, precios, volúmenes y duración comercial cuando los datos estén disponibles.
+3. **Escenarios de riesgo clínico y competitivo**, reflejando resultados de ensayos, aprobaciones, competencia y presiones de precio.
+4. **Contraste con múltiplos**, usando períodos y definiciones homogéneos, sin tratar los múltiplos reportados como sustituto de un análisis de flujos de caja.
 
-**Referencias de mercado recogidas por DDD:**
+### Datos de valoración disponibles y límites
 
-- Precio observado: USD 1.379,27 al 2026-12-01.
-- Consenso de precio objetivo: USD 1.482,82 al 2026-12-02.
-- Rango de objetivos de analistas: USD 940–1.720.
+- PER reportado: **43,06x**.
+- EV/EBITDA reportado: **26,36x**.
+- FCF yield reportado: **0**, sin información suficiente para verificar su cálculo.
+- El AOIF concluye que el valor intrínseco no es estimable con fiabilidad por falta de precio de referencia, proyecciones de FCF y otros inputs.
 
-Estos objetivos son referencias observadas, no estimaciones intrínsecas. DDD concluye que el consenso por encima de la cotización no valida por sí mismo un error de valoración. Los escenarios al 2027-12-02 usan USD 940 como escenario bajista y USD 1.720 como escenario alcista, anclados a extremos del rango de analistas; no son valoraciones propias.
+DDD reporta una cotización de **USD 1.379,27 al 2026-12-01** y un consenso de precio objetivo de **USD 1.531,21 al 2026-12-31**. El material no aporta metodología ni supuestos del consenso; la diferencia no demuestra por sí misma que la acción esté infravalorada.
+
+El análisis de escenarios fija como horizonte el **2027-12-31** y fecha de referencia el **2026-12-31**. Los valores indicados son **USD 960** para el escenario bajista y **USD 1.795** para el alcista. Son anclas en los extremos del rango de objetivos de analistas, no estimaciones de valor intrínseco propias. No se proporcionan supuestos operativos que permitan reconstruir o validar esos escenarios.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-- ¿Cuál es el mercado direccionable y la penetración por producto y geografía, con fuentes y períodos verificables?
-- ¿Qué productos explican el crecimiento reciente y qué proporción de ingresos y FCF aportan?
-- ¿Qué retornos sobre capital e incrementales produce la reinversión en I+D, capacidad y comercialización?
-- ¿Cómo se reconcilian las métricas de crecimiento, margen operativo y ROIC de AOIF con estados financieros comparables?
-- ¿Cuál es la serie anual de FCF y qué explica la variación entre ejercicios?
-- ¿Cómo se distribuyen la deuda, los vencimientos y los costos de financiación?
-- ¿Cuáles son las fechas de vencimiento de exclusividad y los riesgos de competencia por producto?
-- ¿Qué hitos clínicos, regulatorios y comerciales están previstos, y cuáles son sus fechas verificables?
-- ¿Cuál es la composición del consejo, la independencia de sus miembros y la estructura de incentivos de la dirección?
-- ¿Qué evolución ha tenido la propiedad accionaria de insiders? El paquete indica alineamiento débil, pero no incluye datos para cuantificarlo.
-- ¿Cuál es el número de acciones en circulación en períodos comparables y cómo ha evolucionado la dilución?
-- ¿Qué previsiones de flujo de caja, tasas de descuento y supuestos terminales permitirían estimar valor intrínseco y sensibilidad?
+1. ¿Cuál es el tamaño del mercado direccionable por producto y área terapéutica, y cómo evolucionan penetración y cuota?
+2. ¿Qué parte del crecimiento corresponde a precios, volúmenes, mezcla de productos o expansión geográfica?
+3. ¿Cómo evolucionan cobertura, reembolsos y acceso de los tratamientos principales?
+4. ¿Qué ingresos, márgenes e inversión requiere cada producto para sostener el crecimiento?
+5. ¿Cuáles son el ROIC normalizado, la inversión necesaria para crecer y los retornos incrementales sobre el capital?
+6. ¿Cómo se reconcilian las cifras TTM con los años fiscales, y cuál es la trayectoria comparable de FCF?
+7. ¿Qué parte del aumento de deuda neta responde a inversión, adquisiciones, distribución de capital u otros usos?
+8. ¿Cuál es la duración económica de las ventajas competitivas y qué impacto tendría la entrada de alternativas?
+9. ¿Qué proyectos clínicos o regulatorios tienen fechas y resultados próximos que puedan alterar la tesis?
+10. ¿Qué historial de asignación de capital, incentivos, propiedad de insiders y supervisión del consejo respalda la evaluación del management?
+11. ¿Qué supuestos de ventas, márgenes, inversión y riesgo sustentan una valoración intrínseca y un margen de seguridad?
+12. ¿Qué supuestos explican el rango de objetivos de analistas citado y cómo difieren entre los casos alcista y bajista?
+
+**Estado de decisión:** pendiente de investigación fundamental y de revisión por el comité de decisión.
 
 ---
 

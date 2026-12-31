@@ -1,0 +1,26 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación fundamental requerida'
+- 'Market error: No se valida un error de mercado. El rango de analistas sirve únicamente
+  como ancla observada para escenarios, no como valoración propia.'
+- 'Thesis: Medtronic desarrolla y vende terapias basadas en dispositivos médicos a
+  sistemas de salud, profesionales y pacientes, mediante tres segmentos descritos
+  en el resumen financiero. La tesis a investigar '
+generated_at: '2026-12-31T20:45:42.080317-03:00'
+id: ass-50f628aa
+recommendation: REVIEW
+risks:
+- fuente: StockAnalysis, financials; períodos FY 2023 y TTM al 2026-10-30.
+  riesgo: El margen bruto TTM informado descendió de 65,98% en FY 2023 a 65,02% al
+    2026-10-30.
+- fuente: StockAnalysis, financials y statistics; período al 2026-10-30.
+  riesgo: La deuda neta reportada al 2026-10-30 fue USD 19.471 millones; el cálculo
+    net debt/EBITDA es inferior al umbral configurado de 4x, sujeto a las limitaciones
+    de período y unidades indicadas en ratios_investigados.
+- fuente: Research Intake Package y resumen financiero, con fecha de análisis 2026-12-31.
+  riesgo: El paquete no permite evaluar erosión competitiva, litigios, seguridad de
+    productos, regulación ni concentración de clientes.
+score: 70
+status: COMPLETED
+version: '3.0'

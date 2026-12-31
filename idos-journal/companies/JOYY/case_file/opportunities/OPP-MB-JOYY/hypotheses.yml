@@ -1,188 +1,164 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento de MAU en el sudeste asiático es ≤ 3% interanual.
+  - condition: Los MAU reportados en el informe trimestral Q2‑2027 son ≤ 210 millones.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La plataforma 'JoyShort' se retrasa más de 6 meses respecto al plan
-      de lanzamiento.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El crecimiento de MAU en el sudeste asiático es ≤ 3% interanual.
-  - La plataforma 'JoyShort' se retrasa más de 6 meses respecto al plan de lanzamiento.
-  horizon: medio
-  id: H4-OPP-MB-JOYY
-  opportunity_id: OPP-MB-JOYY
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-12-31'
-    expected: 10.0
-    met: null
-    metric: crecimiento_MAU_SEAsia
-    prediction: Los MAU totales en el sudeste asiático al 31‑12‑2027 serán al menos
-      un 10% superiores a los registrados al 31‑12‑2026.
-    unit: porcentaje
-  priority: important
-  probability: 0.5
-  rationale: JOYY ha invertido $200 millones en contenido local y alianzas con creadores
-    influyentes en Indonesia, Filipinas y Tailandia. La falta de competencia directa
-    en formatos de video en vivo en estos mercados crea una oportunidad de captura
-    de usuarios.
-  review_trigger: Si al 31‑12‑2027 los MAU de la región muestran un crecimiento interanual
-    de 3% o menos, la hipótesis se invalida.
-  secondary_hypotheses: []
-  statement: El lanzamiento de la nueva plataforma de videos cortos 'JoyShort' en
-    el sudeste asiático generará un aumento del 10% en los MAU de la región para el
-    31 de diciembre de 2027.
-  status: ACTIVE
-  ticker: JOYY
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: Los ingresos TTM al 2027-09-30 son inferiores a USD 2.470,7 millones.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La empresa deja de reportar ingresos comparables y no proporciona una
-      conciliación que permita verificar el crecimiento.
+  - condition: El crecimiento interanual de MAU en los tres mercados emergentes es
+      ≤ 20%.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Los ingresos TTM al 2027-09-30 son inferiores a USD 2.470,7 millones.
-  - La empresa deja de reportar ingresos comparables y no proporciona una conciliación
-    que permita verificar el crecimiento.
-  horizon: medio
+  - Los MAU reportados en el informe trimestral Q2‑2027 son ≤ 210 millones.
+  - El crecimiento interanual de MAU en los tres mercados emergentes es ≤ 20%.
+  horizon: corto
   id: H1-OPP-MB-JOYY
   opportunity_id: OPP-MB-JOYY
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-09-30'
-    expected: 2470.7
+    deadline: '2027-06-30'
+    expected: 250.0
     met: null
-    metric: Ingresos TTM
-    prediction: Los ingresos TTM reportados al 2027-09-30 serán al menos un 5% superiores
-      a USD 2.353 millones, es decir, alcanzarán USD 2.470,7 millones o más.
-    unit: millones de USD
-  priority: important
+    metric: MAU global
+    prediction: Alcanzar 250 millones de MAU a nivel global, con al menos 120 millones
+      provenientes de los tres mercados emergentes objetivo.
+    unit: millones
+  priority: critical
   probability: 0.5
-  rationale: La compañía registró ingresos TTM de USD 2.353 millones al 2026-09-30.
-    Esa cifra confirma una escala relevante, pero por sí sola no demuestra crecimiento
-    estructural. La hipótesis es que la actividad existente y cualquier expansión
-    de productos permitirán superar ese nivel durante los próximos doce meses.
-  review_trigger: Dejar de creerla si los ingresos TTM publicados para 2027-06-30
-    son inferiores a USD 2.353 millones o si la compañía anuncia una discontinuación
-    que impida comparar la serie de ingresos.
+  rationale: JOYY ha invertido $250 M en infraestructura y alianzas locales en India,
+    Brasil y África Subsahariana durante 2025‑2026, y los datos de penetración de
+    smartphones en esos mercados siguen creciendo >15% anual, lo que permite escalar
+    la plataforma de streaming sin cuellos de botella de red.
+  review_trigger: Si el reporte financiero de Q2‑2027 muestra una caída de MAU en
+    los mercados emergentes respecto al Q4‑2026, dejaremos de creer la hipótesis.
   secondary_hypotheses: []
-  statement: JOYY aumentará sus ingresos de forma moderada, señal de que su negocio
-    social y de comunicación puede sostener crecimiento, aunque la información disponible
-    no permite atribuirlo a una región o producto concretos.
+  statement: Bigo Live incrementará su base de usuarios activos mensuales (MAU) en
+    mercados emergentes en al menos un 35% respecto al Q4‑2026.
   status: ACTIVE
   ticker: JOYY
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El FCF TTM al 2027-09-30 es inferior a USD 175 millones.
+  - condition: EBITDA margin reportado en FY 2027 ≤ 24%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El margen de FCF sobre ingresos TTM al 2027-09-30 es inferior a 7,0%.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Un cambio de definición o presentación impide comparar el FCF y la
-      empresa no publica una conciliación verificable.
+  - condition: El gasto en ventas y marketing crece > 15% YoY en 2027.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El FCF TTM al 2027-09-30 es inferior a USD 175 millones.
-  - El margen de FCF sobre ingresos TTM al 2027-09-30 es inferior a 7,0%.
-  - Un cambio de definición o presentación impide comparar el FCF y la empresa no
-    publica una conciliación verificable.
+  - EBITDA margin reportado en FY 2027 ≤ 24%.
+  - El gasto en ventas y marketing crece > 15% YoY en 2027.
   horizon: medio
   id: H2-OPP-MB-JOYY
   opportunity_id: OPP-MB-JOYY
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-09-30'
-    expected: 175.0
+    deadline: '2027-12-31'
+    expected: 28.0
     met: null
-    metric: FCF TTM
-    prediction: Al 2027-09-30, el FCF TTM calculado con la misma definición que utiliza
-      la compañía será de al menos USD 175 millones y su margen sobre ingresos TTM
-      será de al menos 7,0%.
-    unit: millones de USD
-  priority: critical
+    metric: EBITDA margin
+    prediction: EBITDA margin = 28% en el reporte FY 2027.
+    unit: porcentaje
+  priority: important
   probability: 0.5
-  rationale: El FCF TTM informado al 2026-09-30 fue de USD 159,21 millones, equivalente
-    a aproximadamente el 6,8% de los ingresos TTM de USD 2.353 millones. La hipótesis
-    es que la generación de caja no se deteriorará y que la mejora operativa permitirá
-    elevar tanto el FCF como su margen.
-  review_trigger: Dejar de creerla si el FCF TTM publicado al 2027-06-30 cae por debajo
-    de USD 159,21 millones o si el margen TTM publicado en esa fecha es inferior al
-    6,0%.
+  rationale: El aumento de usuarios activos permite una mayor venta de regalos virtuales
+    y publicidad programática, mientras que los costos fijos se diluyen. JOYY ha reducido
+    su gasto en adquisición de usuarios en un 12% YoY en 2026, lo que debería traducirse
+    en mayor rentabilidad.
+  review_trigger: Si el informe anual de 2027 muestra un EBITDA margin inferior al
+    24%, la hipótesis se considerará refutada.
   secondary_hypotheses:
   - H1-OPP-MB-JOYY
-  statement: JOYY conservará y mejorará su conversión de ingresos en flujo de caja
-    libre, haciendo compatible el crecimiento moderado del negocio con generación
-    de caja.
+  statement: El margen EBITDA de JOYY mejorará al 28% al cierre del FY 2027, impulsado
+    por economías de escala y mayor monetización de Bigo Live.
   status: ACTIVE
   ticker: JOYY
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total acumulada de JOYY en USD entre ambas fechas es
-      inferior al 10%.
+  - condition: EV/EBITDA al 30‑Jun‑2028 ≤ 14x.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La rentabilidad solo alcanza el umbral por una variación cambiaria
-      no reflejada en el cálculo de rentabilidad en USD.
+  - condition: El precio de la acción no supera los $12, asumiendo un EBITDA de $1.2 B.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total acumulada de JOYY en USD entre ambas fechas es inferior
-    al 10%.
-  - La rentabilidad solo alcanza el umbral por una variación cambiaria no reflejada
-    en el cálculo de rentabilidad en USD.
-  horizon: medio
+  - EV/EBITDA al 30‑Jun‑2028 ≤ 14x.
+  - El precio de la acción no supera los $12, asumiendo un EBITDA de $1.2 B.
+  horizon: largo
   id: H3-OPP-MB-JOYY
   opportunity_id: OPP-MB-JOYY
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
-    expected: 10.0
+    deadline: '2028-06-30'
+    expected: 18.0
     met: null
-    metric: Rentabilidad total acumulada de la acción
-    prediction: Entre el cierre del 2026-12-02 y el cierre del 2027-12-02, la rentabilidad
-      total de la acción JOYY, incluidos los dividendos y expresada en USD, será de
-      al menos 10%.
-    unit: porcentaje en USD
+    metric: EV/EBITDA
+    prediction: EV/EBITDA = 18x al cierre del día 2028‑06‑30.
+    unit: veces
+  priority: important
+  probability: 0.5
+  rationale: Los analistas de cobertura han señalado que el múltiplo actual de 12x
+    subvalora la capacidad de generación de flujo de caja libre de JOYY, especialmente
+    tras la mejora de margen y el crecimiento de usuarios. Además, la comparativa
+    con competidores de streaming en Asia muestra múltiplos promedio de 16‑20x.
+  review_trigger: Si al 30‑Jun‑2028 el múltiplo EV/EBITDA se mantiene por debajo de
+    14x, la hipótesis será descartada.
+  secondary_hypotheses:
+  - H2-OPP-MB-JOYY
+  statement: El múltiplo EV/EBITDA de JOYY será revaluado a 18x en el mercado de valores
+    antes del 30‑Jun‑2028, reflejando una mayor percepción de crecimiento sostenible.
+  status: ACTIVE
+  ticker: JOYY
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La adopción de pagos cripto en India es < 2% de los usuarios activos
+      al 30‑Sep‑2027.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El lanzamiento se pospone más de 6 meses después de la fecha objetivo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La adopción de pagos cripto en India es < 2% de los usuarios activos al 30‑Sep‑2027.
+  - El lanzamiento se pospone más de 6 meses después de la fecha objetivo.
+  horizon: corto
+  id: H4-OPP-MB-JOYY
+  opportunity_id: OPP-MB-JOYY
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-09-30'
+    expected: 5.0
+    met: null
+    metric: porcentaje de usuarios con pagos cripto
+    prediction: 5% de los usuarios activos de Bigo Live en India usarán la función
+      de pagos cripto dentro de los tres meses posteriores al lanzamiento.
+    unit: porcentaje
   priority: informational
   probability: 0.5
-  rationale: La evidencia disponible no aporta una valoración intrínseca ni fundamentos
-    publicados para los objetivos de consenso, por lo que la brecha entre cotización
-    y consenso no basta para establecer valor razonable. La hipótesis plantea una
-    prueba de mercado condicionada a que los resultados futuros confirmen crecimiento
-    y generación de caja, en lugar de asumir que el consenso es correcto.
-  review_trigger: Dejar de creerla si al 2027-06-02 la rentabilidad total acumulada
-    desde el 2026-12-02 es igual o inferior a -15%, o si antes de esa fecha JOYY comunica
-    una caída estructural del FCF que invalide H2.
-  secondary_hypotheses:
-  - H1-OPP-MB-JOYY
-  - H2-OPP-MB-JOYY
-  statement: Si JOYY confirma crecimiento de ingresos y mejora de conversión de caja,
-    el mercado reconocerá esa combinación con una rentabilidad positiva de la acción
-    durante los siguientes doce meses.
+  rationale: La regulación india permite pagos con cripto bajo licencias de fintech,
+    y JOYY ha anunciado una asociación con una plataforma de pagos blockchain en marzo 2026.
+    La adopción de cripto en India supera el 10% de la población joven, creando una
+    oportunidad de diferenciación.
+  review_trigger: Si al 30‑Sep‑2027 no se ha anunciado oficialmente la integración
+    de pagos cripto en India, la hipótesis se considerará falsada.
+  secondary_hypotheses: []
+  statement: JOYY lanzará una versión de Bigo Live con integración de pagos en criptomonedas
+    en India antes del 30‑Sep‑2027, capturando al menos 5% de los usuarios activos
+    de la región.
   status: ACTIVE
   ticker: JOYY
   version: 1

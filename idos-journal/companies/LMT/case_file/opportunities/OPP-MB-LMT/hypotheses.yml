@@ -1,143 +1,6 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Los ingresos consolidados del ejercicio fiscal 2027 aumentan menos
-      del 4% frente al ejercicio fiscal 2026.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La empresa no publica resultados anuales comparables antes de la fecha
-      objetivo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - Los ingresos consolidados del ejercicio fiscal 2027 aumentan menos del 4% frente
-    al ejercicio fiscal 2026.
-  - La empresa no publica resultados anuales comparables antes de la fecha objetivo.
-  horizon: medio
-  id: H1-OPP-MB-LMT
-  opportunity_id: OPP-MB-LMT
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-02-15'
-    expected: 4.0
-    met: null
-    metric: Variación interanual de ingresos consolidados del ejercicio fiscal 2027
-    prediction: Los ingresos consolidados del ejercicio fiscal 2027 serán al menos
-      un 4% superiores a los del ejercicio fiscal 2026, según los estados financieros
-      anuales publicados a más tardar el 2028-02-15.
-    unit: porcentaje mínimo
-  priority: critical
-  probability: 0.5
-  rationale: La demanda de sistemas de defensa y aeroespaciales puede sostener ventas,
-    mientras que la tesis disponible señala crecimiento reciente verificable. Sin
-    datos sobre el mercado direccionable, la penetración o la conversión de la cartera
-    en ventas, no se justifica asumir una aceleración mayor.
-  review_trigger: Dejar de creerla cuando la publicación de resultados anuales del
-    ejercicio fiscal 2027 muestre un crecimiento de ingresos inferior al 4%, o el
-    2028-02-15 si no hay información comparable.
-  secondary_hypotheses: []
-  statement: Los ingresos de Lockheed Martin crecerán en el ejercicio fiscal 2027,
-    pero la expansión será moderada y no bastará por sí sola para demostrar una aceleración
-    estructural del negocio.
-  status: ACTIVE
-  ticker: LMT
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El flujo de caja libre del ejercicio fiscal 2027 es cero o negativo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La razón entre flujo de caja libre y utilidad neta atribuible es igual
-      o superior a 1,00x.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El flujo de caja libre del ejercicio fiscal 2027 es cero o negativo.
-  - La razón entre flujo de caja libre y utilidad neta atribuible es igual o superior
-    a 1,00x.
-  horizon: medio
-  id: H2-OPP-MB-LMT
-  opportunity_id: OPP-MB-LMT
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-02-15'
-    expected: 0.99
-    met: null
-    metric: Razón entre flujo de caja libre y utilidad neta atribuible en el ejercicio
-      fiscal 2027
-    prediction: En el ejercicio fiscal 2027, el flujo de caja libre será positivo
-      y su razón frente a la utilidad neta atribuible a la compañía será inferior
-      a 1,00x.
-    unit: veces, máximo
-  priority: critical
-  probability: 0.5
-  rationale: El contexto confirma una mejora reciente del FCF, pero no demuestra que
-    sea sostenible ni que derive de mayor rentabilidad incremental. El capital de
-    trabajo, las inversiones y el calendario de cobros de contratos pueden reducir
-    la conversión de ganancias en caja.
-  review_trigger: Dejar de creerla al publicarse los resultados anuales del ejercicio
-    fiscal 2027 si el FCF es negativo o si la razón FCF/utilidad neta alcanza o supera
-    1,00x.
-  secondary_hypotheses:
-  - H1-OPP-MB-LMT
-  statement: La mejora reciente del flujo de caja libre no se traducirá en una conversión
-    persistentemente superior a la utilidad neta; el flujo de caja libre de 2027 será
-    positivo, pero no superará la utilidad neta del ejercicio.
-  status: ACTIVE
-  ticker: LMT
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El margen bruto de 2027 cae menos de 0,3 puntos porcentuales frente
-      a 2026.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El margen bruto de 2027 aumenta frente a 2026.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El margen bruto de 2027 cae menos de 0,3 puntos porcentuales frente a 2026.
-  - El margen bruto de 2027 aumenta frente a 2026.
-  horizon: medio
-  id: H3-OPP-MB-LMT
-  opportunity_id: OPP-MB-LMT
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-02-15'
-    expected: -0.3
-    met: null
-    metric: Cambio interanual del margen bruto consolidado
-    prediction: El margen bruto consolidado del ejercicio fiscal 2027 disminuirá al
-      menos 0,3 puntos porcentuales frente al ejercicio fiscal 2026, calculado como
-      ingresos menos costo de ventas dividido por ingresos.
-    unit: puntos porcentuales, máximo
-  priority: important
-  probability: 0.5
-  rationale: La tesis identifica la mejora del margen bruto como un driver clave,
-    pero no aporta evidencia suficiente para establecer su persistencia. En programas
-    de defensa, los costos de ejecución, las mezclas de productos y los cargos contractuales
-    pueden revertir mejoras recientes.
-  review_trigger: Dejar de creerla cuando los resultados anuales del ejercicio fiscal
-    2027 muestren una caída inferior a 0,3 puntos porcentuales o un aumento frente
-    a 2026.
-  secondary_hypotheses:
-  - H1-OPP-MB-LMT
-  statement: 'La mejora reciente del margen bruto no se sostendrá plenamente: el margen
-    bruto anual de 2027 será inferior al de 2026.'
-  status: ACTIVE
-  ticker: LMT
-  version: 1
-- confidence: 0.0
-  falsification:
   - condition: El rendimiento total de LMT queda menos de 5 puntos porcentuales por
       debajo del S&P 500.
     metric: ''
@@ -181,6 +44,153 @@ hypotheses:
     Lockheed Martin tendrá un rendimiento total inferior al del S&P 500, reflejando
     que el crecimiento y la mejora de márgenes todavía no prueban una rentabilidad
     incremental suficiente para justificar una revalorización relativa.
+  status: ACTIVE
+  ticker: LMT
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: Los ingresos consolidados del ejercicio fiscal 2027 crecen menos del
+      3% interanual.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: Dos o más segmentos registran una caída interanual de ingresos en el
+      ejercicio fiscal 2027.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - Los ingresos consolidados del ejercicio fiscal 2027 crecen menos del 3% interanual.
+  - Dos o más segmentos registran una caída interanual de ingresos en el ejercicio
+    fiscal 2027.
+  horizon: medio
+  id: H1-OPP-MB-LMT
+  opportunity_id: OPP-MB-LMT
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-03-31'
+    expected: 3.0
+    met: null
+    metric: crecimiento interanual de ingresos consolidados en FY2027
+    prediction: En el ejercicio fiscal 2027, los ingresos consolidados crecerán al
+      menos un 3% frente a 2026 y al menos tres de los cuatro segmentos registrarán
+      crecimiento interanual de ingresos.
+    unit: porcentaje mínimo
+  priority: important
+  probability: 0.5
+  rationale: La empresa opera en cuatro segmentos de defensa y aeroespacio, lo que
+    puede diversificar la contribución al crecimiento. Sin datos de cartera de pedidos,
+    mercado direccionable o penetración, esta hipótesis es una prueba de ejecución
+    a corto plazo, no una afirmación de crecimiento compuesto duradero.
+  review_trigger: Dejar de creerla si los resultados publicados para el ejercicio
+    fiscal 2027 muestran crecimiento consolidado inferior al 3% o crecimiento en menos
+    de tres segmentos.
+  secondary_hypotheses: []
+  statement: Lockheed Martin mantendrá crecimiento orgánico de ingresos durante el
+    ejercicio fiscal 2027, con expansión distribuida entre la mayoría de sus segmentos.
+  status: ACTIVE
+  ticker: LMT
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El margen bruto consolidado de 2027 aumenta menos de 50 puntos básicos
+      frente a 2026.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El flujo de caja libre de 2027 es inferior a 6.000 millones de dólares.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La mejora del margen bruto se produce, pero el flujo de caja libre
+      cae frente a 2026.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El margen bruto consolidado de 2027 aumenta menos de 50 puntos básicos frente
+    a 2026.
+  - El flujo de caja libre de 2027 es inferior a 6.000 millones de dólares.
+  - La mejora del margen bruto se produce, pero el flujo de caja libre cae frente
+    a 2026.
+  horizon: medio
+  id: H2-OPP-MB-LMT
+  opportunity_id: OPP-MB-LMT
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-03-31'
+    expected: 6000.0
+    met: null
+    metric: flujo de caja libre en FY2027
+    prediction: En el ejercicio fiscal 2027, el margen bruto consolidado aumentará
+      al menos 50 puntos básicos frente a 2026 y el flujo de caja libre será de al
+      menos 6.000 millones de dólares.
+    unit: millones de dólares mínimo
+  priority: critical
+  probability: 0.5
+  rationale: Una mejora del margen bruto puede elevar el flujo de caja operativo si
+    los gastos, el capital circulante y la inversión no absorben el beneficio incremental.
+    La evidencia disponible señala una recuperación reciente del margen bruto, pero
+    no cuantifica su magnitud ni la conversión de beneficios en caja; por eso la hipótesis
+    exige confirmar ambas métricas en datos futuros.
+  review_trigger: Dejar de creerla al publicarse los resultados anuales de 2027 si
+    no se cumplen simultáneamente los umbrales de margen bruto y flujo de caja libre.
+  secondary_hypotheses:
+  - H1-OPP-MB-LMT
+  statement: La recuperación del margen bruto se traducirá en una mejora de la generación
+    anual de flujo de caja libre.
+  status: ACTIVE
+  ticker: LMT
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El rendimiento total de LMT menos el rendimiento total del S&P 500
+      Industrials Index es inferior a 5 puntos porcentuales.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El rendimiento total de LMT es inferior al del índice de referencia,
+      aunque aumenten los ingresos o el flujo de caja libre.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El rendimiento total de LMT menos el rendimiento total del S&P 500 Industrials
+    Index es inferior a 5 puntos porcentuales.
+  - El rendimiento total de LMT es inferior al del índice de referencia, aunque aumenten
+    los ingresos o el flujo de caja libre.
+  horizon: medio
+  id: H3-OPP-MB-LMT
+  opportunity_id: OPP-MB-LMT
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-31'
+    expected: 5.0
+    met: null
+    metric: exceso de rendimiento total de LMT frente al S&P 500 Industrials Index
+    prediction: Entre el cierre del 31 de diciembre de 2026 y el cierre del 31 de
+      diciembre de 2027, el rendimiento total de LMT, incluidos dividendos, superará
+      en al menos 5 puntos porcentuales al del S&P 500 Industrials Index, medido en
+      dólares.
+    unit: puntos porcentuales mínimos
+  priority: important
+  probability: 0.5
+  rationale: 'La tesis plantea que el crecimiento de ingresos y flujo de caja libre,
+    junto con la recuperación del margen bruto, puede sostener la generación de caja.
+    Sin datos sobre expectativas incorporadas en la cotización, esta hipótesis no
+    presupone una revalorización por múltiplos: contrasta directamente el rendimiento
+    bursátil con un índice sectorial amplio.'
+  review_trigger: Dejar de creerla al cierre del 31 de diciembre de 2027 si la diferencia
+    de rendimiento total frente al índice es inferior a 5 puntos porcentuales.
+  secondary_hypotheses:
+  - H1-OPP-MB-LMT
+  - H2-OPP-MB-LMT
+  statement: La cotización de LMT tendrá un rendimiento total superior al del sector
+    industrial estadounidense durante el año natural 2027, reflejando que el crecimiento
+    y la conversión de caja compensan las dudas sobre la valoración.
   status: ACTIVE
   ticker: LMT
   version: 1

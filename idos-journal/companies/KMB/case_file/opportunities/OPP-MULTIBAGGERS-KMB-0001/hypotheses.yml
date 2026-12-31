@@ -1,181 +1,192 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento orgánico de ventas del ejercicio fiscal 2027 es inferior
-      a 1,0%.
+  - condition: Los ingresos netos de FY 2027 caen más de un 1% frente a FY 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Dos trimestres consecutivos hasta el 2027-12-31 muestran ventas orgánicas
-      interanuales negativas.
+  - condition: La caída de ingresos en FY 2027 se explica principalmente por menores
+      volúmenes, sin compensación suficiente de precios o mezcla.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El crecimiento orgánico de ventas del ejercicio fiscal 2027 es inferior a 1,0%.
-  - Dos trimestres consecutivos hasta el 2027-12-31 muestran ventas orgánicas interanuales
-    negativas.
+  - Los ingresos netos de FY 2027 caen más de un 1% frente a FY 2026.
+  - La caída de ingresos en FY 2027 se explica principalmente por menores volúmenes,
+    sin compensación suficiente de precios o mezcla.
   horizon: medio
   id: H1-OPP-MULTIBAGGERS-KMB-0001
   opportunity_id: OPP-MULTIBAGGERS-KMB-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-31'
-    expected: 2.0
+    deadline: '2028-02-15'
+    expected: -1.0
     met: null
-    metric: Crecimiento orgánico de ventas del ejercicio fiscal 2027
-    prediction: En el ejercicio fiscal que finalice el 2027-12-31, KMB reportará crecimiento
-      orgánico de ventas de al menos 2,0% interanual.
-    unit: porcentaje interanual mínimo
+    metric: Variación interanual de ingresos netos de FY 2027 frente a FY 2026
+    prediction: Los ingresos netos de FY 2027 serán como máximo un 1% inferiores a
+      los de FY 2026.
+    unit: porcentaje como mínimo
   priority: critical
   probability: 0.5
-  rationale: La tesis de negocio depende de sostener los ingresos en categorías de
-    consumo básico. La información disponible no confirma crecimiento orgánico reciente
-    ni penetración; por ello, esta hipótesis debe comprobarse con los resultados futuros
-    de ventas orgánicas, excluyendo efectos cambiarios y adquisiciones.
-  review_trigger: Dejar de creerla si KMB informa crecimiento orgánico inferior a
-    1,0% para el ejercicio fiscal 2027 o ventas orgánicas negativas durante dos trimestres
-    consecutivos, según sus resultados publicados hasta el 2028-02-29.
+  rationale: Los ingresos de FY 2022 a FY 2025 fueron decrecientes, pero esa tendencia
+    por sí sola no demuestra que el descenso vaya a continuar. La hipótesis se limita
+    a una moderación de la caída y no presupone una ventaja competitiva duradera ni
+    crecimiento de volumen.
+  review_trigger: Dejar de creerla cuando la publicación de resultados de FY 2027
+    muestre una caída interanual de ingresos superior al 1%, o antes si dos trimestres
+    consecutivos de 2027 registran descensos interanuales de ingresos superiores al
+    3%.
   secondary_hypotheses: []
-  statement: KMB mantendrá un crecimiento orgánico positivo de sus ventas, apoyado
-    en la demanda recurrente de productos de cuidado personal y de papel.
+  statement: Kimberly-Clark estabilizará sus ingresos netos durante 2027, aunque la
+    estabilización no implicará necesariamente crecimiento estructural.
   status: ACTIVE
   ticker: KMB
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El margen bruto TTM al 2027-09-30 es inferior a 36,0%.
+  - condition: El margen operativo ajustado de FY 2027 cae más de 100 puntos básicos
+      frente a FY 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El margen bruto TTM cae por debajo de 37,0% en dos publicaciones trimestrales
-      consecutivas antes de la fecha objetivo.
+  - condition: La compañía informa que la contracción del margen se debe a costes
+      recurrentes o pérdida de poder de fijación de precios, y no principalmente a
+      partidas transitorias identificables.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen bruto TTM al 2027-09-30 es inferior a 36,0%.
-  - El margen bruto TTM cae por debajo de 37,0% en dos publicaciones trimestrales
-    consecutivas antes de la fecha objetivo.
+  - El margen operativo ajustado de FY 2027 cae más de 100 puntos básicos frente a
+    FY 2026.
+  - La compañía informa que la contracción del margen se debe a costes recurrentes
+    o pérdida de poder de fijación de precios, y no principalmente a partidas transitorias
+    identificables.
   horizon: medio
   id: H2-OPP-MULTIBAGGERS-KMB-0001
   opportunity_id: OPP-MULTIBAGGERS-KMB-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-09-30'
-    expected: 37.0
+    deadline: '2028-02-15'
+    expected: -100.0
     met: null
-    metric: Margen bruto TTM al 2027-09-30
-    prediction: El margen bruto TTM reportado al 2027-09-30 será igual o superior
-      a 37,0%.
-    unit: porcentaje mínimo
-  priority: important
+    metric: Variación del margen operativo ajustado de FY 2027 frente a FY 2026
+    prediction: El margen operativo ajustado de FY 2027 no será más de 100 puntos
+      básicos inferior al margen operativo ajustado de FY 2026.
+    unit: puntos básicos como mínimo
+  priority: critical
   probability: 0.5
-  rationale: El margen bruto TTM era 37,3% al 2026-09-30. Mantenerlo indicaría que
-    la compañía puede compensar presiones de costes mediante productividad, precios
-    o mezcla de productos, aunque los datos disponibles no permiten identificar cuál
-    de esos mecanismos predomina.
-  review_trigger: Dejar de creerla si el margen bruto TTM cae por debajo de 36,0%
-    en cualquier informe disponible antes del 2027-09-30, o si queda por debajo de
-    37,0% en dos informes trimestrales consecutivos.
+  rationale: La generación de FCF TTM positiva indica que el negocio conserva capacidad
+    de caja, pero no prueba por sí sola la durabilidad de los márgenes. La hipótesis
+    pone a prueba si precios, productividad y mezcla compensan los costes sin requerir
+    una expansión del margen.
+  review_trigger: Dejar de creerla si dos trimestres consecutivos de 2027 muestran
+    una contracción interanual del margen operativo ajustado superior a 100 puntos
+    básicos, o definitivamente al publicarse FY 2027 si se incumple el umbral anual.
   secondary_hypotheses:
   - H1-OPP-MULTIBAGGERS-KMB-0001
-  statement: KMB sostendrá su margen bruto, evitando que los costes de insumos, producción
-    o descuentos erosionen materialmente la rentabilidad observada.
+  statement: Kimberly-Clark sostendrá su margen operativo ajustado durante FY 2027,
+    pese a la presión de costes y a la necesidad de estabilizar las ventas.
   status: ACTIVE
   ticker: KMB
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El FCF TTM al 2027-09-30 es inferior a USD 1.600 millones.
+  - condition: El FCF reportado de FY 2027 es inferior a 1.500 millones de dólares.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El FCF TTM permanece por debajo de USD 1.800 millones durante dos publicaciones
-      trimestrales consecutivas.
+  - condition: El FCF supera el umbral únicamente por una reducción excepcional de
+      inversión de capital o por una liberación de capital de trabajo que la empresa
+      no considera repetible.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El FCF TTM al 2027-09-30 es inferior a USD 1.600 millones.
-  - El FCF TTM permanece por debajo de USD 1.800 millones durante dos publicaciones
-    trimestrales consecutivas.
+  - El FCF reportado de FY 2027 es inferior a 1.500 millones de dólares.
+  - El FCF supera el umbral únicamente por una reducción excepcional de inversión
+    de capital o por una liberación de capital de trabajo que la empresa no considera
+    repetible.
   horizon: medio
   id: H3-OPP-MULTIBAGGERS-KMB-0001
   opportunity_id: OPP-MULTIBAGGERS-KMB-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-09-30'
-    expected: 1800.0
+    deadline: '2028-02-15'
+    expected: 1500.0
     met: null
-    metric: FCF TTM al 2027-09-30
-    prediction: El FCF TTM al 2027-09-30 será de al menos USD 1.800 millones.
-    unit: USD millones mínimo
+    metric: FCF de FY 2027
+    prediction: El FCF de FY 2027 será igual o superior a 1.500 millones de dólares.
+    unit: millones de dólares como mínimo
   priority: critical
   probability: 0.5
-  rationale: El FCF TTM informado al 2026-09-30 fue de USD 1.944 millones. Sostener
-    un nivel cercano a esa cifra respaldaría la capacidad de financiar operaciones
-    y otras necesidades de capital, aunque la información disponible no permite validar
-    la reinversión requerida ni la asignación de capital.
-  review_trigger: Dejar de creerla si una publicación trimestral disponible antes
-    o en el 2027-09-30 muestra FCF TTM inferior a USD 1.600 millones, o si dos publicaciones
-    consecutivas muestran menos de USD 1.800 millones.
+  rationale: El FCF TTM disponible al corte es positivo. Esa evidencia respalda la
+    posibilidad de generación de caja, pero no basta para concluir que el nivel sea
+    sostenible; la prueba será que el flujo de caja libre anual permanezca por encima
+    de un umbral absoluto después de inversión de capital y capital de trabajo.
+  review_trigger: Dejar de creerla si la guía de FCF para FY 2027 cae por debajo de
+    1.500 millones de dólares, o cuando los resultados anuales de FY 2027 confirmen
+    un FCF inferior a ese nivel.
   secondary_hypotheses:
   - H1-OPP-MULTIBAGGERS-KMB-0001
   - H2-OPP-MULTIBAGGERS-KMB-0001
-  statement: KMB mantendrá una generación de flujo de caja libre cercana o superior
-    a su nivel TTM de referencia, convirtiendo sus operaciones en caja disponible.
+  statement: Kimberly-Clark conservará una generación anual de FCF material en FY
+    2027, aunque los ingresos no vuelvan a crecer.
   status: ACTIVE
   ticker: KMB
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total de KMB no supera al de XLP por al menos 5 puntos
-      porcentuales al 2027-12-02.
+  - condition: La rentabilidad total de KMB supera a la del S&P 500 en más de 5 puntos
+      porcentuales durante el periodo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: KMB registra un rendimiento total inferior al de XLP durante el periodo
-      de medición.
+  - condition: La rentabilidad relativa superior coincide con dos trimestres consecutivos
+      de crecimiento interanual de ingresos y expansión del margen operativo ajustado
+      frente a FY 2026.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total de KMB no supera al de XLP por al menos 5 puntos porcentuales
-    al 2027-12-02.
-  - KMB registra un rendimiento total inferior al de XLP durante el periodo de medición.
+  - La rentabilidad total de KMB supera a la del S&P 500 en más de 5 puntos porcentuales
+    durante el periodo.
+  - La rentabilidad relativa superior coincide con dos trimestres consecutivos de
+    crecimiento interanual de ingresos y expansión del margen operativo ajustado frente
+    a FY 2026.
   horizon: medio
   id: H4-OPP-MULTIBAGGERS-KMB-0001
   opportunity_id: OPP-MULTIBAGGERS-KMB-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
+    deadline: '2027-12-31'
     expected: 5.0
     met: null
-    metric: Rendimiento total de KMB menos rendimiento total de XLP
-    prediction: Entre el 2026-12-02 y el 2027-12-02, el rendimiento total de KMB,
-      incluidos dividendos, superará en al menos 5 puntos porcentuales al rendimiento
-      total del Consumer Staples Select Sector SPDR Fund (XLP).
-    unit: puntos porcentuales mínimo
-  priority: informational
+    metric: Exceso de rentabilidad total de KMB frente al S&P 500 durante 2027
+    prediction: La rentabilidad total de KMB, incluidos dividendos, quedará como máximo
+      5 puntos porcentuales por encima de la rentabilidad total del S&P 500 entre
+      el 31 de diciembre de 2026 y el 31 de diciembre de 2027.
+    unit: puntos porcentuales como máximo
+  priority: important
   probability: 0.5
-  rationale: La información disponible no demuestra que el mercado esté subestimando
-    el crecimiento o la rentabilidad de KMB ni permite evaluar su valoración relativa
-    actual. Por tanto, la hipótesis de mercado se plantea como una prueba de rendimiento
-    relativo, no como una afirmación sobre un múltiplo objetivo.
-  review_trigger: Dejar de creerla al cierre del 2027-12-02 si KMB no supera a XLP
-    por al menos 5 puntos porcentuales; la publicación de resultados financieros no
-    sustituye esta prueba de mercado.
+  rationale: 'Al corte, los ingresos FY 2022–FY 2025 decrecieron y el FCF positivo
+    no demuestra por sí solo crecimiento estructural ni reinversión con retornos atractivos.
+    Por ello, la hipótesis no atribuye una valoración intrínseca: plantea una prueba
+    de rendimiento relativo, compatible con que la acción mantenga su atractivo defensivo
+    pero sin una revalorización sostenida.'
+  review_trigger: Dejar de creerla al cierre del 31 de diciembre de 2027 si KMB supera
+    al S&P 500 en más de 5 puntos porcentuales; también reevaluarla si, antes de esa
+    fecha, se confirman dos trimestres consecutivos de crecimiento de ingresos y expansión
+    del margen.
   secondary_hypotheses:
   - H1-OPP-MULTIBAGGERS-KMB-0001
+  - H2-OPP-MULTIBAGGERS-KMB-0001
   - H3-OPP-MULTIBAGGERS-KMB-0001
-  statement: Si KMB demuestra crecimiento orgánico y sostiene la conversión de beneficios
-    en caja, su acción tendrá un rendimiento total superior al de un referente amplio
-    de productos básicos de consumo durante el horizonte de prueba.
+  statement: Sin evidencia de crecimiento de ingresos o mejora operativa, la acción
+    de Kimberly-Clark no superará de forma material al mercado amplio durante 2027.
   status: ACTIVE
   ticker: KMB
   version: 1
