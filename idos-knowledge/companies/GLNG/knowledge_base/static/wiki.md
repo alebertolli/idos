@@ -1,145 +1,157 @@
 ## 1. Visión General de la Compañía
 
-Golar LNG Limited ([[GLNG]]) desarrolla, posee y opera infraestructura marítima especializada para licuar gas natural. Su actividad se centra en unidades flotantes de licuefacción de gas natural (FLNG) y servicios de operación y gestión de infraestructura marítima. El análisis disponible también describe actividades relacionadas con transporte, regasificación y almacenamiento de gas.
+Golar LNG Limited ([[GLNG]]) desarrolla, convierte, posee y opera infraestructura marítima para licuar gas natural. Su actividad principal se centra en unidades flotantes de licuefacción de gas natural (FLNG) y en la infraestructura y operación asociadas a proyectos FLNG.
 
-Sus clientes potenciales incluyen productores de gas natural y compañías de exploración y producción, empresas energéticas integradas y comercializadores de LNG. La información de investigación proporcionada no especifica los países en los que opera actualmente ni el desglose de ingresos por geografía.
+- **Sector:** infraestructura energética y servicios relacionados con gas natural licuado (LNG).
+- **Clientes identificados en el análisis:** productores de gas natural y operadores de campos, así como empresas energéticas integradas.
+- **Propuesta de valor:** facilitar la monetización de reservas de gas mediante infraestructura marítima especializada.
+- **Geografía:** los materiales disponibles no especifican países, proyectos ni distribución geográfica de los activos o clientes.
+- **Modelo económico:** desarrollar, convertir, poseer y operar infraestructura FLNG. Los materiales no detallan la estructura contractual, los ingresos por proyecto ni la proporción de ingresos recurrentes.
 
-**Resumen de evidencia:** la descripción del negocio procede del análisis AOIF; las cifras financieras y de mercado citadas más adelante se atribuyen a las fuentes indicadas en DDD. La evaluación distingue esos datos de las inferencias sobre sostenibilidad, valoración y calidad del negocio.
+La evidencia financiera y cualitativa de esta entrada procede de los paquetes DDD y AOIF. Salvo donde se indica una fuente pública concreta, las cifras y evaluaciones se consideran **datos reportados por esos análisis, no verificación independiente**.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
 ### Drivers de ingresos
 
-El modelo combina activos marítimos de elevada especialización y servicios operativos. En principio, los ingresos pueden depender de la disponibilidad y utilización de las unidades, las tarifas, las condiciones contractuales y la puesta en marcha de proyectos. Sin embargo, la información disponible no cuantifica la contribución de cada factor ni permite atribuir el crecimiento reciente a contratos, tarifas o utilización.
+Los ingresos dependen de la actividad y utilización de la infraestructura FLNG, de la ejecución de proyectos y de los contratos con productores de gas y operadores. Los materiales disponibles no desglosan ingresos por cliente, activo, proyecto, contrato ni segmento.
 
-El análisis AOIF caracteriza la industria como intensiva en capital, con largos plazos de desarrollo y requisitos de acceso a reservas de gas, financiación e infraestructura. También identifica como barreras las necesidades técnicas y la experiencia operativa asociadas a activos FLNG especializados.
+AOIF reporta crecimiento de ingresos de **48,36%**, pero no proporciona en el material recibido el período comparable ni la serie histórica necesaria para validar su cálculo. DDD señala que los ingresos TTM al **30 de septiembre de 2026** superan los de FY 2025, sin incluir aquí los importes correspondientes.
 
-### Moat y competencia
+### Ventaja competitiva y competencia
 
-AOIF evalúa el moat como **estrecho** y la posición competitiva de Golar como **retador**. La ventaja potencial se basa en la especialización de los activos, la complejidad técnica y la experiencia operativa, pero la evidencia recibida no demuestra la duración de esa ventaja, el poder de fijación de precios ni una rentabilidad superior sostenida sobre el capital.
+La ventaja potencial descrita por AOIF se basa en activos FLNG especializados, experiencia operativa y capacidad de ejecución. El análisis clasifica el moat como **estrecho** y la posición competitiva como **retadora**; son evaluaciones cualitativas, no hechos independientes verificados.
 
-Como referencias sectoriales y compañías potencialmente expuestas a riesgos o temas comunes de energía e infraestructura, pueden consultarse [[BKR]], [[BP]], [[COP]], [[CVX]], [[E]], [[EQNR]], [[HAL]], [[OXY]], [[PBR]], [[PSX]], [[SHEL]], [[SLB]], [[TS]] y [[TTE]]. La información disponible no establece que todas sean competidores directos de Golar en FLNG.
+La industria ofrece oportunidades asociadas a la demanda de LNG y a la monetización de reservas de gas, pero requiere capital, ejecución de proyectos y equipos especializados. Los retrasos, sobrecostes o problemas técnicos pueden afectar el calendario y la rentabilidad.
+
+Entre las compañías del mismo sector o industria incluidas en el universo de seguimiento figuran [[BKR]], [[BP]], [[COP]], [[CVX]], [[E]], [[EQNR]], [[HAL]], [[OXY]], [[PBR]], [[PSX]], [[SHEL]], [[SLB]], [[TS]] y [[TTE]]. La lista refleja proximidad sectorial general; los materiales no establecen que sean competidores directos de GLNG en FLNG.
 
 ## 3. Perfil Financiero
 
-Las cifras siguientes reproducen el paquete de investigación. Los valores TTM y de balance se reportaron al **30 de septiembre de 2026**, según DDD y StockAnalysis. Los valores de AOIF no vienen acompañados en el material recibido de una referencia directa a una tabla o periodo comparable, por lo que se presentan como métricas reportadas por ese análisis, no como cálculos verificados independientemente.
+Las cifras siguientes son las comunicadas en los análisis recibidos. Los materiales no incluyen estados financieros completos ni una conciliación entre períodos.
 
-| Métrica | Valor reportado | Periodo / fecha | Fuente y observaciones |
-|---|---:|---|---|
-| Ingresos | USD 484,57 millones | TTM al 30-09-2026 | StockAnalysis, [Financials](https://stockanalysis.com/stocks/glng/financials/) |
-| Ingresos | USD 393,52 millones | FY2025 | StockAnalysis, [Financials](https://stockanalysis.com/stocks/glng/financials/) |
-| Margen bruto | 65,32% | TTM al 30-09-2026 | StockAnalysis, [Financials](https://stockanalysis.com/stocks/glng/financials/) |
-| Margen bruto | 54,48% | FY2025 | StockAnalysis, [Financials](https://stockanalysis.com/stocks/glng/financials/) |
-| Crecimiento de ingresos | 48,36% | Periodo de referencia no especificado en el extracto | AOIF; no se facilita una fuente primaria ni metodología comparable |
-| Margen operativo | 54,32% | Periodo de referencia no especificado en el extracto | AOIF; no se facilita una fuente primaria ni metodología comparable |
-| ROIC | 6,58% | Periodo de referencia no especificado en el extracto | AOIF; requiere verificar definición y periodo |
-| FCF | Negativo | TTM al 30-09-2026 y FY2022–FY2025 | StockAnalysis, [Financials](https://stockanalysis.com/stocks/glng/financials/); no se aportan importes |
-| Deuda total | USD 2.645 millones | Balance reportado al 30-09-2026 | StockAnalysis, [Financials](https://stockanalysis.com/stocks/glng/financials/) |
-| Net cash | Negativo | Balance reportado al 30-09-2026 | StockAnalysis, [Financials](https://stockanalysis.com/stocks/glng/financials/); consistente con posición de deuda neta, pero sin importe en el extracto |
-| Current ratio | 1,09 | 30-09-2026 | StockAnalysis, [Statistics](https://stockanalysis.com/stocks/GLNG/statistics/); por encima del umbral de alerta configurado de 0,5 |
-| EV/EBITDA | 19,38 | Según AOIF | Periodo y cálculo no especificados en el extracto |
-| PER | 29,68 | Según AOIF | Periodo y cálculo no especificados en el extracto |
-| FCF yield | 0 | Según AOIF | Definición y periodo no especificados; no debe interpretarse como evidencia de generación positiva de caja |
+| Métrica | Valor o situación reportada | Período / observación |
+|---|---:|---|
+| Crecimiento de ingresos | 48,36% | AOIF; período base no especificado en el material |
+| Ingresos | TTM superior a FY 2025 | TTM terminado el 30-09-2026; importe no incluido |
+| Margen bruto | TTM superior a FY 2025 | TTM terminado el 30-09-2026; valores no incluidos |
+| Margen operativo | 54,32% | AOIF; período no especificado |
+| ROIC | 6,58% | AOIF; definición y período no especificados |
+| Flujo de caja libre (FCF) | −USD 208,34 millones | TTM terminado el 30-09-2026, según DDD |
+| Deuda neta | USD 1.972 millones | 30-09-2026, según DDD |
+| Ratio corriente | 1,09x | 30-09-2026; StockAnalysis |
+| PER | 33,25x | AOIF; fecha y base de cálculo no especificadas |
+| EV/EBITDA | 20,82x | AOIF; fecha y base de cálculo no especificadas |
+| FCF yield | 0% | AOIF; cálculo no explicado |
+| Crecimiento de ingresos a 3 años | No disponible | No hay observaciones comparables separadas exactamente por tres años |
+| Crecimiento del FCF | No disponible | Las observaciones comparadas son negativas; el cálculo definido requiere FCF comparable y positivo |
 
-**Lectura financiera:** los ingresos y el margen bruto TTM reportados superan los valores de FY2025. Aun así, el FCF aparece negativo en el TTM y en cada ejercicio FY2022–FY2025 señalado por DDD. Por tanto, la mejora de las métricas operativas no demuestra por sí sola una conversión sostenible de resultados en caja. DDD no pudo calcular un CAGR de ingresos comparable ni el crecimiento porcentual del FCF: los inputs necesarios no estaban disponibles o no cumplían la condición de comparabilidad y signo positivo.
+**Evidencia citada:**  
+- [StockAnalysis — estadísticas de GLNG](https://stockanalysis.com/stocks/GLNG/statistics/) (referencia utilizada para el ratio corriente; observación atribuida al 30-09-2026 en DDD).
+- DDD y AOIF: paquetes de investigación facilitados; no se proporcionan enlaces a las fuentes primarias de la mayoría de las cifras.
 
-La estructura financiera merece seguimiento por la deuda total reportada y el net cash negativo. El paquete no incluye vencimientos, coste de financiación, covenants, liquidez comprometida ni conciliación detallada entre deuda y caja.
+### Tendencias y estructura de capital
+
+DDD describe una mejora reciente de ingresos y margen bruto frente a FY 2025, pero el FCF sigue siendo negativo. La deuda neta reportada es significativa, aunque los datos proporcionados no permiten calcular deuda neta/EBITDA ni evaluar vencimientos, coste de financiación o liquidez por activo.
+
+AOIF califica la conversión de caja como débil y señala que no hay información suficiente para evaluar la tendencia de acciones diluidas. El ratio corriente de 1,09x está por encima del umbral de alerta de 0,5x usado en DDD, pero por sí solo no resuelve las preguntas sobre financiación, vencimientos o generación de caja.
 
 ## 4. Management y Gobierno Corporativo
 
-AOIF califica la calidad del management como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **moderado**. Estas son evaluaciones del análisis, no conclusiones respaldadas en el material recibido por datos detallados de remuneración, tenencia accionaria o historial de decisiones de capital.
+AOIF califica la calidad de la dirección como **regular**, el alineamiento de insiders como **débil** y la asignación de capital como **neutral**. Estas son evaluaciones del análisis recibido: no se aportan datos suficientes para contrastarlas con objetivos históricos, incentivos, operaciones de insiders o resultados de proyectos.
 
-No se proporcionan nombres de directivos, composición del board, independencia de sus miembros, incentivos, transacciones de insiders ni evolución de la propiedad interna. DDD indica que la dilución interanual no es evaluable porque falta una observación comparable de acciones para el periodo anterior.
+No hay información en los materiales sobre:
 
-**Conclusión:** la evaluación de gobierno corporativo es incompleta. Para confirmar el alineamiento y la calidad de la asignación de capital se requieren fuentes corporativas y datos comparables de propiedad, remuneración e inversión por proyecto.
+- Composición, independencia o experiencia del consejo de administración.
+- Remuneración e incentivos de ejecutivos.
+- Participación accionarial de insiders y su evolución.
+- Historial de decisiones de inversión frente a retornos obtenidos.
+- Emisión de acciones, dilución o recompras en una serie comparable.
+
+Por tanto, la valoración de gobierno corporativo permanece incompleta.
 
 ## 5. Tesis de Inversión
 
-### Caso alcista
+**Caso alcista — hipótesis a comprobar:** GLNG ofrece exposición a infraestructura marítima especializada de licuefacción de gas. Si la empresa mantiene el crecimiento de ingresos y margen bruto, ejecuta sus proyectos y convierte esa actividad en generación de caja, sus activos FLNG podrían beneficiarse de la demanda de LNG y de la búsqueda de vías para monetizar reservas de gas.
 
-- Golar ofrece exposición a infraestructura marítima especializada de licuefacción de gas natural, un modelo con barreras técnicas y necesidades de experiencia operativa, según la descripción de negocio y el análisis competitivo de AOIF.
-- Los ingresos TTM reportados de USD 484,57 millones al 30 de septiembre de 2026 superan los USD 393,52 millones de FY2025.
-- El margen bruto TTM reportado, de 65,32%, también supera el 54,48% de FY2025. Esto señala una mejora observada en esas métricas, aunque no identifica sus causas ni acredita que sea sostenible.
-- Si la mejora operativa se mantiene y los proyectos producen flujos de caja suficientes, la especialización de los activos podría respaldar la generación de ingresos y la posición competitiva. Esta última afirmación es una **hipótesis**, no un resultado demostrado por los datos disponibles.
+La evidencia que apoya esta hipótesis es limitada:
 
-### Síntesis
+- DDD reporta ingresos y margen bruto TTM al 30-09-2026 superiores a FY 2025.
+- AOIF reporta crecimiento de ingresos de 48,36% y margen operativo de 54,32%, aunque no especifica en el material los períodos y bases de cálculo.
+- AOIF identifica activos especializados, experiencia operativa y capacidad de ejecución como fuentes potenciales de ventaja competitiva.
+- El consenso de analistas recopilado al 31-12-2026 presenta un objetivo medio de **USD 65,83** y un rango de **USD 44,50–75,00**. Es una referencia observada del consenso, no una estimación de valor intrínseco.
 
-La oportunidad combina una actividad especializada con señales recientes de mejora en ingresos y margen bruto, pero la evidencia financiera es mixta: el FCF reportado permanece negativo y la empresa presenta deuda neta implícita en el net cash negativo señalado por la fuente. DDD clasifica la oportunidad como **investigación requerida** y la calidad del negocio como **mixta; evidencia insuficiente**. AOIF no pudo determinar un valor intrínseco independiente y considera insuficiente el margen de seguridad.
+La tesis requiere confirmar que la mejora operativa sea sostenible y que se traduzca en FCF positivo, menor deuda neta o una financiación compatible con los retornos de los proyectos.
 
 ## 6. Riesgos y Contra-Tesis
 
-### Riesgos clave
+**Caso bajista — hipótesis a comprobar:** el crecimiento y los márgenes reportados podrían no compensar el consumo de caja, la deuda y las necesidades de inversión. Si el FCF permanece negativo o empeora, o si aparecen retrasos y sobrecostes en proyectos FLNG, el crecimiento podría exigir financiación adicional y no generar retornos suficientes.
 
-- **Conversión de resultados en caja:** FCF negativo en el TTM y en FY2022–FY2025, según [StockAnalysis](https://stockanalysis.com/stocks/glng/financials/). Sin importes ni conciliación por proyecto, no se puede determinar si refleja una fase de inversión, un problema operativo persistente u otros factores.
-- **Deuda y flexibilidad financiera:** se reportan USD 2.645 millones de deuda total y net cash negativo al 30 de septiembre de 2026. AOIF considera que el endeudamiento y la presión de FCF podrían limitar la flexibilidad financiera y aumentar la dependencia de financiación.
-- **Ejecución de proyectos:** AOIF identifica riesgos de retrasos, sobrecostos, interrupciones operativas y dificultades para alcanzar la utilización prevista en proyectos FLNG. El impacto se califica como alto y la probabilidad como media en ese análisis.
-- **Sostenibilidad de los márgenes:** la mejora del margen bruto TTM frente a FY2025 está observada, pero no se conoce cuánto proviene de tarifas, contratos, utilización, mezcla de proyectos o partidas no recurrentes.
-- **Industria intensiva en capital:** los largos plazos de desarrollo y la necesidad de financiación, reservas de gas e infraestructura pueden amplificar el impacto de retrasos o cambios en las condiciones del mercado.
-- **Información incompleta:** no hay datos suficientes para evaluar necesidades de inversión futuras, retornos por proyecto, vencimientos de deuda ni dilución comparable.
+| Riesgo | Evidencia o fundamento disponible |
+|---|---|
+| FCF negativo y débil autofinanciación | DDD reporta FCF TTM de −USD 208,34 millones al 30-09-2026. |
+| Deuda y financiación | DDD reporta deuda neta de USD 1.972 millones al 30-09-2026; faltan vencimientos y coste de financiación. |
+| Ejecución de proyectos | AOIF identifica retrasos, sobrecostes y problemas técnicos en proyectos, buques y equipos especializados como riesgos de alto impacto y probabilidad media. |
+| Refinanciación o aumento de deuda | AOIF señala el riesgo de FCF negativo persistente y dificultad de refinanciación de la deuda neta; lo clasifica como de alto impacto y probabilidad media. |
+| Sostenibilidad del crecimiento | No hay series comparables suficientes para calcular crecimiento de ingresos a tres años. |
+| Dilución | No evaluable: falta una serie comparable de acciones diluidas o acciones en circulación. |
 
-### Contra-tesis
+**Falsadores de la tesis alcista:**
 
-La mejora reciente de ingresos y margen podría ser insuficiente para crear valor para el accionista si no se convierte en caja, exige inversión adicional o coincide con deuda elevada. Esta es una hipótesis coherente con las métricas disponibles, no una causalidad probada.
+1. La mejora de ingresos y margen bruto no se sostiene en períodos financieros posteriores.
+2. El FCF permanece negativo o empeora y la deuda neta no disminuye.
 
-### Triggers de falsación y seguimiento
-
-La tesis se debilitaría si:
-
-1. Resultados posteriores verificables mostrasen deterioro persistente de ingresos y margen bruto.
-2. El FCF negativo persistiese sin una explicación documentada, financiación adecuada o evidencia de retornos futuros de la inversión.
-3. La utilización, los plazos o los costes de los proyectos se desviaran persistentemente de lo previsto.
-4. La deuda aumentase o la capacidad de financiación se deteriorase sin una mejora correspondiente en la generación de caja.
-
-Los dos primeros puntos son falsadores expresamente identificados en DDD; los restantes son riesgos de seguimiento derivados del análisis de AOIF.
+El consenso no valida por sí mismo una oportunidad ni un error de valoración. Las observaciones de cotización y objetivos tienen fechas distintas y el material no incluye previsiones operativas suficientes para estimar valor intrínseco.
 
 ## 7. Catalizadores y Timeline
 
-| Fecha / ventana | Evento o dato | Impacto potencial | Estado de evidencia |
-|---|---|---|---|
-| 30-09-2026 | Ingresos TTM de USD 484,57 millones y margen bruto TTM de 65,32% | Positivo si la mejora se mantiene; no prueba por sí sola crecimiento sostenible | Datos reportados por StockAnalysis, [Financials](https://stockanalysis.com/stocks/glng/financials/) |
-| Próximos resultados financieros; fecha no proporcionada | Confirmación de ingresos, márgenes, FCF y deuda posteriores al 30-09-2026 | Puede confirmar o debilitar la mejora operativa y aclarar la conversión en caja | Catalizador de verificación señalado en DDD; no hay fecha concreta |
-| Próximas actualizaciones de proyectos; fecha no proporcionada | Información sobre plazos, utilización, costes, contratos y retornos por proyecto | Positivo si demuestra ejecución y retornos; negativo ante retrasos, sobrecostos o utilización inferior a la prevista | Agenda de investigación; no se proporcionan eventos fechados |
-| 02-12-2026 | Fecha de corte del análisis de escenarios y del consenso informado | Referencia de mercado, no catalizador operativo | DDD |
+| Hito observable | Fecha esperada | Impacto potencial |
+|---|---|---|
+| Próximos reportes financieros: comprobar si se mantiene la mejora de ingresos y margen bruto frente a FY 2025 | Próximo reporte; fecha no proporcionada | Positivo si confirma una tendencia sostenida; negativo si revierte. |
+| Evolución del FCF desde FY 2025 y el TTM al 30-09-2026 | Próximos reportes; fechas no proporcionadas | La generación positiva y sostenida reforzaría la tesis; la persistencia del FCF negativo la debilitaría. |
+| Evolución de deuda neta, vencimientos y coste de financiación | Próximos reportes o comunicaciones; fechas no proporcionadas | La reducción de deuda y mayor visibilidad de vencimientos disminuirían el riesgo financiero. |
+| Ejecución, disponibilidad y desempeño de proyectos, buques y equipos FLNG | Sin cronograma disponible | La ejecución puntual y sin sobrecostes respaldaría la capacidad operativa; retrasos o problemas técnicos podrían afectar caja y retornos. |
 
-No se proporcionan fechas de anuncios de contratos, puesta en marcha de activos, vencimientos financieros o hitos de proyectos. No corresponde asignarles un calendario sin evidencia.
+Los materiales no identifican anuncios corporativos fechados. El horizonte de escenarios de DDD es el **31-12-2027**, pero esa fecha corresponde al marco del análisis, no a un catalizador operativo conocido.
 
 ## 8. Marco de Valoración
 
-No es posible establecer un valor intrínseco defendible con la información disponible. AOIF indica que faltan una valoración independiente del flujo de caja normalizado y proyecciones suficientes. El FCF negativo y la incertidumbre sobre las necesidades de inversión hacen especialmente sensible una valoración basada en caja sin datos por proyecto.
+No es posible estimar un valor intrínseco fiable con la información disponible. AOIF reporta PER de 33,25x y EV/EBITDA de 20,82x, pero no especifica la fecha, la definición del EBITDA ni si los múltiplos emplean cifras históricas o previstas. También reporta FCF yield de 0%, mientras DDD presenta FCF TTM negativo; el método de cálculo debe aclararse antes de interpretar o comparar estas métricas.
 
-### Enfoque apropiado para investigar
+### Enfoque apropiado para continuar el análisis
 
-1. **Flujo de caja descontado por proyecto y consolidado:** normalizar ingresos, márgenes, utilización, capex, costes operativos, impuestos, capital de trabajo y financiación, evitando extrapolar mecánicamente un periodo TTM.
-2. **Valoración relativa:** comparar múltiplos con compañías y activos de exposición realmente comparable, ajustando por deuda, estructura contractual, fase de desarrollo y riesgo de ejecución. Las cifras de EV/EBITDA y PER reportadas por AOIF carecen en el extracto de fecha y metodología verificables.
-3. **Análisis de balance y financiación:** conciliar deuda total, caja, vencimientos, compromisos de inversión y necesidades futuras de capital antes de estimar el valor para el accionista.
+1. **Valoración por proyectos y activos:** recopilar contratos, vida contractual, capacidad, utilización, compromisos de inversión y flujos atribuibles a cada activo FLNG.
+2. **Flujo de caja descontado:** utilizar previsiones operativas y de inversión verificables, con escenarios explícitos de disponibilidad, costes, retrasos y financiación.
+3. **EV/EBITDA y múltiplos comparables:** emplearlos solo tras normalizar períodos, deuda y definiciones contables, y confirmar la pertinencia de cada comparable.
+4. **Análisis de balance:** incorporar deuda neta, vencimientos, coste de financiación y posibles necesidades de capital.
 
-### Referencias de mercado disponibles
+### Escenarios disponibles
 
-DDD informa de un precio observado de **USD 46,24 al 30 de octubre de 2026**. También indica que el consenso de objetivos se informó el **2 de diciembre de 2026**, pero el extracto no contiene la media ni el número de analistas. Se reportan USD 44,50 y USD 75,00 como anclas baja y alta del rango de objetivos, respectivamente; **no son estimaciones de valor intrínseco** ni escenarios derivados de un modelo financiero propio.
+DDD usa los extremos del consenso como anclas observadas para un horizonte al 31-12-2027:
 
-| Escenario | Precio objetivo de referencia | Interpretación |
+| Escenario | Precio objetivo | Interpretación |
 |---|---:|---|
-| Ancla baja | USD 44,50 | Extremo bajo observado del rango de objetivos de analistas; no es valoración intrínseca |
-| Ancla alta | USD 75,00 | Extremo alto observado del rango de objetivos de analistas; no es valoración intrínseca |
+| Bajista | USD 44,50 | Extremo bajo del rango de analistas; no es una valoración intrínseca propia. |
+| Alcista | USD 75,00 | Extremo alto del rango de analistas; no es una valoración intrínseca propia. |
 
-El precio de USD 46,24 corresponde al 30 de octubre de 2026 y los objetivos se informan con fecha 2 de diciembre de 2026; las fechas distintas limitan su comparación directa. DDD concluye que **no se valida un error de valoración** porque no hay método intrínseco ni inputs suficientes. AOIF califica el margen de seguridad como **insuficiente** y el valor intrínseco como no determinable.
-
-**Sensibilidades prioritarias:** generación de FCF, capex por proyecto, utilización, tarifas o estructura contractual, retrasos y sobrecostos, coste de financiación y evolución de la deuda. No hay datos suficientes para cuantificar sensibilidades numéricas fiables.
+El objetivo medio del consenso es USD 65,83, recopilado al 31-12-2026. No se proporcionan sensibilidad de valor intrínseco, supuestos de descuento ni estimaciones operativas por escenario. Por ello, no puede determinarse con estos datos un margen de seguridad ni validar un error de valoración.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Qué parte del crecimiento de ingresos y de la expansión del margen bruto TTM proviene de contratos, tarifas, utilización, mezcla de proyectos o partidas no recurrentes?
-2. ¿Cuánto FCF negativo se explica por inversión de crecimiento y cuánto por la operación corriente? ¿Qué importes y conciliaciones lo componen?
-3. ¿Cuáles son los retornos sobre capital y las necesidades de inversión por proyecto, y en qué plazos se espera recuperar el capital invertido?
-4. ¿Qué contratos respaldan los ingresos y qué exposición existe a vencimientos, renegociaciones, contraparte o condiciones de utilización?
-5. ¿Cuál es la deuda neta exacta, cómo se distribuyen vencimientos y costes de financiación, y qué compromisos de capex quedan pendientes?
-6. ¿Qué evidencia posterior al 30 de septiembre de 2026 confirma la evolución de ingresos, márgenes, FCF y deuda?
-7. ¿Cómo se definen y calculan el crecimiento de ingresos del 48,36%, el margen operativo del 54,32%, el ROIC del 6,58%, el EV/EBITDA de 19,38 y el PER de 29,68 reportados por AOIF?
-8. ¿Cuál es el consenso completo de analistas al 2 de diciembre de 2026, incluida su media y número de estimaciones?
-9. ¿Cómo se compara la utilización real con la prevista y qué historial existe de retrasos, sobrecostos o interrupciones operativas?
-10. ¿Qué datos de propiedad accionaria, remuneración, incentivos, decisiones de asignación de capital y composición del board respaldan las calificaciones de AOIF?
-11. ¿Cuál es la evolución comparable de acciones en circulación y la dilución interanual?
-12. ¿Qué competidores deben considerarse comparables directos en FLNG y cómo se comparan sus contratos, activos, retornos y estructura financiera con [[GLNG]]?
+- ¿Qué contratos, proyectos y compromisos de inversión explican los ingresos, el FCF negativo y la deuda neta?
+- ¿Cuál es la distribución de ingresos, EBITDA y FCF por activo, proyecto, cliente y tipo de contrato?
+- ¿Qué parte de los ingresos es recurrente y qué parte depende de hitos, actividad o disponibilidad de activos?
+- ¿Cuáles son los vencimientos, tipos de interés, garantías y condiciones de refinanciación de la deuda?
+- ¿Qué inversiones de mantenimiento y crecimiento se requieren, y qué retornos se esperan por proyecto?
+- ¿Se sostiene la mejora de ingresos y margen bruto observada entre FY 2025 y el TTM terminado el 30-09-2026?
+- ¿Cómo se concilian el crecimiento de ingresos reportado por AOIF, el margen operativo de 54,32%, el ROIC de 6,58% y las cifras de FCF?
+- ¿Cuál es la evolución de acciones diluidas, compensación en acciones y participación accionarial de insiders?
+- ¿Qué objetivos ha fijado la dirección para disponibilidad de activos, costes, retornos y generación de caja, y cuál ha sido su cumplimiento histórico?
+- ¿Qué proyectos están en construcción, conversión u operación, y cuáles son sus calendarios, contrapartes y riesgos de ejecución?
+- ¿Qué períodos y definiciones sustentan los múltiplos PER, EV/EBITDA y FCF yield reportados por AOIF?
+- ¿Cuál es la fuente primaria y la fecha exacta de cada métrica financiera y de consenso utilizada en los análisis?
+
+**Estado de investigación:** pendiente de validar con reportes financieros, presentaciones corporativas, contratos y datos de capital structure. Las recomendaciones de AOIF y DDD no constituyen una decisión de inversión; AOIF deja la recomendación **pendiente de decisión del board**.
 
 ---
 

@@ -1,137 +1,131 @@
 ## 1. Visión General de la Compañía
 
-Halliburton Company ([[HAL]]) es un proveedor global de productos, equipos y servicios para la industria energética. Atiende a productores de petróleo y gas integrados e independientes, así como a compañías nacionales de petróleo.
+Halliburton Company ([[HAL]]) es un proveedor global de servicios, equipos, productos y soluciones digitales para la industria energética. Atiende a compañías nacionales e internacionales de petróleo y gas y a operadores independientes de exploración y producción.
 
-Su modelo combina la venta de equipos y productos con servicios operativos y soluciones digitales. La compañía opera en un sector cíclico, cuyo nivel de actividad puede depender de los precios de los hidrocarburos y de los presupuestos de exploración y producción de sus clientes.
+Su actividad abarca etapas de exploración, perforación, terminación y producción de pozos. La información disponible identifica dos segmentos operativos: **Completion and Production** y **Drilling and Evaluation**. No se proporcionan cifras geográficas ni el desglose de ingresos por región.
 
-Entre las compañías relacionadas figuran otros proveedores de servicios energéticos, como [[SLB]] y [[BKR]], además de productores y empresas del sector como [[BP]], [[COP]], [[CVX]], [[OXY]] y [[SHEL]]. La relación sectorial no implica que todas compitan directamente con HAL.
+Entre sus productos y servicios se incluyen estimulación, control de arena, cementación, herramientas de terminación, bombas electrosumergibles y soluciones de levantamiento artificial. El modelo combina tecnologías, equipos, químicos, herramientas y personal especializado para prestar servicios a los clientes.
+
+Halliburton participa en una industria vinculada a la actividad y los presupuestos de exploración y producción. Entre las compañías relacionadas se encuentran [[SLB]], [[BKR]] y [[TS]]; también comparte exposición sectorial con productores como [[COP]], [[CVX]], [[OXY]] y [[PBR]].
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-Halliburton desarrolla y suministra equipos, herramientas, productos químicos, fluidos y software, y los integra con personal y capacidades operativas. Los productos y servicios identificados en la investigación incluyen:
+### Drivers de ingresos
 
-- Servicios de estimulación, control de arena y cementación.
-- Herramientas y sistemas de completación.
-- Soluciones de levantamiento artificial y bombas eléctricas sumergibles.
-- Servicios y tecnologías para exploración, construcción y terminación de pozos.
+Los ingresos dependen de la demanda de servicios y equipos para pozos, la actividad de perforación y producción de los clientes, la utilización de equipos y las condiciones comerciales de cada proyecto. La actividad de los clientes, a su vez, puede verse influida por los precios de hidrocarburos y sus presupuestos de inversión.
 
-Los ingresos dependen de la demanda de servicios y equipos, la actividad de perforación y completación, los presupuestos de los clientes, la utilización de equipos y las condiciones de precios en el sector.
+La oferta integrada de servicios, tecnología, equipos y personal puede facilitar la prestación de soluciones a lo largo de varias etapas del ciclo de vida de un pozo. No se dispone de un desglose de ingresos, márgenes o crecimiento por segmento para determinar la contribución de cada línea de negocio.
 
-La evaluación AOIF clasifica a HAL como líder competitivo, pero identifica un moat estrecho. Sus posibles ventajas —escala global, experiencia operativa, amplitud de servicios e integración de equipos, personal y tecnología— son evaluaciones analíticas del paquete de investigación, no evidencia de una ventaja sostenible ya demostrada cuantitativamente. La dinámica competitiva y cíclica también puede presionar precios, utilización y márgenes. [[SLB]] y [[BKR]] son referencias pertinentes para comparar proveedores de servicios energéticos.
+### Ventaja competitiva y dinámica de la industria
+
+La evaluación AOIF caracteriza a HAL como un **líder competitivo**, con un moat de amplitud **estrecha**. La amplitud de servicios, la experiencia técnica, la presencia internacional y la integración de soluciones podrían apoyar su posición frente a competidores. Estas apreciaciones son cualitativas; la evidencia entregada no incluye métricas comparativas de cuota de mercado, retención de clientes o rentabilidad frente a pares.
+
+La industria es intensiva en capital y tecnología. La actividad puede fluctuar con los presupuestos de exploración y producción, mientras que la competencia puede presionar precios, utilización de equipos y márgenes. Entre los competidores y compañías comparables pertinentes figuran [[SLB]], [[BKR]] y [[TS]].
 
 ## 3. Perfil Financiero
 
-Las cifras siguientes corresponden a los períodos indicados en el paquete de investigación. No se proporcionaron estados financieros detallados ni referencias de fuente para todas las métricas.
+Las cifras que siguen corresponden a períodos y métricas tal como fueron entregados. Los datos de TTM no son directamente comparables con los de un ejercicio fiscal completo para calcular variaciones.
 
-| Métrica | Valor | Período / referencia | Observaciones |
+| Métrica | Valor | Período / fecha | Observación |
 |---|---:|---|---|
-| Ingresos | USD 22.476 millones | TTM al 30-09-2026 | Comparados con USD 22.184 millones en FY 2025 |
-| Variación de ingresos | 1,53% | Período de la métrica no especificado | Reportada por AOIF; no se detalló la base de cálculo |
-| Flujo de caja libre (FCF) | USD 1.600 millones | TTM al 30-09-2026 | Valor reportado por DDD |
-| Variación del FCF | -14,62% | TTM al 30-09-2026 | La base comparativa exacta no está especificada |
-| Margen bruto | 14,82% | TTM al 30-09-2026 | Frente a 15,71% en FY 2025 |
-| Margen operativo | 13,18% | Período no especificado | Reportado por AOIF |
-| ROIC | 14,58% | Período no especificado | Reportado por AOIF; no se proporciona serie histórica |
-| Razón corriente | 2,02x | 30-09-2026 | No inferior al umbral de 0,5x usado en el análisis |
-| PER | 13,8x | Fecha de referencia no especificada | Valor aportado por AOIF |
-| EV/EBITDA | 8,12x | Fecha de referencia no especificada | Valor aportado por AOIF |
-| Rendimiento de FCF | 0% | Fecha de referencia no especificada | Valor aportado por AOIF; metodología no especificada |
+| Ingresos | USD 22.476 millones | TTM al 2026-09-30 | Dato reportado en DDD; no se proporciona serie histórica comparable. |
+| Margen bruto | 14,82% | TTM al 2026-09-30 | Frente a 15,71% en FY 2025; la comparación mezcla períodos. |
+| Margen bruto | 15,71% | FY 2025 | Referencia fiscal reportada en DDD. |
+| Flujo de caja libre (FCF) | USD 1.600 millones | TTM al 2026-09-30 | Período móvil de doce meses, según DDD. |
+| Flujo de caja libre (FCF) | USD 1.672 millones | FY 2025 | Ejercicio fiscal; no permite inferir por sí solo una tasa de crecimiento comparable frente al TTM. |
+| Crecimiento de ingresos | 1,53% | Período no especificado en AOIF | Dato puntual; la evidencia no identifica período ni fuente primaria. |
+| Margen operativo | 13,18% | Período no especificado en AOIF | Dato puntual; no se entrega una serie temporal. |
+| ROIC | 14,58% | Período no especificado en AOIF | Dato puntual; faltan detalle de cálculo y evolución histórica. |
+| Current ratio | 2,02 | Al 2026-09-30 | No cruza el umbral de alerta de 0,5 citado en DDD. |
+| Variación interanual de acciones diluidas | No disponible | — | No hay acciones diluidas comparables para calcularla. |
 
-**Lectura financiera:** el FCF reportado es positivo y los ingresos TTM superan ligeramente los ingresos de FY 2025. Como contrapunto, el margen bruto TTM es inferior al de FY 2025 y la variación del FCF reportada es negativa. En conjunto, estas señales no bastan para confirmar una mejora sostenida de la rentabilidad o de la conversión de beneficios en caja.
+**Lectura y limitaciones:** AOIF caracteriza la tendencia financiera como estable, pero la evidencia entregada no permite verificarla mediante una serie de varios períodos. Tampoco permite evaluar con precisión la conversión de beneficios en caja: se señala un FCF yield de 0 en AOIF, pero no se proporcionan los inputs ni la metodología para interpretarlo. El crecimiento de ingresos a tres años y la tasa de crecimiento de FCF se clasificaron como no disponibles en DDD por falta de referencias explícitas o de períodos consecutivos comparables.
 
-No se aportaron datos suficientes para evaluar de forma completa la deuda, la estructura de capital, la inversión de capital, la conversión de beneficios en caja o la dilución. El análisis tampoco proporciona una serie comparable de acciones para medir la variación interanual de la participación accionaria.
+La información recibida no incluye deuda, vencimientos, coste de financiación, recompras, dividendos ni necesidades de reinversión. Por ello, no permite completar una evaluación de estructura de capital o asignación de capital.
 
-**Fuente disponible para la razón corriente:** [StockAnalysis — estadísticas de HAL](https://stockanalysis.com/stocks/HAL/statistics/). Las demás cifras se atribuyen a los inputs DDD y AOIF; no se incluyeron enlaces directos a sus fuentes subyacentes.
+**Fuentes disponibles:** DDD incluye una referencia de ratios y riesgo de dilución a [Stock Analysis — HAL Statistics](https://stockanalysis.com/stocks/HAL/statistics/). No se proporcionaron enlaces de evidencia para las demás métricas financieras.
 
 ## 4. Management y Gobierno Corporativo
 
-AOIF califica la calidad del management como buena, la asignación de capital como neutral y el alineamiento de insiders como moderado. Sin embargo, el paquete no contiene información específica sobre trayectoria y resultados del equipo directivo, remuneración, compras o ventas de insiders, porcentaje de propiedad interna ni composición del consejo.
+AOIF califica la calidad de la dirección como **buena**, la asignación de capital como **neutral** y el alineamiento de insiders como **moderado**. Sin embargo, la propia evaluación señala que no recibió información detallada sobre incentivos, compras de acciones por insiders ni retornos de inversión.
 
-Por ello, esas calificaciones deben tratarse como valoraciones preliminares, no como conclusiones verificadas sobre el desempeño del liderazgo o la gobernanza. Es necesario revisar los informes corporativos y las divulgaciones de remuneración y propiedad accionaria antes de evaluar estos aspectos.
+No se proporcionan nombres o trayectoria de ejecutivos, porcentajes de propiedad de insiders, composición del consejo, independencia de sus miembros, estructura de comités ni métricas de remuneración. En consecuencia, las calificaciones cualitativas no bastan para evaluar de forma independiente la eficacia del gobierno corporativo o el alineamiento económico de la dirección con los accionistas.
 
 ## 5. Tesis de Inversión
 
-**Caso alcista — hipótesis pendiente de validación:**
+### Caso alcista — hipótesis por comprobar
 
-- HAL tiene escala global y ofrece una gama amplia e integrada de productos, equipos, servicios y tecnología para pozos. AOIF identifica esa amplitud y experiencia operativa como posibles ventajas competitivas.
-- El FCF TTM reportado fue positivo, con USD 1.600 millones al 30-09-2026.
-- Los ingresos TTM al 30-09-2026 fueron USD 22.476 millones, frente a USD 22.184 millones en FY 2025. Esto puede ser compatible con estabilidad o crecimiento moderado, aunque los períodos no son directamente equivalentes.
-- AOIF reporta un ROIC de 14,58% y un margen operativo de 13,18%. Sin referencias temporales o series comparables, estas métricas son indicativas y no prueban una tendencia favorable.
+- HAL ofrece servicios, equipos, productos y soluciones digitales a lo largo de distintas etapas de la actividad de pozos. Esa amplitud y la integración de soluciones **podrían** favorecer su posición comercial, aunque la evidencia entregada no cuantifica el efecto sobre retención, precios o rentabilidad.
+- AOIF reporta un margen operativo de 13,18% y un ROIC de 14,58%. Son datos puntuales sin período especificado, por lo que sirven como referencias preliminares, no como prueba de una tendencia sostenida.
+- Los resultados futuros podrían demostrar una recuperación del margen bruto y una evolución favorable del FCF. DDD identifica esos resultados como información necesaria para evaluar la tesis, pero no incluye previsiones de la dirección ni fechas de publicación.
+- El consenso observado de analistas al 2026-12-31 fue de USD 43,04, con un rango de USD 29–51. Este dato es una referencia de mercado, no una estimación independiente de valor intrínseco ni evidencia de infravaloración.
 
-La tesis dependería de que la actividad de los clientes sostenga la demanda, que los ingresos se mantengan o crezcan y que la compañía pueda estabilizar márgenes y FCF a través del ciclo. La información disponible no permite validar una ventaja competitiva duradera ni estimar un valor intrínseco robusto.
+La tesis solo ganaría respaldo fundamental si los resultados comparables muestran una evolución favorable de ingresos, márgenes y FCF, y si se aclara la rentabilidad por segmento y el capital necesario para sostenerla.
 
 ## 6. Riesgos y Contra-Tesis
 
-**Caso bajista:** la demanda de servicios energéticos puede caer si los clientes reducen sus presupuestos de exploración y producción. En un entorno de menor actividad, la presión sobre precios y utilización de equipos podría reducir los márgenes y el flujo de caja. La investigación AOIF califica como alto el impacto potencial de la reducción de actividad y de la presión competitiva; asigna probabilidad media a ambos riesgos.
+### Caso bajista
 
-Riesgos y señales observadas:
+- **Exposición a la actividad energética:** una caída de los precios de hidrocarburos o de la inversión de los clientes puede reducir la actividad de perforación y producción y, por tanto, la demanda de servicios. AOIF califica el impacto potencial como alto y la probabilidad como media.
+- **Presión competitiva:** competencia sobre precios y utilización de equipos puede afectar los márgenes. AOIF la clasifica como riesgo de impacto medio y probabilidad alta.
+- **Presión de márgenes:** el margen bruto TTM reportado al 2026-09-30 fue 14,82%, frente al 15,71% de FY 2025. La comparación mezcla períodos, y la evidencia no identifica las causas ni permite establecer la tendencia comparable.
+- **Conversión en caja:** el FCF reportado fue USD 1.600 millones para TTM al 2026-09-30, frente a USD 1.672 millones en FY 2025. Sin períodos consecutivos comparables, no se puede concluir que haya una caída sostenida.
+- **Visibilidad limitada:** no se proporcionan series financieras comparables, datos segmentados, necesidades de reinversión ni retornos sobre capital a través del ciclo. Esto limita la evaluación de la resiliencia y la calidad económica del negocio.
 
-- **Exposición cíclica:** HAL depende de la actividad y el gasto de clientes del sector energético. Es un riesgo compartido por proveedores como [[SLB]] y [[BKR]], aunque su impacto específico puede variar por empresa.
-- **Compresión del margen bruto:** el margen bruto TTM reportado fue de 14,82%, frente a 15,71% en FY 2025.
-- **Debilitamiento del FCF:** la variación TTM reportada fue de -14,62%; la base comparativa no está definida en el paquete.
-- **Sostenibilidad no demostrada:** el aumento de ingresos TTM frente a FY 2025 no establece por sí mismo que la recuperación o el crecimiento sean persistentes.
-- **Riesgo de valoración:** no se proporcionó una valoración intrínseca reproducible y la referencia de precio objetivo de analistas no equivale a una estimación fundamental independiente.
+### Triggers de falsación o revisión negativa
 
-**Falsadores de la tesis alcista identificados en DDD:**
+La tesis requeriría revisión si se observan:
 
-1. Disminución sostenida de los ingresos comparables frente a los períodos reportados.
-2. FCF negativo o deterioro persistente del flujo de caja libre.
-3. Evidencia posterior de que la presión sobre márgenes y actividad no se estabiliza.
+1. Caídas persistentes de ingresos junto con deterioro adicional del margen bruto.
+2. Descensos sostenidos del FCF que no se expliquen por diferencias de período o partidas no recurrentes.
+3. Deterioro de la actividad de clientes que se refleje en menores ingresos, utilización de equipos o rentabilidad.
+4. Evidencia de que la presión competitiva sobre precios y márgenes es persistente.
+
+Los dos primeros puntos coinciden con los falsadores explícitos de DDD. Los datos disponibles no permiten establecer umbrales cuantitativos ni fechas para evaluarlos.
 
 ## 7. Catalizadores y Timeline
 
-| Catalizador / evento | Fecha esperada | Impacto potencial | Evidencia y estado |
+| Catalizador | Fecha esperada | Impacto potencial | Qué observar |
 |---|---|---|---|
-| Próxima publicación de resultados con datos de ingresos, márgenes y FCF | No especificada | Podría confirmar o refutar la hipótesis de estabilización financiera | DDD identifica los resultados posteriores como catalizador; no proporciona una fecha concreta |
-| Seguimiento del crecimiento de ingresos | Próxima actualización financiera; fecha no especificada | Ingresos estables o crecientes apoyarían la tesis; una caída sostenida la debilitaría | Ingresos TTM de USD 22.476 millones al 30-09-2026 frente a USD 22.184 millones en FY 2025 |
-| Seguimiento de márgenes | Próxima actualización financiera; fecha no especificada | Recuperación del margen bruto podría reducir la preocupación por compresión; nuevas caídas la aumentarían | Margen bruto TTM de 14,82% frente a 15,71% en FY 2025 |
-| Seguimiento del FCF | Próxima actualización financiera; fecha no especificada | Estabilización respaldaría la resiliencia financiera; FCF negativo persistente sería un falsador | FCF TTM reportado de USD 1.600 millones al 30-09-2026 y variación reportada de -14,62% |
+| Próximos resultados financieros | No proporcionada | Podrían confirmar una recuperación o una continuación de la presión sobre márgenes y FCF. | Margen bruto, ingresos y FCF en períodos comparables; explicación de las variaciones. |
+| Evolución de los segmentos Completion and Production y Drilling and Evaluation | No proporcionada | Podría aclarar qué actividades impulsan crecimiento o deterioro. | Ingresos, márgenes, actividad y utilización por segmento. |
+| Evolución de la inversión de clientes y la actividad de perforación y producción | Sin fecha ni indicadores específicos en la evidencia | Cambios en la actividad podrían afectar la demanda de servicios. | Indicadores de actividad y referencias de los clientes, no incluidos en el paquete. |
 
-El paquete no contiene fechas confirmadas de publicación de resultados ni un calendario específico de eventos operativos o regulatorios.
+DDD no proporciona fechas de publicación ni objetivos de dirección. Por tanto, no es posible construir un calendario de eventos con fechas específicas a partir de la evidencia disponible.
 
 ## 8. Marco de Valoración
 
-La valoración requiere distinguir entre referencias de mercado y valor intrínseco. El paquete no incluye un modelo de flujo de caja descontado, una estimación robusta del valor intrínseco ni información suficiente sobre inversión de capital y conversión de beneficios en caja para construirlos con confianza.
+La valoración intrínseca **no es estimable de forma independiente** con los datos recibidos: faltan un precio de referencia completo, proyecciones, supuestos de reinversión y una serie financiera suficiente para modelar flujos de caja.
 
-DDD informa una cotización de USD 33,00 y un consenso de precio objetivo de USD 43,56, con un rango de USD 29 a USD 51. La fecha de referencia de estos datos no está especificada en el input. El rango se puede usar como referencia observada de objetivos de analistas, pero **no valida por sí mismo un error de valoración**.
+AOIF reporta un PER de 13,03 y un EV/EBITDA de 7,77, pero no especifica período, fecha de referencia, inputs ni fuentes para esos múltiplos. Los datos pueden servir como referencias relativas preliminares, no como conclusión sobre infravaloración o margen de seguridad. AOIF califica el margen de seguridad como insuficiente.
 
-| Referencia / escenario informado | Precio por acción | Interpretación |
+### Escenarios observados de consenso
+
+DDD presenta dos anclas para el horizonte al 2027-12-31, con fecha de análisis 2026-12-31. El propio paquete indica que son extremos del rango de consenso observado, no valoraciones intrínsecas independientes.
+
+| Escenario | Precio objetivo (USD) | Interpretación y limitación |
 |---|---:|---|
-| Cotización informada | USD 33,00 | Referencia de mercado; fecha no especificada |
-| Consenso de precio objetivo | USD 43,56 | Referencia de analistas; fecha y horizonte no especificados |
-| Extremo bajo del rango | USD 29,00 | Ancla usada para el escenario bajista |
-| Extremo alto del rango | USD 51,00 | Ancla usada para el escenario alcista |
+| Bajista | 29 | Extremo bajo del rango de consenso observado; no es una estimación independiente de valor razonable. |
+| Alcista | 51 | Extremo alto del rango observado; requeriría una generación de caja favorable, pero no se proporcionan los supuestos cuantitativos del escenario. |
 
-El análisis de escenarios registra una fecha de análisis del 02-12-2026 y un horizonte al 02-12-2027, pero los precios de USD 29 y USD 51 derivan de extremos del rango de analistas. No deben interpretarse como resultados de una valoración fundamental independiente ni como pronósticos con probabilidades asignadas.
+El consenso observado fue de USD 43,04, con rango de USD 29–51, al 2026-12-31. DDD no incluye en el material recibido el valor de la cotización observada para esa fecha. Por tanto, no puede calcularse el retorno implícito ni compararse de forma completa el consenso con el precio de mercado.
 
-AOIF reporta PER de 13,8x y EV/EBITDA de 8,12x, pero no especifica fecha de cotización ni comparación histórica o sectorial. Su valor intrínseco se considera no estimable de forma robusta con los datos disponibles y el margen de seguridad, insuficiente.
-
-Para una valoración posterior convendría contrastar:
-
-- Escenarios de actividad y gasto de los clientes.
-- Evolución de ingresos, márgenes operativos y brutos a través del ciclo.
-- FCF, inversión de capital y conversión de beneficios en caja.
-- ROIC y rentabilidad por segmento.
-- Múltiplos históricos y comparables, incluyendo proveedores como [[SLB]] y [[BKR]].
-
-La sensibilidad debería evaluar cómo cambios en actividad, márgenes y FCF afectan el valor estimado. El paquete no contiene los supuestos necesarios para cuantificar esa sensibilidad sin introducir datos externos.
+Para una valoración independiente se necesitarían proyecciones de ingresos, márgenes y FCF; conversión de resultados en caja; reinversión; estructura de capital; y supuestos de valoración coherentes con la exposición cíclica de HAL. También sería necesario definir escenarios comparables de actividad de clientes y rentabilidad por segmento.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Qué retorno sobre capital obtiene HAL por segmento y cómo ha evolucionado a través del ciclo?
-2. ¿Cuál es el tamaño y la penetración del mercado direccionable relevante para cada segmento?
-3. ¿Qué parte de los ingresos y márgenes depende de volumen, precios, mezcla de servicios y utilización de equipos?
-4. ¿Se estabilizarán el margen bruto y el FCF después de las cifras reportadas al 30-09-2026?
-5. ¿Cuál es la relación entre flujo de caja operativo, inversión de capital y beneficio neto? El paquete no permite calcular la conversión de FCF.
-6. ¿Cuál es el nivel, vencimiento y costo de la deuda, y cómo se compara con la generación de caja?
-7. ¿Qué evolución muestran los ingresos y márgenes por región y segmento?
-8. ¿Qué evidencia concreta respalda la evaluación de liderazgo competitivo y moat estrecho frente a [[SLB]] y [[BKR]]?
-9. ¿Cómo se estructuran los incentivos del management y qué nivel de propiedad tienen los insiders?
-10. ¿Cuál es la composición del consejo y qué mecanismos de supervisión y gobierno corporativo están vigentes?
-11. ¿Cuál es la fecha y metodología de los múltiplos PER y EV/EBITDA informados?
-12. ¿Qué sustenta los objetivos de analistas de USD 29 a USD 51 y en qué horizonte se aplican?
+1. **Márgenes y FCF:** ¿Qué explica la diferencia entre los datos TTM al 2026-09-30 y FY 2025? ¿Cómo evolucionan en trimestres y períodos interanuales comparables?
+2. **Segmentos:** ¿Cuáles son los ingresos, márgenes y tendencias de Completion and Production y Drilling and Evaluation? ¿Qué indicadores de actividad explican sus cambios?
+3. **Crecimiento:** ¿Cuál es la trayectoria histórica comparable de ingresos y qué sustenta el crecimiento futuro? La tasa de crecimiento a tres años quedó no disponible en DDD.
+4. **Rentabilidad y reinversión:** ¿Cómo evolucionan el ROIC y los retornos sobre capital a través del ciclo? ¿Qué inversiones y necesidades de capital requiere el negocio?
+5. **Conversión en caja:** ¿Cómo se relacionan beneficio operativo, flujo de caja operativo y FCF? ¿Qué componentes explican el FCF yield reportado como 0 en AOIF?
+6. **Competitividad:** ¿Cómo se comparan la rentabilidad, utilización de equipos y desempeño por segmento de HAL con [[SLB]], [[BKR]] y [[TS]] en períodos equivalentes?
+7. **Ciclo y clientes:** ¿Qué sensibilidad muestran los resultados a la actividad de perforación, a los presupuestos de los clientes y a las condiciones de precios?
+8. **Balance y asignación de capital:** ¿Cuáles son la deuda, los vencimientos, las prioridades de capital y la política de distribución a accionistas?
+9. **Management y gobierno:** ¿Qué muestran los datos verificables sobre incentivos, propiedad de insiders, compras o ventas de acciones y composición del consejo?
+10. **Valoración:** ¿Cuál era la cotización observada al 2026-12-31 y cuáles son la fecha, fuente e inputs de los múltiplos? ¿Qué supuestos justifican una valoración independiente en lugar de usar únicamente el rango de consenso?
 
-**Conclusión provisional:** HAL presenta escala operativa, FCF positivo y crecimiento moderado de ingresos según las referencias disponibles, junto con señales de compresión del margen bruto y una variación negativa reportada del FCF. La calidad del negocio y la valoración siguen sin estar plenamente validadas. La clasificación de DDD es “investigación fundamental requerida; empresa cíclica de servicios energéticos”, con una evaluación mixta de la calidad del negocio.
+**Estado de investigación:** pendiente de verificar la tendencia comparable de márgenes y FCF, el desempeño por segmento, la conversión de caja, la rentabilidad sobre capital y los fundamentos de valoración.
 
 ---
 

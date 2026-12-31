@@ -1,135 +1,6 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento de ingresos a tipos de cambio constantes en 2027 es
-      inferior al 4%.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Vacunas y medicamentos especializados aportan la mitad o menos del
-      crecimiento absoluto de ingresos de 2027.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El crecimiento de ingresos a tipos de cambio constantes en 2027 es inferior al
-    4%.
-  - Vacunas y medicamentos especializados aportan la mitad o menos del crecimiento
-    absoluto de ingresos de 2027.
-  horizon: medio
-  id: H1-OPP-MB-GSK
-  opportunity_id: OPP-MB-GSK
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-03-15'
-    expected: 4.0
-    met: null
-    metric: Crecimiento de ingresos a tipos de cambio constantes en 2027
-    prediction: En el ejercicio fiscal 2027, los ingresos a tipos de cambio constantes
-      aumentarán al menos un 4% frente a 2026, y vacunas y medicamentos especializados
-      aportarán en conjunto más de la mitad del crecimiento absoluto de ingresos.
-    unit: porcentaje mínimo interanual
-  priority: critical
-  probability: 0.5
-  rationale: La tesis plantea que el portafolio de vacunas y medicamentos especializados
-    y generales puede sostener el crecimiento. Sin datos sobre mercado direccionable,
-    penetración, precios o pipeline, esa capacidad aún no está validada; por ello,
-    la prueba relevante es el crecimiento reportado y la contribución observable de
-    las principales áreas de negocio.
-  review_trigger: Dejar de creerla cuando GSK publique sus resultados completos de
-    2027 si el crecimiento a tipos de cambio constantes es inferior al 4% o si vacunas
-    y medicamentos especializados no generan más de la mitad del crecimiento absoluto.
-  secondary_hypotheses: []
-  statement: El crecimiento de ingresos de GSK se mantendrá en 2027, impulsado por
-    sus vacunas y medicamentos especializados, y no dependerá exclusivamente de un
-    aumento de ventas en medicamentos generales.
-  status: ACTIVE
-  ticker: GSK
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: La reducción de deuda neta entre el cierre de 2026 y el cierre de 2027
-      es inferior a 1.000 millones de libras.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La deuda neta aumenta durante 2027.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - La reducción de deuda neta entre el cierre de 2026 y el cierre de 2027 es inferior
-    a 1.000 millones de libras.
-  - La deuda neta aumenta durante 2027.
-  horizon: medio
-  id: H2-OPP-MB-GSK
-  opportunity_id: OPP-MB-GSK
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-03-15'
-    expected: 1000.0
-    met: null
-    metric: Reducción de deuda neta entre cierres de ejercicio
-    prediction: La deuda neta al cierre de 2027 será al menos 1.000 millones de libras
-      menor que la deuda neta al cierre de 2026, según cifras reportadas comparables.
-    unit: millones de libras esterlinas mínimo
-  priority: critical
-  probability: 0.5
-  rationale: El contexto indica que los ingresos y el margen bruto han avanzado, pero
-    advierte que eso podría no convertirse en crecimiento duradero de caja; también
-    señala un aumento reciente de la deuda neta. La hipótesis prueba si la generación
-    de caja alcanza para revertir esa presión financiera.
-  review_trigger: Dejar de creerla cuando se publiquen los resultados de 2027 si la
-    deuda neta no ha disminuido al menos 1.000 millones de libras frente al cierre
-    de 2026.
-  secondary_hypotheses:
-  - H1-OPP-MB-GSK
-  statement: El avance de los ingresos se traducirá en una mejora de la caja libre
-    y permitirá reducir la deuda neta de GSK durante 2027.
-  status: ACTIVE
-  ticker: GSK
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El margen bruto reportado de 2027 cae más de 1,0 punto porcentual frente
-      a 2026.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El margen bruto reportado de 2027 cae más de 1,0 punto porcentual frente a 2026.
-  horizon: medio
-  id: H3-OPP-MB-GSK
-  opportunity_id: OPP-MB-GSK
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-03-15'
-    expected: -1.0
-    met: null
-    metric: Variación interanual del margen bruto reportado
-    prediction: El margen bruto reportado de 2027 será como máximo 1,0 punto porcentual
-      inferior al margen bruto reportado de 2026.
-    unit: puntos porcentuales como caída máxima
-  priority: important
-  probability: 0.5
-  rationale: El contexto identifica el avance del margen bruto como una señal observable,
-    pero advierte que no basta por sí sola para demostrar crecimiento duradero de
-    beneficios o caja. Mantener el margen permite comprobar si el crecimiento del
-    portafolio se sostiene sin un deterioro importante de la economía de las ventas.
-  review_trigger: Dejar de creerla cuando GSK publique los resultados de 2027 si el
-    margen bruto reportado ha caído más de 1,0 punto porcentual frente a 2026.
-  secondary_hypotheses:
-  - H1-OPP-MB-GSK
-  statement: GSK conservará suficiente rentabilidad bruta para que el crecimiento
-    de ingresos no dependa de una contracción marcada del margen bruto.
-  status: ACTIVE
-  ticker: GSK
-  version: 1
-- confidence: 0.0
-  falsification:
   - condition: La rentabilidad total de GSK menos la rentabilidad total del FTSE 100
       es inferior a 5 puntos porcentuales durante el período.
     metric: ''
@@ -173,6 +44,141 @@ hypotheses:
   - H2-OPP-MB-GSK
   statement: La rentabilidad total para el accionista de GSK superará la del FTSE
     100 durante los 12 meses posteriores a la fecha de corte.
+  status: ACTIVE
+  ticker: GSK
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El crecimiento de ingresos de FY 2027 a tipos de cambio constantes
+      es inferior al 5%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: Los ingresos de FY 2027 a tipos de cambio constantes son iguales o
+      inferiores a los de FY 2026.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El crecimiento de ingresos de FY 2027 a tipos de cambio constantes es inferior
+    al 5%.
+  - Los ingresos de FY 2027 a tipos de cambio constantes son iguales o inferiores
+    a los de FY 2026.
+  horizon: medio
+  id: H1-OPP-MB-GSK
+  opportunity_id: OPP-MB-GSK
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-03-31'
+    expected: 5.0
+    met: null
+    metric: Crecimiento de ingresos totales a tipos de cambio constantes en FY 2027
+      frente a FY 2026
+    prediction: Los ingresos totales de FY 2027, medidos a tipos de cambio constantes,
+      serán al menos un 5% superiores a los de FY 2026.
+    unit: '% mínimo'
+  priority: important
+  probability: 0.5
+  rationale: Los datos suministrados muestran crecimiento de ingresos entre FY 2022
+    y FY 2025 y una cartera diversificada de vacunas y medicamentos. Esto respalda
+    una hipótesis de continuidad, pero no permite identificar qué productos impulsan
+    el crecimiento ni verificar su penetración o durabilidad.
+  review_trigger: Dejar de creerla si los resultados anuales de FY 2027 muestran crecimiento
+    de ingresos a tipos de cambio constantes inferior al 5%.
+  secondary_hypotheses: []
+  statement: GSK mantendrá crecimiento de ingresos en el ejercicio 2027, apoyado por
+    la continuidad de la demanda de vacunas y medicamentos especializados y generales.
+  status: ACTIVE
+  ticker: GSK
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El FCF de FY 2027 es inferior al de FY 2026.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El crecimiento interanual del FCF de FY 2027 es inferior al 5%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El FCF de FY 2027 es inferior al de FY 2026.
+  - El crecimiento interanual del FCF de FY 2027 es inferior al 5%.
+  horizon: medio
+  id: H2-OPP-MB-GSK
+  opportunity_id: OPP-MB-GSK
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-03-31'
+    expected: 5.0
+    met: null
+    metric: Crecimiento del flujo de caja libre de FY 2027 frente a FY 2026
+    prediction: El flujo de caja libre de FY 2027 será al menos un 5% superior al
+      de FY 2026, usando la misma definición de FCF y una base comparable.
+    unit: '% mínimo'
+  priority: critical
+  probability: 0.5
+  rationale: El contexto indica que el FCF TTM es positivo y que los ingresos crecieron
+    entre FY 2022 y FY 2025. La hipótesis plantea que esa base de generación de caja
+    continuará, pero el material disponible no permite verificar la conversión de
+    beneficios en caja ni las necesidades de inversión futuras.
+  review_trigger: Dejar de creerla si la publicación de resultados de FY 2027 informa
+    FCF inferior al de FY 2026 o crecimiento inferior al 5% sobre una base comparable.
+  secondary_hypotheses:
+  - H1-OPP-MB-GSK
+  statement: GSK aumentará su generación de flujo de caja libre en FY 2027 frente
+    a FY 2026.
+  status: ACTIVE
+  ticker: GSK
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La rentabilidad total de GSK menos la rentabilidad total del MSCI World
+      Health Care es inferior a 5 puntos porcentuales en el periodo indicado.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La rentabilidad total de GSK es inferior a la del índice en el periodo
+      indicado.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La rentabilidad total de GSK menos la rentabilidad total del MSCI World Health
+    Care es inferior a 5 puntos porcentuales en el periodo indicado.
+  - La rentabilidad total de GSK es inferior a la del índice en el periodo indicado.
+  horizon: largo
+  id: H3-OPP-MB-GSK
+  opportunity_id: OPP-MB-GSK
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-12-31'
+    expected: 5.0
+    met: null
+    metric: Exceso de rentabilidad total de GSK frente al MSCI World Health Care entre
+      2026-12-31 y 2028-12-31
+    prediction: Entre el cierre del 31 de diciembre de 2026 y el cierre del 31 de
+      diciembre de 2028, la rentabilidad total de GSK, incluidos dividendos y en la
+      misma moneda que el índice, superará la del MSCI World Health Care en al menos
+      5 puntos porcentuales.
+    unit: puntos porcentuales mínimo
+  priority: informational
+  probability: 0.5
+  rationale: Si se materializan el crecimiento de ingresos y la expansión del FCF
+    planteados en H1 y H2, la mejora observable de los resultados podría favorecer
+    la valoración relativa de la acción. No hay datos suministrados sobre valoración,
+    expectativas del consenso o precio objetivo, por lo que esta es una hipótesis
+    de desempeño relativo, no una afirmación de infravaloración actual.
+  review_trigger: Dejar de creerla al cierre del 31 de diciembre de 2028 si la rentabilidad
+    total acumulada de GSK no supera la del índice en al menos 5 puntos porcentuales.
+  secondary_hypotheses:
+  - H1-OPP-MB-GSK
+  - H2-OPP-MB-GSK
+  statement: La rentabilidad bursátil total de GSK superará la del índice MSCI World
+    Health Care durante los dos años posteriores a la fecha de corte.
   status: ACTIVE
   ticker: GSK
   version: 1

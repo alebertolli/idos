@@ -1,0 +1,33 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: RESEARCH_REQUIRED'
+- 'Market error: No se valida un error de valoración. Los objetivos de analistas son
+  referencias observadas, no una estimación propia de valor intrínseco.'
+- 'Thesis: Gerdau opera como productor de acero con negocios en Brasil, Norteamérica
+  y Sudamérica y exposición a productos y mercados industriales diversos, según el
+  resumen financiero del paquete (sin URL ni pe'
+generated_at: '2026-12-31T19:41:08.682757-03:00'
+id: ass-26f868a3
+recommendation: REVIEW
+risks:
+- fuente: StockAnalysis, financials; https://stockanalysis.com/stocks/ggb/financials/,
+    períodos FY 2022, FY 2025 y TTM al 2026-09-30.
+  riesgo: 'Ciclicidad y sensibilidad a márgenes: el margen bruto informado descendió
+    de 22.75% en FY 2022 a 11.4% en FY 2025 y fue 14.69% TTM al 2026-09-30.'
+- fuente: StockAnalysis, financials; https://stockanalysis.com/stocks/ggb/financials/,
+    período Current al 2026-09-30.
+  riesgo: La fuente informa net cash de -9,437 al 2026-09-30; la escala/unidad del
+    dato no está especificada en el paquete y no es comparable con EBITDA provisto
+    por otra observación.
+- fuente: StockAnalysis, statistics; https://stockanalysis.com/stocks/GGB/statistics/,
+    período TTM al 2026-09-30.
+  riesgo: La cobertura de intereses aparece como 0 en las estadísticas al 2026-09-30;
+    no hay detalle que permita verificar si representa un valor económico o un problema
+    de dato.
+- fuente: yfinance; https://finance.yahoo.com/quote/GGB/history/, período 2025-12-01/2026-12-01.
+  riesgo: La volatilidad de 90 días informada fue 41.5933% para 2025-12-01/2026-12-01;
+    es evidencia de variabilidad del precio, no de riesgo fundamental por sí sola.
+score: 71.13
+status: COMPLETED
+version: '3.0'

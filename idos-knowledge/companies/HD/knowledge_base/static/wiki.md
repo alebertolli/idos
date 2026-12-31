@@ -1,165 +1,142 @@
 ## 1. Visión General de la Compañía
 
-**The Home Depot, Inc. (HD)** es un minorista omnicanal de mejoras para el hogar. Su oferta combina productos, servicios de instalación y canales de venta físicos y digitales. Atiende principalmente a propietarios que realizan proyectos por cuenta propia (**DIY**) y a consumidores que contratan instalación o renovación (**DIFM**).
+**The Home Depot, Inc. (HD)** es un minorista omnicanal de mejoras para el hogar. Su oferta incluye materiales de construcción y productos para mejoras del hogar, decoración, césped y jardín. También ofrece servicios de instalación. Atiende tanto a propietarios que realizan proyectos por sí mismos (DIY) como a clientes que contratan a terceros para ejecutarlos (DIFM).
 
-La cadena de valor descrita en la investigación comprende abastecimiento de proveedores, distribución mediante tiendas y centros logísticos, y venta de productos y servicios a clientes. El paquete disponible sitúa a la compañía en Estados Unidos, pero no aporta un desglose geográfico verificable de ingresos ni una descripción completa de sus mercados operativos.
+La cadena de valor descrita comprende abastecimiento de proveedores y distribuidores, gestión de compras e inventario, logística y venta a través de tiendas físicas y comercio electrónico. Los datos disponibles no especifican la distribución geográfica de los ingresos ni la participación de cada canal o segmento de clientes.
 
-El negocio pertenece al comercio minorista de mejoras para el hogar. Su actividad es sensible al ciclo de vivienda, las tasas de interés, la construcción y el gasto discrecional. Comparte exposición a ciclos de consumo y comercio minorista con compañías como [[AMZN]], aunque sus productos, clientes y dinámica competitiva son distintos.
+La demanda está expuesta a los ciclos de vivienda, construcción y remodelación, así como a las tasas de interés, la inflación y la confianza del consumidor. Estas sensibilidades son relevantes para minoristas y negocios de consumo como [[AMZN]], aunque sus modelos de negocio no son equivalentes.
 
-**Calidad de la evidencia:** la descripción general del modelo de negocio está documentada en el análisis AOIF. No se proporcionan fuentes primarias ni enlaces verificables en los materiales recibidos.
+**Estado de la evaluación:** la oportunidad está clasificada como **Investigación requerida**. El material de análisis registra una puntuación de descubrimiento de 66,48 y una recomendación pendiente de decisión; esos indicadores no equivalen a una conclusión de inversión.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
 ### Drivers de ingresos
 
-Los principales drivers identificados son:
+Los ingresos dependen de la venta de productos de mejoras del hogar y materiales de construcción, además de la actividad asociada con servicios de instalación. Entre los factores que pueden influir en la demanda están el nivel de actividad de remodelación, la construcción y vivienda, el gasto discrecional de los hogares y la demanda de proyectos realizados por profesionales o por los propios clientes. Los materiales disponibles no cuantifican el peso de cada driver.
 
-- Venta de materiales de construcción y productos para mejoras del hogar, jardín y decoración.
-- Demanda de proyectos DIY y de trabajos DIFM, incluidos servicios de instalación.
-- Actividad de vivienda, remodelación y construcción.
-- Desempeño del canal omnicanal, que combina tiendas físicas y comercio electrónico.
+### Ventaja competitiva
 
-La investigación no cuantifica la contribución de cada categoría, canal o tipo de cliente a las ventas.
+El análisis AOIF atribuye a HD ventajas potenciales por escala de compras y distribución, densidad de tiendas, reconocimiento de marca y amplitud de surtido. También lo clasifica como líder competitivo y califica su moat como amplio. Sin embargo, el paquete de investigación no aporta series, comparaciones con competidores ni evidencia de retornos incrementales sobre capital que permitan validar de manera independiente la amplitud o durabilidad de esa ventaja.
 
-### Ventajas competitivas y moat
+La oferta omnicanal y la combinación de productos con servicios de instalación pueden facilitar la atención de distintos tipos de clientes. Su contribución a retención, crecimiento o rentabilidad no está cuantificada en los datos proporcionados.
 
-AOIF caracteriza la amplitud del moat como **amplia** y la posición competitiva como **líder**. Atribuye esa posición a la escala de compra y distribución, el reconocimiento de marca, la densidad de tiendas, la amplitud del surtido y la combinación de canales físicos y digitales. Estas son evaluaciones del análisis recibido; el paquete no incluye comparaciones cuantitativas con competidores ni evidencia de evolución de participación de mercado.
+### Dinámica competitiva
 
-La competencia proviene de minoristas, plataformas digitales y distribuidores. [[AMZN]] es un referente de competencia en comercio electrónico a nivel general, pero la información disponible no permite medir directamente su solapamiento con HD en categorías o clientes específicos.
-
-### Dinámica de la industria
-
-La industria es competitiva y sensible al ciclo de vivienda, las tasas de interés, la construcción y la demanda de gasto discrecional. La presión sobre precios puede afectar márgenes y participación de mercado. No se aportan datos para estimar el tamaño del mercado direccionable, la penetración de HD por categoría o la evolución de la demanda por segmento.
+El negocio compite en un sector sensible a la actividad de vivienda, construcción y remodelación. La posición competitiva debe evaluarse junto con el comportamiento de la demanda, los márgenes y los retornos sobre capital. [[AMZN]] puede ser una referencia de comparación en aspectos generales de comercio minorista y operaciones omnicanal, pero no se dispone aquí de una comparación operativa directa entre ambas compañías.
 
 ## 3. Perfil Financiero
 
-Las cifras siguientes son las reportadas en los paquetes de investigación. No se proporcionan enlaces a fuentes ni definiciones y períodos comparables para todas las métricas; deben verificarse antes de usarlas en una valoración.
-
-| Métrica | Dato reportado | Período / fecha | Observación |
+| Métrica o dato | Valor reportado | Periodo / fecha | Estado y limitaciones |
 |---|---:|---|---|
-| Crecimiento de ingresos | 3,03% | Período no especificado en el paquete AOIF | El paquete no ofrece una serie comparable que permita confirmar una tendencia plurianual. |
-| Margen operativo | 11,92% | Período no especificado en el paquete AOIF | No se aporta detalle de componentes ni comparación interanual. |
-| ROIC | 19,99% | Período no especificado en el paquete AOIF | Indicador reportado por AOIF; faltan datos de cálculo y evolución. |
-| Ingresos TTM | USD 171.220 millones | Fecha de referencia no indicada junto a la cifra | La tasa de crecimiento compuesto a tres años no fue calculable: falta un punto histórico verificable y comparable. |
-| Margen bruto | 33,32% | FY 2026, según DDD | DDD propone seguir su evolución; no aporta una serie histórica comparable. |
-| Flujo de caja libre (FCF) | USD 15.106 millones | TTM al 2026-11-01 | DDD reporta también un crecimiento de FCF de 8,47%, pero no especifica el período comparativo exacto. |
-| Deuda total | 61.971, unidad reportada por el proveedor | Al 2026-11-01 | No se especifica la escala monetaria en el paquete; no debe compararse con EBITDA ni interpretarse como múltiplo. |
-| Net cash | Dato reportado, cuantía no disponible en el resumen | Al 2026-11-01 | No se ofrece una cifra utilizable ni conciliación con deuda y efectivo. |
-| FCF yield | 0 | Período y fecha de referencia no especificados | AOIF advierte que no debe interpretarse como rendimiento económico nulo sin confirmación de la definición y los datos de origen. |
+| Crecimiento de ingresos | 3,03% | No especificado en el material | Dato del análisis AOIF; faltan periodo, definición y serie de respaldo. |
+| Margen operativo | 11,92% | No especificado en el material | Dato del análisis AOIF; falta fecha y fuente primaria verificable. |
+| ROIC | 19,99% | No especificado en el material | Dato del análisis AOIF; faltan periodo, definición y cálculo reproducible. |
+| Flujo de caja libre (FCF) TTM | 15.106,0, en unidad del proveedor | 2026-11-01 | Reportado por Stock Analysis. La unidad no se especifica en el paquete. |
+| Flujo de caja libre (FCF) FY | 12.646,0, en unidad del proveedor | FY 2026 | Reportado por Stock Analysis. No es directamente comparable con el dato TTM, por diferencia de periodo. |
+| Deuda total | 61.971,0, en unidad del proveedor | 2026-11-01 | Reportado por Stock Analysis; la unidad y la composición no están verificadas en el material. |
+| Current ratio | 1,08x | 2026-11-01 | Stock Analysis; no queda por debajo del umbral de 0,5 usado en el análisis. |
+| Crecimiento de ingresos a 3 años | No disponible | Corte analizado: 2026-11-01 | No calculable: la serie visible no contiene una observación de FY 2023 comparable. |
+| Crecimiento de FCF | No disponible | Corte analizado: 2026-11-01 | No calculable con los datos presentados, porque TTM y FY 2026 no son periodos comparables. |
+| Dilución de acciones | No evaluable | Sin periodo comparable | Falta una observación comparable de acciones diluidas o en circulación. |
 
-DDD indica que el FCF TTM reportado al 2026-11-01 fue USD 15.106 millones, frente a USD 16.000 millones en un período de comparación cuya fecha exacta no queda establecida en el paquete. La diferencia de períodos impide concluir una tendencia anual comparable.
+**Fuente de los datos de FCF, deuda y razón corriente:** [Stock Analysis — Financials](https://stockanalysis.com/stocks/hd/financials/) y [Statistics](https://stockanalysis.com/stocks/HD/statistics/).
 
-Los datos suministrados no permiten evaluar el apalancamiento neto: la unidad de la deuda no está armonizada con una cifra de EBITDA y no se dispone de inputs compatibles para calcular deuda neta/EBITDA. Tampoco puede evaluarse la dilución interanual porque falta el conteo de acciones del período previo.
-
-AOIF reporta múltiplos de **PER 24,67x** y **EV/EBITDA 16,74x**, pero no identifica en el paquete el precio, la fecha ni los componentes utilizados. Deben tratarse como referencias no verificadas, no como múltiplos actuales confirmados.
+La evidencia disponible no permite confirmar una tendencia financiera de largo plazo. El paquete también señala que la serie de ingresos presenta limitaciones de visibilidad y periodos duplicados con distintas fechas. Por ello, ni el crecimiento reportado por AOIF ni la comparación entre FCF TTM y FCF FY deben interpretarse como tendencias verificadas.
 
 ## 4. Management y Gobierno Corporativo
 
-AOIF califica la calidad de la gestión como **buena**, el alineamiento de insiders como **moderado** y la asignación de capital como **neutral**. El paquete no incluye evidencia específica sobre incentivos, tenencia accionaria de directivos, recompras, adquisiciones o composición y funcionamiento del consejo de administración.
+El análisis AOIF califica la calidad del management como **buena**, la asignación de capital como creadora de valor y el alineamiento de insiders como moderado. Estas son valoraciones del análisis proporcionado y no vienen acompañadas de métricas, transacciones, historial de decisiones de capital ni referencias verificables.
 
-Por tanto, las evaluaciones anteriores son valoraciones del análisis AOIF y no pueden comprobarse con datos de gobierno corporativo en los materiales recibidos. Se requiere investigación adicional sobre compensación, propiedad accionaria, historial de asignación de capital y composición del board.
+El material no incluye nombres o antecedentes del equipo directivo, compensación ejecutiva, propiedad accionaria de insiders, composición del consejo, independencia de sus miembros ni estructura de comités. Por tanto, no es posible validar la evaluación de management o gobierno corporativo con la evidencia disponible.
 
 ## 5. Tesis de Inversión
 
-### Caso alcista por investigar
+### Caso potencialmente alcista
 
-La hipótesis de inversión es que la escala de HD, su reconocimiento de marca, su red de distribución, la amplitud del surtido y la oferta omnicanal puedan sostener la demanda de productos y servicios para el hogar. La combinación de clientes DIY y DIFM podría ofrecer distintas fuentes de demanda, aunque el paquete no cuantifica su peso ni su crecimiento relativo.
+- HD opera un modelo omnicanal que combina tiendas físicas, comercio electrónico, surtido de productos para mejoras del hogar y servicios de instalación. Esta combinación podría atender necesidades de clientes DIY y DIFM, aunque su contribución diferenciada no está cuantificada.
+- El análisis AOIF plantea posibles ventajas por escala de compras y distribución, densidad de tiendas, marca y amplitud del surtido. Si se sostuvieran frente a la competencia, podrían respaldar una posición competitiva favorable; el paquete no valida su durabilidad.
+- Stock Analysis reporta FCF TTM de 15.106,0 al 2026-11-01. Este dato es compatible con generación de caja en el periodo reportado, pero no establece por sí solo crecimiento, calidad del FCF ni capacidad futura de sostenerlo. [Fuente](https://stockanalysis.com/stocks/hd/financials/)
+- AOIF reporta un margen operativo de 11,92% y ROIC de 19,99%. Sin periodo, definición ni serie comparativa, son datos indicativos del análisis, no evidencia suficiente para establecer una tendencia o confirmar retornos sostenibles.
 
-AOIF reporta un ROIC de 19,99%, un margen operativo de 11,92% y un crecimiento de ingresos de 3,03%. Si estas métricas fueran verificadas, comparables y sostenibles, serían datos relevantes para investigar la calidad económica del negocio. Sin embargo, los períodos, cálculos y fuentes primarias no están suficientemente documentados para considerarlos evidencia concluyente de crecimiento compuesto o de retornos incrementales atractivos.
-
-### Estado de la tesis
-
-La clasificación DDD es **investigación requerida**: la información disponible no permite validar una oportunidad de crecimiento compuesto de largo plazo ni establecer una valoración intrínseca. La evaluación de calidad de negocio de DDD también figura como **incompleta**.
-
-El precio observado en DDD fue **USD 356,11 al 2026-12-01**. El consenso de precio objetivo reportado al **2026-12-02** fue de USD 375 en promedio, con un rango de USD 310 a USD 417. Esas cifras son referencias de consenso, no una valoración independiente ni prueba de infravaloración.
+**Conclusión provisional:** hay elementos que justifican investigar la escala, la generación de caja y la posición competitiva de HD, pero la evidencia proporcionada no basta para validar una tesis de crecimiento, un moat duradero o retornos atractivos al precio observado.
 
 ## 6. Riesgos y Contra-Tesis
 
-### Riesgos principales
+### Caso bajista y riesgos
 
-- **Debilidad macroeconómica:** una caída prolongada de la actividad de vivienda, remodelación o construcción podría reducir volúmenes y demanda de productos.
-- **Presión competitiva:** otros minoristas, plataformas digitales y distribuidores podrían presionar precios, márgenes o participación de mercado.
-- **Deterioro operativo:** DDD identifica como señal de seguimiento el margen bruto de 33,32% reportado para FY 2026. Sin una serie comparable no puede establecerse si representa una caída, estabilización o recuperación.
-- **Incertidumbre sobre la generación de caja:** el FCF TTM reportado y su tasa de crecimiento carecen de un período comparativo claramente armonizado. AOIF tampoco dispone de cifras comparables de flujo operativo, inversión de capital y FCF para analizar conversión.
-- **Riesgo financiero no cuantificado:** la deuda reportada no tiene una escala armonizada con EBITDA; el apalancamiento neto no puede evaluarse con los datos disponibles.
-- **Riesgo de valoración:** no existe una valoración intrínseca propia verificable ni suficiente evidencia para concluir que el precio incorpora expectativas demasiado bajas o demasiado altas.
+- **Ciclicidad de la demanda:** una desaceleración de la actividad de vivienda, construcción o remodelación podría reducir el gasto en proyectos discrecionales. AOIF califica este riesgo macro como de impacto alto y probabilidad media.
+- **Tasas, inflación y confianza del consumidor:** cambios en estas variables podrían afectar la demanda y el costo de los productos. AOIF los clasifica como de impacto medio y probabilidad media.
+- **Márgenes:** el análisis DDD señala un descenso del margen bruto frente a algunos ejercicios previos, pero advierte que esto es una señal para investigar, no evidencia suficiente por sí sola de deterioro estructural. La serie comparable no está incluida.
+- **Deuda y liquidez:** la deuda total reportada es 61.971,0 en la unidad del proveedor al 2026-11-01. La unidad, composición y vencimientos no están disponibles. El current ratio reportado de 1,08x no cruza el umbral de alerta de 0,5 empleado en el análisis, pero no sustituye un análisis de vencimientos y cobertura.
+- **Calidad de los datos:** la falta de periodos comparables impide validar el crecimiento de ingresos y del FCF. Las observaciones TTM y FY no deben tratarse como una serie homogénea.
+- **Riesgo de valoración:** el consenso de analistas por encima de la cotización no prueba que la acción esté infravalorada. El propio análisis DDD concluye que no se valida un error de valoración.
 
-### Contra-tesis
+### Falsadores de la tesis
 
-El precio podría no reflejar una recuperación de la demanda o una mejora sostenida de márgenes. DDD señala el margen bruto TTM reportado como punto de atención, pero el paquete no aporta una serie comparable que confirme su trayectoria. Una cotización inferior al consenso medio no demuestra por sí misma que exista un error de valoración.
+La tesis se debilitaría si evidencia comparable y verificable mostrara:
 
-### Triggers de falsación
-
-La tesis de crecimiento se debilitaría si:
-
-1. Una serie comparable mostrara deterioro persistente de ingresos, márgenes y FCF.
-2. Datos verificables evidenciaran pérdida de ventaja competitiva o una reducción sostenida de participación de mercado.
-3. Los retornos incrementales sobre capital fueran inferiores a los requeridos para justificar la reinversión.
-4. Una vez armonizados los datos, se observara deterioro material de la generación de caja o de la posición financiera.
+1. Deterioro persistente de ingresos, margen bruto o FCF frente a periodos equivalentes.
+2. Retornos incrementales sobre capital débiles o erosión de la posición competitiva.
+3. Que la demanda de mejoras del hogar no se recupere lo suficiente para sostener crecimiento y márgenes.
 
 ## 7. Catalizadores y Timeline
 
-No se identifican eventos corporativos concretos con fecha futura confirmada en los materiales recibidos. Los siguientes son **hitos de seguimiento**, no anuncios de acontecimientos programados:
-
-| Hito | Fecha esperada | Impacto potencial | Estado |
+| Fecha / horizonte | Evento o dato | Impacto potencial | Evidencia disponible |
 |---|---|---|---|
-| Publicación de nuevos resultados comparables de ingresos y márgenes | Próximo reporte de resultados; fecha no suministrada | Una mejora sostenida de ingresos y margen bruto podría fortalecer la lectura del negocio; un deterioro persistente podría debilitarla. | Pendiente de fecha y datos. |
-| Actualización de FCF y conversión de utilidades | Próximos datos financieros comparables; fecha no suministrada | Permitiría validar crecimiento, conversión de beneficios en caja e intensidad de inversión. | Pendiente de período comparativo verificable. |
-| Evolución del margen bruto frente al 33,32% reportado para FY 2026 | Próximos períodos reportados; fecha no suministrada | Recuperación verificable sería favorable; deterioro persistente sería adverso. | Nivel de referencia reportado por DDD. |
+| 2026-11-01 | FCF TTM reportado de 15.106,0 y deuda total de 61.971,0, en unidades del proveedor | Permite actualizar el análisis de caja y capital, sujeto a validar unidades y comparabilidad | [Stock Analysis — Financials](https://stockanalysis.com/stocks/hd/financials/) |
+| 2026-12-01 | Cotización observada de USD 356,11, según el paquete DDD | Referencia para comparar con objetivos de analistas; no determina valor intrínseco | Fuente primaria no indicada en el material |
+| 2026-12-31 | Consenso de precio objetivo reportado de USD 375,66 | Puede servir como referencia de expectativas; no valida una oportunidad de valoración | Fuente primaria no indicada en el material |
+| 2027-12-31 | Horizonte de los escenarios bear/bull incluidos en el análisis | Rango de referencia: USD 310 a USD 420, basado en anclas observadas del rango de objetivos de analistas | Escenarios DDD; no son una valoración independiente |
+| Sin fecha indicada | Publicación de una serie financiera comparable y de guía corporativa verificable | Permitiría evaluar crecimiento, márgenes, FCF y expectativas operativas | Necesidad de investigación identificada por DDD |
 
-DDD establece como escenario de análisis el horizonte **2027-12-02**, con fecha de referencia **2026-12-02**. El paquete no vincula ese horizonte a un catalizador corporativo específico.
+No se proporcionan fechas confirmadas para resultados financieros futuros, anuncios de guía corporativa ni otros eventos corporativos.
 
 ## 8. Marco de Valoración
 
-### Estado actual
+### Datos disponibles
 
-No es posible estimar responsablemente un valor intrínseco con la información recibida. Faltan datos comparables sobre crecimiento, márgenes, FCF, inversión de capital, costo de capital, deuda neta y acciones diluidas. AOIF califica el margen de seguridad como **insuficiente** y no estima valor intrínseco.
-
-Las referencias disponibles deben interpretarse con cautela:
-
-- **Precio observado:** USD 356,11 al 2026-12-01, según DDD.
-- **Objetivo medio de analistas:** USD 375 al 2026-12-02, según DDD.
-- **Rango de objetivos de analistas:** USD 310–417 al 2026-12-02, según DDD.
-- **PER 24,67x y EV/EBITDA 16,74x:** reportados por AOIF, sin fecha ni metodología suficientemente documentadas.
-- **FCF yield 0:** dato reportado por AOIF que requiere confirmación; no se interpreta como rendimiento económico nulo.
-
-### Metodología adecuada para una evaluación posterior
-
-Una valoración futura debería combinar:
-
-1. **Flujo de caja descontado (DCF):** con escenarios explícitos de crecimiento de ventas, márgenes, inversión de capital, capital de trabajo y conversión de FCF.
-2. **Múltiplos comparables:** PER y EV/EBITDA calculados con fechas, definiciones, deuda neta y denominadores armonizados.
-3. **Sensibilidad por escenarios:** variación de crecimiento, márgenes y tasa de descuento, separando supuestos de datos observados.
-
-DDD presenta escenarios basados en extremos del rango de objetivos de analistas, no en una valoración propia:
-
-| Escenario | Precio objetivo | Interpretación |
+| Indicador | Valor reportado | Limitación |
 |---|---:|---|
-| Bajista | USD 310 | Ancla baja del rango de analistas observado al 2026-12-02; no es una valoración intrínseca. |
-| Alcista | USD 417 | Ancla alta del rango de analistas observado al 2026-12-02; no es una valoración intrínseca. |
+| Precio observado | USD 356,11 al 2026-12-01 | Fuente primaria no especificada en el paquete. |
+| Consenso de precio objetivo | USD 375,66 al 2026-12-31 | Fuente, número de analistas y supuestos no proporcionados. |
+| Rango de escenarios | USD 310–420 al horizonte 2027-12-31 | Anclas del rango de objetivos de analistas; no equivale a una estimación de valor intrínseco. |
+| PER | 22,21x | Dato AOIF sin fecha, fuente ni definición detallada. |
+| EV/EBITDA | 15,22x | Dato AOIF sin fecha, fuente ni definición detallada. |
+| FCF yield | 0 | Dato AOIF no verificable; falta precio de referencia fechado y definición del cálculo. |
+| Margen de seguridad | Insuficiente | Conclusión AOIF; el valor intrínseco no pudo estimarse de forma independiente. |
 
-El consenso puede servir como referencia descriptiva, pero no valida por sí mismo un precio objetivo ni un margen de seguridad.
+El consenso reportado supera la cotización observada, pero las fechas son distintas y los datos, por sí solos, no permiten concluir que exista infravaloración. DDD clasifica el error de valoración como **no validado**.
+
+### Enfoque de valoración apropiado
+
+La evaluación debería triangular:
+
+- **Flujo de caja descontado:** requiere una serie verificable de FCF, inversión de capital, capital de trabajo, impuestos y supuestos de crecimiento y tasa de descuento.
+- **Múltiplos:** PER y EV/EBITDA solo son comparables si se confirma su fecha, definición y base de beneficios, y si se comparan con empresas pertinentes.
+- **Escenarios:** el rango de USD 310–420 puede conservarse como referencia del rango de objetivos observado, no como estimación propia de valor razonable.
+
+### Sensibilidad pendiente
+
+Sin estimaciones verificadas de crecimiento, márgenes, generación de caja y retornos sobre capital, no es posible cuantificar sensibilidad de valor ante cambios en esos supuestos. La evaluación debería mostrar cómo varía el resultado bajo distintos escenarios de demanda de remodelación, margen bruto, margen operativo y conversión de beneficios en FCF.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cuál es el mercado direccionable de HD y qué penetración tiene por categoría relevante?
-2. ¿Qué parte de los ingresos proviene de clientes DIY, DIFM, profesionales, tiendas físicas y comercio electrónico?
-3. ¿Cómo han evolucionado ventas comparables, volúmenes, precios, margen bruto y margen operativo en períodos homogéneos?
-4. ¿Cuál es una serie verificable de flujo de caja operativo, inversión de capital y FCF, y cómo se compara con el beneficio neto?
-5. ¿Qué período exacto sustenta el crecimiento de FCF reportado de 8,47%?
-6. ¿Cuál es el período de comparación para la diferencia reportada entre FCF de USD 15.106 millones y USD 16.000 millones?
-7. ¿Qué escala y moneda corresponden a la deuda total de 61.971 reportada al 2026-11-01? ¿Cuál es la deuda neta verificable y el múltiplo deuda neta/EBITDA?
-8. ¿Qué metodología y fecha sustentan los datos de PER, EV/EBITDA y FCF yield reportados por AOIF?
-9. ¿Qué evidencia comparable existe sobre retornos incrementales sobre capital, reinversión y evolución de participación de mercado?
-10. ¿Cómo se comparan HD y sus competidores relevantes en precios, surtido, distribución, servicios de instalación y canal digital?
-11. ¿Qué evidencia respalda las evaluaciones de calidad de gestión, alineamiento de insiders y asignación de capital?
-12. ¿Cuál es la composición del consejo, y cómo se estructuran la remuneración y los incentivos de la dirección?
-13. ¿Qué supuestos de crecimiento, márgenes, FCF y costo de capital serían razonables para construir una valoración por DCF y evaluar sensibilidad?
+1. ¿Qué crecimiento, márgenes y retornos sobre capital espera la dirección, y cómo se comparan con la demanda y penetración de los clientes DIY y DIFM?
+2. ¿Qué factores explican los objetivos bajo y alto de analistas, y qué supuestos operativos respaldan cada extremo?
+3. ¿Puede reconstruirse una serie comparable de ingresos, margen bruto, margen operativo y FCF para varios ejercicios fiscales?
+4. ¿Qué explicaría el descenso del margen bruto señalado frente a algunos ejercicios previos: mezcla, precios, costos, promociones u otros factores?
+5. ¿Cuál es la definición, unidad y composición de la deuda reportada, y cuáles son sus vencimientos y costos?
+6. ¿Cómo se calculan y a qué periodo corresponden el crecimiento de ingresos de 3,03%, el margen operativo de 11,92%, el ROIC de 19,99%, el PER de 22,21x y el EV/EBITDA de 15,22x?
+7. ¿Cuál es la fuente, fecha y base de cálculo del FCF yield reportado como 0?
+8. ¿Qué evidencia comparable permite evaluar la durabilidad de las ventajas de escala, distribución, densidad de tiendas, marca y surtido?
+9. ¿Qué historial de asignación de capital y métricas de incentivos respalda las evaluaciones de management e insiders?
+10. ¿Cuál es el precio de referencia utilizado para la valoración y qué supuestos respaldan el valor intrínseco, si se estima?
+11. ¿Qué evolución de ventas, márgenes y FCF invalidaría la hipótesis de recuperación de la actividad de mejoras del hogar?
 
-**Conclusión de investigación:** HD presenta atributos competitivos descritos como sólidos en AOIF, pero la evidencia financiera, competitiva y de valoración suministrada no basta para validar una tesis de crecimiento compuesto de largo plazo ni para concluir que exista un error de valoración.
+**Agenda prioritaria:** obtener estados financieros y métricas fechados y comparables; validar las definiciones de valoración y de FCF; y contrastar las afirmaciones sobre posición competitiva, asignación de capital y retornos sobre capital con evidencia verificable.
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[ABNB|Airbnb, Inc.]], [[AMZN|Amazon.com, Inc.]], [[ANF|Abercrombie & Fitch Co.]], [[AVY|Avery Dennison Corporation]], [[BKNG|Booking Holdings Inc.]], [[CCL|Carnival Corporation Ltd.]], [[DECK|Deckers Outdoor Corporation]], [[EBAY|eBay Inc.]], [[ETSY|Etsy, Inc.]], [[GM|General Motors Company]], [[HMC|Honda Motor Co., Ltd.]], [[HOG|Harley-Davidson, Inc.]], [[RACE|Ferrari N.V.]], [[ROST|Ross Stores, Inc.]], [[SBUX|Starbucks Corporation]], [[TJX|The TJX Companies, Inc.]], [[TM|Toyota Motor Corporation]], [[URBN|Urban Outfitters, Inc.]]
+- **Same Sector**: [[ABNB|Airbnb, Inc.]], [[AMZN|Amazon.com, Inc.]], [[ANF|Abercrombie & Fitch Co.]], [[AVY|Avery Dennison Corporation]], [[BKNG|Booking Holdings Inc.]], [[CCL|Carnival Corporation Ltd.]], [[DECK|Deckers Outdoor Corporation]], [[EBAY|eBay Inc.]], [[ETSY|Etsy, Inc.]], [[GM|General Motors Company]], [[HMC|Honda Motor Co., Ltd.]], [[HOG|Harley-Davidson, Inc.]], [[ORLY|O'Reilly Automotive, Inc.]], [[RACE|Ferrari N.V.]], [[ROST|Ross Stores, Inc.]], [[SBUX|Starbucks Corporation]], [[TJX|The TJX Companies, Inc.]], [[TM|Toyota Motor Corporation]], [[URBN|Urban Outfitters, Inc.]]

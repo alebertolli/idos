@@ -1,140 +1,6 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Los ingresos consolidados de FY 2027 son iguales o inferiores a los
-      de FY 2026.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La compañía informa una caída interanual de ingresos en ambos segmentos
-      durante FY 2027.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - Los ingresos consolidados de FY 2027 son iguales o inferiores a los de FY 2026.
-  - La compañía informa una caída interanual de ingresos en ambos segmentos durante
-    FY 2027.
-  horizon: medio
-  id: H1-OPP-MB-HAL
-  opportunity_id: OPP-MB-HAL
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-12-31'
-    expected: 3.0
-    met: null
-    metric: Variación interanual de ingresos consolidados de FY 2027
-    prediction: Los ingresos consolidados de FY 2027 serán al menos un 3% superiores
-      a los de FY 2026, según los estados financieros anuales publicados para FY 2027.
-    unit: '%'
-  priority: critical
-  probability: 0.5
-  rationale: La demanda de servicios de Completion and Production y Drilling and Evaluation
-    depende de la actividad de perforación y terminación de los clientes. La evidencia
-    disponible no confirma que la recuperación sea sostenible, por lo que el crecimiento
-    interanual es una prueba directa de la tesis operacional.
-  review_trigger: Dejar de creerla si los ingresos acumulados de los primeros nueve
-    meses de FY 2027 son inferiores a los del mismo periodo de FY 2026 y la dirección
-    no presenta evidencia cuantificada de recuperación para el cuarto trimestre.
-  secondary_hypotheses: []
-  statement: Durante el ejercicio 2027, Halliburton estabilizará y hará crecer sus
-    ingresos consolidados, señal de que la actividad de sus clientes se sostiene.
-  status: ACTIVE
-  ticker: HAL
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El flujo de caja libre de FY 2027 es cero o negativo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El flujo de caja libre equivale a menos del 5% de los ingresos de FY
-      2027.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El flujo de caja libre de FY 2027 es cero o negativo.
-  - El flujo de caja libre equivale a menos del 5% de los ingresos de FY 2027.
-  horizon: medio
-  id: H2-OPP-MB-HAL
-  opportunity_id: OPP-MB-HAL
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-12-31'
-    expected: 5.0
-    met: null
-    metric: Flujo de caja libre de FY 2027 como porcentaje de ingresos
-    prediction: El flujo de caja libre acumulado de FY 2027 será positivo y representará
-      al menos el 5% de los ingresos consolidados de FY 2027.
-    unit: '%'
-  priority: critical
-  probability: 0.5
-  rationale: La evidencia disponible confirma flujo de caja libre TTM positivo, pero
-    no demuestra que esa generación sea sostenible. La actividad de los clientes solo
-    respaldaría la tesis si se traduce en efectivo después de inversiones de capital.
-  review_trigger: Dejar de creerla si el flujo de caja libre acumulado es negativo
-    al cierre de los primeros nueve meses de FY 2027, salvo que el informe trimestral
-    atribuya la caída a partidas temporales identificadas y cuantificadas.
-  secondary_hypotheses:
-  - H1-OPP-MB-HAL
-  statement: Halliburton mantendrá una generación positiva de flujo de caja libre
-    en FY 2027 y convertirá una parte material de sus ingresos en efectivo.
-  status: ACTIVE
-  ticker: HAL
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El margen bruto TTM aumenta menos de 100 puntos básicos frente al nivel
-      del 2 de diciembre de 2026.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El margen bruto TTM al 31 de diciembre de 2027 es inferior al nivel
-      del 2 de diciembre de 2026.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El margen bruto TTM aumenta menos de 100 puntos básicos frente al nivel del 2
-    de diciembre de 2026.
-  - El margen bruto TTM al 31 de diciembre de 2027 es inferior al nivel del 2 de diciembre
-    de 2026.
-  horizon: medio
-  id: H3-OPP-MB-HAL
-  opportunity_id: OPP-MB-HAL
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-12-31'
-    expected: 100.0
-    met: null
-    metric: Cambio del margen bruto TTM respecto del 2 de diciembre de 2026
-    prediction: Al 31 de diciembre de 2027, el margen bruto TTM será al menos 100
-      puntos básicos superior al margen bruto TTM vigente al 2 de diciembre de 2026,
-      calculado de forma consistente a partir de los estados financieros.
-    unit: puntos básicos
-  priority: important
-  probability: 0.5
-  rationale: La caída del margen bruto TTM frente a FY 2025 es una señal de presión
-    sobre la rentabilidad. Si la actividad de los clientes se convierte en mejores
-    resultados operativos, debería reflejarse en una recuperación medible del margen,
-    no solo en mayores ingresos.
-  review_trigger: Dejar de creerla si, al publicarse los resultados de FY 2027, el
-    margen bruto TTM no ha mejorado al menos 50 puntos básicos respecto del nivel
-    de referencia y la compañía no identifica medidas concretas, cuantificadas y ya
-    implementadas para recuperar margen.
-  secondary_hypotheses:
-  - H1-OPP-MB-HAL
-  statement: El margen bruto TTM de Halliburton se recuperará frente al nivel observado
-    en la fecha de corte, pese a la disminución reportada frente a FY 2025.
-  status: ACTIVE
-  ticker: HAL
-  version: 1
-- confidence: 0.0
-  falsification:
   - condition: El rendimiento total de HAL es igual o inferior al de XLE durante el
       periodo.
     metric: ''
@@ -177,6 +43,143 @@ hypotheses:
   - H3-OPP-MB-HAL
   statement: La acción de Halliburton superará el rendimiento total del ETF Energy
     Select Sector SPDR (XLE) durante los doce meses posteriores a la fecha de corte.
+  status: ACTIVE
+  ticker: HAL
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El margen bruto de FY 2027 aumenta menos de 1,0 punto porcentual frente
+      al margen bruto TTM al 2026-12-31.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La empresa informa una caída interanual del margen bruto en al menos
+      tres de los cuatro trimestres de 2027.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El margen bruto de FY 2027 aumenta menos de 1,0 punto porcentual frente al margen
+    bruto TTM al 2026-12-31.
+  - La empresa informa una caída interanual del margen bruto en al menos tres de los
+    cuatro trimestres de 2027.
+  horizon: medio
+  id: H1-OPP-MB-HAL
+  opportunity_id: OPP-MB-HAL
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-03-31'
+    expected: 1.0
+    met: null
+    metric: Cambio del margen bruto de FY 2027 frente al margen bruto TTM al 2026-12-31
+    prediction: El margen bruto de FY 2027 será al menos 1,0 punto porcentual superior
+      al margen bruto TTM publicado al 2026-12-31.
+    unit: puntos porcentuales como mínimo
+  priority: critical
+  probability: 0.5
+  rationale: El margen bruto TTM informado es inferior al de FY 2025, lo que señala
+    presión sobre la rentabilidad. La hipótesis favorable es que la empresa pueda
+    contener costos y sostener precios y utilización en sus segmentos de Completion
+    and Production y Drilling and Evaluation; el paquete disponible no permite confirmar
+    todavía esos mecanismos.
+  review_trigger: Dejar de creerla si, al publicarse los resultados del segundo trimestre
+    de 2027, el margen bruto acumulado del año está por debajo del margen bruto TTM
+    al 2026-12-31.
+  secondary_hypotheses: []
+  statement: La rentabilidad operativa de Halliburton se estabilizará y mejorará durante
+    2027, pese a la presión reciente sobre el margen bruto.
+  status: ACTIVE
+  ticker: HAL
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El FCF de FY 2027 es igual o inferior al de FY 2026.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El FCF de FY 2027 aumenta, pero en menos de un 10% frente a FY 2026.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El FCF de FY 2027 es igual o inferior al de FY 2026.
+  - El FCF de FY 2027 aumenta, pero en menos de un 10% frente a FY 2026.
+  horizon: medio
+  id: H2-OPP-MB-HAL
+  opportunity_id: OPP-MB-HAL
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-03-31'
+    expected: 10.0
+    met: null
+    metric: Variación porcentual del FCF de FY 2027 frente al FCF de FY 2026
+    prediction: El FCF de FY 2027 será al menos un 10% superior al FCF de FY 2026,
+      usando la misma definición de flujo de caja libre en ambos ejercicios.
+    unit: porcentaje como mínimo
+  priority: critical
+  probability: 0.5
+  rationale: El FCF es positivo, pero el FCF TTM es inferior al de FY 2025. Esa combinación
+    permite plantear una recuperación verificable, aunque la información disponible
+    no identifica si el descenso se debe a capital de trabajo, inversión, menores
+    resultados u otros factores.
+  review_trigger: Dejar de creerla si el FCF acumulado de los primeros nueve meses
+    de 2027 es inferior al del mismo período de 2026 y la empresa no atribuye la diferencia
+    a partidas temporales cuantificadas y reversibles.
+  secondary_hypotheses:
+  - H1-OPP-MB-HAL
+  statement: La generación de flujo de caja libre de Halliburton se recuperará en
+    FY 2027 respecto de FY 2026.
+  status: ACTIVE
+  ticker: HAL
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El rendimiento total de HAL es igual o inferior al del Philadelphia
+      Oil Service Sector Index durante el período.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La ventaja de rendimiento total de HAL frente al índice es inferior
+      a 5 puntos porcentuales.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El rendimiento total de HAL es igual o inferior al del Philadelphia Oil Service
+    Sector Index durante el período.
+  - La ventaja de rendimiento total de HAL frente al índice es inferior a 5 puntos
+    porcentuales.
+  horizon: medio
+  id: H3-OPP-MB-HAL
+  opportunity_id: OPP-MB-HAL
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-31'
+    expected: 5.0
+    met: null
+    metric: Rendimiento total de HAL menos rendimiento total del Philadelphia Oil
+      Service Sector Index
+    prediction: Entre el cierre del 2026-12-31 y el cierre del 2027-12-31, el rendimiento
+      total de HAL, incluidos dividendos, superará en al menos 5 puntos porcentuales
+      el rendimiento total del Philadelphia Oil Service Sector Index en el mismo período.
+    unit: puntos porcentuales como mínimo
+  priority: important
+  probability: 0.5
+  rationale: La presión observada en el margen bruto y el descenso del FCF TTM frente
+    a FY 2025 pueden pesar sobre las expectativas del mercado. Si se materializa la
+    mejora operativa y financiera planteada en H1 y H2, la acción podría superar a
+    sus comparables; no se dispone de datos suficientes para establecer una valoración
+    intrínseca o afirmar que la acción esté infravalorada.
+  review_trigger: Dejar de creerla si al cierre del 2027-06-30 HAL acumula un rendimiento
+    total inferior al índice por 10 puntos porcentuales o más.
+  secondary_hypotheses:
+  - H1-OPP-MB-HAL
+  - H2-OPP-MB-HAL
+  statement: La acción de Halliburton tendrá un rendimiento total superior al del
+    índice Philadelphia Oil Service Sector Index durante los próximos doce meses.
   status: ACTIVE
   ticker: HAL
   version: 1

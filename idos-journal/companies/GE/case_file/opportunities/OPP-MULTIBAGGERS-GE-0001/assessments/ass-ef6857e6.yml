@@ -1,0 +1,36 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación requerida — perfil multibaggers'
+- 'Market error: No validado: el rango de analistas es una referencia observada, no
+  una valoración intrínseca ni evidencia de error de precio.'
+- 'Thesis: GE Aerospace diseña y produce motores, componentes y sistemas para aviación
+  comercial y defensa, además de prestar servicios MRO y vender repuestos (resumen
+  financiero, fecha de análisis 2026-12-31). '
+generated_at: '2026-12-31T19:39:20.908894-03:00'
+id: ass-ef6857e6
+recommendation: REVIEW
+risks:
+- implicacion: Se requiere conciliar liquidez, deuda y usos de capital antes de evaluar
+    flexibilidad financiera.
+  riesgo: La caja e inversiones reportadas descendieron de 20,910 al FY 2023 a 9,802
+    al 2026-09-30; la moneda y escala son las reportadas por la fuente y no están
+    aclaradas en el paquete (stockanalysis, financials).
+- implicacion: El paquete no incluye activos y pasivos corrientes desglosados ni calendario
+    de deuda.
+  riesgo: Current ratio reportado de 0.98x al 2026-09-30; está por encima del umbral
+    de observación configurado de 0.5x, pero es una métrica de liquidez contable y
+    no sustituye un análisis de vencimientos (stockanalysis, statistics).
+- implicacion: No tratar el cero reportado como cobertura económica validada sin reconciliar
+    la fuente.
+  riesgo: El interés cubierto reportado como 0 al 2026-09-30 por el proveedor es inferior
+    al umbral configurado de 2.0x, pero el dato requiere validación y no se dispone
+    del gasto por intereses asociado (stockanalysis, statistics).
+- implicacion: La razón net debt/EBITDA calculada es indicativa y hereda esa limitación
+    de presentación.
+  riesgo: La deuda total reportada fue 20,588 al 2026-09-30 y el net cash reportado
+    fue -10,786 en ese período; falta aclarar unidad/escala de los importes en la
+    evidencia (stockanalysis, financials).
+score: 69.01
+status: COMPLETED
+version: '3.0'

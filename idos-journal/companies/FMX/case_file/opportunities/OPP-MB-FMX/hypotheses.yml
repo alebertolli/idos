@@ -1,66 +1,66 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento comparable de ventas de 2027 es inferior a 5%.
+  - condition: El crecimiento orgánico acumulado de ventas de bebidas en los cuatro
+      trimestres terminados el 2027-12-31 es inferior a 6%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía no presenta una métrica comparable y las ventas reportadas,
-      en términos de moneda constante según su metodología, crecen menos de 5%.
+  - condition: La compañía reporta crecimiento orgánico negativo en dos trimestres
+      consecutivos antes de la fecha objetivo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El crecimiento comparable de ventas de 2027 es inferior a 5%.
-  - La compañía no presenta una métrica comparable y las ventas reportadas, en términos
-    de moneda constante según su metodología, crecen menos de 5%.
+  - El crecimiento orgánico acumulado de ventas de bebidas en los cuatro trimestres
+    terminados el 2027-12-31 es inferior a 6%.
+  - La compañía reporta crecimiento orgánico negativo en dos trimestres consecutivos
+    antes de la fecha objetivo.
   horizon: medio
   id: H1-OPP-MB-FMX
   opportunity_id: OPP-MB-FMX
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-31'
-    expected: 5.0
+    deadline: '2028-03-31'
+    expected: 6.0
     met: null
-    metric: Crecimiento interanual de ventas comparables en 2027
-    prediction: En el ejercicio terminado el 2027-12-31, FMX reportará crecimiento
-      de ventas comparable, excluyendo efectos cambiarios y adquisiciones cuando la
-      compañía publique una métrica comparable, de al menos 5% interanual.
-    unit: '%'
+    metric: Crecimiento orgánico acumulado de ventas de bebidas
+    prediction: En los cuatro trimestres consecutivos que terminen el 2027-12-31,
+      las ventas orgánicas acumuladas de bebidas crecerán al menos 6% frente al periodo
+      comparable, según la definición de crecimiento orgánico divulgada por la compañía.
+    unit: '% mínimo interanual en los cuatro trimestres terminados el 2027-12-31'
   priority: important
   probability: 0.5
-  rationale: La compañía combina embotellado y distribución de bebidas con operaciones
-    de proximidad, salud y combustibles, lo que puede diversificar las fuentes de
-    ventas. Sin datos suficientes sobre crecimiento orgánico reciente, esta hipótesis
-    plantea un umbral verificable, no una tendencia ya confirmada.
-  review_trigger: Dejar de creerla si un informe trimestral divulgado antes del 2027-12-31
-    muestra dos trimestres consecutivos de crecimiento comparable de ventas inferior
-    a 3%, o si el dato anual de 2027 queda por debajo de 5%.
+  rationale: La posición de bottler líder puede favorecer la distribución, la disponibilidad
+    de producto y la capacidad de trasladar precios. La tesis de inversión también
+    presupone crecimiento sostenido de ingresos; esta hipótesis lo somete a una prueba
+    cuantitativa en el siguiente periodo.
+  review_trigger: Dejar de creerla si, al publicarse los resultados del trimestre
+    terminado el 2027-06-30, el crecimiento orgánico acumulado de los últimos cuatro
+    trimestres es inferior a 4% o si las ventas orgánicas caen en dos trimestres consecutivos.
   secondary_hypotheses: []
-  statement: FMX mantendrá crecimiento de ventas comparable positivo en sus negocios
-    principales durante 2027, sin depender únicamente de adquisiciones o conversión
-    cambiaria.
+  statement: FMX mantendrá crecimiento orgánico de ventas en sus operaciones de bebidas
+    durante los próximos doce meses, impulsado por su escala y presencia en mercados
+    latinoamericanos.
   status: ACTIVE
   ticker: FMX
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El margen bruto consolidado del ejercicio 2027 es inferior a 40,0%.
+  - condition: El flujo de caja libre consolidado del ejercicio 2027 es negativo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Una reformulación contable o cambio de presentación impide comparar
-      las cifras y la información conciliada muestra una caída superior a 0,49 puntos
-      porcentuales frente al 40,49% de referencia.
+  - condition: El flujo de caja libre del ejercicio 2027 es inferior al 4% de las
+      ventas netas, calculado como flujo de caja operativo menos inversiones de capital.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen bruto consolidado del ejercicio 2027 es inferior a 40,0%.
-  - Una reformulación contable o cambio de presentación impide comparar las cifras
-    y la información conciliada muestra una caída superior a 0,49 puntos porcentuales
-    frente al 40,49% de referencia.
+  - El flujo de caja libre consolidado del ejercicio 2027 es negativo.
+  - El flujo de caja libre del ejercicio 2027 es inferior al 4% de las ventas netas,
+    calculado como flujo de caja operativo menos inversiones de capital.
   horizon: medio
   id: H2-OPP-MB-FMX
   opportunity_id: OPP-MB-FMX
@@ -68,95 +68,46 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-03-31'
-    expected: 40.0
+    expected: 4.0
     met: null
-    metric: Margen bruto consolidado del ejercicio 2027
-    prediction: El margen bruto consolidado del ejercicio 2027 será de al menos 40,0%,
-      calculado como utilidad bruta dividida por ingresos reportados en el ejercicio.
-    unit: '%'
-  priority: important
+    metric: Flujo de caja libre como porcentaje de ventas netas
+    prediction: En el ejercicio terminado el 2027-12-31, el flujo de caja libre consolidado
+      será positivo y equivaldrá al menos al 4% de las ventas netas del mismo ejercicio.
+    unit: '% mínimo en el ejercicio terminado el 2027-12-31'
+  priority: critical
   probability: 0.5
-  rationale: El margen bruto TTM disponible es 40,49%. Mantenerlo requeriría que precios,
-    mezcla de productos y eficiencia compensen presiones en costos de insumos, logística
-    y operación. La información disponible no permite confirmar esas tendencias, por
-    lo que el umbral se plantea como hipótesis comprobable.
-  review_trigger: Dejar de creerla si FMX reporta dos trimestres consecutivos con
-    margen bruto inferior a 39,5%, o cuando publique resultados anuales de 2027 por
-    debajo de 40,0%.
+  rationale: La tesis destaca una generación robusta de flujo de caja libre, que puede
+    financiar inversiones, dividendos y reducción de deuda. La comprobación debe basarse
+    en flujo de caja operativo menos inversiones de capital, utilizando cifras acumuladas
+    para reducir el efecto de la estacionalidad.
+  review_trigger: Dejar de creerla si los resultados acumulados de los primeros nueve
+    meses de 2027 muestran flujo de caja libre negativo y la compañía no atribuye
+    el resultado principalmente a un efecto temporal identificable y cuantificado.
   secondary_hypotheses:
   - H1-OPP-MB-FMX
-  statement: FMX conservará un margen bruto consolidado cercano o superior al observado
-    en el TTM terminado el 2026-09-30.
+  statement: FMX generará flujo de caja libre positivo y suficiente para sostener
+    la inversión en el negocio sin depender de un deterioro significativo de su liquidez.
   status: ACTIVE
   ticker: FMX
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total de FMX menos el rendimiento total del S&P/BMV
-      IPC es inferior a 5 puntos porcentuales en el periodo.
+  - condition: La cobertura calculada con cifras del ejercicio 2027 es inferior a
+      3,0 veces.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: FMX obtiene un rendimiento total inferior al índice de referencia durante
-      el periodo.
+  - condition: La cobertura cae por debajo de 2,5 veces en dos trimestres consecutivos
+      antes de la fecha objetivo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total de FMX menos el rendimiento total del S&P/BMV IPC es inferior
-    a 5 puntos porcentuales en el periodo.
-  - FMX obtiene un rendimiento total inferior al índice de referencia durante el periodo.
+  - La cobertura calculada con cifras del ejercicio 2027 es inferior a 3,0 veces.
+  - La cobertura cae por debajo de 2,5 veces en dos trimestres consecutivos antes
+    de la fecha objetivo.
   horizon: medio
   id: H3-OPP-MB-FMX
-  opportunity_id: OPP-MB-FMX
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-12-02'
-    expected: 5.0
-    met: null
-    metric: Exceso de rendimiento total de FMX frente al S&P/BMV IPC
-    prediction: Entre el 2026-12-02 y el 2027-12-02, el rendimiento total de FMX,
-      incluyendo dividendos y medido en la misma moneda que el índice de referencia,
-      superará en al menos 5 puntos porcentuales el rendimiento total del S&P/BMV
-      IPC.
-    unit: puntos porcentuales
-  priority: informational
-  probability: 0.5
-  rationale: La diversificación entre bebidas, proximidad, salud y combustibles podría
-    ayudar a sostener los resultados en distintos entornos de consumo. Sin una valoración
-    fundamental independiente ni estimaciones de crecimiento y márgenes, no hay evidencia
-    suficiente para afirmar que la acción esté infravalorada; la hipótesis se limita
-    a una comparación de rendimiento observable.
-  review_trigger: Dejar de creerla si, al 2027-06-02, el rendimiento relativo acumulado
-    de FMX frente al S&P/BMV IPC es inferior a -10 puntos porcentuales; la evaluación
-    definitiva se hará el 2027-12-02.
-  secondary_hypotheses:
-  - H1-OPP-MB-FMX
-  - H2-OPP-MB-FMX
-  statement: FMX generará un rendimiento total para el accionista superior al del
-    mercado accionario mexicano durante los 12 meses posteriores a la fecha de corte.
-  status: ACTIVE
-  ticker: FMX
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: La utilidad operativa comparable de 2027 crece menos de 3% frente a
-      2026.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La utilidad operativa de 2027 disminuye interanualmente, aun cuando
-      las ventas comparables crezcan.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - La utilidad operativa comparable de 2027 crece menos de 3% frente a 2026.
-  - La utilidad operativa de 2027 disminuye interanualmente, aun cuando las ventas
-    comparables crezcan.
-  horizon: medio
-  id: H4-OPP-MB-FMX
   opportunity_id: OPP-MB-FMX
   parent_id: ''
   predictions:
@@ -164,27 +115,75 @@ hypotheses:
     deadline: '2028-03-31'
     expected: 3.0
     met: null
-    metric: Crecimiento interanual de utilidad operativa comparable en 2027
-    prediction: La utilidad operativa consolidada del ejercicio 2027 crecerá al menos
-      3% frente al ejercicio 2026, comparando cifras reportadas con criterios contables
-      consistentes y excluyendo partidas extraordinarias cuando FMX las identifique
-      por separado.
-    unit: '%'
-  priority: important
+    metric: EBITDA consolidado dividido por gasto neto por intereses
+    prediction: La cobertura de intereses, calculada como EBITDA consolidado dividido
+      por gasto neto por intereses, será de al menos 3,0 veces en el ejercicio terminado
+      el 2027-12-31.
+    unit: veces mínimo en el ejercicio terminado el 2027-12-31
+  priority: critical
   probability: 0.5
-  rationale: Una cartera diversificada puede aportar crecimiento, pero las ventas
-    por sí solas no demuestran apalancamiento operativo ni creación de valor. La hipótesis
-    prueba si el crecimiento comercial se refleja en resultados operativos; el contexto
-    disponible no aporta una previsión de utilidad ni una tendencia histórica suficiente
-    para darla por establecida.
-  review_trigger: Dejar de creerla si dos informes trimestrales consecutivos muestran
-    una caída interanual de la utilidad operativa comparable, o si los resultados
-    anuales publicados antes del 2028-03-31 confirman crecimiento inferior a 3%.
+  rationale: El crecimiento operativo y la generación de efectivo pueden contribuir
+    a reducir la presión de la deuda, mientras que una cobertura insuficiente sería
+    un riesgo directo para la tesis. Medir EBITDA sobre gasto neto por intereses permite
+    una prueba observable, aunque no sustituye el análisis de vencimientos y liquidez.
+  review_trigger: Dejar de creerla si un informe trimestral divulgado antes del 2027-12-31
+    muestra cobertura inferior a 2,5 veces y la compañía no presenta una explicación
+    temporal con medidas de corrección cuantificadas.
   secondary_hypotheses:
   - H1-OPP-MB-FMX
   - H2-OPP-MB-FMX
-  statement: La expansión de ventas de FMX en 2027 se traducirá en crecimiento positivo
-    de la utilidad operativa, en lugar de quedar absorbida por mayores costos y gastos.
+  statement: FMX mejorará su capacidad para atender el costo financiero mediante una
+    cobertura de intereses superior a la que implicaría una cobertura limitada.
+  status: ACTIVE
+  ticker: FMX
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El precio de cierre del 2027-12-31 es inferior a 136,27 USD por acción.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El precio de cierre queda por debajo de 126,35 USD por acción durante
+      20 sesiones consecutivas antes de la fecha objetivo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El precio de cierre del 2027-12-31 es inferior a 136,27 USD por acción.
+  - El precio de cierre queda por debajo de 126,35 USD por acción durante 20 sesiones
+    consecutivas antes de la fecha objetivo.
+  horizon: medio
+  id: H4-OPP-MB-FMX
+  opportunity_id: OPP-MB-FMX
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-31'
+    expected: 136.27
+    met: null
+    metric: Precio de cierre por acción
+    prediction: El precio de cierre de FMX será igual o superior a 136,27 USD por
+      acción el 2027-12-31, sin ajustar por dividendos; el umbral se compara con el
+      consenso indicado al corte de investigación y no presupone que ese consenso
+      permanezca sin cambios.
+    unit: USD por acción al 2027-12-31
+  priority: important
+  probability: 0.5
+  rationale: El precio de referencia proporcionado, 126,35 USD, está por debajo del
+    promedio de consenso indicado de 136,27 USD. La diferencia implica un potencial
+    de apreciación aproximado de 7,9% desde ese precio, pero el consenso puede cambiar
+    y no garantiza que el mercado cierre la brecha.
+  review_trigger: Dejar de creerla si la cotización permanece por debajo de 126,35
+    USD durante 20 sesiones consecutivas y, en ese mismo periodo, las estimaciones
+    de consenso disponibles para los siguientes doce meses se reducen al menos 10%
+    frente al nivel de referencia de 136,27 USD.
+  secondary_hypotheses:
+  - H1-OPP-MB-FMX
+  - H2-OPP-MB-FMX
+  - H3-OPP-MB-FMX
+  statement: La cotización de FMX alcanzará o superará el promedio de consenso de
+    136,27 USD por acción dentro de los próximos doce meses, siempre que sus resultados
+    no contradigan las hipótesis operativas y financieras.
   status: ACTIVE
   ticker: FMX
   version: 1
