@@ -1,20 +1,21 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: La producción atribuible de oro de 2027 resulta inferior al 95% de
-      la de 2026.
+  - condition: La producción anual de oro atribuible queda por debajo del 95% del
+      punto medio de la guía de 2027.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La empresa informa que una interrupción operativa, un problema de seguridad
-      o una demora de proyecto redujo materialmente la producción anual.
+  - condition: La empresa reduce durante 2027 su guía de producción en más de un 5%
+      respecto de la guía inicial.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La producción atribuible de oro de 2027 resulta inferior al 95% de la de 2026.
-  - La empresa informa que una interrupción operativa, un problema de seguridad o
-    una demora de proyecto redujo materialmente la producción anual.
+  - La producción anual de oro atribuible queda por debajo del 95% del punto medio
+    de la guía de 2027.
+  - La empresa reduce durante 2027 su guía de producción en más de un 5% respecto
+    de la guía inicial.
   horizon: medio
   id: H1-OPP-20261023-009
   opportunity_id: OPP-20261023-009
@@ -22,44 +23,46 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-03-31'
-    expected: 95.0
+    expected: 100.0
     met: null
-    metric: Producción atribuible de oro de 2027 como porcentaje de la de 2026
-    prediction: La producción atribuible de oro de 2027 será al menos el 95% de la
-      producción atribuible de oro de 2026, según los resultados anuales publicados
-      por la empresa.
-    unit: '%'
+    metric: Producción de oro atribuible de 2027 como porcentaje del punto medio de
+      la guía inicial
+    prediction: En el ejercicio 2027, la producción de oro atribuible reportada quedará
+      entre el 95% y el 105% del punto medio de la guía anual de producción que la
+      empresa publique para 2027.
+    unit: porcentaje
   priority: critical
   probability: 0.5
-  rationale: Una cartera de operaciones en varias jurisdicciones podría amortiguar
-    interrupciones localizadas y sostener la producción agregada. Es una hipótesis
-    que debe contrastarse con los resultados y la guía publicados; el contexto disponible
-    no confirma niveles actuales de producción ni riesgos específicos por mina.
-  review_trigger: Dejar de creerla si los resultados anuales de 2027 muestran una
-    producción inferior al umbral del 95%, o si antes la empresa reduce su guía de
-    producción anual por una causa operativa material.
+  rationale: La diversificación de minas puede amortiguar interrupciones puntuales
+    y sostener la producción agregada. Sin datos operativos recientes aportados, esta
+    es una hipótesis de trabajo, no una conclusión confirmada.
+  review_trigger: Dejar de creerla si la empresa recorta la guía de 2027 en más de
+    un 5% o si los resultados anuales publicados antes del 2028-03-31 muestran producción
+    inferior al 95% del punto medio de la guía inicial.
   secondary_hypotheses: []
-  statement: La cartera operativa de AEM mantendrá una producción de oro relativamente
-    estable durante 2027, pese a variaciones normales entre minas.
+  statement: Agnico Eagle mantendrá una producción anual de oro cercana a su plan
+    comunicado, lo que indicaría que la cartera minera puede sostener el volumen sin
+    depender de una sola operación.
   status: ACTIVE
   ticker: AEM
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El margen medio anual por onza de 2027 aumenta menos del 10% frente
-      a 2026.
+  - condition: La métrica definida arroja un valor igual o inferior a USD 0 para 2027.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El AISC por onza de 2027 crece tanto o más que el precio realizado
-      por onza y no se compensa con una mejora de mezcla o productividad.
+  - condition: La empresa comunica una reducción de la guía de inversiones de capital
+      acompañada de una revisión a la baja de la producción que impida sostener la
+      hipótesis de generación de caja.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen medio anual por onza de 2027 aumenta menos del 10% frente a 2026.
-  - El AISC por onza de 2027 crece tanto o más que el precio realizado por onza y
-    no se compensa con una mejora de mezcla o productividad.
+  - La métrica definida arroja un valor igual o inferior a USD 0 para 2027.
+  - La empresa comunica una reducción de la guía de inversiones de capital acompañada
+    de una revisión a la baja de la producción que impida sostener la hipótesis de
+    generación de caja.
   horizon: medio
   id: H2-OPP-20261023-009
   opportunity_id: OPP-20261023-009
@@ -67,47 +70,45 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-03-31'
-    expected: 10.0
+    expected: 1.0
     met: null
-    metric: Variación del margen anual medio por onza frente a 2026
-    prediction: El margen medio anual por onza —precio realizado del oro menos AISC
-      por onza— aumentará al menos un 10% en 2027 frente a 2026, calculado con cifras
-      anuales comparables informadas por AEM.
-    unit: '%'
+    metric: Flujo de caja libre de 2027
+    prediction: El flujo de caja libre de 2027, calculado como flujo de caja de actividades
+      operativas menos adiciones a propiedades, planta y equipo, será superior a USD
+      0.
+    unit: USD millones, como umbral mínimo superior a cero
   priority: critical
   probability: 0.5
-  rationale: Si los precios realizados del oro sostienen el ingreso por onza y la
-    inflación de costos, las leyes, la mezcla de producción y otros costos no absorben
-    ese beneficio, el margen por onza podría ampliarse. El contexto no proporciona
-    precios, AISC ni pronósticos verificables, por lo que esta es una predicción condicional,
-    no una afirmación sobre las cifras actuales.
-  review_trigger: Dejar de creerla cuando los resultados anuales de 2027 publiquen
-    cifras comparables que muestren un aumento del margen inferior al 10%, o antes
-    si la empresa revisa su guía de costos de forma incompatible con esa mejora.
+  rationale: Una producción sostenida puede convertirse en caja si los costos operativos,
+    el capital de sostenimiento y el capital de crecimiento no absorben la mayor parte
+    de los ingresos. El precio realizado del oro y el calendario de inversiones pueden
+    alterar el resultado.
+  review_trigger: Dejar de creerla cuando los resultados anuales de 2027, publicados
+    a más tardar el 2028-03-31, muestren flujo de caja libre igual o inferior a USD
+    0.
   secondary_hypotheses:
   - H1-OPP-20261023-009
-  statement: AEM aumentará en 2027 el margen por onza entre el precio realizado del
-    oro y el costo sostenido total (AISC), comparado con 2026.
+  statement: La disciplina de costos y capital permitirá que AEM genere flujo de caja
+    libre anual positivo en 2027.
   status: ACTIVE
   ticker: AEM
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La deuda neta al cierre de 2027 supera en más del 10% la deuda neta
-      al cierre de 2026.
+  - condition: El AISC promedio de 2027 supera en más de un 5% el punto medio de la
+      guía inicial.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La empresa informa que financió inversiones o distribuciones mediante
-      un aumento material de deuda neta, sin una causa excepcional claramente identificada.
+  - condition: La empresa eleva durante 2027 su guía de AISC en más de un 5% respecto
+      de la guía inicial.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La deuda neta al cierre de 2027 supera en más del 10% la deuda neta al cierre
-    de 2026.
-  - La empresa informa que financió inversiones o distribuciones mediante un aumento
-    material de deuda neta, sin una causa excepcional claramente identificada.
+  - El AISC promedio de 2027 supera en más de un 5% el punto medio de la guía inicial.
+  - La empresa eleva durante 2027 su guía de AISC en más de un 5% respecto de la guía
+    inicial.
   horizon: medio
   id: H3-OPP-20261023-009
   opportunity_id: OPP-20261023-009
@@ -115,77 +116,71 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-03-31'
-    expected: 10.0
+    expected: 105.0
     met: null
-    metric: Aumento máximo de deuda neta al cierre de 2027 frente al cierre de 2026
-    prediction: Al cierre de 2027, la deuda neta no será superior a la del cierre
-      de 2026 en más de un 10%, según los estados financieros anuales; si la empresa
-      informa caja neta, se tratará como deuda neta negativa para esta comparación.
-    unit: '%'
+    metric: AISC promedio de 2027 respecto del punto medio de la guía inicial
+    prediction: El costo total de sostenimiento (AISC) promedio de 2027, en dólares
+      estadounidenses por onza, no excederá en más de un 5% el punto medio de la guía
+      inicial de AISC para 2027.
+    unit: porcentaje máximo
   priority: important
   probability: 0.5
-  rationale: Una producción estable y un margen por onza mayor podrían sostener la
-    caja disponible después de costos operativos e impuestos. Sin datos actuales de
-    flujo de caja, capex, dividendos o deuda, la hipótesis pone a prueba si la generación
-    de caja alcanza para las necesidades de capital y las distribuciones.
-  review_trigger: Dejar de creerla si los estados financieros de 2027 muestran un
-    aumento de deuda neta superior al 10% frente al cierre de 2026.
+  rationale: La inflación de insumos, las condiciones laborales, la ley del mineral
+    y las necesidades de desarrollo pueden elevar el costo por onza. La guía corporativa
+    ofrece un punto de comparación verificable, aunque no se ha proporcionado una
+    estimación independiente.
+  review_trigger: Dejar de creerla si la guía de AISC aumenta más de un 5% respecto
+    de su punto medio inicial o si los resultados anuales de 2027 exceden ese umbral.
   secondary_hypotheses:
   - H1-OPP-20261023-009
-  - H2-OPP-20261023-009
-  statement: La generación de caja operativa de AEM permitirá financiar inversiones
-    y distribuir capital sin que la deuda neta aumente de forma material en 2027.
+  statement: La inflación de costos no impedirá que AEM mantenga el costo total de
+    sostenimiento del oro dentro de un margen acotado respecto de su propia guía de
+    2027.
   status: ACTIVE
   ticker: AEM
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total de AEM menos el rendimiento del oro es inferior
-      a 5 puntos porcentuales en el intervalo definido.
+  - condition: El precio de cierre ajustado por desdoblamientos no supera USD 190
+      en ninguna sesión del periodo indicado.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: AEM presenta rendimiento total negativo mientras el oro registra rendimiento
-      positivo en ese intervalo.
+  - condition: Al 2027-12-31, el precio de cierre es inferior o igual a USD 166,35.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total de AEM menos el rendimiento del oro es inferior a 5 puntos
-    porcentuales en el intervalo definido.
-  - AEM presenta rendimiento total negativo mientras el oro registra rendimiento positivo
-    en ese intervalo.
+  - El precio de cierre ajustado por desdoblamientos no supera USD 190 en ninguna
+    sesión del periodo indicado.
+  - Al 2027-12-31, el precio de cierre es inferior o igual a USD 166,35.
   horizon: medio
   id: H4-OPP-20261023-009
   opportunity_id: OPP-20261023-009
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
-    expected: 5.0
+    deadline: '2027-12-31'
+    expected: 190.0
     met: null
-    metric: Rendimiento total de AEM menos rendimiento del oro en 12 meses
-    prediction: Entre el cierre del 2026-12-02 y el cierre del 2027-12-02, el rendimiento
-      total de AEM, incluidos dividendos reinvertidos, superará en al menos 5 puntos
-      porcentuales el rendimiento del oro en dólares estadounidenses durante el mismo
-      intervalo.
-    unit: puntos porcentuales
-  priority: important
+    metric: Precio de cierre máximo observado durante 2027
+    prediction: El precio de cierre de AEM en la bolsa de Nueva York será superior
+      a USD 190 por acción en al menos una sesión entre el 2027-01-01 y el 2027-12-31.
+    unit: USD por acción; superar
+  priority: informational
   probability: 0.5
-  rationale: Si la cartera operativa sostiene la producción y la mejora de márgenes
-    genera caja, el mercado podría reconocer valor adicional a la exposición al oro.
-    La tesis es falsable mediante rendimientos observados, pero no presupone que la
-    cotización actual esté infravalorada ni que el precio del oro vaya a subir.
-  review_trigger: Dejar de creerla al cierre del 2027-12-02 si la diferencia de rendimientos
-    es inferior a 5 puntos porcentuales; antes, si una reducción material de guía
-    o un deterioro operativo invalida el mecanismo de resiliencia planteado.
+  rationale: La diferencia entre la cotización de USD 166,35 y el consenso citado
+    deja espacio para una revalorización si los resultados operativos y financieros
+    respaldan las expectativas. El consenso no es una valoración independiente y el
+    precio del oro, los múltiplos del sector y el riesgo de ejecución pueden impedirla.
+  review_trigger: Dejar de creerla el 2027-12-31 si el precio de cierre no ha superado
+    USD 190 durante el periodo, o antes si la empresa reduce materialmente su guía
+    de producción o de caja para 2027.
   secondary_hypotheses:
   - H1-OPP-20261023-009
   - H2-OPP-20261023-009
-  - H3-OPP-20261023-009
-  statement: La acción de AEM obtendrá un rendimiento total superior al del oro durante
-    los 12 meses posteriores a la fecha de corte, si la resiliencia operativa y la
-    conversión de márgenes en caja se reflejan en la valoración de mercado.
+  statement: La cotización de AEM superará USD 190 por acción antes de finalizar 2027,
+    reduciendo parte del descuento frente al consenso de USD 208,37 citado en el contexto.
   status: ACTIVE
   ticker: AEM
   version: 1

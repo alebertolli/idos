@@ -1,0 +1,28 @@
+confidence: LOW
+engine: ResearchWorker
+findings:
+- 'Classification: RESEARCH_REQUIRED'
+- 'Market error: No se puede validar un error de valoración con la evidencia disponible;
+  los objetivos de analistas son anclas observadas, no una valoración intrínseca propia.'
+- 'Thesis: Aegon ofrece productos de seguros, jubilación e inversión en varios mercados.
+  La evidencia financiera disponible muestra beneficio neto TTM positivo y FCF reportado
+  positivo, pero no basta para verifi'
+generated_at: '2026-12-31T16:16:26.569768-03:00'
+id: ass-a4965ebf
+recommendation: REVIEW
+risks:
+- detalle: Los datos disponibles mezclan valores TTM y años fiscales; no permiten
+    validar una tasa de crecimiento de ingresos a tres años con períodos comparables.
+  riesgo: Calidad y comparabilidad de resultados
+- detalle: Se reportan deuda y caja/inversiones, pero EBITDA figura como n/a; no puede
+    calcularse net_debt_ebitda con la definición configurada.
+  riesgo: Lectura de apalancamiento incompleta
+- detalle: Sólo hay una observación de acciones en circulación, insuficiente para
+    evaluar dilución interanual o CAGR a tres años.
+  riesgo: Métricas de capital incompletas
+- detalle: El paquete no aporta datos de participación, penetración, márgenes por
+    segmento, persistencia de clientes ni evidencia de barreras competitivas o erosión.
+  riesgo: Modelo de negocio y ventaja competitiva
+score: 48
+status: COMPLETED
+version: '3.0'

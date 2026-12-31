@@ -1,80 +1,107 @@
 calidad_evidencia:
-  hechos_verificados: 12
-  inferencias_llm: 5
-  preguntas_abiertas: 3
+  hechos_verificados: []
+  inferencias_llm:
+  - La información disponible no permite concluir que el crecimiento o el FCF sean
+    sostenibles.
+  - Los extremos del consenso sirven como anclas comparables observadas, pero no prueban
+    infravaloración ni sobrevaloración.
+  - Precio de USD 8.725 observado el 2026-12-01 en yfinance.
+  - El resumen financiero reporta objetivos de analistas de USD 9.00–10.60 y media/mediana
+    de USD 9.80 al 2026-12-31.
+  - Stockanalysis reporta FCF de 1,741.0 y beneficio neto de 936.0 para el TTM terminado
+    el 2026-06-30; la unidad monetaria y escala no quedan especificadas de forma común
+    en los campos.
+  preguntas_abiertas:
+  - ¿Cuál es la composición por segmento de ingresos, beneficios, FCF y capital empleado?
+  - ¿Qué retornos obtiene Aegon sobre capital y qué oportunidades de reinversión respaldan
+    su crecimiento?
+  - ¿Cómo se reconcilian las unidades y períodos reportados de caja, FCF, beneficio
+    y deuda?
 catalizadores_previos: &id001
 - descripcion: ''
-  generated_at: '2026-11-22T07:50:32.551817-03:00'
+  generated_at: '2026-12-03T10:11:07.471776-03:00'
   horizonte: ''
   impacto: ''
   nivel_confianza: ''
   opp_id: OPP-MB-AEG
   probabilidad_anterior: null
 - descripcion: ''
-  generated_at: '2026-11-22T07:50:32.551817-03:00'
+  generated_at: '2026-12-03T10:11:07.471776-03:00'
   horizonte: ''
   impacto: ''
   nivel_confianza: ''
   opp_id: OPP-MB-AEG
   probabilidad_anterior: null
 - descripcion: ''
-  generated_at: '2026-11-22T07:50:32.551817-03:00'
+  generated_at: '2026-12-03T10:11:07.471776-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-AEG
+  probabilidad_anterior: null
+- descripcion: ''
+  generated_at: '2026-12-03T10:11:07.471776-03:00'
   horizonte: ''
   impacto: ''
   nivel_confianza: ''
   opp_id: OPP-MB-AEG
   probabilidad_anterior: null
 clasificacion_oportunidad:
-  categoria: Neutral
-  justificacion: La empresa muestra generación de flujo de caja libre positivo y margen
-    bruto sólido, pero enfrenta cobertura de intereses nula y alto endeudamiento,
-    lo que genera incertidumbre sobre su capacidad de crecimiento sostenible.
+  categoria: RESEARCH_REQUIRED
+  justificacion: El paquete muestra confirmación de mercado, pero la evidencia disponible
+    no permite validar varios ratios clave ni establecer una valoración intrínseca.
 comparativa_catalizadores: []
 dominio_business_quality:
-  analisis: AEG genera ingresos estables y mantiene un margen bruto sólido, pero su
-    rentabilidad operativa es limitada y la estructura de capital es débil.
-  rating: Medium
+  analisis: El modelo incluye seguros, rentas vitalicias, planes de jubilación, fondos
+    y productos vinculados a unidades, comercializados bajo Transamerica y World Financial
+    Group (resumen financiero, análisis al 2026-12-31). No hay evidencia suficiente
+    en el paquete para evaluar moat, retornos sobre capital, reinversión o penetración
+    de mercado.
+  rating: No concluyente
 dominio_catalizadores:
-- catalizador: Mejora de la cobertura de intereses mediante reducción de deuda
-  potencial: Alto
-- catalizador: Incremento sostenido del margen bruto
-  potencial: Medio
-- catalizador: Expansión de productos de seguros en EE.UU. bajo la marca Transamerica
-  potencial: Medio
-- catalizador: Revaluación positiva de analistas tras resultados de FY 2026
-  potencial: Alto
+- catalizador: Resultados financieros comparables
+  detalle: Nuevas observaciones con períodos homogéneos permitirían comprobar si ingresos,
+    FCF y beneficio sostienen la mejora observada en el TTM terminado el 2026-06-30.
+- catalizador: Mayor transparencia de balance
+  detalle: La publicación de EBITDA y de datos financieros con unidades y perímetros
+    claros permitiría evaluar apalancamiento y cobertura de obligaciones.
+- catalizador: Ejecución de asignación de capital
+  detalle: Información sobre dividendos, recompras, inversión y evolución de acciones
+    sería necesaria para valorar reinversión y retornos para accionistas; el paquete
+    no incluye esos datos.
 dominio_esg_supply_chain: {}
 dominio_financial_health: {}
 dominio_growth: {}
 dominio_management: {}
 dominio_riesgos:
-- impacto: Bajo
-  riesgo: Cobertura de intereses insuficiente
-- impacto: Alto
-  riesgo: Posición de efectivo neto negativa
-- impacto: Medio
-  riesgo: Crecimiento de ingresos negativo (CAGR -3.35%)
-- impacto: Medio
-  riesgo: Alta volatilidad de precio (20.58% 90d)
+- detalle: Los datos disponibles mezclan valores TTM y años fiscales; no permiten
+    validar una tasa de crecimiento de ingresos a tres años con períodos comparables.
+  riesgo: Calidad y comparabilidad de resultados
+- detalle: Se reportan deuda y caja/inversiones, pero EBITDA figura como n/a; no puede
+    calcularse net_debt_ebitda con la definición configurada.
+  riesgo: Lectura de apalancamiento incompleta
+- detalle: Sólo hay una observación de acciones en circulación, insuficiente para
+    evaluar dilución interanual o CAGR a tres años.
+  riesgo: Métricas de capital incompletas
+- detalle: El paquete no aporta datos de participación, penetración, márgenes por
+    segmento, persistencia de clientes ni evidencia de barreras competitivas o erosión.
+  riesgo: Modelo de negocio y ventaja competitiva
 error_mercado:
-  catalizador_cambio: Una mejora en la cobertura de intereses o una reducción significativa
-    de la deuda podría cerrar la brecha entre el precio actual y los objetivos de
-    los analistas.
-  conclusion_error_valoracion: El precio actual (8.73 USD) está por debajo del rango
-    de consenso, lo que sugiere que el mercado subestima los riesgos crediticios y
-    operacionales.
-  consenso_actual:
-    currency: USD
-    high: 10.6
-    low: 9.15
-    mean: 9.88
-  hipotesis_contraria: El mercado podría estar sobrevalorando la capacidad de AEG
-    para mejorar su rentabilidad dada la cobertura de intereses cero y el net cash
-    negativo.
-  razonamiento: Los analistas incorporan expectativas de recuperación de ingresos
-    y margen, mientras que el mercado parece penalizar la debilidad de la cobertura
-    de intereses y la posición de efectivo neto negativo.
-generated_at: '2026-12-03T10:11:07.471776-03:00'
+  catalizador_cambio: La publicación de resultados comparables y datos de capital,
+    deuda, caja y acciones podría confirmar o cuestionar la mejora reciente observada
+    en algunos indicadores.
+  conclusion_error_valoracion: No se puede validar un error de valoración con la evidencia
+    disponible; los objetivos de analistas son anclas observadas, no una valoración
+    intrínseca propia.
+  consenso_actual: La cotización observada fue USD 8.725 el 2026-12-01; el consenso
+    de precio objetivo observado fue USD 9.80, con rango USD 9.00–10.60, el 2026-12-31.
+  hipotesis_contraria: El consenso podría no reflejar adecuadamente la evolución de
+    caja, beneficios y deuda; el paquete no aporta una explicación de analistas ni
+    un modelo de valoración contrastable.
+  razonamiento: El precio de mercado y el rango de objetivos están expresados en USD,
+    pero faltan supuestos de negocio verificables que expliquen la valoración del
+    consenso.
+generated_at: '2026-12-31T16:15:09.858277-03:00'
 integridad_tesis: {}
 opinion_valoracion: ''
 opp_id: OPP-MB-AEG
@@ -90,7 +117,7 @@ prompt_inputs:
   insider_ownership: 0
   name: Aegon Ltd.
   operating_margin: 4.31
-  pe_ratio: 13.1
+  pe_ratio: 13.12
   products: ''
   revenue: 13340000000.0
   revenue_growth: -4.21
@@ -98,62 +125,79 @@ prompt_inputs:
   sector: Financial Services
   ticker: AEG
 ratios_investigados:
-- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
-    a sus inputs de evidencia.
+- formula: (revenue_t / revenue_t-3)^(1/3) - 1
+  inputs:
+    revenue_history: FY 2023 y TTM disponibles, pero no hay un período TTM comparable
+      tres años antes.
+  limitations: La serie disponible mezcla FY 2023 con TTM terminado el 2026-06-30
+    y no contiene ingresos de un TTM terminado tres años antes; no se puede calcular
+    CAGR comparable.
   metric: revenue_cagr_3y_pct
   period_end: '2026-06-30'
   sources:
-  - name: stockanalysis
+  - name: stockanalysis.com
     url: https://stockanalysis.com/stocks/aeg/financials/
   status: unavailable
   unit: percent
   value: null
-- formula: null
+- formula: (FCF_t / FCF_t-1) - 1
   inputs:
-    fcf_growth_history: TTM
-  limitations: null
+    fcf_history: TTM 1,741.0; FY 2025 393.0; períodos reportados no comparables para
+      esta definición.
+  limitations: La serie incluye un FCF TTM positivo y FCF de FY 2025 positivo, pero
+    son períodos de distinta duración; no se proporciona un FCF del TTM comparable
+    anterior para aplicar la fórmula configurada.
   metric: fcf_growth_pct
   period_end: '2026-06-30'
   sources:
-  - name: stockanalysis
-    url: https://stockanalysis.com/stocks/aeg/financials/
-  status: reported
-  unit: percent
-  value: 343.0
-- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
-    a sus inputs de evidencia.
-  metric: fcf_conversion_pct
-  period_end: '2026-06-30'
-  sources:
-  - name: stockanalysis
-    url: https://stockanalysis.com/stocks/aeg/financials/
-  - name: stockanalysis
+  - name: stockanalysis.com
     url: https://stockanalysis.com/stocks/aeg/financials/
   status: unavailable
   unit: percent
   value: null
-- formula: (total_debt - cash_and_investments) / EBITDA
+- formula: FCF / net_income * 100
   inputs:
-    EBITDA: EBITDA_TTM
-    cash_and_investments: cash_and_investments_TTM
-    total_debt: total_debt_TTM
-  limitations: EBITDA no está disponible (valor "n/a").
+    fcf: 1,741,000,000; TTM terminado el 2026-06-30.
+    net_income_history: 936.0; TTM terminado el 2026-06-30.
+  limitations: Aunque ambos campos indican TTM, FCF se reporta como provider_financial_currency
+    y net_income como source_reported_amount sin escala o moneda comunes verificables;
+    el cálculo podría mezclar unidades.
+  metric: fcf_conversion_pct
+  period_end: '2026-06-30'
+  sources:
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/aeg/financials/
+  status: unavailable
+  unit: percent
+  value: null
+- formula: (total_debt - cash_and_equivalents) / EBITDA; equivalente a -net_cash /
+    EBITDA si net_cash = cash - debt
+  inputs:
+    cash_and_investments_history: 3,515.0; Current, período terminado el 2026-06-30.
+    ebitda: n/a; TTM terminado el 2026-06-30.
+    total_debt_history: 3,835.0; Current, período terminado el 2026-06-30.
+  limitations: EBITDA figura como n/a; además, las unidades de deuda y caja/inversiones
+    son importes reportados sin escala o moneda especificadas en los campos.
   metric: net_debt_ebitda
   period_end: '2026-06-30'
   sources:
-  - name: stockanalysis
+  - name: stockanalysis.com
     url: https://stockanalysis.com/stocks/aeg/financials/
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/AEG/statistics/
   status: unavailable
   unit: x
   value: null
 - formula: (diluted_shares_t / diluted_shares_t-1) - 1
   inputs:
-    diluted_shares_t: diluted_shares_current
-    diluted_shares_t-1: diluted_shares_prior
-  limitations: No se dispone de datos de acciones diluidas históricas.
+    shares_outstanding: 1,480,000,000; TTM terminado el 2026-06-30.
+  limitations: Sólo hay una observación de acciones en circulación; falta una observación
+    comparable del período anterior y no se proporciona historial de acciones diluidas.
   metric: dilution_yoy_pct
   period_end: '2026-06-30'
-  sources: []
+  sources:
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/AEG/statistics/
   status: unavailable
   unit: percent
   value: null
@@ -188,7 +232,7 @@ ratios_investigados:
   unit: percent
   value: null
 research_input_snapshot:
-  analysis_as_of_date: '2026-12-03'
+  analysis_as_of_date: '2026-12-31'
   business_model: Aegon Ltd. provides insurance services in the Americas, the Netherlands,
     the United Kingdom, and internationally. It offers retirement plans, mutual funds,
     and unit-linked products; and annuities, life, and health insurance. The company
@@ -205,318 +249,347 @@ research_input_snapshot:
   existing_wiki: '## 1. Visión General de la Compañía
 
 
-    Aegon Ltd. (AEG) ofrece seguros y productos de ahorro e inversión de largo plazo,
-    con exposición a necesidades de protección y jubilación. Entre los productos identificados
-    están los planes de jubilación y los fondos mutuos. Sus marcas incluyen Transamerica
-    y World [DDD; sin fecha específica en el material proporcionado].
+    Aegon Ltd. (AEG) es una compañía de seguros y servicios financieros enfocada en
+    protección y ahorro para la jubilación. Ofrece seguros de vida y salud, rentas
+    vitalicias y soluciones de ahorro e inversión. Sus mercados mencionados en la
+    investigación incluyen América, Países Bajos, Reino Unido y otros mercados.
 
 
-    El modelo consiste en diseñar y suscribir pólizas y productos de ahorro, distribuirlos
-    mediante canales propios, asesores e intermediarios, y administrar las obligaciones
-    e inversiones asociadas. La información disponible no especifica de forma suficiente
-    el desglose geográfico actual ni la contribución de cada país o segmento.
+    Su modelo combina la suscripción y administración de pólizas con comisiones y
+    tarifas por administrar activos y planes de retiro. Entre sus marcas y canales
+    de distribución figuran Transamerica y World Financial Group. Compite en una industria
+    madura y regulada junto con aseguradoras, gestores de activos y proveedores de
+    planes de jubilación; entre las compañías relacionadas del sector figuran [[AIG]],
+    [[ING]] y [[NMR]].
 
 
-    Opera en la industria de seguros, ahorro e inversión para la jubilación, un sector
-    maduro y regulado. Entre las compañías relacionadas por sector o exposición financiera
-    se encuentran [[AIG]], [[ING]] y [[HSBC]].
+    **Alcance de la evidencia:** esta entrada resume los datos incluidos en los análisis
+    recibidos. No se aportaron documentos corporativos ni estados financieros primarios
+    para verificarlos de forma independiente.
 
 
     ## 2. Modelo de Negocio y Posición Competitiva
 
 
-    **Fuentes de ingresos y actividad.** Aegon obtiene ingresos de primas, comisiones
-    y actividades vinculadas con productos de ahorro e inversión. El peso de cada
-    fuente, así como su evolución por segmento, no está cuantificado en la evidencia
-    disponible. Los movimientos de cartera, las divisas y otros factores podrían afectar
-    los ingresos reportados, pero su contribución no está desglosada.
+    ### Drivers de ingresos
 
 
-    **Posición competitiva.** La marca, la escala de distribución, la base de clientes
-    y las relaciones de largo plazo pueden favorecer la retención y la distribución
-    de productos. La evaluación AOIF caracteriza el moat como **estrecho** y la posición
-    competitiva como **retadora**; estas son valoraciones analíticas, no métricas
-    observadas directamente. La competencia se da en precio, prestaciones, distribución
-    y rendimiento de inversión.
+    - Primas y renovaciones de pólizas.
+
+    - Comisiones y tarifas por administración de activos y planes de retiro.
 
 
-    La industria también está expuesta al envejecimiento de la población y a la demanda
-    de soluciones de jubilación, aunque la información recibida no permite cuantificar
-    la oportunidad de mercado para Aegon ni su participación en ella. La calidad del
-    negocio fue calificada como **no concluyente** en DDD.
+    ### Posición competitiva y moat
+
+
+    La investigación identifica como posibles ventajas la escala, las marcas Transamerica
+    y World Financial Group, las relaciones de distribución y la experiencia en administrar
+    pólizas y planes. Estas características podrían favorecer la retención y crear
+    costes de cambio, pero el análisis clasifica el moat como **estrecho** y la posición
+    competitiva como **retador**.
+
+
+    La industria está expuesta a la competencia por precios y costes de distribución.
+    También depende de los tipos de interés, los mercados financieros, la siniestralidad
+    y la evolución de las obligaciones de seguros. Por actividad y riesgos, presenta
+    puntos de comparación con [[AIG]] y [[NMR]]; la exposición a servicios financieros
+    y productos de ahorro también la relaciona con [[ING]].
 
 
     ## 3. Perfil Financiero
 
 
-    Las cifras siguientes proceden de las referencias incluidas en los análisis. Cuando
-    no se especifica unidad, período comparativo o definición, se señala explícitamente.
+    | Métrica | Valor informado | Interpretación y limitaciones |
 
+    |---|---:|---|
 
-    | Métrica | Valor o tendencia | Período / referencia | Observación |
+    | Crecimiento de ingresos | -4,21 % | Cifra del análisis AOIF; no se especifica
+    el período en el material recibido. |
 
-    |---|---:|---|---|
+    | Margen operativo | 4,31 % | Moderado según AOIF; período no especificado. |
 
-    | Ingresos reportados | 14.287 en FY 2022; 12.193 en FY 2025 | StockAnalysis,
-    financials | La serie muestra descenso. La unidad no está indicada en el material.
+    | ROIC | 3,59 % | Informado por AOIF; su interpretación puede ser limitada para
+    una aseguradora. |
+
+    | Margen bruto | 45,7 % | Informado por DDD. La métrica requiere cautela al aplicarse
+    a una aseguradora. |
+
+    | Crecimiento del FCF | 343 % interanual, TTM | Reportado por DDD con referencia
+    a StockAnalysis; el material no detalla la base ni la composición del cálculo.
     |
 
-    | Crecimiento de ingresos | −4,21 % | AOIF; período no especificado | No se proporciona
-    una serie comparable que permita verificar el cálculo. |
+    | Cobertura de intereses | 0 | Indicador señalado por DDD como inferior al umbral
+    de 2,0. No debe interpretarse por sí solo como una descripción completa de la
+    solvencia regulatoria de una aseguradora. |
 
-    | Margen operativo | 4,31 % | AOIF; período no especificado | Definición y período
-    de cálculo no detallados. |
+    | PER | 13,1 | Valor informado por AOIF; no se adjuntó una fecha o fuente específica
+    para la métrica. |
 
-    | ROIC | 3,7 % | AOIF; período no especificado | Base de cálculo no detallada.
-    |
+    | EV/EBITDA | 0 | Informado por AOIF, pero considerado poco informativo o no aplicable
+    para el análisis de una aseguradora. |
 
-    | FCF | Variabilidad amplia entre FY 2022 y FY 2025 | StockAnalysis, financials
-    | La información no explica los factores operativos o de cartera que impulsaron
-    los cambios. |
+    | Rendimiento de FCF | 0 | Informado por AOIF; el análisis advierte que puede
+    no ser una métrica adecuada para esta actividad. |
 
-    | Variación de FCF reportada | +343 % | TTM al 2026-06-30; StockAnalysis, según
-    DDD | No se especifican la base de cálculo ni el período comparativo; no debe
-    interpretarse como crecimiento recurrente confirmado. |
-
-    | Deuda y caja | Se reporta una reducción de deuda | Período y cifras no especificados
-    en DDD | No se aportan importes comparables de deuda total y caja. |
-
-    | Current ratio | 1,16 | 2026-06-30; StockAnalysis | No cruza el umbral de alerta
-    configurado en 0,5; su relevancia debe evaluarse considerando la naturaleza aseguradora
-    del negocio. |
-
-    | Interest coverage | 0 | 2026-06-30; StockAnalysis | El proveedor reporta este
-    valor; DDD advierte que se deben verificar la definición y el dato fuente antes
-    de interpretarlo. |
-
-    | PER | 11,96 | AOIF; fecha no especificada | Referencia relativa, insuficiente
-    por sí sola para estimar valor intrínseco. |
+    | CAGR de ingresos a 3 años | No disponible | DDD descartó el cálculo por falta
+    de referencias explícitas a los inputs de evidencia. |
 
 
-    **Estructura de capital y conversión de caja.** La reducción de deuda reportada
-    podría apoyar la flexibilidad financiera, pero por sí sola no demuestra creación
-    de valor. AOIF indica que no hay cifras comparables de FCF y beneficio para calcular
-    la conversión; además, en una aseguradora, los flujos de caja pueden requerir
-    una interpretación específica del negocio.
+    **Fuentes financieras citadas en DDD:**
+
+
+    - [StockAnalysis — estados financieros de AEG](https://stockanalysis.com/stocks/aeg/financials/),
+    consultado en el contexto de ratios con fecha de período informada **30 de junio
+    de 2026**.
+
+    - [StockAnalysis — estadísticas de AEG](https://stockanalysis.com/stocks/AEG/statistics/),
+    fuente indicada para la cobertura de intereses de 0.
+
+
+    ### Tendencia y estructura de capital
+
+
+    AOIF caracteriza la tendencia financiera como **deteriorando**, con crecimiento
+    de ingresos negativo y rentabilidad operativa moderada. DDD señala flujo de caja
+    libre positivo y crecimiento interanual reportado, pero también una posición de
+    efectivo neto negativa y cobertura de intereses nula.
+
+
+    La combinación apunta a una posible tensión financiera, aunque los materiales
+    no incluyen cifras detalladas de deuda, efectivo, capital regulatorio, vencimientos
+    ni series históricas suficientes para evaluar su magnitud. En una aseguradora,
+    el FCF y los ratios corporativos convencionales pueden no reflejar por sí solos
+    la capacidad de pago ni la solvencia regulatoria.
 
 
     ## 4. Management y Gobierno Corporativo
 
 
-    La evaluación AOIF califica la calidad del management como **regular**, la asignación
-    de capital como **neutral** y el alineamiento de insiders como **débil**. No se
-    aportan nombres, historial detallado de decisiones de capital, porcentajes de
-    propiedad de insiders, estructura de remuneración ni composición del consejo de
-    administración.
+    La evaluación disponible califica la calidad del management como **regular**,
+    la asignación de capital como **neutral** y el alineamiento de insiders como **débil**.
+    Sin embargo, el propio análisis indica que no recibió información suficiente sobre:
 
 
-    Por tanto, estas calificaciones deben tratarse como evaluaciones preliminares
-    y no como conclusiones verificadas a partir de documentación de gobierno corporativo.
-    La agenda de investigación debe incluir la revisión de incentivos, participación
-    accionaria de directivos y supervisión del consejo.
+    - Resultados frente a objetivos declarados.
+
+    - Remuneración e incentivos ejecutivos.
+
+    - Participación accionaria de directivos.
+
+    - Decisiones recientes de asignación de capital.
+
+    - Composición, independencia y experiencia del consejo de administración.
+
+
+    Por tanto, estas calificaciones son preliminares y no permiten concluir de forma
+    independiente sobre la calidad del liderazgo o el gobierno corporativo.
 
 
     ## 5. Tesis de Inversión
 
 
-    La tesis de inversión por investigar es si Aegon puede sostener una mejora en
-    la generación de FCF y continuar reduciendo deuda mientras estabiliza sus ingresos
-    y mantiene retornos adecuados.
+    ### Caso alcista — condicionado
 
 
-    **Elementos potencialmente favorables:**
+    - **Generación de caja:** DDD informa FCF positivo y un crecimiento interanual
+    de FCF del 343 % en base TTM, aunque el dato requiere verificación y no se aporta
+    una serie que permita evaluar su sostenibilidad.
+
+    - **Margen bruto:** DDD informa un margen bruto del 45,7 %. Su utilidad analítica
+    para una aseguradora debe tomarse con cautela.
+
+    - **Marcas y distribución:** Transamerica, World Financial Group y las relaciones
+    de distribución podrían respaldar el alcance comercial y la administración de
+    pólizas y planes.
+
+    - **Potencial de mejora financiera:** una reducción de deuda o una mejora de la
+    cobertura de intereses podría reducir parte de la preocupación que, según DDD,
+    pesa sobre la valoración.
+
+    - **Referencia de consenso:** DDD informa un rango de objetivos de analistas de
+    **USD 9,15–10,60**, con media de **USD 9,88**, frente a un precio de **USD 8,73**
+    en los datos recibidos. El material no incluye fecha ni fuente primaria para el
+    precio o el consenso, por lo que la comparación no constituye una valoración independiente.
 
 
-    - Aegon participa en seguros, ahorro e inversión de largo plazo, incluidas soluciones
-    de jubilación. La marca, la base de clientes y las relaciones de largo plazo podrían
-    favorecer la retención y distribución de productos [DDD y AOIF; sin fecha específica].
-
-    - Se reportó una reducción de deuda, que podría apoyar la flexibilidad financiera;
-    faltan importes comparables para evaluar su magnitud y sostenibilidad [DDD; período
-    no especificado].
-
-    - El FCF TTM reportado aumentó un 343 % al 2026-06-30, pero no se especifican
-    la base de cálculo ni el período comparativo. Por ello, constituye una señal que
-    requiere confirmación, no evidencia suficiente de una mejora estructural [StockAnalysis,
-    financials, citado en DDD].
-
-    - El consenso de precio objetivo observado el 2026-11-22 fue de **USD 9,88** de
-    media y mediana, con un rango de **USD 9,15–10,60** [DDD]. Es una referencia de
-    consenso, no una estimación independiente de valor intrínseco.
-
-
-    No se valida actualmente un error de valoración: la evidencia disponible no incluye
-    una valoración intrínseca fundamentada. La evaluación general DDD fue **48**,
-    con la clasificación **“Investigación requerida; evidencia fundamental incompleta”**.
+    La tesis depende de que la generación de caja y la rentabilidad puedan sostenerse,
+    y de que la situación financiera no limite la capacidad de operar o invertir.
+    AOIF no pudo estimar un valor intrínseco independiente con los datos disponibles.
 
 
     ## 6. Riesgos y Contra-Tesis
 
 
-    **Caso bajista.** La mejora reciente del FCF podría deberse a factores no recurrentes
-    o a diferencias de período y definición. Al mismo tiempo, los ingresos reportados
-    cayeron de 14.287 en FY 2022 a 12.193 en FY 2025; la evidencia no identifica las
-    causas ni confirma que la tendencia se haya estabilizado [StockAnalysis, financials,
-    períodos FY 2022 y FY 2025].
+    ### Caso bajista
 
 
-    Riesgos identificados por AOIF:
+    El mercado podría estar descontando correctamente la debilidad financiera y operativa.
+    La combinación informada de ingresos en descenso, rentabilidad moderada, cobertura
+    de intereses de 0 y efectivo neto negativo puede limitar la capacidad de inversión
+    y aumentar la sensibilidad a condiciones adversas. DDD plantea como hipótesis
+    contraria que el consenso podría sobrevalorar la capacidad de AEG para recuperar
+    rentabilidad.
 
 
-    - **Mercado y macroeconomía:** caídas o volatilidad de los mercados podrían reducir
-    ingresos de inversión, comisiones y valor de activos bajo gestión. Impacto evaluado
-    como alto y probabilidad como media.
-
-    - **Riesgo financiero y actuarial:** desajustes entre activos y pasivos, cambios
-    en supuestos actuariales o mayor siniestralidad podrían presionar los resultados.
-    Impacto evaluado como alto y probabilidad como media.
-
-    - **Competencia:** la presión en precios, prestaciones, distribución y rendimiento
-    de inversión puede limitar márgenes y retención.
-
-    - **Tendencia financiera:** AOIF califica la calidad de la tendencia como **deteriorando**
-    y reporta crecimiento de ingresos de −4,21 %, aunque el período y la base comparativa
-    no están detallados.
-
-    - **Calidad de la evidencia financiera:** la variabilidad del FCF y la falta de
-    explicación sobre los cambios en ingresos reducen la confianza en extrapolar los
-    resultados recientes.
+    ### Riesgos principales
 
 
-    **Triggers de falsación de la tesis alcista:**
+    | Riesgo | Evaluación recibida | Implicación |
+
+    |---|---|---|
+
+    | Persistencia y evolución de primas, pólizas y activos administrados | Impacto
+    alto; probabilidad media (AOIF) | Menores renovaciones o activos administrados
+    podrían presionar ingresos y márgenes. |
+
+    | Mercados, tipos de interés y divisas | Impacto alto; probabilidad alta (AOIF)
+    | Pueden afectar activos, pasivos, resultados y solvencia. |
+
+    | Cobertura de intereses insuficiente | Indicador de 0 en StockAnalysis, según
+    DDD | Señal de riesgo financiero que requiere reconciliación con la estructura
+    propia de una aseguradora. |
+
+    | Posición de efectivo neto negativa | Impacto alto, según DDD | Puede reducir
+    flexibilidad financiera; no se aportan cifras de deuda y efectivo para cuantificarlo.
+    |
+
+    | Presión competitiva | Descrita en AOIF | Puede afectar precios y costes de distribución.
+    |
 
 
-    1. La generación de FCF TTM no se confirma en períodos posteriores con definiciones
-    y períodos comparables.
+    ### Triggers de falsación
 
-    2. Los ingresos siguen cayendo y no hay evidencia de estabilización por segmento.
 
-    3. No se confirma la continuidad de la reducción de deuda con datos posteriores
-    comparables.
+    La hipótesis de que existe una mejora potencial infravalorada perdería fuerza
+    si:
 
-    4. Los datos adicionales muestran que el aumento reportado del FCF provino principalmente
-    de factores no recurrentes.
+
+    - Se deteriora abruptamente el FCF.
+
+    - La deuda aumenta más de un 10 % anual.
+
+    - Los ingresos siguen cayendo y no hay mejora de márgenes o rentabilidad.
+
+
+    En sentido contrario, la preocupación sobre la estructura financiera podría moderarse
+    si se observa una mejora significativa de la cobertura de intereses o una reducción
+    sustancial de la deuda. Estas condiciones son criterios de seguimiento, no eventos
+    confirmados.
 
 
     ## 7. Catalizadores y Timeline
 
 
-    | Catalizador | Hito observable | Fecha esperada | Impacto potencial |
+    | Catalizador | Fecha esperada | Impacto potencial | Estado de evidencia |
 
     |---|---|---|---|
 
-    | Confirmación de la generación de FCF | Publicación de FCF para un período posterior,
-    con definición y período comparables | No especificada; siguiente actualización
-    financiera comparable | Podría respaldar la sostenibilidad de la mejora o falsar
-    la tesis si no se confirma. |
+    | Reducción de deuda y mejora de la cobertura de intereses | Sin fecha disponible
+    | Alto | Catalizador identificado por DDD; no se aportan fechas, objetivos corporativos
+    ni plan de reducción de deuda. |
 
-    | Continuidad de la reducción de deuda | Actualización de deuda total y caja para
-    un período financiero posterior | No especificada; siguiente actualización financiera
-    comparable | Aportaría evidencia sobre la evolución de la flexibilidad financiera.
+    | Incremento sostenido del margen bruto | Sin fecha disponible | Medio | Identificado
+    por DDD; la serie y las causas de la posible mejora no están documentadas. |
+
+    | Estabilización de ingresos y del FCF | Horizonte de escenario: 3 de diciembre
+    de 2027 | Condicionado | Escenario base de DDD con FCF manteniendo un crecimiento
+    del 343 % interanual; supuesto, no pronóstico verificado. |
+
+    | Evolución de primas, persistencia de pólizas y activos administrados | Seguimiento
+    continuo; sin evento fechado | Variable | Punto de monitoreo señalado por AOIF.
     |
 
-    | Estabilización de ingresos | Resultados posteriores comparables, idealmente
-    con desglose por segmento y explicación de los cambios | No especificada | Permitiría
-    evaluar si el descenso observado se estabiliza y qué factores lo explican. |
+    | Solvencia, capital regulatorio y sensibilidad a tipos, mercados y divisas |
+    Seguimiento continuo; sin evento fechado | Variable | Punto de monitoreo señalado
+    por AOIF. |
 
 
-    No se proporcionaron fechas de publicación previstas para estos hitos. El catalizador
-    señalado en DDD —una actualización comparable que confirme crecimiento de ingresos,
-    generación de FCF y reducción de deuda— es condicional y no debe tratarse como
-    evento confirmado.
+    DDD fecha su análisis de escenarios el **3 de diciembre de 2026** y fija un horizonte
+    al **3 de diciembre de 2027**. No se proporcionaron fechas concretas para anuncios
+    corporativos, resultados o cambios regulatorios.
 
 
     ## 8. Marco de Valoración
 
 
-    **Estado actual.** El valor intrínseco no es determinable con la información disponible.
-    El PER de 11,96 aportado por AOIF es una referencia relativa, pero no basta para
-    estimar valor. AOIF califica el margen de seguridad como **insuficiente**; no
-    se proporcionan supuestos, precio de entrada de referencia ni cálculo reproducible
-    de esa conclusión.
+    Para una aseguradora, AOIF advierte que EV/EBITDA y rendimiento de FCF pueden
+    ser poco informativos o no aplicables. El PER de 13,1 se aporta como referencia,
+    pero no basta para estimar valor intrínseco sin mayor detalle sobre beneficios
+    normalizados, capital, solvencia, obligaciones y generación de caja.
 
 
-    **Marco apropiado para profundizar:**
+    DDD presenta como referencia el precio de **USD 8,73** y un consenso de analistas
+    de **USD 9,15–10,60**, con media de **USD 9,88**. También incluye escenarios a
+    doce meses:
 
 
-    - Analizar el negocio por segmentos, distinguiendo seguros, rentas vitalicias
-    y actividades de ahorro e inversión.
-
-    - Evaluar resultados junto con las obligaciones actuariales, los activos que las
-    respaldan y la generación de capital, en lugar de depender únicamente de métricas
-    agregadas de FCF.
-
-    - Normalizar ingresos, beneficios y flujos de caja a través de varios períodos
-    comparables y separar efectos operativos, movimientos de cartera y divisas.
-
-    - Contrastar una valoración basada en beneficios o capital con escenarios de rentabilidad,
-    crecimiento, riesgo y generación de capital; documentar cada supuesto.
-
-
-    DDD presenta un escenario de referencia con horizonte al **2027-11-22** y fecha
-    de análisis **2026-11-22**:
-
-
-    | Escenario | Precio objetivo | Interpretación |
+    | Escenario | Precio objetivo | Supuestos o fundamento informado |
 
     |---|---:|---|
 
-    | Bajista | USD 9,15 | Extremo inferior del rango de consenso observado; no es
-    una valoración intrínseca propia. |
+    | Bajista | USD 9,15 | Preocupación por cobertura de intereses nula y efectivo
+    neto negativo; contempla ingresos con CAGR de -3,35 % y ausencia de mejora en
+    cobertura. |
 
-    | Alcista | USD 10,60 | Extremo superior del rango de consenso observado; no es
-    una valoración intrínseca propia. |
+    | Base | USD 9,88 | Estabilización del FCF y ligera mejora del margen operativo;
+    supone crecimiento del FCF del 343 % interanual y conversión de FCF a ingreso
+    neto del 186 %. |
 
 
-    El precio observado fue **USD 8,18** al **2026-10-30**, mientras que el consenso
-    corresponde al **2026-11-22**. Las fechas no coinciden y los valores del escenario
-    son anclas del consenso, no precios objetivo derivados de un modelo independiente.
-    Por ello, la comparación no valida por sí sola una oportunidad de valoración.
+    Estos escenarios reproducen supuestos incluidos en DDD y no deben interpretarse
+    como estimaciones independientes. En particular, las tasas de crecimiento y conversión
+    del FCF necesitan validación, y el material no aporta escenarios de solvencia
+    o capital regulatorio. La valoración de AOIF califica el margen de seguridad como
+    **insuficiente** y señala que no es posible estimar el valor intrínseco de forma
+    independiente.
 
 
     ## 9. Preguntas Abiertas y Agenda de Investigación
 
 
-    1. ¿Qué parte de la variación en ingresos y FCF proviene de operaciones recurrentes,
-    movimientos de cartera, divisas u otros factores?
+    1. ¿Cuál es la deuda bruta, la deuda neta y el efectivo disponible, y cómo se
+    reconcilian con la afirmación de efectivo neto negativo?
 
-    2. ¿Cuáles son el crecimiento, la rentabilidad y los retornos sobre capital por
-    segmento?
+    2. ¿Qué definición y período utiliza la cobertura de intereses de 0? ¿Es comparable
+    con las métricas financieras apropiadas para una aseguradora?
 
-    3. ¿Qué períodos y definiciones sustentan el crecimiento de ingresos de −4,21
-    %, el margen operativo de 4,31 % y el ROIC de 3,7 % reportados por AOIF?
+    3. ¿Cómo se comparan los ratios de deuda y cobertura con el capital regulatorio
+    y la solvencia de AEG?
 
-    4. ¿Cuál es la base comparativa del aumento de FCF TTM del 343 % y se mantiene
-    en períodos posteriores comparables?
+    4. ¿Qué factores explican el crecimiento del FCF del 343 % interanual? ¿Es recurrente,
+    y cómo se relaciona con las obligaciones de pólizas y seguros?
 
-    5. ¿Cuáles son los importes actuales de deuda total y caja, y cómo se comparan
-    con períodos anteriores?
+    5. ¿Cómo se reconcilian el crecimiento de ingresos de -4,21 % de AOIF, la referencia
+    a ingresos con CAGR de -3,35 % del escenario bajista y la falta de cálculo del
+    CAGR a tres años en DDD?
 
-    6. ¿Qué definición usa StockAnalysis para el interest coverage de 0 al 2026-06-30
-    y es correcta para interpretar la capacidad financiera de Aegon?
+    6. ¿Qué períodos y fuentes respaldan el margen bruto de 45,7 %, el margen operativo
+    de 4,31 %, el ROIC de 3,59 % y el PER de 13,1?
 
-    7. ¿Cómo se explican el descenso de ingresos entre FY 2022 y FY 2025 y la tendencia
-    calificada como deteriorando?
+    7. ¿Qué peso tienen las primas, renovaciones, comisiones y tarifas en los ingresos,
+    y cómo varían por región y segmento?
 
-    8. ¿Qué resultados, márgenes y retornos obtiene Aegon por producto y geografía?
+    8. ¿Cuál es la evolución de la persistencia de pólizas, los activos administrados
+    y los costes de distribución?
 
-    9. ¿Qué parte de las obligaciones actuariales está expuesta a cambios en tipos
-    de interés, mercados, mortalidad o siniestralidad?
+    9. ¿Qué sensibilidad tienen los activos y pasivos a tipos de interés, mercados
+    financieros y divisas?
 
-    10. ¿Qué evidencia pública permite evaluar los incentivos del management, la propiedad
-    de insiders, la asignación de capital y la composición del consejo?
+    10. ¿Qué objetivos de capital y deuda ha establecido la compañía, y hay evidencia
+    de avances en su ejecución?
 
-    11. ¿Cómo se calcula el PER de 11,96 y a qué fecha corresponde?
+    11. ¿Cómo se determinó el consenso de USD 9,15–10,60 y cuál es la fecha de los
+    objetivos y del precio de USD 8,73?
 
-    12. ¿Qué metodología y supuestos permitirían estimar un valor intrínseco y un
-    margen de seguridad reproducibles?
+    12. ¿Qué información verificable existe sobre incentivos, propiedad accionaria
+    de insiders, resultados frente a objetivos y composición del consejo?
 
 
-    **Fuentes y límites de evidencia:** StockAnalysis, *financials*, para las cifras
-    de ingresos y FCF citadas en DDD; StockAnalysis, [estadísticas de AEG](https://stockanalysis.com/stocks/AEG/statistics/),
-    para current ratio e interest coverage al 2026-06-30. Las evaluaciones operativas
-    y de gestión proceden de AOIF. No se proporcionaron enlaces directos para los
-    demás datos financieros, el consenso o las evaluaciones.
+    **Conclusión provisional:** la clasificación de oportunidad recibida es **Neutral**.
+    La evaluación combina marcas y fuentes de ingresos diversificadas con datos de
+    FCF potencialmente favorables, pero la tendencia de ingresos, la rentabilidad
+    moderada y las señales de debilidad financiera impiden confirmar una tesis de
+    recuperación sin investigación adicional.
 
 
     ---
@@ -568,7 +641,7 @@ research_input_snapshot:
     ["stockanalysis.com"], "shares_outstanding": ["stockanalysis.com"], "short_pct_of_float":
     ["stockanalysis.com"], "short_ratio": ["stockanalysis.com"], "total_debt_history":
     ["stockanalysis.com"], "volume_avg": ["stockanalysis.com"]}, "observations": {},
-    "observed_at": "2026-12-03T13:10:53.484422+00:00", "period_end": "2026-06-30",
+    "observed_at": "2026-12-31T19:14:47.799641+00:00", "period_end": "2026-06-30",
     "sources_used": ["stockanalysis.com"]}'
   geography: ''
   insider_ownership: 0
@@ -711,12 +784,12 @@ research_input_snapshot:
         unit: null
     validated_metric_observations: {}
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    10.6, "low": 9.15, "mean": 9.88, "median": 9.88, "observed_at": "2026-12-03T10:10:56.595210-03:00",
-    "sources": [{"as_of_date": "2026-12-03", "name": "stockanalysis", "observed_at":
-    "2026-12-03T10:10:56.595210-03:00", "observed_date": "2026-12-03", "target_price":
-    9.88, "url": "https://stockanalysis.com/stocks/aeg/forecast/"}, {"as_of_date":
-    "2026-12-03", "name": "yfinance", "observed_at": "2026-12-03T10:10:56.595210-03:00",
-    "observed_date": "2026-12-03", "target_price": 9.875, "url": "https://finance.yahoo.com/quote/AEG/"}]},
+    10.6, "low": 9.0, "mean": 9.8, "median": 9.8, "observed_at": "2026-12-31T16:14:50.921888-03:00",
+    "sources": [{"as_of_date": "2026-12-31", "name": "stockanalysis", "observed_at":
+    "2026-12-31T16:14:50.921888-03:00", "observed_date": "2026-12-31", "target_price":
+    9.8, "url": "https://stockanalysis.com/stocks/aeg/forecast/"}, {"as_of_date":
+    "2026-12-31", "name": "yfinance", "observed_at": "2026-12-31T16:14:50.921888-03:00",
+    "observed_date": "2026-12-31", "target_price": 9.8, "url": "https://finance.yahoo.com/quote/AEG/"}]},
     "current_quote": {"as_of_date": "2026-12-01", "currency": "USD", "price": 8.725000381469727,
     "sources": [{"as_of_date": "2026-12-01", "name": "yfinance", "url": "https://finance.yahoo.com/quote/AEG/"}]}}'
   sector: Financial Services
@@ -726,108 +799,120 @@ research_trigger:
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: 4ba8cab22df84db5c561b899d98d2bb6e71e8b2060a1fcbe1879b54149aac21a
+    sha256: 0f20f8f1419e1869983cf0767f46bc6e99f056a3b7ce5cbd52030e7cf02d05cc
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   trigger_type: monthly
-  triggered_at: '2026-12-03T10:11:07.471776-03:00'
+  triggered_at: '2026-12-31T16:15:09.858277-03:00'
 resumen_ejecutivo: ''
 risk_flags:
-- observation: Interest coverage ratio = 0 (below threshold 2.0)
-  risk: Cobertura de intereses
+- metric: current_ratio
+  observation: 1.16 al 2026-06-30, por encima del umbral configurado.
   source:
-    name: stockanalysis
+    name: stockanalysis.com
     url: https://stockanalysis.com/stocks/AEG/statistics/
+  threshold: below 0.5
+- metric: dilution_yoy_pct
+  observation: No disponible; falta historial comparable de acciones.
+  source:
+    name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/AEG/statistics/
+  threshold: above 10%
+- metric: interest_coverage
+  observation: 0 reportado al 2026-06-30; requiere validación de definición y datos
+    subyacentes antes de interpretarlo.
+  source:
+    name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/AEG/statistics/
+  threshold: below 2.0x
+- metric: negative_fcf_runway_months
+  observation: No aplicable al FCF TTM reportado como positivo; no se calcula runway.
+  source:
+    name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/AEG/statistics/
+  threshold: below 12 months
+- metric: net_debt_ebitda
+  observation: No disponible porque EBITDA figura como n/a.
+  source:
+    name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/AEG/statistics/
+  threshold: above 4.0x
+- metric: share_count_cagr_3y_pct
+  observation: No disponible; falta historial de acciones de tres años.
+  source:
+    name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/AEG/statistics/
+  threshold: above 5%
 scenario_analysis:
-  as_of_date: '2026-12-03'
+  as_of_date: '2026-12-31'
   currency: USD
-  horizon_date: '2027-12-03'
+  horizon_date: '2027-12-31'
   scenarios:
   - falsifiers:
-    - Mejora significativa de la cobertura de intereses
-    - Reducción sustancial de la deuda
+    - Un rango de consenso actualizado o evidencia de valoración comparable que deje
+      de respaldar esta ancla.
     id: BEAR
     key_assumptions:
-    - Los ingresos continúan cayendo a CAGR -3.35%
-    - La cobertura de intereses no mejora
-    - El endeudamiento se mantiene elevado
-    rationale: El objetivo bajo de los analistas refleja preocupaciones sobre la cobertura
-      de intereses nula y la posición de efectivo neto negativa.
+    - Se mantiene como referencia el rango de consenso observado, sin extrapolar crecimiento
+      ni múltiplos no respaldados por el paquete.
+    - El paquete no aporta evidencia suficiente para asociar el extremo inferior con
+      un deterioro operativo específico.
+    rationale: Ancla en el extremo inferior del rango de objetivos de analistas observado;
+      representa el extremo bajista relativo del consenso, no una valoración intrínseca.
     sources:
-    - as_of_date: '2026-12-03'
+    - as_of_date: '2026-12-31'
       name: stockanalysis
       url: https://stockanalysis.com/stocks/aeg/forecast/
-    - as_of_date: '2026-12-03'
-      name: yfinance
-      url: https://finance.yahoo.com/quote/AEG/
-    target_price: 9.15
+    target_price: 9.0
   - falsifiers:
-    - Deterioro abrupto del FCF
-    - Incremento de la deuda superior al 10% anual
-    id: BASE
-    key_assumptions:
-    - FCF mantiene crecimiento del 343% YoY
-    - Conversión de FCF a ingreso neto del 186%
-    - Sin cambios mayores en la estructura de deuda
-    rationale: El objetivo medio de los analistas supone una estabilización del flujo
-      de caja y una ligera mejora del margen operativo.
-    sources:
-    - as_of_date: '2026-12-03'
-      name: stockanalysis
-      url: https://stockanalysis.com/stocks/aeg/forecast/
-    - as_of_date: '2026-12-03'
-      name: yfinance
-      url: https://finance.yahoo.com/quote/AEG/
-    target_price: 9.88
-  - falsifiers:
-    - Recesión económica prolongada
-    - Regulaciones restrictivas en seguros
+    - Un rango de consenso actualizado o evidencia de valoración comparable que deje
+      de respaldar esta ancla.
     id: BULL
     key_assumptions:
-    - Crecimiento de ingresos positivo a partir de FY 2027
-    - Cobertura de intereses supera 2x
-    - Reducción de deuda neta en 15% anual
-    rationale: El objetivo alto de los analistas asume una recuperación del crecimiento
-      de ingresos y una mejora de la cobertura de intereses.
+    - Se mantiene como referencia el rango de consenso observado, sin extrapolar crecimiento
+      ni múltiplos no respaldados por el paquete.
+    - El paquete no aporta evidencia suficiente para asociar el extremo superior con
+      un catalizador operativo específico.
+    rationale: Ancla en el extremo superior del rango de objetivos de analistas observado;
+      representa el extremo alcista relativo del consenso, no una valoración intrínseca.
     sources:
-    - as_of_date: '2026-12-03'
+    - as_of_date: '2026-12-31'
       name: stockanalysis
       url: https://stockanalysis.com/stocks/aeg/forecast/
-    - as_of_date: '2026-12-03'
-      name: yfinance
-      url: https://finance.yahoo.com/quote/AEG/
     target_price: 10.6
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 73.6
+score_general: 48
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-12-03T10:10:56.595210-03:00'
+  calculado_at: '2026-12-31T16:14:50.921888-03:00'
   fuentes:
-    stockanalysis: 9.88
-    yfinance: 9.875
-  mediana: 9.88
+    stockanalysis: 9.8
+    yfinance: 9.8
+  mediana: 9.8
   n_fuentes: 2
-  promedio: 9.88
+  promedio: 9.8
   source_references:
-  - as_of_date: '2026-12-03'
+  - as_of_date: '2026-12-31'
     name: stockanalysis
-    observed_at: '2026-12-03T10:10:56.595210-03:00'
-    observed_date: '2026-12-03'
-    target_price: 9.88
+    observed_at: '2026-12-31T16:14:50.921888-03:00'
+    observed_date: '2026-12-31'
+    target_price: 9.8
     url: https://stockanalysis.com/stocks/aeg/forecast/
-  - as_of_date: '2026-12-03'
+  - as_of_date: '2026-12-31'
     name: yfinance
-    observed_at: '2026-12-03T10:10:56.595210-03:00'
-    observed_date: '2026-12-03'
-    target_price: 9.875
+    observed_at: '2026-12-31T16:14:50.921888-03:00'
+    observed_date: '2026-12-31'
+    target_price: 9.8
     url: https://finance.yahoo.com/quote/AEG/
   target_high: 10.6
-  target_low: 9.15
-tesis_inversion: AEG posee un flujo de caja libre robusto y margen bruto del 45.7%,
-  pero su falta de cobertura de intereses y alto endeudamiento limitan la capacidad
-  de reinversión y aumentan la vulnerabilidad a cambios macroeconómicos.
+  target_low: 9.0
+tesis_inversion: Aegon ofrece productos de seguros, jubilación e inversión en varios
+  mercados. La evidencia financiera disponible muestra beneficio neto TTM positivo
+  y FCF reportado positivo, pero no basta para verificar crecimiento sostenible, reinversión
+  rentable o retornos sobre capital; la tesis depende de que resultados y generación
+  de caja se sostengan y de que el balance y la asignación de capital sean favorables.
 ticker: AEG
 version: '3.0'

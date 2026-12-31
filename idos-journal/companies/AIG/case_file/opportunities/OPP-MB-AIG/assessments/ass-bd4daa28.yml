@@ -1,0 +1,29 @@
+confidence: LOW
+engine: ResearchWorker
+findings:
+- 'Classification: RESEARCH_REQUIRED'
+- 'Market error: No validado con la evidencia proporcionada.'
+- 'Thesis: La tesis a investigar es si el negocio asegurador de AIG puede sostener
+  crecimiento rentable y convertirlo en retornos sobre capital mediante sus segmentos
+  comerciales y personales. El paquete identif'
+generated_at: '2026-12-31T16:20:08.142047-03:00'
+id: ass-bd4daa28
+recommendation: REVIEW
+risks:
+- implicacion: No se valida una trayectoria de expansión consistente.
+  riesgo: 'El crecimiento de ingresos a tres años no puede calcularse con la serie
+    incluida: faltan períodos y hay valores TTM duplicados.'
+- implicacion: La observación cae bajo el umbral configurado, pero no permite concluir
+    por sí sola sobre solvencia.
+  riesgo: La fuente reporta cobertura de intereses igual a 0x al 2026-09-30, dato
+    que requiere conciliación antes de interpretarlo económicamente.
+- implicacion: No se puede evaluar cuantitativamente el potencial de crecimiento o
+    erosión competitiva.
+  riesgo: No se proporcionan métricas de mercado direccionable, penetración, precios,
+    retención ni resultados por segmento.
+- implicacion: No se calcula deuda neta/EBITDA sin una base de unidades compatible.
+  riesgo: La deuda neta y el EBITDA aparecen en escalas de reporte distintas en el
+    paquete.
+score: 45
+status: COMPLETED
+version: '3.0'

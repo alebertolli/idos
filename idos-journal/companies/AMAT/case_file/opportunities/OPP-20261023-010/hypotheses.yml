@@ -1,210 +1,203 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Los ingresos acumulados de Semiconductor Systems en los cuatro trimestres
-      de evaluación crecen menos de un 5% interanual.
+  - condition: Los ingresos netos consolidados del ejercicio fiscal 2027 crecen menos
+      de un 8% frente al ejercicio fiscal 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La empresa informa una caída interanual de los ingresos del segmento
-      durante dos trimestres consecutivos y atribuye la debilidad a aplazamientos
-      o cancelaciones de inversión de clientes.
+  - condition: AMAT informa que la caída de pedidos o las demoras de inversión de
+      clientes impiden convertir la demanda del sector en crecimiento de ingresos.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Los ingresos acumulados de Semiconductor Systems en los cuatro trimestres de evaluación
-    crecen menos de un 5% interanual.
-  - La empresa informa una caída interanual de los ingresos del segmento durante dos
-    trimestres consecutivos y atribuye la debilidad a aplazamientos o cancelaciones
-    de inversión de clientes.
+  - Los ingresos netos consolidados del ejercicio fiscal 2027 crecen menos de un 8%
+    frente al ejercicio fiscal 2026.
+  - AMAT informa que la caída de pedidos o las demoras de inversión de clientes impiden
+    convertir la demanda del sector en crecimiento de ingresos.
   horizon: medio
   id: H1-OPP-20261023-010
   opportunity_id: OPP-20261023-010
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
-    expected: 5.0
+    deadline: '2027-12-31'
+    expected: 8.0
     met: null
-    metric: Crecimiento interanual de ingresos acumulados de Semiconductor Systems
-      en cuatro trimestres
-    prediction: En los cuatro trimestres completos disponibles al 2027-12-02, los
-      ingresos de Semiconductor Systems crecerán al menos un 5% frente a los cuatro
-      trimestres comparables más recientes disponibles al 2026-12-02.
+    metric: Crecimiento interanual de ingresos netos consolidados del ejercicio fiscal
+      2027 frente al ejercicio fiscal 2026
+    prediction: Los ingresos netos consolidados del ejercicio fiscal 2027, según los
+      estados financieros anuales publicados por AMAT, serán al menos un 8% superiores
+      a los del ejercicio fiscal 2026.
     unit: porcentaje mínimo
   priority: critical
   probability: 0.5
-  rationale: Una mayor complejidad de fabricación puede elevar la intensidad de equipos
-    y servicios por unidad de capacidad, incluso si el gasto agregado de los clientes
-    fluctúa. La tesis depende de que esa demanda se convierta en pedidos y ventas,
-    no solo en planes de inversión. La información disponible en el contexto no incluye
-    cifras operativas verificadas, por lo que la hipótesis debe contrastarse con los
-    informes primarios publicados después de la fecha de corte.
-  review_trigger: Dejar de creerla si, en el informe de resultados más reciente disponible
-    al 2027-12-02, el crecimiento interanual acumulado de Semiconductor Systems es
-    inferior al 5%, o antes si la empresa comunica cancelaciones materiales de pedidos
-    que invaliden la conversión de demanda en ventas.
-  secondary_hypotheses: []
-  statement: La demanda de equipos para fabricación avanzada, memoria y empaquetado
-    sostendrá el crecimiento de Applied Materials durante los próximos cuatro trimestres.
+  rationale: Si los clientes mantienen o amplían la inversión en fabricación avanzada,
+    memoria y empaquetado, AMAT puede convertir la demanda de equipos en mayores ventas
+    gracias a su cartera de productos y relaciones con fabricantes. La evidencia disponible
+    no confirma que esos factores vayan a sostenerse, por lo que esta es una hipótesis
+    prospectiva y no una afirmación sobre resultados ya observados.
+  review_trigger: Dejar de creerla si la guía oficial de AMAT para el ejercicio fiscal
+    2027 anticipa ingresos planos o decrecientes frente al ejercicio fiscal 2026,
+    o si la publicación de los resultados anuales del ejercicio fiscal 2027 muestra
+    un crecimiento inferior al 8%.
+  secondary_hypotheses:
+  - H2-OPP-20261023-010
+  statement: La demanda de equipos avanzados permitirá que Applied Materials aumente
+    sus ingresos netos en el ejercicio fiscal 2027 frente al ejercicio fiscal 2026.
   status: ACTIVE
   ticker: AMAT
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El margen bruto GAAP acumulado cae más de 1,0 punto porcentual frente
-      al periodo comparable.
+  - condition: El crecimiento interanual de los ingresos de servicios para el ejercicio
+      fiscal 2027 es inferior al 7%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La dirección atribuye una caída persistente del margen a presión competitiva,
-      costes o una mezcla de ventas menos rentable.
+  - condition: AMAT deja de reportar datos comparables del segmento y no ofrece una
+      conciliación que permita verificar el crecimiento con información pública.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen bruto GAAP acumulado cae más de 1,0 punto porcentual frente al periodo
-    comparable.
-  - La dirección atribuye una caída persistente del margen a presión competitiva,
-    costes o una mezcla de ventas menos rentable.
+  - El crecimiento interanual de los ingresos de servicios para el ejercicio fiscal
+    2027 es inferior al 7%.
+  - AMAT deja de reportar datos comparables del segmento y no ofrece una conciliación
+    que permita verificar el crecimiento con información pública.
   horizon: medio
   id: H2-OPP-20261023-010
   opportunity_id: OPP-20261023-010
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
-    expected: -1.0
+    deadline: '2027-12-31'
+    expected: 7.0
     met: null
-    metric: Cambio interanual del margen bruto GAAP acumulado de cuatro trimestres
-    prediction: El margen bruto GAAP acumulado de los cuatro trimestres completos
-      disponibles al 2027-12-02 no será más de 1,0 punto porcentual inferior al margen
-      bruto GAAP de los cuatro trimestres comparables disponibles al 2026-12-02.
-    unit: puntos porcentuales como límite inferior
-  priority: critical
+    metric: Crecimiento interanual de los ingresos del segmento de servicios en el
+      ejercicio fiscal 2027
+    prediction: Los ingresos de servicios del segmento correspondiente, reportados
+      por AMAT para los cuatro trimestres del ejercicio fiscal 2027, serán al menos
+      un 7% superiores a los de los cuatro trimestres del ejercicio fiscal 2026.
+    unit: porcentaje mínimo
+  priority: important
   probability: 0.5
-  rationale: Las capacidades especializadas y la integración de procesos podrían respaldar
-    precios y mezcla de mayor valor. Sin embargo, menor utilización de capacidad,
-    competencia, costes o restricciones comerciales podrían reducir los márgenes.
-    La hipótesis es comprobable con el margen bruto comunicado en los estados financieros,
-    sin asumir de antemano que la demanda de IA será rentable para los clientes.
-  review_trigger: Dejar de creerla si los informes acumulados hasta el 2027-12-02
-    muestran una contracción superior a 1,0 punto porcentual, o si dos informes trimestrales
-    consecutivos revelan una caída interanual del margen bruto sin una explicación
-    claramente transitoria.
+  rationale: Una base instalada amplia puede generar demanda de mantenimiento, actualizaciones
+    y otros servicios durante la vida útil de los equipos. Esta recurrencia podría
+    reducir la dependencia de AMAT del momento en que los clientes compran nueva maquinaria,
+    aunque su magnitud y continuidad deben confirmarse con datos de la empresa.
+  review_trigger: Dejar de creerla si una publicación trimestral oficial muestra una
+    caída interanual de los ingresos de servicios y la dirección no mantiene una perspectiva
+    de recuperación, o si los resultados anuales del ejercicio fiscal 2027 no alcanzan
+    el crecimiento mínimo del 7%.
   secondary_hypotheses:
   - H1-OPP-20261023-010
-  statement: Applied Materials mantendrá su rentabilidad bruta a pesar de la ciclicidad
-    y de posibles cambios en la mezcla de productos y servicios.
+  statement: El negocio de servicios de Applied Materials crecerá, aportando una fuente
+    de ingresos recurrentes que amortigüe la variabilidad de las ventas de equipos.
   status: ACTIVE
   ticker: AMAT
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El flujo de caja libre acumulado es negativo.
+  - condition: El margen operativo GAAP consolidado del ejercicio fiscal 2027 es inferior
+      al 28%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La conversión de ingreso neto a flujo de caja libre es inferior al
-      80%.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La empresa financia distribuciones a accionistas mediante un aumento
-      material de deuda neta, sin que el flujo operativo cubra dichas distribuciones.
+  - condition: El margen cae por debajo del 28% durante dos trimestres consecutivos
+      y la empresa no proporciona una guía oficial que anticipe su recuperación por
+      encima de ese nivel para el conjunto del ejercicio.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El flujo de caja libre acumulado es negativo.
-  - La conversión de ingreso neto a flujo de caja libre es inferior al 80%.
-  - La empresa financia distribuciones a accionistas mediante un aumento material
-    de deuda neta, sin que el flujo operativo cubra dichas distribuciones.
+  - El margen operativo GAAP consolidado del ejercicio fiscal 2027 es inferior al
+    28%.
+  - El margen cae por debajo del 28% durante dos trimestres consecutivos y la empresa
+    no proporciona una guía oficial que anticipe su recuperación por encima de ese
+    nivel para el conjunto del ejercicio.
   horizon: medio
   id: H3-OPP-20261023-010
   opportunity_id: OPP-20261023-010
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
-    expected: 80.0
+    deadline: '2027-12-31'
+    expected: 28.0
     met: null
-    metric: Flujo de caja libre acumulado dividido por ingreso neto GAAP acumulado,
-      en cuatro trimestres
-    prediction: El flujo de caja libre GAAP acumulado durante los cuatro trimestres
-      completos disponibles al 2027-12-02 será positivo y equivaldrá al menos al 80%
-      del ingreso neto GAAP acumulado del mismo periodo.
-    unit: porcentaje mínimo, con flujo de caja libre positivo
-  priority: important
+    metric: Margen operativo GAAP consolidado del ejercicio fiscal 2027
+    prediction: El margen operativo GAAP consolidado de AMAT para el ejercicio fiscal
+      2027 será igual o superior al 28%, calculado como ingresos operativos GAAP divididos
+      por ingresos netos GAAP del mismo ejercicio.
+    unit: porcentaje mínimo
+  priority: critical
   probability: 0.5
-  rationale: 'Un negocio de equipos y servicios con ingresos recurrentes de soporte
-    puede generar caja para financiar inversión, dividendos y recompras. La intensidad
-    del ciclo, el capital circulante y la inversión necesaria pueden limitar esa capacidad.
-    La hipótesis no presupone que las recompras creen valor: mide el flujo de caja
-    libre y contrasta el balance con documentos primarios.'
-  review_trigger: Dejar de creerla si al 2027-12-02 el flujo de caja libre acumulado
-    es negativo o su conversión es inferior al 80%; también si un informe oficial
-    revela que el apalancamiento aumentó para sostener distribuciones mientras se
-    debilitaba el flujo operativo.
+  rationale: La combinación de equipos especializados, servicios y control de costes
+    puede ayudar a preservar márgenes cuando cambia el nivel de actividad. La hipótesis
+    se refiere a rentabilidad observada y no presupone que el crecimiento de ventas
+    se traduzca automáticamente en mejores márgenes.
+  review_trigger: Dejar de creerla si los resultados anuales oficiales del ejercicio
+    fiscal 2027 informan un margen operativo GAAP inferior al 28%, o antes si la guía
+    oficial para el ejercicio completo sitúa el margen por debajo de ese umbral.
   secondary_hypotheses:
   - H1-OPP-20261023-010
   - H2-OPP-20261023-010
-  statement: La generación de caja de Applied Materials permitirá sostener la asignación
-    de capital sin deteriorar materialmente su flexibilidad financiera.
+  statement: AMAT mantendrá una rentabilidad operativa elevada durante el ejercicio
+    fiscal 2027 pese a las variaciones del ciclo de inversión en semiconductores.
   status: ACTIVE
   ticker: AMAT
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total de AMAT menos el rendimiento total de SOXX es
-      inferior a 5 puntos porcentuales.
+  - condition: El rendimiento total de AMAT menos el rendimiento total del índice
+      SOX durante el período es inferior a 5 puntos porcentuales.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: AMAT obtiene un rendimiento total inferior al de SOXX y, en el periodo,
-      sus ingresos o márgenes quedan por debajo de los umbrales de H1 o H2.
+  - condition: La acción registra un rendimiento total inferior al del SOX pese a
+      que los resultados de AMAT alcancen las predicciones de H1 y H3.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total de AMAT menos el rendimiento total de SOXX es inferior a
-    5 puntos porcentuales.
-  - AMAT obtiene un rendimiento total inferior al de SOXX y, en el periodo, sus ingresos
-    o márgenes quedan por debajo de los umbrales de H1 o H2.
+  - El rendimiento total de AMAT menos el rendimiento total del índice SOX durante
+    el período es inferior a 5 puntos porcentuales.
+  - La acción registra un rendimiento total inferior al del SOX pese a que los resultados
+    de AMAT alcancen las predicciones de H1 y H3.
   horizon: medio
   id: H4-OPP-20261023-010
   opportunity_id: OPP-20261023-010
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
+    deadline: '2027-12-31'
     expected: 5.0
     met: null
-    metric: Rendimiento total de AMAT menos rendimiento total de SOXX
-    prediction: Entre el cierre del 2026-12-02 y el cierre del 2027-12-02, el rendimiento
-      total de AMAT, incluidos dividendos, superará en al menos 5 puntos porcentuales
-      el rendimiento total del ETF iShares Semiconductor ETF (SOXX), calculado en
-      dólares estadounidenses.
-    unit: puntos porcentuales mínimos
+    metric: Rendimiento total de AMAT menos rendimiento total del índice SOX entre
+      el cierre de 2026 y el cierre de 2027
+    prediction: Desde el cierre de mercado del 2026-12-31 hasta el cierre del 2027-12-31,
+      el rendimiento total de AMAT, incluidos dividendos, superará en al menos 5 puntos
+      porcentuales el rendimiento total del índice PHLX Semiconductor Sector (SOX),
+      medidos en dólares estadounidenses.
+    unit: puntos porcentuales de exceso de rendimiento mínimo
   priority: important
   probability: 0.5
-  rationale: Una demanda persistente de equipos, acompañada por márgenes resilientes,
-    podría mejorar la percepción del mercado sobre la duración del crecimiento. En
-    sentido contrario, una valoración exigente, restricciones de exportación, competencia
-    o menor rentabilidad del gasto en IA podrían impedir la revalorización. El descuento
-    respecto al consenso de analistas mencionado en el contexto no se considera por
-    sí solo evidencia de infravaloración.
-  review_trigger: Dejar de creerla al cierre del 2027-12-02 si la rentabilidad relativa
-    de AMAT frente a SOXX es inferior a 5 puntos porcentuales; antes, si la empresa
-    comunica una restricción de exportación o una cancelación de clientes que reduzca
-    sustancialmente sus perspectivas operativas.
+  rationale: El crecimiento sostenido de ingresos y la preservación de márgenes podrían
+    respaldar las expectativas de beneficios y el rendimiento relativo de la acción.
+    Sin embargo, la cotización y los objetivos de analistas no prueban infravaloración;
+    la valoración inicial, las expectativas incorporadas en el precio y los riesgos
+    comerciales pueden anular esa relación.
+  review_trigger: Dejar de creerla si, al cierre del 2027-06-30, el rendimiento total
+    acumulado de AMAT queda más de 10 puntos porcentuales por debajo del SOX y los
+    resultados publicados no muestran una mejora frente a las métricas previstas en
+    H1 y H3; la evaluación final se realizará el 2027-12-31.
   secondary_hypotheses:
   - H1-OPP-20261023-010
-  - H2-OPP-20261023-010
-  statement: La cotización de AMAT tendrá un rendimiento total superior al de un índice
-    amplio de semiconductores durante los próximos doce meses, si la demanda operativa
-    y la rentabilidad se sostienen.
+  - H3-OPP-20261023-010
+  statement: Entre el cierre de 2026 y el cierre de 2027, la acción de AMAT tendrá
+    un rendimiento total superior al de un índice sectorial de semiconductores, si
+    la conversión de demanda en ingresos y rentabilidad confirma la tesis operativa.
   status: ACTIVE
   ticker: AMAT
   version: 1

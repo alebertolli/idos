@@ -1,131 +1,146 @@
 ## 1. Visión General de la Compañía
 
-Agnico Eagle Mines Limited (AEM) es una compañía minera integrada dedicada principalmente a explorar, desarrollar y operar yacimientos de metales preciosos. Sus productos incluyen oro y plata; sus ingresos dependen principalmente de la venta de metales a refinadores, comercializadores y otros compradores industriales o financieros.
+Agnico Eagle Mines Limited (AEM) es una compañía minera integrada que explora, desarrolla y opera minas de metales preciosos. Sus productos indicados en la información disponible son oro y plata. La cadena de valor comprende exploración y evaluación geológica, permisos y desarrollo de proyectos, construcción y operación minera, y venta de metales a refinadores, procesadores y participantes del mercado.
 
-La cadena de valor comprende exploración y evaluación geológica, adquisición y desarrollo de proyectos, obtención de permisos, construcción, extracción y procesamiento. La información disponible describe una cartera de minas y proyectos operados en varias jurisdicciones, pero no detalla los países, activos individuales ni su distribución geográfica.
+El oro es la exposición económica dominante descrita en los análisis disponibles: los ingresos y márgenes dependen, entre otros factores, del precio realizado del metal, la producción y los costos operativos. La compañía tiene actividades en varias regiones; el material proporcionado no detalla la composición actual de sus operaciones por país. Se menciona Kittila como proyecto de expansión, pero no se aportan datos recientes que permitan verificar su estado.
 
-AEM compite en la minería de metales preciosos, una industria intensiva en capital y expuesta a los ciclos de precios, el agotamiento de reservas y la inflación de insumos. Comparte riesgos sectoriales con compañías como [[NEM]], [[CDE]] y [[HL]]; también pertenece al universo más amplio de empresas mineras y de materiales en el que figuran [[BHP]], [[FCX]], [[SCCO]] y [[GGB]].
+AEM pertenece al sector minero y compite con productores y empresas relacionadas con metales y materiales, entre ellas [[NEM]], [[CDE]], [[HL]], [[BHP]], [[FCX]], [[SCCO]] y [[GGB]]. La relevancia competitiva de cada compañía depende de sus metales, activos y mercados específicos.
 
-**Alcance de la evidencia:** los análisis recibidos no incluyen fuentes primarias, enlaces ni fechas de publicación de estados financieros. Las métricas y evaluaciones siguientes se reproducen con sus limitaciones de período, moneda o metodología cuando estas no están especificadas.
+**Clasificación de la oportunidad:** cíclica. La actividad minera está expuesta a precios de materias primas y costos que la compañía no controla por completo. La evaluación de la tesis no constituye una recomendación de inversión.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-### Drivers de ingresos y márgenes
+### Fuentes de ingresos y drivers
 
-- **Precio del oro y otros metales:** es un determinante central de los ingresos, márgenes y valoración. La exposición a los precios de los metales hace que la oportunidad sea principalmente cíclica.
-- **Producción y ley del mineral:** influyen en el volumen vendible y en los costos unitarios. Los datos disponibles no desglosan estos indicadores por mina.
-- **Costos operativos y de capital:** energía, mano de obra, materiales y servicios pueden modificar los márgenes y la generación de caja.
-- **Exploración y desarrollo:** la exploración, las extensiones de vida de mina y las expansiones de capacidad son vectores potenciales de crecimiento, sujetos a resultados geológicos, permisos, capital y ejecución.
+La compañía genera ingresos principalmente mediante la venta de metales preciosos. Los principales drivers identificados son:
 
-### Moat y competencia
+- Precio realizado del oro y, en menor medida según la información suministrada, de la plata.
+- Volumen de producción y disponibilidad de las minas.
+- Ley del mineral, recuperación y costos unitarios.
+- Costos de energía, insumos, mano de obra, procesamiento y servicios.
+- Necesidades de inversión de capital y desarrollo de proyectos.
 
-El análisis AOIF caracteriza la amplitud del moat como **estrecha** y la posición competitiva como **líder**. La ventaja potencial se atribuye a escala, experiencia operativa, cartera de minas y proyectos y conocimiento geológico. El análisis DDD también considera que la cartera y las capacidades operativas pueden ofrecer ventajas relativas, sin eliminar la exposición al precio del oro ni los riesgos de costos.
+### Moat y posición competitiva
 
-Estas valoraciones son cualitativas y preliminares: no se aportan comparaciones verificables de costos, reservas, productividad, retornos o cuota de mercado frente a competidores. La compañía comparte exposición a ciclos de metales y costos mineros con [[NEM]], [[CDE]], [[HL]] y otras empresas del sector.
+El análisis AOIF caracteriza a AEM como líder competitivo y atribuye un **moat estrecho** a la escala operativa, la experiencia minera, la cartera de activos en distintas jurisdicciones y la capacidad técnica. Estas ventajas potenciales no eliminan la exposición a precios de materias primas ni garantizan rentabilidad durante todo el ciclo.
+
+La diversificación de activos y jurisdicciones podría reducir la concentración en un solo activo o región, pero el material disponible no incluye datos suficientes para medir esa diversificación ni sus beneficios efectivos. La minería es intensiva en capital y está expuesta a permisos, costos, vida útil de reservas y ejecución de proyectos.
 
 ## 3. Perfil Financiero
 
-Las cifras siguientes provienen de los análisis recibidos. No se especifican de manera consistente la fuente, el período, la moneda o las definiciones empleadas; por tanto, no deben interpretarse como métricas verificadas ni comparables sin validación.
+Las métricas siguientes proceden de los outputs de análisis proporcionados. No se incluyen fecha de observación, fuente primaria ni metodología para todas ellas; por tanto, deben tratarse como datos pendientes de validación y no como una serie financiera comparable.
 
-| Métrica | Valor informado | Limitación |
+| Métrica | Valor reportado | Observación |
 |---|---:|---|
-| Crecimiento de ingresos | 42,42 % | Período y metodología no especificados. |
-| Margen operativo | 60,32 % | Período, definición y fuente no especificados. |
-| ROIC | 25,57 % | Período, definición y fuente no especificados. |
-| PER | 13,82 | Fecha de referencia y metodología no especificadas. |
-| EV/EBITDA | 7,82 | Fecha de referencia y metodología no especificadas. |
-| FCF yield | 0 | El análisis indica que no hay cifras suficientes para verificar la conversión a FCF; no es posible determinar si cero es un dato reportado o una convención del modelo. |
-| FCF TTM | 4.170.000.000 | Moneda y período exacto no especificados en el resumen recibido; el análisis DDD lo atribuye a datos de proveedor. |
+| Crecimiento de ingresos | 42,42% | Periodo y base de comparación no especificados. |
+| Margen operativo | 60,32% | Periodo y metodología no especificados. |
+| ROIC | 25,57% | Periodo y metodología no especificados. |
+| PER | 13,57 | Fecha y precio de referencia no especificados. |
+| EV/EBITDA | 7,55 | Fecha y definiciones de EBITDA y valor empresa no especificadas. |
+| FCF yield | 0 | Sin periodo, precio de referencia ni metodología; AOIF indica que la conversión de FCF no es evaluable con los datos disponibles. |
+| FCF TTM | 4.170.000.000 | Observación atribuida a stockanalysis.com en DDD; moneda y conciliación con estados financieros auditados no confirmadas. |
 
-**Tendencia:** AOIF califica la calidad de la tendencia financiera como «mejorando», pero advierte que los indicadores carecen de período, metodología y fuente explícitos. DDD califica la salud financiera como «adecuada» a partir de la observación de FCF TTM, aunque señala que faltan datos para una evaluación más completa.
+La tendencia financiera fue calificada como “mejorando” en AOIF, pero no se proporcionaron cifras comparables por periodo que permitan verificar esa conclusión. Tampoco hay información suficiente para evaluar la conversión de utilidades en flujo de caja libre, el capital de mantenimiento frente al capital de crecimiento o la evolución del capital de trabajo.
 
-**Estructura de capital:** no hay información suficiente sobre deuda bruta o neta, caja, vencimientos, liquidez disponible ni monedas de financiación. No se puede evaluar aquí el apalancamiento ni la resiliencia ante un deterioro del ciclo.
+**Estructura de capital:** no se proporcionan deuda bruta o neta, vencimientos, liquidez disponible ni medidas de apalancamiento bajo distintos precios del oro. Esos datos son necesarios para juzgar la resiliencia financiera a lo largo del ciclo.
 
 ## 4. Management y Gobierno Corporativo
 
-Las evaluaciones disponibles son cualitativas y no incluyen evidencia específica sobre remuneración, participación accionaria de insiders, transacciones recientes, composición del consejo ni decisiones concretas de asignación de capital.
+El análisis AOIF califica la calidad del management como buena, la asignación de capital como neutral y el alineamiento de insiders como débil. No se aportan nombres, cifras de propiedad accionaria, remuneración, transacciones de insiders ni decisiones de capital recientes que permitan validar esas evaluaciones.
 
-- **Calidad de gestión:** AOIF la califica como «buena», pero señala que la evaluación es preliminar y se basa en la escala y continuidad del negocio.
-- **Asignación de capital:** AOIF la clasifica como «crea_valor» sin aportar operaciones o resultados concretos que sustenten esa conclusión.
-- **Alineamiento de insiders:** AOIF lo califica como «moderado», sin datos de propiedad accionaria o incentivos.
-- **Evaluación DDD:** considera que la evidencia disponible sobre remuneración, participación accionaria y decisiones de asignación de capital es insuficiente; su valoración de management es «regular».
-
-Las diferencias entre ambas evaluaciones no pueden resolverse con los datos disponibles. Es necesario revisar informes corporativos y divulgaciones de gobierno antes de extraer una conclusión firme.
+La información disponible tampoco detalla la composición, independencia, experiencia o estructura de comités del consejo de administración. En consecuencia, el juicio sobre gobierno corporativo es provisional. Conviene contrastar la evaluación cualitativa con la política de dividendos, recompras, adquisiciones, inversiones en proyectos, remuneración ligada al desempeño y compras o ventas de insiders.
 
 ## 5. Tesis de Inversión
 
-La tesis favorable es que una cartera de activos operativos, la experiencia minera y la capacidad de exploración podrían sostener una posición competitiva relativa dentro del sector. La continuidad de operaciones y la eventual conversión de proyectos, extensiones de vida de mina o expansiones en producción podrían aportar crecimiento. Sin embargo, los análisis disponibles no cuantifican reservas, vida de mina, producción por activo ni retornos esperados de proyectos.
+**Caso alcista condicionado:**
 
-El principal factor alcista es una mejora sostenida del precio del oro, que podría elevar márgenes y generación de caja. El caso también contempla una posible reducción de costos unitarios tras la expansión de Kittila, en Finlandia, pero su finalización, cronograma y resultados no están confirmados en la evidencia entregada.
+1. **Exposición a una mejora del oro.** Un aumento sostenido del precio realizado del oro podría elevar márgenes y generación de caja, siempre que los costos no suban en una proporción similar. DDD considera este un catalizador de impacto potencial alto y horizonte medio, pero con confianza baja y probabilidad estimada de 40%. No se aportó una serie reciente del oro ni evidencia de márgenes que confirme su materialización. [DDD, corte 2026-12-31]
 
-AOIF reporta indicadores de crecimiento de ingresos, margen operativo y ROIC favorables, pero sin período ni metodología verificables. Deben considerarse señales preliminares, no pruebas confirmadas de una mejora estructural. La tesis permanece activa en DDD, sin flags de integridad, aunque la oportunidad se clasifica como **cíclica**, no como compounder demostrado.
+2. **Posible mejora operativa en Kittila.** La finalización de la expansión y una eventual reducción de costos unitarios podrían apoyar la rentabilidad. DDD asigna a este catalizador impacto potencial alto, horizonte medio, confianza baja y probabilidad estimada de 35%. No se aportó verificación primaria reciente del estado de la expansión ni de sus resultados. [DDD, corte 2026-12-31]
 
-La exposición a oro y costos es compartida, con diferencias de cartera y operación, por compañías como [[NEM]], [[CDE]] y [[HL]].
+3. **Escala y experiencia operativa.** AOIF identifica escala, experiencia minera, activos en varias jurisdicciones y capacidad técnica como fuentes potenciales de ventaja competitiva. El análisis asigna a AEM una posición de liderazgo y un moat estrecho. [AOIF, fecha no especificada]
+
+4. **Indicadores financieros potencialmente sólidos, pendientes de confirmar.** AOIF reporta crecimiento de ingresos de 42,42%, margen operativo de 60,32% y ROIC de 25,57%. Sin periodo, fuente primaria ni comparables, estas cifras no bastan para establecer que la rentabilidad sea sostenible o atribuible a mejoras operativas y no a condiciones cíclicas. [AOIF, fecha no especificada]
+
+El resumen de valoración de DDD describe una cotización de referencia de USD 166,35 y un consenso de precio objetivo de USD 208,37 al 2026-12-31. Esa diferencia puede ser indicativa de expectativas de mercado, pero no prueba infravaloración: el material no identifica la metodología, las estimaciones subyacentes ni la fuente del consenso.
 
 ## 6. Riesgos y Contra-Tesis
 
+### Caso bajista
+
+La tesis puede deteriorarse si el precio del oro cae, los costos aumentan, la producción resulta inferior a lo previsto o la expansión de proyectos no genera los beneficios esperados. La calidad de los activos y la diversificación descritas en los análisis no aíslan a AEM del ciclo de materias primas ni de riesgos propios de la minería.
+
 ### Riesgos principales
 
-| Riesgo | Impacto | Probabilidad informada | Implicación |
+| Riesgo | Impacto indicado | Probabilidad indicada | Implicación |
 |---|---|---|---|
-| Descenso del precio del oro u otros metales | Alto | Media | Puede reducir ingresos, márgenes, caja y valoración. |
-| Inflación de costos operativos o de capital | Alto | Media | Energía, mano de obra, materiales y servicios pueden erosionar márgenes. |
-| Menor ley del mineral o productividad | Alto | Media en la evaluación AOIF para el riesgo combinado de negocio | Puede reducir la producción vendible o elevar costos unitarios. |
-| Ejecución de expansiones y proyectos | No cuantificado | No cuantificada | Retrasos, costos superiores o resultados operativos inferiores afectarían los beneficios esperados. |
-| Riesgos ESG, permisos y comunidades | No cuantificado | No cuantificada | La actividad minera implica riesgos ambientales, de seguridad laboral, relaciones comunitarias y cumplimiento de permisos. |
+| Caída sostenida del precio del oro | Alto | Media en DDD; alta en AOIF para variaciones del precio de metales | Puede reducir ingresos, márgenes, caja y valor económico de las reservas. |
+| Aumento de costos de energía, insumos, mano de obra o procesamiento | Alto | Media | Puede erosionar márgenes incluso si la producción se mantiene. |
+| Riesgo operativo y de ejecución de proyectos | No cuantificado | No cuantificada | Retrasos o costos superiores podrían aplazar beneficios de expansión. |
+| Riesgos de permisos, agua, relaves, cierre, seguridad y relaciones comunitarias | No cuantificado | No cuantificada | Pueden afectar continuidad, costos, calendario y licencia social para operar. |
+| Falta de claridad financiera sobre deuda y liquidez | No cuantificado | No cuantificada | Impide evaluar resistencia ante caídas del oro o necesidades de inversión elevadas. |
+| Gestión de capital y alineamiento de insiders | No cuantificado | No cuantificada | La evaluación disponible señala alineamiento débil y asignación de capital neutral, sin evidencia detallada. |
 
-Los riesgos cíclicos de precio y costos también son pertinentes para pares como [[NEM]], [[CDE]] y [[HL]].
+Los riesgos ESG y de cadena de suministro se califican como de riesgo medio en DDD; esa calificación es general y no está acompañada de métricas por activo o jurisdicción. Las exposiciones sectoriales pueden ser comparables, con diferencias de negocio, a las de [[NEM]], [[CDE]] y [[HL]].
 
-### Contra-tesis y falsación
+### Triggers de falsación o revisión negativa
 
-El mercado podría estar valorando correctamente la incertidumbre sobre precio del oro, costos, producción y ejecución. La cartera de activos y la escala no bastan por sí solas para asegurar retornos superiores ni para compensar un ciclo adverso.
-
-La tesis favorable se debilitaría si los resultados operativos mostraran deterioro sostenido de producción o costos, si la expansión de Kittila no se completara según lo esperado o no redujera costos, o si los estados financieros confirmaran un perfil de liquidez y deuda menos sólido de lo supuesto. Los umbrales concretos para estos triggers no están disponibles.
+- Caída persistente de producción, disponibilidad, ley del mineral o recuperación frente a los planes de la compañía.
+- Aumento estructural de costos unitarios que no se compense con precio realizado o eficiencia.
+- Retrasos, sobrecostos o ausencia de reducción de costos asociada a la expansión de Kittila.
+- Deterioro de la liquidez o apalancamiento elevado que limite inversión, dividendos u operaciones.
+- Evidencia de que los indicadores financieros reportados no son comparables o no se reconcilian con estados financieros auditados.
+- Incidentes, cambios regulatorios o conflictos comunitarios que afecten permisos o continuidad operativa.
 
 ## 7. Catalizadores y Timeline
 
-Las fechas de los eventos no están especificadas. Los horizontes y probabilidades reflejan las estimaciones del análisis recibido, no probabilidades verificadas de mercado.
+Las probabilidades e impactos siguientes son estimaciones del expediente DDD, no probabilidades independientes verificadas. No se proporcionaron fechas de calendario para los eventos.
 
-| Catalizador | Horizonte | Probabilidad informada | Impacto potencial | Estado y evidencia |
+| Catalizador | Horizonte indicado | Probabilidad estimada | Impacto potencial | Estado y evidencia |
 |---|---|---:|---|---|
-| Mejora sostenida del precio del oro, incluida la referencia a un rally por encima de USD 2.200/oz | Medio | 40 %; antes 45 % | Alto | Vigente en DDD. No se aportó una serie ni fuente primaria que confirme si se alcanzó el umbral o su persistencia. |
-| Finalización de la expansión de Kittila y reducción de costos unitarios | Medio | 35 %; sin cambio | Alto | Vigente en DDD. No hay evidencia primaria nueva sobre finalización, costos o cronograma. |
-| Resultados operativos y financieros que confirmen mejoras sostenibles de producción o costos, junto con evidencia de valoración | Medio | 40 % | Alto | Catalizador de validación identificado por DDD; falta fecha esperada y definición de métricas de confirmación. |
+| Mejora sostenida del precio del oro y expansión de márgenes y caja | Medio | 40% | Alto | Vigente en el expediente; faltan datos recientes de precio, costos y márgenes para confirmar progreso. |
+| Finalización de la expansión de Kittila y reducción de costos unitarios | Medio | 35% | Alto | Vigente en el expediente; falta verificación primaria reciente del estado y efecto económico. |
+| Publicación de resultados operativos y financieros que demuestren caja resiliente ante variaciones del oro | Medio | 45% | Alto | Catalizador identificado como posible cambio en la percepción del mercado; no se especifica fecha de publicación. |
 
-El contexto DDD reporta una cotización observada de **USD 169,61 al 2026-12-01** y un consenso de precio objetivo de **USD 207,87**, con dispersión amplia. No se especifica en el resumen la fuente del consenso ni su período de referencia. Estos datos no confirman por sí solos que haya un catalizador ni que el mercado esté equivocado.
+Los catalizadores relacionados con el oro afectan también a productores como [[NEM]], aunque la magnitud del efecto depende de sus costos, activos y cobertura de producción. No se proporcionó un calendario de resultados, hitos regulatorios ni fechas previstas para la expansión de Kittila.
 
 ## 8. Marco de Valoración
 
-**Conclusión disponible:** DDD clasifica la opinión de valoración como **justa**, pero considera **incierta** la conclusión sobre un posible error del mercado. AOIF indica que no puede estimarse el valor intrínseco con la información proporcionada y que el margen de seguridad es insuficiente para una conclusión.
+La valoración debe separar el valor de los activos y su capacidad de producción de la variación cíclica del precio del oro. Los múltiplos PER 13,57 y EV/EBITDA 7,55 reportados por AOIF no tienen fecha ni supuestos identificados; no permiten determinar por sí solos el valor intrínseco ni un margen de seguridad. AOIF califica el margen de seguridad como insuficiente y señala que el valor intrínseco no puede estimarse rigurosamente con los datos disponibles. [AOIF, fecha no especificada]
 
-Para una minera de oro, la valoración debería considerar flujos de caja normalizados a través del ciclo, supuestos explícitos de precios de metales, producción, costos, capex, impuestos, vida de mina, inversiones de desarrollo y estructura de capital. La información disponible no permite construir ni validar esos supuestos.
+DDD registra una opinión de valoración “justo”, pero también clasifica como “incierto” el posible error de valoración del mercado. El precio de referencia de USD 166,35 y el consenso de USD 208,37 al 2026-12-31 son observaciones reportadas, no una valoración independiente. Los escenarios DDD para el 2027-12-31 son:
 
-**Referencias de valoración recibidas:**
-
-| Referencia | Valor | Precaución |
+| Escenario | Precio objetivo usado como ancla | Interpretación en el expediente |
 |---|---:|---|
-| Cotización observada | USD 169,61 al 2026-12-01 | Fuente no identificada en el resumen. |
-| Consenso de precio objetivo | USD 207,87 | Fuente, período y dispersión completa no identificados. |
-| Extremo bajo observado del consenso, usado como ancla de escenario bajista | USD 90 | No es una valoración independiente ni una estimación de valor intrínseco. |
-| Extremo alto observado del consenso, usado como ancla de escenario alcista | USD 253 | No es una valoración independiente ni una estimación de valor intrínseco. |
-| PER | 13,82 | Fecha, fuente y definición no especificadas. |
-| EV/EBITDA | 7,82 | Fecha, fuente y definición no especificadas. |
+| Bear | USD 90 | Extremo inferior del rango observado de objetivos; no es una valoración independiente. |
+| Bull | USD 253 | Extremo superior del rango observado de objetivos; no es una valoración independiente. |
 
-DDD presenta escenarios al horizonte **2027-12-02**, con fecha de análisis **2026-12-02**, en USD: **BEAR: USD 90** y **BULL: USD 253**. Sus racionales indican que ambos precios se toman únicamente de extremos observados del consenso y no constituyen una valoración fundamental. No se proporcionan escenario base, probabilidades, supuestos operativos ni sensibilidad cuantificada.
+Estos valores deben tratarse como anclas de escenario, no como estimaciones fundamentadas de valor intrínseco: no se aportan supuestos de precio del oro, producción, costos, inversiones, deuda o múltiplos. No es apropiado inferir precisión de un rango construido con objetivos de analistas sin conocer sus fuentes y metodologías.
+
+Una valoración más robusta debería incluir:
+
+- Escenarios de precio del oro y sensibilidad de márgenes, caja y valor de activos.
+- Producción, costos unitarios, recuperación, reservas y vida útil de minas por activo.
+- Capex de mantenimiento y crecimiento, además de una conciliación de flujo de caja libre.
+- Deuda, caja, vencimientos y liquidez.
+- Un análisis de valor presente de activos o flujo de caja normalizado a través del ciclo, contrastado con múltiplos de pares como [[NEM]] y otros productores pertinentes.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. **Estados financieros y resultados:** ¿Qué muestran los documentos primarios más recientes sobre producción, costos, capex, flujo de caja operativo y FCF? ¿A qué períodos y definiciones corresponden las cifras de crecimiento, margen operativo y ROIC reportadas por AOIF?
-2. **Liquidez y deuda:** ¿Cuáles son la deuda bruta y neta, caja disponible, vencimientos, líneas de liquidez y monedas de financiación?
-3. **Operaciones:** ¿Cuáles son la producción, ley del mineral, costos unitarios y perspectivas de cada mina? ¿Cómo se distribuyen producción, reservas y vida de mina entre activos?
-4. **Kittila:** ¿Cuál es el cronograma verificable de la expansión? ¿Se completó? ¿Qué cambio de capacidad o reducción de costos se ha observado frente a la línea base?
-5. **Capital y proyectos:** ¿Qué capex de mantenimiento y crecimiento se requiere? ¿Qué proyectos, extensiones o descubrimientos cuentan con permisos, financiación y retornos estimados?
-6. **Valoración:** ¿Cuál es el origen, fecha y metodología de la cotización, el consenso y los múltiplos? ¿Qué supuestos de precio de oro, producción, costos y capex justificarían un valor intrínseco?
-7. **Management y gobierno:** ¿Qué muestran las divulgaciones primarias sobre remuneración, propiedad de insiders, incentivos de desempeño, composición del consejo y decisiones recientes de asignación de capital?
-8. **ESG y comunidades:** ¿Qué riesgos materiales de permisos, seguridad, ambiente, agua y relaciones comunitarias existen por operación? ¿Cómo se gestionan y qué indicadores verificables se publican?
-9. **Comparación sectorial:** ¿Cómo se comparan costos, producción, reservas, retornos y apalancamiento de AEM con [[NEM]], [[CDE]] y [[HL]] usando métricas homogéneas?
+1. ¿Cuál es la moneda del FCF TTM de 4.170.000.000 atribuido a stockanalysis.com y a qué periodo exacto corresponde? ¿Cómo se reconcilia con los estados financieros auditados?
+2. ¿Por qué AOIF reporta FCF yield de cero y considera no evaluable la conversión de FCF, mientras DDD recoge un FCF TTM positivo? ¿Difieren los periodos, definiciones o fuentes?
+3. ¿Cuáles son la deuda bruta y neta, los vencimientos, la liquidez disponible y el apalancamiento bajo distintos precios del oro?
+4. ¿A qué periodos corresponden las cifras de crecimiento de ingresos, margen operativo, ROIC, PER y EV/EBITDA, y cuál es su fuente primaria?
+5. ¿Cómo han evolucionado producción, ley del mineral, recuperación, disponibilidad, costos unitarios y vida útil de reservas por mina?
+6. ¿Cuál es el estado verificable de la expansión de Kittila, su presupuesto, calendario y reducción de costos esperada?
+7. ¿Qué proporción de la producción y los ingresos corresponde a cada metal, mina y jurisdicción? ¿Qué concentración persiste pese a la diversificación descrita?
+8. ¿Qué exposición tiene la compañía a cambios en energía, salarios, insumos, servicios, permisos, agua, relaves y cierre de minas?
+9. ¿Qué evidencia respalda las evaluaciones de calidad del management, asignación de capital neutral y alineamiento débil de insiders?
+10. ¿Cuál es la composición del consejo, su independencia y la experiencia relevante de sus integrantes?
+11. ¿Qué fuentes y metodologías sostienen el precio de referencia, el consenso de objetivos y el rango de escenarios de DDD? ¿Qué supuestos incorporan?
+12. ¿Qué hitos operativos, regulatorios y financieros tienen fechas públicas confirmadas y cómo se actualizarán las probabilidades de los catalizadores?
 
-**Estado de la decisión:** pendiente de validación con información primaria. Los análisis recibidos no aportan enlaces ni citas a documentos fuente; las cifras y catalizadores deben verificarse antes de usarse para una decisión de inversión.
+**Fuentes del expediente:** análisis DDD y AOIF suministrados para esta entrada. DDD fija su corte de valoración al 2026-12-31; AOIF no especifica fecha para las métricas incluidas. No se proporcionaron enlaces a documentos primarios, por lo que las cifras y evaluaciones señaladas como pendientes deben verificarse antes de usarse como base de decisión.
 
 ---
 
