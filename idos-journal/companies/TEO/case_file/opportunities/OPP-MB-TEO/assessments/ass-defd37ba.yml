@@ -1,0 +1,32 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: RESEARCH_REQUIRED'
+- 'Market error: No se valida un error de valoración: el paquete no contiene un método
+  de valoración ni inputs suficientes para contrastarlo con la cotización.'
+- 'Thesis: La tesis a investigar es si la generación de caja y el desempeño operativo
+  de Telecom Argentina pueden sostener una expansión de valor, frente a los riesgos
+  de endeudamiento y de volatilidad del negoc'
+generated_at: '2026-12-31T22:33:05.567949-03:00'
+id: ass-defd37ba
+recommendation: REVIEW
+risks:
+- fuentes:
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/TEO/statistics/
+  riesgo: La razón corriente reportada fue 0,65x al 2026-09-30; es inferior a 1, pero
+    superior al umbral de observación 0,5x.
+- fuentes:
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/teo/financials/
+  riesgo: El saldo reportado de efectivo e inversiones y el de deuda muestran deuda
+    neta positiva al 2026-09-30; no puede calcularse deuda neta/EBITDA con unidades
+    compatibles verificadas.
+- fuentes:
+  - name: yfinance
+    url: https://finance.yahoo.com/quote/TEO/history/
+  riesgo: La volatilidad a 90 días fue 37,78% al 2026-10-23, según la observación
+    de mercado incluida en el intake.
+score: 60
+status: COMPLETED
+version: '3.0'

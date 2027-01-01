@@ -49,142 +49,146 @@ hypotheses:
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento orgánico de ingresos de FY2027 es inferior a 2%.
+  - condition: Los ingresos TTM reportados para el período terminado el 2027-09-25
+      son inferiores a USD 49.719 millones.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La empresa reporta contracción orgánica interanual en al menos dos
-      trimestres de FY2027.
+  - condition: La compañía informa una contracción de ingresos orgánicos en los cuatro
+      trimestres que terminan en la fecha objetivo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El crecimiento orgánico de ingresos de FY2027 es inferior a 2%.
-  - La empresa reporta contracción orgánica interanual en al menos dos trimestres
-    de FY2027.
-  horizon: medio
+  - Los ingresos TTM reportados para el período terminado el 2027-09-25 son inferiores
+    a USD 49.719 millones.
+  - La compañía informa una contracción de ingresos orgánicos en los cuatro trimestres
+    que terminan en la fecha objetivo.
+  horizon: corto
   id: H1-OPP-MB-TMO
   opportunity_id: OPP-MB-TMO
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 4.0
+    deadline: '2027-09-25'
+    expected: 49719.0
     met: null
-    metric: Crecimiento orgánico de ingresos en FY2027
-    prediction: En el ejercicio fiscal 2027, TMO reportará crecimiento orgánico de
-      ingresos de al menos 4% frente al ejercicio fiscal 2026, excluyendo adquisiciones,
-      desinversiones y efecto cambiario según la definición de la empresa.
-    unit: '%'
-  priority: critical
+    metric: Ingresos TTM
+    prediction: Los ingresos TTM del período terminado el 2027-09-25 alcanzarán al
+      menos USD 49.719 millones, frente a USD 47.351 millones al 2026-09-26. La comparación
+      deberá considerar cambios de perímetro y tipo de cambio divulgados por la compañía.
+    unit: USD millones
+  priority: important
   probability: 0.5
-  rationale: La empresa combina instrumentos, consumibles y servicios para ciencias
-    de la vida y biofarmacia. Una mejora sostenida del gasto de clientes y de la utilización
-    de laboratorios debería traducirse en mayores ventas orgánicas; sin embargo, la
-    información disponible no confirma que esa recuperación ya sea duradera.
-  review_trigger: Dejar de creerla si, al publicar los resultados de FY2027, el crecimiento
-    orgánico anual es inferior a 2%, o antes si TMO comunica una reducción estructural
-    de la demanda en sus principales mercados.
+  rationale: La compañía combina instrumentos, productos de laboratorio, diagnósticos
+    y servicios biofarmacéuticos. Esa diversificación puede sostener el crecimiento
+    de ventas, aunque la información disponible no permite cuantificar el crecimiento
+    por segmento ni la demanda subyacente.
+  review_trigger: Dejar de creerla si, al publicarse los resultados del período terminado
+    el 2027-06-26, los ingresos TTM son inferiores a USD 48.500 millones y la dirección
+    no eleva su previsión de ventas para el resto del horizonte.
   secondary_hypotheses: []
-  statement: La recuperación de la demanda de instrumentos y servicios de laboratorio
-    permitirá a TMO acelerar el crecimiento orgánico de sus ingresos durante 2027.
+  statement: Los ingresos de Thermo Fisher crecerán al menos un 5% respecto al nivel
+    TTM informado al 2026-09-26.
   status: ACTIVE
   ticker: TMO
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El FCF de FY2027 es igual o inferior al de FY2026.
+  - condition: El FCF TTM divulgado para el período terminado el 2027-09-25 es inferior
+      a USD 8.204 millones.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La conversión de flujo de caja operativo a utilidad neta disminuye
-      frente a FY2026 y el FCF no crece al menos 10%.
+  - condition: El margen FCF TTM calculado con la definición de la compañía es inferior
+      a 16,5% en dos publicaciones trimestrales consecutivas dentro del horizonte.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El FCF de FY2027 es igual o inferior al de FY2026.
-  - La conversión de flujo de caja operativo a utilidad neta disminuye frente a FY2026
-    y el FCF no crece al menos 10%.
-  horizon: medio
+  - El FCF TTM divulgado para el período terminado el 2027-09-25 es inferior a USD
+    8.204 millones.
+  - El margen FCF TTM calculado con la definición de la compañía es inferior a 16,5%
+    en dos publicaciones trimestrales consecutivas dentro del horizonte.
+  horizon: corto
   id: H2-OPP-MB-TMO
   opportunity_id: OPP-MB-TMO
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 10.0
+    deadline: '2027-09-25'
+    expected: 8204.0
     met: null
-    metric: Crecimiento del FCF FY2027 frente a FY2026
-    prediction: El FCF de FY2027, calculado como flujo de caja operativo menos inversiones
-      de capital, será al menos 10% superior al FCF de FY2026.
-    unit: '%'
+    metric: FCF TTM
+    prediction: El FCF TTM del período terminado el 2027-09-25 será de al menos USD
+      8.204 millones, equivalente a un margen mínimo de 16,5% sobre los ingresos TTM
+      de referencia de USD 49.719 millones de H1.
+    unit: USD millones
   priority: critical
   probability: 0.5
-  rationale: El FCF TTM reportado es positivo y supera el de FY2025, pero ese dato
-    aislado no demuestra durabilidad. La hipótesis es que el crecimiento de ingresos,
-    la conversión de beneficios en efectivo y una inversión de capital controlada
-    sostendrán la recuperación.
-  review_trigger: Dejar de creerla si los resultados de FY2027 muestran crecimiento
-    del FCF inferior a 10%; abandonarla antes si dos trimestres consecutivos de 2027
-    registran una caída interanual del FCF acumulado de doce meses.
+  rationale: El FCF TTM informado de USD 7.596 millones sobre ingresos TTM de USD
+    47.351 millones equivale a un margen aproximado de 16,0%. Sostener o elevarlo
+    requeriría que el crecimiento de caja operativa supere el efecto de inversiones,
+    capital de trabajo y otros usos de efectivo; el paquete no permite validar la
+    tendencia de esos componentes.
+  review_trigger: Dejar de creerla si una publicación trimestral anterior a la fecha
+    objetivo muestra margen FCF TTM inferior a 15,0% y la compañía atribuye la caída
+    a factores que espera que persistan durante al menos los dos trimestres siguientes.
   secondary_hypotheses:
   - H1-OPP-MB-TMO
-  statement: El flujo de caja libre de TMO crecerá en FY2027 y confirmará que el FCF
-    TTM superior al de FY2025 no es una mejora transitoria.
+  statement: Thermo Fisher mantendrá o mejorará su conversión de ingresos en flujo
+    de caja libre y alcanzará un margen FCF TTM de al menos 16,5%.
   status: ACTIVE
   ticker: TMO
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total de TMO queda por debajo del S&P 500 en el periodo.
+  - condition: El múltiplo capitalización bursátil/FCF TTM calculado con la metodología
+      indicada supera 30 veces el 2027-12-31.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La ventaja de rendimiento total de TMO frente al S&P 500 es inferior
-      a 10 puntos porcentuales.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La relación deuda neta/EBITDA aumenta frente al dato de partida y el
-      FCF de FY2027 no crece al menos 10% frente a FY2026.
+  - condition: El FCF TTM publicado más recientemente al cierre de 2027 es inferior
+      a USD 7.596 millones y la capitalización bursátil no disminuye lo suficiente
+      para mantener el múltiplo en 30 veces o menos.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total de TMO queda por debajo del S&P 500 en el periodo.
-  - La ventaja de rendimiento total de TMO frente al S&P 500 es inferior a 10 puntos
-    porcentuales.
-  - La relación deuda neta/EBITDA aumenta frente al dato de partida y el FCF de FY2027
-    no crece al menos 10% frente a FY2026.
-  horizon: largo
+  - El múltiplo capitalización bursátil/FCF TTM calculado con la metodología indicada
+    supera 30 veces el 2027-12-31.
+  - El FCF TTM publicado más recientemente al cierre de 2027 es inferior a USD 7.596
+    millones y la capitalización bursátil no disminuye lo suficiente para mantener
+    el múltiplo en 30 veces o menos.
+  horizon: medio
   id: H3-OPP-MB-TMO
   opportunity_id: OPP-MB-TMO
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-12-02'
-    expected: 10.0
+    deadline: '2027-12-31'
+    expected: 30.0
     met: null
-    metric: Rendimiento total de TMO menos rendimiento total del S&P 500
-    prediction: Entre el cierre del 2 de diciembre de 2026 y el 2 de diciembre de
-      2028, el rendimiento total de TMO, incluidos dividendos, superará en al menos
-      10 puntos porcentuales el rendimiento total del S&P 500.
-    unit: puntos porcentuales
-  priority: important
+    metric: Capitalización bursátil/FCF TTM
+    prediction: El 2027-12-31, la capitalización bursátil dividida por el FCF TTM
+      más reciente divulgado será igual o inferior a 30 veces. El múltiplo se calculará
+      usando acciones en circulación y precio de cierre de esa fecha, y el FCF TTM
+      publicado más recientemente.
+    unit: veces
+  priority: informational
   probability: 0.5
-  rationale: Un FCF creciente puede mejorar la capacidad de reducir deuda o financiar
-    inversiones y, si los inversores lo consideran sostenible, respaldar una mejor
-    valoración. La deuda neta reportada equivale aproximadamente a 2,91 veces EBITDA,
-    lo que hace relevante comprobar también la evolución del apalancamiento; estos
-    datos no garantizan una revalorización.
-  review_trigger: Dejar de creerla el 2028-12-02 si TMO no supera al S&P 500 por al
-    menos 10 puntos porcentuales; abandonarla antes si la empresa reduce su previsión
-    de FCF y aumenta el apalancamiento neto durante dos informes trimestrales consecutivos.
+  rationale: El paquete aporta FCF TTM, pero no precio, capitalización, deuda neta,
+    múltiplo actual ni hipótesis de valoración de analistas. Por ello, no demuestra
+    infravaloración ni un error del mercado; esta hipótesis plantea únicamente un
+    umbral futuro, verificable con datos públicos, y es sensible tanto al precio de
+    la acción como a la generación de caja.
+  review_trigger: Dejar de creerla si, después de una publicación trimestral de 2027,
+    el múltiplo calculado con el FCF TTM divulgado supera 35 veces y permanece por
+    encima de ese nivel durante 20 sesiones bursátiles consecutivas.
   secondary_hypotheses:
   - H2-OPP-MB-TMO
-  statement: La mejora del FCF y la reducción del apalancamiento permitirán que la
-    acción de TMO supere al mercado amplio en un horizonte de dos años.
+  statement: La valoración de mercado de Thermo Fisher, medida como capitalización
+    bursátil sobre FCF TTM, no superará 30 veces al cierre de 2027.
   status: ACTIVE
   ticker: TMO
   version: 1

@@ -1,149 +1,224 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento orgánico de ventas de foodservice en FY 2027 es inferior
-      a 2%.
+  - condition: El crecimiento acumulado de ventas orgánicas en el período medido es
+      inferior al 6%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El crecimiento agregado de ventas orgánicas de Sysco es negativo en
-      FY 2027.
+  - condition: Las ventas netas aumentan, pero la contribución de adquisiciones supera
+      la mitad del aumento y el crecimiento orgánico no alcanza el umbral.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La empresa deja de divulgar información suficiente para distinguir
+      el crecimiento orgánico de adquisiciones y otros efectos.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El crecimiento orgánico de ventas de foodservice en FY 2027 es inferior a 2%.
-  - El crecimiento agregado de ventas orgánicas de Sysco es negativo en FY 2027.
+  - El crecimiento acumulado de ventas orgánicas en el período medido es inferior
+    al 6%.
+  - Las ventas netas aumentan, pero la contribución de adquisiciones supera la mitad
+    del aumento y el crecimiento orgánico no alcanza el umbral.
+  - La empresa deja de divulgar información suficiente para distinguir el crecimiento
+    orgánico de adquisiciones y otros efectos.
   horizon: medio
   id: H1-OPP-MB-SYY
   opportunity_id: OPP-MB-SYY
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-09-30'
-    expected: 3.5
+    deadline: '2028-12-31'
+    expected: 6.0
     met: null
-    metric: Crecimiento orgánico de ventas de foodservice en FY 2027
-    prediction: En el ejercicio fiscal que termina en junio de 2027, las ventas orgánicas
-      de foodservice crecerán entre 2% y 5% frente a FY 2026, según la definición
-      reportada por Sysco.
-    unit: '% interanual; rango previsto 2%-5%'
+    metric: Crecimiento acumulado de ventas orgánicas en 24 meses
+    prediction: En el período de 24 meses que termina el 2028-12-31, las ventas orgánicas
+      acumuladas de Sysco crecerán al menos un 6% frente a las del período comparable
+      de 24 meses anterior, según la definición de ventas orgánicas reportada por
+      la empresa.
+    unit: porcentaje mínimo
   priority: important
   probability: 0.5
-  rationale: La información disponible indica crecimiento de ingresos entre FY 2023
-    y FY 2026. La recurrencia de las compras de restaurantes y otros clientes de foodservice
-    puede sostener el crecimiento, aunque no demuestra por sí sola ganancias de cuota
-    ni poder de fijación de precios.
-  review_trigger: Dejar de creerla si el informe anual de FY 2027 informa crecimiento
-    orgánico de foodservice inferior a 2%, o si Sysco comunica antes una contracción
-    persistente de volúmenes en ese negocio.
+  rationale: La distribución a restaurantes y otros clientes de foodservice puede
+    crecer con la actividad de esos clientes y con la ampliación de relaciones comerciales.
+    Sin datos aportados sobre mercado direccionable, cuota o volúmenes, la tesis debe
+    verificarse con ventas orgánicas divulgadas por la empresa, separadas del efecto
+    de precios, divisas y adquisiciones.
+  review_trigger: Dejar de creerla si, en dos reportes trimestrales consecutivos publicados
+    antes del 2028-12-31, el crecimiento orgánico interanual es negativo o la empresa
+    reduce su perspectiva de ventas orgánicas por debajo del umbral de esta hipótesis.
   secondary_hypotheses: []
-  statement: Sysco mantendrá crecimiento orgánico de ventas en foodservice durante
-    el ejercicio fiscal 2027, apoyado por la demanda recurrente de sus clientes y
-    su capacidad de distribución.
+  statement: Sysco aumentará sus ventas netas mediante crecimiento orgánico de clientes
+    y volúmenes de foodservice, sin depender principalmente de adquisiciones.
   status: ACTIVE
   ticker: SYY
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El FCF de FY 2027 dividido por ventas netas es inferior a 1,0%.
+  - condition: El FCF de los 12 meses terminados en la fecha objetivo es inferior
+      a USD 2.300 millones.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La deuda neta sobre EBITDA ajustado supera 3,5 veces al cierre de FY
-      2027.
+  - condition: La cifra supera el umbral únicamente por una reducción puntual de inversiones
+      de capital que la empresa identifique como no sostenible.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Sysco registra FCF negativo en FY 2027.
+  - condition: Cambios en la definición contable impiden una comparación consistente
+      con la referencia indicada.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El FCF de FY 2027 dividido por ventas netas es inferior a 1,0%.
-  - La deuda neta sobre EBITDA ajustado supera 3,5 veces al cierre de FY 2027.
-  - Sysco registra FCF negativo en FY 2027.
+  - El FCF de los 12 meses terminados en la fecha objetivo es inferior a USD 2.300
+    millones.
+  - La cifra supera el umbral únicamente por una reducción puntual de inversiones
+    de capital que la empresa identifique como no sostenible.
+  - Cambios en la definición contable impiden una comparación consistente con la referencia
+    indicada.
   horizon: medio
   id: H2-OPP-MB-SYY
   opportunity_id: OPP-MB-SYY
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-09-30'
-    expected: 1.2
+    deadline: '2028-12-31'
+    expected: 2300.0
     met: null
-    metric: Margen de FCF en FY 2027
-    prediction: Para FY 2027, el FCF representará al menos 1,0% de las ventas netas
-      y la deuda neta sobre EBITDA ajustado, calculada con la definición de la compañía,
-      no superará 3,5 veces.
-    unit: '% de ventas netas; mínimo previsto 1,0%'
+    metric: Flujo de caja libre de los últimos 12 meses
+    prediction: El flujo de caja libre de los 12 meses terminados el 2028-12-31 será
+      de al menos USD 2.300 millones, calculado como flujo de caja operativo menos
+      inversiones de capital y con una definición consistente con la utilizada para
+      la referencia TTM.
+    unit: millones de USD
   priority: critical
   probability: 0.5
-  rationale: El contexto disponible señala FCF positivo, pero variable, y deuda neta.
-    La generación recurrente de caja es necesaria para atender deuda, dividendos e
-    inversión; una conversión débil podría limitar la flexibilidad financiera incluso
-    si los ingresos siguen creciendo.
-  review_trigger: Dejar de creerla al publicarse el informe anual de FY 2027 si el
-    margen de FCF es inferior a 1,0% o el apalancamiento supera 3,5 veces; también
-    si la compañía advierte antes que no espera generar FCF positivo en el ejercicio.
+  rationale: La escala de distribución puede generar caja si el crecimiento de ventas
+    se convierte en efectivo operativo y no exige aumentos desproporcionados de capital
+    de trabajo o inversión. El FCF TTM informado es una referencia útil, pero por
+    sí solo no demuestra persistencia ni mejora futura.
+  review_trigger: Dejar de creerla si un reporte publicado antes del 2028-12-31 muestra
+    FCF de los últimos 12 meses inferior a USD 2.000 millones y la empresa no atribuye
+    la caída a un factor temporal cuantificado con reversión prevista dentro de los
+    siguientes 12 meses.
   secondary_hypotheses:
   - H1-OPP-MB-SYY
-  statement: Sysco sostendrá una conversión de ventas a flujo de caja libre suficiente
-    para financiar operaciones e inversiones sin que la variabilidad del FCF se traduzca
-    en un deterioro material del apalancamiento.
+  statement: El crecimiento de Sysco se traducirá en una generación de flujo de caja
+    libre mayor que la referencia TTM de USD 2.193 millones indicada al corte de investigación.
   status: ACTIVE
   ticker: SYY
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de SYY iguala o supera la de XLP entre las fechas
-      de inicio y término especificadas.
+  - condition: El margen bruto de los 12 meses terminados en la fecha objetivo es
+      inferior a 18,3%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: SYY supera a XLP en al menos 5 puntos porcentuales, aun sin alcanzar
-      las condiciones operativas indicadas.
+  - condition: La empresa cambia la clasificación de costes de modo que la cifra deja
+      de ser comparable y no proporciona una conciliación.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El margen cumple el umbral solo por un efecto contable no recurrente
+      identificado por la empresa.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de SYY iguala o supera la de XLP entre las fechas de inicio
-    y término especificadas.
-  - SYY supera a XLP en al menos 5 puntos porcentuales, aun sin alcanzar las condiciones
-    operativas indicadas.
+  - El margen bruto de los 12 meses terminados en la fecha objetivo es inferior a
+    18,3%.
+  - La empresa cambia la clasificación de costes de modo que la cifra deja de ser
+    comparable y no proporciona una conciliación.
+  - El margen cumple el umbral solo por un efecto contable no recurrente identificado
+    por la empresa.
   horizon: medio
   id: H3-OPP-MB-SYY
   opportunity_id: OPP-MB-SYY
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
-    expected: -5.0
+    deadline: '2028-12-31'
+    expected: 18.3
     met: null
-    metric: Rentabilidad total relativa de SYY frente a XLP
-    prediction: Entre el cierre del 2026-12-02 y el cierre del 2027-12-02, la rentabilidad
-      total de SYY, incluidos dividendos, será al menos 5 puntos porcentuales inferior
-      a la rentabilidad total de XLP, salvo que los resultados publicados antes de
-      esa fecha muestren crecimiento orgánico de foodservice de al menos 4% y mejora
-      interanual del margen operativo.
-    unit: puntos porcentuales en 12 meses
+    metric: Margen bruto de los últimos 12 meses
+    prediction: El margen bruto de los 12 meses terminados el 2028-12-31 será de al
+      menos 18,3%, calculado como ventas menos coste de ventas dividido por ventas.
+    unit: porcentaje mínimo
   priority: important
   probability: 0.5
-  rationale: 'El crecimiento histórico de ingresos y el FCF positivo no bastan para
-    justificar una prima de valoración: faltan datos que validen retornos sobre capital,
-    ventajas competitivas y crecimiento rentable. Sin esa evidencia, una valoración
-    exigente podría limitar la rentabilidad relativa de la acción. La predicción es
-    condicional y no presupone que el precio actual esté sobrevalorado.'
-  review_trigger: Dejar de creerla si SYY iguala o supera la rentabilidad total de
-    XLP al 2027-12-02, o antes si resultados publicados muestran simultáneamente crecimiento
-    orgánico de foodservice de al menos 4% y expansión interanual del margen operativo.
+  rationale: La capacidad de trasladar cambios en costes de alimentos, transporte
+    y mano de obra a los precios cobrados afecta cuánto crecimiento de ventas queda
+    disponible para cubrir gastos operativos y generar caja. El margen bruto TTM de
+    18,54% es una referencia, no prueba de expansión duradera.
+  review_trigger: Dejar de creerla si dos reportes trimestrales consecutivos publicados
+    antes del 2028-12-31 muestran margen bruto de los últimos 12 meses inferior a
+    18,3% y la empresa no informa una causa temporal con plazo de reversión explícito.
   secondary_hypotheses:
   - H1-OPP-MB-SYY
+  statement: Sysco conservará una rentabilidad bruta cercana o superior a la referencia
+    TTM de 18,54%, evitando que el crecimiento de ventas se obtenga a costa de una
+    erosión material del margen bruto.
+  status: ACTIVE
+  ticker: SYY
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La rentabilidad total acumulada de SYY menos la del S&P 500 es inferior
+      a 5 puntos porcentuales al 2028-12-31.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La comparación no puede calcularse con precios ajustados por dividendos
+      y eventos corporativos en ambas series.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La acción solo supera al índice por un cambio metodológico o error
+      de datos posteriormente corregido.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La rentabilidad total acumulada de SYY menos la del S&P 500 es inferior a 5 puntos
+    porcentuales al 2028-12-31.
+  - La comparación no puede calcularse con precios ajustados por dividendos y eventos
+    corporativos en ambas series.
+  - La acción solo supera al índice por un cambio metodológico o error de datos posteriormente
+    corregido.
+  horizon: medio
+  id: H4-OPP-MB-SYY
+  opportunity_id: OPP-MB-SYY
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-12-31'
+    expected: 5.0
+    met: null
+    metric: Rentabilidad total relativa de SYY frente al S&P 500 en 24 meses
+    prediction: La rentabilidad total de SYY, incluidos dividendos reinvertidos, superará
+      la del S&P 500 en al menos 5 puntos porcentuales entre el cierre del 2026-12-31
+      y el cierre del 2028-12-31.
+    unit: puntos porcentuales de exceso de rentabilidad
+  priority: informational
+  probability: 0.5
+  rationale: Una conversión sostenida de crecimiento en caja y márgenes estables podría
+    respaldar la percepción de calidad y reducir el riesgo de que la acción dependa
+    únicamente de expectativas de crecimiento. El contexto no aporta precio, valoración
+    inicial ni estimaciones de mercado, por lo que esta hipótesis es una prueba de
+    desempeño relativo, no una afirmación de infravaloración.
+  review_trigger: Abandonar la hipótesis antes de la fecha objetivo si al 2028-06-30
+    la rentabilidad total relativa de SYY frente al S&P 500 es inferior a menos 15
+    puntos porcentuales y los reportes disponibles muestran simultáneamente FCF decreciente
+    y margen bruto por debajo del umbral de H3.
+  secondary_hypotheses:
   - H2-OPP-MB-SYY
-  statement: Desde el nivel de mercado observado en la fecha de corte, las acciones
-    de Sysco obtendrán una rentabilidad total inferior a la del ETF Consumer Staples
-    Select Sector (XLP) durante los siguientes doce meses, si la ejecución operativa
-    no demuestra una mejora clara de crecimiento rentable.
+  - H3-OPP-MB-SYY
+  statement: La acción de Sysco ofrecerá una rentabilidad total superior a la del
+    S&P 500 durante los 24 meses posteriores al corte, si el crecimiento de ventas
+    se acompaña de generación de caja y estabilidad del margen bruto.
   status: ACTIVE
   ticker: SYY
   version: 1

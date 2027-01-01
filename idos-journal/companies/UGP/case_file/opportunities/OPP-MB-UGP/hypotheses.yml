@@ -1,170 +1,6 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento interanual del volumen de Ipiranga es inferior a 2,0%
-      en los doce meses terminados el 2027-12-31.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El crecimiento interanual del volumen de Ultracargo es inferior a 3,0%
-      en ese mismo período.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La empresa deja de publicar datos comparables de volumen para ambos
-      negocios y no ofrece una conciliación que permita verificar la predicción.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El crecimiento interanual del volumen de Ipiranga es inferior a 2,0% en los doce
-    meses terminados el 2027-12-31.
-  - El crecimiento interanual del volumen de Ultracargo es inferior a 3,0% en ese
-    mismo período.
-  - La empresa deja de publicar datos comparables de volumen para ambos negocios y
-    no ofrece una conciliación que permita verificar la predicción.
-  horizon: medio
-  id: H1-OPP-MB-UGP
-  opportunity_id: OPP-MB-UGP
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-03-31'
-    expected: 2.0
-    met: null
-    metric: Crecimiento interanual del volumen en los doce meses terminados el 2027-12-31
-    prediction: En los resultados de los doce meses terminados el 2027-12-31, el volumen
-      consolidado de combustibles distribuido por Ipiranga crecerá al menos 2,0% interanual
-      y el volumen manejado por Ultracargo crecerá al menos 3,0% interanual.
-    unit: '% mínimo para Ipiranga; 3% mínimo para Ultracargo'
-  priority: important
-  probability: 0.5
-  rationale: La mejora reciente del margen bruto es compatible con avances operativos,
-    pero la información disponible no identifica cuánto proviene de mayores volúmenes
-    frente a precios o mezcla. Si la actividad subyacente sostiene el crecimiento,
-    debería reflejarse en volúmenes publicados por los negocios de distribución y
-    logística.
-  review_trigger: Dejar de creerla si los resultados publicados hasta 2028-03-31 muestran
-    que cualquiera de los dos umbrales no se alcanzó, o si antes de esa fecha la empresa
-    comunica un deterioro persistente de demanda que haga improbable cumplirlo.
-  secondary_hypotheses: []
-  statement: El crecimiento de los volúmenes de distribución y logística de Ultrapar
-    se mantendrá positivo, sin depender principalmente de aumentos de precios.
-  status: ACTIVE
-  ticker: UGP
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El flujo de caja libre de los doce meses terminados el 2027-12-31 es
-      cero o negativo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La razón entre flujo de caja libre y EBITDA es inferior al 35%.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La conversión depende de una reducción extraordinaria de capital de
-      trabajo que la empresa identifique como no recurrente y que, al excluirla, deje
-      la razón por debajo del 35%.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El flujo de caja libre de los doce meses terminados el 2027-12-31 es cero o negativo.
-  - La razón entre flujo de caja libre y EBITDA es inferior al 35%.
-  - La conversión depende de una reducción extraordinaria de capital de trabajo que
-    la empresa identifique como no recurrente y que, al excluirla, deje la razón por
-    debajo del 35%.
-  horizon: medio
-  id: H2-OPP-MB-UGP
-  opportunity_id: OPP-MB-UGP
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-03-31'
-    expected: 35.0
-    met: null
-    metric: Flujo de caja libre / EBITDA consolidado, últimos doce meses
-    prediction: Para los doce meses terminados el 2027-12-31, el flujo de caja libre
-      —flujo de efectivo operativo menos adquisiciones de propiedades, planta y equipo—
-      será positivo y equivaldrá al menos al 35% del EBITDA consolidado del mismo
-      período.
-    unit: '% mínimo; flujo de caja libre positivo'
-  priority: critical
-  probability: 0.5
-  rationale: Los datos disponibles señalan una mejora reciente del FCF, pero no permiten
-    establecer si es sostenible o si refleja movimientos temporales de capital de
-    trabajo. Una conversión persistentemente positiva después de inversiones sería
-    evidencia más sólida de que el crecimiento produce caja.
-  review_trigger: Dejar de creerla si los estados financieros publicados hasta 2028-03-31
-    incumplen cualquiera de los umbrales, o si la empresa informa una necesidad estructural
-    de inversión que vuelva insostenible la conversión prevista.
-  secondary_hypotheses:
-  - H1-OPP-MB-UGP
-  statement: Ultrapar convertirá una proporción mayor del EBITDA en flujo de caja
-    libre, manteniendo una inversión compatible con la generación de caja.
-  status: ACTIVE
-  ticker: UGP
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El ROIC de los doce meses terminados el 2027-12-31 no supera en al
-      menos 1,0 punto porcentual el del período comparable terminado el 2026-12-31.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El aumento del capital invertido excede el crecimiento del NOPAT y
-      reduce el ROIC interanual.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La empresa no publica datos suficientes para calcular NOPAT y capital
-      invertido con una metodología consistente.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El ROIC de los doce meses terminados el 2027-12-31 no supera en al menos 1,0 punto
-    porcentual el del período comparable terminado el 2026-12-31.
-  - El aumento del capital invertido excede el crecimiento del NOPAT y reduce el ROIC
-    interanual.
-  - La empresa no publica datos suficientes para calcular NOPAT y capital invertido
-    con una metodología consistente.
-  horizon: medio
-  id: H3-OPP-MB-UGP
-  opportunity_id: OPP-MB-UGP
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-03-31'
-    expected: 1.0
-    met: null
-    metric: Cambio interanual del ROIC consolidado
-    prediction: En los doce meses terminados el 2027-12-31, el ROIC consolidado, calculado
-      como NOPAT dividido por el capital invertido promedio, superará en al menos
-      1,0 punto porcentual el ROIC de los doce meses terminados el 2026-12-31.
-    unit: punto porcentual mínimo
-  priority: critical
-  probability: 0.5
-  rationale: La tesis de inversión requiere que la expansión de distribución y logística
-    genere retornos superiores al capital adicional empleado. El FCF por sí solo no
-    confirma ese mecanismo; la comparación del ROIC con el costo de capital permite
-    comprobar si la reinversión crea valor.
-  review_trigger: Dejar de creerla cuando se publiquen los resultados de 2027, a más
-    tardar el 2028-03-31, si el ROIC no aumenta al menos 1,0 punto porcentual o si
-    cambios de perímetro impiden una comparación razonable.
-  secondary_hypotheses:
-  - H1-OPP-MB-UGP
-  - H2-OPP-MB-UGP
-  statement: La mejora operativa y de conversión de caja se traducirá en una mejora
-    verificable del retorno sobre el capital invertido, no solo en crecimiento de
-    ingresos.
-  status: ACTIVE
-  ticker: UGP
-  version: 1
-- confidence: 0.0
-  falsification:
   - condition: El rendimiento total de UGP menos el rendimiento total de EWZ es inferior
       a 10 puntos porcentuales en la fecha objetivo.
     metric: ''
@@ -219,6 +55,157 @@ hypotheses:
   statement: Si Ultrapar confirma crecimiento de volúmenes y conversión de caja, la
     acción ofrecerá un rendimiento total superior al mercado brasileño durante los
     siguientes dieciocho meses.
+  status: ACTIVE
+  ticker: UGP
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El margen bruto del TTM terminado el 2027-09-30 queda igual o por debajo
+      del nivel del TTM terminado el 2026-09-30.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La empresa informa que el margen bruto se deterioró durante dos trimestres
+      consecutivos y no presenta evidencia de recuperación en el trimestre siguiente.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El margen bruto del TTM terminado el 2027-09-30 queda igual o por debajo del nivel
+    del TTM terminado el 2026-09-30.
+  - La empresa informa que el margen bruto se deterioró durante dos trimestres consecutivos
+    y no presenta evidencia de recuperación en el trimestre siguiente.
+  horizon: medio
+  id: H1-OPP-MB-UGP
+  opportunity_id: OPP-MB-UGP
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-09-30'
+    expected: 0.3
+    met: null
+    metric: Variación del margen bruto consolidado frente al TTM terminado el 2026-09-30
+    prediction: El margen bruto consolidado del TTM terminado el 2027-09-30 superará
+      en al menos 0,3 puntos porcentuales el margen bruto del TTM terminado el 2026-09-30.
+    unit: puntos porcentuales
+  priority: important
+  probability: 0.5
+  rationale: El margen bruto del TTM terminado el 2026-09-30 fue superior al de FY2025.
+    Esa comparación es favorable, pero no prueba que la mejora provenga de crecimiento
+    estructural o de una ventaja competitiva. La hipótesis es que la combinación de
+    precios, volúmenes y mezcla de negocios permitirá conservar al menos parte de
+    la mejora.
+  review_trigger: Dejar de creerla si el margen bruto consolidado cae por debajo del
+    nivel del TTM terminado el 2026-09-30 en dos reportes trimestrales consecutivos
+    publicados antes del 2027-09-30.
+  secondary_hypotheses: []
+  statement: Ultrapar sostendrá la mejora reciente del margen bruto consolidado durante
+    los próximos doce meses, en vez de revertirla por completo.
+  status: ACTIVE
+  ticker: UGP
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El FCF del TTM terminado el 2027-09-30 crece menos de un 10% respecto
+      al TTM terminado el 2026-09-30.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El FCF del TTM terminado el 2027-09-30 es inferior al del TTM terminado
+      el 2026-09-30.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La empresa atribuye la mayor parte del aumento de FCF a una liberación
+      temporal de capital de trabajo que se revierte en los períodos siguientes.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El FCF del TTM terminado el 2027-09-30 crece menos de un 10% respecto al TTM terminado
+    el 2026-09-30.
+  - El FCF del TTM terminado el 2027-09-30 es inferior al del TTM terminado el 2026-09-30.
+  - La empresa atribuye la mayor parte del aumento de FCF a una liberación temporal
+    de capital de trabajo que se revierte en los períodos siguientes.
+  horizon: medio
+  id: H2-OPP-MB-UGP
+  opportunity_id: OPP-MB-UGP
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-09-30'
+    expected: 10.0
+    met: null
+    metric: Crecimiento del FCF frente al TTM terminado el 2026-09-30
+    prediction: El FCF reportado para el TTM terminado el 2027-09-30 será al menos
+      un 10% superior al FCF reportado para el TTM terminado el 2026-09-30, usando
+      la misma definición y moneda de reporte de la empresa.
+    unit: porcentaje
+  priority: critical
+  probability: 0.5
+  rationale: El FCF del TTM terminado el 2026-09-30 mejoró frente a FY2025, pero los
+    datos disponibles no permiten atribuir el cambio a crecimiento rentable, reinversión
+    productiva o factores temporales. La hipótesis pone a prueba si la generación
+    de caja se sostiene al comparar períodos TTM equivalentes.
+  review_trigger: Dejar de creerla si un reporte trimestral publicado antes del 2027-09-30
+    muestra que el FCF acumulado de los últimos doce meses cayó por debajo del nivel
+    del TTM terminado el 2026-09-30 y la compañía no identifica un factor temporal
+    cuantificado que explique la caída.
+  secondary_hypotheses:
+  - H1-OPP-MB-UGP
+  statement: El flujo de caja libre (FCF) de Ultrapar crecerá en los próximos doce
+    meses y la mejora reciente no se limitará a un efecto transitorio de capital de
+    trabajo.
+  status: ACTIVE
+  ticker: UGP
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El exceso de retorno total de UGP frente al Ibovespa es inferior a
+      8 puntos porcentuales al 2027-12-31.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: UGP registra un retorno total inferior al del Ibovespa durante el período
+      de medición.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El exceso de retorno total de UGP frente al Ibovespa es inferior a 8 puntos porcentuales
+    al 2027-12-31.
+  - UGP registra un retorno total inferior al del Ibovespa durante el período de medición.
+  horizon: medio
+  id: H3-OPP-MB-UGP
+  opportunity_id: OPP-MB-UGP
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-31'
+    expected: 8.0
+    met: null
+    metric: Exceso de retorno total de UGP frente al Ibovespa
+    prediction: Entre el 2026-12-31 y el 2027-12-31, el retorno total de UGP, incluidos
+      dividendos, superará en al menos 8 puntos porcentuales el retorno total del
+      índice Ibovespa en el mismo período, medidos en dólares estadounidenses.
+    unit: puntos porcentuales
+  priority: informational
+  probability: 0.5
+  rationale: La mejora reciente de FCF y margen bruto podría reducir la incertidumbre
+    sobre la capacidad de generación de caja y favorecer una reevaluación relativa.
+    Sin embargo, el contexto no aporta métricas de valoración ni evidencia de que
+    la mejora sea durable; por eso la hipótesis se prueba mediante retorno total relativo,
+    no mediante un múltiplo supuesto.
+  review_trigger: Dejar de creerla si al 2027-09-30 UGP acumula un retorno total inferior
+    al del Ibovespa en al menos 10 puntos porcentuales desde el 2026-12-31 y los resultados
+    publicados hasta esa fecha no muestran crecimiento del FCF frente al TTM terminado
+    el 2026-09-30.
+  secondary_hypotheses:
+  - H1-OPP-MB-UGP
+  - H2-OPP-MB-UGP
+  statement: La acción de UGP superará al mercado brasileño en retorno total durante
+    los próximos doce meses, si la mejora de caja y márgenes se confirma en resultados
+    posteriores.
   status: ACTIVE
   ticker: UGP
   version: 1

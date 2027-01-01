@@ -1,165 +1,6 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Las ventas mundiales de vehículos Toyota y Lexus del ejercicio fiscal
-      2028 son iguales o inferiores a las del ejercicio fiscal 2027.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Toyota deja de publicar una serie comparable que permita verificar
-      la variación de unidades vendidas.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - Las ventas mundiales de vehículos Toyota y Lexus del ejercicio fiscal 2028 son
-    iguales o inferiores a las del ejercicio fiscal 2027.
-  - Toyota deja de publicar una serie comparable que permita verificar la variación
-    de unidades vendidas.
-  horizon: medio
-  id: H1-OPP-MULTIBAGGERS-TM-0001
-  opportunity_id: OPP-MULTIBAGGERS-TM-0001
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-05-15'
-    expected: 3.0
-    met: null
-    metric: Variación interanual de ventas mundiales de vehículos Toyota y Lexus
-    prediction: En el informe anual del ejercicio fiscal 2028, las ventas mundiales
-      de vehículos Toyota y Lexus serán al menos un 3% superiores a las reportadas
-      para el ejercicio fiscal 2027, usando la misma definición de ventas en ambos
-      períodos.
-    unit: porcentaje
-  priority: important
-  probability: 0.5
-  rationale: Una amplia presencia geográfica y de productos podría sostener el volumen
-    aun si la demanda se debilita en algunos mercados. Sin embargo, el contexto disponible
-    no confirma la evolución de la demanda, la capacidad de producción ni la competitividad
-    relativa; por eso la hipótesis se limita a una variación observable de unidades
-    vendidas.
-  review_trigger: Dejar de creerla si un informe oficial de Toyota publicado antes
-    del 2028-05-15 muestra que las ventas acumuladas de Toyota y Lexus para el ejercicio
-    fiscal 2028 están por debajo de las del mismo período del ejercicio fiscal 2027
-    y la empresa no eleva su previsión de ventas para compensar la diferencia.
-  secondary_hypotheses: []
-  statement: La escala y la diversificación de Toyota permitirán que las ventas mundiales
-    de vehículos Toyota y Lexus crezcan en el ejercicio fiscal 2028 frente al ejercicio
-    fiscal 2027.
-  status: ACTIVE
-  ticker: TM
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El margen bruto TTM comparable es inferior al 18,5% en la publicación
-      financiera correspondiente al objetivo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El margen bruto TTM cae por debajo del 16,93% antes de la fecha objetivo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Toyota modifica la presentación de modo que no pueda construirse una
-      serie comparable con el dato de partida.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El margen bruto TTM comparable es inferior al 18,5% en la publicación financiera
-    correspondiente al objetivo.
-  - El margen bruto TTM cae por debajo del 16,93% antes de la fecha objetivo.
-  - Toyota modifica la presentación de modo que no pueda construirse una serie comparable
-    con el dato de partida.
-  horizon: medio
-  id: H2-OPP-MULTIBAGGERS-TM-0001
-  opportunity_id: OPP-MULTIBAGGERS-TM-0001
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-02-15'
-    expected: 18.5
-    met: null
-    metric: Margen bruto TTM
-    prediction: El margen bruto de los últimos doce meses alcanzará al menos el 18,5%
-      en los estados financieros correspondientes al período terminado el 2027-12-31
-      o al período trimestral comparable más próximo publicado antes de esa fecha.
-    unit: porcentaje
-  priority: critical
-  probability: 0.5
-  rationale: La escala y la diversidad de operaciones podrían ayudar a absorber costos
-    y sostener la rentabilidad. En contra, el margen TTM disponible está por debajo
-    del 19,92% de FY2025, lo que hace que la recuperación sea una hipótesis y no una
-    conclusión. La comparación requiere mantener la misma definición contable y metodología
-    de cálculo.
-  review_trigger: Dejar de creerla si dos publicaciones trimestrales consecutivas
-    muestran un margen bruto TTM comparable inferior al 16,93%, o si el dato publicado
-    para el período objetivo queda por debajo del 18,5%.
-  secondary_hypotheses:
-  - H1-OPP-MULTIBAGGERS-TM-0001
-  statement: El margen bruto TTM de Toyota mejorará desde el 16,93% indicado en el
-    contexto hasta al menos el 18,5%.
-  status: ACTIVE
-  ticker: TM
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El flujo de caja libre consolidado TTM calculado con la definición
-      indicada es inferior a 500.000 millones de yenes en el período objetivo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El flujo de caja libre TTM sigue siendo negativo en dos publicaciones
-      trimestrales consecutivas previas a la fecha objetivo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La información publicada no permite verificar el flujo operativo o
-      las compras de inmovilizado con cifras comparables.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El flujo de caja libre consolidado TTM calculado con la definición indicada es
-    inferior a 500.000 millones de yenes en el período objetivo.
-  - El flujo de caja libre TTM sigue siendo negativo en dos publicaciones trimestrales
-    consecutivas previas a la fecha objetivo.
-  - La información publicada no permite verificar el flujo operativo o las compras
-    de inmovilizado con cifras comparables.
-  horizon: medio
-  id: H3-OPP-MULTIBAGGERS-TM-0001
-  opportunity_id: OPP-MULTIBAGGERS-TM-0001
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-02-15'
-    expected: 500000000000.0
-    met: null
-    metric: Flujo de caja libre consolidado TTM
-    prediction: Al 2027-12-31, el flujo de caja libre consolidado TTM será de al menos
-      500.000 millones de yenes, calculado como flujo de caja operativo menos compras
-      de inmovilizado material e intangible, con cifras de los últimos cuatro trimestres.
-    unit: JPY
-  priority: critical
-  probability: 0.5
-  rationale: El contexto identifica FCF TTM negativo, una señal que puede limitar
-    la financiación del crecimiento o la devolución de capital. La escala y las operaciones
-    diversificadas podrían respaldar una recuperación de caja, pero no hay datos suficientes
-    sobre inversión, capital circulante ni asignación de capital para confirmar ese
-    mecanismo.
-  review_trigger: Dejar de creerla si dos informes trimestrales consecutivos publicados
-    antes del 2028-02-15 muestran FCF TTM negativo, o si el dato TTM al 2027-12-31
-    es inferior a 500.000 millones de yenes.
-  secondary_hypotheses:
-  - H2-OPP-MULTIBAGGERS-TM-0001
-  statement: Toyota volverá a generar flujo de caja libre TTM positivo, con una mejora
-    suficiente para mostrar capacidad de financiar inversión y atender otros usos
-    de capital.
-  status: ACTIVE
-  ticker: TM
-  version: 1
-- confidence: 0.0
-  falsification:
   - condition: El rendimiento total de Toyota menos el rendimiento total del TOPIX
       es inferior a 3 puntos porcentuales en el período indicado.
     metric: ''
@@ -212,6 +53,153 @@ hypotheses:
   - H3-OPP-MULTIBAGGERS-TM-0001
   statement: La acción ordinaria de Toyota negociada en Tokio obtendrá un rendimiento
     total superior al del TOPIX en los doce meses posteriores a la fecha de corte.
+  status: ACTIVE
+  ticker: TM
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El crecimiento interanual de ingresos consolidados en yenes es inferior
+      al 5% al 2027-12-31.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: Los ingresos de los últimos doce meses al 2027-12-31 son iguales o
+      inferiores a los de los doce meses terminados el 2026-12-31.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El crecimiento interanual de ingresos consolidados en yenes es inferior al 5%
+    al 2027-12-31.
+  - Los ingresos de los últimos doce meses al 2027-12-31 son iguales o inferiores
+    a los de los doce meses terminados el 2026-12-31.
+  horizon: medio
+  id: H1-OPP-MULTIBAGGERS-TM-0001
+  opportunity_id: OPP-MULTIBAGGERS-TM-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-31'
+    expected: 5.0
+    met: null
+    metric: Crecimiento interanual de ingresos consolidados en yenes, últimos doce
+      meses
+    prediction: A 2027-12-31, los ingresos consolidados de los últimos doce meses
+      serán al menos un 5% superiores a los ingresos consolidados de los doce meses
+      terminados el 2026-12-31, medidos en yenes y con la misma definición contable.
+    unit: '%'
+  priority: important
+  probability: 0.5
+  rationale: El contexto indica crecimiento histórico de ingresos, aunque no aporta
+    datos suficientes para atribuirlo a volumen, precios o mezcla. La hipótesis plantea
+    que ese crecimiento puede mantenerse, pero no presupone que se traduzca automáticamente
+    en mayor rentabilidad.
+  review_trigger: Dejar de creerla si dos publicaciones trimestrales consecutivas
+    disponibles antes del 2027-12-31 muestran ingresos interanuales en yenes planos
+    o decrecientes, o si el resultado de los últimos doce meses al 2027-12-31 no alcanza
+    el crecimiento del 5%.
+  secondary_hypotheses: []
+  statement: Toyota aumentará sus ingresos consolidados en términos nominales durante
+    los próximos doce meses, señal de que el crecimiento comercial continuará pese
+    a la reciente presión sobre el margen bruto.
+  status: ACTIVE
+  ticker: TM
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El FCF de los últimos doce meses al 2027-09-30 es cero o negativo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El FCF es positivo, pero su margen sobre ingresos es inferior al 1%
+      al 2027-09-30.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El FCF de los últimos doce meses al 2027-09-30 es cero o negativo.
+  - El FCF es positivo, pero su margen sobre ingresos es inferior al 1% al 2027-09-30.
+  horizon: medio
+  id: H2-OPP-MULTIBAGGERS-TM-0001
+  opportunity_id: OPP-MULTIBAGGERS-TM-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-09-30'
+    expected: 1.0
+    met: null
+    metric: Margen de FCF TTM sobre ingresos consolidados
+    prediction: Al 2027-09-30, el FCF de los últimos doce meses —flujo de caja operativo
+      menos gastos de capital— será positivo y representará al menos el 1% de los
+      ingresos consolidados de ese mismo período.
+    unit: '%'
+  priority: critical
+  probability: 0.5
+  rationale: El FCF TTM reportado al 2026-09-30 es negativo, lo que pone en duda la
+    conversión del crecimiento comercial en caja. La hipótesis es que la generación
+    de caja operativa terminará superando las inversiones de capital; no supone que
+    el FCF negativo observado sea transitorio sin comprobar los estados financieros
+    posteriores.
+  review_trigger: Dejar de creerla si el FCF TTM sigue siendo negativo en dos publicaciones
+    consecutivas posteriores al 2026-12-31 o si el dato calculado al 2027-09-30 no
+    cumple simultáneamente el umbral de FCF positivo y margen del 1%.
+  secondary_hypotheses:
+  - H1-OPP-MULTIBAGGERS-TM-0001
+  statement: Toyota volverá a generar flujo de caja libre positivo en términos acumulados
+    de doce meses y alcanzará una conversión mínima de caja respecto a sus ingresos.
+  status: ACTIVE
+  ticker: TM
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: TM iguala o supera el rendimiento total del S&P 500 durante el período
+      definido, con independencia de que el FCF siga negativo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El FCF TTM se vuelve positivo antes de la fecha objetivo; en ese caso,
+      la condición explícita de esta hipótesis no se cumple y no se considera evidencia
+      confirmatoria de la predicción condicional.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - TM iguala o supera el rendimiento total del S&P 500 durante el período definido,
+    con independencia de que el FCF siga negativo.
+  - El FCF TTM se vuelve positivo antes de la fecha objetivo; en ese caso, la condición
+    explícita de esta hipótesis no se cumple y no se considera evidencia confirmatoria
+    de la predicción condicional.
+  horizon: medio
+  id: H3-OPP-MULTIBAGGERS-TM-0001
+  opportunity_id: OPP-MULTIBAGGERS-TM-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-31'
+    expected: -5.0
+    met: null
+    metric: Rendimiento total relativo de TM frente al S&P 500
+    prediction: Entre el 2026-12-31 y el 2027-12-31, el rendimiento total en dólares
+      de TM, incluidos dividendos, será al menos 5 puntos porcentuales inferior al
+      rendimiento total del S&P 500, siempre que el FCF TTM siga siendo negativo en
+      la última publicación disponible antes del 2027-12-31.
+    unit: puntos porcentuales
+  priority: informational
+  probability: 0.5
+  rationale: 'El FCF TTM negativo y la contracción reciente del margen bruto pueden
+    limitar la confianza del mercado en la conversión de escala e ingresos en rentabilidad
+    y caja. Sin datos de valoración actuales, esta hipótesis no presupone un múltiplo
+    específico: plantea una predicción relativa de mercado condicionada a que no se
+    confirme una mejora de caja.'
+  review_trigger: Dejar de creerla si TM supera al S&P 500 en rendimiento total desde
+    el 2026-12-31 hasta cualquier cierre mensual posterior mientras el FCF TTM siga
+    negativo, o si el FCF TTM se vuelve positivo antes del 2027-12-31, lo que invalida
+    la condición de la hipótesis.
+  secondary_hypotheses:
+  - H2-OPP-MULTIBAGGERS-TM-0001
+  statement: Las acciones de Toyota cotizadas en Estados Unidos tendrán un rendimiento
+    total inferior al del mercado estadounidense durante los doce meses siguientes,
+    si la generación de FCF continúa siendo débil.
   status: ACTIVE
   ticker: TM
   version: 1

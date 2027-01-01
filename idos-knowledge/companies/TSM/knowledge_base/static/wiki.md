@@ -1,120 +1,135 @@
 ## 1. Visión General de la Compañía
 
-Taiwan Semiconductor Manufacturing Company Limited (TSMC; ticker: TSM) es un fabricante de semiconductores por contrato (*foundry*). Produce obleas y dispositivos integrados conforme a los diseños y especificaciones de sus clientes. Su actividad incluye fabricación, empaquetado y prueba de circuitos integrados y otros dispositivos semiconductores.
+Taiwan Semiconductor Manufacturing Company Limited (TSMC; ticker: TSM) es una empresa de fabricación por contrato de semiconductores (*foundry*). Según el material disponible, colabora con clientes en tecnología y diseño de fabricación, desarrolla procesos, fabrica máscaras y produce obleas conforme a las especificaciones de sus clientes. Entre los productos y procesos mencionados figuran la fabricación de obleas para lógica CMOS y procesos de señal mixta y radiofrecuencia. [AOIF; sin fecha ni fuente especificadas]
 
-La cadena de valor descrita comprende la recepción de diseños y especificaciones, el desarrollo y mantenimiento de procesos de fabricación y la producción de obleas. Entre las tecnologías indicadas figuran procesos CMOS lógicos, de señal mixta, radiofrecuencia y memoria integrada, además de BiCMOS y otros procesos especializados.
+- **Sector:** semiconductores; fabricación especializada y de capital intensivo.
+- **Clientes descritos:** empresas de semiconductores *fabless* y diseñadores de procesadores para computación de alto rendimiento e inteligencia artificial. [AOIF; sin fecha ni fuente especificadas]
+- **Geografía:** el paquete identifica riesgos vinculados a Taiwán, pero no aporta un desglose geográfico de instalaciones, ingresos o clientes.
+- **Modelo de negocio:** fabricación por contrato de obleas y actividades relacionadas; la cadena de valor descrita incluye colaboración tecnológica con clientes y fabricación. El paquete no cuantifica los ingresos por producto, cliente o región.
 
-Los segmentos de clientes mencionados incluyen computación de alto rendimiento y centros de datos, así como teléfonos inteligentes. Los materiales disponibles no cuantifican la distribución de ingresos por producto, cliente o región. El análisis identifica riesgos vinculados a Taiwán y a restricciones comerciales, pero no ofrece una desagregación geográfica suficiente para medir la exposición.
-
-Compañías relacionadas del sector o de la cadena de valor incluyen [[ASML]], [[AMAT]], [[AMD]], [[ARM]], [[AVGO]] y [[ADI]]. [[AAPL]] y [[ALAB]] pueden ser relevantes como compañías vinculadas a mercados de productos finales o centros de datos, aunque los datos proporcionados no detallan relaciones comerciales específicas.
+Compañías del mismo sector o relacionadas con la cadena de valor incluyen [[AMD]], [[ARM]], [[AVGO]], [[ADI]], [[ASML]] y [[AMAT]]. La lista sectorial suministrada también incluye [[AAPL]], [[ACN]], [[ADBE]], [[ADP]], [[ALAB]], [[BB]] y [[CLS]], pero el paquete no detalla la relación comercial o competitiva específica de cada una con TSMC.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-**Modelo de negocio.** TSMC presta servicios de fabricación a clientes que diseñan semiconductores. Los ingresos dependen, entre otros factores, del volumen de producción, la mezcla de productos y procesos, la utilización de capacidad y la capacidad de ofrecer rendimientos y tecnología adecuados. Los materiales aportados no cuantifican la contribución de cada factor.
+### Drivers de ingresos descritos
 
-**Posición competitiva y moat.** El análisis AOIF describe a TSMC como líder y atribuye sus ventajas a escala, experiencia de fabricación, rendimiento de procesos, conocimiento acumulado y relaciones con clientes. También califica su amplitud de moat como «amplia». Estas son conclusiones del análisis suministrado, pero no vienen acompañadas de datos comparativos de cuota de mercado, precios, rendimientos o retornos sobre capital que permitan verificarlas de forma independiente.
+- Demanda de fabricación de semiconductores para computación de alto rendimiento e inteligencia artificial.
+- Demanda de clientes *fabless* que externalizan fabricación.
+- Crecimiento de ingresos reportado en el paquete DDD, sin una serie completa y comparable que permita establecer la duración o las causas de la tendencia.
 
-**Dinámica industrial.** La industria se caracteriza en el material recibido como cíclica, tecnológicamente exigente y de elevada intensidad de capital. La competencia por el liderazgo en nodos avanzados implica una necesidad sostenida de inversión y ejecución operativa. [[ASML]] y [[AMAT]] son relevantes para el ecosistema de equipamiento; [[AMD]], [[ARM]] y [[AVGO]] pertenecen a la cadena de valor de semiconductores. Los datos disponibles no cuantifican la intensidad competitiva ni permiten comparar directamente a TSMC con otros fabricantes.
+La industria se describe como cíclica y de capital intensivo, con demanda también asociada a smartphones y automoción. El paquete no aporta datos segmentados para cuantificar la exposición de TSMC a esos mercados. [AOIF; sin fecha ni fuente especificadas]
+
+### Moat y competencia
+
+AOIF caracteriza a TSMC como líder, con un moat amplio basado en escala, experiencia acumulada en fabricación avanzada, complejidad de procesos y rendimientos de producción. Estas son evaluaciones cualitativas del paquete, no una medición independiente de ventajas, cuota de mercado o retornos sostenibles. [AOIF; sin fecha ni fuente especificadas]
+
+La posición de TSMC la sitúa en una cadena de valor relacionada con diseñadores de chips como [[AMD]], [[ARM]] y [[AVGO]], y con proveedores de equipos como [[ASML]] y [[AMAT]]. El material disponible no ofrece comparaciones cuantitativas de capacidad, tecnología, precios o cuota frente a competidores.
 
 ## 3. Perfil Financiero
 
-Las cifras siguientes provienen de los outputs de investigación recibidos. Salvo donde se indica una fecha o fuente concreta, los materiales no especifican período, definición o método de cálculo; por tanto, no deben interpretarse como una serie homogénea ni como cifras auditadas.
+Las cifras siguientes reproducen datos suministrados por los paquetes de investigación. Algunas carecen de fecha, unidad, definición o fuente verificable; no deben interpretarse como una serie financiera reconciliada.
 
-| Métrica | Valor reportado | Período o referencia | Observación |
+| Métrica | Valor reportado | Periodo / fecha | Fuente y limitaciones |
 |---|---:|---|---|
-| Crecimiento de ingresos | 36,17% | No especificado en el output AOIF | Comparabilidad y definición pendientes de verificar. |
-| Margen operativo | 57,96% | No especificado en el output AOIF | Período y fuente primaria no indicados. |
-| ROIC | 64,05% | No especificado en el output AOIF | Período, fórmula y comparabilidad pendientes de validar. |
-| Margen bruto | 59,89% | FY 2025 | Stock Analysis. |
-| Margen bruto | 65,85% | TTM al 2026-09-30 | Stock Analysis; la variación frente a FY 2025 no tiene causalidad establecida en el material. |
-| FCF reportado | 44.900 millones, en la unidad reportada por la fuente | TTM al 2026-09-30 | No se especifica aquí la definición del proveedor ni se valida su comparabilidad con períodos históricos. |
-| Crecimiento de FCF reportado | 65,96% | TTM al 2026-09-30 | Porcentaje informado por el proveedor; definición y comparabilidad no verificadas. |
-| Crecimiento de FCF reportado | 15,21% | FY 2025 | Stock Analysis; no necesariamente comparable con la observación TTM. |
-| Current ratio | 2,58x | 2026-09-30 | No cruza el umbral de alerta configurado de 0,5x. |
-| Variación interanual de acciones | No disponible | 2026-09-30 | No evaluable; falta la variación de acciones diluidas. |
-| PER | 25,6x | Referencia AOIF; fecha no especificada | No se proporciona el precio de referencia ni la base de beneficios usada. |
-| EV/EBITDA | 15,32x | Referencia AOIF; fecha no especificada | No se proporciona la base temporal ni el detalle del cálculo. |
-| FCF yield | 0% | Referencia AOIF; fecha no especificada | El material no aclara si significa una métrica calculada o falta de datos. |
+| Ingresos TTM | USD 155.160 millones | TTM terminado el 30-09-2026 | DDD; StockAnalysis. El paquete no aporta una serie anual completa con unidades y periodos reconciliados. |
+| Crecimiento de ingresos a 3 años | No disponible | Corte solicitado: 30-09-2026 | DDD indica que no hay un dato fechado exactamente tres años antes para calcularlo de forma comparable. |
+| Crecimiento de FCF | 65,96% reportado | TTM terminado el 30-09-2026 | DDD; StockAnalysis. No se aporta la historia comparable ni una conciliación de unidades. |
+| FCF | USD 44.700 millones reportados | TTM terminado el 30-09-2026 | DDD; StockAnalysis. La comparabilidad de periodos y unidades está pendiente de verificar. |
+| Margen operativo | 57,96% | Periodo no especificado | AOIF; sin fuente ni fecha indicadas. |
+| ROIC | 64,05% | Periodo no especificado | AOIF; sin fuente ni fecha indicadas. |
+| PER | 23,05x | Fecha no especificada | AOIF; sin fuente ni metodología indicadas. |
+| EV/EBITDA | 14,12x | Fecha no especificada | AOIF; sin fuente ni metodología indicadas. |
+| FCF yield | 0 | Fecha no especificada | AOIF; definición y metodología no indicadas. |
+| Current ratio | 2,58x reportado | 30-09-2026 | [StockAnalysis, estadísticas de TSM](https://stockanalysis.com/stocks/TSM/statistics/). DDD señala que no activa el umbral de riesgo indicado, inferior a 0,5x. |
+| Dilución interanual | No evaluable | 30-09-2026 | [StockAnalysis, estadísticas de TSM](https://stockanalysis.com/stocks/TSM/statistics/); falta una historia comparable de acciones. |
 
-**Fuentes financieras:** Stock Analysis, [historial financiero de TSM](https://stockanalysis.com/stocks/tsm/financials/) y [estadísticas](https://stockanalysis.com/stocks/TSM/statistics/). Las cifras de AOIF carecen de referencias bibliográficas específicas dentro del material recibido.
-
-Los datos disponibles no bastan para reconstruir una serie comparable de ingresos, flujo de caja operativo, inversión de capital, FCF, deuda, efectivo y acciones diluidas. El paquete tampoco permite evaluar de forma completa la conversión de beneficios en caja o la estructura de capital.
+DDD informa una mejora reciente en ingresos, margen bruto y FCF, pero no demuestra persistencia ni causalidad. También señala que no puede conciliar con confianza las unidades y periodos de FCF, beneficio, efectivo neto, deuda y EBITDA. Por ello, no se presenta una conclusión sobre estructura de capital o conversión de beneficios en caja.
 
 ## 4. Management y Gobierno Corporativo
 
-El análisis AOIF califica la calidad de la dirección como «buena» y la asignación de capital como creadora de valor. A la vez, califica el alineamiento de insiders como «débil». El material no incluye datos de remuneración, propiedad accionaria, compras o ventas de insiders, composición del consejo, independencia de directores ni métricas de desempeño vinculadas a incentivos.
+AOIF asigna cualitativamente una evaluación de calidad “buena”, alineamiento de insiders “moderado” y asignación de capital “crea valor”. El paquete indica que estas valoraciones se apoyan en la posición y el modelo descritos, pero no aporta datos sobre compensación, propiedad de insiders, transacciones, política de capital o desempeño histórico de la asignación. [AOIF; sin fecha ni fuente especificadas]
 
-Estas calificaciones deben considerarse conclusiones del análisis suministrado, no hechos confirmados por la evidencia detallada aquí. Se requiere información verificable sobre gobierno corporativo e incentivos para evaluarlas.
+No hay información suficiente para evaluar la composición del consejo, independencia de sus miembros, comités, sucesión ejecutiva o mecanismos de gobierno corporativo. Las evaluaciones de AOIF deben tratarse como hipótesis cualitativas pendientes de corroboración, no como hechos verificados.
 
 ## 5. Tesis de Inversión
 
-### Caso alcista — hipótesis condicionada a verificación
+**Caso alcista, condicionado:** TSMC podría beneficiarse de su papel de fabricante especializado para clientes de semiconductores, de las barreras asociadas a la escala y complejidad de la fabricación avanzada y de la demanda de computación de alto rendimiento e inteligencia artificial. La expansión de ingresos y la mejora reportadas de margen bruto y FCF podrían respaldar la tesis si se mantienen en periodos comparables.
 
-- **Posición en la cadena de valor:** TSMC fabrica para clientes que diseñan sus propios productos. El análisis AOIF la identifica como líder y señala ventajas basadas en escala, experiencia, rendimiento de procesos y relaciones con clientes.
-- **Rentabilidad reportada:** Stock Analysis registra un margen bruto de 65,85% para TTM al 2026-09-30, frente a 59,89% en FY 2025. También reporta un FCF de 44.900 millones para ese período TTM y un crecimiento de FCF de 65,96%. Estos datos podrían ser compatibles con una mejora de rentabilidad y generación de caja, pero la información recibida no demuestra sus causas ni asegura la comparabilidad entre períodos.
-- **Mercados atendidos:** La exposición descrita a computación de alto rendimiento, centros de datos y teléfonos inteligentes ofrece vínculos con mercados de semiconductores relevantes. No se aportan desgloses de ingresos que permitan cuantificar su efecto sobre TSMC.
+**Evidencia y límites:**
 
-**Límite de la tesis.** Las calificaciones de moat, liderazgo, crecimiento de ingresos, margen operativo y ROIC de AOIF no incluyen en el paquete períodos, definiciones o comparaciones suficientes para validarlas. La evidencia financiera favorable es una observación reportada, no una demostración de que la tendencia sea sostenible.
+- El resumen DDD reporta ingresos TTM de USD 155.160 millones y FCF de USD 44.700 millones al 30-09-2026, así como un crecimiento de FCF reportado de 65,96%. DDD advierte que las unidades y periodos financieros no están plenamente conciliados.
+- AOIF describe a TSMC como líder y le atribuye ventajas de escala, experiencia, complejidad de procesos y rendimientos de producción. No aporta mediciones comparativas ni fuentes específicas.
+- AOIF reporta crecimiento de ingresos del 36,17%, margen operativo del 57,96% y ROIC del 64,05%, pero sin fechas, fuentes o periodos explícitos. Esos valores no pueden usarse como una serie validada.
+- El paquete no incluye una estimación defendible de valor intrínseco ni demuestra que la cotización esté mal valorada.
+
+La clasificación de oportunidad en DDD es **“Research requerido”**. El score de descubrimiento reportado es 69,85 y el score general es 65; ninguno sustituye la validación de los datos o una decisión de inversión.
 
 ## 6. Riesgos y Contra-Tesis
 
 ### Riesgos identificados
 
-- **Geopolítico y comercial:** AOIF considera de alto impacto y probabilidad media las tensiones en el estrecho de Taiwán o las restricciones comerciales que afecten operaciones, proveedores o acceso a mercados.
-- **Continuidad operativa:** AOIF señala interrupciones de producción por desastres naturales, fallos de infraestructura o problemas de suministro de energía como riesgo de alto impacto y probabilidad media.
-- **Ciclo e intensidad de capital:** la industria es descrita como cíclica y tecnológicamente exigente. El paquete no cuantifica la sensibilidad de los resultados a utilización, demanda, precios o necesidades de inversión.
-- **Exposición y concentración:** la evidencia disponible no permite dimensionar exposición geográfica, concentración de clientes, competencia ni disrupción tecnológica.
-- **Calidad de los datos financieros:** algunos importes históricos se presentan como valores reportados por la fuente, sin aclarar aquí las unidades o definiciones. Las observaciones FY y TTM pueden no ser comparables.
-- **Dilución:** no se dispone de variación interanual de acciones diluidas para evaluarla.
+| Riesgo | Evaluación reportada | Implicación |
+|---|---|---|
+| Geopolítico: tensiones en torno a Taiwán e interrupción potencial de operaciones, suministros o transporte | Impacto alto; probabilidad media | Puede afectar continuidad operativa y disponibilidad de producto. Evaluación cualitativa de AOIF. |
+| Regulatorio: restricciones de exportación, sanciones o cambios normativos | Impacto alto; probabilidad media | Podría limitar ventas, tecnología o acceso a mercados. Evaluación cualitativa de AOIF. |
+| Ciclicidad y capital intensivo de la industria | Descripción de AOIF | La demanda, utilización de capacidad y necesidades de inversión pueden variar a través del ciclo; no se aportan series para cuantificarlo. |
+| Calidad y comparabilidad de datos financieros | Señalada por DDD | Las métricas de FCF, deuda, efectivo, EBITDA y resultados no se pueden conciliar completamente con el material disponible. |
+| Falta de evidencia sobre moat y retornos | Señalada por DDD | No hay datos cuantificados suficientes sobre mercado direccionable, penetración, retornos incrementales, erosión del moat o concentración de clientes. |
 
 ### Contra-tesis
 
-Los datos disponibles no permiten determinar si el margen bruto y el FCF reportados reflejan una mejora estructural, efectos cíclicos, cambios de mezcla u otros factores. Tampoco bastan para estimar el riesgo de concentración de clientes, la resiliencia de la cadena de suministro o el retorno de futuras inversiones. Las calificaciones positivas de liderazgo y moat no sustituyen evidencia comparativa.
+La mejora financiera reportada podría ser transitoria o responder a factores que no están documentados. La descripción de liderazgo y moat amplio es cualitativa, y los datos suministrados no permiten verificar si los retornos elevados persisten o si compensan adecuadamente la intensidad de capital y los riesgos geopolíticos y regulatorios.
 
-### Triggers de falsación o revisión
+### Falsadores propuestos en DDD
 
-- Estados financieros comparables que contradigan la continuidad del margen bruto TTM reportado al 2026-09-30.
-- Evidencia verificable de que el FCF TTM reportado no es comparable con períodos históricos o no representa generación de caja sostenible.
-- Datos de ingresos, inversión o retornos que pongan en duda las cifras de crecimiento, margen operativo o ROIC atribuidas al análisis AOIF.
-- Evidencia de deterioro de la posición competitiva, interrupciones persistentes o restricciones que afecten materialmente la actividad.
+- Ingresos o FCF futuros, medidos con definiciones y periodos comparables, que contradigan la continuidad del crecimiento observado.
+- Deterioro persistente de márgenes o retornos sobre capital. El paquete no contiene una serie de retornos sobre capital suficiente para establecer una línea base validada.
 
 ## 7. Catalizadores y Timeline
 
-| Observación o evento | Fecha disponible | Impacto potencial | Estado de la evidencia |
-|---|---|---|---|
-| Margen bruto reportado de 65,85% | TTM al 2026-09-30 | Podría respaldar una mejora de rentabilidad si se confirma en períodos comparables y se identifica su causa. | Observación de Stock Analysis; causalidad no establecida. |
-| FCF reportado de 44.900 millones y crecimiento reportado de 65,96% | TTM al 2026-09-30 | Podría ser favorable para la generación de caja si la definición y comparabilidad se verifican. | Observación de Stock Analysis; no hay calendario de continuidad. |
-| Rango de consenso de analistas | Recopilado el 2026-12-02 | Ancla observada de expectativas de mercado, no catalizador operativo ni estimación propia. | Media y mediana reportadas de USD 590,09; rango de USD 440–1.000. |
-| Escenarios de referencia del paquete | Horizonte al 2027-12-02 | Delimitan anclas de escenarios basadas en los extremos del consenso, no valores intrínsecos. | Bear: USD 440; bull: USD 1.000. |
+No se identifica en los paquetes un evento futuro fechado y confirmado. Los siguientes elementos son **indicadores a vigilar**, no catalizadores calendarizados:
 
-No se proporcionaron fechas de anuncios de resultados, lanzamientos, inversiones, cambios regulatorios u otros eventos corporativos específicos. El seguimiento operativo debería centrarse en resultados financieros comparables, inversión de capital, FCF y continuidad de la demanda.
+| Indicador o posible catalizador | Fecha / horizonte | Impacto potencial | Estado de evidencia |
+|---|---|---|---|
+| Continuidad del crecimiento de ingresos | Próximos periodos de reporte; fecha no especificada | Podría respaldar la tesis si se confirma con periodos comparables. | DDD señala crecimiento observado, sin guía futura en el paquete. |
+| Persistencia de la mejora de margen bruto y FCF | Próximos periodos de reporte; fecha no especificada | Podría indicar mejora operativa sostenida, si se verifica y se explica. | DDD reporta mejora reciente; no aporta causalidad ni guía. |
+| Evolución de capex, utilización de capacidad y FCF | Seguimiento continuo; fechas no especificadas | Ayudaría a evaluar la intensidad de inversión y la conversión de caja a través del ciclo. | AOIF recomienda monitorearlos; faltan cifras comparables. |
+| Cotización y objetivos de analistas recopilados | Cotización: 30-10-2026; objetivos: corte 31-12-2026 | Los objetivos son referencias de mercado, no evidencia de valor intrínseco. | DDD reporta cotización de USD 406,13 y rango de objetivos de USD 440–1.000; fechas distintas. |
 
 ## 8. Marco de Valoración
 
-El material no permite estimar con rigor el valor intrínseco: faltan un precio de referencia claramente fechado, FCF normalizado, proyecciones financieras comparables, estructura de capital detallada y supuestos explícitos de crecimiento y costo de capital. AOIF califica el margen de seguridad como «insuficiente».
+### Enfoque
 
-El PER de 25,6x y EV/EBITDA de 15,32x son referencias reportadas por AOIF, pero no se dispone de fecha, base temporal o cálculo detallado suficientes para tratarlas como múltiplos actuales verificados. El FCF yield reportado de 0% tampoco puede interpretarse sin aclaración de la metodología.
+Para una empresa de fabricación de semiconductores de capital intensivo, el análisis debería combinar:
 
-Los extremos de consenso recopilados el 2026-12-02 —USD 440 y USD 1.000— son anclas observadas, no una valoración propia. El paquete señala que el precio observado está por debajo del mínimo de ese rango, pero la diferencia no valida por sí misma un error de valoración. No se incluye una cotización precisa con fecha que permita calcular la brecha.
+1. **Flujos de caja descontados**, con supuestos explícitos de ingresos, márgenes, impuestos, inversión de capital, capital de trabajo y coste de capital.
+2. **Múltiplos comparables**, como EV/EBITDA y PER, contrastados con periodos financieros consistentes y con empresas relevantes de la cadena de valor, entre ellas [[ASML]], [[AMAT]], [[AMD]] y [[AVGO]]. El material disponible no contiene una comparación entre compañías.
+3. **Análisis de ciclo y capacidad**, distinguiendo condiciones de demanda, utilización e inversión a través de varios periodos comparables.
 
-Una valoración más robusta debería combinar escenarios de flujo de caja descontado con una comprobación mediante múltiplos, usando datos financieros normalizados y supuestos explícitos sobre ciclo, inversiones, márgenes y crecimiento. La sensibilidad tendría que mostrar cómo cambian los resultados ante variaciones de esas hipótesis; los materiales actuales no permiten cuantificarla.
+### Datos observados y limitaciones
+
+- DDD registra una cotización de **USD 406,13 al 30-10-2026** y un rango de objetivos de analistas de **USD 440–1.000 al 31-12-2026**. Las fechas son distintas y el paquete no incluye estimaciones financieras futuras asociadas a esos objetivos.
+- El escenario bajista de DDD usa USD 440 y el alcista USD 1.000 como anclas en los extremos observados del rango de objetivos. El propio paquete aclara que no son valoraciones intrínsecas.
+- AOIF reporta PER de 23,05x y EV/EBITDA de 14,12x, sin fecha, fuente o metodología suficientes para validarlos.
+- AOIF no estima un valor intrínseco defendible: faltan precio y fecha de referencia coherentes, proyecciones de flujo de caja y supuestos de valoración.
+- DDD concluye que el posible error de valoración **no está validado**. La divergencia entre precio y objetivos de analistas no demuestra por sí sola una oportunidad de valoración.
+
+**Conclusión de valoración:** insuficiente para determinar margen de seguridad o valor intrínseco con los datos disponibles. No se deriva una recomendación de compra o venta.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cuál es la evolución comparable de ingresos, FCF, acciones diluidas, deuda y efectivo, en moneda y períodos homogéneos?
-2. ¿Qué períodos, definiciones y fuentes sustentan el crecimiento de ingresos de 36,17%, el margen operativo de 57,96% y el ROIC de 64,05% reportados por AOIF?
-3. ¿Cómo se explica el cambio del margen bruto entre FY 2025 y TTM al 2026-09-30, y qué parte es atribuible a mezcla, precios, utilización u otros factores?
-4. ¿Qué definición emplea Stock Analysis para FCF y crecimiento de FCF, y son comparables las cifras FY 2025 y TTM?
-5. ¿Cuál es la exposición por región, cliente, producto y proceso? ¿Qué concentraciones o dependencias son materiales?
-6. ¿Qué evidencia comparativa respalda las afirmaciones de liderazgo y moat —por ejemplo, cuota, rendimiento de procesos, precios, retención de clientes y retornos sobre capital—?
-7. ¿Qué mercado direccionable, penetración y retornos sobre capital sustentan las oportunidades de crecimiento descritas?
-8. ¿Cuál es la exposición cuantificada a riesgos geopolíticos, interrupciones de infraestructura, energía y proveedores?
-9. ¿Cuál es la evolución de acciones diluidas y qué datos de remuneración, propiedad de insiders y composición del consejo permiten evaluar el gobierno corporativo?
-10. ¿Qué precio y fecha corresponden a las referencias de PER, EV/EBITDA, FCF yield y a la cotización comparada con el consenso?
-11. ¿Qué supuestos financieros permitirían construir una valoración intrínseca y un análisis de sensibilidad reproducible?
-12. ¿Cómo se comparan los indicadores y riesgos de TSMC con compañías de la cadena de valor, como [[ASML]], [[AMAT]], [[AMD]], [[ARM]] y [[AVGO]]?
+1. ¿Se pueden reconciliar por unidad y periodo los ingresos, FCF, beneficios, efectivo neto, deuda y EBITDA reportados?
+2. ¿Cuáles son la definición, fuente y fecha de las métricas de AOIF —ROIC, margen operativo, crecimiento de ingresos, PER, EV/EBITDA y FCF yield—?
+3. ¿Qué serie comparable de ingresos, márgenes, capex, flujo de caja operativo y FCF permite evaluar la tendencia a través del ciclo?
+4. ¿Qué evidencia cuantitativa respalda el tamaño del mercado direccionable, la penetración, el crecimiento por mercado final y los retornos incrementales?
+5. ¿Cómo se comparan la escala, los rendimientos de producción, la capacidad y la tecnología de TSMC con sus competidores? ¿Qué evidencia mide la durabilidad o posible erosión del moat?
+6. ¿Cuál es la concentración de clientes y la exposición por producto, región y mercado final?
+7. ¿Qué datos permiten evaluar capacidad, utilización, inversiones futuras y sensibilidad del FCF a la intensidad de capital?
+8. ¿Qué hechos cuantifican la exposición operativa a riesgos geopolíticos, de exportación, suministro y transporte?
+9. ¿Qué información pública permite verificar alineamiento de insiders, compensación ejecutiva, propiedad, gobierno corporativo y asignación de capital?
+10. ¿Qué supuestos financieros sustentan los objetivos de analistas de USD 440–1.000 y cómo se comparan con un modelo de flujos de caja independiente?
 
-**Fuentes disponibles:** Stock Analysis, [historial financiero de TSM](https://stockanalysis.com/stocks/tsm/financials/) y [estadísticas de TSM](https://stockanalysis.com/stocks/TSM/statistics/). Los outputs AOIF no incluyen enlaces bibliográficos específicos.
+**Agenda prioritaria:** validar definiciones, fechas y unidades de las métricas; construir una serie financiera comparable; documentar capex y utilización; y desarrollar una valoración con supuestos explícitos antes de actualizar la clasificación de “Research requerido”.
 
 ---
 

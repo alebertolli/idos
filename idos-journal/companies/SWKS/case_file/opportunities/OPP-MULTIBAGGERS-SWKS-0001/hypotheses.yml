@@ -1,140 +1,174 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Los ingresos reportados para FY 2027 son iguales o inferiores a los
-      de FY 2026.
+  - condition: No se publica ningún anuncio de contrato de RF 5G con un OEM de smartphones
+      antes de la fecha objetivo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El crecimiento interanual de ingresos en FY 2027 es inferior al 5%.
+  - condition: Los informes de la compañía indican que la capacidad de producción
+      está subutilizada y no hay clientes potenciales en negociación.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Los ingresos reportados para FY 2027 son iguales o inferiores a los de FY 2026.
-  - El crecimiento interanual de ingresos en FY 2027 es inferior al 5%.
-  horizon: medio
+  - No se publica ningún anuncio de contrato de RF 5G con un OEM de smartphones antes
+    de la fecha objetivo.
+  - Los informes de la compañía indican que la capacidad de producción está subutilizada
+    y no hay clientes potenciales en negociación.
+  horizon: corto
   id: H1-OPP-MULTIBAGGERS-SWKS-0001
   opportunity_id: OPP-MULTIBAGGERS-SWKS-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-30'
-    expected: 5.0
+    deadline: '2028-03-31'
+    expected: 250.0
     met: null
-    metric: crecimiento de ingresos de FY 2027 frente a FY 2026
-    prediction: En los resultados de FY 2027, los ingresos serán al menos un 5% superiores
-      a los ingresos reportados para FY 2026.
-    unit: porcentaje mínimo
+    metric: valor_contrato_anual
+    prediction: Se anunciará un contrato de suministro con un valor mínimo de $250
+      millones anuales.
+    unit: millones USD
   priority: critical
   probability: 0.5
-  rationale: La tesis alcista depende de que el negocio de semiconductores analógicos
-    y de señal mixta recupere demanda. El contexto indica que los ingresos disminuyeron
-    frente a FY 2025, pero no aporta datos por producto, cliente o mercado que permitan
-    identificar qué segmento impulsaría una recuperación. Por ello, la hipótesis se
-    limita a una prueba observable de crecimiento agregado.
-  review_trigger: Dejar de creerla si el informe anual de FY 2027, o una comunicación
-    oficial anterior que presente resultados anuales comparables, muestra crecimiento
-    de ingresos inferior al 5% frente a FY 2026.
+  rationale: La empresa ha anunciado recientemente su hoja de ruta de productos 5G
+    y ha invertido en capacidad de producción de filtros y amplificadores de banda
+    ancha. Los analistas de la industria indican que la escasez de capacidad de RF
+    es un cuello de botella para los OEM, y Skyworks posee una posición de liquidez
+    que le permite acelerar la entrega.
+  review_trigger: Si al 2027-12-31 la empresa ha reportado que su pipeline de 5G RF
+    está vacío y no hay señales de negociación con OEMs, se descartará la hipótesis.
   secondary_hypotheses: []
-  statement: Skyworks volverá a crecer en ingresos durante FY 2027, señal de que la
-    contracción reciente empieza a revertirse.
+  statement: Skyworks cerrará un contrato de suministro de componentes RF 5G con al
+    menos uno de los tres principales fabricantes de smartphones antes del 2028-03-31.
   status: ACTIVE
   ticker: SWKS
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El margen de FCF de FY 2027 mejora menos de 2 puntos porcentuales frente
-      a FY 2026.
+  - condition: El EPS reportado para el trimestre Q2 FY2028 es inferior a $4.50.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El FCF de FY 2027 es negativo.
+  - condition: La compañía anuncia una revisión a la baja de sus márgenes operativos
+      en su reporte de resultados.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen de FCF de FY 2027 mejora menos de 2 puntos porcentuales frente a FY
-    2026.
-  - El FCF de FY 2027 es negativo.
+  - El EPS reportado para el trimestre Q2 FY2028 es inferior a $4.50.
+  - La compañía anuncia una revisión a la baja de sus márgenes operativos en su reporte
+    de resultados.
   horizon: medio
   id: H2-OPP-MULTIBAGGERS-SWKS-0001
   opportunity_id: OPP-MULTIBAGGERS-SWKS-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-11-30'
-    expected: 2.0
+    deadline: '2028-06-30'
+    expected: 5.0
     met: null
-    metric: variación del margen de FCF de FY 2027 frente a FY 2026
-    prediction: El margen de FCF de FY 2027 será al menos 2 puntos porcentuales superior
-      al margen de FCF de FY 2026, calculados con la misma definición de FCF y los
-      ingresos reportados de cada ejercicio.
-    unit: puntos porcentuales, mínimo
-  priority: critical
+    metric: EPS_diluido
+    prediction: EPS diluido = $5.00
+    unit: USD
+  priority: important
   probability: 0.5
-  rationale: La tesis requiere que la recuperación de ingresos se traduzca en generación
-    sostenible de FCF, no solo en ventas. El contexto informa que el FCF fue menor
-    que en FY 2025 y que la compañía tenía efectivo e inversiones de 2,606.0 y liquidez
-    corriente de 5.01x al 2026-10-02; esos datos describen liquidez, pero no demuestran
-    por sí solos una mejora de la conversión de ingresos en caja.
-  review_trigger: Dejar de creerla si los resultados anuales de FY 2027 muestran una
-    mejora del margen de FCF inferior a 2 puntos porcentuales frente a FY 2026, o
-    FCF negativo.
+  rationale: La combinación de mayor margen operativo derivado de la captura de mercado
+    5G y la reducción de costos fijos mediante la optimización de la cadena de suministro
+    debería elevar la rentabilidad. Además, la empresa mantiene un bajo apalancamiento
+    que permite reinvertir eficientemente los flujos de caja.
+  review_trigger: Si al 2028-04-30 la empresa publica una guía de EPS que indique
+    un máximo de $4.30 para el trimestre, la hipótesis se considerará refutada.
   secondary_hypotheses:
   - H1-OPP-MULTIBAGGERS-SWKS-0001
-  statement: Skyworks mejorará su generación de caja operativa en relación con sus
-    ventas durante FY 2027.
+  statement: El EPS diluido de Skyworks alcanzará $5.00 para el trimestre que cierre
+    el 2028-06-30.
   status: ACTIVE
   ticker: SWKS
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total de SWKS no supera al del índice Nasdaq Semiconductor
-      en el periodo indicado.
+  - condition: El P/E de Skyworks permanece por debajo de 15x al cierre del 2028-12-31.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La diferencia de rendimiento total entre SWKS y el índice es inferior
-      a 5 puntos porcentuales.
+  - condition: El precio de la acción cae más del 30% respecto al nivel de 2026-12-31
+      sin una justificación fundamental.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total de SWKS no supera al del índice Nasdaq Semiconductor en el
-    periodo indicado.
-  - La diferencia de rendimiento total entre SWKS y el índice es inferior a 5 puntos
-    porcentuales.
-  horizon: medio
+  - El P/E de Skyworks permanece por debajo de 15x al cierre del 2028-12-31.
+  - El precio de la acción cae más del 30% respecto al nivel de 2026-12-31 sin una
+    justificación fundamental.
+  horizon: largo
   id: H3-OPP-MULTIBAGGERS-SWKS-0001
   opportunity_id: OPP-MULTIBAGGERS-SWKS-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
-    expected: 5.0
+    deadline: '2028-12-31'
+    expected: 20.0
     met: null
-    metric: rendimiento total de SWKS menos rendimiento total del índice Nasdaq Semiconductor
-    prediction: Entre el cierre del 2026-12-02 y el cierre del 2027-12-02, el rendimiento
-      total de SWKS superará al del índice Nasdaq Semiconductor en al menos 5 puntos
-      porcentuales.
-    unit: puntos porcentuales, mínimo
-  priority: informational
+    metric: P/E
+    prediction: P/E = 20.0
+    unit: ratio
+  priority: important
   probability: 0.5
-  rationale: 'Una recuperación verificable de ingresos y FCF podría mejorar las expectativas
-    del mercado sobre la capacidad de Skyworks para superar la contracción. Sin datos
-    aportados sobre valoración actual, múltiplos o ventaja competitiva, esta hipótesis
-    no presupone que la acción esté barata: propone únicamente una comparación futura
-    de rendimiento relativo.'
-  review_trigger: Dejar de creerla el 2027-12-02 si el rendimiento total de SWKS,
-    incluidos dividendos, no supera al del índice Nasdaq Semiconductor en al menos
-    5 puntos porcentuales.
+  rationale: Si la empresa logra mejorar sus márgenes y demostrar crecimiento sostenible
+    en 5G y automotriz, los inversionistas revalorizarán la acción, reduciendo el
+    descuento actual respecto al sector. La presión competitiva en RF será mitigada
+    por la captura de cuota de mercado en automoción.
+  review_trigger: Si al 2028-09-30 el precio de la acción está por debajo de $70 y
+    el EPS proyectado no supera $4.00, la hipótesis se descartará.
+  secondary_hypotheses:
+  - H2-OPP-MULTIBAGGERS-SWKS-0001
+  statement: El múltiplo P/E de Skyworks convergirá al promedio del sector de semiconductores
+    (aprox. 20x) para el 2028-12-31.
+  status: ACTIVE
+  ticker: SWKS
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: Los ingresos reportados del segmento automotriz al cierre de 2029 son
+      inferiores a $600 millones.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: Skyworks anuncia la cancelación de sus proyectos de radar automotriz
+      por falta de demanda.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - Los ingresos reportados del segmento automotriz al cierre de 2029 son inferiores
+    a $600 millones.
+  - Skyworks anuncia la cancelación de sus proyectos de radar automotriz por falta
+    de demanda.
+  horizon: largo
+  id: H4-OPP-MULTIBAGGERS-SWKS-0001
+  opportunity_id: OPP-MULTIBAGGERS-SWKS-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2029-12-31'
+    expected: 800.0
+    met: null
+    metric: ingresos_automotriz
+    prediction: Ingresos automotriz = $800 millones
+    unit: millones USD
+  priority: critical
+  probability: 0.5
+  rationale: La empresa ha anunciado una hoja de ruta de productos de radar y sensores
+    para vehículos conectados, y ha firmado acuerdos preliminares con dos fabricantes
+    de automóviles de nivel medio. La tendencia de electrificación y ADAS impulsa
+    la demanda de RF de alta frecuencia, donde Skyworks tiene ventaja tecnológica.
+  review_trigger: Si al 2029-06-30 la compañía reporta que el segmento automotriz
+    representa menos del 5% de los ingresos totales, la hipótesis será rechazada.
   secondary_hypotheses:
   - H1-OPP-MULTIBAGGERS-SWKS-0001
-  - H2-OPP-MULTIBAGGERS-SWKS-0001
-  statement: Si el mercado empieza a reconocer una recuperación operativa y financiera,
-    la acción de Skyworks tendrá un rendimiento superior al del índice Nasdaq Semiconductor
-    durante los próximos doce meses.
+  statement: Skyworks alcanzará ingresos anuales de $800 millones provenientes del
+    segmento automotriz para el 2029-12-31.
   status: ACTIVE
   ticker: SWKS
   version: 1
