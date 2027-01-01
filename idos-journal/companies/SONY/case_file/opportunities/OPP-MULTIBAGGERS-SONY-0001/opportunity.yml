@@ -12,7 +12,7 @@ conviction:
 core: CORE_4_ALPHA_ASYMMETRY
 created_at: '2026-12-01T17:53:58.246178-03:00'
 current_price: 26.29
-discovery_evidence: &id001
+discovery_evidence:
   as_of: '2026-12-01T20:53:53.935243+00:00'
   component_scores:
     market_confirmation: 66.35
@@ -175,17 +175,186 @@ discovery_evidence: &id001
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   ticker: SONY
+discovery_score: 69.11
+discovery_type: RESEARCH_REQUIRED
 entry_policy: MANUAL_REVIEW
 exit_reason: ''
 id: OPP-MULTIBAGGERS-SONY-0001
 last_research_at: '2026-12-31T22:20:30.249582-03:00'
 last_thesis_assessment_at: ''
-latest_discovery_evidence: *id001
+latest_discovery_evidence:
+  as_of: '2027-01-01T11:01:56.439270+00:00'
+  component_scores:
+    market_confirmation: 69.11
+  data_quality:
+    coverage_factor: 1.0
+    critical_conflicts: []
+    critical_coverage: 1.0
+    critical_metric_count: 3
+    critical_metrics_covered: 3
+    critical_source_failures: 0
+    critical_stale: 0
+    freshness_factor: 1.0
+  discovery_score: 69.11
+  discovery_type: RESEARCH_REQUIRED
+  global_market_eligibility:
+    asset_type: us_equity
+    avg_dollar_volume_min_usd: 100000.0
+    avg_dollar_volume_usd: 116842973.26843262
+    liquidity_basis: UNDERLYING_USD_PROXY
+    liquidity_provenance:
+      as_of: '2026-12-31'
+      basis: UNDERLYING_USD_PROXY
+      coverage: 1.0
+      currency: USD
+      expected_observations: 20
+      first_price_date: '2026-12-03'
+      fx_observations: []
+      fx_reference: null
+      fx_side: null
+      fx_source: null
+      last_price_date: '2026-12-31'
+      minimum_coverage: null
+      missing_market_dates: []
+      price_source: yfinance
+      quote_currency: USD
+      source: yfinance
+      valid_observations: 20
+      valid_price_dates:
+      - '2026-12-03'
+      - '2026-12-04'
+      - '2026-12-07'
+      - '2026-12-08'
+      - '2026-12-09'
+      - '2026-12-10'
+      - '2026-12-11'
+      - '2026-12-14'
+      - '2026-12-15'
+      - '2026-12-16'
+      - '2026-12-17'
+      - '2026-12-18'
+      - '2026-12-21'
+      - '2026-12-22'
+      - '2026-12-23'
+      - '2026-12-24'
+      - '2026-12-28'
+      - '2026-12-29'
+      - '2026-12-30'
+      - '2026-12-31'
+      window_sessions: 20
+    market_cap_min_usd: 2000000000.0
+    normalization:
+      errors: []
+      fx_conversion_used: false
+      geography_filter: null
+      liquidity_basis: UNDERLYING_USD_PROXY
+      size_metric: market_cap_usd
+      status: complete
+    passed: true
+    reason_codes: []
+    size_metric_usd: 152964481024.0
+    size_provenance:
+      as_of: '2026-12-31'
+      basis: USD_PROVIDER_METRIC
+      currency: USD
+      source: yfinance
+  market_quote:
+    as_of_date: '2026-12-31'
+    currency: USD
+    price: 26.290000915527344
+    source: yfinance
+    url: https://finance.yahoo.com/quote/SONY/history/
+  metrics_snapshot:
+    drawdown_pct:
+      as_of: '2026-12-31T00:00:00+00:00'
+      coverage: 1
+      currency: null
+      deviation_pct: 0.0
+      period: drawdown_pct:2026-01-02/2026-12-31
+      reason_code: null
+      source:
+      - yfinance
+      source_evidence:
+      - currency: null
+        observed_at: '2027-01-01T11:01:56.439270+00:00'
+        period: drawdown_pct:2026-01-02/2026-12-31
+        reported_at: '2026-12-31T00:00:00+00:00'
+        source_id: yfinance
+        source_url: https://finance.yahoo.com/quote/SONY/history/
+        status: observed
+        unit: percent
+        value: 7.722003767164214
+      source_values:
+        yfinance: 7.722003767164214
+      status: observed
+      unit: percent
+      value: 7.722
+    price_momentum_12m_pct:
+      as_of: '2026-12-31T00:00:00+00:00'
+      coverage: 1
+      currency: null
+      deviation_pct: 0.0
+      period: price_momentum_12m_pct:2026-01-02/2026-12-31
+      reason_code: null
+      source:
+      - yfinance
+      source_evidence:
+      - currency: null
+        observed_at: '2027-01-01T11:01:56.439270+00:00'
+        period: price_momentum_12m_pct:2026-01-02/2026-12-31
+        reported_at: '2026-12-31T00:00:00+00:00'
+        source_id: yfinance
+        source_url: https://finance.yahoo.com/quote/SONY/history/
+        status: observed
+        unit: percent
+        value: 1.5842417621956262
+      source_values:
+        yfinance: 1.5842417621956262
+      status: observed
+      unit: percent
+      value: 1.5842
+    volatility_90d_pct:
+      as_of: '2026-12-31T00:00:00+00:00'
+      coverage: 1
+      currency: null
+      deviation_pct: 0.0
+      period: volatility_90d_pct:2026-01-02/2026-12-31
+      reason_code: null
+      source:
+      - yfinance
+      source_evidence:
+      - currency: null
+        observed_at: '2027-01-01T11:01:56.439270+00:00'
+        period: volatility_90d_pct:2026-01-02/2026-12-31
+        reported_at: '2026-12-31T00:00:00+00:00'
+        source_id: yfinance
+        source_url: https://finance.yahoo.com/quote/SONY/history/
+        status: observed
+        unit: percent
+        value: 25.098743837810318
+      source_values:
+        yfinance: 25.098743837810318
+      status: observed
+      unit: percent
+      value: 25.0987
+  passed: true
+  reason_codes: []
+  red_flags: []
+  research_priority: 69.11
+  snapshot_hash: 655d47b6de1efb9dffc598df6480d7370ad743f7071ea5b0c8becd2910f70d88
+  strategy_id: MULTIBAGGERS
+  strategy_version: '1.5'
+  ticker: SONY
 next_thesis_review_at: '2027-01-30T22:18:45.467314-03:00'
 origin: multibaggers_discovery
+position_limit_pct: 1.0
+research_priority: 69.11
 research_profile: multibaggers
+risk_limits:
+  max_position_pct: 1.0
 signal: {}
 sleeve: ALPHA_ASYMMETRY
+snapshot_hash: 655d47b6de1efb9dffc598df6480d7370ad743f7071ea5b0c8becd2910f70d88
 status: UNDER_RESEARCH
 strategy_id: MULTIBAGGERS
 strategy_version: '1.5'

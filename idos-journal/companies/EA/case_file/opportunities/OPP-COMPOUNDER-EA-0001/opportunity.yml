@@ -348,6 +348,7 @@ discovery_evidence:
       value: 0
     version: positive_fundamentals_v1
   reason: All configured filters passed; Research required
+discovery_last_evaluated_at: '2027-01-01T07:54:06.208865-03:00'
 entry_policy: VALUATION_ZONE
 exit_reason: ''
 id: OPP-COMPOUNDER-EA-0001
@@ -358,61 +359,78 @@ latest_discovery_evidence:
   data_provenance:
     conflicts: []
     field_sources:
-      analyst_count:
-      - yfinance
+      analyst_consensus:
+      - stockanalysis.com
       asset_type:
       - yfinance
       avg_dollar_volume_usd:
       - yfinance
-      avg_volume:
-      - yfinance
       beta_5y:
-      - yfinance
+      - stockanalysis.com
       current_ratio:
-      - yfinance
+      - stockanalysis.com
+      data_provenance:
+      - stockanalysis.com
+      data_quality_warnings:
+      - stockanalysis.com
+      debt_ebitda:
+      - stockanalysis.com
       debt_equity_ratio:
-      - yfinance
-      dividend_yield_pct:
-      - yfinance
-      employees:
-      - yfinance
+      - stockanalysis.com
+      ebit:
+      - stockanalysis.com
+      ebitda:
+      - stockanalysis.com
+      ebitda_margin_pct:
+      - stockanalysis.com
       enterprise_value:
-      - yfinance
-      eps_forward:
-      - yfinance
-      eps_ttm:
-      - yfinance
+      - stockanalysis.com
+      eps_growth_forecast_3y_pct:
+      - stockanalysis.com
+      ev_ebit:
+      - stockanalysis.com
+      ev_ebitda:
+      - stockanalysis.com
+      ev_fcf:
+      - stockanalysis.com
+      ev_sales:
+      - stockanalysis.com
       exchange:
       - yfinance
+      fcf:
+      - stockanalysis.com
+      fcf_margin_pct:
+      - stockanalysis.com
+      fcf_per_share:
+      - stockanalysis.com
+      fcf_yield_pct:
+      - stockanalysis.com
       financial_currency:
       - yfinance
       financial_data_observed_at:
+      - stockanalysis.com
       - yfinance
       financial_metric_metadata:
+      - stockanalysis.com
       - yfinance
       financial_period_end_timestamp:
       - yfinance
-      float_shares:
-      - yfinance
       forward_pe:
-      - yfinance
+      - stockanalysis.com
+      forward_ps:
+      - stockanalysis.com
       gross_margin_pct:
-      - yfinance
-      high_52w:
-      - yfinance
-      industry:
-      - yfinance
+      - stockanalysis.com
       levered_fcf:
       - yfinance
       liquidity_provenance:
       - yfinance
-      low_52w:
-      - yfinance
       ma_200d:
-      - yfinance
+      - stockanalysis.com
       ma_50d:
-      - yfinance
+      - stockanalysis.com
       market_cap:
+      - stockanalysis.com
       - yfinance
       market_cap_currency:
       - yfinance
@@ -422,18 +440,20 @@ latest_discovery_evidence:
       - yfinance
       market_data_normalization:
       - yfinance
-      net_margin_pct:
-      - yfinance
       operating_margin_pct:
-      - yfinance
+      - stockanalysis.com
+      p_fcf_ratio:
+      - stockanalysis.com
+      payout_ratio_pct:
+      - stockanalysis.com
       pb_ratio:
-      - yfinance
-      pe_ratio:
-      - yfinance
+      - stockanalysis.com
+      pe_ratio_ttm:
+      - stockanalysis.com
       peg_ratio:
-      - yfinance
-      price:
-      - yfinance
+      - stockanalysis.com
+      pretax_margin_pct:
+      - stockanalysis.com
       price_history:
       - yfinance
       price_history_basis:
@@ -441,59 +461,99 @@ latest_discovery_evidence:
       price_history_dates:
       - yfinance
       price_target_avg:
-      - yfinance
-      price_target_high:
-      - yfinance
-      price_target_low:
-      - yfinance
-      ps_ratio:
-      - yfinance
+      - stockanalysis.com
+      provider_data_updated_date:
+      - stockanalysis.com
+      ps_ratio_ttm:
+      - stockanalysis.com
+      quick_ratio:
+      - stockanalysis.com
       quote_currency:
       - yfinance
+      revenue_growth_forecast_3y_pct:
+      - stockanalysis.com
       revenue_growth_pct:
       - yfinance
       revenue_ttm:
-      - yfinance
+      - stockanalysis.com
       roa_pct:
-      - yfinance
+      - stockanalysis.com
       roe_pct:
-      - yfinance
-      sector:
-      - yfinance
+      - stockanalysis.com
+      roic_pct:
+      - stockanalysis.com
       shares_outstanding:
-      - yfinance
+      - stockanalysis.com
+      short_pct_of_float:
+      - stockanalysis.com
+      short_ratio:
+      - stockanalysis.com
       size_metric_provenance:
       - yfinance
       size_metric_usd:
       - yfinance
       source:
+      - stockanalysis.com
       - yfinance
       ticker:
+      - stockanalysis.com
       - yfinance
+      url:
+      - stockanalysis.com
+      volume_avg:
+      - stockanalysis.com
       volume_history:
       - yfinance
-    source_count: 1
+    source_count: 2
     sources_used:
+    - stockanalysis.com
     - yfinance
   eligibility_status: PENDING_DATA
-  evaluated_at: '2026-12-01T17:46:27.884779-03:00'
+  evaluated_at: '2027-01-01T07:54:06.208865-03:00'
   filter_results:
     fcf: null
     investability: 100
     operating_margin_pct: null
     revenue_growth_pct: null
   financial_observations:
-    operating_margin_pct:
+    fcf:
       currency: null
       non_comparable_reason: null
       non_comparable_values: {}
-      observed_at: '2026-12-01T20:45:10.052403+00:00'
-      period_end_date: '2026-06-30'
+      observed_at: '2027-01-01T10:52:39.084681+00:00'
+      period_end_date: null
       period_status: PERIOD_UNSPECIFIED
-      period_type: PROVIDER_REPORTED_UNSPECIFIED
-      provider_period_end_timestamp: 1782777600
-      selected_source: yfinance
+      period_type: TTM
+      provider_period_end_timestamp: null
+      selected_source: stockanalysis.com
       source_metadata:
+        stockanalysis.com:
+          currency: null
+          period_end_date: null
+          period_type: TTM
+          source_url: https://stockanalysis.com/stocks/EA/statistics/
+          unit: provider_financial_currency
+      unit: provider_financial_currency
+      values:
+        stockanalysis.com: 2060000000.0
+    operating_margin_pct:
+      currency: null
+      non_comparable_reason: missing_period_unit_or_cutoff
+      non_comparable_values:
+        yfinance: 25.881
+      observed_at: '2027-01-01T10:52:39.084681+00:00'
+      period_end_date: null
+      period_status: PERIOD_UNSPECIFIED
+      period_type: TTM
+      provider_period_end_timestamp: null
+      selected_source: stockanalysis.com
+      source_metadata:
+        stockanalysis.com:
+          currency: null
+          period_end_date: null
+          period_type: TTM
+          source_url: https://stockanalysis.com/stocks/EA/statistics/
+          unit: percentage_points
         yfinance:
           currency: null
           period_end_date: '2026-06-30'
@@ -501,12 +561,12 @@ latest_discovery_evidence:
           unit: percentage_points
       unit: percentage_points
       values:
-        yfinance: 25.881
+        stockanalysis.com: 17.91
     revenue_growth_pct:
       currency: null
       non_comparable_reason: null
       non_comparable_values: {}
-      observed_at: '2026-12-01T20:45:10.052403+00:00'
+      observed_at: '2027-01-01T10:52:39.729007+00:00'
       period_end_date: '2026-06-30'
       period_status: PERIOD_UNSPECIFIED
       period_type: PROVIDER_REPORTED_UNSPECIFIED
@@ -560,8 +620,8 @@ latest_discovery_evidence:
     price: 209.6999969482422
     source: yfinance
   metrics:
-    fcf: null
-    operating_margin_pct: 25.881
+    fcf: 2060000000.0
+    operating_margin_pct: 17.91
     revenue_growth_pct: 18.9
   missing_metrics:
   - operating_margin_pct

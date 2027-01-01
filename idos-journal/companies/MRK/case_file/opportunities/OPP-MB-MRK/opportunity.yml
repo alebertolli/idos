@@ -171,15 +171,17 @@ discovery_evidence:
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   ticker: MRK
+discovery_score: 74.92
+discovery_type: RESEARCH_REQUIRED
 entry_policy: MANUAL_REVIEW
 exit_reason: ''
 id: OPP-MB-MRK
 last_research_at: '2026-12-31T21:15:31.349308-03:00'
 last_thesis_assessment_at: ''
 latest_discovery_evidence:
-  as_of: '2026-12-01T20:51:30.390881+00:00'
+  as_of: '2027-01-01T10:59:22.879325+00:00'
   component_scores:
-    market_confirmation: 76.75
+    market_confirmation: 74.92
   data_quality:
     coverage_factor: 1.0
     critical_conflicts: []
@@ -189,25 +191,25 @@ latest_discovery_evidence:
     critical_source_failures: 0
     critical_stale: 0
     freshness_factor: 1.0
-  discovery_score: 76.75
+  discovery_score: 74.92
   discovery_type: RESEARCH_REQUIRED
   global_market_eligibility:
     asset_type: us_equity
     avg_dollar_volume_min_usd: 100000.0
-    avg_dollar_volume_usd: 1445598431.683162
+    avg_dollar_volume_usd: 1366070433.7768555
     liquidity_basis: UNDERLYING_USD_PROXY
     liquidity_provenance:
-      as_of: '2026-12-01'
+      as_of: '2026-12-31'
       basis: UNDERLYING_USD_PROXY
       coverage: 1.0
       currency: USD
       expected_observations: 20
-      first_price_date: '2026-11-03'
+      first_price_date: '2026-12-03'
       fx_observations: []
       fx_reference: null
       fx_side: null
       fx_source: null
-      last_price_date: '2026-12-01'
+      last_price_date: '2026-12-31'
       minimum_coverage: null
       missing_market_dates: []
       price_source: yfinance
@@ -215,26 +217,26 @@ latest_discovery_evidence:
       source: yfinance
       valid_observations: 20
       valid_price_dates:
-      - '2026-11-03'
-      - '2026-11-04'
-      - '2026-11-05'
-      - '2026-11-06'
-      - '2026-11-09'
-      - '2026-11-10'
-      - '2026-11-11'
-      - '2026-11-12'
-      - '2026-11-13'
-      - '2026-11-16'
-      - '2026-11-17'
-      - '2026-11-18'
-      - '2026-11-19'
-      - '2026-11-20'
-      - '2026-11-23'
-      - '2026-11-24'
-      - '2026-11-25'
-      - '2026-11-27'
-      - '2026-11-30'
-      - '2026-12-01'
+      - '2026-12-03'
+      - '2026-12-04'
+      - '2026-12-07'
+      - '2026-12-08'
+      - '2026-12-09'
+      - '2026-12-10'
+      - '2026-12-11'
+      - '2026-12-14'
+      - '2026-12-15'
+      - '2026-12-16'
+      - '2026-12-17'
+      - '2026-12-18'
+      - '2026-12-21'
+      - '2026-12-22'
+      - '2026-12-23'
+      - '2026-12-24'
+      - '2026-12-28'
+      - '2026-12-29'
+      - '2026-12-30'
+      - '2026-12-31'
       window_sessions: 20
     market_cap_min_usd: 2000000000.0
     normalization:
@@ -246,104 +248,109 @@ latest_discovery_evidence:
       status: complete
     passed: true
     reason_codes: []
-    size_metric_usd: 349202022400.0
+    size_metric_usd: 338700107776.0
     size_provenance:
-      as_of: '2026-12-01'
+      as_of: '2026-12-31'
       basis: USD_PROVIDER_METRIC
       currency: USD
       source: yfinance
   market_quote:
-    as_of_date: '2026-12-01'
+    as_of_date: '2026-12-31'
     currency: USD
-    price: 141.64999389648438
+    price: 137.38999938964844
     source: yfinance
     url: https://finance.yahoo.com/quote/MRK/history/
   metrics_snapshot:
     drawdown_pct:
-      as_of: '2026-12-01T00:00:00+00:00'
+      as_of: '2026-12-31T00:00:00+00:00'
       coverage: 1
       currency: null
       deviation_pct: 0.0
-      period: drawdown_pct:2025-12-01/2026-12-01
+      period: drawdown_pct:2026-01-02/2026-12-31
       reason_code: null
       source:
       - yfinance
       source_evidence:
       - currency: null
-        observed_at: '2026-12-01T20:51:30.390881+00:00'
-        period: drawdown_pct:2025-12-01/2026-12-01
-        reported_at: '2026-12-01T00:00:00+00:00'
+        observed_at: '2027-01-01T10:59:22.879325+00:00'
+        period: drawdown_pct:2026-01-02/2026-12-31
+        reported_at: '2026-12-31T00:00:00+00:00'
         source_id: yfinance
         source_url: https://finance.yahoo.com/quote/MRK/history/
         status: observed
         unit: percent
-        value: 9.459893474241515
+        value: 12.18280468544803
       source_values:
-        yfinance: 9.459893474241515
+        yfinance: 12.18280468544803
       status: observed
       unit: percent
-      value: 9.4599
+      value: 12.1828
     price_momentum_12m_pct:
-      as_of: '2026-12-01T00:00:00+00:00'
+      as_of: '2026-12-31T00:00:00+00:00'
       coverage: 1
       currency: null
       deviation_pct: 0.0
-      period: price_momentum_12m_pct:2025-12-01/2026-12-01
+      period: price_momentum_12m_pct:2026-01-02/2026-12-31
       reason_code: null
       source:
       - yfinance
       source_evidence:
       - currency: null
-        observed_at: '2026-12-01T20:51:30.390881+00:00'
-        period: price_momentum_12m_pct:2025-12-01/2026-12-01
-        reported_at: '2026-12-01T00:00:00+00:00'
+        observed_at: '2027-01-01T10:59:22.879325+00:00'
+        period: price_momentum_12m_pct:2026-01-02/2026-12-31
+        reported_at: '2026-12-31T00:00:00+00:00'
         source_id: yfinance
         source_url: https://finance.yahoo.com/quote/MRK/history/
         status: observed
         unit: percent
-        value: 39.104381173924274
+        value: 29.065291994747366
       source_values:
-        yfinance: 39.104381173924274
+        yfinance: 29.065291994747366
       status: observed
       unit: percent
-      value: 39.1044
+      value: 29.0653
     volatility_90d_pct:
-      as_of: '2026-12-01T00:00:00+00:00'
+      as_of: '2026-12-31T00:00:00+00:00'
       coverage: 1
       currency: null
       deviation_pct: 0.0
-      period: volatility_90d_pct:2025-12-01/2026-12-01
+      period: volatility_90d_pct:2026-01-02/2026-12-31
       reason_code: null
       source:
       - yfinance
       source_evidence:
       - currency: null
-        observed_at: '2026-12-01T20:51:30.390881+00:00'
-        period: volatility_90d_pct:2025-12-01/2026-12-01
-        reported_at: '2026-12-01T00:00:00+00:00'
+        observed_at: '2027-01-01T10:59:22.879325+00:00'
+        period: volatility_90d_pct:2026-01-02/2026-12-31
+        reported_at: '2026-12-31T00:00:00+00:00'
         source_id: yfinance
         source_url: https://finance.yahoo.com/quote/MRK/history/
         status: observed
         unit: percent
-        value: 34.45805900783105
+        value: 27.210328320667504
       source_values:
-        yfinance: 34.45805900783105
+        yfinance: 27.210328320667504
       status: observed
       unit: percent
-      value: 34.4581
+      value: 27.2103
   passed: true
   reason_codes: []
   red_flags: []
-  research_priority: 76.75
-  snapshot_hash: 0276684271e112da424fed84043a29493b95840f86c426c32b40762ca2bab1ff
+  research_priority: 74.92
+  snapshot_hash: 323f3fc2306be12e57a6ebc4f83df81d014582788c9b050851958dc6830c946f
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   ticker: MRK
 next_thesis_review_at: '2027-01-30T20:59:15.398747-03:00'
 origin: multibaggers_discovery
+position_limit_pct: 1.0
+research_priority: 74.92
 research_profile: multibaggers
+risk_limits:
+  max_position_pct: 1.0
 signal: {}
 sleeve: ALPHA_ASYMMETRY
+snapshot_hash: 323f3fc2306be12e57a6ebc4f83df81d014582788c9b050851958dc6830c946f
 status: UNDER_RESEARCH
 strategy_id: MULTIBAGGERS
 strategy_version: '1.5'

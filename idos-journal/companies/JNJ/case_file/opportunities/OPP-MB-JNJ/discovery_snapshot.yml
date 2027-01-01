@@ -2,84 +2,84 @@ ticker: JNJ
 strategy_id: MULTIBAGGERS
 strategy_version: '1.5'
 passed: true
-discovery_score: 79.71
-research_priority: 79.71
+discovery_score: 76.3
+research_priority: 76.3
 discovery_type: RESEARCH_REQUIRED
 component_scores:
-  market_confirmation: 79.71
+  market_confirmation: 76.3
 metrics_snapshot:
   price_momentum_12m_pct:
-    value: 29.8578
+    value: 23.9884
     unit: percent
     currency: null
-    period: price_momentum_12m_pct:2025-12-01/2026-12-01
+    period: price_momentum_12m_pct:2026-01-02/2026-12-31
     source:
     - yfinance
     source_values:
-      yfinance: 29.85779616831543
+      yfinance: 23.988419951887163
     source_evidence:
     - source_id: yfinance
       status: observed
-      value: 29.85779616831543
+      value: 23.988419951887163
       unit: percent
       currency: null
-      period: price_momentum_12m_pct:2025-12-01/2026-12-01
-      reported_at: '2026-12-01T00:00:00+00:00'
-      observed_at: '2026-12-01T20:50:21.477602+00:00'
+      period: price_momentum_12m_pct:2026-01-02/2026-12-31
+      reported_at: '2026-12-31T00:00:00+00:00'
+      observed_at: '2027-01-01T10:58:15.608512+00:00'
       source_url: https://finance.yahoo.com/quote/JNJ/history/
     coverage: 1
     status: observed
     reason_code: null
     deviation_pct: 0.0
-    as_of: '2026-12-01T00:00:00+00:00'
+    as_of: '2026-12-31T00:00:00+00:00'
   drawdown_pct:
-    value: 6.6842
+    value: 10.0297
     unit: percent
     currency: null
-    period: drawdown_pct:2025-12-01/2026-12-01
+    period: drawdown_pct:2026-01-02/2026-12-31
     source:
     - yfinance
     source_values:
-      yfinance: 6.6841666154035435
+      yfinance: 10.029747563292869
     source_evidence:
     - source_id: yfinance
       status: observed
-      value: 6.6841666154035435
+      value: 10.029747563292869
       unit: percent
       currency: null
-      period: drawdown_pct:2025-12-01/2026-12-01
-      reported_at: '2026-12-01T00:00:00+00:00'
-      observed_at: '2026-12-01T20:50:21.477602+00:00'
+      period: drawdown_pct:2026-01-02/2026-12-31
+      reported_at: '2026-12-31T00:00:00+00:00'
+      observed_at: '2027-01-01T10:58:15.608512+00:00'
       source_url: https://finance.yahoo.com/quote/JNJ/history/
     coverage: 1
     status: observed
     reason_code: null
     deviation_pct: 0.0
-    as_of: '2026-12-01T00:00:00+00:00'
+    as_of: '2026-12-31T00:00:00+00:00'
   volatility_90d_pct:
-    value: 23.6724
+    value: 22.6993
     unit: percent
     currency: null
-    period: volatility_90d_pct:2025-12-01/2026-12-01
+    period: volatility_90d_pct:2026-01-02/2026-12-31
     source:
     - yfinance
     source_values:
-      yfinance: 23.67241935921167
+      yfinance: 22.699347634729886
     source_evidence:
     - source_id: yfinance
       status: observed
-      value: 23.67241935921167
+      value: 22.699347634729886
       unit: percent
       currency: null
-      period: volatility_90d_pct:2025-12-01/2026-12-01
-      reported_at: '2026-12-01T00:00:00+00:00'
-      observed_at: '2026-12-01T20:50:21.477602+00:00'
+      period: volatility_90d_pct:2026-01-02/2026-12-31
+      reported_at: '2026-12-31T00:00:00+00:00'
+      observed_at: '2027-01-01T10:58:15.608512+00:00'
       source_url: https://finance.yahoo.com/quote/JNJ/history/
     coverage: 1
     status: observed
     reason_code: null
     deviation_pct: 0.0
-    as_of: '2026-12-01T00:00:00+00:00'
+    as_of: '2026-12-31T00:00:00+00:00'
 red_flags: []
 data_quality:
   critical_metric_count: 3
@@ -91,14 +91,14 @@ data_quality:
   coverage_factor: 1.0
   freshness_factor: 1.0
 reason_codes: []
-as_of: '2026-12-01T20:50:21.477602+00:00'
-snapshot_hash: 80c5f68f893a197c901254822d729b49d677a054bc0dbdf8138635745939591d
+as_of: '2027-01-01T10:58:15.608512+00:00'
+snapshot_hash: 1b940206217a41ecbfe900a144027fe90fe714528ea978f4c178fc028c9c7e32
 global_market_eligibility:
   passed: true
   asset_type: us_equity
-  size_metric_usd: 641933377536.0
+  size_metric_usd: 618895376384.0
   market_cap_min_usd: 2000000000.0
-  avg_dollar_volume_usd: 2263889632.1950088
+  avg_dollar_volume_usd: 1750202055.198822
   avg_dollar_volume_min_usd: 100000.0
   liquidity_basis: UNDERLYING_USD_PROXY
   reason_codes: []
@@ -111,7 +111,7 @@ global_market_eligibility:
     fx_conversion_used: false
   size_provenance:
     source: yfinance
-    as_of: '2026-12-01'
+    as_of: '2026-12-31'
     currency: USD
     basis: USD_PROVIDER_METRIC
   liquidity_provenance:
@@ -124,39 +124,39 @@ global_market_eligibility:
     valid_observations: 20
     coverage: 1.0
     minimum_coverage: null
-    first_price_date: '2026-11-03'
-    last_price_date: '2026-12-01'
-    as_of: '2026-12-01'
+    first_price_date: '2026-12-03'
+    last_price_date: '2026-12-31'
+    as_of: '2026-12-31'
     price_source: yfinance
     fx_source: null
     fx_observations: []
     valid_price_dates:
-    - '2026-11-03'
-    - '2026-11-04'
-    - '2026-11-05'
-    - '2026-11-06'
-    - '2026-11-09'
-    - '2026-11-10'
-    - '2026-11-11'
-    - '2026-11-12'
-    - '2026-11-13'
-    - '2026-11-16'
-    - '2026-11-17'
-    - '2026-11-18'
-    - '2026-11-19'
-    - '2026-11-20'
-    - '2026-11-23'
-    - '2026-11-24'
-    - '2026-11-25'
-    - '2026-11-27'
-    - '2026-11-30'
-    - '2026-12-01'
+    - '2026-12-03'
+    - '2026-12-04'
+    - '2026-12-07'
+    - '2026-12-08'
+    - '2026-12-09'
+    - '2026-12-10'
+    - '2026-12-11'
+    - '2026-12-14'
+    - '2026-12-15'
+    - '2026-12-16'
+    - '2026-12-17'
+    - '2026-12-18'
+    - '2026-12-21'
+    - '2026-12-22'
+    - '2026-12-23'
+    - '2026-12-24'
+    - '2026-12-28'
+    - '2026-12-29'
+    - '2026-12-30'
+    - '2026-12-31'
     missing_market_dates: []
     basis: UNDERLYING_USD_PROXY
     source: yfinance
 market_quote:
-  price: 266.6499938964844
-  as_of_date: '2026-12-01'
+  price: 257.0899963378906
+  as_of_date: '2026-12-31'
   currency: USD
   source: yfinance
   url: https://finance.yahoo.com/quote/JNJ/history/

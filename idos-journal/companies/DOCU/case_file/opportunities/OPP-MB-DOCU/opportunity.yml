@@ -170,6 +170,8 @@ discovery_evidence:
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   ticker: DOCU
+discovery_score: 68.87
+discovery_type: RESEARCH_REQUIRED
 entry_policy: MANUAL_REVIEW
 exit_reason: ''
 id: OPP-MB-DOCU
@@ -177,9 +179,9 @@ intrinsic_value: 0.0
 last_research_at: '2026-12-31T19:00:28.727323-03:00'
 last_thesis_assessment_at: ''
 latest_discovery_evidence:
-  as_of: '2026-10-26T16:16:50.260389+00:00'
+  as_of: '2027-01-01T10:56:32.602578+00:00'
   component_scores:
-    market_confirmation: 68.1
+    market_confirmation: 68.87
   data_quality:
     coverage_factor: 1.0
     critical_conflicts: []
@@ -189,25 +191,25 @@ latest_discovery_evidence:
     critical_source_failures: 0
     critical_stale: 0
     freshness_factor: 1.0
-  discovery_score: 68.1
+  discovery_score: 68.87
   discovery_type: RESEARCH_REQUIRED
   global_market_eligibility:
     asset_type: us_equity
     avg_dollar_volume_min_usd: 100000.0
-    avg_dollar_volume_usd: 186397553.31214446
+    avg_dollar_volume_usd: 267308512.63252258
     liquidity_basis: UNDERLYING_USD_PROXY
     liquidity_provenance:
-      as_of: '2026-10-26'
+      as_of: '2026-12-31'
       basis: UNDERLYING_USD_PROXY
       coverage: 1.0
       currency: USD
       expected_observations: 20
-      first_price_date: '2026-09-29'
+      first_price_date: '2026-12-03'
       fx_observations: []
       fx_reference: null
       fx_side: null
       fx_source: null
-      last_price_date: '2026-10-26'
+      last_price_date: '2026-12-31'
       minimum_coverage: null
       missing_market_dates: []
       price_source: yfinance
@@ -215,26 +217,26 @@ latest_discovery_evidence:
       source: yfinance
       valid_observations: 20
       valid_price_dates:
-      - '2026-09-29'
-      - '2026-09-30'
-      - '2026-10-01'
-      - '2026-10-02'
-      - '2026-10-05'
-      - '2026-10-06'
-      - '2026-10-07'
-      - '2026-10-08'
-      - '2026-10-09'
-      - '2026-10-12'
-      - '2026-10-13'
-      - '2026-10-14'
-      - '2026-10-15'
-      - '2026-10-16'
-      - '2026-10-19'
-      - '2026-10-20'
-      - '2026-10-21'
-      - '2026-10-22'
-      - '2026-10-23'
-      - '2026-10-26'
+      - '2026-12-03'
+      - '2026-12-04'
+      - '2026-12-07'
+      - '2026-12-08'
+      - '2026-12-09'
+      - '2026-12-10'
+      - '2026-12-11'
+      - '2026-12-14'
+      - '2026-12-15'
+      - '2026-12-16'
+      - '2026-12-17'
+      - '2026-12-18'
+      - '2026-12-21'
+      - '2026-12-22'
+      - '2026-12-23'
+      - '2026-12-24'
+      - '2026-12-28'
+      - '2026-12-29'
+      - '2026-12-30'
+      - '2026-12-31'
       window_sessions: 20
     market_cap_min_usd: 2000000000.0
     normalization:
@@ -246,104 +248,109 @@ latest_discovery_evidence:
       status: complete
     passed: true
     reason_codes: []
-    size_metric_usd: 15731615744.0
+    size_metric_usd: 15309035520.0
     size_provenance:
-      as_of: '2026-10-26'
+      as_of: '2026-12-31'
       basis: USD_PROVIDER_METRIC
       currency: USD
       source: yfinance
   market_quote:
-    as_of_date: '2026-10-26'
+    as_of_date: '2026-12-31'
     currency: USD
-    price: 84.17019653320312
+    price: 82.62999725341797
     source: yfinance
     url: https://finance.yahoo.com/quote/DOCU/history/
   metrics_snapshot:
     drawdown_pct:
-      as_of: '2026-10-26T00:00:00+00:00'
+      as_of: '2026-12-31T00:00:00+00:00'
       coverage: 1
       currency: null
       deviation_pct: 0.0
-      period: drawdown_pct:2025-10-27/2026-10-26
+      period: drawdown_pct:2026-01-02/2026-12-31
       reason_code: null
       source:
       - yfinance
       source_evidence:
       - currency: null
-        observed_at: '2026-10-26T16:16:50.260389+00:00'
-        period: drawdown_pct:2025-10-27/2026-10-26
-        reported_at: '2026-10-26T00:00:00+00:00'
+        observed_at: '2027-01-01T10:56:32.602578+00:00'
+        period: drawdown_pct:2026-01-02/2026-12-31
+        reported_at: '2026-12-31T00:00:00+00:00'
         source_id: yfinance
         source_url: https://finance.yahoo.com/quote/DOCU/history/
         status: observed
         unit: percent
-        value: 1.2897855672106557
+        value: 6.906269417844377
       source_values:
-        yfinance: 1.2897855672106557
+        yfinance: 6.906269417844377
       status: observed
       unit: percent
-      value: 1.2898
+      value: 6.9063
     price_momentum_12m_pct:
-      as_of: '2026-10-26T00:00:00+00:00'
+      as_of: '2026-12-31T00:00:00+00:00'
       coverage: 1
       currency: null
       deviation_pct: 0.0
-      period: price_momentum_12m_pct:2025-10-27/2026-10-26
+      period: price_momentum_12m_pct:2026-01-02/2026-12-31
       reason_code: null
       source:
       - yfinance
       source_evidence:
       - currency: null
-        observed_at: '2026-10-26T16:16:50.260389+00:00'
-        period: price_momentum_12m_pct:2025-10-27/2026-10-26
-        reported_at: '2026-10-26T00:00:00+00:00'
+        observed_at: '2027-01-01T10:56:32.602578+00:00'
+        period: price_momentum_12m_pct:2026-01-02/2026-12-31
+        reported_at: '2026-12-31T00:00:00+00:00'
         source_id: yfinance
         source_url: https://finance.yahoo.com/quote/DOCU/history/
         status: observed
         unit: percent
-        value: 17.819420012251452
+        value: 27.417115185271946
       source_values:
-        yfinance: 17.819420012251452
+        yfinance: 27.417115185271946
       status: observed
       unit: percent
-      value: 17.8194
+      value: 27.4171
     volatility_90d_pct:
-      as_of: '2026-10-26T00:00:00+00:00'
+      as_of: '2026-12-31T00:00:00+00:00'
       coverage: 1
       currency: null
       deviation_pct: 0.0
-      period: volatility_90d_pct:2025-10-27/2026-10-26
+      period: volatility_90d_pct:2026-01-02/2026-12-31
       reason_code: null
       source:
       - yfinance
       source_evidence:
       - currency: null
-        observed_at: '2026-10-26T16:16:50.260389+00:00'
-        period: volatility_90d_pct:2025-10-27/2026-10-26
-        reported_at: '2026-10-26T00:00:00+00:00'
+        observed_at: '2027-01-01T10:56:32.602578+00:00'
+        period: volatility_90d_pct:2026-01-02/2026-12-31
+        reported_at: '2026-12-31T00:00:00+00:00'
         source_id: yfinance
         source_url: https://finance.yahoo.com/quote/DOCU/history/
         status: observed
         unit: percent
-        value: 49.0885059194631
+        value: 47.44147342763449
       source_values:
-        yfinance: 49.0885059194631
+        yfinance: 47.44147342763449
       status: observed
       unit: percent
-      value: 49.0885
+      value: 47.4415
   passed: true
   reason_codes: []
   red_flags: []
-  research_priority: 68.1
-  snapshot_hash: fe529d2431f61868d2d99b6839e1bcbbc093acc14b4c86caa8ba64048841597f
+  research_priority: 68.87
+  snapshot_hash: 0d30d3c82e5d46f7dcc20d50d2cd02415410b61056e00f2e39779203b6663474
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   ticker: DOCU
 next_thesis_review_at: '2027-01-30T19:00:28.727323-03:00'
 origin: multibaggers_discovery
+position_limit_pct: 1.0
+research_priority: 68.87
 research_profile: multibaggers
+risk_limits:
+  max_position_pct: 1.0
 signal: {}
 sleeve: ALPHA_ASYMMETRY
+snapshot_hash: 0d30d3c82e5d46f7dcc20d50d2cd02415410b61056e00f2e39779203b6663474
 status: UNDER_RESEARCH
 strategy_id: MULTIBAGGERS
 strategy_version: '1.5'
