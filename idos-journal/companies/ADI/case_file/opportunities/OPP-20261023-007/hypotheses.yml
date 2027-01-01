@@ -54,164 +54,142 @@ hypotheses:
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento interanual de los ingresos acumulados de cuatro trimestres
-      es inferior al 10% al 2027-12-31.
+  - condition: Uno o ambos trimestres registran crecimiento interanual de ingresos
+      inferior al 8%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Los ingresos acumulados de cuatro trimestres disminuyen frente al periodo
-      comparable anterior.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La dirección atribuye la mejora principalmente a reposición de inventarios
-      y no presenta indicios de recuperación sostenida de la demanda de usuarios finales.
+  - condition: La empresa atribuye el crecimiento principalmente a un efecto de base,
+      acumulación de inventario en clientes o un factor no recurrente, sin evidencia
+      de mejora generalizada de la demanda.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El crecimiento interanual de los ingresos acumulados de cuatro trimestres es inferior
-    al 10% al 2027-12-31.
-  - Los ingresos acumulados de cuatro trimestres disminuyen frente al periodo comparable
-    anterior.
-  - La dirección atribuye la mejora principalmente a reposición de inventarios y no
-    presenta indicios de recuperación sostenida de la demanda de usuarios finales.
+  - Uno o ambos trimestres registran crecimiento interanual de ingresos inferior al
+    8%.
+  - La empresa atribuye el crecimiento principalmente a un efecto de base, acumulación
+    de inventario en clientes o un factor no recurrente, sin evidencia de mejora generalizada
+    de la demanda.
   horizon: medio
   id: H1-OPP-20261023-007
   opportunity_id: OPP-20261023-007
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-31'
-    expected: 10.0
+    deadline: '2027-12-15'
+    expected: 8.0
     met: null
-    metric: Crecimiento interanual de ingresos acumulados de cuatro trimestres
-    prediction: Los ingresos acumulados de los cuatro trimestres que terminan el 2027-12-31
-      serán al menos un 10% superiores a los de los cuatro trimestres que terminan
-      el 2026-12-31.
-    unit: '%'
+    metric: Crecimiento interanual de ingresos en cada uno de dos trimestres consecutivos
+    prediction: En los dos últimos trimestres consecutivos de los que ADI publique
+      resultados antes del 2027-12-15, los ingresos de cada trimestre crecerán al
+      menos un 8% interanual, usando las cifras reportadas por la empresa.
+    unit: porcentaje mínimo
   priority: critical
   probability: 0.5
-  rationale: Los productos analógicos especializados y las relaciones de diseño pueden
-    sostener la demanda cuando los clientes normalizan inventarios y reanudan proyectos.
-    Sin desglose actualizado por mercado final ni evidencia primaria suficiente, esta
-    explicación debe comprobarse en los ingresos reportados y en los comentarios de
-    la dirección.
-  review_trigger: Dejar de creerla si, al publicarse los resultados del trimestre
-    que termina el 2027-06-30, los ingresos acumulados de cuatro trimestres crecen
-    menos del 5% interanual y la dirección no anticipa una aceleración respaldada
-    por pedidos o demanda final.
+  rationale: La cartera de productos analógicos y de señal mixta sirve a varios mercados
+    finales y puede capturar una recuperación amplia de la demanda. La tesis depende
+    de que esa diversidad se traduzca en ventas observables; la información disponible
+    no permite afirmar que el crecimiento ya esté consolidado.
+  review_trigger: Dejar de creerla si, al publicarse los resultados disponibles hasta
+    el 2027-12-15, no se observan dos trimestres consecutivos con crecimiento interanual
+    de al menos el 8%, o si la dirección identifica que la mejora depende principalmente
+    de factores transitorios.
   secondary_hypotheses: []
-  statement: La recuperación de la demanda de ADI se traducirá en crecimiento de ingresos,
-    sin depender únicamente de una mejora transitoria de inventarios.
+  statement: ADI convertirá la recuperación de la demanda en crecimiento de ingresos
+    sostenido, no limitado a un efecto de base de un solo trimestre.
   status: ACTIVE
   ticker: ADI
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El margen de FCF acumulado de cuatro trimestres es inferior al 25%
-      al 2027-12-31.
+  - condition: El flujo de caja libre de los doce meses terminados el 2027-10-31 es
+      cero o negativo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El margen de FCF cae por debajo del 20% en dos trimestres consecutivos.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El FCF acumulado de cuatro trimestres resulta negativo.
+  - condition: El margen de flujo de caja libre para ese periodo es inferior al 25%.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen de FCF acumulado de cuatro trimestres es inferior al 25% al 2027-12-31.
-  - El margen de FCF cae por debajo del 20% en dos trimestres consecutivos.
-  - El FCF acumulado de cuatro trimestres resulta negativo.
+  - El flujo de caja libre de los doce meses terminados el 2027-10-31 es cero o negativo.
+  - El margen de flujo de caja libre para ese periodo es inferior al 25%.
   horizon: medio
   id: H2-OPP-20261023-007
   opportunity_id: OPP-20261023-007
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-31'
+    deadline: '2028-02-15'
     expected: 25.0
     met: null
-    metric: Margen de FCF sobre ingresos, acumulado de cuatro trimestres
-    prediction: El margen de flujo de caja libre, definido como flujo de caja operativo
-      menos inversiones en propiedades y equipos dividido por ingresos, será igual
-      o superior al 25% para los cuatro trimestres acumulados hasta el 2027-12-31.
-    unit: '%'
+    metric: Margen de flujo de caja libre sobre ingresos, en doce meses
+    prediction: Para los doce meses terminados el 2027-10-31, el flujo de caja libre
+      será positivo y equivaldrá al menos al 25% de los ingresos del mismo periodo,
+      calculado como flujo de caja operativo menos compras de propiedad, planta y
+      equipo.
+    unit: porcentaje mínimo
   priority: critical
   probability: 0.5
-  rationale: La evidencia suministrada es consistente con generación de FCF y margen
-    operativo significativos, pero no demuestra su sostenibilidad a través de la siguiente
-    fase del ciclo. La disciplina de gastos y la economía de los productos especializados
-    podrían sostener el margen de FCF; una recuperación débil o mayores necesidades
-    de inversión podrían impedirlo.
-  review_trigger: Dejar de creerla si los resultados publicados para el trimestre
-    que termina el 2027-06-30 muestran un margen de FCF acumulado de cuatro trimestres
-    inferior al 20%, salvo que la empresa identifique un gasto extraordinario cuantificado
-    y no recurrente.
+  rationale: La tesis atribuye resiliencia a la rentabilidad y al flujo de caja libre
+    de ADI. Una cartera de productos diferenciados podría sostener precios y márgenes
+    a través del ciclo, pero debe comprobarse con resultados de caja y no inferirse
+    solo de la calidad del negocio.
+  review_trigger: Dejar de creerla cuando ADI publique los resultados anuales o trimestrales
+    que permitan calcular el periodo de doce meses terminado el 2027-10-31, si el
+    flujo de caja libre resulta negativo o su margen es inferior al 25%.
   secondary_hypotheses:
   - H1-OPP-20261023-007
-  statement: ADI conservará una conversión significativa de ingresos en flujo de caja
-    libre durante la recuperación, señal de que la generación de caja no depende exclusivamente
-    de un pico cíclico.
+  statement: ADI conservará una generación de caja robusta durante el periodo de evaluación,
+    aun si varía la demanda entre mercados finales.
   status: ACTIVE
   ticker: ADI
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La diferencia entre el rendimiento total de ADI y el del SOX es inferior
-      a 10 puntos porcentuales al 2027-12-31.
+  - condition: La rentabilidad total de ADI menos la rentabilidad total de SOXX es
+      inferior a 10 puntos porcentuales en la fecha objetivo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: ADI obtiene un rendimiento total inferior al del SOX en el periodo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El rendimiento relativo positivo, si lo hubiera, coincide con deterioro
-      de ingresos o margen de FCF frente a los umbrales de H1 o H2.
+  - condition: ADI obtiene una rentabilidad total inferior a SOXX durante el periodo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La diferencia entre el rendimiento total de ADI y el del SOX es inferior a 10
-    puntos porcentuales al 2027-12-31.
-  - ADI obtiene un rendimiento total inferior al del SOX en el periodo.
-  - El rendimiento relativo positivo, si lo hubiera, coincide con deterioro de ingresos
-    o margen de FCF frente a los umbrales de H1 o H2.
+  - La rentabilidad total de ADI menos la rentabilidad total de SOXX es inferior a
+    10 puntos porcentuales en la fecha objetivo.
+  - ADI obtiene una rentabilidad total inferior a SOXX durante el periodo.
   horizon: medio
   id: H3-OPP-20261023-007
   opportunity_id: OPP-20261023-007
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-31'
+    deadline: '2028-01-01'
     expected: 10.0
     met: null
-    metric: Exceso de rendimiento total de ADI frente al índice SOX
-    prediction: Entre el cierre del 2026-12-31 y el cierre del 2027-12-31, el rendimiento
+    metric: Rentabilidad total de ADI menos rentabilidad total de SOXX
+    prediction: Entre el cierre del 2027-01-01 y el cierre del 2028-01-01, la rentabilidad
       total de ADI, incluidos dividendos, superará en al menos 10 puntos porcentuales
-      al rendimiento total del índice PHLX Semiconductor (SOX), medidos en dólares
-      estadounidenses.
-    unit: puntos porcentuales
+      la del ETF iShares Semiconductor (SOXX), medido en dólares estadounidenses.
+    unit: puntos porcentuales mínimos
   priority: important
   probability: 0.5
-  rationale: La tesis sostiene que el mercado podría infravalorar la duración de las
-    relaciones de diseño y el valor de los productos analógicos especializados. El
-    precio por debajo del consenso medio observado y dentro del rango de objetivos
-    aporta contexto, pero no demuestra infravaloración; por eso, la predicción se
-    contrasta con rendimiento relativo observable y no con objetivos de analistas.
-  review_trigger: Dejar de creerla si al cierre del 2027-06-30 ADI acumula un rendimiento
-    total inferior al del SOX por 10 puntos porcentuales o más y las revisiones de
-    resultados no muestran una mejora suficiente para sostener la tesis de resiliencia.
+  rationale: Si la generación de caja y el crecimiento de ingresos se sostienen, los
+    inversores podrían otorgar valor a la diferenciación de ADI y a la exposición
+    a varios mercados finales. Sin embargo, no se dispone de datos suficientes sobre
+    cotización, múltiplos o expectativas para concluir que la acción esté infravalorada;
+    esta hipótesis plantea una prueba relativa de desempeño, no un valor intrínseco.
+  review_trigger: Dejar de creerla al cierre del 2028-01-01 si la rentabilidad total
+    relativa de ADI frente a SOXX es inferior a 10 puntos porcentuales.
   secondary_hypotheses:
   - H1-OPP-20261023-007
   - H2-OPP-20261023-007
-  statement: Si ADI mantiene crecimiento y generación de caja, el mercado reconocerá
-    esa resiliencia con un rendimiento total superior al del sector de semiconductores
-    durante el horizonte de la hipótesis.
+  statement: La acción de ADI superará al sector de semiconductores en rentabilidad
+    total durante el año siguiente al corte, señal de que el mercado reconoce su calidad
+    y resiliencia.
   status: ACTIVE
   ticker: ADI
   version: 1

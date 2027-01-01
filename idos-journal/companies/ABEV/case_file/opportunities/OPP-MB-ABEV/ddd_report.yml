@@ -1,70 +1,102 @@
 calidad_evidencia:
-  hechos_verificados: 12
-  inferencias_llm: 5
+  hechos_verificados: []
+  inferencias_llm:
+  - La tendencia reportada de margen bruto y el crecimiento de FCF son señales operativas
+    favorables, pero no prueban una ventaja competitiva sostenible ni retornos atractivos
+    sobre capital.
+  - El precio objetivo bajo y alto se usan como anclas observadas para escenarios
+    alternativos, no como estimaciones independientes de valor intrínseco.
+  - yfinance reporta momentum de precio de 49,5475%, drawdown de 3,6443% y volatilidad
+    de 90 días de 24,9922% para sus respectivos períodos terminados el 2026-10-23.
+  - StockAnalysis reporta margen bruto de 51,78%, FCF de 4.320.000.000 en la estadística
+    TTM y current ratio de 1,06 al 2026-09-30.
+  - StockAnalysis reporta crecimiento de FCF de 19,67% para TTM al 2026-09-30; el
+    historial financiero muestra margen bruto de 49,29% en FY 2022.
   preguntas_abiertas:
-  - ¿Cuál es la tendencia de diluted shares en los últimos 3 años?
-  - ¿Se esperan cambios regulatorios que afecten márgenes en Brasil?
+  - ¿Cuál es el crecimiento orgánico de ingresos, separado de efectos de precio, volumen,
+    divisas y adquisiciones?
+  - ¿Qué capital requiere la reinversión y qué retornos incrementales produce?
+  - ¿Cuál es la escala monetaria comparable de las series de estados financieros frente
+    a las estadísticas TTM y cuál es la definición del FCF reportado?
+  - ¿Qué datos de penetración, participación de mercado, precios, volúmenes y competencia
+    sustentan la evaluación del mercado direccionable y del moat?
 catalizadores_previos: &id001
 - descripcion: ''
-  generated_at: '2026-12-02T05:41:54.849017-03:00'
+  generated_at: '2026-12-31T15:43:56.137353-03:00'
   horizonte: ''
-  impacto: Alto
+  impacto: Positivo
   nivel_confianza: ''
   opp_id: OPP-MB-ABEV
   probabilidad_anterior: null
 - descripcion: ''
-  generated_at: '2026-12-02T05:41:54.849017-03:00'
+  generated_at: '2026-12-31T15:43:56.137353-03:00'
   horizonte: ''
-  impacto: Medio
+  impacto: Positivo
   nivel_confianza: ''
   opp_id: OPP-MB-ABEV
   probabilidad_anterior: null
 clasificacion_oportunidad:
-  categoria: Consumer Defensive - Growth
-  justificacion: Ambev muestra fuerte generación de flujo de caja libre (19.7% de
-    crecimiento YoY) y margen bruto superior al 50%, respaldado por una posición de
-    efectivo neto positivo. La expansión de precios y la diversificación de portafolio
-    en América Latina sustentan su potencial de crecimiento.
+  categoria: Investigación requerida; evidencia insuficiente para validar una tesis
+    de crecimiento compuesto
+  justificacion: El paquete registra una fuerte apreciación de precio a 12 meses,
+    mientras que los datos financieros disponibles muestran margen bruto relativamente
+    estable y crecimiento de FCF reportado, pero no permiten validar varios ratios
+    requeridos por incompatibilidades de escala o falta de series comparables.
 comparativa_catalizadores: []
 dominio_business_quality:
-  analisis: La empresa mantiene un current ratio de 1.06, margen bruto de 51.8% y
-    generación de FCF positiva, indicando solidez operativa y financiera.
-  rating: A
+  analisis: El resumen describe un negocio de producción, distribución y venta de
+    bebidas con presencia en varios mercados y un portafolio de marcas. El margen
+    bruto reportado muestra una mejora moderada entre FY 2022 y TTM al 2026-09-30,
+    pero el paquete no aporta datos suficientes sobre mercado direccionable, penetración,
+    precios, volúmenes, capital invertido o erosión competitiva para evaluar moat,
+    reinversión y retornos.
+  rating: Calidad operativa parcialmente respaldada; ventaja competitiva y retornos
+    sobre capital no validados
 dominio_catalizadores:
-- catalizador: Incremento de precios y expansión de portafolio
-  evidencia: Gross margin pct = 51.78% (stockanalysis, https://stockanalysis.com/stocks/ABEV/statistics/)
-  impacto: Positivo
-- catalizador: Mejora de la cobertura de intereses mediante reducción de deuda
-  evidencia: Total debt = 2,715 M, Cash & investments = 21,914 M (stockanalysis, https://stockanalysis.com/stocks/abev/financials/)
-  impacto: Positivo
+- catalizador: Validación de la generación de caja.
+  detalle: La fuente reporta FCF TTM con crecimiento de 19,67% al 2026-09-30; resultados
+    posteriores permitirían comprobar su continuidad y comparabilidad.
+- catalizador: Evolución del margen bruto.
+  detalle: El margen bruto reportado pasó de 49,29% en FY 2022 a 51,78% en TTM terminado
+    el 2026-09-30; la evidencia no explica los factores causales.
+- catalizador: Actualización del consenso observado.
+  detalle: El consenso y su rango fueron observados el 2027-01-01; nuevas estimaciones
+    podrían cambiar las anclas de escenario, pero el paquete no identifica fechas
+    de revisión.
 dominio_esg_supply_chain: {}
 dominio_financial_health: {}
 dominio_growth: {}
 dominio_management: {}
 dominio_riesgos:
-- evidencia: Interest coverage ratio = 0 (stockanalysis, https://stockanalysis.com/stocks/ABEV/statistics/)
-  impacto: Alto
-  riesgo: Cobertura de intereses insuficiente
-- evidencia: Datos de diluted_shares_history no disponibles en el paquete
-  impacto: Medio
-  riesgo: Dilución de acciones desconocida
+- detalle: El paquete no incluye una serie completa de ingresos comparable para calcular
+    el CAGR requerido ni datos de capital invertido o retornos sobre capital.
+  riesgo: Crecimiento y retornos sobre capital no suficientemente verificables.
+- detalle: El current ratio reportado es 1,06 al 2026-09-30; supera el umbral configurado
+    de 0,5, pero el ratio por sí solo no describe vencimientos ni calidad de activos.
+  riesgo: Posible limitación de liquidez de corto plazo.
+- detalle: StockAnalysis reporta interest coverage de 0 al 2026-09-30; su significado
+    requiere verificación, pues el paquete no aporta gasto por intereses ni una explicación
+    del valor.
+  riesgo: Cobertura de intereses reportada como cero.
+- detalle: La variación de precio a 12 meses es un dato de mercado y no valida por
+    sí misma crecimiento rentable ni una ventaja competitiva sostenible.
+  riesgo: La evolución del precio no sustituye evidencia de resultados.
 error_mercado:
-  catalizador_cambio: Una mejora en la cobertura de intereses o una expansión de márgenes
-    podría elevar el precio hacia el extremo superior del rango.
-  conclusion_error_valoracion: Existe una ligera sobrevaloración respecto al consenso
-    medio, pero margen de upside persiste si se confirman mejoras operativas.
-  consenso_actual:
-    currency: USD
-    high: 4.0
-    low: 2.55
-    mean: 3.08
-  hipotesis_contraria: El precio actual (3.305 USD) supera el promedio de consenso,
-    lo que sugiere que el mercado ya ha incorporado parte del upside, pero aún subestima
-    el riesgo de deterioro de cobertura de intereses.
-  razonamiento: El precio supera la media del consenso (3.08) pero está por debajo
-    del máximo (4.0); la evidencia de alta liquidez y crecimiento de FCF respalda
-    potencial al alza, mientras que la cobertura de intereses cero indica vulnerabilidad.
-generated_at: '2026-12-31T15:43:56.137353-03:00'
+  catalizador_cambio: Una serie comparable y verificable de ingresos, FCF, capital
+    invertido y acciones, junto con resultados financieros posteriores, podría aclarar
+    la trayectoria operativa; el paquete no identifica eventos futuros específicos.
+  conclusion_error_valoracion: 'No validado: el rango de objetivos de analistas aporta
+    anclas observadas, no demuestra un error de valoración.'
+  consenso_actual: El consenso de precio objetivo reportado es USD 3,08, con rango
+    de USD 2,55 a USD 4,00, observado el 2027-01-01; la cotización de USD 3,305 corresponde
+    al 2026-10-23.
+  hipotesis_contraria: La evidencia disponible no permite establecer si el mercado
+    subestima o sobreestima el crecimiento, la reinversión o los retornos sobre capital
+    de Ambev.
+  razonamiento: El precio avanzó 49,5475% en el período 2025-10-23/2026-10-23, según
+    yfinance. La evidencia fundamental proporcionada no basta para atribuir esa variación
+    a cambios en expectativas de negocio ni para contrastarla con valor intrínseco.
+generated_at: '2027-01-01T14:04:12.544662-03:00'
 integridad_tesis: {}
 opinion_valoracion: ''
 opp_id: OPP-MB-ABEV
@@ -85,7 +117,7 @@ prompt_inputs:
   insider_ownership: 0
   name: Ambev S.A.
   operating_margin: 26.05
-  pe_ratio: 14.4
+  pe_ratio: 14.48
   products: ''
   revenue: 17180000000.0
   revenue_growth: -1.61
@@ -93,58 +125,74 @@ prompt_inputs:
   sector: Consumer Defensive
   ticker: ABEV
 ratios_investigados:
-- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
-    a sus inputs de evidencia.
+- formula: (revenue_t / revenue_t-3)^(1/3) - 1
+  inputs: {}
+  limitations: La serie disponible no contiene una observación de ingresos FY 2022
+    necesaria para un intervalo comparable de tres años. La observación TTM al 2026-09-30
+    no es un período FY y no se sustituye por una fila anual faltante.
   metric: revenue_cagr_3y_pct
   period_end: '2026-09-30'
   sources:
-  - name: stockanalysis
+  - name: StockAnalysis financials
     url: https://stockanalysis.com/stocks/abev/financials/
   status: unavailable
   unit: percent
   value: null
-- formula: null
+- formula: Crecimiento de FCF reportado por la fuente; definición compatible con crecimiento
+    interanual de FCF
   inputs:
-    fcf_growth_TTM: 19.67
-  limitations: null
+    fcf_growth_history: 19.67
+  limitations: Valor reportado por el proveedor para TTM; el paquete no especifica
+    la metodología de cálculo ni aporta importes comparables que permitan verificar
+    independientemente la tasa.
   metric: fcf_growth_pct
   period_end: '2026-09-30'
   sources:
-  - name: stockanalysis
+  - name: StockAnalysis financials
     url: https://stockanalysis.com/stocks/abev/financials/
   status: reported
   unit: percent
   value: 19.67
-- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
-    a sus inputs de evidencia.
+- formula: FCF / net_income * 100
+  inputs: {}
+  limitations: FCF estadístico TTM de 4.320.000.000 y net income histórico TTM de
+    15.747 están reportados en escalas/unidades monetarias no conciliadas en el paquete;
+    no se puede calcular el cociente sin asumir una conversión.
   metric: fcf_conversion_pct
   period_end: '2026-09-30'
   sources:
-  - name: stockanalysis
-    url: https://stockanalysis.com/stocks/ABEV/statistics/
-  - name: stockanalysis
+  - name: StockAnalysis financials
     url: https://stockanalysis.com/stocks/abev/financials/
+  - name: StockAnalysis statistics
+    url: https://stockanalysis.com/stocks/ABEV/statistics/
   status: unavailable
   unit: percent
   value: null
-- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
-    a sus inputs de evidencia.
+- formula: (total_debt - cash_and_equivalents) / EBITDA; equivalente a -net_cash /
+    EBITDA cuando net_cash = cash - debt
+  inputs: {}
+  limitations: Deuda y caja neta de la serie financiera están reportadas como importes
+    sin escala monetaria conciliada con EBITDA estadístico TTM de 5.150.000.000. El
+    paquete no permite confirmar unidades comparables.
   metric: net_debt_ebitda
   period_end: '2026-09-30'
   sources:
-  - name: stockanalysis
+  - name: StockAnalysis financials
     url: https://stockanalysis.com/stocks/abev/financials/
-  - name: stockanalysis
+  - name: StockAnalysis statistics
     url: https://stockanalysis.com/stocks/ABEV/statistics/
   status: unavailable
   unit: x
   value: null
-- formula: null
+- formula: (diluted_shares_t / diluted_shares_t-1) - 1
   inputs: {}
-  limitations: No se dispone de datos de diluted_shares_history ni shares_outstanding_history.
+  limitations: Sólo se proporciona shares_outstanding actual; falta una observación
+    comparable de acciones diluidas o en circulación para el período anterior.
   metric: dilution_yoy_pct
-  period_end: null
-  sources: []
+  period_end: '2026-09-30'
+  sources:
+  - name: StockAnalysis statistics
+    url: https://stockanalysis.com/stocks/ABEV/statistics/
   status: unavailable
   unit: percent
   value: null
@@ -179,7 +227,7 @@ ratios_investigados:
   unit: percent
   value: null
 research_input_snapshot:
-  analysis_as_of_date: '2026-12-31'
+  analysis_as_of_date: '2027-01-01'
   business_model: Ambev S.A., through its subsidiaries, engages in the production,
     distribution, and sale of beer, draft beer, soft drinks, malt and food, and other
     beverages in Brazil, Central America and Caribbean, Latin America South, and Canada.
@@ -324,7 +372,7 @@ research_input_snapshot:
     ["stockanalysis.com"], "shares_outstanding": ["stockanalysis.com"], "short_pct_of_float":
     ["stockanalysis.com"], "short_ratio": ["stockanalysis.com"], "total_debt_history":
     ["stockanalysis.com"], "volume_avg": ["stockanalysis.com"]}, "observations": {},
-    "observed_at": "2026-12-31T18:43:44.872956+00:00", "period_end": "2026-09-30",
+    "observed_at": "2027-01-01T17:03:47.257750+00:00", "period_end": "2026-09-30",
     "sources_used": ["stockanalysis.com"]}'
   geography: ''
   insider_ownership: 0
@@ -485,12 +533,12 @@ research_input_snapshot:
         unit: null
     validated_metric_observations: {}
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    4.0, "low": 2.55, "mean": 3.08, "median": 3.08, "observed_at": "2026-12-31T15:43:48.509823-03:00",
-    "sources": [{"as_of_date": "2026-12-31", "name": "stockanalysis", "observed_at":
-    "2026-12-31T15:43:48.509823-03:00", "observed_date": "2026-12-31", "target_price":
+    4.0, "low": 2.55, "mean": 3.08, "median": 3.08, "observed_at": "2027-01-01T14:03:50.353708-03:00",
+    "sources": [{"as_of_date": "2027-01-01", "name": "stockanalysis", "observed_at":
+    "2027-01-01T14:03:50.353708-03:00", "observed_date": "2027-01-01", "target_price":
     3.08, "url": "https://stockanalysis.com/stocks/abev/forecast/"}, {"as_of_date":
-    "2026-12-31", "name": "yfinance", "observed_at": "2026-12-31T15:43:48.509823-03:00",
-    "observed_date": "2026-12-31", "target_price": 3.07667, "url": "https://finance.yahoo.com/quote/ABEV/"}]},
+    "2027-01-01", "name": "yfinance", "observed_at": "2027-01-01T14:03:50.353708-03:00",
+    "observed_date": "2027-01-01", "target_price": 3.07667, "url": "https://finance.yahoo.com/quote/ABEV/"}]},
     "current_quote": {"as_of_date": "2026-10-23", "currency": "USD", "price": 3.305000066757202,
     "sources": [{"as_of_date": "2026-10-23", "name": "yfinance", "url": "https://finance.yahoo.com/quote/ABEV/"}]}}'
   sector: Consumer Defensive
@@ -500,84 +548,104 @@ research_trigger:
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: aa18994d30290f43f216c4470d61c01462f026b73295e1a31a0b5e59d9d4a06a
+    sha256: 08ebe0dbac696b1da0a71f11ddef91391c8dca0bb1cd5ca4fc3c38dda00ccf97
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
-  trigger_type: monthly
-  triggered_at: '2026-12-31T15:43:56.137353-03:00'
+  trigger_type: re-research-30d
+  triggered_at: '2027-01-01T14:04:12.544662-03:00'
 resumen_ejecutivo: ''
 risk_flags:
-- risk: Interest coverage below threshold
+- assessment_note: Observación para Assessment; no constituye una decisión de inversión.
+  metric: current_ratio
+  observation: 1,06 al 2026-09-30; no cruza el umbral configurado.
   source:
-    name: stockanalysis
+    name: StockAnalysis statistics
     url: https://stockanalysis.com/stocks/ABEV/statistics/
-  status: breached
-  threshold: 2.0
-  value: 0
+  threshold: below 0.5
+- assessment_note: No se puede evaluar el umbral con la evidencia del paquete.
+  metric: dilution_yoy_pct
+  observation: No disponible; falta historial comparable de acciones.
+  threshold: above 10 percent
+- assessment_note: Observación para Assessment; no se dispone de gasto por intereses
+    para verificar el cálculo.
+  metric: interest_coverage
+  observation: 0 al 2026-09-30 según el dato reportado; requiere aclaración y validación.
+  source:
+    name: StockAnalysis statistics
+    url: https://stockanalysis.com/stocks/ABEV/statistics/
+  threshold: below 2.0x
+- assessment_note: No se calcula runway porque la condición configurada requiere FCF
+    negativo.
+  metric: negative_fcf_runway_months
+  observation: No aplica según FCF TTM reportado positivo al 2026-09-30.
+  threshold: below 12 months cuando FCF es negativo
+- assessment_note: No se puede evaluar el umbral sin unidades comparables.
+  metric: net_debt_ebitda
+  observation: No disponible por incompatibilidad de escala monetaria entre las observaciones
+    del paquete.
+  threshold: above 4.0x
+- assessment_note: No se puede evaluar el umbral con la evidencia del paquete.
+  metric: share_count_cagr_3y_pct
+  observation: No disponible; no hay serie histórica comparable de acciones para tres
+    años.
+  threshold: above 5 percent
 scenario_analysis:
-  as_of_date: '2026-12-31'
+  as_of_date: '2027-01-01'
   currency: USD
-  horizon_date: '2027-12-31'
+  horizon_date: '2028-01-01'
   scenarios:
   - falsifiers:
-    - Mejora de la cobertura de intereses
-    - Mantenimiento o aumento del margen bruto
+    - Resultados comparables posteriores que confirmen crecimiento sostenido de FCF
+      y margen bruto.
+    - Una revisión verificable del rango de objetivos de analistas que elimine o eleve
+      el ancla baja.
     id: BEAR
     key_assumptions:
-    - Interest coverage permanece en 0
-    - Gross margin cae por debajo del 50%
-    rationale: Precio bajo del consenso refleja riesgos de cobertura de intereses
-      y posible deterioro de márgenes.
+    - Se usa el objetivo bajo observado, no una valoración intrínseca propia.
+    - El crecimiento de FCF y la mejora del margen bruto no se consideran persistentes
+      en este caso.
+    rationale: Ancla en el extremo bajo observado del rango de objetivos de analistas.
+      Se interpreta como el resultado adverso de la tesis si la generación de FCF
+      reportada no se sostiene o el avance del margen bruto no se traduce en crecimiento
+      rentable; esos supuestos son escenarios, no hechos verificados.
     sources:
-    - as_of_date: '2026-12-31'
+    - as_of_date: '2027-01-01'
       name: stockanalysis
       url: https://stockanalysis.com/stocks/abev/forecast/
-    - as_of_date: '2026-12-31'
-      name: yfinance
-      url: https://finance.yahoo.com/quote/ABEV/
+    - as_of_date: '2027-01-01'
+      name: StockAnalysis financials
+      url: https://stockanalysis.com/stocks/abev/financials/
     target_price: 2.55
   - falsifiers:
-    - Deterioro de margen
-    - Aumento de deuda que reduzca net cash
-    id: BASE
-    key_assumptions:
-    - Margen bruto se mantiene ~51.8%
-    - Cobertura de intereses sigue siendo 0 pero sin presión de deuda
-    rationale: Precio medio del consenso asume estabilidad operativa y sin cambios
-      significativos en riesgos.
-    sources:
-    - as_of_date: '2026-12-31'
-      name: stockanalysis
-      url: https://stockanalysis.com/stocks/abev/forecast/
-    - as_of_date: '2026-12-31'
-      name: yfinance
-      url: https://finance.yahoo.com/quote/ABEV/
-    target_price: 3.08
-  - falsifiers:
-    - Recesión en mercados clave
-    - Incremento de costos sin trasladar precios
+    - Resultados comparables posteriores que muestren deterioro de FCF o margen bruto.
+    - Una revisión verificable del rango de objetivos de analistas que reduzca o elimine
+      el ancla alta.
     id: BULL
     key_assumptions:
-    - Gross margin supera 52%
-    - Net cash aumenta y deuda se reduce, mejorando cobertura
-    rationale: Precio alto del consenso captura upside por mayor pricing power y posible
-      mejora de cobertura de intereses.
+    - Se usa el objetivo alto observado, no una valoración intrínseca propia.
+    - El FCF TTM reportado con crecimiento y la tendencia de margen bruto sirven como
+      condiciones operativas favorables, no como garantía.
+    rationale: Ancla en el extremo alto observado del rango de objetivos de analistas.
+      Se interpreta como el resultado favorable si se sostienen la generación de FCF
+      y la mejora moderada del margen bruto; la evidencia disponible no acredita que
+      esos resultados impliquen por sí mismos creación incremental de valor o retornos
+      sobre capital superiores.
     sources:
-    - as_of_date: '2026-12-31'
+    - as_of_date: '2027-01-01'
       name: stockanalysis
       url: https://stockanalysis.com/stocks/abev/forecast/
-    - as_of_date: '2026-12-31'
-      name: yfinance
-      url: https://finance.yahoo.com/quote/ABEV/
+    - as_of_date: '2027-01-01'
+      name: StockAnalysis financials
+      url: https://stockanalysis.com/stocks/abev/financials/
     target_price: 4.0
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 87
+score_general: 48
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-12-31T15:43:48.509823-03:00'
+  calculado_at: '2027-01-01T14:03:50.353708-03:00'
   fuentes:
     stockanalysis: 3.08
     yfinance: 3.07667
@@ -585,23 +653,26 @@ target_consensus:
   n_fuentes: 2
   promedio: 3.08
   source_references:
-  - as_of_date: '2026-12-31'
+  - as_of_date: '2027-01-01'
     name: stockanalysis
-    observed_at: '2026-12-31T15:43:48.509823-03:00'
-    observed_date: '2026-12-31'
+    observed_at: '2027-01-01T14:03:50.353708-03:00'
+    observed_date: '2027-01-01'
     target_price: 3.08
     url: https://stockanalysis.com/stocks/abev/forecast/
-  - as_of_date: '2026-12-31'
+  - as_of_date: '2027-01-01'
     name: yfinance
-    observed_at: '2026-12-31T15:43:48.509823-03:00'
-    observed_date: '2026-12-31'
+    observed_at: '2027-01-01T14:03:50.353708-03:00'
+    observed_date: '2027-01-01'
     target_price: 3.07667
     url: https://finance.yahoo.com/quote/ABEV/
   target_high: 4.0
   target_low: 2.55
-tesis_inversion: Ambev combina generación de efectivo robusta y márgenes sólidos con
-  una posición de liquidez neta positiva, lo que permite reinvertir en crecimiento
-  y enfrentar riesgos de cobertura de intereses; sin embargo, la falta de datos de
-  dilución y la cobertura de intereses nula son riesgos clave.
+tesis_inversion: Ambev opera en bebidas en varios mercados de América Latina, Centroamérica
+  y el Caribe, y Canadá; los datos del paquete muestran un margen bruto TTM de 51,78%
+  y FCF TTM reportado con crecimiento interanual de 19,67%. Sin embargo, la información
+  disponible no valida el mercado direccionable, penetración, retornos sobre capital,
+  eficacia de reinversión ni crecimiento orgánico de ingresos; por ello, la tesis
+  permanece sin validar y depende de evidencia financiera comparable y de la persistencia
+  de la generación de caja.
 ticker: ABEV
 version: '3.0'

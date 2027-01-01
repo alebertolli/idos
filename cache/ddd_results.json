@@ -1,10 +1,260 @@
 {
-  "processed": [],
-  "errors": [],
-  "total": 0,
-  "status": "none",
-  "event_type": "monthly",
-  "force": false,
-  "skipped": [],
-  "assessments": []
+  "total": 13,
+  "processed": [
+    {
+      "opp_id": "OPP-20261023-002",
+      "ticker": "AAPL",
+      "status": "completed",
+      "score": 85,
+      "reason": "FORCE re-research UNDER_RESEARCH (score=61)",
+      "errors": []
+    },
+    {
+      "opp_id": "OPP-MB-AAPL",
+      "ticker": "AAPL",
+      "status": "hypothesis_validation_failed",
+      "score": null,
+      "reason": "FORCE re-research UNDER_RESEARCH (score=60)",
+      "errors": [
+        "H1: prediction or trigger references an expired year",
+        "H2: prediction or trigger references an expired year"
+      ]
+    },
+    {
+      "opp_id": "OPP-20261023-001",
+      "ticker": "ABBV",
+      "status": "hypothesis_validation_failed",
+      "score": null,
+      "reason": "FORCE re-research UNDER_RESEARCH (score=60)",
+      "errors": [
+        "H3: prediction or trigger references an expired year"
+      ]
+    },
+    {
+      "opp_id": "OPP-MB-ABBV",
+      "ticker": "ABBV",
+      "status": "hypothesis_validation_failed",
+      "score": null,
+      "reason": "FORCE re-research UNDER_RESEARCH (score=58)",
+      "errors": [
+        "H1: prediction or trigger references an expired year"
+      ]
+    },
+    {
+      "opp_id": "OPP-MB-ABEV",
+      "ticker": "ABEV",
+      "status": "completed",
+      "score": 48,
+      "reason": "FORCE re-research UNDER_RESEARCH (score=63)",
+      "errors": []
+    },
+    {
+      "opp_id": "OPP-20261023-003",
+      "ticker": "ABNB",
+      "status": "hypothesis_validation_failed",
+      "score": null,
+      "reason": "FORCE re-research UNDER_RESEARCH (score=63)",
+      "errors": [
+        "H1: prediction or trigger references an expired year"
+      ]
+    },
+    {
+      "opp_id": "OPP-MB-ABNB",
+      "ticker": "ABNB",
+      "status": "hypothesis_validation_failed",
+      "score": null,
+      "reason": "FORCE re-research UNDER_RESEARCH (score=61)",
+      "errors": [
+        "H1: prediction or trigger references an expired year"
+      ]
+    },
+    {
+      "opp_id": "OPP-20261023-004",
+      "ticker": "ABT",
+      "status": "completed",
+      "score": 65,
+      "reason": "FORCE re-research UNDER_RESEARCH (score=56)",
+      "errors": []
+    },
+    {
+      "opp_id": "OPP-20261023-005",
+      "ticker": "ACN",
+      "status": "hypothesis_validation_failed",
+      "score": null,
+      "reason": "FORCE re-research UNDER_RESEARCH (score=62)",
+      "errors": [
+        "H1: prediction or trigger references an expired year"
+      ]
+    },
+    {
+      "opp_id": "OPP-20261023-006",
+      "ticker": "ADBE",
+      "status": "completed",
+      "score": 62,
+      "reason": "FORCE re-research UNDER_RESEARCH (score=63)",
+      "errors": []
+    },
+    {
+      "opp_id": "OPP-20261023-007",
+      "ticker": "ADI",
+      "status": "completed",
+      "score": 63,
+      "reason": "FORCE re-research UNDER_RESEARCH (score=60)",
+      "errors": []
+    },
+    {
+      "opp_id": "OPP-MB-ADI",
+      "ticker": "ADI",
+      "status": "hypothesis_validation_failed",
+      "score": null,
+      "reason": "FORCE re-research UNDER_RESEARCH (score=59)",
+      "errors": [
+        "H1: prediction or trigger references an expired year"
+      ]
+    },
+    {
+      "opp_id": "OPP-20261023-008",
+      "ticker": "ADP",
+      "status": "completed",
+      "score": 70,
+      "reason": "FORCE re-research UNDER_RESEARCH (score=62)",
+      "errors": []
+    }
+  ],
+  "skipped": [
+    {
+      "opp_id": "OPP-20261022-001",
+      "ticker": "ASML",
+      "status": "UNDER_DEEP_DD",
+      "reason": "in BUY_LIST/PORTFOLIO; explicit re-review not selected"
+    },
+    {
+      "opp_id": "OPP-MB-ASML",
+      "ticker": "ASML",
+      "status": "UNDER_RESEARCH",
+      "reason": "in BUY_LIST/PORTFOLIO; explicit re-review not selected"
+    },
+    {
+      "opp_id": "OPP-20261023-018",
+      "ticker": "AVGO",
+      "status": "UNDER_DEEP_DD",
+      "reason": "FORCE: status UNDER_DEEP_DD not re-researchable"
+    },
+    {
+      "opp_id": "OPP-20261023-022",
+      "ticker": "B",
+      "status": "UNDER_DEEP_DD",
+      "reason": "FORCE: status UNDER_DEEP_DD not re-researchable"
+    },
+    {
+      "opp_id": "OPP-COMPOUNDER-EQNR-0001",
+      "ticker": "EQNR",
+      "status": "UNDER_DEEP_DD",
+      "reason": "FORCE: status UNDER_DEEP_DD not re-researchable"
+    },
+    {
+      "opp_id": "OPP-MB-EQNR",
+      "ticker": "EQNR",
+      "status": "UNDER_DEEP_DD",
+      "reason": "FORCE: status UNDER_DEEP_DD not re-researchable"
+    },
+    {
+      "opp_id": "OPP-MB-NVDA",
+      "ticker": "NVDA",
+      "status": "UNDER_DEEP_DD",
+      "reason": "FORCE: status UNDER_DEEP_DD not re-researchable"
+    },
+    {
+      "opp_id": "OPP-MULTIBAGGERS-PLTR-0001",
+      "ticker": "PLTR",
+      "status": "SCREENED",
+      "reason": "FORCE: status SCREENED not re-researchable"
+    },
+    {
+      "opp_id": "OPP-MB-TXN",
+      "ticker": "TXN",
+      "status": "UNDER_DEEP_DD",
+      "reason": "FORCE: status UNDER_DEEP_DD not re-researchable"
+    },
+    {
+      "opp_id": "OPP-20261001-MOM-XLF",
+      "ticker": "XLF",
+      "status": "UNDER_RESEARCH",
+      "reason": "systematic evidence: not_selected_in_latest_snapshot"
+    }
+  ],
+  "assessments": [],
+  "errors": [
+    {
+      "ticker": "AAPL",
+      "opp_id": "OPP-MB-AAPL",
+      "status": "hypothesis_validation_failed",
+      "error": "H1: prediction or trigger references an expired year; H2: prediction or trigger references an expired year",
+      "errors": [
+        "H1: prediction or trigger references an expired year",
+        "H2: prediction or trigger references an expired year"
+      ]
+    },
+    {
+      "ticker": "ABBV",
+      "opp_id": "OPP-20261023-001",
+      "status": "hypothesis_validation_failed",
+      "error": "H3: prediction or trigger references an expired year",
+      "errors": [
+        "H3: prediction or trigger references an expired year"
+      ]
+    },
+    {
+      "ticker": "ABBV",
+      "opp_id": "OPP-MB-ABBV",
+      "status": "hypothesis_validation_failed",
+      "error": "H1: prediction or trigger references an expired year",
+      "errors": [
+        "H1: prediction or trigger references an expired year"
+      ]
+    },
+    {
+      "ticker": "ABNB",
+      "opp_id": "OPP-20261023-003",
+      "status": "hypothesis_validation_failed",
+      "error": "H1: prediction or trigger references an expired year",
+      "errors": [
+        "H1: prediction or trigger references an expired year"
+      ]
+    },
+    {
+      "ticker": "ABNB",
+      "opp_id": "OPP-MB-ABNB",
+      "status": "hypothesis_validation_failed",
+      "error": "H1: prediction or trigger references an expired year",
+      "errors": [
+        "H1: prediction or trigger references an expired year"
+      ]
+    },
+    {
+      "ticker": "ACN",
+      "opp_id": "OPP-20261023-005",
+      "status": "hypothesis_validation_failed",
+      "error": "H1: prediction or trigger references an expired year",
+      "errors": [
+        "H1: prediction or trigger references an expired year"
+      ]
+    },
+    {
+      "ticker": "ADI",
+      "opp_id": "OPP-MB-ADI",
+      "status": "hypothesis_validation_failed",
+      "error": "H1: prediction or trigger references an expired year",
+      "errors": [
+        "H1: prediction or trigger references an expired year"
+      ]
+    }
+  ],
+  "status": "failed",
+  "deferred_count": 186,
+  "quarantined_count": 17,
+  "capacity_failure": null,
+  "event_type": "re-research-30d",
+  "force": true,
+  "stale_days_threshold": 30
 }

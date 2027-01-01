@@ -1,20 +1,20 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Los ingresos de Services del ejercicio fiscal 2027 crecen menos del
-      20% interanual.
+  - condition: Los ingresos de Servicios del ejercicio fiscal 2027 crecen un 20% o
+      menos interanual.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Apple modifica la definición o presentación de Services de forma que
-      impida una comparación interanual fiable.
+  - condition: Apple informa una caída interanual de los ingresos de Servicios durante
+      dos trimestres consecutivos del ejercicio fiscal 2027.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Los ingresos de Services del ejercicio fiscal 2027 crecen menos del 20% interanual.
-  - Apple modifica la definición o presentación de Services de forma que impida una
-    comparación interanual fiable.
+  - Los ingresos de Servicios del ejercicio fiscal 2027 crecen un 20% o menos interanual.
+  - Apple informa una caída interanual de los ingresos de Servicios durante dos trimestres
+    consecutivos del ejercicio fiscal 2027.
   horizon: medio
   id: H1-OPP-20261023-002
   opportunity_id: OPP-20261023-002
@@ -24,97 +24,90 @@ hypotheses:
     deadline: '2027-11-15'
     expected: 20.0
     met: null
-    metric: Crecimiento interanual de ingresos de Services en el ejercicio fiscal
-      2027
-    prediction: En el ejercicio fiscal 2027, los ingresos de Services crecerán al
-      menos un 20% interanual frente al ejercicio fiscal 2026, según los estados financieros
-      anuales de Apple.
-    unit: porcentaje mínimo
+    metric: Crecimiento interanual de ingresos de Servicios en FY2027
+    prediction: En el ejercicio fiscal 2027, los ingresos de Servicios aumentarán
+      más del 20% interanual, según los estados financieros anuales de Apple.
+    unit: porcentaje mínimo; la predicción requiere superar este umbral
   priority: critical
   probability: 0.5
-  rationale: 'Una base instalada amplia y la integración de servicios en los dispositivos
-    crean oportunidades de venta recurrente y reducen la dependencia de ciclos de
-    renovación de hardware. La hipótesis de crecimiento superior al 20% es exigente:
-    debe confirmarse con los ingresos reportados, no inferirse de anuncios de producto.'
-  review_trigger: Dejar de creerla cuando Apple publique los resultados anuales del
-    ejercicio fiscal 2027 si el crecimiento de Services es inferior al 20%, o antes
-    si dos trimestres consecutivos muestran crecimiento interanual inferior al 15%.
+  rationale: Una base instalada amplia y activa favorece las compras recurrentes,
+    las suscripciones y los ingresos de la App Store. Si la demanda de servicios mantiene
+    su trayectoria y Apple continúa ampliando su oferta, esos factores podrían sostener
+    un crecimiento superior al 20%, aunque la magnitud dependerá de la comparación
+    interanual y de cambios regulatorios.
+  review_trigger: Dejar de creerla si el informe anual del ejercicio fiscal 2027 muestra
+    crecimiento de Servicios inferior al 20%, o si Apple comunica antes un cambio
+    material que reduzca de forma persistente la monetización de su ecosistema.
   secondary_hypotheses: []
-  statement: La monetización de servicios de Apple se acelerará y superará el crecimiento
-    del negocio de hardware, impulsada por la base instalada, las suscripciones y
-    un mayor gasto por usuario.
+  statement: Los ingresos de Servicios de Apple crecerán a un ritmo superior al 20%
+    interanual en el ejercicio fiscal 2027, impulsados por la monetización de la base
+    instalada y un mayor gasto por usuario.
   status: ACTIVE
   ticker: AAPL
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La mediana de estimaciones independientes disponibles al 31 de marzo
-      de 2029 es inferior a 750.000 unidades para los doce meses terminados el 31
-      de diciembre de 2028.
+  - condition: Al 2028-12-31, las estimaciones acumuladas de envíos de dos firmas
+      independientes son de 2 millones de unidades o menos.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: No hay al menos dos estimaciones independientes comparables y con metodología
-      publicada para verificar la métrica.
+  - condition: Apple descontinúa Vision Pro sin anunciar un sucesor o una plataforma
+      equivalente antes de la fecha objetivo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La mediana de estimaciones independientes disponibles al 31 de marzo de 2029 es
-    inferior a 750.000 unidades para los doce meses terminados el 31 de diciembre
-    de 2028.
-  - No hay al menos dos estimaciones independientes comparables y con metodología
-    publicada para verificar la métrica.
+  - Al 2028-12-31, las estimaciones acumuladas de envíos de dos firmas independientes
+    son de 2 millones de unidades o menos.
+  - Apple descontinúa Vision Pro sin anunciar un sucesor o una plataforma equivalente
+    antes de la fecha objetivo.
   horizon: largo
   id: H2-OPP-20261023-002
   opportunity_id: OPP-20261023-002
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2029-03-31'
-    expected: 750000.0
+    deadline: '2028-12-31'
+    expected: 2000000.0
     met: null
-    metric: Unidades de la familia Vision Pro vendidas en los doce meses terminados
-      el 31 de diciembre de 2028
-    prediction: Las ventas mundiales de unidades de la familia Vision Pro durante
-      los doce meses terminados el 31 de diciembre de 2028 alcanzarán al menos 750.000
-      unidades, según la mediana de estimaciones de al menos dos firmas independientes
-      con metodología publicada.
-    unit: unidades mínimo
+    metric: Envíos acumulados globales de Vision Pro
+    prediction: A más tardar el 2028-12-31, dos firmas independientes de seguimiento
+      del mercado estimarán cada una más de 2 millones de envíos acumulados globales
+      de Vision Pro desde su lanzamiento.
+    unit: unidades; umbral que debe superarse antes del 2028-12-31
   priority: important
   probability: 0.5
-  rationale: 'La integración con el ecosistema de Apple, la disponibilidad de aplicaciones
-    y contenidos y la mejora de comodidad, precio y prestaciones pueden ampliar el
-    público más allá de los primeros usuarios. La tesis requiere observar ventas de
-    unidades: Apple no desglosa públicamente los ingresos de Vision Pro, por lo que
-    será necesario recurrir a estimaciones independientes y reconocer su margen de
-    error.'
-  review_trigger: Dejar de creerla si, antes del 31 de diciembre de 2028, Apple cancela
-    la línea de producto o confirma que no habrá continuidad comercial; en otro caso,
-    evaluarla con estimaciones independientes publicadas hasta el 31 de marzo de 2029.
-  secondary_hypotheses:
-  - H1-OPP-20261023-002
-  statement: La adopción de Apple Vision Pro y de futuros dispositivos de computación
-    espacial crecerá lo suficiente para convertir la categoría en un negocio de escala
-    comercial, aunque desde una base reducida.
+  rationale: La integración con el ecosistema Apple, las mejoras de contenido y aplicaciones
+    y la posible ampliación de la gama de dispositivos pueden reducir barreras de
+    adopción. La predicción es condicional a que Apple mantenga el producto y amplíe
+    su utilidad; los envíos no equivalen a ventas al consumidor ni demuestran por
+    sí solos ingresos recurrentes relevantes.
+  review_trigger: Dejar de creerla si Apple descontinúa la línea sin sucesor antes
+    del 2028-12-31, o si al cierre de esa fecha dos estimaciones independientes no
+    superan conjuntamente el umbral establecido.
+  secondary_hypotheses: []
+  statement: La adopción de Apple Vision Pro alcanzará suficiente escala para que
+    los envíos acumulados globales desde su lanzamiento superen los 2 millones de
+    unidades antes de finalizar 2028.
   status: ACTIVE
   ticker: AAPL
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La razón entre flujo de caja libre y beneficio neto del ejercicio fiscal
-      2027 es inferior al 80%.
+  - condition: La razón entre recompras más dividendos y flujo de caja libre de FY2027
+      es inferior al 90%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El flujo de caja libre del ejercicio fiscal 2027 es negativo.
+  - condition: El flujo de caja libre de FY2027 es negativo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La razón entre flujo de caja libre y beneficio neto del ejercicio fiscal 2027
-    es inferior al 80%.
-  - El flujo de caja libre del ejercicio fiscal 2027 es negativo.
+  - La razón entre recompras más dividendos y flujo de caja libre de FY2027 es inferior
+    al 90%.
+  - El flujo de caja libre de FY2027 es negativo.
   horizon: medio
   id: H3-OPP-20261023-002
   opportunity_id: OPP-20261023-002
@@ -122,81 +115,74 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2027-11-15'
-    expected: 80.0
+    expected: 90.0
     met: null
-    metric: Flujo de caja libre como porcentaje del beneficio neto en el ejercicio
-      fiscal 2027
-    prediction: En el ejercicio fiscal 2027, el flujo de caja libre será al menos
-      el 80% del beneficio neto atribuible a Apple, calculado como flujo de caja operativo
-      menos inversiones en inmovilizado dividido por beneficio neto.
+    metric: Recompras más dividendos como proporción del flujo de caja libre de FY2027
+    prediction: En FY2027, el total de recompras de acciones y dividendos en efectivo
+      será igual o superior al 90% del flujo de caja libre del mismo ejercicio, calculado
+      como flujo de caja operativo menos inversiones en propiedad, planta y equipo.
     unit: porcentaje mínimo
-  priority: critical
+  priority: important
   probability: 0.5
-  rationale: El modelo combina ventas de dispositivos de alto valor, ingresos recurrentes
-    de servicios y una escala global que puede sostener la generación de caja. La
-    conversión de beneficios en flujo de caja libre es observable en los estados financieros
-    y permite comprobar si el crecimiento y las inversiones erosionan la calidad financiera.
-  review_trigger: Dejar de creerla cuando se publiquen los resultados anuales del
-    ejercicio fiscal 2027 si la razón calculada es inferior al 80%, o si Apple informa
-    antes de esa fecha de un deterioro estructural de capital de trabajo o de rentabilidad
-    que haga improbable el umbral.
-  secondary_hypotheses:
-  - H1-OPP-20261023-002
-  statement: Apple mantendrá una elevada conversión de beneficios en caja, de modo
-    que su generación de flujo de caja libre seguirá respaldando recompras, dividendos
-    e inversión sin deterioro material de la rentabilidad.
+  rationale: El modelo de negocio de Apple ha generado históricamente flujos de caja
+    sustanciales, mientras que su disciplina de capital permite combinar inversión,
+    dividendos y recompras. La hipótesis depende de que la rentabilidad operativa
+    y la conversión de beneficios en caja no se deterioren materialmente.
+  review_trigger: Dejar de creerla cuando el informe anual de FY2027 permita calcular
+    una razón inferior al 90% o muestre flujo de caja libre negativo.
+  secondary_hypotheses: []
+  statement: Apple conservará una elevada generación de caja y devolverá a sus accionistas,
+    mediante recompras y dividendos, al menos el 90% del flujo de caja libre generado
+    durante FY2027.
   status: ACTIVE
   ticker: AAPL
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total acumulado de AAPL entre las fechas definidas es
-      igual o inferior al del S&P 500 más 5 puntos porcentuales.
+  - condition: La rentabilidad total acumulada de AAPL menos la del Nasdaq-100 es
+      inferior a 5 puntos porcentuales al 2028-12-31.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Una suspensión prolongada de cotización o una modificación extraordinaria
-      del índice de referencia impide una comparación consistente.
+  - condition: La rentabilidad total acumulada de AAPL es inferior a la del Nasdaq-100
+      al 2028-12-31.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total acumulado de AAPL entre las fechas definidas es igual o inferior
-    al del S&P 500 más 5 puntos porcentuales.
-  - Una suspensión prolongada de cotización o una modificación extraordinaria del
-    índice de referencia impide una comparación consistente.
+  - La rentabilidad total acumulada de AAPL menos la del Nasdaq-100 es inferior a
+    5 puntos porcentuales al 2028-12-31.
+  - La rentabilidad total acumulada de AAPL es inferior a la del Nasdaq-100 al 2028-12-31.
   horizon: largo
   id: H4-OPP-20261023-002
   opportunity_id: OPP-20261023-002
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2029-01-15'
+    deadline: '2028-12-31'
     expected: 5.0
     met: null
-    metric: Ventaja de rendimiento total de AAPL frente al S&P 500 entre el 31 de
-      diciembre de 2026 y el 31 de diciembre de 2028
-    prediction: Desde el cierre del 31 de diciembre de 2026 hasta el cierre del 31
-      de diciembre de 2028, el rendimiento total de AAPL, con dividendos reinvertidos,
-      superará el rendimiento total del S&P 500 en al menos 5 puntos porcentuales.
-    unit: puntos porcentuales mínimo
-  priority: important
+    metric: Exceso de rentabilidad total de AAPL frente al Nasdaq-100
+    prediction: Al 2028-12-31, la rentabilidad total acumulada de AAPL, incluidos
+      dividendos reinvertidos, será al menos 5 puntos porcentuales superior a la del
+      Nasdaq-100 durante el mismo intervalo.
+    unit: puntos porcentuales mínimos acumulados
+  priority: informational
   probability: 0.5
-  rationale: 'Una base instalada difícil de replicar, ingresos de servicios y una
-    sólida generación de caja pueden sostener la confianza de los inversores. Esta
-    hipótesis de mercado no presupone que los riesgos regulatorios desaparezcan: exige
-    que su efecto sobre la valoración y los flujos de caja no impida superar al mercado
-    en el periodo definido.'
-  review_trigger: Dejar de creerla si al cierre del 31 de diciembre de 2028 la ventaja
-    de rendimiento total de AAPL frente al S&P 500 es inferior a 5 puntos porcentuales;
-    realizar la comprobación final con datos de precios y dividendos publicados antes
-    del 15 de enero de 2029.
+  rationale: 'El crecimiento de Servicios y la resiliencia del flujo de caja podrían
+    sostener los beneficios y limitar el riesgo de una compresión pronunciada de la
+    valoración. La predicción no presupone que la prima actual aumente: plantea que
+    el crecimiento y los retornos al accionista compensarán suficientemente los riesgos
+    frente a un índice de referencia tecnológico.'
+  review_trigger: Dejar de creerla al 2028-12-31 si la diferencia de rentabilidad
+    total acumulada frente al Nasdaq-100 es inferior a 5 puntos porcentuales; reconsiderarla
+    antes si una caída estructural de márgenes o de ingresos invalida las hipótesis
+    operativas.
   secondary_hypotheses:
   - H1-OPP-20261023-002
   - H3-OPP-20261023-002
-  statement: La valoración relativa de Apple se mantendrá resiliente y su rendimiento
-    total superará al del S&P 500 durante el horizonte de dos años, al compensar la
-    prima de valoración la calidad del negocio y la recurrencia de ingresos.
+  statement: Desde el 2027-01-01 hasta el 2028-12-31, la rentabilidad total de las
+    acciones de Apple superará la del Nasdaq-100 en al menos 5 puntos porcentuales.
   status: ACTIVE
   ticker: AAPL
   version: 1

@@ -1,116 +1,149 @@
-# ABEV — Ambev S.A.
-
 ## 1. Visión General de la Compañía
 
-Ambev S.A. produce, comercializa y distribuye bebidas. Su portafolio incluye cervezas —incluida cerveza de barril—, cócteles y bebidas listas para tomar; la descripción existente de la compañía también menciona refrescos, malta, alimentos y otras bebidas. La información disponible identifica operaciones en Brasil, Centroamérica y el Caribe, además de mercados de América Latina cuya delimitación no está especificada en los datos proporcionados.
+Ambev S.A. es una compañía de bebidas que produce, distribuye y vende cerveza, cerveza de barril y otras bebidas, incluidos cócteles y bebidas listas para consumir. Su cadena de valor comprende el abastecimiento de materias primas y envases, la producción y el embotellado, la gestión de marcas y portafolio, y la logística y distribución.
 
-El modelo combina elaboración y envasado con mercadotecnia, gestión de marcas y distribución propia y de terceros. Sus clientes incluyen distribuidores y supermercados. Los ingresos dependen principalmente del volumen vendido, los precios y la mezcla de productos y canales.
+La información de investigación describe operaciones en varios mercados de América Latina, Centroamérica y el Caribe, y Canadá. Sus clientes incluyen distribuidores y supermercados. Ambev participa en una industria de bebidas madura y competitiva. Entre las compañías de la misma industria o sectores relacionados identificadas en la wiki figuran [[CL]], [[COST]], [[DEO]], [[FMX]], [[KMB]], [[KO]], [[MDLZ]], [[MO]], [[PG]], [[PM]], [[SYY]], [[TGT]], [[UL]] y [[WMT]].
 
-Pertenece al sector de bebidas y consumo defensivo. Entre las compañías de consumo y bebidas incluidas en la wiki están [[KO]], [[DEO]], [[FMX]], [[MO]] y [[PM]]. La lista existente también incluye empresas de otros segmentos de consumo, como [[CL]], [[COST]], [[KMB]], [[MDLZ]], [[PG]], [[SYY]], [[TGT]] y [[WMT]]; su inclusión no implica que sean competidores directos.
+**Evaluación general:** la información disponible respalda parcialmente la calidad operativa, pero no permite validar una tesis de crecimiento compuesto ni demostrar un error de valoración. La recomendación del análisis AOIF queda pendiente de decisión del comité.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-**Drivers de ingresos:** volumen, precios y mezcla de productos y canales. El portafolio y la red de distribución respaldan la disponibilidad de las marcas, aunque los datos disponibles no cuantifican la contribución por región, categoría o canal.
+Ambev opera como productor y distribuidor integrado. Sus ingresos provienen de la venta de cerveza y otras bebidas mediante canales que incluyen distribuidores y supermercados. Los datos disponibles no desglosan ingresos por producto, canal, región, precio, volumen o mezcla.
 
-**Ventajas competitivas potenciales:** escala de producción y distribución, reconocimiento de marcas y amplitud de portafolio. La evaluación recibida caracteriza la posición competitiva como líder, pero estima que el moat es estrecho. Estas ventajas pueden apoyar la negociación y la disponibilidad, aunque no eliminan la competencia ni la sensibilidad de la demanda.
+La investigación señala como posibles fuentes de ventaja competitiva:
 
-**Dinámica de la industria:** industria madura y competitiva. La demanda puede verse afectada por el ingreso disponible y los cambios en preferencias de consumo. Los costos de materias primas, envases, energía y logística pueden presionar los márgenes si no se trasladan íntegramente a precios.
+- Marcas locales reconocidas.
+- Escala de producción.
+- Red de distribución extensa.
+- Presencia en varios mercados.
+
+El análisis AOIF califica la posición competitiva como líder y el moat como **estrecho**. Estas valoraciones son apreciaciones del análisis, no evidencia cuantitativa independiente de poder de fijación de precios o rendimientos sostenibles sobre capital.
+
+La dinámica competitiva está expuesta a cambios de demanda y preferencias, presión sobre precios y mezcla, costos de insumos y envases, impuestos, regulación, clima y poder de negociación de clientes y proveedores. Entre las compañías relevantes para comparar riesgos y dinámicas del sector pueden considerarse [[FMX]], [[KO]], [[MO]], [[DEO]] y [[CL]].
 
 ## 3. Perfil Financiero
 
-Las cifras siguientes proceden de los inputs suministrados. En varios casos no se especifican periodo, moneda o metodología; por tanto, no deben interpretarse como una serie financiera comparable sin validación.
+Las cifras siguientes son las reportadas en los inputs de investigación. Los periodos, definiciones y fuentes no están disponibles para todos los indicadores; por tanto, no deben interpretarse como una serie financiera completa y comparable.
 
-| Métrica | Valor informado | Contexto y limitaciones |
-|---|---:|---|
-| Margen bruto | 51,78% | Atribuido a Stock Analysis; periodo no especificado. [Estadísticas de ABEV](https://stockanalysis.com/stocks/ABEV/statistics/) |
-| Margen operativo | 26,05% | Periodo, moneda y metodología no especificados en AOIF. |
-| ROIC | 24,91% | Periodo, moneda y metodología no especificados en AOIF. |
-| Crecimiento de ingresos | −1,61% | Periodo y metodología no especificados en AOIF. |
-| Crecimiento del FCF | 19,67% | Dato reportado en DDD; periodo indicado como TTM en el input, pero no se aporta la serie de cálculo. [Financieros de ABEV](https://stockanalysis.com/stocks/abev/financials/) |
-| Current ratio | 1,06 | Métrica informada por DDD; fecha de referencia no indicada. |
-| Deuda total | USD 2.715 M | Dato atribuido a Stock Analysis; fecha de referencia no especificada. [Financieros de ABEV](https://stockanalysis.com/stocks/abev/financials/) |
-| Efectivo e inversiones | USD 21.914 M | Dato atribuido a Stock Analysis; fecha de referencia no especificada. La comparación sugiere efectivo neto positivo, sujeto a validar definiciones y fechas. [Financieros de ABEV](https://stockanalysis.com/stocks/abev/financials/) |
-| Cobertura de intereses | 0 | DDD la marca como incumplimiento de un umbral de 2,0. El dato requiere verificación antes de extraer conclusiones sobre la capacidad de servicio de deuda. [Estadísticas de ABEV](https://stockanalysis.com/stocks/ABEV/statistics/) |
+| Métrica | Valor reportado | Periodo o fecha | Observaciones |
+|---|---:|---|---|
+| Crecimiento de revenue | -1,61% | No especificado en el input AOIF | No se proporciona desglose por precio, volumen, mezcla, divisas o adquisiciones. |
+| Margen operativo | 26,05% | No especificado en el input AOIF | Indicador proporcionado; falta la serie histórica comparable. |
+| ROIC | 24,91% | No especificado en el input AOIF | No se incluyen cálculo, capital invertido ni serie temporal. |
+| Margen bruto | 49,29% | FY 2022 | Valor reportado por la fuente indicada en DDD. |
+| Margen bruto | 51,78% | TTM terminado el 2026-09-30 | La fuente no explica los factores de la variación. |
+| Crecimiento de FCF | 19,67% | TTM terminado el 2026-09-30 | Reportado por el proveedor; no se especifican importes ni metodología completa. |
+| Current ratio | 1,06 | 2026-09-30 | No cruza el umbral de alerta configurado de 0,5; por sí solo no determina la liquidez total. |
+| P/E | 14,48 | Sin fecha especificada | Múltiplo aportado por AOIF; referencia descriptiva. |
+| EV/EBITDA | 7,28 | Sin fecha especificada | Múltiplo aportado por AOIF; referencia descriptiva. |
+| FCF yield | 0 | Sin fecha especificada | No se aporta base de cálculo; no puede verificarse ni interpretarse con confianza. |
+| Crecimiento de ingresos a 3 años | No disponible | TTM terminado el 2026-09-30 | Falta una observación comparable de ingresos de FY 2022. |
+| Dilución interanual | No disponible | Sin periodo comparable | No se proporciona historial de acciones. |
 
-DDD califica la calidad del negocio como A, apoyándose en liquidez, margen bruto y generación de FCF. Esa valoración coexiste con un riesgo de cobertura de intereses marcado como alto. AOIF, por su parte, señala que no hay datos suficientes para verificar la conversión a FCF: no se proporcionan flujo operativo, capex ni una serie de FCF. Por tanto, el crecimiento de FCF reportado debe tratarse como un dato pendiente de reconciliación, no como una conclusión plenamente comprobada.
+El análisis AOIF describe la tendencia de calidad como estable, pero también informa contracción del revenue. DDD advierte que el aumento del margen bruto y el crecimiento de FCF son señales favorables, no prueba de crecimiento rentable o sostenible. No hay información suficiente sobre deuda, vencimientos, efectivo, capital invertido, conversión de beneficios a caja o evolución del número de acciones para evaluar integralmente la estructura de capital.
+
+**Fuentes citadas en los inputs:**
+
+- StockAnalysis, estadísticas de ABEV: [https://stockanalysis.com/stocks/ABEV/statistics/](https://stockanalysis.com/stocks/ABEV/statistics/) — citado para el *current ratio* al 2026-09-30.
+- Los valores de margen bruto, crecimiento de FCF, múltiplos y crecimiento de revenue aparecen en los outputs de DDD y AOIF, pero el paquete no incluye enlaces o referencias verificables adicionales para todos ellos.
 
 ## 4. Management y Gobierno Corporativo
 
-La evaluación disponible califica la calidad del management como regular, la asignación de capital como neutral y el alineamiento de insiders como moderado. La evidencia es insuficiente para una evaluación concluyente: no se aportan historial de decisiones de capital, datos de remuneración, tenencia accionaria ni resultados comparativos detallados.
+El análisis AOIF califica la calidad del management como **regular**, el alineamiento de insiders como **débil** y la asignación de capital como **neutral**. El propio análisis señala que no dispone de datos sobre remuneración, propiedad accionaria, historial de adquisiciones, dividendos ni otras métricas relevantes.
 
-No se proporcionan composición del board, independencia de sus miembros, estructura de comités ni evolución de la propiedad accionaria. Estos elementos quedan pendientes de investigación.
+No se aportan datos sobre la composición, independencia, experiencia o estructura del board. Por ello, las calificaciones anteriores deben tratarse como evaluaciones preliminares, no como conclusiones verificadas sobre la calidad del gobierno corporativo.
 
 ## 5. Tesis de Inversión
 
-La tesis favorable se apoya en los siguientes puntos, con las limitaciones indicadas:
+### Caso alcista y evidencia disponible
 
-- **Márgenes reportados sólidos:** el margen bruto informado es 51,78% y el margen operativo 26,05%. El primero está vinculado a [Stock Analysis](https://stockanalysis.com/stocks/ABEV/statistics/); AOIF no especifica periodo ni metodología para el margen operativo.
-- **Liquidez y posible posición de efectivo neto:** se reportan USD 21.914 M de efectivo e inversiones frente a USD 2.715 M de deuda total. La diferencia apunta a una posición de efectivo neto, pero deben confirmarse fecha, definiciones y perímetro de ambas cifras. [Financieros de ABEV](https://stockanalysis.com/stocks/abev/financials/)
-- **Crecimiento de FCF reportado:** DDD informa crecimiento TTM de 19,67%, aunque AOIF advierte que faltan cifras de flujo operativo, capex y FCF para verificar conversión y metodología.
-- **Escala, marcas y distribución:** el portafolio amplio y la red propia y de terceros podrían apoyar disponibilidad y poder de negociación. Se trata de ventajas potenciales; el análisis recibido considera estrecho el moat.
-- **Exposición a varios mercados y categorías:** puede diversificar fuentes de ingresos, pero los inputs no incluyen desglose geográfico ni por producto para comprobar su efecto.
+- **Rentabilidad operativa reportada:** AOIF informa un margen operativo de 26,05% y un ROIC de 24,91%. No se proporcionan metodología ni series comparables para confirmar su nivel o persistencia.
+- **Mejora observada del margen bruto:** el valor reportado sube de 49,29% en FY 2022 a 51,78% en el TTM terminado el 2026-09-30. La causa de la variación no está identificada.
+- **Generación de caja potencialmente favorable:** DDD recoge un crecimiento de FCF de 19,67% para el TTM terminado el 2026-09-30. Faltan los importes y el detalle de cálculo para evaluar su calidad y continuidad.
+- **Posibles ventajas de escala y distribución:** la investigación identifica marcas locales, escala productiva y una red de distribución como posibles fuentes de ventaja. AOIF clasifica el moat como estrecho, pero no aporta datos que prueben su durabilidad.
 
-En conjunto, el caso favorable depende de que los márgenes y la generación de caja se sostengan y de que la lectura de liquidez sea correcta. La calidad de la evidencia financiera es desigual y no permite confirmar por sí sola la persistencia de esos resultados.
+En conjunto, estos indicadores justifican continuar la investigación, pero no bastan para establecer que Ambev pueda sostener crecimiento rentable, reinvertir a altos retornos o estar infravalorada.
+
+### Contexto de mercado
+
+DDD reporta una apreciación del precio de **49,5475%** entre el 2025-10-23 y el 2026-10-23, según yfinance. Esa variación no demuestra por sí sola que el mercado haya cometido un error de valoración. El consenso de precio objetivo reportado al 2027-01-01 es **USD 3,08**, con un rango de **USD 2,55 a USD 4,00**. Son referencias observadas, no estimaciones independientes validadas en esta investigación.
+
+La clasificación de oportunidad de DDD es **investigación requerida**, con evidencia insuficiente para validar una tesis de crecimiento compuesto.
 
 ## 6. Riesgos y Contra-Tesis
 
-- **Cobertura de intereses reportada en cero:** es el principal riesgo de la evaluación DDD y figura por debajo del umbral de 2,0. Debe comprobarse la cifra, su fecha y su fórmula antes de considerarla una medida definitiva del riesgo financiero. [Estadísticas de ABEV](https://stockanalysis.com/stocks/ABEV/statistics/)
-- **Presión sobre volúmenes o mezcla:** menor demanda en mercados clave o cambios en preferencias pueden reducir ventas o favorecer productos menos rentables.
-- **Aumento de costos:** materias primas, envases, energía y logística pueden comprimir márgenes si no se trasladan por completo a precios.
-- **Ingresos reportados en descenso:** AOIF informa crecimiento de ingresos de −1,61%, aunque no especifica periodo ni metodología.
-- **Dilución desconocida:** el paquete no contiene historial de acciones diluidas; no se puede evaluar la evolución de la participación por acción.
-- **Consenso y valoración inciertos:** el precio de referencia de USD 3,305 supera el promedio de consenso de USD 3,08, según DDD. Esto puede limitar el margen de apreciación si las expectativas no mejoran; las referencias de precio y consenso requieren fecha y verificación.
-- **FCF no reconciliado:** el crecimiento reportado no sustituye una revisión de flujo operativo, capex y FCF absoluto.
+### Caso bajista y riesgos principales
 
-**Falsadores de la tesis favorable:** una cobertura de intereses efectivamente insuficiente, un deterioro sostenido del margen bruto, un aumento de deuda que erosione la posición de efectivo neto o evidencia de dilución significativa. La ausencia de datos de acciones diluidas es una limitación de análisis, no prueba por sí sola de dilución.
+- **Crecimiento débil o negativo:** AOIF informa crecimiento de revenue de -1,61%. Sin desglose comparable, no es posible identificar si se debe a precio, volumen, mezcla, divisas u otros factores.
+- **Presión sobre costos y márgenes:** materias primas, envases, energía y logística pueden reducir la rentabilidad. AOIF asigna a este riesgo impacto alto y probabilidad media.
+- **Debilidad de demanda y competencia:** cambios de preferencias, volumen, precios y mezcla podrían afectar el desempeño; AOIF asigna impacto y probabilidad medios.
+- **Liquidez de corto plazo:** el *current ratio* reportado es 1,06 al 2026-09-30. Aunque supera el umbral configurado de 0,5, hacen falta datos de efectivo, deuda, vencimientos y capital de trabajo para una evaluación completa.
+- **Retornos sobre reinversión sin validar:** no se aporta capital invertido comparable ni retornos incrementales que permitan confirmar que la reinversión produce crecimiento rentable.
+- **Posible dilución no evaluable:** falta un historial comparable de acciones; no es posible evaluar el umbral de dilución superior al 10%.
+- **Dependencia de indicadores aislados:** el crecimiento de FCF y la evolución del margen bruto son observaciones reportadas sin detalle suficiente para probar continuidad o causalidad.
+- **Riesgos de industria:** impuestos, regulación, clima y poder de negociación pueden afectar costos, demanda y capacidad de trasladar precios.
+
+### Triggers de falsación
+
+La tesis favorable se debilitaría si:
+
+1. Resultados financieros comparables contradijeran la continuidad del FCF reportado o la tendencia del margen bruto.
+2. Datos verificables de ingresos, capital invertido y retornos mostraran que la reinversión no genera crecimiento rentable.
+3. Un desglose orgánico confirmara deterioro persistente de volumen, precio o mezcla.
+4. La evolución de costos o de demanda provocara deterioro sostenido de márgenes y ROIC.
 
 ## 7. Catalizadores y Timeline
 
-No se proporcionan fechas específicas para eventos corporativos o regulatorios. Los catalizadores siguientes son condiciones potenciales, no eventos confirmados con calendario.
-
-| Catalizador | Fecha esperada | Impacto potencial | Evidencia y condición |
+| Evento o catalizador | Fecha esperada | Impacto potencial | Qué verificar |
 |---|---|---|---|
-| Incrementos de precios y expansión del portafolio | Sin fecha disponible | Positivo si sostienen o amplían márgenes sin deteriorar volúmenes | DDD identifica el catalizador; margen bruto reportado de 51,78%. [Estadísticas de ABEV](https://stockanalysis.com/stocks/ABEV/statistics/) |
-| Reducción de deuda o mejora de la cobertura de intereses | Sin fecha disponible | Positivo si mejora la resiliencia financiera y se confirma la métrica actual | DDD lo plantea como catalizador. La cobertura reportada en cero debe validarse; deuda y efectivo se atribuyen a [Stock Analysis](https://stockanalysis.com/stocks/abev/financials/) |
-| Mantenimiento del margen bruto | Hasta el horizonte de escenarios indicado: 31-12-2027 | Positivo frente a los supuestos bajistas si se mantiene cerca de 51,8% | Supuesto del escenario base DDD; no es una previsión confirmada. |
-| Cambios regulatorios en Brasil | Sin fecha ni cambio identificado | Potencialmente material para costos y márgenes; dirección no determinada | Pregunta abierta en DDD. No se aporta evidencia de un cambio regulatorio concreto. |
+| Próximos resultados financieros posteriores al 2026-09-30 | No especificada en los inputs | Permitirían comprobar la continuidad del FCF y la evolución del margen bruto; dirección e impacto no determinados. | FCF en importes comparables, metodología, margen bruto, costos y generación de caja. |
+| Publicación de una serie comparable de ingresos | No especificada | Podría aclarar si la contracción reportada es orgánica y si hay crecimiento sostenible. | Desglose por volumen, precio, mezcla, región, divisas y adquisiciones. |
+| Evidencia sobre reinversión y retornos incrementales | No especificada | Podría confirmar o debilitar la tesis de crecimiento rentable. | Capital requerido, retornos incrementales y relación con crecimiento de ingresos y FCF. |
+| Evolución del número de acciones | No especificada | Permitiría medir dilución y su efecto por acción. | Historial de acciones comparables y cambios en la base accionaria. |
 
-DDD fija escenarios con fecha de análisis 31-12-2026 y horizonte 31-12-2027. Esas fechas describen el marco del análisis suministrado; no deben interpretarse como fechas de eventos corporativos.
+Los inputs no incluyen fechas de publicación de resultados ni eventos corporativos futuros confirmados. Por ello, no se asignan fechas específicas adicionales.
 
 ## 8. Marco de Valoración
 
-No es posible establecer un valor intrínseco verificable con la información disponible: faltan un FCF normalizado, proyecciones, supuestos explícitos de crecimiento y descuento, y fechas comparables para las métricas. AOIF también califica como insuficiente el margen de seguridad y señala que el FCF yield informado como cero no permite evaluar adecuadamente la conversión de caja.
+La valoración no puede establecerse de forma fiable con la información disponible. AOIF aporta un P/E de 14,48 y un EV/EBITDA de 7,28, pero no incluye fecha de referencia ni datos suficientes para reconstruir los múltiplos. También informa un FCF yield de 0, sin metodología o cifras que permitan validarlo.
 
-| Referencia suministrada | Valor | Limitación |
+**Metodologías apropiadas para una evaluación posterior:**
+
+- Comparación de múltiplos, como P/E y EV/EBITDA, frente a compañías comparables, ajustando por crecimiento, márgenes, geografía, riesgo y definición contable.
+- Valoración basada en flujos de caja para estimar el efecto de crecimiento, márgenes, reinversión y riesgo, una vez disponibles flujos y supuestos verificables.
+- Análisis de retornos sobre capital y crecimiento por acción, con datos comparables de capital invertido y acciones en circulación.
+
+**Supuestos y datos necesarios:** precio y capitalización con fecha definida, deuda neta, flujos de caja normalizados, crecimiento orgánico, márgenes sostenibles, inversión requerida, retornos incrementales, impuestos y número de acciones.
+
+DDD registra escenarios a horizonte 2028-01-01, con fecha de referencia 2027-01-01 y moneda USD:
+
+| Escenario | Precio objetivo observado | Interpretación y limitación |
 |---|---:|---|
-| PER | 14,4x | AOIF no especifica fecha ni base de cálculo. |
-| EV/EBITDA | 7,28x | AOIF no especifica fecha ni base de cálculo. |
-| FCF yield | 0 | No permite determinar si el rendimiento es realmente nulo o si refleja una limitación de los datos. |
-| Consenso bajo | USD 2,55 | DDD; fecha de referencia no especificada. |
-| Consenso medio | USD 3,08 | DDD; fecha de referencia no especificada. |
-| Consenso alto | USD 4,00 | DDD; fecha de referencia no especificada. |
-| Precio de referencia | USD 3,305 | DDD; requiere validar fecha. |
+| Bajista | USD 2,55 | Ancla en el extremo bajo del rango reportado de objetivos de analistas; no es una valoración independiente. |
+| Alcista | USD 4,00 | Ancla en el extremo alto del rango reportado; no es una valoración independiente. |
 
-DDD incluye un escenario bajista de USD 2,55 y uno base de USD 3,08 a 31-12-2027. El escenario base supone margen bruto cercano al 51,8% y cobertura de intereses aún reportada en cero, sin presión adicional de deuda. El bajista supone cobertura persistentemente en cero y margen bruto por debajo del 50%. No se proporcionan fuentes directas para los precios de escenario y deben tratarse como referencias del análisis, no como objetivos validados.
-
-**Metodología apropiada para completar el análisis:** contrastar valoración relativa (PER y EV/EBITDA) con una valoración basada en flujo de caja una vez normalizados FCF, capex y capital de trabajo. La sensibilidad debería mostrar, como mínimo, cambios en volúmenes, precios y mezcla; márgenes y costos de insumos; capex y conversión a FCF; cobertura de intereses y posición de efectivo neto. No hay datos suficientes para cuantificar esas sensibilidades.
+El consenso reportado es USD 3,08, dentro del rango de USD 2,55–4,00 observado el 2027-01-01. Estas cifras no validan un margen de seguridad ni demuestran que la acción esté infravalorada o sobrevalorada. AOIF califica el margen de seguridad como insuficiente y señala que el valor intrínseco no es estimable con fiabilidad a partir de los datos disponibles.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cuál ha sido la tendencia de las acciones diluidas en los últimos tres años y cómo se concilia con la evolución de recompras, emisiones o remuneración en acciones?
-2. ¿Hay cambios regulatorios previstos en Brasil que puedan afectar precios, impuestos, costos o márgenes? Los inputs no identifican propuestas concretas.
-3. ¿Qué fórmula, periodo y estados financieros originan la cobertura de intereses reportada como cero? ¿Es compatible con la deuda, el efectivo y los gastos financieros informados?
-4. ¿Qué fechas, monedas y metodologías corresponden al crecimiento de ingresos, margen operativo, ROIC, current ratio, PER y EV/EBITDA?
-5. ¿Cuál es el flujo de caja operativo, el capex y el FCF absoluto? ¿Cómo se calcula el crecimiento TTM de FCF de 19,67% y por qué AOIF no puede verificar la conversión?
-6. ¿Cómo evolucionan volumen, precio y mezcla por país, categoría y canal? ¿Qué regiones explican el crecimiento de ingresos reportado como negativo?
-7. ¿Cómo se han movido los márgenes frente a cambios en materias primas, envases, energía y logística, y cuánto puede trasladarse a precios?
-8. ¿Cuál es la composición del board, el nivel de independencia, la estructura de incentivos y la propiedad de insiders?
-9. ¿Qué supuestos y fuentes sustentan el consenso de USD 2,55–4,00 y los escenarios DDD a 31-12-2027?
-10. ¿La comparación entre efectivo e inversiones y deuda total usa la misma fecha y perímetro, y existen otras obligaciones relevantes para evaluar liquidez neta?
+1. ¿Cuál es el crecimiento orgánico de ingresos, separado por precio, volumen, mezcla, divisas y adquisiciones?
+2. ¿Qué capital requiere la reinversión y qué retornos incrementales produce?
+3. ¿Cuál es la serie comparable de ingresos, FCF, márgenes, capital invertido y ROIC para varios años?
+4. ¿Qué metodología e importes subyacen al crecimiento de FCF de 19,67% reportado para el TTM terminado el 2026-09-30?
+5. ¿Qué explica el aumento del margen bruto reportado entre FY 2022 y el TTM terminado el 2026-09-30?
+6. ¿Cómo se distribuyen ingresos, márgenes y crecimiento entre regiones, productos y canales?
+7. ¿Cuál es la situación de deuda neta, vencimientos, efectivo y necesidades de capital de trabajo?
+8. ¿Cómo han evolucionado las acciones en circulación y la dilución por acción?
+9. ¿Qué evidencia respalda la calidad del management, la asignación de capital y el alineamiento de insiders?
+10. ¿Qué precio de referencia, supuestos y cifras financieras originan los múltiplos y objetivos observados?
+11. ¿Se sostiene la ventaja de marcas, escala y distribución en los principales mercados frente a competidores como [[FMX]], [[KO]], [[MO]] y [[DEO]]?
+12. ¿Los resultados posteriores al 2026-09-30 confirman o contradicen la tendencia reportada de FCF y margen bruto?
+
+**Estado de la tesis:** investigación requerida; el caso operativo contiene señales favorables, pero la evidencia disponible no valida todavía crecimiento compuesto, ventaja competitiva duradera ni error de valoración.
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[CL|Colgate-Palmolive Company]], [[COST|Costco Wholesale Corporation]], [[DEO|Diageo plc]], [[FMX|Fomento Económico Mexicano, S.A.B. de C.V.]], [[KMB|Kimberly-Clark Corporation]], [[KO|The Coca-Cola Company]], [[MDLZ|Mondelez International, Inc.]], [[MO|Altria Group, Inc.]], [[PG|The Procter & Gamble Company]], [[PM|Philip Morris International Inc.]], [[SYY|Sysco Corporation]], [[TGT|Target Corporation]], [[WMT|Walmart Inc.]]
+- **Same Sector**: [[CL|Colgate-Palmolive Company]], [[COST|Costco Wholesale Corporation]], [[DEO|Diageo plc]], [[FMX|Fomento Económico Mexicano, S.A.B. de C.V.]], [[KMB|Kimberly-Clark Corporation]], [[KO|The Coca-Cola Company]], [[MDLZ|Mondelez International, Inc.]], [[MO|Altria Group, Inc.]], [[PG|The Procter & Gamble Company]], [[PM|Philip Morris International Inc.]], [[SYY|Sysco Corporation]], [[TGT|Target Corporation]], [[UL|Unilever PLC]], [[WMT|Walmart Inc.]]
 - **Same Industry**: [[FMX|Fomento Económico Mexicano, S.A.B. de C.V.]]

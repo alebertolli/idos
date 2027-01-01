@@ -1,130 +1,6 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Crecimiento del volumen neto de ventas inferior al 2% YoY al cierre
-      de 2027.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Disminución absoluta del volumen respecto a 2026.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - Crecimiento del volumen neto de ventas inferior al 2% YoY al cierre de 2027.
-  - Disminución absoluta del volumen respecto a 2026.
-  horizon: medio
-  id: H1-OPP-MB-ABEV
-  opportunity_id: OPP-MB-ABEV
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-12-31'
-    expected: 4.0
-    met: null
-    metric: crecimiento_volumen_br
-    prediction: El volumen neto de ventas en Brasil crecerá un 4% o más al cierre
-      del ejercicio 2027.
-    unit: '%'
-  priority: critical
-  probability: 0.5
-  rationale: La compañía ha lanzado una nueva línea de cervezas premium y ha intensificado
-    campañas de trade marketing, lo que históricamente ha generado aumentos de volumen
-    del 3-5% en lanzamientos similares; además, la recuperación del consumo post‑pandemia
-    está consolidándose en el mercado interno.
-  review_trigger: Si en el reporte de ventas del tercer trimestre de 2027 el crecimiento
-    interanual es menor al 1%, se abandonará la hipótesis.
-  secondary_hypotheses: []
-  statement: Ambev incrementará su volumen neto de ventas en Brasil en 2027 en al
-    menos un 4% respecto a 2026.
-  status: ACTIVE
-  ticker: ABEV
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: Cobertura de intereses igual o inferior a 2.5 al cierre de 2028.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Incremento sostenido de gastos por intereses que reduzca el ratio por
-      debajo de 2.5 en cualquier trimestre de 2028.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - Cobertura de intereses igual o inferior a 2.5 al cierre de 2028.
-  - Incremento sostenido de gastos por intereses que reduzca el ratio por debajo de
-    2.5 en cualquier trimestre de 2028.
-  horizon: medio
-  id: H2-OPP-MB-ABEV
-  opportunity_id: OPP-MB-ABEV
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-12-31'
-    expected: 3.0
-    met: null
-    metric: cobertura_intereses
-    prediction: El ratio de cobertura de intereses será mayor o igual a 3.0 al cierre
-      del ejercicio 2028.
-    unit: ratio
-  priority: important
-  probability: 0.5
-  rationale: Ambev mantiene generación de efectivo robusta y no ha anunciado emisión
-    de deuda significativa en 2026‑2027; la mejora de márgenes operativos y la disciplina
-    en CAPEX aumentarán el EBIT, mientras que los gastos por intereses se mantendrán
-    estables o disminuirán.
-  review_trigger: Si en el reporte financiero del segundo trimestre de 2028 la cobertura
-    de intereses cae bajo 2.5, la hipótesis se descartará.
-  secondary_hypotheses:
-  - H1-OPP-MB-ABEV
-  statement: La cobertura de intereses (EBIT/Intereses) de Ambev superará 3.0 al 31
-    de diciembre de 2028.
-  status: ACTIVE
-  ticker: ABEV
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: P/E superior a 30.0 al 30‑06‑2029.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Incremento del P/E respecto al nivel actual.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - P/E superior a 30.0 al 30‑06‑2029.
-  - Incremento del P/E respecto al nivel actual.
-  horizon: largo
-  id: H3-OPP-MB-ABEV
-  opportunity_id: OPP-MB-ABEV
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2029-06-30'
-    expected: 27.0
-    met: null
-    metric: PE_multiple
-    prediction: El P/E de Ambev será igual o inferior a 27.0 al 30‑06‑2029.
-    unit: x
-  priority: informational
-  probability: 0.5
-  rationale: El mercado empezará a valorar el riesgo de deterioro de la cobertura
-    de intereses y la posible exposición a tipos de cambio, lo que presionará a la
-    valoración a la baja; además, la falta de datos de dilución genera incertidumbre
-    que suele traducirse en múltiplos más conservadores.
-  review_trigger: Si el P/E registrado el 30‑06‑2029 supera los 30x, la hipótesis
-    se considerará refutada.
-  secondary_hypotheses:
-  - H2-OPP-MB-ABEV
-  statement: El múltiplo precio‑utilidad (P/E) de Ambev caerá al menos un 10% respecto
-    al nivel actual de 30x para el 30 de junio de 2029.
-  status: ACTIVE
-  ticker: ABEV
-  version: 1
-- confidence: 0.0
-  falsification:
   - condition: SG&A como % de ventas superior al 13% al cierre de 2028.
     metric: ''
     threshold: 0.0
@@ -160,6 +36,152 @@ hypotheses:
   - H2-OPP-MB-ABEV
   statement: Ambev reducirá su gasto operativo (SG&A) como porcentaje de ventas a
     12% o menos para el 31 de diciembre de 2028.
+  status: ACTIVE
+  ticker: ABEV
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El crecimiento orgánico de ingresos netos de 2027 es inferior al 3%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La compañía no publica una conciliación suficiente para verificar ingresos
+      orgánicos y efectos de tipo de cambio y perímetro.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El crecimiento orgánico de ingresos netos de 2027 es inferior al 3%.
+  - La compañía no publica una conciliación suficiente para verificar ingresos orgánicos
+    y efectos de tipo de cambio y perímetro.
+  horizon: medio
+  id: H1-OPP-MB-ABEV
+  opportunity_id: OPP-MB-ABEV
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-03-31'
+    expected: 3.0
+    met: null
+    metric: Crecimiento orgánico de ingresos netos en 2027
+    prediction: En los resultados de 2027 publicados hasta el 2028-03-31, el crecimiento
+      orgánico de ingresos netos para el año será igual o superior al 3% en moneda
+      constante y con el perímetro comparable que informe la compañía.
+    unit: porcentaje interanual mínimo
+  priority: critical
+  probability: 0.5
+  rationale: La compañía opera en varios mercados y categorías de bebidas, pero los
+    datos proporcionados no validan el crecimiento orgánico reciente ni el mercado
+    direccionable. La hipótesis plantea una prueba del crecimiento futuro, no da por
+    demostrada su persistencia.
+  review_trigger: Dejar de creerla si la publicación anual de 2027 muestra crecimiento
+    orgánico inferior al 3%, o si al 2028-03-31 no existe información comparable para
+    comprobar el resultado.
+  secondary_hypotheses: []
+  statement: Ambev mantendrá crecimiento orgánico positivo de ingresos durante 2027,
+    aunque la información disponible no permite anticipar qué mercados contribuirán
+    más.
+  status: ACTIVE
+  ticker: ABEV
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El FCF TTM al 2027-12-31 crece menos del 5% frente a la referencia
+      del 2027-01-01.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El FCF TTM al 2027-12-31 es negativo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: Los cambios de definición, perímetro o presentación impiden una comparación
+      consistente con la referencia.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El FCF TTM al 2027-12-31 crece menos del 5% frente a la referencia del 2027-01-01.
+  - El FCF TTM al 2027-12-31 es negativo.
+  - Los cambios de definición, perímetro o presentación impiden una comparación consistente
+    con la referencia.
+  horizon: medio
+  id: H2-OPP-MB-ABEV
+  opportunity_id: OPP-MB-ABEV
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-31'
+    expected: 5.0
+    met: null
+    metric: Crecimiento interanual del FCF TTM frente a la referencia del 2027-01-01
+    prediction: Al 2027-12-31, el FCF TTM reportado será al menos un 5% superior al
+      FCF TTM de referencia disponible al 2027-01-01, calculado con la misma definición
+      y base monetaria comparable.
+    unit: porcentaje mínimo
+  priority: critical
+  probability: 0.5
+  rationale: El paquete disponible informa un crecimiento interanual del FCF TTM de
+    19,67%, pero ese dato aislado no demuestra que el crecimiento sea persistente.
+    La hipótesis comprueba si la generación de caja continúa aumentando usando una
+    definición comparable de FCF.
+  review_trigger: Dejar de creerla si un reporte disponible al 2027-12-31 muestra
+    crecimiento del FCF TTM inferior al 5%, FCF negativo o falta de comparabilidad
+    verificable.
+  secondary_hypotheses: []
+  statement: Ambev sostendrá la generación de caja y registrará crecimiento interanual
+    positivo del FCF TTM durante 2027.
+  status: ACTIVE
+  ticker: ABEV
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El múltiplo EV/EBITDA al 2028-06-30 aumenta menos de 0,5 veces frente
+      al del 2027-01-01.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El múltiplo EV/EBITDA al 2028-06-30 es igual o inferior al nivel del
+      2027-01-01.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: No se puede calcular una comparación consistente por cambios materiales
+      en la metodología o falta de datos.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El múltiplo EV/EBITDA al 2028-06-30 aumenta menos de 0,5 veces frente al del 2027-01-01.
+  - El múltiplo EV/EBITDA al 2028-06-30 es igual o inferior al nivel del 2027-01-01.
+  - No se puede calcular una comparación consistente por cambios materiales en la
+    metodología o falta de datos.
+  horizon: largo
+  id: H3-OPP-MB-ABEV
+  opportunity_id: OPP-MB-ABEV
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-06-30'
+    expected: 0.5
+    met: null
+    metric: Variación del múltiplo EV/EBITDA frente al 2027-01-01
+    prediction: Al 2028-06-30, el múltiplo EV/EBITDA de Ambev, calculado con una metodología
+      consistente, será al menos 0,5 veces superior al observado el 2027-01-01.
+    unit: veces de expansión mínima
+  priority: important
+  probability: 0.5
+  rationale: La tesis disponible no valida si el mercado subestima o sobreestima el
+    crecimiento, la reinversión o los retornos sobre capital. La hipótesis hace comprobable
+    una posible respuesta de valoración a evidencia futura, sin asumir que dicha evidencia
+    ya existe.
+  review_trigger: Dejar de creerla si al 2028-06-30 el aumento del múltiplo EV/EBITDA
+    es inferior a 0,5 veces o no puede verificarse con datos comparables.
+  secondary_hypotheses:
+  - H1-OPP-MB-ABEV
+  - H2-OPP-MB-ABEV
+  statement: Si Ambev demuestra crecimiento orgánico y persistencia de caja, el mercado
+    elevará su valoración relativa antes del 2028-06-30.
   status: ACTIVE
   ticker: ABEV
   version: 1

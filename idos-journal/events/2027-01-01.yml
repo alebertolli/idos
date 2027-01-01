@@ -98,3 +98,225 @@ events:
   event_type: research:completed
   source: research_worker
   timestamp: '2027-01-01T08:10:24.030978'
+- data:
+    classification: quality_at_fair_price
+    ddd_empty: false
+    event_evidence: null
+    event_type: re-research-30d
+    hypotheses: 4
+    input_snapshot_sha256: 89b72e44f33920ce7be448173cfb339856c3fb26eaa323c23ccedc20b22af8cd
+    opp_id: OPP-20261023-002
+    original_status: UNDER_RESEARCH
+    score: 85
+    strategy_version: positive_fundamentals_v1
+    ticker: AAPL
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2027-01-01T14:00:32.085207'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MB-AAPL
+    ticker: AAPL
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2027-01-01T14:00:49.364816'
+- data:
+    errors:
+    - 'H1: prediction or trigger references an expired year'
+    - 'H2: prediction or trigger references an expired year'
+    event_evidence: null
+    event_type: re-research-30d
+    opp_id: OPP-MB-AAPL
+    ticker: AAPL
+  event_type: research:hypothesis_validation_failed
+  source: research_worker
+  timestamp: '2027-01-01T14:01:30.277294'
+- data:
+    errors:
+    - 'H3: prediction or trigger references an expired year'
+    event_evidence: null
+    event_type: re-research-30d
+    opp_id: OPP-20261023-001
+    ticker: ABBV
+  event_type: research:hypothesis_validation_failed
+  source: research_worker
+  timestamp: '2027-01-01T14:02:43.487110'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MB-ABBV
+    ticker: ABBV
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2027-01-01T14:03:08.015349'
+- data:
+    errors:
+    - 'H1: prediction or trigger references an expired year'
+    event_evidence: null
+    event_type: re-research-30d
+    opp_id: OPP-MB-ABBV
+    ticker: ABBV
+  event_type: research:hypothesis_validation_failed
+  source: research_worker
+  timestamp: '2027-01-01T14:03:45.679229'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MB-ABEV
+    ticker: ABEV
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2027-01-01T14:04:12.540893'
+- data:
+    classification: Investigación requerida; evidencia insuficiente para validar una
+      tesis de crecimiento compuesto
+    ddd_empty: false
+    event_evidence: null
+    event_type: re-research-30d
+    hypotheses: 3
+    input_snapshot_sha256: 08ebe0dbac696b1da0a71f11ddef91391c8dca0bb1cd5ca4fc3c38dda00ccf97
+    opp_id: OPP-MB-ABEV
+    original_status: UNDER_RESEARCH
+    score: 48
+    strategy_version: '1.5'
+    ticker: ABEV
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2027-01-01T14:05:32.186743'
+- data:
+    errors:
+    - 'H1: prediction or trigger references an expired year'
+    event_evidence: null
+    event_type: re-research-30d
+    opp_id: OPP-20261023-003
+    ticker: ABNB
+  event_type: research:hypothesis_validation_failed
+  source: research_worker
+  timestamp: '2027-01-01T14:06:29.102386'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MB-ABNB
+    ticker: ABNB
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2027-01-01T14:06:47.008563'
+- data:
+    errors:
+    - 'H1: prediction or trigger references an expired year'
+    event_evidence: null
+    event_type: re-research-30d
+    opp_id: OPP-MB-ABNB
+    ticker: ABNB
+  event_type: research:hypothesis_validation_failed
+  source: research_worker
+  timestamp: '2027-01-01T14:07:34.601142'
+- data:
+    classification: quality_at_fair_price
+    ddd_empty: false
+    event_evidence: null
+    event_type: re-research-30d
+    hypotheses: 3
+    input_snapshot_sha256: 15ae597c63d941fa4d67d26f5b04562a011849f8382d584ae2042fc4cab07a69
+    opp_id: OPP-20261023-004
+    original_status: UNDER_RESEARCH
+    score: 65
+    strategy_version: positive_fundamentals_v1
+    ticker: ABT
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2027-01-01T14:09:24.949985'
+- data:
+    errors:
+    - 'H1: prediction or trigger references an expired year'
+    event_evidence: null
+    event_type: re-research-30d
+    opp_id: OPP-20261023-005
+    ticker: ACN
+  event_type: research:hypothesis_validation_failed
+  source: research_worker
+  timestamp: '2027-01-01T14:10:20.061735'
+- data:
+    classification: compounder_castigado
+    ddd_empty: false
+    event_evidence: null
+    event_type: re-research-30d
+    hypotheses: 3
+    input_snapshot_sha256: 7d239865be27e7d0f9e66c5b3bc749e47d6dc064dc1fa713f1acba9b12e66940
+    opp_id: OPP-20261023-006
+    original_status: UNDER_RESEARCH
+    score: 62
+    strategy_version: positive_fundamentals_v1
+    ticker: ADBE
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2027-01-01T14:12:00.386712'
+- data:
+    classification: quality_at_fair_price
+    ddd_empty: false
+    event_evidence: null
+    event_type: re-research-30d
+    hypotheses: 3
+    input_snapshot_sha256: 8ade59355874880b3bf80223fb34923fae3f99c7227d7f455ab8b81cda17e5c9
+    opp_id: OPP-20261023-007
+    original_status: UNDER_RESEARCH
+    score: 63
+    strategy_version: positive_fundamentals_v1
+    ticker: ADI
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2027-01-01T14:13:51.597685'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MB-ADI
+    ticker: ADI
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2027-01-01T14:14:11.575558'
+- data:
+    errors:
+    - 'H1: prediction or trigger references an expired year'
+    event_evidence: null
+    event_type: re-research-30d
+    opp_id: OPP-MB-ADI
+    ticker: ADI
+  event_type: research:hypothesis_validation_failed
+  source: research_worker
+  timestamp: '2027-01-01T14:14:44.757113'
+- data:
+    classification: compounder
+    ddd_empty: false
+    event_evidence: null
+    event_type: re-research-30d
+    hypotheses: 4
+    input_snapshot_sha256: d72ea4b65ee506a0e30c199f7010e0a41163f839eb675e108c3cc9f5c9f141a0
+    opp_id: OPP-20261023-008
+    original_status: UNDER_RESEARCH
+    score: 70
+    strategy_version: positive_fundamentals_v1
+    ticker: ADP
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2027-01-01T14:16:48.192093'
