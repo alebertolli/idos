@@ -1,0 +1,32 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación requerida; empresa regulada de servicios públicos'
+- 'Market error: No se puede establecer que exista un error de valoración con la evidencia
+  recibida. El rango de analistas es una referencia observada, no una valoración intrínseca
+  independiente.'
+- 'Thesis: National Grid opera redes reguladas de transmisión y distribución en el
+  Reino Unido y el noreste de EE. UU., según el resumen financiero. La tesis a investigar
+  es si la inversión y expansión de esas r'
+generated_at: '2026-12-31T21:09:45.860183-03:00'
+id: ass-246990f8
+recommendation: REVIEW
+risks:
+- evidencia: StockAnalysis, estados financieros y estadísticas; períodos terminados
+    2026-09-30 y 2026-03-31.
+  riesgo: El FCF TTM fue negativo, mientras que la deuda total reportada aumentó entre
+    FY 2026 y Current.
+- evidencia: StockAnalysis, estadísticas; TTM terminado 2026-09-30.
+  riesgo: El ratio de cobertura de intereses reportado es 0; el paquete no explica
+    su definición ni permite sustituirlo por una cobertura calculada con EBIT e intereses.
+- evidencia: StockAnalysis, estados financieros; FY 2023 y FY 2026 terminados 2023-03-31
+    y 2026-03-31.
+  riesgo: La serie histórica de ingresos muestra descenso desde FY 2023 hasta FY 2026,
+    aunque no se dispone de una conciliación de segmentos o factores causales.
+- evidencia: Campos incluidos y ausentes en el paquete financiero recibido.
+  riesgo: No se proporcionan datos de acciones diluidas históricas, capex detallado,
+    coste de capital ni retornos sobre capital invertido; la evaluación de dilución
+    y reinversión queda incompleta.
+score: 62
+status: COMPLETED
+version: '3.0'

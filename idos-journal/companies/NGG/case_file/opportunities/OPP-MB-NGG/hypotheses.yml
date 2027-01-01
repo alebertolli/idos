@@ -1,198 +1,200 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de NGG iguala o supera la del FTSE All-Share
-      en el periodo.
+  - condition: La base de activos regulados comparable aumenta menos de un 8% frente
+      al ejercicio fiscal terminado en 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La rentabilidad total de NGG queda menos de 5 puntos porcentuales por
-      debajo del índice.
+  - condition: La empresa no publica información suficiente para reconciliar la evolución
+      de la base de activos regulados por jurisdicción y distinguir activos en servicio
+      de proyectos pendientes.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de NGG iguala o supera la del FTSE All-Share en el periodo.
-  - La rentabilidad total de NGG queda menos de 5 puntos porcentuales por debajo del
-    índice.
+  - La base de activos regulados comparable aumenta menos de un 8% frente al ejercicio
+    fiscal terminado en 2026.
+  - La empresa no publica información suficiente para reconciliar la evolución de
+    la base de activos regulados por jurisdicción y distinguir activos en servicio
+    de proyectos pendientes.
   horizon: medio
-  id: H4-OPP-MB-NGG
-  opportunity_id: OPP-MB-NGG
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-11-20'
-    expected: -5.0
-    met: null
-    metric: Rentabilidad total de NGG menos rentabilidad total del FTSE All-Share
-    prediction: Entre el 2026-11-20 y el 2027-11-20, la rentabilidad total de NGG,
-      incluidos dividendos, será al menos 5 puntos porcentuales inferior a la del
-      FTSE All-Share, en una comparación en libras esterlinas.
-    unit: puntos porcentuales como máximo
-  priority: informational
-  probability: 0.5
-  rationale: La valoración puede verse limitada si el crecimiento de activos no se
-    acompaña de retornos adecuados y si el FCF negativo y el aumento de deuda generan
-    preocupación sobre la financiación. Esta hipótesis es una predicción de mercado,
-    no una afirmación sobre la valoración actual, que no está especificada en la información
-    disponible.
-  review_trigger: Dejar de creerla si, en cualquier cierre mensual previo al 2027-11-20,
-    NGG supera al FTSE All-Share en rentabilidad total acumulada desde el 2026-11-20;
-    la evaluación definitiva se hará el 2027-11-20.
-  secondary_hypotheses:
-  - H2-OPP-MB-NGG
-  - H3-OPP-MB-NGG
-  statement: La acción de NGG obtendrá una rentabilidad total inferior a la del mercado
-    británico amplio durante los 12 meses posteriores a la fecha de corte.
-  status: ACTIVE
-  ticker: NGG
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: La base de activos regulados combinada crece menos de 5% interanual
-      o la compañía no publica una métrica comparable.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La compañía no identifica retornos permitidos o mecanismos regulatorios
-      aplicables a la inversión que impulsa ese crecimiento.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - La base de activos regulados combinada crece menos de 5% interanual o la compañía
-    no publica una métrica comparable.
-  - La compañía no identifica retornos permitidos o mecanismos regulatorios aplicables
-    a la inversión que impulsa ese crecimiento.
-  horizon: corto
   id: H1-OPP-MB-NGG
   opportunity_id: OPP-MB-NGG
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-06-30'
-    expected: 5.0
+    deadline: '2028-06-30'
+    expected: 8.0
     met: null
-    metric: Crecimiento interanual de la base de activos regulados combinada o métrica
-      equivalente
-    prediction: En su próxima actualización anual de resultados publicada hasta 2027-06-30,
-      la compañía informará un crecimiento interanual de al menos 5% en la base de
-      activos regulados combinada de Reino Unido y Estados Unidos, o en la métrica
-      equivalente que utilice para esos activos, y proporcionará una estimación de
-      los retornos permitidos aplicables a la inversión.
-    unit: '% mínimo'
+    metric: Variación acumulada de la base de activos regulados comparable
+    prediction: A 2028-06-30, la base de activos regulados agregada habrá aumentado
+      al menos un 8% frente a la cifra comparable más reciente publicada para el ejercicio
+      fiscal terminado en 2026, usando una metodología y tipos de cambio comparables.
+    unit: '%'
   priority: critical
   probability: 0.5
-  rationale: La expansión de redes puede elevar los activos que generan ingresos regulados.
-    Sin embargo, la información disponible no cuantifica el plan de inversión, el
-    crecimiento de la base de activos ni los retornos incrementales; por ello, esta
-    hipótesis se limita a un umbral verificable en la próxima actualización corporativa.
-  review_trigger: Dejar de creerla si la actualización anual publicada hasta 2027-06-30
-    no muestra crecimiento de al menos 5% ni ofrece una métrica comparable con retornos
-    regulatorios identificables.
+  rationale: La inversión en transmisión y distribución puede ampliar la base sobre
+    la que se calculan ingresos permitidos. Sin embargo, la información disponible
+    no confirma el calendario de puesta en servicio ni los retornos incrementales;
+    por ello, esta hipótesis debe validarse con datos regulatorios publicados.
+  review_trigger: Dejar de creerla si el informe anual del ejercicio fiscal terminado
+    en 2028 muestra un aumento inferior al 8% frente al ejercicio fiscal terminado
+    en 2026, o si dos informes consecutivos reducen materialmente el calendario de
+    puesta en servicio de los proyectos que justifican el crecimiento previsto.
   secondary_hypotheses: []
-  statement: National Grid aumentará su base de activos regulados mediante la ejecución
-    de inversiones en redes, pero la evidencia solo respaldará la tesis de crecimiento
-    si la compañía comunica un avance cuantificable y retornos regulatorios asociados.
+  statement: La expansión de las redes reguladas de National Grid se traducirá en
+    crecimiento de la base de activos regulados, sin que el avance dependa únicamente
+    de inversiones anunciadas aún no incorporadas a dicha base.
   status: ACTIVE
   ticker: NGG
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El flujo de caja libre acumulado de los doce meses hasta 2027-09-30
-      es igual o superior a cero.
+  - condition: La ratio FFO/deuda neta reportada para el ejercicio fiscal terminado
+      en 2028 es inferior al 10%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La deuda neta al 2027-09-30 es menos de 5% superior a la del 2026-09-30
-      o disminuye, con definiciones contables comparables.
+  - condition: La empresa deja de publicar la ratio y los datos divulgados no permiten
+      calcularla de forma consistente.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El flujo de caja libre acumulado de los doce meses hasta 2027-09-30 es igual o
-    superior a cero.
-  - La deuda neta al 2027-09-30 es menos de 5% superior a la del 2026-09-30 o disminuye,
-    con definiciones contables comparables.
+  - La ratio FFO/deuda neta reportada para el ejercicio fiscal terminado en 2028 es
+    inferior al 10%.
+  - La empresa deja de publicar la ratio y los datos divulgados no permiten calcularla
+    de forma consistente.
   horizon: medio
   id: H2-OPP-MB-NGG
   opportunity_id: OPP-MB-NGG
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-09-30'
-    expected: 5.0
+    deadline: '2028-06-30'
+    expected: 10.0
     met: null
-    metric: Variación interanual de la deuda neta al cierre
-    prediction: En el período de doce meses terminado el 2027-09-30, el flujo de caja
-      libre acumulado —definido como flujo de caja operativo menos inversiones de
-      capital— será negativo y la deuda neta al cierre será al menos 5% superior a
-      la del 2026-09-30, usando definiciones consistentes.
-    unit: '% mínimo'
+    metric: FFO/deuda neta
+    prediction: En el ejercicio fiscal terminado en 2028, la ratio FFO/deuda neta
+      reportada por la empresa será de al menos el 10%.
+    unit: '%'
   priority: critical
   probability: 0.5
-  rationale: El contexto indica que el flujo de caja libre reportado es negativo y
-    que la deuda neta implícita en el historial de efectivo neto aumentó hasta el
-    período terminado el 2026-09-30. Si el gasto de capital continúa sin una generación
-    de caja suficiente, la financiación externa o el uso de caja tenderán a aumentar
-    el endeudamiento.
-  review_trigger: Dejar de creerla si los resultados correspondientes a los doce meses
-    terminados el 2027-09-30 muestran flujo de caja libre no negativo o deuda neta
-    inferior al umbral previsto.
+  rationale: La expansión de redes requiere financiación y el FCF negativo indicado
+    en el contexto aumenta la importancia de la deuda, la emisión de capital y la
+    generación de fondos operativos. La hipótesis se centra en una métrica observable
+    de capacidad de servicio de deuda, no en asumir que el crecimiento de ingresos
+    garantiza retornos adecuados.
+  review_trigger: Dejar de creerla cuando se publique el informe anual del ejercicio
+    fiscal terminado en 2028 si la ratio FFO/deuda neta es inferior al 10%, o antes
+    si la dirección o las agencias de calificación advierten de forma explícita un
+    deterioro estructural de la cobertura financiera.
   secondary_hypotheses:
   - H1-OPP-MB-NGG
-  statement: La inversión en redes mantendrá el flujo de caja libre negativo y elevará
-    la deuda neta implícita de National Grid durante los próximos doce meses, aumentando
-    la presión sobre la financiación.
+  statement: El crecimiento de la inversión y de los ingresos permitidos no provocará
+    un deterioro material de la cobertura financiera de National Grid.
   status: ACTIVE
   ticker: NGG
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El retorno total de NGG iguala o supera el del FTSE All-Share en el
-      período indicado.
+  - condition: El número medio diluido de acciones del ejercicio fiscal terminado
+      en 2028 supera en más de un 5% el del ejercicio fiscal terminado en 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: NGG supera al índice por más de 5 puntos porcentuales, incluso si el
-      flujo de caja libre sigue siendo negativo.
+  - condition: La comparación no puede ajustarse por desdoblamientos, consolidaciones
+      u otros cambios en la estructura del capital.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El retorno total de NGG iguala o supera el del FTSE All-Share en el período indicado.
-  - NGG supera al índice por más de 5 puntos porcentuales, incluso si el flujo de
-    caja libre sigue siendo negativo.
+  - El número medio diluido de acciones del ejercicio fiscal terminado en 2028 supera
+    en más de un 5% el del ejercicio fiscal terminado en 2026.
+  - La comparación no puede ajustarse por desdoblamientos, consolidaciones u otros
+    cambios en la estructura del capital.
   horizon: medio
   id: H3-OPP-MB-NGG
   opportunity_id: OPP-MB-NGG
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
-    expected: -5.0
+    deadline: '2028-06-30'
+    expected: 5.0
     met: null
-    metric: Diferencia entre el retorno total de NGG y el del FTSE All-Share
-    prediction: Entre el cierre del 2026-12-02 y el 2027-12-02, el retorno total de
-      NGG, incluidos dividendos, será al menos 5 puntos porcentuales inferior al retorno
-      total del FTSE All-Share, medidos ambos en libras esterlinas.
-    unit: puntos porcentuales o menos
+    metric: Aumento del número medio diluido de acciones
+    prediction: El número medio diluido de acciones ordinarias en circulación del
+      ejercicio fiscal terminado en 2028 será como máximo un 5% superior al del ejercicio
+      fiscal terminado en 2026.
+    unit: '% máximo frente al ejercicio fiscal terminado en 2026'
   priority: important
   probability: 0.5
-  rationale: El flujo de caja libre negativo y el aumento reciente de la deuda neta
-    implícita plantean riesgos de financiación, mientras que la información disponible
-    no permite confirmar retornos adecuados sobre la inversión. Si estos riesgos no
-    se despejan con datos verificables, pueden limitar la valoración relativa de la
-    acción; esta es una hipótesis sobre el mercado, no una afirmación de que actualmente
-    exista una infravaloración.
-  review_trigger: Dejar de creerla el 2027-12-02 si la diferencia de retorno total
-    de NGG frente al FTSE All-Share es igual o superior a cero puntos porcentuales.
+  rationale: Si el flujo de caja libre es negativo y la inversión continúa elevada,
+    la financiación puede requerir capital propio además de deuda y fondos operativos.
+    Limitar la dilución sería una señal observable de que la financiación de la expansión
+    no depende desproporcionadamente de nuevas acciones.
+  review_trigger: Dejar de creerla si una emisión de acciones anunciada eleva el número
+    de acciones diluidas por encima del umbral, o cuando el informe anual del ejercicio
+    fiscal terminado en 2028 confirme un aumento superior al 5%.
   secondary_hypotheses:
   - H1-OPP-MB-NGG
   - H2-OPP-MB-NGG
-  statement: La incertidumbre sobre la financiación de la inversión y los retornos
-    incrementales pesará sobre la rentabilidad bursátil de NGG frente al mercado durante
-    los próximos doce meses.
+  statement: El crecimiento de los activos regulados se conseguirá sin una dilución
+    significativa del accionista mediante nuevas emisiones de acciones.
+  status: ACTIVE
+  ticker: NGG
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La rentabilidad total de NGG menos la del índice MSCI ACWI Utilities
+      es inferior a 5 puntos porcentuales al 2028-06-30.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El resultado positivo depende exclusivamente de una variación cambiaria
+      y desaparece al calcular ambas rentabilidades en dólares estadounidenses.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La rentabilidad total de NGG menos la del índice MSCI ACWI Utilities es inferior
+    a 5 puntos porcentuales al 2028-06-30.
+  - El resultado positivo depende exclusivamente de una variación cambiaria y desaparece
+    al calcular ambas rentabilidades en dólares estadounidenses.
+  horizon: medio
+  id: H4-OPP-MB-NGG
+  opportunity_id: OPP-MB-NGG
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-06-30'
+    expected: 5.0
+    met: null
+    metric: Rentabilidad total de NGG menos rentabilidad total del índice MSCI ACWI
+      Utilities
+    prediction: Entre 2026-12-31 y 2028-06-30, la rentabilidad total de NGG, incluidos
+      dividendos y expresada en dólares estadounidenses, superará en al menos 5 puntos
+      porcentuales la del índice MSCI ACWI Utilities, con dividendos reinvertidos.
+    unit: puntos porcentuales
+  priority: important
+  probability: 0.5
+  rationale: La inversión en redes puede respaldar crecimiento de ingresos y activos,
+    pero el contexto no aporta una valoración fundamental ni evidencia de que el precio
+    incorpore adecuadamente el FCF negativo. La comparación relativa con un índice
+    sectorial permite contrastar la hipótesis sin depender de una estimación no disponible
+    de valor intrínseco.
+  review_trigger: Dejar de creerla si, al 2028-06-30, la rentabilidad total relativa
+    es inferior a 5 puntos porcentuales; antes de esa fecha, reconsiderarla si la
+    empresa recorta el dividendo o rebaja sustancialmente sus previsiones de inversión
+    o crecimiento regulado.
+  secondary_hypotheses:
+  - H1-OPP-MB-NGG
+  - H2-OPP-MB-NGG
+  statement: La rentabilidad total para el accionista de NGG superará a la del índice
+    global de utilities en los próximos 18 meses, reflejando que el mercado reconoce
+    la capacidad de crecimiento regulado sin una penalización desproporcionada por
+    sus necesidades de financiación.
   status: ACTIVE
   ticker: NGG
   version: 1

@@ -49,19 +49,20 @@ hypotheses:
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: Los ingresos netos de productos orales de 2027 crecen menos de 3% frente
-      a 2026.
+  - condition: Los envíos domésticos de productos combustibles caen menos de un 4%
+      interanual en 2027.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Los ingresos netos de productos orales de 2027 disminuyen frente a
-      2026.
+  - condition: Los envíos domésticos de productos combustibles aumentan interanualmente
+      en 2027.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Los ingresos netos de productos orales de 2027 crecen menos de 3% frente a 2026.
-  - Los ingresos netos de productos orales de 2027 disminuyen frente a 2026.
+  - Los envíos domésticos de productos combustibles caen menos de un 4% interanual
+    en 2027.
+  - Los envíos domésticos de productos combustibles aumentan interanualmente en 2027.
   horizon: medio
   id: H1-OPP-MB-MO
   opportunity_id: OPP-MB-MO
@@ -69,46 +70,44 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-02-28'
-    expected: 8.0
+    expected: -8.0
     met: null
-    metric: Crecimiento interanual de ingresos netos de productos orales en el ejercicio
-      fiscal 2027
-    prediction: En el ejercicio fiscal 2027, los ingresos netos reportados de productos
-      orales aumentarán al menos 8% frente al ejercicio fiscal 2026, usando la misma
-      definición de segmento y excluyendo impuestos especiales cuando así se presenten
-      en ambos periodos.
-    unit: '%'
+    metric: Variación interanual de envíos domésticos de productos combustibles en
+      2027
+    prediction: En el ejercicio 2027, los envíos domésticos de productos combustibles
+      de Altria caerán entre un 6% y un 10% frente a 2026, según los datos anuales
+      publicados por la compañía.
+    unit: porcentaje
   priority: critical
   probability: 0.5
-  rationale: La tesis plantea que el efectivo generado por los productos combustibles
-    financia el crecimiento de productos orales, pero la información disponible no
-    incluye ventas por producto ni evidencia de penetración. Un aumento verificable
-    de ingresos orales permitiría comprobar si el negocio está creciendo; por sí solo,
-    no demostraría que el crecimiento sea rentable.
-  review_trigger: Dejar de creerla si el informe anual de 2027 muestra crecimiento
-    interanual inferior a 3% o una caída de ingresos; revisar como máximo el 2028-02-28.
+  rationale: La reducción de la prevalencia de fumadores y del consumo por usuario
+    presiona los volúmenes. El poder de fijación de precios puede amortiguar, pero
+    no necesariamente revertir, esa tendencia.
+  review_trigger: Dejar de creerla si los resultados anuales de 2027 muestran una
+    caída de envíos inferior al 4% o un aumento interanual.
   secondary_hypotheses: []
-  statement: Los ingresos netos de los productos orales de Altria crecerán en el ejercicio
-    fiscal 2027, señal de que el negocio sin humo está ganando escala pese a la contracción
-    del consumo de combustibles.
+  statement: La caída estructural del consumo de cigarrillos reducirá los envíos domésticos
+    de productos combustibles de Altria durante 2027, aunque los aumentos de precios
+    compensarán parcialmente el efecto sobre los ingresos.
   status: ACTIVE
   ticker: MO
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El flujo de caja libre de 2027 es inferior a USD 7.500 millones.
+  - condition: La cobertura de intereses de 2027 es inferior a 3,5 veces.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El flujo de caja libre de 2027 cae más de 15% frente al TTM de USD
-      9.071 millones comunicado al 2026-09-30.
+  - condition: El EBIT de 2027 disminuye más de un 10% frente a 2026 y el gasto por
+      intereses no cae lo suficiente para mantener la cobertura por encima de 4,0
+      veces.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El flujo de caja libre de 2027 es inferior a USD 7.500 millones.
-  - El flujo de caja libre de 2027 cae más de 15% frente al TTM de USD 9.071 millones
-    comunicado al 2026-09-30.
+  - La cobertura de intereses de 2027 es inferior a 3,5 veces.
+  - El EBIT de 2027 disminuye más de un 10% frente a 2026 y el gasto por intereses
+    no cae lo suficiente para mantener la cobertura por encima de 4,0 veces.
   horizon: medio
   id: H2-OPP-MB-MO
   opportunity_id: OPP-MB-MO
@@ -116,48 +115,45 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-02-28'
-    expected: 8000.0
+    expected: 4.0
     met: null
-    metric: Flujo de caja libre del ejercicio fiscal 2027
-    prediction: El flujo de caja libre del ejercicio fiscal 2027 será de al menos
-      USD 8.000 millones, calculado como efectivo neto provisto por actividades operativas
-      menos compras de propiedad, planta y equipo, y usando la misma convención para
-      los periodos comparados.
-    unit: millones de USD
+    metric: Cobertura de intereses (EBIT / gasto por intereses)
+    prediction: En el ejercicio 2027, la cobertura de intereses, definida como EBIT
+      dividido por gasto por intereses, será de al menos 4,0 veces.
+    unit: veces o más
   priority: critical
   probability: 0.5
-  rationale: El flujo de caja libre TTM comunicado al 2026-09-30 fue de USD 9.071
-    millones y el margen bruto TTM fue de 72,43%, datos compatibles con una elevada
-    generación de caja, pero no prueban su persistencia. La hipótesis se centra en
-    el resultado financiero observable y no presupone que el efectivo se destine efectivamente
-    a productos orales.
-  review_trigger: Dejar de creerla si el informe anual de 2027 muestra flujo de caja
-    libre inferior a USD 7.500 millones o una caída superior a 15% frente a la referencia
-    TTM indicada; verificar a más tardar el 2028-02-28.
-  secondary_hypotheses: []
-  statement: Altria conservará una generación anual de flujo de caja libre suficientemente
-    alta para sostener la capacidad financiera del negocio, aunque la transición de
-    consumo limite el crecimiento de los productos combustibles.
+  rationale: Los márgenes elevados del negocio y la generación de caja pueden sostener
+    el beneficio operativo frente a los pagos de intereses. La hipótesis quedaría
+    comprometida si la caída de volúmenes supera la capacidad de trasladar precios
+    o si aumenta significativamente el coste de la deuda.
+  review_trigger: Dejar de creerla si los resultados anuales de 2027 reportan una
+    cobertura inferior a 3,5 veces o si un informe trimestral muestra dos trimestres
+    consecutivos por debajo de ese nivel.
+  secondary_hypotheses:
+  - H1-OPP-MB-MO
+  statement: Altria conservará cobertura suficiente de intereses en 2027, pese al
+    deterioro gradual del negocio de cigarrillos.
   status: ACTIVE
   ticker: MO
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad de flujo de caja libre calculada con los datos disponibles
-      al 2027-12-31 es inferior a 7%.
+  - condition: El precio de cierre de MO el 2027-12-31 supera 72,01 dólares, lo que
+      implica una caída inferior al 5% frente a 75,80 dólares.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La capitalización bursátil promedio de los últimos 30 días de negociación,
-      dividida por el flujo de caja libre TTM, supera 15 veces.
+  - condition: El precio de cierre de MO alcanza o supera 75,80 dólares durante al
+      menos 20 sesiones consecutivas antes de la fecha objetivo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad de flujo de caja libre calculada con los datos disponibles al
-    2027-12-31 es inferior a 7%.
-  - La capitalización bursátil promedio de los últimos 30 días de negociación, dividida
-    por el flujo de caja libre TTM, supera 15 veces.
+  - El precio de cierre de MO el 2027-12-31 supera 72,01 dólares, lo que implica una
+    caída inferior al 5% frente a 75,80 dólares.
+  - El precio de cierre de MO alcanza o supera 75,80 dólares durante al menos 20 sesiones
+    consecutivas antes de la fecha objetivo.
   horizon: medio
   id: H3-OPP-MB-MO
   opportunity_id: OPP-MB-MO
@@ -165,28 +161,29 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2027-12-31'
-    expected: 8.0
+    expected: 68.22
     met: null
-    metric: Rentabilidad de flujo de caja libre sobre capitalización bursátil
-    prediction: La rentabilidad de flujo de caja libre de MO será de al menos 8% al
-      2027-12-31, calculada como flujo de caja libre TTM dividido por la capitalización
-      bursátil promedio de los últimos 30 días de negociación hasta esa fecha.
-    unit: '%'
+    metric: Precio de cierre de MO
+    prediction: El precio de cierre de MO será igual o inferior a 68,22 dólares el
+      2027-12-31, equivalente a una caída de al menos un 10% respecto de 75,80 dólares,
+      sin incluir dividendos.
+    unit: USD o menos
   priority: important
   probability: 0.5
-  rationale: La información suministrada señala que la media de los objetivos de analistas
-    está por debajo de la cotización observada, pero no ofrece valores ni permite
-    juzgar si esa brecha está justificada. En vez de inferir un precio objetivo no
-    disponible, esta hipótesis mide una valoración observable mediante capitalización
-    bursátil y flujo de caja libre.
-  review_trigger: Dejar de creerla si, con cotización y acciones en circulación verificadas
-    al 2027-12-31 y el flujo de caja libre TTM más reciente publicado para esa fecha,
-    la rentabilidad resulta inferior a 7%.
+  rationale: Si los inversores revisan a la baja las expectativas de crecimiento o
+    exigen una mayor prima de riesgo por la exposición al declive del tabaco combustible,
+    la valoración puede comprimirse. El precio de partida de 75,80 dólares es el indicado
+    en el contexto de la tesis; la hipótesis no presupone un consenso de analistas
+    no especificado.
+  review_trigger: Dejar de creerla si el precio de cierre supera 75,80 dólares durante
+    20 sesiones consecutivas o si la compañía publica dos trimestres consecutivos
+    de crecimiento interanual de ingresos operativos, excluidos efectos extraordinarios.
   secondary_hypotheses:
+  - H1-OPP-MB-MO
   - H2-OPP-MB-MO
-  statement: La valoración de mercado de MO seguirá reflejando una rentabilidad de
-    flujo de caja libre elevada frente a su capitalización, consistente con una prima
-    de riesgo por la contracción estructural del negocio combustible.
+  statement: La cotización de MO corregirá a la baja durante los próximos doce meses,
+    porque el precio de 75,80 dólares deja poco margen de seguridad ante la contracción
+    de volúmenes y el riesgo financiero.
   status: ACTIVE
   ticker: MO
   version: 1

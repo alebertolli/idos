@@ -1,0 +1,32 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: RESEARCH_REQUIRED'
+- 'Market error: No se puede validar un error de valoración: hay cotización y objetivos
+  de analistas, pero faltan expectativas operativas comparables y un método de valoración
+  defendible.'
+- 'Thesis: Novartis presenta ingresos TTM de USD 57.364 millones y FCF TTM de USD
+  15.657 millones al 2026-09-30, con margen bruto reportado de 75.21%. El resumen
+  describe un negocio farmacéutico con productos co'
+generated_at: '2026-12-31T21:13:22.027930-03:00'
+id: ass-f9db0356
+recommendation: REVIEW
+risks:
+- evidencia: Current ratio 0.88 al 2026-09-30; no cruza el umbral configurado de 0.5.
+  fuente: https://stockanalysis.com/stocks/NVS/statistics/
+  riesgo: Liquidez corriente reportada por debajo de 1.0.
+- evidencia: La deuda total reportada pasó de 35,457 en FY 2025 a 48,310 al 2026-09-30;
+    la unidad de los valores históricos está indicada como source_reported_amount.
+  fuente: https://stockanalysis.com/stocks/nvs/financials/
+  riesgo: Deuda reportada creciente en la serie disponible.
+- evidencia: FCF reportado de 15,657 para TTM al 2026-09-30 frente a 17,596 para FY
+    2025; los períodos no son directamente equivalentes.
+  fuente: https://stockanalysis.com/stocks/nvs/financials/
+  riesgo: El FCF TTM reportado es inferior al FCF FY 2025.
+- evidencia: El campo interest_coverage_ratio indica 0 al 2026-09-30, pero el paquete
+    no aporta gasto por intereses que permita recalcularlo.
+  fuente: https://stockanalysis.com/stocks/NVS/statistics/
+  riesgo: Cobertura de intereses reportada como 0, dato que requiere verificación.
+score: 68.03
+status: COMPLETED
+version: '3.0'

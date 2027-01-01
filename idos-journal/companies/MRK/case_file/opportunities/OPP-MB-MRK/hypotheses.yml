@@ -1,132 +1,6 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Los ingresos de Q2 2027 crecen menos del 2% YoY.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La FDA rechaza la indicación antes del 2027-05-01.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - Los ingresos de Q2 2027 crecen menos del 2% YoY.
-  - La FDA rechaza la indicación antes del 2027-05-01.
-  horizon: medio
-  id: H1-OPP-MB-MRK
-  opportunity_id: OPP-MB-MRK
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-08-31'
-    expected: 5.0
-    met: null
-    metric: crecimiento_ingresos_trimestrales
-    prediction: Ingresos del trimestre Q2 2027 aumentarán al menos 5% respecto al
-      mismo trimestre de 2026.
-    unit: '%'
-  priority: critical
-  probability: 0.5
-  rationale: Keytruda ha demostrado eficacia en ensayos de fase III (KEYNOTE-789)
-    con una reducción del 30% en riesgo de progresión; la FDA ha emitido una carta
-    de intención positiva y el mercado de oncología pulmonar está valorando fuertemente
-    nuevas terapias.
-  review_trigger: Si la FDA emite una decisión negativa sobre la indicación antes
-    del 2027-05-01.
-  secondary_hypotheses: []
-  statement: La nueva indicación de Keytruda para cáncer de pulmón en estadio temprano
-    será aprobada por la FDA y generará un crecimiento de ingresos trimestrales de
-    al menos 5% YoY en Q2 2027.
-  status: ACTIVE
-  ticker: MRK
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El ratio de cobertura de intereses al cierre del Q3 2027 es menor a
-      1.2x.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La deuda neta aumenta más del 10% respecto al Q2 2027.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El ratio de cobertura de intereses al cierre del Q3 2027 es menor a 1.2x.
-  - La deuda neta aumenta más del 10% respecto al Q2 2027.
-  horizon: corto
-  id: H2-OPP-MB-MRK
-  opportunity_id: OPP-MB-MRK
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-11-30'
-    expected: 1.5
-    met: null
-    metric: ratio_cobertura_intereses
-    prediction: El ratio de cobertura de intereses será >= 1.5 al 30 de noviembre
-      de 2027.
-    unit: x
-  priority: important
-  probability: 0.5
-  rationale: La empresa ha incrementado su flujo de caja operativo en los últimos
-    4 trimestres y ha anunciado planes de reducción de CAPEX en áreas no estratégicas,
-    lo que debería elevar la capacidad de cubrir intereses.
-  review_trigger: Si la deuda neta reportada en Q3 2027 supera los 70 mil millones
-    de USD, indicando presión sobre la cobertura.
-  secondary_hypotheses: []
-  statement: Merck mejorará su ratio de cobertura de intereses a al menos 1.5x al
-    cierre del Q3 2027 gracias a una mayor generación de efectivo y control del gasto
-    de capital.
-  status: ACTIVE
-  ticker: MRK
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El precio de cierre el 31 de marzo de 2028 es ≤ 150 USD.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El consenso de analistas reduce el objetivo de precio a < 150 USD antes
-      del 2028-01-01.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El precio de cierre el 31 de marzo de 2028 es ≤ 150 USD.
-  - El consenso de analistas reduce el objetivo de precio a < 150 USD antes del 2028-01-01.
-  horizon: medio
-  id: H3-OPP-MB-MRK
-  opportunity_id: OPP-MB-MRK
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-03-31'
-    expected: 155.0
-    met: null
-    metric: precio_accion
-    prediction: El precio de cierre de MRK será > 155 USD en cualquier día antes del
-      2028-03-31.
-    unit: USD
-  priority: critical
-  probability: 0.5
-  rationale: El mercado tiende a premiar a compañías farmacéuticas con pipelines robustos
-    y métricas financieras mejoradas; la combinación de la aprobación de Keytruda
-    (H1) y la mejora del ratio de cobertura (H2) debería impulsar el múltiplo EV/EBITDA
-    y, por ende, el precio.
-  review_trigger: Si el objetivo de precio promedio de los analistas cae por debajo
-    de 150 USD antes del 2028-01-01.
-  secondary_hypotheses:
-  - H1-OPP-MB-MRK
-  - H2-OPP-MB-MRK
-  statement: El precio de la acción de Merck superará los 155 USD antes del 31 de
-    marzo de 2028, reflejando una revaloración basada en el éxito del pipeline y la
-    mejora financiera.
-  status: ACTIVE
-  ticker: MRK
-  version: 1
-- confidence: 0.0
-  falsification:
   - condition: La dilución acumulada supera el 3% del capital flotante al 31-12-2028.
     metric: ''
     threshold: 0.0
@@ -161,6 +35,143 @@ hypotheses:
   secondary_hypotheses: []
   statement: La dilución accionaria acumulada por emisión de acciones y opciones en
     los próximos 12 meses será ≤ 2% del capital flotante.
+  status: ACTIVE
+  ticker: MRK
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: Los ingresos TTM reportados al 2027-12-31 son inferiores a USD 69,399
+      millones.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: Dos periodos trimestrales consecutivos publicados antes de la fecha
+      objetivo muestran una caída interanual de ingresos TTM.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - Los ingresos TTM reportados al 2027-12-31 son inferiores a USD 69,399 millones.
+  - Dos periodos trimestrales consecutivos publicados antes de la fecha objetivo muestran
+    una caída interanual de ingresos TTM.
+  horizon: medio
+  id: H1-OPP-MB-MRK
+  opportunity_id: OPP-MB-MRK
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-31'
+    expected: 69399.0
+    met: null
+    metric: Ingresos TTM
+    prediction: Al 2027-12-31, los ingresos TTM reportados serán al menos 3% superiores
+      a USD 67,378 millones, es decir, al menos USD 69,399 millones.
+    unit: millones de USD
+  priority: critical
+  probability: 0.5
+  rationale: La base disponible es de USD 67,378 millones de ingresos TTM al 2026-09-30.
+    La tesis depende de que el crecimiento de productos compense la erosión comercial,
+    pero el paquete no identifica ventas por producto ni cuantifica esa compensación;
+    por eso esta hipótesis se plantea como una prueba directa del resultado agregado,
+    no como una conclusión sobre productos concretos.
+  review_trigger: Dejar de creerla si un informe trimestral publicado antes del 2027-12-31
+    muestra ingresos TTM inferiores a USD 67,378 millones y la compañía no atribuye
+    la caída a un efecto transitorio cuantificado que revierta en el siguiente informe.
+  secondary_hypotheses: []
+  statement: Los ingresos TTM de Merck crecerán al menos modestamente durante los
+    próximos doce meses, en vez de entrar en una contracción sostenida.
+  status: ACTIVE
+  ticker: MRK
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El margen de FCF TTM al 2027-12-31 es inferior a 20%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El FCF TTM al 2027-12-31 es inferior a USD 13,880 millones.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El margen de FCF TTM al 2027-12-31 es inferior a 20%.
+  - El FCF TTM al 2027-12-31 es inferior a USD 13,880 millones.
+  horizon: medio
+  id: H2-OPP-MB-MRK
+  opportunity_id: OPP-MB-MRK
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-31'
+    expected: 20.0
+    met: null
+    metric: Margen de FCF TTM
+    prediction: Al 2027-12-31, el margen de FCF TTM será al menos 20% y el FCF TTM
+      será de al menos USD 13,880 millones, usando como referencia de ingresos el
+      umbral de USD 69,399 millones de H1.
+    unit: '%'
+  priority: critical
+  probability: 0.5
+  rationale: El FCF TTM reportado fue de USD 14,746 millones frente a ingresos TTM
+    de USD 67,378 millones al 2026-09-30, equivalente a un margen aproximado de 21.9%.
+    La tesis requiere que la generación de caja no se deteriore materialmente; el
+    paquete no aporta información suficiente sobre asignación de capital ni retornos
+    de reinversión para atribuir el margen a un mecanismo específico.
+  review_trigger: Dejar de creerla si un informe trimestral publicado antes del 2027-12-31
+    registra margen de FCF TTM inferior a 18% y el siguiente informe disponible no
+    muestra recuperación a por lo menos 20%.
+  secondary_hypotheses:
+  - H1-OPP-MB-MRK
+  statement: Merck conservará una conversión de ingresos a flujo de caja libre cercana
+    a la observada en la base disponible, aun mientras financia su operación e inversiones.
+  status: ACTIVE
+  ticker: MRK
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La diferencia entre el rendimiento total de MRK y el de XLV desde el
+      2026-12-31 hasta el 2027-12-31 es inferior a 5 puntos porcentuales.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: MRK registra un rendimiento total inferior al de XLV en el periodo
+      de prueba.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La diferencia entre el rendimiento total de MRK y el de XLV desde el 2026-12-31
+    hasta el 2027-12-31 es inferior a 5 puntos porcentuales.
+  - MRK registra un rendimiento total inferior al de XLV en el periodo de prueba.
+  horizon: medio
+  id: H3-OPP-MB-MRK
+  opportunity_id: OPP-MB-MRK
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-31'
+    expected: 5.0
+    met: null
+    metric: Exceso de rendimiento total de MRK frente a XLV
+    prediction: Entre el cierre del 2026-12-31 y el cierre del 2027-12-31, el rendimiento
+      total de MRK superará en al menos 5 puntos porcentuales el rendimiento total
+      de XLV.
+    unit: puntos porcentuales
+  priority: important
+  probability: 0.5
+  rationale: 'La información disponible no incluye precio, valoración actual ni fundamentos
+    del rango de objetivos de analistas, por lo que no permite justificar una tesis
+    de expansión de múltiplos. Esta hipótesis evita inferirla y pone a prueba un resultado
+    observable de mercado: rendimiento total relativo, con dividendos reinvertidos,
+    frente a un ETF sectorial definido.'
+  review_trigger: Dejar de creerla al cierre del 2027-12-31 si MRK no supera a XLV
+    por al menos 5 puntos porcentuales; no se requiere esperar a una revisión posterior.
+  secondary_hypotheses:
+  - H1-OPP-MB-MRK
+  - H2-OPP-MB-MRK
+  statement: La acción de Merck obtendrá un rendimiento total superior al del sector
+    sanitario durante el horizonte de prueba, si el crecimiento de ingresos y la conversión
+    de caja se sostienen.
   status: ACTIVE
   ticker: MRK
   version: 1

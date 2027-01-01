@@ -1,0 +1,30 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación fundamental requerida'
+- 'Market error: No se puede validar un error de valoración con los datos suministrados;
+  los objetivos de analistas son referencias observadas, no una valoración intrínseca.'
+- 'Thesis: Newmont es un productor de oro con exposición adicional a otros metales
+  y activos en varias geografías. La evidencia financiera muestra expansión reciente
+  de ventas, margen bruto y FCF TTM, pero el hi'
+generated_at: '2026-12-31T21:08:00.693396-03:00'
+id: ass-6fd060de
+recommendation: REVIEW
+risks:
+- detalle: El FCF reportado pasa de 97 en FY 2023 a 7,299 en FY 2025 y 10,074 TTM
+    al 2026-09-30; las unidades de los importes históricos son las reportadas por
+    el proveedor y no se especifica moneda en esas filas.
+  fuente: https://stockanalysis.com/stocks/nem/financials/
+  riesgo: Sostenibilidad de resultados
+- detalle: La descripción del negocio enumera operaciones o activos en múltiples países,
+    pero el paquete no cuantifica exposición por jurisdicción, permisos, costos ni
+    concentración.
+  fuente: Resumen financiero de contexto, sin URL suministrada.
+  riesgo: Exposición operativa y geográfica
+- detalle: No se suministran datos de costos unitarios, reservas, ley del mineral,
+    productividad, inversión de mantenimiento ni comparables competitivos.
+  fuente: No disponible en el paquete.
+  riesgo: Erosión de ventaja competitiva no evaluable
+score: 62
+status: COMPLETED
+version: '3.0'

@@ -1,123 +1,126 @@
 ## 1. Visión General de la Compañía
 
-Newmont Corporation ([[NEM]]) es un productor y explorador global de metales, con el oro como producto principal y exposición adicional a cobre, plata, plomo y zinc. Su cadena de valor comprende exploración y evaluación de depósitos, obtención de permisos y desarrollo de minas, extracción y procesamiento de mineral para recuperar metales.
+Newmont Corporation ([[NEM]]) es un productor minero integrado que explora, desarrolla y opera yacimientos, principalmente de oro y también de otros metales, entre ellos cobre y plata. Su cadena de valor comprende exploración y evaluación geológica, adquisición y desarrollo de proyectos, extracción, procesamiento y comercialización de metales.
 
-La compañía tiene activos en varios países. La información disponible no detalla la contribución de cada operación o jurisdicción a la producción, los ingresos o el flujo de caja. Sus clientes incluyen refinadores y comerciantes de metales, además de fabricantes y usuarios industriales.
+Sus clientes y contrapartes incluyen refinadores, fundiciones y comerciantes de metales. La información disponible describe una cartera de operaciones o activos en varias geografías, pero no proporciona una lista actualizada de minas ni cuantifica la exposición por país.
 
-Newmont opera en una industria intensiva en capital y cíclica, cuyos resultados dependen tanto de los precios globales de los metales como de la ejecución y los costos de sus operaciones.
+Newmont compite en la minería de metales preciosos y comparte factores de riesgo sectoriales con [[AEM]], [[B]], [[CDE]] y [[HL]]. La exposición a cobre también la vincula, en distintos grados, con compañías como [[FCX]], [[SCCO]] y [[BHP]]. Estas relaciones reflejan exposición sectorial; no implican que sus negocios o perfiles sean directamente comparables.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-**Drivers de ingresos y resultados**
+### Drivers de ingresos y rentabilidad
 
-- Precios realizados del oro y de otros metales.
-- Volumen producido y vendido.
-- Ley del mineral y tasas de recuperación en las operaciones.
-- Costos de extracción, procesamiento y transporte.
-- Aportes y costos asociados a cambios en la cartera de activos.
+Los resultados dependen principalmente de los precios de los metales vendidos, los volúmenes de producción, los costos de extracción y procesamiento y la continuidad operativa de las minas. También pueden influir la composición de la producción, las adquisiciones y los cambios en el perímetro de activos. La información disponible no desglosa cuánto contribuye cada factor al crecimiento reciente de ventas o flujo de caja.
 
-La información disponible no permite separar el efecto de precios, volúmenes, cambios de cartera o adquisiciones en la evolución reciente de ingresos y flujo de caja.
+### Ventajas y límites competitivos
 
-**Moat y competencia**
+Una evaluación suministrada caracteriza la posición competitiva de Newmont como líder y su moat como estrecho. Entre las ventajas potenciales menciona escala, diversificación de activos, experiencia operativa y acceso a proyectos. Son ventajas plausibles para un productor integrado, pero la evidencia proporcionada no incluye comparaciones detalladas con competidores que permitan medirlas.
 
-El análisis disponible caracteriza el moat como **estrecho**. Entre las posibles ventajas se señalan activos minerales de larga vida, permisos, infraestructura, experiencia operativa y escala. Son ventajas potenciales, no evidencia de una ventaja durable cuantificada por operación.
-
-La industria depende de descubrimientos, permisos, desarrollo de proyectos y disponibilidad de capital; además, está expuesta a precios globales de metales. En el mismo sector se encuentran [[AEM]], [[B]], [[CDE]], [[HL]] y [[SCCO]]. La lista relacionada también incluye compañías de metales y materiales con perfiles distintos, como [[BHP]], [[FCX]] y [[NUE]].
+La industria es intensiva en capital y cíclica. Los largos plazos de desarrollo y permisos pueden restringir la oferta, mientras que los precios de los metales y los costos pueden cambiar con rapidez. Estas dinámicas afectan también a productores como [[AEM]], [[B]] y [[FCX]].
 
 ## 3. Perfil Financiero
 
-Las métricas siguientes se reproducen de los datos de investigación disponibles. No todas incluyen definición, período comparable o metodología; deben validarse antes de utilizarlas en una valoración.
+Las métricas siguientes proceden de los inputs suministrados. Los importes reportados por StockAnalysis no tienen unidades especificadas en el material de investigación; por ello, se presentan tal como fueron recibidos y no se asume una escala.
 
-| Métrica | Valor informado | Período / fecha | Fuente y limitación |
+| Métrica | Valor o tendencia reportada | Fecha / período | Observación |
 |---|---:|---|---|
-| Ingresos TTM | 26.606 | TTM terminado el 2026-09-30 | StockAnalysis; unidades según el reporte de la fuente. |
-| Flujo de caja libre (FCF) TTM | 10.074 | TTM terminado el 2026-09-30 | StockAnalysis; definición y unidades deben verificarse. |
-| Margen bruto TTM | 68,04% | TTM terminado el 2026-09-30 | StockAnalysis. |
-| Current ratio | 2,45 | 2026-09-30 | [StockAnalysis, estadísticas de NEM](https://stockanalysis.com/stocks/NEM/statistics/); no cruza el umbral de alerta indicado de menos de 0,5. |
-| Crecimiento de ingresos | 23,73% | Período no especificado | Valor reproducido por AOIF; período y cálculo no especificados. |
-| Margen operativo | 55,56% | Período no especificado | Valor reproducido por AOIF; definición y período no especificados. |
-| ROIC | 28,89% | Período no especificado | Valor reproducido por AOIF; definición y período no especificados. |
-| PER | 12,35 | Período y fecha de referencia no especificados | Valor reproducido por AOIF; requiere validación. |
-| EV/EBITDA | 6,03 | Período y fecha de referencia no especificados | Valor reproducido por AOIF; requiere validación. |
-| FCF yield | 0 | Período y metodología no especificados | Valor reproducido por AOIF; no se proporciona cálculo verificable. |
+| Ingresos | 26,606 | TTM al 2026-09-30 | Unidad no especificada en el input. |
+| Margen bruto | 68.04% | TTM al 2026-09-30 | Frente a 30.31% en FY 2023; los períodos no son estrictamente comparables. |
+| FCF | 10,074 | TTM al 2026-09-30 | Positivo según la serie suministrada; unidad no especificada. |
+| FCF | 7,299 | FY 2025 | Unidad no especificada. |
+| FCF | 97 | FY 2023 | Unidad no especificada. |
+| Crecimiento de FCF | 64.55% | TTM al 2026-09-30 | Porcentaje reportado por el proveedor; no se especifica aquí el período comparativo usado. |
+| Current ratio | 2.45x | Al 2026-09-30 | Por encima del umbral de 0.5 indicado en el análisis. |
+| Precio de la acción | USD 109.26 | 2026-10-26 | Dato consignado en el resumen financiero suministrado. |
+| Rendimiento del precio | +38.95% en 12 meses | Hasta 2026-10-26 | El mismo resumen reporta un drawdown de 19.15% y volatilidad elevada, sin mayor detalle metodológico. |
+| Crecimiento de ingresos a 3 años | No disponible | Al 2026-09-30 | La serie combina TTM y FY y no permite un cálculo comparable. |
+| Dilución interanual | No evaluable | Sin fecha comparable | Falta una serie de acciones diluidas o en circulación. |
 
-El paquete describe la tendencia financiera como «mejorando», pero esa conclusión no basta para establecer crecimiento orgánico ni para explicar los factores que impulsaron los resultados. No se proporcionan cifras comparables de flujo de caja operativo y capex para verificar la conversión a FCF. Tampoco se aporta un recuento comparable de acciones para evaluar dilución interanual.
+**Fuentes:** [StockAnalysis — Financials](https://stockanalysis.com/stocks/nem/financials/) y [StockAnalysis — Statistics](https://stockanalysis.com/stocks/NEM/statistics/). Los datos y las fechas se reproducen según el material suministrado; no se realizó una verificación independiente.
 
-No se puede calcular de manera fiable un CAGR de ingresos a tres años ni un crecimiento comparable del FCF con los datos disponibles: faltan inputs referenciados y los períodos TTM y fiscal no son directamente comparables.
+Otra evaluación suministrada informa crecimiento de ingresos de 23.73%, margen operativo de 55.56% y ROIC de 28.89%, pero no incluye fechas, definiciones ni períodos comparables. Por tanto, estas cifras son referencias pendientes de validación y no deben combinarse directamente con las métricas TTM anteriores.
+
+Tampoco se aportan datos suficientes para evaluar deuda, vencimientos, capex de sostenimiento, costo por unidad producida o conversión de flujo operativo a FCF. La variación reportada del FCF —de 97 en FY 2023 a 7,299 en FY 2025 y 10,074 TTM— hace especialmente importante aclarar períodos, perímetro y unidades antes de interpretar la tendencia como estructural.
 
 ## 4. Management y Gobierno Corporativo
 
-La evaluación disponible es provisional y califica la calidad de management como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **débil**. No se aportan datos específicos sobre desempeño del equipo directivo, compensación, participación accionaria de insiders o decisiones de capital que permitan corroborar esas calificaciones.
+La evaluación disponible califica provisionalmente la calidad del management como buena, la asignación de capital como neutral y el alineamiento de insiders como moderado. Son valoraciones cualitativas: el material no incluye evidencia detallada sobre desempeño histórico, remuneración, propiedad accionaria ni decisiones de asignación de capital que permita confirmarlas.
 
-La información recibida tampoco detalla la composición del board, la independencia de sus miembros ni sus comités. Por ello, no es posible emitir una evaluación fundada sobre la supervisión del consejo o la estructura de incentivos.
+No se proporcionan composición del board, independencia de sus miembros, estructura de comités, métricas de incentivos ni transacciones de insiders. Por ello, no es posible emitir una valoración independiente del gobierno corporativo con estos inputs.
 
 ## 5. Tesis de Inversión
 
-**Caso alcista — hipótesis, no conclusión demostrada**
+### Caso alcista
 
-- Newmont combina exposición principal al oro con otros metales y activos en varios países. Esa amplitud podría diversificar parcialmente la cartera, aunque faltan datos para medir la contribución y correlación de cada activo.
-- StockAnalysis reporta ingresos TTM de 26.606, FCF TTM de 10.074 y margen bruto TTM de 68,04% al 2026-09-30. Si las cifras son comparables y se sostienen, constituyen un soporte financiero potencial para la tesis.
-- Los activos minerales, los permisos, la infraestructura y la experiencia operativa podrían ofrecer ventajas competitivas. El análisis disponible las califica como un moat estrecho, sin cuantificar su duración o valor por mina.
-- La cotización subió 38,95% en los 12 meses terminados el 2026-10-26, según el paquete de investigación. Ese dato describe el comportamiento pasado; no demuestra por sí solo que exista infravaloración o potencial futuro.
+- **Exposición a oro y otros metales:** Newmont opera un negocio minero integrado con exposición principal al oro y exposición adicional a metales como cobre y plata. Esta combinación puede diversificar parcialmente las fuentes de ingresos, aunque el grado de diversificación no está cuantificado.
+- **Mejora reciente de márgenes y caja:** StockAnalysis reporta un margen bruto TTM de 68.04% y FCF TTM positivo de 10,074 al 2026-09-30. Si los resultados comparables posteriores confirman estos niveles, podrían respaldar una mejora operativa y una mayor capacidad de generación de caja. [Fuente](https://stockanalysis.com/stocks/nem/financials/)
+- **Escala y cartera de activos:** La evaluación suministrada identifica escala, experiencia operativa y diversificación de activos como ventajas potenciales. La evaluación también clasifica a la compañía como líder, aunque no aporta comparaciones cuantitativas con pares.
+- **Posible confirmación mediante resultados futuros:** La publicación de períodos financieros comparables permitiría determinar si la mejora del FCF y de los márgenes se mantiene. El material no especifica fechas de próximos resultados ni una guía futura.
 
-**Límites de la tesis**
-
-No se ha establecido qué proporción de la mejora financiera procede de precios, volúmenes, cartera o adquisiciones. Tampoco hay suficiente detalle de producción, costos unitarios, reservas, capital requerido y retornos por operación para inferir el crecimiento sostenible o el valor económico de los activos.
+Esta tesis es condicional: la mejora reciente es favorable, pero la variación histórica del FCF y la falta de datos comparables impiden concluir que sea estructural.
 
 ## 6. Riesgos y Contra-Tesis
 
-- **Precios de los metales:** una caída del oro o de otros metales puede reducir ingresos, márgenes y valor económico de los activos. El análisis asigna a este riesgo impacto alto y probabilidad media.
-- **Ejecución operativa:** interrupciones, accidentes, menor ley del mineral, recuperaciones inferiores a las esperadas o costos crecientes podrían deteriorar los resultados. Impacto alto y probabilidad media según la evaluación disponible.
-- **Jurisdicciones y permisos:** la presencia de activos en varios países expone a riesgos operativos y jurisdiccionales. No se aportan datos sobre incidentes, permisos o costos por operación.
-- **Intensidad de capital:** la exploración, el desarrollo y el mantenimiento de minas requieren inversión. No hay desglose de capex de sostenimiento, proyectos o necesidades futuras de capital.
-- **Sostenibilidad del FCF:** los datos TTM informados no permiten verificar por sí solos la conversión de caja, la recurrencia de los flujos o su sensibilidad a precios y costos.
-- **Valoración no validada:** el consenso de analistas no equivale a una estimación intrínseca independiente; no se ha confirmado un error de valoración.
-- **Información financiera de comparabilidad limitada:** varias métricas de AOIF no tienen período, definición o inputs especificados; usarlas sin validación puede producir conclusiones engañosas.
+### Caso bajista y riesgos principales
 
-**Falsadores de la tesis**
+- **Ciclo de precios de metales:** Una caída del oro u otros metales, o una mayor volatilidad, podría reducir ingresos y márgenes. La evaluación suministrada califica este riesgo macroeconómico como de impacto alto y probabilidad alta.
+- **Inflación de costos:** Energía, mano de obra, reactivos, transporte y capital de sostenimiento pueden presionar la rentabilidad. El input clasifica el riesgo de costos como de impacto alto y probabilidad media.
+- **Sostenibilidad del flujo de caja y los márgenes:** El FCF reportado varía marcadamente entre FY 2023, FY 2025 y TTM al 2026-09-30. Sin una conciliación de períodos, unidades, precios, volúmenes y cambios de perímetro, la mejora reciente podría no ser recurrente. [Fuente](https://stockanalysis.com/stocks/nem/financials/)
+- **Exposición operativa y geográfica:** La compañía mantiene activos en varias geografías, pero la evidencia suministrada no cuantifica su distribución ni los riesgos específicos por país.
+- **Intensidad de capital:** La minería exige inversión continua y está expuesta a necesidades de desarrollo, mantenimiento y permisos. No se proporcionan datos de capex ni de reservas o vida de minas para valorar la carga futura de reinversión.
+- **Información financiera incompleta:** La ausencia de datos comparables sobre costos, reservas, producción, deuda, reinversión y conversión de caja limita la evaluación de la calidad económica del negocio.
+- **Riesgo de valoración:** No se puede validar una infravaloración con la información disponible. Los objetivos de analistas son referencias de consenso, no una estimación independiente de valor intrínseco.
 
-1. Resultados posteriores al TTM terminado el 2026-09-30 muestran deterioro sostenido de ingresos, margen bruto o FCF.
-2. No se puede vincular la mejora financiera con evidencia operativa verificable de producción, costos o desempeño de activos.
-3. Los datos por operación muestran que costos, capital requerido o desempeño de producción reducen de forma material la rentabilidad atribuible a los precios de los metales.
+### Falsadores de la tesis
+
+1. Resultados financieros comparables posteriores muestran que el FCF TTM positivo al 2026-09-30 no se mantiene.
+2. El margen bruto revierte materialmente en períodos comparables.
+3. La investigación de costos, capex y reservas revela que la generación de caja depende de precios favorables o de niveles de reinversión insostenibles.
 
 ## 7. Catalizadores y Timeline
 
-| Evento | Fecha esperada | Impacto potencial | Estado de la evidencia |
+| Evento o catalizador | Fecha esperada | Impacto potencial | Estado de la evidencia |
 |---|---|---|---|
-| Próximos resultados financieros posteriores al 2026-09-30 | No especificada en la información disponible | Permitirían comprobar si continúan los ingresos, el margen bruto y el FCF TTM informados. | Catalizador identificado; no se proporciona fecha de publicación. |
-| Ejecución de la cartera de activos | Sin hitos fechados disponibles | Producción, costos, permisos, desarrollo de proyectos y desempeño operativo podrían confirmar o debilitar la tesis. | No hay calendario ni métricas por proyecto en el paquete. |
+| Próximos resultados financieros comparables | No indicada | Alto para validar la persistencia del FCF y los márgenes TTM reportados al 2026-09-30. | El material no proporciona una fecha de publicación ni guía futura. |
+| Evolución de ingresos y márgenes | No indicada | Podría confirmar o debilitar la hipótesis de mejora operativa. | Se dispone de ingresos TTM de 26,606 y margen bruto TTM de 68.04% al 2026-09-30, sin pronóstico posterior. [Fuente](https://stockanalysis.com/stocks/nem/financials/) |
+| Consenso de precio objetivo | Referencia consignada al 2026-10-26 | El resumen informa un objetivo medio de USD 131.99, sin fuente enlazada ni metodología disponible en el input. | Referencia de mercado; no constituye valoración intrínseca ni catalizador corporativo identificado. |
+| Escenarios de precio objetivo de analistas | Horizonte al 2027-12-31; escenarios fechados al 2026-12-31 | El escenario bear utiliza USD 70 y el bull USD 165 como extremos observados del rango de analistas. | Son anclas de consenso, no estimaciones propias de valor intrínseco. |
 
-No se incluyen eventos corporativos, hitos de proyectos o fechas de permisos específicos; no corresponde inferirlos.
+No se identifican eventos corporativos futuros con fecha concreta en la evidencia suministrada.
 
 ## 8. Marco de Valoración
 
-Para un productor minero, el análisis debería combinar métricas de mercado con una evaluación de los activos y de los flujos de caja a lo largo del ciclo. Los datos disponibles no bastan para construir una valoración intrínseca responsable.
+La información disponible no permite estimar un valor intrínseco robusto. La minería requiere modelar explícitamente precios de metales, volúmenes, costos, reservas, vida de mina, capex de sostenimiento, obligaciones financieras y cambios de perímetro; varios de estos datos no están disponibles en los inputs.
 
-**Referencias disponibles**
+### Referencias de valoración suministradas
 
-- El consenso de precio objetivo reportado al 2026-12-02 es de **USD 133,39**, con un rango de **USD 70–165**, según StockAnalysis y Yahoo Finance.
-- El análisis de escenarios también usa **USD 70** como ancla bajista y **USD 165** como ancla alcista, con horizonte al **2027-12-02**. Son extremos del consenso de analistas, no valores intrínsecos independientes.
-- AOIF informa PER de **12,35** y EV/EBITDA de **6,03**, pero no especifica período ni metodología. No deben tratarse como múltiplos comparables hasta validar sus inputs.
-- AOIF indica que el margen de seguridad es «insuficiente» y que el valor intrínseco no es estimable responsablemente con la información disponible.
+| Referencia | Dato | Limitación |
+|---|---:|---|
+| PER | 12.33x | Sin fecha de cotización, definición de beneficio ni fuente detallada en el material. |
+| EV/EBITDA | 6.0x | Sin período comparable ni conciliación de deuda y EBITDA. |
+| FCF yield | 0% | No se proporciona metodología ni fecha; debe validarse frente al FCF reportado como positivo. |
+| Objetivo medio de analistas | USD 131.99 | Referencia de consenso consignada al 2026-10-26; no es valor intrínseco. |
+| Escenario bear de consenso | USD 70 | Extremo bajo observado; no es una valoración propia. |
+| Escenario bull de consenso | USD 165 | Extremo alto observado; no es una valoración propia. |
 
-**Metodología y supuestos por investigar**
+La evaluación suministrada considera insuficiente el margen de seguridad y señala que el valor intrínseco no es determinable con la información disponible.
 
-Una valoración de flujos de caja o por activos requeriría, como mínimo, producción y reservas por operación, perfiles de ley y recuperación, costos unitarios, capex de sostenimiento y crecimiento, impuestos, vida de mina, precios realizados y supuestos de cierre. Para una sensibilidad también se necesitan escenarios coherentes de precios de metales, costos y producción.
-
-La información disponible no permite calcular esa sensibilidad ni derivar un precio objetivo propio. La variación de 41,49% en la volatilidad de 90 días reportada por el paquete es un dato de mercado, no una medida de valor intrínseco.
+Para una valoración propia, el marco más pertinente sería un modelo de flujo de caja por operación o activo, con escenarios explícitos de precios de metales, producción, costos y reinversión, complementado por múltiplos de comparables como [[AEM]], [[B]] y otros productores pertinentes. La sensibilidad debería mostrar cómo cambian el valor y la generación de caja ante variaciones de precios del oro y otros metales, costos operativos, capex, volúmenes y vida de mina. No hay datos suficientes en estos inputs para cuantificar esos escenarios.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Qué parte del crecimiento de ingresos y FCF se explica por precios realizados, volumen, cambios de cartera o adquisiciones?
-2. ¿Cuáles son la producción, la ley del mineral, la recuperación y los costos unitarios por operación?
-3. ¿Qué reservas, vida de mina, necesidades de capital y retornos económicos tiene cada activo?
-4. ¿Cómo se distribuyen ingresos, producción y FCF por metal, activo y jurisdicción?
-5. ¿Qué partidas de flujo de caja operativo y capex explican el FCF TTM informado por StockAnalysis?
-6. ¿Son comparables y correctos los períodos y definiciones de crecimiento de ingresos, margen operativo, ROIC, PER, EV/EBITDA y FCF yield reportados por AOIF?
-7. ¿Cuál es el recuento comparable de acciones diluidas y ha habido dilución significativa?
-8. ¿Qué datos de compensación, propiedad accionaria de insiders, desempeño directivo y composición del board respaldan la evaluación de gobierno corporativo?
-9. ¿Qué resultados, hitos operativos o eventos de cartera tienen fechas confirmadas después del 2026-09-30?
-10. ¿Qué supuestos de precio de metales, costos, producción y vida de mina justifican los extremos del consenso de USD 70–165?
+1. ¿Qué parte del crecimiento de ventas y FCF corresponde a precios, volumen, adquisiciones o cambios de perímetro?
+2. ¿Cuáles son la producción y los costos por metal, operación y período, y cómo han evolucionado?
+3. ¿Qué retornos sobre capital son comparables y verificables, y cuáles son las definiciones y fechas del ROIC de 28.89% reportado?
+4. ¿Cuánto capex corresponde a mantenimiento y cuánto a crecimiento? ¿Cómo se compara con el flujo de caja operativo?
+5. ¿Cuáles son las reservas, recursos, vidas de mina y necesidades de desarrollo de los activos principales?
+6. ¿Cuál es la estructura de deuda, sus vencimientos y su costo financiero?
+7. ¿Cómo se distribuyen las operaciones por país y qué exposición presentan a riesgos regulatorios, fiscales, sociales y operativos?
+8. ¿Qué explican las diferencias entre el FCF de FY 2023, FY 2025 y TTM al 2026-09-30? ¿Son comparables las unidades y el perímetro?
+9. ¿La mejora del margen bruto TTM se mantiene en períodos posteriores comparables?
+10. ¿Qué datos sustentan las evaluaciones cualitativas de liderazgo, asignación de capital, alineamiento de insiders y posición competitiva?
+11. ¿Cuál es la metodología, fecha y fuente de los múltiplos PER, EV/EBITDA y FCF yield reportados?
+12. ¿Cuál es el rango de escenarios propio al variar precios de metales, costos, producción y reinversión, en vez de usar extremos del consenso de analistas?
 
 ---
 
