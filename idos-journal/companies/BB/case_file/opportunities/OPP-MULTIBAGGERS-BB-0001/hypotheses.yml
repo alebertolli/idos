@@ -1,0 +1,166 @@
+hypotheses:
+- confidence: 0.0
+  falsification:
+  - condition: No se anuncia ningún contrato nuevo con OEM automotriz antes del 30‑09‑2027.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: Los ingresos automotrices reportados en el trimestre Q3‑2027 son ≤
+      220 millones de USD.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - No se anuncia ningún contrato nuevo con OEM automotriz antes del 30‑09‑2027.
+  - Los ingresos automotrices reportados en el trimestre Q3‑2027 son ≤ 220 millones
+    de USD.
+  horizon: medio
+  id: H1-OPP-MULTIBAGGERS-BB-0001
+  opportunity_id: OPP-MULTIBAGGERS-BB-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-09-30'
+    expected: 250.0
+    met: null
+    metric: ingreso_automotriz_trimestral
+    prediction: El ingreso del segmento automotriz supera los 250 millones de USD
+      en el trimestre terminado el 30 de septiembre de 2027.
+    unit: millones USD
+  priority: critical
+  probability: 0.5
+  rationale: BlackBerry ha invertido en mejoras de QNX y ha mostrado interés de varios
+    OEM en sistemas de conducción autónoma; la tendencia del mercado automotriz hacia
+    software definido por vehículos favorece a proveedores con experiencia en seguridad
+    y tiempo real.
+  review_trigger: Si BlackBerry publica una nota de prensa o un filing 8‑K anunciando
+    la cancelación de negociaciones con el OEM antes del 01‑08‑2027.
+  secondary_hypotheses: []
+  statement: BlackBerry firma un nuevo contrato multianual con un OEM automotriz para
+    la plataforma QNX, impulsando el crecimiento del segmento automotriz.
+  status: ACTIVE
+  ticker: BB
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El FCF reportado para FY2027 es < 320 millones de USD.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La compañía revisa a la baja su guía de FCF antes del 01‑10‑2027.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El FCF reportado para FY2027 es < 320 millones de USD.
+  - La compañía revisa a la baja su guía de FCF antes del 01‑10‑2027.
+  horizon: medio
+  id: H2-OPP-MULTIBAGGERS-BB-0001
+  opportunity_id: OPP-MULTIBAGGERS-BB-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-31'
+    expected: 350.0
+    met: null
+    metric: flujo_caja_libre_anual
+    prediction: El FCF reportado para el año fiscal que cierra el 31‑12‑2027 será
+      ≥ 350 millones de USD.
+    unit: millones USD
+  priority: important
+  probability: 0.5
+  rationale: Los nuevos contratos automotrices y la expansión de la oferta de seguridad
+    móvil deberían traducirse en mayores márgenes operativos y menor CAPEX relativo,
+    mejorando el FCF.
+  review_trigger: Si BlackBerry emite una guía revisada a la baja del FCF antes del
+    01‑10‑2027 indicando una expectativa inferior al 10 % de crecimiento.
+  secondary_hypotheses:
+  - H1-OPP-MULTIBAGGERS-BB-0001
+  statement: El flujo de caja libre (FCF) de BlackBerry crece al menos un 15 % interanual
+    en el ejercicio fiscal 2027.
+  status: ACTIVE
+  ticker: BB
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El precio de cierre el 30‑06‑2027 es > 14.00 USD.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El múltiplo P/E sigue por encima de 20× a esa fecha.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El precio de cierre el 30‑06‑2027 es > 14.00 USD.
+  - El múltiplo P/E sigue por encima de 20× a esa fecha.
+  horizon: corto
+  id: H3-OPP-MULTIBAGGERS-BB-0001
+  opportunity_id: OPP-MULTIBAGGERS-BB-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-06-30'
+    expected: 13.0
+    met: null
+    metric: precio_accion
+    prediction: El precio de cierre de la acción será ≤ 13.00 USD el 30‑06‑2027.
+    unit: USD
+  priority: important
+  probability: 0.5
+  rationale: El mercado ya está valorando la empresa por encima de su promedio de
+    consenso; la falta de ejecución operativa y financiera reducirá la percepción
+    de valor y presionará a la baja el múltiplo P/E.
+  review_trigger: Si la capitalización de mercado supera los 10.5 mil millones de
+    USD antes del 01‑05‑2027, indicando que el mercado sigue confiando en la valoración.
+  secondary_hypotheses:
+  - H1-OPP-MULTIBAGGERS-BB-0001
+  - H2-OPP-MULTIBAGGERS-BB-0001
+  statement: El precio de la acción de BlackBerry caerá por debajo de 13 USD si los
+    contratos esperados no se materializan y el FCF no crece como se proyecta.
+  status: ACTIVE
+  ticker: BB
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El informe IDC 2028 muestra una cuota de mercado de Cylance < 8 % en
+      el segmento indicado.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: BlackBerry anuncia la descontinuación del producto Cylance antes del
+      01‑06‑2028.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El informe IDC 2028 muestra una cuota de mercado de Cylance < 8 % en el segmento
+    indicado.
+  - BlackBerry anuncia la descontinuación del producto Cylance antes del 01‑06‑2028.
+  horizon: largo
+  id: H4-OPP-MULTIBAGGERS-BB-0001
+  opportunity_id: OPP-MULTIBAGGERS-BB-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-12-31'
+    expected: 10.0
+    met: null
+    metric: cuota_mercado_cylance
+    prediction: Según el informe IDC de 2028, Cylance tendrá ≥ 10 % de cuota de mercado
+      en endpoint security enterprise en EE. UU.
+    unit: percent
+  priority: informational
+  probability: 0.5
+  rationale: Cylance ha recibido inversiones en IA y ha firmado alianzas con integradores
+    de sistemas; la creciente demanda de soluciones de detección y respuesta basadas
+    en IA favorece su adopción.
+  review_trigger: Si la empresa comunica la venta o cierre de Cylance antes del 01‑06‑2028.
+  secondary_hypotheses:
+  - H1-OPP-MULTIBAGGERS-BB-0001
+  statement: El producto Cylance AI‑driven endpoint security alcanzará al menos un
+    10 % de participación de mercado en el segmento enterprise de EE. UU. antes del
+    31‑12‑2028.
+  status: ACTIVE
+  ticker: BB
+  version: 1

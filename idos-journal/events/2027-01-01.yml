@@ -1,0 +1,100 @@
+events:
+- data:
+    metrics:
+    - revenue_cagr_3y_pct
+    - fcf_conversion_pct
+    - net_debt_ebitda
+    opp_id: OPP-MULTIBAGGERS-BB-0001
+    ticker: BB
+  event_type: research:ratio_calculation_discarded
+  source: research_worker
+  timestamp: '2027-01-01T08:05:35.280916'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MULTIBAGGERS-BB-0001
+    ticker: BB
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2027-01-01T08:05:35.295221'
+- data:
+    classification: Growth
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 4
+    input_snapshot_sha256: 55b5d6988181bdf13f9cb302ab198d7818822ae89635741adfe80c9b7a2ece96
+    opp_id: OPP-MULTIBAGGERS-BB-0001
+    score: 70
+    strategy_version: '1.5'
+    ticker: BB
+  event_type: research:completed
+  source: research_worker
+  timestamp: '2027-01-01T08:06:57.865473'
+- data:
+    metrics:
+    - revenue_cagr_3y_pct
+    - fcf_conversion_pct
+    opp_id: OPP-MULTIBAGGERS-PLTR-0001
+    ticker: PLTR
+  event_type: research:ratio_calculation_discarded
+  source: research_worker
+  timestamp: '2027-01-01T08:07:30.184405'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MULTIBAGGERS-PLTR-0001
+    ticker: PLTR
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2027-01-01T08:07:30.189131'
+- data:
+    errors:
+    - 'H1: prediction or trigger references an expired year'
+    event_evidence: null
+    event_type: monthly
+    opp_id: OPP-MULTIBAGGERS-PLTR-0001
+    ticker: PLTR
+  event_type: research:hypothesis_validation_failed
+  source: research_worker
+  timestamp: '2027-01-01T08:08:20.096353'
+- data:
+    metrics:
+    - fcf_conversion_pct
+    opp_id: OPP-MULTIBAGGERS-UL-0001
+    ticker: UL
+  event_type: research:ratio_calculation_discarded
+  source: research_worker
+  timestamp: '2027-01-01T08:08:52.745389'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MULTIBAGGERS-UL-0001
+    ticker: UL
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2027-01-01T08:08:52.751442'
+- data:
+    classification: Investigación requerida; perfil multibaggers
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 4
+    input_snapshot_sha256: a8aaec15e11903dd79e67536dd0caf9333daeb65a44e2fd98cad9000cc2e8cbf
+    opp_id: OPP-MULTIBAGGERS-UL-0001
+    score: 66.57
+    strategy_version: '1.5'
+    ticker: UL
+  event_type: research:completed
+  source: research_worker
+  timestamp: '2027-01-01T08:10:24.030978'

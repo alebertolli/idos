@@ -1,0 +1,211 @@
+hypotheses:
+- confidence: 0.0
+  falsification:
+  - condition: El crecimiento de ventas subyacentes del ejercicio fiscal 2027 será
+      inferior al 2%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: Dos o más segmentos registrarán crecimiento de ventas subyacentes nulo
+      o negativo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El crecimiento agregado será positivo, pero el volumen subyacente será
+      negativo durante el ejercicio.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El crecimiento de ventas subyacentes del ejercicio fiscal 2027 será inferior al
+    2%.
+  - Dos o más segmentos registrarán crecimiento de ventas subyacentes nulo o negativo.
+  - El crecimiento agregado será positivo, pero el volumen subyacente será negativo
+    durante el ejercicio.
+  horizon: medio
+  id: H1-OPP-MULTIBAGGERS-UL-0001
+  opportunity_id: OPP-MULTIBAGGERS-UL-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-03-31'
+    expected: 3.0
+    met: null
+    metric: Crecimiento de ventas subyacentes del grupo en el ejercicio fiscal 2027
+    prediction: En el ejercicio fiscal 2027, Unilever informará crecimiento de ventas
+      subyacentes de entre 3% y 5%, con crecimiento positivo en al menos tres de sus
+      cuatro segmentos.
+    unit: '%; intervalo esperado de 3% a 5%'
+  priority: critical
+  probability: 0.5
+  rationale: La amplitud de categorías y la escala de distribución podrían ayudar
+    a sostener ventas, pero el material disponible no demuestra participación, penetración
+    ni poder de fijación de precios. La hipótesis queda condicionada a que el crecimiento
+    no dependa exclusivamente de subidas de precio y se traduzca en crecimiento orgánico
+    agregado.
+  review_trigger: Dejar de creerla si los resultados del ejercicio fiscal 2027, publicados
+    a más tardar el 2028-03-31, muestran crecimiento subyacente inferior al 2% o crecimiento
+    nulo o negativo en dos o más segmentos.
+  secondary_hypotheses: []
+  statement: Unilever mantendrá crecimiento orgánico positivo en sus cuatro segmentos,
+    apoyado por la continuidad de sus marcas y su distribución.
+  status: ACTIVE
+  ticker: UL
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El margen operativo subyacente del ejercicio fiscal 2027 será inferior
+      al 18%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El margen caerá al menos 100 puntos básicos frente al ejercicio anterior
+      y la empresa atribuirá la caída a presión persistente de costes, descuentos
+      o inversión comercial.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El margen operativo subyacente del ejercicio fiscal 2027 será inferior al 18%.
+  - El margen caerá al menos 100 puntos básicos frente al ejercicio anterior y la
+    empresa atribuirá la caída a presión persistente de costes, descuentos o inversión
+    comercial.
+  horizon: medio
+  id: H2-OPP-MULTIBAGGERS-UL-0001
+  opportunity_id: OPP-MULTIBAGGERS-UL-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-03-31'
+    expected: 18.5
+    met: null
+    metric: Margen operativo subyacente del ejercicio fiscal 2027
+    prediction: El margen operativo subyacente del ejercicio fiscal 2027 será de al
+      menos 18,5%.
+    unit: '%'
+  priority: critical
+  probability: 0.5
+  rationale: La evidencia disponible indica márgenes brutos positivos, pero no establece
+    la trayectoria del margen operativo ni la eficiencia de reinversión. Si las marcas
+    y la escala permiten absorber costes y financiar actividad comercial, el margen
+    operativo subyacente debería mantenerse en un nivel estable.
+  review_trigger: Dejar de creerla si los resultados del ejercicio fiscal 2027, publicados
+    a más tardar el 2028-03-31, muestran un margen operativo subyacente inferior al
+    18,5%; la tesis de deterioro quedará especialmente reforzada si es inferior al
+    18%.
+  secondary_hypotheses:
+  - H1-OPP-MULTIBAGGERS-UL-0001
+  statement: Unilever protegerá su rentabilidad operativa mientras financia crecimiento
+    orgánico, sin depender de una expansión sustancial del margen.
+  status: ACTIVE
+  ticker: UL
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El flujo de caja libre reportado del ejercicio fiscal 2027 será inferior
+      a 5.000 millones de euros.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El flujo de caja libre será inferior a 5.500 millones de euros y la
+      empresa identificará como causas persistentes una caída de beneficios, mayor
+      capital circulante o mayores necesidades de inversión.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El flujo de caja libre reportado del ejercicio fiscal 2027 será inferior a 5.000
+    millones de euros.
+  - El flujo de caja libre será inferior a 5.500 millones de euros y la empresa identificará
+    como causas persistentes una caída de beneficios, mayor capital circulante o mayores
+    necesidades de inversión.
+  horizon: medio
+  id: H3-OPP-MULTIBAGGERS-UL-0001
+  opportunity_id: OPP-MULTIBAGGERS-UL-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-03-31'
+    expected: 5.5
+    met: null
+    metric: Flujo de caja libre reportado del ejercicio fiscal 2027
+    prediction: El flujo de caja libre reportado del ejercicio fiscal 2027 será de
+      al menos 5.500 millones de euros.
+    unit: miles de millones de euros; umbral mínimo esperado
+  priority: important
+  probability: 0.5
+  rationale: La información disponible respalda FCF positivo, pero no aporta una serie
+    que permita confirmar su estabilidad ni la asignación de capital. La hipótesis
+    plantea que la escala del negocio y la rentabilidad operativa se traducirán en
+    flujo de caja libre recurrente, no solo en un resultado positivo puntual.
+  review_trigger: Dejar de creerla si los resultados del ejercicio fiscal 2027, publicados
+    a más tardar el 2028-03-31, informan FCF inferior a 5.500 millones de euros; considerar
+    la hipótesis falsada con mayor claridad por debajo de 5.000 millones.
+  secondary_hypotheses:
+  - H1-OPP-MULTIBAGGERS-UL-0001
+  - H2-OPP-MULTIBAGGERS-UL-0001
+  statement: La generación de caja de Unilever seguirá siendo suficiente para sostener
+    la reinversión y los retornos al accionista sin deterioro material de la conversión
+    de beneficios en efectivo.
+  status: ACTIVE
+  ticker: UL
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La rentabilidad total de UL será igual o inferior a la del índice de
+      referencia durante el período.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: UL superará al índice por menos de 5 puntos porcentuales.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La rentabilidad relativa positiva dependerá únicamente de una revalorización
+      de múltiplos mientras el crecimiento orgánico y el margen incumplen los umbrales
+      de H1 o H2.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La rentabilidad total de UL será igual o inferior a la del índice de referencia
+    durante el período.
+  - UL superará al índice por menos de 5 puntos porcentuales.
+  - La rentabilidad relativa positiva dependerá únicamente de una revalorización de
+    múltiplos mientras el crecimiento orgánico y el margen incumplen los umbrales
+    de H1 o H2.
+  horizon: medio
+  id: H4-OPP-MULTIBAGGERS-UL-0001
+  opportunity_id: OPP-MULTIBAGGERS-UL-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-12-31'
+    expected: 5.0
+    met: null
+    metric: Rentabilidad total acumulada de UL menos rentabilidad total del MSCI World
+      Consumer Staples
+    prediction: Entre el 2027-01-01 y el 2028-12-31, la rentabilidad total en dólares
+      de UL, incluidos dividendos, superará en al menos 5 puntos porcentuales la rentabilidad
+      total del índice MSCI World Consumer Staples, medida en dólares y en las mismas
+      fechas.
+    unit: puntos porcentuales; ventaja mínima acumulada
+  priority: important
+  probability: 0.5
+  rationale: 'La cotización podría no reflejar plenamente la estabilidad de márgenes
+    y caja; sin embargo, un descuento frente al consenso también podría señalar expectativas
+    justificadas de crecimiento débil. La prueba no presupone que la acción esté infravalorada:
+    exige que el desempeño de negocio se traduzca en rentabilidad relativa observable.'
+  review_trigger: Dejar de creerla si al 2028-12-31 UL no supera al índice de referencia
+    por al menos 5 puntos porcentuales, o antes si los resultados del ejercicio fiscal
+    2027 incumplen los criterios de falsación de H1 y H2.
+  secondary_hypotheses:
+  - H1-OPP-MULTIBAGGERS-UL-0001
+  - H2-OPP-MULTIBAGGERS-UL-0001
+  - H3-OPP-MULTIBAGGERS-UL-0001
+  statement: La acción de Unilever obtendrá una rentabilidad total superior a la del
+    sector global de productos básicos de consumo, si la resiliencia operativa y de
+    caja se confirma.
+  status: ACTIVE
+  ticker: UL
+  version: 1

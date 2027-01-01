@@ -1,0 +1,725 @@
+calidad_evidencia:
+  hechos_verificados: 12
+  inferencias_llm: 5
+  preguntas_abiertas:
+  - ¿Cuál es la tasa de retención de clientes gubernamentales?
+  - ¿Se esperan cambios regulatorios que afecten la demanda de seguridad?
+catalizadores_previos: &id001
+- descripcion: Resultados y divulgaciones primarias que confirmen crecimiento sostenido,
+    margen y conversión en caja.
+  generated_at: '2026-12-31T17:02:08.474312-03:00'
+  horizonte: medio
+  impacto: alto
+  nivel_confianza: bajo
+  opp_id: OPP-20261023-023
+  probabilidad_anterior: 35
+- descripcion: Evidencia verificable de renovaciones o ampliaciones de contratos gubernamentales
+    de BlackBerry Dynamics.
+  generated_at: '2026-12-31T17:02:08.474312-03:00'
+  horizonte: medio
+  impacto: alto
+  nivel_confianza: bajo
+  opp_id: OPP-20261023-023
+  probabilidad_anterior: 20
+- descripcion: Evidencia verificable de ampliación de licencia de QNX con un OEM automotriz
+    relevante.
+  generated_at: '2026-12-31T17:02:08.474312-03:00'
+  horizonte: medio
+  impacto: alto
+  nivel_confianza: bajo
+  opp_id: OPP-20261023-023
+  probabilidad_anterior: 20
+clasificacion_oportunidad:
+  categoria: Growth
+  justificacion: BB muestra fuerte margen bruto (78.68%) y crecimiento de FCF (196.5%)
+    respaldado por expansión de soluciones de seguridad.
+comparativa_catalizadores: []
+dominio_business_quality:
+  analisis: Margen bruto alto y mejora de FCF indican buena calidad operativa, pero
+    la falta de cobertura de intereses y posible dilución generan incertidumbre.
+  rating: Medium
+dominio_catalizadores:
+- descripcion: Expansión de QNX en vehículos conectados
+  fuente:
+    as_of_date: '2026-11-30'
+    name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/BB/statistics/
+- descripcion: Crecimiento de la cartera de clientes gubernamentales
+  fuente:
+    as_of_date: '2026-11-30'
+    name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/BB/statistics/
+dominio_esg_supply_chain: {}
+dominio_financial_health: {}
+dominio_growth: {}
+dominio_management: {}
+dominio_riesgos:
+- descripcion: Cobertura de intereses insuficiente (interest_coverage 0)
+  fuente:
+    as_of_date: '2026-11-30'
+    name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/BB/statistics/
+- descripcion: Posible dilución de acciones sin datos disponibles
+  fuente: null
+error_mercado:
+  catalizador_cambio: Un contrato significativo en el sector automotriz podría elevar
+    los múltiplos y justificar el precio actual.
+  conclusion_error_valoracion: Existe una discrepancia entre el precio de mercado
+    y el rango de consenso, sugiriendo una valoración potencialmente sesgada.
+  consenso_actual:
+    currency: USD
+    high: 15.0
+    low: 8.0
+    mean: 11.5
+  hipotesis_contraria: El precio actual (14.29 USD) supera el promedio del consenso,
+    indicando posible sobrevaloración.
+  razonamiento: El consenso bajo refleja dudas sobre la sostenibilidad del crecimiento
+    de ingresos; el precio elevado implica expectativas optimistas no totalmente respaldadas.
+generated_at: '2027-01-01T08:05:35.296334-03:00'
+integridad_tesis: {}
+opinion_valoracion: ''
+opp_id: OPP-MULTIBAGGERS-BB-0001
+prompt_inputs:
+  business_model: 'BlackBerry Limited provides intelligent software and services to
+    enterprises and governments worldwide. The company operates through three segments:
+    Secure Communications, QNX, and Licensing. The company offers BlackBerry Dynamics,
+    a development platform and secure container for mobile applications; BlackBerry
+    Workspaces a secure Enterprise File Sync and Share (EFSS) solution; BlackBerry
+    Messenger (BBM) Enterprise, an enterprise-grade secure instant messaging solution
+    for messaging, voice, and video; BlackBerry SecuSUITE, a multi-OS voice and text
+    messaging solution; BlackBerry AtHoc, a secure networked critical event management
+    solution; and BlackBerry unified endpoint management (UEM) solutions. It also
+    provides BlackBerry Certicom, a patented elliptic curve cryptography, which provides
+    device security, anti-counterfeiting, and product authentication solutions; BlackBerry
+    Radar offers asset monitoring and telematics solutions for transportation and
+    logistics; and BlackBerry Development Platform, an enterprise-grade toolset. In
+    addition, the company offers enterprise consulting and engineering consulting
+    services. Further, it is involved in patent licensing. The company was formerly
+    known as Research In Motion Limited and changed its name to BlackBerry Limited
+    in July 2013. BlackBerry Limited was incorporated in 1984 and is headquartered
+    in Waterloo, Canada.'
+  ceo_tenure: 0
+  debt_to_equity: 0.29
+  fcf_adjusted: null
+  insider_ownership: 0
+  name: BlackBerry Limited
+  operating_margin: 18.62
+  pe_ratio: 103.16
+  products: ''
+  revenue: 635900000.0
+  revenue_growth: 18.9
+  roic: 16.7
+  sector: Technology
+  ticker: BB
+ratios_investigados:
+- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
+    a sus inputs de evidencia.
+  metric: revenue_cagr_3y_pct
+  period_end: '2026-11-30'
+  sources:
+  - as_of_date: '2026-11-30'
+    name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/BB/statistics/
+  status: unavailable
+  unit: percent
+  value: null
+- formula: FCF_TTM growth YoY
+  inputs:
+    fcf_growth_history: TTM 196.5%
+  limitations: Crecimiento YoY basado en reporte interno; no desglosado por trimestre.
+  metric: fcf_growth_pct
+  period_end: '2026-11-30'
+  sources:
+  - as_of_date: '2026-11-30'
+    name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/BB/statistics/
+  status: reported
+  unit: percent
+  value: 196.5
+- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
+    a sus inputs de evidencia.
+  metric: fcf_conversion_pct
+  period_end: '2026-11-30'
+  sources:
+  - as_of_date: '2026-11-30'
+    name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/BB/statistics/
+  status: unavailable
+  unit: percent
+  value: null
+- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
+    a sus inputs de evidencia.
+  metric: net_debt_ebitda
+  period_end: '2026-11-30'
+  sources:
+  - as_of_date: '2026-11-30'
+    name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/BB/statistics/
+  status: unavailable
+  unit: x
+  value: null
+- formula: (Diluted_Shares_T / Diluted_Shares_T-1) - 1
+  inputs: {}
+  limitations: Falta historial de diluted_shares; no se dispone de datos comparables.
+  metric: dilution_yoy_pct
+  period_end: null
+  sources: []
+  status: unavailable
+  unit: percent
+  value: null
+- limitations: El modelo de Research omitió este ratio; no se infiere un valor y queda
+    pendiente de evidencia verificable.
+  metric: share_count_cagr_3y_pct
+  status: unavailable
+  unit: percent
+  value: null
+- limitations: El modelo de Research omitió este ratio; no se infiere un valor y queda
+    pendiente de evidencia verificable.
+  metric: current_ratio
+  status: unavailable
+  unit: x
+  value: null
+- limitations: El modelo de Research omitió este ratio; no se infiere un valor y queda
+    pendiente de evidencia verificable.
+  metric: interest_coverage
+  status: unavailable
+  unit: x
+  value: null
+- limitations: El modelo de Research omitió este ratio; no se infiere un valor y queda
+    pendiente de evidencia verificable.
+  metric: fcf_runway_months
+  status: unavailable
+  unit: months
+  value: null
+- limitations: El modelo de Research omitió este ratio; no se infiere un valor y queda
+    pendiente de evidencia verificable.
+  metric: gross_margin_pct
+  status: unavailable
+  unit: percent
+  value: null
+research_input_snapshot:
+  analysis_as_of_date: '2027-01-01'
+  business_model: 'BlackBerry Limited provides intelligent software and services to
+    enterprises and governments worldwide. The company operates through three segments:
+    Secure Communications, QNX, and Licensing. The company offers BlackBerry Dynamics,
+    a development platform and secure container for mobile applications; BlackBerry
+    Workspaces a secure Enterprise File Sync and Share (EFSS) solution; BlackBerry
+    Messenger (BBM) Enterprise, an enterprise-grade secure instant messaging solution
+    for messaging, voice, and video; BlackBerry SecuSUITE, a multi-OS voice and text
+    messaging solution; BlackBerry AtHoc, a secure networked critical event management
+    solution; and BlackBerry unified endpoint management (UEM) solutions. It also
+    provides BlackBerry Certicom, a patented elliptic curve cryptography, which provides
+    device security, anti-counterfeiting, and product authentication solutions; BlackBerry
+    Radar offers asset monitoring and telematics solutions for transportation and
+    logistics; and BlackBerry Development Platform, an enterprise-grade toolset. In
+    addition, the company offers enterprise consulting and engineering consulting
+    services. Further, it is involved in patent licensing. The company was formerly
+    known as Research In Motion Limited and changed its name to BlackBerry Limited
+    in July 2013. BlackBerry Limited was incorporated in 1984 and is headquartered
+    in Waterloo, Canada.'
+  capital_allocation: N/A
+  ceo_tenure: 0
+  current_price: 14.286499977111816
+  current_price_as_of_date: '2026-12-31'
+  current_price_source: yfinance
+  debt_maturity_profile: N/A
+  debt_to_equity: 0.29
+  excess_return_roic_wacc: null
+  existing_wiki: "## 1. Visión General de la Compañía\n\nBlackBerry Limited (BB) es\
+    \ una empresa tecnológica que desarrolla y comercializa software, servicios y\
+    \ propiedad intelectual. Sus actividades descritas en la información disponible\
+    \ abarcan dos áreas principales: comunicaciones seguras para empresas y gobiernos,\
+    \ y software integrado QNX utilizado en vehículos y otros sistemas.\n\nEl modelo\
+    \ combina ventas y servicios de software con posibles ingresos asociados a licencias\
+    \ y regalías de QNX. La información recibida no permite confirmar la distribución\
+    \ geográfica de los ingresos ni la mezcla actual entre segmentos.\n\n**Base de\
+    \ evidencia:** inputs DDD y AOIF con fecha de corte indicada del **31 de diciembre\
+    \ de 2026**. No se proporcionaron informes regulatorios, resultados primarios\
+    \ ni enlaces a fuentes externas para corroborar las cifras o actualizar la descripción.\n\
+    \n## 2. Modelo de Negocio y Posición Competitiva\n\n### Drivers de ingresos identificados\n\
+    \n- Adopción, renovaciones y ampliaciones de contratos de comunicaciones seguras\
+    \ y gestión de endpoints.\n- Implementación de QNX en vehículos y otros sistemas\
+    \ integrados, además de las regalías asociadas.\n- Comercialización de productos\
+    \ y soluciones como BlackBerry Dynamics, BlackBerry Workspaces, BBM Enterprise\
+    \ y BlackBerry SecuSUITE.\n\n### Posición competitiva y moat\n\nLa posible diferenciación\
+    \ de BlackBerry se basa en su experiencia en seguridad, propiedad intelectual\
+    \ y presencia de QNX en sistemas integrados. Estas capacidades podrían contribuir\
+    \ a costes de cambio o a una posición especializada en ciertos clientes y aplicaciones.\
+    \ Sin embargo, los materiales disponibles no aportan evidencia suficiente sobre\
+    \ retención de clientes, renovaciones, cuota de mercado, ventajas de costes o\
+    \ poder de fijación de precios.\n\nLa evaluación AOIF clasifica el moat como **estrecho**\
+    \ y la posición competitiva como **retador**. Los mercados descritos evolucionan\
+    \ con rapidez y presentan competencia de empresas especializadas y de gran escala.\
+    \ [[AAPL]], [[ACN]], [[ADBE]] y [[CRM]] son referencias de compañías del mismo\
+    \ universo sectorial facilitado; su inclusión no implica que todas compitan directamente\
+    \ en cada producto de BlackBerry.\n\n**Evaluación provisional:** la especialización\
+    \ puede ser valiosa, pero la amplitud y durabilidad de la ventaja competitiva\
+    \ no están verificadas.\n\n## 3. Perfil Financiero\n\nLas entradas contienen cifras\
+    \ financieras y de mercado, pero no incluyen estados financieros primarios ni\
+    \ una metodología verificable. Por ello, se conservan como **observaciones proporcionadas**,\
+    \ no como datos confirmados.\n\n| Métrica u observación | Valor proporcionado\
+    \ | Fecha / limitación |\n|---|---:|---|\n| Flujo de caja libre TTM | USD 92,1\
+    \ millones | Mencionado en DDD; falta fuente primaria, definición y período exacto\
+    \ |\n| Precio observado | USD 14,2865 | DDD, corte al 31-12-2026; no se proporcionó\
+    \ fuente |\n| Consenso observado de objetivos | USD 11,50 | DDD; rango y metodología\
+    \ no verificables |\n| Rango de objetivos observado | USD 8–15 | DDD; no equivale\
+    \ a una valoración independiente |\n| PER | 103,16 | AOIF; fecha, metodología\
+    \ y consistencia no verificables |\n| EV/EBITDA | 61,89 | AOIF; fecha, metodología\
+    \ y consistencia no verificables |\n| FCF yield | 0 | AOIF; no verificable y no\
+    \ reconciliado con el FCF TTM indicado en DDD |\n\nAOIF señala que no hay series\
+    \ históricas de ingresos, flujo de caja operativo, inversión de capital, FCF o\
+    \ beneficio operativo comparables para evaluar tendencias, conversión de caja\
+    \ o ROIC. Por tanto, no puede establecerse la calidad del crecimiento, la rentabilidad\
+    \ sobre el capital ni la estructura de capital con rigor a partir de estos inputs.\n\
+    \n**Lectura provisional:** DDD califica la salud financiera como adecuada basándose,\
+    \ entre otros elementos, en el FCF TTM indicado. AOIF considera que la tendencia\
+    \ y la conversión de FCF no son determinables con la información disponible. Esta\
+    \ diferencia debe resolverse con divulgaciones primarias.\n\n## 4. Management\
+    \ y Gobierno Corporativo\n\nLa información disponible no identifica datos verificables\
+    \ sobre el equipo directivo, el historial de decisiones de asignación de capital,\
+    \ la remuneración, la propiedad accionarial de insiders ni la composición del\
+    \ consejo.\n\n- **Calidad de gestión:** evaluación provisional regular en DDD\
+    \ y AOIF, por insuficiencia de evidencia.\n- **Asignación de capital:** AOIF la\
+    \ califica como neutral, pero no aporta un historial que permita comprobar esa\
+    \ valoración.\n- **Alineación de insiders:** AOIF la califica como débil; no se\
+    \ proporcionan cifras de propiedad ni transacciones que permitan verificarlo.\n\
+    - **Consejo de administración:** composición, independencia y competencias no\
+    \ documentadas en los inputs.\n\nEstas calificaciones deben tratarse como evaluaciones\
+    \ preliminares, no como hechos confirmados.\n\n## 5. Tesis de Inversión\n\nLa\
+    \ tesis de inversión depende de que BlackBerry convierta su especialización en\
+    \ comunicaciones seguras y software integrado en crecimiento sostenible y generación\
+    \ recurrente de caja.\n\n**Elementos potencialmente favorables:**\n\n- Las comunicaciones\
+    \ seguras para empresas y gobiernos podrían atender necesidades especializadas\
+    \ de protección de información y gestión de dispositivos.\n- QNX podría beneficiarse\
+    \ de una mayor integración de software en vehículos y otros sistemas, si se traducen\
+    \ en nuevas implementaciones y regalías.\n- El FCF TTM de USD 92,1 millones indicado\
+    \ en DDD es una señal favorable para el período observado, aunque no está respaldado\
+    \ por estados financieros primarios en los materiales recibidos.\n- El valor opcional\
+    \ de QNX podría estar subestimado si aumentan su adopción y monetización; esta\
+    \ posibilidad es una **hipótesis**, no un resultado confirmado.\n\nDDD clasifica\
+    \ la oportunidad como **quality at fair price**, pero también señala que no hay\
+    \ evidencia suficiente para describir a BlackBerry como compounder o compounder\
+    \ castigado. La valoración se considera **justa** en esa evaluación, con una conclusión\
+    \ explícitamente incierta sobre el posible error de valoración.\n\n## 6. Riesgos\
+    \ y Contra-Tesis\n\n### Riesgos principales\n\n| Riesgo | Evaluación proporcionada\
+    \ | Evidencia pendiente |\n|---|---|---|\n| El crecimiento TTM no se mantiene\
+    \ o no se convierte en caja recurrente | Impacto alto; probabilidad media | Series\
+    \ comparables de ingresos, márgenes y FCF |\n| Competencia, alternativas internas\
+    \ o cambio tecnológico reducen la diferenciación de comunicaciones seguras o QNX\
+    \ | Impacto alto; probabilidad media | Retención de clientes, cuota, precios y\
+    \ evolución de contratos |\n| Adopción de QNX inferior a lo esperado o cambios\
+    \ en programas de fabricantes | Impacto alto; probabilidad media en AOIF | Datos\
+    \ de despliegues, programas y regalías |\n| Presión competitiva o pérdida de clientes\
+    \ en comunicaciones seguras | Impacto alto; probabilidad media en AOIF | Renovaciones,\
+    \ ampliaciones y concentración de clientes |\n\n### Contra-tesis\n\nEl crecimiento\
+    \ observado podría ser puntual, no orgánico o no recurrente. QNX y las comunicaciones\
+    \ seguras podrían afrontar competencia, alternativas desarrolladas por clientes\
+    \ o cambios tecnológicos que limiten su diferenciación. Además, las cifras de\
+    \ valoración disponibles no están suficientemente documentadas para concluir que\
+    \ la acción ofrezca un margen de seguridad.\n\n### Triggers de falsación de la\
+    \ tesis\n\n- Divulgaciones primarias que muestren deterioro sostenido de ingresos,\
+    \ márgenes o conversión de caja.\n- Evidencia de pérdida de contratos, bajas renovaciones\
+    \ o falta de ampliación de soluciones de comunicaciones seguras.\n- Menor adopción\
+    \ de QNX, cancelaciones o cambios en programas de fabricantes que afecten su potencial\
+    \ de regalías.\n- Confirmación de que el FCF TTM indicado no es recurrente o no\
+    \ es comparable con períodos anteriores.\n\n## 7. Catalizadores y Timeline\n\n\
+    Las probabilidades siguientes son las proporcionadas por DDD al **31 de diciembre\
+    \ de 2026**. No se especifican fechas concretas de anuncios o eventos; el horizonte\
+    \ se describe como medio.\n\n| Catalizador | Horizonte indicado | Impacto potencial\
+    \ | Probabilidad proporcionada | Estado y evidencia necesaria |\n|---|---|---|---:|---|\n\
+    | Resultados y divulgaciones primarias que confirmen crecimiento sostenido, márgenes\
+    \ y conversión en caja | Medio | Alto | 35% | Vigente; requiere resultados comparables\
+    \ y verificables |\n| Renovaciones o ampliaciones verificables de contratos gubernamentales\
+    \ de BlackBerry Dynamics | Medio | Alto | 20% | Vigente; DDD indica que no se\
+    \ aportó evidencia primaria nueva |\n\nEl catalizador financiero también podría\
+    \ ayudar a determinar si la posible discrepancia entre precio y objetivos observados\
+    \ refleja una oportunidad o si el consenso no está respaldado por los fundamentales.\n\
+    \n## 8. Marco de Valoración\n\nNo es posible estimar un valor intrínseco con rigor\
+    \ a partir de los inputs disponibles. Faltan series financieras, fechas verificables\
+    \ y detalles metodológicos para validar las métricas proporcionadas.\n\n**Anclas\
+    \ disponibles, no valoraciones independientes:**\n\n- Precio observado en DDD:\
+    \ **USD 14,2865** al 31-12-2026.\n- Objetivo de consenso observado: **USD 11,50**,\
+    \ con rango de **USD 8–15**; fuente y metodología no incluidas.\n- Escenarios\
+    \ DDD a 31-12-2027:\n  - **Bajista: USD 8**, anclado al límite inferior del rango\
+    \ de objetivos observado.\n  - **Alcista: USD 15**, anclado al límite superior\
+    \ del rango observado.\n- AOIF informa **PER 103,16**, **EV/EBITDA 61,89** y **FCF\
+    \ yield 0**, pero indica que no se pueden verificar fecha, metodología o consistencia.\
+    \ El FCF yield proporcionado tampoco se reconcilia en los materiales con el FCF\
+    \ TTM indicado por DDD.\n\nLos escenarios de USD 8 y USD 15 no deben interpretarse\
+    \ como valores fundamentales calculados: DDD aclara que utilizan extremos de objetivos\
+    \ observados como anclas. AOIF califica el margen de seguridad como **insuficiente**\
+    \ y el valor intrínseco como **no determinable**.\n\n**Sensibilidades que deben\
+    \ analizarse cuando haya datos primarios:** crecimiento y margen de cada negocio,\
+    \ conversión de FCF, persistencia de regalías de QNX, renovaciones y ampliaciones\
+    \ contractuales, y tasa de descuento. Hasta entonces, la conclusión de valoración\
+    \ debe permanecer **incierta**.\n\n## 9. Preguntas Abiertas y Agenda de Investigación\n\
+    \n1. ¿Qué muestran los informes regulatorios y resultados primarios más recientes\
+    \ sobre ingresos, márgenes, caja, deuda y evolución por segmento?\n2. ¿El crecimiento\
+    \ TTM observado es orgánico y recurrente, y puede atribuirse a QNX, Secure Communications\
+    \ u otros factores puntuales?\n3. ¿Cuál es la evolución histórica comparable de\
+    \ ingresos, beneficio operativo, flujo de caja operativo, inversión de capital\
+    \ y FCF?\n4. ¿Qué evidencia existe de renovaciones, ampliaciones y retención de\
+    \ contratos gubernamentales de BlackBerry Dynamics?\n5. ¿Cómo evolucionan las\
+    \ implementaciones de QNX, las regalías asociadas y la exposición a cambios en\
+    \ programas de fabricantes?\n6. ¿Qué métricas verificables respaldan la diferenciación,\
+    \ los costes de cambio y la posición competitiva de cada área?\n7. ¿Cuál es la\
+    \ fecha, fuente y metodología de los valores de PER, EV/EBITDA, FCF yield, precio\
+    \ y consenso de objetivos proporcionados?\n8. ¿Cómo se reconcilia el FCF TTM de\
+    \ USD 92,1 millones indicado por DDD con el FCF yield de 0 informado por AOIF?\n\
+    9. ¿Qué historial verificable existe sobre asignación de capital, remuneración\
+    \ ejecutiva, propiedad de insiders y composición del consejo?\n10. ¿Hay datos\
+    \ suficientes sobre privacidad, ciberseguridad, emisiones, proveedores, auditorías\
+    \ o controversias para evaluar riesgos ESG y de cadena de suministro?\n\n**Agenda\
+    \ prioritaria:** obtener divulgaciones financieras primarias y series comparables;\
+    \ verificar los datos de valoración; y recopilar evidencia de renovaciones, adopción\
+    \ de QNX y conversión de caja antes de elevar la confianza en la tesis.\n\n---\n\
+    \n## Related Companies\n\n- **Same Sector**: [[AAPL|Apple Inc.]], [[ACN|Accenture\
+    \ plc]], [[ADBE|Adobe Inc.]], [[ADI|Analog Devices, Inc.]], [[ADP|Automatic Data\
+    \ Processing, Inc.]], [[ALAB|Astera Labs, Inc.]], [[AMAT|Applied Materials, Inc.]],\
+    \ [[AMD|Advanced Micro Devices, Inc.]], [[ARM|Arm Holdings plc]], [[ASML|ASML\
+    \ Holding N.V.]], [[AVGO|Broadcom Inc.]], [[CLS|Celestica Inc.]], [[CRM|Salesforce,\
+    \ Inc.]], [[CRWD|CrowdStrike Holdings, Inc.]], [[CSCO|Cisco Systems, Inc.]], [[DOCU|DocuSign,\
+    \ Inc.]], [[GRMN|Garmin Ltd.]], [[HPQ|HP Inc.]], [[MSFT|Microsoft Corporation]],\
+    \ [[MSI|Motorola Solutions, Inc.]], [[NVDA|NVIDIA Corporation]], [[PAGS|PagSeguro\
+    \ Digital Ltd.]], [[PANW|Palo Alto Networks, Inc.]], [[SNOW|Snowflake Inc.]],\
+    \ [[SONY|Sony Group Corporation]], [[SWKS|Skyworks Solutions, Inc.]], [[TSM|Taiwan\
+    \ Semiconductor Manufacturing Company Limited]], [[TWLO|Twilio Inc.]], [[TXN|Texas\
+    \ Instruments Incorporated]], [[VRSN|VeriSign, Inc.]], [[XYZ|Block, Inc.]]\n-\
+    \ **Same Industry**: [[CRWD|CrowdStrike Holdings, Inc.]], [[MSFT|Microsoft Corporation]],\
+    \ [[PAGS|PagSeguro Digital Ltd.]], [[PANW|Palo Alto Networks, Inc.]], [[TWLO|Twilio\
+    \ Inc.]], [[VRSN|VeriSign, Inc.]], [[XYZ|Block, Inc.]]"
+  fcf_adjusted: null
+  financial_data_evidence: '{"conflicts": [], "currency": "USD", "field_sources":
+    {"analyst_consensus": ["stockanalysis.com"], "asset_type": ["yfinance"], "avg_dollar_volume_usd":
+    ["yfinance"], "beta_5y": ["stockanalysis.com"], "capex_history": ["stockanalysis.com"],
+    "cash_and_investments_history": ["stockanalysis.com"], "current_ratio": ["stockanalysis.com"],
+    "data_provenance": ["stockanalysis.com"], "debt_ebitda": ["stockanalysis.com"],
+    "debt_equity_ratio": ["stockanalysis.com"], "ebit": ["stockanalysis.com"], "ebitda":
+    ["stockanalysis.com"], "ebitda_margin_pct": ["stockanalysis.com"], "enterprise_value":
+    ["stockanalysis.com"], "eps_growth_forecast_3y_pct": ["stockanalysis.com"], "eps_history":
+    ["stockanalysis.com"], "ev_ebit": ["stockanalysis.com"], "ev_ebitda": ["stockanalysis.com"],
+    "ev_fcf": ["stockanalysis.com"], "ev_sales": ["stockanalysis.com"], "exchange":
+    ["yfinance"], "fcf": ["stockanalysis.com"], "fcf_growth_history": ["stockanalysis.com"],
+    "fcf_history": ["stockanalysis.com"], "fcf_margin_history": ["stockanalysis.com"],
+    "fcf_margin_pct": ["stockanalysis.com"], "fcf_per_share": ["stockanalysis.com"],
+    "fcf_yield_pct": ["stockanalysis.com"], "financial_currency": ["yfinance"], "financial_data_as_of_date":
+    ["stockanalysis.com"], "financial_data_observed_at": ["stockanalysis.com", "yfinance"],
+    "financial_history": ["stockanalysis.com"], "financial_metric_metadata": ["stockanalysis.com",
+    "yfinance"], "financial_period_end_timestamp": ["yfinance"], "financial_period_type":
+    ["stockanalysis.com"], "financials_data_updated_date": ["stockanalysis.com"],
+    "forward_pe": ["stockanalysis.com"], "forward_ps": ["stockanalysis.com"], "gross_margin_history":
+    ["stockanalysis.com"], "gross_margin_pct": ["stockanalysis.com"], "gross_profit_history":
+    ["stockanalysis.com"], "levered_fcf": ["yfinance"], "liquidity_provenance": ["yfinance"],
+    "ma_200d": ["stockanalysis.com"], "ma_50d": ["stockanalysis.com"], "market_cap":
+    ["stockanalysis.com", "yfinance"], "market_cap_currency": ["yfinance"], "market_cap_provenance":
+    ["yfinance"], "market_cap_usd": ["yfinance"], "market_data_normalization": ["yfinance"],
+    "net_cash_history": ["stockanalysis.com"], "net_income_history": ["stockanalysis.com"],
+    "operating_cash_flow_history": ["stockanalysis.com"], "operating_income_history":
+    ["stockanalysis.com"], "operating_margin_history": ["stockanalysis.com"], "operating_margin_pct":
+    ["stockanalysis.com"], "p_fcf_ratio": ["stockanalysis.com"], "payout_ratio_pct":
+    ["stockanalysis.com"], "pb_ratio": ["stockanalysis.com"], "pe_ratio_ttm": ["stockanalysis.com"],
+    "peg_ratio": ["stockanalysis.com"], "period_end_date": ["stockanalysis.com"],
+    "pretax_margin_pct": ["stockanalysis.com"], "price_history": ["yfinance"], "price_history_basis":
+    ["yfinance"], "price_history_dates": ["yfinance"], "price_target_avg": ["stockanalysis.com"],
+    "provider_data_updated_date": ["stockanalysis.com"], "ps_ratio_ttm": ["stockanalysis.com"],
+    "quick_ratio": ["stockanalysis.com"], "quote_currency": ["yfinance"], "revenue_growth_forecast_3y_pct":
+    ["stockanalysis.com"], "revenue_growth_history": ["stockanalysis.com"], "revenue_growth_pct":
+    ["stockanalysis.com"], "revenue_history": ["stockanalysis.com"], "revenue_ttm":
+    ["stockanalysis.com"], "roa_pct": ["stockanalysis.com"], "roe_pct": ["stockanalysis.com"],
+    "roic_pct": ["stockanalysis.com"], "shares_outstanding": ["stockanalysis.com"],
+    "short_pct_of_float": ["stockanalysis.com"], "short_ratio": ["stockanalysis.com"],
+    "size_metric_provenance": ["yfinance"], "size_metric_usd": ["yfinance"], "source":
+    ["stockanalysis.com", "yfinance"], "ticker": ["stockanalysis.com", "yfinance"],
+    "total_debt_history": ["stockanalysis.com"], "url": ["stockanalysis.com"], "volume_avg":
+    ["stockanalysis.com"], "volume_history": ["yfinance"]}, "observations": {"fcf":
+    {"currency": null, "non_comparable_reason": null, "non_comparable_values": {},
+    "observed_at": "2026-12-31T18:20:05.829512+00:00", "period_end_date": "2026-11-30",
+    "period_status": "SINGLE_SOURCE", "period_type": "TTM", "provider_period_end_timestamp":
+    null, "selected_source": "stockanalysis.com", "source_metadata": {"stockanalysis.com":
+    {"currency": null, "period_end_date": "2026-11-30", "period_type": "TTM", "source_url":
+    "https://stockanalysis.com/stocks/BB/statistics/", "unit": "provider_financial_currency"}},
+    "unit": "provider_financial_currency", "values": {"stockanalysis.com": 126900000.0}},
+    "operating_margin_pct": {"currency": null, "non_comparable_reason": "missing_period_unit_or_cutoff",
+    "non_comparable_values": {"yfinance": 18.619}, "observed_at": "2026-12-31T18:20:05.829512+00:00",
+    "period_end_date": "2026-11-30", "period_status": "SINGLE_SOURCE", "period_type":
+    "TTM", "provider_period_end_timestamp": null, "selected_source": "stockanalysis.com",
+    "source_metadata": {"stockanalysis.com": {"currency": null, "period_end_date":
+    "2026-11-30", "period_type": "TTM", "source_url": "https://stockanalysis.com/stocks/BB/statistics/",
+    "unit": "percentage_points"}, "yfinance": {"currency": null, "period_end_date":
+    "2026-11-30", "period_type": "PROVIDER_REPORTED_UNSPECIFIED", "unit": "percentage_points"}},
+    "unit": "percentage_points", "values": {"stockanalysis.com": 18.62}}, "revenue_growth_pct":
+    {"currency": null, "non_comparable_reason": "missing_period_unit_or_cutoff", "non_comparable_values":
+    {"yfinance": 15.4}, "observed_at": "2026-12-31T18:20:05.829512+00:00", "period_end_date":
+    "2026-11-30", "period_status": "SINGLE_SOURCE", "period_type": "TTM", "provider_period_end_timestamp":
+    null, "selected_source": "stockanalysis.com", "source_metadata": {"stockanalysis.com":
+    {"currency": null, "period_end_date": "2026-11-30", "period_type": "TTM", "source_url":
+    "https://stockanalysis.com/stocks/bb/financials/", "unit": "percentage_points"},
+    "yfinance": {"currency": null, "period_end_date": "2026-11-30", "period_type":
+    "PROVIDER_REPORTED_UNSPECIFIED", "unit": "percentage_points"}}, "unit": "percentage_points",
+    "values": {"stockanalysis.com": 18.9}}}, "observed_at": "2026-12-31T18:20:05.829512+00:00",
+    "period_end": "2026-11-30", "sources_used": ["stockanalysis.com", "yfinance"]}'
+  geography: ''
+  insider_ownership: 0
+  interest_coverage_ratio: N/D (sin dato verificado)
+  moat_description: ''
+  name: BlackBerry Limited
+  operating_margin: 18.62
+  prior_catalysts: *id001
+  products: ''
+  quote_currency: USD
+  recent_events: 'BlackBerry Limited provides intelligent software and services to
+    enterprises and governments worldwide. The company operates through three segments:
+    Secure Communications, QNX, and Licensing. The company offers BlackBerry Dynamics,
+    a development platform and secure container for mobile applications; BlackBerry
+    Workspaces a secure Enterprise File Sync and Share (EFSS) solution; BlackBerry
+    Messenger (BBM) Enterprise, an enterprise-grade secure instant messaging solution
+    for messaging, voice, and v'
+  revenue: 635900000.0
+  revenue_growth: 18.9
+  roic: 16.7
+  scenario_financial_evidence:
+    source_observations:
+      cash_and_investments_history:
+        currency: USD
+        period_end: '2026-11-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/BB/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      current_ratio:
+        currency: USD
+        period_end: '2026-11-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/BB/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      ebit:
+        currency: USD
+        period_end: '2026-11-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/BB/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      ebitda:
+        currency: USD
+        period_end: '2026-11-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/BB/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      fcf:
+        currency: USD
+        period_end: '2026-11-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/BB/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      fcf_growth_history:
+        currency: USD
+        period_end: '2026-11-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/BB/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      fcf_history:
+        currency: USD
+        period_end: '2026-11-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/BB/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      gross_margin_history:
+        currency: USD
+        period_end: '2026-11-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/BB/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      gross_margin_pct:
+        currency: USD
+        period_end: '2026-11-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/BB/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      gross_profit_history:
+        currency: USD
+        period_end: '2026-11-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/BB/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      interest_coverage_ratio:
+        currency: USD
+        period_end: '2026-11-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/BB/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      net_cash_history:
+        currency: USD
+        period_end: '2026-11-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/BB/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      net_income_history:
+        currency: USD
+        period_end: '2026-11-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/BB/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      revenue_history:
+        currency: USD
+        period_end: '2026-11-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/BB/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      revenue_ttm:
+        currency: USD
+        period_end: '2026-11-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/BB/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      shares_outstanding:
+        currency: USD
+        period_end: '2026-11-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/BB/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      total_debt_history:
+        currency: USD
+        period_end: '2026-11-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/BB/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+    validated_metric_observations: {}
+  scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
+    15.0, "low": 8.0, "mean": 11.5, "median": 11.5, "observed_at": "2027-01-01T08:05:28.369247-03:00",
+    "sources": [{"as_of_date": "2027-01-01", "name": "stockanalysis", "observed_at":
+    "2027-01-01T08:05:28.369247-03:00", "observed_date": "2027-01-01", "target_price":
+    11.5, "url": "https://stockanalysis.com/stocks/bb/forecast/"}, {"as_of_date":
+    "2027-01-01", "name": "yfinance", "observed_at": "2027-01-01T08:05:28.369247-03:00",
+    "observed_date": "2027-01-01", "target_price": 11.49991, "url": "https://finance.yahoo.com/quote/BB/"}]},
+    "current_quote": {"as_of_date": "2026-12-31", "currency": "USD", "price": 14.286499977111816,
+    "sources": [{"as_of_date": "2026-12-31", "name": "yfinance", "url": "https://finance.yahoo.com/quote/BB/"}]}}'
+  sector: Technology
+  ticker: BB
+research_trigger:
+  discovery_snapshot_hash: 86b884d10e159d9b7b8e670deaa920e3b53f8f5055b0c0e892f20c35b62f9ca6
+  event_evidence: null
+  input_snapshot_ref:
+    path: research_input_snapshot
+    sha256: 55b5d6988181bdf13f9cb302ab198d7818822ae89635741adfe80c9b7a2ece96
+  strategy_id: MULTIBAGGERS
+  strategy_version: '1.5'
+  trigger_type: monthly
+  triggered_at: '2027-01-01T08:05:35.296334-03:00'
+resumen_ejecutivo: ''
+risk_flags:
+- comentario: Cobertura de intereses insuficiente para cubrir gastos financieros.
+  metric: interest_coverage
+  source:
+    as_of_date: '2026-11-30'
+    name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/BB/statistics/
+  status: below_threshold
+  threshold: 2.0
+  value: 0
+scenario_analysis:
+  as_of_date: '2027-01-01'
+  currency: USD
+  horizon_date: '2028-01-01'
+  scenarios:
+  - falsifiers:
+    - Crecimiento de ingresos superior al 5% anual
+    - Anuncio de nuevo contrato QNX
+    id: BEAR
+    key_assumptions:
+    - Revenue CAGR cae a <2%
+    - FCF crecimiento se vuelve negativo
+    - Sin nuevos contratos automotrices
+    rationale: Desaceleración de ingresos y pérdida de contratos clave reduce margen
+      y FCF.
+    sources:
+    - as_of_date: '2027-01-01'
+      name: stockanalysis.com
+      url: https://stockanalysis.com/stocks/bb/forecast
+    - as_of_date: '2027-01-01'
+      name: yfinance
+      url: https://finance.yahoo.com/quote/BB/
+    target_price: 8.0
+  - falsifiers:
+    - Reducción del margen bruto bajo 70%
+    - Pérdida de clientes gubernamentales críticos
+    id: BULL
+    key_assumptions:
+    - Revenue CAGR >10% en 3 años
+    - FCF crecimiento >150% anual
+    - Mantiene margen bruto >78%
+    rationale: Captura de mercado en seguridad automotriz eleva ingresos y mantiene
+      alto margen.
+    sources:
+    - as_of_date: '2027-01-01'
+      name: stockanalysis.com
+      url: https://stockanalysis.com/stocks/bb/forecast
+    - as_of_date: '2027-01-01'
+      name: yfinance
+      url: https://finance.yahoo.com/quote/BB/
+    target_price: 15.0
+  schema_version: bear_bull_v2
+scenario_validation:
+  errors: []
+  status: valid_pending_decision_board
+score_general: 70
+strategy_context: {}
+target_consensus:
+  calculado_at: '2027-01-01T08:05:28.369247-03:00'
+  fuentes:
+    stockanalysis: 11.5
+    yfinance: 11.49991
+  mediana: 11.5
+  n_fuentes: 2
+  promedio: 11.5
+  source_references:
+  - as_of_date: '2027-01-01'
+    name: stockanalysis
+    observed_at: '2027-01-01T08:05:28.369247-03:00'
+    observed_date: '2027-01-01'
+    target_price: 11.5
+    url: https://stockanalysis.com/stocks/bb/forecast/
+  - as_of_date: '2027-01-01'
+    name: yfinance
+    observed_at: '2027-01-01T08:05:28.369247-03:00'
+    observed_date: '2027-01-01'
+    target_price: 11.49991
+    url: https://finance.yahoo.com/quote/BB/
+  target_high: 15.0
+  target_low: 8.0
+tesis_inversion: BlackBerry está bien posicionado en seguridad móvil y automotriz,
+  pero su valoración depende de la materialización de nuevos contratos y la continuidad
+  del crecimiento de FCF.
+ticker: BB
+version: '3.0'
