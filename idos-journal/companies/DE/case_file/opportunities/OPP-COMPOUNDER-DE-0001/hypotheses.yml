@@ -1,153 +1,155 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El margen operativo de Production & Precision Agriculture en el ejercicio
-      fiscal 2027 es inferior a 15,0%.
+  - condition: Las ventas netas de PPA caen más de un 10% frente al ejercicio fiscal
+      2026 y el margen operativo de PPA queda por debajo del 15%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Antes del cierre del ejercicio fiscal 2027, la empresa informa de una
-      caída interanual de al menos 20% en las ventas netas del segmento durante dos
-      trimestres consecutivos.
+  - condition: Con ventas de PPA dentro del rango previsto, el margen operativo publicado
+      queda por debajo del 15%.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen operativo de Production & Precision Agriculture en el ejercicio fiscal
-    2027 es inferior a 15,0%.
-  - Antes del cierre del ejercicio fiscal 2027, la empresa informa de una caída interanual
-    de al menos 20% en las ventas netas del segmento durante dos trimestres consecutivos.
+  - Las ventas netas de PPA caen más de un 10% frente al ejercicio fiscal 2026 y el
+    margen operativo de PPA queda por debajo del 15%.
+  - Con ventas de PPA dentro del rango previsto, el margen operativo publicado queda
+    por debajo del 15%.
   horizon: medio
   id: H1-OPP-COMPOUNDER-DE-0001
   opportunity_id: OPP-COMPOUNDER-DE-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-15'
+    deadline: '2028-02-29'
     expected: 15.0
     met: null
-    metric: Margen operativo de Production & Precision Agriculture en el ejercicio
-      fiscal 2027
-    prediction: En el ejercicio fiscal 2027, el margen operativo de Production & Precision
-      Agriculture será de al menos 15,0%. Se comprobará con las ventas netas y el
-      beneficio operativo del segmento publicados por Deere para ese ejercicio.
-    unit: '%'
+    metric: Margen operativo de PPA en el ejercicio fiscal 2027, condicionado a que
+      las ventas netas del segmento no caigan más de un 10% frente al ejercicio fiscal
+      2026
+    prediction: En los resultados del ejercicio fiscal 2027, las ventas netas de PPA
+      no caerán más de un 10% frente al ejercicio fiscal 2026 y el margen operativo
+      de PPA será de al menos un 15%. Si las ventas no caen dentro de ese rango, la
+      hipótesis no se considerará confirmada ni refutada por esta prueba.
+    unit: porcentaje mínimo
   priority: critical
   probability: 0.5
-  rationale: Una base amplia de maquinaria en uso puede generar demanda de repuestos
-    y servicios incluso cuando los clientes posponen la compra de equipos nuevos.
-    La distribución propia y las capacidades de agricultura de precisión podrían reforzar
-    esa retención. El contexto disponible, sin embargo, no demuestra cuánto compensarán
-    esos ingresos la caída de equipos.
-  review_trigger: Dejar de creerla si Deere comunica dos trimestres consecutivos con
-    ventas netas de Production & Precision Agriculture al menos 20% inferiores interanualmente,
-    o si el margen del ejercicio fiscal 2027 resulta inferior a 15,0%.
+  rationale: La tesis atribuye resiliencia a las ventajas de producto, distribución,
+    repuestos y agricultura de precisión. Sin embargo, la evidencia aportada no demuestra
+    que esos factores hayan compensado de forma sostenida la sensibilidad de los márgenes
+    al volumen. La hipótesis se limita a un umbral observable y no presupone que la
+    resiliencia ya esté probada.
+  review_trigger: Dejar de creerla al publicarse los resultados del ejercicio fiscal
+    2027 si, con ventas de PPA dentro del rango de caída previsto, el margen operativo
+    es inferior al 15%; también si la empresa deja de publicar datos comparables de
+    ventas o margen del segmento.
   secondary_hypotheses: []
-  statement: La base instalada, los repuestos y los servicios amortiguarán parte de
-    la debilidad cíclica de equipos y ayudarán a sostener la rentabilidad de Production
-    & Precision Agriculture.
+  statement: Durante el ejercicio fiscal 2027, Deere conservará una rentabilidad operativa
+    relevante en Production & Precision Agriculture (PPA) incluso si continúa la contracción
+    de ventas de equipos.
   status: ACTIVE
   ticker: DE
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El flujo de caja libre acumulado de las operaciones industriales para
-      los doce meses terminados el 2027-12-02 es igual o inferior a cero.
+  - condition: El beneficio neto atribuible del ejercicio fiscal 2028 crece menos
+      de un 15% frente al ejercicio fiscal 2027.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: En dos periodos trimestrales consecutivos, el flujo de caja operativo
-      industrial es inferior a las inversiones de capital industriales.
+  - condition: El beneficio neto atribuible del ejercicio fiscal 2028 es igual o inferior
+      al del ejercicio fiscal 2027.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El flujo de caja libre acumulado de las operaciones industriales para los doce
-    meses terminados el 2027-12-02 es igual o inferior a cero.
-  - En dos periodos trimestrales consecutivos, el flujo de caja operativo industrial
-    es inferior a las inversiones de capital industriales.
+  - El beneficio neto atribuible del ejercicio fiscal 2028 crece menos de un 15% frente
+    al ejercicio fiscal 2027.
+  - El beneficio neto atribuible del ejercicio fiscal 2028 es igual o inferior al
+    del ejercicio fiscal 2027.
   horizon: medio
   id: H2-OPP-COMPOUNDER-DE-0001
   opportunity_id: OPP-COMPOUNDER-DE-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
-    expected: 0.0
+    deadline: '2029-02-28'
+    expected: 15.0
     met: null
-    metric: Flujo de caja libre acumulado de operaciones industriales en doce meses
-    prediction: Para los doce meses terminados el 2027-12-02, el flujo de caja libre
-      acumulado de las operaciones industriales será mayor que cero. Se calculará
-      como flujo de caja operativo de las operaciones industriales menos inversiones
-      de capital industriales, usando las cifras y conciliaciones publicadas por Deere.
-    unit: USD; estrictamente superior a 0
-  priority: critical
+    metric: Crecimiento interanual del beneficio neto atribuible en el ejercicio fiscal
+      2028
+    prediction: El beneficio neto atribuible a Deere del ejercicio fiscal 2028 será
+      al menos un 15% superior al del ejercicio fiscal 2027, según los estados financieros
+      anuales comparables.
+    unit: porcentaje mínimo
+  priority: important
   probability: 0.5
-  rationale: El FCF TTM observado es positivo, pero por sí solo no determina el valor
-    intrínseco ni acredita que el nivel sea normalizado. La hipótesis es que la disciplina
-    de capital y la contribución de la base instalada bastarán para evitar que la
-    contracción del negocio industrial convierta el flujo de caja en negativo.
-  review_trigger: Dejar de creerla al publicarse un periodo de doce meses con flujo
-    de caja libre industrial no positivo, o antes si se registran dos trimestres consecutivos
-    en los que el flujo de caja operativo industrial no cubre las inversiones de capital
-    industriales.
+  rationale: Una recuperación de volúmenes, combinada con la contribución de repuestos,
+    servicios y tecnología de precisión, podría impulsar los beneficios. La duración
+    de la debilidad agrícola y la sensibilidad de márgenes son riesgos opuestos; por
+    ello, el crecimiento se formula como una prueba cuantitativa, no como un hecho
+    asumido.
+  review_trigger: Dejar de creerla cuando Deere publique los resultados del ejercicio
+    fiscal 2028 si el crecimiento interanual del beneficio neto atribuible es inferior
+    al 15%, o si la empresa modifica la presentación de resultados de modo que impida
+    una comparación razonable.
   secondary_hypotheses:
   - H1-OPP-COMPOUNDER-DE-0001
-  statement: Deere conservará generación positiva de flujo de caja libre en sus operaciones
-    industriales durante los próximos doce meses, pese a la debilidad cíclica.
+  statement: El beneficio neto atribuible a Deere crecerá en el ejercicio fiscal 2028
+    respecto al ejercicio fiscal 2027, señal de que la rentabilidad financiera habrá
+    dejado atrás el punto más débil del ciclo.
   status: ACTIVE
   ticker: DE
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de DE desde el cierre del 2026-12-02 hasta el
-      cierre del 2027-12-02 no supera a la del S&P 500 por al menos 5 puntos porcentuales.
+  - condition: La rentabilidad total de DE menos la rentabilidad total del S&P 500
+      entre las fechas definidas es inferior a 5 puntos porcentuales.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La rentabilidad total de DE es inferior a la del S&P 500 y, al mismo
-      tiempo, el margen operativo de Production & Precision Agriculture cae por debajo
-      de 15,0% en el ejercicio fiscal 2027.
+  - condition: DE obtiene una rentabilidad total igual o inferior a la del S&P 500
+      en el periodo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de DE desde el cierre del 2026-12-02 hasta el cierre del
-    2027-12-02 no supera a la del S&P 500 por al menos 5 puntos porcentuales.
-  - La rentabilidad total de DE es inferior a la del S&P 500 y, al mismo tiempo, el
-    margen operativo de Production & Precision Agriculture cae por debajo de 15,0%
-    en el ejercicio fiscal 2027.
+  - La rentabilidad total de DE menos la rentabilidad total del S&P 500 entre las
+    fechas definidas es inferior a 5 puntos porcentuales.
+  - DE obtiene una rentabilidad total igual o inferior a la del S&P 500 en el periodo.
   horizon: medio
   id: H3-OPP-COMPOUNDER-DE-0001
   opportunity_id: OPP-COMPOUNDER-DE-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
+    deadline: '2028-12-31'
     expected: 5.0
     met: null
-    metric: Rentabilidad total de DE menos rentabilidad total del S&P 500
-    prediction: Entre el cierre del 2026-12-02 y el cierre del 2027-12-02, la rentabilidad
-      total de DE, incluidos dividendos, superará en al menos 5 puntos porcentuales
-      la rentabilidad total del S&P 500.
-    unit: puntos porcentuales; mínimo
-  priority: important
+    metric: Rentabilidad total acumulada de DE menos rentabilidad total acumulada
+      del S&P 500
+    prediction: Desde el cierre del 2026-12-31 hasta el cierre del 2028-12-31, la
+      rentabilidad total de DE, incluidos dividendos reinvertidos, superará en al
+      menos 5 puntos porcentuales la rentabilidad total del S&P 500 durante el mismo
+      intervalo.
+    unit: puntos porcentuales mínimos
+  priority: informational
   probability: 0.5
-  rationale: La cotización está por debajo del consenso medio observado, pero dentro
-    de un rango amplio, por lo que esa comparación no prueba infravaloración. Una
-    mejora relativa exigiría que los resultados resistan el ciclo y que el mercado
-    deje de descontar un deterioro más persistente; también puede no ocurrir si las
-    expectativas ya incorporan esa resiliencia.
-  review_trigger: Dejar de creerla al cierre del 2027-12-02 si DE no supera al S&P
-    500 por al menos 5 puntos porcentuales; abandonar antes si se cumple el segundo
-    criterio de falsación.
+  rationale: La tesis plantea que el mercado podría estar extrapolando la contracción
+    cíclica y que el consenso de analistas está moderadamente por encima de la cotización
+    aportada. Ese dato, por sí solo, no demuestra infravaloración. La rentabilidad
+    relativa a un índice amplio permite poner a prueba la hipótesis de reconocimiento
+    por el mercado sin asumir un múltiplo objetivo ni una cotización no proporcionada.
+  review_trigger: Dejar de creerla al cierre del 2028-12-31 si la rentabilidad total
+    relativa de DE es inferior a 5 puntos porcentuales; no interpretar la hipótesis
+    como confirmada antes de esa fecha por movimientos parciales de la cotización.
   secondary_hypotheses:
   - H1-OPP-COMPOUNDER-DE-0001
   - H2-OPP-COMPOUNDER-DE-0001
-  statement: Si Deere sostiene la rentabilidad operativa y la generación de caja,
-    la cotización obtendrá una rentabilidad total superior a la del mercado amplio
-    durante los próximos doce meses; esto no implica por sí solo que exista margen
-    de seguridad.
+  statement: En los dos años posteriores a la fecha de corte, la acción de Deere ofrecerá
+    una rentabilidad total superior a la del S&P 500, reflejando que el mercado reconoce
+    una recuperación cíclica y la resiliencia de su negocio.
   status: ACTIVE
   ticker: DE
   version: 1

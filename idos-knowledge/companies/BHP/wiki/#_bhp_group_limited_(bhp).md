@@ -1,1 +1,3 @@
-> **Estado de la evidencia:** Entrada basada exclusivamente en los análisis DDD y AOIF proporcionados. La mayoría de las métricas no incluye URL, fecha de publicación ni definición de periodo; deben tratarse como datos reportados en esos análisis, no como cifras verificadas independientemente. Las referencias a DDD y AOIF identifican los inputs de investigación, no fuentes primarias.
+> **Estado de la evidencia:** Entrada elaborada exclusivamente a partir de los análisis DDD y AOIF proporcionados. Los indicadores financieros y múltiplos carecen de información suficiente sobre periodo, fuente o base de comparación; deben tratarse como observaciones no verificadas de forma independiente, no como cifras comparables o actuales.  
+> **Corte de mercado indicado en DDD:** 31 de diciembre de 2026.  
+> **Compañías relacionadas del sector:** [[AEM]], [[B]], [[CDE]], [[CX]], [[DD]], [[DOW]], [[ECL]], [[FCX]], [[GGB]], [[HL]], [[IFF]], [[NEM]], [[NUE]], [[SCCO]].
