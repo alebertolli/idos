@@ -171,15 +171,17 @@ discovery_evidence:
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   ticker: IBN
+discovery_score: 80.4
+discovery_type: RESEARCH_REQUIRED
 entry_policy: MANUAL_REVIEW
 exit_reason: ''
 id: OPP-MB-IBN
 last_research_at: '2026-12-31T20:20:49.778276-03:00'
 last_thesis_assessment_at: ''
 latest_discovery_evidence:
-  as_of: '2026-12-01T20:50:00.672357+00:00'
+  as_of: '2027-01-01T10:57:58.591637+00:00'
   component_scores:
-    market_confirmation: 80.15
+    market_confirmation: 80.4
   data_quality:
     coverage_factor: 1.0
     critical_conflicts: []
@@ -189,25 +191,25 @@ latest_discovery_evidence:
     critical_source_failures: 0
     critical_stale: 0
     freshness_factor: 1.0
-  discovery_score: 80.15
+  discovery_score: 80.4
   discovery_type: RESEARCH_REQUIRED
   global_market_eligibility:
     asset_type: us_equity
     avg_dollar_volume_min_usd: 100000.0
-    avg_dollar_volume_usd: 291451508.2129219
+    avg_dollar_volume_usd: 213412656.31975174
     liquidity_basis: UNDERLYING_USD_PROXY
     liquidity_provenance:
-      as_of: '2026-12-01'
+      as_of: '2026-12-31'
       basis: UNDERLYING_USD_PROXY
       coverage: 1.0
       currency: USD
       expected_observations: 20
-      first_price_date: '2026-11-03'
+      first_price_date: '2026-12-03'
       fx_observations: []
       fx_reference: null
       fx_side: null
       fx_source: null
-      last_price_date: '2026-12-01'
+      last_price_date: '2026-12-31'
       minimum_coverage: null
       missing_market_dates: []
       price_source: yfinance
@@ -215,26 +217,26 @@ latest_discovery_evidence:
       source: yfinance
       valid_observations: 20
       valid_price_dates:
-      - '2026-11-03'
-      - '2026-11-04'
-      - '2026-11-05'
-      - '2026-11-06'
-      - '2026-11-09'
-      - '2026-11-10'
-      - '2026-11-11'
-      - '2026-11-12'
-      - '2026-11-13'
-      - '2026-11-16'
-      - '2026-11-17'
-      - '2026-11-18'
-      - '2026-11-19'
-      - '2026-11-20'
-      - '2026-11-23'
-      - '2026-11-24'
-      - '2026-11-25'
-      - '2026-11-27'
-      - '2026-11-30'
-      - '2026-12-01'
+      - '2026-12-03'
+      - '2026-12-04'
+      - '2026-12-07'
+      - '2026-12-08'
+      - '2026-12-09'
+      - '2026-12-10'
+      - '2026-12-11'
+      - '2026-12-14'
+      - '2026-12-15'
+      - '2026-12-16'
+      - '2026-12-17'
+      - '2026-12-18'
+      - '2026-12-21'
+      - '2026-12-22'
+      - '2026-12-23'
+      - '2026-12-24'
+      - '2026-12-28'
+      - '2026-12-29'
+      - '2026-12-30'
+      - '2026-12-31'
       window_sessions: 20
     market_cap_min_usd: 2000000000.0
     normalization:
@@ -246,104 +248,109 @@ latest_discovery_evidence:
       status: complete
     passed: true
     reason_codes: []
-    size_metric_usd: 130327584768.0
+    size_metric_usd: 132798496768.0
     size_provenance:
-      as_of: '2026-12-01'
+      as_of: '2026-12-31'
       basis: USD_PROVIDER_METRIC
       currency: USD
       source: yfinance
   market_quote:
-    as_of_date: '2026-12-01'
+    as_of_date: '2026-12-31'
     currency: USD
-    price: 36.275001525878906
+    price: 36.95000076293945
     source: yfinance
     url: https://finance.yahoo.com/quote/IBN/history/
   metrics_snapshot:
     drawdown_pct:
-      as_of: '2026-12-01T00:00:00+00:00'
+      as_of: '2026-12-31T00:00:00+00:00'
       coverage: 1
       currency: null
       deviation_pct: 0.0
-      period: drawdown_pct:2025-12-01/2026-12-01
+      period: drawdown_pct:2026-01-02/2026-12-31
       reason_code: null
       source:
       - yfinance
       source_evidence:
       - currency: null
-        observed_at: '2026-12-01T20:50:00.672357+00:00'
-        period: drawdown_pct:2025-12-01/2026-12-01
-        reported_at: '2026-12-01T00:00:00+00:00'
+        observed_at: '2027-01-01T10:57:58.591637+00:00'
+        period: drawdown_pct:2026-01-02/2026-12-31
+        reported_at: '2026-12-31T00:00:00+00:00'
         source_id: yfinance
         source_url: https://finance.yahoo.com/quote/IBN/history/
         status: observed
         unit: percent
-        value: 0.6164341756742294
+        value: 2.480862079311071
       source_values:
-        yfinance: 0.6164341756742294
+        yfinance: 2.480862079311071
       status: observed
       unit: percent
-      value: 0.6164
+      value: 2.4809
     price_momentum_12m_pct:
-      as_of: '2026-12-01T00:00:00+00:00'
+      as_of: '2026-12-31T00:00:00+00:00'
       coverage: 1
       currency: null
       deviation_pct: 0.0
-      period: price_momentum_12m_pct:2025-12-01/2026-12-01
+      period: price_momentum_12m_pct:2026-01-02/2026-12-31
       reason_code: null
       source:
       - yfinance
       source_evidence:
       - currency: null
-        observed_at: '2026-12-01T20:50:00.672357+00:00'
-        period: price_momentum_12m_pct:2025-12-01/2026-12-01
-        reported_at: '2026-12-01T00:00:00+00:00'
+        observed_at: '2027-01-01T10:57:58.591637+00:00'
+        period: price_momentum_12m_pct:2026-01-02/2026-12-31
+        reported_at: '2026-12-31T00:00:00+00:00'
         source_id: yfinance
         source_url: https://finance.yahoo.com/quote/IBN/history/
         status: observed
         unit: percent
-        value: 18.623288477375066
+        value: 23.20773939626406
       source_values:
-        yfinance: 18.623288477375066
+        yfinance: 23.20773939626406
       status: observed
       unit: percent
-      value: 18.6233
+      value: 23.2077
     volatility_90d_pct:
-      as_of: '2026-12-01T00:00:00+00:00'
+      as_of: '2026-12-31T00:00:00+00:00'
       coverage: 1
       currency: null
       deviation_pct: 0.0
-      period: volatility_90d_pct:2025-12-01/2026-12-01
+      period: volatility_90d_pct:2026-01-02/2026-12-31
       reason_code: null
       source:
       - yfinance
       source_evidence:
       - currency: null
-        observed_at: '2026-12-01T20:50:00.672357+00:00'
-        period: volatility_90d_pct:2025-12-01/2026-12-01
-        reported_at: '2026-12-01T00:00:00+00:00'
+        observed_at: '2027-01-01T10:57:58.591637+00:00'
+        period: volatility_90d_pct:2026-01-02/2026-12-31
+        reported_at: '2026-12-31T00:00:00+00:00'
         source_id: yfinance
         source_url: https://finance.yahoo.com/quote/IBN/history/
         status: observed
         unit: percent
-        value: 21.711777774586245
+        value: 22.312762707005856
       source_values:
-        yfinance: 21.711777774586245
+        yfinance: 22.312762707005856
       status: observed
       unit: percent
-      value: 21.7118
+      value: 22.3128
   passed: true
   reason_codes: []
   red_flags: []
-  research_priority: 80.15
-  snapshot_hash: 49fd6bd622d81649c78464f78237b892c50512194d964b7928305270f59226f1
+  research_priority: 80.4
+  snapshot_hash: a84c3bf3239d3f5bc515a9ebb17a7091db0bb23806540581ec14345c489ee544
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   ticker: IBN
 next_thesis_review_at: '2027-01-30T20:13:19.984171-03:00'
 origin: multibaggers_discovery
+position_limit_pct: 1.0
+research_priority: 80.4
 research_profile: multibaggers
+risk_limits:
+  max_position_pct: 1.0
 signal: {}
 sleeve: ALPHA_ASYMMETRY
+snapshot_hash: a84c3bf3239d3f5bc515a9ebb17a7091db0bb23806540581ec14345c489ee544
 status: UNDER_RESEARCH
 strategy_id: MULTIBAGGERS
 strategy_version: '1.5'

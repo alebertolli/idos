@@ -170,6 +170,8 @@ discovery_evidence:
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   ticker: MFG
+discovery_score: 66.38
+discovery_type: RESEARCH_REQUIRED
 entry_policy: MANUAL_REVIEW
 exit_reason: ''
 id: OPP-MB-MFG
@@ -177,9 +179,9 @@ intrinsic_value: 0.0
 last_research_at: '2026-12-31T20:47:31.495342-03:00'
 last_thesis_assessment_at: ''
 latest_discovery_evidence:
-  as_of: '2026-12-01T20:51:14.520186+00:00'
+  as_of: '2027-01-01T10:59:05.064560+00:00'
   component_scores:
-    market_confirmation: 76.43
+    market_confirmation: 66.38
   data_quality:
     coverage_factor: 1.0
     critical_conflicts: []
@@ -189,25 +191,25 @@ latest_discovery_evidence:
     critical_source_failures: 0
     critical_stale: 0
     freshness_factor: 1.0
-  discovery_score: 76.43
+  discovery_score: 66.38
   discovery_type: RESEARCH_REQUIRED
   global_market_eligibility:
     asset_type: us_equity
     avg_dollar_volume_min_usd: 100000.0
-    avg_dollar_volume_usd: 53400534.090489194
+    avg_dollar_volume_usd: 48690849.14571762
     liquidity_basis: UNDERLYING_USD_PROXY
     liquidity_provenance:
-      as_of: '2026-12-01'
+      as_of: '2026-12-31'
       basis: UNDERLYING_USD_PROXY
       coverage: 1.0
       currency: USD
       expected_observations: 20
-      first_price_date: '2026-11-03'
+      first_price_date: '2026-12-03'
       fx_observations: []
       fx_reference: null
       fx_side: null
       fx_source: null
-      last_price_date: '2026-12-01'
+      last_price_date: '2026-12-31'
       minimum_coverage: null
       missing_market_dates: []
       price_source: yfinance
@@ -215,26 +217,26 @@ latest_discovery_evidence:
       source: yfinance
       valid_observations: 20
       valid_price_dates:
-      - '2026-11-03'
-      - '2026-11-04'
-      - '2026-11-05'
-      - '2026-11-06'
-      - '2026-11-09'
-      - '2026-11-10'
-      - '2026-11-11'
-      - '2026-11-12'
-      - '2026-11-13'
-      - '2026-11-16'
-      - '2026-11-17'
-      - '2026-11-18'
-      - '2026-11-19'
-      - '2026-11-20'
-      - '2026-11-23'
-      - '2026-11-24'
-      - '2026-11-25'
-      - '2026-11-27'
-      - '2026-11-30'
-      - '2026-12-01'
+      - '2026-12-03'
+      - '2026-12-04'
+      - '2026-12-07'
+      - '2026-12-08'
+      - '2026-12-09'
+      - '2026-12-10'
+      - '2026-12-11'
+      - '2026-12-14'
+      - '2026-12-15'
+      - '2026-12-16'
+      - '2026-12-17'
+      - '2026-12-18'
+      - '2026-12-21'
+      - '2026-12-22'
+      - '2026-12-23'
+      - '2026-12-24'
+      - '2026-12-28'
+      - '2026-12-29'
+      - '2026-12-30'
+      - '2026-12-31'
       window_sessions: 20
     market_cap_min_usd: 2000000000.0
     normalization:
@@ -246,104 +248,109 @@ latest_discovery_evidence:
       status: complete
     passed: true
     reason_codes: []
-    size_metric_usd: 122842079232.0
+    size_metric_usd: 110981857280.0
     size_provenance:
-      as_of: '2026-12-01'
+      as_of: '2026-12-31'
       basis: USD_PROVIDER_METRIC
       currency: USD
       source: yfinance
   market_quote:
-    as_of_date: '2026-12-01'
+    as_of_date: '2026-12-31'
     currency: USD
-    price: 10.175000190734863
+    price: 9.210000038146973
     source: yfinance
     url: https://finance.yahoo.com/quote/MFG/history/
   metrics_snapshot:
     drawdown_pct:
-      as_of: '2026-12-01T00:00:00+00:00'
+      as_of: '2026-12-31T00:00:00+00:00'
       coverage: 1
       currency: null
       deviation_pct: 0.0
-      period: drawdown_pct:2025-12-01/2026-12-01
+      period: drawdown_pct:2026-01-02/2026-12-31
       reason_code: null
       source:
       - yfinance
       source_evidence:
       - currency: null
-        observed_at: '2026-12-01T20:51:14.520186+00:00'
-        period: drawdown_pct:2025-12-01/2026-12-01
-        reported_at: '2026-12-01T00:00:00+00:00'
+        observed_at: '2027-01-01T10:59:05.064560+00:00'
+        period: drawdown_pct:2026-01-02/2026-12-31
+        reported_at: '2026-12-31T00:00:00+00:00'
         source_id: yfinance
         source_url: https://finance.yahoo.com/quote/MFG/history/
         status: observed
         unit: percent
-        value: 11.135368032919672
+        value: 19.563317104211617
       source_values:
-        yfinance: 11.135368032919672
+        yfinance: 19.563317104211617
       status: observed
       unit: percent
-      value: 11.1354
+      value: 19.5633
     price_momentum_12m_pct:
-      as_of: '2026-12-01T00:00:00+00:00'
+      as_of: '2026-12-31T00:00:00+00:00'
       coverage: 1
       currency: null
       deviation_pct: 0.0
-      period: price_momentum_12m_pct:2025-12-01/2026-12-01
+      period: price_momentum_12m_pct:2026-01-02/2026-12-31
       reason_code: null
       source:
       - yfinance
       source_evidence:
       - currency: null
-        observed_at: '2026-12-01T20:51:14.520186+00:00'
-        period: price_momentum_12m_pct:2025-12-01/2026-12-01
-        reported_at: '2026-12-01T00:00:00+00:00'
+        observed_at: '2027-01-01T10:59:05.064560+00:00'
+        period: price_momentum_12m_pct:2026-01-02/2026-12-31
+        reported_at: '2026-12-31T00:00:00+00:00'
         source_id: yfinance
         source_url: https://finance.yahoo.com/quote/MFG/history/
         status: observed
         unit: percent
-        value: 42.10894423988692
+        value: 24.29150104994269
       source_values:
-        yfinance: 42.10894423988692
+        yfinance: 24.29150104994269
       status: observed
       unit: percent
-      value: 42.1089
+      value: 24.2915
     volatility_90d_pct:
-      as_of: '2026-12-01T00:00:00+00:00'
+      as_of: '2026-12-31T00:00:00+00:00'
       coverage: 1
       currency: null
       deviation_pct: 0.0
-      period: volatility_90d_pct:2025-12-01/2026-12-01
+      period: volatility_90d_pct:2026-01-02/2026-12-31
       reason_code: null
       source:
       - yfinance
       source_evidence:
       - currency: null
-        observed_at: '2026-12-01T20:51:14.520186+00:00'
-        period: volatility_90d_pct:2025-12-01/2026-12-01
-        reported_at: '2026-12-01T00:00:00+00:00'
+        observed_at: '2027-01-01T10:59:05.064560+00:00'
+        period: volatility_90d_pct:2026-01-02/2026-12-31
+        reported_at: '2026-12-31T00:00:00+00:00'
         source_id: yfinance
         source_url: https://finance.yahoo.com/quote/MFG/history/
         status: observed
         unit: percent
-        value: 35.39595622566686
+        value: 34.032074453520735
       source_values:
-        yfinance: 35.39595622566686
+        yfinance: 34.032074453520735
       status: observed
       unit: percent
-      value: 35.396
+      value: 34.0321
   passed: true
   reason_codes: []
   red_flags: []
-  research_priority: 76.43
-  snapshot_hash: 62936cde400affd4c5ba34fbaa3c7bb41d20e4fde1d0988f217bd7a5d428a1f4
+  research_priority: 66.38
+  snapshot_hash: ec1984681f6d3eaf88bf3136846990eac65669d60775952f35ab1b8f77ec3f19
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   ticker: MFG
 next_thesis_review_at: '2027-01-30T20:47:31.495342-03:00'
 origin: multibaggers_discovery
+position_limit_pct: 1.0
+research_priority: 66.38
 research_profile: multibaggers
+risk_limits:
+  max_position_pct: 1.0
 signal: {}
 sleeve: ALPHA_ASYMMETRY
+snapshot_hash: ec1984681f6d3eaf88bf3136846990eac65669d60775952f35ab1b8f77ec3f19
 status: UNDER_RESEARCH
 strategy_id: MULTIBAGGERS
 strategy_version: '1.5'
